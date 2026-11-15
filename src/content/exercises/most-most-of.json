@@ -290,6 +290,178 @@
     "of"
    ],
    "why": "Перед *my, the, these* — *Most of*: *Most of my friends*."
+  },
+  {
+   "id": "most-most-of-24",
+   "type": "choice",
+   "q": "Who scored ___ goals this season?",
+   "options": [
+    "most of",
+    "the most",
+    "mostly",
+    "almost"
+   ],
+   "answer": 1,
+   "why": "«Найбільше» перед іменником — *the most goals*. *most of* потребує *the / my*; *mostly / almost* — прислівники."
+  },
+  {
+   "id": "most-most-of-25",
+   "type": "choice",
+   "q": "Some guests left early, but ___ stayed until midnight.",
+   "options": [
+    "most",
+    "most of",
+    "mostly",
+    "the most of"
+   ],
+   "answer": 0,
+   "why": "Без іменника, коли ясно про кого, — *most*. *most of* потребує продовження (*most of them*)."
+  },
+  {
+   "id": "most-most-of-26",
+   "type": "choice",
+   "q": "I read ___ it on the train.",
+   "options": [
+    "most",
+    "mostly",
+    "almost",
+    "most of"
+   ],
+   "answer": 3,
+   "why": "Перед займенником — *most of it*. *most it* неможливо."
+  },
+  {
+   "id": "most-most-of-27",
+   "type": "choice",
+   "q": "___ of the food was cold when it arrived.",
+   "options": [
+    "Mostly",
+    "Almost",
+    "Most",
+    "The most"
+   ],
+   "answer": 2,
+   "why": "*Most of the food* — більша частина. *Mostly / Almost* не стоять перед *of*; *The most of* — помилка."
+  },
+  {
+   "id": "most-most-of-28",
+   "type": "choice",
+   "q": "Most of the shops ___ closed on Sunday.",
+   "options": [
+    "is",
+    "are",
+    "has",
+    "was"
+   ],
+   "answer": 1,
+   "why": "Дієслово узгоджується з *shops* (множина): *are*."
+  },
+  {
+   "id": "most-most-of-29",
+   "type": "choice",
+   "q": "Most of the film ___ really boring.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "have"
+   ],
+   "answer": 0,
+   "why": "Дієслово узгоджується з *film* (однина): *is*."
+  },
+  {
+   "id": "most-most-of-30",
+   "type": "choice",
+   "q": "The guests were ___ students from the university.",
+   "options": [
+    "most",
+    "most of",
+    "the most",
+    "mostly"
+   ],
+   "answer": 3,
+   "why": "«Здебільшого» біля дієслова — *mostly*. *most students* після *were* не дає речення; *most of* потребує *the*."
+  },
+  {
+   "id": "most-most-of-31",
+   "type": "choice",
+   "q": "It was ___ interesting talk — I learned a lot.",
+   "options": [
+    "the most of",
+    "mostly",
+    "a most",
+    "most of"
+   ],
+   "answer": 2,
+   "why": "Книжне *a most* + прикметник — «надзвичайно»: *a most interesting talk*."
+  },
+  {
+   "id": "most-most-of-32",
+   "type": "fill",
+   "q": "___ of us were tired after the trip.",
+   "answer": [
+    "Most"
+   ],
+   "why": "*Most of us* — більшість із нас.",
+   "hint": "(більшість)"
+  },
+  {
+   "id": "most-most-of-33",
+   "type": "fill",
+   "q": "Which country has ___ most people?",
+   "answer": [
+    "the"
+   ],
+   "why": "«Найбільше» перед іменником — *the most people*.",
+   "hint": "(найбільше)"
+  },
+  {
+   "id": "most-most-of-34",
+   "type": "fill",
+   "q": "___ of Ukraine is flat.",
+   "answer": [
+    "Most"
+   ],
+   "why": "Перед назвою — *Most of Ukraine*.",
+   "hint": "(більша частина)"
+  },
+  {
+   "id": "most-most-of-35",
+   "type": "order",
+   "words": [
+    "Most",
+    "of",
+    "the",
+    "time",
+    "I",
+    "work",
+    "from",
+    "home"
+   ],
+   "answer": [
+    "Most of the time I work from home",
+    "I work from home most of the time"
+   ],
+   "why": "*most of the time* — здебільшого, більшу частину часу.",
+   "hint": "Більшу частину часу я працюю з дому."
+  },
+  {
+   "id": "most-most-of-36",
+   "type": "order",
+   "words": [
+    "Almost",
+    "all",
+    "my",
+    "friends",
+    "have",
+    "a",
+    "car"
+   ],
+   "answer": [
+    "Almost all my friends have a car"
+   ],
+   "why": "«Майже всі» — *almost all*, не *most all*.",
+   "hint": "Майже всі мої друзі мають машину."
   }
  ]
 }

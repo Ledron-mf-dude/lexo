@@ -32,11 +32,11 @@
    "q": "Could you ___ me a favour?",
    "options": [
     "make",
-    "do",
     "take",
+    "do",
     "have"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*do somebody a favour* — зробити послугу. *make a favour* — калька; *take* / *have a favour* не мають значення «зробити послугу»."
   },
   {
@@ -45,11 +45,11 @@
    "q": "We need to ___ a plan.",
    "options": [
     "do",
-    "make",
+    "be",
     "take",
-    "be"
+    "make"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*make a plan* — скласти план (створити щось нове — *make*). *do a plan* — калька: створення плану передає *make*; *take a plan* і *be a plan* мають інше значення."
   },
   {
@@ -57,12 +57,12 @@
    "type": "choice",
    "q": "He ___ money in sales.",
    "options": [
-    "does",
     "makes",
+    "does",
     "takes",
     "gets"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*make money* — заробляти гроші. *does money* так не кажуть; *takes money* — «бере гроші»; *gets money* — «отримує», без ідеї заробітку."
   },
   {
@@ -84,11 +84,11 @@
    "q": "She ___ a phone call.",
    "options": [
     "did",
-    "made",
     "put",
+    "made",
     "set"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*make a call* — подзвонити. *take a call* — відповісти на дзвінок. *did a call* — калька; *put* / *set a call* так не кажуть."
   },
   {
@@ -97,11 +97,11 @@
    "q": "It doesn't ___ sense.",
    "options": [
     "do",
-    "make",
+    "be",
     "have",
-    "be"
+    "make"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*make sense* — мати сенс. *do sense* — калька; *have sense* — «мати здоровий глузд» про людину; *be sense* — неграматично."
   },
   {
@@ -144,7 +144,7 @@
    "answer": [
     "does"
    ],
-   "why": "*do your best* — старатися з усіх сил.",
+   "why": "*Do your best* — старатися з усіх сил. Сталий вираз з *do*: зусилля, а не створення чогось.",
    "hint": "(do / make)"
   },
   {
@@ -154,7 +154,7 @@
    "answer": [
     "make"
    ],
-   "why": "*make a noise* — шуміти.",
+   "why": "*Make a noise* — шуміти. Звуки «створюють», тому *make*: *make a noise, make a sound*.",
    "hint": "(do / make)"
   },
   {
@@ -174,7 +174,7 @@
    "answer": [
     "made"
    ],
-   "why": "*make friends* — подружитися.",
+   "why": "*Make friends (with)* — подружитися, знайти друзів. Сталий вираз з *make*.",
    "hint": "(do / make)"
   },
   {
@@ -182,12 +182,12 @@
    "type": "choice",
    "q": "Can you ___ me a cup of tea?",
    "options": [
-    "make",
     "do",
+    "make",
     "take",
     "have"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*make tea / coffee* — приготувати (створити). *do me a cup of tea* — розмовне британське, не нейтральне; *take* / *have a cup of tea* — «взяти / випити», а не «приготувати»."
   },
   {
@@ -195,12 +195,12 @@
    "type": "choice",
    "q": "He ___ research on climate change.",
    "options": [
-    "does",
-    "makes",
     "takes",
+    "makes",
+    "does",
     "gets"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*do research* — проводити дослідження. *makes research* — калька; *takes* / *gets research* так не кажуть."
   },
   {
@@ -208,12 +208,12 @@
    "type": "choice",
    "q": "You're ___ good progress!",
    "options": [
-    "making",
+    "taking",
     "doing",
     "having",
-    "taking"
+    "making"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*make progress* — робити поступ. *doing progress* — калька; *having* / *taking progress* так не кажуть."
   },
   {
@@ -260,7 +260,7 @@
    "answer": [
     "I made a lot of mistakes"
    ],
-   "why": "*make mistakes* — помилятися.",
+   "why": "*Make a mistake / mistakes* — помилятися. Українське «зробити помилку» спокушає сказати *do*.",
    "hint": "Я зробив багато помилок."
   },
   {
@@ -299,11 +299,11 @@
    "q": "This film always ___ me cry.",
    "options": [
     "does",
-    "makes",
     "gets",
+    "makes",
     "lets"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*make* + особа + дієслово без *to*: *makes me cry*. *does me cry* — неграматично; *gets me cry* — після *get* потрібне *to* (*gets me to cry*); *lets me cry* — «дозволяє плакати»."
   },
   {
@@ -313,8 +313,145 @@
    "answer": [
     "make"
    ],
-   "why": "*make a complaint* — подати скаргу.",
+   "why": "*Make a complaint* — подати скаргу. Як і *make a suggestion, make an offer*, мовні дії йдуть з *make*.",
    "hint": "(do / make)"
+  },
+  {
+   "id": "do-make-26",
+   "type": "choice",
+   "q": "Before the interview, I ___ some research about the company.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "got"
+   ],
+   "answer": 1,
+   "why": "*Do research* — проводити дослідження, шукати інформацію. *Research* незлічуване, тому без артикля."
+  },
+  {
+   "id": "do-make-27",
+   "type": "choice",
+   "q": "Please don't ___ a fuss — it's only a small cut.",
+   "options": [
+    "do",
+    "have",
+    "make",
+    "take"
+   ],
+   "answer": 2,
+   "why": "*Make a fuss* — здіймати галас, переживати через дрібницю. З *make*, як і *make a noise*."
+  },
+  {
+   "id": "do-make-28",
+   "type": "choice",
+   "q": "The new tax will ___ a lot of harm to small businesses.",
+   "options": [
+    "do",
+    "make",
+    "take",
+    "give"
+   ],
+   "answer": 0,
+   "why": "*Do harm / damage* — завдати шкоди. *Do good* — принести користь."
+  },
+  {
+   "id": "do-make-29",
+   "type": "choice",
+   "q": "I've ___ an appointment with the dentist for Monday.",
+   "options": [
+    "done",
+    "taken",
+    "had",
+    "made"
+   ],
+   "answer": 3,
+   "why": "*Make an appointment* — записатися на прийом. Домовленості й плани йдуть з *make*: *make a plan, make arrangements*."
+  },
+  {
+   "id": "do-make-30",
+   "type": "choice",
+   "q": "Can I ___ a suggestion? Let's take a break.",
+   "options": [
+    "do",
+    "make",
+    "give out",
+    "take"
+   ],
+   "answer": 1,
+   "why": "*Make a suggestion* — запропонувати. Мовні дії — з *make*: *make a suggestion, make a promise, make a complaint*."
+  },
+  {
+   "id": "do-make-31",
+   "type": "choice",
+   "q": "I always ___ my bed as soon as I get up.",
+   "options": [
+    "make",
+    "do",
+    "clean",
+    "put"
+   ],
+   "answer": 0,
+   "why": "*Make the bed* — застелити ліжко. Виняток серед хатніх справ: не *do the bed*."
+  },
+  {
+   "id": "do-make-32",
+   "type": "fill",
+   "q": "I promise I'll ___ the washing-up after dinner.",
+   "answer": [
+    "do"
+   ],
+   "why": "*Do the washing-up* (BrE) — помити посуд; хатня робота на *-ing* іде з *do*.",
+   "hint": "(do / make)"
+  },
+  {
+   "id": "do-make-33",
+   "type": "fill",
+   "q": "It ___ no difference to me whether we go today or tomorrow.",
+   "answer": [
+    "makes"
+   ],
+   "why": "*Make a difference* — мати значення; *It makes no difference* — «мені байдуже».",
+   "hint": "(do / make)"
+  },
+  {
+   "id": "do-make-34",
+   "type": "fill",
+   "q": "She runs every morning to ___ more exercise.",
+   "answer": [
+    "do"
+   ],
+   "why": "*Do exercise* — займатися фізичними вправами.",
+   "hint": "(do / make)"
+  },
+  {
+   "id": "do-make-35",
+   "type": "fill",
+   "q": "You should ___ an effort to arrive on time.",
+   "answer": [
+    "make"
+   ],
+   "why": "*Make an effort* — докласти зусиль. Як і *make progress*, вираз сталий: зусилля «створюють», тому *make*.",
+   "hint": "(do / make)"
+  },
+  {
+   "id": "do-make-36",
+   "type": "order",
+   "words": [
+    "We",
+    "need",
+    "to",
+    "make",
+    "a",
+    "decision",
+    "today"
+   ],
+   "answer": [
+    "We need to make a decision today",
+    "Today we need to make a decision"
+   ],
+   "why": "*Make a decision* — ухвалити рішення. *Today* — у кінці речення.",
+   "hint": "Нам треба ухвалити рішення сьогодні."
   }
  ]
 }

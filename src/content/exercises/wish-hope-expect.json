@@ -129,8 +129,8 @@
    "answer": [
     "expects"
    ],
-   "why": "*expect to do* — думаю, що так буде (також *hopes to*).",
-   "hint": "(розраховує, що так буде)"
+   "why": "*expect to do* — розраховую, що так і буде, це прогноз: *expects to finish*. *hopes to* означало б лише бажання, а *wishes to* — формальне «бажає».",
+   "hint": "(wish / hope / expect: розраховує, що так буде)"
   },
   {
    "id": "wish-hope-expect-12",
@@ -148,6 +148,111 @@
     "I wish I had more free time"
    ],
    "why": "Нереальне бажання про теперішнє — *wish* + Past Simple."
+  },
+  {
+   "id": "wish-hope-expect-13",
+   "type": "choice",
+   "q": "I ___ you to be home by eleven, young lady. No excuses.",
+   "options": [
+    "hope",
+    "expect",
+    "look forward",
+    "wait"
+   ],
+   "answer": 1,
+   "why": "Вимога: *expect somebody to do* — *I expect you to be home*. Після *hope* не буває «людина + *to do*» (лише *I hope you'll be home*); *look forward* потребує *to* + *-ing*; *wait* потребує *for*: *wait for you to…*"
+  },
+  {
+   "id": "wish-hope-expect-14",
+   "type": "choice",
+   "q": "I wish my neighbours ___ playing loud music at night. It drives me mad.",
+   "options": [
+    "stop",
+    "will stop",
+    "would stop",
+    "are stopping"
+   ],
+   "answer": 2,
+   "why": "Роздратування чужою поведінкою, хочу, щоб вона змінилася, — *wish* + *would*: *wish they would stop*. Після *wish* не буває теперішнього часу чи *will*: *wish they stop*, *wish they will stop*, *wish they are stopping* — помилки."
+  },
+  {
+   "id": "wish-hope-expect-15",
+   "type": "choice",
+   "q": "We're hoping ___ a bigger flat next year if we save enough.",
+   "options": [
+    "buying",
+    "buy",
+    "to buying",
+    "to buy"
+   ],
+   "answer": 3,
+   "why": "*hope to do* — сподіваюся зробити: *hoping to buy*. Після *hope* не вживають *-ing* чи форму без *to*; *to buying* можливе лише після *look forward to*, де *to* — прийменник."
+  },
+  {
+   "id": "wish-hope-expect-16",
+   "type": "fill",
+   "q": "I've been ___ (wait / expect) for the bus for half an hour.",
+   "answer": [
+    "waiting"
+   ],
+   "why": "Проводити час в очікуванні — *wait for*: *I've been waiting for the bus*. *expect* не має *for* і означає «вважати, що щось станеться», а не «стояти й чекати»."
+  },
+  {
+   "id": "wish-hope-expect-17",
+   "type": "fill",
+   "q": "I wish I ___ (know) the answer, but I have no idea.",
+   "answer": [
+    "knew"
+   ],
+   "why": "Жаль про теперішнє: відповіді я не знаю — *wish* + Past Simple: *I wish I knew*. Теперішній час після *wish* (*I wish I know*) — помилка."
+  },
+  {
+   "id": "wish-hope-expect-18",
+   "type": "fill",
+   "q": "I hope it ___ (not / rain) during the picnic tomorrow.",
+   "answer": [
+    "doesn't rain",
+    "won't rain",
+    "does not rain",
+    "will not rain"
+   ],
+   "why": "Після *hope* про майбутнє — звичайні часи: теперішній (*doesn't rain*) або *will* (*won't rain*). Минулий час, як після *wish*, тут не потрібен: це цілком можливо."
+  },
+  {
+   "id": "wish-hope-expect-19",
+   "type": "order",
+   "words": [
+    "I",
+    "hope",
+    "you",
+    "feel",
+    "better",
+    "soon"
+   ],
+   "answer": [
+    "I hope you feel better soon"
+   ],
+   "why": "Реальне побажання з дієсловом — *hope* + теперішній час: *I hope you feel better*. *I wish you feel better* — помилка."
+  },
+  {
+   "id": "wish-hope-expect-20",
+   "type": "order",
+   "words": [
+    "We",
+    "wish",
+    "you",
+    "all",
+    "the",
+    "best",
+    "in",
+    "your",
+    "new",
+    "job"
+   ],
+   "answer": [
+    "We wish you all the best in your new job"
+   ],
+   "why": "Побажання людині з іменником: *wish* + людина + іменник — *wish you all the best*."
   }
  ]
 }

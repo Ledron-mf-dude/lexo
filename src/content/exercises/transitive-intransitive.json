@@ -1,0 +1,393 @@
+{
+ "questions": [
+  {
+   "id": "transitive-intransitive-1",
+   "type": "choice",
+   "q": "The accident ___ at about 3 a.m.",
+   "options": [
+    "was happened",
+    "happened",
+    "has been happened",
+    "was happening by"
+   ],
+   "answer": 1,
+   "why": "*happen* — неперехідне: додатка немає, тож і пасиву немає. Тільки актив: *happened*. *was happened* і *has been happened* — типова калька з «сталася»; *by* після неперехідного дієслова не ставлять."
+  },
+  {
+   "id": "transitive-intransitive-2",
+   "type": "choice",
+   "q": "We ___ the new budget for two hours.",
+   "options": [
+    "discussed about",
+    "talked",
+    "discussed on",
+    "discussed"
+   ],
+   "answer": 3,
+   "why": "*discuss* — перехідне: додаток стоїть одразу, без прийменника: *discussed the budget*. «Обговорювати про» — калька; прийменник потрібен після *talk*: *talked about the budget*."
+  },
+  {
+   "id": "transitive-intransitive-3",
+   "type": "choice",
+   "q": "My glasses ___ again. Have you seen them?",
+   "options": [
+    "have disappeared",
+    "have been disappeared",
+    "are disappeared",
+    "were disappearing by"
+   ],
+   "answer": 0,
+   "why": "*disappear* — неперехідне, пасиву не має: *have disappeared*. Усі варіанти з *be* + V3 — помилка, хоч українською й «зникли» звучить як те, що з ними щось зробили."
+  },
+  {
+   "id": "transitive-intransitive-4",
+   "type": "choice",
+   "q": "Petrol prices ___ by 10% since January.",
+   "options": [
+    "have raised",
+    "have been risen",
+    "have risen",
+    "are rose"
+   ],
+   "answer": 2,
+   "why": "Ціни зросли «самі» — неперехідне *rise (rose, risen)*: *have risen*. *raise* потребує додатка (*They have raised prices*); *have been risen* — пасиву в *rise* немає; *are rose* — неіснуюча форма."
+  },
+  {
+   "id": "transitive-intransitive-5",
+   "type": "choice",
+   "q": "The government has ___ the minimum wage.",
+   "options": [
+    "risen",
+    "raised",
+    "rose",
+    "been risen"
+   ],
+   "answer": 1,
+   "why": "Є додаток (*the minimum wage*) — потрібне перехідне *raise*: *has raised*. *rise* додатка не бере, тому *risen*, *rose* і *been risen* тут неможливі."
+  },
+  {
+   "id": "transitive-intransitive-6",
+   "type": "choice",
+   "q": "\"Did you like the concert?\" — \"Yes, I really ___.\"",
+   "options": [
+    "enjoyed",
+    "was enjoyed",
+    "enjoyed it",
+    "enjoyed me"
+   ],
+   "answer": 2,
+   "why": "*enjoy* — перехідне, додаток обов'язковий: *I enjoyed it.* Просто *I enjoyed* — незакінчене речення; *was enjoyed* — пасив («мною насолоджувалися»); *enjoyed me* — не той зворотний займенник і не той зміст."
+  },
+  {
+   "id": "transitive-intransitive-7",
+   "type": "choice",
+   "q": "She ___ the room quietly and sat at the back.",
+   "options": [
+    "entered into",
+    "entered to",
+    "entered in",
+    "entered"
+   ],
+   "answer": 3,
+   "why": "*enter* у значенні «увійти» — перехідне: *entered the room*, без прийменника. *enter into* вживають лише в переносному значенні (*enter into an agreement*)."
+  },
+  {
+   "id": "transitive-intransitive-8",
+   "type": "choice",
+   "q": "The door ___ and a tall man came in.",
+   "options": [
+    "opened",
+    "was opened itself",
+    "opened itself",
+    "has opened by"
+   ],
+   "answer": 0,
+   "why": "*open* — ергативне: «двері відчинилися» — актив без додатка: *The door opened.* Українське «-ся» не перекладається через *itself*; *by* без виконавця теж зайве."
+  },
+  {
+   "id": "transitive-intransitive-9",
+   "type": "choice",
+   "q": "This phone ___ really well in Asia.",
+   "options": [
+    "is sell",
+    "sells",
+    "sold by",
+    "is sold itself"
+   ],
+   "answer": 1,
+   "why": "Властивість товару передає активна форма з прислівником: *sells well* — «добре продається». *is sell* і *is sold itself* — неграматично; *sold by* — уламок пасиву без *be*."
+  },
+  {
+   "id": "transitive-intransitive-10",
+   "type": "choice",
+   "q": "He ___ on the sofa all afternoon yesterday.",
+   "options": [
+    "laid",
+    "lain",
+    "lay",
+    "lied"
+   ],
+   "answer": 2,
+   "why": "«Лежав» — неперехідне *lie (lay, lain)*; Past Simple — *lay*. *laid* — минуле від *lay* «класти» (потрібен додаток); *lain* — третя форма, без *had* не вживається; *lied* — «збрехав»."
+  },
+  {
+   "id": "transitive-intransitive-11",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The parcel has been arrived this morning.",
+    "The parcel was arrived this morning.",
+    "The parcel arrived itself this morning.",
+    "The parcel arrived this morning."
+   ],
+   "answer": 3,
+   "why": "*arrive* — неперехідне: тільки актив, без *be* + V3 і без *itself*: *The parcel arrived.* Якщо важливий виконавець — інше дієслово: *The parcel was delivered.*"
+  },
+  {
+   "id": "transitive-intransitive-12",
+   "type": "choice",
+   "q": "The vase ___ by the cat — I saw it happen.",
+   "options": [
+    "was broken",
+    "broke",
+    "has broke",
+    "broken"
+   ],
+   "answer": 0,
+   "why": "Названо виконавця через *by* — потрібен пасив: *was broken by the cat*. Неперехідне *The vase broke* виконавця не допускає; *has broke* і *broken* — неповні форми."
+  },
+  {
+   "id": "transitive-intransitive-13",
+   "type": "choice",
+   "q": "We finally ___ the top of the hill at noon.",
+   "options": [
+    "reached to",
+    "arrived",
+    "reached",
+    "got"
+   ],
+   "answer": 2,
+   "why": "*reach* — перехідне, без прийменника: *reached the top*. *arrive* і *get* — неперехідні й потребують прийменника: *arrived at the top*, *got to the top*; *reached to* — зайвий прийменник."
+  },
+  {
+   "id": "transitive-intransitive-14",
+   "type": "choice",
+   "q": "Dinosaurs ___ about 66 million years ago.",
+   "options": [
+    "were died out",
+    "died out",
+    "have been died",
+    "was died"
+   ],
+   "answer": 1,
+   "why": "*die (out)* — неперехідне: пасиву немає, тільки *died out*. «Вимерли» — це не «їх вимерли», тому *be* + *died* неможливе."
+  },
+  {
+   "id": "transitive-intransitive-15",
+   "type": "choice",
+   "q": "Could you ___ the table, please? Dinner's ready.",
+   "options": [
+    "lie",
+    "lain",
+    "laying",
+    "lay"
+   ],
+   "answer": 3,
+   "why": "Є додаток (*the table*) — перехідне *lay*: *lay the table* — «накрити на стіл». *lie* — неперехідне («лежати»); *lain* і *laying* після *could you* неможливі — потрібна початкова форма."
+  },
+  {
+   "id": "transitive-intransitive-16",
+   "type": "choice",
+   "q": "She ___ a small bakery in the city centre.",
+   "options": [
+    "runs",
+    "runs with",
+    "is run",
+    "runs to"
+   ],
+   "answer": 0,
+   "why": "*run* з додатком означає «керувати»: *runs a bakery*. Без додатка — «бігати». Прийменники *with* / *to* змінили б зміст, а *is run* — пасив («нею керують»)."
+  },
+  {
+   "id": "transitive-intransitive-17",
+   "type": "fill",
+   "q": "I'm waiting ___ the delivery.",
+   "answer": [
+    "for"
+   ],
+   "why": "*wait* — неперехідне: перед тим, на що чекаємо, потрібен прийменник *for*: *waiting for the delivery*. Українське «чекати доставку» — без прийменника, звідси помилка *waiting the delivery*."
+  },
+  {
+   "id": "transitive-intransitive-18",
+   "type": "fill",
+   "q": "The sun ___ (rise) at 5.40 yesterday.",
+   "answer": [
+    "rose"
+   ],
+   "why": "Сонце сходить «саме» — неперехідне *rise*, Past Simple — *rose*. *raised* — від *raise* «піднімати щось»."
+  },
+  {
+   "id": "transitive-intransitive-19",
+   "type": "fill",
+   "q": "She ___ (lay) the baby in the cot and switched off the light.",
+   "answer": [
+    "laid"
+   ],
+   "why": "Є додаток (*the baby*) — перехідне *lay* «класти»; його минула форма — *laid*. Не *lay*: це минуле від *lie* «лежати»."
+  },
+  {
+   "id": "transitive-intransitive-20",
+   "type": "fill",
+   "q": "The ice in my glass ___ (melt) completely before I finished my drink.",
+   "answer": [
+    "melted",
+    "had melted"
+   ],
+   "why": "*melt* — ергативне: лід розтанув «сам», тому актив без додатка: *melted* (або *had melted* — ще до того, як я допив). Пасив *was melted* означав би, що хтось його розтопив."
+  },
+  {
+   "id": "transitive-intransitive-21",
+   "type": "fill",
+   "q": "Many of these problems still ___ (exist) today.",
+   "answer": [
+    "exist"
+   ],
+   "why": "*exist* — неперехідне дієслово стану: тільки актив і без Continuous: *problems still exist*. Не *are existed* і не *are existing*."
+  },
+  {
+   "id": "transitive-intransitive-22",
+   "type": "fill",
+   "q": "He takes after his dad — he really ___ (resemble) him.",
+   "answer": [
+    "resembles"
+   ],
+   "why": "*resemble* — перехідне, додаток одразу після дієслова, без *to* чи *with*: *resembles him*. Це дієслово стану, тому Present Simple, а не *is resembling*."
+  },
+  {
+   "id": "transitive-intransitive-23",
+   "type": "fill",
+   "q": "She has never listened ___ my advice.",
+   "answer": [
+    "to"
+   ],
+   "why": "*listen* — неперехідне: перед додатком потрібен прийменник *to*: *listened to my advice*. «Слухати пораду» українською без прийменника, тому його часто гублять."
+  },
+  {
+   "id": "transitive-intransitive-24",
+   "type": "fill",
+   "q": "Unemployment ___ (increase) sharply last year.",
+   "answer": [
+    "increased"
+   ],
+   "why": "*increase* — ергативне: безробіття зросло «саме» — актив: *increased*. *was increased* означало б, що хтось навмисно його збільшив."
+  },
+  {
+   "id": "transitive-intransitive-25",
+   "type": "fill",
+   "q": "Thanks for a lovely evening — we really enjoyed ___.",
+   "answer": [
+    "ourselves",
+    "it"
+   ],
+   "why": "Після *enjoy* потрібен додаток: зворотний займенник *ourselves* («добре провели час») або *it* (вечір). Просто *we enjoyed* — незакінчене речення."
+  },
+  {
+   "id": "transitive-intransitive-26",
+   "type": "fill",
+   "q": "The ceremony ___ (take) place in the main hall yesterday.",
+   "answer": [
+    "took"
+   ],
+   "why": "*take place* — «відбуватися», неперехідний вираз: тільки актив — *took place*. Не *was taken place*."
+  },
+  {
+   "id": "transitive-intransitive-27",
+   "type": "order",
+   "words": [
+    "The",
+    "window",
+    "broke",
+    "during",
+    "the",
+    "storm"
+   ],
+   "answer": [
+    "The window broke during the storm",
+    "During the storm the window broke"
+   ],
+   "why": "*break* — ергативне: вікно розбилося «саме» — актив без додатка: *The window broke.*",
+   "hint": "Під час бурі розбилося вікно."
+  },
+  {
+   "id": "transitive-intransitive-28",
+   "type": "order",
+   "words": [
+    "We",
+    "discussed",
+    "the",
+    "problem",
+    "at",
+    "the",
+    "meeting"
+   ],
+   "answer": [
+    "We discussed the problem at the meeting",
+    "At the meeting we discussed the problem"
+   ],
+   "why": "*discuss* + додаток без прийменника: *discussed the problem*, не *discussed about*.",
+   "hint": "Ми обговорили проблему на зустрічі."
+  },
+  {
+   "id": "transitive-intransitive-29",
+   "type": "order",
+   "words": [
+    "Prices",
+    "have",
+    "risen",
+    "sharply",
+    "this",
+    "year"
+   ],
+   "answer": [
+    "Prices have risen sharply this year",
+    "This year prices have risen sharply",
+    "Prices have sharply risen this year"
+   ],
+   "why": "Неперехідне *rise* — актив Present Perfect: *have risen*, без *been*.",
+   "hint": "Цього року ціни різко зросли."
+  },
+  {
+   "id": "transitive-intransitive-30",
+   "type": "order",
+   "words": [
+    "The",
+    "door",
+    "opened",
+    "by",
+    "itself"
+   ],
+   "answer": [
+    "The door opened by itself"
+   ],
+   "why": "«Сама собою» — *by itself* після активного *opened*; без *by* (*opened itself*) не кажуть.",
+   "hint": "Двері відчинилися самі собою."
+  },
+  {
+   "id": "transitive-intransitive-31",
+   "type": "order",
+   "words": [
+    "Nothing",
+    "unusual",
+    "happened",
+    "last",
+    "night"
+   ],
+   "answer": [
+    "Nothing unusual happened last night",
+    "Last night nothing unusual happened"
+   ],
+   "why": "*happen* — тільки актив: *nothing unusual happened*, без *was*.",
+   "hint": "Учора вночі нічого незвичного не сталося."
+  }
+ ]
+}

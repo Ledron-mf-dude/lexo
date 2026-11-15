@@ -1,0 +1,225 @@
+{
+ "questions": [
+  {
+   "id": "farther-further-1",
+   "type": "choice",
+   "q": "For ___ information, call this number.",
+   "options": [
+    "farther",
+    "more far",
+    "farer",
+    "further"
+   ],
+   "answer": 3,
+   "why": "«Додаткова інформація» — тільки *further*. *farther* стосується лише відстані; *more far* і *farer* не існують."
+  },
+  {
+   "id": "farther-further-2",
+   "type": "choice",
+   "q": "The museum is closed until ___ notice.",
+   "options": [
+    "farther",
+    "far",
+    "further",
+    "more far"
+   ],
+   "answer": 2,
+   "why": "Сталий вираз *until further notice* — «до окремого повідомлення». Про відстань тут не йдеться, тому не *farther*."
+  },
+  {
+   "id": "farther-further-3",
+   "type": "choice",
+   "q": "Which is ___ from Kyiv — Lviv or Odesa?",
+   "options": [
+    "more far",
+    "farther",
+    "farer",
+    "farest"
+   ],
+   "answer": 1,
+   "why": "Порівнюємо відстань до двох міст — порівняльний ступінь *farther* (можна й *further*). Форм *more far*, *farer*, *farest* не існує."
+  },
+  {
+   "id": "farther-further-4",
+   "type": "choice",
+   "q": "Do you have any ___ questions before we finish?",
+   "options": [
+    "further",
+    "farther",
+    "more far",
+    "furthest"
+   ],
+   "answer": 0,
+   "why": "«Ще якісь, додаткові питання» — *further*. *farther* — лише про відстань."
+  },
+  {
+   "id": "farther-further-5",
+   "type": "choice",
+   "q": "Of the three villages, ours is the ___ from the sea.",
+   "options": [
+    "further",
+    "most far",
+    "farest",
+    "furthest"
+   ],
+   "answer": 3,
+   "why": "Після *the* й при порівнянні трьох — найвищий ступінь *furthest* (або *farthest*). *most far* і *farest* не існують."
+  },
+  {
+   "id": "farther-further-6",
+   "type": "choice",
+   "q": "I'm exhausted. I can't walk any ___.",
+   "options": [
+    "far",
+    "farest",
+    "further",
+    "more far"
+   ],
+   "answer": 2,
+   "why": "Після *any* потрібен порівняльний ступінь: *any further* — «далі ні кроку»."
+  },
+  {
+   "id": "farther-further-7",
+   "type": "choice",
+   "q": "The police decided not to investigate the case ___.",
+   "options": [
+    "farther",
+    "further",
+    "farthest",
+    "more far"
+   ],
+   "answer": 1,
+   "why": "«Далі, докладніше» (не про відстань) — тільки *further*."
+  },
+  {
+   "id": "farther-further-8",
+   "type": "choice",
+   "q": "It's not ___ to the station — about five minutes on foot.",
+   "options": [
+    "far",
+    "further",
+    "farther",
+    "furthest"
+   ],
+   "answer": 0,
+   "why": "Нічого не порівнюємо, заперечення — звичайний ступінь *far*: *It's not far*."
+  },
+  {
+   "id": "farther-further-9",
+   "type": "choice",
+   "q": "The rent is high. ___, the flat is a long way from the centre.",
+   "options": [
+    "Farther",
+    "Farthermore",
+    "Far",
+    "Furthermore"
+   ],
+   "answer": 3,
+   "why": "Слово-зв'язка «крім того» — *furthermore*. Слова *farthermore* не існує."
+  },
+  {
+   "id": "farther-further-10",
+   "type": "fill",
+   "q": "How ___ is it from here to the airport?",
+   "answer": [
+    "far"
+   ],
+   "why": "Питання про відстань — *How far…?*"
+  },
+  {
+   "id": "farther-further-11",
+   "type": "fill",
+   "q": "Let's not discuss this any ___ today.",
+   "answer": [
+    "further"
+   ],
+   "why": "«Далі, довше» про розмову — *any further*; *farther* тут не кажуть.",
+   "hint": "(far)"
+  },
+  {
+   "id": "farther-further-12",
+   "type": "fill",
+   "q": "We live much ___ from the centre than we used to.",
+   "answer": [
+    "further",
+    "farther"
+   ],
+   "why": "Відстань, порівняльний ступінь після *much* — *further* або *farther*.",
+   "hint": "(far)"
+  },
+  {
+   "id": "farther-further-13",
+   "type": "fill",
+   "q": "This is the ___ I've ever been from home.",
+   "answer": [
+    "furthest",
+    "farthest"
+   ],
+   "why": "Найвищий ступінь після *the* — *furthest* або *farthest*.",
+   "hint": "(far)"
+  },
+  {
+   "id": "farther-further-14",
+   "type": "fill",
+   "q": "After school she went into ___ education and trained as a nurse.",
+   "answer": [
+    "further"
+   ],
+   "why": "*further education* (BrE) — навчання після школи.",
+   "hint": "(far)"
+  },
+  {
+   "id": "farther-further-15",
+   "type": "order",
+   "words": [
+    "The",
+    "hotel",
+    "was",
+    "further",
+    "from",
+    "the",
+    "beach",
+    "than",
+    "we",
+    "expected"
+   ],
+   "answer": [
+    "The hotel was further from the beach than we expected"
+   ],
+   "why": "Порівняння відстані: *further from … than*."
+  },
+  {
+   "id": "farther-further-16",
+   "type": "order",
+   "words": [
+    "Please",
+    "contact",
+    "us",
+    "for",
+    "further",
+    "details"
+   ],
+   "answer": [
+    "Please contact us for further details"
+   ],
+   "why": "«Додаткові подробиці» — *further details*."
+  },
+  {
+   "id": "farther-further-17",
+   "type": "order",
+   "words": [
+    "I",
+    "cannot",
+    "walk",
+    "any",
+    "further",
+    "today"
+   ],
+   "answer": [
+    "I cannot walk any further today",
+    "Today I cannot walk any further"
+   ],
+   "why": "*any further* — «далі» після заперечення."
+  }
+ ]
+}

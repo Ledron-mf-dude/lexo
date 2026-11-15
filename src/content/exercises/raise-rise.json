@@ -121,7 +121,8 @@
     "raise",
     "increase"
    ],
-   "why": "Підвищити щось — *raise the rent* (також *increase*)."
+   "why": "Підвищити щось (додаток *the rent*) — *raise the rent* (також *increase*). *rise* додатка не має: *the rent rises* сама.",
+   "hint": "(підвищити)"
   },
   {
    "id": "raise-rise-11",
@@ -129,9 +130,11 @@
    "q": "I asked my boss for a pay ___.",
    "answer": [
     "rise",
-    "raise"
+    "raise",
+    "increase"
    ],
-   "why": "Підвищення зарплати — британське *a pay rise* (американське *a raise*)."
+   "why": "Підвищення зарплати — британське *a pay rise*, американське *a (pay) raise*; нейтрально — *a pay increase*.",
+   "hint": "(підвищення)"
   },
   {
    "id": "raise-rise-12",
@@ -149,6 +152,109 @@
     "The temperature has risen to thirty degrees"
    ],
    "why": "Температура піднялася сама — *has risen*."
+  },
+  {
+   "id": "raise-rise-13",
+   "type": "choice",
+   "q": "Several questions were ___ at the meeting about the new schedule.",
+   "options": [
+    "risen",
+    "raised",
+    "arisen",
+    "rose"
+   ],
+   "answer": 1,
+   "why": "*raise a question* — «порушити питання»; у пасиві *questions were raised*. *rise* і *arise* не мають додатка, тому пасиву не утворюють: *were risen*, *were arisen* — помилки; *rose* — не третя форма."
+  },
+  {
+   "id": "raise-rise-14",
+   "type": "choice",
+   "q": "Bread dough ___ faster in a warm kitchen.",
+   "options": [
+    "raises",
+    "arises",
+    "rises",
+    "is raised"
+   ],
+   "answer": 2,
+   "why": "Тісто піднімається саме, додатка немає — *rises*. *raises* потребує додатка (піднімає що?); *arises* — «виникає» про проблеми й нагоди; *is raised* означало б, що його хтось піднімає."
+  },
+  {
+   "id": "raise-rise-15",
+   "type": "choice",
+   "q": "There has been a sharp ___ in rents this year.",
+   "options": [
+    "raise",
+    "arise",
+    "risen",
+    "rise"
+   ],
+   "answer": 3,
+   "why": "Іменник «зростання» — *a rise in* + іменник. Іменник *a raise* — це лише підвищення зарплати (AmE); *arise* і *risen* — дієслівні форми, після *a sharp* потрібен іменник."
+  },
+  {
+   "id": "raise-rise-16",
+   "type": "fill",
+   "q": "A new problem has ___ (arise) with the booking system.",
+   "answer": [
+    "arisen"
+   ],
+   "why": "«Виникати» про проблему — *arise – arose – arisen*; після *has* потрібна третя форма: *has arisen*."
+  },
+  {
+   "id": "raise-rise-17",
+   "type": "fill",
+   "q": "House prices have ___ (rise) by ten per cent since January.",
+   "answer": [
+    "risen"
+   ],
+   "why": "Ціни зросли самі, додатка немає — *rise – rose – risen*; після *have* третя форма *risen*, не *rose* і не *raised*."
+  },
+  {
+   "id": "raise-rise-18",
+   "type": "fill",
+   "q": "After her husband died, she ___ (raise) three children on her own.",
+   "answer": [
+    "raised"
+   ],
+   "why": "*raise children* — «виховувати, ростити»; дієслово правильне: *raise – raised – raised*."
+  },
+  {
+   "id": "raise-rise-19",
+   "type": "order",
+   "words": [
+    "Everyone",
+    "rose",
+    "when",
+    "the",
+    "judge",
+    "entered",
+    "the",
+    "room"
+   ],
+   "answer": [
+    "Everyone rose when the judge entered the room",
+    "When the judge entered the room, everyone rose"
+   ],
+   "why": "*rise* у формальному стилі — «підвестися»; люди підвелися самі, додатка немає, минулий час — *rose*."
+  },
+  {
+   "id": "raise-rise-20",
+   "type": "order",
+   "words": [
+    "They",
+    "raised",
+    "over",
+    "a",
+    "thousand",
+    "pounds",
+    "for",
+    "charity"
+   ],
+   "answer": [
+    "They raised over a thousand pounds for charity"
+   ],
+   "why": "*raise money* — «зібрати гроші»: є додаток (*over a thousand pounds*), тому *raised*, а не *rose*."
   }
  ]
 }

@@ -57,13 +57,13 @@
    "type": "choice",
    "q": "She is poor, ___ she is happy.",
    "options": [
-    "and",
+    "or",
     "so",
     "but",
     "because"
    ],
    "answer": 2,
-   "why": "*but* — протиставлення: бідна, але щаслива. *and* не передає контрасту між «бідна» і «щаслива»; *so* — наслідок (бідна, тому щаслива — нелогічно); *because* — причина."
+   "why": "*but* — протиставлення: бідна, але щаслива. *or* дає вибір, а тут обидва факти правдиві; *so* — наслідок (бідна, тому щаслива — нелогічно); *because* — причина."
   },
   {
    "id": "conjunctions-6",
@@ -76,7 +76,7 @@
     "Not"
    ],
    "answer": 0,
-   "why": "*Neither … nor* — «ні … ні»: *Neither Tom nor Anna came.* Дієслово ствердне."
+   "why": "*Neither … nor* — «ні … ні»: *Neither Tom nor Anna came.* Дієслово ствердне. *Either* поєднується з *or*, *Both* — з *and*, а *Not … nor* на початку так не вживають."
   },
   {
    "id": "conjunctions-7",
@@ -112,7 +112,8 @@
     "but",
     "yet"
    ],
-   "why": "Протиставлення — *but* (або *yet*): дзвонила, але вона не відповіла."
+   "why": "Протиставлення — *but* (або *yet*): дзвонила, але вона не відповіла. Перед *but* між двома реченнями — кома.",
+   "hint": "(але)"
   },
   {
    "id": "conjunctions-10",
@@ -141,7 +142,7 @@
    "answer": [
     "Both"
    ],
-   "why": "*Both … and* — «і … і»: *Both my brother and my sister are doctors.*"
+   "why": "*Both … and* — «і … і»: *Both my brother and my sister are doctors.* Після пари з *both* дієслово в множині (*are*)."
   },
   {
    "id": "conjunctions-13",
@@ -163,7 +164,7 @@
     "or"
    ],
    "answer": 0,
-   "why": "Не снідав — це причина голоду, тому *because*. *so* вводив би наслідок."
+   "why": "Не снідав — це причина голоду, тому *because*. *so* вводив би наслідок (голодний, тому не снідав — нелогічно); *but* — протиставлення, *or* — вибір."
   },
   {
    "id": "conjunctions-15",
@@ -176,7 +177,7 @@
     "although"
    ],
    "answer": 0,
-   "why": "Перед іменником (*the snow*) — *because of*. *because* вимагає підрядного речення з дієсловом."
+   "why": "Перед іменником (*the snow*) — *because of*. *because* вимагає речення з дієсловом (*because it snowed*); *so* вводить наслідок-речення; *although* теж потребує речення."
   },
   {
    "id": "conjunctions-16",
@@ -189,7 +190,7 @@
     "Not"
    ],
    "answer": 0,
-   "why": "*Neither … nor*: *Neither Anna nor her husband eats meat.*"
+   "why": "*Neither … nor* — «ні … ні»: *Neither Anna nor her husband eats meat.* Дієслово ствердне (*eats*), бо заперечення вже є в *neither*. *Either* потребує *or*, *Both* — *and*."
   },
   {
    "id": "conjunctions-17",
@@ -202,7 +203,7 @@
     "or"
    ],
    "answer": 0,
-   "why": "*either … or* — один із двох варіантів: *either by card or in cash*."
+   "why": "*either … or* — один із двох варіантів: *either by card or in cash*. *neither* поєднується з *nor* і означає «ні … ні»; *both* — з *and*; два *or* поспіль не кажуть."
   },
   {
    "id": "conjunctions-18",
@@ -273,7 +274,7 @@
     "neither"
    ],
    "answer": 1,
-   "why": "У запереченні «теж не» — *either* в кінці: *my sister doesn't either*. *too* і *also* — для ствердження."
+   "why": "У запереченні «теж не» — *either* в кінці: *my sister doesn't either*. *too* і *also* — для ствердження; *neither* стоїть на початку (*Neither does my sister*), а після *doesn't* дало б подвійне заперечення."
   },
   {
    "id": "conjunctions-22",
@@ -286,7 +287,7 @@
     "Also"
    ],
    "answer": 1,
-   "why": "*Apart from* (крім того, що) + іменник: *Apart from English, she speaks…* *Besides of* — помилка (правильно *Besides*)."
+   "why": "*Apart from* (крім) + іменник: *Apart from English, she speaks…* *Besides of* — помилка (правильно *Besides* без *of*); *As well* стоїть у кінці речення; *Also* не вживається перед іменником у значенні «крім»."
   },
   {
    "id": "conjunctions-23",
@@ -296,6 +297,189 @@
     "as"
    ],
    "why": "*as well as* — «так само як і»: *the guitar as well as the piano*."
+  },
+  {
+   "id": "conjunctions-24",
+   "type": "choice",
+   "q": "I don't like tea ___ coffee. I only drink water.",
+   "options": [
+    "and",
+    "but",
+    "or",
+    "so"
+   ],
+   "answer": 2,
+   "why": "Після заперечення «ні те, ні те» — *or*: *I don't like tea or coffee.* *and* тут звучало б як «чай разом із кавою»; *but* і *so* з'єднують речення, а не два іменники."
+  },
+  {
+   "id": "conjunctions-25",
+   "type": "choice",
+   "q": "She opened the door ___ went in.",
+   "options": [
+    "but",
+    "or",
+    "because",
+    "and"
+   ],
+   "answer": 3,
+   "why": "Дві дії однієї людини одна за одною з'єднує *and*; підмет *she* вдруге не повторюємо. *but* — протиставлення, *or* — вибір, а після *because* потрібен підмет (*because she…*)."
+  },
+  {
+   "id": "conjunctions-26",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "I like both tea or coffee.",
+    "I like either tea and coffee.",
+    "I like both tea and coffee.",
+    "I like and tea and coffee."
+   ],
+   "answer": 2,
+   "why": "Пари сталі: *both … and*, *either … or*. *both … or* і *either … and* — переплутані пари, а подвійне *and … and* — калька з «і чай, і каву»."
+  },
+  {
+   "id": "conjunctions-27",
+   "type": "choice",
+   "q": "It's my birthday today, ___ I'm having a party.",
+   "options": [
+    "because",
+    "but",
+    "so",
+    "or"
+   ],
+   "answer": 2,
+   "why": "*so* вводить наслідок: день народження → тому вечірка. *because* вводив би причину (день народження, бо вечірка — навпаки); *but* — протиставлення, *or* — вибір."
+  },
+  {
+   "id": "conjunctions-28",
+   "type": "choice",
+   "q": "She can sing, and she can dance ___.",
+   "options": [
+    "either",
+    "as well as",
+    "neither",
+    "too"
+   ],
+   "answer": 3,
+   "why": "«Теж» у кінці ствердного речення — *too* (або *as well*). *either* — лише в запереченні (*she can't dance either*); після *as well as* має йти ще одне слово; *neither* означає «також не»."
+  },
+  {
+   "id": "conjunctions-29",
+   "type": "fill",
+   "q": "First we had dinner. ___ we watched a film.",
+   "answer": [
+    "Then",
+    "Next",
+    "Afterwards",
+    "Later"
+   ],
+   "why": "Наступну подію в розповіді вводить *Then* — «потім». Підходять і *Next*, *Afterwards*, *Later*.",
+   "hint": "(потім)"
+  },
+  {
+   "id": "conjunctions-30",
+   "type": "fill",
+   "q": "I'd like to go out, ___ I have too much homework.",
+   "answer": [
+    "but",
+    "yet"
+   ],
+   "why": "Хочу, але не можу — протиставлення: *but*. Перед *but* між двома реченнями ставимо кому.",
+   "hint": "(але)"
+  },
+  {
+   "id": "conjunctions-31",
+   "type": "fill",
+   "q": "Neither my mum ___ my dad speaks English.",
+   "answer": [
+    "nor"
+   ],
+   "why": "Пара *neither … nor* — «ні … ні». З *neither* не вживають *or*; дієслово після пари ствердне: *speaks*."
+  },
+  {
+   "id": "conjunctions-32",
+   "type": "fill",
+   "q": "We didn't go to the beach because ___ the rain.",
+   "answer": [
+    "of"
+   ],
+   "why": "Перед іменником (*the rain*) — *because of*. Саме *because* вимагає речення з дієсловом: *because it was raining*."
+  },
+  {
+   "id": "conjunctions-33",
+   "type": "order",
+   "words": [
+    "We",
+    "can",
+    "walk",
+    "or",
+    "take",
+    "the",
+    "bus"
+   ],
+   "answer": [
+    "We can walk or take the bus",
+    "We can take the bus or walk"
+   ],
+   "why": "*or* — вибір між двома діями; *can* удруге не повторюємо.",
+   "hint": "Ми можемо піти пішки або поїхати автобусом."
+  },
+  {
+   "id": "conjunctions-34",
+   "type": "order",
+   "words": [
+    "I",
+    "like",
+    "cats",
+    "but",
+    "my",
+    "sister",
+    "likes",
+    "dogs"
+   ],
+   "answer": [
+    "I like cats but my sister likes dogs",
+    "My sister likes dogs but I like cats"
+   ],
+   "why": "*but* стоїть між двома реченнями й протиставляє їх; на письмі перед ним кома.",
+   "hint": "Я люблю котів, а моя сестра — собак."
+  },
+  {
+   "id": "conjunctions-35",
+   "type": "order",
+   "words": [
+    "Neither",
+    "Tom",
+    "nor",
+    "Anna",
+    "speaks",
+    "French"
+   ],
+   "answer": [
+    "Neither Tom nor Anna speaks French",
+    "Neither Anna nor Tom speaks French"
+   ],
+   "why": "*Neither … nor* — «ні … ні». Дієслово ствердне (*speaks*): заперечення вже є в *neither*.",
+   "hint": "Ні Том, ні Анна не розмовляють французькою."
+  },
+  {
+   "id": "conjunctions-36",
+   "type": "order",
+   "words": [
+    "He",
+    "does",
+    "not",
+    "eat",
+    "meat",
+    "or",
+    "fish"
+   ],
+   "answer": [
+    "He does not eat meat or fish",
+    "He does not eat fish or meat"
+   ],
+   "why": "Після заперечення два іменники з'єднує *or*: «не їсть ні м'яса, ні риби».",
+   "hint": "Він не їсть ні м'яса, ні риби."
   }
  ]
 }

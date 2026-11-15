@@ -148,6 +148,103 @@
     "She cycles to work instead of driving"
    ],
    "why": "*instead of* + *-ing* може стояти на початку або в кінці речення."
+  },
+  {
+   "id": "instead-instead-of-13",
+   "type": "choice",
+   "q": "She didn't reply to my email. ___, she called me.",
+   "options": [
+    "Instead of",
+    "Instead",
+    "Rather than",
+    "In spite"
+   ],
+   "answer": 1,
+   "why": "Те, що замінили (відповідь на лист), уже назване — *Instead* окремо, з комою. *Instead of* і *Rather than* потребують продовження; *In spite* без *of* не вживають, та й зміст інший."
+  },
+  {
+   "id": "instead-instead-of-14",
+   "type": "choice",
+   "q": "Why don't you call him instead of ___ another message?",
+   "options": [
+    "send",
+    "to send",
+    "sending",
+    "sent"
+   ],
+   "answer": 2,
+   "why": "Після *instead of* дієслово лише з *-ing*: *instead of sending*. Початкова форма, *to*-інфінітив і минула форма після прийменника *of* неможливі."
+  },
+  {
+   "id": "instead-instead-of-15",
+   "type": "choice",
+   "q": "He decided to repair his old laptop rather than ___ a new one.",
+   "options": [
+    "bought",
+    "to buying",
+    "buys",
+    "buy"
+   ],
+   "answer": 3,
+   "why": "Після *rather than* можлива початкова форма, паралельна до *repair*: *rather than buy*. *bought* і *buys* — особові форми; *to buying* — неграматично."
+  },
+  {
+   "id": "instead-instead-of-16",
+   "type": "fill",
+   "q": "___ of sugar, I put honey in my tea.",
+   "answer": [
+    "Instead"
+   ],
+   "why": "Перед іменником — *Instead of sugar*: «замість цукру»."
+  },
+  {
+   "id": "instead-instead-of-17",
+   "type": "fill",
+   "q": "She prefers to take the stairs rather ___ wait for the lift.",
+   "answer": [
+    "than"
+   ],
+   "why": "*rather than* + початкова форма: *rather than wait* — близьке до *instead of waiting*."
+  },
+  {
+   "id": "instead-instead-of-18",
+   "type": "order",
+   "words": [
+    "We",
+    "stayed",
+    "at",
+    "home",
+    "instead",
+    "of",
+    "going",
+    "to",
+    "the",
+    "cinema"
+   ],
+   "answer": [
+    "We stayed at home instead of going to the cinema",
+    "Instead of going to the cinema we stayed at home"
+   ],
+   "why": "*instead of* + *-ing*; ця частина може стояти в кінці або на початку."
+  },
+  {
+   "id": "instead-instead-of-19",
+   "type": "order",
+   "words": [
+    "There",
+    "was",
+    "no",
+    "bread",
+    "so",
+    "I",
+    "had",
+    "rice",
+    "instead"
+   ],
+   "answer": [
+    "There was no bread so I had rice instead"
+   ],
+   "why": "Те, що замінили (хліб), уже назване — *instead* окремо в кінці, без *of*."
   }
  ]
 }

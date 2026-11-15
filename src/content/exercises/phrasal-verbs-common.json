@@ -5,12 +5,12 @@
    "type": "choice",
    "q": "give up means:",
    "options": [
-    "start",
     "stop / quit",
+    "start",
     "wait",
     "continue"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*give up* — кинути (звичку) або здатися. «Почати» — *take up*; «чекати» — *wait*; «продовжувати» — *carry on*."
   },
   {
@@ -18,12 +18,12 @@
    "type": "choice",
    "q": "find out means:",
    "options": [
-    "discover",
     "lose",
+    "discover",
     "hide",
     "forget"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*find out* — дізнатися. «Загубити» — *lose*; «сховати» — *hide*; «забути» — *forget*."
   },
   {
@@ -32,11 +32,11 @@
    "q": "look after means:",
    "options": [
     "search",
-    "take care of",
     "watch TV",
+    "take care of",
     "admire"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*look after* — доглядати. «Шукати» — *look for*; «дивитися телевізор» — *watch*; «захоплюватися» — *look up to*."
   },
   {
@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "put off means:",
    "options": [
-    "postpone",
+    "throw",
     "dress",
     "repair",
-    "throw"
+    "postpone"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*put off* — відкласти на потім. «Одягнути» — *put on*; «полагодити» — *fix*; «викинути» — *throw away*."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "get along with means:",
    "options": [
-    "have a good relationship",
     "get in the car",
+    "have a good relationship",
     "leave",
     "argue"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*get along with* — ладнати. «Сісти в машину» — *get in*; «піти» — *leave*; «сперечатися» — *argue*."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "come up with (an idea) means:",
    "options": [
-    "think of",
-    "arrive with",
     "hide",
+    "arrive with",
+    "think of",
     "refuse"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*come up with* — придумати (ідею). «Прийти з чимось» — *come with*; «сховати» — *hide*; «відмовити» — *refuse*."
   },
   {
@@ -96,12 +96,12 @@
    "type": "choice",
    "q": "run out of means:",
    "options": [
-    "have none left",
+    "exit",
     "run away",
     "run fast",
-    "exit"
+    "have none left"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*run out of* — закінчитися, вичерпатися. «Втекти» — *run away*; «бігти швидко» — *run fast*; «вийти» — *exit*."
   },
   {
@@ -122,12 +122,12 @@
    "type": "choice",
    "q": "carry on means:",
    "options": [
-    "continue",
     "carry a bag",
+    "continue",
     "stop",
     "cancel"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*carry on* — продовжувати. «Нести сумку» — буквальне *carry*; «зупинитися» — *stop*; «скасувати» — *cancel*."
   },
   {
@@ -137,7 +137,7 @@
    "answer": [
     "out"
    ],
-   "why": "*find out* — дізнатися."
+   "why": "*Find out* — дізнатися (факт, новину): *I found out that the shop was closed.*"
   },
   {
    "id": "phrasal-verbs-common-12",
@@ -146,7 +146,7 @@
    "answer": [
     "up"
    ],
-   "why": "*give up* — здаватися."
+   "why": "*Give up* — здаватися, кинути спроби. Неперехідне в цьому значенні: *Don't give up!*"
   },
   {
    "id": "phrasal-verbs-common-13",
@@ -155,7 +155,7 @@
    "answer": [
     "off"
    ],
-   "why": "*call off* — скасувати."
+   "why": "*Call off* — скасувати (подію): *called off the match*. Роздільне: можна *called the match off*."
   },
   {
    "id": "phrasal-verbs-common-14",
@@ -164,7 +164,7 @@
    "answer": [
     "up"
    ],
-   "why": "*grow up* — вирости."
+   "why": "*Grow up* — вирости, подорослішати: *She grew up in a small village.* Неперехідне."
   },
   {
    "id": "phrasal-verbs-common-15",
@@ -173,7 +173,7 @@
    "answer": [
     "out"
    ],
-   "why": "*sort out* — розібратися, владнати."
+   "why": "*Sort out* — розібратися, владнати проблему. Роздільне: *sort this problem out* / *sort out this problem*."
   },
   {
    "id": "phrasal-verbs-common-16",
@@ -183,19 +183,19 @@
     "across",
     "upon"
    ],
-   "why": "*come across* — натрапити (*come upon* — книжне)."
+   "why": "*Come across* — випадково натрапити (*come upon* — книжне). Нероздільне: *came across an old photo*."
   },
   {
    "id": "phrasal-verbs-common-17",
    "type": "choice",
    "q": "I took ___ tennis last year.",
    "options": [
-    "up",
-    "off",
     "on",
+    "off",
+    "up",
     "in"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*take up* — почати займатися (хобі, спорт). *take off* — зняти, злетіти; *take on* — узяти на себе; *take in* — обдурити, засвоїти."
   },
   {
@@ -203,12 +203,12 @@
    "type": "choice",
    "q": "Can I try these jeans ___?",
    "options": [
-    "on",
+    "off",
     "in",
     "up",
-    "off"
+    "on"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*try on* — приміряти одяг. *try in*, *try up* — так не кажуть; *try off* — неіснуюче поєднання."
   },
   {
@@ -229,12 +229,12 @@
    "type": "choice",
    "q": "I get ___ well with my neighbours.",
    "options": [
-    "on",
     "off",
+    "on",
     "up",
     "in"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*get on (well) with* — ладнати. *get off* — вийти з транспорту; *get up* — вставати; *get in* — сісти в машину."
   },
   {
@@ -250,7 +250,7 @@
    "answer": [
     "I get up at seven"
    ],
-   "why": "*get up* — вставати.",
+   "why": "*Get up* — вставати з ліжка. Неперехідне; обставина часу стоїть після частки.",
    "hint": "Я встаю о сьомій."
   },
   {
@@ -267,7 +267,7 @@
     "They broke up last year",
     "Last year they broke up"
    ],
-   "why": "*break up* — розійтися.",
+   "why": "*Break up* — розійтися (про пару). Неперехідне; обставина часу — в кінці або на початку.",
    "hint": "Вони розійшлися минулого року."
   },
   {
@@ -292,12 +292,12 @@
    "type": "choice",
    "q": "We ___ at 6 am to avoid the traffic.",
    "options": [
-    "set off",
-    "set up",
     "put off",
+    "set up",
+    "set off",
     "got off"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*set off* — вирушити в дорогу. *set up* — заснувати, *put off* — відкласти."
   },
   {
@@ -306,11 +306,11 @@
    "q": "It ___ that the restaurant was closed.",
    "options": [
     "turned up",
-    "turned out",
+    "went out",
     "found out",
-    "went out"
+    "turned out"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*It turned out that…* — виявилося, що… *turned up* — з'явився; *found out* — потребує підмета-людини (*We found out that…*); *went out* — вийшов."
   },
   {
@@ -320,7 +320,148 @@
    "answer": [
     "off"
    ],
-   "why": "*see somebody off* — проводжати."
+   "why": "*See somebody off* — проводжати (на вокзалі, в аеропорту). Додаток завжди між *see* і *off*."
+  },
+  {
+   "id": "phrasal-verbs-common-27",
+   "type": "choice",
+   "q": "Could you ___ my dog while I'm on holiday?",
+   "options": [
+    "look for",
+    "look after",
+    "look up",
+    "look into"
+   ],
+   "answer": 1,
+   "why": "*Look after* — доглядати. *Look for* — шукати, *look up* — знайти в довіднику, *look into* — розслідувати."
+  },
+  {
+   "id": "phrasal-verbs-common-28",
+   "type": "choice",
+   "q": "He's trying to ___ smoking.",
+   "options": [
+    "give up",
+    "take up",
+    "put up",
+    "set up"
+   ],
+   "answer": 0,
+   "why": "*Give up* + *-ing* — кинути звичку. *Take up* означає навпаки «почати займатися»."
+  },
+  {
+   "id": "phrasal-verbs-common-29",
+   "type": "choice",
+   "q": "Don't forget to ___ the form before you send it.",
+   "options": [
+    "fill up",
+    "fill on",
+    "fill in",
+    "fill into"
+   ],
+   "answer": 2,
+   "why": "*Fill in* (AmE *fill out*) — заповнити форму, анкету. *Fill up* — наповнити до країв (бак, склянку)."
+  },
+  {
+   "id": "phrasal-verbs-common-30",
+   "type": "choice",
+   "q": "We ___ at a lovely hotel near the sea.",
+   "options": [
+    "checked out",
+    "checked on",
+    "checked off",
+    "checked in"
+   ],
+   "answer": 3,
+   "why": "*Check in (at a hotel)* — зареєструватися, поселитися. *Check out* — виписатися з готелю."
+  },
+  {
+   "id": "phrasal-verbs-common-31",
+   "type": "choice",
+   "q": "My friend promised to come, but she never ___.",
+   "options": [
+    "turned out",
+    "turned up",
+    "turned down",
+    "turned off"
+   ],
+   "answer": 1,
+   "why": "*Turn up* — з'явитися, прийти. *Turn out* — виявитися, *turn down* — відхилити, *turn off* — вимкнути."
+  },
+  {
+   "id": "phrasal-verbs-common-32",
+   "type": "choice",
+   "q": "Could you ___ me ___ at the station? I don't have a car.",
+   "options": [
+    "pick / up",
+    "take / up",
+    "get / up",
+    "bring / up"
+   ],
+   "answer": 0,
+   "why": "*Pick somebody up* — заїхати за кимось, забрати. *Bring up* — виховувати, *take up* — почати займатися."
+  },
+  {
+   "id": "phrasal-verbs-common-33",
+   "type": "fill",
+   "q": "I'm going to ___ out tonight with my friends.",
+   "answer": [
+    "go"
+   ],
+   "why": "*Go out* — піти розважитися (у кафе, кіно).",
+   "hint": "(піти розважитися)"
+  },
+  {
+   "id": "phrasal-verbs-common-34",
+   "type": "fill",
+   "q": "Can you help me to work ___ this maths problem?",
+   "answer": [
+    "out"
+   ],
+   "why": "*Work out* — розв'язати, з'ясувати: *work out a problem*."
+  },
+  {
+   "id": "phrasal-verbs-common-35",
+   "type": "fill",
+   "q": "She went to Spain to look ___ new places to visit.",
+   "answer": [
+    "for"
+   ],
+   "why": "*Look for* — шукати: *look for new places*."
+  },
+  {
+   "id": "phrasal-verbs-common-36",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "looking",
+    "forward",
+    "to",
+    "the",
+    "holidays"
+   ],
+   "answer": [
+    "I am looking forward to the holidays"
+   ],
+   "why": "*Look forward to* + іменник: тричастинне, додаток після *to*.",
+   "hint": "Я з нетерпінням чекаю на канікули."
+  },
+  {
+   "id": "phrasal-verbs-common-37",
+   "type": "order",
+   "words": [
+    "Please",
+    "turn",
+    "the",
+    "music",
+    "down"
+   ],
+   "answer": [
+    "Please turn the music down",
+    "Please turn down the music"
+   ],
+   "why": "*Turn down* роздільне: іменник може стояти всередині або після частки.",
+   "hint": "Будь ласка, зроби музику тихіше."
   }
  ]
 }

@@ -110,9 +110,11 @@
    "q": "I hurt my back ___ I was playing tennis.",
    "answer": [
     "while",
-    "when"
+    "when",
+    "as",
+    "whilst"
    ],
-   "why": "Час, «поки» — *while* (також *when*)."
+   "why": "Час, «поки» — *while* (також *when*, *as*, книжне *whilst*). *whereas* неможливе: воно не означає часу."
   },
   {
    "id": "whereas-while-10",
@@ -120,9 +122,11 @@
    "q": "Cats are independent, ___ dogs need a lot of attention.",
    "answer": [
     "whereas",
-    "while"
+    "while",
+    "whilst"
    ],
-   "why": "Протиставлення — *whereas* або *while*."
+   "why": "Протиставлення двох фактів про різних тварин, «тоді як» — *whereas* або *while* (книжне *whilst*).",
+   "hint": "(тоді як)"
   },
   {
    "id": "whereas-while-11",
@@ -130,9 +134,11 @@
    "q": "___ I was waiting, I read a magazine.",
    "answer": [
     "While",
-    "As"
+    "As",
+    "When",
+    "Whilst"
    ],
-   "why": "Одночасно — *While* (також *As*)."
+   "why": "Дві дії одночасно, «поки» — *While* (також *As*, *When*, книжне *Whilst*). *Whereas* неможливе: воно не означає часу."
   },
   {
    "id": "whereas-while-12",
@@ -150,9 +156,121 @@
    ],
    "answer": [
     "My sister is tall whereas I am quite short",
-    "My sister is tall, whereas I am quite short"
+    "My sister is tall, whereas I am quite short",
+    "Whereas my sister is tall, I am quite short",
+    "I am quite short, whereas my sister is tall",
+    "Whereas I am quite short, my sister is tall"
    ],
    "why": "Протиставлення двох людей — *whereas*."
+  },
+  {
+   "id": "whereas-while-13",
+   "type": "choice",
+   "q": "___ the meeting, nobody mentioned the budget at all.",
+   "options": [
+    "While",
+    "Whereas",
+    "During",
+    "Meanwhile"
+   ],
+   "answer": 2,
+   "why": "Далі йде іменник (*the meeting*), а не речення, — потрібен прийменник *During*. *While* і *Whereas* — сполучники, після них має бути підмет і присудок; *Meanwhile* іменника не приєднує."
+  },
+  {
+   "id": "whereas-while-14",
+   "type": "choice",
+   "q": "Mum was cooking dinner. ___, Dad was setting the table.",
+   "options": [
+    "While",
+    "Meanwhile",
+    "Whereas",
+    "During"
+   ],
+   "answer": 1,
+   "why": "Нове речення починає прислівник «тим часом» — *Meanwhile*, після нього кома. *While* і *Whereas* з'єднують дві частини одного речення й не стоять окремо перед комою; *During* потребує іменника."
+  },
+  {
+   "id": "whereas-while-15",
+   "type": "choice",
+   "q": "___ the film has some funny moments, it's far too long.",
+   "options": [
+    "During",
+    "Meanwhile",
+    "Whereas",
+    "While"
+   ],
+   "answer": 3,
+   "why": "Поступка «хоча» про ту саму річ — *While* на початку речення. *Whereas* протиставляє дві різні речі, а не визнає факт про одну; *During* стоїть перед іменником; *Meanwhile* — не сполучник."
+  },
+  {
+   "id": "whereas-while-16",
+   "type": "fill",
+   "q": "The children played in the garden ___ their parents were talking in the kitchen.",
+   "answer": [
+    "while",
+    "whilst",
+    "as"
+   ],
+   "why": "Дві дії тривають одночасно, «поки» — *while* (книжне *whilst*, також *as*). *whereas* часу не означає.",
+   "hint": "(поки)"
+  },
+  {
+   "id": "whereas-while-17",
+   "type": "fill",
+   "q": "Some people relax by reading, ___ others prefer to do sport.",
+   "answer": [
+    "whereas",
+    "while",
+    "whilst"
+   ],
+   "why": "Протиставлення двох груп людей, «тоді як» — *whereas* або *while* (книжне *whilst*).",
+   "hint": "(тоді як)"
+  },
+  {
+   "id": "whereas-while-18",
+   "type": "fill",
+   "q": "I was so tired that I fell asleep ___ the lecture.",
+   "answer": [
+    "during"
+   ],
+   "why": "Перед іменником (*the lecture*) — прийменник *during*. *while* потребує речення або *-ing*: *while I was listening*, *while listening*.",
+   "hint": "(during / while)"
+  },
+  {
+   "id": "whereas-while-19",
+   "type": "order",
+   "words": [
+    "While",
+    "I",
+    "was",
+    "cooking",
+    "he",
+    "cleaned",
+    "the",
+    "kitchen"
+   ],
+   "answer": [
+    "While I was cooking, he cleaned the kitchen",
+    "He cleaned the kitchen while I was cooking"
+   ],
+   "why": "Дві дії одночасно, «поки» — *while* + речення; частина з *while* може стояти на початку або в кінці."
+  },
+  {
+   "id": "whereas-while-20",
+   "type": "order",
+   "words": [
+    "Don't",
+    "use",
+    "your",
+    "phone",
+    "while",
+    "driving"
+   ],
+   "answer": [
+    "Don't use your phone while driving",
+    "While driving, don't use your phone"
+   ],
+   "why": "*while* + *-ing* — «під час»: підмет обох дій той самий, тому *while driving* = *while you are driving*."
   }
  ]
 }

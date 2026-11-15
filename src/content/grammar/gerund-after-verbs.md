@@ -3,6 +3,7 @@ title: Gerund (герундій)
 category: Дієслівні форми
 levels: [A2, B1, B1+]
 wordTags: [gerund-verbs, gerund-phrases, герундій (-ing)]
+aliases: [Gerund, Герундій, Verb + -ing, Дієслово + -ing]
 tags: [gerund, -ing, verb + -ing, герундій, дієслова, прийменники]
 ---
 
@@ -13,6 +14,14 @@ tags: [gerund, -ing, verb + -ing, герундій, дієслова, прийм
 | She wants **to watch** TV. | She enjoys **watching** TV. |
 
 Після одних дієслів ставимо інфінітив із `to`, після інших — gerund. Нижче — коли саме потрібен gerund.
+
+Українською gerund перекладають по-різному: інфінітивом (*I enjoy **cooking*** — люблю готувати), іменником (***Smoking** is bad* — куріння шкідливе) або підрядним реченням (*He admitted **taking** it* — зізнався, що взяв). Тому форму обирають не за перекладом, а за словом, яке стоїть **перед** нею.
+
+## Як утворити
+
+Дієслово + **-ing**: *read → reading*. Правопис той самий, що в Continuous: *make → making* (німе *-e* зникає), *run → running*, *sit → sitting* (подвоєння після короткої наголошеної голосної), *lie → lying*. Докладно — у «Правопис закінчень: -s, -ing, -ed, -er, -ly».
+
+Заперечення — **not** перед -ing: *I enjoy **not working** at weekends.*
 
 ## Три головні випадки
 
@@ -35,7 +44,7 @@ tags: [gerund, -ing, verb + -ing, герундій, дієслова, прийм
 | Обмірковувати / пропонувати | consider, suggest, anticipate |
 | Інші | appreciate, excuse, forgive, involve, mind, miss, practise (AmE practice), prevent, risk |
 
-Після `like`, `love`, `hate`, `prefer`, `begin`, `start` gerund теж природний, але ці дієслова допускають і інфінітив, здебільшого без різниці в значенні. Див. «Gerund чи infinitive: verb patterns».
+Після `like`, `love`, `hate`, `prefer`, `begin`, `start` gerund теж природний, але ці дієслова допускають і інфінітив, здебільшого без різниці в значенні. Основи — у «Like, love, hate + -ing», різниця між формами — у «Gerund чи infinitive: verb patterns».
 
 **Приклади**
 
@@ -67,20 +76,29 @@ tags: [gerund, -ing, verb + -ing, герундій, дієслова, прийм
 
 ## 3. Після прийменників
 
-Після прийменника завжди gerund: `before`, `after`, `about`, `worth` та інші.
+Після прийменника дієслово завжди стоїть у формі gerund: `before`, `after`, `without`, `instead of`, `by`, `about`, `for`, `in`, `at`, `of` та інші.
 
-- *The book is **worth reading**.* — Цю книгу варто прочитати.
 - *Wash your hands **before eating**.*
+- *She left **without saying** goodbye.* — Вона пішла, не попрощавшись.
+- *Let's walk **instead of taking** the bus.*
+- *He learned English **by watching** films.* — …дивлячись фільми (спосіб).
 - *What about **going** to the cinema?*
 
-Це стосується і виразів, у яких `to` — **прийменник**, а не частка інфінітива: `look forward to`, `be used to`, `be interested in`.
+Те саме після прикметника чи дієслова з прийменником: *good **at drawing***, *tired **of waiting***, *afraid **of flying***, *think **about moving***, *apologise **for being** late*, *thank you **for coming***.
+
+У кількох виразах `to` — **прийменник**, а не частка інфінітива, тому після нього теж -ing: `look forward to`, `be / get used to`, `object to`, `in addition to`.
 
 > *I'm looking forward **to meeting** you.* (не *to meet*)
+
+Як перевірити: якщо після `to` можна поставити іменник (*I'm looking forward to **the party***), це прийменник.
 
 ## 4. Gerund як підмет і доповнення
 
 - ***Reading** is useful.* — Читати корисно.
+- ***Learning** a language **takes** time.* — gerund-підмет узгоджується з дієсловом в **однині**.
 - *My hobby **is reading**.* — Моє хобі — читання.
+
+На початку речення англійська ставить gerund, а не голе дієслово чи інфінітив: ***Eating** late is a bad habit* (не *Eat late is…*).
 
 ## На що звернути увагу
 
@@ -90,6 +108,10 @@ tags: [gerund, -ing, verb + -ing, герундій, дієслова, прийм
 - *Forgive **me for being** late.* — Вибачте, що я запізнився.
 
 **2. Заперечення.** Частку `not` ставимо перед gerund: *I regret **not telling** her.*
+
+**Suggest і recommend.** Після них не буває «особа + to»: *He suggested **going** by train* або *He suggested **(that) we go** by train* — але не *suggested us to go*. Див. «Reporting verbs: admit doing, refuse to do, suggest…».
+
+**Mind.** *Do you mind **opening** the window?* — прошу вас відчинити. *Do you mind **if I open** the window?* — питаю дозволу відчинити самому. Згода звучить як *No, not at all* (буквально «ні, не проти»).
 
 **3. `used to` і `be used to` — різні речі.**
 
@@ -123,7 +145,7 @@ tags: [gerund, -ing, verb + -ing, герундій, дієслова, прийм
 ## Як вибрати
 
 1. Після дієслів *enjoy, mind, avoid, finish, keep, suggest, admit, deny, consider, miss, practise, can't stand / help* — **-ing**.
-2. Після **будь-якого прийменника** — *-ing*: *interested in learning*, *thank you for helping*.
+2. Після **будь-якого прийменника** — *-ing*: *interested in learning*, *thank you for helping*, *without saying*.
 3. *to* як прийменник у *look forward to, be used to, object to* — теж *-ing*.
 4. Герундій як підмет — *Reading is my hobby.*
 5. *go* + *-ing* — дозвілля й спорт: *go swimming, go shopping*.
@@ -134,14 +156,22 @@ tags: [gerund, -ing, verb + -ing, герундій, дієслова, прийм
 - «Чекаю на зустріч» — *I'm looking forward to seeing you*: після *to* тут *-ing*.
 - «Він запропонував піти» — *He suggested going*, не *suggested to go*.
 - «Немає сенсу хвилюватися» — *There's no point in worrying*.
+- «Пішов, не сказавши ні слова» — *He left without saying a word*: дієприслівник із «не» — це *without* + *-ing*.
+- «Замість того щоб чекати» — *instead of waiting*, а не *instead to wait*.
+- «Він запропонував мені піти» — *He suggested (that) I go*, а не *suggested me to go*.
 
 ## Типові помилки
 
 - ✗ *I enjoy to read.* → ✓ *I enjoy **reading**.*
-- ✗ *I'm looking forward to meet you.* → ✓ *…to **meeting** you.* (to — прийменник)
+- ✗ *I'm looking forward to meet you.* → ✓ *I'm looking forward to **meeting** you.*
 - ✗ *He suggested to go.* → ✓ *He suggested **going**.*
-- ✗ *Do you mind to open the window?* → ✓ *Do you mind **opening**…?*
-- ✗ *It's worth to visit.* → ✓ *It's worth **visiting**.*
+- ✗ *Do you mind to open the window?* → ✓ *Do you mind **opening** the window?*
+- ✗ *This museum is worth to visit.* → ✓ *This museum is worth **visiting**.*
 - ✗ *I spent two hours to clean the flat.* → ✓ *I spent two hours **cleaning** the flat.*
 - ✗ *She is busy to cook.* → ✓ *She is busy **cooking**.*
 - ✗ *We went to ski last winter.* → ✓ *We went **skiing** last winter.*
+- ✗ *She left without to say goodbye.* → ✓ *She left without **saying** goodbye.*
+- ✗ *He suggested me to take a taxi.* → ✓ *He suggested **(that) I take** a taxi.* / *He suggested **taking** a taxi.*
+- ✗ *I'm good at cook.* → ✓ *I'm good at **cooking**.*
+- ✗ *Thank you for help me yesterday.* → ✓ *Thank you for **helping** me yesterday.*
+- ✗ *Swim every day is good for you.* → ✓ ***Swimming** every day is good for you.*

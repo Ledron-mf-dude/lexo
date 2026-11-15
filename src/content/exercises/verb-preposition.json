@@ -5,12 +5,12 @@
    "type": "choice",
    "q": "It depends ___ the weather.",
    "options": [
-    "of",
     "on",
+    "of",
     "from",
     "at"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*depend on* — залежати від. Українське «від» підштовхує до *from*, але в англійській — *on*."
   },
   {
@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "She apologised ___ being late.",
    "options": [
-    "for",
+    "about",
     "of",
     "at",
-    "about"
+    "for"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*apologise for* — вибачатися за щось. *of*, *at* і *about* після *apologise* не вживають: за що — *for*."
   },
   {
@@ -57,12 +57,12 @@
    "type": "choice",
    "q": "I believe ___ you.",
    "options": [
-    "on",
     "in",
+    "on",
     "at",
     "to"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*believe in* — вірити в когось (довіряти, підтримувати). *believe you* без прийменника — вірити твоїм словам. *believe on*, *believe at*, *believe to* так не кажуть."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "He is looking ___ his keys. (searching)",
    "options": [
-    "for",
     "at",
+    "for",
     "after",
     "to"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*look for* — шукати. *look at* — дивитися; *look after* — доглядати; *look to* — покладатися."
   },
   {
@@ -84,11 +84,11 @@
    "q": "She is looking ___ her grandmother. (taking care)",
    "options": [
     "for",
-    "after",
     "at",
+    "after",
     "up"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*look after* — доглядати. *look for* — шукати; *look at* — дивитися; *look up* — шукати в довіднику."
   },
   {
@@ -97,11 +97,11 @@
    "q": "We discussed ___ the problem.",
    "options": [
     "about",
-    "—",
+    "on",
     "of",
-    "on"
+    "—"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*discuss* — перехідне дієслово, без прийменника: *We discussed the problem.* *discuss about* — калька з «обговорювати про»."
   },
   {
@@ -115,7 +115,7 @@
     "on"
    ],
    "answer": 0,
-   "why": "*agree with* + людина: *They agreed with me.* *agree to* + пропозиція."
+   "why": "*Agree with* + людина чи її думка: *They agreed with me.* *Agree to* — з пропозицією (*agree to the plan*), *agree on* — дійти згоди щодо (*agree on a price*). *Agree of* не існує."
   },
   {
    "id": "verb-preposition-10",
@@ -137,7 +137,7 @@
    "answer": [
     "with"
    ],
-   "why": "*agree with* + людина."
+   "why": "*Agree with* + людина: *I don't agree with you.* *Agree to you* — помилка: *to* вживають лише з пропозицією."
   },
   {
    "id": "verb-preposition-12",
@@ -146,7 +146,7 @@
    "answer": [
     "to"
    ],
-   "why": "*belong to* — належати; прийменник у кінці питання."
+   "why": "*Belong to* — належати комусь. У питанні прийменник лишається в кінці: *Who does this bag belong to?*"
   },
   {
    "id": "verb-preposition-13",
@@ -155,7 +155,7 @@
    "answer": [
     "for"
    ],
-   "why": "*pay for* — платити за."
+   "why": "*Pay for* + те, за що платять: *pay for the coffee*. Без *for* виходило б «заплатити каву» — так кажуть лише про суму чи людину (*pay the bill, pay the waiter*)."
   },
   {
    "id": "verb-preposition-14",
@@ -165,7 +165,7 @@
     "about",
     "of"
    ],
-   "why": "*think about / of* — розмірковувати про."
+   "why": "*Think about / of* — розмірковувати про: *thinking about changing jobs*. Після прийменника — *-ing*."
   },
   {
    "id": "verb-preposition-15",
@@ -174,7 +174,7 @@
    "answer": [
     "of"
    ],
-   "why": "*consist of* — складатися з."
+   "why": "*Consist of* — складатися з: *consists of ten chapters*. Українське «з» спокушає сказати *from*."
   },
   {
    "id": "verb-preposition-16",
@@ -183,32 +183,32 @@
    "answer": [
     "at"
    ],
-   "why": "*laugh at* — сміятися з."
+   "why": "*Laugh at* — сміятися з когось (насміхатися): *Don't laugh at me!*"
   },
   {
    "id": "verb-preposition-17",
    "type": "choice",
    "q": "We must concentrate ___ the problem.",
    "options": [
-    "on",
-    "at",
     "in",
+    "at",
+    "on",
     "to"
    ],
-   "answer": 0,
-   "why": "*concentrate on* — зосередитися на."
+   "answer": 2,
+   "why": "*Concentrate on* — зосередитися на: *concentrate on the problem*. *At*, *in*, *to* після *concentrate* не вживають."
   },
   {
    "id": "verb-preposition-18",
    "type": "choice",
    "q": "I've never heard ___ him.",
    "options": [
-    "of",
+    "at",
     "about him of",
     "for",
-    "at"
+    "of"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*hear of* — знати про існування: *I've never heard of him.* *about him of* — подвійний додаток; *for* і *at* після *hear* не вживають."
   },
   {
@@ -229,13 +229,13 @@
    "type": "choice",
    "q": "He entered ___ the room quietly.",
    "options": [
-    "- (без прийменника)",
     "into",
+    "— (без прийменника)",
     "in",
     "to"
    ],
-   "answer": 0,
-   "why": "*enter* — без прийменника: *entered the room*. *into*, *in*, *to* після *enter* — зайвий прийменник: *enter* уже означає «увійти в»."
+   "answer": 1,
+   "why": "*Enter* — без прийменника: *entered the room*. *Into*, *in*, *to* після *enter* зайві: *enter* уже означає «увійти в». Можна сказати й *went into the room*."
   },
   {
    "id": "verb-preposition-21",
@@ -250,7 +250,7 @@
    "answer": [
     "It depends on the price"
    ],
-   "why": "*depend on* — залежати від.",
+   "why": "*Depend on* — залежати від: *It depends on the price.* Українське «від» не перекладаємо як *from*.",
    "hint": "Це залежить від ціни."
   },
   {
@@ -267,7 +267,7 @@
    "answer": [
     "I am looking for my glasses"
    ],
-   "why": "*look for* — шукати.",
+   "why": "*Look for* — шукати: *I am looking for my glasses.* *Look at* означало б «дивитися на».",
    "hint": "Я шукаю окуляри."
   },
   {
@@ -285,7 +285,7 @@
    "answer": [
     "She asked for a glass of water"
    ],
-   "why": "*ask for* — просити щось.",
+   "why": "*Ask for* + те, що просять: *asked for a glass of water*. *Ask* + людина — без прийменника: *ask the waiter*.",
    "hint": "Вона попросила склянку води."
   },
   {
@@ -294,11 +294,11 @@
    "q": "I've never heard ___ this writer.",
    "options": [
     "at",
-    "of",
     "from",
+    "of",
     "for"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*hear of* — знати про існування: *I've never heard of this writer.* *at* і *for* після *hear* не вживають; *hear from* — отримати звістку від людини, з якою знайомий."
   },
   {
@@ -307,11 +307,11 @@
    "q": "The hotel provided us ___ towels.",
    "options": [
     "for",
-    "with",
+    "by",
     "of",
-    "by"
+    "with"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*provide somebody with something*. *for* — коли річ іде перед людиною (*provided towels for us*); *of* і *by* після *provide* так не вживають."
   },
   {
@@ -322,7 +322,195 @@
     "into",
     "to"
    ],
-   "why": "*translate into English* (у розмові й *to*)."
+   "why": "*Translate into* + мова, на яку перекладаємо: *translate into English* (у розмові й *to*). Мова оригіналу — *from*."
+  },
+  {
+   "id": "verb-preposition-27",
+   "type": "choice",
+   "q": "I'll call ___ tomorrow morning.",
+   "options": [
+    "to you",
+    "you",
+    "for you",
+    "at you"
+   ],
+   "answer": 1,
+   "why": "*Call* у значенні «телефонувати» — без прийменника: *I'll call you.* Калька з «подзвоню тобі» дає *call to you*."
+  },
+  {
+   "id": "verb-preposition-28",
+   "type": "choice",
+   "q": "My grandparents care ___ their garden more than anything.",
+   "options": [
+    "about",
+    "of",
+    "on",
+    "for about"
+   ],
+   "answer": 0,
+   "why": "*Care about* — перейматися, вважати важливим. *Care for* означає «доглядати» (хворого) і тут менш природне; *of* і *on* не вживають."
+  },
+  {
+   "id": "verb-preposition-29",
+   "type": "choice",
+   "q": "Can you remind me ___ the meeting tomorrow?",
+   "options": [
+    "for",
+    "on",
+    "about",
+    "to"
+   ],
+   "answer": 2,
+   "why": "*Remind someone about* + подія — нагадати про щось. *Remind someone of* — нагадувати (бути схожим): *You remind me of my sister.* *Remind to* — з дієсловом: *remind me to call*."
+  },
+  {
+   "id": "verb-preposition-30",
+   "type": "choice",
+   "q": "Our success depends ___ everyone working together.",
+   "options": [
+    "of",
+    "from",
+    "in",
+    "on"
+   ],
+   "answer": 3,
+   "why": "*Depend on* + іменник чи *-ing*: *depends on everyone working together*."
+  },
+  {
+   "id": "verb-preposition-31",
+   "type": "choice",
+   "q": "He was accused ___ stealing a car.",
+   "options": [
+    "in",
+    "of",
+    "for",
+    "with"
+   ],
+   "answer": 1,
+   "why": "*Accuse someone of* + *-ing*: *accused of stealing*. Не плутайте з *blame someone for*: *They blamed him for the accident.*"
+  },
+  {
+   "id": "verb-preposition-32",
+   "type": "choice",
+   "q": "I haven't heard ___ my old friend for years.",
+   "options": [
+    "from",
+    "of",
+    "about",
+    "on"
+   ],
+   "answer": 0,
+   "why": "*Hear from* — отримувати звістку від людини (дзвінки, листи). *Hear of* — знати про існування, *hear about* — дізнатися новину про щось."
+  },
+  {
+   "id": "verb-preposition-33",
+   "type": "choice",
+   "q": "Let's agree ___ a date for the next meeting.",
+   "options": [
+    "with",
+    "to",
+    "of",
+    "on"
+   ],
+   "answer": 3,
+   "why": "*Agree on* — дійти згоди щодо (дати, ціни, плану). *Agree with* — з людиною, *agree to* — погодитися на пропозицію."
+  },
+  {
+   "id": "verb-preposition-34",
+   "type": "choice",
+   "q": "She married ___ last summer.",
+   "options": [
+    "with a doctor",
+    "to a doctor",
+    "a doctor",
+    "for a doctor"
+   ],
+   "answer": 2,
+   "why": "*Marry* — без прийменника: *She married a doctor.* З прийменником лише *get married to*: *She got married to a doctor.*"
+  },
+  {
+   "id": "verb-preposition-35",
+   "type": "choice",
+   "q": "I'd like to thank you ___ your help.",
+   "options": [
+    "for",
+    "about",
+    "with",
+    "to"
+   ],
+   "answer": 0,
+   "why": "*Thank someone for* + річ чи *-ing*: *thank you for your help, thank you for coming*."
+  },
+  {
+   "id": "verb-preposition-36",
+   "type": "fill",
+   "q": "What are you looking ___? — Your new photos.",
+   "answer": [
+    "at"
+   ],
+   "why": "*Look at* — дивитися на. У питанні *at* лишається в кінці: *What are you looking at?*"
+  },
+  {
+   "id": "verb-preposition-37",
+   "type": "fill",
+   "q": "I can't cope ___ all this work on my own.",
+   "answer": [
+    "with"
+   ],
+   "why": "*Cope with* — впоратися з: *cope with all this work*."
+  },
+  {
+   "id": "verb-preposition-38",
+   "type": "fill",
+   "q": "Nobody replied ___ my email.",
+   "answer": [
+    "to"
+   ],
+   "why": "*Reply to* — відповісти на (лист, повідомлення). Але *answer* — без прийменника: *answer my email*."
+  },
+  {
+   "id": "verb-preposition-39",
+   "type": "fill",
+   "q": "She spends a lot of money ___ clothes.",
+   "answer": [
+    "on"
+   ],
+   "why": "*Spend money / time on* + на що: *spend money on clothes*."
+  },
+  {
+   "id": "verb-preposition-40",
+   "type": "order",
+   "words": [
+    "We",
+    "are",
+    "waiting",
+    "for",
+    "the",
+    "next",
+    "train"
+   ],
+   "answer": [
+    "We are waiting for the next train"
+   ],
+   "why": "*Wait for* — чекати на щось. Прийменник стоїть одразу після дієслова.",
+   "hint": "Ми чекаємо на наступний потяг."
+  },
+  {
+   "id": "verb-preposition-41",
+   "type": "order",
+   "words": [
+    "I",
+    "do",
+    "not",
+    "agree",
+    "with",
+    "you"
+   ],
+   "answer": [
+    "I do not agree with you"
+   ],
+   "why": "*Agree with* + людина. Заперечення в Present Simple: *do not agree*.",
+   "hint": "Я з тобою не згоден."
   }
  ]
 }

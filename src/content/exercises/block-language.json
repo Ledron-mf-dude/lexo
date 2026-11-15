@@ -226,6 +226,129 @@
     "Store in a cool, dry place"
    ],
    "why": "Інструкція — наказовий спосіб без додатка."
+  },
+  {
+   "id": "block-language-19",
+   "type": "choice",
+   "q": "The headline «MINISTER: TAXES WILL NOT RISE» means:",
+   "options": [
+    "Taxes will not rise for the minister.",
+    "The minister has said that taxes will not rise.",
+    "A minister has been appointed to stop taxes.",
+    "The minister will not pay taxes."
+   ],
+   "answer": 1,
+   "why": "Двокрапка в заголовку вводить чиїсь слова: *Minister: …* = *The minister said that…* Інші варіанти читають двокрапку як звичайне речення."
+  },
+  {
+   "id": "block-language-20",
+   "type": "choice",
+   "q": "The headline «COUNCIL 'IGNORED WARNINGS'» suggests that:",
+   "options": [
+    "it is a proven fact that the council ignored warnings",
+    "the council warned people",
+    "someone claims the council ignored warnings",
+    "the council will ignore warnings"
+   ],
+   "answer": 2,
+   "why": "Лапки в заголовку позначають чиєсь твердження чи звинувачення, а не доведений факт: «нібито ігнорувала». Тому не «доведений факт»."
+  },
+  {
+   "id": "block-language-21",
+   "type": "choice",
+   "q": "The headline «FUEL PRICES SET TO RISE» means:",
+   "options": [
+    "Fuel prices have been fixed.",
+    "Fuel prices must not rise.",
+    "Fuel prices rose yesterday.",
+    "Fuel prices are about to rise."
+   ],
+   "answer": 3,
+   "why": "*set to* + V у заголовку — «ось-ось, найближчим часом»: *are about to rise*. Це не *set* «встановити»."
+  },
+  {
+   "id": "block-language-22",
+   "type": "choice",
+   "q": "The headline «500 JOBS AXED AT CAR PLANT» means:",
+   "options": [
+    "500 new jobs are available.",
+    "500 jobs have been cut.",
+    "500 workers are using axes.",
+    "500 jobs will be created."
+   ],
+   "answer": 1,
+   "why": "*axe* у газетній мові — «скоротити, скасувати»; V3 без *be* — пасив, що вже стався: *500 jobs have been cut.*"
+  },
+  {
+   "id": "block-language-23",
+   "type": "choice",
+   "q": "(label on a cream) «Not to be ___ internally.»",
+   "options": [
+    "take",
+    "taking",
+    "taken",
+    "took"
+   ],
+   "answer": 2,
+   "why": "На етикетках — *not to be* + V3 (пасивний інфінітив): *Not to be taken internally* — «не для внутрішнього вживання»."
+  },
+  {
+   "id": "block-language-24",
+   "type": "choice",
+   "q": "(sign at a pool) «No ___»",
+   "options": [
+    "dive",
+    "dived",
+    "to dive",
+    "diving"
+   ],
+   "answer": 3,
+   "why": "Заборона на вивісці — *No* + *-ing*: *No diving.* *No dive* — так не пишуть."
+  },
+  {
+   "id": "block-language-25",
+   "type": "fill",
+   "q": "Headline: «Voters ___ new law» (= support)",
+   "answer": [
+    "back"
+   ],
+   "why": "*back* у заголовках — «підтримувати»: *Voters back new law.* Present Simple — про нещодавню подію."
+  },
+  {
+   "id": "block-language-26",
+   "type": "fill",
+   "q": "Headline: «City ___ to host Olympics» (= is about to)",
+   "answer": [
+    "set"
+   ],
+   "why": "*set to* + V — «ось-ось, найближчим часом»: *City set to host Olympics.*"
+  },
+  {
+   "id": "block-language-27",
+   "type": "fill",
+   "q": "Headline: «Floods hit north, thousands ___» (= have been evacuated)",
+   "answer": [
+    "evacuated"
+   ],
+   "why": "Кома замінює *and*, а V3 без *be* — пасив, що вже стався: *thousands (have been) evacuated*."
+  },
+  {
+   "id": "block-language-28",
+   "type": "order",
+   "words": [
+    "Not",
+    "to",
+    "be",
+    "removed",
+    "from",
+    "the",
+    "library"
+   ],
+   "answer": [
+    "Not to be removed from the library"
+   ],
+   "hint": "Не виносити з бібліотеки.",
+   "why": "Етикетка-заборона: *Not to be* + V3 + обставина."
   }
  ]
 }

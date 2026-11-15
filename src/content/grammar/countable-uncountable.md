@@ -2,6 +2,7 @@
 title: Лічильні й нелічильні іменники
 category: Іменники, артиклі, займенники
 levels: [A1, A2]
+aliases: [Countable and uncountable nouns, Countable чи uncountable, Злічувані й незлічувані іменники]
 tags: [countable, uncountable, some, any, a piece of, advice, information, furniture, money, news, hair, experience, лічильні, нелічильні]
 ---
 
@@ -14,8 +15,12 @@ tags: [countable, uncountable, some, any, a piece of, advice, information, furni
 | Можна порахувати: *one book, two books* | Не рахується поштучно: *water, money* |
 | Мають множину | **Немає** множини |
 | **a / an** в однині: *a car* | Без **a / an** |
+| Числа: *three cars* | Без чисел: ~~*three furnitures*~~ |
 | **many, few, a few**: *many cars* | **much, little, a little**: *much water* |
 | Дієслово в однині чи множині | Дієслово лише в **однині** |
+| Замінюємо на *it / they*, *this / these* | Лише *it*, *this*: *Where's the money? — **It's** here.* |
+
+Перевірка: спробуйте поставити перед словом число. *Two chairs* — можна, отже лічильне. *Two furnitures* — ні, отже нелічильне.
 
 ## Типові нелічильні
 
@@ -28,7 +33,26 @@ tags: [countable, uncountable, some, any, a piece of, advice, information, furni
 | Явища й речовини | weather, rain, snow, air, electricity, music |
 | Предмети вивчення | maths, physics, economics (з -s, але однина) |
 
-Дієслово — в **однині**: *The **information is** useful.* / *The **news is** bad.* / *My **luggage is** heavy.*
+Дієслово — в **однині**: *The **information is** useful.* / *The **news is** bad.* / *My **luggage is** heavy.* / ***There is** some milk in the fridge.*
+
+## Нелічильне слово — лічильний «сусід»
+
+Слова, які в українській лічильні, а в англійській — **ні**: *advice, information, furniture, luggage, news, progress, homework, knowledge, research, equipment, accommodation*. Часто поруч є лічильне слово з близьким значенням:
+
+| Нелічильне | Лічильне |
+| --- | --- |
+| advice (поради) | a suggestion, a tip |
+| information | a fact, a detail |
+| work (робота) | a job, a task |
+| luggage (багаж) | a suitcase, a bag |
+| furniture (меблі) | a chair, a table |
+| money (гроші) | a coin, a note, a dollar |
+| bread (хліб) | a loaf, a roll |
+| travel (подорожі) | a trip, a journey |
+| accommodation (житло) | a flat, a room |
+| homework | an exercise, a task |
+
+*I'm looking for **work**.* = *I'm looking for **a job**.* / *We had **a** good **trip**.* (не ~~*a good travel*~~). Див. «Job чи work».
 
 ## Як порахувати нелічильне
 
@@ -43,23 +67,20 @@ tags: [countable, uncountable, some, any, a piece of, advice, information, furni
 | **a kilo / litre of** | a kilo of sugar, a litre of oil |
 | **an item / a bit of** | an item of clothing, a bit of luck |
 
-## Some, any, much, a lot of
+Множину отримує одиниця, а не речовина: *two **bottles** of water*, *three **pieces** of advice*.
+
+## Some, any, much, many, a lot of
 
 | | Ствердження | Заперечення | Питання |
 | --- | --- | --- | --- |
 | **Лічильні (мн.)** | some books, a lot of books | any books, many books | any books? how many? |
 | **Нелічильні** | some water, a lot of water | any water, much water | any water? how much? |
 
-`Some` у питаннях — коли пропонуємо чи просимо: *Would you like **some** tea?* Більше про кількість: «Quantifiers».
+- *some / any* і *a lot of* працюють з обома типами; *many, (a) few* — лише з лічильними; *much, (a) little* — лише з нелічильними.
+- `Some` у питаннях — коли пропонуємо чи просимо: *Would you like **some** tea?*
+- У ствердженнях замість *much / many* природніше *a lot of*: *She has **a lot of** friends.*
 
-## Пастки
-
-Слова, які в українській лічильні, а в англійській — **ні**:
-
-- *advice, information, furniture, luggage, news, progress, homework, knowledge, research, equipment, accommodation*
-- Неправильно: ~~an advice, informations, furnitures~~. Правильно: **a piece of advice**, **some information**, **some furniture**.
-
-Часто можна замінити слово лічильним синонімом: *a suggestion* (≈ advice), *a fact* (≈ information), *a job* (≈ work), *a suitcase* (≈ luggage).
+Докладно: «Some, any, no: коли що вживати», «Much, many, a lot of: багато і мало», «Little чи a little, few чи a few».
 
 ## Одне слово — два значення
 
@@ -75,6 +96,8 @@ tags: [countable, uncountable, some, any, a piece of, advice, information, furni
 | **coffee** — кава (напій загалом) | **a coffee** — чашка кави: *Two **coffees**, please.* |
 | **business** — бізнес, справи | **a business** — компанія |
 | **work** — робота (праця) | **a work** — твір: *a work of art* |
+| **light** — світло | **a light** — лампа, вогник |
+| **chocolate** — шоколад | **a chocolate** — цукерка |
 
 ## Як вибрати
 
@@ -88,20 +111,24 @@ tags: [countable, uncountable, some, any, a piece of, advice, information, furni
 
 - Слова, лічильні в українській, але нелічильні в англійській: *advice, information, news, furniture, luggage, homework, work, research, equipment*.
 - «Порада» — *a piece of advice* або *some advice*, не *an advice*.
-- «Новини погані» — *The news is bad*: однина.
+- «Новини погані» — *The news is bad*: однина. «Гроші на столі» — *The money **is** on the table*: теж однина, хоча в українській множина.
+- «Меблі нові» — українська множина не означає англійську: *The furniture **is** new.*
 - «Волосся» — *hair* (нелічильне); *hairs* — окремі волосини.
+- «Подорож» — *a trip / a journey*; *travel* як іменник — нелічильне («подорожі загалом»).
 
 ## Типові помилки
 
-- ✗ *an advice* → ✓ ***a piece of** advice* / ***some** advice*
-- ✗ *informations, furnitures, luggages* → ✓ *information, furniture, luggage* (без -s)
+- ✗ *Let me give you an advice.* → ✓ *Let me give you **a piece of** advice.* / *Let me give you some advice.* / *Let me give you advice.*
+- ✗ *We bought new furnitures for the flat.* → ✓ *We bought new **furniture** for the flat.* / *We bought some new furniture for the flat.*
 - ✗ *The news are bad.* → ✓ *The news **is** bad.*
-- ✗ *many money* → ✓ ***much / a lot of** money*
-- ✗ *How many water?* → ✓ *How **much** water?*
+- ✗ *He doesn't have many money.* → ✓ *He doesn't have **much** money.* / *He doesn't have a lot of money.*
+- ✗ *How many water do you drink a day?* → ✓ *How **much** water do you drink a day?*
 - ✗ *She has long hairs.* → ✓ *She has long **hair**.*
 - ✗ *I have a lot of homeworks.* → ✓ *I have a lot of **homework**.*
 - ✗ *We had a terrible weather.* → ✓ *We had **terrible weather**.*
 - ✗ *I need an information about the course.* → ✓ *I need **some information** about the course.* / *I need information about the course.* / *I need a piece of information about the course.*
 - ✗ *He has a big experience in sales.* → ✓ *He has **a lot of experience** in sales.* / *He has great experience in sales.*
+- ✗ *The money are in my bag.* → ✓ *The money **is** in my bag.*
+- ✗ *We had a good travel to Italy.* → ✓ *We had a good **trip** to Italy.* / *We had a good journey to Italy.*
 
 Див. «Quantifiers» і «Артиклі: a / an / the / без артикля».

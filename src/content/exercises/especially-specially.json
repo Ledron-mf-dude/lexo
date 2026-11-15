@@ -121,7 +121,8 @@
    "answer": [
     "specially"
    ],
-   "why": "«Спеціально, з метою» — *specially built*."
+   "why": "«Спеціально, з метою» — *specially built*.",
+   "hint": "(спеціально, з цією метою)"
   },
   {
    "id": "especially-specially-11",
@@ -148,6 +149,104 @@
     "I especially enjoyed the last chapter"
    ],
    "why": "*especially* стоїть перед дієсловом, а не на початку речення."
+  },
+  {
+   "id": "especially-specially-13",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Especially I liked the ending.",
+    "I especially liked the ending.",
+    "I liked especially the ending.",
+    "I liked the ending special."
+   ],
+   "answer": 1,
+   "why": "*especially* стоїть перед дієсловом: *I especially liked*. На початку речення в значенні «особливо» його не ставлять, між дієсловом і додатком — теж; *special* — прикметник, а не прислівник."
+  },
+  {
+   "id": "especially-specially-14",
+   "type": "choice",
+   "q": "The bread here is ___ good in the morning, when it's still warm.",
+   "options": [
+    "special",
+    "speciality",
+    "especially",
+    "specially for"
+   ],
+   "answer": 2,
+   "why": "«Особливо» перед прикметником — *especially good*. *special* — прикметник; *speciality* — іменник; *specially for good* — неграматично."
+  },
+  {
+   "id": "especially-specially-15",
+   "type": "choice",
+   "q": "This cake was ___ for her eightieth birthday.",
+   "options": [
+    "especial made",
+    "special making",
+    "specially make",
+    "specially made"
+   ],
+   "answer": 3,
+   "why": "«Спеціально, з цією метою» — прислівник *specially* + третя форма в пасиві: *was specially made*. *especial* і *special* — прикметники; *make* після *was* неможливе."
+  },
+  {
+   "id": "especially-specially-16",
+   "type": "fill",
+   "q": "He has a ___ trained dog that helps him cross the road.",
+   "answer": [
+    "specially"
+   ],
+   "why": "«Спеціально навчений», з певною метою — *specially trained*.",
+   "hint": "(спеціально)"
+  },
+  {
+   "id": "especially-specially-17",
+   "type": "fill",
+   "q": "I ___ love walking in the forest in autumn.",
+   "answer": [
+    "especially",
+    "particularly"
+   ],
+   "why": "«Особливо» перед дієсловом — *especially love* (також *particularly*).",
+   "hint": "(особливо)"
+  },
+  {
+   "id": "especially-specially-18",
+   "type": "order",
+   "words": [
+    "This",
+    "playground",
+    "was",
+    "specially",
+    "designed",
+    "for",
+    "small",
+    "children"
+   ],
+   "answer": [
+    "This playground was specially designed for small children"
+   ],
+   "why": "«Спеціально для» — *specially designed for*; прислівник стоїть перед третьою формою."
+  },
+  {
+   "id": "especially-specially-19",
+   "type": "order",
+   "words": [
+    "I",
+    "love",
+    "this",
+    "park",
+    "especially",
+    "when",
+    "the",
+    "leaves",
+    "turn",
+    "yellow"
+   ],
+   "answer": [
+    "I love this park especially when the leaves turn yellow"
+   ],
+   "why": "«Особливо коли» — *especially when*, після головної частини."
   }
  ]
 }

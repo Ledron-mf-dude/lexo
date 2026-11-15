@@ -320,6 +320,94 @@
     "If you would sign here, please"
    ],
    "why": "Ввічливе прохання — *If you would* + початкова форма."
+  },
+  {
+   "id": "modals-will-would-should-25",
+   "type": "choice",
+   "q": "«When did you first meet?» — «I was still at university, so that ___ about 2012.»",
+   "options": [
+    "would have been",
+    "will be",
+    "should be",
+    "would be being"
+   ],
+   "answer": 0,
+   "why": "Обережне припущення про минуле — *would have been*: «це було, мабуть, десь у 2012-му». *will be / should be* стосуються теперішнього чи майбутнього."
+  },
+  {
+   "id": "modals-will-would-should-26",
+   "type": "choice",
+   "q": "I asked the receptionist three times, but she ___ give me his number.",
+   "options": [
+    "won't",
+    "wouldn't",
+    "shouldn't",
+    "wouldn't to"
+   ],
+   "answer": 1,
+   "why": "Відмова в минулому — *wouldn't*: «так і не дала». *won't* — відмова зараз, а тут *asked*; *shouldn't* — порада чи очікування."
+  },
+  {
+   "id": "modals-will-would-should-27",
+   "type": "choice",
+   "q": "He lowered his voice so that the children ___ hear.",
+   "options": [
+    "not should",
+    "will not",
+    "should not",
+    "would not to"
+   ],
+   "answer": 2,
+   "why": "Після *so that* у минулому контексті книжно вживають *should (not)* + дієслово: *so that the children should not hear*. *will not* не узгоджується з минулим *lowered*."
+  },
+  {
+   "id": "modals-will-would-should-28",
+   "type": "choice",
+   "q": "«Lunch was terrible.» — «Really? I ___ you loved Italian food.»",
+   "options": [
+    "would thought",
+    "will have thought",
+    "should to think",
+    "would have thought"
+   ],
+   "answer": 3,
+   "why": "*I would have thought…* — ввічливий подив: «а я гадав, ти любиш…»."
+  },
+  {
+   "id": "modals-will-would-should-29",
+   "type": "fill",
+   "q": "She wrote the address on her hand lest she ___ forget it.",
+   "answer": [
+    "should"
+   ],
+   "why": "Після книжного *lest* («щоб не») — *should* + дієслово: *lest she should forget*."
+  },
+  {
+   "id": "modals-will-would-should-30",
+   "type": "fill",
+   "q": "You ___ have recognised the town — it has changed completely since you left. (припущення)",
+   "answer": [
+    "wouldn't",
+    "would not"
+   ],
+   "why": "*wouldn't have* + третя форма — обережне припущення: «ти б його не впізнав»."
+  },
+  {
+   "id": "modals-will-would-should-31",
+   "type": "order",
+   "words": [
+    "She",
+    "wouldn't",
+    "tell",
+    "me",
+    "her",
+    "name"
+   ],
+   "answer": [
+    "She wouldn't tell me her name"
+   ],
+   "why": "Відмова в минулому — *wouldn't* + початкова форма: *She wouldn't tell me her name.*",
+   "hint": "Вона так і не назвала мені свого імені."
   }
  ]
 }

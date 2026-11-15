@@ -172,9 +172,10 @@
    "type": "fill",
    "q": "I don't like ___ (interrupt) when I'm working.",
    "answer": [
-    "being interrupted"
+    "being interrupted",
+    "to be interrupted"
    ],
-   "why": "Після *like* у пасивному значенні — *being interrupted*."
+   "why": "Після *like* у пасивному значенні — *being interrupted* («коли мене перебивають»); можливий і пасивний інфінітив *to be interrupted*. *interrupting* означало б, що перебиваю я."
   },
   {
    "id": "passive-advanced-15",
@@ -234,6 +235,150 @@
     "The car needs washing"
    ],
    "why": "*need* + *-ing* у пасивному значенні."
+  },
+  {
+   "id": "passive-advanced-20",
+   "type": "choice",
+   "q": "She ___ chair of the committee last month.",
+   "options": [
+    "elected",
+    "was electing",
+    "was elected",
+    "has elected"
+   ],
+   "answer": 2,
+   "why": "Додаток + комплемент у пасиві: *She was elected chair* — комплемент стоїть одразу після V3. *elected* і *has elected* — актив (вона когось обрала), а *chair* не може бути її додатком за змістом; *was electing* — активний процес."
+  },
+  {
+   "id": "passive-advanced-21",
+   "type": "choice",
+   "q": "It ___ to postpone the launch until spring.",
+   "options": [
+    "decided",
+    "was decided",
+    "was deciding",
+    "has decided"
+   ],
+   "answer": 1,
+   "why": "Безособове рішення в офіційному стилі: *It was decided to…* Активні *decided*, *was deciding*, *has decided* означали б, що вирішило якесь «воно»."
+  },
+  {
+   "id": "passive-advanced-22",
+   "type": "fill",
+   "q": "He was seen ___ (climb) over the wall — the whole thing was caught on camera.",
+   "answer": [
+    "to climb",
+    "climbing"
+   ],
+   "why": "*see* у пасиві — з *to*: *was seen to climb* (уся дія) або з *-ing*: *was seen climbing* (процес). Без *to* (*was seen climb*) — лише в активі: *They saw him climb.*"
+  },
+  {
+   "id": "passive-advanced-23",
+   "type": "choice",
+   "q": "I was ___ to apply for the grant.",
+   "options": [
+    "suggested",
+    "proposed",
+    "said",
+    "advised"
+   ],
+   "answer": 3,
+   "why": "*advise* бере особу + *to*, тож у пасиві: *I was advised to apply*. *suggest*, *propose* і *say* особу підметом пасиву не роблять: *It was suggested that I (should) apply.*"
+  },
+  {
+   "id": "passive-advanced-24",
+   "type": "fill",
+   "q": "I remember ___ (tell) about the changes, but I can't recall the details.",
+   "answer": [
+    "being told"
+   ],
+   "why": "*remember* + *-ing* — пам'ятати минуле; казали мені, тому пасивний герундій: *being told*. *telling* означало б, що розповідав я сам."
+  },
+  {
+   "id": "passive-advanced-25",
+   "type": "choice",
+   "q": "Twenty workers were ___ go when the factory closed.",
+   "options": [
+    "let",
+    "made",
+    "allowed",
+    "left"
+   ],
+   "answer": 0,
+   "why": "Сталий вираз *be let go* — «бути звільненим»: єдиний звичний пасив від *let*. Після *made* і *allowed* у пасиві потрібне *to* (*were made to go*, *were allowed to go*), а *were left go* не кажуть."
+  },
+  {
+   "id": "passive-advanced-26",
+   "type": "order",
+   "words": [
+    "The",
+    "matter",
+    "is",
+    "being",
+    "looked",
+    "into"
+   ],
+   "answer": [
+    "The matter is being looked into"
+   ],
+   "why": "Пасив Present Continuous від дієслова з прийменником: *is being looked into* — прийменник лишається після V3.",
+   "hint": "Питання саме розглядають."
+  },
+  {
+   "id": "passive-advanced-27",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "agreed",
+    "that",
+    "the",
+    "meeting",
+    "would",
+    "be",
+    "postponed"
+   ],
+   "answer": [
+    "It was agreed that the meeting would be postponed"
+   ],
+   "why": "Офіційне *It was agreed that…* + підрядне; у підрядному теж пасив: *would be postponed*.",
+   "hint": "Домовилися, що зустріч перенесуть."
+  },
+  {
+   "id": "passive-advanced-28",
+   "type": "choice",
+   "q": "Nobody likes ___ for granted.",
+   "options": [
+    "to take",
+    "taking",
+    "being taken",
+    "be taken"
+   ],
+   "answer": 2,
+   "why": "Після *like* про дію, яку чинять над тобою, — пасивний герундій: *being taken for granted*. *to take* і *taking* — актив (сам сприймаєш когось як належне); *be taken* без *to* після *like* неможливе."
+  },
+  {
+   "id": "passive-advanced-29",
+   "type": "fill",
+   "q": "The report needs ___ (rewrite) before Friday.",
+   "answer": [
+    "rewriting",
+    "to be rewritten"
+   ],
+   "why": "*need* + *-ing* має пасивне значення: *needs rewriting* = *needs to be rewritten*. *needs to rewrite* означало б, що звіт сам має щось переписати."
+  },
+  {
+   "id": "passive-advanced-30",
+   "type": "choice",
+   "q": "The window ___ during the storm — nobody knows exactly when.",
+   "options": [
+    "got break",
+    "has broken by",
+    "was breaking by",
+    "got broken"
+   ],
+   "answer": 3,
+   "why": "*get* + V3 показує саме подію, а не стан: *got broken*. *got break* — потрібна третя форма; *has broken by* і *was breaking by* — активні форми з зайвим *by*."
   }
  ]
 }

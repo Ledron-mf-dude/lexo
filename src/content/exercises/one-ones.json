@@ -1,0 +1,466 @@
+{
+ "questions": [
+  {
+   "id": "one-ones-1",
+   "type": "choice",
+   "q": "I don't have a pen. Can I borrow ___?",
+   "options": [
+    "one",
+    "a one",
+    "it",
+    "ones"
+   ],
+   "answer": 0,
+   "why": "Ідеться про будь-яку ручку (= *a pen*), тому *one*. Без прикметника артикль не потрібен — *a one* не кажуть. *It* означало б конкретну, вже відому ручку."
+  },
+  {
+   "id": "one-ones-2",
+   "type": "choice",
+   "q": "These jeans are too tight. Have you got any bigger ___?",
+   "options": [
+    "one",
+    "ones",
+    "it",
+    "them"
+   ],
+   "answer": 1,
+   "why": "*Jeans* — множина, тому після прикметника стоїть *ones*: *bigger ones*. *One* — лише для однини, а *them* після прикметника не вживають."
+  },
+  {
+   "id": "one-ones-3",
+   "type": "choice",
+   "q": "\"Which jacket is yours?\" — \"The black ___.\"",
+   "options": [
+    "it",
+    "ones",
+    "one",
+    "that"
+   ],
+   "answer": 2,
+   "why": "Після *the* + прикметник іменник замінюємо на *one*: *the black one*. *Jacket* — однина, тому не *ones*. *The black it* в англійській неможливе."
+  },
+  {
+   "id": "one-ones-4",
+   "type": "choice",
+   "q": "I can't find my keys. Have you seen ___?",
+   "options": [
+    "ones",
+    "one",
+    "some",
+    "them"
+   ],
+   "answer": 3,
+   "why": "Це ті самі, конкретні ключі (*my keys*), тому особовий займенник *them*. *One / ones* і *some* означали б якісь ключі цього типу, а не саме мої."
+  },
+  {
+   "id": "one-ones-5",
+   "type": "choice",
+   "q": "This glass is dirty. Could you bring me ___?",
+   "options": [
+    "a clean one",
+    "a clean",
+    "clean one",
+    "a one clean"
+   ],
+   "answer": 0,
+   "why": "З прикметником потрібні і артикль, і *one*: *a clean one*. Прикметник не може стояти сам (*a clean*), а без артикля (*clean one*) лічильний іменник в однині не вживають."
+  },
+  {
+   "id": "one-ones-6",
+   "type": "choice",
+   "q": "There's no milk in the fridge. I'll go and buy ___.",
+   "options": [
+    "one",
+    "ones",
+    "a one",
+    "some"
+   ],
+   "answer": 3,
+   "why": "*Milk* — нелічильний іменник, тому *one* не підходить. Невизначену кількість передає *some*: *I'll buy some.*"
+  },
+  {
+   "id": "one-ones-7",
+   "type": "choice",
+   "q": "I like these trainers, but the ___ in the window are cheaper.",
+   "options": [
+    "one",
+    "ones",
+    "them",
+    "it"
+   ],
+   "answer": 1,
+   "why": "*Trainers* — множина (це видно й з *are*), тому *the ones in the window*. Після *the* не можуть стояти *them* чи *it*."
+  },
+  {
+   "id": "one-ones-8",
+   "type": "choice",
+   "q": "My phone is very old. I'm going to buy a new ___ next month.",
+   "options": [
+    "it",
+    "ones",
+    "one",
+    "some"
+   ],
+   "answer": 2,
+   "why": "*A* + прикметник + *one*: *a new one* (= *a new phone*). *It* означало б той самий старий телефон, *ones* — множину."
+  },
+  {
+   "id": "one-ones-9",
+   "type": "choice",
+   "q": "\"Is that your umbrella?\" — \"No, ___ is over there.\"",
+   "options": [
+    "mine",
+    "my",
+    "me",
+    "the mine"
+   ],
+   "answer": 0,
+   "why": "«Моя» без іменника — *mine*. Після *my* обов'язково йде іменник, а *my one* — лише розмовний британський варіант. Артикль перед *mine* не ставлять."
+  },
+  {
+   "id": "one-ones-10",
+   "type": "choice",
+   "q": "I've got three brothers, and Olena has ___ too.",
+   "options": [
+    "three ones",
+    "three",
+    "three one",
+    "the three"
+   ],
+   "answer": 1,
+   "why": "Одразу після числівника *ones* не ставлять: *Olena has three too.* *Ones* повертається лише з прикметником: *three older ones*."
+  },
+  {
+   "id": "one-ones-11",
+   "type": "choice",
+   "q": "\"Would you like a biscuit?\" — \"No, thanks. I've already had ___.\"",
+   "options": [
+    "it",
+    "a one",
+    "ones",
+    "one"
+   ],
+   "answer": 3,
+   "why": "*One* = *a biscuit* (якесь одне печиво). Артикль без прикметника не потрібен, тому не *a one*. *It* означало б те саме печиво, яке пропонують, — а його ще ніхто не з'їв."
+  },
+  {
+   "id": "one-ones-12",
+   "type": "choice",
+   "q": "There are two buses to the centre. Which ___ is faster?",
+   "options": [
+    "ones",
+    "it",
+    "one",
+    "them"
+   ],
+   "answer": 2,
+   "why": "Вибираємо один автобус із двох (дієслово *is* — однина): *Which one is faster?* *Which ones* було б про кілька, а *which it* не кажуть."
+  },
+  {
+   "id": "one-ones-13",
+   "type": "choice",
+   "q": "I bought this book yesterday and I've already read ___.",
+   "options": [
+    "one",
+    "it",
+    "ones",
+    "a one"
+   ],
+   "answer": 1,
+   "why": "Ідеться про ту саму книжку (*this book*), тому *it*. *One* означало б якусь іншу, будь-яку книжку."
+  },
+  {
+   "id": "one-ones-14",
+   "type": "choice",
+   "q": "I don't like this hotel. The ___ we stayed in last year was much nicer.",
+   "options": [
+    "it",
+    "ones",
+    "that",
+    "one"
+   ],
+   "answer": 3,
+   "why": "«Той, у якому…» — *the one* + уточнення: *the one we stayed in last year*. Дієслово *was* показує однину, тому не *ones*; *the it* і *the that* неможливі."
+  },
+  {
+   "id": "one-ones-15",
+   "type": "choice",
+   "q": "This sandwich is delicious. Can I have another ___?",
+   "options": [
+    "it",
+    "ones",
+    "one",
+    "a one"
+   ],
+   "answer": 2,
+   "why": "*Another one* — «ще один (такий самий)». *Another* уже містить артикль *an*, тому *a one* зайве; *another* вживають з одниною, тому не *ones*."
+  },
+  {
+   "id": "one-ones-16",
+   "type": "choice",
+   "q": "I like green apples, but my children prefer red ___.",
+   "options": [
+    "ones",
+    "one",
+    "them",
+    "it"
+   ],
+   "answer": 0,
+   "why": "*Apples* — множина, тому після прикметника *ones*: *red ones*. Особові займенники *them / it* після прикметника не стоять."
+  },
+  {
+   "id": "one-ones-17",
+   "type": "choice",
+   "q": "I like classical music, but my brother prefers ___.",
+   "options": [
+    "a modern one",
+    "modern ones",
+    "modern one",
+    "modern music"
+   ],
+   "answer": 3,
+   "why": "*Music* — нелічильний іменник, його не можна замінити на *one / ones*. Іменник просто повторюють: *modern music*."
+  },
+  {
+   "id": "one-ones-18",
+   "type": "choice",
+   "q": "\"How many tickets do we need?\" — \"Just ___. I'm going alone.\"",
+   "options": [
+    "a",
+    "one",
+    "ones",
+    "an"
+   ],
+   "answer": 1,
+   "why": "Тут *one* — числівник «один»: важлива саме кількість. Артикль *a / an* не може стояти сам, без іменника."
+  },
+  {
+   "id": "one-ones-19",
+   "type": "fill",
+   "q": "My laptop is broken, so I need to buy a new ___.",
+   "answer": [
+    "one",
+    "laptop"
+   ],
+   "why": "Щоб не повторювати *laptop*, кажемо *a new one*. Повторити іменник (*a new laptop*) теж правильно, але менш природно."
+  },
+  {
+   "id": "one-ones-20",
+   "type": "fill",
+   "q": "These plates are dirty. Take the clean ___ from the cupboard.",
+   "answer": [
+    "ones",
+    "plates"
+   ],
+   "why": "*Plates* — множина, тому *the clean ones*. Після *the* + прикметник слово *ones* обов'язкове (можна й повторити *plates*)."
+  },
+  {
+   "id": "one-ones-21",
+   "type": "fill",
+   "q": "\"Which shoes do you like?\" — \"The ___ on the left.\"",
+   "answer": [
+    "ones",
+    "shoes",
+    "pair"
+   ],
+   "why": "*The ones* + уточнення (*on the left*) — «ті, що ліворуч». *Shoes* — множина, тому *ones*, а не *one*."
+  },
+  {
+   "id": "one-ones-22",
+   "type": "fill",
+   "q": "I've lost my wallet. Have you seen ___?",
+   "answer": [
+    "it"
+   ],
+   "why": "Це конкретний гаманець (*my wallet*), тому *it*. *One* означало б будь-який гаманець: *I need to buy one.*"
+  },
+  {
+   "id": "one-ones-23",
+   "type": "fill",
+   "q": "\"Have you got a charger?\" — \"Yes, I've got ___ in my bag.\"",
+   "answer": [
+    "one",
+    "a charger"
+   ],
+   "why": "Питають про будь-яку зарядку (*a charger*), тому у відповіді *one* — без артикля, бо прикметника немає."
+  },
+  {
+   "id": "one-ones-24",
+   "type": "fill",
+   "q": "This towel is wet. Is there a dry ___?",
+   "answer": [
+    "one",
+    "towel"
+   ],
+   "why": "*A* + прикметник + *one*: *a dry one*. Прикметник в англійській не може стояти без іменника чи *one*."
+  },
+  {
+   "id": "one-ones-25",
+   "type": "fill",
+   "q": "\"Which cake would you like?\" — \"This ___, please.\" (one / ones)",
+   "answer": [
+    "one"
+   ],
+   "why": "*Cake* тут в однині (*which cake*), тому *this one*. *Ones* — лише для множини."
+  },
+  {
+   "id": "one-ones-26",
+   "type": "fill",
+   "q": "The biscuits on this plate are fresh, but the ___ in the box are old.",
+   "answer": [
+    "ones",
+    "biscuits"
+   ],
+   "why": "*Biscuits* — множина, і дієслово *are* це підтверджує: *the ones in the box*."
+  },
+  {
+   "id": "one-ones-27",
+   "type": "fill",
+   "q": "\"Are these your gloves?\" — \"No, ___ are brown.\" (мої)",
+   "answer": [
+    "mine",
+    "my gloves"
+   ],
+   "why": "«Мої» без іменника — *mine*: *Mine are brown.* Форма *my ones* у нормі не вживається."
+  },
+  {
+   "id": "one-ones-28",
+   "type": "fill",
+   "q": "I don't need two pillows. ___ is enough.",
+   "answer": [
+    "One",
+    "One pillow"
+   ],
+   "why": "Тут *one* — числівник: «однієї досить», на противагу *two*. Дієслово в однині (*is*)."
+  },
+  {
+   "id": "one-ones-29",
+   "type": "fill",
+   "q": "There are six boxes, and each ___ weighs ten kilos.",
+   "answer": [
+    "one",
+    "box"
+   ],
+   "why": "Після *each* іменник в однині замінюємо на *one*: *each one* — «кожна (з них)»."
+  },
+  {
+   "id": "one-ones-30",
+   "type": "order",
+   "words": [
+    "I",
+    "need",
+    "a",
+    "bigger",
+    "one"
+   ],
+   "answer": [
+    "I need a bigger one"
+   ],
+   "why": "*A* + прикметник + *one*: *a bigger one*. Артикль стоїть перед прикметником, *one* — після."
+  },
+  {
+   "id": "one-ones-31",
+   "type": "order",
+   "words": [
+    "Which",
+    "one",
+    "do",
+    "you",
+    "want"
+   ],
+   "answer": [
+    "Which one do you want"
+   ],
+   "why": "У питанні *which one* стоїть на початку, далі звичайний порядок питання: *do you want*."
+  },
+  {
+   "id": "one-ones-32",
+   "type": "order",
+   "words": [
+    "The",
+    "ones",
+    "I",
+    "bought",
+    "are",
+    "cheaper"
+   ],
+   "answer": [
+    "The ones I bought are cheaper"
+   ],
+   "why": "*The ones* + уточнення *I bought* («ті, що я купив») — це підмет; після нього дієслово *are*."
+  },
+  {
+   "id": "one-ones-33",
+   "type": "order",
+   "words": [
+    "Can",
+    "I",
+    "have",
+    "another",
+    "one",
+    "please"
+   ],
+   "answer": [
+    "Can I have another one please",
+    "Please can I have another one"
+   ],
+   "why": "*Another one* — «ще один». *Please* може стояти в кінці або на початку прохання."
+  },
+  {
+   "id": "one-ones-34",
+   "type": "order",
+   "words": [
+    "I",
+    "like",
+    "the",
+    "one",
+    "on",
+    "the",
+    "left"
+   ],
+   "answer": [
+    "I like the one on the left"
+   ],
+   "why": "*The one* + уточнення місця: *the one on the left* — «той, що ліворуч»."
+  },
+  {
+   "id": "one-ones-35",
+   "type": "order",
+   "words": [
+    "These",
+    "shoes",
+    "are",
+    "nicer",
+    "than",
+    "the",
+    "black",
+    "ones"
+   ],
+   "answer": [
+    "These shoes are nicer than the black ones",
+    "The black ones are nicer than these shoes"
+   ],
+   "why": "*The* + прикметник + *ones* замість *the black shoes*. З цих слів можна скласти порівняння в обох напрямках."
+  },
+  {
+   "id": "one-ones-36",
+   "type": "order",
+   "words": [
+    "She",
+    "has",
+    "a",
+    "blue",
+    "car",
+    "and",
+    "a",
+    "red",
+    "one"
+   ],
+   "answer": [
+    "She has a blue car and a red one",
+    "She has a red car and a blue one"
+   ],
+   "why": "Іменник називаємо один раз (*car*), удруге замінюємо на *one*: *a red one*. Кольори можна поміняти місцями."
+  }
+ ]
+}

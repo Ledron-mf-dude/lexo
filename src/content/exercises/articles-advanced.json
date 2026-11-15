@@ -18,12 +18,12 @@
    "type": "choice",
    "q": "___ is more important than money.",
    "options": [
-    "Health",
     "The health",
+    "Health",
     "A health",
     "Healths"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Абстрактне поняття взагалі — без артикля: *Health*. *The health* — лише з уточненням (*the health of children*); *a health* і *healths* — неграматично."
   },
   {
@@ -31,12 +31,12 @@
    "type": "choice",
    "q": "My grandfather has ___ wonderful sense of humour.",
    "options": [
-    "a",
-    "the",
     "—",
+    "the",
+    "a",
     "an"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*sense of humour* з прикметником — *a wonderful sense of humour*. *the* — для вже відомого; без артикля лічильне *sense* не стоїть; *an* — перед приголосним звуком."
   },
   {
@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "My uncle is in ___ after the accident, but he's getting better.",
    "options": [
-    "hospital",
+    "hospitals",
     "the hospitals",
     "a hospitals",
-    "hospitals"
+    "hospital"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Установа за призначенням (лікується), британське — *in hospital* (американське *in the hospital*). Множина *hospitals* — неграматично тут."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "They climbed ___ Mount Kilimanjaro last year.",
    "options": [
-    "—",
     "the",
+    "—",
     "a",
     "an"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Окрема гора з *Mount* — без артикля: *Mount Kilimanjaro*. *the* — для хребтів (*the Andes*); *a* і *an* — неграматично."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "___ Swiss are famous for their watches and chocolate.",
    "options": [
-    "The",
-    "—",
     "A",
+    "—",
+    "The",
     "Some of"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Увесь народ через прикметник на *-ss* — *The Swiss*. Без артикля *Swiss are* — неграматично; *A Swiss* — одна людина, а дієслово *are*; *Some of Swiss* — бракує *the*."
   },
   {
@@ -96,12 +96,12 @@
    "type": "choice",
    "q": "Do you play ___ violin?",
    "options": [
-    "the",
+    "an",
     "—",
     "a",
-    "an"
+    "the"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Інструменти — з *the*: *play the violin*. Без артикля — так про ігри (*play chess*); *a* і *an* — «якусь скрипку»."
   },
   {
@@ -122,12 +122,12 @@
    "type": "choice",
    "q": "Mum went to ___ school yesterday to talk to my teacher.",
    "options": [
-    "the",
     "—",
+    "the",
     "a",
     "an"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Мама не вчиться там, вона прийшла в будівлю — *the school*. *go to school* без артикля — ходити вчитися; *a school* — якусь школу, а мова про мою; *an* — перед приголосним."
   },
   {
@@ -135,12 +135,12 @@
    "type": "choice",
    "q": "I'm exhausted. I'm going to ___ bed.",
    "options": [
-    "—",
-    "the",
     "a",
+    "the",
+    "—",
     "an"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*go to bed* — лягати спати, за призначенням, без артикля. *to the bed* — до ліжка як меблів; *a bed* і *an bed* — неграматично в цьому значенні."
   },
   {
@@ -148,12 +148,12 @@
    "type": "choice",
    "q": "___ Smiths have invited us to dinner on Saturday.",
    "options": [
-    "The",
+    "Some",
     "—",
     "A",
-    "Some"
+    "The"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Родина — *the* + прізвище в множині: *The Smiths*. Інші варіанти неграматичні в цьому значенні."
   },
   {
@@ -161,12 +161,12 @@
    "type": "choice",
    "q": "___ Lake Baikal is the deepest lake in the world.",
    "options": [
-    "—",
     "The",
+    "—",
     "A",
     "An"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Озеро з *Lake* — без артикля: *Lake Baikal*. *The Lake Baikal*, *A*, *An* — неграматично."
   },
   {
@@ -238,6 +238,188 @@
     "Life is too short to waste time"
    ],
    "why": "Абстрактне поняття взагалі — *Life* без артикля."
+  },
+  {
+   "id": "articles-advanced-20",
+   "type": "choice",
+   "q": "She was elected ___ of the committee last year.",
+   "options": [
+    "a chair",
+    "chair",
+    "one chair",
+    "chairs"
+   ],
+   "answer": 1,
+   "why": "Єдина посада після *elect, appoint, become* часто без артикля: *She was elected chair.* *a chair* означало б «одна з кількох голів», а така посада одна. (*the chair* теж було б правильно, але такого варіанта тут немає.)"
+  },
+  {
+   "id": "articles-advanced-21",
+   "type": "choice",
+   "q": "They walked along the beach hand in ___.",
+   "options": [
+    "the hand",
+    "a hand",
+    "hand",
+    "hands"
+   ],
+   "answer": 2,
+   "why": "У парних і повторюваних виразах артикль зникає: *hand in hand, side by side, face to face, day after day*."
+  },
+  {
+   "id": "articles-advanced-22",
+   "type": "choice",
+   "q": "The stone hit him on ___ head.",
+   "options": [
+    "a",
+    "an",
+    "—",
+    "the"
+   ],
+   "answer": 3,
+   "why": "Коли власник уже названий додатком (*him*), частину тіла після прийменника вживають з *the*: *hit him on the head, take her by the hand*. *a head* означало б «якусь голову», а без артикля лічильний іменник в однині не стоїть."
+  },
+  {
+   "id": "articles-advanced-23",
+   "type": "choice",
+   "q": "Humans first travelled into ___ in 1961.",
+   "options": [
+    "space",
+    "the space",
+    "a space",
+    "spaces"
+   ],
+   "answer": 0,
+   "why": "*space* у значенні «космос» — без артикля, як і *nature, society*. *the space / a space* — це «місце, проміжок»: *the space between the houses*."
+  },
+  {
+   "id": "articles-advanced-24",
+   "type": "fill",
+   "q": "She has ___ excellent knowledge of Ukrainian law.",
+   "answer": [
+    "an"
+   ],
+   "why": "*knowledge* нелічильне, але з прикметником і *of* означає «певний рівень знань» і бере *a / an*: *a good knowledge of…*, *an excellent knowledge of…* Перед голосним звуком — *an*."
+  },
+  {
+   "id": "articles-advanced-25",
+   "type": "fill",
+   "q": "I'm interested in ___ history of jazz.",
+   "answer": [
+    "the"
+   ],
+   "why": "Абстрактний іменник, уточнений *of*-фразою, стає конкретним: *the history of jazz*. Без уточнення — без артикля: *I'm interested in history.*"
+  },
+  {
+   "id": "articles-advanced-26",
+   "type": "fill",
+   "q": "The cleaners are paid by ___ hour.",
+   "answer": [
+    "the"
+   ],
+   "why": "«За одиницю» — *by the* + однина: *paid by the hour, sold by the kilo*. Порівняйте з *£15 an hour*, де після суми стоїть *a / an*."
+  },
+  {
+   "id": "articles-advanced-27",
+   "type": "fill",
+   "q": "We listened to the match on ___ radio.",
+   "answer": [
+    "the"
+   ],
+   "why": "*on the radio* — з *the*, як і *on the phone, on the internet*. Але *on TV, by email* — без артикля."
+  },
+  {
+   "id": "articles-advanced-28",
+   "type": "fill",
+   "q": "I love ___ modern architecture.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Прикметник не робить абстрактне чи нелічильне поняття конкретним: *modern architecture, Ukrainian history* — без артикля. *the* з'являється з *of*-уточненням: *the architecture of Lviv*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-advanced-29",
+   "type": "fill",
+   "q": "In ___ 1960s, pop music changed completely.",
+   "answer": [
+    "the"
+   ],
+   "why": "Десятиліття — з *the*: *in the 1960s, in the nineties*. Окремий рік — без артикля: *in 1965*."
+  },
+  {
+   "id": "articles-advanced-30",
+   "type": "order",
+   "words": [
+    "The",
+    "giant",
+    "panda",
+    "is",
+    "an",
+    "endangered",
+    "species"
+   ],
+   "answer": [
+    "The giant panda is an endangered species"
+   ],
+   "why": "Про вид як ціле — *the* + однина: *the giant panda*. *an endangered species* — «один із видів під загрозою»; *species* не змінюється в множині.",
+   "hint": "Велика панда — зникомий вид."
+  },
+  {
+   "id": "articles-advanced-31",
+   "type": "order",
+   "words": [
+    "He",
+    "took",
+    "the",
+    "child",
+    "by",
+    "the",
+    "hand"
+   ],
+   "answer": [
+    "He took the child by the hand"
+   ],
+   "why": "Власника названо додатком (*the child*), тому частина тіла після прийменника — з *the*: *by the hand*.",
+   "hint": "Він узяв дитину за руку."
+  },
+  {
+   "id": "articles-advanced-32",
+   "type": "order",
+   "words": [
+    "They",
+    "lived",
+    "together",
+    "as",
+    "husband",
+    "and",
+    "wife"
+   ],
+   "answer": [
+    "They lived together as husband and wife"
+   ],
+   "why": "Пара іменників, що утворюють одне ціле, — без артиклів: *husband and wife, mother and baby*.",
+   "hint": "Вони жили разом як чоловік і дружина."
+  },
+  {
+   "id": "articles-advanced-33",
+   "type": "order",
+   "words": [
+    "Modern",
+    "art",
+    "is",
+    "not",
+    "always",
+    "easy",
+    "to",
+    "understand"
+   ],
+   "answer": [
+    "Modern art is not always easy to understand"
+   ],
+   "why": "*Modern art* — загальне поняття, тому без артикля, хоча перед іменником є прикметник.",
+   "hint": "Сучасне мистецтво не завжди легко зрозуміти."
   }
  ]
 }

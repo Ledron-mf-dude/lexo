@@ -125,7 +125,9 @@
    "answer": [
     "can't",
     "cannot",
-    "won't be able to"
+    "won't be able to",
+    "will not be able to",
+    "am not able to"
    ],
    "why": "Неможливість у майбутньому найчастіше передаємо через *can't*: *I can't come tomorrow.* *won't be able to* — той самий зміст, теж правильно.",
    "hint": "(can)"
@@ -146,7 +148,9 @@
    "answer": [
     "couldn't",
     "could not",
-    "wasn't able to"
+    "wasn't able to",
+    "was not able to",
+    "was unable to"
    ],
    "why": "Про невдачу в минулому кажемо *couldn't* (або *wasn't able to*): *I couldn't find my keys.* У запереченні *couldn't* підходить і для конкретного випадку.",
    "hint": "(can) — заперечення в минулому"
@@ -196,12 +200,12 @@
    "q": "___ I use your phone?",
    "options": [
     "Can",
-    "Must",
-    "Should",
-    "Would"
+    "Am",
+    "Do",
+    "Have"
    ],
    "answer": 0,
-   "why": "Просимо дозволу — *Can I…?*: *Can I use your phone?* *Must / Should I* питали б про обов'язок, *Would I* — неправильне."
+   "why": "Просимо дозволу — *Can I…?*: *Can I use your phone?* Питання з *can* будують без допоміжних дієслів, тому *Do I use…* тут не підходить за змістом, а *Am I use* і *Have I use* — неграматичні."
   },
   {
    "id": "can-could-be-able-to-17",
@@ -295,7 +299,7 @@
     "can"
    ],
    "answer": 1,
-   "why": "Дозвіл у минулому, правило на роботі — *were allowed to*. *could to* — помилка, *must* означало б обов'язок."
+   "why": "Дозвіл у минулому — *were allowed to*: *Last year we were allowed to leave work early on Fridays.* Про загальний дозвіл можна було б сказати й *could*, але без *to*: *could to* — помилка. *must* означало б обов'язок, *can* — теперішній час."
   },
   {
    "id": "can-could-be-able-to-23",
@@ -317,7 +321,7 @@
    "answer": [
     "can"
    ],
-   "why": "*can* — «буває»: *It can be really hot here in July* (іноді буває дуже спекотно)."
+   "why": "*can* — «буває», загальна можливість: *It can be really hot here in July* (іноді буває дуже спекотно). Для прогнозу на конкретний день сказали б *might / could*."
   },
   {
    "id": "can-could-be-able-to-25",
@@ -327,6 +331,219 @@
     "to"
    ],
    "why": "*manage to* + дієслово — «вдалося»: *I managed to lift it.*"
+  },
+  {
+   "id": "can-could-be-able-to-26",
+   "type": "choice",
+   "q": "She ___ drive, so she takes the bus to work.",
+   "options": [
+    "doesn't can",
+    "can't",
+    "not can",
+    "can't to"
+   ],
+   "answer": 1,
+   "why": "Заперечення від *can* — *can't* (*cannot*) + дієслово без *to*: *She can't drive.* *doesn't can* — з модальними не вживають *do / does*; *not can* — неправильний порядок; *can't to* — зайве *to*."
+  },
+  {
+   "id": "can-could-be-able-to-27",
+   "type": "choice",
+   "q": "The fire spread quickly, but everyone ___ get out of the building.",
+   "options": [
+    "could",
+    "can",
+    "managed to",
+    "was able"
+   ],
+   "answer": 2,
+   "why": "Одна конкретна вдала дія в минулому, та ще й із зусиллям, — *managed to*: *everyone managed to get out*. *could* у ствердженні про один випадок не вживають; *can* — теперішній час; після *was able* бракує *to*."
+  },
+  {
+   "id": "can-could-be-able-to-28",
+   "type": "choice",
+   "q": "If you book today, you might ___ get cheaper tickets.",
+   "options": [
+    "can",
+    "to be able to",
+    "could",
+    "be able to"
+   ],
+   "answer": 3,
+   "why": "Після іншого модального (*might*) *can* стояти не може — потрібне *be able to* без *to* попереду: *you might be able to get cheaper tickets*. *might can* і *might could* — два модальні поспіль; *might to be* — після модального немає *to*."
+  },
+  {
+   "id": "can-could-be-able-to-29",
+   "type": "choice",
+   "q": "The joke was so silly that I couldn't help ___.",
+   "options": [
+    "laughing",
+    "to laugh",
+    "laugh",
+    "laughed"
+   ],
+   "answer": 0,
+   "why": "*can't / couldn't help* + *-ing* — «не можу не…»: *I couldn't help laughing* (не міг не засміятися). Інфінітив (*to laugh*, *laugh*) і минула форма (*laughed*) після *help* у цьому виразі не вживаються."
+  },
+  {
+   "id": "can-could-be-able-to-30",
+   "type": "choice",
+   "q": "Why did you drive so fast? You ___ had an accident!",
+   "options": [
+    "can have",
+    "could",
+    "could have",
+    "could has"
+   ],
+   "answer": 2,
+   "why": "Те, що могло статися в минулому, але не сталося, — *could have* + третя форма: *You could have had an accident!* *could had* — після *could* потрібне *have*; *could has* — після модального *have* не змінюється; *can have* про минуле не вживають."
+  },
+  {
+   "id": "can-could-be-able-to-31",
+   "type": "choice",
+   "q": "It ___ get very windy on this coast in autumn, so bring a jacket.",
+   "options": [
+    "cans",
+    "can",
+    "is able to",
+    "manages to"
+   ],
+   "answer": 1,
+   "why": "Загальна можливість («буває») — *can*: *It can get very windy here.* *cans* — модальне не бере *-s*; *is able to* і *manages to* — про вміння та зусилля людей, а не про погоду."
+  },
+  {
+   "id": "can-could-be-able-to-32",
+   "type": "choice",
+   "q": "When we were kids, we ___ stay up late at weekends. Our parents didn't mind.",
+   "options": [
+    "can",
+    "could to",
+    "are allowed to",
+    "could"
+   ],
+   "answer": 3,
+   "why": "Загальний дозвіл у минулому — *could* (або *were allowed to*): *we could stay up late at weekends*. *could to* — після *could* немає *to*; *can* і *are allowed to* — теперішній час, а мова про дитинство."
+  },
+  {
+   "id": "can-could-be-able-to-33",
+   "type": "fill",
+   "q": "I love ___ able to work from home.",
+   "answer": [
+    "being"
+   ],
+   "why": "Після *love* потрібна форма з *-ing*, а в *can* її немає, тому — *being able to*: *I love being able to work from home.*"
+  },
+  {
+   "id": "can-could-be-able-to-34",
+   "type": "fill",
+   "q": "___ she speak any other languages? — Yes, she can.",
+   "answer": [
+    "Can"
+   ],
+   "why": "Питання про вміння — *Can* + підмет + дієслово, без *do / does*: *Can she speak any other languages?* Відповідь *Yes, she can* підказує дієслово."
+  },
+  {
+   "id": "can-could-be-able-to-35",
+   "type": "fill",
+   "q": "He broke his leg last month, so he ___ play in yesterday's match.",
+   "answer": [
+    "couldn't",
+    "could not",
+    "wasn't able to",
+    "was not able to",
+    "was unable to"
+   ],
+   "why": "Неможливість у минулому — *couldn't*: *he couldn't play in yesterday's match*. У запереченні *couldn't* підходить і для одного випадку; *wasn't able to* і *was unable to* — теж правильно.",
+   "hint": "(can) — заперечення в минулому"
+  },
+  {
+   "id": "can-could-be-able-to-36",
+   "type": "fill",
+   "q": "We were late, but we ___ to catch the last train.",
+   "answer": [
+    "managed",
+    "were able"
+   ],
+   "why": "Одна вдала дія в минулому — *managed to* або *were able to*: *we managed to catch the last train*. *could* тут не підходить (і після нього не було б *to*)."
+  },
+  {
+   "id": "can-could-be-able-to-37",
+   "type": "fill",
+   "q": "I have never ___ able to whistle.",
+   "answer": [
+    "been"
+   ],
+   "why": "Present Perfect від *can* — *have been able to*: *I have never been able to whistle* (ніколи не вмів свистіти)."
+  },
+  {
+   "id": "can-could-be-able-to-38",
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "play",
+    "the",
+    "guitar"
+   ],
+   "answer": [
+    "Can you play the guitar"
+   ],
+   "why": "Питання про вміння: *Can* + підмет + дієслово без *to*: *Can you play the guitar?*",
+   "hint": "Ти вмієш грати на гітарі?"
+  },
+  {
+   "id": "can-could-be-able-to-39",
+   "type": "order",
+   "words": [
+    "She",
+    "can't",
+    "come",
+    "to",
+    "the",
+    "phone",
+    "right",
+    "now"
+   ],
+   "answer": [
+    "She can't come to the phone right now",
+    "Right now she can't come to the phone"
+   ],
+   "why": "Заперечення — *can't* + дієслово без *to*: *She can't come to the phone right now.* *Right now* може стояти й на початку.",
+   "hint": "Вона зараз не може підійти до телефону."
+  },
+  {
+   "id": "can-could-be-able-to-40",
+   "type": "order",
+   "words": [
+    "We",
+    "managed",
+    "to",
+    "find",
+    "a",
+    "cheap",
+    "hotel"
+   ],
+   "answer": [
+    "We managed to find a cheap hotel"
+   ],
+   "why": "*managed to* + дієслово — вдалося (одна конкретна дія в минулому): *We managed to find a cheap hotel.*",
+   "hint": "Нам вдалося знайти дешевий готель."
+  },
+  {
+   "id": "can-could-be-able-to-41",
+   "type": "order",
+   "words": [
+    "You",
+    "could",
+    "have",
+    "told",
+    "me",
+    "earlier"
+   ],
+   "answer": [
+    "You could have told me earlier"
+   ],
+   "why": "*could have* + третя форма — міг, але не зробив (докір): *You could have told me earlier.*",
+   "hint": "Ти міг би сказати мені раніше."
   }
  ]
 }

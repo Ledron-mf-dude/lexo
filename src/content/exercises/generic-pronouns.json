@@ -11,7 +11,7 @@
     "There"
    ],
    "answer": 0,
-   "why": "*you* — будь-хто: *You can't smoke here.* *One must* вимагав би *not*, а *It / There* не підходять."
+   "why": "*you* — будь-хто: *You can't smoke here.* *One must can't* — два модальні дієслова поспіль неможливі; *It* і *There* не означають людей."
   },
   {
    "id": "generic-pronouns-2",
@@ -21,10 +21,10 @@
     "They",
     "One",
     "It",
-    "We"
+    "Them"
    ],
    "answer": 0,
-   "why": "*They say* — «кажуть» (невизначені люди). *One say* — неграматично й надто формально; *It say* — неграматично; *We say* — «ми (самі) кажемо», а не «кажуть»."
+   "why": "*They say* — «кажуть» (невизначені люди). *One* вимагав би *says* і звучить надто формально; *It say* — неграматично (*It is said* — пасив); *Them* — об'єктна форма, підметом не буває."
   },
   {
    "id": "generic-pronouns-3",
@@ -37,7 +37,7 @@
     "It"
    ],
    "answer": 0,
-   "why": "*One* — формально, і далі *one's*: *One should keep one's promises.* *You* і *They* не поєднуються з *one's* далі в реченні; *It* — не про людей."
+   "why": "*One* — формально, і далі в реченні *one's*: *One should keep one's promises.* *You* і *They* не поєднуються з *one's* (було б *your / their promises*) — займенники в одному реченні не змішують; *It* — не про людей."
   },
   {
    "id": "generic-pronouns-4",
@@ -46,11 +46,11 @@
    "options": [
     "you",
     "one's",
-    "they",
+    "your",
     "it"
    ],
    "answer": 0,
-   "why": "*you* — будь-хто: *How do you get to the station?* *one's* — присвійна форма; *they* — «вони», конкретні люди; *it* — не про людей."
+   "why": "*you* — будь-хто: *How do you get to the station?* («Як дістатися?»). *one's* і *your* — присвійні форми, підметом не бувають; *it* — не про людей. З *one* було б *How does one get…*"
   },
   {
    "id": "generic-pronouns-5",
@@ -59,11 +59,11 @@
    "options": [
     "They",
     "One",
-    "You",
+    "There",
     "We are"
    ],
    "answer": 0,
-   "why": "*they* — невизначені люди, влада: *They are building a new metro line.* *One are* — неграматично; *You are building* — «ти будуєш»; *We are are* — подвоєння."
+   "why": "*they* — невизначені люди, влада, будівельники: *They are building a new metro line* («Будують…»). *One are* — неграматично (*one* — однина); *There are building* — *there* не замінює виконавця; *We are are* — подвоєння."
   },
   {
    "id": "generic-pronouns-6",
@@ -94,7 +94,7 @@
   {
    "id": "generic-pronouns-8",
    "type": "choice",
-   "q": "It's important to look after ___. (formal)",
+   "q": "One should learn to laugh at ___.",
    "options": [
     "oneself",
     "yourself",
@@ -102,7 +102,7 @@
     "themself"
    ],
    "answer": 0,
-   "why": "Зворотна форма від *one* — *oneself*. *yourself* — розмовний варіант від *you*; *ourself* і *themself* — нестандартні форми."
+   "why": "Зворотна форма від *one* — *oneself*: *One should learn to laugh at oneself.* *yourself* належить до *you*, а *one* і *you* в одному реченні не змішують; *ourself* — нестандартна форма; *themself* не узгоджується з *one* у формальній нормі."
   },
   {
    "id": "generic-pronouns-9",
@@ -115,16 +115,17 @@
     "It"
    ],
    "answer": 0,
-   "why": "*People think…* — люди вважають. *Peoples* — «народи»; *One think* — неграматично; *It think* — не про людей."
+   "why": "*People think…* — «люди вважають»: без артикля, дієслово в множині. *Peoples* — «народи»; *One think* — неграматично (треба *thinks*); *It think* — не про людей."
   },
   {
    "id": "generic-pronouns-10",
    "type": "fill",
-   "q": "___ never know what will happen. (you)",
+   "q": "___ never know what will happen.",
    "answer": [
     "You"
    ],
-   "why": "*You never know* — ніколи не знаєш."
+   "why": "*You never know* — «ніколи не знаєш»: *you* тут про будь-кого. З *one* дієслово було б в однині: *One never knows.*",
+   "hint": "(«ніколи не знаєш»)"
   },
   {
    "id": "generic-pronouns-11",
@@ -135,7 +136,7 @@
     "they",
     "people"
    ],
-   "why": "*you / they / people drive on the left*."
+   "why": "Про людей в іншій країні кажуть *they* або *people*; *you* теж можливе — «там їздиш лівим боком» (будь-хто, хто туди потрапить). З *one* було б *drives*."
   },
   {
    "id": "generic-pronouns-12",
@@ -144,7 +145,7 @@
    "answer": [
     "one's"
    ],
-   "why": "Присвійна форма від *one* — *one's*."
+   "why": "Присвійна форма від *one* — *one's*: *do one's best*. *your* тут змішало б два займенники; в AmE трапляється також *his* або *their*."
   },
   {
    "id": "generic-pronouns-13",
@@ -154,7 +155,7 @@
     "They",
     "People"
    ],
-   "why": "*They / People say…* — кажуть."
+   "why": "*They say… / People say…* — «кажуть»: англійському реченню потрібен підмет. Формальніше — пасив *It is said that…*"
   },
   {
    "id": "generic-pronouns-14",
@@ -164,7 +165,7 @@
     "You",
     "People"
    ],
-   "why": "*You have to be 18* — будь-хто має бути повнолітнім.",
+   "why": "*You have to be 18* — «треба мати 18 років»: *you* означає будь-кого. *People have to be 18* теж можливе. З *one* було б *has*.",
    "hint": "(узагальнено — будь-хто)"
   },
   {
@@ -175,7 +176,7 @@
     "allowed",
     "permitted"
    ],
-   "why": "Пасив замість узагальненого підмета: *Smoking is not allowed.*"
+   "why": "Пасив замість узагальненого підмета: *Smoking is not allowed / permitted here* = *You can't smoke here.* Пасив звучить офіційніше — так пишуть на табличках."
   },
   {
    "id": "generic-pronouns-16",
@@ -190,7 +191,7 @@
    "answer": [
     "You can buy tickets online"
    ],
-   "why": "*You can buy…* — будь-хто може купити.",
+   "why": "*You can buy…* — «можна купити»: українське безособове речення англійською отримує підмет *you* (будь-хто).",
    "hint": "Квитки можна купити онлайн."
   },
   {
@@ -207,7 +208,7 @@
    "answer": [
     "They say it will rain tomorrow"
    ],
-   "why": "*They say…* — кажуть.",
+   "why": "*They say…* — «кажуть»: підмет *they* означає невизначених людей. *that* після *say* можна пропустити.",
    "hint": "Кажуть, що завтра буде дощ."
   },
   {
@@ -223,7 +224,7 @@
    "answer": [
     "People often forget their passwords"
    ],
-   "why": "*People often forget…* — люди загалом.",
+   "why": "*People* — «люди загалом»: без артикля, дієслово в множині, присвійний займенник *their*. *often* стоїть перед основним дієсловом.",
    "hint": "Люди часто забувають паролі."
   },
   {
@@ -251,7 +252,7 @@
     "There"
    ],
    "answer": 1,
-   "why": "*They say* — кажуть. *One say* — неграматично; *It say* — не про людей; *There say* — неграматично."
+   "why": "*They say* — «кажуть». *One say* — неграматично (*one* вимагає *says*); *It say* — неграматично; *There say* — *there* не може бути виконавцем дії."
   },
   {
    "id": "generic-pronouns-21",
@@ -259,10 +260,231 @@
    "q": "How do ___ turn this machine on?",
    "answer": [
     "you",
-    "one"
+    "we",
+    "people"
    ],
-   "why": "*How do you turn it on?* — будь-хто.",
+   "why": "*How do you turn it on?* — «Як це вмикається?»: *you* про будь-кого. *we* і *people* теж можливі. З *one* було б *How does one turn…*, тому після *do* воно не підходить.",
    "hint": "(узагальнено — будь-хто)"
+  },
+  {
+   "id": "generic-pronouns-22",
+   "type": "choice",
+   "q": "One should think carefully before ___ signs a contract.",
+   "options": [
+    "you",
+    "we",
+    "one",
+    "it"
+   ],
+   "answer": 2,
+   "why": "Почавши з *one*, продовжують так само: *before one signs*. *you* і *we* змішали б різні займенники, до того ж після них було б *sign* без *-s*; *it* — не про людей. В AmE тут можливе також *he* або *they* (тоді *they sign*)."
+  },
+  {
+   "id": "generic-pronouns-23",
+   "type": "choice",
+   "q": "Which sentence is correct in formal British English?",
+   "options": [
+    "One should never forget your friends.",
+    "One should never forget ones friends.",
+    "One should never forgets one's friends.",
+    "One should never forget one's friends."
+   ],
+   "answer": 3,
+   "why": "Після *one* — присвійна форма *one's* з апострофом: *One should never forget one's friends.* *your* змішує два займенники; *ones* без апострофа — множина слова *one*; після *should* дієслово без *-s*."
+  },
+  {
+   "id": "generic-pronouns-24",
+   "type": "choice",
+   "q": "___ put the bus fares up again last month. It's the third time this year!",
+   "options": [
+    "One",
+    "It",
+    "They",
+    "There"
+   ],
+   "answer": 2,
+   "why": "*They* — «вони там»: влада, перевізник, ті, хто вирішує («знову підняли ціни»). *One* вживають лише для загальних істин, а не для конкретної події; *It* і *There* не означають виконавця."
+  },
+  {
+   "id": "generic-pronouns-25",
+   "type": "choice",
+   "q": "I'm Ukrainian, and in Ukraine ___ usually eat borscht with sour cream. I love it too.",
+   "options": [
+    "one",
+    "it",
+    "there",
+    "we"
+   ],
+   "answer": 3,
+   "why": "Мовець сам належить до групи, тому *we*: *in Ukraine we eat…* *one* вимагало б *eats* і звучить надто книжно; *it* і *there* не означають людей. *they* сказав би іноземець."
+  },
+  {
+   "id": "generic-pronouns-26",
+   "type": "choice",
+   "q": "One never ___ what the weather will be like in April.",
+   "options": [
+    "know",
+    "are knowing",
+    "knowing",
+    "knows"
+   ],
+   "answer": 3,
+   "why": "Узагальнене *one* — третя особа однини, тому *knows*: *One never knows.* З *you* було б *You never know*."
+  },
+  {
+   "id": "generic-pronouns-27",
+   "type": "choice",
+   "q": "English ___ all over the world.",
+   "options": [
+    "speaks",
+    "is speaking",
+    "is spoken",
+    "they speak"
+   ],
+   "answer": 2,
+   "why": "Підмет *English* не виконує дію, тому пасив: *English is spoken* = *They / People speak English all over the world.* *speaks* і *is speaking* означали б, що мова сама розмовляє; *English they speak* — два підмети."
+  },
+  {
+   "id": "generic-pronouns-28",
+   "type": "fill",
+   "q": "It's easy to lose ___ way in a city like Venice.",
+   "answer": [
+    "one's",
+    "your"
+   ],
+   "why": "Присвійна форма узагальненого займенника: формально *one's way*, у звичайному мовленні *your way* — «заблукати» (про будь-кого).",
+   "hint": "(про будь-кого)"
+  },
+  {
+   "id": "generic-pronouns-29",
+   "type": "fill",
+   "q": "One has to learn to rely on ___ in difficult times.",
+   "answer": [
+    "oneself"
+   ],
+   "why": "Зворотна форма від *one* — *oneself*. *yourself* належить до *you*: *You have to learn to rely on yourself.* Займенники в одному реченні не змішують."
+  },
+  {
+   "id": "generic-pronouns-30",
+   "type": "fill",
+   "q": "___ don't let you use a calculator in this exam.",
+   "answer": [
+    "They"
+   ],
+   "why": "*They* — організатори, ті, хто встановлює правила: «не дозволяють». *you* далі в реченні — будь-який учасник іспиту.",
+   "hint": "(організатори)"
+  },
+  {
+   "id": "generic-pronouns-31",
+   "type": "fill",
+   "q": "If anyone phones while I'm out, ask ___ to call back after three.",
+   "answer": [
+    "them",
+    "him or her"
+   ],
+   "why": "Після *anyone, someone, everyone*, коли стать невідома, — *they / them / their*: *ask them*. *him or her* можливе, але важке; саме *him* звучить застаріло."
+  },
+  {
+   "id": "generic-pronouns-32",
+   "type": "fill",
+   "q": "How ___ one become a member of this club?",
+   "answer": [
+    "does"
+   ],
+   "why": "Узагальнене *one* — третя особа однини, тому в питанні *does*: *How does one become…?* У розмові сказали б *How do you become…?*",
+   "hint": "(do)"
+  },
+  {
+   "id": "generic-pronouns-33",
+   "type": "order",
+   "words": [
+    "You",
+    "never",
+    "know",
+    "what",
+    "might",
+    "happen"
+   ],
+   "answer": [
+    "You never know what might happen"
+   ],
+   "why": "*You never know* — «ніколи не знаєш»: *you* про будь-кого; *never* стоїть перед основним дієсловом.",
+   "hint": "Ніколи не знаєш, що може статися."
+  },
+  {
+   "id": "generic-pronouns-34",
+   "type": "order",
+   "words": [
+    "They're",
+    "building",
+    "a",
+    "new",
+    "hospital",
+    "near",
+    "the",
+    "station"
+   ],
+   "answer": [
+    "They're building a new hospital near the station",
+    "Near the station they're building a new hospital"
+   ],
+   "why": "«Будують» — *They're building*: підмет *they* означає невизначених виконавців (владу, будівельну фірму).",
+   "hint": "Біля вокзалу будують нову лікарню."
+  },
+  {
+   "id": "generic-pronouns-35",
+   "type": "order",
+   "words": [
+    "One",
+    "must",
+    "learn",
+    "from",
+    "one's",
+    "mistakes"
+   ],
+   "answer": [
+    "One must learn from one's mistakes"
+   ],
+   "why": "Формальне *one* і його присвійна форма *one's*: *learn from one's mistakes* — «вчитися на своїх помилках».",
+   "hint": "Слід учитися на власних помилках."
+  },
+  {
+   "id": "generic-pronouns-36",
+   "type": "order",
+   "words": [
+    "How",
+    "do",
+    "you",
+    "switch",
+    "this",
+    "printer",
+    "on"
+   ],
+   "answer": [
+    "How do you switch this printer on",
+    "How do you switch on this printer"
+   ],
+   "why": "«Як вмикається…?» — *How do you…?*: *you* про будь-кого. *switch on* — подільне фразове дієслово, тож *on* може стояти до або після додатка.",
+   "hint": "Як вмикається цей принтер?"
+  },
+  {
+   "id": "generic-pronouns-37",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "said",
+    "that",
+    "he",
+    "is",
+    "very",
+    "rich"
+   ],
+   "answer": [
+    "It is said that he is very rich"
+   ],
+   "why": "Пасивна альтернатива до *They say he is very rich*: *It is said that…* — «кажуть, що…» у формальному стилі.",
+   "hint": "Кажуть, що він дуже багатий."
   }
  ]
 }

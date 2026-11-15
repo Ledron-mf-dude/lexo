@@ -31,12 +31,12 @@
    "type": "choice",
    "q": "Be ___ tomorrow. The meeting starts at 9.",
    "options": [
-    "on time",
-    "in time",
     "at the end",
+    "in time",
+    "on time",
     "in the end"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Бути пунктуальним, прийти точно на початок — *Be on time.* *in time* — «встигнути до чогось», а тут вимога пунктуальності; *at the end* і *in the end* — «наприкінці / зрештою»."
   },
   {
@@ -45,11 +45,11 @@
    "q": "___ of the film, he dies.",
    "options": [
     "In the end",
-    "At the end",
+    "By end",
     "On the end",
-    "By end"
+    "At the end"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*At the end of* + що саме (фільму) — наприкінці. *In the end* — «зрештою», без *of*."
   },
   {
@@ -57,12 +57,12 @@
    "type": "choice",
    "q": "We tried a lot of things. ___, we succeeded.",
    "options": [
-    "At the end",
     "In the end",
+    "At the end",
     "On the end",
     "End"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*In the end* — «зрештою, після всього»: *In the end, we succeeded.*"
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "at the end ___ the month",
    "options": [
-    "of",
     "in",
+    "of",
     "at",
     "to"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*at the end of the month* — сталий вираз з *of*."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "He waited for hours and ___ she came.",
    "options": [
-    "at last",
-    "in time",
     "on time",
+    "in time",
+    "at last",
     "at the end of"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*at last* — «нарешті» після довгого чекання. *in time* і *on time* — про своєчасність, а не про довге чекання; *at the end of* потребує іменника."
   },
   {
@@ -96,12 +96,12 @@
    "type": "choice",
    "q": "I arrived ___ for the film — just before it started.",
    "options": [
-    "in time",
+    "at last",
     "on time",
     "at time",
-    "at last"
+    "in time"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*in time for* — встиг до початку: *just before it started*. *on time* — «точно за розкладом», тут же акцент на тому, що встиг до початку; *at time* — такого виразу немає; *at last* — «нарешті»."
   },
   {
@@ -111,7 +111,7 @@
    "answer": [
     "on"
    ],
-   "why": "*on time* — точно в запланований час."
+   "why": "*On time* — точно в запланований час, без запізнення: слово *exactly* підказує, що йдеться про розклад."
   },
   {
    "id": "on-time-in-time-10",
@@ -120,7 +120,7 @@
    "answer": [
     "in"
    ],
-   "why": "*in time to* — встигли побачити початок."
+   "why": "*In time to* + дієслово — «встигнути щось зробити»: приїхали достатньо рано, щоб побачити початок."
   },
   {
    "id": "on-time-in-time-11",
@@ -139,7 +139,7 @@
    "answer": [
     "in"
    ],
-   "why": "*in the end* — «зрештою, після всього»."
+   "why": "*In the end* — «зрештою, після всього» (без *of*): після довгої суперечки таки дійшли згоди."
   },
   {
    "id": "on-time-in-time-13",
@@ -159,12 +159,12 @@
    "type": "choice",
    "q": "Will we get there ___ for dinner?",
    "options": [
-    "in time",
     "on time",
+    "in time",
     "at the end",
     "at last"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*in time for dinner* — встигнути до вечері. *on time* — «за розкладом», а тут питання, чи встигнемо до вечері; *at the end* і *at last* — інший зміст."
   },
   {
@@ -172,12 +172,12 @@
    "type": "choice",
    "q": "___ the story, the hero goes home.",
    "options": [
-    "At the end of",
-    "In the end of",
     "On the end of",
+    "In the end of",
+    "At the end of",
     "At end of"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*At the end of* — наприкінці чогось (історії). *In the end of* — помилка."
   },
   {
@@ -185,12 +185,12 @@
    "type": "choice",
    "q": "After three hours of waiting, ___ the bus came!",
    "options": [
-    "at last",
+    "at the end",
     "on time",
     "in time",
-    "at the end"
+    "at last"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Після довгого чекання — *at last*. *on time* і *in time* — «вчасно», а автобус запізнився на три години; *at the end* — «наприкінці»."
   },
   {
@@ -206,7 +206,7 @@
    "answer": [
     "The train left on time"
    ],
-   "why": "*on time* — вчасно, за розкладом.",
+   "why": "*On time* — вчасно, за розкладом. Вираз стоїть у кінці речення, після дієслова.",
    "hint": "Потяг вирушив вчасно (за розкладом)."
   },
   {
@@ -224,7 +224,7 @@
    "answer": [
     "I got home in time for dinner"
    ],
-   "why": "*in time for* — встиг до чогось.",
+   "why": "*In time for* + іменник — «встигнути до чогось»: *in time for dinner*. Перед *home* прийменника немає: *got home*.",
    "hint": "Я встиг додому до вечері."
   },
   {
@@ -244,7 +244,7 @@
     "In the end, we stayed at home",
     "We stayed at home in the end"
    ],
-   "why": "*In the end* — зрештою.",
+   "why": "*In the end* — «зрештою»: підсумок після вагань чи подій. Може стояти на початку (часто з комою) або в кінці речення.",
    "hint": "Зрештою ми залишилися вдома."
   },
   {
@@ -262,7 +262,7 @@
    "answer": [
     "We met at the end of May"
    ],
-   "why": "*at the end of May* — наприкінці травня.",
+   "why": "*At the end of* + період — «наприкінці»: *at the end of May*.",
    "hint": "Ми зустрілися наприкінці травня."
   },
   {
@@ -299,6 +299,184 @@
     "in"
    ],
    "why": "*just in time* — в останню мить, ледь встигли."
+  },
+  {
+   "id": "on-time-in-time-24",
+   "type": "choice",
+   "q": "There's a short quiz ___ of each chapter.",
+   "options": [
+    "in the end",
+    "on the end",
+    "at the end",
+    "at last"
+   ],
+   "answer": 2,
+   "why": "*At the end of* + що саме — «наприкінці (розділу)». *In the end* означає «зрештою» і не має після себе *of*; *at last* — «нарешті»."
+  },
+  {
+   "id": "on-time-in-time-25",
+   "type": "choice",
+   "q": "___, I'd like to thank everyone who helped us.",
+   "options": [
+    "At last",
+    "At the last",
+    "In the last",
+    "Lastly"
+   ],
+   "answer": 3,
+   "why": "Останній пункт у переліку чи промові — *lastly* (або *finally*). *At last* означає «нарешті» після довгого чекання й тут звучало б як полегшення, що подяки закінчуються."
+  },
+  {
+   "id": "on-time-in-time-26",
+   "type": "choice",
+   "q": "I'll pick up some milk ___ home from work.",
+   "options": [
+    "on the way",
+    "in the way",
+    "by the way",
+    "at the way"
+   ],
+   "answer": 0,
+   "why": "*On the way (home)* — «дорогою (додому)». *In the way* — «на заваді», *by the way* — «до речі»."
+  },
+  {
+   "id": "on-time-in-time-27",
+   "type": "choice",
+   "q": "I caught the vase ___ — one more second and it would have hit the floor.",
+   "options": [
+    "right on time",
+    "just in time",
+    "at last",
+    "in the end"
+   ],
+   "answer": 1,
+   "why": "*Just in time* — «в останню мить», ще трохи — і було б запізно. *Right on time* — «точно за розкладом», а тут розкладу немає."
+  },
+  {
+   "id": "on-time-in-time-28",
+   "type": "choice",
+   "q": "___ of the lesson, the teacher always checks our homework.",
+   "options": [
+    "In the beginning",
+    "On the beginning",
+    "At the beginning",
+    "At first"
+   ],
+   "answer": 2,
+   "why": "*At the beginning of* + що саме — «на початку (уроку)». *In the beginning* вживають без *of* у значенні «спочатку, колись давно»; *at first* — «спершу» (а потім інакше) і теж без *of*."
+  },
+  {
+   "id": "on-time-in-time-29",
+   "type": "choice",
+   "q": "Our plane landed ___, at 14:20, exactly as the timetable said.",
+   "options": [
+    "in time",
+    "at time",
+    "in the time",
+    "on time"
+   ],
+   "answer": 3,
+   "why": "*On time* — точно за розкладом: *exactly as the timetable said*. *In time* означало б «встигнути до чогось», а тут ідеться лише про розклад."
+  },
+  {
+   "id": "on-time-in-time-30",
+   "type": "choice",
+   "q": "The ambulance arrived ___ to save his life.",
+   "options": [
+    "in time",
+    "on time",
+    "at the end",
+    "at first"
+   ],
+   "answer": 0,
+   "why": "*In time to* + дієслово — встигнути, поки не пізно. У швидкої немає розкладу, тож *on time* не підходить."
+  },
+  {
+   "id": "on-time-in-time-31",
+   "type": "choice",
+   "q": "She tried on ten dresses and ___ bought the first one.",
+   "options": [
+    "at the end",
+    "in the end",
+    "at last of",
+    "in the end of"
+   ],
+   "answer": 1,
+   "why": "*In the end* — «зрештою», підсумок після довгих вагань. *At the end* вимагає *of* + чогось (наприкінці чого?)."
+  },
+  {
+   "id": "on-time-in-time-32",
+   "type": "fill",
+   "q": "___ first I was nervous, but then I relaxed.",
+   "answer": [
+    "At"
+   ],
+   "why": "*At first* — «спершу» (а потім ситуація змінилася). Не плутайте з *first / firstly* — «по-перше» в переліку."
+  },
+  {
+   "id": "on-time-in-time-33",
+   "type": "fill",
+   "q": "Sorry, is my bag ___ your way? I'll move it.",
+   "answer": [
+    "in"
+   ],
+   "why": "*In the way / in your way* — «заважати, стояти на дорозі». *On your way* означало б «дорогою»."
+  },
+  {
+   "id": "on-time-in-time-34",
+   "type": "fill",
+   "q": "I get paid at the end ___ every month.",
+   "answer": [
+    "of"
+   ],
+   "why": "*At the end of* + період: після *at the end* стоїть *of*, якщо називаємо, наприкінці чого."
+  },
+  {
+   "id": "on-time-in-time-35",
+   "type": "fill",
+   "q": "Hurry up, or we won't be ___ time for the start of the film.",
+   "answer": [
+    "in"
+   ],
+   "why": "*In time for* + іменник — встигнути до початку чогось: *in time for the start of the film*."
+  },
+  {
+   "id": "on-time-in-time-36",
+   "type": "order",
+   "words": [
+    "At",
+    "first",
+    "I",
+    "did",
+    "not",
+    "like",
+    "the",
+    "food"
+   ],
+   "answer": [
+    "At first I did not like the food",
+    "I did not like the food at first"
+   ],
+   "why": "*At first* — «спершу»; зазвичай на початку речення, далі часто йде *but then / but now*.",
+   "hint": "Спершу мені не подобалася їжа."
+  },
+  {
+   "id": "on-time-in-time-37",
+   "type": "order",
+   "words": [
+    "Please",
+    "be",
+    "on",
+    "time",
+    "for",
+    "the",
+    "meeting"
+   ],
+   "answer": [
+    "Please be on time for the meeting"
+   ],
+   "why": "*Be on time for* + подія — прийти точно на початок, не запізнитися.",
+   "hint": "Будь ласка, прийдіть на зустріч вчасно."
   }
  ]
 }

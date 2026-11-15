@@ -3,7 +3,7 @@
   {
    "id": "try-to-doing-1",
    "type": "choice",
-   "q": "I tried ___ the lid, but it was stuck and wouldn't move.",
+   "q": "I tried ___ the jar, but the lid wouldn't move, so it stayed closed.",
    "options": [
     "to open",
     "opening",
@@ -118,9 +118,10 @@
    "type": "fill",
    "q": "If the soup is too salty, try ___ (add) some potatoes.",
    "answer": [
-    "adding"
+    "adding",
+    "to add"
    ],
-   "why": "Порада-експеримент — *try adding*."
+   "why": "Порада-експеримент «спробуй, може, допоможе» — *try adding*: додати картоплю легко, питання — чи це врятує суп. *try to add* тут теж кажуть, але порада типово звучить з *-ing*."
   },
   {
    "id": "try-to-doing-11",
@@ -147,6 +148,101 @@
     "Try turning it off and on again"
    ],
    "why": "Порада-експеримент — *try turning*."
+  },
+  {
+   "id": "try-to-doing-13",
+   "type": "choice",
+   "q": "\"I can't get this stain out of my shirt.\" — \"Have you tried ___ some lemon juice on it?\"",
+   "options": [
+    "put",
+    "to putting",
+    "putting",
+    "puts"
+   ],
+   "answer": 2,
+   "why": "Порада-експеримент: нанести сік легко, питання — чи допоможе, тому *tried putting*. *put* і *puts* після *tried* неграматичні; *to putting* змішує дві форми."
+  },
+  {
+   "id": "try-to-doing-14",
+   "type": "choice",
+   "q": "I'll try and ___ the report by Friday, but I can't promise anything.",
+   "options": [
+    "finishing",
+    "finish",
+    "to finish",
+    "finished"
+   ],
+   "answer": 1,
+   "why": "Розмовне *try and* = *try to*, а після *and* стоїть початкова форма без *to*: *try and finish*. *and to finish*, *and finishing*, *and finished* — неграматично."
+  },
+  {
+   "id": "try-to-doing-15",
+   "type": "choice",
+   "q": "The baby was trying ___, but she kept falling over after one step.",
+   "options": [
+    "walk",
+    "walking to",
+    "walked",
+    "to walk"
+   ],
+   "answer": 3,
+   "why": "Сама дія ще не вдається, це зусилля — *trying to walk*. *walk* і *walked* після *trying* неграматичні; *walking to* без місця призначення не має сенсу."
+  },
+  {
+   "id": "try-to-doing-16",
+   "type": "fill",
+   "q": "We ran all the way and tried ___ (catch) the last train, but it had already left.",
+   "answer": [
+    "to catch"
+   ],
+   "why": "Намагалися, але не вдалося: сама дія не відбулася — *tried to catch*. *tried catching* означало б, що на потяг сіли, щоб перевірити, чи це щось дасть."
+  },
+  {
+   "id": "try-to-doing-17",
+   "type": "fill",
+   "q": "This cake is a bit dry. Next time, try ___ (use) butter instead of oil.",
+   "answer": [
+    "using",
+    "to use"
+   ],
+   "why": "Порада-експеримент: узяти масло легко, питання — чи стане краще, тому типово *try using*. *try to use* теж можливе, але звучить як «постарайся»."
+  },
+  {
+   "id": "try-to-doing-18",
+   "type": "order",
+   "words": [
+    "You",
+    "could",
+    "try",
+    "asking",
+    "your",
+    "neighbour",
+    "for",
+    "help"
+   ],
+   "answer": [
+    "You could try asking your neighbour for help"
+   ],
+   "why": "Порада як спосіб розв'язати проблему — *try asking*: попросити легко, невідомо лише, чи допоможе."
+  },
+  {
+   "id": "try-to-doing-19",
+   "type": "order",
+   "words": [
+    "She",
+    "tried",
+    "to",
+    "explain",
+    "but",
+    "nobody",
+    "was",
+    "listening"
+   ],
+   "answer": [
+    "She tried to explain but nobody was listening",
+    "She tried to explain, but nobody was listening"
+   ],
+   "why": "Зусилля, яке не дало результату, — *tried to explain*."
   }
  ]
 }

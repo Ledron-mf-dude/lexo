@@ -2,25 +2,45 @@
 title: Прикметник + прийменник (afraid of, good at, interested in)
 category: Прийменники
 levels: [B1]
-tags: [adjective preposition, afraid of, good at, interested in, proud of, married to, angry with, keen on, прикметник з прийменником]
+aliases: [Adjective + preposition, Adjectives with prepositions, Прикметники з прийменниками]
+tags: [adjective preposition, afraid of, good at, interested in, proud of, married to, angry with, keen on, similar to, different from, responsible for, aware of, прикметник з прийменником]
 wordTags: [з прийменником]
 ---
 
-Багато прикметників вживаються з **певним прийменником**.
+Багато англійських прикметників вживаються з **певним прийменником**, і цей прийменник рідко збігається з українським: «боятися **собак**» — *afraid **of** dogs*, «добре розумітися **на** математиці» — *good **at** maths*, «одружений **з** Анною» — *married **to** Anna*. Тому прикметник вчать одразу разом із прийменником, як одне ціле.
+
+## Як вибрати
+
+1. Не перекладайте прийменник з української — згадайте пару цілою: *afraid **of***, *good **at***, *interested **in***, *married **to***.
+2. Після прийменника стоїть іменник, займенник або дієслово у формі *-ing*: *good at drawing*, *tired of waiting*.
+3. Перевірте, про кого чи про що йдеться: деякі прикметники міняють прийменник залежно від цього (*angry **with** a person*, *angry **about** a situation*).
+4. Якщо далі йде дія з конкретним наміром, можливо, потрібен *to*-інфінітив, а не прийменник: *afraid **to** ask* (зараз), *afraid **of** flying* (загалом).
+5. Оцінка вчинку людини — *It's kind / nice / silly **of** you **to**…*
+
+## Пастки перекладу
+
+- «Боятися собак», «пишатися сином» — в українській без прийменника, а в англійській *of* обов'язкове: *afraid **of** dogs*, *proud **of** my son*.
+- «Добре вміє / розуміється на» — *good **at***, не *good in*.
+- «Одружений з», «заручений з» — *married **to***, *engaged **to***, не *with*.
+- «Схожий на» — *similar **to***, не *similar on* і не *similar with*.
+- «Відрізняється від» — *different **from*** (BrE також *different to*, AmE також *different than*).
+- «Цікавиться історією» — *interested **in** history*: в українській орудний відмінок, в англійській *in*.
+- «Відповідає за» — *responsible **for***; «знає про» — *aware **of***.
+- «Сердитий на когось» — *angry **with** someone*, не *angry on*.
 
 ## Таблиця
 
 | Прийменник | Прикметники |
 | --- | --- |
-| **of** | afraid **of**, proud **of**, tired **of**, jealous **of**, capable **of**, aware **of**, fond **of**, scared **of**, full **of** |
-| **at** | good **at**, bad **at**, brilliant **at**, surprised **at** |
-| **in** | interested **in**, disappointed **in**, involved **in** |
-| **about** | worried **about**, excited **about**, angry **about**, nervous **about**, sorry **about** |
-| **with** | angry **with**, bored **with**, pleased **with**, satisfied **with**, happy **with**, familiar **with** |
-| **for** | famous **for**, responsible **for**, ready **for**, sorry **for**, late **for** |
-| **to** | married **to**, similar **to**, kind **to**, allergic **to**, addicted **to**, engaged **to** |
+| **of** | afraid **of**, proud **of**, tired **of**, jealous **of**, capable **of**, aware **of**, fond **of**, scared **of**, full **of**, short **of**, typical **of** |
+| **at** | good **at**, bad **at**, brilliant **at**, surprised **at**, terrible **at** |
+| **in** | interested **in**, disappointed **in**, involved **in**, rich **in** |
+| **about** | worried **about**, excited **about**, angry **about**, nervous **about**, sorry **about**, upset **about**, crazy **about** |
+| **with** | angry **with**, bored **with**, pleased **with**, satisfied **with**, happy **with**, familiar **with**, fed up **with**, popular **with** |
+| **for** | famous **for**, responsible **for**, ready **for**, sorry **for**, late **for**, grateful **for**, suitable **for** |
+| **to** | married **to**, similar **to**, kind **to**, allergic **to**, addicted **to**, engaged **to**, polite **to**, rude **to**, used **to** |
 | **on** | keen **on**, dependent **on**, based **on** |
-| **from** | different **from**, safe **from** |
+| **from** | different **from**, safe **from**, absent **from** |
 
 ## Приклади
 
@@ -31,43 +51,42 @@ wordTags: [з прийменником]
 - *Are you **angry with** me?* / *She's **angry about** the delay.*
 - *He is **married to** Anna.*
 - *This is **similar to** that.* / *This is **different from** that.*
+- *Oranges are **rich in** vitamin C.*
+- *This film is not **suitable for** children.*
 
 ## Різні прийменники — різні значення
 
-| Прикметник | З ким / чим | З чого |
+| Прикметник | Прийменник і зміст | Приклад |
 | --- | --- | --- |
-| **angry** | **with** a person | **about / at** a thing |
-| **sorry** | **for** a person's suffering: *I'm sorry **for** him.* | **about** situation: *I'm sorry **about** the mess.* |
-| **surprised** | **at / by** | — |
-
-## Після прийменника
-
-Далі йдуть **іменник, займенник або gerund**: *afraid **of flying***, *good **at drawing***, *interested **in learning***.
-
-## Особливий випадок: of + людина
-
-- ***It was kind of** you to help.* (характеристика)
-- ***Nice / kind / rude / clever / silly of** someone **to** do…*
-
-## Порівняйте
-
-*She is **good at** tennis* (уміє) — *She is **good for** you* (корисно) — *She is **good to** me* (добра до мене).
+| **angry / annoyed** | **with** людина, **about** ситуація | *She's angry **with** her brother **about** the broken phone.* |
+| **sorry** | **for** людина (жаль) або власний вчинок | *I feel sorry **for** him.* / *I'm sorry **for** being late.* |
+| **sorry** | **about** ситуація, річ | *I'm sorry **about** the mess.* |
+| **good** | **at** уміння, **for** корисність, **to** доброта | *good **at** tennis* / *good **for** your health* / *good **to** me* |
+| **tired** | **of** набридло, **from** втома від зусилля | *tired **of** waiting* / *tired **from** the long walk* |
+| **grateful** | **to** людина, **for** річ | *I'm grateful **to** you **for** your help.* |
+| **responsible** | **for** обов'язок, **to** перед ким | *responsible **for** the budget, responsible **to** the director* |
 
 ## Почуття: -ed + прийменник
 
 | Прикметник | Прийменник | Приклад |
 | --- | --- | --- |
-| bored, fed up, satisfied | **with** | I'm **fed up with** this weather. |
-| excited, worried, nervous | **about** | She's **excited about** the trip. |
-| shocked, surprised, amazed | **at / by** | We were **shocked by** the news. |
-| interested, involved | **in** | He's **involved in** the project. |
-| tired, sick | **of** (набридло) | I'm **tired of** waiting. |
+| bored, fed up, satisfied, pleased | **with** | *I'm **fed up with** this weather.* |
+| excited, worried, nervous, upset | **about** | *She's **excited about** the trip.* |
+| shocked, surprised, amazed | **at / by** | *We were **shocked by** the news.* |
+| interested, involved | **in** | *He's **involved in** the project.* |
+| tired, sick, scared, frightened | **of** | *I'm **tired of** waiting.* |
+| disappointed | **with / in / by** | *I'm **disappointed with** the results.* |
 
-`Tired from` — втомлений від фізичного зусилля: *tired **from** the long walk*. `Tired of` — набридло.
+Про різницю *bored* і *boring* див. «Прикметники на -ed і -ing: bored чи boring».
 
-## Ще поширені
+## Після прийменника — -ing
 
-*aware **of**, capable **of**, full **of**, short **of** (бракує), typical **of**, responsible **for**, famous **for**, similar **to**, used **to**, keen **on**, crazy **about**, good / bad **at**, polite / rude **to***.
+Після прийменника дієслово має форму **-ing**, ніколи не інфінітив:
+
+- *afraid **of flying***, *good **at drawing***, *interested **in learning***, *excited **about meeting** you*.
+- *He's **capable of doing** better.* — але *He's **able to do** better.*
+
+Докладніше — у «Gerund (герундій)».
 
 ## Прийменник чи to-інфінітив?
 
@@ -77,19 +96,23 @@ wordTags: [з прийменником]
 | --- | --- |
 | *I'm **afraid of** flying.* — боюся літати загалом | *I'm **afraid to** ask.* — боюся (зараз) спитати |
 | *He's **sorry for** shouting.* — шкодує, що кричав | *I'm **sorry to** hear that.* — прикро чути |
+| *She's **interested in** working abroad.* — цікавиться загалом | *I'm **interested to** know.* — цікаво дізнатися |
 
-## Як вибрати
+## Особливий випадок: of + людина
 
-1. Прийменник після прикметника не перекладаємо з української — його треба запам'ятати разом зі словом: *afraid **of***, *good **at***, *interested **in***.
-2. Після прийменника дієслово стоїть у формі *-ing*: *good at drawing*, *tired of waiting*.
-3. Деякі прикметники змінюють прийменник залежно від змісту: *angry **with** a person* / *angry **about** a situation*; *sorry **about** the mess* / *sorry **for** being late*.
+Коли оцінюють чийсь вчинок, вживають *It is* + прикметник + *of* + людина + *to*-інфінітив:
 
-## Пастки перекладу
+- ***It was kind of** you to help.* — «Мило з твого боку».
+- ***It was silly of** me to forget.*
+- Так само *nice, rude, clever, careless, generous of someone*.
 
-- «Боятися собак» — *afraid **of** dogs*, не *afraid from*.
-- «Добре вмію математику» — *good **at** maths*, не *good in*.
-- «Одружений з Анною» — *married **to** Anna*, не *with*.
-- «Схожий на» — *similar **to***; «відрізняється від» — *different **from***.
+Порівняйте: *It was difficult **for** me to understand.* — тут прикметник описує саму дію, а не людину, тому *for*.
+
+## Ще поширені
+
+*aware **of**, capable **of**, full **of**, short **of** (бракує), typical **of**, responsible **for**, famous **for**, similar **to**, used **to**, keen **on**, crazy **about**, good / bad **at**, polite / rude **to**, popular **with**, absent **from***.
+
+Схожі сталі поєднання є в дієслів та іменників: «Дієслово + прийменник (depend on, listen to, wait for)», «Іменник + прийменник (reason for, increase in, key to)». У питаннях прийменник лишається в кінці: *What are you afraid **of**?* — див. «Прийменник у кінці речення».
 
 ## Типові помилки
 
@@ -97,9 +120,10 @@ wordTags: [з прийменником]
 - ✗ *She is good in maths.* → ✓ *She is good **at** maths.*
 - ✗ *He is married with Anna.* → ✓ *He is married **to** Anna.*
 - ✗ *I'm afraid from dogs.* → ✓ *I'm afraid **of** dogs.*
-- ✗ *different than* (BrE вважає розмовним) → ✓ *different **from***
 - ✗ *She is fond with animals.* → ✓ *She is fond **of** animals.*
 - ✗ *He is capable to do it.* → ✓ *He is capable **of doing** it.* / *He is able to do it.*
-- ✗ *I'm fed up of this weather.* (of — BrE, розмовне) → ✓ *I'm fed up **with** this weather.*
-
-Див. «Дієслово + прийменник» і «Gerund».
+- ✗ *Your phone is very similar with mine.* → ✓ *Your phone is very similar **to** mine.*
+- ✗ *Don't be angry on me, please.* → ✓ *Don't be angry **with** me, please.*
+- ✗ *Are you aware about the new rules?* → ✓ *Are you aware **of** the new rules?*
+- ✗ *She is very proud for her son.* → ✓ *She is very proud **of** her son.*
+- ✗ *I'm tired of wait for the bus.* → ✓ *I'm tired of **waiting** for the bus.*

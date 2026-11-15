@@ -1,0 +1,216 @@
+{
+ "questions": [
+  {
+   "id": "such-as-like-1",
+   "type": "choice",
+   "q": "I enjoy outdoor activities ___ hiking and cycling.",
+   "options": [
+    "such as",
+    "for example",
+    "i.e.",
+    "such"
+   ],
+   "answer": 0,
+   "why": "Приклади одразу після іменника, без ком — *such as*. *for example* потребує ком і окремого звороту; *i.e.* — «тобто», а не приклад."
+  },
+  {
+   "id": "such-as-like-2",
+   "type": "choice",
+   "q": "Some birds can't fly. Penguins, ___, live on the ground.",
+   "options": [
+    "such as",
+    "like",
+    "such",
+    "for example"
+   ],
+   "answer": 3,
+   "why": "Окремий зворот між комами — *for example*. *such as* і *like* мають стояти перед прикладом, а не після нього."
+  },
+  {
+   "id": "such-as-like-3",
+   "type": "choice",
+   "q": "Please bring a photo ID, ___ your passport or driving licence.",
+   "options": [
+    "i.e.",
+    "such",
+    "e.g.",
+    "for instance as"
+   ],
+   "answer": 2,
+   "why": "Неповний перелік прикладів (*or*) — *e.g.*. *i.e.* означало б «тобто», лише ці документи й нічого іншого."
+  },
+  {
+   "id": "such-as-like-4",
+   "type": "choice",
+   "q": "The meeting is on the first Monday of the month, ___ 3 March.",
+   "options": [
+    "e.g.",
+    "i.e.",
+    "such as",
+    "like"
+   ],
+   "answer": 1,
+   "why": "Уточнення одного конкретного дня — *i.e.* («тобто»). *e.g.* і *such as* вводять приклади, а день лише один."
+  },
+  {
+   "id": "such-as-like-5",
+   "type": "choice",
+   "q": "We need more vegetables ___ carrots and broccoli in our diet.",
+   "options": [
+    "like",
+    "for example",
+    "such",
+    "i.e."
+   ],
+   "answer": 0,
+   "why": "Розмовне «такі як» одразу перед прикладами — *like*. *for example* без ком тут не стоїть."
+  },
+  {
+   "id": "such-as-like-6",
+   "type": "choice",
+   "q": "___, my brother always forgets his keys.",
+   "options": [
+    "Such as",
+    "Like",
+    "E.g. as",
+    "For example"
+   ],
+   "answer": 3,
+   "why": "На початку речення з комою — *For example,*. *Such as* і *Like* не починають речення в цьому значенні."
+  },
+  {
+   "id": "such-as-like-7",
+   "type": "choice",
+   "q": "There are many ways to save money, ___ cooking at home.",
+   "options": [
+    "such",
+    "for example as",
+    "such as",
+    "i.e. like"
+   ],
+   "answer": 2,
+   "why": "*such as* + *-ing* — приклад способу. *such* без *as* не вводить приклад."
+  },
+  {
+   "id": "such-as-like-8",
+   "type": "choice",
+   "q": "Capital cities, ___ Paris and Rome, are full of tourists.",
+   "options": [
+    "such",
+    "such as",
+    "as",
+    "that is"
+   ],
+   "answer": 1,
+   "why": "Приклади всередині речення — *such as*. *that is* означало б, що столиць лише дві."
+  },
+  {
+   "id": "such-as-like-9",
+   "type": "fill",
+   "q": "Many European countries, ___ as France and Spain, use the euro.",
+   "answer": [
+    "such"
+   ],
+   "why": "Приклади після іменника — *such as*."
+  },
+  {
+   "id": "such-as-like-10",
+   "type": "fill",
+   "q": "Some vegetables, for ___, potatoes, grow underground.",
+   "answer": [
+    "example",
+    "instance"
+   ],
+   "why": "Окремий зворот — *for example* (також *for instance*)."
+  },
+  {
+   "id": "such-as-like-11",
+   "type": "fill",
+   "q": "I'd like to try something new — a sport ___ climbing.",
+   "answer": [
+    "like",
+    "such as"
+   ],
+   "why": "Приклад одразу після іменника — *like* (також *such as*)."
+  },
+  {
+   "id": "such-as-like-12",
+   "type": "fill",
+   "q": "He works for the UN, ___ the United Nations.",
+   "answer": [
+    "i.e.",
+    "that is"
+   ],
+   "why": "Уточнення, розшифровка — *i.e.* (*that is*).",
+   "hint": "(тобто)"
+  },
+  {
+   "id": "such-as-like-13",
+   "type": "fill",
+   "q": "Bring some snacks, ___ fruit or sandwiches.",
+   "answer": [
+    "e.g.",
+    "for example",
+    "like",
+    "such as"
+   ],
+   "why": "Неповний перелік — *e.g.* (також *for example*, *like*, *such as*).",
+   "hint": "(наприклад)"
+  },
+  {
+   "id": "such-as-like-14",
+   "type": "order",
+   "words": [
+    "I",
+    "love",
+    "cities",
+    "such",
+    "as",
+    "Lviv",
+    "and",
+    "Kraków"
+   ],
+   "answer": [
+    "I love cities such as Lviv and Kraków"
+   ],
+   "why": "*such as* + приклади одразу після іменника."
+  },
+  {
+   "id": "such-as-like-15",
+   "type": "order",
+   "words": [
+    "For",
+    "example",
+    "you",
+    "could",
+    "take",
+    "the",
+    "train"
+   ],
+   "answer": [
+    "For example you could take the train",
+    "You could take the train for example"
+   ],
+   "why": "*For example* — окремий зворот на початку або в кінці."
+  },
+  {
+   "id": "such-as-like-16",
+   "type": "order",
+   "words": [
+    "She",
+    "plays",
+    "instruments",
+    "like",
+    "the",
+    "piano",
+    "and",
+    "the",
+    "violin"
+   ],
+   "answer": [
+    "She plays instruments like the piano and the violin"
+   ],
+   "why": "Розмовне *like* + приклади."
+  }
+ ]
+}

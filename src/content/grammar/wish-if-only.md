@@ -2,6 +2,7 @@
 title: Wish, if only, it's time (побажання і жаль)
 category: Умовні речення та побажання
 levels: [B1+, B2]
+aliases: [I wish, If only, Wish і if only]
 tags: [wish, if only, it's time, regrets, побажання, шкодую, якби, unreal past]
 ---
 
@@ -25,7 +26,7 @@ tags: [wish, if only, it's time, regrets, побажання, шкодую, як
 - *I **wish** you **would stop** interrupting me.*
 - *I **wish** it **would stop** raining.*
 
-`Would` не вживається з тим, хто говорить: *I wish I would* — неправильно. Замість цього: *I wish I could…*
+`Would` не вживається з тим, хто говорить: *I wish I would* — неправильно. Замість цього: *I wish I could…* Також *would* не описує **стан**, якого людина не контролює: *I wish I **were** taller* / *I wish he **lived** here* (не *would be*, не *would live*). *Would* — про дію, яку хтось може, але не хоче змінити.
 
 ## If only
 
@@ -65,6 +66,20 @@ tags: [wish, if only, it's time, regrets, побажання, шкодую, як
 
 = *want*: *I **wish to** speak to the manager.* — Я хотів би поговорити з керівником. Звучить офіційно, у розмові — *I'd like to*.
 
+## Wish, regret, should have
+
+Жаль про минуле можна сказати трьома способами:
+
+- *I **wish** I **had saved** more money.*
+- *I **regret not saving** more money.* (формальніше; *regret* + *-ing*)
+- *I **should have saved** more money.* (докір собі)
+
+Після *wish* можна додати *that*, але в розмові його зазвичай пропускають: *I wish (that) I had more time.*
+
+## Was чи were?
+
+Після *wish* та *if only* у формальному стилі — *were* для всіх осіб: *I wish I **were** rich.* / *If only he **were** here.* У розмові так само часто *was*: *I wish I **was** rich.* В іспитових завданнях безпечніше *were*.
+
 ## Таблиця часів
 
 | Про що жаль | Форма | Приклад |
@@ -99,5 +114,6 @@ tags: [wish, if only, it's time, regrets, побажання, шкодую, як
 - ✗ *I wish you pass your exam tomorrow.* → ✓ *I **hope** you pass your exam tomorrow.*
 - ✗ *I wish I can swim.* → ✓ *I wish I **could** swim.*
 - ✗ *I wish it doesn't rain.* → ✓ *I wish it **wasn't** raining.* / *I **hope** it doesn't rain.*
+- ✗ *I wish I would have more free time.* → ✓ *I wish I **had** more free time.*
 
 Порівняйте з `would rather` + інфінітив (свої переваги): «Would rather». Ширше про минулий час у нереальних ситуаціях (as if, suppose) — «Нереальний минулий час: as if, suppose, it's time, I'd rather you».

@@ -1,0 +1,213 @@
+{
+ "questions": [
+  {
+   "id": "fun-funny-1",
+   "type": "choice",
+   "q": "The party was great ___ — we danced all night.",
+   "options": [
+    "funny",
+    "fun",
+    "a fun",
+    "funnily"
+   ],
+   "answer": 1,
+   "why": "Було приємно, після *great* потрібен нелічильний іменник — *great fun*. *funny* — «смішний»; артикль *a* перед *fun* не ставлять."
+  },
+  {
+   "id": "fun-funny-2",
+   "type": "choice",
+   "q": "He told such a ___ story that I couldn't stop laughing.",
+   "options": [
+    "funny",
+    "fun",
+    "funnily",
+    "funs"
+   ],
+   "answer": 0,
+   "why": "Історія викликала сміх — *funny*. *a fun story* означало б просто «приємна», а тут ідеться саме про сміх."
+  },
+  {
+   "id": "fun-funny-3",
+   "type": "choice",
+   "q": "Have ___ at the festival!",
+   "options": [
+    "funny",
+    "a fun",
+    "funs",
+    "fun"
+   ],
+   "answer": 3,
+   "why": "Побажання гарно провести час — *Have fun!* *fun* нелічильний: без *a* і без множини."
+  },
+  {
+   "id": "fun-funny-4",
+   "type": "choice",
+   "q": "This milk tastes ___. I think it has gone off.",
+   "options": [
+    "fun",
+    "funnily",
+    "funny",
+    "a fun"
+   ],
+   "answer": 2,
+   "why": "*funny* означає також «дивний, підозрілий»; після *taste* потрібен прикметник, а не прислівник *funnily*. *fun* — «приємний», що суперечить змісту."
+  },
+  {
+   "id": "fun-funny-5",
+   "type": "choice",
+   "q": "Skiing is a lot of ___, but it's quite expensive.",
+   "options": [
+    "funny",
+    "fun",
+    "funs",
+    "funnier"
+   ],
+   "answer": 1,
+   "why": "Після *a lot of* потрібен іменник: *a lot of fun*. *funny* — прикметник; множини *funs* не існує."
+  },
+  {
+   "id": "fun-funny-6",
+   "type": "choice",
+   "q": "Stop making ___ of your little brother.",
+   "options": [
+    "fun",
+    "funny",
+    "fan",
+    "laugh"
+   ],
+   "answer": 0,
+   "why": "Сталий вираз *make fun of somebody* — насміхатися. *fan* — «вболівальник» або «вентилятор»."
+  },
+  {
+   "id": "fun-funny-7",
+   "type": "choice",
+   "q": "What's so ___? Why are you all laughing?",
+   "options": [
+    "fun",
+    "a fun",
+    "funnily",
+    "funny"
+   ],
+   "answer": 3,
+   "why": "Питають про причину сміху — *What's so funny?* *fun* стосується задоволення, а не сміху."
+  },
+  {
+   "id": "fun-funny-8",
+   "type": "choice",
+   "q": "I don't play chess to win. I play just for ___.",
+   "options": [
+    "funny",
+    "a fun",
+    "fun",
+    "the funny"
+   ],
+   "answer": 2,
+   "why": "Сталий вираз *for fun* — заради задоволення, без артикля."
+  },
+  {
+   "id": "fun-funny-9",
+   "type": "fill",
+   "q": "Did you have ___ on your holiday?",
+   "answer": [
+    "fun"
+   ],
+   "why": "*have fun* — гарно провести час; *fun* без артикля.",
+   "hint": "(весело)"
+  },
+  {
+   "id": "fun-funny-10",
+   "type": "fill",
+   "q": "That's the ___ film I've ever seen — I laughed until I cried.",
+   "answer": [
+    "funniest"
+   ],
+   "why": "Сміялися — *funny*; після *the … I've ever seen* потрібен найвищий ступінь: *funniest*.",
+   "hint": "(funny)"
+  },
+  {
+   "id": "fun-funny-11",
+   "type": "fill",
+   "q": "We had so much ___ at the beach yesterday.",
+   "answer": [
+    "fun"
+   ],
+   "why": "Після *so much* стоїть нелічильний іменник — *fun*."
+  },
+  {
+   "id": "fun-funny-12",
+   "type": "fill",
+   "q": "Why is everyone looking at me in a ___ way?",
+   "answer": [
+    "funny",
+    "strange",
+    "weird",
+    "odd"
+   ],
+   "why": "*funny* у значенні «дивний»: *in a funny way* (також *strange*, *weird*, *odd*).",
+   "hint": "(дивно)"
+  },
+  {
+   "id": "fun-funny-13",
+   "type": "fill",
+   "q": "My uncle is really ___ — his jokes always make us laugh.",
+   "answer": [
+    "funny"
+   ],
+   "why": "Він смішить людей — *funny*. *fun* означало б лише, що з ним приємно.",
+   "hint": "(fun / funny)"
+  },
+  {
+   "id": "fun-funny-14",
+   "type": "order",
+   "words": [
+    "We",
+    "had",
+    "a",
+    "lot",
+    "of",
+    "fun",
+    "at",
+    "the",
+    "party"
+   ],
+   "answer": [
+    "We had a lot of fun at the party"
+   ],
+   "why": "*have a lot of fun*: *fun* — нелічильний іменник."
+  },
+  {
+   "id": "fun-funny-15",
+   "type": "order",
+   "words": [
+    "Your",
+    "sister",
+    "is",
+    "a",
+    "very",
+    "funny",
+    "person"
+   ],
+   "answer": [
+    "Your sister is a very funny person"
+   ],
+   "why": "*funny* — прикметник перед іменником: людина, яка смішить."
+  },
+  {
+   "id": "fun-funny-16",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "fun",
+    "to",
+    "see",
+    "everyone",
+    "again"
+   ],
+   "answer": [
+    "It was fun to see everyone again"
+   ],
+   "why": "*It was fun to do* — було приємно щось зробити."
+  }
+ ]
+}

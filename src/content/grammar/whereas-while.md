@@ -25,7 +25,11 @@ tags: [whereas, while, whilst, тоді як, а, у той час як, пок�
 - *The phone rang **while** I was having a shower.*
 - ***While** you were out, your brother called.*
 
+- Коли підмет той самий, можна коротко: *She fell asleep **while watching** the film.*
+
 Тут *whereas* неможливе: воно не означає часу.
+
+Не плутайте з **during** («під час») — воно стоїть перед **іменником**, а не перед реченням: ***during** the film*, але ***while** I was watching the film*. **meanwhile** («тим часом») — прислівник, що починає нове речення: *Mum was cooking. **Meanwhile**, Dad was setting the table.*
 
 ## While: поступка «хоча»
 
@@ -51,3 +55,6 @@ tags: [whereas, while, whilst, тоді як, а, у той час як, пок�
 - ✗ *Whereas I was waiting for the bus, it started to rain.* → ✓ ***While** I was waiting for the bus, it started to rain.*
 - ✗ *Someone stole my bag whereas I was asleep on the train.* → ✓ *Someone stole my bag **while** I was asleep on the train.*
 - ✗ *Whereas I see why you're upset, you shouldn't shout.* → ✓ ***While** I see why you're upset, you shouldn't shout.*
+- ✗ *I'll look after the kids whereas you're at the gym.* → ✓ *I'll look after the kids **while** you're at the gym.*
+- ✗ *Whereas driving home, I listened to a podcast.* → ✓ ***While** driving home, I listened to a podcast.*
+- ✗ *She fell asleep during she was reading.* → ✓ *She fell asleep **while** she was reading.*

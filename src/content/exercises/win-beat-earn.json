@@ -1,0 +1,212 @@
+{
+ "questions": [
+  {
+   "id": "win-beat-earn-1",
+   "type": "choice",
+   "q": "Ukraine ___ the match 2–0.",
+   "options": [
+    "beat",
+    "won",
+    "earned",
+    "gained"
+   ],
+   "answer": 1,
+   "why": "Після дієслова змагання (*the match*) — *win*, минулий час *won*. *beat* вимагає суперника."
+  },
+  {
+   "id": "win-beat-earn-2",
+   "type": "choice",
+   "q": "Our team ___ Poland in the final.",
+   "options": [
+    "beat",
+    "won",
+    "earned",
+    "gained"
+   ],
+   "answer": 0,
+   "why": "Після дієслова суперник (*Poland*) — *beat*. *won Poland* — типова помилка."
+  },
+  {
+   "id": "win-beat-earn-3",
+   "type": "choice",
+   "q": "How much does a nurse ___ in your country?",
+   "options": [
+    "win",
+    "gain",
+    "beat",
+    "earn"
+   ],
+   "answer": 3,
+   "why": "Гроші за роботу — *earn*. *win* — про приз чи лотерею."
+  },
+  {
+   "id": "win-beat-earn-4",
+   "type": "choice",
+   "q": "She ___ a lot of experience during her year abroad.",
+   "options": [
+    "won",
+    "earned",
+    "gained",
+    "beat"
+   ],
+   "answer": 2,
+   "why": "Набути досвіду — *gain experience*."
+  },
+  {
+   "id": "win-beat-earn-5",
+   "type": "choice",
+   "q": "My grandfather once ___ the lottery.",
+   "options": [
+    "beat",
+    "won",
+    "earned",
+    "gained"
+   ],
+   "answer": 1,
+   "why": "Лотерея — *win the lottery*. Гроші не зароблені працею, тому не *earn*."
+  },
+  {
+   "id": "win-beat-earn-6",
+   "type": "choice",
+   "q": "I've ___ weight since I stopped going to the gym.",
+   "options": [
+    "gained",
+    "won",
+    "earned",
+    "beaten"
+   ],
+   "answer": 0,
+   "why": "Набрати вагу — *gain weight*."
+  },
+  {
+   "id": "win-beat-earn-7",
+   "type": "choice",
+   "q": "Nobody can ___ her at chess — she's the best in the school.",
+   "options": [
+    "win",
+    "earn",
+    "gain",
+    "beat"
+   ],
+   "answer": 3,
+   "why": "Перемогти людину — *beat somebody*. *win her* — помилка."
+  },
+  {
+   "id": "win-beat-earn-8",
+   "type": "choice",
+   "q": "He works two jobs to ___ a living.",
+   "options": [
+    "win",
+    "gain",
+    "earn",
+    "beat"
+   ],
+   "answer": 2,
+   "why": "Сталий вираз *earn a living* — заробляти на життя."
+  },
+  {
+   "id": "win-beat-earn-9",
+   "type": "fill",
+   "q": "Who ___ the election in 2019?",
+   "answer": [
+    "won"
+   ],
+   "why": "Вибори — *win an election*, минулий час *won*.",
+   "hint": "(win / beat)"
+  },
+  {
+   "id": "win-beat-earn-10",
+   "type": "fill",
+   "q": "We were ___ 4–1 by a much stronger team.",
+   "answer": [
+    "beaten"
+   ],
+   "why": "Пасив від *beat* — *were beaten*.",
+   "hint": "(beat)"
+  },
+  {
+   "id": "win-beat-earn-11",
+   "type": "fill",
+   "q": "She ___ her first salary when she was sixteen.",
+   "answer": [
+    "earned"
+   ],
+   "why": "Перша зарплата — за працю: *earn*.",
+   "hint": "(win / earn)"
+  },
+  {
+   "id": "win-beat-earn-12",
+   "type": "fill",
+   "q": "The singer quickly ___ popularity after the show.",
+   "answer": [
+    "gained",
+    "won"
+   ],
+   "why": "Набути популярності — *gain popularity* (можливе й *won*).",
+   "hint": "(здобула)"
+  },
+  {
+   "id": "win-beat-earn-13",
+   "type": "fill",
+   "q": "Respect is something you have to ___.",
+   "answer": [
+    "earn"
+   ],
+   "why": "Заслужити повагу — *earn respect*.",
+   "hint": "(заслужити)"
+  },
+  {
+   "id": "win-beat-earn-14",
+   "type": "order",
+   "words": [
+    "She",
+    "won",
+    "first",
+    "prize",
+    "in",
+    "the",
+    "competition"
+   ],
+   "answer": [
+    "She won first prize in the competition"
+   ],
+   "why": "*win* + приз."
+  },
+  {
+   "id": "win-beat-earn-15",
+   "type": "order",
+   "words": [
+    "We",
+    "beat",
+    "them",
+    "easily",
+    "in",
+    "the",
+    "final"
+   ],
+   "answer": [
+    "We beat them easily in the final",
+    "In the final we beat them easily"
+   ],
+   "why": "*beat* + суперник."
+  },
+  {
+   "id": "win-beat-earn-16",
+   "type": "order",
+   "words": [
+    "He",
+    "earns",
+    "a",
+    "good",
+    "salary",
+    "at",
+    "the",
+    "bank"
+   ],
+   "answer": [
+    "He earns a good salary at the bank"
+   ],
+   "why": "*earn* + гроші за роботу."
+  }
+ ]
+}

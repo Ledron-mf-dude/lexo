@@ -228,6 +228,136 @@
     "Who should I address the letter to"
    ],
    "why": "Розмовний стиль — прийменник у кінці."
+  },
+  {
+   "id": "register-grammar-19",
+   "type": "choice",
+   "q": "(formal) ___, the deadline may be extended by one week.",
+   "options": [
+    "If need",
+    "If necessary",
+    "If it necessary",
+    "If needing"
+   ],
+   "answer": 1,
+   "why": "Формальне скорочення: сполучник + прикметник без підмета й *be*: *If necessary, …* (= *if it is necessary*). *If need* — неповне (правильно *if need be*); *If it necessary* — бракує *is*."
+  },
+  {
+   "id": "register-grammar-20",
+   "type": "choice",
+   "q": "(formal) ___, the application should be sent to the address below.",
+   "options": [
+    "Once completing",
+    "Once complete it",
+    "Once completed",
+    "Once you completed it"
+   ],
+   "answer": 2,
+   "why": "Формальне скорочення з дієприкметником: *Once completed, the application should be sent…* — підмет головного речення (*the application*) і є тим, що заповнюють. *Once complete it* — наказ без підмета; *Once completing* — не та форма."
+  },
+  {
+   "id": "register-grammar-21",
+   "type": "choice",
+   "q": "(academic essay) ___ mentioned above, the results were inconclusive.",
+   "options": [
+    "Like",
+    "Such as",
+    "Like it was",
+    "As"
+   ],
+   "answer": 3,
+   "why": "У формальному тексті перед реченням чи дієприкметником — *as*: *As mentioned above, …* *Like I said* — розмовне; *Such as* вводить приклади, а не посилання."
+  },
+  {
+   "id": "register-grammar-22",
+   "type": "choice",
+   "q": "(formal report) There were ___ complaints this year than last year.",
+   "options": [
+    "less",
+    "fewer",
+    "lesser",
+    "little"
+   ],
+   "answer": 1,
+   "why": "*complaints* — лічильний іменник у множині, тому в стандартній мові *fewer*. *less complaints* трапляється в розмові, але в звіті — помилка; *lesser* — інше значення («менш важливий»)."
+  },
+  {
+   "id": "register-grammar-23",
+   "type": "choice",
+   "q": "(formal) We have not yet decided ___ the event will go ahead.",
+   "options": [
+    "what",
+    "that",
+    "whether",
+    "weather"
+   ],
+   "answer": 2,
+   "why": "Непряме питання «чи…» у формальному тексті — *whether*. *if* теж граматичне, але звучить розмовніше; *that* не передає «чи»."
+  },
+  {
+   "id": "register-grammar-24",
+   "type": "choice",
+   "q": "(formal) ___ in the laboratory, students must wear safety glasses.",
+   "options": [
+    "During",
+    "When are",
+    "Whilst being in",
+    "While"
+   ],
+   "answer": 3,
+   "why": "*While* + обставина без підмета й *be*: *While in the laboratory, …* *During* потребує іменника (*During the lesson*); *When are* — пропущено підмет, неграматично."
+  },
+  {
+   "id": "register-grammar-25",
+   "type": "fill",
+   "q": "(formal) Please reply by Friday ___ possible.",
+   "answer": [
+    "where",
+    "if",
+    "when",
+    "wherever",
+    "whenever"
+   ],
+   "why": "Формальне скорочення без підмета й *be*: *where possible / if possible / when possible* — «за можливості»."
+  },
+  {
+   "id": "register-grammar-26",
+   "type": "fill",
+   "q": "(informal) ___ I said, it's too late now.",
+   "answer": [
+    "Like",
+    "As"
+   ],
+   "why": "У розмові перед реченням часто *Like I said*; *As I said* — нейтральніше й годиться скрізь."
+  },
+  {
+   "id": "register-grammar-27",
+   "type": "fill",
+   "q": "(formal) The candidate to ___ the award was given could not attend.",
+   "answer": [
+    "whom"
+   ],
+   "why": "Після прийменника у формальному реченні — *whom*: *to whom the award was given*."
+  },
+  {
+   "id": "register-grammar-28",
+   "type": "order",
+   "words": [
+    "If",
+    "necessary",
+    "we",
+    "will",
+    "contact",
+    "you",
+    "again"
+   ],
+   "answer": [
+    "If necessary we will contact you again",
+    "If necessary, we will contact you again",
+    "We will contact you again if necessary"
+   ],
+   "hint": "За потреби ми зв'яжемося з вами знову.",
+   "why": "*If necessary* — формальне скорочення без підмета й *be*; може стояти на початку чи в кінці."
   }
  ]
 }

@@ -1,0 +1,204 @@
+{
+ "questions": [
+  {
+   "id": "control-check-1",
+   "type": "choice",
+   "q": "Always ___ your work for mistakes before you hand it in.",
+   "options": [
+    "control",
+    "check",
+    "monitor",
+    "manage"
+   ],
+   "answer": 1,
+   "why": "Перевірити на помилки — *check*. *control* — керувати, а не перевіряти."
+  },
+  {
+   "id": "control-check-2",
+   "type": "choice",
+   "q": "He was so angry that he couldn't ___ himself.",
+   "options": [
+    "control",
+    "check",
+    "inspect",
+    "test"
+   ],
+   "answer": 0,
+   "why": "Стримати себе — *control yourself*."
+  },
+  {
+   "id": "control-check-3",
+   "type": "choice",
+   "q": "We need to ___ in at the airport two hours before the flight.",
+   "options": [
+    "control",
+    "inspect",
+    "register on",
+    "check"
+   ],
+   "answer": 3,
+   "why": "Реєстрація — *check in*."
+  },
+  {
+   "id": "control-check-4",
+   "type": "choice",
+   "q": "Don't worry, the situation is under ___.",
+   "options": [
+    "check",
+    "inspection",
+    "control",
+    "monitor"
+   ],
+   "answer": 2,
+   "why": "Сталий вираз *under control*."
+  },
+  {
+   "id": "control-check-5",
+   "type": "choice",
+   "q": "Can you ___ whether the shop is open on Sunday?",
+   "options": [
+    "control",
+    "check",
+    "monitor",
+    "inspect"
+   ],
+   "answer": 1,
+   "why": "Перевірити, чи — *check whether*."
+  },
+  {
+   "id": "control-check-6",
+   "type": "choice",
+   "q": "The driver lost ___ of the car on the icy road.",
+   "options": [
+    "control",
+    "check",
+    "inspection",
+    "monitor"
+   ],
+   "answer": 0,
+   "why": "Втратити керування — *lose control of*."
+  },
+  {
+   "id": "control-check-7",
+   "type": "choice",
+   "q": "Doctors ___ his blood pressure every hour after the operation.",
+   "options": [
+    "controlled",
+    "inspected",
+    "tested of",
+    "monitored"
+   ],
+   "answer": 3,
+   "why": "Постійне спостереження — *monitor*. *controlled* означало б, що вони керували тиском."
+  },
+  {
+   "id": "control-check-8",
+   "type": "choice",
+   "q": "Tomorrow we're writing a maths ___.",
+   "options": [
+    "control",
+    "control work",
+    "test",
+    "check"
+   ],
+   "answer": 2,
+   "why": "«Контрольна» — *test*. *control work* — калька."
+  },
+  {
+   "id": "control-check-9",
+   "type": "fill",
+   "q": "I'll ___ the train times online.",
+   "answer": [
+    "check"
+   ],
+   "why": "Перевірити розклад — *check*.",
+   "hint": "(перевірю)"
+  },
+  {
+   "id": "control-check-10",
+   "type": "fill",
+   "q": "The government wants to ___ prices.",
+   "answer": [
+    "control"
+   ],
+   "why": "Регулювати, мати владу — *control*.",
+   "hint": "(контролювати)"
+  },
+  {
+   "id": "control-check-11",
+   "type": "fill",
+   "q": "We have to ___ out of the hotel by noon.",
+   "answer": [
+    "check"
+   ],
+   "why": "Виїзд з готелю — *check out*."
+  },
+  {
+   "id": "control-check-12",
+   "type": "fill",
+   "q": "The fire is out of ___ — call the fire brigade!",
+   "answer": [
+    "control"
+   ],
+   "why": "*out of control* — з-під контролю."
+  },
+  {
+   "id": "control-check-13",
+   "type": "fill",
+   "q": "Let me ___ my calendar and call you back.",
+   "answer": [
+    "check",
+    "look at"
+   ],
+   "why": "Перевірити календар — *check* (також *look at*)."
+  },
+  {
+   "id": "control-check-14",
+   "type": "order",
+   "words": [
+    "Check",
+    "that",
+    "you",
+    "have",
+    "your",
+    "passport"
+   ],
+   "answer": [
+    "Check that you have your passport"
+   ],
+   "why": "*check that* — перевір, чи."
+  },
+  {
+   "id": "control-check-15",
+   "type": "order",
+   "words": [
+    "She",
+    "cannot",
+    "control",
+    "her",
+    "children"
+   ],
+   "answer": [
+    "She cannot control her children"
+   ],
+   "why": "*control* — мати владу, впоратися."
+  },
+  {
+   "id": "control-check-16",
+   "type": "order",
+   "words": [
+    "The",
+    "teacher",
+    "checked",
+    "our",
+    "tests",
+    "carefully"
+   ],
+   "answer": [
+    "The teacher checked our tests carefully",
+    "The teacher carefully checked our tests"
+   ],
+   "why": "Перевіряти роботи — *check*."
+  }
+ ]
+}

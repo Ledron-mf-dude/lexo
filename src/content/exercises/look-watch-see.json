@@ -111,7 +111,8 @@
    "answer": [
     "looking"
    ],
-   "why": "Навмисний погляд на когось — *look at*: *Stop looking at me*."
+   "why": "Навмисний погляд на когось — *look at*: *Stop looking at me*.",
+   "hint": "(look / watch / see)"
   },
   {
    "id": "look-watch-see-10",
@@ -120,7 +121,8 @@
    "answer": [
     "see"
    ],
-   "why": "Піти до лікаря — *see a doctor*."
+   "why": "Піти до лікаря, на прийом — *see a doctor*. *watch* і *look at* тут не підходять: ідеться не про погляд, а про візит.",
+   "hint": "(look / watch / see)"
   },
   {
    "id": "look-watch-see-11",
@@ -129,7 +131,8 @@
    "answer": [
     "watched"
    ],
-   "why": "Стежили за подією, яка триває, — *watched the sunset*."
+   "why": "Стежили за подією, яка триває й змінюється, — *watched the sunset*. *saw the sunset* лише констатувало б, що бачили; *looked the sunset* без *at* неграматичне.",
+   "hint": "(look / watch / see)"
   },
   {
    "id": "look-watch-see-12",
@@ -149,6 +152,116 @@
     "Look at the board and read the first sentence"
    ],
    "why": "Навмисно глянути — *Look at the board*."
+  },
+  {
+   "id": "look-watch-see-13",
+   "type": "choice",
+   "q": "\"So you need the report by Friday.\" — \"Yes.\" — \"OK, I ___.\"",
+   "options": [
+    "look",
+    "watch",
+    "see",
+    "am seeing"
+   ],
+   "answer": 2,
+   "why": "*I see* — «зрозуміло, ясно». *look* і *watch* так не вживають; *am seeing* — «зустрічаюся з кимось», а у значенні «розумію» *see* не ставлять у Continuous."
+  },
+  {
+   "id": "look-watch-see-14",
+   "type": "choice",
+   "q": "Shh! I'm ___ the news. Can we talk later?",
+   "options": [
+    "seeing",
+    "looking",
+    "looking at",
+    "watching"
+   ],
+   "answer": 3,
+   "why": "Новини по телевізору — процес перегляду: *watching the news*. *seeing* не вживають у Continuous у значенні «бачити»; *looking* без *at* не бере додатка; *looking at the news* — «глянути на» щось нерухоме."
+  },
+  {
+   "id": "look-watch-see-15",
+   "type": "choice",
+   "q": "___ out! There's a car coming!",
+   "options": [
+    "See",
+    "Watch",
+    "Look at",
+    "Watch at"
+   ],
+   "answer": 1,
+   "why": "«Обережно!» — сталий вираз *Watch out!* (так само *Look out!*). *See out* має інше значення, а *Look at out* і *Watch at out* — неграматичні."
+  },
+  {
+   "id": "look-watch-see-16",
+   "type": "choice",
+   "q": "Your new haircut ___ great!",
+   "options": [
+    "looks",
+    "sees",
+    "watches",
+    "looks at"
+   ],
+   "answer": 0,
+   "why": "Мати вигляд — *look* + прикметник: *looks great*. *sees* і *watches* з прикметником не вживають; *looks at* потребувало б об'єкта, а не прикметника."
+  },
+  {
+   "id": "look-watch-see-17",
+   "type": "fill",
+   "q": "I'm ___ my grandmother this weekend — she lives in Odesa.",
+   "hint": "(look / watch / see)",
+   "answer": [
+    "seeing"
+   ],
+   "why": "«Зустрітися, провідати когось» — *see someone*: *I'm seeing my grandmother* (запланована зустріч, Present Continuous). *watching* і *looking at* означали б погляд, а не візит."
+  },
+  {
+   "id": "look-watch-see-18",
+   "type": "fill",
+   "q": "Can you ___ at this letter and tell me what it says?",
+   "answer": [
+    "look",
+    "have a look",
+    "take a look"
+   ],
+   "why": "Навмисно глянути на щось — *look at*. Також *have a look at*, *take a look at*. *watch* і *see* з *at* не вживають."
+  },
+  {
+   "id": "look-watch-see-19",
+   "type": "order",
+   "words": [
+    "we",
+    "watched",
+    "the",
+    "children",
+    "play",
+    "in",
+    "the",
+    "park"
+   ],
+   "answer": [
+    "We watched the children play in the park"
+   ],
+   "why": "Стежили за дією, що триває, — *watch someone do something*."
+  },
+  {
+   "id": "look-watch-see-20",
+   "type": "order",
+   "words": [
+    "I",
+    "saw",
+    "the",
+    "whole",
+    "accident",
+    "from",
+    "my",
+    "window"
+   ],
+   "answer": [
+    "I saw the whole accident from my window",
+    "From my window I saw the whole accident"
+   ],
+   "why": "Подія, яку побачили (мимоволі) — *saw the accident*. Обставину *from my window* можна винести на початок."
   }
  ]
 }

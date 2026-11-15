@@ -76,7 +76,7 @@
     "who leave"
    ],
    "answer": 0,
-   "why": "Після *the last* — *to*-інфінітив: *the last person to leave*. *leaving* — неприродно після *the last person*; *left* — пасивне значення; *who leave* — неузгоджений час."
+   "why": "Після *the first / the last / the only* означальне скорочують до *to*-інфінітива: *the last person to leave*. *leaving* після *the last* так не вживають; *left* мало б пасивне значення («якого залишили»); у *who leave* немає узгодження й минулого часу (треба *who left*)."
   },
   {
    "id": "relative-clauses-advanced-7",
@@ -163,7 +163,7 @@
    "answer": [
     "whom"
    ],
-   "why": "Після прийменника про людину — *whom*."
+   "why": "Одразу після прийменника про людину — тільки *whom*: *to whom this letter is addressed*. *who* і *that* після прийменника не стоять."
   },
   {
    "id": "relative-clauses-advanced-14",
@@ -172,7 +172,7 @@
    "answer": [
     "to notice"
    ],
-   "why": "Після *the only one* — *to*-інфінітив."
+   "why": "Після *the only (one)* означальне скорочують до *to*-інфінітива: *the only one to notice* (= *who noticed*)."
   },
   {
    "id": "relative-clauses-advanced-15",
@@ -183,7 +183,7 @@
     "which were stolen",
     "that were stolen"
    ],
-   "why": "Пасивне значення — скорочене *stolen* (= *which were stolen*)."
+   "why": "Пасивне значення (картини вкрали) — скорочене *stolen* (= *which were stolen*). *stealing* означало б, що крали самі картини."
   },
   {
    "id": "relative-clauses-advanced-16",
@@ -192,7 +192,7 @@
    "answer": [
     "which"
    ],
-   "why": "Коментар до цілої думки — *, which*."
+   "why": "Коментар до цілої попередньої думки — *, which* (те, що я провалив іспит, означало…). *what* і *that* після коми неможливі."
   },
   {
    "id": "relative-clauses-advanced-17",
@@ -201,7 +201,7 @@
    "answer": [
     "which"
    ],
-   "why": "Після прийменника про річ — *at which*."
+   "why": "Одразу після прийменника про річ — тільки *which*: *at which we stayed*. *that* після прийменника не стоїть; *where* уже містить прийменник (*the hotel where we stayed*)."
   },
   {
    "id": "relative-clauses-advanced-18",
@@ -221,7 +221,8 @@
     "I have two brothers both of whom are doctors",
     "I have two brothers, both of whom are doctors"
    ],
-   "why": "Частина групи після коми — *both of whom*."
+   "why": "Частина групи після коми — *both of whom*. *both of them* тут дало б два речення без сполучника.",
+   "hint": "У мене двоє братів, і обидва лікарі."
   },
   {
    "id": "relative-clauses-advanced-19",
@@ -240,7 +241,215 @@
    "answer": [
     "The woman to whom I spoke was very kind"
    ],
-   "why": "Формальний стиль — прийменник перед *whom*."
+   "why": "Формальний стиль — прийменник перед *whom*: *to whom I spoke* (розмовно: *the woman I spoke to*).",
+   "hint": "Жінка, з якою я розмовляв, була дуже люб'язна."
+  },
+  {
+   "id": "relative-clauses-advanced-20",
+   "type": "choice",
+   "q": "The train may be delayed, ___ we'll have to take a taxi.",
+   "options": [
+    "in that case",
+    "in which case",
+    "in what case",
+    "which case"
+   ],
+   "answer": 1,
+   "why": "*in which case* («і в такому разі») приєднує наслідок до попередньої ситуації після коми. *in that case* після коми без сполучника — це два речення (comma splice); *in what case* — питальне; *which case* без прийменника неграматично."
+  },
+  {
+   "id": "relative-clauses-advanced-21",
+   "type": "choice",
+   "q": "I really admire the way ___ she deals with difficult customers.",
+   "options": [
+    "how",
+    "what",
+    "in which",
+    "in that"
+   ],
+   "answer": 2,
+   "why": "Після *the way* — *in which*, *that* або нічого. *the way how* — типова помилка: *the way* і *how* разом не вживають. *what* не стоїть після іменника; після прийменника *that* неможливе."
+  },
+  {
+   "id": "relative-clauses-advanced-22",
+   "type": "choice",
+   "q": "___ wish to attend the conference must register by Friday.",
+   "options": [
+    "Who",
+    "These who",
+    "Those which",
+    "Those who"
+   ],
+   "answer": 3,
+   "why": "«Ті, хто» — *those who*. Саме *who* не може починати таке речення без опорного слова; *these who* не кажуть; *which* — не про людей."
+  },
+  {
+   "id": "relative-clauses-advanced-23",
+   "type": "choice",
+   "q": "The woman ___ you this morning didn't leave a message.",
+   "options": [
+    "phoning",
+    "who phoned",
+    "phoned",
+    "to phone"
+   ],
+   "answer": 1,
+   "why": "Одноразову завершену дію в минулому до *-ing* не скорочують — потрібне повне *who phoned*. *phoned* без *who* читалося б як пасив («якій подзвонили») і дало б два присудки; *to phone* вживають лише після *the first / the last / the only*."
+  },
+  {
+   "id": "relative-clauses-advanced-24",
+   "type": "choice",
+   "q": "The fire alarm went off, ___ everyone stopped working and went outside.",
+   "options": [
+    "at that point",
+    "in which point",
+    "at which point",
+    "at what point"
+   ],
+   "answer": 2,
+   "why": "*at which point* — «і в цей момент»: прийменник + *which* + іменник приєднує продовження після коми. *at that point* після коми — два речення без сполучника; з *point* вживають *at*, не *in*; *at what point* — питальне."
+  },
+  {
+   "id": "relative-clauses-advanced-25",
+   "type": "choice",
+   "q": "All ___ remains is to send out the invitations.",
+   "options": [
+    "what",
+    "who",
+    "which it",
+    "that"
+   ],
+   "answer": 3,
+   "why": "Після *all* — *that*: *All that remains is…* Тут слово є підметом (далі одразу *remains*), тому пропустити його не можна. *all what* — калька з «усе, що»; *who* — про людей; у *which it* зайвий підмет."
+  },
+  {
+   "id": "relative-clauses-advanced-26",
+   "type": "choice",
+   "q": "There were three finalists, the youngest of ___ was only sixteen.",
+   "options": [
+    "them",
+    "whom",
+    "who",
+    "which"
+   ],
+   "answer": 1,
+   "why": "Найвищий ступінь + *of whom* після коми — так само, як *some of whom*. *of them* дало б два речення без сполучника; після прийменника *who* не стоїть; *which* — про речі."
+  },
+  {
+   "id": "relative-clauses-advanced-27",
+   "type": "choice",
+   "q": "The new stadium ___ on the edge of town will hold 40,000 people. (it is not finished yet)",
+   "options": [
+    "building",
+    "which building",
+    "is being built",
+    "being built"
+   ],
+   "answer": 3,
+   "why": "Пасив, що триває зараз, скорочують до *being* + V3: *the stadium being built* (= *which is being built*). *building* — активне (стадіон сам не будує); *which building* — без допоміжного дієслова; *is being built* без *which* дає два присудки."
+  },
+  {
+   "id": "relative-clauses-advanced-28",
+   "type": "fill",
+   "q": "The year ___ which the war ended is known to every schoolchild.",
+   "answer": [
+    "in"
+   ],
+   "why": "Формальна заміна *when* — прийменник + *which*; з роками вживають *in*: *the year in which* (як *in 1945*).",
+   "hint": "(прийменник)"
+  },
+  {
+   "id": "relative-clauses-advanced-29",
+   "type": "fill",
+   "q": "Anyone ___ (wish) to join the club should speak to the secretary.",
+   "answer": [
+    "wishing",
+    "who wishes",
+    "that wishes"
+   ],
+   "why": "Активне значення й загальна, не одноразова дія — можна скоротити до *-ing*: *anyone wishing to join* (= *who wishes*). Повна форма теж правильна."
+  },
+  {
+   "id": "relative-clauses-advanced-30",
+   "type": "fill",
+   "q": "She owns four flats, three of ___ she rents out.",
+   "answer": [
+    "which"
+   ],
+   "why": "Частина групи речей після коми — *three of which*. *three of them* дало б два речення без сполучника; *whom* — лише про людей."
+  },
+  {
+   "id": "relative-clauses-advanced-31",
+   "type": "fill",
+   "q": "We got to the station at ten, by ___ time the last train had gone.",
+   "answer": [
+    "which"
+   ],
+   "why": "*by which time* — «а на той час уже»: прийменник + *which* + іменник відсилає до щойно названого моменту. *by that time* після коми без сполучника — два окремі речення."
+  },
+  {
+   "id": "relative-clauses-advanced-32",
+   "type": "order",
+   "words": [
+    "It",
+    "might",
+    "snow",
+    "in",
+    "which",
+    "case",
+    "we",
+    "will",
+    "stay",
+    "at",
+    "home"
+   ],
+   "answer": [
+    "It might snow in which case we will stay at home",
+    "It might snow, in which case we will stay at home"
+   ],
+   "why": "*in which case* («і тоді») стоїть після головної частини й коми, за ним — звичайний порядок слів.",
+   "hint": "Може піти сніг, і тоді ми лишимося вдома."
+  },
+  {
+   "id": "relative-clauses-advanced-33",
+   "type": "order",
+   "words": [
+    "He",
+    "was",
+    "the",
+    "first",
+    "person",
+    "to",
+    "cross",
+    "the",
+    "finish",
+    "line"
+   ],
+   "answer": [
+    "He was the first person to cross the finish line"
+   ],
+   "why": "Після *the first* означальне скорочують до *to*-інфінітива: *the first person to cross* (= *who crossed*).",
+   "hint": "Він першим перетнув фінішну лінію."
+  },
+  {
+   "id": "relative-clauses-advanced-34",
+   "type": "order",
+   "words": [
+    "That",
+    "is",
+    "the",
+    "way",
+    "in",
+    "which",
+    "the",
+    "system",
+    "works"
+   ],
+   "answer": [
+    "That is the way in which the system works"
+   ],
+   "why": "Після *the way* — *in which* (формально), *that* або нічого; *how* тут не вживають.",
+   "hint": "Саме так працює система."
   }
  ]
 }

@@ -26,7 +26,10 @@ tags: [passive, passive voice, пасив, пасивний стан, be + V3, �
 | **Past Continuous** | was / were + **being** + V3 | Many houses **were being built** in this neighbourhood when I moved here. |
 | **Past Perfect** | had + **been** + V3 | Many houses **had been built** in this neighbourhood before I moved here. |
 | **Future Simple** | will + **be** + V3 | Many houses **will be built** in this neighbourhood next year. |
+| **be going to** | am / is / are going to + **be** + V3 | A new school **is going to be built** here. |
 | **Future Perfect** | will have + **been** + V3 | Many houses **will have been built** in this neighbourhood by 2030. |
+
+Форми Perfect Continuous у пасиві практично не вживають (не *has been being built*) — беруть актив або Present Perfect Passive.
 
 ## Як запам'ятати
 
@@ -93,6 +96,23 @@ tags: [passive, passive voice, пасив, пасивний стан, be + V3, �
 - Без додатка (intransitive): `happen`, `arrive`, `die`, `sleep`: *The accident **happened** at night* (не *was happened*).
 - Більшість дієслів стану: `have` (мати), `fit`, `suit`, `resemble`: *She **has** a car* (не *A car is had*).
 
+Чому так і як розпізнати дієслово без додатка — у статті «Перехідні й неперехідні дієслова».
+
+## Сталі пасивні вирази
+
+Деякі звичні українські активні дієслова в англійській — пасив:
+
+| Вираз | Приклад |
+| --- | --- |
+| **be born** — народитися | I **was born** in Lviv. / Where **were** you **born**? |
+| **be called** — називатися | The dog **is called** Rex. |
+| **be made of / from** — бути зробленим із | The table **is made of** wood. / Paper **is made from** wood. |
+| **be located / situated** — розташовуватися | The hotel **is located** near the station. |
+| **be allowed to** — мати дозвіл | We **aren't allowed to** park here. |
+| **be married / be closed / be broken** — стан як результат | The shop **is closed** on Sundays. |
+
+*Made of* — матеріал видно (дерево лишилося деревом), *made from* — матеріал змінився до невпізнання.
+
 ## Get замість be (розмовно)
 
 Для несподіваних, часто неприємних подій: *He **got fired**.* / *My phone **got stolen**.*
@@ -113,6 +133,8 @@ tags: [passive, passive voice, пасив, пасивний стан, be + V3, �
 - «Мені дали квиток» — *I was given a ticket*.
 - «Аварія сталася» — *The accident happened*, а не *was happened*.
 - «Відчинили ключем» — *opened **with** a key*, не *by a key*.
+- «Я народився» — *I **was** born*: в англійській це пасив у минулому часі, не *I born* і не *I am born*.
+- Українське «-ся» не завжди пасив: «будинок будується» — *The house **is being built***, але «двері відчинилися» — *The door **opened*** (актив).
 
 ## Типові помилки
 
@@ -121,8 +143,11 @@ tags: [passive, passive voice, пасив, пасивний стан, be + V3, �
 - ✗ *The accident was happened at night.* → ✓ *The accident **happened**…* (happen не має пасиву)
 - ✗ *It has been finish.* → ✓ *It has been **finished**.*
 - ✗ *The letter was written from Tom.* → ✓ *…written **by** Tom.*
-- ✗ *I was given it a prize.* → ✓ *I **was given** a prize.*
+- ✗ *Me was given a prize for the best photo.* → ✓ ***I was given** a prize for the best photo.*
 - ✗ *The door was opened by a key.* → ✓ *The door was opened **with** a key.* (інструмент — with)
 - ✗ *Who was this book written?* → ✓ *Who was this book written **by**?*
 - ✗ *My car stole last night.* → ✓ *My car **was stolen** last night.*
 - ✗ *The baby was looked by her aunt.* → ✓ *The baby was looked **after** by her aunt.*
+- ✗ *I born in 1995.* → ✓ *I **was born** in 1995.*
+- ✗ *The meeting will held next Monday.* → ✓ *The meeting will **be held** next Monday.*
+- ✗ *This castle built in the 14th century.* → ✓ *This castle **was built** in the 14th century.*

@@ -63,7 +63,7 @@
     "called"
    ],
    "answer": 1,
-   "why": "Після *would like* — *to* + дієслово: *I'd like to call a taxi.*"
+   "why": "Після *would like* — *to* + дієслово: *I'd like to call a taxi.* *call* без *to*, *calling* і *called* після *would like* не вживаються."
   },
   {
    "id": "would-like-6",
@@ -89,7 +89,7 @@
     "—"
    ],
    "answer": 0,
-   "why": "*Would you like to* + дієслово — запрошення: *Would you like to come with us?*"
+   "why": "*Would you like to* + дієслово — запрошення: *Would you like to come with us?* Без *to* (варіант «—») речення неправильне; *for* і *that* перед дієсловом тут не ставлять."
   },
   {
    "id": "would-like-8",
@@ -179,7 +179,7 @@
     "You like"
    ],
    "answer": 0,
-   "why": "Пропонуємо допомогу — *Would you like some help?*"
+   "why": "Пропонуємо допомогу — *Would you like some help?* *Do you like some help* питало б про смак і не поєднується з *some help with that*; *Would you some help* — бракує *like*; *You like some help* — не питання."
   },
   {
    "id": "would-like-16",
@@ -202,10 +202,10 @@
     "cooking",
     "to cooking",
     "cook",
-    "cooks"
+    "to cooked"
    ],
    "answer": 0,
-   "why": "Загальне вподобання — *like* + *-ing* (або *to* + дієслово): *Do you like cooking?*"
+   "why": "Загальне вподобання — *like* + *-ing* (або *to* + дієслово): *Do you like cooking?* *to cooking* і *to cooked* — після *to* потрібна початкова форма; *cook* без *to* після *like* не вживають."
   },
   {
    "id": "would-like-18",
@@ -282,7 +282,7 @@
     "take to"
    ],
    "answer": 1,
-   "why": "Замовляючи їжу, кажемо *I'll have…* або *I'd like…*."
+   "why": "Замовляючи їжу, кажемо *I'll have…* або *I'd like…*: *I'll have the chicken, please.* *I'll like* означало б «мені сподобається»; *want to* і *take to* перед іменником неграматичні."
   },
   {
    "id": "would-like-23",
@@ -292,6 +292,215 @@
     "to open"
    ],
    "why": "*Would you like me to…?* — пропозиція щось зробити: *Would you like me to open the window?*"
+  },
+  {
+   "id": "would-like-24",
+   "type": "choice",
+   "q": "\"Would you like to come to the cinema with us?\" — \"Yes, ___.\"",
+   "options": [
+    "I like",
+    "I would like",
+    "I'd love",
+    "I'd love to"
+   ],
+   "answer": 3,
+   "why": "На запрошення відповідаємо *I'd love to* (із задоволенням) — *to* заміняє решту речення. *I'd love* без *to* та *I would like* без продовження — неповні; *I like* — про вподобання загалом, а не про згоду."
+  },
+  {
+   "id": "would-like-25",
+   "type": "choice",
+   "q": "A: \"___\" — B: \"Yes, I love it, especially with lemon.\"",
+   "options": [
+    "Do you like tea?",
+    "Would you like some tea?",
+    "Are you like tea?",
+    "Do you would like tea?"
+   ],
+   "answer": 0,
+   "why": "Відповідь *Yes, I love it* — про смак загалом, тож питання було *Do you like tea?* На пропозицію *Would you like some tea?* відповіли б *Yes, please.* *Are you like* і *Do you would like* — неграматичні."
+  },
+  {
+   "id": "would-like-26",
+   "type": "choice",
+   "q": "My sister ___ like to study medicine after school.",
+   "options": [
+    "woulds",
+    "would",
+    "would to",
+    "is"
+   ],
+   "answer": 1,
+   "why": "*would* однакове для всіх осіб: *My sister would like to study medicine.* *woulds* — модальне не бере *-s*; *would to like* — зайве *to*; *is like* означає «схожа на»."
+  },
+  {
+   "id": "would-like-27",
+   "type": "choice",
+   "q": "Where ___ to sit — by the window or near the door?",
+   "options": [
+    "you would like",
+    "do you would like",
+    "would you like",
+    "would like you"
+   ],
+   "answer": 2,
+   "why": "У питанні *would* стоїть перед підметом: *Where would you like to sit?* *you would like* — порядок ствердження; *do you would like* — з *would* не вживають *do*; *would like you* — підмет не на місці."
+  },
+  {
+   "id": "would-like-28",
+   "type": "choice",
+   "q": "I ___ like to live in a big city. It's too noisy for me.",
+   "options": [
+    "wouldn't",
+    "don't would",
+    "not would",
+    "wouldn't to"
+   ],
+   "answer": 0,
+   "why": "Заперечення — *wouldn't like to* + дієслово: *I wouldn't like to live in a big city.* *don't would* — з *would* не вживають *do*; *not would* — неправильний порядок; *wouldn't to* — зайве *to*."
+  },
+  {
+   "id": "would-like-29",
+   "type": "choice",
+   "q": "\"I'd like a ticket to Lviv, please.\" Here \"I'd\" means:",
+   "options": [
+    "I had",
+    "I would",
+    "I did",
+    "I should"
+   ],
+   "answer": 1,
+   "why": "Перед *like* скорочення *'d* — це *would*: *I'd like = I would like*. *I had* теж скорочується до *I'd*, але після нього стоїть третя форма (*I'd seen*) або *better*; *did* і *should* так не скорочують."
+  },
+  {
+   "id": "would-like-30",
+   "type": "fill",
+   "q": "___ you like to see the menu?",
+   "answer": [
+    "Would"
+   ],
+   "why": "Пропозиція — *Would you like to…?*: *Would you like to see the menu?* *Do you like to see the menu?* питало б про звичку, а не пропонувало.",
+   "hint": "(пропозиція в ресторані)"
+  },
+  {
+   "id": "would-like-31",
+   "type": "fill",
+   "q": "I'd like a cup of tea, ___.",
+   "answer": [
+    "please"
+   ],
+   "why": "Замовлення чи прохання ввічливо завершує *please*: *I'd like a cup of tea, please.*",
+   "hint": "(ввічливе слово)"
+  },
+  {
+   "id": "would-like-32",
+   "type": "fill",
+   "q": "We'd like ___ (rent) a car for three days.",
+   "answer": [
+    "to rent"
+   ],
+   "why": "Після *would like* дієслово стоїть із *to*: *We'd like to rent a car for three days.*"
+  },
+  {
+   "id": "would-like-33",
+   "type": "fill",
+   "q": "My parents would like me ___ (study) more.",
+   "answer": [
+    "to study"
+   ],
+   "why": "Хочемо, щоб щось зробив інший, — *would like* + особа + *to* + дієслово: *My parents would like me to study more.* Без *that*."
+  },
+  {
+   "id": "would-like-34",
+   "type": "fill",
+   "q": "How ___ you like your coffee — with milk or without?",
+   "answer": [
+    "would",
+    "do"
+   ],
+   "why": "*How would you like your coffee?* — питання про бажання зараз (так питає офіціант). *How do you like your coffee?* теж правильно: про те, яку каву людина п'є зазвичай."
+  },
+  {
+   "id": "would-like-35",
+   "type": "fill",
+   "q": "She ___ like any dessert, thank you. She's full.",
+   "answer": [
+    "wouldn't",
+    "would not"
+   ],
+   "why": "Заперечення — *wouldn't like*: *She wouldn't like any dessert, thank you.* Мова про бажання зараз (вона наїлася), а не про смаки загалом.",
+   "hint": "(would) — заперечення"
+  },
+  {
+   "id": "would-like-36",
+   "type": "order",
+   "words": [
+    "I",
+    "would",
+    "like",
+    "to",
+    "pay",
+    "by",
+    "card"
+   ],
+   "answer": [
+    "I would like to pay by card"
+   ],
+   "why": "*would like* + *to* + дієслово — ввічливе бажання: *I would like to pay by card.*",
+   "hint": "Я б хотів заплатити карткою."
+  },
+  {
+   "id": "would-like-37",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "something",
+    "to",
+    "eat"
+   ],
+   "answer": [
+    "Would you like something to eat"
+   ],
+   "why": "Пропозиція — *Would you like* + іменник: *Would you like something to eat?*",
+   "hint": "Хочете щось поїсти?"
+  },
+  {
+   "id": "would-like-38",
+   "type": "order",
+   "words": [
+    "I'd",
+    "like",
+    "you",
+    "to",
+    "meet",
+    "my",
+    "parents"
+   ],
+   "answer": [
+    "I'd like you to meet my parents"
+   ],
+   "why": "*would like* + особа + *to* + дієслово: *I'd like you to meet my parents.*",
+   "hint": "Я б хотів, щоб ти познайомився з моїми батьками."
+  },
+  {
+   "id": "would-like-39",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "me",
+    "to",
+    "carry",
+    "your",
+    "bag"
+   ],
+   "answer": [
+    "Would you like me to carry your bag"
+   ],
+   "why": "*Would you like me to…?* — пропозиція допомоги: *Would you like me to carry your bag?*",
+   "hint": "Хочете, я понесу вашу сумку?"
   }
  ]
 }

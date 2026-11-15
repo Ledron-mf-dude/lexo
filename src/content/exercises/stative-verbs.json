@@ -319,9 +319,143 @@
    "type": "fill",
    "q": "You ___ (look) tired. Are you OK?",
    "answer": [
-    "look"
+    "look",
+    "are looking",
+    "'re looking"
    ],
-   "why": "*look* = виглядати — стан: *You look tired.*"
+   "why": "*look* = виглядати — стан, тому зазвичай Present Simple: *You look tired.* Саме з *look* про вигляд у розмові кажуть і *You're looking tired* — значення те саме."
+  },
+  {
+   "id": "stative-verbs-27",
+   "type": "choice",
+   "q": "Look! I ___ the sea from my window.",
+   "options": [
+    "am seeing",
+    "can see",
+    "am see",
+    "seeing"
+   ],
+   "answer": 1,
+   "why": "Те, що бачимо в цю мить, передаємо через *can see*: *I can see the sea.* *am seeing* означає «зустрічаюся з кимось», а не «бачу»; *am see* і *seeing* — неповні форми."
+  },
+  {
+   "id": "stative-verbs-28",
+   "type": "choice",
+   "q": "We ___ the concert. The band is great!",
+   "options": [
+    "enjoy",
+    "are enjoy",
+    "are enjoying",
+    "enjoying"
+   ],
+   "answer": 2,
+   "why": "*enjoy* — не дієслово стану, а процес: про те, що відбувається зараз, кажемо *We are enjoying the concert.* *We enjoy the concert* описувало б звичку, а концерт триває саме зараз. Порівняйте: *We like the concert* — *like* є дієсловом стану."
+  },
+  {
+   "id": "stative-verbs-29",
+   "type": "choice",
+   "q": "I ___ her since we were at school.",
+   "options": [
+    "have been knowing",
+    "know",
+    "am knowing",
+    "have known"
+   ],
+   "answer": 3,
+   "why": "*since we were at school* — стан триває від минулого досі, а *know* — дієслово стану, тому Present Perfect Simple: *I have known her.* *have been knowing* — Continuous зі станом неможливий; *know* — Present Simple не вживається з *since*."
+  },
+  {
+   "id": "stative-verbs-30",
+   "type": "choice",
+   "q": "How much ___?",
+   "options": [
+    "does this jacket cost",
+    "is this jacket costing",
+    "this jacket costs",
+    "do this jacket cost"
+   ],
+   "answer": 0,
+   "why": "*cost* — дієслово стану, тому Present Simple навіть про ціну «зараз»: *How much does this jacket cost?* *is costing* — Continuous; *this jacket costs* — немає допоміжного для питання; *do* не узгоджується з *this jacket*."
+  },
+  {
+   "id": "stative-verbs-31",
+   "type": "fill",
+   "q": "I ___ (agree) with you completely.",
+   "answer": [
+    "agree"
+   ],
+   "why": "*agree* — дієслово стану (думка), тому Present Simple: *I agree with you.* Це дієслово, а не прикметник, тому *I'm agree* — помилка, як і *I'm agreeing*."
+  },
+  {
+   "id": "stative-verbs-32",
+   "type": "fill",
+   "q": "Be quiet! I ___ (listen) to the news.",
+   "answer": [
+    "am listening",
+    "'m listening"
+   ],
+   "why": "*listen to* — навмисна дія, а не стан, тому про «зараз» — Continuous: *I am listening to the news.* Порівняйте з *hear*: *I can hear the news* — це сприйняття, стан."
+  },
+  {
+   "id": "stative-verbs-33",
+   "type": "fill",
+   "q": "When I met him, he ___ (own) three restaurants.",
+   "answer": [
+    "owned"
+   ],
+   "why": "*own* — дієслово стану (володіння), тож і в минулому беремо Simple: *he owned three restaurants*, а не *was owning*. Правило діє в усіх часах, не лише в теперішньому."
+  },
+  {
+   "id": "stative-verbs-34",
+   "type": "order",
+   "words": [
+    "I",
+    "can",
+    "hear",
+    "you",
+    "very",
+    "well"
+   ],
+   "answer": [
+    "I can hear you very well"
+   ],
+   "why": "Те, що чуємо в цю мить, — *can hear*, а не *am hearing*: *I can hear you very well.*",
+   "hint": "Я тебе дуже добре чую."
+  },
+  {
+   "id": "stative-verbs-35",
+   "type": "order",
+   "words": [
+    "How",
+    "long",
+    "have",
+    "you",
+    "known",
+    "her"
+   ],
+   "answer": [
+    "How long have you known her"
+   ],
+   "why": "*know* — стан, тому з *How long…?* — Present Perfect Simple: *have you known*, а не *have you been knowing*.",
+   "hint": "Як давно ти її знаєш?"
+  },
+  {
+   "id": "stative-verbs-36",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "being",
+    "very",
+    "rude",
+    "today"
+   ],
+   "answer": [
+    "He is being very rude today",
+    "Today he is being very rude"
+   ],
+   "why": "*be being* + прикметник — тимчасова поведінка саме сьогодні. *He is very rude* означало б, що він такий завжди.",
+   "hint": "Сьогодні він поводиться дуже грубо."
   }
  ]
 }

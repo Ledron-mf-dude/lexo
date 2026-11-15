@@ -1,0 +1,212 @@
+{
+ "questions": [
+  {
+   "id": "person-people-1",
+   "type": "choice",
+   "q": "There are twenty ___ in my class.",
+   "options": [
+    "person",
+    "people",
+    "peoples",
+    "persons of"
+   ],
+   "answer": 1,
+   "why": "Звичайна множина від *person* — *people*. *peoples* — «народи»."
+  },
+  {
+   "id": "person-people-2",
+   "type": "choice",
+   "q": "Who is that ___ next to your brother?",
+   "options": [
+    "person",
+    "people",
+    "peoples",
+    "persons"
+   ],
+   "answer": 0,
+   "why": "Одна людина — *person*."
+  },
+  {
+   "id": "person-people-3",
+   "type": "choice",
+   "q": "Most people ___ that the city has become cleaner.",
+   "options": [
+    "thinks",
+    "is thinking",
+    "has thought",
+    "think"
+   ],
+   "answer": 3,
+   "why": "*people* — множина: *people think*."
+  },
+  {
+   "id": "person-people-4",
+   "type": "choice",
+   "q": "Maximum load: 10 ___.",
+   "options": [
+    "peoples",
+    "person",
+    "persons",
+    "a people"
+   ],
+   "answer": 2,
+   "why": "Офіційна табличка — *persons*."
+  },
+  {
+   "id": "person-people-5",
+   "type": "choice",
+   "q": "The ___ of Africa speak hundreds of languages.",
+   "options": [
+    "people of",
+    "peoples",
+    "persons",
+    "person"
+   ],
+   "answer": 1,
+   "why": "Кілька народів — *peoples*."
+  },
+  {
+   "id": "person-people-6",
+   "type": "choice",
+   "q": "I'd like to thank you in ___.",
+   "options": [
+    "person",
+    "people",
+    "persons",
+    "personal"
+   ],
+   "answer": 0,
+   "why": "«Особисто» — *in person*."
+  },
+  {
+   "id": "person-people-7",
+   "type": "choice",
+   "q": "She's the kindest ___ I know.",
+   "options": [
+    "people",
+    "persons",
+    "peoples",
+    "person"
+   ],
+   "answer": 3,
+   "why": "Одна людина після *the kindest* — *person*."
+  },
+  {
+   "id": "person-people-8",
+   "type": "choice",
+   "q": "How many ___ were invited to the wedding?",
+   "options": [
+    "person",
+    "peoples",
+    "people",
+    "a person"
+   ],
+   "answer": 2,
+   "why": "Множина після *how many* — *people*."
+  },
+  {
+   "id": "person-people-9",
+   "type": "fill",
+   "q": "Only one ___ answered all the questions correctly.",
+   "answer": [
+    "person",
+    "student"
+   ],
+   "why": "Одна людина — *person*.",
+   "hint": "(людина)"
+  },
+  {
+   "id": "person-people-10",
+   "type": "fill",
+   "q": "A lot of ___ come here in summer.",
+   "answer": [
+    "people",
+    "tourists"
+   ],
+   "why": "Множина — *people*.",
+   "hint": "(люди)"
+  },
+  {
+   "id": "person-people-11",
+   "type": "fill",
+   "q": "People ___ always asking me where I'm from.",
+   "answer": [
+    "are"
+   ],
+   "why": "*people* — множина: *are*.",
+   "hint": "(be)"
+  },
+  {
+   "id": "person-people-12",
+   "type": "fill",
+   "q": "The Ukrainian ___ has a rich culture and history.",
+   "answer": [
+    "people",
+    "nation"
+   ],
+   "why": "Народ як одна нація — *a / the people* (також *nation*).",
+   "hint": "(народ)"
+  },
+  {
+   "id": "person-people-13",
+   "type": "fill",
+   "q": "Some ___ prefer tea to coffee.",
+   "answer": [
+    "people"
+   ],
+   "why": "«Деякі люди» — *some people*."
+  },
+  {
+   "id": "person-people-14",
+   "type": "order",
+   "words": [
+    "Most",
+    "people",
+    "in",
+    "my",
+    "town",
+    "speak",
+    "two",
+    "languages"
+   ],
+   "answer": [
+    "Most people in my town speak two languages",
+    "In my town most people speak two languages"
+   ],
+   "why": "*people* + дієслово в множині."
+  },
+  {
+   "id": "person-people-15",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "a",
+    "very",
+    "friendly",
+    "person"
+   ],
+   "answer": [
+    "He is a very friendly person"
+   ],
+   "why": "Одна людина — *person*."
+  },
+  {
+   "id": "person-people-16",
+   "type": "order",
+   "words": [
+    "How",
+    "many",
+    "people",
+    "live",
+    "in",
+    "your",
+    "flat"
+   ],
+   "answer": [
+    "How many people live in your flat"
+   ],
+   "why": "*how many people*."
+  }
+ ]
+}

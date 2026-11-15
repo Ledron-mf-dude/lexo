@@ -43,6 +43,25 @@ tags: [time markers, always, usually, often, now, at the moment, every day, yest
 
 - *I'll call you **tomorrow**.* / *We're flying to Rome **next week**.* / *The train leaves **in ten minutes**.*
 
+## Де маркер стоїть у реченні
+
+| Маркери | Місце | Приклад |
+| --- | --- | --- |
+| yesterday, last week, tomorrow, every day, at the moment | у кінці (або на початку) речення | I called her **yesterday**. / **Tomorrow** I'm busy. |
+| always, usually, often, sometimes, never | перед основним дієсловом, після `be` | She **often works** late. / He **is never** at home. |
+| just, already, ever, never (з Perfect) | між `have` і третьою формою | I've **just** finished. / Have you **ever** tried it? |
+| yet | у кінці заперечення чи питання | I haven't eaten **yet**. / Has he called **yet**? |
+| ago | одразу **після** проміжку часу | two days **ago**, a long time **ago** |
+| for / since | **for** + тривалість, **since** + початок | **for** three years, **since** 2021, **since** Monday |
+
+Докладніше — «Position of adverbs (місце прислівників)» і «Already, still, yet: у чому різниця».
+
+## Маркери без прийменника
+
+Перед `last`, `next`, `this`, `every`, а також перед `yesterday`, `today`, `tomorrow` прийменник **не ставимо**: *I saw her **last Monday**.* (не *on last Monday*) / *See you **next week**.* / *We go there **every summer**.* / *She called **this morning**.*
+
+Без цих слів прийменник потрібен: ***on** Monday, **in** June, **in** 2020, **at** five o'clock, **at** the weekend* (AmE ***on** the weekend*).
+
 ## Маркери, що бувають у кількох часах
 
 | Маркер | Приклади |
@@ -83,6 +102,7 @@ tags: [time markers, always, usually, often, now, at the moment, every day, yest
 - «Два роки тому» — *ago*, лише з Past Simple.
 - «Я бачив його з понеділка» неприродне й українською; англійською — *I haven't seen him since Monday*.
 - «Наступного тижня» — *next week*, без прийменника.
+- «П'ять років» про тривалість — ***for** five years*; *since* вимагає точки відліку: *since 2019*.
 
 ## Типові помилки
 
@@ -90,5 +110,9 @@ tags: [time markers, always, usually, often, now, at the moment, every day, yest
 - ✗ *I am knowing him since 2010.* → ✓ *I **have known** him since 2010.*
 - ✗ *Look! She works in the garden now.* (дія саме зараз) → ✓ *Look! She **is working** in the garden now.*
 - ✗ *When have you arrived?* → ✓ *When **did** you arrive?*
+- ✗ *I'll see you on next Monday.* → ✓ *I'll see you **next Monday**.*
+- ✗ *I met her ago two years.* → ✓ *I met her two years **ago**.*
+- ✗ *I have lived here since five years.* → ✓ *I have lived here **for** five years.*
+- ✗ *I yet haven't finished.* → ✓ *I haven't finished **yet**.*
 - ✗ *This time tomorrow I will fly to Rome.* → ✓ *This time tomorrow I **will be flying** to Rome.*
 - ✗ *By the end of the month I will finished.* → ✓ *By the end of the month I **will have finished**.*

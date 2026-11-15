@@ -20,8 +20,11 @@ tags: [affect, effect, have an effect on, side effect, in effect, впливат
 
 - *The weather **has an effect on** my mood.* — вплив на щось: *effect **on***.
 - *side **effects*** — побічні ефекти.
-- *The new rules will **take effect** in May.* — наберуть чинності.
-- *special **effects*** — спецефекти.
+- *The new rules will **take effect** / **come into effect** in May.* — наберуть чинності.
+- *The tablets **took effect** after an hour.* — подіяли.
+- *special **effects*** — спецефекти; *cause and **effect*** — причина й наслідок.
+
+Прикметник **effective** — «дієвий, ефективний»: *an **effective** treatment*.
 
 ## Підказка
 
@@ -39,6 +42,8 @@ tags: [affect, effect, have an effect on, side effect, in effect, впливат
 
 - «Це впливає на здоров'я» — *It **affects** your health* або *It **has an effect on** your health*.
 - «Побічні ефекти» — *side **effects***.
+- «Це ніяк не вплинуло на результат» — *It **didn't affect** the result* або *It **had no effect on** the result*: українське «на» є лише в конструкції з іменником.
+- «Закон набирає чинності» — *The law **comes into effect***.
 
 ## Типові помилки
 
@@ -46,3 +51,5 @@ tags: [affect, effect, have an effect on, side effect, in effect, впливат
 - ✗ *The medicine had a strong affect on me.* → ✓ *The medicine had a strong **effect** on me.*
 - ✗ *Smoking affects on your lungs.* → ✓ *Smoking **affects** your lungs.*
 - ✗ *What are the side affects of this drug?* → ✓ *What are the side **effects** of this drug?*
+- ✗ *The new timetable comes into affect on Monday.* → ✓ *The new timetable comes into **effect** on Monday.*
+- ✗ *The strike didn't effect our flight.* → ✓ *The strike didn't **affect** our flight.*

@@ -1,0 +1,213 @@
+{
+ "questions": [
+  {
+   "id": "everyday-every-day-1",
+   "type": "choice",
+   "q": "She drinks two cups of coffee ___.",
+   "options": [
+    "everyday",
+    "every days",
+    "every day",
+    "everydays"
+   ],
+   "answer": 2,
+   "why": "«Як часто?» — щодня: *every day* окремо. *everyday* разом — прикметник і стоїть лише перед іменником; після *every* іменник в однині."
+  },
+  {
+   "id": "everyday-every-day-2",
+   "type": "choice",
+   "q": "Don't wear your best dress. Just put on your ___ clothes.",
+   "options": [
+    "every day",
+    "everyday",
+    "every days",
+    "sometimes"
+   ],
+   "answer": 1,
+   "why": "Перед іменником (*clothes*) — прикметник *everyday* разом: «повсякденний одяг»."
+  },
+  {
+   "id": "everyday-every-day-3",
+   "type": "choice",
+   "q": "___ I work from home, but most days I go to the office.",
+   "options": [
+    "Sometimes",
+    "Sometime",
+    "Some time",
+    "Any way"
+   ],
+   "answer": 0,
+   "why": "«Іноді» — *sometimes*, разом і з *-s*. *sometime* — «колись»; *some time* — «якийсь час»."
+  },
+  {
+   "id": "everyday-every-day-4",
+   "type": "choice",
+   "q": "Come and see us ___ next month.",
+   "options": [
+    "sometimes",
+    "some times",
+    "everyday",
+    "sometime"
+   ],
+   "answer": 3,
+   "why": "Невизначений момент у майбутньому, «якось» — *sometime*. *sometimes* — «іноді», що не поєднується з *next month*."
+  },
+  {
+   "id": "everyday-every-day-5",
+   "type": "choice",
+   "q": "I've been waiting here for ___ — where have you been?",
+   "options": [
+    "sometimes",
+    "some times",
+    "some time",
+    "any way"
+   ],
+   "answer": 2,
+   "why": "«Якийсь час», після *for* — *some time* окремо. *sometimes* — «іноді»; *time* у значенні тривалості не має множини."
+  },
+  {
+   "id": "everyday-every-day-6",
+   "type": "choice",
+   "q": "The shop was closed, but I didn't really need anything ___.",
+   "options": [
+    "any way",
+    "anyway",
+    "every way",
+    "some way"
+   ],
+   "answer": 1,
+   "why": "«Усе одно» — *anyway* разом. *any way* окремо означає «будь-який спосіб»."
+  },
+  {
+   "id": "everyday-every-day-7",
+   "type": "choice",
+   "q": "Is there ___ I can help you with the move?",
+   "options": [
+    "any way",
+    "anyway",
+    "every day",
+    "sometime"
+   ],
+   "answer": 0,
+   "why": "«Чи є якийсь спосіб» — *any way* окремо: *way* тут іменник після *there is*."
+  },
+  {
+   "id": "everyday-every-day-8",
+   "type": "choice",
+   "q": "Smartphones have become part of ___ life.",
+   "options": [
+    "every day",
+    "every days",
+    "sometime",
+    "everyday"
+   ],
+   "answer": 3,
+   "why": "Перед іменником (*life*) — прикметник *everyday*: «повсякденне життя»."
+  },
+  {
+   "id": "everyday-every-day-9",
+   "type": "fill",
+   "q": "We use this word in ___ conversation, not in formal writing.",
+   "answer": [
+    "everyday"
+   ],
+   "why": "Перед іменником — прикметник *everyday* разом.",
+   "hint": "(everyday / every day)"
+  },
+  {
+   "id": "everyday-every-day-10",
+   "type": "fill",
+   "q": "I practise the piano ___, even at weekends.",
+   "answer": [
+    "every day"
+   ],
+   "why": "«Щодня» — *every day* окремо.",
+   "hint": "(everyday / every day)"
+  },
+  {
+   "id": "everyday-every-day-11",
+   "type": "fill",
+   "q": "___ I forget where I put my keys. It happens once or twice a month.",
+   "answer": [
+    "Sometimes"
+   ],
+   "why": "«Іноді» — *sometimes*.",
+   "hint": "(sometime / sometimes)"
+  },
+  {
+   "id": "everyday-every-day-12",
+   "type": "fill",
+   "q": "We should go fishing ___ soon.",
+   "answer": [
+    "sometime",
+    "some time"
+   ],
+   "why": "«Якось, колись» — *sometime* (трапляється й написання окремо).",
+   "hint": "(sometime / sometimes)"
+  },
+  {
+   "id": "everyday-every-day-13",
+   "type": "fill",
+   "q": "I know it's expensive, but I'm going to buy it ___.",
+   "answer": [
+    "anyway"
+   ],
+   "why": "«Усе одно» — *anyway* разом.",
+   "hint": "(anyway / any way)"
+  },
+  {
+   "id": "everyday-every-day-14",
+   "type": "order",
+   "words": [
+    "Cooking",
+    "is",
+    "part",
+    "of",
+    "my",
+    "everyday",
+    "routine"
+   ],
+   "answer": [
+    "Cooking is part of my everyday routine"
+   ],
+   "why": "*everyday* — прикметник перед іменником *routine*."
+  },
+  {
+   "id": "everyday-every-day-15",
+   "type": "order",
+   "words": [
+    "My",
+    "father",
+    "reads",
+    "the",
+    "news",
+    "every",
+    "day"
+   ],
+   "answer": [
+    "My father reads the news every day",
+    "Every day my father reads the news"
+   ],
+   "why": "«Щодня» — *every day* окремо, у кінці або на початку речення."
+  },
+  {
+   "id": "everyday-every-day-16",
+   "type": "order",
+   "words": [
+    "It",
+    "took",
+    "some",
+    "time",
+    "to",
+    "find",
+    "a",
+    "good",
+    "dentist"
+   ],
+   "answer": [
+    "It took some time to find a good dentist"
+   ],
+   "why": "«Якийсь час» — *take some time*, окремо."
+  }
+ ]
+}

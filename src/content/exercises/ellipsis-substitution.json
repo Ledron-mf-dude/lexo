@@ -24,7 +24,7 @@
     "that"
    ],
    "answer": 1,
-   "why": "Замінюємо іменник у множині (*shirts*) — *ones*."
+   "why": "Замінюємо іменник у множині (*shirts*, *shoes*…) — *ones*. *one* — лише для однини; *it* і *that* не стоять після прикметника."
   },
   {
    "id": "ellipsis-substitution-3",
@@ -129,7 +129,7 @@
    "answer": [
     "ones"
    ],
-   "why": "Замінюємо *shoes* (множина) — *ones*."
+   "why": "Замінюємо *shoes* (множина) — *the black ones*. *one* було б про одну річ."
   },
   {
    "id": "ellipsis-substitution-12",
@@ -139,7 +139,7 @@
     "can't",
     "cannot"
    ],
-   "why": "*but I can't* — без повтору *swim*."
+   "why": "*but I can't* — модальне дієслово лишається, а *swim* не повторюємо. *but* показує протиставлення, тому потрібне заперечення."
   },
   {
    "id": "ellipsis-substitution-13",
@@ -148,7 +148,7 @@
    "answer": [
     "do"
    ],
-   "why": "Згода з *I love* (Present Simple) — *So do I.*"
+   "why": "Згода зі ствердженням: *So* + допоміжне + підмет. *I love* — Present Simple, тому допоміжне *do*: *So do I.*"
   },
   {
    "id": "ellipsis-substitution-14",
@@ -273,7 +273,7 @@
     "am"
    ],
    "answer": 1,
-   "why": "*Have you finished?* — *Yes, I have.*"
+   "why": "У короткій відповіді повторюємо допоміжне дієслово з питання: *Have you…?* — *Yes, I have.* *Yes, I finished* не відповідає на *Have…?*; *did* і *am* — допоміжні інших часів."
   },
   {
    "id": "ellipsis-substitution-23",
@@ -282,7 +282,241 @@
    "answer": [
     "to"
    ],
-   "why": "*I'd love to* — дієслово після *to* пропускаємо."
+   "why": "*I'd love to* — дієслово після *to* пропускаємо (*to come with you*), але саме *to* лишається: *I'd love* без нього звучить незавершено."
+  },
+  {
+   "id": "ellipsis-substitution-24",
+   "type": "choice",
+   "q": "I need a pen. Have you got ___?",
+   "options": [
+    "a one",
+    "one",
+    "it",
+    "ones"
+   ],
+   "answer": 1,
+   "why": "*one* без прикметника вживається без артикля: *Have you got one?* (= *a pen*, будь-яку). *a one* — помилка (але *a blue one*); *it* — про конкретну, вже відому ручку; *ones* — множина."
+  },
+  {
+   "id": "ellipsis-substitution-25",
+   "type": "choice",
+   "q": "We've run out of milk. Could you buy ___ on your way home?",
+   "options": [
+    "one",
+    "ones",
+    "some",
+    "a one"
+   ],
+   "answer": 2,
+   "why": "*milk* — нелічильне, а *one / ones* замінюють лише лічильні іменники. Нелічильне замінює *some*: *buy some*."
+  },
+  {
+   "id": "ellipsis-substitution-26",
+   "type": "choice",
+   "q": "\"Is the museum open on Mondays?\" — \"I'm not sure. If ___, we can go to the park instead.\"",
+   "options": [
+    "so",
+    "no",
+    "not",
+    "isn't"
+   ],
+   "answer": 2,
+   "why": "*If not* = *if it isn't open*: *not* замінює заперечне речення. *If so* означало б «якщо відчинений» — тоді *instead* втрачає сенс; *if no* і *if isn't* — неграматично."
+  },
+  {
+   "id": "ellipsis-substitution-27",
+   "type": "choice",
+   "q": "She isn't a manager yet, but she'd like ___.",
+   "options": [
+    "to",
+    "to be",
+    "be",
+    "it"
+   ],
+   "answer": 1,
+   "why": "Після *to* дієслово зазвичай пропускають, але *be* лишається: *she'd like to be* (a manager). *she'd like to* означало б пропуск звичайного дієслова дії; *be* без *to* і *it* — неграматично."
+  },
+  {
+   "id": "ellipsis-substitution-28",
+   "type": "choice",
+   "q": "I didn't lock the door, but I should ___.",
+   "options": [
+    "did",
+    "had",
+    "have",
+    "be"
+   ],
+   "answer": 2,
+   "why": "Повна форма — *I should have locked it*. Пропускаємо основне дієслово, але *have* після модального лишається: *I should have*. *should did / had* — після модального стоїть інфінітив."
+  },
+  {
+   "id": "ellipsis-substitution-29",
+   "type": "choice",
+   "q": "He opened the letter, ___ it twice and put it in his pocket.",
+   "options": [
+    "read",
+    "he reads",
+    "reading",
+    "was read"
+   ],
+   "answer": 0,
+   "why": "У ряді дій з одним підметом підмет не повторюють: *He opened…, read… and put…* Усі дієслова в Past Simple. *he reads* — інший час; *reading* ламає паралельність із *and put*; *was read* — пасив."
+  },
+  {
+   "id": "ellipsis-substitution-30",
+   "type": "choice",
+   "q": "\"I've never been to Scotland.\" — \"___\"",
+   "options": [
+    "So have I.",
+    "Neither I have.",
+    "Neither have I.",
+    "I haven't too."
+   ],
+   "answer": 2,
+   "why": "Згода із запереченням (*never*) — *Neither* + допоміжне + підмет: *Neither have I.* *So have I* — згода зі ствердженням; *Neither I have* — без інверсії; у запереченні не *too*, а *either*: *I haven't either*."
+  },
+  {
+   "id": "ellipsis-substitution-31",
+   "type": "choice",
+   "q": "\"Can you lend me your charger?\" — \"I'm afraid ___. I left it at work.\"",
+   "options": [
+    "no",
+    "not",
+    "so",
+    "don't"
+   ],
+   "answer": 1,
+   "why": "Ввічлива відмова — *I'm afraid not* (*not* замінює *I can't lend it*). *I'm afraid so* означало б «на жаль, так»; *I'm afraid no / don't* — неграматично."
+  },
+  {
+   "id": "ellipsis-substitution-32",
+   "type": "fill",
+   "q": "My laptop is too slow. I'm going to buy a new ___.",
+   "answer": [
+    "one"
+   ],
+   "why": "*one* замінює лічильний іменник в однині (*laptop*): *a new one*. Після прикметника іменник або *one* обов'язкові — *a new* саме не стоїть."
+  },
+  {
+   "id": "ellipsis-substitution-33",
+   "type": "fill",
+   "q": "\"Is Olena coming to the party?\" — \"I don't think ___.\"",
+   "answer": [
+    "so"
+   ],
+   "why": "*I don't think so* — *so* замінює ціле речення (*that she is coming*). Після *think* заперечення зазвичай ставлять у головне речення: *I don't think so*, а не *I think not* (дуже формально)."
+  },
+  {
+   "id": "ellipsis-substitution-34",
+   "type": "fill",
+   "q": "\"I don't like spicy food.\" — \"Neither ___ I.\"",
+   "answer": [
+    "do"
+   ],
+   "why": "Згода із запереченням: *Neither* + допоміжне + підмет. *don't like* — Present Simple, тому *do*: *Neither do I.* Після *neither* дієслово ствердне."
+  },
+  {
+   "id": "ellipsis-substitution-35",
+   "type": "fill",
+   "q": "\"Why didn't you tell him?\" — \"I wanted ___, but he had already left.\"",
+   "answer": [
+    "to"
+   ],
+   "why": "*I wanted to* — *tell him* пропускаємо, але *to* лишаємо. *I wanted* без *to* означало б «я хотів (чогось)»."
+  },
+  {
+   "id": "ellipsis-substitution-36",
+   "type": "fill",
+   "q": "My sister has already finished her homework, but I ___.",
+   "answer": [
+    "haven't",
+    "have not"
+   ],
+   "why": "*but I haven't* — лишаємо тільки допоміжне дієслово того самого часу (Present Perfect), *finished my homework* не повторюємо. *but* показує протиставлення, тому заперечення.",
+   "hint": "(ще ні)"
+  },
+  {
+   "id": "ellipsis-substitution-37",
+   "type": "fill",
+   "q": "These biscuits are much nicer than the ___ we bought last week.",
+   "answer": [
+    "ones"
+   ],
+   "why": "*the ones* замінює *the biscuits* (множина) перед означальним реченням: *the ones we bought*. *one* було б про одне печиво."
+  },
+  {
+   "id": "ellipsis-substitution-38",
+   "type": "order",
+   "words": [
+    "I",
+    "asked",
+    "him",
+    "to",
+    "wait",
+    "but",
+    "he",
+    "didn't",
+    "want",
+    "to"
+   ],
+   "answer": [
+    "I asked him to wait but he didn't want to"
+   ],
+   "why": "*he didn't want to* — *wait* після *to* пропускаємо, щоб не повторювати.",
+   "hint": "Я попросив його зачекати, але він не захотів."
+  },
+  {
+   "id": "ellipsis-substitution-39",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "think",
+    "so"
+   ],
+   "answer": [
+    "I don't think so"
+   ],
+   "why": "*so* замінює ціле речення; заперечення стоїть у головному: *I don't think so*.",
+   "hint": "Не думаю."
+  },
+  {
+   "id": "ellipsis-substitution-40",
+   "type": "order",
+   "words": [
+    "She",
+    "said",
+    "she",
+    "would",
+    "call",
+    "and",
+    "she",
+    "did"
+   ],
+   "answer": [
+    "She said she would call and she did"
+   ],
+   "why": "*did* замінює *called*: допоміжне дієслово минулого часу без повтору основного.",
+   "hint": "Вона сказала, що подзвонить, і подзвонила."
+  },
+  {
+   "id": "ellipsis-substitution-41",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "can't",
+    "cook",
+    "and",
+    "neither",
+    "can",
+    "I"
+   ],
+   "answer": [
+    "My brother can't cook and neither can I"
+   ],
+   "why": "Згода із запереченням: *neither* + допоміжне (*can*) + підмет. Після *neither* дієслово ствердне.",
+   "hint": "Мій брат не вміє готувати, і я теж."
   }
  ]
 }

@@ -17,6 +17,10 @@ tags: [prefer, would prefer, would rather, would sooner, preference, перев�
 
 `To` у першому й другому типі — **прийменник**, тож після нього іменник або -ing.
 
+Без порівняння після `prefer` можливі обидві форми: *I **prefer to work** / **prefer working** in the morning.* Заперечення й питання — як у звичайного дієслова: *She **doesn't prefer** either.* / *Which **do** you **prefer**?* Підсилення — *much prefer*: *I **much prefer** the old design.*
+
+`Prefer` — дієслово стану, тому не *I'm preferring*. Див. «Stative verbs і dynamic verbs».
+
 ## Would prefer (перевага зараз)
 
 | Схема | Приклад |
@@ -37,6 +41,11 @@ tags: [prefer, would prefer, would rather, would sooner, preference, перев�
 | **would rather not + V** | I'd **rather not** go. |
 | **would rather + підмет + Past Simple** | I'd **rather you stayed**. (хочу, щоб *ти*) |
 | **would sooner** = would rather | I'd **sooner** walk than wait. |
+| **Would you rather …?** | **Would you rather** eat in **or** go out? |
+
+Порівняння після `would rather` — через **than** (не *to*): *I'd rather read **than** watch TV.* А після `prefer` — через **to**: *I prefer reading **to** watching TV.*
+
+`'d` тут — це **would**, а не *had*: *I'd rather* = *I would rather*. Минуле (*I'd rather have stayed*, *I'd rather you hadn't told him*) — у статті «Would rather (краще б)».
 
 ## Швидке порівняння
 
@@ -49,6 +58,9 @@ tags: [prefer, would prefer, would rather, would sooner, preference, перев�
 
 - *I'd prefer **you to** stay.* (= *I'd rather you stayed.*)
 - *I'd prefer it **if** you **didn't** smoke.* — м'яке прохання.
+- *I'd prefer **that you stay**.* — формальний варіант, частіше в AmE.
+
+Після *would prefer it if* і *would rather* + особа стоїть Past Simple, але йдеться про **теперішнє чи майбутнє** — це «нереальне минуле», як після *wish*.
 
 ## Короткі відповіді
 
@@ -72,6 +84,8 @@ tags: [prefer, would prefer, would rather, would sooner, preference, перев�
 - «Я б волів не йти» — *I'd prefer not to go*; *I'd rather not go*.
 - «Я б хотів, щоб ти залишився» — *I'd prefer you to stay* або *I'd rather you stayed*.
 - *prefer* і *would prefer* розрізняються як «люблю» і «хочу зараз».
+- «Краще я піду пішки, ніж чекатиму» — *I'd rather walk **than** wait*: «ніж» тут *than*, а з *prefer* — *to* (*prefer walking to waiting*).
+- «Я б хотів, щоб ти не курив» — після *I'd rather you…* минулий час, хоча мова про зараз: *I'd rather you **didn't** smoke.*
 
 ## Типові помилки
 
@@ -79,7 +93,11 @@ tags: [prefer, would prefer, would rather, would sooner, preference, перев�
 - ✗ *I'd prefer stay home.* → ✓ *I'd prefer **to stay** home.*
 - ✗ *I'd rather to stay home.* → ✓ *I'd rather **stay** home.*
 - ✗ *I prefer walk to drive.* → ✓ *I prefer **walking to driving**.* / *I prefer to walk rather than drive.*
-- ✗ *I'd prefer that you stay.* (that you stay — AmE, формальне) → ✓ *I'd prefer **you to stay**.*
+- ✗ *I'd rather you to stay here tonight.* → ✓ *I'd rather you **stayed** here tonight.*
+- ✗ *I'd rather walk to work to take the bus.* → ✓ *I'd rather walk to work **than** take the bus.*
+- ✗ *I'm preferring tea to coffee.* → ✓ *I **prefer** tea to coffee.*
+- ✗ *I'd prefer it if you don't tell anyone about this.* → ✓ *I'd prefer it if you **didn't** tell anyone about this.*
+- ✗ *I had rather stay at home tonight.* → ✓ *I **would** rather stay at home tonight.* / *I'd rather stay at home tonight.*
 - ✗ *I'd prefer not go.* → ✓ *I'd prefer not **to go**.*
 
 Див. також «Would rather (краще б)» і «Wish, if only, it's time».

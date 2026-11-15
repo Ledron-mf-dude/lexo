@@ -3,7 +3,7 @@
   {
    "id": "ago-before-1",
    "type": "choice",
-   "q": "I started learning English five years ___.",
+   "q": "I started learning English five years ___, and I'm still learning it.",
    "options": [
     "ago",
     "before",
@@ -81,7 +81,7 @@
   {
    "id": "ago-before-7",
    "type": "choice",
-   "q": "He told me that he had finished the project a week ___.",
+   "q": "When I spoke to him last spring, he told me that he had finished the project a week ___.",
    "options": [
     "before",
     "ago",
@@ -107,11 +107,11 @@
   {
    "id": "ago-before-9",
    "type": "fill",
-   "q": "We got married twenty years ___.",
+   "q": "We got married twenty years ___, and we're still happy together.",
    "answer": [
     "ago"
    ],
-   "why": "Від сьогодні назад — *ago*."
+   "why": "Відлік від сьогодні назад (далі — теперішній час) — *twenty years ago*. *before* рахувало б від іншого моменту в минулому."
   },
   {
    "id": "ago-before-10",
@@ -120,7 +120,8 @@
    "answer": [
     "before"
    ],
-   "why": "«Раніше» без періоду — *before*."
+   "why": "«Раніше, колись» без періоду, з Present Perfect — *before*. *ago* без періоду не вживають.",
+   "hint": "(раніше)"
   },
   {
    "id": "ago-before-11",
@@ -144,9 +145,116 @@
     "ago"
    ],
    "answer": [
-    "I saw that film two weeks ago"
+    "I saw that film two weeks ago",
+    "Two weeks ago I saw that film"
    ],
    "why": "*ago* стоїть після періоду, дієслово — Past Simple."
+  },
+  {
+   "id": "ago-before-13",
+   "type": "choice",
+   "q": "Don't worry about that mistake now — it happened a long time ___.",
+   "options": [
+    "before",
+    "ago",
+    "since",
+    "past"
+   ],
+   "answer": 1,
+   "why": "«Давно» від сьогодні — *a long time ago*. *before* потребує іншого моменту в минулому, а тут відлік від «зараз»; *since* потребує моменту початку; *past* після періоду не ставлять."
+  },
+  {
+   "id": "ago-before-14",
+   "type": "choice",
+   "q": "I recognised her at once: we had met at a wedding a few months ___.",
+   "options": [
+    "ago",
+    "since",
+    "before",
+    "after"
+   ],
+   "answer": 2,
+   "why": "Відлік від моменту в минулому (коли я її впізнав), дієслово в Past Perfect — *a few months before*. *ago* рахує від сьогодні; *since* — «відтоді»; *after* суперечить *had met*."
+  },
+  {
+   "id": "ago-before-15",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "I have finished school ten years ago.",
+    "I finished school before ten years.",
+    "I finished school ago ten years.",
+    "I finished school ten years ago."
+   ],
+   "answer": 3,
+   "why": "*ago* стоїть після періоду й вимагає Past Simple: *finished … ten years ago*. Present Perfect з *ago* не вживають; *before ten years* — калька з «десять років тому»; *ago* не стоїть перед періодом."
+  },
+  {
+   "id": "ago-before-16",
+   "type": "choice",
+   "q": "Please switch off all the lights ___ you leave the office.",
+   "options": [
+    "before",
+    "ago",
+    "earlier",
+    "before of"
+   ],
+   "answer": 0,
+   "why": "Сполучник «перш ніж» + речення — *before you leave*. *ago* і *earlier* не з'єднують речення; *before of* — неграматично."
+  },
+  {
+   "id": "ago-before-17",
+   "type": "fill",
+   "q": "She told the police she had seen the man the day ___.",
+   "answer": [
+    "before"
+   ],
+   "why": "У непрямій мові «напередодні» — *the day before*: відлік від моменту розмови в минулому, тому не *ago*.",
+   "hint": "(напередодні)"
+  },
+  {
+   "id": "ago-before-18",
+   "type": "fill",
+   "q": "How long ___ did the film start? Have I missed much?",
+   "answer": [
+    "ago"
+   ],
+   "why": "«Як давно» від зараз, з Past Simple — *How long ago*. *How long before* потребувало б іншого моменту відліку."
+  },
+  {
+   "id": "ago-before-19",
+   "type": "order",
+   "words": [
+    "Have",
+    "you",
+    "ever",
+    "eaten",
+    "Georgian",
+    "food",
+    "before"
+   ],
+   "answer": [
+    "Have you ever eaten Georgian food before"
+   ],
+   "why": "«Раніше, колись» без періоду — *before* у кінці речення з Present Perfect."
+  },
+  {
+   "id": "ago-before-20",
+   "type": "order",
+   "words": [
+    "My",
+    "grandparents",
+    "moved",
+    "here",
+    "fifty",
+    "years",
+    "ago"
+   ],
+   "answer": [
+    "My grandparents moved here fifty years ago",
+    "Fifty years ago my grandparents moved here"
+   ],
+   "why": "*ago* стоїть одразу після періоду (*fifty years ago*), дієслово — Past Simple. Увесь вираз може стояти в кінці або на початку."
   }
  ]
 }

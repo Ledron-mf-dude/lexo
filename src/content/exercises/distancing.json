@@ -269,6 +269,208 @@
     "to change"
    ],
    "why": "*Would it be possible to…?* — дуже ввічливе прохання з інфінітивом."
+  },
+  {
+   "id": "distancing-22",
+   "type": "choice",
+   "q": "Petrol prices ___ to rise again next month.",
+   "options": [
+    "expect",
+    "are expecting",
+    "are expected",
+    "is expected"
+   ],
+   "answer": 2,
+   "why": "Прогноз без вказівки, хто прогнозує, — пасив: *Prices are expected to rise.* Підмет *prices* — множина, тому *are*. *expect* і *are expecting* означали б, що самі ціни чогось чекають."
+  },
+  {
+   "id": "distancing-23",
+   "type": "choice",
+   "q": "There ___ to be over a thousand languages in Africa.",
+   "options": [
+    "is thought",
+    "are thinking",
+    "thinks",
+    "are thought"
+   ],
+   "answer": 3,
+   "why": "*There* + пасив *be thought to be*; дієслово узгоджується з іменником після нього — *over a thousand languages* (множина), тому *are thought*."
+  },
+  {
+   "id": "distancing-24",
+   "type": "choice",
+   "q": "This restaurant ___ the best pizza in town. Let's try it!",
+   "options": [
+    "is supposing to have",
+    "supposes to have",
+    "is supposed to have",
+    "is supposed having"
+   ],
+   "answer": 2,
+   "why": "*be supposed to* + інфінітив — «нібито, кажуть»: *This restaurant is supposed to have the best pizza.* Інші форми неграматичні."
+  },
+  {
+   "id": "distancing-25",
+   "type": "choice",
+   "q": "You ___ to wear a seatbelt in the back seat too. It's the law.",
+   "options": [
+    "suppose",
+    "are supposing",
+    "supposed",
+    "are supposed"
+   ],
+   "answer": 3,
+   "why": "Тут *be supposed to* — «маєте, за правилами»: *You are supposed to wear a seatbelt.* Без *are* (*You supposed*) — неповна форма."
+  },
+  {
+   "id": "distancing-26",
+   "type": "choice",
+   "q": "The actor is ___ planning to retire after this film.",
+   "options": [
+    "reported",
+    "reportedly",
+    "according",
+    "reporting"
+   ],
+   "answer": 1,
+   "why": "Прислівник *reportedly* — «за повідомленнями» — стоїть перед дієсловом: *is reportedly planning*. *reported* — дієприкметник, тут без *to* не працює; *according* потребує *to* + джерело."
+  },
+  {
+   "id": "distancing-27",
+   "type": "choice",
+   "q": "The new manager is ___ to make any big changes this year.",
+   "options": [
+    "not likely that",
+    "unlikelihood",
+    "unlikely",
+    "improbably"
+   ],
+   "answer": 2,
+   "why": "*be unlikely to* + інфінітив — «навряд чи»: *is unlikely to make changes.* *not likely that* потребує *It is*: *It's not likely that he will…*; *improbably* — прислівник."
+  },
+  {
+   "id": "distancing-28",
+   "type": "choice",
+   "q": "I ___ you're looking for a new flatmate. Is that right?",
+   "options": [
+    "suppose to",
+    "am gathering",
+    "collect",
+    "gather"
+   ],
+   "answer": 3,
+   "why": "*I gather (that)…* — «я так зрозумів»: м'яко подаємо інформацію з невідомого джерела. *am gathering* у цьому значенні не вживають; *collect* — «збирати»."
+  },
+  {
+   "id": "distancing-29",
+   "type": "choice",
+   "q": "It would ___ that the email was never sent.",
+   "options": [
+    "seems",
+    "seem",
+    "seeming",
+    "to seem"
+   ],
+   "answer": 1,
+   "why": "Після *would* — базова форма: *It would seem that…* — ще обережніше, ніж *It seems*."
+  },
+  {
+   "id": "distancing-30",
+   "type": "fill",
+   "q": "The castle is ___ to be haunted, but I've never seen a ghost there.",
+   "hint": "(кажуть; say)",
+   "answer": [
+    "said"
+   ],
+   "why": "Пасив *be said to* + інфінітив — «кажуть, що»: *The castle is said to be haunted.*"
+  },
+  {
+   "id": "distancing-31",
+   "type": "fill",
+   "q": "The thieves are believed ___ escaped through the window.",
+   "answer": [
+    "to have"
+   ],
+   "why": "Дія сталася раніше, ніж «вважають», — перфектний інфінітив: *are believed to have escaped*."
+  },
+  {
+   "id": "distancing-32",
+   "type": "fill",
+   "q": "___ to some reports, the deal is almost finished.",
+   "answer": [
+    "According"
+   ],
+   "why": "*According to* + джерело — «за даними»: *According to some reports…*"
+  },
+  {
+   "id": "distancing-33",
+   "type": "fill",
+   "q": "Prices are likely ___ go up after the new tax is introduced.",
+   "answer": [
+    "to"
+   ],
+   "why": "*be likely to* + інфінітив — «ймовірно»: *Prices are likely to go up.*"
+  },
+  {
+   "id": "distancing-34",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "said",
+    "to",
+    "be",
+    "a",
+    "tunnel",
+    "under",
+    "the",
+    "church"
+   ],
+   "answer": [
+    "There is said to be a tunnel under the church"
+   ],
+   "hint": "Кажуть, під церквою є тунель.",
+   "why": "*There* + *is said to be* + іменник; *a tunnel* — однина, тому *is*."
+  },
+  {
+   "id": "distancing-35",
+   "type": "order",
+   "words": [
+    "The",
+    "storm",
+    "is",
+    "expected",
+    "to",
+    "reach",
+    "the",
+    "coast",
+    "tonight"
+   ],
+   "answer": [
+    "The storm is expected to reach the coast tonight",
+    "Tonight the storm is expected to reach the coast"
+   ],
+   "hint": "Очікується, що буря сьогодні вночі досягне узбережжя.",
+   "why": "Підмет + *is expected to* + інфінітив — типова схема прогнозів у новинах."
+  },
+  {
+   "id": "distancing-36",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "reported",
+    "to",
+    "have",
+    "left",
+    "the",
+    "company"
+   ],
+   "answer": [
+    "She is reported to have left the company"
+   ],
+   "hint": "Повідомляють, що вона пішла з компанії.",
+   "why": "Пасив *is reported* + перфектний інфінітив (*to have left*) — подія вже сталася."
   }
  ]
 }

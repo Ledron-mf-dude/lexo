@@ -181,7 +181,7 @@
    "answer": [
     "on"
    ],
-   "why": "*Who on earth…?*"
+   "why": "*on earth* після питального слова підсилює здивування: *Who on earth told you that?* — «Хто ж тобі таке сказав?» Прийменник лише *on*: не *in earth*."
   },
   {
    "id": "emphasis-16",
@@ -223,6 +223,129 @@
     "She did call you yesterday"
    ],
    "why": "Емфатичне *did* + початкова форма *call*."
+  },
+  {
+   "id": "emphasis-19",
+   "type": "choice",
+   "q": "The new system is ___ perfect, but it's better than the old one.",
+   "options": [
+    "far not",
+    "far from",
+    "not far",
+    "by far"
+   ],
+   "answer": 1,
+   "why": "*far from perfect* — «далеко не ідеальний». *far not* — калька з української; *by far* підсилює найвищий ступінь (*by far the best*), а не заперечення."
+  },
+  {
+   "id": "emphasis-20",
+   "type": "choice",
+   "q": "I haven't ___ idea what she's talking about.",
+   "options": [
+    "the slight",
+    "a slightest",
+    "the slightest",
+    "slightest"
+   ],
+   "answer": 2,
+   "why": "Найвищий ступінь з означеним артиклем: *the slightest idea* — «ані найменшого уявлення». Без *the* чи з *a* найвищий ступінь тут не вживають."
+  },
+  {
+   "id": "emphasis-21",
+   "type": "choice",
+   "q": "After the twelve-hour flight, we were ___ exhausted.",
+   "options": [
+    "very",
+    "much",
+    "a bit very",
+    "absolutely"
+   ],
+   "answer": 3,
+   "why": "*exhausted* — граничний прикметник (уже «дуже втомлений»), тому підсилюємо *absolutely / completely*, а не *very*. *much* перед прикметником у такому значенні не вживають."
+  },
+  {
+   "id": "emphasis-22",
+   "type": "choice",
+   "q": "I'm ___ surprised that he quit — he hated that job.",
+   "options": [
+    "not in least",
+    "not in the least",
+    "in the least not",
+    "least not"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз — *not in the least* («анітрохи»): *I'm not in the least surprised.* Артикль *the* обов'язковий, *not* іде першим."
+  },
+  {
+   "id": "emphasis-23",
+   "type": "choice",
+   "q": "Winning the final was ___ easy. We nearly lost.",
+   "options": [
+    "in no means",
+    "by any means",
+    "by no means",
+    "no means"
+   ],
+   "answer": 2,
+   "why": "*by no means* — «аж ніяк» у ствердному реченні: *was by no means easy.* *by any means* потребує заперечення (*wasn't easy by any means*); *in no means* — неправильний прийменник."
+  },
+  {
+   "id": "emphasis-24",
+   "type": "choice",
+   "q": "We are ___ grateful for your support during this difficult time.",
+   "options": [
+    "strongly",
+    "bitterly",
+    "highly",
+    "deeply"
+   ],
+   "answer": 3,
+   "why": "Сталі колокації: *deeply grateful*. *strongly* — з дієсловами думки (*strongly believe*); *highly* — з *recommended, unlikely*; *bitterly* — з *disappointed, cold*."
+  },
+  {
+   "id": "emphasis-25",
+   "type": "fill",
+   "q": "She has visited her grandmother every ___ week for ten years.",
+   "answer": [
+    "single"
+   ],
+   "why": "*every single* + іменник — «кожен без винятку»: *every single week*."
+  },
+  {
+   "id": "emphasis-26",
+   "type": "fill",
+   "q": "It's highly ___ that the meeting will start on time.",
+   "hint": "(малоймовірно)",
+   "answer": [
+    "unlikely"
+   ],
+   "why": "Колокація *highly unlikely* — «малоймовірно»."
+  },
+  {
+   "id": "emphasis-27",
+   "type": "fill",
+   "q": "Not a ___ person offered to help us.",
+   "answer": [
+    "single"
+   ],
+   "why": "*Not a single* + іменник — «жоден»: сильніше, ніж *Nobody offered*."
+  },
+  {
+   "id": "emphasis-28",
+   "type": "order",
+   "words": [
+    "It",
+    "doesn't",
+    "make",
+    "the",
+    "least",
+    "difference"
+   ],
+   "answer": [
+    "It doesn't make the least difference"
+   ],
+   "hint": "Це не має жодного значення.",
+   "why": "Найвищий ступінь *the least* у запереченні — «ані найменшої різниці»."
   }
  ]
 }

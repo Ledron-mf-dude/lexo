@@ -318,6 +318,201 @@
     "couldn't"
    ],
    "why": "Вона в Парижі — тому *can't be Anna*."
+  },
+  {
+   "id": "modals-speculation-26",
+   "type": "choice",
+   "q": "I am not sure she will come. She ___ feel well enough.",
+   "options": [
+    "can't",
+    "might not",
+    "couldn't",
+    "mustn't"
+   ],
+   "answer": 1,
+   "why": "«Можливо, ні» — *might not* (або *may not*). *can't* і *couldn't* означали б упевнене «не може бути», а мовець не певен; *mustn't* — заборона."
+  },
+  {
+   "id": "modals-speculation-27",
+   "type": "choice",
+   "q": "Nobody is answering the door, but the car is outside. They ___ in the garden.",
+   "options": [
+    "can be",
+    "must to be",
+    "might be",
+    "might being"
+   ],
+   "answer": 2,
+   "why": "Можливе пояснення конкретної ситуації — *might be*. *can* у ствердних припущеннях про конкретний випадок не вживається; після модального немає *to*, і потрібна початкова форма *be*."
+  },
+  {
+   "id": "modals-speculation-28",
+   "type": "choice",
+   "q": "The streets were wet this morning. It ___ during the night.",
+   "options": [
+    "must rain",
+    "must had rained",
+    "must be raining",
+    "must have been raining"
+   ],
+   "answer": 3,
+   "why": "Висновок про процес у минулому — *must have been* + *-ing*: *It must have been raining.* *must rain* — це обов'язок чи теперішнє; *must be raining* — про зараз; *must had* — після модального завжди *have*."
+  },
+  {
+   "id": "modals-speculation-29",
+   "type": "choice",
+   "q": "My bike isn't where I left it. It ___.",
+   "options": [
+    "must have been stolen",
+    "must be stealing",
+    "must have stolen",
+    "must stolen"
+   ],
+   "answer": 0,
+   "why": "Пасив у минулому: *must have been* + третя форма — «його, мабуть, украли». *must have stolen* означало б, що велосипед сам щось украв."
+  },
+  {
+   "id": "modals-speculation-30",
+   "type": "choice",
+   "q": "She ___ the answer — she is the best student in the class.",
+   "options": [
+    "must be knowing",
+    "must know",
+    "must to know",
+    "must knows"
+   ],
+   "answer": 1,
+   "why": "*know* — дієслово стану, тривалої форми не має: *She must know the answer.* Після *must* — початкова форма без *to* і без *-s*."
+  },
+  {
+   "id": "modals-speculation-31",
+   "type": "choice",
+   "q": "Is Marta still at the office? — She ___. Her light is on.",
+   "options": [
+    "might is",
+    "might",
+    "might be",
+    "might been"
+   ],
+   "answer": 2,
+   "why": "У короткій відповіді модальне лишається, а *be* зберігається: *She might be.* Саме *might* без *be* відповідало б на питання зі звичайним дієсловом (*Does she know? — She might.*)."
+  },
+  {
+   "id": "modals-speculation-32",
+   "type": "choice",
+   "q": "Which sentence means «It is impossible that he is the thief»?",
+   "options": [
+    "He might not be the thief.",
+    "He mustn't be the thief.",
+    "He may not be the thief.",
+    "He can't be the thief."
+   ],
+   "answer": 3,
+   "why": "Упевнене «ні» — *can't*. *might not / may not* — лише «можливо, не він»; *mustn't* — заборона, а не висновок."
+  },
+  {
+   "id": "modals-speculation-33",
+   "type": "choice",
+   "q": "He passed the exam without studying at all. It ___ very easy.",
+   "options": [
+    "must have been",
+    "should have been",
+    "can't have been",
+    "must be being"
+   ],
+   "answer": 0,
+   "why": "Упевнений висновок про минуле — *must have been*: «мабуть, іспит був дуже легкий». *can't have been* — навпаки, «не міг бути»; *should have been* — «мав би бути», а не висновок із фактів."
+  },
+  {
+   "id": "modals-speculation-34",
+   "type": "fill",
+   "q": "Her eyes are red. She must have been ___ (cry).",
+   "answer": [
+    "crying"
+   ],
+   "why": "Висновок про процес у минулому: *must have been* + *-ing*: *She must have been crying.*"
+  },
+  {
+   "id": "modals-speculation-35",
+   "type": "fill",
+   "q": "Did Tom lock the door? — He must ___. He never forgets.",
+   "answer": [
+    "have",
+    "have done"
+   ],
+   "why": "У короткій відповіді про минуле лишається *have*: *He must have.* У британській англійській також *He must have done.*"
+  },
+  {
+   "id": "modals-speculation-36",
+   "type": "fill",
+   "q": "I can't find my glasses. They might ___ (be) in the car.",
+   "answer": [
+    "be"
+   ],
+   "why": "Після *might* — початкова форма: *They might be in the car.*"
+  },
+  {
+   "id": "modals-speculation-37",
+   "type": "fill",
+   "q": "___ it be a mistake? The bill seems far too high.",
+   "answer": [
+    "Could",
+    "Can",
+    "Might"
+   ],
+   "why": "Про можливість питаємо через *Could* (або *Can*, книжно *Might*): *Could it be a mistake?* З *must* і *may* таких питань не ставлять."
+  },
+  {
+   "id": "modals-speculation-38",
+   "type": "order",
+   "words": [
+    "He",
+    "might",
+    "not",
+    "know",
+    "about",
+    "the",
+    "meeting"
+   ],
+   "answer": [
+    "He might not know about the meeting"
+   ],
+   "why": "«Можливо, ні» — *might not* + початкова форма: *He might not know about the meeting.*",
+   "hint": "Можливо, він не знає про зустріч."
+  },
+  {
+   "id": "modals-speculation-39",
+   "type": "order",
+   "words": [
+    "They",
+    "must",
+    "have",
+    "been",
+    "waiting",
+    "for",
+    "hours"
+   ],
+   "answer": [
+    "They must have been waiting for hours"
+   ],
+   "why": "Процес у минулому: *must have been* + *-ing*: *They must have been waiting for hours.*",
+   "hint": "Вони, мабуть, чекали годинами."
+  },
+  {
+   "id": "modals-speculation-40",
+   "type": "order",
+   "words": [
+    "The",
+    "road",
+    "might",
+    "be",
+    "closed"
+   ],
+   "answer": [
+    "The road might be closed"
+   ],
+   "why": "Пасив: *might be* + третя форма: *The road might be closed.*",
+   "hint": "Можливо, дорогу перекрито."
   }
  ]
 }

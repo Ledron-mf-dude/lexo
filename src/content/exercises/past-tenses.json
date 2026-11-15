@@ -318,6 +318,143 @@
     "did not hear"
    ],
    "why": "Коротка подія (не почув) — Past Simple, заперечення *didn't hear*. *was in the shower* — тло."
+  },
+  {
+   "id": "past-tenses-27",
+   "type": "choice",
+   "q": "As a child, I ___ to school every day.",
+   "options": [
+    "was walking",
+    "walked",
+    "had walked",
+    "walk"
+   ],
+   "answer": 1,
+   "why": "Звичка в минулому (*every day*, *as a child*) — Past Simple: *I walked to school every day.* Past Continuous описує процес у конкретний момент, а не повторювану дію; Past Perfect потребує пізнішої точки в минулому."
+  },
+  {
+   "id": "past-tenses-28",
+   "type": "choice",
+   "q": "She ___ in Rome for ten years, and then she moved back to Kyiv.",
+   "options": [
+    "was living",
+    "has lived",
+    "lived",
+    "lives"
+   ],
+   "answer": 2,
+   "why": "Період повністю завершився (*and then she moved back*), тому Past Simple: *She lived in Rome for ten years.* *has lived* означало б, що вона й досі там, а Past Continuous не вживають для завершеного періоду з *for*."
+  },
+  {
+   "id": "past-tenses-29",
+   "type": "fill",
+   "q": "When we got to the cinema, the film ___ (already / start).",
+   "answer": [
+    "had already started"
+   ],
+   "why": "Фільм почався раніше, ніж ми прийшли, — це «минуле перед минулим», Past Perfect: *the film had already started*. *already* стоїть між *had* і третьою формою."
+  },
+  {
+   "id": "past-tenses-30",
+   "type": "choice",
+   "q": "It was a lovely morning. The sun ___ and the birds were singing.",
+   "options": [
+    "was shining",
+    "shines",
+    "has shone",
+    "is shining"
+   ],
+   "answer": 0,
+   "why": "Опис обстановки, тло розповіді — Past Continuous: *The sun was shining and the birds were singing.* Теперішні форми не поєднуються з *It was a lovely morning*."
+  },
+  {
+   "id": "past-tenses-31",
+   "type": "fill",
+   "q": "I was tired because I ___ (not / sleep) well the night before.",
+   "answer": [
+    "hadn't slept",
+    "had not slept"
+   ],
+   "why": "Причина сталася раніше за стан у минулому (*the night before*), тому Past Perfect: *I hadn't slept well.*"
+  },
+  {
+   "id": "past-tenses-32",
+   "type": "choice",
+   "q": "When ___ home last night?",
+   "options": [
+    "have you got",
+    "had you got",
+    "were you get",
+    "did you get"
+   ],
+   "answer": 3,
+   "why": "Питання *When…?* про конкретний минулий момент (*last night*) — Past Simple: *When did you get home?* Present Perfect не вживається з названим минулим часом, а *were you get* — неіснуюча форма."
+  },
+  {
+   "id": "past-tenses-33",
+   "type": "order",
+   "words": [
+    "While",
+    "I",
+    "was",
+    "cooking",
+    "he",
+    "was",
+    "laying",
+    "the",
+    "table"
+   ],
+   "answer": [
+    "While I was cooking he was laying the table",
+    "He was laying the table while I was cooking"
+   ],
+   "why": "Дві дії тривали одночасно — обидві в Past Continuous, зазвичай із *while*: *While I was cooking, he was laying the table.* Частини можна поміняти місцями.",
+   "hint": "Поки я готував, він накривав на стіл."
+  },
+  {
+   "id": "past-tenses-34",
+   "type": "fill",
+   "q": "He got up, ___ (have) a shower and left for work.",
+   "answer": [
+    "had"
+   ],
+   "why": "Події йдуть одна за одною — усі в Past Simple: *got up, had a shower and left*. Друга форма *have* — *had*."
+  },
+  {
+   "id": "past-tenses-35",
+   "type": "choice",
+   "q": "I ___ if you could help me with this form.",
+   "options": [
+    "wonder was",
+    "was wondering",
+    "had wondering",
+    "am wonder"
+   ],
+   "answer": 1,
+   "why": "*I was wondering if…* — усталений увічливий початок прохання: Past Continuous робить його м'якшим. Решта варіантів — неправильно побудовані форми."
+  },
+  {
+   "id": "past-tenses-36",
+   "type": "choice",
+   "q": "We ___ to spend every summer at the lake when I was little.",
+   "options": [
+    "used",
+    "use",
+    "were using",
+    "had used"
+   ],
+   "answer": 0,
+   "why": "Про звичку, якої вже немає, кажемо *used to* + дієслово: *We used to spend every summer at the lake.* У ствердженні завжди *used* (з *-d*); *were using* означало б «користувалися»."
+  },
+  {
+   "id": "past-tenses-37",
+   "type": "fill",
+   "q": "The streets were wet. It ___ (rain) during the night.",
+   "answer": [
+    "had rained",
+    "had been raining"
+   ],
+   "why": "Дощ ішов раніше, ніж ми побачили мокрі вулиці, — Past Perfect: *It had rained.* Можна й *had been raining*, якщо підкреслюємо тривалість."
   }
  ]
 }

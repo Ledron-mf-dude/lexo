@@ -122,7 +122,7 @@
     "Do",
     "Did"
    ],
-   "why": "Present Simple з *they* — *Do they live…?* (*Did* — про минуле)."
+   "why": "Питання без *be*, *have* чи модального будуємо через *do*: з *they* у Present Simple — *Do they live near here?* *Did they live…?* теж правильно — про минуле."
   },
   {
    "id": "auxiliary-verbs-11",
@@ -130,7 +130,8 @@
    "q": "She ___ working at the moment.",
    "answer": [
     "is",
-    "isn't"
+    "isn't",
+    "is not"
    ],
    "why": "*at the moment* — Continuous: *is* + *-ing*."
   },
@@ -142,7 +143,7 @@
     "have",
     "had"
    ],
-   "why": "Perfect: *have* + третя форма: *We have already eaten.*"
+   "why": "Третя форма *eaten* — це Perfect: *have* + третя форма: *We have already eaten.* *had already eaten* (Past Perfect) теж можливе в розповіді про минуле."
   },
   {
    "id": "auxiliary-verbs-13",
@@ -150,7 +151,8 @@
    "q": "The letters ___ sent yesterday.",
    "answer": [
     "were",
-    "weren't"
+    "weren't",
+    "were not"
    ],
    "why": "Листи надіслали (пасив, множина, минуле) — *were sent*."
   },
@@ -160,9 +162,11 @@
    "q": "He ___ go to the party last night.",
    "answer": [
     "didn't",
-    "did not"
+    "did not",
+    "couldn't",
+    "could not"
    ],
-   "why": "Минуле заперечення — *didn't go* (не *didn't went*).",
+   "why": "Минуле заперечення — *didn't* + початкова форма: *didn't go* (не *didn't went*). *couldn't go* («не зміг піти») теж граматично правильно.",
    "hint": "Заперечення в Past Simple"
   },
   {
@@ -300,6 +304,159 @@
     "can"
    ],
    "why": "*neither* + те саме допоміжне (*can*) + підмет: *neither can I*."
+  },
+  {
+   "id": "auxiliary-verbs-25",
+   "type": "choice",
+   "q": "___ she been waiting long?",
+   "options": [
+    "Has",
+    "Is",
+    "Does",
+    "Did"
+   ],
+   "answer": 0,
+   "why": "Після пропуску стоїть *been waiting* — це Present Perfect Continuous, тож перше допоміжне — *have / has*: *Has she been waiting long?* У питання виносимо лише перше допоміжне. *Is she been* і *Does she been* — такі сполучення неможливі."
+  },
+  {
+   "id": "auxiliary-verbs-26",
+   "type": "choice",
+   "q": "\"I've lost my keys.\" — \"Oh, ___? Where did you last see them?\"",
+   "options": [
+    "did you",
+    "are you",
+    "have you",
+    "do you"
+   ],
+   "answer": 2,
+   "why": "Питання-реакція («Справді?») повторює допоміжне з почутого речення: *I've lost* = *I have lost* → *Have you?* *did you* спокушає, бо йдеться про минуле, але в реченні було *have*, а не Past Simple."
+  },
+  {
+   "id": "auxiliary-verbs-27",
+   "type": "choice",
+   "q": "\"She's already finished the report.\" What does 's stand for here?",
+   "options": [
+    "is",
+    "has",
+    "does",
+    "was"
+   ],
+   "answer": 1,
+   "why": "Після *'s* стоїть третя форма *finished* і слово *already* — це Present Perfect, отже *'s* = *has*: *She has already finished.* *'s* = *is* буває перед *-ing* (*She's working*) або в пасиві; *does* і *was* так не скорочуються."
+  },
+  {
+   "id": "auxiliary-verbs-28",
+   "type": "choice",
+   "q": "\"She doesn't eat meat.\" — \"___? I didn't know that.\"",
+   "options": [
+    "Doesn't she",
+    "Does she",
+    "Isn't she",
+    "Didn't she"
+   ],
+   "answer": 0,
+   "why": "Питання-реакція повторює допоміжне разом із запереченням: *She doesn't eat* → *Doesn't she?* *Does she?* відповідало б ствердному реченню (*She eats meat. — Does she?*); *Isn't* і *Didn't* — інше допоміжне й інший час."
+  },
+  {
+   "id": "auxiliary-verbs-29",
+   "type": "choice",
+   "q": "\"I'd already left when she called.\" What does 'd stand for here?",
+   "options": [
+    "would",
+    "did",
+    "should",
+    "had"
+   ],
+   "answer": 3,
+   "why": "Після *'d* стоїть третя форма *left* — це Past Perfect, отже *'d* = *had*: *I had already left.* *'d* = *would* буває перед початковою формою (*I'd like*, *I'd go*); *did* і *should* не скорочуються до *'d*."
+  },
+  {
+   "id": "auxiliary-verbs-30",
+   "type": "fill",
+   "q": "My sister lives in Kyiv, and so ___ my brother.",
+   "answer": [
+    "does"
+   ],
+   "why": "*so* + допоміжне + підмет — «і він теж». Допоміжне відповідає дієслову *lives* (Present Simple) і підметові *my brother* (він): *so does my brother*. *do* було б для множини чи *I / you*."
+  },
+  {
+   "id": "auxiliary-verbs-31",
+   "type": "fill",
+   "q": "I didn't see the film, but Anna ___.",
+   "answer": [
+    "did"
+   ],
+   "why": "Щоб не повторювати *saw the film*, ставимо лише допоміжне того самого часу: Past Simple → *did*: *…but Anna did.* *does* означало б теперішню звичку, а не той самий перегляд."
+  },
+  {
+   "id": "auxiliary-verbs-32",
+   "type": "fill",
+   "q": "___ you like it? I thought you would!",
+   "answer": [
+    "Don't",
+    "Didn't"
+   ],
+   "why": "Заперечне питання виражає подив: допоміжне разом із *n't* стає на початок — *Don't you like it?* («Хіба тобі не подобається?»). *Didn't you like it?* теж правильно — про минуле враження.",
+   "hint": "(заперечне питання: «Хіба тобі не…?»)"
+  },
+  {
+   "id": "auxiliary-verbs-33",
+   "type": "fill",
+   "q": "She ___ been working here since May, and she loves it.",
+   "answer": [
+    "has"
+   ],
+   "why": "*been working* + *since May* — Present Perfect Continuous: *has been working*. Порядок допоміжних: *have* → *be* → основне дієслово з *-ing*. З *she* — *has*, не *have*."
+  },
+  {
+   "id": "auxiliary-verbs-34",
+   "type": "order",
+   "words": [
+    "Has",
+    "she",
+    "been",
+    "working",
+    "here",
+    "long"
+   ],
+   "answer": [
+    "Has she been working here long"
+   ],
+   "why": "Допоміжних два (*has been*), але перед підметом стає лише перше: *Has she been working…?*, а не *Has been she…*",
+   "hint": "Вона давно тут працює?"
+  },
+  {
+   "id": "auxiliary-verbs-35",
+   "type": "order",
+   "words": [
+    "They",
+    "should",
+    "have",
+    "called",
+    "us",
+    "earlier"
+   ],
+   "answer": [
+    "They should have called us earlier"
+   ],
+   "why": "Порядок: модальне → *have* → третя форма: *should have called*. Після модального *have* не змінюється (не *should has*).",
+   "hint": "Їм слід було подзвонити нам раніше."
+  },
+  {
+   "id": "auxiliary-verbs-36",
+   "type": "order",
+   "words": [
+    "Why",
+    "didn't",
+    "you",
+    "tell",
+    "me"
+   ],
+   "answer": [
+    "Why didn't you tell me"
+   ],
+   "why": "У заперечному питанні *didn't* стоїть перед підметом, а дієслово — в початковій формі: *Why didn't you tell me?* (не *Why you didn't tell* і не *didn't told*).",
+   "hint": "Чому ти мені не сказав?"
   }
  ]
 }

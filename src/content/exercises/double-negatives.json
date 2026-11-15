@@ -255,6 +255,200 @@
     "scarcely"
    ],
    "why": "*hardly / barely / scarcely* — «ледве», без *not*."
+  },
+  {
+   "id": "double-negatives-22",
+   "type": "choice",
+   "q": "___ knows where the keys are.",
+   "options": [
+    "Anybody doesn't",
+    "Nobody doesn't",
+    "Nobody",
+    "Not anybody"
+   ],
+   "answer": 2,
+   "why": "Заперечення стосується підмета, тому на початку *Nobody*, а дієслово ствердне: *Nobody knows.* *Anybody doesn't* — *any-* не може бути підметом заперечного речення; *Nobody doesn't* — подвійне заперечення."
+  },
+  {
+   "id": "double-negatives-23",
+   "type": "choice",
+   "q": "None of my friends ___ to the concert.",
+   "options": [
+    "didn't go",
+    "doesn't go",
+    "not went",
+    "went"
+   ],
+   "answer": 3,
+   "why": "*None* уже заперечне, тому дієслово ствердне: *None of my friends went.* *didn't go* — подвійне заперечення."
+  },
+  {
+   "id": "double-negatives-24",
+   "type": "choice",
+   "q": "She ___ lives in Kyiv. She moved to Lviv last year.",
+   "options": [
+    "doesn't no longer",
+    "not longer",
+    "no longer",
+    "doesn't any longer"
+   ],
+   "answer": 2,
+   "why": "«Більше не» — *no longer* перед дієсловом (з ствердною формою) або *doesn't … any longer* у кінці: *She doesn't live in Kyiv any longer.* *doesn't no longer* — подвійне заперечення; *doesn't any longer lives* — неправильне місце й форма."
+  },
+  {
+   "id": "double-negatives-25",
+   "type": "choice",
+   "q": "We don't go to that café ___. The coffee got worse.",
+   "options": [
+    "no more",
+    "some more",
+    "never more",
+    "any more"
+   ],
+   "answer": 3,
+   "why": "Після *don't* — *any more*: *We don't go there any more.* *no more* дало б подвійне заперечення; *some more* — «ще трохи»."
+  },
+  {
+   "id": "double-negatives-26",
+   "type": "choice",
+   "q": "Which sentence sounds most natural?",
+   "options": [
+    "I think she won't like it.",
+    "I don't think she'll like it.",
+    "I don't think she won't like it.",
+    "I think she will not like it never."
+   ],
+   "answer": 1,
+   "why": "Після *think* заперечення природно ставити в головну частину: *I don't think she'll like it.* *I think she won't like it* граматичне, але менш природне; *I don't think she won't like it* змінює зміст на протилежний; *will not like it never* — подвійне заперечення."
+  },
+  {
+   "id": "double-negatives-27",
+   "type": "choice",
+   "q": "— Is there any bread left? — No, ___.",
+   "options": [
+    "no",
+    "nothing any",
+    "none",
+    "not none"
+   ],
+   "answer": 2,
+   "why": "Без іменника після «немає» — *none*: *No, none.* *no* стоїть лише перед іменником (*no bread*); *not none* — подвійне заперечення."
+  },
+  {
+   "id": "double-negatives-28",
+   "type": "choice",
+   "q": "___ of the two answers is correct.",
+   "options": [
+    "None",
+    "Either not",
+    "No",
+    "Neither"
+   ],
+   "answer": 3,
+   "why": "Про двох (*the two answers*) — *Neither of*: «жодна з двох». *None of* — про трьох і більше; *No of* неможливе; *Either not* — неправильна форма."
+  },
+  {
+   "id": "double-negatives-29",
+   "type": "choice",
+   "q": "He went out ___ a coat, even though it was freezing.",
+   "options": [
+    "without no",
+    "without any",
+    "with no any",
+    "not with"
+   ],
+   "answer": 1,
+   "why": "*without* уже заперечне, тому далі *any*: *without any coat* (або *without a coat*). *without no* — подвійне заперечення."
+  },
+  {
+   "id": "double-negatives-30",
+   "type": "fill",
+   "q": "I ___ think we've met before. What's your name?",
+   "answer": [
+    "don't",
+    "do not"
+   ],
+   "why": "«Здається, ми не знайомі» — англійською заперечення в головній частині: *I don't think we've met.* Підрядне лишається ствердним."
+  },
+  {
+   "id": "double-negatives-31",
+   "type": "fill",
+   "q": "There's ___ point in waiting. The shop is closed.",
+   "answer": [
+    "no"
+   ],
+   "why": "Дієслово ствердне (*There's*), тому заперечення — у слові *no* перед іменником: *There's no point in waiting.*"
+  },
+  {
+   "id": "double-negatives-32",
+   "type": "fill",
+   "q": "I've looked everywhere, but I can't find my phone ___.",
+   "answer": [
+    "anywhere"
+   ],
+   "why": "Заперечення вже в *can't*, тому «ніде» — *anywhere*: *I can't find it anywhere.* *nowhere* дало б подвійне заперечення."
+  },
+  {
+   "id": "double-negatives-33",
+   "type": "fill",
+   "q": "Neither my brother ___ my sister can swim.",
+   "answer": [
+    "nor"
+   ],
+   "why": "*Neither … nor* — «ні…, ні…»; дієслово *can swim* ствердне, бо заперечення вже в *neither / nor*."
+  },
+  {
+   "id": "double-negatives-34",
+   "type": "order",
+   "words": [
+    "None",
+    "of",
+    "us",
+    "knew",
+    "the",
+    "answer"
+   ],
+   "answer": [
+    "None of us knew the answer"
+   ],
+   "hint": "Ніхто з нас не знав відповіді.",
+   "why": "*None of* + займенник на початку, дієслово ствердне: *None of us knew…*"
+  },
+  {
+   "id": "double-negatives-35",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "think",
+    "it",
+    "will",
+    "rain",
+    "today"
+   ],
+   "answer": [
+    "I don't think it will rain today",
+    "Today I don't think it will rain"
+   ],
+   "hint": "Думаю, сьогодні дощу не буде.",
+   "why": "Заперечення в головній частині (*I don't think*), підрядне ствердне: *it will rain*."
+  },
+  {
+   "id": "double-negatives-36",
+   "type": "order",
+   "words": [
+    "She",
+    "doesn't",
+    "eat",
+    "meat",
+    "any",
+    "more"
+   ],
+   "answer": [
+    "She doesn't eat meat any more"
+   ],
+   "hint": "Вона більше не їсть м'яса.",
+   "why": "«Більше не» — *doesn't … any more* у кінці речення."
   }
  ]
 }

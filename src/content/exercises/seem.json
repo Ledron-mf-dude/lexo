@@ -297,6 +297,181 @@
     "to"
    ],
    "why": "*There seem to be* + множина (*mistakes*)."
+  },
+  {
+   "id": "seem-24",
+   "type": "choice",
+   "q": "— Is the restaurant still open? — It seems ___. The lights are still on.",
+   "options": [
+    "yes",
+    "it",
+    "that",
+    "so"
+   ],
+   "answer": 3,
+   "why": "Коротка ствердна відповідь — *It seems so* («схоже, що так»). *It seems yes* і *It seems it* — кальки; *It seems that* потребує цілого речення після себе."
+  },
+  {
+   "id": "seem-25",
+   "type": "choice",
+   "q": "— Are they coming to the party? — It seems ___. Nobody has replied.",
+   "options": [
+    "no",
+    "nothing",
+    "don't",
+    "not"
+   ],
+   "answer": 3,
+   "why": "Коротка заперечна відповідь — *It seems not* (або *It doesn't seem so*). *It seems no* — калька з української; *don't* і *nothing* тут неграматичні."
+  },
+  {
+   "id": "seem-26",
+   "type": "choice",
+   "q": "It seems as if nobody ___ home.",
+   "options": [
+    "be",
+    "to be",
+    "is",
+    "being"
+   ],
+   "answer": 2,
+   "why": "Після *as if* іде повне речення з підметом і дієсловом в особовій формі: *as if nobody is home.* Інфінітив (*to be*) ставимо лише після *seem* без *as if*: *Nobody seems to be home.*"
+  },
+  {
+   "id": "seem-27",
+   "type": "choice",
+   "q": "When I saw him yesterday, he ___ very nervous.",
+   "options": [
+    "seems",
+    "was seeming",
+    "seemed to",
+    "seemed"
+   ],
+   "answer": 3,
+   "why": "*yesterday* — минуле, тому *seemed*; після нього прикметник без *to*: *he seemed very nervous.* *was seeming* — *seem* не вживається в Continuous; *seemed to nervous* неграматичне."
+  },
+  {
+   "id": "seem-28",
+   "type": "choice",
+   "q": "Tom's not answering his phone. He ___ his phone at home.",
+   "options": [
+    "seems to leave",
+    "seems leaving",
+    "seems to have left",
+    "is seeming to leave"
+   ],
+   "answer": 2,
+   "why": "Дія сталася раніше (телефон залишив до цього моменту), тому перфектний інфінітив: *seems to have left*. *seems to leave* означало б звичку; *seems leaving* і *is seeming* неграматичні."
+  },
+  {
+   "id": "seem-29",
+   "type": "choice",
+   "q": "The two reports ___ to contradict each other.",
+   "options": [
+    "seems",
+    "are seem",
+    "seeming",
+    "seem"
+   ],
+   "answer": 3,
+   "why": "Підмет *The two reports* — множина, тому *seem* без *-s*. *seems* — для однини; *seeming* і *are seem* не утворюють присудка."
+  },
+  {
+   "id": "seem-30",
+   "type": "choice",
+   "q": "___ that the company has lost its biggest client. (обережно, як у новинах)",
+   "options": [
+    "It would seems",
+    "There would seem",
+    "It would seem",
+    "It seem"
+   ],
+   "answer": 2,
+   "why": "*It would seem that…* — обережніша, формальна версія *It seems that…* Після *would* іде базова форма *seem* (не *seems*); *There* тут не підходить, бо далі йде речення з *that*, а не іменник."
+  },
+  {
+   "id": "seem-31",
+   "type": "fill",
+   "q": "She seemed ___ though she was about to cry.",
+   "answer": [
+    "as"
+   ],
+   "why": "*seem as though* = *seem as if* + повне речення: *She seemed as though she was about to cry.*"
+  },
+  {
+   "id": "seem-32",
+   "type": "fill",
+   "q": "Nobody ___ to know the answer. (seem, Present Simple)",
+   "answer": [
+    "seems"
+   ],
+   "why": "*Nobody* граматично однина, тому *seems* із *-s*: *Nobody seems to know.* Заперечення вже є в *Nobody*, тож *doesn't* не потрібне."
+  },
+  {
+   "id": "seem-33",
+   "type": "fill",
+   "q": "It ___ to me that you're not really listening.",
+   "answer": [
+    "seems",
+    "seemed"
+   ],
+   "why": "*It seems to me that…* — «мені здається, що…». Прийменник *to* обов'язковий. Підходить і минулий *seemed*, якщо мова про враження в минулому."
+  },
+  {
+   "id": "seem-34",
+   "type": "order",
+   "words": [
+    "It",
+    "seems",
+    "as",
+    "if",
+    "it's",
+    "going",
+    "to",
+    "rain"
+   ],
+   "answer": [
+    "It seems as if it's going to rain"
+   ],
+   "hint": "Схоже, ніби збирається дощ.",
+   "why": "*It seems as if* + повне речення: *it's going to rain*. Майбутнє в *seem to* не виразиш, тому зручне саме *as if*."
+  },
+  {
+   "id": "seem-35",
+   "type": "order",
+   "words": [
+    "The",
+    "printer",
+    "doesn't",
+    "seem",
+    "to",
+    "be",
+    "working"
+   ],
+   "answer": [
+    "The printer doesn't seem to be working"
+   ],
+   "hint": "Принтер, здається, не працює.",
+   "why": "Заперечення через *doesn't seem to*; процес зараз — *to be working*."
+  },
+  {
+   "id": "seem-36",
+   "type": "order",
+   "words": [
+    "He",
+    "seems",
+    "to",
+    "have",
+    "been",
+    "waiting",
+    "for",
+    "hours"
+   ],
+   "answer": [
+    "He seems to have been waiting for hours"
+   ],
+   "hint": "Схоже, він чекає вже кілька годин.",
+   "why": "Процес, що триває вже якийсь час, — перфектний тривалий інфінітив: *to have been waiting*."
   }
  ]
 }

@@ -137,7 +137,8 @@
    "answer": [
     "bound",
     "sure",
-    "certain"
+    "certain",
+    "likely"
    ],
    "why": "Завжди так буває — *bound / sure / certain to*."
   },
@@ -297,6 +298,208 @@
     "unlikely"
    ],
    "why": "Надто тепло — малоймовірно: *unlikely*."
+  },
+  {
+   "id": "likely-unlikely-bound-24",
+   "type": "choice",
+   "q": "It is ___ that the company will open a new office this year. It has no money.",
+   "options": [
+    "unlikely to",
+    "not likely to",
+    "bound",
+    "unlikely"
+   ],
+   "answer": 3,
+   "why": "Після *It is … that* стоїть сам прикметник: *It is unlikely that…* Варіанти з *to* потребують інфінітива, а не *that*; *bound* з *that* не вживається."
+  },
+  {
+   "id": "likely-unlikely-bound-25",
+   "type": "choice",
+   "q": "She ___ to agree. She hates changes.",
+   "options": [
+    "isn't likely",
+    "doesn't likely",
+    "likely isn't",
+    "not likely"
+   ],
+   "answer": 0,
+   "why": "*likely* — прикметник, тому заперечення утворює *be*: *She isn't likely to agree* (= *is unlikely to*)."
+  },
+  {
+   "id": "likely-unlikely-bound-26",
+   "type": "choice",
+   "q": "I ___ he will pass. He has not opened a book all term.",
+   "options": [
+    "don't doubt",
+    "doubt",
+    "am bound",
+    "am likely"
+   ],
+   "answer": 1,
+   "why": "*I doubt (that)…* — «сумніваюся, навряд чи». *I don't doubt* означало б упевненість, що складе; *am bound / am likely* описували б самого мовця й потребували б *to*."
+  },
+  {
+   "id": "likely-unlikely-bound-27",
+   "type": "choice",
+   "q": "They ___ left already. The office is dark.",
+   "options": [
+    "has probably",
+    "have probable",
+    "have probably",
+    "probably has"
+   ],
+   "answer": 2,
+   "why": "Прислівник стоїть після першого допоміжного дієслова: *They have probably left.* *probable* — прикметник; *has* не узгоджується з *they*."
+  },
+  {
+   "id": "likely-unlikely-bound-28",
+   "type": "choice",
+   "q": "You ___ be right. I had not thought of that.",
+   "options": [
+    "likely",
+    "well may to",
+    "may good",
+    "may well"
+   ],
+   "answer": 3,
+   "why": "*may well* — «цілком можливо»: *You may well be right.* *likely* без *are* і *to* тут неможливе."
+  },
+  {
+   "id": "likely-unlikely-bound-29",
+   "type": "choice",
+   "q": "___ is it that the flight will be cancelled?",
+   "options": [
+    "How likely",
+    "How probably",
+    "How bound",
+    "How maybe"
+   ],
+   "answer": 0,
+   "why": "Питаємо про ступінь імовірності: *How likely is it that…?* Прислівники *probably* і *maybe* так не вживаються, а *bound* не має ступенів."
+  },
+  {
+   "id": "likely-unlikely-bound-30",
+   "type": "choice",
+   "q": "She is ___ at the gym. She goes there every Tuesday.",
+   "options": [
+    "probable",
+    "probably",
+    "likely",
+    "bound"
+   ],
+   "answer": 1,
+   "why": "Після *be* перед обставиною місця потрібен прислівник: *She is probably at the gym.* *likely* і *bound* вимагали б *to be*; *probable* людину не описує."
+  },
+  {
+   "id": "likely-unlikely-bound-31",
+   "type": "choice",
+   "q": "He will ___ be late again. He always is. (BrE)",
+   "options": [
+    "likely to",
+    "bound",
+    "most likely",
+    "unlikely to"
+   ],
+   "answer": 2,
+   "why": "Як прислівник *likely* вживають із підсилювачем: *He will most likely be late.* Після *will* не може стояти *likely to* чи *bound* без *be*."
+  },
+  {
+   "id": "likely-unlikely-bound-32",
+   "type": "fill",
+   "q": "It is ___ (likely) that he will change his mind — he is very stubborn.",
+   "answer": [
+    "unlikely"
+   ],
+   "why": "Упертий — отже, малоймовірно: *It is unlikely that he will change his mind.*"
+  },
+  {
+   "id": "likely-unlikely-bound-33",
+   "type": "fill",
+   "q": "She is likely ___ (get) the job. Her interview went really well.",
+   "answer": [
+    "to get"
+   ],
+   "why": "*be likely to* + початкова форма: *She is likely to get the job.*"
+  },
+  {
+   "id": "likely-unlikely-bound-34",
+   "type": "fill",
+   "q": "There is no ___ that she is the best player in the team.",
+   "answer": [
+    "doubt",
+    "question"
+   ],
+   "why": "*There is no doubt (that)…* — «безсумнівно»."
+  },
+  {
+   "id": "likely-unlikely-bound-35",
+   "type": "fill",
+   "q": "He ___ (probably / not / know) about the change yet.",
+   "answer": [
+    "probably doesn't know",
+    "probably does not know"
+   ],
+   "why": "У запереченні прислівник стоїть перед *doesn't*: *He probably doesn't know.*"
+  },
+  {
+   "id": "likely-unlikely-bound-36",
+   "type": "fill",
+   "q": "I ___ whether we will finish on time. There is still so much to do.",
+   "answer": [
+    "doubt"
+   ],
+   "why": "*I doubt whether / if / that…* — «сумніваюся, що…»."
+  },
+  {
+   "id": "likely-unlikely-bound-37",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "unlikely",
+    "that",
+    "they",
+    "will",
+    "come"
+   ],
+   "answer": [
+    "It is unlikely that they will come"
+   ],
+   "why": "*It is unlikely that* + речення: *It is unlikely that they will come.*",
+   "hint": "Малоймовірно, що вони прийдуть."
+  },
+  {
+   "id": "likely-unlikely-bound-38",
+   "type": "order",
+   "words": [
+    "He",
+    "has",
+    "probably",
+    "forgotten",
+    "about",
+    "it"
+   ],
+   "answer": [
+    "He has probably forgotten about it"
+   ],
+   "why": "Прислівник — після допоміжного *has*: *He has probably forgotten about it.*",
+   "hint": "Він, мабуть, про це забув."
+  },
+  {
+   "id": "likely-unlikely-bound-39",
+   "type": "order",
+   "words": [
+    "I",
+    "doubt",
+    "she",
+    "will",
+    "agree"
+   ],
+   "answer": [
+    "I doubt she will agree"
+   ],
+   "why": "*I doubt* + речення зі ствердним дієсловом: *I doubt she will agree.*",
+   "hint": "Сумніваюся, що вона погодиться."
   }
  ]
 }

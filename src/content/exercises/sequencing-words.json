@@ -1,0 +1,431 @@
+{
+ "questions": [
+  {
+   "id": "sequencing-words-1",
+   "type": "choice",
+   "q": "___, wash your hands. Then you can help me in the kitchen.",
+   "options": [
+    "At first",
+    "First",
+    "At last",
+    "In the end"
+   ],
+   "answer": 1,
+   "why": "Перший крок інструкції — *First*. *At first* означає «спочатку було так, а потім змінилося» і для кроків не підходить; *At last* — «нарешті» після чекання; *In the end* — «зрештою»."
+  },
+  {
+   "id": "sequencing-words-2",
+   "type": "choice",
+   "q": "___ I didn't understand the rules, but after a few games it was easy.",
+   "options": [
+    "First of all",
+    "Firstly",
+    "At first",
+    "Finally"
+   ],
+   "answer": 2,
+   "why": "Ситуація змінилася (*but after a few games…*) — *At first*. *First of all* і *Firstly* відкривають перелік пунктів, а не протиставлення «тоді — тепер»; *Finally* — останній пункт."
+  },
+  {
+   "id": "sequencing-words-3",
+   "type": "choice",
+   "q": "We waited for the bus for an hour. ___ it arrived!",
+   "options": [
+    "At last",
+    "At first",
+    "At the end",
+    "Next"
+   ],
+   "answer": 0,
+   "why": "Радість після довгого чекання — *At last*. *At first* — «спочатку»; *At the end* потребує *of* і означає «наприкінці чогось»; *Next* — наступний крок."
+  },
+  {
+   "id": "sequencing-words-4",
+   "type": "choice",
+   "q": "We wanted to go to the sea, but ___ we stayed at home because of the weather.",
+   "options": [
+    "at the end",
+    "in the end",
+    "at first",
+    "firstly"
+   ],
+   "answer": 1,
+   "why": "«Зрештою, після всіх планів» — *in the end*. *at the end* — «наприкінці (чогось)» і зазвичай має *of*; *at first* і *firstly* — про початок."
+  },
+  {
+   "id": "sequencing-words-5",
+   "type": "choice",
+   "q": "Everyone clapped ___ the concert.",
+   "options": [
+    "in the end of",
+    "at the end",
+    "at the end of",
+    "finally of"
+   ],
+   "answer": 2,
+   "why": "«Наприкінці концерту» — *at the end of the concert*. *in the end of* — помилка: *in the end* стоїть без *of* і означає «зрештою»; *at the end* без *of* не з'єднується з іменником; *finally of* не існує."
+  },
+  {
+   "id": "sequencing-words-6",
+   "type": "choice",
+   "q": "First, cut the bread. ___, put some cheese on it.",
+   "options": [
+    "At first",
+    "At last",
+    "In the end",
+    "Next"
+   ],
+   "answer": 3,
+   "why": "Наступний крок інструкції — *Next*. *At first* — «спочатку, а потім інакше»; *At last* — полегшення після чекання; *In the end* — підсумок подій, а не крок рецепта."
+  },
+  {
+   "id": "sequencing-words-7",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "After, we went to the park.",
+    "After that, we went to the park.",
+    "After this all, we went to the park.",
+    "After of that, we went to the park."
+   ],
+   "answer": 1,
+   "why": "«Після цього» на початку речення — *After that,*. *After* саме по собі потребує іменника чи речення (*After lunch, …*); *After this all* і *After of that* — неграматичні."
+  },
+  {
+   "id": "sequencing-words-8",
+   "type": "choice",
+   "q": "___ of all, I'd like to thank you for coming.",
+   "options": [
+    "First",
+    "At first",
+    "Firstly",
+    "Finally"
+   ],
+   "answer": 0,
+   "why": "Сталий вираз — *First of all*. *Firstly of all* і *At first of all* — помилки; *Finally of all* не кажуть."
+  },
+  {
+   "id": "sequencing-words-9",
+   "type": "choice",
+   "q": "I'll do my homework now and phone you ___.",
+   "options": [
+    "at first",
+    "afterwards",
+    "at last",
+    "firstly"
+   ],
+   "answer": 1,
+   "why": "«Потім, згодом» у кінці речення — *afterwards*. *at first* і *firstly* — про початок; *at last* — «нарешті» після чекання, а тут нічого не чекали."
+  },
+  {
+   "id": "sequencing-words-10",
+   "type": "choice",
+   "q": "In your essay: \"___, cars are expensive. Secondly, they pollute the air.\"",
+   "options": [
+    "At first",
+    "Firstly",
+    "At last",
+    "Eventually"
+   ],
+   "answer": 1,
+   "why": "Перший аргумент у формальному переліку — *Firstly* (далі *Secondly*). *At first* описує зміну в часі; *At last* і *Eventually* — про довге чекання."
+  },
+  {
+   "id": "sequencing-words-11",
+   "type": "choice",
+   "q": "The film was very long. ___ the end of it, half the audience was asleep.",
+   "options": [
+    "In",
+    "On",
+    "Since",
+    "At"
+   ],
+   "answer": 3,
+   "why": "Конкретний момент «наприкінці фільму» — *At the end of it*. *In the end* стоїть без *of* і означає «зрештою»; *On the end of* і *Since the end of* тут неграматичні (підійшло б іще *By the end of it* — «на кінець»)."
+  },
+  {
+   "id": "sequencing-words-12",
+   "type": "choice",
+   "q": "He applied for twenty jobs. ___ he found one in a bank.",
+   "options": [
+    "Eventually",
+    "At first",
+    "First of all",
+    "Firstly"
+   ],
+   "answer": 0,
+   "why": "«Згодом, після довгого часу» — *Eventually*. *At first*, *First of all* і *Firstly* — про початок, а пошук роботи вже тривав довго."
+  },
+  {
+   "id": "sequencing-words-13",
+   "type": "choice",
+   "q": "Put the pasta in boiling water. ___, make the sauce.",
+   "options": [
+    "At last",
+    "At first",
+    "Meanwhile",
+    "In the end"
+   ],
+   "answer": 2,
+   "why": "Дві дії одночасно (поки вариться паста) — *Meanwhile*. *At last* — радість після чекання; *At first* — «спочатку, а потім інакше»; *In the end* — підсумок, а не крок рецепта."
+  },
+  {
+   "id": "sequencing-words-14",
+   "type": "choice",
+   "q": "Which sentence uses \"at first\" correctly?",
+   "options": [
+    "At first, turn on the oven.",
+    "At first, I want to say hello.",
+    "At first she was shy, but now she talks to everyone.",
+    "At first of all, read the text."
+   ],
+   "answer": 2,
+   "why": "*At first* показує зміну: «спочатку була сором'язлива, а тепер…». Для першого кроку інструкції чи першого пункту промови — *First* / *First of all*; *At first of all* — помилка."
+  },
+  {
+   "id": "sequencing-words-15",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "First we had breakfast, than we went for a walk.",
+    "First we had breakfast, and then we went for a walk.",
+    "First we had breakfast, and than we went for a walk.",
+    "First we had breakfast and after we went for a walk."
+   ],
+   "answer": 1,
+   "why": "«Потім» — *then* (не *than*, що означає «ніж»). Два кроки з'єднуємо *and then*. *and after* без іменника чи речення не вживають — треба *and after that* або *and afterwards*."
+  },
+  {
+   "id": "sequencing-words-16",
+   "type": "choice",
+   "q": "___, check your answers before you give me the test.",
+   "options": [
+    "Finally",
+    "At last",
+    "At the end",
+    "Eventually"
+   ],
+   "answer": 0,
+   "why": "Останній крок інструкції — *Finally*. *At last* — полегшення після чекання; *At the end* потребує *of* + іменник; *Eventually* — «згодом, зрештою» про довгий процес."
+  },
+  {
+   "id": "sequencing-words-17",
+   "type": "fill",
+   "q": "___, I'd like to thank my parents. They always supported me.",
+   "answer": [
+    "Lastly",
+    "Finally"
+   ],
+   "why": "Останній пункт промови — *Lastly* або *Finally*. *At last* означало б «нарешті (дочекалися)».",
+   "hint": "(останній пункт)"
+  },
+  {
+   "id": "sequencing-words-18",
+   "type": "fill",
+   "q": "Take the first street on the left. ___ go straight on until you see the bank.",
+   "answer": [
+    "Then",
+    "Next"
+   ],
+   "why": "*Then* (або *Next*) — наступний крок маршруту. *Than* — «ніж», інше слово.",
+   "hint": "(потім)"
+  },
+  {
+   "id": "sequencing-words-19",
+   "type": "fill",
+   "q": "We had a coffee, and ___ that, we went to the museum.",
+   "answer": [
+    "after"
+   ],
+   "why": "*after that* — «після цього». Саме *after* без *that* тут не стоїть."
+  },
+  {
+   "id": "sequencing-words-20",
+   "type": "fill",
+   "q": "At ___ I thought the job was boring, but now I really like it.",
+   "answer": [
+    "first"
+   ],
+   "why": "*At first* — «спочатку (а потім змінилося)». Далі *but now* показує зміну."
+  },
+  {
+   "id": "sequencing-words-21",
+   "type": "fill",
+   "q": "The bus was very late. We got home at ___, at midnight.",
+   "answer": [
+    "last"
+   ],
+   "why": "*at last* — «нарешті» після довгого чекання."
+  },
+  {
+   "id": "sequencing-words-22",
+   "type": "fill",
+   "q": "We argued for hours about where to go. In the ___, we stayed at home.",
+   "answer": [
+    "end"
+   ],
+   "why": "*In the end* — «зрештою, після всіх суперечок». Без *of*."
+  },
+  {
+   "id": "sequencing-words-23",
+   "type": "fill",
+   "q": "Our team scored ___ the end of the match.",
+   "answer": [
+    "at",
+    "near",
+    "towards",
+    "toward"
+   ],
+   "why": "«Наприкінці матчу» — *at the end of the match* (також *near / towards the end*). *in the end* без *of* означає «зрештою»."
+  },
+  {
+   "id": "sequencing-words-24",
+   "type": "fill",
+   "q": "First, read the question. ___, write your answer in the box.",
+   "answer": [
+    "Then",
+    "Next",
+    "After that"
+   ],
+   "why": "Другий крок інструкції — *Then*, *Next* або *After that*. *At first* тут не підходить: воно описує зміну, а не крок."
+  },
+  {
+   "id": "sequencing-words-25",
+   "type": "fill",
+   "q": "He didn't want to come with us, but he ___ agreed.",
+   "answer": [
+    "finally",
+    "eventually"
+   ],
+   "why": "У середині речення «врешті, зрештою» — *finally* або *eventually*.",
+   "hint": "(врешті)"
+  },
+  {
+   "id": "sequencing-words-26",
+   "type": "fill",
+   "q": "Let's go to the cinema and have pizza ___.",
+   "answer": [
+    "afterwards",
+    "later",
+    "after"
+   ],
+   "why": "«Потім» у кінці речення — *afterwards* або *later*; у розмові буває й *after*. На початку речення замість цього — *After that,*.",
+   "hint": "(потім)"
+  },
+  {
+   "id": "sequencing-words-27",
+   "type": "order",
+   "words": [
+    "First",
+    "we",
+    "went",
+    "to",
+    "the",
+    "market"
+   ],
+   "answer": [
+    "First we went to the market",
+    "We went to the market first"
+   ],
+   "why": "*First* — перший крок розповіді; зазвичай на початку, можна й у кінці.",
+   "hint": "Спочатку ми пішли на ринок."
+  },
+  {
+   "id": "sequencing-words-28",
+   "type": "order",
+   "words": [
+    "At",
+    "first",
+    "I",
+    "was",
+    "nervous",
+    "but",
+    "then",
+    "I",
+    "relaxed"
+   ],
+   "answer": [
+    "At first I was nervous but then I relaxed",
+    "I was nervous at first but then I relaxed"
+   ],
+   "why": "*At first* … *but then* — ситуація змінилася.",
+   "hint": "Спочатку я нервувала, але потім заспокоїлася."
+  },
+  {
+   "id": "sequencing-words-29",
+   "type": "order",
+   "words": [
+    "In",
+    "the",
+    "end",
+    "we",
+    "took",
+    "a",
+    "taxi"
+   ],
+   "answer": [
+    "In the end we took a taxi",
+    "We took a taxi in the end"
+   ],
+   "why": "*In the end* — «зрештою»; на початку з комою або в кінці.",
+   "hint": "Зрештою ми взяли таксі."
+  },
+  {
+   "id": "sequencing-words-30",
+   "type": "order",
+   "words": [
+    "We",
+    "had",
+    "a",
+    "test",
+    "at",
+    "the",
+    "end",
+    "of",
+    "the",
+    "lesson"
+   ],
+   "answer": [
+    "We had a test at the end of the lesson",
+    "At the end of the lesson we had a test"
+   ],
+   "why": "*at the end of* + іменник — «наприкінці чогось».",
+   "hint": "Наприкінці уроку в нас був тест."
+  },
+  {
+   "id": "sequencing-words-31",
+   "type": "order",
+   "words": [
+    "After",
+    "that",
+    "we",
+    "went",
+    "home"
+   ],
+   "answer": [
+    "After that we went home",
+    "We went home after that"
+   ],
+   "why": "*After that* — «після цього»; на початку речення з комою.",
+   "hint": "Після цього ми пішли додому."
+  },
+  {
+   "id": "sequencing-words-32",
+   "type": "order",
+   "words": [
+    "Finally",
+    "put",
+    "the",
+    "cake",
+    "in",
+    "the",
+    "oven"
+   ],
+   "answer": [
+    "Finally put the cake in the oven"
+   ],
+   "why": "*Finally* — останній крок інструкції; природніше на початку.",
+   "hint": "Нарешті постав торт у духовку."
+  }
+ ]
+}

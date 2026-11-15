@@ -46,16 +46,16 @@
    "options": [
     "That",
     "This",
-    "It",
+    "Here",
     "He"
    ],
    "answer": 1,
-   "why": "Називаючи себе по телефону, британці кажуть *This is Tom (speaking).* *That is Tom* означає «то (там) Том», про іншу людину; *It* і *He* для самопредставлення по телефону не вживають."
+   "why": "Називаючи себе по телефону, кажуть *This is Tom (speaking).* *That is Tom* означає «то (там) Том», про іншу людину; *Here is Tom speaking* і *He is Tom speaking* — так про себе не кажуть. (Знайомим у розмові кажуть і *It's Tom.*)"
   },
   {
    "id": "demonstratives-5",
    "type": "choice",
-   "q": "On the phone you ask: 'Who is ___?'",
+   "q": "On the phone (BrE) you ask: 'Who is ___?'",
    "options": [
     "they",
     "that",
@@ -63,7 +63,7 @@
     "those"
    ],
    "answer": 1,
-   "why": "Питаючи по телефону, хто говорить, британці кажуть *Who is that?* (американці частіше *Who is this?*). *these / those* — множина."
+   "why": "Питаючи по телефону, хто говорить, британці кажуть *Who is that?* (американці частіше *Who is this?*). *these / those* — множина, а співрозмовник один; *Who is they?* неграматичне."
   },
   {
    "id": "demonstratives-6",
@@ -89,7 +89,7 @@
     "thoses"
    ],
    "answer": 1,
-   "why": "Множина від *that* — *those*; від *this* — *these*."
+   "why": "Множина від *that* — *those*; від *this* — *these*. Форм *thats* і *thoses* не існує."
   },
   {
    "id": "demonstratives-8",
@@ -102,9 +102,10 @@
     "Anna"
    ],
    "answer": [
-    "This is my sister Anna"
+    "This is my sister Anna",
+    "This is Anna my sister"
    ],
-   "why": "Знайомлячи людей, кажемо *This is…*: *This is my sister Anna.*"
+   "why": "Знайомлячи людей, кажемо *This is…*: *This is my sister Anna.* Можна й *This is Anna, my sister.* Не *She is…* і не *It is…*."
   },
   {
    "id": "demonstratives-9",
@@ -113,7 +114,7 @@
    "answer": [
     "These"
    ],
-   "why": "Кілька яблук поруч — *These apples here*."
+   "why": "Кілька яблук поруч (*here*) — *These apples here*. *This* — лише для однини, *Those* — для того, що далеко."
   },
   {
    "id": "demonstratives-10",
@@ -122,7 +123,7 @@
    "answer": [
     "that"
    ],
-   "why": "Одна пташка далеко (*up there*) — *that bird*.",
+   "why": "Одна пташка далеко (*up there*) — *that bird*. *this* — для того, що поруч; *those* — для множини.",
    "hint": "(той — далеко)"
   },
   {
@@ -132,7 +133,7 @@
    "answer": [
     "those"
    ],
-   "why": "Кілька людей далеко (*over there*) — *those people*.",
+   "why": "Кілька людей далеко (*over there*) — *those people*. *people* — множина, тому не *that*; *these* — для тих, хто поруч.",
    "hint": "(ті — далеко)"
   },
   {
@@ -142,7 +143,7 @@
    "answer": [
     "This"
    ],
-   "why": "Знайомлячи когось, кажемо *This is…*: *This is my friend Mark.*"
+   "why": "Знайомлячи когось, кажемо *This is…*: *This is my friend Mark.* *He is my friend Mark* для знайомства не вживають."
   },
   {
    "id": "demonstratives-13",
@@ -151,7 +152,7 @@
    "answer": [
     "this"
    ],
-   "why": "Поточний період — *this week / this month*."
+   "why": "Поточний період — *this week / this month / this year*, без прийменника: не *in this week*."
   },
   {
    "id": "demonstratives-14",
@@ -218,7 +219,7 @@
    "answer": [
     "Those shoes are too expensive"
    ],
-   "why": "Кілька пар далеко — *Those shoes*.",
+   "why": "Кілька пар далеко — *Those shoes*; *shoes* — множина, тому далі *are*. Вказівне слово стоїть перед іменником.",
    "hint": "Ті черевики надто дорогі."
   },
   {
@@ -234,7 +235,7 @@
    "answer": [
     "This is my new phone"
    ],
-   "why": "Показуючи річ поруч — *This is my new phone.*",
+   "why": "Показуючи річ поруч — *This is my new phone.* Порядок: *This is* + присвійне слово + прикметник + іменник.",
    "hint": "Це мій новий телефон."
   },
   {
@@ -251,21 +252,21 @@
    "answer": [
     "Is that your car over there"
    ],
-   "why": "Річ далеко (*over there*) — *Is that your car over there?*",
+   "why": "Річ далеко (*over there*) — *that*. У питанні *is* стоїть першим: *Is that your car over there?*",
    "hint": "Це твоя машина он там?"
   },
   {
    "id": "demonstratives-21",
    "type": "choice",
-   "q": "I don't like these shoes. I prefer ___.",
+   "q": "I don't like these shoes. I prefer ___ over there.",
    "options": [
     "that ones",
     "those ones",
-    "this one",
-    "that"
+    "this ones",
+    "these one"
    ],
    "answer": 1,
-   "why": "Множина — *those ones* (або просто *those*). *that ones* — невідповідність однини й множини, *this one* — однина."
+   "why": "Множина й далеко (*over there*) — *those ones* (або просто *those*). *that ones* і *this ones* — однина вказівного слова з множиною *ones*; *these one* — навпаки, множина з одниною *one*."
   },
   {
    "id": "demonstratives-22",
@@ -287,7 +288,188 @@
    "answer": [
     "those"
    ],
-   "why": "Про давнє минуле — *in those days*."
+   "why": "Про давнє минуле — *in those days* («у ті часи»). *these days* означає «нині» й уживається без *in* та з теперішнім часом."
+  },
+  {
+   "id": "demonstratives-24",
+   "type": "fill",
+   "q": "Hello, ___ is Oksana from the bank. Can I speak to Mr Hill? (по телефону)",
+   "answer": [
+    "this"
+   ],
+   "why": "По телефону себе називають *This is…*: *Hello, this is Oksana from the bank.* *I am Oksana* у телефонній розмові звучить неприродно."
+  },
+  {
+   "id": "demonstratives-25",
+   "type": "fill",
+   "q": "Which jacket do you want — this one or ___ one over there?",
+   "answer": [
+    "that"
+   ],
+   "why": "Одна куртка далеко (*over there*) — *that one*. *one* замінює іменник *jacket*, щоб його не повторювати; *those* було б для множини (*those ones*)."
+  },
+  {
+   "id": "demonstratives-26",
+   "type": "fill",
+   "q": "Everything is so expensive ___ days.",
+   "answer": [
+    "these"
+   ],
+   "why": "*these days* — «нині, останнім часом»; уживається з теперішнім часом і без прийменника. *in those days* — «у ті часи», про минуле."
+  },
+  {
+   "id": "demonstratives-27",
+   "type": "fill",
+   "q": "'So you were born in Lviv?' — 'Yes, ___ right.'",
+   "answer": [
+    "that's",
+    "that is"
+   ],
+   "why": "Підтверджуючи слова співрозмовника, кажемо *That's right.* На почуте посилаємося через *that*, а не *this*.",
+   "hint": "(вказівне слово + is)"
+  },
+  {
+   "id": "demonstratives-28",
+   "type": "fill",
+   "q": "I got up at five ___ morning, so I'm tired now. (сьогодні)",
+   "answer": [
+    "this"
+   ],
+   "why": "«Сьогодні вранці» — *this morning*, навіть коли ранок уже минув. Прийменник не потрібен: не *in this morning* і не *today morning*."
+  },
+  {
+   "id": "demonstratives-29",
+   "type": "choice",
+   "q": "Mum, ___ is my friend Dmytro.",
+   "options": [
+    "these",
+    "this",
+    "those",
+    "here"
+   ],
+   "answer": 1,
+   "why": "Знайомлячи одну людину, кажемо *This is…*: *Mum, this is my friend Dmytro.* *these / those* — множина, а Дмитро один; *here is* означає «ось (тут)» і для знайомства не підходить."
+  },
+  {
+   "id": "demonstratives-30",
+   "type": "choice",
+   "q": "___ information is very useful, thank you.",
+   "options": [
+    "This",
+    "These",
+    "Those",
+    "This ones"
+   ],
+   "answer": 0,
+   "why": "*information* — незлічуваний іменник, тому з ним лише однина: *This information is…* (і дієслово *is*). *These / Those* — для множини; *ones* після *this* не ставлять, тим паче перед іменником."
+  },
+  {
+   "id": "demonstratives-31",
+   "type": "choice",
+   "q": "'Which cake would you like?' — '___, please.' (показуєте на один поруч)",
+   "options": [
+    "These one",
+    "This ones",
+    "This one",
+    "Those one"
+   ],
+   "answer": 2,
+   "why": "Один предмет поруч — *this one*: *one* замінює *cake*. *These one* й *Those one* — множина з одниною; *This ones* — однина з множиною."
+  },
+  {
+   "id": "demonstratives-32",
+   "type": "choice",
+   "q": "___ days, most people shop online.",
+   "options": [
+    "These",
+    "This",
+    "In those",
+    "That"
+   ],
+   "answer": 0,
+   "why": "*These days* — «нині»: про теперішню звичку (*shop* — Present Simple). *In those days* — про минуле, тож із *shop* не поєднується; *This / That days* — однина з множиною *days*."
+  },
+  {
+   "id": "demonstratives-33",
+   "type": "choice",
+   "q": "This is my new bike. ___ was very cheap.",
+   "options": [
+    "These",
+    "Those",
+    "It",
+    "They"
+   ],
+   "answer": 2,
+   "why": "Річ уперше показуємо через *this*, а далі говоримо про неї *it*: *This is my new bike. It was very cheap.* *These / Those / They* — множина, а велосипед один."
+  },
+  {
+   "id": "demonstratives-34",
+   "type": "order",
+   "words": [
+    "Who",
+    "are",
+    "those",
+    "people",
+    "in",
+    "the",
+    "garden"
+   ],
+   "answer": [
+    "Who are those people in the garden"
+   ],
+   "why": "Кілька людей далеко — *those people*; множина, тому *are*. У питанні після *Who* одразу стоїть *are*.",
+   "hint": "Хто ті люди в саду?"
+  },
+  {
+   "id": "demonstratives-35",
+   "type": "order",
+   "words": [
+    "Can",
+    "I",
+    "have",
+    "this",
+    "one",
+    "please"
+   ],
+   "answer": [
+    "Can I have this one please"
+   ],
+   "why": "*this one* — «оцей»: *one* стоїть замість іменника, який і так зрозумілий. Прохання починаємо з *Can I have…*",
+   "hint": "Можна мені оцей, будь ласка?"
+  },
+  {
+   "id": "demonstratives-36",
+   "type": "order",
+   "words": [
+    "What",
+    "are",
+    "you",
+    "doing",
+    "this",
+    "weekend"
+   ],
+   "answer": [
+    "What are you doing this weekend"
+   ],
+   "why": "*this weekend* — найближчі вихідні; прийменник перед *this* не потрібен. Вираз часу стоїть у кінці питання.",
+   "hint": "Що ти робиш на цих вихідних?"
+  },
+  {
+   "id": "demonstratives-37",
+   "type": "order",
+   "words": [
+    "That",
+    "was",
+    "a",
+    "really",
+    "good",
+    "film"
+   ],
+   "answer": [
+    "That was a really good film"
+   ],
+   "why": "Про щойно переглянуте чи згадане кажемо *that*: *That was a really good film.* Порядок: *a* + *really* + прикметник + іменник.",
+   "hint": "Це був справді хороший фільм."
   }
  ]
 }

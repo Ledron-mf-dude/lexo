@@ -1,0 +1,434 @@
+{
+ "questions": [
+  {
+   "id": "correlative-conjunctions-1",
+   "type": "choice",
+   "q": "___ Tom and his sister speak Spanish.",
+   "options": [
+    "Either",
+    "Both",
+    "Neither",
+    "Not only"
+   ],
+   "answer": 1,
+   "why": "Далі стоїть *and* і дієслово в множині (*speak*) — це пара *both … and* («і Том, і його сестра»). *Either* вимагає *or*, *neither* — *nor*, *not only* — *but also*."
+  },
+  {
+   "id": "correlative-conjunctions-2",
+   "type": "choice",
+   "q": "You can have ___ tea or coffee, but not both.",
+   "options": [
+    "neither",
+    "both",
+    "either",
+    "not only"
+   ],
+   "answer": 2,
+   "why": "Вибір одного з двох — *either … or*. *neither* поєднується з *nor*, *both* — з *and*, *not only* — з *but also*."
+  },
+  {
+   "id": "correlative-conjunctions-3",
+   "type": "choice",
+   "q": "Neither the manager ___ his assistant was in the office.",
+   "options": [
+    "or",
+    "and",
+    "neither",
+    "nor"
+   ],
+   "answer": 3,
+   "why": "Після *neither* друга частина — завжди *nor*: *neither the manager nor his assistant*. *or* — пара до *either*, *and* — до *both*."
+  },
+  {
+   "id": "correlative-conjunctions-4",
+   "type": "choice",
+   "q": "She not only wrote the song ___ sang it.",
+   "options": [
+    "but also",
+    "and also",
+    "or also",
+    "nor"
+   ],
+   "answer": 0,
+   "why": "Пара до *not only* — *but also*: «не тільки написала, а й заспівала». *and also* після *not only* не вживають; *nor* — пара до *neither*."
+  },
+  {
+   "id": "correlative-conjunctions-5",
+   "type": "choice",
+   "q": "Neither Mark nor Lisa ___ the answer.",
+   "options": [
+    "didn't know",
+    "knew",
+    "don't know",
+    "not knew"
+   ],
+   "answer": 1,
+   "why": "*neither … nor* уже заперечне, тому дієслово стоїть у ствердній формі: *knew*. *didn't know* / *don't know* дали б подвійне заперечення — кальку з «ні Марк, ні Ліза **не** знали»."
+  },
+  {
+   "id": "correlative-conjunctions-6",
+   "type": "choice",
+   "q": "Both the kitchen and the bathroom ___ new windows.",
+   "options": [
+    "needs",
+    "is needing",
+    "need",
+    "doesn't need"
+   ],
+   "answer": 2,
+   "why": "Підмет із *both … and* — це два предмети, тому дієслово в множині: *need*. *needs* і *doesn't need* — однина; *need* у цьому значенні не вживають у Continuous."
+  },
+  {
+   "id": "correlative-conjunctions-7",
+   "type": "choice",
+   "q": "Neither the teacher nor the students ___ ready for the test.",
+   "options": [
+    "was",
+    "wasn't",
+    "is",
+    "were"
+   ],
+   "answer": 3,
+   "why": "Після *neither … nor* дієслово узгоджують із найближчим іменником: *the students* — множина, отже *were*. *wasn't* до того ж дало б подвійне заперечення."
+  },
+  {
+   "id": "correlative-conjunctions-8",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "She is both clever and hard-working.",
+    "She is both clever and works hard.",
+    "She both is clever and hard-working.",
+    "She is both clever or hard-working."
+   ],
+   "answer": 0,
+   "why": "Після *both* і після *and* мають стояти однотипні слова: прикметник *clever* + прикметник *hard-working*. *clever and works hard* — прикметник + дієслово, непаралельно. Пара до *both* — *and*, не *or*."
+  },
+  {
+   "id": "correlative-conjunctions-9",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "He speaks not only Polish but also writes it well.",
+    "He not only speaks Polish but also writes it well.",
+    "He not only speaks Polish but writes also it well.",
+    "Not only he speaks Polish but also writes it well."
+   ],
+   "answer": 1,
+   "why": "З'єднуємо два дієслова, тому *not only* стоїть перед першим (*speaks*), а *but also* — перед другим (*writes*). Якщо поставити *not only* перед *Polish*, після *but also* має йти іменник. *Not only* на початку вимагало б інверсії: *Not only does he speak…*"
+  },
+  {
+   "id": "correlative-conjunctions-10",
+   "type": "choice",
+   "q": "I don't eat ___ meat or fish.",
+   "options": [
+    "neither",
+    "both",
+    "either",
+    "not only"
+   ],
+   "answer": 2,
+   "why": "У реченні вже є заперечення *don't*, тому беремо *either … or*: «не їм ні м'яса, ні риби». *neither* дало б подвійне заперечення, та й пара до нього — *nor*."
+  },
+  {
+   "id": "correlative-conjunctions-11",
+   "type": "choice",
+   "q": "Як сказати «Ні Том, ні Анна не прийшли»?",
+   "options": [
+    "Both Tom and Anna didn't come.",
+    "Neither Tom nor Anna didn't come.",
+    "Either Tom or Anna didn't come.",
+    "Neither Tom nor Anna came."
+   ],
+   "answer": 3,
+   "why": "*Neither … nor* + ствердне дієслово: *came*. З *didn't* виходить подвійне заперечення. *both … and* у запереченні не вживають, а *Either Tom or Anna didn't come* означає «хтось один із них не прийшов»."
+  },
+  {
+   "id": "correlative-conjunctions-12",
+   "type": "choice",
+   "q": "Not only ___ late, but he also forgot the tickets.",
+   "options": [
+    "did he arrive",
+    "he arrived",
+    "he did arrive",
+    "arrived he"
+   ],
+   "answer": 0,
+   "why": "*Not only* на початку речення вимагає інверсії, як у питанні: допоміжне *did* + підмет + основне дієслово (*did he arrive*). Прямий порядок *he arrived* тут помилковий, а *arrived he* — не англійський спосіб інверсії."
+  },
+  {
+   "id": "correlative-conjunctions-13",
+   "type": "choice",
+   "q": "I'm not sure ___ she's coming or not.",
+   "options": [
+    "either",
+    "whether",
+    "neither",
+    "both"
+   ],
+   "answer": 1,
+   "why": "Два варіанти, між якими немає визначеності («чи прийде, чи ні»), — *whether … or (not)*. *either … or* з'єднує два названі варіанти вибору, а не вводить підрядне після *I'm not sure*."
+  },
+  {
+   "id": "correlative-conjunctions-14",
+   "type": "choice",
+   "q": "The film was ___ funny nor interesting.",
+   "options": [
+    "either",
+    "both",
+    "neither",
+    "not only"
+   ],
+   "answer": 2,
+   "why": "*nor* у другій частині показує, що перша — *neither*: «ні смішний, ні цікавий». Дієслово *was* ствердне, бо заперечення вже в сполучнику."
+  },
+  {
+   "id": "correlative-conjunctions-15",
+   "type": "choice",
+   "q": "We can ___ eat out or order a pizza.",
+   "options": [
+    "neither",
+    "both",
+    "whether",
+    "either"
+   ],
+   "answer": 3,
+   "why": "Два варіанти на вибір, з'єднані *or*, — *either … or*. Він стоїть перед першим дієсловом (*eat out*), а *or* — перед другим (*order*)."
+  },
+  {
+   "id": "correlative-conjunctions-16",
+   "type": "choice",
+   "q": "She plays both the piano ___ the violin.",
+   "options": [
+    "and",
+    "or",
+    "nor",
+    "but also"
+   ],
+   "answer": 0,
+   "why": "Пара до *both* — лише *and*: *both the piano and the violin*. *but also* поєднується з *not only*, *nor* — з *neither*."
+  },
+  {
+   "id": "correlative-conjunctions-17",
+   "type": "choice",
+   "q": "The hotel is ___ cheap and close to the beach.",
+   "options": [
+    "either",
+    "both",
+    "neither",
+    "whether"
+   ],
+   "answer": 1,
+   "why": "Дві позитивні ознаки, з'єднані *and*, — *both … and* («і дешевий, і близько до пляжу»). *either* потребує *or*, *neither* — *nor*."
+  },
+  {
+   "id": "correlative-conjunctions-18",
+   "type": "fill",
+   "q": "Neither my brother ___ my sister lives in Kyiv.",
+   "answer": [
+    "nor"
+   ],
+   "why": "Після *neither* — *nor*. Дієслово ствердне й узгоджене з найближчим іменником (*my sister lives*)."
+  },
+  {
+   "id": "correlative-conjunctions-19",
+   "type": "fill",
+   "q": "You can pay either by card ___ in cash.",
+   "answer": [
+    "or"
+   ],
+   "why": "*either … or* — «або карткою, або готівкою». Після обох частин стоять однотипні звороти: *by card*, *in cash*."
+  },
+  {
+   "id": "correlative-conjunctions-20",
+   "type": "fill",
+   "q": "Both my mother ___ my father are teachers.",
+   "answer": [
+    "and"
+   ],
+   "why": "*both … and* — «і мама, і тато». Підмет стає множинним, тому *are teachers*."
+  },
+  {
+   "id": "correlative-conjunctions-21",
+   "type": "fill",
+   "q": "___ Anna nor her husband eats meat.",
+   "answer": [
+    "Neither"
+   ],
+   "why": "*nor* у другій частині вимагає *neither* на початку. Дієслово *eats* ствердне: заперечення вже є в сполучнику."
+  },
+  {
+   "id": "correlative-conjunctions-22",
+   "type": "fill",
+   "q": "She is not only a great singer ___ also a talented actress.",
+   "answer": [
+    "but"
+   ],
+   "why": "Пара до *not only* — *but also*: «не тільки чудова співачка, а й талановита акторка». *and also* тут не вживають."
+  },
+  {
+   "id": "correlative-conjunctions-23",
+   "type": "fill",
+   "q": "___ you apologise or I'm leaving.",
+   "answer": [
+    "Either"
+   ],
+   "why": "*either … or* може з'єднувати й два цілих речення: «Або ти перепросиш, або я йду»."
+  },
+  {
+   "id": "correlative-conjunctions-24",
+   "type": "fill",
+   "q": "Not only ___ she speak Japanese, but she can also write it.",
+   "answer": [
+    "does"
+   ],
+   "why": "Після *Not only* на початку речення — інверсія: допоміжне дієслово перед підметом. Present Simple, третя особа однини — *does she speak*.",
+   "hint": "(Present Simple)"
+  },
+  {
+   "id": "correlative-conjunctions-25",
+   "type": "fill",
+   "q": "Both Kyiv and Lviv ___ beautiful cities.",
+   "answer": [
+    "are"
+   ],
+   "why": "Підмет із *both … and* — завжди множина: *are*. Це видно й з іменника *cities*.",
+   "hint": "(be)"
+  },
+  {
+   "id": "correlative-conjunctions-26",
+   "type": "fill",
+   "q": "He can ___ read nor write.",
+   "answer": [
+    "neither"
+   ],
+   "why": "«Не вміє ні читати, ні писати» — *neither read nor write*. Модальне *can* лишається ствердним."
+  },
+  {
+   "id": "correlative-conjunctions-27",
+   "type": "fill",
+   "q": "I don't know ___ to laugh or cry.",
+   "answer": [
+    "whether"
+   ],
+   "why": "«Чи то сміятися, чи то плакати» — *whether to … or …*. Перед інфінітивом з *to* вживають саме *whether*, а не *if*."
+  },
+  {
+   "id": "correlative-conjunctions-28",
+   "type": "order",
+   "words": [
+    "Both",
+    "Tom",
+    "and",
+    "Anna",
+    "work",
+    "here"
+   ],
+   "answer": [
+    "Both Tom and Anna work here",
+    "Both Anna and Tom work here"
+   ],
+   "why": "*both … and* об'єднує два підмети; дієслово в множині — *work*, без *-s*.",
+   "hint": "І Том, і Анна працюють тут."
+  },
+  {
+   "id": "correlative-conjunctions-29",
+   "type": "order",
+   "words": [
+    "You",
+    "can",
+    "either",
+    "call",
+    "or",
+    "send",
+    "an",
+    "email"
+   ],
+   "answer": [
+    "You can either call or send an email",
+    "You can either send an email or call"
+   ],
+   "why": "*either* стоїть перед першим дієсловом, *or* — перед другим: паралельно два дієслова після *can*.",
+   "hint": "Ви можете або зателефонувати, або надіслати листа."
+  },
+  {
+   "id": "correlative-conjunctions-30",
+   "type": "order",
+   "words": [
+    "Neither",
+    "the",
+    "food",
+    "nor",
+    "the",
+    "service",
+    "was",
+    "good"
+   ],
+   "answer": [
+    "Neither the food nor the service was good",
+    "Neither the service nor the food was good"
+   ],
+   "why": "*neither … nor* + ствердне дієслово в однині (*was*), бо найближчий іменник — в однині.",
+   "hint": "Ні їжа, ні обслуговування не були добрими."
+  },
+  {
+   "id": "correlative-conjunctions-31",
+   "type": "order",
+   "words": [
+    "She",
+    "not",
+    "only",
+    "sings",
+    "but",
+    "also",
+    "dances"
+   ],
+   "answer": [
+    "She not only sings but also dances",
+    "She not only dances but also sings"
+   ],
+   "why": "*not only* — перед першим дієсловом, *but also* — перед другим.",
+   "hint": "Вона не тільки співає, а й танцює."
+  },
+  {
+   "id": "correlative-conjunctions-32",
+   "type": "order",
+   "words": [
+    "Not",
+    "only",
+    "did",
+    "he",
+    "win",
+    "but",
+    "he",
+    "also",
+    "broke",
+    "the",
+    "record"
+   ],
+   "answer": [
+    "Not only did he win but he also broke the record"
+   ],
+   "why": "*Not only* на початку — інверсія в першій частині (*did he win*); у другій частині порядок слів прямий (*he also broke*). На письмі перед *but* кома.",
+   "hint": "Він не тільки переміг, а й побив рекорд."
+  },
+  {
+   "id": "correlative-conjunctions-33",
+   "type": "order",
+   "words": [
+    "I",
+    "like",
+    "neither",
+    "tea",
+    "nor",
+    "coffee"
+   ],
+   "answer": [
+    "I like neither tea nor coffee",
+    "I like neither coffee nor tea"
+   ],
+   "why": "*neither … nor* зі ствердним дієсловом *like*. Те саме можна сказати як *I don't like either tea or coffee*.",
+   "hint": "Я не люблю ні чаю, ні кави."
+  }
+ ]
+}

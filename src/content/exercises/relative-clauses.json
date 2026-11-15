@@ -11,7 +11,7 @@
     "where"
    ],
    "answer": 1,
-   "why": "Про людей — *who*: *The man who called you…* *which* — про речі."
+   "why": "Про людей — *who*: *The man who called you…* *which* — лише про речі й тварин; *whose* означає «чий» і потребує іменника після себе; *where* — про місце."
   },
   {
    "id": "relative-clauses-2",
@@ -50,7 +50,7 @@
     "that"
    ],
    "answer": 2,
-   "why": "Належність («чия сумка») — *whose*: *The girl whose bag was stolen…*"
+   "why": "Належність («чия сумка») — *whose* + іменник: *The girl whose bag was stolen…* *who* і *that* не показують належності (*who bag* — неграматично), *which* — про речі."
   },
   {
    "id": "relative-clauses-5",
@@ -63,7 +63,7 @@
     "whose"
    ],
    "answer": 1,
-   "why": "У підрядному в комах (додаткова інформація) *that* не вживаємо; про людину — *who*."
+   "why": "У підрядному в комах (додаткова інформація) *that* не вживаємо; про людину — *who*. *which* — про речі; після *whose* мав би йти іменник («чий»)."
   },
   {
    "id": "relative-clauses-6",
@@ -98,9 +98,11 @@
    "answer": [
     "when",
     "that",
+    "on which",
     "-"
    ],
-   "why": "Про час — *when* (або *that*, або без слова): *the day we met*."
+   "why": "Про час — *when* (або *that*, формально *on which*, або без слова): *the day we met*.",
+   "hint": "Якщо слово можна пропустити, напишіть «-»"
   },
   {
    "id": "relative-clauses-9",
@@ -113,7 +115,7 @@
     "The teacher whose helped me is kind."
    ],
    "answer": 1,
-   "why": "Про людину без ком — *who*. *that* у комах не вживається, *which* — не про людей. *that* у комах не вживають; *which* — не про людей; *whose* — «чий», а не «який»."
+   "why": "Про людину без ком — *who*: підрядне уточнює, який саме вчитель. *that* у комах не вживають; *which* — не про людей; *whose* — «чий», після нього потрібен іменник."
   },
   {
    "id": "relative-clauses-10",
@@ -132,7 +134,8 @@
    "answer": [
     "The woman who lives next door is a nurse"
    ],
-   "why": "*who* — про людину, без ком (уточнює, яка саме жінка)."
+   "why": "*who* — про людину, без ком (уточнює, яка саме жінка). Підрядне *who lives next door* стоїть одразу після *The woman*, а вже потім — *is a nurse*.",
+   "hint": "Жінка, яка живе по сусідству, — медсестра."
   },
   {
    "id": "relative-clauses-11",
@@ -141,7 +144,7 @@
    "answer": [
     "whose"
    ],
-   "why": "«Чия машина» — *whose*: *the man whose car was stolen*."
+   "why": "«Чия машина» — *whose* + іменник без артикля: *the man whose car was stolen*. Не *who his car* і не *which car*."
   },
   {
    "id": "relative-clauses-12",
@@ -152,7 +155,7 @@
     "which",
     "-"
    ],
-   "why": "Додаток у визначальному підрядному — *that / which* або без слова («-»).",
+   "why": "Додаток у визначальному підрядному (після пропуску йде новий підмет *we*) — *that / which* або без слова («-»).",
    "hint": "Якщо слово можна пропустити, напишіть «-»"
   },
   {
@@ -173,7 +176,7 @@
    "answer": [
     "which"
    ],
-   "why": "Додаткова інформація в комах про річ — *which*."
+   "why": "Додаткова інформація в комах про річ — *which*. *that* у комах не вживають, і пропустити слово тут не можна."
   },
   {
    "id": "relative-clauses-15",
@@ -183,7 +186,7 @@
     "who",
     "that"
    ],
-   "why": "Підмет підрядного — *who / that*, пропустити не можна."
+   "why": "Після пропуску одразу дієслово (*is talking*), отже слово — підмет підрядного: *who / that*, пропустити не можна."
   },
   {
    "id": "relative-clauses-16",
@@ -196,7 +199,7 @@
     "what"
    ],
    "answer": 0,
-   "why": "Про людину — *who* (або *that*); *which* — про речі."
+   "why": "Про людину — *who* (або *that*, або без слова): *The woman (who) I spoke to…* Прийменник *to* лишається в кінці. *which* — про речі; *whose* потребує іменника; *what* не стоїть після іменника."
   },
   {
    "id": "relative-clauses-17",
@@ -303,7 +306,7 @@
     "to which"
    ],
    "answer": 1,
-   "why": "Після прийменника про людей — *whom*: *to whom*."
+   "why": "Одразу після прийменника про людей — лише *whom*: *to whom* (формально). *to who* і *to that* неможливі; *to which* — про речі. Розмовно: *The man I spoke to…*"
   },
   {
    "id": "relative-clauses-24",
@@ -340,7 +343,7 @@
     "which",
     "-"
    ],
-   "why": "Прийменник у кінці (*grew up in*) — *that / which* або без слова.",
+   "why": "Прийменник у кінці (*grew up in*) — *that / which* або без слова. *where* тут не підходить: воно вже означає *in which*, і *in* стало б зайвим.",
    "hint": "Якщо слово можна пропустити, напишіть «-»"
   },
   {
@@ -352,7 +355,232 @@
     "that",
     "-"
    ],
-   "why": "*the reason why / that* (або без слова)."
+   "why": "Після *the reason* — *why* або *that* (або без слова): *the reason I called you*. Не *because*.",
+   "hint": "Якщо слово можна пропустити, напишіть «-»"
+  },
+  {
+   "id": "relative-clauses-28",
+   "type": "choice",
+   "q": "The city ___ we visited last summer was full of tourists.",
+   "options": [
+    "where",
+    "which",
+    "who",
+    "whose"
+   ],
+   "answer": 1,
+   "why": "*visit* бере місце як прямий додаток (*we visited the city*), тому потрібне *which* (або *that*, або без слова). *where* = *in which* і підходить лише тоді, коли в місці щось відбувається: *the city where we stayed*. *who* — про людей; *whose* — «чий»."
+  },
+  {
+   "id": "relative-clauses-29",
+   "type": "choice",
+   "q": "It's the best book ___ I've ever read.",
+   "options": [
+    "what",
+    "who",
+    "whose",
+    "that"
+   ],
+   "answer": 3,
+   "why": "Після найвищого ступеня (*the best*) ставлять *that* (або нічого): *the best book (that) I've ever read*. *what* не стоїть після іменника; *who* — про людей; *whose* — «чий»."
+  },
+  {
+   "id": "relative-clauses-30",
+   "type": "choice",
+   "q": "The people who ___ in the flat above us are very noisy.",
+   "options": [
+    "lives",
+    "living",
+    "live",
+    "is living"
+   ],
+   "answer": 2,
+   "why": "Дієслово після *who* узгоджується з іменником перед ним: *people* — множина, тому *live*. *lives* і *is living* — однина; *living* без *are* не є присудком після *who*."
+  },
+  {
+   "id": "relative-clauses-31",
+   "type": "choice",
+   "q": "Which sentence is correct and shows that the speaker has only one sister?",
+   "options": [
+    "My sister who lives in Odesa is a nurse.",
+    "My sister, that lives in Odesa, is a nurse.",
+    "My sister which lives in Odesa is a nurse.",
+    "My sister, who lives in Odesa, is a nurse."
+   ],
+   "answer": 3,
+   "why": "Коми показують, що інформація додаткова: сестра одна, і «живе в Одесі» — просто подробиця. Без ком речення означає «та з моїх сестер, що живе в Одесі». *that* у комах не вживають; *which* — не про людей."
+  },
+  {
+   "id": "relative-clauses-32",
+   "type": "choice",
+   "q": "Is there anything ___ I can do to help?",
+   "options": [
+    "what",
+    "that",
+    "who",
+    "where"
+   ],
+   "answer": 1,
+   "why": "Після *anything, everything, something, nothing* — *that* (або без слова): *anything (that) I can do*. *what* після іменника чи займенника не вживають — це калька з «усе, що»; *who* — про людей; *where* — про місце."
+  },
+  {
+   "id": "relative-clauses-33",
+   "type": "choice",
+   "q": "Our hotel, ___ was right on the beach, had a wonderful pool.",
+   "options": [
+    "that",
+    "where",
+    "which",
+    "what"
+   ],
+   "answer": 2,
+   "why": "Додаткова інформація в комах про річ — *which*. Після пропуску одразу дієслово *was*, тобто слово — підмет, а *where* підметом не буває (*where we stayed*, але *which was…*). *that* у комах не вживають; *what* не стоїть після іменника."
+  },
+  {
+   "id": "relative-clauses-34",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "This is the song I told you about it.",
+    "This is the song about that I told you.",
+    "This is the song what I told you about.",
+    "This is the song I told you about."
+   ],
+   "answer": 3,
+   "why": "Відносне слово (тут пропущене *that*) уже замінює *it*, тому другий займенник зайвий: *the song (that) I told you about*. Після прийменника *that* не стоїть (*about which*), а *what* не вживають після іменника."
+  },
+  {
+   "id": "relative-clauses-35",
+   "type": "fill",
+   "q": "Mr Brown, ___ wife teaches at our school, is retiring this year.",
+   "answer": [
+    "whose"
+   ],
+   "why": "Належність («дружина якого») — *whose* + іменник, і в підрядному в комах теж. Порядок слів не як в українській: спершу *whose*, потім *wife*."
+  },
+  {
+   "id": "relative-clauses-36",
+   "type": "fill",
+   "q": "The town ___ I was born is very small.",
+   "answer": [
+    "where",
+    "in which"
+   ],
+   "why": "У місці щось відбулося (*I was born there*) — *where*, формально *in which*. *that / which* без прийменника тут не підходять: кажуть *born in a town*."
+  },
+  {
+   "id": "relative-clauses-37",
+   "type": "fill",
+   "q": "The candidate ___ we interviewed yesterday was excellent.",
+   "answer": [
+    "whom"
+   ],
+   "why": "*whom* — формальна форма *who* в ролі додатка (*we interviewed him*). У розмові тут сказали б *who*, *that* або пропустили б слово.",
+   "hint": "(формально; не who і не that)"
+  },
+  {
+   "id": "relative-clauses-38",
+   "type": "fill",
+   "q": "She didn't say sorry, ___ made me really angry.",
+   "answer": [
+    "which"
+   ],
+   "why": "*which* після коми стосується всієї попередньої ситуації (те, що вона не вибачилася). *what* і *that* тут неможливі."
+  },
+  {
+   "id": "relative-clauses-39",
+   "type": "order",
+   "words": [
+    "The",
+    "woman",
+    "I",
+    "spoke",
+    "to",
+    "was",
+    "very",
+    "helpful"
+   ],
+   "answer": [
+    "The woman I spoke to was very helpful"
+   ],
+   "why": "Відносне слово-додаток пропущено (*The woman (who) I spoke to*), а прийменник *to* лишається в кінці підрядного, перед *was*.",
+   "hint": "Жінка, з якою я розмовляв, дуже допомогла."
+  },
+  {
+   "id": "relative-clauses-40",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "who",
+    "lives",
+    "in",
+    "Canada",
+    "is",
+    "a",
+    "pilot"
+   ],
+   "answer": [
+    "My brother who lives in Canada is a pilot",
+    "My brother, who lives in Canada, is a pilot"
+   ],
+   "why": "Підрядне *who lives in Canada* стоїть одразу після *My brother*. Без ком — «той із братів, що в Канаді»; з комами — брат один, а це додаткова подробиця.",
+   "hint": "Мій брат, який живе в Канаді, — пілот."
+  },
+  {
+   "id": "relative-clauses-41",
+   "type": "choice",
+   "q": "Do you know the girl ___ Tom is talking to?",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "what"
+   ],
+   "answer": 0,
+   "why": "Про людину — *who* (або *that*, або без слова); прийменник *to* стоїть у кінці. *which* — про речі; після *whose* мав би бути іменник (*whose brother*); *what* не стоїть після іменника."
+  },
+  {
+   "id": "relative-clauses-42",
+   "type": "choice",
+   "q": "In which sentence can you NOT leave out the relative pronoun?",
+   "options": [
+    "The jacket that I bought is too big.",
+    "The friend who I called didn't answer.",
+    "The bus that goes to the airport leaves at six.",
+    "The song which you played was lovely."
+   ],
+   "answer": 2,
+   "why": "У *The bus that goes…* після *that* одразу дієслово: слово є підметом підрядного, і пропустити його не можна. В інших реченнях після слова йде новий підмет (*I, you*), тож воно — додаток і може зникнути: *The jacket I bought…*"
+  },
+  {
+   "id": "relative-clauses-43",
+   "type": "fill",
+   "q": "The man ___ (stand) by the door is our new teacher.",
+   "answer": [
+    "standing",
+    "who is standing",
+    "who's standing",
+    "that is standing",
+    "that's standing"
+   ],
+   "why": "Замість *who is standing* можна лишити сам дієприкметник: *the man standing by the door*. Повна форма теж правильна. Просто *stands / is standing* без *who* дало б два присудки."
+  },
+  {
+   "id": "relative-clauses-44",
+   "type": "order",
+   "words": [
+    "Everything",
+    "she",
+    "said",
+    "was",
+    "true"
+   ],
+   "answer": [
+    "Everything she said was true"
+   ],
+   "why": "Після *everything* — *that* або нічого, але не *what*: *Everything (that) she said was true.*",
+   "hint": "Усе, що вона сказала, було правдою."
   }
  ]
 }

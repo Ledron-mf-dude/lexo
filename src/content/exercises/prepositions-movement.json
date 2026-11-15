@@ -18,12 +18,12 @@
    "type": "choice",
    "q": "She took the book ___ the bag.",
    "options": [
-    "out of",
     "from of",
+    "out of",
     "off",
     "outside"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*out of* — рух назовні з чогось: *took the book out of the bag*. *from of* — зайве *of*; *off* — з поверхні, а сумка — це простір; *outside* — «поза», не рух назовні."
   },
   {
@@ -31,12 +31,12 @@
    "type": "choice",
    "q": "The book fell ___ the shelf.",
    "options": [
-    "off",
-    "into",
     "across",
+    "into",
+    "off",
     "along"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*off* — рух із поверхні: *fell off the shelf*. *into* — у щось; *across* — через; *along* — уздовж; падіння з поверхні — *off*."
   },
   {
@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "We walked ___ the beach.",
    "options": [
-    "along",
+    "off",
     "at",
     "into",
-    "off"
+    "along"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*along* — уздовж чогось довгого: *along the beach*. *at* — точка, не рух; *into* — усередину; *off* — з поверхні."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "The train goes ___ a tunnel.",
    "options": [
-    "through",
     "across",
+    "through",
     "along",
     "past"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*through* — крізь, усередині чогось: *through a tunnel*. *across* — з одного боку на інший поверхнею; *along* — уздовж; *past* — повз, не всередині."
   },
   {
@@ -84,11 +84,11 @@
    "q": "He walked ___ the bank without stopping.",
    "options": [
     "off",
-    "past",
     "onto",
+    "past",
     "at"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*past* — повз, не зупиняючись: *walked past the bank*. *off* — з поверхні; *onto* — на поверхню; *at* — до точки; повз, не зупиняючись — *past*."
   },
   {
@@ -97,11 +97,11 @@
    "q": "She arrived ___ Paris yesterday.",
    "options": [
     "at",
-    "in",
+    "on",
     "to",
-    "on"
+    "in"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*arrive in* + місто чи країна: *arrived in Paris*. *arrive to* — помилка."
   },
   {
@@ -141,7 +141,7 @@
     "around",
     "round"
    ],
-   "why": "*around / round* — навколо."
+   "why": "*Around* (BrE також *round*) — «навколо»: *walked around the lake* — обійшли озеро довкола."
   },
   {
    "id": "prepositions-movement-13",
@@ -172,12 +172,12 @@
    "type": "choice",
    "q": "She walked ___ the door and waved.",
    "options": [
-    "towards",
     "into",
+    "towards",
     "off",
     "onto"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*towards* — у бік чогось: *walked towards the door*. *into the door* — «врізався в двері»; *off* і *onto* — з поверхні / на поверхню."
   },
   {
@@ -185,12 +185,12 @@
    "type": "choice",
    "q": "We arrived ___ the airport two hours early.",
    "options": [
-    "at",
-    "in",
     "to",
+    "in",
+    "at",
     "on"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*arrive at* + будівля чи точка: *arrived at the airport*. *in* — з містами й країнами (*arrive in Kyiv*); *to* після *arrive* не вживають; *on* — не для будівель."
   },
   {
@@ -198,12 +198,12 @@
    "type": "choice",
    "q": "He fell ___ his bike.",
    "options": [
-    "off",
+    "down to",
     "out of",
     "from off",
-    "down to"
+    "off"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*fall off* — впасти з чогось: *fell off his bike*. *out of* — з чогось закритого (машини, вікна); *from off* — подвійний прийменник; *down to* — «донизу до»."
   },
   {
@@ -219,7 +219,7 @@
    "answer": [
     "She walked into the kitchen"
    ],
-   "why": "*into* — рух усередину.",
+   "why": "*Into* — рух усередину приміщення: *walked into the kitchen*. Прийменник стоїть одразу після дієслова руху.",
    "hint": "Вона зайшла на кухню."
   },
   {
@@ -236,7 +236,7 @@
    "answer": [
     "The dog jumped over the fence"
    ],
-   "why": "*over* — через щось зверху.",
+   "why": "*Over* — через перешкоду зверху: *jumped over the fence*.",
    "hint": "Собака перестрибнув через паркан."
   },
   {
@@ -252,7 +252,7 @@
    "answer": [
     "We walked along the river"
    ],
-   "why": "*along* — уздовж.",
+   "why": "*Along* — уздовж чогось довгого (річки, вулиці, пляжу): *along the river*.",
    "hint": "Ми йшли вздовж річки."
   },
   {
@@ -288,7 +288,191 @@
    "answer": [
     "to"
    ],
-   "why": "*go back to* — повернутися до: *go back to your seats*."
+   "why": "*Go back to* + місце — «повернутися до»: *go back to your seats*. Напрям до місця призначення передає *to*."
+  },
+  {
+   "id": "prepositions-movement-24",
+   "type": "choice",
+   "q": "We usually go ___ school by bus.",
+   "options": [
+    "at",
+    "in",
+    "to",
+    "—"
+   ],
+   "answer": 2,
+   "why": "Напрям до місця призначення — *to*: *go to school, go to work*. *At* і *in* відповідають на питання «де?», а не «куди?». Без прийменника — лише з *home, here, there*."
+  },
+  {
+   "id": "prepositions-movement-25",
+   "type": "choice",
+   "q": "What time do you usually get ___ home?",
+   "options": [
+    "to",
+    "at",
+    "in",
+    "—"
+   ],
+   "answer": 3,
+   "why": "Перед *home* після дієслів руху прийменника немає: *get home, go home, come home*. *Get to* вживають з іншими місцями: *get to work*."
+  },
+  {
+   "id": "prepositions-movement-26",
+   "type": "choice",
+   "q": "She got ___ the train at Lviv station and found her seat.",
+   "options": [
+    "on",
+    "in",
+    "into",
+    "at"
+   ],
+   "answer": 0,
+   "why": "Сісти в автобус, потяг, літак — *get on*: *got on the train*. *Get in / into* — про авто й таксі."
+  },
+  {
+   "id": "prepositions-movement-27",
+   "type": "choice",
+   "q": "He got ___ the car and drove away.",
+   "options": [
+    "on",
+    "in",
+    "off",
+    "at"
+   ],
+   "answer": 1,
+   "why": "Сісти в авто чи таксі — *get in* (або *get into*): *got in the car*. *Get on* — про автобус, потяг, велосипед; *get off* означало б «зійти», а він поїхав."
+  },
+  {
+   "id": "prepositions-movement-28",
+   "type": "choice",
+   "q": "The children ran ___ the hill and jumped into the lake at the bottom.",
+   "options": [
+    "up",
+    "onto",
+    "down",
+    "past"
+   ],
+   "answer": 2,
+   "why": "Озеро внизу, отже, діти бігли вниз схилом — *down the hill*. *Up* — угору, *onto* — на поверхню, *past* — повз."
+  },
+  {
+   "id": "prepositions-movement-29",
+   "type": "choice",
+   "q": "When did you ___ the hotel?",
+   "options": [
+    "reach to",
+    "arrive to",
+    "get",
+    "reach"
+   ],
+   "answer": 3,
+   "why": "*Reach* не має прийменника: *reach the hotel*. *Arrive* вимагає *at / in*, а не *to*; *get* у значенні «дістатися» вимагає *to*: *get to the hotel*."
+  },
+  {
+   "id": "prepositions-movement-30",
+   "type": "choice",
+   "q": "Welcome ___ Kyiv! I hope you enjoy your stay.",
+   "options": [
+    "to",
+    "in",
+    "at",
+    "into"
+   ],
+   "answer": 0,
+   "why": "Після *welcome* — *to*, бо людина прибула кудись: *Welcome to Kyiv!* Калька з «Ласкаво просимо в Київ» дає помилкове *in*."
+  },
+  {
+   "id": "prepositions-movement-31",
+   "type": "choice",
+   "q": "It takes about five hours to drive ___ Kyiv ___ Lviv.",
+   "options": [
+    "from / at",
+    "from / to",
+    "of / to",
+    "out / in"
+   ],
+   "answer": 1,
+   "why": "Початок і кінець шляху — *from … to …*: *from Kyiv to Lviv*."
+  },
+  {
+   "id": "prepositions-movement-32",
+   "type": "fill",
+   "q": "A bird flew ___ the room through the open window.",
+   "answer": [
+    "into",
+    "in"
+   ],
+   "why": "*Into* — рух усередину: *flew into the room*. У розмові можливе й *in*.",
+   "hint": "(усередину)"
+  },
+  {
+   "id": "prepositions-movement-33",
+   "type": "fill",
+   "q": "She put her hand in her pocket and took ___ her phone.",
+   "answer": [
+    "out"
+   ],
+   "why": "*Take out* — «вийняти». Якщо далі названо, звідки, додаємо *of*: *took her phone out of her pocket*."
+  },
+  {
+   "id": "prepositions-movement-34",
+   "type": "fill",
+   "q": "Go straight on and walk ___ the bridge to the other side of the river.",
+   "answer": [
+    "across",
+    "over"
+   ],
+   "why": "*Across* або *over the bridge* — з одного боку на інший."
+  },
+  {
+   "id": "prepositions-movement-35",
+   "type": "fill",
+   "q": "We flew ___ Kyiv to Warsaw.",
+   "answer": [
+    "from"
+   ],
+   "why": "Початкова точка руху — *from*: *from Kyiv to Warsaw*."
+  },
+  {
+   "id": "prepositions-movement-36",
+   "type": "order",
+   "words": [
+    "He",
+    "got",
+    "off",
+    "the",
+    "bus",
+    "at",
+    "the",
+    "wrong",
+    "stop"
+   ],
+   "answer": [
+    "He got off the bus at the wrong stop"
+   ],
+   "why": "*Get off* — зійти з автобуса; місце зупинки вводить *at*.",
+   "hint": "Він вийшов з автобуса не на тій зупинці."
+  },
+  {
+   "id": "prepositions-movement-37",
+   "type": "order",
+   "words": [
+    "I",
+    "usually",
+    "walk",
+    "to",
+    "work",
+    "through",
+    "the",
+    "park"
+   ],
+   "answer": [
+    "I usually walk to work through the park",
+    "Usually I walk to work through the park",
+    "I usually walk through the park to work"
+   ],
+   "why": "Спершу напрям (*to work*), потім шлях (*through the park* — через парк, усередині нього).",
+   "hint": "Я зазвичай іду на роботу через парк."
   }
  ]
 }

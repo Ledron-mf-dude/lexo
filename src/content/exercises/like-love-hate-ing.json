@@ -1,0 +1,458 @@
+{
+ "questions": [
+  {
+   "id": "like-love-hate-ing-1",
+   "type": "choice",
+   "q": "I like ___ books in the evening.",
+   "options": [
+    "read",
+    "reading",
+    "reads",
+    "to reading"
+   ],
+   "answer": 1,
+   "why": "Після *like* заняття називають дієсловом з *-ing*: *I like reading books.* Початкова форма *read* одразу після *like* — помилка; українське «люблю читати» перекладають саме через *-ing*."
+  },
+  {
+   "id": "like-love-hate-ing-2",
+   "type": "choice",
+   "q": "My sister ___ dancing.",
+   "options": [
+    "love",
+    "loving",
+    "loves",
+    "is love"
+   ],
+   "answer": 2,
+   "why": "З *she* (і *he, it*) у Present Simple дієслово отримує *-s*: *My sister loves dancing.* *love* — форма для *I / you / we / they*."
+  },
+  {
+   "id": "like-love-hate-ing-3",
+   "type": "choice",
+   "q": "He enjoys ___ football with his friends.",
+   "options": [
+    "to play",
+    "play",
+    "plays",
+    "playing"
+   ],
+   "answer": 3,
+   "why": "Після *enjoy* — тільки *-ing*: *enjoys playing football*. *to play* після *enjoy* не вживають."
+  },
+  {
+   "id": "like-love-hate-ing-4",
+   "type": "choice",
+   "q": "We ___ like getting up early.",
+   "options": [
+    "don't",
+    "doesn't",
+    "aren't",
+    "not"
+   ],
+   "answer": 0,
+   "why": "Заперечення з *we* — *don't* + *like*: *We don't like getting up early.* *doesn't* — для *he / she / it*; *aren't* вживають із *be*, а не з *like*."
+  },
+  {
+   "id": "like-love-hate-ing-5",
+   "type": "choice",
+   "q": "___ your brother like cooking?",
+   "options": [
+    "Do",
+    "Is",
+    "Does",
+    "Are"
+   ],
+   "answer": 2,
+   "why": "Питання про *he / she / it* (тут *your brother*) починають з *Does*: *Does your brother like cooking?* *Is* і *Are* не вживають з дієсловом *like*."
+  },
+  {
+   "id": "like-love-hate-ing-6",
+   "type": "choice",
+   "q": "I don't mind ___ the dishes.",
+   "options": [
+    "wash",
+    "washing",
+    "to wash",
+    "washes"
+   ],
+   "answer": 1,
+   "why": "*don't mind* («не проти») — тільки з *-ing*: *I don't mind washing the dishes.*"
+  },
+  {
+   "id": "like-love-hate-ing-7",
+   "type": "choice",
+   "q": "\"Do you like swimming?\" — \"Yes, ___.\"",
+   "options": [
+    "I like",
+    "I am",
+    "I does",
+    "I do"
+   ],
+   "answer": 3,
+   "why": "У короткій відповіді повторюють допоміжне *do*, а не *like*: *Yes, I do.* *I am* було б відповіддю на питання з *Are you…?*"
+  },
+  {
+   "id": "like-love-hate-ing-8",
+   "type": "choice",
+   "q": "She loves ___ in the sea.",
+   "options": [
+    "swimming",
+    "swiming",
+    "swimeing",
+    "swimmming"
+   ],
+   "answer": 0,
+   "why": "У короткому слові на «голосна + приголосна» (*swim*) остання приголосна перед *-ing* подвоюється: *swimming*."
+  },
+  {
+   "id": "like-love-hate-ing-9",
+   "type": "choice",
+   "q": "Tom hates ___ homework.",
+   "options": [
+    "do",
+    "does",
+    "doing",
+    "to doing"
+   ],
+   "answer": 2,
+   "why": "Після *hate* — дієслово з *-ing*: *Tom hates doing homework.* Закінчення *-s* має лише *hates*, друге дієслово не змінюється."
+  },
+  {
+   "id": "like-love-hate-ing-10",
+   "type": "choice",
+   "q": "I'm thirsty. I ___ a glass of water, please.",
+   "options": [
+    "like",
+    "likes",
+    "liking",
+    "'d like"
+   ],
+   "answer": 3,
+   "why": "Хочеться зараз, і це ввічливе прохання — *would like*: *I'd like a glass of water.* *I like water* означало б «я взагалі люблю воду»."
+  },
+  {
+   "id": "like-love-hate-ing-11",
+   "type": "choice",
+   "q": "I'd like ___ a doctor one day.",
+   "options": [
+    "being",
+    "be",
+    "to be",
+    "am"
+   ],
+   "answer": 2,
+   "why": "Після *would like* — *to* + дієслово: *I'd like to be a doctor.* Форма *-ing* після *would like* не вживається."
+  },
+  {
+   "id": "like-love-hate-ing-12",
+   "type": "choice",
+   "q": "She ___ like watching horror films. They scare her.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "answer": 0,
+   "why": "Заперечення з *she* — *doesn't* + *like* (без *-s*): *She doesn't like watching horror films.*"
+  },
+  {
+   "id": "like-love-hate-ing-13",
+   "type": "choice",
+   "q": "What do you like ___ at the weekend?",
+   "options": [
+    "do",
+    "doing",
+    "does",
+    "did"
+   ],
+   "answer": 1,
+   "why": "Питання про улюблені заняття: *What do you like doing?* Після *like* — форма з *-ing*."
+  },
+  {
+   "id": "like-love-hate-ing-14",
+   "type": "choice",
+   "q": "I can't stand ___ in long queues.",
+   "options": [
+    "wait",
+    "to wait",
+    "waits",
+    "waiting"
+   ],
+   "answer": 3,
+   "why": "*can't stand* («терпіти не можу») — тільки з *-ing*: *I can't stand waiting in long queues.*"
+  },
+  {
+   "id": "like-love-hate-ing-15",
+   "type": "choice",
+   "q": "I like this song ___.",
+   "options": [
+    "very",
+    "much very",
+    "very much",
+    "a very"
+   ],
+   "answer": 2,
+   "why": "«Дуже подобається» — *very much* у кінці речення: *I like this song very much.* Саме *very* без *much* з дієсловом не вживають; можна також *I really like this song*."
+  },
+  {
+   "id": "like-love-hate-ing-16",
+   "type": "choice",
+   "q": "\"___ a cup of tea?\" — \"Yes, please.\"",
+   "options": [
+    "Do you like",
+    "Would you like",
+    "Are you like",
+    "You like"
+   ],
+   "answer": 1,
+   "why": "Пропозицію («Хочеш чаю?») роблять через *Would you like…?* На *Do you like tea?* («Ти любиш чай?») відповіли б *Yes, I do*, а не *Yes, please*."
+  },
+  {
+   "id": "like-love-hate-ing-17",
+   "type": "choice",
+   "q": "My parents love ___ in the garden.",
+   "options": [
+    "working",
+    "workking",
+    "workeing",
+    "work"
+   ],
+   "answer": 0,
+   "why": "До *work* просто додають *-ing*: *working*. Приголосна не подвоюється, бо слово закінчується на дві приголосні."
+  },
+  {
+   "id": "like-love-hate-ing-18",
+   "type": "choice",
+   "q": "He likes ___ photos of birds.",
+   "options": [
+    "takeing",
+    "taking",
+    "takking",
+    "take"
+   ],
+   "answer": 1,
+   "why": "Кінцеве німе *-e* перед *-ing* зникає: *take → taking*. Так само *make → making, dance → dancing*."
+  },
+  {
+   "id": "like-love-hate-ing-19",
+   "type": "fill",
+   "q": "I love ___ (listen) to music.",
+   "answer": [
+    "listening"
+   ],
+   "why": "Після *love* — дієслово з *-ing*: *I love listening to music.*"
+  },
+  {
+   "id": "like-love-hate-ing-20",
+   "type": "fill",
+   "q": "She hates ___ (get) up early.",
+   "answer": [
+    "getting"
+   ],
+   "why": "Після *hate* — *-ing*. У *get* приголосна подвоюється: *getting*."
+  },
+  {
+   "id": "like-love-hate-ing-21",
+   "type": "fill",
+   "q": "Do you enjoy ___ (cook)?",
+   "answer": [
+    "cooking"
+   ],
+   "why": "Після *enjoy* — тільки *-ing*: *Do you enjoy cooking?*"
+  },
+  {
+   "id": "like-love-hate-ing-22",
+   "type": "fill",
+   "q": "My dad ___ (like) fishing.",
+   "answer": [
+    "likes"
+   ],
+   "why": "*My dad* = *he*, тому в Present Simple *-s*: *My dad likes fishing.*"
+  },
+  {
+   "id": "like-love-hate-ing-23",
+   "type": "fill",
+   "q": "He doesn't mind ___ (drive) at night.",
+   "answer": [
+    "driving"
+   ],
+   "why": "*doesn't mind* + *-ing*; німе *-e* зникає: *drive → driving*."
+  },
+  {
+   "id": "like-love-hate-ing-24",
+   "type": "fill",
+   "q": "___ she like singing? — Yes, she does.",
+   "answer": [
+    "Does"
+   ],
+   "why": "Питання з *she* починають з *Does*; це видно й з короткої відповіді *she does*."
+  },
+  {
+   "id": "like-love-hate-ing-25",
+   "type": "fill",
+   "q": "I'd like ___ (visit) London one day.",
+   "answer": [
+    "to visit"
+   ],
+   "why": "Після *would like* (*I'd like*) — *to* + дієслово: *I'd like to visit London.*"
+  },
+  {
+   "id": "like-love-hate-ing-26",
+   "type": "fill",
+   "q": "They like ___ (run) in the park.",
+   "answer": [
+    "running"
+   ],
+   "why": "Після *like* — *-ing*; у *run* приголосна подвоюється: *running*."
+  },
+  {
+   "id": "like-love-hate-ing-27",
+   "type": "fill",
+   "q": "I ___ (not / like) cleaning my room.",
+   "answer": [
+    "don't like",
+    "do not like"
+   ],
+   "why": "Заперечення з *I* — *don't like*: *I don't like cleaning my room.*"
+  },
+  {
+   "id": "like-love-hate-ing-28",
+   "type": "fill",
+   "q": "Anna loves ___ (ride) her bike.",
+   "answer": [
+    "riding"
+   ],
+   "why": "Після *love* — *-ing*; німе *-e* зникає: *ride → riding*."
+  },
+  {
+   "id": "like-love-hate-ing-29",
+   "type": "fill",
+   "q": "We enjoy ___ (study) English.",
+   "answer": [
+    "studying"
+   ],
+   "why": "Після *enjoy* — *-ing*. Після *-y* нічого не змінюється: *study → studying*."
+  },
+  {
+   "id": "like-love-hate-ing-30",
+   "type": "order",
+   "words": [
+    "I",
+    "like",
+    "playing",
+    "computer",
+    "games"
+   ],
+   "answer": [
+    "I like playing computer games"
+   ],
+   "why": "*like* + *-ing*: *I like playing computer games.*",
+   "hint": "Я люблю грати в комп'ютерні ігри."
+  },
+  {
+   "id": "like-love-hate-ing-31",
+   "type": "order",
+   "words": [
+    "She",
+    "doesn't",
+    "like",
+    "getting",
+    "up",
+    "early"
+   ],
+   "answer": [
+    "She doesn't like getting up early"
+   ],
+   "why": "Заперечення з *she*: *doesn't like* + *-ing*.",
+   "hint": "Вона не любить рано вставати."
+  },
+  {
+   "id": "like-love-hate-ing-32",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "like",
+    "watching",
+    "films"
+   ],
+   "answer": [
+    "Do you like watching films"
+   ],
+   "why": "Питання: *Do* + підмет + *like* + *-ing*.",
+   "hint": "Ти любиш дивитися фільми?"
+  },
+  {
+   "id": "like-love-hate-ing-33",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "loves",
+    "playing",
+    "the",
+    "guitar"
+   ],
+   "answer": [
+    "My brother loves playing the guitar"
+   ],
+   "why": "*loves* (з *-s*, бо *my brother* = *he*) + *-ing*.",
+   "hint": "Мій брат обожнює грати на гітарі."
+  },
+  {
+   "id": "like-love-hate-ing-34",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "mind",
+    "waiting",
+    "for",
+    "you"
+   ],
+   "answer": [
+    "I don't mind waiting for you"
+   ],
+   "why": "*don't mind* + *-ing* — «я не проти».",
+   "hint": "Я не проти почекати на тебе."
+  },
+  {
+   "id": "like-love-hate-ing-35",
+   "type": "order",
+   "words": [
+    "What",
+    "do",
+    "you",
+    "like",
+    "doing",
+    "in",
+    "the",
+    "evening"
+   ],
+   "answer": [
+    "What do you like doing in the evening"
+   ],
+   "why": "Питальне слово + *do* + підмет + *like* + *-ing*.",
+   "hint": "Що ти любиш робити ввечері?"
+  },
+  {
+   "id": "like-love-hate-ing-36",
+   "type": "order",
+   "words": [
+    "I",
+    "would",
+    "like",
+    "to",
+    "buy",
+    "this",
+    "book"
+   ],
+   "answer": [
+    "I would like to buy this book"
+   ],
+   "why": "*would like* + *to* + дієслово — хочу зараз, ввічливо.",
+   "hint": "Я хотів би купити цю книжку."
+  }
+ ]
+}

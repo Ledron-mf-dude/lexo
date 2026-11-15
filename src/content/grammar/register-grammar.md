@@ -8,6 +8,23 @@ tags: [register, formal, informal, contractions, who whom, preposition at the en
 
 Граматично правильне речення може бути **недоречним** за стилем. На рівні C2 важливо не лише «правильно», а й **влучно**: лист до незнайомої установи, академічне есе й повідомлення другові мають різну граматику. Пов'язане — «Номіналізація: іменник замість дієслова» та «Формальні зв'язки: notwithstanding, thereby, whereupon».
 
+## Як вибрати
+
+1. Офіційний лист, есе, звіт — повні форми, пасив і безособові звороти, *whom* як додаток, прийменник перед *which / whom*.
+2. Розмова, повідомлення — скорочення, пропуски, прийменник у кінці.
+3. *whom* — лише додаток; підмет завжди *who*.
+4. Не змішуйте: *Dear Sir or Madam, I wanna…* — недоречно.
+5. Формальне скорочення — *if necessary, where possible, once completed*.
+6. Перед реченням у формальному тексті — *as*, а не *like*; з лічильними — *fewer*.
+
+## Пастки перекладу
+
+- «Кому ви це надіслали?» — розмовно *Who did you send it to?*, офіційно *To whom did you send it?*
+- «Ми з Томом пішли» — *Tom and I went* (стандарт), *Me and Tom went* (розмовне).
+- «Слід бути обережним» (загально) — *One should be careful* (формально) / *You should be careful*.
+- «За потреби» — *if necessary* / *if required*, а не *if need*.
+- «Як я вже казав» в есе — *As I mentioned*, а не *Like I said*.
+
 ## Основні відмінності
 
 | Ознака | Розмовне | Формальне |
@@ -26,6 +43,8 @@ tags: [register, formal, informal, contractions, who whom, preposition at the en
 - ***Me and Tom*** went… — у стандартній мові *Tom and **I** went…*
 - ***like, kind of, sort of*** як заповнювачі — лише в розмові.
 
+Усе це — нормальна граматика усного мовлення, а не помилки; докладно — у статті «Граматика усного мовлення: еліпсис, heads і tails». Скорочення в заголовках і нотатках — у «Скорочена граматика: заголовки, нотатки, оголошення».
+
 ## Who і whom
 
 У формальній мові *whom* — **додаток**: *the person **whom** I met*. Але як **підмет** — завжди *who*, навіть у формальному тексті:
@@ -37,27 +56,40 @@ tags: [register, formal, informal, contractions, who whom, preposition at the en
 
 **they / their** про одну людину невідомої статі — нормальні і в розмові, і у формальному стилі: *If a student is ill, **they** should inform **their** teacher.*
 
+## Формальні скорочення без дієслова
+
+Офіційний текст теж скорочує, але інакше: пропускає підмет і *be* після сполучника.
+
+- ***If necessary**, we will extend the deadline.* (= if it is necessary)
+- *Please reply **where possible**.* / ***Once completed**, the form should be returned.*
+- ***While in the building**, visitors must wear a badge.*
+
+У розмові так кажуть рідко: *If we need to, we'll give you more time.*
+
+## As чи like, less чи fewer
+
+| Розмовне | Формальне, стандартне |
+| --- | --- |
+| ***Like** I said, it's too late.* | ***As** I said, it is too late.* — перед реченням формально *as* |
+| *It looks **like** it's going to rain.* | *It looks **as if / as though** it is going to rain.* |
+| ***less** people, **less** mistakes* | ***fewer** people, **fewer** mistakes* — з лічильними |
+| *I don't know **if** he'll come.* | *I do not know **whether** he will come.* |
+
+## Регістр і варіант мови
+
+Деякі форми різняться не регістром, а варіантом: *at the weekend* (BrE) / *on the weekend* (AmE), *gotten* (AmE). Їх не слід плутати з розмовними — див. «Британська й американська граматика».
+
 ## Формальні маркери
 
 Інверсія (*Should you require…*), subjunctive (*It is essential that he **be**…*), *shall* у правилах, *whereby, hence, thus*, *it is thought that…* — усі вони роблять текст офіційним. У дружньому листі вони звучать комічно.
-
-## Як вибрати
-
-1. Офіційний лист, есе, звіт — повні форми, пасив і безособові звороти, *whom* як додаток, прийменник перед *which / whom*.
-2. Розмова, повідомлення — скорочення, пропуски, прийменник у кінці.
-3. *whom* — лише додаток; підмет завжди *who*.
-4. Не змішуйте: *Dear Sir or Madam, I wanna…* — недоречно.
-
-## Пастки перекладу
-
-- «Кому ви це надіслали?» — розмовно *Who did you send it to?*, офіційно *To whom did you send it?*
-- «Ми з Томом пішли» — *Tom and I went* (стандарт), *Me and Tom went* (розмовне).
-- «Слід бути обережним» (загально) — *One should be careful* (формально) / *You should be careful*.
 
 ## Типові помилки
 
 - ✗ *Whom is responsible for this project?* → ✓ ***Who** is responsible for this project?*
 - ✗ *She is the candidate whom we believe is best qualified.* → ✓ *She is the candidate **who** we believe is best qualified.*
 - ✗ *To who should I address the letter?* → ✓ *To **whom** should I address the letter?*
+- ✗ *If need, we can change the date.* → ✓ *If **necessary**, we can change the date.* / *If **need be**, we can change the date.*
+- ✗ *Once complete the form, return it to reception.* → ✓ *Once **completed**, the form should be returned to reception.* / *Once you **have completed** the form, return it to reception.*
+- ✗ *To whom did you speak to?* → ✓ *To whom did you speak?* / *Who did you speak to?*
 - ✗ *There's lots of reasons to stay.* (розмовне) → ✓ *There **are** many reasons to stay.*
 - ✗ *Me and my sister went to the meeting.* (розмовне) → ✓ ***My sister and I** went to the meeting.*

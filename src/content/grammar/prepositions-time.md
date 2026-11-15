@@ -2,104 +2,115 @@
 title: Прийменники часу: at, in, on, by, until, before, after
 category: Прийменники
 levels: [A1]
-tags: [prepositions of time, at, in, on, by, until, before, after, at night, in the morning, on Monday, прийменники часу]
+aliases: [Prepositions of time, Прийменники часу, At in on час]
+tags: [prepositions of time, at, in, on, by, until, before, after, from, to, at night, in the morning, on Monday, at the weekend, прийменники часу, коли, when]
 ---
+
+Прийменники часу відповідають на питання **коли?** (*When?*), **о котрій?** (*What time?*) і **до якого часу?**
+
+## Як вибрати
+
+1. Точний час і момент (*7 o'clock, noon, midnight, night, lunchtime*) — *at*: *at 7, at night*.
+2. Дні й дати, зокрема день свята і «день + частина дня», — *on*: *on Monday, on 5 May, on Christmas Day, on Friday evening*.
+3. Довші періоди: частини дня, місяці, пори року, роки, століття — *in*: *in the morning, in May, in summer, in 2020*.
+4. Перед *this, next, last, every, today, tomorrow, yesterday, tonight* прийменника немає: *next week, last night*.
+5. Дедлайн («не пізніше») — *by*; дія триває аж до моменту — *until*; через стільки-то часу від тепер — *in*.
+
+## Пастки перекладу
+
+- Українське «у / в» перекладається трьома словами: «у понеділок» — *on Monday*, «у травні» — *in May*, «о п'ятій» — *at five*.
+- «Уночі» — *at night*, але «вранці, вдень, увечері» — *in the morning, in the afternoon, in the evening*.
+- «Наступного тижня», «минулого року», «цього літа» — *next week, last year, this summer*: без *on*, *in* чи *at*.
+- «До п'ятниці» має два переклади: *by Friday* (зробити не пізніше) і *until Friday* (тривати аж до п'ятниці).
+- «Через дві години» (від тепер) — *in two hours*, а не *after two hours* і не *through two hours*.
 
 ## At, on, in
 
 | Прийменник | Що | Приклади |
 | --- | --- | --- |
-| **at** | **точний час**, момент | **at** 5 o'clock, **at** noon, **at** midnight, **at** night, **at** the weekend (BrE), **at** Christmas |
-| **on** | **дні й дати** | **on** Monday, **on** 5 May, **on** Friday morning, **on** my birthday, **on** New Year's Day |
-| **in** | **місяці, роки, сезони, частини дня** | **in** June, **in** 2024, **in** summer, **in** the 21st century, **in** the morning / afternoon / evening |
+| **at** | **точний час**, момент | **at** 5 o'clock, **at** half past six, **at** noon, **at** midnight, **at** night, **at** lunchtime, **at** the weekend (BrE) |
+| **on** | **дні й дати** | **on** Monday, **on** Mondays (щопонеділка), **on** 5 May, **on** Friday morning, **on** my birthday, **on** New Year's Day |
+| **in** | **довші періоди** | **in** June, **in** 2024, **in** summer, **in** the 21st century, **in** the morning / afternoon / evening |
 
-## Пастки
+Чим довший відрізок часу, тим імовірніше *in*; день — *on*; точка на годиннику — *at*.
 
-- *at night*, але **in the morning**.
-- **on** Monday **morning**, але **in** the morning.
-- **in** the evening — але **at** night.
-- **AmE:** *on the weekend*; **BrE:** *at the weekend*.
+## Частини дня і вихідні
 
-## In + проміжок часу
+- ***in** the morning*, ***in** the afternoon*, ***in** the evening*, але ***at** night*.
+- Якщо названо день, прийменник диктує день: ***on** Monday morning*, ***on** Saturday night*, ***on** the evening of 5 May*.
+- **BrE:** ***at** the weekend*; **AmE:** ***on** the weekend*. Обидва варіанти правильні.
 
-«Через …»: *I'll be back **in** ten minutes.* / *The train leaves **in** an hour.*
-
-## Без прийменника
-
-`this, next, last, every, each, some, tomorrow, yesterday, today, tonight`:
-
-- *We'll meet **next** Monday.* / *I called **last** night.* / **Every** day.
-
-## By, until, till
-
-| Слово | Значення | Приклад |
-| --- | --- | --- |
-| **by** | **не пізніше** (дедлайн) | Finish the report **by** Friday. |
-| **until / till** | **до** (тривалість) | I'll wait **until** Friday. |
-
-## Інші
-
-| Слово | Значення | Приклад |
-| --- | --- | --- |
-| **before** | до | **before** dinner |
-| **after** | після | **after** work |
-| **from … to / until** | з … до | **from** Monday **to** Friday |
-| **between … and** | між | **between** 3 **and** 5 |
-| **around / about** | приблизно | **around** noon |
-| **since** | з (початкового моменту) | **since** 2010 |
-| **for** | протягом | **for** two hours |
-| **during** | під час | **during** the meeting |
-
-## Свята і частини дня
+## Свята
 
 | Прийменник | Що | Приклад |
 | --- | --- | --- |
 | **at** | свято як період | **at** Christmas, **at** Easter |
 | **on** | конкретний день свята | **on** Christmas Day, **on** Easter Sunday, **on** my birthday |
-| **in** | частина дня загалом | **in** the morning, **in** the evening |
-| **on** | частина конкретного дня | **on** Monday morning, **on** the evening of 5 May |
 
-## Десятиліття, століття, періоди
+## Без прийменника
 
-- ***in** the 1990s* (у дев'яностих), ***in** the 19th century*, ***in** the Middle Ages*.
-- ***at** the moment / at present* (зараз), ***at** the same time* (водночас).
-- ***at** the beginning **of** the film* — на початку; ***in** the beginning* — спершу, з самого початку (без `of`).
+Перед `this, next, last, every, each, tomorrow, yesterday, today, tonight` прийменник не ставимо:
 
-## Through, within, till
+- *We'll meet **next** Monday.* / *I called **last** night.* / *She runs **every** morning.* / *See you **tomorrow** evening.*
 
-- ***within** a week* — протягом тижня, не пізніше ніж за тиждень.
-- ***(all) through** the night* — усю ніч, без перерви.
-- *from 9 **till** 5* — розмовний варіант `until`.
+Про *last week* і *the last week* див. «Last чи the last, next чи the next».
 
-## In чи after?
+## In + проміжок часу: «через»
 
-**In** + період — «через стільки часу від тепер»: *I'll be back **in** ten minutes.* **After** — «після події»: *I'll call you **after** the meeting.* Про майбутнє не кажемо *after two hours* у значенні «через дві години».
+*I'll be back **in** ten minutes.* / *The train leaves **in** an hour.* Тут *in* рахує час від моменту мовлення.
 
-## Як вибрати
+**After** називає подію, після якої щось стається: *I'll call you **after** the meeting.* Про майбутнє не кажемо *after two hours* у значенні «через дві години». Про минуле «дві години тому» — *two hours **ago*** (див. «Ago чи before»).
 
-1. Точний час, *night, noon, the weekend* (BrE) — *at*: *at 7, at night*.
-2. Дні, дати, конкретні свята — *on*: *on Monday, on 5 May, on Christmas Day*.
-3. Довші періоди: частини дня, місяці, роки, пори року, століття — *in*: *in the morning, in May, in 2020*.
-4. Перед *next, last, this, every* прийменника немає: *next week*.
-5. Дедлайн — *by*; тривалість аж до — *until*; через стільки-то часу від тепер — *in*.
+## By, until, till
 
-## Пастки перекладу
+| Слово | Значення | Приклад |
+| --- | --- | --- |
+| **by** | **не пізніше** (дедлайн, одноразова дія) | Finish the report **by** Friday. |
+| **until / till** | **аж до** (дія або стан триває) | I'll wait **until** Friday. |
 
-- «У понеділок» — *on Monday*, не *in Monday*.
-- «Уночі» — *at night*, але «вранці» — *in the morning*.
-- «Наступного тижня» — *next week*, без *on* і без *in*.
-- «Закінчи до п'ятниці» — *by Friday* (дедлайн), а не *until Friday*.
+*Till* — розмовний варіант *until*: *from 9 **till** 5*. Докладніше: «Until чи by».
+
+## Інші прийменники часу
+
+| Слово | Значення | Приклад |
+| --- | --- | --- |
+| **before** | до, перед | **before** dinner |
+| **after** | після | **after** work |
+| **from … to / until** | з … до | **from** Monday **to** Friday, **from** 9 **until** 5 |
+| **between … and** | між | **between** 3 **and** 5 |
+| **around / about** | приблизно о | **around** noon, **at about** six |
+| **since** | з (початкового моменту) | **since** 2010 |
+| **for** | протягом (скільки часу) | **for** two hours |
+| **during** | під час (чого) | **during** the lesson |
+| **within** | не пізніше ніж за | **within** a week |
+
+Про `for / since / during / while`: «For, since, from, during, while».
+
+## Десятиліття, століття, сталі вирази
+
+- ***in** the 1990s* (у дев'яностих), ***in** the 19th century*, ***in** the past*, ***in** the future*.
+- ***at** the moment* (зараз), ***at** the same time* (водночас), ***at** first* (спершу).
+- ***at** the beginning **of** the film*, ***at** the end **of** the month* — на початку / наприкінці чогось; ***in** the beginning*, ***in** the end* — спершу / зрештою (без `of`). Про це і про `on time / in time` — «On time чи in time».
+
+## Питання про час
+
+- ***When** is your birthday?* — ***On** 12 March.* / ***In** March.*
+- ***What time** does the film start?* — ***At** half past seven.*
+- ***How long** are you staying?* — ***Until** Sunday.* / ***For** three days.*
+
+У питанні з *What time* прийменник *at* зазвичай опускають: *What time do you get up?*
 
 ## Типові помилки
 
-- ✗ *in Monday* → ✓ ***on** Monday*
-- ✗ *at the morning* → ✓ ***in** the morning* (але *at night*)
-- ✗ *on next week* → ✓ ***next week*** (без прийменника)
-- ✗ *Finish it until Friday.* (дедлайн) → ✓ *Finish it **by** Friday.*
-- ✗ *in 5 o'clock* → ✓ ***at** 5 o'clock*
-- ✗ *at Christmas Day* → ✓ ***on** Christmas Day*
-- ✗ *I'll be back after two hours.* → ✓ *I'll be back **in** two hours.*
-- ✗ *on the morning* → ✓ ***in** the morning*
-- ✗ *in the beginning of the film* → ✓ ***at** the beginning of the film*
-
-Про `for / since / during / while`: «For, since, from, during, while». Про `on time / in time`: «On time чи in time».
+- ✗ *I have an English lesson in Monday.* → ✓ *I have an English lesson **on** Monday.*
+- ✗ *I get up early at the morning.* → ✓ *I get up early **in** the morning.*
+- ✗ *We are going to Lviv on next week.* → ✓ *We are going to Lviv **next week**.*
+- ✗ *Please send me the report until Friday.* → ✓ *Please send me the report **by** Friday.*
+- ✗ *The lesson starts in 5 o'clock.* → ✓ *The lesson starts **at** 5 o'clock.*
+- ✗ *We open our presents at Christmas Day.* → ✓ *We open our presents **on** Christmas Day.*
+- ✗ *Wait here, I'll be back after ten minutes.* → ✓ *Wait here, I'll be back **in** ten minutes.*
+- ✗ *My sister was born on 2010.* → ✓ *My sister was born **in** 2010.*
+- ✗ *He often works in night.* → ✓ *He often works **at** night.*
+- ✗ *In the beginning of the film, a man loses his dog.* → ✓ ***At** the beginning of the film, a man loses his dog.*
+- ✗ *I called her at last night.* → ✓ *I called her **last night**.*
+- ✗ *The shop is open from Monday at Friday.* → ✓ *The shop is open from Monday **to** Friday.* / *The shop is open from Monday **until** Friday.*

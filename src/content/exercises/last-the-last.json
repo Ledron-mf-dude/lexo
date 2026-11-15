@@ -98,11 +98,11 @@
    "options": [
     "last",
     "the last",
-    "in the last",
+    "in last",
     "on last"
    ],
    "answer": 0,
-   "why": "Минулий рік від сьогодні — *last year*. *the last year* — «останні 12 місяців»; *in the last* потребує періоду; *on last* — зайвий прийменник."
+   "why": "Минулий рік від сьогодні — *last year*, без артикля й прийменника. *the last year* — «останні 12 місяців», а не момент у минулому; *in last* і *on last* — зайві прийменники."
   },
   {
    "id": "last-the-last-9",
@@ -133,7 +133,8 @@
     "the next",
     "the following"
    ],
-   "why": "Від іншого моменту в минулому — *the next week* (*the following week*)."
+   "why": "Від іншого моменту в минулому — *the next week* (*the following week*). *next week* без артикля означало б тиждень після сьогоднішнього.",
+   "hint": "(наступного)"
   },
   {
    "id": "last-the-last-12",
@@ -149,9 +150,115 @@
     "month"
    ],
    "answer": [
-    "I'm going to visit my aunt next month"
+    "I'm going to visit my aunt next month",
+    "Next month I'm going to visit my aunt"
    ],
    "why": "Від сьогодні — *next month*, без *the* і прийменника."
+  },
+  {
+   "id": "last-the-last-13",
+   "type": "choice",
+   "q": "I phoned the bank ___ morning, but nobody answered.",
+   "options": [
+    "last",
+    "the last",
+    "yesterday",
+    "on yesterday"
+   ],
+   "answer": 2,
+   "why": "«Вчора вранці» — *yesterday morning*. *last* поєднується з *night*, *week*, *month*, *year*, але не з *morning*; *the last morning* — «останній ранок» (наприклад, відпустки); перед *yesterday* прийменника немає."
+  },
+  {
+   "id": "last-the-last-14",
+   "type": "choice",
+   "q": "We spent two days in Lviv. On the first day it rained, but ___ day was sunny.",
+   "options": [
+    "next",
+    "the next",
+    "last",
+    "tomorrow"
+   ],
+   "answer": 1,
+   "why": "«Наступний день» рахуємо не від сьогодні, а від першого дня поїздки — *the next day*. *next* і *last* без артикля тут неграматичні; *tomorrow* — це день після сьогоднішнього, а розповідь про минуле."
+  },
+  {
+   "id": "last-the-last-15",
+   "type": "choice",
+   "q": "She's starting her new job ___ Monday.",
+   "options": [
+    "on next",
+    "the next",
+    "in next",
+    "next"
+   ],
+   "answer": 3,
+   "why": "Наступний понеділок від сьогодні — *next Monday*, без артикля й прийменника. *on next* і *in next* — зайві прийменники (*on Monday*, але *next Monday*); *the next Monday* рахують від іншого моменту, а тут від сьогодні."
+  },
+  {
+   "id": "last-the-last-16",
+   "type": "fill",
+   "q": "I'm going to be away for ___ few days, so email me if it's urgent.",
+   "answer": [
+    "the next"
+   ],
+   "why": "Період, що починається зараз, — *the next few days*. Без артикля *next few days* неграматично.",
+   "hint": "(найближчі)"
+  },
+  {
+   "id": "last-the-last-17",
+   "type": "fill",
+   "q": "We missed ___ bus home and had to take a taxi.",
+   "answer": [
+    "the last"
+   ],
+   "why": "Останній у ряду, після якого вже нічого немає, — *the last bus*, завжди з *the*.",
+   "hint": "(останній)"
+  },
+  {
+   "id": "last-the-last-18",
+   "type": "fill",
+   "q": "The ___ time I saw Olena, she was still at university.",
+   "answer": [
+    "last"
+   ],
+   "why": "*the last time* — «останнього разу, коли»: останній у ряду зустрічей, тому з артиклем *The*, який уже стоїть у реченні.",
+   "hint": "(останнього разу)"
+  },
+  {
+   "id": "last-the-last-19",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "the",
+    "last",
+    "day",
+    "of",
+    "our",
+    "holiday"
+   ],
+   "answer": [
+    "It was the last day of our holiday"
+   ],
+   "why": "Останній у ряду — *the last day*, з артиклем."
+  },
+  {
+   "id": "last-the-last-20",
+   "type": "order",
+   "words": [
+    "The",
+    "next",
+    "day",
+    "she",
+    "felt",
+    "much",
+    "better"
+   ],
+   "answer": [
+    "The next day she felt much better",
+    "She felt much better the next day"
+   ],
+   "why": "У розповіді про минуле «наступного дня» — *the next day*, з артиклем; стоїть на початку або в кінці речення."
   }
  ]
 }

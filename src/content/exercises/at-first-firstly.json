@@ -1,0 +1,213 @@
+{
+ "questions": [
+  {
+   "id": "at-first-firstly-1",
+   "type": "choice",
+   "q": "___ I found the job difficult, but I soon got used to it.",
+   "options": [
+    "At first",
+    "Firstly",
+    "First of all",
+    "At the first"
+   ],
+   "answer": 0,
+   "why": "Спочатку було так, а потім змінилося (*but I soon…*) — *at first*. *Firstly* і *first of all* починають перелік, а не контраст; *at the first* не існує."
+  },
+  {
+   "id": "at-first-firstly-2",
+   "type": "choice",
+   "q": "There are two reasons to cancel the trip. ___, it's too expensive. Secondly, nobody has time.",
+   "options": [
+    "At first",
+    "At the first",
+    "For the first time",
+    "Firstly"
+   ],
+   "answer": 3,
+   "why": "Перший аргумент у переліку (далі *Secondly*) — *firstly*. *At first* означало б «спочатку, а потім інакше»."
+  },
+  {
+   "id": "at-first-firstly-3",
+   "type": "choice",
+   "q": "___, mix the flour and sugar. Then add the eggs.",
+   "options": [
+    "At first",
+    "At the first",
+    "First",
+    "For the first time"
+   ],
+   "answer": 2,
+   "why": "Перша дія в інструкції (далі *Then*) — *first*. *At first* потребує контрасту, а не наступного кроку."
+  },
+  {
+   "id": "at-first-firstly-4",
+   "type": "choice",
+   "q": "I tried sushi ___ when I was twenty.",
+   "options": [
+    "at first",
+    "for the first time",
+    "firstly",
+    "at the first time"
+   ],
+   "answer": 1,
+   "why": "«Уперше в житті» — *for the first time*. *at the first time* — помилка в прийменнику; *at first* — «спочатку»."
+  },
+  {
+   "id": "at-first-firstly-5",
+   "type": "choice",
+   "q": "When I ___ met Andrii, I thought he was rather shy.",
+   "options": [
+    "first",
+    "at first",
+    "firstly",
+    "for first"
+   ],
+   "answer": 0,
+   "why": "Перед дієсловом «уперше» — просто *first*: *when I first met*. *at first* і *firstly* на цьому місці не стоять."
+  },
+  {
+   "id": "at-first-firstly-6",
+   "type": "choice",
+   "q": "___, I'd like to welcome our guests from Poland.",
+   "options": [
+    "At first",
+    "At the first",
+    "For the first time",
+    "First of all"
+   ],
+   "answer": 3,
+   "why": "Вступ до промови, «насамперед» — *first of all*. *At first* — типова калька з «спочатку»."
+  },
+  {
+   "id": "at-first-firstly-7",
+   "type": "choice",
+   "q": "We waited for hours and ___ the bus came.",
+   "options": [
+    "at first",
+    "lastly",
+    "at last",
+    "firstly"
+   ],
+   "answer": 2,
+   "why": "«Нарешті» після довгого чекання — *at last*. *lastly* — «наостанок» у переліку."
+  },
+  {
+   "id": "at-first-firstly-8",
+   "type": "choice",
+   "q": "___ I thought she was joking, but she was completely serious.",
+   "options": [
+    "First of all",
+    "At first",
+    "Firstly",
+    "For the first time"
+   ],
+   "answer": 1,
+   "why": "Перше враження, яке потім змінилося, — *at first*."
+  },
+  {
+   "id": "at-first-firstly-9",
+   "type": "fill",
+   "q": "I didn't recognise him ___ first — he had grown a beard.",
+   "answer": [
+    "at"
+   ],
+   "why": "«Спочатку не впізнав (а потім упізнав)» — *at first*."
+  },
+  {
+   "id": "at-first-firstly-10",
+   "type": "fill",
+   "q": "Is this the first ___ you've been to Ukraine?",
+   "answer": [
+    "time"
+   ],
+   "why": "*the first time* + речення: «уперше»."
+  },
+  {
+   "id": "at-first-firstly-11",
+   "type": "fill",
+   "q": "First ___ all, let me introduce myself.",
+   "answer": [
+    "of"
+   ],
+   "why": "«Насамперед» — *first of all*."
+  },
+  {
+   "id": "at-first-firstly-12",
+   "type": "fill",
+   "q": "We went to Prague ___ the first time in 2019 and have been back twice since.",
+   "answer": [
+    "for"
+   ],
+   "why": "«Уперше» — *for the first time*."
+  },
+  {
+   "id": "at-first-firstly-13",
+   "type": "fill",
+   "q": "___, heat the oil. Next, add the onions.",
+   "answer": [
+    "First",
+    "Firstly"
+   ],
+   "why": "Перша дія з кількох — *First* (також *Firstly*).",
+   "hint": "(спершу)"
+  },
+  {
+   "id": "at-first-firstly-14",
+   "type": "order",
+   "words": [
+    "At",
+    "first",
+    "I",
+    "did",
+    "not",
+    "understand",
+    "the",
+    "question"
+   ],
+   "answer": [
+    "At first I did not understand the question",
+    "I did not understand the question at first"
+   ],
+   "why": "*at first* — «спочатку (а потім зрозумів)»; на початку або в кінці речення."
+  },
+  {
+   "id": "at-first-firstly-15",
+   "type": "order",
+   "words": [
+    "First",
+    "we",
+    "need",
+    "to",
+    "buy",
+    "the",
+    "tickets"
+   ],
+   "answer": [
+    "First we need to buy the tickets",
+    "We need to buy the tickets first",
+    "We first need to buy the tickets"
+   ],
+   "why": "Перша дія — *first*, без *at*."
+  },
+  {
+   "id": "at-first-firstly-16",
+   "type": "order",
+   "words": [
+    "I",
+    "saw",
+    "snow",
+    "for",
+    "the",
+    "first",
+    "time",
+    "last",
+    "winter"
+   ],
+   "answer": [
+    "I saw snow for the first time last winter",
+    "Last winter I saw snow for the first time"
+   ],
+   "why": "«Уперше» — *for the first time*."
+  }
+ ]
+}

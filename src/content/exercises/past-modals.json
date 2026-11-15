@@ -273,6 +273,212 @@
     "could"
    ],
    "why": "Процес у минулому — *must / might / may / could have been sleeping*."
+  },
+  {
+   "id": "past-modals-23",
+   "type": "choice",
+   "q": "The buses were on strike yesterday, so I ___ a taxi to work.",
+   "options": [
+    "must have taken",
+    "should have taken",
+    "had to take",
+    "must take"
+   ],
+   "answer": 2,
+   "why": "Обов'язок у минулому, який виконали, — *had to*. *must have taken* — це висновок («мабуть, узяв»), а мовець говорить про себе й знає, що було; *should have taken* — «слід було, але не взяв»."
+  },
+  {
+   "id": "past-modals-24",
+   "type": "choice",
+   "q": "You ___ me you were bringing friends! I have only cooked for two.",
+   "options": [
+    "needn't have told",
+    "must have told",
+    "can't have told",
+    "might have told"
+   ],
+   "answer": 3,
+   "why": "Докір «міг би й сказати» — *might have* (або *could have*) + третя форма. *must have told* — висновок «мабуть, сказав»; *can't have* — «не може бути»; *needn't have* — «не треба було казати»."
+  },
+  {
+   "id": "past-modals-25",
+   "type": "choice",
+   "q": "They left home at seven. They ___ at the airport by now.",
+   "options": [
+    "should have arrived",
+    "should arrive",
+    "had to arrive",
+    "must arrive"
+   ],
+   "answer": 0,
+   "why": "Очікування «мало б уже статися» — *should have* + третя форма з *by now*. *should arrive* — про майбутнє; *had to arrive* — минулий обов'язок."
+  },
+  {
+   "id": "past-modals-26",
+   "type": "choice",
+   "q": "I didn't hear the phone. I ___ in the shower.",
+   "options": [
+    "must be",
+    "must have been",
+    "should have been",
+    "had to be"
+   ],
+   "answer": 1,
+   "why": "Висновок про минуле — *must have been*: «мабуть, я був у душі». *must be* — про теперішнє; *should have been* — «мав би бути»; *had to be* — обов'язок."
+  },
+  {
+   "id": "past-modals-27",
+   "type": "choice",
+   "q": "She ___ your message yet. (можливо, ні — я не певен)",
+   "options": [
+    "mustn't have seen",
+    "couldn't have seen",
+    "might not have seen",
+    "needn't have seen"
+   ],
+   "answer": 2,
+   "why": "«Можливо, не бачила» — *might not have seen*. *couldn't have seen* означало б «не може бути, щоб бачила» — а мовець не певен; *mustn't have* у висновках не вживаємо."
+  },
+  {
+   "id": "past-modals-28",
+   "type": "choice",
+   "q": "I ___ to the bank after all — my salary had already arrived, so I stayed at home.",
+   "options": [
+    "needn't have gone",
+    "can't have gone",
+    "shouldn't have gone",
+    "didn't need to go"
+   ],
+   "answer": 3,
+   "why": "Потреби не було, і він не пішов (*stayed at home*) — *didn't need to go*. *needn't have gone* означало б, що пішов, але дарма."
+  },
+  {
+   "id": "past-modals-29",
+   "type": "choice",
+   "q": "What ___ in that situation? I really had no idea.",
+   "options": [
+    "should I have done",
+    "I should have done",
+    "should have I done",
+    "I should did"
+   ],
+   "answer": 0,
+   "why": "У питанні модальне стоїть перед підметом, а *have* лишається після нього: *What should I have done?*"
+  },
+  {
+   "id": "past-modals-30",
+   "type": "choice",
+   "q": "That was a stupid thing to do. You ___ killed!",
+   "options": [
+    "must have been",
+    "could have been",
+    "should have been",
+    "could be"
+   ],
+   "answer": 1,
+   "why": "«Могло статися, але не сталося» — *could have been* + третя форма (пасив): *You could have been killed!* *must have been* — висновок, що це сталося."
+  },
+  {
+   "id": "past-modals-31",
+   "type": "fill",
+   "q": "You ought to ___ (ask) before taking my bike.",
+   "answer": [
+    "have asked"
+   ],
+   "why": "*ought to have* + третя форма — «слід було» (як *should have*): *You ought to have asked.*"
+  },
+  {
+   "id": "past-modals-32",
+   "type": "fill",
+   "q": "The window must have ___ (break) during the storm.",
+   "answer": [
+    "been broken",
+    "broken"
+   ],
+   "why": "Пасив: *must have been broken* — «мабуть, його розбило». Можливе й *must have broken* — «мабуть, розбилося»."
+  },
+  {
+   "id": "past-modals-33",
+   "type": "fill",
+   "q": "Did she get my email? — She must ___. She replied to it this morning.",
+   "answer": [
+    "have",
+    "have done"
+   ],
+   "why": "Коротка відповідь про минуле: *She must have.* (BrE також *She must have done.*)"
+  },
+  {
+   "id": "past-modals-34",
+   "type": "fill",
+   "q": "He wasn't at his desk. He might have ___ (have) lunch at that moment.",
+   "answer": [
+    "been having"
+   ],
+   "why": "Процес у минулому: *might have been* + *-ing*: *He might have been having lunch.*"
+  },
+  {
+   "id": "past-modals-35",
+   "type": "fill",
+   "q": "I ___ have shouted at the children. I feel terrible about it now.",
+   "answer": [
+    "shouldn't",
+    "should not",
+    "oughtn't to",
+    "ought not to"
+   ],
+   "why": "Жаль про зроблене — *shouldn't have* + третя форма: *I shouldn't have shouted.*"
+  },
+  {
+   "id": "past-modals-36",
+   "type": "order",
+   "words": [
+    "You",
+    "might",
+    "have",
+    "told",
+    "me",
+    "earlier"
+   ],
+   "answer": [
+    "You might have told me earlier"
+   ],
+   "why": "Докір: *might have* + третя форма — «міг би й сказати»: *You might have told me earlier.*",
+   "hint": "Міг би й сказати мені раніше."
+  },
+  {
+   "id": "past-modals-37",
+   "type": "order",
+   "words": [
+    "They",
+    "should",
+    "have",
+    "arrived",
+    "by",
+    "now"
+   ],
+   "answer": [
+    "They should have arrived by now",
+    "By now they should have arrived"
+   ],
+   "why": "*should have* + третя форма + *by now* — «мали б уже приїхати»: *They should have arrived by now.*",
+   "hint": "Вони мали б уже приїхати."
+  },
+  {
+   "id": "past-modals-38",
+   "type": "order",
+   "words": [
+    "She",
+    "might",
+    "not",
+    "have",
+    "heard",
+    "you"
+   ],
+   "answer": [
+    "She might not have heard you"
+   ],
+   "why": "«Можливо, не…» у минулому — *might not have* + третя форма: *She might not have heard you.*",
+   "hint": "Можливо, вона тебе не почула."
   }
  ]
 }

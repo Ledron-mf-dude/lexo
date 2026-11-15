@@ -24,7 +24,7 @@
     "To finish"
    ],
    "answer": 0,
-   "why": "Дія відбулася раніше за головну — *Having* + третя форма: *Having finished work, she left.*"
+   "why": "Дія відбулася раніше за головну й завершилася — *Having* + третя форма: *Having finished work, she left.* *Finishing* звучало б як одночасна дія; *Finished* — пасив («закінчена»); *To finish* — мета."
   },
   {
    "id": "participle-clauses-3",
@@ -63,7 +63,7 @@
     "to stand"
    ],
    "answer": 0,
-   "why": "Скорочене означальне: *The man (who is) standing there…*"
+   "why": "Скорочене означальне з активним значенням: *The man (who is) standing there…* *stood* і *stand* — особові форми, а присудок у реченні вже є (*is*); *to stand* — мета."
   },
   {
    "id": "participle-clauses-6",
@@ -124,7 +124,7 @@
    "answer": [
     "Feeling"
    ],
-   "why": "Причина й той самий підмет — *Feeling tired, I went to bed.*"
+   "why": "Причина й той самий підмет (*I*) — *-ing*: *Feeling tired, I went to bed.*"
   },
   {
    "id": "participle-clauses-11",
@@ -133,7 +133,7 @@
    "answer": [
     "Having finished"
    ],
-   "why": "Спочатку закінчила, потім надіслала — *Having finished*."
+   "why": "Спочатку закінчила, потім надіслала; перша дія завершена — *Having finished*."
   },
   {
    "id": "participle-clauses-12",
@@ -142,7 +142,7 @@
    "answer": [
     "parked"
    ],
-   "why": "Машину припаркували (пасив) — *parked*."
+   "why": "Машину припаркували (пасивне значення) — V3: *The car parked outside*. *parking* означало б, що машина сама щось паркує."
   },
   {
    "id": "participle-clauses-13",
@@ -151,7 +151,7 @@
    "answer": [
     "leaving"
    ],
-   "why": "Після *before* — *-ing*: *Before leaving*."
+   "why": "Після прийменника *before* — лише *-ing*: *Before leaving, check the windows.*"
   },
   {
    "id": "participle-clauses-14",
@@ -164,7 +164,7 @@
     "Woke"
    ],
    "answer": 0,
-   "why": "Дитину розбудив шум (пасив) — *Woken by the noise*."
+   "why": "Дитину розбудив шум (пасив) — V3: *Woken by the noise*. *Waking* — активне: ніби дитина когось будила; *Having woke* — після *having* потрібна третя форма *woken*; *Woke* — минулий час, не дієприкметник."
   },
   {
    "id": "participle-clauses-15",
@@ -190,7 +190,7 @@
     "Open"
    ],
    "answer": 0,
-   "why": "Одночасна дія — *Opening the door, he found a letter.*"
+   "why": "Дії йдуть одразу одна за одною, підмет той самий — *-ing*: *Opening the door, he found a letter.* *Opened* — пасив: ніби відчинили його самого; *Having open* — потрібна третя форма; *Open* — наказ."
   },
   {
    "id": "participle-clauses-17",
@@ -203,7 +203,7 @@
     "Having losing"
    ],
    "answer": 0,
-   "why": "Загубив раніше, тому не міг увійти — *Having lost his keys*."
+   "why": "Загубив раніше, тому не міг увійти — *Having lost his keys*. *Losing yesterday* — зайве слово і немає значення «раніше»; *Lost* — пасив: «загублений» був би він сам; *Having losing* — після *having* потрібна третя форма."
   },
   {
    "id": "participle-clauses-18",
@@ -220,7 +220,7 @@
     "Having finished dinner we went out",
     "Having finished dinner, we went out"
    ],
-   "why": "*Having finished dinner, we went out.*",
+   "why": "Спершу повечеряли, потім вийшли — *Having* + V3 на початку, після звороту кома: *Having finished dinner, we went out.*",
    "hint": "Повечерявши, ми вийшли."
   },
   {
@@ -240,7 +240,7 @@
    "answer": [
     "The woman standing by the door is my boss"
    ],
-   "why": "*The woman standing by the door…*",
+   "why": "Скорочене означальне після іменника: *The woman (who is) standing by the door is my boss.* Ком немає, бо зворот визначає, про яку жінку мова.",
    "hint": "Жінка, що стоїть біля дверей, — моя начальниця."
   },
   {
@@ -295,7 +295,7 @@
    "answer": [
     "Having finished"
    ],
-   "why": "Раніше за головну дію — *Having finished*."
+   "why": "Дія завершилася раніше за головну (спершу закінчила звіт, потім пішла) — *Having finished*."
   },
   {
    "id": "participle-clauses-24",
@@ -331,6 +331,205 @@
     "asked"
    ],
    "why": "*If asked* = *if you are asked* — пасив без підмета."
+  },
+  {
+   "id": "participle-clauses-27",
+   "type": "choice",
+   "q": "The storm hit the coast, ___ severe flooding.",
+   "options": [
+    "caused",
+    "having cause",
+    "causing",
+    "causes"
+   ],
+   "answer": 2,
+   "why": "Зворот з *-ing* після коми в кінці речення називає наслідок: *…, causing severe flooding* («і спричинив повінь»). *caused* і *causes* — особові форми: два присудки через кому без сполучника; *having cause* — після *having* потрібна третя форма, та й наслідок не може бути раніше за причину."
+  },
+  {
+   "id": "participle-clauses-28",
+   "type": "choice",
+   "q": "___ in Spain for ten years, he speaks fluent Spanish.",
+   "options": [
+    "Lived",
+    "Being lived",
+    "Have lived",
+    "Having lived"
+   ],
+   "answer": 3,
+   "why": "Перша дія тривала довго й передує головній — *Having* + V3: *Having lived in Spain for ten years, …* *Lived* і *Being lived* — пасивні форми, а *live* пасиву тут не має; *Have lived* — особова форма без підмета."
+  },
+  {
+   "id": "participle-clauses-29",
+   "type": "choice",
+   "q": "___ about the delay, the passengers stayed calm. (someone had told them earlier)",
+   "options": [
+    "Having told",
+    "Having been told",
+    "Telling",
+    "Being telling"
+   ],
+   "answer": 1,
+   "why": "Пасажирам повідомили (пасив) і раніше за головну дію — *Having been* + V3: *Having been told about the delay, …* *Having told* і *Telling* — активні: ніби пасажири самі комусь повідомили; *Being telling* — такої форми немає."
+  },
+  {
+   "id": "participle-clauses-30",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Having finished the report, the computer was switched off.",
+    "Having finished the report, she switched off the computer.",
+    "Having finished the report, the office was empty.",
+    "Having finished the report, it was time to go home."
+   ],
+   "answer": 1,
+   "why": "Дію звороту виконує підмет головного речення: звіт закінчила *she*, тож *Having finished the report, she switched off the computer.* В інших варіантах підмети — *the computer*, *the office*, *it*: виходить, ніби звіт закінчили вони («висячий» зворот)."
+  },
+  {
+   "id": "participle-clauses-31",
+   "type": "choice",
+   "q": "People ___ near the airport often complain about the noise.",
+   "options": [
+    "live",
+    "lived",
+    "living",
+    "are living"
+   ],
+   "answer": 2,
+   "why": "Скорочене означальне з активним значенням: *People (who live) living near the airport…* Особові форми *live* і *are living* без *who* дали б два присудки в одному реченні; *lived* як V3 — пасив, а «людей» ніхто не «живе»."
+  },
+  {
+   "id": "participle-clauses-32",
+   "type": "choice",
+   "q": "On ___ at the hotel, we went straight to our room.",
+   "options": [
+    "arrived",
+    "arrive",
+    "having arrive",
+    "arriving"
+   ],
+   "answer": 3,
+   "why": "Після прийменника (*on, after, before, without*) можливе лише *-ing*: *On arriving* — «щойно приїхавши». *arrived* і *arrive* після прийменника не стоять; *having arrive* — після *having* потрібна третя форма."
+  },
+  {
+   "id": "participle-clauses-33",
+   "type": "choice",
+   "q": "The man ___ me yesterday wants to speak to you.",
+   "options": [
+    "who phoned",
+    "phoning",
+    "phoned",
+    "having phoned"
+   ],
+   "answer": 0,
+   "why": "Одноразову завершену дію в минулому зворотом з *-ing* не скорочують — потрібне повне означальне: *The man who phoned me yesterday…* *phoning* означало б дію, що триває; *phoned* як V3 — пасив («якому зателефонували»), але після нього стоїть додаток *me*; *having phoned* після іменника як означення не вживають."
+  },
+  {
+   "id": "participle-clauses-34",
+   "type": "fill",
+   "q": "___ (not / know) his phone number, I couldn't call him.",
+   "answer": [
+    "Not knowing"
+   ],
+   "why": "Причина, той самий підмет (*I*); заперечення — *not* перед дієприкметником: *Not knowing his phone number, …* Дієслова стану (*know*) у таких зворотах теж мають *-ing*."
+  },
+  {
+   "id": "participle-clauses-35",
+   "type": "fill",
+   "q": "Once ___ (open), the jar should be kept in the fridge.",
+   "answer": [
+    "opened"
+   ],
+   "why": "*Once opened* = *once it has been opened*: банку відкривають (пасив), тому V3. Після *once, if, when, unless* підмет і *be* можна пропустити."
+  },
+  {
+   "id": "participle-clauses-36",
+   "type": "fill",
+   "q": "She left the room, ___ (slam) the door behind her.",
+   "answer": [
+    "slamming"
+   ],
+   "why": "Супутня дія того самого підмета в кінці речення — *-ing*: *…, slamming the door behind her*. Зверніть увагу на подвоєння: *slam → slamming*."
+  },
+  {
+   "id": "participle-clauses-37",
+   "type": "fill",
+   "q": "Anyone ___ (want) to take part should sign up by Friday.",
+   "answer": [
+    "wanting"
+   ],
+   "why": "Скорочене означальне: *Anyone (who wants) wanting to take part…* Особова форма *wants* без *who* тут неможлива — у реченні вже є присудок *should sign up*."
+  },
+  {
+   "id": "participle-clauses-38",
+   "type": "fill",
+   "q": "___ (warn) about the storm in advance, the villagers had time to leave.",
+   "answer": [
+    "Having been warned",
+    "Warned"
+   ],
+   "why": "Селян попередили (пасив) раніше за головну дію — *Having been warned*. Коротший варіант *Warned* теж правильний: V3 сам передає пасивне значення."
+  },
+  {
+   "id": "participle-clauses-39",
+   "type": "order",
+   "words": [
+    "Not",
+    "knowing",
+    "the",
+    "way",
+    "I",
+    "asked",
+    "a",
+    "stranger"
+   ],
+   "answer": [
+    "Not knowing the way I asked a stranger",
+    "Not knowing the way, I asked a stranger"
+   ],
+   "why": "Заперечення — *not* перед *-ing*; зворот причини стоїть на початку й відокремлюється комою: *Not knowing the way, I asked a stranger.*",
+   "hint": "Не знаючи дороги, я спитав перехожого."
+  },
+  {
+   "id": "participle-clauses-40",
+   "type": "order",
+   "words": [
+    "While",
+    "waiting",
+    "for",
+    "the",
+    "bus",
+    "I",
+    "read",
+    "the",
+    "news"
+   ],
+   "answer": [
+    "While waiting for the bus I read the news",
+    "While waiting for the bus, I read the news",
+    "I read the news while waiting for the bus"
+   ],
+   "why": "Після *while* підмет і *be* можна пропустити: *While (I was) waiting for the bus, …* Зворот може стояти й у кінці речення.",
+   "hint": "Чекаючи на автобус, я читав новини."
+  },
+  {
+   "id": "participle-clauses-41",
+   "type": "order",
+   "words": [
+    "The",
+    "storm",
+    "hit",
+    "the",
+    "town",
+    "causing",
+    "serious",
+    "damage"
+   ],
+   "answer": [
+    "The storm hit the town causing serious damage",
+    "The storm hit the town, causing serious damage"
+   ],
+   "why": "Наслідок — зворот з *-ing* у кінці речення: *…, causing serious damage*.",
+   "hint": "Буря накрила місто й завдала серйозної шкоди."
   }
  ]
 }

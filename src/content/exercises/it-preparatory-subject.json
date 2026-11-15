@@ -1,0 +1,408 @@
+{
+ "questions": [
+  {
+   "id": "it-preparatory-subject-1",
+   "type": "choice",
+   "q": "Take an umbrella. ___ raining.",
+   "options": [
+    "It's",
+    "Is",
+    "There's",
+    "It"
+   ],
+   "answer": 0,
+   "why": "Погода — підмет *it*: *It's raining.* Без підмета (*Is raining*) англійське речення неможливе; *There's raining* — помилка, бо *there is* вводить іменник; *It raining* — бракує *is*."
+  },
+  {
+   "id": "it-preparatory-subject-2",
+   "type": "choice",
+   "q": "— What time ___? — It's half past seven.",
+   "options": [
+    "is",
+    "is it",
+    "it is",
+    "it"
+   ],
+   "answer": 1,
+   "why": "У питанні дієслово стоїть перед підметом: *What time is it?* Без *it* (*What time is?*) речення без підмета; *What time it is?* — порядок стверджувального речення."
+  },
+  {
+   "id": "it-preparatory-subject-3",
+   "type": "choice",
+   "q": "___ very windy yesterday.",
+   "options": [
+    "It is",
+    "There was",
+    "It was",
+    "Was"
+   ],
+   "answer": 2,
+   "why": "*yesterday* — минуле, погода — *it*: *It was very windy.* *It is* — теперішній час; *There was windy* — після *there was* потрібен іменник; *Was very windy* — без підмета."
+  },
+  {
+   "id": "it-preparatory-subject-4",
+   "type": "choice",
+   "q": "It ___ a lot in Scotland.",
+   "hint": "Про погоду загалом, не зараз.",
+   "options": [
+    "rain",
+    "is rain",
+    "raining",
+    "rains"
+   ],
+   "answer": 3,
+   "why": "Про звичне, загальне — Present Simple: *It rains a lot.* *it* — третя особа однини, тому *-s*. *is rain* і *raining* без *is* неграматичні; *rain* без *-s* не узгоджене з *it*."
+  },
+  {
+   "id": "it-preparatory-subject-5",
+   "type": "choice",
+   "q": "— What day is it today? — ___ Tuesday.",
+   "options": [
+    "It's",
+    "Today is it",
+    "Is",
+    "There's"
+   ],
+   "answer": 0,
+   "why": "Дні тижня — з *it*: *It's Tuesday.* *Is Tuesday* — без підмета; *There's Tuesday* — *there is* не вживають для днів і дат."
+  },
+  {
+   "id": "it-preparatory-subject-6",
+   "type": "choice",
+   "q": "How far ___ to the nearest bus stop?",
+   "options": [
+    "it is",
+    "is it",
+    "is there",
+    "it's"
+   ],
+   "answer": 1,
+   "why": "Відстань — з *it*, а в питанні *is* стоїть перед *it*: *How far is it…?* *it is / it's* — порядок ствердження; *is there* питає про наявність, а не про відстань."
+  },
+  {
+   "id": "it-preparatory-subject-7",
+   "type": "choice",
+   "q": "It's about 3 km ___ my house ___ the river.",
+   "options": [
+    "between … to",
+    "to … from",
+    "from … to",
+    "of … to"
+   ],
+   "answer": 2,
+   "why": "Відстань між двома точками: *It's 3 km from A to B.* *between* поєднується з *and* (*between my house and the river*), а не з *to*."
+  },
+  {
+   "id": "it-preparatory-subject-8",
+   "type": "choice",
+   "q": "It ___ me twenty minutes to walk to work.",
+   "options": [
+    "needs",
+    "has",
+    "spends",
+    "takes"
+   ],
+   "answer": 3,
+   "why": "«Мені потрібно 20 хвилин» — *It takes me 20 minutes to…* *need, have, spend* у цій схемі з *it* не вживаються: *spend* потребує людини як підмета (*I spend 20 minutes walking…*)."
+  },
+  {
+   "id": "it-preparatory-subject-9",
+   "type": "choice",
+   "q": "How long ___ to get to the airport by train?",
+   "options": [
+    "does it take",
+    "it takes",
+    "takes it",
+    "is it take"
+   ],
+   "answer": 0,
+   "why": "Питання в Present Simple будуємо з *does*: *How long does it take…?* *it takes* — порядок ствердження; *takes it* і *is it take* — неграматичні."
+  },
+  {
+   "id": "it-preparatory-subject-10",
+   "type": "choice",
+   "q": "It ___ us three hours to drive there last weekend.",
+   "options": [
+    "takes",
+    "took",
+    "was taking",
+    "has taken"
+   ],
+   "answer": 1,
+   "why": "*last weekend* — завершене минуле, тому *It took us three hours.* *takes* — теперішній; *has taken* не поєднується з *last weekend*; *was taking* описував би процес, а не тривалість усієї поїздки."
+  },
+  {
+   "id": "it-preparatory-subject-11",
+   "type": "choice",
+   "q": "It's important ___ enough sleep.",
+   "options": [
+    "get",
+    "getting",
+    "to get",
+    "for get"
+   ],
+   "answer": 2,
+   "why": "Схема *It's* + прикметник + *to* + дієслово: *It's important to get enough sleep.* Без *to* (*important get*) неграматично; *for* ставимо перед особою (*for children to get…*), а не перед дієсловом."
+  },
+  {
+   "id": "it-preparatory-subject-12",
+   "type": "choice",
+   "q": "It's difficult ___ me to understand him when he speaks fast.",
+   "options": [
+    "to",
+    "at",
+    "of",
+    "for"
+   ],
+   "answer": 3,
+   "why": "Особу, якій важко, вводимо через *for*: *It's difficult for me to understand…* *to me* перед інфінітивом тут не вживають; *of* і *at* не підходять."
+  },
+  {
+   "id": "it-preparatory-subject-13",
+   "type": "choice",
+   "q": "— Who's there? — ___ me, Dad. Open the door!",
+   "options": [
+    "It's",
+    "This is",
+    "I'm",
+    "There's"
+   ],
+   "answer": 0,
+   "why": "Коли людину не видно (за дверима, по телефону), кажемо *It's me.* *I'm me* не має сенсу; *This is me* за дверима так не кажуть; *There's me* — не відповідь на *Who's there?*"
+  },
+  {
+   "id": "it-preparatory-subject-14",
+   "type": "choice",
+   "q": "Look at this photo. It's my sister. ___ lives in Canada.",
+   "options": [
+    "It",
+    "She",
+    "There",
+    "Her"
+   ],
+   "answer": 1,
+   "why": "Спершу *It's my sister* (кажемо, хто на фото), а далі про неї вже *She*: *She lives in Canada.* *It lives* про людину не кажуть; *Her* — форма додатка, не підмета."
+  },
+  {
+   "id": "it-preparatory-subject-15",
+   "type": "choice",
+   "q": "___ a lot of snow in the garden this morning.",
+   "options": [
+    "It was",
+    "It snowed",
+    "There was",
+    "Was"
+   ],
+   "answer": 2,
+   "why": "Сніг тут — річ, яка є в саду: *There was a lot of snow.* *It was a lot of snow* — помилка (нову річ вводить *there*). *It snowed* — дієслово, після нього не може йти *a lot of snow* як підмет."
+  },
+  {
+   "id": "it-preparatory-subject-16",
+   "type": "choice",
+   "q": "It's a pity ___ you can't come to the party.",
+   "options": [
+    "to",
+    "what",
+    "for",
+    "that"
+   ],
+   "answer": 3,
+   "why": "Після *It's a pity* повне речення вводиться через *that*: *It's a pity that you can't come.* *to* стоїть перед дієсловом без підмета (*It's a pity to miss it*); *what* тут неграматичне."
+  },
+  {
+   "id": "it-preparatory-subject-17",
+   "type": "choice",
+   "q": "Is ___ possible to pay by card here?",
+   "options": [
+    "it",
+    "there",
+    "this",
+    "—"
+   ],
+   "answer": 0,
+   "why": "Питання до схеми *It's possible to…*: *Is it possible to pay by card?* Без підмета (*Is possible…*) неможливо; *there* потребувало б іменника (*Is there a card machine?*)."
+  },
+  {
+   "id": "it-preparatory-subject-18",
+   "type": "fill",
+   "q": "___ is cold in this room. Can you close the window?",
+   "answer": [
+    "It"
+   ],
+   "why": "Температура — з формальним підметом *It*: *It is cold in this room.* Калька *In this room is cold* — помилка."
+  },
+  {
+   "id": "it-preparatory-subject-19",
+   "type": "fill",
+   "q": "It ___ snowing now, so the children are playing outside.",
+   "answer": [
+    "is",
+    "'s"
+   ],
+   "why": "Процес зараз (*now*) — Present Continuous: *It is snowing.*"
+  },
+  {
+   "id": "it-preparatory-subject-20",
+   "type": "fill",
+   "q": "It ___ rain much here in summer.",
+   "hint": "Заперечення, про погоду загалом.",
+   "answer": [
+    "doesn't",
+    "does not"
+   ],
+   "why": "Загальна правда — Present Simple; заперечення для *it* — *doesn't* + базова форма: *It doesn't rain much.*"
+  },
+  {
+   "id": "it-preparatory-subject-21",
+   "type": "fill",
+   "q": "How long did it ___ you to finish the project?",
+   "answer": [
+    "take"
+   ],
+   "why": "Після *did* — базова форма: *How long did it take you…?* Не *took*, бо минулий час уже показує *did*."
+  },
+  {
+   "id": "it-preparatory-subject-22",
+   "type": "fill",
+   "q": "It ___ nice to see you yesterday!",
+   "answer": [
+    "was"
+   ],
+   "why": "*yesterday* — минуле: *It was nice to see you.* Схема *It* + *be* + прикметник + *to*."
+  },
+  {
+   "id": "it-preparatory-subject-23",
+   "type": "fill",
+   "q": "It's ten o'clock. It's time ___ go to bed.",
+   "answer": [
+    "to"
+   ],
+   "why": "*It's time to* + дієслово — «пора щось робити»: *It's time to go to bed.*"
+  },
+  {
+   "id": "it-preparatory-subject-24",
+   "type": "fill",
+   "q": "It's 600 km from Kyiv ___ Odesa.",
+   "answer": [
+    "to"
+   ],
+   "why": "Відстань *from A to B*: *It's 600 km from Kyiv to Odesa.*"
+  },
+  {
+   "id": "it-preparatory-subject-25",
+   "type": "fill",
+   "q": "— Is it far? — No, it ___. It's just round the corner.",
+   "answer": [
+    "isn't",
+    "is not",
+    "'s not"
+   ],
+   "why": "Коротка заперечна відповідь повторює *it* і дієслово: *No, it isn't.* Друга частина (*just round the corner*) показує, що недалеко."
+  },
+  {
+   "id": "it-preparatory-subject-26",
+   "type": "order",
+   "words": [
+    "It's",
+    "very",
+    "hot",
+    "today"
+   ],
+   "answer": [
+    "It's very hot today",
+    "Today it's very hot"
+   ],
+   "hint": "Сьогодні дуже спекотно.",
+   "why": "Погода: *It's* + прикметник. Слово часу можна поставити в кінці або на початку: *Today it's very hot.*"
+  },
+  {
+   "id": "it-preparatory-subject-27",
+   "type": "order",
+   "words": [
+    "What",
+    "time",
+    "is",
+    "it",
+    "now"
+   ],
+   "answer": [
+    "What time is it now"
+   ],
+   "hint": "Котра зараз година?",
+   "why": "Питання: *What time* + *is* + *it*. Підмет *it* обов'язковий."
+  },
+  {
+   "id": "it-preparatory-subject-28",
+   "type": "order",
+   "words": [
+    "It",
+    "takes",
+    "me",
+    "an",
+    "hour",
+    "to",
+    "get",
+    "to",
+    "work"
+   ],
+   "answer": [
+    "It takes me an hour to get to work"
+   ],
+   "hint": "Мені потрібна година, щоб дістатися на роботу.",
+   "why": "*It takes* + хто (*me*) + час + *to* + дієслово."
+  },
+  {
+   "id": "it-preparatory-subject-29",
+   "type": "order",
+   "words": [
+    "How",
+    "long",
+    "does",
+    "it",
+    "take",
+    "to",
+    "cook",
+    "rice"
+   ],
+   "answer": [
+    "How long does it take to cook rice"
+   ],
+   "hint": "Скільки часу вариться рис?",
+   "why": "*How long* + *does* + *it* + *take* + *to* + дієслово. *does* стоїть перед *it*."
+  },
+  {
+   "id": "it-preparatory-subject-30",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "easy",
+    "to",
+    "make",
+    "pancakes"
+   ],
+   "answer": [
+    "It is easy to make pancakes"
+   ],
+   "hint": "Млинці легко приготувати.",
+   "why": "Оцінка дії: *It is* + прикметник + *to* + дієслово; саму дію ставимо в кінець."
+  },
+  {
+   "id": "it-preparatory-subject-31",
+   "type": "order",
+   "words": [
+    "Is",
+    "it",
+    "going",
+    "to",
+    "rain",
+    "tomorrow"
+   ],
+   "answer": [
+    "Is it going to rain tomorrow"
+   ],
+   "hint": "Завтра буде дощ?",
+   "why": "Питання з *be going to*: *Is it going to rain?* *is* стоїть перед *it*."
+  }
+ ]
+}

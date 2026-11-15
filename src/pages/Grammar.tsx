@@ -5,7 +5,7 @@ import GrammarHub from '../components/GrammarHub'
 import SelectMenu from '../components/SelectMenu'
 import { exerciseIds } from '../lib/exercises'
 import { allMistakes, useExerciseLog } from '../lib/exerciseLog'
-import { LEVELS, SHORTS, articles, categories, levelCounts, loadTextSearch, searchArticles, startLevel, textSearchReady, type Article, type Hit, type Level } from '../lib/grammar'
+import { LEVELS, SHORTS, articles, categories, courseStep, levelCounts, loadTextSearch, searchArticles, startLevel, textSearchReady, type Article, type Hit, type Level } from '../lib/grammar'
 import { buildRoute, loadPlacement, topicProgress, topicStatus } from '../lib/learningPath'
 import { ARTICLE, count } from '../lib/plural'
 import { useTitle } from '../lib/useTitle'
@@ -117,6 +117,8 @@ export default function Grammar() {
     if (view === 'level') {
       const rank = (l: string) => (l === studyLevel ? -1 : l === SHORTS ? LEVELS.length : LEVELS.indexOf(l as Level))
       entries.sort((a, b) => rank(a[0]) - rank(b[0]))
+      // Without a search query a level lists its topics in the course order (search results keep their ranking).
+      if (!q.trim()) for (const [, hits] of entries) hits.sort((x, y) => courseStep(x.article.slug) - courseStep(y.article.slug))
     }
     return entries
   })()

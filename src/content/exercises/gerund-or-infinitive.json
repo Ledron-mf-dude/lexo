@@ -24,7 +24,7 @@
     "helped"
    ],
    "answer": 1,
-   "why": "Після *refuse* — *to* + дієслово: *He refused to help me.*"
+   "why": "Після *refuse* — *to* + дієслово: *He refused to help me.* Дієслова згоди й відмови (*agree, refuse, promise, offer*) беруть інфінітив, тому *helping* не підходить."
   },
   {
    "id": "gerund-or-infinitive-3",
@@ -81,7 +81,7 @@
    "answer": [
     "to wait"
    ],
-   "why": "*tell* + особа + *to* + дієслово: *She told me to wait outside.*"
+   "why": "*tell* + особа + *to* + дієслово: *She told me to wait outside.* Так передають прохання чи наказ; без *to* або з *-ing* після *told me* — помилка."
   },
   {
    "id": "gerund-or-infinitive-8",
@@ -131,7 +131,7 @@
    "answer": [
     "to buy"
    ],
-   "why": "*afford* + *to*: *We can't afford to buy a new car.*"
+   "why": "*afford* + *to*: *We can't afford to buy a new car* — «не можемо собі дозволити купити». Після *afford* форма *-ing* не вживається."
   },
   {
    "id": "gerund-or-infinitive-12",
@@ -140,7 +140,7 @@
    "answer": [
     "to call"
    ],
-   "why": "*promise* + *to*: *She promised to call me.*"
+   "why": "*promise* + *to*: *She promised to call me.* Обіцяють те, що ще попереду, тому інфінітив."
   },
   {
    "id": "gerund-or-infinitive-13",
@@ -168,7 +168,7 @@
    "answer": [
     "to finish"
    ],
-   "why": "*manage* + *to* — вдатися: *He managed to finish on time.*"
+   "why": "*manage* + *to* — «вдатися, змогти»: *He managed to finish on time.* Форма *-ing* після *manage* неможлива."
   },
   {
    "id": "gerund-or-infinitive-16",
@@ -207,7 +207,7 @@
     "to meeting"
    ],
    "answer": 0,
-   "why": "*agree* + *to*: *We agreed to meet at 6.*"
+   "why": "*agree* + *to*: *We agreed to meet at 6.* Після дієслів згоди й рішень — інфінітив; *meeting* тут помилка."
   },
   {
    "id": "gerund-or-infinitive-19",
@@ -236,7 +236,7 @@
    "answer": [
     "I decided to stay at home"
    ],
-   "why": "*decide* + *to*: *decided to stay*.",
+   "why": "*decide* + *to*: *I decided to stay at home.* Рішення стосується майбутньої дії, тому інфінітив.",
    "hint": "Я вирішив залишитися вдома."
   },
   {
@@ -270,9 +270,10 @@
     "bread"
    ],
    "answer": [
-    "Please remember to buy some bread"
+    "Please remember to buy some bread",
+    "Remember to buy some bread please"
    ],
-   "why": "*remember to* — не забудь зробити.",
+   "why": "*remember to* — не забути зробити (дія ще попереду): *Please remember to buy some bread.* *remember buying* означало б «пам'ятаю, що купив».",
    "hint": "Будь ласка, не забудь купити хліба."
   },
   {
@@ -286,7 +287,7 @@
     "used"
    ],
    "answer": 1,
-   "why": "Після питального слова — *to* + дієслово: *how to use this machine*."
+   "why": "Після питального слова (*how, what, where*) — *to* + дієслово: *how to use this machine* — «як користуватися». Ні *using*, ні голе *use* після *how* тут не стоять."
   },
   {
    "id": "gerund-or-infinitive-24",
@@ -312,7 +313,7 @@
     "for get"
    ],
    "answer": 1,
-   "why": "*It takes* + час + *to* + дієслово: *It takes an hour to get there.*"
+   "why": "*It takes* + час + *to* + дієслово: *It takes an hour to get there.* Після цієї конструкції *-ing* не вживають, а *for get* — калька з «для»."
   },
   {
    "id": "gerund-or-infinitive-26",
@@ -334,7 +335,136 @@
    "answer": [
     "to upset"
    ],
-   "why": "*mean* + *to* — мати намір: *I didn't mean to upset you.*"
+   "why": "*mean* + *to* — мати намір: *I didn't mean to upset you* — «я не хотів тебе засмутити». *mean* + *-ing* має інше значення: «означати, тягти за собою»."
+  },
+  {
+   "id": "gerund-or-infinitive-28",
+   "type": "choice",
+   "q": "We decided ___ to the party because we were too tired.",
+   "options": [
+    "not going",
+    "to not going",
+    "not to go",
+    "don't go"
+   ],
+   "answer": 2,
+   "why": "Після *decide* — інфінітив, а його заперечення — *not* перед *to*: *decided not to go* — «вирішили не йти». *not going* не підходить, бо *decide* не бере *-ing*."
+  },
+  {
+   "id": "gerund-or-infinitive-29",
+   "type": "choice",
+   "q": "I want ___ with us tonight.",
+   "options": [
+    "that you stay",
+    "you stay",
+    "you staying",
+    "you to stay"
+   ],
+   "answer": 3,
+   "why": "*want* + особа + *to* + дієслово: *I want you to stay.* Українське «хочу, щоб ти залишився» не перекладають через *that*: після *want* підрядного речення не буває."
+  },
+  {
+   "id": "gerund-or-infinitive-30",
+   "type": "choice",
+   "q": "They don't allow ___ in the museum.",
+   "options": [
+    "taking photos",
+    "to take photos",
+    "take photos",
+    "taken photos"
+   ],
+   "answer": 0,
+   "why": "Після *allow* без особи — *-ing*: *They don't allow taking photos.* Інфінітив потрібен лише тоді, коли особу названо: *They don't allow visitors to take photos.*"
+  },
+  {
+   "id": "gerund-or-infinitive-31",
+   "type": "choice",
+   "q": "Look at the sky — it's starting ___.",
+   "options": [
+    "raining",
+    "to rain",
+    "rain",
+    "rained"
+   ],
+   "answer": 1,
+   "why": "Після *start* можливі обидві форми, але коли саме *start* стоїть у Continuous, дві форми *-ing* поспіль не ставлять: *it's starting to rain*, а не *starting raining*."
+  },
+  {
+   "id": "gerund-or-infinitive-32",
+   "type": "choice",
+   "q": "I was afraid ___ him the question, so I kept quiet.",
+   "options": [
+    "of ask",
+    "asking",
+    "to ask",
+    "ask"
+   ],
+   "answer": 2,
+   "why": "*be afraid to do* — не наважуватися щось зробити: *I was afraid to ask.* Форма *-ing* можлива лише з прийменником (*afraid of asking*), а *of ask* — помилка, бо після прийменника потрібне *-ing*."
+  },
+  {
+   "id": "gerund-or-infinitive-33",
+   "type": "fill",
+   "q": "She pretended ___ (be) asleep when I came in.",
+   "answer": [
+    "to be"
+   ],
+   "why": "Після *pretend* — *to* + дієслово: *pretended to be asleep* — «вдала, що спить». *pretend* належить до дієслів, які беруть лише інфінітив."
+  },
+  {
+   "id": "gerund-or-infinitive-34",
+   "type": "fill",
+   "q": "My sister helped me ___ (carry) the boxes upstairs.",
+   "answer": [
+    "carry",
+    "to carry"
+   ],
+   "why": "Після *help* + особа інфінітив буває і без *to*, і з *to*: *helped me carry* / *helped me to carry* — обидва варіанти правильні. Форма *-ing* після *help* неможлива."
+  },
+  {
+   "id": "gerund-or-infinitive-35",
+   "type": "fill",
+   "q": "I can't wait ___ (see) you next week!",
+   "answer": [
+    "to see"
+   ],
+   "why": "*can't wait* + *to* + дієслово — «не можу дочекатися»: *I can't wait to see you.* Дія ще попереду, тому інфінітив."
+  },
+  {
+   "id": "gerund-or-infinitive-36",
+   "type": "order",
+   "words": [
+    "She",
+    "promised",
+    "not",
+    "to",
+    "tell",
+    "anyone"
+   ],
+   "answer": [
+    "She promised not to tell anyone"
+   ],
+   "why": "*promise* + *to*, заперечення — *not* перед *to*: *promised not to tell* — «пообіцяла не казати». *didn't promise to tell* означало б «не обіцяла казати».",
+   "hint": "Вона пообіцяла нікому не казати."
+  },
+  {
+   "id": "gerund-or-infinitive-37",
+   "type": "order",
+   "words": [
+    "He",
+    "went",
+    "on",
+    "to",
+    "become",
+    "a",
+    "famous",
+    "doctor"
+   ],
+   "answer": [
+    "He went on to become a famous doctor"
+   ],
+   "why": "*go on* + *to* — перейти до наступного етапу: *went on to become a doctor* — «згодом став лікарем». *went on becoming* означало б «продовжував ставати».",
+   "hint": "Згодом він став відомим лікарем."
   }
  ]
 }

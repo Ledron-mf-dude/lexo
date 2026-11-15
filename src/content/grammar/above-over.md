@@ -15,6 +15,8 @@ tags: [above, over, над, вище, понад, більше ніж, above ave
 - **Більше ніж** із числами, віком, кількістю: *It costs **over** £100.* / *You must be **over** 18.*
 - **Протягом**: *We talked about it **over** dinner.* / *What did you do **over** the weekend?*
 - **По всій поверхні**: *There were toys **all over** the floor.*
+- **Засіб зв'язку**: *We spoke **over** the phone.*
+- **Закінчилося** (*be over*): *The lesson is **over**.*
 
 ## Above: вище за рівнем
 
@@ -27,12 +29,14 @@ tags: [above, over, над, вище, понад, більше ніж, above ave
 
 Просто «над», без руху й покриття — обидва: *The picture hangs **above / over** the fireplace.* З числами без шкали — переважно *over*: *over 50 people*; зі шкалою температури, рівня, оцінки — *above*: *30 degrees **above** zero*, *marks **above** 80%*.
 
+Протилежності: *above* ↔ *below*, *over* ↔ *under*.
+
 ## Як вибрати
 
 1. Щось накриває або перетинає — *over*: *a bridge over the river, jump over*.
 2. Рівень на шкалі (температура, середнє, море) або ранг — *above*.
 3. «Більше ніж» про кількість людей, гроші, вік — *over*: *over 30 people, over 18*.
-4. «Протягом» (*over the summer*) і «по всьому» (*all over*) — тільки *over*.
+4. «Протягом» (*over the summer*), «по всьому» (*all over*), «по телефону» (*over the phone*), «закінчилося» (*be over*) — тільки *over*.
 5. «Вище в тексті» — *above*: *see above*.
 
 ## Пастки перекладу
@@ -49,4 +53,5 @@ tags: [above, over, над, вище, понад, більше ніж, above ave
 - ✗ *We walked above the bridge to the old town.* → ✓ *We walked **over** the bridge to the old town.*
 - ✗ *Her results are over the average.* → ✓ *Her results are **above average**.*
 - ✗ *There were papers above all the floor.* → ✓ *There were papers **all over** the floor.*
-- ✗ *The plane flew above the mountains and landed on the other side.* → ✓ *The plane flew **over** the mountains and landed on the other side.*
+- ✗ *The cat jumped above the fence and ran away.* → ✓ *The cat jumped **over** the fence and ran away.*
+- ✗ *Above two hundred people came to the wedding.* → ✓ ***Over** two hundred people came to the wedding.* / ***More than** two hundred people came to the wedding.*

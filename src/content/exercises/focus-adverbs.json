@@ -181,7 +181,7 @@
    "answer": [
     "only"
    ],
-   "why": "*only just* — щойно."
+   "why": "*only just* + Present Perfect — «щойно, ледь-ледь»: *I've only just arrived.*"
   },
   {
    "id": "focus-adverbs-16",
@@ -208,7 +208,8 @@
    "answer": [
     "Money alone will not make you happy"
    ],
-   "why": "*alone* після іменника — «сам по собі»."
+   "why": "*alone* після іменника — «сам по собі».",
+   "hint": "Самі гроші не зроблять тебе щасливим."
   },
   {
    "id": "focus-adverbs-18",
@@ -225,7 +226,156 @@
    "answer": [
     "He did not even say thank you"
    ],
-   "why": "*even* — між допоміжним і дієсловом."
+   "why": "*even* — між допоміжним і дієсловом.",
+   "hint": "Він навіть не подякував."
+  },
+  {
+   "id": "focus-adverbs-19",
+   "type": "choice",
+   "q": "Only after the guests had left ___ how tired she was.",
+   "options": [
+    "she realised",
+    "did she realise",
+    "she did realise",
+    "realised she"
+   ],
+   "answer": 1,
+   "why": "*Only after* + підрядне на початку речення вимагає інверсії в головному: *did she realise*. Прямий порядок (*she realised*) після такого початку — помилка."
+  },
+  {
+   "id": "focus-adverbs-20",
+   "type": "choice",
+   "q": "Not only ___ late, but he also forgot the tickets.",
+   "options": [
+    "he was",
+    "he did be",
+    "was he",
+    "did he was"
+   ],
+   "answer": 2,
+   "why": "*Not only* на початку речення — інверсія: *was he late*. З дієсловом *be* допоміжне *did* не потрібне."
+  },
+  {
+   "id": "focus-adverbs-21",
+   "type": "choice",
+   "q": "We rushed to the station, ___ that the train had been cancelled.",
+   "options": [
+    "only for finding",
+    "only finding",
+    "only find",
+    "only to find"
+   ],
+   "answer": 3,
+   "why": "*only to* + інфінітив — неприємна несподіванка після дії: *only to find*. Інші форми в цьому звороті неграматичні."
+  },
+  {
+   "id": "focus-adverbs-22",
+   "type": "choice",
+   "q": "If you need anything, call me. I'd be ___ glad to help.",
+   "options": [
+    "only very",
+    "only too",
+    "merely too",
+    "just only"
+   ],
+   "answer": 1,
+   "why": "*only too* + прикметник — «дуже, з радістю»: *only too glad to help*. *only very* не вживають, а *merely too* означало б «просто занадто»."
+  },
+  {
+   "id": "focus-adverbs-23",
+   "type": "choice",
+   "q": "The ___ thought of flying makes me nervous.",
+   "options": [
+    "merely",
+    "only just",
+    "mere",
+    "simply"
+   ],
+   "answer": 2,
+   "why": "Перед іменником стоїть прикметник *mere*: *the mere thought* — «сама лише думка». *merely* і *simply* — прислівники, а *only just* — «ледь»."
+  },
+  {
+   "id": "focus-adverbs-24",
+   "type": "choice",
+   "q": "I'll go for a walk ___ it rains. I love walking in the rain.",
+   "options": [
+    "even so",
+    "even",
+    "only if",
+    "even if"
+   ],
+   "answer": 3,
+   "why": "*even if* — «навіть якщо» (умова, яка нічого не змінить). *even* саме не є сполучником; *even so* стоїть між реченнями; *only if* означало б «лише за умови дощу»."
+  },
+  {
+   "id": "focus-adverbs-25",
+   "type": "choice",
+   "q": "The audience was ___ students, with a few teachers.",
+   "options": [
+    "main",
+    "mainly",
+    "alone",
+    "even"
+   ],
+   "answer": 1,
+   "why": "*mainly* — «переважно»: більшість студенти, але є й учителі. *main* — прикметник; *alone* означало б «лише студенти», що суперечить кінцю речення."
+  },
+  {
+   "id": "focus-adverbs-26",
+   "type": "fill",
+   "q": "Only then ___ I understand what she meant. (do у минулому)",
+   "answer": [
+    "did"
+   ],
+   "why": "Після *Only then* на початку — інверсія з допоміжним: *Only then did I understand*."
+  },
+  {
+   "id": "focus-adverbs-27",
+   "type": "fill",
+   "q": "Everyone was invited, ___ the cleaners. (навіть)",
+   "answer": [
+    "even"
+   ],
+   "why": "*even* стоїть перед словом, яке підкреслюємо: *even the cleaners* — «навіть прибиральники»."
+  },
+  {
+   "id": "focus-adverbs-28",
+   "type": "fill",
+   "q": "It's not a problem. It's ___ a question of time.",
+   "answer": [
+    "simply",
+    "merely",
+    "just",
+    "only"
+   ],
+   "why": "«Просто, лише» перед іменниковою групою — *simply / merely / just / only a question of time*."
+  },
+  {
+   "id": "focus-adverbs-29",
+   "type": "fill",
+   "q": "I like all fruit, ___ strawberries. (особливо)",
+   "answer": [
+    "especially",
+    "particularly"
+   ],
+   "why": "«Особливо» перед словом, яке виділяємо, — *especially / particularly strawberries*. *specially* означає «спеціально, навмисно»."
+  },
+  {
+   "id": "focus-adverbs-30",
+   "type": "order",
+   "words": [
+    "Only",
+    "one",
+    "student",
+    "passed",
+    "the",
+    "exam"
+   ],
+   "answer": [
+    "Only one student passed the exam"
+   ],
+   "why": "*only* стоїть перед словом, яке обмежує: *Only one student* — «лише один студент».",
+   "hint": "Лише один студент склав іспит."
   }
  ]
 }

@@ -1,0 +1,429 @@
+{
+ "questions": [
+  {
+   "id": "relative-pronouns-basics-1",
+   "type": "choice",
+   "q": "I have a friend ___ lives in Canada.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": 1,
+   "why": "*a friend* — людина, тому *who* (або *that*). *which* — лише про речі й тварин; *where* — про місце; *whose* означає «чий» і потребує іменника після себе."
+  },
+  {
+   "id": "relative-pronouns-basics-2",
+   "type": "choice",
+   "q": "This is the bus ___ goes to the airport.",
+   "options": [
+    "who",
+    "where",
+    "which",
+    "whose"
+   ],
+   "answer": 2,
+   "why": "*the bus* — річ, тому *which* (або *that*). *who* — про людей; після *where* потрібен підмет (*where we wait*), а тут одразу дієслово *goes*; *whose* — «чий»."
+  },
+  {
+   "id": "relative-pronouns-basics-3",
+   "type": "choice",
+   "q": "That's the shop ___ I buy my bread.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "where"
+   ],
+   "answer": 3,
+   "why": "Кажемо, що відбувається в цьому місці (я купую там хліб) — *where*. З *which* потрібен був би прийменник (*the shop which I buy my bread in*); *who* — про людей; *whose* — «чий»."
+  },
+  {
+   "id": "relative-pronouns-basics-4",
+   "type": "choice",
+   "q": "I know a girl ___ mother is a famous singer.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": 0,
+   "why": "«Мама якої» — *whose* + іменник: *a girl whose mother…* *who mother* неграматично (*who* не показує належності); *which* — про речі; *where* — про місце."
+  },
+  {
+   "id": "relative-pronouns-basics-5",
+   "type": "choice",
+   "q": "A baker is a person ___ makes bread.",
+   "options": [
+    "which",
+    "where",
+    "whose",
+    "who"
+   ],
+   "answer": 3,
+   "why": "*a person* — людина, тому *who* (або *that*). *which* — про речі; *where* — про місце; після *whose* мав би йти іменник."
+  },
+  {
+   "id": "relative-pronouns-basics-6",
+   "type": "choice",
+   "q": "The film ___ we saw yesterday was great.",
+   "options": [
+    "who",
+    "that",
+    "where",
+    "whose"
+   ],
+   "answer": 1,
+   "why": "*the film* — річ: *that* (або *which*, або без слова, бо далі йде підмет *we*). *who* — про людей; *where* — про місце, а фільм ми бачили, а не були в ньому; *whose* — «чий»."
+  },
+  {
+   "id": "relative-pronouns-basics-7",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The man who he lives here is a doctor.",
+    "The man lives here is a doctor.",
+    "The man who lives here is a doctor.",
+    "The man which lives here is a doctor."
+   ],
+   "answer": 2,
+   "why": "*who* замінює *he*, тому другий займенник зайвий (*who he lives* — помилка). Пропустити *who* не можна: після нього одразу дієслово *lives*. *which* — не про людей."
+  },
+  {
+   "id": "relative-pronouns-basics-8",
+   "type": "choice",
+   "q": "In which sentence can you leave out 'that'?",
+   "options": [
+    "The dog that bit me was black.",
+    "The shoes that I bought are too small.",
+    "The train that leaves at six is fast.",
+    "The woman that works here is my aunt."
+   ],
+   "answer": 1,
+   "why": "У *The shoes that I bought…* після *that* іде новий підмет *I*, тому слово можна пропустити: *The shoes I bought…* В інших реченнях після *that* одразу дієслово (*bit, leaves, works*) — там воно обов'язкове."
+  },
+  {
+   "id": "relative-pronouns-basics-9",
+   "type": "choice",
+   "q": "A library is a place ___ you can borrow books.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": 2,
+   "why": "Місце, де щось роблять, — *where*. *which* без прийменника тут не підходить (книжки беруть *from* a library); *who* — про людей; *whose* — «чий»."
+  },
+  {
+   "id": "relative-pronouns-basics-10",
+   "type": "choice",
+   "q": "I like people ___ smile a lot.",
+   "options": [
+    "which",
+    "whose",
+    "where",
+    "who"
+   ],
+   "answer": 3,
+   "why": "*people* — люди, тому *who* (або *that*). *which* — про речі; після *whose* мав би бути іменник; *where* — про місце."
+  },
+  {
+   "id": "relative-pronouns-basics-11",
+   "type": "choice",
+   "q": "The girls who ___ in my class are very friendly.",
+   "options": [
+    "is",
+    "are",
+    "be",
+    "am"
+   ],
+   "answer": 1,
+   "why": "*who* не змінюється, але дієслово після нього узгоджується з іменником: *the girls* — множина, тому *are*. *is* — для однини (*the girl who is…*)."
+  },
+  {
+   "id": "relative-pronouns-basics-12",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "The book I'm reading is very long.",
+    "The book what I'm reading is very long.",
+    "The book who I'm reading is very long.",
+    "The book I'm reading it is very long."
+   ],
+   "answer": 0,
+   "why": "Після слова йде підмет *I*, тому *that / which* можна пропустити: *The book I'm reading…* *what* не стоїть після іменника; *who* — про людей; *it* зайве, бо книжку вже названо."
+  },
+  {
+   "id": "relative-pronouns-basics-13",
+   "type": "choice",
+   "q": "That's the boy ___ bike was stolen.",
+   "options": [
+    "who's",
+    "who",
+    "whose",
+    "which"
+   ],
+   "answer": 2,
+   "why": "«Велосипед якого» — *whose* + іменник. *who's* звучить так само, але означає *who is*; *who bike* неграматично; *which* — про речі, а велосипед належить хлопцеві."
+  },
+  {
+   "id": "relative-pronouns-basics-14",
+   "type": "choice",
+   "q": "Brighton is a town ___ has a famous beach.",
+   "options": [
+    "where",
+    "who",
+    "whose",
+    "that"
+   ],
+   "answer": 3,
+   "why": "Місто тут саме «має» пляж: після пропуску одразу дієслово *has*, тож потрібен підмет — *that* (або *which*). *where* підметом не буває (*a town where you can swim*); *who* — про людей; після *whose* потрібен іменник."
+  },
+  {
+   "id": "relative-pronouns-basics-15",
+   "type": "choice",
+   "q": "This is the photo ___ I took on holiday.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "where"
+   ],
+   "answer": 0,
+   "why": "*the photo* — річ: *which* (або *that*, або без слова). *who* — про людей; *whose* — «чий»; *where* — про місце, а фото — це те, що я зробив."
+  },
+  {
+   "id": "relative-pronouns-basics-16",
+   "type": "choice",
+   "q": "The man ___ at the door is my uncle.",
+   "options": [
+    "you saw",
+    "who you saw him",
+    "which you saw",
+    "what you saw"
+   ],
+   "answer": 0,
+   "why": "Після іменника йде новий підмет *you*, тому відносне слово можна пропустити: *The man you saw…* У *who you saw him* зайве *him*; *which* — не про людей; *what* не стоїть після іменника."
+  },
+  {
+   "id": "relative-pronouns-basics-17",
+   "type": "fill",
+   "q": "A waiter is a person ___ brings your food in a restaurant.",
+   "answer": [
+    "who",
+    "that"
+   ],
+   "why": "Про людину — *who* або *that*. Пропустити не можна: після слова одразу дієслово *brings*."
+  },
+  {
+   "id": "relative-pronouns-basics-18",
+   "type": "fill",
+   "q": "I've lost the keys ___ were on the table.",
+   "answer": [
+    "that",
+    "which"
+   ],
+   "why": "Про речі — *that* або *which*. Після слова одразу дієслово *were*, тому пропустити його не можна."
+  },
+  {
+   "id": "relative-pronouns-basics-19",
+   "type": "fill",
+   "q": "This is the park ___ we play football every Sunday.",
+   "answer": [
+    "where",
+    "in which"
+   ],
+   "why": "Місце, де щось відбувається, — *where* (формально *in which*). Слово *there* в кінці вже не потрібне."
+  },
+  {
+   "id": "relative-pronouns-basics-20",
+   "type": "fill",
+   "q": "She's the woman ___ son is in my class.",
+   "answer": [
+    "whose"
+   ],
+   "why": "«Син якої» — *whose* + іменник без *her*: *the woman whose son…*"
+  },
+  {
+   "id": "relative-pronouns-basics-21",
+   "type": "fill",
+   "q": "The jacket ___ I'm wearing is new.",
+   "answer": [
+    "that",
+    "which",
+    "-"
+   ],
+   "why": "Про річ — *that / which*. Після пропуску йде підмет *I*, тому слово можна й пропустити: *The jacket I'm wearing is new.*",
+   "hint": "Якщо слово можна пропустити, напишіть «-»"
+  },
+  {
+   "id": "relative-pronouns-basics-22",
+   "type": "fill",
+   "q": "I have a neighbour ___ has six cats.",
+   "answer": [
+    "who",
+    "that"
+   ],
+   "why": "Про людину — *who* або *that*; після слова одразу дієслово *has*, тож воно обов'язкове. Не *who he has*: *who* вже є підметом."
+  },
+  {
+   "id": "relative-pronouns-basics-23",
+   "type": "fill",
+   "q": "A fridge is a machine ___ keeps food cold.",
+   "answer": [
+    "that",
+    "which"
+   ],
+   "why": "Про річ — *that* або *which*. *who* — лише про людей."
+  },
+  {
+   "id": "relative-pronouns-basics-24",
+   "type": "fill",
+   "q": "Is this the hotel ___ you stayed last year?",
+   "answer": [
+    "where",
+    "in which",
+    "at which"
+   ],
+   "why": "У готелі щось відбувалося (ви там жили) — *where*. З *that / which* потрібен був би прийменник у кінці: *the hotel you stayed at*."
+  },
+  {
+   "id": "relative-pronouns-basics-25",
+   "type": "fill",
+   "q": "The people ___ we met on holiday were from Italy.",
+   "answer": [
+    "who",
+    "that",
+    "whom",
+    "-"
+   ],
+   "why": "Про людей — *who* або *that*. Далі йде підмет *we*, тому слово можна пропустити: *The people we met…*",
+   "hint": "Якщо слово можна пропустити, напишіть «-»"
+  },
+  {
+   "id": "relative-pronouns-basics-26",
+   "type": "fill",
+   "q": "People who ___ (live) in big cities often use the metro.",
+   "answer": [
+    "live"
+   ],
+   "why": "Дієслово після *who* узгоджується з іменником: *people* — множина, тому *live*, без *-s*."
+  },
+  {
+   "id": "relative-pronouns-basics-27",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "a",
+    "friend",
+    "who",
+    "speaks",
+    "Japanese"
+   ],
+   "answer": [
+    "I have a friend who speaks Japanese"
+   ],
+   "why": "*who speaks Japanese* стоїть одразу після *a friend*; *who* — підмет цього речення, тож *she* чи *he* не потрібні.",
+   "hint": "У мене є подруга, яка говорить японською."
+  },
+  {
+   "id": "relative-pronouns-basics-28",
+   "type": "order",
+   "words": [
+    "This",
+    "is",
+    "the",
+    "book",
+    "that",
+    "I",
+    "told",
+    "you",
+    "about"
+   ],
+   "answer": [
+    "This is the book that I told you about"
+   ],
+   "why": "*that* — про річ; прийменник *about* лишається в кінці, а *it* після нього не ставлять.",
+   "hint": "Це книжка, про яку я тобі розповідав."
+  },
+  {
+   "id": "relative-pronouns-basics-29",
+   "type": "order",
+   "words": [
+    "That",
+    "is",
+    "the",
+    "house",
+    "where",
+    "my",
+    "grandparents",
+    "live"
+   ],
+   "answer": [
+    "That is the house where my grandparents live"
+   ],
+   "why": "*where* — після назви місця; далі звичайний порядок: підмет + дієслово, без *there*.",
+   "hint": "Це будинок, де живуть мої дідусь і бабуся."
+  },
+  {
+   "id": "relative-pronouns-basics-30",
+   "type": "order",
+   "words": [
+    "The",
+    "man",
+    "whose",
+    "car",
+    "was",
+    "stolen",
+    "called",
+    "the",
+    "police"
+   ],
+   "answer": [
+    "The man whose car was stolen called the police"
+   ],
+   "why": "*whose* + іменник одразу після людини: *The man whose car…* Спершу закінчується підрядне (*was stolen*), потім іде головне дієслово *called*.",
+   "hint": "Чоловік, у якого вкрали машину, викликав поліцію."
+  },
+  {
+   "id": "relative-pronouns-basics-31",
+   "type": "order",
+   "words": [
+    "The",
+    "cake",
+    "you",
+    "made",
+    "was",
+    "delicious"
+   ],
+   "answer": [
+    "The cake you made was delicious"
+   ],
+   "why": "Відносне слово пропущено, бо після нього йде підмет *you*: *The cake (that) you made…* *it* після *made* не потрібне.",
+   "hint": "Торт, який ти спекла, був дуже смачний."
+  },
+  {
+   "id": "relative-pronouns-basics-32",
+   "type": "order",
+   "words": [
+    "A",
+    "pilot",
+    "is",
+    "a",
+    "person",
+    "who",
+    "flies",
+    "planes"
+   ],
+   "answer": [
+    "A pilot is a person who flies planes"
+   ],
+   "why": "Так пояснюють слово: *a person who* + дієслово. *who* — про людину.",
+   "hint": "Пілот — це людина, яка керує літаками."
+  }
+ ]
+}

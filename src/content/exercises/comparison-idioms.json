@@ -207,7 +207,8 @@
     "She can't swim let alone dive",
     "She can't swim, let alone dive"
    ],
-   "why": "*let alone* + та сама форма, що й у першій частині."
+   "why": "*let alone* + та сама форма, що й у першій частині.",
+   "hint": "Вона не вміє плавати, не кажучи вже про пірнання."
   },
   {
    "id": "comparison-idioms-18",
@@ -228,7 +229,140 @@
     "I read it twice but I am none the wiser",
     "I read it twice, but I am none the wiser"
    ],
-   "why": "*none the wiser* — так і не зрозумів."
+   "why": "*none the wiser* — так і не зрозумів.",
+   "hint": "Я прочитав це двічі, але так нічого й не зрозумів."
+  },
+  {
+   "id": "comparison-idioms-19",
+   "type": "choice",
+   "q": "She speaks four languages fluently, ___ a little Japanese.",
+   "options": [
+    "let alone",
+    "not to mention",
+    "much less",
+    "never mind"
+   ],
+   "answer": 1,
+   "why": "Перша частина стверджувальна, тому «не кажучи вже про» — *not to mention*. *let alone*, *much less* і *never mind* вживають лише після заперечення."
+  },
+  {
+   "id": "comparison-idioms-20",
+   "type": "choice",
+   "q": "He didn't ___ look at me when he walked past.",
+   "options": [
+    "so much",
+    "as much as",
+    "so much as",
+    "much less"
+   ],
+   "answer": 2,
+   "why": "*not so much as* + дієслово — «навіть не»: *He didn't so much as look at me.* Без *as* зворот неповний; *as much as* — про кількість; *much less* стоїть після першої частини, а не всередині."
+  },
+  {
+   "id": "comparison-idioms-21",
+   "type": "choice",
+   "q": "You should know better ___ leave your car unlocked.",
+   "options": [
+    "to",
+    "than",
+    "as to",
+    "than to"
+   ],
+   "answer": 3,
+   "why": "*know better than to* + інфінітив — «мати розум не робити». Обидва слова обов'язкові: *than to leave*."
+  },
+  {
+   "id": "comparison-idioms-22",
+   "type": "choice",
+   "q": "The repairs will take two weeks ___.",
+   "options": [
+    "at the best",
+    "at best",
+    "in best",
+    "at its best"
+   ],
+   "answer": 1,
+   "why": "*at best* — «у найкращому разі», без артикля. *at its best* означає «у найкращій формі» і тут за змістом не підходить."
+  },
+  {
+   "id": "comparison-idioms-23",
+   "type": "choice",
+   "q": "We waited ___ an hour before the doctor saw us.",
+   "options": [
+    "the better part",
+    "best of",
+    "the best part of",
+    "at the best of"
+   ],
+   "answer": 2,
+   "why": "*the best part of* + період — «майже цілу годину». Прийменник *of* обов'язковий, а *best of* без *the part* так не кажуть."
+  },
+  {
+   "id": "comparison-idioms-24",
+   "type": "choice",
+   "q": "It's not his fault. ___, he tried harder than anyone.",
+   "options": [
+    "At best",
+    "More or less",
+    "Not least",
+    "If anything"
+   ],
+   "answer": 3,
+   "why": "*If anything* — «якщо вже на те пішло, скоріше навпаки»: він не винен, а навіть старався найбільше. Інші звороти не вводять протилежну думку."
+  },
+  {
+   "id": "comparison-idioms-25",
+   "type": "fill",
+   "q": "The plan is risky, to say the ___.",
+   "answer": [
+    "least"
+   ],
+   "why": "*to say the least* — «м'яко кажучи»."
+  },
+  {
+   "id": "comparison-idioms-26",
+   "type": "fill",
+   "q": "I was going to complain, but I thought better ___ it.",
+   "answer": [
+    "of"
+   ],
+   "why": "*think better of it* — «передумати, вирішити не робити»."
+  },
+  {
+   "id": "comparison-idioms-27",
+   "type": "fill",
+   "q": "No ___ than forty people applied for the job. (лічильні, «аж»)",
+   "answer": [
+    "fewer",
+    "less"
+   ],
+   "why": "З лічильними книжна норма — *no fewer than forty people*; у розмові часто чути й *no less than*."
+  },
+  {
+   "id": "comparison-idioms-28",
+   "type": "fill",
+   "q": "You'd be better ___ taking the train — it's faster.",
+   "answer": [
+    "off"
+   ],
+   "why": "*be better off* + *-ing* — «було б краще, вигідніше»."
+  },
+  {
+   "id": "comparison-idioms-29",
+   "type": "order",
+   "words": [
+    "Curiosity",
+    "got",
+    "the",
+    "better",
+    "of",
+    "me"
+   ],
+   "answer": [
+    "Curiosity got the better of me"
+   ],
+   "why": "*get the better of* — «взяти гору над».",
+   "hint": "Цікавість узяла гору."
   }
  ]
 }

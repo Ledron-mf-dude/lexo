@@ -41,6 +41,23 @@ tags: [many a, the odd, odd, thirty-odd, a good few, quite a few, umpteen, score
 
 **the few / the little** + підрядне — «ті нечисленні, що»: ***The few** people **who** came enjoyed the concert.* / *He spent **the little** time he had with his children.*
 
+## Майже нічого: precious little, next to no, few if any
+
+- ***precious little / precious few*** — «зовсім мало» (з досадою): *We've had **precious little** help from the council.* / ***Precious few** people bothered to reply.*
+- ***next to no / next to nothing*** — «майже ніякого, майже нічого»: *There's **next to no** chance of rain.* / *I paid **next to nothing** for it.*
+- ***few, if any / little, if any*** — «мало, якщо взагалі є»: ***Few, if any**, of the original houses survive.* / *There is **little, if any**, evidence.*
+- ***little or no / few or no*** — «мало або зовсім немає»: *The drug has **little or no** effect.*
+- ***not a few / not a little*** (книжне) — «чимало»: ***Not a few** critics disliked the play.*
+
+## Безліч: any number of, no end of, all manner of
+
+- ***any number of*** + множина — «скільки завгодно, безліч»: *There are **any number of** reasons why it failed.*
+- ***no end of*** (розмовне, BrE) — «без кінця»: *The new system has caused **no end of** trouble.*
+- ***all manner of*** (формальне) — «найрізноманітніші»: *The shop sells **all manner of** tools.*
+- ***a fair few / a fair amount of*** — «чималенько»: *I've made **a fair few** mistakes.* / ***a fair amount of** work*.
+- ***no fewer than / no less than*** + число — «аж, не менш як»: ***No fewer than** forty people applied.* — з лічильними строго *fewer*.
+- ***many's the time*** (книжне) — «не раз»: ***Many's the time** I've walked this path.*
+
 ## Any, every, each — з підсиленням
 
 - ***any*** = «будь-який, хоч який»: ***Any** child could do it.* / розмовне ***any old*** — будь-який, абияк: *Just use **any old** box.*
@@ -53,12 +70,19 @@ tags: [many a, the odd, odd, thirty-odd, a good few, quite a few, umpteen, score
 3. «Усе те небагато, що» — *what little* (нелічильне), *what few* (множина).
 4. «Ті нечисленні, хто» — *the few who*.
 5. «Кожен без винятку» — *each and every / every single*.
+6. «Майже нічого» — *precious little* (нелічильне), *precious few* (множина), *next to no*; «мало, якщо взагалі» — *few, if any*.
+7. «Безліч» — *any number of*, розмовне *no end of*, формальне *all manner of*.
+
+Стиль: *many a, not a few, many's the time, all manner of* — книжні; *umpteen, any old, no end of* — розмовні.
 
 ## Пастки перекладу
 
 - «Не один моряк загинув» — *Many a sailor has died.*
 - «Тридцять із гаком людей» — *thirty-odd people.*
 - «Вона віддала ті небагато грошей, що мала» — *She gave what little money she had.*
+- «Майже ніякої різниці» — *next to no difference*, а не *almost no any difference*.
+- «Причин скільки завгодно» — *any number of reasons*: тут *any* не означає «будь-яке число», а «дуже багато».
+- «Не менш як сорок людей» — *no fewer than forty people*; *no less than* — з нелічильними й сумами: *no less than £500*.
 
 ## Типові помилки
 
@@ -67,3 +91,7 @@ tags: [many a, the odd, odd, thirty-odd, a good few, quite a few, umpteen, score
 - ✗ *She shared what few food she had with us.* → ✓ *She shared what **little** food she had with us.*
 - ✗ *The text is fine apart from the odd mistakes.* → ✓ *The text is fine apart from the odd **mistake**.*
 - ✗ *Each and every of you deserves a prize.* → ✓ *Each and every **one** of you deserves a prize.*
+- ✗ *We received precious few help from our neighbours.* → ✓ *We received precious **little** help from our neighbours.*
+- ✗ *There is next to none chance of winning.* → ✓ *There is next to **no** chance of winning.*
+- ✗ *There are any number of reason for the delay.* → ✓ *There are any number of **reasons** for the delay.*
+- ✗ *The few people which stayed helped us clean up.* → ✓ *The few people **who** stayed helped us clean up.* / *The few people that stayed helped us clean up.*

@@ -1,0 +1,453 @@
+{
+ "questions": [
+  {
+   "id": "must-have-to-1",
+   "type": "choice",
+   "q": "You ___ use your phone during the exam. It is against the rules.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "doesn't have to",
+    "haven't to"
+   ],
+   "answer": 0,
+   "why": "*mustn't* — заборона: «не можна». *don't have to* означало б «не обов'язково», але ж правила це забороняють; *doesn't* не узгоджується з *you*; форми *haven't to* в сучасній мові немає."
+  },
+  {
+   "id": "must-have-to-2",
+   "type": "choice",
+   "q": "Entrance is free on Sundays, so you ___ buy a ticket.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "can't",
+    "must"
+   ],
+   "answer": 1,
+   "why": "*don't have to* — немає потреби: вхід безкоштовний, квиток не потрібен. *mustn't* і *can't* означали б заборону купувати; *must* суперечить змісту."
+  },
+  {
+   "id": "must-have-to-3",
+   "type": "choice",
+   "q": "My brother ___ to get up at five every morning. He is a baker.",
+   "options": [
+    "must",
+    "have",
+    "has",
+    "is"
+   ],
+   "answer": 2,
+   "why": "Після пропуску стоїть *to*, а підмет — *my brother*, тому *has to*. *must* не вживається з *to*; *have* не узгоджується з третьою особою."
+  },
+  {
+   "id": "must-have-to-4",
+   "type": "choice",
+   "q": "The last bus had already left, so we ___ take a taxi.",
+   "options": [
+    "must",
+    "will have to",
+    "have to",
+    "had to"
+   ],
+   "answer": 3,
+   "why": "Розповідь про минуле (*had left*), тому *had to*: «довелося взяти таксі». У *must* немає минулої форми; *have to* і *will have to* — теперішнє й майбутнє."
+  },
+  {
+   "id": "must-have-to-5",
+   "type": "choice",
+   "q": "___ wear a uniform at your school?",
+   "options": [
+    "Do you have to",
+    "Have you to",
+    "Must you to",
+    "Are you have to"
+   ],
+   "answer": 0,
+   "why": "Питання з *have to* будуємо через *do*: *Do you have to wear a uniform?* *Must you to* — після *must* немає *to*; *Have you to* і *Are you have to* — так питання не утворюють."
+  },
+  {
+   "id": "must-have-to-6",
+   "type": "choice",
+   "q": "If the weather gets worse, we ___ cancel the trip.",
+   "options": [
+    "will must",
+    "will have to",
+    "must to",
+    "will had to"
+   ],
+   "answer": 1,
+   "why": "Майбутнє — *will have to*: «доведеться скасувати». Два модальні поряд (*will must*) неможливі; після *must* немає *to*; після *will* — початкова форма *have*, не *had*."
+  },
+  {
+   "id": "must-have-to-7",
+   "type": "choice",
+   "q": "She ___ work tomorrow. It is a public holiday.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "doesn't have to",
+    "hasn't to"
+   ],
+   "answer": 2,
+   "why": "Свято — працювати не потрібно: *doesn't have to* (третя особа). *mustn't* означало б, що їй заборонено працювати; *don't* не узгоджується з *she*."
+  },
+  {
+   "id": "must-have-to-8",
+   "type": "choice",
+   "q": "Notice in a library: «All bags ___ be left at the entrance.»",
+   "options": [
+    "must to",
+    "have",
+    "has to",
+    "must"
+   ],
+   "answer": 3,
+   "why": "У письмових правилах і оголошеннях — *must*: *All bags must be left at the entrance.* *has to* не узгоджується з множиною *bags*; *have* без *to* і *must to* — неграматично."
+  },
+  {
+   "id": "must-have-to-9",
+   "type": "choice",
+   "q": "Did you ___ wait long for the doctor?",
+   "options": [
+    "have to",
+    "must",
+    "had to",
+    "has to"
+   ],
+   "answer": 0,
+   "why": "Після *did* — початкова форма: *Did you have to wait?* *had to* — подвійне минуле; *must* після *did* не вживається."
+  },
+  {
+   "id": "must-have-to-10",
+   "type": "choice",
+   "q": "I am sorry, I ___ go now. My train leaves in ten minutes.",
+   "options": [
+    "have got",
+    "have to",
+    "having to",
+    "has to"
+   ],
+   "answer": 1,
+   "why": "Обставини змушують: *I have to go now.* *have got* потребує *to* (*have got to go*); *has to* — для третьої особи; *having to* не може бути присудком."
+  },
+  {
+   "id": "must-have-to-11",
+   "type": "choice",
+   "q": "You ___ touch that wire. It is very dangerous!",
+   "options": [
+    "don't have to",
+    "needn't",
+    "mustn't",
+    "didn't have to"
+   ],
+   "answer": 2,
+   "why": "Небезпечно — це заборона: *You mustn't touch that wire.* *don't have to* і *needn't* означають лише «не обов'язково», а *didn't have to* — про минуле."
+  },
+  {
+   "id": "must-have-to-12",
+   "type": "choice",
+   "q": "When I was a child, I ___ go to bed at nine.",
+   "options": [
+    "must",
+    "have to",
+    "must have",
+    "had to"
+   ],
+   "answer": 3,
+   "why": "Правило з минулого (*when I was a child*) — *had to*. *must* і *have to* — про теперішнє; *must have* без третьої форми — неграматично і означало б висновок, а не обов'язок."
+  },
+  {
+   "id": "must-have-to-13",
+   "type": "choice",
+   "q": "We ___ hurry. The film does not start until eight.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "doesn't have to",
+    "have to"
+   ],
+   "answer": 0,
+   "why": "Часу вдосталь, поспішати немає потреби: *We don't have to hurry.* *mustn't* — «не можна поспішати», такого змісту тут немає; *doesn't* не узгоджується з *we*."
+  },
+  {
+   "id": "must-have-to-14",
+   "type": "choice",
+   "q": "You may ___ wait a few minutes — the doctor is busy.",
+   "options": [
+    "must",
+    "have to",
+    "had to",
+    "to have"
+   ],
+   "answer": 1,
+   "why": "Після іншого модального (*may*) *must* стояти не може, тому *may have to wait* — «можливо, доведеться зачекати». *had to* — після *may* потрібна початкова форма."
+  },
+  {
+   "id": "must-have-to-15",
+   "type": "choice",
+   "q": "It was my day off, so I ___ get up early.",
+   "options": [
+    "mustn't",
+    "hadn't to",
+    "didn't have to",
+    "don't have to"
+   ],
+   "answer": 2,
+   "why": "Про минуле (*was*) і без потреби — *didn't have to*: «не треба було рано вставати». *mustn't* — заборона і не про минуле; *hadn't to* так не кажуть; *don't have to* — теперішній час."
+  },
+  {
+   "id": "must-have-to-16",
+   "type": "choice",
+   "q": "I've ___ finish this report by Friday.",
+   "options": [
+    "to",
+    "have to",
+    "must",
+    "got to"
+   ],
+   "answer": 3,
+   "why": "*I've got to* — розмовний варіант *I have to*: *I've got to finish this report.* *I've to* у сучасній мові майже не вживається, а *I've must* і *I've have to* — неграматично."
+  },
+  {
+   "id": "must-have-to-17",
+   "type": "choice",
+   "q": "Does Maria ___ work at weekends?",
+   "options": [
+    "have to",
+    "has to",
+    "must",
+    "having to"
+   ],
+   "answer": 0,
+   "why": "Після *does* — початкова форма: *Does Maria have to work?* Закінчення третьої особи вже є в *does*, тому *has to* хибне."
+  },
+  {
+   "id": "must-have-to-18",
+   "type": "fill",
+   "q": "Yesterday we ___ (have to) wait two hours for the bus.",
+   "answer": [
+    "had to"
+   ],
+   "why": "Минуле від *have to* (і від *must*) — *had to*: *we had to wait*."
+  },
+  {
+   "id": "must-have-to-19",
+   "type": "fill",
+   "q": "He ___ (not / have to) wear a suit at work. Jeans are fine.",
+   "answer": [
+    "doesn't have to",
+    "does not have to"
+   ],
+   "why": "Немає потреби, третя особа: *He doesn't have to wear a suit.*"
+  },
+  {
+   "id": "must-have-to-20",
+   "type": "fill",
+   "q": "You ___ park here — it is the entrance for ambulances. (заборона)",
+   "answer": [
+    "mustn't",
+    "must not",
+    "can't",
+    "cannot"
+   ],
+   "why": "Заборона — *mustn't* (або *can't*): *You mustn't park here.*"
+  },
+  {
+   "id": "must-have-to-21",
+   "type": "fill",
+   "q": "___ you have to work last Saturday?",
+   "answer": [
+    "Did"
+   ],
+   "why": "Питання про минуле з *have to* — через *did*: *Did you have to work last Saturday?*"
+  },
+  {
+   "id": "must-have-to-22",
+   "type": "fill",
+   "q": "Tom ___ (have to) take his medicine three times a day.",
+   "answer": [
+    "has to"
+   ],
+   "why": "Третя особа однини: *Tom has to take his medicine.*"
+  },
+  {
+   "id": "must-have-to-23",
+   "type": "fill",
+   "q": "If you lose your card, you will ___ pay for a new one. (must)",
+   "answer": [
+    "have to"
+   ],
+   "why": "Після *will* — *have to*, бо *will must* неможливе: *you will have to pay*."
+  },
+  {
+   "id": "must-have-to-24",
+   "type": "fill",
+   "q": "I ___ (not / have to) cook last night because we ate out.",
+   "answer": [
+    "didn't have to",
+    "did not have to"
+   ],
+   "why": "Про минуле без потреби — *didn't have to*: *I didn't have to cook.*"
+  },
+  {
+   "id": "must-have-to-25",
+   "type": "fill",
+   "q": "What time do you have ___ be at the airport?",
+   "answer": [
+    "to"
+   ],
+   "why": "*have to* завжди з *to*: *What time do you have to be at the airport?*"
+  },
+  {
+   "id": "must-have-to-26",
+   "type": "fill",
+   "q": "She must ___ (see) a dentist. Her tooth really hurts.",
+   "answer": [
+    "see"
+   ],
+   "why": "Після *must* — початкова форма без *to*: *must see*."
+  },
+  {
+   "id": "must-have-to-27",
+   "type": "fill",
+   "q": "We've ___ to leave now, or we'll miss the flight. (have to — розмовний варіант)",
+   "answer": [
+    "got"
+   ],
+   "why": "*have got to* — розмовний варіант *have to*: *We've got to leave now.*"
+  },
+  {
+   "id": "must-have-to-28",
+   "type": "fill",
+   "q": "You ___ (not / have to) come if you are tired. It is your choice.",
+   "answer": [
+    "don't have to",
+    "do not have to"
+   ],
+   "why": "Вибір за людиною, обов'язку немає: *You don't have to come.* *mustn't* означало б заборону."
+  },
+  {
+   "id": "must-have-to-29",
+   "type": "order",
+   "words": [
+    "You",
+    "must",
+    "wear",
+    "a",
+    "helmet",
+    "here"
+   ],
+   "answer": [
+    "You must wear a helmet here",
+    "Here you must wear a helmet"
+   ],
+   "why": "*must* + початкова форма: *You must wear a helmet here.*",
+   "hint": "Тут обов'язково носити шолом."
+  },
+  {
+   "id": "must-have-to-30",
+   "type": "order",
+   "words": [
+    "She",
+    "doesn't",
+    "have",
+    "to",
+    "work",
+    "today"
+   ],
+   "answer": [
+    "She doesn't have to work today",
+    "Today she doesn't have to work"
+   ],
+   "why": "Немає потреби, третя особа: *She doesn't have to work today.*",
+   "hint": "Їй сьогодні не треба працювати."
+  },
+  {
+   "id": "must-have-to-31",
+   "type": "order",
+   "words": [
+    "Do",
+    "we",
+    "have",
+    "to",
+    "book",
+    "a",
+    "table"
+   ],
+   "answer": [
+    "Do we have to book a table"
+   ],
+   "why": "Питання з *have to* — через *do*: *Do we have to book a table?*",
+   "hint": "Нам обов'язково бронювати столик?"
+  },
+  {
+   "id": "must-have-to-32",
+   "type": "order",
+   "words": [
+    "I",
+    "had",
+    "to",
+    "borrow",
+    "some",
+    "money"
+   ],
+   "answer": [
+    "I had to borrow some money"
+   ],
+   "why": "Минуле — *had to*: *I had to borrow some money.*",
+   "hint": "Мені довелося позичити гроші."
+  },
+  {
+   "id": "must-have-to-33",
+   "type": "order",
+   "words": [
+    "You",
+    "will",
+    "have",
+    "to",
+    "ask",
+    "someone",
+    "else"
+   ],
+   "answer": [
+    "You will have to ask someone else"
+   ],
+   "why": "Майбутнє — *will have to*: *You will have to ask someone else.*",
+   "hint": "Тобі доведеться спитати когось іншого."
+  },
+  {
+   "id": "must-have-to-34",
+   "type": "order",
+   "words": [
+    "You",
+    "mustn't",
+    "feed",
+    "the",
+    "animals"
+   ],
+   "answer": [
+    "You mustn't feed the animals"
+   ],
+   "why": "Заборона — *mustn't* + початкова форма: *You mustn't feed the animals.*",
+   "hint": "Тварин годувати не можна."
+  },
+  {
+   "id": "must-have-to-35",
+   "type": "order",
+   "words": [
+    "We",
+    "didn't",
+    "have",
+    "to",
+    "pay",
+    "for",
+    "parking"
+   ],
+   "answer": [
+    "We didn't have to pay for parking"
+   ],
+   "why": "Про минуле без потреби — *didn't have to*: *We didn't have to pay for parking.*",
+   "hint": "Нам не довелося платити за паркування."
+  }
+ ]
+}

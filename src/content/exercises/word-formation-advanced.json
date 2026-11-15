@@ -1,0 +1,317 @@
+{
+ "questions": [
+  {
+   "id": "word-formation-advanced-1",
+   "type": "choice",
+   "q": "Could you ___ me on which course to take?",
+   "options": [
+    "advice",
+    "advise",
+    "advising",
+    "adviced"
+   ],
+   "answer": 1,
+   "why": "Після *could you* — дієслово: *advise* /z/. *advice* — іменник /s/."
+  },
+  {
+   "id": "word-formation-advanced-2",
+   "type": "choice",
+   "q": "This guidebook is a ___ for anyone visiting Rome.",
+   "options": [
+    "must",
+    "mustn't",
+    "musted",
+    "mustness"
+   ],
+   "answer": 0,
+   "why": "Конверсія: *a must* — «обов'язкова річ». Після *a* модальне стало іменником."
+  },
+  {
+   "id": "word-formation-advanced-3",
+   "type": "choice",
+   "q": "I don't know the answer — just ___ it.",
+   "options": [
+    "googling",
+    "a google",
+    "googled",
+    "google"
+   ],
+   "answer": 3,
+   "why": "Наказ — базова форма: *just google it*. Іменник *Google* став дієсловом."
+  },
+  {
+   "id": "word-formation-advanced-4",
+   "type": "choice",
+   "q": "The talks ended in a complete ___.",
+   "options": [
+    "break down",
+    "broke down",
+    "breakdown",
+    "breaking downs"
+   ],
+   "answer": 2,
+   "why": "Іменник від *break down* пишуть разом: *a breakdown*. Окремо — дієслово."
+  },
+  {
+   "id": "word-formation-advanced-5",
+   "type": "choice",
+   "q": "We bought a ___ jacket for the hiking trip.",
+   "options": [
+    "water-prove",
+    "waterproof",
+    "waterproving",
+    "water-proofing"
+   ],
+   "answer": 1,
+   "why": "*-proof* — «захищений від»: *waterproof*."
+  },
+  {
+   "id": "word-formation-advanced-6",
+   "type": "choice",
+   "q": "Writing the report was more ___ than I expected.",
+   "options": [
+    "time-consuming",
+    "time-consumed",
+    "time-consumption",
+    "time-consume"
+   ],
+   "answer": 0,
+   "why": "Звіт сам «забирає» час — *-ing*: *time-consuming*."
+  },
+  {
+   "id": "word-formation-advanced-7",
+   "type": "choice",
+   "q": "My new boss is very ___ and listens to new ideas.",
+   "options": [
+    "open-mind",
+    "open-minding",
+    "opened-mind",
+    "open-minded"
+   ],
+   "answer": 3,
+   "why": "Прикметник + іменник + *-ed*: *open-minded*."
+  },
+  {
+   "id": "word-formation-advanced-8",
+   "type": "choice",
+   "q": "She was questioned by ___ agent.",
+   "options": [
+    "a FBI",
+    "FBI",
+    "an FBI",
+    "FBIs"
+   ],
+   "answer": 2,
+   "why": "*FBI* читають по літерах, перша — /ef/ (голосний звук), тому *an FBI agent*."
+  },
+  {
+   "id": "word-formation-advanced-9",
+   "type": "choice",
+   "q": "___, it's the best option — but it's far from the centre.",
+   "options": [
+    "Price-wisely",
+    "Price-wise",
+    "Pricewises",
+    "Price-ways"
+   ],
+   "answer": 1,
+   "why": "*-wise* — «щодо»: *price-wise* (розмовне). Інші форми не існують."
+  },
+  {
+   "id": "word-formation-advanced-10",
+   "type": "choice",
+   "q": "She's a ___ actress — she's been to dozens of auditions but hasn't had a role yet.",
+   "options": [
+    "would-be",
+    "has-been",
+    "ex-",
+    "post-"
+   ],
+   "answer": 0,
+   "why": "*would-be* — «яка хоче стати». *has-been* — «колишня зірка», а вона ще не мала ролей."
+  },
+  {
+   "id": "word-formation-advanced-11",
+   "type": "choice",
+   "q": "An editor's job is to ___ articles.",
+   "options": [
+    "editor",
+    "editorise",
+    "editing",
+    "edit"
+   ],
+   "answer": 3,
+   "why": "Зворотне творення: від *editor* — дієслово *edit*."
+  },
+  {
+   "id": "word-formation-advanced-12",
+   "type": "choice",
+   "q": "Our team ___ the competition — we finished first by a long way.",
+   "options": [
+    "overperformed",
+    "underperformed",
+    "outperformed",
+    "misperformed"
+   ],
+   "answer": 2,
+   "why": "*out-* — «перевершити»: *outperform*. *underperformed* суперечить змісту."
+  },
+  {
+   "id": "word-formation-advanced-13",
+   "type": "choice",
+   "q": "'Let's meet at seven-___,' he said, which meant 'at about seven'.",
+   "options": [
+    "wise",
+    "ish",
+    "like",
+    "proof"
+   ],
+   "answer": 1,
+   "why": "*-ish* — «приблизно»: *sevenish*."
+  },
+  {
+   "id": "word-formation-advanced-14",
+   "type": "fill",
+   "q": "I'd like a ___-free cola, please.",
+   "answer": [
+    "sugar"
+   ],
+   "why": "*-free* — «без (і це добре)»: *sugar-free*.",
+   "hint": "(без цукру)"
+  },
+  {
+   "id": "word-formation-advanced-15",
+   "type": "fill",
+   "q": "This app is very user-___: even my grandma can use it.",
+   "answer": [
+    "friendly"
+   ],
+   "why": "*user-friendly* — зручний для користувача."
+  },
+  {
+   "id": "word-formation-advanced-16",
+   "type": "fill",
+   "q": "The flu ___ started in early January.",
+   "answer": [
+    "outbreak"
+   ],
+   "why": "Іменник від *break out* — частинка попереду: *outbreak*.",
+   "hint": "(break out → іменник)"
+  },
+  {
+   "id": "word-formation-advanced-17",
+   "type": "fill",
+   "q": "This bottle has a child___ cap, so kids can't open it.",
+   "answer": [
+    "proof"
+   ],
+   "why": "*-proof* — «захищений від»: *childproof*."
+  },
+  {
+   "id": "word-formation-advanced-18",
+   "type": "fill",
+   "q": "He's honest and ___. You can rely on him.",
+   "answer": [
+    "trustworthy"
+   ],
+   "why": "*-worthy* — «вартий»: *trustworthy*.",
+   "hint": "(trust; вартий довіри)"
+  },
+  {
+   "id": "word-formation-advanced-19",
+   "type": "fill",
+   "q": "She's very accident-___ — she broke her arm twice this year.",
+   "answer": [
+    "prone"
+   ],
+   "why": "*-prone* — «схильний до поганого»: *accident-prone*."
+  },
+  {
+   "id": "word-formation-advanced-20",
+   "type": "order",
+   "words": [
+    "This",
+    "book",
+    "is",
+    "a",
+    "must",
+    "for",
+    "every",
+    "student"
+   ],
+   "answer": [
+    "This book is a must for every student"
+   ],
+   "why": "Конверсія: *a must* — іменник.",
+   "hint": "Ця книжка обов'язкова для кожного студента."
+  },
+  {
+   "id": "word-formation-advanced-21",
+   "type": "order",
+   "words": [
+    "I",
+    "googled",
+    "the",
+    "address",
+    "before",
+    "I",
+    "left"
+   ],
+   "answer": [
+    "I googled the address before I left",
+    "Before I left I googled the address"
+   ],
+   "why": "Нове дієслово *google* відмінюється як правильне: *googled*.",
+   "hint": "Я загуглив адресу, перш ніж вийти."
+  },
+  {
+   "id": "word-formation-advanced-22",
+   "type": "order",
+   "words": [
+    "Our",
+    "team",
+    "outperformed",
+    "all",
+    "the",
+    "others"
+   ],
+   "answer": [
+    "Our team outperformed all the others"
+   ],
+   "why": "*out-* + *perform* — «перевершити».",
+   "hint": "Наша команда перевершила всі інші."
+  },
+  {
+   "id": "word-formation-advanced-23",
+   "type": "order",
+   "words": [
+    "She",
+    "texted",
+    "me",
+    "the",
+    "address"
+   ],
+   "answer": [
+    "She texted me the address"
+   ],
+   "why": "*text* — дієслово з двома додатками, без *to*: *texted me the address*.",
+   "hint": "Вона надіслала мені адресу есемескою."
+  },
+  {
+   "id": "word-formation-advanced-24",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "a",
+    "would-be",
+    "writer"
+   ],
+   "answer": [
+    "He is a would-be writer"
+   ],
+   "why": "*would-be* стоїть перед іменником: *a would-be writer*.",
+   "hint": "Він мріє стати письменником."
+  }
+ ]
+}

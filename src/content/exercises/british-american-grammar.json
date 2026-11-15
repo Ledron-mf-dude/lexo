@@ -1,0 +1,406 @@
+{
+ "questions": [
+  {
+   "id": "british-american-grammar-1",
+   "type": "choice",
+   "q": "(BrE) — Is Tom here? — No, he ___ left.",
+   "options": [
+    "has just",
+    "just",
+    "just has",
+    "is just"
+   ],
+   "answer": 0,
+   "why": "У BrE нещодавню дію з *just* передає Present Perfect: *He has just left.* *just left* без *has* — типово для AmE; *is just left* — неграматично."
+  },
+  {
+   "id": "british-american-grammar-2",
+   "type": "choice",
+   "q": "(AmE) I'm not hungry. I ___ lunch.",
+   "options": [
+    "already eat",
+    "already ate",
+    "have already ate",
+    "already eaten"
+   ],
+   "answer": 1,
+   "why": "В AmE з *already* часто вживають Past Simple: *I already ate lunch.* (Можливо й *I've already eaten*.) *have already ate* і *already eaten* без *have* — помилки в обох варіантах."
+  },
+  {
+   "id": "british-american-grammar-3",
+   "type": "choice",
+   "q": "(AmE) ___ a pen I could borrow?",
+   "options": [
+    "Have you got",
+    "Have you",
+    "Do you have",
+    "Do you got"
+   ],
+   "answer": 2,
+   "why": "Типове американське питання — *Do you have…?* *Have you got* — британське; *Have you a pen?* — застаріле; *Do you got* — розмовне й нестандартне."
+  },
+  {
+   "id": "british-american-grammar-4",
+   "type": "choice",
+   "q": "(BrE) — Have you got any brothers? — Yes, I ___.",
+   "options": [
+    "do",
+    "have got",
+    "got",
+    "have"
+   ],
+   "answer": 3,
+   "why": "Коротка відповідь повторює допоміжне з питання: *Have you got…? — Yes, I have.* *Yes, I do* — відповідь на *Do you have…?*"
+  },
+  {
+   "id": "british-american-grammar-5",
+   "type": "choice",
+   "q": "(AmE) His English has ___ much better since he moved to Boston.",
+   "options": [
+    "gotten",
+    "got",
+    "getting",
+    "gets"
+   ],
+   "answer": 0,
+   "why": "В AmE третя форма *get* у значенні «стати» — *gotten*: *has gotten much better.* У BrE було б *has got much better*."
+  },
+  {
+   "id": "british-american-grammar-6",
+   "type": "choice",
+   "q": "(AmE) I've ___ two sisters and a brother.",
+   "options": [
+    "gotten",
+    "got",
+    "getting",
+    "get"
+   ],
+   "answer": 1,
+   "why": "*have got* = «мати» навіть в AmE вживається з *got*: *I've got two sisters.* *I've gotten two sisters* означало б «я отримав сестер» — безглуздо."
+  },
+  {
+   "id": "british-american-grammar-7",
+   "type": "choice",
+   "q": "(BrE) The team ___ celebrating their victory in the dressing room.",
+   "options": [
+    "is",
+    "be",
+    "are",
+    "were being"
+   ],
+   "answer": 2,
+   "why": "У BrE збірний іменник можна вживати з множиною, коли думаємо про членів групи; займенник *their* це підтверджує: *The team are celebrating their victory.* *is* потребувало б *its*."
+  },
+  {
+   "id": "british-american-grammar-8",
+   "type": "choice",
+   "q": "(AmE) The team ___ playing really well this season.",
+   "options": [
+    "are",
+    "am",
+    "be",
+    "is"
+   ],
+   "answer": 3,
+   "why": "В AmE збірні іменники зазвичай узгоджуються з однинним дієсловом: *The team is playing…*"
+  },
+  {
+   "id": "british-american-grammar-9",
+   "type": "choice",
+   "q": "(BrE) What are you doing ___ the weekend?",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "by"
+   ],
+   "answer": 0,
+   "why": "BrE — *at the weekend*; AmE — *on the weekend*. *in the weekend* — помилка в обох варіантах."
+  },
+  {
+   "id": "british-american-grammar-10",
+   "type": "choice",
+   "q": "(AmE) The office is open Monday ___ Friday.",
+   "options": [
+    "till to",
+    "through",
+    "by",
+    "from"
+   ],
+   "answer": 1,
+   "why": "Типове американське *Monday through Friday* — «з понеділка по п'ятницю включно». BrE: *Monday to Friday*."
+  },
+  {
+   "id": "british-american-grammar-11",
+   "type": "choice",
+   "q": "Which preposition is correct in both BrE and AmE? 'This phone is different ___ my old one.'",
+   "options": [
+    "than",
+    "to",
+    "from",
+    "of"
+   ],
+   "answer": 2,
+   "why": "*different from* правильне в обох варіантах, тому найбезпечніше. *different to* — BrE, *different than* — AmE; *different of* — помилка."
+  },
+  {
+   "id": "british-american-grammar-12",
+   "type": "choice",
+   "q": "(BrE) ___ I help you with your bags?",
+   "options": [
+    "Am",
+    "Will",
+    "Do",
+    "Shall"
+   ],
+   "answer": 3,
+   "why": "Пропозиція допомоги в BrE — *Shall I…?* *Will I help you?* — питання про майбутнє, а не пропозиція; *Do / Am* — неграматично."
+  },
+  {
+   "id": "british-american-grammar-13",
+   "type": "choice",
+   "q": "(AmE) You ___ bring anything. We have plenty of food.",
+   "options": [
+    "don't need to",
+    "needn't to",
+    "need not to",
+    "don't need"
+   ],
+   "answer": 0,
+   "why": "Типове AmE — *don't need to* + дієслово. *needn't* (без *to*) — переважно BrE; *needn't to* і *need not to* — помилки; *don't need* без *to* перед дієсловом неграматичне."
+  },
+  {
+   "id": "british-american-grammar-14",
+   "type": "choice",
+   "q": "(AmE) The lifeguard ___ into the water to save the child.",
+   "options": [
+    "dive",
+    "dove",
+    "diven",
+    "doven"
+   ],
+   "answer": 1,
+   "why": "В AmE минула форма *dive* часто *dove* (також *dived*). BrE — *dived*. *diven / doven* не існують."
+  },
+  {
+   "id": "british-american-grammar-15",
+   "type": "choice",
+   "q": "(AmE, formal) The doctor recommended that she ___ more rest.",
+   "options": [
+    "gets",
+    "got",
+    "get",
+    "getting"
+   ],
+   "answer": 2,
+   "why": "Після *recommend / suggest / insist that* AmE вживає subjunctive — базову форму без *-s*: *that she get more rest.* У розмовному BrE можливе *should get* або *gets*."
+  },
+  {
+   "id": "british-american-grammar-16",
+   "type": "choice",
+   "q": "Which sentence is wrong in BOTH British and American English?",
+   "options": [
+    "I've just finished.",
+    "I just finished.",
+    "Have you finished yet?",
+    "I've just finish."
+   ],
+   "answer": 3,
+   "why": "Після *have* потрібна третя форма: *I've just finished.* *I've just finish* — помилка в обох варіантах. *I just finished* — нормальне AmE."
+  },
+  {
+   "id": "british-american-grammar-17",
+   "type": "choice",
+   "q": "(AmE) Let's take ___ before we start the next part.",
+   "options": [
+    "a break",
+    "the break",
+    "break",
+    "a breaking"
+   ],
+   "answer": 0,
+   "why": "*take a break* — типова американська колокація (BrE частіше *have a break*). Артикль *a* обов'язковий."
+  },
+  {
+   "id": "british-american-grammar-18",
+   "type": "fill",
+   "q": "(BrE) I ___ seen that film yet.",
+   "answer": [
+    "haven't",
+    "have not"
+   ],
+   "why": "У BrE з *yet* — Present Perfect: *I haven't seen that film yet.*"
+  },
+  {
+   "id": "british-american-grammar-19",
+   "type": "fill",
+   "q": "(AmE) Did you call your mom ___?",
+   "hint": "(вже)",
+   "answer": [
+    "yet",
+    "already"
+   ],
+   "why": "AmE часто вживає Past Simple з *yet / already* у питаннях: *Did you call your mom yet?* У BrE було б *Have you called… yet?*"
+  },
+  {
+   "id": "british-american-grammar-20",
+   "type": "fill",
+   "q": "(BrE) I ___ got a headache. Have you got any aspirin?",
+   "answer": [
+    "'ve",
+    "have"
+   ],
+   "why": "*have got* = «мати»: *I've got a headache.* Типово для BrE."
+  },
+  {
+   "id": "british-american-grammar-21",
+   "type": "fill",
+   "q": "(AmE) I ___ have a car, so I take the bus.",
+   "answer": [
+    "don't",
+    "do not"
+   ],
+   "why": "Американське заперечення з *have* = «мати» — *don't have*."
+  },
+  {
+   "id": "british-american-grammar-22",
+   "type": "fill",
+   "q": "(AmE) Please write ___ as soon as you get there.",
+   "hint": "Напишіть займенник без прийменника.",
+   "answer": [
+    "me"
+   ],
+   "why": "В AmE *write* може брати особу без *to*: *write me*. У BrE — *write to me*."
+  },
+  {
+   "id": "british-american-grammar-23",
+   "type": "fill",
+   "q": "(BrE) The government ___ divided on this issue.",
+   "hint": "(члени уряду мають різні думки)",
+   "answer": [
+    "are",
+    "is"
+   ],
+   "why": "У BrE, коли думаємо про окремих членів групи, — множина: *The government are divided.* Однина *is* теж правильна (група як ціле)."
+  },
+  {
+   "id": "british-american-grammar-24",
+   "type": "fill",
+   "q": "(BrE) She ___ English for five years before she moved to London.",
+   "hint": "(learn, Past Perfect)",
+   "answer": [
+    "had learnt",
+    "had learned",
+    "'d learnt",
+    "'d learned"
+   ],
+   "why": "У BrE минула форма *learn* — *learnt* або *learned*; AmE — *learned*. Подія до іншої минулої — Past Perfect."
+  },
+  {
+   "id": "british-american-grammar-25",
+   "type": "order",
+   "words": [
+    "Have",
+    "you",
+    "got",
+    "any",
+    "plans",
+    "for",
+    "the",
+    "weekend"
+   ],
+   "answer": [
+    "Have you got any plans for the weekend"
+   ],
+   "hint": "(BrE) У тебе є плани на вихідні?",
+   "why": "Британське питання з *have got*: *Have* + підмет + *got*."
+  },
+  {
+   "id": "british-american-grammar-26",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "have",
+    "any",
+    "plans",
+    "for",
+    "the",
+    "weekend"
+   ],
+   "answer": [
+    "Do you have any plans for the weekend"
+   ],
+   "hint": "(AmE) У тебе є плани на вихідні?",
+   "why": "Американське питання з *have*: *Do* + підмет + *have*."
+  },
+  {
+   "id": "british-american-grammar-27",
+   "type": "order",
+   "words": [
+    "I've",
+    "just",
+    "had",
+    "a",
+    "shower"
+   ],
+   "answer": [
+    "I've just had a shower"
+   ],
+   "hint": "(BrE) Я щойно прийняв душ.",
+   "why": "BrE: Present Perfect з *just* і колокація *have a shower*."
+  },
+  {
+   "id": "british-american-grammar-28",
+   "type": "order",
+   "words": [
+    "We",
+    "played",
+    "football",
+    "on",
+    "the",
+    "weekend"
+   ],
+   "answer": [
+    "We played football on the weekend",
+    "On the weekend we played football"
+   ],
+   "hint": "(AmE) На вихідних ми грали у футбол.",
+   "why": "AmE — *on the weekend*; обставину часу можна поставити й на початок."
+  },
+  {
+   "id": "british-american-grammar-29",
+   "type": "order",
+   "words": [
+    "She",
+    "suggested",
+    "that",
+    "he",
+    "see",
+    "a",
+    "doctor"
+   ],
+   "answer": [
+    "She suggested that he see a doctor"
+   ],
+   "hint": "(AmE) Вона порадила йому піти до лікаря.",
+   "why": "Після *suggest that* — subjunctive: базова форма *see* без *-s*."
+  },
+  {
+   "id": "british-american-grammar-30",
+   "type": "order",
+   "words": [
+    "You",
+    "needn't",
+    "worry",
+    "about",
+    "it"
+   ],
+   "answer": [
+    "You needn't worry about it"
+   ],
+   "hint": "(BrE) Тобі не треба про це хвилюватися.",
+   "why": "*needn't* + базова форма без *to* — типово для BrE."
+  }
+ ]
+}

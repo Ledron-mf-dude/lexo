@@ -66,7 +66,7 @@
     "look",
     "looks",
     "am looking",
-    "looked"
+    "looking"
    ],
    "answer": 2,
    "why": "*this month* — обмежений період: зараз, тимчасово я шукаю квартиру. Тимчасові ситуації — Present Continuous: *I am looking*."
@@ -349,6 +349,119 @@
     "watches"
    ],
    "why": "*every evening* — звичка, Present Simple. Дієслова на *-ch, -sh, -s, -x, -o* отримують *-es*: *watches*."
+  },
+  {
+   "id": "present-simple-vs-continuous-29",
+   "type": "choice",
+   "q": "\"What ___?\" — \"I'm a nurse.\"",
+   "options": [
+    "are you doing",
+    "do you do",
+    "you do",
+    "does you do"
+   ],
+   "answer": 1,
+   "why": "Відповідь називає професію, отже питали «ким ви працюєте?» — *What do you do?* (Present Simple, постійне). *What are you doing?* означає «що ви робите зараз?», і відповідь була б про дію цієї миті."
+  },
+  {
+   "id": "present-simple-vs-continuous-30",
+   "type": "choice",
+   "q": "Prices ___ up very fast this year.",
+   "options": [
+    "go",
+    "goes",
+    "are going",
+    "going"
+   ],
+   "answer": 2,
+   "why": "Зміна, яка відбувається в цей період (*this year*), — Present Continuous: *Prices are going up.* *go* описувало б постійну закономірність, *goes* не узгоджується з множиною, а *going* без *are* — неповна форма."
+  },
+  {
+   "id": "present-simple-vs-continuous-31",
+   "type": "fill",
+   "q": "How often ___ you go to the dentist?",
+   "answer": [
+    "do"
+   ],
+   "why": "*How often…?* питає про регулярність, тому Present Simple; з *you* допоміжне дієслово — *do*: *How often do you go to the dentist?*"
+  },
+  {
+   "id": "present-simple-vs-continuous-32",
+   "type": "choice",
+   "q": "I ___ this word. What does it mean?",
+   "options": [
+    "am not understanding",
+    "don't understand",
+    "not understand",
+    "doesn't understand"
+   ],
+   "answer": 1,
+   "why": "*understand* — дієслово стану, воно не вживається в Continuous навіть про цю мить: *I don't understand this word.* Заперечення потребує *don't*; *doesn't* — для he / she / it."
+  },
+  {
+   "id": "present-simple-vs-continuous-33",
+   "type": "fill",
+   "q": "My dad ___ (fix) cars. That's his job.",
+   "answer": [
+    "fixes"
+   ],
+   "why": "Робота — постійна ситуація, тому Present Simple. *My dad* = *he*, а після *-x* додаємо *-es*: *fix → fixes*."
+  },
+  {
+   "id": "present-simple-vs-continuous-34",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "never",
+    "late",
+    "for",
+    "work"
+   ],
+   "answer": [
+    "He is never late for work"
+   ],
+   "why": "Прислівник частоти стоїть після *be*: *He is never late for work.* З іншими дієсловами він стояв би перед ними: *He never comes late.*",
+   "hint": "Він ніколи не запізнюється на роботу."
+  },
+  {
+   "id": "present-simple-vs-continuous-35",
+   "type": "choice",
+   "q": "Be quiet, please. I ___ to the news.",
+   "options": [
+    "listen",
+    "listens",
+    "am listen",
+    "am listening"
+   ],
+   "answer": 3,
+   "why": "Прохання *Be quiet* показує, що дія відбувається цієї миті, — Present Continuous: *I am listening to the news.* *listen* означало б звичку, а *am listen* — зламана форма: після *am* потрібне *-ing*."
+  },
+  {
+   "id": "present-simple-vs-continuous-36",
+   "type": "fill",
+   "q": "We ___ (not / go) out much these days. We're saving money.",
+   "answer": [
+    "aren't going",
+    "are not going",
+    "'re not going",
+    "don't go",
+    "do not go"
+   ],
+   "why": "*these days* описує теперішній період, і тут природні обидва часи: *We aren't going out much* (тимчасова ситуація) або *We don't go out much* (так тепер зазвичай)."
+  },
+  {
+   "id": "present-simple-vs-continuous-37",
+   "type": "choice",
+   "q": "The film ___ at half past seven tonight, so don't be late.",
+   "options": [
+    "starts",
+    "is start",
+    "start",
+    "starting"
+   ],
+   "answer": 0,
+   "why": "Розклад (сеанси, поїзди, уроки) — Present Simple навіть про майбутнє: *The film starts at half past seven.* *The film* = *it*, тому з *-s*; *is start* і *starting* без *is* — неправильні форми."
   }
  ]
 }

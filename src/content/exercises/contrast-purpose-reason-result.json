@@ -63,7 +63,7 @@
     "although"
    ],
    "answer": 1,
-   "why": "Перед іменником — *because of*: *because of the weather*."
+   "why": "Перед іменником — *because of*: *because of the weather*. *because* і *although* вимагають речення з дієсловом; *so* вводить наслідок."
   },
   {
    "id": "contrast-purpose-reason-result-6",
@@ -115,7 +115,7 @@
     "she was"
    ],
    "answer": 0,
-   "why": "Після *despite* — *-ing*: *Despite being tired*."
+   "why": "Після *despite* — *-ing*: *Despite being tired*. Початкова форма й інфінітив після прийменника неможливі; перед реченням *she was* потрібне *although* або *despite the fact that*."
   },
   {
    "id": "contrast-purpose-reason-result-10",
@@ -138,16 +138,17 @@
     "Despite",
     "In spite of"
    ],
-   "why": "Після *Despite / In spite of* — *-ing* або іменник: *Despite being tired*."
+   "why": "Після *Despite / In spite of* — *-ing* або іменник: *Despite being tired*. *Although* тут не підходить: після нього потрібні підмет і дієслово (*Although she was tired*)."
   },
   {
    "id": "contrast-purpose-reason-result-12",
    "type": "fill",
    "q": "He saved money ___ that he could buy a car.",
    "answer": [
-    "so"
+    "so",
+    "in order"
    ],
-   "why": "*so that* + речення: *so that he could buy a car*."
+   "why": "*so that* + речення (часто з *could*) — мета: *so that he could buy a car*. Формальний варіант — *in order that*."
   },
   {
    "id": "contrast-purpose-reason-result-13",
@@ -156,7 +157,7 @@
    "answer": [
     "not"
    ],
-   "why": "Заперечна мета — *in order not to* + дієслово (*not* перед *to*)."
+   "why": "Заперечна мета — *in order not to* + дієслово: *not* стоїть перед *to*."
   },
   {
    "id": "contrast-purpose-reason-result-14",
@@ -166,7 +167,7 @@
     "due",
     "owing"
    ],
-   "why": "*due to / owing to* + іменник: *due to the storm*."
+   "why": "*due to / owing to* + іменник — формальна причина: *due to the storm*. *because* тут не підходить: після пропуску вже стоїть *to*."
   },
   {
    "id": "contrast-purpose-reason-result-15",
@@ -177,7 +178,7 @@
     "Since",
     "Because"
    ],
-   "why": "Відома причина на початку — *As / Since* (або *Because*)."
+   "why": "Відома причина на початку речення — *As / Since* (або *Because*) + речення. *Because of* не підходить: далі йде речення *it was late*, а не іменник."
   },
   {
    "id": "contrast-purpose-reason-result-16",
@@ -242,7 +243,7 @@
     "Because"
    ],
    "answer": 0,
-   "why": "*Despite the fact that* + речення. *Although the fact* — помилка."
+   "why": "*Despite the fact that* + речення. *Although the fact* — помилка: після *although* одразу йдуть підмет і дієслово (*Although he was ill*). *However* і *Because* з *the fact that* не поєднуються."
   },
   {
    "id": "contrast-purpose-reason-result-21",
@@ -263,7 +264,7 @@
     "Although it was raining, we went for a walk",
     "We went for a walk although it was raining"
    ],
-   "why": "*although* + речення; частини можна міняти місцями.",
+   "why": "*although* + речення; частини можна міняти місцями. Якщо *although* на початку — після першої частини кома; *but* у другій частині не потрібне.",
    "hint": "Хоч і йшов дощ, ми пішли гуляти."
   },
   {
@@ -283,7 +284,7 @@
     "I spoke slowly so that she could understand",
     "So that she could understand I spoke slowly"
    ],
-   "why": "*so that* + *could* — мета: щоб вона зрозуміла.",
+   "why": "*so that* + підмет + *could* — мета в минулому: щоб вона зрозуміла. Тут у мети інший підмет (*she*), тому не *to understand*.",
    "hint": "Я говорив повільно, щоб вона зрозуміла."
   },
   {
@@ -302,7 +303,7 @@
     "We stayed inside because of the heat",
     "Because of the heat we stayed inside"
    ],
-   "why": "Перед іменником (*the heat*) — *because of*.",
+   "why": "Перед іменником (*the heat*) — *because of*; саме *because* вимагало б речення (*because it was hot*).",
    "hint": "Ми залишилися всередині через спеку."
   },
   {
@@ -329,7 +330,7 @@
     "However"
    ],
    "answer": 1,
-   "why": "Перед *-ing* — *Despite*. *Although* і *Even though* вимагають підмета й дієслова."
+   "why": "Перед *-ing* — *Despite*. *Although* і *Even though* вимагають підмета й дієслова (*Although she was tired*); *However* починає окреме речення й не стоїть перед *-ing*."
   },
   {
    "id": "contrast-purpose-reason-result-26",
@@ -342,7 +343,7 @@
     "in spite"
    ],
    "answer": 1,
-   "why": "Ще невідомо, чи ти прийдеш, — умова: *even if*. *even though* — про відомий факт.",
+   "why": "Ще невідомо, чи ти прийдеш, — це умова: *even if* («навіть якщо»). *even though* і *although* — про відомий факт («хоча ти не прийдеш»); *in spite* потребує *of* та іменника.",
    "hint": "(ще невідомо, чи ти прийдеш)"
   },
   {
@@ -356,7 +357,7 @@
     "such as"
    ],
    "answer": 1,
-   "why": "У ролі, на посаді — *as*: *He works as a waiter.* *like* — «схоже на»."
+   "why": "У ролі, на посаді — *as*: *He works as a waiter.* *like a waiter* — «схоже на офіціанта», а він ним справді працює; *as if* вимагає речення; *such as* вводить приклади."
   },
   {
    "id": "contrast-purpose-reason-result-28",
@@ -365,7 +366,165 @@
    "answer": [
     "not"
    ],
-   "why": "*so as not to* + дієслово — заперечна мета."
+   "why": "*so as not to* + дієслово — заперечна мета: *not* стоїть перед *to*."
+  },
+  {
+   "id": "contrast-purpose-reason-result-29",
+   "type": "choice",
+   "q": "He looks ___ he hasn't slept for days.",
+   "options": [
+    "like as",
+    "as if",
+    "as",
+    "such as"
+   ],
+   "answer": 1,
+   "why": "«Ніби», «наче» перед реченням — *as if* (або *as though*). *like as* — не існує; саме *as* перед реченням означає «так, як» або «оскільки»; *such as* вводить приклади."
+  },
+  {
+   "id": "contrast-purpose-reason-result-30",
+   "type": "choice",
+   "q": "The coat was really expensive. I bought it, ___.",
+   "options": [
+    "although",
+    "despite",
+    "though",
+    "even if"
+   ],
+   "answer": 2,
+   "why": "У кінці речення після коми «втім, усе ж» — лише *though*. *although* і *even if* мають стояти перед реченням, а *despite* — перед іменником."
+  },
+  {
+   "id": "contrast-purpose-reason-result-31",
+   "type": "choice",
+   "q": "It was ___ a boring lecture that half the students left.",
+   "options": [
+    "so",
+    "very",
+    "too",
+    "such"
+   ],
+   "answer": 3,
+   "why": "Перед *a* + прикметник + іменник — *such*: *such a boring lecture that…* *so* стоїть перед самим прикметником (*so boring that*); *very* і *too* не поєднуються з *that*-наслідком."
+  },
+  {
+   "id": "contrast-purpose-reason-result-32",
+   "type": "choice",
+   "q": "We took a taxi ___ be late for the interview.",
+   "options": [
+    "so as not to",
+    "for not",
+    "so that not",
+    "not for to"
+   ],
+   "answer": 0,
+   "why": "Заперечна мета — *so as not to* (або *in order not to*) + дієслово. *for not be* — калька з «щоб не»; після *so that* потрібне ціле речення (*so that we wouldn't be late*)."
+  },
+  {
+   "id": "contrast-purpose-reason-result-33",
+   "type": "fill",
+   "q": "Write the address down ___ case you forget it.",
+   "answer": [
+    "in"
+   ],
+   "why": "*in case* — «на випадок, якщо»: записуємо заздалегідь, про всяк випадок. Після *in case* — теперішній час (*you forget*), не *will*."
+  },
+  {
+   "id": "contrast-purpose-reason-result-34",
+   "type": "fill",
+   "q": "The company lost a lot of money. As a ___, fifty people lost their jobs.",
+   "answer": [
+    "result",
+    "consequence"
+   ],
+   "why": "*As a result,* — наслідок окремим реченням, після нього кома. Так само кажуть *As a consequence,*."
+  },
+  {
+   "id": "contrast-purpose-reason-result-35",
+   "type": "fill",
+   "q": "___ though he had studied all night, he failed the exam.",
+   "answer": [
+    "Even"
+   ],
+   "why": "*Even though* — підсилене «хоча» про реальний факт: він справді вчився всю ніч. *Even if* тут не підходить: це не умова."
+  },
+  {
+   "id": "contrast-purpose-reason-result-36",
+   "type": "fill",
+   "q": "She talks ___ if she knew everything about cars.",
+   "answer": [
+    "as"
+   ],
+   "why": "*as if* + речення — «ніби», «наче». Минулий час *knew* показує, що насправді вона не знає."
+  },
+  {
+   "id": "contrast-purpose-reason-result-37",
+   "type": "fill",
+   "q": "I went to the bakery ___ some bread.",
+   "answer": [
+    "for"
+   ],
+   "why": "Мета, виражена іменником, — *for* + іменник: *for some bread*. Перед дієсловом було б *to*: *to buy some bread*.",
+   "hint": "(по хліб)"
+  },
+  {
+   "id": "contrast-purpose-reason-result-38",
+   "type": "order",
+   "words": [
+    "We",
+    "enjoyed",
+    "the",
+    "trip",
+    "despite",
+    "the",
+    "rain"
+   ],
+   "answer": [
+    "We enjoyed the trip despite the rain",
+    "Despite the rain we enjoyed the trip"
+   ],
+   "why": "*despite* + іменник, без *of*; зворот може стояти на початку або в кінці.",
+   "hint": "Ми отримали задоволення від поїздки попри дощ."
+  },
+  {
+   "id": "contrast-purpose-reason-result-39",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "so",
+    "cold",
+    "that",
+    "the",
+    "lake",
+    "froze"
+   ],
+   "answer": [
+    "It was so cold that the lake froze"
+   ],
+   "why": "*so* + прикметник + *that* + наслідок: «так холодно, що…».",
+   "hint": "Було так холодно, що озеро замерзло."
+  },
+  {
+   "id": "contrast-purpose-reason-result-40",
+   "type": "order",
+   "words": [
+    "He",
+    "whispered",
+    "so",
+    "as",
+    "not",
+    "to",
+    "wake",
+    "the",
+    "baby"
+   ],
+   "answer": [
+    "He whispered so as not to wake the baby",
+    "So as not to wake the baby he whispered"
+   ],
+   "why": "Заперечна мета — *so as not to* + дієслово: *not* стоїть перед *to*.",
+   "hint": "Він шепотів, щоб не розбудити дитину."
   }
  ]
 }

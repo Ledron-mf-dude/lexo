@@ -14,6 +14,8 @@ tags: [something, anything, nothing, everything, someone, anyone, nobody, everyb
 | **-one / -body** (люди) | someone / somebody | anyone / anybody | no one / nobody | everyone / everybody |
 | **-where** (місце) | somewhere | anywhere | nowhere | everywhere |
 
+Ці слова складаються з двох частин: перша показує «який» (*some-* якийсь, *any-* будь-який / хоч якийсь, *no-* жоден, *every-* кожен), друга — «що» (*-thing* річ, *-one / -body* людина, *-where* місце). *-one* і *-body* однакові за значенням; *-body* трохи розмовніше. *No one* пишуть окремо (рідше *no-one*), а решту — разом.
+
 ## Some- чи any-?
 
 | Форма | Слово | Приклад |
@@ -29,6 +31,8 @@ tags: [something, anything, nothing, everything, someone, anyone, nobody, everyb
 - *I saw **nobody**.* = *I didn't see **anybody**.*
 - *There's **nothing** to do.*
 - ~~*I didn't see nobody.*~~ (див. «Подвійне заперечення: I don't know anything»)
+- На початку речення як підмет — лише *no-*: ***Nobody** came.* (не ~~*Anybody didn't come*~~).
+- Коротка відповідь: *What did you buy? — **Nothing**.* / *Who called? — **No one**.*
 
 ## Every-
 
@@ -85,5 +89,8 @@ tags: [something, anything, nothing, everything, someone, anyone, nobody, everyb
 - ✗ *Somebody left his umbrella.* (his — застаріле; стать невідома — their) → ✓ *Somebody left **their** umbrella.*
 - ✗ *Do you want something other?* → ✓ *Do you want something **else**?*
 - ✗ *Every of them was late.* → ✓ ***Every one** of them was late.* / *Each of them was late.* / *All of them were late.*
+- ✗ *Anybody didn't come to the meeting.* → ✓ ***Nobody** came to the meeting.*
+- ✗ *Nobody don't know the answer.* → ✓ *Nobody **knows** the answer.*
+- ✗ *Everyone have to bring a passport.* → ✓ *Everyone **has** to bring a passport.*
 
 Див. «Займенники», «Quantifiers».

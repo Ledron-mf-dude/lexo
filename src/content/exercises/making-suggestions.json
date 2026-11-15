@@ -1,0 +1,389 @@
+{
+ "questions": [
+  {
+   "id": "making-suggestions-1",
+   "type": "choice",
+   "q": "It's a lovely day. Let's ___ for a walk.",
+   "options": [
+    "go",
+    "going",
+    "to go",
+    "goes"
+   ],
+   "answer": 0,
+   "why": "Після *Let's* — базова форма без *to*: *Let's go for a walk.* *to go* і *going* — типові помилки; *goes* — особова форма, не вживається після *Let's*."
+  },
+  {
+   "id": "making-suggestions-2",
+   "type": "choice",
+   "q": "How about ___ a pizza tonight?",
+   "options": [
+    "order",
+    "ordering",
+    "we order",
+    "to order"
+   ],
+   "answer": 1,
+   "why": "Після *How about* — *-ing* (або іменник): *How about ordering a pizza?* *to order* і *order* — неправильна форма після прийменника *about*."
+  },
+  {
+   "id": "making-suggestions-3",
+   "type": "choice",
+   "q": "___ we meet at the station at six?",
+   "options": [
+    "How about",
+    "Let's",
+    "Shall",
+    "Would"
+   ],
+   "answer": 2,
+   "why": "*Shall we* + базова форма? — пропозиція у формі питання: *Shall we meet…?* *Let's* не ставлять у питання з *we*; *How about* потребує *-ing*; *Would we meet* — не пропозиція."
+  },
+  {
+   "id": "making-suggestions-4",
+   "type": "choice",
+   "q": "Why don't we ___ Anna? She knows the city well.",
+   "options": [
+    "asking",
+    "to ask",
+    "asked",
+    "ask"
+   ],
+   "answer": 3,
+   "why": "*Why don't we* + базова форма — дружня пропозиція: *Why don't we ask Anna?* *asking / to ask / asked* — неправильні форми після *don't*."
+  },
+  {
+   "id": "making-suggestions-5",
+   "type": "choice",
+   "q": "Would you like ___ dinner with us on Friday?",
+   "options": [
+    "to have",
+    "have",
+    "having",
+    "had"
+   ],
+   "answer": 0,
+   "why": "Після *Would you like* — *to* + дієслово: *Would you like to have dinner…?* *having* — помилка (*like doing* — це про звичку, без *would*)."
+  },
+  {
+   "id": "making-suggestions-6",
+   "type": "choice",
+   "q": "Let's ___ about work tonight. Let's just relax.",
+   "options": [
+    "don't talk",
+    "not talk",
+    "not to talk",
+    "no talk"
+   ],
+   "answer": 1,
+   "why": "«Давай не будемо» — *Let's not* + базова форма: *Let's not talk about work.* *Let's don't* — неправильно; *not to talk* — зайве *to*."
+  },
+  {
+   "id": "making-suggestions-7",
+   "type": "choice",
+   "q": "Let's take a break, ___?",
+   "options": [
+    "will we",
+    "don't we",
+    "shall we",
+    "let's we"
+   ],
+   "answer": 2,
+   "why": "Тег після *Let's…* — завжди *shall we?*: *Let's take a break, shall we?* *don't we* і *will we* після *Let's* не вживаються."
+  },
+  {
+   "id": "making-suggestions-8",
+   "type": "choice",
+   "q": "— What shall we do on Saturday? — ___ go to the new museum.",
+   "options": [
+    "Shall",
+    "How about",
+    "Would you like",
+    "We could"
+   ],
+   "answer": 3,
+   "why": "Після пропуску стоїть базова форма *go*, тому *We could go…* — м'яка пропозиція. *How about* потребує *going*; *Would you like* — *to go*; *Shall go* без підмета неможливе."
+  },
+  {
+   "id": "making-suggestions-9",
+   "type": "choice",
+   "q": "— I've got a terrible headache. — ___ you lie down for a bit?",
+   "options": [
+    "Why don't",
+    "Let's",
+    "How about",
+    "Shall"
+   ],
+   "answer": 0,
+   "why": "*Why don't you* + базова форма — порада іншій людині: *Why don't you lie down?* *Let's you* неможливе; *How about you lie* — розмовне, але після *How about* звично *-ing*; *Shall you* не вживаємо (*shall* — тільки з *I / we*)."
+  },
+  {
+   "id": "making-suggestions-10",
+   "type": "choice",
+   "q": "— Shall we go to the beach tomorrow? — ___ I'm working all day.",
+   "options": [
+    "Yes, let's!",
+    "I'm afraid I can't.",
+    "Good idea!",
+    "Why not?"
+   ],
+   "answer": 1,
+   "why": "Друга частина (*I'm working all day*) пояснює відмову, тому *I'm afraid I can't.* Решта варіантів — згода, яка суперечить поясненню."
+  },
+  {
+   "id": "making-suggestions-11",
+   "type": "choice",
+   "q": "— Do you fancy ___ a film tonight? — Sounds good!",
+   "options": [
+    "to watch",
+    "watch",
+    "watching",
+    "watched"
+   ],
+   "answer": 2,
+   "why": "Після *Do you fancy* (BrE, розмовне) — *-ing* або іменник: *Do you fancy watching a film?* *to watch* і *watch* тут неграматичні."
+  },
+  {
+   "id": "making-suggestions-12",
+   "type": "choice",
+   "q": "I suggest ___ early to avoid the traffic.",
+   "options": [
+    "to leave",
+    "leave",
+    "left",
+    "leaving"
+   ],
+   "answer": 3,
+   "why": "Після *suggest* — *-ing* або *(that)* + речення: *I suggest leaving early* / *I suggest we leave early.* *suggest to leave* — типова помилка."
+  },
+  {
+   "id": "making-suggestions-13",
+   "type": "choice",
+   "q": "Shall ___ carry your bag? It looks heavy.",
+   "options": [
+    "I",
+    "we",
+    "you",
+    "they"
+   ],
+   "answer": 0,
+   "why": "Пропозиція допомогти — *Shall I…?*: «Давайте я понесу». *Shall* у пропозиціях — лише з *I / we*; *Shall we carry your bag* означало б «понесемо разом», а за змістом пропонує одна людина."
+  },
+  {
+   "id": "making-suggestions-14",
+   "type": "choice",
+   "q": "We've got the cake and the candles. ___ the drinks?",
+   "options": [
+    "How about to buy",
+    "What about",
+    "Let's about",
+    "Shall we about"
+   ],
+   "answer": 1,
+   "why": "*What about* + іменник — «а як щодо…?», нагадування про те, що забули: *What about the drinks?* *How about to buy* — після *about* не *to*; *Let's about* і *Shall we about* неграматичні."
+  },
+  {
+   "id": "making-suggestions-15",
+   "type": "fill",
+   "q": "Let's ___ (have) a picnic in the park!",
+   "answer": [
+    "have"
+   ],
+   "why": "Після *Let's* — базова форма: *Let's have a picnic.*"
+  },
+  {
+   "id": "making-suggestions-16",
+   "type": "fill",
+   "q": "What about ___ (invite) your cousins too?",
+   "answer": [
+    "inviting"
+   ],
+   "why": "Після *What about* — *-ing*: *What about inviting your cousins?*"
+  },
+  {
+   "id": "making-suggestions-17",
+   "type": "fill",
+   "q": "Would you like ___ come to my birthday party?",
+   "answer": [
+    "to"
+   ],
+   "why": "*Would you like to* + дієслово — ввічливе запрошення: *Would you like to come…?*"
+  },
+  {
+   "id": "making-suggestions-18",
+   "type": "fill",
+   "q": "— Let's paint the kitchen yellow. — Yes, ___!",
+   "answer": [
+    "let's"
+   ],
+   "why": "Коротка згода на пропозицію з *Let's* — *Yes, let's!*"
+  },
+  {
+   "id": "making-suggestions-19",
+   "type": "fill",
+   "q": "— Would you like to join us for lunch? — I'd ___ to!",
+   "answer": [
+    "love"
+   ],
+   "why": "Тепла згода на запрошення — *I'd love to!* Після *to* дієслово не повторюємо."
+  },
+  {
+   "id": "making-suggestions-20",
+   "type": "fill",
+   "q": "Why ___ we take the train instead of driving?",
+   "answer": [
+    "don't"
+   ],
+   "why": "*Why don't we* + базова форма — пропозиція: «чому б нам не…»."
+  },
+  {
+   "id": "making-suggestions-21",
+   "type": "fill",
+   "q": "Where ___ we meet? Outside the cinema?",
+   "answer": [
+    "shall",
+    "should"
+   ],
+   "why": "*Where shall we meet?* — просимо пропозиції щодо місця. В AmE природно звучить і *should*."
+  },
+  {
+   "id": "making-suggestions-22",
+   "type": "fill",
+   "q": "— Let's go to the gym tonight. — I'd ___ not. I'm really tired.",
+   "answer": [
+    "rather"
+   ],
+   "why": "*I'd rather not* — ввічлива відмова «я б не хотів»."
+  },
+  {
+   "id": "making-suggestions-23",
+   "type": "order",
+   "words": [
+    "Let's",
+    "meet",
+    "at",
+    "the",
+    "café",
+    "at",
+    "five"
+   ],
+   "answer": [
+    "Let's meet at the café at five"
+   ],
+   "hint": "Давай зустрінемося в кав'ярні о п'ятій.",
+   "why": "*Let's* + базова форма; потім місце, потім час."
+  },
+  {
+   "id": "making-suggestions-24",
+   "type": "order",
+   "words": [
+    "Shall",
+    "we",
+    "order",
+    "some",
+    "food"
+   ],
+   "answer": [
+    "Shall we order some food"
+   ],
+   "hint": "Може, замовимо щось поїсти?",
+   "why": "*Shall we* + базова форма — пропозиція-питання."
+  },
+  {
+   "id": "making-suggestions-25",
+   "type": "order",
+   "words": [
+    "How",
+    "about",
+    "going",
+    "to",
+    "the",
+    "cinema",
+    "tonight"
+   ],
+   "answer": [
+    "How about going to the cinema tonight"
+   ],
+   "hint": "Як щодо кіно сьогодні ввечері?",
+   "why": "*How about* + *-ing*; час у кінці."
+  },
+  {
+   "id": "making-suggestions-26",
+   "type": "order",
+   "words": [
+    "Why",
+    "don't",
+    "you",
+    "ask",
+    "your",
+    "teacher"
+   ],
+   "answer": [
+    "Why don't you ask your teacher"
+   ],
+   "hint": "Може, запитаєш учителя?",
+   "why": "*Why don't you* + базова форма — порада іншій людині."
+  },
+  {
+   "id": "making-suggestions-27",
+   "type": "order",
+   "words": [
+    "Let's",
+    "not",
+    "go",
+    "out",
+    "tonight"
+   ],
+   "answer": [
+    "Let's not go out tonight",
+    "Tonight let's not go out"
+   ],
+   "hint": "Давай сьогодні нікуди не підемо.",
+   "why": "*Let's not* + базова форма."
+  },
+  {
+   "id": "making-suggestions-28",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "to",
+    "come",
+    "with",
+    "us"
+   ],
+   "answer": [
+    "Would you like to come with us"
+   ],
+   "hint": "Хочеш піти з нами?",
+   "why": "*Would you like to* + дієслово — ввічливе запрошення."
+  },
+  {
+   "id": "making-suggestions-29",
+   "type": "choice",
+   "q": "Which reply is a polite refusal?",
+   "options": [
+    "Great idea!",
+    "Sounds good.",
+    "Maybe another time.",
+    "Why not?"
+   ],
+   "answer": 2,
+   "why": "*Maybe another time* — «може, іншим разом»: м'яка відмова. *Great idea!*, *Sounds good* і *Why not?* — згода."
+  },
+  {
+   "id": "making-suggestions-30",
+   "type": "choice",
+   "q": "We could ___ the bikes instead of walking.",
+   "options": [
+    "to take",
+    "taking",
+    "took",
+    "take"
+   ],
+   "answer": 3,
+   "why": "Після *could* — базова форма без *to*: *We could take the bikes.*"
+  }
+ ]
+}

@@ -7,6 +7,21 @@ tags: [there is, there are, there was, there were, there will be, there has been
 
 `There is / there are` — щоб сказати, що щось **існує чи знаходиться** десь. Підмет — іменник **після** дієслова.
 
+## Як вибрати
+
+1. Повідомляєте, що щось **є / існує** десь (нова інформація)? — *There is* (однина, нелічильне) / *There are* (множина).
+2. Перелік — дієслово за першим іменником: *There is a book and two pens.*
+3. Час — у *be*: *There was / were*, *There will be*, *There has been*.
+4. Питання — *Is there…? / Are there…?*; *How many … are there?*
+5. Модальне — *There might be*; «здається, є» — *There seems to be*.
+
+## Пастки перекладу
+
+- «На столі книжка» — *There is a book on the table*: українське речення без дієслова англійською потребує *there is*.
+- «У мене є машина» — *I have a car*, а не *At me there is a car*.
+- «Є питання?» — *Are there any questions?*
+- *There is* не замінює *it*: «Тут холодно» — *It's cold here*.
+
 ## Форми
 
 | Час | Однина / нелічильне | Множина |
@@ -60,20 +75,18 @@ tags: [there is, there are, there was, there were, there will be, there has been
 
 Українське «у мене є» — **have**, а «є, існує десь» — **there is**: *I **have** a car.* / ***There is** a car outside.* Не *There is a car at me*.
 
-## Як вибрати
+## Спершу there, далі it / they
 
-1. Повідомляєте, що щось **є / існує** десь (нова інформація)? — *There is* (однина, нелічильне) / *There are* (множина).
-2. Перелік — дієслово за першим іменником: *There is a book and two pens.*
-3. Час — у *be*: *There was / were*, *There will be*, *There has been*.
-4. Питання — *Is there…? / Are there…?*; *How many … are there?*
-5. Модальне — *There might be*; «здається, є» — *There seems to be*.
+`There is / are` лише **вводить** нову річ. Коли про неї говорять далі, беруть `it` або `they`:
 
-## Пастки перекладу
+- ***There is** a café on the corner. **It** is very cosy.* — На розі є кав'ярня. Вона дуже затишна.
+- ***There are** two parks in our town. **They** are big.*
 
-- «На столі книжка» — *There is a book on the table*: українське речення без дієслова англійською потребує *there is*.
-- «У мене є машина» — *I have a car*, а не *At me there is a car*.
-- «Є питання?» — *Are there any questions?*
-- *There is* не замінює *it*: «Тут холодно» — *It's cold here*.
+Тому не *There is a café. There is cosy.* Докладніше про вибір між `there` та `it` — у статті «There чи it: підготовчий підмет».
+
+## Місце й час у реченні
+
+Місце зазвичай стоїть у кінці: *There is a supermarket **near my house**.* Якщо почати з місця, `there is` однаково потрібне: ***In my street** there is a supermarket.*
 
 ## Типові помилки
 
@@ -85,5 +98,5 @@ tags: [there is, there are, there was, there were, there will be, there has been
 - ✗ *There is a lot of people here.* → ✓ *There **are** a lot of people here.*
 - ✗ *How many people there are?* → ✓ *How many people **are there**?*
 - ✗ *At me there is a car.* → ✓ ***I have** a car.*
-
-Порівняйте з `it`: «There чи it».
+- ✗ *There isn't some milk in the fridge.* → ✓ *There isn't **any** milk in the fridge.*
+- ✗ *There have a big park in my city.* → ✓ ***There is** a big park in my city.*

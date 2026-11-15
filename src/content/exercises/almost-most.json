@@ -19,12 +19,12 @@
    "q": "___ all the students passed the exam.",
    "options": [
     "Almost",
-    "Most",
+    "Most of",
     "Mostly of",
     "The most"
    ],
    "answer": 0,
-   "why": "«Майже всі» — *Almost all*. *Most all* — розмовне AmE; *Mostly of* і *The most* — неграматично."
+   "why": "«Майже всі» — *Almost all*: *almost* уточнює *all*. *Most of all the students*, *Mostly of all* і *The most all* — неграматично: «більшість» і «всі» разом не стоять."
   },
   {
    "id": "almost-most-3",
@@ -58,12 +58,12 @@
    "q": "___ everyone came to the meeting.",
    "options": [
     "Almost",
-    "Most",
-    "Mostly",
+    "Most of",
+    "Almost all",
     "The most"
    ],
    "answer": 0,
-   "why": "«Майже всі» перед *everyone* — *Almost*. *Most everyone* — розмовне AmE; *Mostly* і *The most* — неграматично."
+   "why": "«Майже всі» перед *everyone* — *Almost everyone*. *Most of everyone* і *The most everyone* — неграматично; *Almost all everyone* — зайве *all*, бо *everyone* вже означає «всі»."
   },
   {
    "id": "almost-most-6",
@@ -86,10 +86,10 @@
     "Most",
     "Almost",
     "Most of",
-    "Mostly"
+    "The most"
    ],
    "answer": 0,
-   "why": "«Більшість дітей» — *Most children*. *Almost children* — бракує *all*; *Most of children* — бракує *the*; *Mostly children* — «переважно діти», інший зміст."
+   "why": "«Більшість дітей» — *Most children*. *Almost children* — бракує *all*; *Most of children* — бракує *the*; *The most children* — найвищий ступінь, а не «більшість»."
   },
   {
    "id": "almost-most-8",
@@ -109,10 +109,10 @@
    "type": "fill",
    "q": "I've read ___ of his books.",
    "answer": [
-    "most",
-    "almost all"
+    "most"
    ],
-   "why": "«Більшість його книжок» — *most of his books* (або *almost all of*)."
+   "why": "«Більшість його книжок» — *most of his books*: перед *his* потрібне *of*. *almost of* не кажуть — було б *almost all of his books* («майже всі»).",
+   "hint": "(більшість)"
   },
   {
    "id": "almost-most-10",
@@ -122,7 +122,8 @@
     "almost",
     "nearly"
    ],
-   "why": "«Майже завжди» — *almost always* (також *nearly*)."
+   "why": "«Майже завжди» — *almost always* (також *nearly always*): *almost* уточнює прислівник *always*. *most always* у стандартній мові не кажуть.",
+   "hint": "(майже)"
   },
   {
    "id": "almost-most-11",
@@ -131,7 +132,8 @@
    "answer": [
     "Most"
    ],
-   "why": "«Більшість людей» — *Most people*."
+   "why": "«Більшість людей» загалом — *Most people*, без артикля й без *of*. *Almost people* — помилка: було б *Almost all people*.",
+   "hint": "(більшість)"
   },
   {
    "id": "almost-most-12",
@@ -146,9 +148,103 @@
     "dog"
    ],
    "answer": [
-    "Almost all my friends have a dog"
+    "Almost all my friends have a dog",
+    "My friends almost all have a dog"
    ],
-   "why": "«Майже всі» — *almost all*."
+   "why": "«Майже всі» — *almost all*: *almost* стоїть перед *all*, а не перед іменником."
+  },
+  {
+   "id": "almost-most-13",
+   "type": "choice",
+   "q": "I ___ never drink coffee after six in the evening.",
+   "options": [
+    "nearly",
+    "almost",
+    "most",
+    "the most"
+   ],
+   "answer": 1,
+   "why": "Перед заперечним *never* — тільки *almost*: *almost never*. *nearly* перед *never, nobody, nothing* не вживають; *most* і *the most* не означають «майже»."
+  },
+  {
+   "id": "almost-most-14",
+   "type": "choice",
+   "q": "___ the shops in the town centre close at six.",
+   "options": [
+    "Most",
+    "Almost",
+    "Most of",
+    "Almost of"
+   ],
+   "answer": 2,
+   "why": "Перед *the* потрібне *of*: *Most of the shops*. *Most the shops* — бракує *of*; *Almost the shops* — бракує *all*; *Almost of* — неграматично."
+  },
+  {
+   "id": "almost-most-15",
+   "type": "choice",
+   "q": "The stadium was ___ empty when we arrived, so we chose the best seats.",
+   "options": [
+    "most",
+    "most of",
+    "the most",
+    "almost"
+   ],
+   "answer": 3,
+   "why": "«Майже» перед прикметником — *almost empty*. *most empty* і *the most empty* — це ступені порівняння, які тут не мають сенсу; *most of* потребує іменника."
+  },
+  {
+   "id": "almost-most-16",
+   "type": "fill",
+   "q": "There was ___ nobody on the beach, just one man walking his dog.",
+   "answer": [
+    "almost"
+   ],
+   "why": "«Майже нікого» — *almost nobody*. Перед *nobody* не вживають *nearly*, а *most nobody* — неграматично.",
+   "hint": "(майже)"
+  },
+  {
+   "id": "almost-most-17",
+   "type": "fill",
+   "q": "Most ___ my colleagues cycle to work.",
+   "answer": [
+    "of"
+   ],
+   "why": "Перед *my / the / these / them* після *most* потрібне *of*: *most of my colleagues*. Без присвійного слова було б *most colleagues*."
+  },
+  {
+   "id": "almost-most-18",
+   "type": "order",
+   "words": [
+    "Almost",
+    "everyone",
+    "in",
+    "my",
+    "family",
+    "can",
+    "swim"
+   ],
+   "answer": [
+    "Almost everyone in my family can swim"
+   ],
+   "why": "*almost* стоїть перед словом, яке уточнює: *almost everyone* — «майже всі»."
+  },
+  {
+   "id": "almost-most-19",
+   "type": "order",
+   "words": [
+    "Most",
+    "of",
+    "the",
+    "tickets",
+    "were",
+    "sold",
+    "yesterday"
+   ],
+   "answer": [
+    "Most of the tickets were sold yesterday",
+    "Yesterday most of the tickets were sold"
+   ],
+   "why": "«Більшість квитків» (конкретних) — *most of the tickets*: перед *the* потрібне *of*."
   }
  ]
 }

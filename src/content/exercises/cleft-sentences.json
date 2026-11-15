@@ -282,6 +282,182 @@
     "was"
    ],
    "why": "*All I did was ask* — після *was* інфінітив без *to*."
+  },
+  {
+   "id": "cleft-sentences-23",
+   "type": "choice",
+   "q": "___ you who left the door open?",
+   "options": [
+    "Were it",
+    "Is it",
+    "Did it",
+    "Was it"
+   ],
+   "answer": 3,
+   "why": "Питання до it-cleft: *Was it you who…?* — *be* перед *it*; минулий час, бо двері залишили раніше. *Were it* — так починають лише книжні умови; *Did it* не утворює cleft."
+  },
+  {
+   "id": "cleft-sentences-24",
+   "type": "choice",
+   "q": "Who was it ___ told you about the party?",
+   "options": [
+    "what",
+    "which",
+    "that",
+    "where"
+   ],
+   "answer": 2,
+   "why": "Після *Who was it* підрядна частина починається з *that* (або *who*): *Who was it that told you?* *what / which / where* тут неграматичні."
+  },
+  {
+   "id": "cleft-sentences-25",
+   "type": "choice",
+   "q": "It wasn't the price that put me off — ___ the colour.",
+   "options": [
+    "it is",
+    "was it",
+    "that was",
+    "it was"
+   ],
+   "answer": 3,
+   "why": "Протиставлення в it-cleft повторює ту саму рамку: *It wasn't X…, it was Y.* *was it* — порядок питання; *it is* — інший час, ніж *wasn't*."
+  },
+  {
+   "id": "cleft-sentences-26",
+   "type": "choice",
+   "q": "It's the twins who ___ always late.",
+   "options": [
+    "is",
+    "be",
+    "are",
+    "was"
+   ],
+   "answer": 2,
+   "why": "Дієслово в підрядній частині узгоджується з виділеним словом: *the twins* — множина, тому *are*. *is / was* — однина; *be* — неособова форма."
+  },
+  {
+   "id": "cleft-sentences-27",
+   "type": "choice",
+   "q": "I missed the last bus. ___ I had to walk home.",
+   "options": [
+    "That's because",
+    "It's why",
+    "What's why",
+    "That's why"
+   ],
+   "answer": 3,
+   "why": "Підсумок-наслідок: *That's why* — «ось чому». *That's because* вводило б причину, а не наслідок; *It's why / What's why* так не кажуть."
+  },
+  {
+   "id": "cleft-sentences-28",
+   "type": "choice",
+   "q": "This is the house. ___ I grew up.",
+   "options": [
+    "It's where",
+    "That's what",
+    "This is where",
+    "This is which"
+   ],
+   "answer": 2,
+   "why": "Зворотний cleft про місце: *This is where I grew up.* *That's what* — про річ, а не місце; *This is which* — неграматично; *It's where* без попереднього контексту звучить незграбно, а тут ми показуємо будинок (*This*)."
+  },
+  {
+   "id": "cleft-sentences-29",
+   "type": "choice",
+   "q": "What we need ___ more volunteers.",
+   "hint": "Оберіть варіант, що завжди правильний.",
+   "options": [
+    "be",
+    "are being",
+    "were",
+    "is"
+   ],
+   "answer": 3,
+   "why": "Wh-cleft зазвичай узгоджується з *What* у однині: *What we need is…* У розмові з множиною трапляється й *are*, але *is* правильне завжди. *be / are being / were* — неправильна форма чи час."
+  },
+  {
+   "id": "cleft-sentences-30",
+   "type": "choice",
+   "q": "It was ___ who suggested the idea.",
+   "options": [
+    "mine",
+    "me",
+    "myself",
+    "my"
+   ],
+   "answer": 1,
+   "why": "Після *It was* у звичайному мовленні — форма додатка: *It was me who…* (дуже формально — *It was I*). *mine / my / myself* у цій позиції неможливі."
+  },
+  {
+   "id": "cleft-sentences-31",
+   "type": "fill",
+   "q": "It's not the money ___ worries me — it's the time.",
+   "answer": [
+    "that"
+   ],
+   "why": "It-cleft виділяє *the money*; про річ підрядна частина починається з *that*: *It's not the money that worries me.*"
+  },
+  {
+   "id": "cleft-sentences-32",
+   "type": "fill",
+   "q": "What I'd like to do ___ travel around Asia.",
+   "answer": [
+    "is"
+   ],
+   "why": "Wh-cleft: *What* + підмет + дієслово + *is* + виділене. Після *do is* — інфінітив без *to*: *What I'd like to do is travel…*"
+  },
+  {
+   "id": "cleft-sentences-33",
+   "type": "fill",
+   "q": "It was in this room ___ the treaty was signed.",
+   "answer": [
+    "that"
+   ],
+   "why": "Виділена обставина місця з прийменником (*in this room*) вводиться через *that*, а не *where*: *It was in this room that…*"
+  },
+  {
+   "id": "cleft-sentences-34",
+   "type": "fill",
+   "q": "The reason I called ___ that I need your advice.",
+   "answer": [
+    "is"
+   ],
+   "why": "*The reason (why) … is that…* — дієслово *is*, далі *that*, а не *because*."
+  },
+  {
+   "id": "cleft-sentences-35",
+   "type": "order",
+   "words": [
+    "Was",
+    "it",
+    "Mark",
+    "who",
+    "won",
+    "the",
+    "race"
+   ],
+   "answer": [
+    "Was it Mark who won the race"
+   ],
+   "hint": "Це Марк виграв перегони?",
+   "why": "Питання до it-cleft: *Was it* + виділене + *who* + решта."
+  },
+  {
+   "id": "cleft-sentences-36",
+   "type": "order",
+   "words": [
+    "That's",
+    "what",
+    "I",
+    "wanted",
+    "to",
+    "say"
+   ],
+   "answer": [
+    "That's what I wanted to say"
+   ],
+   "hint": "Ось що я хотів сказати.",
+   "why": "Зворотний wh-cleft: *That's what* + підмет + дієслово."
   }
  ]
 }

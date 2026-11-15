@@ -275,6 +275,189 @@
     "were"
    ],
    "why": "*were going to go camping* — план, що не здійснився."
+  },
+  {
+   "id": "future-in-the-past-23",
+   "type": "choice",
+   "q": "You ___ be here at nine. Where were you?",
+   "options": [
+    "were supposed to",
+    "were supposed",
+    "would",
+    "was supposed to"
+   ],
+   "answer": 0,
+   "why": "*were supposed to* — так домовилися, але вийшло інакше. *were supposed* — бракує *to*; *would be* не передає домовленості, що її порушили; *was* — не для *you*."
+  },
+  {
+   "id": "future-in-the-past-24",
+   "type": "choice",
+   "q": "The concert ___ at eight, but the singer fell ill and it was cancelled.",
+   "options": [
+    "is to start",
+    "was to have started",
+    "will have started",
+    "would to start"
+   ],
+   "answer": 1,
+   "why": "*was to have* + V3 — було заплановано, але не відбулося. *is to start* — теперішній відлік; *will have started* — майбутнє; *would to start* — зайве *to*."
+  },
+  {
+   "id": "future-in-the-past-25",
+   "type": "choice",
+   "q": "They said goodbye at the station. They ___ meet again.",
+   "options": [
+    "are never to",
+    "will never",
+    "were never to",
+    "never were going"
+   ],
+   "answer": 2,
+   "why": "*were (never) to* + V — книжне «(не) судилося»: оповідач знає, що було далі. *are never to* і *will never* — теперішній відлік, а розповідь про минуле; *never were going meet* — бракує *to*."
+  },
+  {
+   "id": "future-in-the-past-26",
+   "type": "choice",
+   "q": "I thought the test ___ difficult, but it was quite easy.",
+   "options": [
+    "will be",
+    "is going to be",
+    "would to be",
+    "would be"
+   ],
+   "answer": 3,
+   "why": "Після *thought* у минулому майбутнє стає *would*: *I thought the test would be difficult.* *will be* і *is going to be* — без зсуву часу; *would to be* — зайве *to*."
+  },
+  {
+   "id": "future-in-the-past-27",
+   "type": "choice",
+   "q": "___ you going to say something? Sorry, I interrupted you.",
+   "options": [
+    "Did",
+    "Were",
+    "Would",
+    "Was"
+   ],
+   "answer": 1,
+   "why": "Питання з *was / were going to*: *Were you going to say something?* — «Ти хотів щось сказати?» *Did* і *Would* не поєднуються з *going to*; *Was* — не для *you*."
+  },
+  {
+   "id": "future-in-the-past-28",
+   "type": "choice",
+   "q": "I ___ call you last night, but I fell asleep on the sofa.",
+   "options": [
+    "would",
+    "will",
+    "was going to",
+    "was about"
+   ],
+   "answer": 2,
+   "why": "Власний намір, що не здійснився, — *was going to*. *would* для цього не вживають (воно для прогнозу чи обіцянки: *I thought it would rain*); *will* — теперішній відлік; *was about* — бракує *to*."
+  },
+  {
+   "id": "future-in-the-past-29",
+   "type": "choice",
+   "q": "The plane ___ land at six, but it was delayed by fog.",
+   "options": [
+    "was due to",
+    "was due",
+    "is due to",
+    "would due to"
+   ],
+   "answer": 0,
+   "why": "*was due to* + V — мало відбутися за розкладом. *was due land* — перед дієсловом потрібне *to*; *is due to* — теперішній відлік; *would due to* — неграматично."
+  },
+  {
+   "id": "future-in-the-past-30",
+   "type": "fill",
+   "q": "I knew she ___ (not / agree), so I didn't even ask.",
+   "answer": [
+    "wouldn't agree",
+    "would not agree",
+    "wasn't going to agree",
+    "was not going to agree"
+   ],
+   "why": "Прогноз із погляду минулого (*knew*): *wouldn't agree* (також *wasn't going to agree*). *won't* після минулого *knew* зсувається в *wouldn't*."
+  },
+  {
+   "id": "future-in-the-past-31",
+   "type": "fill",
+   "q": "Sorry, I ___ (mean) to tell you earlier, but I forgot.",
+   "answer": [
+    "meant",
+    "was meaning",
+    "had meant",
+    "have been meaning",
+    "'ve been meaning"
+   ],
+   "why": "*I meant to tell you* — «збирався сказати», намір у минулому, що не здійснився. *mean – meant – meant*."
+  },
+  {
+   "id": "future-in-the-past-32",
+   "type": "fill",
+   "q": "We were ___ to meet at the cinema at seven, but nobody came.",
+   "answer": [
+    "supposed",
+    "going",
+    "due"
+   ],
+   "why": "*were supposed to* — так домовилися (також *were going to*, *were due to*); продовження з *but* показує, що не вийшло."
+  },
+  {
+   "id": "future-in-the-past-33",
+   "type": "fill",
+   "q": "I wasn't going ___ tell anyone, but it's too important.",
+   "answer": [
+    "to"
+   ],
+   "why": "Заперечення *wasn't going to* + початкова форма: «я не збирався нікому казати»."
+  },
+  {
+   "id": "future-in-the-past-34",
+   "type": "fill",
+   "q": "He left his home town in 1998. He ___ (return) only twenty years later.",
+   "answer": [
+    "would return",
+    "was to return"
+   ],
+   "why": "Погляд із минулого вперед у розповіді: *would return* або книжне *was to return* — «повернувся (як з'ясувалося згодом)».",
+   "hint": "(майбутнє з погляду минулого: would / was to)"
+  },
+  {
+   "id": "future-in-the-past-35",
+   "type": "order",
+   "words": [
+    "I",
+    "thought",
+    "it",
+    "would",
+    "be",
+    "easier"
+   ],
+   "answer": [
+    "I thought it would be easier"
+   ],
+   "why": "*thought* + *would*: майбутнє з погляду минулого.",
+   "hint": "Я думав, що буде легше."
+  },
+  {
+   "id": "future-in-the-past-36",
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "supposed",
+    "to",
+    "meet",
+    "at",
+    "the",
+    "station"
+   ],
+   "answer": [
+    "We were supposed to meet at the station"
+   ],
+   "why": "*were supposed to* + дієслово — «мали (за домовленістю)».",
+   "hint": "Ми мали зустрітися на вокзалі."
   }
  ]
 }

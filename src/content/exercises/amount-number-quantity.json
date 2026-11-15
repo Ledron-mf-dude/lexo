@@ -118,9 +118,10 @@
    "type": "fill",
    "q": "The ___ of energy we use at home has gone down.",
    "answer": [
-    "amount"
+    "amount",
+    "quantity"
    ],
-   "why": "*energy* — нелічильне: *the amount of energy*."
+   "why": "*energy* — нелічильне: *the amount of energy*. У технічному тексті можливе й *the quantity of energy*, але *number of* тут не підходить — енергію не рахують поштучно."
   },
   {
    "id": "amount-number-quantity-11",
@@ -129,9 +130,10 @@
    "answer": [
     "grows",
     "is growing",
-    "has grown"
+    "has grown",
+    "has been growing"
    ],
-   "why": "*The number of* — однина: *grows* (також *is growing*, *has grown*)."
+   "why": "*The number of* — це одне число, тому дієслово в однині: *grows* (також *is growing*, *has grown*, *has been growing*). *grow* чи *are growing* — помилка: підмет — *number*, а не *applications*."
   },
   {
    "id": "amount-number-quantity-12",
@@ -152,6 +154,115 @@
     "At the meeting a number of problems were discussed"
    ],
    "why": "*A number of problems* = «кілька проблем», дієслово в множині: *were discussed*."
+  },
+  {
+   "id": "amount-number-quantity-13",
+   "type": "choice",
+   "q": "The police found a large ___ of cash in the car.",
+   "options": [
+    "number",
+    "amount",
+    "many",
+    "few"
+   ],
+   "answer": 1,
+   "why": "*cash* — нелічильне, гроші як маса: *a large amount of cash*. *number of* — для лічильних у множині (*a large number of banknotes*); *many* і *few* не стоять після *a large*."
+  },
+  {
+   "id": "amount-number-quantity-14",
+   "type": "choice",
+   "q": "___ students in my class speak three languages.",
+   "options": [
+    "The number of",
+    "An amount of",
+    "A number of",
+    "A quantity"
+   ],
+   "answer": 2,
+   "why": "«Кілька, чимало учнів» — *A number of students* з дієсловом у множині *speak*. *The number of students* означає «кількість учнів» (число), а число не може розмовляти мовами, і дієслово тоді було б в однині; *amount of* — для нелічильних; *A quantity* без *of* неграматичне."
+  },
+  {
+   "id": "amount-number-quantity-15",
+   "type": "choice",
+   "q": "The warehouse stores huge ___ of rice and flour.",
+   "options": [
+    "number",
+    "numbers of the",
+    "quantities",
+    "amount"
+   ],
+   "answer": 2,
+   "why": "Товари на складі, партії — *huge quantities of rice and flour*. *huge amount* і *huge number* в однині вимагали б артикля *a*; *numbers of the* — і *number* не для нелічильних, і *the* зайве."
+  },
+  {
+   "id": "amount-number-quantity-16",
+   "type": "choice",
+   "q": "The number of people living alone ___ risen sharply in recent years.",
+   "options": [
+    "have",
+    "has",
+    "are",
+    "were"
+   ],
+   "answer": 1,
+   "why": "*The number of* — одне число, тому однина: *has risen*. *have* і *were* — множина, бо їх «притягує» *people*, але підмет — *number*; *are risen* — неграматична форма."
+  },
+  {
+   "id": "amount-number-quantity-17",
+   "type": "fill",
+   "q": "We wasted a huge ___ of time waiting for the bus.",
+   "answer": [
+    "amount"
+   ],
+   "why": "*time* — нелічильне: *a huge amount of time*. *number of time* — помилка; *a great deal of time* теж правильне, але в пропуск іде одне слово перед *of*."
+  },
+  {
+   "id": "amount-number-quantity-18",
+   "type": "fill",
+   "q": "A number of passengers ___ (be) injured in the accident.",
+   "answer": [
+    "were"
+   ],
+   "why": "*A number of* = «кілька, багато» → дієслово в множині: *were injured*. *was* було б правильним лише з *The number of* («кількість»)."
+  },
+  {
+   "id": "amount-number-quantity-19",
+   "type": "order",
+   "words": [
+    "the",
+    "amount",
+    "of",
+    "sugar",
+    "in",
+    "this",
+    "drink",
+    "is",
+    "shocking"
+   ],
+   "answer": [
+    "The amount of sugar in this drink is shocking"
+   ],
+   "why": "*sugar* — нелічильне, тому *the amount of sugar*; *the amount* — одна величина, дієслово в однині *is*."
+  },
+  {
+   "id": "amount-number-quantity-20",
+   "type": "order",
+   "words": [
+    "the",
+    "number",
+    "of",
+    "visitors",
+    "has",
+    "doubled",
+    "since",
+    "last",
+    "year"
+   ],
+   "answer": [
+    "The number of visitors has doubled since last year",
+    "Since last year the number of visitors has doubled"
+   ],
+   "why": "*visitors* — лічильні, тому *the number of*; *the number* — одне число, дієслово в однині *has doubled*. Обставину *since last year* можна винести на початок."
   }
  ]
 }

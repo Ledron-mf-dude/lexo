@@ -1,0 +1,414 @@
+{
+ "questions": [
+  {
+   "id": "reported-questions-commands-1",
+   "type": "choice",
+   "q": "\"Where do you work?\" → She asked me where ___.",
+   "options": [
+    "do I work",
+    "did I work",
+    "I worked",
+    "I work did"
+   ],
+   "answer": 2,
+   "why": "У непрямому питанні порядок слів розповідний (підмет + дієслово), *do* зникає, а час зсувається: *where I worked*. *did I work* — порядок прямого питання."
+  },
+  {
+   "id": "reported-questions-commands-2",
+   "type": "choice",
+   "q": "\"Are you hungry?\" → He asked me ___ I was hungry.",
+   "options": [
+    "that",
+    "if",
+    "what",
+    "do"
+   ],
+   "answer": 1,
+   "why": "Питання «так / ні» вводимо через *if* або *whether* — «чи». *that* вводить твердження, а не питання."
+  },
+  {
+   "id": "reported-questions-commands-3",
+   "type": "choice",
+   "q": "\"Sit down, please.\" → The doctor ___ me to sit down.",
+   "options": [
+    "said",
+    "told to",
+    "asked",
+    "said to"
+   ],
+   "answer": 2,
+   "why": "Ввічливе прохання → *ask* + особа + *to*: *The doctor asked me to sit down.* *said me* — помилка; після *told* особа стоїть без *to*."
+  },
+  {
+   "id": "reported-questions-commands-4",
+   "type": "choice",
+   "q": "\"Don't open the window.\" → She told me ___ the window.",
+   "options": [
+    "don't open",
+    "to not opening",
+    "not open",
+    "not to open"
+   ],
+   "answer": 3,
+   "why": "Заперечний наказ → *not to* + дієслово: *told me not to open*. *not* стоїть перед *to*."
+  },
+  {
+   "id": "reported-questions-commands-5",
+   "type": "choice",
+   "q": "\"What time does the film start?\" → He wanted to know what time ___.",
+   "options": [
+    "the film started",
+    "did the film start",
+    "does the film start",
+    "started the film"
+   ],
+   "answer": 0,
+   "why": "Після *wanted to know* — підмет + дієслово в минулому часі: *what time the film started*. Допоміжного *does / did* в непрямому питанні немає."
+  },
+  {
+   "id": "reported-questions-commands-6",
+   "type": "choice",
+   "q": "\"Have you finished your homework?\" → Mum asked whether I ___ my homework.",
+   "options": [
+    "have finished",
+    "finished have",
+    "had finished",
+    "did finish"
+   ],
+   "answer": 2,
+   "why": "Present Perfect після *asked* → Past Perfect: *whether I had finished*."
+  },
+  {
+   "id": "reported-questions-commands-7",
+   "type": "choice",
+   "q": "\"Can you swim?\" → The instructor asked me if I ___ swim.",
+   "options": [
+    "can to",
+    "could",
+    "will",
+    "am able"
+   ],
+   "answer": 1,
+   "why": "*can* у непрямому питанні → *could*: *asked me if I could swim*."
+  },
+  {
+   "id": "reported-questions-commands-8",
+   "type": "choice",
+   "q": "\"Why are you crying?\" → I asked her why ___.",
+   "options": [
+    "was she crying",
+    "she is crying",
+    "is she crying",
+    "she was crying"
+   ],
+   "answer": 3,
+   "why": "Розповідний порядок і зсув часу: *why she was crying*. *was she crying* — порядок прямого питання."
+  },
+  {
+   "id": "reported-questions-commands-9",
+   "type": "choice",
+   "q": "\"Will you be at home tonight?\" → He asked if I ___ at home that night.",
+   "options": [
+    "will be",
+    "would be",
+    "am",
+    "was being"
+   ],
+   "answer": 1,
+   "why": "*will* → *would*: *if I would be at home*. Разом із часом змінилося й *tonight → that night*."
+  },
+  {
+   "id": "reported-questions-commands-10",
+   "type": "choice",
+   "q": "\"Could you carry my bag?\" → The old lady ___.",
+   "options": [
+    "asked me that I carry her bag",
+    "told me carry her bag",
+    "asked me to carry her bag",
+    "asked if I carry her bag"
+   ],
+   "answer": 2,
+   "why": "Прохання (*Could you…?*) переказуємо через *ask* + особа + *to*: *asked me to carry her bag*. Займенник *my → her*."
+  },
+  {
+   "id": "reported-questions-commands-11",
+   "type": "choice",
+   "q": "\"Who gave you this book?\" → She asked me who ___ me that book.",
+   "options": [
+    "did give",
+    "had given",
+    "gives",
+    "has gave"
+   ],
+   "answer": 1,
+   "why": "Питання до підмета: порядок слів уже прямий, міняється тільки час — Past Simple → Past Perfect: *who had given me that book*."
+  },
+  {
+   "id": "reported-questions-commands-12",
+   "type": "choice",
+   "q": "\"Don't forget to buy milk.\" → My wife ___ me to buy milk.",
+   "options": [
+    "remembered",
+    "said",
+    "reminded",
+    "warned not"
+   ],
+   "answer": 2,
+   "why": "*remind* + особа + *to* — «нагадати зробити»: саме це й означає *Don’t forget*. *remember* — пам’ятати самому."
+  },
+  {
+   "id": "reported-questions-commands-13",
+   "type": "choice",
+   "q": "\"You should take an umbrella.\" → He ___ me to take an umbrella.",
+   "options": [
+    "advised",
+    "said",
+    "suggested",
+    "told to"
+   ],
+   "answer": 0,
+   "why": "Порада → *advise* + особа + *to*. *suggested me to take* і *said me to take* — неможливі схеми."
+  },
+  {
+   "id": "reported-questions-commands-14",
+   "type": "choice",
+   "q": "He asked ___ what my name was.",
+   "options": [
+    "to me",
+    "me",
+    "for me",
+    "at me"
+   ],
+   "answer": 1,
+   "why": "Після *ask* особа стоїть без прийменника: *He asked me…*"
+  },
+  {
+   "id": "reported-questions-commands-15",
+   "type": "choice",
+   "q": "\"Do you live here?\" (Ivan to me) → Ivan asked if ___ there.",
+   "options": [
+    "you lived",
+    "he lived",
+    "I lived",
+    "I live did"
+   ],
+   "answer": 2,
+   "why": "Іван питав мене, тому *you → I*; час зсувається: *live → lived*; *here → there*."
+  },
+  {
+   "id": "reported-questions-commands-16",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "She asked me where was the station.",
+    "She asked me where the station is it.",
+    "She asked me where the station was.",
+    "She asked me where did the station be."
+   ],
+   "answer": 2,
+   "why": "У непрямому питанні підмет стоїть перед дієсловом: *where the station was*. Знака питання в кінці немає."
+  },
+  {
+   "id": "reported-questions-commands-17",
+   "type": "fill",
+   "q": "\"Do you speak Polish?\" → She asked me ___ I spoke Polish.",
+   "answer": [
+    "if",
+    "whether"
+   ],
+   "why": "Питання «так / ні» вводимо через *if* або *whether*."
+  },
+  {
+   "id": "reported-questions-commands-18",
+   "type": "fill",
+   "q": "\"Where did you buy that jacket?\" → He asked me where I ___ (buy) that jacket.",
+   "answer": [
+    "had bought",
+    "bought"
+   ],
+   "why": "Past Simple після *asked* зазвичай зсувається в Past Perfect (*had bought*); у розмові часто лишають Past Simple."
+  },
+  {
+   "id": "reported-questions-commands-19",
+   "type": "fill",
+   "q": "\"Wait outside.\" → The secretary told us ___ (wait) outside.",
+   "answer": [
+    "to wait"
+   ],
+   "why": "Наказ → *tell* + особа + *to*-інфінітив."
+  },
+  {
+   "id": "reported-questions-commands-20",
+   "type": "fill",
+   "q": "\"Don't park here.\" → The guard told him ___ (not / park) there.",
+   "answer": [
+    "not to park"
+   ],
+   "why": "Заперечний наказ → *not to* + дієслово: *told him not to park there*. *not* стоїть перед *to*; *here → there*."
+  },
+  {
+   "id": "reported-questions-commands-21",
+   "type": "fill",
+   "q": "\"What are you reading?\" → She asked me what I ___ (read).",
+   "answer": [
+    "was reading"
+   ],
+   "why": "Present Continuous → Past Continuous, порядок слів прямий: *what I was reading*."
+  },
+  {
+   "id": "reported-questions-commands-22",
+   "type": "fill",
+   "q": "\"Can I have a glass of water?\" → He asked ___ a glass of water.",
+   "answer": [
+    "for"
+   ],
+   "why": "Попросити щось — *ask for* + іменник: *He asked for a glass of water.* Ціле питання переказувати не потрібно."
+  },
+  {
+   "id": "reported-questions-commands-23",
+   "type": "fill",
+   "q": "\"Please help me with the boxes.\" → She asked me ___ (help) her with the boxes.",
+   "answer": [
+    "to help"
+   ],
+   "why": "Прохання → *ask* + особа + *to*-інфінітив."
+  },
+  {
+   "id": "reported-questions-commands-24",
+   "type": "fill",
+   "q": "\"When will the train arrive?\" → I asked when the train ___ arrive.",
+   "answer": [
+    "would"
+   ],
+   "why": "*will* → *would*; підмет стоїть перед допоміжним: *when the train would arrive*."
+  },
+  {
+   "id": "reported-questions-commands-25",
+   "type": "fill",
+   "q": "\"Call me tomorrow.\" → She told me to call her the ___ day.",
+   "answer": [
+    "next",
+    "following"
+   ],
+   "why": "*tomorrow* в непрямій мові → *the next day / the following day*."
+  },
+  {
+   "id": "reported-questions-commands-26",
+   "type": "fill",
+   "q": "\"Is Marko coming or not?\" → She asked ___ or not Marko was coming.",
+   "answer": [
+    "whether"
+   ],
+   "why": "Перед *or not* — тільки *whether* (не *if*)."
+  },
+  {
+   "id": "reported-questions-commands-27",
+   "type": "order",
+   "words": [
+    "He",
+    "asked",
+    "me",
+    "where",
+    "I",
+    "had",
+    "been"
+   ],
+   "answer": [
+    "He asked me where I had been"
+   ],
+   "why": "Питальне слово + підмет + дієслово; Past Simple / Present Perfect → Past Perfect."
+  },
+  {
+   "id": "reported-questions-commands-28",
+   "type": "order",
+   "words": [
+    "She",
+    "asked",
+    "if",
+    "I",
+    "wanted",
+    "some",
+    "tea"
+   ],
+   "answer": [
+    "She asked if I wanted some tea"
+   ],
+   "why": "Питання «так / ні» → *if* + підмет + дієслово в минулому часі."
+  },
+  {
+   "id": "reported-questions-commands-29",
+   "type": "order",
+   "words": [
+    "The",
+    "teacher",
+    "told",
+    "us",
+    "not",
+    "to",
+    "use",
+    "our",
+    "phones"
+   ],
+   "answer": [
+    "The teacher told us not to use our phones"
+   ],
+   "why": "*tell* + особа + *not to* + дієслово: заперечний наказ у непрямій мові."
+  },
+  {
+   "id": "reported-questions-commands-30",
+   "type": "order",
+   "words": [
+    "He",
+    "asked",
+    "me",
+    "to",
+    "send",
+    "him",
+    "the",
+    "photos"
+   ],
+   "answer": [
+    "He asked me to send him the photos"
+   ],
+   "why": "Прохання: *ask* + особа + *to*-інфінітив."
+  },
+  {
+   "id": "reported-questions-commands-31",
+   "type": "order",
+   "words": [
+    "They",
+    "wanted",
+    "to",
+    "know",
+    "what",
+    "time",
+    "the",
+    "shop",
+    "closed"
+   ],
+   "answer": [
+    "They wanted to know what time the shop closed"
+   ],
+   "why": "Після *wanted to know* — прямий порядок слів без *did*."
+  },
+  {
+   "id": "reported-questions-commands-32",
+   "type": "order",
+   "words": [
+    "My",
+    "dad",
+    "warned",
+    "me",
+    "not",
+    "to",
+    "drive",
+    "too",
+    "fast"
+   ],
+   "answer": [
+    "My dad warned me not to drive too fast"
+   ],
+   "why": "*warn* + особа + *not to* — застереження."
+  }
+ ]
+}

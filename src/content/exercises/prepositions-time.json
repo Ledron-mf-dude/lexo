@@ -5,12 +5,12 @@
    "type": "choice",
    "q": "I get up ___ 7 o’clock.",
    "options": [
-    "in",
-    "on",
     "at",
+    "on",
+    "in",
     "by"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "З точним часом на годиннику — *at*: *at 7 o'clock, at noon*. *in* — для довших періодів (місяць, рік), *on* — для днів і дат."
   },
   {
@@ -45,11 +45,11 @@
    "q": "I'll be back ___ ten minutes.",
    "options": [
     "on",
-    "in",
+    "by",
     "at",
-    "by"
+    "in"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*in* + проміжок часу від тепер означає «через»: *in ten minutes* — через десять хвилин. *after ten minutes* — про минуле (через десять хвилин після чогось). *on* — дні й дати; *at* — точний момент; *by ten minutes* так не кажуть («не пізніше ніж» — *by 10 o'clock*)."
   },
   {
@@ -57,12 +57,12 @@
    "type": "choice",
    "q": "Finish the report ___ Friday. (deadline)",
    "options": [
-    "until",
     "by",
+    "until",
     "at",
     "in"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*by* — «не пізніше ніж», дедлайн: *Finish the report by Friday.* *until* означало б, що дія триває аж до п'ятниці."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "She wakes up ___ the morning.",
    "options": [
-    "in",
-    "at",
     "on",
+    "at",
+    "in",
     "by"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Частини дня — *in*: *in the morning / afternoon / evening*. Виняток — *at night*."
   },
   {
@@ -97,11 +97,11 @@
    "q": "I sleep ___ night.",
    "options": [
     "in",
-    "at",
+    "by",
     "on",
-    "by"
+    "at"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*at night* — сталий вираз «уночі», на відміну від *in the morning*."
   },
   {
@@ -109,12 +109,12 @@
    "type": "choice",
    "q": "The class starts ___ Monday morning.",
    "options": [
-    "in",
-    "at",
     "on",
+    "at",
+    "in",
     "by"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "День тижня + частина дня — *on*: *on Monday morning*. Конкретний день важливіший за частину дня."
   },
   {
@@ -122,12 +122,12 @@
    "type": "choice",
    "q": "We work ___ Monday ___ Friday.",
    "options": [
-    "from / to",
     "at / at",
+    "from / to",
     "on / by",
     "in / to"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Проміжок «з … до …» — *from … to …*: *from Monday to Friday*. (Також *from … until …*.) *at / at*, *on / by* і *in / to* не утворюють пари «з … до …»."
   },
   {
@@ -137,7 +137,7 @@
    "answer": [
     "at"
    ],
-   "why": "Точний час — *at*."
+   "why": "Точний час на годиннику — *at*: *at 9 am, at half past six, at noon*."
   },
   {
    "id": "prepositions-time-12",
@@ -146,7 +146,7 @@
    "answer": [
     "in"
    ],
-   "why": "Рік — *in*."
+   "why": "Роки, як і місяці та пори року, — *in*: *in 1995, in May, in winter*. *On* вживають лише з повною датою чи днем."
   },
   {
    "id": "prepositions-time-13",
@@ -180,12 +180,12 @@
    "type": "choice",
    "q": "Let's meet ___ Friday evening.",
    "options": [
-    "on",
-    "in",
     "at",
+    "in",
+    "on",
     "by"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "День тижня + частина дня — *on*: *on Friday evening*."
   },
   {
@@ -193,12 +193,12 @@
    "type": "choice",
    "q": "The meeting is ___ the afternoon.",
    "options": [
-    "in",
+    "by",
     "on",
     "at",
-    "by"
+    "in"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*in the afternoon* — частина дня з *in*."
   },
   {
@@ -219,12 +219,12 @@
    "type": "choice",
    "q": "The report must be ready ___ Monday at the latest.",
    "options": [
-    "by",
     "until",
+    "by",
     "till",
     "since"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*by* — дедлайн, «не пізніше»: *by Monday at the latest*. *until* і *till* — тривалість аж до моменту."
   },
   {
@@ -244,7 +244,7 @@
     "Usually I go to bed at midnight",
     "At midnight I usually go to bed"
    ],
-   "why": "*at midnight* — як і точний час, з *at*.",
+   "why": "*At midnight* — момент на годиннику, тому *at* (як і *at noon, at 7 o'clock*). *Usually* стоїть перед основним дієсловом або на початку речення.",
    "hint": "Зазвичай я лягаю спати опівночі."
   },
   {
@@ -262,7 +262,7 @@
     "We go on holiday in August",
     "In August we go on holiday"
    ],
-   "why": "Місяці — *in*.",
+   "why": "Місяці — *in*: *in August*. Обставина часу стоїть наприкінці або на початку речення.",
    "hint": "Ми їдемо у відпустку в серпні."
   },
   {
@@ -280,7 +280,7 @@
     "The film starts in ten minutes",
     "In ten minutes the film starts"
    ],
-   "why": "*in ten minutes* — через десять хвилин від тепер.",
+   "why": "*In* + проміжок часу означає «через» від тепер: *in ten minutes* — через десять хвилин.",
    "hint": "Фільм почнеться через десять хвилин."
   },
   {
@@ -289,11 +289,11 @@
    "q": "We open presents ___ Christmas Day.",
    "options": [
     "at",
-    "on",
     "in",
+    "on",
     "by"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Конкретний день свята — *on*: *on Christmas Day*. *at Christmas* — про святковий період загалом."
   },
   {
@@ -302,11 +302,11 @@
    "q": "I'll be ready ___ five minutes.",
    "options": [
     "after",
-    "in",
+    "for",
     "on",
-    "for"
+    "in"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Через стільки-то часу від тепер — *in*: *in five minutes*. *after five minutes* звучить як розповідь про минуле."
   },
   {
@@ -314,13 +314,13 @@
    "type": "choice",
    "q": "My parents met ___ the 1980s.",
    "options": [
-    "on",
-    "at",
     "in",
-    "during the"
+    "at",
+    "on",
+    "by"
    ],
-   "answer": 2,
-   "why": "Десятиліття, як і роки, — *in*: *in the 1980s*. *on* — дні й дати; *at* — точний момент; *during the the 1980s* — зайвий другий артикль."
+   "answer": 0,
+   "why": "Десятиліття, як і роки, — *in*: *in the 1980s*. *On* — дні й дати; *at* — точний момент; *by the 1980s* означало б «до 1980-х», а зустрілися вони саме в ці роки."
   },
   {
    "id": "prepositions-time-26",
@@ -331,6 +331,173 @@
     "in"
    ],
    "why": "*at the beginning of* — на початку чогось конкретного (фільму). *in the beginning* — «спочатку, колись» — теж приймаємо."
+  },
+  {
+   "id": "prepositions-time-27",
+   "type": "choice",
+   "q": "What do you usually do ___ the weekend?",
+   "options": [
+    "in",
+    "at",
+    "by",
+    "to"
+   ],
+   "answer": 1,
+   "why": "BrE — *at the weekend*, AmE — *on the weekend*; серед варіантів є лише *at*. *In the weekend* не кажуть жодним варіантом англійської."
+  },
+  {
+   "id": "prepositions-time-28",
+   "type": "choice",
+   "q": "We always visit my grandparents ___ Easter.",
+   "options": [
+    "at",
+    "in",
+    "by",
+    "to"
+   ],
+   "answer": 0,
+   "why": "Свято як період — *at*: *at Easter, at Christmas*. Конкретний день свята — *on*: *on Easter Sunday*. *In Easter* — помилка."
+  },
+  {
+   "id": "prepositions-time-29",
+   "type": "choice",
+   "q": "I saw a great film ___ last night.",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "—"
+   ],
+   "answer": 3,
+   "why": "Перед *last, next, this, every* прийменник не ставимо: *last night, next week*. Тому тут нічого не потрібно."
+  },
+  {
+   "id": "prepositions-time-30",
+   "type": "choice",
+   "q": "The library is open ___ 9 am to 6 pm.",
+   "options": [
+    "at",
+    "since",
+    "from",
+    "in"
+   ],
+   "answer": 2,
+   "why": "Проміжок «з … до …» — *from … to …*: *from 9 am to 6 pm*. *Since* вживають із Present Perfect про початок дії, що триває досі, і без *to*."
+  },
+  {
+   "id": "prepositions-time-31",
+   "type": "choice",
+   "q": "Shakespeare was born ___ the 16th century.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": 1,
+   "why": "Століття — довгий період, тому *in*: *in the 16th century*. *On* — дні й дати, *at* — точний момент."
+  },
+  {
+   "id": "prepositions-time-32",
+   "type": "choice",
+   "q": "Please wash your hands ___ dinner.",
+   "options": [
+    "before",
+    "until",
+    "by",
+    "in"
+   ],
+   "answer": 0,
+   "why": "*Before* — «перед, до»: *before dinner*. *Until dinner* означало б «мити руки аж до вечері», *by dinner* — «встигнути до вечері», *in dinner* не має змісту."
+  },
+  {
+   "id": "prepositions-time-33",
+   "type": "fill",
+   "q": "My birthday is ___ March.",
+   "answer": [
+    "in"
+   ],
+   "why": "Місяць без числа — *in*: *in March*. З числом було б *on 12 March*."
+  },
+  {
+   "id": "prepositions-time-34",
+   "type": "fill",
+   "q": "I always have a party ___ my birthday.",
+   "answer": [
+    "on"
+   ],
+   "why": "Конкретний день, навіть якщо це свято чи подія, — *on*: *on my birthday, on New Year's Day*."
+  },
+  {
+   "id": "prepositions-time-35",
+   "type": "fill",
+   "q": "I can't talk now — I'm busy ___ the moment.",
+   "answer": [
+    "at"
+   ],
+   "why": "Сталий вираз *at the moment* — «зараз, у цей момент»."
+  },
+  {
+   "id": "prepositions-time-36",
+   "type": "fill",
+   "q": "The shop is closed ___ Sundays.",
+   "answer": [
+    "on"
+   ],
+   "why": "Дні тижня — *on*; множина *on Sundays* означає «щонеділі»."
+  },
+  {
+   "id": "prepositions-time-37",
+   "type": "order",
+   "words": [
+    "We",
+    "have",
+    "English",
+    "on",
+    "Tuesday",
+    "morning"
+   ],
+   "answer": [
+    "We have English on Tuesday morning",
+    "On Tuesday morning we have English"
+   ],
+   "why": "Якщо названо день, прийменник диктує день: *on Tuesday morning* (не *in*).",
+   "hint": "У вівторок уранці в нас англійська."
+  },
+  {
+   "id": "prepositions-time-38",
+   "type": "order",
+   "words": [
+    "I",
+    "will",
+    "wait",
+    "for",
+    "you",
+    "until",
+    "six",
+    "o'clock"
+   ],
+   "answer": [
+    "I will wait for you until six o'clock"
+   ],
+   "why": "*Until* — дія (чекання) триває аж до моменту: *until six o'clock*. *Wait for someone* — «чекати на когось».",
+   "hint": "Я чекатиму на тебе до шостої."
+  },
+  {
+   "id": "prepositions-time-39",
+   "type": "order",
+   "words": [
+    "She",
+    "was",
+    "born",
+    "in",
+    "2005"
+   ],
+   "answer": [
+    "She was born in 2005"
+   ],
+   "why": "Рік — *in*: *in 2005*. Порядок: підмет + *was born* + обставина часу.",
+   "hint": "Вона народилася 2005 року."
   }
  ]
 }

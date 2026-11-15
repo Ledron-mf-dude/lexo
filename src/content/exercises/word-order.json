@@ -319,6 +319,192 @@
    ],
    "why": "В англійській підмет обов'язковий: *He says he is busy.* Без *he* речення неповне.",
    "hint": "Він каже, що надто зайнятий."
+  },
+  {
+   "id": "word-order-24",
+   "type": "choice",
+   "q": "My sister ___ a doctor.",
+   "options": [
+    "—",
+    "are",
+    "is",
+    "does"
+   ],
+   "answer": 2,
+   "why": "В англійському реченні присудок обов'язковий. «Моя сестра — лікарка» — *My sister is a doctor.* Без дієслова (*My sister a doctor*) речення неповне; *are* — для множини; *does* не з'єднує підмет з іменником."
+  },
+  {
+   "id": "word-order-25",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "I am live in Kharkiv.",
+    "I living in Kharkiv.",
+    "Live I in Kharkiv.",
+    "I live in Kharkiv."
+   ],
+   "answer": 3,
+   "why": "Одне дієслово-присудок: *I live in Kharkiv.* *I am live* поєднує два присудки; *I living* — без допоміжного; *Live I* — неправильний порядок."
+  },
+  {
+   "id": "word-order-26",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "I go every day to school.",
+    "I every day go to school.",
+    "I go to school every day.",
+    "To school I go every day."
+   ],
+   "answer": 2,
+   "why": "Місце перед часом: *I go to school every day.* *every day* можна поставити ще на початок (*Every day I go to school*), але не між дієсловом і місцем та не перед дієсловом."
+  },
+  {
+   "id": "word-order-27",
+   "type": "choice",
+   "q": "___ your parents at home now?",
+   "options": [
+    "Do",
+    "Is",
+    "Does",
+    "Are"
+   ],
+   "answer": 3,
+   "why": "У реченні немає іншого дієслова (*at home* — місце), тому питання з *be*: *Are your parents at home?* *your parents* — множина, тому *are*, а не *is*. *Do / Does* потребували б основного дієслова."
+  },
+  {
+   "id": "word-order-28",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "He plays well football.",
+    "He well plays football.",
+    "He plays football well.",
+    "Well he plays football."
+   ],
+   "answer": 2,
+   "why": "Прислівник способу (*well*) стоїть після дієслова й додатка: *plays football well.* Між дієсловом і додатком (*plays well football*) його не ставимо."
+  },
+  {
+   "id": "word-order-29",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "Is the coffee very hot.",
+    "The coffee very hot.",
+    "Very hot is the coffee.",
+    "The coffee is very hot."
+   ],
+   "answer": 3,
+   "why": "Ствердження: підмет + *be* + прикметник: *The coffee is very hot.* Без *is* немає присудка; *Is the coffee very hot* — порядок питання."
+  },
+  {
+   "id": "word-order-30",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "Tom speaks not Spanish.",
+    "Tom not speaks Spanish.",
+    "Tom doesn't speak Spanish.",
+    "Tom don't speak Spanish."
+   ],
+   "answer": 2,
+   "why": "Заперечення в Present Simple: *doesn't* + базова форма для *he / she / it*: *Tom doesn't speak Spanish.* *not speaks* і *speaks not* — без допоміжного; *don't* — не для третьої особи."
+  },
+  {
+   "id": "word-order-31",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "We visited yesterday our grandma.",
+    "Our grandma we visited yesterday.",
+    "We yesterday visited our grandma.",
+    "We visited our grandma yesterday."
+   ],
+   "answer": 3,
+   "why": "Дієслово й додаток не розриваємо: *visited our grandma*, а час — у кінці (або на початку): *We visited our grandma yesterday.*"
+  },
+  {
+   "id": "word-order-32",
+   "type": "fill",
+   "q": "I ___ at home yesterday. I was ill.",
+   "answer": [
+    "was"
+   ],
+   "why": "Немає іншого дієслова, тому присудок — *be*; *yesterday* — минуле: *I was at home.*"
+  },
+  {
+   "id": "word-order-33",
+   "type": "fill",
+   "q": "She ___ (a / has / dog / small)",
+   "hint": "Поставте слова в правильному порядку",
+   "answer": [
+    "has a small dog"
+   ],
+   "why": "Дієслово → додаток, прикметник перед іменником: *She has a small dog.*"
+  },
+  {
+   "id": "word-order-34",
+   "type": "fill",
+   "q": "They ___ (football / play / in the park / on Saturdays)",
+   "hint": "Поставте слова в правильному порядку",
+   "answer": [
+    "play football in the park on Saturdays"
+   ],
+   "why": "Дієслово → додаток → місце → час: *play football in the park on Saturdays.*"
+  },
+  {
+   "id": "word-order-35",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "is",
+    "a",
+    "good",
+    "cook"
+   ],
+   "answer": [
+    "My brother is a good cook"
+   ],
+   "hint": "Мій брат — гарний кухар.",
+   "why": "Підмет + *be* + іменник; прикметник *good* — перед іменником *cook*."
+  },
+  {
+   "id": "word-order-36",
+   "type": "order",
+   "words": [
+    "We",
+    "watched",
+    "a",
+    "film",
+    "at",
+    "home",
+    "last",
+    "night"
+   ],
+   "answer": [
+    "We watched a film at home last night",
+    "Last night we watched a film at home"
+   ],
+   "hint": "Учора ввечері ми дивилися фільм удома.",
+   "why": "Підмет → дієслово → додаток → місце → час. Час можна винести на початок: *Last night we watched…*"
+  },
+  {
+   "id": "word-order-37",
+   "type": "order",
+   "words": [
+    "Is",
+    "your",
+    "teacher",
+    "from",
+    "London"
+   ],
+   "answer": [
+    "Is your teacher from London"
+   ],
+   "hint": "Ваш учитель з Лондона?",
+   "why": "Питання з *be*: дієслово перед підметом — *Is your teacher…?*"
   }
  ]
 }

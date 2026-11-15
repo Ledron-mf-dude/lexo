@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "She looks ___ her grandmother. (takes care)",
    "options": [
-    "after",
+    "to",
     "at",
     "up",
-    "to"
+    "after"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*look after* — доглядати. *look at* — дивитися, *look up* — шукати в словнику."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "I'm looking forward ___ the trip.",
    "options": [
-    "to",
     "at",
+    "to",
     "for",
     "on"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*look forward to* — з прийменником *to*."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "Which is correct?",
    "options": [
-    "She turned the offer down.",
-    "She turned down it.",
     "She turned it the down.",
+    "She turned down it.",
+    "She turned the offer down.",
     "She down turned the offer."
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*turn down* — роздільне, іменник може стояти всередині або після частки. *turned down it* — займенник після частки; *turned it the down* — зайвий артикль; *down turned* — частка перед дієсловом."
   },
   {
@@ -96,12 +96,12 @@
    "type": "choice",
    "q": "A phrasal verb's meaning is often:",
    "options": [
-    "different from the parts",
+    "none of these",
     "the same as the parts",
     "the opposite",
-    "none of these"
+    "different from the parts"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Значення фразового дієслова часто не виводиться з частин. Значення буває буквальним (*sit down*), але часто нове (*give up* — кинути), протилежним частинам — рідко."
   },
   {
@@ -111,7 +111,7 @@
    "answer": [
     "down"
    ],
-   "why": "*turn down* — зменшити гучність."
+   "why": "*Turn down* — зменшити гучність (про музику, радіо, звук). Протилежне — *turn up*. Підказка — *It's too loud*."
   },
   {
    "id": "phrasal-verbs-10",
@@ -120,7 +120,7 @@
    "answer": [
     "up"
    ],
-   "why": "*pick you up* — заїхати за тобою."
+   "why": "*Pick somebody up* — заїхати за кимось. З займенником частка стоїть після нього: *pick you up*."
   },
   {
    "id": "phrasal-verbs-11",
@@ -129,7 +129,7 @@
    "answer": [
     "after"
    ],
-   "why": "*take after* — бути схожим на родича."
+   "why": "*Take after* — бути схожим на старшого родича (нероздільне): *She takes after her mother.* Підказка — *They look alike*."
   },
   {
    "id": "phrasal-verbs-12",
@@ -148,7 +148,7 @@
    "answer": [
     "up"
    ],
-   "why": "*put up with* — терпіти."
+   "why": "*Put up with* — терпіти; тричастинне дієслово, додаток завжди після *with*: *put up with this noise*."
   },
   {
    "id": "phrasal-verbs-14",
@@ -168,12 +168,12 @@
    "type": "choice",
    "q": "Which is correct?",
    "options": [
-    "Turn it off.",
     "Turn off it.",
+    "Turn it off.",
     "It turn off.",
     "Off turn it."
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Займенник — всередині: *Turn it off.* *Turn off it* — займенник після частки; *It turn off* і *Off turn it* — неправильний порядок."
   },
   {
@@ -181,12 +181,12 @@
    "type": "choice",
    "q": "'Look up' in 'Look up the word' means:",
    "options": [
-    "find in a dictionary",
-    "look at the sky",
     "respect",
+    "look at the sky",
+    "find in a dictionary",
     "visit"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*look up a word* — знайти слово в словнику. *look up* у значенні «подивитися вгору» не має додатка *the word*; «поважати» — *look up to*; «навідати» — *look sb up*, про людину."
   },
   {
@@ -194,12 +194,12 @@
    "type": "choice",
    "q": "We ran ___ of time and couldn't finish.",
    "options": [
-    "out",
+    "down",
     "off",
     "away",
-    "down"
+    "out"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*run out of* — закінчитися. *run off*, *run away* — «втекти»; *run down* — «розрядитися, збити»; «закінчитися» — лише *run out of*."
   },
   {
@@ -260,12 +260,12 @@
    "type": "choice",
    "q": "Can you slow ___? I can't follow you.",
    "options": [
-    "up",
     "down",
+    "up",
     "out",
     "off"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*slow down* — сповільнитися. *slow up* — рідше і переважно американське; *slow out* і *slow off* не існують."
   },
   {
@@ -273,12 +273,12 @@
    "type": "choice",
    "q": "The concert was ___ because of the rain.",
    "options": [
-    "called off",
     "called on",
+    "called off",
     "called up",
     "called down"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*call off* — скасувати. *called on* — «відвідати, закликати»; *called up* — «подзвонити, призвати»; *called down* — не означає «скасувати»."
   },
   {
@@ -288,7 +288,189 @@
    "answer": [
     "out"
    ],
-   "why": "*run out of* — закінчитися."
+   "why": "*Run out of* — закінчитися: *We've run out of sugar* — цукор скінчився. Без додатка — *run out*: *The sugar has run out.*"
+  },
+  {
+   "id": "phrasal-verbs-24",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "She looked the children after.",
+    "She looked after them.",
+    "She looked them after.",
+    "She after looked them."
+   ],
+   "answer": 1,
+   "why": "*Look after* нероздільне: додаток, навіть займенник, стоїть лише після *after* — *looked after them*."
+  },
+  {
+   "id": "phrasal-verbs-25",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Can you give back it?",
+    "Can you back give it?",
+    "Can you give it back?",
+    "Can you give it to back?"
+   ],
+   "answer": 2,
+   "why": "*Give back* роздільне; займенник обов'язково між дієсловом і часткою: *give it back*."
+  },
+  {
+   "id": "phrasal-verbs-26",
+   "type": "choice",
+   "q": "The car broke ___ on the way to the airport.",
+   "options": [
+    "down",
+    "up",
+    "off",
+    "out"
+   ],
+   "answer": 0,
+   "why": "*Break down* — зламатися (про машину, техніку). *Break up* — розійтися, *break out* — спалахнути (про війну, пожежу)."
+  },
+  {
+   "id": "phrasal-verbs-27",
+   "type": "choice",
+   "q": "— Did you find out the price? — No, I ___.",
+   "options": [
+    "didn't find out it",
+    "didn't find it out",
+    "not found out",
+    "didn't find out"
+   ],
+   "answer": 3,
+   "why": "У запереченні змінюється лише допоміжне дієслово, частка лишається: *didn't find out*. Займенник *it* тут не потрібен, бо додаток уже зрозумілий з питання; *find out it* — займенник після частки, помилка."
+  },
+  {
+   "id": "phrasal-verbs-28",
+   "type": "choice",
+   "q": "The meeting ___ until Friday.",
+   "options": [
+    "has been put off",
+    "has put off",
+    "has been put",
+    "has off been put"
+   ],
+   "answer": 0,
+   "why": "У пасиві частка лишається з дієсловом: *has been put off* — «відклали». Без *off* значення «відкласти» губиться."
+  },
+  {
+   "id": "phrasal-verbs-29",
+   "type": "choice",
+   "q": "In a formal letter, instead of \"find out\" it is better to write:",
+   "options": [
+    "look into",
+    "discover",
+    "find up",
+    "get out"
+   ],
+   "answer": 1,
+   "why": "У формальному стилі фразові дієслова часто замінюють одним словом латинського походження: *find out* → *discover*, *put off* → *postpone*."
+  },
+  {
+   "id": "phrasal-verbs-30",
+   "type": "choice",
+   "q": "What time do you usually get ___ in the morning?",
+   "options": [
+    "out",
+    "off",
+    "up",
+    "on"
+   ],
+   "answer": 2,
+   "why": "*Get up* — вставати з ліжка. *Get on / off* — сісти / вийти з транспорту, *get out* — вийти, вибратися."
+  },
+  {
+   "id": "phrasal-verbs-31",
+   "type": "fill",
+   "q": "Please sit ___ — the doctor will see you in a minute.",
+   "answer": [
+    "down"
+   ],
+   "why": "*Sit down* — сісти. Неперехідне: додатка немає."
+  },
+  {
+   "id": "phrasal-verbs-32",
+   "type": "fill",
+   "q": "Hurry ___! The film starts in five minutes.",
+   "answer": [
+    "up"
+   ],
+   "why": "*Hurry up* — поквапитися. Неперехідне фразове дієслово, часто в наказах."
+  },
+  {
+   "id": "phrasal-verbs-33",
+   "type": "fill",
+   "q": "Where are my glasses? I've been looking ___ them all morning.",
+   "answer": [
+    "for"
+   ],
+   "why": "*Look for* — шукати. Це прийменникове дієслово: додаток завжди після *for*."
+  },
+  {
+   "id": "phrasal-verbs-34",
+   "type": "fill",
+   "q": "If you don't know the word, look it ___ in a dictionary.",
+   "answer": [
+    "up"
+   ],
+   "why": "*Look up* — знайти в довіднику; роздільне, тому з займенником *look it up*."
+  },
+  {
+   "id": "phrasal-verbs-35",
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "turn",
+    "the",
+    "TV",
+    "off"
+   ],
+   "answer": [
+    "Can you turn the TV off",
+    "Can you turn off the TV"
+   ],
+   "why": "*Turn off* роздільне: з іменником частка може стояти після нього або перед ним.",
+   "hint": "Можеш вимкнути телевізор?"
+  },
+  {
+   "id": "phrasal-verbs-36",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "to",
+    "give",
+    "it",
+    "back",
+    "tomorrow"
+   ],
+   "answer": [
+    "I have to give it back tomorrow",
+    "Tomorrow I have to give it back"
+   ],
+   "why": "Займенник *it* стоїть між дієсловом і часткою: *give it back*.",
+   "hint": "Я маю повернути це завтра."
+  },
+  {
+   "id": "phrasal-verbs-37",
+   "type": "order",
+   "words": [
+    "Did",
+    "you",
+    "find",
+    "out",
+    "the",
+    "answer"
+   ],
+   "answer": [
+    "Did you find out the answer",
+    "Did you find the answer out"
+   ],
+   "why": "У питанні допоміжне *did* на початку, а дієслово з часткою — у базовій формі: *find out*.",
+   "hint": "Ти дізнався відповідь?"
   }
  ]
 }

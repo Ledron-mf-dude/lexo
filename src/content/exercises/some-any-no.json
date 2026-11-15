@@ -1,0 +1,385 @@
+{
+ "questions": [
+  {
+   "id": "some-any-no-1",
+   "type": "choice",
+   "q": "There's ___ milk in the fridge. Help yourself.",
+   "options": [
+    "any",
+    "some",
+    "a",
+    "many"
+   ],
+   "answer": 1,
+   "why": "Ствердне речення — *some*: *There's some milk.* *any* у ствердженні означало б «будь-яке»; *a* не ставлять перед нелічильним *milk*; *many* — для лічильних."
+  },
+  {
+   "id": "some-any-no-2",
+   "type": "choice",
+   "q": "We don't have ___ bread. Can you buy some?",
+   "options": [
+    "any",
+    "some",
+    "a",
+    "many"
+   ],
+   "answer": 0,
+   "why": "Заперечення (*don't*) — *any*: *We don't have any bread.* *some* у запереченні не вживають; *a bread* неможливо, бо *bread* нелічильне; *many* — для лічильних."
+  },
+  {
+   "id": "some-any-no-3",
+   "type": "choice",
+   "q": "Are there ___ good restaurants near here?",
+   "options": [
+    "a",
+    "no",
+    "much",
+    "any"
+   ],
+   "answer": 3,
+   "why": "Звичайне питання — *any*: *Are there any good restaurants?* *a* не ставлять перед множиною, *no* в питанні дає дивне значення, *much* — для нелічильних."
+  },
+  {
+   "id": "some-any-no-4",
+   "type": "choice",
+   "q": "Would you like ___ tea?",
+   "options": [
+    "a",
+    "many",
+    "some",
+    "no"
+   ],
+   "answer": 2,
+   "why": "Пропозиція (*Would you like…?*) — *some*, бо чекаємо «так»: *Would you like some tea?* *a tea* — лише про чашку в кафе, *many* — для лічильних, *no* перетворює пропозицію на нісенітницю."
+  },
+  {
+   "id": "some-any-no-5",
+   "type": "choice",
+   "q": "Sorry, I can't come. I have ___ time this week.",
+   "options": [
+    "any",
+    "no",
+    "some",
+    "a"
+   ],
+   "answer": 1,
+   "why": "Дієслово ствердне (*have*), а значення «немає» — *no*: *I have no time.* *any* потребує заперечення (*I don't have any time*); *some time* суперечить *I can't come*."
+  },
+  {
+   "id": "some-any-no-6",
+   "type": "choice",
+   "q": "You can call me at ___ time. I'm always at home.",
+   "options": [
+    "any",
+    "some",
+    "no",
+    "a"
+   ],
+   "answer": 0,
+   "why": "*any* у ствердженні — «будь-який»: *Call me at any time.* *I'm always at home* підтверджує: неважливо коли. *no time* суперечить змісту, *a time* тут неприродне."
+  },
+  {
+   "id": "some-any-no-7",
+   "type": "choice",
+   "q": "I have ___ car. It's red.",
+   "options": [
+    "some",
+    "any",
+    "no",
+    "a"
+   ],
+   "answer": 3,
+   "why": "Один предмет, лічильна однина — *a car*. *some / any* стоять перед множиною чи нелічильними; *no car* суперечить *It's red*."
+  },
+  {
+   "id": "some-any-no-8",
+   "type": "choice",
+   "q": "Can I have ___ water, please? I'm thirsty.",
+   "options": [
+    "any",
+    "a",
+    "some",
+    "no"
+   ],
+   "answer": 2,
+   "why": "Прохання — *some*, хоч це й питання: *Can I have some water?* *any* звучить як сумнів, чи вода взагалі є; *a water* неможливо: *water* нелічильне."
+  },
+  {
+   "id": "some-any-no-9",
+   "type": "choice",
+   "q": "'How many tickets are left?' — '___. They sold them all.'",
+   "options": [
+    "No",
+    "None",
+    "Any",
+    "Some"
+   ],
+   "answer": 1,
+   "why": "Без іменника «жодного» — *None*. *No* потребує іменника (*no tickets*); *Any* і *Some* суперечать *They sold them all*."
+  },
+  {
+   "id": "some-any-no-10",
+   "type": "choice",
+   "q": "If you have ___ questions, ask me after the lesson.",
+   "options": [
+    "any",
+    "no",
+    "a",
+    "much"
+   ],
+   "answer": 0,
+   "why": "Після *if* — *any*: *If you have any questions…* *no* суперечить змісту, *a questions* неможливо з множиною, *much* — для нелічильних."
+  },
+  {
+   "id": "some-any-no-11",
+   "type": "choice",
+   "q": "There are ___ shops in my village, so we drive to the town.",
+   "options": [
+    "any",
+    "some",
+    "a",
+    "no"
+   ],
+   "answer": 3,
+   "why": "Дієслово *are* ствердне, а значення «немає» — *no shops*. Без *not* слово *any* тут неправильне; *some shops* не пояснює, чому їздимо в місто; *a* не ставлять перед множиною."
+  },
+  {
+   "id": "some-any-no-12",
+   "type": "choice",
+   "q": "She never eats ___ meat.",
+   "options": [
+    "some",
+    "no",
+    "any",
+    "a"
+   ],
+   "answer": 2,
+   "why": "*never* — заперечне слово, тому далі *any*: *She never eats any meat.* *no* дало б подвійне заперечення; *a meat* неможливо."
+  },
+  {
+   "id": "some-any-no-13",
+   "type": "choice",
+   "q": "___ of my friends live in Kyiv, but most live in Lviv.",
+   "options": [
+    "Any",
+    "Some",
+    "No",
+    "None"
+   ],
+   "answer": 1,
+   "why": "Ствердження, частина групи — *Some of my friends*. *None of* суперечить *but most live in Lviv*; *Any of* у ствердженні тут не має сенсу; *No* не ставлять перед *of*."
+  },
+  {
+   "id": "some-any-no-14",
+   "type": "choice",
+   "q": "There isn't ___ juice left, but there's some water.",
+   "options": [
+    "any",
+    "no",
+    "some",
+    "none"
+   ],
+   "answer": 0,
+   "why": "У реченні вже є *isn't*, тому *any*: *There isn't any juice.* *no* дало б два заперечення; *none* не стоїть перед іменником."
+  },
+  {
+   "id": "some-any-no-15",
+   "type": "choice",
+   "q": "'Do you have any brothers?' — 'No, I don't have ___.'",
+   "options": [
+    "some",
+    "none",
+    "no",
+    "any"
+   ],
+   "answer": 3,
+   "why": "Заперечення без іменника — *any*: *I don't have any.* *none* і *no* разом із *don't* дали б подвійне заперечення."
+  },
+  {
+   "id": "some-any-no-16",
+   "type": "fill",
+   "q": "I'd like ___ apples, please. About a kilo.",
+   "answer": [
+    "some"
+   ],
+   "why": "Прохання в ствердному реченні, множина — *some apples*."
+  },
+  {
+   "id": "some-any-no-17",
+   "type": "fill",
+   "q": "There aren't ___ chairs in this room. Let's bring some.",
+   "answer": [
+    "any"
+   ],
+   "why": "Заперечення *aren't* — *any chairs*. *no* разом із *aren't* дало б подвійне заперечення."
+  },
+  {
+   "id": "some-any-no-18",
+   "type": "fill",
+   "q": "I have ___ idea where he is.",
+   "answer": [
+    "no"
+   ],
+   "why": "*I have no idea* — «гадки не маю»: ствердне *have* + *no*.",
+   "hint": "(зовсім не знаю)"
+  },
+  {
+   "id": "some-any-no-19",
+   "type": "fill",
+   "q": "___ buses run after midnight, so take a taxi.",
+   "answer": [
+    "No"
+   ],
+   "why": "На початку речення «жодні» — тільки *No*: *No buses run after midnight.* *Not any* на початку не вживають."
+  },
+  {
+   "id": "some-any-no-20",
+   "type": "fill",
+   "q": "We've got ___ cheese, but we haven't got any bread.",
+   "answer": [
+    "some"
+   ],
+   "why": "Ствердна частина — *some cheese*; заперечна — *any bread*."
+  },
+  {
+   "id": "some-any-no-21",
+   "type": "fill",
+   "q": "He left the house without ___ money.",
+   "answer": [
+    "any"
+   ],
+   "why": "Після *without* — *any*: *without any money*. *without* уже містить заперечення."
+  },
+  {
+   "id": "some-any-no-22",
+   "type": "fill",
+   "q": "'How much coffee is there?' — '___. We need to buy some.'",
+   "answer": [
+    "None"
+   ],
+   "why": "Коротка відповідь «ніскільки» без іменника — *None*.",
+   "hint": "(жодної)"
+  },
+  {
+   "id": "some-any-no-23",
+   "type": "fill",
+   "q": "Take ___ seat you like. They're all free.",
+   "answer": [
+    "any"
+   ],
+   "why": "«Будь-яке, неважливо яке» — *any*: *Take any seat you like.*"
+  },
+  {
+   "id": "some-any-no-24",
+   "type": "fill",
+   "q": "Did you buy ___ eggs?",
+   "answer": [
+    "any",
+    "some"
+   ],
+   "why": "У звичайному питанні — *any eggs*. *some* теж можливе, якщо очікуємо відповідь «так»."
+  },
+  {
+   "id": "some-any-no-25",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "some",
+    "coffee"
+   ],
+   "answer": [
+    "Would you like some coffee"
+   ],
+   "why": "Пропозиція — *some* у питанні: *Would you like some coffee?*",
+   "hint": "Хочете кави?"
+  },
+  {
+   "id": "some-any-no-26",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "have",
+    "any",
+    "money"
+   ],
+   "answer": [
+    "I don't have any money"
+   ],
+   "why": "Заперечення *don't* + *any*: *I don't have any money.*",
+   "hint": "У мене немає грошей."
+  },
+  {
+   "id": "some-any-no-27",
+   "type": "order",
+   "words": [
+    "There",
+    "are",
+    "no",
+    "eggs",
+    "in",
+    "the",
+    "fridge"
+   ],
+   "answer": [
+    "There are no eggs in the fridge",
+    "In the fridge there are no eggs"
+   ],
+   "why": "Ствердне *are* + *no*: *There are no eggs in the fridge.*",
+   "hint": "У холодильнику немає яєць."
+  },
+  {
+   "id": "some-any-no-28",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "have",
+    "any",
+    "questions"
+   ],
+   "answer": [
+    "Do you have any questions"
+   ],
+   "why": "Звичайне питання — *any*: *Do you have any questions?*",
+   "hint": "У вас є запитання?"
+  },
+  {
+   "id": "some-any-no-29",
+   "type": "order",
+   "words": [
+    "Can",
+    "I",
+    "have",
+    "some",
+    "water",
+    "please"
+   ],
+   "answer": [
+    "Can I have some water please",
+    "Please can I have some water"
+   ],
+   "why": "Прохання — *some*: *Can I have some water, please?*",
+   "hint": "Можна мені води, будь ласка?"
+  },
+  {
+   "id": "some-any-no-30",
+   "type": "order",
+   "words": [
+    "She",
+    "has",
+    "no",
+    "brothers",
+    "or",
+    "sisters"
+   ],
+   "answer": [
+    "She has no brothers or sisters"
+   ],
+   "why": "Ствердне *has* + *no*: *She has no brothers or sisters.*",
+   "hint": "У неї немає братів і сестер."
+  }
+ ]
+}

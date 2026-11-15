@@ -105,7 +105,8 @@
    "answer": [
     "He is as strong as me"
    ],
-   "why": "*as* + прикметник + *as*: *as strong as me*."
+   "why": "*as* + прикметник + *as*: *as strong as me*.",
+   "hint": "Він такий самий сильний, як я."
   },
   {
    "id": "as-as-9",
@@ -299,6 +300,190 @@
     "as"
    ],
    "why": "*just as … as* — «так само, як»: *just* підсилює рівність."
+  },
+  {
+   "id": "as-as-24",
+   "type": "choice",
+   "q": "The bus isn't as fast as the train. This means:",
+   "options": [
+    "the bus is faster",
+    "they are equally fast",
+    "the train is faster",
+    "the train is slower"
+   ],
+   "answer": 2,
+   "why": "*not as … as* означає «менш …, ніж»: менший той, хто стоїть першим. Автобус не такий швидкий, отже, швидший потяг: *The train is faster than the bus.*"
+  },
+  {
+   "id": "as-as-25",
+   "type": "choice",
+   "q": "I work in the same office ___ my cousin.",
+   "options": [
+    "like",
+    "that",
+    "than",
+    "as"
+   ],
+   "answer": 3,
+   "why": "*the same* + іменник + *as*: *the same office as my cousin*. *the same … like* — калька з української; *than* стоїть лише після порівняльного ступеня."
+  },
+  {
+   "id": "as-as-26",
+   "type": "choice",
+   "q": "Train tickets cost ___ plane tickets.",
+   "options": [
+    "half much than",
+    "twice less than",
+    "half as much as",
+    "half as many as"
+   ],
+   "answer": 2,
+   "why": "«Удвічі менше» — *half as much as*; ціна — нелічильна кількість, тому *much*. *twice less than* — калька; *half much than* — бракує *as*; *as many* вживають з лічильними в множині."
+  },
+  {
+   "id": "as-as-27",
+   "type": "choice",
+   "q": "Call me ___ you get home.",
+   "options": [
+    "as soon than",
+    "so soon as",
+    "as soon like",
+    "as soon as"
+   ],
+   "answer": 3,
+   "why": "*as soon as* — сталий сполучник «щойно, як тільки». Друге слово — завжди *as*, не *than* і не *like*; *so soon as* у ствердженні не вживають."
+  },
+  {
+   "id": "as-as-28",
+   "type": "choice",
+   "q": "She doesn't sing ___ her sister.",
+   "options": [
+    "as good as",
+    "as better as",
+    "as well as",
+    "so well than"
+   ],
+   "answer": 2,
+   "why": "*sing* — дія, тому потрібен прислівник у звичайній формі: *as well as*. *good* — прикметник; *better* — порівняльний ступінь, якого між двома *as* не буває; після *so / as* не ставлять *than*."
+  },
+  {
+   "id": "as-as-29",
+   "type": "choice",
+   "q": "It was almost ___ in Lviv as in Kyiv yesterday.",
+   "options": [
+    "hotter",
+    "so hot",
+    "as hotter",
+    "as hot"
+   ],
+   "answer": 3,
+   "why": "*almost as* + звичайна форма + *as*: *almost as hot … as*. *hotter* вимагало б *than*; *so hot as* у ствердженні не кажуть; *as hotter* — порівняльний ступінь між двома *as* неможливий."
+  },
+  {
+   "id": "as-as-30",
+   "type": "fill",
+   "q": "Run as fast as you ___!",
+   "answer": [
+    "can"
+   ],
+   "why": "*as fast as you can* — «якомога швидше»: після другого *as* стоїть коротке речення з *can*."
+  },
+  {
+   "id": "as-as-31",
+   "type": "fill",
+   "q": "There weren't as ___ tourists in the city as last summer.",
+   "answer": [
+    "many"
+   ],
+   "why": "*tourists* — лічильний іменник у множині, тому *as many tourists as*. *as much* — для нелічильних."
+  },
+  {
+   "id": "as-as-32",
+   "type": "fill",
+   "q": "The new bridge is three ___ as long as the old one.",
+   "answer": [
+    "times"
+   ],
+   "why": "«Утричі довший» — *three times as long as*. Множник стоїть перед першим *as*."
+  },
+  {
+   "id": "as-as-33",
+   "type": "fill",
+   "q": "The film wasn't as interesting ___ I had expected.",
+   "answer": [
+    "as"
+   ],
+   "why": "Після другого *as* може стояти ціле речення: *as I had expected*. *than* тут помилка: воно йде лише після порівняльного ступеня."
+  },
+  {
+   "id": "as-as-34",
+   "type": "fill",
+   "q": "My old phone still works. It's as good as ___.",
+   "answer": [
+    "new"
+   ],
+   "why": "*as good as new* — сталий вираз «як новий».",
+   "hint": "(як новий)"
+  },
+  {
+   "id": "as-as-35",
+   "type": "order",
+   "words": [
+    "I",
+    "do",
+    "not",
+    "have",
+    "as",
+    "much",
+    "money",
+    "as",
+    "you"
+   ],
+   "answer": [
+    "I do not have as much money as you"
+   ],
+   "why": "*money* — нелічильне, тому *as much money as*.",
+   "hint": "У мене не так багато грошей, як у тебе."
+  },
+  {
+   "id": "as-as-36",
+   "type": "order",
+   "words": [
+    "Her",
+    "bag",
+    "is",
+    "the",
+    "same",
+    "colour",
+    "as",
+    "mine"
+   ],
+   "answer": [
+    "Her bag is the same colour as mine"
+   ],
+   "why": "*the same* + іменник + *as*: *the same colour as mine*.",
+   "hint": "Її сумка такого самого кольору, як моя."
+  },
+  {
+   "id": "as-as-37",
+   "type": "order",
+   "words": [
+    "The",
+    "test",
+    "was",
+    "not",
+    "nearly",
+    "as",
+    "hard",
+    "as",
+    "I",
+    "thought"
+   ],
+   "answer": [
+    "The test was not nearly as hard as I thought"
+   ],
+   "why": "*not nearly as … as* — «зовсім не такий …, як»; після другого *as* — речення *I thought*.",
+   "hint": "Тест був зовсім не таким важким, як я думав."
   }
  ]
 }

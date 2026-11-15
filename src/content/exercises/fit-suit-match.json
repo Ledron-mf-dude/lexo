@@ -1,0 +1,204 @@
+{
+ "questions": [
+  {
+   "id": "fit-suit-match-1",
+   "type": "choice",
+   "q": "These boots are too big — they don't ___ me.",
+   "options": [
+    "suit",
+    "match",
+    "fit",
+    "go with"
+   ],
+   "answer": 2,
+   "why": "Розмір — *fit*. *suit* означає «личить»."
+  },
+  {
+   "id": "fit-suit-match-2",
+   "type": "choice",
+   "q": "That green dress really ___ you. You should buy it.",
+   "options": [
+    "fits to",
+    "suits",
+    "matches",
+    "goes"
+   ],
+   "answer": 1,
+   "why": "Річ личить людині — *suit*. *fits to* — помилка; *matches* описує дві речі."
+  },
+  {
+   "id": "fit-suit-match-3",
+   "type": "choice",
+   "q": "Does Tuesday afternoon ___ you for the interview?",
+   "options": [
+    "suit",
+    "fit",
+    "match",
+    "go with"
+   ],
+   "answer": 0,
+   "why": "Зручність часу — *suit*."
+  },
+  {
+   "id": "fit-suit-match-4",
+   "type": "choice",
+   "q": "Your earrings ___ your necklace perfectly.",
+   "options": [
+    "suit",
+    "fit",
+    "suit to",
+    "match"
+   ],
+   "answer": 3,
+   "why": "Дві речі однакового стилю — *match*. *suit* описує річ і людину."
+  },
+  {
+   "id": "fit-suit-match-5",
+   "type": "choice",
+   "q": "Does white wine go ___ fish?",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "on"
+   ],
+   "answer": 2,
+   "why": "Поєднання їжі й напою — *go with*."
+  },
+  {
+   "id": "fit-suit-match-6",
+   "type": "choice",
+   "q": "Will all our luggage ___ in the car?",
+   "options": [
+    "suit",
+    "fit",
+    "match",
+    "go with"
+   ],
+   "answer": 1,
+   "why": "Місце, розмір — *fit in*."
+  },
+  {
+   "id": "fit-suit-match-7",
+   "type": "choice",
+   "q": "I don't think this tie ___ my shirt.",
+   "options": [
+    "goes with",
+    "suits",
+    "fits",
+    "goes to"
+   ],
+   "answer": 0,
+   "why": "Речі поєднуються — *go with*. *goes to* — калька."
+  },
+  {
+   "id": "fit-suit-match-8",
+   "type": "choice",
+   "q": "A quiet village wouldn't ___ him — he loves city life.",
+   "options": [
+    "fit",
+    "match",
+    "go with",
+    "suit"
+   ],
+   "answer": 3,
+   "why": "Місце не підходить людині за характером — *suit*."
+  },
+  {
+   "id": "fit-suit-match-9",
+   "type": "fill",
+   "q": "Short hair ___ you — it makes you look younger.",
+   "answer": [
+    "suits"
+   ],
+   "why": "Личить — *suit*; однина після *hair*.",
+   "hint": "(личить)"
+  },
+  {
+   "id": "fit-suit-match-10",
+   "type": "fill",
+   "q": "The key doesn't ___ this lock.",
+   "answer": [
+    "fit"
+   ],
+   "why": "Підходить за формою — *fit*."
+  },
+  {
+   "id": "fit-suit-match-11",
+   "type": "fill",
+   "q": "Your socks don't ___ — one is blue and one is black!",
+   "answer": [
+    "match"
+   ],
+   "why": "Пара однакових речей — *match*."
+  },
+  {
+   "id": "fit-suit-match-12",
+   "type": "fill",
+   "q": "Brown shoes go ___ a navy suit.",
+   "answer": [
+    "with",
+    "well with"
+   ],
+   "why": "*go with* — пасувати до."
+  },
+  {
+   "id": "fit-suit-match-13",
+   "type": "fill",
+   "q": "Let's meet at ten, if that ___ you.",
+   "answer": [
+    "suits"
+   ],
+   "why": "Зручно — *suit*.",
+   "hint": "(зручно)"
+  },
+  {
+   "id": "fit-suit-match-14",
+   "type": "order",
+   "words": [
+    "This",
+    "jacket",
+    "does",
+    "not",
+    "fit",
+    "me",
+    "any",
+    "more"
+   ],
+   "answer": [
+    "This jacket does not fit me any more"
+   ],
+   "why": "Розмір — *fit*."
+  },
+  {
+   "id": "fit-suit-match-15",
+   "type": "order",
+   "words": [
+    "That",
+    "colour",
+    "really",
+    "suits",
+    "you"
+   ],
+   "answer": [
+    "That colour really suits you"
+   ],
+   "why": "Личить людині — *suit*."
+  },
+  {
+   "id": "fit-suit-match-16",
+   "type": "order",
+   "words": [
+    "The",
+    "curtains",
+    "match",
+    "the",
+    "sofa"
+   ],
+   "answer": [
+    "The curtains match the sofa"
+   ],
+   "why": "Дві речі однакові за кольором — *match*."
+  }
+ ]
+}

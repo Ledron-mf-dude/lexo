@@ -266,13 +266,13 @@
    "type": "choice",
    "q": "I'll send ___ tomorrow.",
    "options": [
-    "you it",
+    "for you it",
     "it to you",
     "to you it",
     "it you"
    ],
    "answer": 1,
-   "why": "Два займенники — схема з *to*: *I'll send it to you.* *you it* і *it you* — два займенники без *to* звучать неприродно; *to you it* — з *to* річ іде першою."
+   "why": "Коли «що» — займенник *it*, беремо схему з *to*: *I'll send it to you.* *for you it* і *to you it* — прийменникова частина має стояти після речі; *it you* — пропущено *to*."
   },
   {
    "id": "verbs-two-objects-23",
@@ -282,6 +282,177 @@
     "for"
    ],
    "why": "*buy* — схема з *for*: *bought a new bike for me*."
+  },
+  {
+   "id": "verbs-two-objects-24",
+   "type": "choice",
+   "q": "Can I ___ your charger? Mine is at home.",
+   "options": [
+    "lend",
+    "lend me",
+    "borrow me",
+    "borrow"
+   ],
+   "answer": 3,
+   "why": "«Взяти в борг» — *borrow*: *Can I borrow your charger?* *lend* — «дати в борг» (*Can you lend me your charger?*), тож із підметом *I* не підходить; *borrow me* — у *borrow* немає додатка «кому»."
+  },
+  {
+   "id": "verbs-two-objects-25",
+   "type": "choice",
+   "q": "Who did you give the keys ___?",
+   "options": [
+    "for",
+    "—",
+    "to",
+    "at"
+   ],
+   "answer": 2,
+   "why": "У питанні «кому?» прийменник лишається в кінці: *Who did you give the keys to?* *give* — дієслово передачі, тому *to*, а не *for*. Зовсім без прийменника не можна, бо «що» (*the keys*) уже стоїть одразу після дієслова."
+  },
+  {
+   "id": "verbs-two-objects-26",
+   "type": "choice",
+   "q": "Can you explain ___ how this app works?",
+   "options": [
+    "to me",
+    "me",
+    "my",
+    "I"
+   ],
+   "answer": 0,
+   "why": "Після *explain* людина завжди з *to*: *Can you explain to me how this app works?* Коли «що» — ціле підрядне речення, *to me* стоїть одразу після дієслова. *explain me* — типова помилка: українське «поясни мені» тягне за собою додаток без прийменника."
+  },
+  {
+   "id": "verbs-two-objects-27",
+   "type": "choice",
+   "q": "The teacher gave ___ extra homework.",
+   "options": [
+    "they",
+    "them",
+    "to them",
+    "their"
+   ],
+   "answer": 1,
+   "why": "Одразу після дієслова «кому» стоїть без прийменника і в об'єктній формі: *gave them extra homework*. *they* — форма підмета; *their* — присвійна; *to them* можливе лише після речі: *gave extra homework to them*."
+  },
+  {
+   "id": "verbs-two-objects-28",
+   "type": "choice",
+   "q": "I can't find my glasses. Can you find ___?",
+   "options": [
+    "them to me",
+    "me them for",
+    "for me them",
+    "them for me"
+   ],
+   "answer": 3,
+   "why": "«Що» — займенник *them*, тому беремо схему з прийменником, а *find* (знайти для когось) вимагає *for*: *Can you find them for me?* *to me* — для дієслів передачі (*give, send*); решта варіантів порушує порядок «що + for + кому»."
+  },
+  {
+   "id": "verbs-two-objects-29",
+   "type": "choice",
+   "q": "The children ___ some sweets by their neighbour.",
+   "options": [
+    "were given",
+    "gave",
+    "were gave",
+    "was given"
+   ],
+   "answer": 0,
+   "why": "Діти отримали цукерки — це пасив, підметом стала людина («кому»): *The children were given some sweets.* *gave* — активний стан: тоді б діти самі дали цукерки; *were gave* — потрібна третя форма *given*; *was* не узгоджується з *children*."
+  },
+  {
+   "id": "verbs-two-objects-30",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "He suggested us a new plan.",
+    "He suggested a new plan to us.",
+    "He suggested to a new plan us.",
+    "He suggested us to a new plan."
+   ],
+   "answer": 1,
+   "why": "*suggest* належить до дієслів лише зі схемою «що + *to* + кому»: *He suggested a new plan to us.* *suggested us a plan* — помилка, як і *explained me*; два останні варіанти ставлять *to* не перед тим словом."
+  },
+  {
+   "id": "verbs-two-objects-31",
+   "type": "fill",
+   "q": "She introduced me ___ her parents.",
+   "answer": [
+    "to"
+   ],
+   "why": "*introduce* + кого + *to* + кому: *She introduced me to her parents.* Це дієслово не має схеми без прийменника."
+  },
+  {
+   "id": "verbs-two-objects-32",
+   "type": "fill",
+   "q": "Wait here, I'll get a coffee ___ you.",
+   "answer": [
+    "for"
+   ],
+   "why": "*get* у значенні «принести, дістати для когось» — з *for*: *I'll get a coffee for you* (або *I'll get you a coffee*). *to* вживають із дієсловами передачі: *give, send, show*.",
+   "hint": "(to / for)"
+  },
+  {
+   "id": "verbs-two-objects-33",
+   "type": "fill",
+   "q": "Give the keys to ___ (he), please.",
+   "answer": [
+    "him"
+   ],
+   "why": "Після прийменника стоїть об'єктна форма займенника: *to him*, а не *to he*. Так само *to me, to her, to us, to them*."
+  },
+  {
+   "id": "verbs-two-objects-34",
+   "type": "order",
+   "words": [
+    "Who",
+    "did",
+    "you",
+    "buy",
+    "the",
+    "flowers",
+    "for"
+   ],
+   "answer": [
+    "Who did you buy the flowers for"
+   ],
+   "why": "Питання «для кого?»: прийменник *for* (бо *buy*) лишається в кінці речення.",
+   "hint": "Для кого ти купив квіти?"
+  },
+  {
+   "id": "verbs-two-objects-35",
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "lend",
+    "me",
+    "your",
+    "pen"
+   ],
+   "answer": [
+    "Can you lend me your pen"
+   ],
+   "why": "*lend* + кому + що: *lend me your pen* — «позич мені». *borrow* так не вживається.",
+   "hint": "Можеш позичити мені ручку?"
+  },
+  {
+   "id": "verbs-two-objects-36",
+   "type": "order",
+   "words": [
+    "She",
+    "showed",
+    "it",
+    "to",
+    "her",
+    "mum"
+   ],
+   "answer": [
+    "She showed it to her mum"
+   ],
+   "why": "«Що» — займенник *it*, тому схема з прийменником: *showed it to her mum*, а не *showed her mum it*.",
+   "hint": "Вона показала це мамі."
   }
  ]
 }

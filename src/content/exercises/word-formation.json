@@ -238,6 +238,206 @@
    ],
    "why": "*un-* + *happy*; *decide → decision*.",
    "hint": "Більшість гравців були незадоволені рішенням."
+  },
+  {
+   "id": "word-formation-21",
+   "type": "choice",
+   "q": "She was very ___ in her career.",
+   "options": [
+    "success",
+    "successful",
+    "successfully",
+    "succeed"
+   ],
+   "answer": 1,
+   "why": "Після *very* — прикметник: *successful*."
+  },
+  {
+   "id": "word-formation-22",
+   "type": "choice",
+   "q": "If we don't score soon, we'll ___ the game.",
+   "options": [
+    "lose",
+    "loose",
+    "loss",
+    "lost"
+   ],
+   "answer": 0,
+   "why": "Після *will* — дієслово: *lose* (програти). *loose* — прикметник «вільний», *loss* — іменник «втрата», *lost* — форма минулого."
+  },
+  {
+   "id": "word-formation-23",
+   "type": "choice",
+   "q": "___ in the region has risen to 12%.",
+   "options": [
+    "Unemploy",
+    "Unemployed",
+    "Employee",
+    "Unemployment"
+   ],
+   "answer": 3,
+   "why": "Підмет — іменник: *un-* + *employ* + *-ment*."
+  },
+  {
+   "id": "word-formation-24",
+   "type": "choice",
+   "q": "He spoke very ___ to the customers.",
+   "options": [
+    "polite",
+    "politeness",
+    "politely",
+    "impolite"
+   ],
+   "answer": 2,
+   "why": "Біля дієслова *spoke* — прислівник: *politely*."
+  },
+  {
+   "id": "word-formation-25",
+   "type": "choice",
+   "q": "I'm afraid I ___ with your opinion.",
+   "options": [
+    "misagree",
+    "disagree",
+    "unagree",
+    "inagree"
+   ],
+   "answer": 1,
+   "why": "Протилежне до *agree* — *disagree*."
+  },
+  {
+   "id": "word-formation-26",
+   "type": "choice",
+   "q": "There were twenty ___ for the job.",
+   "options": [
+    "applicants",
+    "appliers",
+    "applyings",
+    "applicant"
+   ],
+   "answer": 0,
+   "why": "Люди, множина: *apply* → *applicant* → *applicants*."
+  },
+  {
+   "id": "word-formation-27",
+   "type": "choice",
+   "q": "The film was ___ good — the best I have seen this year.",
+   "options": [
+    "unbelievable",
+    "believable",
+    "belief",
+    "unbelievably"
+   ],
+   "answer": 3,
+   "why": "Перед прикметником — прислівник: *unbelievably*."
+  },
+  {
+   "id": "word-formation-28",
+   "type": "choice",
+   "q": "She made a good ___: she rented the cheaper flat.",
+   "options": [
+    "choose",
+    "chose",
+    "choice",
+    "chosen"
+   ],
+   "answer": 2,
+   "why": "Після *a good* — іменник: *choice*."
+  },
+  {
+   "id": "word-formation-29",
+   "type": "fill",
+   "q": "He was fired for ___ (honest).",
+   "answer": [
+    "dishonesty"
+   ],
+   "why": "Заперечний іменник: *dis-* + *honest* + *-y*.",
+   "hint": "(нечесність)"
+  },
+  {
+   "id": "word-formation-30",
+   "type": "fill",
+   "q": "She's very ___ (create) — she paints and writes songs.",
+   "answer": [
+    "creative"
+   ],
+   "why": "Прикметник: *create* без *-e* + *-ive*."
+  },
+  {
+   "id": "word-formation-31",
+   "type": "fill",
+   "q": "There is strong ___ (compete) between the two companies.",
+   "answer": [
+    "competition"
+   ],
+   "why": "Іменник від *compete* — *competition*."
+  },
+  {
+   "id": "word-formation-32",
+   "type": "fill",
+   "q": "Our teacher was ___ (satisfy) with our results.",
+   "answer": [
+    "dissatisfied",
+    "unsatisfied"
+   ],
+   "why": "Заперечний прикметник: *dissatisfied* (також *unsatisfied*).",
+   "hint": "(незадоволений)"
+  },
+  {
+   "id": "word-formation-33",
+   "type": "fill",
+   "q": "It's a ___ (beauty) day!",
+   "answer": [
+    "beautiful"
+   ],
+   "why": "Прикметник: *beauty* → *beauti-* + *-ful*."
+  },
+  {
+   "id": "word-formation-34",
+   "type": "order",
+   "words": [
+    "Her",
+    "success",
+    "surprised",
+    "everyone"
+   ],
+   "answer": [
+    "Her success surprised everyone"
+   ],
+   "why": "Підмет — іменник *success*.",
+   "hint": "Її успіх усіх здивував."
+  },
+  {
+   "id": "word-formation-35",
+   "type": "order",
+   "words": [
+    "The",
+    "film",
+    "was",
+    "unbelievably",
+    "boring"
+   ],
+   "answer": [
+    "The film was unbelievably boring"
+   ],
+   "why": "Перед прикметником — прислівник *unbelievably*.",
+   "hint": "Фільм був неймовірно нудний."
+  },
+  {
+   "id": "word-formation-36",
+   "type": "order",
+   "words": [
+    "He",
+    "gave",
+    "me",
+    "some",
+    "useful",
+    "advice"
+   ],
+   "answer": [
+    "He gave me some useful advice"
+   ],
+   "why": "*advice* — іменник, нелічильний.",
+   "hint": "Він дав мені корисну пораду."
   }
  ]
 }

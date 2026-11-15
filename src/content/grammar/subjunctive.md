@@ -8,6 +8,25 @@ tags: [subjunctive, suggest that, insist that, recommend that, it's essential th
 
 **Subjunctive** — особлива форма дієслова для вимог, порад і необхідності. Вона збігається з **інфінітивом без to** для всіх осіб: без `-s`, без `do`, `be` для всіх.
 
+## Як вибрати
+
+1. Після *suggest, recommend, insist, demand, require* + *that* — базова форма для всіх осіб: *that he go*.
+2. Після *essential, important, vital, necessary* + *that* — теж базова форма: *that she be*.
+3. Британський варіант — *should* + дієслово; у розмові британці кажуть і звичайний час.
+4. Нереальне — *were* для всіх осіб: *If I were you*, *Were it not for…*
+5. Сталі вирази: *Be that as it may, Come what may, if need be*.
+6. Пасив у mandative subjunctive — *be* + V3: *that it be done*.
+7. *It's time / I'd rather you* — минула форма, не базова.
+
+## Пастки перекладу
+
+- «Пропоную, щоб він пішов до лікаря» — *I suggest that he see a doctor*, а не *I suggest him to see*.
+- «Важливо, щоб він не запізнився» — *It's important that he not be late*: *not* без *do*.
+- Subjunctive схожий на помилку (*he see*), але це правильна форма.
+- «Якби не твоя допомога» — *Were it not for your help* (формально) / *If it weren't for your help*.
+- «Вимагали, щоб звіт надіслали» — *They demanded that the report be sent*, а не *was sent*.
+- «Пора йти» — *It's time we went*: тут минула форма, не subjunctive.
+
 ## Present subjunctive: after suggest, insist…
 
 **дієслово / прикметник + that + підмет + V** (базова форма)
@@ -25,6 +44,10 @@ tags: [subjunctive, suggest that, insist that, recommend that, it's essential th
 
 **Заперечення** — `not` перед дієсловом, без `do`: *We recommend that you **not use** this app.*
 
+**Пасив** — *be* + V3 для всіх осіб: *The board requested that the report **be sent** by Friday.* / *It is vital that patients **be informed** of the risks.*
+
+**Час головного речення не впливає** на форму: *She **insisted** that he **be** there* (не *was*), *They **will demand** that she **leave**.*
+
 ## Британський варіант: should
 
 У британській англійській частіше **should + V**, значення те саме:
@@ -39,7 +62,26 @@ tags: [subjunctive, suggest that, insist that, recommend that, it's essential th
 
 - *If I **were** you, I'd accept.* / *I wish she **were** here.*
 
-Див. «Нереальний минулий час» і «Умовні речення».
+Див. «Нереальний минулий час: as if, suppose, it's time, I'd rather you» і «Умовні речення (conditionals): zero, first, second, third, mixed».
+
+## Suggest, recommend: три схеми
+
+| Схема | Приклад |
+| --- | --- |
+| + *that* + subjunctive | *I suggest **that she apply** for the job.* |
+| + *-ing* (без особи) | *I suggest **applying** early.* |
+| + *that* + *should* (BrE) | *I suggest **that she should apply**.* |
+
+Неможливо: *suggest someone to do* — *I suggest her to apply* ✗. З *recommend* природно *I recommend that you book* або *I recommend booking* (*recommend you to book* трапляється лише в BrE).
+
+## It's time, would rather — не subjunctive з базовою формою
+
+Після *It's time* і *I'd rather* + інша особа вживаємо **минулу** форму, а не базову:
+
+- *It's (high) time we **left**.* — не *we leave*.
+- *I'd rather you **didn't** tell anyone.* — не *you not tell*.
+
+Це «нереальне минуле» — див. «Нереальний минулий час: as if, suppose, it's time, I'd rather you». Сталі вирази на зразок *Be that as it may* — у статті «Сталі вирази із subjunctive: be that as it may, come what may».
 
 ## Сталі вирази
 
@@ -90,21 +132,6 @@ tags: [subjunctive, suggest that, insist that, recommend that, it's essential th
 - **as it were** — «так би мовити»: *He became, **as it were**, a stranger in his own home.*
 - **if I were you** — стала порада; *if I was you* трапляється в розмові, але в письмі — *were*.
 
-## Як вибрати
-
-1. Після *suggest, recommend, insist, demand, require* + *that* — базова форма для всіх осіб: *that he go*.
-2. Після *essential, important, vital, necessary* + *that* — теж базова форма: *that she be*.
-3. Британський варіант — *should* + дієслово; у розмові британці кажуть і звичайний час.
-4. Нереальне — *were* для всіх осіб: *If I were you*, *Were it not for…*
-5. Сталі вирази: *Be that as it may, Come what may, if need be*.
-
-## Пастки перекладу
-
-- «Пропоную, щоб він пішов до лікаря» — *I suggest that he see a doctor*, а не *I suggest him to see*.
-- «Важливо, щоб він не запізнився» — *It's important that he not be late*: *not* без *do*.
-- Subjunctive схожий на помилку (*he see*), але це правильна форма.
-- «Якби не твоя допомога» — *Were it not for your help* (формально) / *If it weren't for your help*.
-
 ## Типові помилки
 
 - ✗ *I suggest him to see a doctor.* → ✓ *I suggest **that he see** a doctor.* / *I suggest **seeing** a doctor.* / *I suggest that he should see a doctor.* / *I suggest he sees a doctor.*
@@ -115,4 +142,7 @@ tags: [subjunctive, suggest that, insist that, recommend that, it's essential th
 - ✗ *It's vital that she is told immediately.* (формально) → ✓ *It's vital that she **be** told immediately.*
 - ✗ *Was it not for your help, I would be lost.* → ✓ ***Were** it not for your help, I would be lost.* / *If it weren't for your help, I would be lost.* / *If it wasn't for your help, I would be lost.* / *Without your help, I would be lost.*
 - ✗ *If he were to will refuse, we would need a new plan.* → ✓ *If he were to **refuse**, we would need a new plan.*
+- ✗ *They requested that the documents are sent by post.* (формально) → ✓ *They requested that the documents **be sent** by post.* / *They requested that the documents should be sent by post.*
+- ✗ *I suggest her to apply for the job.* → ✓ *I suggest **that she apply** for the job.* / *I suggest that she should apply for the job.* / *I suggest she applies for the job.*
+- ✗ *It's high time we leave.* → ✓ *It's high time we **left**.*
 - ✗ *Had it not been for the rain, we would win the match yesterday.* → ✓ *Had it not been for the rain, we **would have won** the match yesterday.*

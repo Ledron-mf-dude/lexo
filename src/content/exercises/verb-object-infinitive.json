@@ -1,0 +1,470 @@
+{
+ "questions": [
+  {
+   "id": "verb-object-infinitive-1",
+   "type": "choice",
+   "q": "My parents want ___ a doctor.",
+   "options": [
+    "me to become",
+    "that I become",
+    "me become",
+    "I to become"
+   ],
+   "answer": 0,
+   "why": "Після *want* — об'єкт + *to* + дієслово: *want me to become*. Підрядного з *that* після *want* не буває, тому *that I become* — калька з «хочуть, щоб я став». Без *to* (*me become*) кажуть лише після *make* і *let*."
+  },
+  {
+   "id": "verb-object-infinitive-2",
+   "type": "choice",
+   "q": "\"Can you give me a hand?\" — \"Sure. What do you want ___?\"",
+   "options": [
+    "that I do",
+    "me do",
+    "me to do",
+    "I do"
+   ],
+   "answer": 2,
+   "why": "У питанні схема та сама: *want* + об'єкт + *to* + дієслово — *What do you want me to do?* *That I do* й *I do* — буквальний переклад «щоб я зробив»; *me do* без *to* неможливе після *want*."
+  },
+  {
+   "id": "verb-object-infinitive-3",
+   "type": "choice",
+   "q": "The doctor told him ___ so much coffee.",
+   "options": [
+    "to not drinking",
+    "don't drink",
+    "not drink",
+    "not to drink"
+   ],
+   "answer": 3,
+   "why": "«Сказав не робити» — *tell* + об'єкт + *not to* + дієслово: *told him not to drink*. *Don't drink* — форма прямого наказу, у цій схемі вона не вживається; *not drink* втратило *to*."
+  },
+  {
+   "id": "verb-object-infinitive-4",
+   "type": "choice",
+   "q": "Your bags look heavy. Would you like ___ you a lift to the station?",
+   "options": [
+    "that I give",
+    "me to give",
+    "me giving",
+    "I give"
+   ],
+   "answer": 1,
+   "why": "*Would you like me to…?* — ввічлива пропозиція допомоги: *would like* + об'єкт + *to* + дієслово. Після *would like* не ставлять ні *that*, ні *-ing*."
+  },
+  {
+   "id": "verb-object-infinitive-5",
+   "type": "choice",
+   "q": "The teacher ___ us to work in pairs.",
+   "options": [
+    "said",
+    "suggested",
+    "told",
+    "explained"
+   ],
+   "answer": 2,
+   "why": "Схему «дієслово + кого + *to* + дія» має *tell*: *told us to work*. Після *say* й *explain* людина без прийменника не стоїть, а *suggest* вимагає *that* або *-ing* (*suggested that we work* / *suggested working*)."
+  },
+  {
+   "id": "verb-object-infinitive-6",
+   "type": "choice",
+   "q": "It was after midnight, so she asked ___ the music down.",
+   "options": [
+    "them to turn",
+    "they turn",
+    "them turning",
+    "to them to turn"
+   ],
+   "answer": 0,
+   "why": "*Ask* + об'єкт + *to* + дієслово: *asked them to turn the music down*. Об'єкт стоїть в об'єктній формі (*them*, не *they*) і без прийменника *to* перед ним."
+  },
+  {
+   "id": "verb-object-infinitive-7",
+   "type": "choice",
+   "q": "I felt ill in the meeting, so I asked ___ early.",
+   "options": [
+    "me to leave",
+    "leave",
+    "leaving",
+    "to leave"
+   ],
+   "answer": 3,
+   "why": "Коли просять дозволу для себе, об'єкт не потрібен: *I asked to leave* — «я попросив дозволу піти». *Asked me to leave* означало б, що я прошу самого себе; *ask* + *-ing* не вживається."
+  },
+  {
+   "id": "verb-object-infinitive-8",
+   "type": "choice",
+   "q": "We didn't expect ___ so early — the house was still a mess.",
+   "options": [
+    "they arrive",
+    "them to arrive",
+    "them arriving",
+    "that they to arrive"
+   ],
+   "answer": 1,
+   "why": "*Expect* + об'єкт + *to* + дієслово: *expect them to arrive*. Об'єкт має форму *them*, а не *they*; *-ing* після *expect* не вживається, а *that* і *to* разом не поєднуються."
+  },
+  {
+   "id": "verb-object-infinitive-9",
+   "type": "choice",
+   "q": "The manager suggested ___ the meeting to Friday.",
+   "options": [
+    "us to move",
+    "to move",
+    "moving",
+    "we to move"
+   ],
+   "answer": 2,
+   "why": "*Suggest* не має схеми «об'єкт + *to*». Після нього — *-ing* (*suggested moving*) або *that* (*suggested that we move*). *Suggested us to move* — типова калька з «запропонував нам перенести»."
+  },
+  {
+   "id": "verb-object-infinitive-10",
+   "type": "choice",
+   "q": "They don't allow ___ in the library.",
+   "options": [
+    "to eat",
+    "eating",
+    "eat",
+    "people eating"
+   ],
+   "answer": 1,
+   "why": "Після *allow* без людини стоїть *-ing*: *They don't allow eating.* Якщо людину названо, потрібен *to*-інфінітив: *don't allow people to eat*, тому *people eating* не підходить."
+  },
+  {
+   "id": "verb-object-infinitive-11",
+   "type": "choice",
+   "q": "The museum doesn't allow visitors ___ photos.",
+   "options": [
+    "to take",
+    "taking",
+    "take",
+    "took"
+   ],
+   "answer": 0,
+   "why": "*Allow* + людина + *to* + дієслово: *allow visitors to take photos*. Форма *-ing* після *allow* можлива лише без людини (*doesn't allow taking photos*)."
+  },
+  {
+   "id": "verb-object-infinitive-12",
+   "type": "choice",
+   "q": "At the entrance we ___ to show our tickets.",
+   "options": [
+    "told",
+    "were said",
+    "said",
+    "were told"
+   ],
+   "answer": 3,
+   "why": "Нам сказали — це пасив: *we were told to show our tickets*. *We told to show* не має об'єкта, якого вимагає *tell*, а *say* цієї схеми не має ні в активі, ні в пасиві."
+  },
+  {
+   "id": "verb-object-infinitive-13",
+   "type": "choice",
+   "q": "Оберіть речення зі змістом «Такого прохання не було: вона не просила мене чекати».",
+   "options": [
+    "She asked me not to wait.",
+    "She didn't ask me to wait.",
+    "She not asked me to wait.",
+    "She asked me don't wait."
+   ],
+   "answer": 1,
+   "why": "Заперечення основного дієслова (*didn't ask*) означає, що прохання не було. *Asked me not to wait* — прохання було: «не чекай». Інші два варіанти граматично неможливі."
+  },
+  {
+   "id": "verb-object-infinitive-14",
+   "type": "choice",
+   "q": "I'd like ___ this report by Friday, please.",
+   "options": [
+    "you finish",
+    "that you finish",
+    "you to finish",
+    "you finishing"
+   ],
+   "answer": 2,
+   "why": "*Would like* + об'єкт + *to* + дієслово — ввічливе розпорядження: *I'd like you to finish this report.* Ні *that*, ні голе дієслово, ні *-ing* після *would like* не вживаються."
+  },
+  {
+   "id": "verb-object-infinitive-15",
+   "type": "choice",
+   "q": "We're waiting ___ the rain to stop.",
+   "options": [
+    "for",
+    "to",
+    "until",
+    "that"
+   ],
+   "answer": 0,
+   "why": "*Wait* вимагає прийменника *for* перед тим, на кого чи на що чекають: *wait for the rain to stop*. *Until* вводить ціле речення (*until the rain stops*), а не *to*-інфінітив."
+  },
+  {
+   "id": "verb-object-infinitive-16",
+   "type": "choice",
+   "q": "The police warned people ___ the area.",
+   "options": [
+    "don't go near",
+    "to not going near",
+    "not going near",
+    "not to go near"
+   ],
+   "answer": 3,
+   "why": "*Warn* + об'єкт + *not to* + дієслово: *warned people not to go near the area*. *Don't* у цій схемі не вживається, а *-ing* після *warn* + людина неможливе."
+  },
+  {
+   "id": "verb-object-infinitive-17",
+   "type": "choice",
+   "q": "I finally persuaded my dad ___ a smartphone.",
+   "options": [
+    "buying",
+    "to buy",
+    "buy",
+    "that he buys"
+   ],
+   "answer": 1,
+   "why": "*Persuade* + об'єкт + *to* + дієслово: *persuaded my dad to buy*. Голе дієслово буває після *make* і *let*, а не після *persuade*."
+  },
+  {
+   "id": "verb-object-infinitive-18",
+   "type": "choice",
+   "q": "The sign says \"No ball games\". Children ___ to play football here.",
+   "options": [
+    "aren't allowed",
+    "don't allow",
+    "aren't allowing",
+    "not allowed"
+   ],
+   "answer": 0,
+   "why": "Дітям не дозволено — пасив: *aren't allowed to play*. *Don't allow* означало б, що діти самі комусь не дозволяють, і вимагало б об'єкта; у *not allowed* бракує *are*."
+  },
+  {
+   "id": "verb-object-infinitive-19",
+   "type": "fill",
+   "q": "She wants me ___ (come) to her party on Saturday.",
+   "answer": [
+    "to come"
+   ],
+   "why": "*Want* + об'єкт + *to* + дієслово: *wants me to come*. Українське «щоб я прийшов» англійською передає *to*-інфінітив, без *that*."
+  },
+  {
+   "id": "verb-object-infinitive-20",
+   "type": "fill",
+   "q": "My mum told me ___ (not / forget) my keys.",
+   "answer": [
+    "not to forget"
+   ],
+   "why": "Заперечення в цій схемі — *not to* + дієслово: *told me not to forget*. Пряме *Don't forget!* перетворюється на *not to forget*."
+  },
+  {
+   "id": "verb-object-infinitive-21",
+   "type": "fill",
+   "q": "Do you want me ___ (carry) that bag for you?",
+   "answer": [
+    "to carry"
+   ],
+   "why": "*Do you want me to…?* — пропозиція допомоги («Хочеш, я понесу?»): *want* + *me* + *to carry*."
+  },
+  {
+   "id": "verb-object-infinitive-22",
+   "type": "fill",
+   "q": "The guide advised us ___ (wear) comfortable shoes.",
+   "answer": [
+    "to wear"
+   ],
+   "why": "*Advise* + людина + *to* + дієслово: *advised us to wear*. Без людини було б *advised wearing comfortable shoes*."
+  },
+  {
+   "id": "verb-object-infinitive-23",
+   "type": "fill",
+   "q": "I'd like you ___ (meet) my sister. She's just arrived.",
+   "answer": [
+    "to meet"
+   ],
+   "why": "*Would like* + об'єкт + *to* + дієслово: *I'd like you to meet my sister* — «хочу вас познайомити»."
+  },
+  {
+   "id": "verb-object-infinitive-24",
+   "type": "fill",
+   "q": "He asked me ___ (not / tell) anyone about the surprise.",
+   "answer": [
+    "not to tell"
+   ],
+   "why": "«Попросив не казати» — *asked me not to tell*. *Not* стоїть перед *to*; *don't* тут не вживається."
+  },
+  {
+   "id": "verb-object-infinitive-25",
+   "type": "fill",
+   "q": "Nobody expected the film ___ (be) so long.",
+   "answer": [
+    "to be"
+   ],
+   "why": "*Expect* + об'єкт + *to* + дієслово: *expected the film to be so long*. Об'єктом може бути й річ, не лише людина."
+  },
+  {
+   "id": "verb-object-infinitive-26",
+   "type": "fill",
+   "q": "Could you remind me ___ (buy) some bread on the way home?",
+   "answer": [
+    "to buy"
+   ],
+   "why": "*Remind* + людина + *to* + дієслово — нагадати зробити: *remind me to buy*."
+  },
+  {
+   "id": "verb-object-infinitive-27",
+   "type": "fill",
+   "q": "We were told ___ (wait) in the corridor.",
+   "answer": [
+    "to wait"
+   ],
+   "why": "У пасиві *to* зберігається: *They told us to wait* → *We were told to wait*."
+  },
+  {
+   "id": "verb-object-infinitive-28",
+   "type": "fill",
+   "q": "Tom is late again. The boss wants ___ (he) to explain why.",
+   "answer": [
+    "him"
+   ],
+   "why": "Після *want* стоїть об'єктна форма займенника: *wants him to explain*. *He* — форма підмета, вона тут неможлива."
+  },
+  {
+   "id": "verb-object-infinitive-29",
+   "type": "fill",
+   "q": "Her parents didn't allow her ___ (stay) out late.",
+   "answer": [
+    "to stay"
+   ],
+   "why": "*Allow* + людина + *to* + дієслово: *didn't allow her to stay out late*."
+  },
+  {
+   "id": "verb-object-infinitive-30",
+   "type": "fill",
+   "q": "I'm waiting for my friend ___ (call) me back.",
+   "answer": [
+    "to call"
+   ],
+   "why": "*Wait for* + людина + *to* + дієслово: *waiting for my friend to call* — «чекаю, коли друг передзвонить»."
+  },
+  {
+   "id": "verb-object-infinitive-31",
+   "type": "order",
+   "words": [
+    "I",
+    "want",
+    "you",
+    "to",
+    "be",
+    "happy"
+   ],
+   "answer": [
+    "I want you to be happy"
+   ],
+   "why": "*Want* + об'єкт + *to* + дієслово: *I want you to be happy* — «хочу, щоб ти був щасливий»."
+  },
+  {
+   "id": "verb-object-infinitive-32",
+   "type": "order",
+   "words": [
+    "She",
+    "asked",
+    "me",
+    "not",
+    "to",
+    "tell",
+    "anyone"
+   ],
+   "answer": [
+    "She asked me not to tell anyone"
+   ],
+   "why": "*Ask* + об'єкт + *not to* + дієслово. *Not* стоїть одразу перед *to*."
+  },
+  {
+   "id": "verb-object-infinitive-33",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "want",
+    "me",
+    "to",
+    "close",
+    "the",
+    "door"
+   ],
+   "answer": [
+    "Do you want me to close the door"
+   ],
+   "why": "Питання будується з *do*, а далі та сама схема: *want me to close*. Так пропонують допомогу."
+  },
+  {
+   "id": "verb-object-infinitive-34",
+   "type": "order",
+   "words": [
+    "The",
+    "doctor",
+    "told",
+    "him",
+    "to",
+    "drink",
+    "more",
+    "water"
+   ],
+   "answer": [
+    "The doctor told him to drink more water"
+   ],
+   "why": "*Tell* + людина + *to* + дієслово: *told him to drink*."
+  },
+  {
+   "id": "verb-object-infinitive-35",
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "asked",
+    "to",
+    "turn",
+    "off",
+    "our",
+    "phones"
+   ],
+   "answer": [
+    "We were asked to turn off our phones",
+    "We were asked to turn our phones off"
+   ],
+   "why": "Пасив схеми: *We were asked to turn off our phones.* Частку фразового дієслова можна поставити й після додатка: *turn our phones off*."
+  },
+  {
+   "id": "verb-object-infinitive-36",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "me",
+    "to",
+    "call",
+    "a",
+    "taxi"
+   ],
+   "answer": [
+    "Would you like me to call a taxi"
+   ],
+   "why": "*Would you like me to…?* — ввічлива пропозиція: *would like* + *me* + *to call*."
+  },
+  {
+   "id": "verb-object-infinitive-37",
+   "type": "order",
+   "words": [
+    "They",
+    "didn't",
+    "expect",
+    "us",
+    "to",
+    "win",
+    "the",
+    "match"
+   ],
+   "answer": [
+    "They didn't expect us to win the match"
+   ],
+   "why": "*Expect* + об'єкт + *to* + дієслово; заперечення стоїть при основному дієслові: *didn't expect us to win*."
+  }
+ ]
+}

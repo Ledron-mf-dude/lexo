@@ -110,9 +110,11 @@
    "q": "Don't worry, we still have ___ money left.",
    "answer": [
     "a little",
-    "some"
+    "some",
+    "a bit of"
    ],
-   "why": "Є трохи, і цього досить — *a little money* (також *some*)."
+   "why": "Є трохи, і цього досить — *a little money* (також *some*, розмовне *a bit of*). *a few* — лише з лічильними.",
+   "hint": "(трохи)"
   },
   {
    "id": "little-a-little-10",
@@ -129,9 +131,11 @@
    "q": "I speak ___ Spanish — enough to order food.",
    "answer": [
     "a little",
-    "some"
+    "some",
+    "a bit of"
    ],
-   "why": "Трохи є, досить для замовлення — *a little Spanish*."
+   "why": "Трохи є, досить для замовлення — *a little Spanish* (також *some*, розмовне *a bit of*). Без артикля *little Spanish* означало б «майже не розмовляю».",
+   "hint": "(трохи)"
   },
   {
    "id": "little-a-little-12",
@@ -149,6 +153,109 @@
     "I've invited a few friends for dinner"
    ],
    "why": "Лічильні, «кілька» — *a few friends*."
+  },
+  {
+   "id": "little-a-little-13",
+   "type": "choice",
+   "q": "Unfortunately, he has ___ friends here, so he often feels lonely.",
+   "options": [
+    "a few",
+    "little",
+    "few",
+    "a little"
+   ],
+   "answer": 2,
+   "why": "*friends* — лічильні, а *Unfortunately* і *feels lonely* показують, що друзів бракує — *few* без артикля. *a few* означало б «кілька є, і цього досить», що суперечить самотності; *little* і *a little* — для нелічильних."
+  },
+  {
+   "id": "little-a-little-14",
+   "type": "choice",
+   "q": "There's ___ juice left in the fridge — would you like a glass?",
+   "options": [
+    "few",
+    "a few",
+    "little",
+    "a little"
+   ],
+   "answer": 3,
+   "why": "*juice* — нелічильне, і соку вистачить на склянку — *a little*. *little* без артикля означало б «майже немає», тоді склянку не пропонували б; *few* і *a few* — для лічильних."
+  },
+  {
+   "id": "little-a-little-15",
+   "type": "choice",
+   "q": "___ of my colleagues speak Italian, so they helped me with the translation.",
+   "options": [
+    "A little",
+    "A few",
+    "Little",
+    "Much"
+   ],
+   "answer": 1,
+   "why": "*colleagues* — лічильні, кілька людей є — *A few of my colleagues* (перед *my* потрібне *of*). *A little*, *Little* і *Much* — для нелічильних, а дієслово *speak* стоїть у множині."
+  },
+  {
+   "id": "little-a-little-16",
+   "type": "fill",
+   "q": "The exam was hard, and there was too ___ time to finish it.",
+   "answer": [
+    "little"
+   ],
+   "why": "*time* — нелічильне; після *too* артикля немає: *too little time* — «замало часу»."
+  },
+  {
+   "id": "little-a-little-17",
+   "type": "fill",
+   "q": "Only a ___ people know about this place, so it's never crowded.",
+   "answer": [
+    "few"
+   ],
+   "why": "*people* — лічильні у множині: *only a few people* — «лише кілька людей». *a little* — для нелічильних."
+  },
+  {
+   "id": "little-a-little-18",
+   "type": "fill",
+   "q": "Could you speak a ___ more slowly, please?",
+   "answer": [
+    "little",
+    "bit"
+   ],
+   "why": "*a little* як прислівник перед порівняльним ступенем — «трохи повільніше» (розмовне *a bit*). *a few* стоїть лише перед іменниками в множині."
+  },
+  {
+   "id": "little-a-little-19",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "very",
+    "little",
+    "milk",
+    "in",
+    "the",
+    "fridge"
+   ],
+   "answer": [
+    "There is very little milk in the fridge"
+   ],
+   "why": "*milk* — нелічильне, «дуже мало» — *very little*, без артикля."
+  },
+  {
+   "id": "little-a-little-20",
+   "type": "order",
+   "words": [
+    "Quite",
+    "a",
+    "few",
+    "people",
+    "came",
+    "to",
+    "the",
+    "meeting"
+   ],
+   "answer": [
+    "Quite a few people came to the meeting"
+   ],
+   "why": "*quite a few* — «досить багато», сталий порядок слів."
   }
  ]
 }

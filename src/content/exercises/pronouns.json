@@ -37,7 +37,7 @@
     "herself"
    ],
    "answer": 1,
-   "why": "Після прийменника *to* — об'єктна форма: *Give it to her.* *she* — підмет, *hers* — «її» без іменника."
+   "why": "Після прийменника *to* — об'єктна форма: *Give it to her.* *she* — підмет, *hers* — «її» без іменника (*This is hers*), *herself* — «собі», коли підмет — вона сама."
   },
   {
    "id": "pronouns-4",
@@ -63,7 +63,7 @@
     "It"
    ],
    "answer": 1,
-   "why": "*It's* = *it is*: *It's raining.* *Its* без апострофа — присвійне «його / її» (*its tail*)."
+   "why": "*It's* = *it is*: *It's raining.* *Its* без апострофа — присвійне «його / її» (*its tail*); форми *Its'* не існує; після *It* без *is* немає допоміжного дієслова."
   },
   {
    "id": "pronouns-6",
@@ -76,7 +76,7 @@
     "My"
    ],
    "answer": 1,
-   "why": "У відповіді на *Who is it?* кажуть *It's me* або просто *Me.* Форма *It is I* формально правильна, але в живій мові звучить застаріло."
+   "why": "У розмові після *be* і в коротких відповідях стоїть об'єктна форма: *It's me* або просто *Me.* Форма *It is I* формально правильна, але в живій мові звучить застаріло, а саме *I.* як відповідь не вживають. *Mine* і *My* — присвійні («мій»), а не «я»."
   },
   {
    "id": "pronouns-7",
@@ -89,7 +89,7 @@
     "I"
    ],
    "answer": 2,
-   "why": "*a friend of mine* — «один із моїх друзів»: після *of* у цій конструкції стоїть присвійний займенник *mine*."
+   "why": "*a friend of mine* — «один із моїх друзів»: після *of* у цій конструкції стоїть присвійний займенник *mine*. *of me* — типова помилка; *my* вимагає іменника після себе; *I* — форма підмета."
   },
   {
    "id": "pronouns-8",
@@ -102,7 +102,7 @@
     "theirs"
    ],
    "answer": 1,
-   "why": "Перед іменником (*tickets*) — присвійний прикметник *their*. *there* — «там», *they're* = *they are*."
+   "why": "Перед іменником (*tickets*) — присвійний прикметник *their*. *there* — «там», *they're* = *they are*, *theirs* стоїть без іменника (*The tickets are theirs*)."
   },
   {
    "id": "pronouns-9",
@@ -137,7 +137,7 @@
    "answer": [
     "us"
    ],
-   "why": "Після дієслова *help* — додаток, об'єктна форма: *help us*."
+   "why": "Після дієслова *help* — додаток, об'єктна форма: *help us*. *we* — форма підмета (*We need help*)."
   },
   {
    "id": "pronouns-12",
@@ -146,7 +146,7 @@
    "answer": [
     "yours"
    ],
-   "why": "Без іменника — присвійний займенник *yours*: *Is this umbrella yours?*"
+   "why": "Без іменника — присвійний займенник *yours*: *Is this umbrella yours?* *your* вимагає іменника (*your umbrella*); апострофа в *yours* немає."
   },
   {
    "id": "pronouns-13",
@@ -164,16 +164,16 @@
    "answer": [
     "They"
    ],
-   "why": "Підмет речення — особовий займенник *They*: *They are my best friends.*"
+   "why": "Підмет речення — особовий займенник *They*: *They are my best friends.* *Them* — об'єктна форма й підметом не буває."
   },
   {
    "id": "pronouns-15",
    "type": "fill",
-   "q": "I saw Tom and Kate yesterday. I talked to ___.",
+   "q": "I saw Tom and Kate yesterday. I talked to ___. (they)",
    "answer": [
     "them"
    ],
-   "why": "Після прийменника *to* — об'єктна форма множини *them*: *I talked to them.*"
+   "why": "Після прийменника *to* — об'єктна форма множини *them*: *I talked to them.* *they* — форма підмета."
   },
   {
    "id": "pronouns-16",
@@ -199,7 +199,7 @@
     "mine"
    ],
    "answer": 0,
-   "why": "Після дієслова (*give*) — об'єктна форма: *give me your number*."
+   "why": "Після дієслова (*give*) — об'єктна форма: *give me your number* («дай мені»). *I* — підмет; *my* і *mine* — присвійні: «мій», а не «мені»."
   },
   {
    "id": "pronouns-18",
@@ -212,7 +212,7 @@
     "I"
    ],
    "answer": 0,
-   "why": "Замість *my coat* без іменника — *Mine*: *Mine is black.*"
+   "why": "Замість *my coat* без іменника — *Mine*: *Mine is black.* *My* вимагає іменника (*My coat is black*); *Me* й *I* — «я / мене», а не «моє»."
   },
   {
    "id": "pronouns-19",
@@ -225,7 +225,7 @@
     "them"
    ],
    "answer": 0,
-   "why": "Перед іменником *sweets* — присвійний прикметник *their*. *there* — «там», *they're* — «вони є»."
+   "why": "Перед іменником *sweets* — присвійний прикметник *their*. *there* — «там», *they're* — «вони є», *them* — об'єктна форма («їх»), перед іменником не стоїть."
   },
   {
    "id": "pronouns-20",
@@ -240,7 +240,7 @@
    "answer": [
     "This bag is not mine"
    ],
-   "why": "*mine* стоїть без іменника в кінці: *This bag is not mine.*",
+   "why": "*mine* стоїть без іменника в кінці: *This bag is not mine.* Після *mine* іменника немає — на відміну від *my bag*.",
    "hint": "Ця сумка не моя."
   },
   {
@@ -287,7 +287,7 @@
     "I"
    ],
    "answer": 1,
-   "why": "Без іменника — *mine*: *This umbrella isn't mine.* Наступне речення *Mine is black* підтверджує форму."
+   "why": "Без іменника — *mine*: *This umbrella isn't mine.* *my* вимагає іменника після себе; *me* та *I* — «мене / я», а не «моя»."
   },
   {
    "id": "pronouns-24",
@@ -300,7 +300,7 @@
     "Them"
    ],
    "answer": 2,
-   "why": "Потрібне «вони (є)»: *They are late* → *They're late again!* *Their* — «їхній», *There* — «там»."
+   "why": "Потрібне «вони (є)»: *They are late* → *They're late again!* *Their* — «їхній» (потребує іменника), *There* — «там», *Them* — об'єктна форма, підметом не буває."
   },
   {
    "id": "pronouns-25",
@@ -323,6 +323,177 @@
     "yours"
    ],
    "why": "Без іменника — *yours*, і без апострофа: присвійні займенники (*yours, hers, ours*) апострофа не мають."
+  },
+  {
+   "id": "pronouns-27",
+   "type": "fill",
+   "q": "My sister is two years older than ___. (I — розмовна форма)",
+   "answer": [
+    "me"
+   ],
+   "why": "У розмові після *than* та *as* стоїть об'єктна форма: *older than me*. Повний варіант — *than I am*; саме *than I* без дієслова звучить дуже формально."
+  },
+  {
+   "id": "pronouns-28",
+   "type": "fill",
+   "q": "Look at that cat! ___ is sleeping on your car. (стать невідома)",
+   "answer": [
+    "It"
+   ],
+   "why": "Про тварину, стать якої невідома чи неважлива, кажемо *it*. Про свого улюбленця зазвичай кажуть *he* або *she*. Підмет пропускати не можна: *Is sleeping on your car* — помилка."
+  },
+  {
+   "id": "pronouns-29",
+   "type": "fill",
+   "q": "___ is very cold today. Take a hat.",
+   "answer": [
+    "It"
+   ],
+   "why": "Про погоду, час і відстань речення починаємо з «порожнього» *It*: *It is very cold today.* В українському «Сьогодні дуже холодно» підмета немає, а в англійському він обов'язковий."
+  },
+  {
+   "id": "pronouns-30",
+   "type": "fill",
+   "q": "Where are my glasses? I can't find ___.",
+   "answer": [
+    "them"
+   ],
+   "why": "*glasses* — множина, тому замість них — *them* (об'єктна форма після дієслова *find*). Українське «їх» тут збігається; а от *it* підійшло б лише для однини."
+  },
+  {
+   "id": "pronouns-31",
+   "type": "fill",
+   "q": "Somebody phoned, but ___ didn't leave a message. (стать невідома)",
+   "answer": [
+    "they"
+   ],
+   "why": "Коли йдеться про одну людину невідомої статі (*somebody, a friend, the driver*), уживаємо *they / them / their*: *Somebody phoned, but they didn't leave a message.* *he or she* можливе, але звучить громіздко."
+  },
+  {
+   "id": "pronouns-32",
+   "type": "fill",
+   "q": "This present is for you and ___. (he)",
+   "answer": [
+    "him"
+   ],
+   "why": "Після прийменника (*for*) обидва займенники стоять в об'єктній формі: *for you and him*. Перевірка: приберіть *you and* — *for him*, а не *for he*."
+  },
+  {
+   "id": "pronouns-33",
+   "type": "choice",
+   "q": "I can't come to work today. ___ ill.",
+   "options": [
+    "Am",
+    "I'm",
+    "Me am",
+    "Is"
+   ],
+   "answer": 1,
+   "why": "В англійському реченні підмет обов'язковий: *I'm ill.* Українське «Захворів» обходиться без «я», але *Am ill* — помилка. *Me* підметом не буває; *Is* не узгоджується з *I*."
+  },
+  {
+   "id": "pronouns-34",
+   "type": "choice",
+   "q": "I bought a new table yesterday. ___ is in the kitchen now.",
+   "options": [
+    "He",
+    "She",
+    "It",
+    "They"
+   ],
+   "answer": 2,
+   "why": "Речі в англійській не мають роду: про стіл кажемо *it*, хоч українською він «він». *He / She* — лише про людей (і улюбленців); *They* — множина, а стіл один."
+  },
+  {
+   "id": "pronouns-35",
+   "type": "order",
+   "words": [
+    "My",
+    "friend",
+    "and",
+    "I",
+    "play",
+    "tennis",
+    "every",
+    "Saturday"
+   ],
+   "answer": [
+    "My friend and I play tennis every Saturday",
+    "Every Saturday my friend and I play tennis"
+   ],
+   "why": "У підметі — форма *I*, і себе з увічливості називаємо останнім: *My friend and I*, а не *I and my friend* чи *Me and my friend*. Перевірка: *I play tennis*.",
+   "hint": "Ми з другом граємо в теніс щосуботи."
+  },
+  {
+   "id": "pronouns-36",
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "send",
+    "it",
+    "to",
+    "me",
+    "tonight"
+   ],
+   "answer": [
+    "Can you send it to me tonight"
+   ],
+   "why": "Після прийменника *to* — об'єктна форма *me*. Коли обидва додатки — займенники, природний порядок: *send it to me*.",
+   "hint": "Можеш надіслати це мені сьогодні ввечері?"
+  },
+  {
+   "id": "pronouns-37",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "already",
+    "half",
+    "past",
+    "seven"
+   ],
+   "answer": [
+    "It is already half past seven",
+    "It is half past seven already"
+   ],
+   "why": "Час називаємо з «порожнім» підметом *It*: *It is half past seven.* Українське «Уже пів на восьму» підмета не має, але в англійському реченні без *It* не можна.",
+   "hint": "Уже пів на восьму."
+  },
+  {
+   "id": "pronouns-38",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "two",
+    "years",
+    "older",
+    "than",
+    "me"
+   ],
+   "answer": [
+    "She is two years older than me"
+   ],
+   "why": "Після *than* у розмовній мові — об'єктна форма *me*: *older than me* (формально — *than I am*). Підмет на початку — *She*.",
+   "hint": "Вона на два роки старша за мене."
+  },
+  {
+   "id": "pronouns-39",
+   "type": "order",
+   "words": [
+    "Their",
+    "flat",
+    "is",
+    "bigger",
+    "than",
+    "ours"
+   ],
+   "answer": [
+    "Their flat is bigger than ours"
+   ],
+   "why": "*Their* + іменник (*Their flat*), а в кінці *ours* замість *our flat* — присвійний займенник стоїть без іменника.",
+   "hint": "Їхня квартира більша за нашу."
   }
  ]
 }

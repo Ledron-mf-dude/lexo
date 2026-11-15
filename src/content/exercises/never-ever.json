@@ -111,7 +111,8 @@
    "answer": [
     "ever"
    ],
-   "why": "Після найвищого ступеня — *ever*."
+   "why": "Після найвищого ступеня — *ever*.",
+   "hint": "(коли-небудь)"
   },
   {
    "id": "never-ever-10",
@@ -120,7 +121,8 @@
    "answer": [
     "never"
    ],
-   "why": "Стверджувальне дієслово, «ніколи» — *never*."
+   "why": "Стверджувальне дієслово зі значенням «ніколи» — *never*: *has never used*. *ever* без заперечення тут неграматичне.",
+   "hint": "(ніколи)"
   },
   {
    "id": "never-ever-11",
@@ -129,7 +131,8 @@
    "answer": [
     "ever"
    ],
-   "why": "Питання «чи колись» — *ever*."
+   "why": "Питання «чи колись» — *ever*: *Has anyone ever told you…?* *never* у такому питанні означало б «ніхто ніколи?» і звучить дивно.",
+   "hint": "(колись)"
   },
   {
    "id": "never-ever-12",
@@ -148,6 +151,112 @@
     "I have never been to a football match"
    ],
    "why": "*never* стоїть між *have* і третьою формою."
+  },
+  {
+   "id": "never-ever-13",
+   "type": "choice",
+   "q": "Have you ___ thought about moving abroad?",
+   "options": [
+    "never",
+    "ever",
+    "yet",
+    "still"
+   ],
+   "answer": 1,
+   "why": "Питання «чи колись» — *Have you ever…?* *never* перетворює питання на здивоване «невже ніколи?» і не підходить для звичайного запитання; *yet* стоїть у кінці; *still* — «досі»."
+  },
+  {
+   "id": "never-ever-14",
+   "type": "choice",
+   "q": "Nothing ___ happens in this small town.",
+   "options": [
+    "never",
+    "not",
+    "no",
+    "ever"
+   ],
+   "answer": 3,
+   "why": "Уже є заперечне *Nothing* — *ever*. *Nothing never* — подвійне заперечення; *not* і *no* тут неграматичні."
+  },
+  {
+   "id": "never-ever-15",
+   "type": "choice",
+   "q": "He's been happier ___ since he changed jobs.",
+   "options": [
+    "never",
+    "ever",
+    "always",
+    "yet"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз *ever since* — «відтоді, як». *never since*, *always since* і *yet since* так не кажуть."
+  },
+  {
+   "id": "never-ever-16",
+   "type": "choice",
+   "q": "___ tell anyone my password!",
+   "options": [
+    "Never",
+    "Ever",
+    "Don't never",
+    "Not ever"
+   ],
+   "answer": 0,
+   "why": "Заборона «ніколи не…» — *Never tell…* (або *Don't ever tell…*). *Ever* без заперечення не дає значення «ніколи»; *Don't never* — подвійне заперечення; *Not ever* без *do* неграматичне."
+  },
+  {
+   "id": "never-ever-17",
+   "type": "fill",
+   "q": "Prices are higher than ___ before.",
+   "answer": [
+    "ever"
+   ],
+   "why": "У порівнянні «ніж будь-коли» — *than ever before*. *never* тут неможливе."
+  },
+  {
+   "id": "never-ever-18",
+   "type": "fill",
+   "q": "I promise I will ___ lie to you again.",
+   "hint": "(ніколи)",
+   "answer": [
+    "never"
+   ],
+   "why": "Стверджувальне речення зі значенням «ніколи» — *will never lie*. *ever* потребувало б заперечення: *I won't ever lie*."
+  },
+  {
+   "id": "never-ever-19",
+   "type": "order",
+   "words": [
+    "have",
+    "you",
+    "ever",
+    "eaten",
+    "Ukrainian",
+    "borscht"
+   ],
+   "answer": [
+    "Have you ever eaten Ukrainian borscht"
+   ],
+   "why": "Питання «чи колись» — *Have you ever* + третя форма; *ever* стоїть між підметом і дієсловом."
+  },
+  {
+   "id": "never-ever-20",
+   "type": "order",
+   "words": [
+    "this",
+    "is",
+    "the",
+    "best",
+    "book",
+    "I",
+    "have",
+    "ever",
+    "read"
+   ],
+   "answer": [
+    "This is the best book I have ever read"
+   ],
+   "why": "Після найвищого ступеня (*the best*) — *ever*: *the best book I have ever read*."
   }
  ]
 }

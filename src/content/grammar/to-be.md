@@ -13,6 +13,8 @@ tags: [to be, am is are, describing people, possessions, whose, possessive, be, 
 | he / she / it | **is** | he's / she's / it's | isn't |
 | you / we / they | **are** | you're / we're / they're | aren't |
 
+Іменник у ролі підмета поводиться як відповідний займенник: *Tom* = he → **is**; *Tom and Anna* = they → **are**; *my brother and I* = we → **are**.
+
 ## Опис людей
 
 Після `to be` ставимо прикметник або іменник:
@@ -51,7 +53,7 @@ tags: [to be, am is are, describing people, possessions, whose, possessive, be, 
 
 > Не плутайте: `it's` = it **is**, а `its` — «його / її» (про річ чи тварину).
 
-Див. також «Займенники: особові, присвійні, me чи I» і «Питання в англійській».
+Див. також «Займенники: особові, присвійні, me чи I», «Питання в англійській», «This, that, these, those (вказівні слова)» і «There is / there are (існує, є)».
 
 ## Коли українською без «бути», а англійською з be
 
@@ -60,13 +62,13 @@ tags: [to be, am is are, describing people, possessions, whose, possessive, be, 
 | Українською | Англійською |
 | --- | --- |
 | Мені холодно. / Мені 25. | I **am** cold. / I **am** 25. |
-| Я голодний. / Я спраглий. | I**'m** hungry. / I**'m** thirsty. |
+| Я голодний. / Я спраглий. | **I'm** hungry. / **I'm** thirsty. |
 | Вона лікарка. | She **is** a doctor. |
-| Я з Києва. | I**'m** from Kyiv. |
+| Я з Києва. | **I'm** from Kyiv. |
 | Сьогодні холодно. | **It's** cold today. |
-| Скільки це коштує? — 5 фунтів. | How much **is** it? — It**'s** £5. |
-| Ти маєш рацію. / Я запізнююся. | You**'re** right. / I**'m** late. |
-| Мені страшно. / Мені цікаво. | I**'m** scared. / I**'m** interested. |
+| Скільки це коштує? — 5 фунтів. | How much **is** it? — **It's** £5. |
+| Ти маєш рацію. / Я запізнююся. | **You're** right. / **I'm** late. |
+| Мені страшно. / Мені цікаво. | **I'm** scared. / **I'm** interested. |
 
 ## Was і were
 
@@ -79,6 +81,22 @@ tags: [to be, am is are, describing people, possessions, whose, possessive, be, 
 | Питання | **Was** it expensive? — Yes, it **was**. / **Where were** you? |
 
 Детальніше — «Past Simple: форми, was/were і неправильні дієслова».
+
+## Сталі вирази з be
+
+Багато станів, які українською передає дієслово, англійською будуються як **be + прикметник**:
+
+| Вираз | Приклад |
+| --- | --- |
+| be late (for) — запізнюватися | Sorry, **I'm late**. / Don't **be late for** school. |
+| be afraid of — боятися | She **is afraid of** dogs. |
+| be good / bad at — добре / погано вміти | He **is good at** maths. |
+| be interested in — цікавитися | **Are** you **interested in** art? |
+| be married / single — бути одруженим / неодруженим | My sister **is married**. |
+| be born — народитися (лише минуле) | I **was born** in Lviv. / Where **were** you **born**? |
+| be at work / at school / on holiday | They **are on holiday** this week. |
+
+Зверніть увагу: «я народився» — *I **was** born*, а не *I born* чи *I am born*.
 
 ## Скорочення
 
@@ -118,3 +136,6 @@ tags: [to be, am is are, describing people, possessions, whose, possessive, be, 
 - ✗ *Is cold today.* → ✓ ***It is** cold today.*
 - ✗ *Where are you come from?* → ✓ *Where **are you** from?* / *Where **do you come** from?*
 - ✗ *Yes, I'm.* → ✓ *Yes, I **am**.*
+- ✗ *I born in 1998.* → ✓ *I **was born** in 1998.*
+- ✗ *My brother and I am students.* → ✓ *My brother and I **are** students.*
+- ✗ *She afraid of spiders.* → ✓ *She **is** afraid of spiders.*

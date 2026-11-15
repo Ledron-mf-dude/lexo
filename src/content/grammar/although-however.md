@@ -15,6 +15,8 @@ tags: [although, however, though, even though, хоча, однак, проте,
 - ***Although** it was late, we kept working.*
 - *We kept working **although** it was late.*
 
+Так само працюють **though** (розмовніше) і **even though** (сильніше, «хоч і»): *She came **even though** she was ill.* У головній частині немає *but*: ~~*Although it was late, but we kept working.*~~
+
 Після *although* — ціле речення, не іменник: ~~*although the rain*~~ → *although it was raining* або *despite the rain*.
 
 ## However: два речення
@@ -48,6 +50,7 @@ tags: [although, however, though, even though, хоча, однак, проте,
 - «Хоча» на початку частини речення — *although*, а не *however*.
 - «Однак» після крапки — *However,* з комою.
 - «Хоч як я старався» — *However hard I tried*, без коми після *however*.
+- «Хоча…, але…» — в англійській щось одне: *although* або *but*, не обидва.
 
 ## Типові помилки
 
@@ -56,3 +59,4 @@ tags: [although, however, though, even though, хоча, однак, проте,
 - ✗ *Although the traffic, we arrived on time.* → ✓ ***Despite** the traffic, we arrived on time.*
 - ✗ *However I tried hard, I failed the exam.* → ✓ ***Although** I tried hard, I failed the exam.* / ***However hard** I tried, I failed the exam.*
 - ✗ *It was a good film, although.* → ✓ *It was a good film, **though**.*
+- ✗ *Although he was tired, but he kept driving.* → ✓ *Although he was tired, he kept driving.* / *He was tired, **but** he kept driving.*

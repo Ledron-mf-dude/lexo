@@ -345,6 +345,136 @@
     "arrive"
    ],
    "why": "Після *when* у значенні майбутнього — Present Simple: *when I arrive*, не *when I will arrive*."
+  },
+  {
+   "id": "future-forms-28",
+   "type": "choice",
+   "q": "\"We're out of bread.\" — \"Are we? I ___ some on my way home.\"",
+   "options": [
+    "am getting",
+    "'ll get",
+    "get",
+    "am going get"
+   ],
+   "answer": 1,
+   "why": "*Are we?* показує, що людина щойно дізналася про це, тож рішення виникло цієї миті — *will*: *I'll get some.* Present Continuous означав би готову домовленість, а *am going get* — зламана форма без *to*."
+  },
+  {
+   "id": "future-forms-29",
+   "type": "choice",
+   "q": "\"We're out of bread.\" — \"I know. I ___ some after work. It's on my list.\"",
+   "options": [
+    "get",
+    "'ll to get",
+    "'m going to get",
+    "getting"
+   ],
+   "answer": 2,
+   "why": "*I know* і *It's on my list* показують, що рішення прийнято заздалегідь, — *be going to*: *I'm going to get some.* Після *will* не буває *to*."
+  },
+  {
+   "id": "future-forms-30",
+   "type": "fill",
+   "q": "I'll phone you as soon as I ___ (get) to the hotel.",
+   "answer": [
+    "get"
+   ],
+   "why": "Після *as soon as* (як і після *when, if, before, after*) про майбутнє кажемо теперішнім часом: *as soon as I get to the hotel*, без *will*."
+  },
+  {
+   "id": "future-forms-31",
+   "type": "choice",
+   "q": "Hurry up! The film ___ in five minutes.",
+   "options": [
+    "starts",
+    "will to start",
+    "start",
+    "is start"
+   ],
+   "answer": 0,
+   "why": "Сеанси, розклади, програми — Present Simple навіть про майбутнє: *The film starts in five minutes.* *The film* = *it*, тому з *-s*."
+  },
+  {
+   "id": "future-forms-32",
+   "type": "choice",
+   "q": "I ___ the dentist at 4 pm on Thursday. I made the appointment last week.",
+   "options": [
+    "see",
+    "will see",
+    "'m see",
+    "'m seeing"
+   ],
+   "answer": 3,
+   "why": "Візит уже узгоджено (*I made the appointment*), відомі день і година — це домовленість, Present Continuous: *I'm seeing the dentist at 4 pm on Thursday.* *will see* звучало б як рішення цієї миті."
+  },
+  {
+   "id": "future-forms-33",
+   "type": "fill",
+   "q": "She ___ (not / come) to the party. She told me yesterday.",
+   "answer": [
+    "isn't coming",
+    "is not coming",
+    "'s not coming",
+    "isn't going to come",
+    "is not going to come",
+    "'s not going to come"
+   ],
+   "why": "Рішення вже відоме (*She told me yesterday*), тому Present Continuous або *be going to*: *She isn't coming* / *She isn't going to come.*"
+  },
+  {
+   "id": "future-forms-34",
+   "type": "order",
+   "words": [
+    "What",
+    "are",
+    "you",
+    "going",
+    "to",
+    "do",
+    "after",
+    "school"
+   ],
+   "answer": [
+    "What are you going to do after school"
+   ],
+   "why": "Питання з *be going to*: питальне слово + *are* + підмет + *going to* + дієслово: *What are you going to do after school?*",
+   "hint": "Що ти збираєшся робити після школи?"
+  },
+  {
+   "id": "future-forms-35",
+   "type": "choice",
+   "q": "If it ___ tomorrow, we'll stay at home.",
+   "options": [
+    "will rain",
+    "rains",
+    "is going to rain",
+    "rained"
+   ],
+   "answer": 1,
+   "why": "Після *if* в умові про майбутнє — Present Simple: *If it rains tomorrow, we'll stay at home.* *will* стоїть лише в головній частині."
+  },
+  {
+   "id": "future-forms-36",
+   "type": "fill",
+   "q": "The exam ___ (be) on 14 June. It's in the school calendar.",
+   "answer": [
+    "is",
+    "will be"
+   ],
+   "why": "Подія за офіційним розкладом — Present Simple: *The exam is on 14 June.* Можна й *will be* — як факт про майбутнє."
+  },
+  {
+   "id": "future-forms-37",
+   "type": "choice",
+   "q": "\"I can't open this jar.\" — \"Give it to me. I ___ it for you.\"",
+   "options": [
+    "'ll open",
+    "'m opening",
+    "open",
+    "'m going open"
+   ],
+   "answer": 0,
+   "why": "Пропозиція допомогти, рішення цієї миті — *will*: *I'll open it for you.* Present Simple (*I open*) так не вживається, а *'m going open* — без *to*."
   }
  ]
 }

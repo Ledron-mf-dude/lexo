@@ -285,6 +285,173 @@
     "park"
    ],
    "why": "*car park* — стоянка (британський варіант)."
+  },
+  {
+   "id": "compound-nouns-24",
+   "type": "choice",
+   "q": "The plane's ___ was delayed because of fog.",
+   "options": [
+    "take off",
+    "take-off",
+    "took off",
+    "taking off"
+   ],
+   "answer": 1,
+   "why": "Іменник від *take off* — через дефіс: *take-off* (AmE також *takeoff*). Окремо — дієслово."
+  },
+  {
+   "id": "compound-nouns-25",
+   "type": "choice",
+   "q": "My car had a ___ on the way to work.",
+   "options": [
+    "breakdown",
+    "break down",
+    "broken down",
+    "breaks down"
+   ],
+   "answer": 0,
+   "why": "Іменник від *break down* — разом: *a breakdown*."
+  },
+  {
+   "id": "compound-nouns-26",
+   "type": "choice",
+   "q": "She works in a ___ shop.",
+   "options": [
+    "cloth",
+    "clothing's",
+    "clothe",
+    "clothes"
+   ],
+   "answer": 3,
+   "why": "Виняток, де перше слово в множині: *a clothes shop*. *cloth* — тканина."
+  },
+  {
+   "id": "compound-nouns-27",
+   "type": "choice",
+   "q": "Have you got any ___? I want to brush my teeth.",
+   "options": [
+    "teethpaste",
+    "tooths paste",
+    "toothpaste",
+    "tooth-pastes"
+   ],
+   "answer": 2,
+   "why": "Перший іменник в однині: *toothpaste*, разом. Він нелічильний, тому *any toothpaste*."
+  },
+  {
+   "id": "compound-nouns-28",
+   "type": "choice",
+   "q": "I bought a ___ book for my niece.",
+   "options": [
+    "childrens",
+    "children's",
+    "children",
+    "child's of"
+   ],
+   "answer": 1,
+   "why": "Сталі назви виду з *'s*: *a children's book*."
+  },
+  {
+   "id": "compound-nouns-29",
+   "type": "choice",
+   "q": "The plural of 'runner-up' is:",
+   "options": [
+    "runners-up",
+    "runner-ups",
+    "runners-ups",
+    "runner's-up"
+   ],
+   "answer": 0,
+   "why": "Головне слово — *runner*, воно й отримує *-s*: *runners-up*."
+  },
+  {
+   "id": "compound-nouns-30",
+   "type": "choice",
+   "q": "The teacher gave us a lot of ___ today.",
+   "options": [
+    "homeworks",
+    "home works",
+    "homeworkes",
+    "homework"
+   ],
+   "answer": 3,
+   "why": "*homework* — нелічильний складний іменник: без *-s*."
+  },
+  {
+   "id": "compound-nouns-31",
+   "type": "choice",
+   "q": "There are two ___ near my house.",
+   "options": [
+    "buses stop",
+    "buses stops",
+    "bus stops",
+    "bus stop"
+   ],
+   "answer": 2,
+   "why": "Множину отримує останнє слово: *bus stops*."
+  },
+  {
+   "id": "compound-nouns-32",
+   "type": "fill",
+   "q": "We ordered a ___ and ate it at home.",
+   "answer": [
+    "takeaway"
+   ],
+   "why": "Іменник від *take away* — разом: *a takeaway* (BrE).",
+   "hint": "(take away → іменник)"
+  },
+  {
+   "id": "compound-nouns-33",
+   "type": "fill",
+   "q": "Let's meet at the ___ desk at the airport.",
+   "answer": [
+    "check-in"
+   ],
+   "why": "Іменник від *check in* — через дефіс: *check-in*.",
+   "hint": "(check in → іменник)"
+  },
+  {
+   "id": "compound-nouns-34",
+   "type": "fill",
+   "q": "He has two ___.",
+   "answer": [
+    "brothers-in-law"
+   ],
+   "why": "Головне слово перше: *brothers-in-law*.",
+   "hint": "(brother-in-law, множина)"
+  },
+  {
+   "id": "compound-nouns-35",
+   "type": "order",
+   "words": [
+    "The",
+    "take-off",
+    "was",
+    "very",
+    "smooth"
+   ],
+   "answer": [
+    "The take-off was very smooth"
+   ],
+   "why": "*take-off* — іменник, дієслово було б *took off*.",
+   "hint": "Зліт був дуже плавний."
+  },
+  {
+   "id": "compound-nouns-36",
+   "type": "order",
+   "words": [
+    "She",
+    "works",
+    "in",
+    "a",
+    "clothes",
+    "shop"
+   ],
+   "answer": [
+    "She works in a clothes shop"
+   ],
+   "why": "*clothes shop* — перше слово в множині (виняток).",
+   "hint": "Вона працює в магазині одягу."
   }
  ]
 }

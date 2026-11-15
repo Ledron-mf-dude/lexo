@@ -2,11 +2,32 @@
 title: Дієслово + прийменник (depend on, listen to, wait for)
 category: Прийменники
 levels: [B1]
-tags: [verb preposition, depend on, listen to, wait for, look at, believe in, apologise for, ask for, care about, belong to, дієслово з прийменником, керування]
+aliases: [Verb + preposition, Prepositional verbs, Дієслова з прийменниками, Керування дієслів]
+tags: [verb preposition, depend on, listen to, wait for, look at, believe in, apologise for, ask for, care about, belong to, agree with, suffer from, provide with, discuss, enter, marry, дієслово з прийменником, керування]
 wordTags: [з прийменником]
 ---
 
-Багато англійських дієслів вимагають **певного прийменника**. Їх треба запам'ятовувати разом.
+Багато англійських дієслів вимагають **певного прийменника** перед додатком: *wait **for** the bus*, *listen **to** music*, *depend **on** the weather*. Українська передає те саме відмінком або іншим прийменником («чекати на автобус», «слухати музику», «залежати від погоди»), тому дослівний переклад тут майже завжди підводить. Дієслово вчать разом із прийменником, як одне ціле.
+
+## Як вибрати
+
+1. Прийменник після дієслова — частина сталого поєднання, його не перекладаємо з української: *depend **on***, *listen **to***, *wait **for***.
+2. Деякі дієслова **без** прийменника, хоча в українській він є: *discuss the problem*, *enter the room*, *marry Tom*, *answer the question*, *call me*.
+3. Інший прийменник — інше значення: *look at* (дивитися), *look for* (шукати), *look after* (доглядати); *agree with* (людина) / *agree to* (пропозиція) / *agree on* (ціна).
+4. Прийменник з'являється лише перед додатком: *Listen!*, але *Listen **to** me!*; *Wait here*, але *Wait **for** me.*
+5. Після прийменника дієслово — *-ing*: *succeed in passing*, *apologise for being late*.
+6. У питанні прийменник лишається після дієслова: *What are you looking **at**?*
+
+## Пастки перекладу
+
+- «Залежить від» — *depends **on***, а не *depends of / from*.
+- «Обговорювати проблему» — *discuss the problem*, а не *discuss about*.
+- «Слухати музику», «чекати автобус» — *listen **to** music*, *wait **for** the bus*: в українській без прийменника, в англійській — з ним.
+- «Вийшла заміж за Тома», «одружився з Анною» — *married Tom*, *married Anna*, без *with*.
+- «Подзвони мені», «відповідай на питання» — *call me*, *answer the question*, без *to*.
+- «Увійти в кімнату» — *enter the room* або *go into the room*, не *enter into*.
+- «Сміятися з когось» — *laugh **at** someone*.
+- «Страждати від» — *suffer **from***; «складатися з» — *consist **of***.
 
 ## Найпоширеніші
 
@@ -53,6 +74,27 @@ wordTags: [з прийменником]
 - **enter** (не *enter into*): *She **entered** the room.*
 - **marry** sb: *He **married** Anna.*
 - **reach / attend / answer** sth: *We **reached** the top.* / *I **attended** the meeting.*
+- **call / phone** sb: *I'll **call** you tomorrow.* (не *call to you*)
+- **join** sb / sth: *Will you **join** us?* (не *join to us*)
+- **resemble** sb: *She **resembles** her mother.* (не *resemble to*)
+- **lack** sth: *He **lacks** experience.* (але іменник: *a lack **of** experience*)
+- **approach** sth: *We were **approaching** the city.* (не *approach to*)
+
+## Після прийменника — -ing
+
+Прийменник після дієслова може вводити не лише іменник, а й дію — тоді вона стоїть у формі **-ing**:
+
+- *She **apologised for** being late.*
+- *He **insisted on** paying.*
+- *I'm **thinking about** changing jobs.*
+- *They **succeeded in** finding a flat.*
+- *She **dreams of** becoming a pilot.*
+
+*To* у *look forward to*, *object to* теж прийменник: *I **look forward to** seeing you.* Див. «Gerund (герундій)».
+
+## У питаннях і підрядних
+
+Прийменник не переходить на початок разом із питальним словом, а лишається після дієслова: *Who are you waiting **for**?* / *What does it depend **on**?* / *the music I listen **to***. Докладно — у «Прийменник у кінці речення».
 
 ## Прийменникові дієслова та фразові
 
@@ -77,20 +119,6 @@ wordTags: [з прийменником]
 - *They **provided us with** maps.*
 - *She **translated** the book **from** French **into** Ukrainian.*
 
-## Як вибрати
-
-1. Прийменник після дієслова — частина сталого поєднання, його не перекладаємо з української: *depend **on***, *listen **to***, *wait **for***.
-2. Деякі дієслова **без** прийменника, хоча в українській він є: *discuss the problem*, *enter the room*, *marry Tom*, *answer the question*.
-3. Інший прийменник — інше значення: *look at* (дивитися), *look for* (шукати), *look after* (доглядати); *agree with* (людина) / *agree to* (пропозиція) / *agree on* (ціна).
-4. Після прийменника дієслово — *-ing*: *succeed in passing*.
-
-## Пастки перекладу
-
-- «Залежить від» — *depends on*, а не *depends of / from*.
-- «Обговорювати проблему» — *discuss the problem*, а не *discuss about*.
-- «Слухати музику» — *listen to music*.
-- «Вийшла заміж за Тома» — *married Tom*, без *with*.
-
 ## Типові помилки
 
 - ✗ *It depends of the weather.* → ✓ *It depends **on** the weather.*
@@ -101,5 +129,6 @@ wordTags: [з прийменником]
 - ✗ *I haven't heard about her for months. She never writes.* → ✓ *I haven't heard **from** her for months. She never writes.*
 - ✗ *They provided us maps.* → ✓ *They provided us **with** maps.*
 - ✗ *I agree to you.* → ✓ *I agree **with** you.*
-
-Див. «Фразові дієслова: що це і як користуватися».
+- ✗ *Can you call to me tomorrow?* → ✓ *Can you **call** me tomorrow?*
+- ✗ *Who does this umbrella belong?* → ✓ *Who does this umbrella belong **to**?*
+- ✗ *She apologised for be late.* → ✓ *She apologised for **being** late.*

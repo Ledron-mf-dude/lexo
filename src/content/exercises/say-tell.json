@@ -85,11 +85,11 @@
    "options": [
     "tell",
     "say",
-    "speak",
+    "tell to",
     "talk"
    ],
    "answer": 0,
-   "why": "Сталий вираз *tell the truth*. *say the truth* — неприродно; *speak the truth* — книжне, у сучасному мовленні рідкісне; *talk the truth* — неграматично."
+   "why": "Сталий вираз *tell the truth* — тут *tell* вживають і без людини. *say the truth* так не кажуть; *tell to the truth* — зайве *to*; *talk the truth* — неграматично."
   },
   {
    "id": "say-tell-8",
@@ -111,7 +111,8 @@
    "answer": [
     "tell"
    ],
-   "why": "Одразу людина (*you*) — *tell*."
+   "why": "Одразу після дієслова людина (*you*) — *tell*: *tell you about*. *say you* — помилка; з *say* було б *say anything to you*.",
+   "hint": "(say / tell)"
   },
   {
    "id": "say-tell-10",
@@ -121,7 +122,8 @@
     "say",
     "repeat"
    ],
-   "why": "Повторити слова — *say that again* (також *repeat*)."
+   "why": "Після дієслова слова (*that*), людини немає — *say that again* (також *repeat*). *tell that again* без людини не кажуть.",
+   "hint": "(сказати)"
   },
   {
    "id": "say-tell-11",
@@ -150,6 +152,112 @@
     "She told me that she was moving to Berlin"
    ],
    "why": "*told* + людина (*me*) + *that*."
+  },
+  {
+   "id": "say-tell-13",
+   "type": "choice",
+   "q": "The teacher told the children ___ during the test.",
+   "options": [
+    "don't talk",
+    "to not talking",
+    "not talk",
+    "not to talk"
+   ],
+   "answer": 3,
+   "why": "Заборона: *tell somebody not to do* — *told the children not to talk*. *don't talk* можливе лише в прямій мові в лапках; *to not talking* і *not talk* — неграматично."
+  },
+  {
+   "id": "say-tell-14",
+   "type": "choice",
+   "q": "The twins look so alike that I can never ___ the difference between them.",
+   "options": [
+    "say",
+    "tell",
+    "speak",
+    "talk"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз *tell the difference* — «розрізнити». Тут *tell* означає не «сказати», а «визначити», тому *say*, *speak* і *talk* не підходять."
+  },
+  {
+   "id": "say-tell-15",
+   "type": "choice",
+   "q": "She ___ to me that the meeting had been cancelled.",
+   "options": [
+    "told",
+    "talked",
+    "said",
+    "spoke"
+   ],
+   "answer": 2,
+   "why": "Людина з *to* — *said to me that…* (частіше кажуть *told me that…*). *told to me* — помилка: після *tell* людина йде без *to*; *talked* і *spoke* не вводять *that*-речення."
+  },
+  {
+   "id": "say-tell-16",
+   "type": "fill",
+   "q": "Excuse me, could you ___ me where the nearest pharmacy is?",
+   "answer": [
+    "tell"
+   ],
+   "why": "Одразу після дієслова людина (*me*) — *tell me where…*. *say me* — помилка.",
+   "hint": "(say / tell)"
+  },
+  {
+   "id": "say-tell-17",
+   "type": "fill",
+   "q": "My little sister is only four, so she can't ___ the time yet.",
+   "answer": [
+    "tell"
+   ],
+   "why": "Сталий вираз *tell the time* — «визначати час за годинником». *say the time* так не кажуть.",
+   "hint": "(say / tell)"
+  },
+  {
+   "id": "say-tell-18",
+   "type": "fill",
+   "q": "He ___ (say / tell) nothing, picked up his coat and walked out.",
+   "answer": [
+    "said"
+   ],
+   "why": "Після дієслова слова (*nothing*), людини немає — *say*; минулий час — *said*. З *tell* потрібна людина: *told me nothing*."
+  },
+  {
+   "id": "say-tell-19",
+   "type": "order",
+   "words": [
+    "The",
+    "doctor",
+    "told",
+    "me",
+    "to",
+    "drink",
+    "more",
+    "water"
+   ],
+   "answer": [
+    "The doctor told me to drink more water"
+   ],
+   "why": "Порада чи наказ: *tell* + людина + *to do* — *told me to drink*."
+  },
+  {
+   "id": "say-tell-20",
+   "type": "order",
+   "words": [
+    "What",
+    "did",
+    "he",
+    "say",
+    "to",
+    "you",
+    "about",
+    "the",
+    "trip"
+   ],
+   "answer": [
+    "What did he say to you about the trip",
+    "What did he say about the trip to you"
+   ],
+   "why": "З *say* людина приєднується через *to*: *say to you*. Без *to* потрібне *tell*: *What did he tell you about the trip?*"
   }
  ]
 }

@@ -1,0 +1,211 @@
+{
+ "questions": [
+  {
+   "id": "ill-sick-1",
+   "type": "choice",
+   "q": "Max can't come to school today — he's ___.",
+   "options": [
+    "ill",
+    "illness",
+    "disease",
+    "ill of"
+   ],
+   "answer": 0,
+   "why": "Після *be* про хворобу — прикметник *ill* (в AmE — *sick*). *illness* і *disease* — іменники."
+  },
+  {
+   "id": "ill-sick-2",
+   "type": "choice",
+   "q": "The nurse took care of the ___ children.",
+   "options": [
+    "ill of",
+    "illness",
+    "sickly of",
+    "sick"
+   ],
+   "answer": 3,
+   "why": "Перед іменником — *sick*: *sick children*. *ill* перед іменником майже не ставлять."
+  },
+  {
+   "id": "ill-sick-3",
+   "type": "choice",
+   "q": "Stop the car, please — I feel ___.",
+   "options": [
+    "sick of",
+    "illness",
+    "sick",
+    "disease"
+   ],
+   "answer": 2,
+   "why": "«Мене нудить» — *feel sick*. *sick of* — «набридло» і потребує додатка."
+  },
+  {
+   "id": "ill-sick-4",
+   "type": "choice",
+   "q": "I'm ___ of hearing the same excuses.",
+   "options": [
+    "ill",
+    "sick",
+    "illness",
+    "disease"
+   ],
+   "answer": 1,
+   "why": "«Набридло» — *sick of*. *ill of* — помилка."
+  },
+  {
+   "id": "ill-sick-5",
+   "type": "choice",
+   "q": "She ___ ill just before her exams.",
+   "options": [
+    "fell",
+    "got sick",
+    "became sickness",
+    "fallen"
+   ],
+   "answer": 0,
+   "why": "«Захворіла» — *fall ill*, минулий час *fell*. *got sick ill* — подвійне; *fallen* без допоміжного не вживається."
+  },
+  {
+   "id": "ill-sick-6",
+   "type": "choice",
+   "q": "He's been off ___ for a week with flu.",
+   "options": [
+    "ill",
+    "illness",
+    "disease",
+    "sick"
+   ],
+   "answer": 3,
+   "why": "*off sick* (BrE) — на лікарняному."
+  },
+  {
+   "id": "ill-sick-7",
+   "type": "choice",
+   "q": "My grandfather suffers from a serious heart ___.",
+   "options": [
+    "sick",
+    "ill",
+    "disease",
+    "sickly"
+   ],
+   "answer": 2,
+   "why": "Після *a serious heart* — іменник: *heart disease*. *sick* і *ill* — прикметники."
+  },
+  {
+   "id": "ill-sick-8",
+   "type": "choice",
+   "q": "I always get ___ on boats.",
+   "options": [
+    "sea ill",
+    "seasick",
+    "ill-sea",
+    "sick of sea"
+   ],
+   "answer": 1,
+   "why": "Заколисує на морі — *seasick*."
+  },
+  {
+   "id": "ill-sick-9",
+   "type": "fill",
+   "q": "If you feel ___, stay at home and rest.",
+   "answer": [
+    "ill",
+    "sick",
+    "unwell"
+   ],
+   "why": "Після *feel* про здоров'я — *ill* (також *sick*, *unwell*).",
+   "hint": "(хворим)"
+  },
+  {
+   "id": "ill-sick-10",
+   "type": "fill",
+   "q": "Our cat is ___, so we're taking her to the vet.",
+   "answer": [
+    "sick",
+    "ill",
+    "unwell"
+   ],
+   "why": "Після *be* — *sick* / *ill*.",
+   "hint": "(хворий)"
+  },
+  {
+   "id": "ill-sick-11",
+   "type": "fill",
+   "q": "I'm sick and tired ___ this weather.",
+   "answer": [
+    "of"
+   ],
+   "why": "*sick and tired of* — дуже набридло."
+  },
+  {
+   "id": "ill-sick-12",
+   "type": "fill",
+   "q": "She took three days of sick ___ last month.",
+   "answer": [
+    "leave"
+   ],
+   "why": "*sick leave* — лікарняний."
+  },
+  {
+   "id": "ill-sick-13",
+   "type": "fill",
+   "q": "He became seriously ___ and spent a month in hospital.",
+   "answer": [
+    "ill"
+   ],
+   "why": "Після *seriously* і *become* — *ill*.",
+   "hint": "(хворий)"
+  },
+  {
+   "id": "ill-sick-14",
+   "type": "order",
+   "words": [
+    "My",
+    "little",
+    "brother",
+    "is",
+    "ill",
+    "today"
+   ],
+   "answer": [
+    "My little brother is ill today",
+    "Today my little brother is ill"
+   ],
+   "why": "Після *be* — *ill*."
+  },
+  {
+   "id": "ill-sick-15",
+   "type": "order",
+   "words": [
+    "I",
+    "feel",
+    "sick",
+    "when",
+    "I",
+    "read",
+    "in",
+    "the",
+    "car"
+   ],
+   "answer": [
+    "I feel sick when I read in the car"
+   ],
+   "why": "*feel sick* — нудить."
+  },
+  {
+   "id": "ill-sick-16",
+   "type": "order",
+   "words": [
+    "We",
+    "are",
+    "sick",
+    "of",
+    "waiting"
+   ],
+   "answer": [
+    "We are sick of waiting"
+   ],
+   "why": "*sick of* + *-ing* — набридло."
+  }
+ ]
+}

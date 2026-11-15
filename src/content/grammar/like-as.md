@@ -13,6 +13,8 @@ tags: [like, as, as if, as though, such as, work as, like a, як, у ролі, 
 - *She sings **like** an angel.* — схоже на ангела, але вона не ангел.
 - *He looks **like** his father.*
 - *Don't talk to me **like** that.*
+- Після *like* — займенник у формі *me, him, her*: *She's a doctor, **like me**.*
+- Дієслова відчуттів: *look / sound / smell / taste / feel **like*** + іменник.
 
 ## As + іменник: роль, функція
 
@@ -29,6 +31,8 @@ tags: [like, as, as if, as though, such as, work as, like a, як, у ролі, 
 - *Leave everything **as** it is.*
 
 У розмові замість *as* часто кажуть *like* (*Like I said…*), але в письмі краще *as*.
+
+Сталі вирази тільки з *as*: ***as usual*** (не ~~*as usually*~~), ***as always***, ***as you know***, ***the same as***.
 
 ## As if / as though
 
@@ -50,6 +54,8 @@ tags: [like, as, as if, as though, such as, work as, like a, як, у ролі, 
 - «Він працює вчителем» — *He works **as** a teacher*, не *like a teacher*.
 - «Ти говориш як мій тато» — *You sound **like** my dad*.
 - «Як я вже казав» — ***As** I said*.
+- «Як завжди / як зазвичай» — ***as** always / **as** usual*.
+- «Такий самий, як мій» — *the same **as** mine*, не *the same like mine*.
 
 ## Типові помилки
 
@@ -57,3 +63,5 @@ tags: [like, as, as if, as though, such as, work as, like a, як, у ролі, 
 - ✗ *My brother looks as a famous actor.* → ✓ *My brother looks **like** a famous actor.*
 - ✗ *My little brother swims as a fish.* → ✓ *My little brother swims **like** a fish.*
 - ✗ *It looks as it's going to rain.* → ✓ *It looks **as if** it's going to rain.* / *It looks **like** it's going to rain.*
+- ✗ *As usually, he was late for the meeting.* → ✓ ***As usual**, he was late for the meeting.*
+- ✗ *My phone is the same like yours.* → ✓ *My phone is the same **as** yours.*

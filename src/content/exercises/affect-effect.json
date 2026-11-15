@@ -113,7 +113,8 @@
     "influence",
     "change"
    ],
-   "why": "Дієслово «впливати» — *affect* (також *influence*, *change*)."
+   "why": "Після *can* потрібне дієслово «впливати» без прийменника — *affect* (за змістом підходять також *influence*, *change*). *effect* — іменник.",
+   "hint": "(affect / effect)"
   },
   {
    "id": "affect-effect-10",
@@ -122,7 +123,8 @@
    "answer": [
     "effect"
    ],
-   "why": "Після *a strong* — іменник *effect*."
+   "why": "Після *a strong* потрібен іменник — *effect*: *have an effect on*. *affect* — дієслово, після артикля з прикметником не стоїть.",
+   "hint": "(affect / effect)"
   },
   {
    "id": "affect-effect-11",
@@ -147,6 +149,98 @@
     "The noise affected my sleep"
    ],
    "why": "*affect* — дієслово, без прийменника."
+  },
+  {
+   "id": "affect-effect-13",
+   "type": "choice",
+   "q": "The painkillers started to take ___ after about twenty minutes.",
+   "options": [
+    "affect",
+    "effect",
+    "effective",
+    "affection"
+   ],
+   "answer": 1,
+   "why": "«Подіяти» — сталий вираз *take effect* з іменником. *affect* — дієслово, після *take* не стоїть; *effective* — прикметник; *affection* — «прихильність»."
+  },
+  {
+   "id": "affect-effect-14",
+   "type": "choice",
+   "q": "The cold didn't seem to ___ the children at all — they played outside for hours.",
+   "options": [
+    "effect",
+    "have effect",
+    "affect",
+    "affect on"
+   ],
+   "answer": 2,
+   "why": "Після *to* потрібне дієслово «впливати» з прямим додатком — *affect the children*. *effect* — іменник; *have effect the children* — бракує *an* і *on*; *affect on* — зайвий прийменник."
+  },
+  {
+   "id": "affect-effect-15",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Loud music effects my concentration.",
+    "Loud music has an affect on my concentration.",
+    "Loud music affects on my concentration.",
+    "Loud music has an effect on my concentration."
+   ],
+   "answer": 3,
+   "why": "Іменник після артикля — *an effect on*. Дієслово має бути *affects*, а не *effects*; після *an* не стоїть *affect*; після дієслова *affects* немає *on*."
+  },
+  {
+   "id": "affect-effect-16",
+   "type": "fill",
+   "q": "The medicine had no ___ on my headache, so I took another tablet.",
+   "answer": [
+    "effect"
+   ],
+   "why": "Після *no* потрібен іменник: *have no effect on*. *affect* — дієслово: *The medicine didn't affect my headache*.",
+   "hint": "(affect / effect)"
+  },
+  {
+   "id": "affect-effect-17",
+   "type": "fill",
+   "q": "Were many flights ___ (affect) by the strike?",
+   "answer": [
+    "affected"
+   ],
+   "why": "Пасив від дієслова *affect*: *were affected by* — «постраждали від, зазнали впливу»."
+  },
+  {
+   "id": "affect-effect-18",
+   "type": "order",
+   "words": [
+    "Did",
+    "the",
+    "strike",
+    "affect",
+    "your",
+    "flight"
+   ],
+   "answer": [
+    "Did the strike affect your flight"
+   ],
+   "why": "*affect* — дієслово з прямим додатком: *affect your flight*, без *on*."
+  },
+  {
+   "id": "affect-effect-19",
+   "type": "order",
+   "words": [
+    "Smoking",
+    "has",
+    "a",
+    "bad",
+    "effect",
+    "on",
+    "your",
+    "health"
+   ],
+   "answer": [
+    "Smoking has a bad effect on your health"
+   ],
+   "why": "Іменник *effect* стоїть після артикля й прикметника, а далі — *on*: *have a bad effect on*."
   }
  ]
 }

@@ -229,6 +229,148 @@
     "I would appreciate it if you could help me"
    ],
    "why": "*I would appreciate it if…*"
+  },
+  {
+   "id": "dummy-it-19",
+   "type": "choice",
+   "q": "I love ___ when the whole family gets together at New Year.",
+   "options": [
+    "—",
+    "it",
+    "this",
+    "that"
+   ],
+   "answer": 1,
+   "why": "Після дієслів почуттів (*love, hate, like*) підрядне з *when* не стоїть одразу — потрібен формальний додаток *it*: *I love it when…* Варіант без *it* трапляється лише в розмовній американській мові; *that / this* перед *when* тут неможливі."
+  },
+  {
+   "id": "dummy-it-20",
+   "type": "choice",
+   "q": "I'll see ___ that all the guests are met at the airport.",
+   "options": [
+    "to",
+    "it",
+    "to it",
+    "for it"
+   ],
+   "answer": 2,
+   "why": "*see to it that* — «простежити, щоб». Прийменник *to* не може стояти прямо перед *that*, тому між ними ставлять *it*. *see that* теж існує, але тоді без *to*; серед варіантів його немає."
+  },
+  {
+   "id": "dummy-it-21",
+   "type": "choice",
+   "q": "Rumour ___ it that the factory is going to close.",
+   "options": [
+    "says",
+    "tells",
+    "gives",
+    "has"
+   ],
+   "answer": 3,
+   "why": "Сталий вираз *Rumour has it that…* — «подейкують, що…». Дієслова *say / tell / give* з формальним *it* у цьому звороті не вживаються."
+  },
+  {
+   "id": "dummy-it-22",
+   "type": "choice",
+   "q": "She makes ___ never to discuss work at the dinner table.",
+   "options": [
+    "a rule",
+    "it a rule",
+    "it rule",
+    "the rule it"
+   ],
+   "answer": 1,
+   "why": "*make it a rule to* + дієслово: *it* заступає інфінітив *never to discuss…*, а *a rule* — іменник-оцінка. Без *it* інфінітив не може бути додатком після *make* + іменник."
+  },
+  {
+   "id": "dummy-it-23",
+   "type": "choice",
+   "q": "I find ___ very tiring.",
+   "hint": "Без підрядного чи інфінітива після прикметника.",
+   "options": [
+    "it long meetings",
+    "it that long meetings",
+    "long meetings",
+    "long meetings it"
+   ],
+   "answer": 2,
+   "why": "Додаток *long meetings* короткий і стоїть одразу після дієслова, тому формальне *it* зайве: *I find long meetings very tiring.* *It* потрібне лише тоді, коли справжній додаток — інфінітив чи підрядне в кінці: *I find it tiring to sit in long meetings.*"
+  },
+  {
+   "id": "dummy-it-24",
+   "type": "choice",
+   "q": "It ___ made clear that no refunds would be given.",
+   "options": [
+    "has",
+    "did",
+    "got to",
+    "was"
+   ],
+   "answer": 3,
+   "why": "Пасив від *They made it clear that…*: формальний додаток *it* стає формальним підметом — *It was made clear that…* *has made* і *did made* не утворюють пасиву."
+  },
+  {
+   "id": "dummy-it-25",
+   "type": "fill",
+   "q": "I'd prefer ___ if you didn't mention this to anyone.",
+   "answer": [
+    "it"
+   ],
+   "why": "*I'd prefer it if* + Past Simple — ввічливе прохання. Після *prefer* підрядне з *if* потребує формального додатка *it*, як і в *I'd appreciate it if…*"
+  },
+  {
+   "id": "dummy-it-26",
+   "type": "fill",
+   "q": "As luck would have ___, there was one ticket left.",
+   "answer": [
+    "it"
+   ],
+   "why": "Сталий зворот *as luck would have it* — «за щасливим збігом». *It* тут формальний додаток без власного значення, пропустити його не можна."
+  },
+  {
+   "id": "dummy-it-27",
+   "type": "fill",
+   "q": "We consider it ___ honour to welcome you here tonight.",
+   "answer": [
+    "an"
+   ],
+   "why": "*consider it* + іменник + *to*-інфінітив: *consider it an honour to…* *honour* починається з голосного звука (h німа), тому артикль *an*."
+  },
+  {
+   "id": "dummy-it-28",
+   "type": "order",
+   "words": [
+    "She",
+    "hates",
+    "it",
+    "when",
+    "people",
+    "are",
+    "late"
+   ],
+   "answer": [
+    "She hates it when people are late"
+   ],
+   "hint": "Вона терпіти не може, коли люди запізнюються.",
+   "why": "*hate it when* + речення: формальний додаток *it* стоїть одразу після дієслова, перед *when*."
+  },
+  {
+   "id": "dummy-it-29",
+   "type": "order",
+   "words": [
+    "He",
+    "made",
+    "it",
+    "clear",
+    "that",
+    "he",
+    "disagreed"
+   ],
+   "answer": [
+    "He made it clear that he disagreed"
+   ],
+   "hint": "Він дав зрозуміти, що не згоден.",
+   "why": "*make it clear that…*: *it* — формальний додаток, прикметник *clear* іде після нього, а справжній додаток (*that he disagreed*) — у кінці."
   }
  ]
 }

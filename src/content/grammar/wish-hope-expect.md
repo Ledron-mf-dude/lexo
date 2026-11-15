@@ -31,6 +31,9 @@ tags: [wish, hope, expect, I hope you, I wish I, wish you a happy, look forward 
 - *We're **expecting** 50 guests.*
 - *She's **expecting** a baby.*
 - **expect to do**: *I **expect to finish** by Friday.*
+- **expect somebody to do** — вимога: *I **expect you to be** on time.*
+
+*expect* — це не «чекати» в значенні «проводити час в очікуванні»: тоді **wait for**. *I'm **waiting for** the bus.*
 
 Чекати з нетерпінням — **look forward to + -ing**: *I'm **looking forward to seeing** you.*
 
@@ -47,10 +50,13 @@ tags: [wish, hope, expect, I hope you, I wish I, wish you a happy, look forward 
 - «Сподіваюся, ти скоро одужаєш» — *I **hope** you get better soon*, не *I wish you get better*.
 - «Шкода, що я не вмію плавати» — *I **wish** I could swim*.
 - «Я очікую, що він запізниться» — *I **expect** he'll be late*.
+- «Я чекаю на автобус» — *I'm **waiting for** the bus*, не *expecting*.
 
 ## Типові помилки
 
 - ✗ *I wish you will have a great holiday in Spain.* → ✓ *I **hope** you **have** a great holiday in Spain.*
-- ✗ *I hope I was taller, but I'm only 1.60.* → ✓ *I **wish** I was taller, but I'm only 1.60.*
+- ✗ *I hope I was taller, but I'm only 1.60.* → ✓ *I **wish** I was taller, but I'm only 1.60.* / *I **wish** I were taller, but I'm only 1.60.*
 - ✗ *I'm looking forward to see you next week.* → ✓ *I'm looking forward to **seeing** you next week.*
 - ✗ *We wish that the weather will be good for the wedding.* → ✓ *We **hope** that the weather will be good for the wedding.*
+- ✗ *I wish I have more free time these days.* → ✓ *I wish I **had** more free time these days.*
+- ✗ *I've been expecting for the bus for twenty minutes.* → ✓ *I've been **waiting** for the bus for twenty minutes.*

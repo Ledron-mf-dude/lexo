@@ -76,7 +76,7 @@
     "long, and dark"
    ],
    "answer": 0,
-   "why": "Після дієслова два прикметники з'єднуємо *and*: *long and dark*. *long dark* і *dark long* без *and* після дієслова звучать неприродно; *long, and dark* — зайва кома перед *and*."
+   "why": "Після дієслова прикметники не стоять ланцюжком: останній приєднуємо через *and* — *long and dark*. *long dark* і *dark long* без *and* можливі лише перед іменником; *long, and dark* — між двома прикметниками кома перед *and* зайва."
   },
   {
    "id": "adjective-order-7",
@@ -141,7 +141,7 @@
     "a fast German new"
    ],
    "answer": 0,
-   "why": "Думка → вік → походження: *a fast new German car*. *a German new fast* — походження першим; *a new fast German* — вік перед думкою; *a fast German new* — походження перед віком."
+   "why": "Оцінка якості (*fast*) → вік (*new*) → походження (*German*): *a fast new German car*. *a German new fast* — походження першим; *a new fast German* — вік перед оцінкою; *a fast German new* — походження перед віком."
   },
   {
    "id": "adjective-order-12",
@@ -176,7 +176,7 @@
    "answer": [
     "cold"
    ],
-   "why": "Однієї категорії — через кому, останній після *and*.",
+   "why": "Після дієслова чи в переліку однотипних описових прикметників перші розділяємо комою, а останній приєднуємо через *and*: *long, dark and cold*.",
    "hint": "(cold) — поставте прикметник у кінець переліку"
   },
   {
@@ -289,6 +289,266 @@
    ],
    "why": "Порядок: оцінка (*lovely*) → вік (*old*) → матеріал (*wooden*) → іменник.",
    "hint": "Вона купила гарний старий дерев'яний стіл."
+  },
+  {
+   "id": "adjective-order-22",
+   "type": "choice",
+   "q": "Would you like ___ to drink?",
+   "options": [
+    "cold something",
+    "something of cold",
+    "something cold",
+    "a cold something"
+   ],
+   "answer": 2,
+   "why": "Після *something, anything, nothing, someone* прикметник стоїть позаду: *something cold*. *cold something* — звичайний порядок «прикметник + іменник» тут не діє; *something of cold* — прийменник зайвий; *a cold something* — із займенником артикль не вживають."
+  },
+  {
+   "id": "adjective-order-23",
+   "type": "choice",
+   "q": "She was holding ___ kitten.",
+   "options": [
+    "a black white",
+    "a white black",
+    "a black, and white",
+    "a black and white"
+   ],
+   "answer": 3,
+   "why": "Два кольори перед іменником з'єднуємо через *and*: *a black and white kitten*. *a black white* і *a white black* — без *and* два кольори поруч не стоять; *a black, and white* — кома перед *and* зайва."
+  },
+  {
+   "id": "adjective-order-24",
+   "type": "choice",
+   "q": "Their new flat is ___.",
+   "options": [
+    "small cosy",
+    "cosy small",
+    "small but cosy",
+    "small, cosy"
+   ],
+   "answer": 2,
+   "why": "Після дієслова прикметники приєднуємо сполучником; тут ознаки протиставлені, тому *but*: *small but cosy*. *small cosy* і *cosy small* — ланцюжок без сполучника можливий лише перед іменником; *small, cosy* — самої коми після дієслова замало."
+  },
+  {
+   "id": "adjective-order-25",
+   "type": "choice",
+   "q": "The bridge is ___.",
+   "options": [
+    "long forty metres",
+    "forty-metres long",
+    "forty metre long",
+    "forty metres long"
+   ],
+   "answer": 3,
+   "why": "Розмір: число + одиниця в множині + прикметник у кінці — *forty metres long*. *long forty metres* — прикметник не на своєму місці; *forty-metres long* — дефіс не потрібен; *forty metre long* — після числа одиниця в множині."
+  },
+  {
+   "id": "adjective-order-26",
+   "type": "choice",
+   "q": "We'll be away for ___ weeks.",
+   "options": [
+    "the two next",
+    "next the two",
+    "the next two",
+    "two the next"
+   ],
+   "answer": 2,
+   "why": "Порядок: визначник (*the*) → порядкове слово (*next*) → кількість (*two*): *the next two weeks*. *the two next* — кількість перед порядковим словом; *next the two* і *two the next* — артикль має стояти першим."
+  },
+  {
+   "id": "adjective-order-27",
+   "type": "choice",
+   "q": "She put the flowers in ___ vase.",
+   "options": [
+    "a glass tall blue",
+    "a blue tall glass",
+    "a tall glass blue",
+    "a tall blue glass"
+   ],
+   "answer": 3,
+   "why": "Розмір (*tall*) → колір (*blue*) → матеріал (*glass*): *a tall blue glass vase*. *a glass tall blue* — матеріал першим; *a blue tall glass* — колір перед розміром; *a tall glass blue* — матеріал перед кольором."
+  },
+  {
+   "id": "adjective-order-28",
+   "type": "choice",
+   "q": "I can't find my ___ gloves.",
+   "options": [
+    "leather brown old",
+    "old brown leather",
+    "brown old leather",
+    "old leather brown"
+   ],
+   "answer": 1,
+   "why": "Вік (*old*) → колір (*brown*) → матеріал (*leather*): *my old brown leather gloves*. *leather brown old* — матеріал першим, хоча він має стояти біля іменника; *brown old leather* — колір перед віком; *old leather brown* — матеріал перед кольором."
+  },
+  {
+   "id": "adjective-order-29",
+   "type": "choice",
+   "q": "They've opened ___ restaurant near the station.",
+   "options": [
+    "a Thai new great",
+    "a new great Thai",
+    "a great new Thai",
+    "a great Thai new"
+   ],
+   "answer": 2,
+   "why": "Думка (*great*) → вік (*new*) → походження (*Thai*): *a great new Thai restaurant*. *a Thai new great* — походження першим; *a new great Thai* — вік перед думкою; *a great Thai new* — походження перед віком."
+  },
+  {
+   "id": "adjective-order-30",
+   "type": "fill",
+   "q": "She has ___ hair.",
+   "answer": [
+    "long curly"
+   ],
+   "why": "Розмір чи довжина (*long*) стоїть перед формою (*curly*): *long curly hair*. Без коми й без *and*, бо це різні категорії.",
+   "hint": "(curly / long) — два слова в правильному порядку"
+  },
+  {
+   "id": "adjective-order-31",
+   "type": "fill",
+   "q": "The kitchen was big ___ bright.",
+   "answer": [
+    "and"
+   ],
+   "why": "Після дієслова (*was*) два прикметники з'єднуємо через *and*: *big and bright*. Ланцюжок без сполучника можливий лише перед іменником: *a big bright kitchen*."
+  },
+  {
+   "id": "adjective-order-32",
+   "type": "fill",
+   "q": "He bought a ___ car.",
+   "answer": [
+    "small Japanese"
+   ],
+   "why": "Розмір (*small*) стоїть перед походженням (*Japanese*): *a small Japanese car*.",
+   "hint": "(Japanese / small) — два слова в правильному порядку"
+  },
+  {
+   "id": "adjective-order-33",
+   "type": "fill",
+   "q": "There was a ___ box on the shelf.",
+   "answer": [
+    "little wooden"
+   ],
+   "why": "Розмір (*little*) → матеріал (*wooden*): матеріал завжди ближче до іменника — *a little wooden box*.",
+   "hint": "(wooden / little) — два слова в правильному порядку"
+  },
+  {
+   "id": "adjective-order-34",
+   "type": "fill",
+   "q": "The swimming pool is twenty-five metres ___.",
+   "answer": [
+    "long"
+   ],
+   "why": "У вимірах прикметник стоїть після числа й одиниці: *twenty-five metres long* — «завдовжки 25 метрів».",
+   "hint": "(довжина)"
+  },
+  {
+   "id": "adjective-order-35",
+   "type": "fill",
+   "q": "The Ukrainian flag is blue ___ yellow.",
+   "answer": [
+    "and"
+   ],
+   "why": "Два кольори завжди з'єднуємо через *and*: *blue and yellow* — і після дієслова, і перед іменником (*a blue and yellow flag*)."
+  },
+  {
+   "id": "adjective-order-36",
+   "type": "fill",
+   "q": "I spent the ___ days of my holiday in bed with a cold.",
+   "answer": [
+    "first three"
+   ],
+   "why": "Порядкове слово стоїть перед кількістю: *the first three days*. *the three first days* — помилка.",
+   "hint": "(three / first) — два слова в правильному порядку"
+  },
+  {
+   "id": "adjective-order-37",
+   "type": "order",
+   "words": [
+    "Did",
+    "you",
+    "meet",
+    "anyone",
+    "interesting"
+   ],
+   "answer": [
+    "Did you meet anyone interesting"
+   ],
+   "why": "Після *anyone, someone, something, nothing* прикметник стоїть позаду: *anyone interesting*, а не *interesting anyone*.",
+   "hint": "Ти познайомився з кимось цікавим?"
+  },
+  {
+   "id": "adjective-order-38",
+   "type": "order",
+   "words": [
+    "The",
+    "first",
+    "two",
+    "weeks",
+    "were",
+    "difficult"
+   ],
+   "answer": [
+    "The first two weeks were difficult"
+   ],
+   "why": "Визначник → порядкове слово → кількість: *the first two weeks*, а не *the two first weeks*.",
+   "hint": "Перші два тижні були важкими."
+  },
+  {
+   "id": "adjective-order-39",
+   "type": "order",
+   "words": [
+    "She",
+    "was",
+    "wearing",
+    "a",
+    "beautiful",
+    "green",
+    "silk",
+    "dress"
+   ],
+   "answer": [
+    "She was wearing a beautiful green silk dress"
+   ],
+   "why": "Думка (*beautiful*) → колір (*green*) → матеріал (*silk*) → іменник.",
+   "hint": "На ній була гарна зелена шовкова сукня."
+  },
+  {
+   "id": "adjective-order-40",
+   "type": "order",
+   "words": [
+    "My",
+    "grandparents",
+    "live",
+    "in",
+    "a",
+    "small",
+    "white",
+    "house"
+   ],
+   "answer": [
+    "My grandparents live in a small white house"
+   ],
+   "why": "Розмір (*small*) стоїть перед кольором (*white*): *a small white house*.",
+   "hint": "Мої дідусь і бабуся живуть у маленькому білому будинку."
+  },
+  {
+   "id": "adjective-order-41",
+   "type": "order",
+   "words": [
+    "The",
+    "room",
+    "is",
+    "four",
+    "metres",
+    "wide"
+   ],
+   "answer": [
+    "The room is four metres wide"
+   ],
+   "why": "У вимірах: число + одиниця + прикметник — *four metres wide*. Прикметник стоїть у кінці.",
+   "hint": "Кімната завширшки чотири метри."
   }
  ]
 }

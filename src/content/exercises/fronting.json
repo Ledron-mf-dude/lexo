@@ -1,0 +1,336 @@
+{
+ "questions": [
+  {
+   "id": "fronting-1",
+   "type": "choice",
+   "q": "I knew he was married. That he had three children, ___.",
+   "options": [
+    "I didn't know",
+    "did I not know",
+    "didn't I know",
+    "not I knew"
+   ],
+   "answer": 0,
+   "why": "Винесений на початок додаток (*That he had three children*) не тягне інверсії: далі звичайний порядок — *I didn't know*. Інверсія з допоміжним буває лише після заперечних і обмежувальних слів (*Never…*), а не після додатка."
+  },
+  {
+   "id": "fronting-2",
+   "type": "choice",
+   "q": "Into the room ___, carrying a huge birthday cake.",
+   "options": [
+    "did my grandmother walk",
+    "walked my grandmother",
+    "my grandmother did walk",
+    "walked she"
+   ],
+   "answer": 1,
+   "why": "Обставина напрямку + дієслово руху + іменник-підмет: *Into the room walked my grandmother.* *do* у такій інверсії не вживають; із займенником (*she*) інверсії немає — *Into the room she walked*."
+  },
+  {
+   "id": "fronting-3",
+   "type": "choice",
+   "q": "Down the stairs ___, shouting with excitement.",
+   "options": [
+    "ran they",
+    "did they run",
+    "they ran",
+    "they did run"
+   ],
+   "answer": 2,
+   "why": "Підмет — займенник *they*, тому після винесеної обставини порядок прямий: *Down the stairs they ran.* Інверсія (*ran they*) можлива лише з іменником."
+  },
+  {
+   "id": "fronting-4",
+   "type": "choice",
+   "q": "On the wall above the fireplace ___ a portrait of the founder.",
+   "options": [
+    "it hung",
+    "did hang",
+    "was hang",
+    "hung"
+   ],
+   "answer": 3,
+   "why": "Обставина місця + дієслово положення *hang* + іменник-підмет у кінці: *On the wall… hung a portrait.* Допоміжне *did* у такій інверсії не потрібне; *it hung* — зайвий підмет."
+  },
+  {
+   "id": "fronting-5",
+   "type": "choice",
+   "q": "___ the days when you could leave your bike unlocked.",
+   "options": [
+    "Gone are",
+    "Are gone",
+    "Gone have",
+    "Gone is"
+   ],
+   "answer": 0,
+   "why": "Дієприкметник *Gone* на початку, *be* перед підметом: *Gone are the days…* *the days* — множина, тому *are*. *Are gone the days* — інверсія без винесення."
+  },
+  {
+   "id": "fronting-6",
+   "type": "choice",
+   "q": "Please find my application below. ___ my CV and two references.",
+   "options": [
+    "Attached is",
+    "Attached are",
+    "Are attached",
+    "Attached it is"
+   ],
+   "answer": 1,
+   "why": "Дієслово узгоджується з підметом, що стоїть після нього: *my CV and two references* — дві речі, отже *are*: *Attached are my CV and two references.* *Attached is* — для однини."
+  },
+  {
+   "id": "fronting-7",
+   "type": "choice",
+   "q": "___, I actually enjoyed the exam.",
+   "options": [
+    "As strange it may seem",
+    "Strange as may it seem",
+    "Strange as it may seem",
+    "Strange it may seem as"
+   ],
+   "answer": 2,
+   "why": "Поступка: прикметник + *as* + підмет + дієслово: *Strange as it may seem…* Прикметник стоїть перед *as*, а після *as* — прямий порядок без інверсії."
+  },
+  {
+   "id": "fronting-8",
+   "type": "choice",
+   "q": "He promised he would finish the marathon, and finish it ___.",
+   "options": [
+    "did he",
+    "he was",
+    "he finished",
+    "he did"
+   ],
+   "answer": 3,
+   "why": "Дієслівна група на початку (*finish it*) — у кінці лишається підмет + допоміжне в прямому порядку: *…and finish it he did.* *did he* — порядок питання; *he finished* повторює дієслово."
+  },
+  {
+   "id": "fronting-9",
+   "type": "choice",
+   "q": "— Look, it's snowing! — So ___! Let's go outside.",
+   "options": [
+    "it is",
+    "does it",
+    "it does",
+    "is it"
+   ],
+   "answer": 0,
+   "why": "*So it is!* — «і справді!»: згода з тим, що сказали, прямий порядок. *So is it* означало б «і воно теж» (про інший предмет) і тут не має сенсу; *does* не відповідає *is snowing*."
+  },
+  {
+   "id": "fronting-10",
+   "type": "choice",
+   "q": "So strong ___ that several trees were blown down.",
+   "options": [
+    "the wind was",
+    "was the wind",
+    "did the wind",
+    "the wind blew"
+   ],
+   "answer": 1,
+   "why": "*So* + прикметник на початку → *be* перед підметом: *So strong was the wind that…* Прямий порядок (*the wind was*) після такого початку неграматичний."
+  },
+  {
+   "id": "fronting-11",
+   "type": "choice",
+   "q": "Which sentence uses fronting to contrast two things?",
+   "options": [
+    "I can read Spanish, but not Chinese.",
+    "Can I read Spanish? Yes, but not Chinese.",
+    "Spanish I can read, but Chinese I can't.",
+    "I can't read Chinese, although I read Spanish."
+   ],
+   "answer": 2,
+   "why": "У *Spanish I can read, but Chinese I can't* обидва додатки винесено на початок, щоб протиставити їх; далі — звичайний порядок без інверсії. Інші варіанти мають звичайний порядок слів."
+  },
+  {
+   "id": "fronting-12",
+   "type": "choice",
+   "q": "Equally important ___ the question of who will pay for it.",
+   "options": [
+    "are",
+    "has",
+    "it is",
+    "is"
+   ],
+   "answer": 3,
+   "why": "Прикметник на початку, *be* перед підметом; підмет — *the question* (однина), тому *is*. *of who will pay* лише уточнює *question*, на узгодження не впливає."
+  },
+  {
+   "id": "fronting-13",
+   "type": "choice",
+   "q": "Which sentence is NOT correct?",
+   "options": [
+    "Here comes it!",
+    "Here comes the taxi!",
+    "Into the garden ran the dog.",
+    "Off we go!"
+   ],
+   "answer": 0,
+   "why": "З займенником-підметом після *here / there* і обставин напрямку інверсії немає: *Here it comes!* Решта речень правильні: *Off we go* (займенник — прямий порядок), *Here comes the taxi*, *Into the garden ran the dog* (іменник — інверсія)."
+  },
+  {
+   "id": "fronting-14",
+   "type": "fill",
+   "q": "This dress I'll keep, but that one I ___ return.",
+   "answer": [
+    "will",
+    "'ll"
+   ],
+   "why": "Після винесеного додатка (*that one*) — звичайний порядок: підмет + дієслово, без інверсії: *that one I will return*. Не *will I return* — інверсія буває лише після заперечних слів.",
+   "hint": "(will)"
+  },
+  {
+   "id": "fronting-15",
+   "type": "fill",
+   "q": "At the end of the corridor ___ a heavy wooden door.",
+   "hint": "(stand, минулий час)",
+   "answer": [
+    "stood"
+   ],
+   "why": "Обставина місця + дієслово положення перед іменником-підметом: *At the end of the corridor stood a heavy wooden door.* Без *did*."
+  },
+  {
+   "id": "fronting-16",
+   "type": "fill",
+   "q": "Hard ___ they tried, they couldn't open the lid.",
+   "answer": [
+    "as",
+    "though"
+   ],
+   "why": "Поступка: прислівник + *as / though* + підмет + дієслово: *Hard as they tried…* — «хоч як вони старалися»."
+  },
+  {
+   "id": "fronting-17",
+   "type": "fill",
+   "q": "Enclosed ___ two copies of the signed agreement.",
+   "answer": [
+    "are"
+   ],
+   "why": "Дієприкметник *Enclosed* на початку; підмет *two copies* — множина, тому *are* перед ним."
+  },
+  {
+   "id": "fronting-18",
+   "type": "fill",
+   "q": "Such ___ her surprise that she dropped her cup.",
+   "answer": [
+    "was"
+   ],
+   "why": "*Such* + *be* + підмет + *that*: *Such was her surprise that…* — «так вона здивувалася, що…». Минулий час, бо *dropped*."
+  },
+  {
+   "id": "fronting-19",
+   "type": "fill",
+   "q": "They said the show would be a disaster, and a disaster it ___.",
+   "answer": [
+    "was"
+   ],
+   "why": "Винесена частина присудка (*a disaster*), у кінці — підмет + *be* у прямому порядку: *…and a disaster it was.*"
+  },
+  {
+   "id": "fronting-20",
+   "type": "fill",
+   "q": "What he did next nobody ___ have predicted.",
+   "answer": [
+    "could"
+   ],
+   "why": "Винесене підрядне-додаток (*What he did next*) + звичайний порядок: *nobody could have predicted*. Модальне *could have* + V3 — про неможливість передбачити в минулому."
+  },
+  {
+   "id": "fronting-21",
+   "type": "order",
+   "words": [
+    "Out",
+    "of",
+    "the",
+    "car",
+    "stepped",
+    "a",
+    "famous",
+    "actor"
+   ],
+   "answer": [
+    "Out of the car stepped a famous actor"
+   ],
+   "hint": "З машини вийшов відомий актор.",
+   "why": "Обставина напрямку на початку, дієслово руху, потім довгий іменник-підмет — нова інформація в кінці."
+  },
+  {
+   "id": "fronting-22",
+   "type": "order",
+   "words": [
+    "Gone",
+    "are",
+    "the",
+    "days",
+    "of",
+    "cheap",
+    "flights"
+   ],
+   "answer": [
+    "Gone are the days of cheap flights"
+   ],
+   "hint": "Минули часи дешевих перельотів.",
+   "why": "*Gone are* + підмет: дієприкметник на початку, *be* перед підметом."
+  },
+  {
+   "id": "fronting-23",
+   "type": "order",
+   "words": [
+    "Most",
+    "of",
+    "the",
+    "story",
+    "I",
+    "already",
+    "knew"
+   ],
+   "answer": [
+    "Most of the story I already knew"
+   ],
+   "hint": "Більшу частину історії я вже знав.",
+   "why": "Винесений додаток (*Most of the story*), далі звичайний порядок без інверсії: *I already knew*."
+  },
+  {
+   "id": "fronting-24",
+   "type": "order",
+   "words": [
+    "Strange",
+    "though",
+    "it",
+    "sounds",
+    "I",
+    "miss",
+    "the",
+    "rain"
+   ],
+   "answer": [
+    "Strange though it sounds I miss the rain",
+    "Strange though it sounds, I miss the rain"
+   ],
+   "hint": "Хоч як дивно це звучить, я сумую за дощем.",
+   "why": "Поступка: прикметник + *though* + підмет + дієслово, а головне речення — без *but*."
+  },
+  {
+   "id": "fronting-25",
+   "type": "order",
+   "words": [
+    "She",
+    "said",
+    "she",
+    "would",
+    "come",
+    "and",
+    "come",
+    "she",
+    "did"
+   ],
+   "answer": [
+    "She said she would come and come she did",
+    "She said she would come, and come she did"
+   ],
+   "hint": "Вона сказала, що прийде, — і таки прийшла.",
+   "why": "Підтвердження очікуваного: дієслово на початку другої частини, далі підмет + *did* у прямому порядку."
+  }
+ ]
+}

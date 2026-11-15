@@ -161,7 +161,7 @@
    "answer": [
     "started"
    ],
-   "why": "*It's high time* + Past Simple."
+   "why": "*It's high time* + підмет + Past Simple: *It's high time you started* — «давно пора почати» (а ти досі не почав). Не *start*."
   },
   {
    "id": "wish-if-only-15",
@@ -200,7 +200,7 @@
     "stop"
    ],
    "answer": 0,
-   "why": "Роздратування — *wish you would stop*."
+   "why": "Роздратування чужою звичкою і бажання, щоб людина змінила поведінку, — *wish* + *would*: *I wish you would stop smoking in the house.* *will stop / stop* після *wish* не вживаємо (потрібен зсув часу); *stopped yesterday* — *yesterday* вимагало б Past Perfect."
   },
   {
    "id": "wish-if-only-18",
@@ -247,7 +247,7 @@
    "answer": [
     "I wish I had listened to you"
    ],
-   "why": "*I wish I had listened* — про минуле.",
+   "why": "*wish* + Past Perfect (*had listened*) — жаль про минуле: я не послухав, і тепер шкодую.",
    "hint": "Шкодую, що не послухав тебе."
   },
   {
@@ -264,7 +264,7 @@
    "answer": [
     "It is time we went home"
    ],
-   "why": "*It is time* + Past Simple.",
+   "why": "*It's time* + підмет + Past Simple (*went*): «нам уже час додому», хоча йдеться про теперішнє. Не *It is time we go*.",
    "hint": "Нам час додому."
   },
   {
@@ -309,12 +309,197 @@
   {
    "id": "wish-if-only-25",
    "type": "fill",
-   "q": "I wish I ___ (not / eat) so much last night.",
+   "q": "I wish I ___ (not / spend) all my money last week.",
    "answer": [
-    "hadn't eaten",
-    "had not eaten"
+    "hadn't spent",
+    "had not spent"
    ],
-   "why": "Учора — Past Perfect: *hadn't eaten*."
+   "why": "Жаль про минуле (*last week*) — *wish* + Past Perfect: *I wish I hadn’t spent…* Не *didn’t spend*: Past Simple після *wish* говорить про теперішнє."
+  },
+  {
+   "id": "wish-if-only-26",
+   "type": "choice",
+   "q": "I wish I ___ to your wedding last year, but I was in hospital.",
+   "options": [
+    "could come",
+    "can come",
+    "could have come",
+    "would come"
+   ],
+   "answer": 2,
+   "why": "Шкода, що **не зміг** у минулому (*last year*), — *wish* + *could have* + третя форма: *I wish I could have come.* *could come* — про теперішнє чи майбутнє; *would* про себе після *wish* не вживаємо."
+  },
+  {
+   "id": "wish-if-only-27",
+   "type": "choice",
+   "q": "We ___ you a merry Christmas and a happy New Year!",
+   "options": [
+    "hope",
+    "want",
+    "wish",
+    "would rather"
+   ],
+   "answer": 2,
+   "why": "*wish* + особа + іменник — побажання у сталих виразах: *We wish you a merry Christmas.* Після *hope* потрібне речення (*We hope you have…*), а не два додатки."
+  },
+  {
+   "id": "wish-if-only-28",
+   "type": "choice",
+   "q": "I wish the neighbours ___ their music down. It's past midnight!",
+   "options": [
+    "turn",
+    "will turn",
+    "turned yesterday",
+    "would turn"
+   ],
+   "answer": 3,
+   "why": "Роздратування чужою поведінкою і бажання, щоб вона змінилася, — *wish* + *would*: *I wish the neighbours would turn their music down.* Теперішній і майбутній час після *wish* не вживаємо."
+  },
+  {
+   "id": "wish-if-only-29",
+   "type": "choice",
+   "q": "If only I ___ my umbrella this morning! Now I'm soaked.",
+   "options": [
+    "took",
+    "would take",
+    "have taken",
+    "had taken"
+   ],
+   "answer": 3,
+   "why": "Жаль про минуле (*this morning*, уже нічого не змінити) — *If only* + Past Perfect: *If only I had taken…* *took* після *if only* говорило б про теперішнє."
+  },
+  {
+   "id": "wish-if-only-30",
+   "type": "choice",
+   "q": "I wish I ___ working today. Everyone else is at the beach.",
+   "options": [
+    "am not",
+    "won't be",
+    "wasn't",
+    "haven't been"
+   ],
+   "answer": 2,
+   "why": "Жаль про те, що відбувається **зараз**, — *wish* + Past Continuous: *I wish I wasn't working* (формальніше — *weren't*). Теперішній час (*am not*) після *wish* не ставимо."
+  },
+  {
+   "id": "wish-if-only-31",
+   "type": "choice",
+   "q": "I ___ to make a complaint about the service at your hotel.",
+   "options": [
+    "wishing",
+    "would rather",
+    "if only",
+    "wish"
+   ],
+   "answer": 3,
+   "why": "*wish* + *to*-інфінітив = *want*, але дуже офіційно: *I wish to make a complaint.* Після *would rather* стоїть інфінітив без *to*; *if only* вимагає підмета й минулого часу."
+  },
+  {
+   "id": "wish-if-only-32",
+   "type": "choice",
+   "q": "I hope you ___ better soon.",
+   "options": [
+    "felt",
+    "had felt",
+    "feel",
+    "would feel"
+   ],
+   "answer": 2,
+   "why": "Після *hope* — звичайний час, бо це реальна надія на майбутнє: *I hope you feel better soon* (можна й *will feel*). Зсув у минулий час (*felt, had felt*) потрібен після *wish*, не після *hope*."
+  },
+  {
+   "id": "wish-if-only-33",
+   "type": "fill",
+   "q": "I wish you ___ (not / leave) your wet towels on the bed every morning. It drives me mad.",
+   "answer": [
+    "wouldn't leave",
+    "would not leave",
+    "didn't leave",
+    "did not leave"
+   ],
+   "why": "Чужа звичка, яка дратує, — *wish* + *would*: *I wish you wouldn't leave…* Можливе й *didn't leave* (просто жаль про теперішній стан справ), але *wouldn't* сильніше передає роздратування."
+  },
+  {
+   "id": "wish-if-only-34",
+   "type": "fill",
+   "q": "If only we ___ (book) the tickets earlier! Now they're sold out.",
+   "answer": [
+    "had booked",
+    "'d booked"
+   ],
+   "why": "*If only* + Past Perfect — жаль про минуле: квитки не забронювали вчасно, і цього вже не змінити."
+  },
+  {
+   "id": "wish-if-only-35",
+   "type": "fill",
+   "q": "I wish my sister ___ (live) closer. I only see her twice a year.",
+   "answer": [
+    "lived"
+   ],
+   "why": "Жаль про теперішній стан — *wish* + Past Simple: *I wish my sister lived closer* (а вона живе далеко)."
+  },
+  {
+   "id": "wish-if-only-36",
+   "type": "fill",
+   "q": "I'd rather you ___ (not / call) me at work. Text me instead.",
+   "answer": [
+    "didn't call",
+    "did not call"
+   ],
+   "why": "*would rather* + інша особа + Past Simple про теперішнє чи майбутнє: *I'd rather you didn't call me at work.*"
+  },
+  {
+   "id": "wish-if-only-37",
+   "type": "order",
+   "words": [
+    "If",
+    "only",
+    "I",
+    "had",
+    "more",
+    "free",
+    "time"
+   ],
+   "answer": [
+    "If only I had more free time"
+   ],
+   "why": "*If only* + Past Simple — сильний жаль про теперішнє: «якби ж у мене було більше вільного часу»."
+  },
+  {
+   "id": "wish-if-only-38",
+   "type": "order",
+   "words": [
+    "I",
+    "wish",
+    "you",
+    "would",
+    "listen",
+    "to",
+    "me"
+   ],
+   "answer": [
+    "I wish you would listen to me"
+   ],
+   "why": "*wish* + особа + *would* — хочемо, щоб інша людина змінила поведінку."
+  },
+  {
+   "id": "wish-if-only-39",
+   "type": "order",
+   "words": [
+    "I",
+    "wish",
+    "I",
+    "had",
+    "not",
+    "sold",
+    "my",
+    "old",
+    "guitar"
+   ],
+   "answer": [
+    "I wish I had not sold my old guitar"
+   ],
+   "why": "*wish* + Past Perfect — жаль про минулий вчинок: гітару продано, і цього не змінити."
   }
  ]
 }

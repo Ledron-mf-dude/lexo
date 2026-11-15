@@ -145,7 +145,7 @@
     "had been living",
     "had lived"
    ],
-   "why": "Тривалість до моменту в минулому: *had been living* / *had lived*."
+   "why": "Тривалість до моменту в минулому: *had been living* / *had lived* (з *live* обидві форми означають майже те саме)."
   },
   {
    "id": "past-perfect-13",
@@ -254,6 +254,228 @@
    ],
    "why": "*hadn't finished* + *when we arrived*.",
    "hint": "Вони ще не повечеряли, коли ми прийшли."
+  },
+  {
+   "id": "past-perfect-21",
+   "type": "choice",
+   "q": "I recognised the street at once. I ___ there two years before.",
+   "options": [
+    "have been",
+    "had been",
+    "was being",
+    "had been being"
+   ],
+   "answer": 1,
+   "why": "Точка відліку — минуле (*recognised*), а побував там ще раніше (*two years before*): Past Perfect *had been*. *have been* — відлік від теперішнього; *was being* і *had been being* — *be* у значенні «бувати» в Continuous не вживають."
+  },
+  {
+   "id": "past-perfect-22",
+   "type": "choice",
+   "q": "He didn't leave the office until he ___ all the emails.",
+   "options": [
+    "has answered",
+    "answers",
+    "was answering",
+    "had answered"
+   ],
+   "answer": 3,
+   "why": "*until* + дія, яку треба було завершити до того, як піти: Past Perfect *had answered*. *has answered* і *answers* — теперішній відлік, а розповідь про минуле; *was answering* — процес, а не завершення."
+  },
+  {
+   "id": "past-perfect-23",
+   "type": "choice",
+   "q": "By the time the guests arrived, we ___ cooking for five hours.",
+   "options": [
+    "had been",
+    "were",
+    "have been",
+    "had"
+   ],
+   "answer": 0,
+   "why": "*By the time* + тривалість *for five hours* до моменту в минулому — Past Perfect Continuous: *had been cooking*. *were cooking* не поєднується з тривалістю «до того моменту»; *have been* — теперішній відлік; *had cooking* — неграматично."
+  },
+  {
+   "id": "past-perfect-24",
+   "type": "choice",
+   "q": "I had hardly closed my eyes ___ the alarm went off.",
+   "options": [
+    "than",
+    "that",
+    "when",
+    "then"
+   ],
+   "answer": 2,
+   "why": "*hardly … when* — «ледве… як»: *I had hardly closed my eyes when the alarm went off.* *than* вживають з *no sooner*; *that* і *then* цієї конструкції не утворюють."
+  },
+  {
+   "id": "past-perfect-25",
+   "type": "choice",
+   "q": "Mammoths ___ in this area thousands of years ago.",
+   "options": [
+    "had lived",
+    "lived",
+    "have lived",
+    "had been living"
+   ],
+   "answer": 1,
+   "why": "Давня подія без іншого, пізнішого моменту в минулому — Past Simple: *lived … thousands of years ago*. Past Perfect не означає «дуже давно», йому потрібна точка відліку в минулому; *have lived* не вживають з *ago*."
+  },
+  {
+   "id": "past-perfect-26",
+   "type": "choice",
+   "q": "She was upset because nobody ___ her about the meeting.",
+   "options": [
+    "tells",
+    "has told",
+    "had told",
+    "was telling"
+   ],
+   "answer": 2,
+   "why": "Причина сталася раніше за стан у минулому (*was upset*): Past Perfect *had told*. *tells* і *has told* — теперішній відлік, а розповідь про минуле; *was telling* — процес, а не факт, що не повідомили."
+  },
+  {
+   "id": "past-perfect-27",
+   "type": "choice",
+   "q": "When I got home, I found that someone ___ the window.",
+   "options": [
+    "has broken",
+    "breaks",
+    "had been broken",
+    "had broken"
+   ],
+   "answer": 3,
+   "why": "Вікно розбили до мого повернення: *had broken*. *has broken* — відлік від теперішнього; *breaks* — теперішній час; *had been broken* — пасив, а після *someone* потрібен актив."
+  },
+  {
+   "id": "past-perfect-28",
+   "type": "fill",
+   "q": "They hadn't finished the project ___, so they asked for more time.",
+   "answer": [
+    "yet"
+   ],
+   "why": "*yet* стоїть у кінці заперечення й означає «ще (не)»: *They hadn't finished the project yet.*",
+   "hint": "(ще)"
+  },
+  {
+   "id": "past-perfect-29",
+   "type": "fill",
+   "q": "It was my first flight. I ___ (never / fly) before.",
+   "answer": [
+    "had never flown",
+    "'d never flown"
+   ],
+   "why": "Досвід до моменту в минулому: *had never flown*. *never* стоїть між *had* і третьою формою (*fly – flew – flown*)."
+  },
+  {
+   "id": "past-perfect-30",
+   "type": "fill",
+   "q": "We met in 2020. He told me he ___ (move) to Kyiv the year before.",
+   "answer": [
+    "had moved"
+   ],
+   "why": "*the year before* — за рік до моменту розмови в минулому, тому Past Perfect: *had moved*. Від теперішнього рахували б через *ago* з Past Simple."
+  },
+  {
+   "id": "past-perfect-31",
+   "type": "fill",
+   "q": "As soon as she ___ (read) the message, she called me back.",
+   "answer": [
+    "had read",
+    "read"
+   ],
+   "why": "Після *as soon as* порядок дій зрозумілий, тож підходять і *had read*, і *read*. Past Perfect лише підкреслює, що спершу дочитала."
+  },
+  {
+   "id": "past-perfect-32",
+   "type": "fill",
+   "q": "How long ___ (you / know) Ira when you got married?",
+   "answer": [
+    "had you known"
+   ],
+   "why": "*know* — дієслово стану, тому Past Perfect Simple, а не Continuous. У питанні *had* стоїть перед підметом: *How long had you known Ira…?*"
+  },
+  {
+   "id": "past-perfect-33",
+   "type": "order",
+   "words": [
+    "By",
+    "the",
+    "time",
+    "we",
+    "arrived",
+    "the",
+    "shop",
+    "had",
+    "closed"
+   ],
+   "answer": [
+    "By the time we arrived the shop had closed",
+    "The shop had closed by the time we arrived",
+    "By the time we arrived, the shop had closed"
+   ],
+   "why": "*By the time* + Past Simple, у головній частині — Past Perfect: *the shop had closed*.",
+   "hint": "Коли ми приїхали, магазин уже зачинився."
+  },
+  {
+   "id": "past-perfect-34",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "late",
+    "because",
+    "I",
+    "had",
+    "missed",
+    "the",
+    "bus"
+   ],
+   "answer": [
+    "I was late because I had missed the bus",
+    "Because I had missed the bus I was late",
+    "Because I had missed the bus, I was late"
+   ],
+   "why": "Причина сталася раніше за наслідок: *had missed* → *was late*.",
+   "hint": "Я запізнився, бо пропустив автобус."
+  },
+  {
+   "id": "past-perfect-35",
+   "type": "order",
+   "words": [
+    "I",
+    "had",
+    "never",
+    "seen",
+    "such",
+    "a",
+    "beautiful",
+    "place"
+   ],
+   "answer": [
+    "I had never seen such a beautiful place"
+   ],
+   "why": "*never* стоїть між *had* і третьою формою: *I had never seen…*",
+   "hint": "Я ще ніколи не бачив такого гарного місця."
+  },
+  {
+   "id": "past-perfect-36",
+   "type": "order",
+   "words": [
+    "She",
+    "had",
+    "not",
+    "been",
+    "sleeping",
+    "well",
+    "for",
+    "weeks"
+   ],
+   "answer": [
+    "She had not been sleeping well for weeks",
+    "For weeks she had not been sleeping well"
+   ],
+   "why": "Заперечення в Past Perfect Continuous: *had not been* + *-ing*; *for weeks* — тривалість до моменту в минулому.",
+   "hint": "Вона тижнями погано спала (до того)."
   }
  ]
 }

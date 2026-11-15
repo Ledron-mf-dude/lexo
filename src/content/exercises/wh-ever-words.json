@@ -24,7 +24,7 @@
     "whoever"
    ],
    "answer": 1,
-   "why": "*whenever* — «коли завгодно, щоразу коли»: *Call me whenever you need help.* *whatever* — що завгодно; *wherever* — де завгодно; *whoever* — хто завгодно; а тут «будь-коли»."
+   "why": "*whenever* — «коли завгодно, щоразу коли»: *Call me whenever you need help.* *whatever* — що завгодно; *wherever* — де завгодно; *whoever* — хто завгодно; а в дужках *any time* — «будь-коли»."
   },
   {
    "id": "wh-ever-words-3",
@@ -98,7 +98,7 @@
    "answer": [
     "Whatever"
    ],
-   "why": "*Whatever you do* — що б ти не робив."
+   "why": "*Whatever you do* — «що б ти не робив»: *whatever* стосується дії чи речі. В англійській тут немає заперечення, хоч в українській є «не»."
   },
   {
    "id": "wh-ever-words-9",
@@ -107,7 +107,7 @@
    "answer": [
     "wherever"
    ],
-   "why": "*wherever you like* — де завгодно."
+   "why": "*wherever you like* — «де завгодно»: про місце — *wherever*, далі звичайний порядок слів без *do*."
   },
   {
    "id": "wh-ever-words-10",
@@ -116,7 +116,7 @@
    "answer": [
     "Whoever"
    ],
-   "why": "*Whoever comes first* — той, хто прийде першим."
+   "why": "*Whoever comes first* — «той, хто прийде першим»: про людину — *Whoever*. Після нього Present Simple (*comes*), а не *will come*."
   },
   {
    "id": "wh-ever-words-11",
@@ -125,7 +125,7 @@
    "answer": [
     "However"
    ],
-   "why": "*However tired you are* — яким би втомленим ти не був."
+   "why": "*However tired you are* — «яким би втомленим ти не був»: *however* стоїть одразу перед прикметником *tired*."
   },
   {
    "id": "wh-ever-words-12",
@@ -135,7 +135,7 @@
     "whichever",
     "whatever"
    ],
-   "why": "Вибір з двох названих — *whichever* (у розмові й *whatever*)."
+   "why": "Вибір з двох названих кольорів — *whichever*. У розмові кажуть і *whatever*, тому обидва варіанти прийнято."
   },
   {
    "id": "wh-ever-words-13",
@@ -161,7 +161,7 @@
     "whoever"
    ],
    "answer": 0,
-   "why": "*whatever happens* — що б не сталося. *whenever happens*, *wherever happens*, *whoever happens* — потрібне слово про подію, «що б не»."
+   "why": "*whatever happens* — «що б не сталося»: *whatever* тут підмет до *happens* (подія, річ). *whenever* і *wherever* означають час і місце й не можуть бути підметом; *whoever* — про людину, а «статися» може лише подія."
   },
   {
    "id": "wh-ever-words-15",
@@ -203,7 +203,7 @@
    "answer": [
     "You can eat whatever you want"
    ],
-   "why": "*whatever* — що завгодно.",
+   "why": "*whatever you want* — «що завгодно»: після *whatever* звичайний порядок слів (*you want*), без *do*.",
    "hint": "Можеш їсти що завгодно."
   },
   {
@@ -219,7 +219,7 @@
    "answer": [
     "Call me whenever you like"
    ],
-   "why": "*whenever* — коли завгодно.",
+   "why": "*whenever you like* — «коли завгодно»: підрядне стоїть після головного, кома не потрібна.",
    "hint": "Телефонуй мені, коли захочеш."
   },
   {
@@ -239,7 +239,7 @@
     "Wherever you go, I will follow you",
     "I will follow you wherever you go"
    ],
-   "why": "*Wherever* — куди б не.",
+   "why": "*Wherever you go* — «куди б ти не пішов». Підрядне може стояти на початку (тоді після нього кома) або в кінці речення. У ньому Present Simple (*go*), а *will* — лише в головній частині.",
    "hint": "Куди б ти не пішов, я піду за тобою."
   },
   {
@@ -263,10 +263,10 @@
     "that",
     "what",
     "whatever",
-    "which"
+    "who"
    ],
    "answer": 1,
-   "why": "*No matter what* — що б не. *No matter whatever* — подвоєння."
+   "why": "Після *no matter* — звичайне питальне слово без *-ever*: *No matter what you say* — «що б ти не казав». *No matter whatever* — подвоєння; *that* не питальне слово; *who* — про людину, а «сказати» можна щось."
   },
   {
    "id": "wh-ever-words-22",
@@ -275,7 +275,246 @@
    "answer": [
     "Whoever"
    ],
-   "why": "*Whoever* — хто б не, той хто."
+   "why": "*Whoever broke the window* — «той, хто розбив вікно, хто б це не був»: про невідому людину — *Whoever*."
+  },
+  {
+   "id": "wh-ever-words-23",
+   "type": "choice",
+   "q": "I'll support you whatever you ___.",
+   "options": [
+    "will decide",
+    "decide",
+    "would decide",
+    "deciding"
+   ],
+   "answer": 1,
+   "why": "Після *whatever* про майбутнє — Present Simple: *whatever you decide*. *will decide* — типова помилка: *will* стоїть лише в головній частині (*I'll support*); *would decide* — нереальна умова, якої тут немає; *deciding* — не особова форма."
+  },
+  {
+   "id": "wh-ever-words-24",
+   "type": "choice",
+   "q": "There are two trains to Lviv. Take ___ leaves first.",
+   "options": [
+    "however",
+    "whoever",
+    "whichever",
+    "wherever"
+   ],
+   "answer": 2,
+   "why": "Вибір із двох названих потягів — *whichever*: «той із них, який вирушає першим». *whoever* — про людей; *wherever* — про місце; *however* — про спосіб і не може бути підметом до *leaves*."
+  },
+  {
+   "id": "wh-ever-words-25",
+   "type": "choice",
+   "q": "___ many times I explain it, he still forgets.",
+   "options": [
+    "Whatever",
+    "Whenever",
+    "Whichever",
+    "However"
+   ],
+   "answer": 3,
+   "why": "Перед *many / much*, прикметником чи прислівником «скільки б не» — лише *However*: *However many times I explain it…* *Whatever*, *Whichever* і *Whenever* не стоять перед *many times*."
+  },
+  {
+   "id": "wh-ever-words-26",
+   "type": "choice",
+   "q": "You can sit wherever ___.",
+   "options": [
+    "do you like",
+    "you like",
+    "you will like",
+    "like you"
+   ],
+   "answer": 1,
+   "why": "Після *wherever* — звичайний порядок слів: підмет + дієслово (*you like*). *do you like* — порядок питання; *you will like* — після слів на *-ever* не ставлять *will*; *like you* — порушено порядок слів."
+  },
+  {
+   "id": "wh-ever-words-27",
+   "type": "choice",
+   "q": "No matter ___ late it is, call me when you land.",
+   "options": [
+    "how",
+    "however",
+    "what",
+    "when"
+   ],
+   "answer": 0,
+   "why": "«Як би пізно не було» — *no matter how late*: після *no matter* стоїть звичайне питальне слово, а перед прикметником *late* — саме *how*. *no matter however* — подвоєння; *what late* і *when late* не кажуть."
+  },
+  {
+   "id": "wh-ever-words-28",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "However I try hard, I can't open this jar.",
+    "However hard I try, I can't open this jar.",
+    "However hard do I try, I can't open this jar.",
+    "However hardly I try, I can't open this jar."
+   ],
+   "answer": 1,
+   "why": "Порядок: *however* + прислівник + підмет + дієслово — *However hard I try*. У першому варіанті *hard* відірвано від *however*; у третьому зайве *do*; *hardly* означає «ледве», а не «старанно»."
+  },
+  {
+   "id": "wh-ever-words-29",
+   "type": "choice",
+   "q": "There is no doubt ___ that she is the best candidate.",
+   "options": [
+    "whoever",
+    "however",
+    "whenever",
+    "whatsoever"
+   ],
+   "answer": 3,
+   "why": "Після заперечення (*no doubt*) «зовсім, жодного» — *whatsoever* (або *whatever*): *no doubt whatsoever*. *whoever*, *however*, *whenever* заперечення не підсилюють."
+  },
+  {
+   "id": "wh-ever-words-30",
+   "type": "choice",
+   "q": "___ wins tomorrow's match will play in the final.",
+   "options": [
+    "Whoever",
+    "Whatever",
+    "Wherever",
+    "Whenever"
+   ],
+   "answer": 0,
+   "why": "Підмет «хто б не виграв, той, хто виграє» — *Whoever*. *Whatever* — про річ; *Wherever* і *Whenever* означають місце й час і не можуть бути підметом до *wins*."
+  },
+  {
+   "id": "wh-ever-words-31",
+   "type": "choice",
+   "q": "I like the flat. ___, the rent is too high for me.",
+   "options": [
+    "Whatever",
+    "However hard",
+    "However",
+    "Whenever"
+   ],
+   "answer": 2,
+   "why": "*However,* з комою на початку речення — «проте»: це слово-зв'язка контрасту, а не «як би не». *However hard* потребує після себе підмета й дієслова; *Whatever* і *Whenever* контрасту не виражають."
+  },
+  {
+   "id": "wh-ever-words-32",
+   "type": "fill",
+   "q": "___ I hear this song, I think of our holiday in Odesa. (щоразу, коли)",
+   "answer": [
+    "Whenever"
+   ],
+   "why": "«Щоразу, коли» — *Whenever*: *Whenever I hear this song…* Підрядне стоїть на початку, тому після нього кома."
+  },
+  {
+   "id": "wh-ever-words-33",
+   "type": "fill",
+   "q": "No matter ___ you go, please keep in touch. (куди б не)",
+   "answer": [
+    "where"
+   ],
+   "why": "Після *no matter* — питальне слово без *-ever*: *no matter where you go* = *wherever you go*."
+  },
+  {
+   "id": "wh-ever-words-34",
+   "type": "fill",
+   "q": "Whatever ___ (happen) tomorrow, we will stay together.",
+   "answer": [
+    "happens"
+   ],
+   "why": "Про майбутнє після *whatever* — Present Simple: *whatever happens* (третя особа однини, тому *-s*). *will happen* тут помилка — *will* лише в головній частині."
+  },
+  {
+   "id": "wh-ever-words-35",
+   "type": "fill",
+   "q": "You can decorate your room ___ you like. (як завгодно)",
+   "answer": [
+    "however"
+   ],
+   "why": "*however you like* — «як завгодно, у будь-який спосіб»: *however* + підмет + дієслово. Підрядне після головного — без коми."
+  },
+  {
+   "id": "wh-ever-words-36",
+   "type": "fill",
+   "q": "We have chicken or fish. You can have ___ you prefer.",
+   "answer": [
+    "whichever",
+    "whatever"
+   ],
+   "why": "Вибір із двох названих страв — *whichever you prefer*. У розмові кажуть і *whatever*, тому прийнято обидва варіанти."
+  },
+  {
+   "id": "wh-ever-words-37",
+   "type": "order",
+   "words": [
+    "However",
+    "tired",
+    "you",
+    "are",
+    "finish",
+    "your",
+    "homework"
+   ],
+   "answer": [
+    "However tired you are finish your homework",
+    "Finish your homework however tired you are"
+   ],
+   "why": "*however* + прикметник + підмет + дієслово: *However tired you are* — «якою б утомленою ти не була». Підрядне може стояти на початку (з комою) або в кінці.",
+   "hint": "Якою б утомленою ти не була, закінчи домашнє завдання."
+  },
+  {
+   "id": "wh-ever-words-38",
+   "type": "order",
+   "words": [
+    "Whoever",
+    "calls",
+    "tell",
+    "them",
+    "I",
+    "am",
+    "busy"
+   ],
+   "answer": [
+    "Whoever calls tell them I am busy",
+    "Tell them I am busy whoever calls"
+   ],
+   "why": "*Whoever calls* — «хто б не подзвонив»: Present Simple, без *will*. Підрядне на початку відокремлюють комою.",
+   "hint": "Хто б не подзвонив, скажи, що я зайнятий."
+  },
+  {
+   "id": "wh-ever-words-39",
+   "type": "order",
+   "words": [
+    "No",
+    "matter",
+    "what",
+    "happens",
+    "I",
+    "will",
+    "help",
+    "you"
+   ],
+   "answer": [
+    "No matter what happens I will help you",
+    "I will help you no matter what happens"
+   ],
+   "why": "*No matter what happens* = *whatever happens*: після *no matter* — *what* (без *-ever*) і Present Simple; *will* — у головній частині.",
+   "hint": "Що б не сталося, я тобі допоможу."
+  },
+  {
+   "id": "wh-ever-words-40",
+   "type": "order",
+   "words": [
+    "She",
+    "makes",
+    "friends",
+    "wherever",
+    "she",
+    "goes"
+   ],
+   "answer": [
+    "She makes friends wherever she goes",
+    "Wherever she goes she makes friends"
+   ],
+   "why": "*wherever she goes* — «усюди, куди вона їде»: після *wherever* звичайний порядок слів.",
+   "hint": "Вона знаходить друзів усюди, куди їде."
   }
  ]
 }

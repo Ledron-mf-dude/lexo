@@ -299,18 +299,196 @@
    "id": "adverb-position-23",
    "type": "order",
    "words": [
-    "He",
-    "has",
-    "just",
-    "finished",
-    "his",
-    "homework"
+    "We",
+    "have",
+    "already",
+    "booked",
+    "the",
+    "tickets"
    ],
    "answer": [
-    "He has just finished his homework"
+    "We have already booked the tickets"
    ],
-   "why": "*just* («щойно») стоїть між допоміжним *has* і третьою формою: *He has just finished.* На початку чи в кінці речення *just* у цьому значенні не ставлять.",
-   "hint": "Він щойно закінчив домашнє завдання."
+   "why": "*already* стоїть у середині — після першого допоміжного *have* і перед основним дієсловом: *We have already booked…*",
+   "hint": "Ми вже забронювали квитки."
+  },
+  {
+   "id": "adverb-position-24",
+   "type": "choice",
+   "q": "I haven't finished the report ___.",
+   "options": [
+    "already",
+    "still",
+    "yet",
+    "just"
+   ],
+   "answer": 2,
+   "why": "У кінці заперечення — *yet* («ще не»): *I haven't finished the report yet.* *already* — у ствердженнях і в середині речення; *still* у запереченні стоїть перед *haven't* (*I still haven't…*); *just* — у ствердженні між *have* і V3."
+  },
+  {
+   "id": "adverb-position-25",
+   "type": "choice",
+   "q": "It's been three weeks, and he ___ answered my email.",
+   "options": [
+    "yet hasn't",
+    "hasn't still",
+    "hasn't yet still",
+    "still hasn't"
+   ],
+   "answer": 3,
+   "why": "*still* у запереченні стоїть перед допоміжним: *he still hasn't answered* — «досі не відповів». *hasn't still* і *yet hasn't* — неправильний порядок."
+  },
+  {
+   "id": "adverb-position-26",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "I twice a week go swimming.",
+    "I go twice a week swimming.",
+    "I go swimming twice a week.",
+    "I go swimming a week twice."
+   ],
+   "answer": 2,
+   "why": "Обставина частоти з кількох слів (*twice a week*) стоїть у кінці (або на початку): *I go swimming twice a week.* У середину речення, як *often*, її не ставлять."
+  },
+  {
+   "id": "adverb-position-27",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "She isn't enough tall to reach the shelf.",
+    "She isn't tall to reach enough the shelf.",
+    "She enough isn't tall to reach the shelf.",
+    "She isn't tall enough to reach the shelf."
+   ],
+   "answer": 3,
+   "why": "*enough* стоїть після прикметника: *tall enough*. Перед прикметником (*enough tall*) — помилка; перед іменником, навпаки, *enough* стоїть першим (*enough money*)."
+  },
+  {
+   "id": "adverb-position-28",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "Have you yet called the bank?",
+    "Have you called yet the bank?",
+    "Have you called the bank yet?",
+    "Yet have you called the bank?"
+   ],
+   "answer": 2,
+   "why": "У питаннях *yet* стоїть у кінці: *Have you called the bank yet?* Між дієсловом і додатком (*called yet the bank*) прислівник не ставлять."
+  },
+  {
+   "id": "adverb-position-29",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "Usually can they park near the office.",
+    "They can park near usually the office.",
+    "They can park usually near the office.",
+    "They can usually park near the office."
+   ],
+   "answer": 3,
+   "why": "Прислівник частоти — після модального дієслова (першого допоміжного) і перед основним: *They can usually park.* Між прийменником і його іменником (*near usually the office*) чи між дієсловом і обставиною місця прислівник не ставлять; *Usually can they* — порядок питання."
+  },
+  {
+   "id": "adverb-position-30",
+   "type": "choice",
+   "q": "Which sentence means 'He didn't even say goodbye'?",
+   "options": [
+    "He even didn't say goodbye.",
+    "He didn't say even goodbye.",
+    "He didn't even say goodbye.",
+    "Even he didn't say goodbye."
+   ],
+   "answer": 2,
+   "why": "*even* («навіть») у запереченні стоїть після *didn't* і перед дієсловом: *He didn't even say goodbye.* *Even he didn't…* означало б «навіть він не…» — інший зміст."
+  },
+  {
+   "id": "adverb-position-31",
+   "type": "fill",
+   "q": "My grandma ___ (still / works) at the age of seventy.",
+   "hint": "Поставте слова в правильному порядку",
+   "answer": [
+    "still works"
+   ],
+   "why": "*still* («досі») у ствердженні — перед основним дієсловом: *She still works.*"
+  },
+  {
+   "id": "adverb-position-32",
+   "type": "fill",
+   "q": "We ___ (already / have / eaten), thanks.",
+   "hint": "Поставте слова в правильному порядку",
+   "answer": [
+    "have already eaten",
+    "'ve already eaten"
+   ],
+   "why": "*already* — після першого допоміжного *have* і перед V3: *We have already eaten.*"
+  },
+  {
+   "id": "adverb-position-33",
+   "type": "fill",
+   "q": "I ___ (don't / usually / eat) breakfast on weekdays.",
+   "hint": "Поставте слова в правильному порядку",
+   "answer": [
+    "don't usually eat",
+    "do not usually eat"
+   ],
+   "why": "У запереченні *usually* стоїть після *don't*: *I don't usually eat breakfast.* (*I usually don't eat* теж трапляється, але звичний порядок — після *not*.)"
+  },
+  {
+   "id": "adverb-position-34",
+   "type": "order",
+   "words": [
+    "I",
+    "still",
+    "haven't",
+    "read",
+    "that",
+    "book"
+   ],
+   "answer": [
+    "I still haven't read that book"
+   ],
+   "hint": "Я досі не прочитав ту книжку.",
+   "why": "*still* у запереченні стоїть перед *haven't*: *I still haven't read…*"
+  },
+  {
+   "id": "adverb-position-35",
+   "type": "order",
+   "words": [
+    "She",
+    "visits",
+    "her",
+    "parents",
+    "once",
+    "a",
+    "month"
+   ],
+   "answer": [
+    "She visits her parents once a month",
+    "Once a month she visits her parents"
+   ],
+   "hint": "Вона відвідує батьків раз на місяць.",
+   "why": "*once a month* — обставина з кількох слів: у кінці або на початку, але не між *visits* і *her parents*."
+  },
+  {
+   "id": "adverb-position-36",
+   "type": "order",
+   "words": [
+    "He",
+    "probably",
+    "won't",
+    "be",
+    "at",
+    "home",
+    "tonight"
+   ],
+   "answer": [
+    "He probably won't be at home tonight",
+    "Tonight he probably won't be at home"
+   ],
+   "hint": "Він, мабуть, не буде вдома сьогодні ввечері.",
+   "why": "*probably* стоїть перед заперечним допоміжним *won't*; далі місце, потім час (або час на початку)."
   }
  ]
 }

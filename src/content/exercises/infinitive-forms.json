@@ -286,6 +286,185 @@
     "think"
    ],
    "why": "*let* + інфінітив без *to*: *Let me think.*"
+  },
+  {
+   "id": "infinitive-forms-24",
+   "type": "choice",
+   "q": "She claims ___ a ghost in that house when she was a child.",
+   "options": [
+    "to see",
+    "seeing",
+    "to have seen",
+    "to be seeing"
+   ],
+   "answer": 2,
+   "why": "Дія (побачила привида) відбулася раніше, ніж момент, коли вона про це заявляє, тому перфектний інфінітив: *claims to have seen*. *to see* стосувалося б теперішнього чи майбутнього, а *-ing* після *claim* не вживають."
+  },
+  {
+   "id": "infinitive-forms-25",
+   "type": "choice",
+   "q": "We hope ___ the project by the end of next month.",
+   "options": [
+    "having finished",
+    "to have finished",
+    "have finished",
+    "to finishing"
+   ],
+   "answer": 1,
+   "why": "Після *hope* — інфінітив; дія буде завершена до певного моменту в майбутньому (*by the end of next month*), тому перфектний: *hope to have finished*. Тут він означає не минуле, а «раніше за названий термін»."
+  },
+  {
+   "id": "infinitive-forms-26",
+   "type": "choice",
+   "q": "The suspect is believed ___ the country last night.",
+   "options": [
+    "to leave",
+    "to be leaving",
+    "leaving",
+    "to have left"
+   ],
+   "answer": 3,
+   "why": "Після пасиву *is believed* — *to*-інфінітив. Вважають зараз, а виїхав він учора ввечері, тобто раніше, — потрібен перфектний інфінітив: *to have left*. *to leave* означало б одночасність або майбутнє."
+  },
+  {
+   "id": "infinitive-forms-27",
+   "type": "choice",
+   "q": "You'd better ___ an umbrella — it looks like rain.",
+   "options": [
+    "to take",
+    "taking",
+    "take",
+    "to have taken"
+   ],
+   "answer": 2,
+   "why": "Після *had better* — інфінітив без *to*: *You'd better take an umbrella.* *to take* — типова помилка: *had better* поводиться як модальне дієслово."
+  },
+  {
+   "id": "infinitive-forms-28",
+   "type": "choice",
+   "q": "He pretended ___ me, although I was standing right in front of him.",
+   "options": [
+    "not to see",
+    "to not seeing",
+    "don't see",
+    "not seeing"
+   ],
+   "answer": 0,
+   "why": "Після *pretend* — інфінітив, а *not* стоїть перед *to*: *pretended not to see me* — «вдав, що не бачить». *don't* у середині такої схеми не вживають, а *-ing* після *pretend* неможливе."
+  },
+  {
+   "id": "infinitive-forms-29",
+   "type": "choice",
+   "q": "Why ___ a taxi? The station is only five minutes away.",
+   "options": [
+    "to take",
+    "take",
+    "taking",
+    "to be taking"
+   ],
+   "answer": 1,
+   "why": "Після *Why* у таких риторичних питаннях — інфінітив без *to*: *Why take a taxi?* — «Навіщо брати таксі?» Так само *Why not walk?*"
+  },
+  {
+   "id": "infinitive-forms-30",
+   "type": "choice",
+   "q": "The parcel seems ___ to the wrong address.",
+   "options": [
+    "to send",
+    "to have sent",
+    "to be sending",
+    "to have been sent"
+   ],
+   "answer": 3,
+   "why": "Посилку надіслали — дію виконано над підметом, і це сталося раніше, тому перфектний пасивний інфінітив: *seems to have been sent*. *to have sent* означало б, що посилка сама щось надіслала."
+  },
+  {
+   "id": "infinitive-forms-31",
+   "type": "fill",
+   "q": "I'm sorry ___ (wake) you up last night.",
+   "answer": [
+    "to have woken"
+   ],
+   "why": "Після *sorry* — інфінітив. Розбудив учора, а шкодую зараз — дія раніша, тому перфектний інфінітив: *sorry to have woken you up*. Третя форма *wake* — *woken*."
+  },
+  {
+   "id": "infinitive-forms-32",
+   "type": "fill",
+   "q": "You ought ___ (call) me yesterday — I was really worried.",
+   "answer": [
+    "to have called"
+   ],
+   "why": "Після *ought* завжди *to*, а докір про минуле передає перфектний інфінітив: *You ought to have called me* — «тобі слід було подзвонити». Без *to* (*ought have called*) — помилка."
+  },
+  {
+   "id": "infinitive-forms-33",
+   "type": "fill",
+   "q": "He is said ___ (live) in Spain at the moment.",
+   "answer": [
+    "to be living",
+    "to live"
+   ],
+   "why": "Після *is said* — *to*-інфінітив. Про те, що триває саме тепер (*at the moment*), природний тривалий інфінітив: *to be living*. Простий *to live* теж правильний — як факт."
+  },
+  {
+   "id": "infinitive-forms-34",
+   "type": "fill",
+   "q": "I want to sit down and ___ (rest) for a few minutes.",
+   "answer": [
+    "rest"
+   ],
+   "why": "Другий інфінітив після *and* стоїть без *to*: *to sit down and rest*. Частка *to* перед першим дієсловом стосується обох."
+  },
+  {
+   "id": "infinitive-forms-35",
+   "type": "order",
+   "words": [
+    "You",
+    "shouldn't",
+    "have",
+    "told",
+    "him"
+   ],
+   "answer": [
+    "You shouldn't have told him"
+   ],
+   "why": "Після модального *not* стоїть одразу за ним, далі *have* + третя форма: *shouldn't have told* — «не треба було казати».",
+   "hint": "Тобі не слід було йому казати."
+  },
+  {
+   "id": "infinitive-forms-36",
+   "type": "order",
+   "words": [
+    "She",
+    "pretended",
+    "not",
+    "to",
+    "be",
+    "listening"
+   ],
+   "answer": [
+    "She pretended not to be listening"
+   ],
+   "why": "*not* стоїть перед усім інфінітивом: *not to be listening* — «вдала, що не слухає». Тривалий інфінітив показує дію в процесі.",
+   "hint": "Вона вдавала, що не слухає."
+  },
+  {
+   "id": "infinitive-forms-37",
+   "type": "order",
+   "words": [
+    "The",
+    "letter",
+    "seems",
+    "to",
+    "have",
+    "been",
+    "opened"
+   ],
+   "answer": [
+    "The letter seems to have been opened"
+   ],
+   "why": "Перфектний пасивний інфінітив: *to have been* + третя форма — лист хтось відкрив раніше.",
+   "hint": "Схоже, що лист уже відкривали."
   }
  ]
 }

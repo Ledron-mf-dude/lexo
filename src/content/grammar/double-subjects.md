@@ -30,6 +30,7 @@ tags: [double subject, зайвий займенник, my brother he, the man w
 - *The man **who** called you is my uncle.* (не ~~*who **he** called*~~)
 - *That's the book **that** I lent you.* (не ~~*that I lent you **it***~~)
 - *The town **where** I grew up has changed.* (не ~~*where I grew up **there***~~)
+- *That's the girl I told you **about**.* (не ~~*about **her***~~) — після прийменника в кінці займенника теж немає.
 
 Див. «Relative clauses (означальні підрядні): who, which, that, where, whose».
 
@@ -56,3 +57,5 @@ tags: [double subject, зайвий займенник, my brother he, the man w
 - ✗ *The car that I bought it last year is already broken.* → ✓ *The car that I bought last year is already broken.*
 - ✗ *My parents they want me to study law.* → ✓ *My parents want me to study law.*
 - ✗ *The hotel where we stayed there was near the beach.* → ✓ *The hotel where we stayed was near the beach.*
+- ✗ *That's the girl I told you about her.* → ✓ *That's the girl I told you about.*
+- ✗ *What he said it was not true.* → ✓ *What he said was not true.*

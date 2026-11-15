@@ -18,12 +18,12 @@
    "type": "choice",
    "q": "The meeting has been called ___ because the director is ill.",
    "options": [
-    "off",
     "out",
+    "off",
     "up",
     "down"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Скасувати — *call off*. *call out* — вигукнути; *call up* — подзвонити, призвати; *call down* — не вживається в цьому значенні."
   },
   {
@@ -31,12 +31,12 @@
    "type": "choice",
    "q": "Could you slow ___? I can't follow you.",
    "options": [
-    "down",
-    "over",
     "off",
+    "over",
+    "down",
     "out"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Зменшення швидкості — *slow down*. *slow over*, *slow off*, *slow out* — неграматично."
   },
   {
@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "Finish your soup — eat it ___!",
    "options": [
-    "up",
+    "over",
     "down",
     "out",
-    "over"
+    "up"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Повністю, до кінця — *eat up*. *eat down* і *eat over* — неграматично; *eat out* — їсти в ресторані."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "Tickets for the concert sold ___ in ten minutes.",
    "options": [
-    "out",
     "off",
+    "out",
     "up",
     "down"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Закінчилися — *sell out*. *sell off* — розпродати дешево; *sell up* — продати все майно; *sell down* — неграматично."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "Please carry ___ with your work while I make a call.",
    "options": [
-    "on",
-    "out",
     "off",
+    "out",
+    "on",
     "up"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Продовжувати — *carry on*. *carry out* — виконати; *carry off* — успішно впоратися; *carry up* — віднести нагору."
   },
   {
@@ -96,12 +96,12 @@
    "type": "choice",
    "q": "The music's too loud. Could you turn it ___?",
    "options": [
-    "down",
+    "out",
     "up",
     "off to",
-    "out"
+    "down"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Зменшити гучність — *turn down*. *turn up* — збільшити; *off to* — неграматично; *turn out* — виявитися."
   },
   {
@@ -122,12 +122,12 @@
    "type": "choice",
    "q": "The dinosaurs died ___ millions of years ago.",
    "options": [
-    "out",
     "up",
+    "out",
     "down",
     "away"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Вид зник повністю — *die out* (також *die off*, якого тут немає). *die up* — неграматично; *die down* — стихати; *die away* — затихати (про звук)."
   },
   {
@@ -135,12 +135,12 @@
    "type": "choice",
    "q": "Can you look ___ my essay before I hand it in?",
    "options": [
-    "over",
-    "after",
     "out",
+    "after",
+    "over",
     "up"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Переглянути — *look over*. *look after* — доглядати; *look out* — остерігатися; *look up* — знайти в довіднику."
   },
   {
@@ -148,12 +148,12 @@
    "type": "choice",
    "q": "Write ___ the phone number before you forget it.",
    "options": [
-    "down",
+    "off",
     "up",
     "out of",
-    "off"
+    "down"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Записати — *write down*. *write up* — оформити (звіт); *out of* — неграматично; *write off* — списати."
   },
   {
@@ -163,7 +163,7 @@
    "answer": [
     "back"
    ],
-   "why": "Повернути гроші — *pay back*."
+   "why": "*Back* — повернення до попереднього стану чи власника: *pay back* — повернути гроші. Так само *give back, call back*."
   },
   {
    "id": "phrasal-verbs-particles-14",
@@ -172,7 +172,7 @@
    "answer": [
     "down"
    ],
-   "why": "Зменшити — *cut down on*."
+   "why": "*Down* — зменшення: *cut down on sugar* — їсти менше цукру. Тричастинне: *cut down on* + що."
   },
   {
    "id": "phrasal-verbs-particles-15",
@@ -181,7 +181,7 @@
    "answer": [
     "off"
    ],
-   "why": "Злетіти, відокремитися — *take off*."
+   "why": "*Off* — відокремлення від поверхні: *the plane took off* — злетів (відірвався від землі)."
   },
   {
    "id": "phrasal-verbs-particles-16",
@@ -190,7 +190,7 @@
    "answer": [
     "up"
    ],
-   "why": "Повністю наповнити — *fill up*."
+   "why": "*Up* — до кінця, повністю: *fill up the tank* — заправити повний бак."
   },
   {
    "id": "phrasal-verbs-particles-17",
@@ -223,7 +223,132 @@
    "answer": [
     "We have run out of milk"
    ],
-   "why": "*run out of* — закінчитися."
+   "why": "*Out* — вичерпання до кінця: *run out of milk* — молоко скінчилося. Додаток вводить *of*."
+  },
+  {
+   "id": "phrasal-verbs-particles-19",
+   "type": "choice",
+   "q": "The fire went ___ when the rain started.",
+   "options": [
+    "up",
+    "out",
+    "off",
+    "over"
+   ],
+   "answer": 1,
+   "why": "*Out* — зникнення, припинення: *the fire went out* — вогонь згас. Так само *the lights went out*."
+  },
+  {
+   "id": "phrasal-verbs-particles-20",
+   "type": "choice",
+   "q": "Prices keep going ___, so life is getting more expensive.",
+   "options": [
+    "up",
+    "down",
+    "off",
+    "out"
+   ],
+   "answer": 0,
+   "why": "*Up* — збільшення: *prices go up*. Підказка — *more expensive*."
+  },
+  {
+   "id": "phrasal-verbs-particles-21",
+   "type": "choice",
+   "q": "Don't throw that ___ — I still need it!",
+   "options": [
+    "up",
+    "in",
+    "away",
+    "over"
+   ],
+   "answer": 2,
+   "why": "*Away* — геть, віддалення: *throw away* — викинути. *Throw up* — блювати."
+  },
+  {
+   "id": "phrasal-verbs-particles-22",
+   "type": "choice",
+   "q": "The noise died ___ and everyone fell asleep.",
+   "options": [
+    "up",
+    "out",
+    "over",
+    "down"
+   ],
+   "answer": 3,
+   "why": "*Down* — поступове зменшення: *the noise died down* — шум ущух. *Die out* — вимерти повністю."
+  },
+  {
+   "id": "phrasal-verbs-particles-23",
+   "type": "choice",
+   "q": "The children were running ___ in the garden, shouting and laughing.",
+   "options": [
+    "around",
+    "through",
+    "over",
+    "back"
+   ],
+   "answer": 0,
+   "why": "*Around* — без певного напрямку, туди-сюди: *run around*."
+  },
+  {
+   "id": "phrasal-verbs-particles-24",
+   "type": "choice",
+   "q": "The negotiations broke ___ after three days.",
+   "options": [
+    "out",
+    "up",
+    "down",
+    "off"
+   ],
+   "answer": 2,
+   "why": "*Break down* (про переговори, стосунки) — зірватися, припинитися через невдачу. *Break out* — спалахнути, *break up* — розійтися."
+  },
+  {
+   "id": "phrasal-verbs-particles-25",
+   "type": "fill",
+   "q": "Please read the text ___ carefully before you answer.",
+   "answer": [
+    "through"
+   ],
+   "why": "*Through* — від початку до кінця: *read through* — уважно прочитати весь текст."
+  },
+  {
+   "id": "phrasal-verbs-particles-26",
+   "type": "fill",
+   "q": "The sun came ___ after the storm.",
+   "answer": [
+    "out"
+   ],
+   "why": "*Out* — поява, вихід назовні: *the sun came out* — визирнуло сонце."
+  },
+  {
+   "id": "phrasal-verbs-particles-27",
+   "type": "fill",
+   "q": "Could you hold ___ a minute? I'll check.",
+   "answer": [
+    "on"
+   ],
+   "why": "*On* — продовження, утримання: *hold on* — зачекати (на лінії)."
+  },
+  {
+   "id": "phrasal-verbs-particles-28",
+   "type": "order",
+   "words": [
+    "She",
+    "turned",
+    "the",
+    "offer",
+    "down",
+    "politely"
+   ],
+   "answer": [
+    "She turned the offer down politely",
+    "She politely turned the offer down",
+    "She turned down the offer politely",
+    "She politely turned down the offer"
+   ],
+   "why": "*Turn down* — відхилити; *down* тут означає відмову. *Politely* — у кінці.",
+   "hint": "Вона ввічливо відхилила пропозицію."
   }
  ]
 }

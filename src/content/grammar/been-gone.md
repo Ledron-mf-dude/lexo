@@ -11,7 +11,7 @@ tags: [have been, have gone, been to, gone to, been in, бував, поїхав
 ## Gone: ще не повернувся
 
 - *Tom **has gone** to Paris.* — він зараз у Парижі або в дорозі.
-- *"Where's Anna?" — "She**'s gone** to the shops."* — її немає.
+- *"Where's Anna?" — "**She's gone** to the shops."* — її немає.
 - *They've **gone** out.* — вийшли й ще не прийшли.
 
 ## Been: повернувся (досвід)
@@ -28,6 +28,11 @@ tags: [have been, have gone, been to, gone to, been in, бував, поїхав
 ## З I і you
 
 *I've gone* і *you've gone* звучать дивно: якщо я тут і говорю з тобою, я не міг «поїхати й ще не повернутися». Тому з *I / we* майже завжди *been*: *I've **been** to the bank.*
+
+## Gone: «зник», been: «приходив»
+
+- *My wallet **has gone**!* — гаманця немає, зник.
+- *Has the postman **been**?* — чи вже приходив листоноша (і пішов). Так часто кажуть у британській англійській.
 
 ## Як вибрати
 
@@ -48,3 +53,5 @@ tags: [have been, have gone, been to, gone to, been in, бував, поїхав
 - ✗ *Have you ever gone to New York?* → ✓ *Have you ever **been** to New York?*
 - ✗ *Mum isn't here because she's been to work, so call her later.* → ✓ *Mum isn't here because she's **gone** to work, so call her later.*
 - ✗ *I've been at Kyiv many times.* → ✓ *I've been **to** Kyiv many times.*
+- ✗ *She has gone in Paris since January.* → ✓ *She has **been** in Paris since January.*
+- ✗ *Sorry I'm late — I've gone to the dentist's.* → ✓ *Sorry I'm late — I've **been** to the dentist's.*

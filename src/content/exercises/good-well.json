@@ -1,0 +1,216 @@
+{
+ "questions": [
+  {
+   "id": "good-well-1",
+   "type": "choice",
+   "q": "My sister sings really ___.",
+   "options": [
+    "good",
+    "well",
+    "goodly",
+    "best"
+   ],
+   "answer": 1,
+   "why": "Описуємо дію (як співає?) — прислівник *well*. *good* — прикметник і в стандартній мові дію не описує; *goodly* так не вживають."
+  },
+  {
+   "id": "good-well-2",
+   "type": "choice",
+   "q": "That cake looks ___! Can I try a piece?",
+   "options": [
+    "good",
+    "well",
+    "goodly",
+    "nicely"
+   ],
+   "answer": 0,
+   "why": "Після *look* стоїть прикметник: *looks good*. *looks well* сказали б хіба про здоров'я людини, а не про торт."
+  },
+  {
+   "id": "good-well-3",
+   "type": "choice",
+   "q": "I don't feel ___. I think I'm getting a cold.",
+   "options": [
+    "goodly",
+    "healthily",
+    "nicely",
+    "well"
+   ],
+   "answer": 3,
+   "why": "Про здоров'я — *feel well*; тут *well* — прикметник «здоровий». Прислівники *healthily*, *nicely* після *feel* не ставлять."
+  },
+  {
+   "id": "good-well-4",
+   "type": "choice",
+   "q": "He's very ___ at explaining difficult things.",
+   "options": [
+    "well",
+    "goodly",
+    "good",
+    "best"
+   ],
+   "answer": 2,
+   "why": "Вміння — *be good at*. *well at* — помилка: після *be* потрібен прикметник."
+  },
+  {
+   "id": "good-well-5",
+   "type": "choice",
+   "q": "Did you sleep ___ last night?",
+   "options": [
+    "good",
+    "well",
+    "nice",
+    "goodly"
+   ],
+   "answer": 1,
+   "why": "Описуємо дію (*sleep*) — прислівник *well*. *good* і *nice* — прикметники."
+  },
+  {
+   "id": "good-well-6",
+   "type": "choice",
+   "q": "Your English is very ___.",
+   "options": [
+    "good",
+    "well",
+    "goodly",
+    "best"
+   ],
+   "answer": 0,
+   "why": "Після *be* описуємо іменник (*English*) — прикметник *good*. *well* після *be* означає лише «здоровий»."
+  },
+  {
+   "id": "good-well-7",
+   "type": "choice",
+   "q": "The team played ___ than last week.",
+   "options": [
+    "gooder",
+    "weller",
+    "more well",
+    "better"
+   ],
+   "answer": 3,
+   "why": "Порівняльний ступінь і від *good*, і від *well* — *better*. Форм *gooder*, *weller*, *more well* не існує."
+  },
+  {
+   "id": "good-well-8",
+   "type": "choice",
+   "q": "The music sounds ___ on these headphones.",
+   "options": [
+    "well",
+    "goodly",
+    "good",
+    "nicely"
+   ],
+   "answer": 2,
+   "why": "Після *sound* — прикметник: *sounds good*. Прислівники *well* і *nicely* тут не підходять."
+  },
+  {
+   "id": "good-well-9",
+   "type": "choice",
+   "q": "She's a ___ driver: she is careful and never speeds.",
+   "options": [
+    "well",
+    "good",
+    "goodly",
+    "best"
+   ],
+   "answer": 1,
+   "why": "Перед іменником (*driver*) — прикметник *good*. *well* іменників не описує; *best* потребує *the*."
+  },
+  {
+   "id": "good-well-10",
+   "type": "fill",
+   "q": "I know him very ___ — we went to school together.",
+   "answer": [
+    "well"
+   ],
+   "why": "Описуємо дієслово *know* — *know somebody well*."
+  },
+  {
+   "id": "good-well-11",
+   "type": "fill",
+   "q": "It's a really ___ book. You should read it.",
+   "answer": [
+    "good"
+   ],
+   "why": "Перед іменником — прикметник *good*.",
+   "hint": "(good / well)"
+  },
+  {
+   "id": "good-well-12",
+   "type": "fill",
+   "q": "Get ___ soon! We all miss you at the office.",
+   "answer": [
+    "well",
+    "better"
+   ],
+   "why": "Побажання одужати — *Get well soon* (також *Get better soon*)."
+  },
+  {
+   "id": "good-well-13",
+   "type": "fill",
+   "q": "This coffee smells so ___.",
+   "answer": [
+    "good"
+   ],
+   "why": "Після *smell* — прикметник: *smells good*.",
+   "hint": "(good / well)"
+  },
+  {
+   "id": "good-well-14",
+   "type": "fill",
+   "q": "She did very ___ in her exams and got into university.",
+   "answer": [
+    "well"
+   ],
+   "why": "*do well in an exam* — добре скласти: описуємо дію, тому *well*."
+  },
+  {
+   "id": "good-well-15",
+   "type": "order",
+   "words": [
+    "He",
+    "speaks",
+    "French",
+    "very",
+    "well"
+   ],
+   "answer": [
+    "He speaks French very well"
+   ],
+   "why": "*well* описує дію і стоїть після додатка: *speaks French well*."
+  },
+  {
+   "id": "good-well-16",
+   "type": "order",
+   "words": [
+    "The",
+    "pizza",
+    "smells",
+    "really",
+    "good"
+   ],
+   "answer": [
+    "The pizza smells really good"
+   ],
+   "why": "Після *smell* — прикметник *good*."
+  },
+  {
+   "id": "good-well-17",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "not",
+    "very",
+    "good",
+    "at",
+    "cooking"
+   ],
+   "answer": [
+    "I am not very good at cooking"
+   ],
+   "why": "Вміння — *be good at* + *-ing*."
+  }
+ ]
+}

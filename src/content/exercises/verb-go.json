@@ -5,12 +5,12 @@
    "type": "choice",
    "q": "She went ___ yesterday. (to her house)",
    "options": [
-    "to home",
     "home",
+    "to home",
     "at home",
     "in home"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*go home* — без *to*: *home* тут прислівник «додому». *to home* — *home* тут прислівник, прийменник зайвий; *at home* — «удома», стан, а не рух; *in home* — неграматично."
   },
   {
@@ -18,12 +18,12 @@
    "type": "choice",
    "q": "We ___ swimming every week.",
    "options": [
-    "go",
     "do",
+    "go",
     "make",
     "play"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Дозвілля й спорт — *go* + *-ing*: *go swimming*. *do swimming* і *make swimming* так не кажуть; *play* — лише з іграми з м'ячем (*play tennis*)."
   },
   {
@@ -31,12 +31,12 @@
    "type": "choice",
    "q": "Let's go ___ a walk.",
    "options": [
-    "for",
-    "to",
     "at",
+    "to",
+    "for",
     "in"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*go for a walk* — піти на прогулянку. *go to a walk*, *go at a walk*, *go in a walk* так не кажуть."
   },
   {
@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "The milk went ___.",
    "options": [
-    "bad",
+    "to bad",
     "badly",
     "badness",
-    "to bad"
+    "bad"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*go* + прикметник = «зіпсуватися, стати»: *The milk went bad.* *badly* — прислівник, а після *go* у значенні «стати» потрібен прикметник; *badness* — іменник; *to bad* — неграматично."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "'She has been to London.' means:",
    "options": [
-    "she visited and came back",
     "she is there now",
+    "she visited and came back",
     "she will go",
     "she hates London"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*has been to* — побувала й повернулася. «Поїхала й досі там» — *has gone to*; майбутнє — *will go*; ставлення до Лондона тут ні до чого."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "We go ___ train.",
    "options": [
-    "by",
-    "on",
     "with",
+    "on",
+    "by",
     "at"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Транспорт — *by* без артикля: *by train*. *on train* — без артикля так не кажуть (*on the train*); *with train* і *at train* — неграматично."
   },
   {
@@ -96,12 +96,12 @@
    "type": "choice",
    "q": "'go on' means:",
    "options": [
-    "continue",
+    "refuse",
     "exit",
     "stop",
-    "refuse"
+    "continue"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*go on* — продовжувати. «Вийти» — *go out*; «зупинитися» — *stop*; «відмовитися» — *refuse*; *go on* означає продовжувати."
   },
   {
@@ -111,7 +111,7 @@
    "answer": [
     "on"
    ],
-   "why": "*go on holiday* — поїхати у відпустку."
+   "why": "*Go on holiday* — поїхати у відпустку (AmE *go on vacation*). Сталий вираз з *on*, без артикля."
   },
   {
    "id": "verb-go-10",
@@ -120,7 +120,7 @@
    "answer": [
     "skiing"
    ],
-   "why": "*go skiing* — *go* + *-ing* для спорту."
+   "why": "*Go skiing* — *go* + *-ing* для спорту й дозвілля: *go swimming, go skiing, go shopping*."
   },
   {
    "id": "verb-go-11",
@@ -129,7 +129,7 @@
    "answer": [
     "gone"
    ],
-   "why": "*has gone* — пішов і ще не повернувся."
+   "why": "*Has gone* — пішов і ще не повернувся (*He'll be back soon*). *Has been* означало б, що вже повернувся."
   },
   {
    "id": "verb-go-12",
@@ -138,7 +138,7 @@
    "answer": [
     "wrong"
    ],
-   "why": "*go wrong* — піти не так."
+   "why": "*Go wrong* — піти не так. *Go* + прикметник описує зміну, тому *wrong*, а не *wrongly*."
   },
   {
    "id": "verb-go-13",
@@ -147,7 +147,7 @@
    "answer": [
     "up"
    ],
-   "why": "*go up* — зростати."
+   "why": "*Go up* — зростати (про ціни, температуру). Протилежне — *go down*."
   },
   {
    "id": "verb-go-14",
@@ -160,19 +160,19 @@
     "in"
    ],
    "answer": 0,
-   "why": "*on foot* — пішки (не *by foot*)."
+   "why": "*On foot* — пішки. Помилка *by foot* виникає за аналогією з *by bus*; у розмові частіше кажуть просто *walk*."
   },
   {
    "id": "verb-go-15",
    "type": "choice",
    "q": "Would you like to go ___ a drink?",
    "options": [
-    "for",
     "to",
+    "for",
     "on",
     "at"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*go for a drink* — піти випити чогось. *go to a drink*, *go on a drink*, *go at a drink* так не кажуть: мету прогулянки вводить *for*."
   },
   {
@@ -180,12 +180,12 @@
    "type": "choice",
    "q": "Have you ever ___ to Paris?",
    "options": [
-    "been",
-    "going",
     "went",
+    "going",
+    "been",
     "go"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Досвід «побував» — *have been to*: *Have you ever been to Paris?* *going* і *go* — після *have* потрібна третя форма; *went* — друга форма, з *have* не поєднується."
   },
   {
@@ -193,12 +193,12 @@
    "type": "choice",
    "q": "Please go ___. I'm listening.",
    "options": [
-    "on",
+    "away",
     "up",
     "off",
-    "away"
+    "on"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*go on* — продовжуй (говорити). *go up* — підніматися; *go off* — вибухнути, задзвонити; *go away* — «іди геть», а мовець саме слухає."
   },
   {
@@ -215,7 +215,7 @@
     "We went shopping on Saturday",
     "On Saturday we went shopping"
    ],
-   "why": "*go shopping*.",
+   "why": "*Go shopping* — *go* + *-ing*; *on Saturday* — день тижня з *on*.",
    "hint": "У суботу ми ходили по магазинах."
   },
   {
@@ -231,7 +231,7 @@
    "answer": [
     "Let's go for a walk"
    ],
-   "why": "*go for a walk*.",
+   "why": "*Go for a walk* — піти на прогулянку: *go for* + іменник активності (*a walk, a run, a drink*).",
    "hint": "Ходімо на прогулянку."
   },
   {
@@ -247,7 +247,7 @@
    "answer": [
     "She has gone to work"
    ],
-   "why": "*has gone to work* — пішла й ще там.",
+   "why": "*Has gone to work* — пішла й ще там. Present Perfect з *gone* показує, що людини зараз немає.",
    "hint": "Вона пішла на роботу."
   },
   {
@@ -255,12 +255,12 @@
    "type": "choice",
    "q": "\"Dinner's ready!\" — \"I'm ___!\"",
    "options": [
-    "going",
     "coming",
+    "going",
     "go",
     "come"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Рух до того, хто кличе, — *come*: *I'm coming!* *going* означало б «я йду геть»."
   },
   {
@@ -284,6 +284,209 @@
     "bald"
    ],
    "why": "*go bald* — облисіти (*go* + прикметник = стати)."
+  },
+  {
+   "id": "verb-go-24",
+   "type": "choice",
+   "q": "Shall we go ___ the cinema tonight?",
+   "options": [
+    "in",
+    "to",
+    "at",
+    "on"
+   ],
+   "answer": 1,
+   "why": "Напрям — *go to* + місце: *go to the cinema*. *At* і *in* відповідають на питання «де?», а не «куди?»."
+  },
+  {
+   "id": "verb-go-25",
+   "type": "choice",
+   "q": "I'm tired. I think I'll go ___ bed early tonight.",
+   "options": [
+    "to",
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 0,
+   "why": "*Go to bed* — лягти спати, сталий вираз без артикля. *In bed* — «у ліжку» (стан), а не рух."
+  },
+  {
+   "id": "verb-go-26",
+   "type": "choice",
+   "q": "Every Sunday we go ___ a long bike ride in the park.",
+   "options": [
+    "to",
+    "at",
+    "on",
+    "for"
+   ],
+   "answer": 3,
+   "why": "*Go for* + іменник активності: *go for a walk, go for a run, go for a bike ride*. *Go on a bike ride* теж можна почути, але *go for* — найчастіше поєднання; *to* й *at* неможливі."
+  },
+  {
+   "id": "verb-go-27",
+   "type": "choice",
+   "q": "Have you ever ___ to Japan? — No, never.",
+   "options": [
+    "gone",
+    "went",
+    "been",
+    "go"
+   ],
+   "answer": 2,
+   "why": "Досвід «побував і повернувся» — *have been to*. *Have gone to* означає, що людина зараз там, тож з *ever* про досвід не вживається."
+  },
+  {
+   "id": "verb-go-28",
+   "type": "choice",
+   "q": "Where's Oleh? — He's ___ to the bank. He'll be back in ten minutes.",
+   "options": [
+    "been",
+    "gone",
+    "went",
+    "going"
+   ],
+   "answer": 1,
+   "why": "*Has gone to* — пішов і ще там (*He'll be back*). *Has been* означало б, що він уже повернувся."
+  },
+  {
+   "id": "verb-go-29",
+   "type": "choice",
+   "q": "When I told her the news, she went ___ with anger.",
+   "options": [
+    "red",
+    "blue",
+    "quietly",
+    "redly"
+   ],
+   "answer": 0,
+   "why": "*Go red* — почервоніти (від гніву, сорому). Після *go* у значенні «ставати» — прикметник, не прислівник."
+  },
+  {
+   "id": "verb-go-30",
+   "type": "choice",
+   "q": "The bread will go ___ if you don't put it in the bag.",
+   "options": [
+    "bad",
+    "wrong",
+    "stale",
+    "off of"
+   ],
+   "answer": 2,
+   "why": "Хліб черствіє — *go stale*. *Go bad / go off* кажуть про молоко, м'ясо, що псуються; *go wrong* — піти не так."
+  },
+  {
+   "id": "verb-go-31",
+   "type": "choice",
+   "q": "Please be quiet. Go ___ with your work.",
+   "options": [
+    "up",
+    "on",
+    "off",
+    "out"
+   ],
+   "answer": 1,
+   "why": "*Go on with* — продовжувати. *Go up* — підніматися, *go off* — задзвонити / зіпсуватися, *go out* — вийти."
+  },
+  {
+   "id": "verb-go-32",
+   "type": "choice",
+   "q": "The fire alarm went ___ in the middle of the night.",
+   "options": [
+    "out",
+    "up",
+    "on",
+    "off"
+   ],
+   "answer": 3,
+   "why": "*Go off* — спрацювати, задзвонити (про сигналізацію, будильник). *Go out* — згаснути."
+  },
+  {
+   "id": "verb-go-33",
+   "type": "choice",
+   "q": "Your sister isn't at home. She has gone ___.",
+   "options": [
+    "shopping",
+    "to shopping",
+    "for shopping",
+    "shop"
+   ],
+   "answer": 0,
+   "why": "*Go shopping* — *go* + *-ing* без прийменника. *To shopping* і *for shopping* — помилки."
+  },
+  {
+   "id": "verb-go-34",
+   "type": "fill",
+   "q": "Let's go ___ a drive in the countryside on Sunday.",
+   "answer": [
+    "for"
+   ],
+   "why": "*Go for a drive* — поїхати покататися на машині: *go for* + іменник активності."
+  },
+  {
+   "id": "verb-go-35",
+   "type": "fill",
+   "q": "Don't worry — everything will go ___ tomorrow.",
+   "answer": [
+    "well"
+   ],
+   "why": "*Go well* — пройти добре. Тут *well* — прислівник, бо *go* означає «проходити», а не «ставати»."
+  },
+  {
+   "id": "verb-go-36",
+   "type": "fill",
+   "q": "I'm going ___ — I need some fresh air.",
+   "answer": [
+    "out"
+   ],
+   "why": "*Go out* — вийти з дому, на вулицю. Протилежне — *come in*. Тут додатка немає, тому частка стоїть у кінці."
+  },
+  {
+   "id": "verb-go-37",
+   "type": "fill",
+   "q": "Why don't you go ___ a swim before breakfast?",
+   "answer": [
+    "for"
+   ],
+   "why": "*Go for a swim* — піти поплавати. Також можливе *go swimming*."
+  },
+  {
+   "id": "verb-go-38",
+   "type": "order",
+   "words": [
+    "We",
+    "are",
+    "going",
+    "to",
+    "the",
+    "seaside",
+    "next",
+    "week"
+   ],
+   "answer": [
+    "We are going to the seaside next week",
+    "Next week we are going to the seaside"
+   ],
+   "why": "*Go to* + місце; *be going* — запланована дія; *next week* — у кінці.",
+   "hint": "Наступного тижня ми їдемо на море."
+  },
+  {
+   "id": "verb-go-39",
+   "type": "order",
+   "words": [
+    "Have",
+    "you",
+    "ever",
+    "been",
+    "to",
+    "London"
+   ],
+   "answer": [
+    "Have you ever been to London"
+   ],
+   "why": "Досвід — *have been to*: *Have you ever been to London?*",
+   "hint": "Ти коли-небудь був у Лондоні?"
   }
  ]
 }

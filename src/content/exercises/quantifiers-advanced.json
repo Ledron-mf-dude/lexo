@@ -225,6 +225,148 @@
     "None of my colleagues speak Japanese"
    ],
    "why": "*None of* + множина; дієслово можливе в обох числах, тут — *speak*."
+  },
+  {
+   "id": "quantifiers-advanced-19",
+   "type": "choice",
+   "q": "The number of complaints ___ doubled since May.",
+   "options": [
+    "have",
+    "has",
+    "are",
+    "were"
+   ],
+   "answer": 1,
+   "why": "*the number of* — «кількість», однина: *has doubled*. *have* було б після *a number of*."
+  },
+  {
+   "id": "quantifiers-advanced-20",
+   "type": "choice",
+   "q": "A number of residents ___ against the plan.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "has"
+   ],
+   "answer": 0,
+   "why": "*a number of* — «чимало», дієслово в множині: *are*."
+  },
+  {
+   "id": "quantifiers-advanced-21",
+   "type": "choice",
+   "q": "She has three sons, all of ___ are engineers.",
+   "options": [
+    "who",
+    "them",
+    "which",
+    "whom"
+   ],
+   "answer": 3,
+   "why": "Після прийменника *of* про людей — *whom*: *all of whom*. *them* після коми без сполучника утворює два речення; *which* — для речей."
+  },
+  {
+   "id": "quantifiers-advanced-22",
+   "type": "choice",
+   "q": "We tested five samples, none of ___ was contaminated.",
+   "options": [
+    "them",
+    "whom",
+    "which",
+    "that"
+   ],
+   "answer": 2,
+   "why": "Про речі після *of* — *which*: *none of which*. *that* після прийменника неможливе; *whom* — для людей."
+  },
+  {
+   "id": "quantifiers-advanced-23",
+   "type": "choice",
+   "q": "The second film was ___ better than the first — just as boring.",
+   "options": [
+    "none",
+    "no",
+    "nothing",
+    "any"
+   ],
+   "answer": 1,
+   "why": "*no* + порівняльний ступінь — «анітрохи не»: *no better*. *any better* — лише в запереченні чи питанні."
+  },
+  {
+   "id": "quantifiers-advanced-24",
+   "type": "choice",
+   "q": "I'm not much of a ___, but I can make pasta.",
+   "options": [
+    "cook",
+    "cooking",
+    "cooker",
+    "cooked"
+   ],
+   "answer": 0,
+   "why": "*not much of a* + іменник-людина: *not much of a cook*. *cooker* — плита."
+  },
+  {
+   "id": "quantifiers-advanced-25",
+   "type": "choice",
+   "q": "As ___ as 500 people applied for the job.",
+   "options": [
+    "much",
+    "more",
+    "lot",
+    "many"
+   ],
+   "answer": 3,
+   "why": "*as many as* + число лічильних — «аж». *as much as* — для нелічильних і сум."
+  },
+  {
+   "id": "quantifiers-advanced-26",
+   "type": "choice",
+   "q": "___ of the old town was destroyed in the war.",
+   "options": [
+    "Many",
+    "A few",
+    "Much",
+    "Several"
+   ],
+   "answer": 2,
+   "why": "*the old town* — одне ціле, тож *Much of*. *Many / A few / Several* потребують множини."
+  },
+  {
+   "id": "quantifiers-advanced-27",
+   "type": "fill",
+   "q": "___ would disagree that health is important.",
+   "answer": [
+    "Few"
+   ],
+   "why": "*Few* без *a* у формальному тексті — «мало хто».",
+   "hint": "(мало хто)"
+  },
+  {
+   "id": "quantifiers-advanced-28",
+   "type": "fill",
+   "q": "Is your mother ___ better today?",
+   "answer": [
+    "any"
+   ],
+   "why": "*any* + порівняльний ступінь у питанні — «хоч трохи»: *any better*.",
+   "hint": "(хоч трохи)"
+  },
+  {
+   "id": "quantifiers-advanced-29",
+   "type": "order",
+   "words": [
+    "Neither",
+    "of",
+    "my",
+    "parents",
+    "went",
+    "to",
+    "university"
+   ],
+   "answer": [
+    "Neither of my parents went to university"
+   ],
+   "why": "*Neither of* + ствердне дієслово: *went*, а не *didn't go*.",
+   "hint": "Жоден із моїх батьків не навчався в університеті."
   }
  ]
 }

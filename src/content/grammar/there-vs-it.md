@@ -7,6 +7,21 @@ tags: [there, it, preparatory subject, it is important to, it takes, dummy subje
 
 Англійське речення **потребує підмета**. Коли реального підмета немає, вживають **there** або **it**.
 
+## Як вибрати
+
+1. Повідомляєте, що щось **є**? — *There is / are*: *There's a café near here.*
+2. Говорите про **вже відоме**? — *It*: *I bought a car. It's red.*
+3. Погода, час, дата, відстань — *It*: *It's raining, It's Monday, It's 5 km.*
+4. Підмет-інфінітив чи речення переносимо в кінець — *It is* + прикметник + *to*: *It's important to sleep.*
+5. Тривалість — *It takes* + час.
+
+## Пастки перекладу
+
+- Українська допускає речення без підмета («Холодно», «Вже пізно»), англійська — ні: *It's cold*, *It's late*.
+- «Важко вивчити мову» — *It is difficult to learn a language*, а не *There is difficult*.
+- «Туди дві години їзди» — *It takes two hours to get there*.
+- «Немає потреби поспішати» — *There's no need to hurry*.
+
 ## There: щось існує
 
 `There` вводить **нову інформацію**, що щось є:
@@ -24,6 +39,17 @@ tags: [there, it, preparatory subject, it is important to, it takes, dummy subje
 | **Відстань** | **It's** five miles to town. |
 | **Підготовчий підмет** (інфінітив / that) | **It** is nice to see you. |
 | **Тривалість** | **It takes** two hours to get there. |
+
+Базові вживання `it` (погода, час, відстань, *It takes…*, *It's easy to…*) крок за кроком розібрано в статті «It як підмет: It's cold, It's 5 o'clock, It takes». Тут — як не сплутати `it` з `there`.
+
+## Спершу there, далі it
+
+`There` вводить річ уперше, `it` (або `they`) говорить про неї далі:
+
+- ***There's** a letter for you. **It's** on the kitchen table.*
+- ***There was** a loud noise. **It** came from the garage.*
+
+Перевірка: після `there is` обов'язково йде **іменник**, а після `it is` може стояти сам **прикметник**: ***There is** a problem.* / ***It is** serious.*
 
 ## Підготовчий підмет it
 
@@ -67,20 +93,25 @@ tags: [there, it, preparatory subject, it is important to, it takes, dummy subje
 | ***There's no** milk left.* — немає | ***It's no use** crying.* — марно |
 | ***There's no point in** waiting.* | ***It's no good** complaining.* |
 
-## Як вибрати
+## There + дієслово, крім be (B2)
 
-1. Повідомляєте, що щось **є**? — *There is / are*: *There's a café near here.*
-2. Говорите про **вже відоме**? — *It*: *I bought a car. It's red.*
-3. Погода, час, дата, відстань — *It*: *It's raining, It's Monday, It's 5 km.*
-4. Підмет-інфінітив чи речення переносимо в кінець — *It is* + прикметник + *to*: *It's important to sleep.*
-5. Тривалість — *It takes* + час.
+Після `there` можуть стояти модальні дієслова й *seem / appear / happen / tend*, а в книжному стилі — *exist, remain, follow, arise*:
 
-## Пастки перекладу
+- ***There must be** some mistake.* / ***There might be** a delay.*
+- ***There seems to be** a problem with the card.* / ***There appear to be** two options.*
+- ***There remains** one question.* / ***There followed** a long silence.* (книжно)
 
-- Українська допускає речення без підмета («Холодно», «Вже пізно»), англійська — ні: *It's cold*, *It's late*.
-- «Важко вивчити мову» — *It is difficult to learn a language*, а не *There is difficult*.
-- «Туди дві години їзди» — *It takes two hours to get there*.
-- «Немає потреби поспішати» — *There's no need to hurry*.
+Дієслово узгоджується з іменником після нього: *There **seems** to be **a problem**.* / *There **seem** to be **some problems**.*
+
+## There is + іменник + -ing / to
+
+- ***There's someone waiting** for you.* — Вас хтось чекає. (природніше, ніж *Someone is waiting…*, коли особа невідома)
+- ***There's nothing to eat**.* / ***There's a lot to do**.*
+- ***There's no knowing** what he'll do next.* — Неможливо знати… (*there's no* + *-ing*)
+
+## Теги й скорочені відповіді
+
+У тегу повторюється той самий «порожній» підмет: ***There's** a bank near here, **isn't there**?* / ***It's** cold today, **isn't it**?*
 
 ## Типові помилки
 
@@ -90,3 +121,7 @@ tags: [there, it, preparatory subject, it is important to, it takes, dummy subje
 - ✗ *Takes two hours.* → ✓ ***It takes** two hours.*
 - ✗ *There is a long way to the station.* → ✓ ***It** is a long way to the station.*
 - ✗ *Is been a long time.* → ✓ ***It's** been a long time.*
+- ✗ *There is a new teacher at school. There is very strict.* → ✓ *There is a new teacher at school. **She** is very strict.* / *There is a new teacher at school. **He** is very strict.*
+- ✗ *There seems that we are lost.* → ✓ ***It** seems that we are lost.*
+- ✗ *There's a bank near here, isn't it?* → ✓ *There's a bank near here, **isn't there**?*
+- ✗ *It is no need to hurry.* → ✓ ***There** is no need to hurry.*

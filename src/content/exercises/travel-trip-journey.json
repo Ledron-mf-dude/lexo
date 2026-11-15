@@ -1,0 +1,209 @@
+{
+ "questions": [
+  {
+   "id": "travel-trip-journey-1",
+   "type": "choice",
+   "q": "How was your ___ to Odesa?",
+   "options": [
+    "travel",
+    "travelling",
+    "travels",
+    "trip"
+   ],
+   "answer": 3,
+   "why": "Одна поїздка туди й назад — *trip*. *travel* — нелічильне «подорожі взагалі», з *your* в однині не вживається; *travels* — довгі мандри."
+  },
+  {
+   "id": "travel-trip-journey-2",
+   "type": "choice",
+   "q": "My dad is away on a business ___ this week.",
+   "options": [
+    "travel",
+    "journey",
+    "trip",
+    "voyage"
+   ],
+   "answer": 2,
+   "why": "Відрядження — *business trip*."
+  },
+  {
+   "id": "travel-trip-journey-3",
+   "type": "choice",
+   "q": "The ___ from Kyiv to Kharkiv takes about five hours by train.",
+   "options": [
+    "travel",
+    "journey",
+    "trip around",
+    "voyage"
+   ],
+   "answer": 1,
+   "why": "Сам шлях з A в B — *journey*. *travel* не вживають з *the … from … to* в цьому значенні."
+  },
+  {
+   "id": "travel-trip-journey-4",
+   "type": "choice",
+   "q": "I'd love to ___ around South America one day.",
+   "options": [
+    "travel",
+    "trip",
+    "journey",
+    "voyage"
+   ],
+   "answer": 0,
+   "why": "Дієслово «подорожувати» — *travel*. *trip* як дієслово означає «спіткнутися»."
+  },
+  {
+   "id": "travel-trip-journey-5",
+   "type": "choice",
+   "q": "Columbus's ___ across the Atlantic lasted more than two months.",
+   "options": [
+    "trip",
+    "travel",
+    "tour",
+    "voyage"
+   ],
+   "answer": 3,
+   "why": "Довга морська подорож — *voyage*."
+  },
+  {
+   "id": "travel-trip-journey-6",
+   "type": "choice",
+   "q": "We took a guided ___ of the castle.",
+   "options": [
+    "trip",
+    "travel",
+    "tour",
+    "voyage"
+   ],
+   "answer": 2,
+   "why": "Екскурсія з гідом — *guided tour*."
+  },
+  {
+   "id": "travel-trip-journey-7",
+   "type": "choice",
+   "q": "Air ___ has become much cheaper in the last twenty years.",
+   "options": [
+    "trip",
+    "travel",
+    "journey",
+    "voyage"
+   ],
+   "answer": 1,
+   "why": "Подорожі як явище — нелічильне *travel*: *air travel*."
+  },
+  {
+   "id": "travel-trip-journey-8",
+   "type": "choice",
+   "q": "Have a safe ___! Call us when you arrive.",
+   "options": [
+    "journey",
+    "travel",
+    "voyager",
+    "travelling"
+   ],
+   "answer": 0,
+   "why": "«Щасливої дороги» — *Have a safe journey* (також *trip*). *a travel* не вживають."
+  },
+  {
+   "id": "travel-trip-journey-9",
+   "type": "fill",
+   "q": "We're going on a day ___ to the mountains on Saturday.",
+   "answer": [
+    "trip"
+   ],
+   "why": "Одноденна поїздка — *day trip*."
+  },
+  {
+   "id": "travel-trip-journey-10",
+   "type": "fill",
+   "q": "She ___ a lot when she was younger.",
+   "answer": [
+    "travelled",
+    "traveled"
+   ],
+   "why": "Дієслово «подорожувала» — *travelled* (AmE *traveled*).",
+   "hint": "(travel)"
+  },
+  {
+   "id": "travel-trip-journey-11",
+   "type": "fill",
+   "q": "The ___ home was long and tiring.",
+   "answer": [
+    "journey",
+    "trip",
+    "drive",
+    "flight"
+   ],
+   "why": "Шлях додому — *journey* (також *trip*, *drive*, *flight*)."
+  },
+  {
+   "id": "travel-trip-journey-12",
+   "type": "fill",
+   "q": "Our class went on a school ___ to the museum.",
+   "answer": [
+    "trip"
+   ],
+   "why": "Шкільна поїздка — *school trip*."
+  },
+  {
+   "id": "travel-trip-journey-13",
+   "type": "fill",
+   "q": "He wrote a book about his ___ in Asia.",
+   "answer": [
+    "travels"
+   ],
+   "why": "Довгі мандри — множина *travels*: *on his travels*.",
+   "hint": "(travel)"
+  },
+  {
+   "id": "travel-trip-journey-14",
+   "type": "order",
+   "words": [
+    "We",
+    "went",
+    "on",
+    "a",
+    "trip",
+    "to",
+    "the",
+    "seaside"
+   ],
+   "answer": [
+    "We went on a trip to the seaside"
+   ],
+   "why": "*go on a trip* — поїхати в поїздку."
+  },
+  {
+   "id": "travel-trip-journey-15",
+   "type": "order",
+   "words": [
+    "My",
+    "journey",
+    "to",
+    "work",
+    "takes",
+    "an",
+    "hour"
+   ],
+   "answer": [
+    "My journey to work takes an hour"
+   ],
+   "why": "*journey* — шлях з дому на роботу."
+  },
+  {
+   "id": "travel-trip-journey-16",
+   "type": "order",
+   "words": [
+    "I",
+    "love",
+    "travelling",
+    "by",
+    "train"
+   ],
+   "answer": [
+    "I love travelling by train"
+   ],
+   "why": "*travel* — дієслово; *love* + *-ing*."
+  }
+ ]
+}

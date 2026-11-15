@@ -33,7 +33,7 @@
    "answer": [
     "taking"
    ],
-   "why": "Після *admit* (визнати) — *-ing*: *He admitted taking the money.*"
+   "why": "Після *admit* (визнати) — *-ing*: *He admitted taking the money* — «зізнався, що взяв гроші». Інфінітив *to take* після *admit* не вживають."
   },
   {
    "id": "gerund-after-verbs-4",
@@ -55,7 +55,7 @@
     "opened"
    ],
    "answer": 2,
-   "why": "Після *mind* — *-ing*: *Would you mind opening the window?*"
+   "why": "Після *mind* — *-ing*: *Would you mind opening the window?* — ввічливе прохання. *to open* і початкова форма після *mind* неможливі."
   },
   {
    "id": "gerund-after-verbs-6",
@@ -77,7 +77,7 @@
     "for reading"
    ],
    "answer": 1,
-   "why": "*be worth* + *-ing* — «варто»: *The book is worth reading.*"
+   "why": "*be worth* + *-ing* — «варто»: *The book is worth reading.* Після *worth* не ставлять ні *to read*, ні *for reading*."
   },
   {
    "id": "gerund-after-verbs-8",
@@ -106,7 +106,7 @@
     "Reads"
    ],
    "answer": 1,
-   "why": "Герундій може бути підметом речення: *Reading books is my hobby.*"
+   "why": "Дія в ролі підмета — gerund: *Reading books is my hobby.* Початкова форма *Read* підметом бути не може, а *Reads* — це присудок."
   },
   {
    "id": "gerund-after-verbs-10",
@@ -142,7 +142,7 @@
    "answer": [
     "reading"
    ],
-   "why": "Після *finish* — *-ing*: *finished reading*."
+   "why": "Після *finish* — *-ing*: *Have you finished reading the report?* Закінчити можна лише те, що вже триває, тому інфінітив тут не вживають."
   },
   {
    "id": "gerund-after-verbs-14",
@@ -199,7 +199,7 @@
     "broke"
    ],
    "answer": 0,
-   "why": "Після *deny* — *-ing*: *He denied breaking the window.*"
+   "why": "Після *deny* (заперечувати) — *-ing*: *He denied breaking the window* — «заперечив, що розбив вікно». *to break* після *deny* не вживають."
   },
   {
    "id": "gerund-after-verbs-19",
@@ -212,7 +212,7 @@
     "worked"
    ],
    "answer": 0,
-   "why": "Після *consider* — *-ing*: *Would you consider working abroad?*"
+   "why": "Після *consider* (обмірковувати) — *-ing*: *Would you consider working abroad?* Інфінітив *to work* можливий лише в іншій схемі (*is considered to be*)."
   },
   {
    "id": "gerund-after-verbs-20",
@@ -228,7 +228,7 @@
    "answer": [
     "I can't stand waiting in queues"
    ],
-   "why": "*can't stand* + *-ing* — «терпіти не можу».",
+   "why": "*can't stand* + *-ing* — «терпіти не можу»: *I can't stand waiting in queues.*",
    "hint": "Терпіти не можу чекати в чергах."
   },
   {
@@ -244,7 +244,7 @@
    "answer": [
     "She gave up eating meat"
    ],
-   "why": "*give up* + *-ing* — «кинути, відмовитися».",
+   "why": "*give up* + *-ing* — «кинути, відмовитися»: *She gave up eating meat.* Після фразових дієслів другу дію називає *-ing*.",
    "hint": "Вона відмовилася від м'яса."
   },
   {
@@ -274,7 +274,7 @@
     "for tidying"
    ],
    "answer": 1,
-   "why": "*spend* + час + *-ing*: *I spent the weekend tidying the garage.*"
+   "why": "*spend* + час + *-ing*: *I spent the whole weekend tidying the garage.* Українське «витратив, щоб прибрати» підказує *to tidy*, але після *spend time* — тільки *-ing*."
   },
   {
    "id": "gerund-after-verbs-24",
@@ -287,7 +287,7 @@
     "shop"
    ],
    "answer": 1,
-   "why": "Дозвілля й спорт: *go* + *-ing*: *go shopping, go swimming*."
+   "why": "Дозвілля й спорт — *go* + *-ing*: *go shopping, go swimming.* *go to shop* означало б «піти до крамниці», а *for shopping* після *go* не кажуть."
   },
   {
    "id": "gerund-after-verbs-25",
@@ -297,6 +297,169 @@
     "preparing"
    ],
    "why": "*be busy* + *-ing*: *She's busy preparing for the exam.*"
+  },
+  {
+   "id": "gerund-after-verbs-26",
+   "type": "choice",
+   "q": "She left the room without ___ a word.",
+   "options": [
+    "say",
+    "to say",
+    "saying",
+    "said"
+   ],
+   "answer": 2,
+   "why": "*without* — прийменник, а після будь-якого прийменника дієслово стоїть у формі *-ing*: *without saying a word* — «не сказавши ні слова». *to say* не підходить: інфінітив після прийменника не вживається."
+  },
+  {
+   "id": "gerund-after-verbs-27",
+   "type": "choice",
+   "q": "He learned to cook by ___ videos online.",
+   "options": [
+    "watch",
+    "to watch",
+    "watched",
+    "watching"
+   ],
+   "answer": 3,
+   "why": "*by* + *-ing* називає спосіб, яким щось зроблено: *by watching videos* — «дивлячись відео». Після прийменника *by* не може стояти ні *to watch*, ні початкова форма."
+  },
+  {
+   "id": "gerund-after-verbs-28",
+   "type": "choice",
+   "q": "Let's cook at home instead of ___ out.",
+   "options": [
+    "eating",
+    "to eat",
+    "eat",
+    "ate"
+   ],
+   "answer": 0,
+   "why": "*instead of* закінчується прийменником *of*, тому далі *-ing*: *instead of eating out*. Українське «замість того щоб їсти» підштовхує до *to eat*, але після прийменника інфінітив неможливий."
+  },
+  {
+   "id": "gerund-after-verbs-29",
+   "type": "choice",
+   "q": "___ a new language takes a lot of time.",
+   "options": [
+    "Learn",
+    "Learning",
+    "Learned",
+    "To learning"
+   ],
+   "answer": 1,
+   "why": "Дія в ролі підмета — це gerund: *Learning a new language takes time.* Початкова форма *Learn* підметом бути не може, а після *to* форма *-ing* тут зайва. Дієслово після gerund-підмета стоїть в однині: *takes*."
+  },
+  {
+   "id": "gerund-after-verbs-30",
+   "type": "choice",
+   "q": "My brother suggested ___ a taxi.",
+   "options": [
+    "to take",
+    "me to take",
+    "taking",
+    "took"
+   ],
+   "answer": 2,
+   "why": "Після *suggest* — *-ing*: *suggested taking a taxi*. Схеми *suggest to do* і *suggest me to do* в англійській немає; з особою кажуть *suggested (that) I take a taxi*."
+  },
+  {
+   "id": "gerund-after-verbs-31",
+   "type": "choice",
+   "q": "I regret ___ harder at school.",
+   "options": [
+    "no studying",
+    "don't study",
+    "to not studying",
+    "not studying"
+   ],
+   "answer": 3,
+   "why": "Заперечення gerund — *not* перед формою *-ing*: *I regret not studying harder* — «шкодую, що не вчився старанніше». *no studying* означало б «жодного навчання», а *don't* після *regret* не ставлять.",
+   "hint": "шкодую, що не вчився"
+  },
+  {
+   "id": "gerund-after-verbs-32",
+   "type": "fill",
+   "q": "She's really good at ___ (draw) animals.",
+   "answer": [
+    "drawing"
+   ],
+   "why": "*good at* закінчується прийменником *at*, тому далі *-ing*: *good at drawing*. Так само *bad at, interested in, tired of* + *-ing*."
+  },
+  {
+   "id": "gerund-after-verbs-33",
+   "type": "fill",
+   "q": "Are you afraid of ___ (fly)?",
+   "answer": [
+    "flying"
+   ],
+   "why": "Після прийменника *of* — *-ing*: *afraid of flying* — «боїтеся літати». Правопис: *fly → flying*, *y* не змінюється."
+  },
+  {
+   "id": "gerund-after-verbs-34",
+   "type": "fill",
+   "q": "He apologised for ___ (be) late.",
+   "answer": [
+    "being"
+   ],
+   "why": "*apologise for* + *-ing*: *apologised for being late* — «вибачився за запізнення». Після прийменника *for* дієслово *be* теж набуває форми *being*."
+  },
+  {
+   "id": "gerund-after-verbs-35",
+   "type": "order",
+   "words": [
+    "Smoking",
+    "is",
+    "bad",
+    "for",
+    "your",
+    "health"
+   ],
+   "answer": [
+    "Smoking is bad for your health"
+   ],
+   "why": "Gerund *Smoking* — підмет речення: «Куріння шкідливе для здоров'я». Після нього дієслово в однині: *is*.",
+   "hint": "Куріння шкідливе для вашого здоров'я."
+  },
+  {
+   "id": "gerund-after-verbs-36",
+   "type": "order",
+   "words": [
+    "They",
+    "prevented",
+    "him",
+    "from",
+    "leaving",
+    "the",
+    "building"
+   ],
+   "answer": [
+    "They prevented him from leaving the building"
+   ],
+   "why": "*prevent* + особа + *from* + *-ing*: *prevented him from leaving* — «не дали йому вийти». Особа стоїть одразу після *prevent*, а *-ing* — після прийменника *from*.",
+   "hint": "Йому не дали вийти з будівлі."
+  },
+  {
+   "id": "gerund-after-verbs-37",
+   "type": "fill",
+   "q": "I gave up ___ (swim) after the injury.",
+   "answer": [
+    "swimming"
+   ],
+   "why": "*give up* + *-ing* — «кинути»: *gave up swimming*. Правопис: у *swim* коротка голосна перед однією приголосною, тому *m* подвоюється — *swimming*."
+  },
+  {
+   "id": "gerund-after-verbs-38",
+   "type": "choice",
+   "q": "Many residents object to ___ higher parking fees.",
+   "options": [
+    "pay",
+    "paying",
+    "be paid",
+    "have paid"
+   ],
+   "answer": 1,
+   "why": "У *object to* слово *to* — прийменник, а не частка інфінітива, тому далі *-ing*: *object to paying*. Перевірка: після нього можна поставити іменник (*object to the plan*). Тому *pay* тут помилка."
   }
  ]
 }

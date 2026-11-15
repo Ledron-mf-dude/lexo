@@ -127,13 +127,14 @@
   {
    "id": "clean-wash-11",
    "type": "fill",
-   "q": "I need to ___ my shoes. They're really dirty.",
+   "q": "I need to ___ my leather shoes before the interview.",
    "answer": [
     "clean",
     "polish",
-    "brush"
+    "brush",
+    "shine"
    ],
-   "why": "Взуття чистимо, а не миємо: *clean my shoes* (також *polish*, *brush*)."
+   "why": "Шкіряне взуття чистимо, а не миємо водою: *clean my shoes* (також *polish*, *brush*, *shine*)."
   },
   {
    "id": "clean-wash-12",
@@ -149,9 +150,102 @@
     "kitchen"
    ],
    "answer": [
-    "I washed my shirt and cleaned the kitchen"
+    "I washed my shirt and cleaned the kitchen",
+    "I cleaned the kitchen and washed my shirt"
    ],
-   "why": "Сорочку перуть водою — *washed*; кухню прибирають — *cleaned*."
+   "why": "Сорочку перуть водою — *washed*; кухню прибирають — *cleaned*. Частини можна поміняти місцями, але не дієслова."
+  },
+  {
+   "id": "clean-wash-13",
+   "type": "choice",
+   "q": "Your toys and books are all over the floor. Please ___ your room before Grandma arrives.",
+   "options": [
+    "wash up",
+    "tidy",
+    "rinse",
+    "dry-clean"
+   ],
+   "answer": 1,
+   "why": "Скласти розкидані речі на місця — *tidy your room*. *wash up* — мити посуд (BrE); *rinse* — споліскувати водою; *dry-clean* — про одяг у хімчистці."
+  },
+  {
+   "id": "clean-wash-14",
+   "type": "choice",
+   "q": "You cooked, so I'll do the ___. Where do you keep the sponge for the plates?",
+   "options": [
+    "wash up",
+    "dry-cleaning",
+    "washing-up",
+    "brushing"
+   ],
+   "answer": 2,
+   "why": "Британське «мити посуд» — *do the washing-up*. Після *the* потрібен іменник, тому дієслово *wash up* не підходить; *dry-cleaning* — хімчистка одягу; *brushing* — чищення щіткою."
+  },
+  {
+   "id": "clean-wash-15",
+   "type": "choice",
+   "q": "I've got a huge pile of dirty clothes, so I need to do the ___ this weekend.",
+   "options": [
+    "washing-up",
+    "dishes",
+    "dusting",
+    "laundry"
+   ],
+   "answer": 3,
+   "why": "Прати одяг — *do the laundry* (у британській також *do the washing*). *washing-up* і *dishes* — про посуд; *dusting* — витирання пилу."
+  },
+  {
+   "id": "clean-wash-16",
+   "type": "fill",
+   "q": "The label on this wool suit says \"Dry-___ only\".",
+   "answer": [
+    "clean"
+   ],
+   "why": "Хімчистка — *dry-clean*: одяг чистять без води, тому *clean*, а не *wash*."
+  },
+  {
+   "id": "clean-wash-17",
+   "type": "fill",
+   "q": "I ___ my teeth after every meal.",
+   "answer": [
+    "brush",
+    "clean"
+   ],
+   "why": "Зуби — *brush my teeth* (у британській також *clean my teeth*). *wash* про зуби не кажуть."
+  },
+  {
+   "id": "clean-wash-18",
+   "type": "order",
+   "words": [
+    "She",
+    "washes",
+    "her",
+    "hair",
+    "every",
+    "other",
+    "day"
+   ],
+   "answer": [
+    "She washes her hair every other day",
+    "Every other day she washes her hair"
+   ],
+   "why": "Волосся миють водою — *wash her hair*; *every other day* — «через день», наприкінці або на початку."
+  },
+  {
+   "id": "clean-wash-19",
+   "type": "order",
+   "words": [
+    "Have",
+    "you",
+    "cleaned",
+    "the",
+    "bathroom",
+    "yet"
+   ],
+   "answer": [
+    "Have you cleaned the bathroom yet"
+   ],
+   "why": "Прибирати приміщення — *clean*; *yet* у питанні стоїть наприкінці."
   }
  ]
 }

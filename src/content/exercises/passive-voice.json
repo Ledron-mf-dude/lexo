@@ -115,7 +115,7 @@
   {
    "id": "passive-voice-10",
    "type": "choice",
-   "q": "The window ___ by someone last night.",
+   "q": "The window ___ by a falling branch last night.",
    "options": [
     "broke",
     "was broken",
@@ -123,7 +123,7 @@
     "has broken"
    ],
    "answer": 1,
-   "why": "*last night* — Past Simple Passive: *was broken by someone*."
+   "why": "*last night* — завершена подія в минулому, а вікно не діяло само — Past Simple Passive: *was broken by a falling branch*. *broke* і *has broken* — актив (з *by* не поєднуються); *is broken* — теперішній час."
   },
   {
    "id": "passive-voice-11",
@@ -179,11 +179,11 @@
    "options": [
     "is grown",
     "is grow",
-    "is growing",
+    "is grew",
     "has grown by"
    ],
    "answer": 0,
-   "why": "Каву вирощують (хто — неважливо) — пасив: *Coffee is grown in Brazil.*"
+   "why": "Каву вирощують (хто — неважливо) — пасив Present Simple: *Coffee is grown in Brazil.* Після *is* потрібна третя форма *grown*, а не *grow* чи *grew*; *has grown by* — актив із зайвим *by*."
   },
   {
    "id": "passive-voice-17",
@@ -339,6 +339,145 @@
     "been"
    ],
    "why": "Модальне про минуле в пасиві: *should have been sent*."
+  },
+  {
+   "id": "passive-voice-29",
+   "type": "choice",
+   "q": "A new shopping centre ___ here next year.",
+   "options": [
+    "is going to build",
+    "is going be built",
+    "is going to be built",
+    "going to be built"
+   ],
+   "answer": 2,
+   "why": "Пасив із *be going to*: *is going to* + *be* + V3 — *is going to be built*. *is going to build* — актив: центр сам нічого не будує; у *is going be built* бракує *to*, а в *going to be built* — *is*."
+  },
+  {
+   "id": "passive-voice-30",
+   "type": "fill",
+   "q": "Where ___ you born?",
+   "answer": [
+    "were"
+   ],
+   "why": "*be born* — пасив, і завжди в минулому часі: *Where were you born?* З *you* — *were*; *are you born* чи *did you born* не кажуть."
+  },
+  {
+   "id": "passive-voice-31",
+   "type": "choice",
+   "q": "This ring is made ___ gold.",
+   "options": [
+    "by",
+    "of",
+    "at",
+    "for"
+   ],
+   "answer": 1,
+   "why": "Матеріал, який видно в готовій речі, — *made of*: *made of gold*. *by* вводить виконавця (*made by a jeweller*); *at* і *for* матеріал не називають."
+  },
+  {
+   "id": "passive-voice-32",
+   "type": "order",
+   "words": [
+    "The",
+    "room",
+    "has",
+    "not",
+    "been",
+    "cleaned",
+    "yet"
+   ],
+   "answer": [
+    "The room has not been cleaned yet"
+   ],
+   "why": "Заперечення в пасиві Present Perfect: *has* + *not* + *been* + V3. *not* стоїть після першого допоміжного, *yet* — у кінці.",
+   "hint": "Кімнату ще не прибрали."
+  },
+  {
+   "id": "passive-voice-33",
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "shown",
+    "the",
+    "way",
+    "to",
+    "the",
+    "station"
+   ],
+   "answer": [
+    "We were shown the way to the station"
+   ],
+   "why": "У дієслова *show* два додатки, і підметом пасиву природно стає людина: *We were shown the way.*",
+   "hint": "Нам показали дорогу до вокзалу."
+  },
+  {
+   "id": "passive-voice-34",
+   "type": "fill",
+   "q": "I ___ (bear) in a small town near Odesa.",
+   "answer": [
+    "was born"
+   ],
+   "why": "«Народитися» — *be born*, пасив у Past Simple: *I was born*. Не *I born* (бракує *be*) і не *I am born* (подія в минулому)."
+  },
+  {
+   "id": "passive-voice-35",
+   "type": "choice",
+   "q": "The email ___ yet. I'll do it after lunch.",
+   "options": [
+    "hasn't sent",
+    "isn't sending",
+    "wasn't being sent",
+    "hasn't been sent"
+   ],
+   "answer": 3,
+   "why": "*yet* — Present Perfect; лист не надсилає сам себе, тому пасив: *hasn't been sent*. *hasn't sent* — актив без додатка; *isn't sending* — теж актив; *wasn't being sent* — процес у минулому, що не поєднується з *yet*."
+  },
+  {
+   "id": "passive-voice-36",
+   "type": "choice",
+   "q": "\"Hamlet\" ___ by Shakespeare around 1600.",
+   "options": [
+    "was written",
+    "wrote",
+    "has been written",
+    "is wrote"
+   ],
+   "answer": 0,
+   "why": "Завершена дія в минулому (*around 1600*) + виконавець через *by* — Past Simple Passive: *was written*. *wrote* — актив: п'єса не писала; *has been written* не вживають із минулою датою; *is wrote* — не V3."
+  },
+  {
+   "id": "passive-voice-37",
+   "type": "order",
+   "words": [
+    "The",
+    "form",
+    "must",
+    "be",
+    "signed",
+    "by",
+    "a",
+    "parent"
+   ],
+   "answer": [
+    "The form must be signed by a parent"
+   ],
+   "why": "Пасив після модального: *must* + *be* + V3, виконавець — через *by*: *must be signed by a parent*.",
+   "hint": "Форму має підписати хтось із батьків."
+  },
+  {
+   "id": "passive-voice-38",
+   "type": "choice",
+   "q": "Two players ___ hurt in yesterday's match.",
+   "options": [
+    "did",
+    "have",
+    "got",
+    "been"
+   ],
+   "answer": 2,
+   "why": "Розмовний пасив про несподівану неприємність — *get* + V3: *got hurt*. *did hurt* — актив («завдали болю»); *have hurt* — теж актив і не пасує до *yesterday*; *been hurt* без *were* / *have* — неповна форма."
   }
  ]
 }

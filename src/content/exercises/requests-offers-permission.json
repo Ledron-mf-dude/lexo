@@ -1,0 +1,460 @@
+{
+ "questions": [
+  {
+   "id": "requests-offers-permission-1",
+   "type": "choice",
+   "q": "___ you pass me the salt, please?",
+   "options": [
+    "Could",
+    "May",
+    "Shall",
+    "Do"
+   ],
+   "answer": 0,
+   "why": "Просимо іншу людину щось зробити — *Could you…?* *May* і *Shall* з *you* у проханнях не вживають (*may* — лише про власний дозвіл, *shall* — з *I / we*); *Do you pass…?* питає про звичку, а не просить."
+  },
+  {
+   "id": "requests-offers-permission-2",
+   "type": "choice",
+   "q": "Those bags look heavy. ___ I carry one for you?",
+   "options": [
+    "Will",
+    "Shall",
+    "Do",
+    "Would"
+   ],
+   "answer": 1,
+   "why": "Пропонуємо допомогу — *Shall I…?*: *Shall I carry one for you?* *Will I…?* питало б про майбутнє, *Do I…?* — про звичку, *Would I…?* — про уявну ситуацію."
+  },
+  {
+   "id": "requests-offers-permission-3",
+   "type": "choice",
+   "q": "Would you mind ___ the music down a little?",
+   "options": [
+    "to turn",
+    "turn",
+    "turning",
+    "turned"
+   ],
+   "answer": 2,
+   "why": "Після *Would you mind* — форма з *-ing*: *Would you mind turning the music down?* Інфінітив (*to turn*, *turn*) після *mind* не вживається."
+  },
+  {
+   "id": "requests-offers-permission-4",
+   "type": "choice",
+   "q": "Do you mind if I open the window? — ___ It is really stuffy in here.",
+   "options": [
+    "Yes, I do.",
+    "No, you may not.",
+    "Yes, please.",
+    "No, not at all."
+   ],
+   "answer": 3,
+   "why": "*mind* означає «заперечувати», тому згода — *No, not at all* («ні, не проти»). Друге речення показує, що людина згодна; *Yes, I do* означало б «так, я проти», а *Yes, please* — це відповідь на пропозицію, не на *Do you mind…?*"
+  },
+  {
+   "id": "requests-offers-permission-5",
+   "type": "choice",
+   "q": "It is a lovely evening. ___ we eat outside?",
+   "options": [
+    "Shall",
+    "Will",
+    "Do",
+    "May"
+   ],
+   "answer": 0,
+   "why": "Пропонуємо зробити щось разом — *Shall we…?*: *Shall we eat outside?* *Will we…?* і *Do we…?* лише питають про факт; *May we…?* просило б дозволу, а тут — пропозиція.",
+   "hint": "Повечеряємо надворі?"
+  },
+  {
+   "id": "requests-offers-permission-6",
+   "type": "choice",
+   "q": "Could I use your phone for a minute? — Yes, of course you ___.",
+   "options": [
+    "could",
+    "can",
+    "would",
+    "shall"
+   ],
+   "answer": 1,
+   "why": "Дозвіл дають словом *can* (офіційно — *may*), навіть якщо спитали з *could*: *Yes, of course you can.* *could* у відповіді звучало б як «могли б (за певної умови)»."
+  },
+  {
+   "id": "requests-offers-permission-7",
+   "type": "choice",
+   "q": "Wait, that box is too heavy for you. ___ it.",
+   "options": [
+    "I carry",
+    "I am carry",
+    "I'll carry",
+    "I carrying"
+   ],
+   "answer": 2,
+   "why": "Рішення допомогти, ухвалене в момент мовлення, — *I'll* + дієслово: *I'll carry it.* Теперішній час (*I carry*) так не вживають."
+  },
+  {
+   "id": "requests-offers-permission-8",
+   "type": "choice",
+   "q": "Excuse me, ___ I see your boarding pass, please? (офіційно, працівник аеропорту)",
+   "options": [
+    "do",
+    "will",
+    "shall",
+    "may"
+   ],
+   "answer": 3,
+   "why": "Офіційне прохання про дозвіл — *May I…?*: *May I see your boarding pass?* *Shall I…?* було б пропозицією допомоги, а *Do I / Will I…?* дозволу не просять."
+  },
+  {
+   "id": "requests-offers-permission-9",
+   "type": "choice",
+   "q": "How about ___ a taxi? It is too far to walk.",
+   "options": [
+    "taking",
+    "to take",
+    "take",
+    "we taking"
+   ],
+   "answer": 0,
+   "why": "Після *How about* — форма з *-ing*: *How about taking a taxi?* Інфінітив тут не вживається."
+  },
+  {
+   "id": "requests-offers-permission-10",
+   "type": "choice",
+   "q": "Would you like me ___ the window?",
+   "options": [
+    "close",
+    "to close",
+    "closing",
+    "that I close"
+   ],
+   "answer": 1,
+   "why": "Пропозиція допомоги: *Would you like me to* + дієслово: *Would you like me to close the window?* Без *that* і без *-ing*."
+  },
+  {
+   "id": "requests-offers-permission-11",
+   "type": "choice",
+   "q": "Would you mind if I ___ the heating on? I am freezing.",
+   "options": [
+    "to turn",
+    "turning",
+    "turned",
+    "will turn"
+   ],
+   "answer": 2,
+   "why": "Після *Would you mind if I* — минулий час (хоча мова про теперішнє): *Would you mind if I turned the heating on?* Форма з *-ing* означала б, що вмикати має співрозмовник, і стояла б без *if I*."
+  },
+  {
+   "id": "requests-offers-permission-12",
+   "type": "choice",
+   "q": "Shall I make you a sandwich? — ___",
+   "options": [
+    "Yes, you shall.",
+    "No, not at all.",
+    "Yes, I do.",
+    "Yes, please. That would be great."
+   ],
+   "answer": 3,
+   "why": "Пропозицію приймають словами *Yes, please* / *That would be great*. *Yes, you shall* так не кажуть; *Yes, I do* — відповідь на *Do you…?*; *No, not at all* — на *Do you mind…?*"
+  },
+  {
+   "id": "requests-offers-permission-13",
+   "type": "choice",
+   "q": "Can you lend me your car tonight? — ___ I need it myself.",
+   "options": [
+    "I'm afraid I can't.",
+    "Yes, of course.",
+    "No, not at all.",
+    "No, I don't mind."
+   ],
+   "answer": 0,
+   "why": "Ввічлива відмова — *I'm afraid I can't* + причина. Друге речення показує, що це відмова; *Yes, of course* — згода; *No, not at all* і *No, I don't mind* — згода на *Do you mind…?*"
+  },
+  {
+   "id": "requests-offers-permission-14",
+   "type": "choice",
+   "q": "Let's ___ a break. We have been working for three hours.",
+   "options": [
+    "to have",
+    "have",
+    "having",
+    "will have"
+   ],
+   "answer": 1,
+   "why": "Після *Let's* — дієслово без *to*: *Let's have a break.*"
+  },
+  {
+   "id": "requests-offers-permission-15",
+   "type": "choice",
+   "q": "Why ___ we invite Olena too? She loves board games.",
+   "options": [
+    "aren't",
+    "not",
+    "don't",
+    "shan't"
+   ],
+   "answer": 2,
+   "why": "*Why don't we…?* — пропозиція зробити щось разом: *Why don't we invite Olena too?*"
+  },
+  {
+   "id": "requests-offers-permission-16",
+   "type": "choice",
+   "q": "You are talking to your manager. Which request is the most polite?",
+   "options": [
+    "Sign this.",
+    "Can you sign this?",
+    "Will you sign this?",
+    "Would you mind signing this, please?"
+   ],
+   "answer": 3,
+   "why": "Що довша й непряміша фраза, то вона ввічливіша: *Would you mind signing this, please?* Наказовий спосіб звучить як наказ, *Can you* — надто по-свійськи, *Will you* — майже як вказівка."
+  },
+  {
+   "id": "requests-offers-permission-17",
+   "type": "choice",
+   "q": "Is it OK if I ___ a friend to the party?",
+   "options": [
+    "bring",
+    "will bring",
+    "bringing",
+    "to bring"
+   ],
+   "answer": 0,
+   "why": "Після *Is it OK if I* — теперішній час: *Is it OK if I bring a friend?* Після *if* тут не вживають *will*."
+  },
+  {
+   "id": "requests-offers-permission-18",
+   "type": "fill",
+   "q": "___ you mind waiting here for a moment?",
+   "answer": [
+    "Would",
+    "Do"
+   ],
+   "why": "Дуже ввічливе прохання: *Would you mind waiting here?* Можливе й *Do you mind waiting?*"
+  },
+  {
+   "id": "requests-offers-permission-19",
+   "type": "fill",
+   "q": "Would you mind ___ (help) me with these boxes?",
+   "answer": [
+    "helping"
+   ],
+   "why": "Після *Would you mind* — форма з *-ing*: *Would you mind helping me?*"
+  },
+  {
+   "id": "requests-offers-permission-20",
+   "type": "fill",
+   "q": "___ we go for a coffee after the lesson? — Good idea!",
+   "answer": [
+    "Shall",
+    "Should",
+    "Can",
+    "Could"
+   ],
+   "why": "Пропозиція зробити разом — *Shall we…?*: *Shall we go for a coffee?* Можна сказати й *Should / Can / Could we…?*",
+   "hint": "Пропозиція (з we)"
+  },
+  {
+   "id": "requests-offers-permission-21",
+   "type": "fill",
+   "q": "Do you mind if I ___ (sit) here?",
+   "answer": [
+    "sit"
+   ],
+   "why": "Після *Do you mind if I* — теперішній час: *Do you mind if I sit here?*"
+  },
+  {
+   "id": "requests-offers-permission-22",
+   "type": "fill",
+   "q": "The phone is ringing. — OK, ___ answer it. (I)",
+   "answer": [
+    "I'll",
+    "I will"
+   ],
+   "why": "Рішення в момент мовлення, пропозиція зробити самому — *I'll*: *I'll answer it.*"
+  },
+  {
+   "id": "requests-offers-permission-23",
+   "type": "fill",
+   "q": "Let ___ help you with your coat. (I)",
+   "answer": [
+    "me"
+   ],
+   "why": "*Let me* + дієслово без *to* — пропозиція допомоги: *Let me help you with your coat.*"
+  },
+  {
+   "id": "requests-offers-permission-24",
+   "type": "fill",
+   "q": "What about ___ (go) to the lake on Sunday?",
+   "answer": [
+    "going"
+   ],
+   "why": "Після *What about / How about* — форма з *-ing*: *What about going to the lake?*"
+  },
+  {
+   "id": "requests-offers-permission-25",
+   "type": "fill",
+   "q": "Would you like me ___ (book) the tickets?",
+   "answer": [
+    "to book"
+   ],
+   "why": "*Would you like me to* + дієслово — пропозиція допомоги: *Would you like me to book the tickets?*"
+  },
+  {
+   "id": "requests-offers-permission-26",
+   "type": "fill",
+   "q": "Could I ___ a glass of water, please?",
+   "answer": [
+    "have",
+    "get"
+   ],
+   "why": "Просимо якусь річ: *Could I have a glass of water, please?*",
+   "hint": "Попросити річ: Could I … ?"
+  },
+  {
+   "id": "requests-offers-permission-27",
+   "type": "fill",
+   "q": "Do you mind if I smoke here? — I am sorry, but I would rather you ___ (not).",
+   "answer": [
+    "didn't",
+    "did not"
+   ],
+   "why": "Ввічлива незгода: *I'd rather you didn't* — «краще не треба». Після *would rather you* — минулий час."
+  },
+  {
+   "id": "requests-offers-permission-28",
+   "type": "fill",
+   "q": "Where ___ we meet — at the station or at the café?",
+   "answer": [
+    "shall",
+    "should",
+    "can",
+    "could"
+   ],
+   "why": "Просимо пропозиції: *Where shall we meet?* Так само можливі *should / can / could*.",
+   "hint": "Пропозиція (з we)"
+  },
+  {
+   "id": "requests-offers-permission-29",
+   "type": "order",
+   "words": [
+    "Could",
+    "you",
+    "speak",
+    "more",
+    "slowly",
+    "please"
+   ],
+   "answer": [
+    "Could you speak more slowly please",
+    "Could you please speak more slowly",
+    "Please could you speak more slowly"
+   ],
+   "why": "Ввічливе прохання: *Could you* + дієслово без *to*. *Please* — наприкінці, перед дієсловом або на початку.",
+   "hint": "Чи могли б ви говорити повільніше?"
+  },
+  {
+   "id": "requests-offers-permission-30",
+   "type": "order",
+   "words": [
+    "Shall",
+    "I",
+    "open",
+    "the",
+    "window"
+   ],
+   "answer": [
+    "Shall I open the window"
+   ],
+   "why": "Пропозиція допомоги: *Shall I* + дієслово: *Shall I open the window?*",
+   "hint": "Відчинити вікно?"
+  },
+  {
+   "id": "requests-offers-permission-31",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "mind",
+    "closing",
+    "the",
+    "door"
+   ],
+   "answer": [
+    "Would you mind closing the door"
+   ],
+   "why": "*Would you mind* + *-ing*: *Would you mind closing the door?*",
+   "hint": "Ви не могли б зачинити двері?"
+  },
+  {
+   "id": "requests-offers-permission-32",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "mind",
+    "if",
+    "I",
+    "sit",
+    "here"
+   ],
+   "answer": [
+    "Do you mind if I sit here"
+   ],
+   "why": "*Do you mind if I* + теперішній час: *Do you mind if I sit here?*",
+   "hint": "Ви не проти, якщо я тут сяду?"
+  },
+  {
+   "id": "requests-offers-permission-33",
+   "type": "order",
+   "words": [
+    "Can",
+    "I",
+    "have",
+    "the",
+    "bill",
+    "please"
+   ],
+   "answer": [
+    "Can I have the bill please",
+    "Please can I have the bill"
+   ],
+   "why": "Просимо річ: *Can I have…, please?*",
+   "hint": "Можна рахунок, будь ласка?"
+  },
+  {
+   "id": "requests-offers-permission-34",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "like",
+    "me",
+    "to",
+    "drive"
+   ],
+   "answer": [
+    "Would you like me to drive"
+   ],
+   "why": "Пропозиція допомоги: *Would you like me to* + дієслово: *Would you like me to drive?*",
+   "hint": "Хочеш, я поведу?"
+  },
+  {
+   "id": "requests-offers-permission-35",
+   "type": "order",
+   "words": [
+    "Why",
+    "don't",
+    "we",
+    "go",
+    "by",
+    "train"
+   ],
+   "answer": [
+    "Why don't we go by train"
+   ],
+   "why": "*Why don't we* + дієслово — пропозиція зробити разом: *Why don't we go by train?*",
+   "hint": "Чому б нам не поїхати потягом?"
+  }
+ ]
+}

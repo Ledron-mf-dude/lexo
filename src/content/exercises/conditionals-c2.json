@@ -81,7 +81,7 @@
   {
    "id": "conditionals-c2-7",
    "type": "choice",
-   "q": "If she said that, she ___ wrong.",
+   "q": "I wasn't there, but if she really said that yesterday, she ___ wrong.",
    "options": [
     "was",
     "would be",
@@ -174,7 +174,9 @@
    "q": "If you were at the meeting, you ___ already know about the changes.",
    "answer": [
     "will",
-    "must"
+    "'ll",
+    "must",
+    "should"
    ],
    "why": "Реальна умова про минуле + висновок про теперішнє: *you will already know* (також *must*)."
   },
@@ -185,7 +187,7 @@
    "answer": [
     "ever"
    ],
-   "why": "*rarely, if ever* — майже ніколи."
+   "why": "*if ever* — «якщо взагалі колись»: вставка після *rarely / seldom / hardly*, яка ще посилює «рідко». Не *if never*: заперечення вже є в *rarely*."
   },
   {
    "id": "conditionals-c2-16",
@@ -196,7 +198,7 @@
     "or",
     "or else"
    ],
-   "why": "«Інакше» — *otherwise / or (else)*."
+   "why": "«Бо інакше» — *otherwise*, *or* чи *or else*: усі три вводять наслідок того, що буде, якщо не поквапитися. *unless* сюди не підходить — воно приєднує умову, а не наслідок."
   },
   {
    "id": "conditionals-c2-17",
@@ -215,7 +217,7 @@
     "But for the rain we would have won",
     "But for the rain, we would have won"
    ],
-   "why": "*But for* + іменник — «якби не»."
+   "why": "*But for* + іменник = «якби не»: *But for the rain* = *If it hadn’t been for the rain*. Далі — *would have* + третя форма, бо йдеться про минуле."
   },
   {
    "id": "conditionals-c2-18",
@@ -232,7 +234,181 @@
     "If anything he works too hard",
     "If anything, he works too hard"
    ],
-   "why": "*If anything* — скоріше навпаки."
+   "why": "*If anything* — «якщо вже на те пішло, то радше навпаки»: стоїть на початку речення і виправляє попереднє твердження."
+  },
+  {
+   "id": "conditionals-c2-19",
+   "type": "choice",
+   "q": "If you ___ just sign here, I'll get your room key.",
+   "options": [
+    "did",
+    "would",
+    "were",
+    "had"
+   ],
+   "answer": 1,
+   "why": "*If you would* + дієслово — ввічливе прохання (= «будьте ласкаві»), а не умова, тому *would* після *if* тут можливе. *did / were / had* не утворюють прохання з *sign*."
+  },
+  {
+   "id": "conditionals-c2-20",
+   "type": "choice",
+   "q": "If it ___ make you feel better, I'll call them and apologise.",
+   "options": [
+    "would have",
+    "were to",
+    "will",
+    "had"
+   ],
+   "answer": 2,
+   "why": "*If + will* можливе, коли *if*-частина називає не умову, а **результат** дії з головної частини: «якщо від цього тобі полегшає». *would have* і *had* вимагають третьої форми; *were to make* не поєднується з реальним *I'll call*."
+  },
+  {
+   "id": "conditionals-c2-21",
+   "type": "choice",
+   "q": "If you ___ to see Clara at the conference, give her my regards.",
+   "options": [
+    "will happen",
+    "would happen",
+    "are happened",
+    "happen"
+   ],
+   "answer": 3,
+   "why": "*If you happen to* + дієслово — «якщо раптом, випадково»: робить умову менш імовірною, але час звичайний — Present Simple. *will / would* після *if* в умові не ставимо; *happen* не вживається в пасиві."
+  },
+  {
+   "id": "conditionals-c2-22",
+   "type": "choice",
+   "q": "Call the helpline if ___ — someone is there round the clock.",
+   "options": [
+    "necessarily",
+    "it necessary",
+    "necessary",
+    "be necessary"
+   ],
+   "answer": 2,
+   "why": "Скорочена умова: *if necessary* = *if it is necessary*. Підмет і *be* випускаємо разом: *if necessary, if possible, if in doubt*. *it necessary* без *is* — неповне; *necessarily* — прислівник."
+  },
+  {
+   "id": "conditionals-c2-23",
+   "type": "choice",
+   "q": "___ of fire, do not use the lifts.",
+   "options": [
+    "If",
+    "In the event",
+    "Should",
+    "Provided"
+   ],
+   "answer": 1,
+   "why": "*In the event of* + іменник — формальне «у разі»: *In the event of fire*. *If / Should / Provided* вводять речення з підметом і дієсловом, а не *of* + іменник."
+  },
+  {
+   "id": "conditionals-c2-24",
+   "type": "choice",
+   "q": "The match will go ahead ___ it rains or not.",
+   "options": [
+    "even",
+    "if only",
+    "unless",
+    "whether"
+   ],
+   "answer": 3,
+   "why": "*whether … or not* — «незалежно від того, чи»: обидва варіанти дають той самий результат. *even* без *if* не є сполучником; *unless* і *if only* не поєднуються з *or not*."
+  },
+  {
+   "id": "conditionals-c2-25",
+   "type": "choice",
+   "q": "___ it was pouring with rain, they finished the hike.",
+   "options": [
+    "Even if",
+    "Even though",
+    "If only",
+    "Even"
+   ],
+   "answer": 1,
+   "why": "*even though* — «хоча»: дощ справді йшов, це факт. *even if* — про умову, яка може й не справдитися («навіть якщо»); *if only* — жаль; *even* сам не з’єднує речення."
+  },
+  {
+   "id": "conditionals-c2-26",
+   "type": "choice",
+   "q": "If it rained on Sundays, we ___ at home and played cards. That was our childhood routine.",
+   "options": [
+    "would have stayed",
+    "had stayed",
+    "stayed",
+    "will stay"
+   ],
+   "answer": 2,
+   "why": "Реальна умова про минулу звичку: *if* = «щоразу, коли», в обох частинах Past Simple (*rained … stayed … played*). *would have stayed* — нереальне минуле (третій тип), а це справді відбувалося."
+  },
+  {
+   "id": "conditionals-c2-27",
+   "type": "fill",
+   "q": "If ___ doubt, ask a member of staff.",
+   "answer": [
+    "in"
+   ],
+   "why": "Скорочена умова *if in doubt* = *if you are in doubt* — «якщо сумніваєтеся». Так само: *if necessary, if possible, if so*."
+  },
+  {
+   "id": "conditionals-c2-28",
+   "type": "fill",
+   "q": "___ for the seat belt, she would have been seriously injured.",
+   "answer": [
+    "But"
+   ],
+   "why": "*But for* + іменник = *If it had not been for* — «якби не»: *But for the seat belt…* Після нього стоїть іменник, а не речення.",
+   "hint": "(одне слово)"
+  },
+  {
+   "id": "conditionals-c2-29",
+   "type": "fill",
+   "q": "Give me a hand with these boxes ___ I'll buy you lunch.",
+   "answer": [
+    "and"
+   ],
+   "why": "Наказ + *and* = позитивна умова: «допоможи — і я пригощу обідом» (= *If you give me a hand, I'll…*). *or* означало б погрозу: «бо інакше»."
+  },
+  {
+   "id": "conditionals-c2-30",
+   "type": "order",
+   "words": [
+    "Were",
+    "the",
+    "bridge",
+    "to",
+    "collapse,",
+    "the",
+    "village",
+    "would",
+    "be",
+    "cut",
+    "off"
+   ],
+   "answer": [
+    "Were the bridge to collapse the village would be cut off",
+    "Were the bridge to collapse, the village would be cut off",
+    "The village would be cut off were the bridge to collapse"
+   ],
+   "why": "*Were + підмет + to + V* — інверсія замість *If the bridge were to collapse*: малоймовірна уявна подія, у головній частині *would*."
+  },
+  {
+   "id": "conditionals-c2-31",
+   "type": "order",
+   "words": [
+    "She",
+    "rarely,",
+    "if",
+    "ever,",
+    "takes",
+    "a",
+    "day",
+    "off"
+   ],
+   "answer": [
+    "She rarely if ever takes a day off",
+    "She rarely, if ever, takes a day off"
+   ],
+   "why": "*if ever* — «якщо взагалі колись»: вставка після *rarely / seldom*, виділяється комами."
   }
  ]
 }

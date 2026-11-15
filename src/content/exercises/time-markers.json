@@ -312,6 +312,158 @@
     "will be flying"
    ],
    "why": "*This time tomorrow* — процес у майбутньому, Future Continuous: *will be flying*."
+  },
+  {
+   "id": "time-markers-26",
+   "type": "choice",
+   "q": "I'll see you ___.",
+   "options": [
+    "on next Friday",
+    "next Friday",
+    "in next Friday",
+    "at next Friday"
+   ],
+   "answer": 1,
+   "why": "Перед *next* (а також *last, this, every*) прийменник не ставимо: *I'll see you next Friday.* Без *next* було б *on Friday*."
+  },
+  {
+   "id": "time-markers-27",
+   "type": "fill",
+   "q": "We have lived in this house ___ ten years.",
+   "answer": [
+    "for"
+   ],
+   "why": "*ten years* — тривалість, тому *for*: *for ten years*. *since* вимагає точки відліку: *since 2015*.",
+   "hint": "(for / since)"
+  },
+  {
+   "id": "time-markers-28",
+   "type": "fill",
+   "q": "She has worked here ___ 2019.",
+   "answer": [
+    "since"
+   ],
+   "why": "*2019* — момент, з якого почалася дія, тому *since*: *since 2019*. *for* стоїть перед тривалістю: *for five years*.",
+   "hint": "(for / since)"
+  },
+  {
+   "id": "time-markers-29",
+   "type": "choice",
+   "q": "I haven't spoken to him ___.",
+   "options": [
+    "yet",
+    "already",
+    "ago",
+    "just"
+   ],
+   "answer": 0,
+   "why": "*yet* («ще») стоїть у кінці заперечення чи питання в Present Perfect: *I haven't spoken to him yet.* *already* вживається у ствердженнях, *ago* потребує проміжку часу й Past Simple, а *just* стоїть перед третьою формою."
+  },
+  {
+   "id": "time-markers-30",
+   "type": "choice",
+   "q": "Choose the correct sentence.",
+   "options": [
+    "I've finished just.",
+    "I've just finished.",
+    "Just I've finished.",
+    "I just have finished."
+   ],
+   "answer": 1,
+   "why": "*just* (як і *already, ever, never*) у Present Perfect стоїть між *have* і третьою формою: *I've just finished.*"
+  },
+  {
+   "id": "time-markers-31",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "not",
+    "eaten",
+    "anything",
+    "yet"
+   ],
+   "answer": [
+    "I have not eaten anything yet"
+   ],
+   "why": "*yet* стоїть у самому кінці заперечного речення: *I have not eaten anything yet.*",
+   "hint": "Я ще нічого не їв."
+  },
+  {
+   "id": "time-markers-32",
+   "type": "choice",
+   "q": "My birthday is ___ June.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "to"
+   ],
+   "answer": 2,
+   "why": "З місяцями, роками й порами року — *in*: *in June, in 2020, in summer*. *on* — з днями й датами (*on Monday, on 5 June*), *at* — з годинами (*at six*)."
+  },
+  {
+   "id": "time-markers-33",
+   "type": "choice",
+   "q": "She called me ___ morning. (сьогодні вранці)",
+   "options": [
+    "in this",
+    "on this",
+    "at this",
+    "this"
+   ],
+   "answer": 3,
+   "why": "Перед *this* прийменник не потрібен: *this morning, this week, this year*. Порівняйте: *in the morning* (уранці взагалі), але *this morning* (сьогодні вранці)."
+  },
+  {
+   "id": "time-markers-34",
+   "type": "fill",
+   "q": "I ___ (see) that film three times so far.",
+   "answer": [
+    "have seen",
+    "'ve seen"
+   ],
+   "why": "*so far* («досі, на цей момент») — маркер Present Perfect: період ще не закінчився. *I have seen that film three times so far.*"
+  },
+  {
+   "id": "time-markers-35",
+   "type": "choice",
+   "q": "I ___ to the gym twice last week.",
+   "options": [
+    "went",
+    "have been",
+    "go",
+    "am going"
+   ],
+   "answer": 0,
+   "why": "*last week* — завершений минулий період, тому Past Simple: *I went to the gym twice last week.* Present Perfect не вживають із названим минулим часом, хоч *twice* і може з ним поєднуватися в інших реченнях (*I've been there twice*)."
+  },
+  {
+   "id": "time-markers-36",
+   "type": "order",
+   "words": [
+    "We",
+    "usually",
+    "have",
+    "dinner",
+    "at",
+    "seven"
+   ],
+   "answer": [
+    "We usually have dinner at seven"
+   ],
+   "why": "Прислівник частоти *usually* стоїть перед основним дієсловом, а час (*at seven*) — у кінці: *We usually have dinner at seven.*",
+   "hint": "Ми зазвичай вечеряємо о сьомій."
+  },
+  {
+   "id": "time-markers-37",
+   "type": "fill",
+   "q": "Listen! Somebody ___ (sing) in the street.",
+   "answer": [
+    "is singing",
+    "'s singing"
+   ],
+   "why": "*Listen!* привертає увагу до того, що відбувається цієї миті, — Present Continuous: *Somebody is singing.* *somebody* — однина, тому *is*."
   }
  ]
 }

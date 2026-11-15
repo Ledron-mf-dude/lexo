@@ -24,20 +24,25 @@ tags: [less, fewer, least, fewest, less than, fewer than, менше, лічил
 
 Гроші, відстань, час, вага як одна величина — **less than**: *It costs **less than** £20.* / *We live **less than** five miles from the sea.* / *in **less than** an hour*. Тут ідеться не про окремі фунти чи милі, а про суму.
 
+## Less + прикметник чи прислівник
+
+«Менш» перед прикметником або прислівником — тільки *less*: ***less** expensive*, ***less** often*, ***less** crowded*. *Fewer* тут не буває.
+
 ## У розмові
 
 У розмові *less* часто чують і з множиною (*less cars*), але в письмі, на іспитах і в офіційному мовленні — *fewer cars*. Навпаки, *fewer* з нелічильними (*fewer water*) — помилка завжди.
 
 ## The least / the fewest
 
-***the fewest** mistakes* (лічильні), ***the least** effort* (нелічильне).
+Ряди форм: *few – fewer – the fewest* і *little – less – the least*. ***the fewest** mistakes* (лічильні), ***the least** effort* (нелічильне).
 
 ## Як вибрати
 
 1. Іменник у множині, речі можна порахувати — *fewer*.
 2. Нелічильний іменник — *less*.
 3. Сума грошей, відстань, час як одна величина — *less than*.
-4. Найменше: *the fewest* + множина, *the least* + нелічильне.
+4. «Менш» перед прикметником чи прислівником — *less*.
+5. Найменше: *the fewest* + множина, *the least* + нелічильне.
 
 ## Пастки перекладу
 
@@ -51,3 +56,5 @@ tags: [less, fewer, least, fewest, less than, fewer than, менше, лічил
 - ✗ *She has fewer patience than her sister.* → ✓ *She has **less** patience than her sister.*
 - ✗ *Which team made the less mistakes?* → ✓ *Which team made the **fewest** mistakes?*
 - ✗ *I need fewer information, not more.* → ✓ *I need **less** information, not more.*
+- ✗ *He did the fewest work of all of us.* → ✓ *He did the **least** work of all of us.*
+- ✗ *This phone is fewer expensive than that one.* → ✓ *This phone is **less** expensive than that one.*

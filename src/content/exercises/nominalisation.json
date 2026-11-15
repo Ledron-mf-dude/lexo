@@ -251,6 +251,121 @@
     "The development of new drugs takes years"
    ],
    "why": "*They develop new drugs* → *The development of new drugs*."
+  },
+  {
+   "id": "nominalisation-20",
+   "type": "choice",
+   "q": "Scientists have made great ___ in cancer research.",
+   "options": [
+    "progresses",
+    "progress",
+    "a progress",
+    "progressing"
+   ],
+   "answer": 1,
+   "why": "*progress* — нелічильне: *make great progress*, без *a* і без *-s*."
+  },
+  {
+   "id": "nominalisation-21",
+   "type": "choice",
+   "q": "The ___ of the new stadium took four years.",
+   "options": [
+    "building",
+    "built",
+    "build",
+    "builded"
+   ],
+   "answer": 0,
+   "why": "*the* + *-ing* + *of* — процес: *the building of the stadium*."
+  },
+  {
+   "id": "nominalisation-22",
+   "type": "choice",
+   "q": "Everyone understands the ___ of a good night's sleep.",
+   "options": [
+    "important",
+    "importantly",
+    "import",
+    "importance"
+   ],
+   "answer": 3,
+   "why": "Після *the* — іменник від *important*: *importance*."
+  },
+  {
+   "id": "nominalisation-23",
+   "type": "choice",
+   "q": "There is growing ___ of the risks of smoking.",
+   "options": [
+    "aware",
+    "awarely",
+    "awareness",
+    "awaring"
+   ],
+   "answer": 2,
+   "why": "Після *growing* — іменник: *awareness of*."
+  },
+  {
+   "id": "nominalisation-24",
+   "type": "choice",
+   "q": "Prices rose by 20%. This ___ led to protests across the country.",
+   "options": [
+    "rising up",
+    "rise",
+    "risen",
+    "rose"
+   ],
+   "answer": 1,
+   "why": "Номіналізація підхоплює попереднє речення: *This rise…*"
+  },
+  {
+   "id": "nominalisation-25",
+   "type": "choice",
+   "q": "Recent ___ shows that the method works.",
+   "options": [
+    "research",
+    "researches",
+    "a research",
+    "researching"
+   ],
+   "answer": 0,
+   "why": "*research* — нелічильне, з однинним *shows*."
+  },
+  {
+   "id": "nominalisation-26",
+   "type": "fill",
+   "q": "Many people have difficulty ___ finding a job.",
+   "answer": [
+    "in"
+   ],
+   "why": "*difficulty in* + *-ing*.",
+   "hint": "(прийменник)"
+  },
+  {
+   "id": "nominalisation-27",
+   "type": "fill",
+   "q": "The ___ (reliable) of the data is not in question.",
+   "answer": [
+    "reliability"
+   ],
+   "why": "Іменник від *reliable* — *reliability*."
+  },
+  {
+   "id": "nominalisation-28",
+   "type": "order",
+   "words": [
+    "The",
+    "importance",
+    "of",
+    "the",
+    "results",
+    "is",
+    "clear"
+   ],
+   "answer": [
+    "The importance of the results is clear"
+   ],
+   "why": "*important* → *the importance of*.",
+   "hint": "Важливість результатів очевидна."
   }
  ]
 }

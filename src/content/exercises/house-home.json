@@ -1,0 +1,206 @@
+{
+ "questions": [
+  {
+   "id": "house-home-1",
+   "type": "choice",
+   "q": "It's late. Let's go ___.",
+   "options": [
+    "to home",
+    "at home",
+    "home",
+    "to the house"
+   ],
+   "answer": 2,
+   "why": "З дієсловами руху *home* без прийменника — *go home*."
+  },
+  {
+   "id": "house-home-2",
+   "type": "choice",
+   "q": "They've just bought a ___ with three bedrooms and a garden.",
+   "options": [
+    "housework",
+    "house",
+    "homes",
+    "housing"
+   ],
+   "answer": 1,
+   "why": "Будівля з кімнатами й садом — *house*. *homes* — множина, а перед словом стоїть *a*; *housing* — нелічильне «житло»; *housework* — хатня робота."
+  },
+  {
+   "id": "house-home-3",
+   "type": "choice",
+   "q": "I'm sorry, Dad isn't ___ at the moment.",
+   "options": [
+    "at home",
+    "in home",
+    "to home",
+    "on home"
+   ],
+   "answer": 0,
+   "why": "«Вдома» — *at home*."
+  },
+  {
+   "id": "house-home-4",
+   "type": "choice",
+   "q": "What time do you usually get ___ from work?",
+   "options": [
+    "to home",
+    "at home",
+    "in home",
+    "home"
+   ],
+   "answer": 3,
+   "why": "*get home* — без прийменника."
+  },
+  {
+   "id": "house-home-5",
+   "type": "choice",
+   "q": "Please, make yourself at ___.",
+   "options": [
+    "house",
+    "the home",
+    "home",
+    "a house"
+   ],
+   "answer": 2,
+   "why": "Сталий вираз *make yourself at home*."
+  },
+  {
+   "id": "house-home-6",
+   "type": "choice",
+   "q": "We spent the evening at ___ — her parents were away.",
+   "options": [
+    "Olena",
+    "Olena's",
+    "Olena home",
+    "Olena's at"
+   ],
+   "answer": 1,
+   "why": "У когось удома — *at somebody's*."
+  },
+  {
+   "id": "house-home-7",
+   "type": "choice",
+   "q": "Their ___ is always full of books and music.",
+   "options": [
+    "home",
+    "house of",
+    "housing",
+    "homes"
+   ],
+   "answer": 0,
+   "why": "Затишне житло, атмосфера — *home*."
+  },
+  {
+   "id": "house-home-8",
+   "type": "choice",
+   "q": "The storm damaged several ___ in our street.",
+   "options": [
+    "homes of",
+    "housing",
+    "home",
+    "houses"
+   ],
+   "answer": 3,
+   "why": "Будівлі — *houses*. *home* в однині не узгоджується з *several*."
+  },
+  {
+   "id": "house-home-9",
+   "type": "fill",
+   "q": "I walked ___ because the buses had stopped.",
+   "answer": [
+    "home"
+   ],
+   "why": "*walk home* — без прийменника."
+  },
+  {
+   "id": "house-home-10",
+   "type": "fill",
+   "q": "Are you staying ___ home tonight?",
+   "answer": [
+    "at"
+   ],
+   "why": "«Вдома» — *at home* (AmE також *stay home*)."
+  },
+  {
+   "id": "house-home-11",
+   "type": "fill",
+   "q": "We live in a small ___ in the city centre. (квартира, BrE)",
+   "answer": [
+    "flat"
+   ],
+   "why": "Квартира в BrE — *flat*.",
+   "hint": "(квартира)"
+  },
+  {
+   "id": "house-home-12",
+   "type": "fill",
+   "q": "After ten years abroad, Kyiv still feels like ___ to me.",
+   "answer": [
+    "home"
+   ],
+   "why": "Рідне місце — *home*."
+  },
+  {
+   "id": "house-home-13",
+   "type": "fill",
+   "q": "Can you drive me ___ after the party?",
+   "answer": [
+    "home"
+   ],
+   "why": "*drive somebody home* — без прийменника."
+  },
+  {
+   "id": "house-home-14",
+   "type": "order",
+   "words": [
+    "I",
+    "usually",
+    "go",
+    "home",
+    "at",
+    "six"
+   ],
+   "answer": [
+    "I usually go home at six"
+   ],
+   "why": "*go home* — без *to*."
+  },
+  {
+   "id": "house-home-15",
+   "type": "order",
+   "words": [
+    "They",
+    "live",
+    "in",
+    "an",
+    "old",
+    "house",
+    "near",
+    "the",
+    "river"
+   ],
+   "answer": [
+    "They live in an old house near the river"
+   ],
+   "why": "Будівля — *house*."
+  },
+  {
+   "id": "house-home-16",
+   "type": "order",
+   "words": [
+    "She",
+    "works",
+    "from",
+    "home",
+    "on",
+    "Fridays"
+   ],
+   "answer": [
+    "She works from home on Fridays",
+    "On Fridays she works from home"
+   ],
+   "why": "*work from home* — працювати вдома."
+  }
+ ]
+}

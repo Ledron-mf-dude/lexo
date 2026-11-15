@@ -1,0 +1,406 @@
+{
+ "questions": [
+  {
+   "id": "present-simple-1",
+   "type": "choice",
+   "q": "My brother ___ in a bank.",
+   "options": [
+    "work",
+    "works",
+    "working",
+    "is work"
+   ],
+   "answer": 1,
+   "why": "*My brother* = *he*, а з he / she / it у Present Simple дієслово має закінчення *-s*: *My brother works in a bank.* *is work* поєднує *be* з початковою формою — такої конструкції немає."
+  },
+  {
+   "id": "present-simple-2",
+   "type": "choice",
+   "q": "I ___ coffee. I prefer tea.",
+   "options": [
+    "doesn't drink",
+    "not drink",
+    "don't drink",
+    "am not drink"
+   ],
+   "answer": 2,
+   "why": "Заперечення в Present Simple з *I* — *don't* + початкова форма: *I don't drink coffee.* *doesn't* — лише для he / she / it, а саме *not* без допоміжного дієслова не вживається."
+  },
+  {
+   "id": "present-simple-3",
+   "type": "choice",
+   "q": "___ your parents live in Kyiv?",
+   "options": [
+    "Does",
+    "Are",
+    "Is",
+    "Do"
+   ],
+   "answer": 3,
+   "why": "*your parents* = *they*, тому питання починаємо з *Do*: *Do your parents live in Kyiv?* *Does* — для однієї людини (he / she / it). *Are* не підходить, бо після нього стояло б *living*, а не *live*."
+  },
+  {
+   "id": "present-simple-4",
+   "type": "choice",
+   "q": "She ___ like spicy food.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "answer": 0,
+   "why": "З *she* заперечення — *doesn't* + початкова форма: *She doesn't like spicy food.* *like* — дієслово, а не прикметник, тому *isn't* тут неможливе."
+  },
+  {
+   "id": "present-simple-5",
+   "type": "choice",
+   "q": "\"Do you play the guitar?\" — \"Yes, I ___.\"",
+   "options": [
+    "play",
+    "am",
+    "do",
+    "does"
+   ],
+   "answer": 2,
+   "why": "Коротка відповідь повторює допоміжне дієслово з питання: *Do you…?* → *Yes, I do.* Основне дієслово (*play*) не повторюємо, а *does* — для he / she / it."
+  },
+  {
+   "id": "present-simple-6",
+   "type": "choice",
+   "q": "\"Does he speak German?\" — \"No, he ___.\"",
+   "options": [
+    "don't",
+    "doesn't",
+    "isn't",
+    "not speak"
+   ],
+   "answer": 1,
+   "why": "Питання з *Does* — відповідь теж із *does*: *No, he doesn't.* *isn't* підійшло б лише до питання з *Is* (*Is he German?*)."
+  },
+  {
+   "id": "present-simple-7",
+   "type": "choice",
+   "q": "Where ___ she work?",
+   "options": [
+    "do",
+    "is",
+    "does",
+    "are"
+   ],
+   "answer": 2,
+   "why": "Питання з питальним словом: *Where* + *does* + підмет + початкова форма: *Where does she work?* З *she* — *does*; *is* вимагало б *working*."
+  },
+  {
+   "id": "present-simple-8",
+   "type": "choice",
+   "q": "My dad ___ TV after dinner every evening.",
+   "options": [
+    "watch",
+    "watchs",
+    "watching",
+    "watches"
+   ],
+   "answer": 3,
+   "why": "*My dad* = *he*, тож потрібне закінчення. Після *-ch* (а також *-s, -sh, -x, -o*) додаємо *-es*: *watch → watches*."
+  },
+  {
+   "id": "present-simple-9",
+   "type": "choice",
+   "q": "The baby ___ a lot at night.",
+   "options": [
+    "crys",
+    "cries",
+    "cry",
+    "cryes"
+   ],
+   "answer": 1,
+   "why": "*The baby* — однина (he / she / it). *cry* закінчується на приголосну + *y*, тому *y* змінюється на *-ies*: *cries*."
+  },
+  {
+   "id": "present-simple-10",
+   "type": "choice",
+   "q": "She ___ to work by bus.",
+   "options": [
+    "goes",
+    "gos",
+    "go",
+    "going"
+   ],
+   "answer": 0,
+   "why": "Після *-o* додаємо *-es*: *go → goes*. З *she* початкова форма *go* неможлива, а *going* потребує *is*."
+  },
+  {
+   "id": "present-simple-11",
+   "type": "choice",
+   "q": "Who ___ in that big house?",
+   "options": [
+    "lives",
+    "do live",
+    "does lives",
+    "living"
+   ],
+   "answer": 0,
+   "why": "Питання до підмета (хто це робить?) будується без *do / does*, а дієслово стоїть із *-s*: *Who lives in that big house?*"
+  },
+  {
+   "id": "present-simple-12",
+   "type": "choice",
+   "q": "We ___ football on Saturdays.",
+   "options": [
+    "plays",
+    "play",
+    "are play",
+    "playing"
+   ],
+   "answer": 1,
+   "why": "З *we* — початкова форма без *-s*: *We play football on Saturdays.* *on Saturdays* означає регулярну дію, тому Present Simple."
+  },
+  {
+   "id": "present-simple-13",
+   "type": "choice",
+   "q": "He ___ breakfast at home.",
+   "options": [
+    "has never",
+    "never have",
+    "doesn't never have",
+    "never has"
+   ],
+   "answer": 3,
+   "why": "*never* стоїть перед основним дієсловом, а з *he* це *has*: *He never has breakfast at home.* *never* уже заперечне, тому *doesn't* не потрібне."
+  },
+  {
+   "id": "present-simple-14",
+   "type": "choice",
+   "q": "What time ___ the shop ___?",
+   "options": [
+    "do / open",
+    "does / opens",
+    "does / open",
+    "is / open"
+   ],
+   "answer": 2,
+   "why": "*the shop* = *it*, тому *does*, а після *does* — початкова форма без *-s*: *What time does the shop open?* Закінчення буває в реченні лише один раз."
+  },
+  {
+   "id": "present-simple-15",
+   "type": "choice",
+   "q": "Anna ___ two children.",
+   "options": [
+    "has",
+    "have",
+    "haves",
+    "is have"
+   ],
+   "answer": 0,
+   "why": "*have* з he / she / it має особливу форму *has*: *Anna has two children.* Форми *haves* не існує."
+  },
+  {
+   "id": "present-simple-16",
+   "type": "choice",
+   "q": "I ___ in a shop.",
+   "options": [
+    "am work",
+    "work",
+    "works",
+    "working"
+   ],
+   "answer": 1,
+   "why": "З *I* — початкова форма: *I work in a shop.* Не додавайте *am*: *be* і звичайне дієслово в Present Simple не поєднуються."
+  },
+  {
+   "id": "present-simple-17",
+   "type": "fill",
+   "q": "He ___ (study) English at school.",
+   "answer": [
+    "studies"
+   ],
+   "why": "*He* потребує закінчення; *study* закінчується на приголосну + *y*, тому *-ies*: *He studies English.*"
+  },
+  {
+   "id": "present-simple-18",
+   "type": "fill",
+   "q": "My mum ___ (teach) history.",
+   "answer": [
+    "teaches"
+   ],
+   "why": "*My mum* = *she*; після *-ch* додаємо *-es*: *teach → teaches*."
+  },
+  {
+   "id": "present-simple-19",
+   "type": "fill",
+   "q": "We ___ (not / live) in a big city.",
+   "answer": [
+    "don't live",
+    "do not live"
+   ],
+   "why": "Заперечення з *we* — *don't* + початкова форма: *We don't live in a big city.*"
+  },
+  {
+   "id": "present-simple-20",
+   "type": "fill",
+   "q": "___ you like pizza?",
+   "answer": [
+    "Do"
+   ],
+   "why": "Питання в Present Simple з *you* починаємо з *Do*: *Do you like pizza?* Не *Are you like* — *like* тут дієслово."
+  },
+  {
+   "id": "present-simple-21",
+   "type": "fill",
+   "q": "It ___ (not / rain) much here in summer.",
+   "answer": [
+    "doesn't rain",
+    "does not rain"
+   ],
+   "why": "Загальний факт про клімат — Present Simple; з *it* заперечення — *doesn't* + початкова форма: *It doesn't rain much here.*"
+  },
+  {
+   "id": "present-simple-22",
+   "type": "fill",
+   "q": "How much ___ this bag cost?",
+   "answer": [
+    "does"
+   ],
+   "why": "*this bag* = *it*, тому *does*: *How much does this bag cost?* Після *does* дієслово *cost* без *-s*."
+  },
+  {
+   "id": "present-simple-23",
+   "type": "fill",
+   "q": "My friends ___ (play) basketball every Friday.",
+   "answer": [
+    "play"
+   ],
+   "why": "*My friends* = *they*, тому без *-s*: *My friends play basketball every Friday.*"
+  },
+  {
+   "id": "present-simple-24",
+   "type": "fill",
+   "q": "\"Do they work here?\" — \"No, they ___.\"",
+   "answer": [
+    "don't",
+    "do not"
+   ],
+   "why": "Коротка заперечна відповідь повторює *do*: *No, they don't.*"
+  },
+  {
+   "id": "present-simple-25",
+   "type": "fill",
+   "q": "The lesson ___ (start) at nine o'clock.",
+   "answer": [
+    "starts"
+   ],
+   "why": "Розклад — Present Simple; *the lesson* = *it*, тому з *-s*: *The lesson starts at nine o'clock.*"
+  },
+  {
+   "id": "present-simple-26",
+   "type": "fill",
+   "q": "She ___ (have) a shower every morning.",
+   "answer": [
+    "has"
+   ],
+   "why": "Звичка (*every morning*) — Present Simple, а *have* з *she* — *has*: *She has a shower every morning.*"
+  },
+  {
+   "id": "present-simple-27",
+   "type": "order",
+   "words": [
+    "I",
+    "do",
+    "not",
+    "eat",
+    "meat"
+   ],
+   "answer": [
+    "I do not eat meat"
+   ],
+   "why": "Заперечення: підмет + *do not* + початкова форма: *I do not eat meat* (*I don't eat meat*).",
+   "hint": "Я не їм м'яса."
+  },
+  {
+   "id": "present-simple-28",
+   "type": "order",
+   "words": [
+    "Does",
+    "your",
+    "sister",
+    "speak",
+    "English"
+   ],
+   "answer": [
+    "Does your sister speak English"
+   ],
+   "why": "Питання: *Does* + підмет + початкова форма: *Does your sister speak English?* Після *does* — *speak* без *-s*.",
+   "hint": "Твоя сестра розмовляє англійською?"
+  },
+  {
+   "id": "present-simple-29",
+   "type": "order",
+   "words": [
+    "She",
+    "always",
+    "gets",
+    "up",
+    "at",
+    "six"
+   ],
+   "answer": [
+    "She always gets up at six"
+   ],
+   "why": "Прислівник частоти *always* стоїть перед основним дієсловом: *She always gets up at six.*",
+   "hint": "Вона завжди встає о шостій."
+  },
+  {
+   "id": "present-simple-30",
+   "type": "order",
+   "words": [
+    "Where",
+    "do",
+    "your",
+    "parents",
+    "live"
+   ],
+   "answer": [
+    "Where do your parents live"
+   ],
+   "why": "Питальне слово стоїть першим, далі *do* + підмет + дієслово: *Where do your parents live?*",
+   "hint": "Де живуть твої батьки?"
+  },
+  {
+   "id": "present-simple-31",
+   "type": "order",
+   "words": [
+    "We",
+    "go",
+    "to",
+    "the",
+    "gym",
+    "twice",
+    "a",
+    "week"
+   ],
+   "answer": [
+    "We go to the gym twice a week",
+    "Twice a week we go to the gym"
+   ],
+   "why": "Вираз частоти *twice a week* стоїть у кінці речення (рідше на початку): *We go to the gym twice a week.*",
+   "hint": "Ми ходимо до спортзалу двічі на тиждень."
+  },
+  {
+   "id": "present-simple-32",
+   "type": "order",
+   "words": [
+    "What",
+    "does",
+    "this",
+    "word",
+    "mean"
+   ],
+   "answer": [
+    "What does this word mean"
+   ],
+   "why": "Порядок слів у питанні: *What* + *does* + підмет + початкова форма: *What does this word mean?* Не *What means this word?*",
+   "hint": "Що означає це слово?"
+  }
+ ]
+}

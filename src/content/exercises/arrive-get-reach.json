@@ -122,7 +122,8 @@
     "arrive",
     "come"
    ],
-   "why": "З *home* без прийменника — *get home* (також *arrive*, *come*)."
+   "why": "З *home* прийменника немає — *get home* (також *arrive home*, *come home*). *get to home* — помилка.",
+   "hint": "(дістатися)"
   },
   {
    "id": "arrive-get-reach-11",
@@ -147,9 +148,118 @@
     "midnight"
    ],
    "answer": [
-    "We got to the hotel at midnight"
+    "We got to the hotel at midnight",
+    "At midnight we got to the hotel"
    ],
-   "why": "*get to* + місце — розмовне «дісталися»."
+   "why": "*get to* + місце — розмовне «дісталися». Обставину часу *at midnight* можна поставити й на початок."
+  },
+  {
+   "id": "arrive-get-reach-13",
+   "type": "choice",
+   "q": "I tried to call you all day, but I couldn't ___ you.",
+   "options": [
+    "arrive",
+    "get to",
+    "arrive at",
+    "reach"
+   ],
+   "answer": 3,
+   "why": "«Додзвонитися, зв'язатися з кимось» — *reach someone*, без прийменника. *arrive*, *arrive at* і *get to* — про прибуття в місце, а не про зв'язок."
+  },
+  {
+   "id": "arrive-get-reach-14",
+   "type": "choice",
+   "q": "When we ___ the border, it was already dark.",
+   "options": [
+    "reached",
+    "arrived",
+    "reached to",
+    "got"
+   ],
+   "answer": 0,
+   "why": "*reach* + місце без прийменника: *reached the border*. *arrived the border* — бракує *at*; *reached to* — зайве *to*; *got the border* — бракує *to*."
+  },
+  {
+   "id": "arrive-get-reach-15",
+   "type": "choice",
+   "q": "Their flight arrives ___ Canada on Monday morning.",
+   "options": [
+    "at",
+    "to",
+    "in",
+    "on"
+   ],
+   "answer": 2,
+   "why": "Країна — *arrive in*. *at* — для будівлі, станції, події; *arrive to* — завжди помилка; *on* не вживають із країною."
+  },
+  {
+   "id": "arrive-get-reach-16",
+   "type": "choice",
+   "q": "Text me as soon as you get ___.",
+   "options": [
+    "to here",
+    "here",
+    "at here",
+    "to there"
+   ],
+   "answer": 1,
+   "why": "З *here* і *there* прийменника немає: *get here*. *to here*, *at here*, *to there* після *get* — помилки."
+  },
+  {
+   "id": "arrive-get-reach-17",
+   "type": "fill",
+   "q": "The guests started to arrive ___ the wedding at four.",
+   "answer": [
+    "at"
+   ],
+   "why": "Подія — *arrive at the wedding*. *arrive to* — помилка, *in* — для міст і країн."
+  },
+  {
+   "id": "arrive-get-reach-18",
+   "type": "fill",
+   "q": "After months of talks, the two sides finally ___ a decision.",
+   "answer": [
+    "reached"
+   ],
+   "hint": "(дійти рішення — одне слово, минулий час)",
+   "why": "«Дійти рішення» — *reach a decision*, без прийменника: *reached*. Можливе й *arrived at a decision*, але в пропуск іде одне слово; *made a decision* — «ухвалили рішення», інше значення."
+  },
+  {
+   "id": "arrive-get-reach-19",
+   "type": "order",
+   "words": [
+    "what",
+    "time",
+    "did",
+    "you",
+    "arrive",
+    "at",
+    "the",
+    "airport"
+   ],
+   "answer": [
+    "What time did you arrive at the airport"
+   ],
+   "why": "Аеропорт — конкретне місце, тому *arrive at the airport*."
+  },
+  {
+   "id": "arrive-get-reach-20",
+   "type": "order",
+   "words": [
+    "it",
+    "took",
+    "us",
+    "three",
+    "days",
+    "to",
+    "reach",
+    "the",
+    "coast"
+   ],
+   "answer": [
+    "It took us three days to reach the coast"
+   ],
+   "why": "*reach* — без прийменника: *reach the coast*. Конструкція *It took us … to* + дієслово."
   }
  ]
 }

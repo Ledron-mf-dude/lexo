@@ -20,7 +20,11 @@ tags: [arrive, arrive in, arrive at, get to, reach, get home, arrive home, пр�
 
 ## Reach
 
-**reach** — без прийменника, часто про ціль, якої досягти важко: *We finally **reached** the top of the mountain.* / *The train **reaches** Lviv at 8.* Також *reach an agreement, reach a decision*.
+**reach** — без прийменника, часто про ціль, якої досягти важко: *We finally **reached** the top of the mountain.* / *The train **reaches** Lviv at 8.* Також *reach an agreement, reach a decision*. І ще одне значення — «зв'язатися, додзвонитися»: *I couldn't **reach** you all day.*
+
+## Без місця
+
+*arrive* і *get* можуть стояти й без місця: *When did you **arrive**?* / *What time did you **get in**?* (*get in* — розмовне «приїхати, прибути», про людей і транспорт: *The train **gets in** at 8.*). *reach* без додатка не вживають: ~~*When did you reach?*~~
 
 ## Home, here, there
 
@@ -46,3 +50,5 @@ tags: [arrive, arrive in, arrive at, get to, reach, get home, arrive home, пр�
 - ✗ *What time did you get to home yesterday?* → ✓ *What time did you **get home** yesterday?*
 - ✗ *They finally reached to the village after a long walk.* → ✓ *They finally **reached** the village after a long walk.*
 - ✗ *Our flight arrived in the airport two hours late.* → ✓ *Our flight arrived **at** the airport two hours late.*
+- ✗ *We reached at the station just in time.* → ✓ *We **reached** the station just in time.* / *We arrived **at** the station just in time.*
+- ✗ *I arrived to home after midnight.* → ✓ *I **arrived home** after midnight.*

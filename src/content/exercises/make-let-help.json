@@ -1,0 +1,471 @@
+{
+ "questions": [
+  {
+   "id": "make-let-help-1",
+   "type": "choice",
+   "q": "The teacher made us ___ the essay again.",
+   "options": [
+    "to write",
+    "writing",
+    "write",
+    "wrote"
+   ],
+   "answer": 2,
+   "why": "Після *make* + об'єкт стоїть дієслово без *to*: *made us write*. *To write* було б правильно після *force* або в пасиві (*we were made to write*), але не після активного *make*."
+  },
+  {
+   "id": "make-let-help-2",
+   "type": "choice",
+   "q": "My parents never let me ___ up late on school nights.",
+   "options": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "answer": 0,
+   "why": "*Let* + об'єкт + дієслово без *to*: *let me stay up*. З *to* вживається формальніше *allow*: *allowed me to stay up*."
+  },
+  {
+   "id": "make-let-help-3",
+   "type": "choice",
+   "q": "At the airport we were made ___ all our bags.",
+   "options": [
+    "open",
+    "opening",
+    "opened",
+    "to open"
+   ],
+   "answer": 3,
+   "why": "У пасиві після *make* з'являється *to*: *we were made to open our bags*. В активі було б без *to*: *They made us open our bags.*"
+  },
+  {
+   "id": "make-let-help-4",
+   "type": "choice",
+   "q": "Only family members were ___ to see the patient.",
+   "options": [
+    "let",
+    "allowed",
+    "allow",
+    "letting"
+   ],
+   "answer": 1,
+   "why": "*Let* не має пасиву, його замінює *be allowed to*: *were allowed to see the patient*. *Were let to see* — помилка."
+  },
+  {
+   "id": "make-let-help-5",
+   "type": "choice",
+   "q": "After three phone calls I finally got my landlord ___ the heating.",
+   "options": [
+    "fix",
+    "fixing",
+    "to fix",
+    "fixes"
+   ],
+   "answer": 2,
+   "why": "*Get* + людина + *to* + дієслово — домогтися, вмовити: *got my landlord to fix the heating*. Це єдине дієслово групи, де *to* обов'язкове; без *to* було б *had my landlord fix*."
+  },
+  {
+   "id": "make-let-help-6",
+   "type": "choice",
+   "q": "I'll have my assistant ___ you the details this afternoon.",
+   "options": [
+    "to email",
+    "email",
+    "emails",
+    "emailed"
+   ],
+   "answer": 1,
+   "why": "*Have* + людина + дієслово без *to* — доручити: *have my assistant email you*. З *to* це було б *get my assistant to email*."
+  },
+  {
+   "id": "make-let-help-7",
+   "type": "choice",
+   "q": "Can you help me ___ this sofa into the other room?",
+   "options": [
+    "moving",
+    "moved",
+    "to moving",
+    "move"
+   ],
+   "answer": 3,
+   "why": "Після *help* + об'єкт — дієслово без *to* або з *to*: *help me move* / *help me to move*. Форма *-ing* після *help* неможлива."
+  },
+  {
+   "id": "make-let-help-8",
+   "type": "choice",
+   "q": "The customs officer ___ us open every suitcase.",
+   "options": [
+    "made",
+    "forced",
+    "got",
+    "allowed"
+   ],
+   "answer": 0,
+   "why": "Після пропуску стоїть *us open* без *to*, а так будується лише *make*: *made us open*. *Forced*, *got* і *allowed* вимагають *to*: *forced us to open*."
+  },
+  {
+   "id": "make-let-help-9",
+   "type": "choice",
+   "q": "The storm ___ us to cancel the boat trip.",
+   "options": [
+    "made",
+    "let",
+    "forced",
+    "had"
+   ],
+   "answer": 2,
+   "why": "Після пропуску — *us to cancel* з *to*, тож потрібне *force*: *forced us to cancel*. *Make*, *let* і *have* беруть дієслово без *to*."
+  },
+  {
+   "id": "make-let-help-10",
+   "type": "choice",
+   "q": "My dad is very generous — he ___ me borrow his car whenever I need it.",
+   "options": [
+    "allows",
+    "lets",
+    "gets",
+    "permits"
+   ],
+   "answer": 1,
+   "why": "*Me borrow* без *to* можливе лише після *let*: *lets me borrow*. *Allows*, *permits* і *gets* вимагають *to*: *allows me to borrow*."
+  },
+  {
+   "id": "make-let-help-11",
+   "type": "choice",
+   "q": "The good news made her ___.",
+   "options": [
+    "happily",
+    "to be happy",
+    "being happy",
+    "happy"
+   ],
+   "answer": 3,
+   "why": "*Make* + об'єкт + прикметник — викликати стан: *made her happy*. Дієслово *be* тут зайве, а прислівник *happily* описував би дію, а не стан людини."
+  },
+  {
+   "id": "make-let-help-12",
+   "type": "choice",
+   "q": "Children ___ to swim here without an adult.",
+   "options": [
+    "aren't allowed",
+    "aren't let",
+    "don't let",
+    "don't allow"
+   ],
+   "answer": 0,
+   "why": "Дітям не дозволено — пасив: *aren't allowed to swim*. *Let* у пасиві не вживають, а активні *don't let* / *don't allow* означали б, що не дозволяють самі діти."
+  },
+  {
+   "id": "make-let-help-13",
+   "type": "choice",
+   "q": "Whatever I tried, I couldn't ___ my son to eat vegetables.",
+   "options": [
+    "make",
+    "let",
+    "have",
+    "get"
+   ],
+   "answer": 3,
+   "why": "Після пропуску — *my son to eat* з *to*, а з *to* будується *get*: *get my son to eat* — «домогтися, щоб їв». *Make*, *let* і *have* беруть дієслово без *to*."
+  },
+  {
+   "id": "make-let-help-14",
+   "type": "choice",
+   "q": "Don't worry about the dishes — ___ me do them.",
+   "options": [
+    "let",
+    "allow",
+    "get",
+    "permit"
+   ],
+   "answer": 0,
+   "why": "*Let me do* — «дозволь, я зроблю»: *let* + об'єкт + дієслово без *to*. *Allow*, *permit* і *get* вимагали б *to do*."
+  },
+  {
+   "id": "make-let-help-15",
+   "type": "choice",
+   "q": "Nobody asked for my opinion. I ___ the papers.",
+   "options": [
+    "was made sign",
+    "made to sign",
+    "was made to sign",
+    "was let sign"
+   ],
+   "answer": 2,
+   "why": "«Мене змусили підписати» — пасив *make* з *to*: *I was made to sign*. Без *to* (*was made sign*) пасив неможливий, а в *made to sign* бракує *was*."
+  },
+  {
+   "id": "make-let-help-16",
+   "type": "choice",
+   "q": "Could you help me ___ my maths homework?",
+   "options": [
+    "to",
+    "with",
+    "for",
+    "at"
+   ],
+   "answer": 1,
+   "why": "Перед іменником після *help* стоїть *with*: *help me with my homework*. *To* потрібне перед дієсловом: *help me to do my homework*."
+  },
+  {
+   "id": "make-let-help-17",
+   "type": "choice",
+   "q": "The coach had the players ___ ten laps before breakfast.",
+   "options": [
+    "to run",
+    "running to",
+    "run",
+    "ran"
+   ],
+   "answer": 2,
+   "why": "*Have* + людина + дієслово без *to* — дати розпорядження: *had the players run ten laps*. *To run* вживалося б після *got* або *told*."
+  },
+  {
+   "id": "make-let-help-18",
+   "type": "choice",
+   "q": "The joke was so silly that I couldn't help ___.",
+   "options": [
+    "to laugh",
+    "laughing",
+    "laugh",
+    "laughed"
+   ],
+   "answer": 1,
+   "why": "*Can't help* + *-ing* — «не можу втриматися»: *couldn't help laughing*. Це окремий вираз, а не «допомогти», тому тут саме *-ing*, а не інфінітив."
+  },
+  {
+   "id": "make-let-help-19",
+   "type": "choice",
+   "q": "I didn't want to go, but my friends ___ me to come with them.",
+   "options": [
+    "made",
+    "let",
+    "had",
+    "got"
+   ],
+   "answer": 3,
+   "why": "Після пропуску — *me to come*, а з *to* будується *get*: *got me to come* — «вмовили». *Made me to come* — помилка: після *make* в активі *to* немає."
+  },
+  {
+   "id": "make-let-help-20",
+   "type": "fill",
+   "q": "That song always makes me ___ (think) of summer.",
+   "answer": [
+    "think"
+   ],
+   "why": "*Make* + об'єкт + дієслово без *to*: *makes me think*. Ні *to think*, ні *thinking* після *make* не вживаються."
+  },
+  {
+   "id": "make-let-help-21",
+   "type": "fill",
+   "q": "Please let me ___ (know) when you arrive.",
+   "answer": [
+    "know"
+   ],
+   "why": "*Let me know* — «дай знати»: *let* + об'єкт + дієслово без *to*."
+  },
+  {
+   "id": "make-let-help-22",
+   "type": "fill",
+   "q": "He broke the window and was made ___ (pay) for the damage.",
+   "answer": [
+    "to pay"
+   ],
+   "why": "У пасиві після *make* потрібне *to*: *was made to pay*. В активі: *They made him pay.*"
+  },
+  {
+   "id": "make-let-help-23",
+   "type": "fill",
+   "q": "She got her brother ___ (drive) her to the airport.",
+   "answer": [
+    "to drive"
+   ],
+   "why": "*Get* + людина + *to* + дієслово — вмовити, попросити: *got her brother to drive*."
+  },
+  {
+   "id": "make-let-help-24",
+   "type": "fill",
+   "q": "Our teacher lets us ___ (use) dictionaries in tests.",
+   "answer": [
+    "use"
+   ],
+   "why": "*Let* + об'єкт + дієслово без *to*: *lets us use*."
+  },
+  {
+   "id": "make-let-help-25",
+   "type": "fill",
+   "q": "We weren't allowed ___ (take) photos inside the museum.",
+   "answer": [
+    "to take"
+   ],
+   "why": "*Be allowed* + *to* + дієслово: *weren't allowed to take photos*. Так передають пасив від *let*."
+  },
+  {
+   "id": "make-let-help-26",
+   "type": "fill",
+   "q": "I'll have the receptionist ___ (call) you a taxi.",
+   "answer": [
+    "call"
+   ],
+   "why": "*Have* + людина + дієслово без *to* — доручити: *have the receptionist call*."
+  },
+  {
+   "id": "make-let-help-27",
+   "type": "fill",
+   "q": "The heavy rain forced us ___ (stay) indoors all day.",
+   "answer": [
+    "to stay"
+   ],
+   "why": "*Force* + об'єкт + *to* + дієслово: *forced us to stay*. Без *to* було б після *make*: *made us stay*."
+  },
+  {
+   "id": "make-let-help-28",
+   "type": "fill",
+   "q": "A neighbour helped me ___ (carry) the shopping upstairs.",
+   "answer": [
+    "carry",
+    "to carry"
+   ],
+   "why": "Після *help* + об'єкт можна і без *to*, і з *to*: *helped me carry* / *helped me to carry*. Форма *-ing* неможлива."
+  },
+  {
+   "id": "make-let-help-29",
+   "type": "fill",
+   "q": "What made you ___ (change) your mind?",
+   "answer": [
+    "change"
+   ],
+   "why": "*Make* + об'єкт + дієслово без *to* — про причину: *What made you change your mind?*"
+  },
+  {
+   "id": "make-let-help-30",
+   "type": "fill",
+   "q": "My boss doesn't let us work from home. = We aren't ___ to work from home.",
+   "answer": [
+    "allowed",
+    "permitted"
+   ],
+   "hint": "(одне слово; let у пасиві не вживають)",
+   "why": "*Let* не має пасиву, замість нього — *be allowed to*: *We aren't allowed to work from home.* Формальніше — *permitted*."
+  },
+  {
+   "id": "make-let-help-31",
+   "type": "order",
+   "words": [
+    "My",
+    "parents",
+    "made",
+    "me",
+    "clean",
+    "my",
+    "room"
+   ],
+   "answer": [
+    "My parents made me clean my room"
+   ],
+   "why": "*Make* + об'єкт + дієслово без *to*: *made me clean*."
+  },
+  {
+   "id": "make-let-help-32",
+   "type": "order",
+   "words": [
+    "Let",
+    "me",
+    "show",
+    "you",
+    "the",
+    "way"
+   ],
+   "answer": [
+    "Let me show you the way"
+   ],
+   "why": "*Let me* + дієслово без *to* — «дозвольте, я покажу»."
+  },
+  {
+   "id": "make-let-help-33",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "made",
+    "to",
+    "wait",
+    "for",
+    "an",
+    "hour"
+   ],
+   "answer": [
+    "I was made to wait for an hour"
+   ],
+   "why": "Пасив *make* вимагає *to*: *was made to wait*."
+  },
+  {
+   "id": "make-let-help-34",
+   "type": "order",
+   "words": [
+    "She",
+    "got",
+    "him",
+    "to",
+    "change",
+    "his",
+    "mind"
+   ],
+   "answer": [
+    "She got him to change his mind"
+   ],
+   "why": "*Get* + людина + *to* + дієслово — переконати: *got him to change his mind*."
+  },
+  {
+   "id": "make-let-help-35",
+   "type": "order",
+   "words": [
+    "We",
+    "aren't",
+    "allowed",
+    "to",
+    "park",
+    "here"
+   ],
+   "answer": [
+    "We aren't allowed to park here"
+   ],
+   "why": "*Be allowed to* + дієслово — «нам не дозволено»; так кажуть замість пасиву від *let*."
+  },
+  {
+   "id": "make-let-help-36",
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "help",
+    "me",
+    "find",
+    "my",
+    "keys"
+   ],
+   "answer": [
+    "Can you help me find my keys"
+   ],
+   "why": "*Help* + об'єкт + дієслово (тут без *to*): *help me find*."
+  },
+  {
+   "id": "make-let-help-37",
+   "type": "order",
+   "words": [
+    "I",
+    "had",
+    "the",
+    "mechanic",
+    "check",
+    "the",
+    "brakes"
+   ],
+   "answer": [
+    "I had the mechanic check the brakes"
+   ],
+   "why": "*Have* + людина + дієслово без *to* — доручити: *had the mechanic check the brakes*. Якби після *had* стояла річ, була б третя форма: *had the brakes checked*."
+  }
+ ]
+}

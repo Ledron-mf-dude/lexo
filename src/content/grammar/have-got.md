@@ -25,6 +25,18 @@ tags: [have got, has got, have, possession, володіння, мати, haven'
 - **Has** your flat **got** a balcony?
 - I've **got** a headache. / She's **got** blue eyes.
 
+## A, some, any після have got
+
+- Одна злічувана річ — з артиклем: *I've got **a** bike.* / *She's got **an** idea.*
+- Ствердження з множиною чи незлічуваним — **some**: *We've got **some** eggs.*
+- Заперечення й питання — **any**: *Have you got **any** questions?* / *He hasn't got **any** friends here.*
+
+Докладніше — «Quantifiers: much, many, few, little, some, any, all, both, either, neither».
+
+## 's got: has чи is?
+
+У ***She's** got a car* скорочення **'s** — це **has**, а не *is*. Тому заперечення — *She **hasn't** got*, питання — ***Has** she got…?*, а тег — *…, **hasn't** she?*
+
 ## Have got чи have?
 
 | Have got | Have |
@@ -36,6 +48,8 @@ tags: [have got, has got, have, possession, володіння, мати, haven'
 - Значення однакове; `have got` більш розмовне.
 - У питаннях і запереченнях з `have` потрібне `do / does / did`.
 - `Have got` — **лише теперішній час**. У минулому: *I **had** a car* (не *had got*).
+- У майбутньому, після модальних дієслів і в інфінітиві — теж лише `have`: *I **will have** more time next week.* / *I'd like **to have** a dog.* / *You **must have** a ticket.*
+- Для звички чи повторюваної ситуації природніше `have`: *I often **have** headaches.* / *We don't usually **have** much time.*
 
 ## Не плутайте
 
@@ -59,9 +73,10 @@ tags: [have got, has got, have, possession, володіння, мати, haven'
 
 1. Володіння, родина, зовнішність, хвороби **зараз** — *have got* (британське, розмовне) або *have*.
 2. Про **минуле** — лише *had*: *I had a dog.*
-3. Дії й вирази (*have lunch, have a shower, have a good time*) — лише *have*, без *got*.
-4. Питання й заперечення: з *have got* — *Have you got…? / haven't got*; з *have* — *Do you have…? / don't have*.
-5. *have got to* = *have to* — «треба».
+3. Майбутнє, інфінітив, після модальних (*will, can, must, would like to*) — лише *have*.
+4. Дії й вирази (*have lunch, have a shower, have a good time*) — лише *have*, без *got*.
+5. Питання й заперечення: з *have got* — *Have you got…? / haven't got*; з *have* — *Do you have…? / don't have*.
+6. *have got to* = *have to* — «треба».
 
 ## Пастки перекладу
 
@@ -77,4 +92,7 @@ tags: [have got, has got, have, possession, володіння, мати, haven'
 - ✗ *She have got two sisters.* → ✓ *She **has** got two sisters.*
 - ✗ *I've got breakfast at 8.* → ✓ *I **have** breakfast at 8.* (have у виразах не замінюємо)
 - ✗ *Yes, I have got.* → ✓ *Yes, I **have**.*
+- ✗ *She's got a new job, isn't she?* → ✓ *She's got a new job, **hasn't** she?*
+- ✗ *He doesn't have got a phone.* → ✓ *He **hasn't got** a phone.* / *He **doesn't have** a phone.*
+- ✗ *We have got dinner at seven every day.* → ✓ *We **have** dinner at seven every day.*
 - ✗ *I've got to went home early yesterday.* → ✓ *I **had to** go home early yesterday.*

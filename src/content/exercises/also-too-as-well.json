@@ -33,11 +33,11 @@
    "options": [
     "too",
     "either",
-    "also",
+    "so",
     "neither"
    ],
    "answer": 0,
-   "why": "Згода зі стверджувальною реплікою — *Me too*. *Me either* і *Me neither* — на заперечну репліку; *Me also* — неприродно."
+   "why": "Згода зі стверджувальною реплікою — *Me too*. *Me either* і *Me neither* — відповідь на заперечну репліку; *so* вживають інакше: *So do I*, а не *Me so*."
   },
   {
    "id": "also-too-as-well-4",
@@ -112,7 +112,8 @@
     "too",
     "as well"
    ],
-   "why": "Кінець стверджувального речення — *too* або *as well*."
+   "why": "Кінець стверджувального речення — *too* або *as well*. *either* — лише після заперечення; *also* зазвичай стоїть у середині: *I'm also hungry*.",
+   "hint": "(теж)"
   },
   {
    "id": "also-too-as-well-10",
@@ -121,7 +122,8 @@
    "answer": [
     "either"
    ],
-   "why": "Кінець заперечного речення — *either*."
+   "why": "Кінець заперечного речення (*I don't*) — *either*. *too* і *as well* — тільки після ствердження.",
+   "hint": "(теж)"
   },
   {
    "id": "also-too-as-well-11",
@@ -130,7 +132,8 @@
    "answer": [
     "also"
    ],
-   "why": "Перед смисловим дієсловом — *also*."
+   "why": "У середині речення, перед смисловим дієсловом *speaks*, — *also*. *too* і *as well* стояли б у кінці.",
+   "hint": "(також)"
   },
   {
    "id": "also-too-as-well-12",
@@ -147,6 +150,97 @@
     "I have also finished my homework"
    ],
    "why": "*also* — після допоміжного *have*."
+  },
+  {
+   "id": "also-too-as-well-13",
+   "type": "choice",
+   "q": "\"I haven't seen that film yet.\" — \"Me ___.\"",
+   "options": [
+    "too",
+    "neither",
+    "also",
+    "as well"
+   ],
+   "answer": 1,
+   "why": "Згода із заперечною реплікою (*haven't seen*) — *Me neither*. *Me too*, *Me also* і *Me as well* погоджуються лише зі ствердженням."
+  },
+  {
+   "id": "also-too-as-well-14",
+   "type": "choice",
+   "q": "My sister can ___ play the guitar, not just the piano.",
+   "options": [
+    "too",
+    "as well",
+    "also",
+    "either"
+   ],
+   "answer": 2,
+   "why": "У середині речення, після модального *can*, — *also*. *too* і *as well* стоять у кінці речення; *either* — у запереченні."
+  },
+  {
+   "id": "also-too-as-well-15",
+   "type": "choice",
+   "q": "At weekends she plays tennis ___ badminton.",
+   "options": [
+    "also",
+    "too",
+    "either",
+    "as well as"
+   ],
+   "answer": 3,
+   "why": "«А також» перед іменником — *as well as badminton*. *also* стоїть перед дієсловом (*she also plays*), *too* — у кінці речення, *either* — у запереченні; жодне з них не з'єднує два іменники."
+  },
+  {
+   "id": "also-too-as-well-16",
+   "type": "fill",
+   "q": "We don't have a car, and our neighbours don't have one ___.",
+   "answer": [
+    "either"
+   ],
+   "why": "Кінець заперечного речення (*don't have*) — *either*. *too* і *as well* після заперечення — помилка.",
+   "hint": "(теж)"
+  },
+  {
+   "id": "also-too-as-well-17",
+   "type": "fill",
+   "q": "He's a teacher, and his wife is a teacher as ___.",
+   "answer": [
+    "well"
+   ],
+   "why": "У кінці стверджувального речення — *as well* (= *too*)."
+  },
+  {
+   "id": "also-too-as-well-18",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "also",
+    "a",
+    "very",
+    "good",
+    "cook"
+   ],
+   "answer": [
+    "She is also a very good cook"
+   ],
+   "why": "*also* стоїть після дієслова *be*: *She is also…*"
+  },
+  {
+   "id": "also-too-as-well-19",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "like",
+    "spicy",
+    "food",
+    "either"
+   ],
+   "answer": [
+    "I don't like spicy food either"
+   ],
+   "why": "У заперечному реченні «теж» — *either*, і стоїть воно в кінці."
   }
  ]
 }

@@ -16,7 +16,7 @@
   {
    "id": "could-be-comparative-2",
    "type": "choice",
-   "q": "This car could be ___.",
+   "q": "This car costs too much. It could be ___.",
    "options": [
     "cheap",
     "cheaper",
@@ -24,20 +24,20 @@
     "cheapest"
    ],
    "answer": 1,
-   "why": "Короткий прикметник: *cheap → cheaper*."
+   "why": "Є куди покращувати — *could be* + порівняльний ступінь; короткий прикметник: *cheap → cheaper*. *could be cheap* означало б припущення «можливо, вона дешева», а ми знаємо, що дорога; *more cheap* — так короткі прикметники не порівнюють; *cheapest* — найвищий ступінь."
   },
   {
    "id": "could-be-comparative-3",
    "type": "choice",
-   "q": "The book could be ___ interesting.",
+   "q": "The book is a bit boring. It could be ___ interesting.",
    "options": [
     "more",
-    "most",
+    "many",
     "much",
     "mostly"
    ],
    "answer": 0,
-   "why": "Довгий прикметник: *more interesting*. *most interesting* — найвищий ступінь; *much interesting* — *much* не підсилює прикметник у звичайній формі; *mostly* — прислівник «здебільшого»."
+   "why": "Довгий прикметник утворює порівняльний ступінь через *more*: *It could be more interesting.* *many* і *much* перед звичайною формою прикметника не стоять; *mostly* — прислівник «здебільшого»."
   },
   {
    "id": "could-be-comparative-4",
@@ -50,7 +50,7 @@
     "certainty"
    ],
    "answer": 0,
-   "why": "*could be* + порівняльний — про теперішнє чи майбутнє; про минуле — *could have been*. Про минуле — *could have been*; звичку в минулому передає *used to*; упевненість — *must*."
+   "why": "*could be* + порівняльний ступінь — про теперішнє чи майбутнє: *The weather could be warmer.* Про минуле кажуть *could have been*; звичку в минулому передає *used to*; упевненість — *must*."
   },
   {
    "id": "could-be-comparative-5",
@@ -68,7 +68,7 @@
   {
    "id": "could-be-comparative-6",
    "type": "choice",
-   "q": "The room could be ___. (larger)",
+   "q": "The room is a bit small. It could be ___.",
    "options": [
     "big",
     "bigger",
@@ -76,7 +76,7 @@
     "more big"
    ],
    "answer": 1,
-   "why": "*big → bigger* (подвоєння *g*). *could be bigger* — могла б бути більшою."
+   "why": "*big → bigger* (подвоєння *g*): *It could be bigger* — могла б бути більшою. *could be big* — припущення, а не побажання; *biggest* — найвищий ступінь; *more big* — так короткі прикметники не порівнюють."
   },
   {
    "id": "could-be-comparative-7",
@@ -100,7 +100,8 @@
    "answer": [
     "could be"
    ],
-   "why": "*could be worse* — могло бути й гірше."
+   "why": "*could be worse* — могло б бути й гірше: *The weather could be worse.* Далі йдеться про теперішнє (*It's not that bad*), тому не *could have been*.",
+   "hint": "(could)"
   },
   {
    "id": "could-be-comparative-9",
@@ -109,7 +110,7 @@
    "answer": [
     "better"
    ],
-   "why": "*Couldn't be better* — краще не буває."
+   "why": "*Couldn't be better* — краще не буває: заперечення з порівняльним ступенем дає найвищу оцінку."
   },
   {
    "id": "could-be-comparative-10",
@@ -118,7 +119,7 @@
    "answer": [
     "cleaner"
    ],
-   "why": "Про минуле — *could have been cleaner*."
+   "why": "Про минуле — *could have been* + порівняльний ступінь: *The hotel could have been cleaner.* Короткий прикметник: *clean → cleaner*."
   },
   {
    "id": "could-be-comparative-11",
@@ -192,7 +193,7 @@
     "cheap"
    ],
    "answer": 0,
-   "why": "*a lot* + порівняльний: *a lot cheaper*. Короткий прикметник — *-er*."
+   "why": "*a lot* підсилює порівняльний ступінь: *a lot cheaper*. Короткий прикметник — *-er*, тому не *more cheap*; *cheapest* — найвищий ступінь; після *a lot* звичайна форма *cheap* неможлива."
   },
   {
    "id": "could-be-comparative-17",
@@ -259,7 +260,7 @@
   {
    "id": "could-be-comparative-21",
    "type": "choice",
-   "q": "The service ___ better. We waited an hour.",
+   "q": "The service here ___ better. We've been waiting for an hour.",
    "options": [
     "couldn't be",
     "could be",
@@ -267,7 +268,7 @@
     "could have"
    ],
    "answer": 1,
-   "why": "Чекали годину — є куди покращувати: *could be better*. *couldn't be better* — «краще не буває», а ми чекали годину; *can't be better* — те саме; *could have better* — бракує *been*."
+   "why": "Чекаємо вже годину — є куди покращувати: *could be better*. *couldn't be better* — «краще не буває», що суперечить ситуації; *can't be better* у цьому значенні не вживають; *could have better* — бракує *been*."
   },
   {
    "id": "could-be-comparative-22",
@@ -276,7 +277,224 @@
    "answer": [
     "easier"
    ],
-   "why": "*couldn't have been easier* — легше не буває."
+   "why": "*couldn't have been easier* — легше не буває (про минуле). *easy → easier*: *-y* змінюється на *-ier*."
+  },
+  {
+   "id": "could-be-comparative-23",
+   "type": "choice",
+   "q": "\"How was your holiday?\" — \"Perfect! It ___ better.\"",
+   "options": [
+    "could have been",
+    "can't been",
+    "couldn't have been",
+    "couldn't be have"
+   ],
+   "answer": 2,
+   "why": "Найвища оцінка того, що вже минуло, — *couldn't have been* + порівняльний ступінь: *It couldn't have been better.* *could have been better* означало б «було так собі», а відпустка була *perfect*; інші два варіанти неграматичні."
+  },
+  {
+   "id": "could-be-comparative-24",
+   "type": "choice",
+   "q": "The bed is too hard. It could be ___.",
+   "options": [
+    "more soft",
+    "softest",
+    "soft than",
+    "softer"
+   ],
+   "answer": 3,
+   "why": "Короткий прикметник утворює порівняльний ступінь через *-er*: *It could be softer.* *more soft* — так односкладові прикметники зазвичай не порівнюють; *softest* — найвищий ступінь; *soft than* — без *-er* порівняння немає."
+  },
+  {
+   "id": "could-be-comparative-25",
+   "type": "choice",
+   "q": "This street is so noisy! It could be ___ noisy.",
+   "options": [
+    "fewer",
+    "less",
+    "least",
+    "lesser"
+   ],
+   "answer": 1,
+   "why": "«Менш» перед прикметником — *less*: *It could be less noisy.* *fewer* вживають зі злічуваними іменниками; *least* — найвищий ступінь; *lesser* перед прикметником не стоїть."
+  },
+  {
+   "id": "could-be-comparative-26",
+   "type": "choice",
+   "q": "\"Did you like the lecture?\" — \"Well, it could have been ___.\"",
+   "options": [
+    "interestinger",
+    "the more interesting",
+    "more interesting",
+    "more interested"
+   ],
+   "answer": 2,
+   "why": "Довгий прикметник — *more* + прикметник: *it could have been more interesting.* *interestinger* — довгі прикметники не беруть *-er*; артикль *the* тут зайвий; *interested* описує людину, якій цікаво, а не лекцію."
+  },
+  {
+   "id": "could-be-comparative-27",
+   "type": "choice",
+   "q": "You failed again? You ___ harder, you know.",
+   "options": [
+    "could try",
+    "could be try",
+    "could to try",
+    "could tried"
+   ],
+   "answer": 0,
+   "why": "Та сама конструкція з іншим дієсловом: *could* + дієслово + порівняльний ступінь прислівника: *You could try harder* (міг би й більше старатися). Після *could* — початкова форма без *be*, без *to* і без *-ed*."
+  },
+  {
+   "id": "could-be-comparative-28",
+   "type": "choice",
+   "q": "\"Congratulations on your new job!\" — \"Thanks, I couldn't be ___.\"",
+   "options": [
+    "happy",
+    "happier",
+    "happiest",
+    "more happier"
+   ],
+   "answer": 1,
+   "why": "*couldn't be* + порівняльний ступінь — найвища оцінка: *I couldn't be happier* (щасливішим бути неможливо). *couldn't be happy* означало б «не міг бути щасливим»; *happiest* — найвищий ступінь; *more happier* — подвійне порівняння."
+  },
+  {
+   "id": "could-be-comparative-29",
+   "type": "choice",
+   "q": "The flat is fine, but it isn't as bright as it ___.",
+   "options": [
+    "could been",
+    "can be it",
+    "could to be",
+    "could be"
+   ],
+   "answer": 3,
+   "why": "*not as … as it could be* — «не такий …, яким міг би бути»: *it isn't as bright as it could be* = *it could be brighter*. Після *could* — початкова форма *be* без *to*."
+  },
+  {
+   "id": "could-be-comparative-30",
+   "type": "fill",
+   "q": "The bus is so slow! It could be much ___. (fast)",
+   "answer": [
+    "faster"
+   ],
+   "why": "*could be* + порівняльний ступінь: *fast → faster*. *much* лише підсилює: *It could be much faster.*"
+  },
+  {
+   "id": "could-be-comparative-31",
+   "type": "fill",
+   "q": "My marks could be ___. I only got 55%. (good)",
+   "answer": [
+    "better"
+   ],
+   "why": "*good* має неправильний порівняльний ступінь — *better*: *My marks could be better* (оцінки могли б бути кращими)."
+  },
+  {
+   "id": "could-be-comparative-32",
+   "type": "fill",
+   "q": "\"How did the interview go?\" — \"Brilliantly. It couldn't ___ gone better.\"",
+   "answer": [
+    "have"
+   ],
+   "why": "Про минуле — *couldn't have* + третя форма + порівняльний ступінь: *It couldn't have gone better* (краще й бути не могло). Після модального — *have*, не *has*."
+  },
+  {
+   "id": "could-be-comparative-33",
+   "type": "fill",
+   "q": "The journey was awful — the seats could have been a lot ___. (comfortable)",
+   "answer": [
+    "more comfortable"
+   ],
+   "why": "Довгий прикметник — *more comfortable*; про минуле — *could have been*: *the seats could have been a lot more comfortable*."
+  },
+  {
+   "id": "could-be-comparative-34",
+   "type": "fill",
+   "q": "\"I think we need more time.\" — \"I couldn't agree ___.\"",
+   "answer": [
+    "more"
+   ],
+   "why": "*I couldn't agree more* — «повністю згоден» (більше погодитися неможливо)."
+  },
+  {
+   "id": "could-be-comparative-35",
+   "type": "fill",
+   "q": "Don't complain — at least nobody was hurt. It could have been ___. (bad)",
+   "answer": [
+    "worse",
+    "much worse",
+    "a lot worse"
+   ],
+   "why": "*bad* має неправильний порівняльний ступінь — *worse*: *It could have been worse* (могло бути й гірше)."
+  },
+  {
+   "id": "could-be-comparative-36",
+   "type": "order",
+   "words": [
+    "The",
+    "weather",
+    "could",
+    "be",
+    "a",
+    "bit",
+    "warmer"
+   ],
+   "answer": [
+    "The weather could be a bit warmer"
+   ],
+   "why": "*could be* + *a bit* + порівняльний ступінь: *The weather could be a bit warmer.*",
+   "hint": "Погода могла б бути трохи теплішою."
+  },
+  {
+   "id": "could-be-comparative-37",
+   "type": "order",
+   "words": [
+    "The",
+    "hotel",
+    "could",
+    "have",
+    "been",
+    "much",
+    "cleaner"
+   ],
+   "answer": [
+    "The hotel could have been much cleaner"
+   ],
+   "why": "Про минуле — *could have been* + порівняльний ступінь; *much* підсилює: *The hotel could have been much cleaner.*",
+   "hint": "Готель міг би бути набагато чистішим."
+  },
+  {
+   "id": "could-be-comparative-38",
+   "type": "order",
+   "words": [
+    "I",
+    "couldn't",
+    "be",
+    "happier",
+    "with",
+    "the",
+    "result"
+   ],
+   "answer": [
+    "I couldn't be happier with the result"
+   ],
+   "why": "*couldn't be* + порівняльний ступінь — найвища оцінка: *I couldn't be happier with the result.*",
+   "hint": "Я дуже задоволений результатом."
+  },
+  {
+   "id": "could-be-comparative-39",
+   "type": "order",
+   "words": [
+    "It",
+    "couldn't",
+    "have",
+    "been",
+    "easier"
+   ],
+   "answer": [
+    "It couldn't have been easier"
+   ],
+   "why": "Про минуле: *couldn't have been* + порівняльний ступінь — «простіше не буває»: *It couldn't have been easier.*",
+   "hint": "Простіше й бути не могло."
   }
  ]
 }

@@ -289,6 +289,166 @@
     "help"
    ],
    "why": "*Let me* + інфінітив без *to*: *Let me help you.*"
+  },
+  {
+   "id": "imperative-24",
+   "type": "choice",
+   "q": "___ careful! The floor is wet.",
+   "options": [
+    "Are",
+    "Be",
+    "Do",
+    "Being"
+   ],
+   "answer": 1,
+   "why": "*careful* — прикметник, тому в наказі потрібне *be* в початковій формі: *Be careful!* *Are* — форма для розповідних речень і питань (*You are careful*); *Do careful* — без *be* не можна; *Being* — не наказова форма."
+  },
+  {
+   "id": "imperative-25",
+   "type": "choice",
+   "q": "You see this sign in a park. Which one is correct?",
+   "options": [
+    "No smoking",
+    "Don't smoking",
+    "No to smoke",
+    "Not smoke"
+   ],
+   "answer": 0,
+   "why": "На знаках заборону пишуть *No* + *-ing*: *No smoking*. У реченні це *Don't smoke* — після *Don't* початкова форма, тому *Don't smoking* — помилка; *No to smoke* і *Not smoke* — таких схем немає."
+  },
+  {
+   "id": "imperative-26",
+   "type": "choice",
+   "q": "Hurry up, ___ you'll miss the bus.",
+   "options": [
+    "and",
+    "but",
+    "or",
+    "so"
+   ],
+   "answer": 2,
+   "why": "Наказ + *or* — «інакше»: *Hurry up, or you'll miss the bus* («Поспішай, бо запізнишся»). *and* означало б, що запізнення — наслідок поспіху; *but* і *so* тут не мають сенсу."
+  },
+  {
+   "id": "imperative-27",
+   "type": "choice",
+   "q": "___ a nice weekend!",
+   "options": [
+    "Has",
+    "Having",
+    "To have",
+    "Have"
+   ],
+   "answer": 3,
+   "why": "Побажання — теж наказовий спосіб, початкова форма без підмета: *Have a nice weekend!* *Has* — форма для *he / she / it*; *Having* і *To have* не є наказом."
+  },
+  {
+   "id": "imperative-28",
+   "type": "choice",
+   "q": "\"Let's order a pizza.\" — \"___\"",
+   "options": [
+    "Good idea!",
+    "Yes, I do.",
+    "Yes, let's to.",
+    "No, I don't."
+   ],
+   "answer": 0,
+   "why": "На пропозицію з *Let's* відповідають *Good idea!*, *OK, let's* або *No, let's not*. *Yes, I do* / *No, I don't* — відповіді на питання з *Do you…?*; *let's to* — після *let's* немає *to*."
+  },
+  {
+   "id": "imperative-29",
+   "type": "fill",
+   "q": "___ (not / open) the window. It's cold in here.",
+   "answer": [
+    "Don't open",
+    "Do not open"
+   ],
+   "why": "Заборона чи прохання не робити — *Don't* + початкова форма: *Don't open the window.* Повна форма *Do not open* — для оголошень і письма."
+  },
+  {
+   "id": "imperative-30",
+   "type": "fill",
+   "q": "___ (go) straight on and turn right at the bank.",
+   "answer": [
+    "Go"
+   ],
+   "why": "Пояснюючи дорогу, вживаємо наказовий спосіб — початкова форма без підмета: *Go straight on and turn right.* Не *You going* і не *To go*."
+  },
+  {
+   "id": "imperative-31",
+   "type": "fill",
+   "q": "___ (be) nice to your little brother!",
+   "answer": [
+    "Be"
+   ],
+   "why": "*nice* — прикметник, тому потрібне *be* в початковій формі: *Be nice to your little brother!* Форми *Are* чи *Is* в наказі не вживаються."
+  },
+  {
+   "id": "imperative-32",
+   "type": "fill",
+   "q": "Let's ___ (watch) a film tonight.",
+   "answer": [
+    "watch"
+   ],
+   "why": "Після *Let's* — початкова форма без *to*: *Let's watch a film.* Не *Let's to watch* і не *Let's watching*."
+  },
+  {
+   "id": "imperative-33",
+   "type": "fill",
+   "q": "Please ___ (not / be) angry with me.",
+   "answer": [
+    "don't be",
+    "do not be"
+   ],
+   "why": "Заперечний наказ із *be* теж будують через *don't*: *Please don't be angry.* Форми *be not* і *not be* в сучасній англійській не вживаються."
+  },
+  {
+   "id": "imperative-34",
+   "type": "order",
+   "words": [
+    "Don't",
+    "tell",
+    "anyone",
+    "about",
+    "it"
+   ],
+   "answer": [
+    "Don't tell anyone about it"
+   ],
+   "why": "Заборона: *Don't* + початкова форма. Заперечення в реченні одне, тому *anyone*, а не *nobody*.",
+   "hint": "Нікому про це не кажи."
+  },
+  {
+   "id": "imperative-35",
+   "type": "order",
+   "words": [
+    "Let",
+    "me",
+    "carry",
+    "your",
+    "bag"
+   ],
+   "answer": [
+    "Let me carry your bag"
+   ],
+   "why": "*Let me* + початкова форма без *to* — пропозиція допомогти: *Let me carry your bag.*",
+   "hint": "Дозвольте, я понесу вашу сумку."
+  },
+  {
+   "id": "imperative-36",
+   "type": "order",
+   "words": [
+    "Be",
+    "careful",
+    "with",
+    "that",
+    "knife"
+   ],
+   "answer": [
+    "Be careful with that knife"
+   ],
+   "why": "З прикметником у наказі потрібне *be*: *Be careful…* Українською дієслова тут немає («Обережно з ножем!»), тому його легко пропустити.",
+   "hint": "Обережно з тим ножем."
   }
  ]
 }

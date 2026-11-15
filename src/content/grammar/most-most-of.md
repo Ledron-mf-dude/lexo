@@ -30,6 +30,13 @@ tags: [most, most of, the most, mostly, almost, majority, більшість, н
 - ***The most** interesting book* — найцікавіша книга.
 - *She is **the most** talented.* — див. «Ступені порівняння».
 - *He works **the most**.* (прислівник) — найбільше.
+- ***the most** + іменник* — «найбільше чогось»: *Who scored **the most** points?* / *Which job pays **the most** money?*
+
+Не плутайте: ***Most** students have a laptop* (більшість студентів) — *Our class has **the most** students* (найбільше студентів).
+
+## Most без іменника
+
+Якщо зрозуміло, про кого чи про що мова, іменник не повторюють: *Some guests left early, but **most** stayed until midnight.* Перед *it* і назвами місць — `most of`: *I read **most of it**.* / ***Most of** Ukraine is flat.*
 
 ## Mostly
 
@@ -44,6 +51,12 @@ tags: [most, most of, the most, mostly, almost, majority, більшість, н
 
 - *I like **almost all** films.* (майже всі)
 - *I like **most** films.* (більшість)
+
+Докладніше про цю пару — «Almost чи most».
+
+## Дієслово після most
+
+Дієслово узгоджується з іменником після `most (of)`: множина — *Most (of the) shops **are** closed.*; нелічильне чи однина — *Most of the food **was** cold.* / *Most of the film **is** boring.*
 
 ## Порівняйте також
 
@@ -86,8 +99,11 @@ tags: [most, most of, the most, mostly, almost, majority, більшість, н
 - ✗ *Most of people like music.* → ✓ ***Most people** like music.* (загалом — без of)
 - ✗ *Most the students passed.* → ✓ ***Most of the** students passed.*
 - ✗ *Almost people agree.* → ✓ ***Most** people agree.* / ***Almost all** people agree.*
-- ✗ *the most of my friends* → ✓ ***most of** my friends*
+- ✗ *The most of my friends live nearby.* → ✓ ***Most of** my friends live nearby.*
 - ✗ *The most of the time I work from home.* → ✓ ***Most** of the time I work from home.*
-- ✗ *Most of information is free.* → ✓ *Most of **the** information is free.*
+- ✗ *Most of information is free.* → ✓ *Most of **the** information is free.* / *Most information is free.*
+- ✗ *Most of them was late for the meeting.* → ✓ *Most of them **were** late for the meeting.*
+- ✗ *She is most talented player in the team.* → ✓ *She is **the most** talented player in the team.*
+- ✗ *We mostly of the time eat at home.* → ✓ *We **mostly** eat at home.* / *Most of the time we eat at home.* / *We eat at home most of the time.*
 
-Див. «Quantifiers».
+Див. «Quantifiers» і «All, whole, every, each: усі, увесь, кожен».

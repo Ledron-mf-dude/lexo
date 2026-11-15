@@ -227,6 +227,136 @@
     "Next spring the new bridge is to be opened"
    ],
    "why": "Офіційний план, пасив — *is to be opened*."
+  },
+  {
+   "id": "future-advanced-19",
+   "type": "choice",
+   "q": "I'll give the prize to whoever ___ the most points.",
+   "options": [
+    "will score",
+    "is going to score",
+    "scores",
+    "would score"
+   ],
+   "answer": 2,
+   "why": "Головна частина вже показує майбутнє (*I'll give*), тому в підрядному з *whoever* — теперішній час: *whoever scores*. *will score* і *is going to score* у такому підрядному зайві; *would score* — умовний спосіб."
+  },
+  {
+   "id": "future-advanced-20",
+   "type": "choice",
+   "q": "If you ___ just take a seat, the doctor will see you shortly.",
+   "options": [
+    "are",
+    "will",
+    "shall",
+    "would have"
+   ],
+   "answer": 1,
+   "why": "Ввічливе прохання: *will* після *if* означає готовність, а не майбутнє: *If you will just take a seat…* *are take* — неграматично; *shall* тут не вживають; *would have take* — неграматично."
+  },
+  {
+   "id": "future-advanced-21",
+   "type": "choice",
+   "q": "Let's hurry. They ___ for over an hour by now.",
+   "options": [
+    "will wait",
+    "will be waited",
+    "are going to wait",
+    "will have been waiting"
+   ],
+   "answer": 3,
+   "why": "Припущення про тривалість до цієї хвилини (*for over an hour by now*) — *will have been waiting*. *will wait* і *are going to wait* — про майбутнє; *will be waited* — пасив."
+  },
+  {
+   "id": "future-advanced-22",
+   "type": "choice",
+   "q": "He ___ sit for hours staring at his phone. It's just the way he is.",
+   "options": [
+    "will",
+    "shall",
+    "is to",
+    "is set to"
+   ],
+   "answer": 0,
+   "why": "*will* для типової поведінки: *He'll sit for hours…* — «може годинами сидіти». *shall* — пропозиція чи формальне майбутнє; *is to* — офіційний план; *is set to* — прогноз у новинах."
+  },
+  {
+   "id": "future-advanced-23",
+   "type": "choice",
+   "q": "We ___ be in touch shortly regarding your application. (формальний лист, BrE)",
+   "options": [
+    "are about",
+    "shall",
+    "are on the verge",
+    "will to"
+   ],
+   "answer": 1,
+   "why": "У формальній британській *I / we shall* — просто майбутнє: *We shall be in touch shortly.* *are about be* і *will to be* — неграматично; *are on the verge be* — бракує *of* + *-ing*."
+  },
+  {
+   "id": "future-advanced-24",
+   "type": "choice",
+   "q": "Make sure you ___ the windows before you go out tonight.",
+   "options": [
+    "will close",
+    "are closing",
+    "close",
+    "would close"
+   ],
+   "answer": 2,
+   "why": "Після *make sure* про майбутнє — теперішній час: *Make sure you close the windows.* *will close* тут зайве; *are closing* — про домовленість, а не вказівку; *would close* — умовний спосіб."
+  },
+  {
+   "id": "future-advanced-25",
+   "type": "fill",
+   "q": "He ___ have forgotten your birthday. He never does. (упевнене припущення, заперечення)",
+   "answer": [
+    "won't",
+    "will not",
+    "can't",
+    "cannot"
+   ],
+   "why": "Заперечне припущення про вже зроблене: *He won't have forgotten* — «напевно не забув» (також *can't have forgotten*)."
+  },
+  {
+   "id": "future-advanced-26",
+   "type": "fill",
+   "q": "Whatever ___ (happen) tomorrow, I'll be on your side.",
+   "answer": [
+    "happens"
+   ],
+   "why": "Після *whatever* про майбутнє — теперішній час: *Whatever happens…* Майбутнє показує головна частина (*I'll be*)."
+  },
+  {
+   "id": "future-advanced-27",
+   "type": "fill",
+   "q": "The wedding was to ___ (take) place in May, but they postponed it.",
+   "answer": [
+    "have taken"
+   ],
+   "why": "*was to have* + V3 — було заплановано, але не відбулося: *was to have taken place*.",
+   "hint": "Перфектний інфінітив без to"
+  },
+  {
+   "id": "future-advanced-28",
+   "type": "order",
+   "words": [
+    "The",
+    "report",
+    "is",
+    "due",
+    "to",
+    "be",
+    "published",
+    "in",
+    "May"
+   ],
+   "answer": [
+    "The report is due to be published in May",
+    "In May the report is due to be published"
+   ],
+   "why": "*be due to* + пасивний інфінітив: звіт «мають опублікувати» за графіком.",
+   "hint": "Звіт мають опублікувати в травні."
   }
  ]
 }

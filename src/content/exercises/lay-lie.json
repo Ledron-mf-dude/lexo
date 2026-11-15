@@ -111,7 +111,8 @@
    "answer": [
     "lay"
    ],
-   "why": "Минулий від *lie* (лежати) — *lay*."
+   "why": "Минулий від *lie* (лежати) — *lay*: додатка немає, ніхто нічого не клав. *laid* — «поклав».",
+   "hint": "(lie)"
   },
   {
    "id": "lay-lie-10",
@@ -120,9 +121,11 @@
    "answer": [
     "lay",
     "put",
-    "leave"
+    "leave",
+    "place"
    ],
-   "why": "Класти щось — *lay* (у розмові частіше *put*, *leave*)."
+   "why": "Класти щось — *lay*, бо є додаток *the documents* (у розмові частіше *put*, *leave*). *lie* додатка не має.",
+   "hint": "(lie / lay)"
   },
   {
    "id": "lay-lie-11",
@@ -131,7 +134,8 @@
    "answer": [
     "lying"
    ],
-   "why": "Бреше — *lie – lying*."
+   "why": "Бреше — *lie – lying*.",
+   "hint": "(бреше)"
   },
   {
    "id": "lay-lie-12",
@@ -147,9 +151,104 @@
     "cot"
    ],
    "answer": [
-    "She laid the baby gently in the cot"
+    "She laid the baby gently in the cot",
+    "She gently laid the baby in the cot"
    ],
    "why": "Поклала дитину — *laid*, бо є додаток *the baby*."
+  },
+  {
+   "id": "lay-lie-13",
+   "type": "choice",
+   "q": "I was so tired that I ___ down on the sofa and fell asleep at once.",
+   "options": [
+    "laid",
+    "lied",
+    "lay",
+    "lain"
+   ],
+   "answer": 2,
+   "why": "«Ліг» — минулий час від *lie* (лежати, лягати): *lay*, бо додатка немає. *laid* — «поклав» щось; *lied* — «збрехав»; *lain* — третя форма, вона потребує *have*."
+  },
+  {
+   "id": "lay-lie-14",
+   "type": "choice",
+   "q": "The builders are ___ a new floor in the kitchen this week.",
+   "options": [
+    "lying",
+    "laying",
+    "lain",
+    "lied"
+   ],
+   "answer": 1,
+   "why": "Є додаток *a new floor* — щось кладуть, тому *lay*, форма на *-ing* — *laying*. *lying* — «лежать» або «брешуть», без додатка; *lain* і *lied* не стоять після *are*."
+  },
+  {
+   "id": "lay-lie-15",
+   "type": "choice",
+   "q": "She has ___ to me so many times that I don't trust her any more.",
+   "options": [
+    "lain",
+    "laid",
+    "lay",
+    "lied"
+   ],
+   "answer": 3,
+   "why": "«Брехати» — правильне дієслово *lie – lied – lied*, після *has* стоїть *lied*. *lain* — «лежала»; *laid* — «поклала»; *lay* — минулий час від «лежати», не третя форма."
+  },
+  {
+   "id": "lay-lie-16",
+   "type": "fill",
+   "q": "Have you ___ the table yet? The guests are coming in ten minutes.",
+   "answer": [
+    "laid"
+   ],
+   "why": "*lay the table* — накривати на стіл; третя форма від *lay* — *laid* (не *layed* і не *lain*).",
+   "hint": "(lay)"
+  },
+  {
+   "id": "lay-lie-17",
+   "type": "fill",
+   "q": "Look! There's a wallet ___ on the pavement.",
+   "answer": [
+    "lying"
+   ],
+   "why": "Гаманець лежить сам, додатка немає — дієслово *lie*, форма на *-ing* — *lying*. *laying* означало б, що гаманець щось кладе.",
+   "hint": "(lie)"
+  },
+  {
+   "id": "lay-lie-18",
+   "type": "order",
+   "words": [
+    "Don't",
+    "lie",
+    "to",
+    "me",
+    "about",
+    "the",
+    "money"
+   ],
+   "answer": [
+    "Don't lie to me about the money"
+   ],
+   "why": "«Брехати комусь» — *lie to somebody*; після *Don't* стоїть початкова форма *lie*."
+  },
+  {
+   "id": "lay-lie-19",
+   "type": "order",
+   "words": [
+    "We",
+    "lay",
+    "on",
+    "the",
+    "beach",
+    "all",
+    "afternoon"
+   ],
+   "answer": [
+    "We lay on the beach all afternoon",
+    "All afternoon we lay on the beach"
+   ],
+   "why": "«Лежали» — минулий час від *lie*: *lay*, без додатка."
   }
  ]
 }

@@ -1,0 +1,221 @@
+{
+ "questions": [
+  {
+   "id": "speak-talk-1",
+   "type": "choice",
+   "q": "How many languages does your mother ___?",
+   "options": [
+    "talk",
+    "say",
+    "speak",
+    "tell"
+   ],
+   "answer": 2,
+   "why": "Про мови — тільки *speak*: *speak three languages*. *talk a language* не кажуть; *say* і *tell* стосуються слів, а не вміння."
+  },
+  {
+   "id": "speak-talk-2",
+   "type": "choice",
+   "q": "Hello, could I ___ to the manager, please?",
+   "options": [
+    "say",
+    "speak",
+    "tell",
+    "speaking"
+   ],
+   "answer": 1,
+   "why": "Офіційне прохання: *speak to somebody*. *say to* потребує слів (*say something to*), *tell to* — неграматично; після *could I* потрібна базова форма."
+  },
+  {
+   "id": "speak-talk-3",
+   "type": "choice",
+   "q": "We sat in the kitchen and ___ for hours about everything.",
+   "options": [
+    "talked",
+    "said",
+    "told",
+    "spoke up"
+   ],
+   "answer": 0,
+   "why": "Довга невимушена розмова — *talk about*. *said* і *told* потребують додатка (що сказали, кому); *speak up* — «говорити голосніше»."
+  },
+  {
+   "id": "speak-talk-4",
+   "type": "choice",
+   "q": "Sorry, I can't hear you. Could you ___ up a little?",
+   "options": [
+    "say",
+    "tell",
+    "talk",
+    "speak"
+   ],
+   "answer": 3,
+   "why": "*speak up* — говорити голосніше. *talk up* означає «розхвалювати», *say up* і *tell up* не існують."
+  },
+  {
+   "id": "speak-talk-5",
+   "type": "choice",
+   "q": "The professor gave a ___ on climate change.",
+   "options": [
+    "speak",
+    "say",
+    "talk",
+    "tell"
+   ],
+   "answer": 2,
+   "why": "Після артикля потрібен іменник: *give a talk* — виступити з доповіддю. *speak* — лише дієслово (іменник — *speech*)."
+  },
+  {
+   "id": "speak-talk-6",
+   "type": "choice",
+   "q": "___, cats are more independent than dogs.",
+   "options": [
+    "Generally talking",
+    "Generally speaking",
+    "Generally saying",
+    "Generally telling"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз «загалом кажучи» — *generally speaking*. З іншими дієсловами його не утворюють."
+  },
+  {
+   "id": "speak-talk-7",
+   "type": "choice",
+   "q": "He ___ me into buying a more expensive phone.",
+   "options": [
+    "talked",
+    "spoke",
+    "said",
+    "told"
+   ],
+   "answer": 0,
+   "why": "*talk somebody into doing* — вмовити. З *speak*, *say*, *tell* такої конструкції немає."
+  },
+  {
+   "id": "speak-talk-8",
+   "type": "choice",
+   "q": "She ___ that she would call back later.",
+   "options": [
+    "spoke",
+    "talked",
+    "told",
+    "said"
+   ],
+   "answer": 3,
+   "why": "Є зміст сказаного (*that*-речення) і немає людини — *said*. *spoke* і *talked* не вводять *that*; *told* потребує людини (*told me that*)."
+  },
+  {
+   "id": "speak-talk-9",
+   "type": "choice",
+   "q": "\"Can I speak to Olena, please?\" — \"___.\"",
+   "options": [
+    "Talking",
+    "Saying",
+    "Speaking",
+    "I speak"
+   ],
+   "answer": 2,
+   "why": "Стандартна відповідь по телефону «Це я» — *Speaking*. *Talking* чи *I speak* так не вживають."
+  },
+  {
+   "id": "speak-talk-10",
+   "type": "fill",
+   "q": "Do you ___ Ukrainian or English at home?",
+   "answer": [
+    "speak"
+   ],
+   "why": "Про мову спілкування — *speak* + мова без прийменника."
+  },
+  {
+   "id": "speak-talk-11",
+   "type": "fill",
+   "q": "I need to talk ___ you about the weekend.",
+   "answer": [
+    "to",
+    "with"
+   ],
+   "why": "*talk to somebody* (також *with*, частіше в AmE). Без прийменника не можна."
+  },
+  {
+   "id": "speak-talk-12",
+   "type": "fill",
+   "q": "\"What are you two talking ___?\" — \"The new film.\"",
+   "answer": [
+    "about"
+   ],
+   "why": "Тема розмови — *talk about*; у питанні *about* іде в кінець."
+  },
+  {
+   "id": "speak-talk-13",
+   "type": "fill",
+   "q": "She ___ very good German when she lived in Vienna.",
+   "answer": [
+    "spoke"
+   ],
+   "why": "Про мову — *speak*, минулий час *spoke*.",
+   "hint": "(speak)"
+  },
+  {
+   "id": "speak-talk-14",
+   "type": "fill",
+   "q": "I always ___ my mind, even if people don't like it.",
+   "answer": [
+    "speak"
+   ],
+   "why": "*speak your mind* — відверто казати, що думаєш.",
+   "hint": "(кажу, що думаю)"
+  },
+  {
+   "id": "speak-talk-15",
+   "type": "order",
+   "words": [
+    "My",
+    "parents",
+    "never",
+    "talk",
+    "about",
+    "money"
+   ],
+   "answer": [
+    "My parents never talk about money"
+   ],
+   "why": "Тема — *talk about*; *never* перед основним дієсловом."
+  },
+  {
+   "id": "speak-talk-16",
+   "type": "order",
+   "words": [
+    "He",
+    "speaks",
+    "English",
+    "with",
+    "a",
+    "strong",
+    "accent"
+   ],
+   "answer": [
+    "He speaks English with a strong accent"
+   ],
+   "why": "Мова — *speak English*, без прийменника перед мовою."
+  },
+  {
+   "id": "speak-talk-17",
+   "type": "order",
+   "words": [
+    "I",
+    "talked",
+    "to",
+    "my",
+    "teacher",
+    "after",
+    "the",
+    "lesson"
+   ],
+   "answer": [
+    "I talked to my teacher after the lesson",
+    "After the lesson I talked to my teacher"
+   ],
+   "why": "*talk to somebody*: перед людиною потрібен прийменник."
+  }
+ ]
+}

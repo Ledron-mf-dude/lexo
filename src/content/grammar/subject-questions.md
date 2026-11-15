@@ -46,6 +46,8 @@ tags: [subject questions, object questions, who called, what happened, prepositi
 
 У формальному мовленні прийменник — на початку: ***With whom** did you go?* / ***To whom** are you talking?*
 
+*Whom* — формальна форма *who* для додатка: ***Whom** did you invite?* У розмові майже завжди *who*; після прийменника на початку питання — лише *whom* (*With whom…?*, не *With who…?*).
+
 ## Дієслово після who / what — в однині
 
 - ***Who** knows the answer?* — однина: *Who **knows**?* (не *know*)
@@ -55,6 +57,19 @@ tags: [subject questions, object questions, who called, what happened, prepositi
 
 1. Питальне слово — **підмет** → просто дієслово: ***Who** phoned?*
 2. Питальне слово — **додаток** → допоміжне + підмет + дієслово: ***Who** did you phone?*
+
+## Інші часи, модальні й заперечення
+
+*Do / does / did* зникає, але допоміжні **самого часу** лишаються — як у ствердженні:
+
+| Ствердження | Питання до підмета |
+| --- | --- |
+| Someone **has taken** my pen. | Who **has taken** my pen? |
+| Someone **is** cooking. | Who **is cooking**? |
+| Someone **can** help. | Who **can help**? |
+| Someone **will** drive. | Who **will drive**? |
+
+У **запереченні** *don't / doesn't / didn't* потрібні й у питанні до підмета: *Who **didn't** come?* / *Who **doesn't** like chocolate?* / *What **didn't** work?*
 
 ## Which і whose до підмета
 
@@ -92,5 +107,7 @@ tags: [subject questions, object questions, who called, what happened, prepositi
 - ✗ *Who you are talking to?* → ✓ *Who **are you** talking to?*
 - ✗ *Which team did win the match?* → ✓ *Which team **won** the match?*
 - ✗ *Whose phone does ring?* → ✓ *Whose phone **is ringing**?*
+- ✗ *Who didn't came to the lesson yesterday?* → ✓ *Who didn't **come** to the lesson yesterday?*
+- ✗ *How many people did come to your party?* → ✓ *How many people **came** to your party?*
 
-Див. «Питання в англійській: порядок слів».
+Див. «Питання в англійській: порядок слів». Про самі питальні слова — «Питальні слова: what, which, who, whose, how».

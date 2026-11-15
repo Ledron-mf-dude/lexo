@@ -7,6 +7,8 @@ tags: [quantifiers, much, many, a lot of, lots of, plenty of, few, a few, little
 
 **Quantifiers** — слова, що показують **кількість**: *many, a little, some, all, each*. Вибір залежить від двох питань: іменник **лічильний** чи **нелічильний** (див. «Лічильні й нелічильні іменники») і речення **ствердне, заперечне чи питальне**.
 
+Це оглядова стаття. Кожну групу слів докладно, крок за кроком, розібрано окремо: «Some, any, no: коли що вживати», «Much, many, a lot of: багато і мало», «Both, either, neither: обидва, будь-який, жоден», «All, whole, every, each: усі, увесь, кожен».
+
 ## Багато й мало
 
 | | Лічильні (apples, books) | Нелічильні (water, money) |
@@ -26,6 +28,8 @@ tags: [quantifiers, much, many, a lot of, lots of, plenty of, few, a few, little
 `Much` та `many` найчастіше в запереченнях і питаннях; у ствердженні природніше **a lot of**: *I have **a lot of** work* (а не *I have much work*). Після `so`, `too`, `as` — `much / many` і в ствердженні: *There are **too many** cars.*
 
 `A lot of` без іменника — просто **a lot**: *Thanks **a lot**.* / *She travels **a lot**.*
+
+Дієслово після `a lot of / lots of / plenty of` узгоджується з іменником: *There **is** a lot of **noise**.* / *There **are** a lot of **people**.*
 
 ## Few чи a few, little чи a little?
 
@@ -75,6 +79,20 @@ tags: [quantifiers, much, many, a lot of, lots of, plenty of, few, a few, little
 
 `Both`, `all`, `each` можуть стояти й після підмета: *We **both** agree.* / *They were **all** tired.* (після `be`, перед основним дієсловом).
 
+## Кількісне слово + of
+
+Майже кожне кількісне слово може стояти перед `of`, якщо далі йде **конкретна** група — з *the, this, these, my* або займенником:
+
+| Загалом (без of) | Конкретна група (з of) |
+| --- | --- |
+| **some** people | **some of the** people here, **some of them** |
+| **many** students | **many of my** students, **many of us** |
+| **a few** shops | **a few of these** shops |
+| **most** children | **most of the** children (див. «Most, most of, the most, mostly») |
+| **much** time | **much of the** time |
+
+Без *the / my / these* слово `of` не ставлять: *some **of** people*, *many **of** students* — помилки. Винятки, де `of` є завжди: *a lot **of**, lots **of**, plenty **of**, a couple **of**, none **of***.
+
 ## Each чи every?
 
 | each | every |
@@ -109,6 +127,7 @@ tags: [quantifiers, much, many, a lot of, lots of, plenty of, few, a few, little
 3. Про двох — *both, either, neither*; про трьох і більше — *all, any, none*.
 4. *each / every* + іменник в однині; *each of* + множина, але дієслово в однині.
 5. *too much / too many* — надто багато; *enough* після прикметника, перед іменником.
+6. Перед *the, my, these, them* — кількісне слово + *of*: *some of my friends*; загалом — без *of*: *some people*.
 
 ## Пастки перекладу
 
@@ -120,7 +139,7 @@ tags: [quantifiers, much, many, a lot of, lots of, plenty of, few, a few, little
 ## Типові помилки
 
 - ✗ *I have much friends.* → ✓ *I have **a lot of / many** friends.*
-- ✗ *There is few water.* → ✓ *There is **little** water.*
+- ✗ *There is few water.* → ✓ *There is **little** water.* / *There is a little water.* / *There isn't much water.*
 - ✗ *I have a few money.* → ✓ *I have **a little** money.* / *I have little money.*
 - ✗ *Neither of them are here.* (формально) → ✓ *Neither of them **is** here.*
 - ✗ *It's enough big.* → ✓ *It's big **enough**.*
@@ -129,3 +148,5 @@ tags: [quantifiers, much, many, a lot of, lots of, plenty of, few, a few, little
 - ✗ *I stayed at home whole the day.* → ✓ *I stayed at home **the whole day**.* / *I stayed at home **all day**.*
 - ✗ *Each of the students have a laptop.* → ✓ *Each of the students **has** a laptop.*
 - ✗ *We've got a lot time.* → ✓ *We've got **a lot of** time.*
+- ✗ *Some of people left before the end.* → ✓ ***Some people** left before the end.* / *Some of the people left before the end.*
+- ✗ *I didn't buy nothing because I had no any money.* → ✓ *I didn't buy **anything** because I had **no** money.* / *I didn't buy anything because I didn't have any money.* / *I bought nothing because I had no money.*

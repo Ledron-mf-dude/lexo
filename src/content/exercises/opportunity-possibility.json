@@ -1,0 +1,213 @@
+{
+ "questions": [
+  {
+   "id": "opportunity-possibility-1",
+   "type": "choice",
+   "q": "Last year I had the ___ to work in Canada for six months.",
+   "options": [
+    "possibility",
+    "probability",
+    "occasion of",
+    "opportunity"
+   ],
+   "answer": 3,
+   "why": "Нагода щось зробити, далі *to do* — *opportunity*. *possibility to do* — калька з «можливість»."
+  },
+  {
+   "id": "opportunity-possibility-2",
+   "type": "choice",
+   "q": "There's a ___ that the flight will be delayed.",
+   "options": [
+    "opportunity",
+    "occasion",
+    "possibility",
+    "option to"
+   ],
+   "answer": 2,
+   "why": "Щось може статися, далі *that* — *possibility*. *opportunity* — нагода, а не ймовірність."
+  },
+  {
+   "id": "opportunity-possibility-3",
+   "type": "choice",
+   "q": "I'd like to take this ___ to thank you all.",
+   "options": [
+    "possibility",
+    "opportunity",
+    "probability",
+    "option"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз *take this opportunity to do*."
+  },
+  {
+   "id": "opportunity-possibility-4",
+   "type": "choice",
+   "q": "Is there any ___ of getting a refund?",
+   "options": [
+    "possibility",
+    "opportunity to",
+    "occasion",
+    "option to"
+   ],
+   "answer": 0,
+   "why": "*possibility of + -ing* — чи можливо щось."
+  },
+  {
+   "id": "opportunity-possibility-5",
+   "type": "choice",
+   "q": "I met my best friend completely by ___.",
+   "options": [
+    "opportunity",
+    "possibility",
+    "occasion",
+    "chance"
+   ],
+   "answer": 3,
+   "why": "«Випадково» — *by chance*."
+  },
+  {
+   "id": "opportunity-possibility-6",
+   "type": "choice",
+   "q": "This city offers great job ___ for young people.",
+   "options": [
+    "possibilities",
+    "chances of",
+    "opportunities",
+    "probabilities"
+   ],
+   "answer": 2,
+   "why": "Кар'єрні можливості — *job opportunities*."
+  },
+  {
+   "id": "opportunity-possibility-7",
+   "type": "choice",
+   "q": "There's a good ___ we'll win the match.",
+   "options": [
+    "opportunity",
+    "chance",
+    "occasion",
+    "possibility to"
+   ],
+   "answer": 1,
+   "why": "Ймовірність, розмовно — *a good chance*. *opportunity* — нагода."
+  },
+  {
+   "id": "opportunity-possibility-8",
+   "type": "choice",
+   "q": "Sorry, I haven't had a ___ to read your email yet.",
+   "options": [
+    "chance",
+    "possibility",
+    "probability",
+    "luck"
+   ],
+   "answer": 0,
+   "why": "Розмовно «нагода», далі *to do* — *chance*. *possibility to* — помилка."
+  },
+  {
+   "id": "opportunity-possibility-9",
+   "type": "fill",
+   "q": "Don't miss the ___ to visit the castle — it's amazing.",
+   "answer": [
+    "opportunity",
+    "chance"
+   ],
+   "why": "Нагода, *to do* — *opportunity* (також *chance*)."
+  },
+  {
+   "id": "opportunity-possibility-10",
+   "type": "fill",
+   "q": "We can't rule out the ___ that he was lying.",
+   "answer": [
+    "possibility"
+   ],
+   "why": "Ймовірність + *that* — *possibility*.",
+   "hint": "(ймовірність)"
+  },
+  {
+   "id": "opportunity-possibility-11",
+   "type": "fill",
+   "q": "Will you win? — No ___! They're much stronger.",
+   "answer": [
+    "chance",
+    "way"
+   ],
+   "why": "«Жодних шансів» — *No chance!* (також *No way!*)."
+  },
+  {
+   "id": "opportunity-possibility-12",
+   "type": "fill",
+   "q": "All children should have equal ___ in education.",
+   "answer": [
+    "opportunities",
+    "chances"
+   ],
+   "why": "Рівні можливості — *equal opportunities* (також *chances*)."
+  },
+  {
+   "id": "opportunity-possibility-13",
+   "type": "fill",
+   "q": "What are the ___ of finding a flat in the centre?",
+   "answer": [
+    "chances",
+    "possibilities"
+   ],
+   "why": "*the chances of + -ing* — які шанси.",
+   "hint": "(шанси)"
+  },
+  {
+   "id": "opportunity-possibility-14",
+   "type": "order",
+   "words": [
+    "I",
+    "had",
+    "the",
+    "chance",
+    "to",
+    "meet",
+    "the",
+    "president"
+   ],
+   "answer": [
+    "I had the chance to meet the president"
+   ],
+   "why": "*have the chance to do*."
+  },
+  {
+   "id": "opportunity-possibility-15",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "a",
+    "possibility",
+    "that",
+    "we",
+    "will",
+    "move"
+   ],
+   "answer": [
+    "There is a possibility that we will move"
+   ],
+   "why": "*a possibility that*."
+  },
+  {
+   "id": "opportunity-possibility-16",
+   "type": "order",
+   "words": [
+    "She",
+    "took",
+    "the",
+    "opportunity",
+    "to",
+    "ask",
+    "a",
+    "question"
+   ],
+   "answer": [
+    "She took the opportunity to ask a question"
+   ],
+   "why": "*take the opportunity to do*."
+  }
+ ]
+}

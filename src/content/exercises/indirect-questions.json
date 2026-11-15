@@ -109,7 +109,8 @@
    "type": "fill",
    "q": "Could you tell me where ___ bank is?",
    "answer": [
-    "the"
+    "the",
+    "a"
    ],
    "why": "*where the bank is* — конкретний банк, тому *the*, і прямий порядок слів.",
    "hint": "(артикль)"
@@ -122,7 +123,7 @@
     "if",
     "whether"
    ],
-   "why": "Питання «так / ні» → *if / whether*."
+   "why": "Питання «так / ні» всередині речення вводимо через *if* або *whether* («чи»): *Do you know if / whether the museum is open?* Далі — прямий порядок слів: *the museum is*, не *is the museum*."
   },
   {
    "id": "indirect-questions-11",
@@ -229,7 +230,7 @@
    "answer": [
     "Can you tell me what time it is"
    ],
-   "why": "*what time it is* — прямий порядок.",
+   "why": "Після *Can you tell me* — прямий порядок слів: *what time it is*, а не *what time is it*.",
    "hint": "Можете сказати, котра година?"
   },
   {
@@ -245,7 +246,7 @@
    "answer": [
     "I wonder why she left"
    ],
-   "why": "*why she left* — без *did*.",
+   "why": "Після *I wonder* — питальне слово + підмет + дієслово: *why she left* (не *why did she leave*). Наприкінці крапка, бо *I wonder* — не питання.",
    "hint": "Цікаво, чому вона пішла."
   },
   {
@@ -265,7 +266,7 @@
    "answer": [
     "Could you tell me if the shop is open"
    ],
-   "why": "*if the shop is open* — прямий порядок.",
+   "why": "Питання «так / ні» вбудовуємо через *if*: *if the shop is open* — підмет перед дієсловом.",
    "hint": "Скажіть, будь ласка, чи відкритий магазин?"
   },
   {
@@ -312,6 +313,204 @@
    ],
    "why": "*I was wondering if…* — дуже ввічливе прохання з прямим порядком.",
    "hint": "Я хотів спитати, чи не могли б ви мені допомогти."
+  },
+  {
+   "id": "indirect-questions-24",
+   "type": "choice",
+   "q": "Do you know where ___ park my car?",
+   "options": [
+    "can I",
+    "I park can",
+    "I can",
+    "do I can"
+   ],
+   "answer": 2,
+   "why": "У непрямому питанні модальне стоїть після підмета, як у ствердженні: *where I can park*. *where can I park* — порядок прямого питання."
+  },
+  {
+   "id": "indirect-questions-25",
+   "type": "choice",
+   "q": "Could you tell me how ___ to the central library?",
+   "options": [
+    "get",
+    "I get to",
+    "do I get",
+    "to get"
+   ],
+   "answer": 3,
+   "why": "Питальне слово + *to*-інфінітив: *how to get to…* = *how I can get to…* *do I get* — порядок прямого питання, якого всередині непрямого не буває."
+  },
+  {
+   "id": "indirect-questions-26",
+   "type": "choice",
+   "q": "I don't know what ___ for her birthday.",
+   "options": [
+    "buy",
+    "buying",
+    "to buy",
+    "do I buy"
+   ],
+   "answer": 2,
+   "why": "Після *what / where / how / when / whether* можна поставити *to*-інфінітив, коли підмет той самий: *I don't know what to buy.* = *what I should buy*."
+  },
+  {
+   "id": "indirect-questions-27",
+   "type": "choice",
+   "q": "Would you mind telling me when ___?",
+   "options": [
+    "will the results be ready",
+    "the results be ready",
+    "do the results be ready",
+    "the results will be ready"
+   ],
+   "answer": 3,
+   "why": "Після *Would you mind telling me* — прямий порядок слів: підмет (*the results*) перед *will*. Перший варіант — порядок звичайного питання."
+  },
+  {
+   "id": "indirect-questions-28",
+   "type": "choice",
+   "q": "I wonder what ___ about the plan.",
+   "options": [
+    "does she think",
+    "she think",
+    "she thinks",
+    "thinks she"
+   ],
+   "answer": 2,
+   "why": "Допоміжне *does* зникає, а дієслово отримує *-s*: *what she thinks*. *she think* — пропущено закінчення третьої особи."
+  },
+  {
+   "id": "indirect-questions-29",
+   "type": "choice",
+   "q": "Do you know ___ this seat is taken?",
+   "options": [
+    "what",
+    "which",
+    "does",
+    "if"
+   ],
+   "answer": 3,
+   "why": "Питання «так / ні» (*Is this seat taken?*) вводимо через *if* або *whether*: *Do you know if this seat is taken?*"
+  },
+  {
+   "id": "indirect-questions-30",
+   "type": "choice",
+   "q": "I'm not sure whether ___ the job or not.",
+   "options": [
+    "accept",
+    "accepting",
+    "to accept",
+    "if I accept"
+   ],
+   "answer": 2,
+   "why": "*whether* + *to*-інфінітив: *whether to accept the job or not* — «чи погоджуватися». З *if* так сказати не можна (*if to accept* — помилка)."
+  },
+  {
+   "id": "indirect-questions-31",
+   "type": "choice",
+   "q": "Have you any idea how long ___?",
+   "options": [
+    "does the flight take",
+    "takes the flight",
+    "the flight does take",
+    "the flight takes"
+   ],
+   "answer": 3,
+   "why": "Усередині непрямого питання — підмет + дієслово, без *does*: *how long the flight takes*."
+  },
+  {
+   "id": "indirect-questions-32",
+   "type": "fill",
+   "q": "Could you tell me what time the bank ___ (open) on Saturdays?",
+   "answer": [
+    "opens"
+   ],
+   "why": "Прямий порядок слів і жодного *does*: *what time the bank opens*. Закінчення *-s* повертається до дієслова."
+  },
+  {
+   "id": "indirect-questions-33",
+   "type": "fill",
+   "q": "Do you know where she ___ (go) last night?",
+   "answer": [
+    "went"
+   ],
+   "why": "*did* зникає, а дієслово саме стає в Past Simple: *where she went* (не *where did she go*)."
+  },
+  {
+   "id": "indirect-questions-34",
+   "type": "fill",
+   "q": "I'd like to know ___ breakfast is included in the price.",
+   "answer": [
+    "if",
+    "whether"
+   ],
+   "why": "Питання «так / ні» (*Is breakfast included?*) вводимо через *if* або *whether* — «чи»."
+  },
+  {
+   "id": "indirect-questions-35",
+   "type": "fill",
+   "q": "Can you tell me how ___ get to the nearest pharmacy?",
+   "answer": [
+    "to"
+   ],
+   "why": "*how to get* — питальне слово + *to*-інфінітив: коротший варіант замість *how I can get*.",
+   "hint": "(одне слово)"
+  },
+  {
+   "id": "indirect-questions-36",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "know",
+    "what",
+    "time",
+    "the",
+    "film",
+    "starts"
+   ],
+   "answer": [
+    "Do you know what time the film starts"
+   ],
+   "why": "Усередині непрямого питання — підмет + дієслово: *the film starts*, без *does*."
+  },
+  {
+   "id": "indirect-questions-37",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "no",
+    "idea",
+    "where",
+    "he",
+    "has",
+    "gone"
+   ],
+   "answer": [
+    "I have no idea where he has gone"
+   ],
+   "why": "Допоміжне *has* стоїть після підмета: *where he has gone* (не *where has he gone*)."
+  },
+  {
+   "id": "indirect-questions-38",
+   "type": "order",
+   "words": [
+    "Could",
+    "you",
+    "tell",
+    "me",
+    "how",
+    "to",
+    "get",
+    "to",
+    "the",
+    "station"
+   ],
+   "answer": [
+    "Could you tell me how to get to the station"
+   ],
+   "why": "*how* + *to*-інфінітив замість цілого речення: *how to get to the station*."
   }
  ]
 }

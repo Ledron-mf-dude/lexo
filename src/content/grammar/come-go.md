@@ -25,6 +25,8 @@ tags: [come, go, I'm coming, come with me, go home, come home, іти, прих�
 
 Те саме місце, різна точка зору: якщо мовець удома — *come home*, якщо деінде — *go home*. *When are you **coming** home?* (кажу з дому) / *I'm tired, I'm **going** home.* (кажу з роботи).
 
+Так само «повертатися»: **come back** — сюди, де мовець (*When will you **come back**?*), **go back** — туди, де мовця зараз немає (*I'm **going back** to London on Friday.* — кажу в Києві).
+
 ## Сталі вирази
 
 - **come** + прикметник про зміну на краще чи збування: *Dreams **come** true.* / *Everything will **come** right.*
@@ -49,4 +51,5 @@ tags: [come, go, I'm coming, come with me, go home, come home, іти, прих�
 - ✗ *Go here and sit next to me.* → ✓ ***Come** here and sit next to me.*
 - ✗ *We're having a party on Saturday. Can you go?* → ✓ *We're having a party on Saturday. Can you **come**?*
 - ✗ *I'm at the station now. Can you go and pick me up?* → ✓ *I'm at the station now. Can you **come** and pick me up?*
+- ✗ *I'm at home with a cold. Could you go over and see me this evening?* → ✓ *I'm at home with a cold. Could you **come** over and see me this evening?*
 - ✗ *Last summer we came to Italy on holiday, and now we're back home in Kyiv.* → ✓ *Last summer we **went** to Italy on holiday, and now we're back home in Kyiv.*

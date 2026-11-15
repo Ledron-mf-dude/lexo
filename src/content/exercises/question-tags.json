@@ -323,6 +323,223 @@
     "did"
    ],
    "why": "*Nothing* — заперечне, тому тег ствердний: *did it?*"
+  },
+  {
+   "id": "question-tags-27",
+   "type": "choice",
+   "q": "I'm not late, ___?",
+   "options": [
+    "aren't I",
+    "am I",
+    "do I",
+    "am not I"
+   ],
+   "answer": 1,
+   "why": "Заперечне речення — ствердний тег, допоміжне те саме: *I'm not late, am I?* Особливе *aren't I* потрібне лише після ствердного *I am*."
+  },
+  {
+   "id": "question-tags-28",
+   "type": "choice",
+   "q": "You should see a doctor, ___?",
+   "options": [
+    "should you",
+    "don't you",
+    "shouldn't you",
+    "aren't you"
+   ],
+   "answer": 2,
+   "why": "Модальне дієслово повторюємо в тегу, міняючи знак: *should → shouldn't you?* *don't you* було б після звичайного дієслова без модального."
+  },
+  {
+   "id": "question-tags-29",
+   "type": "choice",
+   "q": "These are your keys, ___?",
+   "options": [
+    "aren't these",
+    "isn't it",
+    "aren't they",
+    "are they"
+   ],
+   "answer": 2,
+   "why": "У тегу *these / those* замінюємо на *they*: *These are your keys, aren't they?* *isn't it* — після *this / that* в однині."
+  },
+  {
+   "id": "question-tags-30",
+   "type": "choice",
+   "q": "Few people know about this place, ___?",
+   "options": [
+    "don't they",
+    "aren't they",
+    "do few",
+    "do they"
+   ],
+   "answer": 3,
+   "why": "*few* («мало хто») робить речення заперечним за змістом, тому тег ствердний: *do they?* Так само після *little, seldom, rarely, hardly*."
+  },
+  {
+   "id": "question-tags-31",
+   "type": "choice",
+   "q": "I think he's Italian, ___?",
+   "options": [
+    "don't I",
+    "is he",
+    "do I",
+    "isn't he"
+   ],
+   "answer": 3,
+   "why": "Тег стосується головної думки (*he's Italian*), а не вступного *I think*: *isn't he?* Питати співрозмовника, чи я так думаю (*don't I?*), немає сенсу."
+  },
+  {
+   "id": "question-tags-32",
+   "type": "choice",
+   "q": "Pass me the salt, ___?",
+   "options": [
+    "do you",
+    "shall we",
+    "could you",
+    "don't you"
+   ],
+   "answer": 2,
+   "why": "Після наказу чи прохання — *will you / would you / could you*: вони роблять його ввічливішим. *shall we* — тільки після *Let’s*."
+  },
+  {
+   "id": "question-tags-33",
+   "type": "choice",
+   "q": "She has a brother, ___?",
+   "options": [
+    "isn't she",
+    "has she",
+    "doesn't she",
+    "don't she"
+   ],
+   "answer": 2,
+   "why": "*have* у значенні «мати» — звичайне дієслово, тому в тегу *do / does*: *doesn't she?* (у британській також *hasn't she?*). *has she* — ствердний тег після ствердного речення, а знак має змінитися."
+  },
+  {
+   "id": "question-tags-34",
+   "type": "choice",
+   "q": "\"I didn't enjoy the film.\" — \"___.\"",
+   "options": [
+    "So did I",
+    "Neither didn't I",
+    "Neither did I",
+    "Neither I did"
+   ],
+   "answer": 2,
+   "why": "Згода із заперечним реченням — *Neither* + допоміжне + підмет: *Neither did I.* Допоміжне в ствердній формі (не *didn't*) і перед підметом (не *Neither I did*)."
+  },
+  {
+   "id": "question-tags-35",
+   "type": "choice",
+   "q": "You'd better hurry, ___?",
+   "options": [
+    "wouldn't you",
+    "didn't you",
+    "don't you",
+    "hadn't you"
+   ],
+   "answer": 3,
+   "why": "*'d better* = *had better*, тому в тегу *had*: *hadn't you?* *wouldn't you* було б після *'d rather* (= would rather)."
+  },
+  {
+   "id": "question-tags-36",
+   "type": "fill",
+   "q": "They weren't at home, ___ they?",
+   "answer": [
+    "were"
+   ],
+   "why": "Заперечне речення (*weren't*) — ствердний тег із тим самим дієсловом: *were they?*"
+  },
+  {
+   "id": "question-tags-37",
+   "type": "fill",
+   "q": "Your sister can drive, ___ she?",
+   "answer": [
+    "can't",
+    "cannot"
+   ],
+   "why": "Ствердне речення з *can* — заперечний тег: *can't she?*"
+  },
+  {
+   "id": "question-tags-38",
+   "type": "fill",
+   "q": "\"I've finished my homework.\" — \"So ___ I.\"",
+   "answer": [
+    "have"
+   ],
+   "why": "Згода: *So* + те саме допоміжне + підмет. У реченні *I've* = *I have*, тому *So have I.*"
+  },
+  {
+   "id": "question-tags-39",
+   "type": "fill",
+   "q": "He doesn't eat meat, ___ he?",
+   "answer": [
+    "does"
+   ],
+   "why": "Заперечне речення в Present Simple (*doesn't*) — ствердний тег: *does he?*"
+  },
+  {
+   "id": "question-tags-40",
+   "type": "fill",
+   "q": "Let's order a pizza, ___ we?",
+   "answer": [
+    "shall"
+   ],
+   "why": "Після *Let's* тег завжди *shall we?* — «гаразд?»: так ми запрошуємо співрозмовника погодитися з пропозицією."
+  },
+  {
+   "id": "question-tags-41",
+   "type": "order",
+   "words": [
+    "Your",
+    "parents",
+    "live",
+    "in",
+    "Lviv,",
+    "don't",
+    "they"
+   ],
+   "answer": [
+    "Your parents live in Lviv don't they",
+    "Your parents live in Lviv, don't they"
+   ],
+   "why": "Ствердне речення у Present Simple без допоміжного — тег із *do*: *don't they?*"
+  },
+  {
+   "id": "question-tags-42",
+   "type": "order",
+   "words": [
+    "You",
+    "won't",
+    "tell",
+    "anyone,",
+    "will",
+    "you"
+   ],
+   "answer": [
+    "You won't tell anyone will you",
+    "You won't tell anyone, will you"
+   ],
+   "why": "Заперечне *won't* — ствердний тег *will you?*"
+  },
+  {
+   "id": "question-tags-43",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "can't",
+    "cook,",
+    "and",
+    "neither",
+    "can",
+    "I"
+   ],
+   "answer": [
+    "My brother can't cook and neither can I",
+    "My brother can't cook, and neither can I"
+   ],
+   "why": "*neither* + допоміжне + підмет: «і я теж ні». Після *neither* дієслово ствердне — *can*, не *can't*."
   }
  ]
 }

@@ -50,7 +50,7 @@
     "surprises"
    ],
    "answer": 0,
-   "why": "Вона відчуває здивування — *surprised*."
+   "why": "Вона відчуває здивування — *surprised*. *surprising* описувало б новину, яка дивує; *surprise* — іменник або дієслово; *surprises* — дієслово чи множина."
   },
   {
    "id": "ed-ing-adjectives-5",
@@ -89,7 +89,7 @@
     "tires"
    ],
    "answer": 1,
-   "why": "Подорож втомлює — *tiring*. Люди після неї — *tired*."
+   "why": "Подорож втомлює — вона *tiring*. Люди після неї — *tired*. *tire* і *tires* — дієслово, після *was* потрібен прикметник."
   },
   {
    "id": "ed-ing-adjectives-8",
@@ -128,7 +128,7 @@
     "annoyance"
    ],
    "answer": 1,
-   "why": "Вона відчуває роздратування — *annoyed*."
+   "why": "Вона відчуває роздратування — *annoyed*. *annoying* — про те, що дратує (сама затримка); *annoy* — дієслово; *annoyance* — іменник."
   },
   {
    "id": "ed-ing-adjectives-11",
@@ -199,7 +199,7 @@
     "interestingly"
    ],
    "answer": 0,
-   "why": "Книжка викликає цікавість — *interesting*."
+   "why": "Книжка викликає цікавість — *interesting*. *interested* — про читача, якому цікаво; *interest* — іменник; *interestingly* — прислівник."
   },
   {
    "id": "ed-ing-adjectives-18",
@@ -212,7 +212,7 @@
     "excitedly"
    ],
    "answer": 0,
-   "why": "Людина відчуває радісне хвилювання — *excited*."
+   "why": "Людина відчуває радісне хвилювання — *excited about*. *exciting* — про саму подорож; *excite* — дієслово; *excitedly* — прислівник."
   },
   {
    "id": "ed-ing-adjectives-19",
@@ -225,7 +225,7 @@
     "disappointedly"
    ],
    "answer": 0,
-   "why": "Результати розчаровують — *disappointing*."
+   "why": "Результати розчаровують — *disappointing*. *disappointed* — про людей, які розчарувалися; *disappoint* — дієслово; *disappointedly* — прислівник."
   },
   {
    "id": "ed-ing-adjectives-20",
@@ -311,6 +311,233 @@
     "bored"
    ],
    "why": "Мені нудно — *bored*; гра — *boring*."
+  },
+  {
+   "id": "ed-ing-adjectives-26",
+   "type": "choice",
+   "q": "It was a really ___ film. I couldn't sleep afterwards.",
+   "options": [
+    "scared",
+    "scaring",
+    "scary",
+    "scare"
+   ],
+   "answer": 2,
+   "why": "Те, що лякає, — *scary*: у пари *scared* немає форми на *-ing*. *scared* — про людину, якій страшно; *scaring* як прикметник не вживають; *scare* — дієслово або іменник."
+  },
+  {
+   "id": "ed-ing-adjectives-27",
+   "type": "choice",
+   "q": "Dealing with angry customers all day is very ___.",
+   "options": [
+    "stressed",
+    "stressing",
+    "stress",
+    "stressful"
+   ],
+   "answer": 3,
+   "why": "Те, що викликає стрес, — *stressful*. *stressed* — про людину, яка його відчуває; *stressing* як прикметник не вживають; *stress* — іменник."
+  },
+  {
+   "id": "ed-ing-adjectives-28",
+   "type": "choice",
+   "q": "We were ___ by the size of the stadium.",
+   "options": [
+    "impressive",
+    "impressing",
+    "impressed",
+    "impress"
+   ],
+   "answer": 2,
+   "why": "Ми відчули враження — *impressed by*. *impressive* — про стадіон, який вражає; *impressing* як прикметник не вживають; *impress* — дієслово."
+  },
+  {
+   "id": "ed-ing-adjectives-29",
+   "type": "choice",
+   "q": "I get ___ very quickly when I have nothing to do.",
+   "options": [
+    "boring",
+    "bore",
+    "boredom",
+    "bored"
+   ],
+   "answer": 3,
+   "why": "*get* + *-ed* = «ставати»: *I get bored* — мені стає нудно. *boring* означало б, що я стаю нудним для інших; *bore* — дієслово; *boredom* — іменник."
+  },
+  {
+   "id": "ed-ing-adjectives-30",
+   "type": "choice",
+   "q": "The teacher looked ___ when nobody could answer such an easy question.",
+   "options": [
+    "puzzling",
+    "puzzle",
+    "puzzled",
+    "puzzlingly"
+   ],
+   "answer": 2,
+   "why": "Вчителька сама відчуває подив — *looked puzzled*. *puzzling* — про те, що спантеличує (ситуацію); *puzzle* — іменник чи дієслово; *puzzlingly* — прислівник."
+  },
+  {
+   "id": "ed-ing-adjectives-31",
+   "type": "choice",
+   "q": "My little brother is so ___! He never stops asking silly questions.",
+   "options": [
+    "annoyed",
+    "annoy",
+    "annoyance",
+    "annoying"
+   ],
+   "answer": 3,
+   "why": "Брат дратує інших, тобто викликає почуття, — *annoying*. *annoyed* означало б, що роздратований він сам; *annoy* — дієслово; *annoyance* — іменник."
+  },
+  {
+   "id": "ed-ing-adjectives-32",
+   "type": "choice",
+   "q": "Olha has always been interested ___ history.",
+   "options": [
+    "on",
+    "about",
+    "in",
+    "for"
+   ],
+   "answer": 2,
+   "why": "Прикметник *interested* вживають із прийменником *in*: *interested in history*. *on*, *about* і *for* з *interested* не поєднуються."
+  },
+  {
+   "id": "ed-ing-adjectives-33",
+   "type": "choice",
+   "q": "The ___ passengers waited five hours for their flight.",
+   "options": [
+    "tiring",
+    "tire",
+    "tiredly",
+    "tired"
+   ],
+   "answer": 3,
+   "why": "Пасажири самі відчувають утому — *tired passengers*. *tiring passengers* були б пасажирами, які втомлюють інших; *tire* — дієслово; *tiredly* — прислівник."
+  },
+  {
+   "id": "ed-ing-adjectives-34",
+   "type": "fill",
+   "q": "The dog was ___ of the fireworks and hid under the bed. (terrify)",
+   "answer": [
+    "terrified"
+   ],
+   "why": "Собака відчуває жах — *terrified of*; тварини теж відчувають, тому *-ed*. *y* після приголосної змінюється на *-ied*."
+  },
+  {
+   "id": "ed-ing-adjectives-35",
+   "type": "fill",
+   "q": "I'm not ___ with my exam results. I wanted a higher mark. (satisfy)",
+   "answer": [
+    "satisfied"
+   ],
+   "why": "Я відчуваю (не)задоволення — *satisfied with*. *satisfying* — про те, що дає задоволення."
+  },
+  {
+   "id": "ed-ing-adjectives-36",
+   "type": "fill",
+   "q": "It's ___ how fast children learn languages. (amaze)",
+   "answer": [
+    "amazing"
+   ],
+   "why": "Факт викликає подив — *amazing*. *amazed* була б людина, яку це вразило."
+  },
+  {
+   "id": "ed-ing-adjectives-37",
+   "type": "fill",
+   "q": "The end of the film was so ___ that half the audience was crying. (move)",
+   "answer": [
+    "moving"
+   ],
+   "why": "Кінцівка зворушує, тобто викликає почуття, — *moving*. Глядачі при цьому *moved*."
+  },
+  {
+   "id": "ed-ing-adjectives-38",
+   "type": "fill",
+   "q": "Don't look so ___! Everything will be fine. (worry)",
+   "answer": [
+    "worried"
+   ],
+   "why": "Людина відчуває тривогу — *look worried*. *worrying* — про новину чи ситуацію, яка тривожить."
+  },
+  {
+   "id": "ed-ing-adjectives-39",
+   "type": "fill",
+   "q": "It was so ___ when I forgot her name in front of everyone. (embarrass)",
+   "answer": [
+    "embarrassing"
+   ],
+   "why": "Ситуація викликає ніяковість — *embarrassing*. Сам мовець у ту мить був *embarrassed*."
+  },
+  {
+   "id": "ed-ing-adjectives-40",
+   "type": "order",
+   "words": [
+    "I",
+    "get",
+    "bored",
+    "very",
+    "easily"
+   ],
+   "answer": [
+    "I get bored very easily"
+   ],
+   "why": "*get bored* — «мені стає нудно»: після *get* стоїть форма на *-ed*, бо почуття відчуваю я.",
+   "hint": "Мені дуже швидко стає нудно."
+  },
+  {
+   "id": "ed-ing-adjectives-41",
+   "type": "order",
+   "words": [
+    "The",
+    "children",
+    "are",
+    "excited",
+    "about",
+    "the",
+    "holidays"
+   ],
+   "answer": [
+    "The children are excited about the holidays"
+   ],
+   "why": "Діти відчувають радісне очікування — *excited about*.",
+   "hint": "Діти з нетерпінням чекають канікул."
+  },
+  {
+   "id": "ed-ing-adjectives-42",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "the",
+    "most",
+    "boring",
+    "film",
+    "ever"
+   ],
+   "answer": [
+    "It was the most boring film ever"
+   ],
+   "why": "Фільм наганяє нудьгу — *boring*; найвищий ступінь утворюємо через *the most*: *the most boring*.",
+   "hint": "Це був найнудніший фільм за весь час."
+  },
+  {
+   "id": "ed-ing-adjectives-43",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "not",
+    "interested",
+    "in",
+    "politics"
+   ],
+   "answer": [
+    "She is not interested in politics"
+   ],
+   "why": "Вона (не) відчуває інтересу — *interested in*; *interesting* описувало б саму політику.",
+   "hint": "Вона не цікавиться політикою."
   }
  ]
 }

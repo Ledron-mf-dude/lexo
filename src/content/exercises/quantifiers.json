@@ -347,6 +347,108 @@
     "few"
    ],
    "why": "*quite a few* — сталий вираз «доволі багато», а не «кілька»: *Quite a few people came.*"
+  },
+  {
+   "id": "quantifiers-29",
+   "type": "choice",
+   "q": "___ of the students in my class speak Polish.",
+   "options": [
+    "Every",
+    "Some",
+    "Much",
+    "Each"
+   ],
+   "answer": 1,
+   "why": "Частина конкретної групи — *Some of the students* + множина *speak*. *Every of* неможливо; *Much* — для нелічильних; *Each of* потребує однини (*speaks*)."
+  },
+  {
+   "id": "quantifiers-30",
+   "type": "choice",
+   "q": "There ___ a lot of noise from the street last night.",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "have"
+   ],
+   "answer": 0,
+   "why": "Дієслово узгоджується з *noise* (нелічильне) і *last night*: *There was a lot of noise.*"
+  },
+  {
+   "id": "quantifiers-31",
+   "type": "choice",
+   "q": "I've got ___ friends who live abroad.",
+   "options": [
+    "much",
+    "a little",
+    "plenty",
+    "several"
+   ],
+   "answer": 3,
+   "why": "*several* + лічильна множина — «кілька». *much / a little* — для нелічильних; *plenty* без *of* перед іменником не ставлять."
+  },
+  {
+   "id": "quantifiers-32",
+   "type": "choice",
+   "q": "___ people in this town work in tourism.",
+   "options": [
+    "Many of",
+    "Much",
+    "Many",
+    "A lot"
+   ],
+   "answer": 2,
+   "why": "Загалом, без *the / these* — *Many people* без *of*. *Much* — для нелічильних; *A lot* без *of* не стоїть перед іменником."
+  },
+  {
+   "id": "quantifiers-33",
+   "type": "choice",
+   "q": "Would you like ___ more cake?",
+   "options": [
+    "many",
+    "some",
+    "few",
+    "a few"
+   ],
+   "answer": 1,
+   "why": "Пропозиція — *some*, і *cake* тут нелічильне: *some more cake*. *many / few / a few* — для лічильних."
+  },
+  {
+   "id": "quantifiers-34",
+   "type": "fill",
+   "q": "I invited ten people, but ___ of them came. It was a disaster.",
+   "answer": [
+    "few"
+   ],
+   "why": "*few* без *a* — «майже ніхто», негативно: *few of them came*.",
+   "hint": "(майже ніхто)"
+  },
+  {
+   "id": "quantifiers-35",
+   "type": "fill",
+   "q": "How ___ of the cake did you eat?",
+   "answer": [
+    "much"
+   ],
+   "why": "*cake* як частина цілого — нелічильне, тому *How much of the cake*."
+  },
+  {
+   "id": "quantifiers-36",
+   "type": "order",
+   "words": [
+    "Some",
+    "of",
+    "my",
+    "friends",
+    "live",
+    "in",
+    "Poland"
+   ],
+   "answer": [
+    "Some of my friends live in Poland"
+   ],
+   "why": "Перед *my* — *some of*: *Some of my friends…*",
+   "hint": "Деякі мої друзі живуть у Польщі."
   }
  ]
 }

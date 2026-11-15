@@ -120,7 +120,8 @@
    "answer": [
     "then"
    ],
-   "why": "Наступна дія — *then*."
+   "why": "Наступна дія, «потім» — *then*. *than* вживають лише в порівняннях, а тут нічого не порівнюють.",
+   "hint": "(then / than)"
   },
   {
    "id": "then-than-11",
@@ -129,7 +130,8 @@
    "answer": [
     "then"
    ],
-   "why": "*by then* — на той час."
+   "why": "*by then* — «на той час, до того моменту»: ідеться про час, а не про порівняння.",
+   "hint": "(then / than)"
   },
   {
    "id": "then-than-12",
@@ -147,6 +149,101 @@
     "The test was easier than I thought"
    ],
    "why": "Порівняння — *easier than*."
+  },
+  {
+   "id": "then-than-13",
+   "type": "choice",
+   "q": "Back ___, nobody had a smartphone, so we called each other at home.",
+   "options": [
+    "than",
+    "then",
+    "that",
+    "when"
+   ],
+   "answer": 1,
+   "why": "*back then* — «у ті часи»: ідеться про момент у минулому, тому *then*. *than* потрібне лише для порівнянь; *back that* і *back when* без продовження — неграматично."
+  },
+  {
+   "id": "then-than-14",
+   "type": "choice",
+   "q": "She spends far less on clothes ___ she used to.",
+   "options": [
+    "then",
+    "that",
+    "than",
+    "as"
+   ],
+   "answer": 2,
+   "why": "Порівняння після *less* — *than*. *then* означає «потім, тоді»; *that* порівнянь не вводить; *as* вживають у парі *as … as*, а не після *less*."
+  },
+  {
+   "id": "then-than-15",
+   "type": "choice",
+   "q": "If the shop is closed, ___ we'll just order online.",
+   "options": [
+    "than",
+    "that",
+    "so that",
+    "then"
+   ],
+   "answer": 3,
+   "why": "Наслідок «у такому разі» після *if* — *then*. *than* — тільки в порівняннях; *that* і *so that* («щоб») сюди не підходять за змістом і граматикою."
+  },
+  {
+   "id": "then-than-16",
+   "type": "fill",
+   "q": "We don't meet often, but I see my cousins every now and ___.",
+   "answer": [
+    "then"
+   ],
+   "why": "Сталий вираз *(every) now and then* — «час від часу»: це про час, тому *then*.",
+   "hint": "(then / than)"
+  },
+  {
+   "id": "then-than-17",
+   "type": "fill",
+   "q": "Rather ___ wait an hour for the next bus, we decided to walk.",
+   "answer": [
+    "than"
+   ],
+   "why": "*rather than* — «замість того щоб»: порівнюємо два варіанти, тому *than*.",
+   "hint": "(then / than)"
+  },
+  {
+   "id": "then-than-18",
+   "type": "order",
+   "words": [
+    "Finish",
+    "your",
+    "homework",
+    "and",
+    "then",
+    "you",
+    "can",
+    "play"
+   ],
+   "answer": [
+    "Finish your homework and then you can play"
+   ],
+   "why": "Послідовність дій: спершу одне, «потім» інше — *and then*."
+  },
+  {
+   "id": "then-than-19",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "much",
+    "colder",
+    "than",
+    "we",
+    "had",
+    "expected"
+   ],
+   "answer": [
+    "It was much colder than we had expected"
+   ],
+   "why": "Порівняння після порівняльного ступеня *colder* — *than*."
   }
  ]
 }

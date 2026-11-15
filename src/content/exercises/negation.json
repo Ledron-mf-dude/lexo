@@ -1,0 +1,405 @@
+{
+ "questions": [
+  {
+   "id": "negation-1",
+   "type": "choice",
+   "q": "I ___ hungry. I've just had lunch.",
+   "options": [
+    "'m not",
+    "don't",
+    "not",
+    "doesn't"
+   ],
+   "answer": 0,
+   "why": "*hungry* — прикметник, у реченні немає іншого дієслова, тому заперечуємо *be*: *I'm not hungry.* *don't* потребує основного дієслова; *not* без *am* неграматичне."
+  },
+  {
+   "id": "negation-2",
+   "type": "choice",
+   "q": "My brother ___ coffee.",
+   "options": [
+    "don't drink",
+    "doesn't drink",
+    "doesn't drinks",
+    "not drinks"
+   ],
+   "answer": 1,
+   "why": "*My brother* — третя особа однини, тому *doesn't* + базова форма: *doesn't drink*. *-s* стоїть уже в *does*, тож *doesn't drinks* — помилка; *don't* — для *I / you / we / they*."
+  },
+  {
+   "id": "negation-3",
+   "type": "choice",
+   "q": "We ___ to the cinema last night.",
+   "options": [
+    "don't go",
+    "didn't went",
+    "didn't go",
+    "not went"
+   ],
+   "answer": 2,
+   "why": "*last night* — минуле, тому *didn't* + базова форма: *didn't go*. Минулий час уже в *did*, тож *didn't went* — помилка."
+  },
+  {
+   "id": "negation-4",
+   "type": "choice",
+   "q": "She ___ at school today. She's ill.",
+   "options": [
+    "doesn't",
+    "don't",
+    "not is",
+    "isn't"
+   ],
+   "answer": 3,
+   "why": "Немає іншого дієслова (*at school* — місце), тому заперечуємо *be*: *She isn't at school.* *doesn't* потребує основного дієслова."
+  },
+  {
+   "id": "negation-5",
+   "type": "choice",
+   "q": "I'm sorry, I ___ swim.",
+   "options": [
+    "can't",
+    "don't can",
+    "can not to",
+    "doesn't can"
+   ],
+   "answer": 0,
+   "why": "З модальним *can* допоміжне *do* не вживаємо: *I can't swim.* *can not to* — після модального інфінітив без *to*."
+  },
+  {
+   "id": "negation-6",
+   "type": "choice",
+   "q": "They ___ finished the project yet.",
+   "options": [
+    "didn't",
+    "haven't",
+    "don't",
+    "isn't"
+   ],
+   "answer": 1,
+   "why": "*finished* + *yet* — Present Perfect, тому *haven't* + V3: *They haven't finished yet.* *didn't finished* неграматичне; *don't finished* — неправильна форма."
+  },
+  {
+   "id": "negation-7",
+   "type": "choice",
+   "q": "There's ___ milk in the fridge. Can you buy some?",
+   "options": [
+    "not",
+    "any",
+    "no",
+    "none"
+   ],
+   "answer": 2,
+   "why": "Дієслово ствердне (*There's*), тому заперечення в слові *no* перед іменником: *There's no milk.* *not milk* — без *any* так не кажуть; *any* без заперечення в дієслові не дає «немає»; *none* не ставлять перед іменником."
+  },
+  {
+   "id": "negation-8",
+   "type": "choice",
+   "q": "I don't have ___ money with me.",
+   "options": [
+    "no",
+    "some",
+    "none",
+    "any"
+   ],
+   "answer": 3,
+   "why": "Заперечення вже в *don't*, тому далі *any*: *I don't have any money.* *no* дало б два заперечення; *some* — у ствердженнях."
+  },
+  {
+   "id": "negation-9",
+   "type": "choice",
+   "q": "It's ___ easy to get up at 5 a.m.",
+   "options": [
+    "not",
+    "no",
+    "don't",
+    "none"
+   ],
+   "answer": 0,
+   "why": "Перед прикметником (*easy*) — *not*: *It's not easy.* *no* ставлять перед іменником; *don't* — не з *be*."
+  },
+  {
+   "id": "negation-10",
+   "type": "choice",
+   "q": "He ___ calls me. He only sends messages.",
+   "options": [
+    "doesn't never",
+    "never",
+    "not never",
+    "don't ever"
+   ],
+   "answer": 1,
+   "why": "*never* уже заперечне, тому дієслово ствердне й без *do*: *He never calls me.* *doesn't never* — два заперечення; *don't ever* — неправильна форма для *he*."
+  },
+  {
+   "id": "negation-11",
+   "type": "choice",
+   "q": "___ knows the answer to this question.",
+   "options": [
+    "Nobody doesn't",
+    "Anybody",
+    "Nobody",
+    "Somebody not"
+   ],
+   "answer": 2,
+   "why": "«Ніхто не знає» — *Nobody knows.* *Nobody* уже заперечне, тому дієслово ствердне. *Anybody* на початку не дає заперечення; *Nobody doesn't* — два заперечення."
+  },
+  {
+   "id": "negation-12",
+   "type": "choice",
+   "q": "I looked in the box, but there was ___ in it.",
+   "options": [
+    "anything",
+    "nobody",
+    "something",
+    "nothing"
+   ],
+   "answer": 3,
+   "why": "Дієслово ствердне (*there was*), тому «нічого» — *nothing*. *anything* потребує заперечення в дієслові (*there wasn't anything*); *nobody* — про людей."
+  },
+  {
+   "id": "negation-13",
+   "type": "choice",
+   "q": "___ late for the meeting!",
+   "options": [
+    "Don't be",
+    "Not be",
+    "Be not",
+    "Aren't"
+   ],
+   "answer": 0,
+   "why": "Заборона з *be* — теж *Don't*: *Don't be late!* *Not be* і *Be not* — неправильно; *Aren't* — це питання чи заперечення, а не наказ."
+  },
+  {
+   "id": "negation-14",
+   "type": "choice",
+   "q": "— Do you live near here? — No, I ___.",
+   "options": [
+    "not",
+    "don't",
+    "don't live",
+    "doesn't"
+   ],
+   "answer": 1,
+   "why": "Коротка відповідь повторює допоміжне з питання: *Do you…? — No, I don't.* *No, I don't live* без продовження так не кажуть; *doesn't* — для третьої особи."
+  },
+  {
+   "id": "negation-15",
+   "type": "choice",
+   "q": "— Is your sister a doctor? — No, she ___.",
+   "options": [
+    "doesn't",
+    "not",
+    "isn't",
+    "isn't doctor"
+   ],
+   "answer": 2,
+   "why": "Питання з *Is*, тому відповідь *No, she isn't.* *doesn't* — для питань з *does*."
+  },
+  {
+   "id": "negation-16",
+   "type": "choice",
+   "q": "I don't like horror films, and my husband doesn't like them ___.",
+   "options": [
+    "too",
+    "also",
+    "neither",
+    "either"
+   ],
+   "answer": 3,
+   "why": "«Теж не» в кінці заперечного речення — *either*: *…doesn't like them either.* *too* і *also* — у ствердних реченнях; *neither* уже заперечне й стоїть на початку (*Neither does my husband*)."
+  },
+  {
+   "id": "negation-17",
+   "type": "choice",
+   "q": "— I can't drive. — ___.",
+   "options": [
+    "Neither can I",
+    "So can I",
+    "Me too",
+    "I can't too"
+   ],
+   "answer": 0,
+   "why": "Погодитися із запереченням — *Neither can I* (або *Me neither*). *Me too / So can I* — відповідь на ствердження; *I can't too* — у запереченні *too* не вживаємо."
+  },
+  {
+   "id": "negation-18",
+   "type": "fill",
+   "q": "Tom ___ like vegetables, but his sister loves them.",
+   "answer": [
+    "doesn't",
+    "does not"
+   ],
+   "why": "*Tom* — третя особа однини, основне дієслово *like* — тому *doesn't like*."
+  },
+  {
+   "id": "negation-19",
+   "type": "fill",
+   "q": "I'm sorry, I ___ hear you. Can you say that again?",
+   "hint": "(не розчув щойно; did)",
+   "answer": [
+    "didn't",
+    "did not"
+   ],
+   "why": "Про щойно сказане — минуле: *didn't* + базова форма *hear*."
+  },
+  {
+   "id": "negation-20",
+   "type": "fill",
+   "q": "We ___ got any homework today!",
+   "answer": [
+    "haven't",
+    "have not"
+   ],
+   "why": "*have got* у запереченні — *haven't got*: *We haven't got any homework.* *any* підтверджує, що речення заперечне."
+  },
+  {
+   "id": "negation-21",
+   "type": "fill",
+   "q": "You ___ park here. It's for buses only.",
+   "hint": "(заборона, can)",
+   "answer": [
+    "can't",
+    "cannot",
+    "can not"
+   ],
+   "why": "Заборона з модальним *can*: *You can't park here.* *do* з модальними не вживаємо."
+  },
+  {
+   "id": "negation-22",
+   "type": "fill",
+   "q": "I have ___ idea where my keys are.",
+   "answer": [
+    "no"
+   ],
+   "why": "Дієслово ствердне (*have*), заперечення — у слові *no* перед іменником: *I have no idea.*"
+  },
+  {
+   "id": "negation-23",
+   "type": "fill",
+   "q": "My grandma ___ uses a computer. She prefers to write letters.",
+   "hint": "(ніколи)",
+   "answer": [
+    "never"
+   ],
+   "why": "*never* + ствердне дієслово: *My grandma never uses a computer.* Не *doesn't never*."
+  },
+  {
+   "id": "negation-24",
+   "type": "fill",
+   "q": "Let's ___ argue about it. Let's have dinner.",
+   "answer": [
+    "not"
+   ],
+   "why": "«Давай не будемо…» — *Let's not* + дієслово: *Let's not argue.*"
+  },
+  {
+   "id": "negation-25",
+   "type": "fill",
+   "q": "I ___ agree with you. I think you're wrong.",
+   "answer": [
+    "don't",
+    "do not"
+   ],
+   "why": "*agree* — дієслово, тому *I don't agree.* *I'm not agree* — калька з української: *agree* не прикметник."
+  },
+  {
+   "id": "negation-26",
+   "type": "order",
+   "words": [
+    "She",
+    "doesn't",
+    "eat",
+    "meat"
+   ],
+   "answer": [
+    "She doesn't eat meat"
+   ],
+   "hint": "Вона не їсть м'яса.",
+   "why": "*doesn't* + базова форма *eat*: закінчення *-s* уже в *does*."
+  },
+  {
+   "id": "negation-27",
+   "type": "order",
+   "words": [
+    "We",
+    "didn't",
+    "see",
+    "anything",
+    "interesting"
+   ],
+   "answer": [
+    "We didn't see anything interesting"
+   ],
+   "hint": "Ми не бачили нічого цікавого.",
+   "why": "Заперечення в *didn't*, тому далі *anything*; прикметник після *anything*."
+  },
+  {
+   "id": "negation-28",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "nobody",
+    "in",
+    "the",
+    "office"
+   ],
+   "answer": [
+    "There is nobody in the office"
+   ],
+   "hint": "В офісі нікого немає.",
+   "why": "Ствердне *There is* + *nobody*: одне заперечення в реченні."
+  },
+  {
+   "id": "negation-29",
+   "type": "order",
+   "words": [
+    "I",
+    "haven't",
+    "seen",
+    "this",
+    "film",
+    "yet"
+   ],
+   "answer": [
+    "I haven't seen this film yet"
+   ],
+   "hint": "Я ще не бачив цього фільму.",
+   "why": "Перфект: *haven't* + V3; *yet* — у кінці заперечення."
+  },
+  {
+   "id": "negation-30",
+   "type": "order",
+   "words": [
+    "Don't",
+    "open",
+    "the",
+    "window",
+    "please"
+   ],
+   "answer": [
+    "Don't open the window please",
+    "Please don't open the window"
+   ],
+   "hint": "Не відчиняйте, будь ласка, вікно.",
+   "why": "Заборона: *Don't* + дієслово. *please* — на початку або в кінці."
+  },
+  {
+   "id": "negation-31",
+   "type": "order",
+   "words": [
+    "They",
+    "aren't",
+    "at",
+    "home",
+    "now"
+   ],
+   "answer": [
+    "They aren't at home now",
+    "Now they aren't at home"
+   ],
+   "hint": "Їх зараз немає вдома.",
+   "why": "Без основного дієслова заперечуємо *be*: *They aren't at home.*"
+  }
+ ]
+}

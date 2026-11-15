@@ -14,7 +14,7 @@ tags: [reported speech, no backshift, still true, he said the earth is round, it
 
 - *"The Earth goes round the Sun."* → *He explained that the Earth **goes** round the Sun.*
 - *"I live in Lviv."* → *She told me she **lives** in Lviv.* (живе й досі)
-- Якщо вводне дієслово в теперішньому — зсуву немає: *He **says** he**'s** tired.*
+- Якщо вводне дієслово в теперішньому — зсуву немає: *He **says** **he's** tired.*
 
 Нереальне й модальні *would, could, should, might, ought to* не змінюються: *"I wish I were taller."* → *She said she wished she **were** taller.*
 
@@ -51,6 +51,34 @@ tags: [reported speech, no backshift, still true, he said the earth is round, it
 
 Див. «Passive: it is said that…, have something done».
 
+## Модальні в непрямій мові
+
+| Пряма мова | Непряма мова |
+| --- | --- |
+| *must* (обов'язок) | *had to* або *must*: She said she **had to** leave. |
+| *must* (висновок) | лишається: He said it **must** be a mistake. |
+| *mustn't* | *mustn't* або *wasn't to*: She said we **mustn't** tell anyone. |
+| *needn't* | *needn't* або *didn't have to* |
+| *shall I…?* (прохання про пораду) | *should*: "What **shall** I do?" → He asked what he **should** do. |
+| *shall I…?* (пропозиція) | *offered to*: "**Shall** I carry it?" → He **offered to** carry it. |
+
+## Іменники замість дієслів
+
+У письмовому стилі повідомлення часто згортають в іменник + *that* або *to*-інфінітив:
+
+- *His **claim that** he had been at home was false.*
+- *The **announcement that** the factory would close shocked the town.*
+- *She ignored my **advice to** see a lawyer.* / *Their **refusal to** negotiate surprised everyone.*
+
+## Дистанціювання: apparently, allegedly, according to
+
+Щоб показати, що це чужі слова, а не ваше твердження:
+
+- ***According to** the report, sales fell by ten per cent.* (не *according to me* — про себе кажуть *in my opinion*)
+- ***Apparently**, they are getting divorced.* — кажуть, що; схоже, що.
+- *He **allegedly** stole the money.* — як стверджують (юридична обережність).
+- *The company **is alleged / understood / rumoured to** be losing money.*
+
 ## Стислий переказ
 
 Не обов'язково переказувати кожне слово. Дієслово-повідомлення передає суть:
@@ -66,6 +94,7 @@ tags: [reported speech, no backshift, still true, he said the earth is round, it
 3. Наказ чи прохання — *tell / ask* + людина + *(not) to*.
 4. *suggest, insist, recommend* — *that (should)* або *-ing*, без *to*.
 5. Джерело невідоме — *It is said that…* / *He is said to…*
+6. *must* про висновок і *would, could, should, might* лишаються без змін; *shall* у питанні → *should* або *offered to*.
 
 ## Пастки перекладу
 
@@ -81,3 +110,5 @@ tags: [reported speech, no backshift, still true, he said the earth is round, it
 - ✗ *The doctor told me don't eat sugar.* → ✓ *The doctor told me **not to eat** sugar.*
 - ✗ *He asked me that I was ready.* → ✓ *He asked me **if** I was ready.* / *He asked me **whether** I was ready.*
 - ✗ *It is said him to be very rich.* → ✓ ***He is said** to be very rich.* / ***It is said that** he is very rich.*
+- ✗ *According to me, the film was too long.* → ✓ ***In my opinion**, the film was too long.*
+- ✗ *The thief is believed to leave the country last night.* → ✓ *The thief is believed **to have left** the country last night.*

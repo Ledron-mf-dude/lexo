@@ -107,7 +107,7 @@
   {
    "id": "questions-9",
    "type": "choice",
-   "q": "___ bag is this?",
+   "q": "___ bag is this? — It's Anna's.",
    "options": [
     "Who",
     "Whose",
@@ -334,6 +334,183 @@
     "like"
    ],
    "why": "*What does she look like?* питає про зовнішність. *like* — прийменник, він обов'язковий і стоїть у кінці."
+  },
+  {
+   "id": "questions-28",
+   "type": "choice",
+   "q": "___ your parents at home now?",
+   "options": [
+    "Do",
+    "Is",
+    "Are",
+    "Does"
+   ],
+   "answer": 2,
+   "why": "Питання з *be*: дієслово саме стає перед підметом, *do* не потрібне. *your parents* — множина, тому *Are*. *Do your parents at home* — помилка: у реченні немає іншого дієслова, крім *be*."
+  },
+  {
+   "id": "questions-29",
+   "type": "choice",
+   "q": "___ there a supermarket near your house?",
+   "options": [
+    "Does",
+    "Are",
+    "Have",
+    "Is"
+   ],
+   "answer": 3,
+   "why": "Питання до *there is*: міняємо місцями — *Is there…?* *a supermarket* — однина, тому *Is*, не *Are*. З *there is* допоміжне *do* не вживаємо."
+  },
+  {
+   "id": "questions-30",
+   "type": "choice",
+   "q": "Where ___ you yesterday evening?",
+   "options": [
+    "did",
+    "was",
+    "were",
+    "are"
+   ],
+   "answer": 2,
+   "why": "Минулий час від *be* з *you* — *were*: *Where were you?* *did* потребувало б ще одного дієслова (*Where did you go?*); *was* — для *I / he / she / it*."
+  },
+  {
+   "id": "questions-31",
+   "type": "choice",
+   "q": "What ___ she doing at the moment?",
+   "options": [
+    "does",
+    "do",
+    "are",
+    "is"
+   ],
+   "answer": 3,
+   "why": "Present Continuous: питання утворює *be* — *What is she doing?* *does* вживаємо з початковою формою (*What does she do?* — ким працює), а не з *-ing*."
+  },
+  {
+   "id": "questions-32",
+   "type": "choice",
+   "q": "\"Do you want tea or coffee?\" — \"___\"",
+   "options": [
+    "Yes, I do.",
+    "No, I don't.",
+    "Coffee, please.",
+    "Yes, I want."
+   ],
+   "answer": 2,
+   "why": "Питання з *or* пропонує вибір, тому відповідаємо одним із варіантів, а не *yes / no*. *Yes, I want* — неправильна коротка відповідь у будь-якому разі."
+  },
+  {
+   "id": "questions-33",
+   "type": "choice",
+   "q": "___ your brother got a car?",
+   "options": [
+    "Does",
+    "Is",
+    "Has",
+    "Do"
+   ],
+   "answer": 2,
+   "why": "З *have got* питання утворює саме *have / has*: *Has your brother got a car?* З *does* було б *Does your brother have a car?* — без *got*."
+  },
+  {
+   "id": "questions-34",
+   "type": "fill",
+   "q": "What ___ your sister do? — She's a nurse.",
+   "answer": [
+    "does"
+   ],
+   "why": "*What does she do?* — «ким вона працює?». *your sister* = *she*, тому *does*; далі *do* — це вже основне дієслово."
+  },
+  {
+   "id": "questions-35",
+   "type": "fill",
+   "q": "___ you tired? — Yes, a little.",
+   "answer": [
+    "Are"
+   ],
+   "why": "*tired* — прикметник, тому потрібне *be*: *Are you tired?* Не *Do you tired*."
+  },
+  {
+   "id": "questions-36",
+   "type": "fill",
+   "q": "When ___ the lesson start yesterday?",
+   "answer": [
+    "did"
+   ],
+   "why": "*yesterday* — Past Simple: допоміжне *did* + початкова форма *start*."
+  },
+  {
+   "id": "questions-37",
+   "type": "fill",
+   "q": "___ you help me with this bag, please?",
+   "answer": [
+    "Can",
+    "Could",
+    "Will",
+    "Would"
+   ],
+   "why": "Прохання починаємо з модального: *Can / Could / Will / Would you help me?* Модальне саме стає перед підметом, *do* не потрібне."
+  },
+  {
+   "id": "questions-38",
+   "type": "order",
+   "words": [
+    "Is",
+    "there",
+    "a",
+    "bank",
+    "near",
+    "here"
+   ],
+   "answer": [
+    "Is there a bank near here"
+   ],
+   "why": "Питання до *there is*: *Is there* + іменник + місце."
+  },
+  {
+   "id": "questions-39",
+   "type": "order",
+   "words": [
+    "Why",
+    "were",
+    "you",
+    "late",
+    "this",
+    "morning"
+   ],
+   "answer": [
+    "Why were you late this morning"
+   ],
+   "why": "Питальне слово + *be* (*were*) + підмет: з *be* допоміжне *did* не потрібне."
+  },
+  {
+   "id": "questions-40",
+   "type": "order",
+   "words": [
+    "Does",
+    "your",
+    "mother",
+    "speak",
+    "English"
+   ],
+   "answer": [
+    "Does your mother speak English"
+   ],
+   "why": "Питання «так / ні» у Present Simple: *Does* + підмет + початкова форма (*speak*, без *-s*)."
+  },
+  {
+   "id": "questions-41",
+   "type": "choice",
+   "q": "Which question is correct?",
+   "options": [
+    "Does she likes coffee?",
+    "Do she like coffee?",
+    "Is she like coffee?",
+    "Does she like coffee?"
+   ],
+   "answer": 3,
+   "why": "Для *he / she / it* у Present Simple — *does*, а після нього початкова форма без *-s*: *Does she like…?* Закінчення *-s* уже «забрало» *does*; *is* з дієсловом *like* не поєднується."
   }
  ]
 }

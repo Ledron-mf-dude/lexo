@@ -23,12 +23,16 @@ tags: [lie, lay, lay down, lie down, laid, lain, lying, лежати, лягат
 - *I'm tired. I'm going to **lie** down.*
 - *The book is **lying** on the table.*
 - *Yesterday I **lay** in bed until ten.* — минулий час від *lie*.
+- *The letter has **lain** on his desk for a week.* — третя форма; у розмові частіше *has been lying*.
+
+У розмові носії часто кажуть *lay down* замість *lie down*, але в письмі й на іспитах це помилка.
 
 ## Lay: класти (є що класти)
 
 - *Please **lay** the papers on my desk.*
 - *Chickens **lay** eggs.*
-- ***lay the table*** — накривати на стіл: *Could you **lay** the table for dinner?*
+- ***lay the table*** — накривати на стіл (BrE; AmE *set the table*): *Could you **lay** the table for dinner?*
+- Правопис: *laid*, не ~~*layed*~~; *lying*, не ~~*lieing*~~.
 
 ## Як вибрати
 
@@ -50,3 +54,4 @@ tags: [lie, lay, lay down, lie down, laid, lain, lying, лежати, лягат
 - ✗ *Your phone is laying on the kitchen table.* → ✓ *Your phone is **lying** on the kitchen table.*
 - ✗ *She lay the plates on the table and called us.* → ✓ *She **laid** the plates on the table and called us.*
 - ✗ *He lay to the police about where he was.* → ✓ *He **lied** to the police about where he was.*
+- ✗ *The cat has laid on my bed all day.* → ✓ *The cat has **lain** on my bed all day.* / *The cat has **been lying** on my bed all day.*
