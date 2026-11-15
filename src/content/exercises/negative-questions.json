@@ -1,0 +1,407 @@
+{
+ "questions": [
+  {
+   "id": "negative-questions-1",
+   "type": "choice",
+   "q": "___ you like chocolate? I thought everybody did!",
+   "options": [
+    "Not do",
+    "Do not",
+    "Don't",
+    "Aren't"
+   ],
+   "answer": 2,
+   "why": "Розмовне заперечне питання: допоміжне з *n't* перед підметом — *Don't you like…?* Повне *not* стоїть після підмета (*Do you not like…?*), тому *Do not you* — помилка. *Aren't* не поєднується з дієсловом *like*."
+  },
+  {
+   "id": "negative-questions-2",
+   "type": "choice",
+   "q": "\"Didn't you lock the door?\" — \"___. I'm sure I did it before we left.\"",
+   "options": [
+    "No, I did",
+    "Yes, I did",
+    "Yes, I didn't",
+    "No, I didn't"
+   ],
+   "answer": 1,
+   "why": "Відповідь залежить від факту: двері замкнув — *Yes, I did.* *No, I did* і *Yes, I didn't* неможливі: *yes* завжди зі ствердним дієсловом, *no* — із заперечним."
+  },
+  {
+   "id": "negative-questions-3",
+   "type": "choice",
+   "q": "\"Don't you eat meat?\" — \"___. I've been a vegetarian for years.\"",
+   "options": [
+    "No, I don't",
+    "Yes, I do",
+    "Yes, I don't",
+    "No, I do"
+   ],
+   "answer": 0,
+   "why": "М'яса не їм — *No, I don't.* Українське «так, не їм» англійською неможливе: згода із запереченням починається з *No*."
+  },
+  {
+   "id": "negative-questions-4",
+   "type": "choice",
+   "q": "___ a wonderful evening! I wish it would never end.",
+   "options": [
+    "Isn't it",
+    "Doesn't it",
+    "Is not it",
+    "Isn't there"
+   ],
+   "answer": 0,
+   "why": "Заперечне питання як вигук-захоплення: *Isn't it a wonderful evening!* Відповіді воно не потребує. *Is not it* — неможливий порядок слів."
+  },
+  {
+   "id": "negative-questions-5",
+   "type": "choice",
+   "q": "You look exhausted. Why ___ you take a few days off?",
+   "options": [
+    "not",
+    "didn't",
+    "aren't",
+    "don't"
+   ],
+   "answer": 3,
+   "why": "*Why don't you* + дієслово — порада щодо теперішнього чи майбутнього. *Why didn't you…?* питало б про минуле; після *Why not* не стоїть підмет (*Why not take…*)."
+  },
+  {
+   "id": "negative-questions-6",
+   "type": "choice",
+   "q": "___ we order a pizza tonight? I don't feel like cooking.",
+   "options": [
+    "Why not",
+    "Why don't",
+    "Why aren't",
+    "Why we don't"
+   ],
+   "answer": 1,
+   "why": "*Why don't we…?* — пропозиція зробити щось разом. *Why not* вживають без підмета: *Why not order a pizza?* У питанні допоміжне стоїть перед підметом, тому не *Why we don't*."
+  },
+  {
+   "id": "negative-questions-7",
+   "type": "choice",
+   "q": "Why ___ me you were coming? I would have met you at the station.",
+   "options": [
+    "don't you tell",
+    "you didn't tell",
+    "didn't you tell",
+    "didn't you told"
+   ],
+   "answer": 2,
+   "why": "Питання про причину в минулому з докором: *Why didn't you tell me?* Порядок — допоміжне перед підметом; після *didn't* — початкова форма (*tell*)."
+  },
+  {
+   "id": "negative-questions-8",
+   "type": "choice",
+   "q": "___ that your sister over there, in the red coat?",
+   "options": [
+    "Isn't",
+    "Doesn't",
+    "Aren't",
+    "Don't"
+   ],
+   "answer": 0,
+   "why": "Перевіряємо здогад («це ж твоя сестра?»): заперечне питання з *be* — *Isn't that your sister?* *that* — однина, тому не *Aren't*."
+  },
+  {
+   "id": "negative-questions-9",
+   "type": "choice",
+   "q": "Which sentence is formal and correct?",
+   "options": [
+    "Do not you agree?",
+    "Do you not agree?",
+    "Don't you not agree?",
+    "Not do you agree?"
+   ],
+   "answer": 1,
+   "why": "У формальному стилі без скорочення *not* стоїть після підмета: *Do you not agree?* *Do not you* — неможливий порядок; *Don’t you not* — подвійне заперечення."
+  },
+  {
+   "id": "negative-questions-10",
+   "type": "choice",
+   "q": "___ I told you a hundred times not to leave your bike there?",
+   "options": [
+    "Haven't",
+    "Didn't",
+    "Don't",
+    "Aren't"
+   ],
+   "answer": 0,
+   "why": "Докір про те, що траплялося багато разів аж до тепер, — Present Perfect: *Haven't I told you…?* На час указує третя форма *told* без *did*."
+  },
+  {
+   "id": "negative-questions-11",
+   "type": "choice",
+   "q": "\"___ you come in and sit down?\" — \"Thank you, that's very kind.\"",
+   "options": [
+    "Don't",
+    "Aren't",
+    "Won't",
+    "Didn't"
+   ],
+   "answer": 2,
+   "why": "*Won't you…?* — ввічливе запрошення: «чи не зайдете?». *Don't you come in?* звучало б як здивоване питання про звичку."
+  },
+  {
+   "id": "negative-questions-12",
+   "type": "choice",
+   "q": "You're shivering. ___ cold?",
+   "options": [
+    "Don't you",
+    "Aren't you",
+    "Isn't you",
+    "Are not you"
+   ],
+   "answer": 1,
+   "why": "*cold* — прикметник, тому потрібне *be*: *Aren't you cold?* — здивування («хіба тобі не холодно?»). З *you* — *aren't*, не *isn't*."
+  },
+  {
+   "id": "negative-questions-13",
+   "type": "choice",
+   "q": "\"Isn't Maksym coming to the party?\" — \"___. He has to work late tonight.\"",
+   "options": [
+    "Yes, he is",
+    "Yes, he isn't",
+    "No, he is",
+    "No, he isn't"
+   ],
+   "answer": 3,
+   "why": "Він не прийде, тому *No, he isn't.* Дивіться на факт, а не на форму питання."
+  },
+  {
+   "id": "negative-questions-14",
+   "type": "choice",
+   "q": "___ she know that the meeting has been cancelled? Someone should tell her.",
+   "options": [
+    "Isn't",
+    "Don't",
+    "Doesn't",
+    "Haven't"
+   ],
+   "answer": 2,
+   "why": "Present Simple, третя особа однини — *Doesn't she know…?* Після *doesn't* — початкова форма без *-s*."
+  },
+  {
+   "id": "negative-questions-15",
+   "type": "choice",
+   "q": "Who ___ the email about the deadline? Please raise your hand.",
+   "options": [
+    "hasn't received",
+    "not received",
+    "hasn't receive",
+    "didn't received"
+   ],
+   "answer": 0,
+   "why": "Заперечне питання до підмета: *Who hasn't received…?* — допоміжне потрібне, після *hasn't* — третя форма. Після *didn't* була б початкова форма (*receive*)."
+  },
+  {
+   "id": "negative-questions-16",
+   "type": "choice",
+   "q": "Which question is simply a neutral request for information?",
+   "options": [
+    "Don't you speak French?",
+    "Isn't it cold today?",
+    "Didn't you call her?",
+    "Do you speak French?"
+   ],
+   "answer": 3,
+   "why": "Звичайне питання без *not* нічого не припускає. Заперечне показує очікування мовця: «я думав, що ти говориш», «мені здається, що холодно»."
+  },
+  {
+   "id": "negative-questions-17",
+   "type": "fill",
+   "q": "___ you seen this film before? I thought we watched it together.",
+   "answer": [
+    "Haven't"
+   ],
+   "why": "Здивування + Present Perfect (*seen … before*): *Haven't you seen…?* Друге речення показує, що мовець очікував «так», тому питання заперечне.",
+   "hint": "(заперечна форма)"
+  },
+  {
+   "id": "negative-questions-18",
+   "type": "fill",
+   "q": "Why ___ we go for a walk? It's such a nice evening.",
+   "answer": [
+    "don't"
+   ],
+   "why": "*Why don't we…?* — пропозиція зробити щось разом."
+  },
+  {
+   "id": "negative-questions-19",
+   "type": "fill",
+   "q": "\"Didn't you enjoy the concert?\" — \"___, I did. It was brilliant!\"",
+   "answer": [
+    "Yes"
+   ],
+   "why": "Концерт сподобався — відповідаємо за фактом: *Yes, I did.* Після *yes* — ствердне дієслово."
+  },
+  {
+   "id": "negative-questions-20",
+   "type": "fill",
+   "q": "\"Don't you have a car?\" — \"___, I don't. I always take the bus.\"",
+   "answer": [
+    "No"
+   ],
+   "why": "Машини немає — *No, I don't.* Українське «так, не маю» тут не працює."
+  },
+  {
+   "id": "negative-questions-21",
+   "type": "fill",
+   "q": "___ it strange that nobody has called? I'm starting to worry.",
+   "answer": [
+    "Isn't"
+   ],
+   "why": "Мовець вважає, що це дивно, і чекає згоди: *Isn't it strange…?*",
+   "hint": "(заперечна форма)"
+  },
+  {
+   "id": "negative-questions-22",
+   "type": "fill",
+   "q": "Why ___ you tell me yesterday that you were ill?",
+   "answer": [
+    "didn't"
+   ],
+   "why": "*yesterday* — Past Simple: *Why didn't you tell me?* — докір або прохання пояснити."
+  },
+  {
+   "id": "negative-questions-23",
+   "type": "fill",
+   "q": "Why not ___ (ask) your parents for advice?",
+   "answer": [
+    "ask"
+   ],
+   "why": "*Why not* + початкова форма без *to* й без підмета: *Why not ask…?*"
+  },
+  {
+   "id": "negative-questions-24",
+   "type": "fill",
+   "q": "___ I on the guest list? I'm sure I sent my reply.",
+   "answer": [
+    "Aren't"
+   ],
+   "why": "З *I* заперечне питання — *Aren't I…?* (форми *amn't* немає; формально — *Am I not…?*).",
+   "hint": "(заперечна форма)"
+  },
+  {
+   "id": "negative-questions-25",
+   "type": "fill",
+   "q": "___ you hear me? I've called you three times!",
+   "answer": [
+    "Can't",
+    "Didn't",
+    "Don't"
+   ],
+   "why": "Роздратоване здивування: *Can't you hear me?* Можливі також *Didn't you hear me?* і *Don't you hear me?*",
+   "hint": "(заперечна форма)"
+  },
+  {
+   "id": "negative-questions-26",
+   "type": "fill",
+   "q": "Do you ___ think we should wait for the others? (формально)",
+   "answer": [
+    "not"
+   ],
+   "why": "У формальному варіанті *not* стоїть після підмета: *Do you not think…?*"
+  },
+  {
+   "id": "negative-questions-27",
+   "type": "order",
+   "words": [
+    "Don't",
+    "you",
+    "want",
+    "to",
+    "come",
+    "with",
+    "us"
+   ],
+   "answer": [
+    "Don't you want to come with us"
+   ],
+   "why": "Заперечне питання: *Don't* + підмет + дієслово — здивування («хіба ти не хочеш?»)."
+  },
+  {
+   "id": "negative-questions-28",
+   "type": "order",
+   "words": [
+    "Why",
+    "didn't",
+    "you",
+    "call",
+    "me",
+    "last",
+    "night"
+   ],
+   "answer": [
+    "Why didn't you call me last night"
+   ],
+   "why": "*Why* + *didn't* + підмет + початкова форма: питання про причину в минулому."
+  },
+  {
+   "id": "negative-questions-29",
+   "type": "order",
+   "words": [
+    "Isn't",
+    "that",
+    "the",
+    "man",
+    "from",
+    "the",
+    "bank"
+   ],
+   "answer": [
+    "Isn't that the man from the bank"
+   ],
+   "why": "*Isn't that…?* — перевіряємо здогад: «це ж той чоловік із банку?»"
+  },
+  {
+   "id": "negative-questions-30",
+   "type": "order",
+   "words": [
+    "Why",
+    "don't",
+    "we",
+    "take",
+    "a",
+    "taxi"
+   ],
+   "answer": [
+    "Why don't we take a taxi"
+   ],
+   "why": "*Why don't we* + дієслово — пропозиція зробити щось разом: «а чому б нам не взяти таксі?»"
+  },
+  {
+   "id": "negative-questions-31",
+   "type": "order",
+   "words": [
+    "Haven't",
+    "you",
+    "finished",
+    "your",
+    "homework",
+    "yet"
+   ],
+   "answer": [
+    "Haven't you finished your homework yet"
+   ],
+   "why": "Present Perfect у заперечному питанні з *yet* — здивування, що досі не зроблено."
+  },
+  {
+   "id": "negative-questions-32",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "not",
+    "remember",
+    "my",
+    "name"
+   ],
+   "answer": [
+    "Do you not remember my name"
+   ],
+   "why": "Формальний варіант: *Do* + підмет + *not* + дієслово."
+  }
+ ]
+}

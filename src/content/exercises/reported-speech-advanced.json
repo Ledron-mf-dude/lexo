@@ -163,7 +163,7 @@
    "answer": [
     "to"
    ],
-   "why": "Прохання — *asked me to help*."
+   "why": "Прохання (*Can you…?*) переказуємо як *ask* + особа + *to*-інфінітив: *She asked me to help her.*"
   },
   {
    "id": "reported-speech-advanced-14",
@@ -184,7 +184,7 @@
     "was",
     "has been"
    ],
-   "why": "Безособовий зворот — *It is reported that…*"
+   "why": "Безособовий зворот: *It is / was / has been reported that…* — «повідомляють, що»; джерело не називаємо."
   },
   {
    "id": "reported-speech-advanced-16",
@@ -194,7 +194,7 @@
     "taking",
     "having taken"
    ],
-   "why": "*admit* + *-ing* (або *having taken*)."
+   "why": "*admit* + *-ing* або *having* + третя форма: *He admitted taking / having taken my pen.*"
   },
   {
    "id": "reported-speech-advanced-17",
@@ -228,7 +228,191 @@
    "answer": [
     "He told us not to be late"
    ],
-   "why": "Заборона — *told us not to be late*."
+   "why": "Заперечний наказ: *tell* + особа + *not to* + дієслово — *He told us not to be late.*"
+  },
+  {
+   "id": "reported-speech-advanced-19",
+   "type": "choice",
+   "q": "\"What shall I do?\" → He asked me what he ___ do.",
+   "options": [
+    "shall",
+    "should",
+    "would have",
+    "will"
+   ],
+   "answer": 1,
+   "why": "*shall* у питанні-проханні про пораду в непрямій мові стає *should*: *He asked what he should do.*"
+  },
+  {
+   "id": "reported-speech-advanced-20",
+   "type": "choice",
+   "q": "\"Shall I open the window?\" → She ___ the window.",
+   "options": [
+    "asked to open",
+    "offered to open",
+    "suggested to open",
+    "said opening"
+   ],
+   "answer": 1,
+   "why": "*Shall I…?* як пропозиція допомоги переказуємо через *offer to*: *She offered to open the window.* *suggest to open* — неможлива схема."
+  },
+  {
+   "id": "reported-speech-advanced-21",
+   "type": "choice",
+   "q": "\"It must be a mistake.\" → He said it ___ a mistake.",
+   "options": [
+    "had to be",
+    "must have",
+    "must be",
+    "must to be"
+   ],
+   "answer": 2,
+   "why": "*must* у значенні логічного висновку не зсувається: *He said it must be a mistake.* *had to* заміняє тільки *must*-обов’язок."
+  },
+  {
+   "id": "reported-speech-advanced-22",
+   "type": "choice",
+   "q": "His ___ that he had never met the victim was later proved false.",
+   "options": [
+    "telling",
+    "claim",
+    "say",
+    "said"
+   ],
+   "answer": 1,
+   "why": "Іменник + *that*-речення замість дієслова: *his claim that…* — «його твердження, що…». Це типово для письмового стилю."
+  },
+  {
+   "id": "reported-speech-advanced-23",
+   "type": "choice",
+   "q": "___ the latest survey, most people work from home at least once a week.",
+   "options": [
+    "Apparently",
+    "According",
+    "Allegedly to",
+    "According to"
+   ],
+   "answer": 3,
+   "why": "*According to* + джерело — «згідно з». *Apparently* стоїть без додатка; *According* без *to* неможливе."
+  },
+  {
+   "id": "reported-speech-advanced-24",
+   "type": "choice",
+   "q": "The company is ___ to be losing millions every month.",
+   "options": [
+    "said that",
+    "rumoured",
+    "telling",
+    "saying"
+   ],
+   "answer": 1,
+   "why": "Підмет + *is rumoured / said / believed* + *to*-інфінітив: «подейкують, що компанія втрачає…». *is said that* можливе лише з *It*: *It is said that…*"
+  },
+  {
+   "id": "reported-speech-advanced-25",
+   "type": "choice",
+   "q": "The minister is believed ___ last night.",
+   "options": [
+    "to resign",
+    "resigning",
+    "to have resigned",
+    "that he resigned"
+   ],
+   "answer": 2,
+   "why": "Дія в минулому відносно моменту мовлення (*last night*) — перфектний інфінітив: *is believed to have resigned*."
+  },
+  {
+   "id": "reported-speech-advanced-26",
+   "type": "choice",
+   "q": "She demanded that the manager ___ to her immediately.",
+   "options": [
+    "speaks",
+    "spoke",
+    "speak",
+    "would speak"
+   ],
+   "answer": 2,
+   "why": "Після *demand, insist, suggest that* у формальному стилі — subjunctive: початкова форма для всіх осіб (*speak*) або *should speak*."
+  },
+  {
+   "id": "reported-speech-advanced-27",
+   "type": "choice",
+   "q": "\"I wish I had more time.\" → She said she wished she ___ more time.",
+   "options": [
+    "has",
+    "had had",
+    "had",
+    "would had"
+   ],
+   "answer": 2,
+   "why": "Нереальний минулий час після *wish* у непрямій мові не зсувається: *she wished she had more time*."
+  },
+  {
+   "id": "reported-speech-advanced-28",
+   "type": "fill",
+   "q": "\"You needn't wait for me.\" → He said we ___ wait for him.",
+   "answer": [
+    "needn't",
+    "didn't have to",
+    "did not have to",
+    "didn't need to",
+    "need not"
+   ],
+   "why": "*needn't* може лишитися або стати *didn't have to*: «не було потреби чекати»."
+  },
+  {
+   "id": "reported-speech-advanced-29",
+   "type": "fill",
+   "q": "He ___ stole the documents, but nothing has been proved yet.",
+   "answer": [
+    "allegedly"
+   ],
+   "why": "*allegedly* — «як стверджують»: обережне слово для непідтверджених звинувачень.",
+   "hint": "(як стверджують)"
+  },
+  {
+   "id": "reported-speech-advanced-30",
+   "type": "fill",
+   "q": "Their refusal ___ (negotiate) made the strike inevitable.",
+   "answer": [
+    "to negotiate"
+   ],
+   "why": "Іменник *refusal* (як і дієслово *refuse*) + *to*-інфінітив: *their refusal to negotiate*."
+  },
+  {
+   "id": "reported-speech-advanced-31",
+   "type": "order",
+   "words": [
+    "The",
+    "suspect",
+    "is",
+    "thought",
+    "to",
+    "have",
+    "fled",
+    "abroad"
+   ],
+   "answer": [
+    "The suspect is thought to have fled abroad"
+   ],
+   "why": "Підмет + *is thought* + перфектний інфінітив (*to have fled*): дія сталася раніше."
+  },
+  {
+   "id": "reported-speech-advanced-32",
+   "type": "order",
+   "words": [
+    "She",
+    "insisted",
+    "that",
+    "he",
+    "apologise",
+    "at",
+    "once"
+   ],
+   "answer": [
+    "She insisted that he apologise at once"
+   ],
+   "why": "*insist that* + підмет + початкова форма (subjunctive): *he apologise*, без *-s*."
   }
  ]
 }

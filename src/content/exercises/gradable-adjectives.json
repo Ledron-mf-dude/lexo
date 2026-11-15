@@ -1,0 +1,411 @@
+{
+ "questions": [
+  {
+   "id": "gradable-adjectives-1",
+   "type": "choice",
+   "q": "After the marathon I was ___ exhausted.",
+   "options": [
+    "absolutely",
+    "very",
+    "a bit",
+    "fairly"
+   ],
+   "answer": 0,
+   "why": "*exhausted* — крайній прикметник (= *very tired*), тому з ним *absolutely* (або *really*). *very*, *a bit* і *fairly* стоять лише з градуйованими: *very tired*."
+  },
+  {
+   "id": "gradable-adjectives-2",
+   "type": "choice",
+   "q": "It's ___ cold today. Take a jacket.",
+   "options": [
+    "absolutely",
+    "completely",
+    "very",
+    "utterly"
+   ],
+   "answer": 2,
+   "why": "*cold* — градуйований прикметник, тож *very cold*. *absolutely*, *completely*, *utterly* поєднуються з неградуйованими: *absolutely freezing*."
+  },
+  {
+   "id": "gradable-adjectives-3",
+   "type": "choice",
+   "q": "The view from the top was ___.",
+   "options": [
+    "very fantastic",
+    "absolutely fantastic",
+    "fairly fantastic",
+    "a bit fantastic"
+   ],
+   "answer": 1,
+   "why": "*fantastic* — крайній прикметник, тому *absolutely fantastic*. Із *very*, *fairly* чи *a bit* крайні прикметники не вживають."
+  },
+  {
+   "id": "gradable-adjectives-4",
+   "type": "choice",
+   "q": "It's ___ impossible to get tickets now — they sold out in an hour.",
+   "options": [
+    "a bit",
+    "slightly",
+    "fairly",
+    "almost"
+   ],
+   "answer": 3,
+   "why": "*impossible* — абсолютний прикметник: до межі може бракувати трохи, тому *almost impossible*. Слабкі підсилювачі *a bit*, *slightly*, *fairly* з абсолютними не вживають."
+  },
+  {
+   "id": "gradable-adjectives-5",
+   "type": "choice",
+   "q": "Which word goes with BOTH «tired» and «exhausted»?",
+   "options": [
+    "very",
+    "absolutely",
+    "really",
+    "completely"
+   ],
+   "answer": 2,
+   "why": "*really* пасує і до градуйованих, і до неградуйованих: *really tired*, *really exhausted*. *very* — лише з градуйованими, *absolutely* і *completely* — лише з неградуйованими."
+  },
+  {
+   "id": "gradable-adjectives-6",
+   "type": "choice",
+   "q": "You're ___ right. I should have listened to you.",
+   "options": [
+    "quite",
+    "fairly",
+    "a bit",
+    "slightly"
+   ],
+   "answer": 0,
+   "why": "*right* — абсолютний прикметник; з ним *quite* означає «цілком»: *You're quite right.* *fairly*, *a bit*, *slightly* поєднуються лише з градуйованими."
+  },
+  {
+   "id": "gradable-adjectives-7",
+   "type": "choice",
+   "q": "Today is ___ than yesterday.",
+   "options": [
+    "more freezing",
+    "colder",
+    "more boiling",
+    "freezinger"
+   ],
+   "answer": 1,
+   "why": "Крайні прикметники не мають ступенів порівняння. Порівнюємо звичайним прикметником: *colder than yesterday*."
+  },
+  {
+   "id": "gradable-adjectives-8",
+   "type": "choice",
+   "q": "___ is their new house?",
+   "options": [
+    "How enormous",
+    "How huge",
+    "How big",
+    "How tiny"
+   ],
+   "answer": 2,
+   "why": "Після *how* у питанні стоїть градуйований прикметник: *How big is it?* *enormous*, *huge*, *tiny* — крайні й після *how* у питанні не вживаються."
+  },
+  {
+   "id": "gradable-adjectives-9",
+   "type": "choice",
+   "q": "It's ___ unlikely that the shop will open on Sunday.",
+   "options": [
+    "high",
+    "highly",
+    "deeply",
+    "bitterly"
+   ],
+   "answer": 1,
+   "why": "Стале поєднання — *highly unlikely* («дуже малоймовірно»). *high* — прикметник, а *deeply* і *bitterly* з *unlikely* не поєднуються."
+  },
+  {
+   "id": "gradable-adjectives-10",
+   "type": "choice",
+   "q": "Thank you so much. We are ___ grateful for your help.",
+   "options": [
+    "deeply",
+    "deep",
+    "highly",
+    "wide"
+   ],
+   "answer": 0,
+   "why": "Стале поєднання — *deeply grateful*. *deep* — прикметник; *highly grateful* і *wide grateful* так не кажуть."
+  },
+  {
+   "id": "gradable-adjectives-11",
+   "type": "choice",
+   "q": "It was a ___ cold January morning.",
+   "options": [
+    "bitter",
+    "highly",
+    "bitterly",
+    "fully"
+   ],
+   "answer": 2,
+   "why": "Стале поєднання — *bitterly cold* («пронизливо холодно»). *bitter* — прикметник, а *highly* і *fully* з *cold* не вживають."
+  },
+  {
+   "id": "gradable-adjectives-12",
+   "type": "choice",
+   "q": "The concert hall was ___ — there wasn't a single seat free.",
+   "options": [
+    "very packed",
+    "a bit packed",
+    "fairly packed",
+    "absolutely packed"
+   ],
+   "answer": 3,
+   "why": "*packed* — крайній прикметник (= *very crowded*), тому *absolutely packed*. *very*, *a bit*, *fairly* стоять із градуйованими: *very crowded*."
+  },
+  {
+   "id": "gradable-adjectives-13",
+   "type": "choice",
+   "q": "The two plans are ___ different. We can't combine them.",
+   "options": [
+    "completely",
+    "a bit",
+    "fairly",
+    "very much"
+   ],
+   "answer": 0,
+   "why": "Зміст речення — «абсолютно різні», і для цього *completely different* (також *totally*, *quite*). *a bit* і *fairly different* дають слабку різницю, що не пасує до другого речення; *very much different* не вживають."
+  },
+  {
+   "id": "gradable-adjectives-14",
+   "type": "choice",
+   "q": "Don't worry. It's ___ normal to feel nervous before an exam.",
+   "options": [
+    "perfect",
+    "perfectly",
+    "fully",
+    "highly"
+   ],
+   "answer": 1,
+   "why": "Стале поєднання — *perfectly normal* («цілком нормально»). *perfect* — прикметник; *fully normal* і *highly normal* так не кажуть."
+  },
+  {
+   "id": "gradable-adjectives-15",
+   "type": "choice",
+   "q": "The comedy was ___ — we laughed all evening.",
+   "options": [
+    "very hilarious",
+    "fairly hilarious",
+    "absolutely hilarious",
+    "slightly hilarious"
+   ],
+   "answer": 2,
+   "why": "*hilarious* — крайній відповідник *funny*, тому *absolutely hilarious*. З *very*, *fairly* чи *slightly* — *funny*: *very funny*."
+  },
+  {
+   "id": "gradable-adjectives-16",
+   "type": "choice",
+   "q": "The hotel was ___ good, but nothing special.",
+   "options": [
+    "absolutely",
+    "completely",
+    "totally",
+    "quite"
+   ],
+   "answer": 3,
+   "why": "З градуйованим *good* *quite* означає «досить»: «досить добрий, але нічого особливого». *absolutely*, *completely*, *totally* з *good* не поєднують, і вони суперечили б «nothing special»."
+  },
+  {
+   "id": "gradable-adjectives-17",
+   "type": "fill",
+   "q": "I haven't eaten all day. I'm absolutely ___. (hungry)",
+   "answer": [
+    "starving"
+   ],
+   "why": "Після *absolutely* потрібен крайній прикметник: *hungry* → *starving*.",
+   "hint": "(крайній відповідник hungry)"
+  },
+  {
+   "id": "gradable-adjectives-18",
+   "type": "fill",
+   "q": "The kitchen floor was absolutely ___. Nobody had cleaned it for weeks. (dirty)",
+   "answer": [
+    "filthy"
+   ],
+   "why": "Крайній відповідник *dirty* — *filthy*; саме його підсилює *absolutely*.",
+   "hint": "(крайній відповідник dirty)"
+  },
+  {
+   "id": "gradable-adjectives-19",
+   "type": "fill",
+   "q": "We got caught in the rain and were absolutely ___. (wet)",
+   "answer": [
+    "soaked",
+    "drenched",
+    "soaking"
+   ],
+   "why": "Крайній відповідник *wet* — *soaked* (також *drenched*, розмовне *soaking*).",
+   "hint": "(крайній відповідник wet)"
+  },
+  {
+   "id": "gradable-adjectives-20",
+   "type": "fill",
+   "q": "Their flat is very ___, just one small room. (tiny / small)",
+   "answer": [
+    "small"
+   ],
+   "why": "Після *very* потрібен градуйований прикметник: *very small*. *tiny* — крайній: *absolutely tiny*.",
+   "hint": "(tiny / small)"
+  },
+  {
+   "id": "gradable-adjectives-21",
+   "type": "fill",
+   "q": "The bus was ___ empty — only the driver and me. (майже)",
+   "answer": [
+    "almost",
+    "nearly",
+    "practically",
+    "virtually"
+   ],
+   "why": "*empty* — абсолютний прикметник, тому «майже» — *almost / nearly / practically / virtually empty*.",
+   "hint": "(майже)"
+  },
+  {
+   "id": "gradable-adjectives-22",
+   "type": "fill",
+   "q": "The baby is fast ___ in her cot. (міцно спить)",
+   "answer": [
+    "asleep"
+   ],
+   "why": "Стале поєднання — *fast asleep* («міцно спить»). *fast* тут не означає «швидко»."
+  },
+  {
+   "id": "gradable-adjectives-23",
+   "type": "fill",
+   "q": "My father was ___ furious when he saw the car. (absolutely / very)",
+   "answer": [
+    "absolutely"
+   ],
+   "why": "*furious* — крайній відповідник *angry*, тому *absolutely furious*. *very* — з *angry*: *very angry*.",
+   "hint": "(absolutely / very)"
+  },
+  {
+   "id": "gradable-adjectives-24",
+   "type": "fill",
+   "q": "He was ___ injured in the accident and spent a month in hospital.",
+   "answer": [
+    "seriously",
+    "badly",
+    "severely"
+   ],
+   "why": "Стале поєднання — *seriously injured* (також *badly / severely injured*). *very injured* звучить неприродно."
+  },
+  {
+   "id": "gradable-adjectives-25",
+   "type": "fill",
+   "q": "I'm not ___ ready. Give me two more minutes.",
+   "answer": [
+    "quite"
+   ],
+   "why": "*not quite* — «не зовсім»: *I'm not quite ready.*"
+  },
+  {
+   "id": "gradable-adjectives-26",
+   "type": "order",
+   "words": [
+    "The",
+    "soup",
+    "was",
+    "absolutely",
+    "delicious"
+   ],
+   "answer": [
+    "The soup was absolutely delicious"
+   ],
+   "why": "*delicious* — крайній прикметник, тому *absolutely delicious*, а не *very delicious*.",
+   "hint": "Суп був надзвичайно смачний."
+  },
+  {
+   "id": "gradable-adjectives-27",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "highly",
+    "unlikely",
+    "that",
+    "he",
+    "will",
+    "come"
+   ],
+   "answer": [
+    "It is highly unlikely that he will come"
+   ],
+   "why": "Стале поєднання *highly unlikely*; далі підрядне з *that*.",
+   "hint": "Дуже малоймовірно, що він прийде."
+  },
+  {
+   "id": "gradable-adjectives-28",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "absolutely",
+    "terrified",
+    "of",
+    "the",
+    "dog"
+   ],
+   "answer": [
+    "I was absolutely terrified of the dog"
+   ],
+   "why": "*terrified* — крайній відповідник *frightened*, з ним *absolutely*.",
+   "hint": "Я страшенно боявся того собаки."
+  },
+  {
+   "id": "gradable-adjectives-29",
+   "type": "order",
+   "words": [
+    "The",
+    "museum",
+    "was",
+    "very",
+    "interesting"
+   ],
+   "answer": [
+    "The museum was very interesting"
+   ],
+   "why": "*interesting* — градуйований прикметник, тому *very interesting*.",
+   "hint": "Музей був дуже цікавий."
+  },
+  {
+   "id": "gradable-adjectives-30",
+   "type": "order",
+   "words": [
+    "We",
+    "are",
+    "fully",
+    "aware",
+    "of",
+    "the",
+    "problem"
+   ],
+   "answer": [
+    "We are fully aware of the problem"
+   ],
+   "why": "Стале поєднання — *fully aware*.",
+   "hint": "Ми цілком усвідомлюємо проблему."
+  },
+  {
+   "id": "gradable-adjectives-31",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "almost",
+    "impossible",
+    "to",
+    "park",
+    "here"
+   ],
+   "answer": [
+    "It is almost impossible to park here"
+   ],
+   "why": "*impossible* — абсолютний прикметник, «майже» — *almost* або *nearly*.",
+   "hint": "Тут майже неможливо припаркуватися."
+  }
+ ]
+}

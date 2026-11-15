@@ -8,6 +8,21 @@ tags: [can, could, be able to, may, might, may well, might as well, could have, 
 
 Основи — у «Can, could, be able to (вміння, можливість, дозвіл)» і «May і might: чим відрізняються». Тут — значення, які відрізняють упевнене володіння мовою: типова можливість, поступка, докір, «нічого кращого не лишається».
 
+## Як вибрати
+
+1. «Буває, іноді трапляється» — *can*: *It can get cold.*
+2. Потрібна форма, якої немає в *can* — *be able to*; одне досягнення в минулому — *managed to*.
+3. Докір або втрачена можливість у минулому — *could / might have* + V3; докір про теперішнє — *could / might* + V.
+4. Дуже ймовірно — *may / might well*; кращого варіанту нема — *might / may as well*.
+5. Поступка «хоч і…» — *may …, but*; урочисте побажання — *May you…!*
+
+## Пастки перекладу
+
+- «Ти міг би сказати!» (докір) — *You could have told me!*, з *have*.
+- «Можна й піти додому» — *We might as well go home*, без *to*.
+- «Цілком можливо, що вона права» — *She may well be right*.
+- «Не можу не сміятися» — *I can't help laughing*, а не *can't help to laugh*.
+
 ## Can: «буває»
 
 **can** описує те, що **іноді буває** або типово для когось чи чогось:
@@ -46,6 +61,23 @@ tags: [can, could, be able to, may, might, may well, might as well, could have, 
 
 Див. також «Модальні дієслова в минулому: should have, could have, must have».
 
+## Could і might: докір про теперішнє
+
+Без *have* ті самі слова дорікають за те, що відбувається зараз:
+
+- *You **could** at least say sorry!*
+- *You **might** help me with these bags instead of watching.*
+
+## Can't possibly, couldn't possibly
+
+*possibly* підсилює заперечення й питання з *can / could*:
+
+- *I **can't possibly** finish this by tomorrow.* — ну ніяк не встигну.
+- *I **couldn't possibly** accept such an expensive gift.* — ввічлива відмова.
+- *How **could** anyone **possibly** believe that?*
+
+*Couldn't* з порівняльним ступенем — найвища оцінка: *I **couldn't agree more**.* / *It **couldn't be** better.* (див. «Could be + прикметник у порівняльному ступені»)
+
 ## May well, might well: дуже ймовірно
 
 **may / might well + V** — «цілком імовірно», сильніше за просте *may*:
@@ -66,6 +98,8 @@ tags: [can, could, be able to, may, might, may well, might as well, could have, 
 
 - *He **may** be rich, **but** he isn't happy.*
 - *It **may** sound strange, **but** it works.*
+
+Те саме про минуле — *may have* + V3: *She **may have been** late, **but** she did a brilliant job.*
 
 Книжний варіант — **Try as he might, …** = як він не намагався: ***Try as he might**, he couldn't open the door.* Див. «Порядок слів: винесення на початок, end-weight, поступка».
 
@@ -90,21 +124,6 @@ tags: [can, could, be able to, may, might, may well, might as well, could have, 
 
 У ствердженні про конкретну ситуацію замість *can* — *may / might / could*: *She **might** be at home.* (не ~~*She can be at home*~~ у значенні «можливо, вона вдома»).
 
-## Як вибрати
-
-1. «Буває, іноді трапляється» — *can*: *It can get cold.*
-2. Потрібна форма, якої немає в *can* — *be able to*; одне досягнення в минулому — *managed to*.
-3. Докір або втрачена можливість у минулому — *could / might have* + V3.
-4. Дуже ймовірно — *may / might well*; кращого варіанту нема — *might / may as well*.
-5. Поступка «хоч і…» — *may …, but*; урочисте побажання — *May you…!*
-
-## Пастки перекладу
-
-- «Ти міг би сказати!» (докір) — *You could have told me!*, з *have*.
-- «Можна й піти додому» — *We might as well go home*, без *to*.
-- «Цілком можливо, що вона права» — *She may well be right*.
-- «Не можу не сміятися» — *I can't help laughing*, а не *can't help to laugh*.
-
 ## Типові помилки
 
 - ✗ *I've never could swim well.* → ✓ *I've never **been able to** swim well.*
@@ -114,3 +133,6 @@ tags: [can, could, be able to, may, might, may well, might as well, could have, 
 - ✗ *You could told me earlier!* → ✓ *You could **have told** me earlier!*
 - ✗ *It can gets very cold here in winter.* → ✓ *It can **get** very cold here in winter.*
 - ✗ *Don't call her office now. She can be at home already.* → ✓ *Don't call her office now. She **may** be at home already.* / *Don't call her office now. She **might** be at home already.* / *Don't call her office now. She **could** be at home already.*
+- ✗ *I couldn't possibly to accept such an expensive present.* → ✓ *I couldn't possibly **accept** such an expensive present.*
+- ✗ *You might at least helped me with the washing-up!* → ✓ *You might at least **help** me with the washing-up!* / *You might at least have helped me with the washing-up!*
+- ✗ *One cannot but to admire her patience.* → ✓ *One cannot but **admire** her patience.*

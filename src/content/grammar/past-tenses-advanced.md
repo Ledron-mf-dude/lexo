@@ -6,7 +6,7 @@ aliases: [Advanced past tenses, Просунуті минулі часи]
 tags: [narrative tenses, past simple, past continuous, past perfect, past perfect continuous, I was wondering, I was hoping, I had hoped, was supposed to, was going to, розповідь, ввічливість, нездійснені плани]
 ---
 
-Основи — у «Минулі часи: Past Simple, Continuous, Perfect» і «Past Perfect Simple і Past Perfect Continuous». Тут — як ці часи працюють разом у розповіді, як вони пом'якшують прохання і як говорять про те, що не відбулося.
+Основи — у «Минулі часи: Past Simple, Continuous, Perfect», «Past Perfect Simple і Past Perfect Continuous» і «Narrative tenses: минулі часи в розповіді». Тут — як ці часи працюють разом у розповіді, як вони пом'якшують прохання і як говорять про те, що не відбулося.
 
 ## Розповідь: фон, події, передісторія
 
@@ -20,6 +20,10 @@ tags: [narrative tenses, past simple, past continuous, past perfect, past perfec
 | Що тривало до того | Past Perfect Continuous | *We **had been walking** for hours.* |
 
 > *It **was raining** hard. I **had been waiting** for forty minutes, and the last bus **had** already **gone**. Then a car **stopped** next to me.*
+
+У довгій передісторії Past Perfect потрібен лише на початку — щоб «відкрити» крок назад. Далі зазвичай переходять на Past Simple, і читач уже не губиться:
+
+> *She **had grown up** in a small village. Her father **was** a teacher, and the family **moved** to Kyiv when she **was** ten.*
 
 ## Коли Past Perfect обов'язковий, а коли ні
 
@@ -82,6 +86,15 @@ Past Simple після *if, wish, it's time, I'd rather, as if* описує **�
 
 Для звичайних минулих звичок — *used to* і *would* (див. «Used to, would, be used to, get used to»).
 
+## Past Continuous: «між іншим»
+
+Past Continuous подає минулу розмову чи дію як щось побіжне, без наголосу на результаті:
+
+- *I **was talking** to Olha the other day, and she said…* — якось розмовляв (вступ до головного).
+- *I **talked** to Olha yesterday.* — поговорив, справу зроблено.
+
+З *think, hope, plan* він показує думку, що змінилася або ще не остаточна: *I **was thinking** of selling the car.*
+
 ## Новини: Present Perfect, потім Past Simple
 
 Новину зазвичай **оголошують** Present Perfect, а **подробиці** розповідають Past Simple:
@@ -98,6 +111,7 @@ Past Simple після *if, wish, it's time, I'd rather, as if* описує **�
 3. План не здійснився — *was going to / was supposed to / had hoped to*.
 4. Ось-ось мало статися — *was about to*.
 5. Повторювана дія, що дратувала, — *was always + -ing*.
+6. Новина — Present Perfect, подробиці з часом і місцем — Past Simple.
 
 ## Пастки перекладу
 

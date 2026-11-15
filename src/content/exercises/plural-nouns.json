@@ -33,11 +33,11 @@
    "q": "The plural of 'box' is:",
    "options": [
     "boxs",
-    "boxes",
     "boxies",
+    "boxes",
     "boxen"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Після *-s, -ss, -sh, -ch, -x* додаємо *-es*, бо інакше слово важко вимовити: *box → boxes, bus → buses*. *boxs* важко вимовити, тому потрібне *-es*; *boxies* — *-ies* лише для слів на приголосну + *y*; *boxen* — такої форми в сучасній мові немає."
   },
   {
@@ -46,11 +46,11 @@
    "q": "The plural of 'man' is:",
    "options": [
     "mans",
-    "men",
+    "manes",
     "mens",
-    "manes"
+    "men"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*man* має неправильну множину зі зміною голосної: *men*. *mans* — помилка, *mens* — подвійна множина."
   },
   {
@@ -85,11 +85,11 @@
    "q": "The news ___ good.",
    "options": [
     "are",
-    "is",
     "were",
+    "is",
     "be"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*news* закінчується на *-s*, але означає одне повідомлення-масу й узгоджується як однина: *The news is good.* *are* і *were* — дієслова множини, а *news* узгоджується як однина; *be* — початкова форма, вона не може бути присудком."
   },
   {
@@ -107,11 +107,11 @@
    "q": "The plural of 'baby' is:",
    "options": [
     "babys",
-    "babies",
+    "babyies",
     "babyes",
-    "babyies"
+    "babies"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*baby*: приголосна *b* + *y* → *-ies*: *babies*. Голосна перед *y* (*boy*) — просто *-s*. *babys* — *y* після приголосної має змінитися на *i*; *babyes* — *y* збережено; *babyies* — *y* і *i* разом."
   },
   {
@@ -177,12 +177,12 @@
    "type": "choice",
    "q": "The police ___ looking for him.",
    "options": [
-    "are",
-    "is",
     "was",
+    "is",
+    "are",
     "has"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*police* — збірне слово, яке завжди узгоджується як множина: *The police are looking for him.* *is*, *was* і *has* — форми однини, а *police* завжди множина."
   },
   {
@@ -267,11 +267,11 @@
    "q": "Two ___ people came to the concert.",
    "options": [
     "hundreds",
-    "hundred",
+    "hundred of",
     "hundreds of",
-    "hundred of"
+    "hundred"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Після конкретного числа *hundred, thousand, million* не мають *-s* і не мають *of*: *two hundred people*. *hundreds of people* — «сотні людей», без числа."
   },
   {
@@ -317,6 +317,190 @@
     "Thousands"
    ],
    "why": "Без конкретного числа «тисячі людей» — *thousands of people* (з *-s* і *of*). З числом — *three thousand people*."
+  },
+  {
+   "id": "plural-nouns-28",
+   "type": "choice",
+   "q": "The plural of 'bus' is:",
+   "options": [
+    "buss",
+    "busies",
+    "buses",
+    "bus"
+   ],
+   "answer": 2,
+   "why": "Після *-s, -ss, -sh, -ch, -x* додаємо *-es*: *bus → buses, glass → glasses, box → boxes*."
+  },
+  {
+   "id": "plural-nouns-29",
+   "type": "choice",
+   "q": "The plural of 'key' is:",
+   "options": [
+    "keies",
+    "keyes",
+    "kies",
+    "keys"
+   ],
+   "answer": 3,
+   "why": "Перед *y* стоїть голосна (*e*), тому просто *-s*: *key → keys, day → days, boy → boys*. На *-ies* змінюється лише приголосна + *y*: *city → cities*."
+  },
+  {
+   "id": "plural-nouns-30",
+   "type": "choice",
+   "q": "Look at ___ flowers! They're beautiful.",
+   "options": [
+    "this",
+    "that",
+    "a",
+    "these"
+   ],
+   "answer": 3,
+   "why": "*flowers* — множина, тому вказівне слово теж у множині: *these flowers*. *this / that* — для однини, а *a* з множиною не вживають."
+  },
+  {
+   "id": "plural-nouns-31",
+   "type": "choice",
+   "q": "There ___ two chairs in the kitchen.",
+   "options": [
+    "is",
+    "be",
+    "are",
+    "has"
+   ],
+   "answer": 2,
+   "why": "Іменник у множині (*two chairs*) — дієслово теж у множині: *There are two chairs.* *There is* — для однини: *There is a chair.*"
+  },
+  {
+   "id": "plural-nouns-32",
+   "type": "choice",
+   "q": "She has three ___.",
+   "options": [
+    "red cars",
+    "reds cars",
+    "reds car",
+    "red car"
+   ],
+   "answer": 0,
+   "why": "Закінчення множини отримує лише іменник: *red cars*. Прикметник в англійській не змінюється за числом, тому *reds* неможливо."
+  },
+  {
+   "id": "plural-nouns-33",
+   "type": "fill",
+   "q": "The plural of 'wife' is ___.",
+   "answer": [
+    "wives"
+   ],
+   "why": "Більшість слів на *-f / -fe* змінюють його на *-ves*: *wife → wives, knife → knives, leaf → leaves*."
+  },
+  {
+   "id": "plural-nouns-34",
+   "type": "fill",
+   "q": "I need two ___ of jeans.",
+   "answer": [
+    "pairs"
+   ],
+   "why": "*jeans, trousers, glasses* — лише множина, тому рахуємо їх парами: *a pair of jeans, two pairs of jeans*. Після *two* слово *pair* стоїть у множині.",
+   "hint": "(pair)"
+  },
+  {
+   "id": "plural-nouns-35",
+   "type": "fill",
+   "q": "The plural of 'person' is ___.",
+   "answer": [
+    "people",
+    "persons"
+   ],
+   "why": "Звичайна множина — *people*: *one person, two people*. *Persons* трапляється лише в офіційних текстах та оголошеннях."
+  },
+  {
+   "id": "plural-nouns-36",
+   "type": "order",
+   "words": [
+    "These",
+    "shoes",
+    "are",
+    "too",
+    "small",
+    "for",
+    "me"
+   ],
+   "answer": [
+    "These shoes are too small for me"
+   ],
+   "why": "*shoes* — множина, тому *these* і *are*: *These shoes are…*",
+   "hint": "Ці черевики замалі на мене."
+  },
+  {
+   "id": "plural-nouns-37",
+   "type": "order",
+   "words": [
+    "There",
+    "are",
+    "two",
+    "women",
+    "in",
+    "the",
+    "car"
+   ],
+   "answer": [
+    "There are two women in the car"
+   ],
+   "why": "Неправильна множина: *woman → women*. Після *two* — множина й *there are*.",
+   "hint": "У машині дві жінки."
+  },
+  {
+   "id": "plural-nouns-38",
+   "type": "order",
+   "words": [
+    "My",
+    "glasses",
+    "are",
+    "on",
+    "the",
+    "table"
+   ],
+   "answer": [
+    "My glasses are on the table"
+   ],
+   "why": "*glasses* (окуляри) — лише множина, тому дієслово *are*, хоча предмет один.",
+   "hint": "Мої окуляри на столі."
+  },
+  {
+   "id": "plural-nouns-39",
+   "type": "order",
+   "words": [
+    "I",
+    "brush",
+    "my",
+    "teeth",
+    "twice",
+    "a",
+    "day"
+   ],
+   "answer": [
+    "I brush my teeth twice a day",
+    "Twice a day I brush my teeth"
+   ],
+   "why": "Неправильна множина: *tooth → teeth*. *twice a day* стоїть у кінці або, для наголосу, на початку.",
+   "hint": "Я чищу зуби двічі на день."
+  },
+  {
+   "id": "plural-nouns-40",
+   "type": "order",
+   "words": [
+    "Hundreds",
+    "of",
+    "people",
+    "came",
+    "to",
+    "the",
+    "concert"
+   ],
+   "answer": [
+    "Hundreds of people came to the concert"
+   ],
+   "why": "Без числа, у значенні «дуже багато» — *hundreds of* з *-s*. Після числа — без *-s*: *two hundred people*.",
+   "hint": "На концерт прийшли сотні людей."
   }
  ]
 }

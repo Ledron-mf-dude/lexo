@@ -1,0 +1,403 @@
+{
+ "questions": [
+  {
+   "id": "what-like-how-1",
+   "type": "choice",
+   "q": "\"___ is your new boss like?\" — \"She's strict, but very fair.\"",
+   "options": [
+    "How",
+    "What",
+    "Who",
+    "Which"
+   ],
+   "answer": 1,
+   "why": "Просимо описати людину — *What is she like?* Тут *like* — прийменник, і з ним уживаємо *what*, а не *how*. *How is she?* питало б про самопочуття."
+  },
+  {
+   "id": "what-like-how-2",
+   "type": "choice",
+   "q": "\"What does your sister ___?\" — \"She's tall and has long red hair.\"",
+   "options": [
+    "like",
+    "look",
+    "look like",
+    "be like"
+   ],
+   "answer": 2,
+   "why": "Відповідь описує зовнішність, тому питання *What does she look like?* *What does she like?* питало б про вподобання."
+  },
+  {
+   "id": "what-like-how-3",
+   "type": "choice",
+   "q": "\"___ is your grandmother?\" — \"Much better, thank you. She's out of hospital.\"",
+   "options": [
+    "What",
+    "How",
+    "What like",
+    "Who"
+   ],
+   "answer": 1,
+   "why": "Відповідь — про здоров’я, тож питання *How is your grandmother?* *What is she like?* питало б про характер."
+  },
+  {
+   "id": "what-like-how-4",
+   "type": "choice",
+   "q": "\"What does Petro like?\" — \"___\"",
+   "options": [
+    "He's tall and thin.",
+    "He's very shy.",
+    "He likes football and computer games.",
+    "He's fine, thanks."
+   ],
+   "answer": 2,
+   "why": "У питанні *like* — дієслово (*does … like*), тож питають про вподобання: *He likes football…* Про зовнішність було б *look like*, про характер — *What is he like?*"
+  },
+  {
+   "id": "what-like-how-5",
+   "type": "choice",
+   "q": "\"What's the weather ___ in Odesa today?\" — \"It's warm and sunny.\"",
+   "options": [
+    "like",
+    "look",
+    "look like",
+    "as"
+   ],
+   "answer": 0,
+   "why": "Про погоду питаємо *What’s the weather like?* Слово *like* тут прийменник; *as* у цій моделі не вживають."
+  },
+  {
+   "id": "what-like-how-6",
+   "type": "choice",
+   "q": "\"What is your flat like?\" — \"___\"",
+   "options": [
+    "It's like small.",
+    "It likes small.",
+    "I like it.",
+    "It's small but very light."
+   ],
+   "answer": 3,
+   "why": "У відповіді на *What … like?* слова *like* немає: просто *be* + прикметник — *It’s small but very light.* *I like it* відповідає на інше питання (*Do you like it?*)."
+  },
+  {
+   "id": "what-like-how-7",
+   "type": "choice",
+   "q": "\"What ___ your parents like?\" — \"They're very kind and a bit old-fashioned.\"",
+   "options": [
+    "do",
+    "does",
+    "are",
+    "is"
+   ],
+   "answer": 2,
+   "why": "Відповідь описує характер, тому дієслово — *be*: *What are your parents like?* *What do your parents like?* питало б про вподобання (і відповідь була б *They like…*)."
+  },
+  {
+   "id": "what-like-how-8",
+   "type": "choice",
+   "q": "\"___ was your holiday in Croatia?\" — \"Fantastic! We swam every day.\"",
+   "options": [
+    "What",
+    "Who",
+    "How",
+    "Which"
+   ],
+   "answer": 2,
+   "why": "*How was…?* про подію — «як пройшло?»: чекаємо оцінки. З *What* питання мало б закінчуватися на *like*: *What was your holiday like?*"
+  },
+  {
+   "id": "what-like-how-9",
+   "type": "choice",
+   "q": "\"Who does your son look like?\" — \"___\"",
+   "options": [
+    "He's six years old.",
+    "He looks like his father.",
+    "He likes his father.",
+    "He's very active."
+   ],
+   "answer": 1,
+   "why": "*Who does he look like?* — «на кого він схожий?»: відповідь *look like* + людина. *He likes his father* — «він любить батька», це інше значення *like*."
+  },
+  {
+   "id": "what-like-how-10",
+   "type": "choice",
+   "q": "\"What did the man ___?\" — \"He had short dark hair and a scar on his chin.\"",
+   "options": [
+    "look like",
+    "like",
+    "looked like",
+    "be like"
+   ],
+   "answer": 0,
+   "why": "Опис зовнішності в минулому: *What did he look like?* Після *did* — початкова форма (*look*, не *looked*)."
+  },
+  {
+   "id": "what-like-how-11",
+   "type": "choice",
+   "q": "Which question asks about character?",
+   "options": [
+    "How is Ivan?",
+    "What does Ivan look like?",
+    "What does Ivan like?",
+    "What is Ivan like?"
+   ],
+   "answer": 3,
+   "why": "*What is Ivan like?* — «який Іван (як людина)?». *How is Ivan?* — як почувається; *look like* — зовнішність; *What does he like?* — уподобання."
+  },
+  {
+   "id": "what-like-how-12",
+   "type": "choice",
+   "q": "\"How are your children?\" — \"___\"",
+   "options": [
+    "They're noisy but sweet.",
+    "They're fine. Both have just started school.",
+    "They like cartoons.",
+    "They have blond hair."
+   ],
+   "answer": 1,
+   "why": "*How are they?* питає про справи й самопочуття — *They’re fine.* Опис характеру (*noisy but sweet*) відповідає на *What are they like?*"
+  },
+  {
+   "id": "what-like-how-13",
+   "type": "choice",
+   "q": "\"What does this soup ___ like?\" — \"A bit like pumpkin, but sweeter.\"",
+   "options": [
+    "taste",
+    "tastes",
+    "tasting",
+    "is"
+   ],
+   "answer": 0,
+   "why": "*What does it taste like?* — «на що це схоже на смак?». Після *does* — початкова форма (*taste*)."
+  },
+  {
+   "id": "what-like-how-14",
+   "type": "choice",
+   "q": "\"What's Kraków like?\" — \"___\"",
+   "options": [
+    "It's like beautiful.",
+    "Yes, I like it.",
+    "It's in Poland.",
+    "It's beautiful, with lots of old buildings."
+   ],
+   "answer": 3,
+   "why": "Просять описати місто: *be* + прикметник, без *like*. *It’s in Poland* відповідає на *Where is it?*"
+  },
+  {
+   "id": "what-like-how-15",
+   "type": "choice",
+   "q": "\"What does your teacher look like?\" — \"___\"",
+   "options": [
+    "She's patient and funny.",
+    "She's about forty, with short grey hair.",
+    "She likes classical music.",
+    "She's very well, thanks."
+   ],
+   "answer": 1,
+   "why": "*look like* — лише про зовнішність: вік, зріст, волосся. *patient and funny* — характер (*What is she like?*)."
+  },
+  {
+   "id": "what-like-how-16",
+   "type": "choice",
+   "q": "\"___ was the hotel like?\" — \"Clean and quiet, but far from the beach.\"",
+   "options": [
+    "How",
+    "Which",
+    "Where",
+    "What"
+   ],
+   "answer": 3,
+   "why": "Речення закінчується на *like*, тому на початку *What*: *What was the hotel like?* *How* поєднується з питанням без *like*: *How was the hotel?*"
+  },
+  {
+   "id": "what-like-how-17",
+   "type": "fill",
+   "q": "What ___ your new neighbours like? — They seem very friendly.",
+   "answer": [
+    "are"
+   ],
+   "why": "Опис характеру — з *be*: *What are your neighbours like?* *neighbours* — множина, тому *are*."
+  },
+  {
+   "id": "what-like-how-18",
+   "type": "fill",
+   "q": "What does your dog look ___? — It's small and white.",
+   "answer": [
+    "like"
+   ],
+   "why": "*look like* — «виглядати»: у питанні про зовнішність після *look* потрібне *like*."
+  },
+  {
+   "id": "what-like-how-19",
+   "type": "fill",
+   "q": "___ is your father? I heard he was ill. — He's much better now.",
+   "answer": [
+    "How"
+   ],
+   "why": "Про здоров’я й самопочуття питаємо *How is…?* — тут підказує *I heard he was ill*. *What is he like?* питало б про характер."
+  },
+  {
+   "id": "what-like-how-20",
+   "type": "fill",
+   "q": "What's the weather ___ in Kyiv today?",
+   "answer": [
+    "like"
+   ],
+   "why": "Стандартне питання про погоду: *What’s the weather like?*"
+  },
+  {
+   "id": "what-like-how-21",
+   "type": "fill",
+   "q": "What ___ your brother like doing in his free time? — He likes fishing.",
+   "answer": [
+    "does"
+   ],
+   "why": "Тут *like* — дієслово («подобатися»), тому потрібне *does*: *What does your brother like doing?*"
+  },
+  {
+   "id": "what-like-how-22",
+   "type": "fill",
+   "q": "What ___ the party like last night? — It was great fun.",
+   "answer": [
+    "was"
+   ],
+   "why": "Опис минулої події: *What was the party like?* — з *be* в минулому часі."
+  },
+  {
+   "id": "what-like-how-23",
+   "type": "fill",
+   "q": "___ does your cousin look like? — She looks like me, but she's taller.",
+   "answer": [
+    "What"
+   ],
+   "why": "З *look like* на початку стоїть *What*, а не *How*: *What does she look like?*"
+  },
+  {
+   "id": "what-like-how-24",
+   "type": "fill",
+   "q": "Who do you look ___, your mum or your dad?",
+   "answer": [
+    "like"
+   ],
+   "why": "*look like somebody* — «бути схожим на когось»."
+  },
+  {
+   "id": "what-like-how-25",
+   "type": "fill",
+   "q": "How ___ your first day at work? — Tiring, but interesting.",
+   "answer": [
+    "was"
+   ],
+   "why": "*How was…?* — «як пройшло?»: подія вже в минулому, тому *was*."
+  },
+  {
+   "id": "what-like-how-26",
+   "type": "fill",
+   "q": "What ___ she like? — She's very quiet and serious.",
+   "answer": [
+    "is"
+   ],
+   "why": "Відповідь описує характер (*quiet and serious*), тому в питанні *be*: *What is she like?*",
+   "hint": "(is / does)"
+  },
+  {
+   "id": "what-like-how-27",
+   "type": "order",
+   "words": [
+    "What",
+    "is",
+    "your",
+    "new",
+    "flat",
+    "like"
+   ],
+   "answer": [
+    "What is your new flat like"
+   ],
+   "why": "*What* + *be* + підмет + *like*: просимо описати квартиру."
+  },
+  {
+   "id": "what-like-how-28",
+   "type": "order",
+   "words": [
+    "What",
+    "does",
+    "your",
+    "best",
+    "friend",
+    "look",
+    "like"
+   ],
+   "answer": [
+    "What does your best friend look like"
+   ],
+   "why": "*What does* + підмет + *look like* — питання про зовнішність."
+  },
+  {
+   "id": "what-like-how-29",
+   "type": "order",
+   "words": [
+    "What",
+    "was",
+    "the",
+    "weather",
+    "like",
+    "in",
+    "Italy"
+   ],
+   "answer": [
+    "What was the weather like in Italy",
+    "What was the weather in Italy like"
+   ],
+   "why": "Про погоду в минулому: *What was the weather like…?*"
+  },
+  {
+   "id": "what-like-how-30",
+   "type": "order",
+   "words": [
+    "How",
+    "are",
+    "your",
+    "parents",
+    "these",
+    "days"
+   ],
+   "answer": [
+    "How are your parents these days"
+   ],
+   "why": "*How* + *be* + підмет — питання про справи й самопочуття."
+  },
+  {
+   "id": "what-like-how-31",
+   "type": "order",
+   "words": [
+    "What",
+    "does",
+    "your",
+    "sister",
+    "like",
+    "doing",
+    "at",
+    "weekends"
+   ],
+   "answer": [
+    "What does your sister like doing at weekends"
+   ],
+   "why": "Тут *like* — дієслово: *What does she like doing?* — про вподобання."
+  },
+  {
+   "id": "what-like-how-32",
+   "type": "order",
+   "words": [
+    "He",
+    "looks",
+    "like",
+    "his",
+    "grandfather"
+   ],
+   "answer": [
+    "He looks like his grandfather"
+   ],
+   "why": "*look like* + людина — «бути схожим на»."
+  }
+ ]
+}

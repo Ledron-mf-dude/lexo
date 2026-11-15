@@ -31,6 +31,8 @@ tags: [future, future forms, be going to, present continuous for future, will, �
 
 У розмові **going to** вимовляють як *gonna*: так пишуть лише в неформальних повідомленнях.
 
+Окремий крок із докладними поясненнями, зокрема про *was going to*, — «Be going to: плани і прогнози».
+
 ## Як не заплутатися
 
 - **Домовилися, вже все організовано** (час і місце, інші люди знають) → Present Continuous: *We are meeting at 6.*
@@ -44,7 +46,7 @@ tags: [future, future forms, be going to, present continuous for future, will, �
 | will | be going to |
 | --- | --- |
 | думка, віра, досвід (*I think, probably, I'm sure*) | **видно** вже зараз, є докази |
-| *I think Spain **will** win the match.* | *Spain are 3–0 up. They**'re going to** win.* |
+| *I think Spain **will** win the match.* | *Spain are 3–0 up. **They're going to** win.* |
 | *You'**ll** love this film.* | *Watch out! You'**re going to** fall!* |
 
 ## Present Continuous чи going to для планів?
@@ -57,6 +59,8 @@ tags: [future, future forms, be going to, present continuous for future, will, �
 | *I'm going to see a doctor.* (вирішив) | *I'm seeing the doctor at 10.* (записаний) |
 
 ## Слова часу про майбутнє
+
+Після цих слів часто видно, яка форма потрібна, але вирішує зміст, а не слово.
 
 `tomorrow`, `the day after tomorrow`, `tonight`, `next week / month / year`, `in two days` (через два дні), `this weekend`, `soon`, `later`, `one day` (колись), `in the future`, `by Friday` (до п'ятниці).
 

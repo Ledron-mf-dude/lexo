@@ -13,7 +13,9 @@ tags: [look, look at, watch, see, watch TV, see a film, look like, дивити�
 - *I can't **see** anything — it's too dark.*
 - *Did you **see** the accident?*
 - Фільм у кінотеатрі, вистава, лікар: *We **saw** a great film last night.* / *You should **see** a doctor.*
-- «Зустрічатися»: *Are you **seeing** anyone?*
+- «Зустрічатися, провідати»: *Are you **seeing** anyone?* / *I'm **seeing** my grandmother on Sunday.*
+- «Розуміти»: *"It's broken." — "I **see**."*
+- У значенні «бачити» *see* не ставлять у Continuous: *I **see** a light*, не *I'm seeing a light*. Так само *I can see* — найчастіший спосіб сказати «я бачу».
 
 ## Look: навмисно глянути
 
@@ -50,4 +52,6 @@ tags: [look, look at, watch, see, watch TV, see a film, look like, дивити�
 - ✗ *Look this picture, it's beautiful!* → ✓ ***Look at** this picture, it's beautiful!*
 - ✗ *We stayed in and saw TV all evening.* → ✓ *We stayed in and **watched** TV all evening.*
 - ✗ *I looked a strange man outside the bank.* → ✓ *I **saw** a strange man outside the bank.*
-- ✗ *Can you look my suitcase while I buy a ticket?* → ✓ *Can you **watch** my suitcase while I buy a ticket?*
+- ✗ *Can you look my suitcase while I buy a ticket?* → ✓ *Can you **watch** my suitcase while I buy a ticket?* / *Can you **look after** my suitcase while I buy a ticket?*
+- ✗ *She looks at TV for hours every day.* → ✓ *She **watches** TV for hours every day.*
+- ✗ *You see very tired today.* → ✓ *You **look** very tired today.*

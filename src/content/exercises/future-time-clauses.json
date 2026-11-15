@@ -137,9 +137,7 @@
    "q": "Don't leave until I ___ (come) back.",
    "answer": [
     "come",
-    "have come",
-    "get back",
-    "have got back"
+    "have come"
    ],
    "why": "*until* + Present Simple (*come*) або Present Perfect (*have come*); *get back* — той самий зміст."
   },
@@ -269,13 +267,13 @@
    "type": "choice",
    "q": "I don't know when he ___ back.",
    "options": [
-    "comes",
+    "come",
     "will come",
     "coming",
     "is coming to"
    ],
    "answer": 1,
-   "why": "Тут *when* — питальне слово в непрямому питанні («не знаю, коли»), а не сполучник часу, тому майбутнє — *will come*. *comes* — Present Simple вживаємо після *when*-сполучника часу, а тут непряме питання; *coming* без допоміжного; *is coming to back* — зайве *to*."
+   "why": "Тут *when* — питальне слово в непрямому питанні («не знаю, коли саме»), а не сполучник часу, тому майбутнє — *will come*. Present Simple без *will* ставимо після *when*-сполучника (*I’ll tell him when he comes*); *come* без *-s* і *coming* без допоміжного — неправильні форми; *is coming to back* — зайве *to*."
   },
   {
    "id": "future-time-clauses-22",
@@ -327,6 +325,177 @@
     "unless"
    ],
    "why": "*not … until* — «не раніше, ніж»: *I won't sign it until I've read it.* *before* і *unless* теж логічно підходять."
+  },
+  {
+   "id": "future-time-clauses-26",
+   "type": "choice",
+   "q": "Text me the moment the taxi ___.",
+   "options": [
+    "will arrive",
+    "is arriving to",
+    "arrives",
+    "would arrive"
+   ],
+   "answer": 2,
+   "why": "*the moment* = *as soon as*: після нього про майбутнє — Present Simple, *the moment the taxi arrives*. *will arrive* — після сполучників часу *will* не ставимо, навіть якщо в українській «приїде»."
+  },
+  {
+   "id": "future-time-clauses-27",
+   "type": "choice",
+   "q": "Once you ___ the form, hand it to the receptionist.",
+   "options": [
+    "will fill in",
+    "filled in",
+    "would fill in",
+    "have filled in"
+   ],
+   "answer": 3,
+   "why": "Після *once* про майбутнє — Present Simple або Present Perfect. Present Perfect підкреслює, що спершу дія завершиться: *Once you have filled in the form…* *will fill in* після сполучника часу не ставимо; *filled in* — минулий час, а йдеться про те, що ще попереду."
+  },
+  {
+   "id": "future-time-clauses-28",
+   "type": "choice",
+   "q": "I'm not sure if Kate ___ to the wedding. She hasn't replied yet.",
+   "options": [
+    "come",
+    "coming",
+    "will come",
+    "would came"
+   ],
+   "answer": 2,
+   "why": "Тут *if* = «чи» (непряме питання), а не умова, тому майбутній час можливий: *I'm not sure if Kate will come.* Порівняйте з умовою: *I'll be happy if Kate comes.* *come* без *-s* і *coming* без *is* — неправильні форми."
+  },
+  {
+   "id": "future-time-clauses-29",
+   "type": "choice",
+   "q": "I had hardly closed my eyes ___ the alarm went off.",
+   "options": [
+    "than",
+    "then",
+    "that",
+    "when"
+   ],
+   "answer": 3,
+   "why": "*hardly … when* — «щойно…, як»: *I had hardly closed my eyes when…* *than* вживаємо з *no sooner* (*no sooner … than*), не з *hardly*."
+  },
+  {
+   "id": "future-time-clauses-30",
+   "type": "choice",
+   "q": "I'll stay at the office ___ I finish the report, even if it takes all night.",
+   "options": [
+    "by",
+    "until",
+    "by the time",
+    "during"
+   ],
+   "answer": 1,
+   "why": "*until* — «аж доки»: дія (*stay*) триває до моменту, коли закінчу. *by the time* — «на той момент, коли» (щось уже буде зроблено), з тривалим *stay* не поєднується; *by* і *during* — прийменники, після них не стоїть речення."
+  },
+  {
+   "id": "future-time-clauses-31",
+   "type": "choice",
+   "q": "___ leaving the house, make sure all the windows are closed.",
+   "options": [
+    "Until",
+    "As soon as",
+    "Before",
+    "By the time"
+   ],
+   "answer": 2,
+   "why": "Коли підмет в обох частинах той самий, після *before / after* можна поставити *-ing*: *Before leaving the house…* = *Before you leave…* Після *as soon as* і *by the time* потрібне повне речення; *until leaving* за змістом не пасує."
+  },
+  {
+   "id": "future-time-clauses-32",
+   "type": "choice",
+   "q": "Don't worry about tonight: when the guests arrive, I ___ them to their rooms.",
+   "options": [
+    "am showing to",
+    "showed",
+    "would show",
+    "will show"
+   ],
+   "answer": 3,
+   "why": "У головній частині — *will* (обіцянка про майбутнє), а в частині з *when* — Present Simple: *when the guests arrive, I will show…* *showed* — минуле; *would show* — уявна ситуація; *am showing to them* — зайве *to*."
+  },
+  {
+   "id": "future-time-clauses-33",
+   "type": "fill",
+   "q": "We can't start the meeting until everyone ___ (be) here.",
+   "answer": [
+    "is"
+   ],
+   "why": "*until* + Present Simple про майбутнє: *until everyone is here*. *everyone* — однина, тому *is*. Не *will be*."
+  },
+  {
+   "id": "future-time-clauses-34",
+   "type": "fill",
+   "q": "I'll have finished the washing-up by the time the film ___ (start).",
+   "answer": [
+    "starts"
+   ],
+   "why": "*by the time* + Present Simple, а в головній частині часто Future Perfect: *I’ll have finished … by the time the film starts* — «на той момент, коли фільм почнеться, я вже закінчу»."
+  },
+  {
+   "id": "future-time-clauses-35",
+   "type": "fill",
+   "q": "After she ___ (graduate), she's going to travel for a year.",
+   "answer": [
+    "graduates",
+    "has graduated"
+   ],
+   "why": "Після *after* про майбутнє — Present Simple або Present Perfect (підкреслює завершення): *After she graduates / has graduated…* У головній частині — *be going to* (план)."
+  },
+  {
+   "id": "future-time-clauses-36",
+   "type": "fill",
+   "q": "I'll text you as ___ as the plane lands.",
+   "answer": [
+    "soon"
+   ],
+   "why": "*as soon as* — «щойно, як тільки»; після нього Present Simple (*lands*), а не *will land*."
+  },
+  {
+   "id": "future-time-clauses-37",
+   "type": "order",
+   "words": [
+    "I",
+    "will",
+    "not",
+    "leave",
+    "until",
+    "you",
+    "tell",
+    "me",
+    "the",
+    "truth"
+   ],
+   "answer": [
+    "I will not leave until you tell me the truth",
+    "Until you tell me the truth I will not leave"
+   ],
+   "why": "*not … until* — «не раніше ніж»: після *until* — Present Simple (*tell*), *will* лише в головній частині."
+  },
+  {
+   "id": "future-time-clauses-38",
+   "type": "order",
+   "words": [
+    "Once",
+    "we",
+    "have",
+    "eaten,",
+    "we",
+    "can",
+    "go",
+    "for",
+    "a",
+    "walk"
+   ],
+   "answer": [
+    "Once we have eaten we can go for a walk",
+    "Once we have eaten, we can go for a walk",
+    "We can go for a walk once we have eaten"
+   ],
+   "why": "*once* + Present Perfect — «після того як (спершу закінчимо)»; у головній частині може стояти модальне *can*."
   }
  ]
 }

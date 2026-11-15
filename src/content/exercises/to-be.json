@@ -130,9 +130,10 @@
    "q": "We ___ from Ukraine.",
    "answer": [
     "are",
-    "'re"
+    "'re",
+    "come"
    ],
-   "why": "*We* — множина, тому *are* (або скорочено *'re*): *We are from Ukraine*."
+   "why": "*We* — множина, тому *are* (або скорочено *'re*): *We are from Ukraine*. Можна сказати й *We come from Ukraine* — зі звичайним дієсловом *come*."
   },
   {
    "id": "to-be-12",
@@ -326,6 +327,134 @@
     "'s"
    ],
    "why": "Про погоду кажемо через *it* + *to be*: *It is (It's) very cold today.* *today* і порада «візьми пальто» показують, що мова про зараз, тому *is*."
+  },
+  {
+   "id": "to-be-28",
+   "type": "choice",
+   "q": "My brother and I ___ in the same class.",
+   "options": [
+    "is",
+    "am",
+    "are",
+    "be"
+   ],
+   "answer": 2,
+   "why": "*My brother and I* = *we*, тобто множина, тому *are*: *My brother and I are in the same class.* *am* спокушає, бо стоїть одразу після *I*, але дієслово узгоджується з усім підметом, а не з останнім словом."
+  },
+  {
+   "id": "to-be-29",
+   "type": "choice",
+   "q": "I ___ born in Kharkiv.",
+   "options": [
+    "am",
+    "was",
+    "were",
+    "did"
+   ],
+   "answer": 1,
+   "why": "«Народитися» — *be born*, і це завжди минуле: *I was born in Kharkiv.* З *I* форма *was* (а *were* — для you / we / they). *I am born* — калька: народження вже відбулося."
+  },
+  {
+   "id": "to-be-30",
+   "type": "fill",
+   "q": "She ___ afraid of dogs. She never goes near them.",
+   "answer": [
+    "is",
+    "'s"
+   ],
+   "why": "«Боятися» англійською — *be afraid of*: прикметник *afraid* потребує *be*. З *she* — *is*: *She is afraid of dogs.* Друге речення в теперішньому часі показує, що йдеться про зараз."
+  },
+  {
+   "id": "to-be-31",
+   "type": "choice",
+   "q": "\"Were they at the party?\" — \"No, they ___.\"",
+   "options": [
+    "wasn't",
+    "didn't",
+    "aren't",
+    "weren't"
+   ],
+   "answer": 3,
+   "why": "Коротка відповідь повторює дієслово з питання: *Were they…?* → *No, they weren't.* *wasn't* — для I / he / she / it, *didn't* не вживається з *be*, а *aren't* — теперішній час."
+  },
+  {
+   "id": "to-be-32",
+   "type": "fill",
+   "q": "He ___ good at maths when he was at school.",
+   "answer": [
+    "was"
+   ],
+   "why": "*be good at* — «добре вміти щось». *when he was at school* — минуле, а з *he* минула форма *be* — *was*: *He was good at maths.*"
+  },
+  {
+   "id": "to-be-33",
+   "type": "choice",
+   "q": "Sorry I ___ late. The bus didn't come.",
+   "options": [
+    "am",
+    "have",
+    "do",
+    "be"
+   ],
+   "answer": 0,
+   "why": "«Запізнитися» — *be late*: *Sorry I am late* (*Sorry I'm late*). *late* — прикметник, тому потрібне *be*, а не *have* чи *do*. Незмінне *be* після підмета не вживається."
+  },
+  {
+   "id": "to-be-34",
+   "type": "order",
+   "words": [
+    "Are",
+    "you",
+    "interested",
+    "in",
+    "music"
+   ],
+   "answer": [
+    "Are you interested in music"
+   ],
+   "why": "Питання з *be*: дієслово стає перед підметом — *Are you…?* «Цікавитися чимось» — *be interested in*: *Are you interested in music?*",
+   "hint": "Ти цікавишся музикою?"
+  },
+  {
+   "id": "to-be-35",
+   "type": "order",
+   "words": [
+    "My",
+    "parents",
+    "were",
+    "not",
+    "at",
+    "home",
+    "yesterday"
+   ],
+   "answer": [
+    "My parents were not at home yesterday",
+    "Yesterday my parents were not at home"
+   ],
+   "why": "*My parents* — множина, у минулому — *were*; заперечне *not* стоїть після *be*: *My parents were not at home yesterday.* Слово *yesterday* може стояти й на початку.",
+   "hint": "Моїх батьків учора не було вдома."
+  },
+  {
+   "id": "to-be-36",
+   "type": "choice",
+   "q": "\"___ is that woman?\" — \"She's my aunt.\"",
+   "options": [
+    "Whose",
+    "Who",
+    "Who's",
+    "Where"
+   ],
+   "answer": 1,
+   "why": "Про людину питаємо *Who…?*: *Who is that woman?* — *She's my aunt.* *Whose* означає «чий», а *Who's* уже містить *is* (*who is*), тому з наступним *is* не поєднується."
+  },
+  {
+   "id": "to-be-37",
+   "type": "fill",
+   "q": "Where ___ you born?",
+   "answer": [
+    "were"
+   ],
+   "why": "*be born* — завжди в минулому, а з *you* минула форма *be* — *were*: *Where were you born?* У питанні *were* стоїть перед підметом."
   }
  ]
 }

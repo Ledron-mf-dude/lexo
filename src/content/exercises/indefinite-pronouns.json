@@ -94,15 +94,15 @@
   {
    "id": "indefinite-pronouns-8",
    "type": "choice",
-   "q": "'Somebody left ___ umbrella.' (natural, gender unknown)",
+   "q": "'Somebody left ___ umbrella here.' (their own umbrella; gender unknown)",
    "options": [
-    "his or her",
+    "they",
     "their",
     "its",
-    "our"
+    "them"
    ],
    "answer": 1,
-   "why": "Коли стать невідома, природно сказати *their*: *Somebody left their umbrella.* *his or her* правильне, але звучить формально й громіздко."
+   "why": "Коли стать невідома, після *somebody / everyone* кажемо *their*: *Somebody left their umbrella.* (*his or her* можливе, але громіздке.) *its* — лише про речі й тварин; *they* і *them* — не присвійні форми й перед іменником не стоять."
   },
   {
    "id": "indefinite-pronouns-9",
@@ -138,7 +138,7 @@
     "anything",
     "something"
    ],
-   "why": "У питанні — *anything*. *something* теж можливе, якщо очікуємо «так»."
+   "why": "У питанні зазвичай *anything*: *Is there anything I can do?* *something* теж можливе, якщо очікуємо відповідь «так» або пропонуємо допомогу."
   },
   {
    "id": "indefinite-pronouns-12",
@@ -147,7 +147,7 @@
    "answer": [
     "something"
    ],
-   "why": "У ствердженні — *something*: *I want something to eat.*"
+   "why": "У ствердженні — *something*: *I want something to eat* («щось поїсти»). *anything* у ствердженні означало б «будь-що, байдуже що»."
   },
   {
    "id": "indefinite-pronouns-13",
@@ -156,10 +156,9 @@
    "answer": [
     "Nobody",
     "No one",
-    "Noone",
     "No-one"
    ],
-   "why": "*Nobody / No one* + ствердне дієслово: *Nobody knows the answer.*"
+   "why": "*Nobody / No one* + ствердне дієслово в однині: *Nobody knows the answer.* *No one* пишуть двома словами (у BrE трапляється *no-one*), разом — ніколи. *Anybody doesn't know* — помилка: *any-* не стоїть перед запереченням."
   },
   {
    "id": "indefinite-pronouns-14",
@@ -168,7 +167,7 @@
    "answer": [
     "everywhere"
    ],
-   "why": "*everywhere* — скрізь."
+   "why": "*everywhere* — «скрізь»: *I've looked everywhere.* Перед словами на *-where* прийменник не потрібен (не *in everywhere*)."
   },
   {
    "id": "indefinite-pronouns-15",
@@ -178,7 +177,7 @@
     "somewhere",
     "anywhere"
    ],
-   "why": "*somewhere* + прикметник: *somewhere quiet*. *anywhere quiet* теж можна (будь-куди)."
+   "why": "*somewhere* + прикметник після нього: *somewhere quiet* («кудись, де тихо»). *anywhere quiet* теж можна — «будь-куди, де тихо». Прийменник *to* не потрібен."
   },
   {
    "id": "indefinite-pronouns-16",
@@ -187,16 +186,16 @@
    "options": [
     "anyone",
     "someone's",
-    "no one",
+    "no one's",
     "everyone are"
    ],
    "answer": 0,
-   "why": "У питанні — *anyone*: *Did anyone call me?* *someone's* — скорочення *someone is* або присвійна форма; *no one* — подвійне заперечення змісту в питанні; *everyone are* — множина з *everyone*."
+   "why": "У питанні — *anyone*: *Did anyone call me?* *someone's* і *no one's* — присвійні форми (або скорочення з *is*), підметом при *Did … call* вони бути не можуть; *everyone are* — зайве дієслово, ще й у множині."
   },
   {
    "id": "indefinite-pronouns-17",
    "type": "choice",
-   "q": "There's ___ at the door.",
+   "q": "Listen! There's ___ at the door. Can you open it, please?",
    "options": [
     "someone",
     "anyone",
@@ -204,7 +203,7 @@
     "everyone"
    ],
    "answer": 0,
-   "why": "Ствердження — *someone*: *There's someone at the door.* *anyone* у ствердженні — «будь-хто»; *no one* — «нікого», тоді немає кому стояти; *everyone* — «усі», неприродно."
+   "why": "Ствердження про когось невідомого — *someone*: *There's someone at the door.* *anyone* у ствердженні — «будь-хто»; *no one* — «нікого», тоді нема кому відчиняти; *everyone* — «усі», за змістом не підходить."
   },
   {
    "id": "indefinite-pronouns-18",
@@ -230,7 +229,7 @@
     "anywhere"
    ],
    "answer": 0,
-   "why": "*anything else* — «ще щось» у питанні. *nothing* — «нічого», у пропозиції безглуздо; *nobody* — людина; *anywhere* — місце."
+   "why": "*anything else* — «ще щось» у питанні. *nothing* — «нічого», у пропозиції безглуздо; *nobody* — про людину, *anywhere* — про місце, а *would like* потребує речі."
   },
   {
    "id": "indefinite-pronouns-20",
@@ -244,7 +243,7 @@
    "answer": [
     "I didn't buy anything"
    ],
-   "why": "*didn't* + *anything*: *I didn't buy anything.*",
+   "why": "Заперечення вже є в *didn't*, тому далі *anything*, а не *nothing*: *I didn't buy anything.* Українське «нічого не купив» має два заперечення, англійське — одне.",
    "hint": "Я нічого не купив."
   },
   {
@@ -258,7 +257,7 @@
    "answer": [
     "Everybody likes her"
    ],
-   "why": "*Everybody* + дієслово в однині: *likes*.",
+   "why": "*Everybody* узгоджується з дієсловом в однині: *likes*, а не *like*. Додаток *her* стоїть після дієслова.",
    "hint": "Усі її люблять."
   },
   {
@@ -275,7 +274,7 @@
    "answer": [
     "There is nothing in the fridge"
    ],
-   "why": "*There is nothing* — нічого немає (заперечення в займеннику).",
+   "why": "*There is nothing* — «нічого немає»: заперечення міститься в займеннику, тому дієслово ствердне (*is*, не *isn't*). Те саме можна сказати *There isn't anything in the fridge.*",
    "hint": "У холодильнику нічого немає."
   },
   {
@@ -302,7 +301,7 @@
     "all one"
    ],
    "answer": 1,
-   "why": "*every one of* — кожен із. *everyone* (разом) — лише про людей і без *of*."
+   "why": "*every one of* — «кожен із» (двома словами, про речі й людей). *everyone* разом — лише «всі люди» і без *of*; *every of* не кажуть — після *every* потрібен іменник або *one*; *all one* — не англійський зворот."
   },
   {
    "id": "indefinite-pronouns-25",
@@ -312,7 +311,185 @@
     "Anyone",
     "Anybody"
    ],
-   "why": "*any-* у ствердженні — «будь-хто»: *Anyone can learn to swim.*"
+   "why": "*any-* у ствердженні — «будь-хто, хто завгодно»: *Anyone can learn to swim.* *Everyone* означало б «усі (вже) вміють», *Someone* — «хтось один»."
+  },
+  {
+   "id": "indefinite-pronouns-26",
+   "type": "fill",
+   "q": "Everybody ___ tired after the trip. (be — Past Simple)",
+   "answer": [
+    "was"
+   ],
+   "why": "Слова на *every-, some-, any-, no-* узгоджуються з дієсловом в однині: *Everybody was tired.* Українське «усі були» тягне до *were*, але це помилка."
+  },
+  {
+   "id": "indefinite-pronouns-27",
+   "type": "fill",
+   "q": "This café is full. Let's go somewhere ___.",
+   "answer": [
+    "else"
+   ],
+   "why": "«Кудись в інше місце» — *somewhere else*. Після слів на *some- / any- / no- / every-* вживаємо *else*, а не *other* чи *another*.",
+   "hint": "(в інше місце)"
+  },
+  {
+   "id": "indefinite-pronouns-28",
+   "type": "fill",
+   "q": "I didn't go ___ at the weekend. I stayed at home.",
+   "answer": [
+    "anywhere"
+   ],
+   "why": "Після заперечення (*didn't*) — *any-*: *I didn't go anywhere.* *nowhere* дало б подвійне заперечення. Прийменник *to* перед *anywhere* не ставимо."
+  },
+  {
+   "id": "indefinite-pronouns-29",
+   "type": "fill",
+   "q": "The street was empty. There was ___ there. (про людей)",
+   "answer": [
+    "nobody",
+    "no one",
+    "no-one"
+   ],
+   "why": "Дієслово ствердне (*was*), тому заперечення несе займенник: *There was nobody / no one there.* З *wasn't* було б *anybody*. *no one* пишемо окремо."
+  },
+  {
+   "id": "indefinite-pronouns-30",
+   "type": "fill",
+   "q": "Has everyone got ___ passport? (присвійне слово; стать невідома)",
+   "answer": [
+    "their"
+   ],
+   "why": "*everyone* узгоджується з дієсловом в однині (*has*), але присвійне слово після нього — *their*: *Has everyone got their passport?* *his or her* можливе лише у формальному стилі."
+  },
+  {
+   "id": "indefinite-pronouns-31",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Anybody didn't come.",
+    "Nobody didn't come.",
+    "Nobody came.",
+    "Not anybody came."
+   ],
+   "answer": 2,
+   "why": "Коли «ніхто» — підмет, уживаємо *nobody / no one* зі ствердним дієсловом: *Nobody came.* Слово на *any-* не може стояти перед запереченням (*Anybody didn't come*, *Not anybody came*), а *Nobody didn't come* — подвійне заперечення."
+  },
+  {
+   "id": "indefinite-pronouns-32",
+   "type": "choice",
+   "q": "The room is so crowded! Is there ___ to sit?",
+   "options": [
+    "anywhere",
+    "anything",
+    "anyone",
+    "everywhere"
+   ],
+   "answer": 0,
+   "why": "Йдеться про місце в питанні — *anywhere*: *Is there anywhere to sit?* («Є де сісти?»). *anything to sit* потребувало б *on*; *anyone* — про людину; *everywhere* — «усюди», у питанні з *is there* не вживають."
+  },
+  {
+   "id": "indefinite-pronouns-33",
+   "type": "choice",
+   "q": "Did you meet ___ at the conference?",
+   "options": [
+    "interesting anyone",
+    "any interesting",
+    "interesting anybody",
+    "anyone interesting"
+   ],
+   "answer": 3,
+   "why": "Прикметник стоїть після слова на *-one / -body / -thing*: *anyone interesting* («когось цікавого»). *interesting anyone / anybody* — український порядок слів; *any interesting* без іменника не вживають."
+  },
+  {
+   "id": "indefinite-pronouns-34",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "something",
+    "important",
+    "to",
+    "tell",
+    "you"
+   ],
+   "answer": [
+    "I have something important to tell you"
+   ],
+   "why": "Порядок: *something* + прикметник + *to*-інфінітив: *something important to tell you* — «щось важливе, що треба тобі сказати».",
+   "hint": "Мені треба сказати тобі щось важливе."
+  },
+  {
+   "id": "indefinite-pronouns-35",
+   "type": "order",
+   "words": [
+    "Is",
+    "there",
+    "anything",
+    "else",
+    "I",
+    "can",
+    "do"
+   ],
+   "answer": [
+    "Is there anything else I can do"
+   ],
+   "why": "У питанні — *anything*; *else* стоїть одразу після нього: *anything else* — «ще щось». Далі уточнення *I can do*.",
+   "hint": "Чи можу я зробити ще щось?"
+  },
+  {
+   "id": "indefinite-pronouns-36",
+   "type": "order",
+   "words": [
+    "Nobody",
+    "in",
+    "my",
+    "family",
+    "speaks",
+    "German"
+   ],
+   "answer": [
+    "Nobody in my family speaks German",
+    "Nobody speaks German in my family"
+   ],
+   "why": "*Nobody* + ствердне дієслово в однині: *speaks*, без *doesn't*. Українське «ніхто не розмовляє» має два заперечення, англійське — одне.",
+   "hint": "Ніхто в моїй родині не розмовляє німецькою."
+  },
+  {
+   "id": "indefinite-pronouns-37",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "nowhere",
+    "to",
+    "park",
+    "near",
+    "here"
+   ],
+   "answer": [
+    "There is nowhere to park near here",
+    "There is nowhere near here to park"
+   ],
+   "why": "*nowhere* + *to*-інфінітив: *nowhere to park* — «ніде припаркуватися». Дієслово ствердне (*is*), бо заперечення вже є в *nowhere*.",
+   "hint": "Тут поблизу ніде припаркуватися."
+  },
+  {
+   "id": "indefinite-pronouns-38",
+   "type": "order",
+   "words": [
+    "Everyone",
+    "has",
+    "to",
+    "bring",
+    "their",
+    "own",
+    "lunch"
+   ],
+   "answer": [
+    "Everyone has to bring their own lunch"
+   ],
+   "why": "*Everyone* — дієслово в однині (*has to*), а присвійне слово — *their*, бо йдеться про людей будь-якої статі: *their own lunch*.",
+   "hint": "Кожен має принести свій обід."
   }
  ]
 }

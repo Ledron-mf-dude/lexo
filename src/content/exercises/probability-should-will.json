@@ -165,12 +165,12 @@
    "q": "I ___ definitely call you tonight.",
    "options": [
     "will",
-    "should",
+    "am",
     "shall to",
-    "would"
+    "would to"
    ],
    "answer": 0,
-   "why": "*will definitely* — точно. *should definitely* — порада, а не обіцянка; *shall to* — зайве *to*; *would* — умовний спосіб."
+   "why": "Упевнена обіцянка — *will definitely* + дієслово: *I will definitely call you tonight.* *am* не поєднується з *call*; після *shall* і *would* немає *to*."
   },
   {
    "id": "probability-should-will-16",
@@ -266,6 +266,211 @@
     "to"
    ],
    "why": "*ought to* + дієслово."
+  },
+  {
+   "id": "probability-should-will-23",
+   "type": "choice",
+   "q": "The dentist says the injection ___ hurt a bit. (неприємний прогноз)",
+   "options": [
+    "should",
+    "ought to",
+    "will probably",
+    "should have"
+   ],
+   "answer": 2,
+   "why": "Про небажане кажуть *will probably*, а не *should*: *should* означає «так має бути, як слід», тож *should hurt* і *ought to hurt* звучали б, ніби біль — це мета. *should have* потребує третьої форми."
+  },
+  {
+   "id": "probability-should-will-24",
+   "type": "choice",
+   "q": "He ___ at home now. His shift finished two hours ago.",
+   "options": [
+    "probable is",
+    "is probable",
+    "probably be",
+    "is probably"
+   ],
+   "answer": 3,
+   "why": "З дієсловом *be* прислівник стоїть після нього: *He is probably at home.* *probable* — прикметник, людину так не описують."
+  },
+  {
+   "id": "probability-should-will-25",
+   "type": "choice",
+   "q": "Her coat is on the chair and I can hear her voice. She ___ be here.",
+   "options": [
+    "must",
+    "should",
+    "will probably",
+    "ought"
+   ],
+   "answer": 0,
+   "why": "Висновок із того, що бачимо й чуємо, — *must*. *should* і *will probably* — це лише очікування за розрахунком, а тут є прямі докази; після *ought* бракує *to*."
+  },
+  {
+   "id": "probability-should-will-26",
+   "type": "choice",
+   "q": "She ___ the answer. She has studied this topic for years.",
+   "options": [
+    "knows probably",
+    "probably knows",
+    "probably know",
+    "is probably know"
+   ],
+   "answer": 1,
+   "why": "Перед звичайним дієсловом прислівник стоїть між підметом і дієсловом: *She probably knows the answer.*"
+  },
+  {
+   "id": "probability-should-will-27",
+   "type": "choice",
+   "q": "We ___ be late. The match starts at eight and it is only six now.",
+   "options": [
+    "probably won't to",
+    "definitely",
+    "shouldn't",
+    "don't should"
+   ],
+   "answer": 2,
+   "why": "*shouldn't* — «навряд чи, якщо все піде нормально»: *We shouldn't be late.* *definitely* без дієслова-зв'язки не утворює присудок; після *won't* немає *to*; *do* з *should* не вживається."
+  },
+  {
+   "id": "probability-should-will-28",
+   "type": "choice",
+   "q": "There's someone at the door. — That ___ be the plumber. I asked him to come at ten.",
+   "options": [
+    "is going",
+    "would have",
+    "shall",
+    "will"
+   ],
+   "answer": 3,
+   "why": "*will* — упевнене припущення про теперішнє: *That will be the plumber.* *would have* потребує третьої форми; *shall* у припущеннях не вживається; після *is going* бракує *to*."
+  },
+  {
+   "id": "probability-should-will-29",
+   "type": "choice",
+   "q": "I ___ be home before midnight. Do not wait up for me.",
+   "options": [
+    "definitely won't",
+    "won't definitely",
+    "definitely not will",
+    "will definitely not to"
+   ],
+   "answer": 0,
+   "why": "У запереченні прислівник стоїть перед *won't*: *I definitely won't be home before midnight.*"
+  },
+  {
+   "id": "probability-should-will-30",
+   "type": "choice",
+   "q": "The results ___ announced by now. Let me check the website.",
+   "options": [
+    "should be",
+    "should have been",
+    "should have",
+    "should been"
+   ],
+   "answer": 1,
+   "why": "«Мали б уже оголосити» — пасив у минулому: *should have been announced* з *by now*. *should be announced* — про майбутнє чи загалом; *should have announced* — актив: результати самі нічого не оголошують."
+  },
+  {
+   "id": "probability-should-will-31",
+   "type": "fill",
+   "q": "She has ___ (probable) forgotten about the appointment.",
+   "answer": [
+    "probably"
+   ],
+   "why": "Потрібен прислівник *probably*, і стоїть він після допоміжного *has*: *She has probably forgotten.*"
+  },
+  {
+   "id": "probability-should-will-32",
+   "type": "fill",
+   "q": "It ___ (should / not) take more than ten minutes to fix.",
+   "answer": [
+    "shouldn't",
+    "should not"
+   ],
+   "why": "*shouldn't* — «навряд чи забере більше»: *It shouldn't take more than ten minutes.*"
+  },
+  {
+   "id": "probability-should-will-33",
+   "type": "fill",
+   "q": "They left three hours ago, so they should ___ (be) there by now.",
+   "answer": [
+    "be",
+    "have been"
+   ],
+   "why": "*should be there by now* — «мали б уже бути там». Можливе й *should have been there by now*."
+  },
+  {
+   "id": "probability-should-will-34",
+   "type": "fill",
+   "q": "He ___ come tomorrow — he is busy all day. (probably / not)",
+   "answer": [
+    "probably won't",
+    "probably will not",
+    "will probably not"
+   ],
+   "why": "У запереченні — *probably won't*: *He probably won't come tomorrow.*"
+  },
+  {
+   "id": "probability-should-will-35",
+   "type": "fill",
+   "q": "Don't phone them now. They ___ be having dinner. (will — припущення про зараз)",
+   "answer": [
+    "will",
+    "'ll"
+   ],
+   "why": "*will be* + *-ing* — упевнене припущення про те, що відбувається зараз: *They will be having dinner.*"
+  },
+  {
+   "id": "probability-should-will-36",
+   "type": "order",
+   "words": [
+    "It",
+    "shouldn't",
+    "take",
+    "long"
+   ],
+   "answer": [
+    "It shouldn't take long"
+   ],
+   "why": "*shouldn't* + початкова форма — «не мало б забрати багато часу»: *It shouldn't take long.*",
+   "hint": "Це не мало б забрати багато часу."
+  },
+  {
+   "id": "probability-should-will-37",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "probably",
+    "at",
+    "work",
+    "now"
+   ],
+   "answer": [
+    "She is probably at work now",
+    "Now she is probably at work"
+   ],
+   "why": "З *be* прислівник стоїть після дієслова: *She is probably at work now.*",
+   "hint": "Вона, мабуть, зараз на роботі."
+  },
+  {
+   "id": "probability-should-will-38",
+   "type": "order",
+   "words": [
+    "They",
+    "should",
+    "have",
+    "finished",
+    "by",
+    "now"
+   ],
+   "answer": [
+    "They should have finished by now",
+    "By now they should have finished"
+   ],
+   "why": "*should have* + третя форма + *by now*: *They should have finished by now.*",
+   "hint": "Вони мали б уже закінчити."
   }
  ]
 }

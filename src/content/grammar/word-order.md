@@ -7,6 +7,21 @@ tags: [word order, subject verb object, SVO, manner place time, порядок �
 
 Англійська — мова зі **сталим порядком слів**: важливо, хто перший, а хто другий.
 
+## Як вибрати
+
+1. Базовий порядок: підмет → дієслово → додаток → місце → час: *We visited our friends in London last summer.*
+2. Прислівник частоти — перед основним дієсловом, після *be*: *She often plays*, *She is never late*.
+3. Прислівник способу — після додатка: *speaks English well*.
+4. Питання — допоміжне перед підметом; непряме питання — прямий порядок.
+5. Підмет обов'язковий: *It's raining. He says he's busy.*
+
+## Пастки перекладу
+
+- «Я дуже люблю це» — *I like it very much*, а не *I very like it*.
+- «Каже, що зайнятий» — *He says he's busy*: без підмета англійське речення неповне.
+- «Де ти живеш?» — *Where do you live?*, а не *Where you live?*
+- «Я теж розмовляю німецькою» — *I also speak German*, а не *I speak also German*.
+
 ## Базова схема
 
 **Підмет (S) + Дієслово (V) + Додаток (O)** + обставини
@@ -15,14 +30,32 @@ tags: [word order, subject verb object, SVO, manner place time, порядок �
 
 Не змінюємо порядок: *Tom likes music.* ≠ *Music likes Tom.*
 
+## Дієслово обов'язкове: be
+
+В українській часто немає дієслова: «Вона вчителька», «Я вдома», «Кава гаряча». В англійській присудок є завжди, і тут це **be** (*am / is / are*):
+
+| Українська | Англійська |
+| --- | --- |
+| Вона вчителька. | She **is** a teacher. |
+| Я вдома. | I **am** at home. |
+| Кава гаряча. | The coffee **is** hot. |
+| Мені десять років. | I **am** ten. |
+
+Але **одне** дієслово-присудок: або *be*, або інше дієслово. *I **work** in a bank*, а не *I am work in a bank*.
+
 ## Ствердження, заперечення, питання
 
 | Тип | Схема | Приклад |
 | --- | --- | --- |
 | Ствердження | S + V + O | She **plays** tennis. |
+| З *be* | S + be + … | She **is** at home. |
+| Заперечення з *be* | S + be + not | She **isn't** at home. |
+| Питання з *be* | Be + S…? | **Is** she at home? |
 | Заперечення | S + do/does/did + not + V | She **doesn't play** tennis. |
 | Питання | Do/Does/Did + S + V? | **Does** she **play** tennis? |
 | Питання з wh-словом | Wh + do + S + V? | **What does** she **play**? |
+
+Повний розбір питань і заперечень (модальні дієслова, *have*, місце *not*) — у статті «Порядок слів у питаннях і запереченнях» (A2).
 
 ## Обставини: місце, спосіб, час
 
@@ -30,6 +63,10 @@ tags: [word order, subject verb object, SVO, manner place time, порядок �
 
 - *She sang **beautifully** (manner) **at the concert** (place) **last night** (time).*
 - *We arrived **safely** **at the hotel** **yesterday**.*
+
+Найчастіше в простих реченнях — **місце перед часом**: *I go **to school** **every day**.* / *She was **at home** **yesterday**.* Не *I go every day to school*.
+
+Час можна винести на початок: ***Every day** I go to school.* Місце на початок у простих реченнях не ставимо.
 
 ## Місце обставин
 
@@ -40,7 +77,7 @@ tags: [word order, subject verb object, SVO, manner place time, порядок �
 | **Спосіб** | після дієслова/додатка | She speaks **slowly**. |
 | **Місце** | після дієслова | He lives **in Kyiv**. |
 
-Детальніше: «Position of adverbs».
+Детальніше: «Position of adverbs (місце прислівників)».
 
 ## Додатки: кому і що
 
@@ -70,20 +107,7 @@ tags: [word order, subject verb object, SVO, manner place time, порядок �
 - **also** — перед основним дієсловом, після `be`: *I **also** speak French.* / *She **is also** a teacher.*
 - **only** — перед словом, яке обмежує: *I **only** have five euros.* Див. «Position of adverbs (місце прислівників)».
 
-## Як вибрати
-
-1. Базовий порядок: підмет → дієслово → додаток → місце → час: *We visited our friends in London last summer.*
-2. Прислівник частоти — перед основним дієсловом, після *be*: *She often plays*, *She is never late*.
-3. Прислівник способу — після додатка: *speaks English well*.
-4. Питання — допоміжне перед підметом; непряме питання — прямий порядок.
-5. Підмет обов'язковий: *It's raining. He says he's busy.*
-
-## Пастки перекладу
-
-- «Я дуже люблю це» — *I like it very much*, а не *I very like it*.
-- «Каже, що зайнятий» — *He says he's busy*: без підмета англійське речення неповне.
-- «Де ти живеш?» — *Where do you live?*, а не *Where you live?*
-- «Я теж розмовляю німецькою» — *I also speak German*, а не *I speak also German*.
+Докладніше про питання — «Питання в англійській: порядок слів і питальні слова» і «Порядок слів у питаннях і запереченнях».
 
 ## Типові помилки
 
@@ -94,5 +118,8 @@ tags: [word order, subject verb object, SVO, manner place time, порядок �
 - ✗ *Where you live?* → ✓ *Where **do you** live?*
 - ✗ *Says he is busy.* → ✓ ***He** says he is busy.*
 - ✗ *I speak also French.* → ✓ *I **also** speak French.*
-
-Див. також «Питання в англійській».
+- ✗ *She a teacher.* → ✓ *She **is** a teacher.*
+- ✗ *I am work in a bank.* → ✓ *I **work** in a bank.*
+- ✗ *I go every day to school.* → ✓ *I go **to school every day**.* / *Every day I go to school.*
+- ✗ *He plays well football.* → ✓ *He plays **football well**.*
+- ✗ *I have a car red.* → ✓ *I have a **red car**.*

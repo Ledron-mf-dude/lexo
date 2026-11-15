@@ -285,6 +285,184 @@
     "haven't"
    ],
    "why": "Розділове питання до *You've got*: тег з *have* — *haven't you?*"
+  },
+  {
+   "id": "have-got-24",
+   "type": "choice",
+   "q": "He hasn't got ___ friends in this town.",
+   "options": [
+    "some",
+    "any",
+    "a",
+    "no"
+   ],
+   "answer": 1,
+   "why": "У запереченні перед множиною вживаємо *any*: *He hasn't got any friends.* *some* — для стверджень, *a* — лише перед одниною, а *no* після *hasn't* дало б подвійне заперечення."
+  },
+  {
+   "id": "have-got-25",
+   "type": "choice",
+   "q": "She's got a new bike, ___ she?",
+   "options": [
+    "isn't",
+    "doesn't",
+    "hasn't",
+    "haven't"
+   ],
+   "answer": 2,
+   "why": "У *She's got* скорочення *'s* — це *has*, тому тег будуємо з *has*: *She's got a new bike, hasn't she?* *isn't* було б правильним, якби *'s* означало *is* (*She's tired, isn't she?*)."
+  },
+  {
+   "id": "have-got-26",
+   "type": "choice",
+   "q": "Next year we ___ more free time.",
+   "options": [
+    "have got",
+    "will have",
+    "will got",
+    "are having got"
+   ],
+   "answer": 1,
+   "why": "*have got* вживається лише в теперішньому часі. Про майбутнє кажемо *will have*: *Next year we will have more free time.* Після *will* потрібна початкова форма *have*, а не *got*."
+  },
+  {
+   "id": "have-got-27",
+   "type": "fill",
+   "q": "I'd like to ___ a dog one day.",
+   "answer": [
+    "have"
+   ],
+   "why": "Після *to* (інфінітив) вживаємо лише *have*: *I'd like to have a dog.* *have got* не має інфінітива — це форма тільки теперішнього часу.",
+   "hint": "(have / have got)"
+  },
+  {
+   "id": "have-got-28",
+   "type": "choice",
+   "q": "In \"He's got a cold\", the 's means:",
+   "options": [
+    "is",
+    "has",
+    "was",
+    "his"
+   ],
+   "answer": 1,
+   "why": "Перед *got* скорочення *'s* — це *has*: *He has got a cold.* *is* теж скорочується до *'s*, але після нього не буває *got* у цьому значенні: *He's ill* = *He is ill*."
+  },
+  {
+   "id": "have-got-29",
+   "type": "choice",
+   "q": "My sister ___ a headache, so she's staying in bed.",
+   "options": [
+    "have got",
+    "is got",
+    "having",
+    "has got"
+   ],
+   "answer": 3,
+   "why": "*My sister* = *she*, тому *has got*: *My sister has got a headache.* Про хвороби й болі кажемо *have got / have*. *have got* — для I / you / we / they, а *is got* не існує."
+  },
+  {
+   "id": "have-got-30",
+   "type": "fill",
+   "q": "We've got ___ eggs, but we haven't got any milk.",
+   "answer": [
+    "some"
+   ],
+   "why": "У ствердженні перед множиною чи незлічуваним іменником — *some*: *We've got some eggs.* У другій, заперечній частині вже *any*: *haven't got any milk*.",
+   "hint": "(some / any)"
+  },
+  {
+   "id": "have-got-31",
+   "type": "fill",
+   "q": "___ they got a garden?",
+   "answer": [
+    "Have"
+   ],
+   "why": "Питання з *have got* утворюємо перестановкою: *Have they got a garden?* З *they* — *Have* (а *Has* — для he / she / it). *Do* тут не потрібне: *Do they have a garden?* — це вже конструкція без *got*."
+  },
+  {
+   "id": "have-got-32",
+   "type": "choice",
+   "q": "We ___ dinner at seven every evening.",
+   "options": [
+    "have got",
+    "have",
+    "has",
+    "are having got"
+   ],
+   "answer": 1,
+   "why": "*have dinner* — це дія (вечеряти), а не володіння, тому *got* тут неможливе: *We have dinner at seven.* З *we* форма *have*, а не *has*."
+  },
+  {
+   "id": "have-got-33",
+   "type": "order",
+   "words": [
+    "Has",
+    "your",
+    "sister",
+    "got",
+    "a",
+    "car"
+   ],
+   "answer": [
+    "Has your sister got a car"
+   ],
+   "why": "Питання з *have got*: *Has* + підмет + *got*: *Has your sister got a car?* *your sister* = *she*, тому *Has*.",
+   "hint": "У твоєї сестри є машина?"
+  },
+  {
+   "id": "have-got-34",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "not",
+    "got",
+    "any",
+    "money"
+   ],
+   "answer": [
+    "I have not got any money"
+   ],
+   "why": "Заперечення: *have* + *not* + *got*; перед незлічуваним *money* у запереченні — *any*: *I have not got any money* (*I haven't got any money*).",
+   "hint": "У мене немає грошей."
+  },
+  {
+   "id": "have-got-35",
+   "type": "choice",
+   "q": "\"Have they got a dog?\" — \"No, they ___.\"",
+   "options": [
+    "haven't",
+    "don't",
+    "haven't got",
+    "aren't"
+   ],
+   "answer": 0,
+   "why": "Коротка відповідь повторює *have* з питання, але без *got*: *No, they haven't.* *don't* підійшло б до питання *Do they have a dog?*"
+  },
+  {
+   "id": "have-got-36",
+   "type": "fill",
+   "q": "She ___ got time to help us today. She's too busy.",
+   "answer": [
+    "hasn't",
+    "has not"
+   ],
+   "why": "Друге речення показує, що часу немає, тож потрібне заперечення. З *she* — *hasn't got*: *She hasn't got time.*",
+   "hint": "Заперечення"
+  },
+  {
+   "id": "have-got-37",
+   "type": "choice",
+   "q": "I ___ a bad cold last week.",
+   "options": [
+    "have got",
+    "had got",
+    "had",
+    "has"
+   ],
+   "answer": 2,
+   "why": "*last week* — минуле, а *have got* минулої форми не має. Тому просто *had*: *I had a bad cold last week.* *had got* означало б «отримав», а не «мав»."
   }
  ]
 }

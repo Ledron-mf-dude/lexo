@@ -286,6 +286,195 @@
     "like"
    ],
    "why": "*What does he look like?* — зовнішність."
+  },
+  {
+   "id": "verbs-of-the-senses-24",
+   "type": "choice",
+   "q": "The kitchen smells ___ fresh coffee.",
+   "options": [
+    "with",
+    "from",
+    "of",
+    "by"
+   ],
+   "answer": 2,
+   "why": "Справжнє джерело запаху вводить *of*: *smells of coffee* — «пахне кавою». Український орудний відмінок не перекладається через *with* чи *by*; *from* означало б «звідки»."
+  },
+  {
+   "id": "verbs-of-the-senses-25",
+   "type": "choice",
+   "q": "She looked ___ at the man who had pushed her.",
+   "options": [
+    "angry",
+    "angrily",
+    "anger",
+    "like angry"
+   ],
+   "answer": 1,
+   "why": "Тут *look at* — дія («глянула»), а дію описує прислівник: *looked angrily at him*. Прикметник *angry* стояв би після *look* у значенні «мати вигляд»: *She looked angry.* *anger* — іменник; *like angry* — *like* перед прикметником не ставлять."
+  },
+  {
+   "id": "verbs-of-the-senses-26",
+   "type": "choice",
+   "q": "I don't feel like ___ tonight. Let's order a pizza.",
+   "options": [
+    "to cook",
+    "cook",
+    "cooked",
+    "cooking"
+   ],
+   "answer": 3,
+   "why": "*feel like* + *-ing* — «мати бажання»: *I don't feel like cooking.* *like* тут прийменник, тому після нього не *to cook*, не *cook* і не *cooked*."
+  },
+  {
+   "id": "verbs-of-the-senses-27",
+   "type": "fill",
+   "q": "He looks as if he ___ (not / sleep) for days.",
+   "answer": [
+    "hadn't slept",
+    "had not slept",
+    "hasn't slept",
+    "has not slept"
+   ],
+   "why": "Після *as if* про нереальне порівняння — Past Perfect: *as if he hadn't slept*. Якщо мовець вважає, що так і є, можливий і Present Perfect: *as if he hasn't slept*."
+  },
+  {
+   "id": "verbs-of-the-senses-28",
+   "type": "choice",
+   "q": "I ___ much better today, thanks.",
+   "options": [
+    "feel myself",
+    "feel me",
+    "feel",
+    "am feeling myself"
+   ],
+   "answer": 2,
+   "why": "*feel* про самопочуття не потребує зворотного займенника: *I feel much better.* Українське «почуваю **себе**» англійською — просто *feel*; *feel myself* / *feel me* — калька."
+  },
+  {
+   "id": "verbs-of-the-senses-29",
+   "type": "fill",
+   "q": "This sauce tastes ___ garlic — how much did you put in?",
+   "answer": [
+    "of"
+   ],
+   "why": "Справжній складник, смак якого відчутно, — *taste of*: *tastes of garlic*. *tastes like garlic* означало б «схоже на часник» (а часнику там немає).",
+   "hint": "(часник там справді є)"
+  },
+  {
+   "id": "verbs-of-the-senses-30",
+   "type": "choice",
+   "q": "Your voice ___ strange. Have you got a cold?",
+   "options": [
+    "sounds like",
+    "is sounded",
+    "hears",
+    "sounds"
+   ],
+   "answer": 3,
+   "why": "Перед прикметником — дієслово-зв'язка без *like*: *sounds strange*. *sounds like* потребує іменника; *is sounded* — пасиву тут немає; *hears* — «чує», а не «звучить»."
+  },
+  {
+   "id": "verbs-of-the-senses-31",
+   "type": "order",
+   "words": [
+    "It",
+    "looks",
+    "as",
+    "if",
+    "it",
+    "is",
+    "going",
+    "to",
+    "snow"
+   ],
+   "answer": [
+    "It looks as if it is going to snow"
+   ],
+   "why": "Перед цілим реченням — *as if*: *It looks as if it is going to snow.*",
+   "hint": "Схоже, що піде сніг."
+  },
+  {
+   "id": "verbs-of-the-senses-32",
+   "type": "order",
+   "words": [
+    "I",
+    "do",
+    "not",
+    "feel",
+    "like",
+    "going",
+    "out",
+    "tonight"
+   ],
+   "answer": [
+    "I do not feel like going out tonight",
+    "Tonight I do not feel like going out"
+   ],
+   "why": "*feel like* + *-ing* — «хотітися»: *do not feel like going out*.",
+   "hint": "Мені сьогодні не хочеться нікуди йти."
+  },
+  {
+   "id": "verbs-of-the-senses-33",
+   "type": "order",
+   "words": [
+    "Your",
+    "hands",
+    "feel",
+    "really",
+    "cold"
+   ],
+   "answer": [
+    "Your hands feel really cold"
+   ],
+   "why": "Після *feel* — прикметник (*cold*), а не прислівник *coldly*; *really* підсилює прикметник.",
+   "hint": "У тебе дуже холодні руки."
+  },
+  {
+   "id": "verbs-of-the-senses-34",
+   "type": "choice",
+   "q": "We ___ the sea from our hotel window.",
+   "options": [
+    "were seeing",
+    "could see",
+    "could look",
+    "saw at"
+   ],
+   "answer": 1,
+   "why": "Сприйняття, що тривало, — *could see*, а не Continuous: *We could see the sea.* *were seeing* у значенні «бачити очима» не вживають; *look* потребує *at* і означає навмисну дію; *saw at* — зайвий прийменник."
+  },
+  {
+   "id": "verbs-of-the-senses-35",
+   "type": "fill",
+   "q": "You ___ (look) great today! Is that a new dress?",
+   "answer": [
+    "look",
+    "are looking",
+    "'re looking"
+   ],
+   "why": "Про вигляд у цей момент можна сказати і *You look great*, і *You're looking great* — *look* тут один із небагатьох винятків, що допускає Continuous."
+  },
+  {
+   "id": "verbs-of-the-senses-36",
+   "type": "choice",
+   "q": "It looks ___ rain. Take an umbrella.",
+   "options": [
+    "as",
+    "as if",
+    "like",
+    "alike"
+   ],
+   "answer": 2,
+   "why": "Перед іменником — *like*: *It looks like rain.* *as if* потребує цілого речення (*as if it's going to rain*); *as* перед іменником означає «у ролі»; *alike* стоїть без додатка (*They look alike*)."
+  },
+  {
+   "id": "verbs-of-the-senses-37",
+   "type": "fill",
+   "q": "It ___ (sound) as though they're having a party next door.",
+   "answer": [
+    "sounds"
+   ],
+   "why": "*sound* у значенні «звучати, справляти враження» — дієслово стану, тому Present Simple: *It sounds as though…*, а не *is sounding*."
   }
  ]
 }

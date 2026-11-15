@@ -149,6 +149,102 @@
     "I remember going to the zoo with my grandfather"
    ],
    "why": "Спогад — *remember going*."
+  },
+  {
+   "id": "remember-forget-to-ing-13",
+   "type": "choice",
+   "q": "I don't remember ___ these shoes at all, but here's the receipt with my name on it.",
+   "options": [
+    "to buy",
+    "buy",
+    "buying",
+    "bought"
+   ],
+   "answer": 2,
+   "why": "Ідеться про спогад (точніше, його брак) про те, що вже сталося, — *remember buying*. *remember to buy* означало б «не забути купити», а взуття вже куплене; *buy* і *bought* після *remember* неграматичні."
+  },
+  {
+   "id": "remember-forget-to-ing-14",
+   "type": "choice",
+   "q": "She left in a hurry and forgot ___ the oven off. The pie was burnt black.",
+   "options": [
+    "turning",
+    "to turn",
+    "turn",
+    "to turning"
+   ],
+   "answer": 1,
+   "why": "Справу не зроблено: духовка лишилась увімкненою — *forgot to turn off*. *forgot turning* стосувалося б спогаду про вже зроблену дію; *turn* і *to turning* після *forgot* неграматичні."
+  },
+  {
+   "id": "remember-forget-to-ing-15",
+   "type": "choice",
+   "q": "My grandmother still remembers ___ to school through deep snow every winter.",
+   "options": [
+    "walk",
+    "to walk",
+    "walked",
+    "walking"
+   ],
+   "answer": 3,
+   "why": "Спогад про дитинство: спершу ходила, тепер згадує — *remembers walking*. *remembers to walk* означало б «не забуває ходити» тепер; *walk* і *walked* після *remembers* неграматичні."
+  },
+  {
+   "id": "remember-forget-to-ing-16",
+   "type": "fill",
+   "q": "I'll never forget ___ (hear) that song for the first time.",
+   "answer": [
+    "hearing"
+   ],
+   "why": "Незабутній спогад — *never forget* + *-ing*: *never forget hearing*. З *to hear* вийшло б «ніколи не забуду послухати»."
+  },
+  {
+   "id": "remember-forget-to-ing-17",
+   "type": "fill",
+   "q": "Did you remember ___ (pay) the electricity bill, or is it still lying on the table?",
+   "answer": [
+    "to pay"
+   ],
+   "why": "Питаємо, чи людина не забула зробити справу, — *remember to pay*. *remember paying* було б питанням про спогад: «ти пам'ятаєш, як платив?»."
+  },
+  {
+   "id": "remember-forget-to-ing-18",
+   "type": "order",
+   "words": [
+    "Don't",
+    "forget",
+    "to",
+    "feed",
+    "the",
+    "cat",
+    "before",
+    "you",
+    "leave"
+   ],
+   "answer": [
+    "Don't forget to feed the cat before you leave",
+    "Before you leave, don't forget to feed the cat"
+   ],
+   "why": "Справа ще попереду — *forget to feed*: спершу треба згадати, потім зробити."
+  },
+  {
+   "id": "remember-forget-to-ing-19",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "remember",
+    "him",
+    "saying",
+    "anything",
+    "about",
+    "a",
+    "meeting"
+   ],
+   "answer": [
+    "I don't remember him saying anything about a meeting"
+   ],
+   "why": "Спогад про те, що зробила інша людина: *remember* + людина + *-ing* — *remember him saying*."
   }
  ]
 }

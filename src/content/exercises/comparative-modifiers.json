@@ -105,7 +105,8 @@
    "answer": [
     "It is a lot more expensive"
    ],
-   "why": "*a lot* + *more* + довгий прикметник."
+   "why": "*a lot* + *more* + довгий прикметник.",
+   "hint": "Це набагато дорожче."
   },
   {
    "id": "comparative-modifiers-9",
@@ -310,6 +311,197 @@
     "fewer"
    ],
    "why": "З лічильними (*cinemas*) — *fewer and fewer*; з нелічильними — *less and less*."
+  },
+  {
+   "id": "comparative-modifiers-25",
+   "type": "choice",
+   "q": "We need ___ volunteers for the festival — at least fifty.",
+   "options": [
+    "much more",
+    "a little more",
+    "many more",
+    "very more"
+   ],
+   "answer": 2,
+   "why": "*volunteers* — лічильний іменник у множині, тому «набагато більше» — *many more volunteers*. *much more* і *a little more* стоять перед нелічильними (*much more time*); *very more* не існує."
+  },
+  {
+   "id": "comparative-modifiers-26",
+   "type": "choice",
+   "q": "She is ___ than her husband.",
+   "options": [
+    "older for three years",
+    "three years more old",
+    "older on three years",
+    "three years older"
+   ],
+   "answer": 3,
+   "why": "Точну різницю ставимо перед порівняльним ступенем без прийменника: *three years older*. *for / on three years* — кальки з української «на три роки»."
+  },
+  {
+   "id": "comparative-modifiers-27",
+   "type": "choice",
+   "q": "I've taken the medicine, but I feel ___ better.",
+   "options": [
+    "any",
+    "not",
+    "no",
+    "very"
+   ],
+   "answer": 2,
+   "why": "*no* + порівняльний ступінь — «анітрохи не»: *I feel no better.* *any better* можливе лише із запереченням чи в питанні (*I don't feel any better*); *not better* без допоміжного дієслова неграматично; *very* перед порівняльним не стоїть."
+  },
+  {
+   "id": "comparative-modifiers-28",
+   "type": "choice",
+   "q": "Profits were ___ higher than in the previous quarter. (formal report)",
+   "options": [
+    "way",
+    "lots",
+    "very",
+    "considerably"
+   ],
+   "answer": 3,
+   "why": "У діловому стилі «значно» — *considerably* (також *significantly, substantially*). *way* і *lots* — дуже розмовні й у звіті недоречні; *very* перед порівняльним ступенем не вживають."
+  },
+  {
+   "id": "comparative-modifiers-29",
+   "type": "choice",
+   "q": "Is your headache ___ better now?",
+   "options": [
+    "some",
+    "no",
+    "any",
+    "very"
+   ],
+   "answer": 2,
+   "why": "У питанні «хоч трохи» — *any* + порівняльний ступінь: *Is it any better?* *no better* у питанні не кажуть; *some better* і *very better* неможливі."
+  },
+  {
+   "id": "comparative-modifiers-30",
+   "type": "choice",
+   "q": "It's ___ the most beautiful beach on the island.",
+   "options": [
+    "a lot",
+    "very",
+    "far more",
+    "by far"
+   ],
+   "answer": 3,
+   "why": "Найвищий ступінь підсилює *by far* (також *easily*): *by far the most beautiful*. *a lot* і *very* перед *the most* не стоять; *far more* — це вже порівняльний ступінь."
+  },
+  {
+   "id": "comparative-modifiers-31",
+   "type": "fill",
+   "q": "I'll be ready in a ___ more minutes.",
+   "answer": [
+    "few"
+   ],
+   "why": "«Ще кілька» з лічильними — *a few more minutes*. *a little more* — для нелічильних: *a little more time*."
+  },
+  {
+   "id": "comparative-modifiers-32",
+   "type": "fill",
+   "q": "He isn't ___ older than me — just six months.",
+   "answer": [
+    "much",
+    "that much",
+    "a lot"
+   ],
+   "why": "*not much older* — «не набагато старший»: різниця лише пів року.",
+   "hint": "(набагато)"
+  },
+  {
+   "id": "comparative-modifiers-33",
+   "type": "fill",
+   "q": "The hotel was nice, and the food was ___ better. (ще кращою)",
+   "answer": [
+    "even"
+   ],
+   "why": "*even* + порівняльний — «ще»: готель був гарний, а їжа — ще краща. Книжний варіант — *still better*."
+  },
+  {
+   "id": "comparative-modifiers-34",
+   "type": "fill",
+   "q": "The sequel is nowhere ___ as good as the first film.",
+   "answer": [
+    "near"
+   ],
+   "why": "*nowhere near as … as* — «і близько не такий»: розмовний спосіб сказати «набагато гірший»."
+  },
+  {
+   "id": "comparative-modifiers-35",
+   "type": "order",
+   "words": [
+    "The",
+    "second",
+    "half",
+    "was",
+    "far",
+    "more",
+    "exciting"
+   ],
+   "answer": [
+    "The second half was far more exciting"
+   ],
+   "why": "*far* стоїть перед усім порівняльним ступенем, тобто перед *more*: *far more exciting*.",
+   "hint": "Другий тайм був набагато захопливішим."
+  },
+  {
+   "id": "comparative-modifiers-36",
+   "type": "order",
+   "words": [
+    "We",
+    "have",
+    "much",
+    "less",
+    "time",
+    "than",
+    "we",
+    "thought"
+   ],
+   "answer": [
+    "We have much less time than we thought"
+   ],
+   "why": "*much less* + нелічильне (*time*): слово міри стоїть перед *less*.",
+   "hint": "У нас набагато менше часу, ніж ми думали."
+  },
+  {
+   "id": "comparative-modifiers-37",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "is",
+    "two",
+    "years",
+    "younger",
+    "than",
+    "me"
+   ],
+   "answer": [
+    "My brother is two years younger than me"
+   ],
+   "why": "Точна різниця стоїть перед порівняльним ступенем: *two years younger*.",
+   "hint": "Мій брат на два роки молодший за мене."
+  },
+  {
+   "id": "comparative-modifiers-38",
+   "type": "order",
+   "words": [
+    "The",
+    "tickets",
+    "are",
+    "not",
+    "any",
+    "cheaper",
+    "online"
+   ],
+   "answer": [
+    "The tickets are not any cheaper online"
+   ],
+   "why": "*not any* + порівняльний ступінь — «анітрохи не»: *not any cheaper*.",
+   "hint": "Онлайн квитки анітрохи не дешевші."
   }
  ]
 }

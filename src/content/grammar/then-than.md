@@ -22,7 +22,7 @@ tags: [then, than, rather than, better than, more than, потім, тоді, н
 - Послідовність: *We had dinner and **then** went for a walk.*
 - «Тоді, на той час»: *I was living in London **then**.*
 - Наслідок «тож, отже»: *If you're tired, **then** go to bed.* / *"I'm busy." — "**Then** I'll call later."*
-- ***by then, until then, since then***.
+- ***by then, until then, since then, back then*** («у ті часи»), ***now and then*** («час від часу»).
 
 ## Як вибрати
 
@@ -43,3 +43,4 @@ tags: [then, than, rather than, better than, more than, потім, тоді, н
 - ✗ *We went to the museum and than had lunch in a café.* → ✓ *We went to the museum and **then** had lunch in a café.*
 - ✗ *I'd rather stay at home then go out tonight.* → ✓ *I'd rather stay at home **than** go out tonight.*
 - ✗ *I haven't seen her since than.* → ✓ *I haven't seen her since **then**.*
+- ✗ *If it's that cheap, than I'll take two.* → ✓ *If it's that cheap, **then** I'll take two.*

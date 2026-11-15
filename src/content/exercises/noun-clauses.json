@@ -72,11 +72,11 @@
    "options": [
     "on how",
     "on that how",
-    "how",
+    "of how",
     "on what how"
    ],
    "answer": 0,
-   "why": "Після *depend* — *on*, далі *how much*: *depends on how much*. *on that how* і *on what how* — зайві слова; без *on* у письмі — неповне."
+   "why": "*depend* керує прийменником *on*, а після прийменника стоїть питальне слово: *It depends on how much it costs.* *on that how* і *on what how* — калька з «від того, скільки»: «того» не перекладають; *depend of* — неправильний прийменник."
   },
   {
    "id": "noun-clauses-7",
@@ -164,7 +164,7 @@
     "What",
     "All"
    ],
-   "why": "«Те, що (мені треба)» — *What I really need* (також *All I need*)."
+   "why": "«Те, що (мені треба)» — *What I really need is…*; так само можливе *All I really need is…* («усе, що мені треба»). *That* тут не підходить: воно не означає «те, що»."
   },
   {
    "id": "noun-clauses-14",
@@ -173,7 +173,7 @@
    "answer": [
     "that"
    ],
-   "why": "*It is essential that…* — *that*-речення."
+   "why": "*It is essential that…* — *that*-речення після прикметника; формальніше — *that everyone arrive / should arrive*."
   },
   {
    "id": "noun-clauses-15",
@@ -183,7 +183,7 @@
     "whether",
     "if"
    ],
-   "why": "«Чи» — *whether* або *if*."
+   "why": "«Чи» після *I'm not sure* — *whether* або *if*; обидва правильні, *whether* формальніше."
   },
   {
    "id": "noun-clauses-16",
@@ -192,7 +192,8 @@
    "answer": [
     "why"
    ],
-   "why": "Питальне слово «чому» — *why*, прямий порядок *she is*."
+   "why": "Питальне слово «чому» — *why*; у підрядному прямий порядок слів: *why she is so angry*, а не *why is she*.",
+   "hint": "чому"
   },
   {
    "id": "noun-clauses-17",
@@ -217,7 +218,7 @@
    "answer": [
     "What she said was not true"
    ],
-   "why": "*What she said* — підмет «те, що вона сказала»."
+   "why": "*What she said* («те, що вона сказала») — підрядне-підмет; дієслово після нього в однині: *was*."
   },
   {
    "id": "noun-clauses-19",
@@ -233,7 +234,160 @@
    "answer": [
     "I don't know where he lives"
    ],
-   "why": "Прямий порядок у підрядному: *where he lives*."
+   "why": "У підрядному з питальним словом — прямий порядок без *does*: *where he lives*, а не *where does he live*."
+  },
+  {
+   "id": "noun-clauses-20",
+   "type": "choice",
+   "q": "I told the police everything ___ I had seen.",
+   "options": [
+    "what",
+    "that",
+    "who",
+    "whether"
+   ],
+   "answer": 1,
+   "why": "Після *everything, all, anything, nothing* — *that* (або без сполучника): *everything that I had seen*. *what* уже означає «те, що», тому після *everything* зайве — це калька з «усе, що»; *who* — про людей; *whether* — «чи»."
+  },
+  {
+   "id": "noun-clauses-21",
+   "type": "choice",
+   "q": "We haven't decided ___ to accept the offer.",
+   "options": [
+    "if",
+    "that",
+    "what",
+    "whether"
+   ],
+   "answer": 3,
+   "why": "Перед *to*-інфінітивом «чи» — лише *whether*: *whether to accept*. *if to accept* не кажуть; після *that* потрібне повне речення; *what to accept the offer* — у фразі вже є додаток *the offer*."
+  },
+  {
+   "id": "noun-clauses-22",
+   "type": "choice",
+   "q": "I find ___ strange that nobody has replied.",
+   "options": [
+    "this is",
+    "that",
+    "it",
+    "what"
+   ],
+   "answer": 2,
+   "why": "Після *find, think, consider* + прикметник на місце додатка ставлять формальне *it*, а *that*-речення переносять у кінець: *I find it strange that…* Без *it* речення неповне; *that* і *what* цієї ролі не виконують; *I find this is strange that…* — неграматично."
+  },
+  {
+   "id": "noun-clauses-23",
+   "type": "choice",
+   "q": "What the children need most ___ a regular routine.",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "being"
+   ],
+   "answer": 1,
+   "why": "Підрядне-підмет (*What the children need most*) узгоджується з дієсловом в однині: *…is a regular routine*. *are* притягує множина *children*, але підмет — усе підрядне; *be* і *being* — не особові форми."
+  },
+  {
+   "id": "noun-clauses-24",
+   "type": "choice",
+   "q": "The rumour ___ the factory would close turned out to be false.",
+   "options": [
+    "which",
+    "what",
+    "that",
+    "whether"
+   ],
+   "answer": 2,
+   "why": "*that*-речення розкриває зміст іменника *rumour*: *the rumour that the factory would close*. *which* вводить означальне, де бракує підмета чи додатка, а тут підрядне повне; *what* — «те, що»; *whether* після *rumour* не вживають."
+  },
+  {
+   "id": "noun-clauses-25",
+   "type": "fill",
+   "q": "Could you show me ___ to switch this printer on?",
+   "answer": [
+    "how"
+   ],
+   "why": "Питальне слово + *to*-інфінітив: *show me how to switch it on* — «як увімкнути»."
+  },
+  {
+   "id": "noun-clauses-26",
+   "type": "fill",
+   "q": "I was amazed at ___ quickly the children learned the song.",
+   "answer": [
+    "how"
+   ],
+   "why": "Після прийменника (*at*) — питальне слово, не *that*: *at how quickly…* — «тим, як швидко»."
+  },
+  {
+   "id": "noun-clauses-27",
+   "type": "fill",
+   "q": "___ or not we get the contract depends on the price.",
+   "answer": [
+    "Whether"
+   ],
+   "why": "Підрядне-підмет на початку речення і сполучення з *or not* — лише *whether*: *Whether or not we get the contract…* *If or not* не кажуть."
+  },
+  {
+   "id": "noun-clauses-28",
+   "type": "fill",
+   "q": "She is well aware ___ the job will be difficult.",
+   "answer": [
+    "that"
+   ],
+   "why": "Перед *that*-реченням прийменник зникає: *aware of the difficulty*, але *aware that the job will be difficult*. *of* перед повним реченням стояти не може."
+  },
+  {
+   "id": "noun-clauses-29",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "obvious",
+    "that",
+    "he",
+    "lied"
+   ],
+   "answer": [
+    "It is obvious that he lied"
+   ],
+   "why": "Формальний підмет *It*, а *that*-речення — у кінці: *It is obvious that he lied.* Варіант *That he lied is obvious* можливий, але дуже книжний.",
+   "hint": "Очевидно, що він збрехав."
+  },
+  {
+   "id": "noun-clauses-30",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "know",
+    "what",
+    "to",
+    "say"
+   ],
+   "answer": [
+    "I don't know what to say"
+   ],
+   "why": "Питальне слово + *to*-інфінітив: *what to say* = *what I should say*.",
+   "hint": "Я не знаю, що сказати."
+  },
+  {
+   "id": "noun-clauses-31",
+   "type": "order",
+   "words": [
+    "Whether",
+    "we",
+    "go",
+    "depends",
+    "on",
+    "the",
+    "weather"
+   ],
+   "answer": [
+    "Whether we go depends on the weather"
+   ],
+   "why": "Підрядне з *whether* — підмет речення; дієслово після нього в однині: *depends*.",
+   "hint": "Чи ми поїдемо, залежить від погоди."
   }
  ]
 }

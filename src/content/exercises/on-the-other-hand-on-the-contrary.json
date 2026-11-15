@@ -127,9 +127,10 @@
    "type": "fill",
    "q": "Northern Europe is cold in winter. In ___, the south is mild.",
    "answer": [
-    "contrast"
+    "contrast",
+    "comparison"
    ],
-   "why": "Порівнюємо два різні регіони — *In contrast*.",
+   "why": "Порівнюємо два різні регіони, обидва факти правдиві — *In contrast* (можна й *In comparison*). *On the contrary* не підходить: перше речення ніхто не заперечує.",
    "hint": "(на відміну від цього)"
   },
   {
@@ -156,6 +157,101 @@
     "On the one hand, it's cheap, but on the other hand, it's far away"
    ],
    "why": "Пара *On the one hand … on the other hand*."
+  },
+  {
+   "id": "on-the-other-hand-on-the-contrary-13",
+   "type": "choice",
+   "q": "Tea is the most popular hot drink in Britain. ___, most Italians prefer coffee.",
+   "options": [
+    "On the contrary",
+    "In the contrast",
+    "By contrast",
+    "Contrary"
+   ],
+   "answer": 2,
+   "why": "Порівнюємо дві різні країни, обидва факти правдиві — *By contrast* (= *In contrast*). *On the contrary* заперечило б, що британці п'ють чай; *In the contrast* — зайвий артикль; *Contrary* саме по собі так не вживають."
+  },
+  {
+   "id": "on-the-other-hand-on-the-contrary-14",
+   "type": "choice",
+   "q": "\"You must be exhausted after the flight.\" — \"___! I slept the whole way.\"",
+   "options": [
+    "On the other hand",
+    "On the contrary",
+    "In contrast",
+    "On the one hand"
+   ],
+   "answer": 1,
+   "why": "Відповідь заперечує хибне припущення: я не втомлений, а навпаки — *On the contrary*. *On the other hand* і *On the one hand* зважують два правдиві факти; *In contrast* порівнює дві різні речі, а тут ідеться про одну людину."
+  },
+  {
+   "id": "on-the-other-hand-on-the-contrary-15",
+   "type": "choice",
+   "q": "___, working from home saves me two hours a day. On the other hand, I miss my colleagues.",
+   "options": [
+    "On the contrary",
+    "In one hand",
+    "At the one hand",
+    "On the one hand"
+   ],
+   "answer": 3,
+   "why": "Перша половина пари «з одного боку… з іншого боку» — *On the one hand*. *On the contrary* заперечує попереднє, а тут ще нічого не сказано; у звороті завжди прийменник *on*, тому *In one hand* і *At the one hand* — помилки."
+  },
+  {
+   "id": "on-the-other-hand-on-the-contrary-16",
+   "type": "fill",
+   "q": "On the one ___, the phone has a great camera. On the other hand, it's too heavy.",
+   "answer": [
+    "hand"
+   ],
+   "why": "Пара *On the one hand … On the other hand* — «з одного боку… з іншого боку»: плюс і мінус того самого телефона, обидва правдиві."
+  },
+  {
+   "id": "on-the-other-hand-on-the-contrary-17",
+   "type": "fill",
+   "q": "My old boss was strict and distant. ___ contrast, the new one is friendly and relaxed.",
+   "answer": [
+    "By",
+    "In"
+   ],
+   "why": "Порівнюємо двох різних людей — *By contrast* або *In contrast*. Інші прийменники з *contrast* у цьому звороті не вживають."
+  },
+  {
+   "id": "on-the-other-hand-on-the-contrary-18",
+   "type": "order",
+   "words": [
+    "By",
+    "contrast",
+    "my",
+    "sister",
+    "hates",
+    "flying"
+   ],
+   "answer": [
+    "By contrast, my sister hates flying",
+    "My sister, by contrast, hates flying",
+    "My sister hates flying, by contrast"
+   ],
+   "why": "*By contrast* показує відмінність між двома людьми. Зворот зазвичай стоїть на початку речення, але можливий і після підмета або в кінці."
+  },
+  {
+   "id": "on-the-other-hand-on-the-contrary-19",
+   "type": "order",
+   "words": [
+    "On",
+    "the",
+    "contrary",
+    "it",
+    "was",
+    "really",
+    "easy"
+   ],
+   "answer": [
+    "On the contrary, it was really easy",
+    "It was, on the contrary, really easy",
+    "It was really easy, on the contrary"
+   ],
+   "why": "*On the contrary* — «навпаки»: заперечуємо думку, що було важко. Найчастіше зворот стоїть на початку речення."
   }
  ]
 }

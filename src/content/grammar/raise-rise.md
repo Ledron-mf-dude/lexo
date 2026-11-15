@@ -28,6 +28,7 @@ tags: [raise, rise, rose, risen, raised, arise, a pay rise, піднімати, 
 - *The sun **rises** in the east.*
 - *Prices have **risen** by 10%.*
 - *The river **rose** after the heavy rain.*
+- Формально — «підвестися»: *Everyone **rose** when the judge came in.*
 
 ## Іменник
 
@@ -55,3 +56,5 @@ tags: [raise, rise, rose, risen, raised, arise, a pay rise, піднімати, 
 - ✗ *The company rose its prices again last month.* → ✓ *The company **raised** its prices again last month.*
 - ✗ *Unemployment has raised sharply this year.* → ✓ *Unemployment has **risen** sharply this year.*
 - ✗ *If you have a question, rise your hand.* → ✓ *If you have a question, **raise** your hand.*
+- ✗ *She was risen by her aunt in a small town.* → ✓ *She was **raised** by her aunt in a small town.* / *She was **brought up** by her aunt in a small town.*
+- ✗ *A serious problem has raised with the new software.* → ✓ *A serious problem has **arisen** with the new software.*

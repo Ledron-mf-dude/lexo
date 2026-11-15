@@ -16,6 +16,12 @@ tags: [future simple, will, won't, shall, offers, promises, predictions, про�
 | Питання | **Will** + підмет + V? | **Will** you be at home? |
 | Коротка відповідь | Yes, I **will**. / No, I **won't**. | |
 
+## Скорочення і вимова
+
+- **'ll** приєднується до займенника: *I'll, you'll, he'll, she'll, it'll, we'll, they'll*. Після іменників на письмі краще повна форма: *Anna **will** call you.*
+- **won't** /wəʊnt/ = *will not*. Не плутайте на слух із **want** /wɒnt/: *I **won't** go* (не піду) — *I **want** to go* (хочу піти).
+- У короткій ствердній відповіді не скорочуємо: *Yes, I **will**.* (не *Yes, I'll.*)
+
 ## Коли вживаємо will
 
 | Значення | Приклад |
@@ -37,6 +43,8 @@ tags: [future simple, will, won't, shall, offers, promises, predictions, про�
 - **Shall I** open the window? — Відчинити вікно?
 - **Shall we** go to the cinema? — Може, підемо в кіно?
 - What **shall we** do tonight? — Що робитимемо ввечері?
+
+В американській англійській `shall` рідкісне: замість *Shall I…?* там частіше кажуть *Should I…?* або *Do you want me to…?*, а замість *Shall we…?* — *Let's…* чи *Should we…?*
 
 У документах і правилах `shall` означає обов'язок: *The tenant **shall** pay rent monthly.*
 
@@ -61,7 +69,7 @@ tags: [future simple, will, won't, shall, offers, promises, predictions, про�
 
 ## Will для фактів про майбутнє
 
-Те, що станеться незалежно від нас: *The sun **will** rise at 6.12.* / *She**'ll** be 30 in May.*
+Те, що станеться незалежно від нас: *The sun **will** rise at 6.12.* / ***She'll** be 30 in May.*
 
 ## Як вибрати
 
@@ -86,3 +94,6 @@ tags: [future simple, will, won't, shall, offers, promises, predictions, про�
 - ✗ *Will I open the window?* (пропозиція) → ✓ ***Shall** I open the window?*
 - ✗ *I don't will go.* → ✓ *I **won't** go.*
 - ✗ *We will must wait.* → ✓ *We **will have to** wait.*
+- ✗ *Yes, I'll.* → ✓ *Yes, I **will**.*
+- ✗ *He will can drive next year.* → ✓ *He **will be able to** drive next year.*
+- ✗ *I think she won't to come.* → ✓ *I **don't think** she'll come.* / *I think she **won't come**.*

@@ -9,6 +9,8 @@ tags: [present simple, present continuous, do does, am is are + ing, тепер�
 
 > *I **work** in a bank, but this month I'**m working** from home.* — Я працюю в банку (постійно), але цього місяця працюю з дому (тимчасово).
 
+Кожен час окремо, крок за кроком: «Present Simple: форми і вживання» і «Present Continuous: форми і вживання». Тут — порівняння та складніші випадки.
+
 ## Present Simple: форма
 
 | | Форма | Приклад |
@@ -82,16 +84,18 @@ tags: [present simple, present continuous, do does, am is are + ing, тепер�
 | Наголос на останньому складі — теж подвоюємо | begin → beginning, forget → forgetting (але visit → visiting) |
 | BrE подвоює **-l** | travel → travelling (AmE traveling) |
 
+Усі правила правопису з винятками — «Правопис закінчень: -s, -ing, -ed, -er, -ly».
+
 ## Коли вживаємо Present Continuous
 
 | Значення | Приклад |
 | --- | --- |
 | Дія **саме зараз**, у момент мовлення | Be quiet! The baby **is sleeping**. |
-| Дія **в цей період**, хоч і не цієї секунди | I**'m reading** a great book at the moment. (не просто зараз у руках) |
-| **Тимчасова** ситуація | She**'s staying** with friends until she finds a flat. |
+| Дія **в цей період**, хоч і не цієї секунди | **I'm reading** a great book at the moment. (не просто зараз у руках) |
+| **Тимчасова** ситуація | **She's staying** with friends until she finds a flat. |
 | **Зміни**, розвиток, тенденції | The climate **is getting** warmer. / Your English **is improving**. |
-| **Домовленості** на майбутнє (час і місце відомі) | We**'re meeting** Tom at six tomorrow. (див. «Майбутнє: Present Continuous, be going to, Present Simple, Future Simple») |
-| **always / constantly** + V-ing — роздратування, «вічно» | He**'s always losing** his keys! |
+| **Домовленості** на майбутнє (час і місце відомі) | **We're meeting** Tom at six tomorrow. (див. «Майбутнє: Present Continuous, be going to, Present Simple, Future Simple») |
+| **always / constantly** + V-ing — роздратування, «вічно» | **He's always losing** his keys! |
 
 **Маркери:** `now`, `right now`, `at the moment`, `at present`, `currently`, `today`, `this week / month / year`, `these days`, `still`, `Look!`, `Listen!`
 
@@ -103,9 +107,9 @@ tags: [present simple, present continuous, do does, am is are + ing, тепер�
 | I **drink** coffee every morning. | I **am drinking** coffee now. |
 | She **lives** in Kyiv. (постійно) | She **is living** in Kyiv this year. (тимчасово) |
 | Water **boils** at 100°C. (факт) | The water **is boiling**. (зараз) |
-| He **always forgets** my birthday. (просто факт) | He**'s always forgetting** my birthday! (дратує) |
+| He **always forgets** my birthday. (просто факт) | **He's always forgetting** my birthday! (дратує) |
 | What **do** you **do**? — Яка у вас професія? | What **are** you **doing**? — Що ви робите зараз? |
-| The bus **leaves** at 8. (розклад) | I**'m leaving** at 8. (мій план) |
+| The bus **leaves** at 8. (розклад) | **I'm leaving** at 8. (мій план) |
 
 ## Дієслова стану
 
@@ -139,5 +143,5 @@ tags: [present simple, present continuous, do does, am is are + ing, тепер�
 - ✗ *She studys English.* → ✓ *She **studies** English.*
 - ✗ *I don't never eat meat.* → ✓ *I **never** eat meat.* / *I don't ever eat meat.*
 - ✗ *She always is tired.* → ✓ *She **is always** tired.* (після be)
-- ✗ *What do you do at the moment? I can hear music.* (дія саме зараз) → ✓ *What **are you doing** at the moment? I can hear music.*
+- ✗ *Be quiet! The baby sleeps.* → ✓ *Be quiet! The baby **is sleeping**.*
 - ✗ *I'm writting an email.* → ✓ *I'm **writing** an email.*

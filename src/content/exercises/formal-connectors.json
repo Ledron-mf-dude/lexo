@@ -32,12 +32,12 @@
    "q": "The risks are considerable. ___, we have decided to go ahead.",
    "options": [
     "Nonetheless",
-    "Notwithstanding",
+    "Despite",
     "Whereas",
     "Whereupon"
    ],
    "answer": 0,
-   "why": "«Проте» між реченнями — *Nonetheless,*. *Notwithstanding* — перед іменником; *Whereas* — протиставлення двох фактів в одному реченні; *Whereupon* — «після чого»."
+   "why": "«Проте» на початку нового речення — *Nonetheless,*. *Despite* — прийменник, після нього потрібен іменник, а не кома й речення; *Whereas* з'єднує два факти в одному реченні; *Whereupon* — «після чого»."
   },
   {
    "id": "formal-connectors-4",
@@ -164,7 +164,7 @@
     "thus reducing",
     "thereby reducing"
    ],
-   "why": "*thus* + *-ing*: *thus reducing*."
+   "why": "Наслідок тієї самої дії — *thus* або *thereby* + *-ing*: *thus reducing costs* («тим самим знижуючи витрати»). Після коми тут немає нового підмета, тому особова форма *reduces* не підходить."
   },
   {
    "id": "formal-connectors-14",
@@ -173,7 +173,8 @@
    "answer": [
     "notwithstanding"
    ],
-   "why": "*notwithstanding* може стояти після іменника."
+   "why": "*notwithstanding* — єдиний із прийменників «попри», що може стояти й після іменника: *The weather notwithstanding* = *Notwithstanding the weather*.",
+   "hint": "(попри)"
   },
   {
    "id": "formal-connectors-15",
@@ -182,7 +183,7 @@
    "answer": [
     "doing"
    ],
-   "why": "*in so doing* — роблячи це."
+   "why": "*in so doing* — «роблячи це, тим самим»: сталий формальний вираз, що відсилає до щойно названої дії (*criticised her boss*)."
   },
   {
    "id": "formal-connectors-16",
@@ -191,7 +192,7 @@
    "answer": [
     "is"
    ],
-   "why": "*that is to say* — тобто."
+   "why": "*that is to say* — «тобто»: пояснюємо те саме іншими словами (*the elderly* = *people over 65*). Коли перелічуємо, кого мали на увазі, — *namely*."
   },
   {
    "id": "formal-connectors-17",
@@ -209,7 +210,7 @@
     "Notwithstanding the cost the project went ahead",
     "Notwithstanding the cost, the project went ahead"
    ],
-   "why": "*Notwithstanding* + іменник, без *of*."
+   "why": "*Notwithstanding* + іменник — «попри», без *of*. Зворот на початку відокремлюється комою."
   },
   {
    "id": "formal-connectors-18",
@@ -228,7 +229,148 @@
     "The firm cut costs thereby increasing its profits",
     "The firm cut costs, thereby increasing its profits"
    ],
-   "why": "*thereby* + *-ing*."
+   "why": "*thereby* + *-ing* — «тим самим»: зростання прибутку є наслідком скорочення витрат. Після *thereby* не ставлять особову форму без підмета."
+  },
+  {
+   "id": "formal-connectors-19",
+   "type": "choice",
+   "q": "The two firms signed an agreement ___ each would share its research.",
+   "options": [
+    "thereby",
+    "whereupon",
+    "whereby",
+    "hereby"
+   ],
+   "answer": 2,
+   "why": "«За яким» після іменника *agreement* + речення — *whereby*. *thereby* показує наслідок і вимагає *-ing*; *whereupon* — «після чого» про наступну подію, а тут описано зміст угоди; *hereby* — «цим (документом)» і стоїть перед дієсловом."
+  },
+  {
+   "id": "formal-connectors-20",
+   "type": "choice",
+   "q": "He spoke in a whisper lest anyone ___ him.",
+   "options": [
+    "overhears",
+    "would overhear",
+    "didn't overhear",
+    "overhear"
+   ],
+   "answer": 3,
+   "why": "Після *lest* — суб'юнктив: форма без *-s* і без *to* (*lest anyone overhear*) або *should overhear*. *overhears* і *would overhear* — не суб'юнктив; *didn't overhear* додає зайве заперечення, бо *lest* уже означає «щоб не»."
+  },
+  {
+   "id": "formal-connectors-21",
+   "type": "choice",
+   "q": "I ___ confirm that the information given above is correct.",
+   "options": [
+    "thereby",
+    "hereby",
+    "herein",
+    "whereby"
+   ],
+   "answer": 1,
+   "why": "«Цим (документом) підтверджую» — *hereby* перед дієсловом. *thereby* — «тим самим» про наслідок іншої дії; *herein* — «у цьому документі» (місце); *whereby* — «за яким» після іменника."
+  },
+  {
+   "id": "formal-connectors-22",
+   "type": "fill",
+   "q": "With ___ to your enquiry of 12 June, we are pleased to offer you the post.",
+   "answer": [
+    "regard",
+    "reference",
+    "respect"
+   ],
+   "why": "*With regard to* / *With reference to* / *With respect to* + іменник — «щодо, стосовно». Форма *regards* з *-s* — лише у виразі *as regards*."
+  },
+  {
+   "id": "formal-connectors-23",
+   "type": "fill",
+   "q": "The delay was not our fault. Be that as it ___, we must apologise to the client.",
+   "answer": [
+    "may"
+   ],
+   "why": "*Be that as it may* — «хай там як»: сталий вираз-поступка із суб'юнктивом *be*; форма незмінна."
+  },
+  {
+   "id": "formal-connectors-24",
+   "type": "fill",
+   "q": "He trained in London and worked there ___ until his retirement.",
+   "answer": [
+    "thereafter"
+   ],
+   "why": "*thereafter* — «після того, надалі» (від щойно названого моменту). *henceforth* — «відтепер» (від моменту мовлення), *hitherto* — «досі».",
+   "hint": "(після того — слово з there-)"
+  },
+  {
+   "id": "formal-connectors-25",
+   "type": "fill",
+   "q": "She is to blame inasmuch ___ she knew about the fault and said nothing.",
+   "answer": [
+    "as"
+   ],
+   "why": "*inasmuch as* — «оскільки, тією мірою, якою»: формальний сполучник причини, пишеться двома словами."
+  },
+  {
+   "id": "formal-connectors-26",
+   "type": "order",
+   "words": [
+    "A",
+    "hitherto",
+    "unknown",
+    "letter",
+    "was",
+    "found",
+    "in",
+    "the",
+    "archive"
+   ],
+   "answer": [
+    "A hitherto unknown letter was found in the archive"
+   ],
+   "why": "*hitherto* — «досі, дотепер»; стоїть перед прикметником чи дієприкметником: *a hitherto unknown letter*.",
+   "hint": "В архіві знайшли досі невідомий лист."
+  },
+  {
+   "id": "formal-connectors-27",
+   "type": "order",
+   "words": [
+    "She",
+    "wrote",
+    "the",
+    "number",
+    "down",
+    "lest",
+    "she",
+    "forget",
+    "it"
+   ],
+   "answer": [
+    "She wrote the number down lest she forget it",
+    "She wrote down the number lest she forget it"
+   ],
+   "why": "*lest* + підмет + дієслово без *-s* — «щоб не»: *lest she forget*. Заперечення *not* не додаємо.",
+   "hint": "Вона записала номер, щоб не забути його."
+  },
+  {
+   "id": "formal-connectors-28",
+   "type": "order",
+   "words": [
+    "Be",
+    "that",
+    "as",
+    "it",
+    "may",
+    "we",
+    "cannot",
+    "wait",
+    "any",
+    "longer"
+   ],
+   "answer": [
+    "Be that as it may we cannot wait any longer",
+    "Be that as it may, we cannot wait any longer"
+   ],
+   "why": "*Be that as it may* — «хай там як»: визнаємо сказане й переходимо до заперечення. Порядок слів у виразі сталий.",
+   "hint": "Хай там як, ми більше не можемо чекати."
   }
  ]
 }

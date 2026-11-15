@@ -1,0 +1,386 @@
+{
+ "questions": [
+  {
+   "id": "prefixes-1",
+   "type": "choice",
+   "q": "It's ___ to drive without a licence.",
+   "options": [
+    "unlegal",
+    "illegal",
+    "inlegal",
+    "dislegal"
+   ],
+   "answer": 1,
+   "why": "Перед *l* заперечний *in-* стає *il-*: *illegal*. *unlegal, inlegal, dislegal* не існують."
+  },
+  {
+   "id": "prefixes-2",
+   "type": "choice",
+   "q": "Don't be so ___! The bus will come soon.",
+   "options": [
+    "impatient",
+    "unpatient",
+    "inpatient",
+    "dispatient"
+   ],
+   "answer": 0,
+   "why": "Перед *p* — *im-*: *impatient*. *inpatient* — окреме слово «стаціонарний пацієнт»."
+  },
+  {
+   "id": "prefixes-3",
+   "type": "choice",
+   "q": "The magician waved his hand and the rabbit ___.",
+   "options": [
+    "unappeared",
+    "misappeared",
+    "nonappeared",
+    "disappeared"
+   ],
+   "answer": 3,
+   "why": "Протилежне до *appear* — *disappear*. Інших форм немає."
+  },
+  {
+   "id": "prefixes-4",
+   "type": "choice",
+   "q": "I think you ___ me. I said Tuesday, not Thursday.",
+   "options": [
+    "disheard",
+    "unheard",
+    "misheard",
+    "overheard"
+   ],
+   "answer": 2,
+   "why": "*mis-* — «неправильно»: *mishear* — почути не те. *overhear* — випадково підслухати; *unheard* — прикметник «нечуваний»."
+  },
+  {
+   "id": "prefixes-5",
+   "type": "choice",
+   "q": "Sorry, I ___ this morning and missed the train.",
+   "options": [
+    "underslept",
+    "overslept",
+    "missleeped",
+    "unslept"
+   ],
+   "answer": 1,
+   "why": "«Проспати» — *oversleep* (*overslept*): спати довше, ніж треба."
+  },
+  {
+   "id": "prefixes-6",
+   "type": "choice",
+   "q": "Nurses are ___. They should earn more.",
+   "options": [
+    "underpaid",
+    "overpaid",
+    "prepaid",
+    "mispaid"
+   ],
+   "answer": 0,
+   "why": "*under-* — «недостатньо»: *underpaid* — їм платять замало. *overpaid* — навпаки, *prepaid* — сплачений наперед."
+  },
+  {
+   "id": "prefixes-7",
+   "type": "choice",
+   "q": "I forgot to save the file, so I had to ___ the whole essay.",
+   "options": [
+    "miswrite",
+    "overwrite",
+    "prewrite",
+    "rewrite"
+   ],
+   "answer": 3,
+   "why": "«Написати знову» — *re-*: *rewrite*. *overwrite* — записати поверх (про файли), тут не підходить за змістом."
+  },
+  {
+   "id": "prefixes-8",
+   "type": "choice",
+   "q": "Her ___ still lives in the same street. They divorced in 2019.",
+   "options": [
+    "pre-husband",
+    "post-husband",
+    "ex-husband",
+    "non-husband"
+   ],
+   "answer": 2,
+   "why": "«Колишній» — *ex-*: *ex-husband*. Інші форми не вживають."
+  },
+  {
+   "id": "prefixes-9",
+   "type": "choice",
+   "q": "Please ___ the TV before you leave.",
+   "options": [
+    "displug",
+    "unplug",
+    "misplug",
+    "deplug"
+   ],
+   "answer": 1,
+   "why": "Зворотна дія до *plug in* — *unplug* (вимкнути з розетки)."
+  },
+  {
+   "id": "prefixes-10",
+   "type": "choice",
+   "q": "Your answer is ___. Try again.",
+   "options": [
+    "incorrect",
+    "uncorrect",
+    "miscorrect",
+    "discorrect"
+   ],
+   "answer": 0,
+   "why": "Заперечення від *correct* — *incorrect*. *uncorrect* не існує."
+  },
+  {
+   "id": "prefixes-11",
+   "type": "choice",
+   "q": "This information is ___ to our question, so leave it out.",
+   "options": [
+    "unrelevant",
+    "inrelevant",
+    "disrelevant",
+    "irrelevant"
+   ],
+   "answer": 3,
+   "why": "Перед *r* — *ir-*: *irrelevant*."
+  },
+  {
+   "id": "prefixes-12",
+   "type": "choice",
+   "q": "I ___ with you. I think the plan is too risky.",
+   "options": [
+    "unagree",
+    "misagree",
+    "disagree",
+    "nonagree"
+   ],
+   "answer": 2,
+   "why": "Протилежне до *agree* — *disagree*."
+  },
+  {
+   "id": "prefixes-13",
+   "type": "choice",
+   "q": "Which word is spelled correctly?",
+   "options": [
+    "unecessary",
+    "unnecessary",
+    "unneccessary",
+    "unnecesary"
+   ],
+   "answer": 1,
+   "why": "*un* + *necessary* — на стику дві *n*: *unnecessary*. У самому корені одна *c* і дві *s*."
+  },
+  {
+   "id": "prefixes-14",
+   "type": "choice",
+   "q": "He doesn't drink alcohol, so he ordered a ___ beer.",
+   "options": [
+    "non-alcoholic",
+    "unalcoholic",
+    "antialcoholic",
+    "disalcoholic"
+   ],
+   "answer": 0,
+   "why": "Нейтральне «без, не є» — *non-*: *non-alcoholic beer*."
+  },
+  {
+   "id": "prefixes-15",
+   "type": "choice",
+   "q": "You need an ___ program to protect your laptop.",
+   "options": [
+    "provirus",
+    "devirus",
+    "misvirus",
+    "antivirus"
+   ],
+   "answer": 3,
+   "why": "«Проти» — *anti-*: *antivirus*."
+  },
+  {
+   "id": "prefixes-16",
+   "type": "choice",
+   "q": "Her advice was ___ — it helped me a lot.",
+   "options": [
+    "valueless",
+    "unvaluable",
+    "invaluable",
+    "disvaluable"
+   ],
+   "answer": 2,
+   "why": "*invaluable* — «неоціненний, дуже цінний», хоч і з *in-*. *valueless* — «нічого не вартий», суперечить *helped me a lot*."
+  },
+  {
+   "id": "prefixes-17",
+   "type": "fill",
+   "q": "I can't read his writing. It's ___ (legible).",
+   "answer": [
+    "illegible"
+   ],
+   "why": "Перед *l* — *il-*: *illegible* (нерозбірливий)."
+  },
+  {
+   "id": "prefixes-18",
+   "type": "fill",
+   "q": "The first attempt was ___ (successful), so we tried again.",
+   "answer": [
+    "unsuccessful"
+   ],
+   "why": "Заперечення від *successful* — *un-*: *unsuccessful*."
+  },
+  {
+   "id": "prefixes-19",
+   "type": "fill",
+   "q": "Many students ___ (understand) this rule at first.",
+   "answer": [
+    "misunderstand"
+   ],
+   "why": "«Неправильно розуміти» — *mis-*: *misunderstand*.",
+   "hint": "(understand, неправильно)"
+  },
+  {
+   "id": "prefixes-20",
+   "type": "fill",
+   "q": "The shop will ___ (open) after the holidays.",
+   "answer": [
+    "reopen"
+   ],
+   "why": "«Знову відкритися» — *reopen*."
+  },
+  {
+   "id": "prefixes-21",
+   "type": "fill",
+   "q": "Don't ___ (estimate) him. He's smarter than he looks.",
+   "answer": [
+    "underestimate"
+   ],
+   "why": "«Недооцінювати» — *underestimate*.",
+   "hint": "(недооцінювати)"
+  },
+  {
+   "id": "prefixes-22",
+   "type": "fill",
+   "q": "She ___ (like) spiders and won't go into the cellar.",
+   "answer": [
+    "dislikes"
+   ],
+   "why": "Протилежне до *like* — *dislike*; третя особа — *dislikes*."
+  },
+  {
+   "id": "prefixes-23",
+   "type": "fill",
+   "q": "Can you help me ___ (pack) the shopping?",
+   "answer": [
+    "unpack"
+   ],
+   "why": "Зворотна дія — *unpack*.",
+   "hint": "(розпакувати)"
+  },
+  {
+   "id": "prefixes-24",
+   "type": "fill",
+   "q": "The steak is ___ (cooked). It's dry and hard.",
+   "answer": [
+    "overcooked"
+   ],
+   "why": "«Пересмажений» — *overcooked*."
+  },
+  {
+   "id": "prefixes-25",
+   "type": "order",
+   "words": [
+    "I",
+    "completely",
+    "disagree",
+    "with",
+    "you"
+   ],
+   "answer": [
+    "I completely disagree with you",
+    "I disagree with you completely"
+   ],
+   "why": "*disagree* — протилежне до *agree*.",
+   "hint": "Я цілком з тобою не згоден."
+  },
+  {
+   "id": "prefixes-26",
+   "type": "order",
+   "words": [
+    "The",
+    "shop",
+    "reopens",
+    "on",
+    "Monday"
+   ],
+   "answer": [
+    "The shop reopens on Monday",
+    "On Monday the shop reopens"
+   ],
+   "why": "*re-* — «знову»: *reopens*.",
+   "hint": "Магазин знову відкривається в понеділок."
+  },
+  {
+   "id": "prefixes-27",
+   "type": "order",
+   "words": [
+    "Sorry",
+    "I",
+    "misunderstood",
+    "the",
+    "question"
+   ],
+   "answer": [
+    "Sorry I misunderstood the question",
+    "I misunderstood the question sorry"
+   ],
+   "why": "*mis-* — «неправильно»: *misunderstood*.",
+   "hint": "Вибачте, я неправильно зрозумів запитання."
+  },
+  {
+   "id": "prefixes-28",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "impossible",
+    "to",
+    "sleep",
+    "here"
+   ],
+   "answer": [
+    "It is impossible to sleep here"
+   ],
+   "why": "Перед *p* — *im-*: *impossible*.",
+   "hint": "Тут неможливо спати."
+  },
+  {
+   "id": "prefixes-29",
+   "type": "order",
+   "words": [
+    "My",
+    "ex-wife",
+    "lives",
+    "in",
+    "Canada"
+   ],
+   "answer": [
+    "My ex-wife lives in Canada"
+   ],
+   "why": "*ex-* — «колишній», через дефіс.",
+   "hint": "Моя колишня дружина живе в Канаді."
+  },
+  {
+   "id": "prefixes-30",
+   "type": "order",
+   "words": [
+    "Please",
+    "unlock",
+    "the",
+    "door"
+   ],
+   "answer": [
+    "Please unlock the door"
+   ],
+   "why": "*unlock* — відімкнути (зворотна дія).",
+   "hint": "Будь ласка, відімкни двері."
+  }
+ ]
+}

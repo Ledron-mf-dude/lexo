@@ -2,7 +2,7 @@
 title: Present Perfect: simple, continuous і різниця з Past Simple
 category: Часи
 levels: [A2, B1, B1+]
-aliases: [Present Perfect, Present Perfect Continuous]
+aliases: [Present Perfect, Present Perfect Simple, теперішній доконаний час]
 tags: [present perfect, present perfect continuous, have done, have been doing, past simple, for, since, already, yet, just, ever, never, been gone, теперішній доконаний]
 ---
 
@@ -18,6 +18,8 @@ tags: [present perfect, present perfect continuous, have done, have been doing, 
 | Коротка відповідь | Yes, I **have**. / No, she **hasn't**. | |
 
 V3 — третя форма: *work → worked*, *go → gone*, *write → written*. Таблиця — у статті «Past Simple: форми, was/were і неправильні дієслова». Скорочення `'s` буває і `is`, і `has`: *She's gone* (has), *She's going* (is).
+
+Правильні дієслова мають V3 = V2 (*worked, played, stopped*), неправильні треба вчити: *be – was/were – **been***, *do – did – **done***, *see – saw – **seen***, *take – took – **taken***, *buy – bought – **bought***. У питаннях і запереченнях `do / did` не потрібні: допоміжне дієслово тут — саме `have`.
 
 ## Коли вживаємо
 
@@ -43,6 +45,7 @@ V3 — третя форма: *work → worked*, *go → gone*, *write → writt
 | **never** | ніколи | між have і V3 | I've **never** seen snow. |
 | **so far / up to now** | досі | у кінці або на початку | We've had no problems **so far**. |
 | **recently / lately** | останнім часом | у кінці | Have you seen Tom **lately**? |
+| **still** (+ заперечення) | досі не | перед haven't / hasn't | I **still** haven't found my keys. |
 | **for / since** | скільки / з якого моменту | після дієслова | for two weeks / since Monday |
 
 Докладніше: «Already, still, yet: у чому різниця» і «For, since, from, during, while: різниця».
@@ -60,6 +63,10 @@ V3 — третя форма: *work → worked*, *go → gone*, *write → writt
 
 - *I've known her **since 2019** / **since Monday** / **since I was a child**.*
 - *How long **have** you **known** her?* — *Since we **were** at school.*
+
+`For` — **тривалість** (*for three days, for ages, for a long time*), `since` — **початок** (*since Tuesday, since 2019, since lunch*). У запереченні так кажуть про те, чого давно не було: *I **haven't seen** her **for** months.* / *We **haven't eaten** **since** breakfast.*
+
+Те саме можна сказати через *It's … since*: *It's (been) two years **since** I last **saw** him.* = *I haven't seen him for two years.*
 
 ## Present Perfect чи Past Simple?
 
@@ -80,6 +87,8 @@ V3 — третя форма: *work → worked*, *go → gone*, *write → writt
 
 > В американській англійській з `just`, `already`, `yet` часто вживають Past Simple: *Did you eat yet?* У британській — Present Perfect: *Have you eaten yet?*
 
+Усі випадки цього вибору з прикладами — в окремій статті «Present Perfect чи Past Simple».
+
 ## Present Perfect Continuous: have / has been + V-ing
 
 Наголос на **тривалості** або на дії, що **тільки-но закінчилася** і залишила слід.
@@ -88,7 +97,7 @@ V3 — третя форма: *work → worked*, *go → gone*, *write → writt
 | --- | --- |
 | Тривала дія до тепер (часто ще триває) | I **have been waiting** for an hour. — Чекаю вже годину. |
 | Видимий слід недавньої дії | Your eyes are red. **Have** you **been crying**? |
-| Повторювана дія останнім часом | She**'s been going** to the gym a lot lately. |
+| Повторювана дія останнім часом | **She's been going** to the gym a lot lately. |
 
 Питання про тривалість: ***How long have** you **been learning** English?* — *For three years.*
 
@@ -105,6 +114,8 @@ V3 — третя форма: *work → worked*, *go → gone*, *write → writt
 
 Дієслова стану (`know`, `like`, `have` = «мати») в Continuous не вживаються: *I've **known** him for years.* Див. «Stative verbs і dynamic verbs».
 
+Форми, заперечення, питання й усі відтінки тривалого перфекта — у статті «Present Perfect Continuous: форми і вживання».
+
 ## Як вибрати
 
 1. Досвід за життя без часу (*ever, never, three times*) — Present Perfect.
@@ -119,6 +130,8 @@ V3 — третя форма: *work → worked*, *go → gone*, *write → writt
 - «Я бачив його вчора» — *I saw him yesterday*: з *yesterday* перфект не вживають.
 - «Вона пішла» (і досі там) — *She has gone*; «вона була» (і повернулася) — *She has been*.
 - «Скільки ти вже чекаєш?» — *How long have you been waiting?*
+- «Я вже зробив» і «я ще не зробив» українською — минулий час, а англійською — Present Perfect: *I've already done it.* / *I haven't done it yet.*
+- «Я давно його не бачив» — *I haven't seen him for a long time*: заперечення + *for*, а не *I didn't see him long*.
 
 ## Типові помилки
 
@@ -130,4 +143,6 @@ V3 — третя форма: *work → worked*, *go → gone*, *write → writt
 - ✗ *I've already finished it yesterday.* → ✓ *I **finished** it yesterday.*
 - ✗ *It's the first time I see this film.* → ✓ *It's the first time I'**ve seen** this film.*
 - ✗ *I have been waiting since two hours.* → ✓ *I have been waiting **for** two hours.*
+- ✗ *She have just called me.* → ✓ *She **has** just called me.*
+- ✗ *We are friends since 2015.* → ✓ *We **have been** friends since 2015.*
 - ✗ *Have you ever went to Spain?* → ✓ *Have you ever **been** to Spain?* / *Have you ever **gone** to Spain?*

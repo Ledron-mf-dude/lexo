@@ -1,0 +1,207 @@
+{
+ "questions": [
+  {
+   "id": "learn-study-teach-1",
+   "type": "choice",
+   "q": "My grandmother ___ me to bake bread when I was ten.",
+   "options": [
+    "learned",
+    "taught",
+    "studied",
+    "teached"
+   ],
+   "answer": 1,
+   "why": "Бабуся давала знання мені: *teach somebody to do*, минулий час — *taught*. *learned me* — калька з «навчила»; форми *teached* не існує."
+  },
+  {
+   "id": "learn-study-teach-2",
+   "type": "choice",
+   "q": "She's a second-year student — she ___ law at university.",
+   "options": [
+    "studies",
+    "learns",
+    "teaches",
+    "knows"
+   ],
+   "answer": 0,
+   "why": "Про предмет в університеті кажуть *study*. *teaches* суперечить слову *student*; *learn* — про окреме вміння чи результат, а не про фах."
+  },
+  {
+   "id": "learn-study-teach-3",
+   "type": "choice",
+   "q": "How long did it take you to ___ to drive?",
+   "options": [
+    "study",
+    "teach",
+    "know",
+    "learn"
+   ],
+   "answer": 3,
+   "why": "Нове вміння — *learn to do*. *study to drive* не кажуть; *teach* потребує людини, яку навчають; *know to drive* — помилка."
+  },
+  {
+   "id": "learn-study-teach-4",
+   "type": "choice",
+   "q": "I can't go out tonight — I have to ___ for tomorrow's exam.",
+   "options": [
+    "learn",
+    "teach",
+    "study",
+    "know"
+   ],
+   "answer": 2,
+   "why": "Готуватися до іспиту — *study for an exam*. *learn for* — типова калька; *teach* — навчати когось."
+  },
+  {
+   "id": "learn-study-teach-5",
+   "type": "choice",
+   "q": "Mr Kovalenko ___ history to teenagers at our school.",
+   "options": [
+    "learns",
+    "teaches",
+    "studies",
+    "teach"
+   ],
+   "answer": 1,
+   "why": "Він дає знання учням: *teach something to somebody*. *learns* і *studies* означали б, що вчиться він сам; після *he* потрібне *-es*."
+  },
+  {
+   "id": "learn-study-teach-6",
+   "type": "choice",
+   "q": "Yesterday I ___ that our neighbours are moving abroad.",
+   "options": [
+    "learned",
+    "studied",
+    "taught",
+    "teached"
+   ],
+   "answer": 0,
+   "why": "*learn (that)* — «дізнатися». *study* не має такого значення; *taught* потребує людини, яку навчили."
+  },
+  {
+   "id": "learn-study-teach-7",
+   "type": "choice",
+   "q": "He ___ himself to play the guitar by watching videos.",
+   "options": [
+    "learned",
+    "studied",
+    "knew",
+    "taught"
+   ],
+   "answer": 3,
+   "why": "«Навчився самотужки» — *teach yourself*. *learn* не вживається з *himself* як додатком: кажуть або *learned to play*, або *taught himself to play*."
+  },
+  {
+   "id": "learn-study-teach-8",
+   "type": "choice",
+   "q": "Small children ___ new words incredibly fast.",
+   "options": [
+    "teach",
+    "learns",
+    "learn",
+    "know"
+   ],
+   "answer": 2,
+   "why": "Засвоюють нове — *learn*. *teach new words* означало б, що діти когось навчають; *know* — уже знати, а не засвоювати; *children* — множина, тому без *-s*."
+  },
+  {
+   "id": "learn-study-teach-9",
+   "type": "fill",
+   "q": "Who ___ you to swim? — My dad did.",
+   "answer": [
+    "taught"
+   ],
+   "why": "Хтось навчив вас: *teach somebody to do*, минулий час — *taught*."
+  },
+  {
+   "id": "learn-study-teach-10",
+   "type": "fill",
+   "q": "I'd like to ___ how to cook Italian food.",
+   "answer": [
+    "learn",
+    "know"
+   ],
+   "why": "Здобути вміння — *learn how to do* (можливе й *know how to*)."
+  },
+  {
+   "id": "learn-study-teach-11",
+   "type": "fill",
+   "q": "She ___ biology at university, but now she works as a designer.",
+   "answer": [
+    "studied",
+    "did",
+    "read"
+   ],
+   "why": "Предмет в університеті — *study* (у BrE також *do* і формальне *read*).",
+   "hint": "(була студенткою)"
+  },
+  {
+   "id": "learn-study-teach-12",
+   "type": "fill",
+   "q": "Living abroad has ___ me a lot about myself.",
+   "answer": [
+    "taught"
+   ],
+   "why": "Досвід «навчив» мене — *teach somebody something*; після *has* третя форма *taught*.",
+   "hint": "(teach)"
+  },
+  {
+   "id": "learn-study-teach-13",
+   "type": "fill",
+   "q": "We had to ___ the poem by heart.",
+   "answer": [
+    "learn"
+   ],
+   "why": "«Вивчити напам'ять» — *learn by heart*."
+  },
+  {
+   "id": "learn-study-teach-14",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "learning",
+    "to",
+    "play",
+    "the",
+    "piano"
+   ],
+   "answer": [
+    "I am learning to play the piano"
+   ],
+   "why": "Нове вміння — *learn to do*."
+  },
+  {
+   "id": "learn-study-teach-15",
+   "type": "order",
+   "words": [
+    "She",
+    "taught",
+    "her",
+    "son",
+    "to",
+    "read"
+   ],
+   "answer": [
+    "She taught her son to read"
+   ],
+   "why": "*teach* + людина + *to do*."
+  },
+  {
+   "id": "learn-study-teach-16",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "studies",
+    "physics",
+    "at",
+    "university"
+   ],
+   "answer": [
+    "My brother studies physics at university"
+   ],
+   "why": "Предмет у виші — *study*; *at university* без артикля."
+  }
+ ]
+}

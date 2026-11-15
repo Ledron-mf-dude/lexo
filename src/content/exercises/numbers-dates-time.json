@@ -1,0 +1,469 @@
+{
+ "questions": [
+  {
+   "id": "numbers-dates-time-1",
+   "type": "choice",
+   "q": "13 is:",
+   "options": [
+    "thirty",
+    "thirteen",
+    "three",
+    "third"
+   ],
+   "answer": 1,
+   "why": "Числа 13–19 закінчуються на *-teen*: *thirteen*. *thirty* — це 30 (десятки мають *-ty*), *third* — порядкове «третій»."
+  },
+  {
+   "id": "numbers-dates-time-2",
+   "type": "fill",
+   "q": "Write the number in words: 30 = ___.",
+   "answer": [
+    "thirty"
+   ],
+   "why": "Десятки закінчуються на *-ty*: *thirty* — 30. Не плутайте з *thirteen* — 13."
+  },
+  {
+   "id": "numbers-dates-time-3",
+   "type": "choice",
+   "q": "Three ___ people live in this town.",
+   "options": [
+    "thousand",
+    "thousands",
+    "thousands of",
+    "thousand of"
+   ],
+   "answer": 0,
+   "why": "Після числа *hundred, thousand, million* стоять без *-s* і без *of*: *three thousand people*. *thousands of* вживають лише без точного числа: *thousands of people* — «тисячі людей»."
+  },
+  {
+   "id": "numbers-dates-time-4",
+   "type": "order",
+   "words": [
+    "It's",
+    "half",
+    "past",
+    "seven"
+   ],
+   "answer": [
+    "It's half past seven"
+   ],
+   "why": "«Пів на восьму» англійською рахують від години, що минула: *half past seven* = 7.30. Речення про час починаємо з *it's*."
+  },
+  {
+   "id": "numbers-dates-time-5",
+   "type": "choice",
+   "q": "___ of people watched the match.",
+   "options": [
+    "Thousand",
+    "A thousands",
+    "Thousandth",
+    "Thousands"
+   ],
+   "answer": 3,
+   "why": "Коли точного числа немає («тисячі людей»), слово стоїть у множині з *of*: *thousands of people*. Без *-s* воно буває лише після числа: *two thousand people*. *thousandth* — порядкове «тисячний»."
+  },
+  {
+   "id": "numbers-dates-time-6",
+   "type": "fill",
+   "q": "Write in words: 12th = ___.",
+   "answer": [
+    "twelfth"
+   ],
+   "why": "Порядкове від *twelve* — *twelfth*: *-ve* змінюється на *-f* перед *-th* (так само *five → fifth*)."
+  },
+  {
+   "id": "numbers-dates-time-7",
+   "type": "choice",
+   "q": "The ordinal number for 'five' is:",
+   "options": [
+    "fifth",
+    "fiveth",
+    "fivth",
+    "fifty"
+   ],
+   "answer": 0,
+   "why": "*five → fifth*: *-ve* змінюється на *-f*, потім *-th*. Форм *fiveth* і *fivth* немає, а *fifty* — це 50."
+  },
+  {
+   "id": "numbers-dates-time-8",
+   "type": "choice",
+   "q": "Her birthday is ___ 12 March.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": 2,
+   "why": "З датою і днем тижня — *on*: *on 12 March, on Monday*. *in* — з місяцем без числа або роком (*in March, in 2010*), *at* — з годиною (*at five*)."
+  },
+  {
+   "id": "numbers-dates-time-9",
+   "type": "fill",
+   "q": "It's ___ past six. (6.30)",
+   "answer": [
+    "half"
+   ],
+   "why": "30 хвилин після години — *half past*: *half past six*. Українське «пів на сьому» називає наступну годину, англійське — ту, що минула."
+  },
+  {
+   "id": "numbers-dates-time-10",
+   "type": "order",
+   "words": [
+    "My",
+    "birthday",
+    "is",
+    "on",
+    "the",
+    "fifth",
+    "of",
+    "May"
+   ],
+   "answer": [
+    "My birthday is on the fifth of May"
+   ],
+   "why": "Дату читають з порядковим числом: *the fifth of May*. Перед датою — прийменник *on*."
+  },
+  {
+   "id": "numbers-dates-time-11",
+   "type": "choice",
+   "q": "He was born ___ 1998.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": 1,
+   "why": "З роком — *in*: *in 1998*. *on* — з конкретною датою (*on 3 July 1998*), *at* — з годиною."
+  },
+  {
+   "id": "numbers-dates-time-12",
+   "type": "choice",
+   "q": "The lesson starts ___ half past nine.",
+   "options": [
+    "at",
+    "on",
+    "in",
+    "of"
+   ],
+   "answer": 0,
+   "why": "З годиною — *at*: *at half past nine, at 7 o'clock*. *on* — з днем чи датою, *in* — з місяцем, роком, частиною дня (*in the morning*)."
+  },
+  {
+   "id": "numbers-dates-time-13",
+   "type": "fill",
+   "q": "It's a quarter ___ five. (4.45)",
+   "answer": [
+    "to"
+   ],
+   "why": "Після половини хвилини рахують до наступної години через *to*: 4.45 — *a quarter to five* («за чверть п'ята»). *past* — лише до половини: *a quarter past four* = 4.15."
+  },
+  {
+   "id": "numbers-dates-time-14",
+   "type": "choice",
+   "q": "6.30 is:",
+   "options": [
+    "half to six",
+    "half past six",
+    "half past seven",
+    "six and half"
+   ],
+   "answer": 1,
+   "why": "*half past six* — пів години після шостої. Українське «пів на сьому» спокушає сказати *half past seven*, але це 7.30. Варіантів *half to* і *six and half* для часу немає; можна ще сказати *six thirty*."
+  },
+  {
+   "id": "numbers-dates-time-15",
+   "type": "order",
+   "words": [
+    "She",
+    "was",
+    "born",
+    "in",
+    "two",
+    "thousand",
+    "and",
+    "five"
+   ],
+   "answer": [
+    "She was born in two thousand and five"
+   ],
+   "why": "2005 читають *two thousand and five*. Перед роком — *in*, слова *year* не треба."
+  },
+  {
+   "id": "numbers-dates-time-16",
+   "type": "choice",
+   "q": "7.45 is:",
+   "options": [
+    "a quarter past seven",
+    "a quarter to seven",
+    "a quarter to eight",
+    "a quarter past eight"
+   ],
+   "answer": 2,
+   "why": "Після половини рахуємо хвилини до наступної години: 7.45 — за чверть восьма, *a quarter to eight*. *a quarter past seven* — це 7.15, *a quarter to seven* — 6.45."
+  },
+  {
+   "id": "numbers-dates-time-17",
+   "type": "fill",
+   "q": "We met ___ 5 May.",
+   "answer": [
+    "on"
+   ],
+   "why": "З конкретною датою вживають *on*: *on 5 May* (читаємо *on the fifth of May*). *in* — лише з місяцем без числа: *in May*.",
+   "hint": "(прийменник)"
+  },
+  {
+   "id": "numbers-dates-time-18",
+   "type": "choice",
+   "q": "How do you read the year 1995?",
+   "options": [
+    "nineteen and ninety-five",
+    "one nine nine five",
+    "ninety-five nineteen",
+    "nineteen ninety-five"
+   ],
+   "answer": 3,
+   "why": "Роки до 2000 читають двома парами цифр: 19 | 95 — *nineteen ninety-five*. *and* між парами не ставлять, а по одній цифрі читають телефонні номери, не роки."
+  },
+  {
+   "id": "numbers-dates-time-19",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "It's eight thirty o'clock.",
+    "It's half past eight o'clock.",
+    "It's eight o'clock.",
+    "It's eight o'clock thirty."
+   ],
+   "answer": 2,
+   "why": "*o'clock* вживають лише для рівної години: *eight o'clock*. Із хвилинами його не поєднують: *half past eight* або *eight thirty* — без *o'clock*."
+  },
+  {
+   "id": "numbers-dates-time-20",
+   "type": "fill",
+   "q": "Write in words: 21st = ___.",
+   "answer": [
+    "twenty-first",
+    "twenty first"
+   ],
+   "why": "У складеному порядковому числі змінюється лише останнє слово: *twenty-one → twenty-first*. Форми *twenty-oneth* немає, бо *one → first*."
+  },
+  {
+   "id": "numbers-dates-time-21",
+   "type": "order",
+   "words": [
+    "I",
+    "get",
+    "up",
+    "at",
+    "six",
+    "o'clock"
+   ],
+   "answer": [
+    "I get up at six o'clock",
+    "At six o'clock I get up"
+   ],
+   "why": "Підмет *I* – дієслово *get up* – час. З годиною — прийменник *at*; *o'clock* стоїть після числа, бо година рівна."
+  },
+  {
+   "id": "numbers-dates-time-22",
+   "type": "choice",
+   "q": "9 p.m. is:",
+   "options": [
+    "nine in the morning",
+    "noon",
+    "midnight",
+    "nine in the evening"
+   ],
+   "answer": 3,
+   "why": "*p.m.* — час від полудня до півночі, тож *9 p.m.* — дев'ята вечора (21:00). Дев'ята ранку — *9 a.m.* *noon* — це 12 дня, *midnight* — 12 ночі."
+  },
+  {
+   "id": "numbers-dates-time-23",
+   "type": "choice",
+   "q": "0.5 is read:",
+   "options": [
+    "zero comma five",
+    "point zero five",
+    "five point zero",
+    "zero point five"
+   ],
+   "answer": 3,
+   "why": "В англійських десяткових стоїть крапка, і читають її *point*: *zero point five* (у британській також *nought point five*). *comma* не кажуть: кома в англійських числах відділяє тисячі (*1,500*). *point zero five* — це 0.05."
+  },
+  {
+   "id": "numbers-dates-time-24",
+   "type": "fill",
+   "q": "Two ___ people work here. (200)",
+   "answer": [
+    "hundred"
+   ],
+   "why": "Після числа *hundred* стоїть без *-s*: *two hundred people*. Множина *hundreds* буває лише без числа й з *of*: *hundreds of people*.",
+   "hint": "(напишіть словом)"
+  },
+  {
+   "id": "numbers-dates-time-25",
+   "type": "choice",
+   "q": "She is ___.",
+   "options": [
+    "twenty years old",
+    "twenty years",
+    "twenty-years-old",
+    "twenty year old"
+   ],
+   "answer": 0,
+   "why": "Вік називають через *be*: *She is twenty* або повністю *twenty years old*. Обірване *twenty years* — калька з української. Після дієслова дефісів немає, а *years* у множині."
+  },
+  {
+   "id": "numbers-dates-time-26",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "twenty-five",
+    "years",
+    "old"
+   ],
+   "answer": [
+    "He is twenty-five years old"
+   ],
+   "why": "Вік — це *be* + число (+ *years old*): *He is twenty-five years old.* Не *has*: англійською вік «не мають», ним «є»."
+  },
+  {
+   "id": "numbers-dates-time-27",
+   "type": "choice",
+   "q": "He is a ___ student.",
+   "options": [
+    "nineteen-years-old",
+    "nineteen years old",
+    "nineteen-year-old",
+    "nineteen year olds"
+   ],
+   "answer": 2,
+   "why": "Перед іменником вік стає складним прикметником: через дефіси і з *year* в однині — *a nineteen-year-old student*. Після дієслова було б *He is nineteen years old* — без дефісів і з *-s*."
+  },
+  {
+   "id": "numbers-dates-time-28",
+   "type": "fill",
+   "q": "My son is five years ___.",
+   "answer": [
+    "old"
+   ],
+   "why": "Повна форма віку — *число + years old*: *five years old*. Можна й коротко — *My son is five*, але не *five years* без *old*."
+  },
+  {
+   "id": "numbers-dates-time-29",
+   "type": "choice",
+   "q": "Forty ___ of the class are girls.",
+   "options": [
+    "per cents",
+    "per cent",
+    "percents",
+    "percentage"
+   ],
+   "answer": 1,
+   "why": "*per cent* після числа ніколи не має *-s*: *forty per cent*. *percentage* — іменник «відсоток, частка» без числа: *a small percentage of the class*."
+  },
+  {
+   "id": "numbers-dates-time-30",
+   "type": "order",
+   "words": [
+    "The",
+    "ticket",
+    "costs",
+    "two",
+    "hundred",
+    "and",
+    "fifty",
+    "euros"
+   ],
+   "answer": [
+    "The ticket costs two hundred and fifty euros"
+   ],
+   "why": "250 — *two hundred and fifty*: *hundred* без *-s* після числа, а в британській англійській після сотень ставлять *and*. Валюту називають після числа."
+  },
+  {
+   "id": "numbers-dates-time-31",
+   "type": "choice",
+   "q": "£3.50 is read:",
+   "options": [
+    "three pounds fifty",
+    "three fifty pence",
+    "pounds three fifty",
+    "three point fifty pounds"
+   ],
+   "answer": 0,
+   "why": "Знак валюти пишуть перед числом, але читають після: *three pounds fifty*. Слово *point* у цінах не кажуть, а *three fifty pence* означало б 350 пенсів."
+  },
+  {
+   "id": "numbers-dates-time-32",
+   "type": "fill",
+   "q": "Write in words: 40 = ___.",
+   "answer": [
+    "forty"
+   ],
+   "why": "*forty* пишуть без *u*, хоча *four* і *fourteen* — з *u*. Це виняток у правописі, який треба запам'ятати."
+  },
+  {
+   "id": "numbers-dates-time-33",
+   "type": "choice",
+   "q": "In a British phone number, 0 is usually read as:",
+   "options": [
+    "nil",
+    "love",
+    "oh",
+    "nought"
+   ],
+   "answer": 2,
+   "why": "У телефонних номерах, номерах кімнат і роках нуль читають як літеру *o* — *oh* (в американській також *zero*). *nil* — рахунок у спорті (*two nil*), *love* — у тенісі, *nought* — у десяткових дробах."
+  },
+  {
+   "id": "numbers-dates-time-34",
+   "type": "fill",
+   "q": "2.5 = two ___ five",
+   "answer": [
+    "point"
+   ],
+   "why": "Десяткову крапку читають *point*: *two point five*. Українською тут кома, але англійською *comma* в числах не вимовляють."
+  },
+  {
+   "id": "numbers-dates-time-35",
+   "type": "order",
+   "words": [
+    "It's",
+    "a",
+    "quarter",
+    "to",
+    "nine"
+   ],
+   "answer": [
+    "It's a quarter to nine"
+   ],
+   "why": "8.45 — за чверть дев'ята: *a quarter to nine*. Після половини години вживаємо *to* й називаємо наступну годину."
+  },
+  {
+   "id": "numbers-dates-time-36",
+   "type": "choice",
+   "q": "Which is the ordinal number for 2?",
+   "options": [
+    "twoth",
+    "twice",
+    "second",
+    "two"
+   ],
+   "answer": 2,
+   "why": "Порядкові *first, second, third* не схожі на *one, two, three* — їх треба запам'ятати. *twice* означає «двічі», а форми *twoth* не існує."
+  },
+  {
+   "id": "numbers-dates-time-37",
+   "type": "fill",
+   "q": "Today is the ___ of May. (3 May)",
+   "answer": [
+    "third"
+   ],
+   "why": "Дату читають з порядковим числом: *the third of May*. *three → third* — неправильна форма.",
+   "hint": "(напишіть словом)"
+  }
+ ]
+}

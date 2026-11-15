@@ -28,6 +28,23 @@ tags: [questions, question words, what, who, where, when, why, how, which, whose
 
 Після `do / does / did` — **початкова форма** дієслова: *Did she **call**?*
 
+## Питання з be, have got, there is
+
+Дієслово *be* не потребує *do*: воно саме стає перед підметом.
+
+| Ствердження | Питання |
+| --- | --- |
+| She **is** at home. | **Is she** at home? / Where **is she**? |
+| They **were** late. | **Were they** late? / Why **were they** late? |
+| You **have got** a pen. | **Have you got** a pen? |
+| **There is** a bank near here. | **Is there** a bank near here? |
+
+*Be* і *do* разом не ставимо: *Are you tired?*, а не *Do you are tired?*
+
+## Питання з or
+
+Коли пропонуємо вибір, порядок слів той самий, а відповідь — не *yes / no*, а один із варіантів: *Do you want tea **or** coffee? — Coffee, please.* / *Is your sister older **or** younger than you?*
+
 ## Питальні слова
 
 | Слово | Що питаємо | Приклад |
@@ -35,13 +52,15 @@ tags: [questions, question words, what, who, where, when, why, how, which, whose
 | **what** | що | **What** do you do? |
 | **who** | хто | **Who** is she? |
 | **whose** | чий | **Whose** bag is this? |
-| **which** | який (з обмеженого набору) | **Which** color do you like? |
+| **which** | який (з обмеженого набору) | **Which** colour do you like? |
 | **where** | де / куди | **Where** are you going? |
 | **when** | коли | **When** does it start? |
 | **why** | чому | **Why** are you late? |
 | **how** | як | **How** did you get here? |
 | **how many / much** | скільки | **How many** people came? |
 | **how long / often / old / far** | скільки часу / як часто / скільки років / як далеко | **How long** does it take? |
+
+Докладно про кожне слово і сполучення з *how* — «Питальні слова: what, which, who, whose, how».
 
 ## What чи which?
 
@@ -66,6 +85,8 @@ tags: [questions, question words, what, who, where, when, why, how, which, whose
 | **How come …?** | як так, що (розмовно, без інверсії): *How come **you're** here?* |
 | **What kind / sort of …?** | який саме тип: *What kind of films do you like?* |
 
+Докладно про *What … like?* і *How …?* — «What is it like, look like, How is…: питання про опис».
+
 ## Заперечні питання
 
 - ***Don't** you like it?* / ***Isn't** she coming?* — очікуємо підтвердження, здивування.
@@ -77,9 +98,11 @@ tags: [questions, question words, what, who, where, when, why, how, which, whose
 | --- | --- | --- |
 | *Don't you like it?* | **Yes**, I do. | **No**, I don't. |
 
+Докладно — «Заперечні питання: Don't you…? Isn't it…?».
+
 ## Короткі відповіді
 
-Повторюємо допоміжне: *Do you like tea? — Yes, I **do**. / No, I **don't**.* Див. «Auxiliary verbs».
+Повторюємо допоміжне: *Do you like tea? — Yes, I **do**. / No, I **don't**.* Основне дієслово не повторюємо: не *Yes, I like*. Див. «Короткі відповіді: Yes, I do / No, she isn't» і «Auxiliary verbs».
 
 ## Як вибрати
 
@@ -106,5 +129,7 @@ tags: [questions, question words, what, who, where, when, why, how, which, whose
 - ✗ *What is she like? — She likes music.* → ✓ *What **does** she **like**? — She likes music.*
 - ✗ *Which of music do you like?* → ✓ ***What** music do you like?*
 - ✗ *How come are you here?* → ✓ *How come **you are** here?*
+- ✗ *Do you are hungry?* → ✓ ***Are you** hungry?*
+- ✗ *Does she likes coffee?* → ✓ *Does she **like** coffee?*
 
 Про питання з підметом: «Subject questions». Ввічливі: «Indirect questions».

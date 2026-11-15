@@ -37,7 +37,7 @@
     "too"
    ],
    "answer": 0,
-   "why": "*people* — лічильне, тому *too many*."
+   "why": "*people* — лічильний іменник у множині, тому *too many people*. *too much* — для нелічильних; саме *too* перед іменником не стоїть; *enough of* потребує *the / these* після себе."
   },
   {
    "id": "too-enough-4",
@@ -280,6 +280,200 @@
     "of"
    ],
    "why": "*had enough of* — «набридло»: *I've had enough of your excuses!*"
+  },
+  {
+   "id": "too-enough-23",
+   "type": "choice",
+   "q": "He talks ___. Nobody else can say a word.",
+   "options": [
+    "too",
+    "too many",
+    "too much",
+    "enough"
+   ],
+   "answer": 2,
+   "why": "Після дієслова без іменника — *too much*: *He talks too much.* Саме *too* потребує прикметника чи прислівника після себе; *too many* — лише з множиною; *enough* суперечить другому реченню."
+  },
+  {
+   "id": "too-enough-24",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "She isn't enough strong to lift it.",
+    "She isn't strong enough for lift it.",
+    "She isn't too strong enough to lift it.",
+    "She isn't strong enough to lift it."
+   ],
+   "answer": 3,
+   "why": "*enough* стоїть після прикметника, а далі — *to* + дієслово: *strong enough to lift it*. *enough strong* — калька з української; *for lift* — після *enough* мету виражає інфінітив; *too* й *enough* разом не вживають."
+  },
+  {
+   "id": "too-enough-25",
+   "type": "choice",
+   "q": "The film was ___ good. I want to see it again!",
+   "options": [
+    "too",
+    "enough",
+    "really",
+    "too much"
+   ],
+   "answer": 2,
+   "why": "Це похвала, тому *really good*. *too good* звучало б як недолік («аж занадто»), *too much good* неграматично, а *enough* стоїть після прикметника."
+  },
+  {
+   "id": "too-enough-26",
+   "type": "choice",
+   "q": "These trousers are ___ too long. Can you shorten them by two centimetres?",
+   "options": [
+    "very",
+    "enough",
+    "many",
+    "a bit"
+   ],
+   "answer": 3,
+   "why": "*a bit too long* — «трохи задовгі» (лише два сантиметри). *very too* не кажуть: *too* підсилюють через *far / much*, а пом'якшують через *a bit / a little*."
+  },
+  {
+   "id": "too-enough-27",
+   "type": "choice",
+   "q": "Are there ___ for all the guests?",
+   "options": [
+    "clean enough glasses",
+    "enough clean glasses",
+    "glasses enough clean",
+    "too clean glasses"
+   ],
+   "answer": 1,
+   "why": "Перед іменником *enough* стоїть на початку всієї групи: *enough clean glasses* — «достатньо чистих склянок». *clean enough glasses* означало б «достатньо чисті склянки», а питання про кількість для гостей."
+  },
+  {
+   "id": "too-enough-28",
+   "type": "choice",
+   "q": "The flat is too small for a family to ___.",
+   "options": [
+    "live",
+    "live in it",
+    "live in",
+    "living in"
+   ],
+   "answer": 2,
+   "why": "Підмет (*the flat*) є й додатком інфінітива, тому *it* не повторюємо, але прийменник лишається: *too small to live in*. Без *in* речення неповне: живуть *in a flat*."
+  },
+  {
+   "id": "too-enough-29",
+   "type": "choice",
+   "q": "No more cake for me, thanks. I've had ___.",
+   "options": [
+    "too",
+    "enough of",
+    "too many",
+    "enough"
+   ],
+   "answer": 3,
+   "why": "*enough* може стояти саме, коли зрозуміло, про що мова: *I've had enough* — «мені досить». *too* саме в кінці означало б «теж»; після *enough of* потрібен іменник з *the / my*; *cake* тут нелічильне, тож не *too many*."
+  },
+  {
+   "id": "too-enough-30",
+   "type": "fill",
+   "q": "He isn't old enough to drive. = He is ___ young to drive.",
+   "answer": [
+    "too"
+   ],
+   "why": "*not old enough* і *too young* означають те саме: «недостатньо дорослий» = «надто молодий»."
+  },
+  {
+   "id": "too-enough-31",
+   "type": "fill",
+   "q": "There are too ___ cars in the city centre.",
+   "answer": [
+    "many"
+   ],
+   "why": "*cars* — лічильний іменник у множині, тому *too many cars*. *too much* — для нелічильних: *too much traffic*."
+  },
+  {
+   "id": "too-enough-32",
+   "type": "fill",
+   "q": "Is the room big enough ___ a party?",
+   "answer": [
+    "for"
+   ],
+   "why": "Перед іменником після *enough* стоїть *for*: *big enough for a party*. Перед дієсловом було б *to*: *big enough to have a party*."
+  },
+  {
+   "id": "too-enough-33",
+   "type": "fill",
+   "q": "You don't sleep ___. That's why you are always tired.",
+   "answer": [
+    "enough"
+   ],
+   "why": "*enough* стоїть після дієслова без іменника: *You don't sleep enough* — «ти недостатньо спиш».",
+   "hint": "(достатньо)"
+  },
+  {
+   "id": "too-enough-34",
+   "type": "fill",
+   "q": "We've got more ___ enough food for ten people.",
+   "answer": [
+    "than"
+   ],
+   "why": "*more than enough* — «більш ніж достатньо»."
+  },
+  {
+   "id": "too-enough-35",
+   "type": "order",
+   "words": [
+    "The",
+    "suitcase",
+    "is",
+    "too",
+    "heavy",
+    "for",
+    "me",
+    "to",
+    "carry"
+   ],
+   "answer": [
+    "The suitcase is too heavy for me to carry"
+   ],
+   "why": "*too* + прикметник + *for* + особа + *to* + дієслово; додаток після *carry* не повторюємо.",
+   "hint": "Валіза надто важка, щоб я її ніс."
+  },
+  {
+   "id": "too-enough-36",
+   "type": "order",
+   "words": [
+    "You",
+    "are",
+    "not",
+    "speaking",
+    "loudly",
+    "enough"
+   ],
+   "answer": [
+    "You are not speaking loudly enough"
+   ],
+   "why": "*enough* стоїть після прислівника: *loudly enough*.",
+   "hint": "Ти говориш недостатньо голосно."
+  },
+  {
+   "id": "too-enough-37",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "far",
+    "too",
+    "much",
+    "salt",
+    "in",
+    "the",
+    "soup"
+   ],
+   "answer": [
+    "There is far too much salt in the soup"
+   ],
+   "why": "*far too much* + нелічильне: *far* підсилює *too much*.",
+   "hint": "У супі аж надто багато солі."
   }
  ]
 }

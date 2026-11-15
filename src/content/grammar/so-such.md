@@ -2,92 +2,131 @@
 title: So, such, such a, so much, so many
 category: Прикметники та прислівники
 levels: [B1, B1+]
-tags: [so, such, such a, so much, so many, so that, so … that, такий, настільки]
+aliases: [so і such, so чи such, so … that, such … that]
+tags: [so, such, such a, so much, so many, so few, so little, so that, so … that, such … that, such as, такий, настільки, так багато]
 ---
 
-`So` і `such` підсилюють, «такий, настільки». Вибір залежить від того, що йде далі.
+`So` і `such` підсилюють: «такий, так, настільки». Значення в них однакове, а вибір залежить лише від того, **що стоїть далі**: саме прикметник чи іменник.
 
-## Таблиця
+## Головне правило
 
 | Слово | Що далі | Приклад |
 | --- | --- | --- |
-| **so** | прикметник / прислівник | She is **so** tall. / He runs **so** fast. |
-| **such a / an** | (прикметник) + **однина лічильна** | It was **such a** nice day. |
-| **such** | (прикметник) + **множина / нелічильне** | She has **such** nice friends. / It's **such** good news. |
-| **so much** | нелічильне | I have **so much** work. |
-| **so many** | лічильне (множина) | There are **so many** people. |
+| **so** | прикметник або прислівник **без іменника** | She is **so** tall. / He drives **so** fast. |
+| **such a / an** | (прикметник) + лічильний іменник **в однині** | It was **such a** nice day. |
+| **such** | (прикметник) + іменник **у множині** або **нелічильний** | They are **such** nice people. / It's **such** good news. |
+| **so much** | нелічильний іменник | I have **so much** work. |
+| **so many** | лічильний іменник у множині | There are **so many** people. |
 
-## So
+Перевірка проста: закрийте все, що після прикметника. Якщо іменника немає — **so**. Якщо є — **such**.
 
-- *The film was **so** boring.* / *Don't walk **so** fast.*
-- Не *so a nice day* — а **such a nice day**.
+- *The soup is **so** hot.* → *It's **such** hot soup.*
+- *Your kids are **so** polite.* → *You have **such** polite kids.*
 
-## Such
+## So: з прикметником і прислівником
 
-- *He is **such** a good teacher.* (`a` після such)
-- *They are **such** kind people.*
+- *I'm **so** tired.* — Я такий утомлений.
+- *Don't speak **so** loudly.* — Не говори так голосно.
+- *Why is it **so** expensive?*
 
-## Результат: so … that, such … that
+`So` сильніше й емоційніше за `very`. `Very` просто повідомляє, `so` показує почуття або відсилає до того, що обоє бачать: *It's very late.* (факт) — *It's **so** late!* (я вражений).
 
-- *It was **so** cold **that** we stayed home.*
-- *It was **such** a cold day **that** we stayed home.*
-- *He was **so** tired **that** he fell asleep.*
+## Such: з іменником
 
-## So much / so many
+Артикль `a / an` стоїть **після** `such`, а не перед ним:
 
-- *I have **so much** homework!* (нелічильне)
-- *There are **so many** cars here.* (лічильне)
-- *I like it **so much**.* (прислівник)
+- *He is **such a** good teacher.* (не *a such good teacher*)
+- *It was **such an** interesting book.*
+- *We had **such** terrible weather.* (`weather` нелічильне — без артикля)
+- *She gives **such** useful advice.* (`advice` нелічильне)
 
-## So та such: швидка перевірка
+Прикметник не обов'язковий. Тоді `such` підсилює сам іменник:
 
-1. Після слова — **прикметник / прислівник без іменника** → **so**.
-2. Після слова — **іменник (з прикметником чи без)** → **such**.
-3. Однина лічильна → **such a**.
+- *What **a mess**! It's **such a** mess.* — Такий безлад.
+- *It's **such a** pity you can't come.*
+- *He's **such an** idiot.*
 
-Порівняйте: *so + adj*: *so nice* → *such a nice day*.
+Нелічильні, з якими часто помиляються (без `a`): *news, advice, weather, information, fun, luck, progress, furniture*.
 
-## So few, so little, such a lot
+## So much, so many, so few, so little
+
+Перед словами кількості завжди **so**, навіть якщо далі є іменник:
 
 | Схема | Приклад |
 | --- | --- |
-| **so few** + лічильні | There were **so few** people. |
-| **so little** + нелічильне | We have **so little** time. |
-| **such a lot of** + будь-які | There were **such a lot of** people. |
+| **so many** + множина | There were **so many** cars. |
+| **so much** + нелічильне | We wasted **so much** time. |
+| **so few** + множина | **So few** people came. |
+| **so little** + нелічильне | I have **so little** money left. |
+| **such a lot of** + будь-який іменник | We have **such a lot of** work. |
 
-## So … that чи so that?
+`So much` буває й прислівником — «так сильно, так багато»: *I miss you **so much**.* / *Thank you **so much**.* / *He talks **so much**.*
+
+Увага: *little* у значенні «маленький» — звичайний прикметник, тому з іменником буде `such`: ***such a** little house* (такий маленький будинок), але ***so little** time* (так мало часу).
+
+## Наслідок: so … that, such … that
+
+Після `so / such` можна назвати наслідок: «такий …, що …».
+
+- *It was **so** cold **that** we stayed at home.*
+- *It was **such a** cold day **that** we stayed at home.*
+- *She spoke **so** quietly **that** nobody heard her.*
+- *There was **so much** noise **that** I couldn't sleep.*
+
+У розмові `that` часто пропускають: *I was **so** tired I fell asleep on the sofa.*
+
+`Very` і `too` так не працюють: не *It was very cold that…*.
+
+## So … that чи so that
 
 | so / such … that | so that |
 | --- | --- |
 | **наслідок**: такий, що | **мета**: щоб |
 | *It was **so** late **that** we took a taxi.* | *I left early **so that** I could catch the bus.* |
 
-## Such as
+Про мету докладніше — у статті «Contrast, purpose, reason, result».
 
-**such as** = «наприклад, такі як»: *I like fruit **such as** apples and pears.* Не плутайте з `such` у значенні «такий».
+## So і such в інших значеннях
+
+- **such as** — «наприклад, такі як»: *I like fruit **such as** apples and pears.*
+- **such** = «такий, подібний» (без підсилення, формальніше): *I've never heard of **such** a thing.* / ***Such** problems are common.*
+- **so** = «тому»: *It was raining, **so** we stayed in.*
+- **so** замість цілого речення: *I think **so**.* / *I hope **so**.* А «я теж» — ***So** do I.* Див. «Question tags, so am I, neither do I».
+- У вигуках `so` і `such` стоять поруч із `What a…!` і `How…!`: див. «Окличні речення: What a…! How…! So, such».
+
+## Формально: so + прикметник + a + іменник
+
+У книжному стилі можливий порядок **so + прикметник + a / an + іменник**: *It was **so cold a day** that the river froze.* У звичайній мові кажуть *such a cold day*. Порядок *so a cold day* неправильний завжди.
 
 ## Як вибрати
 
-1. Далі тільки **прикметник чи прислівник**? — ***so***: *so tall, so quickly*.
-2. Далі **іменник** (з прикметником або без)? — ***such***: *such kind people*, *such a mess*.
+1. Далі тільки **прикметник чи прислівник**, без іменника? — ***so***: *so tall, so quickly*.
+2. Далі **іменник** (з прикметником або без)? — ***such***: *such kind people, such a mess*.
 3. Іменник лічильний в однині? — ***such a / an***: *such a nice day*.
-4. Кількість: *much / many / little / few*? — ***so***: *so many people, so much work*.
-5. Наслідок? — *so / such … that*: *so tired that I fell asleep*.
+4. Іменник нелічильний або в множині? — ***such*** без артикля: *such good news, such nice friends*.
+5. Слово кількості (*much, many, little, few*)? — ***so***: *so many people, so little time*.
+6. Є наслідок? — *so / such … that*: *so tired that I fell asleep*.
+7. «Щоб», мета? — *so that*, а не *so … that*.
 
 ## Пастки перекладу
 
-- «Такий гарний день» — *such a nice day*, а не *so nice day*.
-- «Така гарна погода» — *such nice weather*: *weather* нелічильне, тому без *a*.
+- Українське «такий» не змінюється, а в англійській — два слова. «Такий гарний день» — *such a nice day*, але «день такий гарний» — *the day is so nice*.
+- «Така гарна погода» — *such nice weather*: `weather` нелічильне, тому без `a`.
 - «Так багато людей» — *so many people*, не *such many*.
-- *such as* означає «наприклад, такі як», а не «так».
+- «Такий, як…» у порівнянні — не `such`, а `as … as` або `like`: *He is as tall as me.* / *a city like Lviv*.
+- «Так» про спосіб дії — *like this / this way*, а не `so`: «зроби так» — *Do it like this.*
+- *such as* — «наприклад», а не «такий, як».
 
 ## Типові помилки
 
 - ✗ *It was so nice day.* → ✓ *It was **such a** nice day.*
 - ✗ *She is such kind.* → ✓ *She is **so** kind.*
-- ✗ *such a good news* → ✓ ***such** good news* (нелічильне — без a)
-- ✗ *so many money* → ✓ ***so much** money*
-- ✗ *There were so much people.* → ✓ *There were **so many** people.*
+- ✗ *It's such a good news.* → ✓ *It's **such** good news.*
+- ✗ *He spent so many money on that car.* → ✓ *He spent **so much** money on that car.*
+- ✗ *There were so much people at the concert.* → ✓ *There were **so many** people at the concert.*
 - ✗ *It was such a lot people.* → ✓ *It was such a lot **of** people.*
+- ✗ *He is a such good teacher.* → ✓ *He is **such a** good teacher.*
+- ✗ *It was very cold that we stayed at home.* → ✓ *It was **so** cold that we stayed at home.*
+- ✗ *We had such many problems.* → ✓ *We had **so many** problems.*
 
-Див. також «Contrast, purpose, reason, result».
+Див. також «Contrast, purpose, reason, result», «Прислівники ступеня: very, too, quite, a bit, really».

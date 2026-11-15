@@ -149,6 +149,100 @@
     "The company has changed its name"
    ],
    "why": "Присвійне *its* без апострофа: «свою назву»."
+  },
+  {
+   "id": "its-it-s-13",
+   "type": "choice",
+   "q": "___ no milk left, so I'll buy some on my way home.",
+   "options": [
+    "Their's",
+    "There's",
+    "They're",
+    "Theirs"
+   ],
+   "answer": 1,
+   "why": "*There's* = *There is*: про наявність. *They're* = *they are*; *Theirs* — «їхнє» без іменника; *Their's* — такої форми немає."
+  },
+  {
+   "id": "its-it-s-14",
+   "type": "choice",
+   "q": "My neighbours say ___ moving to Canada next year.",
+   "options": [
+    "their",
+    "there",
+    "they're",
+    "theirs"
+   ],
+   "answer": 2,
+   "why": "*they're* = *they are*: *they are moving*. *their* — «їхній» перед іменником; *there* — «там»; *theirs* — «їхнє» без іменника."
+  },
+  {
+   "id": "its-it-s-15",
+   "type": "choice",
+   "q": "Is this ___ phone? It was on the kitchen table.",
+   "options": [
+    "you're",
+    "yours",
+    "you",
+    "your"
+   ],
+   "answer": 3,
+   "why": "«Твій телефон» — присвійне *your* перед іменником. *you're* = *you are*; *yours* вживають без іменника (*Is this yours?*); *you* — не присвійне."
+  },
+  {
+   "id": "its-it-s-16",
+   "type": "fill",
+   "q": "The hotel is small, but ___ (it) restaurant is excellent.",
+   "answer": [
+    "its"
+   ],
+   "why": "«Його ресторан» про готель — присвійне *its*, без апострофа. *it's* означало б *it is*."
+  },
+  {
+   "id": "its-it-s-17",
+   "type": "fill",
+   "q": "___ (who / be) that man talking to your sister?",
+   "answer": [
+    "Who's",
+    "Who is"
+   ],
+   "why": "*Who's* = *Who is*. *Whose* — «чий» і тут не підходить."
+  },
+  {
+   "id": "its-it-s-18",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "know",
+    "whose",
+    "jacket",
+    "this",
+    "is"
+   ],
+   "answer": [
+    "Do you know whose jacket this is"
+   ],
+   "why": "«Чия куртка» — *whose jacket*; у непрямому питанні прямий порядок слів: *this is*."
+  },
+  {
+   "id": "its-it-s-19",
+   "type": "order",
+   "words": [
+    "It's",
+    "a",
+    "great",
+    "city",
+    "but",
+    "its",
+    "traffic",
+    "is",
+    "terrible"
+   ],
+   "answer": [
+    "It's a great city but its traffic is terrible"
+   ],
+   "why": "*It's* = *It is* на початку; *its traffic* — присвійне «його рух», без апострофа."
   }
  ]
 }

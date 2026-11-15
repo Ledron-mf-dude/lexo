@@ -2,7 +2,7 @@
 title: Past Perfect Simple і Past Perfect Continuous
 category: Часи
 levels: [B1, B1+]
-aliases: [Past Perfect, Past Perfect Continuous]
+aliases: [Past Perfect, Past Perfect Simple, had done, передминулий час]
 tags: [past perfect, past perfect continuous, had done, had been doing, by the time, before, after, already, just, минулий доконаний, передминулий час]
 ---
 
@@ -31,10 +31,25 @@ tags: [past perfect, past perfect continuous, had done, had been doing, by the t
 | Дія завершилася **до певного моменту** в минулому | **By 2019** she **had visited** twenty countries. |
 | Досвід «до того часу» (аналог Present Perfect у минулому) | It was the first time I **had flown** in a plane. |
 | Причина минулого стану | He was nervous because he **had never spoken** in public. |
-| Непряма мова (зсув Past Simple / Present Perfect) | She said she **had lost** her keys. |
+| Непряма мова (зсув Past Simple / Present Perfect), див. «Reported speech (непряма мова)» | She said she **had lost** her keys. |
 | Нереальне минуле (третій умовний, wish) | If I **had known**, I would have called. / I wish I **had listened**. |
 
 **Слова-маркери:** `before`, `after`, `by the time`, `by` + момент, `already`, `just`, `never`, `ever`, `until`, `when`, `as soon as`, `the first time`.
+
+`already`, `just`, `never`, `ever` стоять між `had` і V3: *She had **already** left.* / *I had **never** seen such a storm.* `yet` — у кінці заперечення: *They hadn't arrived **yet**.*
+
+## Типові сполучники
+
+| Сполучник | Де Past Perfect | Приклад |
+| --- | --- | --- |
+| **by the time** + Past Simple | у головній частині | By the time we arrived, the shop **had closed**. |
+| **when** + Past Simple | у головній (раніша дія) | When I got home, everyone **had gone** to bed. |
+| **after / as soon as / once** | у підрядній (можна й Past Simple) | As soon as she **had read** the letter, she called me. |
+| **before** | раніша дія — у головній | I **had finished** the report before the boss arrived. |
+| **until** | дія, якої чекали | He didn't leave until he **had spoken** to everyone. |
+| **because** | причина, що сталася раніше | I was late because I **had missed** the bus. |
+
+У книжному стилі «ледве… як» передають через *hardly / scarcely … when* і *no sooner … than*: *I **had hardly sat** down **when** the phone rang.* На початку речення вони вимагають інверсії: ***No sooner had** I sat down **than**…*
 
 ## Чи завжди потрібен Past Perfect?
 
@@ -78,13 +93,21 @@ Past Perfect **обов'язковий**, коли без нього зміни�
 
 Дієслова стану (`know`, `be`, `have` у значенні «мати», `believe`) у Continuous не вживаються: *I **had known** him for years* (не *had been knowing*). Див. «Stative verbs і dynamic verbs».
 
+Докладно про тривалу форму, її контраст із Past Continuous і більше прикладів — у статті «Past Perfect Continuous: форми і вживання».
+
+## Past Perfect і слова часу
+
+Past Perfect не означає «дуже давно». Про давню подію без іншого минулого моменту кажуть Past Simple: *Dinosaurs **lived** millions of years ago* (не *had lived*).
+
+Коли точка відліку в минулому, змінюються й слова часу: *yesterday* → *the day before*, *last week* → *the week before / the previous week*, *ago* → *before / earlier*: *I recognised her at once. We **had met** two years **before**.*
+
 ## У розповіді
 
 Past Simple веде сюжет, Past Continuous малює тло, а Past Perfect робить крок назад:
 
 > *Anna **opened** the door and **looked** around. Somebody **had been** in the flat: the window **was** open and her papers **had been moved**. She **had been expecting** something like this for weeks.*
 
-Загальну картину минулих часів див. у статті «Минулі часи: Past Simple, Continuous, Perfect».
+Як поєднувати часи в історії — у статті «Narrative tenses: минулі часи в розповіді». Загальну картину минулих часів див. у статті «Минулі часи: Past Simple, Continuous, Perfect».
 
 ## Як вибрати
 
@@ -100,6 +123,8 @@ Past Simple веде сюжет, Past Continuous малює тло, а Past Perf
 - *When I arrived, she left* (пішла після мого приходу) ≠ *she had left* (уже не було).
 - «Я знав її роки» — *I had known her for years*, не *had been knowing*.
 - «Ти бував там раніше?» (у минулому) — *Had you been there before?*
+- «Колись давно» не означає Past Perfect: «Я закінчив школу у 2010-му» — *I left school in 2010*, а не *had left*. Потрібна друга, пізніша минула подія.
+- «За два роки до того» — *two years before / earlier*, а не *two years ago*: *ago* рахує від теперішнього.
 
 ## Типові помилки
 
@@ -109,3 +134,6 @@ Past Simple веде сюжет, Past Continuous малює тло, а Past Perf
 - ✗ *It was the first time I saw the sea.* → ✓ *It was the first time I **had seen** the sea.*
 - ✗ *Had you went there before?* → ✓ *Had you **gone** there before?* (після had — V3)
 - ✗ *I had been waiting since two hours.* → ✓ *I had been waiting **for** two hours.*
+- ✗ *By the time we arrived, the shop has closed.* → ✓ *By the time we arrived, the shop **had closed**.*
+- ✗ *I had finished school in 2010 and now I work in a bank.* → ✓ *I **finished** school in 2010 and now I work in a bank.*
+- ✗ *She told me she has never been to Asia before that trip.* → ✓ *She told me she **had never been** to Asia before that trip.*

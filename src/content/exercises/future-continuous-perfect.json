@@ -291,6 +291,171 @@
     "will have built"
    ],
    "why": "*By 2030* — Future Perfect: *will have built*."
+  },
+  {
+   "id": "future-continuous-perfect-24",
+   "type": "choice",
+   "q": "I ___ in the office tomorrow. I'm taking a day off.",
+   "options": [
+    "won't be working",
+    "won't have worked",
+    "don't be working",
+    "won't working"
+   ],
+   "answer": 0,
+   "why": "Заперечення у Future Continuous — *won't be* + *-ing*: *I won't be working tomorrow.* *won't have worked* — «не встигну попрацювати до моменту»; *don't be working* і *won't working* — неграматично."
+  },
+  {
+   "id": "future-continuous-perfect-25",
+   "type": "choice",
+   "q": "Next year we ___ each other for twenty years.",
+   "options": [
+    "will be knowing",
+    "will have been knowing",
+    "will have known",
+    "are knowing"
+   ],
+   "answer": 2,
+   "why": "*know* — дієслово стану, Continuous не утворює, тому тривалість до майбутнього моменту — Future Perfect: *will have known*. *will be knowing*, *will have been knowing*, *are knowing* — *know* у Continuous не вживають."
+  },
+  {
+   "id": "future-continuous-perfect-26",
+   "type": "choice",
+   "q": "I'll have finished the report ___ Friday, I promise.",
+   "options": [
+    "until",
+    "by",
+    "since",
+    "at"
+   ],
+   "answer": 1,
+   "why": "*by Friday* — «не пізніше п'ятниці», крайній термін для завершеної дії. *until* означає «аж до» і поєднується з дією, що триває (*I'll be working until Friday*); *since* — початок періоду; *at* — з годиною."
+  },
+  {
+   "id": "future-continuous-perfect-27",
+   "type": "choice",
+   "q": "Will you ___ the report by the time the boss gets back?",
+   "options": [
+    "be finishing",
+    "finished",
+    "have been finished",
+    "have finished"
+   ],
+   "answer": 3,
+   "why": "Питання про те, чи буде зроблено до моменту (*by the time*): *Will you have finished…?* *be finishing* — про процес у момент; *Will you finished* — неграматично; *have been finished* — пасив («вас закінчать»)."
+  },
+  {
+   "id": "future-continuous-perfect-28",
+   "type": "choice",
+   "q": "When you get home, we ___ dinner. (вечеря вже буде в розпалі)",
+   "options": [
+    "will have",
+    "will have had",
+    "will be having",
+    "have"
+   ],
+   "answer": 2,
+   "why": "Вечеря вже триватиме в ту мить — Future Continuous: *will be having*. *will have* — сядемо вечеряти після твого приходу; *will have had* — уже повечеряємо; *have* — теперішній час."
+  },
+  {
+   "id": "future-continuous-perfect-29",
+   "type": "choice",
+   "q": "By the end of the month she ___ thirty lessons.",
+   "options": [
+    "will be teaching",
+    "will have taught",
+    "will have been teaching",
+    "teaches"
+   ],
+   "answer": 1,
+   "why": "Названо кількість завершеного (*thirty lessons*) до моменту — Future Perfect Simple: *will have taught*. *will have been teaching* — про тривалість (*for a month*), а не кількість; *will be teaching* — процес у момент; *teaches* — звичка."
+  },
+  {
+   "id": "future-continuous-perfect-30",
+   "type": "fill",
+   "q": "How long ___ you have been studying English by the end of this course?",
+   "answer": [
+    "will"
+   ],
+   "why": "Питання у Future Perfect Continuous: *How long will you have been studying…?* — «скільки ви вже вчитимете до того моменту»."
+  },
+  {
+   "id": "future-continuous-perfect-31",
+   "type": "fill",
+   "q": "Don't worry, I ___ (not / forget) about it by tomorrow.",
+   "answer": [
+    "won't have forgotten",
+    "will not have forgotten"
+   ],
+   "why": "Заперечення у Future Perfect: *won't have* + третя форма (*forget – forgot – forgotten*): до завтра я цього не забуду."
+  },
+  {
+   "id": "future-continuous-perfect-32",
+   "type": "fill",
+   "q": "In May my parents ___ (be) married for thirty years.",
+   "answer": [
+    "will have been"
+   ],
+   "why": "*be* — дієслово стану, тому Future Perfect Simple: *will have been married for thirty years*. Момент — *in May*, тривалість — *for thirty years*."
+  },
+  {
+   "id": "future-continuous-perfect-33",
+   "type": "fill",
+   "q": "By the time the film ___ (end), the last bus will have gone.",
+   "answer": [
+    "ends",
+    "has ended"
+   ],
+   "why": "Після *by the time* про майбутнє — теперішній час, а не *will*: *By the time the film ends…* Future Perfect стоїть у головній частині."
+  },
+  {
+   "id": "future-continuous-perfect-34",
+   "type": "fill",
+   "q": "___ you be bringing your laptop tomorrow? I'd like to borrow it for an hour.",
+   "answer": [
+    "Will"
+   ],
+   "why": "*Will you be bringing…?* — ввічливо питаємо про вже наявні плани, а не просимо принести."
+  },
+  {
+   "id": "future-continuous-perfect-35",
+   "type": "order",
+   "words": [
+    "I",
+    "will",
+    "not",
+    "have",
+    "finished",
+    "by",
+    "six"
+   ],
+   "answer": [
+    "I will not have finished by six",
+    "By six I will not have finished"
+   ],
+   "why": "Заперечення у Future Perfect: *will not have* + V3; *by six* — крайній момент.",
+   "hint": "До шостої я не закінчу."
+  },
+  {
+   "id": "future-continuous-perfect-36",
+   "type": "order",
+   "words": [
+    "At",
+    "midnight",
+    "we",
+    "will",
+    "be",
+    "flying",
+    "over",
+    "the",
+    "ocean"
+   ],
+   "answer": [
+    "At midnight we will be flying over the ocean",
+    "We will be flying over the ocean at midnight"
+   ],
+   "why": "Процес у конкретний момент майбутнього (*at midnight*) — Future Continuous: *will be flying*.",
+   "hint": "Опівночі ми летітимемо над океаном."
   }
  ]
 }

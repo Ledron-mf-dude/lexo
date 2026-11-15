@@ -61,6 +61,33 @@ tags: [compound nouns, bus stop, toothpaste, swimming pool, mother-in-law, plura
 
 Перший іменник зазвичай в **однині**, навіть коли значення множинне: *a **toothbrush*** (не *teethbrush*), *a **shoe** shop*, *a **car** park*. Винятки, де множина лишається: *sports car, clothes shop, savings account, sales manager, arms race*.
 
+## Іменники з фразових дієслів
+
+Фразове дієслово часто стає іменником. Пишуть разом або через дефіс, наголос — на першій частині:
+
+| Дієслово | Іменник |
+| --- | --- |
+| break down | a **breakdown** (поломка; зрив) |
+| take off | a **take-off** (зліт) |
+| check in | the **check-in** (реєстрація) |
+| work out | a **workout** (тренування) |
+| take away | a **takeaway** (BrE: їжа з собою) |
+| set back | a **setback** (невдача, затримка) |
+
+Буває й навпаки — частинка попереду: *an **outbreak** (спалах), the **outcome** (результат), an **upgrade**, **input**, a **downpour** (злива)*.
+
+Множину додають у кінці: *two **breakdowns**, three **takeaways**, **grown-ups***. Лише там, де головне слово — іменник на *-er*, змінюється воно: *passer-by → passer**s**-by, runner-up → runner**s**-up*.
+
+Дієслово пишуть окремо, іменник — разом: *The plane **took off** late.* — *The **take-off** was smooth.*
+
+## Іменник + 's + іменник як назва виду
+
+Деякі сталі назви мають `'s`, хоч і не означають належність конкретній людині: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** licence* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Тут `'s` означає «призначений для» або «походить від». Запам'ятовуйте такі назви цілими.
+
+## Лічильність і артикль
+
+Лічильність визначає **останнє** слово: *a **bus stop*** (лічильне), ***toothpaste*** (нелічильне: *some toothpaste*), ***homework**, **software**, **sunshine*** (нелічильні — без *a* і без множини).
+
 ## Довгі ланцюжки
 
 У новинах і технічних текстах трапляються ланцюжки з трьох-чотирьох іменників: *a **city centre parking** problem*. Читайте їх **з кінця**: проблема → з паркуванням → у центрі міста.
@@ -72,6 +99,8 @@ tags: [compound nouns, bus stop, toothpaste, swimming pool, mother-in-law, plura
 3. Присвійне *'s* додаємо в кінці всього слова: *my mother-in-law's car*.
 4. Разом, окремо чи з дефісом — словникова звичка: *toothbrush*, *bus stop*, *check-in*.
 5. Наголос зазвичай на першому слові: *BUS stop*.
+6. Іменник від фразового дієслова пишуть разом або з дефісом: *a breakdown, a check-in*; дієслово — окремо: *to break down*.
+7. Артикль і множина залежать від останнього слова: *some toothpaste*, *two toothbrushes*.
 
 ## Пастки перекладу
 
@@ -82,9 +111,13 @@ tags: [compound nouns, bus stop, toothpaste, swimming pool, mother-in-law, plura
 
 ## Типові помилки
 
-- ✗ *buses stop* → ✓ *bus **stops*** (множину отримує головне, останнє слово)
-- ✗ *mother-in-laws* → ✓ *mother**s**-in-law*
-- ✗ *a shoes shop* → ✓ *a **shoe** shop*
-- ✗ *a black board* (чорна дошка) ≠ *a **blackboard*** (шкільна дошка) — різне значення
+- ✗ *There are two buses stop on our street.* → ✓ *There are two **bus stops** on our street.* (множину отримує головне, останнє слово)
+- ✗ *Both passer-bys saw the accident.* → ✓ *Both **passers-by** saw the accident.*
+- ✗ *She works in a shoes shop.* → ✓ *She works in a **shoe** shop.*
+- ✗ *My car had a break down on the motorway.* → ✓ *My car had a **breakdown** on the motorway.* / *My car broke down on the motorway.*
+- ✗ *The teacher gave us a lot of homeworks.* → ✓ *The teacher gave us a lot of **homework**.*
+- ✗ *I bought a book of children for my niece.* → ✓ *I bought a **children's book** for my niece.*
 - ✗ *I'd like a coffee's cup.* → ✓ *I'd like a **coffee cup**.* / *I'd like a cup of coffee.*
 - ✗ *We need a teethbrush.* → ✓ *We need a **toothbrush**.*
+
+Зауважте: *a black board* (будь-яка чорна дошка) і *a **blackboard*** (шкільна дошка) — різні речі. У розмові трапляється *mother-in-laws*, але стандартна множина — *mother**s**-in-law*.

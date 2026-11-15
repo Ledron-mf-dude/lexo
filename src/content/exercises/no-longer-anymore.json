@@ -253,7 +253,7 @@
    "answer": [
     "He is no longer my boss"
    ],
-   "why": "*no longer* після *is*.",
+   "why": "З дієсловом *be* слова *no longer* стоять після нього: *is no longer my boss*.",
    "hint": "Він більше не мій начальник."
   },
   {
@@ -291,6 +291,188 @@
     "more"
    ],
    "why": "*can't wait any longer / any more*."
+  },
+  {
+   "id": "no-longer-anymore-24",
+   "type": "choice",
+   "q": "— Do you still play chess? — No, ___.",
+   "options": [
+    "no longer",
+    "no more",
+    "not anymore",
+    "not longer"
+   ],
+   "answer": 2,
+   "why": "Коротка відповідь «уже ні» — *Not anymore* (або *Not any more*). *no longer* саме в короткій відповіді не стоїть, *no more* — про кількість, а *not longer* не існує."
+  },
+  {
+   "id": "no-longer-anymore-25",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "I don't no longer eat meat.",
+    "I no longer don't eat meat.",
+    "I eat meat no longer anymore.",
+    "I no longer eat meat."
+   ],
+   "answer": 3,
+   "why": "*no longer* вже заперечне, тому дієслово ствердне: *I no longer eat meat.* Разом із *don't* виходить подвійне заперечення, а *no longer* й *anymore* в одному реченні не поєднують."
+  },
+  {
+   "id": "no-longer-anymore-26",
+   "type": "choice",
+   "q": "Nobody writes letters by hand ___.",
+   "options": [
+    "no longer",
+    "no more",
+    "anymore",
+    "not anymore"
+   ],
+   "answer": 2,
+   "why": "Заперечення вже є в слові *nobody*, тому в кінці стоїть *anymore*. *no longer* і *not anymore* додали б друге заперечення, а *no more* — про кількість."
+  },
+  {
+   "id": "no-longer-anymore-27",
+   "type": "choice",
+   "q": "I'm sorry, we have ___ tickets for tonight.",
+   "options": [
+    "no longer",
+    "any more",
+    "anymore",
+    "no more"
+   ],
+   "answer": 3,
+   "why": "Ідеться про кількість — квитків не лишилося: *no more tickets*. *no longer tickets* неможливо, бо *no longer* стоїть перед дієсловом (*we no longer have tickets*); *any more* потребує заперечення в дієслові."
+  },
+  {
+   "id": "no-longer-anymore-28",
+   "type": "choice",
+   "q": "The old cinema ___ open on Sundays.",
+   "options": [
+    "no longer is",
+    "is no longer",
+    "isn't no longer",
+    "is any longer"
+   ],
+   "answer": 1,
+   "why": "З дієсловом *be* слова *no longer* стоять після нього: *is no longer open*. *isn't no longer* — подвійне заперечення; *any longer* потребує заперечення й стоїть у кінці."
+  },
+  {
+   "id": "no-longer-anymore-29",
+   "type": "choice",
+   "q": "I ___ go to that gym. I found a better one.",
+   "options": [
+    "don't … anymore",
+    "still",
+    "no longer",
+    "no more"
+   ],
+   "answer": 2,
+   "why": "Перед основним дієсловом у ствердному реченні — *no longer*: *I no longer go to that gym.* *still* суперечить другому реченню, *no more* — про кількість, а *anymore* стоїть у кінці речення."
+  },
+  {
+   "id": "no-longer-anymore-30",
+   "type": "fill",
+   "q": "My grandmother is 85. She ___ longer drives a car.",
+   "answer": [
+    "no"
+   ],
+   "why": "*no longer* стоїть перед основним дієсловом, і дієслово ствердне: *She no longer drives.*"
+  },
+  {
+   "id": "no-longer-anymore-31",
+   "type": "fill",
+   "q": "We don't have ___ more bread. Could you buy some?",
+   "answer": [
+    "any"
+   ],
+   "why": "Про кількість у запереченні — *not … any more* + іменник: *We don't have any more bread.* Перед іменником пишуть окремо: *any more*."
+  },
+  {
+   "id": "no-longer-anymore-32",
+   "type": "fill",
+   "q": "He used to call me every day, but he doesn't ___.",
+   "answer": [
+    "anymore",
+    "any more",
+    "any longer",
+    "now"
+   ],
+   "why": "Після заперечного дієслова в кінці стоїть *anymore / any more / any longer* — «більше не дзвонить».",
+   "hint": "(більше не)"
+  },
+  {
+   "id": "no-longer-anymore-33",
+   "type": "fill",
+   "q": "They ___ live in Odesa. They have never moved. (досі)",
+   "answer": [
+    "still"
+   ],
+   "why": "Дія триває, тому *still* — протилежність до *no longer*. Стоїть перед основним дієсловом."
+  },
+  {
+   "id": "no-longer-anymore-34",
+   "type": "fill",
+   "q": "You are no ___ a child. You can decide for yourself.",
+   "answer": [
+    "longer"
+   ],
+   "why": "«Уже не» про зміну в часі — *no longer* після *be*: *You are no longer a child.*"
+  },
+  {
+   "id": "no-longer-anymore-35",
+   "type": "order",
+   "words": [
+    "They",
+    "do",
+    "not",
+    "sell",
+    "this",
+    "phone",
+    "anymore"
+   ],
+   "answer": [
+    "They do not sell this phone anymore"
+   ],
+   "why": "Заперечне дієслово + *anymore* у кінці речення.",
+   "hint": "Вони більше не продають цей телефон."
+  },
+  {
+   "id": "no-longer-anymore-36",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "no",
+    "more",
+    "room",
+    "in",
+    "the",
+    "car"
+   ],
+   "answer": [
+    "There is no more room in the car"
+   ],
+   "why": "Про кількість (місця не лишилося) — *no more* + іменник.",
+   "hint": "У машині більше немає місця."
+  },
+  {
+   "id": "no-longer-anymore-37",
+   "type": "order",
+   "words": [
+    "I",
+    "can",
+    "no",
+    "longer",
+    "hear",
+    "the",
+    "music"
+   ],
+   "answer": [
+    "I can no longer hear the music"
+   ],
+   "why": "*no longer* стоїть після модального *can*, перед основним дієсловом.",
+   "hint": "Я вже не чую музики."
   }
  ]
 }

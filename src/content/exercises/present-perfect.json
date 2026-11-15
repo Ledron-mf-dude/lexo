@@ -350,6 +350,105 @@
     "have just painted"
    ],
    "why": "Готовий результат, який видно зараз, — Present Perfect Simple: *I have painted the kitchen.*"
+  },
+  {
+   "id": "present-perfect-29",
+   "type": "choice",
+   "q": "I ___ found my glasses. I've looked everywhere!",
+   "options": [
+    "haven't still",
+    "still haven't",
+    "yet haven't",
+    "haven't already"
+   ],
+   "answer": 1,
+   "why": "*still* у запереченні стоїть перед *haven't*: *I still haven't found my glasses* — «досі не знайшов». *haven't still* — неправильне місце; *yet* стоїть у кінці речення; *already* в запереченні не вживають."
+  },
+  {
+   "id": "present-perfect-30",
+   "type": "choice",
+   "q": "We ___ anything since breakfast, so we're starving.",
+   "options": [
+    "didn't eat",
+    "don't eat",
+    "haven't eaten",
+    "aren't eating"
+   ],
+   "answer": 2,
+   "why": "*since breakfast* — період від сніданку до тепер, тому Present Perfect: *We haven't eaten anything since breakfast.* *didn't eat* не поєднують із *since* про період до тепер; *don't eat* і *aren't eating* — теперішній час без зв'язку з початком періоду."
+  },
+  {
+   "id": "present-perfect-31",
+   "type": "choice",
+   "q": "It's three years since I last ___ my cousin.",
+   "options": [
+    "have seen",
+    "see",
+    "am seeing",
+    "saw"
+   ],
+   "answer": 3,
+   "why": "Після *It's … since* стоїть Past Simple, бо *last saw* — це момент у минулому, від якого рахуємо: *It's three years since I last saw my cousin.* *have seen* тут зайвий: перфектну ідею вже передає *It's … since*."
+  },
+  {
+   "id": "present-perfect-32",
+   "type": "choice",
+   "q": "___ your sister ___ her exam results yet?",
+   "options": [
+    "Has / got",
+    "Did / got",
+    "Have / got",
+    "Has / get"
+   ],
+   "answer": 0,
+   "why": "Питання в Present Perfect для *she / your sister* — *Has* + підмет + V3: *Has your sister got her exam results yet?* *Did … got* — після *did* потрібна початкова форма; *Have* — не для третьої особи однини; *Has … get* — потрібна третя форма."
+  },
+  {
+   "id": "present-perfect-33",
+   "type": "fill",
+   "q": "I haven't seen Olena ___ ages. How is she?",
+   "answer": [
+    "for"
+   ],
+   "why": "*ages* — тривалість, тому *for*: *I haven't seen her for ages* — «сто років не бачив». *since* потребує точки початку (*since May*)."
+  },
+  {
+   "id": "present-perfect-34",
+   "type": "fill",
+   "q": "Mark ___ (not / call) me since Monday.",
+   "answer": [
+    "hasn't called",
+    "has not called"
+   ],
+   "why": "*since Monday* — період до тепер, протягом якого дії не було: заперечення в Present Perfect — *hasn't called*. Для *he* — *has*, а не *have*."
+  },
+  {
+   "id": "present-perfect-35",
+   "type": "fill",
+   "q": "It's the best pizza I ___ (ever / eat).",
+   "answer": [
+    "have ever eaten",
+    "'ve ever eaten"
+   ],
+   "why": "Після найвищого ступеня (*the best*) — Present Perfect з *ever*: *the best pizza I have ever eaten*. *ever* стоїть між *have* і третьою формою (*eat – ate – eaten*)."
+  },
+  {
+   "id": "present-perfect-36",
+   "type": "order",
+   "words": [
+    "We",
+    "have",
+    "already",
+    "bought",
+    "the",
+    "tickets"
+   ],
+   "answer": [
+    "We have already bought the tickets",
+    "We have bought the tickets already"
+   ],
+   "why": "*already* стоїть між *have* і третьою формою або в кінці речення: *We have already bought the tickets.*",
+   "hint": "Ми вже купили квитки."
   }
  ]
 }

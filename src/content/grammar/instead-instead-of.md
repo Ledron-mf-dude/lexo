@@ -14,7 +14,7 @@ tags: [instead, instead of, замість, натомість, instead of doing
 - *Tom went to the meeting **instead of** me.* — займенник в об'єктній формі: *me, him, her, us, them*.
 - ***Instead of** taking the bus, we walked.* — після *of* дієслово з *-ing*.
 
-Після *instead of* не буває *to*-інфінітива: ~~*instead of to wait*~~ → *instead of **waiting***.
+Після *instead of* не буває ні *to*-інфінітива, ні цілого речення з підметом: ~~*instead of to wait*~~, ~~*instead of he waited*~~ → *instead of **waiting***.
 
 ## Instead: окремо, «натомість»
 
@@ -47,3 +47,5 @@ tags: [instead, instead of, замість, натомість, instead of doing
 - ✗ *I didn't buy the red dress. I bought the blue one instead of.* → ✓ *I didn't buy the red dress. I bought the blue one **instead**.*
 - ✗ *Can I have juice instead coffee?* → ✓ *Can I have juice **instead of** coffee?*
 - ✗ *My brother came to the party instead of I.* → ✓ *My brother came to the party instead of **me**.*
+- ✗ *Instead of he helped me, he just stood and watched.* → ✓ *Instead of **helping** me, he just stood and watched.*
+- ✗ *We stayed at home instead to go out.* → ✓ *We stayed at home **instead of going** out.*

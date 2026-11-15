@@ -50,7 +50,7 @@
     "Besides"
    ],
    "answer": 0,
-   "why": "*First of all* — «насамперед, спершу». *Finally of all* — «насамкінець»; *Moreover of all* і *Besides of all* — неграматично."
+   "why": "*First of all* — «насамперед, спершу»: сталий вираз для першого пункту. Після *Finally*, *Moreover* і *Besides* слова *of all* не стоять — таких виразів немає."
   },
   {
    "id": "discourse-markers-5",
@@ -102,7 +102,7 @@
     "and"
    ],
    "answer": 0,
-   "why": "*furthermore* — формальніше за *also, plus, and*."
+   "why": "*furthermore* — слово формального письма (есе, звіт). *also* — нейтральне, *plus* — розмовне, *and* — звичайний сполучник."
   },
   {
    "id": "discourse-markers-9",
@@ -140,7 +140,7 @@
    "answer": [
     "For"
    ],
-   "why": "*For instance* = *For example* — наприклад."
+   "why": "*For instance* = *for example* — «наприклад»: далі йде приклад до сказаного. Прийменник тут лише *for*."
   },
   {
    "id": "discourse-markers-12",
@@ -149,7 +149,7 @@
    "answer": [
     "In"
    ],
-   "why": "*In addition* — «крім того»: додаємо ще одну перевагу."
+   "why": "*In addition* — «крім того»: додаємо ще одну перевагу курсу. Після виразу — кома; перед іменником було б *in addition to*."
   },
   {
    "id": "discourse-markers-13",
@@ -158,7 +158,7 @@
    "answer": [
     "To"
    ],
-   "why": "*To sum up* — «підсумовуючи»."
+   "why": "*To sum up* — «підсумовуючи»: сталий вираз з інфінітивом на початку останнього абзацу чи виступу."
   },
   {
    "id": "discourse-markers-14",
@@ -173,7 +173,7 @@
     "Hence",
     "As a consequence"
    ],
-   "why": "Наслідок — *Consequently / As a result / Therefore…*"
+   "why": "Не тренувалася — тому програла: потрібне слово наслідку на початку нового речення — *Consequently*, *As a result*, *Therefore*. Розмовне *So* теж можливе."
   },
   {
    "id": "discourse-markers-15",
@@ -243,7 +243,7 @@
     "However, the price is too high",
     "The price however is too high"
    ],
-   "why": "*However* — на початку з комою або в середині.",
+   "why": "*However* стоїть на початку речення (після нього кома) або в середині між комами: *The price, however, is too high.* Воно не з'єднує два речення, як *but*.",
    "hint": "Однак ціна надто висока."
   },
   {
@@ -264,7 +264,7 @@
     "Many people for example work from home",
     "Many people work from home for example"
    ],
-   "why": "*For example* — на початку, в середині чи в кінці.",
+   "why": "*For example* рухливе: на початку речення, після підмета або в кінці — щоразу відокремлене комами.",
    "hint": "Наприклад, багато людей працюють з дому."
   },
   {
@@ -283,7 +283,7 @@
     "In conclusion the plan is too risky",
     "In conclusion, the plan is too risky"
    ],
-   "why": "*In conclusion* — підсумок наприкінці.",
+   "why": "*In conclusion* — «на закінчення»: починає підсумкове речення, після нього кома.",
    "hint": "Отже, план надто ризикований."
   },
   {
@@ -302,7 +302,7 @@
   {
    "id": "discourse-markers-23",
    "type": "choice",
-   "q": "This information is no longer ___.",
+   "q": "This information is no longer ___. (актуальна)",
    "options": [
     "actual",
     "relevant",
@@ -310,7 +310,7 @@
     "factual"
    ],
    "answer": 1,
-   "why": "«Актуальний» — *relevant*. *actual* означає «справжній, фактичний»."
+   "why": "«Актуальний» — *relevant* (або *up to date*). *actual* — «справжній, фактичний» — хибний друг перекладача; *actually* — прислівник «насправді»; *factual* — «заснований на фактах», а не «актуальний»."
   },
   {
    "id": "discourse-markers-24",
@@ -320,7 +320,172 @@
     "Actually",
     "In fact"
    ],
-   "why": "*Actually* — «насправді», уточнення чи заперечення (*In fact* — те саме)."
+   "why": "*Actually* — «насправді»: ввічливо виправляємо співрозмовника (*In fact* — те саме). Це не «актуально»: «зараз» — *currently*."
+  },
+  {
+   "id": "discourse-markers-25",
+   "type": "choice",
+   "q": "The north of the country is very dry. ___, the south has heavy rain all year.",
+   "options": [
+    "On the contrary",
+    "For instance",
+    "In contrast",
+    "As a result"
+   ],
+   "answer": 2,
+   "why": "Порівнюємо два різні регіони — *In contrast* («натомість»). *On the contrary* заперечує попереднє твердження, а тут обидва факти правдиві; *For instance* вводить приклад; *As a result* — наслідок, але дощі на півдні не випливають із посухи на півночі."
+  },
+  {
+   "id": "discourse-markers-26",
+   "type": "choice",
+   "q": "\"You must be exhausted after the flight.\" — \"___, I feel great.\"",
+   "options": [
+    "On the other hand",
+    "In contrast",
+    "Moreover",
+    "On the contrary"
+   ],
+   "answer": 3,
+   "why": "Заперечуємо слова співрозмовника: «навпаки» — *On the contrary*. *On the other hand* зважує інший бік тієї самої справи, не відкидаючи першого; *In contrast* порівнює два різні предмети; *Moreover* додає довід."
+  },
+  {
+   "id": "discourse-markers-27",
+   "type": "choice",
+   "q": "Which sentence is punctuated correctly?",
+   "options": [
+    "The tickets were expensive, however we bought them.",
+    "The tickets were expensive. However, we bought them.",
+    "The tickets were expensive however, we bought them.",
+    "The tickets were expensive, however, we bought them."
+   ],
+   "answer": 1,
+   "why": "*However* не сполучник: воно починає нове речення, і після нього стоїть кома. Сама кома (чи дві коми) між двома повними реченнями — помилка *comma splice*; через кому їх з'єднує *but*."
+  },
+  {
+   "id": "discourse-markers-28",
+   "type": "choice",
+   "q": "___ I didn't like the job, but after a month I started to enjoy it.",
+   "options": [
+    "Firstly",
+    "First of all",
+    "At first",
+    "At last"
+   ],
+   "answer": 2,
+   "why": "«Спочатку (а потім стало інакше)» — *At first*: далі йде *but after a month*. *Firstly* і *First of all* відкривають перелік пунктів; *At last* — «нарешті» після довгого чекання."
+  },
+  {
+   "id": "discourse-markers-29",
+   "type": "fill",
+   "q": "She plays the piano. She ___ sings in a choir.",
+   "answer": [
+    "also"
+   ],
+   "why": "«Також» перед основним дієсловом — *also*: *She also sings.* *too* і *as well* стоять лише в кінці речення.",
+   "hint": "(теж — одне слово перед дієсловом)"
+  },
+  {
+   "id": "discourse-markers-30",
+   "type": "fill",
+   "q": "The forecast was terrible, but we decided to go camping after ___.",
+   "answer": [
+    "all"
+   ],
+   "why": "*after all* — «зрештою, все-таки», усупереч очікуванню. Це сталий вираз, а не «після всього».",
+   "hint": "(все-таки)"
+  },
+  {
+   "id": "discourse-markers-31",
+   "type": "fill",
+   "q": "Speaking ___ holidays, have you booked your flight yet?",
+   "answer": [
+    "of",
+    "about"
+   ],
+   "why": "*Speaking of* + іменник — переходимо до теми, яку підказало щойно сказане («до речі про…»). *Speaking about* теж уживають."
+  },
+  {
+   "id": "discourse-markers-32",
+   "type": "fill",
+   "q": "He's a good player. In ___, he's the best in the team.",
+   "answer": [
+    "fact"
+   ],
+   "why": "*In fact* підсилює сказане: «навіть більше — найкращий». Близьке за змістом *actually* складається з одного слова без *in*.",
+   "hint": "(навіть більше)"
+  },
+  {
+   "id": "discourse-markers-33",
+   "type": "fill",
+   "q": "As ___ the cost, we can talk about it tomorrow.",
+   "answer": [
+    "for",
+    "to",
+    "regards"
+   ],
+   "why": "*As for* + іменник — «а щодо…»: переходимо до нового пункту. Формальніші варіанти — *as to* й *as regards*.",
+   "hint": "(що ж до)"
+  },
+  {
+   "id": "discourse-markers-34",
+   "type": "order",
+   "words": [
+    "In",
+    "my",
+    "opinion",
+    "the",
+    "film",
+    "is",
+    "too",
+    "long"
+   ],
+   "answer": [
+    "In my opinion the film is too long",
+    "In my opinion, the film is too long",
+    "The film is too long in my opinion",
+    "The film in my opinion is too long"
+   ],
+   "why": "Власну думку вводить *In my opinion* — на початку з комою, рідше в середині чи в кінці. *According to me* не кажуть.",
+   "hint": "На мою думку, фільм задовгий."
+  },
+  {
+   "id": "discourse-markers-35",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "also",
+    "a",
+    "very",
+    "good",
+    "cook"
+   ],
+   "answer": [
+    "He is also a very good cook"
+   ],
+   "why": "*also* стоїть після дієслова *be*: *He is also…* З іншими дієсловами — перед ними: *He also cooks.*",
+   "hint": "Він ще й дуже добре готує."
+  },
+  {
+   "id": "discourse-markers-36",
+   "type": "order",
+   "words": [
+    "By",
+    "the",
+    "way",
+    "have",
+    "you",
+    "seen",
+    "my",
+    "keys"
+   ],
+   "answer": [
+    "By the way have you seen my keys",
+    "By the way, have you seen my keys",
+    "Have you seen my keys by the way"
+   ],
+   "why": "*By the way* — «до речі»: вводить нову тему, зазвичай на початку з комою, у розмові також у кінці.",
+   "hint": "До речі, ти не бачив моїх ключів?"
   }
  ]
 }

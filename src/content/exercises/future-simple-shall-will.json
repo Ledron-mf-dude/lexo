@@ -291,7 +291,189 @@
    "answer": [
     "able"
    ],
-   "why": "Майбутнє від *can* — *will be able to*."
+   "why": "Майбутнє від *can* — *will be able to*.",
+   "hint": "(can у майбутньому)"
+  },
+  {
+   "id": "future-simple-shall-will-24",
+   "type": "choice",
+   "q": "\"Will you be at home tonight?\" — \"Yes, I ___.\"",
+   "options": [
+    "'ll",
+    "will",
+    "do",
+    "am"
+   ],
+   "answer": 1,
+   "why": "Коротка відповідь повторює *will* з питання, і у ствердженні його не скорочують: *Yes, I will.* (не *Yes, I'll*)."
+  },
+  {
+   "id": "future-simple-shall-will-25",
+   "type": "choice",
+   "q": "I ___ go to the party. I'm too tired.",
+   "options": [
+    "don't will",
+    "willn't",
+    "won't",
+    "not will"
+   ],
+   "answer": 2,
+   "why": "Заперечення від *will* — *will not*, скорочено *won't*: *I won't go to the party.* *will* не потребує *do*, а форми *willn't* не існує."
+  },
+  {
+   "id": "future-simple-shall-will-26",
+   "type": "fill",
+   "q": "She ___ be very happy when she hears the news.",
+   "answer": [
+    "will",
+    "'ll"
+   ],
+   "why": "Прогноз про майбутнє — *will* + початкова форма: *She will be very happy.* У частині з *when* — теперішній час (*hears*), а *will* стоїть у головній."
+  },
+  {
+   "id": "future-simple-shall-will-27",
+   "type": "choice",
+   "q": "He will ___ us tomorrow.",
+   "options": [
+    "calls",
+    "to call",
+    "calling",
+    "call"
+   ],
+   "answer": 3,
+   "why": "Після *will* — початкова форма без *to* і без *-s*: *He will call us tomorrow.* *will* однакове для всіх осіб, тому й дієслово після нього не змінюється."
+  },
+  {
+   "id": "future-simple-shall-will-28",
+   "type": "choice",
+   "q": "We'll ___ get up early tomorrow. The train leaves at six.",
+   "options": [
+    "must",
+    "have to",
+    "having to",
+    "must to"
+   ],
+   "answer": 1,
+   "why": "Два модальні дієслова поспіль не стоять, тому «мусити» в майбутньому — *will have to*: *We'll have to get up early.* *will must* — помилка."
+  },
+  {
+   "id": "future-simple-shall-will-29",
+   "type": "fill",
+   "q": "___ we order a pizza tonight?",
+   "answer": [
+    "Shall"
+   ],
+   "why": "Пропозиція зробити щось разом — *Shall we…?*: *Shall we order a pizza tonight?* *Will we…?* було б питанням-прогнозом, а не пропозицією.",
+   "hint": "Пропозиція (shall / will)"
+  },
+  {
+   "id": "future-simple-shall-will-30",
+   "type": "choice",
+   "q": "I don't think it ___ tomorrow.",
+   "options": [
+    "will rain",
+    "won't rain",
+    "rain",
+    "to rain"
+   ],
+   "answer": 0,
+   "why": "Заперечення вже є в *I don't think*, тому далі ствердне *will*: *I don't think it will rain.* *won't* дало б подвійне заперечення."
+  },
+  {
+   "id": "future-simple-shall-will-31",
+   "type": "order",
+   "words": [
+    "Will",
+    "you",
+    "help",
+    "me",
+    "with",
+    "my",
+    "homework"
+   ],
+   "answer": [
+    "Will you help me with my homework"
+   ],
+   "why": "Прохання до іншої людини — *Will you…?*: *Will you help me with my homework?* Порядок: *Will* + підмет + початкова форма.",
+   "hint": "Допоможеш мені з домашнім завданням?"
+  },
+  {
+   "id": "future-simple-shall-will-32",
+   "type": "order",
+   "words": [
+    "I",
+    "do",
+    "not",
+    "think",
+    "he",
+    "will",
+    "come"
+   ],
+   "answer": [
+    "I do not think he will come"
+   ],
+   "why": "Заперечення природніше ставити при *think*: *I do not think he will come* (а не *I think he will not come*).",
+   "hint": "Не думаю, що він прийде."
+  },
+  {
+   "id": "future-simple-shall-will-33",
+   "type": "choice",
+   "q": "\"These bags are so heavy.\" — \"Wait, I ___ you.\"",
+   "options": [
+    "help",
+    "am helping",
+    "'ll help",
+    "helped"
+   ],
+   "answer": 2,
+   "why": "Пропозиція допомогти, що виникла цієї миті, — *will*: *I'll help you.* Present Simple (*I help*) для такого рішення не вживається."
+  },
+  {
+   "id": "future-simple-shall-will-34",
+   "type": "fill",
+   "q": "Robots ___ (do) most of the housework in the future, I think.",
+   "answer": [
+    "will do",
+    "'ll do",
+    "are going to do"
+   ],
+   "why": "Прогноз-думка (*I think*, *in the future*) — зазвичай *will*: *Robots will do most of the housework.* *are going to do* теж можливе."
+  },
+  {
+   "id": "future-simple-shall-will-35",
+   "type": "choice",
+   "q": "My daughter ___ eat vegetables. I've tried everything!",
+   "options": [
+    "won't",
+    "doesn't will",
+    "shan't to",
+    "not will"
+   ],
+   "answer": 0,
+   "why": "*won't* передає відмову: *My daughter won't eat vegetables* — «нізащо не хоче їсти». *will* не поєднується з *do*, а після *shan't* не буває *to*."
+  },
+  {
+   "id": "future-simple-shall-will-36",
+   "type": "fill",
+   "q": "\"Will they come?\" — \"No, they ___.\"",
+   "answer": [
+    "won't",
+    "will not"
+   ],
+   "why": "Коротка заперечна відповідь повторює *will*: *No, they won't.*"
+  },
+  {
+   "id": "future-simple-shall-will-37",
+   "type": "choice",
+   "q": "'Won't' is the short form of:",
+   "options": [
+    "want not",
+    "would not",
+    "was not",
+    "will not"
+   ],
+   "answer": 3,
+   "why": "*won't* = *will not*. На слух його легко сплутати з *want* (хотіти), але це різні слова: *I won't go* — «я не піду», *I want to go* — «я хочу піти». *would not* скорочується до *wouldn't*."
   }
  ]
 }

@@ -101,7 +101,13 @@ Continuous робить прохання чи намір обережнішим:
 
 З дієсловами фізичного стану підходять обидва часи без різниці: *My back **hurts** / **is hurting**.*, *How **do** you **feel** / **are** you **feeling**?*
 
+Continuous також показує, що стан **змінюється** або щойно виник: *I'**m liking** this city more and more.* / *She'**s understanding** the grammar better now.* Це розмовний стиль, і слова *more and more, now, these days* тут майже обов'язкові.
+
 Рекламне *I'm loving it* — свідоме порушення правила, у звичайному мовленні краще *I love it*.
+
+## Present Simple для розкладу, Continuous для домовленості
+
+На C1 варто відчувати різницю в майбутньому значенні: Present Simple — це **чужий розклад** (*The conference **starts** on Monday*), Present Continuous — **особиста домовленість** (*I'**m meeting** the organisers on Sunday*). Про себе Present Simple звучить як пункт програми: *I **fly** to Warsaw at six, then I **have** two meetings.* Основи — у «Майбутнє: Present Continuous, be going to, Present Simple, Future Simple».
 
 ## Хроніки, підписи, ремарки
 
@@ -121,6 +127,7 @@ Present Simple робить минулі події «живими» в стис
 3. Інструкції, рецепти, коментар — Present Simple.
 4. Роздратування, тенденції, м'які прохання — Present Continuous: *always complaining*, *more people are…*, *I'm hoping…*
 5. *I hear / I gather / I see* — «мені стало відомо».
+6. Дієслово стану в Continuous — лише якщо це дія, тимчасова поведінка або зміна: *I'm thinking of…*, *He's being rude*, *I'm liking it more and more*.
 
 ## Пастки перекладу
 

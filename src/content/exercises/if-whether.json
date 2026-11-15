@@ -120,7 +120,8 @@
    "answer": [
     "if"
    ],
-   "why": "Умова «якщо» — тільки *if*."
+   "why": "Умова «якщо» — тільки *if*.",
+   "hint": "(якщо)"
   },
   {
    "id": "if-whether-11",
@@ -150,6 +151,104 @@
     "Do you know if the museum is open on Mondays"
    ],
    "why": "Непряме питання: *if* (або *whether*) і прямий порядок слів *the museum is open*."
+  },
+  {
+   "id": "if-whether-13",
+   "type": "choice",
+   "q": "It all depends on ___ we can get tickets.",
+   "options": [
+    "if",
+    "whether",
+    "that",
+    "unless"
+   ],
+   "answer": 1,
+   "why": "Після прийменника (*depends on*) — тільки *whether*. *on if* — помилка; *on that* + речення не вживають; *unless* — «якщо не»."
+  },
+  {
+   "id": "if-whether-14",
+   "type": "choice",
+   "q": "I'll lend you my bike ___ you promise to bring it back tomorrow.",
+   "options": [
+    "whether",
+    "that",
+    "if",
+    "either"
+   ],
+   "answer": 2,
+   "why": "Умова «якщо» — тільки *if*. *whether* означає «чи» й умову не вводить; *that* і *either* тут неграматичні."
+  },
+  {
+   "id": "if-whether-15",
+   "type": "choice",
+   "q": "Nobody told me ___.",
+   "options": [
+    "whether is the pool open",
+    "if is the pool open",
+    "is the pool open or not",
+    "whether the pool is open"
+   ],
+   "answer": 3,
+   "why": "Після *whether / if* — прямий порядок слів: *whether the pool is open*. Порядок *is the pool open* — лише в прямому питанні."
+  },
+  {
+   "id": "if-whether-16",
+   "type": "fill",
+   "q": "___ we win or lose, we'll celebrate tonight.",
+   "answer": [
+    "Whether"
+   ],
+   "why": "«Незалежно від того, чи» з двома варіантами — *Whether … or …*. *If* означало б умову."
+  },
+  {
+   "id": "if-whether-17",
+   "type": "fill",
+   "q": "He asked me ___ I wanted tea or coffee.",
+   "answer": [
+    "if",
+    "whether"
+   ],
+   "why": "Непряме питання після *asked* — *if* або *whether*, обидва правильні."
+  },
+  {
+   "id": "if-whether-18",
+   "type": "order",
+   "words": [
+    "I'm",
+    "not",
+    "sure",
+    "whether",
+    "to",
+    "tell",
+    "her",
+    "the",
+    "truth"
+   ],
+   "answer": [
+    "I'm not sure whether to tell her the truth"
+   ],
+   "why": "Перед *to*-інфінітивом — тільки *whether*: *whether to tell*."
+  },
+  {
+   "id": "if-whether-19",
+   "type": "order",
+   "words": [
+    "We'll",
+    "go",
+    "camping",
+    "whether",
+    "it",
+    "rains",
+    "or",
+    "not"
+   ],
+   "answer": [
+    "We'll go camping whether it rains or not",
+    "We'll go camping whether or not it rains",
+    "Whether it rains or not we'll go camping",
+    "Whether or not it rains we'll go camping"
+   ],
+   "why": "«Незалежно від того, чи» — *whether … or not* або *whether or not …*; ця частина може стояти й на початку."
   }
  ]
 }

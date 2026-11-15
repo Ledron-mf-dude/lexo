@@ -131,7 +131,8 @@
    "answer": [
     "mustn't",
     "must not",
-    "can't"
+    "can't",
+    "cannot"
    ],
    "why": "Заборона — *mustn't* або *can't*: *You mustn't park here.*"
   },
@@ -336,6 +337,204 @@
     "not"
    ],
    "why": "Заперечення *had better* — *had better not* + дієслово: *You'd better not be late.*"
+  },
+  {
+   "id": "modals-obligation-28",
+   "type": "choice",
+   "q": "When we were children, we ___ to watch TV after nine.",
+   "options": [
+    "couldn't",
+    "didn't let",
+    "mustn't",
+    "weren't allowed"
+   ],
+   "answer": 3,
+   "why": "Після пропуску стоїть *to*, тож потрібне *weren't allowed to*: «нам не дозволяли». Після *couldn't* і *mustn't* частки *to* немає (а *mustn't* ще й не про минуле); *didn't let* потребує додатка: *didn't let us watch*."
+  },
+  {
+   "id": "modals-obligation-29",
+   "type": "choice",
+   "q": "All candidates ___ report to the main desk by 8.30. (офіційне розпорядження)",
+   "options": [
+    "are to",
+    "are let to",
+    "had better to",
+    "ought"
+   ],
+   "answer": 0,
+   "why": "*be to* + дієслово — офіційний наказ чи розпорядження: *All candidates are to report to the main desk.* *are let to* — такого пасиву немає; *had better to* — зайве *to*; після *ought* бракує *to*."
+  },
+  {
+   "id": "modals-obligation-30",
+   "type": "choice",
+   "q": "My parents never let me ___ out late when I was a teenager.",
+   "options": [
+    "to stay",
+    "stay",
+    "staying",
+    "stayed"
+   ],
+   "answer": 1,
+   "why": "Після *let* + особа — дієслово без *to*: *let me stay out late*. З *to* вживають *allow*: *allowed me to stay*."
+  },
+  {
+   "id": "modals-obligation-31",
+   "type": "choice",
+   "q": "I hate ___ get up at five for the early shift.",
+   "options": [
+    "must",
+    "to must",
+    "having to",
+    "have"
+   ],
+   "answer": 2,
+   "why": "Після *hate* потрібна форма з *-ing*, а в *must* її немає, тому *having to*: *I hate having to get up at five.*"
+  },
+  {
+   "id": "modals-obligation-32",
+   "type": "choice",
+   "q": "Drivers ___ to carry their licence at all times. It is the law.",
+   "options": [
+    "must",
+    "had better",
+    "should",
+    "are required"
+   ],
+   "answer": 3,
+   "why": "Після пропуску стоїть *to*: вимога закону — *are required to carry*. Після *must, should, had better* частки *to* немає."
+  },
+  {
+   "id": "modals-obligation-33",
+   "type": "choice",
+   "q": "The match was cancelled, so we ___ to give everyone their money back.",
+   "options": [
+    "were obliged",
+    "should",
+    "must",
+    "had better"
+   ],
+   "answer": 0,
+   "why": "Обставини змусили (минуле) — *were obliged to*: «ми були змушені повернути гроші». Решта варіантів не вживається з *to*, і *must* не має минулої форми."
+  },
+  {
+   "id": "modals-obligation-34",
+   "type": "choice",
+   "q": "Yesterday the teacher was in a good mood, and we ___ go home an hour early.",
+   "options": [
+    "could",
+    "were allowed to",
+    "might",
+    "were let to"
+   ],
+   "answer": 1,
+   "why": "Один конкретний випадок дозволу в минулому — *were allowed to*. *could* у ствердженні означає лише загальний дозвіл («нам зазвичай можна було»); *were let to* — неможливий пасив; *might* про дозвіл у минулому не вживають."
+  },
+  {
+   "id": "modals-obligation-35",
+   "type": "choice",
+   "q": "You ___ bring a towel. The hotel provides them.",
+   "options": [
+    "mustn't",
+    "can't",
+    "needn't",
+    "aren't allowed to"
+   ],
+   "answer": 2,
+   "why": "Немає потреби — *needn't* (= *don't need to*): рушники дає готель. *mustn't, can't, aren't allowed to* означали б заборону привозити рушник."
+  },
+  {
+   "id": "modals-obligation-36",
+   "type": "fill",
+   "q": "You will not be ___ (allow) to enter without a ticket.",
+   "answer": [
+    "allowed"
+   ],
+   "why": "Дозвіл у майбутньому — *will be allowed to*: *You will not be allowed to enter.* У *can / may* майбутньої форми немає."
+  },
+  {
+   "id": "modals-obligation-37",
+   "type": "fill",
+   "q": "We may ___ to postpone the meeting if the manager is ill. (must)",
+   "answer": [
+    "have"
+   ],
+   "why": "Після *may* модальне *must* неможливе — беремо *have to*: *We may have to postpone the meeting.*"
+  },
+  {
+   "id": "modals-obligation-38",
+   "type": "fill",
+   "q": "I have ___ (have to) cancel two trips this year because of work.",
+   "answer": [
+    "had to"
+   ],
+   "why": "Present Perfect від *have to* — *have had to*: *I have had to cancel two trips.* У *must* такої форми немає."
+  },
+  {
+   "id": "modals-obligation-39",
+   "type": "fill",
+   "q": "She ___ (not / need) to buy a ticket — children under six travel free.",
+   "answer": [
+    "doesn't need",
+    "does not need"
+   ],
+   "why": "*need to* як звичайне дієслово: заперечення через *doesn't*: *She doesn't need to buy a ticket.*"
+  },
+  {
+   "id": "modals-obligation-40",
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "not",
+    "allowed",
+    "to",
+    "take",
+    "photos"
+   ],
+   "answer": [
+    "We were not allowed to take photos"
+   ],
+   "why": "Заборона в минулому — *were not allowed to*: *We were not allowed to take photos.*",
+   "hint": "Нам не дозволили фотографувати."
+  },
+  {
+   "id": "modals-obligation-41",
+   "type": "order",
+   "words": [
+    "You",
+    "are",
+    "to",
+    "wait",
+    "here",
+    "until",
+    "I",
+    "return"
+   ],
+   "answer": [
+    "You are to wait here until I return",
+    "Until I return you are to wait here"
+   ],
+   "why": "*be to* — офіційне розпорядження: *You are to wait here until I return.*",
+   "hint": "Чекайте тут, доки я не повернуся (наказ)."
+  },
+  {
+   "id": "modals-obligation-42",
+   "type": "order",
+   "words": [
+    "My",
+    "boss",
+    "let",
+    "me",
+    "leave",
+    "early",
+    "yesterday"
+   ],
+   "answer": [
+    "My boss let me leave early yesterday",
+    "Yesterday my boss let me leave early"
+   ],
+   "why": "*let* + особа + дієслово без *to*: *My boss let me leave early.*",
+   "hint": "Учора начальник відпустив мене раніше."
   }
  ]
 }

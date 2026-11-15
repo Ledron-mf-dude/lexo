@@ -2,6 +2,7 @@
 title: Підрядні часу про майбутнє: when, as soon as, before, until
 category: Умовні речення та побажання
 levels: [A2, B1, B1+]
+aliases: [Future time clauses, Підрядні часу, When I do]
 tags: [future time clauses, when, as soon as, before, after, until, by the time, once, when I do, when I have done, підрядні часу, майбутнє]
 ---
 
@@ -25,13 +26,13 @@ tags: [future time clauses, when, as soon as, before, after, until, by the time,
 `Present Perfect` показує, що дія у підрядній **завершиться раніше** за дію в головній:
 
 - *I'll go out **after I've done** my homework.*
-- ***Once** you'**ve read** the book, tell me what you think.*
+- ***Once** **you've read** the book, tell me what you think.*
 
 Часто обидві форми взаємозамінні: *as soon as I **get** / **have got** home*.
 
 ## While
 
-З тривалою дією — Present Continuous: ***While** you'**re sleeping**, I'll cook dinner.*
+З тривалою дією — Present Continuous: ***While** **you're sleeping**, I'll cook dinner.*
 
 ## If чи when?
 
@@ -42,18 +43,36 @@ tags: [future time clauses, when, as soon as, before, after, until, by the time,
 
 ## Порівняння з First conditional
 
-Після `if` — теж Present Simple: *If it **rains**, we **will stay** home.* Див. «Умовні речення».
+Після `if` — теж Present Simple: *If it **rains**, we **will stay** home.* Див. «Умовні речення» і «Zero і First Conditional: реальні умови».
+
+## Що стоїть у головній частині
+
+Не лише *will*. Головна частина може мати будь-яку форму про майбутнє:
+
+| Головна частина | Приклад |
+| --- | --- |
+| *will* | **I'll text** you when I land. |
+| наказовий спосіб | **Call** me as soon as you get the results. |
+| *be going to* | **I'm going to tidy** up before the guests arrive. |
+| модальне дієслово | You **can go** out after you finish your homework. |
+| Future Perfect | **We'll have left** by the time you wake up. |
+
+Кома — як в умовних реченнях: коли підрядна частина стоїть першою, після неї кома (*When I land, I'll text you*); коли другою — коми немає.
+
+## Before / after + -ing
+
+Якщо підмет в обох частинах той самий, після *before* і *after* можна поставити *-ing* замість цілого речення: ***Before leaving**, switch off the lights.* = *Before you leave…* / ***After finishing** school, she's going to travel.* Після *when, as soon as, until, by the time* потрібне повне речення.
 
 ## Ще сполучники часу
 
 | Сполучник | Значення | Приклад |
 | --- | --- | --- |
-| **by the time** | до того моменту, як (не пізніше) | **By the time** you **get** home, I'**ll have cooked** dinner. |
+| **by the time** | до того моменту, як (не пізніше) | **By the time** you **get** home, **I'll have cooked** dinner. |
 | **until / till** | аж до (дія триває до моменту) | I'll wait **until** you **are** ready. |
 | **not … until** | не раніше ніж | I **won't** sign anything **until** I **have talked** to a lawyer. |
 | **the moment (that)** = **as soon as** | щойно, тієї ж миті | Call me **the moment** you **land**. |
-| **once** | як тільки, після того як | **Once** you**'ve tried** it, you'll love it. |
-| **while / as** | поки, у той час як | **While** you**'re** out, I'll clean the flat. |
+| **once** | як тільки, після того як | **Once** **you've tried** it, you'll love it. |
+| **while / as** | поки, у той час як | **While** **you're** out, I'll clean the flat. |
 
 `By` і `until` бувають і прийменниками: *Finish it **by** Friday* (дедлайн) — *Stay **until** Friday* (тривалість). Див. «Прийменники часу: at, in, on, by, until, before, after».
 
@@ -99,3 +118,4 @@ tags: [future time clauses, when, as soon as, before, after, until, by the time,
 - ✗ *Don't leave until I will come.* → ✓ *Don't leave until I **come**.*
 - ✗ *By the time you will arrive, we'll have finished.* → ✓ *By the time you **arrive**, we'll have finished.*
 - ✗ *She had no sooner left when the phone rang.* → ✓ *She had no sooner left **than** the phone rang.*
+- ✗ *I had hardly sat down than the phone rang.* → ✓ *I had hardly sat down **when** the phone rang.*

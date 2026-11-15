@@ -1,0 +1,460 @@
+{
+ "questions": [
+  {
+   "id": "punctuation-1",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "I think, that she is right.",
+    "I think that she is right.",
+    "I think that, she is right.",
+    "I, think that she is right."
+   ],
+   "answer": 1,
+   "why": "Перед *that* («що») в англійській коми немає: *I think that she is right.* Кома в *I think, that…* — калька з української («Я думаю, що…»). Після *that* і між підметом та дієсловом кому теж не ставлять."
+  },
+  {
+   "id": "punctuation-2",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "When, I got home I made some tea.",
+    "When I got home I, made some tea.",
+    "When I got, home I made some tea.",
+    "When I got home, I made some tea."
+   ],
+   "answer": 3,
+   "why": "Підрядне речення стоїть на початку, тому після нього — кома: *When I got home, I made some tea.* Кома стоїть на межі двох частин, а не після сполучника *when* і не всередині частини."
+  },
+  {
+   "id": "punctuation-3",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "Mr Bondar, who lives next door, is a doctor.",
+    "Mr Bondar who lives next door, is a doctor.",
+    "Mr Bondar, who lives next door is a doctor.",
+    "Mr Bondar who, lives next door, is a doctor."
+   ],
+   "answer": 0,
+   "why": "Ми вже знаємо, хто такий *Mr Bondar*, тож *who lives next door* — додаткова інформація (non-defining). Її виділяють комами **з обох боків**. Одна кома замість двох — помилка, бо вона розриває підмет і дієслово."
+  },
+  {
+   "id": "punctuation-4",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "The man, who lives next door is a doctor.",
+    "The man who lives next door, is a doctor.",
+    "The man who lives next door is a doctor.",
+    "The man who, lives next door is a doctor."
+   ],
+   "answer": 2,
+   "why": "Без *who lives next door* незрозуміло, про якого чоловіка мова, — це defining clause, її комами не виділяють. Одна кома після *man* або перед *is* розриває речення, а після *who* кома неможлива."
+  },
+  {
+   "id": "punctuation-5",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "It was late, we took a taxi.",
+    "It was late, so we took a taxi.",
+    "It was late so, we took a taxi.",
+    "It was, late so we took a taxi."
+   ],
+   "answer": 1,
+   "why": "Два повні речення не можна з'єднати самою комою (comma splice). Потрібні кома + сполучник: *It was late, so we took a taxi.* Кома стоїть перед *so*, а не після нього."
+  },
+  {
+   "id": "punctuation-6",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "The hotel was cheap, however it was very clean.",
+    "The hotel was cheap however, it was very clean.",
+    "The hotel was cheap; however it, was very clean.",
+    "The hotel was cheap; however, it was very clean."
+   ],
+   "answer": 3,
+   "why": "*however* — прислівник, а не сполучник. Між двома реченнями перед ним ставлять крапку з комою (або крапку), а після нього — кому: *…cheap; however, it was…* Сама кома перед *however* — comma splice."
+  },
+  {
+   "id": "punctuation-7",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "The childrens' toys are everywhere.",
+    "The childrens toys are everywhere.",
+    "The children's toys are everywhere.",
+    "The children toys' are everywhere."
+   ],
+   "answer": 2,
+   "why": "*children* — множина без *-s*, тому належність утворюємо через *'s*: *the children's toys*. Форма *childrens'* неможлива, бо слова *childrens* немає; без апострофа належність не позначено."
+  },
+  {
+   "id": "punctuation-8",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "We sell apples and pears.",
+    "We sell apple's and pear's.",
+    "We sell apples' and pears'.",
+    "We sell apple's and pears."
+   ],
+   "answer": 0,
+   "why": "У звичайній множині апострофа немає: *apples, pears*. Апостроф потрібен лише для скорочення (*it's*) і належності (*Anna's*), а тут нічого нікому не належить."
+  },
+  {
+   "id": "punctuation-9",
+   "type": "choice",
+   "q": "Both my ___ names begin with M.",
+   "options": [
+    "parent's",
+    "parents",
+    "parents'",
+    "parents's"
+   ],
+   "answer": 2,
+   "why": "*Both* показує, що батьків двоє. Множина на *-s* + належність = апостроф **після** *s*: *my parents' names*. *parent's* — належність одного з батьків; *parents* без апострофа — просто множина; *parents's* не пишуть."
+  },
+  {
+   "id": "punctuation-10",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "I have english lessons on Mondays and Fridays.",
+    "I have English lessons on mondays and fridays.",
+    "I have English Lessons on Mondays and Fridays.",
+    "I have English lessons on Mondays and Fridays."
+   ],
+   "answer": 3,
+   "why": "Мови та дні тижня в англійській пишуть з великої літери: *English*, *Mondays*, *Fridays*. Звичайний іменник *lessons* усередині речення — з малої."
+  },
+  {
+   "id": "punctuation-11",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "You need three things: a passport, a ticket and some cash.",
+    "You need: three things a passport, a ticket and some cash.",
+    "You need three things a passport: a ticket and some cash.",
+    "You: need three things, a passport, a ticket and some cash."
+   ],
+   "answer": 0,
+   "why": "Двокрапка стоїть після повного речення (*You need three things*) і вводить перелік. Після дієслова *need*, після підмета чи всередині переліку двокрапку не ставлять."
+  },
+  {
+   "id": "punctuation-12",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "\"I'm tired\", She said.",
+    "\"I'm tired,\" she said.",
+    "\"I'm tired\" she said.",
+    "«I'm tired», she said."
+   ],
+   "answer": 1,
+   "why": "Після прямої мови кома стоїть **усередині** лапок, а слова автора починаються з малої літери: *\"I'm tired,\" she said.* Без коми не можна; «ялинок» в англійській немає."
+  },
+  {
+   "id": "punctuation-13",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "I wonder, where she lives.",
+    "I wonder where does she live?",
+    "I wonder where she lives.",
+    "I wonder where she lives?"
+   ],
+   "answer": 2,
+   "why": "Це непряме питання: без коми перед *where*, прямий порядок слів (*she lives*) і крапка в кінці, бо все речення — ствердження. Кома — калька з української («Цікаво, де вона живе»)."
+  },
+  {
+   "id": "punctuation-14",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "We stayed in because it was raining.",
+    "We stayed in, because, it was raining.",
+    "We stayed in because, it was raining.",
+    "We stayed, in because it was raining."
+   ],
+   "answer": 0,
+   "why": "Коли підрядне з *because* стоїть після головної частини, кома не потрібна: *We stayed in because it was raining.* Після сполучника *because* кому не ставлять ніколи."
+  },
+  {
+   "id": "punctuation-15",
+   "type": "choice",
+   "q": "Як записати «озеро завдовжки три з половиною кілометри»?",
+   "options": [
+    "The lake is 3,5 km long.",
+    "The lake is 3.5 km long.",
+    "The lake is 3;5 km long.",
+    "The lake is 3:5 km long."
+   ],
+   "answer": 1,
+   "why": "Десяткові дроби в англійській пишуть із **крапкою**: *3.5* (читається *three point five*). Кома в числах відділяє тисячі: *3,500* — три з половиною тисячі."
+  },
+  {
+   "id": "punctuation-16",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "I have a meeting at nine, I can't come earlier.",
+    "I have; a meeting at nine I can't come earlier.",
+    "I have a meeting at nine; because I can't come earlier.",
+    "I have a meeting at nine; I can't come earlier."
+   ],
+   "answer": 3,
+   "why": "Крапка з комою з'єднує два повні, пов'язані за змістом речення без сполучника. Сама кома тут — comma splice. Перед *because* крапку з комою не ставлять, бо частина з *because* не є самостійним реченням."
+  },
+  {
+   "id": "punctuation-17",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "Thanks, for your help Olena.",
+    "Thanks for, your help Olena.",
+    "Thanks for your help, Olena.",
+    "Thanks for your help Olena,"
+   ],
+   "answer": 2,
+   "why": "Звертання відділяють комою: *Thanks for your help, Olena.* Так само на початку: *Olena, thanks for your help.*"
+  },
+  {
+   "id": "punctuation-18",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "My friend and I speak Ukrainian and Spanish.",
+    "My friend and i speak Ukrainian and Spanish.",
+    "My friend and I speak ukrainian and spanish.",
+    "My Friend and I speak Ukrainian and Spanish."
+   ],
+   "answer": 0,
+   "why": "Займенник *I* — завжди з великої літери, як і назви мов: *Ukrainian, Spanish*. Звичайний іменник *friend* усередині речення пишуть з малої."
+  },
+  {
+   "id": "punctuation-19",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "She does'nt know where they're staying.",
+    "She doesn't know where they're staying.",
+    "She doesn't know where their staying.",
+    "She doesnt know where they'r staying."
+   ],
+   "answer": 1,
+   "why": "Апостроф стоїть на місці пропущеної літери: *does not → doesn't* (пропущено *o*), *they are → they're* (пропущено *a*). *their* — присвійний займенник «їхній», а не *they are*."
+  },
+  {
+   "id": "punctuation-20",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "We met last Spring in Paris.",
+    "We met last spring in paris.",
+    "We met Last spring in Paris.",
+    "We met last spring in Paris."
+   ],
+   "answer": 3,
+   "why": "Пори року пишуть з малої літери (*spring*), на відміну від місяців і днів тижня. Назви міст — з великої: *Paris*."
+  },
+  {
+   "id": "punctuation-21",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "Unfortunately the flight, was cancelled.",
+    "Unfortunately the flight was, cancelled.",
+    "Unfortunately, the flight was cancelled.",
+    "Unfortunately; the flight was cancelled."
+   ],
+   "answer": 2,
+   "why": "Після вступного слова, яке стосується всього речення (*Unfortunately, However, In fact*), ставлять кому. Між підметом і дієсловом (*the flight was*) коми не буває, а крапка з комою розділяє лише повні речення."
+  },
+  {
+   "id": "punctuation-22",
+   "type": "choice",
+   "q": "___ turn is it to wash up?",
+   "options": [
+    "Who's",
+    "Whose",
+    "Whos",
+    "Who is"
+   ],
+   "answer": 1,
+   "why": "«Чия черга?» — присвійне *whose*, без апострофа. *Who's* = *who is / who has*: *Who is turn is it* не має змісту. Слова *whos* не існує."
+  },
+  {
+   "id": "punctuation-23",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "The book, that you lent me, was great.",
+    "The book that you lent me, was great.",
+    "The book, that you lent me was great.",
+    "The book that you lent me was great."
+   ],
+   "answer": 3,
+   "why": "Підрядне з *that* завжди уточнює, про яку саме річ мова, тому ком немає зовсім. В українській «книжка, яку ти мені позичив,» виділяють комами — в англійській це помилка."
+  },
+  {
+   "id": "punctuation-24",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "I called him twice, but he didn't answer.",
+    "I called him twice but, he didn't answer.",
+    "I called, him twice but he didn't answer.",
+    "I called him twice; but, he didn't answer."
+   ],
+   "answer": 0,
+   "why": "Два повні речення зі своїми підметами (*I called*, *he didn't answer*) з'єднані сполучником *but* — кома стоїть **перед** ним. Після *but* кому не ставлять."
+  },
+  {
+   "id": "punctuation-25",
+   "type": "fill",
+   "q": "The dog hurt ___ paw.",
+   "answer": [
+    "its"
+   ],
+   "why": "Присвійний займенник *its* («свою, його») пишуть **без** апострофа, як *his* чи *her*. *it's* — це *it is* або *it has*.",
+   "hint": "(it)"
+  },
+  {
+   "id": "punctuation-26",
+   "type": "fill",
+   "q": "___ raining again, so take an umbrella.",
+   "answer": [
+    "It's",
+    "It is"
+   ],
+   "why": "Тут потрібні підмет і дієслово: *It is raining* → *It's raining*. Апостроф заміняє пропущену літеру *i*. *Its* без апострофа — присвійний займенник.",
+   "hint": "(it)"
+  },
+  {
+   "id": "punctuation-27",
+   "type": "fill",
+   "q": "___ keys are these? — They're mine.",
+   "answer": [
+    "Whose"
+   ],
+   "why": "Питаємо «чиї?» — *whose*. *Who's* означає *who is / who has* і сюди не підходить.",
+   "hint": "(who)"
+  },
+  {
+   "id": "punctuation-28",
+   "type": "fill",
+   "q": "___ coming to the party tonight?",
+   "answer": [
+    "Who's",
+    "Who is"
+   ],
+   "why": "*Who is coming* → *Who's coming*. Апостроф показує скорочення. *Whose* — «чий», після нього стояв би іменник.",
+   "hint": "(who)"
+  },
+  {
+   "id": "punctuation-29",
+   "type": "fill",
+   "q": "Is this ___ car? — Yes, they bought it last week.",
+   "answer": [
+    "their"
+   ],
+   "why": "«Їхня машина» — присвійний займенник *their*. *they're* = *they are*, *there* — «там»; вимова в усіх трьох однакова, тому їх плутають на письмі.",
+   "hint": "(they)"
+  },
+  {
+   "id": "punctuation-30",
+   "type": "fill",
+   "q": "That is my ___ bike. I have only one sister.",
+   "answer": [
+    "sister's"
+   ],
+   "why": "Належність в однині — *'s*: *my sister's bike*. Якби сестер було кілька, апостроф стояв би після *s*: *my sisters' bikes*.",
+   "hint": "(sister)"
+  },
+  {
+   "id": "punctuation-31",
+   "type": "fill",
+   "q": "I was exhausted; ___, I finished the report.",
+   "answer": [
+    "however",
+    "nevertheless",
+    "nonetheless"
+   ],
+   "why": "Між двома повними реченнями після крапки з комою стоїть прислівник протиставлення *however* (або формальніші *nevertheless / nonetheless*), а після нього — кома. *but* після крапки з комою і з комою після себе не вживають.",
+   "hint": "(проте)"
+  },
+  {
+   "id": "punctuation-32",
+   "type": "order",
+   "words": [
+    "Whose",
+    "phone",
+    "is",
+    "ringing"
+   ],
+   "answer": [
+    "Whose phone is ringing"
+   ],
+   "why": "«Чий телефон дзвонить?» — *whose* + іменник. *Who's* (*who is*) тут було б помилкою.",
+   "hint": "Чий телефон дзвонить?"
+  },
+  {
+   "id": "punctuation-33",
+   "type": "order",
+   "words": [
+    "The",
+    "hotel",
+    "has",
+    "its",
+    "own",
+    "pool"
+   ],
+   "answer": [
+    "The hotel has its own pool"
+   ],
+   "why": "*its own* — «свій власний»: присвійне *its* без апострофа.",
+   "hint": "Готель має власний басейн."
+  },
+  {
+   "id": "punctuation-34",
+   "type": "order",
+   "words": [
+    "If",
+    "it",
+    "rains",
+    "we",
+    "will",
+    "stay",
+    "at",
+    "home"
+   ],
+   "answer": [
+    "If it rains we will stay at home",
+    "We will stay at home if it rains"
+   ],
+   "why": "Підрядне з *if* може стояти першим або другим. Якщо першим — після нього кома: *If it rains, we will stay at home.* Якщо другим — без коми.",
+   "hint": "Якщо піде дощ, ми залишимося вдома."
+  },
+  {
+   "id": "punctuation-35",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "cold",
+    "so",
+    "we",
+    "stayed",
+    "inside"
+   ],
+   "answer": [
+    "It was cold so we stayed inside"
+   ],
+   "why": "Два повні речення з'єднує сполучник *so*, перед яким ставлять кому: *It was cold, so we stayed inside.* Сама кома без *so* була б помилкою (comma splice).",
+   "hint": "Було холодно, тож ми залишилися всередині."
+  }
+ ]
+}

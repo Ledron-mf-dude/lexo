@@ -1,0 +1,456 @@
+{
+ "questions": [
+  {
+   "id": "zero-first-conditional-1",
+   "type": "choice",
+   "q": "If you ___ water to 100 degrees, it boils.",
+   "options": [
+    "heat",
+    "will heat",
+    "heated",
+    "would heat"
+   ],
+   "answer": 0,
+   "why": "Закон природи — це Zero Conditional: в обох частинах Present Simple, *If you heat water…, it boils*. *will heat* не підходить, бо після *if* майбутній час не вживають; *heated* і *would heat* — форми для уявних ситуацій, а тут реальний факт."
+  },
+  {
+   "id": "zero-first-conditional-2",
+   "type": "choice",
+   "q": "If it rains this afternoon, we ___ the picnic.",
+   "options": [
+    "cancelled",
+    "will cancel",
+    "would cancel",
+    "cancelling"
+   ],
+   "answer": 1,
+   "why": "Конкретна реальна ситуація в майбутньому (*this afternoon*) — First Conditional: *if* + Present Simple, у головній частині *will* + дієслово: *we will cancel*. *would cancel* вимагало б Past Simple після *if* (*If it rained…*) і означало б уявну ситуацію."
+  },
+  {
+   "id": "zero-first-conditional-3",
+   "type": "choice",
+   "q": "If she ___ the 8:15 train, she'll be late for the interview.",
+   "options": [
+    "will miss",
+    "missed",
+    "misses",
+    "miss"
+   ],
+   "answer": 2,
+   "why": "Після *if* у First Conditional стоїть Present Simple, хоча йдеться про майбутнє: *If she misses…* Майбутнє показує лише головна частина (*she'll be late*), тому *will miss* — помилка. *miss* без *-s* не узгоджується з *she*."
+  },
+  {
+   "id": "zero-first-conditional-4",
+   "type": "choice",
+   "q": "I'll make dinner when I ___ home from work.",
+   "options": [
+    "will get",
+    "got",
+    "would get",
+    "get"
+   ],
+   "answer": 3,
+   "why": "Після *when*, як і після *if*, про майбутнє кажуть у Present Simple: *when I get home*. *will get* — калька з українського «коли прийду»; в англійській *will* стоїть лише в головній частині (*I'll make dinner*)."
+  },
+  {
+   "id": "zero-first-conditional-5",
+   "type": "choice",
+   "q": "___ I see Maria at the party, I'll give her your message — but I'm not sure she's coming.",
+   "options": [
+    "When",
+    "If",
+    "Until",
+    "Before"
+   ],
+   "answer": 1,
+   "why": "Мовець не знає, чи побачить Марію (*I'm not sure she's coming*), тому *If*: подія може статися, а може й ні. *When* означало б, що зустріч відбудеться напевно. *Until* і *Before* тут не мають сенсу."
+  },
+  {
+   "id": "zero-first-conditional-6",
+   "type": "choice",
+   "q": "My dog always barks if somebody ___ the doorbell.",
+   "options": [
+    "will ring",
+    "rang",
+    "rings",
+    "would ring"
+   ],
+   "answer": 2,
+   "why": "*always barks* — звичка, тобто Zero Conditional: Present Simple в обох частинах, *if somebody rings*. *will ring* після *if* не вживають, а *rang* і *would ring* не поєднуються з теперішнім *barks*."
+  },
+  {
+   "id": "zero-first-conditional-7",
+   "type": "choice",
+   "q": "If you feel tired, ___ a short break.",
+   "options": [
+    "take",
+    "you would take",
+    "took",
+    "taking"
+   ],
+   "answer": 0,
+   "why": "У головній частині реальної умови може стояти наказовий спосіб — порада або інструкція: *If you feel tired, take a short break.* *you would take* — форма для уявних ситуацій і не поєднується з *If you feel*; *took* і *taking* не утворюють головної частини."
+  },
+  {
+   "id": "zero-first-conditional-8",
+   "type": "choice",
+   "q": "If we don't leave now, we ___ the beginning of the film.",
+   "options": [
+    "missed",
+    "would have missed",
+    "missing",
+    "will miss"
+   ],
+   "answer": 3,
+   "why": "Реальний наслідок у майбутньому — *will* + дієслово: *we will miss the beginning*. *missed* — минулий час, *would have missed* — про нереальне минуле (третій тип), а тут ситуація ще попереду й цілком можлива."
+  },
+  {
+   "id": "zero-first-conditional-9",
+   "type": "choice",
+   "q": "If Tom ___ his medicine, he won't get better.",
+   "options": [
+    "won't take",
+    "doesn't take",
+    "don't take",
+    "didn't take"
+   ],
+   "answer": 1,
+   "why": "Заперечення після *if* — теж у Present Simple: *If Tom doesn't take…* *won't take* — майбутній час після *if* не ставлять; *don't* не узгоджується з третьою особою однини; *didn't take* — минулий час, який не поєднується з *won't get better*."
+  },
+  {
+   "id": "zero-first-conditional-10",
+   "type": "choice",
+   "q": "What ___ if the shop is closed?",
+   "options": [
+    "you will do",
+    "do you will",
+    "will you do",
+    "you do"
+   ],
+   "answer": 2,
+   "why": "Питання у First Conditional ставимо в головній частині: *will* виходить перед підметом — *What will you do…?* *you will do* — порядок слів ствердного речення, а не питання."
+  },
+  {
+   "id": "zero-first-conditional-11",
+   "type": "choice",
+   "q": "Unless you ___ , you won't pass the driving test.",
+   "options": [
+    "don't practise",
+    "will practise",
+    "practised",
+    "practise"
+   ],
+   "answer": 3,
+   "why": "*Unless* = *if … not*, тому дієслово після нього ствердне й у Present Simple: *Unless you practise* = *If you don't practise*. *don't practise* дало б подвійне заперечення зі зворотним змістом, а *will* після *unless* не вживають так само, як після *if*."
+  },
+  {
+   "id": "zero-first-conditional-12",
+   "type": "choice",
+   "q": "Mum: If you finish your homework, you ___ play video games. — Thanks, Mum!",
+   "options": [
+    "can",
+    "could have",
+    "would",
+    "did"
+   ],
+   "answer": 0,
+   "why": "У головній частині First Conditional замість *will* може стояти модальне дієслово. Мама дає дозвіл — *you can play*. *would* потребує уявної умови з Past Simple (*If you finished…*), *could have* стосується минулого."
+  },
+  {
+   "id": "zero-first-conditional-13",
+   "type": "choice",
+   "q": "Look at those clouds! If we don't hurry, we ___ get wet.",
+   "options": [
+    "going to",
+    "are going to",
+    "would",
+    "were going to"
+   ],
+   "answer": 1,
+   "why": "Прогноз за явними ознаками (хмари) — *be going to*, і воно можливе в головній частині First Conditional: *we are going to get wet*. *going to* без *are* — неповна форма; *would* не поєднується з реальною умовою *If we don't hurry*."
+  },
+  {
+   "id": "zero-first-conditional-14",
+   "type": "choice",
+   "q": "Which sentence is punctuated correctly?",
+   "options": [
+    "If you need help call, me.",
+    "Call me, if, you need help.",
+    "If you need help, call me.",
+    "If, you need help call me."
+   ],
+   "answer": 2,
+   "why": "Коли умова стоїть першою, після неї ставлять кому: *If you need help, call me.* Коли умова друга, кома не потрібна: *Call me if you need help.* Усередині *if*-частини чи одразу після *if* коми не буває."
+  },
+  {
+   "id": "zero-first-conditional-15",
+   "type": "choice",
+   "q": "Plants die if they ___ enough water.",
+   "options": [
+    "won't get",
+    "wouldn't get",
+    "didn't get",
+    "don't get"
+   ],
+   "answer": 3,
+   "why": "Загальна істина про всі рослини — Zero Conditional: *Plants die if they don't get enough water.* *won't get* після *if* не вживають; *didn't get* і *wouldn't get* не поєднуються з теперішнім *die*."
+  },
+  {
+   "id": "zero-first-conditional-16",
+   "type": "choice",
+   "q": "If I ___ time tomorrow, I'll help you with the report.",
+   "options": [
+    "have",
+    "will have",
+    "would have",
+    "had"
+   ],
+   "answer": 0,
+   "why": "Українською «якщо матиму час», але після *if* — Present Simple: *If I have time tomorrow*. *will have* — типова калька. *had* і *would have* не поєднуються з *I'll help*: це форми для уявних ситуацій."
+  },
+  {
+   "id": "zero-first-conditional-17",
+   "type": "choice",
+   "q": "If your tooth still ___ tomorrow, you should see a dentist.",
+   "options": [
+    "will hurt",
+    "hurts",
+    "would hurt",
+    "is hurt"
+   ],
+   "answer": 1,
+   "why": "Порада з *should* у головній частині, а після *if* — Present Simple: *If your tooth still hurts tomorrow*. Слово *tomorrow* не робить *will hurt* правильним: після *if* майбутній час не ставлять. *is hurt* означало б «поранений», а не «болить»."
+  },
+  {
+   "id": "zero-first-conditional-18",
+   "type": "fill",
+   "q": "If you mix blue and yellow, you ___ (get) green.",
+   "answer": [
+    "get"
+   ],
+   "why": "Це завжди так — Zero Conditional: Present Simple в обох частинах, *If you mix blue and yellow, you get green.*"
+  },
+  {
+   "id": "zero-first-conditional-19",
+   "type": "fill",
+   "q": "If it ___ (not/rain) tomorrow, we'll have lunch in the garden.",
+   "answer": [
+    "doesn't rain",
+    "does not rain"
+   ],
+   "why": "Заперечення після *if* у First Conditional — Present Simple: *If it doesn't rain tomorrow*. Не *won't rain*: майбутній час стоїть лише в головній частині (*we'll have lunch*)."
+  },
+  {
+   "id": "zero-first-conditional-20",
+   "type": "fill",
+   "q": "If Oksana passes her exam, her parents ___ (buy) her a new phone.",
+   "hint": "will",
+   "answer": [
+    "will buy",
+    "'ll buy",
+    "are going to buy"
+   ],
+   "why": "Реальний наслідок у майбутньому — *will* + дієслово: *her parents will buy her a new phone*. Про вже вирішений намір можна сказати й *are going to buy*."
+  },
+  {
+   "id": "zero-first-conditional-21",
+   "type": "fill",
+   "q": "When the film ___ (finish), we'll go for a pizza.",
+   "answer": [
+    "finishes",
+    "has finished"
+   ],
+   "why": "Після *when* про майбутнє — теперішній час, не *will*: *When the film finishes*. Можливий і Present Perfect (*has finished*), який підкреслює, що спершу фільм закінчиться."
+  },
+  {
+   "id": "zero-first-conditional-22",
+   "type": "fill",
+   "q": "___ you hurry, we'll miss the flight.",
+   "hint": "= if … not (одне слово)",
+   "answer": [
+    "Unless"
+   ],
+   "why": "*Unless you hurry* = *If you don't hurry*: «якщо не поспішиш». Після *unless* дієслово ствердне, бо заперечення вже є в самому слові."
+  },
+  {
+   "id": "zero-first-conditional-23",
+   "type": "fill",
+   "q": "If you ___ (see) Andrii, tell him I'm waiting outside.",
+   "answer": [
+    "see"
+   ],
+   "why": "Після *if* — Present Simple (*If you see Andrii*), а в головній частині наказовий спосіб *tell him*. Не *will see*: після *if* майбутній час не вживають."
+  },
+  {
+   "id": "zero-first-conditional-24",
+   "type": "fill",
+   "q": "What will you do if you ___ (not/find) your keys?",
+   "answer": [
+    "don't find",
+    "do not find"
+   ],
+   "why": "Питання стоїть у головній частині (*What will you do*), а в *if*-частині лишається Present Simple: *if you don't find your keys*."
+  },
+  {
+   "id": "zero-first-conditional-25",
+   "type": "fill",
+   "q": "Water ___ (freeze) if the temperature falls below zero.",
+   "answer": [
+    "freezes"
+   ],
+   "why": "Закон природи — Zero Conditional, Present Simple в обох частинах. *Water* — третя особа однини, тому *freezes*. Умова тут стоїть другою, і коми немає."
+  },
+  {
+   "id": "zero-first-conditional-26",
+   "type": "fill",
+   "q": "If the baby wakes up, ___ (give) her some milk, please.",
+   "answer": [
+    "give"
+   ],
+   "why": "Прохання або інструкція в головній частині — наказовий спосіб, тобто дієслово без *to* і без підмета: *give her some milk*."
+  },
+  {
+   "id": "zero-first-conditional-27",
+   "type": "fill",
+   "q": "She ___ (not/be) happy if we forget her birthday.",
+   "answer": [
+    "won't be",
+    "will not be",
+    "isn't going to be",
+    "is not going to be"
+   ],
+   "why": "Наслідок у майбутньому — *will* у головній частині, заперечення *won't be*: *She won't be happy if we forget her birthday.* Після *if* — Present Simple (*forget*)."
+  },
+  {
+   "id": "zero-first-conditional-28",
+   "type": "fill",
+   "q": "If you press this button, the machine ___ (stop).",
+   "answer": [
+    "stops",
+    "will stop"
+   ],
+   "why": "Про дію приладів кажуть і так, і так: *the machine stops* (так працює завжди — Zero) або *the machine will stop* (що буде, якщо натиснути зараз, — First). Після *if* в обох випадках Present Simple."
+  },
+  {
+   "id": "zero-first-conditional-29",
+   "type": "order",
+   "words": [
+    "If",
+    "you",
+    "are",
+    "hungry,",
+    "make",
+    "a",
+    "sandwich"
+   ],
+   "answer": [
+    "If you are hungry, make a sandwich",
+    "If you are hungry make a sandwich",
+    "Make a sandwich if you are hungry"
+   ],
+   "why": "Умова в Present Simple (*If you are hungry*), у головній частині наказовий спосіб (*make a sandwich*). Якщо умова перша, після неї кома; якщо друга — без коми."
+  },
+  {
+   "id": "zero-first-conditional-30",
+   "type": "order",
+   "words": [
+    "If",
+    "it",
+    "snows,",
+    "the",
+    "roads",
+    "will",
+    "be",
+    "dangerous"
+   ],
+   "answer": [
+    "If it snows, the roads will be dangerous",
+    "If it snows the roads will be dangerous",
+    "The roads will be dangerous if it snows"
+   ],
+   "why": "First Conditional: *if* + Present Simple (*it snows*), у головній частині *will* + дієслово (*will be dangerous*). Частини можна міняти місцями."
+  },
+  {
+   "id": "zero-first-conditional-31",
+   "type": "order",
+   "words": [
+    "What",
+    "will",
+    "you",
+    "say",
+    "if",
+    "he",
+    "asks",
+    "you"
+   ],
+   "answer": [
+    "What will you say if he asks you",
+    "If he asks you, what will you say",
+    "If he asks you what will you say"
+   ],
+   "why": "Питання будуємо в головній частині: *What will you say…?* В *if*-частині порядок слів звичайний і час теперішній: *if he asks you*."
+  },
+  {
+   "id": "zero-first-conditional-32",
+   "type": "order",
+   "words": [
+    "We",
+    "won't",
+    "go",
+    "out",
+    "unless",
+    "the",
+    "rain",
+    "stops"
+   ],
+   "answer": [
+    "We won't go out unless the rain stops",
+    "Unless the rain stops, we won't go out",
+    "Unless the rain stops we won't go out"
+   ],
+   "why": "*unless the rain stops* = *if the rain doesn't stop*. Після *unless* дієслово ствердне й у Present Simple, а *won't* стоїть у головній частині."
+  },
+  {
+   "id": "zero-first-conditional-33",
+   "type": "order",
+   "words": [
+    "Plants",
+    "die",
+    "if",
+    "you",
+    "don't",
+    "water",
+    "them"
+   ],
+   "answer": [
+    "Plants die if you don't water them",
+    "If you don't water them, plants die",
+    "If you don't water them plants die"
+   ],
+   "why": "Zero Conditional: загальна істина, Present Simple в обох частинах — *Plants die if you don't water them.*"
+  },
+  {
+   "id": "zero-first-conditional-34",
+   "type": "order",
+   "words": [
+    "If",
+    "Dad",
+    "sees",
+    "this",
+    "mess,",
+    "he",
+    "is",
+    "going",
+    "to",
+    "be",
+    "angry"
+   ],
+   "answer": [
+    "If Dad sees this mess, he is going to be angry",
+    "If Dad sees this mess he is going to be angry",
+    "Dad is going to be angry if he sees this mess"
+   ],
+   "why": "У головній частині First Conditional замість *will* може стояти *be going to* — прогноз, у якому мовець упевнений. Після *if* — Present Simple: *If Dad sees this mess*."
+  }
+ ]
+}

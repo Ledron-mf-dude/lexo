@@ -55,7 +55,7 @@
   {
    "id": "come-go-5",
    "type": "choice",
-   "q": "Last year they ___ to Greece on holiday.",
+   "q": "Last year they ___ to Greece on holiday, but I stayed here in Lviv.",
    "options": [
     "went",
     "came",
@@ -63,7 +63,7 @@
     "gone"
    ],
    "answer": 0,
-   "why": "Подорож в інше місце (мовець не в Греції) — *went*. *came* — до мовця; *come* і *gone* — не минулий час."
+   "why": "Подорож в інше місце, мовець не в Греції — *went*. *came* — до мовця; *come* і *gone* — не форми минулого часу."
   },
   {
    "id": "come-go-6",
@@ -151,6 +151,105 @@
    ],
    "why": "Рух до мовця — *come and pick me up*.",
    "hint": "Мовець на вокзалі."
+  },
+  {
+   "id": "come-go-13",
+   "type": "choice",
+   "q": "(to a friend in Kyiv) I'm here until Friday, and then I ___ back to London.",
+   "options": [
+    "come",
+    "go",
+    "came",
+    "gone"
+   ],
+   "answer": 1,
+   "why": "Ні мовця, ні співрозмовника зараз у Лондоні немає, рух геть звідси — *go back*. *come back* сказали б тому, хто в Лондоні; *came* і *gone* — не теперішня форма."
+  },
+  {
+   "id": "come-go-14",
+   "type": "choice",
+   "q": "His face ___ red when everyone started singing \"Happy Birthday\".",
+   "options": [
+    "came",
+    "become",
+    "went",
+    "goed"
+   ],
+   "answer": 2,
+   "why": "Зміна стану, кольору — *go red*, у минулому *went red*. *came red* так не кажуть; *become* — не форма минулого (було б *became*); *goed* — такої форми немає."
+  },
+  {
+   "id": "come-go-15",
+   "type": "choice",
+   "q": "(on the phone) I'm at home with a cold. Could you ___ over and see me this evening?",
+   "options": [
+    "go",
+    "going",
+    "went",
+    "come"
+   ],
+   "answer": 3,
+   "why": "Мовець удома, рух до нього — *come over*. *go* — у третє місце; *going* і *went* не стоять після *Could you*."
+  },
+  {
+   "id": "come-go-16",
+   "type": "fill",
+   "q": "Sorry I interrupted you. Please ___ on — I'm listening.",
+   "answer": [
+    "go",
+    "carry"
+   ],
+   "why": "«Продовжуй» — *go on* (також *carry on*). *come on* означає «ну ж бо, швидше».",
+   "hint": "(продовжуй)"
+  },
+  {
+   "id": "come-go-17",
+   "type": "fill",
+   "q": "We ___ (come / go) to Portugal last May and loved it. We'd like to visit it again.",
+   "answer": [
+    "went"
+   ],
+   "why": "Мовець зараз не в Португалії, подорож туди — *go*, у минулому *went*. *came* сказав би той, хто там перебуває."
+  },
+  {
+   "id": "come-go-18",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "want",
+    "to",
+    "come",
+    "to",
+    "the",
+    "cinema",
+    "with",
+    "us"
+   ],
+   "answer": [
+    "Do you want to come to the cinema with us",
+    "Do you want to come with us to the cinema"
+   ],
+   "why": "Приєднатися до мовців — *come with us*, хоча рух до третього місця."
+  },
+  {
+   "id": "come-go-19",
+   "type": "order",
+   "words": [
+    "What",
+    "time",
+    "did",
+    "you",
+    "come",
+    "home",
+    "last",
+    "night"
+   ],
+   "answer": [
+    "What time did you come home last night"
+   ],
+   "why": "Мовець удома й питає про повернення до нього — *come home*; після *did* початкова форма.",
+   "hint": "Мовець удома."
   }
  ]
 }

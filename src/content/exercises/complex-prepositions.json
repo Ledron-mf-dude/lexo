@@ -5,39 +5,39 @@
    "type": "choice",
    "q": "___ heavy snow, all flights were cancelled.",
    "options": [
-    "Owing to",
     "Owing",
+    "Owing to",
     "Because",
     "Thanks"
    ],
-   "answer": 0,
-   "why": "Причина + іменник — *Owing to heavy snow*. *Owing* без *to* — неповне; *Because* + іменник — бракує *of*; *Thanks* без *to* — неповне."
+   "answer": 1,
+   "why": "Причину перед іменником вводить *owing to*: *Owing to heavy snow, all flights were cancelled.* Слово *owing* без *to* не є прийменником; *because* вимагає речення (або *because of* + іменник); *thanks* без *to* теж неповне."
   },
   {
    "id": "complex-prepositions-2",
    "type": "choice",
    "q": "I'm writing ___ your advertisement in Monday's newspaper.",
    "options": [
-    "with regard to",
-    "in regard of",
     "regarding to",
+    "in regard of",
+    "with regard to",
     "with regards of"
    ],
-   "answer": 0,
-   "why": "«Щодо» — *with regard to* (або *regarding*). *in regard of*, *regarding to*, *with regards of* — неправильні вирази."
+   "answer": 2,
+   "why": "«Щодо, стосовно» — *with regard to* (або одне слово *regarding*). Змішувати їх не можна: *regarding to*, *in regard of* і *with regards of* не існують. (*With regards* — це «з вітаннями» наприкінці листа.)"
   },
   {
    "id": "complex-prepositions-3",
    "type": "choice",
    "q": "She accepted the award ___ her whole team.",
    "options": [
-    "on behalf of",
+    "behalf of",
     "in behalf to",
     "on the behalf",
-    "behalf of"
+    "on behalf of"
    ],
-   "answer": 0,
-   "why": "«Від імені» — *on behalf of*. *in behalf to*, *on the behalf*, *behalf of* — неправильні вирази."
+   "answer": 3,
+   "why": "«Від імені» — *on behalf of*: *She accepted the award on behalf of her team.* Вираз сталий: інший прийменник, артикль *the* чи пропуск *on* роблять його неправильним."
   },
   {
    "id": "complex-prepositions-4",
@@ -50,46 +50,46 @@
     "have renovated"
    ],
    "answer": 0,
-   "why": "*with a view to* + *-ing*, бо *to* — частина прийменника. *renovate*, *renovated*, *have renovated* — неграматично."
+   "why": "У *with a view to* слово *to* — частина прийменника, тому далі *-ing*: *with a view to renovating it*. Гола основа, третя форма чи перфектний інфінітив після прийменника неможливі."
   },
   {
    "id": "complex-prepositions-5",
    "type": "choice",
    "q": "___ price, this is the best phone on the market.",
    "options": [
-    "In terms of",
     "In term of",
+    "In terms of",
     "By terms of",
     "On terms"
    ],
-   "answer": 0,
-   "why": "«З погляду» — *In terms of*. *In term of*, *By terms of*, *On terms* — неправильні форми."
+   "answer": 1,
+   "why": "«З погляду, щодо (певного аспекту)» — *in terms of*, слово *terms* завжди в множині: *In terms of price, this is the best phone.* *In term of*, *by terms of*, *on terms* — неправильні форми."
   },
   {
    "id": "complex-prepositions-6",
    "type": "choice",
    "q": "The prize is open to everyone, ___ age.",
    "options": [
-    "regardless of",
-    "regardless",
     "regarding of",
+    "regardless",
+    "regardless of",
     "in regardless of"
    ],
-   "answer": 0,
-   "why": "«Незалежно від» — *regardless of*. Без *of* — неповне; *regarding of* і *in regardless of* — неграматично."
+   "answer": 2,
+   "why": "«Незалежно від» — *regardless of*: *open to everyone, regardless of age*. Без *of* вираз неповний (калька з «незалежно від віку» губить прийменник), а *regarding of* й *in regardless of* не існують."
   },
   {
    "id": "complex-prepositions-7",
    "type": "choice",
    "q": "Most members voted ___ the proposal.",
    "options": [
-    "in favour of",
+    "for favour of",
     "in favour to",
     "on favour of",
-    "for favour of"
+    "in favour of"
    ],
-   "answer": 0,
-   "why": "«За» — *in favour of*. *in favour to*, *on favour of*, *for favour of* — неправильні вирази."
+   "answer": 3,
+   "why": "«За, на користь» — *in favour of* (AmE *in favor of*): *voted in favour of the proposal*. Інші прийменники в цьому виразі неможливі."
   },
   {
    "id": "complex-prepositions-8",
@@ -102,46 +102,46 @@
     "by the mean"
    ],
    "answer": 0,
-   "why": "«За допомогою» — *by means of*. *by mean of*, *with means of*, *by the mean* — неправильні форми."
+   "why": "«За допомогою, шляхом» — *by means of*: слово *means* («засіб») має *-s* і в однині. *By mean of*, *with means of*, *by the mean* — неправильні форми."
   },
   {
    "id": "complex-prepositions-9",
    "type": "choice",
    "q": "The decision was made ___ the company's rules.",
    "options": [
-    "in accordance with",
     "in accordance to",
+    "in accordance with",
     "according with",
     "in accord of"
    ],
-   "answer": 0,
-   "why": "«Відповідно до» — *in accordance with*. *in accordance to*, *according with*, *in accord of* — неправильні вирази (правильно ще *according to*)."
+   "answer": 1,
+   "why": "«Відповідно до (правил, закону)» — *in accordance with*. Не плутайте з *according to*: саме через нього виникає гібрид *in accordance to* чи *according with*. *In accord of* не існує."
   },
   {
    "id": "complex-prepositions-10",
    "type": "choice",
    "q": "___ the recent complaints, we are reviewing our service.",
    "options": [
-    "In view of",
-    "In the view",
     "On view of",
+    "In the view",
+    "In view of",
     "By view of"
    ],
-   "answer": 0,
-   "why": "«Зважаючи на» — *In view of*. *In the view*, *On view of*, *By view of* — неправильні вирази."
+   "answer": 2,
+   "why": "«Зважаючи на, з огляду на» — *in view of*: *In view of the recent complaints, we are reviewing our service.* *In the view*, *on view of*, *by view of* — не прийменники (*on view* означає «виставлений для огляду»)."
   },
   {
    "id": "complex-prepositions-11",
    "type": "choice",
    "q": "___ English and French, she speaks fluent Arabic.",
    "options": [
-    "In addition to",
+    "As addition to",
     "In addition",
     "Addition to",
-    "As addition to"
+    "In addition to"
    ],
-   "answer": 0,
-   "why": "«На додачу до» + іменник — *In addition to*. *In addition* без *to* — окремий прислівник «крім того»; *Addition to* і *As addition to* — неграматично."
+   "answer": 3,
+   "why": "Перед іменником потрібен прийменник *in addition to*: *In addition to English and French, she speaks Arabic.* *In addition* без *to* — прислівник «крім того», після нього ставлять кому й нове речення. *Addition to* й *as addition to* неграматичні."
   },
   {
    "id": "complex-prepositions-12",
@@ -154,7 +154,7 @@
     "by account of"
    ],
    "answer": 0,
-   "why": "«Через» — *on account of*. Без *of* — неповне; *in account of* і *by account of* — неправильні форми."
+   "why": "«Через» у формальному стилі — *on account of*: *cancelled on account of the strike*. Без *of* вираз неповний, а *in account of* і *by account of* не існують."
   },
   {
    "id": "complex-prepositions-13",
@@ -163,7 +163,7 @@
    "answer": [
     "way"
    ],
-   "why": "*by way of* — як, у вигляді."
+   "why": "*By way of* — «як, у вигляді»: *by way of compensation* — «як компенсацію». Так само *by way of apology, by way of introduction*. Не плутайте з *by means of* («за допомогою»)."
   },
   {
    "id": "complex-prepositions-14",
@@ -172,7 +172,7 @@
    "answer": [
     "sake"
    ],
-   "why": "*for the sake of* — заради."
+   "why": "*For the sake of* — «заради»: *for the sake of the children*. Також *for my sake*, *for safety's sake*."
   },
   {
    "id": "complex-prepositions-15",
@@ -181,7 +181,7 @@
    "answer": [
     "working"
    ],
-   "why": "Після складеного прийменника — *-ing*: *working*."
+   "why": "Після складеного прийменника дія стоїть у формі *-ing*: *In addition to working full-time, she studies at night.* *To* тут частина прийменника, тому інфінітив неможливий."
   },
   {
    "id": "complex-prepositions-16",
@@ -190,7 +190,7 @@
    "answer": [
     "opposed"
    ],
-   "why": "*as opposed to* — на відміну від."
+   "why": "*As opposed to* — «на відміну від, а не»: *natural fabrics, as opposed to synthetic ones*. Протиставляє дві речі одного типу."
   },
   {
    "id": "complex-prepositions-17",
@@ -207,9 +207,11 @@
    ],
    "answer": [
     "Owing to the strike the trains were cancelled",
-    "Owing to the strike, the trains were cancelled"
+    "Owing to the strike, the trains were cancelled",
+    "The trains were cancelled owing to the strike"
    ],
-   "why": "*Owing to* + іменник."
+   "why": "*Owing to* + іменник пояснює причину. Обставину причини можна поставити на початку (після неї зазвичай кома) або в кінці речення.",
+   "hint": "Через страйк потяги скасували."
   },
   {
    "id": "complex-prepositions-18",
@@ -228,7 +230,236 @@
    "answer": [
     "She is speaking on behalf of the whole team"
    ],
-   "why": "*on behalf of* — від імені."
+   "why": "*On behalf of* — «від імені»: після нього йде той, кого представляють. Прийменникова група стоїть після дієслова.",
+   "hint": "Вона говорить від імені всієї команди."
+  },
+  {
+   "id": "complex-prepositions-19",
+   "type": "choice",
+   "q": "___ the rain, the match went ahead as planned.",
+   "options": [
+    "Despite of",
+    "In spite",
+    "In spite of",
+    "Although"
+   ],
+   "answer": 2,
+   "why": "Поступку перед іменником передають *in spite of* або *despite* — без *of*. Гібрид *despite of* — одна з найчастіших помилок; *in spite* без *of* неповне; *although* вимагає речення з підметом (*Although it rained…*)."
+  },
+  {
+   "id": "complex-prepositions-20",
+   "type": "choice",
+   "q": "___ fire, do not use the lifts.",
+   "options": [
+    "In the event that",
+    "In case",
+    "On the event of",
+    "In the event of"
+   ],
+   "answer": 3,
+   "why": "«У разі» перед іменником — *in the event of* (або *in case of*): *In the event of fire…* *In the event that* й *in case* без *of* вимагають цілого речення (*in case there is a fire*), а *on the event of* не існує."
+  },
+  {
+   "id": "complex-prepositions-21",
+   "type": "choice",
+   "q": "___ her help, we finished the project a week early.",
+   "options": [
+    "Thanks to",
+    "In spite of",
+    "Regardless of",
+    "Instead of"
+   ],
+   "answer": 0,
+   "why": "*Thanks to* називає причину доброго результату: «завдяки її допомозі». *In spite of* і *regardless of* означали б, що допомога заважала або не мала значення, а *instead of* — «замість допомоги», що суперечить змісту."
+  },
+  {
+   "id": "complex-prepositions-22",
+   "type": "choice",
+   "q": "Passengers must check in at least two hours ___ departure.",
+   "options": [
+    "prior of",
+    "prior to",
+    "ahead to",
+    "before of"
+   ],
+   "answer": 1,
+   "why": "Формальне «до, перед» — *prior to*: *two hours prior to departure*. Нейтрально — просто *before departure*, без *of*. *Ahead* вимагає *of* (*ahead of schedule*), а не *to*."
+  },
+  {
+   "id": "complex-prepositions-23",
+   "type": "choice",
+   "q": "We decided to take the train ___ driving.",
+   "options": [
+    "instead",
+    "in place",
+    "instead of",
+    "rather"
+   ],
+   "answer": 2,
+   "why": "«Замість» перед іменником чи *-ing* — *instead of*: *instead of driving*. Саме *instead* — прислівник у кінці речення (*We took the train instead.*). *In place* і *rather* неповні: потрібні *in place of* і *rather than*."
+  },
+  {
+   "id": "complex-prepositions-24",
+   "type": "choice",
+   "q": "Sales rose by 12% ___ the same period last year.",
+   "options": [
+    "in comparison of",
+    "comparing with",
+    "in compare to",
+    "in comparison with"
+   ],
+   "answer": 3,
+   "why": "«Порівняно з» — *in comparison with* (також *compared with / to*). *In comparison of* і *in compare to* не існують, а *comparing with* означало б, що продажі самі щось порівнюють."
+  },
+  {
+   "id": "complex-prepositions-25",
+   "type": "choice",
+   "q": "The new rules were introduced ___ complaints from customers.",
+   "options": [
+    "in response to",
+    "in response of",
+    "on response to",
+    "as response for"
+   ],
+   "answer": 0,
+   "why": "«У відповідь на» — *in response to*: іменник *response* керує прийменником *to* (як і *reply to, answer to*). Інші поєднання неправильні."
+  },
+  {
+   "id": "complex-prepositions-26",
+   "type": "choice",
+   "q": "He built a brilliant career ___ his family life.",
+   "options": [
+    "on the expense of",
+    "at the expense of",
+    "at expense to",
+    "by the expense of"
+   ],
+   "answer": 1,
+   "why": "*At the expense of* — «коштом, на шкоду»: кар'єра зашкодила родинному життю. Вираз сталий: *at* + *the* + *expense of*."
+  },
+  {
+   "id": "complex-prepositions-27",
+   "type": "choice",
+   "q": "According to ___, the economy will grow next year.",
+   "options": [
+    "me",
+    "my opinion",
+    "the report",
+    "I"
+   ],
+   "answer": 2,
+   "why": "*According to* посилається на чуже джерело: *according to the report / experts / Anna*. Про власну думку так не кажуть: не *according to me* і не *according to my opinion*, а *in my opinion*."
+  },
+  {
+   "id": "complex-prepositions-28",
+   "type": "fill",
+   "q": "Everyone came to the party apart ___ Oleh, who was ill.",
+   "answer": [
+    "from"
+   ],
+   "why": "*Apart from* — «крім, за винятком» (тут те саме, що *except for*): *everyone apart from Oleh*. В AmE частіше *aside from*."
+  },
+  {
+   "id": "complex-prepositions-29",
+   "type": "fill",
+   "q": "In spite of ___ (feel) tired, she finished the race.",
+   "answer": [
+    "feeling"
+   ],
+   "why": "Після *in spite of* — іменник або *-ing*, не речення: *in spite of feeling tired*. З підметом і присудком потрібне *although she felt tired* або *in spite of the fact that she felt tired*."
+  },
+  {
+   "id": "complex-prepositions-30",
+   "type": "fill",
+   "q": "The match was cancelled due to the ___ that the pitch was flooded.",
+   "answer": [
+    "fact"
+   ],
+   "why": "Після складеного прийменника речення неможливе, тому додають *the fact that*: *due to the fact that the pitch was flooded*. Простіше — *because the pitch was flooded*."
+  },
+  {
+   "id": "complex-prepositions-31",
+   "type": "fill",
+   "q": "Staff will receive an extra day off in ___ for working over the holidays.",
+   "answer": [
+    "return",
+    "exchange"
+   ],
+   "why": "*In return for* / *in exchange for* — «в обмін на, як винагороду за»: вихідний дають за роботу у свята. Обидва вирази тут доречні."
+  },
+  {
+   "id": "complex-prepositions-32",
+   "type": "fill",
+   "q": "In the ___ of clear evidence, the police closed the case.",
+   "answer": [
+    "absence"
+   ],
+   "why": "*In the absence of* — «за відсутності, через брак»: *in the absence of clear evidence*. Формальний відповідник *without*.",
+   "hint": "(за відсутності)"
+  },
+  {
+   "id": "complex-prepositions-33",
+   "type": "order",
+   "words": [
+    "In",
+    "spite",
+    "of",
+    "the",
+    "noise",
+    "she",
+    "fell",
+    "asleep",
+    "quickly"
+   ],
+   "answer": [
+    "In spite of the noise, she fell asleep quickly",
+    "She fell asleep quickly in spite of the noise",
+    "In spite of the noise, she quickly fell asleep",
+    "She quickly fell asleep in spite of the noise"
+   ],
+   "why": "*In spite of* + іменник; обставину поступки можна поставити на початку (з комою) або в кінці, а *quickly* — перед дієсловом чи після нього.",
+   "hint": "Попри шум, вона швидко заснула."
+  },
+  {
+   "id": "complex-prepositions-34",
+   "type": "order",
+   "words": [
+    "The",
+    "event",
+    "was",
+    "cancelled",
+    "due",
+    "to",
+    "a",
+    "lack",
+    "of",
+    "interest"
+   ],
+   "answer": [
+    "The event was cancelled due to a lack of interest",
+    "Due to a lack of interest, the event was cancelled"
+   ],
+   "why": "*Due to* + іменник пояснює причину: *due to a lack of interest* — «через брак зацікавлення». Обставина можлива і на початку речення.",
+   "hint": "Захід скасували через брак зацікавлення."
+  },
+  {
+   "id": "complex-prepositions-35",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "writing",
+    "with",
+    "regard",
+    "to",
+    "your",
+    "application"
+   ],
+   "answer": [
+    "I am writing with regard to your application"
+   ],
+   "why": "*With regard to* — «щодо»: типовий початок офіційного листа. Після нього — іменникова група.",
+   "hint": "Пишу щодо вашої заяви."
   }
  ]
 }

@@ -122,7 +122,8 @@
    "answer": [
     "by"
    ],
-   "why": "Дедлайн — *by the end of the week*."
+   "why": "Дедлайн: відповісти треба не пізніше кінця тижня — *by the end of the week*. *until* означало б, що відповідати треба весь час аж до кінця тижня.",
+   "hint": "(until / by)"
   },
   {
    "id": "until-by-11",
@@ -131,7 +132,8 @@
    "answer": [
     "by"
    ],
-   "why": "На той момент — *by then*."
+   "why": "Дія завершиться не пізніше того моменту — *by then*. *until then* означало б «триватиме аж до того часу».",
+   "hint": "(until / by)"
   },
   {
    "id": "until-by-12",
@@ -151,6 +153,105 @@
     "On Sundays the shop doesn't open until ten"
    ],
    "why": "*not … until* — лише о десятій."
+  },
+  {
+   "id": "until-by-13",
+   "type": "choice",
+   "q": "Don't cut the cake ___ it has cooled down completely.",
+   "options": [
+    "by",
+    "by the time",
+    "until",
+    "during"
+   ],
+   "answer": 2,
+   "why": "*not … until* — «лише тоді, не раніше»: не різати весь час, аж поки торт не охолоне. *by* перед реченням не стоїть; *by the time* описує, що вже сталося на якийсь момент, а не заборону; *during* — перед іменником."
+  },
+  {
+   "id": "until-by-14",
+   "type": "choice",
+   "q": "Let's stay in the café until the rain ___.",
+   "options": [
+    "will stop",
+    "stops",
+    "would stop",
+    "is going to stop"
+   ],
+   "answer": 1,
+   "why": "У реченні після *until* про майбутнє стоїть теперішній час, не майбутній: *until the rain stops*. *will stop* і *is going to stop* після *until* — помилка; *would stop* сюди не підходить за часом."
+  },
+  {
+   "id": "until-by-15",
+   "type": "choice",
+   "q": "The baby slept ___ seven this morning, so we finally got some rest.",
+   "options": [
+    "by",
+    "at",
+    "since",
+    "until"
+   ],
+   "answer": 3,
+   "why": "Сон тривав увесь час аж до сьомої — *until seven*. *by seven* — дедлайн для дії, що завершується, а *sleep* триває; *at seven* — момент, а не тривалість; *since* — «відтоді» і потребує Perfect."
+  },
+  {
+   "id": "until-by-16",
+   "type": "fill",
+   "q": "By the ___ I woke up, everyone had already gone to work.",
+   "answer": [
+    "time"
+   ],
+   "why": "*by the time* + речення — «на той момент, коли»: усі пішли ще до того, як я прокинувся."
+  },
+  {
+   "id": "until-by-17",
+   "type": "fill",
+   "q": "He's never in a hurry at weekends: he doesn't get up ___ noon.",
+   "answer": [
+    "until",
+    "till"
+   ],
+   "why": "*not … until* — «лише тоді, не раніше»: встає аж опівдні — *doesn't get up until noon* (розмовне *till*).",
+   "hint": "(встає лише опівдні)"
+  },
+  {
+   "id": "until-by-18",
+   "type": "order",
+   "words": [
+    "I'll",
+    "be",
+    "back",
+    "by",
+    "ten",
+    "at",
+    "the",
+    "latest"
+   ],
+   "answer": [
+    "I'll be back by ten at the latest",
+    "I'll be back at the latest by ten",
+    "I'll be back by ten, at the latest"
+   ],
+   "why": "Не пізніше десятої — *by ten*; *at the latest* («найпізніше») підкреслює дедлайн."
+  },
+  {
+   "id": "until-by-19",
+   "type": "order",
+   "words": [
+    "We",
+    "stayed",
+    "on",
+    "the",
+    "beach",
+    "until",
+    "it",
+    "got",
+    "dark"
+   ],
+   "answer": [
+    "We stayed on the beach until it got dark",
+    "Until it got dark, we stayed on the beach"
+   ],
+   "why": "Стан тривав аж до моменту, коли стемніло, — *until* + речення."
   }
  ]
 }

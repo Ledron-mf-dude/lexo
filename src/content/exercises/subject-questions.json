@@ -140,7 +140,13 @@
    "q": "Who ___ Anna marry? (питання до додатка)",
    "answer": [
     "did",
-    "will"
+    "will",
+    "does",
+    "would",
+    "should",
+    "can",
+    "could",
+    "might"
    ],
    "why": "Питаємо про додаток (за кого вийде Анна) — *did* (або *will*): *Who did Anna marry?*"
   },
@@ -216,7 +222,7 @@
    "answer": [
     "Who told you"
    ],
-   "why": "Питання до підмета: *Who told you?*",
+   "why": "*Who* тут підмет (хтось сказав), тому без *did*: *Who told you?* Не *Who did tell you?*",
    "hint": "Хто тобі сказав?"
   },
   {
@@ -254,7 +260,7 @@
   {
    "id": "subject-questions-21",
    "type": "choice",
-   "q": "How many people ___ to the party?",
+   "q": "How many guests ___ to the wedding last Saturday?",
    "options": [
     "did come",
     "came",
@@ -282,9 +288,222 @@
    "type": "fill",
    "q": "Whose bag ___ (be) this?",
    "answer": [
-    "is"
+    "is",
+    "was"
    ],
    "why": "*Whose bag is this?* — *bag* однина, тому *is*."
+  },
+  {
+   "id": "subject-questions-24",
+   "type": "choice",
+   "q": "Who ___ my chocolate? The box is empty!",
+   "options": [
+    "did eat",
+    "did ate",
+    "have eat",
+    "has eaten"
+   ],
+   "answer": 3,
+   "why": "Питання до підмета: порядок слів як у ствердженні, *do / did* не додаємо. Допоміжне самого часу лишається: *Who has eaten…?* Після *who* — однина (*has*), і потрібна третя форма (*eaten*)."
+  },
+  {
+   "id": "subject-questions-25",
+   "type": "choice",
+   "q": "Who ___ to the meeting yesterday? — Only Sam was missing.",
+   "options": [
+    "not came",
+    "didn't came",
+    "didn't come",
+    "doesn't came"
+   ],
+   "answer": 2,
+   "why": "У **заперечному** питанні до підмета *didn't* потрібне: *Who didn't come?* Після *didn't* — початкова форма (*come*, не *came*)."
+  },
+  {
+   "id": "subject-questions-26",
+   "type": "choice",
+   "q": "What ___ that noise? — I think it was the wind.",
+   "options": [
+    "did make",
+    "did made",
+    "made",
+    "make"
+   ],
+   "answer": 2,
+   "why": "*What* тут підмет (щось спричинило шум), тому без *did*: *What made that noise?* Дієслово просто в Past Simple."
+  },
+  {
+   "id": "subject-questions-27",
+   "type": "choice",
+   "q": "Who ___ help me carry these boxes?",
+   "options": [
+    "does can",
+    "cans",
+    "can",
+    "do can"
+   ],
+   "answer": 2,
+   "why": "Модальне дієслово в питанні до підмета стоїть як у ствердженні: *Who can help me?* *do / does* з модальними не поєднуються, а *-s* вони не мають."
+  },
+  {
+   "id": "subject-questions-28",
+   "type": "choice",
+   "q": "Which bus ___ to the airport?",
+   "options": [
+    "does go",
+    "go",
+    "do go",
+    "goes"
+   ],
+   "answer": 3,
+   "why": "*Which bus* — підмет, тому без *does*: дієслово у формі третьої особи однини — *goes*. *Which bus does go* — зайве допоміжне."
+  },
+  {
+   "id": "subject-questions-29",
+   "type": "choice",
+   "q": "Kateryna phoned Oleh. — Who ___? — Oleh.",
+   "options": [
+    "phoned Kateryna",
+    "did phone Kateryna",
+    "Kateryna phoned",
+    "did Kateryna phone"
+   ],
+   "answer": 3,
+   "why": "Відповідь *Oleh* — додаток (кому дзвонили), тому питання до додатка: *Who did Kateryna phone?* *Who phoned Kateryna?* питало б, хто дзвонив їй."
+  },
+  {
+   "id": "subject-questions-30",
+   "type": "choice",
+   "q": "Kateryna phoned Oleh. — Who ___? — Kateryna.",
+   "options": [
+    "did phone Oleh",
+    "did Oleh phone",
+    "phoned Oleh",
+    "Oleh phoned"
+   ],
+   "answer": 2,
+   "why": "Відповідь *Kateryna* — підмет (хто дзвонив), тому питання без *did*: *Who phoned Oleh?* *Who did Oleh phone?* питало б, кому дзвонив Олег."
+  },
+  {
+   "id": "subject-questions-31",
+   "type": "choice",
+   "q": "What are you thinking ___?",
+   "options": [
+    "of it",
+    "about",
+    "on",
+    "to"
+   ],
+   "answer": 1,
+   "why": "*think about* — «думати про»: прийменник лишається в кінці питання. *What are you thinking about?*"
+  },
+  {
+   "id": "subject-questions-32",
+   "type": "choice",
+   "q": "Who ___ like ice cream? Everybody loves it!",
+   "options": [
+    "don't",
+    "doesn't",
+    "not",
+    "isn't"
+   ],
+   "answer": 1,
+   "why": "Заперечне питання до підмета: після *who* — однина, тому *doesn't*: *Who doesn't like ice cream?* *isn't* не поєднується з *like*."
+  },
+  {
+   "id": "subject-questions-33",
+   "type": "fill",
+   "q": "Who ___ (live) in that big house on the corner?",
+   "answer": [
+    "lives"
+   ],
+   "why": "*Who* — підмет: без *does*, дієслово в однині з *-s* — *Who lives…?*"
+  },
+  {
+   "id": "subject-questions-34",
+   "type": "fill",
+   "q": "What ___ (happen) at the party last night?",
+   "answer": [
+    "happened"
+   ],
+   "why": "*What* — підмет, тому без *did*: *What happened?* Не *What did happen?*"
+  },
+  {
+   "id": "subject-questions-35",
+   "type": "fill",
+   "q": "Who did you give the keys ___?",
+   "answer": [
+    "to"
+   ],
+   "why": "*give something to somebody*: у питанні до додатка прийменник стоїть у кінці — *Who did you give the keys to?*"
+  },
+  {
+   "id": "subject-questions-36",
+   "type": "fill",
+   "q": "How many students ___ (be) in your class this year?",
+   "answer": [
+    "are"
+   ],
+   "why": "*How many students* — підмет у множині, тому *are*; *do* не потрібне."
+  },
+  {
+   "id": "subject-questions-37",
+   "type": "fill",
+   "q": "Who ___ (write) this message? I can't read the name.",
+   "answer": [
+    "wrote",
+    "has written"
+   ],
+   "why": "*Who* — підмет: дієслово одразу після нього, без *did* — *Who wrote this message?*"
+  },
+  {
+   "id": "subject-questions-38",
+   "type": "order",
+   "words": [
+    "Who",
+    "is",
+    "going",
+    "to",
+    "drive",
+    "us",
+    "home"
+   ],
+   "answer": [
+    "Who is going to drive us home"
+   ],
+   "why": "*Who* — підмет: після нього звичайна форма *is going to drive*, як у ствердженні."
+  },
+  {
+   "id": "subject-questions-39",
+   "type": "order",
+   "words": [
+    "Which",
+    "film",
+    "won",
+    "the",
+    "prize",
+    "last",
+    "year"
+   ],
+   "answer": [
+    "Which film won the prize last year"
+   ],
+   "why": "*Which film* — підмет, тому без *did*: *won*, а не *did win*."
+  },
+  {
+   "id": "subject-questions-40",
+   "type": "order",
+   "words": [
+    "What",
+    "are",
+    "you",
+    "looking",
+    "at"
+   ],
+   "answer": [
+    "What are you looking at"
+   ],
+   "why": "Питання до додатка з прийменником: *are* перед підметом, *at* — у кінці."
   }
  ]
 }

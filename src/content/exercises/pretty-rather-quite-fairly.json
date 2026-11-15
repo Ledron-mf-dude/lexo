@@ -32,12 +32,12 @@
    "q": "It was ___ good film.",
    "options": [
     "quite a",
-    "a quite",
+    "so a",
     "quite",
     "fairly a"
    ],
    "answer": 0,
-   "why": "*quite* стоїть перед *a*: *quite a good film*."
+   "why": "*quite* стоїть перед артиклем: *quite a good film*. *quite good film* — бракує артикля перед лічильним іменником; *fairly* ставлять після *a* (*a fairly good film*); *so a* неграматично."
   },
   {
    "id": "pretty-rather-quite-fairly-4",
@@ -46,11 +46,11 @@
    "options": [
     "a fairly",
     "fairly a",
-    "a quite",
+    "fairly",
     "fairly the"
    ],
    "answer": 0,
-   "why": "*fairly* стоїть після *a*: *a fairly good film*. *fairly a* — *fairly* стоїть після артикля; *a quite* — *quite* стоїть перед артиклем (*quite a good film*); *fairly the* — неграматично."
+   "why": "*fairly* стоїть після артикля: *a fairly good film*. *fairly a* — так можна лише з *quite* і *rather*; без артикля (*fairly good film*) лічильний іменник в однині не вживають."
   },
   {
    "id": "pretty-rather-quite-fairly-5",
@@ -103,7 +103,8 @@
    "answer": [
     "It was pretty good"
    ],
-   "why": "*pretty* + прикметник — «досить»."
+   "why": "*pretty* + прикметник — розмовне «досить»: *pretty good*.",
+   "hint": "Було досить непогано."
   },
   {
    "id": "pretty-rather-quite-fairly-9",
@@ -111,9 +112,12 @@
    "q": "I'm ___ sure I locked the door. (цілком)",
    "answer": [
     "quite",
-    "pretty"
+    "pretty",
+    "absolutely",
+    "completely",
+    "totally"
    ],
-   "why": "*quite / pretty sure* — цілком упевнений."
+   "why": "*sure* — «абсолютне» слово, тому *quite sure* означає «цілком упевнений». Так само *absolutely / completely sure*; розмовне *pretty sure* трохи слабше — «майже впевнений»."
   },
   {
    "id": "pretty-rather-quite-fairly-10",
@@ -131,7 +135,7 @@
    "answer": [
     "quite"
    ],
-   "why": "*quite a few* — чимало."
+   "why": "*quite a few* — «чимало»: *quite* стоїть перед артиклем. Без *quite* вираз *a few* означав би «кілька»."
   },
   {
    "id": "pretty-rather-quite-fairly-12",
@@ -153,7 +157,7 @@
     "rather an"
    ],
    "answer": 0,
-   "why": "*rather a long film* (або *a rather long film*)."
+   "why": "*rather* може стояти перед артиклем: *rather a long film* (можна й *a rather long film*). *rather long film* — бракує артикля; *rather an* — перед приголосним потрібне *a*."
   },
   {
    "id": "pretty-rather-quite-fairly-14",
@@ -224,7 +228,7 @@
    "answer": [
     "The test was fairly easy"
    ],
-   "why": "*fairly* + прикметник.",
+   "why": "*fairly* + прикметник — «помірно, досить»: *fairly easy*. Прислівник ступеня стоїть перед прикметником.",
    "hint": "Тест був досить легким."
   },
   {
@@ -239,7 +243,7 @@
    "answer": [
     "I am pretty tired"
    ],
-   "why": "*pretty* + прикметник.",
+   "why": "*pretty* + прикметник — розмовне «досить»: *pretty tired*. Прислівник ступеня стоїть перед прикметником.",
    "hint": "Я досить утомився."
   },
   {
@@ -253,7 +257,7 @@
     "pretty"
    ],
    "answer": 1,
-   "why": "*not quite ready* — не зовсім готовий."
+   "why": "Потрібно ще п'ять хвилин, отже «не зовсім готовий» — *not quite ready*. *quite ready* означало б «цілком готовий», а *rather / pretty ready* суперечать другому реченню."
   },
   {
    "id": "pretty-rather-quite-fairly-21",
@@ -266,7 +270,7 @@
     "would rather"
    ],
    "answer": 1,
-   "why": "*rather than* — «замість»."
+   "why": "*rather than* — «а не, замість»: *walk rather than take a taxi*. Саме *rather* без *than* не з'єднує два дієслова; *would rather* потребує підмета перед собою (*I'd rather walk*)."
   },
   {
    "id": "pretty-rather-quite-fairly-22",
@@ -274,9 +278,226 @@
    "q": "There were quite a ___ people at the meeting.",
    "answer": [
     "few",
-    "lot of"
+    "lot of",
+    "number of"
    ],
-   "why": "*quite a few / quite a lot of* — доволі багато."
+   "why": "*quite a few / quite a lot of / quite a number of* + множина — «доволі багато»."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-23",
+   "type": "choice",
+   "q": "It was ___ surprise to see him there.",
+   "options": [
+    "a quite",
+    "fairly a",
+    "a pretty",
+    "quite a"
+   ],
+   "answer": 3,
+   "why": "Без прикметника перед іменником можливі лише *quite a* і *rather a*: *quite a surprise*. *a quite surprise* і *a pretty surprise* — прислівник ступеня не може стояти просто перед іменником; *fairly a* не вживають узагалі."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-24",
+   "type": "choice",
+   "q": "This suitcase is ___ too heavy for me to carry.",
+   "options": [
+    "quite",
+    "fairly",
+    "rather",
+    "pretty"
+   ],
+   "answer": 2,
+   "why": "Перед *too* з цих чотирьох слів стоїть лише *rather*: *rather too heavy* — «дещо заважка». *quite too*, *fairly too*, *pretty too* не кажуть."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-25",
+   "type": "choice",
+   "q": "I've ___ finished the report — just one page left.",
+   "options": [
+    "pretty",
+    "fairly",
+    "quite a",
+    "pretty much"
+   ],
+   "answer": 3,
+   "why": "*pretty much* — «майже, практично»: *I've pretty much finished.* Саме *pretty* чи *fairly* перед дієсловом не стоять, а *quite a* потребує іменника."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-26",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "It's fairly a nice café.",
+    "It's a fairly nice café.",
+    "It's a quite café.",
+    "It's pretty a nice café."
+   ],
+   "answer": 1,
+   "why": "*fairly* і *pretty* стоять після артикля: *a fairly nice café*. Перед артиклем можливі лише *quite* і *rather*, а *a quite café* без прикметника неможливе."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-27",
+   "type": "choice",
+   "q": "The weather is ___ better today than it was yesterday.",
+   "options": [
+    "fairly",
+    "pretty",
+    "rather",
+    "quite"
+   ],
+   "answer": 2,
+   "why": "Перед порівняльним ступенем з цих чотирьох слів стоїть тільки *rather*: *rather better*. *fairly better*, *pretty better*, *quite better* не кажуть (можна *quite a bit better*)."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-28",
+   "type": "choice",
+   "q": "She speaks Spanish ___ — almost like a native speaker.",
+   "options": [
+    "fairly well",
+    "pretty good",
+    "quite a bit",
+    "really well"
+   ],
+   "answer": 3,
+   "why": "Майже як носій — це сильна оцінка: *really well*. *fairly well* — лише «непогано», що суперечить другій частині; після *speaks* потрібен прислівник *well*, а не прикметник *good*; *quite a bit* стосується кількості."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-29",
+   "type": "fill",
+   "q": "I don't ___ understand what you mean. Could you explain again?",
+   "answer": [
+    "quite",
+    "fully",
+    "really"
+   ],
+   "why": "*not quite* — «не зовсім»: *I don't quite understand.* Можливі також *fully* і *really*.",
+   "hint": "(не зовсім)"
+  },
+  {
+   "id": "pretty-rather-quite-fairly-30",
+   "type": "fill",
+   "q": "There's quite a ___ of traffic this morning.",
+   "answer": [
+    "lot",
+    "bit"
+   ],
+   "why": "*quite a lot of / quite a bit of* + нелічильне — «доволі багато»: *quite a lot of traffic*. *quite a few* тут не підходить, бо *traffic* нелічильне."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-31",
+   "type": "fill",
+   "q": "I'd rather take the train ___ drive all night.",
+   "answer": [
+    "than"
+   ],
+   "why": "Порівняння двох дій після *would rather* будують через *than*: *I'd rather take the train than drive*."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-32",
+   "type": "fill",
+   "q": "It's ___ a pity that the old cinema has closed.",
+   "answer": [
+    "rather",
+    "quite",
+    "such"
+   ],
+   "why": "Перед артиклем без прикметника стоять *rather* або *quite*: *rather a pity* — «доволі шкода». Можливе й підсилювальне *such a pity*.",
+   "hint": "(rather / fairly / pretty)"
+  },
+  {
+   "id": "pretty-rather-quite-fairly-33",
+   "type": "fill",
+   "q": "You are ___ right — I should have called first.",
+   "answer": [
+    "quite",
+    "absolutely",
+    "completely",
+    "totally",
+    "perfectly",
+    "entirely"
+   ],
+   "why": "*right* — «абсолютне» слово, з ним *quite* означає «цілком»: *You are quite right.* Так само *absolutely / completely right*. *fairly* чи *rather right* не кажуть.",
+   "hint": "(цілком)"
+  },
+  {
+   "id": "pretty-rather-quite-fairly-34",
+   "type": "fill",
+   "q": "It was a ___ boring lecture, to be honest. (BrE, доволі — недолік)",
+   "answer": [
+    "rather"
+   ],
+   "why": "*rather* часто стоїть із негативною оцінкою: *a rather boring lecture* — «доволі нудна». Після артикля *rather* теж можливе."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-35",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "quite",
+    "a",
+    "surprise",
+    "for",
+    "everyone"
+   ],
+   "answer": [
+    "It was quite a surprise for everyone"
+   ],
+   "why": "*quite* стоїть перед артиклем, навіть якщо прикметника немає: *quite a surprise*.",
+   "hint": "Це було чималою несподіванкою для всіх."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-36",
+   "type": "order",
+   "words": [
+    "We",
+    "had",
+    "a",
+    "pretty",
+    "good",
+    "time"
+   ],
+   "answer": [
+    "We had a pretty good time"
+   ],
+   "why": "*pretty* стоїть після артикля: *a pretty good time*.",
+   "hint": "Ми досить непогано провели час."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-37",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "not",
+    "quite",
+    "sure",
+    "about",
+    "that"
+   ],
+   "answer": [
+    "I am not quite sure about that"
+   ],
+   "why": "*not quite* — «не зовсім»: *not quite sure*.",
+   "hint": "Я не зовсім упевнений у цьому."
+  },
+  {
+   "id": "pretty-rather-quite-fairly-38",
+   "type": "order",
+   "words": [
+    "She",
+    "has",
+    "quite",
+    "a",
+    "few",
+    "friends",
+    "here"
+   ],
+   "answer": [
+    "She has quite a few friends here"
+   ],
+   "why": "*quite a few* + множина — «чимало»: *quite a few friends*.",
+   "hint": "У неї тут чимало друзів."
   }
  ]
 }

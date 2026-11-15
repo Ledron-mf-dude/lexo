@@ -13,7 +13,9 @@ tags: [if, whether, whether or not, whether to, чи, якщо, непрямі �
 - *Can you tell me **if / whether** the shop is open?*
 - *She asked **if / whether** I needed help.*
 
-*whether* трохи формальніше; *if* звичайне в розмові.
+*whether* трохи формальніше; *if* звичайне в розмові. Після обох — прямий порядок слів: *I don't know **whether he will** come* (не ~~*whether will he come*~~).
+
+*if* буває двозначним: *Let me know **if** you can come* — «дай знати, чи зможеш» або «дай знати, якщо зможеш». *whether* означає лише «чи».
 
 ## Тільки whether
 
@@ -46,3 +48,5 @@ tags: [if, whether, whether or not, whether to, чи, якщо, непрямі �
 - ✗ *They argued about if they should sell the house.* → ✓ *They argued about **whether** they should sell the house.*
 - ✗ *If or not you like it, you have to do it.* → ✓ ***Whether** or not you like it, you have to do it.*
 - ✗ *Whether you need help, just call me.* → ✓ ***If** you need help, just call me.*
+- ✗ *I don't know whether will he come to the meeting.* → ✓ *I don't know whether **he will** come to the meeting.*
+- ✗ *It all depends on if we can get tickets.* → ✓ *It all depends on **whether** we can get tickets.*

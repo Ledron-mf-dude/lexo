@@ -16,6 +16,8 @@ tags: [until, till, by, by the time, not until, by then, до, до того ч�
 
 **till** — те саме, розмовніше.
 
+Після *until* може йти ціле речення. Про майбутнє в ньому теперішній час, не *will*: *I'll wait **until** you **come** back.*
+
 ## By: не пізніше
 
 - *Please finish the report **by** Friday.* — у п'ятницю або раніше.
@@ -50,3 +52,4 @@ tags: [until, till, by, by the time, not until, by then, до, до того ч�
 - ✗ *I waited for her by eight o'clock, then I went home.* → ✓ *I waited for her **until** eight o'clock, then I went home.*
 - ✗ *Until the time we arrived, everyone had left.* → ✓ ***By** the time we arrived, everyone had left.*
 - ✗ *The bank is open by four on weekdays.* → ✓ *The bank is open **until** four on weekdays.*
+- ✗ *I'll wait here until you will come back.* → ✓ *I'll wait here until you **come** back.*

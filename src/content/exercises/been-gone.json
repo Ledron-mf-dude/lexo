@@ -149,6 +149,115 @@
     "My parents have gone to Spain for two weeks"
    ],
    "why": "Батьки там і ще не повернулися — *have gone*."
+  },
+  {
+   "id": "been-gone-13",
+   "type": "choice",
+   "q": "Where are my keys? I can't find them anywhere. They've ___!",
+   "options": [
+    "been",
+    "gone",
+    "went",
+    "going"
+   ],
+   "answer": 1,
+   "why": "«Зникли, їх немає» — *they've gone*. *been* означало б, що вони десь побували й повернулися; *went* і *going* — не третя форма після *have*."
+  },
+  {
+   "id": "been-gone-14",
+   "type": "choice",
+   "q": "We've ___ in this flat for five years, and we still love it.",
+   "options": [
+    "gone",
+    "went",
+    "been",
+    "go"
+   ],
+   "answer": 2,
+   "why": "Живемо тут певний час і досі — *have been in … for*. *gone in* так не кажуть; *went* і *go* — не третя форма."
+  },
+  {
+   "id": "been-gone-15",
+   "type": "choice",
+   "q": "\"Can I speak to Mr Lee?\" — \"I'm afraid he's ___ home for the day.\"",
+   "options": [
+    "been",
+    "gone",
+    "going to",
+    "went"
+   ],
+   "answer": 1,
+   "why": "Його вже немає в офісі, він пішов додому — *he's gone home*. *been home* — «побував удома й повернувся»; *going to* після *he's* без дієслова неграматичне; *went* — не третя форма."
+  },
+  {
+   "id": "been-gone-16",
+   "type": "choice",
+   "q": "I've just ___ to the gym, so I'm really hungry now.",
+   "options": [
+    "gone",
+    "went",
+    "go",
+    "been"
+   ],
+   "answer": 3,
+   "why": "Мовець уже тут, повернувся з тренування — *I've been to the gym*. *I've gone* суперечить тому, що я тут; *went* і *go* — не третя форма."
+  },
+  {
+   "id": "been-gone-17",
+   "type": "fill",
+   "q": "\"Is Kate in?\" — \"No, she's ___ out. She'll be back at six.\"",
+   "answer": [
+    "gone"
+   ],
+   "why": "Її немає вдома, вона ще не повернулася — *she's gone out*. *been out* означало б, що вона вже вдома."
+  },
+  {
+   "id": "been-gone-18",
+   "type": "fill",
+   "q": "My grandparents have ___ to Lviv many times, but they still want to go back.",
+   "answer": [
+    "been"
+   ],
+   "why": "Досвід, багато разів їздили й поверталися — *have been to*. *gone* тут неможливе: «поїхали й досі там» не поєднується з *many times*."
+  },
+  {
+   "id": "been-gone-19",
+   "type": "order",
+   "words": [
+    "have",
+    "you",
+    "ever",
+    "been",
+    "to",
+    "a",
+    "concert",
+    "abroad"
+   ],
+   "answer": [
+    "Have you ever been to a concert abroad"
+   ],
+   "why": "Питання про досвід — *Have you ever been to*. З *ever* про відвідини — завжди *been*."
+  },
+  {
+   "id": "been-gone-20",
+   "type": "order",
+   "words": [
+    "she",
+    "has",
+    "gone",
+    "to",
+    "the",
+    "bank",
+    "and",
+    "will",
+    "be",
+    "back",
+    "soon"
+   ],
+   "answer": [
+    "She has gone to the bank and will be back soon"
+   ],
+   "why": "Її зараз немає, вона в банку — *has gone*; *will be back soon* показує, що вона ще не повернулася."
   }
  ]
 }

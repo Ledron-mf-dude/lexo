@@ -13,12 +13,14 @@ tags: [ago, before, earlier, two years ago, two years before, тому, рані
 - *I met him three years **ago**.* — три роки тому від сьогодні.
 - *She left ten minutes **ago**.*
 - Стоїть **після** періоду; дієслово — Past Simple, не Present Perfect: ~~*I have met him three years ago*~~.
+- Без числа: *a long time **ago***, *long **ago***. Питання — ***How long ago** did they leave?*
 
 ## Before: від моменту в минулому
 
 - *When I visited Rome in 2020, I had been there two years **before**.* — тобто у 2018.
 - *She told me she had moved to Paris a month **before**.*
 - Синонім — **earlier**: *a month earlier*.
+- У непрямій мові *ago* стає *before*, а *yesterday* — *the day before*: *"I saw her two days ago."* → *He said he had seen her two days **before**.* Див. «Reported speech (непряма мова)».
 
 ## Before: «колись раніше», без періоду
 
@@ -51,3 +53,4 @@ tags: [ago, before, earlier, two years ago, two years before, тому, рані
 - ✗ *I have bought this car two months ago.* → ✓ *I **bought** this car two months ago.*
 - ✗ *Have you ever tried this dish ago?* → ✓ *Have you ever tried this dish **before**?*
 - ✗ *I've seen this film ago, so let's watch something else.* → ✓ *I've seen this film **before**, so let's watch something else.*
+- ✗ *We met ago two years at a conference.* → ✓ *We met two years **ago** at a conference.*

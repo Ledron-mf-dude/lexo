@@ -1,0 +1,514 @@
+{
+ "questions": [
+  {
+   "id": "articles-fixed-expressions-1",
+   "type": "choice",
+   "q": "My daughter is only four, so she doesn't go to ___ school yet.",
+   "options": [
+    "the",
+    "a",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 2,
+   "why": "*Go to school* без артикля означає «навчатися, бути школярем» — ідеться про призначення закладу. *Go to the school* — прийти до конкретної будівлі, а тут мова про те, що дитина ще не учениця."
+  },
+  {
+   "id": "articles-fixed-expressions-2",
+   "type": "choice",
+   "q": "\"How do you get to work?\" — \"___ bus.\"",
+   "options": [
+    "By",
+    "On",
+    "With",
+    "In"
+   ],
+   "answer": 0,
+   "why": "Спосіб пересування — *by* + іменник без артикля: *by bus, by car, by train*. *On* вимагало б артикля (*on the bus*), а *with* про транспорт не вживають."
+  },
+  {
+   "id": "articles-fixed-expressions-3",
+   "type": "fill",
+   "q": "He was sent to ___ prison for three years for stealing cars.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "*Be sent to prison, be in prison* — без артикля, коли людина ув'язнена (заклад за призначенням). *The prison* — це будівля: *She works at the prison.*",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-4",
+   "type": "choice",
+   "q": "His mother went to ___ school to talk to his teacher.",
+   "options": [
+    "a",
+    "the",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 1,
+   "why": "Мама не навчається в школі, а приходить до конкретної будівлі, тому *the school*. Без артикля (*went to school*) означало б, що вона сама учениця."
+  },
+  {
+   "id": "articles-fixed-expressions-5",
+   "type": "order",
+   "words": [
+    "I",
+    "go",
+    "to",
+    "work",
+    "by",
+    "bus",
+    "every",
+    "day"
+   ],
+   "answer": [
+    "I go to work by bus every day",
+    "Every day I go to work by bus"
+   ],
+   "why": "*Go to work* і *by bus* — сталі вирази без артикля. *Every day* може стояти й на початку: *Every day I go to work by bus.*"
+  },
+  {
+   "id": "articles-fixed-expressions-6",
+   "type": "choice",
+   "q": "It's only ten minutes away, so we came ___ foot.",
+   "options": [
+    "by",
+    "with",
+    "in",
+    "on"
+   ],
+   "answer": 3,
+   "why": "«Пішки» — *on foot*, сталий вираз без артикля. Це виняток серед способів пересування: решта з *by* (*by car, by bus*), тож *by* тут — типова помилка."
+  },
+  {
+   "id": "articles-fixed-expressions-7",
+   "type": "fill",
+   "q": "It's too far to walk, so I go to the office ___ train.",
+   "answer": [
+    "by"
+   ],
+   "why": "Спосіб пересування — *by* + транспорт без артикля: *by train, by bus, by plane*. *On* потребувало б артикля: *on the train*.",
+   "hint": "(прийменник)"
+  },
+  {
+   "id": "articles-fixed-expressions-8",
+   "type": "choice",
+   "q": "I came here ___ my brother's car.",
+   "options": [
+    "by",
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 2,
+   "why": "*By* можливе лише перед «голим» іменником: *by car*. Щойно з'являється присвійне слово чи артикль, прийменник змінюється: *in my brother's car, in a taxi*. *On* — для автобуса, потяга, літака."
+  },
+  {
+   "id": "articles-fixed-expressions-9",
+   "type": "choice",
+   "q": "What time do you usually have ___ breakfast?",
+   "options": [
+    "(без артикля)",
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": 0,
+   "why": "Прийоми їжі загалом — без артикля: *have breakfast / lunch / dinner*. *A* з'являється лише з прикметником (*a big breakfast*), *the* — про конкретний сніданок (*the breakfast at the hotel*)."
+  },
+  {
+   "id": "articles-fixed-expressions-10",
+   "type": "fill",
+   "q": "Turn on ___ radio, please — the news starts in a minute.",
+   "answer": [
+    "the"
+   ],
+   "why": "З *radio* — завжди *the*: *listen to the radio, on the radio, turn on the radio*. Порівняйте: *watch TV* — без артикля.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-11",
+   "type": "order",
+   "words": [
+    "She",
+    "plays",
+    "the",
+    "piano",
+    "very",
+    "well"
+   ],
+   "answer": [
+    "She plays the piano very well"
+   ],
+   "why": "Музичний інструмент після *play* — з *the*: *play the piano*. *Very well* стоїть після додатка, у кінці речення."
+  },
+  {
+   "id": "articles-fixed-expressions-12",
+   "type": "choice",
+   "q": "We had ___ wonderful dinner at Olena's last night.",
+   "options": [
+    "the",
+    "a",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 1,
+   "why": "Коли перед назвою прийому їжі є прикметник, потрібне *a*: *a wonderful dinner, a quick lunch*. Без артикля — лише без прикметника (*We had dinner*); *an* не підходить, бо *wonderful* починається з приголосного звуку."
+  },
+  {
+   "id": "articles-fixed-expressions-13",
+   "type": "choice",
+   "q": "She plays ___ violin in the school orchestra.",
+   "options": [
+    "a",
+    "an",
+    "on the",
+    "the"
+   ],
+   "answer": 3,
+   "why": "Музичний інструмент після *play* — з *the*: *play the violin, play the piano*. Прийменник *on* — калька з «грати **на** скрипці»; *a violin* означало б «якусь одну скрипку», а не вміння грати."
+  },
+  {
+   "id": "articles-fixed-expressions-14",
+   "type": "fill",
+   "q": "There were no free seats ___ the bus, so I stood all the way.",
+   "answer": [
+    "on"
+   ],
+   "why": "Про конкретний автобус, потяг, літак — *on the bus / train / plane*. *By* вживають лише без артикля (*by bus*), а *in* — для авто й таксі (*in the car*).",
+   "hint": "(прийменник)"
+  },
+  {
+   "id": "articles-fixed-expressions-15",
+   "type": "choice",
+   "q": "Do you want to play ___ chess after dinner?",
+   "options": [
+    "the",
+    "a",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 2,
+   "why": "Спорт та ігри після *play* — без артикля: *play chess, play tennis, play cards*. *The* ставлять лише перед музичними інструментами: *play the guitar*."
+  },
+  {
+   "id": "articles-fixed-expressions-16",
+   "type": "choice",
+   "q": "The streets here are very quiet ___.",
+   "options": [
+    "at night",
+    "at the night",
+    "in night",
+    "on the night"
+   ],
+   "answer": 0,
+   "why": "«Уночі» — сталий вираз *at night* без артикля. Інші частини доби — з *in the*: *in the morning, in the evening*, тому *at the night* та *in night* — помилки."
+  },
+  {
+   "id": "articles-fixed-expressions-17",
+   "type": "order",
+   "words": [
+    "We",
+    "had",
+    "breakfast",
+    "at",
+    "home",
+    "this",
+    "morning"
+   ],
+   "answer": [
+    "We had breakfast at home this morning",
+    "This morning we had breakfast at home"
+   ],
+   "why": "*Have breakfast* і *at home* — без артикля. *This morning* може стояти й на початку речення."
+  },
+  {
+   "id": "articles-fixed-expressions-18",
+   "type": "fill",
+   "q": "We usually have ___ lunch at one o'clock.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Прийом їжі загалом — без артикля: *have lunch*. Артикль з'явився б із прикметником (*a late lunch*) або з уточненням (*the lunch we had yesterday*).",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-19",
+   "type": "choice",
+   "q": "I always feel sleepy ___ afternoon.",
+   "options": [
+    "in",
+    "at",
+    "at the",
+    "in the"
+   ],
+   "answer": 3,
+   "why": "Частини доби — з *in the*: *in the morning, in the afternoon, in the evening*. Без артикля й з *at* — лише *at night, at noon, at midnight*."
+  },
+  {
+   "id": "articles-fixed-expressions-20",
+   "type": "choice",
+   "q": "We're moving to Lviv ___.",
+   "options": [
+    "the next month",
+    "next month",
+    "in next month",
+    "on next month"
+   ],
+   "answer": 1,
+   "why": "*Next / last* + *week, month, year* (від сьогодні) — без артикля й без прийменника: *next month, last year*. *The next month* означало б «протягом наступних тридцяти днів» або місяць після іншої події, а не просто «наступного місяця»."
+  },
+  {
+   "id": "articles-fixed-expressions-21",
+   "type": "fill",
+   "q": "___ lunch we had at that café was awful.",
+   "answer": [
+    "the"
+   ],
+   "why": "Конкретний обід, уточнений словами *we had at that café*, — з *the*. Без артикля *lunch* — прийом їжі загалом: *We had lunch at a café.*",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-22",
+   "type": "choice",
+   "q": "I didn't want to go at first, but ___ end I really enjoyed it.",
+   "options": [
+    "in the",
+    "at the",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "why": "*In the end* — «зрештою, врешті-решт», сталий вираз з *the*. *At the end* потребує продовження: *at the end of the film* — «наприкінці чогось». Без артикля ці вирази не вживають."
+  },
+  {
+   "id": "articles-fixed-expressions-23",
+   "type": "order",
+   "words": [
+    "He",
+    "went",
+    "home",
+    "after",
+    "the",
+    "lesson"
+   ],
+   "answer": [
+    "He went home after the lesson",
+    "After the lesson he went home"
+   ],
+   "why": "Після дієслів руху *home* стоїть без *to* і без артикля: *go home*. *After the lesson* можна поставити й на початок."
+  },
+  {
+   "id": "articles-fixed-expressions-24",
+   "type": "fill",
+   "q": "I saw him ___ last Friday.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Перед *last / next* + день чи період (від сьогодні) немає ні артикля, ні прийменника: *last Friday, next week*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-25",
+   "type": "choice",
+   "q": "Sorry, I can't stop — I'm in ___ hurry.",
+   "options": [
+    "the",
+    "(без артикля)",
+    "a",
+    "an"
+   ],
+   "answer": 2,
+   "why": "*In a hurry* — сталий вираз з *a*: «поспішати». Його запам'ятовують цілим, як *have a look, as a rule*; *an* не підходить, бо *hurry* починається з приголосного звуку."
+  },
+  {
+   "id": "articles-fixed-expressions-26",
+   "type": "choice",
+   "q": "Mark is ___ work at the moment. Can he call you back?",
+   "options": [
+    "at the",
+    "in the",
+    "on",
+    "at"
+   ],
+   "answer": 3,
+   "why": "«На роботі» — *at work*, без артикля. *At the work* — типова помилка: з артиклем *work* означало б конкретний твір чи обсяг роботи, а не місце."
+  },
+  {
+   "id": "articles-fixed-expressions-27",
+   "type": "fill",
+   "q": "Could you have ___ look at my essay before I send it?",
+   "answer": [
+    "a"
+   ],
+   "why": "*Have a look (at)* — «глянути», сталий вираз з *a*. Так само *have a rest, have a shower, take a break*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-28",
+   "type": "choice",
+   "q": "After the party we took a taxi and went ___.",
+   "options": [
+    "to home",
+    "home",
+    "at home",
+    "to the home"
+   ],
+   "answer": 1,
+   "why": "Після дієслів руху (*go, come, get*) *home* вживають без прийменника: *go home*. *At home* — «вдома» (де?), а не «додому» (куди?); *to home* — калька з української."
+  },
+  {
+   "id": "articles-fixed-expressions-29",
+   "type": "order",
+   "words": [
+    "They",
+    "watch",
+    "TV",
+    "in",
+    "the",
+    "evening"
+   ],
+   "answer": [
+    "They watch TV in the evening",
+    "In the evening they watch TV"
+   ],
+   "why": "*Watch TV* — без артикля, а частина доби — з *the*: *in the evening*. Обставину часу можна винести на початок."
+  },
+  {
+   "id": "articles-fixed-expressions-30",
+   "type": "choice",
+   "q": "Яке речення правильне?",
+   "options": [
+    "We watched TV and listened to the radio.",
+    "We watched the TV and listened to radio.",
+    "We watched TV and listened to radio.",
+    "We watched the TV and listened to the radio."
+   ],
+   "answer": 0,
+   "why": "*Watch TV* — без артикля, *listen to the radio* — з *the*; це два сталі вирази, які треба запам'ятати парою. *The TV* — лише про прилад: *turn off the TV*."
+  },
+  {
+   "id": "articles-fixed-expressions-31",
+   "type": "fill",
+   "q": "Lida can't come to the phone. She's in a meeting at ___ moment.",
+   "answer": [
+    "the"
+   ],
+   "why": "*At the moment* — «зараз, цієї миті», сталий вираз з *the*. Без артикля його не вживають.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-32",
+   "type": "choice",
+   "q": "I'm going to ___ hospital this afternoon to visit my grandfather.",
+   "options": [
+    "a",
+    "(без артикля)",
+    "the",
+    "an"
+   ],
+   "answer": 2,
+   "why": "Відвідувач іде до будівлі, а не лікуватися, тому *the hospital* — і в британській, і в американській англійській. Без артикля (*go to hospital*, BrE) кажуть лише про пацієнта."
+  },
+  {
+   "id": "articles-fixed-expressions-33",
+   "type": "fill",
+   "q": "As ___ rule, I don't eat anything after eight.",
+   "answer": [
+    "a"
+   ],
+   "why": "*As a rule* — «як правило», сталий вираз з *a*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-34",
+   "type": "order",
+   "words": [
+    "We",
+    "went",
+    "to",
+    "the",
+    "theatre",
+    "last",
+    "Saturday"
+   ],
+   "answer": [
+    "We went to the theatre last Saturday",
+    "Last Saturday we went to the theatre"
+   ],
+   "why": "*Go to the theatre / the cinema* — з *the*, а *last Saturday* — без артикля й без прийменника. Обставину часу можна поставити на початок."
+  },
+  {
+   "id": "articles-fixed-expressions-35",
+   "type": "choice",
+   "q": "At school my favourite subject was ___ history.",
+   "options": [
+    "the",
+    "a",
+    "an",
+    "(без артикля)"
+   ],
+   "answer": 3,
+   "why": "Навчальні предмети й мови — без артикля: *history, maths, English*. *The history* можливе лише з уточненням: *the history of Ukraine*."
+  },
+  {
+   "id": "articles-fixed-expressions-36",
+   "type": "choice",
+   "q": "I'm really tired, so I'm going to ___ bed early tonight.",
+   "options": [
+    "the",
+    "(без артикля)",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "why": "*Go to bed* — «лягати спати», без артикля: ліжко тут назване за призначенням. *The bed* — це предмет меблів: *Sit on the bed.*"
+  },
+  {
+   "id": "articles-fixed-expressions-37",
+   "type": "fill",
+   "q": "I prefer to work at ___ night, when everyone is asleep.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "*At night* — без артикля. Порівняйте з іншими частинами доби: *in the morning, in the evening*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-38",
+   "type": "fill",
+   "q": "There's a new comedy on. Let's go to ___ cinema tonight.",
+   "answer": [
+    "the"
+   ],
+   "why": "*Go to the cinema* (BrE) — з *the*, навіть якщо не важливо, до якого саме кінотеатру. Американський відповідник — *go to the movies*, теж з *the*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-fixed-expressions-39",
+   "type": "order",
+   "words": [
+    "Do",
+    "you",
+    "play",
+    "tennis",
+    "at",
+    "the",
+    "weekend"
+   ],
+   "answer": [
+    "Do you play tennis at the weekend?"
+   ],
+   "why": "Спорт після *play* — без артикля: *play tennis*. *At the weekend* — британський варіант з *the* (AmE *on the weekend*)."
+  }
+ ]
+}

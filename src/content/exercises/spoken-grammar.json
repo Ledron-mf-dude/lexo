@@ -1,0 +1,318 @@
+{
+ "questions": [
+  {
+   "id": "spoken-grammar-1",
+   "type": "choice",
+   "q": "Which is a natural spoken version of 'Have you seen my keys?'",
+   "options": [
+    "Seen my keys?",
+    "Have seen my keys?",
+    "You have seen my keys?",
+    "Have you seen?"
+   ],
+   "answer": 0,
+   "why": "Ситуативний еліпсис прибирає початок речення — допоміжне й підмет разом: *Seen my keys?* Не можна прибрати лише підмет у середині (*Have seen…?*)."
+  },
+  {
+   "id": "spoken-grammar-2",
+   "type": "choice",
+   "q": "— I'm making pasta. ___? — Yes, please!",
+   "options": [
+    "Wants some",
+    "Want some",
+    "Do want some",
+    "You some"
+   ],
+   "answer": 1,
+   "why": "*Want some?* = *Do you want some?* без початкових *Do you*. *Do want* — пропущено лише підмет усередині; *Wants* — не та форма."
+  },
+  {
+   "id": "spoken-grammar-3",
+   "type": "choice",
+   "q": "— Shall we meet at eight? — ___ good.",
+   "options": [
+    "Sound",
+    "It sound",
+    "Sounds",
+    "Is sounds"
+   ],
+   "answer": 2,
+   "why": "*Sounds good* = *It sounds good* без *It*; дієслово зберігає *-s*, бо підмет (*it*) мається на увазі."
+  },
+  {
+   "id": "spoken-grammar-4",
+   "type": "choice",
+   "q": "He's a brilliant teacher, ___.",
+   "options": [
+    "he does",
+    "he's",
+    "is he",
+    "he is"
+   ],
+   "answer": 3,
+   "why": "Tail-підсилення повторює підмет і те саме допоміжне: *He's…, he is.* *he does* — інше допоміжне; *is he* — порядок питання; скорочення *he's* у кінці неможливе."
+  },
+  {
+   "id": "spoken-grammar-5",
+   "type": "choice",
+   "q": "They were so rude, ___.",
+   "options": [
+    "they were",
+    "they are",
+    "were they",
+    "they did"
+   ],
+   "answer": 0,
+   "why": "Допоміжне в tail повторює час речення: *They were…, they were.* *they are* — інший час."
+  },
+  {
+   "id": "spoken-grammar-6",
+   "type": "choice",
+   "q": "It was a great concert, ___.",
+   "options": [
+    "it was one",
+    "that one",
+    "that was it one",
+    "one that"
+   ],
+   "answer": 1,
+   "why": "Tail з іменниковою групою уточнює *It*: *It was a great concert, that one.* Решта варіантів — неграматичні."
+  },
+  {
+   "id": "spoken-grammar-7",
+   "type": "choice",
+   "q": "— I've just been to Iceland. — ___? What was it like?",
+   "options": [
+    "Did you",
+    "Were you",
+    "Have you",
+    "Do you"
+   ],
+   "answer": 2,
+   "why": "Відповідь-відлуння повторює допоміжне з почутого речення: *I've been* → *Have you?* *Did you?* відповідало б на *I went…*"
+  },
+  {
+   "id": "spoken-grammar-8",
+   "type": "choice",
+   "q": "— Sam's leaving the company. — ___? I had no idea.",
+   "options": [
+    "Does he",
+    "Did he",
+    "Has he",
+    "Is he"
+   ],
+   "answer": 3,
+   "why": "*Sam's leaving* = *Sam is leaving*, тому відлуння — *Is he?* *'s* тут — *is*, бо далі *-ing*."
+  },
+  {
+   "id": "spoken-grammar-9",
+   "type": "choice",
+   "q": "— I can't stand horror films. — ___.",
+   "options": [
+    "Neither can I",
+    "So can I",
+    "Neither I can",
+    "So I can't"
+   ],
+   "answer": 0,
+   "why": "Погодитися із запереченням — *Neither can I*: інверсія після *neither*. *So can I* — згода зі ствердженням; *Neither I can* — порядок без інверсії."
+  },
+  {
+   "id": "spoken-grammar-10",
+   "type": "choice",
+   "q": "That woman in the red coat, ___ my new neighbour.",
+   "options": [
+    "is",
+    "she's",
+    "she",
+    "who's"
+   ],
+   "answer": 1,
+   "why": "Head (тема на початку) потім повторюють займенником: *That woman…, she's my new neighbour.* Без займенника (*is*) речення стає письмовим без коми."
+  },
+  {
+   "id": "spoken-grammar-11",
+   "type": "choice",
+   "q": "Which word is used to correct or clarify what you've just said?",
+   "options": [
+    "Anyway",
+    "Right",
+    "I mean",
+    "You know"
+   ],
+   "answer": 2,
+   "why": "*I mean* вводить уточнення чи виправлення: *It's good. I mean, it's not perfect, but it's good.* *Anyway* повертає до теми; *Right* — перехід. *You know* апелює до спільного знання."
+  },
+  {
+   "id": "spoken-grammar-12",
+   "type": "choice",
+   "q": "Which form is fine in conversation but should be avoided in a formal essay?",
+   "options": [
+    "There are three reasons.",
+    "Fewer people came.",
+    "Tom and I agreed.",
+    "There's three reasons."
+   ],
+   "answer": 3,
+   "why": "*There's* + множина — типове для усного мовлення; у письмі — *There are three reasons.* Решта варіантів — стандартна граматика."
+  },
+  {
+   "id": "spoken-grammar-13",
+   "type": "choice",
+   "q": "___, I've changed my mind. I'll come with you.",
+   "options": [
+    "Actually",
+    "Currently",
+    "Actual",
+    "In actual"
+   ],
+   "answer": 0,
+   "why": "*Actually* — «взагалі-то, насправді»: вводить несподівану зміну. *Currently* — «зараз, наразі» (типова хибна пара з «актуально»)."
+  },
+  {
+   "id": "spoken-grammar-14",
+   "type": "fill",
+   "q": "— ___ OK? You look pale. — I'm fine, just tired.",
+   "hint": "Розмовне питання без *Are*.",
+   "answer": [
+    "You",
+    "You're"
+   ],
+   "why": "*You OK?* = *Are you OK?* без початкового *Are*. Підмет *you* лишається, бо інакше незрозуміло, про кого."
+  },
+  {
+   "id": "spoken-grammar-15",
+   "type": "fill",
+   "q": "— Any milk ___? — Sorry, we've run out.",
+   "answer": [
+    "left"
+   ],
+   "why": "*Any milk left?* = *Is there any milk left?* без *Is there*."
+  },
+  {
+   "id": "spoken-grammar-16",
+   "type": "fill",
+   "q": "I'm absolutely starving, I ___.",
+   "answer": [
+    "am"
+   ],
+   "why": "Tail-підсилення: підмет + те саме допоміжне: *I'm…, I am.*"
+  },
+  {
+   "id": "spoken-grammar-17",
+   "type": "fill",
+   "q": "— I love this café. — So ___ I! The cakes are amazing.",
+   "answer": [
+    "do"
+   ],
+   "why": "Згода зі ствердженням у Present Simple — *So do I*: інверсія після *so*."
+  },
+  {
+   "id": "spoken-grammar-18",
+   "type": "fill",
+   "q": "Lovely weather, ___ it? (запрошення погодитися)",
+   "answer": [
+    "isn't"
+   ],
+   "why": "*Lovely weather, isn't it?* — пропущено *It's*, але тег узгоджується з ним: *It's…, isn't it?*"
+  },
+  {
+   "id": "spoken-grammar-19",
+   "type": "fill",
+   "q": "— He failed the exam again. — ___ he? That's a shame.",
+   "answer": [
+    "Did"
+   ],
+   "why": "*He failed* — Past Simple, тому відлуння *Did he?*"
+  },
+  {
+   "id": "spoken-grammar-20",
+   "type": "order",
+   "words": [
+    "My",
+    "sister",
+    "she",
+    "works",
+    "in",
+    "a",
+    "hospital"
+   ],
+   "answer": [
+    "My sister she works in a hospital",
+    "My sister, she works in a hospital"
+   ],
+   "hint": "Моя сестра — вона працює в лікарні.",
+   "why": "Head: спершу тема (*My sister*), потім займенник *she* і решта речення."
+  },
+  {
+   "id": "spoken-grammar-21",
+   "type": "order",
+   "words": [
+    "It's",
+    "really",
+    "good",
+    "that",
+    "new",
+    "café"
+   ],
+   "answer": [
+    "It's really good that new café",
+    "It's really good, that new café"
+   ],
+   "hint": "Вона дуже гарна, та нова кав'ярня.",
+   "why": "Tail: *It* уточнюється іменниковою групою в кінці — *that new café*."
+  },
+  {
+   "id": "spoken-grammar-22",
+   "type": "order",
+   "words": [
+    "See",
+    "you",
+    "at",
+    "the",
+    "station",
+    "then"
+   ],
+   "answer": [
+    "See you at the station then"
+   ],
+   "hint": "Тоді побачимось на вокзалі.",
+   "why": "Еліпсис *I'll* на початку: *(I'll) See you…*"
+  },
+  {
+   "id": "spoken-grammar-23",
+   "type": "order",
+   "words": [
+    "Well",
+    "I'm",
+    "not",
+    "sure",
+    "about",
+    "that"
+   ],
+   "answer": [
+    "Well I'm not sure about that",
+    "Well, I'm not sure about that"
+   ],
+   "hint": "Ну, я не впевнений щодо цього.",
+   "why": "*Well* на початку — пауза й м'яка незгода."
+  },
+  {
+   "id": "spoken-grammar-24",
+   "type": "order",
+   "words": [
+    "Anyway",
+    "I'd",
+    "better",
+    "get",
+    "going"
+   ],
+   "answer": [
+    "Anyway I'd better get going",
+    "Anyway, I'd better get going"
+   ],
+   "hint": "Гаразд, мені вже час іти.",
+   "why": "*Anyway* завершує розмову чи повертає до головного."
+  }
+ ]
+}

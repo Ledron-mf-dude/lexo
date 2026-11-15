@@ -1,0 +1,425 @@
+{
+ "questions": [
+  {
+   "id": "question-words-1",
+   "type": "choice",
+   "q": "___ is your English teacher? — Mrs Kovalenko.",
+   "options": [
+    "What",
+    "Who",
+    "Whose",
+    "Which"
+   ],
+   "answer": 1,
+   "why": "Питаємо про людину — *Who*. *What is your teacher?* питало б про професію; *Whose* — про власника."
+  },
+  {
+   "id": "question-words-2",
+   "type": "choice",
+   "q": "___ do you live? — In a small town near Lviv.",
+   "options": [
+    "Where",
+    "When",
+    "What",
+    "Who"
+   ],
+   "answer": 0,
+   "why": "Відповідь називає місце, тому *Where* — «де». *When* — про час."
+  },
+  {
+   "id": "question-words-3",
+   "type": "choice",
+   "q": "___ are you learning English? — Because I want to travel.",
+   "options": [
+    "How",
+    "What",
+    "When",
+    "Why"
+   ],
+   "answer": 3,
+   "why": "Відповідь починається з *Because* — це причина, тому питання з *Why*."
+  },
+  {
+   "id": "question-words-4",
+   "type": "choice",
+   "q": "___ does the lesson start? — At half past eight.",
+   "options": [
+    "What time",
+    "How long",
+    "How often",
+    "Where"
+   ],
+   "answer": 0,
+   "why": "Відповідь — точний час (*at half past eight*), тому *What time*. *How long* — про тривалість, *How often* — про частоту."
+  },
+  {
+   "id": "question-words-5",
+   "type": "choice",
+   "q": "___ brothers and sisters have you got?",
+   "options": [
+    "How much",
+    "How old",
+    "How many",
+    "How long"
+   ],
+   "answer": 2,
+   "why": "*brothers and sisters* — злічуваний іменник у множині, тому *How many*. *How much* — з незлічуваними (*money, time*)."
+  },
+  {
+   "id": "question-words-6",
+   "type": "choice",
+   "q": "___ milk do we need for the pancakes?",
+   "options": [
+    "How many",
+    "How much",
+    "How long",
+    "What"
+   ],
+   "answer": 1,
+   "why": "*milk* — незлічуваний іменник, тому *How much*. *How many* — лише зі злічуваними в множині (*How many eggs?*)."
+  },
+  {
+   "id": "question-words-7",
+   "type": "choice",
+   "q": "___ is your grandmother? — She is seventy-two.",
+   "options": [
+    "How many years",
+    "What age has",
+    "How much",
+    "How old"
+   ],
+   "answer": 3,
+   "why": "Про вік питаємо *How old* + *be*: *How old is she?* Буквальний переклад «скільки років» (*How many years*) — помилка."
+  },
+  {
+   "id": "question-words-8",
+   "type": "choice",
+   "q": "___ do you go to the cinema? — About once a month.",
+   "options": [
+    "How long",
+    "How far",
+    "How often",
+    "How much"
+   ],
+   "answer": 2,
+   "why": "*once a month* — частота, тому *How often*. *How long* — про тривалість (*two hours*)."
+  },
+  {
+   "id": "question-words-9",
+   "type": "choice",
+   "q": "___ is it from your house to the school? — About two kilometres.",
+   "options": [
+    "How far",
+    "How long",
+    "How much",
+    "How many"
+   ],
+   "answer": 0,
+   "why": "Відповідь — відстань (*two kilometres*), тому *How far*. *How long* питало б про час у дорозі."
+  },
+  {
+   "id": "question-words-10",
+   "type": "choice",
+   "q": "___ jacket is this? — It's Andrii's.",
+   "options": [
+    "Who's",
+    "Who",
+    "Whose",
+    "Which"
+   ],
+   "answer": 2,
+   "why": "Питаємо про власника — *Whose* + іменник. *Who's* = *who is*: «хто є куртка» — безглуздо."
+  },
+  {
+   "id": "question-words-11",
+   "type": "choice",
+   "q": "___ that boy near the window? — He's my cousin.",
+   "options": [
+    "Whose",
+    "Who's",
+    "Which",
+    "What"
+   ],
+   "answer": 1,
+   "why": "*Who's* = *Who is*: *Who is that boy?* *Whose* означає «чий» і потребує іменника після себе."
+  },
+  {
+   "id": "question-words-12",
+   "type": "choice",
+   "q": "___ of these two bags is yours?",
+   "options": [
+    "What",
+    "Who",
+    "Whose",
+    "Which"
+   ],
+   "answer": 3,
+   "why": "Вибір з двох конкретних речей і далі *of* — тільки *Which*. *What of* не кажуть."
+  },
+  {
+   "id": "question-words-13",
+   "type": "choice",
+   "q": "___ music does your brother like? — Mostly jazz.",
+   "options": [
+    "What kind of",
+    "How",
+    "Which of",
+    "What kind"
+   ],
+   "answer": 0,
+   "why": "*What kind of* + іменник — «який саме (вид)». Без *of* не можна; *Which of* потребує *the / these* та множини."
+  },
+  {
+   "id": "question-words-14",
+   "type": "choice",
+   "q": "___ does the film last? — Almost three hours.",
+   "options": [
+    "When",
+    "How often",
+    "How long",
+    "What time"
+   ],
+   "answer": 2,
+   "why": "Відповідь — тривалість (*three hours*), тому *How long*. *When* і *What time* питають про момент початку."
+  },
+  {
+   "id": "question-words-15",
+   "type": "choice",
+   "q": "___ colour is your new bike? — It's dark green.",
+   "options": [
+    "How",
+    "What",
+    "Who",
+    "Why"
+   ],
+   "answer": 1,
+   "why": "*What colour* — «якого кольору»: *what* стоїть разом з іменником. *How colour* не кажуть."
+  },
+  {
+   "id": "question-words-16",
+   "type": "choice",
+   "q": "___ is this laptop? — It's 500 euros.",
+   "options": [
+    "How many",
+    "How much",
+    "What cost",
+    "How long"
+   ],
+   "answer": 1,
+   "why": "Про ціну питаємо *How much is…?* або *How much does … cost?*"
+  },
+  {
+   "id": "question-words-17",
+   "type": "choice",
+   "q": "___ do you spell your surname?",
+   "options": [
+    "What",
+    "Which",
+    "Who",
+    "How"
+   ],
+   "answer": 3,
+   "why": "*How do you spell…?* — «як пишеться?»: питаємо про спосіб, тому *How*."
+  },
+  {
+   "id": "question-words-18",
+   "type": "fill",
+   "q": "___ is the capital of Poland? — Warsaw.",
+   "answer": [
+    "What"
+   ],
+   "why": "Питаємо про назву, інформацію — *What*. Українське «яка столиця» тут не *which*, бо варіанти не названі."
+  },
+  {
+   "id": "question-words-19",
+   "type": "fill",
+   "q": "___ is your birthday? — In March.",
+   "answer": [
+    "When"
+   ],
+   "why": "Відповідь називає час (*in March*), тому *When*."
+  },
+  {
+   "id": "question-words-20",
+   "type": "fill",
+   "q": "How ___ sugar do you take in your tea?",
+   "answer": [
+    "much"
+   ],
+   "why": "*sugar* — незлічуваний іменник, тому *How much*."
+  },
+  {
+   "id": "question-words-21",
+   "type": "fill",
+   "q": "How ___ days are there in a week?",
+   "answer": [
+    "many"
+   ],
+   "why": "*days* — злічуваний іменник у множині, тому *How many*."
+  },
+  {
+   "id": "question-words-22",
+   "type": "fill",
+   "q": "___ phone is ringing? — I think it's mine.",
+   "answer": [
+    "Whose"
+   ],
+   "why": "Питаємо «чий» — *Whose* + іменник: *Whose phone…?*"
+  },
+  {
+   "id": "question-words-23",
+   "type": "fill",
+   "q": "What ___ do you get up on weekdays? — At seven.",
+   "answer": [
+    "time"
+   ],
+   "why": "*What time* — «о котрій»: відповідь називає годину."
+  },
+  {
+   "id": "question-words-24",
+   "type": "fill",
+   "q": "How ___ is your brother? — He is about 1.80.",
+   "answer": [
+    "tall"
+   ],
+   "why": "Про зріст людини питаємо *How tall…?* (*high* — про гори, будівлі)."
+  },
+  {
+   "id": "question-words-25",
+   "type": "fill",
+   "q": "___ do you go to work — by car or by bus?",
+   "answer": [
+    "How"
+   ],
+   "why": "Питаємо про спосіб (*by car, by bus*), тому *How*."
+  },
+  {
+   "id": "question-words-26",
+   "type": "fill",
+   "q": "What kind ___ films do you like?",
+   "answer": [
+    "of"
+   ],
+   "why": "*What kind of* + іменник: прийменник *of* обов’язковий."
+  },
+  {
+   "id": "question-words-27",
+   "type": "fill",
+   "q": "___ one do you want — the big one or the small one?",
+   "answer": [
+    "Which"
+   ],
+   "why": "Вибір з двох названих варіантів і слово *one* — *Which one…?*"
+  },
+  {
+   "id": "question-words-28",
+   "type": "fill",
+   "q": "Where are you ___? — I'm from Ukraine.",
+   "answer": [
+    "from"
+   ],
+   "why": "Прийменник *from* лишається в кінці питання: *Where are you from?*"
+  },
+  {
+   "id": "question-words-29",
+   "type": "order",
+   "words": [
+    "What",
+    "time",
+    "does",
+    "the",
+    "train",
+    "leave"
+   ],
+   "answer": [
+    "What time does the train leave"
+   ],
+   "why": "*What time* + допоміжне *does* + підмет + початкова форма (*leave*)."
+  },
+  {
+   "id": "question-words-30",
+   "type": "order",
+   "words": [
+    "How",
+    "many",
+    "languages",
+    "do",
+    "you",
+    "speak"
+   ],
+   "answer": [
+    "How many languages do you speak"
+   ],
+   "why": "*How many* + іменник у множині, далі звичайний питальний порядок: *do you speak*."
+  },
+  {
+   "id": "question-words-31",
+   "type": "order",
+   "words": [
+    "Whose",
+    "keys",
+    "are",
+    "on",
+    "the",
+    "table"
+   ],
+   "answer": [
+    "Whose keys are on the table"
+   ],
+   "why": "*Whose* + іменник; тут *whose keys* — підмет, тому одразу дієслово *are*."
+  },
+  {
+   "id": "question-words-32",
+   "type": "order",
+   "words": [
+    "How",
+    "often",
+    "do",
+    "you",
+    "visit",
+    "your",
+    "grandparents"
+   ],
+   "answer": [
+    "How often do you visit your grandparents"
+   ],
+   "why": "*How often* — «як часто»: далі *do* + підмет + дієслово."
+  },
+  {
+   "id": "question-words-33",
+   "type": "order",
+   "words": [
+    "Which",
+    "of",
+    "these",
+    "books",
+    "is",
+    "yours"
+   ],
+   "answer": [
+    "Which of these books is yours"
+   ],
+   "why": "*Which of* + *these* + множина; дієслово в однині — питаємо про одну книжку."
+  },
+  {
+   "id": "question-words-34",
+   "type": "order",
+   "words": [
+    "How",
+    "long",
+    "does",
+    "it",
+    "take",
+    "to",
+    "get",
+    "to",
+    "the",
+    "airport"
+   ],
+   "answer": [
+    "How long does it take to get to the airport"
+   ],
+   "why": "*How long does it take…?* — «скільки часу потрібно»: стала модель із *it*."
+  }
+ ]
+}

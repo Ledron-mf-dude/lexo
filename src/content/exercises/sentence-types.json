@@ -1,0 +1,449 @@
+{
+ "questions": [
+  {
+   "id": "sentence-types-1",
+   "type": "choice",
+   "q": "Яке з цих речень повне (не фрагмент)?",
+   "options": [
+    "Because the shop was closed.",
+    "The shop was closed.",
+    "Walking to the shop.",
+    "The shop on the corner."
+   ],
+   "answer": 1,
+   "why": "У *The shop was closed* є підмет (*the shop*) і дієслово в особовій формі (*was*), і воно не залежить від іншої частини. *Because…* — лише залежна частина; *Walking…* і *The shop on the corner* не мають дієслова в особовій формі."
+  },
+  {
+   "id": "sentence-types-2",
+   "type": "choice",
+   "q": "Maria cooked dinner, and Tom washed the dishes. — Який це тип речення?",
+   "options": [
+    "simple",
+    "complex",
+    "compound",
+    "fragment"
+   ],
+   "answer": 2,
+   "why": "Дві рівноправні частини, кожна зі своїм підметом і дієсловом (*Maria cooked*, *Tom washed*), з'єднані *and* — це compound (складносурядне). У complex одна з частин залежна (*because, when, that…*)."
+  },
+  {
+   "id": "sentence-types-3",
+   "type": "choice",
+   "q": "Tom and Maria cooked dinner and washed the dishes. — Який це тип речення?",
+   "options": [
+    "simple",
+    "compound",
+    "complex",
+    "compound-complex"
+   ],
+   "answer": 0,
+   "why": "Тут одна пара «підмет + присудок»: подвійний підмет *Tom and Maria* і подвійний присудок *cooked … and washed*. Другого підмета після *and* немає, тому речення просте, хоч і довге."
+  },
+  {
+   "id": "sentence-types-4",
+   "type": "choice",
+   "q": "I stayed at home because I was ill. — Який це тип речення?",
+   "options": [
+    "simple",
+    "compound",
+    "compound-complex",
+    "complex"
+   ],
+   "answer": 3,
+   "why": "Головна частина *I stayed at home* + залежна *because I was ill* = complex (складнопідрядне). *because* робить другу частину залежною, тому це не compound."
+  },
+  {
+   "id": "sentence-types-5",
+   "type": "choice",
+   "q": "When the film ended, we went for a pizza, and Dan paid. — Який це тип речення?",
+   "options": [
+    "compound-complex",
+    "simple",
+    "compound",
+    "complex"
+   ],
+   "answer": 0,
+   "why": "Дві головні частини (*we went for a pizza*, *Dan paid*), з'єднані *and*, плюс залежна *When the film ended* — це compound-complex."
+  },
+  {
+   "id": "sentence-types-6",
+   "type": "choice",
+   "q": "Що з цього phrase, а не clause?",
+   "options": [
+    "after the meeting ended",
+    "after the long meeting",
+    "because he called",
+    "she left"
+   ],
+   "answer": 1,
+   "why": "*after the long meeting* — прийменник + іменник, без дієслова, отже phrase. В інших варіантах є пара «підмет + дієслово»: *the meeting ended*, *he called*, *she left*."
+  },
+  {
+   "id": "sentence-types-7",
+   "type": "choice",
+   "q": "Що з цього залежна частина (dependent clause)?",
+   "options": [
+    "it was cold",
+    "despite the cold",
+    "although it was cold",
+    "we went out anyway"
+   ],
+   "answer": 2,
+   "why": "*although it was cold* має підмет і дієслово, але через *although* не може стояти окремо. *it was cold* і *we went out anyway* — самостійні речення; *despite the cold* — phrase без дієслова."
+  },
+  {
+   "id": "sentence-types-8",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "The train was late, I missed the meeting.",
+    "The train was late I missed the meeting.",
+    "The train was late, so I missed the meeting.",
+    "The train was late so, I missed the meeting."
+   ],
+   "answer": 2,
+   "why": "Два повні речення з'єднують комою **і** сполучником: *…late, so I missed…* Сама кома — comma splice, відсутність будь-чого — run-on. Кома стоїть перед *so*, а не після."
+  },
+  {
+   "id": "sentence-types-9",
+   "type": "choice",
+   "q": "Як правильно виправити «I love this city it never sleeps»?",
+   "options": [
+    "I love this city, it never sleeps.",
+    "I love this city it, never sleeps.",
+    "I love this city because never sleeps.",
+    "I love this city because it never sleeps."
+   ],
+   "answer": 3,
+   "why": "*because* робить другу частину залежною, і речення стає правильним складнопідрядним. Сама кома дає comma splice; у варіанті *because never sleeps* зник підмет *it*, а він в англійській обов'язковий."
+  },
+  {
+   "id": "sentence-types-10",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "Although it was late, we kept working.",
+    "Although it was late, but we kept working.",
+    "Although it was late. We kept working.",
+    "Although was late, we kept working."
+   ],
+   "answer": 0,
+   "why": "Достатньо одного сполучника: або *although*, або *but*, а не обидва («хоча…, але» — калька). *Although it was late.* окремо — фрагмент; у *Although was late* немає підмета *it*."
+  },
+  {
+   "id": "sentence-types-11",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "Is important to sleep well.",
+    "It is important to sleep well.",
+    "Important to sleep well is.",
+    "Is important sleeping well."
+   ],
+   "answer": 1,
+   "why": "В англійському реченні має бути підмет. Коли справжнього діяча немає, його місце займає *it*: *It is important to…* Українське «Важливо…» без підмета перекласти дослівно не можна."
+  },
+  {
+   "id": "sentence-types-12",
+   "type": "choice",
+   "q": "Яке з цих речень — фрагмент?",
+   "options": [
+    "I eat a lot of fruit.",
+    "Close the window, please.",
+    "It rained.",
+    "For example, apples, pears and plums."
+   ],
+   "answer": 3,
+   "why": "У *For example, apples, pears and plums* немає дієслова — це лише перелік, його треба приєднати до попереднього речення. *Close the window* — повне наказове речення (підмет *you* мається на увазі); *It rained* коротке, але повне."
+  },
+  {
+   "id": "sentence-types-13",
+   "type": "choice",
+   "q": "The man who called yesterday wants to know if you got his email. — Скільки тут clauses (пар «підмет + дієслово в особовій формі»)?",
+   "options": [
+    "one",
+    "two",
+    "three",
+    "four"
+   ],
+   "answer": 2,
+   "why": "Три: головна *The man … wants to know*, означальна *who called yesterday* і додаткова *if you got his email*. *to know* — інфінітив, а не дієслово в особовій формі, тому окремої clause не утворює."
+  },
+  {
+   "id": "sentence-types-14",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "The plan is risky, however it might work.",
+    "The plan is risky; however, it might work.",
+    "The plan is risky however it might work.",
+    "The plan is risky, however, it might work."
+   ],
+   "answer": 1,
+   "why": "*however* — прислівник, а не сполучник, тому два повні речення перед ним розділяє крапка з комою (або крапка), а після нього стоїть кома. З самими комами виходить comma splice."
+  },
+  {
+   "id": "sentence-types-15",
+   "type": "choice",
+   "q": "___ she arrived, everyone stood up.",
+   "options": [
+    "Then",
+    "However",
+    "And",
+    "When"
+   ],
+   "answer": 3,
+   "why": "Потрібне слово, яке зробить першу частину залежною, — сполучник *when*. *Then* і *However* — прислівники: з ними вийшли б два повні речення через кому (comma splice). *And* не починає залежну частину."
+  },
+  {
+   "id": "sentence-types-16",
+   "type": "choice",
+   "q": "Яке речення написано правильно?",
+   "options": [
+    "Because it was raining, we took a taxi.",
+    "Because it was raining, so we took a taxi.",
+    "Because it was raining. We took a taxi.",
+    "Because of it was raining, we took a taxi."
+   ],
+   "answer": 0,
+   "why": "Причину вже показує *because*, тому *so* зайве («Оскільки…, тому» — калька). *Because it was raining.* окремо — фрагмент. Після *because of* стоїть іменник (*because of the rain*), а не речення."
+  },
+  {
+   "id": "sentence-types-17",
+   "type": "choice",
+   "q": "Яке з цих речень повне, хоча в ньому не видно підмета?",
+   "options": [
+    "Closing the door.",
+    "To close the door.",
+    "Close the door.",
+    "The closed door."
+   ],
+   "answer": 2,
+   "why": "*Close the door.* — наказове речення: підмет *you* мається на увазі, а *close* — дієслово в особовій формі. *Closing…* і *To close…* — неособові форми, *The closed door* — іменник з означенням; усе це фрагменти."
+  },
+  {
+   "id": "sentence-types-18",
+   "type": "fill",
+   "q": "I was hungry, ___ I made a sandwich.",
+   "answer": [
+    "so"
+   ],
+   "why": "Друга частина — наслідок першої: *so* («тому»). Обидві частини рівноправні, це складносурядне речення з комою перед сполучником.",
+   "hint": "(тому)"
+  },
+  {
+   "id": "sentence-types-19",
+   "type": "fill",
+   "q": "She wanted to come, ___ she had to work.",
+   "answer": [
+    "but",
+    "yet"
+   ],
+   "why": "Протиставлення двох рівноправних частин — *but* (книжніше *yet*). Перед сполучником між двома повними реченнями — кома.",
+   "hint": "(але)"
+  },
+  {
+   "id": "sentence-types-20",
+   "type": "fill",
+   "q": "We can walk, ___ we can take the bus.",
+   "answer": [
+    "or"
+   ],
+   "why": "Вибір між двома можливостями — *or*. Це складносурядне речення: обидві частини можуть стояти окремо.",
+   "hint": "(або)"
+  },
+  {
+   "id": "sentence-types-21",
+   "type": "fill",
+   "q": "___ it was raining, we went for a walk.",
+   "answer": [
+    "Although",
+    "Though",
+    "Even though"
+   ],
+   "why": "Поступка («хоча») — *although / though / even though*. Сполучник робить першу частину залежною; вона стоїть на початку, тому після неї кома. *but* у другій частині вже не потрібне.",
+   "hint": "(хоча)"
+  },
+  {
+   "id": "sentence-types-22",
+   "type": "fill",
+   "q": "He failed the exam ___ he hadn't studied.",
+   "answer": [
+    "because",
+    "as",
+    "since"
+   ],
+   "why": "Причина — *because* (також *as*, *since*). Залежна частина стоїть після головної, тому кома не потрібна.",
+   "hint": "(бо)"
+  },
+  {
+   "id": "sentence-types-23",
+   "type": "fill",
+   "q": "I'll call you ___ I get home.",
+   "answer": [
+    "when"
+   ],
+   "why": "Час — *when*. Залежна частина *when I get home* стоїть після головної, без коми. Після *when* про майбутнє вживають теперішній час (*get*, а не *will get*).",
+   "hint": "(коли)"
+  },
+  {
+   "id": "sentence-types-24",
+   "type": "fill",
+   "q": "___ is snowing outside.",
+   "answer": [
+    "It"
+   ],
+   "why": "В англійському реченні має бути підмет. Для погоди це формальне *it*: *It is snowing.* Без нього вийде фрагмент *Is snowing outside*."
+  },
+  {
+   "id": "sentence-types-25",
+   "type": "fill",
+   "q": "___ are two reasons for this decision.",
+   "answer": [
+    "There"
+   ],
+   "why": "Коли повідомляємо, що щось існує, місце підмета займає *there*: *There are two reasons.* Почати речення одразу з *Are* можна лише в питанні."
+  },
+  {
+   "id": "sentence-types-26",
+   "type": "fill",
+   "q": "She didn't call, ___ did she write.",
+   "answer": [
+    "nor",
+    "neither"
+   ],
+   "why": "*nor* (рідше *neither*) приєднує друге заперечне речення; після нього порядок слів як у питанні: *nor did she write*. Сам сполучник уже заперечний, тому *didn't* не повторюють.",
+   "hint": "(і не…)"
+  },
+  {
+   "id": "sentence-types-27",
+   "type": "fill",
+   "q": "The flat is small; ___, it is very bright.",
+   "answer": [
+    "however",
+    "nevertheless",
+    "nonetheless",
+    "still"
+   ],
+   "why": "Після крапки з комою стоїть прислівник протиставлення: *however* (або *nevertheless / nonetheless / still*), після нього — кома. Сполучник *but* після крапки з комою і з комою після себе не вживають.",
+   "hint": "(проте)"
+  },
+  {
+   "id": "sentence-types-28",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "tired",
+    "so",
+    "I",
+    "went",
+    "to",
+    "bed",
+    "early"
+   ],
+   "answer": [
+    "I was tired so I went to bed early"
+   ],
+   "why": "Дві рівноправні частини з'єднані *so*; на письмі перед ним кома: *I was tired, so I went to bed early.*",
+   "hint": "Я втомився, тож ліг спати рано."
+  },
+  {
+   "id": "sentence-types-29",
+   "type": "order",
+   "words": [
+    "Although",
+    "he",
+    "is",
+    "rich",
+    "he",
+    "is",
+    "not",
+    "happy"
+   ],
+   "answer": [
+    "Although he is rich he is not happy",
+    "He is not happy although he is rich"
+   ],
+   "why": "Залежна частина з *although* може стояти першою (тоді після неї кома) або другою (без коми). *but* не додають.",
+   "hint": "Хоча він багатий, він не щасливий."
+  },
+  {
+   "id": "sentence-types-30",
+   "type": "order",
+   "words": [
+    "We",
+    "left",
+    "when",
+    "the",
+    "rain",
+    "stopped"
+   ],
+   "answer": [
+    "We left when the rain stopped",
+    "When the rain stopped we left"
+   ],
+   "why": "Складнопідрядне речення: головна частина *we left* і залежна *when the rain stopped*. Якщо залежна стоїть першою, після неї кома.",
+   "hint": "Ми пішли, коли дощ ущух."
+  },
+  {
+   "id": "sentence-types-31",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "hard",
+    "to",
+    "find",
+    "a",
+    "good",
+    "job"
+   ],
+   "answer": [
+    "It is hard to find a good job"
+   ],
+   "why": "Підмет обов'язковий: формальне *it* на початку, а справжній зміст — в інфінітиві *to find a good job*.",
+   "hint": "Важко знайти добру роботу."
+  },
+  {
+   "id": "sentence-types-32",
+   "type": "order",
+   "words": [
+    "She",
+    "cooks",
+    "dinner",
+    "and",
+    "they",
+    "wash",
+    "the",
+    "dishes"
+   ],
+   "answer": [
+    "She cooks dinner and they wash the dishes",
+    "They wash the dishes and she cooks dinner"
+   ],
+   "why": "Складносурядне речення: дві частини зі своїми підметами й дієсловами (*she cooks*, *they wash*), з'єднані *and*.",
+   "hint": "Вона готує вечерю, а вони миють посуд."
+  },
+  {
+   "id": "sentence-types-33",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "a",
+    "small",
+    "café",
+    "near",
+    "my",
+    "office"
+   ],
+   "answer": [
+    "There is a small café near my office",
+    "Near my office there is a small café"
+   ],
+   "why": "Просте речення з формальним підметом *there*: *There is* + те, що існує, + місце. Обставину місця можна винести на початок.",
+   "hint": "Біля мого офісу є маленьке кафе."
+  }
+ ]
+}

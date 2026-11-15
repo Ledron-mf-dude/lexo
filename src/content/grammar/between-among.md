@@ -14,6 +14,7 @@ tags: [between, among, amongst, між, серед, divide between, among friend
 - Більше двох, але кожен названий окремо: *Switzerland lies **between** France, Germany, Austria and Italy.*
 - Відносини, угоди, вибір: *an agreement **between** the three companies*, *choose **between** A, B and C*.
 - Проміжок часу чи числа: ***between** 5 and 6 o'clock*, ***between** 20 and 30 people*.
+- «Між нами (кажучи)»: ***between** you and me* — після прийменника об'єктна форма *me*, не *I*.
 
 ## Among: у групі
 
@@ -21,6 +22,7 @@ tags: [between, among, amongst, між, серед, divide between, among friend
 - Частина групи: *She was **among** the first to arrive.* = одна з перших.
 - Поширене в групі: *The idea is popular **among** students.*
 - Розподіл у групі: *The money was shared **among** the volunteers.*
+- Сталі вирази: ***among** other things* — «серед іншого»; *you're **among** friends* — «ти серед друзів».
 
 **amongst** — те саме, частіше в британській і книжній мові.
 
@@ -48,3 +50,5 @@ tags: [between, among, amongst, між, серед, divide between, among friend
 - ✗ *I'll call you between 2 to 3 o'clock.* → ✓ *I'll call you between 2 **and** 3 o'clock.*
 - ✗ *He was between the first people to see the film.* → ✓ *He was **among** the first people to see the film.*
 - ✗ *The house stands between the trees of an old forest.* → ✓ *The house stands **among** the trees of an old forest.*
+- ✗ *This singer is very popular between teenagers.* → ✓ *This singer is very popular **among** teenagers.* / *This singer is very popular **with** teenagers.*
+- ✗ *I can't choose among the red dress and the blue one.* → ✓ *I can't choose **between** the red dress and the blue one.*

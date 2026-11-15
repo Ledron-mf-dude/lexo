@@ -22,12 +22,14 @@ tags: [perfect aspect, present perfect, past perfect, future perfect, perfect in
 
 Окремі часи — у «Present Perfect: simple, continuous і різниця з Past Simple», «Past Perfect Simple і Past Perfect Continuous» і «Future Continuous, Future Perfect і Future Perfect Continuous».
 
+У питаннях і запереченнях змінюється лише перше допоміжне слово: ***Have** you finished?* / *She **hadn't** finished.* / ***Will** they **have** finished?* / *He seems **not to have** noticed.* / ***Not having** read the book, I can't comment.*
+
 ## Simple чи Continuous у перфекті
 
 - **Simple** — результат, кількість: *I'**ve written** three emails.*
 - **Continuous** — процес, тривалість, сліди: *I'**ve been writing** emails all morning.* / *Your hands are dirty — have you **been working** in the garden?*
 
-Те саме в минулому й майбутньому: *She **had been waiting** for an hour.* / *By June I'**ll have been working** here for ten years.*
+Те саме в минулому й майбутньому: *She **had been waiting** for an hour.* / *By June I'**ll have been working** here for ten years.* Дієслова стану лишаються в Simple: *I'**ve known** her for years.* Докладно — у «Present Perfect Continuous: форми і вживання» і «Past Perfect Continuous: форми і вживання».
 
 ## Коли перфект не потрібен
 
@@ -36,7 +38,16 @@ tags: [perfect aspect, present perfect, past perfect, future perfect, perfect in
 - *I **saw** her yesterday.* (не *have seen*)
 - ***When did** you **finish** the report?* — *when* питає про конкретний момент.
 
-Новину часто повідомляють у Present Perfect, а подробиці — у Past Simple: *There'**s been** an accident. A car **hit** a tree at about six.*
+Новину часто повідомляють у Present Perfect, а подробиці — у Past Simple: *There'**s been** an accident. A car **hit** a tree at about six.* Вибір між цими двома часами — у «Present Perfect чи Past Simple».
+
+## Since: який час після нього
+
+| У підрядному з *since* | Коли | Приклад |
+| --- | --- | --- |
+| Past Simple | точка початку — подія | *I've known her **since we met** at university.* |
+| Present Perfect | стан, що сам триває досі | ***Since I've lived** here, I've made a lot of friends.* |
+
+У головній частині — перфект. Виняток — *It's … since*: *It's (It's been) three years **since** we last **spoke**.* У минулому: *It **was** years since I **had seen** him.*
 
 ## The first time, the best, the only
 
@@ -63,6 +74,12 @@ tags: [perfect aspect, present perfect, past perfect, future perfect, perfect in
 - *He is said **to have earned** millions.*
 - *I'd like **to have seen** her face!* — шкода, що не бачив.
 - *You were supposed **to have finished** by now.*
+
+Тривала форма — **to have been + -ing**: *She seems **to have been crying**.* / *He is believed **to have been living** abroad for years.*
+
+## Перфект для припущень
+
+*will have + V3* — упевнене припущення про те, що вже сталося: *Don't phone — they'**ll have gone** to bed.* Слабша впевненість і жаль — через модальні: *She **may have missed** the train.* / *You **should have told** me.* Див. «Модальні дієслова в минулому: should have, could have, must have».
 
 Детальніше — у «Форми інфінітива (Present, Continuous, Perfect)».
 
@@ -106,6 +123,8 @@ Continuous-перфект у пасиві (*has been being repaired*) майже
 - «Я закінчив» (і це важливо зараз) — *I've finished*; «Я закінчив учора» — *I finished yesterday*.
 - «Це вперше, коли я…» — *It's the first time I've…*
 - «Коли закінчу, подзвоню» — *when I've finished*: без *will*.
+- «Відколи я тут живу…» — *Since I've lived here…*; «відколи я переїхав» — *since I moved*.
+- «Кажуть, він жив у Парижі» — *He is said **to have lived** in Paris*: минуле після *is said* передає перфектний інфінітив, а не *to lived*.
 
 ## Типові помилки
 
@@ -116,3 +135,6 @@ Continuous-перфект у пасиві (*has been being repaired*) майже
 - ✗ *When have you finished the report?* → ✓ *When **did** you **finish** the report?*
 - ✗ *By 2030 they will have build the bridge.* → ✓ *By 2030 they will have **built** the bridge.*
 - ✗ *The report has been wrote by the whole team.* → ✓ *The report has been **written** by the whole team.*
+- ✗ *It's three years since we have last spoken.* → ✓ *It's three years since we last **spoke**.*
+- ✗ *She seems to have been cry all night.* → ✓ *She seems to have been **crying** all night.*
+- ✗ *Not have read the book, I can't comment on it.* → ✓ *Not **having** read the book, I can't comment on it.*

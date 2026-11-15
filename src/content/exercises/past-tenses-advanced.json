@@ -252,7 +252,7 @@
   {
    "id": "past-tenses-advanced-20",
    "type": "choice",
-   "q": "The Prime Minister has resigned. She ___ her decision at a press conference this morning.",
+   "q": "The Prime Minister has resigned. She ___ her decision at a press conference last night.",
    "options": [
     "announced",
     "has announced",
@@ -260,7 +260,7 @@
     "had announced"
    ],
    "answer": 0,
-   "why": "Подробиці з часом (*this morning*) — Past Simple: *announced*. *has announced* — не з конкретним часом у переказі деталей; *announces* — теперішній; *had announced* — передминуле без причини."
+   "why": "Подробиці з названим завершеним часом (*last night*) — Past Simple: *announced*. *has announced* не поєднують із *last night*; *announces* — теперішній; *had announced* — потребує пізнішої точки в минулому."
   },
   {
    "id": "past-tenses-advanced-21",
@@ -316,6 +316,59 @@
     "The President has arrived in Kyiv"
    ],
    "why": "Новину оголошують Present Perfect."
+  },
+  {
+   "id": "past-tenses-advanced-25",
+   "type": "choice",
+   "q": "I ___ to Olha the other day, and she mentioned you're looking for a flat.",
+   "options": [
+    "have talked",
+    "was talking",
+    "had been talked",
+    "talk"
+   ],
+   "answer": 1,
+   "why": "Past Continuous подає розмову як побіжну, вступ до головного: *I was talking to Olha the other day…* *have talked* не вживають із *the other day*; *had been talked* — пасив; *talk* — теперішній час."
+  },
+  {
+   "id": "past-tenses-advanced-26",
+   "type": "choice",
+   "q": "She had grown up in a small village. Her father ___ a teacher, and the family moved to Kyiv when she was ten.",
+   "options": [
+    "has been",
+    "is being",
+    "was",
+    "would to be"
+   ],
+   "answer": 2,
+   "why": "Past Perfect «відкриває» передісторію, а далі її ведуть у Past Simple: *Her father was a teacher.* *has been* — теперішній відлік; *is being* — тимчасова поведінка зараз; *would to be* — неграматично."
+  },
+  {
+   "id": "past-tenses-advanced-27",
+   "type": "fill",
+   "q": "I was ___ (think) of selling the car, but I've changed my mind.",
+   "answer": [
+    "thinking"
+   ],
+   "why": "*I was thinking of* + *-ing* — намір, який не був остаточним і змінився."
+  },
+  {
+   "id": "past-tenses-advanced-28",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "hoping",
+    "you",
+    "could",
+    "join",
+    "us"
+   ],
+   "answer": [
+    "I was hoping you could join us"
+   ],
+   "why": "*I was hoping you could…* — м'яке запрошення; минулий час тут лише пом'якшує.",
+   "hint": "Я сподівався, що ви зможете до нас приєднатися."
   }
  ]
 }

@@ -5,39 +5,39 @@
    "type": "choice",
    "q": "Who are you talking ___?",
    "options": [
-    "to",
     "—",
+    "to",
     "at",
     "in"
    ],
-   "answer": 0,
-   "why": "У питаннях прийменник зазвичай стоїть у кінці: *Who are you talking to?*"
+   "answer": 1,
+   "why": "У питанні питальне слово йде на початок, а прийменник дієслова *talk to* лишається в кінці: *Who are you talking to?* Без прийменника питання неповне; *talk at* означає «говорити, не слухаючи», а *talk in* вимагає мови (*talk in English*)."
   },
   {
    "id": "prepositions-advanced-2",
    "type": "choice",
    "q": "That's the house I grew up ___.",
    "options": [
-    "in",
-    "—",
     "at which",
+    "—",
+    "in",
     "where"
    ],
-   "answer": 0,
-   "why": "*grow up in* — прийменник лишається в кінці підрядного."
+   "answer": 2,
+   "why": "*Grow up in a house*: в означальному підрядному без *which* прийменник лишається в кінці — *the house I grew up in*. *At which* і *where* мали б стояти перед *I grew up*, а не після нього; без прийменника підрядне неповне."
   },
   {
    "id": "prepositions-advanced-3",
    "type": "choice",
    "q": "the house ___ I grew up (формально)",
    "options": [
-    "in which",
+    "in where",
     "in that",
     "which in",
-    "in where"
+    "in which"
    ],
-   "answer": 0,
-   "why": "Формально — прийменник перед *which*: *in which*. *in that* — після прийменника *that* не вживають; *which in* — неправильний порядок; *in where* — подвійний прийменник."
+   "answer": 3,
+   "why": "У формальному стилі прийменник переносять уперед, і тоді можливе лише *which*: *the house in which I grew up*. Після прийменника *that* не вживають, *which in* має неправильний порядок, а *in where* подвоює значення місця."
   },
   {
    "id": "prepositions-advanced-4",
@@ -50,46 +50,46 @@
     "whom to"
    ],
    "answer": 0,
-   "why": "Формально прийменник ставимо перед *whom*: *the person to whom I spoke*."
+   "why": "Формально прийменник ставлять перед відносним займенником, а після прийменника про людину можливе тільки *whom*: *the person to whom I spoke*. *To who* і *to that* — помилки, *whom to* — неправильний порядок."
   },
   {
    "id": "prepositions-advanced-5",
    "type": "choice",
    "q": "There's nothing to worry ___.",
    "options": [
-    "about",
     "—",
+    "about",
     "for",
     "of"
    ],
-   "answer": 0,
-   "why": "*nothing to worry about* — прийменник у кінці."
+   "answer": 1,
+   "why": "Інфінітив після *nothing* зберігає прийменник дієслова: *worry about something* → *nothing to worry about*. Без прийменника речення неповне, а *worry for* і *worry of* у цьому значенні не вживають."
   },
   {
    "id": "prepositions-advanced-6",
    "type": "choice",
    "q": "I need a chair to sit ___.",
    "options": [
-    "on",
-    "—",
     "at",
+    "—",
+    "on",
     "to"
    ],
-   "answer": 0,
-   "why": "*a chair to sit on* — без *on* речення неповне."
+   "answer": 2,
+   "why": "Перевіряємо звичайним реченням: *sit on a chair*, отже *a chair to sit on*. Без *on* незрозуміло, як стілець пов'язаний із дією; *sit at* кажуть про стіл, а не про стілець."
   },
   {
    "id": "prepositions-advanced-7",
    "type": "choice",
    "q": "___ at the hotel, we had dinner.",
    "options": [
-    "On arriving",
+    "In arrive",
     "On arrive",
     "On arrived",
-    "In arrive"
+    "On arriving"
    ],
-   "answer": 0,
-   "why": "*On arriving* — щойно приїхавши (*on* + *-ing*). *On arrive*, *On arrived*, *In arrive* — після прийменника потрібне *-ing*."
+   "answer": 3,
+   "why": "*On* + *-ing* означає «щойно зробивши»: *On arriving at the hotel, we had dinner.* Після прийменника дієслово завжди має форму *-ing*, тому *On arrive* й *On arrived* неможливі, а *in* такого значення не має."
   },
   {
    "id": "prepositions-advanced-8",
@@ -102,33 +102,33 @@
     "of"
    ],
    "answer": 0,
-   "why": "Перед *that*-реченням прийменник не ставимо: *aware that*. *of that* і *about that* — прийменник перед *that*-реченням не ставлять; *of he is busy* — після *of* потрібен іменник або *-ing*."
+   "why": "Перед *that*-реченням прийменник зникає: *aware of the problem*, але *aware that he is busy*. *Of that* і *about that* ставлять прийменник перед *that*-реченням, а після самого *of* потрібен іменник або *-ing*. Можна ще *aware of the fact that…*"
   },
   {
    "id": "prepositions-advanced-9",
    "type": "choice",
    "q": "It depends on ___ you mean.",
    "options": [
-    "what",
     "that",
+    "what",
     "—",
     "which that"
    ],
-   "answer": 0,
-   "why": "Прийменник + *wh*-слово: *depends on what you mean*. *that* після прийменника не стоїть; без слова — *depends on you mean* неграматично; *which that* — подвоєння."
+   "answer": 1,
+   "why": "Після прийменника можливе *wh*-речення: *It depends on what you mean.* *That*-речення після прийменника не стоїть, без сполучного слова речення розпадається, а *which that* — подвоєння."
   },
   {
    "id": "prepositions-advanced-10",
    "type": "choice",
    "q": "I'm writing ___ my company. (від імені)",
    "options": [
-    "on behalf of",
-    "in behalf for",
     "by behalf of",
+    "in behalf for",
+    "on behalf of",
     "on behalf to"
    ],
-   "answer": 0,
-   "why": "*on behalf of* — від імені. *in behalf for*, *by behalf of*, *on behalf to* — сталий вираз лише *on behalf of*."
+   "answer": 2,
+   "why": "«Від імені» — сталий складений прийменник *on behalf of*: *I'm writing on behalf of my company.* Жодне слово в ньому не змінюється: ні *in behalf*, ні *by behalf*, ні *behalf to*."
   },
   {
    "id": "prepositions-advanced-11",
@@ -137,7 +137,7 @@
    "answer": [
     "hearing"
    ],
-   "why": "*to* у *look forward to* — прийменник, тому *-ing*."
+   "why": "У *look forward to* слово *to* — прийменник, а не частка інфінітива (після нього можна поставити іменник: *look forward to the weekend*). Тому дієслово має форму *-ing*: *look forward to hearing*."
   },
   {
    "id": "prepositions-advanced-12",
@@ -146,7 +146,7 @@
    "answer": [
     "saying"
    ],
-   "why": "Після прийменника — *-ing*: *without saying*."
+   "why": "Після будь-якого прийменника дієслово стоїть у формі *-ing*: *without saying goodbye*. Інфінітив після *without* неможливий."
   },
   {
    "id": "prepositions-advanced-13",
@@ -155,16 +155,17 @@
    "answer": [
     "terms"
    ],
-   "why": "*in terms of* — з погляду."
+   "why": "*In terms of* — складений прийменник «з погляду, щодо (якогось аспекту)»: *In terms of price, this is the best option.* Слово *terms* тут завжди в множині."
   },
   {
    "id": "prepositions-advanced-14",
    "type": "fill",
-   "q": "It's worth looking ___. (варто розібратися)",
+   "q": "The complaint sounds serious. It's worth looking ___.",
    "answer": [
     "into"
    ],
-   "why": "*look into* — розібратися; прийменник у кінці."
+   "why": "*Look into something* — розслідувати, розібратися. Після *worth* + *-ing* прийменник лишається в кінці, бо його додаток (*the complaint, it*) став підметом: *It's worth looking into.*",
+   "hint": "(look ___ = розслідувати, розібратися)"
   },
   {
    "id": "prepositions-advanced-15",
@@ -179,7 +180,7 @@
    "answer": [
     "Who did you go with"
    ],
-   "why": "Прийменник у кінці питання: *Who did you go with?*",
+   "why": "*Go with someone*: у питанні *who* переходить на початок, а *with* лишається в кінці — *Who did you go with?* Варіант *With whom did you go?* дуже формальний.",
    "hint": "З ким ти ходив?"
   },
   {
@@ -197,7 +198,7 @@
    "answer": [
     "That is not what I asked for"
    ],
-   "why": "*ask for* — прийменник лишається в кінці.",
+   "why": "*Ask for something*: у підрядному з *what* («те, що») прийменник стоїть у кінці — *what I asked for*. Перенести його наперед тут неможливо.",
    "hint": "Це не те, що я просив."
   },
   {
@@ -214,7 +215,7 @@
    "answer": [
     "She is easy to talk to"
    ],
-   "why": "*talk to* — прийменник після інфінітива в кінці.",
+   "why": "Після *easy / hard / nice* + інфінітив прийменник дієслова зберігається: *talk to her* → *She is easy to talk to.* Без *to* вийшло б, що «говорять її».",
    "hint": "З нею легко говорити."
   },
   {
@@ -232,7 +233,7 @@
    "answer": [
     "There is nothing to be afraid of"
    ],
-   "why": "*afraid of* — прийменник у кінці.",
+   "why": "Прикметник *afraid* вживається з *of*; після інфінітива *to be afraid* прийменник лишається в кінці: *nothing to be afraid of* — «нема чого боятися».",
    "hint": "Нема чого боятися."
   },
   {
@@ -240,13 +241,13 @@
    "type": "choice",
    "q": "My grandmother is very easy to talk ___.",
    "options": [
-    "to",
+    "at",
     "—",
     "with of",
-    "at"
+    "to"
    ],
-   "answer": 0,
-   "why": "Прийменник залишається після інфінітива: *easy to talk to*. Без прийменника — неграматично; *with of* — подвоєння; *talk at* — «говорити, не слухаючи»."
+   "answer": 3,
+   "why": "Після *easy* + інфінітив прийменник дієслова лишається: *talk to my grandmother* → *My grandmother is easy to talk to.* Без прийменника неграматично, *with of* — подвоєння, а *talk at* означає «говорити, не слухаючи»."
   },
   {
    "id": "prepositions-advanced-20",
@@ -259,46 +260,46 @@
     "on"
    ],
    "answer": 0,
-   "why": "*worry about* — прийменник у кінці: *nothing to worry about*. Без нього — неповне; *for* і *on* з *worry* так не вживають."
+   "why": "*Worry about something* → *nothing to worry about*: прийменник стоїть у кінці після інфінітива. Без нього речення неповне, а *worry for* і *worry on* так не вживають."
   },
   {
    "id": "prepositions-advanced-21",
    "type": "choice",
    "q": "He hates being laughed ___.",
    "options": [
-    "at",
     "—",
+    "at",
     "on",
     "to"
    ],
-   "answer": 0,
-   "why": "Пасив дієслова *laugh at* — прийменник залишається: *being laughed at*. Без *at* — неграматично; *on* і *to* — неправильні прийменники."
+   "answer": 1,
+   "why": "Пасив дієслова з прийменником зберігає прийменник: *laugh at him* → *He hates being laughed at.* Без *at* форма неграматична, а *laugh on / to* не існує."
   },
   {
    "id": "prepositions-advanced-22",
    "type": "choice",
    "q": "I need a friend I can rely ___.",
    "options": [
-    "on",
-    "—",
     "to",
+    "—",
+    "on",
     "at"
    ],
-   "answer": 0,
-   "why": "*rely on* — прийменник у кінці означального: *a friend I can rely on*. Без нього — неповне; *to* і *at* — неправильні прийменники."
+   "answer": 2,
+   "why": "*Rely on someone*: в означальному підрядному без *who* прийменник стоїть у кінці — *a friend I can rely on*. Без нього підрядне неповне; *rely to / at* — неправильне керування."
   },
   {
    "id": "prepositions-advanced-23",
    "type": "choice",
    "q": "The complaint was dealt ___ immediately.",
    "options": [
-    "with",
+    "by with",
     "—",
     "about",
-    "by with"
+    "with"
    ],
-   "answer": 0,
-   "why": "Пасив *deal with* — *was dealt with*. Без *with* — неграматично; *about* — неправильний прийменник; *by with* — подвоєння."
+   "answer": 3,
+   "why": "Пасив *deal with*: *They dealt with the complaint* → *The complaint was dealt with.* Прийменник лишається одразу після дієслова; без нього *was dealt* означало б «була роздана» (про карти), *about* — неправильне керування, *by with* — подвоєння."
   },
   {
    "id": "prepositions-advanced-24",
@@ -317,7 +318,175 @@
    "answer": [
     "She is a very easy person to work with"
    ],
-   "why": "Прийменник після інфінітива залишається: *to work with*."
+   "why": "*Work with a person* → *an easy person to work with*: після іменника з інфінітивом прийменник стоїть у кінці. Без *with* зв'язок між людиною і дією губиться.",
+   "hint": "З нею дуже легко працювати."
+  },
+  {
+   "id": "prepositions-advanced-25",
+   "type": "choice",
+   "q": "She has three brothers, two of ___ live abroad.",
+   "options": [
+    "who",
+    "whom",
+    "which",
+    "them"
+   ],
+   "answer": 1,
+   "why": "Кількісне слово + *of* + відносний займенник: про людей — *two of whom*, про речі — *two of which*. Після прийменника *who* неможливе, а *two of them live abroad* було б окремим реченням: після коми воно вимагає сполучника або крапки."
+  },
+  {
+   "id": "prepositions-advanced-26",
+   "type": "choice",
+   "q": "The meeting lasted three hours, ___ which nobody mentioned the budget.",
+   "options": [
+    "while",
+    "at",
+    "during",
+    "among"
+   ],
+   "answer": 2,
+   "why": "Є прийменники, які не можна залишити в кінці: *during, since, beyond, because of* та інші з обставинним значенням. Вони завжди стоять перед *which*: *three hours, during which…* *While* — сполучник, після нього *which* не вживають; *at* і *among* не передають тривалості."
+  },
+  {
+   "id": "prepositions-advanced-27",
+   "type": "choice",
+   "q": "It all depends on ___ the bank approves the loan.",
+   "options": [
+    "if",
+    "that",
+    "what",
+    "whether"
+   ],
+   "answer": 3,
+   "why": "Після прийменника «чи» передають словом *whether*: *depends on whether…* У розмові трапляється *depends on if*, але в нормативній і письмовій мові після прийменника *if* уникають. *That*-речення після прийменника не стоїть, а *what* потребувало б ролі додатка в підрядному.",
+   "hint": "(нормативний, письмовий стиль)"
+  },
+  {
+   "id": "prepositions-advanced-28",
+   "type": "choice",
+   "q": "We had real difficulty ___ a parking space near the stadium.",
+   "options": [
+    "finding",
+    "to find",
+    "find",
+    "for finding"
+   ],
+   "answer": 0,
+   "why": "*Have difficulty (in) doing something*: прийменник *in* зазвичай пропускають, але форма *-ing* лишається. Так само *have trouble finding*, *spend time doing*, *there's no point (in) waiting*. Інфінітив після *difficulty* в цій конструкції — помилка."
+  },
+  {
+   "id": "prepositions-advanced-29",
+   "type": "choice",
+   "q": "Writers need a quiet place in which ___.",
+   "options": [
+    "working",
+    "to work",
+    "work",
+    "worked"
+   ],
+   "answer": 1,
+   "why": "Формальна конструкція «прийменник + *which* + *to*-інфінітив»: *a place in which to work* = нейтральне *a place to work in*. Після *in which* без підмета можливий лише *to*-інфінітив; форма *-ing* чи гола основа тут неграматичні."
+  },
+  {
+   "id": "prepositions-advanced-30",
+   "type": "choice",
+   "q": "The extent ___ prices have risen has surprised everyone.",
+   "options": [
+    "in which",
+    "of which",
+    "to which",
+    "which"
+   ],
+   "answer": 2,
+   "why": "Іменник *extent* керує прийменником *to* (*to a great extent*), тому — *the extent to which*. У таких сталих поєднаннях (*the extent to which, the way in which, the degree to which*) прийменник завжди стоїть попереду."
+  },
+  {
+   "id": "prepositions-advanced-31",
+   "type": "choice",
+   "q": "The solution ___ was surprisingly simple.",
+   "options": [
+    "with which they came up",
+    "up with which they came",
+    "which they came up",
+    "they came up with"
+   ],
+   "answer": 3,
+   "why": "Частинки фразового дієслова не розривають і не переносять уперед: *come up with* лишається цілим у кінці підрядного — *the solution they came up with*. *With which they came up* звучить неприродно, а без *with* дієслово втрачає додаток."
+  },
+  {
+   "id": "prepositions-advanced-32",
+   "type": "fill",
+   "q": "When it comes to ___ (cook), my brother is hopeless.",
+   "answer": [
+    "cooking"
+   ],
+   "why": "У виразі *when it comes to* слово *to* — прийменник (*when it comes to money*), тому після нього *-ing*: *when it comes to cooking*."
+  },
+  {
+   "id": "prepositions-advanced-33",
+   "type": "fill",
+   "q": "She insisted ___ paying for everyone's dinner.",
+   "answer": [
+    "on"
+   ],
+   "why": "*Insist on* + *-ing*: *She insisted on paying.* Перед *that*-реченням прийменник зникає: *She insisted that she should pay.*"
+  },
+  {
+   "id": "prepositions-advanced-34",
+   "type": "fill",
+   "q": "He has written five novels, none of ___ has been translated into Ukrainian.",
+   "answer": [
+    "which"
+   ],
+   "why": "Кількісне слово + *of which* про речі: *five novels, none of which…* Про людей було б *none of whom*. *Them* тут неможливе: після коми немає сполучника."
+  },
+  {
+   "id": "prepositions-advanced-35",
+   "type": "fill",
+   "q": "Many employees object to ___ (work) at weekends.",
+   "answer": [
+    "working"
+   ],
+   "why": "*Object to* — заперечувати проти чогось; *to* тут прийменник, тому *-ing*: *object to working*. Порівняйте: *object to the plan*."
+  },
+  {
+   "id": "prepositions-advanced-36",
+   "type": "order",
+   "words": [
+    "It",
+    "depends",
+    "on",
+    "what",
+    "you",
+    "mean",
+    "by",
+    "success"
+   ],
+   "answer": [
+    "It depends on what you mean by success"
+   ],
+   "why": "Після прийменника *on* стоїть *wh*-речення: *depends on what you mean*. Далі — *mean by something* («мати на увазі під чимось»).",
+   "hint": "Це залежить від того, що ви розумієте під успіхом."
+  },
+  {
+   "id": "prepositions-advanced-37",
+   "type": "order",
+   "words": [
+    "He",
+    "has",
+    "two",
+    "sisters",
+    "both",
+    "of",
+    "whom",
+    "are",
+    "doctors"
+   ],
+   "answer": [
+    "He has two sisters, both of whom are doctors"
+   ],
+   "why": "*Both of whom* — кількісне слово + *of* + *whom* про людей. Таке підрядне відділяють комою й не починають із *who*.",
+   "hint": "Він має двох сестер, і обидві — лікарки."
   }
  ]
 }

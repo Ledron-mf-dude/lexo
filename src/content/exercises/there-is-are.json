@@ -306,6 +306,178 @@
     "appears"
    ],
    "why": "*There seems to be* — «здається, є»: *There seems to be a problem.* *appears* — той самий зміст, трохи формальніше."
+  },
+  {
+   "id": "there-is-are-25",
+   "type": "choice",
+   "q": "There is a new café in our street. ___ is very cosy.",
+   "options": [
+    "There",
+    "They",
+    "Its",
+    "It"
+   ],
+   "answer": 3,
+   "why": "*There is* лише вводить нову річ. Далі про вже згадану кав'ярню кажемо *It*: *It is very cosy.* *There is very cosy* — помилка: після *there is* потрібен іменник, а не прикметник. *They* — для множини."
+  },
+  {
+   "id": "there-is-are-26",
+   "type": "choice",
+   "q": "There are two bedrooms in the flat. ___ are quite small.",
+   "options": [
+    "There",
+    "It",
+    "They",
+    "These is"
+   ],
+   "answer": 2,
+   "why": "Спальні вже згадано, і їх дві, тому далі *They are quite small.* *There are quite small* не можна: *there are* вводить іменник. *It* — однина."
+  },
+  {
+   "id": "there-is-are-27",
+   "type": "choice",
+   "q": "— Is there a lift in the building? — No, ___.",
+   "options": [
+    "it isn't",
+    "there aren't",
+    "there not",
+    "there isn't"
+   ],
+   "answer": 3,
+   "why": "Коротка відповідь повторює *there* і дієслово з питання: *Is there…? — No, there isn't.* *it isn't* відповідає на питання *Is it…?*, а *there aren't* — на питання з множиною."
+  },
+  {
+   "id": "there-is-are-28",
+   "type": "choice",
+   "q": "— Are there any eggs? — Yes, ___.",
+   "options": [
+    "they are",
+    "there is",
+    "there are",
+    "it is"
+   ],
+   "answer": 2,
+   "why": "На питання *Are there…?* відповідаємо *Yes, there are.* *they are* — відповідь на *Are they…?*; *there is* — однина, а *eggs* — множина."
+  },
+  {
+   "id": "there-is-are-29",
+   "type": "choice",
+   "q": "There ___ any buses after midnight, so we took a taxi.",
+   "options": [
+    "wasn't",
+    "isn't",
+    "aren't",
+    "weren't"
+   ],
+   "answer": 3,
+   "why": "*took* показує минулий час, а *buses* — множина, тому *There weren't any buses.* *wasn't* — однина; *aren't / isn't* — теперішній час."
+  },
+  {
+   "id": "there-is-are-30",
+   "type": "choice",
+   "q": "___ much sugar in this cake?",
+   "options": [
+    "Are there",
+    "Is it",
+    "Is there",
+    "Has there"
+   ],
+   "answer": 2,
+   "why": "*sugar* — нелічильний іменник, тому однина: *Is there much sugar…?* *Are there* — для множини; *Is it* питало б про вже відому річ, а не про наявність."
+  },
+  {
+   "id": "there-is-are-31",
+   "type": "fill",
+   "q": "There ___ no time to lose. We have to leave now.",
+   "answer": [
+    "is",
+    "'s"
+   ],
+   "why": "*time* — нелічильний іменник, теперішній час (*We have to leave now*), тому *There is no time*. *no* вже робить речення заперечним, тому *isn't* тут не можна."
+  },
+  {
+   "id": "there-is-are-32",
+   "type": "fill",
+   "q": "There ___ many shops in this village now — only one small bakery.",
+   "answer": [
+    "aren't",
+    "are not"
+   ],
+   "why": "*many shops* — множина, а друга частина (*only one small bakery*) показує, що крамниць мало. Тому заперечення *There aren't many shops.*"
+  },
+  {
+   "id": "there-is-are-33",
+   "type": "fill",
+   "q": "How ___ sugar is there in this drink?",
+   "answer": [
+    "much"
+   ],
+   "why": "*sugar* — нелічильний іменник, тому питаємо *How much … is there?* З лічильними у множині було б *How many … are there?*"
+  },
+  {
+   "id": "there-is-are-34",
+   "type": "fill",
+   "q": "In my street ___ is a small park.",
+   "answer": [
+    "there"
+   ],
+   "why": "Навіть коли речення починається з місця, англійській потрібне *there*: *In my street there is a small park.* Калька *In my street is a park* — помилка."
+  },
+  {
+   "id": "there-is-are-35",
+   "type": "order",
+   "words": [
+    "There",
+    "aren't",
+    "any",
+    "chairs",
+    "in",
+    "the",
+    "room"
+   ],
+   "answer": [
+    "There aren't any chairs in the room"
+   ],
+   "hint": "У кімнаті немає стільців.",
+   "why": "Заперечення: *There aren't* + *any* + іменник у множині, місце — в кінці: *There aren't any chairs in the room.*"
+  },
+  {
+   "id": "there-is-are-36",
+   "type": "order",
+   "words": [
+    "How",
+    "many",
+    "people",
+    "were",
+    "there",
+    "at",
+    "the",
+    "party"
+   ],
+   "answer": [
+    "How many people were there at the party"
+   ],
+   "hint": "Скільки людей було на вечірці?",
+   "why": "У питанні з *How many* дієслово стоїть перед *there*: *How many people were there…?* Порядок *there were* — лише у ствердженні."
+  },
+  {
+   "id": "there-is-are-37",
+   "type": "order",
+   "words": [
+    "There",
+    "will",
+    "be",
+    "a",
+    "test",
+    "next",
+    "week"
+   ],
+   "answer": [
+    "There will be a test next week",
+    "Next week there will be a test"
+   ],
+   "hint": "Наступного тижня буде тест.",
+   "why": "Майбутнє: *There will be* + іменник. *be* обов'язкове — *There will a test* помилка. Час можна поставити й на початок: *Next week there will be a test.*"
   }
  ]
 }

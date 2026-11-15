@@ -1,0 +1,209 @@
+{
+ "questions": [
+  {
+   "id": "advice-advise-1",
+   "type": "choice",
+   "q": "Can I give you a piece of ___?",
+   "options": [
+    "advise",
+    "advice",
+    "advices",
+    "advising"
+   ],
+   "answer": 1,
+   "why": "Після *a piece of* потрібен іменник *advice*. *advise* — дієслово; *advices* — множини немає."
+  },
+  {
+   "id": "advice-advise-2",
+   "type": "choice",
+   "q": "The doctor ___ me to drink more water.",
+   "options": [
+    "advised",
+    "adviced",
+    "advice",
+    "gave advice"
+   ],
+   "answer": 0,
+   "why": "Дієслово «порадив» — *advise somebody to do*, минулий час *advised*. *adviced* не існує; *gave advice* не поєднується з *me to drink*."
+  },
+  {
+   "id": "advice-advise-3",
+   "type": "choice",
+   "q": "Thanks for the ___ — it really helped me.",
+   "options": [
+    "advices",
+    "advise",
+    "an advice",
+    "advice"
+   ],
+   "answer": 3,
+   "why": "Іменник після *the* — *advice*. Він нелічильний: без *-s* і без *a/an*."
+  },
+  {
+   "id": "advice-advise-4",
+   "type": "choice",
+   "q": "I'd ___ you not to say anything to her yet.",
+   "options": [
+    "advice",
+    "advising",
+    "advise",
+    "advices"
+   ],
+   "answer": 2,
+   "why": "Після *I'd* (*I would*) потрібне дієслово в базовій формі — *advise*."
+  },
+  {
+   "id": "advice-advise-5",
+   "type": "choice",
+   "q": "His advice ___ very useful.",
+   "options": [
+    "were",
+    "was",
+    "are",
+    "have been"
+   ],
+   "answer": 1,
+   "why": "*advice* — нелічильний, тому дієслово в однині: *was*."
+  },
+  {
+   "id": "advice-advise-6",
+   "type": "choice",
+   "q": "Learning a language takes a lot of ___.",
+   "options": [
+    "practice",
+    "practise",
+    "practices",
+    "practising"
+   ],
+   "answer": 0,
+   "why": "Після *a lot of* — іменник *practice* (так і в BrE, і в AmE). *practise* у BrE — дієслово."
+  },
+  {
+   "id": "advice-advise-7",
+   "type": "choice",
+   "q": "Our lawyer gave us some very good ___.",
+   "options": [
+    "advise",
+    "advices",
+    "advisor",
+    "advice"
+   ],
+   "answer": 3,
+   "why": "*some good …* — нелічильний іменник *advice*. *advisor* — людина (радник), що не узгоджується з *some*."
+  },
+  {
+   "id": "advice-advise-8",
+   "type": "choice",
+   "q": "Tourists are ___ to avoid the area at night.",
+   "options": [
+    "adviced",
+    "advice",
+    "advised",
+    "advising"
+   ],
+   "answer": 2,
+   "why": "Пасив: *be advised to do* — «радять». *adviced* не існує."
+  },
+  {
+   "id": "advice-advise-9",
+   "type": "fill",
+   "q": "My grandmother always has good ___ for me.",
+   "answer": [
+    "advice"
+   ],
+   "why": "Іменник «порада» — *advice*, нелічильний.",
+   "hint": "(advice / advise)"
+  },
+  {
+   "id": "advice-advise-10",
+   "type": "fill",
+   "q": "What would you ___ me to do?",
+   "answer": [
+    "advise"
+   ],
+   "why": "Дієслово після *would you* — *advise*.",
+   "hint": "(advice / advise)"
+  },
+  {
+   "id": "advice-advise-11",
+   "type": "fill",
+   "q": "You need to ___ your speech before Friday. (BrE)",
+   "answer": [
+    "practise",
+    "rehearse"
+   ],
+   "why": "Дієслово в BrE — *practise* (також *rehearse* — репетирувати).",
+   "hint": "(тренувати, BrE)"
+  },
+  {
+   "id": "advice-advise-12",
+   "type": "fill",
+   "q": "He got his driving ___ when he was eighteen. (BrE)",
+   "answer": [
+    "licence"
+   ],
+   "why": "Іменник у BrE — *licence*: *driving licence*."
+  },
+  {
+   "id": "advice-advise-13",
+   "type": "fill",
+   "q": "The experts ___ against travelling there this winter.",
+   "answer": [
+    "advise",
+    "warn"
+   ],
+   "why": "*advise against doing* — радити не робити (також *warn against*).",
+   "hint": "(радять не…)"
+  },
+  {
+   "id": "advice-advise-14",
+   "type": "order",
+   "words": [
+    "Let",
+    "me",
+    "give",
+    "you",
+    "some",
+    "advice"
+   ],
+   "answer": [
+    "Let me give you some advice"
+   ],
+   "why": "*give some advice* — дати пораду; іменник без артикля *a*."
+  },
+  {
+   "id": "advice-advise-15",
+   "type": "order",
+   "words": [
+    "She",
+    "advised",
+    "me",
+    "to",
+    "take",
+    "a",
+    "taxi"
+   ],
+   "answer": [
+    "She advised me to take a taxi"
+   ],
+   "why": "*advise somebody to do*."
+  },
+  {
+   "id": "advice-advise-16",
+   "type": "order",
+   "words": [
+    "I",
+    "practise",
+    "the",
+    "guitar",
+    "every",
+    "evening"
+   ],
+   "answer": [
+    "I practise the guitar every evening",
+    "Every evening I practise the guitar"
+   ],
+   "why": "Британське дієслово *practise* (у BrE на *-se*)."
+  }
+ ]
+}

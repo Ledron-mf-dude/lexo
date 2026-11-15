@@ -1,0 +1,209 @@
+{
+ "questions": [
+  {
+   "id": "borrow-lend-1",
+   "type": "choice",
+   "q": "Could you ___ me your charger? My phone is almost dead.",
+   "options": [
+    "borrow",
+    "owe",
+    "take",
+    "lend"
+   ],
+   "answer": 3,
+   "why": "Просимо **дати** на якийсь час, і після дієслова одразу людина (*me*) — *lend me*. *borrow me* — типова помилка: *borrow* означає «взяти». *owe* — «бути винним»."
+  },
+  {
+   "id": "borrow-lend-2",
+   "type": "choice",
+   "q": "I forgot my wallet. Can I ___ ten euros from you?",
+   "options": [
+    "lend",
+    "owe",
+    "borrow",
+    "give"
+   ],
+   "answer": 2,
+   "why": "Підмет (*I*) бере гроші, далі *from you* — *borrow from*. *lend* означало б, що я даю; *owe from* не кажуть."
+  },
+  {
+   "id": "borrow-lend-3",
+   "type": "choice",
+   "q": "She ___ her car to her sister for the weekend.",
+   "options": [
+    "borrowed",
+    "lent",
+    "owed",
+    "lended"
+   ],
+   "answer": 1,
+   "why": "Вона **дала** машину: *lend something to somebody*, минулий час — *lent*. *borrowed … to* — неправильно, бо *borrow* означає «взяти»; форми *lended* не існує."
+  },
+  {
+   "id": "borrow-lend-4",
+   "type": "choice",
+   "q": "You can ___ up to six books from the library at a time.",
+   "options": [
+    "borrow",
+    "lend",
+    "owe",
+    "give"
+   ],
+   "answer": 0,
+   "why": "Читач бере книжки **з** бібліотеки — *borrow from*. *lend* сказала б про себе бібліотека: *The library lends books.*"
+  },
+  {
+   "id": "borrow-lend-5",
+   "type": "choice",
+   "q": "I ___ Tom fifty pounds — I must pay him back on Friday.",
+   "options": [
+    "lend",
+    "borrow",
+    "own",
+    "owe"
+   ],
+   "answer": 3,
+   "why": "Ще не повернув гроші — *owe somebody money* (бути винним). *lend* — дати в борг, тоді повертав би Том; *own* — «володіти»."
+  },
+  {
+   "id": "borrow-lend-6",
+   "type": "choice",
+   "q": "We ___ the ladder from our neighbours.",
+   "options": [
+    "lent",
+    "owed",
+    "borrowed",
+    "gave"
+   ],
+   "answer": 2,
+   "why": "Ми взяли драбину в сусідів — *borrowed from*. *lent from* — неправильно: *lend* завжди «дати»."
+  },
+  {
+   "id": "borrow-lend-7",
+   "type": "choice",
+   "q": "The bank refused to ___ him the money.",
+   "options": [
+    "borrow",
+    "lend",
+    "loaning",
+    "lent"
+   ],
+   "answer": 1,
+   "why": "Банк дає гроші, після дієслова людина — *lend him the money*. Після *to* потрібна базова форма, тому *lent* і *loaning* не підходять; *borrow him* — помилка."
+  },
+  {
+   "id": "borrow-lend-8",
+   "type": "choice",
+   "q": "He took out a ___ to buy the flat.",
+   "options": [
+    "loan",
+    "lend",
+    "borrow",
+    "owe"
+   ],
+   "answer": 0,
+   "why": "Після артикля потрібен іменник: *take out a loan* — взяти кредит. *lend*, *borrow*, *owe* — дієслова."
+  },
+  {
+   "id": "borrow-lend-9",
+   "type": "fill",
+   "q": "Can I ___ your pen? Mine has stopped working.",
+   "answer": [
+    "borrow",
+    "use"
+   ],
+   "why": "Я прошу взяти на якийсь час — *Can I borrow…?* (також *use*). *lend* тут неможливе: дає не той, хто просить.",
+   "hint": "(позичити)"
+  },
+  {
+   "id": "borrow-lend-10",
+   "type": "fill",
+   "q": "My brother never ___ me his bike when we were children.",
+   "answer": [
+    "lent"
+   ],
+   "why": "Брат (не) давав велосипед: *lend somebody something*, минулий час — *lent*.",
+   "hint": "(lend)"
+  },
+  {
+   "id": "borrow-lend-11",
+   "type": "fill",
+   "q": "Who did you borrow this tent ___?",
+   "answer": [
+    "from"
+   ],
+   "why": "У кого взяли — *borrow from somebody*; у питанні прийменник іде в кінець."
+  },
+  {
+   "id": "borrow-lend-12",
+   "type": "fill",
+   "q": "She lent her lecture notes ___ a classmate.",
+   "answer": [
+    "to"
+   ],
+   "why": "Схема *lend something to somebody*: річ, потім *to* + людина."
+  },
+  {
+   "id": "borrow-lend-13",
+   "type": "fill",
+   "q": "Thanks for paying for lunch. How much do I ___ you?",
+   "answer": [
+    "owe"
+   ],
+   "why": "«Скільки я тобі винен?» — *How much do I owe you?*"
+  },
+  {
+   "id": "borrow-lend-14",
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "lend",
+    "me",
+    "your",
+    "dictionary",
+    "for",
+    "a",
+    "day"
+   ],
+   "answer": [
+    "Can you lend me your dictionary for a day"
+   ],
+   "why": "Просимо дати: *lend* + людина (*me*) + річ."
+  },
+  {
+   "id": "borrow-lend-15",
+   "type": "order",
+   "words": [
+    "I",
+    "borrowed",
+    "this",
+    "jacket",
+    "from",
+    "my",
+    "brother"
+   ],
+   "answer": [
+    "I borrowed this jacket from my brother"
+   ],
+   "why": "Я взяв: *borrow* + річ + *from* + людина."
+  },
+  {
+   "id": "borrow-lend-16",
+   "type": "order",
+   "words": [
+    "She",
+    "never",
+    "lends",
+    "money",
+    "to",
+    "her",
+    "friends"
+   ],
+   "answer": [
+    "She never lends money to her friends"
+   ],
+   "why": "*lend something to somebody*; *never* стоїть перед основним дієсловом."
+  }
+ ]
+}

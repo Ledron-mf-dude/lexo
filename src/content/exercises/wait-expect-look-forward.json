@@ -1,0 +1,213 @@
+{
+ "questions": [
+  {
+   "id": "wait-expect-look-forward-1",
+   "type": "choice",
+   "q": "I've been ___ for the bus for twenty minutes.",
+   "options": [
+    "waiting",
+    "expecting",
+    "looking forward",
+    "awaiting"
+   ],
+   "answer": 0,
+   "why": "Проводжу час, перед додатком *for* — *wait for*. *expect for* не кажуть; *await* — без *for*."
+  },
+  {
+   "id": "wait-expect-look-forward-2",
+   "type": "choice",
+   "q": "We're ___ about forty guests at the wedding.",
+   "options": [
+    "waiting",
+    "waiting for",
+    "looking forward",
+    "expecting"
+   ],
+   "answer": 3,
+   "why": "Розраховуємо, що прийде стільки людей, — *expect*. *waiting for forty guests* означало б, що ми стоїмо й чекаємо."
+  },
+  {
+   "id": "wait-expect-look-forward-3",
+   "type": "choice",
+   "q": "I'm really looking forward ___ you again.",
+   "options": [
+    "to see",
+    "seeing",
+    "to seeing",
+    "for seeing"
+   ],
+   "answer": 2,
+   "why": "*look forward to* + *-ing*: *to seeing*. Інфінітив після *to* тут неможливий."
+  },
+  {
+   "id": "wait-expect-look-forward-4",
+   "type": "choice",
+   "q": "Don't ___ him to help — he never does.",
+   "options": [
+    "wait",
+    "expect",
+    "wait for",
+    "look forward to"
+   ],
+   "answer": 1,
+   "why": "Розраховувати на когось — *expect somebody to do*."
+  },
+  {
+   "id": "wait-expect-look-forward-5",
+   "type": "choice",
+   "q": "Can you ___ for me outside? I'll be five minutes.",
+   "options": [
+    "wait",
+    "expect",
+    "look forward",
+    "await"
+   ],
+   "answer": 0,
+   "why": "Чекати фізично — *wait for me*."
+  },
+  {
+   "id": "wait-expect-look-forward-6",
+   "type": "choice",
+   "q": "I didn't ___ the exam to be so difficult.",
+   "options": [
+    "wait",
+    "wait for",
+    "look forward",
+    "expect"
+   ],
+   "answer": 3,
+   "why": "Вважав інакше — *expect something to be*."
+  },
+  {
+   "id": "wait-expect-look-forward-7",
+   "type": "choice",
+   "q": "I can't ___ to start my new job!",
+   "options": [
+    "expect",
+    "look forward",
+    "wait",
+    "await"
+   ],
+   "answer": 2,
+   "why": "Розмовне «не можу дочекатися» — *I can't wait to do*."
+  },
+  {
+   "id": "wait-expect-look-forward-8",
+   "type": "choice",
+   "q": "The children are looking forward ___ Christmas.",
+   "options": [
+    "for",
+    "to",
+    "on",
+    "at"
+   ],
+   "answer": 1,
+   "why": "*look forward to* + іменник."
+  },
+  {
+   "id": "wait-expect-look-forward-9",
+   "type": "fill",
+   "q": "We are waiting ___ the results of the test.",
+   "answer": [
+    "for"
+   ],
+   "why": "*wait for something*."
+  },
+  {
+   "id": "wait-expect-look-forward-10",
+   "type": "fill",
+   "q": "I look forward to ___ from you soon.",
+   "answer": [
+    "hearing"
+   ],
+   "why": "Кінцівка листа: *look forward to hearing from you*.",
+   "hint": "(hear)"
+  },
+  {
+   "id": "wait-expect-look-forward-11",
+   "type": "fill",
+   "q": "It's going to rain — I ___ it'll be cold too.",
+   "answer": [
+    "expect",
+    "think",
+    "guess",
+    "suppose"
+   ],
+   "why": "Думка, що станеться, — *expect* (також *think*, *guess*, *suppose*).",
+   "hint": "(думаю)"
+  },
+  {
+   "id": "wait-expect-look-forward-12",
+   "type": "fill",
+   "q": "Hurry up! Everybody is ___ for you.",
+   "answer": [
+    "waiting"
+   ],
+   "why": "Чекають фізично — *waiting for*."
+  },
+  {
+   "id": "wait-expect-look-forward-13",
+   "type": "fill",
+   "q": "My sister is ___ twins in May.",
+   "answer": [
+    "expecting",
+    "having"
+   ],
+   "why": "Чекати дитину — *be expecting* (також *having*).",
+   "hint": "(чекає)"
+  },
+  {
+   "id": "wait-expect-look-forward-14",
+   "type": "order",
+   "words": [
+    "We",
+    "waited",
+    "for",
+    "him",
+    "for",
+    "an",
+    "hour"
+   ],
+   "answer": [
+    "We waited for him for an hour"
+   ],
+   "why": "*wait for* + людина + *for* + тривалість."
+  },
+  {
+   "id": "wait-expect-look-forward-15",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "looking",
+    "forward",
+    "to",
+    "the",
+    "weekend"
+   ],
+   "answer": [
+    "I am looking forward to the weekend"
+   ],
+   "why": "*look forward to* + іменник."
+  },
+  {
+   "id": "wait-expect-look-forward-16",
+   "type": "order",
+   "words": [
+    "I",
+    "did",
+    "not",
+    "expect",
+    "you",
+    "to",
+    "come",
+    "so",
+    "early"
+   ],
+   "answer": [
+    "I did not expect you to come so early"
+   ],
+   "why": "*expect somebody to do*."
+  }
+ ]
+}

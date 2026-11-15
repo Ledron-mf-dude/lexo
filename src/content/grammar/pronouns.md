@@ -5,6 +5,8 @@ levels: [A1, A2]
 tags: [pronouns, subject pronouns, object pronouns, possessive adjectives, possessive pronouns, mine, yours, me or I, they singular, займенники]
 ---
 
+Займенник стоїть замість іменника, щоб його не повторювати: *Anna is a doctor. **She** works in Lviv.* В українській підмет часто опускають («Працюю в банку»), а в англійській речення **без підмета не буває**: ***I** work in a bank.* / ***It** is late.*
+
 ## Таблиця
 
 | Особа | Підмет (subject) | Додаток (object) | Присвійний прикметник | Присвійний займенник |
@@ -35,6 +37,10 @@ tags: [pronouns, subject pronouns, object pronouns, possessive adjectives, posse
 
 Щоб перевірити: приберіть другу особу. *Anna and (I / me) are friends.* → *(I / me) am a friend* → **Anna and I**.
 
+- Себе з ввічливості називаємо **останнім**: *my friend and I*, *you and me*, а не ~~*I and my friend*~~.
+- Після *than* і *as* у розмові — object: *She's older than **me**.* Формальніше — з дієсловом: *…than **I am**.*
+- `I` завжди пишеться з великої літери, навіть усередині речення.
+
 ## Присвійні: пастки
 
 - `Its` (присвійне) ≠ `it's` (it is): *The dog wagged **its** tail. **It's** happy.*
@@ -46,7 +52,7 @@ tags: [pronouns, subject pronouns, object pronouns, possessive adjectives, posse
 Про *you, one, they* у значенні «люди загалом» — «Узагальнені займенники: you, one, they, people».
 
 
-Коли стать невідома, `they / their / them` уживають і в однині: *Someone left **their** umbrella.* Див. «Indefinite pronouns».
+Коли стать невідома, `they / their / them` уживають і в однині: *Someone left **their** umbrella.* / *Ask your doctor — **they** will explain.* Дієслово при цьому в множині: *they **are***. Див. «Indefinite pronouns».
 
 ## You, it, they
 
@@ -74,6 +80,8 @@ tags: [pronouns, subject pronouns, object pronouns, possessive adjectives, posse
 
 У присвійних займенниках апострофа немає: *hers, ours, yours, theirs* (не *her's*).
 
+*His / her* залежить від **власника**, а не від предмета: *Tom and **his** sister*, *Anna and **her** brother* (в українській «свій» підходить до всіх). Докладно про *my / mine*, *whose*, *own* — у статті «My чи mine: присвійні слова й whose».
+
 ## Their, there, they're
 
 Звучать однаково, а значать різне:
@@ -96,6 +104,8 @@ tags: [pronouns, subject pronouns, object pronouns, possessive adjectives, posse
 
 - «Я і Том» як підмет — *Tom and I*, а не *Me and Tom* (у розмові трапляється, але в нормі — *I*).
 - «Між нами» — *between you and me*, не *between you and I*.
+- «Холодно», «пізно», «іде дощ» — потрібен підмет *it*: *It's cold. It's late. It's raining.*
+- «Анна та її брат» — *Anna and **her** brother*; «Том і його сестра» — *Tom and **his** sister*: рід за власником.
 - *its* (його / її, присвійне) ≠ *it's* (*it is*).
 - *their* (їхній) ≠ *there* (там) ≠ *they're* (вони є).
 
@@ -111,3 +121,6 @@ tags: [pronouns, subject pronouns, object pronouns, possessive adjectives, posse
 - ✗ *Is this yours book?* → ✓ *Is this **your** book?*
 - ✗ *Their late again.* → ✓ ***They're** late again.*
 - ✗ *Him and me are brothers.* → ✓ ***He and I** are brothers.*
+- ✗ *Is very cold today.* → ✓ ***It** is very cold today.*
+- ✗ *I and my friend play tennis every Saturday.* → ✓ *My friend and **I** play tennis every Saturday.*
+- ✗ *Anna came with his brother, Mark.* (брат Анни) → ✓ *Anna came with **her** brother, Mark.*

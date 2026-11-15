@@ -1,0 +1,207 @@
+{
+ "questions": [
+  {
+   "id": "made-of-from-1",
+   "type": "choice",
+   "q": "Our kitchen table is made ___ oak.",
+   "options": [
+    "of",
+    "at",
+    "by",
+    "in"
+   ],
+   "answer": 0,
+   "why": "Деревину видно, матеріал не змінився — *made of*. *by* — хто зробив; *in* — де; *at* тут не вживають."
+  },
+  {
+   "id": "made-of-from-2",
+   "type": "choice",
+   "q": "Wine is made ___ grapes.",
+   "options": [
+    "of",
+    "by",
+    "in",
+    "from"
+   ],
+   "answer": 3,
+   "why": "Виноград перетворився, його не видно — *made from*."
+  },
+  {
+   "id": "made-of-from-3",
+   "type": "choice",
+   "q": "This beautiful vase was made ___ a local artist.",
+   "options": [
+    "of",
+    "from",
+    "by",
+    "with"
+   ],
+   "answer": 2,
+   "why": "Хто зробив — *made by*."
+  },
+  {
+   "id": "made-of-from-4",
+   "type": "choice",
+   "q": "Most of the toys in this shop were made ___ China.",
+   "options": [
+    "by",
+    "in",
+    "of",
+    "at"
+   ],
+   "answer": 1,
+   "why": "Країна виробництва — *made in*."
+  },
+  {
+   "id": "made-of-from-5",
+   "type": "choice",
+   "q": "This pie is made ___ fresh blueberries from our garden.",
+   "options": [
+    "with",
+    "of",
+    "by",
+    "in"
+   ],
+   "answer": 0,
+   "why": "Інгредієнт страви — *made with*. *made of* звучало б так, ніби пиріг повністю з ягід."
+  },
+  {
+   "id": "made-of-from-6",
+   "type": "choice",
+   "q": "Paper is made ___ wood.",
+   "options": [
+    "at",
+    "by",
+    "in",
+    "from"
+   ],
+   "answer": 3,
+   "why": "Деревина перетворилася на папір — *made from*."
+  },
+  {
+   "id": "made-of-from-7",
+   "type": "choice",
+   "q": "The old bridge is made ___ stone.",
+   "options": [
+    "at",
+    "by",
+    "of",
+    "in"
+   ],
+   "answer": 2,
+   "why": "Камінь видно — *made of*."
+  },
+  {
+   "id": "made-of-from-8",
+   "type": "choice",
+   "q": "Yoghurt is made ___ milk.",
+   "options": [
+    "at",
+    "from",
+    "by",
+    "in"
+   ],
+   "answer": 1,
+   "why": "Молоко перетворилося — *made from*."
+  },
+  {
+   "id": "made-of-from-9",
+   "type": "fill",
+   "q": "Her wedding ring is made ___ gold.",
+   "answer": [
+    "of",
+    "out of",
+    "from"
+   ],
+   "why": "Матеріал видно — *made of* (розмовно *out of*)."
+  },
+  {
+   "id": "made-of-from-10",
+   "type": "fill",
+   "q": "This jacket was made ___ Ukraine.",
+   "answer": [
+    "in"
+   ],
+   "why": "Країна — *made in*."
+  },
+  {
+   "id": "made-of-from-11",
+   "type": "fill",
+   "q": "The robot was made ___ old plastic bottles.",
+   "answer": [
+    "out of",
+    "of",
+    "from"
+   ],
+   "why": "Матеріал, з якого склали річ, — *made out of / of* (можливе й *from*)."
+  },
+  {
+   "id": "made-of-from-12",
+   "type": "fill",
+   "q": "This salad is made ___ tomatoes, cucumbers and feta.",
+   "answer": [
+    "with",
+    "from",
+    "of"
+   ],
+   "why": "Інгредієнти страви — *made with* (також *from*, *of*)."
+  },
+  {
+   "id": "made-of-from-13",
+   "type": "fill",
+   "q": "The furniture in the hall was made ___ my uncle.",
+   "answer": [
+    "by"
+   ],
+   "why": "Хто зробив — *made by*."
+  },
+  {
+   "id": "made-of-from-14",
+   "type": "order",
+   "words": [
+    "This",
+    "bag",
+    "is",
+    "made",
+    "of",
+    "leather"
+   ],
+   "answer": [
+    "This bag is made of leather"
+   ],
+   "why": "Шкіру видно — *made of*."
+  },
+  {
+   "id": "made-of-from-15",
+   "type": "order",
+   "words": [
+    "Cheese",
+    "is",
+    "made",
+    "from",
+    "milk"
+   ],
+   "answer": [
+    "Cheese is made from milk"
+   ],
+   "why": "Молоко перетворилося — *made from*."
+  },
+  {
+   "id": "made-of-from-16",
+   "type": "order",
+   "words": [
+    "The",
+    "cake",
+    "was",
+    "made",
+    "by",
+    "my",
+    "sister"
+   ],
+   "answer": [
+    "The cake was made by my sister"
+   ],
+   "why": "Хто зробив — *made by*."
+  }
+ ]
+}

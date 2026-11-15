@@ -1,0 +1,211 @@
+{
+ "questions": [
+  {
+   "id": "economic-economical-1",
+   "type": "choice",
+   "q": "The country's ___ growth slowed down last year.",
+   "options": [
+    "economical",
+    "economy",
+    "economist",
+    "economic"
+   ],
+   "answer": 3,
+   "why": "Про економіку країни — *economic growth*. *economical* означає «економний»; *economy* — іменник."
+  },
+  {
+   "id": "economic-economical-2",
+   "type": "choice",
+   "q": "Small cars are usually more ___ than big ones.",
+   "options": [
+    "economic",
+    "economy",
+    "economical",
+    "economics"
+   ],
+   "answer": 2,
+   "why": "Ощадливі, вигідні у витратах — *economical*. *economic* — «пов'язаний з економікою»."
+  },
+  {
+   "id": "economic-economical-3",
+   "type": "choice",
+   "q": "Mozart and Beethoven are famous composers of ___ music.",
+   "options": [
+    "classic",
+    "classical",
+    "classy",
+    "classified"
+   ],
+   "answer": 1,
+   "why": "Академічна музика — *classical music*. *classic* — «типовий, культовий»."
+  },
+  {
+   "id": "economic-economical-4",
+   "type": "choice",
+   "q": "Forgetting to save your work is a ___ mistake.",
+   "options": [
+    "classic",
+    "classical",
+    "classy",
+    "classics"
+   ],
+   "answer": 0,
+   "why": "«Типовий, класичний приклад» — *classic*. *classical* стосується античності й академічного мистецтва."
+  },
+  {
+   "id": "economic-economical-5",
+   "type": "choice",
+   "q": "The signing of the peace treaty was a ___ moment for both countries.",
+   "options": [
+    "historical",
+    "history",
+    "historian",
+    "historic"
+   ],
+   "answer": 3,
+   "why": "Подія, що увійшла в історію, — *historic*. *historical* — «про минуле, історичний за темою»."
+  },
+  {
+   "id": "economic-economical-6",
+   "type": "choice",
+   "q": "The museum has a large collection of ___ documents from the 17th century.",
+   "options": [
+    "historic",
+    "history",
+    "historical",
+    "historian"
+   ],
+   "answer": 2,
+   "why": "Документи з минулого — *historical documents*. *historic* означало б «видатні, що змінили історію»."
+  },
+  {
+   "id": "economic-economical-7",
+   "type": "choice",
+   "q": "We've just bought an ___ car, so we no longer pay for petrol.",
+   "options": [
+    "electrical",
+    "electric",
+    "electricity",
+    "electronic"
+   ],
+   "answer": 1,
+   "why": "Конкретний транспорт на струмі — *electric car*. *electrical* — про сферу чи обладнання загалом; *electronic* — про мікросхеми."
+  },
+  {
+   "id": "economic-economical-8",
+   "type": "choice",
+   "q": "The fire was caused by an ___ fault in the kitchen.",
+   "options": [
+    "electrical",
+    "electric",
+    "electricity",
+    "economic"
+   ],
+   "answer": 0,
+   "why": "Несправність у системі електрики — *electrical fault*."
+  },
+  {
+   "id": "economic-economical-9",
+   "type": "fill",
+   "q": "The government is trying to solve the ___ crisis.",
+   "answer": [
+    "economic",
+    "financial"
+   ],
+   "why": "Про економіку країни — *economic crisis* (також *financial*).",
+   "hint": "(econom…)"
+  },
+  {
+   "id": "economic-economical-10",
+   "type": "fill",
+   "q": "Buying in bulk is more ___ than buying small packs.",
+   "answer": [
+    "economical"
+   ],
+   "why": "Вигідніше, ощадливіше — *economical*.",
+   "hint": "(econom…)"
+  },
+  {
+   "id": "economic-economical-11",
+   "type": "fill",
+   "q": "\"Casablanca\" is a ___ film that everyone should see.",
+   "answer": [
+    "classic"
+   ],
+   "why": "Перевірений часом, культовий фільм — *classic*.",
+   "hint": "(class…)"
+  },
+  {
+   "id": "economic-economical-12",
+   "type": "fill",
+   "q": "She studied ___ Greek and Latin at university.",
+   "answer": [
+    "classical",
+    "ancient"
+   ],
+   "why": "Мова античності — *classical Greek* (також *ancient*).",
+   "hint": "(class…)"
+  },
+  {
+   "id": "economic-economical-13",
+   "type": "fill",
+   "q": "Yesterday's win was a ___ victory — the first in 50 years.",
+   "answer": [
+    "historic"
+   ],
+   "why": "Перемога, що увійде в історію, — *historic*.",
+   "hint": "(histor…)"
+  },
+  {
+   "id": "economic-economical-14",
+   "type": "order",
+   "words": [
+    "He",
+    "plays",
+    "the",
+    "electric",
+    "guitar",
+    "in",
+    "a",
+    "band"
+   ],
+   "answer": [
+    "He plays the electric guitar in a band"
+   ],
+   "why": "Конкретний інструмент на струмі — *electric guitar*."
+  },
+  {
+   "id": "economic-economical-15",
+   "type": "order",
+   "words": [
+    "My",
+    "favourite",
+    "books",
+    "are",
+    "historical",
+    "novels"
+   ],
+   "answer": [
+    "My favourite books are historical novels"
+   ],
+   "why": "Романи про минуле — *historical novels*."
+  },
+  {
+   "id": "economic-economical-16",
+   "type": "order",
+   "words": [
+    "This",
+    "heater",
+    "is",
+    "very",
+    "economical",
+    "to",
+    "run"
+   ],
+   "answer": [
+    "This heater is very economical to run"
+   ],
+   "why": "Економний у використанні — *economical*."
+  }
+ ]
+}

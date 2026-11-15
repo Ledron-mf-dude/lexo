@@ -45,3 +45,5 @@ tags: [try to do, try doing, try and do, намагатися, спробува�
 - ✗ *She's been trying finding a job for months.* → ✓ *She's been trying **to find** a job for months.*
 - ✗ *I tried to opening the jar, but the lid was stuck.* → ✓ *I tried **to open** the jar, but the lid was stuck.*
 - ✗ *If your phone is slow, try restart it.* → ✓ *If your phone is slow, try **restarting** it.* / *If your phone is slow, try **to restart** it.*
+- ✗ *Please try to not being late tomorrow.* → ✓ *Please try **not to be** late tomorrow.*
+- ✗ *He tried and open the door, but it was locked.* → ✓ *He tried **to open** the door, but it was locked.*

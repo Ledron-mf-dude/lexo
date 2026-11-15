@@ -15,6 +15,8 @@ tags: [its, it's, whose, who's, your, you're, their, they're, апостроф, 
 
 Перевірка: замініть на *it is* або *it has*. Якщо речення має сенс — пишіть *it's*; якщо ні — *its*. Форми ~~*its'*~~ не існує.
 
+У кінці короткої відповіді скорочення не вживають: *Yes, **it is**.* (не ~~*Yes, it's.*~~)
+
 ## Whose чи who's
 
 - **whose** — «чий»: ***Whose** bag is this?* / *the man **whose** car was stolen*.
@@ -45,3 +47,5 @@ tags: [its, it's, whose, who's, your, you're, their, they're, апостроф, 
 - ✗ *Who's umbrella is this?* → ✓ ***Whose** umbrella is this?*
 - ✗ *Your going to love this film.* → ✓ ***You're** going to love this film.*
 - ✗ *The children left they're bags in the hall.* → ✓ *The children left **their** bags in the hall.*
+- ✗ *Whose coming to dinner tonight?* → ✓ ***Who's** coming to dinner tonight?*
+- ✗ *Their is a problem with the printer.* → ✓ ***There** is a problem with the printer.*

@@ -297,6 +297,108 @@
     "been"
    ],
    "why": "*Had it not been for…* — «якби не…» про минуле."
+  },
+  {
+   "id": "subjunctive-25",
+   "type": "choice",
+   "q": "The committee requested that all applications ___ by email.",
+   "options": [
+    "are sent",
+    "were sent",
+    "be sent",
+    "being sent"
+   ],
+   "answer": 2,
+   "why": "Пасивний subjunctive — *be* + V3 для всіх осіб: *that all applications be sent*. *are / were sent* — звичайні часи, у формальному тексті після *request that* їх не вживають."
+  },
+  {
+   "id": "subjunctive-26",
+   "type": "choice",
+   "q": "She insisted that her son ___ home before midnight.",
+   "options": [
+    "was",
+    "to be",
+    "is",
+    "be"
+   ],
+   "answer": 3,
+   "why": "Час головного речення (*insisted*) не впливає на subjunctive: *that her son be home*. *was* — звичайний минулий час (так кажуть у розмовному BrE, але це не subjunctive)."
+  },
+  {
+   "id": "subjunctive-27",
+   "type": "choice",
+   "q": "It's high time we ___ a decision.",
+   "options": [
+    "make",
+    "be making",
+    "made",
+    "to make"
+   ],
+   "answer": 2,
+   "why": "Після *It's (high) time* + підмет — минула форма: *It's high time we made a decision.* Базова форма (*make*) тут неправильна: це не mandative subjunctive."
+  },
+  {
+   "id": "subjunctive-28",
+   "type": "choice",
+   "q": "I'd rather you ___ my phone without asking.",
+   "options": [
+    "don't use",
+    "not use",
+    "won't use",
+    "didn't use"
+   ],
+   "answer": 3,
+   "why": "*I'd rather* + інша особа + минула форма: *I'd rather you didn't use…* Заперечення через *didn't*, а не *not use* (це вже інша конструкція)."
+  },
+  {
+   "id": "subjunctive-29",
+   "type": "choice",
+   "q": "It is vital that patients ___ of the possible side effects.",
+   "options": [
+    "are informing",
+    "be informed",
+    "will inform",
+    "inform"
+   ],
+   "answer": 1,
+   "why": "Пацієнтів інформують — пасив; після *It is vital that* — subjunctive: *be informed*. *inform* без *be* — актив («пацієнти інформують»)."
+  },
+  {
+   "id": "subjunctive-30",
+   "type": "fill",
+   "q": "The lawyer recommended that the contract ___ checked again.",
+   "answer": [
+    "be",
+    "should be"
+   ],
+   "why": "Пасивний subjunctive: *that the contract be checked* (BrE також *should be checked*)."
+  },
+  {
+   "id": "subjunctive-31",
+   "type": "fill",
+   "q": "I suggest ___ (book) the tickets online — it's cheaper.",
+   "answer": [
+    "booking"
+   ],
+   "why": "*suggest* без особи — з *-ing*: *I suggest booking…* (з особою — *I suggest that we book…*)."
+  },
+  {
+   "id": "subjunctive-32",
+   "type": "order",
+   "words": [
+    "They",
+    "demanded",
+    "that",
+    "the",
+    "money",
+    "be",
+    "returned"
+   ],
+   "answer": [
+    "They demanded that the money be returned"
+   ],
+   "hint": "Вони вимагали повернути гроші.",
+   "why": "*demand that* + пасивний subjunctive: *be returned* — без огляду на минулий час *demanded*."
   }
  ]
 }

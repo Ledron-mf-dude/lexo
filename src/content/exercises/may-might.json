@@ -33,11 +33,11 @@
    "options": [
     "may",
     "mays",
-    "is",
-    "does"
+    "may to",
+    "is"
    ],
    "answer": 0,
-   "why": "*may not* — «можливо, ні»: *She may not come.* *mays* — модальне не бере *-s*; *is not come* і *does not come* — неграматично або без значення можливості."
+   "why": "*may not* — «можливо, ні»: *She may not come.* *mays* — модальне не бере *-s*; *may to not come* — після *may* немає *to*; *is not come* — неграматично."
   },
   {
    "id": "may-might-4",
@@ -114,7 +114,7 @@
     "might",
     "could"
    ],
-   "why": "Можливість — *may / might / could*: *It may get cold later.*"
+   "why": "Можливість у майбутньому, в якій мовець не впевнений, — *may / might / could*: *It may get cold later.* Усі три правильні; *can* про конкретний прогноз не кажуть."
   },
   {
    "id": "may-might-10",
@@ -122,10 +122,11 @@
    "q": "___ I use your phone, please? (формально)",
    "answer": [
     "May",
+    "Might",
     "Can",
     "Could"
    ],
-   "why": "Формальне прохання — *May I…?* *Can* і *Could* теж правильні, менш формальні."
+   "why": "Формальне прохання про дозвіл — *May I…?* *Can* і *Could* теж правильні, але менш формальні; *Might I…?* — дуже формально й рідко."
   },
   {
    "id": "may-might-11",
@@ -147,7 +148,7 @@
     "may",
     "might"
    ],
-   "why": "*may / might not* — «можливо, не піду»."
+   "why": "*may / might not* — «можливо, не піду»: *I may not go to the party.* Обидва слова правильні; *can't* означало б «не можу», а не «можливо, ні»."
   },
   {
    "id": "may-might-13",
@@ -186,7 +187,7 @@
     "must"
    ],
    "answer": 0,
-   "why": "*may* — формальний дозвіл: *You may leave your bags here.* *might* для дозволу звучить надто невпевнено; *mightn't* — заборона; *must* — обов'язок, а не дозвіл."
+   "why": "*may* — формальний дозвіл: *You may leave your bags here.* *might* дозволу не дає — воно означало б «можливо, ви залишите»; *mightn't* — «можливо, не»; *must* — обов'язок, а не дозвіл."
   },
   {
    "id": "may-might-16",
@@ -257,7 +258,7 @@
     "can be"
    ],
    "answer": 1,
-   "why": "Можливо, дія триває зараз — *might be* + *-ing*: *She might be sleeping.*"
+   "why": "Можливо, дія триває зараз — *might be* + *-ing*: *She might be sleeping.* Після *might* без *be* форма з *-ing* стояти не може; *may to be* — зайве *to*; *can be sleeping* — *can* про конкретну можливість не вживають."
   },
   {
    "id": "may-might-21",
@@ -275,13 +276,233 @@
   {
    "id": "may-might-22",
    "type": "fill",
-   "q": "Take a coat. It ___ get cold later.",
+   "q": "I ___ be a little late tonight — it depends on the traffic.",
    "answer": [
     "might",
     "may",
     "could"
    ],
-   "why": "Можливість у майбутньому — *might / may / could*."
+   "why": "Мовець не впевнений (*it depends on the traffic*), тому — *might / may / could*: *I might be a little late tonight.* Усі три правильні; *will* означало б упевненість."
+  },
+  {
+   "id": "may-might-23",
+   "type": "choice",
+   "q": "___ he's stuck in traffic. Let's wait a bit longer.",
+   "options": [
+    "May be",
+    "Maybe",
+    "Might",
+    "May"
+   ],
+   "answer": 1,
+   "why": "На початку речення перед підметом стоїть прислівник *maybe* (одним словом): *Maybe he's stuck in traffic.* *May be* двома словами — це модальне з дієсловом *be*, воно стоїть після підмета: *He may be stuck.* *Might* і *May* перед *he's* не утворюють речення."
+  },
+  {
+   "id": "may-might-24",
+   "type": "choice",
+   "q": "The shop ___ open tomorrow. It's a public holiday, but I'm not sure.",
+   "options": [
+    "might not be",
+    "doesn't might be",
+    "might not to be",
+    "might be not to"
+   ],
+   "answer": 0,
+   "why": "«Можливо, не» — *might not* + дієслово без *to*: *The shop might not be open tomorrow.* *doesn't might* — з модальними не вживають *do / does*; *might not to be* і *might be not to* — зайве *to*."
+  },
+  {
+   "id": "may-might-25",
+   "type": "choice",
+   "q": "Look at those dark clouds. Take an umbrella — it ___ rain this afternoon.",
+   "options": [
+    "can",
+    "mights",
+    "might",
+    "is able to"
+   ],
+   "answer": 2,
+   "why": "Конкретний прогноз, у якому не впевнені, — *might* (або *may / could*): *it might rain this afternoon*. *can* — лише про те, що буває взагалі (*It can rain a lot here*); *mights* — модальне не бере *-s*; *is able to* — про вміння."
+  },
+  {
+   "id": "may-might-26",
+   "type": "choice",
+   "q": "I can't find my wallet. I ___ it at the café.",
+   "options": [
+    "might leave",
+    "might left",
+    "may has left",
+    "might have left"
+   ],
+   "answer": 3,
+   "why": "Можливе пояснення того, що вже сталося, — *might have* + третя форма: *I might have left it at the café.* *might leave* — про майбутнє; *might left* — бракує *have*; *may has* — після модального *have* не змінюється."
+  },
+  {
+   "id": "may-might-27",
+   "type": "choice",
+   "q": "There's nothing good on TV. We ___ go to bed.",
+   "options": [
+    "might as well",
+    "might as well to",
+    "may well to",
+    "might well as"
+   ],
+   "answer": 0,
+   "why": "*might as well* + дієслово без *to* — «можна й…», кращого варіанта немає: *We might as well go to bed.* Після цього виразу *to* не ставлять, а слова в ньому не переставляють."
+  },
+  {
+   "id": "may-might-28",
+   "type": "choice",
+   "q": "\"Where's Dad?\" — \"I'm not sure. He ___ in the garage.\"",
+   "options": [
+    "may working",
+    "may be working",
+    "maybe working",
+    "may be work"
+   ],
+   "answer": 1,
+   "why": "Можливо, дія триває зараз — *may be* + *-ing*: *He may be working in the garage.* *may working* — бракує *be*; *maybe working* — прислівник *maybe* не замінює присудок; *may be work* — після *be* потрібна форма з *-ing*."
+  },
+  {
+   "id": "may-might-29",
+   "type": "choice",
+   "q": "He ___ be at home — I saw him get on a plane an hour ago. (я впевнений)",
+   "options": [
+    "may",
+    "might",
+    "can't",
+    "may to not"
+   ],
+   "answer": 2,
+   "why": "Упевненість, що щось неможливо, — *can't*: *He can't be at home.* *may* і *might* означали б «можливо, він удома», а мовець щойно бачив його в літаку; *may to not* — неграматично."
+  },
+  {
+   "id": "may-might-30",
+   "type": "fill",
+   "q": "Don't make a noise. The baby might ___ sleeping.",
+   "answer": [
+    "be"
+   ],
+   "why": "Можливо, дія триває зараз — *might be* + *-ing*: *The baby might be sleeping.* Без *be* форма з *-ing* після модального стояти не може."
+  },
+  {
+   "id": "may-might-31",
+   "type": "fill",
+   "q": "They're very late. They may ___ got lost.",
+   "answer": [
+    "have"
+   ],
+   "why": "Можливість у минулому — *may have* + третя форма: *They may have got lost.* Після модального завжди *have*, не *has*."
+  },
+  {
+   "id": "may-might-32",
+   "type": "fill",
+   "q": "\"I may be late.\" → Tom said he ___ be late.",
+   "answer": [
+    "might"
+   ],
+   "why": "У непрямій мові після дієслова в минулому (*said*) *may* стає *might*: *Tom said he might be late.*",
+   "hint": "(узгодження часів)"
+  },
+  {
+   "id": "may-might-33",
+   "type": "fill",
+   "q": "It's only ten minutes on foot. We might as ___ walk.",
+   "answer": [
+    "well"
+   ],
+   "why": "*might as well* + дієслово — «можна й…»: *We might as well walk* (нема сенсу чекати автобус)."
+  },
+  {
+   "id": "may-might-34",
+   "type": "fill",
+   "q": "___ she's forgotten about the meeting.",
+   "answer": [
+    "Maybe",
+    "Perhaps"
+   ],
+   "why": "На початку речення — прислівник *Maybe* (одним словом) або *Perhaps*: *Maybe she's forgotten about the meeting.* *May be* двома словами тут — помилка.",
+   "hint": "(одне слово: «можливо»)"
+  },
+  {
+   "id": "may-might-35",
+   "type": "fill",
+   "q": "We ___ have enough chairs for everyone. Let's bring some more.",
+   "answer": [
+    "might not",
+    "may not",
+    "mightn't"
+   ],
+   "why": "«Можливо, не» — *might not* або *may not* + дієслово: *We might not have enough chairs.* *can't have* означало б «не може бути, щоб вистачило».",
+   "hint": "(might / may) — заперечення"
+  },
+  {
+   "id": "may-might-36",
+   "type": "order",
+   "words": [
+    "She",
+    "might",
+    "not",
+    "come",
+    "to",
+    "the",
+    "party"
+   ],
+   "answer": [
+    "She might not come to the party"
+   ],
+   "why": "Заперечення — *might not* + дієслово без *to*: *She might not come to the party.*",
+   "hint": "Вона, можливо, не прийде на вечірку."
+  },
+  {
+   "id": "may-might-37",
+   "type": "order",
+   "words": [
+    "We",
+    "might",
+    "as",
+    "well",
+    "go",
+    "home"
+   ],
+   "answer": [
+    "We might as well go home"
+   ],
+   "why": "*might as well* + дієслово без *to* — «можна й…»: *We might as well go home.*",
+   "hint": "Можна вже й додому йти."
+  },
+  {
+   "id": "may-might-38",
+   "type": "order",
+   "words": [
+    "They",
+    "may",
+    "be",
+    "waiting",
+    "for",
+    "us"
+   ],
+   "answer": [
+    "They may be waiting for us"
+   ],
+   "why": "Можливо, дія триває зараз — *may be* + *-ing*: *They may be waiting for us.*",
+   "hint": "Можливо, вони на нас чекають."
+  },
+  {
+   "id": "may-might-39",
+   "type": "order",
+   "words": [
+    "You",
+    "may",
+    "leave",
+    "your",
+    "coat",
+    "here"
+   ],
+   "answer": [
+    "You may leave your coat here"
+   ],
+   "why": "Формальний дозвіл — *may* + дієслово без *to*: *You may leave your coat here.*",
+   "hint": "Можете залишити пальто тут."
   }
  ]
 }

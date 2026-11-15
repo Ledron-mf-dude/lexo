@@ -28,6 +28,8 @@ tags: [bring, take, fetch, brought, took, приносити, приводити
 
 *bring* іде разом із *come*, *take* — разом із *go*: *Come here and **bring** your notebook.* / *Go to the shop and **take** this bag with you.* Див. «Come чи go».
 
+У розмові, особливо в американській англійській, *bring* часом кажуть і там, де за правилом *take*. В іспитах і на письмі тримайтеся правила.
+
 ## Fetch: сходити й принести
 
 **fetch** (переважно британське) — піти, взяти й принести назад: *Could you **fetch** my glasses from the bedroom?* Американці частіше скажуть *go get*.
@@ -48,7 +50,8 @@ tags: [bring, take, fetch, brought, took, приносити, приводити
 
 ## Типові помилки
 
-- ✗ *Don't forget to bring your passport when you go to the airport tomorrow.* → ✓ *Don't forget to **take** your passport when you go to the airport tomorrow.*
+- ✗ *I'm staying at home tomorrow, so don't forget to bring your passport when you leave for the airport.* → ✓ *I'm staying at home tomorrow, so don't forget to **take** your passport when you leave for the airport.*
+- ✗ *Thank you for taking me these flowers — they're lovely.* → ✓ *Thank you for **bringing** me these flowers — they're lovely.*
 - ✗ *Can you take me a coffee from the kitchen?* → ✓ *Can you **bring** me a coffee from the kitchen?*
 - ✗ *She bringed some flowers for her grandmother.* → ✓ *She **brought** some flowers for her grandmother.*
 - ✗ *Could you bring these letters to the post office on your way home?* → ✓ *Could you **take** these letters to the post office on your way home?*

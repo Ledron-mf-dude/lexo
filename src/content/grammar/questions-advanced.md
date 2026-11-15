@@ -47,6 +47,20 @@ tags: [negative questions, isn't it, didn't you, why don't you, won't you, echo 
 - ***What's the point?*** — який сенс.
 - ***How should I know?*** — звідки мені знати.
 
+## Підсилення: on earth, ever, exactly
+
+- ***What on earth** are you doing?* / ***Why on earth** didn't you call?* — подив, роздратування.
+- ***Whatever** made you say that?* / ***However** did you find us?* — книжніше «і що ж таке…», «і як же…».
+- ***What exactly** do you mean?* / ***Who else** knows?* / ***Where else** could it be?* — уточнення.
+
+## Розповідні питання
+
+Речення з прямим порядком слів і висхідною інтонацією перевіряє здогад або виражає подив: *You're leaving **already**?* / *She said **that**?* / *So you've met before?* Так не починають розмову — лише реагують на почуте чи побачене.
+
+## Формальне заперечне питання
+
+У писемному й ораторському стилі *not* не скорочують і ставлять після підмета: ***Is it not** strange that nobody noticed?* / ***Did they not** promise to help?* Порядок *Is not it…?* неможливий. Докладніше про заперечні питання — «Заперечні питання: Don't you…? Isn't it…?», про реакції-перепитування — «Reply questions і echo questions: Have you? You did what?».
+
 ## Як вибрати
 
 1. Просимо погодитися, дивуємося, пропонуємо — заперечне питання.
@@ -54,6 +68,7 @@ tags: [negative questions, isn't it, didn't you, why don't you, won't you, echo 
 3. Не почули — повторюємо фразу з *what / where / how much* на місці незрозумілого.
 4. *How come* — розповідний порядок; *Why not* — початкова форма без *to*.
 5. Прийменник — у кінці (розмова) або на початку з *whom* (формально), але не двічі.
+6. Подив чи роздратування — *What on earth…?*; здогад — розповідне питання з висхідною інтонацією.
 
 ## Пастки перекладу
 
@@ -69,3 +84,5 @@ tags: [negative questions, isn't it, didn't you, why don't you, won't you, echo 
 - ✗ *To whom did you give the money to?* → ✓ *To whom did you give the money?* / *Who did you give the money **to**?*
 - ✗ *Why you don't come with us tonight?* → ✓ *Why **don't you** come with us tonight?*
 - ✗ *What are you waiting? The bus has already gone.* → ✓ *What are you waiting **for**? The bus has already gone.*
+- ✗ *Is not it strange that nobody noticed the mistake?* → ✓ ***Is it not** strange that nobody noticed the mistake?* / ***Isn't it** strange that nobody noticed the mistake?*
+- ✗ *What on earth you are doing in my room?* → ✓ *What on earth **are you** doing in my room?*

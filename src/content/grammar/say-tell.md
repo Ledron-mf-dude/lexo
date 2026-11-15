@@ -13,7 +13,8 @@ tags: [say, tell, said, told, tell me, say to, tell the truth, tell a story, say
 - ***Tell me** the truth.*
 - *She **told us** about her trip.*
 - *He **told me** (that) he was tired.*
-- **tell somebody to do** — наказ, прохання: *The doctor **told me to rest**.*
+- *Can you **tell me** where the station is?*
+- **tell somebody (not) to do** — наказ, прохання: *The doctor **told me to rest**.* / *She **told me not to worry**.*
 
 ## Say + слова (to + людина)
 

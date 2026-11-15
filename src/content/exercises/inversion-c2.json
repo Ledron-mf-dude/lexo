@@ -227,6 +227,136 @@
     "Had it not been for your help, we would have failed"
    ],
    "why": "Книжна заперечна умова — *Had it not been for*."
+  },
+  {
+   "id": "inversion-c2-19",
+   "type": "choice",
+   "q": "___ the days when a letter took a week to arrive.",
+   "options": [
+    "Are gone",
+    "Gone are",
+    "Gone have",
+    "Gone is"
+   ],
+   "answer": 1,
+   "why": "Дієприкметник *Gone* на початку, далі *be* перед підметом: *Gone are the days when…* Підмет *the days* — множина, тому *are*, а не *is*. *Are gone the days* — інверсія без винесення; *have* тут не утворює конструкції."
+  },
+  {
+   "id": "inversion-c2-20",
+   "type": "choice",
+   "q": "___ a copy of the contract for your records.",
+   "options": [
+    "Attached it is",
+    "Is attached",
+    "Attached is",
+    "Attached there is"
+   ],
+   "answer": 2,
+   "why": "Діловий лист: *Attached is a copy…* — дієприкметник на початку, *be* перед підметом. *Is attached a copy* — без винесення; *Attached it is* — зайве *it*."
+  },
+  {
+   "id": "inversion-c2-21",
+   "type": "choice",
+   "q": "___ to resign, the company would be in serious trouble.",
+   "options": [
+    "Was the director",
+    "Should the director to",
+    "Had the director",
+    "Were the director"
+   ],
+   "answer": 3,
+   "why": "Книжна гіпотетична умова: *Were* + підмет + *to*-інфінітив: *Were the director to resign…* *Was* у цій конструкції не вживають; *Should … to* і *Had … to resign* — неграматично."
+  },
+  {
+   "id": "inversion-c2-22",
+   "type": "choice",
+   "q": "More worrying than the cost ___ the lack of time.",
+   "options": [
+    "it is",
+    "is",
+    "are",
+    "does"
+   ],
+   "answer": 1,
+   "why": "Порівняння винесене на початок, підмет (*the lack of time*) — у кінці; дієслово узгоджується з ним і стоїть перед ним: *More worrying … is the lack of time.* *are* — множина, а *lack* — однина."
+  },
+  {
+   "id": "inversion-c2-23",
+   "type": "choice",
+   "q": "\"I've had enough,\" ___ and left the room.",
+   "options": [
+    "said she",
+    "did she say",
+    "she said",
+    "she did say"
+   ],
+   "answer": 2,
+   "why": "Після прямої мови з займенником — прямий порядок: *she said*. Інверсія *said she* трапляється лише в старих текстах; з іменником вона можлива: *said the teacher*."
+  },
+  {
+   "id": "inversion-c2-24",
+   "type": "choice",
+   "q": "Into the room ___, holding a huge bunch of flowers.",
+   "options": [
+    "he did rush",
+    "rushed he",
+    "did he rush",
+    "he rushed"
+   ],
+   "answer": 3,
+   "why": "Обставина напрямку на початку дає інверсію лише з іменником-підметом (*Into the room rushed Tom*). Із займенником — прямий порядок: *Into the room he rushed.* *did he rush* — тут не заперечне слово, *do* не потрібне."
+  },
+  {
+   "id": "inversion-c2-25",
+   "type": "fill",
+   "q": "So loudly ___ the neighbours argue that we called the police.",
+   "answer": [
+    "did"
+   ],
+   "why": "*So* + прислівник на початку → інверсія; повнозначне дієслово в Past Simple потребує *did*: *So loudly did the neighbours argue…*"
+  },
+  {
+   "id": "inversion-c2-26",
+   "type": "fill",
+   "q": "Enclosed ___ two tickets for the concert.",
+   "answer": [
+    "are"
+   ],
+   "why": "Дієприкметник *Enclosed* на початку; підмет *two tickets* — множина, тому *are* перед ним: *Enclosed are two tickets.*"
+  },
+  {
+   "id": "inversion-c2-27",
+   "type": "fill",
+   "q": "Women live longer than ___ men in most countries.",
+   "hint": "Формальна інверсія після than.",
+   "answer": [
+    "do"
+   ],
+   "why": "Після *than* у книжному стилі допоміжне може стояти перед іменником-підметом: *than do men*. Present Simple, тому *do*."
+  },
+  {
+   "id": "inversion-c2-28",
+   "type": "order",
+   "words": [
+    "Were",
+    "I",
+    "to",
+    "lose",
+    "my",
+    "job",
+    "I",
+    "would",
+    "move",
+    "abroad"
+   ],
+   "answer": [
+    "Were I to lose my job I would move abroad",
+    "Were I to lose my job, I would move abroad",
+    "I would move abroad were I to lose my job",
+    "I would move abroad, were I to lose my job"
+   ],
+   "hint": "Якби я раптом утратив роботу, я переїхав би за кордон.",
+   "why": "Книжна умова: *Were I to* + інфінітив замість *If I were to…*; головна частина може стояти й першою."
   }
  ]
 }

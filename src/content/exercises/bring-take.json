@@ -16,7 +16,7 @@
   {
    "id": "bring-take-2",
    "type": "choice",
-   "q": "Could you ___ me the salt, please? It's next to you.",
+   "q": "Could you ___ me a glass of water from the kitchen, please? I'm in the living room.",
    "options": [
     "bring",
     "take",
@@ -24,7 +24,7 @@
     "took"
    ],
    "answer": 0,
-   "why": "Сіль має опинитися біля мене — *bring me*. *take me the salt* — «віднеси мені» звідси, неприродно; *fetch to* — неграматично; *took* — минулий час."
+   "why": "Вода має опинитися біля мене — *bring me*. *take* — геть від мовця, а не до нього; *fetch to* — неграматично (*fetch me* без *to*); *took* — минулий час після *Could you*."
   },
   {
    "id": "bring-take-3",
@@ -130,7 +130,8 @@
    "answer": [
     "fetch",
     "get",
-    "bring"
+    "bring",
+    "grab"
    ],
    "why": "Піти, взяти й принести назад — *fetch* (також *get*, *bring*).",
    "hint": "(сходи й принеси)"
@@ -152,6 +153,102 @@
     "Come here and bring your notebook with you"
    ],
    "why": "*come* іде в парі з *bring*: рух до мовця."
+  },
+  {
+   "id": "bring-take-13",
+   "type": "choice",
+   "q": "Thanks for coming! Oh, you've ___ dessert — how kind of you.",
+   "options": [
+    "taken",
+    "brought",
+    "bringed",
+    "took"
+   ],
+   "answer": 1,
+   "why": "Гість приніс десерт сюди, до мовця, — *bring*, третя форма *brought*. *taken* — «забрав, відніс геть»; *bringed* — такої форми немає; *took* після *have* не вживають."
+  },
+  {
+   "id": "bring-take-14",
+   "type": "choice",
+   "q": "I'm going to the kitchen. Shall I ___ these dirty cups with me?",
+   "options": [
+    "bring back",
+    "brought",
+    "take",
+    "fetch"
+   ],
+   "answer": 2,
+   "why": "Мовець іде звідси й несе чашки з собою — *take … with me*. *bring back* — «принести назад»; *brought* — не початкова форма після *Shall I*; *fetch* — сходити й принести сюди."
+  },
+  {
+   "id": "bring-take-15",
+   "type": "choice",
+   "q": "My dog loves it when I throw a stick and he has to ___ it.",
+   "options": [
+    "take away",
+    "bring to",
+    "took",
+    "fetch"
+   ],
+   "answer": 3,
+   "why": "Побігти, взяти й принести назад — *fetch*. *take away* — «забрати геть»; *bring to it* — неграматично; *took* — минулий час після *has to*."
+  },
+  {
+   "id": "bring-take-16",
+   "type": "fill",
+   "q": "Has anyone ___ (take) the rubbish out yet?",
+   "answer": [
+    "taken"
+   ],
+   "why": "Сміття виносять геть із дому — *take out*; після *has* потрібна третя форма: *take – took – taken*."
+  },
+  {
+   "id": "bring-take-17",
+   "type": "fill",
+   "q": "We're having a picnic in my garden on Sunday. Could you ___ some fruit?",
+   "answer": [
+    "bring"
+   ],
+   "why": "Туди, де буде мовець (його сад), — *bring*. *take* означало б «віднести кудись в інше місце».",
+   "hint": "(принести до мене)"
+  },
+  {
+   "id": "bring-take-18",
+   "type": "order",
+   "words": [
+    "Can",
+    "I",
+    "bring",
+    "a",
+    "friend",
+    "to",
+    "your",
+    "party"
+   ],
+   "answer": [
+    "Can I bring a friend to your party"
+   ],
+   "why": "До співрозмовника, туди, де він буде, — *bring*; так само про людей: *bring a friend*."
+  },
+  {
+   "id": "bring-take-19",
+   "type": "order",
+   "words": [
+    "Take",
+    "an",
+    "umbrella",
+    "with",
+    "you",
+    "when",
+    "you",
+    "go",
+    "out"
+   ],
+   "answer": [
+    "Take an umbrella with you when you go out",
+    "When you go out take an umbrella with you"
+   ],
+   "why": "З собою, геть звідси — *take … with you*; у парі з *go*. Підрядну частину з *when* можна поставити на початок."
   }
  ]
 }

@@ -11,7 +11,7 @@
     "stayed"
    ],
    "answer": 0,
-   "why": "Після *would rather* — дієслово без *to*: *I would rather stay at home.* (Порівняйте: *would prefer to stay*.)"
+   "why": "Після *would rather* — дієслово без *to*: *I would rather stay at home.* *to stay* — зайве *to* (воно потрібне після *would prefer*); *staying* — не початкова форма; *stayed* — Past Simple вживають, лише коли йдеться про іншу особу (*I'd rather you stayed*)."
   },
   {
    "id": "would-rather-2",
@@ -37,7 +37,7 @@
     "to not"
    ],
    "answer": 0,
-   "why": "Заперечення — *would rather not* + дієслово, без *don't*."
+   "why": "Заперечення — *would rather not* + дієслово, без *don't*: *I would rather not go to work.* *no* перед дієсловом не ставлять; *to not go* — після *would rather* немає *to*."
   },
   {
    "id": "would-rather-4",
@@ -104,7 +104,7 @@
    "answer": [
     "I would rather stay home"
    ],
-   "why": "*would rather* + дієслово без *to*."
+   "why": "*would rather* + дієслово без *to*: *I would rather stay home.*"
   },
   {
    "id": "would-rather-9",
@@ -113,7 +113,7 @@
    "answer": [
     "not talk"
    ],
-   "why": "*would rather not* + дієслово."
+   "why": "Заперечення — *would rather not* + дієслово без *to*: *I'd rather not talk about it.*"
   },
   {
    "id": "would-rather-10",
@@ -122,7 +122,7 @@
    "answer": [
     "than"
    ],
-   "why": "*would rather … than …*."
+   "why": "Два варіанти порівнюють через *than*: *She'd rather walk than take the bus.* Не *that* і не *then*."
   },
   {
    "id": "would-rather-11",
@@ -150,7 +150,7 @@
    "answer": [
     "go"
    ],
-   "why": "*Would you rather go…?* — дієслово без *to*."
+   "why": "У питанні *Would you rather…?* дієслово теж без *to*: *Would you rather go to the cinema or the theatre?*"
   },
   {
    "id": "would-rather-14",
@@ -202,7 +202,7 @@
     "no"
    ],
    "answer": 0,
-   "why": "Коротка відмова — *I'd rather not.*"
+   "why": "Коротка відмова — *I'd rather not* («краще не треба»). *don't* після *would rather* не вживають; *not to* — зайве *to*; *no* не заперечує дієслово."
   },
   {
    "id": "would-rather-18",
@@ -218,7 +218,7 @@
    "answer": [
     "I would rather walk than drive"
    ],
-   "why": "*would rather walk than drive*.",
+   "why": "Порівняння двох дій: *would rather* + дієслово + *than* + дієслово, обидва без *to*: *I would rather walk than drive.*",
    "hint": "Я б краще пішов пішки, ніж поїхав."
   },
   {
@@ -234,7 +234,7 @@
    "answer": [
     "I'd rather you stayed here"
    ],
-   "why": "*would rather* + особа + Past Simple.",
+   "why": "Бажання щодо іншої людини: *would rather* + особа + Past Simple: *I'd rather you stayed here.*",
    "hint": "Я б хотів, щоб ти залишився тут."
   },
   {
@@ -250,7 +250,7 @@
    "answer": [
     "She would rather not go"
    ],
-   "why": "*would rather not go*.",
+   "why": "Заперечення — *would rather not* + дієслово: *She would rather not go.*",
    "hint": "Вона б краще не йшла."
   },
   {
@@ -286,7 +286,223 @@
    "answer": [
     "not"
    ],
-   "why": "*I'd rather not* — «краще не треба»."
+   "why": "*I'd rather not* — «краще не треба»: коротка ввічлива відмова, дієслово не повторюють."
+  },
+  {
+   "id": "would-rather-24",
+   "type": "choice",
+   "q": "I'd rather you ___ anything to my parents yesterday. Now they're worried.",
+   "options": [
+    "didn't say",
+    "hadn't said",
+    "don't say",
+    "haven't said"
+   ],
+   "answer": 1,
+   "why": "Жаль про чужу дію в минулому (*yesterday*) — *would rather* + особа + Past Perfect: *I'd rather you hadn't said anything.* *didn't say* стосувалося б теперішнього чи майбутнього; теперішні часи (*don't say*, *haven't said*) після *would rather you* не вживають."
+  },
+  {
+   "id": "would-rather-25",
+   "type": "choice",
+   "q": "I'd ___ rather take the train — it's far more comfortable than the bus.",
+   "options": [
+    "much",
+    "very",
+    "more",
+    "too"
+   ],
+   "answer": 0,
+   "why": "*would rather* підсилюють словом *much*: *I'd much rather take the train.* *very*, *more* і *too* перед *rather* у цій конструкції не вживають."
+  },
+  {
+   "id": "would-rather-26",
+   "type": "choice",
+   "q": "I'd prefer ___ at home tonight.",
+   "options": [
+    "stay",
+    "stayed",
+    "to stay",
+    "than stay"
+   ],
+   "answer": 2,
+   "why": "Після *would prefer* — інфінітив з *to*: *I'd prefer to stay at home.* Без *to* дієслово стоїть після *would rather* (*I'd rather stay*) — тут пастка саме в цьому."
+  },
+  {
+   "id": "would-rather-27",
+   "type": "choice",
+   "q": "She'd rather have a quiet evening ___ go to a noisy club.",
+   "options": [
+    "that",
+    "then",
+    "to",
+    "than"
+   ],
+   "answer": 3,
+   "why": "Два варіанти порівнюють через *than*: *She'd rather have a quiet evening than go to a noisy club.* *that* — «що», *then* — «потім»; *to* вживають після *prefer* з іменниками (*prefer tea to coffee*), а не після *would rather*."
+  },
+  {
+   "id": "would-rather-28",
+   "type": "choice",
+   "q": "My parents would rather I ___ closer to home, but I love this city.",
+   "options": [
+    "to live",
+    "will live",
+    "lived",
+    "living"
+   ],
+   "answer": 2,
+   "why": "Перевага щодо іншої особи — *would rather* + особа + Past Simple, хоча йдеться про теперішнє: *My parents would rather I lived closer to home.* Інфінітив, майбутній час і форма з *-ing* тут неможливі."
+  },
+  {
+   "id": "would-rather-29",
+   "type": "choice",
+   "q": "\"Would you rather eat in or go out?\" — \"___\"",
+   "options": [
+    "I'd rather to eat in.",
+    "I rather eat in.",
+    "I'd rather eating in.",
+    "I'd rather eat in."
+   ],
+   "answer": 3,
+   "why": "Відповідь будуємо так само: *I'd rather* + дієслово без *to*: *I'd rather eat in.* *rather to eat* — зайве *to*; *I rather* — бракує *would*; *rather eating* — після *would rather* не вживають *-ing*."
+  },
+  {
+   "id": "would-rather-30",
+   "type": "choice",
+   "q": "In \"I'd rather not say\", the short form \"'d\" stands for:",
+   "options": [
+    "had",
+    "would",
+    "did",
+    "should"
+   ],
+   "answer": 1,
+   "why": "Перед *rather* скорочення *'d* — це *would*: *I would rather not say.* *had* ховається за *'d* у *had better* (*You'd better go*) і в Past Perfect; *did* і *should* так не скорочують."
+  },
+  {
+   "id": "would-rather-31",
+   "type": "fill",
+   "q": "I'd rather ___ (be) late than not come at all.",
+   "answer": [
+    "be"
+   ],
+   "why": "Після *would rather* — початкова форма без *to*: *I'd rather be late than not come at all.*"
+  },
+  {
+   "id": "would-rather-32",
+   "type": "fill",
+   "q": "We got soaked. I'd rather ___ (take) a taxi, but Tom wanted to walk.",
+   "answer": [
+    "have taken"
+   ],
+   "why": "Жаль про власну дію в минулому — *would rather have* + третя форма: *I'd rather have taken a taxi* (а ми пішли пішки й змокли)."
+  },
+  {
+   "id": "would-rather-33",
+   "type": "fill",
+   "q": "I'd rather he ___ (not / know) about the surprise yet.",
+   "answer": [
+    "didn't know",
+    "did not know"
+   ],
+   "why": "Перевага щодо іншої особи тепер — *would rather* + особа + Past Simple: *I'd rather he didn't know about the surprise yet.*"
+  },
+  {
+   "id": "would-rather-34",
+   "type": "fill",
+   "q": "___ you rather live in a city or in the countryside?",
+   "answer": [
+    "Would"
+   ],
+   "why": "Питання про перевагу — *Would* + підмет + *rather* + дієслово: *Would you rather live in a city or in the countryside?* *Do* з *rather* не вживають."
+  },
+  {
+   "id": "would-rather-35",
+   "type": "fill",
+   "q": "I'd rather you ___ (come) on Friday, if that's OK. I'm busy on Thursday.",
+   "answer": [
+    "came"
+   ],
+   "why": "Хочемо, щоб щось зробив інший, — *would rather* + особа + Past Simple, хоча мова про майбутнє: *I'd rather you came on Friday.*"
+  },
+  {
+   "id": "would-rather-36",
+   "type": "fill",
+   "q": "He'd rather not ___ (drive) at night.",
+   "answer": [
+    "drive"
+   ],
+   "why": "Після *would rather not* — дієслово без *to* і без закінчень: *He'd rather not drive at night.*"
+  },
+  {
+   "id": "would-rather-37",
+   "type": "order",
+   "words": [
+    "I'd",
+    "rather",
+    "have",
+    "tea",
+    "than",
+    "coffee"
+   ],
+   "answer": [
+    "I'd rather have tea than coffee"
+   ],
+   "why": "*would rather* + дієслово + *than*: *I'd rather have tea than coffee.* Дієслово після *than* не повторюють.",
+   "hint": "Я б краще випив чаю, ніж кави."
+  },
+  {
+   "id": "would-rather-38",
+   "type": "order",
+   "words": [
+    "Would",
+    "you",
+    "rather",
+    "stay",
+    "in",
+    "tonight"
+   ],
+   "answer": [
+    "Would you rather stay in tonight",
+    "Tonight would you rather stay in"
+   ],
+   "why": "Питання: *Would* + підмет + *rather* + дієслово без *to*: *Would you rather stay in tonight?*",
+   "hint": "Ти б краще залишився вдома сьогодні ввечері?"
+  },
+  {
+   "id": "would-rather-39",
+   "type": "order",
+   "words": [
+    "I'd",
+    "rather",
+    "you",
+    "didn't",
+    "tell",
+    "anyone"
+   ],
+   "answer": [
+    "I'd rather you didn't tell anyone"
+   ],
+   "why": "Бажання щодо іншої особи — *would rather* + особа + Past Simple: *I'd rather you didn't tell anyone.*",
+   "hint": "Я б хотів, щоб ти нікому не казав."
+  },
+  {
+   "id": "would-rather-40",
+   "type": "order",
+   "words": [
+    "We",
+    "would",
+    "rather",
+    "have",
+    "stayed",
+    "at",
+    "home"
+   ],
+   "answer": [
+    "We would rather have stayed at home"
+   ],
+   "why": "Жаль про минуле — *would rather have* + третя форма: *We would rather have stayed at home.*",
+   "hint": "Краще б ми залишилися вдома."
   }
  ]
 }

@@ -126,7 +126,10 @@
     "provided",
     "providing",
     "so long as",
-    "provided that"
+    "provided that",
+    "providing that",
+    "on condition that",
+    "only if"
    ],
    "why": "*as long as / provided (that) / providing* — за умови."
   },
@@ -211,7 +214,7 @@
   {
    "id": "conditionals-advanced-18",
    "type": "choice",
-   "q": "If it ___ for the rain, we would have gone out.",
+   "q": "If it ___ for the rain, we would have gone out yesterday.",
    "options": [
     "hadn't been",
     "wasn't",
@@ -318,6 +321,190 @@
     "if"
    ],
    "why": "*What if…?* — «а що, як…?»: питаємо про можливу проблему."
+  },
+  {
+   "id": "conditionals-advanced-25",
+   "type": "choice",
+   "q": "He agreed to lend us the van ___ we returned it with a full tank.",
+   "options": [
+    "unless",
+    "in case",
+    "on condition that",
+    "otherwise"
+   ],
+   "answer": 2,
+   "why": "*on condition that* — «за умови, що» (формально): він погодився лише з такою вимогою. *unless* означало б «якщо ми не повернемо» — навпаки; *in case* — «на випадок, якщо»; *otherwise* не з'єднує умову з головною частиною, воно починає окремий наслідок."
+  },
+  {
+   "id": "conditionals-advanced-26",
+   "type": "choice",
+   "q": "___ I not seen it with my own eyes, I wouldn't have believed it.",
+   "options": [
+    "If",
+    "Were",
+    "Should",
+    "Had"
+   ],
+   "answer": 3,
+   "why": "Інверсія третього умовного: *Had I not seen* = *If I hadn't seen*. У запереченні *not* стоїть після підмета й не скорочується (не *Hadn't I seen*). *If* вимагало б *If I had not seen*; *Were* і *Should* не утворюють Past Perfect."
+  },
+  {
+   "id": "conditionals-advanced-27",
+   "type": "choice",
+   "q": "___ the weather is fine on Saturday, the picnic will go ahead as planned.",
+   "options": [
+    "Unless",
+    "Assuming",
+    "Otherwise",
+    "But for"
+   ],
+   "answer": 1,
+   "why": "*Assuming (that)* — «якщо припустити, що»: реальна умова, після неї теперішній час. *Unless* дало б зворотний зміст («якщо погода не буде гарна, пікнік відбудеться»); *Otherwise* не вводить умову; *But for* вимагає іменника, а не речення."
+  },
+  {
+   "id": "conditionals-advanced-28",
+   "type": "choice",
+   "q": "If I ___ to lose my job, we would have to sell the house.",
+   "options": [
+    "would",
+    "were",
+    "should",
+    "had"
+   ],
+   "answer": 1,
+   "why": "*If + were to + V* — гіпотетична, малоймовірна подія в майбутньому: *If I were to lose my job…* *would* у частині з *if* не стоїть; після *should* і *had* не буває *to lose*."
+  },
+  {
+   "id": "conditionals-advanced-29",
+   "type": "choice",
+   "q": "I wrote the address down; ___ I would have forgotten it.",
+   "options": [
+    "unless",
+    "in case",
+    "otherwise",
+    "provided"
+   ],
+   "answer": 2,
+   "why": "*otherwise* — «інакше» (= якби я цього не зробив): стоїть на початку окремої частини після крапки з комою чи крапки. *unless / in case / provided* — сполучники, вони мають приєднувати умову, а тут далі йде наслідок."
+  },
+  {
+   "id": "conditionals-advanced-30",
+   "type": "choice",
+   "q": "If I had studied medicine, I ___ a doctor now.",
+   "options": [
+    "had been",
+    "can be",
+    "will be",
+    "could be"
+   ],
+   "answer": 3,
+   "why": "Змішаний умовний із модальним: минула умова (*had studied*) → теперішній наслідок (*now*), тому *could* + дієслово: *could be* («міг би бути»). *can be / will be* — реальні, а ситуація уявна; *had been* — це форма для *if*-частини."
+  },
+  {
+   "id": "conditionals-advanced-31",
+   "type": "choice",
+   "q": "___ he not so stubborn, we would have reached an agreement long ago.",
+   "options": [
+    "Had",
+    "Were",
+    "Should",
+    "Did"
+   ],
+   "answer": 1,
+   "why": "Інверсія з *were*: *Were he not so stubborn* = *If he weren't so stubborn* (постійна риса → минулий наслідок). *Had he not* вимагало б третьої форми (*Had he not been*); *Should / Did* тут не утворюють умови з прикметником."
+  },
+  {
+   "id": "conditionals-advanced-32",
+   "type": "choice",
+   "q": "___ you could live anywhere in the world — where would you choose?",
+   "options": [
+    "Unless",
+    "Provided",
+    "Imagine",
+    "In case"
+   ],
+   "answer": 2,
+   "why": "*Imagine (that)* — «уяви, що»: вводить уявну ситуацію, після нього Past Simple або *could*, як у другому умовному. *Unless / Provided / In case* ставлять умову для іншої дії, а не запрошують щось уявити."
+  },
+  {
+   "id": "conditionals-advanced-33",
+   "type": "fill",
+   "q": "I'll come to the party ___ I'm busy that night.",
+   "answer": [
+    "unless"
+   ],
+   "why": "*unless* = *if … not*: «прийду, якщо не буду зайнятий». Після *unless* — ствердна форма й теперішній час (*I'm busy*), не *won't be*.",
+   "hint": "(якщо не)"
+  },
+  {
+   "id": "conditionals-advanced-34",
+   "type": "fill",
+   "q": "If it ___ (not / be) for my parents, I couldn't afford to study abroad.",
+   "answer": [
+    "weren't",
+    "were not",
+    "wasn't",
+    "was not"
+   ],
+   "why": "*If it weren't for* + іменник — «якби не»: батьки допомагають зараз, тому Past Simple. Нейтрально й письмово — *weren't*, у розмові також *wasn't*. Про минуле було б *If it hadn't been for*."
+  },
+  {
+   "id": "conditionals-advanced-35",
+   "type": "fill",
+   "q": "Wear a helmet, or ___ you could get badly hurt.",
+   "answer": [
+    "else"
+   ],
+   "why": "*or else* = *otherwise* — «бо інакше»: наслідок того, що буде, якщо не послухати поради."
+  },
+  {
+   "id": "conditionals-advanced-36",
+   "type": "fill",
+   "q": "___ I you, I would apologise straight away.",
+   "answer": [
+    "Were"
+   ],
+   "why": "*Were I you* = *If I were you*: формальна інверсія без *if*. Тільки *were* (не *was*) може стати на початок.",
+   "hint": "Інверсія без if"
+  },
+  {
+   "id": "conditionals-advanced-37",
+   "type": "order",
+   "words": [
+    "Should",
+    "you",
+    "need",
+    "anything,",
+    "just",
+    "ask"
+   ],
+   "answer": [
+    "Should you need anything just ask",
+    "Should you need anything, just ask",
+    "Just ask should you need anything"
+   ],
+   "why": "*Should you need* = *If you (should) need* — формальна інверсія першого умовного; після *should* стоїть дієслово без *to*."
+  },
+  {
+   "id": "conditionals-advanced-38",
+   "type": "order",
+   "words": [
+    "I",
+    "will",
+    "help",
+    "you",
+    "provided",
+    "you",
+    "tell",
+    "me",
+    "the",
+    "truth"
+   ],
+   "answer": [
+    "I will help you provided you tell me the truth",
+    "Provided you tell me the truth I will help you"
+   ],
+   "why": "*provided (that)* — «за умови, що»; після нього теперішній час, а не *will*: *provided you tell me*."
   }
  ]
 }

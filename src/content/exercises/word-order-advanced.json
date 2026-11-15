@@ -322,6 +322,107 @@
     "Last night she sang beautifully at the concert"
    ],
    "why": "Спосіб → місце → час, або час на початку."
+  },
+  {
+   "id": "word-order-advanced-25",
+   "type": "choice",
+   "q": "___ though she was, she understood exactly what was happening.",
+   "options": [
+    "A child",
+    "Child",
+    "The child",
+    "Being child"
+   ],
+   "answer": 1,
+   "why": "У поступці *X though / as* + підмет + дієслово іменник стоїть без артикля: *Child though she was…* *A child though she was* — помилка; *Being child* неграматичне без артикля і не утворює цієї конструкції."
+  },
+  {
+   "id": "word-order-advanced-26",
+   "type": "choice",
+   "q": "Which sentence sounds most natural?",
+   "options": [
+    "A rumour that the bank was about to collapse spread.",
+    "Spread a rumour that the bank was about to collapse.",
+    "A rumour spread that the bank was about to collapse.",
+    "A rumour spread it that the bank was about to collapse."
+   ],
+   "answer": 2,
+   "why": "Довге *that*-означення підмета переносимо після короткого дієслова: *A rumour spread that…* (end-weight). *A rumour that the bank was about to collapse spread* граматичне, але дуже незграбне; *Spread a rumour* — без підмета; *spread it that* — зайве *it*."
+  },
+  {
+   "id": "word-order-advanced-27",
+   "type": "choice",
+   "q": "He explained ___ the reasons for his sudden decision.",
+   "options": [
+    "us",
+    "us to",
+    "for us",
+    "to us"
+   ],
+   "answer": 3,
+   "why": "*explain* не бере непрямий додаток без прийменника: *explain something to somebody*. Коли прямий додаток довгий, *to us* може стояти перед ним: *He explained to us the reasons…* *He explained us* — типова помилка."
+  },
+  {
+   "id": "word-order-advanced-28",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "She explained to me it.",
+    "She explained it to me.",
+    "She explained it me.",
+    "She explained me it."
+   ],
+   "answer": 1,
+   "why": "Короткий займенник-додаток іде одразу після дієслова: *explained it to me.* Перестановка *to me it* можлива лише з довгим додатком; *explain me* без *to* — помилка."
+  },
+  {
+   "id": "word-order-advanced-29",
+   "type": "fill",
+   "q": "The time has ___ to make a decision.",
+   "answer": [
+    "come"
+   ],
+   "why": "*The time has come to…* — «настав час…»: інфінітив-означення відірване від *time* і стоїть після короткого присудка *has come*."
+  },
+  {
+   "id": "word-order-advanced-30",
+   "type": "fill",
+   "q": "A woman came ___ whom I had never seen before.",
+   "answer": [
+    "in"
+   ],
+   "why": "Підрядне *whom I had never seen before* належить до *A woman*, але стоїть після короткого *came in*, щоб підмет не був занадто довгим: *A woman came in whom…*"
+  },
+  {
+   "id": "word-order-advanced-31",
+   "type": "fill",
+   "q": "Exhausted ___ we were, we kept walking until dark.",
+   "answer": [
+    "as",
+    "though"
+   ],
+   "why": "Поступка: прикметник + *as / though* + підмет + дієслово: *Exhausted as we were, …* — «хоч ми й дуже втомилися». Друга частина — без *but*."
+  },
+  {
+   "id": "word-order-advanced-32",
+   "type": "order",
+   "words": [
+    "The",
+    "day",
+    "finally",
+    "came",
+    "when",
+    "she",
+    "left",
+    "home"
+   ],
+   "answer": [
+    "The day finally came when she left home",
+    "Finally the day came when she left home",
+    "Finally, the day came when she left home"
+   ],
+   "hint": "Нарешті настав день, коли вона пішла з дому.",
+   "why": "Означення *when she left home* відірване від *The day* і стоїть після короткого присудка *finally came* — так речення не «перевантажене» на початку. *Finally* можна винести на початок."
   }
  ]
 }

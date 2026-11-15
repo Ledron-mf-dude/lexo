@@ -1,0 +1,428 @@
+{
+ "questions": [
+  {
+   "id": "be-going-to-1",
+   "type": "choice",
+   "q": "I ___ going to buy a new phone.",
+   "options": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": 0,
+   "why": "У *be going to* змінюється лише *be*; з *I* — *am*: *I am going to buy a new phone.*"
+  },
+  {
+   "id": "be-going-to-2",
+   "type": "choice",
+   "q": "She is going to ___ her grandmother at the weekend.",
+   "options": [
+    "visits",
+    "visit",
+    "visiting",
+    "visited"
+   ],
+   "answer": 1,
+   "why": "Після *going to* — початкова форма дієслова: *She is going to visit her grandmother.* Закінчення *-s*, *-ing* чи *-ed* тут не додаємо."
+  },
+  {
+   "id": "be-going-to-3",
+   "type": "choice",
+   "q": "___ they going to move house?",
+   "options": [
+    "Do",
+    "Is",
+    "Are",
+    "Will"
+   ],
+   "answer": 2,
+   "why": "Питання будує *be*; з *they* — *Are*: *Are they going to move house?* *Do* і *Will* з *going to* не поєднуються."
+  },
+  {
+   "id": "be-going-to-4",
+   "type": "choice",
+   "q": "He ___ going to come to the party. He's ill.",
+   "options": [
+    "doesn't",
+    "don't",
+    "aren't",
+    "isn't"
+   ],
+   "answer": 3,
+   "why": "Заперечення: *be* + *not* + *going to*; з *he* — *isn't*: *He isn't going to come.* *doesn't* не вживається з *going to*."
+  },
+  {
+   "id": "be-going-to-5",
+   "type": "choice",
+   "q": "Look at those dark clouds! It ___.",
+   "options": [
+    "'s going to rain",
+    "rains",
+    "going to rain",
+    "'s going rain"
+   ],
+   "answer": 0,
+   "why": "Є видимі ознаки (хмари) — прогноз через *be going to*: *It's going to rain.* Потрібні і *be* (*'s*), і *to*; *rains* описувало б регулярне явище."
+  },
+  {
+   "id": "be-going-to-6",
+   "type": "choice",
+   "q": "\"Are you going to tell her?\" — \"Yes, I ___.\"",
+   "options": [
+    "do",
+    "am",
+    "going",
+    "'m"
+   ],
+   "answer": 1,
+   "why": "Коротка відповідь повторює *be* з питання: *Yes, I am.* У ствердній відповіді його не скорочують, а *do* в питанні не було."
+  },
+  {
+   "id": "be-going-to-7",
+   "type": "choice",
+   "q": "We are going ___ pizza tonight.",
+   "options": [
+    "make",
+    "making",
+    "to make",
+    "to making"
+   ],
+   "answer": 2,
+   "why": "Конструкція — *be going to* + початкова форма: *We are going to make pizza.* Без *to* або з *-ing* вона не працює."
+  },
+  {
+   "id": "be-going-to-8",
+   "type": "choice",
+   "q": "What ___ you going to do after school?",
+   "options": [
+    "do",
+    "is",
+    "will",
+    "are"
+   ],
+   "answer": 3,
+   "why": "Питальне слово + *are* + підмет + *going to*: *What are you going to do after school?* З *you* — *are*."
+  },
+  {
+   "id": "be-going-to-9",
+   "type": "choice",
+   "q": "\"There's no milk.\" — \"I know. I ___ some after work.\"",
+   "options": [
+    "buy",
+    "'m going to buy",
+    "going to buy",
+    "'m going buy"
+   ],
+   "answer": 1,
+   "why": "*I know* показує, що рішення прийнято заздалегідь, — *be going to*: *I'm going to buy some.* Форма потребує і *'m*, і *to*."
+  },
+  {
+   "id": "be-going-to-10",
+   "type": "choice",
+   "q": "I ___ call you last night, but I fell asleep.",
+   "options": [
+    "am going to",
+    "were going to",
+    "was going to",
+    "going to"
+   ],
+   "answer": 2,
+   "why": "Намір у минулому, який не здійснився, — *was / were going to*; з *I* — *was*: *I was going to call you, but I fell asleep.*"
+  },
+  {
+   "id": "be-going-to-11",
+   "type": "choice",
+   "q": "Be careful! You ___ that glass!",
+   "options": [
+    "'re going to drop",
+    "drop",
+    "going to drop",
+    "'re going drop"
+   ],
+   "answer": 0,
+   "why": "Бачимо, що зараз станеться, — прогноз за ознаками: *You're going to drop that glass!* Потрібні *be* і *to*."
+  },
+  {
+   "id": "be-going-to-12",
+   "type": "choice",
+   "q": "Which sentence is about movement, not a plan?",
+   "options": [
+    "I'm going to call the bank.",
+    "I'm going to open an account.",
+    "I'm going to save more money.",
+    "I'm going to the bank."
+   ],
+   "answer": 3,
+   "why": "Коли після *going to* стоїть іменник-місце (*the bank*), це звичайний рух: «я йду до банку». Коли дієслово (*call, open, save*) — це намір на майбутнє."
+  },
+  {
+   "id": "be-going-to-13",
+   "type": "choice",
+   "q": "My parents ___ going to sell their car.",
+   "options": [
+    "is",
+    "am",
+    "are",
+    "be"
+   ],
+   "answer": 2,
+   "why": "*My parents* = *they*, тому *are*: *My parents are going to sell their car.*"
+  },
+  {
+   "id": "be-going-to-14",
+   "type": "choice",
+   "q": "I'm going to travel when I ___ university.",
+   "options": [
+    "will finish",
+    "am going to finish",
+    "finished",
+    "finish"
+   ],
+   "answer": 3,
+   "why": "Після *when* про майбутнє — теперішній час, без *will* і без *going to*: *when I finish university*."
+  },
+  {
+   "id": "be-going-to-15",
+   "type": "choice",
+   "q": "'Gonna' is:",
+   "options": [
+    "a formal word for letters",
+    "the spoken short form of 'going to'",
+    "the past of 'go'",
+    "a different future tense"
+   ],
+   "answer": 1,
+   "why": "*gonna* — розмовна вимова *going to*: *I'm gonna call you.* Так пишуть лише в чатах і піснях; у листах та на іспитах потрібна повна форма."
+  },
+  {
+   "id": "be-going-to-16",
+   "type": "choice",
+   "q": "I think I ___ sick. I feel terrible.",
+   "options": [
+    "am being",
+    "'m going to be",
+    "going to be",
+    "'m going be"
+   ],
+   "answer": 1,
+   "why": "Ознака вже є (*I feel terrible*), тому прогноз через *be going to*: *I'm going to be sick.*"
+  },
+  {
+   "id": "be-going-to-17",
+   "type": "fill",
+   "q": "We ___ going to stay at home tonight.",
+   "answer": [
+    "are",
+    "'re"
+   ],
+   "why": "З *we* — *are*: *We are going to stay at home tonight.*"
+  },
+  {
+   "id": "be-going-to-18",
+   "type": "fill",
+   "q": "He ___ going to study tonight. He wants to watch the match instead.",
+   "answer": [
+    "isn't",
+    "is not",
+    "'s not"
+   ],
+   "why": "Друге речення показує, що вчитися він не планує, тож потрібне заперечення; з *he* — *isn't going to*.",
+   "hint": "Заперечення"
+  },
+  {
+   "id": "be-going-to-19",
+   "type": "fill",
+   "q": "___ you going to wear that dress to the wedding?",
+   "answer": [
+    "Are"
+   ],
+   "why": "Питання: *be* перед підметом; з *you* — *Are*: *Are you going to wear that dress?*"
+  },
+  {
+   "id": "be-going-to-20",
+   "type": "fill",
+   "q": "I'm going ___ learn Spanish next year.",
+   "answer": [
+    "to"
+   ],
+   "why": "Між *going* і дієсловом завжди стоїть *to*: *I'm going to learn Spanish.*"
+  },
+  {
+   "id": "be-going-to-21",
+   "type": "fill",
+   "q": "They are going to ___ (get) married in June.",
+   "answer": [
+    "get"
+   ],
+   "why": "Після *going to* — початкова форма без змін: *They are going to get married.*"
+  },
+  {
+   "id": "be-going-to-22",
+   "type": "fill",
+   "q": "We ___ going to walk, but it started to rain, so we took a taxi.",
+   "answer": [
+    "were"
+   ],
+   "why": "План змінився, і все речення в минулому, тому *were going to* (з *we* — *were*): *We were going to walk, but…*"
+  },
+  {
+   "id": "be-going-to-23",
+   "type": "fill",
+   "q": "It's 8.55 and you're still at home. You ___ (be) late for work!",
+   "answer": [
+    "are going to be",
+    "'re going to be",
+    "will be",
+    "'ll be"
+   ],
+   "why": "Ознаки очевидні (майже дев'ята, а ви вдома) — прогноз через *be going to*: *You're going to be late.* *will be* теж можливе."
+  },
+  {
+   "id": "be-going-to-24",
+   "type": "fill",
+   "q": "\"Is he going to help us?\" — \"No, he ___.\"",
+   "answer": [
+    "isn't",
+    "is not",
+    "'s not"
+   ],
+   "why": "Коротка відповідь повторює *is*: *No, he isn't.*"
+  },
+  {
+   "id": "be-going-to-25",
+   "type": "fill",
+   "q": "What ___ your sister going to study at university?",
+   "answer": [
+    "is"
+   ],
+   "why": "*your sister* = *she*, тому *is*: *What is your sister going to study?*"
+  },
+  {
+   "id": "be-going-to-26",
+   "type": "fill",
+   "q": "They ___ going to invite him. They don't like him.",
+   "answer": [
+    "aren't",
+    "are not",
+    "'re not"
+   ],
+   "why": "Друге речення пояснює, чому не запросять, — потрібне заперечення; з *they* — *aren't going to*.",
+   "hint": "Заперечення"
+  },
+  {
+   "id": "be-going-to-27",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "going",
+    "to",
+    "call",
+    "her",
+    "tonight"
+   ],
+   "answer": [
+    "I am going to call her tonight",
+    "Tonight I am going to call her"
+   ],
+   "why": "Намір: *am* + *going to* + початкова форма: *I am going to call her tonight.*",
+   "hint": "Я збираюся подзвонити їй сьогодні ввечері."
+  },
+  {
+   "id": "be-going-to-28",
+   "type": "order",
+   "words": [
+    "Are",
+    "you",
+    "going",
+    "to",
+    "watch",
+    "the",
+    "match"
+   ],
+   "answer": [
+    "Are you going to watch the match"
+   ],
+   "why": "Питання: *Are* + підмет + *going to* + дієслово: *Are you going to watch the match?*",
+   "hint": "Ти збираєшся дивитися матч?"
+  },
+  {
+   "id": "be-going-to-29",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "not",
+    "going",
+    "to",
+    "sell",
+    "her",
+    "car"
+   ],
+   "answer": [
+    "She is not going to sell her car"
+   ],
+   "why": "Заперечення: *not* стоїть після *be*, перед *going to*: *She is not going to sell her car.*",
+   "hint": "Вона не збирається продавати машину."
+  },
+  {
+   "id": "be-going-to-30",
+   "type": "order",
+   "words": [
+    "What",
+    "are",
+    "you",
+    "going",
+    "to",
+    "cook",
+    "for",
+    "dinner"
+   ],
+   "answer": [
+    "What are you going to cook for dinner"
+   ],
+   "why": "Питальне слово + *are* + підмет + *going to* + дієслово: *What are you going to cook for dinner?*",
+   "hint": "Що ти збираєшся готувати на вечерю?"
+  },
+  {
+   "id": "be-going-to-31",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "going",
+    "to",
+    "be",
+    "a",
+    "hot",
+    "day"
+   ],
+   "answer": [
+    "It is going to be a hot day"
+   ],
+   "why": "Прогноз за ознаками: *It is going to be a hot day.* Після *going to* — початкова форма *be*.",
+   "hint": "День буде спекотний."
+  },
+  {
+   "id": "be-going-to-32",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "going",
+    "to",
+    "phone",
+    "you",
+    "but",
+    "I",
+    "forgot"
+   ],
+   "answer": [
+    "I was going to phone you but I forgot"
+   ],
+   "why": "Нездійснений намір: *was going to* + початкова форма: *I was going to phone you, but I forgot.*",
+   "hint": "Я збирався тобі подзвонити, але забув."
+  }
+ ]
+}

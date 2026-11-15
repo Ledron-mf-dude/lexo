@@ -24,7 +24,7 @@
     "years'"
    ],
    "answer": 1,
-   "why": "Після числа без дефіса (не перед іменником) — множина: *ten years old*."
+   "why": "Після дієслова це не складний прикметник, а звичайні слова, тому множина: *ten years old*. *year* — однина можлива тільки в прикметнику з дефісами (*a ten-year-old boy*); *year's* і *years'* — присвійні форми тут не потрібні."
   },
   {
    "id": "compound-adjectives-3",
@@ -189,7 +189,7 @@
     "old fashions"
    ],
    "answer": 0,
-   "why": "*old-fashioned* — «старомодний»; складний прикметник із дефісом і закінченням *-ed*."
+   "why": "*old-fashioned* — «старомодний»; складний прикметник із дефісом і закінченням *-ed*. *old-fashion* — без *-ed* це не прикметник; *fashioned-old* — неправильний порядок; *old fashions* — іменник «старі моди»."
   },
   {
    "id": "compound-adjectives-17",
@@ -263,7 +263,7 @@
     "twelve-houred"
    ],
    "answer": 1,
-   "why": "*twelve-hour shifts* — у складному прикметнику однина, навіть якщо іменник після нього в множині. *twelve-hours* — множина в складному прикметнику; *twelve hours'* — присвійна форма звучить застаріло; *twelve-houred* — неіснуюча форма."
+   "why": "*twelve-hour shifts* — у складному прикметнику однина, навіть якщо іменник після нього в множині. *twelve-hours* — множина в складному прикметнику; *twelve hours'* — присвійну форму вживають для тривалості без множини головного слова (*twelve hours' work*), а не зі *shifts*; *twelve-houred* — неіснуюча форма."
   },
   {
    "id": "compound-adjectives-22",
@@ -286,6 +286,243 @@
     "two-hour"
    ],
    "why": "*a two-hour flight* — однина й дефіс."
+  },
+  {
+   "id": "compound-adjectives-24",
+   "type": "choice",
+   "q": "Canada is ___ country.",
+   "options": [
+    "an English-spoken",
+    "an English-speak",
+    "an English-speaking",
+    "an English-speaker"
+   ],
+   "answer": 2,
+   "why": "Країна сама «говорить» англійською — дія активна, тому *-ing*: *an English-speaking country*. *English-spoken* — третя форма означала б, що дію виконано над країною; *English-speak* — без закінчення це не прикметник; *English-speaker* — іменник."
+  },
+  {
+   "id": "compound-adjectives-25",
+   "type": "choice",
+   "q": "The children were very ___ at the restaurant.",
+   "options": [
+    "good-behaved",
+    "well-behaving",
+    "well-behaved",
+    "good-behaving"
+   ],
+   "answer": 2,
+   "why": "Сталий прикметник: *well* + третя форма — *well-behaved* (вихований, чемний). Перед дієприкметником стоїть прислівник *well*, а не прикметник *good*; форми *well-behaving* не вживають."
+  },
+  {
+   "id": "compound-adjectives-26",
+   "type": "choice",
+   "q": "Their daughter is ___.",
+   "options": [
+    "six-year-old",
+    "six-years-old",
+    "six year old",
+    "six years old"
+   ],
+   "answer": 3,
+   "why": "Після дієслова — звичайні слова й множина: *six years old*. *six-year-old* з дефісами стоїть лише перед іменником (*a six-year-old girl*); *six-years-old* і *six year old* — неправильні в будь-якій позиції."
+  },
+  {
+   "id": "compound-adjectives-27",
+   "type": "choice",
+   "q": "This cake is ___ — my grandmother baked it this morning.",
+   "options": [
+    "self-made",
+    "ready-made",
+    "home-made",
+    "man-made"
+   ],
+   "answer": 2,
+   "why": "*home-made* — зроблений удома. *self-made* кажуть про людину, яка сама досягла успіху (*a self-made millionaire*); *ready-made* — готовий, куплений; *man-made* — штучний, створений людиною (*a man-made lake*)."
+  },
+  {
+   "id": "compound-adjectives-28",
+   "type": "choice",
+   "q": "I can't eat sweet things. Is there a ___ dessert?",
+   "options": [
+    "free-sugar",
+    "sugar-freed",
+    "sugars-free",
+    "sugar-free"
+   ],
+   "answer": 3,
+   "why": "Модель «іменник + прикметник»: *sugar-free* — без цукру. *free-sugar* — неправильний порядок; *sugar-freed* — *free* тут прикметник, без *-ed*; *sugars-free* — іменник у складному прикметнику в однині."
+  },
+  {
+   "id": "compound-adjectives-29",
+   "type": "choice",
+   "q": "It's a ___ city: ten years ago it was half the size.",
+   "options": [
+    "fast-grown",
+    "fast-growing",
+    "fast-grow",
+    "fastly-growing"
+   ],
+   "answer": 1,
+   "why": "Місто саме росте — активна дія, тому *-ing*: *a fast-growing city*. *fast-grown* — третя форма не передає процесу, який триває; *fast-grow* — без закінчення; *fastly* — такого слова немає, прислівник теж *fast*."
+  },
+  {
+   "id": "compound-adjectives-30",
+   "type": "choice",
+   "q": "A new car was too expensive, so we bought a ___ one.",
+   "options": [
+    "second-hands",
+    "two-hand",
+    "second-hand",
+    "second-handed"
+   ],
+   "answer": 2,
+   "why": "*second-hand* — уживаний, «з других рук»: порядковий числівник + іменник в однині. *second-hands* — множина; *two-hand* — потрібне порядкове *second*; *second-handed* — зайве *-ed*."
+  },
+  {
+   "id": "compound-adjectives-31",
+   "type": "fill",
+   "q": "She wrote a ___ essay. (500 words)",
+   "answer": [
+    "500-word",
+    "five-hundred-word"
+   ],
+   "why": "Число + іменник в однині через дефіс: *a 500-word essay*, хоча слів п'ятсот."
+  },
+  {
+   "id": "compound-adjectives-32",
+   "type": "fill",
+   "q": "The wall is two metres high. It's a ___ wall.",
+   "answer": [
+    "two-metre",
+    "two-meter"
+   ],
+   "why": "Перед іменником — складний прикметник: дефіс і однина — *a two-metre wall* (AmE *two-meter*). Після дієслова: *two metres high*."
+  },
+  {
+   "id": "compound-adjectives-33",
+   "type": "fill",
+   "q": "A man with a kind heart is a ___ man.",
+   "answer": [
+    "kind-hearted"
+   ],
+   "why": "Модель «прикметник + іменник + *-ed*»: *kind-hearted* — добросердий.",
+   "hint": "(kind heart)"
+  },
+  {
+   "id": "compound-adjectives-34",
+   "type": "fill",
+   "q": "A job that pays well is a ___ job.",
+   "answer": [
+    "well-paid",
+    "well-paying"
+   ],
+   "why": "*well* + третя форма: *a well-paid job* — за роботу добре платять (пасивне значення). В американській англійській кажуть також *well-paying*.",
+   "hint": "(well / pay)"
+  },
+  {
+   "id": "compound-adjectives-35",
+   "type": "fill",
+   "q": "People who write with their left hand are ___.",
+   "answer": [
+    "left-handed"
+   ],
+   "why": "Модель «прикметник + частина тіла + *-ed*»: *left-handed* — шульга. Це стале слово, тому дефіс зберігається й після дієслова.",
+   "hint": "(left hand)"
+  },
+  {
+   "id": "compound-adjectives-36",
+   "type": "fill",
+   "q": "Filling in all these forms takes a lot of time. It's very ___.",
+   "answer": [
+    "time-consuming"
+   ],
+   "why": "Модель «іменник + *-ing*»: *time-consuming* — те, що забирає багато часу (робота сама «споживає» час, тому *-ing*).",
+   "hint": "(time / consume)"
+  },
+  {
+   "id": "compound-adjectives-37",
+   "type": "order",
+   "words": [
+    "We",
+    "stayed",
+    "in",
+    "a",
+    "five-star",
+    "hotel"
+   ],
+   "answer": [
+    "We stayed in a five-star hotel"
+   ],
+   "why": "*a five-star hotel* — число + іменник в однині через дефіс: *five-star*, не *five-stars*.",
+   "hint": "Ми зупинилися в п'ятизірковому готелі."
+  },
+  {
+   "id": "compound-adjectives-38",
+   "type": "order",
+   "words": [
+    "My",
+    "sister",
+    "has",
+    "a",
+    "two-year-old",
+    "son"
+   ],
+   "answer": [
+    "My sister has a two-year-old son"
+   ],
+   "why": "Вік перед іменником — складний прикметник із дефісами й *year* в однині: *a two-year-old son*.",
+   "hint": "У моєї сестри дворічний син."
+  },
+  {
+   "id": "compound-adjectives-39",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "looking",
+    "for",
+    "a",
+    "well-paid",
+    "job"
+   ],
+   "answer": [
+    "He is looking for a well-paid job"
+   ],
+   "why": "*well-paid* — *well* + третя форма: робота, за яку добре платять.",
+   "hint": "Він шукає добре оплачувану роботу."
+  },
+  {
+   "id": "compound-adjectives-40",
+   "type": "order",
+   "words": [
+    "Their",
+    "daughter",
+    "is",
+    "six",
+    "years",
+    "old"
+   ],
+   "answer": [
+    "Their daughter is six years old"
+   ],
+   "why": "Після дієслова — окремі слова й множина: *six years old*. Форма *six-year-old* можлива лише перед іменником.",
+   "hint": "Їхній доньці шість років."
+  },
+  {
+   "id": "compound-adjectives-41",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "a",
+    "world-famous",
+    "singer"
+   ],
+   "answer": [
+    "She is a world-famous singer"
+   ],
+   "why": "Модель «іменник + прикметник»: *world-famous* — всесвітньо відомий.",
+   "hint": "Вона всесвітньо відома співачка."
   }
  ]
 }

@@ -148,7 +148,7 @@
     "if",
     "whether"
    ],
-   "why": "Питання «так / ні» → *if / whether*."
+   "why": "Питання «так / ні» в непрямій мові вводимо через *if* або *whether* («чи»): *She asked me if I could help her.* Далі — прямий порядок слів."
   },
   {
    "id": "reported-speech-14",
@@ -252,7 +252,7 @@
    "answer": [
     "He told me to wait outside"
    ],
-   "why": "*told* + особа + *to* + дієслово.",
+   "why": "Наказ у непрямій мові: *tell* + особа + *to*-інфінітив — *He told me to wait outside.*",
    "hint": "Він сказав мені чекати надворі."
   },
   {
@@ -328,6 +328,209 @@
     "to"
    ],
    "why": "Прохання → *ask* + особа + *to* + дієслово: *He asked me to help him.*"
+  },
+  {
+   "id": "reported-speech-28",
+   "type": "choice",
+   "q": "\"I was watching TV.\" → He said he ___ TV.",
+   "options": [
+    "is watching",
+    "has watched",
+    "had been watching",
+    "would watch"
+   ],
+   "answer": 2,
+   "why": "Past Continuous після *said* зсувається в Past Perfect Continuous: *had been watching* (у розмові часто лишають *was watching*). *is watching* — теперішній час, а слова було сказано в минулому."
+  },
+  {
+   "id": "reported-speech-29",
+   "type": "choice",
+   "q": "Anna: \"I love my new job.\" → Anna said ___ new job.",
+   "options": [
+    "I loved my",
+    "she loved my",
+    "I loved her",
+    "she loved her"
+   ],
+   "answer": 3,
+   "why": "Займенники міняємо за змістом: Анна говорила про себе й свою роботу, тож *I → she*, *my → her*. *she loved my job* означало б, що їй подобається моя робота."
+  },
+  {
+   "id": "reported-speech-30",
+   "type": "choice",
+   "q": "\"We are going to sell the house.\" → They said they ___ sell the house.",
+   "options": [
+    "are going to",
+    "will",
+    "were going to",
+    "had gone to"
+   ],
+   "answer": 2,
+   "why": "*am / is / are going to* після *said* → *was / were going to*. *they* — множина, тому *were*."
+  },
+  {
+   "id": "reported-speech-31",
+   "type": "choice",
+   "q": "\"I may be late.\" → She said she ___ be late.",
+   "options": [
+    "may to",
+    "can",
+    "might",
+    "must"
+   ],
+   "answer": 2,
+   "why": "*may* у непрямій мові стає *might*: *She said she might be late.* *can* і *must* мають інше значення."
+  },
+  {
+   "id": "reported-speech-32",
+   "type": "choice",
+   "q": "Tom to me: \"I'll help you.\" → Tom said he would help ___.",
+   "options": [
+    "you",
+    "him",
+    "us to",
+    "me"
+   ],
+   "answer": 3,
+   "why": "Том звертався до мене, тому в переказі *you → me*: *Tom said he would help me.*"
+  },
+  {
+   "id": "reported-speech-33",
+   "type": "choice",
+   "q": "\"I bought this bag here.\" (said in Paris; reported in Kyiv) → She said she had bought that bag ___.",
+   "options": [
+    "here",
+    "there",
+    "then",
+    "that"
+   ],
+   "answer": 1,
+   "why": "Місце змінилося: мовець уже не в Парижі, тому *here → there*. Так само *this bag → that bag*."
+  },
+  {
+   "id": "reported-speech-34",
+   "type": "choice",
+   "q": "He ___ that he was busy all week.",
+   "options": [
+    "told",
+    "said",
+    "told to me",
+    "said me"
+   ],
+   "answer": 1,
+   "why": "Без особи — *say*: *He said that…* Після *tell* одразу має стояти особа (*told me that*), а *said me* й *told to me* — помилки."
+  },
+  {
+   "id": "reported-speech-35",
+   "type": "choice",
+   "q": "\"I should go.\" → He said he ___ go.",
+   "options": [
+    "should",
+    "had should",
+    "shall",
+    "should have"
+   ],
+   "answer": 0,
+   "why": "*should* (як і *would, could, might*) у непрямій мові не змінюється: *He said he should go.*"
+  },
+  {
+   "id": "reported-speech-36",
+   "type": "fill",
+   "q": "\"I don't eat meat.\" → She said she ___ (not / eat) meat.",
+   "answer": [
+    "didn't eat",
+    "did not eat",
+    "doesn't eat",
+    "does not eat"
+   ],
+   "why": "Present Simple → Past Simple: *She said she didn't eat meat.* Якщо це досі правда, можна лишити й теперішній час (*doesn't eat*)."
+  },
+  {
+   "id": "reported-speech-37",
+   "type": "fill",
+   "q": "\"I'm meeting Olha today.\" (said last Monday) → He said he was meeting Olha ___ day.",
+   "answer": [
+    "that"
+   ],
+   "why": "*today* у переказі через якийсь час → *that day*."
+  },
+  {
+   "id": "reported-speech-38",
+   "type": "fill",
+   "q": "\"My brother has lost his phone.\" → She said her brother ___ (lose) his phone.",
+   "answer": [
+    "had lost"
+   ],
+   "why": "Present Perfect → Past Perfect: *has lost → had lost*.",
+   "hint": "Зі зсувом часу назад"
+  },
+  {
+   "id": "reported-speech-39",
+   "type": "fill",
+   "q": "\"We arrived two days ago.\" → They said they had arrived two days ___.",
+   "answer": [
+    "before",
+    "earlier",
+    "previously"
+   ],
+   "why": "*ago* в непрямій мові → *before* (або *earlier*): «за два дні до того»."
+  },
+  {
+   "id": "reported-speech-40",
+   "type": "order",
+   "words": [
+    "He",
+    "said",
+    "that",
+    "he",
+    "would",
+    "call",
+    "me",
+    "the",
+    "next",
+    "day"
+   ],
+   "answer": [
+    "He said that he would call me the next day"
+   ],
+   "why": "*will → would*, *tomorrow → the next day*; після *said* особу не ставимо."
+  },
+  {
+   "id": "reported-speech-41",
+   "type": "order",
+   "words": [
+    "She",
+    "told",
+    "me",
+    "she",
+    "had",
+    "lost",
+    "her",
+    "keys"
+   ],
+   "answer": [
+    "She told me she had lost her keys"
+   ],
+   "why": "*tell* + особа (*me*), далі зсув часу: *lost / has lost → had lost*."
+  },
+  {
+   "id": "reported-speech-42",
+   "type": "order",
+   "words": [
+    "They",
+    "said",
+    "they",
+    "were",
+    "going",
+    "to",
+    "move",
+    "to",
+    "Lviv"
+   ],
+   "answer": [
+    "They said they were going to move to Lviv"
+   ],
+   "why": "*are going to → were going to* після *said*."
   }
  ]
 }

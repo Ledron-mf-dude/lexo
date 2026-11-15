@@ -45,11 +45,11 @@
    "q": "I'm worried ___ the exam.",
    "options": [
     "for",
-    "about",
+    "on",
     "of",
-    "on"
+    "about"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*worried about* — хвилюватися через щось. *worried for* кажуть лише про людину, за яку тривожаться."
   },
   {
@@ -63,7 +63,7 @@
     "from"
    ],
    "answer": 0,
-   "why": "*angry with* + людина; *angry about* + ситуація."
+   "why": "*Angry with* + людина: *Are you angry with me?* Про ситуацію кажуть *angry about* (*angry about the delay*). *Angry of* і *angry from* не вживають."
   },
   {
    "id": "adjective-preposition-6",
@@ -76,20 +76,20 @@
     "for"
    ],
    "answer": 1,
-   "why": "*married to* — одружений з. *married with* — калька з «одружений з»."
+   "why": "*Married to* — «одружений з»: *He is married to Anna.* *Married with* — калька з української; *married with children* означає «одружений і має дітей», а не «одружений з дітьми»."
   },
   {
    "id": "adjective-preposition-7",
    "type": "choice",
    "q": "She's famous ___ her novels.",
    "options": [
-    "for",
-    "of",
     "at",
+    "of",
+    "for",
     "about"
    ],
-   "answer": 0,
-   "why": "*famous for* — відомий чимось (тим, що створив або має). *famous of* — калька."
+   "answer": 2,
+   "why": "*Famous for* — відомий чимось (тим, що створив або має): *famous for her novels*. *Famous of* — калька з «відомий своїми романами»."
   },
   {
    "id": "adjective-preposition-8",
@@ -97,11 +97,11 @@
    "q": "I'm proud ___ you.",
    "options": [
     "for",
-    "of",
+    "at",
     "about",
-    "at"
+    "of"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*proud of* — пишатися кимось. В українській без прийменника («пишаюся тобою»), а в англійській *of* обов'язкове. *for* — «радий за тебе» (*happy for you*), а не «пишаюся»; *about* і *at* після *proud* не вживають."
   },
   {
@@ -115,7 +115,7 @@
     "with"
    ],
    "answer": 0,
-   "why": "*It was kind of you to…* — «мило з твого боку»."
+   "why": "Оцінка чийогось вчинку — *It was kind of you to help* («мило з твого боку»). *For you* вживають, коли прикметник описує саму дію (*It was hard for me*), а *to you* — «добрий до тебе»."
   },
   {
    "id": "adjective-preposition-10",
@@ -124,7 +124,7 @@
    "answer": [
     "at"
    ],
-   "why": "*good at* — вмілий у чомусь; після прийменника дієслово стоїть у формі *-ing*: *good at drawing*."
+   "why": "*Good at* — «вміти, добре даватися»: *good at drawing*. Після прийменника дієслово стоїть у формі *-ing*."
   },
   {
    "id": "adjective-preposition-11",
@@ -133,7 +133,7 @@
    "answer": [
     "of"
    ],
-   "why": "*tired of* — «набридло» (а не «втомився від роботи»). Після *of* — *-ing*: *tired of waiting*."
+   "why": "*Tired of* — «набридло»: *tired of waiting*. Після *of* — *-ing*. *Tired from* означає фізичну втому від зусилля."
   },
   {
    "id": "adjective-preposition-12",
@@ -142,7 +142,7 @@
    "answer": [
     "for"
    ],
-   "why": "*famous for* + те, чим відоме місце: *famous for its bridges*."
+   "why": "*Famous for* + те, чим відоме місце: *famous for its bridges*."
   },
   {
    "id": "adjective-preposition-13",
@@ -151,7 +151,7 @@
    "answer": [
     "for"
    ],
-   "why": "*responsible for* — відповідати за щось."
+   "why": "*Responsible for* — «відповідати за щось»: *responsible for the budget*."
   },
   {
    "id": "adjective-preposition-14",
@@ -160,7 +160,7 @@
    "answer": [
     "to"
    ],
-   "why": "*similar to* — схожий на. *similar with* — поширена помилка."
+   "why": "*Similar to* — «схожий на»: *similar to mine*. *Similar with* — поширена помилка."
   },
   {
    "id": "adjective-preposition-15",
@@ -169,19 +169,19 @@
    "answer": [
     "on"
    ],
-   "why": "*keen on* — захоплюватися, дуже любити; у запереченні — «не в захваті від»."
+   "why": "*Keen on* — «захоплюватися, дуже любити»; у запереченні — «не в захваті від»: *not keen on horror films*."
   },
   {
    "id": "adjective-preposition-16",
    "type": "choice",
    "q": "She's allergic ___ nuts.",
    "options": [
-    "to",
     "of",
+    "to",
     "with",
     "from"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*allergic to* — алергія на щось. Прийменник *to*, як і в *reaction to*. *of*, *with* і *from* після *allergic* не вживають."
   },
   {
@@ -189,26 +189,26 @@
    "type": "choice",
    "q": "I'm sorry ___ the mess.",
    "options": [
-    "about",
-    "of",
     "with",
+    "of",
+    "about",
     "at"
    ],
-   "answer": 0,
-   "why": "*sorry about* + ситуація чи річ (безлад). *sorry for* — з людиною чи вчинком (*sorry for being late*)."
+   "answer": 2,
+   "why": "*Sorry about* + ситуація чи річ: *sorry about the mess* (безлад). *Sorry for* — з людиною чи вчинком (*sorry for being late*)."
   },
   {
    "id": "adjective-preposition-18",
    "type": "choice",
    "q": "He is capable ___ doing better.",
    "options": [
-    "of",
+    "at",
     "to",
     "for",
-    "at"
+    "of"
    ],
-   "answer": 0,
-   "why": "*capable of* + *-ing*: *capable of doing*. Порівняйте: *able to do*."
+   "answer": 3,
+   "why": "*Capable of* + *-ing*: *capable of doing better*. Інфінітив тут неможливий; з інфінітивом — *able to do*."
   },
   {
    "id": "adjective-preposition-19",
@@ -221,7 +221,7 @@
     "on"
    ],
    "answer": 0,
-   "why": "*ready for* + іменник (*ready for the exam*); з дієсловом — *ready to* (*ready to go*)."
+   "why": "*Ready for* + іменник: *ready for the exam*. З дієсловом — *ready to* + інфінітив (*ready to go*)."
   },
   {
    "id": "adjective-preposition-20",
@@ -237,7 +237,7 @@
    "answer": [
     "I am interested in learning Spanish"
    ],
-   "why": "*interested in* + *-ing*: *interested in learning*.",
+   "why": "*Interested in* + *-ing*: *interested in learning Spanish*. Порядок: підмет + *am* + прикметник + прийменник + додаток.",
    "hint": "Мене цікавить вивчення іспанської."
   },
   {
@@ -254,7 +254,7 @@
    "answer": [
     "She is proud of her son"
    ],
-   "why": "*proud of* + людина: *proud of her son*.",
+   "why": "*Proud of* + людина: *proud of her son*. В українській «пишається сином» — без прийменника.",
    "hint": "Вона пишається своїм сином."
   },
   {
@@ -271,7 +271,7 @@
    "answer": [
     "We are worried about the test"
    ],
-   "why": "*worried about* + привід для тривоги.",
+   "why": "*Worried about* + привід для тривоги: *worried about the test*. Українське «через» тут не перекладаємо словом *because*.",
    "hint": "Ми хвилюємося через тест."
   },
   {
@@ -285,7 +285,7 @@
     "in"
    ],
    "answer": 1,
-   "why": "*short of* — «бракує»: *We're running short of time* (час закінчується)."
+   "why": "*Short of* — «бракує»: *We're running short of time* — час закінчується."
   },
   {
    "id": "adjective-preposition-24",
@@ -307,7 +307,218 @@
    "answer": [
     "of"
    ],
-   "why": "*typical of* + людина — «характерно для нього»."
+   "why": "*Typical of* + людина — «характерно для нього»: *That's so typical of him.* Не *typical for him* у цьому значенні в BrE."
+  },
+  {
+   "id": "adjective-preposition-26",
+   "type": "choice",
+   "q": "Your new bag is very similar ___ mine.",
+   "options": [
+    "with",
+    "like",
+    "to",
+    "as"
+   ],
+   "answer": 2,
+   "why": "*Similar to* — «схожий на». *Similar with* — калька, а *like* і *as* після *similar* не вживають."
+  },
+  {
+   "id": "adjective-preposition-27",
+   "type": "choice",
+   "q": "Are you aware ___ the new rules at work?",
+   "options": [
+    "about",
+    "of",
+    "in",
+    "with"
+   ],
+   "answer": 1,
+   "why": "*Aware of* — «знати про щось, усвідомлювати». Українське «про» спокушає сказати *about*, але після *aware* — *of*."
+  },
+  {
+   "id": "adjective-preposition-28",
+   "type": "choice",
+   "q": "These sweets aren't suitable ___ young children.",
+   "options": [
+    "for",
+    "to",
+    "with",
+    "at"
+   ],
+   "answer": 0,
+   "why": "*Suitable for* — «підходить для»: *suitable for children*."
+  },
+  {
+   "id": "adjective-preposition-29",
+   "type": "choice",
+   "q": "I'm really grateful ___ you for all your help.",
+   "options": [
+    "for",
+    "at",
+    "with",
+    "to"
+   ],
+   "answer": 3,
+   "why": "*Grateful to* + людина, *for* + річ: *grateful to you for your help*. Тут після *grateful* людина, тому *to*."
+  },
+  {
+   "id": "adjective-preposition-30",
+   "type": "choice",
+   "q": "This teacher is very popular ___ her students.",
+   "options": [
+    "for",
+    "with",
+    "by",
+    "at"
+   ],
+   "answer": 1,
+   "why": "*Popular with* + люди, яким хтось подобається: *popular with her students*. *Popular for* означало б «відома чимось»."
+  },
+  {
+   "id": "adjective-preposition-31",
+   "type": "choice",
+   "q": "Carrots are rich ___ vitamin A.",
+   "options": [
+    "of",
+    "with",
+    "in",
+    "on"
+   ],
+   "answer": 2,
+   "why": "*Rich in* — «багатий на» (про склад): *rich in vitamin A*."
+  },
+  {
+   "id": "adjective-preposition-32",
+   "type": "choice",
+   "q": "I feel sorry ___ him — he has lost his job.",
+   "options": [
+    "about",
+    "for",
+    "of",
+    "with"
+   ],
+   "answer": 1,
+   "why": "*Feel sorry for* + людина — «співчувати, жаліти когось». *Sorry about* — про ситуацію чи річ."
+  },
+  {
+   "id": "adjective-preposition-33",
+   "type": "choice",
+   "q": "Exercise is good ___ your health.",
+   "options": [
+    "for",
+    "at",
+    "to",
+    "in"
+   ],
+   "answer": 0,
+   "why": "*Good for* — «корисний для»: *good for your health*. *Good at* — «вмілий у чомусь», *good to* — «добрий до когось»."
+  },
+  {
+   "id": "adjective-preposition-34",
+   "type": "choice",
+   "q": "My little brother is scared ___ the dark.",
+   "options": [
+    "from",
+    "about",
+    "with",
+    "of"
+   ],
+   "answer": 3,
+   "why": "*Scared of* (як і *afraid of, frightened of*) — «боятися». Калька з «боїться темряви» може дати *from*, але правильно лише *of*."
+  },
+  {
+   "id": "adjective-preposition-35",
+   "type": "fill",
+   "q": "She was rude ___ the waiter, and I felt embarrassed.",
+   "answer": [
+    "to"
+   ],
+   "why": "*Rude to* (як і *polite to, kind to*) — поведінка щодо людини: *rude to the waiter*."
+  },
+  {
+   "id": "adjective-preposition-36",
+   "type": "fill",
+   "q": "My sister is engaged ___ a doctor from Kharkiv.",
+   "answer": [
+    "to"
+   ],
+   "why": "*Engaged to* — «заручена з»: як і *married to*, з *to*, не з *with*."
+  },
+  {
+   "id": "adjective-preposition-37",
+   "type": "fill",
+   "q": "We're very excited ___ our trip to Japan.",
+   "answer": [
+    "about"
+   ],
+   "why": "*Excited about* — «у захваті від, з нетерпінням чекати». Після *about* — іменник або *-ing*."
+  },
+  {
+   "id": "adjective-preposition-38",
+   "type": "fill",
+   "q": "The film is based ___ a true story.",
+   "answer": [
+    "on"
+   ],
+   "why": "*Based on* — «заснований на»: *based on a true story*."
+  },
+  {
+   "id": "adjective-preposition-39",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "very",
+    "good",
+    "at",
+    "playing",
+    "the",
+    "piano"
+   ],
+   "answer": [
+    "She is very good at playing the piano"
+   ],
+   "why": "*Good at* + *-ing*: *good at playing*. *Very* стоїть перед прикметником.",
+   "hint": "Вона дуже добре грає на фортепіано."
+  },
+  {
+   "id": "adjective-preposition-40",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "fed",
+    "up",
+    "with",
+    "this",
+    "cold",
+    "weather"
+   ],
+   "answer": [
+    "I am fed up with this cold weather"
+   ],
+   "why": "*Fed up with* — «набридло»: прикметник *fed up* + *with* + те, що набридло.",
+   "hint": "Мені набридла ця холодна погода."
+  },
+  {
+   "id": "adjective-preposition-41",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "very",
+    "kind",
+    "of",
+    "you",
+    "to",
+    "help",
+    "me"
+   ],
+   "answer": [
+    "It was very kind of you to help me"
+   ],
+   "why": "Оцінка вчинку: *It was* + прикметник + *of you* + *to*-інфінітив.",
+   "hint": "Дуже мило з твого боку, що ти мені допоміг."
   }
  ]
 }

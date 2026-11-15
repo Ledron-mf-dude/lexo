@@ -309,6 +309,158 @@
     "had already left"
    ],
    "why": "*already* відносно моменту в минулому — *had already left*."
+  },
+  {
+   "id": "tenses-overview-26",
+   "type": "choice",
+   "q": "___ she work on Saturdays?",
+   "options": [
+    "Is",
+    "Does",
+    "Has",
+    "Do"
+   ],
+   "answer": 1,
+   "why": "Present Simple (*on Saturdays* — регулярно) утворює питання через *do / does*; з *she* — *Does*: *Does she work on Saturdays?* *Is* вимагало б *working*, *Has* — третьої форми *worked*."
+  },
+  {
+   "id": "tenses-overview-27",
+   "type": "choice",
+   "q": "___ they finished the project yet?",
+   "options": [
+    "Did",
+    "Are",
+    "Have",
+    "Do"
+   ],
+   "answer": 2,
+   "why": "*finished* тут — третя форма, а *yet* — маркер Present Perfect, тому допоміжне *Have*: *Have they finished the project yet?* Після *Did* і *Do* стояла б початкова форма *finish*."
+  },
+  {
+   "id": "tenses-overview-28",
+   "type": "choice",
+   "q": "___ you sleeping when I called?",
+   "options": [
+    "Did",
+    "Have",
+    "Was",
+    "Were"
+   ],
+   "answer": 3,
+   "why": "Форма з *-ing* потребує *be*; минуле від *be* з *you* — *Were*: *Were you sleeping when I called?* Після *Did* стояла б початкова форма (*Did you sleep*), після *Have* — третя."
+  },
+  {
+   "id": "tenses-overview-29",
+   "type": "fill",
+   "q": "She didn't ___ (go) to work yesterday.",
+   "answer": [
+    "go"
+   ],
+   "why": "Після *did / didn't* основне дієслово стоїть у початковій формі: *She didn't go.* Минулий час уже показало *did*, тому не *went*."
+  },
+  {
+   "id": "tenses-overview-30",
+   "type": "choice",
+   "q": "In 'will be sleeping', the word 'will' shows:",
+   "options": [
+    "future time",
+    "a finished action",
+    "the passive",
+    "a habit"
+   ],
+   "answer": 0,
+   "why": "Перше дієслово форми показує час: *will* — майбутній. Аспект видно з кінця: *be + -ing* — процес. Разом це Future Continuous: дія триватиме в певний момент майбутнього."
+  },
+  {
+   "id": "tenses-overview-31",
+   "type": "fill",
+   "q": "He ___ (know) Maria for ten years. They are still friends.",
+   "answer": [
+    "has known",
+    "'s known"
+   ],
+   "why": "Стан почався в минулому й триває досі (*for ten years*, *still friends*) — Present Perfect. *know* — дієслово стану, тому не Continuous: *He has known Maria for ten years.*"
+  },
+  {
+   "id": "tenses-overview-32",
+   "type": "choice",
+   "q": "The bridge ___ in 1965.",
+   "options": [
+    "built",
+    "has been built",
+    "was built",
+    "was building"
+   ],
+   "answer": 2,
+   "why": "Міст не будував сам — його збудували, тому пасив: *be* + третя форма. *in 1965* — завершене минуле, отже Past Simple Passive: *The bridge was built in 1965.* Present Perfect не поєднується з названим роком."
+  },
+  {
+   "id": "tenses-overview-33",
+   "type": "fill",
+   "q": "Be quiet! The children ___ (sleep).",
+   "answer": [
+    "are sleeping",
+    "'re sleeping"
+   ],
+   "why": "*Be quiet!* показує, що дія відбувається цієї миті, — Present Continuous: *The children are sleeping.* *children* — множина, тому *are*."
+  },
+  {
+   "id": "tenses-overview-34",
+   "type": "order",
+   "words": [
+    "Did",
+    "she",
+    "finish",
+    "the",
+    "report",
+    "yesterday"
+   ],
+   "answer": [
+    "Did she finish the report yesterday"
+   ],
+   "why": "Питання в Past Simple: *Did* + підмет + початкова форма: *Did she finish the report yesterday?*",
+   "hint": "Вона закінчила звіт учора?"
+  },
+  {
+   "id": "tenses-overview-35",
+   "type": "choice",
+   "q": "By the time we arrive, the film ___.",
+   "options": [
+    "has started",
+    "started",
+    "will starting",
+    "will have started"
+   ],
+   "answer": 3,
+   "why": "*By the time* + майбутній момент: дія завершиться до нього — Future Perfect: *the film will have started*. Після *by the time* стоїть теперішній час (*we arrive*), а головна частина — про майбутнє."
+  },
+  {
+   "id": "tenses-overview-36",
+   "type": "fill",
+   "q": "I ___ (not / see) Tom since Monday.",
+   "answer": [
+    "haven't seen",
+    "have not seen",
+    "'ve not seen"
+   ],
+   "why": "*since Monday* — від моменту в минулому дотепер, тому Present Perfect: *I haven't seen Tom since Monday.*"
+  },
+  {
+   "id": "tenses-overview-37",
+   "type": "order",
+   "words": [
+    "What",
+    "were",
+    "you",
+    "doing",
+    "at",
+    "midnight"
+   ],
+   "answer": [
+    "What were you doing at midnight"
+   ],
+   "why": "Питання в Past Continuous: питальне слово + *were* + підмет + *-ing*: *What were you doing at midnight?* Питаємо про процес у конкретний момент.",
+   "hint": "Що ти робив опівночі?"
   }
  ]
 }

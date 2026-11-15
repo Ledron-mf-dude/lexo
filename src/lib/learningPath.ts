@@ -1,6 +1,6 @@
 import { topicStats, type LogRow } from './exerciseLog'
 import { exerciseIds, shuffle, itemsOf, type Item } from './exercises'
-import { articles, LEVELS, startLevel, type Article, type Level } from './grammar'
+import { articles, courseStep, LEVELS, startLevel, type Article, type Level } from './grammar'
 import placementIds from '../content/placement.json'
 
 /**
@@ -176,7 +176,7 @@ export function buildRoute(placement: Placement, progress: Map<string, TopicProg
   }
   const todo = inRoute
     .filter((a) => topicStatus(progress.get(a.slug)) !== 'done')
-    .sort((a, b) => rank(a) - rank(b))
+    .sort((a, b) => rank(a) - rank(b) || courseStep(a.slug) - courseStep(b.slug))
     .map((article) => ({ article, status: topicStatus(progress.get(article.slug)), weak: weak.has(article.slug) }))
   const done = inRoute.filter((a) => topicStatus(progress.get(a.slug)) === 'done')
   return { level, todo, done, total: inRoute.length }

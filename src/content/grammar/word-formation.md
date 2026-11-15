@@ -2,11 +2,29 @@
 title: Словотворення: префікси й суфікси
 category: Іменники, артиклі, займенники
 levels: [B1+, B2]
-aliases: [Word formation, Префікси, Суфікси]
+aliases: [Word formation, Словотворення, Словотвір, Префікси й суфікси]
 tags: [word formation, prefixes, suffixes, un-, dis-, im-, in-, ir-, il-, mis-, re-, -tion, -ment, -ness, -ity, -er, -or, -ful, -less, -able, -ous, -ive, -ise, -ify, -en, частини мови, словотвір]
 ---
 
 Від одного кореня англійська утворює іменник, дієслово, прикметник і прислівник: *decide → decision → decisive → decisively*. Знаючи типові **суфікси** (змінюють частину мови) і **префікси** (змінюють значення), можна вгадати незнайоме слово й не помилитися з формою в тесті.
+
+Це оглядова стаття. Докладніше, з правилами вибору й правописом: «Префікси: un-, dis-, re-, over- та інші» і «Суфікси: -tion, -ness, -ful, -less, -ly та інші». Конверсія, скорочення й продуктивні елементи на зразок *-wise, -proof* — у статті «Словотвір C1: конверсія, скорочення, -wise, -proof».
+
+## Сім'ї слів
+
+Учіть не одне слово, а всю сім'ю:
+
+| Дієслово | Іменник | Прикметник | Прислівник |
+| --- | --- | --- | --- |
+| succeed | success | successful / unsuccessful | successfully |
+| create | creation, creativity, creator | creative | creatively |
+| compete | competition, competitor | competitive | competitively |
+| — | happiness / unhappiness | happy / unhappy | happily |
+| believe | belief | believable / unbelievable | unbelievably |
+| employ | employment / unemployment, employer, employee | employed / unemployed | — |
+| satisfy | satisfaction | satisfied, satisfying / dissatisfied | satisfactorily |
+
+Не кожна клітинка заповнена, і від одного кореня буває кілька іменників із різним значенням: *creation* (витвір), *creativity* (креативність), *creator* (творець).
 
 ## Як визначити, яке слово потрібне
 
@@ -111,6 +129,28 @@ tags: [word formation, prefixes, suffixes, un-, dis-, im-, in-, ir-, il-, mis-, 
 - Подвоєння приголосної: *begin → beginner*, *forget → forgettable*.
 - Деякі корені змінюються: *explain → explanation*, *pronounce → pronunciation*, *deep → depth*, *high → height*.
 
+## Два кроки: префікс і суфікс разом
+
+У тестах на словотвір часто потрібні **дві** зміни: правильна частина мови **і** заперечення чи множина. Спершу прочитайте все речення:
+
+- *I'm afraid I ___ (agree) with you.* — потрібне дієслово із запереченням: ***dis**agree*.
+- *He was fired for his ___ (honest).* — іменник із запереченням: ***dis**honest**y***.
+- *The film was ___ (believe) good.* — прислівник перед прикметником: ***un**believ**ably***.
+- *There were several ___ (apply) for the job.* — люди, множина: *applic**ants***.
+
+## Слова, які легко сплутати
+
+| Іменник | Дієслово | Примітка |
+| --- | --- | --- |
+| advice | advise | /s/ — /z/ |
+| practice | practise | BrE; в AmE обидва *practice* |
+| effect | affect | див. «Affect чи effect» |
+| choice | choose | |
+| loss | lose | *loose* — прикметник «вільний» |
+| life | live | множина іменника — *lives* |
+| proof | prove | |
+| breath | breathe | |
+
 ## Як вибрати
 
 1. Визначте, яка частина мови потрібна в цьому місці:
@@ -121,7 +161,8 @@ tags: [word formation, prefixes, suffixes, un-, dis-, im-, in-, ir-, il-, mis-, 
 2. Іменник: *-tion, -ment, -ness, -ity, -ance, -ship*; людина — *-er, -or, -ist, -ee*.
 3. Прикметник: *-ful, -less, -ous, -able, -ive, -al, -y*.
 4. Дієслово: *-ify, -ise / -ize, -en*; прислівник — *-ly*.
-5. Заперечні префікси: *un-, in- (im- перед p / m, il- перед l, ir- перед r), dis-, mis-*.
+5. Заперечні префікси: *un-, in- (im- перед p / m, il- перед l, ir- перед r), dis-*; «неправильно» — *mis-*.
+6. Перечитайте речення: чи не потрібні заперечення або множина разом із суфіксом (*unbelievably, applicants*).
 
 ## Пастки перекладу
 
@@ -139,3 +180,7 @@ tags: [word formation, prefixes, suffixes, un-, dis-, im-, in-, ir-, il-, mis-, 
 - ✗ *The pronounciation is hard.* → ✓ *The **pronunciation** is hard.* (у іменнику немає -o-)
 - ✗ *He is unpatient.* → ✓ *He is **impatient**.*
 - ✗ *I disagree with the employee who hired me.* → ✓ *I disagree with the **employer** who hired me.* (employer наймає, employee — найманий)
+- ✗ *She was very success in her career.* → ✓ *She was very **successful** in her career.*
+- ✗ *If we don't hurry, we'll loose the game.* → ✓ *If we don't hurry, we'll **lose** the game.*
+- ✗ *The unemploy in the region is rising.* → ✓ *The **unemployment** in the region is rising.* / *Unemployment in the region is rising.*
+- ✗ *He spoke very polite to the customers.* → ✓ *He spoke very **politely** to the customers.*

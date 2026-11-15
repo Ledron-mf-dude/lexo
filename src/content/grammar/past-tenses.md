@@ -43,6 +43,8 @@ tags: [past simple, past continuous, past perfect, narrative tenses, was were, h
 | Заперечення | wasn't / weren't + V-ing | I **wasn't listening**. |
 | Питання | **Was / Were** + підмет + V-ing? | What **were** you **doing** at ten? |
 
+Окремий крок із докладними поясненнями і вправами — «Past Continuous: форми і вживання».
+
 **Коли вживаємо:**
 
 - **Процес у конкретний момент:** *At midnight I **was** still **working**.* (почав раніше, закінчив пізніше)
@@ -108,10 +110,10 @@ tags: [past simple, past continuous, past perfect, narrative tenses, was were, h
 
 ## Типові помилки
 
-- ✗ *When I arrived, the film started.* (почався раніше) → ✓ *…the film **had started**.*
+- ✗ *By the time I got home, everyone has gone to bed.* → ✓ *By the time I got home, everyone **had** gone to bed.*
 - ✗ *I was cooking when the phone was ringing.* → ✓ *…when the phone **rang**.*
 - ✗ *Did you saw it?* → ✓ *Did you **see** it?*
-- ✗ *While I watched TV, she was cooking.* (обидва процеси) → ✓ *While I **was watching** TV…*
+- ✗ *I was dropping my phone while I was getting off the bus.* → ✓ *I **dropped** my phone while I was getting off the bus.*
 - ✗ *I was knowing the answer.* → ✓ *I **knew** the answer.*
 - ✗ *When have you arrived?* → ✓ *When **did** you arrive?*
 - ✗ *I have seen her two days ago.* → ✓ *I **saw** her two days ago.*

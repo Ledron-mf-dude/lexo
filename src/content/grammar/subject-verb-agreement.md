@@ -8,6 +8,26 @@ tags: [subject verb agreement, singular, plural, everyone is, the number of, a n
 
 Дієслово узгоджується з підметом: однина — *she **works***, множина — *they **work***. Складність виникає, коли підмет довгий або «обманливий».
 
+## Як вибрати
+
+1. Знайдіть **головне слово** підмета й узгодьте дієслово з ним: *The price of the tickets is…*
+2. Однина: *everyone, each (of), every, nobody*; *news, physics*; суми грошей; назви країн; герундій-підмет.
+3. Множина: *police, people*; *both*; *a number of*.
+4. *The number of* — однина; *a number of* — множина.
+5. *neither … nor / either … or* — за найближчим іменником.
+6. Підмет після дієслова (*There are…, On the table were…*) — узгоджуємо з ним.
+7. *Each of* — однина; *none of* — однина або множина; *neither of* — у письмі однина.
+8. *the* + прикметник (*the rich, the young*) — множина.
+
+## Пастки перекладу
+
+- «Кожен готовий» — *Everyone is ready*, а не *are*.
+- «Поліція розслідує» — *The police are investigating*: множина.
+- «Новини шокують» — *The news is shocking*: однина.
+- «Десять доларів — це забагато» — *Ten dollars is too much*: сума як одне ціле.
+- «Багаті стають багатшими» — *The rich are getting richer*: множина, хоч *rich* без *-s*.
+- «Кожна з кімнат має балкон» — *Each of the rooms has a balcony*.
+
 ## Шукайте головне слово
 
 Дієслово узгоджується з **головним іменником**, а не з найближчим:
@@ -37,6 +57,30 @@ tags: [subject verb agreement, singular, plural, everyone is, the number of, a n
 | Парні предмети: trousers, glasses, scissors | **My glasses are** broken. (але *a pair of glasses **is***) |
 | both, few, many, several | **Both** answers **are** correct. |
 
+## None, neither, either + of
+
+| Підмет | Стандарт | Розмовно |
+| --- | --- | --- |
+| **none of** + множина | *None of the answers **is / are** correct.* — обидва правильні | частіше *are* |
+| **neither of / either of** + множина | *Neither of my parents **speaks** English.* | *…**speak** English* |
+| **each of** + множина | *Each of the rooms **has** a balcony.* — лише однина | — |
+
+У формальному письмі після *neither of / either of* надійніша однина.
+
+## The majority, the rest, the + прикметник
+
+- ***The majority of** people **prefer**…* — з множиною після *of* — множина; ***The majority is** against the plan.* — без *of*, як група — однина.
+- ***The rest of** the money **is** yours. / **The rest of** the guests **are** in the garden.* — за іменником після *of*.
+- ***The rich are** getting richer.* / ***The elderly need** more support.* — *the* + прикметник про групу людей — множина.
+
+## Підступні іменники
+
+| Однина, хоч на -s | Множина, хоч без -s | Обидва |
+| --- | --- | --- |
+| *news, physics, maths, economics, measles, darts* | *people, police, cattle, staff* (BrE часто) | *data* (*is / are*), *media* (*is / are*) |
+
+*Economics **is** difficult* (наука), але *The economics of the project **are** complicated* (фінансові аспекти) — так само *statistics*.
+
 ## A number of чи the number of?
 
 | Вираз | Дієслово | Приклад |
@@ -57,9 +101,11 @@ tags: [subject verb agreement, singular, plural, everyone is, the number of, a n
 
 - *The team **is** winning.* (BrE/AmE) / *The team **are** celebrating.* (BrE, про гравців)
 
+Займенник має відповідати дієслову: *The team **is** proud of **its** result* / *The team **are** proud of **their** result* (BrE). Інші відмінності варіантів — «Британська й американська граматика».
+
 ## There is / there are
 
-Узгоджується з іменником **після** дієслова: *There **is** a problem.* / *There **are** two problems.* Див. «There is / there are».
+Узгоджується з іменником **після** дієслова: *There **is** a problem.* / *There **are** two problems.* Див. «There is / there are (існує, є)».
 
 ## Відсотки, частини, «багато з»
 
@@ -76,6 +122,8 @@ tags: [subject verb agreement, singular, plural, everyone is, the number of, a n
 ## Who, which, that
 
 Дієслово після відносного слова узгоджується з іменником, до якого воно відноситься: *one of the **people who live** here* (live — бо people).
+
+Тому *She is one of those **people who never complain**.* — *complain* без *-s*. А в *She is **the only one** of my friends **who has** a car* — однина, бо відносне слово стосується *the only one*.
 
 ## Два слова — одне ціле
 
@@ -115,22 +163,6 @@ tags: [subject verb agreement, singular, plural, everyone is, the number of, a n
 
 У розмові *there's* часто вживають і з множиною (*There's two letters*), але в письмі — *there are*.
 
-## Як вибрати
-
-1. Знайдіть **головне слово** підмета й узгодьте дієслово з ним: *The price of the tickets is…*
-2. Однина: *everyone, each (of), every, nobody*; *news, physics*; суми грошей; назви країн; герундій-підмет.
-3. Множина: *police, people*; *both*; *a number of*.
-4. *The number of* — однина; *a number of* — множина.
-5. *neither … nor / either … or* — за найближчим іменником.
-6. Підмет після дієслова (*There are…, On the table were…*) — узгоджуємо з ним.
-
-## Пастки перекладу
-
-- «Кожен готовий» — *Everyone is ready*, а не *are*.
-- «Поліція розслідує» — *The police are investigating*: множина.
-- «Новини шокують» — *The news is shocking*: однина.
-- «Десять доларів — це забагато» — *Ten dollars is too much*: сума як одне ціле.
-
 ## Типові помилки
 
 - ✗ *Everyone are here.* → ✓ *Everyone **is** here.*
@@ -143,3 +175,7 @@ tags: [subject verb agreement, singular, plural, everyone is, the number of, a n
 - ✗ *More than one student have complained.* → ✓ *More than one student **has** complained.*
 - ✗ *Every boy and girl were given a book.* → ✓ *Every boy and girl **was** given a book.*
 - ✗ *On the table was two letters.* → ✓ *On the table **were** two letters.*
+- ✗ *Each of the rooms have a balcony.* → ✓ *Each of the rooms **has** a balcony.*
+- ✗ *The rich is getting richer.* → ✓ *The rich **are** getting richer.*
+- ✗ *Maths are my favourite subject.* → ✓ *Maths **is** my favourite subject.*
+- ✗ *He is one of those people who never listens.* (у розмові трапляється; у формальному письмі — множина) → ✓ *He is one of those people who never **listen**.*

@@ -1,0 +1,223 @@
+{
+ "questions": [
+  {
+   "id": "big-large-great-1",
+   "type": "choice",
+   "q": "A ___ number of students failed the test this year.",
+   "options": [
+    "much",
+    "many",
+    "huge of",
+    "large"
+   ],
+   "answer": 3,
+   "why": "Зі словом *number* вживають *large*. *much* і *many* не стоять між *a* та *number*; *huge of* — неграматично."
+  },
+  {
+   "id": "big-large-great-2",
+   "type": "choice",
+   "q": "Tolstoy is considered a ___ writer.",
+   "options": [
+    "big",
+    "large",
+    "great",
+    "huge"
+   ],
+   "answer": 2,
+   "why": "Видатний — *great*. *big writer* означало б розмір людини."
+  },
+  {
+   "id": "big-large-great-3",
+   "type": "choice",
+   "q": "Getting married is a ___ decision.",
+   "options": [
+    "large",
+    "big",
+    "tall",
+    "small of"
+   ],
+   "answer": 1,
+   "why": "Важлива подія — *big decision*. *large* — лише про розмір і кількість."
+  },
+  {
+   "id": "big-large-great-4",
+   "type": "choice",
+   "q": "Do you have this jumper in a ___? Medium is too small.",
+   "options": [
+    "large",
+    "big",
+    "great",
+    "tall"
+   ],
+   "answer": 0,
+   "why": "Розмір одягу — *large* (L)."
+  },
+  {
+   "id": "big-large-great-5",
+   "type": "choice",
+   "q": "Our hotel room was quite ___, but it was clean.",
+   "options": [
+    "little",
+    "tiny of",
+    "few",
+    "small"
+   ],
+   "answer": 3,
+   "why": "Після *be* про розмір — *small*. *little* після *be* майже не ставлять."
+  },
+  {
+   "id": "big-large-great-6",
+   "type": "choice",
+   "q": "We found a lovely ___ restaurant near the river.",
+   "options": [
+    "small of",
+    "few",
+    "little",
+    "large of"
+   ],
+   "answer": 2,
+   "why": "З емоцією, разом з іншим прикметником — *lovely little*."
+  },
+  {
+   "id": "big-large-great-7",
+   "type": "choice",
+   "q": "It gives me ___ pleasure to introduce our guest.",
+   "options": [
+    "big",
+    "great",
+    "large",
+    "huge of"
+   ],
+   "answer": 1,
+   "why": "Сила почуття, абстрактний іменник — *great pleasure*."
+  },
+  {
+   "id": "big-large-great-8",
+   "type": "choice",
+   "q": "My ___ brother is three years older than me.",
+   "options": [
+    "big",
+    "large",
+    "great",
+    "tall"
+   ],
+   "answer": 0,
+   "why": "«Старший брат» — *big brother*."
+  },
+  {
+   "id": "big-large-great-9",
+   "type": "fill",
+   "q": "Thank you — that's a ___ idea!",
+   "answer": [
+    "great",
+    "good",
+    "brilliant"
+   ],
+   "why": "«Чудова ідея» — *great* (також *good*, *brilliant*)."
+  },
+  {
+   "id": "big-large-great-10",
+   "type": "fill",
+   "q": "A ___ amount of water is used in farming.",
+   "answer": [
+    "large",
+    "huge",
+    "vast"
+   ],
+   "why": "З *amount* — *large* (також *huge*, *vast*).",
+   "hint": "(big / large)"
+  },
+  {
+   "id": "big-large-great-11",
+   "type": "fill",
+   "q": "Our ___ sister is only five, but she can already read.",
+   "answer": [
+    "little",
+    "younger",
+    "baby"
+   ],
+   "why": "Молодша сестра — *little* (також *younger*, *baby*).",
+   "hint": "(молодша)"
+  },
+  {
+   "id": "big-large-great-12",
+   "type": "fill",
+   "q": "Losing the keys was a ___ problem — we had to call a locksmith.",
+   "answer": [
+    "big",
+    "serious",
+    "huge",
+    "real"
+   ],
+   "why": "Серйозна проблема — *big* (також *serious*, *huge*, *real*).",
+   "hint": "(велика)"
+  },
+  {
+   "id": "big-large-great-13",
+   "type": "fill",
+   "q": "The new shopping centre is ___ — you can get lost in it.",
+   "answer": [
+    "huge",
+    "enormous",
+    "massive",
+    "big",
+    "gigantic"
+   ],
+   "why": "Дуже великий — *huge / enormous*.",
+   "hint": "(величезний)"
+  },
+  {
+   "id": "big-large-great-14",
+   "type": "order",
+   "words": [
+    "They",
+    "live",
+    "in",
+    "a",
+    "big",
+    "house",
+    "near",
+    "the",
+    "park"
+   ],
+   "answer": [
+    "They live in a big house near the park"
+   ],
+   "why": "Розмір, розмовно — *big*."
+  },
+  {
+   "id": "big-large-great-15",
+   "type": "order",
+   "words": [
+    "A",
+    "large",
+    "number",
+    "of",
+    "people",
+    "came",
+    "to",
+    "the",
+    "concert"
+   ],
+   "answer": [
+    "A large number of people came to the concert"
+   ],
+   "why": "*a large number of*."
+  },
+  {
+   "id": "big-large-great-16",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "a",
+    "great",
+    "success"
+   ],
+   "answer": [
+    "It was a great success"
+   ],
+   "why": "*great* + абстрактний іменник *success*."
+  }
+ ]
+}

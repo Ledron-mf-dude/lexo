@@ -1,0 +1,459 @@
+{
+ "questions": [
+  {
+   "id": "parts-of-speech-1",
+   "type": "choice",
+   "q": "In 'She reads a book', the word 'reads' is:",
+   "options": [
+    "a noun",
+    "a verb",
+    "an adjective",
+    "an adverb"
+   ],
+   "answer": 1,
+   "why": "*reads* називає дію і стоїть одразу після підмета *She* — це дієслово. Іменник тут *book* (що?), а прикметника й прислівника в реченні немає."
+  },
+  {
+   "id": "parts-of-speech-2",
+   "type": "fill",
+   "q": "My sister ___ a nurse.",
+   "answer": [
+    "is"
+   ],
+   "why": "В англійському реченні має бути дієслово. Українською «Моя сестра медсестра» обходиться без нього, англійською потрібне *be*: з *my sister* (= *she*) — *is*.",
+   "hint": "(to be)"
+  },
+  {
+   "id": "parts-of-speech-3",
+   "type": "choice",
+   "q": "My brother ___ a student.",
+   "options": [
+    "is",
+    "be",
+    "are",
+    "am"
+   ],
+   "answer": 0,
+   "why": "Без дієслова речення неможливе, тому між підметом і *a student* ставимо *be*. *My brother* = *he*, отже *is*. *are* — для *you / we / they*, *am* — лише для *I*, а *be* — початкова форма, яка не може бути присудком."
+  },
+  {
+   "id": "parts-of-speech-4",
+   "type": "order",
+   "words": [
+    "I",
+    "like",
+    "my",
+    "new",
+    "job"
+   ],
+   "answer": [
+    "I like my new job"
+   ],
+   "why": "Порядок сталий: підмет (*I*) – дієслово (*like*) – додаток (*my new job*). Прикметник *new* стоїть перед іменником *job*."
+  },
+  {
+   "id": "parts-of-speech-5",
+   "type": "choice",
+   "q": "___ is raining.",
+   "options": [
+    "There",
+    "It",
+    "He",
+    "Is"
+   ],
+   "answer": 1,
+   "why": "Речення про погоду не має діяча, але підмет в англійській обов'язковий — його місце займає *it*: *It is raining.* *There* вживають зі значенням «десь щось є» (*There is a park*), *he* — лише про людину."
+  },
+  {
+   "id": "parts-of-speech-6",
+   "type": "fill",
+   "q": "___ is cold today.",
+   "answer": [
+    "It"
+   ],
+   "why": "Українське «Сьогодні холодно» не має підмета. В англійській він обов'язковий, і для погоди це *it*: *It is cold today.*",
+   "hint": "(формальний підмет, одне слово)"
+  },
+  {
+   "id": "parts-of-speech-7",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Likes Anna coffee.",
+    "Anna coffee likes.",
+    "Anna likes coffee.",
+    "Likes coffee Anna."
+   ],
+   "answer": 2,
+   "why": "Порядок слів — підмет, дієслово, додаток: *Anna* (хто?) – *likes* (що робить?) – *coffee* (що?). В українській слова можна переставляти, в англійській — ні, бо саме місце показує роль слова."
+  },
+  {
+   "id": "parts-of-speech-8",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "a",
+    "good",
+    "doctor"
+   ],
+   "answer": [
+    "She is a good doctor"
+   ],
+   "why": "Підмет *She*, потім обов'язкове дієслово *is*, далі опис: артикль *a* + прикметник *good* + іменник *doctor*. Прикметник завжди перед іменником, а артикль — перед прикметником."
+  },
+  {
+   "id": "parts-of-speech-9",
+   "type": "choice",
+   "q": "In 'I drink water every day', the word 'water' is:",
+   "options": [
+    "a verb",
+    "an adjective",
+    "a preposition",
+    "a noun"
+   ],
+   "answer": 3,
+   "why": "*water* стоїть після дієслова *drink* і відповідає на питання «що?» — це іменник у ролі додатка. Дієсловом *water* було б одразу після підмета чи на початку наказу: *Water the plants.*"
+  },
+  {
+   "id": "parts-of-speech-10",
+   "type": "choice",
+   "q": "In 'Please water the plants', the word 'water' is:",
+   "options": [
+    "a verb",
+    "a noun",
+    "an adjective",
+    "an adverb"
+   ],
+   "answer": 0,
+   "why": "Тут *water* означає дію («полийте») і має після себе додаток *the plants* — це дієслово. Те саме слово без зміни форми буває іменником: *I drink water.* Роль показує місце в реченні."
+  },
+  {
+   "id": "parts-of-speech-11",
+   "type": "fill",
+   "q": "She sings ___.",
+   "answer": [
+    "beautifully"
+   ],
+   "why": "Слово описує дію (*sings* — як?), тому потрібен прислівник. Його утворюють від прикметника закінченням *-ly*: *beautiful → beautifully*. Прикметник *beautiful* описував би іменник: *a beautiful song*.",
+   "hint": "(beautiful)"
+  },
+  {
+   "id": "parts-of-speech-12",
+   "type": "choice",
+   "q": "He is a ___ driver.",
+   "options": [
+    "care",
+    "carefully",
+    "cares",
+    "careful"
+   ],
+   "answer": 3,
+   "why": "Між артиклем та іменником стоїть прикметник, бо він описує іменник *driver* (який?): *a careful driver*. *carefully* — прислівник, він описує дію (*drives carefully*); *care* і *cares* — іменник і дієслово."
+  },
+  {
+   "id": "parts-of-speech-13",
+   "type": "choice",
+   "q": "He drives ___.",
+   "options": [
+    "careful",
+    "care",
+    "carefully",
+    "careless"
+   ],
+   "answer": 2,
+   "why": "Слово відповідає на питання «як їздить?», тобто описує дієслово — потрібен прислівник на *-ly*: *carefully*. *careful* і *careless* — прикметники, вони описують іменник: *a careful driver*."
+  },
+  {
+   "id": "parts-of-speech-14",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "very",
+    "cold",
+    "today"
+   ],
+   "answer": [
+    "It is very cold today",
+    "Today it is very cold"
+   ],
+   "why": "Підмет обов'язковий, тому речення про погоду починаємо з *it*, далі дієслово *is*. *very* стоїть перед прикметником *cold*. Слово часу *today* — у кінці або на самому початку."
+  },
+  {
+   "id": "parts-of-speech-15",
+   "type": "choice",
+   "q": "Which word is a preposition?",
+   "options": [
+    "quickly",
+    "under",
+    "because",
+    "happy"
+   ],
+   "answer": 1,
+   "why": "Прийменник показує місце, час або напрям і стоїть перед іменником: *under the table*. *quickly* — прислівник (як?), *because* — сполучник (з'єднує речення), *happy* — прикметник (який?)."
+  },
+  {
+   "id": "parts-of-speech-16",
+   "type": "fill",
+   "q": "This is a very ___ story.",
+   "answer": [
+    "interesting"
+   ],
+   "why": "Між *a very* та іменником *story* потрібен прикметник (яка історія?). Від *interest* його утворює закінчення *-ing*: *an interesting story*.",
+   "hint": "(interest → прикметник на -ing)"
+  },
+  {
+   "id": "parts-of-speech-17",
+   "type": "choice",
+   "q": "Which word is a conjunction?",
+   "options": [
+    "but",
+    "on",
+    "they",
+    "slow"
+   ],
+   "answer": 0,
+   "why": "Сполучник з'єднує слова або речення: *I am tired, but I am happy.* *on* — прийменник, *they* — займенник, *slow* — прикметник."
+  },
+  {
+   "id": "parts-of-speech-18",
+   "type": "choice",
+   "q": "Which word is a pronoun?",
+   "options": [
+    "table",
+    "green",
+    "run",
+    "she"
+   ],
+   "answer": 3,
+   "why": "Займенник заміняє іменник: *Anna is my friend. She is a teacher.* *table* — іменник, *green* — прикметник, *run* — дієслово."
+  },
+  {
+   "id": "parts-of-speech-19",
+   "type": "fill",
+   "q": "Anna and Tom ___ my friends.",
+   "answer": [
+    "are"
+   ],
+   "why": "Без дієслова англійське речення неможливе, тож потрібне *be*. *Anna and Tom* — двоє (= *they*), тому форма *are*.",
+   "hint": "(to be)"
+  },
+  {
+   "id": "parts-of-speech-20",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "plays",
+    "football",
+    "on",
+    "Sundays"
+   ],
+   "answer": [
+    "My brother plays football on Sundays",
+    "On Sundays my brother plays football"
+   ],
+   "why": "Підмет *My brother* – дієслово *plays* – додаток *football*; час (*on Sundays*) стоїть у кінці або на початку. Додаток *football* не можна відривати від дієслова."
+  },
+  {
+   "id": "parts-of-speech-21",
+   "type": "choice",
+   "q": "In 'Tom opened the door', the object is:",
+   "options": [
+    "Tom",
+    "opened",
+    "the door",
+    "the"
+   ],
+   "answer": 2,
+   "why": "Додаток — те, на що спрямована дія (відчинив що?): *the door*. Він стоїть після дієслова. *Tom* — підмет (хто діє), *opened* — дієслово, а *the* — лише артикль при іменнику."
+  },
+  {
+   "id": "parts-of-speech-22",
+   "type": "choice",
+   "q": "In 'The children play football', the subject is:",
+   "options": [
+    "The children",
+    "play",
+    "football",
+    "play football"
+   ],
+   "answer": 0,
+   "why": "Підмет — хто діє; він стоїть на початку, перед дієсловом: *The children*. *play* — дієслово, *football* — додаток (грають у що?)."
+  },
+  {
+   "id": "parts-of-speech-23",
+   "type": "fill",
+   "q": "He is ___ engineer.",
+   "answer": [
+    "an"
+   ],
+   "why": "Іменник в однині, що називає професію, потребує артикля *a / an* — в українській його немає, тому його легко пропустити. *engineer* починається з голосного звука, отже *an*.",
+   "hint": "(артикль)"
+  },
+  {
+   "id": "parts-of-speech-24",
+   "type": "choice",
+   "q": "The word 'information' ends in -tion. It is:",
+   "options": [
+    "a verb",
+    "an adverb",
+    "a preposition",
+    "a noun"
+   ],
+   "answer": 3,
+   "why": "Закінчення *-tion* утворює іменники: *information, station, question*. Прислівники зазвичай закінчуються на *-ly*, а дієслова й прийменники типового закінчення не мають."
+  },
+  {
+   "id": "parts-of-speech-25",
+   "type": "order",
+   "words": [
+    "We",
+    "have",
+    "a",
+    "small",
+    "dog"
+   ],
+   "answer": [
+    "We have a small dog"
+   ],
+   "why": "Підмет *We* – дієслово *have* – додаток *a small dog*. Усередині додатка порядок: артикль, прикметник, іменник."
+  },
+  {
+   "id": "parts-of-speech-26",
+   "type": "choice",
+   "q": "She has ___ new job.",
+   "options": [
+    "an",
+    "a",
+    "is",
+    "it"
+   ],
+   "answer": 1,
+   "why": "Перед іменником в однині (*job*) потрібен артикль, і він стоїть перед прикметником: *a new job*. *an* — лише перед голосним звуком (*an old job*), а *new* починається з приголосного. *is* та *it* — дієслово й займенник, тут їм не місце."
+  },
+  {
+   "id": "parts-of-speech-27",
+   "type": "fill",
+   "q": "My mother is a ___.",
+   "answer": [
+    "teacher"
+   ],
+   "why": "Після артикля *a* потрібен іменник. Назву людини за заняттям утворює закінчення *-er*: *teach → teacher*, як *work → worker, drive → driver*.",
+   "hint": "(teach → людина, що це робить)"
+  },
+  {
+   "id": "parts-of-speech-28",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Is very hot in July.",
+    "It very hot in July.",
+    "It is very hot in July.",
+    "Very hot is in July."
+   ],
+   "answer": 2,
+   "why": "Потрібні і підмет, і дієслово. Українське «У липні дуже спекотно» не має ні того, ні того, а англійською — *It is very hot*. У першому варіанті бракує підмета *it*, у другому — дієслова *is*, у четвертому порушено порядок слів."
+  },
+  {
+   "id": "parts-of-speech-29",
+   "type": "choice",
+   "q": "In 'My work is interesting', the word 'work' is:",
+   "options": [
+    "a verb",
+    "an adjective",
+    "a noun",
+    "an adverb"
+   ],
+   "answer": 2,
+   "why": "*work* стоїть після присвійного *my* і є підметом речення — це іменник («моя робота»). Дієсловом воно було б після підмета: *I work in a shop.*"
+  },
+  {
+   "id": "parts-of-speech-30",
+   "type": "fill",
+   "q": "This is Olena. ___ is my friend.",
+   "answer": [
+    "She"
+   ],
+   "why": "Щоб не повторювати ім'я, вживаємо займенник. Олена — жінка, тому *she*. Пропустити підмет не можна: *Is my friend* — помилка.",
+   "hint": "(займенник)"
+  },
+  {
+   "id": "parts-of-speech-31",
+   "type": "order",
+   "words": [
+    "Tom",
+    "reads",
+    "books",
+    "in",
+    "the",
+    "evening"
+   ],
+   "answer": [
+    "Tom reads books in the evening",
+    "In the evening Tom reads books"
+   ],
+   "why": "Підмет *Tom* – дієслово *reads* – додаток *books*. Час (*in the evening*) — у кінці або на початку, але не між дієсловом і додатком."
+  },
+  {
+   "id": "parts-of-speech-32",
+   "type": "choice",
+   "q": "Which word is an adverb?",
+   "options": [
+    "friend",
+    "big",
+    "at",
+    "slowly"
+   ],
+   "answer": 3,
+   "why": "Прислівник описує дію (як?) і часто закінчується на *-ly*: *walk slowly*. *friend* — іменник, *big* — прикметник, *at* — прийменник."
+  },
+  {
+   "id": "parts-of-speech-33",
+   "type": "fill",
+   "q": "The keys are ___ the table.",
+   "answer": [
+    "on"
+   ],
+   "why": "Між дієсловом і місцем потрібен прийменник. «На поверхні» — *on*: *on the table*.",
+   "hint": "(на)"
+  },
+  {
+   "id": "parts-of-speech-34",
+   "type": "fill",
+   "q": "I am tired, ___ I am happy.",
+   "answer": [
+    "but"
+   ],
+   "why": "Два речення з'єднує сполучник. Протиставлення («втомлений, але щасливий») передає *but*.",
+   "hint": "(але)"
+  },
+  {
+   "id": "parts-of-speech-35",
+   "type": "order",
+   "words": [
+    "The",
+    "children",
+    "are",
+    "in",
+    "the",
+    "garden"
+   ],
+   "answer": [
+    "The children are in the garden"
+   ],
+   "why": "Підмет *The children*, потім обов'язкове дієслово *are* (українською «Діти в саду» — без дієслова), далі місце: прийменник *in* + *the garden*."
+  },
+  {
+   "id": "parts-of-speech-36",
+   "type": "fill",
+   "q": "It ___ late. Let's go home.",
+   "answer": [
+    "is"
+   ],
+   "why": "Українське «Пізно» — одне слово, а в англійській потрібні і підмет *it*, і дієслово *be*. З *it* форма *is*: *It is late.*",
+   "hint": "(to be)"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "questions": [
+  {
+   "id": "even-though-even-if-1",
+   "type": "choice",
+   "q": "___ she was exhausted, she finished the report.",
+   "options": [
+    "Despite",
+    "Even so",
+    "Even",
+    "Even though"
+   ],
+   "answer": 3,
+   "why": "Вона справді втомилася — факт: *even though*. *Despite* — прийменник, після нього не ставлять речення; *Even so* не з'єднує речення; *even* окремо не є сполучником."
+  },
+  {
+   "id": "even-though-even-if-2",
+   "type": "choice",
+   "q": "We'll play the match ___ it rains.",
+   "options": [
+    "even though",
+    "even so",
+    "even if",
+    "even"
+   ],
+   "answer": 2,
+   "why": "Невідомо, чи буде дощ, — умова: *even if*."
+  },
+  {
+   "id": "even-though-even-if-3",
+   "type": "choice",
+   "q": "The flat was small. ___, we decided to rent it.",
+   "options": [
+    "Even though",
+    "Even so",
+    "Even if",
+    "Even"
+   ],
+   "answer": 1,
+   "why": "Новий аргумент після крапки — *Even so,*."
+  },
+  {
+   "id": "even-though-even-if-4",
+   "type": "choice",
+   "q": "I wouldn't eat that ___ I were starving.",
+   "options": [
+    "even if",
+    "even though",
+    "even so",
+    "even"
+   ],
+   "answer": 0,
+   "why": "Уявна ситуація (*were*) — *even if*. *even though* вимагав би факту."
+  },
+  {
+   "id": "even-though-even-if-5",
+   "type": "choice",
+   "q": "___ he lives next door, I hardly ever see him.",
+   "options": [
+    "In spite",
+    "Even so",
+    "Even",
+    "Even though"
+   ],
+   "answer": 3,
+   "why": "Він справді живе поруч — факт: *even though*."
+  },
+  {
+   "id": "even-though-even-if-6",
+   "type": "choice",
+   "q": "Even if you ___ now, you'll miss the train.",
+   "options": [
+    "will leave",
+    "left",
+    "leave",
+    "would leave"
+   ],
+   "answer": 2,
+   "why": "Після *even if* про майбутнє — Present Simple: *leave*."
+  },
+  {
+   "id": "even-though-even-if-7",
+   "type": "choice",
+   "q": "He's very rich. ___, he lives in a tiny flat.",
+   "options": [
+    "Even if",
+    "Even so",
+    "Even though",
+    "Even"
+   ],
+   "answer": 1,
+   "why": "Окреме речення після крапки — *Even so*."
+  },
+  {
+   "id": "even-though-even-if-8",
+   "type": "choice",
+   "q": "___ you don't like him, you should be polite.",
+   "options": [
+    "Even if",
+    "Even so",
+    "So even",
+    "Even"
+   ],
+   "answer": 0,
+   "why": "Можливо, не подобається — *even if* (сполучник). *Even so* не з'єднує речення."
+  },
+  {
+   "id": "even-though-even-if-9",
+   "type": "fill",
+   "q": "Even ___ I've lived here for years, I still get lost.",
+   "answer": [
+    "though"
+   ],
+   "why": "Факт (*I've lived here*) — *even though*."
+  },
+  {
+   "id": "even-though-even-if-10",
+   "type": "fill",
+   "q": "I'm going to the party even ___ nobody else goes.",
+   "answer": [
+    "if"
+   ],
+   "why": "Невідомо, чи підуть інші, — *even if*."
+  },
+  {
+   "id": "even-though-even-if-11",
+   "type": "fill",
+   "q": "It was a difficult year. Even ___, we managed to save some money.",
+   "answer": [
+    "so"
+   ],
+   "why": "Після крапки «попри це» — *Even so*."
+  },
+  {
+   "id": "even-though-even-if-12",
+   "type": "fill",
+   "q": "Even if it ___ tomorrow, we'll go to the beach.",
+   "answer": [
+    "rains"
+   ],
+   "why": "Після *even if* про майбутнє — Present Simple.",
+   "hint": "(rain)"
+  },
+  {
+   "id": "even-though-even-if-13",
+   "type": "fill",
+   "q": "___ though the film had good reviews, I found it boring.",
+   "answer": [
+    "Even"
+   ],
+   "why": "*Even though* — «хоча» (факт)."
+  },
+  {
+   "id": "even-though-even-if-14",
+   "type": "order",
+   "words": [
+    "Even",
+    "though",
+    "it",
+    "was",
+    "late",
+    "we",
+    "kept",
+    "working"
+   ],
+   "answer": [
+    "Even though it was late we kept working",
+    "We kept working even though it was late"
+   ],
+   "why": "*even though* — факт; частина з ним може стояти на початку або в кінці."
+  },
+  {
+   "id": "even-though-even-if-15",
+   "type": "order",
+   "words": [
+    "I",
+    "will",
+    "call",
+    "you",
+    "even",
+    "if",
+    "I",
+    "am",
+    "busy"
+   ],
+   "answer": [
+    "I will call you even if I am busy",
+    "Even if I am busy I will call you"
+   ],
+   "why": "*even if* + Present Simple про майбутнє."
+  },
+  {
+   "id": "even-though-even-if-16",
+   "type": "order",
+   "words": [
+    "Even",
+    "so",
+    "I",
+    "still",
+    "want",
+    "to",
+    "try"
+   ],
+   "answer": [
+    "Even so I still want to try"
+   ],
+   "why": "*Even so* на початку окремого речення."
+  }
+ ]
+}

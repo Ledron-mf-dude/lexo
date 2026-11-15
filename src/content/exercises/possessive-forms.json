@@ -81,15 +81,15 @@
   {
    "id": "possessive-forms-7",
    "type": "choice",
-   "q": "'I'm going to the ___.' (doctor's surgery)",
+   "q": "I can't come at ten. I'm at the ___ then. (doctor's surgery)",
    "options": [
-    "doctor",
+    "doctor is",
     "doctor's",
-    "doctors",
-    "doctors'"
+    "doctors's",
+    "doctor of"
    ],
    "answer": 1,
-   "why": "*the doctor's* — скорочення від *the doctor's surgery*: місце називаємо присвійною формою без іменника."
+   "why": "Місце, де хтось працює чи живе, називаємо присвійною формою без іменника: *the doctor's* = *the doctor's surgery*. *doctors's* — подвійне *s*, такої форми немає; *doctor is* і *doctor of* не утворюють назви місця. (Після *go to* кажуть і *the doctor*, і *the doctor's*.)"
   },
   {
    "id": "possessive-forms-8",
@@ -102,7 +102,7 @@
     "Anna's flat only"
    ],
    "answer": 0,
-   "why": "*'s* лише після останнього імені означає спільну власність: одна квартира на двох. *Tom's and Anna's flats* — у кожного своя. Дві квартири — це *Tom's and Anna's flats*; якби квартира була лише одного з них, друге ім'я не стояло б у звороті."
+   "why": "*'s* лише після останнього імені означає спільну власність: одна квартира на двох. Якщо в кожного своя, *'s* отримують обидва імені, а іменник стоїть у множині: *Tom's and Anna's flats*. Якби квартира належала лише одному з них, друге ім'я не стояло б у звороті."
   },
   {
    "id": "possessive-forms-9",
@@ -125,7 +125,7 @@
     "James's",
     "James'"
    ],
-   "why": "До імен на *-s* додаємо *'s* (*James's*) або лише апостроф (*James'*) — обидва варіанти правильні."
+   "why": "До імен на *-s* додаємо *'s* (*James's*, вимова /ˈdʒeɪmzɪz/) або лише апостроф (*James'*) — обидва варіанти правильні, перший частіший. Без апострофа (*James room*) присвійної форми немає."
   },
   {
    "id": "possessive-forms-11",
@@ -143,7 +143,7 @@
    "answer": [
     "Tom's"
    ],
-   "why": "Замість *Tom's pen* без іменника — просто *Tom's*: *Is this pen yours or Tom's?*"
+   "why": "Замість *Tom's pen* без іменника — просто *Tom's*: *Is this pen yours or Tom's?* Іменник не повторюємо, але *'s* лишається: *yours or Tom* означало б «твоя чи Том»."
   },
   {
    "id": "possessive-forms-13",
@@ -152,7 +152,7 @@
    "answer": [
     "aunt's"
    ],
-   "why": "*at my aunt's* — «у тітки вдома»: слово *house* пропускаємо."
+   "why": "*at my aunt's* — «у тітки вдома»: слово *house* / *flat* пропускаємо, але *'s* лишається. Без *'s* (*at my aunt*) речення неграматичне."
   },
   {
    "id": "possessive-forms-14",
@@ -174,7 +174,7 @@
     "today"
    ],
    "answer": 0,
-   "why": "*today's newspaper* — сьогоднішня газета: присвійна форма з часом (*yesterday's news, next week's meeting*)."
+   "why": "*today's newspaper* — сьогоднішня газета: зі словами часу вживаємо *'s* (*yesterday's news, next week's meeting*). *todays* — без апострофа; *today newspaper* і *the today newspaper* — іменник часу не стає означенням без *'s*."
   },
   {
    "id": "possessive-forms-16",
@@ -200,7 +200,7 @@
     "Tom's and Anna"
    ],
    "answer": 0,
-   "why": "Спільна машина — *'s* лише після останнього імені: *Tom and Anna's car*."
+   "why": "Спільна машина — *'s* лише після останнього імені: *Tom and Anna's car*. *Tom's and Anna's* означало б, що в кожного своя (і тоді *cars*); без *'s* (*Tom and Anna car*) присвійної форми немає; *Tom's and Anna* — *'s* не на тому імені."
   },
   {
    "id": "possessive-forms-18",
@@ -228,7 +228,7 @@
    "answer": [
     "This is my brother's bike"
    ],
-   "why": "Один брат — *brother's*: *This is my brother's bike.*",
+   "why": "Порядок: власник + *'s* + річ. Один брат — *brother's*: *This is my brother's bike.* Українське «велосипед мого брата» має зворотний порядок.",
    "hint": "Це велосипед мого брата."
   },
   {
@@ -243,7 +243,7 @@
    "answer": [
     "Whose phone is this"
    ],
-   "why": "*Whose* + іменник + *is this*: *Whose phone is this?*",
+   "why": "*Whose* + іменник + *is this*: *Whose phone is this?* Іменник стоїть одразу після *whose*, а не в кінці, як в українському «Чий це телефон?».",
    "hint": "Чий це телефон?"
   },
   {
@@ -266,15 +266,15 @@
   {
    "id": "possessive-forms-22",
    "type": "choice",
-   "q": "I need to go to the ___ to buy some medicine.",
+   "q": "I need to go to the ___ to buy some medicine. (BrE)",
    "options": [
-    "chemist",
+    "chemist of",
     "chemist's",
-    "chemists'",
-    "chemist of"
+    "chemists's",
+    "chemist shop's"
    ],
    "answer": 1,
-   "why": "Магазин чи аптеку називаємо присвійною формою без іменника: *the chemist's* (= *the chemist's shop*)."
+   "why": "Магазин чи аптеку називаємо присвійною формою без іменника: *the chemist's* (= *the chemist's shop*, BrE; в AmE — *the pharmacy / the drugstore*). *chemists's* — подвійне *s*; *chemist of* — після *of* потрібен іменник; у *chemist shop's* *'s* стоїть на назві місця, а не на власникові."
   },
   {
    "id": "possessive-forms-23",
@@ -287,16 +287,213 @@
     "of Tom and Anna"
    ],
    "answer": 1,
-   "why": "Спільна власність — *'s* лише в кінці: *Tom and Anna's car*. *Tom's and Anna's* — кожен має свою."
+   "why": "Спільна власність — *'s* лише в кінці: *Tom and Anna's car*. *Tom's and Anna's* — кожен має свою; *Tom's and Anna* — *'s* не на останньому імені; *of Tom and Anna* не може стояти перед іменником."
   },
   {
    "id": "possessive-forms-24",
    "type": "fill",
-   "q": "We stayed at my grandmother___ for a week.",
+   "q": "We stayed at my ___ for a week. (grandmother — у неї вдома)",
    "answer": [
-    "'s"
+    "grandmother's"
    ],
-   "why": "*at my grandmother's* — у бабусі вдома: додаємо *'s*, а *house* пропускаємо."
+   "why": "*at my grandmother's* — у бабусі вдома: додаємо *'s*, а *house* пропускаємо. Без *'s* (*at my grandmother*) речення неграматичне."
+  },
+  {
+   "id": "possessive-forms-25",
+   "type": "fill",
+   "q": "The ___ changing room is on the left. (men)",
+   "answer": [
+    "men's"
+   ],
+   "why": "*men* — неправильна множина без *-s*, тому додаємо *'s*: *the men's changing room*. Так само *women's, children's, people's*. Форми *mens'* не існує."
+  },
+  {
+   "id": "possessive-forms-26",
+   "type": "fill",
+   "q": "We're going on holiday in two ___ time. (weeks)",
+   "answer": [
+    "weeks'"
+   ],
+   "why": "З проміжком часу вживаємо присвійну форму: *in two weeks' time* — «за два тижні». *weeks* — множина на *-s*, тому лише апостроф. Для одного тижня — *in a week's time*."
+  },
+  {
+   "id": "possessive-forms-27",
+   "type": "fill",
+   "q": "That's the café ___ owner comes from Italy.",
+   "answer": [
+    "whose"
+   ],
+   "why": "*whose* у значенні «чий, якого» вживаємо і для людей, і для речей та закладів: *the café whose owner…* — «кафе, власник якого…». *which owner* тут неможливе, а *who's* — це *who is*.",
+   "hint": "(власник якого)"
+  },
+  {
+   "id": "possessive-forms-28",
+   "type": "fill",
+   "q": "Is Kate a cousin of ___? (you)",
+   "answer": [
+    "yours"
+   ],
+   "why": "У конструкції *a + іменник + of* після *of* стоїть присвійний займенник: *a cousin of yours* — «одна з твоїх двоюрідних сестер». *of you* тут помилка, як і *a friend of me*."
+  },
+  {
+   "id": "possessive-forms-29",
+   "type": "fill",
+   "q": "Did you watch ___ match on TV? (last night)",
+   "answer": [
+    "last night's"
+   ],
+   "why": "Вирази часу теж отримують *'s*: *last night's match* — «вчорашній вечірній матч». Так само *today's news, this year's festival, next week's lesson*."
+  },
+  {
+   "id": "possessive-forms-30",
+   "type": "fill",
+   "q": "This isn't my umbrella. It must be somebody ___. (else)",
+   "answer": [
+    "else's"
+   ],
+   "why": "У групі слів *'s* ставимо в самому кінці: *somebody else's* — «чиясь інша». Не *somebody's else*. Іменник *umbrella* не повторюємо."
+  },
+  {
+   "id": "possessive-forms-31",
+   "type": "choice",
+   "q": "The painting shows a river, and it belongs to Tom. It is a painting of ___.",
+   "options": [
+    "Tom",
+    "him",
+    "Tom's",
+    "Toms'"
+   ],
+   "answer": 2,
+   "why": "Подвійна присвійність *a painting of Tom's* означає «одна з картин, що належать Томові». *a painting of Tom* / *of him* — це картина, на якій зображено Тома, а тут на ній річка. *Toms'* — форма множини, а Том один."
+  },
+  {
+   "id": "possessive-forms-32",
+   "type": "choice",
+   "q": "Kyiv is ___ largest city.",
+   "options": [
+    "Ukraine's",
+    "the Ukraine's",
+    "Ukraines'",
+    "of Ukraine"
+   ],
+   "answer": 0,
+   "why": "З країнами й містами вживаємо *'s*: *Ukraine's largest city*. Перед назвою країни артикль не потрібен, тож *the Ukraine's* — помилка; *Ukraines'* — форма множини; *of Ukraine* не може стояти перед іменником (можна лише *the largest city of / in Ukraine*)."
+  },
+  {
+   "id": "possessive-forms-33",
+   "type": "choice",
+   "q": "Be careful — the ___ is hot.",
+   "options": [
+    "oven of door",
+    "door's oven",
+    "oven door",
+    "oven's of door"
+   ],
+   "answer": 2,
+   "why": "Частину речі називаємо через *of* (*the door of the oven*) або двома іменниками поспіль (*the oven door*). У *door's oven* власник і річ переплутані; *oven of door* — зворотний порядок; *oven's of door* поєднує *'s* і *of* без потреби."
+  },
+  {
+   "id": "possessive-forms-34",
+   "type": "choice",
+   "q": "These are ___ bikes: Leo has a red one and Mia has a blue one.",
+   "options": [
+    "Leo and Mia's",
+    "Leo's and Mia's",
+    "Leo and Mia",
+    "Leo's and Mia"
+   ],
+   "answer": 1,
+   "why": "У кожного свій велосипед, тому *'s* отримують обидва імені: *Leo's and Mia's bikes*. *Leo and Mia's bikes* означало б спільні велосипеди; без *'s* присвійної форми немає; *Leo's and Mia* — друге ім'я лишилося без *'s*."
+  },
+  {
+   "id": "possessive-forms-35",
+   "type": "order",
+   "words": [
+    "Today",
+    "is",
+    "my",
+    "parents'",
+    "wedding",
+    "anniversary"
+   ],
+   "answer": [
+    "Today is my parents' wedding anniversary",
+    "My parents' wedding anniversary is today"
+   ],
+   "why": "Двоє батьків — множина на *-s*, тому лише апостроф: *my parents' wedding anniversary*. Власник (*parents'*) стоїть перед тим, що йому належить.",
+   "hint": "Сьогодні річниця весілля моїх батьків."
+  },
+  {
+   "id": "possessive-forms-36",
+   "type": "order",
+   "words": [
+    "I",
+    "left",
+    "my",
+    "keys",
+    "at",
+    "my",
+    "sister's"
+   ],
+   "answer": [
+    "I left my keys at my sister's"
+   ],
+   "why": "*at my sister's* — «у сестри (вдома)»: після *'s* слово *house* / *flat* не кажемо. Місце стоїть у кінці речення.",
+   "hint": "Я залишив ключі в сестри."
+  },
+  {
+   "id": "possessive-forms-37",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "a",
+    "colleague",
+    "of",
+    "my",
+    "wife's"
+   ],
+   "answer": [
+    "He is a colleague of my wife's"
+   ],
+   "why": "Подвійна присвійність: *a colleague of my wife's* — «один із колег моєї дружини». Порядок: *a* + іменник + *of* + власник із *'s*.",
+   "hint": "Він — один із колег моєї дружини."
+  },
+  {
+   "id": "possessive-forms-38",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "only",
+    "five",
+    "minutes'",
+    "walk",
+    "to",
+    "the",
+    "station"
+   ],
+   "answer": [
+    "It is only five minutes' walk to the station"
+   ],
+   "why": "Тривалість і відстань передаємо присвійною формою: *five minutes' walk* — «п'ять хвилин пішки». *minutes* — множина на *-s*, тому лише апостроф. Інший спосіб — *a five-minute walk*.",
+   "hint": "До станції лише п'ять хвилин пішки."
+  },
+  {
+   "id": "possessive-forms-39",
+   "type": "order",
+   "words": [
+    "Whose",
+    "are",
+    "these",
+    "glasses"
+   ],
+   "answer": [
+    "Whose are these glasses",
+    "Whose glasses are these"
+   ],
+   "why": "*Whose* може стояти з іменником (*Whose glasses are these?*) або самостійно (*Whose are these glasses?*). *glasses* — множина, тому *are these*.",
+   "hint": "Чиї це окуляри?"
   }
  ]
 }

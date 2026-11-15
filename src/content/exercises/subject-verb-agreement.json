@@ -302,6 +302,161 @@
    ],
    "answer": 0,
    "why": "Підмет після дієслова — *two letters*, множина: *were*. *was*, *is*, *has* — однина, а підмет *two letters* — множина."
+  },
+  {
+   "id": "subject-verb-agreement-25",
+   "type": "choice",
+   "q": "Each of the rooms ___ its own bathroom.",
+   "options": [
+    "have",
+    "are having",
+    "has",
+    "were"
+   ],
+   "answer": 2,
+   "why": "*Each of* + множина — дієслово в однині, бо підмет — *each* («кожна»): *Each of the rooms has…* Займенник *its* це підтверджує. *have* узгоджувалося б з *rooms*, а не з головним словом."
+  },
+  {
+   "id": "subject-verb-agreement-26",
+   "type": "choice",
+   "q": "The rich ___ getting richer while the poor are getting poorer.",
+   "options": [
+    "is",
+    "has",
+    "was",
+    "are"
+   ],
+   "answer": 3,
+   "why": "*the* + прикметник (*the rich*) означає групу людей — множина: *The rich are getting richer.* Друга частина (*the poor are*) підказує ту саму схему."
+  },
+  {
+   "id": "subject-verb-agreement-27",
+   "type": "choice",
+   "q": "Maths ___ always been my weakest subject.",
+   "options": [
+    "have",
+    "are",
+    "has",
+    "were"
+   ],
+   "answer": 2,
+   "why": "Назви наук на *-s* (*maths, physics, economics*) — однина: *Maths has always been…*"
+  },
+  {
+   "id": "subject-verb-agreement-28",
+   "type": "choice",
+   "q": "The rest of the furniture ___ in the garage.",
+   "options": [
+    "are",
+    "have been",
+    "were",
+    "is"
+   ],
+   "answer": 3,
+   "why": "*The rest of* узгоджується з іменником після *of*: *furniture* — нелічильний, тому однина *is*."
+  },
+  {
+   "id": "subject-verb-agreement-29",
+   "type": "choice",
+   "q": "The rest of the guests ___ arriving by train.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "has"
+   ],
+   "answer": 1,
+   "why": "*The rest of* + *the guests* (множина) — дієслово в множині: *are arriving*."
+  },
+  {
+   "id": "subject-verb-agreement-30",
+   "type": "choice",
+   "q": "She's the only one of my friends who ___ a car.",
+   "options": [
+    "have",
+    "are having",
+    "has",
+    "were"
+   ],
+   "answer": 2,
+   "why": "Відносне *who* стосується *the only one* (однина), а не *friends*, тому *has*: «єдина з моїх друзів, у кого є машина»."
+  },
+  {
+   "id": "subject-verb-agreement-31",
+   "type": "choice",
+   "q": "Every teacher and every student ___ invited to the ceremony.",
+   "options": [
+    "were",
+    "are",
+    "have been",
+    "was"
+   ],
+   "answer": 3,
+   "why": "*every* + іменник *and every* + іменник — однина: *Every teacher and every student was invited.*"
+  },
+  {
+   "id": "subject-verb-agreement-32",
+   "type": "choice",
+   "q": "(formal) Neither of the candidates ___ the experience we need.",
+   "options": [
+    "have",
+    "has",
+    "are having",
+    "were"
+   ],
+   "answer": 1,
+   "why": "У формальному письмі *neither of* + множина узгоджується в однині: *Neither of the candidates has…* (У розмові трапляється й *have*.)"
+  },
+  {
+   "id": "subject-verb-agreement-33",
+   "type": "fill",
+   "q": "Measles ___ (be) a serious disease for young children.",
+   "answer": [
+    "is",
+    "was",
+    "can be"
+   ],
+   "why": "Назви хвороб на *-s* (*measles, mumps*) — однина: *Measles is a serious disease.*"
+  },
+  {
+   "id": "subject-verb-agreement-34",
+   "type": "fill",
+   "q": "The majority of voters ___ (support) the new law.",
+   "hint": "(Present Simple)",
+   "answer": [
+    "support"
+   ],
+   "why": "*The majority of* + множина (*voters*) — дієслово в множині: *support* без *-s*."
+  },
+  {
+   "id": "subject-verb-agreement-35",
+   "type": "fill",
+   "q": "Five kilometres ___ (be) too far to walk with a heavy bag.",
+   "answer": [
+    "is",
+    "was"
+   ],
+   "why": "Відстань як одне ціле — однина: *Five kilometres is too far.*"
+  },
+  {
+   "id": "subject-verb-agreement-36",
+   "type": "order",
+   "words": [
+    "None",
+    "of",
+    "the",
+    "shops",
+    "is",
+    "open",
+    "on",
+    "Sunday"
+   ],
+   "answer": [
+    "None of the shops is open on Sunday",
+    "On Sunday none of the shops is open"
+   ],
+   "hint": "Жоден магазин не працює в неділю.",
+   "why": "*None of* + множина — у формальному стилі однина *is* (у розмові також *are*)."
   }
  ]
 }

@@ -22,6 +22,7 @@ tags: [remember to do, remember doing, forget to do, forget doing, never forget,
 - *I **remember locking** the door, so it must be locked.*
 - *I **remember meeting** him at a party years ago.*
 - *I don't **remember saying** that.*
+- Якщо діяла інша людина, вона стоїть перед *-ing*: *I **remember him saying** that.*
 
 ## Forget to do: не зробив
 
@@ -51,3 +52,5 @@ tags: [remember to do, remember doing, forget to do, forget doing, never forget,
 - ✗ *I remember to visit this castle when I was a child.* → ✓ *I remember **visiting** this castle when I was a child.*
 - ✗ *Sorry, I forgot replying to your email yesterday.* → ✓ *Sorry, I forgot **to reply** to your email yesterday.*
 - ✗ *I'll never forget to see the Northern Lights for the first time.* → ✓ *I'll never forget **seeing** the Northern Lights for the first time.*
+- ✗ *Don't forget locking the door when you leave tonight.* → ✓ *Don't forget **to lock** the door when you leave tonight.*
+- ✗ *I don't remember to say that to her yesterday.* → ✓ *I don't remember **saying** that to her yesterday.*

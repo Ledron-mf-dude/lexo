@@ -316,6 +316,94 @@
     "Can it really be true"
    ],
    "why": "Здивоване питання — *Can it really be true?*"
+  },
+  {
+   "id": "modals-can-may-advanced-25",
+   "type": "choice",
+   "q": "You ___ at least pretend to be interested! (докір про теперішнє)",
+   "options": [
+    "could",
+    "could have",
+    "can have",
+    "may well"
+   ],
+   "answer": 0,
+   "why": "Докір про те, що відбувається зараз, — *could* (або *might*) + дієслово: *You could at least pretend…* *could have* потребує третьої форми й стосується минулого."
+  },
+  {
+   "id": "modals-can-may-advanced-26",
+   "type": "choice",
+   "q": "It is very kind of you, but I ___ accept such a generous offer.",
+   "options": [
+    "can't help",
+    "couldn't possibly",
+    "might as well",
+    "may well"
+   ],
+   "answer": 1,
+   "why": "*I couldn't possibly* — ввічлива відмова: «ну ніяк не можу». *can't help* потребує *-ing*; *might as well* і *may well* означали б згоду чи ймовірність."
+  },
+  {
+   "id": "modals-can-may-advanced-27",
+   "type": "choice",
+   "q": "She ___ a difficult boss, but she taught me everything I know.",
+   "options": [
+    "must to be",
+    "can have been",
+    "may have been",
+    "might as well be"
+   ],
+   "answer": 2,
+   "why": "Поступка про минуле — *may have been …, but*: «хай вона й була складною начальницею, але…». *can have* у ствердженнях не вживається."
+  },
+  {
+   "id": "modals-can-may-advanced-28",
+   "type": "choice",
+   "q": "One cannot but ___ how calmly she handled the crisis.",
+   "options": [
+    "admired",
+    "to admire",
+    "admiring",
+    "admire"
+   ],
+   "answer": 3,
+   "why": "Книжне *cannot but* + початкова форма — «не можна не…»: *One cannot but admire…* З *-ing* вживають *can't help*."
+  },
+  {
+   "id": "modals-can-may-advanced-29",
+   "type": "fill",
+   "q": "I can't ___ (possible) get there before six — the traffic is awful.",
+   "answer": [
+    "possibly"
+   ],
+   "why": "*can't possibly* — підсилене «ніяк не можу»: потрібен прислівник *possibly*."
+  },
+  {
+   "id": "modals-can-may-advanced-30",
+   "type": "fill",
+   "q": "You ___ help me carry these boxes instead of just standing there! (докір)",
+   "answer": [
+    "could",
+    "might"
+   ],
+   "why": "Докір про теперішнє — *could / might* + дієслово без *have*."
+  },
+  {
+   "id": "modals-can-may-advanced-31",
+   "type": "order",
+   "words": [
+    "I",
+    "couldn't",
+    "possibly",
+    "eat",
+    "another",
+    "thing"
+   ],
+   "answer": [
+    "I couldn't possibly eat another thing"
+   ],
+   "why": "*couldn't possibly* + початкова форма — ввічлива відмова: *I couldn't possibly eat another thing.*",
+   "hint": "Я більше ні шматочка не з'їм."
   }
  ]
 }

@@ -5,13 +5,13 @@
    "type": "choice",
    "q": "I've lived here ___ ten years.",
    "options": [
-    "since",
     "for",
+    "since",
     "during",
     "while"
    ],
-   "answer": 1,
-   "why": "*for* + тривалість (*ten years*). *since* — з моментом початку (*since 2015*)."
+   "answer": 0,
+   "why": "*For* + тривалість (*ten years*): скільки часу триває дія. *Since* вимагає моменту початку (*since 2015*), *during* — події, *while* — речення."
   },
   {
    "id": "during-for-while-since-2",
@@ -32,11 +32,11 @@
    "q": "I fell asleep ___ the film.",
    "options": [
     "while",
-    "during",
     "for",
+    "during",
     "since"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*during* + іменник (*the film*) — під час. *while* — з реченням (*while I was watching*); *for* — з тривалістю; *since* — з моментом початку."
   },
   {
@@ -45,12 +45,12 @@
    "q": "I fell asleep ___ I was watching a film.",
    "options": [
     "during",
-    "while",
+    "since",
     "for",
-    "since"
+    "while"
    ],
-   "answer": 1,
-   "why": "*while* + речення з дієсловом (*I was watching*). *during* — лише з іменником."
+   "answer": 3,
+   "why": "*While* + речення з підметом і дієсловом (*I was watching*). *During* — лише з іменником (*during the film*); *for* і *since* не пов'язують дві дії в часі."
   },
   {
    "id": "during-for-while-since-5",
@@ -63,7 +63,7 @@
     "while"
    ],
    "answer": 0,
-   "why": "*for* + тривалість: *for two weeks*. *since* потребує моменту початку."
+   "why": "*For* + тривалість: *for two weeks*. *Since* потребує моменту початку, *during* — події, а *while* — речення."
   },
   {
    "id": "during-for-while-since-6",
@@ -76,7 +76,7 @@
     "ago"
    ],
    "answer": 1,
-   "why": "*during the meeting* — під час зустрічі. *while* вимагав би речення."
+   "why": "*During the meeting* — під час зустрічі (далі іменник). *While* вимагав би речення (*while we were meeting*), *since* — моменту початку, *ago* — проміжку часу перед собою."
   },
   {
    "id": "during-for-while-since-7",
@@ -84,11 +84,11 @@
    "q": "I moved here two years ___.",
    "options": [
     "before",
-    "ago",
     "since",
+    "ago",
     "for"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*ago* — «тому» від теперішнього моменту, з Past Simple. *before* — «раніше» щодо іншого моменту, а не від тепер; *since* і *for* з Past Simple в такому значенні не вживають."
   },
   {
@@ -97,11 +97,11 @@
    "q": "He's been ill ___ Monday.",
    "options": [
     "for",
-    "since",
+    "ago",
     "during",
-    "ago"
+    "since"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*since* + момент, коли почалося: *since Monday*. *for* — з тривалістю (*for three days*); *during* — з подією; *ago* — з Past Simple."
   },
   {
@@ -137,7 +137,7 @@
    "answer": [
     "since"
    ],
-   "why": "*since* + речення-момент: *since we were children*."
+   "why": "*Since* + речення-момент у Past Simple: *since we were children*. Головне речення — у Present Perfect (*I've known*)."
   },
   {
    "id": "during-for-while-since-12",
@@ -146,7 +146,7 @@
    "answer": [
     "for"
    ],
-   "why": "*for* + тривалість: *for over an hour*."
+   "why": "*For* + тривалість: *for over an hour*. *Over* тут означає «понад»."
   },
   {
    "id": "during-for-while-since-13",
@@ -156,7 +156,7 @@
     "while",
     "when"
    ],
-   "why": "*while* + речення (*when* теж підходить)."
+   "why": "*While* + речення (*you were out*) — «поки, коли». *When* теж підходить. *During* неможливе, бо далі речення, а не іменник."
   },
   {
    "id": "during-for-while-since-14",
@@ -166,7 +166,7 @@
     "during",
     "in"
    ],
-   "why": "*during the exam* (у британській і *in the exam*)."
+   "why": "*During the exam* — під час іспиту (далі іменник). У BrE кажуть також *in the exam*."
   },
   {
    "id": "during-for-while-since-15",
@@ -175,19 +175,19 @@
    "answer": [
     "ago"
    ],
-   "why": "*ago* — «тому» від теперішнього моменту, з Past Simple."
+   "why": "*Ago* — «тому» від теперішнього моменту, стоїть після проміжку часу і вживається з Past Simple: *ten years ago*."
   },
   {
    "id": "during-for-while-since-16",
    "type": "choice",
    "q": "I worked there ___ five years, then I left.",
    "options": [
-    "for",
-    "since",
     "during",
+    "since",
+    "for",
     "ago"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*for five years* — тривалість у минулому. *since five years* — *since* вимагає моменту початку; *during* — з подією; *ago* — «тому», а не тривалість."
   },
   {
@@ -195,12 +195,12 @@
    "type": "choice",
    "q": "She's been a teacher ___ 2018.",
    "options": [
-    "since",
+    "during",
     "for",
     "from",
-    "during"
+    "since"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*since* + рік початку з Present Perfect: *She's been a teacher since 2018.* *for 2018* — *for* вимагає тривалості; *from 2018* з Present Perfect не вживають; *during 2018* — лише протягом того року."
   },
   {
@@ -214,19 +214,19 @@
     "since"
    ],
    "answer": 0,
-   "why": "*during* + іменник: *during the night*. *while* вимагав би речення."
+   "why": "*During* + іменник: *during the night*. *While* вимагав би речення, *for* — тривалості (*for hours*), *since* — моменту початку."
   },
   {
    "id": "during-for-while-since-19",
    "type": "choice",
    "q": "I read a book ___ I was waiting.",
    "options": [
-    "while",
     "during",
+    "while",
     "for",
     "since"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*while* + речення з дієсловом: *while I was waiting*. *during* — з іменником, а тут речення; *for* — з тривалістю; *since* — з моментом початку."
   },
   {
@@ -234,12 +234,12 @@
    "type": "choice",
    "q": "The shop is open ___ 8 am ___ 9 pm.",
    "options": [
-    "from / to",
-    "since / to",
     "for / until",
+    "since / to",
+    "from / to",
     "during / to"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*from … to*: *from 8 am to 9 pm*. *since / to* — *since* з Present Perfect, не з розкладом; *for / until* — *for* вимагає тривалості; *during / to* — *during* з подією."
   },
   {
@@ -258,7 +258,7 @@
     "I have lived here for five years",
     "For five years I have lived here"
    ],
-   "why": "*for* + тривалість, Present Perfect: *I have lived here for five years.*",
+   "why": "*For* + тривалість, Present Perfect: дія почалася п'ять років тому і триває досі. Обставину можна поставити на початок.",
    "hint": "Я живу тут п'ять років."
   },
   {
@@ -276,7 +276,7 @@
     "She fell asleep during the lesson",
     "During the lesson she fell asleep"
    ],
-   "why": "*during* + іменник: *during the lesson*.",
+   "why": "*During* + іменник: *during the lesson*. Обставина можлива в кінці або на початку речення.",
    "hint": "Вона заснула під час уроку."
   },
   {
@@ -294,7 +294,7 @@
     "He called while I was cooking",
     "While I was cooking he called"
    ],
-   "why": "*while* + речення: *while I was cooking*.",
+   "why": "*While* + речення з Past Continuous (*I was cooking*) — тривала дія, яку перервав дзвінок.",
    "hint": "Він зателефонував, поки я готував."
   },
   {
@@ -303,11 +303,11 @@
    "q": "She moved to Canada three years ___.",
    "options": [
     "before",
-    "ago",
+    "for",
     "since",
-    "for"
+    "ago"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Від теперішнього моменту назад — *ago*: *three years ago*. *before* — «раніше» щодо іншого моменту в минулому; *since* і *for* з Past Simple в такому значенні не вживають."
   },
   {
@@ -315,13 +315,13 @@
    "type": "choice",
    "q": "When I met him, he had left school two years ___.",
    "options": [
-    "ago",
     "before",
+    "ago",
     "since",
     "after"
    ],
-   "answer": 1,
-   "why": "Від минулого моменту назад — *before*: *two years before*. *ago* — лише від теперішнього."
+   "answer": 0,
+   "why": "Від моменту в минулому назад — *before* (часто з Past Perfect): *he had left school two years before* — за два роки до нашої зустрічі. *Ago* рахує лише від теперішнього моменту."
   },
   {
    "id": "during-for-while-since-26",
@@ -332,7 +332,187 @@
     "As",
     "Because"
    ],
-   "why": "*Since / As* на початку речення = «оскільки»."
+   "why": "*Since* або *as* на початку речення означають «оскільки» (причина): *Since it's late, let's take a taxi.* *Because* теж можливе."
+  },
+  {
+   "id": "during-for-while-since-27",
+   "type": "choice",
+   "q": "I haven't seen my cousin ___ ages.",
+   "options": [
+    "since",
+    "for",
+    "during",
+    "ago"
+   ],
+   "answer": 1,
+   "why": "*For ages* — «сто років, дуже давно» (тривалість). *Since* вимагає моменту, *during* — події, а *ago* стоїть після проміжку і з Past Simple."
+  },
+  {
+   "id": "during-for-while-since-28",
+   "type": "choice",
+   "q": "We've been friends ___ we started school.",
+   "options": [
+    "for",
+    "during",
+    "since",
+    "while"
+   ],
+   "answer": 2,
+   "why": "Після *since* може стояти речення-момент у Past Simple: *since we started school*. *For* вимагає тривалості, *during* — іменника, *while* не позначає початок."
+  },
+  {
+   "id": "during-for-while-since-29",
+   "type": "choice",
+   "q": "The phone rang ___ I was having a shower.",
+   "options": [
+    "while",
+    "during",
+    "for",
+    "since"
+   ],
+   "answer": 0,
+   "why": "*While* + речення з Past Continuous: *while I was having a shower*. *During* вимагав би іменника (*during my shower*)."
+  },
+  {
+   "id": "during-for-while-since-30",
+   "type": "choice",
+   "q": "Nobody spoke ___ the whole journey.",
+   "options": [
+    "while",
+    "since",
+    "for",
+    "during"
+   ],
+   "answer": 3,
+   "why": "*During* + іменник: *during the whole journey*. Можна й *throughout the journey*. *While* потребує речення, *since* — моменту початку."
+  },
+  {
+   "id": "during-for-while-since-31",
+   "type": "choice",
+   "q": "How long have you been waiting? — ___ about twenty minutes.",
+   "options": [
+    "Since",
+    "For",
+    "During",
+    "Ago"
+   ],
+   "answer": 1,
+   "why": "Відповідь на *How long?* із тривалістю — *for twenty minutes*. *Since* відповідав би моментом (*since ten o'clock*)."
+  },
+  {
+   "id": "during-for-while-since-32",
+   "type": "choice",
+   "q": "It rained ___ the night, from dusk till dawn, without stopping.",
+   "options": [
+    "throughout",
+    "while",
+    "since",
+    "ago"
+   ],
+   "answer": 0,
+   "why": "Дія займає весь період від початку до кінця — *throughout* (або *all through*). Підказка — *from dusk till dawn, without stopping*."
+  },
+  {
+   "id": "during-for-while-since-33",
+   "type": "choice",
+   "q": "My grandparents got married fifty years ___.",
+   "options": [
+    "before",
+    "since",
+    "for",
+    "ago"
+   ],
+   "answer": 3,
+   "why": "*Ago* — «тому» від теперішнього моменту, з Past Simple: *fifty years ago*."
+  },
+  {
+   "id": "during-for-while-since-34",
+   "type": "choice",
+   "q": "I studied in Poland ___ 2018 ___ 2021.",
+   "options": [
+    "since / to",
+    "for / until",
+    "from / to",
+    "during / to"
+   ],
+   "answer": 2,
+   "why": "Період з двома межами в минулому — *from … to*: *from 2018 to 2021*. *Since* з Past Simple і з кінцевою межею не вживають."
+  },
+  {
+   "id": "during-for-while-since-35",
+   "type": "fill",
+   "q": "I've been learning English ___ six years.",
+   "answer": [
+    "for"
+   ],
+   "why": "*For* + тривалість з Present Perfect Continuous: дія почалася шість років тому і триває досі."
+  },
+  {
+   "id": "during-for-while-since-36",
+   "type": "fill",
+   "q": "She has worked at this company ___ last March.",
+   "answer": [
+    "since"
+   ],
+   "why": "*Since* + момент початку (*last March*) з Present Perfect."
+  },
+  {
+   "id": "during-for-while-since-37",
+   "type": "fill",
+   "q": "Several people left the cinema ___ the film because it was so boring.",
+   "answer": [
+    "during"
+   ],
+   "why": "*During* + іменник (*the film*): «під час фільму»."
+  },
+  {
+   "id": "during-for-while-since-38",
+   "type": "fill",
+   "q": "Can you water my plants ___ I'm away on holiday?",
+   "answer": [
+    "while",
+    "when"
+   ],
+   "why": "*While* + речення (*I'm away*) — «поки». *When* теж підходить. Після *while* про майбутнє — Present Simple."
+  },
+  {
+   "id": "during-for-while-since-39",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "known",
+    "him",
+    "since",
+    "we",
+    "were",
+    "at",
+    "school"
+   ],
+   "answer": [
+    "I have known him since we were at school"
+   ],
+   "why": "*Since* + речення-момент у Past Simple; головне речення — у Present Perfect.",
+   "hint": "Я знаю його ще зі школи."
+  },
+  {
+   "id": "during-for-while-since-40",
+   "type": "order",
+   "words": [
+    "We",
+    "lived",
+    "in",
+    "Odesa",
+    "for",
+    "ten",
+    "years"
+   ],
+   "answer": [
+    "We lived in Odesa for ten years",
+    "For ten years we lived in Odesa"
+   ],
+   "why": "*For* + тривалість з Past Simple: дія закінчилася в минулому.",
+   "hint": "Ми прожили в Одесі десять років."
   }
  ]
 }

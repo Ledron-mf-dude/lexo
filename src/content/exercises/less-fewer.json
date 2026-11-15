@@ -111,7 +111,8 @@
    "answer": [
     "less"
    ],
-   "why": "*coffee* — нелічильне: *less*."
+   "why": "*coffee* — нелічильне: *less*. *fewer* — лише з множиною.",
+   "hint": "(менше)"
   },
   {
    "id": "less-fewer-10",
@@ -120,7 +121,8 @@
    "answer": [
     "fewer"
    ],
-   "why": "*cars* — лічильний у множині: *fewer*."
+   "why": "*cars* — лічильний у множині: *fewer*. *less cars* чують у розмові, але в письмі це помилка.",
+   "hint": "(менше)"
   },
   {
    "id": "less-fewer-11",
@@ -129,7 +131,8 @@
    "answer": [
     "fewest"
    ],
-   "why": "Найменше голосів (лічильні) — *the fewest votes*."
+   "why": "Найменше голосів (лічильні) — *the fewest votes*. *the least* — для нелічильних.",
+   "hint": "(найменше)"
   },
   {
    "id": "less-fewer-12",
@@ -144,9 +147,113 @@
     "paperwork"
    ],
    "answer": [
-    "We need fewer meetings and less paperwork"
+    "We need fewer meetings and less paperwork",
+    "We need less paperwork and fewer meetings"
    ],
    "why": "*meetings* — множина: *fewer*; *paperwork* — нелічильне: *less*."
+  },
+  {
+   "id": "less-fewer-13",
+   "type": "choice",
+   "q": "The train is much ___ crowded in the middle of the day.",
+   "options": [
+    "fewer",
+    "less",
+    "fewest",
+    "few"
+   ],
+   "answer": 1,
+   "why": "Перед прикметником (*crowded*) «менш» — завжди *less*. *fewer*, *fewest* і *few* стоять тільки перед лічильними іменниками в множині, а не перед прикметниками."
+  },
+  {
+   "id": "less-fewer-14",
+   "type": "choice",
+   "q": "Of the three of us, Ira did the ___ work but got the most praise.",
+   "options": [
+    "fewest",
+    "less",
+    "fewer",
+    "least"
+   ],
+   "answer": 3,
+   "why": "Найменше з трьох, а *work* нелічильне — *the least work*. *the fewest* — для множини (*the fewest tasks*); *less* і *fewer* — порівняльний ступінь, після *the* й у порівнянні трьох людей потрібен найвищий."
+  },
+  {
+   "id": "less-fewer-15",
+   "type": "choice",
+   "q": "The parcel weighs ___ than two kilos, so the delivery is free.",
+   "options": [
+    "less",
+    "lesser",
+    "few",
+    "fewer"
+   ],
+   "answer": 0,
+   "why": "Вага як одна величина — *less than two kilos*: ідеться про загальну масу, а не про окремі кілограми. *fewer* вживають, коли рахують окремі предмети; *lesser* — «менш значний»; *few than* — неграматично."
+  },
+  {
+   "id": "less-fewer-16",
+   "type": "fill",
+   "q": "This year we had ___ snow than last winter.",
+   "answer": [
+    "less"
+   ],
+   "why": "*snow* — нелічильне: *less snow*. *fewer* — лише з множиною.",
+   "hint": "(менше)"
+  },
+  {
+   "id": "less-fewer-17",
+   "type": "fill",
+   "q": "Our new flat has ___ rooms than the old one, but they are bigger.",
+   "answer": [
+    "fewer"
+   ],
+   "why": "*rooms* — лічильний іменник у множині: *fewer rooms*.",
+   "hint": "(менше)"
+  },
+  {
+   "id": "less-fewer-18",
+   "type": "fill",
+   "q": "The new model is ___ expensive than the old one.",
+   "answer": [
+    "less"
+   ],
+   "why": "Перед прикметником «менш» — *less*: *less expensive*. *fewer* з прикметниками не вживають.",
+   "hint": "(менш)"
+  },
+  {
+   "id": "less-fewer-19",
+   "type": "order",
+   "words": [
+    "I",
+    "spend",
+    "less",
+    "time",
+    "online",
+    "than",
+    "before"
+   ],
+   "answer": [
+    "I spend less time online than before"
+   ],
+   "why": "*time* — нелічильне: *less time*."
+  },
+  {
+   "id": "less-fewer-20",
+   "type": "order",
+   "words": [
+    "There",
+    "are",
+    "fewer",
+    "tourists",
+    "in",
+    "winter"
+   ],
+   "answer": [
+    "There are fewer tourists in winter",
+    "In winter there are fewer tourists"
+   ],
+   "why": "*tourists* — лічильний іменник у множині: *fewer tourists*."
   }
  ]
 }

@@ -1,0 +1,205 @@
+{
+ "questions": [
+  {
+   "id": "price-cost-1",
+   "type": "choice",
+   "q": "How much does this phone ___?",
+   "options": [
+    "price",
+    "value",
+    "cost",
+    "costs"
+   ],
+   "answer": 2,
+   "why": "Дієслово «коштувати» — *cost*; після *does* — базова форма. *price* і *value* тут іменники."
+  },
+  {
+   "id": "price-cost-2",
+   "type": "choice",
+   "q": "The ___ of petrol has risen again.",
+   "options": [
+    "fare",
+    "price",
+    "fee",
+    "costing"
+   ],
+   "answer": 1,
+   "why": "Ціна товару — *price*. *fare* — проїзд, *fee* — послуга."
+  },
+  {
+   "id": "price-cost-3",
+   "type": "choice",
+   "q": "The bus ___ went up last month.",
+   "options": [
+    "fare",
+    "fee",
+    "value",
+    "price of"
+   ],
+   "answer": 0,
+   "why": "Вартість проїзду — *fare*."
+  },
+  {
+   "id": "price-cost-4",
+   "type": "choice",
+   "q": "This hotel is excellent ___ for money.",
+   "options": [
+    "price",
+    "cost",
+    "fare",
+    "value"
+   ],
+   "answer": 3,
+   "why": "*good / excellent value for money* — варте грошей."
+  },
+  {
+   "id": "price-cost-5",
+   "type": "choice",
+   "q": "The ___ of living in big cities is very high.",
+   "options": [
+    "price",
+    "value",
+    "cost",
+    "fare"
+   ],
+   "answer": 2,
+   "why": "Сталий вираз *the cost of living*."
+  },
+  {
+   "id": "price-cost-6",
+   "type": "choice",
+   "q": "Delivery is free of ___.",
+   "options": [
+    "price",
+    "charge",
+    "cost",
+    "value"
+   ],
+   "answer": 1,
+   "why": "*free of charge* — безкоштовно."
+  },
+  {
+   "id": "price-cost-7",
+   "type": "choice",
+   "q": "Our new sofa ___ much more than we expected.",
+   "options": [
+    "cost",
+    "costed",
+    "priced",
+    "valued"
+   ],
+   "answer": 0,
+   "why": "Минулий час *cost* — *cost* (форми *costed* у цьому значенні немає)."
+  },
+  {
+   "id": "price-cost-8",
+   "type": "choice",
+   "q": "They sell good clothes at very low ___.",
+   "options": [
+    "fees",
+    "values",
+    "fares",
+    "prices"
+   ],
+   "answer": 3,
+   "why": "Низькі ціни в магазині — *low prices*."
+  },
+  {
+   "id": "price-cost-9",
+   "type": "fill",
+   "q": "The ___ of the house has doubled in ten years.",
+   "answer": [
+    "value",
+    "price"
+   ],
+   "why": "Цінність будинку — *value* (також *price*)."
+  },
+  {
+   "id": "price-cost-10",
+   "type": "fill",
+   "q": "University ___ in this country are quite high.",
+   "answer": [
+    "fees"
+   ],
+   "why": "Плата за навчання — *fees*.",
+   "hint": "(плата)"
+  },
+  {
+   "id": "price-cost-11",
+   "type": "fill",
+   "q": "How much ___ these shoes cost?",
+   "answer": [
+    "do"
+   ],
+   "why": "Питання з *cost*: *How much do … cost?*"
+  },
+  {
+   "id": "price-cost-12",
+   "type": "fill",
+   "q": "This old watch has great sentimental ___.",
+   "answer": [
+    "value"
+   ],
+   "why": "Сентиментальна цінність — *value*."
+  },
+  {
+   "id": "price-cost-13",
+   "type": "fill",
+   "q": "The repairs ___ us over a thousand euros last year.",
+   "answer": [
+    "cost"
+   ],
+   "why": "Минулий час *cost* — *cost*.",
+   "hint": "(cost)"
+  },
+  {
+   "id": "price-cost-14",
+   "type": "order",
+   "words": [
+    "How",
+    "much",
+    "does",
+    "a",
+    "ticket",
+    "cost"
+   ],
+   "answer": [
+    "How much does a ticket cost"
+   ],
+   "why": "*How much does … cost* — питання про ціну."
+  },
+  {
+   "id": "price-cost-15",
+   "type": "order",
+   "words": [
+    "The",
+    "price",
+    "of",
+    "food",
+    "keeps",
+    "going",
+    "up"
+   ],
+   "answer": [
+    "The price of food keeps going up"
+   ],
+   "why": "*price* — ціна товару."
+  },
+  {
+   "id": "price-cost-16",
+   "type": "order",
+   "words": [
+    "The",
+    "tickets",
+    "cost",
+    "fifty",
+    "euros",
+    "each"
+   ],
+   "answer": [
+    "The tickets cost fifty euros each"
+   ],
+   "why": "*cost* + сума."
+  }
+ ]
+}

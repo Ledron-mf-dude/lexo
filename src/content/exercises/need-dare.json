@@ -228,6 +228,173 @@
     "How dare you speak to me like that"
    ],
    "why": "*How dare you* + початкова форма."
+  },
+  {
+   "id": "need-dare-19",
+   "type": "choice",
+   "q": "You ___ only ask, and I will lend you the money.",
+   "options": [
+    "needs",
+    "need to be",
+    "need",
+    "needn't"
+   ],
+   "answer": 2,
+   "why": "Після *only* модальне *need* вживається без *to*: *You need only ask.* *need to be only ask* — неграматично; *needs* не узгоджується з *you*; *needn't* змінює зміст на протилежний."
+  },
+  {
+   "id": "need-dare-20",
+   "type": "choice",
+   "q": "Nobody ___ know what happened here tonight.",
+   "options": [
+    "needn't",
+    "needing",
+    "need to",
+    "need"
+   ],
+   "answer": 3,
+   "why": "Заперечення вже є в *nobody*, тому далі ствердна модальна форма без *to* і без *-s*: *Nobody need know.* *needn't* дало б подвійне заперечення; зі звичайним дієсловом було б *needs to*."
+  },
+  {
+   "id": "need-dare-21",
+   "type": "choice",
+   "q": "You ___ park on the pavement. You will get a fine.",
+   "options": [
+    "mustn't",
+    "don't need to",
+    "needn't",
+    "daren't to"
+   ],
+   "answer": 0,
+   "why": "Штраф — отже, це заборона: *mustn't*. *needn't* і *don't need to* означають лише «не обов'язково»."
+  },
+  {
+   "id": "need-dare-22",
+   "type": "choice",
+   "q": "How ___ he suggest that I copied the essay!",
+   "options": [
+    "dares",
+    "dare",
+    "dared to",
+    "does he dare to"
+   ],
+   "answer": 1,
+   "why": "*How dare* — застигла модальна форма: без *-s* і без *to*, для будь-якої особи: *How dare he suggest…!*"
+  },
+  {
+   "id": "need-dare-23",
+   "type": "choice",
+   "q": "___ I ask how much you paid for it?",
+   "options": [
+    "Dares",
+    "Do dare",
+    "Dare",
+    "Am dare"
+   ],
+   "answer": 2,
+   "why": "Модальне *dare* у питанні стоїть перед підметом, без *do* і без *-s*: *Dare I ask…?* — «насмілюся спитати»."
+  },
+  {
+   "id": "need-dare-24",
+   "type": "choice",
+   "q": "I ___ say how sorry we are about the delay.",
+   "options": [
+    "don't hardly need",
+    "needn't hardly",
+    "hardly need to not",
+    "need hardly"
+   ],
+   "answer": 3,
+   "why": "*I need hardly say* — «навряд чи треба казати»: модальне *need* після «напівзаперечного» *hardly*. З *hardly* другого заперечення не ставлять."
+  },
+  {
+   "id": "need-dare-25",
+   "type": "choice",
+   "q": "The battery ___. It only lasts an hour now.",
+   "options": [
+    "needs replacing",
+    "needs to replace",
+    "need replaced",
+    "needs replace"
+   ],
+   "answer": 0,
+   "why": "*need* + *-ing* має пасивне значення: *The battery needs replacing* (= *needs to be replaced*). *needs to replace* означало б, що батарея сама щось замінює."
+  },
+  {
+   "id": "need-dare-26",
+   "type": "fill",
+   "q": "I ___ (not / dare) tell her the truth yesterday.",
+   "answer": [
+    "didn't dare",
+    "did not dare",
+    "didn't dare to",
+    "did not dare to",
+    "dared not"
+   ],
+   "why": "Про минуле — *didn't dare (to)*: *I didn't dare tell her the truth.* Книжно — *dared not*."
+  },
+  {
+   "id": "need-dare-27",
+   "type": "fill",
+   "q": "We ___ have hurried. The film started half an hour late.",
+   "answer": [
+    "needn't",
+    "need not"
+   ],
+   "why": "*needn't have* + третя форма — поспішали, а дарма: *We needn't have hurried.*",
+   "hint": "need"
+  },
+  {
+   "id": "need-dare-28",
+   "type": "fill",
+   "q": "Go on, jump! I ___ you!",
+   "answer": [
+    "dare"
+   ],
+   "why": "*I dare you!* — «ану спробуй!», виклик."
+  },
+  {
+   "id": "need-dare-29",
+   "type": "fill",
+   "q": "This shirt needs ___ (iron) before the interview.",
+   "answer": [
+    "ironing",
+    "to be ironed"
+   ],
+   "why": "*need* + *-ing* (або *to be* + третя форма): *This shirt needs ironing.*"
+  },
+  {
+   "id": "need-dare-30",
+   "type": "order",
+   "words": [
+    "You",
+    "need",
+    "only",
+    "ask"
+   ],
+   "answer": [
+    "You need only ask",
+    "You only need ask"
+   ],
+   "why": "Після *only* — модальне *need* без *to*: *You need only ask.*",
+   "hint": "Варто лише попросити."
+  },
+  {
+   "id": "need-dare-31",
+   "type": "order",
+   "words": [
+    "I",
+    "didn't",
+    "dare",
+    "to",
+    "look",
+    "down"
+   ],
+   "answer": [
+    "I didn't dare to look down"
+   ],
+   "why": "*didn't dare (to)* + дієслово: *I didn't dare to look down.*",
+   "hint": "Я не наважився глянути вниз."
   }
  ]
 }

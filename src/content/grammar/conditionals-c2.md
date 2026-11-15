@@ -38,7 +38,7 @@ tags: [conditionals, were to, if should, but for, without, otherwise, or else, s
 Не всяка умова з минулим часом нереальна. Якщо ми **не знаємо**, чи це сталося, — звичайні часи:
 
 - *If she **said** that, she **was** wrong.* — якщо вона це сказала (можливо).
-- *If you **were** at the meeting, you**'ll know** about the changes.*
+- *If you **were** at the meeting, **you'll know** about the changes.*
 - Звичка в минулому: *If it **rained**, we **stayed** at home.* = щоразу, коли.
 
 ## Наказ + and / or
@@ -47,6 +47,27 @@ tags: [conditionals, were to, if should, but for, without, otherwise, or else, s
 - ***Hurry up** or you'll be late.* = якщо не поквапишся.
 - ***Give** me five minutes and I'll explain everything.*
 
+## Will і would після if
+
+Зазвичай після *if* немає *will / would*, але є три винятки:
+
+- **готовність, ввічливе прохання**: *If you **will** follow me, I'll show you to your table.* / *If you **would** sign here, please.*
+- **наполегливість, що дратує** (наголошене *will*): *If you **will** eat so late, no wonder you can't sleep.*
+- **результат, а не умова**: *I'll lend you the money if it **will** help.* — допомога настане після позики, а не перед нею.
+
+## If you happen to
+
+*happen to* робить умову випадковішою: *If you **happen to** pass a chemist's, could you get me some aspirin?* Ще обережніше — *If you **should happen to** see her…*
+
+## Скорочені умови
+
+Коли підмет і *be* зрозумілі, їх випускають: ***If necessary**, call me.* (= if it is necessary) / ***If in doubt**, ask.* / *Come earlier **if possible**.* / *The results, **if confirmed**, will change everything.* Це ознака письмового й ділового стилю.
+
+## Whether … or not, in the event of
+
+- ***Whether or not** you agree, the decision stands.* = *Whether you agree **or not**…* — результат однаковий за будь-якої умови.
+- ***In the event of** a delay, passengers will be informed.* (+ іменник) / ***In the event that** the flight is cancelled, …* (+ речення) — формальне «у разі».
+
 ## Як вибрати
 
 1. Малоймовірне уявне майбутнє — *if … were to*; «якщо раптом» — *if … should / Should you…*
@@ -54,6 +75,8 @@ tags: [conditionals, were to, if should, but for, without, otherwise, or else, s
 3. «Скоріше навпаки» — *if anything*; «якщо взагалі» — *if any / if ever*.
 4. Можливо не справдиться — *even if*; факт — *even though*.
 5. Не знаємо, чи сталося в минулому — звичайні часи, не *had done*.
+6. *will / would* після *if* — лише для прохання, готовності чи результату, не для звичайної умови.
+7. Діловий стиль — скорочені умови (*if necessary*) та *in the event of*.
 
 ## Пастки перекладу
 
@@ -68,3 +91,5 @@ tags: [conditionals, were to, if should, but for, without, otherwise, or else, s
 - ✗ *If the government was to raise taxes again, there would be protests.* (*was to* — розмовне) → ✓ *If the government **were** to raise taxes again, there would be protests.*
 - ✗ *Were I to knew the answer, I would tell you.* → ✓ *Were I to **know** the answer, I would tell you.*
 - ✗ *Should you will need any help, please call me.* → ✓ *Should you **need** any help, please call me.*
+- ✗ *In the event of the flight is cancelled, you will get a refund.* → ✓ *In the event **that** the flight is cancelled, you will get a refund.*
+- ✗ *If in doubts, ask your doctor.* → ✓ *If **in doubt**, ask your doctor.*

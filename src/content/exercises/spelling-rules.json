@@ -1,0 +1,389 @@
+{
+ "questions": [
+  {
+   "id": "spelling-rules-1",
+   "type": "choice",
+   "q": "She ___ TV every evening.",
+   "options": [
+    "watchs",
+    "watches",
+    "watchies",
+    "watch's"
+   ],
+   "answer": 1,
+   "why": "Після *-ch* (а також *-s, -sh, -x, -z, -o*) додаємо *-es*: *watch → watches*. Апостроф у дієслівних закінченнях не ставиться."
+  },
+  {
+   "id": "spelling-rules-2",
+   "type": "choice",
+   "q": "He is ___ in the garden.",
+   "options": [
+    "siting",
+    "sitteing",
+    "sitting",
+    "sittting"
+   ],
+   "answer": 2,
+   "why": "*sit* — односкладове слово «приголосна + голосна + приголосна», тому *t* подвоюємо: *sitting*."
+  },
+  {
+   "id": "spelling-rules-3",
+   "type": "choice",
+   "q": "We ___ at the traffic lights.",
+   "options": [
+    "stoped",
+    "stopt",
+    "stoppeed",
+    "stopped"
+   ],
+   "answer": 3,
+   "why": "*stop* закінчується на одну голосну + одну приголосну, тому перед *-ed* подвоюємо *p*: *stopped*."
+  },
+  {
+   "id": "spelling-rules-4",
+   "type": "choice",
+   "q": "My sister ___ maths at university.",
+   "options": [
+    "studies",
+    "studys",
+    "studyes",
+    "studis"
+   ],
+   "answer": 0,
+   "why": "Приголосна + *y* перед *-es* стає *i*: *study → studies*."
+  },
+  {
+   "id": "spelling-rules-5",
+   "type": "choice",
+   "q": "They ___ football yesterday.",
+   "options": [
+    "plaied",
+    "played",
+    "playd",
+    "playyed"
+   ],
+   "answer": 1,
+   "why": "У *play* перед *y* стоїть голосна, тому *y* не змінюється: *played*. На *i* вона змінюється лише після приголосної (*try → tried*)."
+  },
+  {
+   "id": "spelling-rules-6",
+   "type": "choice",
+   "q": "This box is ___ than that one.",
+   "options": [
+    "biger",
+    "biggier",
+    "bigger",
+    "more big"
+   ],
+   "answer": 2,
+   "why": "*big* — коротке слово з однією голосною перед кінцевою приголосною, тому *g* подвоюємо: *bigger*. Короткі прикметники утворюють порівняння через *-er*, а не *more*."
+  },
+  {
+   "id": "spelling-rules-7",
+   "type": "choice",
+   "q": "It was the ___ day of my life.",
+   "options": [
+    "happyest",
+    "happest",
+    "most happiest",
+    "happiest"
+   ],
+   "answer": 3,
+   "why": "Приголосна + *y* перед *-est* стає *i*: *happy → happiest*. *most* і *-est* разом не вживаються."
+  },
+  {
+   "id": "spelling-rules-8",
+   "type": "choice",
+   "q": "She sings ___.",
+   "options": [
+    "beautifully",
+    "beautifuly",
+    "beautifulli",
+    "beautyfully"
+   ],
+   "answer": 0,
+   "why": "Прикметник закінчується на *-l*, до нього додаємо *-ly*, тому виходить *-lly*: *beautiful → beautifully*."
+  },
+  {
+   "id": "spelling-rules-9",
+   "type": "choice",
+   "q": "Which word is spelled correctly?",
+   "options": [
+    "openning",
+    "visitting",
+    "beginning",
+    "listenning"
+   ],
+   "answer": 2,
+   "why": "У двоскладових словах приголосну подвоюємо лише тоді, коли наголос падає на останній склад: *beGIN → beginning*. У *open, visit, listen* наголос на першому складі, тому *opening, visiting, listening*."
+  },
+  {
+   "id": "spelling-rules-10",
+   "type": "choice",
+   "q": "Which -ing form is correct?",
+   "options": [
+    "makeing",
+    "comeing",
+    "danceing",
+    "seeing"
+   ],
+   "answer": 3,
+   "why": "Німе *-e* перед *-ing* зникає: *making, coming, dancing*. Але *-ee* лишається, бо обидві літери вимовляються: *see → seeing*."
+  },
+  {
+   "id": "spelling-rules-11",
+   "type": "choice",
+   "q": "He ___ for the tickets by card.",
+   "options": [
+    "payed",
+    "paid",
+    "paied",
+    "payd"
+   ],
+   "answer": 1,
+   "why": "*pay* — виняток: *paid* (так само *say → said*, *lay → laid*), хоча зазвичай після голосної *y* не змінюється (*play → played*)."
+  },
+  {
+   "id": "spelling-rules-12",
+   "type": "choice",
+   "q": "The children are ___ in the snow.",
+   "options": [
+    "playing",
+    "plaing",
+    "plaiing",
+    "playying"
+   ],
+   "answer": 0,
+   "why": "Перед *-ing* буква *y* завжди лишається й ніколи не подвоюється: *play → playing*."
+  },
+  {
+   "id": "spelling-rules-13",
+   "type": "choice",
+   "q": "In British English, the -ing form of 'travel' is usually:",
+   "options": [
+    "traveling",
+    "traveliing",
+    "travelling",
+    "travling"
+   ],
+   "answer": 2,
+   "why": "Британці подвоюють кінцеве *-l* після однієї голосної незалежно від наголосу: *travelling*. *traveling* — американський варіант."
+  },
+  {
+   "id": "spelling-rules-14",
+   "type": "choice",
+   "q": "The test was hard, but she passed it ___.",
+   "options": [
+    "easly",
+    "easyly",
+    "easely",
+    "easily"
+   ],
+   "answer": 3,
+   "why": "Приголосна + *y* перед *-ly* стає *i*: *easy → easily* (так само *happy → happily*)."
+  },
+  {
+   "id": "spelling-rules-15",
+   "type": "choice",
+   "q": "It's ___ outside. Take an umbrella.",
+   "options": [
+    "rainning",
+    "raining",
+    "rainying",
+    "raineing"
+   ],
+   "answer": 1,
+   "why": "У *rain* перед кінцевою приголосною дві голосні (*ai*), тому подвоєння немає: *raining*."
+  },
+  {
+   "id": "spelling-rules-16",
+   "type": "choice",
+   "q": "Which plural is correct?",
+   "options": [
+    "boxes",
+    "boxs",
+    "boxies",
+    "box's"
+   ],
+   "answer": 0,
+   "why": "Після *-x* додаємо *-es*: *box → boxes*. Правило те саме, що й для дієслів (*fix → fixes*). Апостроф множини не утворює."
+  },
+  {
+   "id": "spelling-rules-17",
+   "type": "fill",
+   "q": "The plane ___ (fly) to Warsaw twice a day.",
+   "answer": [
+    "flies"
+   ],
+   "why": "*The plane* = *it*; приголосна + *y* → *-ies*: *fly → flies*."
+  },
+  {
+   "id": "spelling-rules-18",
+   "type": "fill",
+   "q": "Look! She is ___ (run) to catch the bus.",
+   "answer": [
+    "running"
+   ],
+   "why": "*run* — «приголосна + голосна + приголосна», тому *n* подвоюємо: *running*."
+  },
+  {
+   "id": "spelling-rules-19",
+   "type": "fill",
+   "q": "We ___ (plan) the trip last month.",
+   "answer": [
+    "planned"
+   ],
+   "why": "*plan* закінчується на одну голосну + одну приголосну, тому перед *-ed* подвоєння: *planned*."
+  },
+  {
+   "id": "spelling-rules-20",
+   "type": "fill",
+   "q": "He ___ (try) to call you yesterday.",
+   "answer": [
+    "tried"
+   ],
+   "why": "Приголосна + *y* перед *-ed* стає *i*: *try → tried*."
+  },
+  {
+   "id": "spelling-rules-21",
+   "type": "fill",
+   "q": "Today is ___ (hot) than yesterday.",
+   "answer": [
+    "hotter"
+   ],
+   "why": "*hot* — коротке слово з однією голосною перед *t*, тому подвоюємо: *hotter*."
+  },
+  {
+   "id": "spelling-rules-22",
+   "type": "fill",
+   "q": "She is ___ (write) an email.",
+   "answer": [
+    "writing"
+   ],
+   "why": "Німе *-e* зникає перед *-ing*, а *t* не подвоюється: *write → writing*."
+  },
+  {
+   "id": "spelling-rules-23",
+   "type": "fill",
+   "q": "He drives very ___ (careful).",
+   "answer": [
+    "carefully"
+   ],
+   "why": "*careful* + *-ly* = *carefully* з двома *l*: одна від прикметника, друга від закінчення."
+  },
+  {
+   "id": "spelling-rules-24",
+   "type": "fill",
+   "q": "My brother ___ (go) to the gym every morning.",
+   "answer": [
+    "goes"
+   ],
+   "why": "Після *-o* дієслова додають *-es*: *go → goes* (так само *do → does*)."
+  },
+  {
+   "id": "spelling-rules-25",
+   "type": "fill",
+   "q": "She smiled ___ (happy).",
+   "answer": [
+    "happily"
+   ],
+   "why": "Приголосна + *y* перед *-ly* стає *i*: *happy → happily*."
+  },
+  {
+   "id": "spelling-rules-26",
+   "type": "fill",
+   "q": "They ___ (prefer) the first hotel, so we booked it.",
+   "answer": [
+    "preferred"
+   ],
+   "why": "У *prefer* наголос на останньому складі, тому *r* подвоюємо: *preferred*."
+  },
+  {
+   "id": "spelling-rules-27",
+   "type": "fill",
+   "q": "It ___ (happen) last night.",
+   "answer": [
+    "happened"
+   ],
+   "why": "У *happen* наголос на першому складі, тому *n* не подвоюємо: *happened*."
+  },
+  {
+   "id": "spelling-rules-28",
+   "type": "fill",
+   "q": "The dog is ___ (lie) on the floor.",
+   "answer": [
+    "lying"
+   ],
+   "why": "*-ie* перед *-ing* змінюється на *-y*: *lie → lying*."
+  },
+  {
+   "id": "spelling-rules-29",
+   "type": "fill",
+   "q": "This is the ___ (nice) café in town.",
+   "answer": [
+    "nicest"
+   ],
+   "why": "Після німого *-e* додаємо лише *-st*: *nice → nicest*."
+  },
+  {
+   "id": "spelling-rules-30",
+   "type": "fill",
+   "q": "I'm ___ (terrible) sorry.",
+   "answer": [
+    "terribly"
+   ],
+   "why": "У прикметниках на *-le* кінцеве *-e* зникає, і лишається *-ly*: *terrible → terribly*."
+  },
+  {
+   "id": "spelling-rules-31",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "sitting",
+    "next",
+    "to",
+    "me"
+   ],
+   "answer": [
+    "She is sitting next to me"
+   ],
+   "why": "*sit → sitting*: подвоєна *t* у короткому слові. Порядок: підмет + *is* + *-ing*.",
+   "hint": "Вона сидить поруч зі мною."
+  },
+  {
+   "id": "spelling-rules-32",
+   "type": "order",
+   "words": [
+    "We",
+    "stopped",
+    "at",
+    "a",
+    "petrol",
+    "station"
+   ],
+   "answer": [
+    "We stopped at a petrol station"
+   ],
+   "why": "*stop → stopped*: перед *-ed* подвоюємо *p*. Порядок: підмет + дієслово + обставина місця.",
+   "hint": "Ми зупинилися на заправці."
+  },
+  {
+   "id": "spelling-rules-33",
+   "type": "order",
+   "words": [
+    "My",
+    "room",
+    "is",
+    "bigger",
+    "than",
+    "yours"
+   ],
+   "answer": [
+    "My room is bigger than yours"
+   ],
+   "why": "*big → bigger*: подвоєна *g*; після порівняльної форми — *than*.",
+   "hint": "Моя кімната більша за твою."
+  }
+ ]
+}

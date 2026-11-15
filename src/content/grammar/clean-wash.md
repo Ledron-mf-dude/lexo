@@ -27,6 +27,12 @@ tags: [clean, wash, wash up, do the washing-up, brush, мити, прибира�
 - Американське **wash up** — помити руки й обличчя: *Go **wash up** before dinner.*
 - Нейтрально: *do / wash the dishes*.
 
+## Прання і слова поруч
+
+- Прати: *do the laundry* (у британській також *do the washing*); «мити посуд» у британській — *do the washing-up*.
+- **tidy (up)** — складати речі на місця: ***Tidy** your room* — прибери розкидане (не обов'язково мити чи пилососити).
+- Конкретні дії: *dust* — витирати пил, *vacuum* (британське також *hoover*) — пилососити, *mop* — мити підлогу шваброю, *wipe* — протирати, *sweep* — замітати.
+
 ## Як вибрати
 
 1. Миємо водою — тіло, посуд, машину, одяг — *wash*.
@@ -47,3 +53,4 @@ tags: [clean, wash, wash up, do the washing-up, brush, мити, прибира�
 - ✗ *Go and clean your hands with soap before lunch.* → ✓ *Go and **wash** your hands with soap before lunch.*
 - ✗ *She washes her teeth twice a day.* → ✓ *She **brushes** her teeth twice a day.*
 - ✗ *I need to clean my hair in the shower tonight.* → ✓ *I need to **wash** my hair in the shower tonight.*
+- ✗ *She washes the flat every Saturday: she dusts the shelves and vacuums the carpets.* → ✓ *She **cleans** the flat every Saturday: she dusts the shelves and vacuums the carpets.*

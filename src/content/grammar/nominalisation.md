@@ -46,6 +46,37 @@ tags: [nominalisation, decision, development, arrival, failure, growth, increase
 
 Номіналізована дія часто потребує «легкого» дієслова: ***make** a decision, **carry out** research, **take** action, **give** an explanation, **reach** an agreement, **come to** a conclusion, **have** an impact on, **pay** attention to*.
 
+## Іменники від прикметників
+
+Ознаку теж можна передати іменником — тоді зникає *be* + прикметник:
+
+- *The results **are important**.* → *the **importance** of the results*
+- *People **are** more **aware** of the risks.* → *growing **awareness** of the risks*
+- *The method **is reliable**.* → *the **reliability** of the method*
+- *It is **difficult** to find staff.* → *the **difficulty** of finding staff*
+
+Після таких іменників часто йде *of* + *-ing* або *in* + *-ing*: *the possibility **of winning**, difficulty **in finding** staff*.
+
+## Герундій чи іменник?
+
+`-ing`-форма теж називає дію, але якщо існує «справжній» іменник, у формальному тексті обирають його: *the **arrival** of the guests* (не *the arriving of the guests*), *the **closure** of the factory* (не *the closing of*… — хоча *the closing of* можливе, коли йдеться про сам процес). Коли іменника немає, вживають `the` + *-ing* + *of*: ***the building of** the bridge, **the reading of** the will, **the opening of** the new terminal*. Після `the …ing` додаток приєднують через **of**: не *the building the bridge*.
+
+## Артикль і число
+
+- Багато номіналізацій **нелічильні**: *research, progress, information, evidence, growth, development* (як процес) — без *a* і без множини: *carry out **research***, *make **progress***.
+- Лічильні називають окремий випадок: ***an** increase, **a** decision, **a** failure, two **arrivals***. Деякі мають обидва значення: ***development*** (розвиток) — ***a** new **development*** (нова подія чи житловий комплекс).
+- З *of*-фразою іменник зазвичай означений: ***the** arrival **of** the train, **the** introduction **of** the new law*.
+
+## Зв'язок між реченнями
+
+Номіналізація дає змогу підхопити попереднє речення одним словом і рухатися далі — так будують зв'язний текст:
+
+- *Prices rose by 10%. **This rise** led to protests.*
+- *The two firms agreed to merge. **The agreement** was signed in May.*
+- *Many species have disappeared. **Their disappearance** worries scientists.*
+
+Див. «Відсилання в тексті: the former, the latter, that of, do so».
+
 ## Коли не варто
 
 У розмові та простих текстах ланцюжки іменників звучать важко: ~~*The implementation of the improvement of the system…*~~ Краще *We improved the system.* Номіналізуйте там, де потрібен формальний стиль чи щільність, але не всі дієслова поспіль.
@@ -57,12 +88,17 @@ tags: [nominalisation, decision, development, arrival, failure, growth, increase
 3. Хто виконує дію — присвійна форма або *of*; над чим — *of*.
 4. Зміна кількості — *in*; потреба — *for*; вплив — *on*; розв'язання — *to*.
 5. Іменнику потрібне дієслово — беріть сталу пару: *make a decision, carry out research*.
+6. Є готовий іменник — беріть його, а не *the* + *-ing*: *the arrival*, не *the arriving*.
+7. *research, progress, evidence* — нелічильні: без *a* і без *-s*.
 
 ## Пастки перекладу
 
 - Українська канцелярська мова теж любить іменники («здійснення контролю»), але англійські пари інші: «провести дослідження» — *carry out / do research*, не *make research*.
 - «Зростання цін» — *a rise **in** prices*, не *a rise of prices*.
 - «Через запізнення поїзда» — *because of **the** late arrival of the train*.
+- «Дослідження показали» — *research **shows*** (нелічильне) або ***studies** show*; не *researches show*.
+- «Вплив на» — *impact / effect / influence **on***, а не *to*; «причина чогось» — *the reason **for***, а «причина (що спричинила)» — *the cause **of***.
+- «Досягти прогресу» — *make progress*, без артикля.
 
 ## Типові помилки
 
@@ -72,3 +108,7 @@ tags: [nominalisation, decision, development, arrival, failure, growth, increase
 - ✗ *There was a sharply rise in unemployment last year.* → ✓ *There was a **sharp** rise in unemployment last year.*
 - ✗ *Due to prices rose, sales fell.* → ✓ *Due to **the rise in** prices, sales fell.*
 - ✗ *The government's decide to raise taxes was unpopular.* → ✓ *The government's **decision** to raise taxes was unpopular.*
+- ✗ *Scientists have made a great progress in this field.* → ✓ *Scientists have made **great progress** in this field.*
+- ✗ *The building the new stadium took four years.* → ✓ *The building **of** the new stadium took four years.* / *The construction of the new stadium took four years.* / *Building the new stadium took four years.*
+- ✗ *There is no solution of this problem.* → ✓ *There is no solution **to** this problem.*
+- ✗ *We were surprised by the important of the discovery.* → ✓ *We were surprised by the **importance** of the discovery.*

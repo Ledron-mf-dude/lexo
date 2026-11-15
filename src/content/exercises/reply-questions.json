@@ -1,0 +1,399 @@
+{
+ "questions": [
+  {
+   "id": "reply-questions-1",
+   "type": "choice",
+   "q": "\"I've just bought a new car.\" — \"___ What kind?\"",
+   "options": [
+    "Did you?",
+    "Have you?",
+    "Do you?",
+    "Haven't you?"
+   ],
+   "answer": 1,
+   "why": "У реченні *I've* = *I have*, тож реакція з тим самим допоміжним і тим самим знаком: *Have you?* *Haven't you?* було б після заперечного речення."
+  },
+  {
+   "id": "reply-questions-2",
+   "type": "choice",
+   "q": "\"My parents live in Spain now.\" — \"___ How long have they been there?\"",
+   "options": [
+    "Are they?",
+    "Do you?",
+    "Do they?",
+    "Don't they?"
+   ],
+   "answer": 2,
+   "why": "Present Simple без допоміжного — *do*; *my parents → they*: *Do they?* *Are they?* було б після речення з *be*."
+  },
+  {
+   "id": "reply-questions-3",
+   "type": "choice",
+   "q": "\"I don't like chocolate.\" — \"___ I thought everyone did!\"",
+   "options": [
+    "Do you?",
+    "Don't you?",
+    "Aren't you?",
+    "Are you?"
+   ],
+   "answer": 1,
+   "why": "Знак у reply question той самий, що в почутому реченні: заперечне *I don't* → *Don't you?* Протилежний знак буває в question tag, а не тут."
+  },
+  {
+   "id": "reply-questions-4",
+   "type": "choice",
+   "q": "\"Sofiia passed her driving test yesterday.\" — \"___ That's great!\"",
+   "options": [
+    "Did she?",
+    "Has she?",
+    "Was she?",
+    "Didn't she?"
+   ],
+   "answer": 0,
+   "why": "Past Simple (*passed*) — допоміжне *did*; *Sofiia → she*: *Did she?*"
+  },
+  {
+   "id": "reply-questions-5",
+   "type": "choice",
+   "q": "\"There's a spider in the bath.\" — \"___ Get rid of it, please!\"",
+   "options": [
+    "Is it?",
+    "Does it?",
+    "Isn't there?",
+    "Is there?"
+   ],
+   "answer": 3,
+   "why": "У реченні з *there is* підметом реакції лишається *there*: *Is there?* Не *Is it?*"
+  },
+  {
+   "id": "reply-questions-6",
+   "type": "choice",
+   "q": "\"I can't come to your party on Saturday.\" — \"___ That's a pity.\"",
+   "options": [
+    "Can you?",
+    "Don't you?",
+    "Can't you?",
+    "Aren't you?"
+   ],
+   "answer": 2,
+   "why": "Заперечне речення з *can't* → заперечна реакція з тим самим модальним: *Can't you?*"
+  },
+  {
+   "id": "reply-questions-7",
+   "type": "choice",
+   "q": "\"She paid two thousand euros for that bag.\" — \"She paid ___?\"",
+   "options": [
+    "how many",
+    "what much",
+    "how much",
+    "which"
+   ],
+   "answer": 2,
+   "why": "Echo question: порядок слів розповідний, а на місці суми — *how much*. Про гроші не кажемо *how many*."
+  },
+  {
+   "id": "reply-questions-8",
+   "type": "choice",
+   "q": "\"I'm going to dye my hair green.\" — \"You're going to ___?\"",
+   "options": [
+    "what do",
+    "do what",
+    "what",
+    "doing what"
+   ],
+   "answer": 1,
+   "why": "Щоб перепитати про **дію**, замість дієслова з додатком ставимо *do what*: *You’re going to do what?* Після *going to* — початкова форма."
+  },
+  {
+   "id": "reply-questions-9",
+   "type": "choice",
+   "q": "\"He's sold his flat and bought a boat.\" — \"He's ___?\"",
+   "options": [
+    "what done",
+    "did what",
+    "do what",
+    "done what"
+   ],
+   "answer": 3,
+   "why": "*He's sold* — Present Perfect, тому *do* теж у третій формі: *He's done what?* Питальне слово стоїть у кінці, на місці невідомого."
+  },
+  {
+   "id": "reply-questions-10",
+   "type": "choice",
+   "q": "\"I saw Petro's wife at the airport.\" — \"You saw ___?\"",
+   "options": [
+    "who",
+    "what",
+    "which",
+    "how"
+   ],
+   "answer": 0,
+   "why": "Перепитуємо про людину — *who* на місці додатка, без зміни порядку слів: *You saw who?*"
+  },
+  {
+   "id": "reply-questions-11",
+   "type": "choice",
+   "q": "\"We're leaving at four in the morning.\" — \"___?\"",
+   "options": [
+    "When you are leaving",
+    "When are you leave",
+    "You're leaving when",
+    "You when are leaving"
+   ],
+   "answer": 2,
+   "why": "Echo question зберігає прямий порядок слів: *You’re leaving when?* Допоміжне не переходить на початок."
+  },
+  {
+   "id": "reply-questions-12",
+   "type": "choice",
+   "q": "\"I'd love to live by the sea.\" — \"___ I prefer the mountains.\"",
+   "options": [
+    "Do you?",
+    "Had you?",
+    "Did you?",
+    "Would you?"
+   ],
+   "answer": 3,
+   "why": "*I'd love* = *I would love*, тому *Would you?*"
+  },
+  {
+   "id": "reply-questions-13",
+   "type": "choice",
+   "q": "\"It was a fantastic concert.\" — \"Yes, ___! I loved every minute.\"",
+   "options": [
+    "was it",
+    "wasn't it",
+    "did it",
+    "it was not"
+   ],
+   "answer": 1,
+   "why": "Згода-вигук має **протилежний** знак: *Yes, wasn't it!* — «еге ж!». Той самий знак (*Was it?*) означав би подив, а мовець погоджується."
+  },
+  {
+   "id": "reply-questions-14",
+   "type": "choice",
+   "q": "\"Where are you going?\" — \"Where ___? To the dentist, unfortunately.\"",
+   "options": [
+    "am I going",
+    "I am going",
+    "are you going",
+    "do I go"
+   ],
+   "answer": 0,
+   "why": "Коли перепитуємо поставлене нам питання, порядок слів лишається питальним, а займенник міняється: *Where am I going?*"
+  },
+  {
+   "id": "reply-questions-15",
+   "type": "choice",
+   "q": "\"I'm leaving.\" — \"___?\" — \"With Halyna.\"",
+   "options": [
+    "Who",
+    "With",
+    "Who with",
+    "What for"
+   ],
+   "answer": 2,
+   "why": "Коротке уточнення з прийменником: *Who with?* — «з ким?». Прийменник стоїть після питального слова."
+  },
+  {
+   "id": "reply-questions-16",
+   "type": "choice",
+   "q": "Which reply shows polite interest in \"I work in a zoo\"?",
+   "options": [
+    "Don't you?",
+    "Do you? What do you do there?",
+    "Are you?",
+    "You do?  No."
+   ],
+   "answer": 1,
+   "why": "Ствердне речення в Present Simple → *Do you?*, а продовження (*What do you do there?*) підтримує розмову. *Don’t you?* — після заперечення; *Are you?* — після *be*."
+  },
+  {
+   "id": "reply-questions-17",
+   "type": "fill",
+   "q": "\"I'm thinking of changing my job.\" — \"___ you? Why?\"",
+   "answer": [
+    "Are"
+   ],
+   "why": "*I'm thinking* = *I am thinking* → *Are you?*"
+  },
+  {
+   "id": "reply-questions-18",
+   "type": "fill",
+   "q": "\"My brother speaks five languages.\" — \"___ he? That's amazing.\"",
+   "answer": [
+    "Does"
+   ],
+   "why": "Present Simple, *my brother → he*: *Does he?*"
+  },
+  {
+   "id": "reply-questions-19",
+   "type": "fill",
+   "q": "\"We didn't get any sleep last night.\" — \"___ you? Why not?\"",
+   "answer": [
+    "Didn't"
+   ],
+   "why": "Заперечне речення → заперечна реакція з тим самим допоміжним: *Didn't you?*"
+  },
+  {
+   "id": "reply-questions-20",
+   "type": "fill",
+   "q": "\"They've cancelled the flight.\" — \"___ they? What are we going to do now?\"",
+   "answer": [
+    "Have"
+   ],
+   "why": "*They've* = *They have*, тому реакція з тим самим допоміжним і тим самим знаком: *Have they?*"
+  },
+  {
+   "id": "reply-questions-21",
+   "type": "fill",
+   "q": "\"It won't be ready until Friday.\" — \"___ it? That's too late.\"",
+   "answer": [
+    "Won't"
+   ],
+   "why": "*won't* → *Won't it?*: знак той самий, що в реченні."
+  },
+  {
+   "id": "reply-questions-22",
+   "type": "fill",
+   "q": "\"She's moving to Iceland.\" — \"She's moving ___?\"",
+   "answer": [
+    "where"
+   ],
+   "why": "Echo question: питальне слово на місці несподіваної деталі — тут це місце, тому *where*."
+  },
+  {
+   "id": "reply-questions-23",
+   "type": "fill",
+   "q": "\"He ate fifteen pancakes.\" — \"He ate how ___?\"",
+   "answer": [
+    "many"
+   ],
+   "why": "*pancakes* — злічуваний іменник, тому *how many*."
+  },
+  {
+   "id": "reply-questions-24",
+   "type": "fill",
+   "q": "\"I gave your laptop to Roman.\" — \"You ___ what?\"",
+   "answer": [
+    "did"
+   ],
+   "why": "Перепитуємо про дію в Past Simple: *You did what?*"
+  },
+  {
+   "id": "reply-questions-25",
+   "type": "fill",
+   "q": "\"I was in hospital last week.\" — \"___ you? Are you all right now?\"",
+   "answer": [
+    "Were"
+   ],
+   "why": "У реченні *was*, а про співрозмовника — *you*, тому *Were you?*"
+  },
+  {
+   "id": "reply-questions-26",
+   "type": "fill",
+   "q": "\"Lina can't swim.\" — \"___ she? I thought everyone could.\"",
+   "answer": [
+    "Can't"
+   ],
+   "why": "Заперечне *can't* → заперечна реакція *Can't she?*: у reply question знак не міняється, на відміну від question tag."
+  },
+  {
+   "id": "reply-questions-27",
+   "type": "order",
+   "words": [
+    "You",
+    "paid",
+    "how",
+    "much",
+    "for",
+    "that",
+    "phone"
+   ],
+   "answer": [
+    "You paid how much for that phone"
+   ],
+   "why": "Echo question: прямий порядок слів, *how much* стоїть на місці суми."
+  },
+  {
+   "id": "reply-questions-28",
+   "type": "order",
+   "words": [
+    "You're",
+    "going",
+    "to",
+    "do",
+    "what"
+   ],
+   "answer": [
+    "You're going to do what"
+   ],
+   "why": "Перепитуємо про дію: *do what* після *going to*."
+  },
+  {
+   "id": "reply-questions-29",
+   "type": "order",
+   "words": [
+    "Did",
+    "she?",
+    "I",
+    "didn't",
+    "know",
+    "that"
+   ],
+   "answer": [
+    "Did she? I didn't know that"
+   ],
+   "why": "Reply question (*Did she?*) + коментар: так реагують на новину в Past Simple."
+  },
+  {
+   "id": "reply-questions-30",
+   "type": "order",
+   "words": [
+    "She",
+    "said",
+    "what",
+    "to",
+    "the",
+    "director"
+   ],
+   "answer": [
+    "She said what to the director"
+   ],
+   "why": "Питальне слово лишається на місці додатка: *She said what…?*"
+  },
+  {
+   "id": "reply-questions-31",
+   "type": "order",
+   "words": [
+    "Have",
+    "you?",
+    "What",
+    "was",
+    "it",
+    "like"
+   ],
+   "answer": [
+    "Have you? What was it like"
+   ],
+   "why": "Реакція на Present Perfect — *Have you?*, далі питання, що підтримує розмову."
+  },
+  {
+   "id": "reply-questions-32",
+   "type": "order",
+   "words": [
+    "Don't",
+    "you?",
+    "I",
+    "thought",
+    "you",
+    "loved",
+    "it"
+   ],
+   "answer": [
+    "Don't you? I thought you loved it"
+   ],
+   "why": "Заперечна реакція на заперечне речення: *Don't you?*"
+  }
+ ]
+}

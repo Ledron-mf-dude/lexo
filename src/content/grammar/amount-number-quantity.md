@@ -21,6 +21,8 @@ tags: [amount of, number of, quantity of, a number of, the number of, кільк
 
 *amount of people* у старанному мовленні вважають помилкою — для людей і речей, які рахують, потрібне *number of*.
 
+**The amount of** — одна величина, дієслово в однині: ***The amount of** sugar in cola **is** shocking.* Множина *amounts of* — про кілька порцій чи величин: *large **amounts of** data*. Синонім для нелічильних — **a great deal of**: *a great deal of time* (лише з нелічильними, не *a great deal of people*).
+
 ## Quantity of: і те, і те
 
 **a quantity of / quantities of** — з обома типами, частіше про товари, речовини, вимірювані партії: *a small **quantity of** salt, large **quantities of** apples*. Звучить діловіше за *amount* і *number*.
@@ -48,3 +50,5 @@ tags: [amount of, number of, quantity of, a number of, the number of, кільк
 - ✗ *The number of complaints have doubled.* → ✓ *The number of complaints **has** doubled.*
 - ✗ *A number of my friends lives abroad.* → ✓ *A number of my friends **live** abroad.*
 - ✗ *We spent a huge number of money on the repairs.* → ✓ *We spent a huge **amount** of money on the repairs.*
+- ✗ *We wasted a large number of time in traffic.* → ✓ *We wasted a large **amount** of time in traffic.*
+- ✗ *A great deal of people came to the party.* → ✓ *A large **number** of people came to the party.* / *A lot of people came to the party.*

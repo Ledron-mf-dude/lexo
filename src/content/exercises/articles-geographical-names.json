@@ -1,0 +1,475 @@
+{
+ "questions": [
+  {
+   "id": "articles-geographical-names-1",
+   "type": "choice",
+   "q": "My aunt has lived in ___ Netherlands for ten years.",
+   "options": [
+    "a",
+    "the",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 1,
+   "why": "Назви країн у множині завжди з *the*: *the Netherlands, the Philippines, the Bahamas*. Без артикля вживають лише «звичайні» назви в однині (*Poland, Spain*), а *Netherlands* — множина, тому варіант без артикля тут помилковий."
+  },
+  {
+   "id": "articles-geographical-names-2",
+   "type": "choice",
+   "q": "We spent our holiday in ___ Spain.",
+   "options": [
+    "the",
+    "a",
+    "an",
+    "(без артикля)"
+   ],
+   "answer": 3,
+   "why": "Більшість країн — без артикля: *Spain, Italy, Ukraine*. *The* потрібне лише тоді, коли в назві є *Republic, Kingdom, States* або вона в множині; у *Spain* нічого такого немає."
+  },
+  {
+   "id": "articles-geographical-names-3",
+   "type": "fill",
+   "q": "The ship crossed ___ Atlantic in six days.",
+   "answer": [
+    "the"
+   ],
+   "why": "Океани й моря — завжди з *the*: *the Atlantic (Ocean), the Pacific, the Black Sea*. Слово *Ocean* можна пропустити, але артикль лишається.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-4",
+   "type": "choice",
+   "q": "___ Danube flows through ten countries.",
+   "options": [
+    "The",
+    "A",
+    "(без артикля)",
+    "An"
+   ],
+   "answer": 0,
+   "why": "Назви річок — з *the*: *the Danube, the Dnipro, the Thames*. Без артикля річку не називають, навіть якщо слова *River* немає; *a* неможливе, бо Дунай один."
+  },
+  {
+   "id": "articles-geographical-names-5",
+   "type": "order",
+   "words": [
+    "The",
+    "Thames",
+    "flows",
+    "through",
+    "London"
+   ],
+   "answer": [
+    "The Thames flows through London"
+   ],
+   "why": "Річка — з *the* (*the Thames*), місто — без артикля (*London*). Тому єдиний артикль у реченні стоїть перед назвою річки."
+  },
+  {
+   "id": "articles-geographical-names-6",
+   "type": "choice",
+   "q": "Which is higher: ___ Mount Everest or K2?",
+   "options": [
+    "the",
+    "a",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 2,
+   "why": "Окрема гора — без артикля, зокрема зі словом *Mount*: *Mount Everest, Mount Fuji, Kilimanjaro*. *The* мають лише гірські хребти (*the Himalayas*), тож *the Mount Everest* — помилка."
+  },
+  {
+   "id": "articles-geographical-names-7",
+   "type": "fill",
+   "q": "Have you ever been to ___ Asia?",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Континенти — без артикля: *Asia, Europe, Africa, South America*. *The Asia* не кажуть.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-8",
+   "type": "choice",
+   "q": "They went hiking in ___ Carpathians last August.",
+   "options": [
+    "(без артикля)",
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": 3,
+   "why": "Гірські хребти — це група гір, назва в множині, тому *the*: *the Carpathians, the Alps, the Andes*. Без артикля називають лише одну гору: *Hoverla, Mount Everest*."
+  },
+  {
+   "id": "articles-geographical-names-9",
+   "type": "choice",
+   "q": "Our hotel was two minutes from ___ Trafalgar Square.",
+   "options": [
+    "(без артикля)",
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": 0,
+   "why": "Вулиці, площі й парки з власною назвою — без артикля: *Trafalgar Square, Oxford Street, Hyde Park*. *The* тут зайве, хоча українською хочеться сказати «від тієї площі»."
+  },
+  {
+   "id": "articles-geographical-names-10",
+   "type": "fill",
+   "q": "She comes from ___ United Kingdom.",
+   "answer": [
+    "the"
+   ],
+   "why": "Якщо в назві країни є загальне слово *Kingdom, Republic, States, Union*, вона з *the*: *the United Kingdom, the Czech Republic, the United States*. Порівняйте: *Great Britain* — без артикля.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-11",
+   "type": "order",
+   "words": [
+    "We",
+    "flew",
+    "over",
+    "the",
+    "Alps",
+    "to",
+    "Italy"
+   ],
+   "answer": [
+    "We flew over the Alps to Italy",
+    "We flew to Italy over the Alps"
+   ],
+   "why": "Гірський хребет — з *the* (*the Alps*), країна — без артикля (*Italy*). Обставини можна поміняти місцями: *We flew to Italy over the Alps* теж правильно."
+  },
+  {
+   "id": "articles-geographical-names-12",
+   "type": "choice",
+   "q": "She studied law at ___.",
+   "options": [
+    "the Cambridge University",
+    "University of Cambridge",
+    "Cambridge University",
+    "the University Cambridge"
+   ],
+   "answer": 2,
+   "why": "Є дві моделі: «назва + *University*» без артикля (*Cambridge University*) або «*the University of* + назва» (*the University of Cambridge*). *The Cambridge University* змішує їх, а *University of Cambridge* бракує *the*, обов'язкового в назвах з *of*."
+  },
+  {
+   "id": "articles-geographical-names-13",
+   "type": "choice",
+   "q": "We had dinner with ___ last night — the whole family came.",
+   "options": [
+    "Johnsons",
+    "the Johnsons",
+    "a Johnsons",
+    "the Johnson"
+   ],
+   "answer": 1,
+   "why": "*The* + прізвище в множині означає всю родину: *the Johnsons* — «Джонсони». Без артикля (*Johnsons*) так не кажуть, а *the Johnson* — однина, це не родина."
+  },
+  {
+   "id": "articles-geographical-names-14",
+   "type": "fill",
+   "q": "We walked along ___ Oxford Street and did some shopping.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Назви вулиць — без артикля: *Oxford Street, Fifth Avenue, Khreshchatyk*. Артикль не потрібен, хоч ідеться про цілком конкретну вулицю.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-15",
+   "type": "choice",
+   "q": "___ Lake Baikal is the deepest lake in the world.",
+   "options": [
+    "The",
+    "A",
+    "An",
+    "(без артикля)"
+   ],
+   "answer": 3,
+   "why": "Окреме озеро зі словом *Lake* — без артикля: *Lake Baikal, Lake Geneva, Lake Ontario*. *The* мають моря, річки й групи озер (*the Great Lakes*), але не одне озеро."
+  },
+  {
+   "id": "articles-geographical-names-16",
+   "type": "choice",
+   "q": "Egypt is in ___ north of Africa.",
+   "options": [
+    "the",
+    "a",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 0,
+   "why": "*North, south, east, west* як іменник із *of* — з *the*: *the north of Africa, the south of France*. Без артикля було б із прикметником: *North Africa, northern Africa*."
+  },
+  {
+   "id": "articles-geographical-names-17",
+   "type": "order",
+   "words": [
+    "My",
+    "cousin",
+    "works",
+    "in",
+    "the",
+    "Czech",
+    "Republic"
+   ],
+   "answer": [
+    "My cousin works in the Czech Republic"
+   ],
+   "why": "У назві країни є слово *Republic*, тому *the*: *the Czech Republic*. Так само *the United Kingdom, the United States*."
+  },
+  {
+   "id": "articles-geographical-names-18",
+   "type": "fill",
+   "q": "___ Canary Islands belong to Spain.",
+   "answer": [
+    "the"
+   ],
+   "why": "Групи островів — у множині й з *the*: *the Canary Islands (the Canaries), the Maldives, the Bahamas*. Один острів — без артикля: *Tenerife, Crete*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-19",
+   "type": "choice",
+   "q": "They moved to ___ northern France two years ago.",
+   "options": [
+    "the",
+    "(без артикля)",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "why": "Прикметник (*northern, southern, central*) перед назвою країни чи міста не додає артикля: *northern France, central London*. *The* з'являється лише в моделі з *of*: *the north of France*."
+  },
+  {
+   "id": "articles-geographical-names-20",
+   "type": "choice",
+   "q": "For their anniversary they stayed at ___ Ritz in Paris.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "(без артикля)"
+   ],
+   "answer": 2,
+   "why": "Назви готелів — з *the*: *the Ritz, the Hilton, the Grand Hotel*. Так само театри й музеї. Без артикля *Ritz* звучало б як ім'я людини чи назва міста."
+  },
+  {
+   "id": "articles-geographical-names-21",
+   "type": "fill",
+   "q": "Few plants can grow in ___ Sahara.",
+   "answer": [
+    "the"
+   ],
+   "why": "Пустелі — з *the*: *the Sahara, the Gobi, the Kalahari*. Слово *Desert* можна пропустити, артикль — ні.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-22",
+   "type": "choice",
+   "q": "___ Dutch are among the tallest people in the world.",
+   "options": [
+    "A",
+    "(без артикля)",
+    "An",
+    "The"
+   ],
+   "answer": 3,
+   "why": "*The* + прикметник національності на *-sh, -ch, -ese* називає весь народ: *the Dutch, the French, the Japanese*; дієслово в множині (*are*). Без *the* слово *Dutch* — прикметник або назва мови, і підметом «нідерландці» бути не може."
+  },
+  {
+   "id": "articles-geographical-names-23",
+   "type": "order",
+   "words": [
+    "The",
+    "British",
+    "Museum",
+    "is",
+    "near",
+    "Russell",
+    "Square"
+   ],
+   "answer": [
+    "The British Museum is near Russell Square"
+   ],
+   "why": "Музеї — з *the* (*the British Museum*), площі — без артикля (*Russell Square*)."
+  },
+  {
+   "id": "articles-geographical-names-24",
+   "type": "fill",
+   "q": "My train leaves from ___ Victoria Station at 9.40.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Вокзали й аеропорти з власною назвою — без артикля: *Victoria Station, Heathrow Airport*. Це та сама група, що й вулиці, площі та парки.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-25",
+   "type": "choice",
+   "q": "I'd like to visit ___ Tower of London.",
+   "options": [
+    "the",
+    "(без артикля)",
+    "a",
+    "an"
+   ],
+   "answer": 0,
+   "why": "Назви з *of* — завжди з *the*: *the Tower of London, the Bank of England, the Statue of Liberty*. Без артикля можлива лише назва без *of*: *Tower Bridge*."
+  },
+  {
+   "id": "articles-geographical-names-26",
+   "type": "choice",
+   "q": "Kyiv is the capital of ___ Ukraine.",
+   "options": [
+    "the",
+    "(без артикля)",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "why": "*Ukraine* — звичайна назва країни в однині, тому без артикля. Форма *the Ukraine* застаріла й сьогодні вважається помилкою."
+  },
+  {
+   "id": "articles-geographical-names-27",
+   "type": "fill",
+   "q": "He got a place at ___ University of Edinburgh.",
+   "answer": [
+    "the"
+   ],
+   "why": "Університет із *of* у назві — з *the*: *the University of Edinburgh*. Без артикля була б інша модель: *Edinburgh University*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-28",
+   "type": "order",
+   "words": [
+    "They",
+    "sailed",
+    "across",
+    "the",
+    "Pacific",
+    "Ocean"
+   ],
+   "answer": [
+    "They sailed across the Pacific Ocean"
+   ],
+   "why": "Океани — з *the*: *the Pacific Ocean*. *Across* — «через, упоперек» водного простору."
+  },
+  {
+   "id": "articles-geographical-names-29",
+   "type": "choice",
+   "q": "The plane landed at ___ Heathrow Airport at noon.",
+   "options": [
+    "the",
+    "a",
+    "(без артикля)",
+    "an"
+   ],
+   "answer": 2,
+   "why": "Аеропорти з власною назвою — без артикля: *Heathrow Airport, Boryspil Airport*. *The* було б зі словом без назви: *at the airport*."
+  },
+  {
+   "id": "articles-geographical-names-30",
+   "type": "choice",
+   "q": "Яке речення правильне?",
+   "options": [
+    "The Sahara is in the North Africa.",
+    "Sahara is in North Africa.",
+    "The Sahara is in North Africa.",
+    "Sahara is in the North Africa."
+   ],
+   "answer": 2,
+   "why": "Пустеля — з *the* (*the Sahara*), а регіон «прикметник + континент» — без артикля (*North Africa, Central Asia*). В інших варіантах або бракує *the* перед *Sahara*, або воно зайве перед *North Africa*."
+  },
+  {
+   "id": "articles-geographical-names-31",
+   "type": "fill",
+   "q": "Have you met ___ Doctor Evans, our new neighbour?",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Ім'я з титулом чи посадою — без артикля: *Doctor Evans, Mr Brown, President Lincoln*. *The* потрібне, коли імені немає: *the doctor, the president*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-32",
+   "type": "choice",
+   "q": "He reads ___ on the train every morning.",
+   "options": [
+    "Guardian",
+    "a Guardian",
+    "the Guardians",
+    "The Guardian"
+   ],
+   "answer": 3,
+   "why": "Назви газет — з *the*, яке часто є частиною назви: *The Guardian, The Times*. Без артикля чи в множині цю газету не називають."
+  },
+  {
+   "id": "articles-geographical-names-33",
+   "type": "fill",
+   "q": "Huge ships use ___ Suez Canal to get from Europe to Asia.",
+   "answer": [
+    "the"
+   ],
+   "why": "Канали й протоки — з *the*, як річки та моря: *the Suez Canal, the Panama Canal, the English Channel*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-34",
+   "type": "order",
+   "words": [
+    "The",
+    "Browns",
+    "live",
+    "in",
+    "northern",
+    "Scotland"
+   ],
+   "answer": [
+    "The Browns live in northern Scotland"
+   ],
+   "why": "Родина — *the* + прізвище в множині (*the Browns*). *Northern Scotland* — прикметник + назва, без артикля."
+  },
+  {
+   "id": "articles-geographical-names-35",
+   "type": "fill",
+   "q": "Do you speak ___ German?",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Мови — без артикля: *speak German, learn English*. *The German language* — з *the* лише тоді, коли є слово *language*; а *the Germans* — це народ.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-geographical-names-36",
+   "type": "order",
+   "words": [
+    "Is",
+    "Lake",
+    "Como",
+    "in",
+    "the",
+    "north",
+    "of",
+    "Italy"
+   ],
+   "answer": [
+    "Is Lake Como in the north of Italy?"
+   ],
+   "why": "Одне озеро — без артикля (*Lake Como*), а частина країни з *of* — з *the* (*the north of Italy*). У питанні *is* стоїть перед підметом."
+  }
+ ]
+}

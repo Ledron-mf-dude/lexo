@@ -35,6 +35,18 @@ tags: [tenses, all tenses, present, past, future, simple, continuous, perfect, p
 1. **Коли?** Зараз → Present, раніше → Past, потім → Future.
 2. **Який аспект?** Просто факт → Simple; процес → Continuous; результат/зв'язок → Perfect; тривалість і результат → Perfect Continuous.
 
+## Питання й заперечення: яке допоміжне дієслово
+
+| Часи | Допоміжне | Питання | Заперечення | Основне дієслово |
+| --- | --- | --- | --- | --- |
+| Present Simple | **do / does** | **Does** she work? | She **doesn't** work. | початкова форма |
+| Past Simple | **did** | **Did** she work? | She **didn't** work. | початкова форма |
+| усі Continuous | **be** (am / is / are, was / were, will be) | **Is** she working? | She **wasn't** working. | -ing |
+| усі Perfect | **have / has / had** | **Has** she finished? | She **hadn't** finished. | третя форма |
+| Future | **will** | **Will** she come? | She **won't** come. | початкова форма |
+
+Допоміжне дієслово бере на себе час і особу, тому основне після `does / did` уже не змінюється: *Does she **work**?* (не *works*), *Did he **go**?* (не *went*). Дієслово `be` у Present і Past Simple обходиться без `do`: *Is she here? — She wasn't there.*
+
 ## Пасив у всіх часах
 
 Кожен час має й пасивну форму: **be** у потрібному часі + **V3**: *is built, was built, has been built, will be built, is being built…* Таблиця — у статті «Passive Voice (пасивний стан)».
@@ -81,5 +93,8 @@ tags: [tenses, all tenses, present, past, future, simple, continuous, perfect, p
 - ✗ *She is knowing him.* → ✓ *She **knows** him.*
 - ✗ *I have been knowing her for years.* → ✓ *I **have known** her for years.*
 - ✗ *By next year I will have finish my degree.* → ✓ *By next year I **will have finished** my degree.*
+- ✗ *Does she working today?* → ✓ ***Is** she working today?*
+- ✗ *She didn't finished the report.* → ✓ *She didn't **finish** the report.*
+- ✗ *They have went home.* → ✓ *They have **gone** home.*
 
-Докладні статті: «Present Simple і Present Continuous», «Present Perfect», «Минулі часи», «Майбутнє», «Future Continuous, Future Perfect і Future Perfect Continuous».
+Докладні статті: «Present Simple: форми і вживання», «Present Continuous: форми і вживання», «Present Simple і Present Continuous», «Present Perfect», «Past Simple: форми, was/were і неправильні дієслова», «Past Continuous: форми і вживання», «Минулі часи», «Be going to: плани і прогнози», «Майбутнє», «Future Continuous, Future Perfect і Future Perfect Continuous».

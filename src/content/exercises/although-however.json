@@ -113,7 +113,8 @@
     "Though",
     "Even though"
    ],
-   "why": "Дві частини одного речення — *Although* (також *Though*, *Even though*)."
+   "why": "Дві частини одного речення, після слова — підмет і дієслово: *Although* (також *Though*, *Even though*). *However* тут не підходить: воно не з'єднує частини одного речення.",
+   "hint": "(хоча)"
   },
   {
    "id": "although-however-10",
@@ -122,9 +123,11 @@
    "answer": [
     "However",
     "Nevertheless",
+    "Nonetheless",
     "Still"
    ],
-   "why": "Окреме речення з протиставленням — *However,* (також *Nevertheless,*, *Still,*)."
+   "why": "Окреме речення з протиставленням, перед комою — *However,* (також *Nevertheless,*, *Nonetheless,*, *Still,*). *Although* після крапки з комою не ставлять.",
+   "hint": "(однак)"
   },
   {
    "id": "although-however-11",
@@ -155,6 +158,107 @@
     "We were served quickly although the shop was busy"
    ],
    "why": "*Although* + речення може стояти першим (з комою) або другим."
+  },
+  {
+   "id": "although-however-13",
+   "type": "choice",
+   "q": "___ the bad weather, the festival went ahead as planned.",
+   "options": [
+    "Although",
+    "Despite",
+    "However",
+    "Even though"
+   ],
+   "answer": 1,
+   "why": "Далі стоїть іменник (*the bad weather*), а не речення, тому *Despite*. *Although* і *Even though* потребують підмета й дієслова (*Although the weather was bad*); *However* не приєднує іменник."
+  },
+  {
+   "id": "although-however-14",
+   "type": "choice",
+   "q": "She speaks Spanish fluently ___ she has never lived in Spain.",
+   "options": [
+    "however",
+    "despite",
+    "even though",
+    "in spite of"
+   ],
+   "answer": 2,
+   "why": "Дві частини одного речення, далі — підмет і дієслово: *even though* (сильніше за *although*). *however* не з'єднує частини без крапки чи крапки з комою; *despite* і *in spite of* стоять перед іменником або *-ing*."
+  },
+  {
+   "id": "although-however-15",
+   "type": "choice",
+   "q": "Which sentence is punctuated correctly?",
+   "options": [
+    "The café is tiny however, the coffee is great.",
+    "The café is tiny, however the coffee is great.",
+    "The café is tiny however the coffee is great.",
+    "The café is tiny. However, the coffee is great."
+   ],
+   "answer": 3,
+   "why": "*However* починає окреме речення й відокремлюється комою. Після коми чи без розділового знака воно не може з'єднати два речення — потрібна крапка або крапка з комою перед ним."
+  },
+  {
+   "id": "although-however-16",
+   "type": "fill",
+   "q": "The restaurant looks expensive. It's actually quite cheap, ___.",
+   "answer": [
+    "though",
+    "however"
+   ],
+   "why": "У кінці окремого речення після коми — розмовне *though* або формальніше *however*. *although* у кінці речення не ставиться.",
+   "hint": "(проте)"
+  },
+  {
+   "id": "although-however-17",
+   "type": "fill",
+   "q": "___ hard I study, I always forget the irregular verbs.",
+   "answer": [
+    "However",
+    "No matter how"
+   ],
+   "why": "«Хоч як» + прислівник — *However hard* (або *No matter how hard*), без коми після *however*. *Although hard* не кажуть: було б *Although I study hard*."
+  },
+  {
+   "id": "although-however-18",
+   "type": "order",
+   "words": [
+    "However",
+    "tired",
+    "he",
+    "is",
+    "he",
+    "always",
+    "walks",
+    "the",
+    "dog"
+   ],
+   "answer": [
+    "However tired he is, he always walks the dog",
+    "He always walks the dog however tired he is"
+   ],
+   "why": "«Хоч який утомлений» — *however* + прикметник + підмет + дієслово: *however tired he is*. Ця частина може стояти першою (з комою) або другою."
+  },
+  {
+   "id": "although-however-19",
+   "type": "order",
+   "words": [
+    "We",
+    "went",
+    "to",
+    "the",
+    "beach",
+    "even",
+    "though",
+    "it",
+    "was",
+    "cold"
+   ],
+   "answer": [
+    "We went to the beach even though it was cold",
+    "Even though it was cold, we went to the beach"
+   ],
+   "why": "*even though* + підмет + дієслово з'єднує дві частини одного речення; ця частина може стояти першою (з комою) або другою."
   }
  ]
 }

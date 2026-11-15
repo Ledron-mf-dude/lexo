@@ -11,7 +11,7 @@ tags: [also, too, as well, either, me too, me neither, теж, також, та�
 ## Also: у середині речення
 
 - Перед смисловим дієсловом: *She **also** speaks French.*
-- Після *be* і допоміжного: *He is **also** a doctor.* / *I have **also** been to Rome.*
+- Після *be*, допоміжного й модального: *He is **also** a doctor.* / *I have **also** been to Rome.* / *She can **also** drive.*
 - На початку речення як зв'язка, з комою: ***Also**, the hotel had no Wi-Fi.*
 
 ## Too і as well: у кінці
@@ -20,12 +20,14 @@ tags: [also, too, as well, either, me too, me neither, теж, також, та�
 - *As well* частіше в британській і в розмові.
 - Коротка відповідь: *"I'm hungry." — "Me **too**."*
 
+Не плутайте з **as well as** — «а також, крім»; стоїть перед іменником чи *-ing*, а не в кінці: *She speaks French **as well as** German.*
+
 ## Either: у запереченні
 
 У заперечному реченні замість *too / also* — **either** у кінці:
 
 - *I don't like coffee, and my sister doesn't like it **either**.*
-- *"I can't swim." — "I can't **either**." / "Me **neither**."*
+- *"I can't swim." — "I can't **either**." / "Me **neither**."* (*Me either* — розмовне AmE.)
 
 ~~*I don't like it too*~~ — помилка. Див. також «Question tags, so am I, neither do I».
 
@@ -48,3 +50,5 @@ tags: [also, too, as well, either, me too, me neither, теж, також, та�
 - ✗ *She speaks also German and Polish.* → ✓ *She **also** speaks German and Polish.*
 - ✗ *He can't drive, and his wife can't drive too.* → ✓ *He can't drive, and his wife can't drive **either**.*
 - ✗ *I as well have a brother who lives in Canada.* → ✓ *I **also** have a brother who lives in Canada.* / *I have a brother who lives in Canada **as well**.*
+- ✗ *We have been also to Prague and Vienna.* → ✓ *We have **also** been to Prague and Vienna.*
+- ✗ *My sister can't cook, and I can't neither.* → ✓ *My sister can't cook, and I can't **either**.* / *My sister can't cook, and **neither can I**.*

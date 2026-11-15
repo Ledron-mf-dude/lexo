@@ -6,12 +6,12 @@
    "q": "___ he had no experience, he did surprisingly well.",
    "options": [
     "Given that",
-    "Given",
+    "Because of",
     "Despite",
     "In spite"
    ],
    "answer": 0,
-   "why": "Причина + речення — *Given that*. *Given* без *that* — перед іменником; *Despite* і *In spite (of)* — перед іменником і означають протиставлення."
+   "why": "Причина + речення — *Given that* («зважаючи на те, що»). *Because of*, *Despite* і *In spite (of)* стоять лише перед іменником або *-ing*, а тут далі речення *he had no experience*; до того ж *In spite* без *of* неповне."
   },
   {
    "id": "linking-advanced-2",
@@ -136,12 +136,12 @@
    "q": "___ you're here, could you help me move this table?",
    "options": [
     "Seeing as",
-    "Seeing",
+    "Seeing to",
     "As far as",
     "Insofar"
    ],
    "answer": 0,
-   "why": "Розмовне «оскільки» — *Seeing as*. *Seeing you're here* — неповне; *As far as* — «наскільки»; *Insofar* без *as* — неграматично."
+   "why": "Розмовне «оскільки» — *Seeing as* (також *seeing that*). *Seeing to* — це «подбати про щось», далі не може йти речення; *As far as* — «наскільки»; *Insofar* без *as* — неграматично."
   },
   {
    "id": "linking-advanced-12",
@@ -164,7 +164,7 @@
     "As far as",
     "Insofar as"
    ],
-   "why": "*As far as … is concerned* — що стосується."
+   "why": "*As far as* X *is concerned* — «що стосується X»: рамка з обов'язковим *is concerned*. Формальне *Insofar as* тут теж можливе."
   },
   {
    "id": "linking-advanced-14",
@@ -172,9 +172,10 @@
    "q": "She agreed to help, ___ reluctantly.",
    "answer": [
     "albeit",
-    "although"
+    "although",
+    "though"
    ],
-   "why": "«Хоча й» перед прислівником — *albeit reluctantly*."
+   "why": "«Хоча й» перед прислівником — *albeit reluctantly*: після *albeit* стоїть не речення, а прислівник, прикметник чи іменна група. Менш книжно — *although / though reluctantly*."
   },
   {
    "id": "linking-advanced-15",
@@ -184,7 +185,7 @@
     "as",
     "so"
    ],
-   "why": "*as long as* — за умови, що (рідше *so long as*)."
+   "why": "*as long as* — «за умови, що»; після нього теперішній час про майбутнє (*you help*, не *will help*). Рідше — *so long as*."
   },
   {
    "id": "linking-advanced-16",
@@ -193,7 +194,7 @@
    "answer": [
     "that"
    ],
-   "why": "*in order that* + речення з *could*."
+   "why": "*in order that* + речення з *can / could / may* — формальна мета («для того, щоб»). Перед інфінітивом було б *in order to*, але тут є підмет *everyone*."
   },
   {
    "id": "linking-advanced-17",
@@ -215,7 +216,7 @@
     "Assuming the train is on time we will arrive at six",
     "Assuming the train is on time, we will arrive at six"
    ],
-   "why": "*Assuming* + речення — «припустімо, що»."
+   "why": "*Assuming (that)* + речення — «припустімо, що»: умова, яку мовець вважає ймовірною. У підрядному — теперішній час (*is*), у головному — *will*."
   },
   {
    "id": "linking-advanced-18",
@@ -235,7 +236,147 @@
    "answer": [
     "I left early so as not to miss the train"
    ],
-   "why": "Мета із запереченням — *so as not to*."
+   "why": "Мета із запереченням — *so as not to* + дієслово: *not* стоїть перед *to*. Варіант *so as to not* у старанному стилі вважають помилкою."
+  },
+  {
+   "id": "linking-advanced-19",
+   "type": "choice",
+   "q": "They bought the old factory with a view to ___ it into flats.",
+   "options": [
+    "convert",
+    "converting",
+    "be converted",
+    "have converted"
+   ],
+   "answer": 1,
+   "why": "*with a view to* + *-ing* — «з наміром»: *to* тут прийменник, тому після нього герундій *converting*. *convert*, *be converted* і *have converted* були б можливі лише після *to* як частки інфінітива."
+  },
+  {
+   "id": "linking-advanced-20",
+   "type": "choice",
+   "q": "___ your advice, I would have made a terrible mistake.",
+   "options": [
+    "Unless",
+    "Regardless",
+    "But for",
+    "Provided"
+   ],
+   "answer": 2,
+   "why": "«Якби не» + іменник — *But for your advice* (= *If it hadn't been for…*), далі *would have*. *Unless* і *Provided* потребують речення з дієсловом; *Regardless* без *of* перед іменником не стоїть і означає «незалежно від»."
+  },
+  {
+   "id": "linking-advanced-21",
+   "type": "choice",
+   "q": "She was refused entry ___ she had no valid ticket.",
+   "options": [
+    "on the grounds of",
+    "in view of",
+    "in light of",
+    "on the grounds that"
+   ],
+   "answer": 3,
+   "why": "Далі йде речення (*she had no valid ticket*), тож потрібне *on the grounds that* — «на тій підставі, що». *on the grounds of*, *in view of* та *in light of* стоять лише перед іменником."
+  },
+  {
+   "id": "linking-advanced-22",
+   "type": "fill",
+   "q": "The rules apply to everyone, regardless ___ how long they have worked here.",
+   "answer": [
+    "of"
+   ],
+   "why": "*regardless of* — «незалежно від»; *of* обов'язкове і перед іменником, і перед питальним словом (*how long…*)."
+  },
+  {
+   "id": "linking-advanced-23",
+   "type": "fill",
+   "q": "Strange ___ it may seem, I enjoy doing the ironing.",
+   "answer": [
+    "as",
+    "though"
+   ],
+   "why": "Прикметник + *as / though* + підмет + дієслово — емфатична поступка: *Strange as it may seem* = *Although it may seem strange*."
+  },
+  {
+   "id": "linking-advanced-24",
+   "type": "fill",
+   "q": "In view ___ the bad weather, the concert has been moved indoors.",
+   "answer": [
+    "of"
+   ],
+   "why": "*in view of* + іменник — «зважаючи на». Перед реченням ужили б *given that* або *in view of the fact that*."
+  },
+  {
+   "id": "linking-advanced-25",
+   "type": "fill",
+   "q": "You can stay here on ___ that you keep the place tidy.",
+   "answer": [
+    "condition"
+   ],
+   "why": "*on condition that* — «за умови, що»; після нього теперішній час про майбутнє: *you keep*, не *will keep*."
+  },
+  {
+   "id": "linking-advanced-26",
+   "type": "order",
+   "words": [
+    "Much",
+    "as",
+    "I",
+    "enjoyed",
+    "the",
+    "film",
+    "it",
+    "was",
+    "too",
+    "long"
+   ],
+   "answer": [
+    "Much as I enjoyed the film it was too long",
+    "Much as I enjoyed the film, it was too long",
+    "It was too long much as I enjoyed the film"
+   ],
+   "why": "*Much as* + речення — «хоч як (сильно)»: поступка з дієсловами почуттів (*like, enjoy, admire*). Підрядне зазвичай стоїть першим і відокремлюється комою.",
+   "hint": "Хоч як мені сподобався фільм, він був задовгий."
+  },
+  {
+   "id": "linking-advanced-27",
+   "type": "order",
+   "words": [
+    "Given",
+    "the",
+    "circumstances",
+    "she",
+    "did",
+    "very",
+    "well"
+   ],
+   "answer": [
+    "Given the circumstances she did very well",
+    "Given the circumstances, she did very well",
+    "She did very well given the circumstances"
+   ],
+   "why": "*Given* + іменник — «зважаючи на». Перед реченням потрібне *given that*.",
+   "hint": "Зважаючи на обставини, вона впоралася дуже добре."
+  },
+  {
+   "id": "linking-advanced-28",
+   "type": "order",
+   "words": [
+    "The",
+    "two",
+    "jobs",
+    "are",
+    "similar",
+    "in",
+    "that",
+    "both",
+    "involve",
+    "travel"
+   ],
+   "answer": [
+    "The two jobs are similar in that both involve travel"
+   ],
+   "why": "*in that* + речення уточнює, у чому саме твердження правдиве: «схожі тим, що…». Воно стоїть після головного речення, без коми.",
+   "hint": "Ці дві роботи схожі тим, що обидві пов'язані з поїздками."
   }
  ]
 }

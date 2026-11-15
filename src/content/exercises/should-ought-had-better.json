@@ -1,0 +1,429 @@
+{
+ "questions": [
+  {
+   "id": "should-ought-had-better-1",
+   "type": "choice",
+   "q": "You look exhausted. You ___ take a few days off.",
+   "options": [
+    "should",
+    "should to",
+    "shoulds",
+    "ought"
+   ],
+   "answer": 0,
+   "why": "Порада — *should* + дієслово без *to*: *You should take a few days off.* *should to* — зайве *to*; *shoulds* — модальне не має *-s*; після *ought* потрібне *to*."
+  },
+  {
+   "id": "should-ought-had-better-2",
+   "type": "choice",
+   "q": "You ___ to tell your parents where you are going.",
+   "options": [
+    "should",
+    "ought",
+    "had better",
+    "must"
+   ],
+   "answer": 1,
+   "why": "Після пропуску стоїть *to*, а з *to* вживається лише *ought*: *You ought to tell your parents.* Після *should, had better, must* частки *to* немає."
+  },
+  {
+   "id": "should-ought-had-better-3",
+   "type": "choice",
+   "q": "It's starting to rain. We'd better ___ the washing in.",
+   "options": [
+    "to bring",
+    "bringing",
+    "bring",
+    "brought"
+   ],
+   "answer": 2,
+   "why": "Після *had better* — початкова форма без *to*: *We'd better bring the washing in.*"
+  },
+  {
+   "id": "should-ought-had-better-4",
+   "type": "choice",
+   "q": "You ___ touch that dog. It doesn't look friendly.",
+   "options": [
+    "'d not better",
+    "hadn't better to",
+    "'d better don't",
+    "'d better not"
+   ],
+   "answer": 3,
+   "why": "Заперечення — *had better not* + дієслово: *You'd better not touch that dog.* *not* стоїть після *better*, а *don't* тут не потрібне."
+  },
+  {
+   "id": "should-ought-had-better-5",
+   "type": "choice",
+   "q": "___ I bring anything to the party?",
+   "options": [
+    "Should",
+    "Do",
+    "Ought",
+    "Had better"
+   ],
+   "answer": 0,
+   "why": "Просимо поради: *Should I bring anything?* *Do I bring…?* про пораду не питає; після *Ought* потрібне *to* (*Ought I to…?*); з *had better* питань так не ставлять.",
+   "hint": "Мені щось принести?"
+  },
+  {
+   "id": "should-ought-had-better-6",
+   "type": "choice",
+   "q": "I don't think you ___ lend him any more money.",
+   "options": [
+    "shouldn't",
+    "should",
+    "should to",
+    "ought"
+   ],
+   "answer": 1,
+   "why": "Заперечення вже є в *I don't think*, тому далі ствердне *should*: *I don't think you should lend him money.* *shouldn't* дало б подвійне заперечення; *ought* потребує *to*."
+  },
+  {
+   "id": "should-ought-had-better-7",
+   "type": "choice",
+   "q": "Which sentence gives general advice correctly?",
+   "options": [
+    "You'd better visit Japan one day.",
+    "You should to visit Japan one day.",
+    "You should visit Japan one day.",
+    "You ought visit Japan one day."
+   ],
+   "answer": 2,
+   "why": "Загальна порада «колись» — *should*. *had better* годиться лише для конкретної ситуації зараз, із наслідками; *should to* і *ought* без *to* — помилки форми."
+  },
+  {
+   "id": "should-ought-had-better-8",
+   "type": "choice",
+   "q": "In «You'd better leave now», the short form 'd means ___.",
+   "options": [
+    "would",
+    "should",
+    "did",
+    "had"
+   ],
+   "answer": 3,
+   "why": "У *'d better* скорочено *had*: *You had better leave now.* *would better* — типова помилка: такої конструкції немає."
+  },
+  {
+   "id": "should-ought-had-better-9",
+   "type": "choice",
+   "q": "He ___ so much coffee. He can never sleep at night.",
+   "options": [
+    "shouldn't drink",
+    "shouldn't to drink",
+    "doesn't should drink",
+    "shouldn't drinks"
+   ],
+   "answer": 0,
+   "why": "*shouldn't* + початкова форма: *He shouldn't drink so much coffee.* Без *to*, без *doesn't* і без *-s* на основному дієслові."
+  },
+  {
+   "id": "should-ought-had-better-10",
+   "type": "choice",
+   "q": "The roads are icy. You'd better drive slowly, ___ you'll have an accident.",
+   "options": [
+    "and",
+    "or",
+    "so",
+    "but"
+   ],
+   "answer": 1,
+   "why": "Після *had better* наслідок приєднують через *or* — «інакше»: *…drive slowly, or you'll have an accident.* *and / so / but* тут змінюють зміст на нелогічний."
+  },
+  {
+   "id": "should-ought-had-better-11",
+   "type": "choice",
+   "q": "What do you think I ___ do about the noise from next door?",
+   "options": [
+    "had better to",
+    "ought",
+    "should",
+    "should to"
+   ],
+   "answer": 2,
+   "why": "*What do you think I should do?* — просимо поради. *ought* потребує *to*; *had better to* і *should to* — зайве *to*."
+  },
+  {
+   "id": "should-ought-had-better-12",
+   "type": "choice",
+   "q": "Wearing a seat belt is the law. You ___ wear one.",
+   "options": [
+    "should",
+    "ought to",
+    "had better",
+    "have to"
+   ],
+   "answer": 3,
+   "why": "Закон — це обов'язок, а не порада, тому *have to*. *should, ought to, had better* залишали б вибір за людиною."
+  },
+  {
+   "id": "should-ought-had-better-13",
+   "type": "choice",
+   "q": "Should we book a table? — Yes, I think we ___.",
+   "options": [
+    "should",
+    "do",
+    "ought",
+    "had"
+   ],
+   "answer": 0,
+   "why": "Коротка відповідь повторює модальне з питання: *Yes, I think we should.* Після *ought* у короткій відповіді лишається *to* (*we ought to*)."
+  },
+  {
+   "id": "should-ought-had-better-14",
+   "type": "choice",
+   "q": "If I ___ you, I'd talk to the manager.",
+   "options": [
+    "am",
+    "were",
+    "was being",
+    "would be"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз для поради: *If I were you, I'd…* — «на твоєму місці я б…». Після *if* тут не вживають ні *am*, ні *would be*."
+  },
+  {
+   "id": "should-ought-had-better-15",
+   "type": "choice",
+   "q": "Children ___ so much time looking at screens.",
+   "options": [
+    "ought not spend",
+    "hadn't better spend",
+    "shouldn't spend",
+    "don't should spend"
+   ],
+   "answer": 2,
+   "why": "Загальна думка «так неправильно» — *shouldn't* + дієслово. *ought not* потребує *to*; *hadn't better* — неправильний порядок (треба *had better not*) і не для загальних тверджень; *don't should* — без *do*."
+  },
+  {
+   "id": "should-ought-had-better-16",
+   "type": "choice",
+   "q": "I'm not sure which laptop to buy. — Why ___ ask Oleh? He knows about computers.",
+   "options": [
+    "not you",
+    "you don't",
+    "shouldn't",
+    "don't you"
+   ],
+   "answer": 3,
+   "why": "*Why don't you…?* — м'яка порада: «чому б тобі не…». Порядок слів питальний: *don't you*."
+  },
+  {
+   "id": "should-ought-had-better-17",
+   "type": "fill",
+   "q": "You ___ (should / not) eat so late at night.",
+   "answer": [
+    "shouldn't",
+    "should not"
+   ],
+   "why": "Заперечення поради — *shouldn't* (*should not*) без *don't*: *You shouldn't eat so late.*"
+  },
+  {
+   "id": "should-ought-had-better-18",
+   "type": "fill",
+   "q": "It's very cold outside. You'd ___ wear a hat.",
+   "answer": [
+    "better"
+   ],
+   "why": "*had better* (*'d better*) + початкова форма: *You'd better wear a hat.*"
+  },
+  {
+   "id": "should-ought-had-better-19",
+   "type": "fill",
+   "q": "You ought ___ call your grandmother more often.",
+   "answer": [
+    "to"
+   ],
+   "why": "Після *ought* завжди стоїть *to*: *You ought to call your grandmother.*"
+  },
+  {
+   "id": "should-ought-had-better-20",
+   "type": "fill",
+   "q": "___ I take an umbrella? — Yes, it might rain.",
+   "answer": [
+    "Should"
+   ],
+   "why": "Питання про пораду: *Should I take an umbrella?* Модальне дієслово — перед підметом."
+  },
+  {
+   "id": "should-ought-had-better-21",
+   "type": "fill",
+   "q": "We'd better ___ (not / be) late for the interview.",
+   "answer": [
+    "not be"
+   ],
+   "why": "Заперечення — *had better not* + початкова форма: *We'd better not be late.*"
+  },
+  {
+   "id": "should-ought-had-better-22",
+   "type": "fill",
+   "q": "She should ___ (see) a specialist about her back.",
+   "answer": [
+    "see"
+   ],
+   "why": "Після *should* — початкова форма без *to* і без *-s*: *should see*."
+  },
+  {
+   "id": "should-ought-had-better-23",
+   "type": "fill",
+   "q": "What ___ I do if nobody answers the door?",
+   "answer": [
+    "should"
+   ],
+   "why": "Питання про пораду з питальним словом: *What should I do?*",
+   "hint": "Що мені робити? (порада)"
+  },
+  {
+   "id": "should-ought-had-better-24",
+   "type": "fill",
+   "q": "If I were you, I ___ accept the offer.",
+   "answer": [
+    "would",
+    "'d"
+   ],
+   "why": "*If I were you, I would (I'd)…* — порада «на твоєму місці я б…»."
+  },
+  {
+   "id": "should-ought-had-better-25",
+   "type": "fill",
+   "q": "You'd better ___ (hurry), or the shop will be closed.",
+   "answer": [
+    "hurry"
+   ],
+   "why": "Після *had better* — початкова форма без *to*: *You'd better hurry.*"
+  },
+  {
+   "id": "should-ought-had-better-26",
+   "type": "fill",
+   "q": "I don't think you ___ drive when you are so tired. (порада)",
+   "answer": [
+    "should",
+    "ought to"
+   ],
+   "why": "Після *I don't think* — ствердне *should*: *I don't think you should drive.* Можливе й *ought to*."
+  },
+  {
+   "id": "should-ought-had-better-27",
+   "type": "order",
+   "words": [
+    "You",
+    "should",
+    "go",
+    "to",
+    "bed",
+    "earlier"
+   ],
+   "answer": [
+    "You should go to bed earlier"
+   ],
+   "why": "*should* + початкова форма: *You should go to bed earlier.*",
+   "hint": "Тобі варто лягати спати раніше."
+  },
+  {
+   "id": "should-ought-had-better-28",
+   "type": "order",
+   "words": [
+    "You'd",
+    "better",
+    "not",
+    "tell",
+    "anyone"
+   ],
+   "answer": [
+    "You'd better not tell anyone"
+   ],
+   "why": "Заперечення: *had better not* + дієслово: *You'd better not tell anyone.*",
+   "hint": "Краще нікому не кажи."
+  },
+  {
+   "id": "should-ought-had-better-29",
+   "type": "order",
+   "words": [
+    "What",
+    "should",
+    "I",
+    "wear",
+    "to",
+    "the",
+    "wedding"
+   ],
+   "answer": [
+    "What should I wear to the wedding"
+   ],
+   "why": "Питальне слово + *should* + підмет: *What should I wear to the wedding?*",
+   "hint": "Що мені вдягнути на весілля?"
+  },
+  {
+   "id": "should-ought-had-better-30",
+   "type": "order",
+   "words": [
+    "You",
+    "ought",
+    "to",
+    "see",
+    "a",
+    "doctor"
+   ],
+   "answer": [
+    "You ought to see a doctor"
+   ],
+   "why": "*ought to* + початкова форма: *You ought to see a doctor.*",
+   "hint": "Тобі слід піти до лікаря."
+  },
+  {
+   "id": "should-ought-had-better-31",
+   "type": "order",
+   "words": [
+    "I",
+    "think",
+    "you",
+    "should",
+    "apologise",
+    "to",
+    "her"
+   ],
+   "answer": [
+    "I think you should apologise to her"
+   ],
+   "why": "М'яка порада починається з *I think*: *I think you should apologise to her.*",
+   "hint": "Думаю, тобі варто перед нею вибачитися."
+  },
+  {
+   "id": "should-ought-had-better-32",
+   "type": "order",
+   "words": [
+    "We'd",
+    "better",
+    "leave",
+    "before",
+    "it",
+    "gets",
+    "dark"
+   ],
+   "answer": [
+    "We'd better leave before it gets dark",
+    "Before it gets dark we'd better leave"
+   ],
+   "why": "*had better* + початкова форма: *We'd better leave before it gets dark.*",
+   "hint": "Нам краще піти, доки не стемніло."
+  },
+  {
+   "id": "should-ought-had-better-33",
+   "type": "order",
+   "words": [
+    "You",
+    "shouldn't",
+    "believe",
+    "everything",
+    "you",
+    "read"
+   ],
+   "answer": [
+    "You shouldn't believe everything you read"
+   ],
+   "why": "*shouldn't* + початкова форма: *You shouldn't believe everything you read.*",
+   "hint": "Не варто вірити всьому, що читаєш."
+  }
+ ]
+}

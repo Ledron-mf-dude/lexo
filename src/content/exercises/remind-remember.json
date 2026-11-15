@@ -1,0 +1,213 @@
+{
+ "questions": [
+  {
+   "id": "remind-remember-1",
+   "type": "choice",
+   "q": "Can you ___ me to buy milk on the way home?",
+   "options": [
+    "remember",
+    "recall",
+    "remind to",
+    "remind"
+   ],
+   "answer": 3,
+   "why": "Допомогти іншому згадати — *remind somebody to do*. *remember me* означає «пам'ятай мене»."
+  },
+  {
+   "id": "remind-remember-2",
+   "type": "choice",
+   "q": "I don't ___ where I parked the car.",
+   "options": [
+    "remind",
+    "remind me",
+    "remember",
+    "recalled"
+   ],
+   "answer": 2,
+   "why": "Пам'ятаю сам — *remember*. *remind* потребує людини після себе."
+  },
+  {
+   "id": "remind-remember-3",
+   "type": "choice",
+   "q": "This smell ___ me of my grandmother's kitchen.",
+   "options": [
+    "remembers",
+    "reminds",
+    "recalls",
+    "reminds to"
+   ],
+   "answer": 1,
+   "why": "Асоціація — *remind somebody of*."
+  },
+  {
+   "id": "remind-remember-4",
+   "type": "choice",
+   "q": "He ___ me of a famous actor, but I can't think which one.",
+   "options": [
+    "reminds",
+    "remembers",
+    "recalls",
+    "memorises"
+   ],
+   "answer": 0,
+   "why": "Схожість — *remind somebody of*."
+  },
+  {
+   "id": "remind-remember-5",
+   "type": "choice",
+   "q": "The witness couldn't ___ the colour of the car.",
+   "options": [
+    "remind",
+    "remind of",
+    "reminder",
+    "recall"
+   ],
+   "answer": 3,
+   "why": "Формально «пригадати» — *recall*. *remind* потребує людини."
+  },
+  {
+   "id": "remind-remember-6",
+   "type": "choice",
+   "q": "___ to take your passport!",
+   "options": [
+    "Remind",
+    "Recall",
+    "Remember",
+    "Reminder"
+   ],
+   "answer": 2,
+   "why": "Сам не забудь — *Remember to do*. *Remind to* без людини — помилка."
+  },
+  {
+   "id": "remind-remember-7",
+   "type": "choice",
+   "q": "I got a ___ from the dentist about my appointment.",
+   "options": [
+    "remember",
+    "reminder",
+    "remind",
+    "memory"
+   ],
+   "answer": 1,
+   "why": "Нагадування — іменник *reminder*. *memory* — спогад або пам'ять."
+  },
+  {
+   "id": "remind-remember-8",
+   "type": "choice",
+   "q": "She ___ me about the deadline twice yesterday.",
+   "options": [
+    "reminded",
+    "remembered",
+    "recalled",
+    "reminded to"
+   ],
+   "answer": 0,
+   "why": "Нагадала мені — *remind somebody about something*."
+  },
+  {
+   "id": "remind-remember-9",
+   "type": "fill",
+   "q": "Do you ___ the name of that restaurant?",
+   "answer": [
+    "remember",
+    "recall"
+   ],
+   "why": "Пам'ятати самому — *remember* (формально *recall*)."
+  },
+  {
+   "id": "remind-remember-10",
+   "type": "fill",
+   "q": "Please ___ me to send the email tomorrow.",
+   "answer": [
+    "remind"
+   ],
+   "why": "*remind somebody to do* — нагадати.",
+   "hint": "(нагадай)"
+  },
+  {
+   "id": "remind-remember-11",
+   "type": "fill",
+   "q": "You remind me ___ your mother when you laugh.",
+   "answer": [
+    "of"
+   ],
+   "why": "Схожість — *remind somebody of*."
+  },
+  {
+   "id": "remind-remember-12",
+   "type": "fill",
+   "q": "I clearly remember ___ the door, so it must be locked.",
+   "answer": [
+    "locking",
+    "closing",
+    "shutting"
+   ],
+   "why": "Пам'ятаю дію в минулому — *remember doing*.",
+   "hint": "(lock)"
+  },
+  {
+   "id": "remind-remember-13",
+   "type": "fill",
+   "q": "That film always ___ me of my school days.",
+   "answer": [
+    "reminds"
+   ],
+   "why": "Асоціація — *remind somebody of*; *film* — однина, отже *-s*.",
+   "hint": "(нагадує)"
+  },
+  {
+   "id": "remind-remember-14",
+   "type": "order",
+   "words": [
+    "Remind",
+    "me",
+    "to",
+    "call",
+    "the",
+    "bank",
+    "tomorrow"
+   ],
+   "answer": [
+    "Remind me to call the bank tomorrow",
+    "Tomorrow remind me to call the bank"
+   ],
+   "why": "*remind* + людина + *to do*."
+  },
+  {
+   "id": "remind-remember-15",
+   "type": "order",
+   "words": [
+    "I",
+    "remember",
+    "my",
+    "first",
+    "day",
+    "at",
+    "school"
+   ],
+   "answer": [
+    "I remember my first day at school"
+   ],
+   "why": "*remember* + що пам'ятаю."
+  },
+  {
+   "id": "remind-remember-16",
+   "type": "order",
+   "words": [
+    "This",
+    "place",
+    "reminds",
+    "me",
+    "of",
+    "my",
+    "holiday",
+    "in",
+    "Greece"
+   ],
+   "answer": [
+    "This place reminds me of my holiday in Greece"
+   ],
+   "why": "*remind somebody of* — асоціація."
+  }
+ ]
+}

@@ -291,6 +291,181 @@
     "payable"
    ],
    "why": "*be due / payable* — має бути сплачено."
+  },
+  {
+   "id": "other-ways-future-23",
+   "type": "choice",
+   "q": "You ___ leave this room until the exam is over. (заборона в правилах)",
+   "options": [
+    "are not to",
+    "are to not",
+    "don't be to",
+    "aren't about to"
+   ],
+   "answer": 0,
+   "why": "Заборона в офіційному стилі — *be not to*: *You are not to leave this room.* *are to not* — неправильне місце *not*; *don't be to* — неграматично; *aren't about to* — «не збираєтеся»."
+  },
+  {
+   "id": "other-ways-future-24",
+   "type": "choice",
+   "q": "These tablets ___ twice a day after meals.",
+   "options": [
+    "are to take",
+    "are to be taken",
+    "are due to take",
+    "are about to be taken"
+   ],
+   "answer": 1,
+   "why": "Інструкція в пасиві — *are to be taken*: таблетки «слід приймати». *are to take* — таблетки самі нічого не приймають; *are due to take* — те саме; *are about to be taken* — «ось-ось приймуть»."
+  },
+  {
+   "id": "other-ways-future-25",
+   "type": "choice",
+   "q": "I'm ___ lend him money again. He never pays it back.",
+   "options": [
+    "not about to",
+    "not due to",
+    "not bound to",
+    "unlikely"
+   ],
+   "answer": 0,
+   "why": "*be not about to* (розмовне) — «і не подумаю»: *I'm not about to lend him money again.* *not due to* — про розклад; *not bound to* — «не обов'язково»; *unlikely lend* — бракує *to*."
+  },
+  {
+   "id": "other-ways-future-26",
+   "type": "choice",
+   "q": "The match was cancelled ___ heavy rain.",
+   "options": [
+    "due",
+    "due to",
+    "about to",
+    "bound to"
+   ],
+   "answer": 1,
+   "why": "Прийменник *due to* + іменник — «через»: *cancelled due to heavy rain*. *due* без *to* — «очікується»; *about to* і *bound to* потребують дієслова."
+  },
+  {
+   "id": "other-ways-future-27",
+   "type": "choice",
+   "q": "If we ___ catch the last train, we must leave right now.",
+   "options": [
+    "will",
+    "are to",
+    "are about",
+    "are bound"
+   ],
+   "answer": 1,
+   "why": "*if* + *be to* — «якщо ми хочемо (щоб це сталося)»: *If we are to catch the last train…* *will* після такого *if* не вживають; *are about catch* і *are bound catch* — бракує *to*."
+  },
+  {
+   "id": "other-ways-future-28",
+   "type": "choice",
+   "q": "He ___ to pass the exam: he hasn't opened a book all term.",
+   "options": [
+    "is bound",
+    "is sure",
+    "is unlikely",
+    "is due"
+   ],
+   "answer": 2,
+   "why": "Не вчився — навряд чи складе: *is unlikely to pass*. *is bound to* і *is sure to* означали б «напевно складе», що суперечить другій частині; *is due to* — про розклад."
+  },
+  {
+   "id": "other-ways-future-29",
+   "type": "choice",
+   "q": "Headline: 'Government ___ taxes next year'",
+   "options": [
+    "is to cutting",
+    "to cut",
+    "to cutting",
+    "will to cut"
+   ],
+   "answer": 1,
+   "why": "У заголовках від *be to* лишається тільки інфінітив: *Government to cut taxes* = *The government is to cut taxes*. *is to cutting* і *to cutting* — після *to* потрібна початкова форма; *will to cut* — зайве *to*."
+  },
+  {
+   "id": "other-ways-future-30",
+   "type": "fill",
+   "q": "Wait a second, I'm ___ about to send the email. (саме зараз)",
+   "answer": [
+    "just"
+   ],
+   "why": "*be just about to* — підсилене «от саме зараз»: *I'm just about to send the email.*"
+  },
+  {
+   "id": "other-ways-future-31",
+   "type": "fill",
+   "q": "___ the train due to arrive soon?",
+   "answer": [
+    "Is"
+   ],
+   "why": "Питання утворює *be* перед підметом: *Is the train due to arrive soon?*"
+  },
+  {
+   "id": "other-ways-future-32",
+   "type": "fill",
+   "q": "It is likely ___ prices will rise again next year.",
+   "answer": [
+    "that"
+   ],
+   "why": "З *likely* можливі дві будови: *Prices are likely to rise* або *It is likely that prices will rise*.",
+   "hint": "(сполучник)"
+  },
+  {
+   "id": "other-ways-future-33",
+   "type": "fill",
+   "q": "She was on the ___ of tears when she heard the news. (на межі)",
+   "answer": [
+    "verge",
+    "brink",
+    "point"
+   ],
+   "why": "*on the verge of* + іменник або *-ing* — «на межі»: *on the verge of tears* (також *on the brink / point of*)."
+  },
+  {
+   "id": "other-ways-future-34",
+   "type": "fill",
+   "q": "He is sure ___ (call) you back as soon as he can.",
+   "answer": [
+    "to call"
+   ],
+   "why": "*be sure to* + початкова форма: *He is sure to call* = «Я певен, що він подзвонить»."
+  },
+  {
+   "id": "other-ways-future-35",
+   "type": "order",
+   "words": [
+    "You",
+    "are",
+    "not",
+    "to",
+    "open",
+    "this",
+    "door"
+   ],
+   "answer": [
+    "You are not to open this door"
+   ],
+   "why": "*be not to* + дієслово — заборона в офіційному стилі.",
+   "hint": "Вам заборонено відчиняти ці двері."
+  },
+  {
+   "id": "other-ways-future-36",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "unlikely",
+    "to",
+    "come",
+    "tonight"
+   ],
+   "answer": [
+    "She is unlikely to come tonight",
+    "Tonight she is unlikely to come"
+   ],
+   "why": "*be unlikely to* + дієслово — «навряд чи».",
+   "hint": "Навряд чи вона сьогодні прийде."
   }
  ]
 }

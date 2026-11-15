@@ -161,7 +161,8 @@
    "answer": [
     "or"
    ],
-   "why": "Вибір зараз — *Would you prefer tea or coffee?*"
+   "why": "Питання-вибір зараз — *Would you prefer tea or coffee?* (*prefer tea to coffee* означало б «чай більше, ніж каву», а не вибір.)",
+   "hint": "(вибір із двох: чай чи кава?)"
   },
   {
    "id": "prefer-would-prefer-15",
@@ -210,10 +211,10 @@
     "rather",
     "prefer",
     "better",
-    "like to"
+    "rather to"
    ],
    "answer": 0,
-   "why": "*I'd rather have…* — «я б краще…». *prefer have* — після *prefer* потрібне *to*; *better have* — порада; *like to have* — дає «я хотів би випити», але без порівняння «краще»."
+   "why": "*I'd rather have…* — «я б краще…»: після *would rather* дієслово без *to*. *prefer have* — після *prefer* потрібне *to*; *better have* — це *had better*, порада; *rather to have* — зайве *to*."
   },
   {
    "id": "prefer-would-prefer-19",
@@ -228,7 +229,7 @@
    "answer": [
     "I prefer coffee to tea"
    ],
-   "why": "*prefer X to Y*.",
+   "why": "Загальна перевага — *prefer X to Y*: *I prefer coffee to tea.* Друге, менш бажане, вводить *to*, а не *than*: *than* вживають після *would rather*.",
    "hint": "Я віддаю перевагу каві перед чаєм."
   },
   {
@@ -298,6 +299,178 @@
     "to"
    ],
    "why": "*I'd prefer not to* — дієслово після *to* пропускаємо."
+  },
+  {
+   "id": "prefer-would-prefer-25",
+   "type": "choice",
+   "q": "I'd rather walk ___ wait for the bus.",
+   "options": [
+    "to",
+    "that",
+    "than",
+    "from"
+   ],
+   "answer": 2,
+   "why": "Після *would rather* порівняння вводить *than*: *I'd rather walk than wait.* *to* — це з *prefer* (*prefer walking to waiting*); *that* і *from* порівняння не утворюють."
+  },
+  {
+   "id": "prefer-would-prefer-26",
+   "type": "choice",
+   "q": "Which ___ — the red one or the blue one?",
+   "options": [
+    "are you preferring",
+    "you prefer",
+    "you would prefer",
+    "do you prefer"
+   ],
+   "answer": 3,
+   "why": "Питання з *prefer* — як зі звичайним дієсловом, через *do*: *Which do you prefer?* *are you preferring* — *prefer* є дієсловом стану й у Continuous не вживається; *you prefer* і *you would prefer* — порядок слів ствердження."
+  },
+  {
+   "id": "prefer-would-prefer-27",
+   "type": "fill",
+   "q": "I'd rather you ___ (not / tell) my parents about this.",
+   "answer": [
+    "didn't tell",
+    "did not tell"
+   ],
+   "why": "*would rather* + інша особа + Past Simple, хоча йдеться про теперішнє чи майбутнє: *I'd rather you didn't tell them.* Не *don't tell* і не *not to tell*."
+  },
+  {
+   "id": "prefer-would-prefer-28",
+   "type": "choice",
+   "q": "I prefer ___ in the morning.",
+   "options": [
+    "work",
+    "working",
+    "to working",
+    "worked"
+   ],
+   "answer": 1,
+   "why": "Після *prefer* без порівняння — *-ing* або *to* + дієслово: *I prefer working* (= *prefer to work*). Гола форма *work*, змішане *to working* і *worked* тут неможливі."
+  },
+  {
+   "id": "prefer-would-prefer-29",
+   "type": "fill",
+   "q": "Would you rather stay in ___ go out tonight?",
+   "answer": [
+    "or"
+   ],
+   "why": "Питання-вибір: *Would you rather A or B?* Обидва дієслова — без *to*. *than* вживають у ствердженні: *I'd rather stay in than go out.*"
+  },
+  {
+   "id": "prefer-would-prefer-30",
+   "type": "order",
+   "words": [
+    "I",
+    "would",
+    "rather",
+    "you",
+    "stayed",
+    "at",
+    "home"
+   ],
+   "answer": [
+    "I would rather you stayed at home"
+   ],
+   "why": "*would rather* + особа + Past Simple: *I would rather you stayed* — хочу, щоб залишився ти.",
+   "hint": "Я б хотів, щоб ти залишився вдома."
+  },
+  {
+   "id": "prefer-would-prefer-31",
+   "type": "order",
+   "words": [
+    "She",
+    "prefers",
+    "cycling",
+    "to",
+    "taking",
+    "the",
+    "bus"
+   ],
+   "answer": [
+    "She prefers cycling to taking the bus"
+   ],
+   "why": "*prefer* + *-ing* + *to* + *-ing*: після прийменника *to* — теж *-ing* (*to taking*).",
+   "hint": "Їй більше подобається їздити велосипедом, ніж автобусом."
+  },
+  {
+   "id": "prefer-would-prefer-32",
+   "type": "choice",
+   "q": "I'd prefer to eat out rather than ___ tonight.",
+   "options": [
+    "cooked",
+    "cooks",
+    "cook",
+    "to cooking"
+   ],
+   "answer": 2,
+   "why": "*would prefer to* + дієслово + *rather than* + дієслово без *to*: *rather than cook*. *cooked* і *cooks* — особові форми; *to cooking* — змішана форма."
+  },
+  {
+   "id": "prefer-would-prefer-33",
+   "type": "fill",
+   "q": "When I was a student, I ___ (prefer) studying at night.",
+   "answer": [
+    "preferred"
+   ],
+   "why": "Вподобання в минулому — звичайний Past Simple: *preferred* (кінцева *r* подвоюється). *would prefer* стосується лише теперішньої чи майбутньої ситуації."
+  },
+  {
+   "id": "prefer-would-prefer-34",
+   "type": "choice",
+   "q": "I'd prefer it if you ___ me before you come.",
+   "options": [
+    "will call",
+    "called",
+    "calling",
+    "to call"
+   ],
+   "answer": 1,
+   "why": "*would prefer it if* + Past Simple: *if you called me*. Минулий час тут означає бажане, а не минуле. *will call* після цього *if* не ставлять; *calling* і *to call* — не особові форми (з *to* було б *I'd prefer you to call*)."
+  },
+  {
+   "id": "prefer-would-prefer-35",
+   "type": "choice",
+   "q": "\"Do you mind if I open the window?\" — \"I'd rather you ___, actually. It's freezing.\"",
+   "options": [
+    "don't",
+    "won't",
+    "not",
+    "didn't"
+   ],
+   "answer": 3,
+   "why": "Ввічлива відмова: *I'd rather you didn't* — після *would rather* + особа потрібен Past Simple. *don't* і *won't* — теперішній і майбутній час; *not* без допоміжного дієслова після *you* неможливе."
+  },
+  {
+   "id": "prefer-would-prefer-36",
+   "type": "fill",
+   "q": "I ___ rather not talk about it right now.",
+   "answer": [
+    "would",
+    "'d"
+   ],
+   "why": "*would rather not* + дієслово без *to*. Скорочення *I'd* тут — це *I would*, а не *I had*."
+  },
+  {
+   "id": "prefer-would-prefer-37",
+   "type": "order",
+   "words": [
+    "I",
+    "would",
+    "prefer",
+    "not",
+    "to",
+    "go",
+    "out",
+    "tonight"
+   ],
+   "answer": [
+    "I would prefer not to go out tonight",
+    "Tonight I would prefer not to go out"
+   ],
+   "why": "Заперечення: *would prefer* + *not* + *to* + дієслово. *not* стоїть перед *to*.",
+   "hint": "Я б волів сьогодні нікуди не йти."
   }
  ]
 }

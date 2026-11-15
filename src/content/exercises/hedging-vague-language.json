@@ -1,0 +1,357 @@
+{
+ "questions": [
+  {
+   "id": "hedging-vague-language-1",
+   "type": "choice",
+   "q": "The trip will take three hours ___.",
+   "options": [
+    "or so",
+    "around",
+    "about",
+    "roughly"
+   ],
+   "answer": 0,
+   "why": "*or so* стоїть **після** числа: *three hours or so*. *about / around / roughly* ставлять **перед** числом (*about three hours*), тому в кінці речення вони неграматичні."
+  },
+  {
+   "id": "hedging-vague-language-2",
+   "type": "choice",
+   "q": "Let's meet at ___. I'm not sure exactly when I'll finish.",
+   "options": [
+    "ish seven",
+    "seven-ish",
+    "seven or",
+    "about-ish"
+   ],
+   "answer": 1,
+   "why": "*-ish* приєднується до години чи числа: *seven-ish* (або *sevenish*) — «десь о сьомій». *ish seven* і *about-ish* — неправильно."
+  },
+  {
+   "id": "hedging-vague-language-3",
+   "type": "choice",
+   "q": "I'm ___ tired today, so I might go to bed early.",
+   "options": [
+    "a bit of",
+    "bit",
+    "a bit",
+    "a few"
+   ],
+   "answer": 2,
+   "why": "Перед прикметником — *a bit* без *of*: *a bit tired*. *a bit of* ставлять перед іменником (*a bit of a problem*); *a few* — з лічильними іменниками."
+  },
+  {
+   "id": "hedging-vague-language-4",
+   "type": "choice",
+   "q": "It's ___ problem, but we can solve it.",
+   "options": [
+    "a bit problem",
+    "a bit a",
+    "bit of",
+    "a bit of a"
+   ],
+   "answer": 3,
+   "why": "З іменником — *a bit of a* + іменник: *It's a bit of a problem.* — «невелика проблема»."
+  },
+  {
+   "id": "hedging-vague-language-5",
+   "type": "choice",
+   "q": "Older people ___ to prefer phone calls to messages.",
+   "options": [
+    "tend",
+    "are tend",
+    "tends",
+    "are tending"
+   ],
+   "answer": 0,
+   "why": "*tend* — звичайне дієслово: *Older people tend to prefer…* Підмет у множині — без *-s*. *are tend* — зайве *be*; *are tending* у цьому значенні не вживають."
+  },
+  {
+   "id": "hedging-vague-language-6",
+   "type": "choice",
+   "q": "Students ___ complain when the tasks are clear.",
+   "options": [
+    "tend to not to",
+    "tend not to",
+    "are not tend to",
+    "not tend to"
+   ],
+   "answer": 1,
+   "why": "Заперечення: *tend not to* (формальніше) або *don't tend to*. *not tend to* без допоміжного неграматичне; *are not tend* — зайве *be*."
+  },
+  {
+   "id": "hedging-vague-language-7",
+   "type": "choice",
+   "q": "It ___ argued that the reform has made things worse.",
+   "options": [
+    "can",
+    "could",
+    "could be",
+    "is arguing"
+   ],
+   "answer": 2,
+   "why": "Академічне пом'якшення — пасив *It could be argued that…* — «можна стверджувати». *It could argued* і *It can argued* без *be* неграматичні; *is arguing* — актив, *it* не може «сперечатися»."
+  },
+  {
+   "id": "hedging-vague-language-8",
+   "type": "choice",
+   "q": "This is true ___ some extent, but there are exceptions.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 3,
+   "why": "Сталий вираз — *to some extent* («певною мірою»). Інші прийменники в цьому виразі неможливі."
+  },
+  {
+   "id": "hedging-vague-language-9",
+   "type": "choice",
+   "q": "Which sentence is the most appropriate for an academic essay?",
+   "options": [
+    "Social media may contribute to anxiety in some teenagers.",
+    "Social media totally destroys teenagers' lives.",
+    "Social media kind of makes teens sad and stuff.",
+    "Social media might possibly perhaps be somewhat harmful to some extent."
+   ],
+   "answer": 0,
+   "why": "Академічне речення пом'якшує висновок одним-двома засобами (*may contribute to*, *some*). *totally destroys* — надто категорично; *kind of … and stuff* — розмовне; *might possibly perhaps … somewhat … to some extent* — надмірний hedging."
+  },
+  {
+   "id": "hedging-vague-language-10",
+   "type": "choice",
+   "q": "Do you want to grab a coffee ___? I've got half an hour.",
+   "options": [
+    "or anything else something",
+    "or something",
+    "or so",
+    "and so on"
+   ],
+   "answer": 1,
+   "why": "*or something* у кінці пропозиції — «чи щось таке», розмовна неточність. *or so* — лише після числа; *and so on* закінчує перелік, а не пропозицію."
+  },
+  {
+   "id": "hedging-vague-language-11",
+   "type": "choice",
+   "q": "I didn't mean to be rude ___.",
+   "options": [
+    "or something",
+    "and stuff",
+    "or anything",
+    "or so"
+   ],
+   "answer": 2,
+   "why": "Після заперечення — *or anything*: *I didn't mean to be rude or anything.* *or something* — у стверджувальних реченнях і питаннях."
+  },
+  {
+   "id": "hedging-vague-language-12",
+   "type": "choice",
+   "q": "She is ___ the most talented director of her generation.",
+   "options": [
+    "arguable",
+    "arguing",
+    "argued",
+    "arguably"
+   ],
+   "answer": 3,
+   "why": "Перед словом, яке оцінюємо, — прислівник *arguably* («можна сказати, що»). *arguable* — прикметник («сумнівний»), тут неграматичний."
+  },
+  {
+   "id": "hedging-vague-language-13",
+   "type": "choice",
+   "q": "The results ___ to confirm our original hypothesis.",
+   "options": [
+    "appear",
+    "are appearing",
+    "appears",
+    "appear that"
+   ],
+   "answer": 0,
+   "why": "*appear to* + інфінітив — обережне «схоже, що»: *The results appear to confirm…* *results* — множина, тому без *-s*; *appear that* потребує *It*: *It appears that…*"
+  },
+  {
+   "id": "hedging-vague-language-14",
+   "type": "choice",
+   "q": "The sample in this study was ___ small, so the conclusions are limited.",
+   "options": [
+    "relative",
+    "relatively",
+    "relation",
+    "related"
+   ],
+   "answer": 1,
+   "why": "Перед прикметником — прислівник *relatively*: *relatively small* — «порівняно невелика»."
+  },
+  {
+   "id": "hedging-vague-language-15",
+   "type": "fill",
+   "q": "There were ___ two hundred people at the meeting.",
+   "hint": "(приблизно, перед числом)",
+   "answer": [
+    "about",
+    "around",
+    "roughly",
+    "approximately",
+    "some"
+   ],
+   "why": "Перед числом — *about / around / roughly / approximately*: *about two hundred people*."
+  },
+  {
+   "id": "hedging-vague-language-16",
+   "type": "fill",
+   "q": "I need to buy some milk, bread and ___ — just the basics.",
+   "hint": "(і таке інше, розмовне)",
+   "answer": [
+    "stuff",
+    "things",
+    "things like that"
+   ],
+   "why": "Розмовне завершення переліку — *and stuff* / *and things (like that)* / *and that*."
+  },
+  {
+   "id": "hedging-vague-language-17",
+   "type": "fill",
+   "q": "The data ___ a link between sleep and memory, but more research is needed.",
+   "hint": "(обережно замість prove)",
+   "answer": [
+    "suggest",
+    "suggests",
+    "indicate",
+    "indicates"
+   ],
+   "why": "В академічному тексті замість категоричного *prove* — *suggest / indicate*. *data* вживають і як множину, і як однину, тому годяться обидві форми."
+  },
+  {
+   "id": "hedging-vague-language-18",
+   "type": "fill",
+   "q": "We ___ to eat out a lot when we lived in Rome.",
+   "answer": [
+    "tended"
+   ],
+   "why": "Минула звичка з пом'якшенням: *We tended to eat out* — «ми зазвичай…»."
+  },
+  {
+   "id": "hedging-vague-language-19",
+   "type": "fill",
+   "q": "I'm not sure that's ___ right. Could we check the figures again?",
+   "hint": "(цілком)",
+   "answer": [
+    "quite",
+    "entirely",
+    "completely"
+   ],
+   "why": "*not quite right* — м'яке «не зовсім правильно» замість різкого *That's wrong*."
+  },
+  {
+   "id": "hedging-vague-language-20",
+   "type": "fill",
+   "q": "It's a ___ of soup, but thicker.",
+   "hint": "(щось на зразок)",
+   "answer": [
+    "sort",
+    "kind"
+   ],
+   "why": "*a sort of / a kind of* + іменник — «щось на зразок»: *It's a sort of soup.*"
+  },
+  {
+   "id": "hedging-vague-language-21",
+   "type": "order",
+   "words": [
+    "It",
+    "could",
+    "be",
+    "argued",
+    "that",
+    "the",
+    "plan",
+    "failed"
+   ],
+   "answer": [
+    "It could be argued that the plan failed"
+   ],
+   "hint": "Можна стверджувати, що план провалився.",
+   "why": "Академічне пом'якшення: *It could be argued that* + речення."
+  },
+  {
+   "id": "hedging-vague-language-22",
+   "type": "order",
+   "words": [
+    "People",
+    "tend",
+    "not",
+    "to",
+    "read",
+    "the",
+    "small",
+    "print"
+   ],
+   "answer": [
+    "People tend not to read the small print"
+   ],
+   "hint": "Люди зазвичай не читають дрібний шрифт.",
+   "why": "Заперечення *tend not to* + інфінітив."
+  },
+  {
+   "id": "hedging-vague-language-23",
+   "type": "order",
+   "words": [
+    "It",
+    "took",
+    "us",
+    "an",
+    "hour",
+    "or",
+    "so",
+    "to",
+    "get",
+    "there"
+   ],
+   "answer": [
+    "It took us an hour or so to get there"
+   ],
+   "hint": "Ми діставалися туди десь годину.",
+   "why": "*or so* стоїть одразу після кількості: *an hour or so*."
+  },
+  {
+   "id": "hedging-vague-language-24",
+   "type": "order",
+   "words": [
+    "The",
+    "flat",
+    "is",
+    "a",
+    "bit",
+    "on",
+    "the",
+    "small",
+    "side"
+   ],
+   "answer": [
+    "The flat is a bit on the small side"
+   ],
+   "hint": "Квартира трохи замала.",
+   "why": "*a bit on the small side* — м'яка критика замість *too small*."
+  },
+  {
+   "id": "hedging-vague-language-25",
+   "type": "order",
+   "words": [
+    "This",
+    "may",
+    "explain",
+    "the",
+    "difference",
+    "to",
+    "some",
+    "extent"
+   ],
+   "answer": [
+    "This may explain the difference to some extent",
+    "To some extent this may explain the difference",
+    "To some extent, this may explain the difference"
+   ],
+   "hint": "Це певною мірою може пояснити різницю.",
+   "why": "Два пом'якшувачі: модальне *may* і *to some extent* — у кінці або на початку."
+  }
+ ]
+}

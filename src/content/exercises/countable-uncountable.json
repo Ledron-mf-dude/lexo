@@ -19,11 +19,11 @@
    "q": "How ___ money do you have?",
    "options": [
     "many",
-    "much",
     "a few",
+    "much",
     "few"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*money* — нелічильне (гроші як маса), тому *How much*. *How many* можна про купюри: *How many coins?*"
   },
   {
@@ -55,11 +55,11 @@
    "q": "Which sentence is correct?",
    "options": [
     "The news are bad.",
-    "The news is bad.",
+    "A news is bad.",
     "The newses is bad.",
-    "A news is bad."
+    "The news is bad."
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*news* закінчується на *-s*, але це нелічильне слово в однині: *The news is bad.* *are* — дієслово множини, а *news* в однині; *newses* не існує; *a news* — нелічильне не бере *a*."
   },
   {
@@ -68,11 +68,11 @@
    "q": "There isn't ___ milk in the fridge.",
    "options": [
     "some",
-    "any",
     "a",
+    "any",
     "many"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "У запереченні — *any*: *There isn't any milk.* *some* вживаємо у ствердженнях і пропозиціях."
   },
   {
@@ -94,11 +94,11 @@
    "q": "How ___ books do you have?",
    "options": [
     "much",
-    "many",
+    "little",
     "a little",
-    "little"
+    "many"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*books* — лічильне у множині, тому *How many*. *much / little* — для нелічильних."
   },
   {
@@ -107,11 +107,11 @@
    "q": "Please buy two ___ of bread.",
    "options": [
     "breads",
-    "loaves",
     "loaf",
+    "loaves",
     "bread"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*bread* нелічильне, тому рахуємо буханцями: *two loaves of bread*. *loaf* — однина, *loaves* — множина."
   },
   {
@@ -297,11 +297,11 @@
    "q": "She has beautiful long ___.",
    "options": [
     "hairs",
-    "hair",
+    "the hairs",
     "a hair",
-    "the hairs"
+    "hair"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Волосся на голові загалом — нелічильне *hair*. *hairs* — окремі волосини (*There are two hairs in my soup*)."
   },
   {
@@ -309,12 +309,12 @@
    "type": "choice",
    "q": "I've been to Paris three ___.",
    "options": [
-    "time",
     "times",
+    "time",
     "timing",
     "a time"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*time* у значенні «раз» лічильне: *three times*. «Час» (*time*) — нелічильне."
   },
   {
@@ -336,11 +336,11 @@
    "q": "Is there ___ for one more person in the car?",
    "options": [
     "a room",
-    "room",
     "rooms",
+    "room",
     "the rooms"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*room* у значенні «місце, простір» — нелічильне, без *a*: *Is there room for one more person?* *a room* — кімната."
   },
   {
@@ -360,6 +360,185 @@
     "furniture"
    ],
    "why": "*furniture* — нелічильне: *some new furniture*, без *-s*."
+  },
+  {
+   "id": "countable-uncountable-30",
+   "type": "fill",
+   "q": "There ___ some milk in the fridge.",
+   "answer": [
+    "is"
+   ],
+   "why": "*milk* — нелічильне, тому дієслово в однині: *There is some milk.* Порівняйте з лічильними в множині: *There are some eggs.*"
+  },
+  {
+   "id": "countable-uncountable-31",
+   "type": "fill",
+   "q": "How ___ eggs do we need for the cake?",
+   "answer": [
+    "many"
+   ],
+   "why": "*eggs* — лічильні в множині, тому *how many*. *How much* — для нелічильних: *How much flour do we need?*"
+  },
+  {
+   "id": "countable-uncountable-32",
+   "type": "fill",
+   "q": "Where's the money? — ___ is on the table.",
+   "answer": [
+    "It"
+   ],
+   "why": "*money* — нелічильне, тому його замінює *it* з дієсловом в однині, хоча українською «гроші — вони»: *It is on the table.*"
+  },
+  {
+   "id": "countable-uncountable-33",
+   "type": "fill",
+   "q": "Could I have a ___ of bread with my soup?",
+   "answer": [
+    "slice",
+    "piece"
+   ],
+   "why": "*bread* — нелічильне, тому рахуємо його через одиницю: *a slice of bread* (скибка) або *a piece of bread* (шматок). *a bread* не кажуть.",
+   "hint": "(скибку)"
+  },
+  {
+   "id": "countable-uncountable-34",
+   "type": "fill",
+   "q": "We had a great ___ to the mountains.",
+   "answer": [
+    "trip"
+   ],
+   "why": "*travel* як іменник — нелічильне («подорожі загалом»), тому з *a* не вживається. Одна поїздка — *a trip* (або *a journey*): *We had a great trip.*",
+   "hint": "(travel / trip)"
+  },
+  {
+   "id": "countable-uncountable-35",
+   "type": "order",
+   "words": [
+    "How",
+    "much",
+    "money",
+    "do",
+    "you",
+    "need"
+   ],
+   "answer": [
+    "How much money do you need"
+   ],
+   "why": "*money* — нелічильне, тому *how much*, не *how many*.",
+   "hint": "Скільки грошей тобі потрібно?"
+  },
+  {
+   "id": "countable-uncountable-36",
+   "type": "order",
+   "words": [
+    "The",
+    "furniture",
+    "in",
+    "this",
+    "room",
+    "is",
+    "new"
+   ],
+   "answer": [
+    "The furniture in this room is new"
+   ],
+   "why": "*furniture* — нелічильне: без *-s* і з дієсловом в однині (*is*), хоча українською «меблі нові».",
+   "hint": "Меблі в цій кімнаті нові."
+  },
+  {
+   "id": "countable-uncountable-37",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "some",
+    "cheese",
+    "in",
+    "the",
+    "fridge"
+   ],
+   "answer": [
+    "There is some cheese in the fridge"
+   ],
+   "why": "*cheese* — нелічильне: *there is* + *some cheese*.",
+   "hint": "У холодильнику є сир."
+  },
+  {
+   "id": "countable-uncountable-38",
+   "type": "order",
+   "words": [
+    "I",
+    "would",
+    "like",
+    "two",
+    "bottles",
+    "of",
+    "water",
+    "please"
+   ],
+   "answer": [
+    "I would like two bottles of water please",
+    "I would like two bottles of water, please"
+   ],
+   "why": "Нелічильне рахуємо через одиницю, і множину отримує саме вона: *two bottles of water*, а не *two waters of bottle*.",
+   "hint": "Мені дві пляшки води, будь ласка."
+  },
+  {
+   "id": "countable-uncountable-39",
+   "type": "order",
+   "words": [
+    "She",
+    "gave",
+    "me",
+    "a",
+    "lot",
+    "of",
+    "useful",
+    "information"
+   ],
+   "answer": [
+    "She gave me a lot of useful information"
+   ],
+   "why": "*information* — нелічильне: без *-s* і без *an*. *a lot of* підходить і до лічильних, і до нелічильних.",
+   "hint": "Вона дала мені багато корисної інформації."
+  },
+  {
+   "id": "countable-uncountable-40",
+   "type": "choice",
+   "q": "I'm looking for ___ in a bank.",
+   "options": [
+    "a work",
+    "works",
+    "job",
+    "a job"
+   ],
+   "answer": 3,
+   "why": "*work* (робота, праця) — нелічильне, тому *a work* неможливо. *job* — лічильне, і в однині йому потрібен артикль: *a job*. Правильно також *I'm looking for work*, але такого варіанта тут немає."
+  },
+  {
+   "id": "countable-uncountable-41",
+   "type": "choice",
+   "q": "This information ___ very useful.",
+   "options": [
+    "are",
+    "were",
+    "is",
+    "have"
+   ],
+   "answer": 2,
+   "why": "Нелічильні іменники завжди узгоджуються з дієсловом в однині: *This information is useful.* *are / were* — для множини."
+  },
+  {
+   "id": "countable-uncountable-42",
+   "type": "choice",
+   "q": "We haven't got ___ chairs for everyone.",
+   "options": [
+    "much",
+    "a little",
+    "an",
+    "many"
+   ],
+   "answer": 3,
+   "why": "*chairs* — лічильні в множині, тому *many*. *much* і *a little* — лише з нелічильними (*much time, a little water*), а *an* — лише з одниною."
   }
  ]
 }

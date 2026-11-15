@@ -233,6 +233,141 @@
     "What happened was that the car broke down"
    ],
    "why": "Виділення події — *What happened was that…*"
+  },
+  {
+   "id": "cleft-advanced-19",
+   "type": "choice",
+   "q": "It's not so much the salary ___ the long hours that bothers me.",
+   "options": [
+    "but",
+    "as",
+    "than",
+    "like"
+   ],
+   "answer": 1,
+   "why": "Сталий зворот *not so much X as Y* — «не стільки X, скільки Y». Друга частина вводиться через *as*; *but* і *than* у цій парі — типові помилки."
+  },
+  {
+   "id": "cleft-advanced-20",
+   "type": "choice",
+   "q": "___ he managed to get a ticket is a complete mystery to me.",
+   "options": [
+    "How did",
+    "What",
+    "How",
+    "That how"
+   ],
+   "answer": 2,
+   "why": "Підрядне з *how* у ролі підмета має прямий порядок: *How he managed… is a mystery.* *How did he manage* — порядок питання; *What* не поєднується з *managed to get* як спосіб."
+  },
+  {
+   "id": "cleft-advanced-21",
+   "type": "choice",
+   "q": "Where I disagree with you ___ on the question of funding.",
+   "options": [
+    "are",
+    "does",
+    "it is",
+    "is"
+   ],
+   "answer": 3,
+   "why": "Wh-речення з *where* у ролі підмета вимагає дієслова в однині: *Where I disagree… is on the question…* *it is* — зайвий підмет; *are* — множина."
+  },
+  {
+   "id": "cleft-advanced-22",
+   "type": "choice",
+   "q": "The flat was tiny. ___, the rent was outrageous.",
+   "options": [
+    "What more",
+    "What's more",
+    "That's more",
+    "All the more"
+   ],
+   "answer": 1,
+   "why": "*What's more* — «до того ж»: вводить ще один аргумент у тому самому напрямку. *What more* без *'s* — це питання «що ще?»; *All the more* означає «тим більше» і не стоїть сам на початку."
+  },
+  {
+   "id": "cleft-advanced-23",
+   "type": "choice",
+   "q": "It is precisely for this reason ___ the proposal was rejected.",
+   "options": [
+    "why",
+    "because",
+    "that",
+    "which"
+   ],
+   "answer": 2,
+   "why": "It-cleft із виділеною обставиною причини: *It is … for this reason that…* *why* і *because* дублювали б значення причини; *which* тут не вводить cleft."
+  },
+  {
+   "id": "cleft-advanced-24",
+   "type": "fill",
+   "q": "Why she chose that university ___ a mystery to her parents.",
+   "answer": [
+    "is",
+    "was",
+    "remains",
+    "remained"
+   ],
+   "why": "Підрядне *Why she chose…* — підмет у однині; підходять *is / was / remains / remained* залежно від часу. Порядок у підрядному прямий."
+  },
+  {
+   "id": "cleft-advanced-25",
+   "type": "fill",
+   "q": "It wasn't so much what she said ___ the way she said it.",
+   "answer": [
+    "as"
+   ],
+   "why": "*not so much X as Y* — «не стільки те, що вона сказала, скільки те, як». Друга частина — з *as*."
+  },
+  {
+   "id": "cleft-advanced-26",
+   "type": "fill",
+   "q": "All I did ___ ask if she was okay, and she burst into tears.",
+   "answer": [
+    "was"
+   ],
+   "why": "*All I did was* + інфінітив без *to*: «я лише запитав». Дієслово *be* у минулому, як і *did*."
+  },
+  {
+   "id": "cleft-advanced-27",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "this",
+    "question",
+    "that",
+    "the",
+    "study",
+    "addresses"
+   ],
+   "answer": [
+    "It is this question that the study addresses"
+   ],
+   "hint": "Саме на це питання відповідає дослідження.",
+   "why": "Академічний it-cleft: *It is* + виділене (*this question*) + *that* + решта речення."
+  },
+  {
+   "id": "cleft-advanced-28",
+   "type": "order",
+   "words": [
+    "What",
+    "I'd",
+    "like",
+    "to",
+    "know",
+    "is",
+    "who",
+    "paid",
+    "for",
+    "it"
+   ],
+   "answer": [
+    "What I'd like to know is who paid for it"
+   ],
+   "hint": "Я хотів би знати, хто за це заплатив.",
+   "why": "Wh-cleft: *What I'd like to know is* + непряме питання з прямим порядком: *who paid for it* (*who* — підмет)."
   }
  ]
 }

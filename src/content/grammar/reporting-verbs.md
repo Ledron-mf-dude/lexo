@@ -2,6 +2,7 @@
 title: Reporting verbs: admit doing, refuse to do, suggest…
 category: Непряма мова
 levels: [B1+]
+aliases: [Reporting verbs, Дієслова звітування, Дієслова для передачі мови]
 tags: [reporting verbs, admit, deny, refuse, promise, suggest, advise, warn, apologise, accuse, insist, дієслова звітування, непряма мова]
 ---
 
@@ -28,6 +29,34 @@ tags: [reporting verbs, admit, deny, refuse, promise, suggest, advise, warn, apo
 | "Sorry I'm late." | She **apologised for being late**. |
 | "You stole the money!" | He **accused her of stealing** the money. |
 | "Well done!" | They **congratulated me on winning**. |
+
+## Особа + that
+
+Деякі дієслова вимагають назвати, **кому** сказано, а далі — *that*:
+
+| Дієслово | Приклад |
+| --- | --- |
+| **tell** | She **told me (that)** the shop was closed. |
+| **remind** | He **reminded us that** the deadline was Friday. |
+| **warn** | They **warned him that** the road was icy. |
+| **assure** | The doctor **assured her that** it was nothing serious. |
+| **inform** | We **informed the guests that** dinner was ready. |
+| **persuade / convince** | I **convinced them that** I was right. |
+
+Без особи їх не вживають: *He told that…* / *She assured that…* — помилка. Навпаки, *say, explain, suggest, admit, mention* особу беруть тільки через *to*: *He explained **to us** that…*
+
+## Одне дієслово — кілька схем
+
+| Дієслово | Схеми |
+| --- | --- |
+| **promise** | He promised **to come**. / He promised **(me) that** he would come. |
+| **admit, deny** | She admitted **taking** it. / She admitted **that** she had taken it. |
+| **agree** | They agreed **to wait**. / They agreed **that** it was too late. |
+| **advise, recommend** | He advised **me to wait**. / He advised **waiting**. |
+| **warn** | She warned **me not to touch** it. / She warned **me that** it was hot. |
+| **threaten** | He threatened **to call** the police. |
+
+Після дієслова з *-ing* про ранішу дію можна (але не обов'язково) сказати *having* + третя форма: *He denied **having seen** her.* = *He denied **seeing** her.*
 
 ## Suggest: три способи
 
@@ -82,5 +111,8 @@ tags: [reporting verbs, admit, deny, refuse, promise, suggest, advise, warn, apo
 - ✗ *They explained me the rule.* → ✓ *They explained the rule **to me**.*
 - ✗ *He objected to pay.* → ✓ *He objected to **paying**.*
 - ✗ *He explained me why he was late.* → ✓ *He explained **to me** why he was late.* / *He explained why he was late.*
+- ✗ *The manager assured that the problem would be solved.* → ✓ *The manager assured **us** that the problem would be solved.*
+- ✗ *She refused helping me with the report.* → ✓ *She refused **to help** me with the report.*
+- ✗ *They congratulated me for passing the exam.* → ✓ *They congratulated me **on** passing the exam.*
 
 Про основні правила зсуву часів — «Reported speech».

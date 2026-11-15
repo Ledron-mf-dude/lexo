@@ -1,0 +1,399 @@
+{
+ "questions": [
+  {
+   "id": "emphasis-do-does-did-1",
+   "type": "choice",
+   "q": "— You don't like my cooking. — That's not true! I ___ like it!",
+   "options": [
+    "do",
+    "does",
+    "am",
+    "did"
+   ],
+   "answer": 0,
+   "why": "Заперечуємо чужу думку про теперішнє: *I do like it!* Для *I* — *do*. *does* — для третьої особи; *am like* — неграматично; *did* — минуле."
+  },
+  {
+   "id": "emphasis-do-does-did-2",
+   "type": "choice",
+   "q": "She ___ look tired. Has she been working late?",
+   "options": [
+    "do",
+    "does",
+    "is",
+    "did"
+   ],
+   "answer": 1,
+   "why": "Підмет *She* — третя особа, Present Simple, тому *does* + базова форма: *She does look tired.* *is look* неграматично; *do* — не для *she*."
+  },
+  {
+   "id": "emphasis-do-does-did-3",
+   "type": "choice",
+   "q": "— Why didn't you tell me about the party? — I ___ tell you! You weren't listening.",
+   "options": [
+    "do",
+    "was",
+    "did",
+    "have"
+   ],
+   "answer": 2,
+   "why": "Мова про минуле (*didn't you tell*), тому *I did tell you!* — «я ж казав!». *do* — теперішній час; *was tell* і *have tell* — неграматично."
+  },
+  {
+   "id": "emphasis-do-does-did-4",
+   "type": "choice",
+   "q": "I did ___ to call you, but your phone was off.",
+   "options": [
+    "tried",
+    "trying",
+    "tries",
+    "try"
+   ],
+   "answer": 3,
+   "why": "Після *did* — базова форма: *I did try…* Минулий час уже показує *did*, тому *tried* — помилка."
+  },
+  {
+   "id": "emphasis-do-does-did-5",
+   "type": "choice",
+   "q": "— You're not listening to me! — I ___ listening!",
+   "options": [
+    "am",
+    "do",
+    "does",
+    "do am"
+   ],
+   "answer": 0,
+   "why": "У реченні є *be* (*am listening*), тому *do* не додаємо, а наголошуємо саме *am*: *I AM listening!* *do / do am* — помилка."
+  },
+  {
+   "id": "emphasis-do-does-did-6",
+   "type": "choice",
+   "q": "— I don't think he can swim. — He ___ swim! He was in the school team.",
+   "options": [
+    "does",
+    "can",
+    "do can",
+    "does can"
+   ],
+   "answer": 1,
+   "why": "З модальним *can* допоміжне *do* не вживаємо; наголошуємо саме *can*: *He CAN swim!*"
+  },
+  {
+   "id": "emphasis-do-does-did-7",
+   "type": "choice",
+   "q": "___ come in! The kettle has just boiled.",
+   "options": [
+    "Did",
+    "Does",
+    "Do",
+    "Are"
+   ],
+   "answer": 2,
+   "why": "*Do* перед наказом робить запрошення теплішим: *Do come in!* *Does / Did* у наказах не вживаються."
+  },
+  {
+   "id": "emphasis-do-does-did-8",
+   "type": "choice",
+   "q": "He ___ have some good ideas, but he never finishes anything.",
+   "options": [
+    "is",
+    "do",
+    "has",
+    "does"
+   ],
+   "answer": 3,
+   "why": "Поступка «таки…, але»: *He does have good ideas, but…* *have* тут — «мати», звичайне дієслово, тому *does* + базова форма *have*. *has have* і *is have* — неграматично."
+  },
+  {
+   "id": "emphasis-do-does-did-9",
+   "type": "choice",
+   "q": "Now that I've got a job, I'd like a flat ___.",
+   "options": [
+    "of my own",
+    "of mine own",
+    "my own of",
+    "own"
+   ],
+   "answer": 0,
+   "why": "З неозначеним артиклем — *a flat of my own*. *own* стоїть лише після присвійного слова; *mine own* — застаріле."
+  },
+  {
+   "id": "emphasis-do-does-did-10",
+   "type": "choice",
+   "q": "My grandfather built this house ___ — nobody helped him.",
+   "options": [
+    "on himself",
+    "on his own",
+    "by his own",
+    "of his own"
+   ],
+   "answer": 1,
+   "why": "«Сам, самотужки» — *on his own* (або *by himself*). *on himself* і *by his own* — змішування двох виразів; *of his own* — «власний», інше значення."
+  },
+  {
+   "id": "emphasis-do-does-did-11",
+   "type": "choice",
+   "q": "That's ___ song they played at our wedding!",
+   "options": [
+    "very",
+    "a very",
+    "the very",
+    "the most"
+   ],
+   "answer": 2,
+   "why": "«Саме та пісня» — *the very song*. *very* без *the* підсилює прикметник, а не іменник; *a very song* — неграматично."
+  },
+  {
+   "id": "emphasis-do-does-did-12",
+   "type": "choice",
+   "q": "It was ___ boring film that I fell asleep.",
+   "options": [
+    "so",
+    "such",
+    "so a",
+    "such a"
+   ],
+   "answer": 3,
+   "why": "Лічильний іменник в однині з прикметником — *such a boring film*. *so* — перед прикметником без іменника (*so boring*); *so a* — неграматично."
+  },
+  {
+   "id": "emphasis-do-does-did-13",
+   "type": "choice",
+   "q": "Thank you very much ___ for your help.",
+   "options": [
+    "indeed",
+    "at all",
+    "whatsoever",
+    "the very"
+   ],
+   "answer": 0,
+   "why": "*very much indeed* — сильна подяка (BrE, трохи формально). *at all* і *whatsoever* — для заперечень; *the very* — перед іменником."
+  },
+  {
+   "id": "emphasis-do-does-did-14",
+   "type": "choice",
+   "q": "There's no reason ___ to change the plan.",
+   "options": [
+    "at all of",
+    "whatsoever",
+    "indeed",
+    "very"
+   ],
+   "answer": 1,
+   "why": "Після *no* + іменник підсилення — *whatsoever*: *no reason whatsoever*. Тут годилося б і *at all*, але *at all of* — неграматично; *indeed* і *very* тут не підсилюють заперечення."
+  },
+  {
+   "id": "emphasis-do-does-did-15",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "I did enjoyed the concert.",
+    "I do enjoyed the concert.",
+    "I did enjoy the concert.",
+    "I enjoyed did the concert."
+   ],
+   "answer": 2,
+   "why": "Минуле з наголосом: *did* + базова форма *enjoy*: *I did enjoy the concert.*"
+  },
+  {
+   "id": "emphasis-do-does-did-16",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "I do am happy for you.",
+    "I do be happy for you.",
+    "I does be happy for you.",
+    "I am happy for you."
+   ],
+   "answer": 3,
+   "why": "З *be* емфатичне *do* не вживаємо: наголошуємо *am* — *I AM happy for you.* Решта варіантів неграматичні."
+  },
+  {
+   "id": "emphasis-do-does-did-17",
+   "type": "fill",
+   "q": "I ___ hope you'll be able to come to the wedding.",
+   "hint": "Щире підсилення, теперішній час.",
+   "answer": [
+    "do",
+    "really"
+   ],
+   "why": "*I do hope…* — «я дуже сподіваюся». Підходить і *I really hope*: обидва підсилюють дієслово."
+  },
+  {
+   "id": "emphasis-do-does-did-18",
+   "type": "fill",
+   "q": "My brother ___ eat vegetables — he just doesn't like carrots.",
+   "hint": "Заперечуємо думку, що він їх зовсім не їсть.",
+   "answer": [
+    "does"
+   ],
+   "why": "Третя особа, Present Simple: *My brother does eat vegetables* — «таки їсть». Після *does* — базова форма *eat*."
+  },
+  {
+   "id": "emphasis-do-does-did-19",
+   "type": "fill",
+   "q": "We ___ warn you about the weather, but you didn't listen!",
+   "answer": [
+    "did"
+   ],
+   "why": "Минуле (*didn't listen*), наголос на тому, що ми попереджали: *We did warn you.*"
+  },
+  {
+   "id": "emphasis-do-does-did-20",
+   "type": "fill",
+   "q": "She doesn't eat meat ___ all.",
+   "answer": [
+    "at"
+   ],
+   "why": "*not … at all* — «зовсім не»: *She doesn't eat meat at all.*"
+  },
+  {
+   "id": "emphasis-do-does-did-21",
+   "type": "fill",
+   "q": "It's my ___ car. I bought it last year.",
+   "answer": [
+    "own"
+   ],
+   "why": "*my own* + іменник — «мій власний»: *It's my own car.*"
+  },
+  {
+   "id": "emphasis-do-does-did-22",
+   "type": "fill",
+   "q": "You speak English ___ well! Where did you learn it?",
+   "answer": [
+    "so",
+    "really"
+   ],
+   "why": "Підсилення прислівника — *so well* або *really well*. *such* — лише з іменником."
+  },
+  {
+   "id": "emphasis-do-does-did-23",
+   "type": "fill",
+   "q": "They are ___ nice people. You'll love them.",
+   "answer": [
+    "such",
+    "really",
+    "very"
+   ],
+   "why": "Іменник у множині з прикметником — *such nice people* (без *a*). Підходять і *really / very nice people*."
+  },
+  {
+   "id": "emphasis-do-does-did-24",
+   "type": "fill",
+   "q": "We arrived at the ___ last minute, just before the doors closed.",
+   "answer": [
+    "very"
+   ],
+   "why": "*at the very last minute* — «в останню мить»: *the very* підсилює *last*."
+  },
+  {
+   "id": "emphasis-do-does-did-25",
+   "type": "order",
+   "words": [
+    "I",
+    "do",
+    "like",
+    "your",
+    "new",
+    "glasses"
+   ],
+   "answer": [
+    "I do like your new glasses"
+   ],
+   "hint": "Мені справді подобаються твої нові окуляри.",
+   "why": "*do* + базова форма *like* — щире підсилення."
+  },
+  {
+   "id": "emphasis-do-does-did-26",
+   "type": "order",
+   "words": [
+    "She",
+    "did",
+    "say",
+    "she",
+    "would",
+    "be",
+    "late"
+   ],
+   "answer": [
+    "She did say she would be late"
+   ],
+   "hint": "Вона ж казала, що запізниться.",
+   "why": "*did* + базова форма *say* — підтверджуємо, що вона це казала."
+  },
+  {
+   "id": "emphasis-do-does-did-27",
+   "type": "order",
+   "words": [
+    "Do",
+    "help",
+    "yourself",
+    "to",
+    "some",
+    "cake"
+   ],
+   "answer": [
+    "Do help yourself to some cake"
+   ],
+   "hint": "Пригощайтеся тортом!",
+   "why": "*Do* + наказ — тепле запрошення; *help yourself to* — «пригощайтеся»."
+  },
+  {
+   "id": "emphasis-do-does-did-28",
+   "type": "order",
+   "words": [
+    "He",
+    "lives",
+    "on",
+    "his",
+    "own",
+    "in",
+    "a",
+    "small",
+    "flat"
+   ],
+   "answer": [
+    "He lives on his own in a small flat"
+   ],
+   "hint": "Він живе сам у маленькій квартирі.",
+   "why": "*on his own* — «сам, без інших»."
+  },
+  {
+   "id": "emphasis-do-does-did-29",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "understand",
+    "this",
+    "at",
+    "all"
+   ],
+   "answer": [
+    "I don't understand this at all"
+   ],
+   "hint": "Я зовсім цього не розумію.",
+   "why": "*at all* стоїть у кінці заперечного речення."
+  },
+  {
+   "id": "emphasis-do-does-did-30",
+   "type": "order",
+   "words": [
+    "I",
+    "did",
+    "try",
+    "but",
+    "I",
+    "couldn't",
+    "open",
+    "it"
+   ],
+   "answer": [
+    "I did try but I couldn't open it",
+    "I did try, but I couldn't open it"
+   ],
+   "hint": "Я таки намагався, але не зміг відкрити.",
+   "why": "Поступка: *I did try, but…* — визнаємо зусилля, а далі «але»."
+  }
+ ]
+}

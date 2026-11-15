@@ -1,0 +1,458 @@
+{
+ "questions": [
+  {
+   "id": "time-clauses-1",
+   "type": "choice",
+   "q": "I'll send you a message when I ___ at the hotel.",
+   "options": [
+    "will arrive",
+    "arrive",
+    "arrived",
+    "would arrive"
+   ],
+   "answer": 1,
+   "why": "Після *when* про майбутнє — Present Simple: *when I arrive*. *will arrive* — калька з української («коли приїду»): *will* стоїть лише в головній частині (*I'll send*). *arrived* і *would arrive* — про минуле чи нереальне."
+  },
+  {
+   "id": "time-clauses-2",
+   "type": "choice",
+   "q": "I was having a shower when the doorbell ___.",
+   "options": [
+    "was ringing",
+    "rings",
+    "rang",
+    "has rung"
+   ],
+   "answer": 2,
+   "why": "Довга дія-тло — Past Continuous (*was having*), коротка дія, що її перериває, — Past Simple: *the doorbell rang*. *was ringing* зробило б обидві дії тлом; *rings* і *has rung* — теперішні часи, а розповідь про минуле."
+  },
+  {
+   "id": "time-clauses-3",
+   "type": "choice",
+   "q": "___ I was waiting for the bus, I read the news on my phone.",
+   "options": [
+    "During",
+    "Until",
+    "By the time",
+    "While"
+   ],
+   "answer": 3,
+   "why": "Дві дії тривають одночасно — *While* + Past Continuous. *During* — прийменник, після нього іменник (*during the journey*), а не підмет із дієсловом. *Until* означає «доки не», *By the time* — «на той час, як»; обидва не описують тло."
+  },
+  {
+   "id": "time-clauses-4",
+   "type": "choice",
+   "q": "We stayed on the beach ___ it got dark.",
+   "options": [
+    "until",
+    "while",
+    "by the time",
+    "as soon as"
+   ],
+   "answer": 0,
+   "why": "Дія тривала **до** моменту — *until it got dark*. *while* потребує тривалої дії-тла, а *got dark* — момент; *by the time* показує, що інша дія вже завершилася; *as soon as* — «щойно»: тоді вони були б на пляжі лише після настання темряви."
+  },
+  {
+   "id": "time-clauses-5",
+   "type": "choice",
+   "q": "By the time we reached the station, the train ___.",
+   "options": [
+    "has already left",
+    "already leaves",
+    "had already left",
+    "was already leaving for an hour"
+   ],
+   "answer": 2,
+   "why": "*By the time* + Past Simple, а дія, що сталася раніше, — Past Perfect: *the train had already left*. *has left* і *leaves* — теперішні часи, не узгоджуються з *reached*; *was leaving for an hour* — потяг не може «відходити» годину."
+  },
+  {
+   "id": "time-clauses-6",
+   "type": "choice",
+   "q": "Please don't start eating ___ everyone is at the table.",
+   "options": [
+    "while",
+    "until",
+    "since",
+    "as"
+   ],
+   "answer": 1,
+   "why": "«Не починайте, доки всі не сядуть» — заперечна головна частина + *until*: «не раніше, ніж». *while* і *as* означали б «поки всі за столом — не їжте», що безглуздо; *since* — «відколи», потребує Present Perfect."
+  },
+  {
+   "id": "time-clauses-7",
+   "type": "choice",
+   "q": "___ I heard the news, I phoned my sister. I didn't wait a minute.",
+   "options": [
+    "As soon as",
+    "While",
+    "Until",
+    "Before"
+   ],
+   "answer": 0,
+   "why": "Друга дія сталася одразу після першої — *As soon as* («щойно»). *While* — про одночасні тривалі дії; *Until* — «доки не»; *Before* перевернуло б порядок: подзвонити до того, як почув, неможливо."
+  },
+  {
+   "id": "time-clauses-8",
+   "type": "choice",
+   "q": "Which sentence has correct punctuation?",
+   "options": [
+    "When I got home I made, some tea.",
+    "I made some tea, when I got home.",
+    "When I got home, I made some tea.",
+    "When, I got home I made some tea."
+   ],
+   "answer": 2,
+   "why": "Підрядне часу на початку речення відокремлюють комою: *When I got home, I made some tea.* Якщо воно стоїть після головного, кому не ставлять (на відміну від української), тому другий варіант хибний. Кома після *made* чи *When* розриває частину речення."
+  },
+  {
+   "id": "time-clauses-9",
+   "type": "choice",
+   "q": "She always checks her emails ___ she starts work.",
+   "options": [
+    "during",
+    "before",
+    "until",
+    "by the time"
+   ],
+   "answer": 1,
+   "why": "Звична послідовність: спершу пошта, потім робота — *before she starts work*. *during* — прийменник, після нього не стоїть підмет із дієсловом; *until* означало б, що вона перевіряє пошту безперервно аж до початку роботи — зі словом *always* про разову дію це не поєднується; *by the time* вимагає завершеної дії в головній частині."
+  },
+  {
+   "id": "time-clauses-10",
+   "type": "choice",
+   "q": "After ___ school, my brother worked in a café for a year.",
+   "options": [
+    "he finishes",
+    "to finish",
+    "finish",
+    "finishing"
+   ],
+   "answer": 3,
+   "why": "Підмет той самий (*my brother*), тому після *after* можна поставити форму на *-ing*: *After finishing school*. *to finish* і *finish* після *after* не вживають; *he finishes* — теперішній час, а розповідь про минуле (*worked*)."
+  },
+  {
+   "id": "time-clauses-11",
+   "type": "choice",
+   "q": "When Olena arrived, we ___ dinner, so she joined us at the table.",
+   "options": [
+    "were having",
+    "had had",
+    "have",
+    "have had"
+   ],
+   "answer": 0,
+   "why": "Вечеря ще тривала, коли прийшла Олена (вона приєдналася) — Past Continuous: *we were having dinner*. *had had* означало б, що вечеря вже скінчилася; *have* і *have had* — теперішні часи."
+  },
+  {
+   "id": "time-clauses-12",
+   "type": "choice",
+   "q": "___ you have signed the form, you can't change your answers.",
+   "options": [
+    "Until",
+    "While",
+    "Once",
+    "During"
+   ],
+   "answer": 2,
+   "why": "*Once* — «щойно, коли вже»: після підпису змінити нічого не можна. *Until* дало б протилежний зміст («доки не підпишете — не можна»); *While* потребує тривалої дії; *During* — прийменник перед іменником."
+  },
+  {
+   "id": "time-clauses-13",
+   "type": "choice",
+   "q": "I'll wait here until you ___ back.",
+   "options": [
+    "won't come",
+    "will come",
+    "don't come",
+    "come"
+   ],
+   "answer": 3,
+   "why": "Після *until* — Present Simple і **без заперечення**: *until you come back*. Українське «доки не повернешся» містить «не», англійське *until* — ні, тому *don't come* і *won't come* хибні; *will come* — *will* після сполучників часу не ставлять."
+  },
+  {
+   "id": "time-clauses-14",
+   "type": "choice",
+   "q": "___ I was a student, I shared a flat with three friends.",
+   "options": [
+    "When",
+    "As soon as",
+    "Until",
+    "By the time"
+   ],
+   "answer": 0,
+   "why": "Про період життя — *When I was a student*. *As soon as* — «щойно» (одна мить); *Until* — «доки не»; *By the time* вимагало б у головній частині дії, завершеної раніше (Past Perfect)."
+  },
+  {
+   "id": "time-clauses-15",
+   "type": "choice",
+   "q": "Which sentence means that the meeting was already over?",
+   "options": [
+    "When I arrived, the meeting was finishing.",
+    "When I arrived, the meeting had finished.",
+    "When I arrived, the meeting finished.",
+    "When I arrived, the meeting finishes."
+   ],
+   "answer": 1,
+   "why": "Past Perfect показує дію, завершену до іншої минулої: *the meeting had finished* — коли я прийшов, зустріч уже скінчилася. *was finishing* — саме закінчувалася; *finished* — скінчилася після мого приходу; *finishes* — теперішній час, не узгоджується з *arrived*."
+  },
+  {
+   "id": "time-clauses-16",
+   "type": "choice",
+   "q": "He hurt his back while ___ the sofa upstairs.",
+   "options": [
+    "carried",
+    "carry",
+    "he carries",
+    "carrying"
+   ],
+   "answer": 3,
+   "why": "Той самий підмет (*he*) — після *while* можна поставити форму на *-ing*: *while carrying* = *while he was carrying*. *carried* і *carry* без підмета неможливі; *he carries* — теперішній час, а дія в минулому (*hurt*)."
+  },
+  {
+   "id": "time-clauses-17",
+   "type": "choice",
+   "q": "When it ___, I usually take the bus to work.",
+   "options": [
+    "will rain",
+    "rained",
+    "rains",
+    "is going to rain"
+   ],
+   "answer": 2,
+   "why": "Звичка — Present Simple в обох частинах: *When it rains, I usually take the bus.* *will rain* і *is going to rain* після *when* не ставлять; *rained* — минулий час, а *usually take* — теперішній."
+  },
+  {
+   "id": "time-clauses-18",
+   "type": "fill",
+   "q": "We'll have dinner as soon as Dad ___ (get) home.",
+   "answer": [
+    "gets"
+   ],
+   "why": "Після *as soon as* про майбутнє — Present Simple: *as soon as Dad gets home* (третя особа однини, тому *-s*). *will get* тут помилка."
+  },
+  {
+   "id": "time-clauses-19",
+   "type": "fill",
+   "q": "While I ___ (walk) the dog, it started to rain.",
+   "answer": [
+    "was walking"
+   ],
+   "why": "Тривала дія-тло після *while* — Past Continuous: *I was walking*. Коротка дія (*started*) — Past Simple."
+  },
+  {
+   "id": "time-clauses-20",
+   "type": "fill",
+   "q": "I fell asleep ___ I was watching a film. (поки)",
+   "answer": [
+    "while",
+    "when",
+    "as"
+   ],
+   "why": "«Поки я дивився фільм» — тло для короткої дії: найтиповіше *while*, можна також *when* або *as*. *during* не підходить: після нього стоїть іменник (*during the film*)."
+  },
+  {
+   "id": "time-clauses-21",
+   "type": "fill",
+   "q": "Wait here ___ I come back. (доки не)",
+   "answer": [
+    "until",
+    "till"
+   ],
+   "why": "«Доки не повернуся» — *until I come back* (розмовно *till*). Заперечення після *until* не потрібне."
+  },
+  {
+   "id": "time-clauses-22",
+   "type": "fill",
+   "q": "By the time the guests arrived, I ___ (cook) everything.",
+   "answer": [
+    "had cooked"
+   ],
+   "why": "*By the time* + Past Simple; дія, завершена до цього моменту, — Past Perfect: *I had cooked everything*."
+  },
+  {
+   "id": "time-clauses-23",
+   "type": "fill",
+   "q": "Always look both ways ___ you cross the road. (перш ніж)",
+   "answer": [
+    "before"
+   ],
+   "why": "«Перш ніж переходити» — *before you cross*: спершу подивитися, потім переходити. Правило на всі випадки — Present Simple."
+  },
+  {
+   "id": "time-clauses-24",
+   "type": "fill",
+   "q": "___ we had lunch, we went for a walk in the park. (після того як)",
+   "answer": [
+    "After"
+   ],
+   "why": "«Після того як» — просто *After* + підмет і дієслово, без *that*. Підрядне на початку — після нього кома."
+  },
+  {
+   "id": "time-clauses-25",
+   "type": "fill",
+   "q": "When the film ___ (end), everyone clapped.",
+   "answer": [
+    "ended",
+    "had ended"
+   ],
+   "why": "Дві короткі дії одна за одною в минулому — Past Simple + Past Simple: *When the film ended, everyone clapped.*"
+  },
+  {
+   "id": "time-clauses-26",
+   "type": "fill",
+   "q": "As soon as I ___ (open) the door, the cat ran out.",
+   "answer": [
+    "opened",
+    "had opened"
+   ],
+   "why": "*As soon as* + Past Simple: дії в минулому йдуть одразу одна за одною — *opened*, *ran out*."
+  },
+  {
+   "id": "time-clauses-27",
+   "type": "fill",
+   "q": "My dad always reads the news ___ having breakfast. (поки)",
+   "answer": [
+    "while",
+    "when"
+   ],
+   "why": "Перед формою на *-ing* з тим самим підметом — *while having breakfast* (можна й *when*). *during* не підходить: після нього потрібен іменник (*during breakfast*)."
+  },
+  {
+   "id": "time-clauses-28",
+   "type": "order",
+   "words": [
+    "I",
+    "will",
+    "call",
+    "you",
+    "when",
+    "I",
+    "get",
+    "home"
+   ],
+   "answer": [
+    "I will call you when I get home",
+    "When I get home I will call you"
+   ],
+   "why": "*will* — у головній частині, після *when* — Present Simple (*get*). Підрядне може стояти і на початку (тоді після нього кома).",
+   "hint": "Я подзвоню тобі, коли прийду додому."
+  },
+  {
+   "id": "time-clauses-29",
+   "type": "order",
+   "words": [
+    "We",
+    "waited",
+    "until",
+    "the",
+    "rain",
+    "stopped"
+   ],
+   "answer": [
+    "We waited until the rain stopped"
+   ],
+   "why": "*until* — дія тривала до моменту: чекали, доки дощ не вщух. Після *until* заперечення немає.",
+   "hint": "Ми чекали, доки не вщух дощ."
+  },
+  {
+   "id": "time-clauses-30",
+   "type": "order",
+   "words": [
+    "While",
+    "I",
+    "was",
+    "cooking",
+    "the",
+    "phone",
+    "rang"
+   ],
+   "answer": [
+    "While I was cooking the phone rang",
+    "The phone rang while I was cooking"
+   ],
+   "why": "Тло — Past Continuous після *while*, коротка дія — Past Simple (*rang*).",
+   "hint": "Поки я готувала, задзвонив телефон."
+  },
+  {
+   "id": "time-clauses-31",
+   "type": "order",
+   "words": [
+    "Turn",
+    "off",
+    "the",
+    "lights",
+    "before",
+    "you",
+    "leave"
+   ],
+   "answer": [
+    "Turn off the lights before you leave",
+    "Turn the lights off before you leave",
+    "Before you leave turn off the lights",
+    "Before you leave turn the lights off"
+   ],
+   "why": "*before you leave* — «перш ніж підеш»: після *before* Present Simple. *turn off* — розділюване фразове дієслово, тому можливі обидва порядки.",
+   "hint": "Вимкни світло, перш ніж підеш."
+  },
+  {
+   "id": "time-clauses-32",
+   "type": "order",
+   "words": [
+    "As",
+    "soon",
+    "as",
+    "she",
+    "arrives",
+    "we",
+    "will",
+    "start"
+   ],
+   "answer": [
+    "As soon as she arrives we will start",
+    "We will start as soon as she arrives"
+   ],
+   "why": "Після *as soon as* — Present Simple (*arrives*), *will* — лише в головній частині.",
+   "hint": "Щойно вона приїде, ми почнемо."
+  },
+  {
+   "id": "time-clauses-33",
+   "type": "order",
+   "words": [
+    "By",
+    "the",
+    "time",
+    "I",
+    "woke",
+    "up",
+    "everyone",
+    "had",
+    "left"
+   ],
+   "answer": [
+    "By the time I woke up everyone had left",
+    "Everyone had left by the time I woke up"
+   ],
+   "why": "*By the time* + Past Simple (*woke up*); дія, що сталася раніше, — Past Perfect (*had left*).",
+   "hint": "Коли я прокинувся, усі вже пішли."
+  },
+  {
+   "id": "time-clauses-34",
+   "type": "order",
+   "words": [
+    "After",
+    "we",
+    "had",
+    "lunch",
+    "we",
+    "went",
+    "shopping"
+   ],
+   "answer": [
+    "After we had lunch we went shopping",
+    "We went shopping after we had lunch"
+   ],
+   "why": "*After* + підмет і дієслово, без *that*. З *after* порядок дій зрозумілий, тому досить Past Simple.",
+   "hint": "Після обіду ми пішли по магазинах."
+  }
+ ]
+}

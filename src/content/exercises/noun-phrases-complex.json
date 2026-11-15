@@ -226,6 +226,134 @@
     "The people waiting outside are getting angry"
    ],
    "why": "Активна дія після іменника — *waiting*."
+  },
+  {
+   "id": "noun-phrases-complex-19",
+   "type": "choice",
+   "q": "Let's go somewhere ___ for dinner.",
+   "options": [
+    "quietly",
+    "quiet",
+    "quietness",
+    "quieter of"
+   ],
+   "answer": 1,
+   "why": "Після *somewhere* прикметник стоїть після слова: *somewhere quiet*."
+  },
+  {
+   "id": "noun-phrases-complex-20",
+   "type": "choice",
+   "q": "We walked into a room ___ of smoke.",
+   "options": [
+    "full",
+    "filled",
+    "fill",
+    "fully"
+   ],
+   "answer": 0,
+   "why": "*full of* — прикметник із додатком після іменника. *filled* потребує *with*."
+  },
+  {
+   "id": "noun-phrases-complex-21",
+   "type": "choice",
+   "q": "The people ___ all signed the document.",
+   "options": [
+    "presently",
+    "presence",
+    "presented",
+    "present"
+   ],
+   "answer": 3,
+   "why": "*the people present* — присутні: *present* після іменника."
+  },
+  {
+   "id": "noun-phrases-complex-22",
+   "type": "choice",
+   "q": "Nobody mentioned the fact ___ the shop had closed.",
+   "options": [
+    "which",
+    "what",
+    "that",
+    "who"
+   ],
+   "answer": 2,
+   "why": "Зміст *the fact* — тільки *that*; *which* неможливе."
+  },
+  {
+   "id": "noun-phrases-complex-23",
+   "type": "choice",
+   "q": "She's a friend of ___.",
+   "options": [
+    "mine sister",
+    "my sister's",
+    "my sisters's",
+    "sister of mine's"
+   ],
+   "answer": 1,
+   "why": "Подвійний родовий: *a friend of my sister's*."
+  },
+  {
+   "id": "noun-phrases-complex-24",
+   "type": "choice",
+   "q": "There's no possibility ___ the match now.",
+   "options": [
+    "of winning",
+    "to win",
+    "for win",
+    "winning of"
+   ],
+   "answer": 0,
+   "why": "*possibility* бере *of* + *-ing*: *of winning*."
+  },
+  {
+   "id": "noun-phrases-complex-25",
+   "type": "choice",
+   "q": "They work in a ___ laboratory with the newest equipment.",
+   "options": [
+    "state of the arts",
+    "states-of-the-art",
+    "state-of-art",
+    "state-of-the-art"
+   ],
+   "answer": 3,
+   "why": "Фраза-означення перед іменником — через дефіси: *state-of-the-art*."
+  },
+  {
+   "id": "noun-phrases-complex-26",
+   "type": "fill",
+   "q": "The officers ___ in the case were praised.",
+   "answer": [
+    "involved"
+   ],
+   "why": "*involved* після іменника — причетні.",
+   "hint": "(причетні)"
+  },
+  {
+   "id": "noun-phrases-complex-27",
+   "type": "fill",
+   "q": "The president ___ will take office in January.",
+   "answer": [
+    "elect"
+   ],
+   "why": "*the president elect* — обраний, ще не вступив на посаду.",
+   "hint": "(обраний)"
+  },
+  {
+   "id": "noun-phrases-complex-28",
+   "type": "order",
+   "words": [
+    "The",
+    "people",
+    "involved",
+    "were",
+    "very",
+    "helpful"
+   ],
+   "answer": [
+    "The people involved were very helpful"
+   ],
+   "why": "*involved* після іменника — «причетні».",
+   "hint": "Причетні люди дуже допомогли."
   }
  ]
 }

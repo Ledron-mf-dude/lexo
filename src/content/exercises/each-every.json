@@ -50,7 +50,7 @@
     "having"
    ],
    "answer": 0,
-   "why": "*Each of* — дієслово в однині: *has*. *have* і *are having* — множина; *having* — немає особової форми."
+   "why": "*Each of* — дієслово в однині: *has*. *have* після *each of* трапляється в розмові, але норма — однина; *are having* — множина; *having* — немає особової форми."
   },
   {
    "id": "each-every-5",
@@ -121,7 +121,8 @@
    "answer": [
     "each"
    ],
-   "why": "Дві кімнати, окремо — *each*."
+   "why": "Дві кімнати, кожна окремо — *each*. *every* без іменника не стоїть і для двох не підходить.",
+   "hint": "(кожна)"
   },
   {
    "id": "each-every-11",
@@ -148,6 +149,102 @@
     "Each of the rooms has a balcony"
    ],
    "why": "*Each of* + множина, дієслово в однині: *has*."
+  },
+  {
+   "id": "each-every-13",
+   "type": "choice",
+   "q": "___ student in the class has to give a short presentation.",
+   "options": [
+    "All",
+    "Every",
+    "Both",
+    "Every of"
+   ],
+   "answer": 1,
+   "why": "Усі без винятку + іменник в однині — *Every student has*. *All* і *Both* потребують множини (*students have*); *Every of* — неграматично."
+  },
+  {
+   "id": "each-every-14",
+   "type": "choice",
+   "q": "I bought ten eggs, and ___ of them was broken!",
+   "options": [
+    "everyone",
+    "every",
+    "every one",
+    "all"
+   ],
+   "answer": 2,
+   "why": "Перед *of* — *every one* (два слова) або *each*. *everyone* — «усі люди» й не бере *of*; *every of* — неграматично; *all of them* потребує *were*."
+  },
+  {
+   "id": "each-every-15",
+   "type": "choice",
+   "q": "The doctor told her to take the tablets ___ other day.",
+   "options": [
+    "each",
+    "all",
+    "both",
+    "every"
+   ],
+   "answer": 3,
+   "why": "«Через день» — сталий вираз *every other day*. *each other day* так не кажуть; *all* і *both* потребують множини."
+  },
+  {
+   "id": "each-every-16",
+   "type": "fill",
+   "q": "Every house on this street ___ (have) a red door.",
+   "answer": [
+    "has"
+   ],
+   "why": "Після *every* іменник і дієслово в однині: *Every house has*."
+  },
+  {
+   "id": "each-every-17",
+   "type": "fill",
+   "q": "Cooking has become part of my ___ routine.",
+   "answer": [
+    "everyday"
+   ],
+   "why": "Перед іменником потрібен прикметник «повсякденний» — *everyday*, одним словом. *every day* (двома словами) — обставина «щодня».",
+   "hint": "(every day / everyday)"
+  },
+  {
+   "id": "each-every-18",
+   "type": "order",
+   "words": [
+    "The",
+    "twins",
+    "each",
+    "got",
+    "a",
+    "new",
+    "bike",
+    "for",
+    "Christmas"
+   ],
+   "answer": [
+    "The twins each got a new bike for Christmas",
+    "For Christmas the twins each got a new bike"
+   ],
+   "why": "*each* може стояти після підмета в множині: *The twins each got…* — кожен свій велосипед."
+  },
+  {
+   "id": "each-every-19",
+   "type": "order",
+   "words": [
+    "Nearly",
+    "every",
+    "seat",
+    "in",
+    "the",
+    "hall",
+    "was",
+    "taken"
+   ],
+   "answer": [
+    "Nearly every seat in the hall was taken"
+   ],
+   "why": "З *nearly, almost* — *every*; іменник і дієслово в однині: *every seat was*."
   }
  ]
 }

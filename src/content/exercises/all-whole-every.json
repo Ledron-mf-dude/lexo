@@ -1,0 +1,389 @@
+{
+ "questions": [
+  {
+   "id": "all-whole-every-1",
+   "type": "choice",
+   "q": "It rained ___ day yesterday, from morning till night.",
+   "options": [
+    "every",
+    "all",
+    "whole",
+    "each"
+   ],
+   "answer": 1,
+   "why": "Один день від ранку до вечора — *all day*. *every day* — «щодня», а тут один день (*yesterday*); *whole* потребує артикля (*the whole day*)."
+  },
+  {
+   "id": "all-whole-every-2",
+   "type": "choice",
+   "q": "I go swimming ___ morning before work.",
+   "options": [
+    "every",
+    "all",
+    "whole",
+    "the all"
+   ],
+   "answer": 0,
+   "why": "Регулярно, щоранку — *every morning*. *all morning* — увесь ранок, і тоді не встигнеш на роботу."
+  },
+  {
+   "id": "all-whole-every-3",
+   "type": "choice",
+   "q": "She ate ___ cake herself!",
+   "options": [
+    "whole the",
+    "all",
+    "every",
+    "the whole"
+   ],
+   "answer": 3,
+   "why": "Один цілий предмет — *the whole cake*. *whole* стоїть після артикля; *all cake* без *the* не кажуть; *every cake* — «кожен торт»."
+  },
+  {
+   "id": "all-whole-every-4",
+   "type": "choice",
+   "q": "___ enjoyed the party. It was great.",
+   "options": [
+    "All",
+    "Whole",
+    "Everyone",
+    "Every"
+   ],
+   "answer": 2,
+   "why": "«Усі (люди)» без іменника — *Everyone*. Саме *All* у такому значенні не вживають; *Every* потребує іменника."
+  },
+  {
+   "id": "all-whole-every-5",
+   "type": "choice",
+   "q": "I know ___ about this town. I grew up here.",
+   "options": [
+    "all",
+    "everything",
+    "every",
+    "whole"
+   ],
+   "answer": 1,
+   "why": "«Все» як додаток — *everything*: *I know everything.* *all* без іменника чи підрядного тут неприродне."
+  },
+  {
+   "id": "all-whole-every-6",
+   "type": "choice",
+   "q": "___ the shops were closed because it was Sunday.",
+   "options": [
+    "All",
+    "Every",
+    "Whole",
+    "Each"
+   ],
+   "answer": 0,
+   "why": "Перед *the* + множина — *All the shops*. *Every / Each* потребують однини без *the*; *whole* — однини після артикля."
+  },
+  {
+   "id": "all-whole-every-7",
+   "type": "choice",
+   "q": "___ room in the hotel has a balcony.",
+   "options": [
+    "All",
+    "Whole",
+    "Both",
+    "Every"
+   ],
+   "answer": 3,
+   "why": "Однина *room* + *has* — *Every room*. *All* потребує множини (*All the rooms have*); *Both* — про двох і з множиною."
+  },
+  {
+   "id": "all-whole-every-8",
+   "type": "choice",
+   "q": "She had a bag in ___ hand.",
+   "options": [
+    "every",
+    "all",
+    "each",
+    "whole"
+   ],
+   "answer": 2,
+   "why": "Рук дві, тому *each*: *in each hand*. *every* — про трьох і більше."
+  },
+  {
+   "id": "all-whole-every-9",
+   "type": "choice",
+   "q": "We spent ___ the money on the first day.",
+   "options": [
+    "whole",
+    "all",
+    "every",
+    "the whole"
+   ],
+   "answer": 1,
+   "why": "*money* нелічильне — *all the money*. *the whole* — лише з лічильною одниною."
+  },
+  {
+   "id": "all-whole-every-10",
+   "type": "choice",
+   "q": "Everybody ___ waiting for you downstairs.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "have"
+   ],
+   "answer": 0,
+   "why": "Після *everybody* дієслово в однині: *Everybody is waiting.*"
+  },
+  {
+   "id": "all-whole-every-11",
+   "type": "choice",
+   "q": "___ of my friends came to my birthday.",
+   "options": [
+    "Every",
+    "Whole",
+    "Everyone",
+    "All"
+   ],
+   "answer": 3,
+   "why": "Перед *of* — *All of my friends*. *Every of* і *Everyone of* неможливі (лише *every one of*)."
+  },
+  {
+   "id": "all-whole-every-12",
+   "type": "choice",
+   "q": "The buses run ___ ten minutes.",
+   "options": [
+    "all",
+    "each of",
+    "every",
+    "whole"
+   ],
+   "answer": 2,
+   "why": "Регулярність — *every* + число: *every ten minutes*."
+  },
+  {
+   "id": "all-whole-every-13",
+   "type": "choice",
+   "q": "That's ___ I know about him.",
+   "options": [
+    "every",
+    "all",
+    "whole",
+    "each"
+   ],
+   "answer": 1,
+   "why": "«Усе, що» перед підрядним — *all*: *That's all I know.*"
+  },
+  {
+   "id": "all-whole-every-14",
+   "type": "choice",
+   "q": "She talks on the phone ___. It's annoying.",
+   "options": [
+    "all the time",
+    "every time",
+    "all time",
+    "whole time"
+   ],
+   "answer": 0,
+   "why": "«Постійно» — *all the time*. *every time* — «щоразу» і потребує продовження; *all time* і *whole time* без *the* неправильні."
+  },
+  {
+   "id": "all-whole-every-15",
+   "type": "choice",
+   "q": "___ birds can fly. Penguins can't.",
+   "options": [
+    "All",
+    "Every",
+    "No",
+    "Not all"
+   ],
+   "answer": 3,
+   "why": "Пінгвіни — виняток, отже «не всі»: *Not all birds can fly.* *All / Every* суперечать змісту, *No birds* — неправда."
+  },
+  {
+   "id": "all-whole-every-16",
+   "type": "fill",
+   "q": "I've been waiting for you ___ morning!",
+   "answer": [
+    "all"
+   ],
+   "why": "Увесь ранок — *all morning* (або *the whole morning*).",
+   "hint": "(увесь ранок; одне слово)"
+  },
+  {
+   "id": "all-whole-every-17",
+   "type": "fill",
+   "q": "We stayed in Kyiv for the ___ week.",
+   "answer": [
+    "whole"
+   ],
+   "why": "*the whole week* — увесь тиждень."
+  },
+  {
+   "id": "all-whole-every-18",
+   "type": "fill",
+   "q": "___ time I see him, he is wearing that hat.",
+   "answer": [
+    "Every"
+   ],
+   "why": "«Щоразу» — *every time*.",
+   "hint": "(щоразу)"
+  },
+  {
+   "id": "all-whole-every-19",
+   "type": "fill",
+   "q": "The tickets cost twenty euros ___.",
+   "answer": [
+    "each"
+   ],
+   "why": "*each* у кінці речення — «за штуку». *every* так не вживається."
+  },
+  {
+   "id": "all-whole-every-20",
+   "type": "fill",
+   "q": "___ of us were tired after the long walk.",
+   "answer": [
+    "All"
+   ],
+   "why": "«Усі ми» — *All of us*, дієслово в множині.",
+   "hint": "(усі ми)"
+  },
+  {
+   "id": "all-whole-every-21",
+   "type": "fill",
+   "q": "Every ___ of my friends has a bike.",
+   "answer": [
+    "one"
+   ],
+   "why": "Перед *of* після *every* — *every one of*: *Every one of my friends has a bike.*"
+  },
+  {
+   "id": "all-whole-every-22",
+   "type": "fill",
+   "q": "I go to the gym every ___ day.",
+   "answer": [
+    "other"
+   ],
+   "why": "*every other day* — через день.",
+   "hint": "(через день)"
+  },
+  {
+   "id": "all-whole-every-23",
+   "type": "fill",
+   "q": "We waited a ___ hour for the doctor!",
+   "answer": [
+    "whole"
+   ],
+   "why": "*a whole hour* — цілу годину (підсилення).",
+   "hint": "(цілу годину)"
+  },
+  {
+   "id": "all-whole-every-24",
+   "type": "fill",
+   "q": "Not ___ agrees with the new rules.",
+   "answer": [
+    "everyone",
+    "everybody"
+   ],
+   "why": "«Не всі» — *Not everyone / Not everybody* + однина (*agrees*).",
+   "hint": "(не всі; одне слово)"
+  },
+  {
+   "id": "all-whole-every-25",
+   "type": "order",
+   "words": [
+    "They",
+    "all",
+    "live",
+    "near",
+    "the",
+    "station"
+   ],
+   "answer": [
+    "They all live near the station"
+   ],
+   "why": "*all* стоїть перед основним дієсловом: *They all live…*",
+   "hint": "Вони всі живуть біля вокзалу."
+  },
+  {
+   "id": "all-whole-every-26",
+   "type": "order",
+   "words": [
+    "Everyone",
+    "brought",
+    "their",
+    "own",
+    "lunch"
+   ],
+   "answer": [
+    "Everyone brought their own lunch"
+   ],
+   "why": "*everyone* + однина дієслова, далі — *their*.",
+   "hint": "Усі принесли власний обід."
+  },
+  {
+   "id": "all-whole-every-27",
+   "type": "order",
+   "words": [
+    "I",
+    "spent",
+    "the",
+    "whole",
+    "weekend",
+    "at",
+    "home"
+   ],
+   "answer": [
+    "I spent the whole weekend at home"
+   ],
+   "why": "*the whole* + однина: *the whole weekend*.",
+   "hint": "Я провів усі вихідні вдома."
+  },
+  {
+   "id": "all-whole-every-28",
+   "type": "order",
+   "words": [
+    "Every",
+    "room",
+    "has",
+    "a",
+    "sea",
+    "view"
+   ],
+   "answer": [
+    "Every room has a sea view"
+   ],
+   "why": "*every* + однина + *has*.",
+   "hint": "У кожному номері є вид на море."
+  },
+  {
+   "id": "all-whole-every-29",
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "all",
+    "tired",
+    "after",
+    "the",
+    "trip"
+   ],
+   "answer": [
+    "We were all tired after the trip",
+    "After the trip we were all tired"
+   ],
+   "why": "*all* стоїть після *be*: *We were all tired.*",
+   "hint": "Після поїздки ми всі були втомлені."
+  },
+  {
+   "id": "all-whole-every-30",
+   "type": "order",
+   "words": [
+    "It",
+    "snowed",
+    "all",
+    "night"
+   ],
+   "answer": [
+    "It snowed all night"
+   ],
+   "why": "Уся ніч без перерви — *all night*.",
+   "hint": "Сніг ішов усю ніч."
+  }
+ ]
+}

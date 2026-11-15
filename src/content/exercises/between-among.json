@@ -16,7 +16,7 @@
   {
    "id": "between-among-2",
    "type": "choice",
-   "q": "I found my old diary ___ the books in the attic.",
+   "q": "I found my old diary ___ my grandfather's papers in the attic.",
    "options": [
     "among",
     "between",
@@ -24,7 +24,7 @@
     "beneath of"
    ],
    "answer": 0,
-   "why": "Серед маси речей — *among the books*. *between* — між окремими двома; *along* — «уздовж»; *beneath of* — неграматично."
+   "why": "Серед маси речей — *among my grandfather's papers*. *between* — між двома чи окремо названими предметами; *along* — «уздовж»; *beneath of* — неграматично."
   },
   {
    "id": "between-among-3",
@@ -94,7 +94,7 @@
   {
    "id": "between-among-8",
    "type": "choice",
-   "q": "The little cottage stood ___ tall pine trees.",
+   "q": "The little cottage was hidden ___ hundreds of tall pine trees.",
    "options": [
     "among",
     "between",
@@ -102,7 +102,7 @@
     "within of"
    ],
    "answer": 0,
-   "why": "Серед багатьох дерев — *among*. *between* — між двома (двома деревами); *along* — «уздовж»; *within of* — неграматично."
+   "why": "Серед багатьох дерев, які не розрізняємо, — *among*. *between* — між двома чи окремо названими; *along* — «уздовж»; *within of* — неграматично."
   },
   {
    "id": "between-among-9",
@@ -149,6 +149,106 @@
     "The money was divided among all the volunteers"
    ],
    "why": "Розподіл у групі — *divided among*."
+  },
+  {
+   "id": "between-among-13",
+   "type": "choice",
+   "q": "Just ___ you and me, I don't think this plan will work.",
+   "options": [
+    "among",
+    "between",
+    "amid",
+    "in between of"
+   ],
+   "answer": 1,
+   "why": "Двоє учасників і сталий вираз «між нами» — *between you and me*. *among* і *amid* — про групу чи масу; *in between of* — неграматично."
+  },
+  {
+   "id": "between-among-14",
+   "type": "choice",
+   "q": "Relax and say what you really think — you're ___ friends here.",
+   "options": [
+    "between",
+    "along",
+    "among",
+    "in the middle"
+   ],
+   "answer": 2,
+   "why": "У колі людей, серед групи — *among friends*. *between* — між двома чи окремо названими; *along* — «уздовж»; *in the middle* без *of* перед іменником неможливе."
+  },
+  {
+   "id": "between-among-15",
+   "type": "choice",
+   "q": "On the tour we saw the cathedral and the old market, ___ other things.",
+   "options": [
+    "between",
+    "during",
+    "inside",
+    "among"
+   ],
+   "answer": 3,
+   "why": "Сталий вираз «серед іншого» — *among other things*. *between other things* так не кажуть; *during* — про час; *inside* — «усередині»."
+  },
+  {
+   "id": "between-among-16",
+   "type": "fill",
+   "q": "Children ___ the ages of 6 and 12 travel half price.",
+   "answer": [
+    "between"
+   ],
+   "why": "Проміжок «від… до…» з *and* — *between the ages of 6 and 12*."
+  },
+  {
+   "id": "between-among-17",
+   "type": "fill",
+   "q": "She is ___ the best young tennis players in the country.",
+   "answer": [
+    "among",
+    "amongst"
+   ],
+   "why": "«Одна з найкращих» — *among the best* (також *amongst*). *between* тут неможливе: окремих сторін не названо."
+  },
+  {
+   "id": "between-among-18",
+   "type": "order",
+   "words": [
+    "The",
+    "agreement",
+    "between",
+    "the",
+    "three",
+    "companies",
+    "was",
+    "signed",
+    "in",
+    "May"
+   ],
+   "answer": [
+    "The agreement between the three companies was signed in May",
+    "In May the agreement between the three companies was signed"
+   ],
+   "why": "Угода між окремими сторонами — *between*, навіть коли їх три: *the agreement between the three companies*."
+  },
+  {
+   "id": "between-among-19",
+   "type": "order",
+   "words": [
+    "He",
+    "found",
+    "an",
+    "old",
+    "photo",
+    "among",
+    "the",
+    "letters",
+    "in",
+    "the",
+    "drawer"
+   ],
+   "answer": [
+    "He found an old photo among the letters in the drawer"
+   ],
+   "why": "Серед багатьох речей — *among the letters*; місце (*in the drawer*) — наприкінці."
   }
  ]
 }

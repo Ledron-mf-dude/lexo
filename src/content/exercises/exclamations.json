@@ -248,6 +248,214 @@
    ],
    "why": "*such a* + прикметник + іменник в однині.",
    "hint": "Це була така класна вечірка!"
+  },
+  {
+   "id": "exclamations-21",
+   "type": "choice",
+   "q": "There were ___ people at the station!",
+   "options": [
+    "so many",
+    "such",
+    "so much",
+    "such many"
+   ],
+   "answer": 0,
+   "why": "*people* — лічильний іменник у множині, тому *so many*. *so much* — для нелічильних; *such many* не вживають (можна *such a lot of people*)."
+  },
+  {
+   "id": "exclamations-22",
+   "type": "choice",
+   "q": "We had ___ fun at your party!",
+   "options": [
+    "how much",
+    "so many",
+    "such a",
+    "such a lot of"
+   ],
+   "answer": 3,
+   "why": "*fun* — нелічильне; «стільки» — *such a lot of fun* (або *so much fun*). *so many* — для множини; *such a fun* — з нелічильним без *a*; *how much* — питання."
+  },
+  {
+   "id": "exclamations-23",
+   "type": "choice",
+   "q": "___ books you have! Have you read them all?",
+   "options": [
+    "What a lot of",
+    "How many",
+    "What a",
+    "So much"
+   ],
+   "answer": 0,
+   "why": "Оклик про велику кількість із іменником — *What a lot of books…!* *How many books do you have?* — питання «скільки?»; *What a books* — з множиною без *a*; *So much* — для нелічильних."
+  },
+  {
+   "id": "exclamations-24",
+   "type": "choice",
+   "q": "___ lovely weather we're having!",
+   "options": [
+    "How",
+    "What a",
+    "So",
+    "What"
+   ],
+   "answer": 3,
+   "why": "Далі іменник *weather*, нелічильний — *What* без артикля: *What lovely weather!* *How* не ставлять перед іменником; *What a* — лише для лічильних в однині."
+  },
+  {
+   "id": "exclamations-25",
+   "type": "choice",
+   "q": "___ useful app! I use it every day.",
+   "options": [
+    "What a",
+    "How a",
+    "What an",
+    "What"
+   ],
+   "answer": 0,
+   "why": "*app* — лічильний в однині, тому *What a*; *useful* починається з приголосного звука [j], тому *a*, не *an*. *What* без артикля — для множини й нелічильних."
+  },
+  {
+   "id": "exclamations-26",
+   "type": "choice",
+   "q": "It was ___ hot that we stayed inside all day.",
+   "options": [
+    "such",
+    "very",
+    "such a",
+    "so"
+   ],
+   "answer": 3,
+   "why": "*so* + прикметник + *that* — наслідок: *so hot that we stayed inside.* *such (a)* потребує іменника; *very … that* не утворює конструкції наслідку."
+  },
+  {
+   "id": "exclamations-27",
+   "type": "choice",
+   "q": "She told ___ story that everyone cried.",
+   "options": [
+    "such a sad",
+    "such sad",
+    "so sad a",
+    "so sad"
+   ],
+   "answer": 0,
+   "why": "Лічильний іменник в однині з прикметником: *such a sad story that…* *so sad story* — без артикля й з *so* перед іменником неможливо; *so sad a story* — дуже книжний варіант, у звичайній мові — *such a*."
+  },
+  {
+   "id": "exclamations-28",
+   "type": "choice",
+   "q": "Which is an exclamation, not a question?",
+   "options": [
+    "How old is your car?",
+    "Is your car old?",
+    "How old your car is!",
+    "How old was it?"
+   ],
+   "answer": 2,
+   "why": "В оклику після *How* + прикметник — прямий порядок: *How old your car is!* У питаннях (*How old is your car?*) дієслово стоїть перед підметом."
+  },
+  {
+   "id": "exclamations-29",
+   "type": "fill",
+   "q": "What ___ shame you can't stay longer!",
+   "answer": [
+    "a"
+   ],
+   "why": "*What a shame!* — «Шкода!»: *shame* тут уживають як лічильне в однині, тому з *a*."
+  },
+  {
+   "id": "exclamations-30",
+   "type": "fill",
+   "q": "You've bought so ___ food! Who's going to eat it all?",
+   "answer": [
+    "much"
+   ],
+   "why": "*food* — нелічильний іменник, тому *so much food*."
+  },
+  {
+   "id": "exclamations-31",
+   "type": "fill",
+   "q": "How ___ she plays the piano!",
+   "hint": "(добре)",
+   "answer": [
+    "well",
+    "beautifully"
+   ],
+   "why": "Після *How* описуємо дію (*plays*), тому прислівник: *How well she plays!* Прикметник *good* тут не підходить."
+  },
+  {
+   "id": "exclamations-32",
+   "type": "fill",
+   "q": "They're ___ nice people! We should invite them again.",
+   "answer": [
+    "such"
+   ],
+   "why": "Іменник у множині з прикметником — *such* без артикля: *such nice people*."
+  },
+  {
+   "id": "exclamations-33",
+   "type": "fill",
+   "q": "___ lucky we were! The rain started just after we got home.",
+   "answer": [
+    "How"
+   ],
+   "why": "Далі прикметник без іменника (*lucky*), тому *How*: *How lucky we were!* Порядок прямий — *we were*, а не *were we*."
+  },
+  {
+   "id": "exclamations-34",
+   "type": "order",
+   "words": [
+    "What",
+    "a",
+    "lot",
+    "of",
+    "work",
+    "you've",
+    "done"
+   ],
+   "answer": [
+    "What a lot of work you've done"
+   ],
+   "hint": "Скільки ж ти роботи зробив!",
+   "why": "*What a lot of* + іменник, далі прямий порядок: підмет + дієслово."
+  },
+  {
+   "id": "exclamations-35",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "so",
+    "tired",
+    "that",
+    "I",
+    "fell",
+    "asleep",
+    "on",
+    "the",
+    "bus"
+   ],
+   "answer": [
+    "I was so tired that I fell asleep on the bus"
+   ],
+   "hint": "Я так утомився, що заснув в автобусі.",
+   "why": "*so* + прикметник + *that* + наслідок."
+  },
+  {
+   "id": "exclamations-36",
+   "type": "order",
+   "words": [
+    "How",
+    "quickly",
+    "the",
+    "children",
+    "have",
+    "grown"
+   ],
+   "answer": [
+    "How quickly the children have grown"
+   ],
+   "hint": "Як швидко виросли діти!",
+   "why": "*How* + прислівник, далі прямий порядок без інверсії: *the children have grown*."
   }
  ]
 }

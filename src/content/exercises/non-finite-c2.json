@@ -235,6 +235,151 @@
     "He hurried to the station, only to find that the train had left"
    ],
    "why": "*only to find* — несподіваний результат."
+  },
+  {
+   "id": "non-finite-c2-19",
+   "type": "choice",
+   "q": "I was surprised at ___ so few people at the concert.",
+   "options": [
+    "there's being",
+    "there being",
+    "their being",
+    "it being"
+   ],
+   "answer": 1,
+   "why": "Формальний підмет *there* не має присвійної форми, тому перед герундієм він лишається без змін: *at there being so few people*. *their being* означало б «те, що вони є», а не «те, що було мало людей»."
+  },
+  {
+   "id": "non-finite-c2-20",
+   "type": "choice",
+   "q": "The sudden ___ the factory left hundreds of people without work.",
+   "options": [
+    "closing",
+    "closed of",
+    "closing of",
+    "close"
+   ],
+   "answer": 2,
+   "why": "З артиклем і прикметником (*the sudden*) герундій стає іменником, тож додаток приєднується через *of*: *the sudden closing of the factory*. Без *of* можлива лише дієслівна модель із прислівником: *suddenly closing the factory*."
+  },
+  {
+   "id": "non-finite-c2-21",
+   "type": "choice",
+   "q": "The suitcase is too heavy for me ___.",
+   "options": [
+    "to lift it",
+    "lifting",
+    "for lifting",
+    "to lift"
+   ],
+   "answer": 3,
+   "why": "Після *too* + прикметник + *for* + об'єкт іде *to*-інфінітив, а додаток, що збігається з підметом (*the suitcase*), не повторюють: *too heavy for me to lift*. *to lift it* — зайве *it*."
+  },
+  {
+   "id": "non-finite-c2-22",
+   "type": "choice",
+   "q": "I've arranged ___ you up at the airport.",
+   "options": [
+    "a driver to pick",
+    "that a driver to pick",
+    "for a driver to pick",
+    "for a driver picking"
+   ],
+   "answer": 2,
+   "why": "*arrange* вводить виконавця інфінітива через *for*: *arranged for a driver to pick you up*. Без *for* речення ламається, а *that* вимагало б повного речення (*that a driver will pick you up*)."
+  },
+  {
+   "id": "non-finite-c2-23",
+   "type": "choice",
+   "q": "The meeting was, ___ it mildly, a disaster.",
+   "options": [
+    "putting",
+    "to put",
+    "having put",
+    "put"
+   ],
+   "answer": 1,
+   "why": "*to put it mildly* — вставний інфінітив, який оцінює сам вислів («м'яко кажучи»). Це стала формула саме з *to*; вона не стосується підмета й не означає мету."
+  },
+  {
+   "id": "non-finite-c2-24",
+   "type": "choice",
+   "q": "He was so careless ___ leave his passport on the train.",
+   "options": [
+    "that to",
+    "so to",
+    "as for",
+    "as to"
+   ],
+   "answer": 3,
+   "why": "*so* + прикметник + *as to* + дієслово — формальний спосіб назвати наслідок: *so careless as to leave* — «настільки необачний, що залишив». З *that* потрібне було б повне речення: *so careless that he left*."
+  },
+  {
+   "id": "non-finite-c2-25",
+   "type": "fill",
+   "q": "It's unusual for ___ to be so little traffic at this hour.",
+   "answer": [
+    "there"
+   ],
+   "why": "У моделі *for* + підмет + *to* підметом може бути й формальне *there*: *for there to be so little traffic* — «щоб було так мало машин». Порівняйте: *There is little traffic.*",
+   "hint": "(формальний підмет)"
+  },
+  {
+   "id": "non-finite-c2-26",
+   "type": "fill",
+   "q": "She was anxious ___ her son to do well in the exam.",
+   "answer": [
+    "for"
+   ],
+   "why": "Після прикметників на кшталт *anxious, eager, keen* підмет інфінітива вводять через *for*: *anxious for her son to do well* — «дуже хотіла, щоб син добре склав»."
+  },
+  {
+   "id": "non-finite-c2-27",
+   "type": "fill",
+   "q": "He left the village at sixteen, never ___ (return).",
+   "answer": [
+    "to return"
+   ],
+   "why": "*never to* + дієслово — сталий різновид інфінітива результату: *never to return* — «і більше не повернувся». Як і *only to find*, він називає те, що сталося потім, а не мету.",
+   "hint": "(інфінітив результату)"
+  },
+  {
+   "id": "non-finite-c2-28",
+   "type": "order",
+   "words": [
+    "For",
+    "her",
+    "to",
+    "resign",
+    "now",
+    "would",
+    "be",
+    "a",
+    "mistake"
+   ],
+   "answer": [
+    "For her to resign now would be a mistake"
+   ],
+   "why": "Ціла модель *for* + об'єкт + *to*-інфінітив може бути підметом речення (формальний стиль): *For her to resign now would be a mistake.*",
+   "hint": "Якби вона зараз пішла у відставку, це було б помилкою."
+  },
+  {
+   "id": "non-finite-c2-29",
+   "type": "order",
+   "words": [
+    "I",
+    "resent",
+    "his",
+    "not",
+    "having",
+    "told",
+    "me"
+   ],
+   "answer": [
+    "I resent his not having told me"
+   ],
+   "why": "Присвійна форма *his* називає виконавця герундія; заперечення *not* стоїть перед перфектною формою *having told*: «мені прикро, що він мені не сказав».",
+   "hint": "Мені прикро, що він мені не сказав."
   }
  ]
 }

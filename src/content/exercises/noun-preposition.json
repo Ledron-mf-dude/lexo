@@ -5,12 +5,12 @@
    "type": "choice",
    "q": "There's no reason ___ the delay.",
    "options": [
-    "of",
     "for",
+    "of",
     "to",
     "at"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*reason for* — причина чогось: *the reason for the delay*. *of*, *to* і *at* після *reason* у значенні «причина чогось» не вживають."
   },
   {
@@ -44,13 +44,13 @@
    "type": "choice",
    "q": "The solution ___ the problem is simple.",
    "options": [
-    "to",
+    "with",
     "at",
     "on",
-    "with"
+    "to"
    ],
-   "answer": 0,
-   "why": "*solution to* — розв'язання проблеми."
+   "answer": 3,
+   "why": "*Solution to* — розв'язання проблеми: *the solution to the problem*. Українське «розв'язання проблеми» (родовий) спокушає сказати *of*, але після *solution* — *to*, як і після *answer, key*."
   },
   {
    "id": "noun-preposition-5",
@@ -84,11 +84,11 @@
    "q": "I have trouble ___ English.",
    "options": [
     "in",
-    "with",
     "at",
+    "with",
     "on"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*trouble with* — труднощі з чимось. *in*, *at* і *on* після *trouble* у значенні «труднощі з» не вживають."
   },
   {
@@ -97,11 +97,11 @@
    "q": "What's your attitude ___ the plan?",
    "options": [
     "for",
-    "to",
+    "on",
     "with",
-    "on"
+    "to"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*attitude to / towards* — ставлення до. *for*, *with* і *on* після *attitude* не вживають."
   },
   {
@@ -111,7 +111,7 @@
    "answer": [
     "to"
    ],
-   "why": "*key to* — ключ до (успіху)."
+   "why": "*Key to* — «ключ до» (успіху, розгадки): *the key to success*."
   },
   {
    "id": "noun-preposition-10",
@@ -120,7 +120,7 @@
    "answer": [
     "in"
    ],
-   "why": "*fall in* — зниження в чомусь (як *increase in*)."
+   "why": "*Fall in* — зниження в чомусь (як і *increase in, rise in*): *a fall in unemployment*."
   },
   {
    "id": "noun-preposition-11",
@@ -131,7 +131,7 @@
     "of",
     "with"
    ],
-   "why": "*experience in* (сфера), також *of / with*."
+   "why": "*Experience in* + сфера: *experience in marketing*. Також можливі *of* і *with*."
   },
   {
    "id": "noun-preposition-12",
@@ -142,7 +142,7 @@
     "of",
     "about"
    ],
-   "why": "*opinion on / of / about* — думка щодо."
+   "why": "*Opinion on / of / about* — думка щодо чогось. Усі три прийменники правильні."
   },
   {
    "id": "noun-preposition-13",
@@ -151,7 +151,7 @@
    "answer": [
     "on"
    ],
-   "why": "*effect on* — вплив на."
+   "why": "*Effect on* — вплив на щось: *a bad effect on your health*. Те саме з *impact on, influence on*."
   },
   {
    "id": "noun-preposition-14",
@@ -160,7 +160,7 @@
    "answer": [
     "for"
    ],
-   "why": "*respect for* — повага до."
+   "why": "*Respect for* — повага до: *respect for her teachers*. Українське «до» спокушає сказати *to*."
   },
   {
    "id": "noun-preposition-15",
@@ -173,19 +173,19 @@
     "at"
    ],
    "answer": 0,
-   "why": "*invitation to* — запрошення на подію."
+   "why": "*Invitation to* + подія: *an invitation to the wedding*. *For* тут неможливе: запрошують «на» подію, а не «для» неї."
   },
   {
    "id": "noun-preposition-16",
    "type": "choice",
    "q": "Prices went up by 5%. There was an increase ___ 5%.",
    "options": [
-    "of",
     "in",
+    "of",
     "for",
     "on"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Розмір зміни (число) — *increase of 5%*; те, що зросло, — *increase in prices*."
   },
   {
@@ -193,12 +193,12 @@
    "type": "choice",
    "q": "There's a lack ___ information.",
    "options": [
-    "of",
-    "in",
     "for",
+    "in",
+    "of",
     "with"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*lack of* — брак чогось. *in*, *for*, *with* після *lack* не вживають (*lack* без прийменника — дієслово)."
   },
   {
@@ -206,12 +206,12 @@
    "type": "choice",
    "q": "He has a good relationship ___ his colleagues.",
    "options": [
-    "with",
+    "for",
     "to",
     "between",
-    "for"
+    "with"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*relationship with* — стосунки з кимось. *to*, *for* — після *relationship* з людьми вживають *with*; *between* — між двома сторонами (*between him and his colleagues*)."
   },
   {
@@ -229,7 +229,7 @@
    "answer": [
     "What is the reason for the delay"
    ],
-   "why": "*reason for* — причина чогось.",
+   "why": "*Reason for* — причина чогось: *the reason for the delay*. Питання з *What is* + підмет.",
    "hint": "Яка причина затримки?"
   },
   {
@@ -247,7 +247,7 @@
    "answer": [
     "There has been an increase in crime"
    ],
-   "why": "*increase in* — зростання чогось.",
+   "why": "*Increase in* + те, що зросло: *an increase in crime*. *There has been* — Present Perfect від *there is*.",
    "hint": "Злочинність зросла."
   },
   {
@@ -265,7 +265,7 @@
    "answer": [
     "I don't see any difference between them"
    ],
-   "why": "*difference between* — різниця між.",
+   "why": "*Difference between* — різниця між двома: *between them*.",
    "hint": "Я не бачу різниці між ними."
   },
   {
@@ -273,12 +273,12 @@
    "type": "choice",
    "q": "Who is in charge ___ this department?",
    "options": [
-    "for",
     "of",
+    "for",
     "on",
     "with"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*in charge of* — відповідальний за. *for*, *on*, *with* — у звороті *in charge* лише *of*."
   },
   {
@@ -301,7 +301,198 @@
    "answer": [
     "for"
    ],
-   "why": "*for sale* — продається."
+   "why": "*For sale* — «продається» (власник хоче продати). Не плутайте з *on sale* — «у продажу; зі знижкою»."
+  },
+  {
+   "id": "noun-preposition-25",
+   "type": "choice",
+   "q": "The storm caused a lot of damage ___ the roof.",
+   "options": [
+    "of",
+    "on",
+    "to",
+    "for"
+   ],
+   "answer": 2,
+   "why": "*Damage to* — пошкодження чогось: *damage to the roof*. Калька з «пошкодження даху» дає *of*, але після *damage* — *to*."
+  },
+  {
+   "id": "noun-preposition-26",
+   "type": "choice",
+   "q": "There is a growing need ___ more nurses in hospitals.",
+   "options": [
+    "for",
+    "of",
+    "in",
+    "to"
+   ],
+   "answer": 0,
+   "why": "*Need for* — потреба в чомусь: *a need for more nurses*. Як дієслово *need* не має прийменника (*need nurses*), а іменник — має."
+  },
+  {
+   "id": "noun-preposition-27",
+   "type": "choice",
+   "q": "The government has introduced a ban ___ smoking in parks.",
+   "options": [
+    "for",
+    "against",
+    "of",
+    "on"
+   ],
+   "answer": 3,
+   "why": "*Ban on* — заборона чогось: *a ban on smoking*. Так само *tax on, limit on*."
+  },
+  {
+   "id": "noun-preposition-28",
+   "type": "choice",
+   "q": "Do you think there is a connection ___ diet and mood?",
+   "options": [
+    "with",
+    "between",
+    "of",
+    "among"
+   ],
+   "answer": 1,
+   "why": "*Connection between* + дві речі: *between diet and mood*. Зв'язок з однією річчю — *connection with*."
+  },
+  {
+   "id": "noun-preposition-29",
+   "type": "choice",
+   "q": "Experience gives her a big advantage ___ the other candidates.",
+   "options": [
+    "over",
+    "of",
+    "to",
+    "on"
+   ],
+   "answer": 0,
+   "why": "*Advantage over* + ті, кого переважаєш: *an advantage over the other candidates*. *The advantages of* + щось — переваги самої речі (*the advantages of city life*)."
+  },
+  {
+   "id": "noun-preposition-30",
+   "type": "choice",
+   "q": "Her reaction ___ the news surprised everyone.",
+   "options": [
+    "on",
+    "of",
+    "to",
+    "about"
+   ],
+   "answer": 2,
+   "why": "*Reaction to* — реакція на щось (як і дієслово *react to*). Українське «на» не дорівнює *on*."
+  },
+  {
+   "id": "noun-preposition-31",
+   "type": "choice",
+   "q": "There's a serious lack ___ affordable housing in big cities.",
+   "options": [
+    "in",
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": 3,
+   "why": "*Lack of* — брак чогось: *a lack of affordable housing*. Як дієслово *lack* не має прийменника: *The city lacks housing.*"
+  },
+  {
+   "id": "noun-preposition-32",
+   "type": "choice",
+   "q": "Thousands of people joined the protest ___ the new law.",
+   "options": [
+    "against",
+    "for",
+    "to",
+    "on"
+   ],
+   "answer": 0,
+   "why": "*Protest against* — протест проти чогось."
+  },
+  {
+   "id": "noun-preposition-33",
+   "type": "choice",
+   "q": "Prices fell sharply. There was a drop ___ 15% in one month.",
+   "options": [
+    "in",
+    "of",
+    "on",
+    "by"
+   ],
+   "answer": 1,
+   "why": "Розмір зміни (число) — *of*: *a drop of 15%*. Те, що знизилося, було б з *in*: *a drop in prices*."
+  },
+  {
+   "id": "noun-preposition-34",
+   "type": "fill",
+   "q": "Is there any chance ___ getting tickets for tonight?",
+   "answer": [
+    "of"
+   ],
+   "why": "*Chance of* + *-ing*: *any chance of getting tickets*. Після прийменника — *-ing*."
+  },
+  {
+   "id": "noun-preposition-35",
+   "type": "fill",
+   "q": "The new manager has a very different approach ___ problems.",
+   "answer": [
+    "to"
+   ],
+   "why": "*Approach to* — підхід до чогось: *an approach to problems*."
+  },
+  {
+   "id": "noun-preposition-36",
+   "type": "fill",
+   "q": "He has a good relationship ___ his stepfather.",
+   "answer": [
+    "with"
+   ],
+   "why": "*Relationship with* + людина: стосунки з кимось. *Between* потребувало б двох сторін."
+  },
+  {
+   "id": "noun-preposition-37",
+   "type": "fill",
+   "q": "Air pollution is a serious threat ___ public health.",
+   "answer": [
+    "to"
+   ],
+   "why": "*Threat to* — загроза для чогось: *a threat to public health*."
+  },
+  {
+   "id": "noun-preposition-38",
+   "type": "order",
+   "words": [
+    "There",
+    "has",
+    "been",
+    "a",
+    "sharp",
+    "rise",
+    "in",
+    "house",
+    "prices"
+   ],
+   "answer": [
+    "There has been a sharp rise in house prices"
+   ],
+   "why": "*Rise in* + те, що зросло. *There has been* — Present Perfect від *there is*.",
+   "hint": "Ціни на житло різко зросли."
+  },
+  {
+   "id": "noun-preposition-39",
+   "type": "order",
+   "words": [
+    "Stress",
+    "has",
+    "a",
+    "negative",
+    "effect",
+    "on",
+    "sleep"
+   ],
+   "answer": [
+    "Stress has a negative effect on sleep"
+   ],
+   "why": "*Effect on* — вплив на щось. Прикметник *negative* — перед іменником *effect*.",
+   "hint": "Стрес негативно впливає на сон."
   }
  ]
 }

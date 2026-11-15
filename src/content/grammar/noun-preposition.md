@@ -2,25 +2,46 @@
 title: Іменник + прийменник (reason for, increase in, key to)
 category: Прийменники
 levels: [B2]
-tags: [noun preposition, reason for, increase in, demand for, solution to, difference between, need for, interest in, collocations, іменник з прийменником, словосполучення]
+aliases: [Noun + preposition, Nouns with prepositions, Іменники з прийменниками]
+tags: [noun preposition, reason for, increase in, demand for, solution to, difference between, need for, interest in, attitude to, effect on, lack of, collocations, іменник з прийменником, словосполучення]
 wordTags: [з прийменником]
 ---
 
-Багато іменників поєднуються з певним прийменником. Вони часто відповідають дієсловам і прикметникам з тим самим коренем.
+Багато англійських іменників поєднуються з певним прийменником, і він рідко збігається з українським відмінком: «причина затримки» — *the reason **for** the delay*, «вплив на здоров'я» — *the effect **on** health*, «розв'язання проблеми» — *the solution **to** the problem*. Ці поєднання часто відповідають дієсловам і прикметникам того самого кореня, тож їх зручно вчити гніздами.
+
+## Як вибрати
+
+1. Прийменник після іменника — частина сталого поєднання, його запам'ятовуємо: *reason **for***, *increase **in***, *solution **to***.
+2. Зміна чогось — *increase / rise / fall / drop / change **in*** + те, що змінилося; розмір зміни — ***of*** + число: *an increase **of** 5%*.
+3. Ставлення й почуття — *attitude **to***, *respect **for***, *interest **in***, *fear **of***.
+4. Зв'язок між двома — *difference / relationship / connection **between***; з однією людиною — *relationship **with***.
+5. Вплив — *effect / impact / influence **on***; реакція, відповідь, ключ — *reaction / answer / key **to***.
+6. Після прийменника — іменник або *-ing*: *the reason for **leaving***.
+
+## Пастки перекладу
+
+- «Причина затримки» — *the reason **for** the delay* (але *the cause **of** the fire*). Український родовий відмінок спокушає сказати *of* після будь-якого іменника.
+- «Зростання цін» — *an increase **in** prices*; «зростання на 5%» — *an increase **of** 5%*.
+- «Розв'язання проблеми», «відповідь на запитання» — *the solution **to** the problem, the answer **to** the question*.
+- «Вплив на здоров'я» — *the effect **on** health*, а «ставлення до» — *attitude **to / towards***.
+- «Попит на» — *demand **for***, «потреба в» — *need **for***.
+- «Повага до вчителів» — *respect **for** teachers*, не *respect to*.
+- «Різниця між ними» — *the difference **between** them*, не *of them*.
 
 ## Найпоширеніші
 
 | Прийменник | Іменники | Приклад |
 | --- | --- | --- |
-| **for** | reason **for**, need **for**, demand **for**, cause **for**, respect **for**, preference **for** | There's no **reason for** panic. |
-| **of** | cause **of**, advantage **of**, example **of**, lack **of**, fear **of**, photo **of**, idea **of** | The **cause of** the fire is unknown. |
-| **in** | increase **in**, decrease **in**, change **in**, interest **in**, rise **in**, fall **in**, experience **in** | There's been an **increase in** prices. |
-| **to** | solution **to**, answer **to**, key **to**, invitation **to**, attitude **to**, damage **to**, reaction **to** | The **key to** success is hard work. |
-| **with** | trouble **with**, contact **with**, relationship **with**, connection **with** | I have **trouble with** English. |
-| **between** | difference **between**, connection **between**, relationship **between** | The **difference between** them is small. |
-| **on** | effect **on**, impact **on**, opinion **on**, comment **on**, information **on** | The **effect on** health is serious. |
-| **about** | information **about**, story **about**, discussion **about** | a **story about** dragons |
-| **from** | protection **from**, escape **from** | protection **from** the sun |
+| **for** | reason **for**, need **for**, demand **for**, cause **for** (concern), respect **for**, preference **for**, responsibility **for** | *There's no **reason for** panic.* |
+| **of** | cause **of**, advantage **of**, example **of**, lack **of**, fear **of**, photo **of**, idea **of**, knowledge **of** | *The **cause of** the fire is unknown.* |
+| **in** | increase **in**, decrease **in**, change **in**, interest **in**, rise **in**, fall **in**, experience **in**, success **in** | *There's been an **increase in** prices.* |
+| **to** | solution **to**, answer **to**, key **to**, invitation **to**, attitude **to**, damage **to**, reaction **to**, approach **to**, threat **to** | *The **key to** success is hard work.* |
+| **with** | trouble **with**, problem **with**, contact **with**, relationship **with**, connection **with** | *I have **trouble with** English.* |
+| **between** | difference **between**, connection **between**, relationship **between**, contrast **between** | *The **difference between** them is small.* |
+| **on** | effect **on**, impact **on**, influence **on**, opinion **on**, comment **on**, information **on**, ban **on**, tax **on** | *The **effect on** health is serious.* |
+| **about** | information **about**, story **about**, discussion **about**, question **about** | *a **story about** dragons* |
+| **from** | protection **from**, escape **from**, difference **from** | *protection **from** the sun* |
+| **against** | protest **against**, campaign **against**, case **against** | *a **campaign against** smoking* |
 
 ## Приклади
 
@@ -29,20 +50,25 @@ wordTags: [з прийменником]
 - *What's your **attitude to** the plan?*
 - *The **solution to** the problem is simple.*
 - *We noticed a **decrease in** sales.*
-- *What's the **difference between** these two?*
+- *The new **ban on** plastic bags starts in June.*
+- *The storm caused serious **damage to** the roof.*
 
-## Різниця
+## Різниця значень
 
-| Іменник | Прийменник | Не плутайте |
+| Іменник | Прийменник | Приклад |
 | --- | --- | --- |
-| **increase** | **in** (у чому зростання) | **an increase in** prices |
-| **increase** | **of** (на скільки) | **an increase of** 5% |
-| **reason** | **for** (причина чого) | the **reason for** delay |
-| **cause** | **of** (причина чого) | the **cause of** the accident |
+| **increase / rise / fall** | **in** (у чому зміна) | *an increase **in** prices* |
+| **increase / rise / fall** | **of** (на скільки) | *an increase **of** 5%* |
+| **reason** | **for** (причина чогось) | *the **reason for** the delay* |
+| **cause** | **of** (що спричинило) | *the **cause of** the accident* |
+| **relationship** | **with** (з людиною) | *my **relationship with** my boss* |
+| **relationship** | **between** (між двома) | *the **relationship between** diet and health* |
+| **advantage** | **of** (перевага чогось) | *the **advantages of** living in a city* |
+| **advantage** | **over** (перевага над) | *an **advantage over** other players* |
 
 ## Після прийменника
 
-Далі — іменник, займенник або gerund: *reason **for being** late*, *idea **of moving***. Див. «Gerund».
+Далі — іменник, займенник або *-ing*: *the reason **for being** late*, *the idea **of moving** abroad*, *no chance **of winning***. Див. «Gerund (герундій)».
 
 ## Зв'язок із дієсловом і прикметником
 
@@ -55,39 +81,35 @@ wordTags: [з прийменником]
 | succeed **in** | success **in** |
 | afraid **of** | fear **of** |
 | respond **to** | response **to** |
+| react **to** | reaction **to** |
 
-Але не завжди: *to discuss sth* (без прийменника) — *a discussion **about** sth*; *to need sth* — *a need **for** sth*.
+Але не завжди:
+
+- *to discuss sth* (без прийменника) — *a discussion **about** sth*;
+- *to need sth* — *a need **for** sth*;
+- *to attack sb* — *an attack **on** sb*;
+- *to increase* (без прийменника, *prices increased*) — *an increase **in** prices*.
+
+Більше про ці поєднання — у «Дієслово + прийменник (depend on, listen to, wait for)» і «Прикметник + прийменник (afraid of, good at, interested in)».
 
 ## Сталі вирази з прийменником попереду
 
-*by mistake, by chance, on purpose, on time, in time, in danger, in charge (of), in favour (of), out of order, under pressure, at risk, for sale, on sale*:
+Окрема група — вирази, де прийменник стоїть **перед** іменником: *by mistake, on purpose, in danger, out of order, under pressure, at risk, for sale, on sale*. Вони здебільшого без артикля й не перекладаються дослівно:
 
 - *I deleted it **by mistake**.* — випадково.
 - *He did it **on purpose**.* — навмисно.
 - *The lift is **out of order**.* — не працює.
 
-## Як вибрати
-
-1. Прийменник після іменника — частина сталого поєднання, його запам'ятовуємо: *reason **for***, *increase **in***, *solution **to***.
-2. Зміна чогось — *increase / rise / fall **in*** + те, що змінилося; розмір зміни — ***of*** + число.
-3. Ставлення й почуття — *attitude **to***, *respect **for***, *interest **in***.
-4. Зв'язок між — *difference / relationship **between***; з людиною — *relationship **with***.
-
-## Пастки перекладу
-
-- «Причина затримки» — *the reason for the delay*, а не *reason of*.
-- «Зростання цін» — *an increase in prices*; «зростання на 5%» — *an increase of 5%*.
-- «Вирішення проблеми» — *the solution to the problem*.
-- «Випадково» — *by mistake*, «навмисно» — *on purpose*.
+Усі такі вирази зібрано в «Сталі прийменникові вирази: at last, by mistake, on purpose».
 
 ## Типові помилки
 
-- ✗ *the reason of the delay* → ✓ *the reason **for** the delay*
-- ✗ *an increase of prices* → ✓ *an increase **in** prices* (але *an increase **of** 5%*)
-- ✗ *the solution of the problem* → ✓ *the solution **to** the problem*
-- ✗ *the difference of them* → ✓ *the difference **between** them*
-- ✗ *We discussed about the plan.* → ✓ *We **discussed** the plan.*
-- ✗ *I deleted it on mistake.* → ✓ *I deleted it **by** mistake.*
-- ✗ *She broke it by purpose.* → ✓ *She broke it **on** purpose.*
-
-Про дієслова й прикметники з прийменниками: «Дієслово + прийменник», «Прикметник + прийменник».
+- ✗ *What was the reason of the delay?* → ✓ *What was the reason **for** the delay?*
+- ✗ *There has been a big increase of food prices.* → ✓ *There has been a big increase **in** food prices.*
+- ✗ *Nobody has found a solution of this problem.* → ✓ *Nobody has found a solution **to** this problem.*
+- ✗ *I can't see any difference of these two photos.* → ✓ *I can't see any difference **between** these two photos.*
+- ✗ *We had a long discussion the new plan.* → ✓ *We had a long discussion **about** the new plan.*
+- ✗ *Stress has a bad effect to your health.* → ✓ *Stress has a bad effect **on** your health.*
+- ✗ *She has great respect to her grandfather.* → ✓ *She has great respect **for** her grandfather.*
+- ✗ *There is a big demand on this product.* → ✓ *There is a big demand **for** this product.*
+- ✗ *He has a good relationship to his boss.* → ✓ *He has a good relationship **with** his boss.*

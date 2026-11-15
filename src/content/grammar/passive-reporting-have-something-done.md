@@ -22,6 +22,12 @@ tags: [passive, reporting verbs, it is said that, is said to, have something don
 - *She **is believed to be working** abroad.* (Continuous — зараз)
 - *They **are thought to have stolen** the painting.* (Perfect — раніше)
 
+Про майбутнє — звичайний інфінітив після *expect*: *The company **is expected to close** next year.* (= *It is expected that the company will close.*) Пасивна дія — пасивний інфінітив: *Two people **are reported to have been injured**.*
+
+З `there`: ***There is said to be** a secret tunnel under the castle.* / ***There are thought to be** over a thousand species.*
+
+Заперечення — у головній частині або перед інфінітивом: *He **isn't thought to be** dangerous.* / *She is said **not to like** journalists.*
+
 Такі конструкції — частина ширшої теми «Distancing: apparently, it seems, is said to (обережні твердження)».
 
 ## Have something done
@@ -44,15 +50,37 @@ tags: [passive, reporting verbs, it is said that, is said to, have something don
 
 ## Have something done у різних часах
 
-`Have` змінюється за часами, а V3 лишається: *I'**m having** my car **serviced** tomorrow.* / *We'**ve just had** the house **painted**.* / *You should **have** your eyes **tested**.* Питання: ***Did** you **have** your hair **cut**?*
+`Have` змінюється за часами, а V3 лишається:
+
+| Час | Приклад |
+| --- | --- |
+| Present Simple | I **have** my teeth **checked** twice a year. |
+| Present Continuous | I'**m having** my car **serviced** tomorrow. |
+| Past Simple | She **had** her passport photo **taken** yesterday. |
+| Present Perfect | We'**ve just had** the house **painted**. |
+| will / be going to | They'**re going to have** a new boiler **installed**. |
+| модальне | You should **have** your eyes **tested**. |
+
+У цій конструкції `have` — **основне** дієслово, тому питання й заперечення утворюємо з *do / does / did*: ***Did** you **have** your hair **cut**?* / *I **didn't have** the car **washed**.* / *How often **do** you **have** your eyes **tested**?* Виконавця за потреби додаємо через *by*: *We had the roof repaired **by a local firm**.*
+
+`Get something done` буває й про власну справу, яку треба довести до кінця: *I must **get** this report **finished** today.*
 
 ## Get somebody to do / have somebody do
 
-Коли називаємо виконавця: *I **got** a mechanic **to check** the brakes.* / *I **had** the mechanic **check** the brakes.* (AmE, без to)
+Коли називаємо виконавця: *I **got** a mechanic **to check** the brakes.* (вмовив, попросив — з *to*) / *I **had** the mechanic **check** the brakes.* (доручив — без *to*; частіше в AmE). Докладно — у статті «Make, let, help, have, get».
 
 ## Reporting passive з минулим
 
 *People say he **was** rich* → *He **is said to have been** rich.* / *It **was thought** that the ship had sunk* → *The ship **was thought to have sunk**.*
+
+Як обрати інфінітив — порівняйте час двох дій:
+
+| Що кажуть | Конструкція |
+| --- | --- |
+| кажуть (зараз), що він **живе** там | He is said **to live** there. |
+| кажуть, що він **зараз працює** над книжкою | He is said **to be working** on a book. |
+| кажуть, що він **жив** там | He is said **to have lived** there. |
+| казали (тоді), що він **живе** там | He was said **to live** there. |
 
 ## Як вибрати
 
@@ -68,6 +96,8 @@ tags: [passive, reporting verbs, it is said that, is said to, have something don
 - «Мені відремонтували машину» — *I had / got my car repaired*.
 - «Кажуть, він багатий» — *He is said to be rich* або *It is said that he is rich*, але не *He is said that…*
 - «У нього вкрали гаманець» — *He had his wallet stolen*.
+- «Очікують, що ціни зростуть» — *Prices are expected to rise*: після *expect* майбутнє передає звичайний інфінітив, без *will*.
+- Порядок слів вирішує все: *I **had** the car **washed*** — мені помили; *I **had washed** the car* — Past Perfect, я сам помив раніше.
 
 ## Типові помилки
 
@@ -77,3 +107,7 @@ tags: [passive, reporting verbs, it is said that, is said to, have something don
 - ✗ *They are thought to steal it.* (раніше) → ✓ *…to **have stolen** it.*
 - ✗ *I had cut my hair yesterday.* (у перукаря) → ✓ *I **had my hair cut** yesterday.*
 - ✗ *I got a mechanic check the brakes.* → ✓ *I got a mechanic **to check** the brakes.*
+- ✗ *She is believed to living in Canada now.* → ✓ *She is believed **to be living** in Canada now.*
+- ✗ *We had painted the house by a local firm.* → ✓ *We **had the house painted** by a local firm.*
+- ✗ *Had you your car serviced last month?* → ✓ ***Did you have** your car serviced last month?*
+- ✗ *It is expected the prices to rise next year.* → ✓ ***Prices are expected to rise** next year.* / *It is expected **that prices will rise** next year.*

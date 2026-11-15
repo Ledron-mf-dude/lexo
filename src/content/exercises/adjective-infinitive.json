@@ -1,0 +1,405 @@
+{
+ "questions": [
+  {
+   "id": "adjective-infinitive-1",
+   "type": "choice",
+   "q": "I'm really glad ___ you again.",
+   "options": [
+    "to see",
+    "seeing",
+    "see",
+    "for seeing"
+   ],
+   "answer": 0,
+   "why": "Після прикметника почуття (*glad, happy, pleased*) — *to* + дієслово: *glad to see you*. *-ing* і форма без *to* тут неграматичні; *for seeing* так не кажуть."
+  },
+  {
+   "id": "adjective-infinitive-2",
+   "type": "choice",
+   "q": "___ easy to make a mistake with this form.",
+   "options": [
+    "Is",
+    "It's",
+    "This is",
+    "There is"
+   ],
+   "answer": 1,
+   "why": "Оцінюючи дію, речення починаємо з формального *it*: *It's easy to make a mistake.* Без підмета (*Is easy*) англійське речення неможливе; *There is easy* — неграматично."
+  },
+  {
+   "id": "adjective-infinitive-3",
+   "type": "choice",
+   "q": "It's hard ___ to get up at five.",
+   "options": [
+    "me",
+    "of me",
+    "for me",
+    "to me"
+   ],
+   "answer": 2,
+   "why": "Для кого дія важка — *for* + особа: *hard for me to get up*. *of me* оцінювало б мене як людину; без прийменника (*hard me*) речення неграматичне."
+  },
+  {
+   "id": "adjective-infinitive-4",
+   "type": "choice",
+   "q": "It was very kind ___ you to help us.",
+   "options": [
+    "for",
+    "to",
+    "with",
+    "of"
+   ],
+   "answer": 3,
+   "why": "*kind* оцінює саму людину за її вчинок, тому *of you*: *kind of you to help*. Перевірка: *You were kind.* З *for* так не кажуть."
+  },
+  {
+   "id": "adjective-infinitive-5",
+   "type": "choice",
+   "q": "This phone is easy ___.",
+   "options": [
+    "to use",
+    "to use it",
+    "using",
+    "use"
+   ],
+   "answer": 0,
+   "why": "Підмет (*this phone*) — це те, чим користуються, тому після *to use* займенник не повторюємо: *easy to use*."
+  },
+  {
+   "id": "adjective-infinitive-6",
+   "type": "choice",
+   "q": "My new boss is easy ___.",
+   "options": [
+    "to talk",
+    "to talk to",
+    "talking to",
+    "to talk to him"
+   ],
+   "answer": 1,
+   "why": "Прийменник дієслова лишається в кінці: *talk to someone* → *easy to talk to*. Займенник *him* не повторюємо, а без *to* речення неповне."
+  },
+  {
+   "id": "adjective-infinitive-7",
+   "type": "choice",
+   "q": "She was the first ___ at the office this morning.",
+   "options": [
+    "arrived",
+    "arriving",
+    "to arrive",
+    "who arrive"
+   ],
+   "answer": 2,
+   "why": "Після *the first* інфінітив замінює підрядне: *the first to arrive* (= the first who arrived). *who arrive* — неправильний час, *arrived* і *arriving* у цій моделі не вживають."
+  },
+  {
+   "id": "adjective-infinitive-8",
+   "type": "choice",
+   "q": "Take an umbrella. It's ___ to rain this afternoon.",
+   "options": [
+    "probable",
+    "possibly",
+    "sure of",
+    "likely"
+   ],
+   "answer": 3,
+   "why": "*be likely to* + дієслово — «мабуть, станеться»: *It's likely to rain.* *probable* так з інфінітивом не вживають (*It's probable that…*); *possibly* — прислівник; *sure of* потребує *-ing* і означало б упевненість самого підмета."
+  },
+  {
+   "id": "adjective-infinitive-9",
+   "type": "choice",
+   "q": "He's very good ___ Italian food.",
+   "options": [
+    "at cooking",
+    "to cook",
+    "in cooking",
+    "for cooking"
+   ],
+   "answer": 0,
+   "why": "*good* має свій прийменник *at*, а після прийменника — *-ing*: *good at cooking*. *good to cook* означало б «придатний для варіння»."
+  },
+  {
+   "id": "adjective-infinitive-10",
+   "type": "choice",
+   "q": "I'm interested ___ a photography course.",
+   "options": [
+    "to join",
+    "in joining",
+    "on joining",
+    "for joining"
+   ],
+   "answer": 1,
+   "why": "*interested* + *in* + *-ing*: *interested in joining*. *interested to* вживають лише з *hear / know / see* («хочу дізнатися»)."
+  },
+  {
+   "id": "adjective-infinitive-11",
+   "type": "choice",
+   "q": "She was ___ tell him the truth, so she said nothing.",
+   "options": [
+    "afraid of",
+    "afraid for",
+    "afraid to",
+    "afraid"
+   ],
+   "answer": 2,
+   "why": "*afraid to do* — «не наважуюся зробити»: вона не наважилася сказати. *afraid of* потребує *-ing* (*afraid of telling*), а без *to* речення неграматичне."
+  },
+  {
+   "id": "adjective-infinitive-12",
+   "type": "choice",
+   "q": "It was silly ___ me to leave my keys in the car.",
+   "options": [
+    "for",
+    "to",
+    "at",
+    "of"
+   ],
+   "answer": 3,
+   "why": "*silly* оцінює людину за вчинок: *It was silly of me* (= I was silly). *for* вживають для «для кого дія важлива / важка»."
+  },
+  {
+   "id": "adjective-infinitive-13",
+   "type": "choice",
+   "q": "It's important ___ children to spend time outdoors.",
+   "options": [
+    "for",
+    "of",
+    "that",
+    "to"
+   ],
+   "answer": 0,
+   "why": "«Важливо, щоб діти…» — *important for children to spend*. *of* оцінювало б самих дітей; *that* вимагало б цілого речення (*that children spend*)."
+  },
+  {
+   "id": "adjective-infinitive-14",
+   "type": "choice",
+   "q": "Don't worry about the match. Our team is bound ___.",
+   "options": [
+    "win",
+    "to win",
+    "winning",
+    "to winning"
+   ],
+   "answer": 1,
+   "why": "*be bound to* + дієслово — «неодмінно, точно»: *bound to win*. *to* тут частка інфінітива, а не прийменник, тому не *to winning*."
+  },
+  {
+   "id": "adjective-infinitive-15",
+   "type": "choice",
+   "q": "I'm tired ___ for the bus every morning.",
+   "options": [
+    "to wait",
+    "for waiting",
+    "of waiting",
+    "waiting"
+   ],
+   "answer": 2,
+   "why": "«Набридло» — *tired of* + *-ing*: *tired of waiting*. *tired to wait* у цьому значенні не вживають."
+  },
+  {
+   "id": "adjective-infinitive-16",
+   "type": "choice",
+   "q": "Be careful ___ the glasses.",
+   "options": [
+    "not drop",
+    "to not dropping",
+    "no to drop",
+    "not to drop"
+   ],
+   "answer": 3,
+   "why": "Заперечення інфінітива — *not to*: *careful not to drop*. *not* стоїть перед *to*."
+  },
+  {
+   "id": "adjective-infinitive-17",
+   "type": "fill",
+   "q": "Pleased ___ meet you.",
+   "answer": [
+    "to"
+   ],
+   "why": "Стале привітання: *Pleased / Nice to meet you* — прикметник + *to* + дієслово."
+  },
+  {
+   "id": "adjective-infinitive-18",
+   "type": "fill",
+   "q": "It was nice ___ you to call me on my birthday.",
+   "answer": [
+    "of"
+   ],
+   "why": "*nice* оцінює людину за вчинок, тому *of you*: *It was nice of you to call.*"
+  },
+  {
+   "id": "adjective-infinitive-19",
+   "type": "fill",
+   "q": "Is it safe ___ swim in this river?",
+   "answer": [
+    "to"
+   ],
+   "why": "Оцінка дії: *Is it safe to swim…?* Після прикметника — *to* + дієслово."
+  },
+  {
+   "id": "adjective-infinitive-20",
+   "type": "fill",
+   "q": "English is not an easy language ___ learn.",
+   "answer": [
+    "to"
+   ],
+   "why": "Можна й з іменником: *an easy language to learn*. Займенник у кінці не додаємо."
+  },
+  {
+   "id": "adjective-infinitive-21",
+   "type": "fill",
+   "q": "I was the only one ___ notice the mistake. (notice)",
+   "answer": [
+    "to"
+   ],
+   "why": "Після *the only one* — інфінітив: *the only one to notice*."
+  },
+  {
+   "id": "adjective-infinitive-22",
+   "type": "fill",
+   "q": "Are you ready ___ order, or do you need more time?",
+   "answer": [
+    "to"
+   ],
+   "why": "Готовність — *ready to* + дієслово: *Are you ready to order?*"
+  },
+  {
+   "id": "adjective-infinitive-23",
+   "type": "fill",
+   "q": "She is capable ___ running the whole company.",
+   "answer": [
+    "of"
+   ],
+   "why": "*capable* має прийменник *of* і далі *-ing*: *capable of running*. Те саме значення — *able to run*."
+  },
+  {
+   "id": "adjective-infinitive-24",
+   "type": "fill",
+   "q": "I'd be interested ___ hear your opinion.",
+   "answer": [
+    "to"
+   ],
+   "why": "*interested to hear / know / see* — «хочу дізнатися». Для заняття, яким цікавляться, — *interested in doing*."
+  },
+  {
+   "id": "adjective-infinitive-25",
+   "type": "fill",
+   "q": "The chair isn't very comfortable to sit ___.",
+   "answer": [
+    "on",
+    "in"
+   ],
+   "why": "Прийменник дієслова лишається в кінці: *sit on a chair* → *comfortable to sit on* (для крісла — *sit in*)."
+  },
+  {
+   "id": "adjective-infinitive-26",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "kind",
+    "of",
+    "you",
+    "to",
+    "say",
+    "that"
+   ],
+   "answer": [
+    "It is kind of you to say that"
+   ],
+   "why": "*kind of you* + *to* + дієслово: прикметник оцінює людину.",
+   "hint": "Мило з вашого боку так сказати."
+  },
+  {
+   "id": "adjective-infinitive-27",
+   "type": "order",
+   "words": [
+    "This",
+    "question",
+    "is",
+    "difficult",
+    "to",
+    "answer"
+   ],
+   "answer": [
+    "This question is difficult to answer"
+   ],
+   "why": "Підмет — те, на що відповідають, тому займенник після *to answer* не повторюємо.",
+   "hint": "На це питання важко відповісти."
+  },
+  {
+   "id": "adjective-infinitive-28",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "hard",
+    "for",
+    "me",
+    "to",
+    "understand",
+    "him"
+   ],
+   "answer": [
+    "It is hard for me to understand him"
+   ],
+   "why": "*It* + прикметник + *for* + особа + *to* + дієслово.",
+   "hint": "Мені важко його зрозуміти."
+  },
+  {
+   "id": "adjective-infinitive-29",
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "sorry",
+    "to",
+    "hear",
+    "the",
+    "news"
+   ],
+   "answer": [
+    "We were sorry to hear the news"
+   ],
+   "why": "Прикметник почуття + *to* + дієслово: *sorry to hear*.",
+   "hint": "Нам було прикро почути новину."
+  },
+  {
+   "id": "adjective-infinitive-30",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "always",
+    "the",
+    "last",
+    "to",
+    "leave",
+    "the",
+    "office"
+   ],
+   "answer": [
+    "He is always the last to leave the office"
+   ],
+   "why": "*the last to leave* — «іде останнім»; *always* стоїть після *is*.",
+   "hint": "Він завжди йде з офісу останнім."
+  },
+  {
+   "id": "adjective-infinitive-31",
+   "type": "order",
+   "words": [
+    "You",
+    "are",
+    "welcome",
+    "to",
+    "stay",
+    "with",
+    "us"
+   ],
+   "answer": [
+    "You are welcome to stay with us"
+   ],
+   "why": "*welcome to* + дієслово — «можете, будь ласка».",
+   "hint": "Ти можеш зупинитися в нас."
+  }
+ ]
+}

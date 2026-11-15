@@ -1,0 +1,435 @@
+{
+ "questions": [
+  {
+   "id": "so-neither-do-i-1",
+   "type": "choice",
+   "q": "\"I love Italian food.\" — \"___.\"",
+   "options": [
+    "So am I",
+    "So do I",
+    "Neither do I",
+    "So I do"
+   ],
+   "answer": 1,
+   "why": "Ствердне речення в Present Simple без допоміжного — беремо *do*: *So do I.* *So am I* — після речення з *be*; *Neither* — після заперечення."
+  },
+  {
+   "id": "so-neither-do-i-2",
+   "type": "choice",
+   "q": "\"I'm really tired today.\" — \"___.\"",
+   "options": [
+    "So do I",
+    "So I am",
+    "So am I",
+    "Neither am I"
+   ],
+   "answer": 2,
+   "why": "У реченні *I'm* = *I am*, тому *So am I.* Порядок — допоміжне перед підметом; *So I am* означало б «і справді», а не «я теж»."
+  },
+  {
+   "id": "so-neither-do-i-3",
+   "type": "choice",
+   "q": "\"I don't like horror films.\" — \"___.\"",
+   "options": [
+    "Neither do I",
+    "So do I",
+    "Neither don't I",
+    "So don't I"
+   ],
+   "answer": 0,
+   "why": "Згода із заперечним реченням — *Neither* + ствердне допоміжне: *Neither do I.* Заперечення вже є в *neither*, тому не *Neither don't I*."
+  },
+  {
+   "id": "so-neither-do-i-4",
+   "type": "choice",
+   "q": "\"I went to the seaside last summer.\" — \"___.\"",
+   "options": [
+    "So do I",
+    "So went I",
+    "So was I",
+    "So did I"
+   ],
+   "answer": 3,
+   "why": "Past Simple (*went*) — допоміжне *did*: *So did I.* Основне дієслово (*went*) у такій відповіді не повторюємо."
+  },
+  {
+   "id": "so-neither-do-i-5",
+   "type": "choice",
+   "q": "\"I can't play any musical instrument.\" — \"___.\"",
+   "options": [
+    "So can't I",
+    "Neither can I",
+    "Neither I can",
+    "So can I"
+   ],
+   "answer": 1,
+   "why": "Заперечне речення з *can't* — *Neither can I.* Допоміжне ствердне й стоїть перед підметом."
+  },
+  {
+   "id": "so-neither-do-i-6",
+   "type": "choice",
+   "q": "\"I've already seen this film.\" — \"___.\"",
+   "options": [
+    "So did I",
+    "So am I",
+    "So have I",
+    "So I have"
+   ],
+   "answer": 2,
+   "why": "*I've* = *I have* (Present Perfect), тому *So have I.*"
+  },
+  {
+   "id": "so-neither-do-i-7",
+   "type": "choice",
+   "q": "\"I won't be at the meeting tomorrow.\" — \"___.\"",
+   "options": [
+    "Neither will I",
+    "Neither won't I",
+    "So will I",
+    "Neither do I"
+   ],
+   "answer": 0,
+   "why": "*won't* = *will not* — заперечення з *will*: *Neither will I.*"
+  },
+  {
+   "id": "so-neither-do-i-8",
+   "type": "choice",
+   "q": "\"I'd love to visit Japan.\" — \"___.\"",
+   "options": [
+    "So had I",
+    "So did I",
+    "So do I",
+    "So would I"
+   ],
+   "answer": 3,
+   "why": "*I'd love* = *I would love*, тому *So would I.* *So had I* було б після *I'd* + третя форма (*I'd finished*)."
+  },
+  {
+   "id": "so-neither-do-i-9",
+   "type": "choice",
+   "q": "\"My sister works in a hospital.\" — \"So ___ my brother.\"",
+   "options": [
+    "do",
+    "does",
+    "is",
+    "works"
+   ],
+   "answer": 1,
+   "why": "Підмет — *my brother* (третя особа однини), тому *does*: *So does my brother.*"
+  },
+  {
+   "id": "so-neither-do-i-10",
+   "type": "choice",
+   "q": "\"I don't eat meat.\" — \"I ___ either.\"",
+   "options": [
+    "do",
+    "don't",
+    "am not",
+    "doesn't"
+   ],
+   "answer": 1,
+   "why": "З *either* порядок слів звичайний, а дієслово заперечне: *I don't either.* = *Neither do I.*"
+  },
+  {
+   "id": "so-neither-do-i-11",
+   "type": "choice",
+   "q": "\"I like getting up early.\" — \"Really? I ___. I hate mornings.\"",
+   "options": [
+    "do",
+    "do too",
+    "don't",
+    "am not"
+   ],
+   "answer": 2,
+   "why": "Незгода — підмет + протилежне допоміжне: *I don't.* Далі *I hate mornings* показує, що мовець не згоден."
+  },
+  {
+   "id": "so-neither-do-i-12",
+   "type": "choice",
+   "q": "\"I haven't done my homework yet.\" — \"___.\"",
+   "options": [
+    "Me too",
+    "So have I",
+    "Me neither",
+    "Me either not"
+   ],
+   "answer": 2,
+   "why": "Після **заперечного** речення розмовне «я теж» — *Me neither.* *Me too* і *So have I* — лише після ствердного."
+  },
+  {
+   "id": "so-neither-do-i-13",
+   "type": "choice",
+   "q": "\"We were late for the lesson.\" — \"So ___ they.\"",
+   "options": [
+    "did",
+    "was",
+    "are",
+    "were"
+   ],
+   "answer": 3,
+   "why": "У реченні *were* (минулий час *be*), підмет *they* — *So were they.*"
+  },
+  {
+   "id": "so-neither-do-i-14",
+   "type": "choice",
+   "q": "\"I can't swim.\" — \"Really? I ___. I learnt when I was five.\"",
+   "options": [
+    "can't",
+    "do",
+    "can't either",
+    "can"
+   ],
+   "answer": 3,
+   "why": "Незгода із запереченням — ствердне допоміжне: *I can.* *I can’t either* означало б згоду, але далі мовець каже, що вчився плавати."
+  },
+  {
+   "id": "so-neither-do-i-15",
+   "type": "choice",
+   "q": "Anna speaks French, and ___ her husband.",
+   "options": [
+    "so does",
+    "so do",
+    "neither does",
+    "so is"
+   ],
+   "answer": 0,
+   "why": "*and so does her husband* — «і її чоловік теж»: речення ствердне, підмет в однині, тож *so does*."
+  },
+  {
+   "id": "so-neither-do-i-16",
+   "type": "choice",
+   "q": "\"I'm not hungry.\" — \"___.\"",
+   "options": [
+    "Neither do I",
+    "So am I",
+    "Neither am I",
+    "Neither I'm not"
+   ],
+   "answer": 2,
+   "why": "Заперечення з *be* — *Neither am I.* Не *Neither do I*: у першому реченні *am*, а не *do*."
+  },
+  {
+   "id": "so-neither-do-i-17",
+   "type": "choice",
+   "q": "\"I work on Saturdays.\" — \"I do ___.\"",
+   "options": [
+    "either",
+    "neither",
+    "so",
+    "too"
+   ],
+   "answer": 3,
+   "why": "Зі звичайним порядком слів після ствердного дієслова — *too*: *I do too.* *either* — тільки після заперечного (*I don’t either*)."
+  },
+  {
+   "id": "so-neither-do-i-18",
+   "type": "fill",
+   "q": "\"I live near the park.\" — \"So ___ I.\"",
+   "answer": [
+    "do"
+   ],
+   "why": "Present Simple без допоміжного — у відповіді *do*: *So do I.*"
+  },
+  {
+   "id": "so-neither-do-i-19",
+   "type": "fill",
+   "q": "\"I didn't sleep well last night.\" — \"Neither ___ I.\"",
+   "answer": [
+    "did"
+   ],
+   "why": "*didn't* — Past Simple, тому *Neither did I.* Після *neither* дієслово ствердне."
+  },
+  {
+   "id": "so-neither-do-i-20",
+   "type": "fill",
+   "q": "\"I'm going to the gym after work.\" — \"So ___ I.\"",
+   "answer": [
+    "am"
+   ],
+   "why": "*I'm going* = *I am going*: допоміжне — *am*. *So am I.*"
+  },
+  {
+   "id": "so-neither-do-i-21",
+   "type": "fill",
+   "q": "\"I've never been to London.\" — \"___ have I.\"",
+   "answer": [
+    "Neither",
+    "Nor"
+   ],
+   "why": "*never* робить речення заперечним, тому «я теж» — *Neither have I* (або *Nor have I*)."
+  },
+  {
+   "id": "so-neither-do-i-22",
+   "type": "fill",
+   "q": "\"I can ride a horse.\" — \"So ___ my sister.\"",
+   "answer": [
+    "can"
+   ],
+   "why": "Модальне *can* повторюємо: *So can my sister.* Воно не змінюється за особами."
+  },
+  {
+   "id": "so-neither-do-i-23",
+   "type": "fill",
+   "q": "\"I don't know the answer.\" — \"I don't ___.\"",
+   "answer": [
+    "either"
+   ],
+   "why": "Після заперечного дієслова «теж» — *either*: *I don't either.*"
+  },
+  {
+   "id": "so-neither-do-i-24",
+   "type": "fill",
+   "q": "\"I was at home all weekend.\" — \"So ___ I.\"",
+   "answer": [
+    "was"
+   ],
+   "why": "У реченні *was* — у відповіді теж: *So was I.*"
+  },
+  {
+   "id": "so-neither-do-i-25",
+   "type": "fill",
+   "q": "\"He doesn't like spicy food.\" — \"Neither ___ his wife.\"",
+   "answer": [
+    "does"
+   ],
+   "why": "*doesn't* → ствердне *does*; підмет *his wife* — третя особа однини: *Neither does his wife.*"
+  },
+  {
+   "id": "so-neither-do-i-26",
+   "type": "fill",
+   "q": "\"I'll have the soup, please.\" — \"So ___ I.\"",
+   "answer": [
+    "will"
+   ],
+   "why": "*I'll* = *I will*, тому у відповіді те саме допоміжне: *So will I* — «і я (візьму) теж»."
+  },
+  {
+   "id": "so-neither-do-i-27",
+   "type": "fill",
+   "q": "\"I love this song!\" — \"Me ___!\"",
+   "answer": [
+    "too"
+   ],
+   "why": "Після ствердного речення розмовне «я теж» — *Me too.*"
+  },
+  {
+   "id": "so-neither-do-i-28",
+   "type": "fill",
+   "q": "\"I haven't got any cash.\" — \"___ have I.\"",
+   "answer": [
+    "Neither",
+    "Nor"
+   ],
+   "why": "Заперечне речення (*haven't got*) — *Neither have I.*"
+  },
+  {
+   "id": "so-neither-do-i-29",
+   "type": "order",
+   "words": [
+    "I",
+    "love",
+    "chocolate,",
+    "and",
+    "so",
+    "does",
+    "my",
+    "brother"
+   ],
+   "answer": [
+    "I love chocolate and so does my brother",
+    "I love chocolate, and so does my brother"
+   ],
+   "why": "*and so* + допоміжне + підмет: «і мій брат теж». Для *my brother* — *does*."
+  },
+  {
+   "id": "so-neither-do-i-30",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "like",
+    "winter,",
+    "and",
+    "neither",
+    "does",
+    "my",
+    "wife"
+   ],
+   "answer": [
+    "I don't like winter and neither does my wife",
+    "I don't like winter, and neither does my wife"
+   ],
+   "why": "*and neither* + ствердне допоміжне + підмет: «і моя дружина теж ні»."
+  },
+  {
+   "id": "so-neither-do-i-31",
+   "type": "order",
+   "words": [
+    "Neither",
+    "have",
+    "I"
+   ],
+   "answer": [
+    "Neither have I"
+   ],
+   "why": "Порядок слів — *Neither* + допоміжне + підмет."
+  },
+  {
+   "id": "so-neither-do-i-32",
+   "type": "order",
+   "words": [
+    "My",
+    "parents",
+    "can't",
+    "swim,",
+    "and",
+    "I",
+    "can't",
+    "either"
+   ],
+   "answer": [
+    "My parents can't swim and I can't either",
+    "My parents can't swim, and I can't either"
+   ],
+   "why": "Зі звичайним порядком слів після заперечного дієслова — *either* в кінці."
+  },
+  {
+   "id": "so-neither-do-i-33",
+   "type": "order",
+   "words": [
+    "She",
+    "was",
+    "tired,",
+    "and",
+    "so",
+    "were",
+    "the",
+    "children"
+   ],
+   "answer": [
+    "She was tired and so were the children",
+    "She was tired, and so were the children"
+   ],
+   "why": "*so* + *were* + підмет у множині: «і діти теж»."
+  },
+  {
+   "id": "so-neither-do-i-34",
+   "type": "order",
+   "words": [
+    "He",
+    "went",
+    "home",
+    "early,",
+    "and",
+    "so",
+    "did",
+    "I"
+   ],
+   "answer": [
+    "He went home early and so did I",
+    "He went home early, and so did I"
+   ],
+   "why": "Past Simple у першій частині — *did* у другій: *so did I*."
+  }
+ ]
+}

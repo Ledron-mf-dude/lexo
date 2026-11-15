@@ -2,6 +2,7 @@
 title: Умовні речення: unless, provided, otherwise, інверсія
 category: Умовні речення та побажання
 levels: [B2]
+aliases: [Conditionals advanced, Інверсія в умовних реченнях]
 tags: [unless, provided that, as long as, supposing, otherwise, but for, if it weren't for, inversion, had I known, should you, were I, умовні речення, інверсія]
 ---
 
@@ -20,7 +21,11 @@ tags: [unless, provided that, as long as, supposing, otherwise, but for, if it w
 | **in case** | на випадок | Take a coat **in case** it's cold. |
 | **otherwise / or else** | інакше | Leave now, **otherwise** you'll miss it. |
 
-- `Unless` не вживаємо з **питанням** і зазвичай з третім умовним.
+- *Unless* означає «хіба що»: воно називає єдиний випадок, коли головна дія не відбудеться. Тому його не вживаємо, коли *if … not* означає «через те, що не»: *I'd be happier **if** I **didn't** work so much* (не *unless I worked*), і не починаємо ним питання: *What will you do **if** you **don't** pass?*
+- Після всіх цих слів про майбутнє — теперішній час, не *will*: *provided it **is** free*, *in case it **rains***.
+- *in case* — не «якщо»: *Take a coat **in case** it's cold* (візьми заздалегідь) — *Put on a coat **if** it's cold* (лише коли буде холодно). З іменником — *in case of*: *In case of fire, use the stairs.*
+
+Докладно про ці слова — «Unless, in case, as long as, provided».
 
 ## If it weren't for / But for
 
@@ -45,7 +50,11 @@ tags: [unless, provided that, as long as, supposing, otherwise, but for, if it w
 | If I **were** you, I'd go. | **Were I** you, I'd go. |
 | If it **weren't** for you… | **Were it not for** you… |
 
-Інверсія в запереченні: **Had I not** known…, **Were I not** busy… Див. також «Inversion».
+Інверсія в запереченні — без скорочення: **Had I not** known… (не *Hadn't I known*), **Were I not** busy…, **Should you not** receive the parcel…
+
+З *were to*: *If he **were to** resign…* → ***Were he to** resign, the team would fall apart.*
+
+Звичайний first conditional без *should* інверсії не має: *If you need help* → ***Should you need** help* (не *Need you help*). Див. також «Inversion».
 
 ## But for, without, otherwise
 
@@ -88,3 +97,5 @@ tags: [unless, provided that, as long as, supposing, otherwise, but for, if it w
 - ✗ *Should you will need help…* → ✓ ***Should you need** help…*
 - ✗ *Without your help, I would fail yesterday.* → ✓ *Without your help, I **would have failed** yesterday.*
 - ✗ *Assuming the weather will be fine, we'll go.* → ✓ *Assuming the weather **is** fine, we'll go.*
+- ✗ *Hadn't I missed the bus, I would have been on time.* → ✓ ***Had I not** missed the bus, I would have been on time.*
+- ✗ *Provided that it will be sunny, we'll eat outside.* → ✓ *Provided that it **is** sunny, we'll eat outside.*

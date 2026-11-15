@@ -321,6 +321,162 @@
     "All the tickets have been sold"
    ],
    "why": "Результат зараз, пасив — *have been sold*."
+  },
+  {
+   "id": "perfect-aspect-25",
+   "type": "choice",
+   "q": "It's five years since we last ___ each other.",
+   "options": [
+    "have seen",
+    "saw",
+    "had seen",
+    "see"
+   ],
+   "answer": 1,
+   "why": "Після *It's … since* — Past Simple: *since we last saw each other*. Перфектну ідею вже передає сама конструкція; *had seen* потрібен після *It was … since*; *see* — теперішній час."
+  },
+  {
+   "id": "perfect-aspect-26",
+   "type": "choice",
+   "q": "Since I ___ in this town, I've made a lot of friends.",
+   "options": [
+    "am living",
+    "live",
+    "had lived",
+    "have lived"
+   ],
+   "answer": 3,
+   "why": "Після *since* — Present Perfect, якщо це стан, що триває досі: *Since I have lived in this town…* *am living* і *live* після *since* у значенні «відколи» не вживають; *had lived* — відлік у минулому."
+  },
+  {
+   "id": "perfect-aspect-27",
+   "type": "choice",
+   "q": "She seems ___ all night. Her eyes are red.",
+   "options": [
+    "to cry",
+    "to have been crying",
+    "having cried",
+    "to be cried"
+   ],
+   "answer": 1,
+   "why": "Тривала дія, раніша за *seems*, зі слідом зараз — перфектний тривалий інфінітив: *to have been crying*. *to cry* — не раніша дія; *having cried* — після *seem* потрібен інфінітив; *to be cried* — пасив."
+  },
+  {
+   "id": "perfect-aspect-28",
+   "type": "choice",
+   "q": "Don't ring them now. They ___ to bed.",
+   "options": [
+    "will have gone",
+    "will go",
+    "would go",
+    "have been going"
+   ],
+   "answer": 0,
+   "why": "*will have* + V3 — упевнене припущення про те, що вже сталося: *They'll have gone to bed.* *will go* — про майбутнє; *would go* — умовний спосіб; *have been going* — процес, що повторюється."
+  },
+  {
+   "id": "perfect-aspect-29",
+   "type": "choice",
+   "q": "___ the instructions, I had no idea how to switch the machine on.",
+   "options": [
+    "Not read",
+    "Having not been read",
+    "Not having read",
+    "Not to have read"
+   ],
+   "answer": 2,
+   "why": "Заперечення перфектного дієприкметника — *Not having* + V3: «Не прочитавши інструкції…». *Not read* — без *having* неграматично; *Having not been read* — пасив; *Not to have read* — інфінітив, тут не підходить."
+  },
+  {
+   "id": "perfect-aspect-30",
+   "type": "choice",
+   "q": "I'd like ___ the look on his face when he opened the box!",
+   "options": [
+    "to have seen",
+    "having seen",
+    "to seeing",
+    "have seen"
+   ],
+   "answer": 0,
+   "why": "*would like to have* + V3 — шкода, що не бачив: *I'd like to have seen…* *having seen* і *to seeing* — після *would like* потрібен інфінітив; *have seen* — бракує *to*."
+  },
+  {
+   "id": "perfect-aspect-31",
+   "type": "fill",
+   "q": "He seems not to ___ (notice) the mistake yet.",
+   "answer": [
+    "have noticed"
+   ],
+   "why": "Дія, раніша за *seems*, — перфектний інфінітив; заперечення *not* стоїть перед *to*: *seems not to have noticed*."
+  },
+  {
+   "id": "perfect-aspect-32",
+   "type": "fill",
+   "q": "It was years since I ___ (speak) French, so I was nervous.",
+   "answer": [
+    "had spoken"
+   ],
+   "why": "Після *It was … since* — Past Perfect: *since I had spoken French*. У теперішньому було б *It's years since I spoke*."
+  },
+  {
+   "id": "perfect-aspect-33",
+   "type": "fill",
+   "q": "He is believed to ___ (live) abroad for many years now.",
+   "answer": [
+    "have been living",
+    "have lived"
+   ],
+   "why": "Тривалість до тепер після *is believed* — перфектний (тривалий) інфінітив: *to have been living* / *to have lived*.",
+   "hint": "Перфектний інфінітив без to"
+  },
+  {
+   "id": "perfect-aspect-34",
+   "type": "fill",
+   "q": "The windows ___ (not / clean) for months. Look at them!",
+   "answer": [
+    "haven't been cleaned",
+    "have not been cleaned"
+   ],
+   "why": "Перфект у пасиві: *have been* + V3. Вікна самі не миють, їх «не мили місяцями»: *haven't been cleaned for months*."
+  },
+  {
+   "id": "perfect-aspect-35",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "the",
+    "first",
+    "time",
+    "I",
+    "have",
+    "driven",
+    "abroad"
+   ],
+   "answer": [
+    "It is the first time I have driven abroad"
+   ],
+   "why": "*It is the first time* + Present Perfect: *I have driven*.",
+   "hint": "Я вперше за кермом за кордоном."
+  },
+  {
+   "id": "perfect-aspect-36",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "said",
+    "to",
+    "have",
+    "lived",
+    "in",
+    "Paris"
+   ],
+   "answer": [
+    "He is said to have lived in Paris"
+   ],
+   "why": "*is said to have* + V3 — «кажуть, що він (колись) жив».",
+   "hint": "Кажуть, він жив у Парижі."
   }
  ]
 }

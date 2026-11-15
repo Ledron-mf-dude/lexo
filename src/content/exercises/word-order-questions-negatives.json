@@ -1,0 +1,424 @@
+{
+ "questions": [
+  {
+   "id": "word-order-questions-negatives-1",
+   "type": "choice",
+   "q": "___ your brother live in Lviv?",
+   "options": [
+    "Does",
+    "Do",
+    "Is",
+    "Has"
+   ],
+   "answer": 0,
+   "why": "У ствердженні немає допоміжного (*Your brother lives…*), тому додаємо *does* — підмет у третій особі однини: *Does your brother live…?* *Is* потребувало б *living*; *Do* — не для третьої особи; *Has* — для перфекту."
+  },
+  {
+   "id": "word-order-questions-negatives-2",
+   "type": "choice",
+   "q": "Where ___?",
+   "options": [
+    "you work",
+    "do you work",
+    "you do work",
+    "work you"
+   ],
+   "answer": 1,
+   "why": "Питальне слово + допоміжне + підмет + дієслово: *Where do you work?* *Where you work?* — без допоміжного; *you do work* і *work you* — неправильний порядок."
+  },
+  {
+   "id": "word-order-questions-negatives-3",
+   "type": "choice",
+   "q": "What time ___ the film start?",
+   "options": [
+    "is",
+    "do",
+    "does",
+    "—"
+   ],
+   "answer": 2,
+   "why": "*the film* — третя особа однини, основне дієслово *start* — тому *does*: *What time does the film start?* *is* потребувало б *starting*; без допоміжного (*What time the film start?*) неграматично."
+  },
+  {
+   "id": "word-order-questions-negatives-4",
+   "type": "choice",
+   "q": "___ you ever been to Spain?",
+   "options": [
+    "Did",
+    "Were",
+    "Do",
+    "Have"
+   ],
+   "answer": 3,
+   "why": "*been* — третя форма, тому перфект: *Have you ever been…?* У питанні *have* стає перед підметом. *Did you ever been* — після *did* потрібна базова форма; *Were / Do* не утворюють цієї форми."
+  },
+  {
+   "id": "word-order-questions-negatives-5",
+   "type": "choice",
+   "q": "Did you ___ the email I sent you?",
+   "options": [
+    "get",
+    "got",
+    "getting",
+    "gets"
+   ],
+   "answer": 0,
+   "why": "Після *did* основне дієслово — у базовій формі: *Did you get…?* Минулий час уже показує *did*, тому *got* — помилка."
+  },
+  {
+   "id": "word-order-questions-negatives-6",
+   "type": "choice",
+   "q": "— Who ___ the window? — Max did.",
+   "options": [
+    "did break",
+    "broke",
+    "did broke",
+    "breaks did"
+   ],
+   "answer": 1,
+   "why": "*Who* тут — підмет (хто розбив?), тому без *did*: *Who broke the window?* Відповідь *Max did* підтверджує, що питали про підмет."
+  },
+  {
+   "id": "word-order-questions-negatives-7",
+   "type": "choice",
+   "q": "— Who ___ at the party? — I saw Anna and Tom.",
+   "options": [
+    "saw you",
+    "you saw",
+    "did you see",
+    "did see you"
+   ],
+   "answer": 2,
+   "why": "*Who* тут — додаток (кого ти бачив?), підмет — *you*, тому з *did*: *Who did you see…?* *Who saw you?* означало б «хто тебе бачив?»"
+  },
+  {
+   "id": "word-order-questions-negatives-8",
+   "type": "choice",
+   "q": "What are you ___?",
+   "hint": "Про що ти думаєш?",
+   "options": [
+    "thinking",
+    "about thinking",
+    "think about",
+    "thinking about"
+   ],
+   "answer": 3,
+   "why": "Прийменник лишається в кінці біля дієслова: *What are you thinking about?* Після *are* потрібна форма *-ing*; без *about* зміст «думати про» втрачається."
+  },
+  {
+   "id": "word-order-questions-negatives-9",
+   "type": "choice",
+   "q": "I ___ meat. I'm a vegetarian.",
+   "options": [
+    "don't eat",
+    "not eat",
+    "doesn't eat",
+    "eat not"
+   ],
+   "answer": 0,
+   "why": "Заперечення в Present Simple: *don't* + базова форма. *not eat* і *eat not* — без допоміжного; *doesn't* — лише для *he / she / it*."
+  },
+  {
+   "id": "word-order-questions-negatives-10",
+   "type": "choice",
+   "q": "She ___ finished her homework.",
+   "options": [
+    "doesn't",
+    "hasn't",
+    "didn't has",
+    "not has"
+   ],
+   "answer": 1,
+   "why": "*finished* тут — третя форма, тому перфект: *She hasn't finished.* *not* стоїть одразу після допоміжного *has*. *doesn't finished* і *not has* неграматичні."
+  },
+  {
+   "id": "word-order-questions-negatives-11",
+   "type": "choice",
+   "q": "It ___ ready until Friday.",
+   "options": [
+    "not will be",
+    "will not to be",
+    "won't be",
+    "won't"
+   ],
+   "answer": 2,
+   "why": "*not* стоїть після першого допоміжного *will*: *It won't be ready.* *be* обов'язкове перед прикметником *ready*; *not will* і *will not to be* — неправильно."
+  },
+  {
+   "id": "word-order-questions-negatives-12",
+   "type": "choice",
+   "q": "My dad ___ watches TV in the morning.",
+   "options": [
+    "doesn't never",
+    "never doesn't",
+    "not never",
+    "never"
+   ],
+   "answer": 3,
+   "why": "*never* уже заперечне, тому *not* не додаємо: *My dad never watches TV.* *never* стоїть перед основним дієсловом."
+  },
+  {
+   "id": "word-order-questions-negatives-13",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "We are often at home in the evenings.",
+    "We often are at home in the evenings.",
+    "We are at home often in the evenings.",
+    "Often we are in the evenings at home."
+   ],
+   "answer": 0,
+   "why": "Прислівник частоти — після *be*: *We are often at home.* Далі — місце, потім час: *at home in the evenings.*"
+  },
+  {
+   "id": "word-order-questions-negatives-14",
+   "type": "choice",
+   "q": "Which is correct?",
+   "options": [
+    "I met yesterday my friends at the café.",
+    "I met my friends at the café yesterday.",
+    "I met my friends yesterday at the café.",
+    "I yesterday met my friends at the café."
+   ],
+   "answer": 1,
+   "why": "Дієслово й додаток не розриваємо (*met my friends*), а з обставин у кінці — спершу місце, потім час: *at the café yesterday.*"
+  },
+  {
+   "id": "word-order-questions-negatives-15",
+   "type": "choice",
+   "q": "Can you pass ___, please?",
+   "options": [
+    "to me the salt",
+    "the salt me",
+    "me the salt",
+    "me to the salt"
+   ],
+   "answer": 2,
+   "why": "Два додатки: кому + що — *pass me the salt*, або що + *to* + кому — *pass the salt to me*. *to me the salt* і *the salt me* — неправильний порядок."
+  },
+  {
+   "id": "word-order-questions-negatives-16",
+   "type": "choice",
+   "q": "I've got your keys. I'll give ___ tomorrow.",
+   "options": [
+    "you them",
+    "them you",
+    "to you them",
+    "them to you"
+   ],
+   "answer": 3,
+   "why": "Коли прямий додаток — займенник *them*, він стоїть одразу після дієслова, а особа — з *to*: *give them to you.* *give you them* у нейтральному стилі не вживають."
+  },
+  {
+   "id": "word-order-questions-negatives-17",
+   "type": "choice",
+   "q": "___ you coming to the meeting? We're waiting for you.",
+   "options": [
+    "Aren't",
+    "Don't",
+    "Didn't",
+    "Isn't"
+   ],
+   "answer": 0,
+   "why": "*coming* — Present Continuous, тому допоміжне *are*: *Aren't you coming?* *n't* іде разом із допоміжним перед підметом. *Don't / Didn't* — для Simple; *Isn't* — не для *you*."
+  },
+  {
+   "id": "word-order-questions-negatives-18",
+   "type": "choice",
+   "q": "Why ___ me about the problem?",
+   "options": [
+    "you didn't tell",
+    "didn't you tell",
+    "didn't tell you",
+    "you not told"
+   ],
+   "answer": 1,
+   "why": "Питальне слово + допоміжне з *n't* + підмет + дієслово: *Why didn't you tell me?* *you didn't tell* — порядок ствердження."
+  },
+  {
+   "id": "word-order-questions-negatives-19",
+   "type": "fill",
+   "q": "— ___ she speak French? — Yes, she does. She lived in Paris for years.",
+   "answer": [
+    "Does"
+   ],
+   "why": "Відповідь *Yes, she does* показує, що питання будували з *does*: *Does she speak French?* Основне дієслово *speak* — у базовій формі; *Is* потребувало б *speaking*."
+  },
+  {
+   "id": "word-order-questions-negatives-20",
+   "type": "fill",
+   "q": "How long ___ you been waiting?",
+   "answer": [
+    "have"
+   ],
+   "why": "*been waiting* — Present Perfect Continuous; у питанні перше допоміжне *have* стоїть перед підметом: *How long have you been waiting?*"
+  },
+  {
+   "id": "word-order-questions-negatives-21",
+   "type": "fill",
+   "q": "— Who ___ this cake? — My mum made it.",
+   "hint": "(make, минулий час)",
+   "answer": [
+    "made"
+   ],
+   "why": "*Who* — підмет (хто спік?), тому *did* не потрібне, а дієслово стоїть у минулій формі: *Who made this cake?* *Who did make* вживають лише для особливого наголосу."
+  },
+  {
+   "id": "word-order-questions-negatives-22",
+   "type": "fill",
+   "q": "We ___ go to the beach yesterday because it was raining.",
+   "answer": [
+    "didn't",
+    "did not"
+   ],
+   "why": "Минуле, заперечення: *didn't* + базова форма *go*."
+  },
+  {
+   "id": "word-order-questions-negatives-23",
+   "type": "fill",
+   "q": "Who is this present ___?",
+   "hint": "Для кого цей подарунок?",
+   "answer": [
+    "for"
+   ],
+   "why": "Прийменник у питанні стоїть у кінці: *Who is this present for?*"
+  },
+  {
+   "id": "word-order-questions-negatives-24",
+   "type": "fill",
+   "q": "I bought a new scarf ___ my grandma.",
+   "answer": [
+    "for"
+   ],
+   "why": "*buy* + що + *for* + кому: *I bought a new scarf for my grandma.* З *buy*, *make*, *get* особу вводять через *for*, а не *to*."
+  },
+  {
+   "id": "word-order-questions-negatives-25",
+   "type": "fill",
+   "q": "Please send the documents ___ me by Friday.",
+   "answer": [
+    "to"
+   ],
+   "why": "*send* + що + *to* + кому: *send the documents to me.* (Або без прийменника: *send me the documents*.)"
+  },
+  {
+   "id": "word-order-questions-negatives-26",
+   "type": "order",
+   "words": [
+    "Where",
+    "did",
+    "you",
+    "go",
+    "on",
+    "holiday"
+   ],
+   "answer": [
+    "Where did you go on holiday"
+   ],
+   "hint": "Куди ти їздив у відпустку?",
+   "why": "Питальне слово + *did* + підмет + базова форма: *Where did you go…?*"
+  },
+  {
+   "id": "word-order-questions-negatives-27",
+   "type": "order",
+   "words": [
+    "What",
+    "are",
+    "you",
+    "looking",
+    "at"
+   ],
+   "answer": [
+    "What are you looking at"
+   ],
+   "hint": "На що ти дивишся?",
+   "why": "Прийменник *at* лишається в кінці питання: *What are you looking at?*"
+  },
+  {
+   "id": "word-order-questions-negatives-28",
+   "type": "order",
+   "words": [
+    "She",
+    "doesn't",
+    "usually",
+    "work",
+    "on",
+    "Saturdays"
+   ],
+   "answer": [
+    "She doesn't usually work on Saturdays",
+    "On Saturdays she doesn't usually work"
+   ],
+   "hint": "Вона зазвичай не працює по суботах.",
+   "why": "*not* — після допоміжного *does*; *usually* у запереченні — після *doesn't*. Час можна винести на початок."
+  },
+  {
+   "id": "word-order-questions-negatives-29",
+   "type": "order",
+   "words": [
+    "Have",
+    "you",
+    "ever",
+    "eaten",
+    "sushi"
+   ],
+   "answer": [
+    "Have you ever eaten sushi"
+   ],
+   "hint": "Ти колись їв суші?",
+   "why": "Перфект: *Have* + підмет + *ever* + V3. *ever* стоїть після підмета, перед основним дієсловом."
+  },
+  {
+   "id": "word-order-questions-negatives-30",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "at",
+    "work",
+    "all",
+    "day"
+   ],
+   "answer": [
+    "I was at work all day",
+    "All day I was at work"
+   ],
+   "hint": "Я був на роботі цілий день.",
+   "why": "Місце перед часом: *at work all day*. Час можна поставити й на початок."
+  },
+  {
+   "id": "word-order-questions-negatives-31",
+   "type": "order",
+   "words": [
+    "Can",
+    "you",
+    "show",
+    "me",
+    "the",
+    "way"
+   ],
+   "answer": [
+    "Can you show me the way"
+   ],
+   "hint": "Можете показати мені дорогу?",
+   "why": "Модальне перед підметом (*Can you…?*), далі два додатки: кому (*me*) + що (*the way*)."
+  },
+  {
+   "id": "word-order-questions-negatives-32",
+   "type": "order",
+   "words": [
+    "Who",
+    "told",
+    "you",
+    "about",
+    "the",
+    "party"
+   ],
+   "answer": [
+    "Who told you about the party"
+   ],
+   "hint": "Хто тобі розповів про вечірку?",
+   "why": "*Who* — підмет, тому без *did*: *Who told you…?*"
+  }
+ ]
+}

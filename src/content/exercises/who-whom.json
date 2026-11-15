@@ -1,0 +1,208 @@
+{
+ "questions": [
+  {
+   "id": "who-whom-1",
+   "type": "choice",
+   "q": "___ told you about the meeting?",
+   "options": [
+    "Who",
+    "Whom",
+    "Whose",
+    "To whom"
+   ],
+   "answer": 0,
+   "why": "Одразу після слова йде дієслово (*told*), тобто це підмет — *who*. *Whom* буває лише додатком; *whose* — «чий»."
+  },
+  {
+   "id": "who-whom-2",
+   "type": "choice",
+   "q": "The colleague with ___ I share an office is on holiday.",
+   "options": [
+    "who",
+    "which",
+    "that",
+    "whom"
+   ],
+   "answer": 3,
+   "why": "Одразу після прийменника (*with*) про людину — тільки *whom*. *with who* і *with that* — помилки; *which* — про речі."
+  },
+  {
+   "id": "who-whom-3",
+   "type": "choice",
+   "q": "To ___ it may concern,",
+   "options": [
+    "who",
+    "whose",
+    "whom",
+    "which"
+   ],
+   "answer": 2,
+   "why": "Сталий початок офіційного листа: *To whom it may concern*. Після прийменника — *whom*."
+  },
+  {
+   "id": "who-whom-4",
+   "type": "choice",
+   "q": "The man ___ repaired our roof did an excellent job.",
+   "options": [
+    "whom",
+    "who",
+    "whose",
+    "which"
+   ],
+   "answer": 1,
+   "why": "Після слова одразу дієслово (*repaired*) — підмет, *who*. *whom* підметом не буває; *which* — про речі."
+  },
+  {
+   "id": "who-whom-5",
+   "type": "choice",
+   "q": "She has three sisters, all of ___ live abroad.",
+   "options": [
+    "whom",
+    "who",
+    "them",
+    "which"
+   ],
+   "answer": 0,
+   "why": "Після *all of* у підрядному про людей — *whom*. *all of them* почало б нове речення, а після коми без сполучника це помилка; *which* — про речі."
+  },
+  {
+   "id": "who-whom-6",
+   "type": "choice",
+   "q": "___ do you think will get the job?",
+   "options": [
+    "Whom",
+    "Whose",
+    "To whom",
+    "Who"
+   ],
+   "answer": 3,
+   "why": "*do you think* — вставка; слово є підметом до *will get*, тому *who*. *Whom* тут — типова гіперкорекція."
+  },
+  {
+   "id": "who-whom-7",
+   "type": "choice",
+   "q": "___ did you go to the cinema with?",
+   "options": [
+    "Whose",
+    "Which",
+    "Who",
+    "With whom"
+   ],
+   "answer": 2,
+   "why": "Прийменник *with* уже стоїть у кінці, тому на початку — *who*. *With whom … with* подвоїло б прийменник."
+  },
+  {
+   "id": "who-whom-8",
+   "type": "choice",
+   "q": "___ bag is this? — It's Marta's.",
+   "options": [
+    "Who",
+    "Whose",
+    "Whom",
+    "Who's"
+   ],
+   "answer": 1,
+   "why": "«Чия сумка?» — *whose* + іменник. *Who's* — це *who is*; *whom* — «кого»."
+  },
+  {
+   "id": "who-whom-9",
+   "type": "fill",
+   "q": "The people ___ live upstairs are very noisy.",
+   "answer": [
+    "who",
+    "that"
+   ],
+   "why": "Далі одразу дієслово (*live*) — підмет: *who* (або *that*)."
+  },
+  {
+   "id": "who-whom-10",
+   "type": "fill",
+   "q": "For ___ did you buy these flowers?",
+   "answer": [
+    "whom"
+   ],
+   "why": "Одразу після прийменника (*for*) — *whom*. Розмовний варіант: *Who did you buy these flowers for?*"
+  },
+  {
+   "id": "who-whom-11",
+   "type": "fill",
+   "q": "There were forty guests, most of ___ I had never met.",
+   "answer": [
+    "whom"
+   ],
+   "why": "Після *most of* про людей — *whom*."
+  },
+  {
+   "id": "who-whom-12",
+   "type": "fill",
+   "q": "___ wants another cup of tea?",
+   "answer": [
+    "Who"
+   ],
+   "why": "Підмет питання, далі дієслово — *who*."
+  },
+  {
+   "id": "who-whom-13",
+   "type": "fill",
+   "q": "Is that the teacher to ___ you gave the letter?",
+   "answer": [
+    "whom"
+   ],
+   "why": "Після прийменника *to* — *whom*. Розмовно: *the teacher you gave the letter to*."
+  },
+  {
+   "id": "who-whom-14",
+   "type": "order",
+   "words": [
+    "Who",
+    "did",
+    "you",
+    "invite",
+    "to",
+    "the",
+    "party"
+   ],
+   "answer": [
+    "Who did you invite to the party"
+   ],
+   "why": "У розмові додаток теж *who*: *Who did you invite?*"
+  },
+  {
+   "id": "who-whom-15",
+   "type": "order",
+   "words": [
+    "The",
+    "girl",
+    "who",
+    "sits",
+    "next",
+    "to",
+    "me",
+    "is",
+    "from",
+    "Poland"
+   ],
+   "answer": [
+    "The girl who sits next to me is from Poland"
+   ],
+   "why": "*who* — підмет підрядного: після нього одразу дієслово *sits*."
+  },
+  {
+   "id": "who-whom-16",
+   "type": "order",
+   "words": [
+    "To",
+    "whom",
+    "should",
+    "I",
+    "address",
+    "the",
+    "letter"
+   ],
+   "answer": [
+    "To whom should I address the letter"
+   ],
+   "why": "Прийменник на початку — після нього *whom*."
+  }
+ ]
+}

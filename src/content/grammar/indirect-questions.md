@@ -2,6 +2,7 @@
 title: Indirect questions (ввічливі непрямі запитання)
 category: Запитання та відповіді
 levels: [B1+]
+aliases: [Indirect questions, Embedded questions, Ввічливі запитання]
 tags: [indirect questions, could you tell me, do you know, I wonder, embedded questions, if, whether, ввічливі питання, непрямі питання]
 ---
 
@@ -49,6 +50,14 @@ tags: [indirect questions, could you tell me, do you know, I wonder, embedded qu
 - Час **не змінюється** (це не reported speech): *Do you know where she **lives**?*
 - Питання до підмета вже мають прямий порядок: *Do you know **who called**?*
 
+## Модальні й be всередині
+
+Допоміжні *be, have, can, will* не зникають, а стають після підмета: *Where **can I** park?* → *Do you know where **I can** park?* / *When **will they** arrive?* → *Do you know when **they will** arrive?* / *What **has she** decided?* → *I wonder what **she has** decided.*
+
+## Питальне слово + to-інфінітив
+
+Коли підмет той самий або зрозумілий, замість речення можна поставити *to* + дієслово: *Could you tell me **how to get** to the station?* (= how I can get) / *I don't know **what to say**.* / *I'm not sure **whether to accept** the offer.* Після *why* та *if* так не кажуть: *I don't know **why I should** go* (не *why to go*); *whether to go*, але не *if to go*.
+
 ## Непрямі питання в листах і на роботі
 
 | Пряме (різкувато) | Непряме (ввічливо) |
@@ -88,5 +97,7 @@ tags: [indirect questions, could you tell me, do you know, I wonder, embedded qu
 - ✗ *Can you tell me how much costs it?* → ✓ *…how much **it costs**?*
 - ✗ *Do you think where he lives?* → ✓ ***Where do you think** he lives?*
 - ✗ *I was wondering if is the room available.* → ✓ *I was wondering if **the room is** available.*
+- ✗ *Do you know where can I buy a ticket?* → ✓ *Do you know where **I can** buy a ticket?*
+- ✗ *I have no idea why to do this exercise again.* → ✓ *I have no idea why **I should do** this exercise again.*
 
-Порівняйте: «Reported speech» (там — зсув часів) та «Питання в англійській».
+Порівняйте: «Reported speech» (там — зсув часів) та «Питання в англійській». Як передати чуже питання — «Непрямі питання й накази: asked if, told me to»; вибір сполучника — «If чи whether».

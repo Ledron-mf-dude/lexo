@@ -14,11 +14,15 @@ tags: [maybe, may be, perhaps, можливо, може бути, modal may]
 
 Перевірка: замініть на **perhaps**. Якщо речення не зламалося — пишіть *maybe*.
 
+У розмові *maybe* буває й у кінці: *We could go tomorrow, **maybe**.* Після *maybe* стоїть звичайне дієслово в будь-якому часі: ***Maybe** she **left** early.* / ***Maybe** it **will** rain.*
+
 ## May be = might be
 
 Стоїть **після підмета**, на місці дієслова: *He **may be** ill.* / *The tickets **may be** expensive.* / *It **may be** too late.*
 
 Перевірка: замініть на **might be** або *could be*. Якщо підходить — пишіть *may be* окремо.
+
+Так само в коротких відповідях: *"Is he at work?" — "He **may be**."* і в конструкції *there **may be***: *There **may be** a delay.*
 
 ## Одне речення — два варіанти
 
@@ -44,3 +48,5 @@ tags: [maybe, may be, perhaps, можливо, може бути, modal may]
 - ✗ *The museum maybe closed on Mondays, so check first.* → ✓ *The museum **may be** closed on Mondays, so check first.*
 - ✗ *She maybe right about the date of the meeting.* → ✓ *She **may be** right about the date of the meeting.*
 - ✗ *May be you left your keys in the car.* → ✓ ***Maybe** you left your keys in the car.*
+- ✗ *There maybe a problem with your booking.* → ✓ *There **may be** a problem with your booking.*
+- ✗ *It maybe cold in the mountains at night.* → ✓ *It **may be** cold in the mountains at night.*

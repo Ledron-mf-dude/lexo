@@ -7,6 +7,25 @@ tags: [adverb position, always, never, usually, just, also, already, probably, o
 
 Прислівник може стояти в **трьох** позиціях: на початку, в середині (перед основним дієсловом) або в кінці.
 
+## Як вибрати
+
+1. Прислівник частоти (*always, usually, never*) — **перед основним дієсловом**, але **після** *be* та першого допоміжного: *I often go*, *She is never late*, *I have never seen*.
+2. Прислівник способу (*well, carefully*) — після дієслова й додатка: *She speaks English well.*
+3. Обставини в кінці — спосіб → місце → час.
+4. Коментар мовця (*Unfortunately, Luckily*) — на початку.
+5. Ніколи не ставимо прислівник між дієсловом і прямим додатком.
+6. *yet* — у кінці заперечення чи питання; *still* у запереченні — перед *haven't / don't*.
+7. Обставина з кількох слів (*every day, twice a week*) — у кінці або на початку.
+
+## Пастки перекладу
+
+- «Я дуже люблю футбол» — *I like football very much*, а не *I very like football* і не *I like very much football*.
+- «Вона завжди запізнюється» — *She is always late* (після *be*).
+- «Він, мабуть, не прийде» — *He probably won't come*.
+- *really* перед запереченням підсилює, після — пом'якшує: *I really don't like it* / *I don't really like it*.
+- «Я ще не закінчив» — *I haven't finished yet*; «я досі не закінчив» — *I still haven't finished*.
+- «Я двічі на тиждень плаваю» — *I swim twice a week*: фраза частоти йде в кінець.
+
 ## Три позиції
 
 | Позиція | Приклади |
@@ -68,25 +87,32 @@ tags: [adverb position, always, never, usually, just, also, already, probably, o
 | I **really don't** like it. | зовсім не подобається (сильно) |
 | I **don't really** like it. | не дуже подобається (м'яко) |
 
+## Already, still, yet
+
+| Слово | Де стоїть | Приклад |
+| --- | --- | --- |
+| **already** | середина (після допоміжного / *be*) | *I've **already** eaten.* / *She's **already** here.* |
+| **still** | середина; у запереченні — **перед** допоміжним | *He **still** lives with his parents.* / *I **still haven't** finished.* |
+| **yet** | у кінці, у запереченнях і питаннях | *I haven't finished **yet**.* / *Have you called him **yet**?* |
+
+Не *I haven't yet finished* у розмові (це книжний варіант) і не *I have finished yet*.
+
+## Обставини з кількох слів
+
+Фрази частоти й часу (*every day, once a week, twice a year, on Mondays, at the weekend*) стоять **у кінці** або на початку, а не в середині:
+
+- *I go swimming **twice a week**.* / ***Twice a week** I go swimming.*
+- Не *I twice a week go swimming.*
+
+## Enough і quite
+
+- **enough** — після прикметника чи прислівника: *She isn't old **enough**.* / *You didn't run fast **enough**.*
+- **quite** — перед *a / an*: ***quite a** long trip* (BrE), але *a **very** long trip*.
+
 ## Even, just
 
 - **even** — «навіть», перед словом, яке виділяє: *He **even** forgot my name.*
 - **just** — «щойно» (між допоміжним і V3), «просто, лише» (перед словом): *I've **just** arrived.* / *It's **just** a joke.*
-
-## Як вибрати
-
-1. Прислівник частоти (*always, usually, never*) — **перед основним дієсловом**, але **після** *be* та першого допоміжного: *I often go*, *She is never late*, *I have never seen*.
-2. Прислівник способу (*well, carefully*) — після дієслова й додатка: *She speaks English well.*
-3. Обставини в кінці — спосіб → місце → час.
-4. Коментар мовця (*Unfortunately, Luckily*) — на початку.
-5. Ніколи не ставимо прислівник між дієсловом і прямим додатком.
-
-## Пастки перекладу
-
-- «Я дуже люблю футбол» — *I like football very much*, а не *I very like football* і не *I like very much football*.
-- «Вона завжди запізнюється» — *She is always late* (після *be*).
-- «Він, мабуть, не прийде» — *He probably won't come*.
-- *really* перед запереченням підсилює, після — пом'якшує: *I really don't like it* / *I don't really like it*.
 
 ## Типові помилки
 
@@ -96,3 +122,7 @@ tags: [adverb position, always, never, usually, just, also, already, probably, o
 - ✗ *I have seen never it.* → ✓ *I have **never** seen it.*
 - ✗ *Do often you go to the gym?* → ✓ *Do you **often** go to the gym?*
 - ✗ *She drives always carefully.* → ✓ *She **always drives** carefully.*
+- ✗ *I have finished yet my homework.* → ✓ *I **haven't** finished my homework **yet**.* / *I have **already** finished my homework.*
+- ✗ *I haven't still found my keys.* → ✓ *I **still haven't** found my keys.*
+- ✗ *We once a month go to the theatre.* → ✓ *We go to the theatre **once a month**.* / *Once a month we go to the theatre.*
+- ✗ *He isn't enough old to drive.* → ✓ *He isn't **old enough** to drive.*

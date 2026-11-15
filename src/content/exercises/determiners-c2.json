@@ -228,6 +228,134 @@
     "She gave me what little money she had"
    ],
    "why": "*what little* — «те небагато, що»."
+  },
+  {
+   "id": "determiners-c2-19",
+   "type": "choice",
+   "q": "We've had precious ___ help from the council.",
+   "options": [
+    "few",
+    "little",
+    "less",
+    "any"
+   ],
+   "answer": 1,
+   "why": "*help* нелічильне — *precious little*. *precious few* — для множини."
+  },
+  {
+   "id": "determiners-c2-20",
+   "type": "choice",
+   "q": "There's next to ___ chance of rain today.",
+   "options": [
+    "no",
+    "none",
+    "nothing",
+    "any"
+   ],
+   "answer": 0,
+   "why": "Перед іменником — *next to no chance*. *none / nothing* іменника не приймають."
+  },
+  {
+   "id": "determiners-c2-21",
+   "type": "choice",
+   "q": "___, if any, of the original buildings survive.",
+   "options": [
+    "Little",
+    "A few",
+    "Fewer",
+    "Few"
+   ],
+   "answer": 3,
+   "why": "*buildings* — множина, «мало, якщо взагалі» — *Few, if any,*. *A few* суперечить сумніву *if any*."
+  },
+  {
+   "id": "determiners-c2-22",
+   "type": "choice",
+   "q": "There are any number of ___ why the plan failed.",
+   "options": [
+    "reason",
+    "a reason",
+    "reasons",
+    "the reason"
+   ],
+   "answer": 2,
+   "why": "*any number of* + множина — «безліч»: *any number of reasons*."
+  },
+  {
+   "id": "determiners-c2-23",
+   "type": "choice",
+   "q": "The new software has caused no ___ of trouble.",
+   "options": [
+    "limit",
+    "end",
+    "lack",
+    "amount"
+   ],
+   "answer": 1,
+   "why": "Розмовне *no end of* — «без кінця, безліч»: *no end of trouble*. *no limit of, no lack of, no amount of* з *cause* сталих зворотів не утворюють."
+  },
+  {
+   "id": "determiners-c2-24",
+   "type": "choice",
+   "q": "No fewer ___ forty people applied for the job.",
+   "options": [
+    "than",
+    "then",
+    "as",
+    "of"
+   ],
+   "answer": 0,
+   "why": "Порівняння — *no fewer than*. *then* — «тоді»."
+  },
+  {
+   "id": "determiners-c2-25",
+   "type": "choice",
+   "q": "The shop sells all ___ of tools and garden equipment.",
+   "options": [
+    "kind",
+    "type",
+    "way",
+    "manner"
+   ],
+   "answer": 3,
+   "why": "Сталий формальний зворот — *all manner of*. *all kind / type of* без *-s* неправильні."
+  },
+  {
+   "id": "determiners-c2-26",
+   "type": "fill",
+   "q": "The drug has little ___ no effect on the virus.",
+   "answer": [
+    "or"
+   ],
+   "why": "*little or no* — мало або зовсім немає."
+  },
+  {
+   "id": "determiners-c2-27",
+   "type": "fill",
+   "q": "I paid next to ___ for this sofa — it was almost free.",
+   "answer": [
+    "nothing"
+   ],
+   "why": "Без іменника — *next to nothing*: майже нічого."
+  },
+  {
+   "id": "determiners-c2-28",
+   "type": "order",
+   "words": [
+    "Each",
+    "and",
+    "every",
+    "one",
+    "of",
+    "you",
+    "has",
+    "helped"
+   ],
+   "answer": [
+    "Each and every one of you has helped"
+   ],
+   "why": "*each and every one of* + однина: *has helped*.",
+   "hint": "Кожен із вас без винятку допоміг."
   }
  ]
 }

@@ -141,7 +141,8 @@
    "answer": [
     "yet"
    ],
-   "why": "У запереченні «ще не» — *yet* у кінці: *They haven't decided yet.*"
+   "why": "У запереченні «ще не» — *yet* у кінці: *They haven't decided yet.*",
+   "hint": "(ще)"
   },
   {
    "id": "already-still-yet-13",
@@ -150,7 +151,8 @@
    "answer": [
     "still"
    ],
-   "why": "*still* перед заперечним допоміжним — «досі не» з роздратуванням."
+   "why": "*still* перед заперечним допоміжним — «досі не» з роздратуванням.",
+   "hint": "(досі)"
   },
   {
    "id": "already-still-yet-14",
@@ -184,12 +186,12 @@
    "q": "Has the parcel arrived ___?",
    "options": [
     "yet",
-    "already",
+    "any more",
     "still",
     "since"
    ],
    "answer": 0,
-   "why": "У питанні «вже?» ставимо *yet* у кінці: *Has the parcel arrived yet?* *already* в питанні означало б здивування, що так швидко."
+   "why": "Нейтральне питання «вже?» — *yet* у кінці: *Has the parcel arrived yet?* *any more* означає «вже не» і стоїть у запереченні; *still* не ставлять у кінець після завершеної дії; *since* потребує точки відліку."
   },
   {
    "id": "already-still-yet-17",
@@ -273,7 +275,7 @@
   {
    "id": "already-still-yet-22",
    "type": "choice",
-   "q": "I don't live there ___.",
+   "q": "I moved out last year. I don't live there ___.",
    "options": [
     "still",
     "yet",
@@ -281,7 +283,7 @@
     "already"
    ],
    "answer": 2,
-   "why": "«Уже не» — *not … any more*: *I don't live there any more.* *still* стоїть перед *don't* (*I still don't live there* — інший зміст); *yet* — «ще не», а людина там жила; *already* — у ствердженні."
+   "why": "«Уже не» — *not … any more*: людина там жила, але виїхала. *still* стоїть перед *don't* і означало б «досі не живу»; *yet* — «ще не живу» (ще не в'їхав), а це суперечить першому реченню; *already* із запереченням так не вживають."
   },
   {
    "id": "already-still-yet-23",
@@ -292,6 +294,217 @@
     "but"
    ],
    "why": "*yet* = *but*: *cheap, yet very comfortable*."
+  },
+  {
+   "id": "already-still-yet-24",
+   "type": "choice",
+   "q": "It's only seven o'clock and the kids are ___ in bed.",
+   "options": [
+    "yet",
+    "still not",
+    "any more",
+    "already"
+   ],
+   "answer": 3,
+   "why": "Сталося раніше, ніж чекали (*only seven*), — *already*: *are already in bed*. *yet* у ствердженні не вживають; *still not* означало б, що діти досі не в ліжку, а це не дивно о сьомій; *any more* стоїть у запереченні."
+  },
+  {
+   "id": "already-still-yet-25",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "We already have met.",
+    "We have met already your sister.",
+    "We have already met.",
+    "Already we have met."
+   ],
+   "answer": 2,
+   "why": "*already* стоїть після першого допоміжного дієслова і перед основним: *have already met*. Перед *have* або між дієсловом і додатком його не ставлять."
+  },
+  {
+   "id": "already-still-yet-26",
+   "type": "choice",
+   "q": "— Is dinner ready? — ___.",
+   "options": [
+    "Not already",
+    "Still not yet",
+    "Yet not",
+    "Not yet"
+   ],
+   "answer": 3,
+   "why": "Коротка відповідь «ще ні» — *Not yet.* *Not already* так не кажуть; *yet* стоїть після *not*, а не перед ним."
+  },
+  {
+   "id": "already-still-yet-27",
+   "type": "choice",
+   "q": "I've explained it three times, but he ___ understand.",
+   "options": [
+    "doesn't still",
+    "yet doesn't",
+    "still doesn't",
+    "doesn't already"
+   ],
+   "answer": 2,
+   "why": "У запереченні *still* стоїть перед допоміжним дієсловом: *he still doesn't understand* — «досі не розуміє», з роздратуванням. Порядок *doesn't still* неправильний, а *yet* стоїть у кінці речення."
+  },
+  {
+   "id": "already-still-yet-28",
+   "type": "choice",
+   "q": "Would you like ___ coffee?",
+   "options": [
+    "still",
+    "yet",
+    "already",
+    "some more"
+   ],
+   "answer": 3,
+   "why": "Тут «ще» означає «додатково», тому *some more coffee*. *still* — це «досі», *yet* — «ще не / вже?», і жодне з них не означає «ще трохи»."
+  },
+  {
+   "id": "already-still-yet-29",
+   "type": "choice",
+   "q": "This is the fastest phone the company has made ___.",
+   "options": [
+    "still",
+    "already",
+    "yet",
+    "no longer"
+   ],
+   "answer": 2,
+   "why": "Після найвищого ступеня *yet* означає «на цей момент, досі»: *the fastest phone … yet*. *still* і *already* в кінці такого речення цього значення не мають."
+  },
+  {
+   "id": "already-still-yet-30",
+   "type": "choice",
+   "q": "The museum has ___ to announce the opening date.",
+   "options": [
+    "still not",
+    "already not",
+    "not",
+    "yet"
+   ],
+   "answer": 3,
+   "why": "Формальний зворот *have yet to do* — «ще не зробив»: *has yet to announce* = *hasn't announced yet*. Після *still not* чи *not* мав би стояти *announced*, а не *to announce*."
+  },
+  {
+   "id": "already-still-yet-31",
+   "type": "fill",
+   "q": "When we got to the cinema, the film had ___ started.",
+   "answer": [
+    "already",
+    "just"
+   ],
+   "why": "Дія відбулася до іншого моменту в минулому: *had already started* — «уже почався». Можливе й *just* — «щойно почався».",
+   "hint": "(вже)"
+  },
+  {
+   "id": "already-still-yet-32",
+   "type": "fill",
+   "q": "Is your grandmother ___ working at the library?",
+   "answer": [
+    "still"
+   ],
+   "why": "Питання, чи ситуація не змінилася: *still* після підмета в питанні з *be* — *Is she still working?*",
+   "hint": "(досі)"
+  },
+  {
+   "id": "already-still-yet-33",
+   "type": "fill",
+   "q": "I'm not hungry any ___. I had a big lunch.",
+   "answer": [
+    "more",
+    "longer"
+   ],
+   "why": "«Уже не» — *not … any more* (або *not … any longer*), а не *already not*."
+  },
+  {
+   "id": "already-still-yet-34",
+   "type": "fill",
+   "q": "The results have not ___ been published.",
+   "answer": [
+    "yet"
+   ],
+   "why": "У формальному стилі *yet* може стояти одразу після *not*: *have not yet been published* = *haven't been published yet*."
+  },
+  {
+   "id": "already-still-yet-35",
+   "type": "fill",
+   "q": "It was a hard climb. ___, the view was worth it.",
+   "answer": [
+    "Still",
+    "Yet",
+    "However",
+    "But"
+   ],
+   "why": "На початку речення *Still,* означає «і все ж»: попри труднощі, воно було того варте. Близькі за змістом *Yet* і *However*.",
+   "hint": "(і все ж)"
+  },
+  {
+   "id": "already-still-yet-36",
+   "type": "order",
+   "words": [
+    "He",
+    "still",
+    "hasn't",
+    "answered",
+    "my",
+    "message"
+   ],
+   "answer": [
+    "He still hasn't answered my message"
+   ],
+   "why": "*still* стоїть перед заперечним *hasn't*: «досі не відповів», із нетерпінням.",
+   "hint": "Він досі не відповів на моє повідомлення."
+  },
+  {
+   "id": "already-still-yet-37",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "already",
+    "at",
+    "the",
+    "airport"
+   ],
+   "answer": [
+    "She is already at the airport"
+   ],
+   "why": "З дієсловом *be* прислівник *already* стоїть після нього: *is already*.",
+   "hint": "Вона вже в аеропорту."
+  },
+  {
+   "id": "already-still-yet-38",
+   "type": "order",
+   "words": [
+    "Have",
+    "you",
+    "booked",
+    "the",
+    "tickets",
+    "yet"
+   ],
+   "answer": [
+    "Have you booked the tickets yet"
+   ],
+   "why": "Нейтральне питання «вже?» — *yet* у кінці речення.",
+   "hint": "Ти вже забронював квитки?"
+  },
+  {
+   "id": "already-still-yet-39",
+   "type": "order",
+   "words": [
+    "I",
+    "already",
+    "know",
+    "the",
+    "answer"
+   ],
+   "answer": [
+    "I already know the answer"
+   ],
+   "why": "З Present Simple *already* стоїть перед основним дієсловом: *I already know*.",
+   "hint": "Я вже знаю відповідь."
   }
  ]
 }

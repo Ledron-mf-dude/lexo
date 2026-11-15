@@ -8,6 +8,25 @@ tags: [past modals, should have, could have, must have, might have, can't have, 
 
 Схема одна: **модальне дієслово + have + V3**. Вона дозволяє оцінювати минуле: шкодувати, критикувати, робити висновки й припущення.
 
+## Як вибрати
+
+1. Шкода / докір, що зробили чи не зробили — *should(n't) have* + V3.
+2. Була можливість, але не скористалися — *could have* + V3.
+3. Упевнений висновок про минуле — *must have* + V3; упевнене «ні» — *can't / couldn't have* + V3.
+4. Можливо, сталося — *may / might / could have* + V3.
+5. Зробили, хоча не треба було — *needn't have* + V3.
+6. Уявний результат у третьому умовному — *would have* + V3.
+
+## Пастки перекладу
+
+- «Тобі слід було сказати» — *You should have told me*, а не *should told*.
+- «Він, мабуть, пішов» — *He must have gone*; після *have* — третя форма (*gone*, не *went*).
+- *should've* звучить як «шудов», але пишеться *should have*, а не *should of*.
+- «Міг би й подзвонити!» — *You could have called!* або *You might have called!*: докір, а не припущення.
+- «Мені не довелося чекати» — *I didn't have to wait* (потреби не було). *I needn't have waited* — чекав, а дарма.
+- «Я мусив піти раніше» — *I had to leave early*. *I must have left early* означає «мабуть, я пішов раніше» (висновок).
+- «Не могла вона мене бачити» — *She can't have seen me*, а не *mustn't have*.
+
 ## Огляд
 
 | Форма | Значення | Приклад |
@@ -51,11 +70,41 @@ tags: [past modals, should have, could have, must have, might have, can't have, 
 | зробили, хоча **не треба було** | не було потреби (здебільшого й не робили) |
 | I **needn't have hurried** — the train was late. | I **didn't need to** hurry, so I walked slowly. |
 
+## Must have чи had to?
+
+| Форма | Значення | Приклад |
+| --- | --- | --- |
+| **had to + V** | обов'язок у минулому: мусив і зробив | *I **had to take** a taxi — the buses weren't running.* |
+| **must have + V3** | висновок: мабуть, так було | *He **must have taken** a taxi — he got here so fast.* |
+
+## Might have і could have: докір
+
+Обидві форми можуть звучати як роздратоване «міг би й…»:
+
+- *You **might have told** me you were coming!*
+- *You **could have** at least **said** sorry.*
+
+Те саме значення «мало не сталося»: *That was dangerous — you **could have been** killed.* / *I **might have** missed the flight.*
+
+## Should have: ще й «мало б уже»
+
+Окрім докору, *should have* + V3 означає очікування: за розрахунком це вже мало статися.
+
+- *They left at six, so they **should have arrived** by now.*
+- *The parcel **should have been delivered** yesterday.* (але його немає)
+
+Синонім — *ought to have* + V3: *You **ought to have** asked first.*
+
+## Питання й заперечення
+
+- Заперечення: *not* після модального: *I **shouldn't have** said that.* / *She **might not have** heard you.*
+- *might not have* — «можливо, не…»; *couldn't have / can't have* — «не може бути, щоб…».
+- Питання: модальне перед підметом: ***Should** I **have** told her?* / *What **could** I **have** done?* / ***Could** he **have** forgotten?*
+- Коротка відповідь: *Did she see it? — She **must have**.* / *Did you lock the door? — I **should have**, but I forgot.*
+
 ## Вимова
 
 У розмові `have` звучить як /əv/: *should've*, *could've*, *must've*. Пишемо **should have**, не *should of*.
-
-Див. також «Модальні дієслова: припущення», «Модальні дієслова: обов'язок, заборона, порада» та «Умовні речення».
 
 ## Пасивні форми
 
@@ -69,28 +118,19 @@ tags: [past modals, should have, could have, must have, might have, can't have, 
 
 *I **could have** won* — міг, але не виграв. *I **was able to** win* — зміг і виграв. Див. «Can, could, be able to (вміння, можливість, дозвіл)».
 
-## Як вибрати
-
-1. Шкода / докір, що зробили чи не зробили — *should(n't) have* + V3.
-2. Була можливість, але не скористалися — *could have* + V3.
-3. Упевнений висновок про минуле — *must have* + V3; упевнене «ні» — *can't / couldn't have* + V3.
-4. Можливо, сталося — *may / might / could have* + V3.
-5. Зробили, хоча не треба було — *needn't have* + V3.
-6. Уявний результат у третьому умовному — *would have* + V3.
-
-## Пастки перекладу
-
-- «Тобі слід було сказати» — *You should have told me*, а не *should told*.
-- «Він, мабуть, пішов» — *He must have gone*; після *have* — третя форма (*gone*, не *went*).
-- *should've* звучить як «шудов», але пишеться *should have*, а не *should of*.
-- «Не могла вона мене бачити» — *She can't have seen me*, а не *mustn't have*.
+Див. також «Модальні дієслова: припущення», «Модальні дієслова: обов'язок, заборона, порада» та «Умовні речення».
 
 ## Типові помилки
 
-- ✗ *You should told me.* → ✓ *You should **have told** me.*
-- ✗ *He must have went home.* → ✓ *He must have **gone** home.*
+- ✗ *You should told me about the problem earlier.* → ✓ *You should **have told** me about the problem earlier.*
+- ✗ *He must have went home an hour ago.* → ✓ *He must have **gone** home an hour ago.*
 - ✗ *She mustn't have seen me.* (висновок) → ✓ *She **can't have** seen me.*
-- ✗ *I should of known.* → ✓ *I should **have** known.*
-- ✗ *We could win yesterday, but we didn't.* → ✓ *We **could have won**…*
+- ✗ *I should of known better.* → ✓ *I should **have** known better.*
+- ✗ *We could win yesterday, but we didn't.* → ✓ *We **could have won** yesterday, but we didn't.*
 - ✗ *The letter should have sent yesterday.* → ✓ *The letter should have **been sent** yesterday.*
-- ✗ *She must have sleeping.* → ✓ *She must have **been sleeping**.*
+- ✗ *She must have sleeping when I called.* → ✓ *She must have **been sleeping** when I called.*
+- ✗ *You shouldn't have say that to her.* → ✓ *You shouldn't have **said** that to her.*
+- ✗ *He might has missed the last train.* → ✓ *He might **have** missed the last train.*
+- ✗ *I must have left early yesterday because my son was ill.* → ✓ *I **had to leave** early yesterday because my son was ill.*
+- ✗ *You needn't have to buy bread, we had plenty.* → ✓ *You needn't **have bought** bread, we had plenty.*
+- ✗ *What I should have done in that situation?* → ✓ *What **should I** have done in that situation?*

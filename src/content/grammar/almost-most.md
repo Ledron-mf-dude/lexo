@@ -23,7 +23,7 @@ tags: [almost, most, almost all, most of, almost everyone, nearly, майже, �
 - *I **almost** missed the bus.* — ледь не пропустив.
 - *It's **almost** ten o'clock.*
 
-Синонім — **nearly**: *nearly all, nearly everyone*.
+Синонім — **nearly**: *nearly all, nearly everyone*. Але перед заперечними словами (*no, nobody, nothing, never*) і перед *any* — тільки *almost*: ***almost** never, **almost** nothing, **almost** no time*.
 
 ## Порівняйте
 
@@ -42,10 +42,15 @@ tags: [almost, most, almost all, most of, almost everyone, nearly, майже, �
 - «Майже всі мої друзі» — *almost all my friends*.
 - «Більшість дітей» — *most children*.
 - «Я мало не впав» — *I **almost** fell*.
+- «Майже ніколи» — *almost never* (або *hardly ever*), не *nearly never*.
+- «Більшість» без уточнення — *most people*, без артикля: *the most* — це найвищий ступінь (*the most expensive*).
 
 ## Типові помилки
 
 - ✗ *Almost people in my town have a car.* → ✓ ***Most** people in my town have a car.* / ***Almost all** people in my town have a car.*
 - ✗ *Most of students passed the exam.* → ✓ *Most students passed the exam.* / *Most of **the** students passed the exam.*
 - ✗ *I most fell off my bike this morning.* → ✓ *I **almost** fell off my bike this morning.*
-- ✗ *Most everybody came to the party.* (*most* = *almost* — розмовне AmE) → ✓ ***Almost** everybody came to the party.*
+- ✗ *Almost of my classmates live nearby.* → ✓ ***Most** of my classmates live nearby.* / ***Almost all** of my classmates live nearby.*
+- ✗ *The most people in my class speak two languages.* → ✓ ***Most** people in my class speak two languages.*
+- ✗ *Almost my friends are married now.* → ✓ ***Most of** my friends are married now.* / ***Almost all** my friends are married now.*
+- ✗ *Most everybody came to the party.* → ✓ ***Almost** everybody came to the party.* (*most everybody* — розмовне AmE)

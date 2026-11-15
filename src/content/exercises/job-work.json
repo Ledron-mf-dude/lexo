@@ -147,6 +147,99 @@
     "She has a very interesting job"
    ],
    "why": "Посада — *a job*, з артиклем."
+  },
+  {
+   "id": "job-work-13",
+   "type": "choice",
+   "q": "I've got so much ___ this week that I can't go out at all.",
+   "options": [
+    "job",
+    "jobs",
+    "works",
+    "work"
+   ],
+   "answer": 3,
+   "why": "Обсяг праці — нелічильне *work*, тому з ним стоїть *so much*. *job* і *jobs* лічильні — з ними було б *so many jobs*; *works* — «твори» або «завод»."
+  },
+  {
+   "id": "job-work-14",
+   "type": "choice",
+   "q": "Fixing the roof is a ___ for a professional, not for us.",
+   "options": [
+    "work",
+    "works",
+    "job",
+    "working"
+   ],
+   "answer": 2,
+   "why": "Окреме завдання, яке можна порахувати, — *a job*. *a work* не кажуть, бо *work* у значенні «праця» нелічильне; *a works* — «завод»; *a working* — не іменник у цьому значенні."
+  },
+  {
+   "id": "job-work-15",
+   "type": "choice",
+   "q": "\"Guernica\" is probably Picasso's most famous ___.",
+   "options": [
+    "job",
+    "work",
+    "jobs",
+    "working"
+   ],
+   "answer": 1,
+   "why": "Твір мистецтва — *a work*: це єдине значення, де *work* лічильне (*a work of art*, *the works of Picasso*). *job* — посада чи завдання, а не картина; *jobs* не узгоджується з однією картиною; *working* — не «твір»."
+  },
+  {
+   "id": "job-work-16",
+   "type": "fill",
+   "q": "My dad has been out of ___ since the factory closed.",
+   "answer": [
+    "work",
+    "a job"
+   ],
+   "why": "Сталий вираз *out of work* — «без роботи», без артикля. Так само можна сказати *out of a job* — з артиклем, бо *job* лічильне."
+  },
+  {
+   "id": "job-work-17",
+   "type": "fill",
+   "q": "Well done! You did a really good ___ on that report.",
+   "answer": [
+    "job"
+   ],
+   "why": "Після *a* потрібне лічильне слово: *do a good job* — «добре впоратися». *a good work* не кажуть; з *work* було б без артикля: *You did really good work*."
+  },
+  {
+   "id": "job-work-18",
+   "type": "order",
+   "words": [
+    "I",
+    "usually",
+    "finish",
+    "work",
+    "at",
+    "six"
+   ],
+   "answer": [
+    "I usually finish work at six",
+    "Usually I finish work at six"
+   ],
+   "why": "Кінець робочого дня — *finish work*, без артикля: *work* тут нелічильне. *usually* стоїть перед дієсловом або на початку речення."
+  },
+  {
+   "id": "job-work-19",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "looking",
+    "for",
+    "a",
+    "job",
+    "in",
+    "marketing"
+   ],
+   "answer": [
+    "He is looking for a job in marketing"
+   ],
+   "why": "*job* — лічильне, тому з артиклем: *looking for a job*. З *work* артикля не було б: *looking for work*."
   }
  ]
 }

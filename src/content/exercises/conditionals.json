@@ -341,6 +341,166 @@
     "was"
    ],
    "why": "Second conditional: *were* (у розмові *was*)."
+  },
+  {
+   "id": "conditionals-27",
+   "type": "choice",
+   "q": "If you ___ red and blue, you get purple.",
+   "options": [
+    "will mix",
+    "mixed",
+    "mix",
+    "would mix"
+   ],
+   "answer": 2,
+   "why": "Загальна істина (zero conditional): Present Simple в обох частинах — *If you mix red and blue, you get purple.* *will mix* — після *if* майбутній час не ставимо; *mixed* і *would mix* не поєднуються з *you get* про те, що буває завжди."
+  },
+  {
+   "id": "conditionals-28",
+   "type": "choice",
+   "q": "We might go to the beach if it ___ sunny tomorrow.",
+   "options": [
+    "will be",
+    "would be",
+    "had been",
+    "is"
+   ],
+   "answer": 3,
+   "why": "Реальна умова в майбутньому (first conditional): після *if* — Present Simple, хоч ідеться про завтра: *if it is sunny*. У головній частині замість *will* стоїть *might* («можливо»). *will be* — найчастіша помилка: українське «якщо буде» англійською без *will*."
+  },
+  {
+   "id": "conditionals-29",
+   "type": "choice",
+   "q": "If I had more money, I ___ buy a new laptop — but I can't afford one.",
+   "options": [
+    "can",
+    "will",
+    "could",
+    "could have"
+   ],
+   "answer": 2,
+   "why": "Уявна ситуація зараз (second conditional): *if* + Past Simple, у головній частині *would / could / might* + дієслово. *could buy* = «зміг би купити». *can* і *will* — реальні, а тут грошей немає; *could have* вимагає третьої форми й говорить про минуле."
+  },
+  {
+   "id": "conditionals-30",
+   "type": "choice",
+   "q": "If she ___ so shy, she would have asked him to dance last night.",
+   "options": [
+    "isn't",
+    "won't be",
+    "wouldn't be",
+    "weren't"
+   ],
+   "answer": 3,
+   "why": "Змішаний тип: сором'язливість — постійна риса (нереальне теперішнє, *if* + Past Simple: *weren't*), а наслідок — у минулому (*would have asked … last night*). *isn't* — реальна умова, не поєднується з *would have*; *wouldn't be* — *would* не стоїть у частині з *if*."
+  },
+  {
+   "id": "conditionals-31",
+   "type": "choice",
+   "q": "If we had booked earlier, we ___ in a better hotel right now.",
+   "options": [
+    "stayed",
+    "will stay",
+    "would have stayed",
+    "would be staying"
+   ],
+   "answer": 3,
+   "why": "Змішаний тип: умова в минулому (*had booked*), наслідок — тепер (*right now*), тому *would* + дієслово: *would be staying*. *would have stayed* говорило б про минулий наслідок і не поєднується з *right now*."
+  },
+  {
+   "id": "conditionals-32",
+   "type": "choice",
+   "q": "I'll go to the party ___ I'm tired — I promised to be there.",
+   "options": [
+    "unless",
+    "in case",
+    "even if",
+    "as long as"
+   ],
+   "answer": 2,
+   "why": "*even if* — «навіть якщо»: втома не змінить рішення. *unless* = «якщо не», *as long as* = «за умови, що» — за змістом виходить навпаки; *in case* — «на випадок, якщо» (запобіжний захід), сюди не пасує."
+  },
+  {
+   "id": "conditionals-33",
+   "type": "choice",
+   "q": "If the weather ___ nice at the weekend, we usually have a barbecue.",
+   "options": [
+    "will be",
+    "would be",
+    "is",
+    "were"
+   ],
+   "answer": 2,
+   "why": "Звичка, яка повторюється (*usually*), — zero conditional: Present Simple в обох частинах. *If the weather is nice, we usually have…* Тут *if* означає «щоразу, коли». *will be* після *if* не ставимо; *would be / were* — уявні ситуації."
+  },
+  {
+   "id": "conditionals-34",
+   "type": "fill",
+   "q": "If he ___ (not / leave) so late, he wouldn't have missed the flight.",
+   "answer": [
+    "hadn't left",
+    "had not left"
+   ],
+   "why": "Нереальне минуле (third conditional): *if* + Past Perfect — *If he hadn't left so late…* Насправді він вийшов пізно й спізнився на рейс. Не *didn't leave* (це другий тип, про теперішнє) і не *wouldn't have left* (*would* не стоїть після *if*)."
+  },
+  {
+   "id": "conditionals-35",
+   "type": "fill",
+   "q": "If you mix yellow and blue, you ___ (get) green.",
+   "answer": [
+    "get"
+   ],
+   "why": "Загальна істина — zero conditional: Present Simple в обох частинах, *you get green*. *will get* тут теж трапляється, але про факти, які правдиві завжди, природніше теперішній час."
+  },
+  {
+   "id": "conditionals-36",
+   "type": "fill",
+   "q": "What ___ you do if you lost your passport abroad?",
+   "answer": [
+    "would"
+   ],
+   "why": "Питання в другому умовному: *What would you do if* + Past Simple (*lost*). *will* поєднується з реальною умовою: *What will you do if you lose…?*",
+   "hint": "(would / will)"
+  },
+  {
+   "id": "conditionals-37",
+   "type": "order",
+   "words": [
+    "If",
+    "I",
+    "were",
+    "you,",
+    "I",
+    "would",
+    "call",
+    "her"
+   ],
+   "answer": [
+    "If I were you I would call her",
+    "If I were you, I would call her",
+    "I would call her if I were you"
+   ],
+   "why": "Порада через другий умовний: *If I were you, I would…* Частини можна поміняти місцями; кома потрібна лише тоді, коли *if*-частина стоїть першою."
+  },
+  {
+   "id": "conditionals-38",
+   "type": "order",
+   "words": [
+    "We",
+    "would",
+    "have",
+    "won",
+    "if",
+    "we",
+    "had",
+    "played",
+    "better"
+   ],
+   "answer": [
+    "We would have won if we had played better",
+    "If we had played better we would have won"
+   ],
+   "why": "Третій умовний: *if* + Past Perfect (*had played*), у головній частині *would have* + третя форма (*would have won*). Порядок частин вільний."
   }
  ]
 }

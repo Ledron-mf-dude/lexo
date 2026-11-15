@@ -1,0 +1,213 @@
+{
+ "questions": [
+  {
+   "id": "accept-except-1",
+   "type": "choice",
+   "q": "I'm happy to ___ your invitation to the wedding.",
+   "options": [
+    "except",
+    "accept",
+    "expect",
+    "take part"
+   ],
+   "answer": 1,
+   "why": "Прийняти запрошення — *accept an invitation*. *except* — «крім»; *expect* — «очікувати»; *take part* потребує *in* і означає «брати участь»."
+  },
+  {
+   "id": "accept-except-2",
+   "type": "choice",
+   "q": "All my friends came to the party ___ Olha, who was ill.",
+   "options": [
+    "except",
+    "accept",
+    "expect",
+    "besides"
+   ],
+   "answer": 0,
+   "why": "Олі не було — це виняток: *except*. *besides* означало б, що Оля теж прийшла; *accept* і *expect* — дієслова."
+  },
+  {
+   "id": "accept-except-3",
+   "type": "choice",
+   "q": "We ___ the parcel to arrive tomorrow.",
+   "options": [
+    "accept",
+    "except",
+    "wait",
+    "expect"
+   ],
+   "answer": 3,
+   "why": "Вважаємо ймовірним — *expect something to happen*. *wait* потребує *for* (*wait for the parcel*)."
+  },
+  {
+   "id": "accept-except-4",
+   "type": "choice",
+   "q": "Do you ___ payment by card?",
+   "options": [
+    "except",
+    "expect",
+    "accept",
+    "take on"
+   ],
+   "answer": 2,
+   "why": "Приймати оплату — *accept payment*. *expect payment* означало б «очікувати, що заплатять»."
+  },
+  {
+   "id": "accept-except-5",
+   "type": "choice",
+   "q": "The supermarket is open every day ___ Christmas Day.",
+   "options": [
+    "accept",
+    "except",
+    "expect",
+    "exception"
+   ],
+   "answer": 1,
+   "why": "Виняток із переліку днів — прийменник *except*. *exception* — іменник «виняток», без *for* перед ним тут не вживається."
+  },
+  {
+   "id": "accept-except-6",
+   "type": "choice",
+   "q": "I didn't ___ the exam to be so easy.",
+   "options": [
+    "expect",
+    "accept",
+    "except",
+    "wait"
+   ],
+   "answer": 0,
+   "why": "«Не очікував, що…» — *expect something to be*. *wait* не має такої конструкції."
+  },
+  {
+   "id": "accept-except-7",
+   "type": "choice",
+   "q": "He finally ___ that he had made a mistake.",
+   "options": [
+    "excepted",
+    "expected",
+    "waited",
+    "accepted"
+   ],
+   "answer": 3,
+   "why": "Визнати — *accept that…* *expected that* означало б «очікував», а це не підходить до визнання вже зробленої помилки."
+  },
+  {
+   "id": "accept-except-8",
+   "type": "choice",
+   "q": "___ the noise from the street, our hotel room was perfect.",
+   "options": [
+    "Accept for",
+    "Expect for",
+    "Except for",
+    "Except of"
+   ],
+   "answer": 2,
+   "why": "На початку речення «за винятком» — *except for*. *except of* — помилка в прийменнику."
+  },
+  {
+   "id": "accept-except-9",
+   "type": "fill",
+   "q": "My sister is ___ a baby in March.",
+   "answer": [
+    "expecting"
+   ],
+   "why": "*be expecting a baby* — чекати дитину.",
+   "hint": "(чекає)"
+  },
+  {
+   "id": "accept-except-10",
+   "type": "fill",
+   "q": "I eat all kinds of vegetables ___ onions.",
+   "answer": [
+    "except",
+    "apart from",
+    "but"
+   ],
+   "why": "Виняток — *except* (також *apart from*, *but*).",
+   "hint": "(крім)"
+  },
+  {
+   "id": "accept-except-11",
+   "type": "fill",
+   "q": "She ___ the job offer without a second thought.",
+   "answer": [
+    "accepted",
+    "took"
+   ],
+   "why": "Прийняти пропозицію — *accept* (також розмовне *take*).",
+   "hint": "(погодилася на)"
+  },
+  {
+   "id": "accept-except-12",
+   "type": "fill",
+   "q": "Don't ___ him to help you — he's always busy.",
+   "answer": [
+    "expect"
+   ],
+   "why": "*expect somebody to do* — розраховувати, що хтось зробить."
+  },
+  {
+   "id": "accept-except-13",
+   "type": "fill",
+   "q": "Everyone ___ me knew about the surprise party.",
+   "answer": [
+    "except",
+    "but"
+   ],
+   "why": "«Усі, крім мене» — *everyone except me* (також *but*).",
+   "hint": "(accept / except)"
+  },
+  {
+   "id": "accept-except-14",
+   "type": "order",
+   "words": [
+    "I",
+    "expect",
+    "you",
+    "are",
+    "hungry",
+    "after",
+    "the",
+    "trip"
+   ],
+   "answer": [
+    "I expect you are hungry after the trip"
+   ],
+   "why": "*I expect (that)…* — «мабуть, напевно» (BrE)."
+  },
+  {
+   "id": "accept-except-15",
+   "type": "order",
+   "words": [
+    "They",
+    "accepted",
+    "our",
+    "offer",
+    "immediately"
+   ],
+   "answer": [
+    "They accepted our offer immediately",
+    "They immediately accepted our offer"
+   ],
+   "why": "*accept an offer* — прийняти пропозицію."
+  },
+  {
+   "id": "accept-except-16",
+   "type": "order",
+   "words": [
+    "The",
+    "shop",
+    "is",
+    "open",
+    "every",
+    "day",
+    "except",
+    "Sunday"
+   ],
+   "answer": [
+    "The shop is open every day except Sunday"
+   ],
+   "why": "*every day except Sunday* — виняток."
+  }
+ ]
+}

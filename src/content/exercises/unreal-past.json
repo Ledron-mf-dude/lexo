@@ -161,7 +161,7 @@
    "answer": [
     "to leave"
    ],
-   "why": "Без особи — *It's time to leave.*"
+   "why": "Без підмета після *It's time* стоїть *to*-інфінітив: *It's time to leave.* Past Simple потрібен лише з підметом: *It's time we left.*"
   },
   {
    "id": "unreal-past-15",
@@ -186,7 +186,7 @@
    "answer": [
     "It is time we left"
    ],
-   "why": "*It is time we left.*",
+   "why": "*It is time* + підмет + Past Simple (*left*): «нам уже час іти», хоча йдеться про теперішнє. Не *It is time we leave*.",
    "hint": "Нам час іти."
   },
   {
@@ -220,7 +220,7 @@
    "answer": [
     "I would rather you stayed"
    ],
-   "why": "*would rather you stayed*.",
+   "why": "*would rather* + інша особа + Past Simple (*stayed*): «я б хотів, щоб ти залишився» — минулий час про теперішнє чи майбутнє.",
    "hint": "Я б волів, щоб ти залишився."
   },
   {
@@ -257,6 +257,227 @@
     "lost"
    ],
    "why": "Уявна ситуація (*What would you do?*) — Past Simple: *Suppose you lost your job.*"
+  },
+  {
+   "id": "unreal-past-22",
+   "type": "choice",
+   "q": "It's time for the children ___ to bed.",
+   "options": [
+    "went",
+    "going",
+    "go",
+    "to go"
+   ],
+   "answer": 3,
+   "why": "*It's time for* + особа + **to-інфінітив**: *It's time for the children to go to bed.* Past Simple потрібен в іншій моделі — без *for*: *It's time the children went to bed.*"
+  },
+  {
+   "id": "unreal-past-23",
+   "type": "choice",
+   "q": "I'd rather ___ at home tonight — I'm exhausted.",
+   "options": [
+    "stayed",
+    "to stay",
+    "stay",
+    "staying"
+   ],
+   "answer": 2,
+   "why": "Коли підмет той самий (я хочу, я й залишуся), після *would rather* — інфінітив без *to*: *I'd rather stay.* Past Simple (*stayed*) потрібен, коли діяти має **інша** особа: *I'd rather you stayed.*"
+  },
+  {
+   "id": "unreal-past-24",
+   "type": "choice",
+   "q": "I'd rather you ___ your shoes on the sofa. Take them off, please.",
+   "options": [
+    "don't put",
+    "didn't put",
+    "won't put",
+    "not put"
+   ],
+   "answer": 1,
+   "why": "*would rather* + інша особа + Past Simple, хоча йдеться про теперішнє: *I'd rather you didn't put…* *don't put* — найчастіша помилка (калька з «щоб ти не клав»); *not put* було б правильно лише без *you*."
+  },
+  {
+   "id": "unreal-past-25",
+   "type": "choice",
+   "q": "He spends money as though he ___ a millionaire, but he earns very little.",
+   "options": [
+    "is",
+    "will be",
+    "were",
+    "has been"
+   ],
+   "answer": 2,
+   "why": "*as though / as if* + Past Simple, коли порівняння нереальне: він не мільйонер (*but he earns very little*), тому *as though he were*. *is* означало б, що це цілком може бути правдою."
+  },
+  {
+   "id": "unreal-past-26",
+   "type": "choice",
+   "q": "You sound as if you ___ a cold. Shall I make you some tea with lemon?",
+   "options": [
+    "would have",
+    "have",
+    "will have",
+    "having"
+   ],
+   "answer": 1,
+   "why": "Тут *as if* описує реальне, імовірне враження (людина, схоже, справді застуджена), тому час звичайний: *as if you have a cold*. *would have* після *as if* не вживаємо; *having* без допоміжного — не форма присудка."
+  },
+  {
+   "id": "unreal-past-27",
+   "type": "choice",
+   "q": "What if we ___ the last bus yesterday? We'd have had to walk ten kilometres.",
+   "options": [
+    "missed",
+    "would miss",
+    "miss",
+    "had missed"
+   ],
+   "answer": 3,
+   "why": "Уявна ситуація в **минулому** (*yesterday*; насправді встигли) — Past Perfect: *What if we had missed…?* Наслідок теж про минуле: *We'd have had to walk.* *missed* — це нереальне теперішнє чи майбутнє."
+  },
+  {
+   "id": "unreal-past-28",
+   "type": "choice",
+   "q": "It's about time somebody ___ that broken streetlight.",
+   "options": [
+    "fixes",
+    "will fix",
+    "fixed",
+    "has fixed"
+   ],
+   "answer": 2,
+   "why": "*It's about time / It's high time* + підмет + Past Simple: «давно пора (а досі не зроблено)». Минулий час тут — знак нереальності, а не минулого: ліхтар ще не полагодили."
+  },
+  {
+   "id": "unreal-past-29",
+   "type": "choice",
+   "q": "I ___ to ask if you had a moment to look at my CV.",
+   "options": [
+    "am wanted",
+    "will want",
+    "have wanting",
+    "wanted"
+   ],
+   "answer": 3,
+   "why": "Ввічливий минулий час: *I wanted to ask…* — прохання про теперішнє, але Past Simple робить його м’якшим, менш прямим. Далі теж минулий: *if you had a moment*. Інші варіанти — неправильні форми."
+  },
+  {
+   "id": "unreal-past-30",
+   "type": "choice",
+   "q": "She talks about Japan as if she ___ there, but she has only seen it on TV.",
+   "options": [
+    "has been",
+    "was being",
+    "would be",
+    "had been"
+   ],
+   "answer": 3,
+   "why": "Нереальне порівняння про **минулий досвід**: вона там не була, тому Past Perfect — *as if she had been there*. *has been* означало б, що це може бути правдою."
+  },
+  {
+   "id": "unreal-past-31",
+   "type": "fill",
+   "q": "I'd rather you ___ (not / tell) my mother about this. Let's keep it between us.",
+   "answer": [
+    "didn't tell",
+    "did not tell"
+   ],
+   "why": "*would rather* + інша особа + Past Simple про теперішнє чи майбутнє: *I'd rather you didn't tell…* — «я б хотів, щоб ти не казав»."
+  },
+  {
+   "id": "unreal-past-32",
+   "type": "fill",
+   "q": "Suppose you ___ (can) go back in time. Which year would you visit?",
+   "answer": [
+    "could"
+   ],
+   "why": "Уявна ситуація після *Suppose* — минулий час: *can → could*. Наслідок — *would visit*, як у другому умовному."
+  },
+  {
+   "id": "unreal-past-33",
+   "type": "fill",
+   "q": "It's high time we ___ (have) a serious talk about money.",
+   "answer": [
+    "had"
+   ],
+   "why": "*It's high time* + підмет + Past Simple: *It's high time we had a talk* — «давно пора поговорити». Не *have*."
+  },
+  {
+   "id": "unreal-past-34",
+   "type": "fill",
+   "q": "I'd rather you ___ (ask) me before you borrowed my car yesterday.",
+   "answer": [
+    "had asked",
+    "'d asked"
+   ],
+   "why": "Про **минуле** після *would rather* + інша особа — Past Perfect: *I'd rather you had asked me* — «краще б ти спитав» (а ти не спитав)."
+  },
+  {
+   "id": "unreal-past-35",
+   "type": "fill",
+   "q": "He looks as ___ he hasn't slept for a week.",
+   "answer": [
+    "if",
+    "though"
+   ],
+   "why": "*as if* і *as though* — синоніми («наче, ніби»). Тут враження реальне (він справді виглядає невиспаним), тому далі звичайний час — *hasn’t slept*."
+  },
+  {
+   "id": "unreal-past-36",
+   "type": "order",
+   "words": [
+    "It",
+    "is",
+    "high",
+    "time",
+    "you",
+    "told",
+    "her",
+    "the",
+    "truth"
+   ],
+   "answer": [
+    "It is high time you told her the truth"
+   ],
+   "why": "*It is high time* + підмет + Past Simple (*told*): давно пора сказати, а досі не сказано."
+  },
+  {
+   "id": "unreal-past-37",
+   "type": "order",
+   "words": [
+    "I",
+    "would",
+    "rather",
+    "you",
+    "did",
+    "not",
+    "smoke",
+    "in",
+    "here"
+   ],
+   "answer": [
+    "I would rather you did not smoke in here"
+   ],
+   "why": "*would rather* + інша особа + Past Simple; заперечення — *did not*: «я б волів, щоб ти тут не курив»."
+  },
+  {
+   "id": "unreal-past-38",
+   "type": "order",
+   "words": [
+    "She",
+    "acts",
+    "as",
+    "though",
+    "she",
+    "owned",
+    "the",
+    "place"
+   ],
+   "answer": [
+    "She acts as though she owned the place"
+   ],
+   "why": "*as though* + Past Simple — нереальне порівняння: поводиться, наче це все її (а це не так)."
   }
  ]
 }

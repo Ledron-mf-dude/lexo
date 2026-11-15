@@ -123,7 +123,8 @@
     "might be",
     "could be"
    ],
-   "why": "На місці дієслова — *may be* (= *might be*)."
+   "why": "На місці дієслова, «може бути» — *may be* двома словами (також *might be*, *could be*). *maybe* тут не підходить: без дієслова речення неповне.",
+   "hint": "(може бути)"
   },
   {
    "id": "maybe-may-be-11",
@@ -134,7 +135,8 @@
     "might be",
     "could be"
    ],
-   "why": "*It may be too late* = *It might be too late*."
+   "why": "«Може бути, що вже пізно» — *It may be too late* (також *might be*, *could be*). *maybe* — прислівник, а тут потрібне дієслово.",
+   "hint": "(може бути)"
   },
   {
    "id": "maybe-may-be-12",
@@ -151,6 +153,116 @@
     "Maybe the meeting will be cancelled"
    ],
    "why": "*Maybe* на початку — прислівник, дієслово окремо: *will be cancelled*."
+  },
+  {
+   "id": "maybe-may-be-13",
+   "type": "choice",
+   "q": "Take an umbrella. It ___ rainy later.",
+   "options": [
+    "maybe",
+    "may be",
+    "may",
+    "be maybe"
+   ],
+   "answer": 1,
+   "why": "Після підмета, на місці дієслова, = *might be* — *may be rainy*. *maybe rainy* — бракує дієслова; *may rainy* — бракує *be*; *be maybe* — неграматично."
+  },
+  {
+   "id": "maybe-may-be-14",
+   "type": "choice",
+   "q": "I don't know where my phone is. ___ I left it at work.",
+   "options": [
+    "May be",
+    "Might be",
+    "Maybe",
+    "May"
+   ],
+   "answer": 2,
+   "why": "На початку речення, = *perhaps*, дієслово вже є (*left*) — *Maybe*. *May be* і *Might be* дали б два дієслова; *May I left* — неграматично."
+  },
+  {
+   "id": "maybe-may-be-15",
+   "type": "choice",
+   "q": "\"Is she Italian?\" — \"She ___. She speaks Italian very well.\"",
+   "options": [
+    "maybe",
+    "may be",
+    "may is",
+    "maybe is be"
+   ],
+   "answer": 1,
+   "why": "Коротка відповідь з підметом — *She may be* (= *She might be*). *She maybe* — бракує дієслова; *may is* і *maybe is be* — неграматично."
+  },
+  {
+   "id": "maybe-may-be-16",
+   "type": "choice",
+   "q": "___ next year we'll buy a house.",
+   "options": [
+    "Maybe",
+    "May be",
+    "May",
+    "Might be"
+   ],
+   "answer": 0,
+   "why": "= *Perhaps* на початку, дієслово вже є (*will buy*) — *Maybe*. *May be*, *Might be* і *May* дали б зайве дієслово."
+  },
+  {
+   "id": "maybe-may-be-17",
+   "type": "fill",
+   "q": "___ you should talk to your teacher about it.",
+   "answer": [
+    "Maybe",
+    "Perhaps"
+   ],
+   "why": "Порада на початку речення, = *perhaps*, дієслово *should talk* уже є — *Maybe*."
+  },
+  {
+   "id": "maybe-may-be-18",
+   "type": "fill",
+   "q": "This ___ the best pizza I've ever eaten!",
+   "hint": "(може бути)",
+   "answer": [
+    "may be",
+    "might be",
+    "could be"
+   ],
+   "why": "На місці дієслова, «може бути» — *may be* двома словами (також *might be*, *could be*)."
+  },
+  {
+   "id": "maybe-may-be-19",
+   "type": "order",
+   "words": [
+    "the",
+    "flight",
+    "may",
+    "be",
+    "delayed",
+    "because",
+    "of",
+    "the",
+    "fog"
+   ],
+   "answer": [
+    "The flight may be delayed because of the fog",
+    "Because of the fog the flight may be delayed"
+   ],
+   "why": "*may be delayed* — модальне *may* + *be*, двома словами на місці дієслова. *Because of the fog* можна винести на початок."
+  },
+  {
+   "id": "maybe-may-be-20",
+   "type": "order",
+   "words": [
+    "maybe",
+    "we",
+    "should",
+    "take",
+    "a",
+    "taxi"
+   ],
+   "answer": [
+    "Maybe we should take a taxi"
+   ],
+   "why": "*Maybe* (= *perhaps*) на початку, а дієслово — *should take*."
   }
  ]
 }

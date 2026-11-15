@@ -260,7 +260,8 @@
     "town"
    ],
    "answer": [
-    "He drove slowly through the town"
+    "He drove slowly through the town",
+    "He drove through the town slowly"
    ],
    "why": "Прислівник способу — після дієслова: *drove slowly through the town*.",
    "hint": "Він повільно їхав через місто."
@@ -328,6 +329,173 @@
     "bad"
    ],
    "why": "Після *feel* — прикметник: *I feel bad.* (*feel badly* трапляється в американській розмовній мові.)"
+  },
+  {
+   "id": "adjectives-adverbs-27",
+   "type": "choice",
+   "q": "They have two ___ cats.",
+   "options": [
+    "blacks",
+    "blackly",
+    "black",
+    "a black"
+   ],
+   "answer": 2,
+   "why": "Прикметник в англійській не має множини: *two black cats*. *blacks* — закінчення *-s* бере тільки іменник; *blackly* — прислівник, а тут описуємо котів; *a black* — артикль не стоїть після числа."
+  },
+  {
+   "id": "adjectives-adverbs-28",
+   "type": "choice",
+   "q": "It's ___ cold in the room. Close the window, please.",
+   "options": [
+    "real",
+    "a very",
+    "much",
+    "really"
+   ],
+   "answer": 3,
+   "why": "Перед прикметником (*cold*) ступінь показує прислівник: *really cold*. *real* — прикметник (у стандартній мові так не кажуть); *a very* — артикль тут зайвий; *much cold* не вживають."
+  },
+  {
+   "id": "adjectives-adverbs-29",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "He reads very well English.",
+    "He reads English very good.",
+    "He reads English very well.",
+    "He very well reads English."
+   ],
+   "answer": 2,
+   "why": "Прислівник способу дії стоїть після додатка: *reads English very well*. Між дієсловом і додатком його не ставимо, а *good* — прикметник і дію не описує."
+  },
+  {
+   "id": "adjectives-adverbs-30",
+   "type": "choice",
+   "q": "Your new jacket looks ___.",
+   "options": [
+    "greatly",
+    "well",
+    "nicely",
+    "great"
+   ],
+   "answer": 3,
+   "why": "Після *look* («мати вигляд») стоїть прикметник, бо описуємо куртку: *looks great*. *greatly* і *nicely* — прислівники; *well* після *look* означало б «здоровий» і про куртку не підходить."
+  },
+  {
+   "id": "adjectives-adverbs-31",
+   "type": "choice",
+   "q": "We get the local newspaper ___.",
+   "options": [
+    "week",
+    "weekily",
+    "weekly",
+    "in weekly"
+   ],
+   "answer": 2,
+   "why": "*weekly* — і прикметник, і прислівник: *a weekly newspaper* — *We get it weekly.* Форми *weekily* не існує, а *week* — іменник."
+  },
+  {
+   "id": "adjectives-adverbs-32",
+   "type": "fill",
+   "q": "The bus was late, so we walked ___ to get to school on time.",
+   "answer": [
+    "fast",
+    "quickly"
+   ],
+   "why": "Прислівник від *fast* — теж *fast* (слова *fastly* немає). За змістом підходить і *quickly*.",
+   "hint": "(fast)"
+  },
+  {
+   "id": "adjectives-adverbs-33",
+   "type": "fill",
+   "q": "The baby is sleeping. Please close the door ___.",
+   "answer": [
+    "quietly"
+   ],
+   "why": "*close* — дія, тому потрібен прислівник: *quiet* + *-ly* = *quietly*.",
+   "hint": "(quiet)"
+  },
+  {
+   "id": "adjectives-adverbs-34",
+   "type": "fill",
+   "q": "Be ___! The floor is wet.",
+   "answer": [
+    "careful"
+   ],
+   "why": "Після *be* стоїть прикметник, бо описуємо людину: *Be careful!* Прислівник *carefully* описував би дію: *Walk carefully.*",
+   "hint": "(careful / carefully)"
+  },
+  {
+   "id": "adjectives-adverbs-35",
+   "type": "fill",
+   "q": "The cake smells ___.",
+   "answer": [
+    "wonderful"
+   ],
+   "why": "*smell* тут — дієслово-зв'язка («мати запах»), тому після нього прикметник: *smells wonderful*, а не *wonderfully*.",
+   "hint": "(wonderful / wonderfully)"
+  },
+  {
+   "id": "adjectives-adverbs-36",
+   "type": "fill",
+   "q": "It was raining ___, so we stayed at home.",
+   "answer": [
+    "heavily"
+   ],
+   "why": "*rain* — дія, спосіб описує прислівник: *heavy* → *heavily* (після приголосної *-y* змінюється на *-ily*).",
+   "hint": "(heavy)"
+  },
+  {
+   "id": "adjectives-adverbs-37",
+   "type": "order",
+   "words": [
+    "She",
+    "plays",
+    "the",
+    "guitar",
+    "very",
+    "well"
+   ],
+   "answer": [
+    "She plays the guitar very well"
+   ],
+   "why": "Прислівник *well* стоїть після додатка, а не між дієсловом і додатком: *plays the guitar very well*.",
+   "hint": "Вона дуже добре грає на гітарі."
+  },
+  {
+   "id": "adjectives-adverbs-38",
+   "type": "order",
+   "words": [
+    "The",
+    "children",
+    "are",
+    "very",
+    "quiet",
+    "today"
+   ],
+   "answer": [
+    "The children are very quiet today",
+    "Today the children are very quiet"
+   ],
+   "why": "Після *be* — прикметник *quiet*; *very* стоїть перед ним.",
+   "hint": "Діти сьогодні дуже тихі."
+  },
+  {
+   "id": "adjectives-adverbs-39",
+   "type": "order",
+   "words": [
+    "He",
+    "always",
+    "gets",
+    "up",
+    "early"
+   ],
+   "answer": [
+    "He always gets up early"
+   ],
+   "why": "*early* — і прикметник, і прислівник; після дієслова це прислівник: *gets up early*.",
+   "hint": "Він завжди встає рано."
   }
  ]
 }

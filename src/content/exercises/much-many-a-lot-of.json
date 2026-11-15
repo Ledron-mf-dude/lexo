@@ -1,0 +1,397 @@
+{
+ "questions": [
+  {
+   "id": "much-many-a-lot-of-1",
+   "type": "choice",
+   "q": "How ___ eggs do we need for the cake?",
+   "options": [
+    "much",
+    "many",
+    "lot",
+    "a lot of"
+   ],
+   "answer": 1,
+   "why": "*eggs* — лічильні у множині, тому *How many*. *How much* — для нелічильних; *How a lot of* не буває."
+  },
+  {
+   "id": "much-many-a-lot-of-2",
+   "type": "choice",
+   "q": "How ___ milk do you want in your tea?",
+   "options": [
+    "much",
+    "many",
+    "lots",
+    "few"
+   ],
+   "answer": 0,
+   "why": "*milk* — нелічильне, тому *How much milk*. *many / few* — для лічильних."
+  },
+  {
+   "id": "much-many-a-lot-of-3",
+   "type": "choice",
+   "q": "I don't have ___ money this month.",
+   "options": [
+    "many",
+    "a few",
+    "lots",
+    "much"
+   ],
+   "answer": 3,
+   "why": "*money* нелічильне, у запереченні — *much*: *I don't have much money.* *many / a few* — для лічильних, *lots* без *of* перед іменником не ставлять."
+  },
+  {
+   "id": "much-many-a-lot-of-4",
+   "type": "choice",
+   "q": "She has ___ friends at her new school.",
+   "options": [
+    "much",
+    "a little",
+    "a lot of",
+    "very"
+   ],
+   "answer": 2,
+   "why": "Ствердження + лічильне *friends* — *a lot of friends*. *much / a little* — для нелічильних; *very* не стоїть перед іменником."
+  },
+  {
+   "id": "much-many-a-lot-of-5",
+   "type": "choice",
+   "q": "There were ___ people at the concert. It was very crowded.",
+   "options": [
+    "too much",
+    "so many",
+    "much",
+    "a little"
+   ],
+   "answer": 1,
+   "why": "*people* — лічильне, після *so* — *many*: *so many people*. *too much / much / a little* — для нелічильних."
+  },
+  {
+   "id": "much-many-a-lot-of-6",
+   "type": "choice",
+   "q": "How ___ is this T-shirt?",
+   "options": [
+    "much",
+    "many",
+    "long",
+    "old"
+   ],
+   "answer": 0,
+   "why": "Про ціну — завжди *How much is…?* *How many* — про кількість предметів; *long / old* — про довжину й вік."
+  },
+  {
+   "id": "much-many-a-lot-of-7",
+   "type": "choice",
+   "q": "We have ___ time before the train. Let's have a coffee.",
+   "options": [
+    "a few",
+    "many",
+    "few",
+    "a little"
+   ],
+   "answer": 3,
+   "why": "*time* нелічильне, «трохи, і цього досить» — *a little time*. *a few / many / few* — для лічильних."
+  },
+  {
+   "id": "much-many-a-lot-of-8",
+   "type": "choice",
+   "q": "There are ___ cars in the city centre. The air is terrible.",
+   "options": [
+    "too much",
+    "a little",
+    "too many",
+    "much"
+   ],
+   "answer": 2,
+   "why": "*cars* — лічильні, «більше, ніж треба» — *too many*. *too much / a little / much* — для нелічильних."
+  },
+  {
+   "id": "much-many-a-lot-of-9",
+   "type": "choice",
+   "q": "I can't come. I have too ___ homework.",
+   "options": [
+    "many",
+    "much",
+    "lot",
+    "few"
+   ],
+   "answer": 1,
+   "why": "*homework* — нелічильне, тому *too much homework*. *too many* — для лічильних, хоча українське «домашні завдання» — множина."
+  },
+  {
+   "id": "much-many-a-lot-of-10",
+   "type": "choice",
+   "q": "She reads ___. About three books a month.",
+   "options": [
+    "a lot",
+    "a lot of",
+    "much of",
+    "many"
+   ],
+   "answer": 0,
+   "why": "Без іменника після слова — *a lot* без *of*: *She reads a lot.* *a lot of* потребує іменника; *much of / many* тут не підходять."
+  },
+  {
+   "id": "much-many-a-lot-of-11",
+   "type": "choice",
+   "q": "Can I ask you ___ questions?",
+   "options": [
+    "a little",
+    "much",
+    "a lot",
+    "a few"
+   ],
+   "answer": 3,
+   "why": "*questions* — лічильні, «кілька» — *a few*. *a little / much* — для нелічильних, *a lot* без *of* не стоїть перед іменником."
+  },
+  {
+   "id": "much-many-a-lot-of-12",
+   "type": "choice",
+   "q": "There ___ a lot of snow last winter.",
+   "options": [
+    "were",
+    "are",
+    "was",
+    "have"
+   ],
+   "answer": 2,
+   "why": "Дієслово узгоджується з *snow* (нелічильне, однина) і з часом *last winter*: *There was a lot of snow.*"
+  },
+  {
+   "id": "much-many-a-lot-of-13",
+   "type": "choice",
+   "q": "There ___ a lot of tourists in Lviv in summer.",
+   "options": [
+    "is",
+    "are",
+    "has",
+    "be"
+   ],
+   "answer": 1,
+   "why": "Дієслово узгоджується з *tourists* (множина), а не з *lot*: *There are a lot of tourists.*"
+  },
+  {
+   "id": "much-many-a-lot-of-14",
+   "type": "choice",
+   "q": "'Did you buy ___ apples?' — 'No, only three.'",
+   "options": [
+    "many",
+    "much",
+    "a little",
+    "lot of"
+   ],
+   "answer": 0,
+   "why": "*apples* — лічильні, у питанні — *many*. Відповідь *only three* показує, що їх рахують."
+  },
+  {
+   "id": "much-many-a-lot-of-15",
+   "type": "choice",
+   "q": "Thank you so ___ for your help!",
+   "options": [
+    "many",
+    "lot",
+    "lots",
+    "much"
+   ],
+   "answer": 3,
+   "why": "Сталий вираз *Thank you so much!* Після *so* без іменника — *much*."
+  },
+  {
+   "id": "much-many-a-lot-of-16",
+   "type": "fill",
+   "q": "How ___ brothers and sisters have you got?",
+   "answer": [
+    "many"
+   ],
+   "why": "*brothers and sisters* — лічильні, тому *How many*."
+  },
+  {
+   "id": "much-many-a-lot-of-17",
+   "type": "fill",
+   "q": "Add ___ salt. Not too much.",
+   "answer": [
+    "a little",
+    "a bit of",
+    "some"
+   ],
+   "why": "*salt* нелічильне, «трохи» — *a little salt* (також *a bit of* або *some*).",
+   "hint": "(трохи)"
+  },
+  {
+   "id": "much-many-a-lot-of-18",
+   "type": "fill",
+   "q": "I don't drink ___ coffee. Just one cup a day.",
+   "answer": [
+    "much",
+    "a lot of",
+    "lots of"
+   ],
+   "why": "Заперечення + нелічильне *coffee* — *much* (також *a lot of*)."
+  },
+  {
+   "id": "much-many-a-lot-of-19",
+   "type": "fill",
+   "q": "I ate ___ much cake and now I feel sick.",
+   "answer": [
+    "too"
+   ],
+   "why": "*too much* — «більше, ніж треба»: *too much cake*. *I feel sick* показує, що це погано.",
+   "hint": "(надто)"
+  },
+  {
+   "id": "much-many-a-lot-of-20",
+   "type": "fill",
+   "q": "How ___ does a ticket to London cost?",
+   "answer": [
+    "much"
+   ],
+   "why": "Про ціну — *How much does it cost?*"
+  },
+  {
+   "id": "much-many-a-lot-of-21",
+   "type": "fill",
+   "q": "We've got ___ of food for the party.",
+   "answer": [
+    "lots",
+    "a lot",
+    "plenty"
+   ],
+   "why": "Перед *of* — *lots / a lot / plenty*: *lots of food*.",
+   "hint": "(дуже багато)"
+  },
+  {
+   "id": "much-many-a-lot-of-22",
+   "type": "fill",
+   "q": "There aren't ___ buses on Sundays.",
+   "answer": [
+    "many"
+   ],
+   "why": "Заперечення + лічильне *buses* — *many*."
+  },
+  {
+   "id": "much-many-a-lot-of-23",
+   "type": "fill",
+   "q": "'Do you watch TV much?' — 'Not ___.'",
+   "answer": [
+    "much",
+    "a lot",
+    "really"
+   ],
+   "why": "Коротка відповідь без іменника: *Not much* (або *Not a lot*, *Not really*)."
+  },
+  {
+   "id": "much-many-a-lot-of-24",
+   "type": "fill",
+   "q": "I've got a ___ friends in Odesa.",
+   "answer": [
+    "few"
+   ],
+   "why": "*friends* лічильні, «кілька» — *a few friends*.",
+   "hint": "(кілька)"
+  },
+  {
+   "id": "much-many-a-lot-of-25",
+   "type": "order",
+   "words": [
+    "How",
+    "much",
+    "water",
+    "do",
+    "you",
+    "drink"
+   ],
+   "answer": [
+    "How much water do you drink"
+   ],
+   "why": "*water* нелічильне — *How much water…?*",
+   "hint": "Скільки води ти п'єш?"
+  },
+  {
+   "id": "much-many-a-lot-of-26",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "have",
+    "many",
+    "friends",
+    "here"
+   ],
+   "answer": [
+    "I don't have many friends here"
+   ],
+   "why": "Заперечення + лічильне *friends* — *many*.",
+   "hint": "У мене тут небагато друзів."
+  },
+  {
+   "id": "much-many-a-lot-of-27",
+   "type": "order",
+   "words": [
+    "She",
+    "drinks",
+    "a",
+    "lot",
+    "of",
+    "tea"
+   ],
+   "answer": [
+    "She drinks a lot of tea"
+   ],
+   "why": "Ствердження — *a lot of*: *She drinks a lot of tea.*",
+   "hint": "Вона п'є багато чаю."
+  },
+  {
+   "id": "much-many-a-lot-of-28",
+   "type": "order",
+   "words": [
+    "There",
+    "are",
+    "too",
+    "many",
+    "people",
+    "on",
+    "the",
+    "bus"
+   ],
+   "answer": [
+    "There are too many people on the bus"
+   ],
+   "why": "*people* лічильне — *too many*.",
+   "hint": "В автобусі забагато людей."
+  },
+  {
+   "id": "much-many-a-lot-of-29",
+   "type": "order",
+   "words": [
+    "How",
+    "many",
+    "languages",
+    "do",
+    "you",
+    "speak"
+   ],
+   "answer": [
+    "How many languages do you speak"
+   ],
+   "why": "*languages* лічильні — *How many…?*",
+   "hint": "Скількома мовами ти розмовляєш?"
+  },
+  {
+   "id": "much-many-a-lot-of-30",
+   "type": "order",
+   "words": [
+    "I",
+    "like",
+    "this",
+    "song",
+    "very",
+    "much"
+   ],
+   "answer": [
+    "I like this song very much",
+    "I very much like this song"
+   ],
+   "why": "*very much* зазвичай стоїть після додатка: *I like this song very much.*",
+   "hint": "Мені дуже подобається ця пісня."
+  }
+ ]
+}

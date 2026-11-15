@@ -319,6 +319,143 @@
     "used"
    ],
    "why": "*never used to* — без *did*, тому *used* з *-d*."
+  },
+  {
+   "id": "used-to-27",
+   "type": "choice",
+   "q": "I ___ in Poland for two years, from 2015 to 2017.",
+   "options": [
+    "used to live",
+    "would live",
+    "lived",
+    "was used to live"
+   ],
+   "answer": 2,
+   "why": "З точною тривалістю (*for two years*) потрібен Past Simple: *I lived in Poland for two years.* *used to live* описує, як було взагалі, і з «на скільки» не поєднується; *would* — лише для повторюваних дій, не для станів; *was used to live* — такої форми немає."
+  },
+  {
+   "id": "used-to-28",
+   "type": "choice",
+   "q": "This machine ___ coffee beans.",
+   "options": [
+    "is used to grind",
+    "is used to grinding",
+    "used to grinding",
+    "uses to grind"
+   ],
+   "answer": 0,
+   "why": "Підмет — річ, якою користуються: це пасив дієслова *use* + інфінітив мети: *This machine is used to grind coffee beans* («Цю машину використовують, щоб молоти»). *is used to grinding* означало б, що машина «звикла»; *uses to* — такої форми немає."
+  },
+  {
+   "id": "used-to-29",
+   "type": "choice",
+   "q": "The winters here are cold, but I'm ___.",
+   "options": [
+    "used to",
+    "used to it",
+    "use to it",
+    "getting used it"
+   ],
+   "answer": 1,
+   "why": "*be used to* + іменник або займенник — «звик до»: *I'm used to it.* Після *to* тут обов'язково має щось стояти, тому просто *used to* — неповне; *use to it* — без *-d*; *getting used it* — пропущено *to*."
+  },
+  {
+   "id": "used-to-30",
+   "type": "choice",
+   "q": "We used to spend summers in the village. Every morning Grandma ___ pancakes for us.",
+   "options": [
+    "was used to make",
+    "would making",
+    "is used to making",
+    "would make"
+   ],
+   "answer": 3,
+   "why": "Повторювана дія в минулому, коли період уже названо, — *would* + початкова форма: *Grandma would make pancakes.* *would making* — після *would* не буває *-ing*; *was used to make* — такої форми немає; *is used to making* — «звикла» в теперішньому, а розповідь про минуле."
+  },
+  {
+   "id": "used-to-31",
+   "type": "choice",
+   "q": "He moved to Canada ten years ago, but he never ___ the cold winters.",
+   "options": [
+    "used to",
+    "got used to",
+    "get used to",
+    "would"
+   ],
+   "answer": 1,
+   "why": "«Так і не звик» — процес звикання в минулому: *he never got used to the cold winters.* *never used to* + іменник не працює: після *used to* потрібне дієслово; *get used to* — не той час; *would* потребує дієслова після себе."
+  },
+  {
+   "id": "used-to-32",
+   "type": "fill",
+   "q": "___ you used to the new timetable yet?",
+   "answer": [
+    "Are"
+   ],
+   "why": "*be used to* — «звикнути»: питання будуємо через *be*: *Are you used to the new timetable yet?* *Did* було б у питанні про минулу звичку з дієсловом: *Did you use to…?* — а тут після *to* стоїть іменник і слово *yet*."
+  },
+  {
+   "id": "used-to-33",
+   "type": "fill",
+   "q": "I'm not used to ___ (eat) so late in the evening.",
+   "answer": [
+    "eating"
+   ],
+   "why": "У *be used to* слово *to* — прийменник, тому після нього *-ing*: *I'm not used to eating so late.* *to eat* було б після *used to* про минулу звичку: *I used to eat late.*"
+  },
+  {
+   "id": "used-to-34",
+   "type": "order",
+   "words": [
+    "Did",
+    "you",
+    "use",
+    "to",
+    "walk",
+    "to",
+    "school"
+   ],
+   "answer": [
+    "Did you use to walk to school"
+   ],
+   "why": "Питання про минулу звичку: *Did* + підмет + *use to* (без *-d*, бо минулий час уже показує *did*).",
+   "hint": "Ти раніше ходив до школи пішки?"
+  },
+  {
+   "id": "used-to-35",
+   "type": "order",
+   "words": [
+    "I'll",
+    "never",
+    "get",
+    "used",
+    "to",
+    "this",
+    "weather"
+   ],
+   "answer": [
+    "I'll never get used to this weather"
+   ],
+   "why": "*get used to* + іменник — «звикнути до»; у майбутньому — *will get used to*. *never* стоїть між *will* і *get*.",
+   "hint": "Я ніколи не звикну до цієї погоди."
+  },
+  {
+   "id": "used-to-36",
+   "type": "order",
+   "words": [
+    "There",
+    "used",
+    "to",
+    "be",
+    "a",
+    "park",
+    "here"
+   ],
+   "answer": [
+    "There used to be a park here"
+   ],
+   "why": "Стан у минулому, якого вже немає, — *used to be*: *There used to be a park here.* *would be* для стану не вживається.",
+   "hint": "Колись тут був парк."
   }
  ]
 }

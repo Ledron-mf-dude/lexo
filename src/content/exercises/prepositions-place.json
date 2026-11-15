@@ -5,13 +5,13 @@
    "type": "choice",
    "q": "The book is ___ the table.",
    "options": [
-    "in",
     "on",
+    "in",
     "at",
     "to"
    ],
-   "answer": 1,
-   "why": "*on* — на поверхні, з дотиком: *on the table*. *in* — всередині, *at* — у точці."
+   "answer": 0,
+   "why": "*On* — на поверхні, з дотиком: *on the table*. *In the table* означало б «усередині стола», *at the table* — «за столом» (про людину, яка сидить), а *to* передає рух, не місце."
   },
   {
    "id": "prepositions-place-2",
@@ -19,11 +19,11 @@
    "q": "She lives ___ Paris.",
    "options": [
     "at",
-    "on",
     "in",
+    "on",
     "to"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "З містами й країнами — *in*: *in Paris, in Ukraine*. *at* — для точки (*at the station*), а місто — це територія; *on* — для поверхні; *to* — для руху, а *live* — стан."
   },
   {
@@ -32,25 +32,25 @@
    "q": "I'll meet you ___ the bus stop.",
    "options": [
     "in",
-    "at",
     "on",
+    "at",
     "to"
    ],
-   "answer": 1,
-   "why": "*at* — точка, місце зустрічі: *at the bus stop, at the entrance*."
+   "answer": 2,
+   "why": "*At* — точка, місце зустрічі: *at the bus stop, at the entrance*. *In* означало б «усередині» зупинки, *on* — «на поверхні», а *to* — рух."
   },
   {
    "id": "prepositions-place-4",
    "type": "choice",
    "q": "The bank is ___ the café and the shop. (both sides)",
    "options": [
-    "between",
+    "over",
     "among",
     "behind",
-    "over"
+    "between"
    ],
-   "answer": 0,
-   "why": "*between* — між двома предметами (кафе і магазин). *among* — серед багатьох."
+   "answer": 3,
+   "why": "*Between* — між двома предметами (кафе і магазин). *Among* — серед багатьох; *behind* — позаду; *over* — над."
   },
   {
    "id": "prepositions-place-5",
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "The cat is ___ the chair.",
    "options": [
-    "under",
     "between",
+    "under",
     "into",
     "at"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*under* — під: *under the chair*. *between* — між двома предметами; *into* — рух усередину; *at* — біля, а не під."
   },
   {
@@ -83,25 +83,25 @@
    "type": "choice",
    "q": "We were ___ the bus.",
    "options": [
-    "on",
-    "in",
     "at",
+    "in",
+    "on",
     "to"
    ],
-   "answer": 0,
-   "why": "У громадському транспорті — *on*: *on the bus / train / plane*. В авто й таксі — *in*: *in a car*."
+   "answer": 2,
+   "why": "У громадському транспорті — *on*: *on the bus / train / plane*. В авто й таксі — *in*: *in a car*. *At the bus* і *to the bus* місця всередині не передають."
   },
   {
    "id": "prepositions-place-8",
    "type": "choice",
    "q": "She sat ___ me. (on the other side, facing)",
    "options": [
-    "opposite",
+    "at",
     "next",
     "between",
-    "at"
+    "opposite"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*opposite* — навпроти: *She sat opposite me.* *next* потребує *to*: *next to me*."
   },
   {
@@ -109,12 +109,12 @@
    "type": "choice",
    "q": "He works ___ home today.",
    "options": [
-    "in",
     "at",
+    "in",
     "on",
     "to"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*at home* — сталий вираз «удома» (без артикля). *in home* так не кажуть; *on home* — неграматично; *to home* — рух, а *works* — місце, і навіть із рухом кажуть *go home* без прийменника."
   },
   {
@@ -122,9 +122,10 @@
    "type": "fill",
    "q": "My keys are ___ the drawer.",
    "answer": [
-    "in"
+    "in",
+    "inside"
    ],
-   "why": "*in* — всередині закритого простору: *in the drawer*."
+   "why": "*In* — всередині закритого простору: *in the drawer* — «у шухляді»."
   },
   {
    "id": "prepositions-place-11",
@@ -133,7 +134,7 @@
    "answer": [
     "on"
    ],
-   "why": "*on* — на поверхні, зокрема вертикальній: *on the wall*."
+   "why": "*On* — на поверхні, зокрема вертикальній: *on the wall* — «на стіні». Тут українське «на» збігається з *on*."
   },
   {
    "id": "prepositions-place-12",
@@ -154,7 +155,7 @@
    "answer": [
     "next"
    ],
-   "why": "*next to* — поруч: *next to the bank*."
+   "why": "*Next to* — «поруч із, біля» (впритул): *next to the bank*. Обидва слова обов'язкові: без *to* вираз неповний."
   },
   {
    "id": "prepositions-place-14",
@@ -163,19 +164,19 @@
    "answer": [
     "among"
    ],
-   "why": "*among* — серед багатьох: *among the few people*."
+   "why": "*Among* — серед багатьох: *among the few people who stayed*. *Between* вживають, коли предметів двоє або їх названо окремо."
   },
   {
    "id": "prepositions-place-15",
    "type": "choice",
    "q": "There's a car ___ the house. (перед)",
    "options": [
-    "in front of",
     "in front",
+    "in front of",
     "front of",
     "before of"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*in front of* — перед: *in front of the house*. *before* — про час, а не місце."
   },
   {
@@ -183,12 +184,12 @@
    "type": "choice",
    "q": "I live ___ the third floor.",
    "options": [
-    "on",
-    "in",
     "at",
+    "in",
+    "on",
     "by"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "З поверхами — *on*: *on the third floor*. *in the third floor* і *at the third floor* — помилки: поверх вважається поверхнею, тому *on*; *by* — «біля»."
   },
   {
@@ -196,12 +197,12 @@
    "type": "choice",
    "q": "Who's the woman ___ the photo?",
    "options": [
-    "in",
+    "by",
     "on",
     "at",
-    "by"
+    "in"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "На фото чи картині — *in*: *in the photo*. *on the photo* — розмовна калька."
   },
   {
@@ -231,7 +232,7 @@
    "answer": [
     "The cat is under the bed"
    ],
-   "why": "*under* — під: *The cat is under the bed.*",
+   "why": "*Under* — «під»: після нього одразу іменник, без *of*: *under the bed*.",
    "hint": "Кіт під ліжком."
   },
   {
@@ -275,11 +276,11 @@
    "q": "We live ___ 25 Park Road.",
    "options": [
     "in",
-    "on",
     "at",
+    "on",
     "by"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Точна адреса з номером будинку — *at*: *at 25 Park Road*. Лише вулиця без номера — *on* (AmE) або *in* (BrE)."
   },
   {
@@ -288,11 +289,11 @@
    "q": "Her office is ___ the fifth floor.",
    "options": [
     "in",
-    "on",
     "at",
+    "on",
     "by"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Поверх — *on*: *on the fifth floor*. *in* і *at* з поверхами не вживають; *by* — «біля»."
   },
   {
@@ -302,10 +303,10 @@
    "options": [
     "on",
     "in",
-    "at",
-    "under"
+    "under",
+    "at"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "*at the top / bottom of* — угорі / внизу сторінки. *on the bottom* — «на дні», а не «внизу сторінки»; *in the bottom* — усередині; *under the bottom* — під сторінкою."
   },
   {
@@ -316,6 +317,187 @@
     "in"
    ],
    "why": "*in bed* — сталий вираз «у ліжку» (без артикля): *ill in bed*."
+  },
+  {
+   "id": "prepositions-place-26",
+   "type": "choice",
+   "q": "The children are playing ___ the garden.",
+   "options": [
+    "at",
+    "on",
+    "in",
+    "to"
+   ],
+   "answer": 2,
+   "why": "Сад має межі, тому це простір, і ми всередині нього: *in the garden* (так само *in the park, in the yard*). *On the garden* означало б «на поверхні», *at* — точку, *to* — рух."
+  },
+  {
+   "id": "prepositions-place-27",
+   "type": "choice",
+   "q": "There's a small shop ___ the corner of our street.",
+   "options": [
+    "on",
+    "in",
+    "under",
+    "between"
+   ],
+   "answer": 0,
+   "why": "Ріг вулиці — зовнішній кут, тому *on the corner* (можна й *at the corner*). *In the corner* кажуть про куток усередині кімнати."
+  },
+  {
+   "id": "prepositions-place-28",
+   "type": "choice",
+   "q": "The armchair is ___ the corner of the living room.",
+   "options": [
+    "on",
+    "in",
+    "above",
+    "over"
+   ],
+   "answer": 1,
+   "why": "Куток усередині кімнати — *in the corner*: крісло стоїть усередині простору. *On the corner* — про ріг вулиці, зовні."
+  },
+  {
+   "id": "prepositions-place-29",
+   "type": "choice",
+   "q": "Is there a chemist's ___ here?",
+   "options": [
+    "next",
+    "near to of",
+    "close",
+    "near"
+   ],
+   "answer": 3,
+   "why": "*Near here* — «десь поблизу». *Near* не потребує *to* чи *of*. *Next* без *to* і *close* без *to* не є прийменниками: правильно *next to*, *close to*."
+  },
+  {
+   "id": "prepositions-place-30",
+   "type": "choice",
+   "q": "The cinema is ___ the bank, on the other side of the street.",
+   "options": [
+    "opposite",
+    "opposite of to",
+    "in front",
+    "between"
+   ],
+   "answer": 0,
+   "why": "*Opposite* — «навпроти», через дорогу, і без прийменника після себе: *opposite the bank*. *In front* без *of* неповне, а *in front of* означало б «перед банком» з того самого боку. *Between* вимагає двох предметів."
+  },
+  {
+   "id": "prepositions-place-31",
+   "type": "choice",
+   "q": "Look at the stars ___ the sky!",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "above"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз — *in the sky*: зорі ніби всередині неба. Калька з української «на небі» дає помилкове *on the sky*."
+  },
+  {
+   "id": "prepositions-place-32",
+   "type": "choice",
+   "q": "My parents are ___ work at the moment.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 2,
+   "why": "«На роботі» — сталий вираз *at work*, без артикля. Українське «на» тут не дорівнює *on*; *in work* (BrE) означає «мати роботу», а не «бути на роботі»."
+  },
+  {
+   "id": "prepositions-place-33",
+   "type": "fill",
+   "q": "The supermarket is in ___ of the station, so you can't miss it.",
+   "answer": [
+    "front"
+   ],
+   "why": "*In front of* — «перед»: три слова, усі обов'язкові. *The supermarket is in front of the station.*"
+  },
+  {
+   "id": "prepositions-place-34",
+   "type": "fill",
+   "q": "There's a nice café ___ the first floor.",
+   "answer": [
+    "on"
+   ],
+   "why": "З поверхами завжди *on*: *on the first floor, on the ground floor*."
+  },
+  {
+   "id": "prepositions-place-35",
+   "type": "fill",
+   "q": "We met a lot of interesting people ___ the party.",
+   "answer": [
+    "at"
+   ],
+   "why": "Подія як місце — *at*: *at a party, at a concert, at a wedding, at a meeting*."
+  },
+  {
+   "id": "prepositions-place-36",
+   "type": "fill",
+   "q": "The bathroom is ___ the left, next to the kitchen.",
+   "answer": [
+    "on"
+   ],
+   "why": "«Ліворуч / праворуч» — *on the left / on the right*."
+  },
+  {
+   "id": "prepositions-place-37",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "a",
+    "park",
+    "behind",
+    "our",
+    "school"
+   ],
+   "answer": [
+    "There is a park behind our school",
+    "Behind our school there is a park"
+   ],
+   "why": "*There is* + що + де. *Behind* — «за, позаду», одразу перед іменником: *behind our school*.",
+   "hint": "За нашою школою є парк."
+  },
+  {
+   "id": "prepositions-place-38",
+   "type": "order",
+   "words": [
+    "My",
+    "flat",
+    "is",
+    "on",
+    "the",
+    "second",
+    "floor"
+   ],
+   "answer": [
+    "My flat is on the second floor"
+   ],
+   "why": "Поверх — *on*: *on the second floor*. Обставина місця стоїть після дієслова *is*.",
+   "hint": "Моя квартира на другому поверсі."
+  },
+  {
+   "id": "prepositions-place-39",
+   "type": "order",
+   "words": [
+    "The",
+    "lamp",
+    "is",
+    "above",
+    "the",
+    "table"
+   ],
+   "answer": [
+    "The lamp is above the table"
+   ],
+   "why": "*Above* — «над», без дотику. Порядок: підмет + *is* + прийменник + іменник.",
+   "hint": "Лампа над столом."
   }
  ]
 }

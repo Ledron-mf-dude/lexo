@@ -124,7 +124,7 @@
    "answer": [
     "to sign"
    ],
-   "why": "*refuse* + *to*: *refused to sign it*."
+   "why": "*refuse* + *to*-інфінітив: *He refused to sign it* — «відмовився підписати». Не *refused signing*."
   },
   {
    "id": "reporting-verbs-11",
@@ -230,7 +230,7 @@
    "answer": [
     "He apologised for being late"
    ],
-   "why": "*apologise for* + *-ing*.",
+   "why": "*apologise for* + *-ing*: після прийменника завжди *-ing* — *for being late*.",
    "hint": "Він вибачився за запізнення."
   },
   {
@@ -248,7 +248,7 @@
    "answer": [
     "She advised me to see a doctor"
    ],
-   "why": "*advise* + особа + *to*.",
+   "why": "*advise* + особа + *to*-інфінітив: *She advised me to see a doctor.*",
    "hint": "Вона порадила мені звернутися до лікаря."
   },
   {
@@ -265,7 +265,7 @@
    "answer": [
     "They agreed to meet at six"
    ],
-   "why": "*agree* + *to*: *agreed to meet*.",
+   "why": "*agree* + *to*-інфінітив, без особи: *They agreed to meet at six.*",
    "hint": "Вони домовилися зустрітися о шостій."
   },
   {
@@ -301,7 +301,221 @@
    "answer": [
     "on"
    ],
-   "why": "*insist on* + *-ing*."
+   "why": "*insist on* + *-ing*: «наполягати на». Прийменник *on* обов’язковий; після нього — *paying*."
+  },
+  {
+   "id": "reporting-verbs-25",
+   "type": "choice",
+   "q": "\"The road is very icy, be careful.\" → The police ___ drivers that the road was icy.",
+   "options": [
+    "said",
+    "explained",
+    "warned",
+    "suggested"
+   ],
+   "answer": 2,
+   "why": "*warn* + особа + *that* — «попередити когось, що». Після *said, explained, suggested* особа без *to* стояти не може."
+  },
+  {
+   "id": "reporting-verbs-26",
+   "type": "choice",
+   "q": "\"Don't worry, it's nothing serious.\" → The doctor ___ her that it was nothing serious.",
+   "options": [
+    "said",
+    "admitted",
+    "explained",
+    "assured"
+   ],
+   "answer": 3,
+   "why": "*assure* + особа + *that* — «запевнити». *said her / explained her / admitted her* — помилки: ці дієслова беруть особу тільки через *to*."
+  },
+  {
+   "id": "reporting-verbs-27",
+   "type": "choice",
+   "q": "\"If you don't pay, I'll call the police.\" → He threatened ___ the police.",
+   "options": [
+    "calling",
+    "that calling",
+    "to call",
+    "me to call"
+   ],
+   "answer": 2,
+   "why": "*threaten* + *to*-інфінітив: *He threatened to call the police.* Дзвонитиме він сам, тому особи перед *to* немає."
+  },
+  {
+   "id": "reporting-verbs-28",
+   "type": "choice",
+   "q": "\"You really must stay for dinner.\" → She insisted ___ for dinner.",
+   "options": [
+    "me to stay",
+    "to stay",
+    "on staying me",
+    "that we stay"
+   ],
+   "answer": 3,
+   "why": "*insist that* + підмет + дієслово (або *insist on* + *-ing*): *She insisted that we stay.* *insist* + особа + *to* не вживають."
+  },
+  {
+   "id": "reporting-verbs-29",
+   "type": "choice",
+   "q": "\"Remember to lock the door.\" → He ___ me to lock the door.",
+   "options": [
+    "remembered",
+    "said",
+    "reminded",
+    "suggested"
+   ],
+   "answer": 2,
+   "why": "*remind* + особа + *to* — «нагадати комусь зробити». *remember* — пам’ятати самому; *suggest* і *say* не мають схеми «особа + to»."
+  },
+  {
+   "id": "reporting-verbs-30",
+   "type": "choice",
+   "q": "\"I'll carry that bag for you.\" → He ___ to carry my bag.",
+   "options": [
+    "suggested",
+    "insisted",
+    "advised",
+    "offered"
+   ],
+   "answer": 3,
+   "why": "*offer* + *to*-інфінітив — «запропонувати зробити самому». *suggest* вимагає *-ing* чи *that*; *advise* — особи перед *to*."
+  },
+  {
+   "id": "reporting-verbs-31",
+   "type": "choice",
+   "q": "\"You should try the fish.\" → The waiter recommended ___ the fish.",
+   "options": [
+    "to try",
+    "trying",
+    "us try",
+    "that trying"
+   ],
+   "answer": 1,
+   "why": "*recommend* + *-ing*: *recommended trying the fish* (або *recommended that we try*). *recommend to try* без особи — помилка."
+  },
+  {
+   "id": "reporting-verbs-32",
+   "type": "choice",
+   "q": "\"I didn't break the window.\" → The boy denied ___ the window.",
+   "options": [
+    "to break",
+    "that breaking",
+    "having broken",
+    "to have break"
+   ],
+   "answer": 2,
+   "why": "*deny* + *-ing*; про ранішу дію можна *having* + третя форма: *denied having broken* = *denied breaking*."
+  },
+  {
+   "id": "reporting-verbs-33",
+   "type": "choice",
+   "q": "\"OK, we'll wait until Monday.\" → They agreed ___ until Monday.",
+   "options": [
+    "waiting",
+    "to wait",
+    "us to wait",
+    "on wait"
+   ],
+   "answer": 1,
+   "why": "*agree* + *to*-інфінітив: *They agreed to wait.*"
+  },
+  {
+   "id": "reporting-verbs-34",
+   "type": "fill",
+   "q": "\"It was me who ate the cake.\" → She admitted ___ (eat) the cake.",
+   "answer": [
+    "eating",
+    "having eaten"
+   ],
+   "why": "*admit* + *-ing* (або *having* + третя форма): *She admitted eating the cake.*"
+  },
+  {
+   "id": "reporting-verbs-35",
+   "type": "fill",
+   "q": "\"Thank you for helping me.\" → He thanked me ___ helping him.",
+   "answer": [
+    "for"
+   ],
+   "why": "*thank somebody for* + *-ing* — «подякувати комусь за»: після прийменника *for* стоїть *-ing*."
+  },
+  {
+   "id": "reporting-verbs-36",
+   "type": "fill",
+   "q": "\"You should apply for the job.\" → My teacher encouraged me ___ (apply) for the job.",
+   "answer": [
+    "to apply"
+   ],
+   "why": "*encourage* + особа + *to*-інфінітив: «заохотити когось зробити»."
+  },
+  {
+   "id": "reporting-verbs-37",
+   "type": "fill",
+   "q": "\"You lied to me!\" → She accused him ___ lying to her.",
+   "answer": [
+    "of"
+   ],
+   "why": "*accuse somebody of* + *-ing* — «звинуватити в». Не *in* і не *for*."
+  },
+  {
+   "id": "reporting-verbs-38",
+   "type": "fill",
+   "q": "\"I won't tell anyone, I promise.\" → He promised ___ (not / tell) anyone.",
+   "answer": [
+    "not to tell"
+   ],
+   "why": "Заперечення ставимо перед інфінітивом: *promised not to tell*."
+  },
+  {
+   "id": "reporting-verbs-39",
+   "type": "order",
+   "words": [
+    "She",
+    "reminded",
+    "me",
+    "to",
+    "buy",
+    "some",
+    "bread"
+   ],
+   "answer": [
+    "She reminded me to buy some bread"
+   ],
+   "why": "*remind* + особа + *to*-інфінітив — «нагадати комусь зробити щось»."
+  },
+  {
+   "id": "reporting-verbs-40",
+   "type": "order",
+   "words": [
+    "He",
+    "denied",
+    "having",
+    "seen",
+    "the",
+    "letter"
+   ],
+   "answer": [
+    "He denied having seen the letter"
+   ],
+   "why": "*deny* + *having* + третя форма: заперечує, що бачив раніше."
+  },
+  {
+   "id": "reporting-verbs-41",
+   "type": "order",
+   "words": [
+    "The",
+    "teacher",
+    "warned",
+    "us",
+    "not",
+    "to",
+    "be",
+    "late"
+   ],
+   "answer": [
+    "The teacher warned us not to be late"
+   ],
+   "why": "*warn* + особа + *not to*: заперечення стоїть перед *to*."
   }
  ]
 }

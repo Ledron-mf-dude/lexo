@@ -1,0 +1,415 @@
+{
+ "questions": [
+  {
+   "id": "short-answers-1",
+   "type": "choice",
+   "q": "\"Do you like coffee?\" — \"Yes, I ___.\"",
+   "options": [
+    "like",
+    "am",
+    "do",
+    "does"
+   ],
+   "answer": 2,
+   "why": "Питання почали з *Do* — ним і відповідаємо: *Yes, I do.* Основне дієслово *like* у короткій відповіді не повторюємо; *does* — лише для *he / she / it*."
+  },
+  {
+   "id": "short-answers-2",
+   "type": "choice",
+   "q": "\"Is your sister a student?\" — \"Yes, ___.\"",
+   "options": [
+    "she does",
+    "she's",
+    "she is",
+    "is she"
+   ],
+   "answer": 2,
+   "why": "Питання з *is* — відповідь з *is*: *Yes, she is.* У ствердній короткій відповіді форму не скорочують, тому *she's* не можна."
+  },
+  {
+   "id": "short-answers-3",
+   "type": "choice",
+   "q": "\"Does Tom play the guitar?\" — \"No, he ___.\"",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "answer": 0,
+   "why": "Питання з *Does* — заперечна відповідь *doesn't*: *No, he doesn't.* *don't* — для *I / you / we / they*; *isn't* — лише коли питання починається з *Is*."
+  },
+  {
+   "id": "short-answers-4",
+   "type": "choice",
+   "q": "\"Are you hungry?\" — \"No, ___.\"",
+   "options": [
+    "I don't",
+    "I amn't",
+    "I aren't",
+    "I'm not"
+   ],
+   "answer": 3,
+   "why": "Питання з *Are you* — відповідаємо про себе з *be*: *No, I'm not.* Форм *amn't* і *I aren't* не існує; *don't* — для питань із *Do*."
+  },
+  {
+   "id": "short-answers-5",
+   "type": "choice",
+   "q": "\"Did you watch the match last night?\" — \"Yes, I ___.\"",
+   "options": [
+    "watched",
+    "did",
+    "do",
+    "was"
+   ],
+   "answer": 1,
+   "why": "Питання з *Did* (минулий час) — відповідь *Yes, I did.* Основне дієслово *watched* не повторюємо."
+  },
+  {
+   "id": "short-answers-6",
+   "type": "choice",
+   "q": "\"Can your grandmother drive?\" — \"No, she ___.\"",
+   "options": [
+    "doesn't",
+    "isn't",
+    "can't",
+    "can't drive it"
+   ],
+   "answer": 2,
+   "why": "Модальне *can* у питанні — *can't* у відповіді: *No, she can't.* Замінювати його на *doesn't* чи *isn't* не можна."
+  },
+  {
+   "id": "short-answers-7",
+   "type": "choice",
+   "q": "\"Have you got a bike?\" — \"Yes, I ___.\"",
+   "options": [
+    "have",
+    "have got",
+    "do",
+    "am"
+   ],
+   "answer": 0,
+   "why": "У питанні *Have you got…?* допоміжне — *have*, тому *Yes, I have.* Слово *got* у короткій відповіді не повторюють."
+  },
+  {
+   "id": "short-answers-8",
+   "type": "choice",
+   "q": "\"Is there a bank near here?\" — \"Yes, ___.\"",
+   "options": [
+    "it is",
+    "there is",
+    "is there",
+    "there's"
+   ],
+   "answer": 1,
+   "why": "На *Is there…?* відповідаємо з *there*: *Yes, there is.* *it is* — це відповідь на *Is it…?*; *there's* у ствердній короткій відповіді не скорочують."
+  },
+  {
+   "id": "short-answers-9",
+   "type": "choice",
+   "q": "\"Are your parents at home?\" — \"No, ___.\"",
+   "options": [
+    "they don't",
+    "he isn't",
+    "they aren't",
+    "we aren't"
+   ],
+   "answer": 2,
+   "why": "*your parents* → *they*, питання з *Are*, тому *No, they aren't.*"
+  },
+  {
+   "id": "short-answers-10",
+   "type": "choice",
+   "q": "\"Is it raining?\" — \"Yes, it ___.\"",
+   "options": [
+    "does",
+    "rains",
+    "is raining it",
+    "is"
+   ],
+   "answer": 3,
+   "why": "Present Continuous утворюється з *be*, тому відповідаємо *Yes, it is.* *does* — тільки після питання з *Does*."
+  },
+  {
+   "id": "short-answers-11",
+   "type": "choice",
+   "q": "\"Was the film good?\" — \"No, it ___.\"",
+   "options": [
+    "wasn't",
+    "weren't",
+    "didn't",
+    "isn't"
+   ],
+   "answer": 0,
+   "why": "Питання з *Was* (минулий час *be*) — *No, it wasn't.* *weren't* — для *you / we / they*; *didn't* — після *Did*."
+  },
+  {
+   "id": "short-answers-12",
+   "type": "choice",
+   "q": "\"Do your friends speak English?\" — \"Yes, ___.\"",
+   "options": [
+    "they are",
+    "they speak",
+    "he does",
+    "they do"
+   ],
+   "answer": 3,
+   "why": "*your friends* → *they*; питання з *Do* → *Yes, they do.* *they are* було б відповіддю на *Are they…?*"
+  },
+  {
+   "id": "short-answers-13",
+   "type": "choice",
+   "q": "\"Will you be at home tonight?\" — \"No, I ___.\"",
+   "options": [
+    "don't",
+    "won't",
+    "'m not",
+    "willn't"
+   ],
+   "answer": 1,
+   "why": "Питання з *Will* — заперечення *won't* (= will not): *No, I won't.* Форми *willn't* не існує."
+  },
+  {
+   "id": "short-answers-14",
+   "type": "choice",
+   "q": "\"Is this your umbrella?\" — \"Yes, ___.\"",
+   "options": [
+    "this is",
+    "it is",
+    "it's",
+    "he is"
+   ],
+   "answer": 1,
+   "why": "*this* у відповіді замінюємо на *it*: *Yes, it is.* Скорочене *it's* у ствердній короткій відповіді неможливе."
+  },
+  {
+   "id": "short-answers-15",
+   "type": "choice",
+   "q": "\"Are you and Marta sisters?\" — \"Yes, ___.\"",
+   "options": [
+    "they are",
+    "you are",
+    "we are",
+    "we do"
+   ],
+   "answer": 2,
+   "why": "Питають про *you and Marta* — відповідаємо про себе разом: *we*. Питання з *Are* → *Yes, we are.*"
+  },
+  {
+   "id": "short-answers-16",
+   "type": "choice",
+   "q": "\"Does this bus go to the centre?\" — \"Yes, ___.\"",
+   "options": [
+    "it does",
+    "it goes",
+    "it is",
+    "he does"
+   ],
+   "answer": 0,
+   "why": "*this bus* → *it*; питання з *Does* → *Yes, it does.* Основне дієслово *goes* не повторюємо."
+  },
+  {
+   "id": "short-answers-17",
+   "type": "fill",
+   "q": "\"Do you live in Kyiv?\" — \"No, I ___.\"",
+   "answer": [
+    "don't",
+    "do not"
+   ],
+   "why": "Питання з *Do* — заперечна коротка відповідь *No, I don't.*"
+  },
+  {
+   "id": "short-answers-18",
+   "type": "fill",
+   "q": "\"Is your dad a driver?\" — \"Yes, he ___.\"",
+   "answer": [
+    "is"
+   ],
+   "why": "Яким дієсловом почали питання, таким і відповідаємо: *Is…?* → *Yes, he is.*"
+  },
+  {
+   "id": "short-answers-19",
+   "type": "fill",
+   "q": "\"Does your cat sleep on your bed?\" — \"Yes, it ___.\"",
+   "answer": [
+    "does"
+   ],
+   "why": "Питання з *Does* → *Yes, it does.* Не *Yes, it sleeps* і не *Yes, it is*."
+  },
+  {
+   "id": "short-answers-20",
+   "type": "fill",
+   "q": "\"Are they from Poland?\" — \"No, they ___.\"",
+   "answer": [
+    "aren't",
+    "are not"
+   ],
+   "why": "Питання з *Are* → заперечна коротка відповідь з тим самим дієсловом: *No, they aren't.* Не *they don't* — *do* у питанні не було."
+  },
+  {
+   "id": "short-answers-21",
+   "type": "fill",
+   "q": "\"Can you ride a horse?\" — \"Yes, I ___.\"",
+   "answer": [
+    "can"
+   ],
+   "why": "У питанні модальне *can* — у відповіді теж: *Yes, I can.*"
+  },
+  {
+   "id": "short-answers-22",
+   "type": "fill",
+   "q": "\"Did she call you yesterday?\" — \"No, she ___.\"",
+   "answer": [
+    "didn't",
+    "did not"
+   ],
+   "why": "Питання з *Did* (минулий час) → *No, she didn't.* Основне дієслово *call* не повторюємо."
+  },
+  {
+   "id": "short-answers-23",
+   "type": "fill",
+   "q": "\"Has your brother got a job?\" — \"Yes, he ___.\"",
+   "answer": [
+    "has"
+   ],
+   "why": "На *Has he got…?* відповідаємо *Yes, he has* — без *got*."
+  },
+  {
+   "id": "short-answers-24",
+   "type": "fill",
+   "q": "\"Are there any tomatoes in the fridge?\" — \"No, there ___.\"",
+   "answer": [
+    "aren't",
+    "are not"
+   ],
+   "why": "На *Are there…?* — *No, there aren't.* У відповіді лишається *there*."
+  },
+  {
+   "id": "short-answers-25",
+   "type": "fill",
+   "q": "\"Were you at school yesterday?\" — \"Yes, I ___.\"",
+   "answer": [
+    "was"
+   ],
+   "why": "Питають *Were you…?*, а відповідаємо про себе: *I* + *was* — *Yes, I was.*"
+  },
+  {
+   "id": "short-answers-26",
+   "type": "fill",
+   "q": "\"Is Olena your cousin?\" — \"Yes, ___ is.\"",
+   "answer": [
+    "she"
+   ],
+   "why": "Ім'я у відповіді замінюємо займенником: *Olena → she*."
+  },
+  {
+   "id": "short-answers-27",
+   "type": "order",
+   "words": [
+    "No,",
+    "I",
+    "don't.",
+    "I",
+    "work",
+    "at",
+    "home"
+   ],
+   "answer": [
+    "No I don't. I work at home",
+    "No, I don't. I work at home"
+   ],
+   "why": "Коротка заперечна відповідь на питання з *Do* — *No, I don't*, а далі можна додати правдиву інформацію."
+  },
+  {
+   "id": "short-answers-28",
+   "type": "order",
+   "words": [
+    "Yes,",
+    "she",
+    "can.",
+    "She",
+    "swims",
+    "very",
+    "well"
+   ],
+   "answer": [
+    "Yes she can. She swims very well",
+    "Yes, she can. She swims very well"
+   ],
+   "why": "Відповідь на *Can she swim?* — *Yes, she can*; основне дієслово з’являється вже в наступному реченні."
+  },
+  {
+   "id": "short-answers-29",
+   "type": "order",
+   "words": [
+    "No,",
+    "they",
+    "aren't.",
+    "They",
+    "are",
+    "at",
+    "school"
+   ],
+   "answer": [
+    "No they aren't. They are at school",
+    "No, they aren't. They are at school"
+   ],
+   "why": "Заперечна коротка відповідь з *be*: *No, they aren't*, далі — уточнення."
+  },
+  {
+   "id": "short-answers-30",
+   "type": "order",
+   "words": [
+    "Yes,",
+    "there",
+    "are.",
+    "They",
+    "are",
+    "on",
+    "the",
+    "table"
+   ],
+   "answer": [
+    "Yes there are. They are on the table",
+    "Yes, there are. They are on the table"
+   ],
+   "why": "На *Are there…?* відповідаємо *Yes, there are* — з *there*, а не *they*."
+  },
+  {
+   "id": "short-answers-31",
+   "type": "order",
+   "words": [
+    "No,",
+    "he",
+    "doesn't.",
+    "He",
+    "lives",
+    "in",
+    "Odesa"
+   ],
+   "answer": [
+    "No he doesn't. He lives in Odesa",
+    "No, he doesn't. He lives in Odesa"
+   ],
+   "why": "Питання з *Does* → *No, he doesn't*; у наступному реченні дієслово вже з *-s*: *lives*."
+  },
+  {
+   "id": "short-answers-32",
+   "type": "order",
+   "words": [
+    "Yes,",
+    "I",
+    "am.",
+    "I",
+    "am",
+    "very",
+    "tired"
+   ],
+   "answer": [
+    "Yes I am. I am very tired",
+    "Yes, I am. I am very tired"
+   ],
+   "why": "Ствердна коротка відповідь з *be* — повна форма: *Yes, I am* (не *Yes, I’m*)."
+  }
+ ]
+}

@@ -86,10 +86,10 @@
     "had",
     "was",
     "did",
-    "has"
+    "been"
    ],
    "answer": 0,
-   "why": "*have something done* описує й неприємності: *He had his bag stolen.* *was his bag stolen* — пасив не може мати два підмети; *did* і *has* — *has his bag stolen on the train* без часу не узгоджується з подією."
+   "why": "*have something done* описує й неприємності: *He had his bag stolen.* *was his bag stolen* — пасив не може мати два підмети; *did* і *been* такої конструкції не утворюють."
   },
   {
    "id": "passive-reporting-have-something-done-8",
@@ -290,24 +290,196 @@
   {
    "id": "passive-reporting-have-something-done-23",
    "type": "choice",
-   "q": "He is believed ___ the country last year.",
+   "q": "The thieves are thought ___ through a back window.",
    "options": [
-    "to leave",
-    "to have left",
-    "leaving",
-    "left"
+    "to escape",
+    "to have escaped",
+    "escaping",
+    "escaped"
    ],
    "answer": 1,
-   "why": "Минуле — *to have left*."
+   "why": "Втеча сталася раніше, ніж про неї думають, — перфектний інфінітив: *are thought to have escaped*. *to escape* звучало б як звичка чи майбутнє; *escaping* і *escaped* після *are thought* не вживають."
   },
   {
    "id": "passive-reporting-have-something-done-24",
    "type": "fill",
-   "q": "I need to get my phone ___ (repair).",
+   "q": "You should get that tooth ___ (check) before it gets worse.",
    "answer": [
-    "repaired"
+    "checked"
    ],
-   "why": "*get my phone repaired* — віддати в ремонт."
+   "why": "*get* + річ + V3 — послугу зробить хтось інший (стоматолог): *get that tooth checked*."
+  },
+  {
+   "id": "passive-reporting-have-something-done-25",
+   "type": "choice",
+   "q": "The company is expected ___ 200 jobs next year.",
+   "options": [
+    "cutting",
+    "to cut",
+    "to have cut",
+    "will cut"
+   ],
+   "answer": 1,
+   "why": "Після *is expected* майбутню дію передає звичайний інфінітив: *is expected to cut*. *to have cut* — про дію, що вже відбулася; *cutting* і *will cut* після *is expected* не вживають."
+  },
+  {
+   "id": "passive-reporting-have-something-done-26",
+   "type": "choice",
+   "q": "There ___ to be a ghost in the old tower.",
+   "options": [
+    "says",
+    "is saying",
+    "is said",
+    "said"
+   ],
+   "answer": 2,
+   "why": "Чутки з *there*: *There is said to be…* — «кажуть, що там є…». Потрібен пасив *is said*; *says*, *is saying* і *said* — активні форми, а *there* нічого не каже."
+  },
+  {
+   "id": "passive-reporting-have-something-done-27",
+   "type": "fill",
+   "q": "___ you have your car serviced last month?",
+   "answer": [
+    "Did"
+   ],
+   "why": "У *have something done* слово *have* — основне дієслово, тому питання в Past Simple будуємо з *did*: *Did you have your car serviced?* Не *Had you your car serviced?*"
+  },
+  {
+   "id": "passive-reporting-have-something-done-28",
+   "type": "choice",
+   "q": "How often ___ your eyes tested?",
+   "options": [
+    "do you have",
+    "have you",
+    "you have",
+    "are you have"
+   ],
+   "answer": 0,
+   "why": "Регулярна послуга — Present Simple, питання з *do*: *How often do you have your eyes tested?* *have you your eyes tested* — без *do* так не питають; *you have* — порядок слів ствердження; *are you have* — неграматично."
+  },
+  {
+   "id": "passive-reporting-have-something-done-29",
+   "type": "fill",
+   "q": "The suspect is believed ___ (hide) somewhere in the city right now.",
+   "answer": [
+    "to be hiding"
+   ],
+   "why": "*right now* — дія триває в момент повідомлення, тому Continuous-інфінітив: *is believed to be hiding*. *to hide* звучало б як звичка, *to have hidden* — як завершена дія."
+  },
+  {
+   "id": "passive-reporting-have-something-done-30",
+   "type": "choice",
+   "q": "Which sentence means that someone else washed the car?",
+   "options": [
+    "I had washed the car.",
+    "I washed the car.",
+    "I had the car washed.",
+    "I have washed the car."
+   ],
+   "answer": 2,
+   "why": "Послуга — *have* + річ + V3: *I had the car washed* (помили для мене). *I had washed the car* — Past Perfect: я сам помив раніше; *I washed* і *I have washed* — теж сам."
+  },
+  {
+   "id": "passive-reporting-have-something-done-31",
+   "type": "order",
+   "words": [
+    "We",
+    "had",
+    "the",
+    "roof",
+    "repaired",
+    "last",
+    "month"
+   ],
+   "answer": [
+    "We had the roof repaired last month",
+    "Last month we had the roof repaired"
+   ],
+   "why": "*have* + річ + V3: *had the roof repaired* — дах ремонтували майстри, а не ми. Річ стоїть між *had* і V3.",
+   "hint": "Минулого місяця нам відремонтували дах."
+  },
+  {
+   "id": "passive-reporting-have-something-done-32",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "said",
+    "to",
+    "be",
+    "working",
+    "on",
+    "a",
+    "new",
+    "book"
+   ],
+   "answer": [
+    "She is said to be working on a new book"
+   ],
+   "why": "*is said* + Continuous-інфінітив *to be working* — кажуть, що вона працює зараз.",
+   "hint": "Кажуть, вона працює над новою книжкою."
+  },
+  {
+   "id": "passive-reporting-have-something-done-33",
+   "type": "fill",
+   "q": "The painting is thought ___ (sell) to a private collector last year.",
+   "answer": [
+    "to have been sold"
+   ],
+   "why": "Дія відбулася раніше (*last year*) — перфектний інфінітив, а картину продали, тож він пасивний: *to have been sold*. *to have sold* означало б, що картина сама щось продала."
+  },
+  {
+   "id": "passive-reporting-have-something-done-34",
+   "type": "choice",
+   "q": "I must get this essay ___ by tonight.",
+   "options": [
+    "finish",
+    "finishing",
+    "to finish",
+    "finished"
+   ],
+   "answer": 3,
+   "why": "*get* + річ + V3 — довести справу до кінця: *get this essay finished*. *finish* і *to finish* стояли б після людини (*get him to finish*), а *finishing* тут не вживають."
+  },
+  {
+   "id": "passive-reporting-have-something-done-35",
+   "type": "fill",
+   "q": "She got her brother ___ (help) her with the move.",
+   "answer": [
+    "to help"
+   ],
+   "why": "*get* + людина + *to* + дієслово — попросити, вмовити: *got her brother to help*. Без *to* — лише після *have*: *had her brother help*."
+  },
+  {
+   "id": "passive-reporting-have-something-done-36",
+   "type": "choice",
+   "q": "He was said ___ the richest man in the town at that time.",
+   "options": [
+    "to be",
+    "being",
+    "that he was",
+    "to been"
+   ],
+   "answer": 0,
+   "why": "Казали тоді, і стан стосувався того самого часу — звичайний інфінітив: *was said to be*. *being* після *was said* не вживають; *He was said that…* — помилка (з *that* підметом має бути *it*); *to been* — неіснуюча форма."
+  },
+  {
+   "id": "passive-reporting-have-something-done-37",
+   "type": "order",
+   "words": [
+    "He",
+    "had",
+    "his",
+    "phone",
+    "stolen",
+    "on",
+    "holiday"
+   ],
+   "answer": [
+    "He had his phone stolen on holiday"
+   ],
+   "why": "*have something done* описує й неприємну подію: *had his phone stolen* — у нього вкрали телефон.",
+   "hint": "У відпустці в нього вкрали телефон."
   }
  ]
 }

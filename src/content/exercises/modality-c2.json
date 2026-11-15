@@ -225,6 +225,168 @@
     "You might have been seriously hurt"
    ],
    "why": "Могло статися, але не сталося — *might have been*."
+  },
+  {
+   "id": "modality-c2-19",
+   "type": "choice",
+   "q": "As you ___ from the report, sales fell sharply last quarter.",
+   "options": [
+    "would to see",
+    "will have see",
+    "will have seen",
+    "shall seen"
+   ],
+   "answer": 2,
+   "why": "*will have* + третя форма — спокійне припущення про те, що вже сталося: «як ви, напевно, бачили». Після *have* потрібна третя форма *seen*."
+  },
+  {
+   "id": "modality-c2-20",
+   "type": "choice",
+   "q": "The prime minister ___ the conference, but his flight was cancelled.",
+   "options": [
+    "was to open",
+    "must have opened",
+    "had to open",
+    "was to have opened"
+   ],
+   "answer": 3,
+   "why": "*was to have* + третя форма — офіційний план, що не здійснився. *was to open* не каже, чи відбулося; *had to open* — мусив і відкрив; *must have opened* — висновок, що відкрив, а це суперечить другій частині."
+  },
+  {
+   "id": "modality-c2-21",
+   "type": "choice",
+   "q": "You ___ at least offer to pay for the damage! (обурення тим, що відбувається зараз)",
+   "options": [
+    "might",
+    "might have",
+    "may",
+    "must have"
+   ],
+   "answer": 0,
+   "why": "Докір про теперішнє — *might* (або *could*) без *have*: *You might at least offer…* *might have* потребує третьої форми й стосується минулого; *may* докору не виражає."
+  },
+  {
+   "id": "modality-c2-22",
+   "type": "choice",
+   "q": "The contract states that the supplier ___ deliver the goods within thirty days.",
+   "options": [
+    "will have",
+    "shall",
+    "would",
+    "might"
+   ],
+   "answer": 1,
+   "why": "У договорах і правилах обов'язок передає *shall*: *the supplier shall deliver*. *will have* потребує третьої форми; *would* і *might* не зобов'язують."
+  },
+  {
+   "id": "modality-c2-23",
+   "type": "choice",
+   "q": "«When did they move here?» — «That ___ in 2005 or so, I suppose.»",
+   "options": [
+    "will be",
+    "must be",
+    "would have been",
+    "should be"
+   ],
+   "answer": 2,
+   "why": "Обережне припущення про давній час — *would have been*: «це було, мабуть, десь у 2005-му». *will be / must be / should be* стосуються теперішнього чи майбутнього."
+  },
+  {
+   "id": "modality-c2-24",
+   "type": "choice",
+   "q": "He is supposed ___ three languages by the age of ten. (кажуть про минуле)",
+   "options": [
+    "to learn",
+    "learning",
+    "having learned",
+    "to have learned"
+   ],
+   "answer": 3,
+   "why": "Чутки про минуле — перфектний інфінітив: *He is supposed to have learned three languages.* Простий інфінітив означав би «він має вивчити» (обов'язок)."
+  },
+  {
+   "id": "modality-c2-25",
+   "type": "choice",
+   "q": "«Will she apologise?» — «I ___ so! She was incredibly rude.»",
+   "options": [
+    "should think",
+    "should be thinking",
+    "shall thought",
+    "would to think"
+   ],
+   "answer": 0,
+   "why": "*I should think so!* — обурене «ще б пак!» (BrE)."
+  },
+  {
+   "id": "modality-c2-26",
+   "type": "fill",
+   "q": "How was I ___ (suppose) to know the shop had moved?",
+   "answer": [
+    "supposed"
+   ],
+   "why": "Риторичне обурення: *How was I supposed to know?* — завжди з *-d*."
+  },
+  {
+   "id": "modality-c2-27",
+   "type": "fill",
+   "q": "They will ___ (arrive) by now — their flight landed two hours ago.",
+   "answer": [
+    "have arrived"
+   ],
+   "why": "*will have* + третя форма — упевнене припущення про минуле: *They will have arrived by now.*"
+  },
+  {
+   "id": "modality-c2-28",
+   "type": "fill",
+   "q": "I would have ___ (think) that the answer was obvious.",
+   "answer": [
+    "thought"
+   ],
+   "why": "*I would have thought…* — ввічлива незгода чи подив."
+  },
+  {
+   "id": "modality-c2-29",
+   "type": "fill",
+   "q": "The ceremony was to have ___ (take) place in May, but it was postponed.",
+   "answer": [
+    "taken"
+   ],
+   "why": "*was to have* + третя форма — заплановане не відбулося: *was to have taken place*."
+  },
+  {
+   "id": "modality-c2-30",
+   "type": "order",
+   "words": [
+    "You",
+    "might",
+    "at",
+    "least",
+    "say",
+    "thank",
+    "you"
+   ],
+   "answer": [
+    "You might at least say thank you"
+   ],
+   "why": "Докір про теперішнє: *might* + початкова форма, *at least* — після модального: *You might at least say thank you.*",
+   "hint": "Міг би принаймні подякувати."
+  },
+  {
+   "id": "modality-c2-31",
+   "type": "order",
+   "words": [
+    "What",
+    "is",
+    "that",
+    "supposed",
+    "to",
+    "mean"
+   ],
+   "answer": [
+    "What is that supposed to mean"
+   ],
+   "why": "Риторичне питання: *What is that supposed to mean?*",
+   "hint": "І що це має означати?"
   }
  ]
 }

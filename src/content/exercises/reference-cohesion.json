@@ -128,7 +128,7 @@
     "The lastly"
    ],
    "answer": 0,
-   "why": "Із трьох — *The last* (або назвати). *The latter* — лише з двох; *The later* — «пізніший»; *The lastly* — неграматично."
+   "why": "Названо трьох, тому останню позначає *The last*. *The latter* — лише другий із двох; *The later* — «пізніший» у часі; *The lastly* — неграматично: *lastly* — прислівник «насамкінець»."
   },
   {
    "id": "reference-cohesion-11",
@@ -163,7 +163,7 @@
    "answer": [
     "that"
    ],
-   "why": "*that of* — без повтору *population*."
+   "why": "*that of* замінює *the population of*: порівнюємо населення з населенням, а не з містом. *population* — однина, тому *that*, а не *those*."
   },
   {
    "id": "reference-cohesion-14",
@@ -171,10 +171,9 @@
    "q": "___ who want to join the club should sign up by Friday.",
    "answer": [
     "Those",
-    "People",
-    "Anyone"
+    "People"
    ],
-   "why": "«Ті, хто» — *Those who* (також *People / Anyone who*)."
+   "why": "«Ті, хто» — *Those who* + дієслово в множині (*want*). Підходить і *People who*. *Anyone who* вимагало б однини: *Anyone who wants…*"
   },
   {
    "id": "reference-cohesion-15",
@@ -183,16 +182,18 @@
    "answer": [
     "so"
    ],
-   "why": "*do so* замінює дію."
+   "why": "*do so* замінює дію разом із додатками (*leave*): *he did so immediately*. У розмові сказали б *he did it* або просто *he did*.",
+   "hint": "(формальна заміна дії, не it)"
   },
   {
    "id": "reference-cohesion-16",
    "type": "fill",
-   "q": "Will it rain tomorrow? I hope ___.",
+   "q": "Will it rain during our picnic tomorrow? I hope ___.",
    "answer": [
     "not"
    ],
-   "why": "*I hope not* — сподіваюся, що ні."
+   "why": "Заперечна відповідь-думка після *hope* — *I hope not*. *I hope no* і *I don't hope so* — помилки.",
+   "hint": "(сподіваюся, що ні)"
   },
   {
    "id": "reference-cohesion-17",
@@ -212,9 +213,10 @@
     "south"
    ],
    "answer": [
-    "The salaries in the north are lower than those in the south"
+    "The salaries in the north are lower than those in the south",
+    "The salaries in the south are lower than those in the north"
    ],
-   "why": "*those* замінює *salaries* (множина)."
+   "why": "*those* замінює *the salaries* (множина): порівнюємо зарплати із зарплатами. *than in the south* без *those* у формальному письмі вважають неточним."
   },
   {
    "id": "reference-cohesion-18",
@@ -232,6 +234,193 @@
     "Such decisions should not be taken lightly"
    ],
    "why": "*Such* + іменник у множині — «такі рішення»."
+  },
+  {
+   "id": "reference-cohesion-19",
+   "type": "choice",
+   "q": "Olha and Petro scored 92 and 78, ___.",
+   "options": [
+    "accordingly",
+    "each other",
+    "respectively",
+    "relatively"
+   ],
+   "answer": 2,
+   "why": "*respectively* поєднує два списки в тому самому порядку: Ольга — 92, Петро — 78. *accordingly* — «тому, згідно з цим»; *each other* — «одне одного»; *relatively* — «відносно»."
+  },
+  {
+   "id": "reference-cohesion-20",
+   "type": "choice",
+   "q": "Teachers learn a great deal from their students, and ___.",
+   "options": [
+    "on the contrary",
+    "vice versa",
+    "in reverse order",
+    "oppositely"
+   ],
+   "answer": 1,
+   "why": "«І навпаки» (учні — від учителів) — *and vice versa*. *on the contrary* заперечує попереднє твердження; *in reverse order* — «у зворотному порядку» (про послідовність); *oppositely* так не вживають."
+  },
+  {
+   "id": "reference-cohesion-21",
+   "type": "choice",
+   "q": "He is not a doctor ___, but he has had some medical training.",
+   "options": [
+    "such as",
+    "so as",
+    "such that",
+    "as such"
+   ],
+   "answer": 3,
+   "why": "*as such* — «як такий, у точному значенні слова». *such as* — «такий як, наприклад» і вимагає прикладу після себе; *so as* вводить мету (*so as to*); *such that* — наслідок."
+  },
+  {
+   "id": "reference-cohesion-22",
+   "type": "choice",
+   "q": "This printer is much faster than ___ we had before.",
+   "options": [
+    "it",
+    "the one",
+    "the ones",
+    "that of"
+   ],
+   "answer": 1,
+   "why": "*the one* + означення замінює конкретний лічильний іменник в однині (*the printer we had before*). *it* не приймає означального речення; *the ones* — множина; після *that of* потрібен іменник, а не речення."
+  },
+  {
+   "id": "reference-cohesion-23",
+   "type": "choice",
+   "q": "The figures for 2024 are higher than ___ recorded in 2020.",
+   "options": [
+    "them",
+    "that",
+    "those",
+    "the one"
+   ],
+   "answer": 2,
+   "why": "*figures* — множина, тому *those recorded* (= *the figures recorded*). *them* не приймає означення; *that* і *the one* — однина."
+  },
+  {
+   "id": "reference-cohesion-24",
+   "type": "choice",
+   "q": "Her approach differs sharply from ___ her predecessor.",
+   "options": [
+    "those of",
+    "this of",
+    "the one",
+    "that of"
+   ],
+   "answer": 3,
+   "why": "*approach* — однина: *that of her predecessor* (= *the approach of her predecessor*). *those of* — для множини; *this of* не існує; після *the one* потрібне означення, а не іменник."
+  },
+  {
+   "id": "reference-cohesion-25",
+   "type": "fill",
+   "q": "Kyiv and Lviv are both worth visiting: the former for its scale, the ___ for its atmosphere.",
+   "answer": [
+    "latter"
+   ],
+   "why": "Другий із двох названих — *the latter* (Львів); перший — *the former* (Київ). Не *later* («пізніший») і не *last* (останній у ряду з трьох і більше)."
+  },
+  {
+   "id": "reference-cohesion-26",
+   "type": "fill",
+   "q": "Mykola and Daria earn 40,000 and 55,000 hryvnias a month ___.",
+   "answer": [
+    "respectively"
+   ],
+   "why": "*respectively* показує, що числа йдуть у тому самому порядку, що й імена: Микола — 40 000, Дарина — 55 000. *accordingly* означало б «тому».",
+   "hint": "(відповідно)"
+  },
+  {
+   "id": "reference-cohesion-27",
+   "type": "fill",
+   "q": "The results of the second trial were better than ___ of the first.",
+   "answer": [
+    "those"
+   ],
+   "why": "*results* — множина, тому *those of the first* (= *the results of the first trial*). *that of* — лише для однини й нелічильних."
+  },
+  {
+   "id": "reference-cohesion-28",
+   "type": "fill",
+   "q": "Staff are asked not to shout across the office. ___ behaviour distracts colleagues.",
+   "answer": [
+    "Such",
+    "This"
+   ],
+   "why": "*Such behaviour* — «така поведінка (як щойно описана)»; *behaviour* нелічильне, тому без *a*. Можна й *This behaviour*."
+  },
+  {
+   "id": "reference-cohesion-29",
+   "type": "fill",
+   "q": "The company is not in crisis as ___, but profits have been falling for two years.",
+   "answer": [
+    "such"
+   ],
+   "why": "*as such* — «як такий, власне»: кризи у точному значенні слова немає. *such as* означало б «наприклад» і стояло б перед прикладом."
+  },
+  {
+   "id": "reference-cohesion-30",
+   "type": "order",
+   "words": [
+    "Those",
+    "who",
+    "disagree",
+    "are",
+    "free",
+    "to",
+    "say",
+    "so"
+   ],
+   "answer": [
+    "Those who disagree are free to say so"
+   ],
+   "why": "*Those who* — «ті, хто» (дієслово в множині); *say so* — *so* замінює ціле речення («сказати, що не згодні»).",
+   "hint": "Ті, хто не згоден, можуть так і сказати."
+  },
+  {
+   "id": "reference-cohesion-31",
+   "type": "order",
+   "words": [
+    "His",
+    "view",
+    "is",
+    "closer",
+    "to",
+    "that",
+    "of",
+    "his",
+    "teacher"
+   ],
+   "answer": [
+    "His view is closer to that of his teacher"
+   ],
+   "why": "*that of his teacher* = *the view of his teacher*: порівнюємо погляд із поглядом, а не з учителем.",
+   "hint": "Його погляд ближчий до погляду його вчителя."
+  },
+  {
+   "id": "reference-cohesion-32",
+   "type": "order",
+   "words": [
+    "The",
+    "former",
+    "is",
+    "cheaper",
+    "but",
+    "the",
+    "latter",
+    "lasts",
+    "longer"
+   ],
+   "answer": [
+    "The former is cheaper but the latter lasts longer",
+    "The latter is cheaper but the former lasts longer",
+    "The former lasts longer but the latter is cheaper",
+    "The latter lasts longer but the former is cheaper"
+   ],
+   "why": "*the former* — перший із двох названих, *the latter* — другий. Обидва вживаються без іменника, з дієсловом в однині.",
+   "hint": "Перший дешевший, але другий служить довше."
   }
  ]
 }

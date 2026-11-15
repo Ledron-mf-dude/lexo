@@ -1,0 +1,214 @@
+{
+ "questions": [
+  {
+   "id": "sensible-sensitive-1",
+   "type": "choice",
+   "q": "Taking an umbrella was a ___ idea — it's pouring now.",
+   "options": [
+    "sensitive",
+    "sensational",
+    "sensible",
+    "sensory"
+   ],
+   "answer": 2,
+   "why": "Розумне, практичне рішення — *sensible*. *sensitive* означає «чутливий»."
+  },
+  {
+   "id": "sensible-sensitive-2",
+   "type": "choice",
+   "q": "This cream is good for ___ skin.",
+   "options": [
+    "sensible",
+    "sensitive",
+    "sensual",
+    "sense"
+   ],
+   "answer": 1,
+   "why": "Чутлива шкіра — *sensitive skin*. *sensible skin* — типова помилка."
+  },
+  {
+   "id": "sensible-sensitive-3",
+   "type": "choice",
+   "q": "Be careful what you say to him — he's very ___ about his weight.",
+   "options": [
+    "sensitive",
+    "sensible",
+    "senseless",
+    "sensory"
+   ],
+   "answer": 0,
+   "why": "Легко ображається на тему — *sensitive about*. *sensible* — «розсудливий»."
+  },
+  {
+   "id": "sensible-sensitive-4",
+   "type": "choice",
+   "q": "My eyes are very ___ to bright light.",
+   "options": [
+    "sensible",
+    "sensing",
+    "senseless",
+    "sensitive"
+   ],
+   "answer": 3,
+   "why": "Фізична чутливість — *sensitive to*."
+  },
+  {
+   "id": "sensible-sensitive-5",
+   "type": "choice",
+   "q": "For a long walk you need ___ shoes, not high heels.",
+   "options": [
+    "sensitive",
+    "senseless",
+    "sensible",
+    "sensual"
+   ],
+   "answer": 2,
+   "why": "Практичне, зручне взуття — *sensible shoes*."
+  },
+  {
+   "id": "sensible-sensitive-6",
+   "type": "choice",
+   "q": "Politics is a ___ topic in our family, so we avoid it at dinner.",
+   "options": [
+    "sensible",
+    "sensitive",
+    "senseless",
+    "sensory"
+   ],
+   "answer": 1,
+   "why": "Делікатна, болюча тема — *sensitive topic*."
+  },
+  {
+   "id": "sensible-sensitive-7",
+   "type": "choice",
+   "q": "It would be ___ to check the weather before we leave.",
+   "options": [
+    "sensible",
+    "sensitive",
+    "sensing",
+    "sensual"
+   ],
+   "answer": 0,
+   "why": "«Було б розумно» — *it would be sensible to do*."
+  },
+  {
+   "id": "sensible-sensitive-8",
+   "type": "choice",
+   "q": "Good teachers are ___ to their students' needs.",
+   "options": [
+    "sensible",
+    "senseless",
+    "sensational",
+    "sensitive"
+   ],
+   "answer": 3,
+   "why": "Уважні до потреб інших — *sensitive to*."
+  },
+  {
+   "id": "sensible-sensitive-9",
+   "type": "fill",
+   "q": "She's a ___ person and always thinks before she acts.",
+   "answer": [
+    "sensible",
+    "reasonable",
+    "practical"
+   ],
+   "why": "Розсудлива людина — *sensible* (також *reasonable*, *practical*).",
+   "hint": "(розсудливий)"
+  },
+  {
+   "id": "sensible-sensitive-10",
+   "type": "fill",
+   "q": "The bank keeps all ___ information on a secure server.",
+   "answer": [
+    "sensitive",
+    "confidential"
+   ],
+   "why": "Конфіденційні дані — *sensitive information* (також *confidential*).",
+   "hint": "(sens…)"
+  },
+  {
+   "id": "sensible-sensitive-11",
+   "type": "fill",
+   "q": "My teeth are ___ to cold drinks.",
+   "answer": [
+    "sensitive"
+   ],
+   "why": "Фізична чутливість — *sensitive to*.",
+   "hint": "(sens…)"
+  },
+  {
+   "id": "sensible-sensitive-12",
+   "type": "fill",
+   "q": "That was very ___ of you — you hurt her feelings.",
+   "answer": [
+    "insensitive",
+    "rude",
+    "unkind",
+    "thoughtless"
+   ],
+   "why": "Не зважати на почуття інших — *insensitive* (також *rude*, *unkind*, *thoughtless*).",
+   "hint": "(нечутливо)"
+  },
+  {
+   "id": "sensible-sensitive-13",
+   "type": "fill",
+   "q": "Don't do anything silly. Be ___.",
+   "answer": [
+    "sensible",
+    "careful",
+    "reasonable"
+   ],
+   "why": "Протилежність до *silly* — *sensible* (також *careful*, *reasonable*).",
+   "hint": "(розсудливим)"
+  },
+  {
+   "id": "sensible-sensitive-14",
+   "type": "order",
+   "words": [
+    "That",
+    "sounds",
+    "like",
+    "a",
+    "sensible",
+    "plan"
+   ],
+   "answer": [
+    "That sounds like a sensible plan"
+   ],
+   "why": "*sensible plan* — розумний план."
+  },
+  {
+   "id": "sensible-sensitive-15",
+   "type": "order",
+   "words": [
+    "My",
+    "little",
+    "sister",
+    "is",
+    "very",
+    "sensitive"
+   ],
+   "answer": [
+    "My little sister is very sensitive"
+   ],
+   "why": "*sensitive* — вразлива, легко ображається."
+  },
+  {
+   "id": "sensible-sensitive-16",
+   "type": "order",
+   "words": [
+    "Some",
+    "plants",
+    "are",
+    "sensitive",
+    "to",
+    "frost"
+   ],
+   "answer": [
+    "Some plants are sensitive to frost"
+   ],
+   "why": "Чутливі до морозу — *sensitive to*."
+  }
+ ]
+}

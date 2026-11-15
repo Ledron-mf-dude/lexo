@@ -129,12 +129,12 @@
   {
    "id": "double-subjects-11",
    "type": "fill",
-   "q": "My parents ___ (live) in the same house for forty years.",
+   "q": "My parents ___ (live) in the same house since 1985.",
    "answer": [
     "have lived",
     "have been living"
    ],
-   "why": "Підмет *My parents*, одразу дієслово: *have lived* (або *have been living*), без *they*."
+   "why": "Підмет *My parents*, одразу дієслово, без *they*. Із *since 1985* — *have lived* (або *have been living*)."
   },
   {
    "id": "double-subjects-12",
@@ -153,6 +153,101 @@
     "The book you gave me was really interesting"
    ],
    "why": "*the book you gave me* — без зайвого *it*, а далі одразу *was*, без *it was*."
+  },
+  {
+   "id": "double-subjects-13",
+   "type": "choice",
+   "q": "What you really need ___ a good night's sleep.",
+   "options": [
+    "it is",
+    "is",
+    "there is",
+    "is it"
+   ],
+   "answer": 1,
+   "why": "Підмет — уся частина *What you really need*, після неї одразу дієслово *is*. *it is* повторює підмет; *there is* — інша конструкція; *is it* — питальний порядок."
+  },
+  {
+   "id": "double-subjects-14",
+   "type": "choice",
+   "q": "___ three new cafés in our street now.",
+   "options": [
+    "They are",
+    "Are",
+    "There are",
+    "It is"
+   ],
+   "answer": 2,
+   "why": "Про наявність чогось — формальний підмет *There*: *There are three new cafés*. Це не повтор, без нього речення неповне (*Are…* — без підмета). *They are* потребує вже названих «вони»; *It is* не узгоджується з множиною."
+  },
+  {
+   "id": "double-subjects-15",
+   "type": "choice",
+   "q": "Is that the colleague ___?",
+   "options": [
+    "you told me about him",
+    "who you told me about him",
+    "about that you told me",
+    "you told me about"
+   ],
+   "answer": 3,
+   "why": "Означальне речення вже стосується *the colleague*, тому *him* після *about* зайве: *the colleague you told me about*. Після прийменника *that* не вживають (*about that you told*)."
+  },
+  {
+   "id": "double-subjects-16",
+   "type": "fill",
+   "q": "The woman who lives next door ___ (be) a pilot.",
+   "answer": [
+    "is"
+   ],
+   "why": "Довгий підмет *The woman who lives next door*, далі одразу дієслово *is*, без *she*."
+  },
+  {
+   "id": "double-subjects-17",
+   "type": "fill",
+   "q": "___ is no milk left in the fridge.",
+   "answer": [
+    "There"
+   ],
+   "why": "Про наявність — формальний підмет *There is…*; це обов'язкова частина речення, а не повтор підмета."
+  },
+  {
+   "id": "double-subjects-18",
+   "type": "order",
+   "words": [
+    "The",
+    "film",
+    "we",
+    "watched",
+    "last",
+    "night",
+    "was",
+    "too",
+    "long"
+   ],
+   "answer": [
+    "The film we watched last night was too long"
+   ],
+   "why": "*the film we watched* — без зайвого *it*, а після довгого підмета одразу *was*."
+  },
+  {
+   "id": "double-subjects-19",
+   "type": "order",
+   "words": [
+    "The",
+    "people",
+    "who",
+    "live",
+    "next",
+    "door",
+    "are",
+    "moving",
+    "out"
+   ],
+   "answer": [
+    "The people who live next door are moving out"
+   ],
+   "why": "*who* — підмет означального речення (без *they*), а після всього підмета одразу *are*."
   }
  ]
 }

@@ -18,12 +18,12 @@
    "type": "choice",
    "q": "I got a letter. 'got' means:",
    "options": [
-    "received",
     "became",
+    "received",
     "arrived",
     "understood"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*get a letter* — отримати лист. *became* — коли після *get* іде прикметник (*got tired*); *arrived* — з місцем (*got home*); *understood* — у *get the joke*."
   },
   {
@@ -31,12 +31,12 @@
    "type": "choice",
    "q": "When did you ___ home?",
    "options": [
-    "get",
-    "arrive to",
     "reach to",
+    "arrive to",
+    "get",
     "go to"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*get home* — дістатися додому, без *to* перед *home*. *arrive to* — помилка."
   },
   {
@@ -44,12 +44,12 @@
    "type": "choice",
    "q": "I don't ___ it. (I don't understand)",
    "options": [
-    "get",
+    "do",
     "make",
     "have",
-    "do"
+    "get"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*I don't get it* — розмовне «не розумію»."
   },
   {
@@ -70,12 +70,12 @@
    "type": "choice",
    "q": "He ___ fired last week. (informal passive)",
    "options": [
-    "got",
     "has got",
+    "got",
     "is got",
     "gets"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*get* + третя форма — розмовний пасив: *He got fired.* *has got fired last week* — Present Perfect із *last week*; *is got* — неграматично; *gets* — теперішній час."
   },
   {
@@ -83,12 +83,12 @@
    "type": "choice",
    "q": "get up means:",
    "options": [
-    "leave bed",
-    "arrive",
     "understand",
+    "arrive",
+    "leave bed",
     "recover"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*get up* — вставати з ліжка. «Прибути» — *get to / arrive*; «зрозуміти» — *get it*; «одужати» — *get better / get over*."
   },
   {
@@ -96,12 +96,12 @@
    "type": "choice",
    "q": "get over means:",
    "options": [
-    "recover from",
+    "wake",
     "cross",
     "understand",
-    "wake"
+    "recover from"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*get over* — оговтатися, одужати. «Перетнути» — *cross*; «зрозуміти» — *get it*; «прокинутися» — *wake up*."
   },
   {
@@ -143,7 +143,7 @@
    "answer": [
     "married"
    ],
-   "why": "*get married* — одружитися."
+   "why": "*Get married* — одружитися (подія). *Be married* — бути одруженим (стан)."
   },
   {
    "id": "verb-get-13",
@@ -161,19 +161,19 @@
    "answer": [
     "over"
    ],
-   "why": "*get over the flu* — одужати від грипу."
+   "why": "*Get over* + хвороба чи неприємність — оговтатися, одужати: *get over the flu*."
   },
   {
    "id": "verb-get-15",
    "type": "choice",
    "q": "Can you ___ some bread on your way home?",
    "options": [
-    "get",
     "take",
+    "get",
     "make",
     "do"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*get* = купити / взяти: *get some bread*. *take* — «взяти з собою», а не купити; *make bread* — спекти хліб; *do bread* — неграматично."
   },
   {
@@ -181,12 +181,12 @@
    "type": "choice",
    "q": "I didn't ___ the joke.",
    "options": [
-    "get",
-    "take",
     "make",
+    "take",
+    "get",
     "have"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "*get the joke* — зрозуміти жарт. *take the joke* — «сприйняти жарт» (не образитися); *make a joke* — пожартувати; *have the joke* так не кажуть."
   },
   {
@@ -194,12 +194,12 @@
    "type": "choice",
    "q": "We ___ lost in the old town.",
    "options": [
-    "got",
+    "made",
     "became to",
     "went to",
-    "made"
+    "got"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "*get lost* — заблукати. *became to lost* і *went to lost* — неграматично; *made lost* так не кажуть."
   },
   {
@@ -244,7 +244,7 @@
    "answer": [
     "What time did you get home"
    ],
-   "why": "*get home* — без *to*.",
+   "why": "Перед *home* прийменника немає: *get home* — дістатися додому. З іншими місцями — *get to*: *get to work*.",
    "hint": "О котрій ти дістався додому?"
   },
   {
@@ -261,7 +261,7 @@
    "answer": [
     "I got a message from her"
    ],
-   "why": "*get a message* — отримати.",
+   "why": "*Get a message* — отримати повідомлення; *get* тут = *receive*, але розмовніше.",
    "hint": "Я отримав від неї повідомлення."
   },
   {
@@ -275,7 +275,7 @@
     "to dress"
    ],
    "answer": 1,
-   "why": "*get dressed* — одягнутися."
+   "why": "*Get dressed* — одягнутися (сам). *Get* + третя форма описує дію над собою: *get dressed, get washed*."
   },
   {
    "id": "verb-get-23",
@@ -283,11 +283,11 @@
    "q": "I finally got my brother ___ me his car.",
    "options": [
     "lend",
-    "to lend",
     "lending",
+    "to lend",
     "lent"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*get somebody to do something* — домогтися, щоб хтось зробив: *got my brother to lend me his car*."
   },
   {
@@ -297,7 +297,167 @@
    "answer": [
     "rid"
    ],
-   "why": "*get rid of* — позбутися."
+   "why": "*Get rid of* — позбутися: *get rid of old furniture*. Сталий вираз, *rid* не змінюється."
+  },
+  {
+   "id": "verb-get-25",
+   "type": "choice",
+   "q": "Could you ___ me a glass of water from the kitchen?",
+   "options": [
+    "take",
+    "get",
+    "make",
+    "have"
+   ],
+   "answer": 1,
+   "why": "*Get somebody something* — принести, дістати: *get me a glass of water*. *Take* — віднести від мовця, *make* — приготувати (воду не готують)."
+  },
+  {
+   "id": "verb-get-26",
+   "type": "choice",
+   "q": "My English is ___ better every month.",
+   "options": [
+    "making",
+    "doing",
+    "getting",
+    "going to"
+   ],
+   "answer": 2,
+   "why": "*Get* + порівняльний ступінь — поступова зміна: *getting better*. *Make better* потребує додатка (*make it better*)."
+  },
+  {
+   "id": "verb-get-27",
+   "type": "choice",
+   "q": "How do you ___ to the museum from here?",
+   "options": [
+    "arrive",
+    "reach",
+    "come in",
+    "get"
+   ],
+   "answer": 3,
+   "why": "*Get to* + місце — дістатися. *Arrive* вимагає *at / in*, *reach* — без *to*."
+  },
+  {
+   "id": "verb-get-28",
+   "type": "choice",
+   "q": "We should ___ the car serviced before the trip.",
+   "options": [
+    "get",
+    "make",
+    "do",
+    "let"
+   ],
+   "answer": 0,
+   "why": "*Get something done* — віддати фахівцеві: *get the car serviced*. *Make* і *let* + додаток вимагають голого інфінітива, *do* так не вживають."
+  },
+  {
+   "id": "verb-get-29",
+   "type": "choice",
+   "q": "I've finally ___ used to getting up early.",
+   "options": [
+    "done",
+    "got",
+    "had",
+    "made"
+   ],
+   "answer": 1,
+   "why": "*Get used to* + *-ing* — звикнути (процес зміни, який підкреслює *finally*). *Be used to* — бути звиклим (стан). *Had*, *made* і *done* у цьому виразі неможливі."
+  },
+  {
+   "id": "verb-get-30",
+   "type": "choice",
+   "q": "Our neighbours' dog ___ run over by a car last week.",
+   "options": [
+    "got",
+    "had",
+    "made",
+    "went"
+   ],
+   "answer": 0,
+   "why": "*Get* + третя форма — розмовний пасив про неприємну подію: *got run over*. *Was run over* — нейтральний варіант."
+  },
+  {
+   "id": "verb-get-31",
+   "type": "fill",
+   "q": "It's getting ___ — let's turn on the lights.",
+   "answer": [
+    "dark"
+   ],
+   "why": "*Get* + прикметник = «ставати»: *It's getting dark.* Прислівник *darkly* тут неможливий."
+  },
+  {
+   "id": "verb-get-32",
+   "type": "fill",
+   "q": "How are you getting ___ with your new flatmate?",
+   "answer": [
+    "on",
+    "along"
+   ],
+   "why": "*Get on / get along with* — ладнати з кимось. Обидва варіанти правильні."
+  },
+  {
+   "id": "verb-get-33",
+   "type": "fill",
+   "q": "I can't get ___ the car — the door is locked.",
+   "answer": [
+    "into",
+    "in"
+   ],
+   "why": "Сісти в авто — *get in / get into*. Про автобус чи потяг — *get on*."
+  },
+  {
+   "id": "verb-get-34",
+   "type": "fill",
+   "q": "Stop talking and get ___ with your work!",
+   "answer": [
+    "on"
+   ],
+   "why": "*Get on with* + робота — продовжувати, братися до справи."
+  },
+  {
+   "id": "verb-get-35",
+   "type": "fill",
+   "q": "The thieves got ___ with stealing the money — nobody caught them.",
+   "answer": [
+    "away"
+   ],
+   "why": "*Get away with* — уникнути покарання за щось: *got away with stealing*. Після *with* — *-ing*."
+  },
+  {
+   "id": "verb-get-36",
+   "type": "order",
+   "words": [
+    "We",
+    "got",
+    "lost",
+    "in",
+    "the",
+    "forest"
+   ],
+   "answer": [
+    "We got lost in the forest"
+   ],
+   "why": "*Get lost* — заблукати. *Get* + третя форма про зміну стану.",
+   "hint": "Ми заблукали в лісі."
+  },
+  {
+   "id": "verb-get-37",
+   "type": "order",
+   "words": [
+    "I",
+    "need",
+    "to",
+    "get",
+    "my",
+    "hair",
+    "cut"
+   ],
+   "answer": [
+    "I need to get my hair cut"
+   ],
+   "why": "*Get something done*: *get my hair cut* — підстригтися в перукаря.",
+   "hint": "Мені треба підстригтися."
   }
  ]
 }

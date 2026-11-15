@@ -1,0 +1,212 @@
+{
+ "questions": [
+  {
+   "id": "rob-steal-1",
+   "type": "choice",
+   "q": "Someone ___ my bike while I was in the shop.",
+   "options": [
+    "robbed",
+    "stole",
+    "burgled",
+    "stealed"
+   ],
+   "answer": 1,
+   "why": "Після дієслова річ (*my bike*) — *steal*, минулий час *stole*. *rob* вимагає людини чи місця; *stealed* не існує."
+  },
+  {
+   "id": "rob-steal-2",
+   "type": "choice",
+   "q": "Two men in masks ___ the bank yesterday.",
+   "options": [
+    "robbed",
+    "stole",
+    "stolen",
+    "thieved"
+   ],
+   "answer": 0,
+   "why": "Пограбували установу — *rob a bank*. *stole the bank* — помилка: вкрали не банк, а гроші."
+  },
+  {
+   "id": "rob-steal-3",
+   "type": "choice",
+   "q": "My wallet was ___ on the bus.",
+   "options": [
+    "robbed",
+    "stole",
+    "burgled",
+    "stolen"
+   ],
+   "answer": 3,
+   "why": "Пасив про річ — *was stolen*. *robbed* можна сказати лише про людину чи місце."
+  },
+  {
+   "id": "rob-steal-4",
+   "type": "choice",
+   "q": "I was ___ on my way home from work.",
+   "options": [
+    "stolen",
+    "stole",
+    "robbed",
+    "stealing"
+   ],
+   "answer": 2,
+   "why": "Пасив про людину — *was robbed*. *I was stolen* означало б, що викрали саму людину."
+  },
+  {
+   "id": "rob-steal-5",
+   "type": "choice",
+   "q": "Our house was ___ while we were on holiday.",
+   "options": [
+    "stolen",
+    "burgled",
+    "stole",
+    "thieved"
+   ],
+   "answer": 1,
+   "why": "Обікрали будинок за відсутності господарів — *burgle* (BrE). Будинок не можна *steal*."
+  },
+  {
+   "id": "rob-steal-6",
+   "type": "choice",
+   "q": "A ___ took the phone out of my pocket in the metro.",
+   "options": [
+    "pickpocket",
+    "burglar",
+    "robber",
+    "robbery"
+   ],
+   "answer": 0,
+   "why": "Кишеньковий злодій — *pickpocket*. *burglar* лізе в будинки; *robbery* — злочин, а не людина."
+  },
+  {
+   "id": "rob-steal-7",
+   "type": "choice",
+   "q": "He was sent to prison for ___ money from his company.",
+   "options": [
+    "robbing",
+    "burgling",
+    "stolen",
+    "stealing"
+   ],
+   "answer": 3,
+   "why": "Після дієслова гроші (річ) — *steal money from*; після *for* — форма *-ing*."
+  },
+  {
+   "id": "rob-steal-8",
+   "type": "choice",
+   "q": "The police caught the ___ who had broken into the flat.",
+   "options": [
+    "pickpocket",
+    "robbery",
+    "burglar",
+    "theft"
+   ],
+   "answer": 2,
+   "why": "Той, хто вламується в житло, — *burglar*. *robbery* і *theft* — назви злочинів."
+  },
+  {
+   "id": "rob-steal-9",
+   "type": "fill",
+   "q": "Somebody has ___ my laptop!",
+   "answer": [
+    "stolen",
+    "taken"
+   ],
+   "why": "Річ — *steal*, третя форма *stolen* (також *taken*).",
+   "hint": "(steal)"
+  },
+  {
+   "id": "rob-steal-10",
+   "type": "fill",
+   "q": "The gang ___ three shops in one night.",
+   "answer": [
+    "robbed"
+   ],
+   "why": "Пограбувати магазини — *rob*, минулий час *robbed*.",
+   "hint": "(rob / steal)"
+  },
+  {
+   "id": "rob-steal-11",
+   "type": "fill",
+   "q": "They stole jewellery ___ the old lady.",
+   "answer": [
+    "from"
+   ],
+   "why": "У кого вкрали — *steal from somebody*."
+  },
+  {
+   "id": "rob-steal-12",
+   "type": "fill",
+   "q": "A car is ___ every two minutes in this city.",
+   "answer": [
+    "stolen"
+   ],
+   "why": "Пасив про річ — *is stolen*.",
+   "hint": "(steal)"
+  },
+  {
+   "id": "rob-steal-13",
+   "type": "fill",
+   "q": "Bank ___ is a serious crime.",
+   "answer": [
+    "robbery"
+   ],
+   "why": "Злочин від *rob* — *robbery*.",
+   "hint": "(rob → іменник)"
+  },
+  {
+   "id": "rob-steal-14",
+   "type": "order",
+   "words": [
+    "My",
+    "car",
+    "was",
+    "stolen",
+    "last",
+    "night"
+   ],
+   "answer": [
+    "My car was stolen last night",
+    "Last night my car was stolen"
+   ],
+   "why": "Пасив про річ — *was stolen*."
+  },
+  {
+   "id": "rob-steal-15",
+   "type": "order",
+   "words": [
+    "Somebody",
+    "robbed",
+    "the",
+    "old",
+    "man",
+    "in",
+    "the",
+    "park"
+   ],
+   "answer": [
+    "Somebody robbed the old man in the park",
+    "In the park somebody robbed the old man"
+   ],
+   "why": "*rob* + людина."
+  },
+  {
+   "id": "rob-steal-16",
+   "type": "order",
+   "words": [
+    "Thieves",
+    "stole",
+    "all",
+    "the",
+    "money",
+    "from",
+    "the",
+    "safe"
+   ],
+   "answer": [
+    "Thieves stole all the money from the safe"
+   ],
+   "why": "*steal* + річ + *from*."
+  }
+ ]
+}

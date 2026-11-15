@@ -72,16 +72,16 @@
    "options": [
     "all over",
     "all above",
-    "over all of",
+    "overall",
     "above"
    ],
    "answer": 0,
-   "why": "«По всій поверхні» — *all over the floor*. *all above* і *above* — не про покриття; *over all of* — неприродний порядок."
+   "why": "«По всій поверхні» — *all over the floor*. *all above* і *above* — не про покриття; *overall* — «загалом», це не прийменник."
   },
   {
    "id": "above-over-7",
    "type": "choice",
-   "q": "Please read the instructions ___ before you start.",
+   "q": "Please send the form to the ___ address, not to the one given below.",
    "options": [
     "above",
     "over",
@@ -89,7 +89,7 @@
     "up"
    ],
    "answer": 0,
-   "why": "«Вище в тексті» — *the instructions above*. *over* у цьому значенні не вживають (*read over* — «перечитати»); *overhead* — «над головою»; *up* — «угору»."
+   "why": "«Вище в тексті» — *above*: *the above address* = *the address above*, на противагу *below*. *over* у цьому значенні не вживають; *overhead* — «над головою»; *up* — «угору»."
   },
   {
    "id": "above-over-8",
@@ -112,16 +112,17 @@
     "Over",
     "More than"
    ],
-   "why": "«Понад» із кількістю людей — *Over 2,000 people*; так само *More than 2,000 people*. *Above* з кількістю людей звучить неприродно."
+   "why": "«Понад» із кількістю людей — *Over 2,000 people*; так само *More than 2,000 people*. *Above* з кількістю людей звучить неприродно.",
+   "hint": "(понад)"
   },
   {
    "id": "above-over-10",
    "type": "fill",
-   "q": "She held the umbrella ___ both of us so we wouldn't get wet.",
+   "q": "She pulled the blanket ___ her head and went back to sleep.",
    "answer": [
     "over"
    ],
-   "why": "Накривати, захищати — *over*: парасолька накриває обох."
+   "why": "Накривати — *over*: ковдра вкриває голову. *above* означало б, що ковдра висить вище й не торкається."
   },
   {
    "id": "above-over-11",
@@ -147,9 +148,105 @@
     "town"
    ],
    "answer": [
-    "We walked over the bridge into the old town"
+    "We walked over the bridge into the old town",
+    "We walked into the old town over the bridge"
    ],
    "why": "Міст ми перетинаємо — *walk over the bridge*."
+  },
+  {
+   "id": "above-over-13",
+   "type": "choice",
+   "q": "Let's talk about your idea ___ a cup of coffee tomorrow.",
+   "options": [
+    "above",
+    "over",
+    "across",
+    "upon"
+   ],
+   "answer": 1,
+   "why": "«За кавою, під час» — *over a cup of coffee*, як *over dinner*. *above* — лише про рівень чи положення; *across* — «через, навпроти»; *upon* тут не має значення «під час»."
+  },
+  {
+   "id": "above-over-14",
+   "type": "choice",
+   "q": "I'd rather not discuss my salary ___ the phone — let's meet in person.",
+   "options": [
+    "above",
+    "across",
+    "over",
+    "upon"
+   ],
+   "answer": 2,
+   "why": "Засіб зв'язку — *over the phone* (також *on the phone*, якого тут немає). *above the phone* означало б «вище від телефона»; *across* і *upon* з *the phone* так не вживають."
+  },
+  {
+   "id": "above-over-15",
+   "type": "choice",
+   "q": "The meeting should be ___ by five, so I can pick you up after it.",
+   "options": [
+    "above",
+    "across",
+    "overhead",
+    "over"
+   ],
+   "answer": 3,
+   "why": "«Закінчитися» — *be over*. *above* не має значення завершення; *across* — «через»; *overhead* — «над головою»."
+  },
+  {
+   "id": "above-over-16",
+   "type": "fill",
+   "q": "Our office is on the second floor, directly ___ a pharmacy.",
+   "answer": [
+    "above",
+    "over"
+   ],
+   "why": "Просто «над», без руху й покриття — підходять обидва: *directly above a pharmacy* або *directly over a pharmacy*."
+  },
+  {
+   "id": "above-over-17",
+   "type": "fill",
+   "q": "It was an unusually hot July: temperatures stayed well ___ average.",
+   "answer": [
+    "above"
+   ],
+   "why": "Рівень на шкалі відносно середнього — *above average*, без артикля. Спекотний місяць — отже, вище, а не *below*; *over average* не кажуть."
+  },
+  {
+   "id": "above-over-18",
+   "type": "order",
+   "words": [
+    "There",
+    "were",
+    "clothes",
+    "all",
+    "over",
+    "the",
+    "bedroom",
+    "floor"
+   ],
+   "answer": [
+    "There were clothes all over the bedroom floor"
+   ],
+   "why": "«По всій підлозі» — *all over the floor*: *all* стоїть перед *over*."
+  },
+  {
+   "id": "above-over-19",
+   "type": "order",
+   "words": [
+    "She",
+    "has",
+    "lived",
+    "here",
+    "for",
+    "over",
+    "twenty",
+    "years"
+   ],
+   "answer": [
+    "She has lived here for over twenty years",
+    "For over twenty years she has lived here"
+   ],
+   "why": "«Понад» із кількістю — *over twenty years*; *over* стоїть перед числом, після *for*."
   }
  ]
 }

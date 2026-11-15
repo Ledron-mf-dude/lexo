@@ -12,6 +12,7 @@ tags: [on the other hand, on the contrary, in contrast, by contrast, on the one 
 
 - *The flat is small. **On the other hand**, it's very cheap.* — і мала, і дешева — обидва факти правдиві.
 - Часто в парі: ***On the one hand**, I'd love to travel. **On the other hand**, I can't afford it.*
+- Прийменник завжди **on** і завжди з **the**: не *in the other hand*, не *on other hand*.
 
 ## On the contrary: заперечуємо
 
@@ -41,3 +42,6 @@ tags: [on the other hand, on the contrary, in contrast, by contrast, on the one 
 - ✗ *The job is stressful. On the contrary, the salary is very good.* → ✓ *The job is stressful. **On the other hand**, the salary is very good.*
 - ✗ *It wasn't expensive at all. On the other hand, it was really cheap.* → ✓ *It wasn't expensive at all. **On the contrary**, it was really cheap.*
 - ✗ *I'm not angry with you. On the other hand, I'm very grateful.* → ✓ *I'm not angry with you. **On the contrary**, I'm very grateful.*
+- ✗ *The flat is tiny. In the other hand, it's close to the centre.* → ✓ *The flat is tiny. **On the other hand**, it's close to the centre.*
+- ✗ *On the one hand, the course is useful. On the contrary, it's very expensive.* → ✓ *On the one hand, the course is useful. **On the other hand**, it's very expensive.*
+- ✗ *Tokyo is huge and crowded. On the contrary, my home town is small and quiet.* → ✓ *Tokyo is huge and crowded. **In contrast**, my home town is small and quiet.* / *Tokyo is huge and crowded. **By contrast**, my home town is small and quiet.*

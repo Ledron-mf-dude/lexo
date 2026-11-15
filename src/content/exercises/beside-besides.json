@@ -1,0 +1,210 @@
+{
+ "questions": [
+  {
+   "id": "beside-besides-1",
+   "type": "choice",
+   "q": "She sat down ___ her grandmother and took her hand.",
+   "options": [
+    "besides",
+    "except",
+    "beside",
+    "among"
+   ],
+   "answer": 2,
+   "why": "Місце «поруч» — *beside* (= *next to*). *besides* — «крім, на додачу»; *among* — серед багатьох."
+  },
+  {
+   "id": "beside-besides-2",
+   "type": "choice",
+   "q": "___ football, he also plays tennis and basketball.",
+   "options": [
+    "Beside",
+    "Besides",
+    "Except",
+    "Next to"
+   ],
+   "answer": 1,
+   "why": "Додаємо до футболу ще два види спорту (*also*) — *besides*. *Except* віднімало б: «усе, крім футболу»; *beside* — лише про місце."
+  },
+  {
+   "id": "beside-besides-3",
+   "type": "choice",
+   "q": "I'm too tired to go out. ___, I have no money.",
+   "options": [
+    "Besides",
+    "Beside",
+    "Except",
+    "Next"
+   ],
+   "answer": 0,
+   "why": "Ще один аргумент, «до того ж» — прислівник *Besides* з комою. *Beside* без додатка не вживають."
+  },
+  {
+   "id": "beside-besides-4",
+   "type": "choice",
+   "q": "There's a small table ___ the bed.",
+   "options": [
+    "besides",
+    "between",
+    "among",
+    "beside"
+   ],
+   "answer": 3,
+   "why": "Місце поруч з одним предметом — *beside*. *between* потребує двох предметів, *among* — багатьох."
+  },
+  {
+   "id": "beside-besides-5",
+   "type": "choice",
+   "q": "What languages do you know ___ English?",
+   "options": [
+    "beside",
+    "next to",
+    "besides",
+    "among"
+   ],
+   "answer": 2,
+   "why": "«Крім англійської» у значенні «на додачу» — *besides*. *beside* і *next to* — про місце."
+  },
+  {
+   "id": "beside-besides-6",
+   "type": "choice",
+   "q": "Whether he's rich or not is ___ the point.",
+   "options": [
+    "besides",
+    "beside",
+    "except",
+    "out"
+   ],
+   "answer": 1,
+   "why": "Сталий вираз *beside the point* — «не стосується справи», без *-s*."
+  },
+  {
+   "id": "beside-besides-7",
+   "type": "choice",
+   "q": "She was ___ herself with joy when she heard the news.",
+   "options": [
+    "beside",
+    "besides",
+    "out",
+    "except"
+   ],
+   "answer": 0,
+   "why": "Сталий вираз *beside yourself with joy* — «не тямити себе від радості», без *-s*."
+  },
+  {
+   "id": "beside-besides-8",
+   "type": "choice",
+   "q": "Everyone came to the lesson ___ Ivan — he was ill.",
+   "options": [
+    "besides",
+    "beside",
+    "next to",
+    "except"
+   ],
+   "answer": 3,
+   "why": "Іван не прийшов, це виняток — *except*. *besides Ivan* означало б, що Іван теж прийшов."
+  },
+  {
+   "id": "beside-besides-9",
+   "type": "fill",
+   "q": "Come and stand ___ me for the photo.",
+   "answer": [
+    "beside"
+   ],
+   "why": "«Поруч зі мною» — *beside me*, без *-s*.",
+   "hint": "(beside / besides)"
+  },
+  {
+   "id": "beside-besides-10",
+   "type": "fill",
+   "q": "___ being a great cook, she is also a talented painter.",
+   "answer": [
+    "Besides"
+   ],
+   "why": "«На додачу до того, що…» — *besides* + *-ing*.",
+   "hint": "(beside / besides)"
+  },
+  {
+   "id": "beside-besides-11",
+   "type": "fill",
+   "q": "It's too late to call her. ___, she's probably asleep.",
+   "answer": [
+    "Besides",
+    "Anyway"
+   ],
+   "why": "Додатковий аргумент на початку речення — *Besides,* (також *Anyway,*).",
+   "hint": "(до того ж)"
+  },
+  {
+   "id": "beside-besides-12",
+   "type": "fill",
+   "q": "Our house is right ___ the river, so we can hear the water.",
+   "answer": [
+    "beside"
+   ],
+   "why": "Місце — *beside the river*.",
+   "hint": "(beside / besides)"
+  },
+  {
+   "id": "beside-besides-13",
+   "type": "fill",
+   "q": "Who was at the party ___ you and Olena?",
+   "answer": [
+    "besides"
+   ],
+   "why": "«Хто ще, крім вас?» — на додачу, тому *besides*.",
+   "hint": "(beside / besides)"
+  },
+  {
+   "id": "beside-besides-14",
+   "type": "order",
+   "words": [
+    "He",
+    "parked",
+    "his",
+    "car",
+    "beside",
+    "the",
+    "bank"
+   ],
+   "answer": [
+    "He parked his car beside the bank"
+   ],
+   "why": "Місце поруч — *beside* + іменник."
+  },
+  {
+   "id": "beside-besides-15",
+   "type": "order",
+   "words": [
+    "Besides",
+    "milk",
+    "we",
+    "need",
+    "eggs",
+    "and",
+    "butter"
+   ],
+   "answer": [
+    "Besides milk we need eggs and butter",
+    "We need eggs and butter besides milk"
+   ],
+   "why": "*besides* додає: і молоко, і яйця, і масло."
+  },
+  {
+   "id": "beside-besides-16",
+   "type": "order",
+   "words": [
+    "Nobody",
+    "besides",
+    "you",
+    "knows",
+    "my",
+    "secret"
+   ],
+   "answer": [
+    "Nobody besides you knows my secret"
+   ],
+   "why": "Після *nobody* *besides* означає «крім»."
+  }
+ ]
+}

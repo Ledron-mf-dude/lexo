@@ -1,0 +1,383 @@
+{
+ "questions": [
+  {
+   "id": "suffixes-1",
+   "type": "choice",
+   "q": "Thank you for your ___. You've been very helpful.",
+   "options": [
+    "kind",
+    "kindness",
+    "kindly",
+    "kindful"
+   ],
+   "answer": 1,
+   "why": "Після *your* потрібен іменник: *kind* + *-ness* = *kindness*. *kindly* — прислівник, *kindful* не існує."
+  },
+  {
+   "id": "suffixes-2",
+   "type": "choice",
+   "q": "Be ___ with that knife!",
+   "options": [
+    "careful",
+    "carefull",
+    "carefully",
+    "careless"
+   ],
+   "answer": 0,
+   "why": "Після *be* — прикметник: *careful*, суфікс *-ful* з одним *l*. *carefully* — прислівник; *careless* суперечить змісту."
+  },
+  {
+   "id": "suffixes-3",
+   "type": "choice",
+   "q": "There is a big ___ between British and American spelling.",
+   "options": [
+    "different",
+    "differently",
+    "differ",
+    "difference"
+   ],
+   "answer": 3,
+   "why": "Після *a big* — іменник: *difference*. *different* — прикметник."
+  },
+  {
+   "id": "suffixes-4",
+   "type": "choice",
+   "q": "My grandfather spent his ___ in a small village.",
+   "options": [
+    "childness",
+    "childship",
+    "childhood",
+    "childdom"
+   ],
+   "answer": 2,
+   "why": "«Дитинство» — *child* + *-hood*. Інших форм немає."
+  },
+  {
+   "id": "suffixes-5",
+   "type": "choice",
+   "q": "The ___ asked the candidate about her experience.",
+   "options": [
+    "interviewee",
+    "interviewer",
+    "interviewing",
+    "interviewal"
+   ],
+   "answer": 1,
+   "why": "Той, хто ставить запитання, — *interviewer* (-er = виконавець). *interviewee* — той, кому їх ставлять."
+  },
+  {
+   "id": "suffixes-6",
+   "type": "choice",
+   "q": "This is a very ___ car. It uses little petrol.",
+   "options": [
+    "economical",
+    "economic",
+    "economy",
+    "economist"
+   ],
+   "answer": 0,
+   "why": "«Ощадний» — *economical*. *economic* — «економічний» (*economic crisis*)."
+  },
+  {
+   "id": "suffixes-7",
+   "type": "choice",
+   "q": "The government wants to ___ the old laws.",
+   "options": [
+    "modern",
+    "modernity",
+    "modernly",
+    "modernise"
+   ],
+   "answer": 3,
+   "why": "Після *to* — дієслово: *modern* + *-ise* = *modernise* (AmE *modernize*)."
+  },
+  {
+   "id": "suffixes-8",
+   "type": "choice",
+   "q": "She sings ___.",
+   "options": [
+    "beautiful",
+    "beautifuly",
+    "beautifully",
+    "beauty"
+   ],
+   "answer": 2,
+   "why": "Біля дієслова — прислівник: *beautiful* + *-ly* = *beautifully*, з двома *l*."
+  },
+  {
+   "id": "suffixes-9",
+   "type": "choice",
+   "q": "He smiled at me in a ___ way.",
+   "options": [
+    "friend",
+    "friendly",
+    "friendlily",
+    "friendship"
+   ],
+   "answer": 1,
+   "why": "*friendly* — прикметник, тому *in a friendly way*. *friendlily* не вживають."
+  },
+  {
+   "id": "suffixes-10",
+   "type": "choice",
+   "q": "Can you ___ what you mean? I don't understand.",
+   "options": [
+    "clarify",
+    "clear",
+    "clarity",
+    "clearness"
+   ],
+   "answer": 0,
+   "why": "Після *can you* — дієслово: *clarify* (-ify). *clarity* — іменник."
+  },
+  {
+   "id": "suffixes-11",
+   "type": "choice",
+   "q": "He's very ___. He wants to be the boss one day.",
+   "options": [
+    "ambition",
+    "ambitiously",
+    "ambitionful",
+    "ambitious"
+   ],
+   "answer": 3,
+   "why": "Після *very* — прикметник: *ambitious* (-ous)."
+  },
+  {
+   "id": "suffixes-12",
+   "type": "choice",
+   "q": "Which word is spelled correctly?",
+   "options": [
+    "arguement",
+    "argumment",
+    "argument",
+    "arguemant"
+   ],
+   "answer": 2,
+   "why": "*argue* втрачає *-e*: *argument* — виняток із правила про *-e* перед приголосною."
+  },
+  {
+   "id": "suffixes-13",
+   "type": "choice",
+   "q": "It was a ___ day: the first woman became president.",
+   "options": [
+    "historical",
+    "historic",
+    "history",
+    "historian"
+   ],
+   "answer": 1,
+   "why": "*historic* — «історично важливий». *historical* — «пов'язаний з історією» (*a historical novel*)."
+  },
+  {
+   "id": "suffixes-14",
+   "type": "choice",
+   "q": "The ___ of the river is about 300 kilometres.",
+   "options": [
+    "length",
+    "long",
+    "longness",
+    "lengthen"
+   ],
+   "answer": 0,
+   "why": "Іменник від *long* — *length* (-th). *lengthen* — дієслово."
+  },
+  {
+   "id": "suffixes-15",
+   "type": "choice",
+   "q": "The museum has a large ___ of old coins.",
+   "options": [
+    "collect",
+    "collective",
+    "collector",
+    "collection"
+   ],
+   "answer": 3,
+   "why": "Після *a large* — іменник «зібрання»: *collection*. *collector* — людина."
+  },
+  {
+   "id": "suffixes-16",
+   "type": "fill",
+   "q": "She is a ___ (music) in a famous orchestra.",
+   "answer": [
+    "musician"
+   ],
+   "why": "Людина — *-ian*: *musician*."
+  },
+  {
+   "id": "suffixes-17",
+   "type": "fill",
+   "q": "After a long ___ (discuss), we made a decision.",
+   "answer": [
+    "discussion"
+   ],
+   "why": "Іменник від *discuss* — *discussion*."
+  },
+  {
+   "id": "suffixes-18",
+   "type": "fill",
+   "q": "Climbing without a rope is very ___ (danger).",
+   "answer": [
+    "dangerous"
+   ],
+   "why": "Прикметник — *-ous*: *dangerous*."
+  },
+  {
+   "id": "suffixes-19",
+   "type": "fill",
+   "q": "The ___ (employ) of this company get free lunch.",
+   "answer": [
+    "employees"
+   ],
+   "why": "Ті, кого наймають, — *employees* (множина).",
+   "hint": "(працівники)"
+  },
+  {
+   "id": "suffixes-20",
+   "type": "fill",
+   "q": "I'm not sure this plan is ___ (rely).",
+   "answer": [
+    "reliable"
+   ],
+   "why": "*rely* + *-able*: *y* стає *i* — *reliable*."
+  },
+  {
+   "id": "suffixes-21",
+   "type": "fill",
+   "q": "You can ___ (strong) your back with these exercises.",
+   "answer": [
+    "strengthen"
+   ],
+   "why": "Дієслово від *strength* — *strengthen*."
+  },
+  {
+   "id": "suffixes-22",
+   "type": "fill",
+   "q": "Do you believe in ___ (free) of speech?",
+   "answer": [
+    "freedom"
+   ],
+   "why": "Іменник від *free* — *freedom* (-dom)."
+  },
+  {
+   "id": "suffixes-23",
+   "type": "fill",
+   "q": "She ___ (easy) won the race.",
+   "answer": [
+    "easily"
+   ],
+   "why": "Прислівник від *easy*: *y* → *i* + *-ly* = *easily*."
+  },
+  {
+   "id": "suffixes-24",
+   "type": "fill",
+   "q": "Our new flat is very ___ (comfort).",
+   "answer": [
+    "comfortable"
+   ],
+   "why": "Прикметник — *-able*: *comfortable*."
+  },
+  {
+   "id": "suffixes-25",
+   "type": "order",
+   "words": [
+    "She",
+    "answered",
+    "all",
+    "the",
+    "questions",
+    "correctly"
+   ],
+   "answer": [
+    "She answered all the questions correctly",
+    "She correctly answered all the questions"
+   ],
+   "why": "*correct* + *-ly* = прислівник *correctly*.",
+   "hint": "Вона правильно відповіла на всі запитання."
+  },
+  {
+   "id": "suffixes-26",
+   "type": "order",
+   "words": [
+    "We",
+    "need",
+    "more",
+    "information",
+    "about",
+    "the",
+    "course"
+   ],
+   "answer": [
+    "We need more information about the course"
+   ],
+   "why": "*inform* + *-ation* = *information*.",
+   "hint": "Нам потрібно більше інформації про курс."
+  },
+  {
+   "id": "suffixes-27",
+   "type": "order",
+   "words": [
+    "Thank",
+    "you",
+    "for",
+    "your",
+    "kindness"
+   ],
+   "answer": [
+    "Thank you for your kindness"
+   ],
+   "why": "*kind* + *-ness* = *kindness*.",
+   "hint": "Дякую за вашу доброту."
+  },
+  {
+   "id": "suffixes-28",
+   "type": "order",
+   "words": [
+    "The",
+    "weather",
+    "was",
+    "sunny",
+    "and",
+    "warm"
+   ],
+   "answer": [
+    "The weather was sunny and warm"
+   ],
+   "why": "*sun* + *-y* з подвоєнням: *sunny*.",
+   "hint": "Погода була сонячна й тепла."
+  },
+  {
+   "id": "suffixes-29",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "a",
+    "successful",
+    "businessman"
+   ],
+   "answer": [
+    "He is a successful businessman"
+   ],
+   "why": "*success* + *-ful* = *successful*.",
+   "hint": "Він успішний бізнесмен."
+  },
+  {
+   "id": "suffixes-30",
+   "type": "order",
+   "words": [
+    "They",
+    "want",
+    "to",
+    "widen",
+    "the",
+    "road"
+   ],
+   "answer": [
+    "They want to widen the road"
+   ],
+   "why": "*wide* + *-en* = *widen*.",
+   "hint": "Вони хочуть розширити дорогу."
+  }
+ ]
+}

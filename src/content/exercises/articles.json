@@ -148,12 +148,12 @@
    "type": "choice",
    "q": "My brother plays ___ tennis.",
    "options": [
-    "(без артикля)",
+    "an",
     "the",
     "a",
-    "an"
+    "(без артикля)"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Види спорту й ігри — без артикля: *plays tennis, football, chess*. Порівняйте з інструментами: *plays the piano*."
   },
   {
@@ -174,12 +174,12 @@
    "type": "choice",
    "q": "We went to ___ Italy last summer.",
    "options": [
-    "(без артикля)",
-    "the",
     "an",
+    "the",
+    "(без артикля)",
     "a"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Більшість назв країн — без артикля: *Italy, France, Ukraine*. *The* — лише для множини та складених назв (*the USA*)."
   },
   {
@@ -187,18 +187,18 @@
    "type": "choice",
    "q": "It costs 20 pounds ___ hour.",
    "options": [
-    "an",
+    "(без артикля)",
     "a",
     "the",
-    "(без артикля)"
+    "an"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "«За годину» — *an hour*: *h* у *hour* німа, слово починається з голосного звуку, тому *an*."
   },
   {
    "id": "articles-17",
    "type": "choice",
-   "q": "My son goes to ___ school near here.",
+   "q": "My son is seven. He goes to ___ school every day.",
    "options": [
     "(без артикля)",
     "the",
@@ -206,19 +206,19 @@
     "a"
    ],
    "answer": 0,
-   "why": "*go to school* — школа як місце навчання, за призначенням — без артикля. *the school* означало б будівлю (*I went to the school to see the teacher*)."
+   "why": "*go to school* — «ходити до школи, навчатися»: місце назване за призначенням, тому без артикля. *the school* означало б будівлю (*I went to the school to meet his teacher*), а *a school* — «якусь одну зі шкіл», що не пасує до *every day* про звичайне навчання."
   },
   {
    "id": "articles-18",
    "type": "choice",
    "q": "What ___ beautiful day!",
    "options": [
-    "a",
-    "the",
     "an",
+    "the",
+    "a",
     "(без артикля)"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "В окличних реченнях: *What a* + лічильний іменник в однині: *What a beautiful day!* Із нелічильним — без *a*: *What nice weather!*"
   },
   {
@@ -364,6 +364,185 @@
    ],
    "answer": 1,
    "why": "*honest* — *h* не вимовляється, слово починається з голосного звуку, тому *an honest answer*."
+  },
+  {
+   "id": "articles-30",
+   "type": "fill",
+   "q": "There's ___ bank near the station, I think.",
+   "answer": [
+    "a"
+   ],
+   "why": "Після *there is* предмет з'являється в розмові вперше, «якийсь один», тому *a*: *There's a bank…* *bank* починається з приголосного звуку — *a*, не *an*."
+  },
+  {
+   "id": "articles-31",
+   "type": "fill",
+   "q": "Could you close ___ window, please? It's cold in here.",
+   "answer": [
+    "the"
+   ],
+   "why": "Із ситуації зрозуміло, яке саме вікно (те, що відчинене в цій кімнаті), тому *the*: *Close the window, please.*"
+  },
+  {
+   "id": "articles-32",
+   "type": "fill",
+   "q": "We waited for half ___ hour.",
+   "answer": [
+    "an"
+   ],
+   "why": "*hour* вимовляється з голосного звуку (h німа), тому *an hour*. У виразі *half an hour* артикль стоїть після *half*."
+  },
+  {
+   "id": "articles-33",
+   "type": "fill",
+   "q": "It was such ___ nice evening.",
+   "answer": [
+    "a"
+   ],
+   "why": "Після *such* перед лічильним іменником в однині потрібен *a / an*: *such a nice evening*. Артикль стоїть після *such*, перед прикметником; *nice* починається з приголосного — *a*."
+  },
+  {
+   "id": "articles-34",
+   "type": "fill",
+   "q": "My sister plays ___ violin in an orchestra.",
+   "answer": [
+    "the"
+   ],
+   "why": "Музичні інструменти після *play* — з *the*: *play the violin, play the piano*. Порівняйте: *play tennis* — спорт без артикля."
+  },
+  {
+   "id": "articles-35",
+   "type": "fill",
+   "q": "I get up at seven in ___ morning.",
+   "answer": [
+    "the"
+   ],
+   "why": "Частини доби — з *the*: *in the morning, in the afternoon, in the evening*. Виняток — *at night*."
+  },
+  {
+   "id": "articles-36",
+   "type": "fill",
+   "q": "He goes to work by ___ bus.",
+   "answer": [
+    "-",
+    "no article",
+    "(без артикля)"
+   ],
+   "why": "Спосіб пересування після *by* — без артикля: *by bus, by car, by train*. З артиклем — коли інший прийменник: *on the bus, in a car*.",
+   "hint": "Якщо артикль не потрібен, напишіть «-»"
+  },
+  {
+   "id": "articles-37",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "a",
+    "small",
+    "shop",
+    "on",
+    "the",
+    "corner"
+   ],
+   "answer": [
+    "There is a small shop on the corner"
+   ],
+   "why": "*a small shop* — згадуємо вперше, після *there is*; *the corner* — ріг вулиці, зрозумілий із ситуації.",
+   "hint": "На розі є маленький магазин."
+  },
+  {
+   "id": "articles-38",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "the",
+    "best",
+    "student",
+    "in",
+    "the",
+    "class"
+   ],
+   "answer": [
+    "She is the best student in the class"
+   ],
+   "why": "Найвищий ступінь (*best*) — завжди з *the*: *the best student*. *the class* — конкретний клас.",
+   "hint": "Вона найкраща учениця в класі."
+  },
+  {
+   "id": "articles-39",
+   "type": "order",
+   "words": [
+    "What",
+    "a",
+    "beautiful",
+    "garden",
+    "you",
+    "have"
+   ],
+   "answer": [
+    "What a beautiful garden you have"
+   ],
+   "why": "Оклик з лічильним іменником в однині: *What a* + прикметник + іменник. Артикль стоїть після *what*.",
+   "hint": "Який у вас гарний сад!"
+  },
+  {
+   "id": "articles-40",
+   "type": "order",
+   "words": [
+    "We",
+    "usually",
+    "have",
+    "dinner",
+    "at",
+    "seven"
+   ],
+   "answer": [
+    "We usually have dinner at seven",
+    "Usually we have dinner at seven"
+   ],
+   "why": "Прийоми їжі — без артикля: *have dinner, have breakfast*. *usually* стоїть перед основним дієсловом або на початку речення.",
+   "hint": "Ми зазвичай вечеряємо о сьомій."
+  },
+  {
+   "id": "articles-41",
+   "type": "choice",
+   "q": "I can't find ___ keys. I put them on the table an hour ago.",
+   "options": [
+    "a",
+    "an",
+    "(без артикля)",
+    "the"
+   ],
+   "answer": 3,
+   "why": "Ідеться про конкретні ключі, які мовець поклав на стіл, — обом зрозуміло які, тому *the keys*. *a / an* з множиною не вживають, а без артикля це були б «якісь ключі взагалі»."
+  },
+  {
+   "id": "articles-42",
+   "type": "choice",
+   "q": "___ children need a lot of sleep.",
+   "options": [
+    "The",
+    "A",
+    "An",
+    "(без артикля)"
+   ],
+   "answer": 3,
+   "why": "Узагальнення про всіх дітей — множина без артикля: *Children need a lot of sleep.* *The children* — це конкретні діти (наші, ці). *A / An* з множиною неможливі.",
+   "hint": "(діти взагалі)"
+  },
+  {
+   "id": "articles-43",
+   "type": "choice",
+   "q": "___ people enjoy listening to music.",
+   "options": [
+    "The most",
+    "Most of",
+    "The most of",
+    "Most"
+   ],
+   "answer": 3,
+   "why": "«Більшість людей» — *most people*, без *the* і без *of*. *The most* — це найвищий ступінь (*the most interesting*), а *most of* потребує далі *the / my / these*: *most of the people here*."
   }
  ]
 }

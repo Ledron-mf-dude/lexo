@@ -113,16 +113,20 @@
     "on my own",
     "by myself"
    ],
-   "why": "Сам, факт — *alone* (також *on my own*, *by myself*)."
+   "why": "Сам, без інших людей, просто факт — *alone* (також *on my own*, *by myself*). *lonely* — прикметник про почуття, після *live* не стоїть.",
+   "hint": "(сам)"
   },
   {
    "id": "alone-lonely-10",
    "type": "fill",
    "q": "Without his friends, the boy felt sad and ___.",
    "answer": [
-    "lonely"
+    "lonely",
+    "alone",
+    "lonesome"
    ],
-   "why": "Почуття — *lonely*."
+   "why": "Почуття смутку без людей поруч — *felt lonely*. Після *feel* можливе й *alone* (*felt sad and alone*), а в AmE — *lonesome*.",
+   "hint": "(самотній)"
   },
   {
    "id": "alone-lonely-11",
@@ -147,9 +151,109 @@
    ],
    "answer": [
     "I was alone but I wasn't lonely",
-    "I was alone, but I wasn't lonely"
+    "I was alone, but I wasn't lonely",
+    "I wasn't lonely but I was alone",
+    "I wasn't lonely, but I was alone"
    ],
    "why": "*alone* — факт, *lonely* — почуття."
+  },
+  {
+   "id": "alone-lonely-13",
+   "type": "choice",
+   "q": "Their cottage stands in a ___ spot at the end of a forest road.",
+   "options": [
+    "alone",
+    "lonely",
+    "alonely",
+    "by itself"
+   ],
+   "answer": 1,
+   "why": "Безлюдне, віддалене місце, перед іменником — *a lonely spot*. *alone* і *by itself* перед іменником не стоять; слова *alonely* немає."
+  },
+  {
+   "id": "alone-lonely-14",
+   "type": "choice",
+   "q": "Do you ever get ___ working from home all week, with nobody to talk to?",
+   "options": [
+    "alone",
+    "on your own",
+    "lonely",
+    "by yourself"
+   ],
+   "answer": 2,
+   "why": "*get* + прикметник про почуття: *get lonely* — «ставати самотньо». *alone*, *on your own* і *by yourself* описують факт, а не почуття, і після *get* у цьому значенні не стоять."
+  },
+  {
+   "id": "alone-lonely-15",
+   "type": "choice",
+   "q": "Did you really paint the whole flat by ___?",
+   "options": [
+    "alone",
+    "lonely",
+    "your own",
+    "yourself"
+   ],
+   "answer": 3,
+   "why": "«Сам, без допомоги» — *by yourself*. З *own* прийменник інший: *on your own*, не *by your own*; *by alone* і *by lonely* — неграматично."
+  },
+  {
+   "id": "alone-lonely-16",
+   "type": "fill",
+   "q": "I didn't go with friends this time — I went on my ___.",
+   "answer": [
+    "own"
+   ],
+   "why": "Сталий вираз *on my own* = *alone*, *by myself*."
+  },
+  {
+   "id": "alone-lonely-17",
+   "type": "fill",
+   "q": "It's a beautiful but ___ stretch of coast: you can walk for hours without meeting anyone.",
+   "answer": [
+    "lonely"
+   ],
+   "why": "Про безлюдне місце, перед іменником — *lonely*: *a lonely stretch of coast*. *alone* перед іменником не стоїть.",
+   "hint": "(alone / lonely)"
+  },
+  {
+   "id": "alone-lonely-18",
+   "type": "order",
+   "words": [
+    "She",
+    "lives",
+    "alone",
+    "but",
+    "she",
+    "never",
+    "feels",
+    "lonely"
+   ],
+   "answer": [
+    "She lives alone but she never feels lonely",
+    "She lives alone, but she never feels lonely",
+    "She never feels lonely but she lives alone",
+    "She never feels lonely, but she lives alone"
+   ],
+   "why": "*live alone* — факт (після дієслова), *feel lonely* — почуття. *live lonely* не кажуть."
+  },
+  {
+   "id": "alone-lonely-19",
+   "type": "order",
+   "words": [
+    "Please",
+    "leave",
+    "me",
+    "alone",
+    "for",
+    "a",
+    "few",
+    "minutes"
+   ],
+   "answer": [
+    "Please leave me alone for a few minutes",
+    "Leave me alone for a few minutes, please"
+   ],
+   "why": "«Дай мені спокій» — *leave me alone*: *alone* стоїть після додатка *me*."
   }
  ]
 }

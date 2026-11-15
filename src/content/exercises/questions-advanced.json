@@ -163,7 +163,7 @@
    "answer": [
     "about"
    ],
-   "why": "*be about* — прийменник у кінці питання."
+   "why": "Прийменник *about* лишається в кінці питання: *What is this article about?* — «про що ця стаття?». Без нього питання неповне."
   },
   {
    "id": "questions-advanced-14",
@@ -172,7 +172,7 @@
    "answer": [
     "come"
    ],
-   "why": "*How come* + розповідний порядок."
+   "why": "*How come* — розмовне «як так, що»; після нього прямий порядок слів без допоміжного на початку: *How come you didn’t tell me?*"
   },
   {
    "id": "questions-advanced-15",
@@ -181,7 +181,7 @@
    "answer": [
     "cares"
    ],
-   "why": "Риторичне *Who cares?* — кому яке діло."
+   "why": "*Who cares?* — риторичне питання («кому яке діло?»). *Who* тут підмет, тому дієслово в однині з *-s* і без *does*."
   },
   {
    "id": "questions-advanced-16",
@@ -190,7 +190,7 @@
    "answer": [
     "take"
    ],
-   "why": "*Why not* + початкова форма."
+   "why": "*Why not* + початкова форма без *to* — порада чи пропозиція: *Why not take a taxi?* Не *Why not to take*."
   },
   {
    "id": "questions-advanced-17",
@@ -206,7 +206,7 @@
    "answer": [
     "How come you are still awake"
    ],
-   "why": "*How come* + розповідний порядок."
+   "why": "Після *How come* — порядок розповідного речення: *you are still awake*, а не *are you*."
   },
   {
    "id": "questions-advanced-18",
@@ -223,7 +223,194 @@
    "answer": [
     "Who did you give the money to"
    ],
-   "why": "Прийменник у кінці питання: *give … to*."
+   "why": "У розмовному питанні прийменник *to* стоїть у кінці: *Who did you give the money to?* Формально — *To whom did you give the money?*"
+  },
+  {
+   "id": "questions-advanced-19",
+   "type": "choice",
+   "q": "What ___ are you doing with my laptop?",
+   "options": [
+    "ever",
+    "on earth",
+    "at all",
+    "in earth"
+   ],
+   "answer": 1,
+   "why": "*What on earth…?* — підсилення, що виражає подив чи роздратування. *ever* пишеться разом із питальним словом (*Whatever are you doing?*) і не стоїть після нього окремо."
+  },
+  {
+   "id": "questions-advanced-20",
+   "type": "choice",
+   "q": "___ strange that nobody has replied to the invitation?",
+   "options": [
+    "Is not it",
+    "Not is it",
+    "Is it not",
+    "It not is"
+   ],
+   "answer": 2,
+   "why": "Формальне заперечне питання без скорочення: *not* стоїть **після** підмета — *Is it not strange…?* Порядок *Is not it* неможливий; у розмові — *Isn’t it strange…?*"
+  },
+  {
+   "id": "questions-advanced-21",
+   "type": "choice",
+   "q": "\"We're getting married next month.\" — \"You're ___? That's wonderful news!\"",
+   "options": [
+    "what getting",
+    "getting what",
+    "getting married",
+    "get married"
+   ],
+   "answer": 2,
+   "why": "Розповідне питання: повторюємо почуте з прямим порядком слів і висхідною інтонацією — подив і радість, а не прохання пояснити. *getting what?* означало б, що ми не розчули чи не повірили, а далі мовець одразу вітає."
+  },
+  {
+   "id": "questions-advanced-22",
+   "type": "choice",
+   "q": "___ did you manage to find us in this crowd?",
+   "options": [
+    "Whatever",
+    "Whoever",
+    "How on",
+    "However"
+   ],
+   "answer": 3,
+   "why": "*However* на початку питання — підсилене *how* («і як же ти…»): подив. *How on* без *earth* — неповний вираз."
+  },
+  {
+   "id": "questions-advanced-23",
+   "type": "choice",
+   "q": "\"Don't you want any dessert?\" — \"___. I'm completely full.\"",
+   "options": [
+    "Yes, I don't",
+    "No, I do",
+    "Yes, I do",
+    "No, I don't"
+   ],
+   "answer": 3,
+   "why": "Відповідь залежить від факту: десерту не хочу — *No, I don't.* Українське «так, не хочу» англійською неможливе: *yes* завжди йде зі ствердним, *no* — із заперечним."
+  },
+  {
+   "id": "questions-advanced-24",
+   "type": "choice",
+   "q": "Who ___ knows about the surprise party? — Only Maria and me.",
+   "options": [
+    "other",
+    "more",
+    "else",
+    "another"
+   ],
+   "answer": 2,
+   "why": "*who else* — «хто ще»: *else* стоїть одразу після питального слова (*what else, where else*). *other / another* потребують іменника після себе."
+  },
+  {
+   "id": "questions-advanced-25",
+   "type": "choice",
+   "q": "Why ___ about things you can't change?",
+   "options": [
+    "to worry",
+    "worrying",
+    "worry",
+    "you worry"
+   ],
+   "answer": 2,
+   "why": "*Why* + початкова форма без *to* — риторичне «навіщо»: *Why worry?* Так само *Why bother? Why wait?*"
+  },
+  {
+   "id": "questions-advanced-26",
+   "type": "choice",
+   "q": "\"I paid €900 for this jacket.\" — \"You paid ___?\"",
+   "options": [
+    "how many",
+    "how much",
+    "what much",
+    "which"
+   ],
+   "answer": 1,
+   "why": "Перепитування: питальне слово стає на місце того, що нас вразило. Про ціну — *how much*; *how many* — про кількість предметів."
+  },
+  {
+   "id": "questions-advanced-27",
+   "type": "fill",
+   "q": "\"She's moving to Peru.\" — \"She's moving ___?\"",
+   "answer": [
+    "where"
+   ],
+   "why": "Echo question: порядок слів розповідний, а питальне слово стоїть на місці нерозчутого чи неймовірного — тут це місце, тому *where*."
+  },
+  {
+   "id": "questions-advanced-28",
+   "type": "fill",
+   "q": "What's the ___ of arguing? He never listens.",
+   "answer": [
+    "point",
+    "use"
+   ],
+   "why": "*What's the point of* + *-ing* — риторичне «який сенс…?». Синонім — *What's the use of…?*"
+  },
+  {
+   "id": "questions-advanced-29",
+   "type": "fill",
+   "q": "How ___ I know where your keys are? I've only just come in.",
+   "answer": [
+    "should",
+    "would"
+   ],
+   "why": "*How should I know?* — риторичне «звідки мені знати?»; так само вживають *How would I know?*"
+  },
+  {
+   "id": "questions-advanced-30",
+   "type": "order",
+   "words": [
+    "Why",
+    "on",
+    "earth",
+    "did",
+    "you",
+    "tell",
+    "him"
+   ],
+   "answer": [
+    "Why on earth did you tell him"
+   ],
+   "why": "*on earth* стоїть одразу після питального слова; далі звичайний питальний порядок — *did you tell*."
+  },
+  {
+   "id": "questions-advanced-31",
+   "type": "order",
+   "words": [
+    "What",
+    "is",
+    "the",
+    "weather",
+    "like",
+    "in",
+    "Lisbon",
+    "in",
+    "winter"
+   ],
+   "answer": [
+    "What is the weather like in Lisbon in winter",
+    "What is the weather in Lisbon like in winter"
+   ],
+   "why": "*What is … like?* — «який?»: *like* стоїть після підмета; відповідь описує погоду."
+  },
+  {
+   "id": "questions-advanced-32",
+   "type": "order",
+   "words": [
+    "To",
+    "whom",
+    "should",
+    "I",
+    "send",
+    "the",
+    "invoice"
+   ],
+   "answer": [
+    "To whom should I send the invoice"
+   ],
+   "why": "Формальний стиль: прийменник на початку з *whom*; у розмові — *Who should I send the invoice to?*"
   }
  ]
 }

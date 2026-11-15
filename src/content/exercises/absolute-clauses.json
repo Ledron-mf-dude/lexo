@@ -71,12 +71,12 @@
    "q": "She stood in the doorway, her eyes ___ with tears.",
    "options": [
     "filled",
-    "filling with",
+    "to fill",
     "fill",
     "were filled"
    ],
    "answer": 0,
-   "why": "Незалежний зворот у кінці — *her eyes filled with tears* (пасивне значення). *filling with with* — подвоєння; *fill* — особова форма; *were filled* — окреме речення без сполучника."
+   "why": "Незалежний зворот у кінці: власний підмет *her eyes* + V3 — *her eyes filled with tears* (пасивне значення, стан). *to fill* — мета; *fill* і *were filled* — особові форми: це вже окреме речення, яке не можна приєднати самою комою."
   },
   {
    "id": "absolute-clauses-7",
@@ -163,7 +163,7 @@
    "answer": [
     "approaching"
    ],
-   "why": "*With* + іменник + *-ing*: *approaching*."
+   "why": "*With* + іменник + *-ing*: термін наближається сам (активне значення) — *With the deadline approaching*."
   },
   {
    "id": "absolute-clauses-14",
@@ -172,7 +172,7 @@
    "answer": [
     "said"
    ],
-   "why": "*That said* — утім."
+   "why": "*That said* — сталий незалежний зворот «утім, разом з тим» (= *having said that*)."
   },
   {
    "id": "absolute-clauses-15",
@@ -181,7 +181,7 @@
    "answer": [
     "permitting"
    ],
-   "why": "*Time permitting* — якщо буде час."
+   "why": "*Time permitting* — сталий зворот «якщо буде час», за зразком *weather permitting*; особова форма *permits* потребувала б *if*."
   },
   {
    "id": "absolute-clauses-16",
@@ -207,7 +207,7 @@
     "The meeting over everyone went home",
     "The meeting over, everyone went home"
    ],
-   "why": "Незалежний зворот з власним підметом — *The meeting over*."
+   "why": "Незалежний зворот із власним підметом — *The meeting over*, без *was* і без сполучника; після нього кома."
   },
   {
    "id": "absolute-clauses-18",
@@ -226,7 +226,173 @@
     "With the exams finished we can finally relax",
     "With the exams finished, we can finally relax"
    ],
-   "why": "*With* + іменник + дієприкметник."
+   "why": "*With* + іменник + V3: іспити складено (пасивне значення) — *With the exams finished, we can finally relax.*"
+  },
+  {
+   "id": "absolute-clauses-19",
+   "type": "choice",
+   "q": "___, we started clearing up the kitchen.",
+   "options": [
+    "The guests left",
+    "The guests having left",
+    "Having the guests left",
+    "The guests have left"
+   ],
+   "answer": 1,
+   "why": "Незалежний зворот: власний підмет + *having* + V3 (дія раніше) — *The guests having left, …* *The guests left* і *The guests have left* — повні речення, які не можна приєднати самою комою; у *Having the guests left* підмет стоїть не на своєму місці."
+  },
+  {
+   "id": "absolute-clauses-20",
+   "type": "choice",
+   "q": "With ___ being on holiday, the office is very quiet.",
+   "options": [
+    "he",
+    "he's",
+    "him",
+    "himself"
+   ],
+   "answer": 2,
+   "why": "Після прийменника *with* займенник стоїть в об'єктній формі: *With him being on holiday…* *he* — форма підмета; *he's* уже містить *is*; *himself* без підмета *he* в цій частині не вживають."
+  },
+  {
+   "id": "absolute-clauses-21",
+   "type": "choice",
+   "q": "What ___ the noise and the heat, I hardly slept last night.",
+   "options": [
+    "for",
+    "with",
+    "by",
+    "of"
+   ],
+   "answer": 1,
+   "why": "Розмовний зворот *what with … and …* перелічує причини: *What with the noise and the heat, …* З *for, by, of* такого звороту немає."
+  },
+  {
+   "id": "absolute-clauses-22",
+   "type": "choice",
+   "q": "With so many emails ___, I won't be able to leave before seven.",
+   "options": [
+    "answering",
+    "answer",
+    "to answer",
+    "answered"
+   ],
+   "answer": 2,
+   "why": "*with* + іменник + *to*-інфінітив — те, що ще треба зробити: *With so many emails to answer, …* *answered* означало б, що листи вже написано, і тоді затримуватися нема чого; *answering* — ніби листи самі відповідають; *answer* без *to* тут не стоїть."
+  },
+  {
+   "id": "absolute-clauses-23",
+   "type": "choice",
+   "q": "Which sentence is correctly formed?",
+   "options": [
+    "The film was over, we went for a pizza.",
+    "The film being over, went we for a pizza.",
+    "The film over we went, for a pizza.",
+    "The film over, we went for a pizza."
+   ],
+   "answer": 3,
+   "why": "Незалежний зворот *The film over* (без особової форми) відокремлюється комою, далі — звичайний порядок слів: *The film over, we went for a pizza.* *The film was over, we went…* — два речення через кому без сполучника; *went we* — неправильний порядок; у третьому варіанті кома стоїть не там."
+  },
+  {
+   "id": "absolute-clauses-24",
+   "type": "fill",
+   "q": "The rain ___ (stop), we went on with the game.",
+   "answer": [
+    "having stopped"
+   ],
+   "why": "Власний підмет (*the rain*) + *having* + V3: дощ ущух раніше, ніж ми продовжили гру. Особова форма *stopped* зробила б із цього два речення через кому."
+  },
+  {
+   "id": "absolute-clauses-25",
+   "type": "fill",
+   "q": "All ___ well, we should arrive by six.",
+   "answer": [
+    "being"
+   ],
+   "why": "*All being well* (BrE) — сталий незалежний зворот «якщо все буде гаразд».",
+   "hint": "якщо все буде гаразд"
+  },
+  {
+   "id": "absolute-clauses-26",
+   "type": "fill",
+   "q": "There ___ no further questions, the chairman closed the meeting.",
+   "answer": [
+    "being"
+   ],
+   "why": "*There being no…* — формальне «оскільки не було»: *There being no further questions, …* Особова форма *were* потребувала б сполучника (*As there were no…*)."
+  },
+  {
+   "id": "absolute-clauses-27",
+   "type": "fill",
+   "q": "She listened in silence, her arms ___ (fold) across her chest.",
+   "answer": [
+    "folded"
+   ],
+   "why": "Незалежний зворот у кінці речення; руки схрещені (стан, пасивне значення) — V3: *her arms folded across her chest*."
+  },
+  {
+   "id": "absolute-clauses-28",
+   "type": "order",
+   "words": [
+    "Her",
+    "voice",
+    "trembling",
+    "she",
+    "began",
+    "to",
+    "speak"
+   ],
+   "answer": [
+    "Her voice trembling she began to speak",
+    "Her voice trembling, she began to speak",
+    "She began to speak her voice trembling",
+    "She began to speak, her voice trembling"
+   ],
+   "why": "Власний підмет *her voice* + *-ing*: *Her voice trembling, she began to speak.* Зворот може стояти й у кінці речення.",
+   "hint": "Тремтячим голосом вона почала говорити."
+  },
+  {
+   "id": "absolute-clauses-29",
+   "type": "order",
+   "words": [
+    "Weather",
+    "permitting",
+    "we",
+    "will",
+    "eat",
+    "in",
+    "the",
+    "garden"
+   ],
+   "answer": [
+    "Weather permitting we will eat in the garden",
+    "Weather permitting, we will eat in the garden",
+    "We will eat in the garden weather permitting",
+    "We will eat in the garden, weather permitting"
+   ],
+   "why": "Сталий зворот *weather permitting* — «якщо дозволить погода»; стоїть на початку або в кінці речення.",
+   "hint": "Якщо дозволить погода, ми їстимемо в саду."
+  },
+  {
+   "id": "absolute-clauses-30",
+   "type": "order",
+   "words": [
+    "It",
+    "being",
+    "Sunday",
+    "the",
+    "shops",
+    "were",
+    "closed"
+   ],
+   "answer": [
+    "It being Sunday the shops were closed",
+    "It being Sunday, the shops were closed",
+    "The shops were closed it being Sunday",
+    "The shops were closed, it being Sunday"
+   ],
+   "why": "*It being Sunday* — формальне «оскільки була неділя»: підмет *it* + *being*, без сполучника й особової форми.",
+   "hint": "Оскільки була неділя, крамниці були зачинені."
   }
  ]
 }

@@ -1,0 +1,211 @@
+{
+ "questions": [
+  {
+   "id": "lose-loose-miss-1",
+   "type": "choice",
+   "q": "I can't open the door — I think I've ___ my keys.",
+   "options": [
+    "missed",
+    "loosed",
+    "loose",
+    "lost"
+   ],
+   "answer": 3,
+   "why": "Ключі зникли — *lose*, третя форма *lost*. *missed* — «пропустив, не встиг»; *loose* — прикметник «вільний»; форми *loosed* у цьому значенні немає."
+  },
+  {
+   "id": "lose-loose-miss-2",
+   "type": "choice",
+   "q": "Hurry up, or we'll ___ the last train!",
+   "options": [
+    "lose",
+    "loose",
+    "miss",
+    "lost"
+   ],
+   "answer": 2,
+   "why": "Не встигнути на транспорт — *miss the train*. *lose the train* — калька з «втратити»; *loose* — прикметник."
+  },
+  {
+   "id": "lose-loose-miss-3",
+   "type": "choice",
+   "q": "This shirt is a bit ___ on me. Do you have a smaller size?",
+   "options": [
+    "lose",
+    "loose",
+    "lost",
+    "missing"
+   ],
+   "answer": 1,
+   "why": "Одяг завеликий — прикметник *loose* (два *o*). *lose* — дієслово «загубити»."
+  },
+  {
+   "id": "lose-loose-miss-4",
+   "type": "choice",
+   "q": "Our team played badly and ___ 3–0.",
+   "options": [
+    "lost",
+    "missed",
+    "loosed",
+    "losed"
+   ],
+   "answer": 0,
+   "why": "Програли матч — *lose*, минулий час *lost*. *missed* означало б «не влучили» або «пропустили»; *losed* не існує."
+  },
+  {
+   "id": "lose-loose-miss-5",
+   "type": "choice",
+   "q": "I ___ my grandparents a lot since I moved to Warsaw.",
+   "options": [
+    "have lost",
+    "have loosed",
+    "miss for",
+    "have missed"
+   ],
+   "answer": 3,
+   "why": "Сумувати за людьми — *miss somebody*, без прийменника. *have lost* означало б, що бабуся й дідусь померли або загубилися."
+  },
+  {
+   "id": "lose-loose-miss-6",
+   "type": "choice",
+   "q": "My doctor told me to ___ some weight.",
+   "options": [
+    "loose",
+    "miss",
+    "lose",
+    "lost"
+   ],
+   "answer": 2,
+   "why": "«Схуднути» — *lose weight*. Після *to* потрібна базова форма; *loose* — прикметник, типова помилка в написанні."
+  },
+  {
+   "id": "lose-loose-miss-7",
+   "type": "choice",
+   "q": "Sorry I ___ your call — I was in the shower.",
+   "options": [
+    "lost",
+    "missed",
+    "loosed",
+    "lose"
+   ],
+   "answer": 1,
+   "why": "Пропустити дзвінок — *miss a call*. *lost your call* так не кажуть."
+  },
+  {
+   "id": "lose-loose-miss-8",
+   "type": "choice",
+   "q": "Be careful — that shelf has a ___ screw.",
+   "options": [
+    "loose",
+    "lose",
+    "lost",
+    "missing"
+   ],
+   "answer": 0,
+   "why": "Гвинт хитається — прикметник *loose*. *missing screw* означало б, що гвинта немає зовсім, а *a … screw* показує, що він на місці."
+  },
+  {
+   "id": "lose-loose-miss-9",
+   "type": "choice",
+   "q": "Our cat has been ___ for three days. Have you seen her?",
+   "options": [
+    "missed",
+    "losing",
+    "loose",
+    "missing"
+   ],
+   "answer": 3,
+   "why": "«Зниклий» — *missing*. *missed* тут означало б «за нею сумували»; *losing* — процес; *loose* — «на волі», але не «зник»."
+  },
+  {
+   "id": "lose-loose-miss-10",
+   "type": "fill",
+   "q": "We got ___ in the old town and had to ask for directions.",
+   "answer": [
+    "lost"
+   ],
+   "why": "«Заблукати» — *get lost*."
+  },
+  {
+   "id": "lose-loose-miss-11",
+   "type": "fill",
+   "q": "Don't ___ this chance — it may never come again.",
+   "answer": [
+    "miss",
+    "waste"
+   ],
+   "why": "Не скористатися можливістю — *miss a chance* (також *waste*)."
+  },
+  {
+   "id": "lose-loose-miss-12",
+   "type": "fill",
+   "q": "He ___ his job when the factory closed.",
+   "answer": [
+    "lost"
+   ],
+   "why": "Втратити роботу — *lose a job*, минулий час *lost*.",
+   "hint": "(lose / miss)"
+  },
+  {
+   "id": "lose-loose-miss-13",
+   "type": "fill",
+   "q": "My little brother has a ___ tooth.",
+   "answer": [
+    "loose",
+    "wobbly"
+   ],
+   "why": "Зуб хитається — *a loose tooth* (дитяче *wobbly*).",
+   "hint": "(хиткий)"
+  },
+  {
+   "id": "lose-loose-miss-14",
+   "type": "order",
+   "words": [
+    "I",
+    "missed",
+    "the",
+    "beginning",
+    "of",
+    "the",
+    "film"
+   ],
+   "answer": [
+    "I missed the beginning of the film"
+   ],
+   "why": "Пропустити частину події — *miss*."
+  },
+  {
+   "id": "lose-loose-miss-15",
+   "type": "order",
+   "words": [
+    "She",
+    "lost",
+    "her",
+    "phone",
+    "on",
+    "the",
+    "bus"
+   ],
+   "answer": [
+    "She lost her phone on the bus"
+   ],
+   "why": "Загубити річ — *lose*, минулий час *lost*."
+  },
+  {
+   "id": "lose-loose-miss-16",
+   "type": "order",
+   "words": [
+    "We",
+    "will",
+    "miss",
+    "you",
+    "very",
+    "much"
+   ],
+   "answer": [
+    "We will miss you very much"
+   ],
+   "why": "Сумувати за кимось — *miss somebody*, без прийменника."
+  }
+ ]
+}

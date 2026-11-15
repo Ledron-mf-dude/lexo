@@ -1,0 +1,434 @@
+{
+ "questions": [
+  {
+   "id": "because-so-although-1",
+   "type": "choice",
+   "q": "I stayed in bed ___ I had a fever.",
+   "options": [
+    "so",
+    "because",
+    "although",
+    "but"
+   ],
+   "answer": 1,
+   "why": "Температура — причина, чому я лежав: *because* + речення. *so* вводив би наслідок (лежав, тому температура — навпаки); *although* і *but* — протиставлення, а тут його немає."
+  },
+  {
+   "id": "because-so-although-2",
+   "type": "choice",
+   "q": "I had a fever, ___ I stayed in bed.",
+   "options": [
+    "because",
+    "although",
+    "so",
+    "or"
+   ],
+   "answer": 2,
+   "why": "Тепер причина стоїть першою, а далі наслідок — *so*. *because* вводить причину, а «лежав у ліжку» — це наслідок; *although* — протиставлення; *or* — вибір."
+  },
+  {
+   "id": "because-so-although-3",
+   "type": "choice",
+   "q": "___ he's only six, he can already read well.",
+   "options": [
+    "Because",
+    "So",
+    "But",
+    "Although"
+   ],
+   "answer": 3,
+   "why": "Малий вік мав би заважати, але не заважає — протиставлення: *Although* + речення. *Because* зробило б вік причиною; *So* і *But* не починають речення з двох частин через кому."
+  },
+  {
+   "id": "because-so-although-4",
+   "type": "choice",
+   "q": "The trains weren't running ___ the strike.",
+   "options": [
+    "because of",
+    "because",
+    "so",
+    "although"
+   ],
+   "answer": 0,
+   "why": "Після пропуску — іменник *the strike* без дієслова, тому *because of*. *because* і *although* вимагають речення з підметом і дієсловом; *so* вводить наслідок."
+  },
+  {
+   "id": "because-so-although-5",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Because it was late, so we went home.",
+    "It was late, so we went home.",
+    "It was late so that we went home.",
+    "So it was late, we went home."
+   ],
+   "answer": 1,
+   "why": "На один зв'язок — одне слово: *so* стоїть між причиною й наслідком. *Because …, so …* — подвійний сполучник; *so that* означає мету («щоб»), а не наслідок; *so* не стоїть перед причиною."
+  },
+  {
+   "id": "because-so-although-6",
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "options": [
+    "Although she was tired, but she kept working.",
+    "But she was tired, she kept working.",
+    "Although she was tired, she kept working.",
+    "She was although tired, she kept working."
+   ],
+   "answer": 2,
+   "why": "*Although* стоїть на початку своєї частини, а друга частина йде без *but*. *Although …, but …* — калька з «хоча…, але…»; *but* не починає речення з двох частин."
+  },
+  {
+   "id": "because-so-although-7",
+   "type": "choice",
+   "q": "My phone is five years old, ___ it still works well.",
+   "options": [
+    "so",
+    "because",
+    "or",
+    "but"
+   ],
+   "answer": 3,
+   "why": "Старий, але працює добре — несподіване продовження: *but*. *so* зробило б добру роботу наслідком віку; *because* — причиною; *or* — вибір."
+  },
+  {
+   "id": "because-so-although-8",
+   "type": "choice",
+   "q": "The road was closed. ___ we were late.",
+   "options": [
+    "That's why",
+    "That's because",
+    "Because",
+    "Although"
+   ],
+   "answer": 0,
+   "why": "Наслідок окремим реченням — *That's why* («ось чому»). *That's because* вводить причину, а запізнення — наслідок; речення із самих *Because…* чи *Although…* без головної частини — неповне."
+  },
+  {
+   "id": "because-so-although-9",
+   "type": "choice",
+   "q": "We couldn't sleep because ___.",
+   "options": [
+    "of the neighbours were noisy",
+    "the noisy neighbours",
+    "the neighbours were noisy",
+    "of noisy"
+   ],
+   "answer": 2,
+   "why": "Після *because* — ціле речення: підмет *the neighbours* + дієслово *were*. Іменник без дієслова потребує *because of* (*because of the noisy neighbours*), а після *because of* речення неможливе."
+  },
+  {
+   "id": "because-so-although-10",
+   "type": "choice",
+   "q": "We couldn't sleep because of ___.",
+   "options": [
+    "the neighbours were noisy",
+    "the noise",
+    "it was noisy",
+    "they made noise"
+   ],
+   "answer": 1,
+   "why": "Після *because of* — іменник: *the noise*. Решта варіантів — речення з дієсловом, а вони йдуть після *because* без *of*."
+  },
+  {
+   "id": "because-so-although-11",
+   "type": "choice",
+   "q": "It was a great holiday, ___ the weather wasn't very good.",
+   "options": [
+    "so",
+    "because",
+    "although",
+    "because of"
+   ],
+   "answer": 2,
+   "why": "Погана погода не зіпсувала відпустку — протиставлення: *although* + речення. *because* зробило б погану погоду причиною гарної відпустки; *so* — наслідком; *because of* не стоїть перед реченням."
+  },
+  {
+   "id": "because-so-although-12",
+   "type": "choice",
+   "q": "She didn't have a map, ___ she got lost.",
+   "options": [
+    "but",
+    "because",
+    "although",
+    "so"
+   ],
+   "answer": 3,
+   "why": "Не мала карти → заблукала: наслідок, *so*. *but* і *although* — протиставлення, а тут усе закономірно; *because* зробило б «заблукала» причиною."
+  },
+  {
+   "id": "because-so-although-13",
+   "type": "choice",
+   "q": "\"Why are you learning Spanish?\" — \"___ I'm moving to Madrid.\"",
+   "options": [
+    "Because",
+    "So",
+    "Because of",
+    "That's why"
+   ],
+   "answer": 0,
+   "why": "На *Why…?* відповідаємо *Because* + речення. *Because of* потребує іменника; *So* і *That's why* вводять наслідок, а переїзд — причина."
+  },
+  {
+   "id": "because-so-although-14",
+   "type": "choice",
+   "q": "The tickets were very expensive. ___, we decided to go.",
+   "options": [
+    "Although",
+    "So",
+    "However",
+    "Because"
+   ],
+   "answer": 2,
+   "why": "Протиставлення окремим реченням — *However,* з комою. *Although* і *Because* не відділяються комою від свого речення; *So* означало б «дорогі, тому вирішили піти» — нелогічно."
+  },
+  {
+   "id": "because-so-although-15",
+   "type": "choice",
+   "q": "I'll give you my number ___ you can call me.",
+   "options": [
+    "so that",
+    "because of",
+    "although",
+    "but"
+   ],
+   "answer": 0,
+   "why": "Мета («щоб ти міг подзвонити») — *so that* + речення з *can*. *because of* стоїть перед іменником; *although* і *but* — протиставлення, якого тут немає."
+  },
+  {
+   "id": "because-so-although-16",
+   "type": "choice",
+   "q": "___ the heavy traffic, we arrived on time.",
+   "options": [
+    "Although",
+    "Because",
+    "But",
+    "In spite of"
+   ],
+   "answer": 3,
+   "why": "Перед іменником (*the heavy traffic*) протиставлення виражає *In spite of* (або *Despite*). *Although* і *Because* вимагають речення з дієсловом; *But* так речення не починає."
+  },
+  {
+   "id": "because-so-although-17",
+   "type": "fill",
+   "q": "I didn't go out ___ it was too cold.",
+   "answer": [
+    "because",
+    "as",
+    "since"
+   ],
+   "why": "Холод — причина: *because* + речення. Перед *because* у середині речення коми немає. Можливі й *as* / *since*."
+  },
+  {
+   "id": "because-so-although-18",
+   "type": "fill",
+   "q": "It was too cold, ___ I stayed at home.",
+   "answer": [
+    "so"
+   ],
+   "why": "Спершу причина, далі наслідок — *so*; перед ним кома.",
+   "hint": "(тому)"
+  },
+  {
+   "id": "because-so-although-19",
+   "type": "fill",
+   "q": "___ it was cold, we went swimming in the lake.",
+   "answer": [
+    "Although",
+    "Though",
+    "Even though"
+   ],
+   "why": "Холод мав би завадити, але не завадив — *Although* + речення (також *Though*, *Even though*). Друга частина — без *but*."
+  },
+  {
+   "id": "because-so-although-20",
+   "type": "fill",
+   "q": "The flight was delayed because ___ the fog.",
+   "answer": [
+    "of"
+   ],
+   "why": "Перед іменником (*the fog*) — *because of*. Без *of* потрібне було б речення: *because it was foggy*."
+  },
+  {
+   "id": "because-so-although-21",
+   "type": "fill",
+   "q": "I missed the bus. That's ___ I'm late.",
+   "answer": [
+    "why"
+   ],
+   "why": "*That's why* — «ось чому», вводить наслідок окремим реченням. *That's because* вводило б причину, а запізнення — це наслідок."
+  },
+  {
+   "id": "because-so-although-22",
+   "type": "fill",
+   "q": "She studied hard, ___ she failed the test.",
+   "answer": [
+    "but",
+    "yet"
+   ],
+   "why": "Старанно вчилася, але не склала — несподіваний результат: *but* (формальніше *yet*). Перед ним кома.",
+   "hint": "(але)"
+  },
+  {
+   "id": "because-so-although-23",
+   "type": "fill",
+   "q": "He's very rich. ___, he isn't happy.",
+   "answer": [
+    "However",
+    "Nevertheless",
+    "Nonetheless",
+    "Still",
+    "Yet"
+   ],
+   "why": "Протиставлення в новому реченні з комою — *However,* (також *Nevertheless*, *Still*). *But* і *Although* комою від свого речення не відділяють.",
+   "hint": "(проте)"
+  },
+  {
+   "id": "because-so-although-24",
+   "type": "fill",
+   "q": "___ of the snow, all the schools were closed.",
+   "answer": [
+    "Because"
+   ],
+   "why": "*Because of* + іменник (*the snow*) — причина. Зворот може стояти на початку; після нього кома."
+  },
+  {
+   "id": "because-so-although-25",
+   "type": "fill",
+   "q": "___ it was Sunday, most shops were closed.",
+   "answer": [
+    "As",
+    "Since"
+   ],
+   "why": "Відому причину на початку речення вводять *As* або *Since* + речення: «оскільки була неділя».",
+   "hint": "(оскільки; не because)"
+  },
+  {
+   "id": "because-so-although-26",
+   "type": "fill",
+   "q": "He went to work ___ he had a bad cold.",
+   "answer": [
+    "although",
+    "though",
+    "even though"
+   ],
+   "why": "Застуда мала б завадити, але він пішов — *although* + речення (також *though*, *even though*). *Although* може стояти й усередині речення.",
+   "hint": "(хоча)"
+  },
+  {
+   "id": "because-so-although-27",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "raining",
+    "so",
+    "we",
+    "took",
+    "a",
+    "taxi"
+   ],
+   "answer": [
+    "It was raining so we took a taxi"
+   ],
+   "why": "*so* стоїть між причиною й наслідком; на письмі перед ним кома.",
+   "hint": "Ішов дощ, тому ми взяли таксі."
+  },
+  {
+   "id": "because-so-although-28",
+   "type": "order",
+   "words": [
+    "Although",
+    "the",
+    "test",
+    "was",
+    "hard",
+    "everyone",
+    "passed"
+   ],
+   "answer": [
+    "Although the test was hard everyone passed",
+    "Everyone passed although the test was hard"
+   ],
+   "why": "*although* + речення; частини можна міняти місцями, *but* не додаємо.",
+   "hint": "Хоча тест був складний, усі його склали."
+  },
+  {
+   "id": "because-so-although-29",
+   "type": "order",
+   "words": [
+    "We",
+    "were",
+    "late",
+    "because",
+    "of",
+    "the",
+    "traffic"
+   ],
+   "answer": [
+    "We were late because of the traffic",
+    "Because of the traffic we were late"
+   ],
+   "why": "*because of* + іменник (*the traffic*); зворот може стояти й на початку.",
+   "hint": "Ми запізнилися через затори."
+  },
+  {
+   "id": "because-so-although-30",
+   "type": "order",
+   "words": [
+    "I",
+    "didn't",
+    "buy",
+    "the",
+    "jacket",
+    "because",
+    "it",
+    "was",
+    "too",
+    "expensive"
+   ],
+   "answer": [
+    "I didn't buy the jacket because it was too expensive",
+    "Because it was too expensive I didn't buy the jacket"
+   ],
+   "why": "*because* + речення з причиною; якщо причина на початку — після неї кома.",
+   "hint": "Я не купив куртку, бо вона була надто дорога."
+  },
+  {
+   "id": "because-so-although-31",
+   "type": "order",
+   "words": [
+    "That's",
+    "why",
+    "I",
+    "called",
+    "you"
+   ],
+   "answer": [
+    "That's why I called you"
+   ],
+   "why": "*That's why* + підмет + дієслово — «ось чому», наслідок окремим реченням.",
+   "hint": "Ось чому я тобі подзвонив."
+  },
+  {
+   "id": "because-so-although-32",
+   "type": "order",
+   "words": [
+    "She",
+    "was",
+    "tired",
+    "but",
+    "she",
+    "finished",
+    "the",
+    "work"
+   ],
+   "answer": [
+    "She was tired but she finished the work",
+    "She finished the work but she was tired"
+   ],
+   "why": "*but* стоїть лише між двома частинами; на письмі перед ним кома.",
+   "hint": "Вона була втомлена, але закінчила роботу."
+  }
+ ]
+}

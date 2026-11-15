@@ -124,7 +124,7 @@
    "answer": [
     "go"
    ],
-   "why": "*let* + особа + дієслово без *to*: *didn't let me go*."
+   "why": "*let* + особа + дієслово без *to*: *didn't let me go*. Після *let* не буває ні *to go*, ні *going*."
   },
   {
    "id": "gerund-infinitive-complex-11",
@@ -133,7 +133,7 @@
    "answer": [
     "to meet"
    ],
-   "why": "*would like* + особа + *to*: *I'd like you to meet my brother.*"
+   "why": "*would like* + особа + *to*: *I'd like you to meet my brother* — «хочу, щоб ти познайомився». Через *that* таку думку не передають."
   },
   {
    "id": "gerund-infinitive-complex-12",
@@ -143,7 +143,7 @@
     "to be working",
     "to work"
    ],
-   "why": "Процес цими днями — *to be working* (або *to work*)."
+   "why": "Після *seem* — інфінітив. Процес, що триває цими днями, передає тривалий інфінітив *to be working*; простий *to work* теж можливий — як загальний факт."
   },
   {
    "id": "gerund-infinitive-complex-13",
@@ -152,7 +152,7 @@
    "answer": [
     "being told"
    ],
-   "why": "Йому не подобається, коли ним керують, — пасивний герундій *being told*."
+   "why": "Після *hate* тут gerund, а дію виконують над ним (йому вказують), тому пасивна форма: *being told*. *telling* означало б, що вказує він сам."
   },
   {
    "id": "gerund-infinitive-complex-14",
@@ -178,7 +178,7 @@
     "to speaking"
    ],
    "answer": 0,
-   "why": "*is said to speak* — кажуть, що вона говорить."
+   "why": "Пасив із *say* + *to*-інфінітив: *She is said to speak five languages* — «кажуть, що вона говорить». Після *is said* форма *-ing* чи інфінітив без *to* неможливі."
   },
   {
    "id": "gerund-infinitive-complex-16",
@@ -220,7 +220,7 @@
    "answer": [
     "She wants me to help her"
    ],
-   "why": "*want* + особа + *to*: *wants me to help her*.",
+   "why": "*want* + особа + *to*: *She wants me to help her.* Об'єкт (*me*) стоїть між *want* і *to*.",
    "hint": "Вона хоче, щоб я їй допоміг."
   },
   {
@@ -237,7 +237,7 @@
    "answer": [
     "He denied having taken the money"
    ],
-   "why": "*denied having taken* — дія раніше.",
+   "why": "Після *deny* — gerund; perfect gerund *having taken* підкреслює, що дія була раніше: «заперечив, що взяв гроші».",
    "hint": "Він заперечив, що взяв гроші."
   },
   {
@@ -254,7 +254,7 @@
    "answer": [
     "I saw her crossing the street"
    ],
-   "why": "*see* + особа + *-ing* — бачив процес: *saw her crossing*.",
+   "why": "*see* + особа + *-ing* — бачив дію в процесі: *saw her crossing the street*. Якби бачив усю дію від початку до кінця — *saw her cross*.",
    "hint": "Я бачив, як вона переходила вулицю."
   },
   {
@@ -268,7 +268,7 @@
     "me"
    ],
    "answer": 0,
-   "why": "*It's difficult for me to…* — *for* + особа + *to*."
+   "why": "Виконавця інфінітива вводять через *for*: *It's difficult for me to understand him.* *to me* і *that I* в цій конструкції не вживають."
   },
   {
    "id": "gerund-infinitive-complex-22",
@@ -290,7 +290,173 @@
    "answer": [
     "being interrupted"
    ],
-   "why": "Пасивний герундій — *being interrupted*: не люблю, коли мене перебивають."
+   "why": "Після *hate* — gerund; мене перебивають (дію виконують наді мною), тому пасивний gerund *being interrupted*."
+  },
+  {
+   "id": "gerund-infinitive-complex-24",
+   "type": "choice",
+   "q": "The suspect was seen ___ the building at about ten.",
+   "options": [
+    "leave",
+    "to leave",
+    "left",
+    "to leaving"
+   ],
+   "answer": 1,
+   "why": "В активі після *see* інфінітив без *to* (*They saw him leave*), але в пасиві *to* повертається: *He was seen to leave.* Тому голе *leave* після *was seen* — помилка."
+  },
+  {
+   "id": "gerund-infinitive-complex-25",
+   "type": "choice",
+   "q": "I was made ___ the whole form again.",
+   "options": [
+    "fill in",
+    "filling in",
+    "to fill in",
+    "filled in"
+   ],
+   "answer": 2,
+   "why": "В активі *make* + особа + дієслово без *to* (*They made me fill in the form*), у пасиві потрібне *to*: *I was made to fill in the form.*"
+  },
+  {
+   "id": "gerund-infinitive-complex-26",
+   "type": "choice",
+   "q": "He was accused of ___ confidential documents the month before.",
+   "options": [
+    "to have copied",
+    "have copied",
+    "being copied",
+    "having copied"
+   ],
+   "answer": 3,
+   "why": "Після прийменника *of* — gerund, а дія була раніше, тому perfect gerund: *accused of having copied*. *being copied* — пасив («його копіювали»), а інфінітив після прийменника неможливий."
+  },
+  {
+   "id": "gerund-infinitive-complex-27",
+   "type": "choice",
+   "q": "She slipped out of the meeting without ___ by anyone.",
+   "options": [
+    "being noticed",
+    "noticing",
+    "to be noticed",
+    "having noticed"
+   ],
+   "answer": 0,
+   "why": "Після *without* — gerund; дію виконують над підметом (її не помітили), на це вказує *by anyone*, тому пасивна форма: *without being noticed*. *noticing* означало б, що не помітила вона."
+  },
+  {
+   "id": "gerund-infinitive-complex-28",
+   "type": "choice",
+   "q": "I'd love ___ her face when she opened the present — pity I wasn't there.",
+   "options": [
+    "to see",
+    "seeing",
+    "to have seen",
+    "having seen"
+   ],
+   "answer": 2,
+   "why": "*would love* + перфектний інфінітив — про те, що не сталося: *I'd love to have seen her face* — «шкода, що я не бачив». *to see* стосувалося б теперішнього чи майбутнього, а після *would love* gerund не вживають."
+  },
+  {
+   "id": "gerund-infinitive-complex-29",
+   "type": "choice",
+   "q": "He pretended ___ the question.",
+   "options": [
+    "not hearing",
+    "to not hearing",
+    "don't hear",
+    "not to have heard"
+   ],
+   "answer": 3,
+   "why": "Після *pretend* — інфінітив; заперечення *not* стоїть перед *to*, а перфектна форма показує, що дія раніша: *pretended not to have heard* — «вдав, що не почув». *-ing* після *pretend* неможливе.",
+   "hint": "вдав, що не почув"
+  },
+  {
+   "id": "gerund-infinitive-complex-30",
+   "type": "choice",
+   "q": "After the storm we watched the fallen trees ___ away by the workers.",
+   "options": [
+    "taking",
+    "being taken",
+    "to take",
+    "took"
+   ],
+   "answer": 1,
+   "why": "Після *watch* + об'єкт іде форма без *to*; дерева самі нічого не роблять — їх прибирають (*by the workers*), тому пасивна форма *being taken*. *taking* означало б, що прибирають самі дерева."
+  },
+  {
+   "id": "gerund-infinitive-complex-31",
+   "type": "fill",
+   "q": "The children were allowed ___ (stay) up late on New Year's Eve.",
+   "answer": [
+    "to stay"
+   ],
+   "why": "*allow* + особа + *to*; у пасиві *to* зберігається: *were allowed to stay up*. Саме *be allowed to* замінює пасив від *let*, якого немає."
+  },
+  {
+   "id": "gerund-infinitive-complex-32",
+   "type": "fill",
+   "q": "I remember ___ (take) to the zoo by my grandfather when I was five.",
+   "answer": [
+    "being taken",
+    "having been taken"
+   ],
+   "why": "*remember* + *-ing* — пам'ятаю те, що було. Мене водили (*by my grandfather*), тому пасивний gerund: *being taken*. Перфектна форма *having been taken* теж правильна, лише формальніша."
+  },
+  {
+   "id": "gerund-infinitive-complex-33",
+   "type": "fill",
+   "q": "She deserves ___ (promote) — she works harder than anyone.",
+   "answer": [
+    "to be promoted",
+    "promoting"
+   ],
+   "why": "Її мають підвищити, тобто дію виконують над підметом: *deserves to be promoted*. Після *deserve*, як і після *need*, можливе й *-ing* з пасивним значенням: *deserves promoting*."
+  },
+  {
+   "id": "gerund-infinitive-complex-34",
+   "type": "fill",
+   "q": "I'm sorry ___ (keep) you waiting — the meeting ran late.",
+   "answer": [
+    "to have kept",
+    "to keep"
+   ],
+   "why": "Після *sorry* — інфінітив. Очікування вже позаду, тому перфектний: *sorry to have kept you waiting*. У розмові цю фразу кажуть і з простим інфінітивом: *Sorry to keep you waiting.*"
+  },
+  {
+   "id": "gerund-infinitive-complex-35",
+   "type": "order",
+   "words": [
+    "I",
+    "heard",
+    "my",
+    "name",
+    "called",
+    "twice"
+   ],
+   "answer": [
+    "I heard my name called twice"
+   ],
+   "why": "*hear* + об'єкт + V3: дію виконують над об'єктом — ім'я назвали: *heard my name called*. Порівняйте: *heard someone call my name*.",
+   "hint": "Я почув, як моє ім'я назвали двічі."
+  },
+  {
+   "id": "gerund-infinitive-complex-36",
+   "type": "order",
+   "words": [
+    "They",
+    "kept",
+    "us",
+    "waiting",
+    "for",
+    "two",
+    "hours"
+   ],
+   "answer": [
+    "They kept us waiting for two hours"
+   ],
+   "why": "*keep* + об'єкт + *-ing* — змусити когось продовжувати: *kept us waiting* — «протримали нас в очікуванні».",
+   "hint": "Нас змусили чекати дві години."
   }
  ]
 }

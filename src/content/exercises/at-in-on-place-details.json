@@ -1,0 +1,429 @@
+{
+ "questions": [
+  {
+   "id": "at-in-on-place-details-1",
+   "type": "choice",
+   "q": "There's a big plant ___ the corner of the living room.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": 1,
+   "why": "Куток усередині приміщення — *in the corner*: рослина стоїть усередині кімнати. *On / at the corner* кажуть про ріг вулиці, зовні."
+  },
+  {
+   "id": "at-in-on-place-details-2",
+   "type": "choice",
+   "q": "Turn right ___ the corner, and you'll see the bank.",
+   "options": [
+    "in",
+    "into",
+    "at",
+    "to"
+   ],
+   "answer": 2,
+   "why": "Ріг вулиці як точка на маршруті — *at the corner*: *Turn right at the corner.* *In the corner* — це куток усередині кімнати."
+  },
+  {
+   "id": "at-in-on-place-details-3",
+   "type": "choice",
+   "q": "Both my children are ___ school until three o'clock.",
+   "options": [
+    "at",
+    "on",
+    "at the",
+    "to"
+   ],
+   "answer": 0,
+   "why": "*At school* без артикля — «на уроках», тобто заняття, а не будівля. *At the school* означало б просто «у будівлі школи / біля неї»; *on school* не існує, а *to* передає рух."
+  },
+  {
+   "id": "at-in-on-place-details-4",
+   "type": "choice",
+   "q": "The parents' meeting will be held ___ on Friday evening.",
+   "options": [
+    "in school of",
+    "on the school",
+    "at a school's",
+    "at the school"
+   ],
+   "answer": 3,
+   "why": "Батьки не вчаться в школі — це просто будівля, де відбудуться збори, тому з артиклем: *at the school*."
+  },
+  {
+   "id": "at-in-on-place-details-5",
+   "type": "choice",
+   "q": "Don't call her yet — it's only seven and she's still ___.",
+   "options": [
+    "on bed",
+    "in bed",
+    "at bed",
+    "on the bed"
+   ],
+   "answer": 1,
+   "why": "*In bed* без артикля — «у ліжку», спить або відпочиває під ковдрою. *On the bed* — зверху на ліжку (так кажуть про речі чи людину, що присіла)."
+  },
+  {
+   "id": "at-in-on-place-details-6",
+   "type": "choice",
+   "q": "I left your jacket ___ in your room.",
+   "options": [
+    "in bed",
+    "at the bed",
+    "on the bed",
+    "on bed"
+   ],
+   "answer": 2,
+   "why": "Річ лежить зверху на ліжку — *on the bed*, з артиклем, бо це конкретний предмет меблів. *In bed* — лише про людину, що лежить у ліжку."
+  },
+  {
+   "id": "at-in-on-place-details-7",
+   "type": "choice",
+   "q": "We arrived ___ Rome late at night.",
+   "options": [
+    "in",
+    "at",
+    "to",
+    "on"
+   ],
+   "answer": 0,
+   "why": "*Arrive in* + місто чи країна: *arrived in Rome*. *Arrive at* — будівля чи точка (*at the hotel*). *Arrive to* не кажуть ніколи."
+  },
+  {
+   "id": "at-in-on-place-details-8",
+   "type": "choice",
+   "q": "What time did you arrive ___ the airport?",
+   "options": [
+    "to",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 3,
+   "why": "*Arrive at* + будівля, точка, подія: *at the airport, at the station, at the party*. *Arrive in* — з містами й країнами; *arrive to* — помилка."
+  },
+  {
+   "id": "at-in-on-place-details-9",
+   "type": "choice",
+   "q": "We saw each other ___ Olena's wedding last summer.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": 1,
+   "why": "Подія як місце — *at*: *at a wedding, at a party, at a concert, at a meeting*. Українське «на весіллі» не дорівнює *on*."
+  },
+  {
+   "id": "at-in-on-place-details-10",
+   "type": "choice",
+   "q": "Who's the tall man ___ this photo?",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   "answer": 2,
+   "why": "Те, що зображено, — *in the photo / picture*. Українське «на фото» спокушає сказати *on*, але *on the photo* означало б «лежить зверху на знімку»."
+  },
+  {
+   "id": "at-in-on-place-details-11",
+   "type": "choice",
+   "q": "You'll find the answers ___ page 45.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "answer": 0,
+   "why": "Сторінка — поверхня: *on page 45*. Але *in the book, in chapter 3* — усередині книжки чи розділу."
+  },
+  {
+   "id": "at-in-on-place-details-12",
+   "type": "choice",
+   "q": "Is there any fish ___ the menu?",
+   "options": [
+    "in",
+    "at",
+    "by",
+    "on"
+   ],
+   "answer": 3,
+   "why": "Списки й переліки — *on*: *on the menu, on the list, on the map*."
+  },
+  {
+   "id": "at-in-on-place-details-13",
+   "type": "choice",
+   "q": "It's the longest river ___ the world.",
+   "options": [
+    "of",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 1,
+   "why": "Після найвищого ступеня з місцем — *in*: *the longest river in the world, the best student in the class*. *Of the world* — калька з української."
+  },
+  {
+   "id": "at-in-on-place-details-14",
+   "type": "choice",
+   "q": "Someone is ___ the door. Can you see who it is?",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 2,
+   "why": "*At the door* — «біля дверей», хтось прийшов і стукає. *In the door* — у замку (про ключ), *on the door* — на поверхні дверей (про табличку)."
+  },
+  {
+   "id": "at-in-on-place-details-15",
+   "type": "choice",
+   "q": "Odesa is ___ the Black Sea coast.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "answer": 0,
+   "why": "Узбережжя — лінія: *on the coast*. Так само *on the river, on the border, on an island*."
+  },
+  {
+   "id": "at-in-on-place-details-16",
+   "type": "choice",
+   "q": "The kids were swimming ___ the river all afternoon.",
+   "options": [
+    "on",
+    "at",
+    "to",
+    "in"
+   ],
+   "answer": 3,
+   "why": "У воді — *in the river / in the sea*. *On the river* означає «на березі» (про місто) або «на поверхні» (про човен)."
+  },
+  {
+   "id": "at-in-on-place-details-17",
+   "type": "choice",
+   "q": "He broke his leg and spent two weeks ___ hospital. (BrE)",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "answer": 1,
+   "why": "Про пацієнта — *in hospital* (BrE, без артикля) або *in the hospital* (AmE). *At the hospital* кажуть про відвідувача чи працівника."
+  },
+  {
+   "id": "at-in-on-place-details-18",
+   "type": "fill",
+   "q": "Write your name ___ the top of the page.",
+   "answer": [
+    "at"
+   ],
+   "why": "*At the top / at the bottom of the page* — угорі / внизу сторінки."
+  },
+  {
+   "id": "at-in-on-place-details-19",
+   "type": "fill",
+   "q": "There's a beautiful fountain ___ the middle of the square.",
+   "answer": [
+    "in"
+   ],
+   "why": "*In the middle of* — «посередині»: фонтан стоїть усередині площі, у її центрі."
+  },
+  {
+   "id": "at-in-on-place-details-20",
+   "type": "fill",
+   "q": "The post office is ___ the left, just after the bridge.",
+   "answer": [
+    "on"
+   ],
+   "why": "*On the left / on the right* — ліворуч / праворуч."
+  },
+  {
+   "id": "at-in-on-place-details-21",
+   "type": "fill",
+   "q": "We always sit ___ the back of the classroom.",
+   "answer": [
+    "at"
+   ],
+   "why": "*At the back of* — у задній частині приміщення: *at the back of the classroom / the cinema*. У машині було б *in the back*."
+  },
+  {
+   "id": "at-in-on-place-details-22",
+   "type": "fill",
+   "q": "There wasn't a single cloud ___ the sky.",
+   "answer": [
+    "in"
+   ],
+   "why": "Сталий вираз *in the sky* — «на небі». Калька з української дає помилкове *on the sky*."
+  },
+  {
+   "id": "at-in-on-place-details-23",
+   "type": "fill",
+   "q": "The whole family was sitting ___ the table, having dinner.",
+   "answer": [
+    "at",
+    "around",
+    "round"
+   ],
+   "why": "*At the table* — «за столом» (про людей, які їдять чи працюють); можна й *around the table* — «навколо столу». *On the table* — зверху на столі."
+  },
+  {
+   "id": "at-in-on-place-details-24",
+   "type": "fill",
+   "q": "I can't answer the phone — I'm ___ a meeting.",
+   "answer": [
+    "at",
+    "in"
+   ],
+   "why": "Подія — *at a meeting*; про нараду, яка саме триває, кажуть також *in a meeting*. Обидва варіанти правильні."
+  },
+  {
+   "id": "at-in-on-place-details-25",
+   "type": "fill",
+   "q": "I read about the accident ___ the newspaper.",
+   "answer": [
+    "in"
+   ],
+   "why": "Те, що надруковано всередині, — *in the newspaper, in a book, in an article*. Але *on the front page*."
+  },
+  {
+   "id": "at-in-on-place-details-26",
+   "type": "fill",
+   "q": "The children fell asleep ___ the back of the car.",
+   "answer": [
+    "in"
+   ],
+   "why": "Усередині авто на задньому сидінні — *in the back of the car*."
+  },
+  {
+   "id": "at-in-on-place-details-27",
+   "type": "fill",
+   "q": "Let's meet ___ the bus stop at six.",
+   "answer": [
+    "at"
+   ],
+   "why": "Зупинка — точка зустрічі: *at the bus stop*."
+  },
+  {
+   "id": "at-in-on-place-details-28",
+   "type": "order",
+   "words": [
+    "We",
+    "arrived",
+    "at",
+    "the",
+    "station",
+    "ten",
+    "minutes",
+    "early"
+   ],
+   "answer": [
+    "We arrived at the station ten minutes early"
+   ],
+   "why": "*Arrive at* + будівля чи точка; обставина часу *ten minutes early* — у кінці.",
+   "hint": "Ми приїхали на вокзал на десять хвилин раніше."
+  },
+  {
+   "id": "at-in-on-place-details-29",
+   "type": "order",
+   "words": [
+    "My",
+    "brother",
+    "is",
+    "still",
+    "in",
+    "bed"
+   ],
+   "answer": [
+    "My brother is still in bed"
+   ],
+   "why": "*In bed* — без артикля, про людину, яка ще не встала. *Still* стоїть після *is*.",
+   "hint": "Мій брат досі в ліжку."
+  },
+  {
+   "id": "at-in-on-place-details-30",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "a",
+    "bakery",
+    "on",
+    "the",
+    "corner",
+    "of",
+    "our",
+    "street"
+   ],
+   "answer": [
+    "There is a bakery on the corner of our street"
+   ],
+   "why": "*On the corner of the street* — на розі вулиці. *There is* + що + де.",
+   "hint": "На розі нашої вулиці є пекарня."
+  },
+  {
+   "id": "at-in-on-place-details-31",
+   "type": "order",
+   "words": [
+    "Who",
+    "is",
+    "the",
+    "woman",
+    "in",
+    "the",
+    "picture"
+   ],
+   "answer": [
+    "Who is the woman in the picture"
+   ],
+   "why": "Зображене — *in the picture*. Порядок питання: *Who is* + підмет + де.",
+   "hint": "Хто ця жінка на картині?"
+  },
+  {
+   "id": "at-in-on-place-details-32",
+   "type": "order",
+   "words": [
+    "The",
+    "train",
+    "stops",
+    "at",
+    "every",
+    "station"
+   ],
+   "answer": [
+    "The train stops at every station"
+   ],
+   "why": "Станція — точка на маршруті, тому *at*: *stops at every station*.",
+   "hint": "Потяг зупиняється на кожній станції."
+  },
+  {
+   "id": "at-in-on-place-details-33",
+   "type": "order",
+   "words": [
+    "What",
+    "did",
+    "you",
+    "do",
+    "at",
+    "school",
+    "today"
+   ],
+   "answer": [
+    "What did you do at school today",
+    "What did you do today at school"
+   ],
+   "why": "*At school* — без артикля, про навчання. *Today* стоїть у кінці.",
+   "hint": "Що ти робив сьогодні в школі?"
+  }
+ ]
+}

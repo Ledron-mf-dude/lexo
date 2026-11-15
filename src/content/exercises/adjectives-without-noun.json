@@ -37,7 +37,7 @@
     "Britishes"
    ],
    "answer": 0,
-   "why": "*the British* — британці як народ: *the* + національність на *-sh*. *British* без *the* — лише прикметник."
+   "why": "*the British* — британці як народ: *the* + національність на *-sh*, дієслово в множині. *British* без *the* — лише прикметник і підметом бути не може; *A British* — про одну людину кажуть *a British person*, та й дієслово тут *are*; *Britishes* — прикметник не бере *-s*."
   },
   {
    "id": "adjectives-without-noun-4",
@@ -147,7 +147,7 @@
     "Italian"
    ],
    "answer": 0,
-   "why": "*Italian* має іменник *Italians*, тому без *the*: *Italians love football.*"
+   "why": "*Italian* має іменник із *-s*, тому про народ кажемо *Italians love football* (можна й *the Italians*). *The Italian* — це один італієць, а дієслово *love* у множині; *The Italians people* — або *Italians*, або *Italian people*; *Italian* без артикля й *-s* — лише прикметник чи назва мови."
   },
   {
    "id": "adjectives-without-noun-13",
@@ -231,7 +231,7 @@
    "answer": [
     "one"
    ],
-   "why": "*one* замінює іменник в однині: *the red one*."
+   "why": "*one* замінює лічильний іменник в однині, щоб не повторювати *shirt*: *the red one*. Сам прикметник *the red* тут стояти не може."
   },
   {
    "id": "adjectives-without-noun-19",
@@ -244,7 +244,7 @@
     "has"
    ],
    "answer": 1,
-   "why": "*the Swiss* — швейцарці як народ, дієслово в множині: *are*."
+   "why": "*the Swiss* — швейцарці як народ, тому дієслово в множині: *are*. *is*, *was* і *has* — однина; на множину вказує й *their watches*."
   },
   {
    "id": "adjectives-without-noun-20",
@@ -257,7 +257,7 @@
     "a Japan"
    ],
    "answer": 1,
-   "why": "Про одну людину — прикметник: *She's Japanese.* *a Japanese* — про людину так не кажуть, лише *Japanese* або *a Japanese woman*; *the Japanese* — увесь народ; *a Japan* — назва країни."
+   "why": "Про одну людину після *be* — прикметник: *She's Japanese.* *a Japanese* — у сучасній мові так про людину не кажуть, потрібен іменник: *a Japanese woman*; *the Japanese* — увесь народ; *a Japan* — назва країни."
   },
   {
    "id": "adjectives-without-noun-21",
@@ -267,6 +267,267 @@
     "the"
    ],
    "why": "Група людей — *the* + прикметник: *the homeless*. Без *the* прикметник не може стояти сам."
+  },
+  {
+   "id": "adjectives-without-noun-22",
+   "type": "choice",
+   "q": "She married ___ and moved to Madrid.",
+   "options": [
+    "a Spanish",
+    "the Spanish",
+    "a Spaniard",
+    "Spanish"
+   ],
+   "answer": 2,
+   "why": "*Spanish* — прикметник; одна людина — іменник *a Spaniard* (або *a Spanish man*). *a Spanish* — прикметник з *a* не означає людину; *the Spanish* — увесь народ; *Spanish* без артикля — мова або прикметник."
+  },
+  {
+   "id": "adjectives-without-noun-23",
+   "type": "choice",
+   "q": "The unknown ___ always frightened people.",
+   "options": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "answer": 3,
+   "why": "*the unknown* — абстрактне поняття («невідоме»), тому дієслово в однині: *has frightened*. *have* — множина, як для групи людей (*the poor have*); *are* і *were* з *frightened people* не утворюють потрібного змісту «лякало людей»."
+  },
+  {
+   "id": "adjectives-without-noun-24",
+   "type": "choice",
+   "q": "The government promised more help for ___.",
+   "options": [
+    "long-term unemployeds",
+    "a long-term unemployed",
+    "the long-term unemployed",
+    "the long-term unemployeds"
+   ],
+   "answer": 2,
+   "why": "*the* + прикметник = уся група; перед ним може стояти уточнення: *the long-term unemployed* — ті, хто довго без роботи. Форми з *-s* неможливі, бо прикметник не має множини; *a long-term unemployed* — про одну людину потрібен іменник (*person*)."
+  },
+  {
+   "id": "adjectives-without-noun-25",
+   "type": "choice",
+   "q": "The gap between ___ is growing every year.",
+   "options": [
+    "riches and poors",
+    "a rich and a poor",
+    "the rich and poors",
+    "rich and poor"
+   ],
+   "answer": 3,
+   "why": "У парі через *and* артикль можна опустити: *between rich and poor* (також *between the rich and the poor*). *riches* — це «багатства», а *poors* не існує; *a rich and a poor* — з *a* прикметник не означає людину."
+  },
+  {
+   "id": "adjectives-without-noun-26",
+   "type": "choice",
+   "q": "These cups are dirty. Can you bring some clean ___?",
+   "options": [
+    "one",
+    "them",
+    "ones",
+    "those"
+   ],
+   "answer": 2,
+   "why": "*ones* замінює лічильний іменник у множині (*cups*): *some clean ones*. *one* — однина; *them* і *those* не стоять після прикметника."
+  },
+  {
+   "id": "adjectives-without-noun-27",
+   "type": "choice",
+   "q": "There are three sisters, and Olha is ___.",
+   "options": [
+    "a youngest",
+    "the most young",
+    "youngest of",
+    "the youngest"
+   ],
+   "answer": 3,
+   "why": "Після найвищого ступеня іменник можна не повторювати: *the youngest* (= the youngest sister). *a youngest* — найвищий ступінь вимагає *the*; *the most young* — короткий прикметник утворює ступінь через *-est*; *youngest of* — речення обривається."
+  },
+  {
+   "id": "adjectives-without-noun-28",
+   "type": "choice",
+   "q": "Would you like white wine or ___?",
+   "options": [
+    "red one",
+    "the red ones",
+    "red",
+    "a red"
+   ],
+   "answer": 2,
+   "why": "*wine* — нелічильний іменник, тому *one* не потрібне: прикметник лишається сам — *white wine or red?* *red one* і *the red ones* можливі тільки з лічильними іменниками (*the red shirt / the red one*); *a red* — прикметник з *a* сам не стоїть."
+  },
+  {
+   "id": "adjectives-without-noun-29",
+   "type": "fill",
+   "q": "Life in big cities is hard for ___. (бідні як група)",
+   "answer": [
+    "the poor",
+    "poor people"
+   ],
+   "why": "Уся група людей — *the* + прикметник без *-s*: *the poor*. Те саме з іменником і без артикля: *poor people*.",
+   "hint": "(poor)"
+  },
+  {
+   "id": "adjectives-without-noun-30",
+   "type": "fill",
+   "q": "The French ___ proud of their cuisine.",
+   "answer": [
+    "are"
+   ],
+   "why": "*the French* — французи як народ, тому дієслово в множині: *are*. На множину вказує й *their*.",
+   "hint": "(be)"
+  },
+  {
+   "id": "adjectives-without-noun-31",
+   "type": "fill",
+   "q": "After the earthquake, doctors treated ___ in tents. (поранених)",
+   "answer": [
+    "the injured",
+    "injured people"
+   ],
+   "why": "*the injured* — поранені: *the* + прикметник без *-s*. Можна й з іменником: *injured people*.",
+   "hint": "(injured)"
+  },
+  {
+   "id": "adjectives-without-noun-32",
+   "type": "fill",
+   "q": "The unexpected often ___ when you travel.",
+   "answer": [
+    "happens"
+   ],
+   "why": "*the unexpected* — абстрактне «несподіване», тому дієслово в однині з *-s*: *happens*. Множину беруть лише назви груп людей (*the young travel*).",
+   "hint": "(happen)"
+  },
+  {
+   "id": "adjectives-without-noun-33",
+   "type": "fill",
+   "q": "The homeless often ___ nowhere to sleep.",
+   "answer": [
+    "have"
+   ],
+   "why": "*the homeless* — група людей, тому дієслово в множині: *have*, а не *has*.",
+   "hint": "(have)"
+  },
+  {
+   "id": "adjectives-without-noun-34",
+   "type": "fill",
+   "q": "I'm throwing away these old boots. I'm going to buy new ___.",
+   "answer": [
+    "ones"
+   ],
+   "why": "*ones* замінює лічильний іменник у множині (*boots*): *new ones*. Сам прикметник *new* без іменника тут стояти не може."
+  },
+  {
+   "id": "adjectives-without-noun-35",
+   "type": "fill",
+   "q": "Marta is from Warsaw. She's a ___.",
+   "answer": [
+    "Pole"
+   ],
+   "why": "Для деяких національностей є окремий іменник: *a Pole* — поляк чи полька (множина *Poles*). *Polish* — лише прикметник: *She's Polish.*",
+   "hint": "(іменник: поляк / полька)"
+  },
+  {
+   "id": "adjectives-without-noun-36",
+   "type": "fill",
+   "q": "___ invented paper about two thousand years ago. (китайці)",
+   "answer": [
+    "The Chinese"
+   ],
+   "why": "Національність на *-ese* не має форми з *-s*, тому народ загалом — *the Chinese*.",
+   "hint": "(Chinese)"
+  },
+  {
+   "id": "adjectives-without-noun-37",
+   "type": "order",
+   "words": [
+    "The",
+    "elderly",
+    "need",
+    "more",
+    "support"
+   ],
+   "answer": [
+    "The elderly need more support"
+   ],
+   "why": "*the elderly* — літні люди як група; дієслово в множині: *need* без *-s*.",
+   "hint": "Літні люди потребують більше підтримки."
+  },
+  {
+   "id": "adjectives-without-noun-38",
+   "type": "order",
+   "words": [
+    "The",
+    "French",
+    "are",
+    "proud",
+    "of",
+    "their",
+    "food"
+   ],
+   "answer": [
+    "The French are proud of their food"
+   ],
+   "why": "*the French* — французи як народ, тому *are*.",
+   "hint": "Французи пишаються своєю кухнею."
+  },
+  {
+   "id": "adjectives-without-noun-39",
+   "type": "order",
+   "words": [
+    "The",
+    "young",
+    "and",
+    "the",
+    "old",
+    "think",
+    "differently"
+   ],
+   "answer": [
+    "The young and the old think differently",
+    "The old and the young think differently"
+   ],
+   "why": "*the young*, *the old* — групи людей; прикметники без *-s*, дієслово *think* у множині.",
+   "hint": "Молодь і старші думають по-різному."
+  },
+  {
+   "id": "adjectives-without-noun-40",
+   "type": "order",
+   "words": [
+    "He",
+    "always",
+    "tries",
+    "to",
+    "do",
+    "the",
+    "impossible"
+   ],
+   "answer": [
+    "He always tries to do the impossible"
+   ],
+   "why": "*the impossible* — абстрактне «неможливе»: *the* + прикметник без іменника.",
+   "hint": "Він завжди намагається зробити неможливе."
+  },
+  {
+   "id": "adjectives-without-noun-41",
+   "type": "order",
+   "words": [
+    "She",
+    "is",
+    "the",
+    "tallest",
+    "in",
+    "her",
+    "class"
+   ],
+   "answer": [
+    "She is the tallest in her class"
+   ],
+   "why": "Після найвищого ступеня іменник не повторюємо: *the tallest* (= the tallest student).",
+   "hint": "Вона найвища у своєму класі."
   }
  ]
 }

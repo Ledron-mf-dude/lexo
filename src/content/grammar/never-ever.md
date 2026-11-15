@@ -31,6 +31,11 @@ tags: [never, ever, have you ever, the best I've ever, hardly ever, if you ever,
 - ***hardly ever*** = майже ніколи: *I **hardly ever** drink coffee.*
 - ***ever since*** = відтоді: *We've been friends **ever since**.*
 - ***forever*** = назавжди.
+- ***than ever (before)*** = ніж будь-коли: *Prices are higher **than ever**.*
+
+## Порядок слів
+
+*never* і *ever* стоять перед основним дієсловом, але після *be* і після першого допоміжного: *She **never** cooks.* / *He is **never** late.* / *I have **never** tried it.* / *Have you **ever** tried it?* У заборонах — на початку: ***Never** do that again!* (= *Don't **ever** do that again!*)
 
 ## Як вибрати
 
@@ -51,3 +56,5 @@ tags: [never, ever, have you ever, the best I've ever, hardly ever, if you ever,
 - ✗ *If you never come to London, let me know.* → ✓ *If you **ever** come to London, let me know.*
 - ✗ *This is the worst meal I've never had.* → ✓ *This is the worst meal I've **ever** had.*
 - ✗ *Nobody never tells me anything.* → ✓ *Nobody **ever** tells me anything.*
+- ✗ *I hardly never go to the theatre.* → ✓ *I hardly **ever** go to the theatre.*
+- ✗ *She is late never for work.* → ✓ *She is **never late** for work.*

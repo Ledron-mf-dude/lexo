@@ -5,12 +5,12 @@
    "type": "choice",
    "q": "She ___ me she would be late.",
    "options": [
-    "said",
     "told",
+    "said",
     "spoke",
     "talked"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*tell* вимагає особи одразу після себе: *She told me…* *said* без особи (*She said that…*) або з *to* (*said to me*)."
   },
   {
@@ -18,12 +18,12 @@
    "type": "choice",
    "q": "What did he ___ to you?",
    "options": [
-    "say",
     "tell",
+    "say",
     "speak",
     "talk"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "*say* + що + *to* + кому: *What did he say to you?* *tell* потребувало б особи без *to*."
   },
   {
@@ -32,11 +32,11 @@
    "q": "Could you ___ me your car for the weekend?",
    "options": [
     "borrow",
-    "lend",
     "take",
+    "lend",
     "keep"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*lend* — дати в борг: *lend me your car*. *borrow* — взяти в борг."
   },
   {
@@ -45,11 +45,11 @@
    "q": "Can I ___ your charger? Mine is broken.",
    "options": [
     "lend",
-    "borrow",
+    "bring",
     "give",
-    "bring"
+    "borrow"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*borrow* — взяти в когось на час: *Can I borrow your charger?* *lend* — дати комусь на час (я тобі), а тут прошу взяти в тебе; *give* — подарувати; *bring* — принести."
   },
   {
@@ -57,12 +57,12 @@
    "type": "choice",
    "q": "___ me to call the dentist tomorrow.",
    "options": [
-    "Remember",
     "Remind",
+    "Remember",
     "Recall",
     "Memorise"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*remind somebody to do* — нагадати комусь. *remember* — пам'ятати самому."
   },
   {
@@ -84,11 +84,11 @@
    "q": "Two men ___ the jewellery shop last night.",
    "options": [
     "stole",
-    "robbed",
     "thieved",
+    "robbed",
     "took off"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "*rob* + місце чи людина (пограбувати), *steal* + річ (вкрасти): *robbed the shop*, *stole the jewellery*."
   },
   {
@@ -97,11 +97,11 @@
    "q": "Our team ___ them 2–1.",
    "options": [
     "won",
-    "beat",
+    "gained",
     "earned",
-    "gained"
+    "beat"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*beat* + суперник (перемогти когось), *win* + гра чи приз: *beat them*, *won the match*."
   },
   {
@@ -109,12 +109,12 @@
    "type": "choice",
    "q": "How much does a nurse ___ in your country?",
    "options": [
-    "win",
     "earn",
+    "win",
     "gain",
     "beat"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*earn* — заробляти працею. *win* — вигравати."
   },
   {
@@ -136,11 +136,11 @@
    "q": "Shh! ___! Can you hear that?",
    "options": [
     "Hear",
-    "Listen",
     "Listen to",
+    "Listen",
     "Look"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Без додатка — *Listen!* *Listen to* вимагає продовження (*listen to me*)."
   },
   {
@@ -149,11 +149,11 @@
    "q": "The trip was great ___. We laughed all day.",
    "options": [
     "funny",
-    "fun",
+    "fan",
     "funnily",
-    "fan"
+    "fun"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "*fun* — весело, приємно: *great fun*. *funny* — смішний."
   },
   {
@@ -161,12 +161,12 @@
    "type": "choice",
    "q": "The price of petrol has ___ again.",
    "options": [
-    "raised",
     "risen",
+    "raised",
     "rose",
     "arisen"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "*rise – rose – risen* — підніматися самому (без додатка). *raise* — піднімати щось."
   },
   {
@@ -255,6 +255,206 @@
    ],
    "why": "*tell a story* — розповідати історію; *funny* — смішний (а *fun* — весело).",
    "hint": "Вона розповіла нам смішну історію."
+  },
+  {
+   "id": "confusing-words-21",
+   "type": "choice",
+   "q": "Can you ___ a bit louder? We can't hear you at the back.",
+   "options": [
+    "say",
+    "tell",
+    "speak",
+    "talk to"
+   ],
+   "answer": 2,
+   "why": "*Speak* — говорити як процес (голосно, тихо, повільно): *speak louder*. *Say* і *tell* вимагають того, що саме сказано; *talk to* — потребує співрозмовника."
+  },
+  {
+   "id": "confusing-words-22",
+   "type": "choice",
+   "q": "We ___ for hours about our plans for the summer.",
+   "options": [
+    "talked",
+    "told",
+    "said",
+    "spoke to"
+   ],
+   "answer": 0,
+   "why": "*Talk about* — розмовляти, обговорювати (неформально, удвох чи в групі). *Tell* і *say* потребують додатка; *spoke to* — бракує, з ким."
+  },
+  {
+   "id": "confusing-words-23",
+   "type": "choice",
+   "q": "Could you ___ the children to school today? I'm busy.",
+   "options": [
+    "bring",
+    "carry",
+    "take",
+    "fetch"
+   ],
+   "answer": 2,
+   "why": "*Take* — відвезти звідси туди (від мовця). *Bring* — принести сюди, до мовця; *fetch* — сходити й принести назад."
+  },
+  {
+   "id": "confusing-words-24",
+   "type": "choice",
+   "q": "Please ___ your photos when you come to visit us.",
+   "options": [
+    "take",
+    "bring",
+    "carry off",
+    "lead"
+   ],
+   "answer": 1,
+   "why": "*Bring* — принести туди, де мовець (до нас у гості). *Take* означав би рух від мовця."
+  },
+  {
+   "id": "confusing-words-25",
+   "type": "choice",
+   "q": "I can't ___ where I put my keys.",
+   "options": [
+    "remind",
+    "remember",
+    "memory",
+    "recall to"
+   ],
+   "answer": 1,
+   "why": "*Remember* — пам'ятати, згадати самому. *Remind* — нагадати комусь іншому: *remind me*."
+  },
+  {
+   "id": "confusing-words-26",
+   "type": "choice",
+   "q": "Be careful — your trousers are a bit ___. You need a belt.",
+   "options": [
+    "lose",
+    "lost",
+    "loose",
+    "loss"
+   ],
+   "answer": 2,
+   "why": "*Loose* (з одним звуком [s]) — вільний, завеликий (про одяг). *Lose* — дієслово «загубити», *lost* — його форма, *loss* — іменник «втрата»."
+  },
+  {
+   "id": "confusing-words-27",
+   "type": "choice",
+   "q": "Someone ___ my bike from outside the shop.",
+   "options": [
+    "robbed",
+    "stole",
+    "stolen",
+    "robbed of"
+   ],
+   "answer": 1,
+   "why": "*Steal* + річ (вкрасти щось): *stole my bike*. *Rob* + людина чи місце: *They robbed the bank.*"
+  },
+  {
+   "id": "confusing-words-28",
+   "type": "choice",
+   "q": "Did you ___ the match on Saturday?",
+   "options": [
+    "earn",
+    "beat",
+    "gain",
+    "win"
+   ],
+   "answer": 3,
+   "why": "*Win* + гра, матч, приз: *win the match*. *Beat* + суперник (*beat the other team*), *earn* — заробити працею."
+  },
+  {
+   "id": "confusing-words-29",
+   "type": "choice",
+   "q": "My parents taught me ___ when I was five.",
+   "options": [
+    "to swim",
+    "swimming to",
+    "swim",
+    "to swimming"
+   ],
+   "answer": 0,
+   "why": "*Teach somebody to do something* — навчити когось щось робити: *taught me to swim*. *Learn* — вчитися самому: *I learned to swim*."
+  },
+  {
+   "id": "confusing-words-30",
+   "type": "choice",
+   "q": "She ___ the box on the table and left.",
+   "options": [
+    "lay",
+    "lied",
+    "laid",
+    "lain"
+   ],
+   "answer": 2,
+   "why": "*Lay – laid – laid* — класти щось (з додатком): *laid the box*. *Lie – lay – lain* — лежати (без додатка), *lie – lied* — брехати. Див. «Lay чи lie»."
+  },
+  {
+   "id": "confusing-words-31",
+   "type": "choice",
+   "q": "I'm ___ English at university.",
+   "options": [
+    "learning to",
+    "teaching me",
+    "studying",
+    "learning of"
+   ],
+   "answer": 2,
+   "why": "*Study* — вивчати предмет (систематично, в закладі): *study English at university*. Можна й *learn English*, але без *to* чи *of*."
+  },
+  {
+   "id": "confusing-words-32",
+   "type": "fill",
+   "q": "Could you ___ me the way to the station?",
+   "answer": [
+    "tell",
+    "show"
+   ],
+   "why": "*Tell somebody the way* — пояснити дорогу словами; *show somebody the way* — показати (можна й рукою чи провівши). Обидва правильні. *Say* тут неможливе: після нього не ставлять особу без *to*."
+  },
+  {
+   "id": "confusing-words-33",
+   "type": "fill",
+   "q": "Sorry, I didn't ___ what you said — it's very noisy here.",
+   "answer": [
+    "hear",
+    "catch"
+   ],
+   "why": "*Hear* — почути (сприйняти звук). *Listen* — свідомо слухати й вимагає *to* перед додатком. У розмові також *catch* — «розчути»."
+  },
+  {
+   "id": "confusing-words-34",
+   "type": "fill",
+   "q": "Don't ___ the bus — it's the last one tonight!",
+   "answer": [
+    "miss"
+   ],
+   "why": "*Miss* — не встигнути (на транспорт), пропустити. *Lose* — загубити."
+  },
+  {
+   "id": "confusing-words-35",
+   "type": "fill",
+   "q": "The comedian was really ___ — we couldn't stop laughing.",
+   "answer": [
+    "funny"
+   ],
+   "why": "*Funny* — смішний, кумедний. *Fun* — приємний, веселий (про час, подію): *The party was fun.*"
+  },
+  {
+   "id": "confusing-words-36",
+   "type": "order",
+   "words": [
+    "Can",
+    "I",
+    "borrow",
+    "your",
+    "pen",
+    "for",
+    "a",
+    "minute"
+   ],
+   "answer": [
+    "Can I borrow your pen for a minute"
+   ],
+   "why": "*Borrow* — позичити в когось: *Can I borrow your pen?*",
+   "hint": "Можна позичити твою ручку на хвилинку?"
   }
  ]
 }

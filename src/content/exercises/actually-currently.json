@@ -1,0 +1,221 @@
+{
+ "questions": [
+  {
+   "id": "actually-currently-1",
+   "type": "choice",
+   "q": "He looks about twenty, but he's ___ thirty-five.",
+   "options": [
+    "currently",
+    "at the moment",
+    "actually",
+    "actual"
+   ],
+   "answer": 2,
+   "why": "Контраст із враженням, «насправді» — *actually*. *currently* — «зараз»; *actual* — прикметник."
+  },
+  {
+   "id": "actually-currently-2",
+   "type": "choice",
+   "q": "Our office is ___ closed for renovation.",
+   "options": [
+    "actually",
+    "currently",
+    "actual",
+    "current"
+   ],
+   "answer": 1,
+   "why": "«Наразі зачинений» — прислівник *currently*. *actually* означає «насправді», а не «зараз»."
+  },
+  {
+   "id": "actually-currently-3",
+   "type": "choice",
+   "q": "What's your ___ address? — I moved last month.",
+   "options": [
+    "current",
+    "actual",
+    "currently",
+    "topical"
+   ],
+   "answer": 0,
+   "why": "«Поточна адреса» — *current address*. *actual* — «справжній», не «теперішній»."
+  },
+  {
+   "id": "actually-currently-4",
+   "type": "choice",
+   "q": "This article is no longer ___ — the law has changed.",
+   "options": [
+    "actual",
+    "actually",
+    "currently",
+    "relevant"
+   ],
+   "answer": 3,
+   "why": "«Вже не актуальна» — *no longer relevant*. *actual* — хибний друг «актуальний»."
+  },
+  {
+   "id": "actually-currently-5",
+   "type": "choice",
+   "q": "\"So you're from Lviv?\" — \"___, I'm from Ternopil.\"",
+   "options": [
+    "Currently",
+    "At the moment",
+    "Actually",
+    "Actual"
+   ],
+   "answer": 2,
+   "why": "Ввічливе виправлення — *Actually, …*. *Currently* стосується часу."
+  },
+  {
+   "id": "actually-currently-6",
+   "type": "choice",
+   "q": "I'm sorry, she's in a meeting ___.",
+   "options": [
+    "actually",
+    "at the moment",
+    "actual",
+    "current"
+   ],
+   "answer": 1,
+   "why": "«Зараз, у цей момент» — *at the moment*."
+  },
+  {
+   "id": "actually-currently-7",
+   "type": "choice",
+   "q": "The ___ cost of the repair was twice the estimate.",
+   "options": [
+    "actual",
+    "current",
+    "currently",
+    "topical"
+   ],
+   "answer": 0,
+   "why": "«Реальна, фактична вартість» — *the actual cost*. *current cost* — «поточна»; тут контраст із оцінкою."
+  },
+  {
+   "id": "actually-currently-8",
+   "type": "choice",
+   "q": "Please make sure your contact details are ___.",
+   "options": [
+    "actual",
+    "actually",
+    "currently",
+    "up to date"
+   ],
+   "answer": 3,
+   "why": "«Актуальні, оновлені дані» — *up to date*."
+  },
+  {
+   "id": "actually-currently-9",
+   "type": "fill",
+   "q": "I didn't expect much, but I ___ enjoyed the concert.",
+   "answer": [
+    "actually",
+    "really"
+   ],
+   "why": "Несподівано для себе — *actually* (також *really*).",
+   "hint": "(насправді)"
+  },
+  {
+   "id": "actually-currently-10",
+   "type": "fill",
+   "q": "She is ___ studying for a master's degree in Kraków.",
+   "answer": [
+    "currently",
+    "now"
+   ],
+   "why": "«Наразі» — *currently* (також *now*).",
+   "hint": "(наразі)"
+  },
+  {
+   "id": "actually-currently-11",
+   "type": "fill",
+   "q": "What's the ___ exchange rate for the euro?",
+   "answer": [
+    "current"
+   ],
+   "why": "«Поточний курс» — *current*.",
+   "hint": "(поточний)"
+  },
+  {
+   "id": "actually-currently-12",
+   "type": "fill",
+   "q": "Unemployment is a very ___ issue in our region right now.",
+   "answer": [
+    "topical",
+    "relevant",
+    "important",
+    "pressing"
+   ],
+   "why": "«Актуальна тема» — *topical / relevant / pressing*, не *actual*.",
+   "hint": "(актуальний)"
+  },
+  {
+   "id": "actually-currently-13",
+   "type": "fill",
+   "q": "Is this discount still ___? — Yes, until Sunday.",
+   "answer": [
+    "valid",
+    "available",
+    "on"
+   ],
+   "why": "«Чи ще діє пропозиція» — *valid / available / on*.",
+   "hint": "(актуальна)"
+  },
+  {
+   "id": "actually-currently-14",
+   "type": "order",
+   "words": [
+    "I",
+    "am",
+    "currently",
+    "looking",
+    "for",
+    "a",
+    "new",
+    "job"
+   ],
+   "answer": [
+    "I am currently looking for a new job",
+    "Currently I am looking for a new job",
+    "I am looking for a new job currently"
+   ],
+   "why": "«Наразі» — *currently* або *at the moment*, не *actually*."
+  },
+  {
+   "id": "actually-currently-15",
+   "type": "order",
+   "words": [
+    "Actually",
+    "I",
+    "have",
+    "never",
+    "been",
+    "to",
+    "London"
+   ],
+   "answer": [
+    "Actually I have never been to London",
+    "I have actually never been to London"
+   ],
+   "why": "*actually* — «насправді», виправлення хибного припущення."
+  },
+  {
+   "id": "actually-currently-16",
+   "type": "order",
+   "words": [
+    "What",
+    "is",
+    "the",
+    "current",
+    "situation",
+    "in",
+    "the",
+    "country"
+   ],
+   "answer": [
+    "What is the current situation in the country"
+   ],
+   "why": "*current situation* — поточна ситуація."
+  }
+ ]
+}

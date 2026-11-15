@@ -303,6 +303,188 @@
     "There's"
    ],
    "why": "*It's no use* + *-ing* — «марно…»: *It's no use arguing with him.* У розмові кажуть і *There's no use…*, тому приймаємо обидва."
+  },
+  {
+   "id": "there-vs-it-25",
+   "type": "choice",
+   "q": "There's a parcel for you. ___ on the kitchen table.",
+   "options": [
+    "There's",
+    "Is",
+    "It's",
+    "They're"
+   ],
+   "answer": 2,
+   "why": "*There's* уже ввело посилку; далі про відому річ кажемо *It*: *It's on the kitchen table.* Друге *There's* потребувало б нового іменника; *Is* без підмета неможливе; *They're* — множина."
+  },
+  {
+   "id": "there-vs-it-26",
+   "type": "choice",
+   "q": "There's a pharmacy near here, ___?",
+   "options": [
+    "isn't it",
+    "is there",
+    "doesn't it",
+    "isn't there"
+   ],
+   "answer": 3,
+   "why": "У тегу повторюється той самий формальний підмет: *There's…, isn't there?* *isn't it* було б після *It's…*; після ствердження тег заперечний, тому не *is there*."
+  },
+  {
+   "id": "there-vs-it-27",
+   "type": "choice",
+   "q": "___ must be a reason why she left so early.",
+   "options": [
+    "It",
+    "This",
+    "There",
+    "They"
+   ],
+   "answer": 2,
+   "why": "Повідомляємо, що причина існує (нова інформація), тому *There must be a reason.* Після *there* може стояти модальне + *be*. *It must be a reason* вказувало б на вже названу річ, якої тут немає."
+  },
+  {
+   "id": "there-vs-it-28",
+   "type": "choice",
+   "q": "___ seem to be two ways to solve this.",
+   "options": [
+    "It",
+    "They",
+    "These",
+    "There"
+   ],
+   "answer": 3,
+   "why": "*seem to be two ways* = «схоже, є два способи» — існування, тому *There*. Дієслово *seem* без *-s* узгоджене з *two ways*; з *It* було б *It seems…*, тож *It seem* неможливе."
+  },
+  {
+   "id": "there-vs-it-29",
+   "type": "choice",
+   "q": "Hurry up! ___ someone waiting for you downstairs.",
+   "options": [
+    "It's",
+    "He's",
+    "There's",
+    "Is"
+   ],
+   "answer": 2,
+   "why": "Нова невідома особа вводиться через *There's* + іменник + *-ing*: *There's someone waiting for you.* *It's someone waiting* так не вживають; *He's someone* не має сенсу без попередньої згадки."
+  },
+  {
+   "id": "there-vs-it-30",
+   "type": "choice",
+   "q": "___ was a pity that you couldn't come to the wedding.",
+   "options": [
+    "There",
+    "What",
+    "This",
+    "It"
+   ],
+   "answer": 3,
+   "why": "Справжній підмет — *that you couldn't come*, він стоїть у кінці, а на початку — формальне *It*: *It was a pity that…* *There* вводить іменник, який існує, а не оцінку."
+  },
+  {
+   "id": "there-vs-it-31",
+   "type": "choice",
+   "q": "It's cold today, ___?",
+   "options": [
+    "isn't there",
+    "is it",
+    "isn't it",
+    "doesn't it"
+   ],
+   "answer": 2,
+   "why": "Після *It's…* тег теж з *it*: *It's cold today, isn't it?* *isn't there* — після *There's…*; ствердження вимагає заперечного тегу, тому не *is it*."
+  },
+  {
+   "id": "there-vs-it-32",
+   "type": "fill",
+   "q": "I can't cook dinner. ___ is nothing to eat in the fridge.",
+   "answer": [
+    "There"
+   ],
+   "why": "*There is nothing to eat* — «нема чого їсти»: повідомляємо про (не)існування, тому *There*. Схема *there is* + іменник / *nothing* + *to*-інфінітив."
+  },
+  {
+   "id": "there-vs-it-33",
+   "type": "fill",
+   "q": "___ was a long silence after his words. Then everybody started talking.",
+   "answer": [
+    "There"
+   ],
+   "why": "*a long silence* — нова інформація («запала довга тиша»), тому *There was a long silence.* *It was a long silence* описувало б уже згадану тишу."
+  },
+  {
+   "id": "there-vs-it-34",
+   "type": "fill",
+   "q": "___ doesn't matter what you wear. Just come!",
+   "answer": [
+    "It"
+   ],
+   "why": "Справжній підмет — підрядне *what you wear*; його місце на початку займає формальне *It*: *It doesn't matter what you wear.*"
+  },
+  {
+   "id": "there-vs-it-35",
+   "type": "fill",
+   "q": "___ is a pleasure to work with you.",
+   "answer": [
+    "It"
+   ],
+   "why": "*It is a pleasure to* + дієслово: *it* заступає інфінітив *to work with you*. Після *There is* мала б іти нова річ, що існує, а не оцінка дії."
+  },
+  {
+   "id": "there-vs-it-36",
+   "type": "order",
+   "words": [
+    "There",
+    "must",
+    "be",
+    "a",
+    "mistake",
+    "in",
+    "the",
+    "bill"
+   ],
+   "answer": [
+    "There must be a mistake in the bill"
+   ],
+   "hint": "У рахунку, мабуть, помилка.",
+   "why": "*There* + модальне + *be* + іменник: *There must be a mistake…* *be* пропускати не можна."
+  },
+  {
+   "id": "there-vs-it-37",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "kind",
+    "of",
+    "you",
+    "to",
+    "help",
+    "me"
+   ],
+   "answer": [
+    "It was kind of you to help me"
+   ],
+   "hint": "Було люб'язно з твого боку допомогти мені.",
+   "why": "*It was* + прикметник + *of you* + *to*-інфінітив: формальне *it* заступає *to help me*."
+  },
+  {
+   "id": "there-vs-it-38",
+   "type": "order",
+   "words": [
+    "There",
+    "is",
+    "nothing",
+    "to",
+    "worry",
+    "about"
+   ],
+   "answer": [
+    "There is nothing to worry about"
+   ],
+   "hint": "Нема про що хвилюватися.",
+   "why": "*There is nothing to* + дієслово; прийменник *about* лишається в кінці: *nothing to worry about*."
   }
  ]
 }

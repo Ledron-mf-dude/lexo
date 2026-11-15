@@ -1,0 +1,390 @@
+{
+ "questions": [
+  {
+   "id": "collective-nouns-1",
+   "type": "choice",
+   "q": "The police ___ looking for the driver.",
+   "options": [
+    "is",
+    "are",
+    "has",
+    "was"
+   ],
+   "answer": 1,
+   "why": "*police* — завжди множина: *The police are looking…*"
+  },
+  {
+   "id": "collective-nouns-2",
+   "type": "choice",
+   "q": "The news ___ good today.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "have"
+   ],
+   "answer": 0,
+   "why": "*news* — однина, хоч і на *-s*: *The news is good.*"
+  },
+  {
+   "id": "collective-nouns-3",
+   "type": "choice",
+   "q": "Where ___ my glasses? I can't find them.",
+   "options": [
+    "is",
+    "was",
+    "does",
+    "are"
+   ],
+   "answer": 3,
+   "why": "*glasses* (окуляри) — парний предмет, множина: *Where are my glasses?*"
+  },
+  {
+   "id": "collective-nouns-4",
+   "type": "choice",
+   "q": "I need a new ___ of jeans.",
+   "options": [
+    "piece",
+    "couple",
+    "pair",
+    "set"
+   ],
+   "answer": 2,
+   "why": "Парні речі рахують через *a pair of*: *a pair of jeans*."
+  },
+  {
+   "id": "collective-nouns-5",
+   "type": "choice",
+   "q": "Physics ___ my favourite subject at school.",
+   "options": [
+    "were",
+    "was",
+    "are",
+    "have been"
+   ],
+   "answer": 1,
+   "why": "Назви наук на *-ics* — однина: *Physics was…*"
+  },
+  {
+   "id": "collective-nouns-6",
+   "type": "choice",
+   "q": "My clothes ___ still wet.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "has"
+   ],
+   "answer": 0,
+   "why": "*clothes* — тільки множина: *My clothes are…*"
+  },
+  {
+   "id": "collective-nouns-7",
+   "type": "choice",
+   "q": "The number of students ___ growing every year.",
+   "options": [
+    "are",
+    "have",
+    "were",
+    "is"
+   ],
+   "answer": 3,
+   "why": "*the number of* — «кількість», дієслово в однині: *is growing*."
+  },
+  {
+   "id": "collective-nouns-8",
+   "type": "choice",
+   "q": "A number of students ___ complained about the food.",
+   "options": [
+    "has",
+    "is",
+    "have",
+    "was"
+   ],
+   "answer": 2,
+   "why": "*a number of* — «чимало», дієслово в множині: *have complained*."
+  },
+  {
+   "id": "collective-nouns-9",
+   "type": "choice",
+   "q": "These scissors ___ cut very well.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't",
+    "hasn't"
+   ],
+   "answer": 1,
+   "why": "*scissors* — множина: *These scissors don't cut…*"
+  },
+  {
+   "id": "collective-nouns-10",
+   "type": "choice",
+   "q": "A ___ stopped us and asked for our documents.",
+   "options": [
+    "police officer",
+    "police",
+    "polices",
+    "police's"
+   ],
+   "answer": 0,
+   "why": "Одна людина — *a police officer*. *a police* неможливо: *police* — множина без артикля *a*."
+  },
+  {
+   "id": "collective-nouns-11",
+   "type": "choice",
+   "q": "In American English: The government ___ announced new taxes.",
+   "options": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "answer": 3,
+   "why": "В AmE збірні іменники майже завжди з однинним дієсловом: *The government has announced…* (BrE також *have*)."
+  },
+  {
+   "id": "collective-nouns-12",
+   "type": "choice",
+   "q": "Fifty euros ___ too much for a T-shirt.",
+   "options": [
+    "are",
+    "were",
+    "is",
+    "have"
+   ],
+   "answer": 2,
+   "why": "Сума грошей як одне ціле — однина: *Fifty euros is too much.*"
+  },
+  {
+   "id": "collective-nouns-13",
+   "type": "choice",
+   "q": "The stairs ___ very steep, so be careful.",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "has"
+   ],
+   "answer": 1,
+   "why": "*stairs* — множина: *The stairs are steep.*"
+  },
+  {
+   "id": "collective-nouns-14",
+   "type": "choice",
+   "q": "There ___ two people waiting outside.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "has"
+   ],
+   "answer": 0,
+   "why": "*people* — множина від *person*: *There are two people.*"
+  },
+  {
+   "id": "collective-nouns-15",
+   "type": "choice",
+   "q": "This TV series ___ really popular in Ukraine.",
+   "options": [
+    "are",
+    "were",
+    "have",
+    "is"
+   ],
+   "answer": 3,
+   "why": "*series* однаковий в однині й множині; *This* показує однину: *This series is…*"
+  },
+  {
+   "id": "collective-nouns-16",
+   "type": "fill",
+   "q": "Many people ___ (be) afraid of flying.",
+   "answer": [
+    "are"
+   ],
+   "why": "*people* — множина: *Many people are…*",
+   "hint": "(теперішній час)"
+  },
+  {
+   "id": "collective-nouns-17",
+   "type": "fill",
+   "q": "I bought two ___ of shoes in the sale.",
+   "answer": [
+    "pairs"
+   ],
+   "why": "*two pairs of shoes* — дві пари."
+  },
+  {
+   "id": "collective-nouns-18",
+   "type": "fill",
+   "q": "Measles ___ (be) a dangerous disease.",
+   "answer": [
+    "is"
+   ],
+   "why": "Назви хвороб на *-s* — однина: *Measles is…*",
+   "hint": "(теперішній час)"
+  },
+  {
+   "id": "collective-nouns-19",
+   "type": "fill",
+   "q": "The cattle ___ (be) in the field last night.",
+   "answer": [
+    "were"
+   ],
+   "why": "*cattle* — завжди множина: *were*."
+  },
+  {
+   "id": "collective-nouns-20",
+   "type": "fill",
+   "q": "My savings ___ (be) in the bank.",
+   "answer": [
+    "are"
+   ],
+   "why": "*savings* — тільки множина: *are*.",
+   "hint": "(теперішній час)"
+  },
+  {
+   "id": "collective-nouns-21",
+   "type": "fill",
+   "q": "She works as a member of ___ at the hospital.",
+   "answer": [
+    "staff"
+   ],
+   "why": "Один працівник — *a member of staff*, а не *a staff*.",
+   "hint": "(персонал)"
+  },
+  {
+   "id": "collective-nouns-22",
+   "type": "fill",
+   "q": "This pair of trousers ___ (be) too small for me.",
+   "answer": [
+    "is"
+   ],
+   "why": "Після *a / this pair of* дієслово в однині: *This pair … is*.",
+   "hint": "(теперішній час)"
+  },
+  {
+   "id": "collective-nouns-23",
+   "type": "fill",
+   "q": "Your pyjamas ___ (be) on the bed.",
+   "answer": [
+    "are"
+   ],
+   "why": "*pyjamas* — парний одяг, множина: *are*.",
+   "hint": "(теперішній час)"
+  },
+  {
+   "id": "collective-nouns-24",
+   "type": "fill",
+   "q": "Economics ___ (be) a popular subject at our university.",
+   "answer": [
+    "is"
+   ],
+   "why": "Наука на *-ics* — однина: *Economics is…*",
+   "hint": "(теперішній час)"
+  },
+  {
+   "id": "collective-nouns-25",
+   "type": "order",
+   "words": [
+    "The",
+    "police",
+    "are",
+    "looking",
+    "for",
+    "a",
+    "witness"
+   ],
+   "answer": [
+    "The police are looking for a witness"
+   ],
+   "why": "*police* — множина: *are looking*.",
+   "hint": "Поліція шукає свідка."
+  },
+  {
+   "id": "collective-nouns-26",
+   "type": "order",
+   "words": [
+    "My",
+    "glasses",
+    "are",
+    "on",
+    "the",
+    "table"
+   ],
+   "answer": [
+    "My glasses are on the table"
+   ],
+   "why": "*glasses* — множина: *are*.",
+   "hint": "Мої окуляри на столі."
+  },
+  {
+   "id": "collective-nouns-27",
+   "type": "order",
+   "words": [
+    "The",
+    "news",
+    "is",
+    "very",
+    "good",
+    "today"
+   ],
+   "answer": [
+    "The news is very good today",
+    "Today the news is very good"
+   ],
+   "why": "*news* — однина: *is*.",
+   "hint": "Сьогодні новини дуже хороші."
+  },
+  {
+   "id": "collective-nouns-28",
+   "type": "order",
+   "words": [
+    "I",
+    "need",
+    "a",
+    "new",
+    "pair",
+    "of",
+    "trousers"
+   ],
+   "answer": [
+    "I need a new pair of trousers"
+   ],
+   "why": "Парний одяг лічимо через *a pair of*.",
+   "hint": "Мені потрібні нові штани."
+  },
+  {
+   "id": "collective-nouns-29",
+   "type": "order",
+   "words": [
+    "Many",
+    "people",
+    "were",
+    "waiting",
+    "outside"
+   ],
+   "answer": [
+    "Many people were waiting outside"
+   ],
+   "why": "*people* — множина: *were*.",
+   "hint": "Багато людей чекали надворі."
+  },
+  {
+   "id": "collective-nouns-30",
+   "type": "order",
+   "words": [
+    "Mathematics",
+    "is",
+    "my",
+    "favourite",
+    "subject"
+   ],
+   "answer": [
+    "Mathematics is my favourite subject"
+   ],
+   "why": "Наука на *-ics* — однина: *is*.",
+   "hint": "Математика — мій улюблений предмет."
+  }
+ ]
+}

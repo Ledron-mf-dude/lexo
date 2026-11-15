@@ -118,9 +118,10 @@
    "type": "fill",
    "q": "It smells ___ fresh bread in here.",
    "answer": [
-    "like"
+    "like",
+    "of"
    ],
-   "why": "Схожість запаху — *smell like*."
+   "why": "Схожість запаху — *smell like* + іменник (також *smell of fresh bread* — «пахне хлібом»). *as* після дієслів відчуттів перед іменником не вживають."
   },
   {
    "id": "like-as-11",
@@ -150,6 +151,107 @@
     "For forty years my grandfather worked as an engineer"
    ],
    "why": "Професія — *worked as an engineer*."
+  },
+  {
+   "id": "like-as-13",
+   "type": "choice",
+   "q": "___, the bus was ten minutes late this morning.",
+   "options": [
+    "As usually",
+    "As usual",
+    "Such as usual",
+    "As if usual"
+   ],
+   "answer": 1,
+   "why": "«Як зазвичай» — сталий вираз *as usual*, із прикметником *usual*. *As usually* — типова помилка: прислівник тут не вживають; *Such as* вводить приклади; *As if* стоїть перед реченням."
+  },
+  {
+   "id": "like-as-14",
+   "type": "choice",
+   "q": "I love citrus fruit, ___ oranges and grapefruit.",
+   "options": [
+    "as",
+    "as if",
+    "such as",
+    "like as"
+   ],
+   "answer": 2,
+   "why": "Перед прикладами — *such as* (або *like*). Саме *as* прикладів не вводить — воно означало б «у ролі»; *as if* стоїть перед реченням; *like as* — неграматично."
+  },
+  {
+   "id": "like-as-15",
+   "type": "choice",
+   "q": "Nobody makes borscht ___ my grandmother.",
+   "options": [
+    "as",
+    "such as",
+    "as if",
+    "like"
+   ],
+   "answer": 3,
+   "why": "Порівняння перед іменником — *like my grandmother*, «так, як моя бабуся». *as* перед іменником означає роль («у ролі бабусі»), а для порівняння потребує дієслова: *as my grandmother does*; *such as* вводить приклади; *as if* — «ніби», перед реченням."
+  },
+  {
+   "id": "like-as-16",
+   "type": "fill",
+   "q": "What's that noise? It sounds ___ a helicopter.",
+   "answer": [
+    "like"
+   ],
+   "why": "Після дієслів відчуттів (*sound, look, smell*) перед іменником — *like*: «схоже на гелікоптер». *as a helicopter* означало б «у ролі гелікоптера»."
+  },
+  {
+   "id": "like-as-17",
+   "type": "fill",
+   "q": "Your phone is exactly the same ___ mine.",
+   "answer": [
+    "as"
+   ],
+   "why": "Сталий вираз *the same as* — «такий самий, як». *the same like* — калька з української."
+  },
+  {
+   "id": "like-as-18",
+   "type": "fill",
+   "q": "___ you know, the office will be closed on Monday.",
+   "answer": [
+    "As"
+   ],
+   "why": "Перед реченням (*you know*) — сполучник *as*: *As you know* — «як ви знаєте»."
+  },
+  {
+   "id": "like-as-19",
+   "type": "order",
+   "words": [
+    "He",
+    "talks",
+    "as",
+    "if",
+    "he",
+    "knew",
+    "everything"
+   ],
+   "answer": [
+    "He talks as if he knew everything"
+   ],
+   "why": "«Ніби, наче» перед реченням — *as if*."
+  },
+  {
+   "id": "like-as-20",
+   "type": "order",
+   "words": [
+    "She",
+    "works",
+    "as",
+    "a",
+    "guide",
+    "in",
+    "summer"
+   ],
+   "answer": [
+    "She works as a guide in summer",
+    "In summer she works as a guide"
+   ],
+   "why": "Професія, роль — *works as a guide*."
   }
  ]
 }

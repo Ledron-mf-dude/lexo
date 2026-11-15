@@ -154,9 +154,10 @@
    "q": "I've never seen ___ many birds.",
    "answer": [
     "so",
-    "that"
+    "that",
+    "this"
    ],
-   "why": "*so many birds* (у розмові й *that many*)."
+   "why": "Перед словом кількості *many* стоїть *so*, а не *such*: *so many birds*. У розмові кажуть і *that many* / *this many*."
   },
   {
    "id": "so-such-14",
@@ -166,7 +167,8 @@
     "such",
     "so much"
    ],
-   "why": "*fun* — нелічильне: *such fun* або *so much fun*."
+   "why": "*fun* — нелічильний іменник: *such fun* або *so much fun*. Без іменника було б *so*: *It was so funny.*",
+   "hint": "(so much / such / so)"
   },
   {
    "id": "so-such-15",
@@ -174,9 +176,10 @@
    "q": "Why are you walking ___ fast?",
    "answer": [
     "so",
-    "that"
+    "that",
+    "this"
    ],
-   "why": "*so fast* (у розмові й *that fast*).",
+   "why": "*fast* тут прислівник без іменника, тому *so fast*. У розмові можливо й *that fast* / *this fast*.",
    "hint": "(так)"
   },
   {
@@ -203,7 +206,7 @@
     "such a"
    ],
    "answer": 0,
-   "why": "*such an* + прикметник на голосний + іменник: *such an interesting book*."
+   "why": "Далі йде прикметник + лічильний іменник в однині (*an interesting book*), тому *such*: *such an interesting book*. *so* стоїть лише перед прикметником без іменника; *so much* — перед нелічильним; *such a an* — подвійний артикль."
   },
   {
    "id": "so-such-18",
@@ -245,7 +248,7 @@
    "answer": [
     "It was such a lovely day"
    ],
-   "why": "*such a* + прикметник + іменник в однині.",
+   "why": "*such a* + прикметник + лічильний іменник в однині: *such a lovely day*. Артикль стоїть після *such*.",
    "hint": "Був такий чудовий день."
   },
   {
@@ -264,7 +267,7 @@
    "answer": [
     "She was so tired that she fell asleep"
    ],
-   "why": "*so* + прикметник + *that*.",
+   "why": "Наслідок: *so* + прикметник + *that*: *so tired that she fell asleep*. Іменника після *tired* немає, тому *so*, а не *such*.",
    "hint": "Вона так утомилася, що заснула."
   },
   {
@@ -281,7 +284,7 @@
    "answer": [
     "There are so many people here"
    ],
-   "why": "*so many* + лічильне у множині.",
+   "why": "*so many* + лічильний іменник у множині: *so many people*. Перед словом кількості завжди *so*.",
    "hint": "Тут так багато людей."
   },
   {
@@ -308,7 +311,7 @@
     "so a"
    ],
    "answer": 1,
-   "why": "*fun* — нелічильне, тому *such fun* без *a*. *so fun* — розмовне американське, не нейтральне; *such a fun* — артикль із нелічильним; *so a* — неграматично."
+   "why": "*fun* тут нелічильний іменник, тому *such fun* без *a*. *We had so fun* неможливо: після *had* потрібен іменник, а *so* перед іменником не стоїть (можна *so much fun*); *such a fun* — артикль із нелічильним; *so a* — неграматично."
   },
   {
    "id": "so-such-25",
@@ -317,7 +320,188 @@
    "answer": [
     "such"
    ],
-   "why": "*such as* — «наприклад, такі як»."
+   "why": "*such as* — «наприклад, такі як»: далі йдуть приклади (*tennis and swimming*). Це не підсилювальне *such*."
+  },
+  {
+   "id": "so-such-26",
+   "type": "choice",
+   "q": "I can't believe it. You always give ___ useful advice.",
+   "options": [
+    "such an",
+    "so",
+    "so many",
+    "such"
+   ],
+   "answer": 3,
+   "why": "*advice* — нелічильний іменник, тому *such* без артикля: *such useful advice*. *such an* вимагає лічильного іменника в однині; *so* не стоїть перед прикметником з іменником; *so many* — лише з лічильними в множині."
+  },
+  {
+   "id": "so-such-27",
+   "type": "choice",
+   "q": "The kitchen was ___ mess after the party.",
+   "options": [
+    "so",
+    "such",
+    "such a",
+    "so a"
+   ],
+   "answer": 2,
+   "why": "*such* підсилює й іменник без прикметника: *such a mess*. *mess* тут лічильний в однині, тому потрібен артикль; *so* перед іменником не вживають, а *so a* неграматично."
+  },
+  {
+   "id": "so-such-28",
+   "type": "choice",
+   "q": "___ people came to the meeting that we cancelled it.",
+   "options": [
+    "Such few",
+    "So little",
+    "Such a few",
+    "So few"
+   ],
+   "answer": 3,
+   "why": "*people* — лічильний іменник у множині, «так мало» — *so few*. Перед словами кількості стоїть *so*, а не *such*; *so little* — для нелічильних (*so little time*)."
+  },
+  {
+   "id": "so-such-29",
+   "type": "choice",
+   "q": "I got up early ___ I could finish the report before work.",
+   "options": [
+    "such that",
+    "so much",
+    "so that",
+    "such a"
+   ],
+   "answer": 2,
+   "why": "Тут мета («щоб устигнути»), тому *so that*: *I got up early so that I could finish…* *such that* і *such a* потребують іменника, а *so much* стосується кількості."
+  },
+  {
+   "id": "so-such-30",
+   "type": "choice",
+   "q": "They live in ___ little flat that there is no room for a table.",
+   "options": [
+    "so",
+    "so much",
+    "such",
+    "such a"
+   ],
+   "answer": 3,
+   "why": "*little* тут означає «маленький» — це звичайний прикметник перед іменником *flat*, тому *such a little flat*. *so little* означало б «так мало» і вимагає нелічильного іменника (*so little space*)."
+  },
+  {
+   "id": "so-such-31",
+   "type": "fill",
+   "q": "It was ___ a pity that you missed the concert.",
+   "answer": [
+    "such"
+   ],
+   "why": "*a pity* — іменник з артиклем, тому *such*: *such a pity*. *so* стояло б перед прикметником без іменника: *so sad*."
+  },
+  {
+   "id": "so-such-32",
+   "type": "fill",
+   "q": "Thank you ___ much for your help!",
+   "answer": [
+    "so",
+    "very"
+   ],
+   "why": "*so much* як прислівник — «дуже, так сильно»: *Thank you so much.* Нейтральніше — *Thank you very much.*"
+  },
+  {
+   "id": "so-such-33",
+   "type": "fill",
+   "q": "We had ___ terrible weather that we stayed in the hotel all week.",
+   "answer": [
+    "such"
+   ],
+   "why": "*weather* — нелічильний іменник: *such terrible weather* без артикля. *so* не підходить, бо після прикметника є іменник."
+  },
+  {
+   "id": "so-such-34",
+   "type": "fill",
+   "q": "I've got so ___ homework that I can't go out tonight.",
+   "answer": [
+    "much"
+   ],
+   "why": "*homework* — нелічильний іменник, тому *so much homework*. *so many* вживають з лічильними в множині: *so many exercises*."
+  },
+  {
+   "id": "so-such-35",
+   "type": "fill",
+   "q": "She explained everything ___ clearly that even the children understood.",
+   "answer": [
+    "so"
+   ],
+   "why": "*clearly* — прислівник без іменника, тому *so*: *so clearly that…* *such* потребує іменника: *such a clear explanation*."
+  },
+  {
+   "id": "so-such-36",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "such",
+    "a",
+    "kind",
+    "man"
+   ],
+   "answer": [
+    "He is such a kind man"
+   ],
+   "why": "Артикль стоїть після *such*: *such a kind man*. Порядок *a such kind man* неправильний.",
+   "hint": "Він така добра людина."
+  },
+  {
+   "id": "so-such-37",
+   "type": "order",
+   "words": [
+    "I",
+    "have",
+    "so",
+    "little",
+    "free",
+    "time"
+   ],
+   "answer": [
+    "I have so little free time"
+   ],
+   "why": "*so little* + нелічильний іменник: *so little free time* — «так мало вільного часу».",
+   "hint": "У мене так мало вільного часу."
+  },
+  {
+   "id": "so-such-38",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "such",
+    "good",
+    "news",
+    "that",
+    "everyone",
+    "cheered"
+   ],
+   "answer": [
+    "It was such good news that everyone cheered"
+   ],
+   "why": "*news* — нелічильне, тому *such good news* без *a*; далі наслідок із *that*.",
+   "hint": "Це була така гарна новина, що всі зраділи."
+  },
+  {
+   "id": "so-such-39",
+   "type": "order",
+   "words": [
+    "Why",
+    "do",
+    "you",
+    "eat",
+    "so",
+    "fast"
+   ],
+   "answer": [
+    "Why do you eat so fast"
+   ],
+   "why": "*so* + прислівник *fast* після дієслова: *eat so fast*.",
+   "hint": "Чому ти так швидко їси?"
   }
  ]
 }

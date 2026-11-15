@@ -10,6 +10,24 @@ tags: [exclamations, what a, what, how, so, such, окличні речення,
 
 > ***What a** beautiful day!* — Який чудовий день! &nbsp; ***How** beautiful!* — Як гарно!
 
+## Як вибрати
+
+1. Далі іменник? — ***What***: з лічильним в однині — *What a…!*, з множиною чи нелічильним — *What…!* без *a*.
+2. Далі лише прикметник чи прислівник? — ***How***: *How beautiful!*, *How fast you run!*
+3. У звичайному реченні: *so* + прикметник; *such (a)* + іменник.
+4. Після *How / What* — прямий порядок слів: *How tall you've grown!*
+5. Кількість: *so many* + множина, *so much* + нелічильне, *What a lot of…!*
+6. Є наслідок — *so / such … that…*
+
+## Пастки перекладу
+
+- «Яка погода!» — *What weather!* (нелічильне, без *a*), а не *What a weather*.
+- «Який гарний день!» — *What a beautiful day!*: тут *a* обов'язковий.
+- «Як вона гарно співає!» — *How beautifully she sings!*, без інверсії.
+- «Так холодно!» — *It's so cold!*, а не *such cold*.
+- «Скільки людей!» — *What a lot of people!* / *There are so many people!*, а не *How many people!* (це питання «скільки?»).
+- «Яка гарна погода!» — *What lovely weather!*, а не *How lovely weather!*
+
 ## What + іменник
 
 | Іменник | Схема | Приклад |
@@ -66,25 +84,40 @@ tags: [exclamations, what a, what, how, so, such, окличні речення,
 
 *How cold it is!* ≈ *It's so cold!* — значення однакове, друге звучить розмовніше.
 
+## Кількість: so much, so many, what a lot of
+
+| Схема | Приклад |
+| --- | --- |
+| **so many** + множина | There were **so many** people! |
+| **so much** + нелічильне | You've got **so much** stuff! |
+| **such a lot of** + будь-який іменник | We had **such a lot of** fun! |
+| **What a lot of** + іменник | **What a lot of** books you have! |
+
+Не *so many money* (нелічильне — *much*) і не *such many people*.
+
+## So / such … that: оклик із наслідком
+
+До *so / such* можна додати наслідок через *that*:
+
+- *It was **so** cold **that** the lake froze.*
+- *She told **such a** funny story **that** we all laughed.*
+
+У розмові *that* часто пропускають: *I was so tired I fell asleep on the bus.*
+
+## Оклик чи питання?
+
+Те саме *How* може бути і в питанні, і в оклику — різниця в порядку слів та інтонації:
+
+| Питання | Оклик |
+| --- | --- |
+| **How old is** your car? — Скільки років? | **How old** your car **is**! — Яка ж вона стара! |
+| **What does** he do? | **What a** job he **does**! |
+
 ## Інші способи
 
 - **Заперечне питання із спадною інтонацією** — це теж оклик: ***Isn't it** lovely!* / ***Wasn't that** fun!* (не справжнє питання, тому часто зі знаком оклику).
 - **Підсилювачі:** *That's **really** amazing!* / *It was **absolutely** fantastic!*
 - **Вигуки:** *Wow!*, *Oh no!*, *Ouch!* (біль), *Oops!* (помилка), *Yuck!* (гидота), *Phew!* (полегшення).
-
-## Як вибрати
-
-1. Далі іменник? — ***What***: з лічильним в однині — *What a…!*, з множиною чи нелічильним — *What…!* без *a*.
-2. Далі лише прикметник чи прислівник? — ***How***: *How beautiful!*, *How fast you run!*
-3. У звичайному реченні: *so* + прикметник; *such (a)* + іменник.
-4. Після *How / What* — прямий порядок слів: *How tall you've grown!*
-
-## Пастки перекладу
-
-- «Яка погода!» — *What weather!* (нелічильне, без *a*), а не *What a weather*.
-- «Який гарний день!» — *What a beautiful day!*: тут *a* обов'язковий.
-- «Як вона гарно співає!» — *How beautifully she sings!*, без інверсії.
-- «Так холодно!» — *It's so cold!*, а не *such cold*.
 
 ## Типові помилки
 
@@ -94,3 +127,7 @@ tags: [exclamations, what a, what, how, so, such, окличні речення,
 - ✗ *How beautiful is she!* → ✓ *How beautiful **she is**!* (без інверсії)
 - ✗ *It's such cold today!* → ✓ *It's **so** cold today!* (перед прикметником без іменника — so)
 - ✗ *What a good news!* → ✓ ***What** good news!* (news — нелічильне)
+- ✗ *There were so much people at the concert!* → ✓ *There were so **many** people at the concert!*
+- ✗ *They are such a nice people!* → ✓ *They are **such nice** people!*
+- ✗ *What an useful app!* → ✓ *What **a** useful app!*
+- ✗ *How lovely weather!* → ✓ ***What** lovely weather!*

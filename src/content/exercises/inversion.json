@@ -296,6 +296,175 @@
     "before"
    ],
    "why": "*hardly … when* — «ледве …, як» (або *before*)."
+  },
+  {
+   "id": "inversion-24",
+   "type": "choice",
+   "q": "Not once ___ to thank me for my help.",
+   "options": [
+    "he bothered",
+    "he did bother",
+    "did he bother",
+    "bothered he"
+   ],
+   "answer": 2,
+   "why": "*Not once* на початку — обмежувальний вираз, тому інверсія з допоміжним: *Not once did he bother…* Немає іншого допоміжного (Past Simple), тож додаємо *did*, а дієслово — у базовій формі. *bothered he* — інверсія без допоміжного неможлива."
+  },
+  {
+   "id": "inversion-25",
+   "type": "choice",
+   "q": "On no account ___ leave the building during the test.",
+   "options": [
+    "candidates must",
+    "do candidates must",
+    "candidates do",
+    "must candidates"
+   ],
+   "answer": 3,
+   "why": "*On no account* — «за жодних умов»; після нього модальне стає перед підметом: *On no account must candidates leave.* Без інверсії (*candidates must*) речення з цим зворотом на початку неграматичне."
+  },
+  {
+   "id": "inversion-26",
+   "type": "choice",
+   "q": "In no time ___ back with the coffee.",
+   "options": [
+    "was she",
+    "did she",
+    "she was",
+    "she did"
+   ],
+   "answer": 2,
+   "why": "*In no time* — «миттю»; це не заперечення, а позитивний зміст, тому інверсії немає: *In no time she was back.* Порівняйте *In no way is this…* — там заперечення, і інверсія потрібна."
+  },
+  {
+   "id": "inversion-27",
+   "type": "choice",
+   "q": "Only by changing our habits ___ the problem.",
+   "options": [
+    "we can solve",
+    "can solve we",
+    "we solve can",
+    "can we solve"
+   ],
+   "answer": 3,
+   "why": "*Only by* + -ing на початку → інверсія в головній частині: *Only by changing… can we solve…* *we can solve* — прямий порядок, неможливий після такого початку."
+  },
+  {
+   "id": "inversion-28",
+   "type": "choice",
+   "q": "Not since 1990 ___ such a cold winter.",
+   "options": [
+    "the country has had",
+    "had the country has",
+    "has the country had",
+    "did the country had"
+   ],
+   "answer": 2,
+   "why": "*Not since* + час на початку → інверсія; Present Perfect, тож перед підметом стає *has*: *Not since 1990 has the country had…* *did the country had* — після *did* потрібна базова форма, і перфект тут потрібен через *since*."
+  },
+  {
+   "id": "inversion-29",
+   "type": "choice",
+   "q": "He not only lost his wallet ___ missed his flight.",
+   "options": [
+    "and did he",
+    "but also did he",
+    "but did also he",
+    "but also"
+   ],
+   "answer": 3,
+   "why": "*not only* стоїть після підмета, а не на початку речення, тому інверсії немає ніде: *He not only lost… but also missed…* Інверсія (*did he*) з'являється лише тоді, коли *Not only* відкриває речення."
+  },
+  {
+   "id": "inversion-30",
+   "type": "choice",
+   "q": "Nowhere else ___ such friendly people.",
+   "options": [
+    "you will meet",
+    "will meet you",
+    "will you meet",
+    "you meet will"
+   ],
+   "answer": 2,
+   "why": "*Nowhere* — заперечне слово; на початку речення тягне інверсію: *Nowhere else will you meet…* *you will meet* — прямий порядок, а *will meet you* — переставлено дієслово, а не допоміжне."
+  },
+  {
+   "id": "inversion-31",
+   "type": "fill",
+   "q": "In no way ___ this decision final. We can still discuss it.",
+   "answer": [
+    "is"
+   ],
+   "why": "*In no way* — «аж ніяк» (заперечення) на початку → інверсія з *be*: *In no way is this decision final.*"
+  },
+  {
+   "id": "inversion-32",
+   "type": "fill",
+   "q": "Only now ___ I understand why she was so upset.",
+   "answer": [
+    "do"
+   ],
+   "why": "*Only now* на початку → інверсія; Present Simple без допоміжного, тому *do*: *Only now do I understand…*"
+  },
+  {
+   "id": "inversion-33",
+   "type": "fill",
+   "q": "Not a single mistake ___ she make in the whole exam.",
+   "answer": [
+    "did"
+   ],
+   "why": "*Not a single* + іменник на початку → інверсія; Past Simple, тому *did* + базова форма *make*."
+  },
+  {
+   "id": "inversion-34",
+   "type": "fill",
+   "q": "Rarely ___ we seen such a talented young player.",
+   "answer": [
+    "have",
+    "had"
+   ],
+   "why": "*Rarely* на початку → допоміжне перед підметом; *seen* — третя форма, тому перфект: *Rarely have we seen…* (*had* — якщо мова про минулий момент)."
+  },
+  {
+   "id": "inversion-35",
+   "type": "order",
+   "words": [
+    "Under",
+    "no",
+    "circumstances",
+    "should",
+    "you",
+    "give",
+    "out",
+    "your",
+    "password"
+   ],
+   "answer": [
+    "Under no circumstances should you give out your password",
+    "Under no circumstances should you give your password out"
+   ],
+   "hint": "За жодних обставин не повідомляйте свій пароль.",
+   "why": "*Under no circumstances* + модальне + підмет + дієслово. *give out* — розділюване фразове дієслово, тож частка може стояти й після додатка."
+  },
+  {
+   "id": "inversion-36",
+   "type": "order",
+   "words": [
+    "Little",
+    "did",
+    "they",
+    "know",
+    "what",
+    "was",
+    "waiting",
+    "for",
+    "them"
+   ],
+   "answer": [
+    "Little did they know what was waiting for them"
+   ],
+   "hint": "Вони й гадки не мали, що на них чекає.",
+   "why": "*Little* на початку = «зовсім не»; інверсія з *did*: *Little did they know…* Підрядне *what was waiting for them* має прямий порядок."
   }
  ]
 }

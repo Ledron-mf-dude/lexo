@@ -1,0 +1,389 @@
+{
+ "questions": [
+  {
+   "id": "both-either-neither-1",
+   "type": "choice",
+   "q": "I have two brothers. They ___ work in a hospital.",
+   "options": [
+    "either",
+    "both",
+    "neither",
+    "all"
+   ],
+   "answer": 1,
+   "why": "Про двох, «обидва» — *both*, перед основним дієсловом: *They both work…* *all* — про трьох і більше; *neither* так не ставлять, а *either* тут не має сенсу."
+  },
+  {
+   "id": "both-either-neither-2",
+   "type": "choice",
+   "q": "'Tea or coffee?' — '___. I don't mind.'",
+   "options": [
+    "Either",
+    "Both",
+    "Neither",
+    "None"
+   ],
+   "answer": 0,
+   "why": "«Будь-що з двох, мені байдуже» — *Either*. *Both* означало б «і те, і те», *Neither* — «нічого», *None* — про трьох і більше."
+  },
+  {
+   "id": "both-either-neither-3",
+   "type": "choice",
+   "q": "___ of my parents speaks English, so I translate for them.",
+   "options": [
+    "Both",
+    "Either",
+    "None",
+    "Neither"
+   ],
+   "answer": 3,
+   "why": "Я перекладаю, отже жоден із двох — *Neither of my parents speaks…* *Both* потребує *speak* і суперечить змісту; *None* — про трьох і більше."
+  },
+  {
+   "id": "both-either-neither-4",
+   "type": "choice",
+   "q": "I don't like ___ of these dresses.",
+   "options": [
+    "neither",
+    "both",
+    "either",
+    "none"
+   ],
+   "answer": 2,
+   "why": "У реченні вже є *don't*, тому *either*: *I don't like either of them.* *neither* дало б подвійне заперечення; *none* — про трьох і більше."
+  },
+  {
+   "id": "both-either-neither-5",
+   "type": "choice",
+   "q": "We can ___ take the bus or walk.",
+   "options": [
+    "both",
+    "either",
+    "neither",
+    "all"
+   ],
+   "answer": 1,
+   "why": "Пара *either … or* — «або … або». *both* іде з *and*, *neither* — з *nor*."
+  },
+  {
+   "id": "both-either-neither-6",
+   "type": "choice",
+   "q": "He ___ smokes nor drinks.",
+   "options": [
+    "neither",
+    "either",
+    "both",
+    "not"
+   ],
+   "answer": 0,
+   "why": "Пара *neither … nor* — «ні … ні». *either* іде з *or*, *both* — з *and*."
+  },
+  {
+   "id": "both-either-neither-7",
+   "type": "choice",
+   "q": "She speaks ___ French and Spanish.",
+   "options": [
+    "either",
+    "neither",
+    "also",
+    "both"
+   ],
+   "answer": 3,
+   "why": "Пара *both … and* — «і … і». *either* іде з *or*, *neither* — з *nor*."
+  },
+  {
+   "id": "both-either-neither-8",
+   "type": "choice",
+   "q": "Neither Anna nor her sister ___ at the party.",
+   "options": [
+    "weren't",
+    "wasn't",
+    "was",
+    "have"
+   ],
+   "answer": 2,
+   "why": "Після *neither … nor* дієслово ствердне і узгоджується з ближчим підметом (*her sister* — однина): *was*. *wasn't / weren't* дали б подвійне заперечення."
+  },
+  {
+   "id": "both-either-neither-9",
+   "type": "choice",
+   "q": "There are shops on ___ side of the street.",
+   "options": [
+    "both",
+    "either",
+    "many",
+    "all"
+   ],
+   "answer": 1,
+   "why": "*on either side* — «з кожного з двох боків», з одниною. *both* потребує множини (*both sides*), *many / all* теж."
+  },
+  {
+   "id": "both-either-neither-10",
+   "type": "choice",
+   "q": "Either you or Mark ___ to stay late tonight.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "are"
+   ],
+   "answer": 0,
+   "why": "Після *either … or* дієслово узгоджується з ближчим підметом — *Mark* (однина): *has to stay*."
+  },
+  {
+   "id": "both-either-neither-11",
+   "type": "choice",
+   "q": "'I can't swim.' — '___ can I.'",
+   "options": [
+    "So",
+    "Either",
+    "Both",
+    "Neither"
+   ],
+   "answer": 3,
+   "why": "«Я теж ні» після заперечення — *Neither can I.* *So can I* — відповідь на ствердження; *Either can I* не кажуть."
+  },
+  {
+   "id": "both-either-neither-12",
+   "type": "choice",
+   "q": "I haven't seen that film, and my wife hasn't ___.",
+   "options": [
+    "too",
+    "neither",
+    "either",
+    "also"
+   ],
+   "answer": 2,
+   "why": "«Теж» у кінці заперечного речення — *either*. *too / also* — для ствердження; *neither* стоїть на початку відповіді."
+  },
+  {
+   "id": "both-either-neither-13",
+   "type": "choice",
+   "q": "___ us went to the meeting — we were both ill.",
+   "options": [
+    "Both of",
+    "Neither of",
+    "Either of",
+    "None of"
+   ],
+   "answer": 1,
+   "why": "Ми обидва хворіли, отже жоден із двох — *Neither of us went.* *Both of us* суперечить змісту; *None of* — про трьох і більше."
+  },
+  {
+   "id": "both-either-neither-14",
+   "type": "choice",
+   "q": "Both of my grandparents ___ born in Kharkiv.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "has"
+   ],
+   "answer": 0,
+   "why": "Після *both* — завжди множина: *were born*."
+  },
+  {
+   "id": "both-either-neither-15",
+   "type": "choice",
+   "q": "I have three cousins, and ___ of them live abroad.",
+   "options": [
+    "both",
+    "either",
+    "neither",
+    "all"
+   ],
+   "answer": 3,
+   "why": "Кузенів троє, тому *all*. *both, either, neither* — тільки про двох."
+  },
+  {
+   "id": "both-either-neither-16",
+   "type": "fill",
+   "q": "___ restaurant was open, so we went home hungry.",
+   "answer": [
+    "Neither"
+   ],
+   "why": "Жоден із двох — *Neither* + однина: *Neither restaurant was open.*",
+   "hint": "(жоден із двох)"
+  },
+  {
+   "id": "both-either-neither-17",
+   "type": "fill",
+   "q": "You can sit on ___ chair. They're both free.",
+   "answer": [
+    "either"
+   ],
+   "why": "Будь-який із двох — *either chair*.",
+   "hint": "(будь-який із двох)"
+  },
+  {
+   "id": "both-either-neither-18",
+   "type": "fill",
+   "q": "She's ___ clever and kind.",
+   "answer": [
+    "both"
+   ],
+   "why": "Пара *both … and*: *both clever and kind*.",
+   "hint": "(і … і)"
+  },
+  {
+   "id": "both-either-neither-19",
+   "type": "fill",
+   "q": "We can go ___ today or tomorrow.",
+   "answer": [
+    "either"
+   ],
+   "why": "Пара *either … or*: *either today or tomorrow*.",
+   "hint": "(або … або)"
+  },
+  {
+   "id": "both-either-neither-20",
+   "type": "fill",
+   "q": "He neither called ___ wrote.",
+   "answer": [
+    "nor"
+   ],
+   "why": "Пара *neither … nor*."
+  },
+  {
+   "id": "both-either-neither-21",
+   "type": "fill",
+   "q": "___ of us like jazz, so let's go to the jazz club.",
+   "answer": [
+    "Both"
+   ],
+   "why": "«Ми обидва» — *Both of us*, дієслово в множині (*like*).",
+   "hint": "(ми обидва)"
+  },
+  {
+   "id": "both-either-neither-22",
+   "type": "fill",
+   "q": "'Do you want the red one or the blue one?' — '___! I'll take them both.'",
+   "answer": [
+    "Both"
+   ],
+   "why": "*I'll take them both* — отже *Both*."
+  },
+  {
+   "id": "both-either-neither-23",
+   "type": "fill",
+   "q": "Neither ___ my brothers lives here.",
+   "answer": [
+    "of"
+   ],
+   "why": "Перед *my / the / them* після *neither* потрібне *of*: *neither of my brothers*."
+  },
+  {
+   "id": "both-either-neither-24",
+   "type": "fill",
+   "q": "'I don't like horror films.' — 'Me ___.'",
+   "answer": [
+    "neither",
+    "either"
+   ],
+   "why": "Розмовне «я теж ні» — *Me neither* (в AmE також *Me either*)."
+  },
+  {
+   "id": "both-either-neither-25",
+   "type": "order",
+   "words": [
+    "Both",
+    "my",
+    "sisters",
+    "are",
+    "teachers"
+   ],
+   "answer": [
+    "Both my sisters are teachers"
+   ],
+   "why": "*both* + множина: *Both my sisters are teachers.*",
+   "hint": "Обидві мої сестри — вчительки."
+  },
+  {
+   "id": "both-either-neither-26",
+   "type": "order",
+   "words": [
+    "Neither",
+    "of",
+    "them",
+    "came",
+    "to",
+    "the",
+    "party"
+   ],
+   "answer": [
+    "Neither of them came to the party"
+   ],
+   "why": "*Neither of them* + ствердне дієслово: *came*.",
+   "hint": "Жоден із них двох не прийшов на вечірку."
+  },
+  {
+   "id": "both-either-neither-27",
+   "type": "order",
+   "words": [
+    "We",
+    "can",
+    "either",
+    "walk",
+    "or",
+    "take",
+    "a",
+    "taxi"
+   ],
+   "answer": [
+    "We can either walk or take a taxi"
+   ],
+   "why": "*either … or* з'єднує дві однакові частини: *walk* / *take a taxi*.",
+   "hint": "Ми можемо або піти пішки, або взяти таксі."
+  },
+  {
+   "id": "both-either-neither-28",
+   "type": "order",
+   "words": [
+    "She",
+    "speaks",
+    "both",
+    "English",
+    "and",
+    "German"
+   ],
+   "answer": [
+    "She speaks both English and German"
+   ],
+   "why": "*both … and*: *both English and German*.",
+   "hint": "Вона розмовляє і англійською, і німецькою."
+  },
+  {
+   "id": "both-either-neither-29",
+   "type": "order",
+   "words": [
+    "They",
+    "are",
+    "both",
+    "doctors"
+   ],
+   "answer": [
+    "They are both doctors"
+   ],
+   "why": "*both* стоїть після *be*: *They are both doctors.*",
+   "hint": "Вони обидва лікарі."
+  },
+  {
+   "id": "both-either-neither-30",
+   "type": "order",
+   "words": [
+    "I",
+    "don't",
+    "like",
+    "either",
+    "of",
+    "these",
+    "films"
+   ],
+   "answer": [
+    "I don't like either of these films"
+   ],
+   "why": "Із *not* — *either*: *I don't like either of these films.*",
+   "hint": "Мені не подобається жоден із цих двох фільмів."
+  }
+ ]
+}

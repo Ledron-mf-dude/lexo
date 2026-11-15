@@ -2,6 +2,7 @@
 title: Reported speech (непряма мова)
 category: Непряма мова
 levels: [A2, B1]
+aliases: [Indirect speech, Непряма мова основи, Узгодження часів]
 tags: [reported speech, indirect speech, said, told, asked, backshift, непряма мова, пряма мова]
 ---
 
@@ -15,6 +16,8 @@ tags: [reported speech, indirect speech, said, told, asked, backshift, непр�
 | Present Continuous: "I **am working**." | Past Continuous: She said she **was working**. |
 | Present Perfect: "I **have finished**." | Past Perfect: She said she **had finished**. |
 | Past Simple: "I **finished**." | Past Perfect: She said she **had finished**. |
+| Past Continuous: "I **was working**." | Past Perfect Continuous: She said she **had been working**. (часто лишають *was working*) |
+| be going to: "I **am going to** move." | She said she **was going to** move. |
 | will: "I **will** call." | would: She said she **would** call. |
 | can: "I **can** swim." | could: She said she **could** swim. |
 | may: "I **may** come." | might: She said she **might** come. |
@@ -45,12 +48,24 @@ tags: [reported speech, indirect speech, said, told, asked, backshift, непр�
 | this / these | that / those |
 | ago | before |
 
+Слова часу й місця міняємо лише тоді, коли змінилася точка відліку. Якщо переказуєте того самого дня й у тому самому місці — *today, tomorrow, here* лишаються: *She said she would call **tomorrow**.*
+
+## Займенники
+
+Займенники й присвійні слова міняються за змістом — дивіться, **хто** говорить і **про кого**:
+
+| Пряма мова | Непряма мова |
+| --- | --- |
+| Anna: "**I** lost **my** keys." | Anna said **she** had lost **her** keys. |
+| Tom to me: "**I** will help **you**." | Tom said **he** would help **me**. |
+| They: "**We** like **our** new flat." | They said **they** liked **their** new flat. |
+
 ## Say і tell
 
 - **say** (без особи): *She **said** (that) she was tired.* З особою — через `to`: *She said **to me**…*
 - **tell** (з особою): *She **told me** (that) she was tired.*
 
-`That` після `say` і `tell` у розмові часто пропускають. Інші дієслова замість `said` (*admit, promise, refuse, warn…*) — у статті «Reporting verbs: admit doing, refuse to do, suggest…». Різниця між `say` і `tell` докладніше — у статті «Слова, які часто плутають: say і tell, lend і borrow…».
+`That` після `say` і `tell` у розмові часто пропускають. Інші дієслова замість `said` (*admit, promise, refuse, warn…*) — у статті «Reporting verbs: admit doing, refuse to do, suggest…». Різниця між `say` і `tell` докладніше — у статтях «Say чи tell» і «Слова, які часто плутають: say і tell, lend і borrow…».
 
 ## Запитання
 
@@ -61,6 +76,8 @@ tags: [reported speech, indirect speech, said, told, asked, backshift, непр�
 - Знак питання в кінці **не ставимо**: *He asked where I lived.*
 - Крім `ask`, вводять словами *wanted to know*, *wondered*: *She **wanted to know** what time it was.*
 
+Докладно, з усіма часами й типовими помилками, — «Непрямі питання й накази: asked if, told me to».
+
 ## Накази та прохання
 
 `told / asked + особа + to-infinitive`:
@@ -69,6 +86,8 @@ tags: [reported speech, indirect speech, said, told, asked, backshift, непр�
 - "Don't be late." → She **told me not to be** late.
 - "Could you help me?" → He **asked me to help** him.
 - Пропозиції `Let's…` / `Shall we…?` → **suggested + -ing** або **suggested that**: *"Let's go out."* → *She **suggested going** out.*
+
+Інші дієслова для наказів і порад (*warn, advise, remind, invite*) — у статті «Непрямі питання й накази: asked if, told me to».
 
 ## Як вибрати
 
@@ -95,3 +114,5 @@ tags: [reported speech, indirect speech, said, told, asked, backshift, непр�
 - ✗ *He asked me do I like coffee.* → ✓ *He asked me **if I liked** coffee.*
 - ✗ *She told to me to wait.* → ✓ *She told **me** to wait.*
 - ✗ *He asked where was the station.* → ✓ *He asked where **the station was**.*
+- ✗ *Anna said that I had lost her keys, so she was upset.* → ✓ *Anna said that **she** had lost her keys, so she was upset.*
+- ✗ *He told that he was busy all week.* → ✓ *He **said** that he was busy all week.* / *He told **me** that he was busy all week.*

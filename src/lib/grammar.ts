@@ -1,3 +1,4 @@
+import courseOrder from '../content/route.json'
 import MiniSearch from 'minisearch'
 import { articles as indexArticles, contents, loadSearch } from 'virtual:lexo/grammar'
 import { LEVELS, type Article, type ArticleContent, type Level } from './content/articles'
@@ -29,6 +30,11 @@ export function loadArticle(slug: string): Promise<ArticleContent> {
 export const levelIndex = (level: Level) => LEVELS.indexOf(level)
 /** The level a learner first meets the topic at; undefined for a short topic, which has no level. */
 export const startLevel = (a: Article): Level | undefined => [...a.levels].sort((x, y) => levelIndex(x) - levelIndex(y))[0]
+
+// The course order: src/content/route.json lists the topics of each level in the order they are best learned.
+const courseSteps = new Map<string, number>(Object.values(courseOrder as Record<string, string[]>).flat().map((slug, i) => [slug, i]))
+/** Place of a topic in the course; a topic missing from route.json comes after the listed ones. */
+export const courseStep = (slug: string) => courseSteps.get(slug) ?? Number.MAX_SAFE_INTEGER
 
 /** Category of the short «X or Y» topics: useful at any level, so they have no level and stay out of the route. */
 export const SHORTS = 'Короткі теми'

@@ -1,0 +1,207 @@
+{
+ "questions": [
+  {
+   "id": "hear-listen-1",
+   "type": "choice",
+   "q": "Can you speak up? I can't ___ you.",
+   "options": [
+    "listen",
+    "listen to",
+    "hearing",
+    "hear"
+   ],
+   "answer": 3,
+   "why": "Звук не доходить — *can't hear*. *listen to* означало б «не можу (не хочу) слухати»; *listen you* без *to* — помилка; після *can't* потрібна базова форма."
+  },
+  {
+   "id": "hear-listen-2",
+   "type": "choice",
+   "q": "I always ___ podcasts on my way to work.",
+   "options": [
+    "hear",
+    "listen",
+    "listen to",
+    "hear to"
+   ],
+   "answer": 2,
+   "why": "Слухаю навмисно, і є додаток — *listen to podcasts*. Без *to* — помилка; *hear* — лише «чути», не «слухати»; *hear to* не існує."
+  },
+  {
+   "id": "hear-listen-3",
+   "type": "choice",
+   "q": "___! Somebody is knocking at the door.",
+   "options": [
+    "Hear",
+    "Listen",
+    "Listen to",
+    "Hearing"
+   ],
+   "answer": 1,
+   "why": "Заклик звернути увагу, додатка немає — *Listen!* без *to*. *Hear!* як наказ так не вживають."
+  },
+  {
+   "id": "hear-listen-4",
+   "type": "choice",
+   "q": "Did you ___ that noise? I think it came from the kitchen.",
+   "options": [
+    "hear",
+    "listen",
+    "listen to",
+    "heard"
+   ],
+   "answer": 0,
+   "why": "Раптовий звук, який просто дійшов до вух, — *hear*. *listen to* — про навмисне слухання; після *did* потрібна базова форма, не *heard*."
+  },
+  {
+   "id": "hear-listen-5",
+   "type": "choice",
+   "q": "She never ___ my advice and then regrets it.",
+   "options": [
+    "hears to",
+    "listens",
+    "is hearing",
+    "listens to"
+   ],
+   "answer": 3,
+   "why": "«Прислухатися до поради» — *listen to advice*. Без *to* перед додатком — помилка; *hear to* не існує."
+  },
+  {
+   "id": "hear-listen-6",
+   "type": "choice",
+   "q": "Have you ___ from Anna since she moved to Canada?",
+   "options": [
+    "listened",
+    "hearing",
+    "heard",
+    "listened to"
+   ],
+   "answer": 2,
+   "why": "*hear from somebody* — отримати звістку (лист, дзвінок). *listen from* не кажуть; після *have* потрібна третя форма."
+  },
+  {
+   "id": "hear-listen-7",
+   "type": "choice",
+   "q": "I've never ___ this band. Are they famous?",
+   "options": [
+    "heard from",
+    "heard of",
+    "listened",
+    "listened of"
+   ],
+   "answer": 1,
+   "why": "*hear of* — знати про існування. *hear from* — отримати звістку від когось; *listened* без *to* перед додатком — помилка."
+  },
+  {
+   "id": "hear-listen-8",
+   "type": "choice",
+   "q": "I ___ you're moving to Lviv. Is it true?",
+   "options": [
+    "hear",
+    "listen",
+    "am listening",
+    "listen to"
+   ],
+   "answer": 0,
+   "why": "«Я чув, що…» — *I hear (that)…* *listen* не вводить підрядне з *that* і не означає «дізнатися»."
+  },
+  {
+   "id": "hear-listen-9",
+   "type": "fill",
+   "q": "What kind of music do you listen ___?",
+   "answer": [
+    "to"
+   ],
+   "why": "*listen to something*; у питанні *to* лишається в кінці."
+  },
+  {
+   "id": "hear-listen-10",
+   "type": "fill",
+   "q": "We ___ to the whole album twice last night.",
+   "answer": [
+    "listened"
+   ],
+   "why": "Слухали навмисно, далі стоїть *to* — *listened to*."
+  },
+  {
+   "id": "hear-listen-11",
+   "type": "fill",
+   "q": "I ___ a loud bang and ran to the window.",
+   "answer": [
+    "heard"
+   ],
+   "why": "Раптовий звук — *hear*, минулий час *heard*.",
+   "hint": "(hear)"
+  },
+  {
+   "id": "hear-listen-12",
+   "type": "fill",
+   "q": "Be quiet and ___ to me, please.",
+   "answer": [
+    "listen"
+   ],
+   "why": "Наказ слухати уважно: *listen to me*."
+  },
+  {
+   "id": "hear-listen-13",
+   "type": "fill",
+   "q": "My grandmother can't ___ very well, so speak clearly.",
+   "answer": [
+    "hear"
+   ],
+   "why": "Про здатність чути — *can / can't hear*."
+  },
+  {
+   "id": "hear-listen-14",
+   "type": "order",
+   "words": [
+    "I",
+    "was",
+    "listening",
+    "to",
+    "the",
+    "radio",
+    "when",
+    "you",
+    "called"
+   ],
+   "answer": [
+    "I was listening to the radio when you called",
+    "When you called I was listening to the radio"
+   ],
+   "why": "*listen to* вільно стоїть у Continuous: *was listening to the radio*."
+  },
+  {
+   "id": "hear-listen-15",
+   "type": "order",
+   "words": [
+    "We",
+    "could",
+    "hear",
+    "the",
+    "children",
+    "playing",
+    "outside"
+   ],
+   "answer": [
+    "We could hear the children playing outside"
+   ],
+   "why": "*could hear* + додаток + *-ing*: чули дію в процесі."
+  },
+  {
+   "id": "hear-listen-16",
+   "type": "order",
+   "words": [
+    "You",
+    "should",
+    "listen",
+    "to",
+    "your",
+    "doctor"
+   ],
+   "answer": [
+    "You should listen to your doctor"
+   ],
+   "why": "Прислухатися до когось — *listen to somebody*."
+  }
+ ]
+}

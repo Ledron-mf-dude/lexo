@@ -219,7 +219,8 @@
    "answer": [
     "The film was nowhere near as good as the book"
    ],
-   "why": "*nowhere near as … as* — далеко не такий."
+   "why": "*nowhere near as … as* — далеко не такий.",
+   "hint": "Фільм був далеко не таким гарним, як книжка."
   },
   {
    "id": "comparison-advanced-19",
@@ -237,7 +238,170 @@
    "answer": [
     "Our flat is twice as big as theirs"
    ],
-   "why": "У скільки разів — *twice as big as*."
+   "why": "У скільки разів — *twice as big as*.",
+   "hint": "Наша квартира вдвічі більша за їхню."
+  },
+  {
+   "id": "comparison-advanced-20",
+   "type": "choice",
+   "q": "Their garden is ___ ours.",
+   "options": [
+    "twice as the size of",
+    "twice the size of",
+    "twice bigger than",
+    "twice size as"
+   ],
+   "answer": 1,
+   "why": "З іменником *size* — *twice the size of*: без *as* і без прийменника перед *the*. *twice bigger* з *twice* не вживають; *twice as the size* змішує дві схеми."
+  },
+  {
+   "id": "comparison-advanced-21",
+   "type": "choice",
+   "q": "She is ___ her older sister.",
+   "options": [
+    "every bit so talented than",
+    "every bit more talented as",
+    "every bit as talented as",
+    "every bit talented as"
+   ],
+   "answer": 2,
+   "why": "*every bit as … as* — «анітрохи не менш»: побудовано на *as … as*, тому обидва *as* обов'язкові, а *than* і *more* тут неможливі."
+  },
+  {
+   "id": "comparison-advanced-22",
+   "type": "choice",
+   "q": "He is ___ his father was.",
+   "options": [
+    "as a good doctor as",
+    "as good doctor as",
+    "a doctor as good like",
+    "as good a doctor as"
+   ],
+   "answer": 3,
+   "why": "Після *as* прикметник стоїть перед артиклем: *as good a doctor as*. *as a good doctor* — неправильний порядок; без артикля лічильний іменник в однині не вживають."
+  },
+  {
+   "id": "comparison-advanced-23",
+   "type": "choice",
+   "q": "I wasn't angry, just disappointed. I was ___.",
+   "options": [
+    "sadder than angry",
+    "more sad than angry",
+    "sadder than anger",
+    "the more sad than angry"
+   ],
+   "answer": 1,
+   "why": "Порівнюємо дві якості однієї людини, тому *more* + прикметник навіть з коротким словом: *more sad than angry*. *sadder than angry* у цьому значенні — помилка."
+  },
+  {
+   "id": "comparison-advanced-24",
+   "type": "choice",
+   "q": "This model is ___ the previous one in every way.",
+   "options": [
+    "more superior than",
+    "superior than",
+    "superior to",
+    "more superior to"
+   ],
+   "answer": 2,
+   "why": "*superior* уже містить порівняння: без *more* і з *to*, а не *than*: *superior to the previous one*."
+  },
+  {
+   "id": "comparison-advanced-25",
+   "type": "choice",
+   "q": "Sales this year are ___ than ever.",
+   "options": [
+    "high",
+    "the highest",
+    "as high",
+    "higher"
+   ],
+   "answer": 3,
+   "why": "*than ever* — «ніж будь-коли» — стоїть після порівняльного ступеня: *higher than ever*. *as high* вимагало б *as ever* («як завжди»)."
+  },
+  {
+   "id": "comparison-advanced-26",
+   "type": "choice",
+   "q": "Honestly, I'm not much of ___.",
+   "options": [
+    "cook",
+    "a cook",
+    "the cook",
+    "cooking"
+   ],
+   "answer": 1,
+   "why": "*not much of a* + лічильний іменник — «не дуже який»: *I'm not much of a cook.* Артикль *a* обов'язковий."
+  },
+  {
+   "id": "comparison-advanced-27",
+   "type": "fill",
+   "q": "She earns more than her husband ___. (не повторюйте earns)",
+   "answer": [
+    "does"
+   ],
+   "why": "Щоб не повторювати дієслово, після *than* ставимо допоміжне: *more than her husband does*."
+  },
+  {
+   "id": "comparison-advanced-28",
+   "type": "fill",
+   "q": "It's the best restaurant in town ___ a long way.",
+   "answer": [
+    "by"
+   ],
+   "why": "*the best … by a long way* — «з великим відривом». Стоїть після найвищого ступеня."
+  },
+  {
+   "id": "comparison-advanced-29",
+   "type": "fill",
+   "q": "Walking to work is preferable ___ sitting in traffic.",
+   "answer": [
+    "to"
+   ],
+   "why": "*preferable* — порівняння з *to*, а не *than*: *preferable to sitting in traffic*."
+  },
+  {
+   "id": "comparison-advanced-30",
+   "type": "order",
+   "words": [
+    "It",
+    "was",
+    "not",
+    "so",
+    "much",
+    "a",
+    "holiday",
+    "as",
+    "a",
+    "business",
+    "trip"
+   ],
+   "answer": [
+    "It was not so much a holiday as a business trip"
+   ],
+   "why": "*not so much X as Y* — «не стільки X, скільки Y»; друга частина з *as*.",
+   "hint": "Це була не стільки відпустка, скільки відрядження."
+  },
+  {
+   "id": "comparison-advanced-31",
+   "type": "order",
+   "words": [
+    "He",
+    "is",
+    "far",
+    "and",
+    "away",
+    "the",
+    "best",
+    "player",
+    "in",
+    "the",
+    "team"
+   ],
+   "answer": [
+    "He is far and away the best player in the team"
+   ],
+   "why": "*far and away* підсилює найвищий ступінь і стоїть перед *the best*.",
+   "hint": "Він безперечно найкращий гравець команди."
   }
  ]
 }
