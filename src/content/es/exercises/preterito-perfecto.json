@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "preterito-perfecto-1",
+      "type": "choice",
+      "q": "Hoy ___ comido en un restaurante.",
+      "hint": "(я)",
+      "options": [
+        "he",
+        "ha",
+        "has",
+        "hemos"
+      ],
+      "answer": 0,
+      "why": "Підмет «я» — *he*: *Hoy he comido en un restaurante.* *ha* — він, вона, Ви; *has* — ти; *hemos* — ми."
+    },
+    {
+      "id": "preterito-perfecto-2",
+      "type": "choice",
+      "q": "Oye, ¿___ estado alguna vez en México?",
+      "hint": "(ти)",
+      "options": [
+        "has",
+        "ha",
+        "he",
+        "habéis"
+      ],
+      "answer": 0,
+      "why": "«Ти» — *has*: *¿Has estado alguna vez en México?* *ha* — для *usted* чи «він», *he* — «я», *habéis* — «ви» до кількох."
+    },
+    {
+      "id": "preterito-perfecto-3",
+      "type": "choice",
+      "q": "Mis amigos ___ llegado esta mañana.",
+      "options": [
+        "han",
+        "ha",
+        "hemos",
+        "habéis"
+      ],
+      "answer": 0,
+      "why": "*mis amigos* — «вони», тому *han*: *Mis amigos han llegado.* *ha* — однина, *hemos* — ми, *habéis* — ви."
+    },
+    {
+      "id": "preterito-perfecto-4",
+      "type": "choice",
+      "q": "Nosotros ___ visto la película dos veces.",
+      "options": [
+        "hemos",
+        "han",
+        "habemos",
+        "he"
+      ],
+      "answer": 0,
+      "why": "*nosotros* — *hemos*: *Hemos visto la película.* *habemos* у цьому часі не вживають, *han* — вони, *he* — я."
+    },
+    {
+      "id": "preterito-perfecto-5",
+      "type": "choice",
+      "q": "¿Vosotros ___ terminado los deberes?",
+      "options": [
+        "habéis",
+        "han",
+        "hemos",
+        "has"
+      ],
+      "answer": 0,
+      "why": "*vosotros* — *habéis* (зі знаком наголосу): *¿Habéis terminado?* *han* — для *ellos* чи *ustedes*, а не для *vosotros*; *hemos* — ми, *has* — ти."
+    },
+    {
+      "id": "preterito-perfecto-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ya he comido.",
+        "He ya comido.",
+        "He comido no ya.",
+        "Ya comido he."
+      ],
+      "answer": 0,
+      "why": "*haber* і participio не розділяються, тому *ya* стоїть перед *he* (або в кінці: *He comido ya*). *He ya comido* розриває форму, а participio не стоїть перед *haber*."
+    },
+    {
+      "id": "preterito-perfecto-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No lo he visto.",
+        "No he lo visto.",
+        "Lo no he visto.",
+        "No he visto lo."
+      ],
+      "answer": 0,
+      "why": "Займенник стоїть перед *haber*, а *no* — перед займенником: *No lo he visto.* Між *he* і participio чи після participio *lo* не ставлять."
+    },
+    {
+      "id": "preterito-perfecto-8",
+      "type": "choice",
+      "q": "Esta mañana ___ a las siete.",
+      "hint": "(я встав)",
+      "options": [
+        "me he levantado",
+        "he me levantado",
+        "he levantado me",
+        "me he levantada"
+      ],
+      "answer": 0,
+      "why": "Зворотний займенник стоїть перед *haber*: *Me he levantado.* Між *he* і participio чи окремо після нього *me* не ставлять, а participio після *he* не змінюється — завжди *-o*."
+    },
+    {
+      "id": "preterito-perfecto-9",
+      "type": "choice",
+      "q": "¿Has estado en Bilbao? — No, ___ en el norte de España.",
+      "options": [
+        "nunca he estado",
+        "nunca no he estado",
+        "he nunca estado",
+        "no nunca he estado"
+      ],
+      "answer": 0,
+      "why": "*nunca* перед дієсловом — без *no*: *Nunca he estado.* (Або *No he estado nunca*.) *nunca no* — подвійне заперечення в неправильному місці, а між *he* і participio *nunca* не ставлять."
+    },
+    {
+      "id": "preterito-perfecto-10",
+      "type": "choice",
+      "q": "¿Ya has hecho la compra? — No, ___ no.",
+      "options": [
+        "todavía",
+        "tampoco",
+        "nunca",
+        "también"
+      ],
+      "answer": 0,
+      "why": "«Ще ні» — *todavía no*: *No, todavía no.* *tampoco no*, *nunca no* і *también no* так не кажуть."
+    },
+    {
+      "id": "preterito-perfecto-11",
+      "type": "choice",
+      "q": "Esta semana ___ mucho.",
+      "hint": "(ми працювали)",
+      "options": [
+        "hemos trabajado",
+        "hemos trabajamos",
+        "habemos trabajado",
+        "hemos trabajada"
+      ],
+      "answer": 0,
+      "why": "*hemos* + participio *trabajado*: *Hemos trabajado mucho.* Після *hemos* стоїть participio, а не особова форма; *habemos* так не вживають; participio не узгоджується — завжди *-o*."
+    },
+    {
+      "id": "preterito-perfecto-12",
+      "type": "choice",
+      "q": "Ana, ¿qué ___ hoy?",
+      "hint": "(ти робила)",
+      "options": [
+        "has hecho",
+        "has hacido",
+        "ha hecho",
+        "has hecha"
+      ],
+      "answer": 0,
+      "why": "Звертаємося до Ани на «ти» — *has*, а *hacer* має неправильне participio *hecho*: *¿Qué has hecho hoy?* *hacido* не існує, *ha* — для «вона» чи *usted*, *hecha* після *has* не узгоджують."
+    },
+    {
+      "id": "preterito-perfecto-13",
+      "type": "fill",
+      "q": "Hoy yo ___ (comer) paella.",
+      "answer": [
+        "he comido"
+      ],
+      "why": "*yo* — *he*, *comer* — *comido*: *Hoy he comido paella.* Сьогоднішня подія — pretérito perfecto."
+    },
+    {
+      "id": "preterito-perfecto-14",
+      "type": "fill",
+      "q": "¿Tú ___ (ver) a Pablo esta tarde?",
+      "answer": [
+        "has visto"
+      ],
+      "why": "*tú* — *has*, *ver* — неправильне *visto*: *¿Has visto a Pablo esta tarde?*"
+    },
+    {
+      "id": "preterito-perfecto-15",
+      "type": "fill",
+      "q": "Este año mis padres ___ (viajar) mucho.",
+      "answer": [
+        "han viajado"
+      ],
+      "why": "*mis padres* — «вони», тому *han*; *viajar* → *viajado*. *este año* ще триває — pretérito perfecto."
+    },
+    {
+      "id": "preterito-perfecto-16",
+      "type": "fill",
+      "q": "Son las diez y nosotros todavía no ___ (desayunar).",
+      "answer": [
+        "hemos desayunado"
+      ],
+      "why": "*nosotros* — *hemos*, *desayunar* → *desayunado*. *todavía no* («ще не») вимагає pretérito perfecto."
+    },
+    {
+      "id": "preterito-perfecto-17",
+      "type": "fill",
+      "q": "Esta mañana María ___ (salir) de casa a las ocho.",
+      "answer": [
+        "ha salido"
+      ],
+      "why": "*María* — «вона», тому *ha*; *salir* → *salido*, без узгодження з жіночим родом."
+    },
+    {
+      "id": "preterito-perfecto-18",
+      "type": "fill",
+      "q": "¿Vosotros ___ (estar) alguna vez en Sevilla?",
+      "answer": [
+        "habéis estado"
+      ],
+      "why": "*vosotros* — *habéis*, *estar* → *estado*. Досвід «колись» — pretérito perfecto."
+    },
+    {
+      "id": "preterito-perfecto-19",
+      "type": "fill",
+      "q": "Esta mañana me ___ (duchar) con agua fría.",
+      "answer": [
+        "he duchado"
+      ],
+      "why": "*me* показує, що підмет — «я», тому *he*; *duchar* → *duchado*. Займенник *me* стоїть перед *he*."
+    },
+    {
+      "id": "preterito-perfecto-20",
+      "type": "order",
+      "words": [
+        "Ya",
+        "he",
+        "comido"
+      ],
+      "answer": [
+        "Ya he comido",
+        "He comido ya"
+      ],
+      "hint": "Я вже поїв.",
+      "why": "*he comido* не розділяється; *ya* — перед *he* або в кінці."
+    },
+    {
+      "id": "preterito-perfecto-21",
+      "type": "order",
+      "words": [
+        "No",
+        "lo",
+        "he",
+        "visto"
+      ],
+      "answer": [
+        "No lo he visto"
+      ],
+      "hint": "Я його не бачив.",
+      "why": "*no* → займенник *lo* → *he* → participio: *No lo he visto.*"
+    },
+    {
+      "id": "preterito-perfecto-22",
+      "type": "order",
+      "words": [
+        "Has",
+        "estado",
+        "en",
+        "México"
+      ],
+      "answer": [
+        "Has estado en México"
+      ],
+      "hint": "Ти бував у Мексиці?",
+      "why": "Питання — той самий порядок слів, що й ствердження: *¿Has estado en México?*"
+    },
+    {
+      "id": "preterito-perfecto-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "me",
+        "he",
+        "levantado",
+        "tarde"
+      ],
+      "answer": [
+        "Hoy me he levantado tarde",
+        "Me he levantado tarde hoy"
+      ],
+      "hint": "Сьогодні я встав пізно.",
+      "why": "Займенник *me* — перед *he*, *he levantado* не розділяється; *hoy* — на початку або в кінці."
+    },
+    {
+      "id": "preterito-perfecto-24",
+      "type": "order",
+      "words": [
+        "Nunca",
+        "he",
+        "estado",
+        "en",
+        "Argentina"
+      ],
+      "answer": [
+        "Nunca he estado en Argentina"
+      ],
+      "hint": "Я ніколи не був в Аргентині.",
+      "why": "*nunca* перед дієсловом — без *no*: *Nunca he estado en Argentina.*"
+    }
+  ]
+}

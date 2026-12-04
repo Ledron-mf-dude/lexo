@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "weather-1",
+      "type": "choice",
+      "q": "Hoy ___ mucho calor.",
+      "options": [
+        "hace",
+        "es",
+        "está",
+        "tiene"
+      ],
+      "answer": 0,
+      "why": "Погода з іменником *calor* — *hace*: *Hoy hace mucho calor.* *es* і *está* з іменником погоди не вживають, а *tiene calor* — «йому спекотно», про людину."
+    },
+    {
+      "id": "weather-2",
+      "type": "choice",
+      "q": "En Bilbao ___ mucho.",
+      "hint": "(llover)",
+      "options": [
+        "llueve",
+        "llove",
+        "lluve",
+        "lloviendo"
+      ],
+      "answer": 0,
+      "why": "*llover* у presente має дифтонг *ue*: *llueve*. *llove* — без дифтонга, *lluve* — неіснуюча форма, а gerundio без *estar* не буває присудком."
+    },
+    {
+      "id": "weather-3",
+      "type": "choice",
+      "q": "Hoy hace ___ calor.",
+      "options": [
+        "mucho",
+        "muy",
+        "mucha",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "*calor* — іменник чоловічого роду, тому «дуже» — *mucho*: *Hace mucho calor.* *muy* стоїть лише перед прикметником, *mucha* — для жіночого роду, *muchos* — для множини."
+    },
+    {
+      "id": "weather-4",
+      "type": "choice",
+      "q": "Hoy ___ nublado y no hace sol.",
+      "options": [
+        "está",
+        "hace",
+        "es",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "*nublado* — прикметник, тому *está*: *Está nublado.* *hace* стоїть перед іменниками (*sol, frío*), *hay* — теж перед іменником (*hay nubes*), а *es nublado* не кажуть."
+    },
+    {
+      "id": "weather-5",
+      "type": "choice",
+      "q": "Cuidado: en la carretera ___ niebla.",
+      "options": [
+        "hay",
+        "está",
+        "es",
+        "tiene"
+      ],
+      "answer": 0,
+      "why": "*niebla* — іменник, «є туман» — *hay niebla*. *está* і *es* з цим іменником не вживають, а *tiene niebla* означало б, що в дороги «є» туман як власність."
+    },
+    {
+      "id": "weather-6",
+      "type": "choice",
+      "q": "Cierra la ventana, por favor: ___ frío.",
+      "hint": "(мені холодно)",
+      "options": [
+        "tengo",
+        "hago",
+        "soy",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Людина відчуває холод — *tener*: *Tengo frío.* *hago frío* не кажуть (погода — *hace frío*), *soy frío* — «я холодна людина», *hay frío* — не про людину."
+    },
+    {
+      "id": "weather-7",
+      "type": "choice",
+      "q": "La sopa ___ fría: no la quiero.",
+      "options": [
+        "está",
+        "hace",
+        "tiene",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Про річ, яка зараз холодна, — *estar* + прикметник: *La sopa está fría.* *hace frío* — лише про погоду, *tiene frío* — про людину, *hay* з прикметником не вживають."
+    },
+    {
+      "id": "weather-8",
+      "type": "choice",
+      "q": "¿Qué tiempo ___ hoy en Sevilla?",
+      "options": [
+        "hace",
+        "es",
+        "está",
+        "tiene"
+      ],
+      "answer": 0,
+      "why": "Питання про погоду — *¿Qué tiempo hace?* З *es*, *está* чи *tiene* його не будують."
+    },
+    {
+      "id": "weather-9",
+      "type": "choice",
+      "q": "En invierno ___ en las montañas.",
+      "options": [
+        "nieva",
+        "neva",
+        "nieve",
+        "nevando"
+      ],
+      "answer": 0,
+      "why": "*nevar* у presente має дифтонг *ie*: *nieva*. *neva* — без дифтонга, *la nieve* — іменник «сніг», а *nevando* без *está* не буває присудком."
+    },
+    {
+      "id": "weather-10",
+      "type": "choice",
+      "q": "Hoy hace ___ tiempo: vamos a la playa.",
+      "options": [
+        "buen",
+        "bueno",
+        "bien",
+        "buena"
+      ],
+      "answer": 0,
+      "why": "Перед іменником чоловічого роду *bueno* скорочується: *buen tiempo*. *bien* — прислівник, *buena* — жіночий рід, а *tiempo* чоловічого роду."
+    },
+    {
+      "id": "weather-11",
+      "type": "choice",
+      "q": "Mira por la ventana: ___ lloviendo.",
+      "options": [
+        "está",
+        "hace",
+        "es",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Дощ іде саме зараз — *estar* + gerundio: *Está lloviendo.* *hace*, *es* і *hay* з gerundio не поєднуються."
+    },
+    {
+      "id": "weather-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Hace mucho viento.",
+        "Hace muy viento.",
+        "Es mucho viento.",
+        "Está mucho viento."
+      ],
+      "answer": 0,
+      "why": "Вітер — *hace viento*, а «дуже» з іменником — *mucho*: *Hace mucho viento.* *muy* з іменником не вживають, а *es* чи *está* з *viento* не будують погоду."
+    },
+    {
+      "id": "weather-13",
+      "type": "choice",
+      "q": "___ verano hace mucho calor en Sevilla.",
+      "options": [
+        "En",
+        "El",
+        "A",
+        "Por"
+      ],
+      "answer": 0,
+      "why": "«Влітку» — *en verano*: *En verano hace mucho calor.* *El verano* був би підметом (*El verano es caluroso*), а *a* і *por* з порою року так не вживають."
+    },
+    {
+      "id": "weather-14",
+      "type": "fill",
+      "q": "Hoy hace mucho ___ y no necesito abrigo.",
+      "hint": "(спека)",
+      "answer": [
+        "calor"
+      ],
+      "why": "«Спекотно» — *hace calor*, а «дуже» — *mucho*: *Hace mucho calor.*"
+    },
+    {
+      "id": "weather-15",
+      "type": "fill",
+      "q": "En el norte de España ___ (llover) mucho.",
+      "answer": [
+        "llueve"
+      ],
+      "why": "*llover* — лише третя особа, з дифтонгом *ue*: *llueve*. Загальний факт — presente."
+    },
+    {
+      "id": "weather-16",
+      "type": "fill",
+      "q": "Hoy ___ (nevar) en Madrid.",
+      "answer": [
+        "nieva",
+        "está nevando"
+      ],
+      "why": "*nevar* має дифтонг *ie*: *Hoy nieva en Madrid.* Про сніг саме зараз можна сказати й *Hoy está nevando*."
+    },
+    {
+      "id": "weather-17",
+      "type": "fill",
+      "q": "¿Tienes frío? — No, ___ calor.",
+      "hint": "(мені спекотно)",
+      "answer": [
+        "tengo"
+      ],
+      "why": "Що відчуває людина — *tener*: *Tengo calor.* *hace calor* — про погоду."
+    },
+    {
+      "id": "weather-18",
+      "type": "fill",
+      "q": "Cuidado, el té ___ muy caliente.",
+      "hint": "(ser, estar чи hacer?)",
+      "answer": [
+        "está"
+      ],
+      "why": "Річ зараз гаряча — *estar* + прикметник: *El té está muy caliente.* *hace* — лише про погоду."
+    },
+    {
+      "id": "weather-19",
+      "type": "fill",
+      "q": "Hoy ___ niebla en la ciudad.",
+      "hint": "(є)",
+      "answer": [
+        "hay"
+      ],
+      "why": "*niebla* — іменник: «є туман» — *hay niebla*."
+    },
+    {
+      "id": "weather-20",
+      "type": "fill",
+      "q": "En enero hace ___ frío en Ucrania.",
+      "hint": "(дуже)",
+      "answer": [
+        "mucho"
+      ],
+      "why": "*frío* тут іменник, тому «дуже» — *mucho*: *Hace mucho frío.* Не *muy frío*."
+    },
+    {
+      "id": "weather-21",
+      "type": "order",
+      "words": [
+        "Qué",
+        "tiempo",
+        "hace",
+        "hoy"
+      ],
+      "answer": [
+        "Qué tiempo hace hoy"
+      ],
+      "hint": "Яка сьогодні погода?",
+      "why": "Питання про погоду — *¿Qué tiempo hace?*, *hoy* — у кінці."
+    },
+    {
+      "id": "weather-22",
+      "type": "order",
+      "words": [
+        "En",
+        "invierno",
+        "hace",
+        "frío"
+      ],
+      "answer": [
+        "En invierno hace frío",
+        "Hace frío en invierno"
+      ],
+      "hint": "Взимку холодно.",
+      "why": "*en invierno* може стояти на початку або в кінці, *hace* — перед *frío*."
+    },
+    {
+      "id": "weather-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "está",
+        "lloviendo",
+        "mucho"
+      ],
+      "answer": [
+        "Hoy está lloviendo mucho",
+        "Está lloviendo mucho hoy"
+      ],
+      "hint": "Сьогодні йде сильний дощ.",
+      "why": "*está lloviendo* — дощ іде зараз; *mucho* — після gerundio, *hoy* — на початку або в кінці."
+    },
+    {
+      "id": "weather-24",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "mucho",
+        "calor"
+      ],
+      "answer": [
+        "Tengo mucho calor"
+      ],
+      "hint": "Мені дуже спекотно.",
+      "why": "Відчуття людини — *tener* + іменник, «дуже» — *mucho*: *Tengo mucho calor.*"
+    },
+    {
+      "id": "weather-25",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "hace",
+        "muy",
+        "buen",
+        "tiempo"
+      ],
+      "answer": [
+        "Hoy hace muy buen tiempo",
+        "Hace muy buen tiempo hoy"
+      ],
+      "hint": "Сьогодні дуже гарна погода.",
+      "why": "*buen* — прикметник, тому перед ним *muy*: *Hace muy buen tiempo.* *hoy* — на початку або в кінці."
+    }
+  ]
+}
