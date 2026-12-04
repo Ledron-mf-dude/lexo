@@ -150,7 +150,7 @@ export default function Grammar() {
         className="field"
       />
 
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="relative flex flex-wrap items-center gap-2">
         <div className="segmented" role="group" aria-label="Рівень">
           <button onClick={() => update({ level: null })} data-on={level === null}>
             Усі рівні
@@ -276,7 +276,7 @@ function Section({ title, count, muted, learned, open = true, onToggle, children
           heading
         )}
       </h2>
-      {open && <ul className="glass divide-y divide-white/6 overflow-hidden rounded-2xl">{children}</ul>}
+      {open && <ul className="card-list">{children}</ul>}
     </div>
   )
 }
@@ -287,7 +287,7 @@ function ArticleRow({ hit, progress, showCategory }: { hit: Hit; progress?: { ma
   const unseen = progress ? progress.total - progress.attempted : 0
   return (
     <li>
-      <Link to={`/grammar/${article.slug}`} className="block px-4 py-3 transition-colors hover:bg-white/6">
+      <Link to={`/grammar/${article.slug}`} className="block h-full px-4 py-3 transition-colors hover:bg-white/6">
         <div className="flex items-start justify-between gap-3">
           <p className="font-medium">{article.title}</p>
           <span className="flex shrink-0 gap-1">

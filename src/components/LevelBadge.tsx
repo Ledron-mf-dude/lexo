@@ -7,5 +7,5 @@ const tone: Record<string, string> = {
 }
 
 export default function LevelBadge({ level }: { level: Level }) {
-  return <span className={`rounded-md px-1.5 py-0.5 text-[11px] font-medium ${tone[level[0]]}`}>{level}</span>
+  return <span className={`rounded-md px-1.5 py-0.5 text-[0.6875rem] font-medium ${tone[level[0]]}`}>{level}</span>
 }

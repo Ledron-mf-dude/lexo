@@ -91,7 +91,7 @@ export default function Writing() {
   const [uk, en] = TOPICS[topic]
   const n = words(text)
   return (
-    <section className="space-y-5">
+    <section className="page-text space-y-5">
       <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
         ← До граматики
       </Link>

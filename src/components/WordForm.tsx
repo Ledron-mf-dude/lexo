@@ -78,11 +78,11 @@ export default function WordForm({ canNote = false, initial, suggestions, saving
   }
 
   return (
-    <div className="fixed inset-0 z-20 grid place-items-center bg-black/60 p-4 backdrop-blur-sm" onClick={onCancel}>
+    <div className="dialog-backdrop" onClick={onCancel}>
       <form
         onSubmit={submit}
         onClick={(e) => e.stopPropagation()}
-        className="glass max-h-full w-full max-w-lg space-y-3 overflow-y-auto rounded-3xl bg-panel/80 p-6"
+        className="dialog max-w-lg space-y-3"
       >
         <h2 className="text-xl font-light">{initial?.id ? 'Редагувати слово' : 'Нове слово'}</h2>
         <input

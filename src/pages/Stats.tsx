@@ -166,167 +166,170 @@ export default function Stats() {
         <Kpi label="Точність, 7 днів" value={stats.weekTotal > 0 ? `${stats.weekAccuracy}%` : '—'} hint={count(stats.weekTotal, REVIEW)} />
       </div>
 
-      <Card title="Досягнення" note={`${achievements.reduce((n, t) => n + unlocked(t), 0)} з ${achievements.reduce((n, t) => n + t.tiers.length, 0)}`}>
-        <div className="grid gap-x-8 gap-y-4 md:grid-cols-2">
-          {achievements.map((t) => {
-            const got = unlocked(t)
-            const next = t.tiers[got]
-            return (
-              <div key={t.id} className="min-w-0 space-y-1.5">
-                <Meter
-                  label={t.title}
-                  value={next === undefined ? 1 : Math.min(t.value, next)}
-                  max={next === undefined ? 1 : next}
-                  right={next === undefined ? 'усі рівні' : `${t.value} / ${next}`}
-                  color={next === undefined ? 'bg-good' : 'bg-accent'}
-                />
-                <div className="flex flex-wrap items-center gap-1.5">
-                  {t.tiers.map((n, i) => (
-                    <span
-                      key={n}
-                      title={`${n} — ${t.hint}`}
-                      className={`grid h-6 min-w-6 place-items-center rounded-full px-1 text-[10px] tabular-nums ${i < got ? 'bg-accent text-on-accent' : 'border border-white/12 text-white/50'}`}
-                    >
-                      {n >= 1000 ? `${n / 1000}k` : n}
-                    </span>
-                  ))}
-                  <span className="ml-1 text-xs text-white/55">{t.hint}</span>
+      {/* Desktop: the cards flow in two columns, like a dashboard. */}
+      <div className="flex flex-col gap-5 xl:block xl:columns-2 xl:gap-5 xl:*:mb-5 xl:*:break-inside-avoid">
+        <Card title="Досягнення" note={`${achievements.reduce((n, t) => n + unlocked(t), 0)} з ${achievements.reduce((n, t) => n + t.tiers.length, 0)}`}>
+          <div className="grid gap-x-8 gap-y-4 md:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2">
+            {achievements.map((t) => {
+              const got = unlocked(t)
+              const next = t.tiers[got]
+              return (
+                <div key={t.id} className="min-w-0 space-y-1.5">
+                  <Meter
+                    label={t.title}
+                    value={next === undefined ? 1 : Math.min(t.value, next)}
+                    max={next === undefined ? 1 : next}
+                    right={next === undefined ? 'усі рівні' : `${t.value} / ${next}`}
+                    color={next === undefined ? 'bg-good' : 'bg-accent'}
+                  />
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    {t.tiers.map((n, i) => (
+                      <span
+                        key={n}
+                        title={`${n} — ${t.hint}`}
+                        className={`grid h-6 min-w-6 place-items-center rounded-full px-1 text-[0.625rem] tabular-nums ${i < got ? 'bg-accent text-on-accent' : 'border border-white/12 text-white/50'}`}
+                      >
+                        {n >= 1000 ? `${n / 1000}k` : n}
+                      </span>
+                    ))}
+                    <span className="ml-1 text-xs text-white/55">{t.hint}</span>
+                  </div>
                 </div>
-              </div>
-            )
-          })}
-        </div>
-      </Card>
-
-      <Card title="Активність, 30 днів" note={count(stats.monthTotal, REVIEW)}>
-        {stats.monthTotal === 0 ? (
-          <p className="text-sm text-white/60">Повторень ще немає. Пройдіть першу сесію на екрані «Практика» — тут з'явиться графік.</p>
-        ) : (
-          <BarChart data={activityBars} ariaLabel="Повторення слів за днями" unit="повторень" />
-        )}
-      </Card>
-
-      <div className="grid gap-5 md:grid-cols-2">
-        <Card title="Словник за зрілістю">
-          <StackedBar
-            ariaLabel="Розподіл слів за зрілістю"
-            segments={[
-              { key: 'fresh', label: 'Нові', value: stats.m.fresh, color: 'bg-white/25' },
-              { key: 'learning', label: 'Вчаться (< 7 днів)', value: stats.m.learning, color: 'bg-accent/40' },
-              { key: 'young', label: 'Молоді (7–20 днів)', value: stats.m.young, color: 'bg-accent/70' },
-              { key: 'mature', label: 'Зрілі (21+ день)', value: stats.m.mature, color: 'bg-accent' },
-            ]}
-          />
-        </Card>
-
-        <Card title="Прогноз повторень" note="7 днів">
-          <BarChart data={forecastBars} color="bg-accent-alt" height={110} ariaLabel="Слова до повторення за днями" unit="слів" />
-        </Card>
-      </div>
-
-      {byLevel && byLevel.rows.length > 0 && (
-        <Card title="Словник за рівнями" note={byLevel.unlevelled > 0 ? `без рівня: ${byLevel.unlevelled}` : undefined}>
-          <div className="space-y-3">
-            {byLevel.rows.map(([level, r]) => (
-              <Meter key={level} label={level} value={r.mature} max={r.total} right={`зрілих ${r.mature} з ${r.total}`} />
-            ))}
-          </div>
-          <p className="text-xs text-white/55">Рівні — власна оцінка Lexo для вбудованого словника; зрілі — з інтервалом повторення 21+ день.</p>
-        </Card>
-      )}
-
-      {modes.length > 0 && (
-        <Card title="Точність за режимами" note="90 днів">
-          <div className="space-y-3">
-            {modes.map((m) => (
-              <Meter key={m.mode} label={MODE_LABELS[m.mode] ?? m.mode} value={m.correct} max={m.total} right={`${percent(m.correct, m.total)}% · ${m.total}`} />
-            ))}
+              )
+            })}
           </div>
         </Card>
-      )}
 
-      {hardCount > 0 && (
-        <Card title="Складні слова" note={`${hardCount} зі щонайменше 2 помилками`}>
-          <ul className="grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
-            {hardWords.map(({ word, errors }) => (
-              <li key={word!.id} className="flex items-baseline justify-between gap-3">
-                <span className="min-w-0 truncate">
-                  {word!.term} <span className="text-white/55">— {word!.translation}</span>
-                </span>
-                <span className="shrink-0 text-white/55 tabular-nums">{errors}×</span>
-              </li>
-            ))}
-          </ul>
-          {!demo && (
-            <button onClick={() => navigate('/practice', { state: { source: 'hard' } })} className="btn-ghost">
-              Практикувати складні
-            </button>
+        <Card title="Активність, 30 днів" note={count(stats.monthTotal, REVIEW)}>
+          {stats.monthTotal === 0 ? (
+            <p className="text-sm text-white/60">Повторень ще немає. Пройдіть першу сесію на екрані «Практика» — тут з'явиться графік.</p>
+          ) : (
+            <BarChart data={activityBars} ariaLabel="Повторення слів за днями" unit="повторень" />
           )}
         </Card>
-      )}
 
-      <Card
-        title="Граматика"
-        note={`правильно ${grammar.mastered} з ${grammar.total} запитань · тем засвоєно ${topics.filter((t) => topicStatus(t) === 'done').length}, розпочато ${grammar.started} з ${topics.length}`}
-      >
-        <Meter label="Загальний прогрес" value={grammar.mastered} max={grammar.total} right={`${percent(grammar.mastered, grammar.total)}%`} color="bg-accent-alt" />
+        <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-1">
+          <Card title="Словник за зрілістю">
+            <StackedBar
+              ariaLabel="Розподіл слів за зрілістю"
+              segments={[
+                { key: 'fresh', label: 'Нові', value: stats.m.fresh, color: 'bg-white/25' },
+                { key: 'learning', label: 'Вчаться (< 7 днів)', value: stats.m.learning, color: 'bg-accent/40' },
+                { key: 'young', label: 'Молоді (7–20 днів)', value: stats.m.young, color: 'bg-accent/70' },
+                { key: 'mature', label: 'Зрілі (21+ день)', value: stats.m.mature, color: 'bg-accent' },
+              ]}
+            />
+          </Card>
 
-        {grammar.weak.length > 0 && (
-          <div className="space-y-2">
-            <h3 className="text-sm tracking-widest text-white/55 uppercase">Що повторити</h3>
-            <ul className="space-y-1.5">
-              {grammar.weak.map((t) => (
-                <li key={t.article.slug} className="flex items-center justify-between gap-3 text-sm">
-                  <Link to={`/grammar/${t.article.slug}`} className="min-w-0 truncate hover:text-accent">
-                    {t.article.title}
-                  </Link>
-                  <span className="flex shrink-0 items-center gap-3">
-                    <span className="text-white/55">помилок {t.mistakes.length}</span>
-                    <button onClick={() => navigate(`/grammar/${t.article.slug}/exercises`, { state: { mistakes: true } })} className="text-accent hover:underline">
-                      повторити
-                    </button>
+          <Card title="Прогноз повторень" note="7 днів">
+            <BarChart data={forecastBars} color="bg-accent-alt" height={110} ariaLabel="Слова до повторення за днями" unit="слів" />
+          </Card>
+        </div>
+
+        {byLevel && byLevel.rows.length > 0 && (
+          <Card title="Словник за рівнями" note={byLevel.unlevelled > 0 ? `без рівня: ${byLevel.unlevelled}` : undefined}>
+            <div className="space-y-3">
+              {byLevel.rows.map(([level, r]) => (
+                <Meter key={level} label={level} value={r.mature} max={r.total} right={`зрілих ${r.mature} з ${r.total}`} />
+              ))}
+            </div>
+            <p className="text-xs text-white/55">Рівні — власна оцінка Lexo для вбудованого словника; зрілі — з інтервалом повторення 21+ день.</p>
+          </Card>
+        )}
+
+        {modes.length > 0 && (
+          <Card title="Точність за режимами" note="90 днів">
+            <div className="space-y-3">
+              {modes.map((m) => (
+                <Meter key={m.mode} label={MODE_LABELS[m.mode] ?? m.mode} value={m.correct} max={m.total} right={`${percent(m.correct, m.total)}% · ${m.total}`} />
+              ))}
+            </div>
+          </Card>
+        )}
+
+        {hardCount > 0 && (
+          <Card title="Складні слова" note={`${hardCount} зі щонайменше 2 помилками`}>
+            <ul className="grid gap-x-6 gap-y-1.5 text-sm sm:grid-cols-2">
+              {hardWords.map(({ word, errors }) => (
+                <li key={word!.id} className="flex items-baseline justify-between gap-3">
+                  <span className="min-w-0 truncate">
+                    {word!.term} <span className="text-white/55">— {word!.translation}</span>
                   </span>
+                  <span className="shrink-0 text-white/55 tabular-nums">{errors}×</span>
                 </li>
               ))}
             </ul>
-          </div>
+            {!demo && (
+              <button onClick={() => navigate('/practice', { state: { source: 'hard' } })} className="btn-ghost">
+                Практикувати складні
+              </button>
+            )}
+          </Card>
         )}
 
-        <div className="space-y-2">
-          <h3 className="text-sm tracking-widest text-white/55 uppercase">За темами</h3>
-          {categories.map((c) => {
-            const rows = topics.filter((t) => t.article.category === c.name)
-            if (rows.length === 0) return null
-            const total = rows.reduce((s, t) => s + t.total, 0)
-            const mastered = rows.reduce((s, t) => s + t.mastered, 0)
-            return (
-              <details key={c.name} className="group rounded-2xl bg-white/5 px-4 py-3">
-                <summary className="cursor-pointer list-none">
-                  <Meter label={c.name} value={mastered} max={total} right={`${mastered} / ${total}`} color="bg-accent-alt" />
-                </summary>
-                <ul className="mt-3 space-y-2.5 border-t border-white/10 pt-3">
-                  {rows.map((t) => (
-                    <li key={t.article.slug}>
-                      <Meter
-                        label={
-                          <Link to={`/grammar/${t.article.slug}`} className="hover:text-accent">
-                            {t.article.title}
-                          </Link>
-                        }
-                        value={t.mastered}
-                        max={t.total}
-                        right={t.attempted === 0 ? 'не розпочато' : topicStatus(t) === 'done' ? '✓ засвоєно' : `${t.mastered} / ${t.total}`}
-                        color="bg-accent-alt"
-                      />
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            )
-          })}
-        </div>
-        <p className="text-xs text-white/50">«Правильно» — запитання, на яке остання відповідь була правильною. Тема засвоєна, коли таких щонайменше 80% її запитань.</p>
-      </Card>
+        <Card
+          title="Граматика"
+          note={`правильно ${grammar.mastered} з ${grammar.total} запитань · тем засвоєно ${topics.filter((t) => topicStatus(t) === 'done').length}, розпочато ${grammar.started} з ${topics.length}`}
+        >
+          <Meter label="Загальний прогрес" value={grammar.mastered} max={grammar.total} right={`${percent(grammar.mastered, grammar.total)}%`} color="bg-accent-alt" />
+
+          {grammar.weak.length > 0 && (
+            <div className="space-y-2">
+              <h3 className="text-sm tracking-widest text-white/55 uppercase">Що повторити</h3>
+              <ul className="space-y-1.5">
+                {grammar.weak.map((t) => (
+                  <li key={t.article.slug} className="flex items-center justify-between gap-3 text-sm">
+                    <Link to={`/grammar/${t.article.slug}`} className="min-w-0 truncate hover:text-accent">
+                      {t.article.title}
+                    </Link>
+                    <span className="flex shrink-0 items-center gap-3">
+                      <span className="text-white/55">помилок {t.mistakes.length}</span>
+                      <button onClick={() => navigate(`/grammar/${t.article.slug}/exercises`, { state: { mistakes: true } })} className="text-accent hover:underline">
+                        повторити
+                      </button>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <div className="space-y-2">
+            <h3 className="text-sm tracking-widest text-white/55 uppercase">За темами</h3>
+            {categories.map((c) => {
+              const rows = topics.filter((t) => t.article.category === c.name)
+              if (rows.length === 0) return null
+              const total = rows.reduce((s, t) => s + t.total, 0)
+              const mastered = rows.reduce((s, t) => s + t.mastered, 0)
+              return (
+                <details key={c.name} className="group rounded-2xl bg-white/5 px-4 py-3">
+                  <summary className="cursor-pointer list-none">
+                    <Meter label={c.name} value={mastered} max={total} right={`${mastered} / ${total}`} color="bg-accent-alt" />
+                  </summary>
+                  <ul className="mt-3 space-y-2.5 border-t border-white/10 pt-3">
+                    {rows.map((t) => (
+                      <li key={t.article.slug}>
+                        <Meter
+                          label={
+                            <Link to={`/grammar/${t.article.slug}`} className="hover:text-accent">
+                              {t.article.title}
+                            </Link>
+                          }
+                          value={t.mastered}
+                          max={t.total}
+                          right={t.attempted === 0 ? 'не розпочато' : topicStatus(t) === 'done' ? '✓ засвоєно' : `${t.mastered} / ${t.total}`}
+                          color="bg-accent-alt"
+                        />
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )
+            })}
+          </div>
+          <p className="text-xs text-white/50">«Правильно» — запитання, на яке остання відповідь була правильною. Тема засвоєна, коли таких щонайменше 80% її запитань.</p>
+        </Card>
+      </div>
 
       {!demo && stats.monthTotal === 0 && grammar.started === 0 && (
         <p className="text-center text-sm text-white/55">

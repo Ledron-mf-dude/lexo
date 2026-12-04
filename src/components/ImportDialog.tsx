@@ -86,8 +86,8 @@ export default function ImportDialog({ userId, onClose }: Props) {
   const result = importWords.data
 
   return (
-    <div className="fixed inset-0 z-20 grid place-items-center bg-black/60 p-4 backdrop-blur-sm" onClick={importWords.isPending ? undefined : onClose}>
-      <div onClick={(e) => e.stopPropagation()} className="glass max-h-full w-full max-w-lg space-y-4 overflow-y-auto rounded-3xl bg-panel/90 p-5 sm:p-6">
+    <div className="dialog-backdrop" onClick={importWords.isPending ? undefined : onClose}>
+      <div onClick={(e) => e.stopPropagation()} className="dialog max-w-lg space-y-4">
         <h2 className="text-xl font-light">Імпорт слів</h2>
 
         {result ? (

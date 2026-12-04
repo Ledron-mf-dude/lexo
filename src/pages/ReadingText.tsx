@@ -208,7 +208,7 @@ function Sentence({ text, glossary, mine, onPick }: { text: string; glossary: Gl
         onClick={pick}
         className={`rounded-sm text-left transition-colors hover:bg-white/10 ${
           known ? 'text-good' : ''
-        } ${entry ? 'underline decoration-accent/60 decoration-dotted decoration-2 underline-offset-[6px]' : ''} ${stop ? 'cursor-text' : ''}`}
+        } ${entry ? 'underline decoration-accent/60 decoration-dotted decoration-2 underline-offset-[0.375rem]' : ''} ${stop ? 'cursor-text' : ''}`}
       >
         {t.text}
       </button>

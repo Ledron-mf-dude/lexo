@@ -66,7 +66,7 @@ export default function Placement() {
     const study = studyLevelAfter(result.passed)
     const allPassed = result.passed === PLACEMENT_LEVELS.at(-1)
     return (
-      <section className="space-y-5">
+      <section className="page-narrow space-y-5">
         <div className="glass space-y-3 rounded-[2rem] p-8 text-center">
           <p className="text-xs tracking-widest text-white/55 uppercase">Ваш рівень граматики</p>
           <p className="text-5xl font-light">{result.passed ?? 'A1'}{allPassed ? '+' : ''}</p>
@@ -133,7 +133,7 @@ export default function Placement() {
 
   if (!started) {
     return (
-      <section className="space-y-5">
+      <section className="page-narrow space-y-5">
         <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
           ← До граматики
         </Link>
@@ -159,7 +159,7 @@ export default function Placement() {
 
   const done = PLACEMENT_LEVELS.slice(0, levelIndex).length * BLOCK_SIZE + index
   return (
-    <section className="space-y-5">
+    <section className="page-narrow space-y-5">
       <div className="flex items-center gap-3 text-sm text-white/50">
         <button onClick={() => finish(scores)} aria-label="Завершити тест" className="hover:text-white">
           ✕
