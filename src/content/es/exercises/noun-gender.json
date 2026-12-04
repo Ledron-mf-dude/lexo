@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "noun-gender-1",
+      "type": "choice",
+      "q": "Es ___ problema muy fácil.",
+      "options": [
+        "un",
+        "una",
+        "la",
+        "unas"
+      ],
+      "answer": 0,
+      "why": "*problema* закінчується на -a, але чоловічого роду: *un problema*. *una* і *la* — жіночий рід, *unas* — ще й множина."
+    },
+    {
+      "id": "noun-gender-2",
+      "type": "choice",
+      "q": "Tengo una pelota en ___ mano.",
+      "options": [
+        "la",
+        "el",
+        "los",
+        "un"
+      ],
+      "answer": 0,
+      "why": "*mano* закінчується на -o, але жіночого роду: *la mano*. *el* і *un* — чоловічий рід, *los* — множина."
+    },
+    {
+      "id": "noun-gender-3",
+      "type": "choice",
+      "q": "Es ___ canción muy bonita.",
+      "options": [
+        "una",
+        "un",
+        "el",
+        "los"
+      ],
+      "answer": 0,
+      "why": "Слова на *-ción* — жіночого роду: *una canción*. *bonita* теж показує жіночий рід. *un* і *el* — чоловічий, *los* — множина."
+    },
+    {
+      "id": "noun-gender-4",
+      "type": "choice",
+      "q": "Madrid es ___ ciudad muy grande.",
+      "options": [
+        "una",
+        "un",
+        "el",
+        "unos"
+      ],
+      "answer": 0,
+      "why": "Слова на *-dad* — жіночого роду: *una ciudad*, хоч українське «місто» середнього роду. *un* і *el* — чоловічий рід, *unos* — множина."
+    },
+    {
+      "id": "noun-gender-5",
+      "type": "choice",
+      "q": "Mi padre tiene ___ coche rojo.",
+      "options": [
+        "un",
+        "una",
+        "la",
+        "unas"
+      ],
+      "answer": 0,
+      "why": "*coche* — чоловічого роду (*el coche*), хоч «машина» в українській жіночого. Тому *un coche rojo*. *una*, *la*, *unas* — жіночий рід."
+    },
+    {
+      "id": "noun-gender-6",
+      "type": "choice",
+      "q": "___ leche está en la nevera.",
+      "options": [
+        "La",
+        "El",
+        "Los",
+        "Un"
+      ],
+      "answer": 0,
+      "why": "*leche* — жіночого роду: *la leche*, хоч українське «молоко» середнього. *El* і *Un* — чоловічий рід, *Los* — множина. *nevera* — холодильник."
+    },
+    {
+      "id": "noun-gender-7",
+      "type": "choice",
+      "q": "Hoy es ___ día muy especial.",
+      "options": [
+        "un",
+        "una",
+        "la",
+        "unas"
+      ],
+      "answer": 0,
+      "why": "*día* закінчується на -a, але чоловічого роду: *un día*. Це один з найчастіших винятків."
+    },
+    {
+      "id": "noun-gender-8",
+      "type": "choice",
+      "q": "El inglés es ___ idioma muy útil.",
+      "options": [
+        "un",
+        "una",
+        "la",
+        "unas"
+      ],
+      "answer": 0,
+      "why": "*idioma* (мова) — чоловічого роду, як *el problema* і *el mapa*: *un idioma muy útil* (корисний)."
+    },
+    {
+      "id": "noun-gender-9",
+      "type": "choice",
+      "q": "Оберіть слово жіночого роду.",
+      "options": [
+        "ciudad",
+        "problema",
+        "viaje",
+        "coche"
+      ],
+      "answer": 0,
+      "why": "Слова на *-dad* — жіночого роду: *la ciudad*. *el problema* — виняток на -a, *el viaje* — на *-aje*, *el coche* — чоловічий рід."
+    },
+    {
+      "id": "noun-gender-10",
+      "type": "choice",
+      "q": "Оберіть слово чоловічого роду.",
+      "options": [
+        "mapa",
+        "mano",
+        "foto",
+        "flor"
+      ],
+      "answer": 0,
+      "why": "*el mapa* — чоловічий рід, хоч закінчується на -a. *la mano*, *la foto* — жіночий рід на -o, *la flor* — виняток серед слів на *-or*."
+    },
+    {
+      "id": "noun-gender-11",
+      "type": "choice",
+      "q": "Mi hermana es ___ de inglés.",
+      "options": [
+        "profesora",
+        "profesor",
+        "profesoras",
+        "profesores"
+      ],
+      "answer": 0,
+      "why": "Про жінку — жіноча форма: *el profesor → la profesora*. *profesor* — про чоловіка, *profesoras* і *profesores* — множина."
+    },
+    {
+      "id": "noun-gender-12",
+      "type": "choice",
+      "q": "___ estudiante nueva se llama Olena.",
+      "options": [
+        "La",
+        "El",
+        "Los",
+        "Un"
+      ],
+      "answer": 0,
+      "why": "*estudiante* однакове для обох родів, рід показує артикль. Мова про жінку (*nueva*, Olena), тому *la estudiante*."
+    },
+    {
+      "id": "noun-gender-13",
+      "type": "choice",
+      "q": "Mi hermano tiene ___ moto nueva.",
+      "options": [
+        "una",
+        "un",
+        "el",
+        "unos"
+      ],
+      "answer": 0,
+      "why": "*moto* — скорочення від *la motocicleta*, тому жіночого роду: *una moto nueva*. *un* і *el* — чоловічий рід, *unos* — множина."
+    },
+    {
+      "id": "noun-gender-14",
+      "type": "choice",
+      "q": "Hacemos ___ viaje a Bilbao en mayo.",
+      "options": [
+        "un",
+        "una",
+        "la",
+        "unas"
+      ],
+      "answer": 0,
+      "why": "Слова на *-aje* — чоловічого роду: *un viaje*. *una*, *la*, *unas* — жіночий рід."
+    },
+    {
+      "id": "noun-gender-15",
+      "type": "fill",
+      "q": "Me gusta mucho ___ foto de tu familia.",
+      "hint": "(означений артикль)",
+      "answer": [
+        "la"
+      ],
+      "why": "*foto* — скорочення від *la fotografía*, тому жіночого роду: *la foto*."
+    },
+    {
+      "id": "noun-gender-16",
+      "type": "fill",
+      "q": "Vivo en ___ piso pequeño en el centro.",
+      "hint": "(неозначений артикль)",
+      "answer": [
+        "un"
+      ],
+      "why": "*piso* (квартира) — чоловічого роду, на -o: *un piso*. *pequeño* теж чоловічого роду."
+    },
+    {
+      "id": "noun-gender-17",
+      "type": "fill",
+      "q": "¿Dónde está ___ estación de tren?",
+      "hint": "(означений артикль)",
+      "answer": [
+        "la"
+      ],
+      "why": "Слова на *-ción* — жіночого роду: *la estación*."
+    },
+    {
+      "id": "noun-gender-18",
+      "type": "fill",
+      "q": "___ ordenador de Pablo es nuevo.",
+      "hint": "(означений артикль)",
+      "answer": [
+        "El"
+      ],
+      "why": "Слова на *-or* — чоловічого роду: *el ordenador* (комп'ютер)."
+    },
+    {
+      "id": "noun-gender-19",
+      "type": "fill",
+      "q": "Mi hermano es profesor y mi hermana también es ___.",
+      "hint": "(вчителька)",
+      "answer": [
+        "profesora"
+      ],
+      "why": "До слова на *-or* для жінки додаємо *-a*: *profesor → profesora*."
+    },
+    {
+      "id": "noun-gender-20",
+      "type": "fill",
+      "q": "Tengo ___ mensaje de Ana en el móvil.",
+      "hint": "(неозначений артикль)",
+      "answer": [
+        "un"
+      ],
+      "why": "Слова на *-aje* — чоловічого роду: *un mensaje* (повідомлення)."
+    },
+    {
+      "id": "noun-gender-21",
+      "type": "order",
+      "words": [
+        "El",
+        "mapa",
+        "está",
+        "en",
+        "la",
+        "mesa"
+      ],
+      "hint": "Мапа на столі.",
+      "answer": [
+        "El mapa está en la mesa"
+      ],
+      "why": "*mapa* — чоловічого роду (*el mapa*), *mesa* — жіночого (*la mesa*)."
+    },
+    {
+      "id": "noun-gender-22",
+      "type": "order",
+      "words": [
+        "La",
+        "canción",
+        "es",
+        "muy",
+        "bonita"
+      ],
+      "hint": "Пісня дуже гарна.",
+      "answer": [
+        "La canción es muy bonita"
+      ],
+      "why": "*canción* — жіночого роду (*-ción*), тому *la* і *bonita*."
+    },
+    {
+      "id": "noun-gender-23",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "un",
+        "coche",
+        "nuevo"
+      ],
+      "hint": "У мене нова машина.",
+      "answer": [
+        "Tengo un coche nuevo"
+      ],
+      "why": "*coche* — чоловічого роду: *un coche nuevo*. Прикметник стоїть після іменника."
+    },
+    {
+      "id": "noun-gender-24",
+      "type": "order",
+      "words": [
+        "Vivo",
+        "en",
+        "una",
+        "ciudad",
+        "grande"
+      ],
+      "hint": "Я живу у великому місті.",
+      "answer": [
+        "Vivo en una ciudad grande"
+      ],
+      "why": "*ciudad* — жіночого роду (*-dad*): *una ciudad*. *grande* однакове для обох родів."
+    }
+  ]
+}

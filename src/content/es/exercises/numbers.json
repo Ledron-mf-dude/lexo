@@ -1,0 +1,319 @@
+{
+  "questions": [
+    {
+      "id": "numbers-1",
+      "type": "choice",
+      "q": "Tengo ___ años. (21)",
+      "options": [
+        "veintiún",
+        "veintiuno",
+        "veintiuna",
+        "veintiunos"
+      ],
+      "answer": 0,
+      "why": "Перед чоловічим іменником (*años*) *uno* скорочується: *veintiún años*. *veintiuno* — без іменника, *veintiuna* — перед жіночим; форми *veintiunos* немає."
+    },
+    {
+      "id": "numbers-2",
+      "type": "choice",
+      "q": "En la fiesta hay ___ chicas. (21)",
+      "options": [
+        "veintiuna",
+        "veintiuno",
+        "veintiunas",
+        "veintiunos"
+      ],
+      "answer": 0,
+      "why": "Перед жіночим іменником — *veintiuna*: *veintiuna chicas*. *veintiuno* — без іменника, форм *veintiunas* і *veintiunos* немає."
+    },
+    {
+      "id": "numbers-3",
+      "type": "choice",
+      "q": "El abrigo cuesta ___ euros. (100)",
+      "options": [
+        "cien",
+        "ciento",
+        "un cien",
+        "cientos"
+      ],
+      "answer": 0,
+      "why": "Рівно 100 перед іменником — *cien*: *cien euros*. *ciento* — лише коли далі є ще число (*ciento diez*); *un cien* не кажуть; *cientos* — «сотні»."
+    },
+    {
+      "id": "numbers-4",
+      "type": "choice",
+      "q": "El billete cuesta ___ euros. (110)",
+      "options": [
+        "ciento diez",
+        "cien diez",
+        "ciento y diez",
+        "cien y diez"
+      ],
+      "answer": 0,
+      "why": "Після сотні є ще число — *ciento*: *ciento diez*. *y* між сотнями й десятками не ставлять; *cien* — лише рівно 100."
+    },
+    {
+      "id": "numbers-5",
+      "type": "choice",
+      "q": "En el teatro hay ___ personas. (200)",
+      "options": [
+        "doscientas",
+        "doscientos",
+        "dos cientas",
+        "dos cien"
+      ],
+      "answer": 0,
+      "why": "Сотні від 200 узгоджуються з іменником: *personas* — жіночий рід, тому *doscientas*. Пишеться одним словом."
+    },
+    {
+      "id": "numbers-6",
+      "type": "choice",
+      "q": "El ordenador cuesta ___ euros. (1000)",
+      "options": [
+        "mil",
+        "un mil",
+        "miles",
+        "mil de"
+      ],
+      "answer": 0,
+      "why": "«Тисяча» — *mil*, без *un* і без *de*: *mil euros*. *miles* — «тисячі» (багато, без числа)."
+    },
+    {
+      "id": "numbers-7",
+      "type": "choice",
+      "q": "Madrid tiene más de tres millones ___ habitantes.",
+      "options": [
+        "de",
+        "en",
+        "con",
+        "y"
+      ],
+      "answer": 0,
+      "why": "Після *millón / millones* перед іменником потрібен *de*: *tres millones de habitantes* (жителів)."
+    },
+    {
+      "id": "numbers-8",
+      "type": "choice",
+      "q": "Оберіть, як пишеться 16.",
+      "options": [
+        "dieciséis",
+        "dieziséis",
+        "diecisés",
+        "dieciseis"
+      ],
+      "answer": 0,
+      "why": "16 — *dieci-* + *seis*, одним словом і зі знаком наголосу: *dieciséis*. Без знака (*dieciseis*) — помилка в написанні."
+    },
+    {
+      "id": "numbers-9",
+      "type": "choice",
+      "q": "Оберіть, як пишеться 35.",
+      "options": [
+        "treinta y cinco",
+        "treinta cinco",
+        "treintaycinco",
+        "trienta y cinco"
+      ],
+      "answer": 0,
+      "why": "Від 31 десятки й одиниці з'єднує *y*, окремими словами: *treinta y cinco*."
+    },
+    {
+      "id": "numbers-10",
+      "type": "choice",
+      "q": "¿Cuánto cuesta? — ___ euros. (15)",
+      "options": [
+        "Quince",
+        "Cincuenta",
+        "Cinco",
+        "Quinientos"
+      ],
+      "answer": 0,
+      "why": "15 — *quince*. *cincuenta* — 50, *cinco* — 5, *quinientos* — 500: ці слова легко сплутати."
+    },
+    {
+      "id": "numbers-11",
+      "type": "choice",
+      "q": "Mi abuelo tiene ___ años. (71)",
+      "options": [
+        "setenta y un",
+        "setenta y uno",
+        "setenta y una",
+        "sesenta y un"
+      ],
+      "answer": 0,
+      "why": "Перед *años* *uno* скорочується до *un*: *setenta y un años*. *setenta y una* — для жіночого роду; *sesenta* — 60, а не 70."
+    },
+    {
+      "id": "numbers-12",
+      "type": "choice",
+      "q": "Оберіть, як пишеться 500.",
+      "options": [
+        "quinientos",
+        "cincocientos",
+        "cinco cientos",
+        "quinientos y"
+      ],
+      "answer": 0,
+      "why": "500 — неправильна форма: *quinientos*. Так само неправильні *setecientos* (700) і *novecientos* (900)."
+    },
+    {
+      "id": "numbers-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Son dos mil euros.",
+        "Son dos miles euros.",
+        "Son dos mil de euros.",
+        "Son dos mils euros."
+      ],
+      "answer": 0,
+      "why": "*mil* у числах не змінюється і не потребує *de*: *dos mil euros*."
+    },
+    {
+      "id": "numbers-14",
+      "type": "choice",
+      "q": "Оберіть, як пишеться 22.",
+      "options": [
+        "veintidós",
+        "veintedós",
+        "ventidós",
+        "veintidos"
+      ],
+      "answer": 0,
+      "why": "21–29 — *veinti-* + одиниця, одним словом; 22 пишеться зі знаком наголосу: *veintidós*."
+    },
+    {
+      "id": "numbers-15",
+      "type": "fill",
+      "q": "En mi clase hay ___ chicas. (21)",
+      "answer": [
+        "veintiuna"
+      ],
+      "why": "Перед жіночим іменником — *veintiuna*: *veintiuna chicas*."
+    },
+    {
+      "id": "numbers-16",
+      "type": "fill",
+      "q": "Mi hijo tiene ___ año.",
+      "hint": "(1)",
+      "answer": [
+        "un"
+      ],
+      "why": "Перед чоловічим іменником *uno* стає *un*: *un año*."
+    },
+    {
+      "id": "numbers-17",
+      "type": "fill",
+      "q": "Necesito ___ euros.",
+      "hint": "(100)",
+      "answer": [
+        "cien"
+      ],
+      "why": "Рівно 100 перед іменником — *cien*: *cien euros*."
+    },
+    {
+      "id": "numbers-18",
+      "type": "fill",
+      "q": "El viaje cuesta ___ euros.",
+      "hint": "(300)",
+      "answer": [
+        "trescientos"
+      ],
+      "why": "*euros* — чоловічий рід, тому *trescientos*, одним словом."
+    },
+    {
+      "id": "numbers-19",
+      "type": "fill",
+      "q": "El libro tiene ___ páginas.",
+      "hint": "(300)",
+      "answer": [
+        "trescientas"
+      ],
+      "why": "*páginas* — жіночий рід, тому сотні теж: *trescientas páginas*."
+    },
+    {
+      "id": "numbers-20",
+      "type": "fill",
+      "q": "Tengo ___ años.",
+      "hint": "(16)",
+      "answer": [
+        "dieciséis"
+      ],
+      "why": "16 — одним словом: *dieciséis*. Без знака наголосу теж зараховано, але пишеться *dieciséis*."
+    },
+    {
+      "id": "numbers-21",
+      "type": "fill",
+      "q": "Barcelona tiene más de un ___ de habitantes.",
+      "hint": "(1 000 000)",
+      "answer": [
+        "millón"
+      ],
+      "why": "«Мільйон» — *un millón*, а перед іменником — *de*: *un millón de habitantes*."
+    },
+    {
+      "id": "numbers-22",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "treinta",
+        "y",
+        "un",
+        "años"
+      ],
+      "hint": "Мені 31 рік.",
+      "answer": [
+        "Tengo treinta y un años"
+      ],
+      "why": "Вік — через *tener*; перед *años* — *un*, не *uno*."
+    },
+    {
+      "id": "numbers-23",
+      "type": "order",
+      "words": [
+        "El",
+        "libro",
+        "cuesta",
+        "veinte",
+        "euros"
+      ],
+      "hint": "Книжка коштує двадцять євро.",
+      "answer": [
+        "El libro cuesta veinte euros"
+      ],
+      "why": "Число стоїть перед іменником: *veinte euros*."
+    },
+    {
+      "id": "numbers-24",
+      "type": "order",
+      "words": [
+        "Mi",
+        "abuela",
+        "tiene",
+        "noventa",
+        "años"
+      ],
+      "hint": "Моїй бабусі дев'яносто років.",
+      "answer": [
+        "Mi abuela tiene noventa años"
+      ],
+      "why": "Вік — через *tener*: «бабусі 90 років» = *mi abuela tiene noventa años*."
+    },
+    {
+      "id": "numbers-25",
+      "type": "order",
+      "words": [
+        "Son",
+        "dos",
+        "euros",
+        "con",
+        "cincuenta"
+      ],
+      "hint": "Два євро п'ятдесят (з вас).",
+      "answer": [
+        "Son dos euros con cincuenta"
+      ],
+      "why": "Ціна з центами: *… euros con …*. «Скільки з мене» — *son* + сума."
+    }
+  ]
+}

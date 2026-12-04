@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "prepositions-time-1",
+      "type": "choice",
+      "q": "La clase de español es ___ las seis.",
+      "options": [
+        "a",
+        "en",
+        "el",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Точна година — *a las*: *La clase es a las seis.* *en las seis* — помилка, *el* перед годиною не ставлять, *de las seis* означало б «від шостої»."
+    },
+    {
+      "id": "prepositions-time-2",
+      "type": "choice",
+      "q": "Ana estudia ___ la noche, después del trabajo.",
+      "options": [
+        "por",
+        "con",
+        "desde"
+      ],
+      "answer": 0,
+      "why": "Частина дня без точної години — *por la noche*. *con la noche* і *desde la noche* тут не мають сенсу."
+    },
+    {
+      "id": "prepositions-time-3",
+      "type": "choice",
+      "q": "Mi cumpleaños es ___ agosto.",
+      "options": [
+        "en",
+        "a",
+        "el",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Місяць — з *en*: *en agosto*. *a agosto* і *de agosto* — помилки, а *el* ставлять лише перед числом у даті (*el 5 de agosto*)."
+    },
+    {
+      "id": "prepositions-time-4",
+      "type": "choice",
+      "q": "No trabajo ___ domingos.",
+      "options": [
+        "los",
+        "en",
+        "a",
+        "en los"
+      ],
+      "answer": 0,
+      "why": "Дні тижня — без прийменника, з артиклем: *los domingos* — по неділях. *en*, *a*, *en los* перед днем тижня не ставлять."
+    },
+    {
+      "id": "prepositions-time-5",
+      "type": "choice",
+      "q": "Nos vemos ___ sábado, ¿vale?",
+      "options": [
+        "el",
+        "en",
+        "en el",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Конкретний день — *el sábado*, без прийменника: «у суботу» = *el sábado*. *en* і *a* тут зайві."
+    },
+    {
+      "id": "prepositions-time-6",
+      "type": "choice",
+      "q": "La tienda está abierta de lunes ___ sábado.",
+      "options": [
+        "a",
+        "en",
+        "por",
+        "para"
+      ],
+      "answer": 0,
+      "why": "Пара *de… a…* — «з… до…»: *de lunes a sábado*. *en*, *por*, *para* цю пару не утворюють."
+    },
+    {
+      "id": "prepositions-time-7",
+      "type": "choice",
+      "q": "Hoy trabajo ___ las ocho de la tarde.",
+      "options": [
+        "hasta",
+        "hasta a",
+        "en",
+        "de"
+      ],
+      "answer": 0,
+      "why": "«До восьмої» — *hasta las ocho*, без *a* після *hasta*. *en las ocho* — помилка; *de las ocho* — «від восьмої», без пари це неповно."
+    },
+    {
+      "id": "prepositions-time-8",
+      "type": "choice",
+      "q": "Siempre leo un poco antes ___ dormir.",
+      "options": [
+        "de",
+        "a",
+        "por",
+        "en"
+      ],
+      "answer": 0,
+      "why": "*antes* перед дієсловом потребує *de*: *antes de dormir*. Інші прийменники з *antes* не вживають."
+    },
+    {
+      "id": "prepositions-time-9",
+      "type": "choice",
+      "q": "___ la clase tomamos un café.",
+      "options": [
+        "Después de",
+        "Después",
+        "Durante de",
+        "Antes"
+      ],
+      "answer": 0,
+      "why": "Перед іменником — *después de*: *Después de la clase…* *Después* і *Antes* без *de* перед іменником не стоять; *durante* вживається без *de*."
+    },
+    {
+      "id": "prepositions-time-10",
+      "type": "choice",
+      "q": "Llueve mucho ___ invierno.",
+      "options": [
+        "en",
+        "a",
+        "por",
+        "el"
+      ],
+      "answer": 0,
+      "why": "Пора року — з *en*: *en invierno*. *a invierno*, *por invierno* — помилки; *el invierno* без *en* тут не підходить."
+    },
+    {
+      "id": "prepositions-time-11",
+      "type": "choice",
+      "q": "Leo muchos libros ___ las vacaciones.",
+      "options": [
+        "durante",
+        "antes",
+        "después"
+      ],
+      "answer": 0,
+      "why": "«Протягом, під час» — *durante*, без *de*: *durante las vacaciones*. *antes* і *después* перед іменником потребують *de*."
+    },
+    {
+      "id": "prepositions-time-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ceno a las nueve.",
+        "Ceno en las nueve.",
+        "Ceno de las nueve."
+      ],
+      "answer": 0,
+      "why": "Година — *a las*: *Ceno a las nueve.* *en* з годиною не вживають, *de las nueve* — «від дев'ятої»."
+    },
+    {
+      "id": "prepositions-time-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Los lunes voy al gimnasio.",
+        "En lunes voy al gimnasio.",
+        "A los lunes voy al gimnasio."
+      ],
+      "answer": 0,
+      "why": "«По понеділках» — *los lunes*, без прийменника. *en lunes* і *a los lunes* — помилки."
+    },
+    {
+      "id": "prepositions-time-14",
+      "type": "fill",
+      "q": "El tren sale ___ las siete y media.",
+      "hint": "(прийменник)",
+      "answer": [
+        "a"
+      ],
+      "why": "Точна година — *a las*: *El tren sale a las siete y media.*"
+    },
+    {
+      "id": "prepositions-time-15",
+      "type": "fill",
+      "q": "El tren sale a las seis ___ la mañana.",
+      "hint": "(прийменник)",
+      "answer": [
+        "de"
+      ],
+      "why": "Після точної години частину дня вводить *de*: *a las seis de la mañana* — о шостій ранку."
+    },
+    {
+      "id": "prepositions-time-16",
+      "type": "fill",
+      "q": "Mi madre trabaja ___ la tarde.",
+      "hint": "(прийменник)",
+      "answer": [
+        "por",
+        "en"
+      ],
+      "why": "Частина дня без години — *por la tarde*. *en la tarde* — так кажуть у Латинській Америці, в Іспанії — *por*."
+    },
+    {
+      "id": "prepositions-time-17",
+      "type": "fill",
+      "q": "Viajamos a Málaga ___ julio.",
+      "hint": "(прийменник)",
+      "answer": [
+        "en"
+      ],
+      "why": "Місяць — з *en*: *en julio*."
+    },
+    {
+      "id": "prepositions-time-18",
+      "type": "fill",
+      "q": "La biblioteca abre ___ las nueve hasta las ocho.",
+      "hint": "(від)",
+      "answer": [
+        "desde"
+      ],
+      "why": "Пара *desde… hasta…*: *desde las nueve hasta las ocho*. Друга половина пари (*hasta*) підказує першу."
+    },
+    {
+      "id": "prepositions-time-19",
+      "type": "fill",
+      "q": "Después ___ cenar, vemos una película.",
+      "hint": "(прийменник)",
+      "answer": [
+        "de"
+      ],
+      "why": "*después* перед інфінітивом потребує *de*: *después de cenar*."
+    },
+    {
+      "id": "prepositions-time-20",
+      "type": "fill",
+      "q": "Estudiamos español ___ martes.",
+      "hint": "(щовівторка)",
+      "answer": [
+        "los"
+      ],
+      "why": "Регулярно, щотижня — артикль у множині без прийменника: *los martes*."
+    },
+    {
+      "id": "prepositions-time-21",
+      "type": "order",
+      "words": [
+        "Los",
+        "viernes",
+        "ceno",
+        "con",
+        "mis",
+        "amigos"
+      ],
+      "hint": "По п'ятницях я вечеряю з друзями.",
+      "answer": [
+        "Los viernes ceno con mis amigos",
+        "Ceno con mis amigos los viernes"
+      ],
+      "why": "*los viernes* — без прийменника. Часовий вираз може стояти на початку або в кінці."
+    },
+    {
+      "id": "prepositions-time-22",
+      "type": "order",
+      "words": [
+        "Trabajo",
+        "de",
+        "nueve",
+        "a",
+        "cinco"
+      ],
+      "hint": "Я працюю з дев'ятої до п'ятої.",
+      "answer": [
+        "Trabajo de nueve a cinco"
+      ],
+      "why": "Пара *de… a…* — «з… до…»."
+    },
+    {
+      "id": "prepositions-time-23",
+      "type": "order",
+      "words": [
+        "Por",
+        "la",
+        "mañana",
+        "bebo",
+        "café"
+      ],
+      "hint": "Вранці я п'ю каву.",
+      "answer": [
+        "Por la mañana bebo café",
+        "Bebo café por la mañana"
+      ],
+      "why": "Частина дня — *por la mañana*; вираз може стояти на початку або в кінці."
+    },
+    {
+      "id": "prepositions-time-24",
+      "type": "order",
+      "words": [
+        "Leo",
+        "antes",
+        "de",
+        "dormir"
+      ],
+      "hint": "Я читаю перед сном.",
+      "answer": [
+        "Leo antes de dormir",
+        "Antes de dormir leo",
+        "Antes de dormir, leo"
+      ],
+      "why": "*antes de* + інфінітив. Вираз може стояти й на початку речення."
+    },
+    {
+      "id": "prepositions-time-25",
+      "type": "order",
+      "words": [
+        "En",
+        "verano",
+        "vamos",
+        "a",
+        "la",
+        "playa"
+      ],
+      "hint": "Улітку ми їздимо на пляж.",
+      "answer": [
+        "En verano vamos a la playa",
+        "Vamos a la playa en verano"
+      ],
+      "why": "Пора року — з *en*: *en verano*. Вираз може стояти на початку або в кінці."
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "id": "ser-1",
+      "type": "choice",
+      "q": "Mi madre ___ enfermera.",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "eres"
+      ],
+      "answer": 0,
+      "why": "Професія — *ser*, без артикля: *Mi madre es enfermera.* *está* називає місце чи стан, а не професію; *son* — множина; *eres* — форма *tú*."
+    },
+    {
+      "id": "ser-2",
+      "type": "choice",
+      "q": "Vosotros ___ de Sevilla, ¿verdad?",
+      "options": [
+        "sois",
+        "son",
+        "somos",
+        "estáis"
+      ],
+      "answer": 0,
+      "why": "Походження — *ser de*; з *vosotros* — *sois*. *son* пасує до *ellos* чи *ustedes*, *somos* — до «ми». *estáis de Sevilla* так не кажуть: звідки людина — завжди *ser*."
+    },
+    {
+      "id": "ser-3",
+      "type": "choice",
+      "q": "¿De dónde ___ usted?",
+      "options": [
+        "es",
+        "eres",
+        "está",
+        "son"
+      ],
+      "answer": 0,
+      "why": "*usted* має форму третьої особи: *¿De dónde es usted?* *eres* — форма *tú*, яку з *usted* не поєднують. *está* з *de dónde* не вживають, *son* — множина."
+    },
+    {
+      "id": "ser-4",
+      "type": "choice",
+      "q": "Pablo y yo ___ amigos desde niños.",
+      "options": [
+        "somos",
+        "son",
+        "sois",
+        "es"
+      ],
+      "answer": 0,
+      "why": "«Пабло і я» — це «ми», тому *somos*. *son* — «вони», *sois* — «ви», *es* — однина."
+    },
+    {
+      "id": "ser-5",
+      "type": "choice",
+      "q": "___ las cuatro de la tarde.",
+      "options": [
+        "Son",
+        "Es",
+        "Están",
+        "Está"
+      ],
+      "answer": 0,
+      "why": "Година — *ser*; з усіма годинами, крім першої, — множина: *Son las cuatro.* *Es* — лише *Es la una*. *estar* годин не називає."
+    },
+    {
+      "id": "ser-6",
+      "type": "choice",
+      "q": "¿De quién ___ estas llaves?",
+      "options": [
+        "son",
+        "es",
+        "están",
+        "sois"
+      ],
+      "answer": 0,
+      "why": "Чия річ — *ser de*; *estas llaves* — множина, тому *son*: *¿De quién son estas llaves?* *es* — однина, *están* питало б, де ключі, *sois* — «ви»."
+    },
+    {
+      "id": "ser-7",
+      "type": "choice",
+      "q": "Mi hermano ___ alto y moreno.",
+      "options": [
+        "es",
+        "soy",
+        "eres",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Вигляд людини — *ser* + прикметник; *mi hermano* — «він», тому *es*. *soy* — «я», *eres* — «ти», *son* — «вони»."
+    },
+    {
+      "id": "ser-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Soy profesor de inglés.",
+        "Soy de profesor de inglés.",
+        "Estoy profesor de inglés.",
+        "Yo es profesor de inglés."
+      ],
+      "answer": 0,
+      "why": "Професія — *ser* без артикля і без прийменника: *Soy profesor de inglés.* *Estoy profesor* — неправильно, *Yo es* — форма не тієї особи."
+    },
+    {
+      "id": "ser-9",
+      "type": "choice",
+      "q": "La mesa del comedor ___ de madera.",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Матеріал — *ser de*: *La mesa es de madera* (дерево). *está de madera* не кажуть; *son* — множина; *hay* не вживають з *la mesa*."
+    },
+    {
+      "id": "ser-10",
+      "type": "choice",
+      "q": "Hoy ___ sábado y no trabajo.",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "estoy"
+      ],
+      "answer": 0,
+      "why": "День тижня — *ser*: *Hoy es sábado.* *Hoy está sábado* — помилка; *son* — множина; *estoy* — «я»."
+    },
+    {
+      "id": "ser-11",
+      "type": "choice",
+      "q": "Este ___ mi amigo Carlos.",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "eres"
+      ],
+      "answer": 0,
+      "why": "Знайомимо, хто це, — *ser*: *Este es mi amigo Carlos.* *está* сказало б, де він; *son* — множина; *eres* — «ти»."
+    },
+    {
+      "id": "ser-12",
+      "type": "choice",
+      "q": "Ви звертаєтеся до незнайомої жінки ввічливо. Оберіть правильне питання.",
+      "options": [
+        "¿Es usted española?",
+        "¿Eres usted española?",
+        "¿Está usted española?",
+        "¿Son usted española?"
+      ],
+      "answer": 0,
+      "why": "*usted* — третя особа однини: *¿Es usted española?* *eres* — форма *tú*, *son* — множина, а національність називає *ser*, не *estar*."
+    },
+    {
+      "id": "ser-13",
+      "type": "choice",
+      "q": "¿Cuánto ___? — Son doce euros.",
+      "options": [
+        "es",
+        "eres",
+        "estás",
+        "somos"
+      ],
+      "answer": 0,
+      "why": "Скільки з мене за покупку — *¿Cuánto es?*, з третьою особою. *eres* і *estás* — «ти», *somos* — «ми»."
+    },
+    {
+      "id": "ser-14",
+      "type": "fill",
+      "q": "Yo ___ (ser) de Ucrania, ¿y tú?",
+      "answer": [
+        "soy"
+      ],
+      "why": "Походження — *ser de*; з *yo* — *soy*: *Soy de Ucrania.*"
+    },
+    {
+      "id": "ser-15",
+      "type": "fill",
+      "q": "¿Tú ___ (ser) el hermano de Marta?",
+      "answer": [
+        "eres"
+      ],
+      "why": "З *tú* форма *ser* — *eres*: *¿Eres el hermano de Marta?*"
+    },
+    {
+      "id": "ser-16",
+      "type": "fill",
+      "q": "Mis vecinos ___ (ser) muy simpáticos.",
+      "answer": [
+        "son"
+      ],
+      "why": "Характер — *ser*; *mis vecinos* — «вони», тому *son*."
+    },
+    {
+      "id": "ser-17",
+      "type": "fill",
+      "q": "Vosotros ___ (ser) estudiantes, ¿no?",
+      "answer": [
+        "sois"
+      ],
+      "why": "З *vosotros* — *sois*, без знака наголосу. У Латинській Америці кажуть *ustedes son*."
+    },
+    {
+      "id": "ser-18",
+      "type": "fill",
+      "q": "Ana y yo ___ (ser) de Málaga.",
+      "answer": [
+        "somos"
+      ],
+      "why": "«Ана і я» — це «ми»: *somos*. Походження — *ser de*."
+    },
+    {
+      "id": "ser-19",
+      "type": "fill",
+      "q": "El móvil ___ (ser) de Lucía.",
+      "answer": [
+        "es"
+      ],
+      "why": "Чия річ — *ser de*; *el móvil* — однина: *El móvil es de Lucía.*"
+    },
+    {
+      "id": "ser-20",
+      "type": "fill",
+      "q": "Mi coche nuevo ___ (ser) blanco.",
+      "answer": [
+        "es"
+      ],
+      "why": "Колір речі — *ser* + прикметник: *Mi coche nuevo es blanco.*"
+    },
+    {
+      "id": "ser-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "padre",
+        "es",
+        "médico"
+      ],
+      "hint": "Мій батько лікар.",
+      "answer": [
+        "Mi padre es médico"
+      ],
+      "why": "Професія — *ser* без артикля: *Mi padre es médico.*"
+    },
+    {
+      "id": "ser-22",
+      "type": "order",
+      "words": [
+        "Somos",
+        "de",
+        "Valencia"
+      ],
+      "hint": "Ми з Валенсії.",
+      "answer": [
+        "Somos de Valencia"
+      ],
+      "why": "Походження — *ser de*; займенник *nosotros* не потрібен."
+    },
+    {
+      "id": "ser-23",
+      "type": "order",
+      "words": [
+        "De",
+        "quién",
+        "es",
+        "el",
+        "libro"
+      ],
+      "hint": "Чия це книжка?",
+      "answer": [
+        "De quién es el libro"
+      ],
+      "why": "У питанні «чий?» прийменник *de* стоїть на початку: *¿De quién es el libro?*"
+    },
+    {
+      "id": "ser-24",
+      "type": "order",
+      "words": [
+        "Las",
+        "sillas",
+        "son",
+        "de",
+        "madera"
+      ],
+      "hint": "Стільці дерев'яні.",
+      "answer": [
+        "Las sillas son de madera"
+      ],
+      "why": "Матеріал — *ser de*; *las sillas* — множина, тому *son*."
+    },
+    {
+      "id": "ser-25",
+      "type": "order",
+      "words": [
+        "Es",
+        "usted",
+        "de",
+        "aquí"
+      ],
+      "hint": "Ви (ввічливо) звідси?",
+      "answer": [
+        "Es usted de aquí",
+        "Usted es de aquí"
+      ],
+      "why": "З *usted* — *es*. У питанні *usted* може стояти після дієслова або перед ним: *¿Es usted de aquí?* / *¿Usted es de aquí?*"
+    }
+  ]
+}

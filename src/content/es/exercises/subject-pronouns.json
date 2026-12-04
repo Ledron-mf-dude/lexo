@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "subject-pronouns-1",
+      "type": "choice",
+      "q": "___ somos de Ucrania.",
+      "options": [
+        "Nosotros",
+        "Vosotros",
+        "Ellos",
+        "Yo"
+      ],
+      "answer": 0,
+      "why": "*somos* — форма «ми», тому *nosotros*. *vosotros* потребує *sois*, *ellos* — *son*, *yo* — *soy*."
+    },
+    {
+      "id": "subject-pronouns-2",
+      "type": "choice",
+      "q": "¿___ vivís en Madrid?",
+      "options": [
+        "Vosotros",
+        "Ustedes",
+        "Nosotros",
+        "Ellos"
+      ],
+      "answer": 0,
+      "why": "*vivís* — форма *vosotros* (ви, на «ти»). *ustedes* і *ellos* вимагають третьої особи (*viven*), *nosotros* — *vivimos*."
+    },
+    {
+      "id": "subject-pronouns-3",
+      "type": "choice",
+      "q": "Señora, ¿___ habla inglés?",
+      "options": [
+        "usted",
+        "tú",
+        "vosotros",
+        "ustedes"
+      ],
+      "answer": 0,
+      "why": "*habla* — третя особа однини, а до однієї людини ввічливо — *usted*: *¿Usted habla inglés?* *tú* потребує *hablas*, *vosotros* — *habláis*, *ustedes* — *hablan*."
+    },
+    {
+      "id": "subject-pronouns-4",
+      "type": "choice",
+      "q": "Carlos y Marta son hermanos. ___ viven en Bilbao.",
+      "options": [
+        "Ellos",
+        "Ellas",
+        "Nosotros",
+        "Vosotros"
+      ],
+      "answer": 0,
+      "why": "У групі є чоловік (Карлос), тому «вони» — *ellos*. *ellas* — лише коли самі жінки; *nosotros* і *vosotros* потребують інших форм (*vivimos*, *vivís*)."
+    },
+    {
+      "id": "subject-pronouns-5",
+      "type": "choice",
+      "q": "Lucía y Ana son amigas. ___ estudian en la misma clase.",
+      "options": [
+        "Ellas",
+        "Ellos",
+        "Nosotras",
+        "Vosotras"
+      ],
+      "answer": 0,
+      "why": "Лусія і Ана — дві жінки, тому *ellas*. *ellos* — коли в групі є чоловік; *nosotras* і *vosotras* не пасують до форми *estudian*."
+    },
+    {
+      "id": "subject-pronouns-6",
+      "type": "choice",
+      "q": "Tú y Pablo ___ muy simpáticos.",
+      "options": [
+        "sois",
+        "somos",
+        "eres",
+        "es"
+      ],
+      "answer": 0,
+      "why": "«Ти і Пабло» — це «ви» на «ти», тобто *vosotros*: *sois*. *somos* — «ми», *eres* і *es* — однина. У Латинській Америці тут кажуть *son*."
+    },
+    {
+      "id": "subject-pronouns-7",
+      "type": "choice",
+      "q": "Usted ___ en Valencia, ¿no?",
+      "options": [
+        "vive",
+        "vives",
+        "vivís",
+        "vivo"
+      ],
+      "answer": 0,
+      "why": "*usted* завжди з формою третьої особи: *Usted vive en Valencia.* *vives* — форма *tú*, *vivís* — *vosotros*, *vivo* — *yo*."
+    },
+    {
+      "id": "subject-pronouns-8",
+      "type": "choice",
+      "q": "Señores, ¿ustedes ___ café o té?",
+      "options": [
+        "toman",
+        "tomáis",
+        "tomas",
+        "tomamos"
+      ],
+      "answer": 0,
+      "why": "*ustedes* — третя особа множини: *¿Ustedes toman café?* *tomáis* — форма *vosotros*, *tomas* — *tú*, *tomamos* — «ми»."
+    },
+    {
+      "id": "subject-pronouns-9",
+      "type": "choice",
+      "q": "Оберіть правильно написане питання «Ти живеш тут?».",
+      "options": [
+        "¿Tú vives aquí?",
+        "¿Tu vives aquí?",
+        "¿Tú vive aquí?",
+        "¿Tu vive aquí?"
+      ],
+      "answer": 0,
+      "why": "Займенник «ти» пишеться зі знаком наголосу — *tú*; *tu* означає «твій». Дієслово з *tú* — *vives*, а *vive* — третя особа."
+    },
+    {
+      "id": "subject-pronouns-10",
+      "type": "choice",
+      "q": "Este es Pablo. ___ es médico.",
+      "options": [
+        "Él",
+        "El",
+        "Ella",
+        "Ellos"
+      ],
+      "answer": 0,
+      "why": "«Він» — *él* зі знаком наголосу; *el* без знака — артикль. *Ella* — «вона», *Ellos* потребує *son*."
+    },
+    {
+      "id": "subject-pronouns-11",
+      "type": "choice",
+      "q": "¿Quién quiere café? — ¡___!",
+      "options": [
+        "Yo",
+        "Me",
+        "Mí",
+        "Mi"
+      ],
+      "answer": 0,
+      "why": "Коротка відповідь «Я!» — займенник-підмет *yo*. *me* і *mí* — форми «мене / мені», *mi* — «мій»."
+    },
+    {
+      "id": "subject-pronouns-12",
+      "type": "choice",
+      "q": "Ana trabaja en un banco y ___ en un hospital, ¿verdad, Pablo?",
+      "options": [
+        "tú trabajas",
+        "tú trabaja",
+        "tu trabajas",
+        "usted trabajas"
+      ],
+      "answer": 0,
+      "why": "Протиставлення (Ана — ти) — тому займенник потрібен: *tú trabajas*. *tu* без знака — «твій»; *trabaja* — третя особа; *usted* не поєднують з *trabajas*."
+    },
+    {
+      "id": "subject-pronouns-13",
+      "type": "choice",
+      "q": "Ви ввічливо звертаєтеся до пана Лопеса. Оберіть правильне питання.",
+      "options": [
+        "¿Cómo está usted?",
+        "¿Cómo estás usted?",
+        "¿Cómo estáis usted?",
+        "¿Cómo están usted?"
+      ],
+      "answer": 0,
+      "why": "*usted* — одна людина, третя особа однини: *¿Cómo está usted?* *estás* — форма *tú*, *estáis* — *vosotros*, *están* — множина (*ustedes*)."
+    },
+    {
+      "id": "subject-pronouns-14",
+      "type": "fill",
+      "q": "Marta, ¿___ hablas francés?",
+      "hint": "(ти)",
+      "answer": [
+        "tú"
+      ],
+      "strict": true,
+      "why": "«Ти» — *tú* зі знаком наголосу; *tu* без знака означає «твій». Тут рахується саме написання."
+    },
+    {
+      "id": "subject-pronouns-15",
+      "type": "fill",
+      "q": "Mi hermano y yo somos muy diferentes: yo soy alta y ___ es bajo.",
+      "hint": "(він)",
+      "answer": [
+        "él"
+      ],
+      "strict": true,
+      "why": "«Він» — *él* зі знаком наголосу; *el* без знака — артикль. Займенник тут потрібен, бо є протиставлення: *yo… él…*"
+    },
+    {
+      "id": "subject-pronouns-16",
+      "type": "fill",
+      "q": "Pablo y yo ___ (vivir) en Valencia.",
+      "answer": [
+        "vivimos"
+      ],
+      "why": "«Пабло і я» — це *nosotros*, тому *vivimos*, хоч слова «ми» в реченні немає."
+    },
+    {
+      "id": "subject-pronouns-17",
+      "type": "fill",
+      "q": "Usted ___ (hablar) muy bien español.",
+      "answer": [
+        "habla"
+      ],
+      "why": "*usted* — з формою третьої особи: *Usted habla muy bien español.*"
+    },
+    {
+      "id": "subject-pronouns-18",
+      "type": "fill",
+      "q": "Vosotros ___ (trabajar) mucho.",
+      "answer": [
+        "trabajáis"
+      ],
+      "why": "З *vosotros* — закінчення *-áis*: *trabajáis*. Без знака наголосу теж зараховано, але пишеться *trabajáis*."
+    },
+    {
+      "id": "subject-pronouns-19",
+      "type": "fill",
+      "q": "Señores, ¿___ son de aquí?",
+      "hint": "(Ви, ввічливо)",
+      "answer": [
+        "ustedes"
+      ],
+      "why": "До кількох людей ввічливо — *ustedes* з третьою особою множини: *¿Ustedes son de aquí?*"
+    },
+    {
+      "id": "subject-pronouns-20",
+      "type": "fill",
+      "q": "Chicos, ¿___ sois de Málaga?",
+      "hint": "(ви)",
+      "answer": [
+        "vosotros"
+      ],
+      "why": "*sois* — форма *vosotros* (ви, на «ти»). *Chicos* — хлопці або змішана група, тому чоловічий рід: *vosotros*."
+    },
+    {
+      "id": "subject-pronouns-21",
+      "type": "fill",
+      "q": "Usted y su marido ___ (vivir) en Madrid, ¿no?",
+      "answer": [
+        "viven"
+      ],
+      "why": "*usted* + ще одна людина — це *ustedes*, тобто третя особа множини: *viven*."
+    },
+    {
+      "id": "subject-pronouns-22",
+      "type": "order",
+      "words": [
+        "Usted",
+        "habla",
+        "muy",
+        "bien",
+        "español"
+      ],
+      "hint": "Ви (ввічливо) дуже добре розмовляєте іспанською.",
+      "answer": [
+        "Usted habla muy bien español",
+        "Usted habla español muy bien"
+      ],
+      "why": "*usted* — з формою третьої особи *habla*. *muy bien* може стояти перед *español* або після нього."
+    },
+    {
+      "id": "subject-pronouns-23",
+      "type": "order",
+      "words": [
+        "Yo",
+        "trabajo",
+        "y",
+        "tú",
+        "estudias"
+      ],
+      "hint": "Я працюю, а ти вчишся.",
+      "answer": [
+        "Yo trabajo y tú estudias"
+      ],
+      "why": "Займенники *yo* і *tú* тут потрібні, бо протиставляють двох людей."
+    },
+    {
+      "id": "subject-pronouns-24",
+      "type": "order",
+      "words": [
+        "Vosotros",
+        "sois",
+        "de",
+        "Madrid"
+      ],
+      "hint": "Ви (друзі) з Мадрида.",
+      "answer": [
+        "Vosotros sois de Madrid"
+      ],
+      "why": "З *vosotros* — *sois*. Займенник тут підкреслює, про кого мова."
+    },
+    {
+      "id": "subject-pronouns-25",
+      "type": "order",
+      "words": [
+        "Ellas",
+        "viven",
+        "en",
+        "Sevilla"
+      ],
+      "hint": "Вони (дівчата) живуть у Севільї.",
+      "answer": [
+        "Ellas viven en Sevilla"
+      ],
+      "why": "Самі жінки — *ellas*; дієслово в третій особі множини: *viven*."
+    }
+  ]
+}

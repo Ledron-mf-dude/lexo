@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "question-words-1",
+      "type": "choice",
+      "q": "¿___ vives? — En Valencia.",
+      "options": [
+        "Dónde",
+        "Adónde",
+        "De dónde",
+        "Cuándo"
+      ],
+      "answer": 0,
+      "why": "Відповідь називає місце, де людина живе, — *¿Dónde vives?* *adónde* — «куди», *de dónde* — «звідки», *cuándo* — «коли»."
+    },
+    {
+      "id": "question-words-2",
+      "type": "choice",
+      "q": "¿___ eres? — Soy de Ucrania.",
+      "options": [
+        "De dónde",
+        "Dónde",
+        "Adónde",
+        "Cómo"
+      ],
+      "answer": 0,
+      "why": "Відповідь *Soy de Ucrania* — про походження, тому *¿De dónde eres?* Без *de* питання про місце з *ser* не вживають; *adónde* — «куди»; *¿Cómo eres?* питає про характер."
+    },
+    {
+      "id": "question-words-3",
+      "type": "choice",
+      "q": "¿___ vas los sábados? — Al gimnasio.",
+      "options": [
+        "Adónde",
+        "De dónde",
+        "Cuál",
+        "Quién"
+      ],
+      "answer": 0,
+      "why": "Відповідь *al gimnasio* — куди, тому *¿Adónde vas?* (або *¿A dónde vas?*). *de dónde* — «звідки», *cuál* — «який із», *quién* — «хто»."
+    },
+    {
+      "id": "question-words-4",
+      "type": "choice",
+      "q": "¿___ años tiene tu hija?",
+      "options": [
+        "Cuántos",
+        "Cuántas",
+        "Cuánto",
+        "Qué"
+      ],
+      "answer": 0,
+      "why": "*cuánto* узгоджується з іменником: *años* — чоловічий рід, множина, тому *cuántos*. *cuántas* — для жіночого роду, *cuánto* — однина; *¿Qué años…?* так про вік не питають."
+    },
+    {
+      "id": "question-words-5",
+      "type": "choice",
+      "q": "¿___ hermanas tienes?",
+      "options": [
+        "Cuántas",
+        "Cuántos",
+        "Cuánta",
+        "Cuál"
+      ],
+      "answer": 0,
+      "why": "*hermanas* — жіночий рід, множина: *¿Cuántas hermanas tienes?* *cuántos* — чоловічий рід, *cuánta* — однина, *cuál* не питає про кількість."
+    },
+    {
+      "id": "question-words-6",
+      "type": "choice",
+      "q": "¿___ es tu número de teléfono?",
+      "options": [
+        "Cuál",
+        "Qué",
+        "Dónde",
+        "Quién"
+      ],
+      "answer": 0,
+      "why": "Питаємо конкретні дані — *¿Cuál es tu número?* *¿Qué es…?* просить визначення («що таке…»); *dónde* — «де», *quién* — «хто»."
+    },
+    {
+      "id": "question-words-7",
+      "type": "choice",
+      "q": "¿___ es ese chico? — Es mi primo Juan.",
+      "options": [
+        "Quién",
+        "Qué",
+        "Cuál",
+        "Cómo"
+      ],
+      "answer": 0,
+      "why": "Про людину питаємо *quién*: *¿Quién es ese chico?* *¿Cómo es?* питає, який він (вигляд, характер), а не хто; *qué* — про речі; *cuál* — вибір з кількох."
+    },
+    {
+      "id": "question-words-8",
+      "type": "choice",
+      "q": "¿___ estudias español? — Porque mi novio es de Málaga.",
+      "options": [
+        "Por qué",
+        "Porque",
+        "Qué",
+        "Cuándo"
+      ],
+      "answer": 0,
+      "why": "Питаємо причину — *por qué*, два слова зі знаком наголосу. *porque* — «тому що», ним відповідають; *qué* і *cuándo* не пасують до відповіді *Porque…*"
+    },
+    {
+      "id": "question-words-9",
+      "type": "choice",
+      "q": "No trabajo hoy ___ estoy enfermo.",
+      "options": [
+        "porque",
+        "por qué",
+        "qué",
+        "cuándo"
+      ],
+      "answer": 0,
+      "why": "Тут не питання, а пояснення причини — *porque*, одним словом і без знака наголосу. *por qué* — «чому?» у питанні."
+    },
+    {
+      "id": "question-words-10",
+      "type": "choice",
+      "q": "¿___ estás? — Muy bien, gracias.",
+      "options": [
+        "Cómo",
+        "Qué",
+        "Cuál",
+        "Dónde"
+      ],
+      "answer": 0,
+      "why": "Відповідь *Muy bien* — про самопочуття: *¿Cómo estás?* *¿Dónde estás?* питає про місце, *qué* і *cuál* тут не вживають."
+    },
+    {
+      "id": "question-words-11",
+      "type": "choice",
+      "q": "¿Con ___ vives? — Con mis padres.",
+      "options": [
+        "quién",
+        "qué",
+        "cuál",
+        "dónde"
+      ],
+      "answer": 0,
+      "why": "Відповідь — люди (*mis padres*), тому *quién*: *¿Con quién vives?* *¿Con qué…?* питає про річ, *cuál* — вибір, *con dónde* не кажуть."
+    },
+    {
+      "id": "question-words-12",
+      "type": "choice",
+      "q": "Оберіть правильне питання.",
+      "options": [
+        "¿Dónde vive Ana?",
+        "¿Dónde Ana vive?",
+        "¿Vive dónde Ana?"
+      ],
+      "answer": 0,
+      "why": "Після питального слова одразу йде дієслово, підмет — після нього: *¿Dónde vive Ana?*"
+    },
+    {
+      "id": "question-words-13",
+      "type": "choice",
+      "q": "Оберіть правильне питання «З ким ти живеш?».",
+      "options": [
+        "¿Con quién vives?",
+        "¿Quién vives con?",
+        "¿Quién con vives?"
+      ],
+      "answer": 0,
+      "why": "Прийменник стоїть перед питальним словом, на самому початку: *¿Con quién vives?* У кінці питання прийменник не ставлять."
+    },
+    {
+      "id": "question-words-14",
+      "type": "choice",
+      "q": "¿___ es la capital de Argentina? — Buenos Aires.",
+      "options": [
+        "Cuál",
+        "Qué",
+        "Dónde",
+        "Cómo"
+      ],
+      "answer": 0,
+      "why": "Чекаємо конкретну назву, тому *¿Cuál es la capital…?* *¿Qué es…?* просить визначення, *¿Dónde es…?* — помилка, *cómo* питає «яка вона»."
+    },
+    {
+      "id": "question-words-15",
+      "type": "choice",
+      "q": "¿___ música te gusta? — El flamenco.",
+      "options": [
+        "Qué",
+        "Quién",
+        "Cuánto",
+        "Dónde"
+      ],
+      "answer": 0,
+      "why": "«Яка» перед іменником — *qué*: *¿Qué música te gusta?* *quién* — «хто», *cuánto* — «скільки» і з *música* мало б форму *cuánta*, *dónde* — «де»."
+    },
+    {
+      "id": "question-words-16",
+      "type": "fill",
+      "q": "¿___ hora es?",
+      "hint": "(котра?)",
+      "answer": [
+        "Qué"
+      ],
+      "why": "«Котра година?» — *¿Qué hora es?* Питальне слово пишеться зі знаком наголосу."
+    },
+    {
+      "id": "question-words-17",
+      "type": "fill",
+      "q": "¿De ___ es este libro? — Es de Marta.",
+      "hint": "(чий?)",
+      "answer": [
+        "quién"
+      ],
+      "why": "«Чий?» — *¿De quién…?*: прийменник *de* на початку, далі *quién* зі знаком наголосу."
+    },
+    {
+      "id": "question-words-18",
+      "type": "fill",
+      "q": "¿A ___ hora abre el supermercado?",
+      "hint": "(о котрій?)",
+      "answer": [
+        "qué"
+      ],
+      "why": "«О котрій?» — *¿A qué hora…?* Прийменник *a* стоїть на початку питання."
+    },
+    {
+      "id": "question-words-19",
+      "type": "fill",
+      "q": "¿___ cuesta el café? — Un euro con veinte.",
+      "hint": "(скільки?)",
+      "answer": [
+        "Cuánto"
+      ],
+      "why": "Без іменника про ціну питаємо *¿Cuánto cuesta?*"
+    },
+    {
+      "id": "question-words-20",
+      "type": "fill",
+      "q": "¿___ personas hay en tu clase?",
+      "hint": "(скільки?)",
+      "answer": [
+        "Cuántas"
+      ],
+      "why": "*personas* — жіночий рід, множина, тому *cuántas*. *cuánto* узгоджується з іменником."
+    },
+    {
+      "id": "question-words-21",
+      "type": "fill",
+      "q": "¿Por qué no comes? — ___ no tengo hambre.",
+      "hint": "(тому що)",
+      "answer": [
+        "Porque"
+      ],
+      "why": "У відповіді — *porque*, одним словом і без знака наголосу. *¿Por qué?* — це питання «чому?»."
+    },
+    {
+      "id": "question-words-22",
+      "type": "fill",
+      "q": "¿___ vas ahora? — A casa.",
+      "hint": "(куди?)",
+      "answer": [
+        "Adónde",
+        "A dónde"
+      ],
+      "why": "«Куди?» — *adónde*, можна й окремо: *a dónde*. Відповідь *a casa* теж має *a*."
+    },
+    {
+      "id": "question-words-23",
+      "type": "order",
+      "words": [
+        "Dónde",
+        "vive",
+        "tu",
+        "hermana"
+      ],
+      "hint": "Де живе твоя сестра?",
+      "answer": [
+        "Dónde vive tu hermana"
+      ],
+      "why": "Питальне слово, потім дієслово, потім підмет: *¿Dónde vive tu hermana?*"
+    },
+    {
+      "id": "question-words-24",
+      "type": "order",
+      "words": [
+        "De",
+        "dónde",
+        "es",
+        "usted"
+      ],
+      "hint": "Звідки Ви?",
+      "answer": [
+        "De dónde es usted"
+      ],
+      "why": "Прийменник *de* на початку; з *usted* — *es*: *¿De dónde es usted?*"
+    },
+    {
+      "id": "question-words-25",
+      "type": "order",
+      "words": [
+        "Con",
+        "quién",
+        "vives",
+        "en",
+        "Madrid"
+      ],
+      "hint": "З ким ти живеш у Мадриді?",
+      "answer": [
+        "Con quién vives en Madrid"
+      ],
+      "why": "Прийменник *con* стоїть перед *quién*, на початку питання."
+    },
+    {
+      "id": "question-words-26",
+      "type": "order",
+      "words": [
+        "A",
+        "qué",
+        "hora",
+        "abre",
+        "el",
+        "banco"
+      ],
+      "hint": "О котрій відчиняється банк?",
+      "answer": [
+        "A qué hora abre el banco"
+      ],
+      "why": "*¿A qué hora…?* — прийменник на початку, підмет *el banco* після дієслова."
+    }
+  ]
+}
