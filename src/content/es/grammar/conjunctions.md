@@ -40,7 +40,7 @@ tags: [y, e, o, u, pero, porque, por qué, cuando, que, creo que, también, sino
 - *¿Por qué no…?* — пропозиція: *¿**Por qué no** vamos al cine?* — Чому б нам не піти в кіно?
 - Про питальні слова — у «Питальні слова: qué, dónde, cuándo, cómo».
 
-## Cuando: «коли»
+## Cuando: коли
 
 - **cuando** з'єднує дві дії, що повторюються, — у presente: ***Cuando** llueve, leo en casa.* — Коли йде дощ, я читаю вдома.
 - Якщо речення з *cuando* стоїть першим, після нього кома: *Cuando tengo tiempo, voy al gimnasio.* Можна й навпаки, без коми: *Voy al gimnasio cuando tengo tiempo.*
@@ -70,7 +70,7 @@ tags: [y, e, o, u, pero, porque, por qué, cuando, que, creo que, también, sino
 - «Сім або вісім» — *siete **u** ocho*, не *o ocho*.
 - «Бо втомився» — *porque estoy cansado*; «Чому?» — *¿Por qué?* (два слова, знак наголосу).
 - «Думаю, він прийде» — *Creo **que** viene*: без *que* речення неправильне.
-- «Коли» в розповіді — *cuando* без знака; *¿cuándo?* — лише в питанні.
+- Сполучник «коли, як тільки» в розповіді — *cuando* без знака; *¿cuándo?* — лише в питанні.
 - «Не червоний, а синій» — *No es rojo, sino azul*, не *pero azul*.
 
 ## Типові помилки

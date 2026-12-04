@@ -78,7 +78,7 @@ tags: [ir, voy, vas, va, vamos, vais, van, venir, vengo, vienes, viene, venimos,
 - «Я в кіно» і «Я йду в кіно» — різні прийменники: *Estoy en el cine*, але *Voy al cine*.
 - «Їду автобусом / на автобусі» — *Voy en autobús*: не *con autobús*.
 - «Пішки» — *a pie*, а не *en pie*.
-- «Іду!» у відповідь на «Ходи сюди!» — *¡Ya voy!*, не *¡Ya vengo!*
+- «Іду!» у відповідь на «Ходи сюди!» — *¡Ya voy!*: рух від себе до того, хто кличе, — *ir*.
 - «Прийдеш до мене?» — *¿Vienes a mi casa?*: рух до мене — *venir*.
 
 ## Типові помилки

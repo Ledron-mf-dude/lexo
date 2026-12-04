@@ -53,7 +53,7 @@ tags: [más que, menos que, tan como, tanto como, mejor, peor, mayor, menor, má
 | (про вік) старший | **mayor** | *Mi hermana es **mayor que** yo.* |
 | (про вік) молодший | **menor** | *Pablo es **menor que** su primo.* |
 
-- Про якість кажемо *mejor* і *peor*, а не *más bueno*, *más malo*. Не ставте *más* перед *mejor*: не *más mejor*.
+- Про якість кажемо *mejor* і *peor* (*más bueno* трапляється хіба про смак чи доброту людини). Не ставте *más* перед *mejor*: не *más mejor*.
 - *mejor / peor* — це також «краще / гірше» як прислівник: *Ana canta **mejor que** yo.*
 - *mayor* і *menor* мають однакову форму для обох родів, а в множині — *mayores, menores*: *Mis hermanos son **mayores** que yo.*
 - Про розмір — *más grande, más pequeño*: *Mi habitación es **más pequeña que** la tuya.*
@@ -96,7 +96,7 @@ tags: [más que, menos que, tan como, tanto como, mejor, peor, mayor, menor, má
 
 - «Вищий за мене» — *más alto **que yo***: «ніж» — *que*, а займенник — *yo*, не *mí*.
 - «Такий самий високий, як…» — *tan alto **como***, не *tan alto que*.
-- «Кращий» — *mejor*, не *más bueno* і не *más mejor*.
+- «Кращий» — *mejor*, не *más mejor*.
 - «Моя сестра старша» — *Mi hermana es mayor*: про вік людей — *mayor*.
 - «Більше ста книжок» — *más **de** cien libros*: перед числом *de*.
 - «Найкращий у місті» — *el mejor **de** la ciudad*: «у» — *de*, не *en*.

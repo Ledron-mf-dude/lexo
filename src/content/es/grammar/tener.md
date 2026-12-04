@@ -59,7 +59,7 @@ tags: [tener, tengo, tienes, tiene, tenemos, tenéis, tienen, años, hambre, sed
 
 - *¿**Tienes** hambre? — Sí, mucha.* — Ти голодний? — Так, дуже.
 - *Los niños **tienen** sueño.* — Діти хочуть спати.
-- *Tengo miedo de los perros.* — Я боюся собак.
+- *Tengo miedo a los perros.* — Я боюся собак. (Можна й *miedo de*, але перед іменником в Іспанії частіше *a*.)
 - *Tienes razón.* — Ти маєш рацію.
 
 Відчуття людини — *tener*; погода — *hacer*: *Hace frío.* — (На вулиці) холодно. *Tengo frío.* — Мені холодно. Про погоду — у «Погода: hace calor, llueve, está nublado».

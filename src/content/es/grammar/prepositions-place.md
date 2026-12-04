@@ -70,7 +70,7 @@ tags: [en, encima de, sobre, debajo de, delante de, detrás de, al lado de, cerc
 - *Estoy **en** casa.* — Я вдома. *Trabajo **en** casa.* — Я працюю вдома.
 - *Voy **a** casa.* — Я йду додому. *Vuelvo **a** casa a las seis.* — Я повертаюся додому о шостій.
 
-Де щось є, а не де воно знаходиться, кажемо з *hay*: *Hay un banco cerca de mi casa.* Як вибрати між *hay* і *está* — у «Hay чи está».
+Коли кажемо, що десь є щось нове (а не де знаходиться відома річ), потрібне *hay*: *Hay un banco cerca de mi casa.* Як вибрати між *hay* і *está* — у «Hay чи está».
 
 ## Як вибрати
 

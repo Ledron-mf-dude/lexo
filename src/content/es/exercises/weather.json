@@ -4,6 +4,7 @@
       "id": "weather-1",
       "type": "choice",
       "q": "Hoy ___ mucho calor.",
+      "hint": "(про погоду)",
       "options": [
         "hace",
         "es",
@@ -11,7 +12,7 @@
         "tiene"
       ],
       "answer": 0,
-      "why": "Погода з іменником *calor* — *hace*: *Hoy hace mucho calor.* *es* і *está* з іменником погоди не вживають, а *tiene calor* — «йому спекотно», про людину."
+      "why": "Погода з іменником *calor* — *hace*: *Hoy hace mucho calor.* *es* і *está* з іменником погоди не вживають, а *Hoy tiene mucho calor* — «сьогодні йому (їй) дуже спекотно», про людину, а не про погоду."
     },
     {
       "id": "weather-2",

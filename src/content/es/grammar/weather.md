@@ -30,7 +30,7 @@ tags: [tiempo, hace calor, hace frío, hace sol, hace viento, buen tiempo, mal t
 
 - *calor, frío, sol, viento* — іменники, тому «дуже» — це **mucho**: *Hace **mucho** calor.* *Hace **mucho** viento.* Не *muy calor* (див. «Muy чи mucho»).
 - *buen tiempo* — прикметник з іменником, тому «дуже» — *muy*: *Hace **muy** buen tiempo.*
-- Перед іменником *bueno* і *malo* скорочуються: ***buen** tiempo*, ***mal** tiempo*.
+- Перед іменником чоловічого роду однини *bueno* і *malo* скорочуються: ***buen** tiempo*, ***mal** tiempo*.
 - Заперечення: *Hoy **no hace** frío.*
 
 ## Llueve, nieva, está lloviendo
@@ -73,7 +73,7 @@ tags: [tiempo, hace calor, hace frío, hace sol, hace viento, buen tiempo, mal t
 
 ## Пастки перекладу
 
-- «Холодно» — *Hace frío*, не *Es frío* і не *Está frío*.
+- «Холодно» (про погоду) — *Hace frío*, не *Es frío*.
 - «Дуже спекотно» — *Hace **mucho** calor*, не *muy calor*.
 - «Мені холодно» — *Tengo frío*, не *Me hace frío* і не *Soy frío* (це «я холодна людина»).
 - «Іде дощ» — *Llueve* або *Está lloviendo*: без «іти» (*va*).
