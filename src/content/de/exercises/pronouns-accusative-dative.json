@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "pronouns-accusative-dative-1",
+      "type": "choice",
+      "q": "Ich liebe ___.",
+      "options": [
+        "dich",
+        "dir",
+        "du",
+        "dein"
+      ],
+      "answer": 0,
+      "why": "*lieben* бере Akkusativ: *du* → *dich*: *Ich liebe dich.* *dir* — Dativ («тобі»), *du* — підмет, *dein* — присвійне «твій»."
+    },
+    {
+      "id": "pronouns-accusative-dative-2",
+      "type": "choice",
+      "q": "Kannst du ___ helfen?",
+      "options": [
+        "mir",
+        "mich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "*helfen* бере Dativ, як українське «допомогти **мені**»: *Kannst du mir helfen?* *mich* — Akkusativ (його бере, наприклад, *sehen*), *ich* — підмет."
+    },
+    {
+      "id": "pronouns-accusative-dative-3",
+      "type": "choice",
+      "q": "Hallo Tom! Wie geht es ___?",
+      "options": [
+        "dir",
+        "dich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "Стала фраза *Wie geht es dir?* — людина в Dativ. *dich* — Akkusativ, *du* — Nominativ; обидва тут помилкові."
+    },
+    {
+      "id": "pronouns-accusative-dative-4",
+      "type": "choice",
+      "q": "Das Kleid gefällt ___ sehr.",
+      "options": [
+        "mir",
+        "mich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "У *gefallen* підмет — те, що подобається (*das Kleid*), а людина — у Dativ: *Das Kleid gefällt mir.* Як і в українській: «мені подобається». *ich* зробило б мене підметом, *mich* — Akkusativ."
+    },
+    {
+      "id": "pronouns-accusative-dative-5",
+      "type": "choice",
+      "q": "Wo ist Tom? Ich sehe ___ nicht.",
+      "options": [
+        "ihn",
+        "ihm",
+        "er"
+      ],
+      "answer": 0,
+      "why": "*sehen* бере Akkusativ; Tom — *er*, в Akkusativ *ihn*: *Ich sehe ihn nicht.* *ihm* — Dativ («йому»), *er* — підмет."
+    },
+    {
+      "id": "pronouns-accusative-dative-6",
+      "type": "choice",
+      "q": "Das ist meine Oma. Ich besuche ___ am Sonntag.",
+      "options": [
+        "sie",
+        "ihr",
+        "ihn"
+      ],
+      "answer": 0,
+      "why": "*besuchen* бере Akkusativ, а *sie* (вона) в Akkusativ не змінюється: *Ich besuche sie.* *ihr* — Dativ («їй»), *ihn* — чоловічий рід."
+    },
+    {
+      "id": "pronouns-accusative-dative-7",
+      "type": "choice",
+      "q": "Anna hat heute Geburtstag. Ich gebe ___ ein Buch.",
+      "options": [
+        "ihr",
+        "sie",
+        "ihm"
+      ],
+      "answer": 0,
+      "why": "У *geben* людина — у Dativ, річ — в Akkusativ. Анна — *sie*, у Dativ *ihr*: *Ich gebe ihr ein Buch.* *sie* — Akkusativ, *ihm* — «йому», а не «їй»."
+    },
+    {
+      "id": "pronouns-accusative-dative-8",
+      "type": "choice",
+      "q": "Das Geschenk ist für ___.",
+      "options": [
+        "dich",
+        "dir",
+        "du"
+      ],
+      "answer": 0,
+      "why": "Після *für* завжди Akkusativ: *für dich*. *dir* — Dativ, його беруть *mit*, *bei*, *von*; *du* — підмет."
+    },
+    {
+      "id": "pronouns-accusative-dative-9",
+      "type": "choice",
+      "q": "Kommst du mit ___ ins Kino?",
+      "options": [
+        "mir",
+        "mich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "Після *mit* завжди Dativ: *mit mir*. *mich* — Akkusativ (так було б після *für*), *ich* — підмет."
+    },
+    {
+      "id": "pronouns-accusative-dative-10",
+      "type": "choice",
+      "q": "Guten Tag, Herr Weber! Wie geht es ___?",
+      "options": [
+        "Ihnen",
+        "Sie",
+        "Ihr"
+      ],
+      "answer": 0,
+      "why": "До пана Вебера звертаються на *Sie*, а у фразі *Wie geht es …?* потрібен Dativ: *Ihnen*. *Sie* — Nominativ / Akkusativ, *Ihr* — присвійне «ваш»."
+    },
+    {
+      "id": "pronouns-accusative-dative-11",
+      "type": "choice",
+      "q": "Ich verstehe ___ nicht. Sprechen Sie bitte langsam.",
+      "options": [
+        "Sie",
+        "Ihnen",
+        "Ihr"
+      ],
+      "answer": 0,
+      "why": "*verstehen* бере Akkusativ, а ввічливе *Sie* в Akkusativ не змінюється: *Ich verstehe Sie nicht.* *Ihnen* — Dativ, *Ihr* — «ваш»."
+    },
+    {
+      "id": "pronouns-accusative-dative-12",
+      "type": "choice",
+      "q": "Lukas, gehört das Handy ___?",
+      "options": [
+        "dir",
+        "dich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "*gehören* бере Dativ: *Gehört das Handy dir?* — дослівно «належить тобі». *dich* — Akkusativ, *du* — підмет."
+    },
+    {
+      "id": "pronouns-accusative-dative-13",
+      "type": "choice",
+      "q": "Die Kinder sind müde. Ich helfe ___.",
+      "options": [
+        "ihnen",
+        "sie",
+        "ihn"
+      ],
+      "answer": 0,
+      "why": "*helfen* бере Dativ; діти — *sie* (вони), у Dativ *ihnen*: *Ich helfe ihnen.* *sie* — Akkusativ, *ihn* — «його» в однині."
+    },
+    {
+      "id": "pronouns-accusative-dative-14",
+      "type": "fill",
+      "q": "Danke, die Suppe schmeckt ___ sehr gut.",
+      "answer": [
+        "mir"
+      ],
+      "why": "*schmecken*, як і *gefallen*, бере Dativ: людина — *mir*, а підмет — суп: «мені смакує».",
+      "hint": "(я)"
+    },
+    {
+      "id": "pronouns-accusative-dative-15",
+      "type": "fill",
+      "q": "Max, ich rufe ___ heute Abend an.",
+      "answer": [
+        "dich"
+      ],
+      "why": "*anrufen* бере Akkusativ: *Ich rufe dich an*, хоч українською «дзвоню **тобі**».",
+      "hint": "(ти)"
+    },
+    {
+      "id": "pronouns-accusative-dative-16",
+      "type": "fill",
+      "q": "Das ist mein Freund Lukas. Ich wohne bei ___.",
+      "answer": [
+        "ihm"
+      ],
+      "why": "Після *bei* — Dativ; *er* → *ihm*: *bei ihm* — у нього.",
+      "hint": "(він)"
+    },
+    {
+      "id": "pronouns-accusative-dative-17",
+      "type": "fill",
+      "q": "Ohne ___ fahre ich nicht nach Berlin.",
+      "answer": [
+        "dich"
+      ],
+      "why": "Після *ohne* — Akkusativ, як і після *für*: *ohne dich*.",
+      "hint": "(ти)"
+    },
+    {
+      "id": "pronouns-accusative-dative-18",
+      "type": "fill",
+      "q": "Kinder, der Kuchen ist für ___!",
+      "answer": [
+        "euch"
+      ],
+      "why": "Після *für* — Akkusativ; *ihr* → *euch*. *euch* однакове в Akkusativ і Dativ.",
+      "hint": "(ви, звертаємося до дітей)"
+    },
+    {
+      "id": "pronouns-accusative-dative-19",
+      "type": "fill",
+      "q": "Das Fahrrad gehört ___, nicht dir.",
+      "answer": [
+        "mir"
+      ],
+      "why": "*gehören* бере Dativ: *Das Fahrrad gehört mir* — велосипед мій (належить мені).",
+      "hint": "(я)"
+    },
+    {
+      "id": "pronouns-accusative-dative-20",
+      "type": "fill",
+      "q": "Wir haben ein Problem. Kannst du ___ helfen?",
+      "answer": [
+        "uns"
+      ],
+      "why": "*helfen* бере Dativ; *wir* → *uns* (у Dativ і Akkusativ форма однакова).",
+      "hint": "(ми)"
+    },
+    {
+      "id": "pronouns-accusative-dative-21",
+      "type": "order",
+      "words": [
+        "Wie",
+        "geht",
+        "es",
+        "dir"
+      ],
+      "answer": [
+        "Wie geht es dir"
+      ],
+      "why": "Стала фраза: питальне слово, дієслово, *es* і людина в Dativ — *dir*.",
+      "hint": "Як у тебе справи?"
+    },
+    {
+      "id": "pronouns-accusative-dative-22",
+      "type": "order",
+      "words": [
+        "Das",
+        "gefällt",
+        "mir",
+        "sehr"
+      ],
+      "answer": [
+        "Das gefällt mir sehr",
+        "Mir gefällt das sehr"
+      ],
+      "why": "*gefallen* + Dativ: *mir*. Дієслово на другому місці, а на першому може стояти й *das*, і *mir*.",
+      "hint": "Мені це дуже подобається."
+    },
+    {
+      "id": "pronouns-accusative-dative-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "rufe",
+        "dich",
+        "morgen",
+        "an"
+      ],
+      "answer": [
+        "Ich rufe dich morgen an",
+        "Morgen rufe ich dich an"
+      ],
+      "why": "*anrufen* + Akkusativ: *dich*. Займенник стоїть одразу після дієслова (і підмета), префікс *an* — у кінці.",
+      "hint": "Я подзвоню тобі завтра."
+    },
+    {
+      "id": "pronouns-accusative-dative-24",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "helfen"
+      ],
+      "answer": [
+        "Kannst du mir helfen"
+      ],
+      "why": "Питання без питального слова: модальне дієслово першим, *helfen* — у кінці, а між ними *mir* (Dativ після *helfen*).",
+      "hint": "Можеш мені допомогти?"
+    },
+    {
+      "id": "pronouns-accusative-dative-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "Buch",
+        "ist",
+        "für",
+        "dich"
+      ],
+      "answer": [
+        "Das Buch ist für dich"
+      ],
+      "why": "Після *für* — Akkusativ: *für dich*.",
+      "hint": "Ця книжка для тебе."
+    }
+  ]
+}

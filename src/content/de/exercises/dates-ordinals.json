@@ -1,0 +1,284 @@
+{
+  "questions": [
+    {
+      "id": "dates-ordinals-1",
+      "type": "choice",
+      "q": "Heute ist der ___ Mai. (3.)",
+      "options": [
+        "dritte",
+        "dreite",
+        "dritten"
+      ],
+      "answer": 0,
+      "why": "*drei* → *dritte* — виняток, як і *erste* і *siebte*. Після *Heute ist der* — форма на *-e*; *dritten* потрібне після *am*."
+    },
+    {
+      "id": "dates-ordinals-2",
+      "type": "choice",
+      "q": "Ich habe am ___ Juli Geburtstag. (7.)",
+      "options": [
+        "siebten",
+        "siebte",
+        "sieben"
+      ],
+      "answer": 0,
+      "why": "«Коли?» — *am* + число на *-ten*: *am siebten Juli*. *siebte* — після *der* (*der siebte Juli*), *sieben* — кількісне число, без порядкової форми."
+    },
+    {
+      "id": "dates-ordinals-3",
+      "type": "choice",
+      "q": "___ ersten Januar sind die Geschäfte zu.",
+      "options": [
+        "Am",
+        "Der",
+        "Im"
+      ],
+      "answer": 0,
+      "why": "*ersten* із *-n* стоїть лише після *am*: *Am ersten Januar* — першого січня (коли?). *Der* вимагало б *erste*, *im* ставлять перед місяцем без числа (*im Januar*)."
+    },
+    {
+      "id": "dates-ordinals-4",
+      "type": "choice",
+      "q": "Der Wievielte ist heute? — Heute ist ___ zehnte Oktober.",
+      "options": [
+        "der",
+        "am",
+        "im"
+      ],
+      "answer": 0,
+      "why": "«Яке сьогодні число?» — *Heute ist der zehnte Oktober*. *am* потребує *-n* (*am zehnten*) і відповідає на «коли?»; *im* — перед місяцем без числа."
+    },
+    {
+      "id": "dates-ordinals-5",
+      "type": "choice",
+      "q": "Wann kommst du? — ___ fünfzehnten August.",
+      "options": [
+        "Am",
+        "Der",
+        "Im"
+      ],
+      "answer": 0,
+      "why": "Питання *wann?* — відповідь *am* + *-ten*: *Am fünfzehnten August*. *Der fünfzehnten* — неправильне поєднання, *Im* — лише з місяцем без дня."
+    },
+    {
+      "id": "dates-ordinals-6",
+      "type": "choice",
+      "q": "Heute ist der ___ Juni. (20.)",
+      "options": [
+        "zwanzigste",
+        "zwanzigte",
+        "zwanzigsten"
+      ],
+      "answer": 0,
+      "why": "Від 20 додаємо *-ste*: *zwanzigste*. *zwanzigte* — без *s*, так лише до 19; *zwanzigsten* — після *am*."
+    },
+    {
+      "id": "dates-ordinals-7",
+      "type": "choice",
+      "q": "Ich bin ___ geboren.",
+      "options": [
+        "1999",
+        "in 1999",
+        "im 1999"
+      ],
+      "answer": 0,
+      "why": "Рік кажуть без прийменника: *Ich bin 1999 geboren* (або *im Jahr 1999*). *in 1999* — калька з англійської, *im 1999* без *Jahr* неможливе."
+    },
+    {
+      "id": "dates-ordinals-8",
+      "type": "choice",
+      "q": "Як правильно записати *der dritte Mai* цифрами?",
+      "options": [
+        "der 3. Mai",
+        "der 3 Mai",
+        "der 3-te Mai"
+      ],
+      "answer": 0,
+      "why": "Порядкове число пишуть цифрою з крапкою: *der 3. Mai*. Без крапки це було б кількісне «три», а *3-te* у німецькій не пишуть."
+    },
+    {
+      "id": "dates-ordinals-9",
+      "type": "choice",
+      "q": "Як прочитати *am 1. März*?",
+      "options": [
+        "am ersten März",
+        "am einen März",
+        "am erste März"
+      ],
+      "answer": 0,
+      "why": "*1.* — *erste*, а після *am* додаємо *-n*: *am ersten März*. *einen* — кількісне *eins*, *erste* без *-n* після *am* неможливе."
+    },
+    {
+      "id": "dates-ordinals-10",
+      "type": "choice",
+      "q": "Heute ist der ___ April. (8.)",
+      "options": [
+        "achte",
+        "achtte",
+        "achten"
+      ],
+      "answer": 0,
+      "why": "*acht* + *e* = *achte*: друге *t* не додаємо, бо *acht* уже закінчується на *t*. *achten* — після *am*."
+    },
+    {
+      "id": "dates-ordinals-11",
+      "type": "choice",
+      "q": "Am ___ Dezember habe ich Geburtstag. (25.)",
+      "options": [
+        "fünfundzwanzigsten",
+        "fünfundzwanzigten",
+        "fünfundzwanzigste"
+      ],
+      "answer": 0,
+      "why": "Від 20 — *-ste*, а після *am* ще *-n*: *am fünfundzwanzigsten*. *fünfundzwanzigten* — без *s*, *fünfundzwanzigste* — без *-n* після *am*."
+    },
+    {
+      "id": "dates-ordinals-12",
+      "type": "choice",
+      "q": "Що означає *Der Wievielte ist heute?*",
+      "options": [
+        "Яке сьогодні число?",
+        "Котра година?",
+        "Який сьогодні день тижня?"
+      ],
+      "answer": 0,
+      "why": "*Der Wievielte?* — дослівно «котрий (день місяця)?», тобто питання про число. Про годину питають *Wie spät ist es?*, про день тижня — *Welcher Tag ist heute?*"
+    },
+    {
+      "id": "dates-ordinals-13",
+      "type": "fill",
+      "q": "Heute ist der ___ Mai.",
+      "answer": [
+        "zweite"
+      ],
+      "why": "До 19 — *-te*: *zwei* → *zweite*. Після *der* — форма на *-e*.",
+      "hint": "(2.)"
+    },
+    {
+      "id": "dates-ordinals-14",
+      "type": "fill",
+      "q": "Ich habe am ___ März Geburtstag.",
+      "answer": [
+        "ersten"
+      ],
+      "why": "*eins* → *erste* (виняток), а після *am* — *ersten*.",
+      "hint": "(1.)"
+    },
+    {
+      "id": "dates-ordinals-15",
+      "type": "fill",
+      "q": "Wir fahren am ___ Juli nach Hamburg.",
+      "answer": [
+        "zwölften"
+      ],
+      "why": "*zwölf* + *-te* = *zwölfte*, після *am* — *zwölften*.",
+      "hint": "(12.)"
+    },
+    {
+      "id": "dates-ordinals-16",
+      "type": "fill",
+      "q": "Morgen ist der ___ Januar.",
+      "answer": [
+        "einunddreißigste"
+      ],
+      "why": "Від 20 — *-ste*: *einunddreißig* → *einunddreißigste*. Після *der* — без *-n*.",
+      "hint": "(31.)"
+    },
+    {
+      "id": "dates-ordinals-17",
+      "type": "fill",
+      "q": "Das Konzert ist am ___ Oktober.",
+      "answer": [
+        "sechsten"
+      ],
+      "why": "*sechs* + *-te* = *sechste*; «коли?» — *am sechsten*.",
+      "hint": "(6.)"
+    },
+    {
+      "id": "dates-ordinals-18",
+      "type": "fill",
+      "q": "Heute ist der ___ September.",
+      "answer": [
+        "sechzehnte"
+      ],
+      "why": "*sechzehn* (без *s* у середині) + *-te* = *sechzehnte*.",
+      "hint": "(16.)"
+    },
+    {
+      "id": "dates-ordinals-19",
+      "type": "fill",
+      "q": "Ich bin am ___ November geboren.",
+      "answer": [
+        "dritten"
+      ],
+      "why": "*drei* → *dritte* (виняток), а після *am* — *dritten*.",
+      "hint": "(3.)"
+    },
+    {
+      "id": "dates-ordinals-20",
+      "type": "order",
+      "words": [
+        "Heute",
+        "ist",
+        "der",
+        "erste",
+        "Mai"
+      ],
+      "answer": [
+        "Heute ist der erste Mai"
+      ],
+      "why": "«Яке число?» — *der erste* без *-n*. Дієслово на другому місці.",
+      "hint": "Сьогодні перше травня."
+    },
+    {
+      "id": "dates-ordinals-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "am",
+        "dritten",
+        "Juni",
+        "Geburtstag"
+      ],
+      "answer": [
+        "Ich habe am dritten Juni Geburtstag",
+        "Am dritten Juni habe ich Geburtstag"
+      ],
+      "why": "«Коли?» — *am dritten*. Дата може стояти й на початку, тоді підмет іде після дієслова.",
+      "hint": "У мене день народження третього червня."
+    },
+    {
+      "id": "dates-ordinals-22",
+      "type": "order",
+      "words": [
+        "Wann",
+        "hast",
+        "du",
+        "Geburtstag"
+      ],
+      "answer": [
+        "Wann hast du Geburtstag"
+      ],
+      "why": "Німецькою день народження «мають»: *Geburtstag haben*. Питальне слово першим, дієслово другим.",
+      "hint": "Коли в тебе день народження?"
+    },
+    {
+      "id": "dates-ordinals-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "kommen",
+        "am",
+        "zehnten",
+        "August"
+      ],
+      "answer": [
+        "Wir kommen am zehnten August",
+        "Am zehnten August kommen wir"
+      ],
+      "why": "«Коли?» — *am zehnten August*. Дата або підмет — на першому місці, дієслово — на другому.",
+      "hint": "Ми приїдемо десятого серпня."
+    }
+  ]
+}

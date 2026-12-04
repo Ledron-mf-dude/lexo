@@ -1,0 +1,294 @@
+{
+  "questions": [
+    {
+      "id": "partizip-ii-1",
+      "type": "choice",
+      "q": "Ich habe heute Pizza ___.",
+      "options": [
+        "gegessen",
+        "gegesst",
+        "geesst"
+      ],
+      "answer": 0,
+      "why": "*essen* — неправильне дієслово, його Partizip II закінчується на *-en*: *gegessen*. Форми на *-t* тут немає, як і *geesst* без другого *g*."
+    },
+    {
+      "id": "partizip-ii-2",
+      "type": "choice",
+      "q": "Wir haben gestern Fußball ___.",
+      "options": [
+        "gespielt",
+        "gespielen",
+        "spielt"
+      ],
+      "answer": 0,
+      "why": "*spielen* — правильне дієслово: *ge-* + *spiel* + *-t* = *gespielt*. *-en* мають лише неправильні дієслова, а *spielt* — форма Präsens."
+    },
+    {
+      "id": "partizip-ii-3",
+      "type": "choice",
+      "q": "Hast du den Film ___?",
+      "options": [
+        "gesehen",
+        "gesieht",
+        "gesehet"
+      ],
+      "answer": 0,
+      "why": "*sehen* — неправильне: *gesehen*. *-ie-* з'являється лише в Präsens (*er sieht*), а закінчення *-t* у цього дієслова немає."
+    },
+    {
+      "id": "partizip-ii-4",
+      "type": "choice",
+      "q": "Ich habe am Sonntag meine Oma ___.",
+      "options": [
+        "besucht",
+        "gebesucht",
+        "besuchen"
+      ],
+      "answer": 0,
+      "why": "*besuchen* має невідокремлюваний префікс *be-*, тому без *ge-*: *besucht*. *besuchen* — інфінітив, а після *habe* потрібен Partizip II."
+    },
+    {
+      "id": "partizip-ii-5",
+      "type": "choice",
+      "q": "Lea hat in München ___.",
+      "options": [
+        "studiert",
+        "gestudiert",
+        "studieren"
+      ],
+      "answer": 0,
+      "why": "Дієслова на *-ieren* не беруть *ge-*: *studieren* → *studiert*. *studieren* — інфінітив, у Perfekt він неможливий."
+    },
+    {
+      "id": "partizip-ii-6",
+      "type": "choice",
+      "q": "Ich habe dich gestern ___.",
+      "options": [
+        "angerufen",
+        "geanrufen",
+        "anrufen"
+      ],
+      "answer": 0,
+      "why": "У відокремлюваних дієсловах *ge-* стоїть між префіксом і основою: *an-ge-rufen*. *geanrufen* ставить *ge-* перед префіксом, *anrufen* — інфінітив."
+    },
+    {
+      "id": "partizip-ii-7",
+      "type": "choice",
+      "q": "Max hat heute im Supermarkt ___.",
+      "options": [
+        "eingekauft",
+        "geeinkauft",
+        "eingekaufen"
+      ],
+      "answer": 0,
+      "why": "*einkaufen*: *ge-* усередині, а *kaufen* — правильне дієслово з *-t*: *eingekauft*. *geeinkauft* — *ge-* не на тому місці, *eingekaufen* — закінчення неправильних дієслів."
+    },
+    {
+      "id": "partizip-ii-8",
+      "type": "choice",
+      "q": "Ich habe heute acht Stunden ___.",
+      "options": [
+        "gearbeitet",
+        "gearbeit",
+        "gearbeitt"
+      ],
+      "answer": 0,
+      "why": "Основа *arbeit-* закінчується на *-t*, тому перед закінченням вставляємо *-e-*: *gearbeitet*. Без *-e-* форму не можна вимовити."
+    },
+    {
+      "id": "partizip-ii-9",
+      "type": "choice",
+      "q": "Wir sind mit dem Bus nach Köln ___.",
+      "options": [
+        "gefahren",
+        "gefahrt",
+        "gefährt"
+      ],
+      "answer": 0,
+      "why": "*fahren* — неправильне дієслово: *gefahren*. Закінчення *-t* тут немає, а *ä* буває лише в Präsens (*er fährt*)."
+    },
+    {
+      "id": "partizip-ii-10",
+      "type": "choice",
+      "q": "Hast du das ___?",
+      "options": [
+        "verstanden",
+        "geverstanden",
+        "verstehen"
+      ],
+      "answer": 0,
+      "why": "*verstehen* має префікс *ver-*, тому без *ge-*; основа як у *stehen → gestanden*: *verstanden*. *verstehen* — інфінітив."
+    },
+    {
+      "id": "partizip-ii-11",
+      "type": "choice",
+      "q": "Er hat einen Brief ___.",
+      "options": [
+        "geschrieben",
+        "geschreibt",
+        "schreibt"
+      ],
+      "answer": 0,
+      "why": "*schreiben* — неправильне: *ei* → *ie*, закінчення *-en*: *geschrieben*. *geschreibt* — як у правильних, але *schreiben* до них не належить; *schreibt* — Präsens."
+    },
+    {
+      "id": "partizip-ii-12",
+      "type": "choice",
+      "q": "Оберіть Partizip II від *trinken*.",
+      "options": [
+        "getrunken",
+        "getrinkt",
+        "getrinken"
+      ],
+      "answer": 0,
+      "why": "*trinken* — неправильне: голосна *i* → *u*, закінчення *-en*: *getrunken*. Обидві інші форми зберігають *i*."
+    },
+    {
+      "id": "partizip-ii-13",
+      "type": "choice",
+      "q": "Wann bist du heute ___?",
+      "options": [
+        "aufgestanden",
+        "aufgestehen",
+        "geaufstanden"
+      ],
+      "answer": 0,
+      "why": "*aufstehen*: *ge-* між *auf* і основою, а *stehen* → *gestanden*: *aufgestanden*. *aufgestehen* — неправильна основа, у *geaufstanden* *ge-* не на тому місці."
+    },
+    {
+      "id": "partizip-ii-14",
+      "type": "fill",
+      "q": "Was hast du am Wochenende ___?",
+      "answer": [
+        "gemacht"
+      ],
+      "why": "*machen* — правильне дієслово: *ge-* + *mach* + *-t* = *gemacht*.",
+      "hint": "(machen)"
+    },
+    {
+      "id": "partizip-ii-15",
+      "type": "fill",
+      "q": "Ich habe gestern viel Deutsch ___.",
+      "answer": [
+        "gelernt"
+      ],
+      "why": "Правильне дієслово: *gelernt*.",
+      "hint": "(lernen)"
+    },
+    {
+      "id": "partizip-ii-16",
+      "type": "fill",
+      "q": "Wir haben im Café Kaffee ___.",
+      "answer": [
+        "getrunken"
+      ],
+      "why": "*trinken* — неправильне: *getrunken* (*i* → *u*, закінчення *-en*).",
+      "hint": "(trinken)"
+    },
+    {
+      "id": "partizip-ii-17",
+      "type": "fill",
+      "q": "Wir haben eine Stunde ___.",
+      "answer": [
+        "gewartet"
+      ],
+      "why": "Основа *wart-* закінчується на *-t*, тому *-et*: *gewartet*.",
+      "hint": "(warten)"
+    },
+    {
+      "id": "partizip-ii-18",
+      "type": "fill",
+      "q": "Hast du schon ___?",
+      "answer": [
+        "bezahlt"
+      ],
+      "why": "Префікс *be-* — без *ge-*: *bezahlt*. *zahlen* — правильне дієслово, тож закінчення *-t*.",
+      "hint": "(bezahlen)"
+    },
+    {
+      "id": "partizip-ii-19",
+      "type": "fill",
+      "q": "Habt ihr gestern Abend ___?",
+      "answer": [
+        "ferngesehen"
+      ],
+      "why": "Відокремлюване дієслово: *fern-* + *ge-* + *sehen* → *ferngesehen*, разом одним словом.",
+      "hint": "(fernsehen)"
+    },
+    {
+      "id": "partizip-ii-20",
+      "type": "fill",
+      "q": "Sie hat lange mit ihrer Mutter ___.",
+      "answer": [
+        "telefoniert"
+      ],
+      "why": "Дієслово на *-ieren* — без *ge-*: *telefoniert*.",
+      "hint": "(telefonieren)"
+    },
+    {
+      "id": "partizip-ii-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "ein",
+        "Buch",
+        "gelesen"
+      ],
+      "answer": [
+        "Ich habe ein Buch gelesen"
+      ],
+      "why": "*habe* на другому місці, Partizip II *gelesen* — у кінці. *lesen* — неправильне дієслово: *gelesen*.",
+      "hint": "Я прочитав книжку."
+    },
+    {
+      "id": "partizip-ii-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "gestern",
+        "eingekauft"
+      ],
+      "answer": [
+        "Wir haben gestern eingekauft",
+        "Gestern haben wir eingekauft"
+      ],
+      "why": "*eingekauft* — одне слово, *ge-* усередині. Partizip II — у кінці, на першому місці підмет або час.",
+      "hint": "Учора ми робили покупки."
+    },
+    {
+      "id": "partizip-ii-23",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "Anna",
+        "angerufen"
+      ],
+      "answer": [
+        "Hast du Anna angerufen"
+      ],
+      "why": "Питання без питального слова: *hast* першим, *angerufen* — у кінці. *anrufen* бере Akkusativ, тож «Анні» — просто *Anna*.",
+      "hint": "Ти подзвонив Анні?"
+    },
+    {
+      "id": "partizip-ii-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "in",
+        "Köln",
+        "studiert"
+      ],
+      "answer": [
+        "Ich habe in Köln studiert",
+        "In Köln habe ich studiert"
+      ],
+      "why": "*studiert* — без *ge-*, бо дієслово на *-ieren*. Partizip II у кінці, місце може стояти й на початку.",
+      "hint": "Я навчався в Кельні."
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "questions": [
+    {
+      "id": "adjectives-after-sein-1",
+      "type": "choice",
+      "q": "Das Haus ist ___.",
+      "options": [
+        "groß",
+        "großes",
+        "große"
+      ],
+      "answer": 0,
+      "why": "Після *sein* прикметник стоїть без закінчення: *Das Haus ist groß.* *großes* і *große* — форми перед іменником (*ein großes Haus*), після *ist* вони неможливі."
+    },
+    {
+      "id": "adjectives-after-sein-2",
+      "type": "choice",
+      "q": "Die Wohnung ist sehr ___.",
+      "options": [
+        "klein",
+        "kleine",
+        "kleines"
+      ],
+      "answer": 0,
+      "why": "Після *sein* — без закінчення, хоч *die Wohnung* жіночого роду: *Die Wohnung ist klein.* Українське «квартира мала» узгоджується з родом, німецьке — ні."
+    },
+    {
+      "id": "adjectives-after-sein-3",
+      "type": "choice",
+      "q": "Die Äpfel sind heute ___.",
+      "options": [
+        "billig",
+        "billige",
+        "billigen"
+      ],
+      "answer": 0,
+      "why": "І в множині прикметник після *sein* не змінюється: *Die Äpfel sind billig.* Закінчення *-e*, *-en* бувають лише перед іменником."
+    },
+    {
+      "id": "adjectives-after-sein-4",
+      "type": "choice",
+      "q": "Ich finde den Film ___.",
+      "options": [
+        "gut",
+        "guten",
+        "gute"
+      ],
+      "answer": 0,
+      "why": "Після *finden* + додаток прикметник стоїть у кінці без закінчення: *Ich finde den Film gut.* *guten* — це закінчення від *den Film*, але до прикметника воно не переходить."
+    },
+    {
+      "id": "adjectives-after-sein-5",
+      "type": "choice",
+      "q": "Lukas fährt sehr ___.",
+      "options": [
+        "schnell",
+        "schnelles",
+        "schnellen"
+      ],
+      "answer": 0,
+      "why": "Прикметник як прислівник («швидко») не змінюється: *Er fährt schnell.* Окремого суфікса, як українське «-о», у німецькій немає."
+    },
+    {
+      "id": "adjectives-after-sein-6",
+      "type": "choice",
+      "q": "Die Schuhe sind schön, aber sie passen nicht. Sie sind ___ klein.",
+      "options": [
+        "zu",
+        "sehr zu",
+        "zu viel"
+      ],
+      "answer": 0,
+      "why": "«Занадто, більше ніж треба» — *zu*: *zu klein* (замалі). *sehr zu* і *zu viel* перед прикметником не вживають."
+    },
+    {
+      "id": "adjectives-after-sein-7",
+      "type": "choice",
+      "q": "Яке слово протилежне до *alt*, коли йдеться про людину?",
+      "options": [
+        "jung",
+        "neu",
+        "kurz"
+      ],
+      "answer": 0,
+      "why": "Про людей: *alt — jung* (старий — молодий). *neu* — протилежність *alt* для речей (*ein neues Auto*), *kurz* — протилежність *lang*."
+    },
+    {
+      "id": "adjectives-after-sein-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Das Wetter ist heute schön.",
+        "Das Wetter ist heute schönes.",
+        "Das Wetter heute ist schöne."
+      ],
+      "answer": 0,
+      "why": "Після *ist* прикметник без закінчення: *schön*. До того ж *ist* має стояти на другому місці, одразу після *Das Wetter*."
+    },
+    {
+      "id": "adjectives-after-sein-9",
+      "type": "choice",
+      "q": "Wie ist die Suppe? — Sie ist ___ gut!",
+      "options": [
+        "sehr",
+        "viel",
+        "zu viel"
+      ],
+      "answer": 0,
+      "why": "«Дуже» перед прикметником — *sehr*: *sehr gut*. *viel* означає «багато» й перед прикметником у такому реченні не стоїть."
+    },
+    {
+      "id": "adjectives-after-sein-10",
+      "type": "choice",
+      "q": "Anna singt sehr ___.",
+      "options": [
+        "schön",
+        "schöne",
+        "schönes"
+      ],
+      "answer": 0,
+      "why": "*schön* тут — прислівник до *singt* («гарно співає»), тому без закінчення. *schöne* і *schönes* бувають лише перед іменником, а іменника тут немає."
+    },
+    {
+      "id": "adjectives-after-sein-11",
+      "type": "choice",
+      "q": "Die Kinder sind heute sehr ___.",
+      "options": [
+        "laut",
+        "laute",
+        "lauten"
+      ],
+      "answer": 0,
+      "why": "Після *sind* прикметник без закінчення навіть у множині: *Die Kinder sind laut.*"
+    },
+    {
+      "id": "adjectives-after-sein-12",
+      "type": "choice",
+      "q": "Wie ___ du das Buch? — Sehr interessant.",
+      "options": [
+        "findest",
+        "bist",
+        "hast"
+      ],
+      "answer": 0,
+      "why": "Думку питають через *finden*: *Wie findest du das Buch?* — Як тобі книжка? *Wie bist du das Buch* і *Wie hast du das Buch* не мають сенсу."
+    },
+    {
+      "id": "adjectives-after-sein-13",
+      "type": "choice",
+      "q": "Der Zug ist nicht schnell, er ist ___.",
+      "options": [
+        "langsam",
+        "leise",
+        "leer"
+      ],
+      "answer": 0,
+      "why": "Протилежність *schnell* — *langsam* (повільний). *leise* — протилежність *laut*, *leer* — протилежність *voll*."
+    },
+    {
+      "id": "adjectives-after-sein-14",
+      "type": "fill",
+      "q": "Das Fahrrad ist nicht teuer, es ist ___.",
+      "answer": [
+        "billig",
+        "günstig"
+      ],
+      "why": "Протилежність *teuer* — *billig* (дешевий); *günstig* (вигідний) теж підходить. Після *sein* — без закінчення.",
+      "hint": "(протилежне до teuer)"
+    },
+    {
+      "id": "adjectives-after-sein-15",
+      "type": "fill",
+      "q": "Das Hotel ist ___ teuer. Wir können es nicht bezahlen.",
+      "answer": [
+        "zu"
+      ],
+      "why": "«Занадто» — *zu*: ціна більша, ніж ми можемо заплатити.",
+      "hint": "(занадто)"
+    },
+    {
+      "id": "adjectives-after-sein-16",
+      "type": "fill",
+      "q": "Die Tasche ist nicht schwer, sie ist ___.",
+      "answer": [
+        "leicht"
+      ],
+      "why": "Пара *schwer — leicht* (важкий — легкий). Після *sein* — без закінчення.",
+      "hint": "(протилежне до schwer)"
+    },
+    {
+      "id": "adjectives-after-sein-17",
+      "type": "fill",
+      "q": "Das Glas ist nicht voll, es ist ___.",
+      "answer": [
+        "leer"
+      ],
+      "why": "Пара *voll — leer* (повний — порожній).",
+      "hint": "(протилежне до voll)"
+    },
+    {
+      "id": "adjectives-after-sein-18",
+      "type": "fill",
+      "q": "Bitte sprechen Sie ___!",
+      "answer": [
+        "langsam"
+      ],
+      "why": "Прислівник «повільно» — це той самий прикметник *langsam*, без змін.",
+      "hint": "(повільно)"
+    },
+    {
+      "id": "adjectives-after-sein-19",
+      "type": "fill",
+      "q": "Die Wohnung ist klein, aber sehr ___.",
+      "answer": [
+        "schön"
+      ],
+      "why": "Після *sein* (*ist*) прикметник без закінчення: *schön*, хоч *die Wohnung* жіночого роду.",
+      "hint": "(гарний)"
+    },
+    {
+      "id": "adjectives-after-sein-20",
+      "type": "order",
+      "words": [
+        "Das",
+        "Haus",
+        "ist",
+        "sehr",
+        "groß"
+      ],
+      "answer": [
+        "Das Haus ist sehr groß"
+      ],
+      "why": "*sehr* стоїть перед прикметником, а прикметник після *ist* — без закінчення й у кінці.",
+      "hint": "Будинок дуже великий."
+    },
+    {
+      "id": "adjectives-after-sein-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "finde",
+        "das",
+        "Buch",
+        "interessant"
+      ],
+      "answer": [
+        "Ich finde das Buch interessant",
+        "Das Buch finde ich interessant"
+      ],
+      "why": "*finden* + додаток + прикметник у кінці. Додаток *das Buch* може стояти й на початку, дієслово однаково друге.",
+      "hint": "Я вважаю цю книжку цікавою."
+    },
+    {
+      "id": "adjectives-after-sein-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "fährt",
+        "zu",
+        "schnell"
+      ],
+      "answer": [
+        "Er fährt zu schnell"
+      ],
+      "why": "*schnell* — прислівник до *fährt*, без закінчення; *zu* стоїть перед ним.",
+      "hint": "Він їде занадто швидко."
+    },
+    {
+      "id": "adjectives-after-sein-23",
+      "type": "order",
+      "words": [
+        "Die",
+        "Jacke",
+        "ist",
+        "schön",
+        "aber",
+        "teuer"
+      ],
+      "answer": [
+        "Die Jacke ist schön, aber teuer"
+      ],
+      "why": "Обидва прикметники після *ist* — без закінчення; *aber* з'єднує їх.",
+      "hint": "Куртка гарна, але дорога."
+    },
+    {
+      "id": "adjectives-after-sein-24",
+      "type": "order",
+      "words": [
+        "Der",
+        "Kaffee",
+        "ist",
+        "zu",
+        "heiß"
+      ],
+      "answer": [
+        "Der Kaffee ist zu heiß"
+      ],
+      "why": "*zu* («занадто») перед прикметником, а *heiß* після *ist* — без закінчення.",
+      "hint": "Кава занадто гаряча."
+    }
+  ]
+}

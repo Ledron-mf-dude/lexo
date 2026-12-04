@@ -1,0 +1,294 @@
+{
+  "questions": [
+    {
+      "id": "praeteritum-sein-haben-1",
+      "type": "choice",
+      "q": "Gestern ___ ich krank.",
+      "options": [
+        "war",
+        "bin",
+        "warst"
+      ],
+      "answer": 0,
+      "why": "Про минуле з *sein* кажуть *war*; для *ich* — без закінчення. *bin* — Präsens, з *gestern* не поєднується; *warst* — форма для *du*."
+    },
+    {
+      "id": "praeteritum-sein-haben-2",
+      "type": "choice",
+      "q": "Wo ___ du am Wochenende?",
+      "options": [
+        "warst",
+        "war",
+        "wart"
+      ],
+      "answer": 0,
+      "why": "Для *du* — *-st*: *du warst*. *war* — для *ich* і *er / sie / es*, *wart* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-sein-haben-3",
+      "type": "choice",
+      "q": "Wir ___ letztes Jahr in Wien.",
+      "options": [
+        "waren",
+        "war",
+        "wart"
+      ],
+      "answer": 0,
+      "why": "Для *wir* — *-en*: *wir waren*. *war* — однина, *wart* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-sein-haben-4",
+      "type": "choice",
+      "q": "Ich ___ gestern keine Zeit.",
+      "options": [
+        "hatte",
+        "hattet",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "«У мене не було часу» — *Ich hatte keine Zeit*: для *ich* — без закінчення. *hattet* — для *ihr*, *habe* — Präsens, з *gestern* не поєднується."
+    },
+    {
+      "id": "praeteritum-sein-haben-5",
+      "type": "choice",
+      "q": "___ ihr gestern im Kino?",
+      "options": [
+        "Wart",
+        "Waren",
+        "Warst"
+      ],
+      "answer": 0,
+      "why": "Для *ihr* — *wart*: *Wart ihr im Kino?* *Waren* — для *wir* і *sie / Sie*, *Warst* — для *du*."
+    },
+    {
+      "id": "praeteritum-sein-haben-6",
+      "type": "choice",
+      "q": "Lukas ___ gestern Fieber (температуру).",
+      "options": [
+        "hatte",
+        "hattet",
+        "hatten"
+      ],
+      "answer": 0,
+      "why": "*Lukas* = *er*, а для *er* форма без закінчення: *er hatte*. *hattet* — для *ihr*, *hatten* — для *wir* і *sie*."
+    },
+    {
+      "id": "praeteritum-sein-haben-7",
+      "type": "choice",
+      "q": "Wie ___ der Urlaub? — Super!",
+      "options": [
+        "war",
+        "hatte",
+        "waren"
+      ],
+      "answer": 0,
+      "why": "«Як була відпустка?» — *sein*: *Wie war der Urlaub?* Підмет *der Urlaub* — однина, тому не *waren*; *hatte* — від *haben*, тут не за змістом."
+    },
+    {
+      "id": "praeteritum-sein-haben-8",
+      "type": "choice",
+      "q": "Früher ___ es hier ein Kino.",
+      "options": [
+        "gab",
+        "gibt",
+        "gabt"
+      ],
+      "answer": 0,
+      "why": "*es gibt* у минулому — *es gab*: «раніше тут був кінотеатр». *gibt* — Präsens, а з *früher* потрібен минулий час; *gabt* — форма для *ihr*."
+    },
+    {
+      "id": "praeteritum-sein-haben-9",
+      "type": "choice",
+      "q": "___ du gestern Glück?",
+      "options": [
+        "Hattest",
+        "Hattet",
+        "Hatte"
+      ],
+      "answer": 0,
+      "why": "Для *du* — *-st*: *Hattest du Glück?* *Hattet* — для *ihr*, *Hatte* — для *ich* / *er*."
+    },
+    {
+      "id": "praeteritum-sein-haben-10",
+      "type": "choice",
+      "q": "Letzten Sommer ___ meine Eltern in Kyjiw.",
+      "options": [
+        "waren",
+        "war",
+        "wart"
+      ],
+      "answer": 0,
+      "why": "*meine Eltern* = *sie* (вони), тому *waren*. *war* — однина, *wart* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-sein-haben-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Gestern war ich im Kino.",
+        "Gestern ich war im Kino.",
+        "Gestern war im Kino ich."
+      ],
+      "answer": 0,
+      "why": "*war* — дієслово, і воно стоїть на другому місці, а підмет *ich* — одразу після нього, якщо першим стоїть *gestern*."
+    },
+    {
+      "id": "praeteritum-sein-haben-12",
+      "type": "choice",
+      "q": "Anna ___ gestern Geburtstag.",
+      "options": [
+        "hatte",
+        "war",
+        "hattest"
+      ],
+      "answer": 0,
+      "why": "День народження «мають»: *Geburtstag haben*, у минулому *Anna hatte Geburtstag*. *war* — від *sein*, *hattest* — для *du*."
+    },
+    {
+      "id": "praeteritum-sein-haben-13",
+      "type": "choice",
+      "q": "Herr Weber, ___ Sie gestern im Büro?",
+      "options": [
+        "waren",
+        "war",
+        "wart"
+      ],
+      "answer": 0,
+      "why": "Ввічливе *Sie* має форму множини: *Sie waren*. *war* — однина, *wart* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-sein-haben-14",
+      "type": "fill",
+      "q": "Gestern ___ ich zu Hause.",
+      "answer": [
+        "war"
+      ],
+      "why": "*sein* у минулому — *war*; для *ich* без закінчення.",
+      "hint": "(sein)"
+    },
+    {
+      "id": "praeteritum-sein-haben-15",
+      "type": "fill",
+      "q": "___ du gestern in der Schule?",
+      "answer": [
+        "Warst"
+      ],
+      "why": "Для *du* — *warst*. Питання без питального слова: дієслово на першому місці.",
+      "hint": "(sein)"
+    },
+    {
+      "id": "praeteritum-sein-haben-16",
+      "type": "fill",
+      "q": "Wir ___ keine Zeit.",
+      "answer": [
+        "hatten"
+      ],
+      "why": "*haben* у минулому для *wir* — *hatten*.",
+      "hint": "(haben; минулий час)"
+    },
+    {
+      "id": "praeteritum-sein-haben-17",
+      "type": "fill",
+      "q": "Ihr ___ Glück!",
+      "answer": [
+        "hattet"
+      ],
+      "why": "Для *ihr* — *-t*: *hattet*.",
+      "hint": "(haben; минулий час)"
+    },
+    {
+      "id": "praeteritum-sein-haben-18",
+      "type": "fill",
+      "q": "Das Wetter ___ gestern schön.",
+      "answer": [
+        "war"
+      ],
+      "why": "*das Wetter* = *es*, тож *war* без закінчення.",
+      "hint": "(sein)"
+    },
+    {
+      "id": "praeteritum-sein-haben-19",
+      "type": "fill",
+      "q": "Früher ___ es hier keinen Supermarkt.",
+      "answer": [
+        "gab"
+      ],
+      "why": "*es gibt* у минулому — *es gab*; після нього Akkusativ: *keinen Supermarkt*.",
+      "hint": "(es gibt; минулий час)"
+    },
+    {
+      "id": "praeteritum-sein-haben-20",
+      "type": "fill",
+      "q": "Meine Kinder ___ letzte Woche krank.",
+      "answer": [
+        "waren"
+      ],
+      "why": "*meine Kinder* = *sie* (вони): *waren*.",
+      "hint": "(sein)"
+    },
+    {
+      "id": "praeteritum-sein-haben-21",
+      "type": "order",
+      "words": [
+        "Gestern",
+        "war",
+        "ich",
+        "krank"
+      ],
+      "answer": [
+        "Gestern war ich krank",
+        "Ich war gestern krank"
+      ],
+      "why": "*war* — на другому місці. Якщо першим стоїть *gestern*, підмет *ich* іде після дієслова.",
+      "hint": "Учора я був хворий."
+    },
+    {
+      "id": "praeteritum-sein-haben-22",
+      "type": "order",
+      "words": [
+        "Wo",
+        "warst",
+        "du",
+        "gestern"
+      ],
+      "answer": [
+        "Wo warst du gestern"
+      ],
+      "why": "Питальне слово першим, *warst* (форма для *du*) — другим.",
+      "hint": "Де ти був учора?"
+    },
+    {
+      "id": "praeteritum-sein-haben-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "hatten",
+        "keine",
+        "Zeit"
+      ],
+      "answer": [
+        "Wir hatten keine Zeit"
+      ],
+      "why": "«У нас не було» — *wir hatten keine*: *haben* у минулому, заперечення *keine* для *die Zeit*.",
+      "hint": "У нас не було часу."
+    },
+    {
+      "id": "praeteritum-sein-haben-24",
+      "type": "order",
+      "words": [
+        "Letztes",
+        "Jahr",
+        "waren",
+        "wir",
+        "in",
+        "Wien"
+      ],
+      "answer": [
+        "Letztes Jahr waren wir in Wien",
+        "Wir waren letztes Jahr in Wien"
+      ],
+      "why": "*waren* — форма для *wir*, на другому місці. Першим може стояти час або підмет.",
+      "hint": "Торік ми були у Відні."
+    }
+  ]
+}
