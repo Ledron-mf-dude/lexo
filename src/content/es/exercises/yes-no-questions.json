@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "yes-no-questions-1",
+      "type": "choice",
+      "q": "Оберіть правильне питання: «Ти живеш у Мадриді?»",
+      "options": [
+        "¿Vives en Madrid?",
+        "¿Si vives en Madrid?",
+        "Vives en Madrid?",
+        "¿Vive en Madrid?"
+      ],
+      "answer": 0,
+      "why": "Загальне питання — те саме речення з *¿ ?*: *¿Vives en Madrid?* «Чи» не перекладаємо, а *si* — «якщо»; без *¿* питання написане неправильно; *vive* — «він» чи *usted*, а не «ти»."
+    },
+    {
+      "id": "yes-no-questions-2",
+      "type": "choice",
+      "q": "— ¿Tienes coche? — No, ___ tengo coche.",
+      "options": [
+        "no",
+        "sí",
+        "ni",
+        "nada"
+      ],
+      "answer": 0,
+      "why": "Повна заперечна відповідь має два *no*: перше — «ні», друге — «не» перед дієсловом: *No, no tengo coche.* *sí* суперечить першому *no*; *ni* і *nada* тут не підходять."
+    },
+    {
+      "id": "yes-no-questions-3",
+      "type": "choice",
+      "q": "— ¿Hablas francés? — ___, un poco.",
+      "options": [
+        "Sí",
+        "Si",
+        "Se",
+        "Sin"
+      ],
+      "answer": 0,
+      "why": "«Так» — *sí* зі знаком наголосу. *si* без знака — «якщо», *se* — зворотний займенник, *sin* — «без»."
+    },
+    {
+      "id": "yes-no-questions-4",
+      "type": "choice",
+      "q": "Eres de Ucrania, ___",
+      "options": [
+        "¿verdad?",
+        "¿qué?",
+        "¿cuándo?",
+        "¿cómo?"
+      ],
+      "answer": 0,
+      "why": "Коли чекаємо згоди, наприкінці ствердження додаємо *¿verdad?* (або *¿no?*): «Ти з України, правда?» *¿qué?, ¿cuándo?, ¿cómo?* — питальні слова, вони так не вживаються."
+    },
+    {
+      "id": "yes-no-questions-5",
+      "type": "choice",
+      "q": "¿___ usted inglés, señora García?",
+      "options": [
+        "Habla",
+        "Hablas",
+        "Hablan",
+        "Hablo"
+      ],
+      "answer": 0,
+      "why": "З *usted* — дієслово третьої особи однини: *¿Habla usted inglés?* *Hablas* — «ти», *Hablan* — *ustedes* (кілька людей), *Hablo* — «я»."
+    },
+    {
+      "id": "yes-no-questions-6",
+      "type": "choice",
+      "q": "Яке питання означає те саме, що *¿Viven tus padres en Sevilla?*",
+      "options": [
+        "¿Tus padres viven en Sevilla?",
+        "¿Tus padres vive en Sevilla?",
+        "¿Viven en Sevilla tu padres?",
+        "¿Si tus padres viven en Sevilla?"
+      ],
+      "answer": 0,
+      "why": "Підмет може стояти перед дієсловом: *¿Tus padres viven en Sevilla?* *vive* — однина, а *tus padres* — «вони»; *tu padres* — *tu* не узгоджене з множиною; *si* — «якщо»."
+    },
+    {
+      "id": "yes-no-questions-7",
+      "type": "choice",
+      "q": "— ¿Estás cansada? — No, no ___ cansada.",
+      "options": [
+        "estoy",
+        "estás",
+        "está",
+        "soy"
+      ],
+      "answer": 0,
+      "why": "У відповіді особа змінюється: питають «ти», відповідаємо «я» — *No, no estoy cansada.* *estás* — «ти», *está* — «вона», *soy cansada* стан не описує."
+    },
+    {
+      "id": "yes-no-questions-8",
+      "type": "choice",
+      "q": "— ¿Trabajáis aquí? — Sí, ___ aquí.",
+      "options": [
+        "trabajamos",
+        "trabajáis",
+        "trabajan",
+        "trabaja"
+      ],
+      "answer": 0,
+      "why": "Питають «ви» (*vosotros*), відповідаємо «ми»: *Sí, trabajamos aquí.* *trabajáis* повторює питання, *trabajan* — «вони», *trabaja* — «він»."
+    },
+    {
+      "id": "yes-no-questions-9",
+      "type": "choice",
+      "q": "Оберіть правильне питання.",
+      "options": [
+        "¿Viven tus abuelos en el campo?",
+        "¿Vive tus abuelos en el campo?",
+        "¿Viven tu abuelos en el campo?",
+        "¿Tus abuelos vive en el campo?"
+      ],
+      "answer": 0,
+      "why": "Дієслово узгоджується з підметом і тоді, коли підмет стоїть після нього: *tus abuelos* — «вони», тому *viven*. *vive* — однина; *tu abuelos* — *tu* без *s*."
+    },
+    {
+      "id": "yes-no-questions-10",
+      "type": "choice",
+      "q": "Chicos, ¿vosotros ___ de Madrid?",
+      "options": [
+        "sois",
+        "son",
+        "es",
+        "somos"
+      ],
+      "answer": 0,
+      "why": "Підмет *vosotros* — *sois*: *¿Vosotros sois de Madrid?* *son* — «вони» чи *ustedes*, *es* — однина, *somos* — «ми»."
+    },
+    {
+      "id": "yes-no-questions-11",
+      "type": "choice",
+      "q": "— ¿Es usted el señor López? — Sí, ___ yo.",
+      "options": [
+        "soy",
+        "es",
+        "eres",
+        "está"
+      ],
+      "answer": 0,
+      "why": "Відповідаємо про себе — *Sí, soy yo.* — Так, це я. *es* — третя особа, *eres* — «ти», *está* — *estar*, яким не кажуть, хто ти."
+    },
+    {
+      "id": "yes-no-questions-12",
+      "type": "choice",
+      "q": "___ tienes tiempo, ¿vamos al cine?",
+      "options": [
+        "Si",
+        "Sí",
+        "Se",
+        "Sin"
+      ],
+      "answer": 0,
+      "why": "Тут потрібне «якщо» — *si* без знака наголосу: *Si tienes tiempo, ¿vamos al cine?* *Sí* зі знаком — «так»; *se* і *sin* не мають такого значення."
+    },
+    {
+      "id": "yes-no-questions-13",
+      "type": "fill",
+      "q": "— ¿Trabajas los sábados? — No, no ___ (trabajar) los sábados.",
+      "answer": [
+        "trabajo"
+      ],
+      "why": "Питають «ти», відповідаємо «я» — *trabajo*; два *no*: «ні» і «не»."
+    },
+    {
+      "id": "yes-no-questions-14",
+      "type": "fill",
+      "q": "— ¿Habla usted español? — Sí, ___ (hablar) un poco.",
+      "answer": [
+        "hablo"
+      ],
+      "why": "Питають *usted* («Ви»), відповідаємо про себе — *hablo*."
+    },
+    {
+      "id": "yes-no-questions-15",
+      "type": "fill",
+      "q": "Vives cerca, ¿___?",
+      "hint": "(так? — коротке слово в кінці)",
+      "answer": [
+        "no",
+        "verdad"
+      ],
+      "why": "Щоб попросити згоди, додаємо *¿no?* або *¿verdad?*: *Vives cerca, ¿no?* Обидва варіанти правильні."
+    },
+    {
+      "id": "yes-no-questions-16",
+      "type": "fill",
+      "q": "Ana, ¿___ (tener) hermanos?",
+      "hint": "(ти)",
+      "answer": [
+        "tienes"
+      ],
+      "why": "Питаємо Ану на «ти» — *¿tienes hermanos?* Знак *¿* стоїть після звертання, бо там починається питання."
+    },
+    {
+      "id": "yes-no-questions-17",
+      "type": "fill",
+      "q": "— ¿Estáis bien? — Sí, ___ (estar) bien.",
+      "answer": [
+        "estamos"
+      ],
+      "why": "Питають «ви», відповідаємо «ми» — *estamos*."
+    },
+    {
+      "id": "yes-no-questions-18",
+      "type": "fill",
+      "q": "— ¿Es de Sevilla tu madre? — No, no ___ (ser) de Sevilla, es de Málaga.",
+      "answer": [
+        "es"
+      ],
+      "why": "Підмет — *tu madre*, «вона», тому *es*; походження — *ser de*. Підмет у питанні стоїть після дієслова, але форма та сама."
+    },
+    {
+      "id": "yes-no-questions-19",
+      "type": "fill",
+      "q": "— ¿Te gusta el café? — Pues ___, mucho.",
+      "hint": "(так)",
+      "answer": [
+        "sí"
+      ],
+      "strict": true,
+      "why": "«Так» пишеться зі знаком наголосу — *sí*; *si* без знака означає «якщо». Тут рахується саме написання."
+    },
+    {
+      "id": "yes-no-questions-20",
+      "type": "order",
+      "words": [
+        "Vive",
+        "Pablo",
+        "en",
+        "Madrid"
+      ],
+      "answer": [
+        "Vive Pablo en Madrid",
+        "Pablo vive en Madrid",
+        "Vive en Madrid Pablo"
+      ],
+      "hint": "Пабло живе в Мадриді?",
+      "why": "У питанні підмет *Pablo* може стояти перед дієсловом або після нього: *¿Pablo vive en Madrid?*, *¿Vive Pablo en Madrid?*"
+    },
+    {
+      "id": "yes-no-questions-21",
+      "type": "order",
+      "words": [
+        "Tienes",
+        "tiempo",
+        "mañana"
+      ],
+      "answer": [
+        "Tienes tiempo mañana",
+        "Mañana tienes tiempo"
+      ],
+      "hint": "Завтра в тебе є час?",
+      "why": "Загальне питання — порядок як у ствердженні; *mañana* може стояти на початку або в кінці."
+    },
+    {
+      "id": "yes-no-questions-22",
+      "type": "order",
+      "words": [
+        "Habla",
+        "usted",
+        "inglés"
+      ],
+      "answer": [
+        "Habla usted inglés",
+        "Usted habla inglés"
+      ],
+      "hint": "Ви говорите англійською? (ввічливо)",
+      "why": "З *usted* — третя особа *habla*; *usted* може стояти після дієслова або перед ним."
+    },
+    {
+      "id": "yes-no-questions-23",
+      "type": "order",
+      "words": [
+        "No",
+        "no",
+        "trabajo",
+        "hoy"
+      ],
+      "answer": [
+        "No, no trabajo hoy",
+        "No, hoy no trabajo"
+      ],
+      "hint": "Ні, я сьогодні не працюю.",
+      "why": "Перше *no* — «ні», друге — «не» перед дієсловом; *hoy* може стояти в кінці або перед *no trabajo*."
+    },
+    {
+      "id": "yes-no-questions-24",
+      "type": "order",
+      "words": [
+        "Eres",
+        "de",
+        "Valencia",
+        "verdad"
+      ],
+      "answer": [
+        "Eres de Valencia, verdad"
+      ],
+      "hint": "Ти з Валенсії, правда?",
+      "why": "*¿verdad?* стоїть у кінці стверджувального речення, після коми: *Eres de Valencia, ¿verdad?*"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "hay-estar-1",
+      "type": "choice",
+      "q": "En mi calle ___ una farmacia.",
+      "options": [
+        "hay",
+        "está",
+        "están",
+        "es"
+      ],
+      "answer": 0,
+      "why": "*una farmacia* — нова, невідома річ, тому *hay*: *En mi calle hay una farmacia.* *está / están* вживають з відомою річчю (*la farmacia*); *es* місце не називає."
+    },
+    {
+      "id": "hay-estar-2",
+      "type": "choice",
+      "q": "La farmacia ___ al lado del banco.",
+      "options": [
+        "está",
+        "hay",
+        "están",
+        "es"
+      ],
+      "answer": 0,
+      "why": "*la farmacia* — відома річ з артиклем *la*, тому *está*: *La farmacia está al lado del banco.* *hay* з *la* не вживають; *están* — множина; *es* місце будівлі не називає."
+    },
+    {
+      "id": "hay-estar-3",
+      "type": "choice",
+      "q": "¿___ un supermercado cerca de aquí?",
+      "options": [
+        "Hay",
+        "Está",
+        "Están",
+        "Es"
+      ],
+      "answer": 0,
+      "why": "«Чи є тут поруч супермаркет?» — питаємо, чи існує така річ: *¿Hay un supermercado cerca?* Після *un* — *hay*, не *está*; *Están* — множина; *Es* місце не називає."
+    },
+    {
+      "id": "hay-estar-4",
+      "type": "choice",
+      "q": "¿Dónde ___ mis zapatos?",
+      "options": [
+        "están",
+        "hay",
+        "está",
+        "son"
+      ],
+      "answer": 0,
+      "why": "*mis zapatos* — відомі речі (мої), тому *estar*; множина — *están*. *hay* з *mis* не вживають; *está* — однина; *son* місце не називає."
+    },
+    {
+      "id": "hay-estar-5",
+      "type": "choice",
+      "q": "En la clase ___ veinte estudiantes.",
+      "options": [
+        "hay",
+        "están",
+        "está",
+        "es"
+      ],
+      "answer": 0,
+      "why": "Перед числом — *hay*: *En la clase hay veinte estudiantes.* *están veinte estudiantes* — помилка: *estar* вживають з відомими людьми (*los estudiantes*). *está / es* — однина."
+    },
+    {
+      "id": "hay-estar-6",
+      "type": "choice",
+      "q": "Mi hermano no ___ en casa ahora.",
+      "options": [
+        "está",
+        "hay",
+        "es",
+        "están"
+      ],
+      "answer": 0,
+      "why": "«Брата немає вдома» — про відому людину (*mi hermano*) кажемо *no está*. *no hay* з *mi* не вживають; *es* місце не називає; *están* — множина."
+    },
+    {
+      "id": "hay-estar-7",
+      "type": "choice",
+      "q": "En el centro ___ muchos restaurantes.",
+      "options": [
+        "hay",
+        "están",
+        "está",
+        "es"
+      ],
+      "answer": 0,
+      "why": "Після *muchos* — *hay*: *En el centro hay muchos restaurantes.* *están* вживають з відомими речами (*los restaurantes*); *está / es* — однина."
+    },
+    {
+      "id": "hay-estar-8",
+      "type": "choice",
+      "q": "Madrid ___ en el centro de España.",
+      "options": [
+        "está",
+        "hay",
+        "es",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Назва міста — відома річ, тому *está*: *Madrid está en el centro de España.* *hay* з назвою не вживають; *es* місце міста не називає; *están* — множина."
+    },
+    {
+      "id": "hay-estar-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Hay leche en la nevera.",
+        "Hay la leche en la nevera.",
+        "Está leche en la nevera.",
+        "La leche hay en la nevera."
+      ],
+      "answer": 0,
+      "why": "Чи є молоко — *hay* і іменник без артикля: *Hay leche en la nevera.* Після *hay* не буває *la*; *está* потребує відомої речі (*La leche está en la nevera*); *La leche hay* — помилка з тієї ж причини."
+    },
+    {
+      "id": "hay-estar-10",
+      "type": "choice",
+      "q": "— ¿Hay un hotel por aquí? — Sí, ___ uno en la plaza.",
+      "options": [
+        "hay",
+        "está",
+        "es",
+        "están"
+      ],
+      "answer": 0,
+      "why": "*uno* — «один», якийсь готель, ще невідомий, тому *hay uno*. *está uno* — помилка: *estar* потребує відомої речі; *es* місце не називає; *están* — множина."
+    },
+    {
+      "id": "hay-estar-11",
+      "type": "choice",
+      "q": "— ¿Dónde está tu hotel? — ___ en la plaza Mayor.",
+      "options": [
+        "Está",
+        "Hay",
+        "Es",
+        "Están"
+      ],
+      "answer": 0,
+      "why": "Мій готель — відомий, тому *está*: *Está en la plaza Mayor.* *Hay* — для нової речі; *Es* місце будівлі не називає; *Están* — множина, а готель один."
+    },
+    {
+      "id": "hay-estar-12",
+      "type": "choice",
+      "q": "No ___ pan. Voy a la panadería.",
+      "options": [
+        "hay",
+        "está",
+        "es",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Хліба немає взагалі — *no hay*, іменник без артикля: *No hay pan.* *está / están* вживають з відомою річчю (*el pan*); *es* тут не пасує."
+    },
+    {
+      "id": "hay-estar-13",
+      "type": "choice",
+      "q": "Aquí ___ Marta y Pablo.",
+      "options": [
+        "están",
+        "hay",
+        "está",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Імена — відомі люди, тому *estar*; двоє — *están*: *Aquí están Marta y Pablo.* *hay* з іменами не вживають; *está* — однина; *son* місце не називає."
+    },
+    {
+      "id": "hay-estar-14",
+      "type": "choice",
+      "q": "En la mesa ___ las llaves de casa.",
+      "options": [
+        "están",
+        "hay",
+        "está",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Вирішує артикль, а не порядок слів: *las llaves* — відомі речі, тому *están*. *hay las* — помилка; *está* — однина; *son* місце не називає."
+    },
+    {
+      "id": "hay-estar-15",
+      "type": "fill",
+      "q": "En mi piso ___ dos habitaciones.",
+      "hint": "(hay чи estar?)",
+      "answer": [
+        "hay"
+      ],
+      "why": "Перед числом — *hay*: *En mi piso hay dos habitaciones.* *hay* не змінюється в множині."
+    },
+    {
+      "id": "hay-estar-16",
+      "type": "fill",
+      "q": "La estación ___ lejos del centro.",
+      "hint": "(hay чи estar?)",
+      "answer": [
+        "está"
+      ],
+      "why": "*la estación* — відома річ, тому *estar*; однина — *está*."
+    },
+    {
+      "id": "hay-estar-17",
+      "type": "fill",
+      "q": "¿Dónde ___ tus padres?",
+      "hint": "(hay чи estar?)",
+      "answer": [
+        "están"
+      ],
+      "why": "*tus padres* — відомі люди, тому *estar*; множина — *están*: *¿Dónde están tus padres?*"
+    },
+    {
+      "id": "hay-estar-18",
+      "type": "fill",
+      "q": "Hoy en el parque ___ muchos niños.",
+      "hint": "(hay чи estar?)",
+      "answer": [
+        "hay"
+      ],
+      "why": "Після *muchos* — *hay*: *Hoy en el parque hay muchos niños.*"
+    },
+    {
+      "id": "hay-estar-19",
+      "type": "fill",
+      "q": "Perdone, ¿___ un banco por aquí?",
+      "hint": "(hay чи estar?)",
+      "answer": [
+        "hay"
+      ],
+      "why": "Питаємо, чи є якийсь банк (*un*), — *¿Hay un banco por aquí?*"
+    },
+    {
+      "id": "hay-estar-20",
+      "type": "fill",
+      "q": "Tu móvil ___ en la mesa.",
+      "hint": "(hay чи estar?)",
+      "answer": [
+        "está"
+      ],
+      "why": "*tu móvil* — відома річ (твій), тому *está*: *Tu móvil está en la mesa.*"
+    },
+    {
+      "id": "hay-estar-21",
+      "type": "fill",
+      "q": "En la nevera no ___ nada.",
+      "hint": "(hay чи estar?)",
+      "answer": [
+        "hay"
+      ],
+      "why": "«Нічого немає» — *no hay nada*: *nada* — не відома річ, тому *hay*."
+    },
+    {
+      "id": "hay-estar-22",
+      "type": "order",
+      "words": [
+        "En",
+        "mi",
+        "barrio",
+        "hay",
+        "un",
+        "parque"
+      ],
+      "answer": [
+        "En mi barrio hay un parque",
+        "Hay un parque en mi barrio"
+      ],
+      "hint": "У моєму районі є парк.",
+      "why": "Новий предмет з *un* — *hay*. Місце (*en mi barrio*) може стояти на початку або в кінці."
+    },
+    {
+      "id": "hay-estar-23",
+      "type": "order",
+      "words": [
+        "El",
+        "parque",
+        "está",
+        "cerca",
+        "de",
+        "mi",
+        "casa"
+      ],
+      "answer": [
+        "El parque está cerca de mi casa"
+      ],
+      "hint": "Парк недалеко від мого дому.",
+      "why": "*el parque* — відома річ, тому *está*: *El parque está cerca de mi casa.*"
+    },
+    {
+      "id": "hay-estar-24",
+      "type": "order",
+      "words": [
+        "Hay",
+        "un",
+        "hospital",
+        "cerca"
+      ],
+      "answer": [
+        "Hay un hospital cerca",
+        "Cerca hay un hospital"
+      ],
+      "hint": "Поруч є лікарня.",
+      "why": "*un hospital* — нова річ, тому *hay*. *cerca* може стояти й на початку."
+    },
+    {
+      "id": "hay-estar-25",
+      "type": "order",
+      "words": [
+        "Dónde",
+        "están",
+        "las",
+        "llaves"
+      ],
+      "answer": [
+        "Dónde están las llaves"
+      ],
+      "hint": "Де ключі?",
+      "why": "*las llaves* — відомі речі, тому *están*: *¿Dónde están las llaves?*"
+    }
+  ]
+}

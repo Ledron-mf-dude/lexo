@@ -1,0 +1,307 @@
+{
+  "questions": [
+    {
+      "id": "clock-time-1",
+      "type": "choice",
+      "q": "(1:00) ___ la una.",
+      "options": [
+        "Es",
+        "Son",
+        "Está",
+        "Hay"
+      ],
+      "answer": 0,
+      "why": "Котра година — *ser*; з *la una* — однина: *Es la una.* *Son* — для інших годин (*son las dos*); *Está* і *Hay* час не називають."
+    },
+    {
+      "id": "clock-time-2",
+      "type": "choice",
+      "q": "(3:30) Son las tres y ___.",
+      "options": [
+        "media",
+        "medio",
+        "mitad",
+        "la media"
+      ],
+      "answer": 0,
+      "why": "Пів години — *y media*: *media* жіночого роду, бо мається на увазі *la hora*, і без артикля. *medio* — чоловічий рід, *mitad* і *la media* так не вживають."
+    },
+    {
+      "id": "clock-time-3",
+      "type": "choice",
+      "q": "(4:45) Son las cinco ___ cuarto.",
+      "options": [
+        "menos",
+        "y",
+        "para",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Після половини беремо наступну годину і віднімаємо хвилини: *las cinco menos cuarto* — за чверть п'ята. *y cuarto* — п'ятнадцять хвилин після; *para* і *de* так не вживають."
+    },
+    {
+      "id": "clock-time-4",
+      "type": "choice",
+      "q": "Як сказати 7:15?",
+      "options": [
+        "las siete y cuarto",
+        "las siete menos cuarto",
+        "las ocho menos cuarto",
+        "las siete y media"
+      ],
+      "answer": 0,
+      "why": "До половини — година *y* хвилини; 15 — *cuarto*: *las siete y cuarto*. *las siete menos cuarto* — 6:45, *las ocho menos cuarto* — 7:45, *las siete y media* — 7:30."
+    },
+    {
+      "id": "clock-time-5",
+      "type": "choice",
+      "q": "— ¿A qué hora abre el banco? — ___ ocho y media.",
+      "options": [
+        "A las",
+        "Son las",
+        "En las",
+        "A la"
+      ],
+      "answer": 0,
+      "why": "«О котрій?» — *a las* + година: *A las ocho y media.* *Son las* відповідає на «котра година зараз?»; *en las* так не кажуть; *a la* — лише з *una*."
+    },
+    {
+      "id": "clock-time-6",
+      "type": "choice",
+      "q": "Perdone, ¿qué hora ___?",
+      "options": [
+        "es",
+        "son",
+        "está",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Питання про годину — *ser* в однині: *¿Qué hora es?* *son* з *hora* в однині не узгоджується; *está* і *hay* час не питають."
+    },
+    {
+      "id": "clock-time-7",
+      "type": "choice",
+      "q": "(22:00) Son las diez ___ la noche.",
+      "options": [
+        "de",
+        "para",
+        "a",
+        "con"
+      ],
+      "answer": 0,
+      "why": "Частину доби після години додаємо з *de*: *las diez de la noche*. *para*, *a* і *con* тут не вживають; без години кажуть *por la noche* (вночі)."
+    },
+    {
+      "id": "clock-time-8",
+      "type": "choice",
+      "q": "Котра година: 12:45?",
+      "options": [
+        "Es la una menos cuarto.",
+        "Son la una menos cuarto.",
+        "Son las doce menos cuarto.",
+        "Es las doce y cuarto."
+      ],
+      "answer": 0,
+      "why": "Після половини називаємо наступну годину — *la una*, тому однина: *Es la una menos cuarto.* *Son la una* — дієслово не узгоджене; *las doce menos cuarto* — 11:45; *Es las doce* — теж неузгоджене, і *y cuarto* — 12:15."
+    },
+    {
+      "id": "clock-time-9",
+      "type": "choice",
+      "q": "Розклад: *Tren a Sevilla — 18:30.* Як це прочитати?",
+      "options": [
+        "a las dieciocho treinta",
+        "a las ocho treinta",
+        "a las dieciséis treinta",
+        "a la dieciocho treinta"
+      ],
+      "answer": 0,
+      "why": "У розкладах — 24 години, хвилини числом: 18:30 — *a las dieciocho treinta*. *ocho* — восьма, *dieciséis* — шістнадцята; *a la* — лише з *una*."
+    },
+    {
+      "id": "clock-time-10",
+      "type": "choice",
+      "q": "Mi clase empieza ___ las diez.",
+      "options": [
+        "a",
+        "en",
+        "de",
+        "con"
+      ],
+      "answer": 0,
+      "why": "«О котрій» — прийменник *a*: *empieza a las diez.* *en las diez* — калька, *de* і *con* тут не вживають."
+    },
+    {
+      "id": "clock-time-11",
+      "type": "choice",
+      "q": "(8:55) Son las nueve ___ cinco.",
+      "options": [
+        "menos",
+        "y",
+        "en",
+        "de"
+      ],
+      "answer": 0,
+      "why": "8:55 — це п'ять хвилин до дев'ятої: наступна година + *menos*: *las nueve menos cinco*. *las nueve y cinco* — 9:05."
+    },
+    {
+      "id": "clock-time-12",
+      "type": "choice",
+      "q": "(10:00) Me levanto a las diez de la ___.",
+      "options": [
+        "mañana",
+        "tarde",
+        "noche",
+        "medianoche"
+      ],
+      "answer": 0,
+      "why": "Десята ранку — *de la mañana*. *de la tarde* — після полудня, *de la noche* — пізно ввечері й уночі, *medianoche* — 12 ночі."
+    },
+    {
+      "id": "clock-time-13",
+      "type": "fill",
+      "q": "(2:10) Son las dos y ___.",
+      "hint": "(число)",
+      "answer": [
+        "diez"
+      ],
+      "why": "До половини — година *y* хвилини: *las dos y diez*."
+    },
+    {
+      "id": "clock-time-14",
+      "type": "fill",
+      "q": "(6:15) Son las seis y ___.",
+      "answer": [
+        "cuarto"
+      ],
+      "why": "15 хвилин — *cuarto*, без артикля: *las seis y cuarto*."
+    },
+    {
+      "id": "clock-time-15",
+      "type": "fill",
+      "q": "(1:30) ___ (ser) la una y media.",
+      "answer": [
+        "Es"
+      ],
+      "why": "Година — *la una*, тому однина: *Es la una y media.*"
+    },
+    {
+      "id": "clock-time-16",
+      "type": "fill",
+      "q": "(9:00) Son las nueve en ___.",
+      "answer": [
+        "punto"
+      ],
+      "why": "Рівно — *en punto*: *Son las nueve en punto.*"
+    },
+    {
+      "id": "clock-time-17",
+      "type": "fill",
+      "q": "(10:40) Son las once ___ veinte.",
+      "answer": [
+        "menos"
+      ],
+      "why": "Після половини — наступна година (*las once*) *menos* хвилини, що лишилися: *las once menos veinte*."
+    },
+    {
+      "id": "clock-time-18",
+      "type": "fill",
+      "q": "— ¿A qué hora sale el tren? — ___ las siete.",
+      "hint": "(прийменник)",
+      "answer": [
+        "A"
+      ],
+      "why": "На питання *¿A qué hora…?* відповідаємо *a las* + година: *A las siete.*"
+    },
+    {
+      "id": "clock-time-19",
+      "type": "fill",
+      "q": "(15:00) Son las tres de la ___.",
+      "answer": [
+        "tarde"
+      ],
+      "why": "Після полудня, поки не стемніло, — *de la tarde*: *las tres de la tarde*."
+    },
+    {
+      "id": "clock-time-20",
+      "type": "order",
+      "words": [
+        "Qué",
+        "hora",
+        "es"
+      ],
+      "answer": [
+        "Qué hora es"
+      ],
+      "hint": "Котра година?",
+      "why": "Питання про час — *¿Qué hora es?*, з *ser* в однині."
+    },
+    {
+      "id": "clock-time-21",
+      "type": "order",
+      "words": [
+        "Son",
+        "las",
+        "cuatro",
+        "y",
+        "media"
+      ],
+      "answer": [
+        "Son las cuatro y media"
+      ],
+      "hint": "Пів на п'яту.",
+      "why": "4:30 — *las cuatro y media*: іспанська рахує від четвертої, яка вже минула. З годинами крім *una* — *son*."
+    },
+    {
+      "id": "clock-time-22",
+      "type": "order",
+      "words": [
+        "La",
+        "clase",
+        "empieza",
+        "a",
+        "las",
+        "nueve"
+      ],
+      "answer": [
+        "La clase empieza a las nueve",
+        "A las nueve empieza la clase"
+      ],
+      "hint": "Урок починається о дев'ятій.",
+      "why": "«О котрій» — *a las* + година; час може стояти в кінці або на початку."
+    },
+    {
+      "id": "clock-time-23",
+      "type": "order",
+      "words": [
+        "Ceno",
+        "a",
+        "las",
+        "nueve",
+        "de",
+        "la",
+        "noche"
+      ],
+      "answer": [
+        "Ceno a las nueve de la noche"
+      ],
+      "hint": "Я вечеряю о дев'ятій вечора.",
+      "why": "Година з *a las*, частина доби — *de la noche*: *Ceno a las nueve de la noche.*"
+    },
+    {
+      "id": "clock-time-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "la",
+        "una",
+        "menos",
+        "cuarto"
+      ],
+      "answer": [
+        "Es la una menos cuarto"
+      ],
+      "hint": "За чверть перша.",
+      "why": "12:45 — наступна година *la una* + *menos cuarto*; з *la una* — однина *es*."
+    }
+  ]
+}
