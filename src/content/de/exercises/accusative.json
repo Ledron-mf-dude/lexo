@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "accusative-1",
+      "type": "choice",
+      "q": "Ich habe ___ Bruder.",
+      "options": [
+        "einen",
+        "ein",
+        "der",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Після *haben* — Akkusativ. *der Bruder* — чоловічий рід, тому *ein* → *einen*: *Ich habe einen Bruder.* *ein* і *der* — Nominativ (підмет), *einem* — Dativ."
+    },
+    {
+      "id": "accusative-2",
+      "type": "choice",
+      "q": "Wir brauchen ___ Tisch für die Küche.",
+      "options": [
+        "einen",
+        "ein",
+        "eine",
+        "der"
+      ],
+      "answer": 0,
+      "why": "*brauchen* бере Akkusativ; *der Tisch* — чоловічий рід: *einen Tisch*. В українській «нам потрібен стіл» стіл — підмет, а в німецькій підмет *wir*, стіл — додаток. *eine* — жіночий рід, *der* і *ein* — Nominativ."
+    },
+    {
+      "id": "accusative-3",
+      "type": "choice",
+      "q": "Siehst du ___ Frau dort?",
+      "options": [
+        "die",
+        "den",
+        "der",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*die Frau* — жіночий рід, а він в Akkusativ не змінюється: *Siehst du die Frau?* *den* — лише для чоловічого роду; *der* і *dem* тут були б Dativ."
+    },
+    {
+      "id": "accusative-4",
+      "type": "choice",
+      "q": "Er kauft ___ Buch.",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "*das Buch* — середній рід, в Akkusativ *ein* лишається *ein*: *Er kauft ein Buch.* *einen* — лише для чоловічого роду, *eine* — для жіночого, *einem* — Dativ."
+    },
+    {
+      "id": "accusative-5",
+      "type": "choice",
+      "q": "Das ist ___ Computer.",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Після *sein* Akkusativ не буває: *Das ist ein Computer* — обидві частини в Nominativ. *einen* поставили б після *haben* чи *kaufen*: *Ich kaufe einen Computer.*"
+    },
+    {
+      "id": "accusative-6",
+      "type": "choice",
+      "q": "Ich kenne den Mann nicht. Kennst du ___?",
+      "options": [
+        "ihn",
+        "er",
+        "ihm",
+        "ihr"
+      ],
+      "answer": 0,
+      "why": "*den Mann* — додаток чоловічого роду, займенник замість нього — *ihn*: *Kennst du ihn?* *er* — підмет (Nominativ), *ihm* — Dativ, *ihr* — «їй» або «ви»."
+    },
+    {
+      "id": "accusative-7",
+      "type": "choice",
+      "q": "Den Hund sieht ___ Mann.",
+      "options": [
+        "der",
+        "den",
+        "dem",
+        "einen"
+      ],
+      "answer": 0,
+      "why": "*Den Hund* — додаток (Akkusativ), хоч і стоїть на початку. Отже, хто бачить — підмет у Nominativ: *der Mann*. «Собаку бачить чоловік»: роль показує артикль, а не місце в реченні."
+    },
+    {
+      "id": "accusative-8",
+      "type": "choice",
+      "q": "Gibt es hier ___ Supermarkt?",
+      "options": [
+        "einen",
+        "ein",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Після *es gibt* — Akkusativ; *der Supermarkt* — чоловічий рід: *Gibt es hier einen Supermarkt?* *ein Supermarkt* — Nominativ, *eine* — жіночий рід, *einem* — Dativ."
+    },
+    {
+      "id": "accusative-9",
+      "type": "choice",
+      "q": "Ich trinke ___ Milch.",
+      "options": [
+        "keine",
+        "keinen",
+        "kein",
+        "nicht"
+      ],
+      "answer": 0,
+      "why": "*die Milch* — жіночий рід, тому *keine*, і в Akkusativ він не змінюється: *Ich trinke keine Milch.* *keinen* — для чоловічого роду, *kein* — для середнього; *nicht Milch* — ні: іменник без артикля заперечуємо *kein*."
+    },
+    {
+      "id": "accusative-10",
+      "type": "choice",
+      "q": "Er besucht am Sonntag ___ Oma.",
+      "options": [
+        "seine",
+        "seinen",
+        "sein",
+        "seiner"
+      ],
+      "answer": 0,
+      "why": "*die Oma* — жіночий рід: *seine Oma* і в Nominativ, і в Akkusativ. *seinen* — лише для чоловічого роду (*seinen Opa*), *sein* — для середнього, *seiner* — Dativ."
+    },
+    {
+      "id": "accusative-11",
+      "type": "choice",
+      "q": "Ich möchte ___ Kaffee und ein Wasser, bitte.",
+      "options": [
+        "einen",
+        "ein",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "*möchten* бере Akkusativ, *der Kaffee* — чоловічий рід: *einen Kaffee*. *das Wasser* — середній рід, тому поруч *ein Wasser* без змін."
+    },
+    {
+      "id": "accusative-12",
+      "type": "choice",
+      "q": "___ fragst du? — Den Lehrer.",
+      "options": [
+        "Wen",
+        "Wer",
+        "Wem",
+        "Was"
+      ],
+      "answer": 0,
+      "why": "Відповідь *den Lehrer* — Akkusativ, тож і питання — *wen?* (кого?). *wer?* питає про підмет, *wem?* — Dativ (кому?), *was?* — про речі, а не про людину."
+    },
+    {
+      "id": "accusative-13",
+      "type": "fill",
+      "q": "Ich sehe ___ Bus.",
+      "answer": [
+        "den"
+      ],
+      "why": "*sehen* бере Akkusativ; *der Bus* — чоловічий рід: *der* → *den*: *Ich sehe den Bus.*",
+      "hint": "(der Bus; означений артикль)"
+    },
+    {
+      "id": "accusative-14",
+      "type": "fill",
+      "q": "Wir haben ___ Garten.",
+      "answer": [
+        "einen"
+      ],
+      "why": "Після *haben* — Akkusativ; *der Garten* — чоловічий рід: *ein* → *einen*.",
+      "hint": "(der Garten; неозначений артикль)"
+    },
+    {
+      "id": "accusative-15",
+      "type": "fill",
+      "q": "Sie kauft ___ Tasche.",
+      "answer": [
+        "eine"
+      ],
+      "why": "*die Tasche* — жіночий рід, а жіночий рід в Akkusativ не змінюється: *eine Tasche*. Не *einen*: *-en* додаємо лише в чоловічому роді.",
+      "hint": "(die Tasche; неозначений артикль)"
+    },
+    {
+      "id": "accusative-16",
+      "type": "fill",
+      "q": "Hast du ___ Bleistift?",
+      "answer": [
+        "keinen"
+      ],
+      "why": "*der Bleistift* — чоловічий рід, в Akkusativ *kein* → *keinen*: *Hast du keinen Bleistift?*",
+      "hint": "(der Bleistift; kein)"
+    },
+    {
+      "id": "accusative-17",
+      "type": "fill",
+      "q": "Ich besuche morgen ___ Bruder.",
+      "answer": [
+        "meinen"
+      ],
+      "why": "Присвійне слово змінюється, як *ein*: *der Bruder* → *meinen Bruder* в Akkusativ.",
+      "hint": "(mein)"
+    },
+    {
+      "id": "accusative-18",
+      "type": "fill",
+      "q": "Der Kaffee ist kalt. Ich trinke ___ nicht.",
+      "answer": [
+        "ihn"
+      ],
+      "why": "*der Kaffee* — чоловічий рід, тому займенник *er*, а як додаток — *ihn*: *Ich trinke ihn nicht.* Про речі німецькою теж кажуть *er / sie / es* — за родом.",
+      "hint": "(займенник замість der Kaffee)"
+    },
+    {
+      "id": "accusative-19",
+      "type": "fill",
+      "q": "Das Kind isst ___ Apfel.",
+      "answer": [
+        "einen"
+      ],
+      "why": "*essen* бере Akkusativ; *der Apfel* — чоловічий рід: *einen Apfel*.",
+      "hint": "(der Apfel; неозначений артикль)"
+    },
+    {
+      "id": "accusative-20",
+      "type": "fill",
+      "q": "Danke, ich brauche ___ Hilfe.",
+      "answer": [
+        "keine"
+      ],
+      "why": "*die Hilfe* — жіночий рід, тому *keine*, і в Akkusativ він не змінюється: *Ich brauche keine Hilfe.*",
+      "hint": "(die Hilfe; kein)"
+    },
+    {
+      "id": "accusative-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "kaufe",
+        "heute",
+        "einen",
+        "Kuchen"
+      ],
+      "answer": [
+        "Ich kaufe heute einen Kuchen",
+        "Heute kaufe ich einen Kuchen",
+        "Einen Kuchen kaufe ich heute"
+      ],
+      "why": "Дієслово стоїть на другому місці, а на першому — підмет, час чи навіть додаток: *einen Kuchen* і на початку лишається додатком, бо його видно з *einen*.",
+      "hint": "Сьогодні я купую торт."
+    },
+    {
+      "id": "accusative-22",
+      "type": "order",
+      "words": [
+        "Den",
+        "Mann",
+        "kenne",
+        "ich",
+        "nicht"
+      ],
+      "answer": [
+        "Den Mann kenne ich nicht",
+        "Ich kenne den Mann nicht"
+      ],
+      "why": "*den Mann* — додаток (Akkusativ), тому може стояти й на початку: *Den Mann kenne ich nicht.* *nicht* — у кінці.",
+      "hint": "Цього чоловіка я не знаю."
+    },
+    {
+      "id": "accusative-23",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "einen",
+        "Hund"
+      ],
+      "answer": [
+        "Hast du einen Hund"
+      ],
+      "why": "Питання без питального слова: дієслово на початку, далі підмет і додаток. *der Hund* після *haben* — *einen Hund*.",
+      "hint": "У тебе є собака?"
+    },
+    {
+      "id": "accusative-24",
+      "type": "order",
+      "words": [
+        "Wir",
+        "besuchen",
+        "am",
+        "Wochenende",
+        "unseren",
+        "Opa"
+      ],
+      "answer": [
+        "Wir besuchen am Wochenende unseren Opa",
+        "Am Wochenende besuchen wir unseren Opa",
+        "Wir besuchen unseren Opa am Wochenende",
+        "Unseren Opa besuchen wir am Wochenende"
+      ],
+      "why": "*unser* у чоловічому роді в Akkusativ — *unseren*. Дієслово на другому місці; на першому — підмет, час чи додаток, а час і додаток усередині можуть мінятися місцями.",
+      "hint": "На вихідних ми відвідуємо нашого дідуся."
+    }
+  ]
+}

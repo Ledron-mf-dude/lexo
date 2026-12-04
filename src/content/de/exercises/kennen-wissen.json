@@ -1,0 +1,279 @@
+{
+  "questions": [
+    {
+      "id": "kennen-wissen-1",
+      "type": "choice",
+      "q": "___ du meine Schwester?",
+      "options": [
+        "Kennst",
+        "Weißt",
+        "Kannst",
+        "Kennt"
+      ],
+      "answer": 0,
+      "why": "Після дієслова людина (*meine Schwester*) — *kennen*, «бути знайомим»: *Kennst du meine Schwester?* *Weißt du meine Schwester* — помилка: *wissen* — про факти. *Kannst* — «можеш», *Kennt* — не форма для *du*."
+    },
+    {
+      "id": "kennen-wissen-2",
+      "type": "choice",
+      "q": "Ich ___ nicht, wo er wohnt.",
+      "options": [
+        "weiß",
+        "kenne",
+        "weißt",
+        "kennt"
+      ],
+      "answer": 0,
+      "why": "Далі факт — *wo er wohnt* (де він живе), тому *wissen*: *Ich weiß nicht, wo er wohnt.* *kennen* не вживають перед *wo, wann, wie*. *weißt* — форма для *du*."
+    },
+    {
+      "id": "kennen-wissen-3",
+      "type": "choice",
+      "q": "___ Sie, wie spät es ist?",
+      "options": [
+        "Wissen",
+        "Kennen",
+        "Weiß",
+        "Kennt"
+      ],
+      "answer": 0,
+      "why": "Питаємо про факт — котра година, тому *wissen*; з *Sie* — *Wissen*: *Wissen Sie, wie spät es ist?* *Weiß* — для *ich / er*, а *kennen* перед *wie* не вживають."
+    },
+    {
+      "id": "kennen-wissen-4",
+      "type": "choice",
+      "q": "Wir ___ Wien sehr gut. Wir waren schon oft dort.",
+      "options": [
+        "kennen",
+        "wissen",
+        "weiß",
+        "kennt"
+      ],
+      "answer": 0,
+      "why": "Місто, де ми бували, — знайомство з місцем: *Wir kennen Wien.* *wissen* + назва міста — помилка. *weiß* і *kennt* — не форми для *wir*."
+    },
+    {
+      "id": "kennen-wissen-5",
+      "type": "choice",
+      "q": "Wann beginnt der Film? — Das ___ ich nicht.",
+      "options": [
+        "weiß",
+        "kenne",
+        "wisse",
+        "kennt"
+      ],
+      "answer": 0,
+      "why": "*das* тут — це відповідь на питання «коли?», тобто факт: *Das weiß ich nicht.* *Das kenne ich nicht* говорять про річ, фільм чи людину. *wisse* — не форма Präsens: з *ich* — *weiß*."
+    },
+    {
+      "id": "kennen-wissen-6",
+      "type": "choice",
+      "q": "___ du diesen Film? — Ja, er ist super!",
+      "options": [
+        "Kennst",
+        "Weißt",
+        "Kennt",
+        "Wisst"
+      ],
+      "answer": 0,
+      "why": "Фільм — річ, з якою знайомі, тому *kennen*: *Kennst du diesen Film?* *Weißt du diesen Film* — помилка. *Kennt* і *Wisst* — не форми для *du*."
+    },
+    {
+      "id": "kennen-wissen-7",
+      "type": "choice",
+      "q": "Wir ___ noch nicht, ob wir kommen.",
+      "options": [
+        "wissen",
+        "kennen",
+        "weiß",
+        "kennt"
+      ],
+      "answer": 0,
+      "why": "Після дієслова *ob* — «чи», тобто факт, якого ще не знаємо: *wissen*. З *wir* — *wissen*: *Wir wissen noch nicht, ob wir kommen.*"
+    },
+    {
+      "id": "kennen-wissen-8",
+      "type": "choice",
+      "q": "Kennst du Herrn Weber? — Ja, ich kenne ___.",
+      "options": [
+        "ihn",
+        "er",
+        "ihm",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Після *kennen* людина стоїть в Akkusativ; замість *Herrn Weber* — займенник *ihn*: *Ich kenne ihn.* *er* — Nominativ, *ihm* — Dativ, *sein* — «його» перед іменником."
+    },
+    {
+      "id": "kennen-wissen-9",
+      "type": "choice",
+      "q": "Woher ___ ihr Anna? — Aus dem Deutschkurs.",
+      "options": [
+        "kennt",
+        "wisst",
+        "kennen",
+        "weißt"
+      ],
+      "answer": 0,
+      "why": "«Звідки ви знаєте Анну» — про знайомство з людиною, тому *kennen*; з *ihr* — *kennt*: *Woher kennt ihr Anna?* *wisst* — від *wissen*, яке не вживають з людиною."
+    },
+    {
+      "id": "kennen-wissen-10",
+      "type": "choice",
+      "q": "Er ___ alles über Fußball.",
+      "options": [
+        "weiß",
+        "kennt",
+        "weißt",
+        "kenne"
+      ],
+      "answer": 0,
+      "why": "*alles über…* — «усе про…», тобто знання, факти: *Er weiß alles über Fußball.* З *er* — *weiß* без закінчення, не *weißt*."
+    },
+    {
+      "id": "kennen-wissen-11",
+      "type": "choice",
+      "q": "___ du, wo mein Handy ist?",
+      "options": [
+        "Weißt",
+        "Weiß",
+        "Wisst",
+        "Kennst"
+      ],
+      "answer": 0,
+      "why": "Питаємо про факт (*wo mein Handy ist*), тому *wissen*, а з *du* — *weißt*: *Weißt du, wo mein Handy ist?* *Weiß* — для *ich / er*, *Wisst* — для *ihr*."
+    },
+    {
+      "id": "kennen-wissen-12",
+      "type": "fill",
+      "q": "Ich ___ nicht, wie das Wort auf Deutsch heißt.",
+      "answer": [
+        "weiß"
+      ],
+      "why": "Далі *wie…* — факт, тому *wissen*; з *ich* — *weiß*: *Ich weiß nicht, wie das Wort heißt.*",
+      "hint": "(kennen чи wissen?)"
+    },
+    {
+      "id": "kennen-wissen-13",
+      "type": "fill",
+      "q": "___ du Hamburg?",
+      "answer": [
+        "Kennst"
+      ],
+      "why": "Місто — знайомство з місцем, тому *kennen*; з *du* — *kennst*: *Kennst du Hamburg?*",
+      "hint": "(kennen чи wissen?)"
+    },
+    {
+      "id": "kennen-wissen-14",
+      "type": "fill",
+      "q": "Er ___ (wissen) immer alles besser.",
+      "answer": [
+        "weiß"
+      ],
+      "why": "*wissen* з *er* — *weiß*, як і з *ich*: без закінчення *-t*. *alles besser wissen* — «завжди знати все краще» (про всезнайку)."
+    },
+    {
+      "id": "kennen-wissen-15",
+      "type": "fill",
+      "q": "Ihr ___ (wissen) doch, wo die Schule ist.",
+      "answer": [
+        "wisst"
+      ],
+      "why": "*wissen* з *ihr* — *wisst*: у множині голосна *i* і *ss*, як в інфінітиві."
+    },
+    {
+      "id": "kennen-wissen-16",
+      "type": "fill",
+      "q": "Morgen lerne ich deine Eltern ___.",
+      "answer": [
+        "kennen"
+      ],
+      "why": "«Познайомитися» — *kennenlernen*; *lerne* стоїть на другому місці, а *kennen* — у кінці: *Morgen lerne ich deine Eltern kennen.*",
+      "hint": "(познайомлюся)"
+    },
+    {
+      "id": "kennen-wissen-17",
+      "type": "fill",
+      "q": "Wir ___ den Lehrer noch nicht.",
+      "answer": [
+        "kennen"
+      ],
+      "why": "Людина (*den Lehrer*) — *kennen*: *Wir kennen den Lehrer noch nicht.* *wissen* з людиною не вживають.",
+      "hint": "(kennen чи wissen?)"
+    },
+    {
+      "id": "kennen-wissen-18",
+      "type": "fill",
+      "q": "Weißt du, wann der Zug kommt? — Nein, das ___ ich auch nicht.",
+      "answer": [
+        "weiß"
+      ],
+      "why": "*das* — це відповідь на «коли приходить потяг», тобто факт: *Das weiß ich auch nicht.*",
+      "hint": "(kennen чи wissen?)"
+    },
+    {
+      "id": "kennen-wissen-19",
+      "type": "order",
+      "words": [
+        "Ich",
+        "weiß",
+        "nicht",
+        "wo",
+        "er",
+        "wohnt"
+      ],
+      "answer": [
+        "Ich weiß nicht, wo er wohnt",
+        "Wo er wohnt, weiß ich nicht"
+      ],
+      "why": "*wissen* + *wo…*. Після *wo* дієслово *wohnt* іде в кінець частини речення. Можна почати й з *Wo er wohnt*, тоді *weiß ich nicht*.",
+      "hint": "Я не знаю, де він живе."
+    },
+    {
+      "id": "kennen-wissen-20",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "meinen",
+        "Bruder"
+      ],
+      "answer": [
+        "Kennst du meinen Bruder"
+      ],
+      "why": "Людина — *kennen*; питання без питального слова починається з дієслова. *der Bruder* в Akkusativ — *meinen Bruder*.",
+      "hint": "Ти знаєш мого брата?"
+    },
+    {
+      "id": "kennen-wissen-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "weiß",
+        "ich",
+        "nicht"
+      ],
+      "answer": [
+        "Das weiß ich nicht",
+        "Ich weiß das nicht"
+      ],
+      "why": "Про факт — *wissen*. Дієслово на другому місці: з *Das* на початку підмет іде після нього.",
+      "hint": "Цього я не знаю."
+    },
+    {
+      "id": "kennen-wissen-22",
+      "type": "order",
+      "words": [
+        "Woher",
+        "kennst",
+        "du",
+        "Anna"
+      ],
+      "answer": [
+        "Woher kennst du Anna"
+      ],
+      "why": "Людина — *kennen*: питальне слово, дієслово, підмет, додаток.",
+      "hint": "Звідки ти знаєш Анну?"
+    }
+  ]
+}

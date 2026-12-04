@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "sein-haben-1",
+      "type": "choice",
+      "q": "Ich ___ Lehrerin.",
+      "options": [
+        "bin",
+        "ist",
+        "habe",
+        "bist"
+      ],
+      "answer": 0,
+      "why": "Хто я за професією — *sein*, а з *ich* його форма *bin*: *Ich bin Lehrerin.* *ist* — для *er / sie / es*, *bist* — для *du*. *habe* — «маю»: професію через *haben* не називають."
+    },
+    {
+      "id": "sein-haben-2",
+      "type": "choice",
+      "q": "___ du heute Zeit?",
+      "options": [
+        "Hast",
+        "Bist",
+        "Habt",
+        "Hat"
+      ],
+      "answer": 0,
+      "why": "«У тебе є час?» — це *haben* + *Zeit*, з *du* — *hast*: *Hast du heute Zeit?* *Bist du Zeit* не має сенсу; *habt* — для *ihr*, *hat* — для *er / sie / es*."
+    },
+    {
+      "id": "sein-haben-3",
+      "type": "choice",
+      "q": "Wir ___ aus der Ukraine.",
+      "options": [
+        "sind",
+        "seid",
+        "haben",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "Звідки ми — *sein*; з *wir* — *sind*: *Wir sind aus der Ukraine.* *seid* — лише з *ihr* («ви»), *ist* — однина. *haben aus* — «мати з» — тут не підходить."
+    },
+    {
+      "id": "sein-haben-4",
+      "type": "choice",
+      "q": "Mein Bruder ___ 18 Jahre alt.",
+      "options": [
+        "ist",
+        "hat",
+        "sind",
+        "habt"
+      ],
+      "answer": 0,
+      "why": "Вік німецькою — через *sein*: *Er ist 18 Jahre alt.* *hat* — калька з «має 18 років», так не кажуть. *Mein Bruder* = *er*, тому *ist*, а не *sind* чи *habt*."
+    },
+    {
+      "id": "sein-haben-5",
+      "type": "choice",
+      "q": "Ich ___ Hunger. Gibt es etwas zu essen?",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "«Я голодний» — *Ich habe Hunger*: *Hunger* — іменник, «маю голод». *Ich bin Hunger* означало б «я — голод». *hat* і *ist* — форми для *er / sie / es*."
+    },
+    {
+      "id": "sein-haben-6",
+      "type": "choice",
+      "q": "Ihr ___ sehr nett.",
+      "options": [
+        "seid",
+        "sind",
+        "habt",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "Який хтось — *sein* + прикметник; з *ihr* — *seid*: *Ihr seid sehr nett.* *sind* — для *wir* і *sie / Sie*. *habt nett* неграматично: прикметник іде після *sein*."
+    },
+    {
+      "id": "sein-haben-7",
+      "type": "choice",
+      "q": "Anna und Tom ___ einen Sohn.",
+      "options": [
+        "haben",
+        "sind",
+        "hat",
+        "habt"
+      ],
+      "answer": 0,
+      "why": "«У них є син» — *haben*; *Anna und Tom* = *sie* (вони), тому *haben*. *einen Sohn* — Akkusativ, він можливий після *haben*, а не після *sind*. *hat* — однина, *habt* — для *ihr*."
+    },
+    {
+      "id": "sein-haben-8",
+      "type": "choice",
+      "q": "Das ist mein Auto. Es ___ neu.",
+      "options": [
+        "ist",
+        "hat",
+        "sind",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "Яка річ — *sein* + прикметник. *Es* (das Auto) — третя особа однини: *Es ist neu.* *hat neu* неграматично, *sind* — множина, *bin* — лише з *ich*."
+    },
+    {
+      "id": "sein-haben-9",
+      "type": "choice",
+      "q": "Ich habe ___ Bruder und eine Schwester.",
+      "options": [
+        "einen",
+        "ein",
+        "einem",
+        "eine"
+      ],
+      "answer": 0,
+      "why": "Після *haben* іде Akkusativ. *Der Bruder* — чоловічий рід, тому *ein* → *einen*: *Ich habe einen Bruder.* *ein* — Nominativ; *einem* — Dativ; *eine* — жіночий рід (*eine Schwester*)."
+    },
+    {
+      "id": "sein-haben-10",
+      "type": "choice",
+      "q": "Das ist ___ Hund, das ist eine Katze.",
+      "options": [
+        "kein",
+        "nicht",
+        "keine",
+        "nein"
+      ],
+      "answer": 0,
+      "why": "Заперечуємо іменник, який був би з *ein* (*ein Hund*), — *kein*: *Das ist kein Hund.* *nicht ein* так не кажуть; *keine* — для жіночого роду й множини; *nein* — «ні» як відповідь."
+    },
+    {
+      "id": "sein-haben-11",
+      "type": "choice",
+      "q": "Ich bin heute ___ müde.",
+      "options": [
+        "nicht",
+        "kein",
+        "keine",
+        "nein"
+      ],
+      "answer": 0,
+      "why": "*müde* — прикметник, а прикметник заперечуємо *nicht*: *Ich bin nicht müde.* *kein / keine* — лише перед іменником; *nein* — «ні» як відповідь на питання."
+    },
+    {
+      "id": "sein-haben-12",
+      "type": "choice",
+      "q": "Hast du Geschwister? — Nein, ich habe ___ Geschwister.",
+      "options": [
+        "keine",
+        "nicht",
+        "kein",
+        "nein"
+      ],
+      "answer": 0,
+      "why": "*Geschwister* (брати й сестри) — множина, а іменник у множині заперечуємо *keine*: *Ich habe keine Geschwister.* *kein* — для *der / das* в однині; *nicht Geschwister* — ні: перед іменником без артикля стоїть *kein*."
+    },
+    {
+      "id": "sein-haben-13",
+      "type": "choice",
+      "q": "Wo ___ meine Schlüssel?",
+      "options": [
+        "sind",
+        "ist",
+        "haben",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "Де щось є — *sein*. *meine Schlüssel* — множина (в однині було б *mein Schlüssel*), тому *sind*: *Wo sind meine Schlüssel?* *ist* — однина; *haben / hat* — «мати»."
+    },
+    {
+      "id": "sein-haben-14",
+      "type": "fill",
+      "q": "Du ___ (sein) sehr nett.",
+      "answer": [
+        "bist"
+      ],
+      "why": "*sein* з *du* — *bist*: *Du bist sehr nett.* Форма неправильна, її треба запам'ятати: *ich bin, du bist, er ist*."
+    },
+    {
+      "id": "sein-haben-15",
+      "type": "fill",
+      "q": "Er ___ (haben) eine Schwester.",
+      "answer": [
+        "hat"
+      ],
+      "why": "*haben* з *er / sie / es* — *hat*, без *b*: *Er hat eine Schwester.* Не *habt* — це форма для *ihr*."
+    },
+    {
+      "id": "sein-haben-16",
+      "type": "fill",
+      "q": "Ihr ___ (haben) heute keine Zeit.",
+      "answer": [
+        "habt"
+      ],
+      "why": "*haben* з *ihr* — *habt*: *Ihr habt heute keine Zeit.* Порівняйте: *er hat*, *ihr habt*."
+    },
+    {
+      "id": "sein-haben-17",
+      "type": "fill",
+      "q": "Wir ___ (sein) zu Hause.",
+      "answer": [
+        "sind"
+      ],
+      "why": "Де ми — *sein*; з *wir* — *sind*: *Wir sind zu Hause.* Не *seid*: ця форма лише для *ihr*."
+    },
+    {
+      "id": "sein-haben-18",
+      "type": "fill",
+      "q": "___ (sein) ihr müde?",
+      "answer": [
+        "Seid"
+      ],
+      "why": "Питання без питального слова починається з дієслова. *sein* з *ihr* — *seid*: *Seid ihr müde?*"
+    },
+    {
+      "id": "sein-haben-19",
+      "type": "fill",
+      "q": "Ich ___ 30 Jahre alt.",
+      "answer": [
+        "bin"
+      ],
+      "why": "Вік німецькою — через *sein*: *Ich bin 30 Jahre alt.* «Маю 30 років» (*habe 30 Jahre*) — калька з інших мов, так не кажуть.",
+      "hint": "(sein чи haben?)"
+    },
+    {
+      "id": "sein-haben-20",
+      "type": "fill",
+      "q": "Sie ___ Angst vor Hunden.",
+      "answer": [
+        "hat"
+      ],
+      "why": "«Вона боїться» — *Angst haben*, буквально «мати страх». *Sie* тут — «вона», тому *hat*: *Sie hat Angst vor Hunden.* Так само *Hunger haben*, *Durst haben*.",
+      "hint": "(вона; sein чи haben?)"
+    },
+    {
+      "id": "sein-haben-21",
+      "type": "fill",
+      "q": "Hast du ein Fahrrad? — Nein, ich habe ___ Fahrrad.",
+      "answer": [
+        "kein"
+      ],
+      "why": "Іменник з *ein* заперечуємо *kein*. *das Fahrrad* — середній рід, у ньому Akkusativ не змінюється: *ein Fahrrad* → *kein Fahrrad*.",
+      "hint": "(заперечення)"
+    },
+    {
+      "id": "sein-haben-22",
+      "type": "fill",
+      "q": "Frau Klein, haben ___ morgen Zeit?",
+      "answer": [
+        "Sie"
+      ],
+      "strict": true,
+      "why": "До пані Кляйн звертаємося на «Ви» — *Sie* з великої літери: *Haben Sie morgen Zeit?* *sie* з малої — «вона» чи «вони», тут велика літера змінює сенс.",
+      "hint": "(ввічливе «Ви»)"
+    },
+    {
+      "id": "sein-haben-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "Studentin",
+        "aus",
+        "der",
+        "Ukraine"
+      ],
+      "answer": [
+        "Ich bin Studentin aus der Ukraine"
+      ],
+      "why": "Підмет + *sein* + професія без артикля + звідки: *Ich bin Studentin aus der Ukraine.*",
+      "hint": "Я студентка з України."
+    },
+    {
+      "id": "sein-haben-24",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "einen",
+        "Bruder"
+      ],
+      "answer": [
+        "Hast du einen Bruder"
+      ],
+      "why": "Питання без питального слова: дієслово на початку, далі підмет. *der Bruder* після *haben* — *einen Bruder*.",
+      "hint": "У тебе є брат?"
+    },
+    {
+      "id": "sein-haben-25",
+      "type": "order",
+      "words": [
+        "Heute",
+        "bin",
+        "ich",
+        "sehr",
+        "müde"
+      ],
+      "answer": [
+        "Heute bin ich sehr müde",
+        "Ich bin heute sehr müde"
+      ],
+      "why": "Дієслово стоїть на другому місці. Якщо речення починається з *Heute*, підмет іде після дієслова: *Heute bin ich sehr müde.* Можна почати й з підмета: *Ich bin heute sehr müde.*",
+      "hint": "Сьогодні я дуже втомлений."
+    },
+    {
+      "id": "sein-haben-26",
+      "type": "order",
+      "words": [
+        "Meine",
+        "Schwester",
+        "hat",
+        "zwei",
+        "Kinder"
+      ],
+      "answer": [
+        "Meine Schwester hat zwei Kinder",
+        "Zwei Kinder hat meine Schwester"
+      ],
+      "why": "«У сестри двоє дітей» — *haben*: *Meine Schwester hat zwei Kinder.* Дієслово на другому місці; з наголосом на кількості можна почати й з *Zwei Kinder*.",
+      "hint": "У моєї сестри двоє дітей."
+    }
+  ]
+}

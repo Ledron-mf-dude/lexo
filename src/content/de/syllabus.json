@@ -1,0 +1,461 @@
+{
+  "about": "German A1 grammar: the topic plan of stage 6 (docs/PLAN-guest-and-languages.md). A planning file for writers and scripts/check-content.ts; the app does not load it. batch 0 = exemplar, already written; 1-5 = writer batches. Titles are exact: «Title» cross-references must match a title or an alias here. Short «X чи Y» topics have levels [] and stay out of route.json.",
+  "categories": [
+    "Вимова й письмо",
+    "Іменники, артиклі, займенники",
+    "Відмінки",
+    "Дієслова",
+    "Минулий час",
+    "Модальні дієслова",
+    "Порядок слів",
+    "Запитання та відповіді",
+    "Прийменники",
+    "Прикметники та прислівники",
+    "Числа й час",
+    "Конструкції",
+    "Складні речення",
+    "Короткі теми"
+  ],
+  "topics": [
+    {
+      "slug": "alphabet-pronunciation",
+      "title": "Алфавіт і вимова: ä, ö, ü, ß, ei, ie, sch",
+      "category": "Вимова й письмо",
+      "levels": ["A1"],
+      "aliases": ["Вимова", "Алфавіт", "Das Alphabet", "Умлаути"],
+      "tags": ["Alphabet", "Aussprache", "Umlaut", "ä ö ü", "ß", "ei ie eu", "sch ch sp st", "наголос", "вимова", "літери"],
+      "scope": "Назви літер, умлаути, ß, сполучення ei / ie / eu / äu, sch / ch / sp / st / z / v / w, наголос на першому складі, довгі й короткі голосні в загальних рисах. Без транскрипції й рідкісних винятків.",
+      "batch": 1
+    },
+    {
+      "slug": "spelling-capitals",
+      "title": "Правопис: велика літера, Sie і ß чи ss",
+      "category": "Вимова й письмо",
+      "levels": ["A1"],
+      "aliases": ["Велика літера", "Großschreibung", "ß чи ss"],
+      "tags": ["Großschreibung", "Substantiv", "Sie", "du", "ß", "ss", "dass", "велика літера", "правопис"],
+      "scope": "Усі іменники з великої, ввічливе Sie / Ihnen / Ihr з великої, du з малої, назви мов і національностей-прикметники з малої (deutsch, але Deutsch як мова), ß після довгої голосної й дифтонга, ss після короткої (Straße, heißen, dass, muss). Без розділових знаків і складних правил.",
+      "batch": 2
+    },
+    {
+      "slug": "personal-pronouns",
+      "title": "Особові займенники: ich, du, Sie, er, sie, es",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Особові займенники", "Personalpronomen", "Du чи Sie"],
+      "tags": ["ich", "du", "er", "sie", "es", "wir", "ihr", "Sie", "Personalpronomen", "займенники", "ввічлива форма"],
+      "scope": "Займенники в Nominativ, три значення sie / Sie (вона, вони, Ви), du / ihr / Sie і коли кого вживати, er / sie / es для речей за родом артикля (der Tisch → er). Форми mich / mir — у «Займенники в Akkusativ і Dativ: mich, mir».",
+      "batch": 1
+    },
+    {
+      "slug": "sein-haben",
+      "title": "Sein і haben: бути й мати",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Sein", "Haben", "Дієслово sein", "Дієслово haben"],
+      "tags": ["sein", "haben", "bin", "bist", "ist", "sind", "seid", "habe", "hast", "hat", "habt", "бути", "мати", "вік", "професія"],
+      "scope": "Відмінювання в Präsens, sein + ім'я / професія / походження / прикметник, haben + Akkusativ, вік (Ich bin 20), Hunger / Durst / Zeit haben, коротко про nicht / kein з ними. Präteritum war / hatte — у «Präteritum: war і hatte»; допоміжні в Perfekt — у «Perfekt: минулий час у розмові».",
+      "batch": 0
+    },
+    {
+      "slug": "present-tense",
+      "title": "Präsens: теперішній час правильних дієслів",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Präsens", "Теперішній час", "Відмінювання дієслів"],
+      "tags": ["Präsens", "Konjugation", "-e -st -t -en", "arbeiten", "heißen", "wohnen", "теперішній час", "відмінювання", "закінчення дієслів"],
+      "scope": "Закінчення -e / -st / -t / -en / -t / -en, основи на -t / -d (arbeitest, findet), на -s / -ß / -z (du heißt), Präsens замість майбутнього з часовим словом (Morgen fahre ich…), одна форма для «роблю» і «я зараз роблю». Зміна голосної — у «Дієслова зі зміною голосної: fahren — fährt»; відокремлювані — у «Відокремлювані дієслова: aufstehen, einkaufen».",
+      "batch": 1
+    },
+    {
+      "slug": "stem-changing-verbs",
+      "title": "Дієслова зі зміною голосної: fahren — fährt",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Сильні дієслова в Präsens", "Vokalwechsel", "Зміна голосної"],
+      "tags": ["fahren", "schlafen", "essen", "sprechen", "nehmen", "sehen", "lesen", "geben", "wissen", "a → ä", "e → i", "e → ie", "сильні дієслова"],
+      "scope": "a → ä (fahren, schlafen, tragen, waschen), e → i (essen, sprechen, nehmen, geben, helfen), e → ie (sehen, lesen), лише в du та er / sie / es, nehmen — nimmst, wissen — weiß. Форми минулого часу — ні.",
+      "batch": 2
+    },
+    {
+      "slug": "separable-verbs",
+      "title": "Відокремлювані дієслова: aufstehen, einkaufen",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Trennbare Verben", "Відокремлювані префікси", "Дієслова з префіксом"],
+      "tags": ["trennbare Verben", "aufstehen", "einkaufen", "anrufen", "fernsehen", "mitkommen", "ankommen", "anfangen", "префікс", "відокремлюваний префікс"],
+      "scope": "Префікс у кінці речення в Präsens, у питанні й у наказі, разом в інфінітиві після модального дієслова, наголос на префіксі, невідокремлювані be- / ver- / er- для порівняння. Partizip II (eingekauft) — у «Partizip II: gemacht, gefahren, eingekauft».",
+      "batch": 0
+    },
+    {
+      "slug": "imperative",
+      "title": "Імператив: наказовий спосіб (Komm! Kommen Sie!)",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Imperativ", "Наказовий спосіб"],
+      "tags": ["Imperativ", "komm", "kommen Sie", "bitte", "sei", "nimm", "iss", "наказ", "прохання"],
+      "scope": "Форми для du / ihr / Sie, bitte, відокремлюваний префікс у кінці (Mach das Fenster zu!), sein (Sei! Seien Sie!), e → i у формі du (Nimm! Iss! Sprich!), без -st і без du. Непрямі прохання (Könnten Sie…) — ні.",
+      "batch": 3
+    },
+    {
+      "slug": "noun-gender",
+      "title": "Рід іменників: der, die, das",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Genus", "Der die das", "Рід іменників"],
+      "tags": ["der", "die", "das", "Genus", "maskulin", "feminin", "neutral", "-ung", "-chen", "рід", "чоловічий", "жіночий", "середній"],
+      "scope": "Три роди, рід не збігається з українським (das Mädchen, der Tisch), підказки (-ung / -heit / -keit / -e → die, -chen → das, люди за статтю, дні й місяці → der), складні слова беруть рід останньої частини, іменник вчимо з артиклем. Форми артикля у відмінках — у статтях про Nominativ, Akkusativ і Dativ.",
+      "batch": 1
+    },
+    {
+      "slug": "articles",
+      "title": "Артиклі: der, ein чи без артикля",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Артиклі", "Означений артикль", "Неозначений артикль", "Artikel"],
+      "tags": ["der", "die", "das", "ein", "eine", "kein", "Artikel", "артикль", "без артикля"],
+      "scope": "Означений (відоме, єдине), неозначений ein / eine (нове, одне з багатьох), без артикля (професія й національність після sein, мови, речовини без кількості, множина без артикля), ein у множині не буває. Форми в Akkusativ і Dativ — у статтях про відмінки; kein — у «Заперечення: nicht і kein».",
+      "batch": 2
+    },
+    {
+      "slug": "plural-nouns",
+      "title": "Множина іменників (Plural)",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Plural", "Множина"],
+      "tags": ["Plural", "die", "-e", "-er", "-en", "-n", "-s", "Umlaut", "множина"],
+      "scope": "Типи -e / ¨-e / -er / ¨-er / -(e)n / -s / без закінчення / лише умлаут, die для всіх родів, підказки (-ung → -ungen, -e → -en, -chen без зміни, слова з англійської → -s), іменник вчимо з множиною. Dativ Plural на -n — лише згадка.",
+      "batch": 3
+    },
+    {
+      "slug": "possessive-articles",
+      "title": "Присвійні слова: mein, dein, sein, ihr, unser",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Possessivartikel", "Присвійні займенники", "Присвійні артиклі"],
+      "tags": ["mein", "dein", "sein", "ihr", "unser", "euer", "Ihr", "meinen", "Possessivartikel", "присвійні", "чий"],
+      "scope": "Форми за особами, sein чи ihr (за власником, а не за річчю), ввічливе Ihr, закінчення як у ein / kein у Nominativ і Akkusativ (meine Schwester, meinen Bruder), euer → eure. Dativ (meinem) — кілька прикладів; самостійні meiner / meins — ні.",
+      "batch": 4
+    },
+    {
+      "slug": "nominative",
+      "title": "Nominativ: підмет і відмінки в німецькій",
+      "category": "Відмінки",
+      "levels": ["A1"],
+      "aliases": ["Nominativ", "Відмінки", "Називний відмінок"],
+      "tags": ["Nominativ", "Kasus", "wer", "was", "der", "ein", "відмінок", "підмет", "називний"],
+      "scope": "Що таке відмінок у німецькій (змінюється переважно артикль, а не іменник), Nominativ як підмет і після sein (Das ist ein Hund), питання wer? / was?, таблиця der / ein / kein у Nominativ, огляд, де потрібні Akkusativ і Dativ. Genitiv — не на A1.",
+      "batch": 1
+    },
+    {
+      "slug": "accusative",
+      "title": "Akkusativ: прямий додаток (den, einen)",
+      "category": "Відмінки",
+      "levels": ["A1"],
+      "aliases": ["Akkusativ", "Знахідний відмінок"],
+      "tags": ["Akkusativ", "den", "einen", "keinen", "meinen", "ihn", "wen", "was", "haben", "brauchen", "знахідний", "прямий додаток"],
+      "scope": "Змінюється лише чоловічий рід (der → den, ein → einen, kein → keinen, mein → meinen), wen? / was?, дієслова з Akkusativ (haben, sehen, kaufen, brauchen, möchten, es gibt), займенник ihn, підмет і додаток на різних місцях. Прийменники — у «Прийменники з Akkusativ: für, ohne, durch, gegen, um»; mich / dich — у «Займенники в Akkusativ і Dativ: mich, mir».",
+      "batch": 0
+    },
+    {
+      "slug": "dative",
+      "title": "Dativ: основи (dem, einem, mit dem Bus)",
+      "category": "Відмінки",
+      "levels": ["A1"],
+      "aliases": ["Dativ", "Давальний відмінок"],
+      "tags": ["Dativ", "dem", "der", "den", "einem", "einer", "wem", "helfen", "gefallen", "gehören", "danken", "давальний", "кому"],
+      "scope": "Форми артиклів (dem / der / dem, множина den + -n), wem?, кому дають (Ich gebe dem Kind…), дієслова helfen, danken, gefallen, gehören, schmecken, Dativ після mit / bei / zu на прикладах. Повна таблиця прийменників — у «Прийменники з Dativ: mit, bei, von, zu, aus, nach, seit».",
+      "batch": 2
+    },
+    {
+      "slug": "pronouns-accusative-dative",
+      "title": "Займенники в Akkusativ і Dativ: mich, mir",
+      "category": "Відмінки",
+      "levels": ["A1"],
+      "aliases": ["Особові займенники в Akkusativ", "Особові займенники в Dativ", "Mich чи mir"],
+      "tags": ["mich", "dich", "ihn", "uns", "euch", "mir", "dir", "ihm", "ihr", "ihnen", "Ihnen", "займенники", "мене", "мені"],
+      "scope": "mich / dich / ihn / sie / es / uns / euch / Sie і mir / dir / ihm / ihr / uns / euch / ihnen / Ihnen, сталі фрази (Wie geht es dir? Das gefällt mir. Ich liebe dich.), mich чи mir після дієслів A1 і прийменників (für mich, mit mir). Порядок двох займенників — ні.",
+      "batch": 5
+    },
+    {
+      "slug": "modal-verbs",
+      "title": "Модальні дієслова: können, müssen, wollen, dürfen, sollen",
+      "category": "Модальні дієслова",
+      "levels": ["A1"],
+      "aliases": ["Modalverben", "Können", "Müssen"],
+      "tags": ["können", "müssen", "wollen", "dürfen", "sollen", "kann", "muss", "will", "darf", "soll", "модальні", "могти", "мусити"],
+      "scope": "Форми (ich / er kann без -t, зміна голосної в однині), інфінітив у кінці, значення кожного, nicht müssen («не треба») ≠ nicht dürfen («не можна»), модальне без другого дієслова лише в сталих фразах (Ich kann Deutsch). Möchten і mögen — у «Möchten, mögen, gern: бажання й уподобання».",
+      "batch": 2
+    },
+    {
+      "slug": "moechten-moegen",
+      "title": "Möchten, mögen, gern: бажання й уподобання",
+      "category": "Модальні дієслова",
+      "levels": ["A1"],
+      "aliases": ["Möchten", "Mögen", "Gern", "Ich möchte"],
+      "tags": ["möchten", "mögen", "gern", "ich möchte", "ich mag", "nicht gern", "хочу", "люблю", "подобається"],
+      "scope": "Ich möchte + іменник / інфінітив (ввічливе бажання), mögen + іменник (Ich mag Kaffee), дієслово + gern (Ich schwimme gern), nicht gern, möchte чи will. Lieber / am liebsten — у «Порівняння: größer als, so groß wie, lieber».",
+      "batch": 4
+    },
+    {
+      "slug": "verb-second",
+      "title": "Порядок слів: дієслово на другому місці",
+      "category": "Порядок слів",
+      "levels": ["A1"],
+      "aliases": ["Verbzweitstellung", "Порядок слів у реченні", "Дієслово на другому місці"],
+      "tags": ["Wortstellung", "Verb", "Position 2", "Inversion", "порядок слів", "інверсія", "друге місце"],
+      "scope": "Відмінюване дієслово — друга позиція, на першій підмет, час, місце чи додаток (Heute gehe ich…), підмет тоді одразу після дієслова, und / aber / oder не займають місця, кілька слів можуть бути однією позицією (Am Montag um acht). Друга частина присудка — у «Рамкова конструкція: друге дієслово в кінці».",
+      "batch": 3
+    },
+    {
+      "slug": "sentence-bracket",
+      "title": "Рамкова конструкція: друге дієслово в кінці",
+      "category": "Порядок слів",
+      "levels": ["A1"],
+      "aliases": ["Satzklammer", "Рамка речення"],
+      "tags": ["Satzklammer", "Modalverb", "Infinitiv", "Perfekt", "Partizip", "trennbar", "рамка", "дієслово в кінці"],
+      "scope": "Дві частини присудка: модальне + інфінітив, haben / sein + Partizip II, дієслово + відокремлюваний префікс, möchten + інфінітив; що стоїть усередині рамки, nicht перед другою частиною, питання з рамкою. Підрядні речення (weil, dass) — не на A1.",
+      "batch": 5
+    },
+    {
+      "slug": "w-questions",
+      "title": "W-питання: wer, was, wo, wann, wie, woher",
+      "category": "Запитання та відповіді",
+      "levels": ["A1"],
+      "aliases": ["W-Fragen", "Питальні слова", "Питання з питальним словом"],
+      "tags": ["W-Fragen", "wer", "was", "wo", "wohin", "woher", "wann", "wie", "warum", "wie viel", "welcher", "питальні слова"],
+      "scope": "Питальне слово + дієслово + підмет, wer / wen / wem на прикладах, wo / wohin / woher, wie viel / wie viele, wie alt / wie lange / wie spät, warum, welcher (Nominativ і Akkusativ на прикладах). Was für ein — ні.",
+      "batch": 1
+    },
+    {
+      "slug": "yes-no-questions",
+      "title": "Загальні питання: дієслово на першому місці",
+      "category": "Запитання та відповіді",
+      "levels": ["A1"],
+      "aliases": ["Ja/Nein-Fragen", "Загальні питання", "Питання без питального слова"],
+      "tags": ["Ja/Nein-Frage", "Verb Position 1", "Kommst du", "Hast du", "питання", "загальне питання"],
+      "scope": "Відмінюване дієслово на початку, підмет одразу після нього, друга частина (префікс, інфінітив, Partizip) у кінці, питання до Sie, без допоміжного дієслова на зразок англійського do. Відповіді ja / nein / doch — у «Ja, nein, doch: як відповісти на питання».",
+      "batch": 2
+    },
+    {
+      "slug": "ja-nein-doch",
+      "title": "Ja, nein, doch: як відповісти на питання",
+      "category": "Запитання та відповіді",
+      "levels": ["A1"],
+      "aliases": ["Doch", "Відповідь doch"],
+      "tags": ["ja", "nein", "doch", "Antwort", "заперечне питання", "відповідь"],
+      "scope": "Ja / nein на ствердне питання, doch на заперечне питання чи твердження (Kommst du nicht? — Doch!), nein + nicht / kein у повній відповіді, різниця з українським «так» на заперечне питання. Doch як частка (Komm doch!) — ні.",
+      "batch": 3
+    },
+    {
+      "slug": "prepositions-accusative",
+      "title": "Прийменники з Akkusativ: für, ohne, durch, gegen, um",
+      "category": "Прийменники",
+      "levels": ["A1"],
+      "aliases": ["Präpositionen mit Akkusativ", "Für ohne durch gegen um"],
+      "tags": ["für", "ohne", "durch", "gegen", "um", "Akkusativ", "Präposition", "прийменники"],
+      "scope": "П'ять прийменників і їхні значення на A1 (für dich, ohne Zucker, durch den Park, gegen acht Uhr, um den Tisch), форми артиклів і займенників після них, ohne без артикля. Bis, entlang — ні.",
+      "batch": 4
+    },
+    {
+      "slug": "prepositions-dative",
+      "title": "Прийменники з Dativ: mit, bei, von, zu, aus, nach, seit",
+      "category": "Прийменники",
+      "levels": ["A1"],
+      "aliases": ["Präpositionen mit Dativ", "Mit bei von zu aus nach seit"],
+      "tags": ["mit", "bei", "von", "zu", "aus", "nach", "seit", "zum", "zur", "beim", "vom", "Dativ", "прийменники"],
+      "scope": "Значення на A1, злиття zum / zur / beim / vom, mit dem Bus, aus der Ukraine, seit + Präsens (Ich wohne seit zwei Jahren hier). Куди: nach / in / zu — у «Nach, in чи zu: куди?»; вдома / додому — у «Zu Hause чи nach Hause». Gegenüber, außer — ні.",
+      "batch": 3
+    },
+    {
+      "slug": "two-way-prepositions",
+      "title": "Wechselpräpositionen: wo? чи wohin?",
+      "category": "Прийменники",
+      "levels": ["A1"],
+      "aliases": ["Wechselpräpositionen", "Прийменники місця", "Wo чи wohin"],
+      "tags": ["in", "an", "auf", "unter", "über", "vor", "hinter", "neben", "zwischen", "im", "ins", "am", "wo", "wohin", "прийменники місця"],
+      "scope": "Дев'ять прийменників, wo? + Dativ і wohin? + Akkusativ на простих парах (im Kino / ins Kino, auf dem Tisch / auf den Tisch), злиття im / ins / am / ans. Пари stellen / stehen, legen / liegen — лише згадка, це A2.",
+      "batch": 5
+    },
+    {
+      "slug": "prepositions-time",
+      "title": "Прийменники часу: um, am, im",
+      "category": "Прийменники",
+      "levels": ["A1"],
+      "aliases": ["Temporale Präpositionen", "Um am im", "Von bis"],
+      "tags": ["um", "am", "im", "von bis", "ab", "vor", "nach", "Uhrzeit", "Wochentag", "Monat", "коли", "час"],
+      "scope": "Um + година, am + день / частина дня (am Montag, am Abend, але in der Nacht), im + місяць / пора року, рік без прийменника, von … bis, ab, vor / nach + Dativ на прикладах (nach dem Essen). Seit — у «Прийменники з Dativ: mit, bei, von, zu, aus, nach, seit».",
+      "batch": 1
+    },
+    {
+      "slug": "adjectives-after-sein",
+      "title": "Прикметник після sein: Das Haus ist groß",
+      "category": "Прикметники та прислівники",
+      "levels": ["A1"],
+      "aliases": ["Предикативний прикметник", "Прикметник без закінчення"],
+      "tags": ["Adjektiv", "groß", "klein", "teuer", "sehr", "zu", "finden", "прикметник", "прислівник"],
+      "scope": "Прикметник після sein / finden без закінчення (Das ist teuer. Ich finde das gut.), той самий прикметник як прислівник (Er fährt schnell), sehr / zu / ziemlich / nicht so, протилежності. Закінчення перед іменником (ein großes Haus) — лише згадка, це A2.",
+      "batch": 5
+    },
+    {
+      "slug": "comparison",
+      "title": "Порівняння: größer als, so groß wie, lieber",
+      "category": "Прикметники та прислівники",
+      "levels": ["A1"],
+      "aliases": ["Komparation", "Ступені порівняння", "Als чи wie"],
+      "tags": ["als", "wie", "so wie", "größer", "älter", "besser", "mehr", "lieber", "am liebsten", "порівняння"],
+      "scope": "-er + als, so … wie, умлаут в односкладових (alt — älter, groß — größer), gut — besser, viel — mehr, gern — lieber — am liebsten, am …-sten після дієслова. Закінчення перед іменником — ні.",
+      "batch": 3
+    },
+    {
+      "slug": "numbers",
+      "title": "Числа: від нуля до мільйона, ціни й телефон",
+      "category": "Числа й час",
+      "levels": ["A1"],
+      "aliases": ["Zahlen", "Числівники", "Кількісні числа"],
+      "tags": ["Zahlen", "eins", "zwanzig", "einundzwanzig", "hundert", "tausend", "Euro", "Preis", "числа", "ціни"],
+      "scope": "0–20, десятки, одиниці перед десятками (einundzwanzig), hundert / tausend / eine Million, eins чи ein, ціни (3,50 € — drei Euro fünfzig), роки (neunzehnhundertneunzig, zweitausendfünfundzwanzig), номери телефону. Порядкові — у «Порядкові числа й дати: am ersten Mai».",
+      "batch": 4
+    },
+    {
+      "slug": "clock-time",
+      "title": "Котра година: Wie spät ist es?",
+      "category": "Числа й час",
+      "levels": ["A1"],
+      "aliases": ["Uhrzeit", "Година", "Wie spät ist es"],
+      "tags": ["Uhrzeit", "Uhr", "halb", "Viertel", "nach", "vor", "um", "wie spät", "година", "час"],
+      "scope": "Офіційний час (14:30 — vierzehn Uhr dreißig) і розмовний (Viertel nach, Viertel vor, halb drei = 2:30, fünf vor halb), um + час, Uhr чи Stunde. Головна пастка — halb рахується до наступної години.",
+      "batch": 2
+    },
+    {
+      "slug": "dates-ordinals",
+      "title": "Порядкові числа й дати: am ersten Mai",
+      "category": "Числа й час",
+      "levels": ["A1"],
+      "aliases": ["Ordinalzahlen", "Дати", "Datum"],
+      "tags": ["Ordinalzahlen", "der erste", "der dritte", "Datum", "Geburtstag", "am ersten", "дата", "порядкові числа"],
+      "scope": "-te до 19, -ste від 20, винятки erste / dritte / siebte, крапка після числа (der 3. Mai), der … і am …-ten (Heute ist der dritte Mai. Ich komme am dritten Mai.), дата народження. Інші відмінки — лише в цих формулах.",
+      "batch": 5
+    },
+    {
+      "slug": "negation",
+      "title": "Заперечення: nicht і kein",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Negation", "Nicht чи kein", "Заперечення nicht"],
+      "tags": ["nicht", "kein", "keine", "keinen", "sondern", "nie", "nichts", "заперечення", "не", "немає"],
+      "scope": "Kein замість ein / без артикля (keinen Hund, kein Geld), nicht для решти, місце nicht (у кінці, перед прикметником, прийменником і другою частиною дієслова), nicht … sondern, nie / nichts / niemand як слова. Подвійного заперечення, як в українській, немає.",
+      "batch": 4
+    },
+    {
+      "slug": "es-gibt",
+      "title": "Es gibt: є, існує",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Gibt es"],
+      "tags": ["es gibt", "gibt es", "es gibt kein", "Akkusativ", "є", "існує"],
+      "scope": "Es gibt + Akkusativ (einen Park), однаково для однини й множини, Gibt es…?, es gibt kein…, es gibt чи ist / sind / liegt (що є загалом і де саме знаходиться). Es gab — лише згадка.",
+      "batch": 3
+    },
+    {
+      "slug": "man",
+      "title": "Man: безособові речення (man sagt, man kann)",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Неозначено-особовий займенник", "Man kann"],
+      "tags": ["man", "man kann", "man darf", "man muss", "man sagt", "безособові речення", "люди"],
+      "scope": "Man + дієслово у формі er (man spricht), man kann / darf / muss, переклад українськими безособовими формами (кажуть, тут можна), man ≠ der Mann (одне n). Einen / einem — ні.",
+      "batch": 4
+    },
+    {
+      "slug": "es-impersonal",
+      "title": "Безособове es: Es regnet, Wie geht es?",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Безособові речення", "Es regnet"],
+      "tags": ["es", "es regnet", "es ist kalt", "wie geht es", "es ist acht Uhr", "погода", "безособові речення"],
+      "scope": "Погода (es regnet, es schneit, es ist kalt), час (es ist acht Uhr), Wie geht es dir?, es як обов'язковий підмет, якого в українській немає, es стоїть і після дієслова (Heute regnet es). Mir ist kalt — лише згадка. Es gibt — у «Es gibt: є, існує».",
+      "batch": 5
+    },
+    {
+      "slug": "conjunctions",
+      "title": "Сполучники: und, aber, oder, denn, sondern",
+      "category": "Складні речення",
+      "levels": ["A1"],
+      "aliases": ["Konjunktionen", "Сполучники сурядності"],
+      "tags": ["und", "aber", "oder", "denn", "sondern", "Konjunktion", "Position 0", "кома", "сполучники", "бо"],
+      "scope": "Сполучники на «нульовій» позиції (порядок слів після них не змінюється), denn — «бо», sondern після заперечення, aber чи sondern, кома перед aber / denn / sondern. Weil / dass із дієсловом у кінці — лише згадка, це A2.",
+      "batch": 4
+    },
+    {
+      "slug": "perfekt",
+      "title": "Perfekt: минулий час у розмові",
+      "category": "Минулий час",
+      "levels": ["A1"],
+      "aliases": ["Perfekt", "Минулий час", "Haben чи sein у Perfekt"],
+      "tags": ["Perfekt", "haben", "sein", "Partizip II", "ich habe gemacht", "ich bin gefahren", "минулий час"],
+      "scope": "Haben / sein + Partizip II у кінці, коли sein (рух з місця на місце, зміна стану, sein, bleiben, passieren), Perfekt як головний розмовний минулий час, порядок слів і питання. Утворення Partizip II — у «Partizip II: gemacht, gefahren, eingekauft»; war / hatte — у «Präteritum: war і hatte».",
+      "batch": 4
+    },
+    {
+      "slug": "partizip-ii",
+      "title": "Partizip II: gemacht, gefahren, eingekauft",
+      "category": "Минулий час",
+      "levels": ["A1"],
+      "aliases": ["Partizip II", "Partizip Perfekt", "Дієприкметник минулого часу"],
+      "tags": ["Partizip II", "ge-t", "ge-en", "gemacht", "gefahren", "gegessen", "eingekauft", "studiert", "besucht", "форми дієслів"],
+      "scope": "Ge-…-t у правильних (gemacht, gearbeitet), ge-…-en у частих неправильних A1 (gegessen, getrunken, gefahren, gesehen, geschrieben, gegangen), без ge- (-ieren, be- / ver- / er-), ge- усередині відокремлюваних (eingekauft, angerufen). Лише дієслова словника A1.",
+      "batch": 5
+    },
+    {
+      "slug": "praeteritum-sein-haben",
+      "title": "Präteritum: war і hatte",
+      "category": "Минулий час",
+      "levels": ["A1"],
+      "aliases": ["Präteritum", "War і hatte", "War"],
+      "tags": ["Präteritum", "war", "warst", "waren", "hatte", "hattest", "hatten", "минулий час", "був", "мав"],
+      "scope": "War / hatte за особами (ich war, er war — без -t), у розмові sein і haben здебільшого в Präteritum, а не в Perfekt (Ich war krank), Wo warst du?, es gab. Präteritum модальних (konnte, musste) — лише згадка, це A2.",
+      "batch": 5
+    },
+    {
+      "slug": "kennen-wissen",
+      "title": "Kennen чи wissen",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Kennen vs wissen", "Wissen чи kennen"],
+      "tags": ["kennen", "wissen", "weiß", "kenne", "знати", "бути знайомим"],
+      "scope": "Kennen + людина / місце / річ (знайомство), wissen + факт (що, де, коли, ob, dass), форми ich / er weiß, Das weiß ich nicht чи Den kenne ich nicht, kennenlernen. Können «вміти» — лише згадка.",
+      "batch": 0
+    },
+    {
+      "slug": "in-nach-zu",
+      "title": "Nach, in чи zu: куди?",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Nach чи in", "Nach чи zu", "Куди"],
+      "tags": ["nach", "in", "zu", "nach Berlin", "in die Schweiz", "zum Arzt", "ins Kino", "куди", "напрямок"],
+      "scope": "Nach + місто / країна без артикля, in + країна з артиклем (in die Türkei) і всередину будівлі (ins Kino), zu + людина / установа / подія (zu Anna, zum Arzt), wo? як контраст (in Berlin, beim Arzt). Nach Hause — у «Zu Hause чи nach Hause».",
+      "batch": 1
+    },
+    {
+      "slug": "viel-viele",
+      "title": "Viel чи viele",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Viel vs viele", "Wenig чи wenige"],
+      "tags": ["viel", "viele", "wenig", "wenige", "viel Zeit", "viele Leute", "багато", "мало"],
+      "scope": "Viel + незлічуване в однині (viel Zeit, viel Wasser), viele + множина (viele Freunde), viel після дієслова (Er arbeitet viel), wenig / wenige так само, sehr чи viel. Інші закінчення — ні.",
+      "batch": 2
+    },
+    {
+      "slug": "zu-hause-nach-hause",
+      "title": "Zu Hause чи nach Hause",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Nach Hause чи zu Hause", "Вдома чи додому"],
+      "tags": ["zu Hause", "nach Hause", "von zu Hause", "das Haus", "вдома", "додому"],
+      "scope": "Zu Hause — де? (вдома), nach Hause — куди? (додому), von zu Hause — звідки, Hause з -e лише в цих виразах, das Haus як будівля (im Haus, ins Haus).",
+      "batch": 3
+    }
+  ]
+}
