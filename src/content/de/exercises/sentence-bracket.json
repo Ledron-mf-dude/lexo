@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "sentence-bracket-1",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich kann heute nicht kommen.",
+        "Ich kann kommen heute nicht.",
+        "Ich kann heute kommen nicht."
+      ],
+      "answer": 0,
+      "why": "Модальне *kann* — на другому місці, інфінітив *kommen* — у самому кінці, а *nicht* — перед ним. В інших варіантах інфінітив або *nicht* стоять не на своєму місці."
+    },
+    {
+      "id": "sentence-bracket-2",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Wir haben gestern Pizza gegessen.",
+        "Wir haben gegessen gestern Pizza.",
+        "Wir haben gestern gegessen Pizza."
+      ],
+      "answer": 0,
+      "why": "У Perfekt *haben* стоїть на другому місці, а Partizip II *gegessen* — останнім; час і додаток — усередині рамки. Українське «ми їли піцу» тягне поставити дієслово раніше, але німецька рамка цього не дозволяє."
+    },
+    {
+      "id": "sentence-bracket-3",
+      "type": "choice",
+      "q": "Ich stehe jeden Tag um sechs Uhr ___.",
+      "options": [
+        "auf",
+        "aufstehen",
+        "aufgestanden"
+      ],
+      "answer": 0,
+      "why": "Одне відокремлюване дієслово: основа *stehe* на другому місці, у кінці — лише префікс *auf*. Інфінітив *aufstehen* потрібен після модального дієслова, *aufgestanden* — у Perfekt."
+    },
+    {
+      "id": "sentence-bracket-4",
+      "type": "choice",
+      "q": "Er muss morgen früh ___.",
+      "options": [
+        "aufstehen",
+        "steht auf",
+        "aufsteht",
+        "aufgestanden"
+      ],
+      "answer": 0,
+      "why": "Після модального *muss* — інфінітив у кінці, і відокремлюване дієслово тут пишеться разом: *aufstehen*. *steht auf* і *aufsteht* — відмінені форми, а друга частина рамки не відмінюється; *aufgestanden* — Partizip II."
+    },
+    {
+      "id": "sentence-bracket-5",
+      "type": "choice",
+      "q": "Möchtest du einen Tee ___?",
+      "options": [
+        "trinken",
+        "trinkst",
+        "getrunken"
+      ],
+      "answer": 0,
+      "why": "*möchten* поводиться як модальне дієслово: відмінюється воно, а *trinken* стоїть у кінці в інфінітиві. *trinkst* — відмінена форма, *getrunken* — Partizip II для Perfekt."
+    },
+    {
+      "id": "sentence-bracket-6",
+      "type": "choice",
+      "q": "Оберіть правильне питання.",
+      "options": [
+        "Kannst du mir morgen helfen?",
+        "Kannst du helfen mir morgen?",
+        "Kannst du mir morgen hilfst?"
+      ],
+      "answer": 0,
+      "why": "У питанні модальне *kannst* — на першому місці, інфінітив *helfen* — у кінці, а *mir* і *morgen* — усередині рамки. *hilfst* — відмінена форма, а після модального дієслова потрібен інфінітив."
+    },
+    {
+      "id": "sentence-bracket-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich habe das Buch nicht gelesen.",
+        "Ich habe nicht gelesen das Buch.",
+        "Ich habe das Buch gelesen nicht."
+      ],
+      "answer": 0,
+      "why": "*nicht* стоїть перед другою частиною рамки, а Partizip II *gelesen* — останнім: *Ich habe das Buch nicht gelesen.* Після Partizip II у кінці нічого не ставимо."
+    },
+    {
+      "id": "sentence-bracket-8",
+      "type": "choice",
+      "q": "Wann bist du gestern nach Hause ___?",
+      "options": [
+        "gekommen",
+        "kommen",
+        "kommst"
+      ],
+      "answer": 0,
+      "why": "*bist* — перша частина Perfekt, тож у кінці потрібен Partizip II: *gekommen*. Інфінітив *kommen* ставимо після модального дієслова, *kommst* — відмінена форма."
+    },
+    {
+      "id": "sentence-bracket-9",
+      "type": "choice",
+      "q": "Ich rufe dich heute Abend ___.",
+      "options": [
+        "an",
+        "anrufen",
+        "angerufen"
+      ],
+      "answer": 0,
+      "why": "*anrufen* без модального дієслова: *rufe* на другому місці, у кінці лише префікс *an*. *anrufen* — після модального (*Ich muss dich anrufen*), *angerufen* — у Perfekt."
+    },
+    {
+      "id": "sentence-bracket-10",
+      "type": "choice",
+      "q": "Wir wollen am Samstag ins Kino ___.",
+      "options": [
+        "gehen",
+        "gehst",
+        "gegangen"
+      ],
+      "answer": 0,
+      "why": "Після модального *wollen* — інфінітив у кінці: *gehen*. *gehst* — форма для *du*, *gegangen* — Partizip II."
+    },
+    {
+      "id": "sentence-bracket-11",
+      "type": "choice",
+      "q": "Lea hat gestern lange ___.",
+      "options": [
+        "gearbeitet",
+        "arbeiten",
+        "arbeitet"
+      ],
+      "answer": 0,
+      "why": "*hat* + Partizip II — Perfekt: *Lea hat lange gearbeitet.* Інфінітив *arbeiten* у кінці буває після модального дієслова, *arbeitet* — відмінена форма."
+    },
+    {
+      "id": "sentence-bracket-12",
+      "type": "choice",
+      "q": "Was hast du am Wochenende ___?",
+      "options": [
+        "gemacht",
+        "machen",
+        "machst"
+      ],
+      "answer": 0,
+      "why": "*hast* — перша частина Perfekt, тож у кінці — Partizip II *gemacht*. *machen* і *machst* тут не утворюють жодного часу."
+    },
+    {
+      "id": "sentence-bracket-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Anna ist mit dem Zug nach Köln gefahren.",
+        "Anna ist gefahren mit dem Zug nach Köln.",
+        "Anna ist mit dem Zug nach Köln fahren."
+      ],
+      "answer": 0,
+      "why": "Partizip II *gefahren* закриває рамку й стоїть після всього іншого — і транспорту, і місця. Після *gefahren* не може йти *mit dem Zug nach Köln*, а інфінітив *fahren* після *ist* не утворює Perfekt."
+    },
+    {
+      "id": "sentence-bracket-14",
+      "type": "fill",
+      "q": "Ich muss heute lange ___.",
+      "answer": [
+        "arbeiten"
+      ],
+      "why": "Після модального *muss* дієслово стоїть у кінці в інфінітиві й не відмінюється: *arbeiten*.",
+      "hint": "(arbeiten)"
+    },
+    {
+      "id": "sentence-bracket-15",
+      "type": "fill",
+      "q": "Max kauft heute im Supermarkt ___.",
+      "answer": [
+        "ein"
+      ],
+      "why": "*einkaufen* без модального дієслова: *kauft* на другому місці, префікс *ein* — у самому кінці, після місця.",
+      "hint": "(einkaufen)"
+    },
+    {
+      "id": "sentence-bracket-16",
+      "type": "fill",
+      "q": "Kannst du bitte das Fenster ___?",
+      "answer": [
+        "aufmachen"
+      ],
+      "why": "Після модального *kannst* відокремлюване дієслово стоїть у кінці цілим інфінітивом: *aufmachen*.",
+      "hint": "(aufmachen)"
+    },
+    {
+      "id": "sentence-bracket-17",
+      "type": "fill",
+      "q": "Ich möchte heute Abend eine Pizza ___.",
+      "answer": [
+        "essen"
+      ],
+      "why": "*möchte* + інфінітив у кінці: *essen*. Відмінюється лише *möchte*.",
+      "hint": "(essen)"
+    },
+    {
+      "id": "sentence-bracket-18",
+      "type": "fill",
+      "q": "Der Zug kommt um acht Uhr ___.",
+      "answer": [
+        "an"
+      ],
+      "why": "*ankommen*: основа *kommt* на другому місці, префікс *an* — у кінці речення, після часу.",
+      "hint": "(ankommen)"
+    },
+    {
+      "id": "sentence-bracket-19",
+      "type": "fill",
+      "q": "Hier dürfen wir nicht ___.",
+      "answer": [
+        "rauchen"
+      ],
+      "why": "Після модального *dürfen* — інфінітив у кінці, а *nicht* стоїть перед ним: *nicht rauchen*.",
+      "hint": "(rauchen — курити)"
+    },
+    {
+      "id": "sentence-bracket-20",
+      "type": "fill",
+      "q": "Wir haben gestern einen Film ___.",
+      "answer": [
+        "gesehen"
+      ],
+      "why": "*haben* на другому місці — це Perfekt, тому в кінці Partizip II: *sehen* → *gesehen*.",
+      "hint": "(sehen)"
+    },
+    {
+      "id": "sentence-bracket-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "kann",
+        "heute",
+        "nicht",
+        "kommen"
+      ],
+      "answer": [
+        "Ich kann heute nicht kommen",
+        "Heute kann ich nicht kommen"
+      ],
+      "why": "*kann* — на другому місці, *kommen* — у кінці, *nicht* — перед ним. На першому місці — підмет або час.",
+      "hint": "Сьогодні я не можу прийти."
+    },
+    {
+      "id": "sentence-bracket-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "gestern",
+        "Pizza",
+        "gegessen"
+      ],
+      "answer": [
+        "Wir haben gestern Pizza gegessen",
+        "Gestern haben wir Pizza gegessen",
+        "Pizza haben wir gestern gegessen"
+      ],
+      "why": "*haben* — на другому місці, *gegessen* — у кінці. На першому місці може бути підмет, час або додаток; рамка від цього не змінюється.",
+      "hint": "Учора ми їли піцу."
+    },
+    {
+      "id": "sentence-bracket-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "stehe",
+        "um",
+        "sieben",
+        "Uhr",
+        "auf"
+      ],
+      "answer": [
+        "Ich stehe um sieben Uhr auf",
+        "Um sieben Uhr stehe ich auf"
+      ],
+      "why": "*stehe* — на другому місці, префікс *auf* — у самому кінці, після часу.",
+      "hint": "Я встаю о сьомій."
+    },
+    {
+      "id": "sentence-bracket-24",
+      "type": "order",
+      "words": [
+        "Möchtest",
+        "du",
+        "einen",
+        "Kaffee",
+        "trinken"
+      ],
+      "answer": [
+        "Möchtest du einen Kaffee trinken"
+      ],
+      "why": "Питання без питального слова: *möchtest* першим, *trinken* — останнім, додаток — усередині рамки.",
+      "hint": "Хочеш випити кави?"
+    },
+    {
+      "id": "sentence-bracket-25",
+      "type": "order",
+      "words": [
+        "Wann",
+        "bist",
+        "du",
+        "nach",
+        "Hause",
+        "gekommen"
+      ],
+      "answer": [
+        "Wann bist du nach Hause gekommen"
+      ],
+      "why": "Питальне слово першим, *bist* — другим, Partizip II *gekommen* — у кінці, а *nach Hause* — усередині рамки.",
+      "hint": "Коли ти прийшов додому?"
+    }
+  ]
+}

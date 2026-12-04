@@ -1,0 +1,298 @@
+{
+  "questions": [
+    {
+      "id": "es-impersonal-1",
+      "type": "choice",
+      "q": "Heute ___ es.",
+      "options": [
+        "regnet",
+        "regnen",
+        "regne"
+      ],
+      "answer": 0,
+      "why": "*es* — третя особа однини, тому *regnet*, як після *er*: *Heute regnet es.* *regnen* — інфінітив або форма для *wir* / *sie*, *regne* — для *ich*."
+    },
+    {
+      "id": "es-impersonal-2",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Heute ist es kalt.",
+        "Heute ist kalt.",
+        "Heute es ist kalt."
+      ],
+      "answer": 0,
+      "why": "Німецькому реченню потрібен підмет, тому *es* стоїть і тоді, коли на першому місці *heute*, — одразу після дієслова. Без *es* речення неповне, а *es* перед *ist* порушує правило другого місця."
+    },
+    {
+      "id": "es-impersonal-3",
+      "type": "choice",
+      "q": "Wie spät ist ___? — Acht Uhr.",
+      "options": [
+        "es",
+        "er",
+        "man"
+      ],
+      "answer": 0,
+      "why": "Стале питання про час: *Wie spät ist es?* Підмет тут формальний *es*. *er* означало б «він», а *man* не вживають із *ist spät*."
+    },
+    {
+      "id": "es-impersonal-4",
+      "type": "choice",
+      "q": "Hallo Lea! Wie ___ es dir?",
+      "options": [
+        "geht",
+        "ist",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "«Як справи?» — *Wie geht es dir?* із дієсловом *gehen*. *Wie ist es dir* і *Wie hat es dir* так не кажуть."
+    },
+    {
+      "id": "es-impersonal-5",
+      "type": "choice",
+      "q": "Im Winter ___ es in Kyjiw oft.",
+      "options": [
+        "schneit",
+        "schneien",
+        "ist schneit"
+      ],
+      "answer": 0,
+      "why": "*es* — третя особа однини: *es schneit*. *schneien* — інфінітив, а *ist schneit* поєднує два дієслова, які разом не вживають."
+    },
+    {
+      "id": "es-impersonal-6",
+      "type": "choice",
+      "q": "Morgen ist ___ sonnig.",
+      "options": [
+        "es",
+        "man",
+        "er"
+      ],
+      "answer": 0,
+      "why": "Погода — підмет *es*: *Morgen ist es sonnig* (завтра буде сонячно). *er* — «він», а *man* — «людина взагалі», із погодою не вживається."
+    },
+    {
+      "id": "es-impersonal-7",
+      "type": "choice",
+      "q": "Regnet ___ in Hamburg?",
+      "options": [
+        "es",
+        "man",
+        "er"
+      ],
+      "answer": 0,
+      "why": "У питанні *es* стоїть одразу після дієслова: *Regnet es?* Інші займенники з *regnen* не вживаються."
+    },
+    {
+      "id": "es-impersonal-8",
+      "type": "choice",
+      "q": "Wie geht es Ihnen? — ___",
+      "options": [
+        "Danke, gut.",
+        "Ich bin gut, danke.",
+        "Es ist gut, danke."
+      ],
+      "answer": 0,
+      "why": "На *Wie geht es Ihnen?* відповідають *Danke, gut* або *Mir geht es gut*. *Ich bin gut* означає «я вправний / хороший», а *Es ist gut* — «це добре, годиться»; про самопочуття так не кажуть."
+    },
+    {
+      "id": "es-impersonal-9",
+      "type": "choice",
+      "q": "Як сказати «Мені холодно»?",
+      "options": [
+        "Mir ist kalt.",
+        "Ich bin kalt.",
+        "Mich ist kalt."
+      ],
+      "answer": 0,
+      "why": "Про відчуття людина стоїть у Dativ: *Mir ist kalt.* *Ich bin kalt* означає «я холодна людина», *mich* — Akkusativ, тут неможливий. А *Es ist kalt* — «холодно» про погоду чи кімнату."
+    },
+    {
+      "id": "es-impersonal-10",
+      "type": "choice",
+      "q": "Jetzt ___ es zehn Uhr.",
+      "options": [
+        "ist",
+        "sind",
+        "gibt"
+      ],
+      "answer": 0,
+      "why": "Час — *es ist*: *Jetzt ist es zehn Uhr.* Підмет *es* однини, тому не *sind*; *es gibt* означає «є, існує», а не «котра година»."
+    },
+    {
+      "id": "es-impersonal-11",
+      "type": "choice",
+      "q": "Es ___ heute sehr windig.",
+      "options": [
+        "ist",
+        "gibt",
+        "macht"
+      ],
+      "answer": 0,
+      "why": "Погода-прикметник іде з *es ist*: *Es ist windig* (вітряно). *Es gibt* потребує іменника, а *es macht windig* так не кажуть."
+    },
+    {
+      "id": "es-impersonal-12",
+      "type": "choice",
+      "q": "Wie ist das Wetter? — ___ regnet.",
+      "options": [
+        "Es",
+        "Er",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "Дощ іде «сам», підмет — формальне *es*: *Es regnet.* *Er* означав би конкретного «його», а *Das regnet* німецькою не кажуть."
+    },
+    {
+      "id": "es-impersonal-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Am Abend ist es dunkel.",
+        "Am Abend ist dunkel.",
+        "Am Abend es ist dunkel."
+      ],
+      "answer": 0,
+      "why": "*Am Abend* на першому місці, дієслово *ist* — на другому, а *es* одразу після нього. Пропустити *es* не можна, ставити перед дієсловом теж."
+    },
+    {
+      "id": "es-impersonal-14",
+      "type": "fill",
+      "q": "Heute regnet ___.",
+      "answer": [
+        "es"
+      ],
+      "why": "Підмет *es* стоїть одразу після дієслова, коли на першому місці *heute*: *Heute regnet es.*"
+    },
+    {
+      "id": "es-impersonal-15",
+      "type": "fill",
+      "q": "Wie ___ es dir?",
+      "answer": [
+        "geht"
+      ],
+      "why": "*Wie geht es dir?* — «як справи?»; *es* — третя особа однини, тому *geht*.",
+      "hint": "(gehen)"
+    },
+    {
+      "id": "es-impersonal-16",
+      "type": "fill",
+      "q": "Im Sommer ist ___ in Spanien sehr heiß.",
+      "answer": [
+        "es"
+      ],
+      "why": "Погода: *es ist heiß*. На першому місці *im Sommer*, тому *es* — після *ist*."
+    },
+    {
+      "id": "es-impersonal-17",
+      "type": "fill",
+      "q": "Es ___ heute nicht.",
+      "answer": [
+        "schneit"
+      ],
+      "why": "*es* — третя особа однини: *es schneit*. *nicht* — у кінці.",
+      "hint": "(schneien)"
+    },
+    {
+      "id": "es-impersonal-18",
+      "type": "fill",
+      "q": "Morgen ___ es warm.",
+      "answer": [
+        "ist"
+      ],
+      "why": "Погода-прикметник — *es ist warm*; з *morgen* на початку *ist* стоїть другим, а *es* — після нього.",
+      "hint": "(sein)"
+    },
+    {
+      "id": "es-impersonal-19",
+      "type": "fill",
+      "q": "Wie spät ___ es?",
+      "answer": [
+        "ist"
+      ],
+      "why": "Стале питання: *Wie spät ist es?* — Котра година?",
+      "hint": "(sein)"
+    },
+    {
+      "id": "es-impersonal-20",
+      "type": "order",
+      "words": [
+        "Heute",
+        "regnet",
+        "es"
+      ],
+      "answer": [
+        "Heute regnet es",
+        "Es regnet heute"
+      ],
+      "why": "Дієслово на другому місці. Якщо першим стоїть *heute*, *es* іде після дієслова, але не зникає.",
+      "hint": "Сьогодні йде дощ."
+    },
+    {
+      "id": "es-impersonal-21",
+      "type": "order",
+      "words": [
+        "Wie",
+        "geht",
+        "es",
+        "Ihnen"
+      ],
+      "answer": [
+        "Wie geht es Ihnen"
+      ],
+      "why": "Ввічлива форма: *Wie geht es Ihnen?* — *es* підмет, *Ihnen* — Dativ від *Sie*.",
+      "hint": "Як ваші справи?"
+    },
+    {
+      "id": "es-impersonal-22",
+      "type": "order",
+      "words": [
+        "Im",
+        "Winter",
+        "ist",
+        "es",
+        "kalt"
+      ],
+      "answer": [
+        "Im Winter ist es kalt",
+        "Es ist im Winter kalt"
+      ],
+      "why": "*es ist kalt* — погода. На першому місці час або *es*; дієслово завжди друге.",
+      "hint": "Узимку холодно."
+    },
+    {
+      "id": "es-impersonal-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "ist",
+        "schon",
+        "zehn",
+        "Uhr"
+      ],
+      "answer": [
+        "Es ist schon zehn Uhr"
+      ],
+      "why": "Час — *es ist … Uhr*; *schon* (уже) стоїть після дієслова.",
+      "hint": "Уже десята година."
+    },
+    {
+      "id": "es-impersonal-24",
+      "type": "order",
+      "words": [
+        "Wie",
+        "ist",
+        "das",
+        "Wetter",
+        "heute"
+      ],
+      "answer": [
+        "Wie ist das Wetter heute",
+        "Wie ist heute das Wetter"
+      ],
+      "why": "Питання про погоду: *Wie ist das Wetter?* *heute* може стояти перед підметом або в кінці. У відповіді знадобиться *es*: *Es regnet.*",
+      "hint": "Яка сьогодні погода?"
+    }
+  ]
+}
