@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "a-de-1",
+      "type": "choice",
+      "q": "Los domingos vamos ___ parque.",
+      "options": [
+        "al",
+        "a el",
+        "en el",
+        "del"
+      ],
+      "answer": 0,
+      "why": "Куди — *a*, а *a + el* завжди зливається в *al*: *vamos al parque*. *a el* окремо не пишуть, *en el* — де, а не куди, *del* — звідки чи чий."
+    },
+    {
+      "id": "a-de-2",
+      "type": "choice",
+      "q": "Vengo ___ mercado con mucha fruta.",
+      "options": [
+        "del",
+        "de el",
+        "al",
+        "en el"
+      ],
+      "answer": 0,
+      "why": "Звідки — *de*, а *de + el* = *del*: *Vengo del mercado.* *de el* окремо не пишуть, *al* — куди, *en el* — де."
+    },
+    {
+      "id": "a-de-3",
+      "type": "choice",
+      "q": "Veo ___ María todos los días.",
+      "options": [
+        "a",
+        "de",
+        "en",
+        "al"
+      ],
+      "answer": 0,
+      "why": "Прямий додаток — конкретна людина, тому особове *a*: *Veo a María.* В українській тут просто знахідний відмінок, а іспанська потребує прийменника. *al* — злиття з *el*, перед ім'ям артикля немає."
+    },
+    {
+      "id": "a-de-4",
+      "type": "choice",
+      "q": "Busco ___ piso en el centro.",
+      "options": [
+        "un",
+        "a un",
+        "al",
+        "de un"
+      ],
+      "answer": 0,
+      "why": "Шукаємо річ, а не людину, тому без *a*: *Busco un piso.* *a un* і *al* — особове *a*, воно лише перед людьми; *de un* тут неможливе."
+    },
+    {
+      "id": "a-de-5",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Tengo dos hermanos.",
+        "Tengo a dos hermanos.",
+        "Tengo de dos hermanos.",
+        "Tengo al dos hermanos."
+      ],
+      "answer": 0,
+      "why": "Після *tener* особове *a* не ставлять, навіть перед людьми: *Tengo dos hermanos.* *de* тут зайве, *al* — злиття з *el*, якого немає."
+    },
+    {
+      "id": "a-de-6",
+      "type": "choice",
+      "q": "Soy ___ Ucrania, ¿y tú?",
+      "options": [
+        "de",
+        "desde",
+        "a",
+        "en"
+      ],
+      "answer": 0,
+      "why": "Походження — *ser de*: *Soy de Ucrania.* *desde* — «від, з» про відстань чи час, *a* — куди, *en* — де."
+    },
+    {
+      "id": "a-de-7",
+      "type": "choice",
+      "q": "Este es el coche ___ señor López.",
+      "options": [
+        "del",
+        "de el",
+        "al",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Чий — *de*, а перед *señor López* потрібен артикль *el*: *de + el* = *del*. *de el* окремо не пишуть, *al* — куди, *de señor López* — без артикля, який тут обов'язковий."
+    },
+    {
+      "id": "a-de-8",
+      "type": "choice",
+      "q": "Normalmente llego ___ casa a las seis.",
+      "options": [
+        "a",
+        "en",
+        "de",
+        "al"
+      ],
+      "answer": 0,
+      "why": "*llegar* — рух куди, тому *a*: *Llego a casa.* *a casa* — «додому», без артикля, тож не *al*. *en casa* — «удома», *de casa* — «з дому»."
+    },
+    {
+      "id": "a-de-9",
+      "type": "choice",
+      "q": "Quiero una mesa ___ madera para la cocina.",
+      "options": [
+        "de",
+        "en",
+        "a",
+        "del"
+      ],
+      "answer": 0,
+      "why": "Матеріал — *de* без артикля: *una mesa de madera* — дерев'яний стіл. *en madera* — калька, *a* — куди, *del* — з артиклем, а матеріал його не має."
+    },
+    {
+      "id": "a-de-10",
+      "type": "choice",
+      "q": "Este fin de semana visito ___ mis abuelos.",
+      "options": [
+        "a",
+        "de",
+        "en",
+        "al"
+      ],
+      "answer": 0,
+      "why": "Відвідуємо конкретних людей — особове *a*: *visito a mis abuelos*. *de* і *en* тут не мають сенсу, *al* — злиття з *el*, а перед *mis* артикля немає."
+    },
+    {
+      "id": "a-de-11",
+      "type": "choice",
+      "q": "Los sábados vamos ___ playa.",
+      "options": [
+        "a la",
+        "al",
+        "a el",
+        "en la"
+      ],
+      "answer": 0,
+      "why": "*la playa* — жіночий рід, а з *la* прийменник не зливається: *a la playa*. *al* — лише для *el*, *a el* окремо не пишуть, *en la* — де, а не куди."
+    },
+    {
+      "id": "a-de-12",
+      "type": "choice",
+      "q": "Llamo ___ profesor para preguntar la hora del examen.",
+      "options": [
+        "al",
+        "a el",
+        "el",
+        "del"
+      ],
+      "answer": 0,
+      "why": "Дзвонимо людині — особове *a*, і з артиклем *el* воно зливається: *al profesor*. *a el* окремо не пишуть, без *a* речення неправильне, *del* — «від, чий»."
+    },
+    {
+      "id": "a-de-13",
+      "type": "choice",
+      "q": "Es la casa ___ mis padres.",
+      "options": [
+        "de",
+        "del",
+        "a",
+        "de los"
+      ],
+      "answer": 0,
+      "why": "Чий — *de*: *la casa de mis padres*. *del* — злиття з *el*, а перед *mis* артикля немає; *de los mis* — подвійне визначення; *a* — куди."
+    },
+    {
+      "id": "a-de-14",
+      "type": "fill",
+      "q": "Vamos ___ teatro el viernes.",
+      "hint": "(a + el)",
+      "answer": [
+        "al"
+      ],
+      "why": "*a + el* завжди пишеться разом: *al teatro*."
+    },
+    {
+      "id": "a-de-15",
+      "type": "fill",
+      "q": "¿Conoces ___ Pablo?",
+      "hint": "(прийменник)",
+      "answer": [
+        "a"
+      ],
+      "why": "Прямий додаток — конкретна людина, тому особове *a*: *¿Conoces a Pablo?*"
+    },
+    {
+      "id": "a-de-16",
+      "type": "fill",
+      "q": "Es el libro ___ profesor.",
+      "hint": "(de + el)",
+      "answer": [
+        "del"
+      ],
+      "why": "Чий — *de*, а *de + el* = *del*: *el libro del profesor*."
+    },
+    {
+      "id": "a-de-17",
+      "type": "fill",
+      "q": "Mis padres son ___ Valencia.",
+      "hint": "(звідки)",
+      "answer": [
+        "de"
+      ],
+      "why": "Походження — *ser de*: *Mis padres son de Valencia.*"
+    },
+    {
+      "id": "a-de-18",
+      "type": "fill",
+      "q": "Esta tarde voy ___ la biblioteca.",
+      "hint": "(куди)",
+      "answer": [
+        "a"
+      ],
+      "why": "Куди — *a*; з *la* воно не зливається: *a la biblioteca*."
+    },
+    {
+      "id": "a-de-19",
+      "type": "fill",
+      "q": "Tengo clase ___ español a las diez.",
+      "hint": "(прийменник)",
+      "answer": [
+        "de"
+      ],
+      "why": "Який урок — *de* + іменник без артикля: *clase de español* — урок іспанської."
+    },
+    {
+      "id": "a-de-20",
+      "type": "order",
+      "words": [
+        "Veo",
+        "a",
+        "Ana",
+        "en",
+        "el",
+        "parque"
+      ],
+      "hint": "Я бачу Ану в парку.",
+      "answer": [
+        "Veo a Ana en el parque"
+      ],
+      "why": "Особове *a* перед людиною: *Veo a Ana.* Де — *en el parque*."
+    },
+    {
+      "id": "a-de-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "padre",
+        "es",
+        "de",
+        "Bilbao"
+      ],
+      "hint": "Мій батько з Більбао.",
+      "answer": [
+        "Mi padre es de Bilbao"
+      ],
+      "why": "Походження — *ser de*."
+    },
+    {
+      "id": "a-de-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "el",
+        "coche",
+        "de",
+        "mi",
+        "hermano"
+      ],
+      "hint": "Це машина мого брата.",
+      "answer": [
+        "Es el coche de mi hermano"
+      ],
+      "why": "Спершу річ, потім *de* + власник: *el coche de mi hermano*."
+    },
+    {
+      "id": "a-de-23",
+      "type": "order",
+      "words": [
+        "Busco",
+        "a",
+        "mi",
+        "hermano"
+      ],
+      "hint": "Я шукаю свого брата.",
+      "answer": [
+        "Busco a mi hermano"
+      ],
+      "why": "Шукаємо конкретну людину — особове *a*: *Busco a mi hermano.*"
+    },
+    {
+      "id": "a-de-24",
+      "type": "order",
+      "words": [
+        "Los",
+        "lunes",
+        "voy",
+        "al",
+        "gimnasio"
+      ],
+      "hint": "По понеділках я ходжу в спортзал.",
+      "answer": [
+        "Los lunes voy al gimnasio",
+        "Voy al gimnasio los lunes"
+      ],
+      "why": "Куди — *al gimnasio* (*a + el*). *los lunes* — на початку або в кінці."
+    }
+  ]
+}

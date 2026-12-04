@@ -1,0 +1,309 @@
+{
+  "questions": [
+    {
+      "id": "poder-querer-1",
+      "type": "choice",
+      "q": "Hoy no ___ salir: tengo mucho trabajo.",
+      "hint": "(я)",
+      "options": [
+        "puedo",
+        "podo",
+        "puede",
+        "sé"
+      ],
+      "answer": 0,
+      "why": "Причина — обставини (багато роботи), тобто можливість: *poder*, з *yo* — *puedo* (*o* → *ue*). *podo* — без зміни голосної, *puede* — він, вона, Ви; *no sé salir* — «не вмію виходити»."
+    },
+    {
+      "id": "poder-querer-2",
+      "type": "choice",
+      "q": "¿___ abrir la ventana, por favor? Hace mucho calor.",
+      "hint": "(ти, прохання)",
+      "options": [
+        "Puedes",
+        "Puedas",
+        "Sabes"
+      ],
+      "answer": 0,
+      "why": "Прохання до людини на «ти» — *¿Puedes + інфінітив?* *Puedas* — форма іншого способу, тут неможлива; *¿Sabes abrir…?* питає, чи вміє людина, а не просить."
+    },
+    {
+      "id": "poder-querer-3",
+      "type": "choice",
+      "q": "Mis amigos ___ viajar a México.",
+      "options": [
+        "quieren",
+        "quieres",
+        "queren",
+        "quiere"
+      ],
+      "answer": 0,
+      "why": "*mis amigos* — «вони», *querer*: *e* → *ie* — *quieren*. *quieres* — ти, *queren* — без зміни голосної, *quiere* — однина."
+    },
+    {
+      "id": "poder-querer-4",
+      "type": "choice",
+      "q": "Quiero ___ español en España.",
+      "options": [
+        "aprender",
+        "a aprender",
+        "de aprender",
+        "aprendo"
+      ],
+      "answer": 0,
+      "why": "Після *querer* — інфінітив без прийменника: *Quiero aprender español.* *a* і *de* тут зайві, а друге особове дієслово (*aprendo*) не ставлять."
+    },
+    {
+      "id": "poder-querer-5",
+      "type": "choice",
+      "q": "Aquí no ___ fumar.",
+      "options": [
+        "se puede",
+        "se pueden",
+        "puedes se",
+        "se podemos"
+      ],
+      "answer": 0,
+      "why": "Загальна заборона — *no se puede* + інфінітив, *puede* завжди в однині. *se pueden* — множина без підмета в множині, *puedes se* — неправильний порядок, *se podemos* поєднує несумісні особи."
+    },
+    {
+      "id": "poder-querer-6",
+      "type": "choice",
+      "q": "Mi hija tiene cinco años y ya ___ leer.",
+      "hint": "(вміє)",
+      "options": [
+        "sabe",
+        "puede",
+        "quiere",
+        "sabes"
+      ],
+      "answer": 0,
+      "why": "Уміння, навичка — *saber* + інфінітив: *ya sabe leer*. *puede* — можливість чи дозвіл, *quiere* — бажання, а підказка каже «вміє»; *sabes* — форма *tú*."
+    },
+    {
+      "id": "poder-querer-7",
+      "type": "choice",
+      "q": "Hoy no ___ nadar: la piscina está cerrada.",
+      "hint": "(я)",
+      "options": [
+        "puedo",
+        "sé",
+        "sabe"
+      ],
+      "answer": 0,
+      "why": "Плавати вмію, але басейн зачинений — це можливість: *No puedo nadar.* *No sé nadar* означало б «не вмію»; *sabe* — інша особа."
+    },
+    {
+      "id": "poder-querer-8",
+      "type": "choice",
+      "q": "En el hotel: ___ una habitación para dos noches, por favor.",
+      "hint": "(я б хотів, ввічливо)",
+      "options": [
+        "Quisiera",
+        "Puedo",
+        "Sé",
+        "Quieres"
+      ],
+      "answer": 0,
+      "why": "Ввічливе «я б хотів» — *quisiera*: *Quisiera una habitación.* *Puedo* і *Sé* перед іменником без інфінітива не вживаються; *Quieres* — «ти хочеш»."
+    },
+    {
+      "id": "poder-querer-9",
+      "type": "choice",
+      "q": "Profesor, ¿___ ir al baño?",
+      "hint": "(я, дозвіл)",
+      "options": [
+        "puedo",
+        "puedes",
+        "sé",
+        "quiero"
+      ],
+      "answer": 0,
+      "why": "Питаємо дозволу для себе — *¿Puedo + інфінітив?* *puedes* — прохання до іншого, *¿sé ir?* — «чи вмію я», *¿quiero ir?* — «чи хочу я»."
+    },
+    {
+      "id": "poder-querer-10",
+      "type": "choice",
+      "q": "Nosotros no ___ ir a la fiesta.",
+      "options": [
+        "podemos",
+        "puedemos",
+        "pueden",
+        "podéis"
+      ],
+      "answer": 0,
+      "why": "*nosotros* — *podemos*: наголос на закінченні, тому основа не змінюється. *puedemos* — помилкова зміна голосної, *pueden* — вони, *podéis* — ви."
+    },
+    {
+      "id": "poder-querer-11",
+      "type": "choice",
+      "q": "Ana, ¿me ___ ayudar con las maletas?",
+      "hint": "(ти)",
+      "options": [
+        "puedes",
+        "puedo",
+        "pueden"
+      ],
+      "answer": 0,
+      "why": "Прохання до Ани на «ти» — *¿Me puedes ayudar?* (або *¿Puedes ayudarme?*). *puedo* — «чи можу я», *pueden* — множина."
+    },
+    {
+      "id": "poder-querer-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Mis padres quieren comprar una casa.",
+        "Mis padres quieren a comprar una casa.",
+        "Mis padres quieren comprando una casa.",
+        "Mis padres queren comprar una casa."
+      ],
+      "answer": 0,
+      "why": "*querer* + інфінітив без прийменника, з *ie* в основі: *quieren comprar*. *a* зайве, *comprando* — не інфінітив, *queren* — без зміни голосної."
+    },
+    {
+      "id": "poder-querer-13",
+      "type": "choice",
+      "q": "___ mucho a mi abuela.",
+      "hint": "(я люблю)",
+      "options": [
+        "Quiero",
+        "Me gusta",
+        "Puedo",
+        "Quiere"
+      ],
+      "answer": 0,
+      "why": "Любов до людини — *querer a*: *Quiero mucho a mi abuela.* *Me gusta a mi abuela* — неправильна конструкція; *Puedo* — «можу»; *Quiere* — «він, вона любить»."
+    },
+    {
+      "id": "poder-querer-14",
+      "type": "fill",
+      "q": "Yo no ___ (poder) venir el lunes.",
+      "answer": [
+        "puedo"
+      ],
+      "why": "*poder* з *yo* — *puedo*: *o* → *ue*."
+    },
+    {
+      "id": "poder-querer-15",
+      "type": "fill",
+      "q": "¿Tú ___ (querer) un café?",
+      "answer": [
+        "quieres"
+      ],
+      "why": "*querer* з *tú* — *quieres*: *e* → *ie*. Після *querer* може стояти й іменник."
+    },
+    {
+      "id": "poder-querer-16",
+      "type": "fill",
+      "q": "Vosotros ___ (poder) dormir en mi casa.",
+      "answer": [
+        "podéis"
+      ],
+      "why": "З *vosotros* наголос на закінченні, тому без *ue*: *podéis*."
+    },
+    {
+      "id": "poder-querer-17",
+      "type": "fill",
+      "q": "Mi hermano ___ (querer) ser médico.",
+      "answer": [
+        "quiere"
+      ],
+      "why": "*mi hermano* — «він», *querer* — *quiere*, і далі інфінітив *ser*."
+    },
+    {
+      "id": "poder-querer-18",
+      "type": "fill",
+      "q": "¿Tú ___ nadar?",
+      "hint": "(вмієш)",
+      "answer": [
+        "sabes"
+      ],
+      "why": "Уміння — *saber* + інфінітив: *¿Sabes nadar?* *puedes* питало б про можливість чи дозвіл."
+    },
+    {
+      "id": "poder-querer-19",
+      "type": "fill",
+      "q": "Ana y Marta ___ (querer) ir al cine.",
+      "answer": [
+        "quieren"
+      ],
+      "why": "*Ana y Marta* — «вони», *querer* — *quieren*, і далі інфінітив *ir*."
+    },
+    {
+      "id": "poder-querer-20",
+      "type": "order",
+      "words": [
+        "Puedo",
+        "pagar",
+        "con",
+        "tarjeta"
+      ],
+      "hint": "Можна заплатити карткою?",
+      "answer": [
+        "Puedo pagar con tarjeta"
+      ],
+      "why": "Дозвіл — *¿Puedo + інфінітив?* Питання має той самий порядок, що й ствердження."
+    },
+    {
+      "id": "poder-querer-21",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "aprender",
+        "español"
+      ],
+      "hint": "Я хочу вивчити іспанську.",
+      "answer": [
+        "Quiero aprender español"
+      ],
+      "why": "*querer* + інфінітив без прийменника: *Quiero aprender español.*"
+    },
+    {
+      "id": "poder-querer-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "puedes",
+        "ayudar"
+      ],
+      "hint": "Можеш мені допомогти?",
+      "answer": [
+        "Me puedes ayudar"
+      ],
+      "why": "Займенник *me* стоїть перед першим дієсловом (або в кінці інфінітива: *¿Puedes ayudarme?*)."
+    },
+    {
+      "id": "poder-querer-23",
+      "type": "order",
+      "words": [
+        "No",
+        "se",
+        "puede",
+        "fumar",
+        "aquí"
+      ],
+      "hint": "Тут не можна палити.",
+      "answer": [
+        "No se puede fumar aquí",
+        "Aquí no se puede fumar"
+      ],
+      "why": "Заборона — *no se puede* + інфінітив. *aquí* може стояти в кінці або на початку."
+    },
+    {
+      "id": "poder-querer-24",
+      "type": "order",
+      "words": [
+        "Mis",
+        "hijos",
+        "no",
+        "saben",
+        "nadar"
+      ],
+      "hint": "Мої діти не вміють плавати.",
+      "answer": [
+        "Mis hijos no saben nadar"
+      ],
+      "why": "Уміння — *saber* + інфінітив; *no* стоїть перед дієсловом."
+    }
+  ]
+}
