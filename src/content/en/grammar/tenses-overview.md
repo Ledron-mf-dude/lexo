@@ -97,4 +97,4 @@ tags: [tenses, all tenses, present, past, future, simple, continuous, perfect, p
 - ✗ *She didn't finished the report.* → ✓ *She didn't **finish** the report.*
 - ✗ *They have went home.* → ✓ *They have **gone** home.*
 
-Докладні статті: «Present Simple: форми і вживання», «Present Continuous: форми і вживання», «Present Simple і Present Continuous», «Present Perfect», «Past Simple: форми, was/were і неправильні дієслова», «Past Continuous: форми і вживання», «Минулі часи», «Be going to: плани і прогнози», «Майбутнє», «Future Continuous, Future Perfect і Future Perfect Continuous».
+Докладні статті: «Present Simple: форми і вживання», «Present Continuous: форми і вживання», «Present Simple і Present Continuous», «Present Perfect», «Past Simple: форми, was/were і неправильні дієслова», «Past Continuous: форми і вживання», «Минулі часи: Past Simple, Continuous, Perfect», «Be going to: плани і прогнози», «Майбутнє: Present Continuous, be going to, Present Simple, Future Simple», «Future Continuous, Future Perfect і Future Perfect Continuous».

@@ -121,4 +121,4 @@ tags: [when, while, as, before, after, as soon as, until, till, once, by the tim
 - ✗ *Once you will try this cake, you'll want more.* → ✓ *Once you **try** this cake, you'll want more.* / *Once you have tried this cake, you'll want more.*
 - ✗ *Before to leave the house, I checked the windows.* → ✓ *Before **leaving** the house, I checked the windows.* / *Before I left the house, I checked the windows.*
 
-Див. «Підрядні часу про майбутнє: when, as soon as, before, until», «Слова послідовності: first, then, next, finally», «Past Continuous: форми і вживання».
+Див. «Підрядні часу про майбутнє: when, as soon as, before, until», «Слова послідовності: first, then, after that, finally», «Past Continuous: форми і вживання».

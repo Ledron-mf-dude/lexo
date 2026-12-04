@@ -2,7 +2,7 @@
 title: For, since, from, during, while: різниця
 category: Прийменники
 levels: [B1]
-aliases: [For чи since, During чи while, For since during while, Ago чи before]
+aliases: [For чи since, During чи while, For since during while]
 tags: [for, since, from, during, while, ago, how long, throughout, prepositions of time, протягом, з, під час, тому]
 ---
 
