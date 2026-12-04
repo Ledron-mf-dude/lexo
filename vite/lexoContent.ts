@@ -75,7 +75,7 @@ export function lexoContent(root = process.cwd()): Plugin {
     }
     // «Знайди помилку» comes from the «Типові помилки» lines of each article.
     for (const [slug, { body }] of contents) {
-      const fixes = mistakeQuestions(body)
+      const fixes = mistakeQuestions(body, lang)
       if (fixes.length > 0) banks.set(slug, [...(banks.get(slug) ?? []), ...fixes])
     }
 

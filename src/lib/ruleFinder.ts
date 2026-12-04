@@ -1,10 +1,15 @@
 import type { Question } from './exercises'
+import { studyLang } from './lang'
 
 // Words that say nothing about which rule a question tests (auxiliaries, who/what/that, if stay: they are often the rule itself).
+// German adds its own filler words; articles, prepositions with a case and the verbs of a topic (sein, haben) stay, because
+// in German they are what a rule is about.
+const STOP_WORDS: Record<string, string> = {
+  en: 'the a an and or but to of in on at with is are was were be been it this you he she they we i my your from by as so than then',
+  de: 'und oder ich du er sie wir ihr auch noch sehr nur hier heute morgen jetzt dann so',
+}
 const STOP = new Set(
-  'the a an and or but to of in on at with is are was were be been it this you he she they we i my your from by as so than then про для як що не на з із і й та або це від до після перед без коли лише тільки теж також бо чи'.split(
-    ' ',
-  ),
+  `${STOP_WORDS[studyLang] ?? ''} про для як що не на з із і й та або це від до після перед без коли лише тільки теж також бо чи`.split(' ').filter(Boolean),
 )
 
 // Long words are cut to a stem, so Ukrainian endings do not matter («послідовні» meets «послідовність»).

@@ -1,5 +1,6 @@
 import { contentLangs, contentSections } from 'virtual:lexo/packs'
 import { getAccent } from './accent'
+import { LETTER_FOLDS } from './content/folds'
 
 /**
  * Study languages (docs/PLAN-guest-and-languages.md, §4). Everything language-specific the app needs is here, so
@@ -47,6 +48,8 @@ export interface LangConfig {
   /** Articles that mark noun gender, when the language has them: `der die das` (stage 5). */
   articles?: string[]
   answers: AnswerRules
+  /** Examples of the short «X чи Y» topics for the hint of their chip on the Grammar page. */
+  shortsExamples: string
   /**
    * Features with English-only rules today. Off means hidden, not run with English rules:
    * - `accent`: the British / American choice (voice, transcription, spelling check);
@@ -70,6 +73,7 @@ export const LANGS: Record<Lang, LangConfig> = {
     wiktionary: 'English',
     chars: [],
     answers: { contractions: true },
+    shortsExamples: 'say чи tell, lie чи lay, until чи by',
     features: { accent: true, verbDrills: true, writing: true, morphology: true },
   },
   de: {
@@ -84,7 +88,8 @@ export const LANGS: Record<Lang, LangConfig> = {
     wiktionary: 'German',
     chars: ['ä', 'ö', 'ü', 'ß'],
     articles: ['der', 'die', 'das'],
-    answers: { contractions: false, folds: { ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' }, capitals: true },
+    answers: { contractions: false, folds: LETTER_FOLDS.de, capitals: true },
+    shortsExamples: 'kennen чи wissen, nach чи in, viel чи viele',
     features: { accent: false, verbDrills: false, writing: false, morphology: false },
   },
   es: {
@@ -99,8 +104,8 @@ export const LANGS: Record<Lang, LangConfig> = {
     wiktionary: 'Spanish',
     chars: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
     articles: ['el', 'la'],
-    // ñ is a letter of its own (año, ano), so it is not folded; the accents and the diaeresis are.
-    answers: { contractions: false, folds: { á: 'a', é: 'e', í: 'i', ó: 'o', ú: 'u', ü: 'u' }, ignore: '¿¡' },
+    answers: { contractions: false, folds: LETTER_FOLDS.es, ignore: '¿¡' },
+    shortsExamples: 'ser чи estar, por чи para, saber чи conocer',
     features: { accent: false, verbDrills: false, writing: false, morphology: false },
   },
 }

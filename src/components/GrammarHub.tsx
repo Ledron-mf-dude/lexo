@@ -2,8 +2,9 @@ import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import type { LogRow } from '../lib/exerciseLog'
 import { fixCount } from '../lib/exercises'
-import { useGrammarReview } from '../lib/grammarReview'
-import { buildRoute, loadPlacement, type TopicProgress } from '../lib/learningPath'
+import { CONTRAST_PAIRS, useGrammarReview } from '../lib/grammarReview'
+import { articles, SHORTS } from '../lib/grammar'
+import { buildRoute, hasPlacementTest, loadPlacement, savePlacement, type TopicProgress } from '../lib/learningPath'
 import { count, NEW_QUESTION, QUESTION } from '../lib/plural'
 import { grammarPanelPref } from '../lib/prefs'
 import { ContrastPairs } from './GrammarReview'
@@ -29,7 +30,11 @@ interface Action {
   to: string
   /** A second, quieter link next to the main button. */
   aside?: { label: string; to: string }
+  /** Instead of following `to`: a step done in place (starting the route from A1). */
+  onClick?: () => void
 }
+
+const hasShorts = articles.some((a) => a.category === SHORTS)
 
 /**
  * The top of the Grammar page: one «Сьогодні» card with the single next step, then a row of chips for the other tools.
@@ -52,6 +57,19 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
         text: `${count(due, QUESTION)} з помилками чекають повторення. Кожне повертається через 1 → 3 → 7 → 14 днів, доки не закріпиться.`,
         label: `Повторити · ${due}`,
         to: lp('/grammar/practice?review=1'),
+      }
+    // A language without its test yet (German A1 pilot) starts the route from A1; a level can be picked in «Маршрут».
+    if (!placement && !hasPlacementTest)
+      return {
+        title: 'Почніть з основ',
+        text: 'Маршрут поведе темами A1 по порядку. Якщо рівень ви вже знаєте, оберіть його в панелі «Маршрут».',
+        label: 'Почати маршрут',
+        to: lp('/grammar'),
+        onClick: () => {
+          const p = { passed: null, scores: {}, weak: [], date: new Date().toISOString() }
+          savePlacement(p)
+          setPlacement(p)
+        },
       }
     if (!placement)
       return {
@@ -102,9 +120,15 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
               {action.aside.label}
             </Link>
           )}
-          <Link to={action.to} className="btn-primary text-center">
-            {action.label}
-          </Link>
+          {action.onClick ? (
+            <button onClick={action.onClick} className="btn-primary text-center">
+              {action.label}
+            </button>
+          ) : (
+            <Link to={action.to} className="btn-primary text-center">
+              {action.label}
+            </Link>
+          )}
         </div>
       </div>
 
@@ -112,9 +136,11 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
         <button onClick={() => toggle('route')} data-on={panel === 'route'} aria-expanded={panel === 'route'} className="chip">
           Маршрут {panel === 'route' ? '▴' : '▾'}
         </button>
-        <button onClick={() => toggle('pairs')} data-on={panel === 'pairs'} aria-expanded={panel === 'pairs'} className="chip">
-          Контрастні пари {panel === 'pairs' ? '▴' : '▾'}
-        </button>
+        {CONTRAST_PAIRS.length > 0 && (
+          <button onClick={() => toggle('pairs')} data-on={panel === 'pairs'} aria-expanded={panel === 'pairs'} className="chip">
+            Контрастні пари {panel === 'pairs' ? '▴' : '▾'}
+          </button>
+        )}
         <button onClick={() => navigate(lp(`/grammar/practice?${mixedQuery}`))} className="chip" title="15 запитань з усіх тем або з вибраних фільтрів; першими — ті, яких ви ще не бачили">
           Змішані{filterLabel ? ` · ${filterLabel}` : ''}
         </button>
@@ -128,9 +154,11 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
             Помилки · {mistakes}
           </button>
         )}
-        <button onClick={onShorts} data-on={shortsOn} aria-pressed={shortsOn} className="chip" title="Короткі теми «що обрати»: say чи tell, lie чи lay, until чи by… Корисні на будь-якому рівні">
-          Короткі теми
-        </button>
+        {hasShorts && (
+          <button onClick={onShorts} data-on={shortsOn} aria-pressed={shortsOn} className="chip" title={`Короткі теми «що обрати»: ${langConfig.shortsExamples}… Корисні на будь-якому рівні`}>
+            Короткі теми
+          </button>
+        )}
         {/* Both have English-only rules for now (lib/lang.ts `features`). */}
         {langConfig.features.verbDrills && (
           <button onClick={() => navigate(lp('/grammar/practice?type=words'))} className="chip" title="Вправи на реченнях-прикладах ваших слів: поставити дієслово у форму, скласти речення">
@@ -145,7 +173,7 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
       </div>
 
       {panel === 'route' && <LearningPath progress={progress} placement={placement} onChange={setPlacement} />}
-      {panel === 'pairs' && <ContrastPairs pairs={pairs} />}
+      {panel === 'pairs' && CONTRAST_PAIRS.length > 0 && <ContrastPairs pairs={pairs} />}
     </div>
   )
 }

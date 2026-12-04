@@ -87,11 +87,32 @@ export interface TextVerdict {
   spelled?: string
 }
 
-/** A typed answer with the language's remarks: `Strasse` for `Straße` is right, with the proper spelling shown. */
-export function checkText(input: string, accepted: string[]): TextVerdict {
+/** Exact spelling for a `strict` gap: capitals, umlauts and `ß` count; spaces, sentence punctuation and curly apostrophes do not. */
+const strictForm = (s: string) =>
+  s
+    .normalize('NFC')
+    .replace(/[’‘`]/g, "'")
+    .replace(/[.,!?;:]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+const STRICT_NOTE = 'У цьому завданні важить точне написання: велика чи мала літера, умлаут, ß.'
+
+/**
+ * A typed answer with the language's remarks: `Strasse` for `Straße` is right, with the proper spelling shown.
+ * A `strict` question (lib/content/questions.ts) takes only the exact spelling; an answer right in every other way
+ * is wrong with a remark saying why.
+ */
+export function checkText(input: string, accepted: string[], strict = false): TextVerdict {
+  if (strict) {
+    const a = strictForm(input)
+    if (a !== '' && accepted.some((x) => strictForm(x) === a)) return { correct: true }
+    return isCorrectText(input, accepted) || (langConfig.answers.folds && matchAnswer(input, accepted, compareForm).correct) ? { correct: false, note: STRICT_NOTE } : { correct: false }
+  }
   if (!langConfig.answers.folds) return { correct: isCorrectText(input, accepted) }
   const m = matchAnswer(input, accepted, compareForm)
-  if (!m.folded) return { correct: m.correct }
+  // A right answer typed in another case is shown as it is spelled (`Hund`, not `hund`) in the solved sentence.
+  if (!m.folded) return m.correct ? { correct: true, spelled: m.matched } : { correct: false }
   return { correct: true, note: notesText(['spelling'])[0], spelled: m.matched }
 }
 

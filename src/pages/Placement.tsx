@@ -4,7 +4,7 @@ import { useLogAnswer } from '../lib/exerciseLog'
 import { loadQuestions, withVariant, type Item } from '../lib/exercises'
 import { useFocusMode } from '../lib/focusMode'
 import { bySlug, type Level } from '../lib/grammar'
-import { BLOCK_SIZE, drawBlock, PASS_MARK, passedLevel, PLACEMENT_LEVELS, placementSlugs, savePlacement, studyLevelAfter, type Placement as Result } from '../lib/learningPath'
+import { BLOCK_SIZE, drawBlock, PASS_MARK, passedLevel, TEST_LEVELS, placementSlugs, savePlacement, studyLevelAfter, type Placement as Result } from '../lib/learningPath'
 import { useTitle } from '../lib/useTitle'
 import { Feedback, QuestionView, type Outcome } from './ExerciseQuiz'
 import { lp } from '../lib/lang'
@@ -23,14 +23,14 @@ export default function Placement() {
   const { mutate: logAnswer } = useLogAnswer()
   const [started, setStarted] = useState(false)
   const [levelIndex, setLevelIndex] = useState(0)
-  const [block, setBlock] = useState<Item[]>(() => drawBlock(PLACEMENT_LEVELS[0]).map(withVariant))
+  const [block, setBlock] = useState<Item[]>(() => drawBlock(TEST_LEVELS[0]).map(withVariant))
   const [index, setIndex] = useState(0)
   const [outcome, setOutcome] = useState<Outcome | null>(null)
   const [scores, setScores] = useState<Partial<Record<Level, number>>>({})
   const [weak, setWeak] = useState<string[]>([])
   const [result, setResult] = useState<Result | null>(null)
 
-  const level = PLACEMENT_LEVELS[levelIndex]
+  const level = TEST_LEVELS[levelIndex]
   const item = block[index]
   useFocusMode(started && !result)
 
@@ -54,16 +54,31 @@ export default function Placement() {
     if (index + 1 < block.length) return setIndex(index + 1)
     // End of a block: a complete miss means the level is too high to be worth continuing.
     const score = scores[level] ?? 0
-    const last = levelIndex + 1 >= PLACEMENT_LEVELS.length
+    const last = levelIndex + 1 >= TEST_LEVELS.length
     if (score === 0 || last) return finish(scores)
     setLevelIndex(levelIndex + 1)
-    setBlock(drawBlock(PLACEMENT_LEVELS[levelIndex + 1]).map(withVariant))
+    setBlock(drawBlock(TEST_LEVELS[levelIndex + 1]).map(withVariant))
     setIndex(0)
+  }
+
+  // A language whose test list is not written yet (lib/learningPath.ts `hasPlacementTest`): an old link lands here.
+  if (block.length === 0) {
+    return (
+      <section className="page-narrow space-y-5">
+        <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
+          ← До граматики
+        </Link>
+        <div className="glass space-y-2 rounded-[2rem] p-6 sm:p-8">
+          <h1 className="text-2xl font-light tracking-tight">Тест рівня з'явиться пізніше</h1>
+          <p className="text-white/60">Поки маршрут починається з тем A1 або з рівня, який ви оберете самі на сторінці «Граматика».</p>
+        </div>
+      </section>
+    )
   }
 
   if (result) {
     const study = studyLevelAfter(result.passed)
-    const allPassed = result.passed === PLACEMENT_LEVELS.at(-1)
+    const allPassed = result.passed === TEST_LEVELS.at(-1)
     return (
       <section className="page-narrow space-y-5">
         <div className="glass space-y-3 rounded-[2rem] p-8 text-center">
@@ -78,7 +93,7 @@ export default function Placement() {
           </p>
         </div>
         <div className="glass space-y-2 rounded-2xl p-4">
-          {PLACEMENT_LEVELS.slice(0, levelIndex + 1).map((l) => {
+          {TEST_LEVELS.slice(0, levelIndex + 1).map((l) => {
             const s = result.scores[l] ?? 0
             return (
               <div key={l} className="flex items-center gap-3 text-sm">
@@ -116,7 +131,7 @@ export default function Placement() {
               setResult(null)
               setStarted(false)
               setLevelIndex(0)
-              setBlock(drawBlock(PLACEMENT_LEVELS[0]).map(withVariant))
+              setBlock(drawBlock(TEST_LEVELS[0]).map(withVariant))
               setIndex(0)
               setScores({})
               setWeak([])
@@ -140,7 +155,7 @@ export default function Placement() {
           <h1 className="text-2xl font-light tracking-tight">Тест рівня граматики</h1>
           <ul className="list-disc space-y-1.5 pl-5 text-white/60">
             <li>
-              Запитання йдуть блоками по {BLOCK_SIZE} від {PLACEMENT_LEVELS[0]} до {PLACEMENT_LEVELS.at(-1)}, до {BLOCK_SIZE * PLACEMENT_LEVELS.length} запитань, 15–20 хвилин.
+              Запитання йдуть блоками по {BLOCK_SIZE} від {TEST_LEVELS[0]} до {TEST_LEVELS.at(-1)}, до {BLOCK_SIZE * TEST_LEVELS.length} запитань, 15–20 хвилин.
             </li>
             <li>
               Одна помилка не зупиняє тест: він іде далі до наступного рівня, а тема з помилкою просто потрапить у маршрут. Тест зупиниться сам, лише якщо цілий блок вийде невірним — це знак, що рівень явно зарано. Натиснувши «✕», можна завершити раніше й подивитись результат.
@@ -156,7 +171,7 @@ export default function Placement() {
     )
   }
 
-  const done = PLACEMENT_LEVELS.slice(0, levelIndex).length * BLOCK_SIZE + index
+  const done = TEST_LEVELS.slice(0, levelIndex).length * BLOCK_SIZE + index
   return (
     <section className="page-narrow space-y-5">
       <div className="flex items-center gap-3 text-sm text-white/50">
@@ -164,7 +179,7 @@ export default function Placement() {
           ✕
         </button>
         <div className="h-1 flex-1 overflow-hidden rounded-full bg-white/10">
-          <div className="h-full bg-accent transition-all" style={{ width: `${(done / (BLOCK_SIZE * PLACEMENT_LEVELS.length)) * 100}%` }} />
+          <div className="h-full bg-accent transition-all" style={{ width: `${(done / (BLOCK_SIZE * TEST_LEVELS.length)) * 100}%` }} />
         </div>
         <span className="tabular-nums">
           {level} · {index + 1} / {block.length}

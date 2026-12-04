@@ -2,11 +2,16 @@
 // the content plugin (vite/lexoContent.ts) validates the banks and generates the fix questions at build time.
 
 import { normalize } from '../text.ts'
+import { LETTER_FOLDS } from './folds.ts'
 
-/** `hint`: an optional line under the question (the base verb, a translation of the sentence to build, what to change). */
+/**
+ * `hint`: an optional line under the question (the base verb, a translation of the sentence to build, what to change).
+ * `strict` (fill): the answer must be spelled exactly, capitals, umlauts and `ß` included, for a gap whose point is the
+ * spelling itself (`Sie` / `sie`, `fährt` / `fahrt`); otherwise case does not matter and `ae` / `ss` count with a remark.
+ */
 export type Question =
   | { id: string; type: 'choice'; q: string; options: string[]; answer: number; why: string; hint?: string }
-  | { id: string; type: 'fill'; q: string; answer: string[]; why: string; hint?: string }
+  | { id: string; type: 'fill'; q: string; answer: string[]; why: string; hint?: string; strict?: boolean }
   | { id: string; type: 'order'; words: string[]; answer: string[]; why: string; hint?: string }
   /** «Знайди помилку»: `wrong` is shown (or, with `showRight`, the corrected sentence); `answer` lists accepted corrections. */
   | { id: string; type: 'fix'; wrong: string; answer: string[]; why: string; hint?: string; showRight?: boolean }
@@ -36,6 +41,7 @@ function isQuestion(x: unknown): x is Question {
   const q = x as Partial<Question> & Record<string, unknown>
   if (!q || typeof q.id !== 'string' || typeof q.why !== 'string') return false
   if (q.hint !== undefined && typeof q.hint !== 'string') return false
+  if (q.strict !== undefined && (q.type !== 'fill' || typeof q.strict !== 'boolean')) return false
   if (q.type === 'choice') return typeof q.q === 'string' && Array.isArray(q.options) && typeof q.answer === 'number' && q.answer < q.options.length
   if (q.type === 'fill') return typeof q.q === 'string' && Array.isArray(q.answer) && q.answer.length > 0
   if (q.type === 'order') return Array.isArray(q.words) && Array.isArray(q.answer) && q.answer.length > 0
@@ -57,6 +63,21 @@ const MISTAKE_LINE = /^- ✗ \*([^*]+)\*(.*?)→ ✓ (.+)$/
 const RIGHT_SPAN = /^\*((?:[^*]|\*\*[^*]+\*\*)+?)\*(?!\*)/
 // A pair that is only wrong in one variety or register is not a clear-cut mistake to spot.
 const NOT_CLEAR_CUT = /BrE|AmE|розмовн|формальн|застар/
+// Other languages also have regional forms (Austria, Switzerland, the south of Germany).
+const NOT_CLEAR_CUT_OTHER = /BrE|AmE|розмовн|формальн|застар|регіон|австр|швейц|південн/
+
+/**
+ * The form in which the quiz compares a typed correction (lib/exercises.ts `checkText`). English spells out contractions;
+ * another language ignores case and punctuation and folds its letters (`Straße` = `Strasse`), so a pair that differs
+ * only in a capital, in `ß` / `ss` or in `ä` / `ae` cannot be checked as typed text.
+ */
+function quizForm(s: string, lang: string): string {
+  if (lang === 'en') return canon(s)
+  const folds = LETTER_FOLDS[lang] ?? {}
+  let out = ''
+  for (const ch of normalize(s.normalize('NFC').replace(/[.,!?;:¿¡"«»„“”]/g, ' '))) out += folds[ch] ?? ch
+  return out.replace(/\s+/g, ' ').trim()
+}
 
 /** Short, stable id from the wrong sentence, so the answer log keeps pointing at the same pair. */
 function fixId(text: string): string {
@@ -71,8 +92,9 @@ const cleanNote = (s: string) =>
     .replace(/^[\s(—–-]+|[\s)]+$/g, '')
     .trim()
 
-/** «Знайди помилку» questions from an article body. */
-export function mistakeQuestions(body: string): Question[] {
+/** «Знайди помилку» questions from an article body of the study language `lang`. */
+export function mistakeQuestions(body: string, lang = 'en'): Question[] {
+  const notClearCut = lang === 'en' ? NOT_CLEAR_CUT : NOT_CLEAR_CUT_OTHER
   const out = new Map<string, Question>()
   for (const line of body.split(/\r?\n/)) {
     const m = line.match(MISTAKE_LINE)
@@ -86,9 +108,10 @@ export function mistakeQuestions(body: string): Question[] {
       if (!rest.startsWith('/')) break
       rest = rest.slice(1).trim()
     }
-    // Truncated examples («…»), alternatives inside one span and changes that are only punctuation cannot be checked as typed text.
-    if (answer.length === 0 || NOT_CLEAR_CUT.test(m[2]) || wrong.split(' ').length < 2) continue
-    if ([wrong, ...answer].some((t) => /…|\.\.\.|\//.test(t)) || answer.some((a) => canon(a) === canon(wrong))) continue
+    // Truncated examples («…»), alternatives inside one span and changes that are only punctuation (or, outside English,
+    // only a capital or a plain spelling of a letter) cannot be checked as typed text.
+    if (answer.length === 0 || notClearCut.test(m[2]) || wrong.split(' ').length < 2) continue
+    if ([wrong, ...answer].some((t) => /…|\.\.\.|\//.test(t)) || answer.some((a) => quizForm(a, lang) === quizForm(wrong, lang))) continue
     const why = [cleanNote(m[2]), cleanNote(rest)].filter(Boolean).join('; ')
     const id = fixId(wrong)
     if (!out.has(id)) out.set(id, { id, type: 'fix', wrong, answer, why })

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { buildRoute, PLACEMENT_LEVELS, resetPlacement, savePlacement, type Placement, type TopicProgress, type TopicStatus } from '../lib/learningPath'
+import { buildRoute, hasPlacementTest, PLACEMENT_LEVELS, resetPlacement, ROUTE_LEVELS, savePlacement, type Placement, type TopicProgress, type TopicStatus } from '../lib/learningPath'
 import { lp } from '../lib/lang'
 
 const DOT: Record<TopicStatus, string> = {
@@ -26,7 +26,8 @@ export default function LearningPath({ progress, placement, onChange }: { progre
   }
 
   // A level picked by hand is stored like a test result that passed the level below it, with no scores.
-  function chooseLevel(i: number) {
+  function chooseLevel(level: (typeof PLACEMENT_LEVELS)[number]) {
+    const i = PLACEMENT_LEVELS.indexOf(level)
     const p: Placement = { passed: i === 0 ? null : PLACEMENT_LEVELS[i - 1], scores: {}, weak: [], date: new Date().toISOString() }
     savePlacement(p)
     onChange(p)
@@ -37,14 +38,18 @@ export default function LearningPath({ progress, placement, onChange }: { progre
       <div className="glass space-y-3 rounded-2xl p-4">
         <div>
           <p className="font-medium">Ваш маршрут</p>
-          <p className="text-sm text-white/60">
-            Найточніше маршрут складе <Link to={lp('/grammar/placement')} className="text-accent hover:underline">тест рівня</Link>. Якщо рівень ви знаєте, оберіть його самі: маршрут
-            почнеться з тем цього рівня.
-          </p>
+          {hasPlacementTest ? (
+            <p className="text-sm text-white/60">
+              Найточніше маршрут складе <Link to={lp('/grammar/placement')} className="text-accent hover:underline">тест рівня</Link>. Якщо рівень ви знаєте, оберіть його самі: маршрут
+              почнеться з тем цього рівня.
+            </p>
+          ) : (
+            <p className="text-sm text-white/60">Оберіть рівень: маршрут почнеться з тем цього рівня по порядку.</p>
+          )}
         </div>
         <div className="chip-row" role="group" aria-label="Рівень маршруту">
-          {PLACEMENT_LEVELS.map((l, i) => (
-            <button key={l} onClick={() => chooseLevel(i)} className="chip">
+          {ROUTE_LEVELS.map((l) => (
+            <button key={l} onClick={() => chooseLevel(l)} className="chip">
               {l}
             </button>
           ))}
@@ -62,9 +67,13 @@ export default function LearningPath({ progress, placement, onChange }: { progre
           Ваш маршрут <span className="text-white/60">· {route.level}</span>
         </p>
         <div className="flex items-center gap-2 text-xs text-white/55">
-          <Link to={lp('/grammar/placement')} className="hover:text-white">
-            {Object.keys(placement.scores).length > 0 ? `тест: ${placement.passed ?? 'A1'} · пройти ще раз` : 'рівень обрано вручну · пройти тест'}
-          </Link>
+          {hasPlacementTest ? (
+            <Link to={lp('/grammar/placement')} className="hover:text-white">
+              {Object.keys(placement.scores).length > 0 ? `тест: ${placement.passed ?? 'A1'} · пройти ще раз` : 'рівень обрано вручну · пройти тест'}
+            </Link>
+          ) : (
+            <span>рівень обрано вручну</span>
+          )}
           <span aria-hidden="true">·</span>
           <button onClick={reset} className="hover:text-white">
             скинути маршрут

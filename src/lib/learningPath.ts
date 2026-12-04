@@ -32,6 +32,19 @@ export interface Placement {
   date: string
 }
 
+/** Levels that have topics in the study language: a language being written (German A1 first) offers only these by hand. */
+export const ROUTE_LEVELS: Level[] = PLACEMENT_LEVELS.filter((l) => articles.some((a) => startLevel(a) === l))
+
+/**
+ * The test exists once the language has its hand-picked list (src/content/<lang>/placement.json). Without it the
+ * Grammar page offers the route from A1 or a level picked by hand, and no test: whole banks hold harder questions and
+ * questions with several right answers, which a test without «Мій варіант теж правильний» must not ask.
+ */
+export const hasPlacementTest = PLACEMENT_LEVELS.some((l) => (placementIds[l]?.length ?? 0) > 0)
+
+/** The levels the test walks through: those with a list (English: all of them), so it ends where the content ends. */
+export const TEST_LEVELS: Level[] = PLACEMENT_LEVELS.filter((l) => (placementIds[l]?.length ?? 0) > 0)
+
 /** The highest level with a passing score, scanning from A1 up. A weaker level in between does not cap it. */
 export function passedLevel(scores: Partial<Record<Level, number>>): Level | null {
   let passed: Level | null = null

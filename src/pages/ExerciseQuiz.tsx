@@ -381,6 +381,8 @@ function Marked({ parts, className }: { parts: DiffPart[]; className: string }) 
 function canOverride(q: Question, outcome: Outcome) {
   if (outcome.correct || outcome.given === '') return false
   if (q.type === 'fix') return !q.showRight && outcome.given !== q.wrong
+  // A strict gap answered in the wrong spelling (the note says so) was not another right answer.
+  if (q.type === 'fill' && q.strict && outcome.note) return false
   return q.type === 'fill' || q.type === 'order'
 }
 
@@ -628,8 +630,8 @@ function FillQ({ q, outcome, onAnswer }: QProps<Extract<Question, { type: 'fill'
   function submit(e: FormEvent) {
     e.preventDefault()
     if (outcome || value.trim() === '') return
-    const v = checkText(value, q.answer)
-    onAnswer({ correct: v.correct, given: value.trim(), ...(v.note && { note: v.note, spelled: v.spelled }) })
+    const v = checkText(value, q.answer, q.strict)
+    onAnswer({ correct: v.correct, given: value.trim(), ...(v.note && { note: v.note }), ...(v.spelled && { spelled: v.spelled }) })
   }
   return (
     <div className="space-y-3">
