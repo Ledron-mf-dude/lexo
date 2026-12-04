@@ -1,0 +1,300 @@
+{
+  "questions": [
+    {
+      "id": "conjunctions-1",
+      "type": "choice",
+      "q": "Mi hija estudia francés ___ inglés.",
+      "options": [
+        "e",
+        "y",
+        "u",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Перед словом на звук *i* (*inglés*) «і» — *e*: *francés e inglés*. *y* тут не пишуть, *u* — «або» перед *o*, а *a* — прийменник."
+    },
+    {
+      "id": "conjunctions-2",
+      "type": "choice",
+      "q": "¿Quieres siete ___ ocho naranjas?",
+      "options": [
+        "u",
+        "o",
+        "y",
+        "e"
+      ],
+      "answer": 0,
+      "why": "Перед словом на *o* (*ocho*) «або» — *u*: *siete u ocho*. *o o* не пишуть; *y* і *e* — «і», а тут вибір."
+    },
+    {
+      "id": "conjunctions-3",
+      "type": "choice",
+      "q": "Hoy no salgo ___ estoy enfermo.",
+      "options": [
+        "porque",
+        "por qué",
+        "pero",
+        "cuando"
+      ],
+      "answer": 0,
+      "why": "Причина — *porque*, одним словом без знака наголосу: *No salgo porque estoy enfermo.* *por qué* — питання «чому?», *pero* — протиставлення, *cuando* з *hoy* і хворобою тут не має змісту."
+    },
+    {
+      "id": "conjunctions-4",
+      "type": "choice",
+      "q": "¿___ estudias español? — Porque me gusta.",
+      "options": [
+        "Por qué",
+        "Porque",
+        "Por que",
+        "Qué"
+      ],
+      "answer": 0,
+      "why": "Питання «чому?» — два слова, друге зі знаком наголосу: *¿Por qué estudias español?* *Porque* — відповідь «тому що», *Por que* без знака не питає, а *¿Qué estudias?* — «що ти вивчаєш?», на нього не відповідають *porque*."
+    },
+    {
+      "id": "conjunctions-5",
+      "type": "choice",
+      "q": "Me gusta el café, ___ no me gusta el té.",
+      "options": [
+        "pero",
+        "porque",
+        "o",
+        "que"
+      ],
+      "answer": 0,
+      "why": "Протиставлення «а / але» — *pero*: *Me gusta el café, pero no me gusta el té.* *porque* — причина, *o* — вибір, *que* — «що» після *creo, dice*."
+    },
+    {
+      "id": "conjunctions-6",
+      "type": "choice",
+      "q": "___ hace calor, vamos a la playa.",
+      "options": [
+        "Cuando",
+        "Cuándo",
+        "Pero",
+        "O"
+      ],
+      "answer": 0,
+      "why": "«Коли» в розповіді — *cuando* без знака наголосу: *Cuando hace calor, vamos a la playa.* *¿Cuándo?* зі знаком — лише в питанні; *Pero* і *O* не можуть починати таке речення."
+    },
+    {
+      "id": "conjunctions-7",
+      "type": "choice",
+      "q": "Creo ___ Ana tiene razón.",
+      "options": [
+        "que",
+        "qué",
+        "de que",
+        "porque"
+      ],
+      "answer": 0,
+      "why": "Після *creo* — *que*, без знака наголосу й без *de*: *Creo que Ana tiene razón.* *qué* — питальне слово, *de que* після *creo* — помилка, *porque* — причина."
+    },
+    {
+      "id": "conjunctions-8",
+      "type": "choice",
+      "q": "Tengo un perro ___ un gato.",
+      "options": [
+        "y",
+        "e",
+        "u",
+        "pero"
+      ],
+      "answer": 0,
+      "why": "Додаємо — *y*: *un perro y un gato*. *e* — лише перед *i-, hi-*, *u* — «або» перед *o-*, а *pero un gato* не має змісту."
+    },
+    {
+      "id": "conjunctions-9",
+      "type": "choice",
+      "q": "Mi madre ___ Isabel son profesoras.",
+      "options": [
+        "e",
+        "y",
+        "u",
+        "a"
+      ],
+      "answer": 0,
+      "why": "*Isabel* починається на звук *i*, тому «і» — *e*: *Mi madre e Isabel*. *y* перед *i-* не пишуть, *u* — «або», *a* — прийменник."
+    },
+    {
+      "id": "conjunctions-10",
+      "type": "choice",
+      "q": "¿Quieres café ___ té?",
+      "options": [
+        "o",
+        "u",
+        "e",
+        "pero"
+      ],
+      "answer": 0,
+      "why": "Вибір — *o*: *¿Café o té?* *u* — лише перед словом на *o-*, *e* — «і» перед *i-*, *pero* — протиставлення."
+    },
+    {
+      "id": "conjunctions-11",
+      "type": "choice",
+      "q": "Un vaso de agua ___ hielo, por favor.",
+      "hint": "(з льодом — «вода і лід»)",
+      "options": [
+        "y",
+        "e",
+        "u",
+        "a"
+      ],
+      "answer": 0,
+      "why": "*hielo* починається на звук *ie*, а не *i*, тому лишається *y*: *agua y hielo*. *e* — лише перед звуком *i* (*hijo, inglés*), *u* — «або», *a* тут не підходить."
+    },
+    {
+      "id": "conjunctions-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No como carne porque soy vegetariano.",
+        "No como carne por qué soy vegetariano.",
+        "No como carne porqué soy vegetariano.",
+        "No como carne por que soy vegetariano."
+      ],
+      "answer": 0,
+      "why": "Причина — *porque*, одне слово без знака наголосу. *por qué* — питання «чому?», *porqué* — іменник «причина», а *por que* у такому реченні не пишуть."
+    },
+    {
+      "id": "conjunctions-13",
+      "type": "fill",
+      "q": "Estudio alemán ___ italiano.",
+      "hint": "(і)",
+      "answer": [
+        "e"
+      ],
+      "why": "Перед словом на *i-* «і» — *e*: *alemán e italiano*."
+    },
+    {
+      "id": "conjunctions-14",
+      "type": "fill",
+      "q": "No sé cuál quiero, ¿uno ___ otro?",
+      "hint": "(або)",
+      "answer": [
+        "u"
+      ],
+      "why": "Перед словом на *o-* «або» — *u*: *uno u otro*."
+    },
+    {
+      "id": "conjunctions-15",
+      "type": "fill",
+      "q": "Pienso ___ es una buena idea.",
+      "answer": [
+        "que"
+      ],
+      "why": "Після *pienso* — обов'язкове *que*: *Pienso que es una buena idea.*"
+    },
+    {
+      "id": "conjunctions-16",
+      "type": "fill",
+      "q": "No voy a clase ___ estoy enfermo.",
+      "hint": "(тому що)",
+      "answer": [
+        "porque"
+      ],
+      "why": "Причина — *porque*, одним словом без знака наголосу."
+    },
+    {
+      "id": "conjunctions-17",
+      "type": "fill",
+      "q": "___ llueve, leo en casa.",
+      "hint": "(коли)",
+      "answer": [
+        "Cuando"
+      ],
+      "why": "«Коли» в розповіді — *cuando*, без знака наголосу: *Cuando llueve, leo en casa.*"
+    },
+    {
+      "id": "conjunctions-18",
+      "type": "fill",
+      "q": "El piso es pequeño, ___ es muy bonito.",
+      "hint": "(але)",
+      "answer": [
+        "pero"
+      ],
+      "why": "Протиставлення — *pero*, з комою перед ним."
+    },
+    {
+      "id": "conjunctions-19",
+      "type": "order",
+      "words": [
+        "Cuando",
+        "llueve",
+        "leo",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "Cuando llueve, leo en casa",
+        "Leo en casa cuando llueve"
+      ],
+      "hint": "Коли йде дощ, я читаю вдома.",
+      "why": "Речення з *cuando* може стояти першим (тоді після нього кома) або другим."
+    },
+    {
+      "id": "conjunctions-20",
+      "type": "order",
+      "words": [
+        "Creo",
+        "que",
+        "Pablo",
+        "tiene",
+        "razón"
+      ],
+      "answer": [
+        "Creo que Pablo tiene razón"
+      ],
+      "hint": "Я думаю, що Пабло має рацію.",
+      "why": "*creo* + *que* + речення: *Creo que Pablo tiene razón.*"
+    },
+    {
+      "id": "conjunctions-21",
+      "type": "order",
+      "words": [
+        "Ana",
+        "e",
+        "Isabel",
+        "son",
+        "hermanas"
+      ],
+      "answer": [
+        "Ana e Isabel son hermanas"
+      ],
+      "hint": "Ана та Ісабель — сестри.",
+      "why": "*e* стоїть перед *Isabel*, бо це ім'я починається на звук *i*."
+    },
+    {
+      "id": "conjunctions-22",
+      "type": "order",
+      "words": [
+        "No",
+        "salgo",
+        "porque",
+        "llueve"
+      ],
+      "answer": [
+        "No salgo porque llueve"
+      ],
+      "hint": "Я не виходжу, бо йде дощ.",
+      "why": "*porque* стоїть після головного речення: *No salgo porque llueve.*"
+    },
+    {
+      "id": "conjunctions-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "caro",
+        "pero",
+        "muy",
+        "bonito"
+      ],
+      "answer": [
+        "Es caro, pero muy bonito"
+      ],
+      "hint": "Він дорогий, але дуже гарний.",
+      "why": "*pero* протиставляє дві частини, перед ним — кома."
+    }
+  ]
+}

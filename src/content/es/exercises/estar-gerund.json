@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "estar-gerund-1",
+      "type": "choice",
+      "q": "Ahora Pablo ___ la tele.",
+      "options": [
+        "está viendo",
+        "es viendo",
+        "está ve",
+        "viendo está"
+      ],
+      "answer": 0,
+      "why": "Дія саме зараз — *estar* + gerundio: *Pablo está viendo la tele.* З *ser* gerundio не вживають; *está ve* поєднує дві особові форми; *estar* стоїть перед gerundio."
+    },
+    {
+      "id": "estar-gerund-2",
+      "type": "choice",
+      "q": "Estamos ___ la cena.",
+      "options": [
+        "preparando",
+        "preparendo",
+        "preparado",
+        "preparar"
+      ],
+      "answer": 0,
+      "why": "*preparar* закінчується на -ar, тому gerundio — *preparando*: *Estamos preparando la cena.* *-endo* такого закінчення немає, *preparado* — participio, а після *estamos* інфінітив не ставлять."
+    },
+    {
+      "id": "estar-gerund-3",
+      "type": "choice",
+      "q": "Los niños están ___ en el jardín.",
+      "options": [
+        "jugando",
+        "juegando",
+        "jugiendo",
+        "juegan"
+      ],
+      "answer": 0,
+      "why": "*jugar* — дієслово на -ar: *jugando*. Зміна *u → ue* буває лише в presente (*juegan*), у gerundio її немає; *-iendo* — для -er та -ir."
+    },
+    {
+      "id": "estar-gerund-4",
+      "type": "choice",
+      "q": "Mi abuela está ___ el periódico.",
+      "options": [
+        "leyendo",
+        "leiendo",
+        "leendo",
+        "leído"
+      ],
+      "answer": 0,
+      "why": "У *leer* перед закінченням стоїть голосна, тому *-iendo* стає *-yendo*: *leyendo*. *leiendo* і *leendo* таких форм немає, *leído* — participio."
+    },
+    {
+      "id": "estar-gerund-5",
+      "type": "choice",
+      "q": "Silencio, por favor: el bebé está ___.",
+      "options": [
+        "durmiendo",
+        "dormiendo",
+        "duermiendo",
+        "dormir"
+      ],
+      "answer": 0,
+      "why": "*dormir* у gerundio змінює *o* на *u*: *durmiendo*. *dormiendo* — без цієї зміни, *duermiendo* — з дифтонгом presente, а інфінітив після *está* не ставлять."
+    },
+    {
+      "id": "estar-gerund-6",
+      "type": "choice",
+      "q": "¿Qué ___ haciendo vosotros?",
+      "options": [
+        "estáis",
+        "estás",
+        "sois",
+        "están"
+      ],
+      "answer": 0,
+      "why": "*vosotros* — *estáis*: *¿Qué estáis haciendo?* *estás* — для *tú*, *están* — для *ellos* чи *ustedes*, а з *ser* gerundio не вживають."
+    },
+    {
+      "id": "estar-gerund-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Tengo dos hermanos.",
+        "Estoy teniendo dos hermanos.",
+        "Tengo teniendo dos hermanos.",
+        "Estoy tengo dos hermanos."
+      ],
+      "answer": 0,
+      "why": "*tener* означає стан, а не процес, тому лише presente: *Tengo dos hermanos.* *Estoy teniendo* так не кажуть, а дві особові форми поспіль неможливі."
+    },
+    {
+      "id": "estar-gerund-8",
+      "type": "choice",
+      "q": "Perdone, ¿___ dónde está la estación?",
+      "hint": "(Ви знаєте)",
+      "options": [
+        "sabe",
+        "está sabiendo",
+        "sabiendo",
+        "es sabiendo"
+      ],
+      "answer": 0,
+      "why": "*saber* — знання, стан, тому presente: *¿Sabe dónde está la estación?* (*usted*). *saber* з *estar* + gerundio не вживають, а gerundio без *estar* не буває присудком."
+    },
+    {
+      "id": "estar-gerund-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Me estoy duchando.",
+        "Estoy me duchando.",
+        "Me estoy duchándome.",
+        "Estoy duchando me."
+      ],
+      "answer": 0,
+      "why": "Займенник стоїть перед *estar* або разом з gerundio: *Me estoy duchando* (= *Estoy duchándome*). Між *estoy* і gerundio його не ставлять, двічі теж, а окремо після gerundio не пишуть."
+    },
+    {
+      "id": "estar-gerund-10",
+      "type": "choice",
+      "q": "Оберіть правильно написане речення.",
+      "options": [
+        "Estoy duchándome.",
+        "Estoy duchandome.",
+        "Estoy duchandóme.",
+        "Estoy duchándo me."
+      ],
+      "answer": 0,
+      "why": "Коли займенник приєднується до gerundio, наголос лишається на *a* і позначається знаком: *duchándome*. Без знака слово читалося б з іншим наголосом; *me* окремо після gerundio не пишеться."
+    },
+    {
+      "id": "estar-gerund-11",
+      "type": "choice",
+      "q": "¿Dónde está Lucía? — En su habitación. ___ música.",
+      "options": [
+        "Está escuchando",
+        "Es escuchando",
+        "Está escuchado",
+        "Escuchando es"
+      ],
+      "answer": 0,
+      "why": "Дія саме зараз — *estar* + gerundio: *Está escuchando música.* *ser* з gerundio не поєднується, а *escuchado* — participio."
+    },
+    {
+      "id": "estar-gerund-12",
+      "type": "choice",
+      "q": "Este mes mi hermana ___ en un hotel de Málaga.",
+      "options": [
+        "está trabajando",
+        "es trabajando",
+        "está trabaja",
+        "trabajando"
+      ],
+      "answer": 0,
+      "why": "Тимчасова ситуація (*este mes*) — *estar* + gerundio: *Este mes mi hermana está trabajando en un hotel.* З *ser* gerundio не вживають, *está trabaja* — дві особові форми, а без *estar* речення не має присудка."
+    },
+    {
+      "id": "estar-gerund-13",
+      "type": "choice",
+      "q": "El camarero está ___ (подає) los platos.",
+      "options": [
+        "sirviendo",
+        "serviendo",
+        "sirvendo",
+        "servido"
+      ],
+      "answer": 0,
+      "why": "*servir* у gerundio змінює *e* на *i*: *sirviendo*. *serviendo* — без цієї зміни, *sirvendo* — без *i* в закінченні, *servido* — participio."
+    },
+    {
+      "id": "estar-gerund-14",
+      "type": "fill",
+      "q": "Mis padres ___ (estar) cenando.",
+      "answer": [
+        "están"
+      ],
+      "why": "*mis padres* — «вони», тому *están*: *Mis padres están cenando.*"
+    },
+    {
+      "id": "estar-gerund-15",
+      "type": "fill",
+      "q": "Ahora yo ___ (hablar) por teléfono.",
+      "hint": "(estar + gerundio)",
+      "answer": [
+        "estoy hablando"
+      ],
+      "why": "*yo* — *estoy*, *hablar* — *hablando*: *Ahora estoy hablando por teléfono.*"
+    },
+    {
+      "id": "estar-gerund-16",
+      "type": "fill",
+      "q": "Ana está ___ (escribir) un correo.",
+      "answer": [
+        "escribiendo"
+      ],
+      "why": "Дієслова на -ir мають gerundio на *-iendo*: *escribiendo*."
+    },
+    {
+      "id": "estar-gerund-17",
+      "type": "fill",
+      "q": "¿Qué estás ___ (decir)?",
+      "answer": [
+        "diciendo"
+      ],
+      "why": "*decir* у gerundio змінює *e* на *i*: *diciendo*."
+    },
+    {
+      "id": "estar-gerund-18",
+      "type": "fill",
+      "q": "Carlos está ___ (pedir) la cuenta.",
+      "answer": [
+        "pidiendo"
+      ],
+      "why": "*pedir* у gerundio змінює *e* на *i*: *pidiendo*, як і в *pido*."
+    },
+    {
+      "id": "estar-gerund-19",
+      "type": "fill",
+      "q": "¿Me estás ___ (oír)? Hay mucho ruido.",
+      "answer": [
+        "oyendo"
+      ],
+      "why": "У *oír* перед закінченням голосна, тому *-iendo* стає *-yendo*: *oyendo*."
+    },
+    {
+      "id": "estar-gerund-20",
+      "type": "fill",
+      "q": "Un momento, estoy ___ (lavarse) las manos.",
+      "answer": [
+        "lavándome"
+      ],
+      "why": "Займенник *me* (бо *estoy* — «я») приєднуємо до gerundio, і з'являється знак наголосу: *lavándome*. Можна сказати й *Me estoy lavando las manos*."
+    },
+    {
+      "id": "estar-gerund-21",
+      "type": "order",
+      "words": [
+        "Estoy",
+        "leyendo",
+        "un",
+        "libro"
+      ],
+      "answer": [
+        "Estoy leyendo un libro"
+      ],
+      "hint": "Я читаю книжку.",
+      "why": "*estar* і gerundio стоять поруч, додаток — після них: *Estoy leyendo un libro.*"
+    },
+    {
+      "id": "estar-gerund-22",
+      "type": "order",
+      "words": [
+        "Qué",
+        "estás",
+        "haciendo"
+      ],
+      "answer": [
+        "Qué estás haciendo"
+      ],
+      "hint": "Що ти робиш?",
+      "why": "Питальне слово — на початку, далі *estar* і gerundio: *¿Qué estás haciendo?*"
+    },
+    {
+      "id": "estar-gerund-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "estoy",
+        "duchando"
+      ],
+      "answer": [
+        "Me estoy duchando"
+      ],
+      "hint": "Я приймаю душ.",
+      "why": "Займенник *me* стоїть перед *estoy*, коли він не приєднаний до gerundio: *Me estoy duchando.*"
+    },
+    {
+      "id": "estar-gerund-24",
+      "type": "order",
+      "words": [
+        "Los",
+        "niños",
+        "están",
+        "durmiendo"
+      ],
+      "answer": [
+        "Los niños están durmiendo"
+      ],
+      "hint": "Діти сплять.",
+      "why": "Підмет, *están* (бо *los niños* — «вони») і gerundio *durmiendo*: *Los niños están durmiendo.*"
+    },
+    {
+      "id": "estar-gerund-25",
+      "type": "order",
+      "words": [
+        "Ahora",
+        "no",
+        "estoy",
+        "trabajando"
+      ],
+      "answer": [
+        "Ahora no estoy trabajando",
+        "No estoy trabajando ahora"
+      ],
+      "hint": "Зараз я не працюю.",
+      "why": "*no* стоїть перед *estar*: *No estoy trabajando.* *ahora* — на початку або в кінці."
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "adverbs-frequency-1",
+      "type": "choice",
+      "q": "Soy vegetariana: ___ como carne.",
+      "options": [
+        "nunca",
+        "siempre",
+        "a menudo",
+        "a veces"
+      ],
+      "answer": 0,
+      "why": "Вегетаріанка не їсть м'яса — *nunca*: *Nunca como carne.* *siempre*, *a menudo* і *a veces* суперечать першій частині речення."
+    },
+    {
+      "id": "adverbs-frequency-2",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Nunca veo la tele.",
+        "No nunca veo la tele.",
+        "Nunca no veo la tele.",
+        "Veo nunca la tele."
+      ],
+      "answer": 0,
+      "why": "*nunca* перед дієсловом — без *no*: *Nunca veo la tele.* *No nunca* і *Nunca no* — зайве *no*; *nunca* після дієслова вимагає *no* перед ним: *No veo nunca la tele*."
+    },
+    {
+      "id": "adverbs-frequency-3",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No voy nunca al cine.",
+        "Voy nunca al cine.",
+        "No nunca voy al cine.",
+        "Nunca no voy al cine."
+      ],
+      "answer": 0,
+      "why": "*nunca* після дієслова — тоді перед дієсловом *no*: *No voy nunca al cine.* Без *no* так не кажуть, а *no* поруч з *nunca* перед дієсловом — помилка."
+    },
+    {
+      "id": "adverbs-frequency-4",
+      "type": "choice",
+      "q": "Voy al gimnasio dos ___ a la semana.",
+      "options": [
+        "veces",
+        "vez",
+        "vezes",
+        "vecez"
+      ],
+      "answer": 0,
+      "why": "Після *dos* — множина: *vez* → *veces* (*z* змінюється на *c* перед *e*). *vez* — однина, *vezes* і *vecez* написані неправильно."
+    },
+    {
+      "id": "adverbs-frequency-5",
+      "type": "choice",
+      "q": "Desayuno en casa todos ___ días.",
+      "options": [
+        "los",
+        "las",
+        "el",
+        "de"
+      ],
+      "answer": 0,
+      "why": "«Щодня» — *todos los días*: *días* — чоловічий рід (хоч і на *-a*), множина. *las* — жіночий рід, *el* — однина, *de* тут не потрібне."
+    },
+    {
+      "id": "adverbs-frequency-6",
+      "type": "choice",
+      "q": "Mi madre llama a mi abuela ___ las semanas.",
+      "options": [
+        "todas",
+        "todos",
+        "toda",
+        "cada"
+      ],
+      "answer": 0,
+      "why": "*todo* узгоджується з *las semanas* (жіночий рід, множина): *todas las semanas*. *todos* — чоловічий рід, *toda* — однина, а *cada* не вживають з артиклем і множиною (*cada semana*)."
+    },
+    {
+      "id": "adverbs-frequency-7",
+      "type": "choice",
+      "q": "¿Con qué ___ vas al médico?",
+      "options": [
+        "frecuencia",
+        "veces",
+        "vez",
+        "tiempo"
+      ],
+      "answer": 0,
+      "why": "«Як часто?» — *¿Con qué frecuencia…?* *¿Con qué veces / vez / tiempo?* так не питають; можна *¿Cuántas veces…?*, але без *con qué*."
+    },
+    {
+      "id": "adverbs-frequency-8",
+      "type": "choice",
+      "q": "Ana va a la piscina tres veces ___ semana.",
+      "options": [
+        "a la",
+        "de la",
+        "la",
+        "con la"
+      ],
+      "answer": 0,
+      "why": "«Тричі на тиждень» — *tres veces a la semana* (або *por semana*). *de la*, *con la* і просто *la* частоту не передають."
+    },
+    {
+      "id": "adverbs-frequency-9",
+      "type": "choice",
+      "q": "Me encanta el cine: voy muy ___.",
+      "options": [
+        "a menudo",
+        "nunca",
+        "casi nunca",
+        "una vez"
+      ],
+      "answer": 0,
+      "why": "Хто обожнює кіно, ходить туди часто — *muy a menudo*. *muy* не ставлять перед *nunca*, *casi nunca* чи *una vez*, і за змістом вони тут не підходять."
+    },
+    {
+      "id": "adverbs-frequency-10",
+      "type": "choice",
+      "q": "No me gusta mucho el café: casi ___ lo bebo.",
+      "options": [
+        "nunca",
+        "siempre",
+        "veces",
+        "a menudo"
+      ],
+      "answer": 0,
+      "why": "Кава не дуже подобається — *casi nunca lo bebo*. *casi siempre* суперечить першій частині, *casi veces* і *casi a menudo* не кажуть."
+    },
+    {
+      "id": "adverbs-frequency-11",
+      "type": "choice",
+      "q": "___ ceno a las nueve, pero hoy ceno a las diez.",
+      "options": [
+        "Normalmente",
+        "Nunca",
+        "Casi nunca",
+        "Una vez"
+      ],
+      "answer": 0,
+      "why": "«Зазвичай…, але сьогодні» — *Normalmente*. *Nunca* і *Casi nunca* означали б, що о дев'ятій я не вечеряю, а *Una vez* — одна подія, не звичка."
+    },
+    {
+      "id": "adverbs-frequency-12",
+      "type": "choice",
+      "q": "Trabajo mucho y no ___ tengo tiempo para leer.",
+      "options": [
+        "siempre",
+        "nunca",
+        "a veces",
+        "a menudo"
+      ],
+      "answer": 0,
+      "why": "*no siempre* — «не завжди»: *no siempre tengo tiempo.* *no nunca* — зайве заперечення, а *no* перед *a veces* чи *a menudo* так не ставлять."
+    },
+    {
+      "id": "adverbs-frequency-13",
+      "type": "fill",
+      "q": "Voy a clase de baile dos ___ a la semana.",
+      "answer": [
+        "veces"
+      ],
+      "why": "Множина від *vez* — *veces*: *dos veces a la semana*."
+    },
+    {
+      "id": "adverbs-frequency-14",
+      "type": "fill",
+      "q": "Nunca ___ (comer) carne.",
+      "hint": "(я)",
+      "answer": [
+        "como"
+      ],
+      "why": "*nunca* перед дієсловом — без *no*: *Nunca como carne.* *yo* — *como*."
+    },
+    {
+      "id": "adverbs-frequency-15",
+      "type": "fill",
+      "q": "Estudio español todos los ___.",
+      "hint": "(щодня)",
+      "answer": [
+        "días"
+      ],
+      "why": "«Щодня» — *todos los días*."
+    },
+    {
+      "id": "adverbs-frequency-16",
+      "type": "fill",
+      "q": "¿Con qué ___ vas al cine?",
+      "answer": [
+        "frecuencia"
+      ],
+      "why": "«Як часто?» — *¿Con qué frecuencia…?*"
+    },
+    {
+      "id": "adverbs-frequency-17",
+      "type": "fill",
+      "q": "Pablo ___ va al médico: está muy sano.",
+      "hint": "(майже ніколи)",
+      "answer": [
+        "casi nunca"
+      ],
+      "why": "«Майже ніколи» — *casi nunca*, перед дієсловом без *no*: *Pablo casi nunca va al médico.*"
+    },
+    {
+      "id": "adverbs-frequency-18",
+      "type": "fill",
+      "q": "No veo la tele ___.",
+      "hint": "(ніколи)",
+      "answer": [
+        "nunca"
+      ],
+      "why": "*nunca* після дієслова — тоді перед дієсловом *no*: *No veo la tele nunca.*"
+    },
+    {
+      "id": "adverbs-frequency-19",
+      "type": "order",
+      "words": [
+        "Nunca",
+        "bebo",
+        "café"
+      ],
+      "answer": [
+        "Nunca bebo café"
+      ],
+      "hint": "Я ніколи не п'ю каву.",
+      "why": "*nunca* на початку, без *no*: *Nunca bebo café.*"
+    },
+    {
+      "id": "adverbs-frequency-20",
+      "type": "order",
+      "words": [
+        "Siempre",
+        "desayuno",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "Siempre desayuno en casa",
+        "Desayuno siempre en casa",
+        "Desayuno en casa siempre"
+      ],
+      "hint": "Я завжди снідаю вдома.",
+      "why": "*siempre* стоїть на початку, після дієслова або в кінці речення."
+    },
+    {
+      "id": "adverbs-frequency-21",
+      "type": "order",
+      "words": [
+        "Voy",
+        "al",
+        "gimnasio",
+        "dos",
+        "veces",
+        "a",
+        "la",
+        "semana"
+      ],
+      "answer": [
+        "Voy al gimnasio dos veces a la semana",
+        "Dos veces a la semana voy al gimnasio"
+      ],
+      "hint": "Я ходжу в спортзал двічі на тиждень.",
+      "why": "*dos veces a la semana* — у кінці або на початку речення."
+    },
+    {
+      "id": "adverbs-frequency-22",
+      "type": "order",
+      "words": [
+        "No",
+        "como",
+        "nunca",
+        "pescado"
+      ],
+      "answer": [
+        "No como nunca pescado",
+        "No como pescado nunca"
+      ],
+      "hint": "Я ніколи не їм риби.",
+      "why": "*nunca* після дієслова, тому *no* — перед дієсловом. *nunca* може стояти перед додатком або в кінці."
+    },
+    {
+      "id": "adverbs-frequency-23",
+      "type": "order",
+      "words": [
+        "A",
+        "veces",
+        "leo",
+        "en",
+        "el",
+        "parque"
+      ],
+      "answer": [
+        "A veces leo en el parque",
+        "Leo en el parque a veces"
+      ],
+      "hint": "Іноді я читаю в парку.",
+      "why": "*a veces* — на початку або в кінці речення."
+    },
+    {
+      "id": "adverbs-frequency-24",
+      "type": "order",
+      "words": [
+        "Con",
+        "qué",
+        "frecuencia",
+        "vas",
+        "al",
+        "cine"
+      ],
+      "answer": [
+        "Con qué frecuencia vas al cine"
+      ],
+      "hint": "Як часто ти ходиш у кіно?",
+      "why": "Питальний вираз *¿Con qué frecuencia…?* — на початку, далі дієслово."
+    }
+  ]
+}

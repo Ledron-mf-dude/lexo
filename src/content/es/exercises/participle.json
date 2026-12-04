@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "id": "participle-1",
+      "type": "choice",
+      "q": "Hoy hemos ___ paella.",
+      "options": [
+        "comido",
+        "comado",
+        "comida",
+        "comidos"
+      ],
+      "answer": 0,
+      "why": "*comer* — дієслово на -er, тому *-ido*: *comido*. *-ado* — лише для -ar; після *hemos* participio не узгоджується, тому не *comida* і не *comidos*."
+    },
+    {
+      "id": "participle-2",
+      "type": "choice",
+      "q": "¿Has ___ la película?",
+      "options": [
+        "visto",
+        "vido",
+        "veído",
+        "vista"
+      ],
+      "answer": 0,
+      "why": "*ver* має неправильне participio *visto*. *vido* і *veído* — вигадані «правильні» форми, а *vista* після *has* неможлива: тут participio не змінюється."
+    },
+    {
+      "id": "participle-3",
+      "type": "choice",
+      "q": "Ya he ___ los deberes.",
+      "options": [
+        "hecho",
+        "hacido",
+        "echo",
+        "hecha"
+      ],
+      "answer": 0,
+      "why": "*hacer* → *hecho*, з *h*. *hacido* — неіснуюча «правильна» форма, *echo* без *h* — від іншого дієслова (*echar*), а *hecha* після *he* неможлива."
+    },
+    {
+      "id": "participle-4",
+      "type": "choice",
+      "q": "Pablo ha ___ una carta a su abuela.",
+      "options": [
+        "escrito",
+        "escribido",
+        "escrita",
+        "escribo"
+      ],
+      "answer": 0,
+      "why": "*escribir* → *escrito* (неправильне). *escribido* за правилом не утворюють, *escrita* після *ha* не узгоджують, *escribo* — presente."
+    },
+    {
+      "id": "participle-5",
+      "type": "choice",
+      "q": "Hace calor y la ventana está ___.",
+      "options": [
+        "abierta",
+        "abierto",
+        "abrida",
+        "abierte"
+      ],
+      "answer": 0,
+      "why": "Після *estar* participio — прикметник і узгоджується: *la ventana* жіночого роду, тому *abierta*. *abierto* — чоловічий рід, *abrida* — неіснуюча «правильна» форма, *abierte* такого закінчення немає."
+    },
+    {
+      "id": "participle-6",
+      "type": "choice",
+      "q": "Hoy es domingo y los bancos están ___.",
+      "options": [
+        "cerrados",
+        "cerrado",
+        "cerradas",
+        "cerrada"
+      ],
+      "answer": 0,
+      "why": "*los bancos* — чоловічий рід, множина, тому *cerrados*. Після *estar* participio узгоджується; *cerradas* і *cerrada* — жіночий рід, *cerrado* — однина."
+    },
+    {
+      "id": "participle-7",
+      "type": "choice",
+      "q": "Lucía y Marta han ___ a las ocho.",
+      "options": [
+        "salido",
+        "salidas",
+        "salida",
+        "salidos"
+      ],
+      "answer": 0,
+      "why": "Після *han* participio завжди на *-o*, без узгодження з підметом: *Lucía y Marta han salido.* *salidas, salida, salidos* узгоджували б його, а в perfecto цього не роблять."
+    },
+    {
+      "id": "participle-8",
+      "type": "choice",
+      "q": "No puedo llamar: mi móvil está ___.",
+      "hint": "(зламаний)",
+      "options": [
+        "roto",
+        "rompido",
+        "rota",
+        "rompe"
+      ],
+      "answer": 0,
+      "why": "*romper* → *roto* (неправильне), *el móvil* чоловічого роду: *Mi móvil está roto.* *rompido* не кажуть, *rota* — жіночий рід, *rompe* — presente."
+    },
+    {
+      "id": "participle-9",
+      "type": "choice",
+      "q": "He ___ un libro muy bueno.",
+      "hint": "(прочитав — правильне написання)",
+      "options": [
+        "leído",
+        "leido",
+        "leeído",
+        "lido"
+      ],
+      "answer": 0,
+      "why": "*leer* → *leído*: перед *-ido* стоїть голосна *e*, тому на *í* ставимо знак наголосу. *leido* без знака — помилка написання, *leeído* і *lido* таких форм немає."
+    },
+    {
+      "id": "participle-10",
+      "type": "choice",
+      "q": "¿Quién ha ___ la mesa? Ya podemos comer.",
+      "hint": "(накрив — poner la mesa)",
+      "options": [
+        "puesto",
+        "ponido",
+        "poniendo",
+        "puesta"
+      ],
+      "answer": 0,
+      "why": "*poner* → *puesto* (неправильне): *¿Quién ha puesto la mesa?* *ponido* не існує, *poniendo* — gerundio, *puesta* після *ha* не узгоджують."
+    },
+    {
+      "id": "participle-11",
+      "type": "choice",
+      "q": "Mis abuelos ya han ___ de las vacaciones.",
+      "options": [
+        "vuelto",
+        "volvido",
+        "vueltos",
+        "volviendo"
+      ],
+      "answer": 0,
+      "why": "*volver* → *vuelto* (неправильне). *volvido* — неіснуюча «правильна» форма, *vueltos* після *han* не узгоджують, *volviendo* — gerundio."
+    },
+    {
+      "id": "participle-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "La tienda está abierta.",
+        "La tienda está abierto.",
+        "La tienda está abrida.",
+        "La tienda es abrida."
+      ],
+      "answer": 0,
+      "why": "Після *estar* participio узгоджується з *la tienda* (жіночий рід): *abierta*. *abierto* — чоловічий рід, а *abrida* — неіснуюча «правильна» форма від *abrir*."
+    },
+    {
+      "id": "participle-13",
+      "type": "fill",
+      "q": "Hoy hemos ___ (trabajar) mucho.",
+      "answer": [
+        "trabajado"
+      ],
+      "why": "Дієслово на -ar → *-ado*: *trabajado*. Після *hemos* форма не змінюється."
+    },
+    {
+      "id": "participle-14",
+      "type": "fill",
+      "q": "¿Has ___ (beber) agua hoy?",
+      "answer": [
+        "bebido"
+      ],
+      "why": "Дієслово на -er → *-ido*: *bebido*."
+    },
+    {
+      "id": "participle-15",
+      "type": "fill",
+      "q": "¿Qué te ha ___ (decir) Ana?",
+      "answer": [
+        "dicho"
+      ],
+      "why": "*decir* має неправильне participio *dicho*."
+    },
+    {
+      "id": "participle-16",
+      "type": "fill",
+      "q": "Nunca he ___ (estar) en México.",
+      "answer": [
+        "estado"
+      ],
+      "why": "*estar* у participio правильне: *estado*. *He estado* — «я бував»."
+    },
+    {
+      "id": "participle-17",
+      "type": "fill",
+      "q": "¿Has ___ (oír) la noticia?",
+      "answer": [
+        "oído"
+      ],
+      "why": "*oír* → *oído*: перед *-ido* стоїть голосна, тому *í* зі знаком наголосу."
+    },
+    {
+      "id": "participle-18",
+      "type": "fill",
+      "q": "Hace calor y todas las ventanas están ___ (abrir).",
+      "answer": [
+        "abiertas"
+      ],
+      "why": "*abrir* → *abierto*; після *estar* узгоджуємо з *las ventanas* (жіночий рід, множина): *abiertas*."
+    },
+    {
+      "id": "participle-19",
+      "type": "fill",
+      "q": "Ya podemos cenar: la cena está ___ (hacer).",
+      "answer": [
+        "hecha"
+      ],
+      "why": "*hacer* → *hecho*; після *estar* узгоджуємо з *la cena* (жіночий рід): *La cena está hecha.*"
+    },
+    {
+      "id": "participle-20",
+      "type": "order",
+      "words": [
+        "He",
+        "visto",
+        "a",
+        "Marta",
+        "hoy"
+      ],
+      "answer": [
+        "He visto a Marta hoy",
+        "Hoy he visto a Marta"
+      ],
+      "hint": "Сьогодні я бачив Марту.",
+      "why": "*he* і participio *visto* стоять разом; перед людиною — особове *a*; *hoy* — на початку або в кінці."
+    },
+    {
+      "id": "participle-21",
+      "type": "order",
+      "words": [
+        "La",
+        "puerta",
+        "está",
+        "abierta"
+      ],
+      "answer": [
+        "La puerta está abierta"
+      ],
+      "hint": "Двері відчинені.",
+      "why": "*estar* + participio як прикметник, узгоджений з *la puerta*: *abierta*."
+    },
+    {
+      "id": "participle-22",
+      "type": "order",
+      "words": [
+        "Ya",
+        "hemos",
+        "comido"
+      ],
+      "answer": [
+        "Ya hemos comido",
+        "Hemos comido ya"
+      ],
+      "hint": "Ми вже поїли.",
+      "why": "*hemos* і *comido* не розділяються; *ya* — перед ними або в кінці."
+    },
+    {
+      "id": "participle-23",
+      "type": "order",
+      "words": [
+        "Has",
+        "hecho",
+        "los",
+        "deberes"
+      ],
+      "answer": [
+        "Has hecho los deberes"
+      ],
+      "hint": "Ти зробив домашнє завдання?",
+      "why": "*has* + *hecho* (від *hacer*), далі додаток: *¿Has hecho los deberes?*"
+    },
+    {
+      "id": "participle-24",
+      "type": "order",
+      "words": [
+        "Las",
+        "tiendas",
+        "están",
+        "cerradas"
+      ],
+      "answer": [
+        "Las tiendas están cerradas"
+      ],
+      "hint": "Магазини зачинені.",
+      "why": "Після *estar* participio узгоджується з *las tiendas*: *cerradas*."
+    }
+  ]
+}

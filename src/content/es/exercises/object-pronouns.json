@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "object-pronouns-1",
+      "type": "choice",
+      "q": "¿Compras el pan? — Sí, ___ compro.",
+      "options": [
+        "lo",
+        "la",
+        "el",
+        "los"
+      ],
+      "answer": 0,
+      "why": "*el pan* — чоловічий рід, однина, тому *lo*: *Sí, lo compro.* *la* — для слова жіночого роду, *los* — для множини, а артикль *el* не замінює іменник."
+    },
+    {
+      "id": "object-pronouns-2",
+      "type": "choice",
+      "q": "¿Tienes la llave? — Sí, ___ tengo.",
+      "options": [
+        "la",
+        "lo",
+        "las",
+        "el"
+      ],
+      "answer": 0,
+      "why": "*la llave* — жіночий рід, однина, тому *la*: *Sí, la tengo.* *lo* — для чоловічого роду, *las* — для кількох ключів, *el* — артикль, а не займенник."
+    },
+    {
+      "id": "object-pronouns-3",
+      "type": "choice",
+      "q": "¿Dónde están mis llaves? No ___ veo.",
+      "options": [
+        "las",
+        "los",
+        "la",
+        "lo"
+      ],
+      "answer": 0,
+      "why": "*mis llaves* — жіночий рід, множина, тому *las*: *No las veo.* *los* — для чоловічого роду, *la* і *lo* — для однини."
+    },
+    {
+      "id": "object-pronouns-4",
+      "type": "choice",
+      "q": "¿Ves a Pablo y a Juan? — Sí, ___ veo.",
+      "options": [
+        "los",
+        "las",
+        "lo",
+        "la"
+      ],
+      "answer": 0,
+      "why": "Двоє чоловіків — «їх», чоловічий рід, множина: *Sí, los veo.* *las* — лише для жінок, *lo* і *la* — для однієї людини."
+    },
+    {
+      "id": "object-pronouns-5",
+      "type": "choice",
+      "q": "¿___ esperas un momento, por favor?",
+      "hint": "(мене)",
+      "options": [
+        "Me",
+        "Mí",
+        "Mi",
+        "Yo"
+      ],
+      "answer": 0,
+      "why": "«Мене» перед дієсловом — *me*: *¿Me esperas un momento?* *mí* вживають лише після прийменника (*para mí*), *mi* — «мій», *yo* — підмет «я»."
+    },
+    {
+      "id": "object-pronouns-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No lo tengo.",
+        "Lo no tengo.",
+        "No tengo lo.",
+        "Tengo no lo."
+      ],
+      "answer": 0,
+      "why": "Займенник стоїть перед особовою формою дієслова, а *no* — перед займенником: *No lo tengo.* *Lo no tengo* міняє місцями *no* і *lo*; після особової форми *lo* не ставлять."
+    },
+    {
+      "id": "object-pronouns-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Voy a comprarlo mañana.",
+        "Voy a lo comprar mañana.",
+        "Voy lo a comprar mañana.",
+        "Voy a comprar lo mañana."
+      ],
+      "answer": 0,
+      "why": "З інфінітивом займенник пишеться в кінці разом з ним — *comprarlo* — або стоїть перед *voy*: *Lo voy a comprar mañana.* Між *voy* і *a* чи між *a* і інфінітивом він не стоїть, а окремо після інфінітива не пишеться."
+    },
+    {
+      "id": "object-pronouns-8",
+      "type": "choice",
+      "q": "Este café es para ___.",
+      "hint": "(мене)",
+      "options": [
+        "mí",
+        "me",
+        "mi",
+        "yo"
+      ],
+      "answer": 0,
+      "why": "Після прийменника *para* — форма *mí* зі знаком наголосу: *Este café es para mí.* *me* стоїть лише перед дієсловом, *mi* без знака — «мій», *yo* після прийменника не вживають."
+    },
+    {
+      "id": "object-pronouns-9",
+      "type": "choice",
+      "q": "¿Vienes al cine ___?",
+      "hint": "(зі мною)",
+      "options": [
+        "conmigo",
+        "con mí",
+        "con me",
+        "con yo"
+      ],
+      "answer": 0,
+      "why": "*con* + *mí* зливаються в одне слово — *conmigo*: *¿Vienes al cine conmigo?* *con mí*, *con me* і *con yo* не кажуть."
+    },
+    {
+      "id": "object-pronouns-10",
+      "type": "choice",
+      "q": "Señora García, ___ espero en la recepción.",
+      "hint": "(Вас)",
+      "options": [
+        "la",
+        "lo",
+        "te",
+        "os"
+      ],
+      "answer": 0,
+      "why": "Ввічливе «Вас» до жінки — *la*, як «її»: *Señora García, la espero.* *lo* — до чоловіка, *te* — до знайомого на «ти», *os* — «вас» до кількох людей."
+    },
+    {
+      "id": "object-pronouns-11",
+      "type": "choice",
+      "q": "¿La leche? ___ compro en el supermercado.",
+      "options": [
+        "La",
+        "Lo",
+        "Las",
+        "Los"
+      ],
+      "answer": 0,
+      "why": "*la leche* жіночого роду, хоч «молоко» українською середнього, тому *La compro*. *Lo* — для слів чоловічого роду, *Las* і *Los* — для множини."
+    },
+    {
+      "id": "object-pronouns-12",
+      "type": "choice",
+      "q": "Mañana ___ llamo por teléfono.",
+      "hint": "(тобі)",
+      "options": [
+        "te",
+        "ti",
+        "tu",
+        "a tú"
+      ],
+      "answer": 0,
+      "why": "*llamar* має прямий додаток, і перед дієсловом стоїть *te*: *Mañana te llamo.* *ti* — лише після прийменника, *tu* — «твій», *a tú* не кажуть."
+    },
+    {
+      "id": "object-pronouns-13",
+      "type": "choice",
+      "q": "¿Conoces a Lucía? — Sí, ___ conozco bien.",
+      "options": [
+        "la",
+        "lo",
+        "ella",
+        "las"
+      ],
+      "answer": 0,
+      "why": "*Lucía* — одна жінка, тому *la*, а особове *a* зникає: *Sí, la conozco.* *lo* — про чоловіка, *las* — про кількох жінок, а *ella* — підмет або форма після прийменника, не додаток перед дієсловом."
+    },
+    {
+      "id": "object-pronouns-14",
+      "type": "choice",
+      "q": "Pablo es mi amigo. Hablo con ___ todos los días.",
+      "options": [
+        "él",
+        "lo",
+        "le",
+        "su"
+      ],
+      "answer": 0,
+      "why": "Після прийменника *con* — форма *él*: *Hablo con él.* *lo* і *le* стоять лише перед дієсловом, *su* — «його» в значенні «свій» перед іменником."
+    },
+    {
+      "id": "object-pronouns-15",
+      "type": "fill",
+      "q": "¿Compras las naranjas? — Sí, ___ compro.",
+      "hint": "(займенник)",
+      "answer": [
+        "las"
+      ],
+      "why": "*las naranjas* — жіночий рід, множина, тому *las*: *Sí, las compro.*"
+    },
+    {
+      "id": "object-pronouns-16",
+      "type": "fill",
+      "q": "¿Me llamas mañana? — Sí, ___ llamo mañana.",
+      "hint": "(тебе)",
+      "answer": [
+        "te"
+      ],
+      "why": "Відповідаємо «тобі (тебе) подзвоню» — *te* перед дієсловом: *Sí, te llamo mañana.* *llamar* має прямий додаток."
+    },
+    {
+      "id": "object-pronouns-17",
+      "type": "fill",
+      "q": "Juan y yo vamos al parque. ¿___ esperas?",
+      "hint": "(нас)",
+      "answer": [
+        "Nos"
+      ],
+      "why": "«Нас» — *nos*, перед дієсловом: *¿Nos esperas?*"
+    },
+    {
+      "id": "object-pronouns-18",
+      "type": "fill",
+      "q": "El libro es muy bueno. Voy a ___ esta noche.",
+      "hint": "(прочитати його)",
+      "answer": [
+        "leerlo"
+      ],
+      "why": "Після *voy a* займенник пишеться разом з інфінітивом: *leer* + *lo* → *leerlo* (*el libro* — чоловічий рід). Можна й *Lo voy a leer*, але тоді займенник стоїть перед *voy*."
+    },
+    {
+      "id": "object-pronouns-19",
+      "type": "fill",
+      "q": "Este regalo es para ___.",
+      "hint": "(ти)",
+      "answer": [
+        "ti"
+      ],
+      "why": "Після прийменника *para* — *ti*: *Este regalo es para ti.* *ti* пишеться без знака наголосу, а *tú* після прийменника не вживають."
+    },
+    {
+      "id": "object-pronouns-20",
+      "type": "fill",
+      "q": "Yo también voy a la playa. Voy ___.",
+      "hint": "(з тобою)",
+      "answer": [
+        "contigo"
+      ],
+      "why": "*con* + *ti* — одне слово *contigo*: *Voy contigo.* Не *con ti*."
+    },
+    {
+      "id": "object-pronouns-21",
+      "type": "order",
+      "words": [
+        "No",
+        "la",
+        "veo"
+      ],
+      "answer": [
+        "No la veo"
+      ],
+      "hint": "Я її не бачу.",
+      "why": "*no* — перед займенником, займенник — перед дієсловом: *No la veo.*"
+    },
+    {
+      "id": "object-pronouns-22",
+      "type": "order",
+      "words": [
+        "Lo",
+        "voy",
+        "a",
+        "comprar",
+        "mañana"
+      ],
+      "answer": [
+        "Lo voy a comprar mañana",
+        "Mañana lo voy a comprar"
+      ],
+      "hint": "Я куплю його завтра.",
+      "why": "Займенник може стояти перед *voy*: *Lo voy a comprar mañana.* *mañana* — на початку або в кінці."
+    },
+    {
+      "id": "object-pronouns-23",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "verte",
+        "pronto"
+      ],
+      "answer": [
+        "Quiero verte pronto"
+      ],
+      "hint": "Я хочу скоро тебе побачити.",
+      "why": "Займенник *te* пишеться разом з інфінітивом: *verte*. Тому він стоїть після *quiero*: *Quiero verte pronto.*"
+    },
+    {
+      "id": "object-pronouns-24",
+      "type": "order",
+      "words": [
+        "Te",
+        "quiero",
+        "mucho"
+      ],
+      "answer": [
+        "Te quiero mucho"
+      ],
+      "hint": "Я тебе дуже люблю.",
+      "why": "*te* — перед дієсловом, *mucho* — після: *Te quiero mucho.*"
+    },
+    {
+      "id": "object-pronouns-25",
+      "type": "order",
+      "words": [
+        "Mis",
+        "padres",
+        "viven",
+        "conmigo"
+      ],
+      "answer": [
+        "Mis padres viven conmigo"
+      ],
+      "hint": "Мої батьки живуть зі мною.",
+      "why": "«Зі мною» — одне слово *conmigo*, після дієслова: *Mis padres viven conmigo.*"
+    }
+  ]
+}

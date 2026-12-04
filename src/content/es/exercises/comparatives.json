@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "comparatives-1",
+      "type": "choice",
+      "q": "Madrid es más grande ___ Sevilla.",
+      "options": [
+        "que",
+        "como",
+        "de",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Після *más* «ніж» — *que*: *Madrid es más grande que Sevilla.* *como* — лише після *tan / tanto*, *de* — перед числом (*más de diez*), а *a* тут не вживають."
+    },
+    {
+      "id": "comparatives-2",
+      "type": "choice",
+      "q": "Mi hermano es tan alto ___ mi padre.",
+      "options": [
+        "como",
+        "que",
+        "de",
+        "tan"
+      ],
+      "answer": 0,
+      "why": "Рівність — *tan… como*: *tan alto como mi padre.* *que* — після *más / menos*, *de* і повторене *tan* сюди не підходять."
+    },
+    {
+      "id": "comparatives-3",
+      "type": "choice",
+      "q": "Ana es más alta que ___.",
+      "hint": "(я)",
+      "options": [
+        "yo",
+        "mí",
+        "me",
+        "mi"
+      ],
+      "answer": 0,
+      "why": "Після *que* у порівнянні — займенник-підмет *yo*: *más alta que yo.* *mí* — після прийменника (*para mí*), *me* — перед дієсловом, *mi* — «мій»."
+    },
+    {
+      "id": "comparatives-4",
+      "type": "choice",
+      "q": "La comida aquí es excelente: este restaurante es ___ que el otro.",
+      "options": [
+        "mejor",
+        "más mejor",
+        "más bien",
+        "bueno"
+      ],
+      "answer": 0,
+      "why": "Вищий ступінь від *bueno* — *mejor*: *es mejor que el otro.* *mejor* уже означає «кращий», тому *más mejor* — помилка; *más bien* означає «радше», а *bueno que* не утворює порівняння."
+    },
+    {
+      "id": "comparatives-5",
+      "type": "choice",
+      "q": "Hoy hace ___ tiempo que ayer: llueve y hace viento.",
+      "options": [
+        "peor",
+        "más peor",
+        "peor de",
+        "mal"
+      ],
+      "answer": 0,
+      "why": "Вищий ступінь від *malo* — *peor*, «ніж» — *que*: *Hoy hace peor tiempo que ayer.* *más peor* подвоює ступінь, *peor de* дає зайве *de*, а *mal* — прислівник «погано», не порівняння."
+    },
+    {
+      "id": "comparatives-6",
+      "type": "choice",
+      "q": "Mi hermana tiene veinte años y yo tengo quince. Ella es ___ que yo.",
+      "options": [
+        "mayor",
+        "menor",
+        "más mayor",
+        "mejor"
+      ],
+      "answer": 0,
+      "why": "Про вік людей «старший» — *mayor*: *Ella es mayor que yo.* *menor* — «молодший», а їй більше років; *mayor* уже порівняння, *más* не додаємо; *mejor* — «кращий»."
+    },
+    {
+      "id": "comparatives-7",
+      "type": "choice",
+      "q": "Tengo ___ libros como tú.",
+      "options": [
+        "tantos",
+        "tanto",
+        "tantas",
+        "tan"
+      ],
+      "answer": 0,
+      "why": "Перед іменником *tanto* узгоджується: *los libros* — чоловічий рід, множина, тому *tantos*. *tanto* — однина, *tantas* — жіночий рід, *tan* — лише перед прикметником чи прислівником."
+    },
+    {
+      "id": "comparatives-8",
+      "type": "choice",
+      "q": "En mi clase hay ___ veinte estudiantes.",
+      "hint": "(понад)",
+      "options": [
+        "más de",
+        "más que",
+        "más como",
+        "tan"
+      ],
+      "answer": 0,
+      "why": "Перед числом «більше ніж» — *más de*: *más de veinte estudiantes.* *más que* — коли порівнюємо з чимось, а не з числом; *más como* і *tan veinte* не кажуть."
+    },
+    {
+      "id": "comparatives-9",
+      "type": "choice",
+      "q": "Es la ciudad ___ bonita de España.",
+      "options": [
+        "más",
+        "muy",
+        "mucho",
+        "tan"
+      ],
+      "answer": 0,
+      "why": "Найвищий ступінь — *la* + іменник + *más* + прикметник + *de*: *la ciudad más bonita de España.* *muy* і *tan* з *de España* не утворюють найвищого ступеня, а *mucho* перед прикметником не ставлять."
+    },
+    {
+      "id": "comparatives-10",
+      "type": "choice",
+      "q": "Marta trabaja ___ como su marido.",
+      "options": [
+        "tanto",
+        "tan",
+        "tanta",
+        "tantos"
+      ],
+      "answer": 0,
+      "why": "Після дієслова рівність — *tanto como*: *trabaja tanto como su marido.* *tan* — лише перед прикметником чи прислівником, *tanta* і *tantos* — перед іменником."
+    },
+    {
+      "id": "comparatives-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "El tren es más rápido que el autobús.",
+        "El tren es más rápido como el autobús.",
+        "El tren es tan rápido que el autobús.",
+        "El tren es más rápido de el autobús."
+      ],
+      "answer": 0,
+      "why": "*más* + прикметник + *que*: *más rápido que el autobús.* *como* — лише після *tan*, *tan… que* — не порівняння, а *de el* — перед числом і без злиття в *del* неможливе."
+    },
+    {
+      "id": "comparatives-12",
+      "type": "choice",
+      "q": "Tu casa es ___ grande como la mía.",
+      "options": [
+        "tan",
+        "tanto",
+        "tanta",
+        "más"
+      ],
+      "answer": 0,
+      "why": "Перед прикметником рівність — *tan… como*: *tan grande como la mía.* *tanto* і *tanta* — перед іменником, а *más* поєднується з *que*, не з *como*."
+    },
+    {
+      "id": "comparatives-13",
+      "type": "choice",
+      "q": "Este café cuesta un euro y ese cuesta dos: este es ___ caro que ese.",
+      "options": [
+        "menos",
+        "más",
+        "tan",
+        "menor"
+      ],
+      "answer": 0,
+      "why": "Один євро — дешевше, тому *menos caro que*. *más caro* суперечить цінам, *tan* поєднується з *como*, а *menor* — «молодший» або «менший», його не ставлять перед прикметником."
+    },
+    {
+      "id": "comparatives-14",
+      "type": "fill",
+      "q": "Mi hermano tiene doce años y yo diez. Él es ___ que yo.",
+      "hint": "(старший)",
+      "answer": [
+        "mayor"
+      ],
+      "why": "Про вік людей «старший» — *mayor*: *Él es mayor que yo.*"
+    },
+    {
+      "id": "comparatives-15",
+      "type": "fill",
+      "q": "Barcelona es ___ grande que Bilbao.",
+      "hint": "(більша)",
+      "answer": [
+        "más"
+      ],
+      "why": "Вищий ступінь — *más* + прикметник + *que*: *más grande que Bilbao.*"
+    },
+    {
+      "id": "comparatives-16",
+      "type": "fill",
+      "q": "Mi casa no es tan bonita ___ la tuya.",
+      "answer": [
+        "como"
+      ],
+      "why": "Після *tan* «як» — *como*: *tan bonita como la tuya.*"
+    },
+    {
+      "id": "comparatives-17",
+      "type": "fill",
+      "q": "Tengo ___ hermanas como tú.",
+      "hint": "(tanto)",
+      "answer": [
+        "tantas"
+      ],
+      "why": "*tanto* узгоджується з *hermanas* (жіночий рід, множина): *tantas hermanas como tú.*"
+    },
+    {
+      "id": "comparatives-18",
+      "type": "fill",
+      "q": "Este libro es malo, pero ese es ___.",
+      "hint": "(гірший)",
+      "answer": [
+        "peor"
+      ],
+      "why": "Вищий ступінь від *malo* — *peor*, без *más*."
+    },
+    {
+      "id": "comparatives-19",
+      "type": "fill",
+      "q": "Ana es la ___ simpática de la clase.",
+      "hint": "(найбільш)",
+      "answer": [
+        "más"
+      ],
+      "why": "Найвищий ступінь — *la más* + прикметник + *de*: *la más simpática de la clase.*"
+    },
+    {
+      "id": "comparatives-20",
+      "type": "order",
+      "words": [
+        "Pablo",
+        "es",
+        "más",
+        "alto",
+        "que",
+        "yo"
+      ],
+      "answer": [
+        "Pablo es más alto que yo"
+      ],
+      "hint": "Пабло вищий за мене.",
+      "why": "*más* + прикметник + *que* + займенник-підмет *yo*."
+    },
+    {
+      "id": "comparatives-21",
+      "type": "order",
+      "words": [
+        "Madrid",
+        "es",
+        "más",
+        "grande",
+        "que",
+        "Barcelona"
+      ],
+      "answer": [
+        "Madrid es más grande que Barcelona"
+      ],
+      "hint": "Мадрид більший за Барселону.",
+      "why": "*más grande que* — «більший, ніж»; що порівнюємо, стоїть після *que*."
+    },
+    {
+      "id": "comparatives-22",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "tantos",
+        "amigos",
+        "como",
+        "tú"
+      ],
+      "answer": [
+        "Tengo tantos amigos como tú"
+      ],
+      "hint": "У мене стільки ж друзів, як у тебе.",
+      "why": "*tantos* + іменник + *como*: *tantos amigos como tú.*"
+    },
+    {
+      "id": "comparatives-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "el",
+        "mejor",
+        "restaurante",
+        "de",
+        "la",
+        "ciudad"
+      ],
+      "answer": [
+        "Es el mejor restaurante de la ciudad"
+      ],
+      "hint": "Це найкращий ресторан у місті.",
+      "why": "*el mejor* стоїть перед іменником, «у місті» — *de la ciudad*."
+    },
+    {
+      "id": "comparatives-24",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "hace",
+        "menos",
+        "frío",
+        "que",
+        "ayer"
+      ],
+      "answer": [
+        "Hoy hace menos frío que ayer",
+        "Hace menos frío hoy que ayer"
+      ],
+      "hint": "Сьогодні не так холодно, як учора.",
+      "why": "*menos frío que ayer* — «менше холоду, ніж учора». *hoy* може стояти на початку або після *frío*."
+    }
+  ]
+}
