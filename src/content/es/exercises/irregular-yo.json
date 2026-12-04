@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "irregular-yo-1",
+      "type": "choice",
+      "q": "Yo ___ deporte los sábados.",
+      "options": [
+        "hago",
+        "hace",
+        "hazo",
+        "haco"
+      ],
+      "answer": 0,
+      "why": "Форма *yo* дієслова *hacer* — *hago*, з *-g-*. *hace* — «він робить»; *hazo* і *haco* таких форм немає."
+    },
+    {
+      "id": "irregular-yo-2",
+      "type": "choice",
+      "q": "Yo ___ de casa a las ocho.",
+      "options": [
+        "salgo",
+        "salo",
+        "sale",
+        "salgos"
+      ],
+      "answer": 0,
+      "why": "*salir* у формі *yo* — *salgo*. *salo* такої форми немає; *sale* — «він виходить»; *salgos* — вигадана форма."
+    },
+    {
+      "id": "irregular-yo-3",
+      "type": "choice",
+      "q": "Yo no ___ dónde vive Lucía.",
+      "options": [
+        "sé",
+        "se",
+        "sabo",
+        "conozco"
+      ],
+      "answer": 0,
+      "why": "Знати факт — *saber*, форма *yo* — *sé* зі знаком наголосу. *se* без знака — займенник; *sabo* такої форми немає; *conocer* — знати людину чи місце, а не «де живе»."
+    },
+    {
+      "id": "irregular-yo-4",
+      "type": "choice",
+      "q": "Yo ___ a la madre de Pablo.",
+      "options": [
+        "conozco",
+        "sé",
+        "conoco",
+        "conozo"
+      ],
+      "answer": 0,
+      "why": "Бути знайомим з людиною — *conocer*, форма *yo* — *conozco*. *sé* — знати факт; *conoco* і *conozo* — неправильні форми."
+    },
+    {
+      "id": "irregular-yo-5",
+      "type": "choice",
+      "q": "¿Qué ___ tú los domingos?",
+      "options": [
+        "haces",
+        "hago",
+        "hace",
+        "hagos"
+      ],
+      "answer": 0,
+      "why": "*-g-* є тільки у формі *yo*; з *tú* — звичайне *haces*. *hago* — «я роблю», *hace* — «він робить», *hagos* такої форми немає."
+    },
+    {
+      "id": "irregular-yo-6",
+      "type": "choice",
+      "q": "Yo ___ la tele por la noche.",
+      "options": [
+        "veo",
+        "vo",
+        "ve",
+        "ves"
+      ],
+      "answer": 0,
+      "why": "*ver* у формі *yo* — *veo*. *vo* такої форми немає; *ve* — «він бачить», *ves* — «ти бачиш»."
+    },
+    {
+      "id": "irregular-yo-7",
+      "type": "choice",
+      "q": "Yo ___ el pan, ¿vale?",
+      "hint": "(я принесу)",
+      "options": [
+        "traigo",
+        "traio",
+        "trao",
+        "trae"
+      ],
+      "answer": 0,
+      "why": "*traer* у формі *yo* — *traigo*. *traio* і *trao* таких форм немає; *trae* — «він приносить». Presente тут означає найближче майбутнє: «я принесу»."
+    },
+    {
+      "id": "irregular-yo-8",
+      "type": "choice",
+      "q": "Yo siempre ___ la verdad.",
+      "options": [
+        "digo",
+        "dico",
+        "dice",
+        "deco"
+      ],
+      "answer": 0,
+      "why": "*decir* у формі *yo* — *digo*, з *-g-* та *i*. *dico* і *deco* таких форм немає; *dice* — «він каже»."
+    },
+    {
+      "id": "irregular-yo-9",
+      "type": "choice",
+      "q": "Mi hermano ___ deporte todos los días.",
+      "options": [
+        "hace",
+        "hago",
+        "hage",
+        "haze"
+      ],
+      "answer": 0,
+      "why": "*-g-* є лише у формі *yo*; *mi hermano* — «він», тому звичайне *hace*. *hago* — «я роблю», *hage* і *haze* таких форм немає."
+    },
+    {
+      "id": "irregular-yo-10",
+      "type": "choice",
+      "q": "Yo ___ clases de español a niños.",
+      "options": [
+        "doy",
+        "do",
+        "da",
+        "dov"
+      ],
+      "answer": 0,
+      "why": "*dar* у формі *yo* — *doy*. *do* такої форми немає; *da* — «він дає»; *dov* — вигадана форма."
+    },
+    {
+      "id": "irregular-yo-11",
+      "type": "choice",
+      "q": "Yo ___ un coche pequeño.",
+      "options": [
+        "conduzco",
+        "conduco",
+        "conduce",
+        "conduzo"
+      ],
+      "answer": 0,
+      "why": "Дієслова на *-cir* мають у *yo* *-zco*: *conducir → conduzco*. *conduco* і *conduzo* таких форм немає; *conduce* — «він водить»."
+    },
+    {
+      "id": "irregular-yo-12",
+      "type": "choice",
+      "q": "— ¿Vienes a la fiesta? — Sí, ___ con mi novia.",
+      "options": [
+        "vengo",
+        "vieno",
+        "viene",
+        "veno"
+      ],
+      "answer": 0,
+      "why": "Відповідаю про себе — *yo*, а *venir* у формі *yo* — *vengo*. *vieno* і *veno* таких форм немає; *viene* — «він приходить»."
+    },
+    {
+      "id": "irregular-yo-13",
+      "type": "choice",
+      "q": "Yo ___ la mesa antes de comer.",
+      "hint": "(я накриваю на стіл)",
+      "options": [
+        "pongo",
+        "pono",
+        "poneo",
+        "pone"
+      ],
+      "answer": 0,
+      "why": "«Накривати на стіл» — *poner la mesa*; форма *yo* — *pongo*. *pono* і *poneo* таких форм немає; *pone* — «він ставить»."
+    },
+    {
+      "id": "irregular-yo-14",
+      "type": "fill",
+      "q": "Yo ___ (salir) con mis amigos los viernes.",
+      "answer": [
+        "salgo"
+      ],
+      "why": "*salir* у формі *yo* — *salgo*."
+    },
+    {
+      "id": "irregular-yo-15",
+      "type": "fill",
+      "q": "Yo no ___ (conocer) Bilbao.",
+      "answer": [
+        "conozco"
+      ],
+      "why": "*conocer* у формі *yo* — *conozco*. Місто знаємо через *conocer*, і без *a*: *Conozco Madrid*."
+    },
+    {
+      "id": "irregular-yo-16",
+      "type": "fill",
+      "q": "Hoy yo ___ (hacer) la cena.",
+      "answer": [
+        "hago"
+      ],
+      "why": "*hacer* у формі *yo* — *hago*."
+    },
+    {
+      "id": "irregular-yo-17",
+      "type": "fill",
+      "q": "En mi trabajo yo ___ (traducir) textos del inglés.",
+      "answer": [
+        "traduzco"
+      ],
+      "why": "Дієслова на *-cir* мають у *yo* *-zco*: *traducir → traduzco*."
+    },
+    {
+      "id": "irregular-yo-18",
+      "type": "fill",
+      "q": "Nosotros ___ (salir) de casa a las nueve.",
+      "answer": [
+        "salimos"
+      ],
+      "why": "*-g-* є лише у формі *yo*; з *nosotros* — звичайне *salimos*."
+    },
+    {
+      "id": "irregular-yo-19",
+      "type": "fill",
+      "q": "Yo no ___ (saber) nadar.",
+      "answer": [
+        "sé"
+      ],
+      "strict": true,
+      "why": "*saber* у формі *yo* — *sé*, зі знаком наголосу: без нього *se* — займенник. Тут рахується саме написання."
+    },
+    {
+      "id": "irregular-yo-20",
+      "type": "fill",
+      "q": "Tú ___ (decir) cosas muy bonitas.",
+      "answer": [
+        "dices"
+      ],
+      "why": "З *tú* — *dices*: *-g-* є лише в *yo* (*digo*), а *e* змінюється на *i* і в *tú*."
+    },
+    {
+      "id": "irregular-yo-21",
+      "type": "order",
+      "words": [
+        "Salgo",
+        "de",
+        "casa",
+        "a",
+        "las",
+        "ocho"
+      ],
+      "answer": [
+        "Salgo de casa a las ocho",
+        "A las ocho salgo de casa"
+      ],
+      "hint": "Я виходжу з дому о восьмій.",
+      "why": "*salgo* — форма *yo* дієслова *salir*. Час може стояти на початку чи в кінці."
+    },
+    {
+      "id": "irregular-yo-22",
+      "type": "order",
+      "words": [
+        "No",
+        "conozco",
+        "a",
+        "tu",
+        "hermano"
+      ],
+      "answer": [
+        "No conozco a tu hermano"
+      ],
+      "hint": "Я не знайомий з твоїм братом.",
+      "why": "*conozco* — форма *yo*; перед людиною-додатком стоїть *a*."
+    },
+    {
+      "id": "irregular-yo-23",
+      "type": "order",
+      "words": [
+        "Los",
+        "domingos",
+        "hago",
+        "la",
+        "comida"
+      ],
+      "answer": [
+        "Los domingos hago la comida",
+        "Hago la comida los domingos"
+      ],
+      "hint": "По неділях я готую їжу.",
+      "why": "*hago* — форма *yo* дієслова *hacer*; *los domingos* може стояти на початку чи в кінці."
+    },
+    {
+      "id": "irregular-yo-24",
+      "type": "order",
+      "words": [
+        "Yo",
+        "no",
+        "sé",
+        "nada"
+      ],
+      "answer": [
+        "Yo no sé nada"
+      ],
+      "hint": "Я нічого не знаю.",
+      "why": "*sé* — форма *yo* дієслова *saber*; *no* перед дієсловом, *nada* після нього."
+    },
+    {
+      "id": "irregular-yo-25",
+      "type": "order",
+      "words": [
+        "Siempre",
+        "digo",
+        "la",
+        "verdad"
+      ],
+      "answer": [
+        "Siempre digo la verdad",
+        "Digo siempre la verdad",
+        "Digo la verdad siempre"
+      ],
+      "hint": "Я завжди кажу правду.",
+      "why": "*digo* — форма *yo* дієслова *decir*. *siempre* може стояти перед дієсловом, одразу після нього або в кінці."
+    }
+  ]
+}

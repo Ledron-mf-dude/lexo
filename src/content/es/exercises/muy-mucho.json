@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "id": "muy-mucho-1",
+      "type": "choice",
+      "q": "Mi abuela es ___ simpática.",
+      "options": [
+        "muy",
+        "mucho",
+        "mucha",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "Перед прикметником (*simpática*) — *muy*. *mucho, mucha, muchos* стоять після дієслова або перед іменником."
+    },
+    {
+      "id": "muy-mucho-2",
+      "type": "choice",
+      "q": "Mi padre trabaja ___.",
+      "options": [
+        "mucho",
+        "muy",
+        "mucha",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "Після дієслова «багато» — *mucho*, незмінне: *trabaja mucho*. *muy* не стоїть без прикметника після нього; *mucha* і *muchos* узгоджуються лише з іменником."
+    },
+    {
+      "id": "muy-mucho-3",
+      "type": "choice",
+      "q": "Hay ___ gente en la playa.",
+      "options": [
+        "mucha",
+        "mucho",
+        "muchos",
+        "muy"
+      ],
+      "answer": 0,
+      "why": "Перед іменником — *mucho*, узгоджене з ним: *gente* — однина жіночого роду, тому *mucha*. *muy* перед іменником не ставлять."
+    },
+    {
+      "id": "muy-mucho-4",
+      "type": "choice",
+      "q": "Tengo ___ amigos en Bilbao.",
+      "options": [
+        "muchos",
+        "muy",
+        "mucho",
+        "muchas"
+      ],
+      "answer": 0,
+      "why": "*amigos* — чоловічий рід, множина, тому *muchos*. *muy* перед іменником неможливе; *mucho* — однина; *muchas* — жіночий рід."
+    },
+    {
+      "id": "muy-mucho-5",
+      "type": "choice",
+      "q": "Hoy hace ___ calor.",
+      "options": [
+        "mucho",
+        "muy",
+        "mucha",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "*calor* — іменник чоловічого роду, тому *mucho calor*. *muy calor* — калька з «дуже жарко»; *mucha* — жіночий рід, *muchos* — множина."
+    },
+    {
+      "id": "muy-mucho-6",
+      "type": "choice",
+      "q": "Hablas ___ bien español.",
+      "options": [
+        "muy",
+        "mucho",
+        "mucha",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "Перед прислівником (*bien*) — *muy*: *muy bien*. *mucho bien* неправильно."
+    },
+    {
+      "id": "muy-mucho-7",
+      "type": "choice",
+      "q": "¿Te gusta el chocolate? — Sí, ___.",
+      "options": [
+        "mucho",
+        "muy",
+        "mucha",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "Після «дуже» немає прикметника — значить *mucho*: *Sí, mucho.* *muy* не стоїть саме; *mucha* і *muchos* узгоджуються з іменником, а його тут немає."
+    },
+    {
+      "id": "muy-mucho-8",
+      "type": "choice",
+      "q": "Tengo ___ hambre.",
+      "options": [
+        "mucha",
+        "mucho",
+        "muy",
+        "muchas"
+      ],
+      "answer": 0,
+      "why": "*hambre* — іменник жіночого роду, тому *mucha hambre*. *muy* перед іменником не ставлять; *mucho* — чоловічий рід; *muchas* — множина."
+    },
+    {
+      "id": "muy-mucho-9",
+      "type": "choice",
+      "q": "En mi ciudad hay ___ parques.",
+      "options": [
+        "muchos",
+        "muchas",
+        "mucho",
+        "muy"
+      ],
+      "answer": 0,
+      "why": "*parques* — чоловічий рід, множина, тому *muchos*. *muchas* — жіночий рід, *mucho* — однина, *muy* перед іменником не ставлять."
+    },
+    {
+      "id": "muy-mucho-10",
+      "type": "choice",
+      "q": "El museo está ___ lejos.",
+      "options": [
+        "muy",
+        "mucho",
+        "mucha",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "*lejos* — прислівник, тому *muy lejos*. *mucho* ставимо після дієслова, *mucha* і *muchos* — перед іменником."
+    },
+    {
+      "id": "muy-mucho-11",
+      "type": "choice",
+      "q": "Estas casas son ___ caras.",
+      "options": [
+        "muy",
+        "muchas",
+        "mucho",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "*caras* — прикметник, а перед прикметником *muy*, яке не змінюється: *muy caras*. *muchas, mucho, muchos* перед прикметником не ставлять."
+    },
+    {
+      "id": "muy-mucho-12",
+      "type": "choice",
+      "q": "Me gusta ___ esta ciudad.",
+      "hint": "(дуже-дуже)",
+      "options": [
+        "muchísimo",
+        "muy",
+        "muy mucho",
+        "mucha"
+      ],
+      "answer": 0,
+      "why": "«Дуже-дуже» після дієслова — *muchísimo*. *muy* без прикметника після нього не вживають; *muy mucho* не буває; *mucha* узгоджується з іменником, а тут «подобається» — дія."
+    },
+    {
+      "id": "muy-mucho-13",
+      "type": "choice",
+      "q": "Tenemos ___ trabajo esta semana.",
+      "options": [
+        "mucho",
+        "mucha",
+        "muy",
+        "muchos"
+      ],
+      "answer": 0,
+      "why": "*trabajo* — іменник чоловічого роду однини, тому *mucho trabajo*. *mucha* — жіночий рід, *muchos* — множина, *muy* перед іменником не ставлять."
+    },
+    {
+      "id": "muy-mucho-14",
+      "type": "fill",
+      "q": "Mi hermano es ___ alto.",
+      "hint": "(дуже)",
+      "answer": [
+        "muy"
+      ],
+      "why": "Перед прикметником (*alto*) — *muy*."
+    },
+    {
+      "id": "muy-mucho-15",
+      "type": "fill",
+      "q": "Lucía lee ___.",
+      "hint": "(багато)",
+      "answer": [
+        "mucho"
+      ],
+      "why": "Після дієслова «багато» — *mucho*, без змін: *Lucía lee mucho.*"
+    },
+    {
+      "id": "muy-mucho-16",
+      "type": "fill",
+      "q": "Hay ___ (mucho) personas en la tienda.",
+      "answer": [
+        "muchas"
+      ],
+      "why": "*personas* — жіночий рід, множина, тому *muchas*."
+    },
+    {
+      "id": "muy-mucho-17",
+      "type": "fill",
+      "q": "En enero hace ___ frío.",
+      "hint": "(дуже)",
+      "answer": [
+        "mucho"
+      ],
+      "why": "*frío* — іменник чоловічого роду, тому *mucho frío*, а не *muy*."
+    },
+    {
+      "id": "muy-mucho-18",
+      "type": "fill",
+      "q": "Tenemos ___ (mucho) prisa.",
+      "answer": [
+        "mucha"
+      ],
+      "why": "*prisa* — іменник жіночого роду, тому *mucha prisa*."
+    },
+    {
+      "id": "muy-mucho-19",
+      "type": "fill",
+      "q": "La comida está ___ rica.",
+      "hint": "(дуже)",
+      "answer": [
+        "muy"
+      ],
+      "why": "*rica* — прикметник, тому *muy*: *La comida está muy rica.*"
+    },
+    {
+      "id": "muy-mucho-20",
+      "type": "order",
+      "words": [
+        "Me",
+        "gusta",
+        "mucho",
+        "tu",
+        "casa"
+      ],
+      "answer": [
+        "Me gusta mucho tu casa",
+        "Tu casa me gusta mucho"
+      ],
+      "hint": "Мені дуже подобається твій дім.",
+      "why": "*mucho* — після дієслова. *tu casa* може стояти в кінці чи на початку."
+    },
+    {
+      "id": "muy-mucho-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "abuelo",
+        "está",
+        "muy",
+        "bien"
+      ],
+      "answer": [
+        "Mi abuelo está muy bien"
+      ],
+      "hint": "Мій дідусь почувається дуже добре.",
+      "why": "*muy* — перед прислівником *bien*."
+    },
+    {
+      "id": "muy-mucho-22",
+      "type": "order",
+      "words": [
+        "Hay",
+        "muchos",
+        "coches",
+        "en",
+        "la",
+        "calle"
+      ],
+      "answer": [
+        "Hay muchos coches en la calle",
+        "En la calle hay muchos coches"
+      ],
+      "hint": "На вулиці багато машин.",
+      "why": "*muchos* узгоджується з *coches*. Місце може стояти на початку чи в кінці."
+    },
+    {
+      "id": "muy-mucho-23",
+      "type": "order",
+      "words": [
+        "Los",
+        "lunes",
+        "trabajo",
+        "mucho"
+      ],
+      "answer": [
+        "Los lunes trabajo mucho",
+        "Trabajo mucho los lunes"
+      ],
+      "hint": "По понеділках я багато працюю.",
+      "why": "*mucho* — одразу після дієслова; *los lunes* — на початку чи в кінці."
+    },
+    {
+      "id": "muy-mucho-24",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "mucha",
+        "sed"
+      ],
+      "answer": [
+        "Tengo mucha sed"
+      ],
+      "hint": "Я дуже хочу пити.",
+      "why": "*sed* — іменник жіночого роду, тому *mucha*."
+    }
+  ]
+}
