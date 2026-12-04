@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "in-nach-zu-1",
+      "type": "choice",
+      "q": "Im Sommer fahren wir ___ Spanien.",
+      "options": [
+        "nach",
+        "in",
+        "zu",
+        "zum"
+      ],
+      "answer": 0,
+      "why": "Країна без артикля — *nach*: *nach Spanien*. *in Spanien* означає «в Іспанії» (де?), *zu* — до людей і установ."
+    },
+    {
+      "id": "in-nach-zu-2",
+      "type": "choice",
+      "q": "Ich fliege ___ Türkei.",
+      "options": [
+        "in die",
+        "nach",
+        "zur",
+        "in"
+      ],
+      "answer": 0,
+      "why": "*die Türkei* — країна з артиклем, тому *in* + Akkusativ: *in die Türkei*. *nach* — лише для країн без артикля, *zur* — до людей і установ, а просто *in* без артикля — помилка."
+    },
+    {
+      "id": "in-nach-zu-3",
+      "type": "choice",
+      "q": "Heute Abend gehen wir ___ Kino.",
+      "options": [
+        "ins",
+        "nach",
+        "zu",
+        "in"
+      ],
+      "answer": 0,
+      "why": "У кіно заходимо всередину — *in* + Akkusativ, *in das* → *ins*: *ins Kino*. *nach Kino* — помилка, *zu Kino* і *in Kino* — без потрібного артикля."
+    },
+    {
+      "id": "in-nach-zu-4",
+      "type": "choice",
+      "q": "Ich gehe morgen ___ Arzt.",
+      "options": [
+        "zum",
+        "nach",
+        "ins",
+        "in den"
+      ],
+      "answer": 0,
+      "why": "До людини чи лікаря — *zu* + Dativ: *zu dem* → *zum Arzt*. *nach* — для міст і країн, *ins* і *in den* — «всередину» місця, а лікар — людина."
+    },
+    {
+      "id": "in-nach-zu-5",
+      "type": "choice",
+      "q": "Am Samstag fahre ich ___ Anna.",
+      "options": [
+        "zu",
+        "nach",
+        "in",
+        "bei"
+      ],
+      "answer": 0,
+      "why": "До людини — *zu*: *zu Anna*. *nach Anna* — помилка: *nach* — для міст і країн. *bei Anna* — «в Анни» (де?), з *fahren* не вживається."
+    },
+    {
+      "id": "in-nach-zu-6",
+      "type": "choice",
+      "q": "Fährt dieser Bus ___ Bahnhof?",
+      "options": [
+        "zum",
+        "nach",
+        "ins",
+        "in"
+      ],
+      "answer": 0,
+      "why": "До установи чи місця, куди прямуємо, — *zu*: *zum Bahnhof* (*zu dem*). *nach* — для міст і країн, *ins* — середній рід, а *der Bahnhof* — чоловічий."
+    },
+    {
+      "id": "in-nach-zu-7",
+      "type": "choice",
+      "q": "Wir fahren im August ___ Schweiz.",
+      "options": [
+        "in die",
+        "nach",
+        "zur",
+        "in"
+      ],
+      "answer": 0,
+      "why": "*die Schweiz* — країна з артиклем: *in die Schweiz*. *nach Schweiz* — помилка, бо *nach* — для країн без артикля; *in Schweiz* — без артикля."
+    },
+    {
+      "id": "in-nach-zu-8",
+      "type": "choice",
+      "q": "Wo ist Tom? — Er ist ___ Arzt.",
+      "options": [
+        "beim",
+        "zum",
+        "nach",
+        "im"
+      ],
+      "answer": 0,
+      "why": "Питання «де?», а не «куди?»: в лікаря — *bei* + Dativ, *beim Arzt*. *zum Arzt* — «до лікаря» (куди?), *nach* — до міст і країн, *im* — «у приміщенні», а лікар — людина."
+    },
+    {
+      "id": "in-nach-zu-9",
+      "type": "choice",
+      "q": "Ich wohne ___ Hamburg.",
+      "options": [
+        "in",
+        "nach",
+        "zu",
+        "zum"
+      ],
+      "answer": 0,
+      "why": "*wohnen* — «де?», тому *in*: *in Hamburg*. *nach* і *zu* — лише про напрямок («куди?»)."
+    },
+    {
+      "id": "in-nach-zu-10",
+      "type": "choice",
+      "q": "Wir gehen heute ___ Party von Max.",
+      "options": [
+        "zur",
+        "nach",
+        "in",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "На подію — *zu* + Dativ; *die Party* → *zu der* → *zur Party*. *nach Party* — помилка, *zu* без артикля тут неможливе."
+    },
+    {
+      "id": "in-nach-zu-11",
+      "type": "choice",
+      "q": "Olena fliegt morgen ___ Kyjiw.",
+      "options": [
+        "nach",
+        "in",
+        "zu",
+        "ins"
+      ],
+      "answer": 0,
+      "why": "Місто без артикля — *nach*: *nach Kyjiw*. *in Kyjiw* — «у Києві» (де?), *zu* — до людей і установ."
+    },
+    {
+      "id": "in-nach-zu-12",
+      "type": "choice",
+      "q": "Meine Freunde fliegen ___ USA.",
+      "options": [
+        "in die",
+        "nach",
+        "zu den",
+        "in"
+      ],
+      "answer": 0,
+      "why": "*die USA* — країна з артиклем (множина), тому *in die USA*. *nach* — для країн без артикля, *zu den* — до людей, а *in* без артикля — помилка."
+    },
+    {
+      "id": "in-nach-zu-13",
+      "type": "choice",
+      "q": "Meine Eltern wohnen ___ der Schweiz.",
+      "options": [
+        "in",
+        "nach",
+        "zu",
+        "aus"
+      ],
+      "answer": 0,
+      "why": "«Де?» — *in* + Dativ: *in der Schweiz*. Порівняйте «куди?» — *in die Schweiz*. *nach* і *zu* — напрямок, *aus* — «звідки»."
+    },
+    {
+      "id": "in-nach-zu-14",
+      "type": "choice",
+      "q": "Як сказати «Я їду в Україну»?",
+      "options": [
+        "Ich fahre in die Ukraine.",
+        "Ich fahre nach Ukraine.",
+        "Ich fahre zur Ukraine.",
+        "Ich fahre in Ukraine."
+      ],
+      "answer": 0,
+      "why": "*die Ukraine* — країна з артиклем, як *die Schweiz*: *in die Ukraine*. *nach Ukraine* — поширена помилка, *zur* — до людей і установ, *in Ukraine* — без артикля."
+    },
+    {
+      "id": "in-nach-zu-15",
+      "type": "fill",
+      "q": "Wir fliegen morgen ___ Berlin.",
+      "answer": [
+        "nach"
+      ],
+      "why": "Місто без артикля — *nach*: *nach Berlin*."
+    },
+    {
+      "id": "in-nach-zu-16",
+      "type": "fill",
+      "q": "Wir gehen am Abend ___ Restaurant.",
+      "answer": [
+        "ins"
+      ],
+      "why": "Всередину будівлі — *in* + Akkusativ; *in das* → *ins Restaurant*.",
+      "hint": "(das Restaurant; одне слово)"
+    },
+    {
+      "id": "in-nach-zu-17",
+      "type": "fill",
+      "q": "Wie komme ich ___ Bahnhof?",
+      "answer": [
+        "zum"
+      ],
+      "why": "До місця, куди прямуємо, — *zu* + Dativ; *zu dem* → *zum Bahnhof*.",
+      "hint": "(der Bahnhof; одне слово)"
+    },
+    {
+      "id": "in-nach-zu-18",
+      "type": "fill",
+      "q": "Wir fahren im Sommer ___ Türkei.",
+      "answer": [
+        "in die"
+      ],
+      "why": "Країна з артиклем — *in* + Akkusativ: *in die Türkei*. *nach* тут не підходить.",
+      "hint": "(die Türkei; два слова)"
+    },
+    {
+      "id": "in-nach-zu-19",
+      "type": "fill",
+      "q": "Am Wochenende fahre ich ___ meinen Eltern.",
+      "answer": [
+        "zu"
+      ],
+      "why": "До людей — *zu*: *zu meinen Eltern* (Dativ множини).",
+      "hint": "(до батьків)"
+    },
+    {
+      "id": "in-nach-zu-20",
+      "type": "fill",
+      "q": "Ich wohne jetzt ___ Köln.",
+      "answer": [
+        "in"
+      ],
+      "why": "*wohnen* — «де?», тому *in Köln*. *nach Köln* — лише «куди?».",
+      "hint": "(де?)"
+    },
+    {
+      "id": "in-nach-zu-21",
+      "type": "fill",
+      "q": "Wann fährst du ___ Arbeit?",
+      "answer": [
+        "zur"
+      ],
+      "why": "На роботу — *zu* + Dativ; *die Arbeit* → *zu der* → *zur Arbeit*.",
+      "hint": "(die Arbeit; одне слово)"
+    },
+    {
+      "id": "in-nach-zu-22",
+      "type": "order",
+      "words": [
+        "Morgen",
+        "fahren",
+        "wir",
+        "nach",
+        "Wien"
+      ],
+      "answer": [
+        "Morgen fahren wir nach Wien",
+        "Wir fahren morgen nach Wien"
+      ],
+      "why": "Місто без артикля — *nach Wien*. Дієслово на другому місці; час — перед місцем.",
+      "hint": "Завтра ми їдемо до Відня."
+    },
+    {
+      "id": "in-nach-zu-23",
+      "type": "order",
+      "words": [
+        "Gehst",
+        "du",
+        "heute",
+        "ins",
+        "Kino"
+      ],
+      "answer": [
+        "Gehst du heute ins Kino"
+      ],
+      "why": "Питання без питального слова: дієслово на початку. Всередину будівлі — *ins Kino*; час *heute* — перед місцем.",
+      "hint": "Ти йдеш сьогодні в кіно?"
+    },
+    {
+      "id": "in-nach-zu-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "gehe",
+        "morgen",
+        "zum",
+        "Arzt"
+      ],
+      "answer": [
+        "Ich gehe morgen zum Arzt",
+        "Morgen gehe ich zum Arzt"
+      ],
+      "why": "До лікаря — *zum Arzt*. Дієслово на другому місці; *morgen* — першим або після дієслова й підмета.",
+      "hint": "Завтра я йду до лікаря."
+    },
+    {
+      "id": "in-nach-zu-25",
+      "type": "order",
+      "words": [
+        "Fliegst",
+        "du",
+        "in",
+        "die",
+        "Türkei"
+      ],
+      "answer": [
+        "Fliegst du in die Türkei"
+      ],
+      "why": "*die Türkei* — країна з артиклем: *in die Türkei*. Питання без питального слова — дієслово на початку.",
+      "hint": "Ти летиш до Туреччини?"
+    }
+  ]
+}

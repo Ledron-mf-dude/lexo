@@ -1,0 +1,301 @@
+{
+  "questions": [
+    {
+      "id": "nominative-1",
+      "type": "choice",
+      "q": "___ Mann dort ist mein Lehrer.",
+      "options": [
+        "Der",
+        "Den",
+        "Dem",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "*Der Mann* — підмет (хто мій учитель?), тому Nominativ: *der*. *den* — Akkusativ, *dem* — Dativ, *das* — середній рід, а *Mann* — чоловічий."
+    },
+    {
+      "id": "nominative-2",
+      "type": "choice",
+      "q": "Das ist ___ Hund.",
+      "options": [
+        "ein",
+        "einen",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Після *sein* — Nominativ, а *der Hund* — чоловічий рід: *ein Hund*. *einen* поставили б після *haben* чи *sehen*, *eine* — жіночий рід, *einem* — Dativ."
+    },
+    {
+      "id": "nominative-3",
+      "type": "choice",
+      "q": "___ Frau heißt Olena.",
+      "options": [
+        "Die",
+        "Der",
+        "Den",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "*die Frau* — жіночий рід, і це підмет: *Die Frau heißt Olena.* *der Frau* — Dativ, *den* — Akkusativ чоловічого роду, *das* — середній рід."
+    },
+    {
+      "id": "nominative-4",
+      "type": "choice",
+      "q": "Hier ist ___ Bahnhof.",
+      "options": [
+        "der",
+        "den",
+        "dem",
+        "des"
+      ],
+      "answer": 0,
+      "why": "Після *sein* — Nominativ: *Hier ist der Bahnhof.* *den* (Akkusativ) був би після *sehen* чи *suchen*: *Ich suche den Bahnhof.*"
+    },
+    {
+      "id": "nominative-5",
+      "type": "choice",
+      "q": "___ wohnt hier? — Herr Weber.",
+      "options": [
+        "Wer",
+        "Wen",
+        "Was",
+        "Wem"
+      ],
+      "answer": 0,
+      "why": "Питаємо про підмет-людину — *wer?* (хто?). *wen?* — кого? (Akkusativ), *wem?* — кому? (Dativ), *was?* — про речі."
+    },
+    {
+      "id": "nominative-6",
+      "type": "choice",
+      "q": "___ ist das? — Das ist ein Handy.",
+      "options": [
+        "Was",
+        "Wer",
+        "Wen",
+        "Wo"
+      ],
+      "answer": 0,
+      "why": "Про річ питаємо *was?* (що?): *Was ist das?* *wer?* — лише про людей, *wen?* — кого?, *wo?* — де?"
+    },
+    {
+      "id": "nominative-7",
+      "type": "choice",
+      "q": "Das ist ___ Tisch, das ist ein Stuhl.",
+      "options": [
+        "kein",
+        "keinen",
+        "keine",
+        "keiner"
+      ],
+      "answer": 0,
+      "why": "Після *sein* — Nominativ; *der Tisch* — чоловічий рід, тому *kein*, як *ein*: *Das ist kein Tisch.* *keinen* — Akkusativ, *keine* — жіночий рід чи множина, *keiner* тут неможливе."
+    },
+    {
+      "id": "nominative-8",
+      "type": "choice",
+      "q": "Den Kuchen kauft ___ Vater.",
+      "options": [
+        "der",
+        "den",
+        "dem",
+        "des"
+      ],
+      "answer": 0,
+      "why": "*Den Kuchen* — додаток (Akkusativ), хоч стоїть першим. Хто купує? Батько — підмет, Nominativ: *der Vater*. Роль слова показує артикль, а не місце."
+    },
+    {
+      "id": "nominative-9",
+      "type": "choice",
+      "q": "Wo ist ___ Schlüssel? — Er ist hier.",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "Після *sein* — Nominativ: *Wo ist der Schlüssel?* Займенник у відповіді *er* підтверджує: *der Schlüssel* — чоловічий рід. *den* і *dem* — інші відмінки."
+    },
+    {
+      "id": "nominative-10",
+      "type": "choice",
+      "q": "___ Kinder spielen im Park.",
+      "options": [
+        "Die",
+        "Der",
+        "Das",
+        "Den"
+      ],
+      "answer": 0,
+      "why": "*Kinder* — множина, а в множині Nominativ — *die* для всіх родів: *Die Kinder spielen.* *das Kind* — однина, тому *das* тут неможливе."
+    },
+    {
+      "id": "nominative-11",
+      "type": "choice",
+      "q": "У якому відмінку *der Lehrer* у реченні *Der Lehrer fragt den Schüler*?",
+      "options": [
+        "Nominativ",
+        "Akkusativ",
+        "Dativ"
+      ],
+      "answer": 0,
+      "why": "Учитель питає — він діє, отже, підмет: Nominativ, *der Lehrer*. Учня питають — *den Schüler*, Akkusativ."
+    },
+    {
+      "id": "nominative-12",
+      "type": "choice",
+      "q": "У якому відмінку *einen Bruder* у реченні *Ich habe einen Bruder*?",
+      "options": [
+        "Akkusativ",
+        "Nominativ",
+        "Dativ"
+      ],
+      "answer": 0,
+      "why": "Підмет тут *ich*, а брат — те, що «маю», додаток після *haben*: Akkusativ, *einen*. У Nominativ було б *ein Bruder*, у Dativ — *einem Bruder*."
+    },
+    {
+      "id": "nominative-13",
+      "type": "choice",
+      "q": "Das ist ___ Lampe.",
+      "options": [
+        "eine",
+        "ein",
+        "einen",
+        "einer"
+      ],
+      "answer": 0,
+      "why": "*die Lampe* — жіночий рід, після *sein* Nominativ: *eine Lampe*. *ein* — для чоловічого й середнього роду, *einen* — Akkusativ, *einer* — Dativ."
+    },
+    {
+      "id": "nominative-14",
+      "type": "fill",
+      "q": "___ Hund heißt Bello.",
+      "answer": [
+        "Der"
+      ],
+      "why": "Собака — підмет (хто називається Белло?), Nominativ: *der Hund*.",
+      "hint": "(der Hund; означений артикль)"
+    },
+    {
+      "id": "nominative-15",
+      "type": "fill",
+      "q": "Das ist ___ Apfel.",
+      "answer": [
+        "ein"
+      ],
+      "why": "Після *sein* — Nominativ: *ein Apfel*. Не *einen*: Akkusativ після *sein* не буває.",
+      "hint": "(der Apfel; неозначений артикль)"
+    },
+    {
+      "id": "nominative-16",
+      "type": "fill",
+      "q": "Das ist ___ Kaffee, das ist Tee.",
+      "answer": [
+        "kein"
+      ],
+      "why": "Іменник з *ein* чи без артикля заперечуємо *kein*; у Nominativ чоловічого роду — *kein*: *Das ist kein Kaffee.*",
+      "hint": "(der Kaffee; заперечення)"
+    },
+    {
+      "id": "nominative-17",
+      "type": "fill",
+      "q": "___ kommt heute? — Anna und Tom.",
+      "answer": [
+        "Wer"
+      ],
+      "why": "Питання про людей-підмет — *wer?*: *Wer kommt heute?* Дієслово після *wer* стоїть в однині: *kommt*.",
+      "hint": "(хто?)"
+    },
+    {
+      "id": "nominative-18",
+      "type": "fill",
+      "q": "___ ist das? — Das ist mein Buch.",
+      "answer": [
+        "Was"
+      ],
+      "why": "Про річ — *was?*: *Was ist das?*",
+      "hint": "(що?)"
+    },
+    {
+      "id": "nominative-19",
+      "type": "fill",
+      "q": "Das ist ___ Tasche.",
+      "answer": [
+        "eine"
+      ],
+      "why": "*die Tasche* — жіночий рід, після *sein* — Nominativ: *eine Tasche*.",
+      "hint": "(die Tasche; неозначений артикль)"
+    },
+    {
+      "id": "nominative-20",
+      "type": "fill",
+      "q": "Heute kommt ___ Bus spät.",
+      "answer": [
+        "der"
+      ],
+      "why": "Автобус — підмет (що приходить?), хоч і стоїть після дієслова: Nominativ, *der Bus*.",
+      "hint": "(der Bus; означений артикль)"
+    },
+    {
+      "id": "nominative-21",
+      "type": "order",
+      "words": [
+        "Wer",
+        "ist",
+        "das"
+      ],
+      "answer": [
+        "Wer ist das"
+      ],
+      "why": "Питальне слово *wer*, далі дієслово *ist*, потім *das*. Про людину — *wer*, про річ — *was*.",
+      "hint": "Хто це?"
+    },
+    {
+      "id": "nominative-22",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "kein",
+        "Hund"
+      ],
+      "answer": [
+        "Das ist kein Hund"
+      ],
+      "why": "Після *sein* — Nominativ: *kein Hund*. Заперечення іменника — *kein*, а не *nicht*.",
+      "hint": "Це не собака."
+    },
+    {
+      "id": "nominative-23",
+      "type": "order",
+      "words": [
+        "Der",
+        "Lehrer",
+        "fragt",
+        "den",
+        "Schüler"
+      ],
+      "answer": [
+        "Der Lehrer fragt den Schüler",
+        "Den Schüler fragt der Lehrer"
+      ],
+      "why": "*der Lehrer* — підмет (Nominativ), *den Schüler* — додаток (Akkusativ). Артиклі показують ролі, тому додаток може стояти й першим; дієслово — на другому місці.",
+      "hint": "Учитель питає учня."
+    },
+    {
+      "id": "nominative-24",
+      "type": "order",
+      "words": [
+        "Ist",
+        "das",
+        "eine",
+        "Katze"
+      ],
+      "answer": [
+        "Ist das eine Katze"
+      ],
+      "why": "Питання без питального слова: дієслово на початку. Після *sein* — Nominativ: *eine Katze* (*die Katze*).",
+      "hint": "Це кішка?"
+    }
+  ]
+}

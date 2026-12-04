@@ -1,0 +1,296 @@
+{
+  "questions": [
+    {
+      "id": "noun-gender-1",
+      "type": "choice",
+      "q": "___ Zeitung liegt auf dem Tisch.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "Слова на *-ung* завжди жіночого роду: *die Zeitung*, *die Wohnung*. *der* і *das* тут неможливі."
+    },
+    {
+      "id": "noun-gender-2",
+      "type": "choice",
+      "q": "___ Mädchen spielt im Garten.",
+      "options": [
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "answer": 0,
+      "why": "Слова на *-chen* завжди середнього роду, навіть якщо це людина: *das Mädchen*. Українська «дівчинка» підштовхує до *die*, але вирішує закінчення *-chen*."
+    },
+    {
+      "id": "noun-gender-3",
+      "type": "choice",
+      "q": "___ Montag ist immer schwer.",
+      "options": [
+        "Der",
+        "Die",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "Дні тижня — чоловічого роду: *der Montag*, *der Freitag*. Так само місяці й пори року."
+    },
+    {
+      "id": "noun-gender-4",
+      "type": "choice",
+      "q": "___ Brötchen ist frisch.",
+      "options": [
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "answer": 0,
+      "why": "Закінчення *-chen* — завжди *das*: *das Brötchen*. *Die Brötchen* можливе лише в множині, але тоді дієслово *sind*, а не *ist*."
+    },
+    {
+      "id": "noun-gender-5",
+      "type": "choice",
+      "q": "___ Lehrerin heißt Frau Klein.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "Суфікс *-in* позначає жінку, і такі слова — *die*: *die Lehrerin*. *der Lehrer* — учитель-чоловік."
+    },
+    {
+      "id": "noun-gender-6",
+      "type": "choice",
+      "q": "Wie ist ___ Kaffee hier?",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*Kaffee* — чоловічого роду: *der Kaffee*. Українська «кава» жіночого роду підштовхує до *die*, але рід треба знати з артиклем."
+    },
+    {
+      "id": "noun-gender-7",
+      "type": "choice",
+      "q": "___ Wasser ist kalt.",
+      "options": [
+        "Das",
+        "Die",
+        "Der"
+      ],
+      "answer": 0,
+      "why": "*Wasser* — середнього роду: *das Wasser*. В українській «вода» — жіночого, тому тут часто помиляються з *die*."
+    },
+    {
+      "id": "noun-gender-8",
+      "type": "choice",
+      "q": "___ Haustür ist offen.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "answer": 0,
+      "why": "Складне слово бере рід останньої частини: *das Haus* + *die Tür* → *die Haustür*. *das* — рід першої частини, він тут не діє."
+    },
+    {
+      "id": "noun-gender-9",
+      "type": "choice",
+      "q": "Який іменник жіночого роду (die)?",
+      "options": [
+        "Wohnung",
+        "Zimmer",
+        "Garten",
+        "Brötchen"
+      ],
+      "answer": 0,
+      "why": "Закінчення *-ung* — завжди *die*: *die Wohnung*. *das Zimmer*, *der Garten*, *das Brötchen* (*-chen* → *das*)."
+    },
+    {
+      "id": "noun-gender-10",
+      "type": "choice",
+      "q": "Який іменник середнього роду (das)?",
+      "options": [
+        "Kind",
+        "Tasche",
+        "Name",
+        "Woche"
+      ],
+      "answer": 0,
+      "why": "*das Kind* — середнього роду, хоч це людина. *die Tasche* і *die Woche* — на *-e*, жіночий рід; *der Name* — виняток серед слів на *-e*, чоловічий рід."
+    },
+    {
+      "id": "noun-gender-11",
+      "type": "choice",
+      "q": "Das ist ___ Kinderzimmer.",
+      "options": [
+        "das",
+        "die",
+        "der"
+      ],
+      "answer": 0,
+      "why": "Рід складного слова — від останньої частини: *die Kinder* + *das Zimmer* → *das Kinderzimmer*. *die* тут від множини *Kinder*, але вона рід не визначає."
+    },
+    {
+      "id": "noun-gender-12",
+      "type": "choice",
+      "q": "___ Sonne scheint heute.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "answer": 0,
+      "why": "*Sonne* — жіночого роду: *die Sonne*. Українське «сонце» — середнього, тому легко сказати *das*, але це помилка."
+    },
+    {
+      "id": "noun-gender-13",
+      "type": "choice",
+      "q": "___ Junge heißt Max.",
+      "options": [
+        "Der",
+        "Die",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "Слова на *-e* здебільшого жіночого роду, але *Junge* — хлопець, тож *der Junge*. Людина за статтю переважає підказку *-e*."
+    },
+    {
+      "id": "noun-gender-14",
+      "type": "choice",
+      "q": "___ Bahnhof ist dort.",
+      "options": [
+        "Der",
+        "Die",
+        "Das"
+      ],
+      "answer": 0,
+      "why": "*Bahnhof* = *die Bahn* + *der Hof*; рід бере остання частина: *der Bahnhof*. *die* — рід першої частини."
+    },
+    {
+      "id": "noun-gender-15",
+      "type": "fill",
+      "q": "___ Wohnung ist sehr groß.",
+      "answer": [
+        "Die"
+      ],
+      "why": "Закінчення *-ung* — жіночий рід: *die Wohnung*.",
+      "hint": "(означений артикль)"
+    },
+    {
+      "id": "noun-gender-16",
+      "type": "fill",
+      "q": "___ Häuschen ist klein.",
+      "answer": [
+        "Das"
+      ],
+      "why": "Слова на *-chen* — завжди середнього роду: *das Häuschen* (будиночок). Від будь-якого слова *-chen* робить *das*: *der Tisch* → *das Tischchen*.",
+      "hint": "(означений артикль)"
+    },
+    {
+      "id": "noun-gender-17",
+      "type": "fill",
+      "q": "___ Dezember ist kalt.",
+      "answer": [
+        "Der"
+      ],
+      "why": "Місяці — чоловічого роду: *der Dezember*, *der Mai*.",
+      "hint": "(означений артикль)"
+    },
+    {
+      "id": "noun-gender-18",
+      "type": "fill",
+      "q": "Wo ist ___ Kaffeetasse?",
+      "answer": [
+        "die"
+      ],
+      "why": "Складне слово бере рід останньої частини: *die Tasse* → *die Kaffeetasse*.",
+      "hint": "(der Kaffee + die Tasse; означений артикль)"
+    },
+    {
+      "id": "noun-gender-19",
+      "type": "fill",
+      "q": "___ Essen ist fertig.",
+      "answer": [
+        "Das"
+      ],
+      "why": "Дієслово, що стало іменником, — середнього роду: *das Essen*.",
+      "hint": "(essen → іменник; означений артикль)"
+    },
+    {
+      "id": "noun-gender-20",
+      "type": "fill",
+      "q": "Das ist ___ Ärztin.",
+      "answer": [
+        "die"
+      ],
+      "why": "Суфікс *-in* — жінка за професією, жіночий рід: *die Ärztin*.",
+      "hint": "(означений артикль)"
+    },
+    {
+      "id": "noun-gender-21",
+      "type": "order",
+      "words": [
+        "Der",
+        "Junge",
+        "liest",
+        "das",
+        "Buch"
+      ],
+      "answer": [
+        "Der Junge liest das Buch"
+      ],
+      "why": "*der Junge* (хлопець — чоловічий рід, хоч і на *-e*) і *das Buch* (середній рід, на відміну від української «книжки»).",
+      "hint": "Хлопець читає книжку."
+    },
+    {
+      "id": "noun-gender-22",
+      "type": "order",
+      "words": [
+        "Ist",
+        "der",
+        "Kaffee",
+        "heiß"
+      ],
+      "answer": [
+        "Ist der Kaffee heiß"
+      ],
+      "why": "Питання без питального слова: дієслово на початку. *der Kaffee* — чоловічого роду, хоч «кава» в українській — вона.",
+      "hint": "Кава гаряча?"
+    },
+    {
+      "id": "noun-gender-23",
+      "type": "order",
+      "words": [
+        "Die",
+        "Wohnung",
+        "hat",
+        "drei",
+        "Zimmer"
+      ],
+      "answer": [
+        "Die Wohnung hat drei Zimmer"
+      ],
+      "why": "*die Wohnung* — жіночий рід через *-ung*. *drei Zimmer* — множина від *das Zimmer*.",
+      "hint": "Квартира має три кімнати."
+    },
+    {
+      "id": "noun-gender-24",
+      "type": "order",
+      "words": [
+        "Wo",
+        "ist",
+        "das",
+        "Mädchen"
+      ],
+      "answer": [
+        "Wo ist das Mädchen"
+      ],
+      "why": "Питальне слово, дієслово, підмет. *das Mädchen* — середнього роду через *-chen*.",
+      "hint": "Де дівчинка?"
+    }
+  ]
+}

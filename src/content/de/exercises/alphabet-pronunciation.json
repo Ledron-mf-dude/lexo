@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "id": "alphabet-pronunciation-1",
+      "type": "choice",
+      "q": "Як читається *ei* у слові *mein*?",
+      "options": [
+        "[ай]",
+        "[ей]",
+        "[і]",
+        "[ой]"
+      ],
+      "answer": 0,
+      "why": "Сполучення *ei* завжди читається [ай]: *mein* [майн], *drei* [драй]. [ей] — так читали б «по-українськи», [ой] — це *eu*, а довге [і] — *ie*."
+    },
+    {
+      "id": "alphabet-pronunciation-2",
+      "type": "choice",
+      "q": "Як читається *ie* у слові *vier*?",
+      "options": [
+        "довге [і]",
+        "[іе]",
+        "[ай]",
+        "[є]"
+      ],
+      "answer": 0,
+      "why": "*ie* — один довгий звук [і]: *vier* [фір], *Bier* [бір]. Дві літери тут не читаються окремо, тому не [іе] і не [є]; [ай] — це *ei*."
+    },
+    {
+      "id": "alphabet-pronunciation-3",
+      "type": "choice",
+      "q": "Як читається *eu* у слові *heute*?",
+      "options": [
+        "[ой]",
+        "[еу]",
+        "[ей]",
+        "[ю]"
+      ],
+      "answer": 0,
+      "why": "*eu* (і *äu*) читається [ой]: *heute* [хойте], *neu* [ной], *Deutsch* [дойч]. Читати по буквах [еу] — помилка."
+    },
+    {
+      "id": "alphabet-pronunciation-4",
+      "type": "choice",
+      "q": "У якому слові *ch* звучить як тверде [х]?",
+      "options": [
+        "Buch",
+        "ich",
+        "nicht",
+        "Milch"
+      ],
+      "answer": 0,
+      "why": "Після *a, o, u, au* *ch* — тверде [х]: *Buch*. У *ich* і *nicht* (після *i*) та в *Milch* (після приголосної) звук м'який, схожий на [хь]."
+    },
+    {
+      "id": "alphabet-pronunciation-5",
+      "type": "choice",
+      "q": "Як читається *sp* у слові *sprechen*?",
+      "options": [
+        "[шп]",
+        "[сп]",
+        "[зп]"
+      ],
+      "answer": 0,
+      "why": "На початку слова чи кореня *sp* і *st* читаються [шп] і [шт]: *sprechen* [шпрехен], *Sport* [шпорт]. [сп] буває лише всередині чи в кінці слова."
+    },
+    {
+      "id": "alphabet-pronunciation-6",
+      "type": "choice",
+      "q": "Як читається *st* у слові *Fenster*?",
+      "options": [
+        "[ст]",
+        "[шт]",
+        "[зт]"
+      ],
+      "answer": 0,
+      "why": "[шт] — лише на початку слова чи кореня (*Stadt*). Усередині слова *st* читається звичайно, [ст]: *Fenster*, *ist*."
+    },
+    {
+      "id": "alphabet-pronunciation-7",
+      "type": "choice",
+      "q": "Як читається *z* у слові *Zeit*?",
+      "options": [
+        "[ц]",
+        "[з]",
+        "[ж]"
+      ],
+      "answer": 0,
+      "why": "Німецьке *z* — завжди [ц]: *Zeit* [цайт], *zehn* [цен]. Звук [з] пишуть через *s* перед голосною: *Sonne*."
+    },
+    {
+      "id": "alphabet-pronunciation-8",
+      "type": "choice",
+      "q": "Як читається *v* у слові *Vater*?",
+      "options": [
+        "[ф]",
+        "[в]",
+        "[у]"
+      ],
+      "answer": 0,
+      "why": "У німецьких словах *v* — [ф]: *Vater*, *vier*, *von*. [в] буває лише в запозиченнях (*Video*), а звук [в] зазвичай пишуть через *w*."
+    },
+    {
+      "id": "alphabet-pronunciation-9",
+      "type": "choice",
+      "q": "Як читається *w* у слові *Wasser*?",
+      "options": [
+        "[в]",
+        "[ф]",
+        "[у]"
+      ],
+      "answer": 0,
+      "why": "Німецьке *w* — це [в]: *Wasser*, *wo*, *wie*. [ф] пишуть через *f* або *v*, а [у] — через *u*."
+    },
+    {
+      "id": "alphabet-pronunciation-10",
+      "type": "choice",
+      "q": "Як називається літера *J* в німецькому алфавіті?",
+      "options": [
+        "[йот]",
+        "[джей]",
+        "[ге]",
+        "[йе]"
+      ],
+      "answer": 0,
+      "why": "*J* — [йот], і читається вона як [й]: *ja*, *Jahr*. [джей] — англійська назва, а [ге] — назва літери *G*."
+    },
+    {
+      "id": "alphabet-pronunciation-11",
+      "type": "choice",
+      "q": "Яку літеру називають [фау]?",
+      "options": [
+        "V",
+        "F",
+        "W"
+      ],
+      "answer": 0,
+      "why": "[фау] — це *V*. *F* називають [еф], а *W* — [ве]. Ці назви легко сплутати, коли диктуєте ім'я по буквах."
+    },
+    {
+      "id": "alphabet-pronunciation-12",
+      "type": "choice",
+      "q": "У якому слові наголос не на першому складі?",
+      "options": [
+        "besuchen",
+        "Arbeit",
+        "Wasser",
+        "Morgen"
+      ],
+      "answer": 0,
+      "why": "Зазвичай наголос на першому складі: *ARbeit*, *WASser*, *MORgen*. Але префікс *be-* наголосу не має: *beSUchen*."
+    },
+    {
+      "id": "alphabet-pronunciation-13",
+      "type": "choice",
+      "q": "У якому слові голосна довга?",
+      "options": [
+        "Tee",
+        "Bett",
+        "Mutter",
+        "kommen"
+      ],
+      "answer": 0,
+      "why": "Подвоєна голосна — знак довгого звука: *Tee*. У *Bett*, *Mutter*, *kommen* після голосної дві приголосні, тому вона коротка."
+    },
+    {
+      "id": "alphabet-pronunciation-14",
+      "type": "choice",
+      "q": "У якому слові *h* не читається?",
+      "options": [
+        "gehen",
+        "Haus",
+        "Hund",
+        "heute"
+      ],
+      "answer": 0,
+      "why": "*h* після голосної не читається, а лише робить її довгою: *gehen* [ге:ен]. На початку слова *h* звучить: *Haus*, *Hund*, *heute*."
+    },
+    {
+      "id": "alphabet-pronunciation-15",
+      "type": "choice",
+      "q": "Оберіть правильне написання слова «вулиця» (звучить [штрасе]).",
+      "options": [
+        "Straße",
+        "Schtraße",
+        "Strase",
+        "Straze"
+      ],
+      "answer": 0,
+      "why": "[шт] на початку слова пишеться *st*, не *scht*; звук [с] тут — *ß*, бо перед ним довге [а]: *Straße*. *Strase* читалося б із [з], а *z* — це [ц]."
+    },
+    {
+      "id": "alphabet-pronunciation-16",
+      "type": "choice",
+      "q": "Як читається *chs* у слові *sechs*?",
+      "options": [
+        "[кс]",
+        "[хс]",
+        "[шс]"
+      ],
+      "answer": 0,
+      "why": "Сполучення *chs* читається [кс]: *sechs* [зекс]. Звичайного [х] тут немає."
+    },
+    {
+      "id": "alphabet-pronunciation-17",
+      "type": "fill",
+      "q": "Wir haben ___ Kinder.",
+      "answer": [
+        "drei"
+      ],
+      "why": "Звук [ай] пишемо *ei*: *drei*. Написання *drai* — помилка: *ai* в німецькій трапляється лише в кількох словах.",
+      "hint": "(три; звучить [драй])"
+    },
+    {
+      "id": "alphabet-pronunciation-18",
+      "type": "fill",
+      "q": "Ich trinke kein ___.",
+      "answer": [
+        "Bier"
+      ],
+      "why": "Довге [і] найчастіше пишемо *ie*: *Bier*, *vier*, *spielen*. *Bir* — помилка.",
+      "hint": "(пиво; звучить [бір])"
+    },
+    {
+      "id": "alphabet-pronunciation-19",
+      "type": "fill",
+      "q": "Die ___ beginnt um acht Uhr.",
+      "answer": [
+        "Schule"
+      ],
+      "why": "Звук [ш] пишемо трьома літерами *sch*: *Schule*. Іменник пишемо з великої літери.",
+      "hint": "(школа; звучить [шуле])"
+    },
+    {
+      "id": "alphabet-pronunciation-20",
+      "type": "fill",
+      "q": "Ich habe ___ keine Zeit.",
+      "answer": [
+        "heute"
+      ],
+      "why": "Звук [ой] пишемо *eu*: *heute*. Не *hoite*: *oi* в німецьких словах не пишуть.",
+      "hint": "(сьогодні; звучить [хойте])"
+    },
+    {
+      "id": "alphabet-pronunciation-21",
+      "type": "fill",
+      "q": "Mein ___ heißt Oleh.",
+      "answer": [
+        "Vater"
+      ],
+      "why": "У слові *Vater* звук [ф] пишемо *v*, а *-er* у кінці звучить майже як [а]. *Fater* — помилка.",
+      "hint": "(батько; звучить [фата])"
+    },
+    {
+      "id": "alphabet-pronunciation-22",
+      "type": "fill",
+      "q": "Wir machen jeden Tag ___.",
+      "answer": [
+        "Sport"
+      ],
+      "why": "На початку слова [шп] пишемо *sp*: *Sport*. *Schport* — помилка.",
+      "hint": "(спорт; звучить [шпорт])"
+    },
+    {
+      "id": "alphabet-pronunciation-23",
+      "type": "order",
+      "words": [
+        "Wie",
+        "schreibt",
+        "man",
+        "das"
+      ],
+      "answer": [
+        "Wie schreibt man das"
+      ],
+      "why": "Питальне слово, далі дієслово, далі *man*: *Wie schreibt man das?* Так просять продиктувати слово по буквах.",
+      "hint": "Як це пишеться?"
+    },
+    {
+      "id": "alphabet-pronunciation-24",
+      "type": "order",
+      "words": [
+        "Wie",
+        "heißt",
+        "das",
+        "auf",
+        "Deutsch"
+      ],
+      "answer": [
+        "Wie heißt das auf Deutsch"
+      ],
+      "why": "Після *wie* одразу дієслово *heißt*, далі *das*. *Deutsch* як назва мови — з великої літери.",
+      "hint": "Як це німецькою?"
+    },
+    {
+      "id": "alphabet-pronunciation-25",
+      "type": "order",
+      "words": [
+        "Buchstabieren",
+        "Sie",
+        "bitte",
+        "Ihren",
+        "Namen"
+      ],
+      "answer": [
+        "Buchstabieren Sie bitte Ihren Namen",
+        "Buchstabieren Sie Ihren Namen bitte"
+      ],
+      "why": "Ввічливе прохання: дієслово на початку, далі *Sie*. *bitte* стоїть одразу після *Sie* або в кінці. *buchstabieren* — називати слово по буквах.",
+      "hint": "Назвіть, будь ласка, своє ім'я по буквах."
+    }
+  ]
+}

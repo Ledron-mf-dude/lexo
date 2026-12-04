@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "present-tense-1",
+      "type": "choice",
+      "q": "Du ___ in Berlin.",
+      "options": [
+        "wohnst",
+        "wohnt",
+        "wohne",
+        "wohnen"
+      ],
+      "answer": 0,
+      "why": "Для *du* закінчення *-st*: *du wohnst*. *wohnt* — для *er* чи *ihr*, *wohne* — для *ich*, *wohnen* — для *wir* і *sie*."
+    },
+    {
+      "id": "present-tense-2",
+      "type": "choice",
+      "q": "Er ___ heute lange.",
+      "options": [
+        "arbeitet",
+        "arbeitt",
+        "arbeit",
+        "arbeiten"
+      ],
+      "answer": 0,
+      "why": "Основа *arbeit-* закінчується на *-t*, тому перед закінченням *-t* вставляємо *-e-*: *er arbeitet*. *arbeitt* не вимовити, *arbeit* — без закінчення, *arbeiten* — для *wir* і *sie*."
+    },
+    {
+      "id": "present-tense-3",
+      "type": "choice",
+      "q": "Wie ___ du?",
+      "options": [
+        "heißt",
+        "heißst",
+        "heiße",
+        "heißen"
+      ],
+      "answer": 0,
+      "why": "Основа *heiß-* уже закінчується на *ß*, тому для *du* додаємо лише *-t*: *du heißt*. *heißst* — зайве *s*; *heiße* — для *ich*, *heißen* — для *wir* і *Sie*."
+    },
+    {
+      "id": "present-tense-4",
+      "type": "choice",
+      "q": "Wir ___ jeden Tag Deutsch.",
+      "options": [
+        "lernen",
+        "lernt",
+        "lerne",
+        "lernst"
+      ],
+      "answer": 0,
+      "why": "Для *wir* закінчення *-en*, форма збігається з інфінітивом: *wir lernen*. *lernt* — для *er* і *ihr*, *lerne* — для *ich*, *lernst* — для *du*."
+    },
+    {
+      "id": "present-tense-5",
+      "type": "choice",
+      "q": "Ihr ___ zu viel Kaffee.",
+      "options": [
+        "trinkt",
+        "trinken",
+        "trinkst",
+        "trinke"
+      ],
+      "answer": 0,
+      "why": "Для *ihr* закінчення *-t*: *ihr trinkt*. *trinken* — для *wir*, *sie* і *Sie*; українське «ви п'єте» легко підштовхує до *-en*, але *ihr* — це *-t*."
+    },
+    {
+      "id": "present-tense-6",
+      "type": "choice",
+      "q": "___ Sie in Hamburg?",
+      "options": [
+        "Wohnen",
+        "Wohnt",
+        "Wohnst",
+        "Wohne"
+      ],
+      "answer": 0,
+      "why": "Ввічливе *Sie* має форму, як у «вони», — *-en*: *Wohnen Sie in Hamburg?* *Wohnt* — для *er* чи *ihr*, *Wohnst* — для *du*, *Wohne* — для *ich*."
+    },
+    {
+      "id": "present-tense-7",
+      "type": "choice",
+      "q": "Anna ___ den Schlüssel nicht.",
+      "options": [
+        "findet",
+        "findt",
+        "finden",
+        "findest"
+      ],
+      "answer": 0,
+      "why": "*Anna* — це «вона», закінчення *-t*; основа *find-* на *-d*, тому вставляємо *-e-*: *sie findet*. *findest* — для *du*, *finden* — для *wir* і *sie* (вони)."
+    },
+    {
+      "id": "present-tense-8",
+      "type": "choice",
+      "q": "Як сказати «Я зараз готую»?",
+      "options": [
+        "Ich koche gerade.",
+        "Ich bin koche gerade.",
+        "Ich kochen gerade.",
+        "Ich bin kochend gerade."
+      ],
+      "answer": 0,
+      "why": "У німецькій немає окремої форми «саме зараз»: звичайний Präsens + *gerade* чи *jetzt*: *Ich koche gerade.* *bin* тут зайве, *kochen* — не форма для *ich*."
+    },
+    {
+      "id": "present-tense-9",
+      "type": "choice",
+      "q": "Як сказати «Завтра я відвідаю бабусю»?",
+      "options": [
+        "Morgen besuche ich meine Oma.",
+        "Morgen ich besuche meine Oma.",
+        "Morgen besuchen ich meine Oma.",
+        "Morgen ich besuchen meine Oma."
+      ],
+      "answer": 0,
+      "why": "Про заплановане майбутнє з *morgen* кажуть у Präsens. Дієслово на другому місці, тому після *Morgen* — спершу *besuche*, потім *ich*. *besuchen* — не форма для *ich*."
+    },
+    {
+      "id": "present-tense-10",
+      "type": "choice",
+      "q": "Du ___ sehr gut.",
+      "options": [
+        "tanzt",
+        "tanzst",
+        "tanzen",
+        "tanze"
+      ],
+      "answer": 0,
+      "why": "Основа *tanz-* закінчується на *-z*, тому для *du* лише *-t*: *du tanzt*. *tanzst* — зайве *s*, *tanzen* — для *wir* і *sie*, *tanze* — для *ich*."
+    },
+    {
+      "id": "present-tense-11",
+      "type": "choice",
+      "q": "Es ___ schon wieder.",
+      "options": [
+        "regnet",
+        "regnt",
+        "regen",
+        "regnen"
+      ],
+      "answer": 0,
+      "why": "*regnen* отримує *-e-* перед *-t*, як дієслова на *-t* і *-d*: *Es regnet.* *regnt* не вимовити, *regen* — не дієслівна форма, *regnen* — інфінітив."
+    },
+    {
+      "id": "present-tense-12",
+      "type": "choice",
+      "q": "Lukas und Lea ___ Tennis.",
+      "options": [
+        "spielen",
+        "spielt",
+        "spielst",
+        "spiele"
+      ],
+      "answer": 0,
+      "why": "Два підмети, *Lukas und Lea*, — це «вони», закінчення *-en*: *Lukas und Lea spielen.* *spielt* — для однієї людини (*er, sie*) чи *ihr*."
+    },
+    {
+      "id": "present-tense-13",
+      "type": "choice",
+      "q": "Ich ___ schon zehn Minuten auf den Bus.",
+      "options": [
+        "warte",
+        "wartet",
+        "warten",
+        "wartest"
+      ],
+      "answer": 0,
+      "why": "Для *ich* закінчення *-e*: *ich warte*. Вставне *-e-* потрібне лише перед *-st* і *-t*: *du wartest*, *er wartet*."
+    },
+    {
+      "id": "present-tense-14",
+      "type": "fill",
+      "q": "Du ___ (warten) schon lange.",
+      "answer": [
+        "wartest"
+      ],
+      "why": "Основа *wart-* на *-t*, тому перед *-st* вставляємо *-e-*: *du wartest*."
+    },
+    {
+      "id": "present-tense-15",
+      "type": "fill",
+      "q": "Er ___ (kommen) aus Köln.",
+      "answer": [
+        "kommt"
+      ],
+      "why": "Для *er* закінчення *-t*: *er kommt*."
+    },
+    {
+      "id": "present-tense-16",
+      "type": "fill",
+      "q": "___ (finden) ihr den Film gut?",
+      "answer": [
+        "Findet"
+      ],
+      "why": "Для *ihr* закінчення *-t*, а основа *find-* на *-d* отримує *-e-*: *Findet ihr den Film gut?*"
+    },
+    {
+      "id": "present-tense-17",
+      "type": "fill",
+      "q": "Wie ___ (heißen) Sie?",
+      "answer": [
+        "heißen"
+      ],
+      "why": "Ввічливе *Sie* — форма з *-en*, як в інфінітиві: *Wie heißen Sie?*"
+    },
+    {
+      "id": "present-tense-18",
+      "type": "fill",
+      "q": "Sie ___ (reisen) gern.",
+      "answer": [
+        "reist"
+      ],
+      "why": "«Вона» — закінчення *-t*; основа *reis-* уже має *s*: *sie reist*. Для «вони» було б *sie reisen*.",
+      "hint": "(вона)"
+    },
+    {
+      "id": "present-tense-19",
+      "type": "fill",
+      "q": "Ich ___ (öffnen) das Fenster.",
+      "answer": [
+        "öffne"
+      ],
+      "why": "Для *ich* закінчення *-e*: *ich öffne*. Вставне *-e-* з'являється лише в *du öffnest*, *er öffnet*."
+    },
+    {
+      "id": "present-tense-20",
+      "type": "fill",
+      "q": "Wir ___ (spielen) heute Fußball.",
+      "answer": [
+        "spielen"
+      ],
+      "why": "Для *wir* — *-en*, форма як інфінітив: *wir spielen*."
+    },
+    {
+      "id": "present-tense-21",
+      "type": "order",
+      "words": [
+        "Wohnst",
+        "du",
+        "in",
+        "Köln"
+      ],
+      "answer": [
+        "Wohnst du in Köln"
+      ],
+      "why": "Питання без питального слова: дієслово на початку, далі *du*. *wohnst* — форма для *du*.",
+      "hint": "Ти живеш у Кельні?"
+    },
+    {
+      "id": "present-tense-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "machst",
+        "du",
+        "heute"
+      ],
+      "answer": [
+        "Was machst du heute"
+      ],
+      "why": "Питальне слово, дієслово, підмет: *Was machst du heute?* Це і «що робиш», і «що робитимеш» — одна форма Präsens.",
+      "hint": "Що ти робиш сьогодні?"
+    },
+    {
+      "id": "present-tense-23",
+      "type": "order",
+      "words": [
+        "Morgen",
+        "besuche",
+        "ich",
+        "meine",
+        "Oma"
+      ],
+      "answer": [
+        "Morgen besuche ich meine Oma",
+        "Ich besuche morgen meine Oma",
+        "Ich besuche meine Oma morgen",
+        "Meine Oma besuche ich morgen"
+      ],
+      "why": "Майбутнє з *morgen* — у Präsens. Дієслово завжди друге; на першому місці підмет, час чи додаток, а *morgen* і *meine Oma* всередині можуть мінятися місцями.",
+      "hint": "Завтра я відвідаю бабусю."
+    },
+    {
+      "id": "present-tense-24",
+      "type": "order",
+      "words": [
+        "Er",
+        "arbeitet",
+        "heute",
+        "nicht"
+      ],
+      "answer": [
+        "Er arbeitet heute nicht",
+        "Heute arbeitet er nicht"
+      ],
+      "why": "*arbeitet* — з вставним *-e-*. Дієслово на другому місці: після *Heute* іде дієслово, потім *er*; *nicht* — у кінці.",
+      "hint": "Він сьогодні не працює."
+    },
+    {
+      "id": "present-tense-25",
+      "type": "order",
+      "words": [
+        "Jetzt",
+        "lernen",
+        "wir",
+        "Deutsch"
+      ],
+      "answer": [
+        "Jetzt lernen wir Deutsch",
+        "Wir lernen jetzt Deutsch"
+      ],
+      "why": "«Зараз» — та сама форма Präsens, лише з *jetzt*. Дієслово *lernen* на другому місці, підмет перед ним або одразу після нього.",
+      "hint": "Зараз ми вчимо німецьку."
+    }
+  ]
+}

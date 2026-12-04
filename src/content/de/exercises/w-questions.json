@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "w-questions-1",
+      "type": "choice",
+      "q": "___ wohnst du? — In Köln.",
+      "options": [
+        "Wo",
+        "Wohin",
+        "Woher",
+        "Wann"
+      ],
+      "answer": 0,
+      "why": "Відповідь *In Köln* — це місце, «де?»: *Wo wohnst du?* *wohin?* — куди, *woher?* — звідки, *wann?* — коли."
+    },
+    {
+      "id": "w-questions-2",
+      "type": "choice",
+      "q": "___ kommst du? — Aus der Ukraine.",
+      "options": [
+        "Woher",
+        "Wo",
+        "Wohin",
+        "Wie"
+      ],
+      "answer": 0,
+      "why": "*Aus der Ukraine* відповідає на «звідки?» — *woher*. Просто *wo kommst du?* — помилка: «де» не питає про походження (можна лише *Wo kommst du her?*)."
+    },
+    {
+      "id": "w-questions-3",
+      "type": "choice",
+      "q": "___ fährst du am Wochenende? — Nach Hamburg.",
+      "options": [
+        "Wohin",
+        "Woher",
+        "Wer",
+        "Wie viel"
+      ],
+      "answer": 0,
+      "why": "*Nach Hamburg* — напрямок, «куди?»: *Wohin fährst du?* *woher?* — звідки, *wer?* — хто, *wie viel?* — скільки."
+    },
+    {
+      "id": "w-questions-4",
+      "type": "choice",
+      "q": "___ beginnt der Kurs? — Um neun Uhr.",
+      "options": [
+        "Wann",
+        "Wo",
+        "Wer",
+        "Was"
+      ],
+      "answer": 0,
+      "why": "*Um neun Uhr* — час, «коли?»: *Wann beginnt der Kurs?* *wo?* питає про місце, *wer?* і *was?* — про підмет, а він тут *der Kurs*."
+    },
+    {
+      "id": "w-questions-5",
+      "type": "choice",
+      "q": "___ ist das? — Das ist mein Bruder.",
+      "options": [
+        "Wer",
+        "Was",
+        "Wen",
+        "Wem"
+      ],
+      "answer": 0,
+      "why": "Питаємо про людину-підмет — *wer?*: *Wer ist das?* *was?* — про речі, *wen?* — кого? (Akkusativ), *wem?* — кому? (Dativ)."
+    },
+    {
+      "id": "w-questions-6",
+      "type": "choice",
+      "q": "___ besuchst du heute? — Meine Oma.",
+      "options": [
+        "Wen",
+        "Wer",
+        "Wem",
+        "Wo"
+      ],
+      "answer": 0,
+      "why": "Підмет тут *du*, а бабуся — додаток, «кого?»: *Wen besuchst du?* *wer?* — про підмет, *wem?* — кому?, *wo?* — де?"
+    },
+    {
+      "id": "w-questions-7",
+      "type": "choice",
+      "q": "___ hilfst du? — Meinem Bruder.",
+      "options": [
+        "Wem",
+        "Wen",
+        "Wer",
+        "Was"
+      ],
+      "answer": 0,
+      "why": "*helfen* бере Dativ, і відповідь *meinem Bruder* — Dativ, «кому?»: *Wem hilfst du?* *wen?* — кого?, *wer?* — хто?"
+    },
+    {
+      "id": "w-questions-8",
+      "type": "choice",
+      "q": "___ Geld brauchst du?",
+      "options": [
+        "Wie viel",
+        "Wie viele",
+        "Wie lange",
+        "Wann"
+      ],
+      "answer": 0,
+      "why": "*Geld* не рахують поштучно, воно в однині — *wie viel*: *Wie viel Geld brauchst du?* *wie viele* — лише перед множиною (*wie viele Kinder*), *wie lange* — як довго."
+    },
+    {
+      "id": "w-questions-9",
+      "type": "choice",
+      "q": "___ alt bist du?",
+      "options": [
+        "Wie",
+        "Was",
+        "Wann",
+        "Wer"
+      ],
+      "answer": 0,
+      "why": "Про вік питаємо *Wie alt bist du?* — дослівно «який старий ти?». *Was*, *Wann* і *Wer* перед *alt* не вживають."
+    },
+    {
+      "id": "w-questions-10",
+      "type": "choice",
+      "q": "___ lernst du Deutsch? — Für meine Arbeit.",
+      "options": [
+        "Warum",
+        "Wann",
+        "Wo",
+        "Wie lange"
+      ],
+      "answer": 0,
+      "why": "Відповідь пояснює причину, «чому?»: *Warum lernst du Deutsch?* *wann?* — коли, *wo?* — де, *wie lange?* — як довго."
+    },
+    {
+      "id": "w-questions-11",
+      "type": "choice",
+      "q": "___ Bus fährt zum Bahnhof?",
+      "options": [
+        "Welcher",
+        "Welchen",
+        "Welches",
+        "Welche"
+      ],
+      "answer": 0,
+      "why": "*der Bus* — підмет (який автобус їде?), тому Nominativ: *welcher*. *welchen* — Akkusativ (*Welchen Bus nimmst du?*), *welches* — середній рід, *welche* — жіночий чи множина."
+    },
+    {
+      "id": "w-questions-12",
+      "type": "choice",
+      "q": "___ Buch liest du?",
+      "options": [
+        "Welches",
+        "Welcher",
+        "Welchen",
+        "Welche"
+      ],
+      "answer": 0,
+      "why": "*das Buch* — середній рід: *welches*, і в Akkusativ воно не змінюється. *welcher*, *welchen* — для чоловічого роду, *welche* — для жіночого й множини."
+    },
+    {
+      "id": "w-questions-13",
+      "type": "choice",
+      "q": "Оберіть правильне питання.",
+      "options": [
+        "Wo wohnst du?",
+        "Wo du wohnst?",
+        "Wo wohnen du?",
+        "Wohnst wo du?"
+      ],
+      "answer": 0,
+      "why": "Порядок: питальне слово — дієслово — підмет: *Wo wohnst du?* У *Wo du wohnst?* підмет перед дієсловом, *wohnen* — не форма для *du*, а *Wohnst wo du?* ставить питальне слово не на початок."
+    },
+    {
+      "id": "w-questions-14",
+      "type": "choice",
+      "q": "___ lange dauert der Film?",
+      "options": [
+        "Wie",
+        "Wann",
+        "Was",
+        "Wo"
+      ],
+      "answer": 0,
+      "why": "«Як довго?» — *wie lange*: *Wie lange dauert der Film?* *Wann*, *Was* і *Wo* з *lange* не поєднуються."
+    },
+    {
+      "id": "w-questions-15",
+      "type": "choice",
+      "q": "___ heißt du? — Lea.",
+      "options": [
+        "Wie",
+        "Was",
+        "Wer",
+        "Wo"
+      ],
+      "answer": 0,
+      "why": "Ім'я питаємо через *wie*: *Wie heißt du?* — дослівно «як ти називаєшся?». Українське «як» тут збігається, а *Was heißt du?* і *Wer heißt du?* — помилки."
+    },
+    {
+      "id": "w-questions-16",
+      "type": "fill",
+      "q": "___ machst du heute?",
+      "answer": [
+        "Was"
+      ],
+      "why": "«Що?» — *was*: *Was machst du heute?* Далі одразу дієслово, потім підмет.",
+      "hint": "(що?)"
+    },
+    {
+      "id": "w-questions-17",
+      "type": "fill",
+      "q": "Wie ___ Kinder hast du?",
+      "answer": [
+        "viele"
+      ],
+      "why": "*Kinder* — множина, тому *wie viele*: *Wie viele Kinder hast du?* *wie viel* — для однини (*wie viel Zeit*).",
+      "hint": "(скільки?)"
+    },
+    {
+      "id": "w-questions-18",
+      "type": "fill",
+      "q": "___ Farbe magst du?",
+      "answer": [
+        "Welche"
+      ],
+      "why": "*die Farbe* — жіночий рід: *welche*, і в Akkusativ він не змінюється.",
+      "hint": "(яку? die Farbe)"
+    },
+    {
+      "id": "w-questions-19",
+      "type": "fill",
+      "q": "___ Film siehst du heute?",
+      "answer": [
+        "Welchen"
+      ],
+      "why": "*der Film* тут додаток (підмет — *du*), Akkusativ чоловічого роду: *welchen*, як *den*.",
+      "hint": "(який? der Film)"
+    },
+    {
+      "id": "w-questions-20",
+      "type": "fill",
+      "q": "___ gehst du? — Ins Kino.",
+      "answer": [
+        "Wohin"
+      ],
+      "why": "Відповідь *ins Kino* — напрямок, тому *wohin?* Просто *wo?* — «де?», воно тут не підходить.",
+      "hint": "(куди?)"
+    },
+    {
+      "id": "w-questions-21",
+      "type": "fill",
+      "q": "___ bist du heute so müde?",
+      "answer": [
+        "Warum"
+      ],
+      "why": "«Чому?» — *warum*: *Warum bist du heute so müde?*",
+      "hint": "(чому?)"
+    },
+    {
+      "id": "w-questions-22",
+      "type": "order",
+      "words": [
+        "Woher",
+        "kommt",
+        "ihr"
+      ],
+      "answer": [
+        "Woher kommt ihr"
+      ],
+      "why": "Питальне слово, дієслово, підмет: *Woher kommt ihr?*",
+      "hint": "Звідки ви (друзі)?"
+    },
+    {
+      "id": "w-questions-23",
+      "type": "order",
+      "words": [
+        "Was",
+        "machst",
+        "du",
+        "am",
+        "Wochenende"
+      ],
+      "answer": [
+        "Was machst du am Wochenende"
+      ],
+      "why": "Після *was* одразу дієслово *machst*, потім *du*, а час — у кінці.",
+      "hint": "Що ти робиш на вихідних?"
+    },
+    {
+      "id": "w-questions-24",
+      "type": "order",
+      "words": [
+        "Wie",
+        "lange",
+        "lernst",
+        "du",
+        "schon",
+        "Deutsch"
+      ],
+      "answer": [
+        "Wie lange lernst du schon Deutsch"
+      ],
+      "why": "*Wie lange* — одне питальне слово з двох частин, тому дієслово *lernst* іде одразу після нього, а *du* — третім.",
+      "hint": "Як довго ти вже вчиш німецьку?"
+    },
+    {
+      "id": "w-questions-25",
+      "type": "order",
+      "words": [
+        "Welchen",
+        "Bus",
+        "nimmst",
+        "du"
+      ],
+      "answer": [
+        "Welchen Bus nimmst du"
+      ],
+      "why": "*Welchen Bus* — питальна група (Akkusativ, бо підмет — *du*), за нею дієслово *nimmst*, потім підмет.",
+      "hint": "Яким автобусом ти їдеш?"
+    }
+  ]
+}
