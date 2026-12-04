@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "id": "demonstratives-1",
+      "type": "choice",
+      "q": "Mira, ___ libro es de mi hermano.",
+      "hint": "(цей, у мене в руках)",
+      "options": [
+        "este",
+        "esto",
+        "esta",
+        "estos"
+      ],
+      "answer": 0,
+      "why": "*el libro* — чоловічий рід, однина, і книжка біля мене — *este*: *Este libro es de mi hermano.* *esto* ніколи не стоїть перед іменником, *esta* — жіночий рід, *estos* — множина."
+    },
+    {
+      "id": "demonstratives-2",
+      "type": "choice",
+      "q": "Me gusta mucho ___ camiseta roja.",
+      "hint": "(ця)",
+      "options": [
+        "esta",
+        "este",
+        "esto",
+        "estas"
+      ],
+      "answer": 0,
+      "why": "*la camiseta* — жіночий рід, однина, тому *esta*: *Me gusta mucho esta camiseta roja.* *este* — для чоловічого роду, *esto* не ставлять перед іменником, *estas* — множина."
+    },
+    {
+      "id": "demonstratives-3",
+      "type": "choice",
+      "q": "¿Quién es ___ chica que está a tu lado?",
+      "hint": "(та, біля тебе)",
+      "options": [
+        "esa",
+        "ese",
+        "eso",
+        "esas"
+      ],
+      "answer": 0,
+      "why": "Біля співрозмовника — *ese*, а *la chica* — жіночий рід однини, тому *esa*. *ese* — чоловічий рід, *eso* без іменника, *esas* — множина."
+    },
+    {
+      "id": "demonstratives-4",
+      "type": "choice",
+      "q": "¿Ves ___ montañas? Son muy altas.",
+      "hint": "(он ті, далеко)",
+      "options": [
+        "aquellas",
+        "aquellos",
+        "aquella",
+        "aquello"
+      ],
+      "answer": 0,
+      "why": "Далеко від обох — *aquel*; *las montañas* — жіночий рід, множина: *aquellas*. *aquellos* — чоловічий рід, *aquella* — однина, *aquello* не стоїть перед іменником."
+    },
+    {
+      "id": "demonstratives-5",
+      "type": "choice",
+      "q": "— Madrid es una ciudad muy bonita. — Sí, ___ es verdad.",
+      "options": [
+        "eso",
+        "ese",
+        "esos",
+        "esa"
+      ],
+      "answer": 0,
+      "why": "Про те, що щойно сказав співрозмовник, кажемо *eso*: *Eso es verdad.* — Це правда. *ese*, *esa* і *esos* мають рід і число й стосуються конкретної речі чи людини, а не сказаного."
+    },
+    {
+      "id": "demonstratives-6",
+      "type": "choice",
+      "q": "Esta tienda ___ cerrada los domingos.",
+      "options": [
+        "está",
+        "esta",
+        "es",
+        "estar"
+      ],
+      "answer": 0,
+      "why": "Стан «зачинена» — дієслово *estar*, форма *está* зі знаком наголосу: *Esta tienda está cerrada.* *esta* без знака — «ця», як на початку речення; *es cerrada* так не кажуть; *estar* — інфінітив."
+    },
+    {
+      "id": "demonstratives-7",
+      "type": "choice",
+      "q": "___ problemas son muy fáciles.",
+      "hint": "(ці)",
+      "options": [
+        "Estos",
+        "Estas",
+        "Esto",
+        "Estes"
+      ],
+      "answer": 0,
+      "why": "*el problema* — чоловічого роду, хоч і закінчується на *-a*, тому *estos problemas*. *Estas* — жіночий рід, *Esto* не стоїть перед іменником, форми *estes* немає."
+    },
+    {
+      "id": "demonstratives-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Este es mi hermano Carlos.",
+        "Esto es mi hermano Carlos.",
+        "Esta es mi hermano Carlos.",
+        "Estos es mi hermano Carlos."
+      ],
+      "answer": 0,
+      "why": "Знайомимо з людиною — *este* (чоловічий рід, однина): *Este es mi hermano Carlos.* *esto* — для невідомої речі, а не для людини; *esta* — про жінку; *estos* — множина."
+    },
+    {
+      "id": "demonstratives-9",
+      "type": "choice",
+      "q": "— ¿Dónde está mi móvil? — ___, en tu mano.",
+      "hint": "(там, біля тебе)",
+      "options": [
+        "Ahí",
+        "Aquí",
+        "Allí"
+      ],
+      "answer": 0,
+      "why": "Телефон у руці співрозмовника — це місце біля тебе, *ahí*. *aquí* — біля мене (того, хто говорить), *allí* — далеко від обох."
+    },
+    {
+      "id": "demonstratives-10",
+      "type": "choice",
+      "q": "Mis abuelos viven en ___ pueblo, muy lejos de aquí.",
+      "hint": "(тому, далеко)",
+      "options": [
+        "aquel",
+        "aquella",
+        "aquello",
+        "aquellos"
+      ],
+      "answer": 0,
+      "why": "Далеко — *aquel*, і *el pueblo* — чоловічий рід, однина: *en aquel pueblo*. *aquella* — жіночий рід, *aquello* не стоїть перед іменником, *aquellos* — множина."
+    },
+    {
+      "id": "demonstratives-11",
+      "type": "choice",
+      "q": "En ___ foto estoy con mis padres.",
+      "hint": "(цій)",
+      "options": [
+        "esta",
+        "este",
+        "esto",
+        "está"
+      ],
+      "answer": 0,
+      "why": "*la foto* — жіночого роду (скорочення від *la fotografía*), тому *esta foto*. *este* — чоловічий рід, *esto* перед іменником не ставлять, *está* зі знаком наголосу — дієслово «є, перебуває»."
+    },
+    {
+      "id": "demonstratives-12",
+      "type": "choice",
+      "q": "Ana, ¿de quién es ___ mapa que tienes?",
+      "hint": "(та, біля тебе)",
+      "options": [
+        "ese",
+        "esa",
+        "eso",
+        "esos"
+      ],
+      "answer": 0,
+      "why": "*el mapa* — чоловічого роду, хоч і на *-a*, і карта біля співрозмовника: *ese mapa*. *esa* — жіночий рід, *eso* без іменника, *esos* — множина."
+    },
+    {
+      "id": "demonstratives-13",
+      "type": "choice",
+      "q": "___ año voy a estudiar español.",
+      "hint": "(цього року)",
+      "options": [
+        "Este",
+        "Esta",
+        "Esto",
+        "Estos"
+      ],
+      "answer": 0,
+      "why": "Теперішній рік — *este año*: *el año* чоловічого роду, однина. *Esta* — жіночий рід, *Esto* не стоїть перед іменником, *Estos* — множина."
+    },
+    {
+      "id": "demonstratives-14",
+      "type": "fill",
+      "q": "Mi casa ___ (estar) muy cerca de aquí.",
+      "answer": [
+        "está"
+      ],
+      "strict": true,
+      "why": "Місце — *estar*, з *mi casa* — *está*: *Mi casa está muy cerca de aquí.* Знак наголосу тут рахується: *esta* без нього — «ця»."
+    },
+    {
+      "id": "demonstratives-15",
+      "type": "fill",
+      "q": "No me gusta ___ película.",
+      "hint": "(ця)",
+      "answer": [
+        "esta"
+      ],
+      "strict": true,
+      "why": "*la película* — жіночий рід, однина: *esta película*. Вказівне слово пишеться без знака наголосу; *está* — це дієслово *estar*."
+    },
+    {
+      "id": "demonstratives-16",
+      "type": "fill",
+      "q": "___ (este) chicos son mis primos.",
+      "answer": [
+        "Estos"
+      ],
+      "why": "*los chicos* — чоловічий рід, множина, тому *estos*: *Estos chicos son mis primos.* Множина чоловічого роду — на *-os*, не *estes*."
+    },
+    {
+      "id": "demonstratives-17",
+      "type": "fill",
+      "q": "¿Ves ___ casa blanca? Es de mis abuelos.",
+      "hint": "(он ту, далеко)",
+      "answer": [
+        "aquella"
+      ],
+      "why": "Далеко — *aquel*, *la casa* — жіночий рід, однина: *aquella casa*."
+    },
+    {
+      "id": "demonstratives-18",
+      "type": "fill",
+      "q": "Marta, ¿qué es ___ que tienes en la mano?",
+      "hint": "(невідома річ біля тебе)",
+      "answer": [
+        "eso"
+      ],
+      "why": "Річ невідома, і вона біля співрозмовника — *eso*: *¿Qué es eso?* Біля себе сказали б *esto*."
+    },
+    {
+      "id": "demonstratives-19",
+      "type": "fill",
+      "q": "Tus gafas están ___, al lado de tu mano.",
+      "hint": "(там, біля тебе)",
+      "answer": [
+        "ahí"
+      ],
+      "why": "Біля співрозмовника — *ahí*. *aquí* — біля мене, *allí* — далеко від обох."
+    },
+    {
+      "id": "demonstratives-20",
+      "type": "fill",
+      "q": "Me gustan mucho ___ (ese) zapatos.",
+      "answer": [
+        "esos"
+      ],
+      "why": "*los zapatos* — чоловічий рід, множина, тому *esos*: *Me gustan mucho esos zapatos.*"
+    },
+    {
+      "id": "demonstratives-21",
+      "type": "order",
+      "words": [
+        "Qué",
+        "es",
+        "esto"
+      ],
+      "hint": "Що це?",
+      "answer": [
+        "Qué es esto"
+      ],
+      "why": "Про невідому річ біля себе питаємо *¿Qué es esto?*: *esto* без іменника, без роду."
+    },
+    {
+      "id": "demonstratives-22",
+      "type": "order",
+      "words": [
+        "Este",
+        "es",
+        "mi",
+        "hermano",
+        "Pablo"
+      ],
+      "hint": "Це мій брат Пабло.",
+      "answer": [
+        "Este es mi hermano Pablo"
+      ],
+      "why": "Знайомимо з людиною — *este* (чоловічий рід), а не *esto*: *Este es mi hermano Pablo.*"
+    },
+    {
+      "id": "demonstratives-23",
+      "type": "order",
+      "words": [
+        "Aquella",
+        "casa",
+        "es",
+        "de",
+        "mis",
+        "padres"
+      ],
+      "hint": "Он той будинок — моїх батьків.",
+      "answer": [
+        "Aquella casa es de mis padres"
+      ],
+      "why": "*aquella* — далеко, жіночий рід однини, як *la casa*; власник — після *de*."
+    },
+    {
+      "id": "demonstratives-24",
+      "type": "order",
+      "words": [
+        "Esta",
+        "tienda",
+        "está",
+        "cerrada"
+      ],
+      "hint": "Ця крамниця зачинена.",
+      "answer": [
+        "Esta tienda está cerrada"
+      ],
+      "why": "*esta* (ця) — без знака наголосу, *está* (є) — дієслово *estar* зі знаком: *Esta tienda está cerrada.*"
+    }
+  ]
+}

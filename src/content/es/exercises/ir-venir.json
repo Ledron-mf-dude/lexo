@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "ir-venir-1",
+      "type": "choice",
+      "q": "Mañana ___ a Sevilla en tren.",
+      "hint": "(я)",
+      "options": [
+        "voy",
+        "vas",
+        "va",
+        "vamos"
+      ],
+      "answer": 0,
+      "why": "*ir* з *yo* — *voy*: *Mañana voy a Sevilla en tren.* *ir* — і «йти», і «їхати». *vas* — ти, *va* — він, вона, Ви, *vamos* — ми."
+    },
+    {
+      "id": "ir-venir-2",
+      "type": "choice",
+      "q": "¿Cómo vas al trabajo? — Voy ___ autobús.",
+      "options": [
+        "en",
+        "con",
+        "a",
+        "por"
+      ],
+      "answer": 0,
+      "why": "Транспорт — *en* без артикля: *en autobús, en metro, en coche*. *con autobús* і *por autobús* — кальки з української; *a* — лише в *a pie*."
+    },
+    {
+      "id": "ir-venir-3",
+      "type": "choice",
+      "q": "Mis hijos van al colegio ___.",
+      "hint": "(пішки)",
+      "options": [
+        "a pie",
+        "en pie",
+        "con pie",
+        "por pie"
+      ],
+      "answer": 0,
+      "why": "«Пішки» — сталий вираз *a pie*, на відміну від транспорту з *en*. *en pie* означає «стоячи», а *con pie* і *por pie* так не кажуть."
+    },
+    {
+      "id": "ir-venir-4",
+      "type": "choice",
+      "q": "Esta noche vamos ___ cine.",
+      "options": [
+        "al",
+        "a el",
+        "en el",
+        "del"
+      ],
+      "answer": 0,
+      "why": "Куди — *a*, а *a + el* завжди зливається в *al*: *Vamos al cine.* *a el* окремо не пишуть, *en el* — де, а не куди, *del* — звідки."
+    },
+    {
+      "id": "ir-venir-5",
+      "type": "choice",
+      "q": "Estoy en casa. ¿Por qué no ___ aquí?",
+      "hint": "(ти)",
+      "options": [
+        "vienes",
+        "vas",
+        "viene",
+        "vengo"
+      ],
+      "answer": 0,
+      "why": "Рух до мене, сюди (*aquí*) — *venir*, з *tú* — *vienes*. *ir aquí* не поєднується: *ir* — рух від мовця; *viene* — він, вона, Ви, *vengo* — я."
+    },
+    {
+      "id": "ir-venir-6",
+      "type": "choice",
+      "q": "— ¡Pablo, la cena está lista! — ¡Ya ___!",
+      "hint": "(я, іду)",
+      "options": [
+        "voy",
+        "vengo",
+        "va",
+        "vienes"
+      ],
+      "answer": 0,
+      "why": "Відповідаючи на поклик, іспанською кажуть *¡Ya voy!*: людина йде від себе до того, хто кличе. *¡Ya vengo!* означає «зараз повернуся»; *va* і *vienes* — інші особи."
+    },
+    {
+      "id": "ir-venir-7",
+      "type": "choice",
+      "q": "¿De dónde ___ vosotros?",
+      "options": [
+        "venís",
+        "vienís",
+        "vienéis",
+        "venéis"
+      ],
+      "answer": 0,
+      "why": "*venir* з *vosotros* — *venís*, без зміни *e* → *ie*, бо наголос падає на закінчення. Решта варіантів — неіснуючі форми."
+    },
+    {
+      "id": "ir-venir-8",
+      "type": "choice",
+      "q": "Mi madre ___ de Ucrania el sábado y voy a ir al aeropuerto.",
+      "options": [
+        "viene",
+        "va",
+        "vienes",
+        "venimos"
+      ],
+      "answer": 0,
+      "why": "Мама їде сюди, до мене, і звідки — *de Ucrania*: це *venir de*, з *mi madre* — *viene*. *va de Ucrania* не означає «їде з України»; *vienes* — ти, *venimos* — ми."
+    },
+    {
+      "id": "ir-venir-9",
+      "type": "choice",
+      "q": "Carlos y yo ___ a la playa los domingos.",
+      "options": [
+        "vamos",
+        "van",
+        "vais",
+        "va"
+      ],
+      "answer": 0,
+      "why": "*Carlos y yo* — це «ми», тому *vamos*. *van* — вони, *vais* — ви, *va* — він, вона."
+    },
+    {
+      "id": "ir-venir-10",
+      "type": "choice",
+      "q": "¿___ al concierto esta noche, chicos?",
+      "hint": "(ви — vosotros)",
+      "options": [
+        "Vais",
+        "Vamos",
+        "Van",
+        "Váis"
+      ],
+      "answer": 0,
+      "why": "До кількох друзів в Іспанії — *vosotros*, форма *vais*: *¿Vais al concierto?* *vais* — один склад, тому без знака наголосу. *Vamos* — ми, *Van* — вони або *ustedes*."
+    },
+    {
+      "id": "ir-venir-11",
+      "type": "choice",
+      "q": "Vengo ___ gimnasio y estoy muy cansado.",
+      "options": [
+        "del",
+        "de el",
+        "al",
+        "en el"
+      ],
+      "answer": 0,
+      "why": "Звідки — *venir de*, а *de + el* зливається в *del*: *Vengo del gimnasio.* *de el* окремо не пишуть, *al* — куди, *en el* — де."
+    },
+    {
+      "id": "ir-venir-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Voy a Madrid en coche.",
+        "Voy en Madrid en coche.",
+        "Voy a Madrid con coche.",
+        "Voy en Madrid a coche."
+      ],
+      "answer": 0,
+      "why": "Куди — *a* (*a Madrid*), транспорт — *en* (*en coche*). *en Madrid* означає «у Мадриді» (де), а *con coche* — калька з «з машиною»."
+    },
+    {
+      "id": "ir-venir-13",
+      "type": "choice",
+      "q": "Ponen una película muy buena. ¿___ al cine esta tarde?",
+      "hint": "(давай підемо разом)",
+      "options": [
+        "Vamos",
+        "Vais",
+        "Van",
+        "Venimos"
+      ],
+      "answer": 0,
+      "why": "Запрошення «підемо?» — *¿Vamos…?*, форма *nosotros* від *ir*. *Vais* і *Van* питають про інших, а не про нас; *venir* — рух до мовця, тут не підходить."
+    },
+    {
+      "id": "ir-venir-14",
+      "type": "fill",
+      "q": "Yo ___ (venir) de la oficina.",
+      "answer": [
+        "vengo"
+      ],
+      "why": "*venir* у формі *yo* має *-go*: *vengo*, як *tengo*."
+    },
+    {
+      "id": "ir-venir-15",
+      "type": "fill",
+      "q": "Ana, ¿___ (venir) a mi fiesta el sábado?",
+      "answer": [
+        "vienes"
+      ],
+      "why": "Звертаємося до Ани на «ти», рух до мене — *venir*: *vienes*, з *ie* в наголошеній основі."
+    },
+    {
+      "id": "ir-venir-16",
+      "type": "fill",
+      "q": "Mis amigos ___ (ir) a Málaga en verano.",
+      "answer": [
+        "van"
+      ],
+      "why": "*mis amigos* — «вони», *ir* — *van*."
+    },
+    {
+      "id": "ir-venir-17",
+      "type": "fill",
+      "q": "Nosotros ___ (venir) a clase en metro.",
+      "answer": [
+        "venimos"
+      ],
+      "why": "*venir* з *nosotros* — *venimos*, без *ie*: наголос на закінченні."
+    },
+    {
+      "id": "ir-venir-18",
+      "type": "fill",
+      "q": "Mi padre va a la oficina ___ coche.",
+      "hint": "(прийменник)",
+      "answer": [
+        "en"
+      ],
+      "why": "Транспорт — *en* без артикля: *en coche*."
+    },
+    {
+      "id": "ir-venir-19",
+      "type": "fill",
+      "q": "Señora, ¿usted ___ (ir) al centro?",
+      "answer": [
+        "va"
+      ],
+      "why": "*usted* узгоджується з дієсловом у третій особі однини: *va*."
+    },
+    {
+      "id": "ir-venir-20",
+      "type": "order",
+      "words": [
+        "Voy",
+        "al",
+        "cine",
+        "con",
+        "Ana"
+      ],
+      "hint": "Я йду в кіно з Аною.",
+      "answer": [
+        "Voy al cine con Ana",
+        "Voy con Ana al cine"
+      ],
+      "why": "*a + el* = *al*. *con Ana* може стояти в кінці або перед *al cine*."
+    },
+    {
+      "id": "ir-venir-21",
+      "type": "order",
+      "words": [
+        "Vienes",
+        "a",
+        "mi",
+        "casa"
+      ],
+      "hint": "Прийдеш до мене додому?",
+      "answer": [
+        "Vienes a mi casa"
+      ],
+      "why": "Рух до мовця — *venir*: *¿Vienes a mi casa?* Питання має той самий порядок, що й ствердження."
+    },
+    {
+      "id": "ir-venir-22",
+      "type": "order",
+      "words": [
+        "Los",
+        "niños",
+        "van",
+        "al",
+        "colegio",
+        "a",
+        "pie"
+      ],
+      "hint": "Діти ходять до школи пішки.",
+      "answer": [
+        "Los niños van al colegio a pie",
+        "Los niños van a pie al colegio"
+      ],
+      "why": "Куди — *al colegio*, як — *a pie*; ці дві частини можуть мінятися місцями."
+    },
+    {
+      "id": "ir-venir-23",
+      "type": "order",
+      "words": [
+        "De",
+        "dónde",
+        "vienes"
+      ],
+      "hint": "Звідки ти йдеш?",
+      "answer": [
+        "De dónde vienes"
+      ],
+      "why": "Звідки — *de dónde*, прийменник стоїть перед питальним словом: *¿De dónde vienes?*"
+    },
+    {
+      "id": "ir-venir-24",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "viene",
+        "del",
+        "trabajo"
+      ],
+      "hint": "Мій брат іде з роботи.",
+      "answer": [
+        "Mi hermano viene del trabajo"
+      ],
+      "why": "*venir de* — звідки; *de + el* = *del*."
+    }
+  ]
+}

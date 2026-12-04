@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "dates-1",
+      "type": "choice",
+      "q": "___ lunes tengo un examen de inglés.",
+      "hint": "(цього понеділка, один раз)",
+      "options": [
+        "El",
+        "En",
+        "Los",
+        "A"
+      ],
+      "answer": 0,
+      "why": "Один конкретний понеділок — *el lunes*, без прийменника: *El lunes tengo un examen.* *En* перед днями тижня не ставлять, *Los lunes* — щопонеділка, *A* тут не вживається."
+    },
+    {
+      "id": "dates-2",
+      "type": "choice",
+      "q": "___ sábados como con mis abuelos.",
+      "hint": "(щосуботи)",
+      "options": [
+        "Los",
+        "El",
+        "En los",
+        "Las"
+      ],
+      "answer": 0,
+      "why": "Регулярно, щотижня — артикль у множині: *los sábados*. *El* — один раз і однина, *en* перед днями не ставлять, *Las* — жіночий рід, а дні тижня — чоловічого."
+    },
+    {
+      "id": "dates-3",
+      "type": "choice",
+      "q": "Mi cumpleaños es el 12 ___ marzo.",
+      "options": [
+        "de",
+        "en",
+        "del",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Дата — число + *de* + місяць: *el 12 de marzo*. *en* — «у (місяці)» без числа, *del* — з артиклем, якого перед місяцем немає, *a* тут не вживається."
+    },
+    {
+      "id": "dates-4",
+      "type": "choice",
+      "q": "Hoy es ___ de mayo.",
+      "hint": "(п'яте)",
+      "options": [
+        "el cinco",
+        "el quinto",
+        "cinco del",
+        "la cinco"
+      ],
+      "answer": 0,
+      "why": "У датах — кількісні числа: *el cinco de mayo*. Порядкове *quinto* в датах не вживають (лише *primero* для першого числа); *del* перед місяцем не пишуть; *el* — чоловічий рід (*el día*), не *la*."
+    },
+    {
+      "id": "dates-5",
+      "type": "choice",
+      "q": "Vivo en el ___ piso.",
+      "hint": "(третій)",
+      "options": [
+        "tercer",
+        "tercero",
+        "tres",
+        "tercera"
+      ],
+      "answer": 0,
+      "why": "*tercero* перед іменником чоловічого роду однини втрачає *-o*: *el tercer piso*. *tercero* — без іменника, *tres* — кількісне «три», *tercera* — жіночий рід."
+    },
+    {
+      "id": "dates-6",
+      "type": "choice",
+      "q": "Es la ___ vez que estoy en Sevilla.",
+      "hint": "(перший)",
+      "options": [
+        "primera",
+        "primer",
+        "primero",
+        "una"
+      ],
+      "answer": 0,
+      "why": "*la vez* — жіночого роду, тому *primera*: *la primera vez*. Скорочення *primer* — лише перед чоловічим родом, *primero* — чоловічий рід, *una* — кількісне «одна»."
+    },
+    {
+      "id": "dates-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "El examen es el jueves.",
+        "El examen es en jueves.",
+        "El examen es en el jueves.",
+        "El examen es a jueves."
+      ],
+      "answer": 0,
+      "why": "«У четвер» — *el jueves*, без прийменника: *El examen es el jueves.* *en* і *a* перед днями тижня не ставлять."
+    },
+    {
+      "id": "dates-8",
+      "type": "choice",
+      "q": "Hoy es lunes, mañana es martes y ___ es miércoles.",
+      "options": [
+        "pasado mañana",
+        "pasada mañana",
+        "ayer",
+        "anteayer"
+      ],
+      "answer": 0,
+      "why": "Через два дні — *pasado mañana* (післязавтра), *pasado* не змінюється. *ayer* — учора (тобто неділя), *anteayer* — позавчора."
+    },
+    {
+      "id": "dates-9",
+      "type": "choice",
+      "q": "¿Qué día es hoy? — Hoy es ___.",
+      "hint": "(неділя)",
+      "options": [
+        "domingo",
+        "Domingo",
+        "en domingo",
+        "domingos"
+      ],
+      "answer": 0,
+      "why": "Дні тижня пишуться з малої літери, і після *es* артикль не потрібен: *Hoy es domingo.* *Domingo* з великої — англійська звичка, *en* перед днями не ставлять, *domingos* — множина."
+    },
+    {
+      "id": "dates-10",
+      "type": "choice",
+      "q": "Mi cumpleaños es en ___.",
+      "hint": "(липень)",
+      "options": [
+        "julio",
+        "Julio",
+        "junio",
+        "jueves"
+      ],
+      "answer": 0,
+      "why": "Липень — *julio*, з малої літери. *Julio* з великої пишуть лише як ім'я; *junio* — червень, *jueves* — четвер."
+    },
+    {
+      "id": "dates-11",
+      "type": "choice",
+      "q": "¿A qué día ___? — A 3 de octubre.",
+      "options": [
+        "estamos",
+        "somos",
+        "son",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Сталий вираз — *¿A qué día estamos? — Estamos a 3 de octubre.* *somos* і *son* з *a* так не вживаються, *hay* — «є, існує»."
+    },
+    {
+      "id": "dates-12",
+      "type": "choice",
+      "q": "La farmacia está en la ___ calle a la derecha.",
+      "hint": "(друга)",
+      "options": [
+        "segunda",
+        "segundo",
+        "dos",
+        "secunda"
+      ],
+      "answer": 0,
+      "why": "*la calle* — жіночого роду, тому *la segunda calle*. *segundo* — чоловічий рід, *dos* — кількісне «дві», *secunda* — неіснуюча форма."
+    },
+    {
+      "id": "dates-13",
+      "type": "choice",
+      "q": "El ___ de enero es fiesta en toda España.",
+      "hint": "(перше)",
+      "options": [
+        "uno",
+        "primer",
+        "una",
+        "primera"
+      ],
+      "answer": 0,
+      "why": "Перше число — *el uno* (або *el primero*) *de enero*. *primer* стоїть лише перед іменником, а тут далі *de*; *una* і *primera* — жіночий рід, а *el día* — чоловічого."
+    },
+    {
+      "id": "dates-14",
+      "type": "fill",
+      "q": "Hoy es ___.",
+      "hint": "(понеділок)",
+      "answer": [
+        "lunes"
+      ],
+      "strict": true,
+      "why": "Понеділок — *lunes*, з малої літери: дні тижня в іспанській — звичайні слова. Тут рахується саме написання."
+    },
+    {
+      "id": "dates-15",
+      "type": "fill",
+      "q": "Mi cumpleaños es en ___.",
+      "hint": "(травень)",
+      "answer": [
+        "mayo"
+      ],
+      "strict": true,
+      "why": "Травень — *mayo*, з малої літери, як і всі місяці. Тут рахується саме написання."
+    },
+    {
+      "id": "dates-16",
+      "type": "fill",
+      "q": "___ sábados no trabajo.",
+      "hint": "(артикль)",
+      "answer": [
+        "Los"
+      ],
+      "why": "Щосуботи — *los sábados*: артикль у множині, без прийменника."
+    },
+    {
+      "id": "dates-17",
+      "type": "fill",
+      "q": "La reunión es ___ viernes.",
+      "hint": "(артикль)",
+      "answer": [
+        "el"
+      ],
+      "why": "«У п'ятницю» — *el viernes*: артикль замість прийменника «в»."
+    },
+    {
+      "id": "dates-18",
+      "type": "fill",
+      "q": "Hoy es el 24 ___ agosto.",
+      "hint": "(прийменник)",
+      "answer": [
+        "de"
+      ],
+      "why": "Дата — *el* + число + *de* + місяць: *el 24 de agosto*."
+    },
+    {
+      "id": "dates-19",
+      "type": "fill",
+      "q": "Mis abuelos viven en el ___ piso.",
+      "hint": "(перший)",
+      "answer": [
+        "primer"
+      ],
+      "why": "*primero* перед іменником чоловічого роду однини втрачає *-o*: *el primer piso*."
+    },
+    {
+      "id": "dates-20",
+      "type": "fill",
+      "q": "Mañana es jueves, así que hoy es ___.",
+      "hint": "(день тижня)",
+      "answer": [
+        "miércoles"
+      ],
+      "why": "День перед четвергом — середа, *miércoles*. Знак наголосу на *é*; без нього відповідь теж зарахують, із зауваженням."
+    },
+    {
+      "id": "dates-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "cumpleaños",
+        "es",
+        "el",
+        "tres",
+        "de",
+        "junio"
+      ],
+      "hint": "Мій день народження третього червня.",
+      "answer": [
+        "Mi cumpleaños es el tres de junio"
+      ],
+      "why": "Дата — *el* + кількісне число + *de* + місяць: *el tres de junio*."
+    },
+    {
+      "id": "dates-22",
+      "type": "order",
+      "words": [
+        "Los",
+        "martes",
+        "tengo",
+        "clase",
+        "de",
+        "yoga"
+      ],
+      "hint": "По вівторках у мене йога.",
+      "answer": [
+        "Los martes tengo clase de yoga",
+        "Tengo clase de yoga los martes"
+      ],
+      "why": "Регулярно — *los martes*, без прийменника; часовий вираз — на початку або в кінці."
+    },
+    {
+      "id": "dates-23",
+      "type": "order",
+      "words": [
+        "Qué",
+        "día",
+        "es",
+        "hoy"
+      ],
+      "hint": "Який сьогодні день?",
+      "answer": [
+        "Qué día es hoy"
+      ],
+      "why": "Питальне слово, дієслово *es* і *hoy* в кінці: *¿Qué día es hoy?*"
+    },
+    {
+      "id": "dates-24",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "es",
+        "el",
+        "primer",
+        "día",
+        "de",
+        "clase"
+      ],
+      "hint": "Сьогодні перший день занять.",
+      "answer": [
+        "Hoy es el primer día de clase"
+      ],
+      "why": "*primero* перед іменником чоловічого роду однини (*el día*) — *primer*."
+    }
+  ]
+}

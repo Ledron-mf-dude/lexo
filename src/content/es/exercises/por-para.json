@@ -1,0 +1,278 @@
+{
+  "questions": [
+    {
+      "id": "por-para-1",
+      "type": "choice",
+      "q": "Muchas gracias ___ el regalo.",
+      "options": [
+        "por",
+        "para",
+        "de",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Дякуємо за щось — це причина, тому *gracias por*: *Gracias por el regalo.* *para* — мета чи адресат, *gracias de* і *gracias a el regalo* так не кажуть."
+    },
+    {
+      "id": "por-para-2",
+      "type": "choice",
+      "q": "¡Feliz cumpleaños! Este regalo es ___ ti.",
+      "options": [
+        "para",
+        "por",
+        "a",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Для кого, адресат — *para*: *Este regalo es para ti.* *por ti* — «через тебе, заради тебе», *a ti* і *de ti* тут не мають сенсу."
+    },
+    {
+      "id": "por-para-3",
+      "type": "choice",
+      "q": "Estudio español ___ poder trabajar en Madrid el año que viene.",
+      "options": [
+        "para",
+        "por",
+        "a",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Мета, «щоб» — *para* + інфінітив: *para poder trabajar*. *por* — причина, а не мета; *a* і *de* мету не виражають."
+    },
+    {
+      "id": "por-para-4",
+      "type": "choice",
+      "q": "¿___ qué estudias español? — Porque me gusta.",
+      "options": [
+        "Por",
+        "Para",
+        "Porque",
+        "Qué"
+      ],
+      "answer": 0,
+      "why": "Відповідь *Porque…* (тому що) — на питання про причину *¿Por qué?* *¿Para qué?* питає про мету, і на нього відповідають *Para…*; *Porque* пишеться разом лише у відповіді."
+    },
+    {
+      "id": "por-para-5",
+      "type": "choice",
+      "q": "Normalmente estudio ___ la mañana.",
+      "options": [
+        "por",
+        "para",
+        "con"
+      ],
+      "answer": 0,
+      "why": "Частина доби — *por la mañana, por la tarde, por la noche*. *para la mañana* — «на ранок» (строк), *con la mañana* так не кажуть."
+    },
+    {
+      "id": "por-para-6",
+      "type": "choice",
+      "q": "Los domingos paseamos ___ el centro de la ciudad.",
+      "options": [
+        "por",
+        "para",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Рух по місцю, «гуляти по» — *por*: *paseamos por el centro*. *para* — мета чи напрямок, *de* — звідки."
+    },
+    {
+      "id": "por-para-7",
+      "type": "choice",
+      "q": "Hablo con mis padres ___ teléfono.",
+      "options": [
+        "por",
+        "para",
+        "con",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Засіб зв'язку — *por teléfono*. *para teléfono* і *con teléfono* — кальки, *a* тут не вживається."
+    },
+    {
+      "id": "por-para-8",
+      "type": "choice",
+      "q": "Una mesa ___ dos personas, por favor.",
+      "options": [
+        "para",
+        "por",
+        "con"
+      ],
+      "answer": 0,
+      "why": "Призначення, на скільки осіб — *para*: *una mesa para dos*. *por dos personas* — «через двох людей» або «за двох»; *con* тут не має сенсу."
+    },
+    {
+      "id": "por-para-9",
+      "type": "choice",
+      "q": "Está lloviendo mucho; ___ eso no salgo.",
+      "options": [
+        "por",
+        "para",
+        "porque"
+      ],
+      "answer": 0,
+      "why": "«Тому» — *por eso*: причина. *para eso* — «для цього», *porque eso* не утворює речення."
+    },
+    {
+      "id": "por-para-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Gracias por tu ayuda.",
+        "Gracias para tu ayuda.",
+        "Gracias porque tu ayuda.",
+        "Gracias de tu ayuda."
+      ],
+      "answer": 0,
+      "why": "Після *gracias* — *por*: *Gracias por tu ayuda.* *para* — мета, *porque* — сполучник перед реченням, *gracias de* — помилка."
+    },
+    {
+      "id": "por-para-11",
+      "type": "choice",
+      "q": "Es un libro ___ niños, con muchas fotos.",
+      "options": [
+        "para",
+        "por",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Для кого призначена річ — *para*: *un libro para niños*. *por niños* — «дітьми, через дітей», *a niños* тут не має сенсу."
+    },
+    {
+      "id": "por-para-12",
+      "type": "choice",
+      "q": "Voy al supermercado ___ comprar leche.",
+      "options": [
+        "para",
+        "por",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Мета, «щоб купити» — *para comprar*. *por* — причина, *de* мету не виражає."
+    },
+    {
+      "id": "por-para-13",
+      "type": "fill",
+      "q": "Gracias ___ venir a mi fiesta.",
+      "hint": "(por чи para?)",
+      "answer": [
+        "por"
+      ],
+      "why": "Дякуємо за щось — *gracias por*, також перед інфінітивом: *Gracias por venir.*"
+    },
+    {
+      "id": "por-para-14",
+      "type": "fill",
+      "q": "Necesito gafas ___ leer.",
+      "hint": "(por чи para?)",
+      "answer": [
+        "para"
+      ],
+      "why": "Для чого — мета: *para leer*."
+    },
+    {
+      "id": "por-para-15",
+      "type": "fill",
+      "q": "Por la tarde trabajo y ___ la noche estudio.",
+      "hint": "(por чи para?)",
+      "answer": [
+        "por"
+      ],
+      "why": "Частина доби — завжди *por*: *por la noche*."
+    },
+    {
+      "id": "por-para-16",
+      "type": "fill",
+      "q": "Las flores son ___ mi madre: hoy es su cumpleaños.",
+      "hint": "(por чи para?)",
+      "answer": [
+        "para"
+      ],
+      "why": "Для кого — адресат: *para mi madre*."
+    },
+    {
+      "id": "por-para-17",
+      "type": "fill",
+      "q": "¿___ qué no vienes al cine? — Porque estoy cansado.",
+      "hint": "(por чи para?)",
+      "answer": [
+        "Por"
+      ],
+      "why": "Питаємо про причину (відповідь — *Porque…*): *¿Por qué?*"
+    },
+    {
+      "id": "por-para-18",
+      "type": "fill",
+      "q": "Mi hermano pasa ___ mi casa todos los días.",
+      "hint": "(por чи para?)",
+      "answer": [
+        "por"
+      ],
+      "why": "«Заходити, проходити повз» — *pasar por*: рух через місце."
+    },
+    {
+      "id": "por-para-19",
+      "type": "order",
+      "words": [
+        "Gracias",
+        "por",
+        "todo"
+      ],
+      "hint": "Дякую за все.",
+      "answer": [
+        "Gracias por todo"
+      ],
+      "why": "Після *gracias* — *por*."
+    },
+    {
+      "id": "por-para-20",
+      "type": "order",
+      "words": [
+        "Este",
+        "regalo",
+        "es",
+        "para",
+        "ti"
+      ],
+      "hint": "Цей подарунок для тебе.",
+      "answer": [
+        "Este regalo es para ti"
+      ],
+      "why": "Адресат — *para*, після нього — *ti* без знака наголосу."
+    },
+    {
+      "id": "por-para-21",
+      "type": "order",
+      "words": [
+        "Por",
+        "la",
+        "mañana",
+        "bebo",
+        "café"
+      ],
+      "hint": "Уранці я п'ю каву.",
+      "answer": [
+        "Por la mañana bebo café",
+        "Bebo café por la mañana"
+      ],
+      "why": "Частина доби — *por la mañana*; вона стоїть на початку або в кінці."
+    },
+    {
+      "id": "por-para-22",
+      "type": "order",
+      "words": [
+        "Ahorro",
+        "dinero",
+        "para",
+        "comprar",
+        "un",
+        "coche"
+      ],
+      "hint": "Я відкладаю гроші, щоб купити машину.",
+      "answer": [
+        "Ahorro dinero para comprar un coche"
+      ],
+      "why": "Мета — *para* + інфінітив: *para comprar*."
+    }
+  ]
+}

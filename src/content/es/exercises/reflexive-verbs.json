@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "reflexive-verbs-1",
+      "type": "choice",
+      "q": "Hola, ___ llamo Lucía.",
+      "options": [
+        "me",
+        "te",
+        "se",
+        "mi"
+      ],
+      "answer": 0,
+      "why": "«Мене звати» — *me llamo*: зворотний займенник *yo* — *me*. *te* — тебе, *se* — його, її, Вас; *mi* — «мій», не займенник."
+    },
+    {
+      "id": "reflexive-verbs-2",
+      "type": "choice",
+      "q": "¿Cómo ___ llamas?",
+      "options": [
+        "te",
+        "se",
+        "me",
+        "tu"
+      ],
+      "answer": 0,
+      "why": "Закінчення *-as* — форма *tú*, і займенник має бути тієї самої особи: *te*. *se* — для *él, ella, usted*; *me* — для *yo*; *tu* — «твій»."
+    },
+    {
+      "id": "reflexive-verbs-3",
+      "type": "choice",
+      "q": "Nosotros ___ levantamos a las siete.",
+      "options": [
+        "nos",
+        "se",
+        "os",
+        "me"
+      ],
+      "answer": 0,
+      "why": "З *nosotros* — займенник *nos*: *Nosotros nos levantamos.* *se* — для третьої особи (часта помилка), *os* — для *vosotros*, *me* — для *yo*."
+    },
+    {
+      "id": "reflexive-verbs-4",
+      "type": "choice",
+      "q": "Mis hijos se ___ a las nueve.",
+      "hint": "(acostarse)",
+      "options": [
+        "acuestan",
+        "acostan",
+        "acuesta",
+        "acuestamos"
+      ],
+      "answer": 0,
+      "why": "*acostarse* змінює *o* → *ue* у наголошених формах; *mis hijos* — «вони»: *se acuestan*. *acostan* — без зміни голосної, *acuesta* — однина, *acuestamos* — неіснуюча форма (з *nosotros* — *acostamos*)."
+    },
+    {
+      "id": "reflexive-verbs-5",
+      "type": "choice",
+      "q": "Por la mañana me ___ muy rápido.",
+      "hint": "(vestirse)",
+      "options": [
+        "visto",
+        "vesto",
+        "viste",
+        "vistes"
+      ],
+      "answer": 0,
+      "why": "*vestirse*: *e* → *i* у наголошених формах, з *me* — форма *yo*: *me visto*. *vesto* — без зміни голосної, *viste* і *vistes* — інші особи."
+    },
+    {
+      "id": "reflexive-verbs-6",
+      "type": "choice",
+      "q": "Antes de comer, me lavo ___ manos.",
+      "options": [
+        "las",
+        "mis",
+        "tus",
+        "unas"
+      ],
+      "answer": 0,
+      "why": "З частинами тіла іспанська ставить артикль: *Me lavo las manos.* Займенник *me* вже каже, чиї руки, тому *mis* зайве; *tus* суперечить *me*; *unas manos* — «якісь руки»."
+    },
+    {
+      "id": "reflexive-verbs-7",
+      "type": "choice",
+      "q": "Mañana voy a ___ temprano.",
+      "hint": "(я встану)",
+      "options": [
+        "levantarme",
+        "levantarse",
+        "me levantar",
+        "levantar"
+      ],
+      "answer": 0,
+      "why": "Після *voy a* займенник приєднується до інфінітива і відповідає особі: *voy a levantarme* (або *me voy a levantar*). *levantarse* — словникова форма, тут потрібно *-me*; між *a* та інфінітивом займенник не ставлять; без займенника *levantar* — «піднімати щось»."
+    },
+    {
+      "id": "reflexive-verbs-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Estudio en la universidad.",
+        "Me estudio en la universidad.",
+        "Se estudio en la universidad.",
+        "Estudiome en la universidad."
+      ],
+      "answer": 0,
+      "why": "«Я вчуся» — *estudio*, без займенника: українське «-ся» не робить іспанське дієслово зворотним. *Me estudio* і *Se estudio* — помилкові, а займенник після особової форми не ставлять."
+    },
+    {
+      "id": "reflexive-verbs-9",
+      "type": "choice",
+      "q": "Señor, ¿cómo ___ llama usted?",
+      "options": [
+        "se",
+        "te",
+        "le",
+        "me"
+      ],
+      "answer": 0,
+      "why": "*usted* — третя особа, зворотний займенник *se*: *¿Cómo se llama usted?* *te* — до знайомого на «ти»; *le llama* — «дзвонить йому»; *me* — «мене»."
+    },
+    {
+      "id": "reflexive-verbs-10",
+      "type": "choice",
+      "q": "¿Vosotros ___ ducháis por la mañana o por la noche?",
+      "options": [
+        "os",
+        "se",
+        "nos",
+        "te"
+      ],
+      "answer": 0,
+      "why": "*vosotros* і закінчення *-áis* — займенник *os*: *os ducháis*. *se* — для третьої особи, *nos* — для «ми», *te* — для «ти»."
+    },
+    {
+      "id": "reflexive-verbs-11",
+      "type": "choice",
+      "q": "___ a mi hermano pequeño a las ocho.",
+      "hint": "(я буджу)",
+      "options": [
+        "Despierto",
+        "Me despierto",
+        "Se despierta",
+        "Me despierta"
+      ],
+      "answer": 0,
+      "why": "Будимо іншу людину — дієслово *despertar* без *se*, а людина — додаток з *a*: *Despierto a mi hermano.* *Me despierto* — «я прокидаюся», і тоді *a mi hermano* зайве; *Se despierta* і *Me despierta* мають інший підмет."
+    },
+    {
+      "id": "reflexive-verbs-12",
+      "type": "choice",
+      "q": "Ana ___ el pelo todos los días.",
+      "hint": "(миє собі голову)",
+      "options": [
+        "se lava",
+        "se lavas",
+        "se lavan",
+        "lavarse"
+      ],
+      "answer": 0,
+      "why": "Ана миє голову собі — *lavarse*, третя особа однини: *Ana se lava el pelo.* *se lavas* поєднує займенник і закінчення різних осіб, *se lavan* — множина, *lavarse* — інфінітив."
+    },
+    {
+      "id": "reflexive-verbs-13",
+      "type": "choice",
+      "q": "¿A qué hora ___ despiertas tú?",
+      "options": [
+        "te",
+        "se",
+        "tu",
+        "me"
+      ],
+      "answer": 0,
+      "why": "*tú* і закінчення *-as* — займенник *te*: *¿A qué hora te despiertas?* *se* — для третьої особи, *tu* — «твій», *me* — «я»."
+    },
+    {
+      "id": "reflexive-verbs-14",
+      "type": "fill",
+      "q": "Yo ___ (llamarse) Carlos.",
+      "answer": [
+        "me llamo"
+      ],
+      "why": "*llamarse* з *yo* — *me llamo*: займенник *me* перед дієсловом, закінчення *-o*."
+    },
+    {
+      "id": "reflexive-verbs-15",
+      "type": "fill",
+      "q": "Mis padres ___ (acostarse) a las once.",
+      "answer": [
+        "se acuestan"
+      ],
+      "why": "*mis padres* — «вони»: займенник *se*, і *o* → *ue* у наголошеній основі: *se acuestan*."
+    },
+    {
+      "id": "reflexive-verbs-16",
+      "type": "fill",
+      "q": "¿A qué hora ___ (levantarse) tú?",
+      "answer": [
+        "te levantas"
+      ],
+      "why": "*tú* — займенник *te* і закінчення *-as*: *te levantas*."
+    },
+    {
+      "id": "reflexive-verbs-17",
+      "type": "fill",
+      "q": "Nosotros ___ duchamos después del gimnasio.",
+      "hint": "(займенник)",
+      "answer": [
+        "nos"
+      ],
+      "why": "*nosotros* — займенник *nos*: *nos duchamos*. Не *se*: *se* — для третьої особи."
+    },
+    {
+      "id": "reflexive-verbs-18",
+      "type": "fill",
+      "q": "Me lavo ___ dientes después de comer.",
+      "hint": "(артикль)",
+      "answer": [
+        "los"
+      ],
+      "why": "Частина тіла — з артиклем, а не з *mis*: *Me lavo los dientes.* *el diente* — чоловічий рід, множина — *los*."
+    },
+    {
+      "id": "reflexive-verbs-19",
+      "type": "fill",
+      "q": "Mi hermana ___ (vestirse) muy rápido.",
+      "answer": [
+        "se viste"
+      ],
+      "why": "*vestirse*: *e* → *i*, третя особа однини — *se viste*."
+    },
+    {
+      "id": "reflexive-verbs-20",
+      "type": "fill",
+      "q": "Yo ___ (despertarse) a las seis.",
+      "answer": [
+        "me despierto"
+      ],
+      "why": "*despertarse*: *e* → *ie*, з *yo* — *me despierto*."
+    },
+    {
+      "id": "reflexive-verbs-21",
+      "type": "order",
+      "words": [
+        "Me",
+        "levanto",
+        "a",
+        "las",
+        "siete"
+      ],
+      "hint": "Я встаю о сьомій.",
+      "answer": [
+        "Me levanto a las siete",
+        "A las siete me levanto"
+      ],
+      "why": "*me* стоїть перед дієсловом; час може бути в кінці або на початку."
+    },
+    {
+      "id": "reflexive-verbs-22",
+      "type": "order",
+      "words": [
+        "Voy",
+        "a",
+        "ducharme",
+        "ahora"
+      ],
+      "hint": "Я зараз піду в душ.",
+      "answer": [
+        "Voy a ducharme ahora",
+        "Ahora voy a ducharme"
+      ],
+      "why": "З інфінітивом займенник приєднується в кінці: *ducharme*. *ahora* — у кінці або на початку."
+    },
+    {
+      "id": "reflexive-verbs-23",
+      "type": "order",
+      "words": [
+        "Cómo",
+        "te",
+        "llamas"
+      ],
+      "hint": "Як тебе звати?",
+      "answer": [
+        "Cómo te llamas"
+      ],
+      "why": "Питальне слово, потім займенник *te* і дієслово: *¿Cómo te llamas?*"
+    },
+    {
+      "id": "reflexive-verbs-24",
+      "type": "order",
+      "words": [
+        "No",
+        "me",
+        "acuesto",
+        "tarde"
+      ],
+      "hint": "Я не лягаю спати пізно.",
+      "answer": [
+        "No me acuesto tarde"
+      ],
+      "why": "*no* стоїть перед займенником: *No me acuesto.* *acostarse* — *o* → *ue*."
+    },
+    {
+      "id": "reflexive-verbs-25",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "se",
+        "llama",
+        "Pablo"
+      ],
+      "hint": "Мого брата звати Пабло.",
+      "answer": [
+        "Mi hermano se llama Pablo"
+      ],
+      "why": "«Його звати» — *se llama*: підмет — *mi hermano*, займенник *se* перед дієсловом."
+    }
+  ]
+}
