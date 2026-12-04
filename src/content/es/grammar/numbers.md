@@ -63,7 +63,7 @@ tags: [números, cero, uno, un, una, dieciséis, veintiuno, veintiún, treinta y
 
 - *mil* — «тисяча» без *un*: *mil euros*, *dos mil*, *diez mil*. У множині *mil* не змінюється: *tres mil*, а не *tres miles*.
 - *un millón* — з *un* і з *de* перед іменником: *un millón **de** personas*, *tres millones **de** habitantes* (жителів). Якщо після *millón* іде ще число, *de* не потрібен: *un millón doscientos mil*.
-- Великі числа в Іспанії розділяють крапкою або пробілом: *1.500* чи *1 500* — *mil quinientos*. Десяткові — комою: *2,5*.
+- Розряди великих чисел в Іспанії відділяють крапкою або пробілом: *25.000* чи *25 000* — *veinticinco mil*; чотиризначні числа за правилами RAE пишуть разом: *1500*. Десяткові — комою: *2,5*.
 
 ## Ціни й номер телефону
 

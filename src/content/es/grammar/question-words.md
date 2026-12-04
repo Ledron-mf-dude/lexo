@@ -28,7 +28,7 @@ tags: [qué, quién, quiénes, dónde, adónde, de dónde, cuándo, cómo, cuán
 
 ## Cuándo, cómo, por qué
 
-- *cuándo* — «коли»: *¿Cuándo es tu cumpleaños?* — Коли твій день народження?
+- *cuándo* — «коли?»: *¿Cuándo es tu cumpleaños?* — Коли твій день народження?
 - *cómo* — «як»: *¿Cómo estás?* — Як справи? *¿Cómo te llamas?* — Як тебе звати? *¿Cómo es tu casa?* — Який у тебе будинок?
 - *por qué* — «чому», два слова зі знаком наголосу: *¿Por qué estudias español?*
 - *porque* — «тому що», одне слово без знака, у відповіді: *Porque mi novia es de Málaga.* — Тому що моя дівчина з Малаги.

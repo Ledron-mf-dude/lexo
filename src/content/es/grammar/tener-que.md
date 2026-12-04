@@ -22,7 +22,7 @@ tags: [tener que, tengo que, tienes que, tiene que, hay que, no tener que, neces
 - *tener* неправильне: *tengo* у *yo* і *ie* в *tienes, tiene, tienen* (див. «Tener: мати, вік, tener hambre»).
 - Після *que* — інфінітив, і він не змінюється: *Tenemos que estudiar. Mi hermana tiene que ir al médico.*
 - *que* не пропускається: *Tengo **que** trabajar*, не *Tengo trabajar*.
-- Час і місце — на початку або в кінці: *Hoy tengo que trabajar hasta las ocho.* / *Tengo que trabajar hasta las ocho hoy.*
+- Час і місце — на початку або в кінці: *Hoy tengo que trabajar hasta las ocho.* / *Tengo que trabajar hoy hasta las ocho.*
 
 ## Hay que + інфінітив: треба всім
 

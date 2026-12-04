@@ -59,7 +59,7 @@ tags: [alfabeto, pronunciación, letras, ñ, ll, ch, j, g, h, c, z, r, rr, qu, g
 ## C, z, qu і seseo
 
 - **c** перед *a*, *o*, *u* і приголосними — [к]: *casa*, *cosa*, *cuna*, *clase*.
-- **c** перед *e*, *i* та **z** перед будь-якою голосною — в Іспанії звук [θ]: кінчик язика між зубами, як шепелявий [с]: *cena*, *cine*, *gracias*, *zumo* (сік), *plaza*, *diez*.
+- **c** перед *e*, *i* та **z** — в Іспанії звук [θ]: кінчик язика між зубами, як шепелявий [с]: *cena*, *cine*, *gracias*, *zumo* (сік), *plaza*, *diez*.
 - **qu** перед *e*, *i* — [к], *u* не читається: *queso* (сир), *aquí*, *quince*. Літера *k* трапляється лише в запозиченнях: *kilo*.
 - Перед *e*, *i* пишуть *c*, а не *z*: *el lápiz → los lápices*, *la luz → las luces*.
 
