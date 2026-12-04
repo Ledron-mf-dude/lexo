@@ -30,7 +30,7 @@ tags: [fecha, lunes, martes, miércoles, jueves, viernes, sábado, domingo, ener
 
 - Теж з малої літери і без артикля: *Mi cumpleaños es en **abril**.* — Мій день народження у квітні.
 - «У травні» — *en mayo*. Докладніше про *en, a, por* з часом — у «Прийменники часу: a las, por la mañana, en mayo».
-- Пору року кажуть з артиклем: *en **el** verano / en verano* — улітку.
+- Пора року — *en verano* або *en **el** verano* — улітку.
 
 ## Дата: el 5 de mayo
 

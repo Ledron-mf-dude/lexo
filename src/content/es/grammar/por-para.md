@@ -18,7 +18,7 @@ tags: [por, para, por qué, para qué, por eso, gracias por, por la mañana, por
 ## Por: причина, частина доби, через, засіб
 
 - Причина: *Gracias **por** todo.* — Дякую за все. *No salgo **por** la lluvia.* — Я не виходжу через дощ. *Por eso* — тому. Питання — *¿**Por** qué?* — Чому?
-- Частина доби: ***por** la mañana, **por** la tarde, **por** la noche* — уранці, удень, увечері.
+- Частина доби: ***por** la mañana, **por** la tarde, **por** la noche* — уранці, після обіду, увечері.
 - Рух через, по, повз: *Paseamos **por** el centro.* — Ми гуляємо по центру. *El autobús pasa **por** la plaza.*
 - Засіб зв'язку: *Hablo con mi madre **por** teléfono.* — Я розмовляю з мамою по телефону.
 
@@ -50,5 +50,5 @@ tags: [por, para, por qué, para qué, por eso, gracias por, por la mañana, por
 - ✗ *Necesito dinero por comprar un coche.* → ✓ *Necesito dinero **para** comprar un coche.*
 - ✗ *Estoy cansado, para eso no salgo hoy.* → ✓ *Estoy cansado, **por** eso no salgo hoy.*
 - ✗ *Hablo con mi madre para teléfono.* → ✓ *Hablo con mi madre **por** teléfono.*
-- ✗ *¿Para qué no vienes a la fiesta?* → ✓ *¿**Por** qué no vienes a la fiesta?*
+- ✗ *No salgo de casa para la lluvia.* → ✓ *No salgo de casa **por** la lluvia.*
 - ✗ *Voy a la tienda por comprar pan.* → ✓ *Voy a la tienda **para** comprar pan.*

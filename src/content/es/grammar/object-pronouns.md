@@ -62,7 +62,7 @@ tags: [lo, la, los, las, me, te, nos, os, mí, ti, conmigo, contigo, його, �
 
 ## Після прийменника: para mí, con él, conmigo
 
-Після *para, con, de, sin, a* займенники мають інші форми — такі самі, як особові, крім *mí* і *ti*:
+Після *para, con, de, sin, a* стоять не *me, te, lo…*, а ті самі форми, що й у підмета (*él, ella, nosotros…*), — крім *mí* і *ti*:
 
 | Особа | Після прийменника | Приклад |
 | --- | --- | --- |

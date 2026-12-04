@@ -71,7 +71,7 @@ tags: [no, nunca, nada, nadie, tampoco, ni, ninguno, algo, alguien, не, нік
 - «Я ніколи не п'ю каву» — *Nunca bebo café* або *No bebo nunca café*, але не *Nunca no bebo*.
 - «Мені не подобається» — ***No** me gusta*: *no* перед займенником.
 - «Я теж ні» — *Yo **tampoco***, не *Yo también no*.
-- «Хтось» у запереченні стає «ніхто»: *No conozco a **nadie***, не *a alguien*.
+- «Я нікого не знаю» — *No conozco a **nadie***: у запереченні «хтось» стає *nadie*.
 
 ## Типові помилки
 
@@ -80,6 +80,6 @@ tags: [no, nunca, nada, nadie, tampoco, ni, ninguno, algo, alguien, не, нік
 - ✗ *Tengo nada en la nevera.* → ✓ ***No** tengo nada en la nevera.*
 - ✗ *Nunca no como carne.* → ✓ ***Nunca** como carne.* / *No como carne **nunca**.*
 - ✗ *Nadie no vive aquí.* → ✓ ***Nadie** vive aquí.* / *No vive **nadie** aquí.*
-- ✗ *No conozco a alguien en Bilbao.* → ✓ *No conozco a **nadie** en Bilbao.*
+- ✗ *Conozco a nadie en Bilbao.* → ✓ ***No** conozco a nadie en Bilbao.*
 - ✗ *No hablo francés y mi hermana también.* → ✓ *No hablo francés y mi hermana **tampoco**.*
 - ✗ *No como ni carne o pescado.* → ✓ *No como ni carne **ni** pescado.*

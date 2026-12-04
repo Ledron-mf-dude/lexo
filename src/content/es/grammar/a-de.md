@@ -53,7 +53,7 @@ tags: [a, de, al, del, a + el, de + el, a casa, veo a, soy de, el libro de, de m
 
 - якщо додаток — річ: *Veo **la** televisión. Busco **un** piso.* — Я шукаю квартиру.
 - якщо людина невідома, «якась»: *Busco **un** profesor de inglés.* — Я шукаю (якогось) вчителя англійської.
-- після *tener*: ***Tengo** dos hermanos.* — У мене два брати. Після *hay* теж: *Hay un chico en la puerta.*
+- після *tener* у значенні «у мене є»: ***Tengo** dos hermanos.* — У мене два брати. Після *hay* теж: *Hay un chico en la puerta.*
 
 *a + el* і тут = *al*: *Veo **al** profesor.*
 

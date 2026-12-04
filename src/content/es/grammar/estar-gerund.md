@@ -31,7 +31,7 @@ tags: [gerundio, estar, -ando, -iendo, estoy comiendo, leyendo, durmiendo, dicie
 - Дієслова на -ir зі зміною голосної в основі змінюють її і тут: **e → i**, **o → u**:
   - *pedir* → ***pidiendo***, *decir* → ***diciendo***, *servir* (подавати) → ***sirviendo***, *repetir* → ***repitiendo***;
   - *dormir* → ***durmiendo***, *morir* → ***muriendo***.
-- Дієслова на -ar і -er основу не змінюють: *jugar* → *jugando*, *querer* → *queriendo*, *volver* → *volviendo*.
+- Дієслова на -ar і -er основу зазвичай не змінюють: *jugar* → *jugando*, *querer* → *queriendo*, *volver* → *volviendo*. Винятки — *poder* → ***pudiendo*** та *ir* → ***yendo***.
 - Про зміну голосної в presente — у «Дієслова зі зміною голосної: quiero, puedo, pido».
 
 Приклади:

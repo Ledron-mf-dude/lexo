@@ -58,7 +58,7 @@ tags: [hacer, hago, poner, pongo, salir, salgo, traer, traigo, ver, veo, dar, do
 
 ## Conozco, traduzco: -zco
 
-Дієслова на *-cer* і *-cir* з голосною перед ними мають у *yo* закінчення ***-zco***:
+Дієслова на *-cer* і *-cir* з голосною перед ними (крім *hacer* і *decir*) мають у *yo* закінчення ***-zco***:
 
 | Особа | conocer (знати) | conducir (водити авто) |
 | --- | --- | --- |

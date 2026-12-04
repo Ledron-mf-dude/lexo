@@ -36,7 +36,7 @@ tags: [poder, puedo, puedes, puede, podemos, querer, quiero, quieres, quiere, qu
 
 - Прохання — ***¿Puedes** + інфінітив?*: *¿Puedes abrir la ventana?* — Можеш відчинити вікно? З *usted*: *¿**Puede** repetir, por favor?* — Чи можете Ви повторити?
 - Дозвіл — ***¿Puedo** + інфінітив?*: *¿Puedo pasar?* — Можна ввійти? *¿Puedo usar tu móvil?* — Можна скористатися твоїм телефоном?
-- Заборона, правило — **no se puede** + інфінітив: *Aquí **no se puede** fumar.* — Тут не можна палити. *¿**Se puede** pagar con tarjeta?* — Можна заплатити карткою? Тут *puede* завжди в однині.
+- Заборона, правило — **no se puede** + інфінітив: *Aquí **no se puede** fumar.* — Тут не можна палити. *¿**Se puede** pagar con tarjeta?* — Можна заплатити карткою? Тут *puede* в однині: *se puede fumar*, не *se pueden fumar*.
 
 ## Quiero, quisiera, me gustaría
 
