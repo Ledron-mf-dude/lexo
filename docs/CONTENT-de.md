@@ -1,0 +1,187 @@
+# German A1 grammar: guide for writers
+
+You write the article and the exercise bank of the topics of **one batch** of
+[src/content/de/syllabus.json](../src/content/de/syllabus.json). Read this file, then the «Grammar content»,
+«Exercises» and «Conventions» sections of [CLAUDE.md](../CLAUDE.md), then the four finished exemplars:
+
+| Kind | Article | Bank |
+| --- | --- | --- |
+| verb forms | `src/content/de/grammar/sein-haben.md` | `src/content/de/exercises/sein-haben.json` |
+| case | `…/grammar/accusative.md` | `…/exercises/accusative.json` |
+| word order | `…/grammar/separable-verbs.md` | `…/exercises/separable-verbs.json` |
+| short «X чи Y» | `…/grammar/kennen-wissen.md` | `…/exercises/kennen-wissen.json` |
+
+Match their depth, tone and layout. UI and explanations are Ukrainian; every example is German.
+
+## 1. Your files
+
+- For each slug of your batch: `src/content/de/grammar/<slug>.md` and `src/content/de/exercises/<slug>.json`.
+  Nothing else. Do not edit the syllabus, `route.json`, other batches, the exemplars or code. If the plan of a
+  topic looks wrong (scope, title), keep to it and say so in your report.
+- The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to A2.
+  Stay inside it; mention a neighbouring topic in one line with a cross-reference instead of teaching it.
+- Line endings CRLF (the repo uses them for content). Banks: 2-space JSON, as in the exemplars.
+
+## 2. Article
+
+Front matter, one `key: value` per line; list values are split on commas:
+
+```
+---
+title: <exactly the syllabus title>
+category: <exactly the syllabus category>
+levels: [A1]            ← short «X чи Y» topics: levels: []
+aliases: [<every syllabus alias>, <more if useful, no commas inside one alias>]
+tags: [<German forms and Ukrainian search words; start from the syllabus tags>]
+---
+```
+
+Body, in this order:
+
+1. An intro paragraph (2–4 sentences): what the form is for, how it differs from Ukrainian, the one key example.
+2. 3–6 body sections `## …`: forms (a table), uses, questions and negation, contrasts. Name sections with the German
+   words they explain (`## Wo? — Dativ`, `## Kein замість ein`): «Правило» in the quiz opens the section that shares
+   the most words with the explanation (`why`) and the answer of the question (`lib/ruleFinder.ts`).
+3. `## Як вибрати` — 3–6 numbered steps that pick the right form.
+4. `## Пастки перекладу` — 3–6 bullets: where the Ukrainian sentence leads to a wrong German one.
+5. `## Типові помилки` — last section, 7–12 lines (short topics 4–7):
+   `- ✗ *wrong sentence* → ✓ *right sentence*`, optionally `/ *another right sentence*` and a short note in brackets.
+
+Length: 650–1400 words for an A1 topic (exemplars 775–870), 300–700 for a short one. Only `##` headings.
+
+Formatting:
+
+- German in `*italics*`, the form being taught in `**bold**` inside it: `*Ich **habe** einen Bruder.*`
+  Translation after « — »: `- *Er **ist** Lehrer.* — Він учитель.`
+- Tables for paradigms (person × form, Nominativ × Akkusativ). Keep tables narrow (2–4 columns).
+- Bold the whole word, never between a letter and an apostrophe (`geht**'s**` does not render).
+- Put the full stop inside a closing italic span when it ends in bold: `*Ich stehe um sieben **auf**.*`
+
+### Cross-references
+
+Write `«Exact title»` (or an alias) of another syllabus topic after a cue, as the exemplars do:
+`Докладніше — «Заперечення: nicht і kein».`, `(див. «Dativ: основи (dem, einem, mit dem Bus)»)`,
+`— у «Präteritum: war і hatte»`. The build turns it into a link once that article exists; until then it is plain
+text, and the checker lists it as a «link to a planned article». A title that matches nothing is an error. Other
+«…» in the text are ordinary Ukrainian quotes («Я студент») and are left alone, so never write a reference without
+a cue.
+
+## 3. Exercise bank
+
+`{ "questions": [ … ] }`, **22–26 questions**: about half `choice`, at least 5 `fill`, at least 3 (better 4–5)
+`order`. Ids are `<slug>-1`, `<slug>-2`, … unique in the bank and never renumbered later (the answer log and the
+placement test refer to them; the test finds the topic by cutting `-<number>` off the id). «Знайди помилку» questions
+are generated from `## Типові помилки`; do not write them in JSON.
+
+```json
+{ "id": "dative-1", "type": "choice", "q": "Ich fahre mit ___ Bus.", "options": ["dem", "den", "der", "das"], "answer": 0,
+  "why": "Після *mit* завжди Dativ; *der Bus* → *dem Bus*. *den* — Akkusativ, *der* тут був би жіночий рід, *das* — Nominativ середнього роду." }
+{ "id": "present-tense-9", "type": "fill", "q": "Du ___ (arbeiten) zu viel.", "answer": ["arbeitest"],
+  "why": "Основа на *-t* отримує *-e-* перед *-st*: *du arbeitest*." }
+{ "id": "w-questions-7", "type": "fill", "q": "___ wohnst du? — In Lwiw.", "answer": ["Wo"], "hint": "(де?)",
+  "why": "Питаємо про місце — *wo?*; *wohin?* — куди, *woher?* — звідки." }
+{ "id": "spelling-capitals-4", "type": "fill", "q": "Wir gehen über die ___.", "answer": ["Straße"], "strict": true, "hint": "(вулиця)",
+  "why": "Після довгого *a* — *ß*: *Straße*. Тут рахується саме написання, тому *Strasse* не зараховано." }
+{ "id": "verb-second-20", "type": "order", "words": ["Morgen", "fahre", "ich", "nach", "Berlin"],
+  "answer": ["Morgen fahre ich nach Berlin", "Ich fahre morgen nach Berlin"], "hint": "Завтра я їду до Берліна.",
+  "why": "Дієслово — на другому місці; з *Morgen* на початку підмет іде після дієслова." }
+```
+
+- `choice`: 3–4 options, exactly one right in context; the options are shuffled on screen, so never «обидва»,
+  «усі варіанти» or a reference to a position. A question without a gap is fine (`"q": "Оберіть правильне речення."`).
+- `fill`: `q` has `___` (one gap). The base verb goes in brackets in `q` (`___ (fahren)`), any other cue in `hint`
+  (`(der Bus; неозначений артикль)`, `(вона)`, `(kennen чи wissen?)`).
+- `order`: `words` are the tiles in the sentence's order, punctuation left out (a comma inside the sentence may be
+  written in an answer: `"Ich weiß nicht, wo er wohnt"`). Every answer is built from exactly these words.
+  `hint` is the Ukrainian sentence. No final punctuation in answers.
+
+### Explanations (`why`)
+
+Ukrainian, 1–3 sentences: the rule, why this answer fits *this* sentence, and for `choice` why the tempting wrong
+options fail. German in `*italics*`. Compare with Ukrainian where it helps (case endings vs German articles, verb
+position, gender that differs: *das Mädchen*). Mention accepted alternatives.
+
+### One right answer, or all of them
+
+German is stricter here than English because word order is free and gender and case multiply forms.
+
+- **Order.** The verb is fixed (second place, or first in a question), but the first place can hold the subject,
+  a time, a place or an object, and a known object may stand before or after a time word. List **every natural
+  order** (see `accusative-24`: four), or build the sentence so only one exists: a question, a short sentence
+  without a time word, a fixed frame. Do not list orders that are grammatical but odd without context.
+- **Choice distractors must be wrong, not just less usual.** Check that no distractor makes another valid sentence:
+  *Ruf mich auf* (call on me in class), *Ich stehe an* (I queue), *Anna und Tom sind zwei Kinder* are all correct
+  German. Prefix verbs are productive: test a distractor prefix with the verb before using it.
+- **`sie` / `Sie`.** Without a cue *sie* may be «вона», «вони» or «Ви»: add `hint` `(вона)`, `(вони)`, `(ви, ввічливо)`
+  or make the verb form decide (*sie hat* = вона).
+- **Fill gaps where several forms fit** (*kein* / *nicht*, *möchte* / *will*, *in* / *nach*) get a cue, or list all.
+- **Mistake pairs** must be wrong in any context. *Er ist nicht Arzt* is correct with *sondern*; *Hast du Zeit heute?*
+  is common speech. Pick the clear-cut ones, add words that rule out the right reading, and put other natural
+  corrections after ` / `. Regional or colloquial forms get a note (`(розмовне)`, `(австрійське)`) or stay out.
+
+## 4. What the quiz engine does with German
+
+- **Typed answers** (`fill`, «Знайди помилку») are compared ignoring case, extra spaces and `. , ! ? ; :`.
+  `ae oe ue ss` for `ä ö ü ß` count as right **with a remark** (the learner may lack the keys); `fahrt` for `fährt`
+  is wrong. A character bar (ä ö ü ß) sits above the input.
+- **`"strict": true`** (fill only): the answer must be spelled exactly — capitals, umlauts and ß. Use it only when
+  that spelling is the point (*Sie* vs *sie*, *Straße* in a spelling topic, a capital noun in the capitals topic).
+  A strict gap at the start of a sentence would demand a capital: avoid that unless the capital is the point. An
+  answer that is right except for spelling gets «Неправильно» and a remark that spelling counts here.
+- **Apostrophe contractions are not expanded**: *geht's* ≠ *geht es*, *gibt's* ≠ *gibt es*. Avoid them in answers,
+  or list both forms. *im, ins, am, zum, zur, beim, vom* are ordinary words: if *in dem* is also natural, list it.
+- **«Знайди помилку»** is generated from each `- ✗ … → ✓ …` line. It is **skipped** when: the two sentences differ only
+  in a capital, in `ß`/`ss` or in `ä`/`ae` (the typed check could not tell them apart), only in punctuation; the
+  wrong sentence is one word; a span has `…` or `/`; the note says BrE, AmE, розмовн, формальн, застар, регіон, австр,
+  швейц or південн. Skipped lines still show in the article. The checker warns about each skipped line: rewrite it
+  (a capitalisation mistake can still be a choice question) unless the note is on purpose.
+- **Order tiles** are compared case-insensitively, so the capital of the first tile is a hint and *Sie* / *sie* on a
+  tile cannot be tested. Nouns are capitalised anyway.
+- **No speech** in articles or quizzes (for any language). Examples are read only on the vocabulary pages.
+- After the answer the quiz shows the other accepted answers («Також правильно») and lets the learner count an
+  unrecognised `fill` / `order` answer as right — but not in the placement test, and not for a strict gap.
+
+## 5. Language
+
+- Standard German of Germany, new orthography (*dass, muss, Fluss, Straße, weiß*). No Austrian or Swiss forms.
+- **A1 vocabulary only**: family, food, home, city, transport, work, school, weather, time, hobbies, shopping.
+  A word beyond A1 gets a translation in brackets the first time: *die Ampel (світлофор)*.
+- Sentences short and natural, the kind an A1 learner hears. Names: Anna, Tom, Lukas, Lea, Max, Olena, Oleh,
+  Herr Weber, Frau Klein. Cities: Berlin, München, Hamburg, Köln, Wien, Kyjiw, Lwiw.
+- **When you are not sure a form is correct, choose another example.** Do not guess gender, plural or a Partizip.
+- **Original content only.** Goethe A1 lists and textbooks may tell you what A1 covers; never copy their wording,
+  tables or examples.
+- Ukrainian: plain, second person plural («оберіть», «зверніть увагу»), terms as in the exemplars (Nominativ,
+  Akkusativ, Dativ, Partizip II, Präsens, Perfekt stay German; «підмет», «додаток», «рід», «відмінок»).
+
+## 6. Self-check before you finish
+
+- [ ] Title, category, levels and all aliases copied exactly from the syllabus.
+- [ ] Sections: intro, 3–6 body sections, `## Як вибрати`, `## Пастки перекладу`, `## Типові помилки` last.
+- [ ] Every «…» after a cue is a syllabus title or alias; the checker reports no unresolved reference.
+- [ ] 22–26 questions, ids `<slug>-N`, ≥ 8 choice, ≥ 5 fill, ≥ 3 order.
+- [ ] Each choice: exactly one option right; each distractor checked as a full sentence.
+- [ ] Each fill: one gap, a cue where several forms fit, `strict` only where spelling is the point.
+- [ ] Each order: every natural order listed; nothing odd listed.
+- [ ] Each mistake pair wrong in any context and generated (no «skipped» warning without a reason).
+- [ ] Every `why` explains this sentence and the tempting wrong option; English nowhere.
+- [ ] German re-read once only for correctness: gender, case ending, verb ending, verb position, umlaut, ß/ss.
+- [ ] Topic stays inside its `scope`; A2 material only mentioned.
+
+## 7. Validate
+
+```bash
+node scripts/check-content.ts de --batch <N>      # your batch: every topic must be ✓ (or ! with a reason)
+node scripts/check-content.ts de --only <slug>    # one topic while writing
+npm run build                                      # no "[de] Invalid exercise skipped" warnings
+```
+
+The checker uses the build's own parsers. It reports missing files, front matter that differs from the syllabus,
+missing or misplaced sections, unresolved cross-references, question count and mix, duplicate or badly formed ids,
+`choice` answers out of range, `fill` without `___`, `order` answers not built from the tiles, mistake lines the
+generator skips, non-CRLF files and route problems. Errors (✗) make it exit with 1; warnings (!) do not; lines with
+«·» are information. Topics of other batches show as «missing» when you check the whole language: that is expected.
+
+If you open the app to look at your topic, use `npx vite --port 5180` (5173 and 5174 are used by others), then
+`http://localhost:5180/lexo/?mock=1`, run `localStorage.setItem('lexo.lang','de')` in the console and reload, and
+stop the server when done. The German Grammar page lists only the written topics.
