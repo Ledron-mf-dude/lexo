@@ -41,9 +41,9 @@ function appearsIn(text: string, term: string, forms: string[]): boolean {
 }
 
 export function lexoContent(root = process.cwd()): Plugin {
-  const grammarDir = resolve(root, 'src/content/grammar')
-  const exercisesDir = resolve(root, 'src/content/exercises')
-  const readingDir = resolve(root, 'src/content/reading')
+  const grammarDir = resolve(root, 'src/content/en/grammar')
+  const exercisesDir = resolve(root, 'src/content/en/exercises')
+  const readingDir = resolve(root, 'src/content/en/reading')
   let cache: Content | null = null
 
   function build(warn: (msg: string) => void): Content {
@@ -121,7 +121,7 @@ export function lexoContent(root = process.cwd()): Plugin {
     // Editing an article, a bank or a reading text in dev rebuilds the content and reloads the page.
     handleHotUpdate({ file, server }) {
       const f = file.replace(/\\/g, '/')
-      if (!['grammar', 'exercises', 'reading'].some((dir) => f.includes(`/src/content/${dir}/`))) return
+      if (!['grammar', 'exercises', 'reading'].some((dir) => f.includes(`/src/content/en/${dir}/`))) return
       cache = null
       for (const mod of server.moduleGraph.idToModuleMap.values()) if (mod.id?.startsWith(RESOLVED)) server.moduleGraph.invalidateModule(mod)
       server.ws.send({ type: 'full-reload' })

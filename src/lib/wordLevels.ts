@@ -17,7 +17,7 @@ export type LevelDictionary = Record<string, WordLevel>
 let dictionary: Promise<LevelDictionary> | null = null
 
 export function loadWordLevels(): Promise<LevelDictionary> {
-  dictionary ??= import('../content/wordLevels.json').then((m) => m.default as unknown as LevelDictionary)
+  dictionary ??= import('../content/en/wordLevels.json').then((m) => m.default as unknown as LevelDictionary)
   return dictionary
 }
 

@@ -83,7 +83,7 @@ let dictionary: Promise<TopicDictionary> | null = null
 
 /** The dictionary of known words (≈1100 entries) is a separate chunk: it loads only when tags are suggested. */
 export function loadTopicDictionary(): Promise<TopicDictionary> {
-  dictionary ??= import('../content/wordTopics.json').then((m) => m.default as TopicDictionary)
+  dictionary ??= import('../content/en/wordTopics.json').then((m) => m.default as TopicDictionary)
   return dictionary
 }
 

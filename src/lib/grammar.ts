@@ -1,4 +1,4 @@
-import courseOrder from '../content/route.json'
+import courseOrder from '../content/en/route.json'
 import MiniSearch from 'minisearch'
 import { articles as indexArticles, contents, loadSearch } from 'virtual:lexo/grammar'
 import { LEVELS, type Article, type ArticleContent, type Level } from './content/articles'

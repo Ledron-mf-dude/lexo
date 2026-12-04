@@ -9,7 +9,7 @@ let dictionary: Promise<DetailsDictionary> | null = null
 
 /** ≈110 KB of text: a separate chunk, loaded only where details are offered. */
 export function loadWordDetails(): Promise<DetailsDictionary> {
-  dictionary ??= import('../content/wordDetails.json').then((m) => m.default as unknown as DetailsDictionary)
+  dictionary ??= import('../content/en/wordDetails.json').then((m) => m.default as unknown as DetailsDictionary)
   return dictionary
 }
 

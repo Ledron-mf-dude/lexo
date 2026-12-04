@@ -1,7 +1,7 @@
 import { topicStats, type LogRow } from './exerciseLog'
 import { exerciseIds, shuffle, itemsOf, type Item } from './exercises'
 import { articles, courseStep, LEVELS, startLevel, type Article, type Level } from './grammar'
-import placementIds from '../content/placement.json'
+import placementIds from '../content/en/placement.json'
 
 /**
  * Placement test and learning path. The test walks up the levels in blocks of a few questions.
