@@ -3,10 +3,13 @@ import { studyLang } from './lang'
 
 // Words that say nothing about which rule a question tests (auxiliaries, who/what/that, if stay: they are often the rule itself).
 // German adds its own filler words; articles, prepositions with a case and the verbs of a topic (sein, haben) stay, because
-// in German they are what a rule is about.
+// in German they are what a rule is about. Spanish likewise keeps articles, prepositions (a, de, en, por, para), «que» and the
+// short pronouns (me, te, le, lo), which are the rule of several topics; subject pronouns and fillers go (one-letter words
+// such as «y», «o», «a» are dropped by length anyway).
 const STOP_WORDS: Record<string, string> = {
   en: 'the a an and or but to of in on at with is are was were be been it this you he she they we i my your from by as so than then',
   de: 'und oder ich du er sie wir ihr auch noch sehr nur hier heute morgen jetzt dann so',
+  es: 'yo tú él ella nosotros nosotras vosotros vosotras ellos ellas usted ustedes pero también solo aquí hoy mañana ahora luego ya',
 }
 const STOP = new Set(
   `${STOP_WORDS[studyLang] ?? ''} про для як що не на з із і й та або це від до після перед без коли лише тільки теж також бо чи`.split(' ').filter(Boolean),

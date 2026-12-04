@@ -87,16 +87,24 @@ export interface TextVerdict {
   spelled?: string
 }
 
-/** Exact spelling for a `strict` gap: capitals, umlauts and `ß` count; spaces, sentence punctuation and curly apostrophes do not. */
+/**
+ * Exact spelling for a `strict` gap: capitals, umlauts, `ß` and accents count; spaces, sentence punctuation, curly
+ * apostrophes and the language's ignored marks (Spanish `¿ ¡`) do not.
+ */
+const IGNORED = langConfig.answers.ignore ? new RegExp(`[${langConfig.answers.ignore.replace(/[\\\]^-]/g, '\\$&')}]`, 'g') : null
 const strictForm = (s: string) =>
-  s
+  (IGNORED ? s.replace(IGNORED, ' ') : s)
     .normalize('NFC')
     .replace(/[’‘`]/g, "'")
     .replace(/[.,!?;:]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
 
-const STRICT_NOTE = 'У цьому завданні важить точне написання: велика чи мала літера, умлаут, ß.'
+/** What a strict gap is about, per study language (German and English keep the first remark). */
+const STRICT_NOTES: Partial<Record<string, string>> = {
+  es: 'У цьому завданні важить точне написання: знак наголосу (á, é, í, ó, ú), ñ, ü.',
+}
+const STRICT_NOTE = STRICT_NOTES[langConfig.code] ?? 'У цьому завданні важить точне написання: велика чи мала літера, умлаут, ß.'
 
 /**
  * A typed answer with the language's remarks: `Strasse` for `Straße` is right, with the proper spelling shown.

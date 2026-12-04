@@ -255,7 +255,7 @@ function checkArticle(slug: string, raw: string, plan: Topic | undefined) {
 const tokens = (s: string) =>
   s
     .split(/\s+/)
-    .map((w) => w.replace(/^[«„"(]+|[.,!?;:»“")]+$/g, '').toLowerCase())
+    .map((w) => w.replace(/^[«„"(¿¡]+|[.,!?;:»“")]+$/g, '').toLowerCase())
     .filter(Boolean)
     .sort()
     .join(' ')
@@ -293,7 +293,7 @@ function checkBank(slug: string, raw: string) {
     if (q.type === 'order') {
       const tiles = tokens(q.words.join(' '))
       for (const a of q.answer) if (tokens(a) !== tiles) p.errors.push(`${where}: answer not built from the words: «${a}»`)
-      if (syllabus && q.words.some((w) => /[.,!?;:]$/.test(w))) p.warnings.push(`${where}: punctuation on a tile (the answer is compared without it)`)
+      if (syllabus && q.words.some((w) => /[.,!?;:]$|^[¿¡]/.test(w))) p.warnings.push(`${where}: punctuation on a tile (the answer is compared without it)`)
     }
   }
   if (syllabus) {

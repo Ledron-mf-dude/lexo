@@ -6,8 +6,9 @@ import { LETTER_FOLDS } from './folds.ts'
 
 /**
  * `hint`: an optional line under the question (the base verb, a translation of the sentence to build, what to change).
- * `strict` (fill): the answer must be spelled exactly, capitals, umlauts and `ß` included, for a gap whose point is the
- * spelling itself (`Sie` / `sie`, `fährt` / `fahrt`); otherwise case does not matter and `ae` / `ss` count with a remark.
+ * `strict` (fill): the answer must be spelled exactly, capitals, umlauts, `ß` and accents included, for a gap whose point
+ * is the spelling itself (`Sie` / `sie`, `fährt` / `fahrt`, `tú` / `tu`); otherwise case does not matter and `ae` / `ss`
+ * or a missing accent count with a remark.
  */
 export type Question =
   | { id: string; type: 'choice'; q: string; options: string[]; answer: number; why: string; hint?: string }
@@ -63,13 +64,14 @@ const MISTAKE_LINE = /^- ✗ \*([^*]+)\*(.*?)→ ✓ (.+)$/
 const RIGHT_SPAN = /^\*((?:[^*]|\*\*[^*]+\*\*)+?)\*(?!\*)/
 // A pair that is only wrong in one variety or register is not a clear-cut mistake to spot.
 const NOT_CLEAR_CUT = /BrE|AmE|розмовн|формальн|застар/
-// Other languages also have regional forms (Austria, Switzerland, the south of Germany).
-const NOT_CLEAR_CUT_OTHER = /BrE|AmE|розмовн|формальн|застар|регіон|австр|швейц|південн/
+// Other languages also have regional forms (Austria, Switzerland, the south of Germany; Latin America for Spanish).
+const NOT_CLEAR_CUT_OTHER = /BrE|AmE|розмовн|формальн|застар|регіон|австр|швейц|південн|латиноамер|Латинськ|Лат\. Ам/
 
 /**
  * The form in which the quiz compares a typed correction (lib/exercises.ts `checkText`). English spells out contractions;
- * another language ignores case and punctuation and folds its letters (`Straße` = `Strasse`), so a pair that differs
- * only in a capital, in `ß` / `ss` or in `ä` / `ae` cannot be checked as typed text.
+ * another language ignores case and punctuation (Spanish `¿ ¡` too) and folds its letters (`Straße` = `Strasse`,
+ * `dónde` = `donde`), so a pair that differs only in a capital, in `ß` / `ss`, in `ä` / `ae` or in a Spanish accent
+ * mark cannot be checked as typed text. `ñ` is not folded: `ano` → `año` stays a mistake to find.
  */
 function quizForm(s: string, lang: string): string {
   if (lang === 'en') return canon(s)
