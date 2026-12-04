@@ -25,9 +25,10 @@
 //   - wrong option
 //   = Explanation in Ukrainian: where the text says so, why the other options fail.
 //
-// A language with articles (German) writes a noun with its article: `- der Bahnhof — вокзал`. The article is kept
-// apart (`GlossEntry.article`), so the word is found in the text in any case form (zum Bahnhof), and it is saved to
-// the dictionary with its gender. Words of other languages are matched by any letters, not only A–Z.
+// A language with articles (German, Spanish) writes a noun with its article: `- der Bahnhof — вокзал`,
+// `- el billete — квиток`. The article is kept apart (`GlossEntry.article`), so the word is found in the text in any
+// form (zum Bahnhof, un billete, los billetes), and it is saved to the dictionary with its gender. Words of other
+// languages are matched by any letters, not only A–Z.
 
 export interface ParseOptions {
   /** Articles that may start a glossary noun (`LangConfig.articles`): «der Bahnhof» → article der, term Bahnhof. */
@@ -140,8 +141,9 @@ function glossary(lines: string[], warn: (msg: string) => void, articles: string
     }
     const forms = left.match(/\[([^\]]+)\]/)?.[1].split(',').map((s) => s.trim()).filter(Boolean) ?? []
     const term = left.replace(/\[[^\]]*\]/, '').replace(/\s+/g, ' ').trim()
-    // «der Bahnhof»: an article and one noun. A longer phrase keeps its words as they are.
-    const noun = term.match(/^(\p{L}+) (\p{Lu}[\p{L}-]*)$/u)
+    // «der Bahnhof», «el billete»: an article and one noun (German nouns start with a capital, Spanish ones do not).
+    // A longer phrase keeps its words as they are.
+    const noun = term.match(/^(\p{L}+) (\p{L}[\p{L}-]*)$/u)
     if (noun && articles.includes(noun[1])) out.push({ term: noun[2], forms, uk: right.join(' — ').trim(), article: noun[1] })
     else out.push({ term, forms, uk: right.join(' — ').trim() })
   }

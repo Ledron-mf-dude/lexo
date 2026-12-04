@@ -26,9 +26,12 @@ const GLOSSARY_PREVIEW = 8
 
 const clean = (term: string) => term.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()
 
-/** A sentence split: after . ! ? (and a closing quote) when the next sentence starts (a German one may start with Ü or „). */
+/**
+ * A sentence split: after . ! ? (and a closing quote) when the next sentence starts (a German one may start with Ü or
+ * „, a Spanish one with ¿ or ¡).
+ */
 const splitSentences = (p: string) =>
-  studyLang === 'en' ? p.split(/(?<=[.!?…]["”’)]?)\s+(?=["“‘(]?[A-Z0-9—])/) : p.split(/(?<=[.!?…]["”’“)]?)\s+(?=["“„‘(]?[\p{Lu}0-9—])/u)
+  studyLang === 'en' ? p.split(/(?<=[.!?…]["”’)]?)\s+(?=["“‘(]?[A-Z0-9—])/) : p.split(/(?<=[.!?…]["”’“»)]?)\s+(?=["“„‘«(¿¡]?[\p{Lu}0-9—])/u)
 
 export default function ReadingText() {
   const { slug = '' } = useParams()
