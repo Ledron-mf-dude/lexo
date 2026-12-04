@@ -28,7 +28,6 @@ export function demoProgress(words: WordWithTags[]): Progress[] {
     return {
       id: `demo-${w.id}`,
       word_id: w.id,
-      user_id: 'demo',
       ease_factor: 2.5,
       interval_days: fresh ? 0 : interval,
       repetitions: fresh ? 0 : 1 + Math.floor(r() * 6),

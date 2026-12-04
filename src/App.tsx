@@ -1,18 +1,14 @@
-import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client'
+import { QueryClientProvider } from '@tanstack/react-query'
 import { Suspense } from 'react'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import ErrorBoundary from './components/ErrorBoundary'
 import Layout from './components/Layout'
 import { AuthProvider } from './lib/auth'
-import { useAuth } from './lib/authContext'
 import { lazyPage } from './lib/lazyPage'
-import { persistOptions, queryClient } from './lib/offline'
-import { isSupabaseConfigured } from './lib/supabase'
+import { queryClient } from './lib/queryClient'
 import Account from './pages/Account'
-import Login from './pages/Login'
 import Practice from './pages/Practice'
 import Tags from './pages/Tags'
-import SetPassword from './pages/SetPassword'
 import Words from './pages/Words'
 
 // Grammar articles are bundled as text; load that chunk only when the section is opened.
@@ -29,25 +25,16 @@ const ReadingText = lazyPage(() => import('./pages/ReadingText'))
 // Shown while a lazily loaded section (grammar, statistics) downloads.
 const loading = <p className="animate-pulse text-white/55">Завантаження…</p>
 
-function Gate() {
-  const { session, loading, mustSetPassword } = useAuth()
-  if (!isSupabaseConfigured) return <Layout />
-  if (loading) return null
-  if (!session) return <Login />
-  if (mustSetPassword) return <SetPassword />
-  return <Layout />
-}
-
 // HashRouter: GitHub Pages has no server-side fallback for deep links.
 export default function App() {
   return (
     <ErrorBoundary>
-    {/* The last copy of the user's data comes back from IndexedDB; answers queued offline are then sent. */}
-    <PersistQueryClientProvider client={queryClient} persistOptions={persistOptions} onSuccess={() => queryClient.resumePausedMutations()}>
+    {/* No sign-in needed: user data lives on the device (lib/store), and queries read it from there. */}
+    <QueryClientProvider client={queryClient}>
       <AuthProvider>
         <HashRouter>
           <Routes>
-            <Route element={<Gate />}>
+            <Route element={<Layout />}>
               <Route index element={<Navigate to="/practice" replace />} />
               <Route path="practice" element={<Practice />} />
               <Route path="words" element={<Words />} />
@@ -67,7 +54,7 @@ export default function App() {
           </Routes>
         </HashRouter>
       </AuthProvider>
-    </PersistQueryClientProvider>
+    </QueryClientProvider>
     </ErrorBoundary>
   )
 }

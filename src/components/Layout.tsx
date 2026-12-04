@@ -1,6 +1,5 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
-import { isSupabaseConfigured } from '../lib/supabase'
 import ErrorBoundary from './ErrorBoundary'
 import OfflineBanner from './OfflineBanner'
 
@@ -70,40 +69,30 @@ export default function Layout() {
             {item.label}
           </NavLink>
         ))}
-        {isSupabaseConfigured && (
-          <NavLink
-            to="/account"
-            className={({ isActive }) =>
-              `hidden items-center gap-3 rounded-2xl px-3 py-2 text-sm font-light transition-colors md:mt-3 md:flex md:border-t md:border-white/8 ${isActive ? 'bg-white/10 text-accent' : 'text-white/50 hover:bg-white/5 hover:text-white'}`
-            }
-          >
-            <span className="w-4 text-center text-base leading-none">⚙</span>
-            Акаунт
-          </NavLink>
-        )}
+        <NavLink
+          to="/account"
+          className={({ isActive }) =>
+            `hidden items-center gap-3 rounded-2xl px-3 py-2 text-sm font-light transition-colors md:mt-3 md:flex md:border-t md:border-white/8 ${isActive ? 'bg-white/10 text-accent' : 'text-white/50 hover:bg-white/5 hover:text-white'}`
+          }
+        >
+          <span className="w-4 text-center text-base leading-none">⚙</span>
+          Акаунт
+        </NavLink>
       </nav>
 
-      {isSupabaseConfigured && (
-        <header className="app-header flex items-center justify-between px-4 pt-[max(1rem,env(safe-area-inset-top))] md:hidden">
-          <span className="bg-gradient-to-r from-accent to-accent-alt bg-clip-text text-xl font-light text-transparent">Lexo</span>
-          <NavLink to="/account" aria-label="Акаунт" className="-m-2 grid size-10 place-items-center text-lg text-white/50 hover:text-white">
-            ⚙
-          </NavLink>
-        </header>
-      )}
+      <header className="app-header flex items-center justify-between px-4 pt-[max(1rem,env(safe-area-inset-top))] md:hidden">
+        <span className="bg-gradient-to-r from-accent to-accent-alt bg-clip-text text-xl font-light text-transparent">Lexo</span>
+        <NavLink to="/account" aria-label="Акаунт" className="-m-2 grid size-10 place-items-center text-lg text-white/50 hover:text-white">
+          ⚙
+        </NavLink>
+      </header>
 
       <main className="app-main min-w-0 flex-1 px-4 pt-4 pb-28 md:p-0">
-        {isSupabaseConfigured ? (
-          // Keyed by page: a crash in one page does not stay on screen after navigating to another.
-          <ErrorBoundary key={pathname}>
-            <OfflineBanner />
-            <Outlet />
-          </ErrorBoundary>
-        ) : (
-          <div className="glass rounded-2xl p-4 text-sm text-white/70">
-            Supabase не налаштовано: скопіюйте <code>.env.example</code> у <code>.env</code> і вкажіть URL та publishable key.
-          </div>
-        )}
+        {/* Keyed by page: a crash in one page does not stay on screen after navigating to another. */}
+        <ErrorBoundary key={pathname}>
+          <OfflineBanner />
+          <Outlet />
+        </ErrorBoundary>
       </main>
     </div>
   )

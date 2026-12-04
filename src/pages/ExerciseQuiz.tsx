@@ -1,6 +1,5 @@
 import { Suspense, use, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
-import { useAuth } from '../lib/authContext'
 import { bankOf, correctAnswer, drawDeck, exerciseIds, isCorrectText, isUnseen, itemsOf, prioritize, promptOf, shuffle, loadQuestions, withVariant, type Item, type Question } from '../lib/exercises'
 import { allMistakes, answerHistory, topicStats, useExerciseLog, useLogAnswer, type LogRow } from '../lib/exerciseLog'
 import { useFocusMode } from '../lib/focusMode'
@@ -189,8 +188,7 @@ interface QuizProps {
 
 function Quiz({ title, pool, log, size, topic, showTopic, ordered, back, onRestart }: QuizProps) {
   useTitle(`Вправи: ${title.split(/[:(—]/)[0].trim()}`)
-  const { session } = useAuth()
-  const { mutate: logAnswer } = useLogAnswer(session!.user.id)
+  const { mutate: logAnswer } = useLogAnswer()
   // A snapshot from when the quiz opened (each «Ще раз» remounts it): the «нове» marks must not vanish as answers are logged.
   const [history] = useState(() => answerHistory(log))
   const [deck] = useState(() => (ordered ? pool.slice(0, size) : drawDeck(pool, size, history)).map(withVariant))

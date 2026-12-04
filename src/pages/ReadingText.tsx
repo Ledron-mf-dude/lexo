@@ -3,7 +3,6 @@ import { Link, useParams } from 'react-router-dom'
 import LevelBadge from '../components/LevelBadge'
 import RichText from '../components/RichText'
 import SpeakButton from '../components/SpeakButton'
-import { useAuth } from '../lib/authContext'
 import { bySlug } from '../lib/grammar'
 import { createPref } from '../lib/prefs'
 import { useSaveWord, useWords, type WordWithTags } from '../lib/queries'
@@ -60,7 +59,6 @@ interface Picked {
 
 function TextView({ meta }: { meta: TextMeta }) {
   const content = use(loadText(meta.slug))
-  const { session } = useAuth()
   const words = useWords()
   const size = readingSizePref.use()
   const rate = readingRatePref.use()
@@ -147,7 +145,7 @@ function TextView({ meta }: { meta: TextMeta }) {
       </p>
 
       {content.questions.length > 0 && <Questions slug={meta.slug} questions={content.questions} />}
-      <Glossary content={content} mine={mine} userId={session?.user.id} topics={topics} details={details} />
+      <Glossary content={content} mine={mine} topics={topics} details={details} />
       {content.grammar.length > 0 && <GrammarNotes content={content} />}
 
       {next && (
@@ -162,7 +160,7 @@ function TextView({ meta }: { meta: TextMeta }) {
         </Link>
       )}
 
-      {picked && <WordSheet picked={picked} userId={session?.user.id} details={details} topics={topics} onClose={() => setPicked(null)} />}
+      {picked && <WordSheet picked={picked} details={details} topics={topics} onClose={() => setPicked(null)} />}
     </article>
   )
 }
@@ -217,14 +215,14 @@ function Sentence({ text, glossary, mine, onPick }: { text: string; glossary: Gl
 }
 
 /** The bottom sheet for a tapped word: translation, pronunciation, the sentence, and adding it to the dictionary. */
-function WordSheet({ picked, userId, details, topics, onClose }: { picked: Picked; userId?: string; details: DetailsDictionary | null; topics: TopicDictionary | null; onClose: () => void }) {
+function WordSheet({ picked, details, topics, onClose }: { picked: Picked; details: DetailsDictionary | null; topics: TopicDictionary | null; onClose: () => void }) {
   const { entry, known, sentence } = picked
   const [term, setTerm] = useState(picked.term)
   const [translation, setTranslation] = useState(entry?.uk ?? '')
   const [drafts, setDrafts] = useState<string[] | null>(null)
   const [sentenceUk, setSentenceUk] = useState<string | null>(null)
   const [error, setError] = useState('')
-  const save = useSaveWord(userId ?? '')
+  const save = useSaveWord()
   const definition = details?.[clean(term)]?.[0]
 
   // A word without a glossary entry or a dictionary card gets a draft translation right away (only the word is sent).
@@ -259,7 +257,7 @@ function WordSheet({ picked, userId, details, topics, onClose }: { picked: Picke
   }
 
   function add() {
-    if (!userId || !translation.trim()) return
+    if (!translation.trim()) return
     setError('')
     save.mutate(
       { term: term.trim(), translation: translation.trim(), definition: definition ?? '', example: sentence.length <= 220 ? sentence : details?.[clean(term)]?.[1] ?? '', tagNames: suggestTags(term, topics) },
@@ -325,7 +323,7 @@ function WordSheet({ picked, userId, details, topics, onClose }: { picked: Picke
           <p className="text-sm text-good">✓ Уже у вашому словнику</p>
         ) : save.isSuccess ? (
           <p className="text-sm text-good">✓ Додано у словник, речення стало прикладом.</p>
-        ) : userId ? (
+        ) : (
           <div className="space-y-2">
             {!entry && (
               <div className="grid grid-cols-[1fr_1fr] gap-2">
@@ -339,15 +337,15 @@ function WordSheet({ picked, userId, details, topics, onClose }: { picked: Picke
             </button>
             {!entry && <p className="text-xs text-white/50">Чернетка перекладу — MyMemory: надсилається лише це слово чи речення.</p>}
           </div>
-        ) : null}
+        )}
       </div>
     </div>
   )
 }
 
 /** The text's key words with their translations; new ones can be added one by one or all at once. */
-function Glossary({ content, mine, userId, topics, details }: { content: TextContent; mine: Map<string, WordWithTags>; userId?: string; topics: TopicDictionary | null; details: DetailsDictionary | null }) {
-  const save = useSaveWord(userId ?? '')
+function Glossary({ content, mine, topics, details }: { content: TextContent; mine: Map<string, WordWithTags>; topics: TopicDictionary | null; details: DetailsDictionary | null }) {
+  const save = useSaveWord()
   const [added, setAdded] = useState<Set<string>>(new Set())
   const [busy, setBusy] = useState(false)
   const [all, setAll] = useState(false)
@@ -360,7 +358,6 @@ function Glossary({ content, mine, userId, topics, details }: { content: TextCon
   }
 
   async function addAll(list: GlossEntry[]) {
-    if (!userId) return
     setBusy(true)
     for (const g of list) {
       try {
@@ -378,7 +375,7 @@ function Glossary({ content, mine, userId, topics, details }: { content: TextCon
     <section className="space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2 px-1">
         <h2 className="text-lg font-light">Слова з тексту</h2>
-        {userId && fresh.length > 0 && (
+        {fresh.length > 0 && (
           <button onClick={() => addAll(fresh)} disabled={busy} className="text-sm text-accent hover:underline disabled:opacity-50">
             {busy ? 'Додаю…' : `Додати нові у словник (${fresh.length})`}
           </button>
@@ -399,11 +396,9 @@ function Glossary({ content, mine, userId, topics, details }: { content: TextCon
                   ✓
                 </span>
               ) : (
-                userId && (
-                  <button onClick={() => addAll([g])} disabled={busy} aria-label={`Додати «${g.term}» у словник`} className="grid size-8 shrink-0 place-items-center rounded-full text-lg text-accent hover:bg-white/10 disabled:opacity-50">
-                    +
-                  </button>
-                )
+                <button onClick={() => addAll([g])} disabled={busy} aria-label={`Додати «${g.term}» у словник`} className="grid size-8 shrink-0 place-items-center rounded-full text-lg text-accent hover:bg-white/10 disabled:opacity-50">
+                  +
+                </button>
               )}
             </li>
           )

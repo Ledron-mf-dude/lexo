@@ -1,26 +1,16 @@
 import QuizSettings from '../components/QuizSettings'
-import PasswordForm from '../components/PasswordForm'
 import { useAuth } from '../lib/authContext'
 import { useTags, useWords } from '../lib/queries'
-import { supabase } from '../lib/supabase'
 import { downloadText, wordsToText } from '../lib/wordsExport'
 import { canSpeak, setAutoSpeak, speak, useAutoSpeak } from '../lib/speech'
 import { useTitle } from '../lib/useTitle'
 import { setAccent, useAccent } from '../lib/accent'
-import { usePendingAnswers } from '../lib/offline'
-import { ANSWER, count } from '../lib/plural'
+import { isPersistent } from '../lib/store/local'
 import { setTheme, themePref } from '../lib/theme'
 
 export default function Account() {
   useTitle('Акаунт')
-  const pending = usePendingAnswers()
-
-  // Signing out forgets the offline copy, including answers that have not reached the server yet.
-  function signOut() {
-    if (pending > 0 && !window.confirm(`${count(pending, ANSWER)} ще не надіслано (немає мережі). Після виходу вони пропадуть. Вийти все одно?`)) return
-    void supabase.auth.signOut()
-  }
-  const { session } = useAuth()
+  const { user } = useAuth()
   const words = useWords()
   const tags = useTags()
   const ready = words.data !== undefined && tags.data !== undefined
@@ -38,10 +28,21 @@ export default function Account() {
     <section className="space-y-5">
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Акаунт</h1>
 
-      <div className="glass space-y-1 rounded-3xl p-6">
-        <p className="text-xs tracking-widest text-white/55 uppercase">Email</p>
-        <p>{session?.user.email}</p>
-      </div>
+      {user ? (
+        <div className="glass space-y-1 rounded-3xl p-6">
+          <p className="text-xs tracking-widest text-white/55 uppercase">Email</p>
+          <p>{user.email}</p>
+        </div>
+      ) : (
+        <div className="glass space-y-1 rounded-3xl p-6">
+          <h2 className="text-lg font-light">Дані на цьому пристрої</h2>
+          <p className="text-sm text-white/55">
+            {isPersistent()
+              ? 'Вхід не потрібен: слова, прогрес і відповіді зберігаються в цьому браузері й працюють без мережі.'
+              : 'Браузер не дозволяє зберігати дані (можливо, це приватне вікно): після закриття вкладки слова й прогрес зникнуть.'}
+          </p>
+        </div>
+      )}
 
       <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
         <span>
@@ -98,11 +99,6 @@ export default function Account() {
       </div>
 
       <div className="glass space-y-3 rounded-3xl p-6">
-        <h2 className="text-lg font-light">Змінити пароль</h2>
-        <PasswordForm />
-      </div>
-
-      <div className="glass space-y-3 rounded-3xl p-6">
         <h2 className="text-lg font-light">Резервна копія словника</h2>
         <p className="text-sm text-white/50">
           Завантажує слова, переклади й теги (без прогресу вивчення) у текстовий файл. Його можна імпортувати назад на сторінці «Слова» або
@@ -112,10 +108,6 @@ export default function Account() {
           {ready ? `Експортувати слова (${words.data!.length})` : 'Завантаження…'}
         </button>
       </div>
-
-      <button onClick={signOut} className="btn-ghost w-full">
-        Вийти
-      </button>
     </section>
   )
 }

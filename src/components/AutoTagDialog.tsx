@@ -5,20 +5,19 @@ import { BUILT_IN, GROUP_LABELS, isBuiltInTag, loadTopicDictionary, suggestTags,
 import type { Tag } from '../types'
 
 interface Props {
-  userId: string
   words: WordWithTags[]
   tags: Tag[]
   onClose: () => void
 }
 
 /** Sorts the whole dictionary into the built-in topic tags; old personal tags can be removed in the same step. */
-export default function AutoTagDialog({ userId, words, tags, onClose }: Props) {
+export default function AutoTagDialog({ words, tags, onClose }: Props) {
   const [dict, setDict] = useState<TopicDictionary | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
   const oldTags = useMemo(() => tags.filter((t) => !isBuiltInTag(t.name)), [tags])
   const [remove, setRemove] = useState<Set<string>>(() => new Set(oldTags.map((t) => t.id)))
   const [progress, setProgress] = useState<[number, number] | null>(null)
-  const autoTag = useAutoTag(userId)
+  const autoTag = useAutoTag()
 
   useEffect(() => {
     loadTopicDictionary().then(setDict, (e: Error) => setLoadError(e.message))

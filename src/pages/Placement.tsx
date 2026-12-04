@@ -1,6 +1,5 @@
 import { use, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { useAuth } from '../lib/authContext'
 import { useLogAnswer } from '../lib/exerciseLog'
 import { loadQuestions, withVariant, type Item } from '../lib/exercises'
 import { useFocusMode } from '../lib/focusMode'
@@ -19,9 +18,8 @@ export default function Placement() {
   // The questions of the test's topics load first (the route shows «Завантаження…» meanwhile).
   use(loadQuestions(placementSlugs))
   useTitle('Тест рівня')
-  const { session } = useAuth()
   const navigate = useNavigate()
-  const { mutate: logAnswer } = useLogAnswer(session!.user.id)
+  const { mutate: logAnswer } = useLogAnswer()
   const [started, setStarted] = useState(false)
   const [levelIndex, setLevelIndex] = useState(0)
   const [block, setBlock] = useState<Item[]>(() => drawBlock(PLACEMENT_LEVELS[0]).map(withVariant))

@@ -1,12 +1,10 @@
-import { useQueryClient } from '@tanstack/react-query'
 import { useMemo, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import DailyGoal from '../components/DailyGoal'
 import Session from '../components/practice/Session'
 import TagPicker from '../components/TagPicker'
 import WordOfDay from '../components/WordOfDay'
-import { useAuth } from '../lib/authContext'
-import { REVIEW_KEY, useProgress, useTags, useWords, type WordWithTags } from '../lib/queries'
+import { useProgress, useTags, useWords, type WordWithTags } from '../lib/queries'
 import { canRecognize } from '../lib/recognition'
 import { canSpeak } from '../lib/speech'
 import { EXERCISES as ALL_EXERCISES, countSources, pickWords, type Exercise, type SessionConfig, type Source } from '../lib/session'
@@ -63,10 +61,8 @@ interface NavState {
 
 export default function Practice() {
   useTitle('Практика')
-  const { session } = useAuth()
   const nav = (useLocation().state as NavState | null) ?? null
   const fromArticle = nav?.wordIds && nav.title ? { wordIds: nav.wordIds, title: nav.title } : null
-  const qc = useQueryClient()
   const words = useWords()
   const tags = useTags()
   const progress = useProgress()
@@ -121,18 +117,11 @@ export default function Practice() {
   if (running) {
     return (
       <Session
-        userId={session!.user.id}
         words={running}
         allWords={words.data ?? []}
         progress={progressById}
         modes={config.modes}
-        onFinish={() => {
-          setRunning(null)
-          // While answers are still queued (offline), the cache already holds them and the queue refetches when it is done.
-          if (qc.isMutating({ mutationKey: REVIEW_KEY }) > 0) return
-          qc.invalidateQueries({ queryKey: ['progress'] })
-          qc.invalidateQueries({ queryKey: ['review_log'] })
-        }}
+        onFinish={() => setRunning(null)}
       />
     )
   }

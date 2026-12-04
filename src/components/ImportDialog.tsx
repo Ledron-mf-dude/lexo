@@ -5,7 +5,6 @@ import { loadTopicDictionary, suggestTags } from '../lib/tagTaxonomy'
 import { fillFor, loadWordDetails } from '../lib/wordDetails'
 
 interface Props {
-  userId: string
   onClose: () => void
 }
 
@@ -19,8 +18,8 @@ const FORMATS = [
   ['Будь-який список', '«cat - кіт» по одному на рядок, TSV, JSON'],
 ] as const
 
-export default function ImportDialog({ userId, onClose }: Props) {
-  const importWords = useImportWords(userId)
+export default function ImportDialog({ onClose }: Props) {
+  const importWords = useImportWords()
   const [source, setSource] = useState<Source>('file')
   const [pasted, setPasted] = useState('')
   const [parsed, setParsed] = useState<ParseResult | null>(null)

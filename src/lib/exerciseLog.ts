@@ -1,5 +1,5 @@
-import { useMutation, useQuery, type QueryClient } from '@tanstack/react-query'
-import { supabase } from './supabase'
+import { useQuery } from '@tanstack/react-query'
+import { all, newId, put, ready } from './store/local'
 
 export interface LogRow {
   article_slug: string
@@ -8,63 +8,25 @@ export interface LogRow {
   answered_at: string
 }
 
-const PAGE = 1000
-
-async function fetchLog(): Promise<LogRow[]> {
-  const rows: LogRow[] = []
-  for (let from = 0; ; from += PAGE) {
-    const { data, error } = await supabase
-      .from('exercise_log')
-      .select('article_slug, question_id, correct, answered_at')
-      .order('answered_at', { ascending: false })
-      .range(from, from + PAGE - 1)
-    if (error) throw error
-    rows.push(...(data as LogRow[]))
-    if (data.length < PAGE) return rows
-  }
+async function readLog(): Promise<LogRow[]> {
+  await ready()
+  return all('answers')
+    .sort((a, b) => b.at - a.at || b.u - a.u)
+    .map((a) => ({ article_slug: a.slug, question_id: a.questionId, correct: a.correct, answered_at: new Date(a.at).toISOString() }))
 }
 
-/** All answers, newest first. If the table has not been created yet the query fails and callers treat it as "no data". */
+/** All grammar answers, newest first. */
 export function useExerciseLog() {
-  return useQuery({ queryKey: ['exercise_log'], queryFn: fetchLog, retry: false, refetchOnWindowFocus: false })
+  return useQuery({ queryKey: ['exercise_log'], queryFn: readLog })
 }
 
-/** A grammar answer queued for saving, with the time it was given. */
-export interface QueuedAnswer {
-  slug: string
-  questionId: string
-  correct: boolean
-  userId: string
-  at: string
+function logAnswer(a: { slug: string; questionId: string; correct: boolean }) {
+  put('answers', [{ id: newId(), lang: 'en', slug: a.slug, questionId: a.questionId, correct: a.correct, at: Date.now() }])
 }
 
-/** Scope shared by word reviews and grammar answers: one queue, sent in the order the answers were given. */
-export const ANSWER_SCOPE = 'lexo-answers'
-
-/** Key of the answer mutation; its defaults are registered in lib/offline.ts so a queued answer survives a reload. */
-export const ANSWER_KEY = ['exercise_answer'] as const
-
-export function answerMutationDefaults(qc: QueryClient) {
-  return {
-    mutationFn: async (a: QueuedAnswer) => {
-      const { error } = await supabase
-        .from('exercise_log')
-        .insert({ user_id: a.userId, article_slug: a.slug, question_id: a.questionId, correct: a.correct, answered_at: a.at })
-      if (error) throw error
-    },
-    scope: { id: ANSWER_SCOPE },
-    retry: 2,
-    // The answer goes into the cached log at once (newest first), so progress and «new» counts are right without refetching every page.
-    onMutate: (a: QueuedAnswer) =>
-      qc.setQueryData<LogRow[]>(['exercise_log'], (old) => old && [{ article_slug: a.slug, question_id: a.questionId, correct: a.correct, answered_at: a.at }, ...old]),
-    onError: () => qc.invalidateQueries({ queryKey: ['exercise_log'] }),
-  }
-}
-
-/** Logs grammar answers; offline they wait in the queue (see useReviewWord). */
-export function useLogAnswer(userId: string) {
-  const m = useMutation<void, Error, QueuedAnswer>({ mutationKey: ANSWER_KEY })
-  return { mutate: (a: { slug: string; questionId: string; correct: boolean }) => m.mutate({ ...a, userId, at: new Date().toISOString() }) }
+/** Logs grammar answers on the device. */
+export function useLogAnswer() {
+  return { mutate: logAnswer }
 }
 
 export interface TopicStats {

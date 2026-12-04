@@ -1,7 +1,6 @@
-import { useQueryClient } from '@tanstack/react-query'
 import { useRef, useState } from 'react'
 import { count, WORD_GEN } from '../lib/plural'
-import { MIGRATION_0004, updateWords, type WordFill, type WordWithTags } from '../lib/queries'
+import { updateWords, type WordFill, type WordWithTags } from '../lib/queries'
 import { isKnownMissing, lookupOnline } from '../lib/wiktionary'
 import { loadWordDetails } from '../lib/wordDetails'
 
@@ -23,14 +22,11 @@ interface Run {
  * plus a definition and an example for words the built-in dictionary does not know. Only empty fields are filled.
  */
 export default function PronunciationCard({ words }: { words: WordWithTags[] }) {
-  const qc = useQueryClient()
   const [run, setRun] = useState<Run | null>(null)
   const [state, setState] = useState<'idle' | 'running' | 'finished'>('idle')
   const [error, setError] = useState<string | null>(null)
   const stop = useRef(false)
 
-  // Before migration 0004 the rows come without the ipa column at all.
-  const migrated = words.length === 0 || 'ipa' in words[0]
   const todo = words.filter(needsLookup)
 
   if (state === 'finished' && run) {
@@ -97,7 +93,6 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
       setError((e as Error).message)
       setState('idle')
     }
-    qc.invalidateQueries({ queryKey: ['words'] })
   }
 
   return (
@@ -105,9 +100,7 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
       <div className="min-w-0 flex-1">
         <p className="font-medium">Транскрипція і вимова</p>
         <p className="text-sm text-white/60">
-          {migrated
-            ? `Для ${count(todo.length, WORD_GEN)} ще немає транскрипції. Візьмемо її з Wiktionary разом із записом вимови живим голосом і частиною мови; словам, яких немає у вбудованому словнику, додамо й пояснення з прикладом. Заповнюються тільки порожні поля.`
-            : MIGRATION_0004}
+          Для {count(todo.length, WORD_GEN)} ще немає транскрипції. Візьмемо її з Wiktionary разом із записом вимови живим голосом і частиною мови; словам, яких немає у вбудованому словнику, додамо й пояснення з прикладом. Заповнюються тільки порожні поля.
         </p>
         {state === 'running' && run && (
           <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/10">
@@ -123,16 +116,15 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
           (CC BY-SA), записи — Wikimedia Commons.
         </p>
       </div>
-      {migrated &&
-        (state === 'running' ? (
-          <button onClick={() => (stop.current = true)} className="btn-ghost w-full sm:w-auto">
-            Зупинити · {run ? `${run.done} / ${run.total}` : '…'}
-          </button>
-        ) : (
-          <button onClick={start} className="btn-primary w-full sm:w-auto">
-            Додати з Wiktionary
-          </button>
-        ))}
+      {state === 'running' ? (
+        <button onClick={() => (stop.current = true)} className="btn-ghost w-full sm:w-auto">
+          Зупинити · {run ? `${run.done} / ${run.total}` : '…'}
+        </button>
+      ) : (
+        <button onClick={start} className="btn-primary w-full sm:w-auto">
+          Додати з Wiktionary
+        </button>
+      )}
     </div>
   )
 }

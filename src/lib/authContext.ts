@@ -1,17 +1,20 @@
-import type { Session } from '@supabase/supabase-js'
 import { createContext, useContext } from 'react'
 
-export interface AuthState {
-  session: Session | null
-  loading: boolean
-  /** True after a password-reset / invite link: the user must choose a password before using the app. */
-  mustSetPassword: boolean
-  passwordSet: () => void
+/** A signed-in user. There is none yet: Stage 2 of docs/PLAN-guest-and-languages.md adds Google sign-in. */
+export interface AuthUser {
+  id: string
+  email: string | null
 }
 
-export const AuthContext = createContext<AuthState>({ session: null, loading: true, mustSetPassword: false, passwordSet: () => {} })
+export interface AuthState {
+  /** null: a guest, whose data lives on this device only. */
+  user: AuthUser | null
+  loading: boolean
+}
 
-/** The signed-in session and password-link state (provided by AuthProvider in auth.tsx). */
+export const AuthContext = createContext<AuthState>({ user: null, loading: false })
+
+/** The signed-in user, or null for a guest (provided by AuthProvider in auth.tsx). */
 export function useAuth() {
   return useContext(AuthContext)
 }
