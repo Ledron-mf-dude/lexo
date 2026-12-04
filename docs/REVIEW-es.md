@@ -32,3 +32,40 @@
 `src/content/es/placement.json`: 32 запитання з 23 тем, у кожному один пропуск і, на погляд моделі, лише одна
 правильна відповідь. Тест не дає «Мій варіант теж правильний», тож варто перевірити, чи не підходить у якомусь
 пропуску ще одна форма (зокрема латиноамериканська).
+
+## Теми: подано як помилку, хоча в розмовній мові трапляється
+
+| Тема (файл) | Що позначено помилкою | Що вважаємо правильним |
+|---|---|---|
+| gustar | *Yo gusto el chocolate*, *Ana gusta el té*, *¿La gusta?* | *Me gusta…*, *A Ana le gusta…*, *¿Le gusta?* |
+| gustar | *Me gustan bailar y cantar* | *Me gusta bailar y cantar* |
+| ser-estar, estar | *Mi madre está de Ucrania*, *¿Dónde es el baño?* | *es de Ucrania*, *¿Dónde está el baño?* |
+| a-de | *Tengo a dos hermanos* | *Tengo dos hermanos* |
+| comparatives (`-6`) | *más mayor que* | *mayor que* |
+| weather (`-12`) | *Está mucho viento* | *Hace mucho viento* |
+| negation | *Conozco a nadie en Bilbao* | *No conozco a nadie en Bilbao* |
+| hay-estar (`-5`) | *En la clase están veinte estudiantes* | *En la clase hay veinte estudiantes* |
+
+## Теми: формулювання, які варто перевірити
+
+- **ser-estar, стаття:** *Está malo* перекладено як «хворий» (іспанське розмовне); про їжу це «несмачний».
+- **saber-conocer-9:** ключ *Conoces*; у розмовній Іспанії чують і *¿Sabes algún restaurante bueno?*
+- **tener:** *Tengo miedo a los perros*, із приміткою, що можливо й *miedo de*. Що звичніше в Іспанії?
+- **ir-venir:** *¡Ya vengo!* більше не подано як помилку; чи десь так відповідають на оклик у значенні «іду»?
+- **dates:** *el uno / el primero de enero* (стаття каже, що в Іспанії звичніше *uno*); `dates-11`: *¿A qué día
+  estamos?* поруч із *¿A cuántos estamos?*
+- **object-pronouns-10:** ключ *la* для *usted* до жінки; іспанець може чекати й *le* (leísmo de cortesía).
+- **participle-19:** *La cena está hecha*: правильно, але звичніше *lista*.
+- **question-words-19:** ціну читаємо *un euro con veinte*; в Іспанії частіше *un euro veinte*.
+- **hay-14:** «Lo siento, hoy no ___ pan» приймає лише *hay*; у крамниці природно й *no tenemos*.
+- **estar-8:** «¿tú ___ cansado?»: *eres cansado* теоретично означає «ти набридливий».
+- **hay-estar-13, -14:** *Aquí están Marta y Pablo*, *En la mesa están las llaves*: чи звучить природно.
+- **prepositions-time-16:** *por la tarde*; приймається й латиноамериканське *en la tarde*.
+- **Регіональне, якого уникали:** *¿Dónde vas?*, *en la mañana*, *a la noche*, *y un cuarto*, *¿Qué horas son?*,
+  *hay calor / hay sol*, *veinte y uno*. У вправах вони не є ні помилкою, ні відповіддю.
+
+## Відоме обмеження рушія
+
+У темі `accents-spelling` пари, що різняться лише знаком наголосу, `¿` чи великою літерою, не дають вправи
+«Знайди помилку»: при вводі такі відмінності пробачаються. Наголоси перевіряються запитаннями з вибором і
+суворими пропусками (`strict`).
