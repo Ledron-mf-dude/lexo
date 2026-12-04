@@ -62,8 +62,8 @@ export default function AutoTagDialog({ userId, words, tags, onClose }: Props) {
   }))
 
   return (
-    <div className="fixed inset-0 z-20 grid place-items-center bg-black/60 p-4 backdrop-blur-sm" onClick={autoTag.isPending ? undefined : onClose}>
-      <div onClick={(e) => e.stopPropagation()} className="glass max-h-full w-full max-w-xl space-y-4 overflow-y-auto rounded-3xl bg-panel/90 p-5 sm:p-6">
+    <div className="dialog-backdrop" onClick={autoTag.isPending ? undefined : onClose}>
+      <div onClick={(e) => e.stopPropagation()} className="dialog max-w-xl space-y-4">
         <h2 className="text-xl font-light">Розкласти слова за темами</h2>
 
         {loadError && <p className="text-bad">{loadError}</p>}

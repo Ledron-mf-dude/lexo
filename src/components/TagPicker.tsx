@@ -39,7 +39,7 @@ export default function TagPicker({ tags, selected, onChange, counts }: Props) {
               {groups.length === 0 && <p className="px-2 py-3 text-sm text-white/55">Нічого не знайдено</p>}
               {groups.map(({ group, tags: items }) => (
                 <div key={group} className="space-y-1">
-                  <p className="px-2 pt-1 text-[11px] tracking-widest text-white/55 uppercase">{GROUP_LABELS[group]}</p>
+                  <p className="px-2 pt-1 text-[0.6875rem] tracking-widest text-white/55 uppercase">{GROUP_LABELS[group]}</p>
                   <div className="grid grid-cols-1 gap-0.5 min-[420px]:grid-cols-2">
                     {items.map((t) => {
                       const on = selected.includes(t.id)
@@ -51,7 +51,7 @@ export default function TagPicker({ tags, selected, onChange, counts }: Props) {
                           aria-pressed={on}
                           className={`flex min-w-0 items-center gap-2 rounded-lg px-2 py-1.5 text-left text-sm transition-colors ${on ? 'bg-accent/15 text-accent' : 'text-white/75 hover:bg-white/8'}`}
                         >
-                          <span className={`grid size-4 shrink-0 place-items-center rounded border text-[10px] ${on ? 'border-accent bg-accent text-on-accent' : 'border-white/25'}`}>{on && '✓'}</span>
+                          <span className={`grid size-4 shrink-0 place-items-center rounded border text-[0.625rem] ${on ? 'border-accent bg-accent text-on-accent' : 'border-white/25'}`}>{on && '✓'}</span>
                           <span className="size-2 shrink-0 rounded-full" style={{ background: t.color ?? '#94a3b8' }} aria-hidden />
                           <span className="min-w-0 flex-1 truncate">{t.name}</span>
                           {counts && <span className="shrink-0 text-xs text-white/55 tabular-nums">{counts.get(t.id) ?? 0}</span>}

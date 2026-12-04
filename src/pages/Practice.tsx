@@ -120,20 +120,23 @@ export default function Practice() {
 
   if (running) {
     return (
-      <Session
-        userId={session!.user.id}
-        words={running}
-        allWords={words.data ?? []}
-        progress={progressById}
-        modes={config.modes}
-        onFinish={() => {
-          setRunning(null)
-          // While answers are still queued (offline), the cache already holds them and the queue refetches when it is done.
-          if (qc.isMutating({ mutationKey: REVIEW_KEY }) > 0) return
-          qc.invalidateQueries({ queryKey: ['progress'] })
-          qc.invalidateQueries({ queryKey: ['review_log'] })
-        }}
-      />
+      // A session stays a centred column on a wide screen.
+      <div className="page-narrow">
+        <Session
+          userId={session!.user.id}
+          words={running}
+          allWords={words.data ?? []}
+          progress={progressById}
+          modes={config.modes}
+          onFinish={() => {
+            setRunning(null)
+            // While answers are still queued (offline), the cache already holds them and the queue refetches when it is done.
+            if (qc.isMutating({ mutationKey: REVIEW_KEY }) > 0) return
+            qc.invalidateQueries({ queryKey: ['progress'] })
+            qc.invalidateQueries({ queryKey: ['review_log'] })
+          }}
+        />
+      </div>
     )
   }
 
@@ -176,18 +179,18 @@ export default function Practice() {
     .join(' · ')
 
   return (
-    <section className="space-y-6">
+    <section className="mx-auto max-w-6xl space-y-6">
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Практика</h1>
 
       <DailyGoal />
 
-      <div className="grid grid-cols-2 gap-2">
+      <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
         {sources.map((s) => (
           <button
             key={s.value}
             onClick={() => setConfig((c) => ({ ...c, source: s.value }))}
             aria-pressed={config.source === s.value}
-            className={`glass min-w-0 rounded-2xl p-3 text-left transition-colors sm:p-4 ${s.value === 'subset' ? 'col-span-2' : ''} ${config.source === s.value ? 'border-accent! bg-accent/10' : 'hover:bg-white/10'}`}
+            className={`glass min-w-0 rounded-2xl p-3 text-left transition-colors sm:p-4 ${s.value === 'subset' ? 'col-span-2 lg:col-span-4' : ''} ${config.source === s.value ? 'border-accent! bg-accent/10' : 'hover:bg-white/10'}`}
           >
             <div className="flex items-baseline justify-between gap-2">
               <span className="min-w-0 text-sm leading-tight font-medium break-words sm:text-base">{s.title}</span>
@@ -199,7 +202,7 @@ export default function Practice() {
       </div>
 
       {/* Start comes right after the source: most sessions keep the settings as they are. */}
-      <div className="space-y-2">
+      <div className="space-y-2 lg:mx-auto lg:max-w-xl">
         <button onClick={start} disabled={available === 0} className="btn-primary w-full py-3 text-lg">
           {available === 0 ? 'Немає слів для цього вибору' : `Почати · ${count(wordCount, WORD)}${complex ? ` × ${count(config.modes.length, EXERCISE)}` : ''}`}
         </button>
@@ -217,7 +220,7 @@ export default function Practice() {
 
       {settingsOpen && (
         <div className="space-y-6">
-          <div className="flex flex-wrap items-end gap-x-6 gap-y-4">
+          <div className="relative flex flex-wrap items-end gap-x-6 gap-y-4">
             <div className="space-y-2">
               <p className={label}>Кількість слів</p>
               <div className="segmented">
@@ -274,12 +277,12 @@ export default function Practice() {
             {EXERCISE_GROUPS.map((group) => (
               <div key={group.title} className="space-y-1.5">
                 <p className="text-xs text-white/55">{group.title}</p>
-                <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-3">
+                <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-3 lg:grid-cols-4">
                   {EXERCISES.filter((e) => group.modes.includes(e.value)).map((e) => {
                     const on = config.modes.includes(e.value)
                     return (
                       <button key={e.value} onClick={() => toggleExercise(e.value)} aria-pressed={on} data-on={on} className="tile">
-                        <span className={`grid size-5 shrink-0 place-items-center rounded-full text-[11px] tabular-nums ${on ? 'bg-accent text-on-accent' : 'border border-white/20'}`}>
+                        <span className={`grid size-5 shrink-0 place-items-center rounded-full text-[0.6875rem] tabular-nums ${on ? 'bg-accent text-on-accent' : 'border border-white/20'}`}>
                           {on ? (complex ? config.modes.indexOf(e.value) + 1 : '✓') : ''}
                         </span>
                         <span className="min-w-0">{e.label}</span>

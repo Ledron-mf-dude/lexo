@@ -57,6 +57,16 @@ html {
   scrollbar-gutter: stable;
 }
 
+/*
+ * Big screens: the whole UI scales up with the viewport, so a 1440p or 4K monitor at 100% scaling shows the 1080p layout
+ * larger instead of a small island. All sizes are rem-based, so only the root size changes. It grows past 1920×1080
+ * CSS px (16px = 0.8333vw = 1.4815vh there); the height term keeps an ultrawide but short window at the normal size.
+ * Breakpoints are not affected: media queries in rem use the browser's default size, not this one.
+ */
+html {
+  font-size: clamp(100%, min(0.8333vw, 1.4815vh), 200%);
+}
+
 /* Keyboard users see where they are; mouse and touch clicks show no ring. */
 :where(button, a, summary, [tabindex]):focus-visible {
   outline: 2px solid var(--color-accent);
@@ -272,6 +282,106 @@ summary {
     overflow: visible;
     margin-inline: 0;
     padding-inline: 0;
+  }
+}
+
+/*
+ * Page widths inside the wide desktop container. List pages use the full width; a quiz, a practice session or a form
+ * stays a centred column (`page-narrow`), and running text keeps a readable line length (`page-text`).
+ */
+@utility page-narrow {
+  width: 100%;
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
+@utility page-text {
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+/*
+ * A list of rows (words, topics, tags): one glass panel with dividers on phones and tablets, a grid of small glass cards
+ * on a wide screen, so a desktop does not show one long narrow column. `card-list-wide` makes bigger cells.
+ */
+@utility card-list {
+  --card-min: 19rem;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: var(--glass-shadow);
+  & > * + * {
+    border-top: 1px solid color-mix(in oklab, var(--color-white) 6%, transparent);
+  }
+  @media (min-width: 64rem) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-min)), 1fr));
+    gap: 0.5rem;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    & > * {
+      overflow: hidden;
+      border-radius: 1rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+    }
+    & > * + * {
+      border-top: 1px solid var(--glass-border);
+    }
+  }
+}
+
+@utility card-list-wide {
+  --card-min: 24rem;
+}
+
+/*
+ * A modal dialog: a bottom sheet on a phone, a centred box from 40rem up. `dialog-backdrop` is the overlay that closes
+ * it, `dialog` the panel; the panel's own max-width class sets how wide it gets on a big screen.
+ */
+@utility dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgb(0 0 0 / 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  @media (min-width: 40rem) {
+    align-items: center;
+    padding: 1.5rem;
+  }
+}
+
+@utility dialog {
+  width: 100%;
+  max-height: 92dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 1.5rem 1.5rem 0 0;
+  border: 1px solid var(--glass-border);
+  border-bottom: 0;
+  background: var(--color-panel);
+  box-shadow: 0 -12px 40px rgb(0 0 0 / 0.35);
+  padding: 1.25rem 1.25rem max(1.25rem, env(safe-area-inset-bottom));
+  @media (min-width: 40rem) {
+    max-height: 100%;
+    border-radius: 1.5rem;
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    padding: 1.5rem;
   }
 }
 

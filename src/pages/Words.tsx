@@ -145,7 +145,17 @@ export default function Words() {
         <h1 className="text-2xl font-light tracking-tight sm:text-3xl">
           Слова <span className="text-lg text-white/55">{words.data?.length ?? ''}</span>
         </h1>
-        <div className="flex gap-2 text-sm sm:text-base">
+        {/* On a phone «Додати» stays next to the title and the three import buttons share the next line. */}
+        <button
+          onClick={() => {
+            save.reset()
+            setEditing('new')
+          }}
+          className="btn-primary px-3 text-sm whitespace-nowrap sm:order-last sm:px-[1.1rem] sm:text-base"
+        >
+          + Додати
+        </button>
+        <div className="flex w-full gap-2 text-sm *:flex-1 sm:ml-auto sm:w-auto sm:text-base sm:*:flex-none">
           <button onClick={() => setImporting(true)} className="btn-ghost px-3 sm:px-[1.1rem]">
             Імпорт
           </button>
@@ -154,15 +164,6 @@ export default function Words() {
           </button>
           <button onClick={() => setFromImage(true)} className="btn-ghost px-3 whitespace-nowrap sm:px-[1.1rem]">
             З картинки
-          </button>
-          <button
-            onClick={() => {
-              save.reset()
-              setEditing('new')
-            }}
-            className="btn-primary px-3 whitespace-nowrap sm:px-[1.1rem]"
-          >
-            + Додати
           </button>
         </div>
       </div>
@@ -176,7 +177,7 @@ export default function Words() {
         className="field"
       />
 
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="relative flex flex-wrap items-center gap-2">
         <SelectMenu
           label="Статус"
           value={status}
@@ -238,7 +239,7 @@ export default function Words() {
       )}
 
       {visible.length > 0 && (
-        <ul className="glass divide-y divide-white/6 overflow-hidden rounded-2xl">
+        <ul className="card-list">
           {visible.slice(0, limit).map((w) => {
             const st = STATUS[statusById.get(w.id) ?? 'new']
             const expanded = open === w.id
@@ -254,12 +255,12 @@ export default function Words() {
                     <span className="min-w-0 truncate text-sm font-light text-white/55 sm:text-base">{w.translation}</span>
                   </button>
                   {levelOf(w.term, levels) && (
-                    <span title="Рівень CEFR (оцінка)" className="w-6 shrink-0 text-center text-[10px] text-white/55 tabular-nums">
+                    <span title="Рівень CEFR (оцінка)" className="w-6 shrink-0 text-center text-[0.625rem] text-white/55 tabular-nums">
                       {levelOf(w.term, levels)}
                     </span>
                   )}
                   <span title={st.label} className={`size-2 shrink-0 rounded-full ${st.dot}`} aria-label={st.label} />
-                  <SpeakButton text={w.term} className="size-8 shrink-0" />
+                  <SpeakButton text={w.term} className="size-8 shrink-0 pointer-coarse:size-10" />
                 </div>
                 {expanded && (
                   <div className="space-y-2 px-3 pb-3 text-sm">

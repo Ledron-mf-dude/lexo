@@ -6,7 +6,7 @@ interface Props {
   /** Highlights the button when a non-default value is chosen. */
   active?: boolean
   children: (close: () => void) => ReactNode
-  /** Panel width from the `sm` breakpoint up (on a phone the panel is the screen width minus the margins). */
+  /** Panel width from the `sm` breakpoint up (on a phone the panel is as wide as the row the button is in). */
   width?: string
   ariaLabel?: string
 }
@@ -31,7 +31,9 @@ export default function Dropdown({ label, active, children, width = 'sm:w-80', a
   }, [open])
 
   return (
-    <div ref={root} className="relative">
+    // On a phone the panel takes the width of the row the button is in (the nearest positioned parent), so a button
+    // on the right does not push it off the screen.
+    <div ref={root} className="sm:relative">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -48,7 +50,7 @@ export default function Dropdown({ label, active, children, width = 'sm:w-80', a
         </svg>
       </button>
       {open && (
-        <div className={`absolute top-full left-0 z-30 mt-2 w-[calc(100vw-2rem)] rounded-2xl border border-white/12 bg-panel/97 p-2 shadow-[0_16px_50px_rgb(0_0_0/0.6)] backdrop-blur-xl ${width}`}>
+        <div className={`absolute top-full left-0 z-30 mt-2 w-full rounded-2xl border border-white/12 bg-panel/97 p-2 shadow-[0_16px_50px_rgb(0_0_0/0.6)] backdrop-blur-xl ${width}`}>
           {children(() => setOpen(false))}
         </div>
       )}

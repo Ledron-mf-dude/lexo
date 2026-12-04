@@ -75,7 +75,7 @@ export default function Flashcard({ card, state, onGrade }: Props) {
             <button key={g.grade} onClick={() => onGrade(g.grade)} className="glass rounded-2xl px-2 py-3 transition-colors hover:bg-white/15">
               <span className={`block text-sm ${g.style}`}>{g.label}</span>
               <span className="block text-xs text-white/55">{intervalLabel(state, g.grade)}</span>
-              <span className="hidden text-[10px] text-white/50 md:block">{i + 1}</span>
+              <span className="hidden text-[0.625rem] text-white/50 md:block">{i + 1}</span>
             </button>
           ))}
         </div>

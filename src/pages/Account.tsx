@@ -35,7 +35,7 @@ export default function Account() {
   }
 
   return (
-    <section className="space-y-5">
+    <section className="page-text space-y-5">
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Акаунт</h1>
 
       <div className="glass space-y-1 rounded-3xl p-6">

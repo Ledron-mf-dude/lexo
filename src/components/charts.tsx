@@ -16,6 +16,7 @@ interface BarChartProps {
   data: Bar[]
   /** Tailwind background class of the bars. */
   color?: string
+  /** Height in px at the normal root size (16px). */
   height?: number
   ariaLabel: string
   unit: string
@@ -28,10 +29,11 @@ export function BarChart({ data, color = 'bg-accent', height = 132, ariaLabel, u
 
   return (
     <figure className="space-y-2 pt-3" aria-label={ariaLabel}>
-      <div className="relative" style={{ height }}>
+      {/* Height in rem, so the chart grows with the root size on big screens. */}
+      <div className="relative" style={{ height: `${height / 16}rem` }}>
         {/* one recessive gridline at the maximum, plus the baseline */}
         <div className="absolute inset-x-0 top-0 border-t border-dashed border-white/8" />
-        <span className="absolute -top-4 right-0 text-[10px] text-white/50 tabular-nums">{max}</span>
+        <span className="absolute -top-4 right-0 text-[0.625rem] text-white/50 tabular-nums">{max}</span>
         <div className="absolute inset-x-0 bottom-0 border-t border-white/15" />
 
         <div className="absolute inset-0 flex items-end gap-[3px]" onMouseLeave={() => setHover(null)}>
@@ -66,7 +68,7 @@ export function BarChart({ data, color = 'bg-accent', height = 132, ariaLabel, u
         )}
       </div>
 
-      <div className="flex justify-between text-[11px] whitespace-nowrap text-white/55" aria-hidden>
+      <div className="flex justify-between text-[0.6875rem] whitespace-nowrap text-white/55" aria-hidden>
         {[0, Math.floor(last / 2), last].map((i) => (
           <span key={i}>{data[i].label}</span>
         ))}

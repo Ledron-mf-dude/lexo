@@ -52,21 +52,22 @@ function ScrollRestoration() {
 export default function Layout() {
   const { pathname } = useLocation()
   return (
-    <div className="mx-auto flex min-h-dvh max-w-5xl flex-col md:flex-row md:gap-6 md:p-6">
+    // Phones: a bottom tab bar. Tablets: a narrow rail of icons with small labels. From lg: a side nav with labels.
+    <div className="mx-auto flex min-h-dvh max-w-[90rem] flex-col md:flex-row md:gap-6 md:p-6 xl:gap-8 xl:px-8">
       <ScrollRestoration />
-      <nav className="app-nav glass max-md:bg-panel! fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-10 flex justify-around rounded-3xl p-1.5 md:sticky md:top-6 md:w-48 md:flex-col md:justify-start md:gap-1 md:self-start">
-        <span className="hidden bg-gradient-to-r from-accent to-accent-alt bg-clip-text px-3 pt-2 pb-3 text-2xl font-light text-transparent md:block">Lexo</span>
+      <nav className="app-nav glass max-md:bg-panel! fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-10 flex justify-around rounded-3xl p-1.5 md:sticky md:top-6 md:w-20 md:flex-col lg:w-48 md:justify-start md:gap-1 md:self-start">
+        <span className="hidden bg-gradient-to-r from-accent to-accent-alt bg-clip-text pt-2 pb-3 text-center text-lg font-light text-transparent md:block lg:px-3 lg:text-left lg:text-2xl">Lexo</span>
         {navItems.map((item) => (
           <NavLink
             key={item.to}
             to={item.to}
             className={({ isActive }) =>
-              `flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-2xl px-0.5 py-2 text-[11px] font-light md:px-3 transition-colors md:flex-none md:flex-row md:gap-3 md:text-sm ${
+              `flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-2xl px-0.5 py-2 text-[0.6875rem] font-light transition-colors md:flex-none md:py-2.5 lg:flex-row lg:gap-3 lg:px-3 lg:py-2 lg:text-sm ${
                 isActive ? 'bg-white/10 text-accent' : 'text-white/60 hover:bg-white/5 hover:text-white'
               }`
             }
           >
-            <span className="text-base leading-none md:w-4 md:text-center">{item.icon}</span>
+            <span className="text-base leading-none lg:w-4 lg:text-center">{item.icon}</span>
             {item.label}
           </NavLink>
         ))}
@@ -74,10 +75,10 @@ export default function Layout() {
           <NavLink
             to="/account"
             className={({ isActive }) =>
-              `hidden items-center gap-3 rounded-2xl px-3 py-2 text-sm font-light transition-colors md:mt-3 md:flex md:border-t md:border-white/8 ${isActive ? 'bg-white/10 text-accent' : 'text-white/50 hover:bg-white/5 hover:text-white'}`
+              `hidden flex-col items-center gap-0.5 rounded-2xl px-0.5 py-2.5 text-[0.6875rem] font-light transition-colors md:mt-3 md:flex md:border-t md:border-white/8 lg:flex-row lg:gap-3 lg:px-3 lg:py-2 lg:text-sm ${isActive ? 'bg-white/10 text-accent' : 'text-white/50 hover:bg-white/5 hover:text-white'}`
             }
           >
-            <span className="w-4 text-center text-base leading-none">⚙</span>
+            <span className="text-base leading-none lg:w-4 lg:text-center">⚙</span>
             Акаунт
           </NavLink>
         )}

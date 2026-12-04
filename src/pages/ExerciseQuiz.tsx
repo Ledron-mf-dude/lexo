@@ -232,7 +232,7 @@ function Quiz({ title, pool, log, size, topic, showTopic, ordered, back, onResta
     const answered = new Set(results.map((r) => r.item.q.id))
     const unseenLeft = bank ? bank.filter((q) => !answered.has(q.id) && !history.has(`${topic}/${q.id}`)).length : 0
     return (
-      <section className="space-y-5">
+      <section className="page-narrow space-y-5">
         <div className="glass space-y-3 rounded-[2rem] p-8 text-center">
           <p className="text-xs tracking-widest text-white/55 uppercase">{title}</p>
           <p className="text-5xl font-light">
@@ -285,7 +285,7 @@ function Quiz({ title, pool, log, size, topic, showTopic, ordered, back, onResta
   const { q } = item
   return (
     // On a phone the quiz fills the screen and the answers sit low, near the thumb; the verdict comes up as a bottom sheet.
-    <section className={`flex flex-col gap-5 max-md:min-h-[calc(100dvh-2.5rem)] ${outcome ? 'max-md:pb-72' : ''}`}>
+    <section className={`page-narrow flex flex-col gap-5 max-md:min-h-[calc(100dvh-2.5rem)] ${outcome ? 'max-md:pb-72' : ''}`}>
       <div className="flex items-center gap-3 text-sm text-white/50">
         <Link to={back.to} aria-label="Вийти з вправ" className="hover:text-white">
           ✕

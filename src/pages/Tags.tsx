@@ -106,7 +106,7 @@ export default function Tags() {
         </div>
       )}
 
-      <form onSubmit={add} className="flex gap-2">
+      <form onSubmit={add} className="flex max-w-xl gap-2">
         <input value={newName} onChange={(e) => setNewName(e.target.value)} placeholder="Новий тег" className="field" />
         <button disabled={!newName.trim()} className="btn-primary shrink-0">
           Додати
@@ -131,7 +131,7 @@ export default function Tags() {
       <h2 className="text-xs tracking-widest text-white/55 uppercase">
         {GROUP_LABELS[group]} <span className="text-white/50">{groupRows.length}</span>
       </h2>
-      <ul className="glass divide-y divide-white/6 overflow-hidden rounded-2xl">
+      <ul className="card-list card-list-wide">
         {(sort === 'name' ? groupRows : [...groupRows].sort((a, b) => (counts.get(b.id) ?? 0) - (counts.get(a.id) ?? 0))).map((tag) => {
           const n = counts.get(tag.id) ?? 0
           const expanded = open === tag.id
@@ -163,7 +163,7 @@ export default function Tags() {
                   </>
                 )}
                 {n > 0 && editing !== tag.id && (
-                  <button onClick={() => practice(tag)} aria-label={`Практикувати слова з тегом ${tag.name}`} className="grid h-8 min-w-8 shrink-0 place-items-center rounded-lg px-2 text-sm text-accent hover:bg-accent/10">
+                  <button onClick={() => practice(tag)} aria-label={`Практикувати слова з тегом ${tag.name}`} className="grid h-8 min-w-8 shrink-0 place-items-center rounded-lg px-2 text-sm text-accent hover:bg-accent/10 pointer-coarse:h-10 pointer-coarse:min-w-10">
                     <span className="hidden sm:inline">Практикувати</span>
                     <span className="sm:hidden" aria-hidden>
                       ▶
@@ -174,7 +174,7 @@ export default function Tags() {
                   onClick={() => setOpen(expanded ? null : tag.id)}
                   aria-expanded={expanded}
                   aria-label={`Дії з тегом ${tag.name}`}
-                  className="grid size-8 shrink-0 place-items-center rounded-lg text-white/60 hover:bg-white/8 hover:text-white"
+                  className="grid size-8 shrink-0 place-items-center rounded-lg text-white/60 hover:bg-white/8 hover:text-white pointer-coarse:size-10"
                 >
                   ⋯
                 </button>
@@ -225,8 +225,8 @@ export default function Tags() {
       {autoTagging && <AutoTagDialog userId={session!.user.id} words={words.data ?? []} tags={tags.data ?? []} onClose={() => setAutoTagging(false)} />}
 
       {merging && (
-        <div className="fixed inset-0 z-20 grid place-items-center bg-black/60 p-4 backdrop-blur-sm" onClick={() => setMerging(null)}>
-          <div onClick={(e) => e.stopPropagation()} className="glass w-full max-w-sm space-y-4 rounded-3xl bg-panel/80 p-6">
+        <div className="dialog-backdrop" onClick={() => setMerging(null)}>
+          <div onClick={(e) => e.stopPropagation()} className="dialog max-w-sm space-y-4">
             <h2 className="text-xl font-light">Об'єднати «{merging.name}»</h2>
             <p className="text-sm text-white/50">Усі слова цього тегу отримають вибраний тег, а «{merging.name}» буде видалено.</p>
             <div className="max-h-64 space-y-1 overflow-y-auto">

@@ -36,7 +36,7 @@ export default function Reading() {
     <section className="space-y-5">
       <header className="space-y-1">
         <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Читання</h1>
-        <p className="text-sm text-white/55">
+        <p className="max-w-3xl text-sm text-white/55">
           Короткі тексти за рівнями. Торкніться незнайомого слова, щоб побачити переклад і додати його у словник разом із реченням. Після тексту — запитання на розуміння і граматика, яку він тренує.
         </p>
       </header>
@@ -79,7 +79,7 @@ export default function Reading() {
                 прочитано {done} з {count(list.length, TEXT_GEN)}
               </span>
             </h2>
-            <ul className="grid gap-2 sm:grid-cols-2">
+            <ul className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
               {list.map((t) => (
                 <li key={t.slug}>
                   <TextCard text={t} result={results[t.slug]} />
@@ -103,7 +103,7 @@ function TextCard({ text, result }: { text: TextMeta; result?: { score: number; 
             ✓ {result.score}/{result.total}
           </span>
         ) : (
-          <span className="shrink-0 rounded-full bg-accent/15 px-2 py-0.5 text-[11px] text-accent">нове</span>
+          <span className="shrink-0 rounded-full bg-accent/15 px-2 py-0.5 text-[0.6875rem] text-accent">нове</span>
         )}
       </span>
       <span className="text-sm text-white/60">{text.summary}</span>
