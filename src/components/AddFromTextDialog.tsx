@@ -9,7 +9,6 @@ import { lookupOnline } from '../lib/wiktionary'
 import { loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
 
 interface Props {
-  userId: string
   words: WordWithTags[]
   onClose: () => void
 }
@@ -39,7 +38,7 @@ const clean = (term: string) => term.toLowerCase().replace(/\([^)]*\)/g, ' ').re
  * «Слова з тексту»: paste a paragraph, see which words are already in the dictionary, tap the new ones and add them
  * with a draft translation, the sentence as the example, and pronunciation. Only the chosen words go to online services.
  */
-export default function AddFromTextDialog({ userId, words, onClose }: Props) {
+export default function AddFromTextDialog({ words, onClose }: Props) {
   const [text, setText] = useState('')
   const [picking, setPicking] = useState(false)
   const [items, setItems] = useState<Item[]>([])
@@ -47,7 +46,7 @@ export default function AddFromTextDialog({ userId, words, onClose }: Props) {
   const [topics, setTopics] = useState<TopicDictionary | null>(null)
   const nextId = useRef(1)
   const started = useRef(new Set<string>())
-  const importWords = useImportWords(userId)
+  const importWords = useImportWords()
 
   useEffect(() => {
     loadWordDetails().then(setDetails, () => {})

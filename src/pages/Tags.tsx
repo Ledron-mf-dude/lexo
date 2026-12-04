@@ -1,6 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { useAuth } from '../lib/authContext'
 import { TAG_COLORS, useTagActions, useTags, useWords } from '../lib/queries'
 import type { Tag } from '../types'
 import { count, WORD, WORD_GEN } from '../lib/plural'
@@ -12,11 +11,10 @@ type Sort = 'name' | 'count'
 
 export default function Tags() {
   useTitle('Теги')
-  const { session } = useAuth()
   const navigate = useNavigate()
   const tags = useTags()
   const words = useWords()
-  const actions = useTagActions(session!.user.id)
+  const actions = useTagActions()
 
   const [newName, setNewName] = useState('')
   const [sort, setSort] = useState<Sort>('name')
@@ -45,7 +43,7 @@ export default function Tags() {
     p.then(() => {
       setError(null)
       after?.()
-    }, (e: Error) => setError(e.message.includes('duplicate') ? 'Тег із такою назвою вже існує.' : e.message))
+    }, (e: Error) => setError(e.message))
 
   function add(e: FormEvent) {
     e.preventDefault()
@@ -222,7 +220,7 @@ export default function Tags() {
       </section>
       ))}
 
-      {autoTagging && <AutoTagDialog userId={session!.user.id} words={words.data ?? []} tags={tags.data ?? []} onClose={() => setAutoTagging(false)} />}
+      {autoTagging && <AutoTagDialog words={words.data ?? []} tags={tags.data ?? []} onClose={() => setAutoTagging(false)} />}
 
       {merging && (
         <div className="dialog-backdrop" onClick={() => setMerging(null)}>

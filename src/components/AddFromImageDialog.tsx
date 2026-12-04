@@ -9,7 +9,6 @@ import { fillFor, loadWordDetails, type DetailsDictionary } from '../lib/wordDet
 import { parseWordLines, type Candidate } from '../lib/wordList'
 
 interface Props {
-  userId: string
   words: WordWithTags[]
   onClose: () => void
 }
@@ -59,7 +58,7 @@ interface Preview {
  * the words are checked against the dictionary, and the new ones are added with a translation: the one printed next
  * to the word, or a draft from MyMemory. Only the words are sent to online services, never the picture.
  */
-export default function AddFromImageDialog({ userId, words, onClose }: Props) {
+export default function AddFromImageDialog({ words, onClose }: Props) {
   const [phase, setPhase] = useState<Phase>('pick')
   // Pictures often come with translations (a teacher's list): by default they are ignored and MyMemory is asked.
   const [pictureTranslations, setPictureTranslations] = useState(false)
@@ -77,7 +76,7 @@ export default function AddFromImageDialog({ userId, words, onClose }: Props) {
   const urls = useRef<string[]>([])
   /** Rows whose draft translation is being fetched right now. */
   const asking = useRef(new Set<number>())
-  const importWords = useImportWords(userId)
+  const importWords = useImportWords()
 
   useEffect(() => {
     loadWordDetails().then(setDetails, () => {})

@@ -20,7 +20,6 @@ import Speak from './Speak'
 import Typing from './Typing'
 
 interface Props {
-  userId: string
   words: WordWithTags[]
   allWords: WordWithTags[]
   progress: Map<string, Progress>
@@ -30,7 +29,7 @@ interface Props {
 
 interface Live extends SrsState {
   error_count: number
-  /** Recall (translation -> word) schedule; defaults before migration 0005 or before recall is first practised. */
+  /** Recall (translation -> word) schedule; defaults before recall is first practised. */
   recall: SrsState
 }
 
@@ -52,8 +51,8 @@ function fromProgress(p: Progress): Live {
   }
 }
 
-export default function Session({ userId, words, allWords, progress, modes, onFinish }: Props) {
-  const { mutate: saveReview } = useReviewWord(userId)
+export default function Session({ words, allWords, progress, modes, onFinish }: Props) {
+  const { mutate: saveReview } = useReviewWord()
   const autoSpeak = useAutoSpeak()
   useFocusMode()
 

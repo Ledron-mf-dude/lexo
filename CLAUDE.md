@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Lexo is an English vocabulary trainer with spaced repetition, a grammar knowledge base, and grammar exercises. It is a PWA built with Vite 8, React 19, TypeScript, and Tailwind v4. Supabase provides auth and Postgres. The site is deployed to GitHub Pages at `/lexo/`. There is no custom backend.
+Lexo is an English vocabulary trainer with spaced repetition, a grammar knowledge base, and grammar exercises. It is a PWA built with Vite 8, React 19, TypeScript, and Tailwind v4. User data lives on the device (IndexedDB) and the app needs no sign-in. The site is deployed to GitHub Pages at `/lexo/`. There is no custom backend.
 
 The UI text is in Ukrainian. Grammar explanations are in Ukrainian, and all examples are in English.
 
@@ -18,22 +18,25 @@ npm run lint     # oxlint
 
 - **Tests:** there is no test runner. Verify changes with `npm run build`, `npm run lint`, and the mock mode below.
 - **Mock mode:** open `http://localhost:5173/lexo/?mock=1` in dev.
-  - [src/dev/mock.ts](src/dev/mock.ts) fakes a logged-in user.
-  - It patches `fetch` to Supabase REST with generated words, progress and logs.
-  - It takes the project ref from `VITE_SUPABASE_URL`, and dev does not read `.env.production`: put any valid URL in a git-ignored `.env.local` (see `.env.example`), or the page fails with «Invalid URL».
+  - The local store then uses its own IndexedDB database (`lexo-mock`), so a real local dictionary is never touched.
+  - [src/dev/mock.ts](src/dev/mock.ts) fills it once with generated words, tags, progress and review logs; changes persist across reloads, and `__lexoMockReset()` refills it.
   - It is dev-only and does nothing in production builds.
   - Use it to exercise UI flows without writing answers into a real account's progress.
 - **Deploy:** a push to `main` builds and deploys through [.github/workflows/deploy.yml](.github/workflows/deploy.yml). `VITE_BASE` is set from the repo name there.
-- **Supabase config:** the URL and publishable key live in `.env.production`. They are committed on purpose, because they are public values and RLS protects the data.
+- **Supabase config:** the URL and publishable key still live in `.env.production` (public values, RLS protects the data) for the coming one-time «import from the old account» screen. The normal app does not use them.
 - **PWA caching:** the app uses `vite-plugin-pwa` with `autoUpdate`, so a new deploy appears on the second page load.
 
 ## Architecture
 
 **Static content vs. user data.**
 - Grammar articles and exercises are files in the repo. The content plugin [vite/lexoContent.ts](vite/lexoContent.ts) prepares them at build time as virtual modules (see «Grammar content»), and the service worker precaches every chunk, so they work offline.
-- Supabase holds only per-user data: `words`, `tags`, `word_tags`, `progress`, `review_log` and `exercise_log`.
-- Every table has RLS `user_id = auth.uid()`.
-- Schema changes go in a new `supabase/migrations/NNNN_*.sql` file. The owner runs it by hand in the Supabase SQL editor, since there is no migration tooling. Say so explicitly whenever a change needs one.
+- User data lives on the device: [src/lib/store/local.ts](src/lib/store/local.ts). The plan for this, for Google sign-in with Firestore sync, and for other languages is [docs/PLAN-guest-and-languages.md](docs/PLAN-guest-and-languages.md) (stage 1, the local store, is done).
+  - Collections: `words` (with `lang`, default `'en'`, and `tagIds`, which replaces `word_tags`), `tags`, `progress` (id = the word's id), `reviews` (word practice log) and `answers` (grammar log).
+  - Every record has `id`, `u` (last change, ms) and, once deleted, `d`: deleted records stay as tombstones for a later sync, and `all` / `get` never return them. `merge` takes records from elsewhere, the newer `u` winning per record.
+  - Records sit in memory and are saved to IndexedDB (`idb-keyval`, database `lexo`, store `packs`) in packs: `words`, `tags`, `progress`, and one pack per month for the logs (`reviews-2026-12`, `answers-2026-12`). Changed packs are written after a 400 ms pause and at once on `visibilitychange` / `pagehide`. `meta` holds `SCHEMA_VERSION`. Without IndexedDB (private mode) the store works in memory (`isPersistent()` is false; Account says so).
+  - `subscribe` reports each change (collection, record ids, packs) for the coming sync.
+  - [src/lib/store/model.ts](src/lib/store/model.ts) holds the word operations and maps records to the row shapes the UI has always used (`due_at`, `created_at`, `audio_url`…). `addWords` creates each word's `progress` record (formerly a DB trigger); `deleteWords` tombstones the word and its progress, and review rows of a deleted word are filtered out on read. A deleted tag is filtered out of `tagIds` on read.
+  - A new field is a new record field (with a default when read) plus a `SCHEMA_VERSION` bump; there are no SQL migrations. `supabase/migrations/` is an archive of the old schema.
 
 **Grammar content** ([src/lib/grammar.ts](src/lib/grammar.ts)):
 - Articles live in `src/content/grammar/<slug>.md`. The front matter has `title`, `category`, `levels` (CEFR, from `LEVELS`: A1–C2), `aliases`, `tags`, and an optional `wordTags`.
@@ -68,14 +71,14 @@ npm run lint     # oxlint
 - Invalid questions are skipped with a build warning from the content plugin, not rejected.
 - Text answers are compared ignoring case, extra spaces, curly apostrophes, punctuation and contractions (`canon` spells out `n't`, `'re`, `'m`, `'ll`, `'ve`, `'d` as «would», and `'s` after pronouns).
 - `drawDeck` picks questions through `prioritize`: never-answered first, then latest-wrong, then the rest by oldest answer (from `answerHistory` of `exercise_log`), so a topic is covered in full before anything repeats. It then interleaves the question types. Unseen questions are marked «нове» in the quiz.
-- `useLogAnswer` adds each answer to the cached log optimistically instead of refetching the whole log.
-- Answers go to `exercise_log`. The "mistakes" review ([src/lib/exerciseLog.ts](src/lib/exerciseLog.ts) `allMistakes`) picks the questions whose latest answer was wrong.
+- `useLogAnswer` writes each answer to the local store (`answers`); the store change refreshes the log query.
+- Answers go to the `answers` collection, read as `exercise_log` rows (`useExerciseLog`). The "mistakes" review ([src/lib/exerciseLog.ts](src/lib/exerciseLog.ts) `allMistakes`) picks the questions whose latest answer was wrong.
 - Question ids must stay stable, because the log references them.
 - Placement test and learning path ([src/lib/learningPath.ts](src/lib/learningPath.ts)):
   - [src/pages/Placement.tsx](src/pages/Placement.tsx) is at `/grammar/placement`, declared before `grammar/:slug`.
   - It asks blocks of 6 questions per level, A1 → A2 → B1 → B1+ → B2 → C1 → C2, one per topic. A level counts as passed with 5 right. A failed block does not end the test; only a block with no right answers does.
   - The questions come from a hand-picked list per level, [src/content/placement.json](src/content/placement.json), of question ids. Whole banks are not used because they also hold harder and theory questions, and the test has no «Мій варіант теж правильний». A listed question must have a gap, be of that level, and have exactly one right answer.
-  - Answers go to `exercise_log`. The result (passed level, scores, weak topics) is kept in `localStorage` under `lexo.placement`.
+  - Answers go to the grammar log (`answers`). The result (passed level, scores, weak topics) is kept in `localStorage` under `lexo.placement`.
   - [src/components/LearningPath.tsx](src/components/LearningPath.tsx) on the Grammar page builds the route with `buildRoute`: weak topics first, then topics of the study level.
   - The course order is [src/content/route.json](src/content/route.json): the topics of each level in the order they are best learned (`courseStep` in grammar.ts). It orders the route within the same rank and the «За рівнями» list when there is no search query. Add every new article with levels to it; a missing topic goes last.
   - Before the test, the route panel offers a level picked by hand (the test itself is the «Сьогодні» card's button). It is saved as a placement with no scores and `passed` set to the level below.
@@ -117,7 +120,7 @@ npm run lint     # oxlint
 - `buildQueue` builds one round per exercise type, in the order the user picked the types. A multi-exercise "complex" runs the rounds sequentially, not interleaved.
 - `passage` (text with gaps plus a word bank, 5 examples per card, grouped by first tag) is also a group card and reuses `onMatched` grading. `dictation` reads a word's example aloud and compares the typed sentence word by word.
 - `match`, `matchdef` and `cloze` use group cards: several words per card, with `commitFor` deciding when each word's result is recorded.
-- Scheduling is SM-2 ([src/lib/sm2.ts](src/lib/sm2.ts)). Within a complex, a word's grades are combined with `complexGrade`, and `progress` is updated once per word per session. Every answer also goes to `review_log` for stats and streaks.
+- Scheduling is SM-2 ([src/lib/sm2.ts](src/lib/sm2.ts)). Within a complex, a word's grades are combined with `complexGrade`, and `progress` is updated once per word per session. Every answer also goes to the `reviews` collection (read as `review_log` rows, last 90 days) for stats and streaks.
 - [src/components/practice/Session.tsx](src/components/practice/Session.tsx) drives the flow.
 - The Practice page shows the source tiles and «Почати» first; word count, level, tags and exercises are folded under «Налаштування» (`practiceSettingsPref`) with a one-line summary. The daily-goal chips appear only after tapping the goal.
 
@@ -137,7 +140,7 @@ npm run lint     # oxlint
   - Words it cannot find are remembered in `localStorage`, so the bulk lookup does not ask for them again.
   - The word form uses it with a debounce. Transcription, part of speech and recording are saved without asking; the definition and example need a tap.
   - [src/components/PronunciationCard.tsx](src/components/PronunciationCard.tsx) runs the bulk lookup on the Words page.
-  - The data is stored in `words.ipa`, `words.pos` (migration 0004) and `words.audio_url`. Bulk import (`useImportWords`) saves these fields too, when the rows have them. Before migration 0004 is run, saving falls back to the old columns (`isMissingColumn`, error code PGRST204).
+  - The data is stored in the word's `ipa`, `pos` and `audio_url`. Bulk import (`useImportWords`) saves these fields too, when the rows have them.
 - «Слова з тексту» ([src/components/AddFromTextDialog.tsx](src/components/AddFromTextDialog.tsx)) works on pasted text.
   - [src/lib/textWords.ts](src/lib/textWords.ts) splits the text into tokens. It marks words already in the dictionary, matching inflected forms through `baseForms` and multi-word terms (including `sth`/`sb` placeholders) through `findPhrases`.
   - The user taps new words and can grow a selection into a phrase.
@@ -165,22 +168,16 @@ npm run lint     # oxlint
 - Routing uses `HashRouter` because of GitHub Pages. Grammar pages and stats are lazy-loaded through `lazyPage` ([src/lib/lazyPage.ts](src/lib/lazyPage.ts)). After a deploy the service worker removes old chunks, so `lazyPage` reloads the page once when a chunk is missing. Use `lazyPage` instead of plain `React.lazy`.
 - Scroll position is managed by the app, not the browser. `ScrollRestoration` in [src/components/Layout.tsx](src/components/Layout.tsx) opens each new page at the top and restores the position on Back. Do not use `autoFocus` on pages: it scrolls to the input. Call `focus({ preventScroll: true })` instead.
 - The static route `grammar/practice` (mixed quiz) must be declared before `grammar/:slug`.
-- Server state goes through TanStack Query hooks in [src/lib/queries.ts](src/lib/queries.ts).
-- Offline ([src/lib/offline.ts](src/lib/offline.ts)):
-  - The query cache is persisted to IndexedDB (`idb-keyval`, key `lexo.cache`, `lexo.cache.mock` in mock mode) for a week, so words, progress and logs show without a connection. Bump `buster` when the shape of cached rows changes.
-  - Word reviews (`REVIEW_KEY`) and grammar answers (`ANSWER_KEY`) are mutations with defaults registered on the client (`reviewMutationDefaults`, `answerMutationDefaults`). Offline they pause, are persisted, and are sent in order (scope `ANSWER_SCOPE`) when the connection is back, even after a reload. Their variables carry the answer time (`at`), which is written to `reviewed_at` / `answered_at` / `last_reviewed`. Variables come back as JSON, so dates may be strings.
-  - The review mutation updates the cached `progress` and `review_log` optimistically and refetches only after the last queued answer.
-  - Offline, supabase-js cannot refresh an expired token and reports no session; `AuthProvider` then keeps the stored one (`storedSession`). Signing out clears the cache and the queue (`clearOfflineData`); Account warns if answers are still unsent.
-  - `OfflineBanner` in Layout shows the offline state and the queue. In dev, `__lexoOnline(false)` switches the app offline and `__lexoQueryClient` exposes the client. TanStack resumes queued work only on a visible page.
-- Auth works as follows:
-  - `AuthProvider` is in [src/lib/auth.tsx](src/lib/auth.tsx), and `useAuth` and the context are in [src/lib/authContext.ts](src/lib/authContext.ts). They are split to satisfy oxlint's `only-export-components`.
-  - [src/lib/authHash.ts](src/lib/authHash.ts) must be imported before supabase-js initialises. It reads the password-recovery hash before supabase-js clears it.
+- User data goes through TanStack Query hooks in [src/lib/queries.ts](src/lib/queries.ts), [src/lib/exerciseLog.ts](src/lib/exerciseLog.ts) and [src/lib/reviewLog.ts](src/lib/reviewLog.ts). TanStack is only the React cache: `queryFn`s read the local store, mutations write to it, and [src/lib/queryClient.ts](src/lib/queryClient.ts) invalidates the queries of a collection whenever the store reports a change, so hooks do not invalidate by hand. Queries use `networkMode: 'always'` and never go stale by age. `useReviewWord` and `useLogAnswer` return a plain synchronous `mutate`.
+- Offline: everything except the external services works without a connection, because writes are always local. [src/lib/offline.ts](src/lib/offline.ts) only tracks the connection; `OfflineBanner` in Layout says that Wiktionary, MyMemory and LanguageTool wait for the network. In dev, `__lexoOnline(false)` switches the app offline (`null` restores it), `__lexoQueryClient` exposes the client and `__lexoStore` the store.
+- Auth: there is no sign-in yet; everyone is a guest. `AuthProvider` ([src/lib/auth.tsx](src/lib/auth.tsx)) provides `{ user: null }`, and `useAuth` and the context are in [src/lib/authContext.ts](src/lib/authContext.ts) (split for oxlint's `only-export-components`). Google sign-in plugs in here in stage 2. Account shows the per-device settings and whether data can be kept.
+- [src/lib/supabase.ts](src/lib/supabase.ts), [src/lib/authHash.ts](src/lib/authHash.ts), [src/pages/Login.tsx](src/pages/Login.tsx), [src/pages/SetPassword.tsx](src/pages/SetPassword.tsx) and `PasswordForm` are out of the normal flow and must stay out of the main bundle (import them dynamically). They are kept for the stage 3 «import from the old account» screen.
 - Other hooks and utilities:
   - `useFocusMode` hides the nav and header on phones during practice.
   - `useTitle` sets the tab title.
   - British or American English is a per-browser choice (`lib/accent.ts`, Account page). The browser voice, Wiktionary's recording and transcription picks, and the LanguageTool variant all follow it.
   - Speech uses the browser's Web Speech API ([src/lib/speech.ts](src/lib/speech.ts)). The word list registers each word's `audio_url` (`setRecordings`), so `speak(term)` plays the real recording when there is one. Safari cannot play Ogg Vorbis, so it falls back to the synthetic voice.
-- Vendor chunks (react, supabase, data) are split in `vite.config.ts` through `rolldownOptions.output.codeSplitting.groups`.
+- Vendor chunks (react, supabase for the coming import screen, data) are split in `vite.config.ts` through `rolldownOptions.output.codeSplitting.groups`.
 - Small per-device preferences are stored in `localStorage` under keys prefixed `lexo.`.
 - Theme ([src/lib/theme.ts](src/lib/theme.ts), Account → Вигляд): dark (default), light or system. An inline script in `index.html` sets `data-theme` before the first paint. The light theme works by redefining colour variables in [src/index.css](src/index.css): `--color-white` becomes the ink colour, so `text-white/55` stays secondary text in both themes. Use `bg-panel` for opaque sheets, `text-on-accent` on accent buttons and `text-warn` for amber; do not hard-code hex colours in components.
 - Ukrainian plurals go through `plural` / `count` in [src/lib/plural.ts](src/lib/plural.ts), for example `count(n, WORD)` gives «1 слово», «3 слова», «5 слів». Do not hard-code «слів».

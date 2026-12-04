@@ -1,24 +1,18 @@
 import { useQuery } from '@tanstack/react-query'
 import type { ReviewRow } from './stats'
-import { supabase } from './supabase'
+import { all, ready, type ReviewRec } from './store/local'
+import { liveWordIds } from './store/model'
 
-const PAGE = 1000
 export const LOG_DAYS = 90
 
-async function fetchReviewLog(): Promise<ReviewRow[]> {
-  const since = new Date(Date.now() - LOG_DAYS * 86_400_000).toISOString()
-  const rows: ReviewRow[] = []
-  for (let from = 0; ; from += PAGE) {
-    const { data, error } = await supabase
-      .from('review_log')
-      .select('reviewed_at, mode, correct')
-      .gte('reviewed_at', since)
-      .order('reviewed_at', { ascending: false })
-      .range(from, from + PAGE - 1)
-    if (error) throw error
-    rows.push(...(data as ReviewRow[]))
-    if (data.length < PAGE) return rows
-  }
+/** Review rows of the last 90 days whose word still exists (a deleted word takes its answers along), newest first. */
+async function recentReviews(): Promise<ReviewRec[]> {
+  await ready()
+  const since = Date.now() - LOG_DAYS * 86_400_000
+  const words = liveWordIds()
+  return all('reviews')
+    .filter((r) => r.at >= since && words.has(r.wordId))
+    .sort((a, b) => b.at - a.at || b.u - a.u)
 }
 
 export interface Confusion {
@@ -27,19 +21,22 @@ export interface Confusion {
   given: string
 }
 
-/** Wrong options picked in the last 90 days (migration 0005). Before the migration the query fails and there is no data. */
-async function fetchConfusions(): Promise<Confusion[]> {
-  const since = new Date(Date.now() - LOG_DAYS * 86_400_000).toISOString()
-  const { data, error } = await supabase.from('review_log').select('word_id, mode, given').not('given', 'is', null).gte('reviewed_at', since).limit(2000)
-  if (error) throw error
-  return data as Confusion[]
+/** Wrong options picked in the last 90 days. */
+async function readConfusions(): Promise<Confusion[]> {
+  return (await recentReviews())
+    .filter((r) => r.given)
+    .slice(0, 2000)
+    .map((r) => ({ word_id: r.wordId, mode: r.mode, given: r.given! }))
 }
 
 export function useConfusions() {
-  return useQuery({ queryKey: ['review_log', 'confusions'], queryFn: fetchConfusions, retry: false, refetchOnWindowFocus: false })
+  return useQuery({ queryKey: ['review_log', 'confusions'], queryFn: readConfusions })
 }
 
 /** Word reviews of the last 90 days (enough for every chart on the statistics page). */
 export function useReviewLog() {
-  return useQuery({ queryKey: ['review_log'], queryFn: fetchReviewLog, refetchOnWindowFocus: false })
+  return useQuery({
+    queryKey: ['review_log'],
+    queryFn: async (): Promise<ReviewRow[]> => (await recentReviews()).map((r) => ({ reviewed_at: new Date(r.at).toISOString(), mode: r.mode, correct: r.correct })),
+  })
 }

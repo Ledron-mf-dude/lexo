@@ -11,7 +11,6 @@ import SpeakButton from '../components/SpeakButton'
 import { posLabel } from '../lib/wiktionary'
 import { levelOf, NO_LEVEL, useWordLevels, WORD_LEVELS, type LevelFilter } from '../lib/wordLevels'
 import TagPicker from '../components/TagPicker'
-import { useAuth } from '../lib/authContext'
 import { useDeleteWord, useProgress, useSaveWord, useTags, useWords, type WordInput, type WordWithTags } from '../lib/queries'
 import { HARD_ERRORS } from '../lib/session'
 import { useTitle } from '../lib/useTitle'
@@ -56,11 +55,10 @@ const PAGE = 100
 
 export default function Words() {
   useTitle('Слова')
-  const { session } = useAuth()
   const words = useWords()
   const tags = useTags()
   const progress = useProgress()
-  const save = useSaveWord(session!.user.id)
+  const save = useSaveWord()
   const remove = useDeleteWord()
 
   const [query, setQuery] = useState('')
@@ -310,9 +308,9 @@ export default function Words() {
         </button>
       )}
 
-      {importing && <ImportDialog userId={session!.user.id} onClose={() => setImporting(false)} />}
-      {fromText && <AddFromTextDialog userId={session!.user.id} words={words.data ?? []} onClose={() => setFromText(false)} />}
-      {fromImage && <AddFromImageDialog userId={session!.user.id} words={words.data ?? []} onClose={() => setFromImage(false)} />}
+      {importing && <ImportDialog onClose={() => setImporting(false)} />}
+      {fromText && <AddFromTextDialog words={words.data ?? []} onClose={() => setFromText(false)} />}
+      {fromImage && <AddFromImageDialog words={words.data ?? []} onClose={() => setFromImage(false)} />}
 
       {editing && (
         <WordForm
@@ -321,7 +319,6 @@ export default function Words() {
           saving={save.isPending}
           error={save.error ? (save.error as Error).message : null}
           onSubmit={onSubmit}
-          canNote={!words.data?.length || 'note' in words.data[0]}
           onCancel={() => setEditing(null)}
         />
       )}
