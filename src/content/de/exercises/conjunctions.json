@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "conjunctions-1",
+      "type": "choice",
+      "q": "Ich bleibe heute zu Hause, ___ ich bin krank.",
+      "options": [
+        "denn",
+        "aber",
+        "sondern",
+        "oder"
+      ],
+      "answer": 0,
+      "why": "Причина — *denn* («бо»), і після нього звичайний порядок: *denn ich bin krank*. *aber* — «але», *sondern* — лише після заперечення, *oder* — «або».",
+      "hint": "(бо)"
+    },
+    {
+      "id": "conjunctions-2",
+      "type": "choice",
+      "q": "Ich wohne nicht in Köln, ___ in Bonn.",
+      "options": [
+        "sondern",
+        "aber",
+        "denn",
+        "oder"
+      ],
+      "answer": 0,
+      "why": "Після *nicht* виправляємо: «не в Кельні, а в Бонні» — *sondern*. *aber* не виправляє, а протиставляє дві правдиві речі; *denn* — «бо», *oder* — «або»."
+    },
+    {
+      "id": "conjunctions-3",
+      "type": "choice",
+      "q": "Das Zimmer ist klein, ___ hell.",
+      "options": [
+        "aber",
+        "sondern",
+        "denn",
+        "oder"
+      ],
+      "answer": 0,
+      "why": "Обидві частини правдиві, друга протиставляється: «маленька, але світла» — *aber*. *sondern* можливий лише після *nicht* / *kein*, *denn* потребує цілого речення, *oder* — вибір."
+    },
+    {
+      "id": "conjunctions-4",
+      "type": "choice",
+      "q": "Trinkst du Tee ___ Kaffee?",
+      "options": [
+        "oder",
+        "aber",
+        "sondern",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Вибір між двома — *oder* («чи», «або»). *aber* — «але», *sondern* — після заперечення, *denn* — «бо».",
+      "hint": "Ти п'єш чай чи каву?"
+    },
+    {
+      "id": "conjunctions-5",
+      "type": "choice",
+      "q": "Ich habe Hunger, aber ___ kein Geld.",
+      "options": [
+        "ich habe",
+        "habe ich",
+        "ich",
+        "haben ich"
+      ],
+      "answer": 0,
+      "why": "*aber* стоїть на нульовій позиції й не змінює порядку: підмет *ich*, потім дієслово *habe*. *habe ich* — так було б, якби *aber* займало перше місце; *haben* — не форма для *ich*."
+    },
+    {
+      "id": "conjunctions-6",
+      "type": "choice",
+      "q": "Wir gehen ins Kino, und dann ___ Pizza.",
+      "options": [
+        "essen wir",
+        "wir essen",
+        "essen"
+      ],
+      "answer": 0,
+      "why": "*und* — на нульовій позиції, *dann* займає перше місце, тож дієслово друге, а підмет після нього: *dann essen wir*. *wir essen* після *dann* — дієслово третє; без *wir* немає підмета."
+    },
+    {
+      "id": "conjunctions-7",
+      "type": "choice",
+      "q": "Er lernt Deutsch, ___ er möchte in Wien studieren.",
+      "options": [
+        "denn",
+        "sondern",
+        "oder",
+        "aber"
+      ],
+      "answer": 0,
+      "why": "Причина — *denn*, порядок після нього звичайний: *er möchte*. *sondern* потребує заперечення, *oder* — вибір, *aber* — протиставлення.",
+      "hint": "(бо)"
+    },
+    {
+      "id": "conjunctions-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich komme nicht, denn ich habe keine Zeit.",
+        "Ich komme nicht, denn habe ich keine Zeit.",
+        "Ich komme nicht, denn ich keine Zeit habe.",
+        "Denn ich habe keine Zeit, ich komme nicht."
+      ],
+      "answer": 0,
+      "why": "Після *denn* — звичайний порядок: підмет, дієслово (*ich habe*). Дієслово не переходить ні на перше місце, ні в кінець (так буває після *weil*). Речення з *denn* стоїть після головного.",
+      "hint": "Я не прийду, бо в мене немає часу."
+    },
+    {
+      "id": "conjunctions-9",
+      "type": "choice",
+      "q": "Das ist kein Hund, ___ eine Katze.",
+      "options": [
+        "sondern",
+        "aber",
+        "oder",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Після *kein* виправляємо: «не собака, а кішка» — *sondern*. *aber* після заперечення не виправляє, *oder* — «або», *denn* — «бо»."
+    },
+    {
+      "id": "conjunctions-10",
+      "type": "choice",
+      "q": "Die Wohnung ist schön, ___ sie ist teuer.",
+      "options": [
+        "aber",
+        "sondern",
+        "oder"
+      ],
+      "answer": 0,
+      "why": "«Гарна, але дорога» — дві правдиві речі, друга протиставляється: *aber*. *sondern* — лише після *nicht* / *kein*, *oder* — вибір.",
+      "hint": "(але)"
+    },
+    {
+      "id": "conjunctions-11",
+      "type": "choice",
+      "q": "Оберіть речення з правильною комою.",
+      "options": [
+        "Ich bin müde, aber ich arbeite noch.",
+        "Ich bin müde aber, ich arbeite noch.",
+        "Ich bin müde aber ich arbeite noch."
+      ],
+      "answer": 0,
+      "why": "Перед *aber*, *denn* і *sondern* кома стоїть завжди, і саме **перед** сполучником, а не після нього."
+    },
+    {
+      "id": "conjunctions-12",
+      "type": "choice",
+      "q": "Ich trinke Tee, ___ mein Mann trinkt Kaffee.",
+      "options": [
+        "und",
+        "sondern",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Просто порівнюємо двох людей — *und* (тут українське «а»). Можна й *aber*. *sondern* — лише після заперечення, *denn* — причина, а її тут немає."
+    },
+    {
+      "id": "conjunctions-13",
+      "type": "fill",
+      "q": "Ich gehe zu Fuß, ___ das Wetter ist schön.",
+      "answer": [
+        "denn"
+      ],
+      "why": "Причина з прямим порядком після сполучника — *denn*: *denn das Wetter ist schön*.",
+      "hint": "(бо)"
+    },
+    {
+      "id": "conjunctions-14",
+      "type": "fill",
+      "q": "Er kommt nicht heute, ___ morgen.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "Після *nicht* виправляємо: «не сьогодні, а завтра» — *sondern*.",
+      "hint": "(а — виправлення)"
+    },
+    {
+      "id": "conjunctions-15",
+      "type": "fill",
+      "q": "Das Auto ist alt, ___ es fährt gut.",
+      "answer": [
+        "aber"
+      ],
+      "why": "Протиставлення двох правдивих речей — *aber*, після нього звичайний порядок: *es fährt*.",
+      "hint": "(але)"
+    },
+    {
+      "id": "conjunctions-16",
+      "type": "fill",
+      "q": "Möchtest du Wasser ___ Saft?",
+      "answer": [
+        "oder"
+      ],
+      "why": "Вибір між двома — *oder*.",
+      "hint": "(чи)"
+    },
+    {
+      "id": "conjunctions-17",
+      "type": "fill",
+      "q": "Ich koche, ___ Anna liest.",
+      "answer": [
+        "und"
+      ],
+      "why": "Просто з'єднуємо два речення — *und*; порядок слів після нього не змінюється.",
+      "hint": "(і)"
+    },
+    {
+      "id": "conjunctions-18",
+      "type": "fill",
+      "q": "Ich bin müde, denn ich ___ (arbeiten) viel.",
+      "answer": [
+        "arbeite"
+      ],
+      "why": "Після *denn* — звичайне речення: *ich arbeite*. Основа на *-t* у формі *ich* має просто *-e*."
+    },
+    {
+      "id": "conjunctions-19",
+      "type": "fill",
+      "q": "Wir wohnen nicht in München, ___ in Hamburg.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "Після *nicht* виправляємо місце: «не в Мюнхені, а в Гамбурзі» — *sondern*."
+    },
+    {
+      "id": "conjunctions-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bleibe",
+        "zu",
+        "Hause",
+        "denn",
+        "ich",
+        "bin",
+        "krank"
+      ],
+      "answer": [
+        "Ich bleibe zu Hause, denn ich bin krank"
+      ],
+      "why": "Спочатку головне речення, потім *denn* і звичайний порядок: *ich bin krank*. Перед *denn* — кома.",
+      "hint": "Я лишаюся вдома, бо я хворий."
+    },
+    {
+      "id": "conjunctions-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "kein",
+        "Tee",
+        "sondern",
+        "Kaffee"
+      ],
+      "answer": [
+        "Das ist kein Tee, sondern Kaffee"
+      ],
+      "why": "Після *kein* виправлення вводить *sondern*; повторювати *das ist* не треба.",
+      "hint": "Це не чай, а кава."
+    },
+    {
+      "id": "conjunctions-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "Zeit",
+        "aber",
+        "kein",
+        "Geld"
+      ],
+      "answer": [
+        "Ich habe Zeit, aber kein Geld"
+      ],
+      "why": "Дві правдиві речі, друга протиставляється, — *aber*. Підмет і дієслово після *aber* можна не повторювати.",
+      "hint": "У мене є час, але немає грошей."
+    },
+    {
+      "id": "conjunctions-23",
+      "type": "order",
+      "words": [
+        "Kommst",
+        "du",
+        "heute",
+        "oder",
+        "morgen"
+      ],
+      "answer": [
+        "Kommst du heute oder morgen"
+      ],
+      "why": "Питання без питального слова: дієслово на початку. Вибір між двома днями — *oder*.",
+      "hint": "Ти прийдеш сьогодні чи завтра?"
+    },
+    {
+      "id": "conjunctions-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "lerne",
+        "Deutsch",
+        "denn",
+        "ich",
+        "arbeite",
+        "in",
+        "Berlin"
+      ],
+      "answer": [
+        "Ich lerne Deutsch, denn ich arbeite in Berlin"
+      ],
+      "why": "Після *denn* — звичайний порядок: *ich arbeite in Berlin*. Підмет у другій частині повторюємо, бо це ціле речення.",
+      "hint": "Я вчу німецьку, бо працюю в Берліні."
+    }
+  ]
+}

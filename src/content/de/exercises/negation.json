@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "negation-1",
+      "type": "choice",
+      "q": "Ich habe ___ Auto.",
+      "options": [
+        "kein",
+        "keinen",
+        "nicht",
+        "keine"
+      ],
+      "answer": 0,
+      "why": "Іменник, який мав би *ein*, заперечуємо *kein*; *das Auto* — середній рід, в Akkusativ без закінчення: *kein Auto*. *keinen* — для чоловічого роду, *keine* — для жіночого, а *nicht Auto* — ні."
+    },
+    {
+      "id": "negation-2",
+      "type": "choice",
+      "q": "Wir haben heute ___ Zeit.",
+      "options": [
+        "keine",
+        "kein",
+        "keinen",
+        "nicht"
+      ],
+      "answer": 0,
+      "why": "«Немає часу» — *kein*; *die Zeit* — жіночий рід: *keine Zeit*. *kein* — для чоловічого й середнього, *keinen* — чоловічий рід в Akkusativ. *nicht Zeit* — ні: іменник без артикля заперечуємо *kein*."
+    },
+    {
+      "id": "negation-3",
+      "type": "choice",
+      "q": "Er hat ___ Bruder.",
+      "options": [
+        "keinen",
+        "kein",
+        "nicht",
+        "keine"
+      ],
+      "answer": 0,
+      "why": "*der Bruder* — чоловічий рід, після *haben* — Akkusativ: *keinen Bruder*. *kein* — Nominativ, *keine* — жіночий рід, *nicht* перед іменником з нульовим артиклем не ставлять."
+    },
+    {
+      "id": "negation-4",
+      "type": "choice",
+      "q": "Das ist ___ mein Handy.",
+      "options": [
+        "nicht",
+        "kein",
+        "keine",
+        "nie"
+      ],
+      "answer": 0,
+      "why": "Іменник з присвійним словом *mein* заперечуємо *nicht*: *Das ist nicht mein Handy.* *kein* стоїть замість *ein*, а не разом з *mein*; *nie* — «ніколи»."
+    },
+    {
+      "id": "negation-5",
+      "type": "choice",
+      "q": "Der Kaffee ist ___ heiß.",
+      "options": [
+        "nicht",
+        "kein",
+        "keinen",
+        "nichts"
+      ],
+      "answer": 0,
+      "why": "Прикметник заперечуємо *nicht*, і воно стоїть перед ним: *nicht heiß*. *kein / keinen* — лише з іменниками, *nichts* — «нічого»."
+    },
+    {
+      "id": "negation-6",
+      "type": "choice",
+      "q": "Ich sehe ___. Es ist zu dunkel.",
+      "options": [
+        "nichts",
+        "nicht nichts",
+        "keine",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "«Нічого не бачу» — одне заперечення: *Ich sehe nichts.* Подвійного, як в українській, немає, тому *nicht nichts* — ні. *kein / keine* без іменника тут не вживаються."
+    },
+    {
+      "id": "negation-7",
+      "type": "choice",
+      "q": "Wo ist Tom? — Ich weiß es ___.",
+      "options": [
+        "nicht",
+        "kein",
+        "nichts",
+        "keine"
+      ],
+      "answer": 0,
+      "why": "Заперечуємо дієслово, тож *nicht* у кінці: *Ich weiß es nicht.* *kein* і *keine* — лише з іменниками; *nichts* — «нічого» і з *es* не поєднується."
+    },
+    {
+      "id": "negation-8",
+      "type": "choice",
+      "q": "Ich komme nicht aus Wien, ___ aus Berlin.",
+      "options": [
+        "sondern",
+        "aber",
+        "oder",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Після заперечення виправляємо: «не з Відня, а з Берліна» — *sondern*. *aber* (але) не виправляє, а протиставляє; *oder* — «або», *denn* — «бо»."
+    },
+    {
+      "id": "negation-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Am Sonntag stehe ich nicht früh auf.",
+        "Am Sonntag stehe ich früh auf nicht.",
+        "Am Sonntag nicht stehe ich früh auf."
+      ],
+      "answer": 0,
+      "why": "Префікс *auf* — у самому кінці, а *nicht* стоїть перед *früh* (прислівник). Після *auf* нічого не ставлять, а *nicht* перед дієсловом ламає порядок: дієслово має бути другим.",
+      "hint": "У неділю я не встаю рано."
+    },
+    {
+      "id": "negation-10",
+      "type": "choice",
+      "q": "Ist jemand zu Hause? — Nein, ___ ist zu Hause.",
+      "options": [
+        "niemand",
+        "nicht",
+        "nichts",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "«Ніхто» — *niemand*, і він сам є підметом. *nicht* не може бути підметом, *nichts* — «ніщо» (про речі), *kein* без іменника тут не вживається."
+    },
+    {
+      "id": "negation-11",
+      "type": "choice",
+      "q": "Trinkst du Kaffee? — Nein, ich trinke ___ Kaffee.",
+      "options": [
+        "nie",
+        "nicht nie",
+        "nicht kein",
+        "kein nicht"
+      ],
+      "answer": 0,
+      "why": "*nie* (ніколи) — уже заперечення, *nicht* поруч не потрібен: *Ich trinke nie Kaffee.* Решта варіантів мають подвійне заперечення, якого в німецькій немає."
+    },
+    {
+      "id": "negation-12",
+      "type": "choice",
+      "q": "Er ist ___ Lehrer.",
+      "options": [
+        "kein",
+        "keinen",
+        "keine",
+        "nichts"
+      ],
+      "answer": 0,
+      "why": "Професія після *sein* іде без артикля, тому заперечуємо *kein*; після *sein* — Nominativ, *der Lehrer* — чоловічий рід: *kein Lehrer*. *keinen* — Akkusativ, *keine* — жіночий рід, *nichts* — «нічого»."
+    },
+    {
+      "id": "negation-13",
+      "type": "fill",
+      "q": "Ich habe ___ Hunger.",
+      "answer": [
+        "keinen"
+      ],
+      "why": "*der Hunger* — чоловічий рід, після *haben* — Akkusativ: *keinen Hunger*. В українській «не голодний», а в німецькій «не маю голоду».",
+      "hint": "(kein; der Hunger)"
+    },
+    {
+      "id": "negation-14",
+      "type": "fill",
+      "q": "Wir haben ___ Kinder.",
+      "answer": [
+        "keine"
+      ],
+      "why": "*Kinder* — множина, а в множині *kein* має *-e*: *keine Kinder*.",
+      "hint": "(kein)"
+    },
+    {
+      "id": "negation-15",
+      "type": "fill",
+      "q": "Ich verstehe das ___.",
+      "answer": [
+        "nicht"
+      ],
+      "why": "Заперечуємо дієслово — *nicht* у кінці речення: *Ich verstehe das nicht.*",
+      "hint": "(не)"
+    },
+    {
+      "id": "negation-16",
+      "type": "fill",
+      "q": "Das Zimmer ist ___ teuer.",
+      "answer": [
+        "nicht"
+      ],
+      "why": "Прикметник заперечуємо *nicht*, і воно стоїть перед ним: *nicht teuer*.",
+      "hint": "(не)"
+    },
+    {
+      "id": "negation-17",
+      "type": "fill",
+      "q": "Er isst ___ Fleisch.",
+      "answer": [
+        "nie"
+      ],
+      "why": "«Ніколи» — *nie*, без *nicht*: *Er isst nie Fleisch.* — Він ніколи не їсть м'яса.",
+      "hint": "(ніколи)"
+    },
+    {
+      "id": "negation-18",
+      "type": "fill",
+      "q": "Ich brauche ___ Wasser, danke.",
+      "answer": [
+        "kein"
+      ],
+      "why": "*das Wasser* — середній рід, і в Akkusativ *kein* лишається без закінчення: *kein Wasser*.",
+      "hint": "(kein; das Wasser)"
+    },
+    {
+      "id": "negation-19",
+      "type": "fill",
+      "q": "Ich kann heute ___ kommen.",
+      "answer": [
+        "nicht"
+      ],
+      "why": "Друге дієслово *kommen* стоїть у кінці, а *nicht* — перед ним: *Ich kann heute nicht kommen.*",
+      "hint": "(не)"
+    },
+    {
+      "id": "negation-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "arbeite",
+        "heute",
+        "nicht"
+      ],
+      "answer": [
+        "Ich arbeite heute nicht",
+        "Heute arbeite ich nicht"
+      ],
+      "why": "Заперечуємо все речення — *nicht* у кінці. Дієслово друге, тож на першому місці може стояти й *heute*.",
+      "hint": "Сьогодні я не працюю."
+    },
+    {
+      "id": "negation-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "nicht",
+        "mein",
+        "Hund"
+      ],
+      "answer": [
+        "Das ist nicht mein Hund"
+      ],
+      "why": "Іменник з *mein* заперечуємо *nicht*, і воно стоїть перед *mein Hund*.",
+      "hint": "Це не мій собака."
+    },
+    {
+      "id": "negation-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "kein",
+        "Auto"
+      ],
+      "answer": [
+        "Wir haben kein Auto"
+      ],
+      "why": "«Немає» з іменником — *kein*; *das Auto* — середній рід, тому *kein* без закінчення.",
+      "hint": "У нас немає машини."
+    },
+    {
+      "id": "negation-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "wohne",
+        "nicht",
+        "in",
+        "Berlin"
+      ],
+      "answer": [
+        "Ich wohne nicht in Berlin",
+        "In Berlin wohne ich nicht"
+      ],
+      "why": "Перед прийменником місця *nicht* стоїть перед ним: *nicht in Berlin*. Якщо *In Berlin* винести на початок, *nicht* лишається в кінці.",
+      "hint": "Я не живу в Берліні."
+    },
+    {
+      "id": "negation-24",
+      "type": "order",
+      "words": [
+        "Er",
+        "steht",
+        "nicht",
+        "früh",
+        "auf"
+      ],
+      "answer": [
+        "Er steht nicht früh auf"
+      ],
+      "why": "Префікс *auf* — у самому кінці, а *nicht* — перед прислівником *früh*.",
+      "hint": "Він не встає рано."
+    }
+  ]
+}

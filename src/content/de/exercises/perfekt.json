@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "perfekt-1",
+      "type": "choice",
+      "q": "Ich ___ gestern einen Film gesehen.",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "war"
+      ],
+      "answer": 0,
+      "why": "*sehen* має додаток в Akkusativ (*einen Film*) і не означає руху — Perfekt з *haben*: *Ich habe … gesehen.* *bin* — для руху чи зміни стану, *hat* — для *er / sie*, *war gesehen* — не Perfekt."
+    },
+    {
+      "id": "perfekt-2",
+      "type": "choice",
+      "q": "Wir ___ nach München gefahren.",
+      "options": [
+        "sind",
+        "haben",
+        "ist",
+        "seid"
+      ],
+      "answer": 0,
+      "why": "*fahren* — рух з місця на місце, тому *sein*; для *wir* — *sind*: *Wir sind nach München gefahren.* *haben* тут не годиться, *ist* — для *er / sie*, *seid* — для *ihr*."
+    },
+    {
+      "id": "perfekt-3",
+      "type": "choice",
+      "q": "Was ___ passiert?",
+      "options": [
+        "ist",
+        "hat",
+        "bist",
+        "haben"
+      ],
+      "answer": 0,
+      "why": "*passieren* завжди утворює Perfekt із *sein*: *Was ist passiert?* *hat* — поширена помилка, *bist* — для *du*, *haben* — множина.",
+      "hint": "Що сталося?"
+    },
+    {
+      "id": "perfekt-4",
+      "type": "choice",
+      "q": "Er ist heute um sieben Uhr ___.",
+      "options": [
+        "aufgestanden",
+        "aufgesteht",
+        "gestanden auf",
+        "aufstehen"
+      ],
+      "answer": 0,
+      "why": "Partizip II від *aufstehen* — *aufgestanden*: *ge-* стоїть між префіксом і основою, і Partizip II не розривається. *aufgesteht* — неправильна форма, *aufstehen* — інфінітив."
+    },
+    {
+      "id": "perfekt-5",
+      "type": "choice",
+      "q": "Hast du schon ___?",
+      "options": [
+        "gegessen",
+        "gegesst",
+        "essen",
+        "geessen"
+      ],
+      "answer": 0,
+      "why": "Partizip II від *essen* — *gegessen* (з додатковим *-ge-* всередині). *gegesst* і *geessen* таких форм немає, *essen* — інфінітив, а в Perfekt у кінці стоїть Partizip II.",
+      "hint": "Ти вже поїв?"
+    },
+    {
+      "id": "perfekt-6",
+      "type": "choice",
+      "q": "Ich ___ am Sonntag zu Hause geblieben.",
+      "options": [
+        "bin",
+        "habe",
+        "hat",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "*bleiben* утворює Perfekt із *sein*, хоч руху немає; для *ich* — *bin*: *Ich bin zu Hause geblieben.* *habe* — помилка, *hat* та *ist* — для *er / sie*."
+    },
+    {
+      "id": "perfekt-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Gestern habe ich Tennis gespielt.",
+        "Gestern ich habe Tennis gespielt.",
+        "Gestern habe ich gespielt Tennis.",
+        "Gestern habe gespielt ich Tennis."
+      ],
+      "answer": 0,
+      "why": "*habe* — на другому місці (після *Gestern*), підмет — одразу після нього, а Partizip II *gespielt* — у самому кінці. В інших реченнях або *habe* не друге, або Partizip II не в кінці.",
+      "hint": "Учора я грав у теніс."
+    },
+    {
+      "id": "perfekt-8",
+      "type": "choice",
+      "q": "Lea ___ gestern lange geschlafen.",
+      "options": [
+        "hat",
+        "ist",
+        "sind",
+        "habt"
+      ],
+      "answer": 0,
+      "why": "*schlafen* — ні руху, ні зміни стану, тому *haben*; *Lea* = *sie* (вона): *hat*. *ist* — для руху (*Sie ist eingeschlafen* — заснула), *sind* — множина, *habt* — для *ihr*."
+    },
+    {
+      "id": "perfekt-9",
+      "type": "choice",
+      "q": "___ ihr gestern ins Kino gegangen?",
+      "options": [
+        "Seid",
+        "Habt",
+        "Sind",
+        "Hat"
+      ],
+      "answer": 0,
+      "why": "*gehen* — рух, тому *sein*; для *ihr* — *seid*. У питанні без питального слова воно стоїть на початку. *Habt* — *haben*, *Sind* — для *wir* / *sie*, *Hat* — для *er*."
+    },
+    {
+      "id": "perfekt-10",
+      "type": "choice",
+      "q": "Wann ___ du nach Hause gekommen?",
+      "options": [
+        "bist",
+        "hast",
+        "ist",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "*kommen* — рух, тому *sein*; для *du* — *bist*. *hast* — *haben*, *ist* — для *er*, *bin* — для *ich*."
+    },
+    {
+      "id": "perfekt-11",
+      "type": "choice",
+      "q": "Ich habe gestern Deutsch ___.",
+      "options": [
+        "gelernt",
+        "lernt",
+        "gelernen",
+        "lernen"
+      ],
+      "answer": 0,
+      "why": "У кінці речення з *habe* стоїть Partizip II: *lernen → gelernt*. *lernt* — теперішній час, *gelernen* — такої форми немає, *lernen* — інфінітив."
+    },
+    {
+      "id": "perfekt-12",
+      "type": "choice",
+      "q": "Оберіть найуживаніше речення.",
+      "options": [
+        "Ich war krank.",
+        "Ich habe krank gewesen.",
+        "Ich hatte krank.",
+        "Ich bin krank war."
+      ],
+      "answer": 0,
+      "why": "Про *sein* у минулому кажуть одним словом: *Ich war krank.* Форма *Ich bin krank gewesen* теж правильна, але рідша; *habe … gewesen* — помилка, бо *sein* утворює Perfekt із *sein*. *hatte krank* і *bin krank war* неправильні.",
+      "hint": "Я був хворий."
+    },
+    {
+      "id": "perfekt-13",
+      "type": "fill",
+      "q": "Wir ___ gestern Fußball gespielt.",
+      "answer": [
+        "haben"
+      ],
+      "why": "*spielen* — не рух і не зміна стану, тому *haben*; для *wir* — *haben*.",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-14",
+      "type": "fill",
+      "q": "Ich ___ nach Hause gelaufen.",
+      "answer": [
+        "bin"
+      ],
+      "why": "*laufen* — рух з місця на місце, тому *sein*; для *ich* — *bin*.",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-15",
+      "type": "fill",
+      "q": "Er ___ eine Pizza gekauft.",
+      "answer": [
+        "hat"
+      ],
+      "why": "*kaufen* має додаток в Akkusativ (*eine Pizza*), тому *haben*; для *er* — *hat*.",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-16",
+      "type": "fill",
+      "q": "Sie ___ gestern nach Wien geflogen.",
+      "answer": [
+        "ist"
+      ],
+      "why": "*fliegen* — рух з місця на місце, тому *sein*; для *sie* (вона) — *ist*.",
+      "hint": "(вона; haben чи sein?)"
+    },
+    {
+      "id": "perfekt-17",
+      "type": "fill",
+      "q": "Du ___ mir nicht geschrieben!",
+      "answer": [
+        "hast"
+      ],
+      "why": "*schreiben* — не рух, тому *haben*; для *du* — *hast*.",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-18",
+      "type": "fill",
+      "q": "Ich habe die Hausaufgaben schon ___ (machen).",
+      "answer": [
+        "gemacht"
+      ],
+      "why": "Partizip II від *machen*: *ge- + mach + -t* = *gemacht*. Він стоїть у кінці речення."
+    },
+    {
+      "id": "perfekt-19",
+      "type": "fill",
+      "q": "Seid ihr mit dem Bus ___ (kommen)?",
+      "answer": [
+        "gekommen"
+      ],
+      "why": "Partizip II від *kommen* — *gekommen* (на *-en*). *Seid* — бо *kommen* — рух, Perfekt із *sein*."
+    },
+    {
+      "id": "perfekt-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "gestern",
+        "Pizza",
+        "gegessen"
+      ],
+      "answer": [
+        "Ich habe gestern Pizza gegessen",
+        "Gestern habe ich Pizza gegessen",
+        "Pizza habe ich gestern gegessen"
+      ],
+      "why": "*habe* — на другому місці, *gegessen* — у самому кінці. На першому місці — підмет, час або додаток.",
+      "hint": "Учора я їв піцу."
+    },
+    {
+      "id": "perfekt-21",
+      "type": "order",
+      "words": [
+        "Wir",
+        "sind",
+        "nach",
+        "Berlin",
+        "gefahren"
+      ],
+      "answer": [
+        "Wir sind nach Berlin gefahren",
+        "Nach Berlin sind wir gefahren"
+      ],
+      "why": "*fahren* — рух, тому *sind*. Воно на другому місці, *gefahren* — у кінці.",
+      "hint": "Ми поїхали до Берліна."
+    },
+    {
+      "id": "perfekt-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "hast",
+        "du",
+        "am",
+        "Wochenende",
+        "gemacht"
+      ],
+      "answer": [
+        "Was hast du am Wochenende gemacht"
+      ],
+      "why": "Питальне слово, далі *hast*, підмет *du*, а Partizip II *gemacht* — у самому кінці.",
+      "hint": "Що ти робив на вихідних?"
+    },
+    {
+      "id": "perfekt-23",
+      "type": "order",
+      "words": [
+        "Bist",
+        "du",
+        "heute",
+        "früh",
+        "aufgestanden"
+      ],
+      "answer": [
+        "Bist du heute früh aufgestanden"
+      ],
+      "why": "Питання без питального слова: *bist* на початку. *aufstehen* — зміна стану, тому *sein*; *aufgestanden* — у кінці.",
+      "hint": "Ти сьогодні рано встав?"
+    },
+    {
+      "id": "perfekt-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "das",
+        "nicht",
+        "gesehen"
+      ],
+      "answer": [
+        "Ich habe das nicht gesehen",
+        "Das habe ich nicht gesehen"
+      ],
+      "why": "*nicht* стоїть перед Partizip II, а *gesehen* — у кінці. На першому місці може стояти й додаток *das*.",
+      "hint": "Я цього не бачив."
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "numbers-1",
+      "type": "choice",
+      "q": "21 = ?",
+      "options": [
+        "einundzwanzig",
+        "zwanzigeins",
+        "einsundzwanzig",
+        "zwanzigundeins"
+      ],
+      "answer": 0,
+      "why": "Від 21 до 99 спочатку одиниця, потім *und* і десяток, одним словом: *einundzwanzig*. Усередині числа — *ein-*, а не *eins*. *zwanzigeins* і *zwanzigundeins* — український порядок, у німецькій так не кажуть."
+    },
+    {
+      "id": "numbers-2",
+      "type": "choice",
+      "q": "16 = ?",
+      "options": [
+        "sechzehn",
+        "sechszehn",
+        "sechzig",
+        "sechsehn"
+      ],
+      "answer": 0,
+      "why": "У *sechzehn* зникає *s* із *sechs*. *sechszehn* — поширена помилка, *sechzig* — це 60."
+    },
+    {
+      "id": "numbers-3",
+      "type": "choice",
+      "q": "30 = ?",
+      "options": [
+        "dreißig",
+        "dreizig",
+        "dreizehn",
+        "dreisig"
+      ],
+      "answer": 0,
+      "why": "Десятки закінчуються на *-zig*, але 30 — виняток: *dreißig* з *ß*. *dreizehn* — це 13."
+    },
+    {
+      "id": "numbers-4",
+      "type": "choice",
+      "q": "3,50 € — Das kostet ___.",
+      "options": [
+        "drei Euro fünfzig",
+        "drei fünfzig Euro",
+        "fünfzig Euro drei",
+        "drei Euros fünfzig"
+      ],
+      "answer": 0,
+      "why": "Ціна: спочатку евро, потім центи, і слово *Cent* не кажуть: *drei Euro fünfzig*. *Euro* у ціні не має множини, тому не *Euros*; *Euro* не ставлять у кінець після центів."
+    },
+    {
+      "id": "numbers-5",
+      "type": "choice",
+      "q": "Ich bin ___ geboren. (1990)",
+      "options": [
+        "neunzehnhundertneunzig",
+        "eintausendneunhundertneunzig",
+        "neunzehnhundertneun",
+        "neunzigneunzehn"
+      ],
+      "answer": 0,
+      "why": "Роки до 2000 читають сотнями: 19 сотень + 90 — *neunzehnhundertneunzig*. *eintausendneunhundertneunzig* — це кількість (1990 штук), а не рік; *neunzehnhundertneun* — 1909."
+    },
+    {
+      "id": "numbers-6",
+      "type": "choice",
+      "q": "2025 = ?",
+      "options": [
+        "zweitausendfünfundzwanzig",
+        "zweitausendzwanzigfünf",
+        "zweihundertfünfundzwanzig",
+        "zweitausendfünfzwanzig"
+      ],
+      "answer": 0,
+      "why": "Від 2000 рік читаємо як звичайне число: *zweitausend* + *fünfundzwanzig* (одиниця, *und*, десяток). *zweihundert…* — це 225."
+    },
+    {
+      "id": "numbers-7",
+      "type": "choice",
+      "q": "Ich habe ___ Schwester.",
+      "options": [
+        "eine",
+        "eins",
+        "ein"
+      ],
+      "answer": 0,
+      "why": "Перед іменником «одна» — це артикль *ein / eine*; *die Schwester* — жіночий рід: *eine Schwester*. *eins* кажуть, коли рахують без іменника."
+    },
+    {
+      "id": "numbers-8",
+      "type": "choice",
+      "q": "101 = ?",
+      "options": [
+        "hunderteins",
+        "hundertein",
+        "einshundert",
+        "hundertzehn"
+      ],
+      "answer": 0,
+      "why": "У кінці числа одиниця — *eins*: *hunderteins* (можна й *einhunderteins*). *hundertein* — без *s*, *einshundert* — неправильний порядок, *hundertzehn* — 110."
+    },
+    {
+      "id": "numbers-9",
+      "type": "choice",
+      "q": "Das Kind ist acht ___ alt.",
+      "options": [
+        "Jahre",
+        "Jahren",
+        "Jahr",
+        "Jahres"
+      ],
+      "answer": 0,
+      "why": "Після числа більше одиниці — множина: *das Jahr → die Jahre*: *acht Jahre alt*. *Jahr* — однина (*ein Jahr*), *Jahren* — Dativ множини, *Jahres* — Genitiv."
+    },
+    {
+      "id": "numbers-10",
+      "type": "choice",
+      "q": "0,99 € — Das kostet ___.",
+      "options": [
+        "neunundneunzig Cent",
+        "neunzigneun Cent",
+        "neunundneunzig Euro",
+        "neunzehn Cent"
+      ],
+      "answer": 0,
+      "why": "Ціна менша за евро — лише центи: *neunundneunzig Cent*. *neunzigneun* — неправильний порядок, *neunundneunzig Euro* — це 99 €, *neunzehn* — 19."
+    },
+    {
+      "id": "numbers-11",
+      "type": "choice",
+      "q": "1 000 000 = ?",
+      "options": [
+        "eine Million",
+        "ein Million",
+        "einen Million",
+        "eins Million"
+      ],
+      "answer": 0,
+      "why": "*die Million* — іменник жіночого роду, тому *eine Million*. *ein* — для чоловічого й середнього роду, *einen* — чоловічий рід в Akkusativ, *eins* перед іменником не ставлять."
+    },
+    {
+      "id": "numbers-12",
+      "type": "choice",
+      "q": "17 = ?",
+      "options": [
+        "siebzehn",
+        "siebenzehn",
+        "siebzig",
+        "siebenzig"
+      ],
+      "answer": 0,
+      "why": "У *siebzehn* і *siebzig* зникає *-en* із *sieben*. *siebzig* — це 70, а *siebenzehn* і *siebenzig* неправильні."
+    },
+    {
+      "id": "numbers-13",
+      "type": "choice",
+      "q": "Wie viel ist zehn plus zehn? — ___.",
+      "options": [
+        "Zwanzig",
+        "Zehnzig",
+        "Zweizig",
+        "Zwölf"
+      ],
+      "answer": 0,
+      "why": "20 — *zwanzig*, окреме слово, яке треба запам'ятати. *Zwölf* — це 12, а *Zehnzig* і *Zweizig* не існують."
+    },
+    {
+      "id": "numbers-14",
+      "type": "fill",
+      "q": "Ich bin ___ Jahre alt.",
+      "answer": [
+        "zwölf"
+      ],
+      "why": "12 — *zwölf*, як і 11 (*elf*), — окреме слово без *-zehn*.",
+      "hint": "(12, словом)"
+    },
+    {
+      "id": "numbers-15",
+      "type": "fill",
+      "q": "Das kostet ___ Euro.",
+      "answer": [
+        "fünfundvierzig"
+      ],
+      "why": "Одиниця + *und* + десяток, одним словом: *fünf + und + vierzig* = *fünfundvierzig*.",
+      "hint": "(45, словом)"
+    },
+    {
+      "id": "numbers-16",
+      "type": "fill",
+      "q": "Meine Oma ist ___ Jahre alt.",
+      "answer": [
+        "achtundsiebzig"
+      ],
+      "why": "*acht + und + siebzig*; у *siebzig* немає *-en* із *sieben*.",
+      "hint": "(78, словом)"
+    },
+    {
+      "id": "numbers-17",
+      "type": "fill",
+      "q": "Im Kurs sind ___ Studenten.",
+      "answer": [
+        "dreizehn"
+      ],
+      "why": "Від 13 до 19: одиниця + *zehn*: *dreizehn*.",
+      "hint": "(13, словом)"
+    },
+    {
+      "id": "numbers-18",
+      "type": "fill",
+      "q": "Die Wohnung kostet ___ Euro im Monat.",
+      "answer": [
+        "achthundert"
+      ],
+      "why": "Сотні: число + *hundert*, разом: *achthundert*.",
+      "hint": "(800, словом)"
+    },
+    {
+      "id": "numbers-19",
+      "type": "fill",
+      "q": "Wir wohnen in Zimmer ___.",
+      "answer": [
+        "eins"
+      ],
+      "why": "Без іменника після числа (номер кімнати, рахунок) кажемо *eins*: *Zimmer eins*. *ein / eine* — лише перед іменником.",
+      "hint": "(1, словом)"
+    },
+    {
+      "id": "numbers-20",
+      "type": "fill",
+      "q": "Das Fahrrad kostet ___ Euro.",
+      "answer": [
+        "zweihundertfünfzig"
+      ],
+      "why": "Сотні — спереду, усе одним словом: *zweihundert + fünfzig* = *zweihundertfünfzig*.",
+      "hint": "(250, словом)"
+    },
+    {
+      "id": "numbers-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "kostet",
+        "zwei",
+        "Euro",
+        "zwanzig"
+      ],
+      "answer": [
+        "Das kostet zwei Euro zwanzig"
+      ],
+      "why": "Ціна: спочатку евро, потім центи без слова *Cent*: *zwei Euro zwanzig*.",
+      "hint": "Це коштує 2,20 €."
+    },
+    {
+      "id": "numbers-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "dreiundzwanzig",
+        "Jahre",
+        "alt"
+      ],
+      "answer": [
+        "Ich bin dreiundzwanzig Jahre alt"
+      ],
+      "why": "Вік — *sein* + число + *Jahre alt*. *dreiundzwanzig* — одиниця перед десятком.",
+      "hint": "Мені двадцять три роки."
+    },
+    {
+      "id": "numbers-23",
+      "type": "order",
+      "words": [
+        "Wie",
+        "alt",
+        "bist",
+        "du"
+      ],
+      "answer": [
+        "Wie alt bist du"
+      ],
+      "why": "Про вік питають *Wie alt…?* («який старий»), дієслово *sein* — одразу після питання.",
+      "hint": "Скільки тобі років?"
+    },
+    {
+      "id": "numbers-24",
+      "type": "order",
+      "words": [
+        "Was",
+        "kostet",
+        "das",
+        "Brot"
+      ],
+      "answer": [
+        "Was kostet das Brot"
+      ],
+      "why": "Про ціну питають *Was kostet…?*, дієслово — на другому місці.",
+      "hint": "Скільки коштує хліб?"
+    }
+  ]
+}

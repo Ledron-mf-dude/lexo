@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "prepositions-accusative-1",
+      "type": "choice",
+      "q": "Das Geschenk ist für ___ Vater.",
+      "options": [
+        "meinen",
+        "mein",
+        "meinem",
+        "meiner"
+      ],
+      "answer": 0,
+      "why": "Після *für* — завжди Akkusativ; *der Vater* — чоловічий рід: *für meinen Vater*. *mein* — Nominativ, *meinem* і *meiner* — Dativ. В українській «для батька» — родовий, а в німецькій Akkusativ."
+    },
+    {
+      "id": "prepositions-accusative-2",
+      "type": "choice",
+      "q": "Wir gehen durch ___ Park.",
+      "options": [
+        "den",
+        "dem",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*durch* бере Akkusativ; *der Park* — чоловічий рід: *durch den Park*. *dem* — Dativ, *der* — Nominativ, *das* — середній рід."
+    },
+    {
+      "id": "prepositions-accusative-3",
+      "type": "choice",
+      "q": "Ich trinke Kaffee ___ Zucker.",
+      "options": [
+        "ohne",
+        "für",
+        "durch",
+        "um"
+      ],
+      "answer": 0,
+      "why": "«Без» — *ohne*, і з речовиною артикль не потрібен: *Kaffee ohne Zucker*. *für* — «для», *durch* — «через», *um* — «навколо».",
+      "hint": "Я п'ю каву без цукру."
+    },
+    {
+      "id": "prepositions-accusative-4",
+      "type": "choice",
+      "q": "Ist das Buch für ___? — Ja, das ist für dich.",
+      "options": [
+        "mich",
+        "mir",
+        "ich",
+        "meine"
+      ],
+      "answer": 0,
+      "why": "Після *für* займенник в Akkusativ: *ich → mich*: *für mich*. *mir* — Dativ, *ich* — Nominativ, *meine* — присвійне слово («моя»), а не займенник."
+    },
+    {
+      "id": "prepositions-accusative-5",
+      "type": "choice",
+      "q": "Der Film beginnt ___ acht Uhr, ich weiß es nicht genau.",
+      "options": [
+        "gegen",
+        "um",
+        "für",
+        "durch"
+      ],
+      "answer": 0,
+      "why": "Приблизний час — *gegen*: *gegen acht Uhr* — близько восьмої. *um acht Uhr* — рівно о восьмій, а мовець точно не знає. *für* і *durch* з годиною не вживаються.",
+      "hint": "(приблизно)"
+    },
+    {
+      "id": "prepositions-accusative-6",
+      "type": "choice",
+      "q": "Die Kinder laufen um ___ Haus.",
+      "options": [
+        "das",
+        "dem",
+        "den",
+        "der"
+      ],
+      "answer": 0,
+      "why": "Після *um* — Akkusativ; *das Haus* — середній рід, а він в Akkusativ не змінюється: *um das Haus*. *den* — лише для чоловічого роду, *dem* — Dativ, *der* — Nominativ чоловічого роду."
+    },
+    {
+      "id": "prepositions-accusative-7",
+      "type": "choice",
+      "q": "Unser Team spielt heute gegen ___ Mannschaft aus Köln.",
+      "options": [
+        "die",
+        "der",
+        "den",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*gegen* бере Akkusativ; *die Mannschaft* — жіночий рід, і в Akkusativ *die* не змінюється. *den* — лише чоловічий рід, *der* і *dem* тут були б Dativ.",
+      "hint": "(die Mannschaft — команда)"
+    },
+    {
+      "id": "prepositions-accusative-8",
+      "type": "choice",
+      "q": "Ich gehe nicht ohne ___.",
+      "options": [
+        "dich",
+        "dir",
+        "du",
+        "deinen"
+      ],
+      "answer": 0,
+      "why": "*ohne* + Akkusativ: *du → dich*: *ohne dich*. *dir* — Dativ, *du* — Nominativ, *deinen* — присвійне слово, після нього потрібен іменник.",
+      "hint": "Я не піду без тебе."
+    },
+    {
+      "id": "prepositions-accusative-9",
+      "type": "choice",
+      "q": "Danke ___ die Blumen!",
+      "options": [
+        "für",
+        "um",
+        "gegen",
+        "durch"
+      ],
+      "answer": 0,
+      "why": "«Дякую за…» — *Danke für…*: *für* означає й «для», і «за» у подяці. *um*, *gegen*, *durch* після *Danke* не вживаються."
+    },
+    {
+      "id": "prepositions-accusative-10",
+      "type": "choice",
+      "q": "Ich habe eine Frage für ___ Lehrerin.",
+      "options": [
+        "die",
+        "der",
+        "den",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*für* + Akkusativ; *die Lehrerin* — жіночий рід, тому *die* лишається *die*. *der* тут був би Dativ, *den* — лише чоловічий рід, *dem* — Dativ."
+    },
+    {
+      "id": "prepositions-accusative-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich komme in einer Stunde.",
+        "Ich komme durch eine Stunde.",
+        "Ich komme gegen eine Stunde."
+      ],
+      "answer": 0,
+      "why": "«Через годину» (про час) — *in einer Stunde*. *durch* — лише «крізь» якесь місце, а *gegen* із часом — «близько» певної години.",
+      "hint": "Я прийду через годину."
+    },
+    {
+      "id": "prepositions-accusative-12",
+      "type": "choice",
+      "q": "Hast du etwas gegen ___? — Nein, ich mag ihn.",
+      "options": [
+        "ihn",
+        "ihm",
+        "er",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "*gegen* + Akkusativ; *er → ihn*: *gegen ihn*. Відповідь теж має *ihn*. *ihm* — Dativ, *er* — Nominativ, *sein* — присвійне слово."
+    },
+    {
+      "id": "prepositions-accusative-13",
+      "type": "choice",
+      "q": "Der Bus fährt ___ die Stadt.",
+      "options": [
+        "durch",
+        "für",
+        "ohne",
+        "gegen"
+      ],
+      "answer": 0,
+      "why": "«Через», тобто крізь місто, — *durch die Stadt*. *für* — «для», *ohne* — «без», *gegen* — «проти».",
+      "hint": "Автобус їде через місто."
+    },
+    {
+      "id": "prepositions-accusative-14",
+      "type": "fill",
+      "q": "Das Geschenk ist für ___ Mutter.",
+      "answer": [
+        "meine"
+      ],
+      "why": "*für* + Akkusativ; *die Mutter* — жіночий рід, тому *meine*, і в Akkusativ воно не змінюється.",
+      "hint": "(mein; die Mutter)"
+    },
+    {
+      "id": "prepositions-accusative-15",
+      "type": "fill",
+      "q": "Wir gehen durch ___ Wald.",
+      "answer": [
+        "den"
+      ],
+      "why": "*durch* + Akkusativ; *der Wald* — чоловічий рід: *der → den*.",
+      "hint": "(der Wald — ліс; означений артикль)"
+    },
+    {
+      "id": "prepositions-accusative-16",
+      "type": "fill",
+      "q": "Ich mache das für ___.",
+      "answer": [
+        "dich"
+      ],
+      "why": "Після *für* займенник в Akkusativ: *du → dich*.",
+      "hint": "(ти)"
+    },
+    {
+      "id": "prepositions-accusative-17",
+      "type": "fill",
+      "q": "Ohne ___ Bruder fahre ich nicht.",
+      "answer": [
+        "meinen"
+      ],
+      "why": "*ohne* + Akkusativ; *der Bruder* — чоловічий рід: *meinen Bruder*.",
+      "hint": "(mein)"
+    },
+    {
+      "id": "prepositions-accusative-18",
+      "type": "fill",
+      "q": "Wir spielen heute gegen ___.",
+      "answer": [
+        "euch"
+      ],
+      "why": "*gegen* + Akkusativ; *ihr → euch*: *gegen euch*.",
+      "hint": "(ви, кілька друзів)"
+    },
+    {
+      "id": "prepositions-accusative-19",
+      "type": "fill",
+      "q": "Der Hund läuft um ___ Baum.",
+      "answer": [
+        "den"
+      ],
+      "why": "*um* (навколо) + Akkusativ; *der Baum* — чоловічий рід: *um den Baum*.",
+      "hint": "(der Baum — дерево; означений артикль)"
+    },
+    {
+      "id": "prepositions-accusative-20",
+      "type": "fill",
+      "q": "Der Kurs beginnt ___ neun Uhr.",
+      "answer": [
+        "um"
+      ],
+      "why": "Точна година — *um*: *um neun Uhr*. Приблизна була б *gegen neun Uhr*.",
+      "hint": "(рівно о дев'ятій)"
+    },
+    {
+      "id": "prepositions-accusative-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "ein",
+        "Geschenk",
+        "für",
+        "dich"
+      ],
+      "answer": [
+        "Das ist ein Geschenk für dich"
+      ],
+      "why": "*für* + Akkusativ: *für dich*. Дієслово *ist* — на другому місці.",
+      "hint": "Це подарунок для тебе."
+    },
+    {
+      "id": "prepositions-accusative-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "gehen",
+        "heute",
+        "durch",
+        "den",
+        "Park"
+      ],
+      "answer": [
+        "Wir gehen heute durch den Park",
+        "Heute gehen wir durch den Park",
+        "Durch den Park gehen wir heute"
+      ],
+      "why": "*durch den Park* — Akkusativ чоловічого роду. Дієслово на другому місці; на першому — підмет, час або *durch den Park*.",
+      "hint": "Сьогодні ми йдемо через парк."
+    },
+    {
+      "id": "prepositions-accusative-23",
+      "type": "order",
+      "words": [
+        "Trinkst",
+        "du",
+        "Kaffee",
+        "ohne",
+        "Zucker"
+      ],
+      "answer": [
+        "Trinkst du Kaffee ohne Zucker"
+      ],
+      "why": "Питання без питального слова: дієслово на початку. Після *ohne* з речовиною артикля немає: *ohne Zucker*.",
+      "hint": "Ти п'єш каву без цукру?"
+    },
+    {
+      "id": "prepositions-accusative-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "komme",
+        "gegen",
+        "acht",
+        "Uhr"
+      ],
+      "answer": [
+        "Ich komme gegen acht Uhr",
+        "Gegen acht Uhr komme ich"
+      ],
+      "why": "*gegen acht Uhr* — приблизний час. Дієслово друге, тож час може стояти й на початку: *Gegen acht Uhr komme ich.*",
+      "hint": "Я прийду близько восьмої."
+    }
+  ]
+}
