@@ -1,0 +1,309 @@
+{
+  "questions": [
+    {
+      "id": "possessive-articles-1",
+      "type": "choice",
+      "q": "Das ist ___ Schwester.",
+      "options": [
+        "meine",
+        "mein",
+        "meinen"
+      ],
+      "answer": 0,
+      "why": "*die Schwester* — жіночий рід, тому присвійне слово має *-e*: *meine Schwester*. *mein* — для чоловічого й середнього роду, *meinen* — чоловічий рід в Akkusativ."
+    },
+    {
+      "id": "possessive-articles-2",
+      "type": "choice",
+      "q": "Tom sucht ___ Handy.",
+      "options": [
+        "sein",
+        "ihr",
+        "seine",
+        "seinen"
+      ],
+      "answer": 0,
+      "why": "Власник — Том, тому *sein*; *das Handy* — середній рід, і в Akkusativ закінчення немає: *sein Handy*. *ihr* — якби власницею була жінка, *seine* — жіночий рід, *seinen* — чоловічий рід в Akkusativ.",
+      "hint": "Том шукає свій телефон."
+    },
+    {
+      "id": "possessive-articles-3",
+      "type": "choice",
+      "q": "Anna besucht ___ Opa.",
+      "options": [
+        "ihren",
+        "seinen",
+        "ihr",
+        "ihre"
+      ],
+      "answer": 0,
+      "why": "Власниця — Анна, тому *ihr*; *der Opa* — чоловічий рід, в Akkusativ *-en*: *ihren Opa*. *seinen* обирають за власником-чоловіком, а не за родом дідуся. *ihr* і *ihre* — без потрібного закінчення *-en*.",
+      "hint": "Анна відвідує свого дідуся."
+    },
+    {
+      "id": "possessive-articles-4",
+      "type": "choice",
+      "q": "Wir besuchen am Sonntag ___ Oma.",
+      "options": [
+        "unsere",
+        "unser",
+        "unseren"
+      ],
+      "answer": 0,
+      "why": "*die Oma* — жіночий рід: *unsere Oma*, і в Akkusativ він не змінюється. *unser* — для чоловічого й середнього роду, *unseren* — лише чоловічий рід в Akkusativ."
+    },
+    {
+      "id": "possessive-articles-5",
+      "type": "choice",
+      "q": "Herr Weber, wie ist ___ Telefonnummer?",
+      "options": [
+        "Ihre",
+        "Ihr",
+        "Ihren",
+        "Sie"
+      ],
+      "answer": 0,
+      "why": "До пана Вебера звертаються на *Sie*, тож «Ваш» — *Ihr* з великої. *die Telefonnummer* — жіночий рід: *Ihre Telefonnummer*. *Ihr* — без закінчення жіночого роду, *Ihren* — чоловічий рід в Akkusativ, *Sie* — «Ви», а не «Ваш».",
+      "hint": "(ваш, ввічливо)"
+    },
+    {
+      "id": "possessive-articles-6",
+      "type": "choice",
+      "q": "Kinder, wo sind ___ Schuhe?",
+      "options": [
+        "eure",
+        "euer",
+        "ihr",
+        "euren"
+      ],
+      "answer": 0,
+      "why": "До дітей на *ihr*, тож «ваш» — *euer*. *Schuhe* — множина, підмет: закінчення *-e*, і *e* в *euer* випадає: *eure Schuhe*. *euer* — без закінчення, *euren* — чоловічий рід в Akkusativ, *ihr* — «ви», а не «ваш»."
+    },
+    {
+      "id": "possessive-articles-7",
+      "type": "choice",
+      "q": "Das sind ___ Eltern.",
+      "options": [
+        "meine",
+        "mein",
+        "meinen"
+      ],
+      "answer": 0,
+      "why": "*die Eltern* — множина, а в множині присвійне слово має *-e*: *meine Eltern*. Після *sein* — Nominativ, тому не *meinen*."
+    },
+    {
+      "id": "possessive-articles-8",
+      "type": "choice",
+      "q": "Lea und Max spielen mit ___ Hund.",
+      "options": [
+        "ihrem",
+        "seinem",
+        "ihren",
+        "ihr"
+      ],
+      "answer": 0,
+      "why": "Власники — двоє людей, тому *ihr* («їхній»). Після *mit* — Dativ, *der Hund* — чоловічий рід: *ihrem Hund*. *seinem* — лише для одного власника-чоловіка, *ihren* — Akkusativ, *ihr* — без закінчення.",
+      "hint": "Лея й Макс граються зі своїм собакою."
+    },
+    {
+      "id": "possessive-articles-9",
+      "type": "choice",
+      "q": "Oleh ruft ___ Schwester an.",
+      "options": [
+        "seine",
+        "ihre",
+        "seinen",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Власник — Олег, тому *sein*; *die Schwester* — жіночий рід: *seine Schwester*. *ihre* обрали б, якби дзвонила жінка. *anrufen* бере Akkusativ, а жіночий рід у ньому не змінюється.",
+      "hint": "Олег дзвонить своїй сестрі."
+    },
+    {
+      "id": "possessive-articles-10",
+      "type": "choice",
+      "q": "Lukas, wie heißt ___ Lehrerin?",
+      "options": [
+        "deine",
+        "dein",
+        "deinen",
+        "deiner"
+      ],
+      "answer": 0,
+      "why": "До Лукаса на *du*, тож «твій» — *dein*; *die Lehrerin* — жіночий рід, і вона тут підмет: *deine Lehrerin*. *deinen* — чоловічий рід в Akkusativ, *deiner* — Dativ."
+    },
+    {
+      "id": "possessive-articles-11",
+      "type": "choice",
+      "q": "Wo ist ___ Schlüssel? Ich finde ihn nicht.",
+      "options": [
+        "mein",
+        "meinen",
+        "meine"
+      ],
+      "answer": 0,
+      "why": "*der Schlüssel* тут підмет (*Wo ist …?*), тобто Nominativ, а чоловічий рід у Nominativ без закінчення: *mein Schlüssel*. *meinen* був би додатком: *Ich suche meinen Schlüssel.*",
+      "hint": "(мій)"
+    },
+    {
+      "id": "possessive-articles-12",
+      "type": "choice",
+      "q": "Ich suche ___ Schlüssel.",
+      "options": [
+        "meinen",
+        "mein",
+        "meine"
+      ],
+      "answer": 0,
+      "why": "*suchen* бере Akkusativ; *der Schlüssel* — чоловічий рід: *meinen Schlüssel*. *mein* — Nominativ (*Mein Schlüssel ist weg*), *meine* — жіночий рід або множина."
+    },
+    {
+      "id": "possessive-articles-13",
+      "type": "choice",
+      "q": "Max hat eine Schwester. ___ Name ist Lea.",
+      "options": [
+        "Ihr",
+        "Sein",
+        "Seine",
+        "Ihre"
+      ],
+      "answer": 0,
+      "why": "Ім'я належить сестрі (жінці), тому *ihr*; *der Name* — чоловічий рід, підмет: *Ihr Name ist Lea.* *Sein Name* — ім'я Макса, а воно не Лея. *Seine* і *Ihre* мають закінчення жіночого роду."
+    },
+    {
+      "id": "possessive-articles-14",
+      "type": "fill",
+      "q": "Das ist ___ Bruder Tom.",
+      "answer": [
+        "mein"
+      ],
+      "why": "*der Bruder* — чоловічий рід, після *Das ist* — Nominativ, тому без закінчення: *mein Bruder*.",
+      "hint": "(мій)"
+    },
+    {
+      "id": "possessive-articles-15",
+      "type": "fill",
+      "q": "Er liebt ___ Frau.",
+      "answer": [
+        "seine"
+      ],
+      "why": "Власник — *er*, тому *sein*; *die Frau* — жіночий рід: *seine Frau*.",
+      "hint": "(свій; er)"
+    },
+    {
+      "id": "possessive-articles-16",
+      "type": "fill",
+      "q": "Sie besucht ___ Vater.",
+      "answer": [
+        "ihren"
+      ],
+      "why": "Власниця — *sie* (вона), тому *ihr*; *der Vater* — чоловічий рід, а *besuchen* бере Akkusativ: *ihren Vater*.",
+      "hint": "(вона; свій)"
+    },
+    {
+      "id": "possessive-articles-17",
+      "type": "fill",
+      "q": "Wir verkaufen ___ Auto.",
+      "answer": [
+        "unser"
+      ],
+      "why": "*das Auto* — середній рід, і в Akkusativ закінчення немає: *unser Auto*.",
+      "hint": "(unser)"
+    },
+    {
+      "id": "possessive-articles-18",
+      "type": "fill",
+      "q": "Kinder, ich sehe ___ Hund nicht.",
+      "answer": [
+        "euren"
+      ],
+      "why": "*der Hund* — чоловічий рід, додаток в Akkusativ: *-en*. У *euer* перед закінченням випадає *e*: *euren Hund*.",
+      "hint": "(euer)"
+    },
+    {
+      "id": "possessive-articles-19",
+      "type": "fill",
+      "q": "Frau Klein, ist das ___ Tasche?",
+      "answer": [
+        "Ihre"
+      ],
+      "strict": true,
+      "why": "До пані Кляйн — на *Sie*, тож «Ваш» — *Ihr* з **великої** літери; *die Tasche* — жіночий рід: *Ihre Tasche*. З малої *ihre* означало б «її» або «їхня».",
+      "hint": "(ваш, ввічливо)"
+    },
+    {
+      "id": "possessive-articles-20",
+      "type": "fill",
+      "q": "Ich fahre mit ___ Schwester nach Berlin.",
+      "answer": [
+        "meiner"
+      ],
+      "why": "Після *mit* — Dativ; жіночий рід у Dativ має *-er*: *mit meiner Schwester*.",
+      "hint": "(mein; die Schwester)"
+    },
+    {
+      "id": "possessive-articles-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "meine",
+        "Mutter"
+      ],
+      "answer": [
+        "Das ist meine Mutter"
+      ],
+      "why": "*die Mutter* — жіночий рід, тому *meine*. Дієслово *ist* — на другому місці.",
+      "hint": "Це моя мама."
+    },
+    {
+      "id": "possessive-articles-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "besuche",
+        "heute",
+        "meinen",
+        "Opa"
+      ],
+      "answer": [
+        "Ich besuche heute meinen Opa",
+        "Heute besuche ich meinen Opa",
+        "Ich besuche meinen Opa heute",
+        "Meinen Opa besuche ich heute"
+      ],
+      "why": "*der Opa* — чоловічий рід, додаток в Akkusativ: *meinen Opa*. Дієслово на другому місці; на першому — підмет, час чи додаток.",
+      "hint": "Сьогодні я відвідую свого дідуся."
+    },
+    {
+      "id": "possessive-articles-23",
+      "type": "order",
+      "words": [
+        "Wie",
+        "ist",
+        "Ihr",
+        "Name"
+      ],
+      "answer": [
+        "Wie ist Ihr Name"
+      ],
+      "why": "Питальне слово, далі дієслово, далі підмет *Ihr Name*. Ввічливе *Ihr* пишемо з великої літери.",
+      "hint": "Як Ваше ім'я?"
+    },
+    {
+      "id": "possessive-articles-24",
+      "type": "order",
+      "words": [
+        "Ist",
+        "das",
+        "dein",
+        "Fahrrad"
+      ],
+      "answer": [
+        "Ist das dein Fahrrad"
+      ],
+      "why": "Питання без питального слова: дієслово на початку. *das Fahrrad* — середній рід, тому *dein* без закінчення.",
+      "hint": "Це твій велосипед?"
+    }
+  ]
+}

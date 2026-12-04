@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "moechten-moegen-1",
+      "type": "choice",
+      "q": "Ich ___ einen Kaffee, bitte.",
+      "options": [
+        "möchte",
+        "mag",
+        "möchten",
+        "magst"
+      ],
+      "answer": 0,
+      "why": "Ввічливе бажання зараз — *möchte*; для *ich* форма без закінчення: *Ich möchte einen Kaffee.* *mag* каже, що каву люблять узагалі, і з *bitte* не вживається. *möchten* — для *wir* / *sie*, *magst* — для *du*."
+    },
+    {
+      "id": "moechten-moegen-2",
+      "type": "choice",
+      "q": "Magst du Hunde? — Ja, ich ___ Hunde.",
+      "options": [
+        "mag",
+        "mage",
+        "magst",
+        "mögen"
+      ],
+      "answer": 0,
+      "why": "*mögen*: *ich mag* — без закінчення, як *ich kann*. *mage* такої форми немає, *magst* — для *du*, *mögen* — для *wir* / *sie*."
+    },
+    {
+      "id": "moechten-moegen-3",
+      "type": "choice",
+      "q": "Lea ___ gern.",
+      "options": [
+        "schwimmt",
+        "mag",
+        "möchtet",
+        "schwimmen"
+      ],
+      "answer": 0,
+      "why": "«Любить робити» — дієслово дії + *gern*: *Lea schwimmt gern.* *mag gern* без дії нічого не означає, *möchtet* — форма для *ihr*, *schwimmen* — не форма для *Lea* (*sie*).",
+      "hint": "Лея любить плавати."
+    },
+    {
+      "id": "moechten-moegen-4",
+      "type": "choice",
+      "q": "Was ___ du trinken?",
+      "options": [
+        "möchtest",
+        "möchtet",
+        "möchte",
+        "möchten"
+      ],
+      "answer": 0,
+      "why": "Підмет *du*, тому *möchtest*: *Was möchtest du trinken?* *möchtet* — для *ihr*, *möchte* — для *ich* / *er*, *möchten* — для *wir* / *sie*."
+    },
+    {
+      "id": "moechten-moegen-5",
+      "type": "choice",
+      "q": "Er ___ heute nicht kochen.",
+      "options": [
+        "möchte",
+        "möchtet",
+        "möchten",
+        "möchtest"
+      ],
+      "answer": 0,
+      "why": "*er möchte* — без *-t*, як і *ich möchte*. *möchtet* — форма для *ihr*, *möchten* — для *wir* / *sie*, *möchtest* — для *du*."
+    },
+    {
+      "id": "moechten-moegen-6",
+      "type": "choice",
+      "q": "Ich ___ Pizza.",
+      "options": [
+        "mag",
+        "gern",
+        "mage",
+        "mögen"
+      ],
+      "answer": 0,
+      "why": "Уподобання взагалі + іменник — *mögen*, для *ich* — *mag*: *Ich mag Pizza.* *gern* — не дієслово, воно йде після дієслова (*Ich esse gern Pizza*). *mage* немає, *mögen* — для *wir* / *sie*.",
+      "hint": "(люблю взагалі)"
+    },
+    {
+      "id": "moechten-moegen-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich spiele gern Tennis.",
+        "Ich gern spiele Tennis.",
+        "Ich mag gern Tennis spielen.",
+        "Gern ich spiele Tennis."
+      ],
+      "answer": 0,
+      "why": "Дієслово стоїть на другому місці, *gern* — після нього: *Ich spiele gern Tennis.* У *Ich gern spiele* і *Gern ich spiele* дієслово не на другому місці. *mag gern … spielen* — два способи сказати «люблю» разом.",
+      "hint": "Я люблю грати в теніс."
+    },
+    {
+      "id": "moechten-moegen-8",
+      "type": "choice",
+      "q": "Was möchten Sie? — Ich ___ eine Cola, bitte.",
+      "options": [
+        "möchte",
+        "möchtest",
+        "mag",
+        "möchtet"
+      ],
+      "answer": 0,
+      "why": "Замовлення в кафе — ввічливе бажання зараз: *Ich möchte eine Cola, bitte.* *mag* означає «люблю взагалі» і не годиться для замовлення. *möchtest* — для *du*, *möchtet* — для *ihr*."
+    },
+    {
+      "id": "moechten-moegen-9",
+      "type": "choice",
+      "q": "Kinder, ___ ihr Eis?",
+      "options": [
+        "mögt",
+        "mag",
+        "magst",
+        "mögen"
+      ],
+      "answer": 0,
+      "why": "Підмет *ihr*, тому *mögt*: *Mögt ihr Eis?* — Ви любите морозиво? *mag* — для *ich* / *er*, *magst* — для *du*, *mögen* — для *wir* / *sie*."
+    },
+    {
+      "id": "moechten-moegen-10",
+      "type": "choice",
+      "q": "Ich esse ___ Fisch. Er schmeckt mir nicht.",
+      "options": [
+        "nicht gern",
+        "gern nicht",
+        "gern",
+        "kein gern"
+      ],
+      "answer": 0,
+      "why": "«Не люблю робити» — *nicht gern*, і *nicht* стоїть перед *gern*. *gern nicht* — неправильний порядок, *gern* суперечить другому реченню («мені не смакує»), *kein* з *gern* не поєднується."
+    },
+    {
+      "id": "moechten-moegen-11",
+      "type": "choice",
+      "q": "Möchtest du einen Tee? — Nein, danke. Ich möchte ___ Tee.",
+      "options": [
+        "keinen",
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "answer": 0,
+      "why": "Іменник без артикля чи з *ein* заперечуємо *kein*; *der Tee* — чоловічий рід, в Akkusativ *keinen*. *nicht Tee* — ні; *kein* — для середнього роду, *keine* — для жіночого."
+    },
+    {
+      "id": "moechten-moegen-12",
+      "type": "choice",
+      "q": "Guten Tag! Was ___ Sie, bitte?",
+      "options": [
+        "möchten",
+        "möchte",
+        "möchtest",
+        "möchtet"
+      ],
+      "answer": 0,
+      "why": "Ввічливе *Sie* має форму, як *sie* (вони): *Was möchten Sie?* *möchte* — для *ich* / *er*, *möchtest* — для *du*, *möchtet* — для *ihr*."
+    },
+    {
+      "id": "moechten-moegen-13",
+      "type": "fill",
+      "q": "Wir ___ (möchten) ein Zimmer für zwei Nächte.",
+      "answer": [
+        "möchten"
+      ],
+      "why": "Для *wir* — *möchten*, як інфінітив. Ввічливе бажання в готелі."
+    },
+    {
+      "id": "moechten-moegen-14",
+      "type": "fill",
+      "q": "Er ___ (möchten) ein Eis.",
+      "answer": [
+        "möchte"
+      ],
+      "why": "*er möchte* — без *-t*, така сама форма, як *ich möchte*."
+    },
+    {
+      "id": "moechten-moegen-15",
+      "type": "fill",
+      "q": "Du ___ (mögen) Katzen, oder?",
+      "answer": [
+        "magst"
+      ],
+      "why": "*mögen*: *du magst* — голосна *ö* в однині стає *a*: *ich mag, du magst, er mag*."
+    },
+    {
+      "id": "moechten-moegen-16",
+      "type": "fill",
+      "q": "Ihr ___ (möchten) heute ins Kino gehen.",
+      "answer": [
+        "möchtet"
+      ],
+      "why": "Для *ihr* — *möchtet*. Інфінітив *gehen* стоїть у кінці речення."
+    },
+    {
+      "id": "moechten-moegen-17",
+      "type": "fill",
+      "q": "Anna ___ (mögen) ihren Lehrer.",
+      "answer": [
+        "mag"
+      ],
+      "why": "*Anna* = *sie* (вона), тому *mag* — без закінчення, як *ich mag*."
+    },
+    {
+      "id": "moechten-moegen-18",
+      "type": "fill",
+      "q": "Ich tanze ___.",
+      "answer": [
+        "gern",
+        "gerne"
+      ],
+      "why": "«Люблю робити» — дієслово + *gern*: *Ich tanze gern.* *gerne* означає те саме.",
+      "hint": "(люблю танцювати)"
+    },
+    {
+      "id": "moechten-moegen-19",
+      "type": "fill",
+      "q": "Ich möchte heute Pizza ___ (essen).",
+      "answer": [
+        "essen"
+      ],
+      "why": "Після *möchte* друге дієслово стоїть у кінці в інфінітиві: *Ich möchte heute Pizza essen.* Не *esse*: відмінюється лише *möchte*."
+    },
+    {
+      "id": "moechten-moegen-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "möchte",
+        "einen",
+        "Tee",
+        "trinken"
+      ],
+      "answer": [
+        "Ich möchte einen Tee trinken"
+      ],
+      "why": "*möchte* — на другому місці, інфінітив *trinken* — у самому кінці, а додаток *einen Tee* — між ними.",
+      "hint": "Я хотів би випити чаю."
+    },
+    {
+      "id": "moechten-moegen-21",
+      "type": "order",
+      "words": [
+        "Spielst",
+        "du",
+        "gern",
+        "Fußball"
+      ],
+      "answer": [
+        "Spielst du gern Fußball",
+        "Spielst du Fußball gern"
+      ],
+      "why": "Питання без питального слова: дієслово на початку, далі підмет. *gern* стоїть після дієслова й підмета, зазвичай перед *Fußball*.",
+      "hint": "Ти любиш грати у футбол?"
+    },
+    {
+      "id": "moechten-moegen-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "möchten",
+        "Sie",
+        "essen"
+      ],
+      "answer": [
+        "Was möchten Sie essen"
+      ],
+      "why": "Питальне слово, далі *möchten*, підмет *Sie*, а інфінітив *essen* — у кінці.",
+      "hint": "Що Ви хочете їсти?"
+    },
+    {
+      "id": "moechten-moegen-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "mögen",
+        "unseren",
+        "Lehrer"
+      ],
+      "answer": [
+        "Wir mögen unseren Lehrer",
+        "Unseren Lehrer mögen wir"
+      ],
+      "why": "Підмет — *wir* (в українській — «нам»), *mögen* бере Akkusativ: *unseren Lehrer*. Додаток може стояти й на початку, дієслово однаково друге.",
+      "hint": "Нам подобається наш учитель."
+    },
+    {
+      "id": "moechten-moegen-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "koche",
+        "nicht",
+        "gern"
+      ],
+      "answer": [
+        "Ich koche nicht gern"
+      ],
+      "why": "«Не люблю робити» — *nicht gern*, у такому порядку, після дієслова.",
+      "hint": "Я не люблю готувати."
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "id": "man-1",
+      "type": "choice",
+      "q": "In Deutschland ___ man viel Brot.",
+      "options": [
+        "isst",
+        "essen",
+        "esst",
+        "esse"
+      ],
+      "answer": 0,
+      "why": "Після *man* дієслово має форму, як після *er*; *essen* змінює голосну: *man isst*. *essen* — для *wir* / *sie*, *esst* — для *ihr*, *esse* — для *ich*."
+    },
+    {
+      "id": "man-2",
+      "type": "choice",
+      "q": "Hier ___ man nicht parken.",
+      "options": [
+        "darf",
+        "dürfen",
+        "darfst",
+        "dürft"
+      ],
+      "answer": 0,
+      "why": "«Не можна» — *man darf nicht*; модальне дієслово у формі *er*: *darf*. *dürfen* — для *wir* / *sie*, *darfst* — для *du*, *dürft* — для *ihr*.",
+      "hint": "Тут не можна паркуватися."
+    },
+    {
+      "id": "man-3",
+      "type": "choice",
+      "q": "Wie schreibt ___ das?",
+      "options": [
+        "man",
+        "Mann",
+        "der Man"
+      ],
+      "answer": 0,
+      "why": "«Як пишеться» — безособове речення, підмет *man*: мала літера й одне *n*. *Mann* — іменник «чоловік», він потребує артикля; *der Man* такого слова немає.",
+      "hint": "Як це пишеться?"
+    },
+    {
+      "id": "man-4",
+      "type": "choice",
+      "q": "Im Museum ___ man leise sein.",
+      "options": [
+        "muss",
+        "müssen",
+        "musst",
+        "müsst"
+      ],
+      "answer": 0,
+      "why": "«Треба» — *man muss*, у формі *er*. *müssen* — для *wir* / *sie*, *musst* — для *du*, *müsst* — для *ihr*.",
+      "hint": "У музеї треба бути тихо."
+    },
+    {
+      "id": "man-5",
+      "type": "choice",
+      "q": "Kann man hier mit Karte ___?",
+      "options": [
+        "bezahlen",
+        "bezahlt",
+        "bezahle",
+        "bezahlst"
+      ],
+      "answer": 0,
+      "why": "Відмінюється лише модальне *kann*, а друге дієслово стоїть в інфінітиві в кінці: *Kann man hier mit Karte bezahlen?* Інші варіанти — відмінені форми."
+    },
+    {
+      "id": "man-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Hier spricht man Englisch.",
+        "Hier sprechen man Englisch.",
+        "Hier man spricht Englisch.",
+        "Hier spricht Mann Englisch."
+      ],
+      "answer": 0,
+      "why": "*man* + дієслово у формі *er*: *spricht*. Після *Hier* дієслово на другому місці, *man* — після нього. *sprechen* — множина, *Hier man spricht* — дієслово третє, *Mann* — іменник «чоловік».",
+      "hint": "Тут розмовляють англійською."
+    },
+    {
+      "id": "man-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Wie sagt man das auf Deutsch?",
+        "Wie man sagt das auf Deutsch?",
+        "Wie sagen man das auf Deutsch?",
+        "Wie sagt das auf Deutsch?"
+      ],
+      "answer": 0,
+      "why": "У питанні дієслово стоїть одразу після *wie*, далі підмет *man*: *Wie sagt man…?* *Wie man sagt* — неправильний порядок, *sagen* — не форма *er*, а без *man* немає підмета.",
+      "hint": "Як це сказати німецькою?"
+    },
+    {
+      "id": "man-8",
+      "type": "choice",
+      "q": "Man ___ hier gut schlafen. Es ist sehr ruhig.",
+      "options": [
+        "kann",
+        "können",
+        "kannst",
+        "könnt"
+      ],
+      "answer": 0,
+      "why": "«Можна» — *man kann*, у формі *er*. *können* — для *wir* / *sie*, *kannst* — для *du*, *könnt* — для *ihr*."
+    },
+    {
+      "id": "man-9",
+      "type": "choice",
+      "q": "Der ___ dort ist mein Vater.",
+      "options": [
+        "Mann",
+        "man",
+        "Man"
+      ],
+      "answer": 0,
+      "why": "Тут іменник «чоловік» з артиклем *der*: *der Mann* — велика літера, два *n*. *man* — займенник «люди взагалі», він не має артикля."
+    },
+    {
+      "id": "man-10",
+      "type": "choice",
+      "q": "Auf der Autobahn ___ man schnell.",
+      "options": [
+        "fährt",
+        "fahrt",
+        "fahren",
+        "fährst"
+      ],
+      "answer": 0,
+      "why": "*man* — як *er*, а *fahren* у формі *er* змінює голосну: *man fährt*. *fahrt* — форма для *ihr*, *fahren* — для *wir* / *sie*, *fährst* — для *du*.",
+      "hint": "(die Autobahn — автомагістраль)"
+    },
+    {
+      "id": "man-11",
+      "type": "choice",
+      "q": "In Italien ___ man gern Pasta.",
+      "options": [
+        "isst",
+        "esst",
+        "essen"
+      ],
+      "answer": 0,
+      "why": "*man* + форма *er*: *isst* (зі зміною голосної *e → i*). *esst* — для *ihr*, *essen* — для *wir* / *sie*."
+    },
+    {
+      "id": "man-12",
+      "type": "choice",
+      "q": "Was ___ man in Hamburg sehen?",
+      "options": [
+        "muss",
+        "müssen",
+        "musst",
+        "müsst"
+      ],
+      "answer": 0,
+      "why": "«Треба» — *man muss*; у питанні модальне дієслово одразу після *was*, а *sehen* — у кінці. Інші форми — для *wir* / *sie*, *du* і *ihr*.",
+      "hint": "Що треба побачити в Гамбурзі?"
+    },
+    {
+      "id": "man-13",
+      "type": "fill",
+      "q": "Wie ___ (sagen) man „Danke“ auf Ukrainisch?",
+      "answer": [
+        "sagt"
+      ],
+      "why": "Після *man* — форма *er*: *man sagt*. У питанні дієслово стоїть одразу після *wie*."
+    },
+    {
+      "id": "man-14",
+      "type": "fill",
+      "q": "Hier ___ (dürfen) man nicht rauchen.",
+      "answer": [
+        "darf"
+      ],
+      "why": "*dürfen* у формі *er*: *darf*. *man darf nicht* — «не можна»."
+    },
+    {
+      "id": "man-15",
+      "type": "fill",
+      "q": "Im Sommer ___ (fahren) man oft ans Meer.",
+      "answer": [
+        "fährt"
+      ],
+      "why": "*man* — як *er*, а *fahren* змінює голосну: *er fährt*, тож *man fährt*."
+    },
+    {
+      "id": "man-16",
+      "type": "fill",
+      "q": "Hier ___ man gut essen.",
+      "answer": [
+        "kann"
+      ],
+      "why": "«Можна» — *man kann* + інфінітив у кінці: *Hier kann man gut essen.*",
+      "hint": "(можна)"
+    },
+    {
+      "id": "man-17",
+      "type": "fill",
+      "q": "Wie schreibt ___ das Wort?",
+      "answer": [
+        "man"
+      ],
+      "why": "Безособове питання «як пишеться?» потребує підмета *man* — з малої літери й з одним *n*.",
+      "hint": "(безособово: як пишеться?)"
+    },
+    {
+      "id": "man-18",
+      "type": "fill",
+      "q": "In der Bibliothek ___ (müssen) man leise sein.",
+      "answer": [
+        "muss"
+      ],
+      "why": "*müssen* у формі *er*: *muss*. *man muss* — «треба»."
+    },
+    {
+      "id": "man-19",
+      "type": "order",
+      "words": [
+        "Hier",
+        "darf",
+        "man",
+        "nicht",
+        "rauchen"
+      ],
+      "answer": [
+        "Hier darf man nicht rauchen",
+        "Man darf hier nicht rauchen"
+      ],
+      "why": "*darf* — на другому місці, *rauchen* — у кінці, *nicht* — перед ним. Якщо на початку *Hier*, *man* іде після дієслова.",
+      "hint": "Тут не можна курити."
+    },
+    {
+      "id": "man-20",
+      "type": "order",
+      "words": [
+        "Wie",
+        "sagt",
+        "man",
+        "das",
+        "auf",
+        "Deutsch"
+      ],
+      "answer": [
+        "Wie sagt man das auf Deutsch"
+      ],
+      "why": "Питальне слово, потім дієслово *sagt*, потім підмет *man*.",
+      "hint": "Як це сказати німецькою?"
+    },
+    {
+      "id": "man-21",
+      "type": "order",
+      "words": [
+        "In",
+        "Deutschland",
+        "trinkt",
+        "man",
+        "viel",
+        "Kaffee"
+      ],
+      "answer": [
+        "In Deutschland trinkt man viel Kaffee",
+        "Man trinkt in Deutschland viel Kaffee"
+      ],
+      "why": "Дієслово друге; якщо на початку *In Deutschland*, *man* стоїть після дієслова. Українське «п'ють» без підмета — німецькою *man trinkt*.",
+      "hint": "У Німеччині п'ють багато кави."
+    },
+    {
+      "id": "man-22",
+      "type": "order",
+      "words": [
+        "Kann",
+        "man",
+        "hier",
+        "parken"
+      ],
+      "answer": [
+        "Kann man hier parken"
+      ],
+      "why": "Питання без питального слова: модальне дієслово на початку, *man* одразу після нього, інфінітив — у кінці.",
+      "hint": "Тут можна паркуватися?"
+    },
+    {
+      "id": "man-23",
+      "type": "order",
+      "words": [
+        "Man",
+        "kann",
+        "hier",
+        "gut",
+        "schwimmen"
+      ],
+      "answer": [
+        "Man kann hier gut schwimmen",
+        "Hier kann man gut schwimmen"
+      ],
+      "why": "*kann* — на другому місці, *schwimmen* — у кінці. На першому місці — *man* або *hier*.",
+      "hint": "Тут можна добре поплавати."
+    },
+    {
+      "id": "man-24",
+      "type": "fill",
+      "q": "Wo ___ (kaufen) man hier Tickets?",
+      "answer": [
+        "kauft"
+      ],
+      "why": "Після *man* — форма *er*: *man kauft*. Дієслово стоїть одразу після питального слова *wo*."
+    }
+  ]
+}
