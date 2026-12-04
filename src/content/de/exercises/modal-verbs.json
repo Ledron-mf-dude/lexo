@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "modal-verbs-1",
+      "type": "choice",
+      "q": "Er ___ sehr gut schwimmen.",
+      "options": [
+        "kann",
+        "kannt",
+        "könnt",
+        "können"
+      ],
+      "answer": 0,
+      "why": "У модальних дієслів форма *er* без закінчення і з іншою голосною: *er kann*. *kannt* не існує, *könnt* — форма для *ihr*, *können* — для *wir / sie*."
+    },
+    {
+      "id": "modal-verbs-2",
+      "type": "choice",
+      "q": "Ich ___ heute lange arbeiten.",
+      "options": [
+        "muss",
+        "musst",
+        "müsse",
+        "müssen"
+      ],
+      "answer": 0,
+      "why": "*müssen* у *ich* — *muss*, без закінчення. *musst* — для *du*, *müssen* — для *wir / sie*, *müsse* у Präsens не вживають."
+    },
+    {
+      "id": "modal-verbs-3",
+      "type": "choice",
+      "q": "«Тут не можна паркуватися.» — Hier ___ man nicht parken.",
+      "options": [
+        "darf",
+        "muss",
+        "will",
+        "dürfen"
+      ],
+      "answer": 0,
+      "why": "«Не можна» — заборона, тобто *nicht dürfen*; з *man* — *darf*: *Hier darf man nicht parken.* *muss … nicht* — «не треба», *will* — «хоче», а *dürfen* — форма множини, не для *man*."
+    },
+    {
+      "id": "modal-verbs-4",
+      "type": "choice",
+      "q": "«Тобі не треба приходити завтра.» — Du ___ morgen nicht kommen.",
+      "options": [
+        "musst",
+        "darfst",
+        "willst",
+        "muss"
+      ],
+      "answer": 0,
+      "why": "«Не треба» — *nicht müssen*: *Du musst morgen nicht kommen.* *darfst nicht* — «тобі не можна» (заборона), *willst* — «хочеш», а *muss* — форма для *ich / er*, не для *du*."
+    },
+    {
+      "id": "modal-verbs-5",
+      "type": "choice",
+      "q": "«Можна відчинити вікно?» — ___ ich das Fenster öffnen?",
+      "options": [
+        "Darf",
+        "Muss",
+        "Will",
+        "Dürfe"
+      ],
+      "answer": 0,
+      "why": "Просимо дозволу — *dürfen*; з *ich* — *darf*: *Darf ich das Fenster öffnen?* *Muss ich…?* — «Я мушу…?», *Will ich…?* — «Я хочу…?» — це не прохання дозволу; *Dürfe* у Präsens не вживають."
+    },
+    {
+      "id": "modal-verbs-6",
+      "type": "choice",
+      "q": "Wir ___ am Wochenende nach Hamburg fahren. Das ist unser Plan.",
+      "options": [
+        "wollen",
+        "will",
+        "wollt",
+        "willst"
+      ],
+      "answer": 0,
+      "why": "План, тверде бажання — *wollen*; з *wir* — форма як в інфінітиві: *wir wollen*. *will* — для *ich / er*, *wollt* — для *ihr*, *willst* — для *du*."
+    },
+    {
+      "id": "modal-verbs-7",
+      "type": "choice",
+      "q": "Der Arzt sagt, ich ___ mehr schlafen.",
+      "options": [
+        "soll",
+        "sollst",
+        "sollen",
+        "sollt"
+      ],
+      "answer": 0,
+      "why": "Порада від іншої людини — *sollen*; з *ich* — *soll*, без закінчення. *sollst* — для *du*, *sollen* — для *wir / sie*, *sollt* — для *ihr*."
+    },
+    {
+      "id": "modal-verbs-8",
+      "type": "choice",
+      "q": "Kannst du mir ___?",
+      "options": [
+        "helfen",
+        "hilfst",
+        "hilft",
+        "zu helfen"
+      ],
+      "answer": 0,
+      "why": "Після модального дієслова — інфінітив без *zu* у кінці речення: *Kannst du mir helfen?* Змінюється лише модальне дієслово (*kannst*), а не *helfen*."
+    },
+    {
+      "id": "modal-verbs-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich muss heute einkaufen.",
+        "Ich muss heute einkaufe.",
+        "Ich heute muss einkaufen.",
+        "Ich muss heute kaufe ein."
+      ],
+      "answer": 0,
+      "why": "Модальне дієслово на другому місці, інфінітив у кінці і разом з префіксом: *Ich muss heute einkaufen.* Інфінітив не змінюється за особою, а відокремлюване дієслово після модального не розпадається."
+    },
+    {
+      "id": "modal-verbs-10",
+      "type": "choice",
+      "q": "Ihr ___ hier nicht spielen. Das ist verboten.",
+      "options": [
+        "dürft",
+        "darf",
+        "dürfen",
+        "darft"
+      ],
+      "answer": 0,
+      "why": "*verboten* — заборонено, отже *nicht dürfen*; з *ihr* — *dürft* (голосна як в інфінітиві). *darf* — для *ich / er*, *dürfen* — для *wir / sie*, *darft* не існує."
+    },
+    {
+      "id": "modal-verbs-11",
+      "type": "choice",
+      "q": "«Я вмію трохи говорити німецькою.» — Ich ___ ein bisschen Deutsch sprechen.",
+      "options": [
+        "kann",
+        "muss",
+        "darf",
+        "soll"
+      ],
+      "answer": 0,
+      "why": "«Уміти» — *können*: *Ich kann ein bisschen Deutsch sprechen.* *muss* — «мушу», *darf* — «мені дозволено», *soll* — «мені слід»: це не «вмію»."
+    },
+    {
+      "id": "modal-verbs-12",
+      "type": "choice",
+      "q": "Anna ___ heute nicht kommen, sie ist krank.",
+      "options": [
+        "kann",
+        "kannst",
+        "können",
+        "könnt"
+      ],
+      "answer": 0,
+      "why": "*Anna* = *sie* (вона), а форма *er / sie* у *können* — *kann*, без закінчення. *kannst* — для *du*, *können* — для *wir / sie* (вони), *könnt* — для *ihr*."
+    },
+    {
+      "id": "modal-verbs-13",
+      "type": "choice",
+      "q": "Lea ___ gut Gitarre spielen.",
+      "options": [
+        "kann",
+        "kannst",
+        "könnt",
+        "können"
+      ],
+      "answer": 0,
+      "why": "*Lea* = *sie*: *sie kann*, як і *ich kann* — без закінчення. *kannst* — для *du*, *könnt* — для *ihr*, *können* — для *wir / sie* (вони)."
+    },
+    {
+      "id": "modal-verbs-14",
+      "type": "fill",
+      "q": "Du ___ (müssen) mehr lernen.",
+      "answer": [
+        "musst"
+      ],
+      "why": "*müssen* у *du* — *musst*: в однині без умлаута, закінчення *-st*."
+    },
+    {
+      "id": "modal-verbs-15",
+      "type": "fill",
+      "q": "Mein Bruder ___ (wollen) Arzt werden.",
+      "answer": [
+        "will"
+      ],
+      "why": "*wollen* у *er* — *will*, без закінчення. Інфінітив *werden* (стати) — у кінці."
+    },
+    {
+      "id": "modal-verbs-16",
+      "type": "fill",
+      "q": "___ (können) ihr morgen kommen?",
+      "answer": [
+        "Könnt"
+      ],
+      "why": "*können* у *ihr* — *könnt*: у множині голосна як в інфінітиві. У питанні модальне дієслово на початку."
+    },
+    {
+      "id": "modal-verbs-17",
+      "type": "fill",
+      "q": "Man ___ (dürfen) hier nicht rauchen.",
+      "answer": [
+        "darf"
+      ],
+      "why": "*man* має форму як *er*: *man darf*, без закінчення. *nicht dürfen* — «не можна»."
+    },
+    {
+      "id": "modal-verbs-18",
+      "type": "fill",
+      "q": "Was ___ (sollen) ich mitbringen?",
+      "answer": [
+        "soll"
+      ],
+      "why": "*sollen* у *ich* — *soll*, без закінчення. Питаємо, що нам доручають принести."
+    },
+    {
+      "id": "modal-verbs-19",
+      "type": "fill",
+      "q": "Wir müssen morgen früh ___ (aufstehen).",
+      "answer": [
+        "aufstehen"
+      ],
+      "why": "Після модального дієслова інфінітив стоїть у кінці й не змінюється; відокремлюване дієслово пишемо разом: *aufstehen*."
+    },
+    {
+      "id": "modal-verbs-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "kann",
+        "heute",
+        "nicht",
+        "kommen"
+      ],
+      "answer": [
+        "Ich kann heute nicht kommen",
+        "Heute kann ich nicht kommen"
+      ],
+      "why": "Модальне дієслово на другому місці, інфінітив у кінці, *nicht* — перед інфінітивом. На першому місці — підмет або *heute*.",
+      "hint": "Я не можу сьогодні прийти."
+    },
+    {
+      "id": "modal-verbs-21",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "helfen"
+      ],
+      "answer": [
+        "Kannst du mir helfen"
+      ],
+      "why": "Питання без питального слова: модальне дієслово на початку, інфінітив у кінці.",
+      "hint": "Можеш мені допомогти?"
+    },
+    {
+      "id": "modal-verbs-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "wollen",
+        "am",
+        "Samstag",
+        "ins",
+        "Kino",
+        "gehen"
+      ],
+      "answer": [
+        "Wir wollen am Samstag ins Kino gehen",
+        "Am Samstag wollen wir ins Kino gehen"
+      ],
+      "why": "*wollen* на другому місці, *gehen* — у самому кінці; час (*am Samstag*) стоїть перед місцем (*ins Kino*) або на початку.",
+      "hint": "У суботу ми хочемо піти в кіно."
+    },
+    {
+      "id": "modal-verbs-23",
+      "type": "order",
+      "words": [
+        "Hier",
+        "darf",
+        "man",
+        "nicht",
+        "parken"
+      ],
+      "answer": [
+        "Hier darf man nicht parken",
+        "Man darf hier nicht parken"
+      ],
+      "why": "*nicht dürfen* — «не можна». Модальне дієслово на другому місці, інфінітив у кінці.",
+      "hint": "Тут не можна паркуватися."
+    },
+    {
+      "id": "modal-verbs-24",
+      "type": "order",
+      "words": [
+        "Musst",
+        "du",
+        "heute",
+        "arbeiten"
+      ],
+      "answer": [
+        "Musst du heute arbeiten"
+      ],
+      "why": "У питанні без питального слова модальне дієслово на початку, інфінітив — у кінці.",
+      "hint": "Тобі сьогодні треба працювати?"
+    }
+  ]
+}

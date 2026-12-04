@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "dative-1",
+      "type": "choice",
+      "q": "Ich helfe ___ Mutter.",
+      "options": [
+        "meiner",
+        "meine",
+        "meinem",
+        "meinen"
+      ],
+      "answer": 0,
+      "why": "*helfen* бере Dativ, як і українське «допомагати мамі». *die Mutter* — жіночий рід, у Dativ *-er*: *meiner Mutter*. *meine* — Nominativ чи Akkusativ, *meinem* — чоловічий чи середній рід, *meinen* — Akkusativ чоловічого роду."
+    },
+    {
+      "id": "dative-2",
+      "type": "choice",
+      "q": "Wir fahren mit ___ Bus.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "Після *mit* завжди Dativ; *der Bus* — чоловічий рід: *mit dem Bus*. *den* — Akkusativ, *der* у Dativ — жіночий рід, *das* — середній рід у Nominativ."
+    },
+    {
+      "id": "dative-3",
+      "type": "choice",
+      "q": "Das Fahrrad gehört ___ Mann dort.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "des"
+      ],
+      "answer": 0,
+      "why": "*gehören* (належати) бере Dativ — кому належить; *der Mann* → *dem Mann*. *den* — Akkusativ, *der* — Nominativ (і жіночий рід у Dativ), *des* — інший відмінок, не після *gehören*."
+    },
+    {
+      "id": "dative-4",
+      "type": "choice",
+      "q": "Er wohnt bei ___ Tante.",
+      "options": [
+        "seiner",
+        "seine",
+        "seinem",
+        "seinen"
+      ],
+      "answer": 0,
+      "why": "Після *bei* — Dativ; *die Tante* — жіночий рід: *bei seiner Tante*. *seine* — Nominativ чи Akkusativ, *seinem* — для чоловічого чи середнього роду, *seinen* — Akkusativ чоловічого роду."
+    },
+    {
+      "id": "dative-5",
+      "type": "choice",
+      "q": "___ gehört die Tasche? — Der Lehrerin.",
+      "options": [
+        "Wem",
+        "Wer",
+        "Wen",
+        "Was"
+      ],
+      "answer": 0,
+      "why": "Відповідь *der Lehrerin* — Dativ (кому?), тож і питання — *wem?*: *Wem gehört die Tasche?* *wer?* — підмет, *wen?* — Akkusativ, *was?* — про речі."
+    },
+    {
+      "id": "dative-6",
+      "type": "choice",
+      "q": "Der Film gefällt ___ Kindern.",
+      "options": [
+        "den",
+        "die",
+        "dem",
+        "der"
+      ],
+      "answer": 0,
+      "why": "*gefallen* бере Dativ; у множині Dativ — *den* і *-n* в іменнику: *den Kindern*. *die* — Nominativ чи Akkusativ множини, *dem* і *der* — однина."
+    },
+    {
+      "id": "dative-7",
+      "type": "choice",
+      "q": "Ich gebe ___ Kind einen Apfel.",
+      "options": [
+        "dem",
+        "das",
+        "den",
+        "der"
+      ],
+      "answer": 0,
+      "why": "Кому даю — Dativ, що даю — Akkusativ (*einen Apfel*). *das Kind* — середній рід: *dem Kind*. *das* — Nominativ чи Akkusativ, *den* — Akkusativ чоловічого роду, *der* — не середній рід."
+    },
+    {
+      "id": "dative-8",
+      "type": "choice",
+      "q": "Anna dankt ___ Arzt.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*danken* бере Dativ (дякувати кому?); *der Arzt* — чоловічий рід: *dem Arzt*. *den* — Akkusativ, *der* — Nominativ, *das* — середній рід."
+    },
+    {
+      "id": "dative-9",
+      "type": "choice",
+      "q": "Ich bin krank. Ich gehe heute ___ Arzt.",
+      "options": [
+        "zum",
+        "zur",
+        "zu",
+        "nach"
+      ],
+      "answer": 0,
+      "why": "До людини йдемо з *zu* + Dativ; *der Arzt* → *zu dem* = *zum Arzt*. *zur* = *zu der* — для жіночого роду, *zu* без артикля тут неможливе, *nach* — для міст і країн."
+    },
+    {
+      "id": "dative-10",
+      "type": "choice",
+      "q": "Lukas fährt mit ___ Freunden nach Köln.",
+      "options": [
+        "seinen",
+        "seine",
+        "seinem",
+        "seiner"
+      ],
+      "answer": 0,
+      "why": "Після *mit* — Dativ; *Freunden* — множина, а в множині Dativ має *-en*: *mit seinen Freunden*. *seine* — Nominativ чи Akkusativ, *seinem* і *seiner* — однина."
+    },
+    {
+      "id": "dative-11",
+      "type": "choice",
+      "q": "Die Suppe schmeckt ___ Gast nicht.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*schmecken* бере Dativ — кому смакує; *der Gast* (гість) — чоловічий рід: *dem Gast*. Підмет тут *die Suppe*. *den* — Akkusativ, *der* — Nominativ, *das* — середній рід."
+    },
+    {
+      "id": "dative-12",
+      "type": "choice",
+      "q": "Wem schenkst du die Blumen? — ___ Oma.",
+      "options": [
+        "Meiner",
+        "Meine",
+        "Meinem",
+        "Meinen"
+      ],
+      "answer": 0,
+      "why": "На *wem?* відповідаємо в Dativ; *die Oma* — жіночий рід: *meiner Oma*. *Meine* — Nominativ чи Akkusativ, *Meinem* — чоловічий чи середній рід, *Meinen* — Akkusativ чоловічого роду."
+    },
+    {
+      "id": "dative-13",
+      "type": "fill",
+      "q": "Ich fahre mit ___ Straßenbahn.",
+      "answer": [
+        "der"
+      ],
+      "why": "Після *mit* — Dativ; *die Straßenbahn* — жіночий рід, тому *der*: *mit der Straßenbahn*.",
+      "hint": "(die Straßenbahn — трамвай; означений артикль)"
+    },
+    {
+      "id": "dative-14",
+      "type": "fill",
+      "q": "Er hilft ___ Freund.",
+      "answer": [
+        "seinem"
+      ],
+      "why": "*helfen* бере Dativ; *der Freund* — чоловічий рід: *sein* → *seinem*.",
+      "hint": "(sein Freund)"
+    },
+    {
+      "id": "dative-15",
+      "type": "fill",
+      "q": "Wir danken ___ Lehrerin.",
+      "answer": [
+        "unserer"
+      ],
+      "why": "*danken* бере Dativ; *die Lehrerin* — жіночий рід, тому закінчення *-er*: *unserer Lehrerin*.",
+      "hint": "(unsere Lehrerin)"
+    },
+    {
+      "id": "dative-16",
+      "type": "fill",
+      "q": "Der Ball gehört den ___.",
+      "answer": [
+        "Kindern"
+      ],
+      "why": "У множині Dativ — *den*, а іменник отримує *-n*: *den Kindern*.",
+      "hint": "(die Kinder)"
+    },
+    {
+      "id": "dative-17",
+      "type": "fill",
+      "q": "Ich gebe ___ Mann den Schlüssel.",
+      "answer": [
+        "einem"
+      ],
+      "why": "Кому даю — Dativ; *der Mann* — чоловічий рід: *ein* → *einem*. *den Schlüssel* (ключ) — що даю, Akkusativ.",
+      "hint": "(ein Mann)"
+    },
+    {
+      "id": "dative-18",
+      "type": "fill",
+      "q": "Sie geht jeden Tag ___ Schule.",
+      "answer": [
+        "zur",
+        "zu der"
+      ],
+      "why": "*zu* бере Dativ; *die Schule* → *der Schule*, а *zu der* зливається в *zur*: *zur Schule*.",
+      "hint": "(zu + die Schule)"
+    },
+    {
+      "id": "dative-19",
+      "type": "fill",
+      "q": "Lea schenkt ___ Vater ein Buch.",
+      "answer": [
+        "ihrem"
+      ],
+      "why": "Кому дарує — Dativ; *der Vater* — чоловічий рід: *ihr* → *ihrem*. *ein Buch* — що дарує, Akkusativ.",
+      "hint": "(ihr Vater)"
+    },
+    {
+      "id": "dative-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "gebe",
+        "dem",
+        "Kind",
+        "einen",
+        "Apfel"
+      ],
+      "answer": [
+        "Ich gebe dem Kind einen Apfel",
+        "Dem Kind gebe ich einen Apfel",
+        "Einen Apfel gebe ich dem Kind"
+      ],
+      "why": "Дієслово на другому місці. Усередині речення спершу людина (Dativ), потім річ (Akkusativ); на початок можна винести й підмет, і будь-який додаток.",
+      "hint": "Я даю дитині яблуко."
+    },
+    {
+      "id": "dative-21",
+      "type": "order",
+      "words": [
+        "Wir",
+        "fahren",
+        "mit",
+        "dem",
+        "Bus",
+        "zur",
+        "Arbeit"
+      ],
+      "answer": [
+        "Wir fahren mit dem Bus zur Arbeit",
+        "Mit dem Bus fahren wir zur Arbeit",
+        "Zur Arbeit fahren wir mit dem Bus"
+      ],
+      "why": "*mit dem Bus* і *zur Arbeit* — Dativ після *mit* і *zu*. Дієслово на другому місці, на першому — підмет чи одна з цих груп.",
+      "hint": "Ми їдемо на роботу автобусом."
+    },
+    {
+      "id": "dative-22",
+      "type": "order",
+      "words": [
+        "Gefällt",
+        "die",
+        "Stadt",
+        "deiner",
+        "Schwester"
+      ],
+      "answer": [
+        "Gefällt die Stadt deiner Schwester",
+        "Gefällt deiner Schwester die Stadt"
+      ],
+      "why": "*gefallen* бере Dativ: *deiner Schwester*; підмет — *die Stadt*. Дієслово на початку, бо це питання без питального слова.",
+      "hint": "Твоїй сестрі подобається місто?"
+    },
+    {
+      "id": "dative-23",
+      "type": "order",
+      "words": [
+        "Das",
+        "Handy",
+        "gehört",
+        "meinem",
+        "Bruder"
+      ],
+      "answer": [
+        "Das Handy gehört meinem Bruder",
+        "Meinem Bruder gehört das Handy"
+      ],
+      "why": "*gehören* бере Dativ: *meinem Bruder*. Дієслово на другому місці; на першому — підмет або додаток.",
+      "hint": "Телефон належить моєму братові."
+    }
+  ]
+}

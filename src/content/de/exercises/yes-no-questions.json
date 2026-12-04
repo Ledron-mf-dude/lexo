@@ -1,0 +1,302 @@
+{
+  "questions": [
+    {
+      "id": "yes-no-questions-1",
+      "type": "choice",
+      "q": "Оберіть питання до речення *Du hast heute Zeit.*",
+      "options": [
+        "Hast du heute Zeit?",
+        "Hast heute du Zeit?",
+        "Haben du heute Zeit?",
+        "Hat du heute Zeit?"
+      ],
+      "answer": 0,
+      "why": "Дієслово йде на перше місце, підмет *du* — одразу за ним, форма дієслова не змінюється: *Hast du heute Zeit?* *heute* між дієсловом і *du* не стоїть, а *haben* і *hat* — форми для інших осіб."
+    },
+    {
+      "id": "yes-no-questions-2",
+      "type": "choice",
+      "q": "___ du aus der Ukraine?",
+      "options": [
+        "Kommst",
+        "Kommt",
+        "Kommen",
+        "Komme"
+      ],
+      "answer": 0,
+      "why": "У питанні дієслово стоїть першим, але форма та сама, що й у твердженні: *du kommst* → *Kommst du…?* *Kommt* — для *er* чи *ihr*, *Kommen* — для *wir / Sie*, *Komme* — для *ich*."
+    },
+    {
+      "id": "yes-no-questions-3",
+      "type": "choice",
+      "q": "___ Sie Deutsch, Herr Weber?",
+      "options": [
+        "Sprechen",
+        "Sprichst",
+        "Spricht",
+        "Sprecht"
+      ],
+      "answer": 0,
+      "why": "З ввічливим *Sie* дієслово у формі множини: *Sprechen Sie Deutsch?* *Sprichst* — для *du*, *Spricht* — для *er*, *Sprecht* — для *ihr*."
+    },
+    {
+      "id": "yes-no-questions-4",
+      "type": "choice",
+      "q": "___ Anna heute zu Hause?",
+      "options": [
+        "Ist",
+        "Bist",
+        "Sind",
+        "Seid"
+      ],
+      "answer": 0,
+      "why": "«Анна вдома?» — у німецькій потрібне дієслово *sein*, і воно стоїть першим; *Anna* = *sie*: *Ist Anna zu Hause?* *Bist* — для *du*, *Sind* — для *wir / Sie*, *Seid* — для *ihr*."
+    },
+    {
+      "id": "yes-no-questions-5",
+      "type": "choice",
+      "q": "Оберіть правильне питання: «Ти рано встаєш?»",
+      "options": [
+        "Stehst du früh auf?",
+        "Aufstehst du früh?",
+        "Stehst auf du früh?",
+        "Du stehst auf früh?"
+      ],
+      "answer": 0,
+      "why": "Першим іде лише відмінюване *stehst*, префікс *auf* — у кінці: *Stehst du früh auf?* Префікс не стає на початок і не стоїть перед підметом."
+    },
+    {
+      "id": "yes-no-questions-6",
+      "type": "choice",
+      "q": "Оберіть правильне питання: «Ти вмієш готувати?»",
+      "options": [
+        "Kannst du kochen?",
+        "Kannst kochen du?",
+        "Kann du kochen?",
+        "Kochst du können?"
+      ],
+      "answer": 0,
+      "why": "Модальне дієслово — на початку, одразу за ним *du*, інфінітив — у кінці: *Kannst du kochen?* *Kann* — форма для *ich / er*; *kochen* не може стояти перед підметом."
+    },
+    {
+      "id": "yes-no-questions-7",
+      "type": "choice",
+      "q": "___ es hier einen Supermarkt?",
+      "options": [
+        "Gibt",
+        "Gibst",
+        "Geben",
+        "Ist"
+      ],
+      "answer": 0,
+      "why": "«Чи є тут…?» — *Gibt es hier…?*: *es gibt* у питанні стає *Gibt es*. *Gibst* — для *du*, *Geben* — для *wir / sie*; *Ist es hier einen Supermarkt* — помилка, бо після *sein* немає Akkusativ (*einen*)."
+    },
+    {
+      "id": "yes-no-questions-8",
+      "type": "choice",
+      "q": "Habt ihr schon ___?",
+      "options": [
+        "gegessen",
+        "essen",
+        "esst",
+        "isst"
+      ],
+      "answer": 0,
+      "why": "Perfekt: *habt* стоїть першим, а Partizip II *gegessen* — у кінці: *Habt ihr schon gegessen?* Інфінітив *essen* чи форми *esst*, *isst* після *haben* тут не вживають."
+    },
+    {
+      "id": "yes-no-questions-9",
+      "type": "choice",
+      "q": "Оберіть питання до речення *Tom arbeitet heute.*",
+      "options": [
+        "Arbeitet Tom heute?",
+        "Arbeitest Tom heute?",
+        "Arbeit Tom heute?",
+        "Tom heute arbeitet?"
+      ],
+      "answer": 0,
+      "why": "Дієслово першим, форма та сама: *Tom arbeitet* → *Arbeitet Tom heute?* *Arbeitest* — для *du*, *Arbeit* — іменник «робота», а дієслово в кінці питання не ставлять."
+    },
+    {
+      "id": "yes-no-questions-10",
+      "type": "choice",
+      "q": "Möchten Sie einen Kaffee ___?",
+      "options": [
+        "trinken",
+        "trinkt",
+        "trinkst"
+      ],
+      "answer": 0,
+      "why": "Після *möchten* — інфінітив у кінці: *Möchten Sie einen Kaffee trinken?* Змінюється лише *möchten*; *trinkt* і *trinkst* — особові форми."
+    },
+    {
+      "id": "yes-no-questions-11",
+      "type": "choice",
+      "q": "___ ihr am Wochenende nach Köln?",
+      "options": [
+        "Fahrt",
+        "Fährt",
+        "Fahren",
+        "Fährst"
+      ],
+      "answer": 0,
+      "why": "З *ihr* — *fahrt*, без умлаута, і в питанні воно стоїть першим: *Fahrt ihr nach Köln?* *Fährt* — для *er*, *Fahren* — для *wir / Sie*, *Fährst* — для *du*."
+    },
+    {
+      "id": "yes-no-questions-12",
+      "type": "choice",
+      "q": "Rufst du deine Mutter heute ___?",
+      "options": [
+        "an",
+        "anrufen",
+        "rufst"
+      ],
+      "answer": 0,
+      "why": "*anrufen* — відокремлюване дієслово: *rufst* стоїть першим, префікс *an* — у кінці: *Rufst du deine Mutter heute an?* Інфінітив чи друге *rufst* тут не потрібні."
+    },
+    {
+      "id": "yes-no-questions-13",
+      "type": "choice",
+      "q": "Оберіть питання: «Ви з Берліна?» (ввічливо)",
+      "options": [
+        "Kommen Sie aus Berlin?",
+        "Kommt Sie aus Berlin?",
+        "Kommen aus Berlin Sie?",
+        "Kommst Sie aus Berlin?"
+      ],
+      "answer": 0,
+      "why": "З *Sie* — форма множини *kommen*, і *Sie* стоїть одразу після дієслова: *Kommen Sie aus Berlin?* *Kommt* і *Kommst* — форми інших осіб."
+    },
+    {
+      "id": "yes-no-questions-14",
+      "type": "fill",
+      "q": "___ (haben) du einen Bruder?",
+      "answer": [
+        "Hast"
+      ],
+      "why": "*haben* у *du* — *hast*, і в питанні воно стоїть першим: *Hast du einen Bruder?*"
+    },
+    {
+      "id": "yes-no-questions-15",
+      "type": "fill",
+      "q": "___ (sein) Sie Frau Klein?",
+      "answer": [
+        "Sind"
+      ],
+      "why": "З ввічливим *Sie* — *sind*: *Sind Sie Frau Klein?* Дієслово стоїть першим."
+    },
+    {
+      "id": "yes-no-questions-16",
+      "type": "fill",
+      "q": "___ (wohnen) Lea in Hamburg?",
+      "answer": [
+        "Wohnt"
+      ],
+      "why": "*Lea* = *sie*: *sie wohnt*. У питанні та сама форма стоїть першою: *Wohnt Lea in Hamburg?*"
+    },
+    {
+      "id": "yes-no-questions-17",
+      "type": "fill",
+      "q": "___ (sprechen) dein Vater Englisch?",
+      "answer": [
+        "Spricht"
+      ],
+      "why": "*sprechen* у *er* — *spricht* (*e → i*); у питанні воно стоїть першим, далі підмет *dein Vater*."
+    },
+    {
+      "id": "yes-no-questions-18",
+      "type": "fill",
+      "q": "Kaufst du heute ___?",
+      "answer": [
+        "ein"
+      ],
+      "why": "*einkaufen* — відокремлюване: *kaufst* стоїть першим, префікс *ein* — у кінці: *Kaufst du heute ein?*",
+      "hint": "(einkaufen)"
+    },
+    {
+      "id": "yes-no-questions-19",
+      "type": "fill",
+      "q": "Siehst du heute Abend ___?",
+      "answer": [
+        "fern"
+      ],
+      "why": "*fernsehen* — відокремлюване: *siehst* стоїть першим, *fern* — у кінці: *Siehst du heute Abend fern?*",
+      "hint": "(fernsehen)"
+    },
+    {
+      "id": "yes-no-questions-20",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "heute",
+        "Zeit"
+      ],
+      "answer": [
+        "Hast du heute Zeit"
+      ],
+      "why": "Дієслово першим, одразу за ним *du*, далі решта: *Hast du heute Zeit?*",
+      "hint": "Ти маєш сьогодні час?"
+    },
+    {
+      "id": "yes-no-questions-21",
+      "type": "order",
+      "words": [
+        "Sprechen",
+        "Sie",
+        "Deutsch"
+      ],
+      "answer": [
+        "Sprechen Sie Deutsch"
+      ],
+      "why": "Ввічливе питання: дієслово у формі множини першим, за ним *Sie*.",
+      "hint": "Ви говорите німецькою?"
+    },
+    {
+      "id": "yes-no-questions-22",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "gut",
+        "schwimmen"
+      ],
+      "answer": [
+        "Kannst du gut schwimmen"
+      ],
+      "why": "Модальне дієслово першим, інфінітив *schwimmen* — у кінці.",
+      "hint": "Ти добре плаваєш?"
+    },
+    {
+      "id": "yes-no-questions-23",
+      "type": "order",
+      "words": [
+        "Stehst",
+        "du",
+        "morgen",
+        "früh",
+        "auf"
+      ],
+      "answer": [
+        "Stehst du morgen früh auf"
+      ],
+      "why": "Відмінюване *stehst* першим, префікс *auf* — у самому кінці.",
+      "hint": "Ти завтра рано встаєш?"
+    },
+    {
+      "id": "yes-no-questions-24",
+      "type": "order",
+      "words": [
+        "Ist",
+        "Anna",
+        "zu",
+        "Hause"
+      ],
+      "answer": [
+        "Ist Anna zu Hause"
+      ],
+      "why": "*sein* стоїть першим, за ним підмет *Anna*, далі *zu Hause*.",
+      "hint": "Анна вдома?"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "questions": [
+    {
+      "id": "articles-1",
+      "type": "choice",
+      "q": "Ich habe ___ Katze. Die Katze heißt Mimi.",
+      "options": [
+        "eine",
+        "die",
+        "ein",
+        "— (без артикля)"
+      ],
+      "answer": 0,
+      "why": "Кішка з'являється вперше, тому неозначений артикль; *die Katze* — жіночий рід: *eine Katze*. *die* — для вже відомої кішки (як у другому реченні), *ein* — чоловічий чи середній рід, а без артикля одна річ не стоїть."
+    },
+    {
+      "id": "articles-2",
+      "type": "choice",
+      "q": "Ich habe eine Katze. ___ Katze heißt Mimi.",
+      "options": [
+        "Die",
+        "Eine",
+        "Ein",
+        "Der"
+      ],
+      "answer": 0,
+      "why": "Про кішку вже сказали, тепер вона відома — означений артикль: *Die Katze heißt Mimi.* *Eine* звучало б так, ніби це інша, нова кішка; *Ein* і *Der* — не жіночий рід."
+    },
+    {
+      "id": "articles-3",
+      "type": "choice",
+      "q": "___ Sonne scheint heute.",
+      "options": [
+        "Die",
+        "Eine",
+        "Ein",
+        "— (без артикля)"
+      ],
+      "answer": 0,
+      "why": "Сонце одне, тому означений артикль: *Die Sonne scheint.* *Eine Sonne* означало б «якесь одне сонце з багатьох»; без артикля іменник в однині тут не вживають."
+    },
+    {
+      "id": "articles-4",
+      "type": "choice",
+      "q": "Was ist er von Beruf? — Er ist ___.",
+      "options": [
+        "Koch",
+        "der Koch",
+        "einen Koch"
+      ],
+      "answer": 0,
+      "why": "Професія після *sein* — без артикля: *Er ist Koch.* *der Koch* — «той самий кухар», а не професія; *einen* — Akkusativ, а після *sein* Akkusativ не буває."
+    },
+    {
+      "id": "articles-5",
+      "type": "choice",
+      "q": "Ich kaufe heute ___ Äpfel.",
+      "options": [
+        "— (без артикля)",
+        "eine",
+        "ein",
+        "einen"
+      ],
+      "answer": 0,
+      "why": "*Äpfel* — множина, а неозначеного артикля в множині немає: *Ich kaufe Äpfel.* *eine, ein, einen* — лише для однини: *einen Apfel*."
+    },
+    {
+      "id": "articles-6",
+      "type": "choice",
+      "q": "Entschuldigung, gibt es hier ___ Apotheke?",
+      "options": [
+        "eine",
+        "die",
+        "ein",
+        "— (без артикля)"
+      ],
+      "answer": 0,
+      "why": "Питаємо про будь-яку аптеку, яку ще не знаємо, — *eine Apotheke* (*die Apotheke* — жіночий рід). Після *es gibt* означений артикль тут не вживають, *ein* — не жіночий рід, а без артикля одна річ не стоїть."
+    },
+    {
+      "id": "articles-7",
+      "type": "choice",
+      "q": "Ich spreche ___ und Deutsch.",
+      "options": [
+        "Ukrainisch",
+        "das Ukrainisch",
+        "ein Ukrainisch"
+      ],
+      "answer": 0,
+      "why": "Назви мов після *sprechen, lernen, können* — без артикля: *Ich spreche Ukrainisch und Deutsch.* Так само, як *Deutsch* у цьому реченні."
+    },
+    {
+      "id": "articles-8",
+      "type": "choice",
+      "q": "Was ist das? — Das ist ___ Lampe.",
+      "options": [
+        "eine",
+        "ein",
+        "einen",
+        "— (без артикля)"
+      ],
+      "answer": 0,
+      "why": "На питання «Що це?» називаємо річ з неозначеним артиклем; *die Lampe* — жіночий рід: *eine Lampe*. *ein* — чоловічий чи середній рід, *einen* — Akkusativ (після *sein* його немає), а без артикля тут не можна."
+    },
+    {
+      "id": "articles-9",
+      "type": "choice",
+      "q": "Kinder trinken gern ___ Milch.",
+      "options": [
+        "— (без артикля)",
+        "ein",
+        "einen",
+        "der"
+      ],
+      "answer": 0,
+      "why": "Речовина взагалі, без кількості, — без артикля: *Kinder trinken gern Milch.* *die Milch* — жіночий рід, тому *ein* і *einen* не підходять, а *der* тут був би Dativ."
+    },
+    {
+      "id": "articles-10",
+      "type": "choice",
+      "q": "Lukas wohnt in ___ Berlin.",
+      "options": [
+        "— (без артикля)",
+        "dem",
+        "das",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Назви міст — без артикля: *Lukas wohnt in Berlin.* Артикль з'являється лише з прикметником (*im schönen Berlin*), а в простому реченні — ні."
+    },
+    {
+      "id": "articles-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich habe ein Fahrrad.",
+        "Ich habe Fahrrad.",
+        "Ich habe eine Fahrrad.",
+        "Ich habe einen Fahrrad."
+      ],
+      "answer": 0,
+      "why": "Одна річ в однині потребує артикля: *Ich habe ein Fahrrad.* *das Fahrrad* — середній рід, тому *ein*, а не *eine* чи *einen*."
+    },
+    {
+      "id": "articles-12",
+      "type": "choice",
+      "q": "Entschuldigung, wo ist ___ Bahnhof?",
+      "options": [
+        "der",
+        "den",
+        "einen",
+        "— (без артикля)"
+      ],
+      "answer": 0,
+      "why": "Питаємо про вокзал цього міста — відому річ, тому *der Bahnhof*. Після *sein* — Nominativ, тому не *den* і не *einen*; без артикля іменник в однині тут не стоїть."
+    },
+    {
+      "id": "articles-13",
+      "type": "fill",
+      "q": "Ich habe einen Sohn und eine Tochter. ___ Sohn heißt Max.",
+      "answer": [
+        "Der"
+      ],
+      "why": "Сина вже названо, тепер він відомий — означений артикль: *Der Sohn heißt Max.*",
+      "hint": "(der Sohn; артикль)"
+    },
+    {
+      "id": "articles-14",
+      "type": "fill",
+      "q": "Wir kaufen ___ Auto.",
+      "answer": [
+        "ein"
+      ],
+      "why": "Машина нова, одна з багатьох — неозначений артикль; *das Auto* — середній рід, тому *ein Auto*.",
+      "hint": "(das Auto; ще невідомо, яке)"
+    },
+    {
+      "id": "articles-15",
+      "type": "fill",
+      "q": "Mein Vater ist ___.",
+      "answer": [
+        "Arzt"
+      ],
+      "why": "Професія після *sein* — без артикля: *Mein Vater ist Arzt.*",
+      "hint": "(лікар)"
+    },
+    {
+      "id": "articles-16",
+      "type": "fill",
+      "q": "Lukas spricht gut ___.",
+      "answer": [
+        "Englisch"
+      ],
+      "why": "Назва мови — без артикля і з великої літери: *Er spricht gut Englisch.*",
+      "hint": "(англійська мова)"
+    },
+    {
+      "id": "articles-17",
+      "type": "fill",
+      "q": "___ Mond ist heute sehr hell.",
+      "answer": [
+        "Der"
+      ],
+      "why": "Місяць на небі один, тому означений артикль: *Der Mond ist hell.*",
+      "hint": "(der Mond; місяць на небі)"
+    },
+    {
+      "id": "articles-18",
+      "type": "fill",
+      "q": "Ich habe eine Wohnung. ___ Wohnung ist klein.",
+      "answer": [
+        "Die"
+      ],
+      "why": "Квартиру вже згадали, тож у другому реченні вона відома: *Die Wohnung ist klein.*",
+      "hint": "(die Wohnung; артикль)"
+    },
+    {
+      "id": "articles-19",
+      "type": "fill",
+      "q": "Ich esse jeden Morgen ___ Apfel.",
+      "answer": [
+        "einen"
+      ],
+      "why": "Одне яблуко, будь-яке — неозначений артикль; після *essen* чоловічий рід в Akkusativ: *einen Apfel*.",
+      "hint": "(der Apfel; один)"
+    },
+    {
+      "id": "articles-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "trinke",
+        "gern",
+        "Tee",
+        "mit",
+        "Milch"
+      ],
+      "answer": [
+        "Ich trinke gern Tee mit Milch",
+        "Tee mit Milch trinke ich gern"
+      ],
+      "why": "Речовини без кількості — без артикля: *Tee*, *Milch*. Дієслово на другому місці.",
+      "hint": "Я люблю чай з молоком."
+    },
+    {
+      "id": "articles-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "ist",
+        "Koch",
+        "in",
+        "Berlin"
+      ],
+      "answer": [
+        "Er ist Koch in Berlin",
+        "In Berlin ist er Koch"
+      ],
+      "why": "Професія після *sein* і назва міста — без артикля. Дієслово на другому місці.",
+      "hint": "Він кухар у Берліні."
+    },
+    {
+      "id": "articles-22",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "eine",
+        "Schwester"
+      ],
+      "answer": [
+        "Hast du eine Schwester"
+      ],
+      "why": "Питаємо про якусь сестру, ще невідому, — *eine Schwester*. Дієслово на початку, бо питання без питального слова.",
+      "hint": "У тебе є сестра?"
+    },
+    {
+      "id": "articles-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "brauchen",
+        "Brot",
+        "und",
+        "Milch"
+      ],
+      "answer": [
+        "Wir brauchen Brot und Milch",
+        "Wir brauchen Milch und Brot",
+        "Brot und Milch brauchen wir"
+      ],
+      "why": "Продукти без кількості — без артикля. В українській «нам потрібні», а в німецькій підмет *wir*.",
+      "hint": "Нам потрібні хліб і молоко."
+    }
+  ]
+}

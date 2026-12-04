@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "clock-time-1",
+      "type": "choice",
+      "q": "14:30 — розмовно: Es ist ___.",
+      "options": [
+        "halb drei",
+        "halb zwei",
+        "zwei halb",
+        "drei halb"
+      ],
+      "answer": 0,
+      "why": "*halb* рахується до наступної години: 2:30 — це половина третьої, *halb drei*. *halb zwei* — 1:30; *zwei halb* і *drei halb* так не кажуть: *halb* стоїть перед числом."
+    },
+    {
+      "id": "clock-time-2",
+      "type": "choice",
+      "q": "8:15 — розмовно: Es ist ___ acht.",
+      "options": [
+        "Viertel nach",
+        "Viertel vor",
+        "halb",
+        "fünf nach"
+      ],
+      "answer": 0,
+      "why": "15 хвилин після восьмої — *Viertel nach acht*. *Viertel vor acht* — 7:45, *halb acht* — 7:30, *fünf nach acht* — 8:05."
+    },
+    {
+      "id": "clock-time-3",
+      "type": "choice",
+      "q": "6:45 — розмовно: Es ist Viertel ___ sieben.",
+      "options": [
+        "vor",
+        "nach",
+        "um"
+      ],
+      "answer": 0,
+      "why": "До сьомої лишається 15 хвилин — *Viertel vor sieben*. *Viertel nach sieben* — 7:15; *Viertel um* так не кажуть."
+    },
+    {
+      "id": "clock-time-4",
+      "type": "choice",
+      "q": "10:25 — розмовно: Es ist fünf vor ___.",
+      "options": [
+        "halb elf",
+        "halb zehn",
+        "elf",
+        "zehn"
+      ],
+      "answer": 0,
+      "why": "10:25 — за п'ять хвилин *halb elf* (10:30): *fünf vor halb elf*. *fünf vor halb zehn* — 9:25, *fünf vor elf* — 10:55, *fünf vor zehn* — 9:55."
+    },
+    {
+      "id": "clock-time-5",
+      "type": "choice",
+      "q": "Der Zug kommt ___ 17:10.",
+      "options": [
+        "um",
+        "am",
+        "im",
+        "in"
+      ],
+      "answer": 0,
+      "why": "Перед точним часом — *um*: *um siebzehn Uhr zehn*. *am* ставлять перед днями (*am Montag*), *im* — перед місяцями (*im Mai*), *in* з годиною тут не вживають."
+    },
+    {
+      "id": "clock-time-6",
+      "type": "choice",
+      "q": "___ ist es? — Es ist halb vier.",
+      "options": [
+        "Wie spät",
+        "Wie viel Stunde",
+        "Welche Uhr",
+        "Wann"
+      ],
+      "answer": 0,
+      "why": "Котру годину питають *Wie spät ist es?* (або *Wie viel Uhr ist es?*). *Stunde* — тривалість, *Welche Uhr* — «який годинник», а *Wann ist es?* не питає про час на годиннику."
+    },
+    {
+      "id": "clock-time-7",
+      "type": "choice",
+      "q": "Der Film dauert zwei ___.",
+      "options": [
+        "Stunden",
+        "Uhr",
+        "Uhren",
+        "Stunde"
+      ],
+      "answer": 0,
+      "why": "Тривалість — *Stunde*, а після *zwei* множина: *zwei Stunden*. *Uhr* — час на годиннику (*um zwei Uhr*), *Uhren* — годинники, *Stunde* — однина."
+    },
+    {
+      "id": "clock-time-8",
+      "type": "choice",
+      "q": "13:00 — Es ist ___.",
+      "options": [
+        "ein Uhr",
+        "eins Uhr",
+        "einer Uhr"
+      ],
+      "answer": 0,
+      "why": "Перед *Uhr* кажуть *ein*: *Es ist ein Uhr.* Без *Uhr* — *Es ist eins.* *eins Uhr* і *einer Uhr* — помилки."
+    },
+    {
+      "id": "clock-time-9",
+      "type": "choice",
+      "q": "19:30 — офіційно: neunzehn Uhr ___.",
+      "options": [
+        "dreißig",
+        "halb",
+        "halb acht"
+      ],
+      "answer": 0,
+      "why": "В офіційному часі після *Uhr* називають хвилини числом: *neunzehn Uhr dreißig*. *halb* належить до розмовного часу і не стоїть після *Uhr*."
+    },
+    {
+      "id": "clock-time-10",
+      "type": "choice",
+      "q": "9:50 — розмовно: Es ist zehn ___ zehn.",
+      "options": [
+        "vor",
+        "nach",
+        "halb"
+      ],
+      "answer": 0,
+      "why": "До десятої лишається 10 хвилин — *zehn vor zehn*. *zehn nach zehn* — 10:10; *zehn halb zehn* так не кажуть."
+    },
+    {
+      "id": "clock-time-11",
+      "type": "choice",
+      "q": "4:35 — розмовно: Es ist fünf nach ___.",
+      "options": [
+        "halb fünf",
+        "halb vier",
+        "vier",
+        "fünf"
+      ],
+      "answer": 0,
+      "why": "4:35 — п'ять хвилин після 4:30, тобто після *halb fünf*: *fünf nach halb fünf*. *fünf nach halb vier* — 3:35, *fünf nach vier* — 4:05, *fünf nach fünf* — 5:05."
+    },
+    {
+      "id": "clock-time-12",
+      "type": "choice",
+      "q": "Wann beginnt der Kurs? — ___ neun Uhr.",
+      "options": [
+        "Um",
+        "Am",
+        "Es ist",
+        "Im"
+      ],
+      "answer": 0,
+      "why": "На *wann?* з точним часом відповідаємо з *um*: *Um neun Uhr.* *Es ist* — котра зараз, а не коли щось почнеться; *am* і *im* — для днів і місяців."
+    },
+    {
+      "id": "clock-time-13",
+      "type": "fill",
+      "q": "Es ist 7:30. Es ist ___ acht.",
+      "answer": [
+        "halb"
+      ],
+      "why": "7:30 — половина до восьмої: *halb acht*. *halb* рахується до наступної години."
+    },
+    {
+      "id": "clock-time-14",
+      "type": "fill",
+      "q": "Es ist 11:15. Es ist ___ nach elf.",
+      "answer": [
+        "Viertel"
+      ],
+      "why": "15 хвилин — *Viertel*: *Viertel nach elf*."
+    },
+    {
+      "id": "clock-time-15",
+      "type": "fill",
+      "q": "Der Unterricht beginnt ___ halb neun.",
+      "answer": [
+        "um"
+      ],
+      "why": "О котрій щось починається — *um* + час: *um halb neun*."
+    },
+    {
+      "id": "clock-time-16",
+      "type": "fill",
+      "q": "Wie ___ ist es? — Es ist drei.",
+      "answer": [
+        "spät"
+      ],
+      "why": "Котру годину питають *Wie spät ist es?* (*spät* — пізно). Інший варіант — *Wie viel Uhr ist es?*, але він займає два слова."
+    },
+    {
+      "id": "clock-time-17",
+      "type": "fill",
+      "q": "Es ist 12:50. Es ist zehn ___ eins.",
+      "answer": [
+        "vor"
+      ],
+      "why": "До першої лишається 10 хвилин — *zehn vor eins*."
+    },
+    {
+      "id": "clock-time-18",
+      "type": "fill",
+      "q": "Ich arbeite acht ___ am Tag.",
+      "answer": [
+        "Stunden"
+      ],
+      "why": "Тривалість — *Stunde*, після *acht* — множина: *acht Stunden*. *Uhr* — лише час на годиннику.",
+      "hint": "(години, тривалість)"
+    },
+    {
+      "id": "clock-time-19",
+      "type": "fill",
+      "q": "18:20 — офіційно: achtzehn Uhr ___.",
+      "answer": [
+        "zwanzig"
+      ],
+      "why": "Офіційно: година, *Uhr*, хвилини: *achtzehn Uhr zwanzig*."
+    },
+    {
+      "id": "clock-time-20",
+      "type": "order",
+      "words": [
+        "Der",
+        "Film",
+        "beginnt",
+        "um",
+        "halb",
+        "acht"
+      ],
+      "answer": [
+        "Der Film beginnt um halb acht",
+        "Um halb acht beginnt der Film"
+      ],
+      "why": "*um halb acht* — о 7:30. Дієслово на другому місці; на першому — підмет або час.",
+      "hint": "Фільм починається о пів на восьму."
+    },
+    {
+      "id": "clock-time-21",
+      "type": "order",
+      "words": [
+        "Wie",
+        "spät",
+        "ist",
+        "es"
+      ],
+      "answer": [
+        "Wie spät ist es"
+      ],
+      "why": "*Wie spät* — питальна група, далі дієслово *ist* і *es*.",
+      "hint": "Котра година?"
+    },
+    {
+      "id": "clock-time-22",
+      "type": "order",
+      "words": [
+        "Um",
+        "wie",
+        "viel",
+        "Uhr",
+        "kommst",
+        "du"
+      ],
+      "answer": [
+        "Um wie viel Uhr kommst du"
+      ],
+      "why": "*Um wie viel Uhr* — «о котрій», ціла питальна група на першому місці, далі дієслово й підмет.",
+      "hint": "О котрій ти прийдеш?"
+    },
+    {
+      "id": "clock-time-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "ist",
+        "Viertel",
+        "vor",
+        "drei"
+      ],
+      "answer": [
+        "Es ist Viertel vor drei"
+      ],
+      "why": "*Es ist* + час: *Viertel vor drei* — 2:45.",
+      "hint": "Зараз за чверть третя."
+    },
+    {
+      "id": "clock-time-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "stehe",
+        "um",
+        "sieben",
+        "Uhr",
+        "auf"
+      ],
+      "answer": [
+        "Ich stehe um sieben Uhr auf",
+        "Um sieben Uhr stehe ich auf"
+      ],
+      "why": "*um sieben Uhr* — о котрій; дієслово *stehe* на другому місці, префікс *auf* — у кінці.",
+      "hint": "Я встаю о сьомій."
+    }
+  ]
+}
