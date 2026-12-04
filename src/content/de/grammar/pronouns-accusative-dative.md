@@ -41,7 +41,7 @@ tags: [mich, dich, ihn, uns, euch, mir, dir, ihm, ihr, ihnen, Ihnen, займе�
 - *Ich rufe **dich** morgen **an**.* — Я подзвоню тобі завтра.
 - *Holst du **uns** vom Bahnhof ab?* — Ти забереш нас з вокзалу?
 
-Зверніть увагу на *anrufen* і *fragen*: українською «дзвонити **тобі**», «питати **тебе**», а німецькою обидва — з Akkusativ: *Ich rufe **dich** an. Ich frage **dich**.*
+Зверніть увагу на *anrufen*: українською «дзвонити **тобі**» (кому?), а німецькою — Akkusativ: *Ich rufe **dich** an.* *fragen* теж бере Akkusativ, як і «питати **тебе**»: *Ich frage **dich**.*
 
 ## Dativ: mir, dir, ihm
 

@@ -93,7 +93,7 @@ tags: [Imperativ, komm, kommen Sie, bitte, sei, seid, seien Sie, nimm, iss, lies
 ## Пастки перекладу
 
 - «Візьми!» — ***Nimm**!*, не *Nehm!*: голосна така, як у *du nimmst*.
-- «Будь уважний!» — ***Sei** vorsichtig!*, не *Bist vorsichtig!*: від *sein* окрема форма.
+- «Будь обережний!» — ***Sei** vorsichtig!*, не *Bist vorsichtig!*: від *sein* окрема форма.
 - «Зачекайте, будь ласка» до незнайомої людини — ***Warten Sie** bitte!* Форма *Wartet!* — до кількох друзів, а не ввічлива.
 - «Ти зачини вікно!» — *Mach das Fenster zu!* без *du*: займенник в імперативі для *du* не ставлять.
 - «Іди сюди!» — ***Komm** her!*: рух до того, хто говорить, — *kommen*, а не *gehen*.
