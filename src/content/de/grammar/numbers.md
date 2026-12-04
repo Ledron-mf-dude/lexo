@@ -66,7 +66,7 @@ tags: [Zahlen, null, eins, zwölf, sechzehn, siebzehn, zwanzig, dreißig, einund
 
 ## Ціни й роки
 
-**Ціни.** Спочатку евро, потім центи, а слово *Cent* зазвичай не кажуть:
+**Ціни.** Спочатку євро, потім центи, а слово *Cent* зазвичай не кажуть:
 
 - *3,50 €* — *drei Euro fünfzig*
 - *1,20 €* — *ein Euro zwanzig*

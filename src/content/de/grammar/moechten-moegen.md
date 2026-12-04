@@ -89,7 +89,7 @@ tags: [möchten, mögen, gern, gerne, ich möchte, ich mag, möchte, mag, magst,
 
 ## Пастки перекладу
 
-- «Я люблю плавати» — *Ich schwimme **gern***, а не *Ich mag schwimmen*.
+- «Я люблю плавати» — *Ich schwimme **gern***: так кажуть найчастіше, а *Ich mag schwimmen* звучить незграбно.
 - «Мені подобається Берлін» — ***Ich** mag Berlin*: підмет *ich*, а не *mir*.
 - «Я хочу каву» в кафе — *Ich **möchte** einen Kaffee*: *will* звучить як вимога.
 - «Він хоче чаю» — *Er **möchte** einen Tee*: без *-t*, як і *ich möchte*.

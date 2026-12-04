@@ -79,7 +79,7 @@ tags: [nicht, kein, keine, keinen, sondern, nie, nichts, niemand, Negation, за
 - «У мене немає часу» — *Ich habe **keine** Zeit*: «немає» = *kein*, а не *nicht*.
 - «Я не студент» — *Ich bin **kein** Student*: професія без артикля, тому *kein*.
 - «Я нічого не знаю» — *Ich weiß **nichts***: одне заперечення, без *nicht*.
-- «Ніхто не прийшов» — ***Niemand** kommt* (у теперішньому), теж без *nicht*.
+- «Ніхто не приходить» — ***Niemand** kommt*, теж без *nicht*.
 - «Не в Берліні, а в Мюнхені» — *nicht in Berlin, **sondern** in München*: «а» = *sondern*.
 - «Я не встаю рано» — *Ich stehe **nicht** früh **auf***: префікс *auf* однаково йде в кінець.
 
@@ -92,7 +92,7 @@ tags: [nicht, kein, keine, keinen, sondern, nie, nichts, niemand, Negation, за
 - ✗ *Das ist kein mein Buch.* → ✓ *Das ist **nicht** mein Buch.*
 - ✗ *Ich kann kommen nicht.* → ✓ *Ich kann **nicht** kommen.*
 - ✗ *Ich stehe nicht auf früh.* → ✓ *Ich stehe **nicht** früh **auf**.*
-- ✗ *Ich sehe nicht nichts.* → ✓ *Ich sehe **nichts**.*
-- ✗ *Niemand kommt nicht.* → ✓ ***Niemand** kommt.*
-- ✗ *Er ist nicht kein Lehrer.* → ✓ *Er ist **kein** Lehrer.*
+- ✗ *Es ist dunkel, ich sehe nicht nichts.* → ✓ *Es ist dunkel, ich sehe **nichts**.*
+- ✗ *Niemand ist nicht zu Hause, alle sind weg.* → ✓ ***Niemand** ist zu Hause, alle sind weg.*
+- ✗ *Er ist nicht kein Lehrer, er ist Arzt.* → ✓ *Er ist **kein** Lehrer, er ist Arzt.*
 - ✗ *Ich komme nicht aus Polen, aber aus der Ukraine.* → ✓ *Ich komme nicht aus Polen, **sondern** aus der Ukraine.*
