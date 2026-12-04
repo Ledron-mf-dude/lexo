@@ -21,6 +21,7 @@ const Placement = lazyPage(() => import('./pages/Placement'))
 const Writing = lazyPage(() => import('./pages/Writing'))
 const Reading = lazyPage(() => import('./pages/Reading'))
 const ReadingText = lazyPage(() => import('./pages/ReadingText'))
+const LegacyImport = lazyPage(() => import('./pages/LegacyImport'))
 
 // Shown while a lazily loaded section (grammar, statistics) downloads.
 const loading = <p className="animate-pulse text-white/55">Завантаження…</p>
@@ -47,6 +48,7 @@ export default function App() {
               <Route path="reading" element={<Suspense fallback={loading}><Reading /></Suspense>} />
               <Route path="reading/:slug" element={<Suspense fallback={loading}><ReadingText /></Suspense>} />
               <Route path="account" element={<Account />} />
+              <Route path="account/import" element={<Suspense fallback={loading}><LegacyImport /></Suspense>} />
               <Route path="tags" element={<Tags />} />
               <Route path="stats" element={<Suspense fallback={loading}><Stats /></Suspense>} />
               <Route path="*" element={<Navigate to="/practice" replace />} />

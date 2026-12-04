@@ -1,7 +1,7 @@
 import QuizSettings from '../components/QuizSettings'
 import CloudAccount from '../components/CloudAccount'
+import DataSafety from '../components/DataSafety'
 import { useTags, useWords } from '../lib/queries'
-import { downloadText, wordsToText } from '../lib/wordsExport'
 import { canSpeak, setAutoSpeak, speak, useAutoSpeak } from '../lib/speech'
 import { useTitle } from '../lib/useTitle'
 import { setAccent, useAccent } from '../lib/accent'
@@ -11,22 +11,17 @@ export default function Account() {
   useTitle('Акаунт')
   const words = useWords()
   const tags = useTags()
-  const ready = words.data !== undefined && tags.data !== undefined
   const autoSpeak = useAutoSpeak()
   const accent = useAccent()
   const theme = themePref.use()
-
-  function exportWords() {
-    if (!words.data || !tags.data) return
-    const date = new Date().toISOString().slice(0, 10)
-    downloadText(`lexo-words-${date}.txt`, wordsToText(words.data, tags.data))
-  }
 
   return (
     <section className="page-text space-y-5">
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Акаунт</h1>
 
       <CloudAccount />
+
+      <DataSafety words={words.data} tags={tags.data} />
 
       <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
         <span>
@@ -80,17 +75,6 @@ export default function Account() {
         <h2 className="text-lg font-light">Граматичні вправи</h2>
         <p className="text-sm text-white/50">Скільки запитань давати за одне коло теми і чи переходити далі самому після правильної відповіді. Налаштування діє на цьому пристрої.</p>
         <QuizSettings deckSize />
-      </div>
-
-      <div className="glass space-y-3 rounded-3xl p-6">
-        <h2 className="text-lg font-light">Резервна копія словника</h2>
-        <p className="text-sm text-white/50">
-          Завантажує слова, переклади й теги (без прогресу вивчення) у текстовий файл. Його можна імпортувати назад на сторінці «Слова» або
-          передати іншій людині.
-        </p>
-        <button onClick={exportWords} disabled={!ready} className="btn-ghost">
-          {ready ? `Експортувати слова (${words.data!.length})` : 'Завантаження…'}
-        </button>
       </div>
     </section>
   )

@@ -1,7 +1,11 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-dom'
 import ErrorBoundary from './ErrorBoundary'
+import GuestDataHint from './GuestDataHint'
 import OfflineBanner from './OfflineBanner'
+
+/** Pages that show the guest's «keep your data» hint: the start pages, not quizzes or articles. */
+const HINT_PAGES = new Set(['/practice', '/words', '/grammar'])
 
 const navItems = [
   { to: '/practice', label: 'Практика', icon: '◐' },
@@ -92,6 +96,7 @@ export default function Layout() {
         {/* Keyed by page: a crash in one page does not stay on screen after navigating to another. */}
         <ErrorBoundary key={pathname}>
           <OfflineBanner />
+          {HINT_PAGES.has(pathname) && <GuestDataHint />}
           <Outlet />
         </ErrorBoundary>
       </main>

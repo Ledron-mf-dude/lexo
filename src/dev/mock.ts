@@ -1,11 +1,14 @@
 import { BUILT_IN } from '../lib/tagTaxonomy'
 import { all, clearAll, flush, put, ready } from '../lib/store/local'
 import { freshProgress } from '../lib/store/model'
+import { installLegacyMock } from './legacyMock'
 
 // Local-only preview data: open http://localhost:5173/lexo/?mock=1 in `npm run dev`. Never active in production builds.
 // The store then works on its own IndexedDB database (`lexo-mock`, see lib/store/local.ts), so a real dictionary
 // on this device is never touched. It is filled once and keeps changes across reloads; `__lexoMockReset()` refills it.
 if (import.meta.env.DEV && new URLSearchParams(location.search).has('mock')) {
+  // The old Supabase project of «Перенести дані зі старого акаунта», faked.
+  installLegacyMock()
   const DAY = 86_400_000
   const base = [
     ['get up', 'вставати', 'to rise from bed', 'I usually get up at seven o’clock in the morning.'],

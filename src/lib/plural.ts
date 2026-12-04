@@ -25,5 +25,7 @@ export const ARTICLE = ['стаття', 'статті', 'статей'] as const
 export const TAG = ['тег', 'теги', 'тегів'] as const
 export const ANSWER = ['відповідь', 'відповіді', 'відповідей'] as const
 export const CHANGE = ['зміна', 'зміни', 'змін'] as const
+export const RECORD = ['запис', 'записи', 'записів'] as const
+export const SCHEDULE = ['розклад повторень', 'розклади повторень', 'розкладів повторень'] as const
 /** After «з»: «з 1 тексту», «з 4 текстів». */
 export const TEXT_GEN = ['тексту', 'текстів', 'текстів'] as const

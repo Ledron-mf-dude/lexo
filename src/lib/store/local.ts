@@ -270,8 +270,13 @@ export function remove(collection: Collection, ids: string[]) {
   changed(collection, done, packs, false)
 }
 
-/** Takes records from elsewhere (a sync, an import), keeping their `u`: per record, the newer copy wins. */
-export function merge<C extends Collection>(collection: C, recs: Records[C][]) {
+/**
+ * Takes records from elsewhere, keeping their `u`: per record, the newer copy wins.
+ *
+ * By default the records count as remote (a sync), so they are not sent back to the cloud. An import (a backup file,
+ * the old Supabase account) passes `{ local: true }`: the records are new to the cloud as well, so sync uploads them.
+ */
+export function merge<C extends Collection>(collection: C, recs: Records[C][], { local = false }: { local?: boolean } = {}) {
   const packs = new Set<string>()
   const ids: string[] = []
   for (const r of recs) {
@@ -281,7 +286,7 @@ export function merge<C extends Collection>(collection: C, recs: Records[C][]) {
       ids.push(r.id)
     }
   }
-  changed(collection, ids, packs, true)
+  changed(collection, ids, packs, !local)
 }
 
 /** Reports every change: which collection, records and packs. Returns the unsubscribe function. */
