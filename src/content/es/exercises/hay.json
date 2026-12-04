@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "id": "hay-1",
+      "type": "choice",
+      "q": "En mi calle ___ dos farmacias.",
+      "options": [
+        "hay",
+        "han",
+        "son",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Щось нове десь є — *hay*, одна форма і для множини: *Hay dos farmacias.* *han* — допоміжне дієслово, не «є»; *son* і *están* тут не вживають: аптеки не відомі заздалегідь."
+    },
+    {
+      "id": "hay-2",
+      "type": "choice",
+      "q": "¿___ un banco cerca de aquí?",
+      "options": [
+        "Hay",
+        "Está",
+        "Es",
+        "Han"
+      ],
+      "answer": 0,
+      "why": "Питаємо, чи існує якийсь банк, — *¿Hay un banco…?* *Está* — для відомої речі (*¿Dónde está el banco?*); *Es* не означає місце; *Han* так не вживають."
+    },
+    {
+      "id": "hay-3",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No hay leche.",
+        "No hay la leche.",
+        "Hay no leche.",
+        "No está leche."
+      ],
+      "answer": 0,
+      "why": "*no* стоїть перед *hay*, і після *hay* немає артикля *la*: *No hay leche.* *No está leche* — з *estar* потрібна відома річ з артиклем (*La leche no está aquí*)."
+    },
+    {
+      "id": "hay-4",
+      "type": "choice",
+      "q": "En el parque hay ___ niños.",
+      "options": [
+        "muchos",
+        "mucho",
+        "muy",
+        "los"
+      ],
+      "answer": 0,
+      "why": "Після *hay* може стояти *mucho*, узгоджене з іменником: *niños* — множина, тому *muchos*. *mucho* — однина, *muy* — лише перед прикметником, *los* після *hay* не ставлять."
+    },
+    {
+      "id": "hay-5",
+      "type": "choice",
+      "q": "Hay ___ gente en la plaza.",
+      "options": [
+        "mucha",
+        "mucho",
+        "muchos",
+        "muy"
+      ],
+      "answer": 0,
+      "why": "*gente* — однина жіночого роду, тому *mucha gente*. *mucho* — чоловічий рід, *muchos* — множина, *muy* перед іменником не ставлять."
+    },
+    {
+      "id": "hay-6",
+      "type": "choice",
+      "q": "— ¿Dónde está el museo? — ___ en la plaza Mayor.",
+      "options": [
+        "Está",
+        "Hay",
+        "Es",
+        "Tiene"
+      ],
+      "answer": 0,
+      "why": "Музей уже відомий (*el museo*), тому його місце — *está*. *hay* вводить щось нове; *es* для місця будівлі не вживають; *tiene* — «має»."
+    },
+    {
+      "id": "hay-7",
+      "type": "choice",
+      "q": "¿Qué ___ en tu bolso?",
+      "options": [
+        "hay",
+        "está",
+        "es",
+        "están"
+      ],
+      "answer": 0,
+      "why": "«Що є в сумці?» — *¿Qué hay…?*: ми не знаємо, що там, тож *hay*. *está* і *están* — для відомих речей; *es* не означає місце."
+    },
+    {
+      "id": "hay-8",
+      "type": "choice",
+      "q": "En mi ciudad hay ___ museo de arte.",
+      "options": [
+        "un",
+        "el",
+        "mi",
+        "la"
+      ],
+      "answer": 0,
+      "why": "Після *hay* — *un / una*, не *el* і не присвійне слово: *Hay un museo de arte.* *museo* чоловічого роду, тому не *la*."
+    },
+    {
+      "id": "hay-9",
+      "type": "choice",
+      "q": "En la mesa hay ___ libros.",
+      "options": [
+        "tres",
+        "los",
+        "mis",
+        "el"
+      ],
+      "answer": 0,
+      "why": "Після *hay* може стояти число: *Hay tres libros.* *los* і *mis* роблять книжки відомими — тоді потрібне *están*; *el* — однина."
+    },
+    {
+      "id": "hay-10",
+      "type": "choice",
+      "q": "Para el examen hay ___ estudiar mucho.",
+      "hint": "(треба)",
+      "options": [
+        "que",
+        "de",
+        "a",
+        "para"
+      ],
+      "answer": 0,
+      "why": "«Треба» без того, хто мусить, — *hay que* + інфінітив: *Hay que estudiar mucho.* *de, a, para* після *hay* так не вживають."
+    },
+    {
+      "id": "hay-11",
+      "type": "choice",
+      "q": "¿Hay ___ supermercado por aquí?",
+      "options": [
+        "algún",
+        "alguno",
+        "el",
+        "alguna"
+      ],
+      "answer": 0,
+      "why": "«Якийсь» перед іменником чоловічого роду — *algún*: *¿Hay algún supermercado?* *alguno* без іменника, *alguna* — жіночий рід, *el* після *hay* не ставлять."
+    },
+    {
+      "id": "hay-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "¿Está Ana en casa?",
+        "¿Hay Ana en casa?",
+        "¿Es Ana en casa?",
+        "¿Hay la Ana en casa?"
+      ],
+      "answer": 0,
+      "why": "Ана — відома людина з іменем, тому її місце — *estar*: *¿Está Ana en casa?* Після *hay* ім'я не ставлять; *ser* для місця людини не вживають."
+    },
+    {
+      "id": "hay-13",
+      "type": "fill",
+      "q": "En mi barrio ___ (haber) tres parques.",
+      "answer": [
+        "hay"
+      ],
+      "why": "Одна форма для однини й множини — *hay*: *Hay tres parques.*"
+    },
+    {
+      "id": "hay-14",
+      "type": "fill",
+      "q": "Lo siento, hoy no ___ pan.",
+      "hint": "(немає)",
+      "answer": [
+        "hay"
+      ],
+      "why": "«Немає хліба» — *no hay pan*: *no* перед *hay*, хліб — без артикля."
+    },
+    {
+      "id": "hay-15",
+      "type": "fill",
+      "q": "En el centro hay ___ tiendas.",
+      "hint": "(багато)",
+      "answer": [
+        "muchas"
+      ],
+      "why": "*tiendas* — жіночий рід, множина, тому *muchas*: *Hay muchas tiendas.*"
+    },
+    {
+      "id": "hay-16",
+      "type": "fill",
+      "q": "En la habitación hay ___ cama y dos sillas.",
+      "hint": "(одне ліжко)",
+      "answer": [
+        "una"
+      ],
+      "why": "Після *hay* — *un / una*; *cama* — жіночого роду: *Hay una cama.*"
+    },
+    {
+      "id": "hay-17",
+      "type": "fill",
+      "q": "Mi hermano no ___ en casa.",
+      "hint": "(hay чи está?)",
+      "answer": [
+        "está"
+      ],
+      "why": "Брат — відома людина, тому не *hay*, а *estar*: *Mi hermano no está en casa.*"
+    },
+    {
+      "id": "hay-18",
+      "type": "fill",
+      "q": "¿Qué ___ en la nevera?",
+      "hint": "(є)",
+      "answer": [
+        "hay"
+      ],
+      "why": "Питаємо, що є в холодильнику, нічого не знаючи, — *¿Qué hay…?*"
+    },
+    {
+      "id": "hay-19",
+      "type": "order",
+      "words": [
+        "Hay",
+        "un",
+        "banco",
+        "en",
+        "la",
+        "plaza"
+      ],
+      "answer": [
+        "Hay un banco en la plaza",
+        "En la plaza hay un banco"
+      ],
+      "hint": "На площі є банк.",
+      "why": "*hay* + *un*; місце може стояти на початку чи в кінці."
+    },
+    {
+      "id": "hay-20",
+      "type": "order",
+      "words": [
+        "No",
+        "hay",
+        "leche",
+        "en",
+        "la",
+        "nevera"
+      ],
+      "answer": [
+        "No hay leche en la nevera",
+        "En la nevera no hay leche"
+      ],
+      "hint": "У холодильнику немає молока.",
+      "why": "*no* перед *hay*, *leche* без артикля. Місце — на початку чи в кінці."
+    },
+    {
+      "id": "hay-21",
+      "type": "order",
+      "words": [
+        "Hay",
+        "una",
+        "farmacia",
+        "cerca"
+      ],
+      "answer": [
+        "Hay una farmacia cerca"
+      ],
+      "hint": "Тут поблизу є аптека?",
+      "why": "Питання має той самий порядок, що й ствердження: *¿Hay una farmacia cerca?*"
+    },
+    {
+      "id": "hay-22",
+      "type": "order",
+      "words": [
+        "Qué",
+        "hay",
+        "en",
+        "la",
+        "caja"
+      ],
+      "answer": [
+        "Qué hay en la caja"
+      ],
+      "hint": "Що в коробці?",
+      "why": "*¿Qué hay…?* — що є; питальне слово стоїть на початку."
+    },
+    {
+      "id": "hay-23",
+      "type": "order",
+      "words": [
+        "Hay",
+        "mucha",
+        "gente",
+        "en",
+        "la",
+        "calle"
+      ],
+      "answer": [
+        "Hay mucha gente en la calle",
+        "En la calle hay mucha gente"
+      ],
+      "hint": "На вулиці багато людей.",
+      "why": "*mucha gente* — однина жіночого роду. Місце може стояти на початку чи в кінці."
+    }
+  ]
+}

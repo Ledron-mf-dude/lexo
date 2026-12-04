@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "articles-1",
+      "type": "choice",
+      "q": "Tengo un perro. ___ perro se llama Toby.",
+      "options": [
+        "El",
+        "Un",
+        "La",
+        "Los"
+      ],
+      "answer": 0,
+      "why": "Собаку вже згадано, тож тепер вона відома — *el*: *El perro se llama Toby.* *Un perro* означало б якусь нову собаку, а собака в мене одна; *la* — жіночий рід, *los* — множина."
+    },
+    {
+      "id": "articles-2",
+      "type": "choice",
+      "q": "___ sol es una estrella.",
+      "options": [
+        "El",
+        "Un",
+        "La",
+        "Los"
+      ],
+      "answer": 0,
+      "why": "Сонце єдине, тому означений артикль: *El sol es una estrella.* *un* — «якесь, одне з багатьох»; *sol* чоловічого роду, тож не *la*; *los* — множина."
+    },
+    {
+      "id": "articles-3",
+      "type": "choice",
+      "q": "— ¿En qué trabajas? — Soy ___.",
+      "hint": "(я лікар)",
+      "options": [
+        "médico",
+        "un médico",
+        "el médico",
+        "de médico"
+      ],
+      "answer": 0,
+      "why": "Професія після *ser* — без артикля: *Soy médico.* *un médico* з'являється лише з прикметником (*un médico muy bueno*); *el médico* — «той самий лікар», а питали про роботу; *de médico* після *ser* так не кажуть."
+    },
+    {
+      "id": "articles-4",
+      "type": "choice",
+      "q": "En esta calle hay ___ farmacia.",
+      "options": [
+        "una",
+        "la",
+        "el",
+        "unos"
+      ],
+      "answer": 0,
+      "why": "Після *hay* — нова річ, тому *un / una*, а не *el / la*: *Hay una farmacia.* *farmacia* — жіночого роду, однина, тож не *el* і не *unos*."
+    },
+    {
+      "id": "articles-5",
+      "type": "choice",
+      "q": "Me gusta ___ música clásica.",
+      "options": [
+        "la",
+        "una",
+        "el",
+        "las"
+      ],
+      "answer": 0,
+      "why": "Після *gustar* річ загалом — з означеним артиклем: *Me gusta la música clásica.* *una música* — «якась музика», так про смаки не кажуть; *música* — жіночого роду однини, тож не *el* і не *las*."
+    },
+    {
+      "id": "articles-6",
+      "type": "choice",
+      "q": "___ lunes tengo clase de inglés.",
+      "hint": "(у цей понеділок)",
+      "options": [
+        "El",
+        "En",
+        "En el",
+        "Un"
+      ],
+      "answer": 0,
+      "why": "День тижня — з артиклем і без прийменника: *El lunes tengo clase* — у цей понеділок. *En* і *en el* перед днями тижня не ставлять; *Un lunes* — «якось у понеділок», а не в найближчий."
+    },
+    {
+      "id": "articles-7",
+      "type": "choice",
+      "q": "Buenos días, ___ García. ¿Cómo está usted?",
+      "options": [
+        "señora",
+        "la señora",
+        "una señora",
+        "el señora"
+      ],
+      "answer": 0,
+      "why": "Коли звертаємося до людини, артикля немає: *Buenos días, señora García.* *la señora García* кажуть, коли говорять **про** неї; *una señora* — «якась пані»; *el señora* не узгоджене."
+    },
+    {
+      "id": "articles-8",
+      "type": "choice",
+      "q": "___ señor López es mi vecino.",
+      "options": [
+        "El",
+        "La",
+        "Lo",
+        "Al"
+      ],
+      "answer": 0,
+      "why": "Говоримо **про** пана Лопеса, тому *el*: *El señor López es mi vecino.* *la* — жіночий рід; *lo* — не артикль перед іменником; *al* — це *a + el*, тут прийменника немає."
+    },
+    {
+      "id": "articles-9",
+      "type": "choice",
+      "q": "___ agua del mar está fría hoy.",
+      "options": [
+        "El",
+        "La",
+        "Lo",
+        "Las"
+      ],
+      "answer": 0,
+      "why": "*agua* — жіночого роду, але починається з наголошеного *a-*, тому в однині *el agua*. *La agua* — помилка; *lo* — не артикль іменника; *las* — множина, а *está* — однина."
+    },
+    {
+      "id": "articles-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "¿Tienes hermanos?",
+        "¿Tienes los hermanos?",
+        "¿Tienes unos hermanos?",
+        "¿Tienes el hermano?"
+      ],
+      "answer": 0,
+      "why": "Питаємо, чи є брати взагалі, — без артикля: *¿Tienes hermanos?* *los hermanos* і *el hermano* — якісь відомі, конкретні брати; *unos hermanos* — «кілька якихось братів», так не питають."
+    },
+    {
+      "id": "articles-11",
+      "type": "choice",
+      "q": "Tengo ___ idea.",
+      "hint": "(ще одну, іншу)",
+      "options": [
+        "otra",
+        "una otra",
+        "un otro",
+        "otro"
+      ],
+      "answer": 0,
+      "why": "*otro / otra* ніколи не має *un / una* перед собою: *Tengo otra idea.* *idea* — жіночого роду, тому *otra*, а не *otro*."
+    },
+    {
+      "id": "articles-12",
+      "type": "choice",
+      "q": "Esta tarde voy ___ supermercado.",
+      "options": [
+        "al",
+        "a el",
+        "a la",
+        "en el"
+      ],
+      "answer": 0,
+      "why": "*a + el* зливається в *al*: *voy al supermercado*. *a el* окремо не пишуть; *supermercado* — чоловічого роду, тож не *a la*; *en el* — «де», а *ir* питає «куди»."
+    },
+    {
+      "id": "articles-13",
+      "type": "choice",
+      "q": "Necesito ___ tomates para la ensalada.",
+      "options": [
+        "unos",
+        "unas",
+        "un",
+        "una"
+      ],
+      "answer": 0,
+      "why": "*tomates* — множина чоловічого роду, тому *unos* — «кілька»: *Necesito unos tomates.* *unas* — жіночий рід, *un / una* — однина."
+    },
+    {
+      "id": "articles-14",
+      "type": "fill",
+      "q": "Tengo ___ hermana y dos hermanos.",
+      "hint": "(одна)",
+      "answer": [
+        "una"
+      ],
+      "why": "Одна сестра, нова інформація — неозначений артикль жіночого роду: *Tengo una hermana.* *una* тут ще й «одна»."
+    },
+    {
+      "id": "articles-15",
+      "type": "fill",
+      "q": "¿Hay ___ banco cerca de aquí?",
+      "hint": "(артикль)",
+      "answer": [
+        "un",
+        "algún"
+      ],
+      "why": "Після *hay* — *un / una*, не *el*: *¿Hay un banco cerca de aquí?* Можна й *algún* — «якийсь»."
+    },
+    {
+      "id": "articles-16",
+      "type": "fill",
+      "q": "___ españoles cenan muy tarde.",
+      "hint": "(іспанці взагалі)",
+      "answer": [
+        "Los"
+      ],
+      "why": "Говоримо про всіх іспанців загалом — означений артикль: *Los españoles cenan muy tarde.* Українською артикля не чути."
+    },
+    {
+      "id": "articles-17",
+      "type": "fill",
+      "q": "Me encantan ___ gatos.",
+      "hint": "(артикль)",
+      "answer": [
+        "los"
+      ],
+      "why": "Після *encantar*, як і після *gustar*, річ загалом — з означеним артиклем: *Me encantan los gatos.*"
+    },
+    {
+      "id": "articles-18",
+      "type": "fill",
+      "q": "Vivo cerca ___ parque.",
+      "hint": "(de + артикль)",
+      "answer": [
+        "del"
+      ],
+      "why": "*cerca de* + *el parque*: *de + el* зливається в *del* — *cerca del parque*."
+    },
+    {
+      "id": "articles-19",
+      "type": "fill",
+      "q": "Tengo un coche y una moto. ___ moto es roja.",
+      "hint": "(артикль)",
+      "answer": [
+        "La"
+      ],
+      "why": "Мотоцикл уже згадано, тож він відомий — означений артикль: *La moto es roja.* *moto* — жіночого роду (скорочення від *motocicleta*)."
+    },
+    {
+      "id": "articles-20",
+      "type": "order",
+      "words": [
+        "El",
+        "lunes",
+        "trabajo",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "El lunes trabajo en casa",
+        "Trabajo en casa el lunes"
+      ],
+      "hint": "У понеділок я працюю вдома.",
+      "why": "*el lunes* — без прийменника *en*; день тижня може стояти на початку або в кінці. *en casa* — без артикля."
+    },
+    {
+      "id": "articles-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "padre",
+        "es",
+        "profesor"
+      ],
+      "answer": [
+        "Mi padre es profesor"
+      ],
+      "hint": "Мій батько — вчитель.",
+      "why": "Професія після *ser* — без артикля: *Mi padre es profesor.*"
+    },
+    {
+      "id": "articles-22",
+      "type": "order",
+      "words": [
+        "No",
+        "tengo",
+        "coche"
+      ],
+      "answer": [
+        "No tengo coche"
+      ],
+      "hint": "У мене немає машини.",
+      "why": "Чи є річ узагалі — без артикля: *No tengo coche.* *no* стоїть перед дієсловом."
+    },
+    {
+      "id": "articles-23",
+      "type": "order",
+      "words": [
+        "El",
+        "señor",
+        "López",
+        "vive",
+        "en",
+        "Bilbao"
+      ],
+      "answer": [
+        "El señor López vive en Bilbao"
+      ],
+      "hint": "Пан Лопес живе в Більбао.",
+      "why": "Говоримо про людину — *el señor López*, з артиклем."
+    },
+    {
+      "id": "articles-24",
+      "type": "order",
+      "words": [
+        "Me",
+        "gusta",
+        "mucho",
+        "el",
+        "chocolate"
+      ],
+      "answer": [
+        "Me gusta mucho el chocolate",
+        "El chocolate me gusta mucho"
+      ],
+      "hint": "Мені дуже подобається шоколад.",
+      "why": "Після *gustar* — *el chocolate*, з артиклем. Те, що подобається, може стояти й на початку."
+    }
+  ]
+}

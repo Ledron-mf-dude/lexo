@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "possessives-1",
+      "type": "choice",
+      "q": "___ padres viven en Valencia.",
+      "hint": "(мої)",
+      "options": [
+        "Mis",
+        "Mi",
+        "Los mis",
+        "Mío"
+      ],
+      "answer": 0,
+      "why": "*padres* — множина, тому *mis*: *Mis padres viven en Valencia.* *mi* — для однієї речі; артикль перед присвійним словом не ставлять; *mío* стоїть після іменника."
+    },
+    {
+      "id": "possessives-2",
+      "type": "choice",
+      "q": "Ana, ¿dónde está ___ móvil?",
+      "hint": "(твій)",
+      "options": [
+        "tu",
+        "tú",
+        "tus",
+        "su"
+      ],
+      "answer": 0,
+      "why": "«Твій» — *tu* без знака наголосу; *tú* означає «ти». *móvil* — одна річ, тому не *tus*; *su* — «його, її, Ваш», а тут звертаємося до Ани на «ти»."
+    },
+    {
+      "id": "possessives-3",
+      "type": "choice",
+      "q": "Vivimos en Málaga. ___ casa es pequeña.",
+      "options": [
+        "Nuestra",
+        "Nuestro",
+        "Nuestras",
+        "Nos"
+      ],
+      "answer": 0,
+      "why": "*nuestro* узгоджується з річчю: *casa* — жіночого роду, однина, тому *nuestra*. *nuestro* — для чоловічого роду, *nuestras* — множина, *nos* — займенник «нас, нам»."
+    },
+    {
+      "id": "possessives-4",
+      "type": "choice",
+      "q": "Carlos y Lucía, ¿cómo se llama ___ perro?",
+      "hint": "(ваш)",
+      "options": [
+        "vuestro",
+        "vuestra",
+        "vuestros",
+        "tu"
+      ],
+      "answer": 0,
+      "why": "До двох людей на «ви» в Іспанії — *vuestro*; *perro* — чоловічого роду однини, тому *vuestro*. *vuestra* і *vuestros* не узгоджені; *tu* — до однієї людини."
+    },
+    {
+      "id": "possessives-5",
+      "type": "choice",
+      "q": "Marta vive con ___ hermanos.",
+      "options": [
+        "sus",
+        "su",
+        "los sus",
+        "suyos"
+      ],
+      "answer": 0,
+      "why": "«Своїми» — *su* за особою Марти, а *-s* — бо *hermanos* у множині: *con sus hermanos*. *su* — для однієї речі; артикль перед присвійним не ставлять; *suyos* стоїть після іменника."
+    },
+    {
+      "id": "possessives-6",
+      "type": "choice",
+      "q": "Mis abuelos tienen una casa en el pueblo. ___ casa es muy vieja.",
+      "options": [
+        "Su",
+        "Sus",
+        "Suya",
+        "La su"
+      ],
+      "answer": 0,
+      "why": "Власників двоє, але будинок один, а число береться від речі: *Su casa es muy vieja.* *Sus* — для кількох речей; *suya* стоїть після іменника; артикль перед *su* не ставлять."
+    },
+    {
+      "id": "possessives-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Es el coche de Ana.",
+        "Es Ana coche.",
+        "Es el Ana coche.",
+        "Es coche de Ana."
+      ],
+      "answer": 0,
+      "why": "«Анина машина» — річ з артиклем + *de* + власник: *el coche de Ana*. Без *de* чи без артикля речення неправильне."
+    },
+    {
+      "id": "possessives-8",
+      "type": "choice",
+      "q": "Señor López, ¿es esta ___ maleta?",
+      "hint": "(Ваша)",
+      "options": [
+        "su",
+        "tu",
+        "sus",
+        "vuestra"
+      ],
+      "answer": 0,
+      "why": "Ввічливе «Ваша» — *su*: *¿Es esta su maleta?* *tu* — на «ти»; *sus* — множина, а *maleta* одна; *vuestra* — до кількох людей."
+    },
+    {
+      "id": "possessives-9",
+      "type": "choice",
+      "q": "Pablo vive con ___ novia en Sevilla.",
+      "options": [
+        "su",
+        "sus",
+        "suya",
+        "la su"
+      ],
+      "answer": 0,
+      "why": "«Своєю» — *su* за особою Пабло, і в однині, бо *novia* одна: *con su novia*. *sus* — множина; *suya* стоїть після іменника; артикль перед *su* не ставлять."
+    },
+    {
+      "id": "possessives-10",
+      "type": "choice",
+      "q": "Tenéis una hija muy guapa. ¿Cuántos años tiene ___ hija?",
+      "options": [
+        "vuestra",
+        "vuestro",
+        "vuestras",
+        "tu"
+      ],
+      "answer": 0,
+      "why": "*tenéis* — звертаємося до кількох людей, отже «ваша» — *vuestra*; *hija* — жіночого роду однини. *vuestro* і *vuestras* не узгоджені; *tu* — до однієї людини."
+    },
+    {
+      "id": "possessives-11",
+      "type": "choice",
+      "q": "___ amigas son de Argentina.",
+      "hint": "(наші)",
+      "options": [
+        "Nuestras",
+        "Nuestros",
+        "Nuestra",
+        "Nos"
+      ],
+      "answer": 0,
+      "why": "*amigas* — жіночий рід, множина, тому *nuestras*. *nuestros* — чоловічий рід, *nuestra* — однина, *nos* — займенник."
+    },
+    {
+      "id": "possessives-12",
+      "type": "choice",
+      "q": "Lucía, ¿son ___ llaves?",
+      "hint": "(твої)",
+      "options": [
+        "tus",
+        "tu",
+        "tú",
+        "sus"
+      ],
+      "answer": 0,
+      "why": "*llaves* — множина, тому *tus*. *tu* — для однієї речі, *tú* — займенник «ти», *sus* — «його, її, Ваші», а тут звертаємося на «ти»."
+    },
+    {
+      "id": "possessives-13",
+      "type": "fill",
+      "q": "___ (nuestro) hijos estudian en Bilbao.",
+      "answer": [
+        "Nuestros"
+      ],
+      "why": "*hijos* — чоловічий рід, множина, тому *nuestros*: *Nuestros hijos estudian en Bilbao.*"
+    },
+    {
+      "id": "possessives-14",
+      "type": "fill",
+      "q": "Olena vive con ___ padres en Sevilla.",
+      "hint": "(свої)",
+      "answer": [
+        "sus"
+      ],
+      "why": "«Свої, її батьки» — *su*, а *padres* — множина, тому *sus*."
+    },
+    {
+      "id": "possessives-15",
+      "type": "fill",
+      "q": "Ana, ¿es ___ bolso?",
+      "hint": "(твій)",
+      "answer": [
+        "tu"
+      ],
+      "strict": true,
+      "why": "«Твій» — *tu* без знака наголосу; *tú* зі знаком — «ти». Тут рахується саме написання."
+    },
+    {
+      "id": "possessives-16",
+      "type": "fill",
+      "q": "Es el coche ___ Pablo.",
+      "hint": "(чий?)",
+      "answer": [
+        "de"
+      ],
+      "why": "«Машина Пабло» — *el coche de Pablo*: власника називаємо після *de*."
+    },
+    {
+      "id": "possessives-17",
+      "type": "fill",
+      "q": "¿Cómo se llama ___ (vuestro) profesora?",
+      "answer": [
+        "vuestra"
+      ],
+      "why": "*profesora* — жіночого роду однини, тому *vuestra*: *¿Cómo se llama vuestra profesora?*"
+    },
+    {
+      "id": "possessives-18",
+      "type": "fill",
+      "q": "Mis padres venden ___ piso.",
+      "hint": "(свою)",
+      "answer": [
+        "su"
+      ],
+      "why": "Власників двоє, але квартира одна, тому *su*, а не *sus*: *Mis padres venden su piso.*"
+    },
+    {
+      "id": "possessives-19",
+      "type": "order",
+      "words": [
+        "Mis",
+        "hermanos",
+        "viven",
+        "en",
+        "Madrid"
+      ],
+      "answer": [
+        "Mis hermanos viven en Madrid"
+      ],
+      "hint": "Мої брати живуть у Мадриді.",
+      "why": "*hermanos* — множина, тому *mis*, без артикля перед ним."
+    },
+    {
+      "id": "possessives-20",
+      "type": "order",
+      "words": [
+        "Nuestra",
+        "casa",
+        "está",
+        "cerca",
+        "del",
+        "centro"
+      ],
+      "answer": [
+        "Nuestra casa está cerca del centro"
+      ],
+      "hint": "Наш дім біля центру.",
+      "why": "*casa* — жіночого роду, тому *nuestra*; *de + el* — *del*."
+    },
+    {
+      "id": "possessives-21",
+      "type": "order",
+      "words": [
+        "Es",
+        "el",
+        "perro",
+        "de",
+        "Carlos"
+      ],
+      "answer": [
+        "Es el perro de Carlos"
+      ],
+      "hint": "Це собака Карлоса.",
+      "why": "Власник — після *de*, річ — з артиклем: *el perro de Carlos*."
+    },
+    {
+      "id": "possessives-22",
+      "type": "order",
+      "words": [
+        "Dónde",
+        "están",
+        "tus",
+        "llaves"
+      ],
+      "answer": [
+        "Dónde están tus llaves"
+      ],
+      "hint": "Де твої ключі?",
+      "why": "*llaves* — множина, тому *tus* і *están*. У питанні дієслово стоїть одразу після *dónde*."
+    },
+    {
+      "id": "possessives-23",
+      "type": "order",
+      "words": [
+        "Su",
+        "hija",
+        "es",
+        "médica"
+      ],
+      "answer": [
+        "Su hija es médica"
+      ],
+      "hint": "Їхня донька — лікарка.",
+      "why": "«Їхня» — *su*, бо донька одна; професія після *ser* — без артикля."
+    }
+  ]
+}

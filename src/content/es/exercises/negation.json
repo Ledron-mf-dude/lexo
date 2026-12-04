@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "negation-1",
+      "type": "choice",
+      "q": "Yo ___ hablo alemán.",
+      "options": [
+        "no",
+        "ni",
+        "nada",
+        "nadie"
+      ],
+      "answer": 0,
+      "why": "Звичайне заперечення — *no* перед дієсловом: *Yo no hablo alemán.* *ni* — «ні… ні», *nada* — «нічого», *nadie* — «ніхто»."
+    },
+    {
+      "id": "negation-2",
+      "type": "choice",
+      "q": "No veo a ___ en la calle.",
+      "options": [
+        "nadie",
+        "nada",
+        "alguien",
+        "nunca"
+      ],
+      "answer": 0,
+      "why": "Людина — *nadie*, і з *no* перед дієсловом заперечення подвійне: *No veo a nadie.* *nada* — про речі; *alguien* у запереченні стає *nadie*; *a nunca* не буває."
+    },
+    {
+      "id": "negation-3",
+      "type": "choice",
+      "q": "No tengo ___ en la nevera.",
+      "options": [
+        "nada",
+        "nadie",
+        "algo",
+        "nunca"
+      ],
+      "answer": 0,
+      "why": "Речі — *nada*: *No tengo nada en la nevera.* *nadie* — про людей; *algo* у запереченні стає *nada*; *nunca* — «ніколи», не пасує до «у холодильнику»."
+    },
+    {
+      "id": "negation-4",
+      "type": "choice",
+      "q": "___ como carne: soy vegetariana.",
+      "options": [
+        "Nunca",
+        "No nunca",
+        "Nunca no",
+        "Nada"
+      ],
+      "answer": 0,
+      "why": "*nunca* перед дієсловом — без *no*: *Nunca como carne.* *No nunca* і *Nunca no* — зайве *no*; *Nada como carne* означало б «ніщо не їсть м'ясо»."
+    },
+    {
+      "id": "negation-5",
+      "type": "choice",
+      "q": "— No tengo hermanos. — Yo ___.",
+      "hint": "(і в мене немає)",
+      "options": [
+        "tampoco",
+        "también",
+        "nada",
+        "ni"
+      ],
+      "answer": 0,
+      "why": "Згода з запереченням — *tampoco*: *Yo tampoco.* *también* — згода зі ствердженням; *nada* і *ni* так у відповідь не вживають."
+    },
+    {
+      "id": "negation-6",
+      "type": "choice",
+      "q": "¿Hay ___ en casa? — No, no hay nadie.",
+      "options": [
+        "alguien",
+        "algún",
+        "algo",
+        "nunca"
+      ],
+      "answer": 0,
+      "why": "Питаємо про людей — *alguien* (хтось). *algún* стоїть лише перед іменником; *algo* — про речі, а відповідь про людей; *nunca* — «ніколи»."
+    },
+    {
+      "id": "negation-7",
+      "type": "choice",
+      "q": "Nadie ___ aquí.",
+      "options": [
+        "vive",
+        "no vive",
+        "viven",
+        "no viven"
+      ],
+      "answer": 0,
+      "why": "*nadie* перед дієсловом — без *no*, а дієслово в однині: *Nadie vive aquí.* *no vive* — зайве *no*; *viven* — множина."
+    },
+    {
+      "id": "negation-8",
+      "type": "choice",
+      "q": "No como ni carne ___ pescado.",
+      "options": [
+        "ni",
+        "o",
+        "y",
+        "tampoco"
+      ],
+      "answer": 0,
+      "why": "«Ні… ні» — *ni… ni*: *No como ni carne ni pescado.* Після першого *ni* не можна *o* чи *y*; *tampoco* означає «теж ні»."
+    },
+    {
+      "id": "negation-9",
+      "type": "choice",
+      "q": "— ¿Quieres algo? — No, gracias, no quiero ___.",
+      "options": [
+        "nada",
+        "algo",
+        "nadie",
+        "nunca"
+      ],
+      "answer": 0,
+      "why": "У запереченні «щось» стає *nada*: *No quiero nada.* *algo* — у ствердженні чи питанні; *nadie* — про людей; *nunca* — «ніколи»."
+    },
+    {
+      "id": "negation-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No lo sé.",
+        "Lo no sé.",
+        "Lo sé no.",
+        "No sé lo."
+      ],
+      "answer": 0,
+      "why": "*no* стоїть перед займенником, а займенник *lo* — перед дієсловом: *No lo sé.* Інші порядки неправильні."
+    },
+    {
+      "id": "negation-11",
+      "type": "choice",
+      "q": "Mis padres ___ van al cine.",
+      "hint": "(ніколи)",
+      "options": [
+        "nunca",
+        "no nunca",
+        "nunca no",
+        "nada"
+      ],
+      "answer": 0,
+      "why": "*nunca* перед дієсловом — без *no*: *Mis padres nunca van al cine.* *nada* — «нічого»."
+    },
+    {
+      "id": "negation-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No me gusta el té.",
+        "Me no gusta el té.",
+        "Me gusta no el té.",
+        "No gusta me el té."
+      ],
+      "answer": 0,
+      "why": "*no* стоїть перед займенником *me*, а *me* — перед дієсловом: *No me gusta el té.*"
+    },
+    {
+      "id": "negation-13",
+      "type": "fill",
+      "q": "No veo a ___ en la calle.",
+      "hint": "(нікого)",
+      "answer": [
+        "nadie"
+      ],
+      "why": "«Нікого» — *nadie*; *no* перед дієсловом лишається: *No veo a nadie.*"
+    },
+    {
+      "id": "negation-14",
+      "type": "fill",
+      "q": "Mi hija ___ come verdura.",
+      "hint": "(ніколи)",
+      "answer": [
+        "nunca"
+      ],
+      "why": "*nunca* перед дієсловом — без *no*: *Mi hija nunca come verdura.*"
+    },
+    {
+      "id": "negation-15",
+      "type": "fill",
+      "q": "No tengo ___ que hacer hoy.",
+      "hint": "(нічого)",
+      "answer": [
+        "nada"
+      ],
+      "why": "«Нічого» — *nada*, після дієслова з *no*: *No tengo nada que hacer.*"
+    },
+    {
+      "id": "negation-16",
+      "type": "fill",
+      "q": "___ habla inglés en mi familia.",
+      "hint": "(ніхто)",
+      "answer": [
+        "Nadie"
+      ],
+      "why": "*nadie* на початку — без *no*: *Nadie habla inglés en mi familia.*"
+    },
+    {
+      "id": "negation-17",
+      "type": "fill",
+      "q": "No me gusta el fútbol. — A mí ___.",
+      "hint": "(теж ні)",
+      "answer": [
+        "tampoco"
+      ],
+      "why": "Згода з запереченням — *tampoco*: *A mí tampoco.*"
+    },
+    {
+      "id": "negation-18",
+      "type": "fill",
+      "q": "No bebo ni café ___ té.",
+      "hint": "(ні)",
+      "answer": [
+        "ni"
+      ],
+      "why": "«Ні… ні» — *ni… ni*: *No bebo ni café ni té.*"
+    },
+    {
+      "id": "negation-19",
+      "type": "order",
+      "words": [
+        "No",
+        "conozco",
+        "a",
+        "nadie",
+        "en",
+        "Madrid"
+      ],
+      "answer": [
+        "No conozco a nadie en Madrid",
+        "En Madrid no conozco a nadie"
+      ],
+      "hint": "Я нікого не знаю в Мадриді.",
+      "why": "Подвійне заперечення: *no* перед дієсловом, *a nadie* після нього. Місце може стояти на початку."
+    },
+    {
+      "id": "negation-20",
+      "type": "order",
+      "words": [
+        "Nunca",
+        "como",
+        "carne"
+      ],
+      "answer": [
+        "Nunca como carne"
+      ],
+      "hint": "Я ніколи не їм м'яса.",
+      "why": "*nunca* перед дієсловом — без *no*."
+    },
+    {
+      "id": "negation-21",
+      "type": "order",
+      "words": [
+        "No",
+        "tengo",
+        "nada"
+      ],
+      "answer": [
+        "No tengo nada"
+      ],
+      "hint": "У мене нічого немає.",
+      "why": "*no* перед дієсловом, *nada* після нього."
+    },
+    {
+      "id": "negation-22",
+      "type": "order",
+      "words": [
+        "Mi",
+        "padre",
+        "no",
+        "bebe",
+        "ni",
+        "café",
+        "ni",
+        "té"
+      ],
+      "answer": [
+        "Mi padre no bebe ni café ni té",
+        "Mi padre no bebe ni té ni café"
+      ],
+      "hint": "Мій батько не п'є ні кави, ні чаю.",
+      "why": "*no* перед дієсловом і *ni… ni* після нього. *café* і *té* можна поміняти місцями."
+    },
+    {
+      "id": "negation-23",
+      "type": "order",
+      "words": [
+        "Nadie",
+        "vive",
+        "en",
+        "esta",
+        "casa"
+      ],
+      "answer": [
+        "Nadie vive en esta casa"
+      ],
+      "hint": "У цьому домі ніхто не живе.",
+      "why": "*nadie* на початку — без *no*, дієслово в однині."
+    }
+  ]
+}

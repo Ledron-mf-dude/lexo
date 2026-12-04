@@ -1,0 +1,302 @@
+{
+  "questions": [
+    {
+      "id": "tener-1",
+      "type": "choice",
+      "q": "Mi abuela ___ ochenta años.",
+      "options": [
+        "tiene",
+        "es",
+        "está",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Вік іспанською «мають»: *Mi abuela tiene ochenta años.* *es* і *está* — «є», для віку не годяться; *hay* — «існує»."
+    },
+    {
+      "id": "tener-2",
+      "type": "choice",
+      "q": "¿Cuántos años ___ tú?",
+      "options": [
+        "tienes",
+        "eres",
+        "tiene",
+        "estás"
+      ],
+      "answer": 0,
+      "why": "Питання про вік — *¿Cuántos años tienes?* З *tú* — *tienes*. *eres* і *estás* для віку не вживають; *tiene* — форма для *él* чи *usted*."
+    },
+    {
+      "id": "tener-3",
+      "type": "choice",
+      "q": "Nosotros ___ dos perros.",
+      "options": [
+        "tenemos",
+        "tienemos",
+        "tienen",
+        "tenéis"
+      ],
+      "answer": 0,
+      "why": "У *nosotros* голосна не змінюється: *tenemos*. *tienemos* такої форми немає; *tienen* — «вони», *tenéis* — «ви»."
+    },
+    {
+      "id": "tener-4",
+      "type": "choice",
+      "q": "Voy a beber agua: tengo mucha ___.",
+      "options": [
+        "sed",
+        "hambre",
+        "frío",
+        "sueño"
+      ],
+      "answer": 0,
+      "why": "Пити хочемо від спраги — *tener sed*, і *sed* жіночого роду: *mucha sed*. *hambre* — голод, вода від нього не допоможе; *frío* і *sueño* чоловічого роду, з ними було б *mucho*."
+    },
+    {
+      "id": "tener-5",
+      "type": "choice",
+      "q": "Tengo ___ hambre.",
+      "options": [
+        "mucha",
+        "muy",
+        "mucho",
+        "muchas"
+      ],
+      "answer": 0,
+      "why": "*hambre* — іменник жіночого роду, тому «дуже» — *mucha*: *Tengo mucha hambre.* *muy* ставимо лише перед прикметником; *mucho* — для чоловічого роду; *muchas* — множина."
+    },
+    {
+      "id": "tener-6",
+      "type": "choice",
+      "q": "¿Abro la ventana? ¿Tenéis ___?",
+      "options": [
+        "calor",
+        "frío",
+        "sed",
+        "hambre"
+      ],
+      "answer": 0,
+      "why": "Вікно відчиняємо, коли жарко: *¿Tenéis calor?* Від холоду, спраги чи голоду відчинене вікно не допоможе."
+    },
+    {
+      "id": "tener-7",
+      "type": "choice",
+      "q": "Son las doce de la noche y Lucía ___ sueño.",
+      "options": [
+        "tiene",
+        "es",
+        "está",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "«Хоче спати» — *tener sueño*: *Lucía tiene sueño.* З *ser*, *estar* чи *hay* іменник *sueño* так не вживають."
+    },
+    {
+      "id": "tener-8",
+      "type": "choice",
+      "q": "— ¿Por qué no comes? — No ___ hambre.",
+      "options": [
+        "tengo",
+        "estoy",
+        "soy",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "«Я не голодний» — *No tengo hambre.* *hambre* — іменник, тому *tener*; *estoy hambre* і *soy hambre* — калька з українського «я голодний»; *hay hambre* означає «є голод» (у країні)."
+    },
+    {
+      "id": "tener-9",
+      "type": "choice",
+      "q": "Mis hermanos ___ un piso en Valencia.",
+      "options": [
+        "tienen",
+        "tenen",
+        "tienes",
+        "tenéis"
+      ],
+      "answer": 0,
+      "why": "*mis hermanos* — «вони», тому *tienen*, з *ie*. *tenen* такої форми немає; *tienes* — «ти», *tenéis* — «ви»."
+    },
+    {
+      "id": "tener-10",
+      "type": "choice",
+      "q": "Vosotros ___ razón.",
+      "options": [
+        "tenéis",
+        "tienéis",
+        "tienen",
+        "tenemos"
+      ],
+      "answer": 0,
+      "why": "З *vosotros* — *tenéis*, без *ie* і зі знаком наголосу. *tienéis* такої форми немає; *tienen* — «вони»; *tenemos* — «ми»."
+    },
+    {
+      "id": "tener-11",
+      "type": "choice",
+      "q": "Mi madre tiene mucha ___: el tren sale en cinco minutos.",
+      "options": [
+        "prisa",
+        "miedo",
+        "calor",
+        "sueño"
+      ],
+      "answer": 0,
+      "why": "«Поспішає» — *tener prisa*, і лише *prisa* жіночого роду, тому *mucha prisa*. *miedo, calor, sueño* чоловічого роду — було б *mucho*, і за змістом вони не пасують."
+    },
+    {
+      "id": "tener-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "hint": "(про погоду надворі)",
+      "options": [
+        "Hoy hace mucho frío.",
+        "Hoy tiene mucho frío.",
+        "Hoy es mucho frío."
+      ],
+      "answer": 0,
+      "why": "Про погоду кажуть *hace*: *Hoy hace mucho frío.* *tener frío* — коли холодно людині (*Tengo frío*), а в *Hoy tiene mucho frío* немає, кому; *ser* з *frío* для погоди не вживають."
+    },
+    {
+      "id": "tener-13",
+      "type": "fill",
+      "q": "Yo ___ (tener) dos hermanas.",
+      "answer": [
+        "tengo"
+      ],
+      "why": "Форма *yo* дієслова *tener* — *tengo*, з *-g-*."
+    },
+    {
+      "id": "tener-14",
+      "type": "fill",
+      "q": "¿Cuántos años ___ (tener) tu hijo?",
+      "answer": [
+        "tiene"
+      ],
+      "why": "*tu hijo* — «він», тому *tiene*, з *ie*: *¿Cuántos años tiene tu hijo?*"
+    },
+    {
+      "id": "tener-15",
+      "type": "fill",
+      "q": "Nosotros ___ (tener) mucha prisa.",
+      "answer": [
+        "tenemos"
+      ],
+      "why": "У *nosotros* голосна не змінюється: *tenemos*."
+    },
+    {
+      "id": "tener-16",
+      "type": "fill",
+      "q": "Ellos ___ (tener) un perro y un gato.",
+      "answer": [
+        "tienen"
+      ],
+      "why": "З *ellos* — *tienen*, з *ie*."
+    },
+    {
+      "id": "tener-17",
+      "type": "fill",
+      "q": "¿Tú ___ (tener) frío? Toma mi chaqueta.",
+      "answer": [
+        "tienes"
+      ],
+      "why": "«Тобі холодно?» — *¿Tienes frío?* З *tú* — *tienes*."
+    },
+    {
+      "id": "tener-18",
+      "type": "fill",
+      "q": "Tengo ___ frío.",
+      "hint": "(дуже)",
+      "answer": [
+        "mucho"
+      ],
+      "why": "*frío* — іменник чоловічого роду, тому «дуже» — *mucho*: *Tengo mucho frío.* Не *muy*."
+    },
+    {
+      "id": "tener-19",
+      "type": "fill",
+      "q": "¿Vosotros ___ (tener) hijos?",
+      "answer": [
+        "tenéis"
+      ],
+      "why": "З *vosotros* — *tenéis*, без *ie*. Питаємо, чи є діти взагалі, тому без артикля."
+    },
+    {
+      "id": "tener-20",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "veinte",
+        "años"
+      ],
+      "answer": [
+        "Tengo veinte años"
+      ],
+      "hint": "Мені двадцять років.",
+      "why": "Вік — через *tener*: *Tengo veinte años*."
+    },
+    {
+      "id": "tener-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "tiene",
+        "mucha",
+        "hambre"
+      ],
+      "answer": [
+        "Mi hermano tiene mucha hambre"
+      ],
+      "hint": "Мій брат дуже голодний.",
+      "why": "*tener hambre* — бути голодним; *hambre* жіночого роду, тому *mucha*."
+    },
+    {
+      "id": "tener-22",
+      "type": "order",
+      "words": [
+        "Cuántos",
+        "años",
+        "tienes"
+      ],
+      "answer": [
+        "Cuántos años tienes"
+      ],
+      "hint": "Скільки тобі років?",
+      "why": "Питання про вік — *¿Cuántos años tienes?* Питальне слово з іменником стоїть на початку."
+    },
+    {
+      "id": "tener-23",
+      "type": "order",
+      "words": [
+        "Tenemos",
+        "dos",
+        "hijos",
+        "y",
+        "una",
+        "hija"
+      ],
+      "answer": [
+        "Tenemos dos hijos y una hija",
+        "Tenemos una hija y dos hijos"
+      ],
+      "hint": "У нас двоє синів і донька.",
+      "why": "*tenemos* — «ми маємо»; порядок *dos hijos* і *una hija* можна поміняти."
+    },
+    {
+      "id": "tener-24",
+      "type": "order",
+      "words": [
+        "No",
+        "tengo",
+        "tiempo",
+        "hoy"
+      ],
+      "answer": [
+        "No tengo tiempo hoy",
+        "Hoy no tengo tiempo"
+      ],
+      "hint": "Сьогодні в мене немає часу.",
+      "why": "*no* — перед дієсловом; *tiempo* без артикля. *hoy* може стояти на початку чи в кінці."
+    }
+  ]
+}

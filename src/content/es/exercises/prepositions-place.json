@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "prepositions-place-1",
+      "type": "choice",
+      "q": "El gato está ___ la cama.",
+      "hint": "(під)",
+      "options": [
+        "debajo de",
+        "debajo",
+        "encima de",
+        "debajo del"
+      ],
+      "answer": 0,
+      "why": "«Під» — *debajo de*, з *de*: *debajo de la cama*. Без *de* перед іменником не можна; *encima de* — «на, над»; *del* — це *de + el*, а *cama* жіночого роду."
+    },
+    {
+      "id": "prepositions-place-2",
+      "type": "choice",
+      "q": "El banco está al lado ___ supermercado.",
+      "options": [
+        "del",
+        "de el",
+        "de",
+        "al"
+      ],
+      "answer": 0,
+      "why": "*al lado de* + *el supermercado*: *de + el* зливається в *del*. *de el* окремо не пишуть; без артикля не можна; *al* — це *a + el*."
+    },
+    {
+      "id": "prepositions-place-3",
+      "type": "choice",
+      "q": "Las llaves están ___ la mesa.",
+      "hint": "(на)",
+      "options": [
+        "en",
+        "a",
+        "de",
+        "entre"
+      ],
+      "answer": 0,
+      "why": "«На столі» — *en la mesa*: *en* означає і «в», і «на». *a* — «куди»; *de* — «звідки»; *entre* — «між» двома речами."
+    },
+    {
+      "id": "prepositions-place-4",
+      "type": "choice",
+      "q": "La farmacia está ___ el banco y el bar.",
+      "options": [
+        "entre",
+        "en",
+        "al lado",
+        "cerca"
+      ],
+      "answer": 0,
+      "why": "«Між» — *entre*, без *de*: *entre el banco y el bar*. *en* — «в, на»; *al lado* і *cerca* перед іменником потребують *de*."
+    },
+    {
+      "id": "prepositions-place-5",
+      "type": "choice",
+      "q": "Hoy trabajo ___ casa.",
+      "options": [
+        "en",
+        "a",
+        "de",
+        "al"
+      ],
+      "answer": 0,
+      "why": "«Вдома» — де? — *en casa*. *a casa* — «додому», куди; *de casa* — «з дому»; *al* — *a + el*."
+    },
+    {
+      "id": "prepositions-place-6",
+      "type": "choice",
+      "q": "A las seis vuelvo ___ casa.",
+      "options": [
+        "a",
+        "en",
+        "al",
+        "entre"
+      ],
+      "answer": 0,
+      "why": "*volver* — рух, «куди?» — *a casa*. *en casa* — «де?»; *al* — *a + el*, а перед *casa* артикля немає; *entre* — «між»."
+    },
+    {
+      "id": "prepositions-place-7",
+      "type": "choice",
+      "q": "Mi casa está ___ del centro, a treinta kilómetros.",
+      "options": [
+        "lejos",
+        "cerca",
+        "al lado",
+        "enfrente"
+      ],
+      "answer": 0,
+      "why": "Тридцять кілометрів — це далеко: *lejos del centro*. *cerca*, *al lado* й *enfrente* означають, що дім близько, і суперечать *a treinta kilómetros*."
+    },
+    {
+      "id": "prepositions-place-8",
+      "type": "choice",
+      "q": "El restaurante está ___ de la estación, al otro lado de la calle.",
+      "options": [
+        "enfrente",
+        "dentro",
+        "debajo",
+        "encima"
+      ],
+      "answer": 0,
+      "why": "Через вулицю, обличчям до вокзалу — *enfrente de*, навпроти. *dentro de* — усередині, *debajo de* — під, *encima de* — над."
+    },
+    {
+      "id": "prepositions-place-9",
+      "type": "choice",
+      "q": "El libro ___ en la mesa.",
+      "options": [
+        "está",
+        "es",
+        "hay",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Місце відомої речі — *estar*: *El libro está en la mesa.* *es* для місця речі не вживають; *hay el libro* неможливо; *están* — множина."
+    },
+    {
+      "id": "prepositions-place-10",
+      "type": "choice",
+      "q": "El coche está ___ de la casa.",
+      "hint": "(позаду)",
+      "options": [
+        "detrás",
+        "delante",
+        "debajo",
+        "dentro"
+      ],
+      "answer": 0,
+      "why": "«Позаду, за» — *detrás de*. *delante de* — «перед», *debajo de* — «під», *dentro de* — «усередині»."
+    },
+    {
+      "id": "prepositions-place-11",
+      "type": "choice",
+      "q": "El baño está a la derecha ___ la cocina.",
+      "options": [
+        "de",
+        "en",
+        "a",
+        "del"
+      ],
+      "answer": 0,
+      "why": "*a la derecha de* + місце: *a la derecha de la cocina*. *en* і *a* тут не вживають; *del* — *de + el*, а *cocina* жіночого роду."
+    },
+    {
+      "id": "prepositions-place-12",
+      "type": "choice",
+      "q": "Los niños juegan ___ de casa.",
+      "hint": "(надворі)",
+      "options": [
+        "fuera",
+        "dentro",
+        "debajo",
+        "encima"
+      ],
+      "answer": 0,
+      "why": "«Надворі, поза домом» — *fuera de casa*. *dentro de* — усередині, *debajo de* — під, *encima de* — над."
+    },
+    {
+      "id": "prepositions-place-13",
+      "type": "fill",
+      "q": "El perro duerme debajo ___ la mesa.",
+      "answer": [
+        "de"
+      ],
+      "why": "*debajo* перед іменником потребує *de*: *debajo de la mesa*."
+    },
+    {
+      "id": "prepositions-place-14",
+      "type": "fill",
+      "q": "La parada está cerca ___ hospital.",
+      "hint": "(de + артикль)",
+      "answer": [
+        "del"
+      ],
+      "why": "*cerca de* + *el hospital* — *de + el* зливається в *del*."
+    },
+    {
+      "id": "prepositions-place-15",
+      "type": "fill",
+      "q": "Vivo ___ Sevilla.",
+      "hint": "(у)",
+      "answer": [
+        "en"
+      ],
+      "why": "Місто, де живемо, — *en*: *Vivo en Sevilla.*"
+    },
+    {
+      "id": "prepositions-place-16",
+      "type": "fill",
+      "q": "Mi coche está delante ___ banco.",
+      "hint": "(de + артикль)",
+      "answer": [
+        "del"
+      ],
+      "why": "*delante de* + *el banco* — *del*: *delante del banco*."
+    },
+    {
+      "id": "prepositions-place-17",
+      "type": "fill",
+      "q": "El cine está ___ la farmacia y el museo.",
+      "hint": "(між)",
+      "answer": [
+        "entre"
+      ],
+      "why": "«Між» — *entre*, без *de*."
+    },
+    {
+      "id": "prepositions-place-18",
+      "type": "fill",
+      "q": "La silla está a la ___ de la puerta.",
+      "hint": "(ліворуч)",
+      "answer": [
+        "izquierda"
+      ],
+      "why": "«Ліворуч від» — *a la izquierda de*."
+    },
+    {
+      "id": "prepositions-place-19",
+      "type": "order",
+      "words": [
+        "El",
+        "libro",
+        "está",
+        "encima",
+        "de",
+        "la",
+        "mesa"
+      ],
+      "answer": [
+        "El libro está encima de la mesa"
+      ],
+      "hint": "Книжка на столі.",
+      "why": "Місце речі — *estar* + *encima de*."
+    },
+    {
+      "id": "prepositions-place-20",
+      "type": "order",
+      "words": [
+        "La",
+        "farmacia",
+        "está",
+        "al",
+        "lado",
+        "del",
+        "banco"
+      ],
+      "answer": [
+        "La farmacia está al lado del banco"
+      ],
+      "hint": "Аптека поруч із банком.",
+      "why": "*al lado de* + *el banco* — *al lado del banco*."
+    },
+    {
+      "id": "prepositions-place-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "casa",
+        "está",
+        "cerca",
+        "de",
+        "la",
+        "playa"
+      ],
+      "answer": [
+        "Mi casa está cerca de la playa"
+      ],
+      "hint": "Мій дім біля пляжу.",
+      "why": "*cerca de* + *la playa*; з *la* злиття немає."
+    },
+    {
+      "id": "prepositions-place-22",
+      "type": "order",
+      "words": [
+        "El",
+        "gato",
+        "está",
+        "debajo",
+        "de",
+        "la",
+        "cama"
+      ],
+      "answer": [
+        "El gato está debajo de la cama"
+      ],
+      "hint": "Кіт під ліжком.",
+      "why": "«Під» — *debajo de*, з *de*."
+    },
+    {
+      "id": "prepositions-place-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "estoy",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "Hoy estoy en casa",
+        "Estoy en casa hoy"
+      ],
+      "hint": "Сьогодні я вдома.",
+      "why": "«Вдома» — *en casa*, без артикля. *hoy* — на початку чи в кінці."
+    }
+  ]
+}
