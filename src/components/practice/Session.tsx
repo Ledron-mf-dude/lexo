@@ -5,6 +5,7 @@ import { useReviewWord, type WordWithTags } from '../../lib/queries'
 import { EXERCISES, RECALL_MODES, buildQueue, type Card, type Exercise } from '../../lib/session'
 import { canSpeak, setAutoSpeak, useAutoSpeak } from '../../lib/speech'
 import { complexGrade, schedule, worseGrade, type Grade, type SrsState } from '../../lib/sm2'
+import { syncSoon } from '../../lib/store/sync'
 import type { Progress } from '../../types'
 import SpeakButton from '../SpeakButton'
 import Dictation from './Dictation'
@@ -75,6 +76,12 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
   const [earlier, setEarlier] = useState<Map<string, Earlier>>(() => new Map())
 
   const card = queue[0]
+  // The answers of a finished (or left) session go to the cloud now rather than after the 30-second timer.
+  const finished = !card
+  useEffect(() => {
+    if (finished) syncSoon()
+  }, [finished])
+  useEffect(() => () => syncSoon(), [])
   // Complex: the round whose intro screen has been dismissed; a new round starts with an announcement.
   const [announced, setAnnounced] = useState<Exercise | null>(null)
 

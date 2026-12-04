@@ -24,5 +24,6 @@ export const EXERCISE_GEN = ['вправи', 'вправ', 'вправ'] as cons
 export const ARTICLE = ['стаття', 'статті', 'статей'] as const
 export const TAG = ['тег', 'теги', 'тегів'] as const
 export const ANSWER = ['відповідь', 'відповіді', 'відповідей'] as const
+export const CHANGE = ['зміна', 'зміни', 'змін'] as const
 /** After «з»: «з 1 тексту», «з 4 текстів». */
 export const TEXT_GEN = ['тексту', 'текстів', 'текстів'] as const

@@ -76,8 +76,10 @@ if (import.meta.env.DEV && new URLSearchParams(location.search).has('mock')) {
     )
   }
 
+  // A second "device" (`&device=b`, for testing sync with `&cloud=…`) starts empty, as a new device would.
+  const secondDevice = new URLSearchParams(location.search).has('device')
   void ready().then(() => {
-    if (all('words').length === 0 && all('tags').length === 0) seed()
+    if (!secondDevice && all('words').length === 0 && all('tags').length === 0) seed()
   })
 
   Object.assign(window, {

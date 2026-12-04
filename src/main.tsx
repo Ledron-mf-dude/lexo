@@ -1,4 +1,8 @@
+// First: takes a Google sign-in token out of the URL hash before the HashRouter reads it as a route.
+import './lib/googleSignIn'
 import './dev/mock'
+// Sync starts with the page: it restores the sign-in and sends changes left unsent last time.
+import './lib/store/sync'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'

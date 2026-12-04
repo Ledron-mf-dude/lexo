@@ -118,8 +118,12 @@ export interface StoreChange {
 }
 
 // Dev mock mode (?mock=1) works on a database of its own, so a real local dictionary is never touched.
-const MOCK = import.meta.env.DEV && new URLSearchParams(location.search).has('mock')
-const DB_NAME = MOCK ? 'lexo-mock' : 'lexo'
+// In dev, `?device=b` opens another database as well: a second "device" in the same browser, for testing sync.
+const params = typeof location === 'undefined' ? new URLSearchParams() : new URLSearchParams(location.search)
+const MOCK = import.meta.env.DEV && params.has('mock')
+const DEVICE = import.meta.env.DEV ? (params.get('device') ?? '').replace(/[^a-z0-9]/gi, '').slice(0, 12) : ''
+/** The IndexedDB database of this page's data; sync keeps its per-device state under the same name. */
+export const DB_NAME = (MOCK ? 'lexo-mock' : 'lexo') + (DEVICE ? `-${DEVICE}` : '')
 
 /** Records by collection, then by pack, then by id. */
 const data = new Map<Collection, Map<string, Map<string, Rec>>>(COLLECTIONS.map((c) => [c, new Map()]))
@@ -258,8 +262,8 @@ export function remove(collection: Collection, ids: string[]) {
   for (const id of ids) {
     const old = get(collection, id)
     if (!old) continue
-    // A log row keeps `at`, which decides its pack.
-    const stone = { id, u, d: 1, ...('at' in old && { at: old.at }) } as Records[typeof collection]
+    // A tombstone keeps the fields that decide its pack here and in the cloud (lib/store/packs.ts): `at`, `lang`.
+    const stone = { id, u, d: 1, ...('at' in old && { at: old.at }), ...('lang' in old && { lang: old.lang }) } as Records[typeof collection]
     packs.add(take(collection, stone)!)
     done.push(id)
   }

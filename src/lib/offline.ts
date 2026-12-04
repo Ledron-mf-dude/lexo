@@ -25,6 +25,12 @@ export function isOnline() {
   return override ?? navigator.onLine
 }
 
+/** Calls `fn` when the connection comes or goes (the dev override included). Returns the unsubscribe function. */
+export function onOnlineChange(fn: () => void): () => void {
+  listeners.add(fn)
+  return () => listeners.delete(fn)
+}
+
 export function useOnline() {
   return useSyncExternalStore(
     (cb) => {

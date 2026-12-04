@@ -16,6 +16,7 @@ import { cardItems, MY_WRITING } from '../lib/writingCards'
 import { useWords } from '../lib/queries'
 import { sentenceDrills } from '../lib/sentenceDrills'
 import { pairTitle, reviewSchedule, reviewSummary } from '../lib/grammarReview'
+import { syncSoon } from '../lib/store/sync'
 
 const MIXED_DECK_SIZE = 15
 
@@ -198,6 +199,12 @@ function Quiz({ title, pool, log, size, topic, showTopic, ordered, back, onResta
 
   const item = deck[index]
   useFocusMode(item !== undefined)
+  // A finished (or left) round sends its answers to the cloud now rather than after the 30-second timer.
+  const finished = item === undefined
+  useEffect(() => {
+    if (finished) syncSoon()
+  }, [finished])
+  useEffect(() => () => syncSoon(), [])
 
   function answer(o: Outcome) {
     if (outcome) return

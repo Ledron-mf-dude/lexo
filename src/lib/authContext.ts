@@ -1,14 +1,17 @@
 import { createContext, useContext } from 'react'
 
-/** A signed-in user. There is none yet: Stage 2 of docs/PLAN-guest-and-languages.md adds Google sign-in. */
+/** The account signed in with Google (lib/store/sync.ts); its data syncs through the cloud. */
 export interface AuthUser {
   id: string
   email: string | null
+  name: string
+  photo: string | null
 }
 
 export interface AuthState {
   /** null: a guest, whose data lives on this device only. */
   user: AuthUser | null
+  /** The sign-in state is still being restored at start-up. */
   loading: boolean
 }
 

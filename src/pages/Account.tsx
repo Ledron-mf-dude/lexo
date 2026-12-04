@@ -1,16 +1,14 @@
 import QuizSettings from '../components/QuizSettings'
-import { useAuth } from '../lib/authContext'
+import CloudAccount from '../components/CloudAccount'
 import { useTags, useWords } from '../lib/queries'
 import { downloadText, wordsToText } from '../lib/wordsExport'
 import { canSpeak, setAutoSpeak, speak, useAutoSpeak } from '../lib/speech'
 import { useTitle } from '../lib/useTitle'
 import { setAccent, useAccent } from '../lib/accent'
-import { isPersistent } from '../lib/store/local'
 import { setTheme, themePref } from '../lib/theme'
 
 export default function Account() {
   useTitle('Акаунт')
-  const { user } = useAuth()
   const words = useWords()
   const tags = useTags()
   const ready = words.data !== undefined && tags.data !== undefined
@@ -28,21 +26,7 @@ export default function Account() {
     <section className="page-text space-y-5">
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Акаунт</h1>
 
-      {user ? (
-        <div className="glass space-y-1 rounded-3xl p-6">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Email</p>
-          <p>{user.email}</p>
-        </div>
-      ) : (
-        <div className="glass space-y-1 rounded-3xl p-6">
-          <h2 className="text-lg font-light">Дані на цьому пристрої</h2>
-          <p className="text-sm text-white/55">
-            {isPersistent()
-              ? 'Вхід не потрібен: слова, прогрес і відповіді зберігаються в цьому браузері й працюють без мережі.'
-              : 'Браузер не дозволяє зберігати дані (можливо, це приватне вікно): після закриття вкладки слова й прогрес зникнуть.'}
-          </p>
-        </div>
-      )}
+      <CloudAccount />
 
       <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
         <span>

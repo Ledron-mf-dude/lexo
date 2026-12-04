@@ -20,6 +20,8 @@ export default defineConfig({
           groups: [
             { name: 'react', test: /node_modules[\\/](react|react-dom|react-router|scheduler)[\\/]/ },
             { name: 'supabase', test: /node_modules[\\/]@supabase[\\/]/ },
+            // Loaded only after sign-in (lib/store/firestore.ts) and kept out of the precache below.
+            { name: 'firebase', test: /node_modules[\\/](firebase|@firebase)[\\/]/ },
             { name: 'data', test: /node_modules[\\/](@tanstack|framer-motion|motion-dom|motion-utils)[\\/]/ },
           ],
         },
@@ -34,6 +36,11 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
+      workbox: {
+        // Guests never need Firebase: its chunk is cached when a signed-in user first loads it, not precached for all.
+        globIgnores: ['**/firebase-*.js'],
+        runtimeCaching: [{ urlPattern: /\/assets\/firebase-[\w-]+\.js$/, handler: 'CacheFirst', options: { cacheName: 'lexo-firebase', expiration: { maxEntries: 4 } } }],
+      },
       manifest: {
         name: 'Lexo',
         short_name: 'Lexo',
