@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "comparison-1",
+      "type": "choice",
+      "q": "Anna ist 20, Tom ist 25. Tom ist ___ als Anna.",
+      "options": [
+        "älter",
+        "alter",
+        "mehr alt",
+        "ältest"
+      ],
+      "answer": 0,
+      "why": "*alt* у Komparativ отримує умлаут і *-er*: *älter als*. *alter* без умлауту — помилка, *mehr alt* німецькою не кажуть, *ältest* — це основа найвищого ступеня, а не порівняння двох."
+    },
+    {
+      "id": "comparison-2",
+      "type": "choice",
+      "q": "Tom ist größer ___ Anna.",
+      "options": [
+        "als",
+        "wie",
+        "von",
+        "so"
+      ],
+      "answer": 0,
+      "why": "Після Komparativ (*größer*) порівнюємо з *als*. *wie* — для однакового (*so groß wie*), *von* і *so* після Komparativ не ставлять."
+    },
+    {
+      "id": "comparison-3",
+      "type": "choice",
+      "q": "Lea und Max sind gleich groß. Lea ist so groß ___ Max.",
+      "options": [
+        "wie",
+        "als",
+        "von"
+      ],
+      "answer": 0,
+      "why": "Однакові речі — *so … wie*: *so groß wie Max*. *als* стоїть лише після форми на *-er*, *von* тут не вживають."
+    },
+    {
+      "id": "comparison-4",
+      "type": "choice",
+      "q": "Ich finde Tee ___ als Kaffee.",
+      "options": [
+        "besser",
+        "guter",
+        "güter",
+        "mehr gut"
+      ],
+      "answer": 0,
+      "why": "*gut* має особливий Komparativ — *besser*. *guter* і *güter* — помилки, а *mehr gut* німецькою не кажуть."
+    },
+    {
+      "id": "comparison-5",
+      "type": "choice",
+      "q": "Ich trinke ___ Tee als Kaffee.",
+      "options": [
+        "lieber",
+        "gerner",
+        "mehr gern"
+      ],
+      "answer": 0,
+      "why": "Komparativ від *gern* — *lieber*: *Ich trinke lieber Tee als Kaffee.* *gerner* і *mehr gern* — помилки, хоч в українській і кажуть «більше люблю»."
+    },
+    {
+      "id": "comparison-6",
+      "type": "choice",
+      "q": "Lukas hat ___ Bücher als ich.",
+      "options": [
+        "mehr",
+        "vieler",
+        "viele",
+        "mehrere"
+      ],
+      "answer": 0,
+      "why": "Komparativ від *viel* — *mehr*, і він не змінюється: *mehr Bücher*. *vieler* — помилка, *viele* і *mehrere* (кілька) не порівнюють, тому з *als* не поєднуються."
+    },
+    {
+      "id": "comparison-7",
+      "type": "choice",
+      "q": "Im Januar ist es ___ als im Mai.",
+      "options": [
+        "kälter",
+        "kalter",
+        "kältest",
+        "so kalt"
+      ],
+      "answer": 0,
+      "why": "*kalt* у Komparativ — з умлаутом: *kälter als*. Без умлауту (*kalter*) — помилка, *kältest* — не форма порівняння, а *so kalt* поєднується з *wie*, не з *als*."
+    },
+    {
+      "id": "comparison-8",
+      "type": "choice",
+      "q": "Wer läuft ___? — Max!",
+      "options": [
+        "am schnellsten",
+        "am schnellste",
+        "schnellsten",
+        "mehr schnell"
+      ],
+      "answer": 0,
+      "why": "Найвищий ступінь після дієслова — *am* + прикметник + *-sten*: *am schnellsten*. Без *-n* (*am schnellste*) чи без *am* — помилки, *mehr schnell* не кажуть."
+    },
+    {
+      "id": "comparison-9",
+      "type": "choice",
+      "q": "Was isst du ___? — Pizza!",
+      "options": [
+        "am liebsten",
+        "am gernsten",
+        "am lieber",
+        "liebsten"
+      ],
+      "answer": 0,
+      "why": "*gern — lieber — am liebsten*: найвищий ступінь від *gern* — *am liebsten*. *am gernsten* — помилка, *am lieber* змішує дві форми, а без *am* так не кажуть."
+    },
+    {
+      "id": "comparison-10",
+      "type": "choice",
+      "q": "Hamburg ist nicht so groß ___ Berlin.",
+      "options": [
+        "wie",
+        "als",
+        "von"
+      ],
+      "answer": 0,
+      "why": "*so … wie* і з *nicht*: *nicht so groß wie*. *als* стоїть лише після форми на *-er* (*kleiner als Berlin*), *von* тут неможливе."
+    },
+    {
+      "id": "comparison-11",
+      "type": "choice",
+      "q": "Das Buch ist ___ als der Film.",
+      "options": [
+        "interessanter",
+        "mehr interessant",
+        "interessant",
+        "am interessantesten"
+      ],
+      "answer": 0,
+      "why": "Навіть довгий прикметник отримує *-er*: *interessanter als*. *mehr interessant* — калька з української, *interessant* без *-er* не поєднується з *als*, а *am interessantesten* — «найцікавіший», без *als*."
+    },
+    {
+      "id": "comparison-12",
+      "type": "choice",
+      "q": "Mein Opa ist 80 Jahre alt. In der Familie ist er ___.",
+      "options": [
+        "am ältesten",
+        "am älteste",
+        "am altesten",
+        "am ältersten"
+      ],
+      "answer": 0,
+      "why": "Найстарший — *am ältesten*: умлаут, і після *-t* додається *-e-*: *-esten*. Інші варіанти — без *-n*, без умлауту чи з зайвим *-er-*."
+    },
+    {
+      "id": "comparison-13",
+      "type": "choice",
+      "q": "Mein Bruder ist zwei Jahre ___ als ich.",
+      "options": [
+        "jünger",
+        "junger",
+        "jüng",
+        "mehr jung"
+      ],
+      "answer": 0,
+      "why": "*jung* у Komparativ — з умлаутом: *jünger als*. *junger* — помилка, *jüng* — без закінчення, *mehr jung* не кажуть."
+    },
+    {
+      "id": "comparison-14",
+      "type": "fill",
+      "q": "Mein Zimmer ist ___ als dein Zimmer.",
+      "answer": [
+        "kleiner"
+      ],
+      "why": "Дві різні речі — прикметник + *-er* + *als*: *kleiner als*.",
+      "hint": "(klein)"
+    },
+    {
+      "id": "comparison-15",
+      "type": "fill",
+      "q": "Der Zug ist ___ als der Bus.",
+      "answer": [
+        "schneller"
+      ],
+      "why": "*schnell* + *-er* → *schneller als*. Умлауту немає: у слові немає *a, o, u*.",
+      "hint": "(schnell)"
+    },
+    {
+      "id": "comparison-16",
+      "type": "fill",
+      "q": "Anna ist ___ alt wie Tom.",
+      "answer": [
+        "so",
+        "genauso",
+        "ebenso"
+      ],
+      "why": "Однакове порівнюємо через *so … wie*: *so alt wie Tom*. Так само правильно *genauso alt wie* чи *ebenso alt wie* (так само).",
+      "hint": "(однаково)"
+    },
+    {
+      "id": "comparison-17",
+      "type": "fill",
+      "q": "Ich spiele ___ Fußball als Tennis.",
+      "answer": [
+        "lieber"
+      ],
+      "why": "Komparativ від *gern* — *lieber*: *Ich spiele lieber Fußball als Tennis.*",
+      "hint": "(gern)"
+    },
+    {
+      "id": "comparison-18",
+      "type": "fill",
+      "q": "Im Sommer ist es ___ als im Winter.",
+      "answer": [
+        "wärmer"
+      ],
+      "why": "*warm* — короткий прикметник з *a*, тому з умлаутом: *wärmer als*.",
+      "hint": "(warm)"
+    },
+    {
+      "id": "comparison-19",
+      "type": "fill",
+      "q": "Wer singt am ___?",
+      "answer": [
+        "besten"
+      ],
+      "why": "*gut — besser — am besten*: особлива форма, *am gutesten* не буває.",
+      "hint": "(gut)"
+    },
+    {
+      "id": "comparison-20",
+      "type": "fill",
+      "q": "Im Dezember sind die Nächte ___ als im Juni.",
+      "answer": [
+        "länger"
+      ],
+      "why": "*lang* у Komparativ — з умлаутом: *länger als*. *die Nacht* — ніч, у множині *die Nächte*.",
+      "hint": "(lang)"
+    },
+    {
+      "id": "comparison-21",
+      "type": "order",
+      "words": [
+        "Tom",
+        "ist",
+        "älter",
+        "als",
+        "Anna"
+      ],
+      "answer": [
+        "Tom ist älter als Anna"
+      ],
+      "why": "Komparativ *älter* з умлаутом, далі *als* і те, з чим порівнюємо.",
+      "hint": "Том старший за Анну."
+    },
+    {
+      "id": "comparison-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "trinke",
+        "lieber",
+        "Tee",
+        "als",
+        "Kaffee"
+      ],
+      "answer": [
+        "Ich trinke lieber Tee als Kaffee",
+        "Tee trinke ich lieber als Kaffee"
+      ],
+      "why": "*lieber* — Komparativ від *gern*, стоїть після дієслова; *als Kaffee* — у кінці. Дієслово *trinke* — друге.",
+      "hint": "Я більше люблю чай, ніж каву."
+    },
+    {
+      "id": "comparison-23",
+      "type": "order",
+      "words": [
+        "Lea",
+        "ist",
+        "so",
+        "groß",
+        "wie",
+        "ihre",
+        "Mutter"
+      ],
+      "answer": [
+        "Lea ist so groß wie ihre Mutter"
+      ],
+      "why": "Однакове — *so* + прикметник без *-er* + *wie*.",
+      "hint": "Леа така ж висока, як її мама."
+    },
+    {
+      "id": "comparison-24",
+      "type": "order",
+      "words": [
+        "Am",
+        "liebsten",
+        "esse",
+        "ich",
+        "Pizza"
+      ],
+      "answer": [
+        "Am liebsten esse ich Pizza",
+        "Ich esse am liebsten Pizza",
+        "Pizza esse ich am liebsten"
+      ],
+      "why": "*am liebsten* — одна позиція. Дієслово *esse* — друге; на першому може бути *am liebsten*, *ich* чи *Pizza*.",
+      "hint": "Найбільше я люблю їсти піцу."
+    }
+  ]
+}

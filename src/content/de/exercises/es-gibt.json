@@ -1,0 +1,285 @@
+{
+  "questions": [
+    {
+      "id": "es-gibt-1",
+      "type": "choice",
+      "q": "In unserer Straße gibt es ___ Supermarkt.",
+      "options": [
+        "einen",
+        "ein",
+        "der",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Після *es gibt* — Akkusativ; *der Supermarkt* — чоловічий рід: *ein → einen*. *ein* і *der* — Nominativ, *einem* — Dativ."
+    },
+    {
+      "id": "es-gibt-2",
+      "type": "choice",
+      "q": "In Köln ___ es viele Museen.",
+      "options": [
+        "gibt",
+        "geben",
+        "gebt"
+      ],
+      "answer": 0,
+      "why": "Підмет — *es*, тому дієслово завжди в однині: *es gibt*, навіть коли музеїв багато. *geben* і *gebt* — форми множини."
+    },
+    {
+      "id": "es-gibt-3",
+      "type": "choice",
+      "q": "Gibt es hier ___ Apotheke?",
+      "options": [
+        "eine",
+        "einen",
+        "ein",
+        "einer"
+      ],
+      "answer": 0,
+      "why": "*die Apotheke* (аптека) — жіночий рід, а жіночий рід в Akkusativ не змінюється: *eine Apotheke*. *einen* — чоловічий рід, *ein* — середній, *einer* — Dativ."
+    },
+    {
+      "id": "es-gibt-4",
+      "type": "choice",
+      "q": "Hier gibt es ___ Café.",
+      "options": [
+        "kein",
+        "keinen",
+        "keine",
+        "nicht"
+      ],
+      "answer": 0,
+      "why": "*das Café* — середній рід: *es gibt kein Café*. *keinen* — для чоловічого роду, *keine* — для жіночого чи множини, а *nicht* перед іменником без артикля не ставлять."
+    },
+    {
+      "id": "es-gibt-5",
+      "type": "choice",
+      "q": "Wo ist der Bahnhof? — Der Bahnhof ___ dort.",
+      "options": [
+        "ist",
+        "gibt es",
+        "gibt"
+      ],
+      "answer": 0,
+      "why": "Вокзал уже відомий (*der Bahnhof*), ми кажемо, де він, — *ist*. *es gibt* — про те, що щось існує, і після нього був би Akkusativ, а не *der Bahnhof*."
+    },
+    {
+      "id": "es-gibt-6",
+      "type": "choice",
+      "q": "Was ___ heute zum Abendessen? — Suppe.",
+      "options": [
+        "gibt es",
+        "es gibt",
+        "gibt",
+        "ist es"
+      ],
+      "answer": 0,
+      "why": "Після питального слова — дієслово, а за ним *es*: *Was gibt es…?* *es gibt* ставить дієслово на третє місце, без *es* речення неповне, а *ist es* тут не має сенсу."
+    },
+    {
+      "id": "es-gibt-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "In Hamburg gibt es einen Zoo.",
+        "In Hamburg es gibt einen Zoo.",
+        "In Hamburg gibt einen Zoo.",
+        "In Hamburg gibt es ein Zoo."
+      ],
+      "answer": 0,
+      "why": "Після *In Hamburg* — дієслово *gibt*, потім *es*; *der Zoo* в Akkusativ — *einen Zoo*. У другому варіанті дієслово третє, у третьому немає *es*, у четвертому — Nominativ *ein Zoo*."
+    },
+    {
+      "id": "es-gibt-8",
+      "type": "choice",
+      "q": "Як сказати «У мене є велосипед»?",
+      "options": [
+        "Ich habe ein Fahrrad.",
+        "Es gibt mein Fahrrad.",
+        "Es gibt ich ein Fahrrad."
+      ],
+      "answer": 0,
+      "why": "«У мене є» — це *haben*: *Ich habe ein Fahrrad.* *es gibt* каже, що щось існує десь, а не кому воно належить."
+    },
+    {
+      "id": "es-gibt-9",
+      "type": "choice",
+      "q": "In der Stadt gibt es zwei ___.",
+      "options": [
+        "Kinos",
+        "Kino",
+        "Kinoe"
+      ],
+      "answer": 0,
+      "why": "Після числа — множина: *das Kino — die Kinos*. Дієслово *gibt* при цьому лишається в однині."
+    },
+    {
+      "id": "es-gibt-10",
+      "type": "choice",
+      "q": "Gibt es hier einen Park? — Ja, ___ Park ist gleich hier.",
+      "options": [
+        "der",
+        "den",
+        "einen"
+      ],
+      "answer": 0,
+      "why": "Парк уже згаданий, і тепер він підмет речення з *ist*, тому Nominativ з означеним артиклем: *der Park*. *den* і *einen* — Akkusativ, а після *sein* його не буває."
+    },
+    {
+      "id": "es-gibt-11",
+      "type": "choice",
+      "q": "Hier gibt es leider ___ Bus.",
+      "options": [
+        "keinen",
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "answer": 0,
+      "why": "*der Bus* — чоловічий рід, після *es gibt* — Akkusativ: *keinen Bus*. *kein* — Nominativ чи середній рід, *keine* — жіночий рід, *nicht* перед іменником без артикля не ставлять."
+    },
+    {
+      "id": "es-gibt-12",
+      "type": "choice",
+      "q": "Im Kühlschrank (холодильник) gibt es ___ Milch mehr.",
+      "options": [
+        "keine",
+        "keinen",
+        "nicht",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "*die Milch* — жіночий рід: *es gibt keine Milch mehr* (молока більше немає). *keinen* — чоловічий рід, *kein* — середній, *nicht Milch* — помилка."
+    },
+    {
+      "id": "es-gibt-13",
+      "type": "choice",
+      "q": "Hier ___ es zwei Bäckereien.",
+      "options": [
+        "gibt",
+        "geben",
+        "gebt"
+      ],
+      "answer": 0,
+      "why": "*es gibt* завжди в однині, бо підмет — *es*: *Hier gibt es zwei Bäckereien* (пекарні). *geben* і *gebt* — форми множини."
+    },
+    {
+      "id": "es-gibt-14",
+      "type": "fill",
+      "q": "Hier gibt ___ einen Spielplatz.",
+      "answer": [
+        "es"
+      ],
+      "why": "*es* у виразі *es gibt* не пропускається, навіть коли воно стоїть після дієслова: *Hier gibt es…*",
+      "hint": "(одне коротке слово; der Spielplatz — дитячий майданчик)"
+    },
+    {
+      "id": "es-gibt-15",
+      "type": "fill",
+      "q": "In Berlin ___ (geben) es viele Parks.",
+      "answer": [
+        "gibt"
+      ],
+      "why": "Підмет — *es*, тому дієслово в однині: *es gibt*, хоч парків багато."
+    },
+    {
+      "id": "es-gibt-16",
+      "type": "fill",
+      "q": "In der Nähe (поблизу) gibt es ___ Bäckerei.",
+      "answer": [
+        "eine"
+      ],
+      "why": "*die Bäckerei* — жіночий рід, Akkusativ такий самий: *eine Bäckerei*.",
+      "hint": "(die Bäckerei; неозначений артикль)"
+    },
+    {
+      "id": "es-gibt-17",
+      "type": "fill",
+      "q": "Gibt es hier ___ Bahnhof?",
+      "answer": [
+        "einen"
+      ],
+      "why": "Після *es gibt* — Akkusativ; *der Bahnhof* — чоловічий рід: *einen Bahnhof*.",
+      "hint": "(der Bahnhof; неозначений артикль)"
+    },
+    {
+      "id": "es-gibt-18",
+      "type": "fill",
+      "q": "Es gibt hier ___ Restaurant.",
+      "answer": [
+        "kein"
+      ],
+      "why": "*das Restaurant* — середній рід, тому *kein* без закінчення: *Es gibt hier kein Restaurant.*",
+      "hint": "(das Restaurant; заперечення)"
+    },
+    {
+      "id": "es-gibt-19",
+      "type": "order",
+      "words": [
+        "Gibt",
+        "es",
+        "hier",
+        "einen",
+        "Supermarkt"
+      ],
+      "answer": [
+        "Gibt es hier einen Supermarkt",
+        "Gibt es einen Supermarkt hier"
+      ],
+      "why": "Питання без питального слова: *gibt* на першому місці, одразу за ним *es*, далі *einen Supermarkt* в Akkusativ.",
+      "hint": "Тут є супермаркет?"
+    },
+    {
+      "id": "es-gibt-20",
+      "type": "order",
+      "words": [
+        "In",
+        "Köln",
+        "gibt",
+        "es",
+        "einen",
+        "Dom"
+      ],
+      "answer": [
+        "In Köln gibt es einen Dom",
+        "Es gibt einen Dom in Köln"
+      ],
+      "why": "*gibt* — на другому місці. Якщо першим стоїть *In Köln*, *es* іде одразу після дієслова; *der Dom* в Akkusativ — *einen Dom*.",
+      "hint": "У Кельні є собор."
+    },
+    {
+      "id": "es-gibt-21",
+      "type": "order",
+      "words": [
+        "Hier",
+        "gibt",
+        "es",
+        "keine",
+        "Bäckerei"
+      ],
+      "answer": [
+        "Hier gibt es keine Bäckerei",
+        "Es gibt hier keine Bäckerei"
+      ],
+      "why": "«Немає» — *es gibt kein…*; *die Bäckerei* — *keine Bäckerei*. *gibt* — друге, *es* стоїть перед ним або одразу після.",
+      "hint": "Тут немає пекарні."
+    },
+    {
+      "id": "es-gibt-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "gibt",
+        "es",
+        "heute",
+        "zum",
+        "Abendessen"
+      ],
+      "answer": [
+        "Was gibt es heute zum Abendessen"
+      ],
+      "why": "W-питання: *was* — перше, *gibt* — друге, *es* — одразу після дієслова.",
+      "hint": "Що сьогодні на вечерю?"
+    }
+  ]
+}

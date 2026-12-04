@@ -1,0 +1,289 @@
+{
+  "questions": [
+    {
+      "id": "ja-nein-doch-1",
+      "type": "choice",
+      "q": "Kommst du heute nicht? — ___, ich komme.",
+      "options": [
+        "Doch",
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "why": "Питання заперечне (*nicht*), а відповідь — «прийду», тому *doch*. *Ja* на заперечне питання незрозуміле, а *nein* не пасує до *ich komme*: після *nein* було б *ich komme nicht*."
+    },
+    {
+      "id": "ja-nein-doch-2",
+      "type": "choice",
+      "q": "Hast du Zeit? — ___, ich habe Zeit.",
+      "options": [
+        "Ja",
+        "Doch",
+        "Nein"
+      ],
+      "answer": 0,
+      "why": "Питання без *nicht* і *kein*, відповідь ствердна — *ja*. *Doch* кажуть лише на заперечне питання чи твердження, *nein* суперечить *ich habe Zeit*."
+    },
+    {
+      "id": "ja-nein-doch-3",
+      "type": "choice",
+      "q": "Hast du keinen Hunger? — ___, ich habe keinen Hunger.",
+      "options": [
+        "Nein",
+        "Doch",
+        "Ja"
+      ],
+      "answer": 0,
+      "why": "Ви погоджуєтеся із запереченням («не голодний»), тому *nein*, а далі речення з *keinen*. *Doch* означало б «голодний», а це суперечить *keinen Hunger*; *ja* на заперечне питання не кажуть."
+    },
+    {
+      "id": "ja-nein-doch-4",
+      "type": "choice",
+      "q": "Hast du einen Bruder? — Nein, ich habe ___ Bruder.",
+      "options": [
+        "keinen",
+        "nicht",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "Замість *einen* у запереченні — *kein* з тим самим закінченням: *der Bruder* в Akkusativ → *keinen Bruder*. *nicht* перед іменником з *ein* не ставлять, *kein* — Nominativ."
+    },
+    {
+      "id": "ja-nein-doch-5",
+      "type": "choice",
+      "q": "Bist du nicht müde? — Doch, ich bin ___.",
+      "options": [
+        "müde",
+        "nicht müde",
+        "kein müde"
+      ],
+      "answer": 0,
+      "why": "*Doch* означає «так, утомився», тому далі речення без заперечення: *ich bin müde*. *nicht müde* суперечить *doch*, а *kein* при прикметнику не ставлять."
+    },
+    {
+      "id": "ja-nein-doch-6",
+      "type": "choice",
+      "q": "Du sprichst kein Deutsch. — ___, ein bisschen.",
+      "options": [
+        "Doch",
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "why": "Співрозмовник стверджує із запереченням (*kein Deutsch*), а ви кажете, що говорите, — *doch*. *Nein* погодилося б із запереченням, а *ein bisschen* йому суперечить; *ja* тут незрозуміле."
+    },
+    {
+      "id": "ja-nein-doch-7",
+      "type": "choice",
+      "q": "Wohnst du in Köln? — Nein, ich wohne ___ in Köln.",
+      "options": [
+        "nicht",
+        "kein",
+        "doch"
+      ],
+      "answer": 0,
+      "why": "Заперечуємо дієслово з місцем — *nicht*: *Ich wohne nicht in Köln.* *kein* стоїть лише перед іменником, а *doch* — відповідь, а не заперечення в реченні."
+    },
+    {
+      "id": "ja-nein-doch-8",
+      "type": "choice",
+      "q": "Ist das nicht dein Handy? — ___, das ist mein Handy.",
+      "options": [
+        "Doch",
+        "Ja",
+        "Nein"
+      ],
+      "answer": 0,
+      "why": "Питання з *nicht*, а відповідь «так, моє» — *doch*. *Nein* пасувало б до *das ist nicht mein Handy*; *ja* на заперечне питання не кажуть."
+    },
+    {
+      "id": "ja-nein-doch-9",
+      "type": "choice",
+      "q": "Trinkst du Kaffee? — Nein, ich trinke ___ Kaffee.",
+      "options": [
+        "keinen",
+        "nicht",
+        "keine"
+      ],
+      "answer": 0,
+      "why": "Іменник без артикля заперечуємо *kein*; *der Kaffee* в Akkusativ — *keinen Kaffee*. *nicht Kaffee* — помилка, *keine* — жіночий рід або множина."
+    },
+    {
+      "id": "ja-nein-doch-10",
+      "type": "choice",
+      "q": "Kommt Anna nicht mit? — Nein, sie ___.",
+      "options": [
+        "kommt nicht mit",
+        "kommt mit",
+        "kommt kein mit"
+      ],
+      "answer": 0,
+      "why": "*Nein* на заперечне питання — згода: Анна не йде, тому *sie kommt nicht mit*. *kommt mit* суперечить *nein* (тут треба було б *doch*), а *kein* при дієслові не буває."
+    },
+    {
+      "id": "ja-nein-doch-11",
+      "type": "choice",
+      "q": "Wann beginnt der Kurs? — ___",
+      "options": [
+        "Um neun Uhr.",
+        "Ja, um neun Uhr.",
+        "Doch, um neun Uhr."
+      ],
+      "answer": 0,
+      "why": "На W-питання (*wann, wo, wer…*) відповідають самою інформацією, без *ja*, *nein* чи *doch*: *Um neun Uhr.*"
+    },
+    {
+      "id": "ja-nein-doch-12",
+      "type": "choice",
+      "q": "Друг питає: *Hast du kein Auto?* У вас є машина. Як відповісти?",
+      "options": [
+        "Doch, ich habe ein Auto.",
+        "Ja, ich habe ein Auto.",
+        "Nein, ich habe ein Auto.",
+        "Nein, ich habe kein Auto."
+      ],
+      "answer": 0,
+      "why": "Питання з *kein*, а машина у вас є — *doch*. *Ja* на заперечне питання незрозуміле, *nein, ich habe ein Auto* суперечить сам собі, а *nein, ich habe kein Auto* — неправда."
+    },
+    {
+      "id": "ja-nein-doch-13",
+      "type": "choice",
+      "q": "Друг питає: *Gehst du heute nicht ins Kino?* Ви не йдете. Як відповісти?",
+      "options": [
+        "Nein, ich gehe nicht ins Kino.",
+        "Doch, ich gehe nicht ins Kino.",
+        "Ja, ich gehe ins Kino.",
+        "Doch, ich gehe ins Kino."
+      ],
+      "answer": 0,
+      "why": "Ви погоджуєтеся із запереченням — *nein* і речення з *nicht*. *Doch, ich gehe nicht* суперечить сам собі; *Doch, ich gehe ins Kino* і *Ja, ich gehe ins Kino* означають, що ви йдете."
+    },
+    {
+      "id": "ja-nein-doch-14",
+      "type": "fill",
+      "q": "Hast du keine Katze? — ___, ich habe eine Katze.",
+      "answer": [
+        "Doch"
+      ],
+      "why": "Питання з *keine*, а кішка у вас є — *doch*: «ні, навпаки, є».",
+      "hint": "(ja, nein чи doch?)"
+    },
+    {
+      "id": "ja-nein-doch-15",
+      "type": "fill",
+      "q": "Bist du Studentin? — ___, ich bin Lehrerin.",
+      "answer": [
+        "Nein"
+      ],
+      "why": "Звичайне питання без заперечення, а відповідь «ні, я вчителька» — *nein*.",
+      "hint": "(ja, nein чи doch?)"
+    },
+    {
+      "id": "ja-nein-doch-16",
+      "type": "fill",
+      "q": "Spielst du Gitarre? — ___, ich spiele Gitarre.",
+      "answer": [
+        "Ja"
+      ],
+      "why": "Питання без *nicht* і *kein*, відповідь ствердна — *ja*. *Doch* сюди не пасує: питання не заперечне.",
+      "hint": "(ja, nein чи doch?)"
+    },
+    {
+      "id": "ja-nein-doch-17",
+      "type": "fill",
+      "q": "Hast du ein Fahrrad? — Nein, ich habe ___ Fahrrad.",
+      "answer": [
+        "kein"
+      ],
+      "why": "*ein Fahrrad* у запереченні → *kein Fahrrad* (*das Fahrrad*, середній рід, Akkusativ без змін).",
+      "hint": "(заперечення)"
+    },
+    {
+      "id": "ja-nein-doch-18",
+      "type": "fill",
+      "q": "Ist das Wasser kalt? — Nein, es ist ___ kalt.",
+      "answer": [
+        "nicht"
+      ],
+      "why": "Прикметник заперечуємо *nicht*: *Es ist nicht kalt.* *kein* стоїть лише перед іменником.",
+      "hint": "(заперечення)"
+    },
+    {
+      "id": "ja-nein-doch-19",
+      "type": "fill",
+      "q": "Isst du kein Fleisch? — ___, ich esse kein Fleisch.",
+      "answer": [
+        "Nein"
+      ],
+      "why": "Ви погоджуєтеся із запереченням: м'яса не їсте — *nein*, і далі *kein Fleisch*.",
+      "hint": "(ja, nein чи doch?)"
+    },
+    {
+      "id": "ja-nein-doch-20",
+      "type": "order",
+      "words": [
+        "Doch",
+        "ich",
+        "komme",
+        "heute"
+      ],
+      "answer": [
+        "Doch, ich komme heute",
+        "Doch, heute komme ich"
+      ],
+      "why": "*Doch* стоїть окремо, через кому, і місця в реченні не займає; далі звичайне речення з дієсловом на другому місці і без *nicht*.",
+      "hint": "(Відповідь на «Ти сьогодні не прийдеш?») Прийду, сьогодні прийду."
+    },
+    {
+      "id": "ja-nein-doch-21",
+      "type": "order",
+      "words": [
+        "Nein",
+        "ich",
+        "habe",
+        "keine",
+        "Zeit"
+      ],
+      "answer": [
+        "Nein, ich habe keine Zeit"
+      ],
+      "why": "Після *nein* — речення із запереченням: *die Zeit* → *keine Zeit*. *Nein* місця не займає, тому далі *ich habe*.",
+      "hint": "Ні, у мене немає часу."
+    },
+    {
+      "id": "ja-nein-doch-22",
+      "type": "order",
+      "words": [
+        "Doch",
+        "ich",
+        "spreche",
+        "ein",
+        "bisschen",
+        "Deutsch"
+      ],
+      "answer": [
+        "Doch, ich spreche ein bisschen Deutsch"
+      ],
+      "why": "*Doch* заперечує твердження з *kein*; далі речення без заперечення, дієслово *spreche* на другому місці після *ich*.",
+      "hint": "(Відповідь на «Ти не говориш німецькою».) Говорю, трохи говорю."
+    },
+    {
+      "id": "ja-nein-doch-23",
+      "type": "order",
+      "words": [
+        "Nein",
+        "ich",
+        "wohne",
+        "nicht",
+        "in",
+        "Berlin"
+      ],
+      "answer": [
+        "Nein, ich wohne nicht in Berlin",
+        "Nein, in Berlin wohne ich nicht"
+      ],
+      "why": "Після *nein* — речення з *nicht*. *Nein* місця не займає; на першому місці може бути *ich* або *in Berlin*, а *wohne* лишається другим.",
+      "hint": "Ні, я живу не в Берліні."
+    }
+  ]
+}
