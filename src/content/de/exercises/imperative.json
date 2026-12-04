@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "imperative-1",
+      "type": "choice",
+      "q": "Anna, ___ bitte das Fenster zu!",
+      "options": [
+        "mach",
+        "machst",
+        "macht",
+        "machen"
+      ],
+      "answer": 0,
+      "why": "Анна — одна людина, з якою ви на «ти», тому форма *du*: *du machst* без *du* і без *-st* → *Mach!* *Macht* — для кількох людей (*ihr*), *machst* — Präsens, *machen* без *Sie* імперативом не буває."
+    },
+    {
+      "id": "imperative-2",
+      "type": "choice",
+      "q": "Herr Weber, ___ Sie bitte hier!",
+      "options": [
+        "warten",
+        "warte",
+        "wartet",
+        "wartest"
+      ],
+      "answer": 0,
+      "why": "До пана Вебера звертаються на «Ви»: інфінітив + *Sie* → *Warten Sie bitte hier!* *Warte* — до однієї людини на «ти», *wartet* — до кількох на «ти»; з *Sie* жодна з них не поєднується."
+    },
+    {
+      "id": "imperative-3",
+      "type": "choice",
+      "q": "Kinder, ___ bitte leise!",
+      "options": [
+        "seid",
+        "sei",
+        "seien",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "Діти — кілька людей на «ти», тому форма *ihr*: від *sein* це *Seid!* *Sei* — до однієї дитини, *seien* — лише з *Sie*, *sind* — Präsens, а не наказ."
+    },
+    {
+      "id": "imperative-4",
+      "type": "choice",
+      "q": "Tom, ___ deinen Apfel!",
+      "options": [
+        "iss",
+        "ess",
+        "isst",
+        "esst"
+      ],
+      "answer": 0,
+      "why": "*essen* змінює *e → i* у формі *du* (*du isst*), і ця зміна лишається в імперативі: *Iss!* *Ess* — помилка, *isst* — Präsens, *esst* — до кількох людей (*ihr*), а Том один."
+    },
+    {
+      "id": "imperative-5",
+      "type": "choice",
+      "q": "Lea, ___ bitte langsam!",
+      "options": [
+        "fahr",
+        "fähr",
+        "fährst",
+        "fahrt"
+      ],
+      "answer": 0,
+      "why": "Зміна *a → ä* (*du fährst*) в імператив не переходить: *Fahr langsam!* *Fähr* — помилка, *fährst* — Präsens, *fahrt* — форма для *ihr*, а Леа одна."
+    },
+    {
+      "id": "imperative-6",
+      "type": "choice",
+      "q": "Frau Klein, ___ Sie bitte pünktlich!",
+      "options": [
+        "seien",
+        "seid",
+        "sei",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "Ввічлива форма від *sein* — *Seien Sie!* (*pünktlich* — вчасно). *Seid* — до кількох людей на «ти», *sei* — до однієї на «ти», *Sind Sie…* — це початок питання, а не прохання."
+    },
+    {
+      "id": "imperative-7",
+      "type": "choice",
+      "q": "Оберіть правильне прохання до Макса.",
+      "options": [
+        "Ruf mich morgen an!",
+        "Anruf mich morgen!",
+        "Rufst mich morgen an!",
+        "Ruf an mich morgen!"
+      ],
+      "answer": 0,
+      "why": "Дієслово *rufen* — на першому місці, відокремлюваний префікс *an* — у самому кінці: *Ruf mich morgen an!* *Anruf* — префікс не можна лишати попереду, *Rufst* — Präsens з *-st*, а в *Ruf an mich morgen* префікс не в кінці."
+    },
+    {
+      "id": "imperative-8",
+      "type": "choice",
+      "q": "Max, ___ bitte den Text!",
+      "options": [
+        "lies",
+        "les",
+        "liest",
+        "lest"
+      ],
+      "answer": 0,
+      "why": "*lesen*: *du liest*, тому імператив для *du* — *Lies!* *Les* — помилка, *liest* — Präsens, *lest* — до кількох людей, а Макс один."
+    },
+    {
+      "id": "imperative-9",
+      "type": "choice",
+      "q": "Oleh und Olena, ___ bitte mit!",
+      "options": [
+        "kommt",
+        "komm",
+        "kommen",
+        "kommst"
+      ],
+      "answer": 0,
+      "why": "Двоє людей на «ти» — форма *ihr*: *ihr kommt* без *ihr* → *Kommt mit!* *Komm* — до однієї людини, *kommen* без *Sie* не наказ, *kommst* — Präsens."
+    },
+    {
+      "id": "imperative-10",
+      "type": "choice",
+      "q": "Guten Tag, ___ Sie bitte Platz!",
+      "options": [
+        "nehmen",
+        "nimm",
+        "nehmt",
+        "nimmst"
+      ],
+      "answer": 0,
+      "why": "З *Sie* — інфінітив: *Nehmen Sie bitte Platz!* (Сідайте, будь ласка). *Nimm* — до однієї людини на «ти», *nehmt* — до кількох на «ти», *nimmst* — Präsens."
+    },
+    {
+      "id": "imperative-11",
+      "type": "choice",
+      "q": "Tom, ___ mir bitte das Salz!",
+      "options": [
+        "gib",
+        "geb",
+        "gibst",
+        "gebt"
+      ],
+      "answer": 0,
+      "why": "*geben*: *du gibst* → *Gib!* Зміна *e → i* лишається. *Geb* — помилка, *gibst* — Präsens, *gebt* — до кількох людей, а Том один."
+    },
+    {
+      "id": "imperative-12",
+      "type": "choice",
+      "q": "Оберіть ввічливе прохання до незнайомої людини.",
+      "options": [
+        "Sprechen Sie bitte langsam!",
+        "Sprich bitte langsam!",
+        "Sprecht bitte langsam!",
+        "Sprechen bitte langsam!"
+      ],
+      "answer": 0,
+      "why": "До незнайомої людини звертаються на «Ви»: *Sprechen Sie bitte langsam!* *Sprich* — на «ти», *Sprecht* — до кількох людей на «ти», а без *Sie* форма *Sprechen* не є наказом."
+    },
+    {
+      "id": "imperative-13",
+      "type": "choice",
+      "q": "Lukas, ___ ruhig!",
+      "options": [
+        "sei",
+        "bist",
+        "seid",
+        "seien"
+      ],
+      "answer": 0,
+      "why": "Від *sein* імператив для *du* — *Sei!* *Bist* — Präsens, *seid* — до кількох людей, *seien* — лише разом із *Sie*."
+    },
+    {
+      "id": "imperative-14",
+      "type": "fill",
+      "q": "Anna, ___ (nehmen) bitte das Brot!",
+      "answer": [
+        "nimm"
+      ],
+      "why": "*du nimmst* → без *du* і *-st*: *Nimm!* Зміна *e → i* лишається, а *-e* в кінці не буває."
+    },
+    {
+      "id": "imperative-15",
+      "type": "fill",
+      "q": "Kinder, ___ (kommen) bitte zum Essen!",
+      "answer": [
+        "kommt"
+      ],
+      "why": "Кілька дітей — форма *ihr*: *ihr kommt* без *ihr* → *Kommt!*"
+    },
+    {
+      "id": "imperative-16",
+      "type": "fill",
+      "q": "Herr Weber, ___ (warten) Sie bitte hier!",
+      "answer": [
+        "warten"
+      ],
+      "why": "Ввічлива форма — інфінітив + *Sie*: *Warten Sie bitte hier!*"
+    },
+    {
+      "id": "imperative-17",
+      "type": "fill",
+      "q": "Max, ___ (sprechen) bitte lauter!",
+      "answer": [
+        "sprich"
+      ],
+      "why": "*du sprichst* → *Sprich!* (*lauter* — голосніше). Зміна *e → i* лишається в імперативі."
+    },
+    {
+      "id": "imperative-18",
+      "type": "fill",
+      "q": "Tom, ___ (warten) bitte!",
+      "answer": [
+        "warte"
+      ],
+      "why": "Основа на *-t* отримує в імперативі для *du* закінчення *-e*: *Warte!* Так само *Arbeite!*"
+    },
+    {
+      "id": "imperative-19",
+      "type": "fill",
+      "q": "Lea, ___ (sein) bitte pünktlich!",
+      "answer": [
+        "sei"
+      ],
+      "why": "Від *sein* імператив для *du* — *Sei!* (*pünktlich* — вчасно)."
+    },
+    {
+      "id": "imperative-20",
+      "type": "fill",
+      "q": "Oleh, mach bitte das Licht ___!",
+      "answer": [
+        "aus"
+      ],
+      "why": "Відокремлюваний префікс *aus* і в імперативі стоїть у кінці: *Mach bitte das Licht aus!*",
+      "hint": "(ausmachen — вимикати)"
+    },
+    {
+      "id": "imperative-21",
+      "type": "order",
+      "words": [
+        "Mach",
+        "bitte",
+        "die",
+        "Tür",
+        "zu"
+      ],
+      "answer": [
+        "Mach bitte die Tür zu",
+        "Mach die Tür bitte zu",
+        "Bitte mach die Tür zu"
+      ],
+      "why": "Дієслово *mach* — на першому місці (або одразу після *bitte*), префікс *zu* — у самому кінці. *bitte* може стояти після дієслова, після додатка чи на початку.",
+      "hint": "Зачини, будь ласка, двері."
+    },
+    {
+      "id": "imperative-22",
+      "type": "order",
+      "words": [
+        "Kommen",
+        "Sie",
+        "bitte",
+        "herein"
+      ],
+      "answer": [
+        "Kommen Sie bitte herein",
+        "Bitte kommen Sie herein"
+      ],
+      "why": "Ввічливий імператив: дієслово, одразу за ним *Sie*, далі *bitte*; *herein* (всередину) — у кінці. *Bitte* може стояти й на початку.",
+      "hint": "Заходьте, будь ласка."
+    },
+    {
+      "id": "imperative-23",
+      "type": "order",
+      "words": [
+        "Ruf",
+        "mich",
+        "morgen",
+        "an"
+      ],
+      "answer": [
+        "Ruf mich morgen an"
+      ],
+      "why": "Форма *du* без займенника: *Ruf* на першому місці, префікс *an* — у кінці речення.",
+      "hint": "Подзвони мені завтра."
+    },
+    {
+      "id": "imperative-24",
+      "type": "order",
+      "words": [
+        "Iss",
+        "nicht",
+        "so",
+        "schnell"
+      ],
+      "answer": [
+        "Iss nicht so schnell"
+      ],
+      "why": "*essen* → *Iss!* (*e → i* лишається). Заперечення *nicht* стоїть після дієслова, перед *so schnell*.",
+      "hint": "Не їж так швидко."
+    },
+    {
+      "id": "imperative-25",
+      "type": "order",
+      "words": [
+        "Fahren",
+        "Sie",
+        "bitte",
+        "langsam"
+      ],
+      "answer": [
+        "Fahren Sie bitte langsam",
+        "Bitte fahren Sie langsam"
+      ],
+      "why": "Ввічлива форма: інфінітив *Fahren* + *Sie*, потім *bitte*; *bitte* може стояти й на початку.",
+      "hint": "Їдьте, будь ласка, повільно."
+    }
+  ]
+}

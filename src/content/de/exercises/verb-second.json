@@ -1,0 +1,313 @@
+{
+  "questions": [
+    {
+      "id": "verb-second-1",
+      "type": "choice",
+      "q": "Heute ___ ins Kino.",
+      "options": [
+        "gehe ich",
+        "ich gehe",
+        "ich gehen",
+        "gehen ich"
+      ],
+      "answer": 0,
+      "why": "*Heute* займає перше місце, тому дієслово *gehe* — на другому, а підмет *ich* — одразу після нього. *ich gehe* після *heute* — український порядок, він тут неправильний; *gehen* — не форма для *ich*."
+    },
+    {
+      "id": "verb-second-2",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Am Montag habe ich Deutsch.",
+        "Am Montag ich habe Deutsch.",
+        "Am Montag habe Deutsch ich.",
+        "Habe am Montag ich Deutsch."
+      ],
+      "answer": 0,
+      "why": "*Am Montag* — перша позиція, *habe* — друга, підмет *ich* — одразу за дієсловом. У другому варіанті дієслово третє, у третьому підмет відірвано від дієслова, у четвертому дієслово перше."
+    },
+    {
+      "id": "verb-second-3",
+      "type": "choice",
+      "q": "Morgen ___ nach Hamburg.",
+      "options": [
+        "fahren wir",
+        "wir fahren",
+        "fahre wir"
+      ],
+      "answer": 0,
+      "why": "Після *Morgen* на першому місці дієслово йде другим, а підмет — третім: *Morgen fahren wir…* *wir fahren* ставить дієслово на третє місце, *fahre* — не форма для *wir*."
+    },
+    {
+      "id": "verb-second-4",
+      "type": "choice",
+      "q": "Ich bin müde, aber ___ noch.",
+      "options": [
+        "ich arbeite",
+        "arbeite ich",
+        "ich arbeiten"
+      ],
+      "answer": 0,
+      "why": "*aber* місця не займає, тому після нього рахуємо знову з першої позиції: підмет *ich*, потім дієслово *arbeite*. *arbeite ich* — так, ніби *aber* була першою позицією; *arbeiten* — не форма для *ich*."
+    },
+    {
+      "id": "verb-second-5",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Um acht Uhr beginnt der Kurs.",
+        "Um acht Uhr der Kurs beginnt.",
+        "Der Kurs um acht Uhr beginnt."
+      ],
+      "answer": 0,
+      "why": "*Um acht Uhr* — одна позиція, тому *beginnt* одразу за нею, а підмет *der Kurs* — після дієслова. В інших варіантах дієслово стоїть у кінці, як в українській «курс о восьмій починається»."
+    },
+    {
+      "id": "verb-second-6",
+      "type": "choice",
+      "q": "Яке слово стоїть на другій позиції? *Am Samstag um zehn Uhr spielt Tom Fußball.*",
+      "options": [
+        "spielt",
+        "um",
+        "Tom",
+        "zehn"
+      ],
+      "answer": 0,
+      "why": "*Am Samstag um zehn Uhr* — одна позиція (коли?), а друга — дієслово *spielt*. Рахуємо частини речення, а не слова: *um* і *zehn* належать до першої позиції, *Tom* — третя."
+    },
+    {
+      "id": "verb-second-7",
+      "type": "choice",
+      "q": "In Lwiw ___.",
+      "options": [
+        "wohnt meine Oma",
+        "meine Oma wohnt",
+        "wohnen meine Oma"
+      ],
+      "answer": 0,
+      "why": "*In Lwiw* — перша позиція, *wohnt* — друга, підмет *meine Oma* — після дієслова. *meine Oma wohnt* ставить дієслово в кінець, *wohnen* — множина, а бабуся одна."
+    },
+    {
+      "id": "verb-second-8",
+      "type": "choice",
+      "q": "Kommst du? — Ja, ___ gleich.",
+      "options": [
+        "ich komme",
+        "komme ich",
+        "ich kommen"
+      ],
+      "answer": 0,
+      "why": "*Ja* стоїть окремо, через кому, і місця не займає: *Ja, ich komme gleich* (зараз). *komme ich* — так, ніби *ja* була першою позицією; *kommen* — не форма для *ich*."
+    },
+    {
+      "id": "verb-second-9",
+      "type": "choice",
+      "q": "Den Film ___ schon.",
+      "options": [
+        "kenne ich",
+        "ich kenne",
+        "kennen ich"
+      ],
+      "answer": 0,
+      "why": "Додаток *den Film* може стояти на першому місці; тоді дієслово *kenne* друге, а підмет *ich* — третій. *ich kenne* після додатка — помилка порядку, *kennen* — не форма для *ich*."
+    },
+    {
+      "id": "verb-second-10",
+      "type": "choice",
+      "q": "Jetzt ___ keine Zeit.",
+      "options": [
+        "habe ich",
+        "ich habe",
+        "hat ich"
+      ],
+      "answer": 0,
+      "why": "*Jetzt* на першому місці, тому *habe* — друге, *ich* — після дієслова. *ich habe* після *jetzt* ставить дієслово третім, *hat* — форма для *er / sie / es*."
+    },
+    {
+      "id": "verb-second-11",
+      "type": "choice",
+      "q": "Anna kocht, und ___ Musik.",
+      "options": [
+        "Tom hört",
+        "hört Tom",
+        "Tom hören"
+      ],
+      "answer": 0,
+      "why": "*und* не займає місця: після нього підмет *Tom* — перша позиція, *hört* — друга. *hört Tom* — так, ніби *und* була першою позицією; *hören* — множина."
+    },
+    {
+      "id": "verb-second-12",
+      "type": "choice",
+      "q": "Am Wochenende ___.",
+      "options": [
+        "besuchen wir unsere Oma",
+        "wir besuchen unsere Oma",
+        "besuchen unsere Oma wir"
+      ],
+      "answer": 0,
+      "why": "*Am Wochenende* — перша позиція, *besuchen* — друга, підмет *wir* — одразу після дієслова. У другому варіанті дієслово третє, у третьому підмет відірвано від дієслова."
+    },
+    {
+      "id": "verb-second-13",
+      "type": "fill",
+      "q": "Heute arbeite ___ bis sechs.",
+      "answer": [
+        "ich"
+      ],
+      "why": "*Heute* — перша позиція, *arbeite* — друга, тому підмет *ich* — одразу після дієслова.",
+      "hint": "(я)"
+    },
+    {
+      "id": "verb-second-14",
+      "type": "fill",
+      "q": "Am Abend ___ (sehen) Lukas fern.",
+      "answer": [
+        "sieht"
+      ],
+      "why": "Друга позиція — відмінюване дієслово *sieht* (*e → ie* для *er*), підмет *Lukas* — після нього, префікс *fern* — у кінці."
+    },
+    {
+      "id": "verb-second-15",
+      "type": "fill",
+      "q": "Ich habe Hunger, aber ___ habe kein Geld.",
+      "answer": [
+        "ich"
+      ],
+      "why": "Після *aber* відлік починається знову: підмет *ich* на першому місці, *habe* — на другому. Пропустити підмет, як в українській «але не маю грошей», не можна.",
+      "hint": "(я)"
+    },
+    {
+      "id": "verb-second-16",
+      "type": "fill",
+      "q": "Um sieben Uhr ___ (beginnen) der Film.",
+      "answer": [
+        "beginnt"
+      ],
+      "why": "*Um sieben Uhr* — перша позиція, *beginnt* — друга, підмет *der Film* — після дієслова."
+    },
+    {
+      "id": "verb-second-17",
+      "type": "fill",
+      "q": "Jetzt ___ (lernen) Olena Deutsch.",
+      "answer": [
+        "lernt"
+      ],
+      "why": "*Jetzt* займає перше місце, дієслово *lernt* — друге, підмет *Olena* — третє."
+    },
+    {
+      "id": "verb-second-18",
+      "type": "fill",
+      "q": "In der Küche ___ (stehen) ein Tisch.",
+      "answer": [
+        "steht"
+      ],
+      "why": "*In der Küche* — перша позиція (де?), *steht* — друга, підмет *ein Tisch* — після дієслова. Дієслово в однині, бо стіл один."
+    },
+    {
+      "id": "verb-second-19",
+      "type": "order",
+      "words": [
+        "Heute",
+        "gehe",
+        "ich",
+        "ins",
+        "Kino"
+      ],
+      "answer": [
+        "Heute gehe ich ins Kino",
+        "Ich gehe heute ins Kino",
+        "Ins Kino gehe ich heute"
+      ],
+      "why": "Дієслово *gehe* — завжди друге. На першому місці може бути *heute*, підмет *ich* чи *ins Kino*; якщо там не підмет, *ich* іде одразу після дієслова.",
+      "hint": "Сьогодні я йду в кіно."
+    },
+    {
+      "id": "verb-second-20",
+      "type": "order",
+      "words": [
+        "Am",
+        "Montag",
+        "habe",
+        "ich",
+        "Deutsch"
+      ],
+      "answer": [
+        "Am Montag habe ich Deutsch",
+        "Ich habe am Montag Deutsch"
+      ],
+      "why": "*Am Montag* — одна позиція з двох слів. Дієслово *habe* — друге; якщо *am Montag* на початку, *ich* іде після дієслова.",
+      "hint": "У понеділок у мене німецька."
+    },
+    {
+      "id": "verb-second-21",
+      "type": "order",
+      "words": [
+        "In",
+        "Berlin",
+        "wohnt",
+        "mein",
+        "Bruder"
+      ],
+      "answer": [
+        "In Berlin wohnt mein Bruder",
+        "Mein Bruder wohnt in Berlin"
+      ],
+      "why": "*wohnt* — на другому місці. На першому — підмет *mein Bruder* або місце *in Berlin*; тоді підмет стоїть після дієслова.",
+      "hint": "Мій брат живе в Берліні."
+    },
+    {
+      "id": "verb-second-22",
+      "type": "order",
+      "words": [
+        "Um",
+        "acht",
+        "Uhr",
+        "beginnt",
+        "der",
+        "Kurs"
+      ],
+      "answer": [
+        "Um acht Uhr beginnt der Kurs",
+        "Der Kurs beginnt um acht Uhr"
+      ],
+      "why": "*Um acht Uhr* — одна позиція. Дієслово *beginnt* — друге, підмет *der Kurs* — перед ним або одразу після нього.",
+      "hint": "Курс починається о восьмій."
+    },
+    {
+      "id": "verb-second-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "müde",
+        "aber",
+        "ich",
+        "arbeite",
+        "noch"
+      ],
+      "answer": [
+        "Ich bin müde, aber ich arbeite noch"
+      ],
+      "why": "*aber* місця не займає: після нього знову підмет *ich* і дієслово *arbeite* на другому місці.",
+      "hint": "Я втомлений, але ще працюю."
+    },
+    {
+      "id": "verb-second-24",
+      "type": "order",
+      "words": [
+        "Morgen",
+        "fahren",
+        "wir",
+        "nach",
+        "München"
+      ],
+      "answer": [
+        "Morgen fahren wir nach München",
+        "Wir fahren morgen nach München",
+        "Nach München fahren wir morgen"
+      ],
+      "why": "Дієслово *fahren* — друге. Першим може бути *morgen*, *wir* або *nach München*; підмет *wir* завжди поруч із дієсловом.",
+      "hint": "Завтра ми їдемо до Мюнхена."
+    }
+  ]
+}

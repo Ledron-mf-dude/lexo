@@ -1,0 +1,275 @@
+{
+  "questions": [
+    {
+      "id": "zu-hause-nach-hause-1",
+      "type": "choice",
+      "q": "Ich bin heute den ganzen Tag ___.",
+      "options": [
+        "zu Hause",
+        "nach Hause",
+        "zum Haus"
+      ],
+      "answer": 0,
+      "why": "Де? (з *sein*) — *zu Hause*. *nach Hause* — куди (з дієсловами руху), *zum Haus* — «до будинку»."
+    },
+    {
+      "id": "zu-hause-nach-hause-2",
+      "type": "choice",
+      "q": "Es ist spät. Ich gehe jetzt ___.",
+      "options": [
+        "nach Hause",
+        "zu Hause",
+        "im Haus"
+      ],
+      "answer": 0,
+      "why": "*gehen* — рух, питання *wohin?*, тому *nach Hause*. *zu Hause* — де, *im Haus* — всередині будинку, а не «додому»."
+    },
+    {
+      "id": "zu-hause-nach-hause-3",
+      "type": "choice",
+      "q": "Wann kommst du ___?",
+      "options": [
+        "nach Hause",
+        "zu Hause",
+        "von Hause"
+      ],
+      "answer": 0,
+      "why": "*kommen* теж рух, тому «додому» — *nach Hause*. *zu Hause* відповідає на *wo?*, а *von Hause* — помилка (звідки — *von zu Hause*)."
+    },
+    {
+      "id": "zu-hause-nach-hause-4",
+      "type": "choice",
+      "q": "Wir essen heute Abend ___.",
+      "options": [
+        "zu Hause",
+        "nach Hause",
+        "ins Haus"
+      ],
+      "answer": 0,
+      "why": "Де ми їмо? — вдома: *zu Hause*. *nach Hause* і *ins Haus* відповідають на «куди?», а *essen* — не рух."
+    },
+    {
+      "id": "zu-hause-nach-hause-5",
+      "type": "choice",
+      "q": "Ich komme gerade ___.",
+      "options": [
+        "von zu Hause",
+        "von nach Hause",
+        "aus zu Hause"
+      ],
+      "answer": 0,
+      "why": "Звідки? — *von zu Hause* (з дому). *von nach Hause* і *aus zu Hause* — помилки."
+    },
+    {
+      "id": "zu-hause-nach-hause-6",
+      "type": "choice",
+      "q": "Das ___ ist alt, aber schön.",
+      "options": [
+        "Haus",
+        "Hause",
+        "Häuser"
+      ],
+      "answer": 0,
+      "why": "Будинок як будівля — *das Haus*. Форма *Hause* буває лише у виразах *zu Hause*, *nach Hause*; *Häuser* — множина, а дієслово *ist* — однина."
+    },
+    {
+      "id": "zu-hause-nach-hause-7",
+      "type": "choice",
+      "q": "Bleib heute ___, du bist krank!",
+      "options": [
+        "zu Hause",
+        "nach Hause",
+        "zum Haus"
+      ],
+      "answer": 0,
+      "why": "*bleiben* (залишатися) — не рух, питання *wo?*: *zu Hause*. *nach Hause* — з *gehen, fahren, kommen*, *zum Haus* — «до будинку»."
+    },
+    {
+      "id": "zu-hause-nach-hause-8",
+      "type": "choice",
+      "q": "Arbeitest du heute im Büro? — Nein, ich arbeite ___.",
+      "options": [
+        "zu Hause",
+        "nach Hause",
+        "ins Haus"
+      ],
+      "answer": 0,
+      "why": "Де я працюю? — вдома: *zu Hause*. *nach Hause* і *ins Haus* — напрямок руху."
+    },
+    {
+      "id": "zu-hause-nach-hause-9",
+      "type": "choice",
+      "q": "Nach dem Kurs fahre ich mit dem Bus ___.",
+      "options": [
+        "nach Hause",
+        "zu Hause",
+        "im Haus"
+      ],
+      "answer": 0,
+      "why": "*fahren* — рух, «додому» — *nach Hause*. Перше *nach* тут — «після» (*nach dem Kurs*), друге — частина виразу *nach Hause*."
+    },
+    {
+      "id": "zu-hause-nach-hause-10",
+      "type": "choice",
+      "q": "In ___ wohnen zehn Familien.",
+      "options": [
+        "diesem Haus",
+        "zu Hause",
+        "nach Hause"
+      ],
+      "answer": 0,
+      "why": "Ідеться про будівлю, тому *das Haus* з артиклем: *in diesem Haus*. *zu Hause* і *nach Hause* — готові вирази, перед ними *in* не ставлять."
+    },
+    {
+      "id": "zu-hause-nach-hause-11",
+      "type": "choice",
+      "q": "Як сказати «Я вдома»?",
+      "options": [
+        "Ich bin zu Hause.",
+        "Ich bin nach Hause.",
+        "Ich bin zum Haus."
+      ],
+      "answer": 0,
+      "why": "«Вдома» — *zu Hause*. *nach Hause* — «додому», з дієсловами руху, *zum Haus* — «до будинку»."
+    },
+    {
+      "id": "zu-hause-nach-hause-12",
+      "type": "choice",
+      "q": "Es regnet! Gehen wir schnell ___!",
+      "options": [
+        "ins Haus",
+        "im Haus",
+        "zu Hause"
+      ],
+      "answer": 0,
+      "why": "Ідемо всередину будинку — *ins Haus* (куди?, Akkusativ). *im Haus* і *zu Hause* відповідають на «де?», а *gehen* — рух."
+    },
+    {
+      "id": "zu-hause-nach-hause-13",
+      "type": "fill",
+      "q": "Ich bin ___ Hause.",
+      "answer": [
+        "zu"
+      ],
+      "why": "Де? — *zu Hause*: *Ich bin zu Hause.*",
+      "hint": "(де?)"
+    },
+    {
+      "id": "zu-hause-nach-hause-14",
+      "type": "fill",
+      "q": "Ich gehe ___ Hause.",
+      "answer": [
+        "nach"
+      ],
+      "why": "Куди? — *nach Hause*: *gehen* означає рух.",
+      "hint": "(куди?)"
+    },
+    {
+      "id": "zu-hause-nach-hause-15",
+      "type": "fill",
+      "q": "Wann bist du heute zu ___?",
+      "answer": [
+        "Hause"
+      ],
+      "why": "У виразі *zu Hause* слово має форму *Hause* з *-e*.",
+      "hint": "(вдома)"
+    },
+    {
+      "id": "zu-hause-nach-hause-16",
+      "type": "fill",
+      "q": "Tom fährt um sechs ___ Hause.",
+      "answer": [
+        "nach"
+      ],
+      "why": "*fahren* — рух, тому *nach Hause*.",
+      "hint": "(куди?)"
+    },
+    {
+      "id": "zu-hause-nach-hause-17",
+      "type": "fill",
+      "q": "Ich komme gerade von ___ Hause.",
+      "answer": [
+        "zu"
+      ],
+      "why": "«З дому» — *von zu Hause*: *von* стоїть перед виразом *zu Hause*.",
+      "hint": "(звідки?)"
+    },
+    {
+      "id": "zu-hause-nach-hause-18",
+      "type": "fill",
+      "q": "Wir bleiben am Sonntag ___ Hause.",
+      "answer": [
+        "zu"
+      ],
+      "why": "*bleiben* — не рух, а стан: *zu Hause*.",
+      "hint": "(де?)"
+    },
+    {
+      "id": "zu-hause-nach-hause-19",
+      "type": "order",
+      "words": [
+        "Ich",
+        "gehe",
+        "jetzt",
+        "nach",
+        "Hause"
+      ],
+      "answer": [
+        "Ich gehe jetzt nach Hause",
+        "Jetzt gehe ich nach Hause"
+      ],
+      "why": "*nach Hause* — куди, стоїть у кінці. Дієслово *gehe* — друге; на першому — *ich* або *jetzt*.",
+      "hint": "Я зараз іду додому."
+    },
+    {
+      "id": "zu-hause-nach-hause-20",
+      "type": "order",
+      "words": [
+        "Wann",
+        "kommst",
+        "du",
+        "nach",
+        "Hause"
+      ],
+      "answer": [
+        "Wann kommst du nach Hause"
+      ],
+      "why": "W-питання: *wann*, дієслово, підмет; *nach Hause* — у кінці, бо *kommen* — рух.",
+      "hint": "Коли ти прийдеш додому?"
+    },
+    {
+      "id": "zu-hause-nach-hause-21",
+      "type": "order",
+      "words": [
+        "Am",
+        "Sonntag",
+        "bleiben",
+        "wir",
+        "zu",
+        "Hause"
+      ],
+      "answer": [
+        "Am Sonntag bleiben wir zu Hause",
+        "Wir bleiben am Sonntag zu Hause"
+      ],
+      "why": "*bleiben* — стан, тому *zu Hause*. Дієслово — друге; на першому — *am Sonntag* або *wir*.",
+      "hint": "У неділю ми залишаємося вдома."
+    },
+    {
+      "id": "zu-hause-nach-hause-22",
+      "type": "order",
+      "words": [
+        "Ist",
+        "Anna",
+        "heute",
+        "zu",
+        "Hause"
+      ],
+      "answer": [
+        "Ist Anna heute zu Hause"
+      ],
+      "why": "Питання без питального слова: дієслово *ist* на першому місці; *zu Hause* — де?",
+      "hint": "Анна сьогодні вдома?"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "plural-nouns-1",
+      "type": "choice",
+      "q": "Ich habe zwei ___.",
+      "options": [
+        "Kinder",
+        "Kinds",
+        "Kinde",
+        "Kind"
+      ],
+      "answer": 0,
+      "why": "*das Kind* утворює множину на *-er*: *die Kinder*. Після числа *zwei* потрібна множина, тому *Kind* не підходить; *Kinds* і *Kinde* — таких форм немає."
+    },
+    {
+      "id": "plural-nouns-2",
+      "type": "choice",
+      "q": "Auf dem Tisch liegen drei ___.",
+      "options": [
+        "Bücher",
+        "Buchs",
+        "Bucher",
+        "Buch"
+      ],
+      "answer": 0,
+      "why": "*das Buch, ¨-er*: закінчення *-er* і умлаут *u → ü* — *die Bücher*. Без умлауту (*Bucher*) — помилка, *-s* тут не буває, а *Buch* — однина."
+    },
+    {
+      "id": "plural-nouns-3",
+      "type": "choice",
+      "q": "Wir haben zwei ___.",
+      "options": [
+        "Autos",
+        "Autoe",
+        "Autoen",
+        "Auto"
+      ],
+      "answer": 0,
+      "why": "Слова на *-o* утворюють множину на *-s*: *das Auto — die Autos*. *Autoe* і *Autoen* — таких форм немає, *Auto* — однина."
+    },
+    {
+      "id": "plural-nouns-4",
+      "type": "choice",
+      "q": "In der Klasse sind zehn ___.",
+      "options": [
+        "Mädchen",
+        "Mädchens",
+        "Mädchenen",
+        "Mädchener"
+      ],
+      "answer": 0,
+      "why": "Слова на *-chen* у множині не змінюються: *das Mädchen — die Mädchen*. Тому *zehn Mädchen*, без жодного закінчення."
+    },
+    {
+      "id": "plural-nouns-5",
+      "type": "choice",
+      "q": "die Zeitung — zwei ___",
+      "options": [
+        "Zeitungen",
+        "Zeitunge",
+        "Zeitungs",
+        "Zeitung"
+      ],
+      "answer": 0,
+      "why": "Слова на *-ung* завжди мають множину на *-en*: *die Zeitungen*. *Zeitunge* і *Zeitungs* — помилки, *Zeitung* — однина."
+    },
+    {
+      "id": "plural-nouns-6",
+      "type": "choice",
+      "q": "___ Kinder spielen im Park.",
+      "options": [
+        "Die",
+        "Der",
+        "Das",
+        "Den"
+      ],
+      "answer": 0,
+      "why": "Артикль множини для всіх родів — *die*: *die Kinder*, хоч в однині *das Kind*. *Das* — однина середнього роду, *der* — чоловічий рід, *den* — Akkusativ чоловічого роду."
+    },
+    {
+      "id": "plural-nouns-7",
+      "type": "choice",
+      "q": "Wir haben ___ Kinder.",
+      "options": [
+        "keine",
+        "kein",
+        "keinen",
+        "nicht"
+      ],
+      "answer": 0,
+      "why": "Заперечення іменника в множині — *keine*: *Wir haben keine Kinder.* *kein* і *keinen* — форми однини, а *nicht Kinder* не кажуть: іменник без артикля заперечують *kein*."
+    },
+    {
+      "id": "plural-nouns-8",
+      "type": "choice",
+      "q": "Ich kaufe vier ___ für die Küche.",
+      "options": [
+        "Stühle",
+        "Stuhle",
+        "Stuhls",
+        "Stühlen"
+      ],
+      "answer": 0,
+      "why": "*der Stuhl, ¨-e* — множина з умлаутом і *-e*: *die Stühle*. Без умлауту (*Stuhle*) — помилка; *Stühlen* — форма Dativ (*mit den Stühlen*), а після *kaufen* — Akkusativ."
+    },
+    {
+      "id": "plural-nouns-9",
+      "type": "choice",
+      "q": "Mein Vater hat zwei ___.",
+      "options": [
+        "Brüder",
+        "Bruder",
+        "Brudern",
+        "Bruders"
+      ],
+      "answer": 0,
+      "why": "*der Bruder* утворює множину лише умлаутом: *die Brüder*. *Bruder* — однина, *Brudern* і *Bruders* — помилки."
+    },
+    {
+      "id": "plural-nouns-10",
+      "type": "choice",
+      "q": "In unserer Stadt gibt es drei ___.",
+      "options": [
+        "Kinos",
+        "Kinoe",
+        "Kinone",
+        "Kino"
+      ],
+      "answer": 0,
+      "why": "Слова на *-o* мають множину на *-s*: *das Kino — die Kinos*. Після *drei* потрібна множина, тому не *Kino*."
+    },
+    {
+      "id": "plural-nouns-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Das Geld ist auf dem Tisch.",
+        "Die Geld sind auf dem Tisch.",
+        "Das Geld sind auf dem Tisch."
+      ],
+      "answer": 0,
+      "why": "*das Geld* (гроші) — в німецькій однина, тому *das* і *ist*. Українська множина «гроші лежать» тут збиває."
+    },
+    {
+      "id": "plural-nouns-12",
+      "type": "choice",
+      "q": "Die Leute ___ sehr nett.",
+      "options": [
+        "sind",
+        "ist",
+        "bist"
+      ],
+      "answer": 0,
+      "why": "*die Leute* (люди) — лише множина, тому дієслово теж у множині: *sind*. *ist* — однина, *bist* — форма для *du*."
+    },
+    {
+      "id": "plural-nouns-13",
+      "type": "choice",
+      "q": "Die ___ sind sehr nett.",
+      "options": [
+        "Lehrerinnen",
+        "Lehrerins",
+        "Lehrerine",
+        "Lehrerinen"
+      ],
+      "answer": 0,
+      "why": "Жіночі слова на *-in* утворюють множину на *-innen* з подвоєним *n*: *die Lehrerin — die Lehrerinnen*. З одним *n* (*Lehrerinen*) — помилка."
+    },
+    {
+      "id": "plural-nouns-14",
+      "type": "choice",
+      "q": "Wie viele ___ hat die Wohnung?",
+      "options": [
+        "Zimmer",
+        "Zimmers",
+        "Zimmern",
+        "Zimmere"
+      ],
+      "answer": 0,
+      "why": "*das Zimmer* у множині не змінюється: *die Zimmer*. *Zimmern* — форма Dativ (*in den Zimmern*), а тут Akkusativ після *haben*; *Zimmers* і *Zimmere* — помилки."
+    },
+    {
+      "id": "plural-nouns-15",
+      "type": "fill",
+      "q": "Die ___ spielen im Garten.",
+      "answer": [
+        "Kinder"
+      ],
+      "why": "*das Kind, -er*: множина *die Kinder*. Дієслово *spielen* — теж у множині.",
+      "hint": "(das Kind)"
+    },
+    {
+      "id": "plural-nouns-16",
+      "type": "fill",
+      "q": "Ich esse jeden Tag zwei ___.",
+      "answer": [
+        "Äpfel"
+      ],
+      "why": "*der Apfel, ¨*: множина лише з умлаутом — *die Äpfel*. Чоловічі слова на *-el* часто так змінюються.",
+      "hint": "(der Apfel)"
+    },
+    {
+      "id": "plural-nouns-17",
+      "type": "fill",
+      "q": "In Köln gibt es viele ___.",
+      "answer": [
+        "Hotels"
+      ],
+      "why": "*das Hotel* — слово з французької, множина на *-s*: *die Hotels*.",
+      "hint": "(das Hotel)"
+    },
+    {
+      "id": "plural-nouns-18",
+      "type": "fill",
+      "q": "Wir haben zwei ___ im Wohnzimmer.",
+      "answer": [
+        "Lampen"
+      ],
+      "why": "Жіночі слова на *-e* утворюють множину на *-n*: *die Lampe — die Lampen*.",
+      "hint": "(die Lampe)"
+    },
+    {
+      "id": "plural-nouns-19",
+      "type": "fill",
+      "q": "In der Straße stehen fünf ___.",
+      "answer": [
+        "Häuser"
+      ],
+      "why": "*das Haus, ¨-er*: закінчення *-er* і умлаут *au → äu* — *die Häuser*.",
+      "hint": "(das Haus)"
+    },
+    {
+      "id": "plural-nouns-20",
+      "type": "fill",
+      "q": "Wir brauchen zwei ___ für die Küche.",
+      "answer": [
+        "Tische"
+      ],
+      "why": "*der Tisch, -e*: множина з *-e* без умлауту — *die Tische*.",
+      "hint": "(der Tisch)"
+    },
+    {
+      "id": "plural-nouns-21",
+      "type": "fill",
+      "q": "Eine Woche hat sieben ___.",
+      "answer": [
+        "Tage"
+      ],
+      "why": "*der Tag, -e*: множина *die Tage*. В українській форма залежить від числа («два дні», «сім днів»), а в німецькій після будь-якого числа — та сама множина.",
+      "hint": "(der Tag)"
+    },
+    {
+      "id": "plural-nouns-22",
+      "type": "order",
+      "words": [
+        "Die",
+        "Kinder",
+        "spielen",
+        "im",
+        "Garten"
+      ],
+      "answer": [
+        "Die Kinder spielen im Garten",
+        "Im Garten spielen die Kinder"
+      ],
+      "why": "*die Kinder* — множина з артиклем *die*, тому дієслово *spielen* теж у множині. Воно на другому місці; на першому може бути підмет або *im Garten*.",
+      "hint": "Діти граються в саду."
+    },
+    {
+      "id": "plural-nouns-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "zwei",
+        "Brüder"
+      ],
+      "answer": [
+        "Ich habe zwei Brüder"
+      ],
+      "why": "*der Bruder — die Brüder*: множина лише з умлаутом. Після *haben* — Akkusativ, але в множині форма та сама.",
+      "hint": "У мене двоє братів."
+    },
+    {
+      "id": "plural-nouns-24",
+      "type": "order",
+      "words": [
+        "Wie",
+        "viele",
+        "Kinder",
+        "haben",
+        "Sie"
+      ],
+      "answer": [
+        "Wie viele Kinder haben Sie"
+      ],
+      "why": "*Wie viele* питає про кількість і стоїть разом з іменником у множині (*Kinder*); далі дієслово і підмет.",
+      "hint": "Скільки у Вас дітей?"
+    },
+    {
+      "id": "plural-nouns-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "kaufen",
+        "heute",
+        "drei",
+        "Äpfel"
+      ],
+      "answer": [
+        "Wir kaufen heute drei Äpfel",
+        "Heute kaufen wir drei Äpfel",
+        "Drei Äpfel kaufen wir heute"
+      ],
+      "why": "*der Apfel — die Äpfel*. Дієслово на другому місці; на першому — підмет, час або додаток *drei Äpfel*.",
+      "hint": "Сьогодні ми купуємо три яблука."
+    }
+  ]
+}

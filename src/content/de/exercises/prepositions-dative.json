@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "prepositions-dative-1",
+      "type": "choice",
+      "q": "Ich fahre mit ___ Bus zur Arbeit.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "Після *mit* завжди Dativ; *der Bus* → *dem Bus*. *den* — Akkusativ, *der* тут був би жіночий рід, *das* — середній рід Nominativ."
+    },
+    {
+      "id": "prepositions-dative-2",
+      "type": "choice",
+      "q": "Olena kommt aus ___ Ukraine.",
+      "options": [
+        "der",
+        "die",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*die Ukraine* — країна з артиклем, а після *aus* — Dativ: жіночий рід *die → der*. *die* — Nominativ чи Akkusativ, *dem* — для чоловічого чи середнього роду."
+    },
+    {
+      "id": "prepositions-dative-3",
+      "type": "choice",
+      "q": "Ich bin krank. Ich gehe heute ___ Arzt.",
+      "options": [
+        "zum",
+        "zur",
+        "zu",
+        "beim"
+      ],
+      "answer": 0,
+      "why": "Куди? до людини — *zu*; *der Arzt* у Dativ — *dem*, а *zu dem* зливається в *zum*. *zur* — лише для жіночого роду, *zu Arzt* без артикля не кажуть, *beim Arzt* — де? (у лікаря), а з *gehen* потрібне «куди»."
+    },
+    {
+      "id": "prepositions-dative-4",
+      "type": "choice",
+      "q": "Tom ist krank. Er ist jetzt ___ Arzt.",
+      "options": [
+        "beim",
+        "zum",
+        "vom",
+        "mit"
+      ],
+      "answer": 0,
+      "why": "Де він? — у лікаря: *bei* + *dem Arzt* → *beim Arzt*. *zum Arzt* відповідає на «куди?» (з *gehen*), *vom Arzt* — «від лікаря», а *mit Arzt* без артикля не має сенсу."
+    },
+    {
+      "id": "prepositions-dative-5",
+      "type": "choice",
+      "q": "Nach ___ Arbeit trinke ich einen Kaffee.",
+      "options": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*nach* (після) бере Dativ; *die Arbeit* — жіночий рід: *die → der*. *die* — Akkusativ, *dem* — чоловічий чи середній рід, *den* — Akkusativ чоловічого роду."
+    },
+    {
+      "id": "prepositions-dative-6",
+      "type": "choice",
+      "q": "Ich wohne seit drei ___ in Berlin.",
+      "options": [
+        "Jahren",
+        "Jahre",
+        "Jahr",
+        "Jahres"
+      ],
+      "answer": 0,
+      "why": "Після *seit* — Dativ, а в Dativ множини іменник отримує *-n*: *seit drei Jahren*. *Jahre* — множина без Dativ, *Jahr* — однина, *Jahres* — Genitiv."
+    },
+    {
+      "id": "prepositions-dative-7",
+      "type": "choice",
+      "q": "Das Geschenk ist ___ Anna.",
+      "options": [
+        "von",
+        "aus",
+        "seit",
+        "nach"
+      ],
+      "answer": 0,
+      "why": "Від кого подарунок — *von*: *ein Geschenk von Anna*. *aus* — з країни чи зсередини, *seit* — про час, *nach* — «після» чи «до міста»."
+    },
+    {
+      "id": "prepositions-dative-8",
+      "type": "choice",
+      "q": "Woher kommst du? — Ich komme ___ Polen.",
+      "options": [
+        "aus",
+        "nach",
+        "seit",
+        "mit"
+      ],
+      "answer": 0,
+      "why": "Походження (*woher?*) — *aus*: *Ich komme aus Polen.* *nach Polen* — куди, *seit* — про час, *mit* — з ким чи чим."
+    },
+    {
+      "id": "prepositions-dative-9",
+      "type": "choice",
+      "q": "Ich lerne ___ einem Jahr Deutsch.",
+      "options": [
+        "seit",
+        "aus",
+        "von",
+        "bei"
+      ],
+      "answer": 0,
+      "why": "Дія почалася рік тому і триває досі — *seit* + Präsens: *Ich lerne seit einem Jahr Deutsch.* *aus*, *von* і *bei* часу так не позначають."
+    },
+    {
+      "id": "prepositions-dative-10",
+      "type": "choice",
+      "q": "Anna ist 20 und wohnt noch ___ ihren Eltern.",
+      "options": [
+        "bei",
+        "zu",
+        "von",
+        "aus"
+      ],
+      "answer": 0,
+      "why": "Жити в когось — *bei*: *bei ihren Eltern*. *zu* — рух до когось, *von* — від когось, *aus* — зсередини чи з країни."
+    },
+    {
+      "id": "prepositions-dative-11",
+      "type": "choice",
+      "q": "Ich telefoniere oft ___ meiner Schwester.",
+      "options": [
+        "mit",
+        "aus",
+        "seit"
+      ],
+      "answer": 0,
+      "why": "Розмовляти з кимось — *mit* + Dativ: *mit meiner Schwester*. *aus* — з країни чи зсередини, *seit* — про час."
+    },
+    {
+      "id": "prepositions-dative-12",
+      "type": "choice",
+      "q": "Wir kommen gerade ___ Supermarkt.",
+      "options": [
+        "vom",
+        "von",
+        "beim",
+        "aus"
+      ],
+      "answer": 0,
+      "why": "Звідки ми повертаємося — *von* + *dem Supermarkt* → *vom Supermarkt*. *von* без артикля не підходить, *beim* — «де?», а *aus* без артикля тут неможливе (було б *aus dem Supermarkt*)."
+    },
+    {
+      "id": "prepositions-dative-13",
+      "type": "choice",
+      "q": "Ich fahre ___ Fahrrad zur Schule.",
+      "options": [
+        "mit dem",
+        "mit das",
+        "mit der",
+        "mit den"
+      ],
+      "answer": 0,
+      "why": "Транспорт — *mit* + Dativ; *das Fahrrad* — середній рід: *das → dem*. *mit das* — Nominativ, *der* — жіночий рід, *den* — множина."
+    },
+    {
+      "id": "prepositions-dative-14",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich wohne seit zwei Jahren hier.",
+        "Ich wohne seit zwei Jahre hier.",
+        "Ich wohne von zwei Jahren hier.",
+        "Ich wohne zwei Jahren hier."
+      ],
+      "answer": 0,
+      "why": "«Уже два роки» — *seit* + Dativ множини з *-n*: *seit zwei Jahren*, дієслово в Präsens. *Jahre* без *-n* — не Dativ, *von* так про тривалість не кажуть, а *Jahren* без прийменника — помилка."
+    },
+    {
+      "id": "prepositions-dative-15",
+      "type": "fill",
+      "q": "Ich fahre mit ___ Zug nach Köln.",
+      "answer": [
+        "dem"
+      ],
+      "why": "Після *mit* — Dativ; *der Zug* — чоловічий рід: *der → dem*.",
+      "hint": "(der Zug)"
+    },
+    {
+      "id": "prepositions-dative-16",
+      "type": "fill",
+      "q": "Die Kinder gehen ___ Schule.",
+      "answer": [
+        "zur"
+      ],
+      "why": "*die Schule* у Dativ — *der Schule*, а *zu der* зливається в *zur*.",
+      "hint": "(zu + die Schule, одним словом)"
+    },
+    {
+      "id": "prepositions-dative-17",
+      "type": "fill",
+      "q": "Mein Vater arbeitet bei ___ Bank.",
+      "answer": [
+        "einer"
+      ],
+      "why": "Після *bei* — Dativ; *die Bank* — жіночий рід: *eine → einer*.",
+      "hint": "(die Bank; неозначений артикль)"
+    },
+    {
+      "id": "prepositions-dative-18",
+      "type": "fill",
+      "q": "Lukas ist seit drei ___ krank.",
+      "answer": [
+        "Tagen"
+      ],
+      "why": "Після *seit* — Dativ; у множині *die Tage* отримує *-n*: *seit drei Tagen*.",
+      "hint": "(der Tag, множина)"
+    },
+    {
+      "id": "prepositions-dative-19",
+      "type": "fill",
+      "q": "Nach ___ Essen gehen wir spazieren.",
+      "answer": [
+        "dem"
+      ],
+      "why": "*nach* (після) бере Dativ; *das Essen* — середній рід: *das → dem*.",
+      "hint": "(das Essen)"
+    },
+    {
+      "id": "prepositions-dative-20",
+      "type": "fill",
+      "q": "Das ist ein Brief von ___ Mutter.",
+      "answer": [
+        "meiner"
+      ],
+      "why": "Після *von* — Dativ; *meine Mutter* — жіночий рід: *meine → meiner*.",
+      "hint": "(meine Mutter)"
+    },
+    {
+      "id": "prepositions-dative-21",
+      "type": "fill",
+      "q": "Wir sind heute Abend ___ unserer Oma.",
+      "answer": [
+        "bei"
+      ],
+      "why": "Бути в когось удома — *bei* + Dativ: *bei unserer Oma*.",
+      "hint": "(у бабусі)"
+    },
+    {
+      "id": "prepositions-dative-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "fahre",
+        "mit",
+        "dem",
+        "Bus",
+        "zur",
+        "Arbeit"
+      ],
+      "answer": [
+        "Ich fahre mit dem Bus zur Arbeit",
+        "Mit dem Bus fahre ich zur Arbeit",
+        "Zur Arbeit fahre ich mit dem Bus"
+      ],
+      "why": "*mit dem Bus* і *zur Arbeit* — обидва з Dativ. Дієслово *fahre* — друге; на першому може бути підмет або одна з цих груп, і тоді *ich* іде після дієслова.",
+      "hint": "Я їжджу на роботу автобусом."
+    },
+    {
+      "id": "prepositions-dative-23",
+      "type": "order",
+      "words": [
+        "Olena",
+        "kommt",
+        "aus",
+        "der",
+        "Ukraine"
+      ],
+      "answer": [
+        "Olena kommt aus der Ukraine"
+      ],
+      "why": "Походження — *aus*; *die Ukraine* має артикль, тому після *aus* — Dativ *der Ukraine*.",
+      "hint": "Олена з України."
+    },
+    {
+      "id": "prepositions-dative-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "wohne",
+        "seit",
+        "zwei",
+        "Jahren",
+        "in",
+        "Berlin"
+      ],
+      "answer": [
+        "Ich wohne seit zwei Jahren in Berlin",
+        "Seit zwei Jahren wohne ich in Berlin",
+        "In Berlin wohne ich seit zwei Jahren"
+      ],
+      "why": "*seit* + Dativ множини (*Jahren*) + Präsens: дія триває досі. Дієслово *wohne* — друге; на першому — підмет, *seit zwei Jahren* або *in Berlin*.",
+      "hint": "Я живу в Берліні вже два роки."
+    },
+    {
+      "id": "prepositions-dative-25",
+      "type": "order",
+      "words": [
+        "Nach",
+        "dem",
+        "Kurs",
+        "gehe",
+        "ich",
+        "nach",
+        "Hause"
+      ],
+      "answer": [
+        "Nach dem Kurs gehe ich nach Hause",
+        "Ich gehe nach dem Kurs nach Hause"
+      ],
+      "why": "Перше *nach* — «після» з Dativ (*dem Kurs*), друге — у виразі *nach Hause* (додому). Дієслово *gehe* — на другому місці.",
+      "hint": "Після курсу я йду додому."
+    }
+  ]
+}
