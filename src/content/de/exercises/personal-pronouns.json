@@ -1,0 +1,316 @@
+{
+  "questions": [
+    {
+      "id": "personal-pronouns-1",
+      "type": "choice",
+      "q": "Wie heißt ___? — Ich heiße Tom.",
+      "options": [
+        "du",
+        "Sie",
+        "wir",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "Відповідь *Ich heiße Tom* — отже, питали «тебе»: *Wie heißt du?* Ввічливо було б *Wie heißen Sie?* — з іншою формою дієслова; *heißt* із *Sie*, *wir* чи *ich* не вживається."
+    },
+    {
+      "id": "personal-pronouns-2",
+      "type": "choice",
+      "q": "Das ist der Tisch. ___ ist neu.",
+      "options": [
+        "Er",
+        "Sie",
+        "Es",
+        "Ihr"
+      ],
+      "answer": 0,
+      "why": "*der Tisch* — чоловічий рід, тому займенник *er*: *Er ist neu.* *es* — для слів з *das*, *sie* — для слів з *die*, *ihr* — «ви»."
+    },
+    {
+      "id": "personal-pronouns-3",
+      "type": "choice",
+      "q": "Wo ist die Lampe? — ___ ist im Wohnzimmer.",
+      "options": [
+        "Sie",
+        "Er",
+        "Es",
+        "Ihr"
+      ],
+      "answer": 0,
+      "why": "*die Lampe* — жіночий рід, тому *sie*: *Sie ist im Wohnzimmer.* *er* і *es* — для *der* і *das*, а *ihr* — «ви»."
+    },
+    {
+      "id": "personal-pronouns-4",
+      "type": "choice",
+      "q": "Das Auto ist alt, aber ___ fährt gut.",
+      "options": [
+        "es",
+        "er",
+        "sie",
+        "ihr"
+      ],
+      "answer": 0,
+      "why": "*das Auto* — середній рід, тому *es*: *aber es fährt gut.* «Автомобіль» в українській чоловічого роду, але вирішує німецький артикль *das*."
+    },
+    {
+      "id": "personal-pronouns-5",
+      "type": "choice",
+      "q": "Anna und Tom, woher kommt ___?",
+      "options": [
+        "ihr",
+        "du",
+        "wir",
+        "Sie"
+      ],
+      "answer": 0,
+      "why": "Звертаємося до двох друзів — *ihr*, і дієслово *kommt* має форму саме для *ihr*: *Woher kommt ihr?* *du kommst*, *wir kommen*, *Sie kommen* — інші форми."
+    },
+    {
+      "id": "personal-pronouns-6",
+      "type": "choice",
+      "q": "Herr Weber, kommen ___ heute?",
+      "options": [
+        "Sie",
+        "du",
+        "ihr",
+        "er"
+      ],
+      "answer": 0,
+      "why": "До пана Вебера звертаємося ввічливо — *Sie*, і *kommen* — форма для *Sie*: *Kommen Sie heute?* *du* і *ihr* — не до людини, яку називаємо *Herr* + прізвище; *er* — «він», а не звертання."
+    },
+    {
+      "id": "personal-pronouns-7",
+      "type": "choice",
+      "q": "Mama, hast ___ heute Zeit?",
+      "options": [
+        "du",
+        "Sie",
+        "ihr",
+        "er"
+      ],
+      "answer": 0,
+      "why": "До мами — на «ти», *du*, і *hast* — форма саме для *du*: *Hast du Zeit?* З *Sie* було б *haben*, з *ihr* — *habt*, з *er* — *hat*."
+    },
+    {
+      "id": "personal-pronouns-8",
+      "type": "choice",
+      "q": "Mein Bruder und ich arbeiten viel. ___ sind oft müde.",
+      "options": [
+        "Wir",
+        "Ihr",
+        "Er",
+        "Du"
+      ],
+      "answer": 0,
+      "why": "«Мій брат і я» — це «ми», *wir*: *Wir sind oft müde.* *ihr seid*, *er ist*, *du bist* — інші особи й інші форми *sein*."
+    },
+    {
+      "id": "personal-pronouns-9",
+      "type": "choice",
+      "q": "Що означає *sie* у реченні *Sie wohnt in Berlin*?",
+      "options": [
+        "вона",
+        "вони",
+        "Ви",
+        "ви (кілька друзів)"
+      ],
+      "answer": 0,
+      "why": "Дієслово *wohnt* — форма третьої особи однини, як для *er*: отже, *sie* — «вона». «Вони» й «Ви» мали б *wohnen*, а «ви» до друзів — це *ihr wohnt*."
+    },
+    {
+      "id": "personal-pronouns-10",
+      "type": "choice",
+      "q": "Що означає *sie* у питанні *Wo wohnen sie?*",
+      "options": [
+        "вони",
+        "вона",
+        "Ви",
+        "ти"
+      ],
+      "answer": 0,
+      "why": "*wohnen* — форма множини, а *sie* написано з малої літери всередині речення: це «вони». Ввічливе «Ви» було б з великої — *Wo wohnen Sie?*; «вона» мала б *wohnt*."
+    },
+    {
+      "id": "personal-pronouns-11",
+      "type": "choice",
+      "q": "Що означає *Sie* у питанні *Wo wohnen Sie?*",
+      "options": [
+        "Ви",
+        "вона",
+        "ти",
+        "ми"
+      ],
+      "answer": 0,
+      "why": "*Sie* з великої літери всередині речення — ввічливе «Ви». Форма дієслова така сама, як для «вони»: *Sie wohnen*. «Ти» — *du wohnst*, «ми» — *wir wohnen*."
+    },
+    {
+      "id": "personal-pronouns-12",
+      "type": "choice",
+      "q": "Tom, Max, seid ___ aus der Ukraine?",
+      "options": [
+        "ihr",
+        "du",
+        "Sie",
+        "wir"
+      ],
+      "answer": 0,
+      "why": "*seid* — форма *sein* лише для *ihr*, і звертаємося до двох друзів: *Seid ihr aus der Ukraine?* З *du* — *bist*, з *Sie* і *wir* — *sind*."
+    },
+    {
+      "id": "personal-pronouns-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich wohne in Kyjiw.",
+        "Wohne in Kyjiw.",
+        "Mich wohne in Kyjiw.",
+        "Ich wohnen in Kyjiw."
+      ],
+      "answer": 0,
+      "why": "Підмет у німецькому реченні обов'язковий, і в Nominativ це *ich*: *Ich wohne in Kyjiw.* *mich* — форма додатка («мене»), *wohnen* — форма для *wir* і *sie*."
+    },
+    {
+      "id": "personal-pronouns-14",
+      "type": "choice",
+      "q": "Der Kaffee ist kalt. ___ schmeckt nicht.",
+      "options": [
+        "Er",
+        "Sie",
+        "Es",
+        "Ihr"
+      ],
+      "answer": 0,
+      "why": "*der Kaffee* — чоловічий рід, тому *er*: *Er schmeckt nicht.* В українській «кава» — вона, але вирішує німецький артикль *der*."
+    },
+    {
+      "id": "personal-pronouns-15",
+      "type": "fill",
+      "q": "___ komme aus der Ukraine.",
+      "answer": [
+        "Ich"
+      ],
+      "why": "«Я» — *ich*; дієслово з закінченням *-e* (*komme*) — саме форма для *ich*. Усередині речення *ich* пишемо з малої літери.",
+      "hint": "(я)"
+    },
+    {
+      "id": "personal-pronouns-16",
+      "type": "fill",
+      "q": "Wo ist der Bahnhof? — ___ ist dort.",
+      "answer": [
+        "Er"
+      ],
+      "why": "*der Bahnhof* — чоловічий рід, тому *er*: *Er ist dort.* Про речі німецькою кажуть *er / sie / es* — за родом артикля.",
+      "hint": "(займенник замість der Bahnhof)"
+    },
+    {
+      "id": "personal-pronouns-17",
+      "type": "fill",
+      "q": "Die Suppe ist sehr gut. ___ ist von Oma.",
+      "answer": [
+        "Sie"
+      ],
+      "why": "*die Suppe* — жіночий рід, тому *sie*: *Sie ist von Oma.*",
+      "hint": "(займенник замість die Suppe)"
+    },
+    {
+      "id": "personal-pronouns-18",
+      "type": "fill",
+      "q": "Lea und ich lernen zusammen. ___ haben morgen einen Test.",
+      "answer": [
+        "Wir"
+      ],
+      "why": "«Лея і я» — «ми», *wir*; *haben* — форма для *wir*: *Wir haben morgen einen Test.*",
+      "hint": "(Lea і я)"
+    },
+    {
+      "id": "personal-pronouns-19",
+      "type": "fill",
+      "q": "Frau Klein, haben ___ einen Moment Zeit?",
+      "answer": [
+        "Sie"
+      ],
+      "strict": true,
+      "why": "До пані Кляйн — ввічливо, *Sie*, і всередині речення його пишемо з великої літери: *haben Sie*. З малої *sie* означало б «вони».",
+      "hint": "(ви, ввічливо)"
+    },
+    {
+      "id": "personal-pronouns-20",
+      "type": "fill",
+      "q": "Tom, Max, habt ___ Hunger?",
+      "answer": [
+        "ihr"
+      ],
+      "why": "До кількох друзів — *ihr*, і *habt* — форма *haben* саме для *ihr*: *Habt ihr Hunger?*",
+      "hint": "(ви, двоє друзів)"
+    },
+    {
+      "id": "personal-pronouns-21",
+      "type": "fill",
+      "q": "Das Buch ist interessant. ___ ist von Anna.",
+      "answer": [
+        "Es"
+      ],
+      "why": "*das Buch* — середній рід, тому *es*: *Es ist von Anna.* «Книжка» в українській — вона, але німецький артикль *das*.",
+      "hint": "(займенник замість das Buch)"
+    },
+    {
+      "id": "personal-pronouns-22",
+      "type": "order",
+      "words": [
+        "Woher",
+        "kommen",
+        "Sie"
+      ],
+      "answer": [
+        "Woher kommen Sie"
+      ],
+      "why": "Питальне слово, дієслово, підмет: *Woher kommen Sie?* Ввічливе *Sie* має форму дієслова, як у «вони»: *kommen*.",
+      "hint": "Звідки Ви?"
+    },
+    {
+      "id": "personal-pronouns-23",
+      "type": "order",
+      "words": [
+        "Wohnt",
+        "ihr",
+        "in",
+        "Berlin"
+      ],
+      "answer": [
+        "Wohnt ihr in Berlin"
+      ],
+      "why": "Питання без питального слова: дієслово на початку, далі підмет *ihr*. *wohnt* — форма для *ihr*.",
+      "hint": "Ви (друзі) живете в Берліні?"
+    },
+    {
+      "id": "personal-pronouns-24",
+      "type": "order",
+      "words": [
+        "Sie",
+        "arbeitet",
+        "heute",
+        "nicht"
+      ],
+      "answer": [
+        "Sie arbeitet heute nicht",
+        "Heute arbeitet sie nicht"
+      ],
+      "why": "*arbeitet* — форма для «вона». Дієслово на другому місці: з *heute* на початку підмет *sie* іде одразу після дієслова, але не зникає.",
+      "hint": "Вона сьогодні не працює."
+    },
+    {
+      "id": "personal-pronouns-25",
+      "type": "order",
+      "words": [
+        "Kommst",
+        "du",
+        "morgen"
+      ],
+      "answer": [
+        "Kommst du morgen"
+      ],
+      "why": "Питання без питального слова: дієслово на початку, далі *du*. *kommst* — форма саме для *du*.",
+      "hint": "Ти прийдеш завтра?"
+    }
+  ]
+}
