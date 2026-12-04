@@ -1,4 +1,5 @@
-// Checks the grammar content of one study language with the parsers the build uses (src/lib/content/*.ts).
+// Checks the content of one study language with the parsers the build uses (src/lib/content/*.ts): grammar articles
+// and banks, and for the whole language also placement.json, pairs.json and the reading texts.
 //
 //   node scripts/check-content.ts de                 every topic of src/content/de
 //   node scripts/check-content.ts de --batch 2       only the topics of batch 2 of src/content/de/syllabus.json
@@ -14,6 +15,9 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { LEVELS, parseArticles } from '../src/lib/content/articles.ts'
 import { mistakeQuestions, validQuestions, type Question } from '../src/lib/content/questions.ts'
+import { NOUN_ARTICLES } from '../src/lib/content/folds.ts'
+import { appearsIn, parseTexts, type GlossEntry, type ReadingLevel } from '../src/lib/content/reading.ts'
+import { baseFormsOf } from '../src/lib/langRules.ts'
 
 const SHORTS = 'Короткі теми'
 const REQUIRED = ['Як вибрати', 'Пастки перекладу', 'Типові помилки']
@@ -25,6 +29,33 @@ const WORDS_LEVELED: [number, number] = [650, 1400]
 const WORDS_SHORT: [number, number] = [300, 700]
 const MISTAKES_MIN_LEVELED = 7
 const MISTAKES_MIN_SHORT = 4
+// lib/learningPath.ts BLOCK_SIZE: the placement test asks this many questions per level, one per topic.
+const PLACEMENT_BLOCK = 6
+// Length of a reading text of a planned language, by level (docs/CONTENT-de.md).
+const READING_WORDS: Partial<Record<ReadingLevel, [number, number]>> = { A1: [90, 160], A2: [140, 230] }
+
+/**
+ * Whether the reading page (src/pages/ReadingText.tsx `Sentence`) would underline some word of a glossary entry in a
+ * text of a language other than English: a phrase (the term or a form with a space) as consecutive words, the first
+ * one with any ending; a single word when its base forms (lib/langRules.ts `baseFormsOf`) give the term, or when it is
+ * a listed form.
+ */
+function underlined(text: string, g: GlossEntry): boolean {
+  const esc = (w: string) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const phrases = [g.term, ...g.forms].filter((f) => f.includes(' '))
+  for (const p of phrases) {
+    const words = p.toLowerCase().replace(/\([^)]*\)/g, ' ').split(/\s+/).filter(Boolean)
+    const re = words.map((w, i) => (i === 0 && w.length > 3 ? `${esc(w.replace(/e$/, ''))}\\p{L}*` : esc(w))).join('\\s+')
+    if (new RegExp(`(?<!\\p{L})${re}(?!\\p{L})`, 'iu').test(text)) return true
+  }
+  if (g.term.includes(' ')) return false
+  const term = g.term.toLowerCase()
+  const forms = g.forms.map((f) => f.toLowerCase())
+  return (text.match(/\p{L}+(?:['’]\p{L}+)*(?:-\p{L}+)*/gu) ?? []).some((token) => {
+    const lower = token.toLowerCase()
+    return forms.includes(lower) || baseFormsOf(lower, lang!).includes(term)
+  })
+}
 
 interface Topic {
   slug: string
@@ -310,9 +341,12 @@ for (const slug of selected) {
   }
 }
 
-// The placement list and the contrast pairs, when the language has them (written after all banks exist).
+// The placement list, the contrast pairs and the reading texts, when the language has them (they come after the
+// banks, so they are checked for the whole language only).
+const whole = !onlyArg && batchArg === undefined
 const placementFile = join(dir, 'placement.json')
-if (existsSync(placementFile) && !onlyArg && batchArg === undefined) {
+if (existsSync(placementFile) && whole) {
+  const g = report(general)
   const byId = new Map<string, Question>()
   for (const [slug, raw] of bankFiles) {
     try {
@@ -321,26 +355,109 @@ if (existsSync(placementFile) && !onlyArg && batchArg === undefined) {
       // reported with the bank
     }
   }
-  const list = JSON.parse(read(placementFile)) as Record<string, string[]>
-  for (const [level, ids] of Object.entries(list))
+  const text = read(placementFile)
+  if (hasLfOnly(text)) g.errors.push('placement.json: line endings are not CRLF')
+  const list = JSON.parse(text) as Record<string, string[]>
+  const seen = new Set<string>()
+  for (const [level, ids] of Object.entries(list)) {
+    if (!(LEVELS as readonly string[]).includes(level)) g.errors.push(`placement.json: unknown level ${level}`)
+    const topics = new Set<string>()
     for (const id of ids) {
       const slug = id.replace(/-\d+$/, '')
       const q = byId.get(`${slug}/${id}`)
-      if (!q) report(general).errors.push(`placement.json ${level}: no question ${id}`)
-      else if ((q.type !== 'choice' && q.type !== 'fill') || !/_{3}/.test(q.q)) report(general).errors.push(`placement.json ${level}: ${id} is not a gap question`)
-      else if (meta.get(slug) && !meta.get(slug)!.levels.includes(level as never)) report(general).warnings.push(`placement.json ${level}: ${id} is from a topic of another level`)
+      if (seen.has(id)) g.errors.push(`placement.json ${level}: ${id} is listed twice`)
+      seen.add(id)
+      topics.add(slug)
+      if (!q) g.errors.push(`placement.json ${level}: no question ${id}`)
+      else if ((q.type !== 'choice' && q.type !== 'fill') || !/_{3}/.test(q.q)) g.errors.push(`placement.json ${level}: ${id} is not a gap question`)
+      // The test offers no «Мій варіант теж правильний», and a strict gap would count a spelling slip as not knowing the grammar.
+      else if (q.type === 'fill' && q.strict) g.errors.push(`placement.json ${level}: ${id} is strict (spelling counts), not for the test`)
+      else if (meta.get(slug) && !meta.get(slug)!.levels.includes(level as never)) g.warnings.push(`placement.json ${level}: ${id} is from a topic of another level`)
     }
+    // A block asks one question per topic (lib/learningPath.ts `drawBlock`): fewer topics than a block makes it short.
+    if (ids.length > 0 && topics.size < PLACEMENT_BLOCK) g.errors.push(`placement.json ${level}: ${topics.size} topics, a block needs ${PLACEMENT_BLOCK}`)
+  }
 }
 const pairsFile = join(dir, 'pairs.json')
-if (existsSync(pairsFile) && !onlyArg && batchArg === undefined)
-  for (const pair of JSON.parse(read(pairsFile)) as string[][])
-    for (const slug of pair) if (!articleRaw.has(slug)) report(general).errors.push(`pairs.json: no article ${slug}`)
+if (existsSync(pairsFile) && whole) {
+  const g = report(general)
+  const text = read(pairsFile)
+  if (hasLfOnly(text)) g.errors.push('pairs.json: line endings are not CRLF')
+  const seen = new Set<string>()
+  for (const pair of JSON.parse(text) as string[][]) {
+    if (pair.length !== 2 || pair[0] === pair[1]) g.errors.push(`pairs.json: a pair needs two different topics: ${JSON.stringify(pair)}`)
+    const key = [...pair].sort().join(' + ')
+    if (seen.has(key)) g.errors.push(`pairs.json: ${key} is listed twice`)
+    seen.add(key)
+    for (const slug of pair) {
+      if (!articleRaw.has(slug)) g.errors.push(`pairs.json: no article ${slug}`)
+      else if (!bankRaw.has(slug)) g.errors.push(`pairs.json: no exercises for ${slug}`)
+    }
+  }
+}
+
+// Reading texts (src/content/<lang>/reading, format at the top of src/lib/content/reading.ts). The build warns about
+// what its parser skips and about glossary words it cannot find; here the same and more is an error.
+const readingFiles = mdFiles('reading', '.md')
+const readingLines: string[] = []
+if (readingFiles.length > 0 && whole) {
+  const unicode = lang !== 'en'
+  const textWarnings: string[] = []
+  const { metas, contents } = parseTexts(readingFiles, (msg) => textWarnings.push(msg), { articles: NOUN_ARTICLES[lang], unicode })
+  const bySlug = new Map(readingFiles)
+  const titles = new Set<string>()
+  for (const m of metas) {
+    const errors = textWarnings.filter((w) => w.startsWith(`reading/${m.slug}:`)).map((w) => w.replace(`reading/${m.slug}: `, ''))
+    const warnings: string[] = []
+    const t = contents.get(m.slug)!
+    const raw = bySlug.get(m.slug)!
+    const full = t.paragraphs.join(' ')
+    const flat = full.replace(/\s+/g, ' ')
+    if (hasLfOnly(raw)) errors.push('line endings are not CRLF')
+    if (titles.has(m.title)) errors.push(`duplicate title «${m.title}»`)
+    titles.add(m.title)
+    if (!m.topic || !m.summary) errors.push('front matter: needs topic and summary')
+    for (const g of t.grammar) {
+      if (!articleRaw.has(g.slug)) errors.push(`grammar: no article «${g.slug}»`)
+      // The example is a sentence of the text with the form in *italics*; «…» may join two pieces of it.
+      for (const piece of g.example.replace(/\*/g, '').split('…'))
+        if (piece.trim() && !flat.includes(piece.replace(/\s+/g, ' ').trim())) errors.push(`grammar: example not found in the text: ${piece.trim()}`)
+    }
+    for (const g of t.glossary) {
+      if (!appearsIn(full, g.term, g.forms, unicode)) errors.push(`glossary: not in the text: ${g.term}`)
+      // English tokens go through the English endings of lib/textWords.ts, which need the app's language: only the
+      // other languages are checked for the underline here.
+      else if (unicode && !underlined(full, g)) (syllabus ? errors : warnings).push(`glossary: «${g.term}» is in the text but no word of it would be underlined (list the form in [brackets])`)
+    }
+    for (const q of t.questions) {
+      if (new Set(q.options).size !== q.options.length) errors.push(`question «${q.q}»: duplicate options`)
+      // Options are shuffled on screen.
+      if (/(перш|друг|трет|останн)(ий|ій|ого|ому) (варіант|відповід)|варіант [абвгabc]\b/iu.test(q.why)) errors.push(`question «${q.q}»: the explanation refers to a position`)
+    }
+    if (syllabus) {
+      const [lo, hi] = READING_WORDS[m.level] ?? [0, Infinity]
+      if (m.words < lo || m.words > hi) warnings.push(`${m.words} words (aim for ${lo}–${hi} at ${m.level})`)
+      if (t.questions.length < 4 || t.questions.length > 5) warnings.push(`${t.questions.length} questions (aim for 4–5)`)
+      if (t.grammar.length < 3 || t.grammar.length > 4) warnings.push(`${t.grammar.length} grammar notes (aim for 3–4)`)
+    }
+    const mark = errors.length ? '✗' : warnings.length ? '!' : '✓'
+    if (errors.length) report(general).errors.push(`reading/${m.slug} has errors`)
+    if (!quiet || errors.length || warnings.length) {
+      readingLines.push(`${mark} reading/${m.slug}  ${m.level} · ${m.words} words · ${t.glossary.length} words glossed · ${t.grammar.length} grammar · ${t.questions.length} q`)
+      for (const e of errors) readingLines.push(`    ✗ ${e}`)
+      for (const w of warnings) readingLines.push(`    ! ${w}`)
+    }
+  }
+  // A file the parser skipped altogether (no title or level) has no meta.
+  for (const w of textWarnings) if (/: skipped:/.test(w)) report(general).errors.push(w)
+}
 
 const g = report(general)
 console.log(`Content check: ${lang}${batchArg ? `, batch ${batchArg}` : ''}${onlyArg ? `, ${onlyArg.join(', ')}` : ''}`)
 for (const e of g.errors) console.log(`✗ ${e}`)
 for (const w of g.warnings) console.log(`! ${w}`)
 for (const l of lines) console.log(l)
+for (const l of readingLines) console.log(l)
 if (missing.length) console.log(`✗ missing (no article and no bank), ${missing.length}: ${missing.join(', ')}`)
 
 const checked = selected.filter((s) => !missing.includes(s))
@@ -349,4 +466,5 @@ const withWarnings = checked.filter((s) => report(s).errors.length === 0 && repo
 console.log(
   `\n${checked.length} topic(s) checked: ${checked.length - withErrors.length - withWarnings.length} clean, ${withWarnings.length} with warnings, ${withErrors.length} with errors; ${missing.length} missing.`,
 )
+if (readingFiles.length > 0 && whole) console.log(`${readingFiles.length} reading text(s) checked.`)
 process.exit(withErrors.length > 0 || missing.length > 0 || g.errors.length > 0 ? 1 : 0)

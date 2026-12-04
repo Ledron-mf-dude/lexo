@@ -6,3 +6,10 @@ export const LETTER_FOLDS: Record<string, Record<string, string>> = {
   // ñ is a letter of its own (año, ano), so it is not folded; the accents and the diaeresis are.
   es: { á: 'a', é: 'e', í: 'i', ó: 'o', ú: 'u', ü: 'u' },
 }
+
+// Articles that mark noun gender (lib/lang.ts `articles`), here so that the content plugin can split «der Bahnhof» in a
+// reading glossary (lib/content/reading.ts) with the same list as the app.
+export const NOUN_ARTICLES: Record<string, string[]> = {
+  de: ['der', 'die', 'das'],
+  es: ['el', 'la'],
+}

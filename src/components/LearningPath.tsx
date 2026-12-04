@@ -38,7 +38,17 @@ export default function LearningPath({ progress, placement, onChange }: { progre
       <div className="glass space-y-3 rounded-2xl p-4">
         <div>
           <p className="font-medium">Ваш маршрут</p>
-          {hasPlacementTest ? (
+          {ROUTE_LEVELS.length === 1 ? (
+            // One level of topics (German A1): nothing to choose, only whether to take the test first.
+            <p className="text-sm text-white/60">
+              Маршрут веде темами {ROUTE_LEVELS[0]} по порядку.{' '}
+              {hasPlacementTest && (
+                <>
+                  <Link to={lp('/grammar/placement')} className="text-accent hover:underline">Тест рівня</Link> перевірить {ROUTE_LEVELS[0]} і поставить першими теми, де будуть помилки; можна й почати одразу.
+                </>
+              )}
+            </p>
+          ) : hasPlacementTest ? (
             <p className="text-sm text-white/60">
               Найточніше маршрут складе <Link to={lp('/grammar/placement')} className="text-accent hover:underline">тест рівня</Link>. Якщо рівень ви знаєте, оберіть його самі: маршрут
               почнеться з тем цього рівня.
@@ -50,7 +60,7 @@ export default function LearningPath({ progress, placement, onChange }: { progre
         <div className="chip-row" role="group" aria-label="Рівень маршруту">
           {ROUTE_LEVELS.map((l) => (
             <button key={l} onClick={() => chooseLevel(l)} className="chip">
-              {l}
+              {ROUTE_LEVELS.length === 1 ? `Почати з ${l}` : l}
             </button>
           ))}
         </div>

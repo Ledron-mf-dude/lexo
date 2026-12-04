@@ -31,7 +31,9 @@ export default function Reading() {
     return unread.find((t) => t.level === studyLevel) ?? unread[0]
   }, [results, studyLevel])
 
-  const shown = READING_LEVELS.filter((l) => filter === 'all' || l === filter)
+  // Levels that have texts in the study language; a filter saved for a level without texts shows them all.
+  const levels = READING_LEVELS.filter((l) => texts.some((t) => t.level === l))
+  const shown = levels.filter((l) => filter === 'all' || l === filter || !(levels as string[]).includes(filter))
 
   return (
     <section className="space-y-5">
@@ -54,17 +56,20 @@ export default function Reading() {
         </Link>
       )}
 
-      <div className="chip-row">
-        <button className="chip" data-on={filter === 'all'} onClick={() => readingLevelPref.set('all')}>
-          Усі рівні
-        </button>
-        {READING_LEVELS.map((l) => (
-          <button key={l} className="chip" data-on={filter === l} onClick={() => readingLevelPref.set(l)}>
-            {l}
-            {l === studyLevel && <span className="ml-1 text-xs text-white/55">· ваш</span>}
+      {/* A filter only when there is something to choose (German has A1 texts only). */}
+      {levels.length > 1 && (
+        <div className="chip-row">
+          <button className="chip" data-on={filter === 'all'} onClick={() => readingLevelPref.set('all')}>
+            Усі рівні
           </button>
-        ))}
-      </div>
+          {levels.map((l) => (
+            <button key={l} className="chip" data-on={filter === l} onClick={() => readingLevelPref.set(l)}>
+              {l}
+              {l === studyLevel && <span className="ml-1 text-xs text-white/55">· ваш</span>}
+            </button>
+          ))}
+        </div>
+      )}
 
       {shown.map((level) => {
         const list = texts.filter((t) => t.level === level)

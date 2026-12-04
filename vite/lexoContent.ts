@@ -3,7 +3,8 @@ import { join, resolve } from 'node:path'
 import type { Plugin } from 'vite'
 import { parseArticles, type ArticleContent } from '../src/lib/content/articles.ts'
 import { mistakeQuestions, validQuestions, type Question } from '../src/lib/content/questions.ts'
-import { parseTexts, type TextContent } from '../src/lib/content/reading.ts'
+import { appearsIn, parseTexts, type TextContent } from '../src/lib/content/reading.ts'
+import { NOUN_ARTICLES } from '../src/lib/content/folds.ts'
 
 /**
  * Content of each study language as virtual modules, prepared at build time. A language is a folder
@@ -31,17 +32,6 @@ interface Content {
   banks: Map<string, Question[]>
   search: string
   texts: Map<string, TextContent>
-}
-
-/** A glossary term or one of its listed forms appears in the text (the first word may carry an ending). */
-function appearsIn(text: string, term: string, forms: string[]): boolean {
-  return [term, ...forms].some((t) => {
-    const words = t.toLowerCase().replace(/\([^)]*\)/g, ' ').split(/\s+/).filter((w) => w && !/^(sth|sb|one's)$/.test(w))
-    if (words.length === 0) return false
-    const esc = (w: string) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    const re = words.map((w, i) => (i === 0 && w.length > 3 ? `${esc(w.replace(/[ey]$/, ''))}\\w*` : esc(w))).join(String.raw`[\s\w'’-]*?\s`)
-    return new RegExp(String.raw`\b` + re, 'i').test(text)
-  })
 }
 
 export function lexoContent(root = process.cwd()): Plugin {
@@ -79,12 +69,12 @@ export function lexoContent(root = process.cwd()): Plugin {
       if (fixes.length > 0) banks.set(slug, [...(banks.get(slug) ?? []), ...fixes])
     }
 
-    const { metas, contents: texts } = parseTexts(files(join(dir, 'reading'), '.md'), say)
+    const { metas, contents: texts } = parseTexts(files(join(dir, 'reading'), '.md'), say, { articles: NOUN_ARTICLES[lang], unicode: lang !== 'en' })
     const slugs = new Set(articles.map((a) => a.slug))
     for (const [slug, t] of texts) {
       const full = t.paragraphs.join(' ')
       for (const g of t.grammar) if (!slugs.has(g.slug)) say(`reading/${slug}: no grammar article «${g.slug}»`)
-      for (const g of t.glossary) if (!appearsIn(full, g.term, g.forms)) say(`reading/${slug}: glossary term not in the text: ${g.term}`)
+      for (const g of t.glossary) if (!appearsIn(full, g.term, g.forms, lang !== 'en')) say(`reading/${slug}: glossary term not in the text: ${g.term}`)
     }
 
     const loader = (kind: string, slug: string) => `${JSON.stringify(slug)}: () => import(${JSON.stringify(`${PREFIX}${lang}/${kind}/${slug}`)}).then((m) => m.default)`

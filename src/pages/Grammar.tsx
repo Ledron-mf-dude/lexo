@@ -156,7 +156,8 @@ export default function Grammar() {
           <button onClick={() => update({ level: null })} data-on={level === null}>
             Усі рівні
           </button>
-          {LEVELS.map((l) => (
+          {/* Only levels that have topics: a language being written (German, A1 only) shows just those. */}
+          {LEVELS.filter((l) => levelCounts[l] > 0 || level === l).map((l) => (
             <button key={l} onClick={() => update({ level: level === l ? null : l })} data-on={level === l} title={count(levelCounts[l], ARTICLE)}>
               {l}
             </button>

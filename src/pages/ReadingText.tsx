@@ -6,14 +6,15 @@ import SpeakButton from '../components/SpeakButton'
 import { bySlug } from '../lib/grammar'
 import { createPref } from '../lib/prefs'
 import { useSaveWord, useWords, type WordWithTags } from '../lib/queries'
-import { loadText, saveReadResult, textBySlug, texts, useReadResults, type GlossEntry, type ReadingQuestion, type TextContent, type TextMeta } from '../lib/reading'
-import { canSpeak, speakParts, stopSpeaking } from '../lib/speech'
+import { glossLabel, loadText, saveReadResult, textBySlug, texts, useReadResults, type GlossEntry, type ReadingQuestion, type TextContent, type TextMeta } from '../lib/reading'
+import { canSpeak, speakParts, stopSpeaking, useVoiceMissing } from '../lib/speech'
+import { hasArticles, termLabel } from '../lib/study'
 import { loadTopicDictionary, suggestTags, type TopicDictionary } from '../lib/tagTaxonomy'
 import { baseForms, findPhrases, STOPWORDS, tokenize } from '../lib/textWords'
 import { draftTranslations } from '../lib/translate'
 import { useTitle } from '../lib/useTitle'
 import { loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
-import { lp } from '../lib/lang'
+import { langConfig, lp, studyLang } from '../lib/lang'
 
 /** Text size of the reading view, per device. */
 const readingSizePref = createPref('readingSize', ['base', 'large'] as const, 'base')
@@ -25,8 +26,9 @@ const GLOSSARY_PREVIEW = 8
 
 const clean = (term: string) => term.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()
 
-/** A sentence split: after . ! ? (and a closing quote) when the next sentence starts. */
-const splitSentences = (p: string) => p.split(/(?<=[.!?…]["”’)]?)\s+(?=["“‘(]?[A-Z0-9—])/)
+/** A sentence split: after . ! ? (and a closing quote) when the next sentence starts (a German one may start with Ü or „). */
+const splitSentences = (p: string) =>
+  studyLang === 'en' ? p.split(/(?<=[.!?…]["”’)]?)\s+(?=["“‘(]?[A-Z0-9—])/) : p.split(/(?<=[.!?…]["”’“)]?)\s+(?=["“„‘(]?[\p{Lu}0-9—])/u)
 
 export default function ReadingText() {
   const { slug = '' } = useParams()
@@ -67,6 +69,8 @@ function TextView({ meta }: { meta: TextMeta }) {
   const [playing, setPlaying] = useState<number | null>(null)
   const [details, setDetails] = useState<DetailsDictionary | null>(null)
   const [topics, setTopics] = useState<TopicDictionary | null>(null)
+  // No voice of the study language on this device (lib/speech.ts `voiceMissing`): the text cannot be read aloud.
+  const silent = useVoiceMissing()
 
   useEffect(() => {
     loadWordDetails().then(setDetails, () => {})
@@ -103,11 +107,16 @@ function TextView({ meta }: { meta: TextMeta }) {
 
       <div className="flex flex-wrap items-center gap-2">
         {canSpeak && (
-          <button onClick={listen} className={playing !== null ? 'btn-primary text-sm' : 'btn-ghost text-sm'}>
+          <button
+            onClick={listen}
+            disabled={silent}
+            title={silent ? `На пристрої немає ${langConfig.forms.gen} голосу` : undefined}
+            className={`${playing !== null ? 'btn-primary' : 'btn-ghost'} text-sm disabled:opacity-40`}
+          >
             {playing !== null ? '■ Зупинити' : '▶ Слухати текст'}
           </button>
         )}
-        {canSpeak && (
+        {canSpeak && !silent && (
           <div className="segmented" aria-label="Швидкість">
             <button onClick={() => readingRatePref.set('slow')} data-on={rate === 'slow'}>
               Повільно
@@ -187,6 +196,7 @@ function Sentence({ text, glossary, mine, onPick }: { text: string; glossary: Gl
     return at
   }, [text, tokens, glossary])
 
+  const firstWord = tokens.findIndex((x) => x.word)
   return tokens.map((t, i) => {
     if (!t.word) return <span key={i}>{t.text}</span>
     const entry = glossAt.get(i)
@@ -198,7 +208,10 @@ function Sentence({ text, glossary, mine, onPick }: { text: string; glossary: Gl
       const surface = entry?.term.includes(' ')
         ? tokens.filter((_, j) => glossAt.get(j) === entry).map((x) => x.text).join(' ')
         : t.text
-      onPick({ surface, term: entry?.term ?? known?.term ?? baseForms(lower).find((f) => f !== lower && mine.has(f)) ?? lower, sentence: text, entry, known })
+      // German nouns keep their capital (Bahnhof); the first word of a sentence may be any word, so it is lowercased.
+      const own = langConfig.answers.capitals && i !== firstWord ? t.text : lower
+      const term = entry ? glossLabel(entry) : known ? termLabel(known) : (baseForms(lower).find((f) => f !== lower && mine.has(f)) ?? own)
+      onPick({ surface, term, sentence: text, entry, known })
     }
     return (
       <button
@@ -224,7 +237,9 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
   const [sentenceUk, setSentenceUk] = useState<string | null>(null)
   const [error, setError] = useState('')
   const save = useSaveWord()
-  const definition = details?.[clean(term)]?.[0]
+  // The word without its article (der Bahnhof → bahnhof) for the dictionaries.
+  const bare = entry?.term ?? term
+  const definition = details?.[clean(bare)]?.[0]
 
   // A word without a glossary entry or a dictionary card gets a draft translation right away (only the word is sent).
   useEffect(() => {
@@ -261,7 +276,7 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
     if (!translation.trim()) return
     setError('')
     save.mutate(
-      { term: term.trim(), translation: translation.trim(), definition: definition ?? '', example: sentence.length <= 220 ? sentence : details?.[clean(term)]?.[1] ?? '', tagNames: suggestTags(term, topics) },
+      { term: term.trim(), translation: translation.trim(), definition: definition ?? '', example: sentence.length <= 220 ? sentence : details?.[clean(bare)]?.[1] ?? '', tagNames: suggestTags(bare, topics) },
       { onError: (e) => setError((e as Error).message) },
     )
   }
@@ -280,7 +295,7 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
               {picked.term}
               <SpeakButton text={picked.term} />
             </p>
-            {clean(picked.surface) !== clean(picked.term) && <p className="text-sm text-white/55">у тексті: {picked.surface}</p>}
+            {clean(picked.surface) !== clean(entry?.term ?? known?.term ?? picked.term) && <p className="text-sm text-white/55">у тексті: {picked.surface}</p>}
           </div>
           <button onClick={onClose} aria-label="Закрити" className="-m-1 grid size-9 shrink-0 place-items-center rounded-full text-white/55 hover:bg-white/10 hover:text-white">
             ✕
@@ -336,6 +351,7 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
             <button onClick={add} disabled={!translation.trim() || !term.trim() || save.isPending} className="btn-primary w-full">
               {save.isPending ? 'Додаю…' : 'Додати у словник'}
             </button>
+            {!entry && hasArticles && <p className="text-xs text-white/50">Іменник запишіть з артиклем ({langConfig.articles!.join(' / ')}): так у словнику збережеться і рід.</p>}
             {!entry && <p className="text-xs text-white/50">Чернетка перекладу — MyMemory: надсилається лише це слово чи речення.</p>}
           </div>
         )}
@@ -363,7 +379,7 @@ function Glossary({ content, mine, topics, details }: { content: TextContent; mi
     for (const g of list) {
       try {
         const example = sentenceFor(g)
-        await save.mutateAsync({ term: g.term, translation: g.uk, definition: details?.[clean(g.term)]?.[0] ?? '', example: example.length <= 220 ? example : '', tagNames: suggestTags(g.term, topics) })
+        await save.mutateAsync({ term: glossLabel(g), translation: g.uk, definition: details?.[clean(g.term)]?.[0] ?? '', example: example.length <= 220 ? example : '', tagNames: suggestTags(g.term, topics) })
         setAdded((s) => new Set(s).add(g.term))
       } catch {
         break
@@ -387,9 +403,9 @@ function Glossary({ content, mine, topics, details }: { content: TextContent; mi
           const have = mine.has(clean(g.term)) || added.has(g.term)
           return (
             <li key={g.term} className="flex items-center gap-2 px-3 py-2">
-              <SpeakButton text={g.term} className="size-8" />
+              <SpeakButton text={glossLabel(g)} className="size-8" />
               <span className="min-w-0 flex-1">
-                <span className="font-medium">{g.term}</span>
+                <span className="font-medium">{glossLabel(g)}</span>
                 <span className="text-white/60"> — {g.uk}</span>
               </span>
               {have ? (
@@ -397,7 +413,7 @@ function Glossary({ content, mine, topics, details }: { content: TextContent; mi
                   ✓
                 </span>
               ) : (
-                <button onClick={() => addAll([g])} disabled={busy} aria-label={`Додати «${g.term}» у словник`} className="grid size-8 shrink-0 place-items-center rounded-full text-lg text-accent hover:bg-white/10 disabled:opacity-50">
+                <button onClick={() => addAll([g])} disabled={busy} aria-label={`Додати «${glossLabel(g)}» у словник`} className="grid size-8 shrink-0 place-items-center rounded-full text-lg text-accent hover:bg-white/10 disabled:opacity-50">
                   +
                 </button>
               )}

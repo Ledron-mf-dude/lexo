@@ -45,6 +45,15 @@ export const hasPlacementTest = PLACEMENT_LEVELS.some((l) => (placementIds[l]?.l
 /** The levels the test walks through: those with a list (English: all of them), so it ends where the content ends. */
 export const TEST_LEVELS: Level[] = PLACEMENT_LEVELS.filter((l) => (placementIds[l]?.length ?? 0) > 0)
 
+/**
+ * The test stops below C2 because the language has no higher topics yet (German: A1 only). Its result then says
+ * «passed up to here», not «everything passed», and the texts say that the test checks only these levels.
+ */
+export const testIsPartial = TEST_LEVELS.length > 0 && TEST_LEVELS.at(-1) !== PLACEMENT_LEVELS.at(-1)
+
+/** The highest level the language has topics of: the route stays there once it is passed (English: C2). */
+const TOP_LEVEL: Level = ROUTE_LEVELS.at(-1) ?? PLACEMENT_LEVELS[0]
+
 /** The highest level with a passing score, scanning from A1 up. A weaker level in between does not cap it. */
 export function passedLevel(scores: Partial<Record<Level, number>>): Level | null {
   let passed: Level | null = null
@@ -66,11 +75,14 @@ export function resetPlacement() {
   clearDevice('placement')
 }
 
-/** The level to study after the test: the first one not passed (C2 once everything is passed). */
+/**
+ * The level to study after the test: the first one not passed, but no higher than the language's topics go
+ * (English: C2 once everything is passed; German: A1, to consolidate, until A2 is written).
+ */
 export function studyLevelAfter(passed: Level | null): Level {
   if (passed === null) return PLACEMENT_LEVELS[0]
   const i = PLACEMENT_LEVELS.indexOf(passed)
-  return PLACEMENT_LEVELS[Math.min(i + 1, PLACEMENT_LEVELS.length - 1)]
+  return PLACEMENT_LEVELS[Math.min(i + 1, PLACEMENT_LEVELS.indexOf(TOP_LEVEL))]
 }
 
 /** Topics the placement test draws from (their banks must be loaded first): those of the listed questions, or a level's starting topics. */

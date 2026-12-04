@@ -4,7 +4,7 @@ import type { LogRow } from '../lib/exerciseLog'
 import { fixCount } from '../lib/exercises'
 import { CONTRAST_PAIRS, useGrammarReview } from '../lib/grammarReview'
 import { articles, SHORTS } from '../lib/grammar'
-import { buildRoute, hasPlacementTest, loadPlacement, savePlacement, type TopicProgress } from '../lib/learningPath'
+import { BLOCK_SIZE, buildRoute, hasPlacementTest, loadPlacement, savePlacement, TEST_LEVELS, testIsPartial, type TopicProgress } from '../lib/learningPath'
 import { count, NEW_QUESTION, QUESTION } from '../lib/plural'
 import { grammarPanelPref } from '../lib/prefs'
 import { ContrastPairs } from './GrammarReview'
@@ -74,7 +74,11 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
     if (!placement)
       return {
         title: 'Почніть із тесту рівня',
-        text: '15–20 хвилин: тест визначить рівень, а маршрут покаже теми по порядку, першими — ті, де були помилки.',
+        text: !testIsPartial
+          ? '15–20 хвилин: тест визначить рівень, а маршрут покаже теми по порядку, першими — ті, де були помилки.'
+          : TEST_LEVELS.length === 1
+            ? `${BLOCK_SIZE} запитань, кілька хвилин: тест перевіряє лише ${TEST_LEVELS[0]} (вищих рівнів у курсі ще немає), а маршрут покаже теми ${TEST_LEVELS[0]} по порядку, першими — ті, де були помилки.`
+            : `Тест визначить рівень від ${TEST_LEVELS[0]} до ${TEST_LEVELS.at(-1)} (вищих у курсі ще немає), а маршрут покаже теми по порядку, першими — ті, де були помилки.`,
         label: 'Пройти тест',
         to: lp('/grammar/placement'),
       }

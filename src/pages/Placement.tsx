@@ -4,7 +4,7 @@ import { useLogAnswer } from '../lib/exerciseLog'
 import { loadQuestions, withVariant, type Item } from '../lib/exercises'
 import { useFocusMode } from '../lib/focusMode'
 import { bySlug, type Level } from '../lib/grammar'
-import { BLOCK_SIZE, drawBlock, PASS_MARK, passedLevel, TEST_LEVELS, placementSlugs, savePlacement, studyLevelAfter, type Placement as Result } from '../lib/learningPath'
+import { BLOCK_SIZE, drawBlock, PASS_MARK, passedLevel, TEST_LEVELS, placementSlugs, savePlacement, studyLevelAfter, testIsPartial, type Placement as Result } from '../lib/learningPath'
 import { useTitle } from '../lib/useTitle'
 import { Feedback, QuestionView, type Outcome } from './ExerciseQuiz'
 import { lp } from '../lib/lang'
@@ -83,13 +83,16 @@ export default function Placement() {
       <section className="page-narrow space-y-5">
         <div className="glass space-y-3 rounded-[2rem] p-8 text-center">
           <p className="text-xs tracking-widest text-white/55 uppercase">Ваш рівень граматики</p>
-          <p className="text-5xl font-light">{result.passed ?? 'A1'}{allPassed ? '+' : ''}</p>
+          {/* A test that ends below C2 (German: A1 only) cannot tell how far above its last level the learner is: no «+». */}
+          <p className="text-5xl font-light">{result.passed ?? 'A1'}{allPassed && !testIsPartial ? '+' : ''}</p>
           <p className="text-white/55">
             {result.passed === null
               ? 'Почнімо з основ: маршрут відкриється з тем A1.'
-              : allPassed
-                ? `Усі рівні тесту пройдено. У маршруті — теми ${study}, щоб закріпити.`
-                : `Далі — теми рівня ${study}.`}
+              : allPassed && testIsPartial
+                ? `Рівень ${result.passed} пройдено. Вищих рівнів тест поки не перевіряє: їхніх тем у курсі ще немає. У маршруті — теми ${study}, щоб закріпити, першими — ті, де були помилки.`
+                : allPassed
+                  ? `Усі рівні тесту пройдено. У маршруті — теми ${study}, щоб закріпити.`
+                  : `Далі — теми рівня ${study}.`}
           </p>
         </div>
         <div className="glass space-y-2 rounded-2xl p-4">
@@ -154,13 +157,27 @@ export default function Placement() {
         <div className="glass space-y-4 rounded-[2rem] p-6 sm:p-8">
           <h1 className="text-2xl font-light tracking-tight">Тест рівня граматики</h1>
           <ul className="list-disc space-y-1.5 pl-5 text-white/60">
-            <li>
-              Запитання йдуть блоками по {BLOCK_SIZE} від {TEST_LEVELS[0]} до {TEST_LEVELS.at(-1)}, до {BLOCK_SIZE * TEST_LEVELS.length} запитань, 15–20 хвилин.
-            </li>
-            <li>
-              Одна помилка не зупиняє тест: він іде далі до наступного рівня, а тема з помилкою просто потрапить у маршрут. Тест зупиниться сам, лише якщо цілий блок вийде невірним — це знак, що рівень явно зарано. Натиснувши «✕», можна завершити раніше й подивитись результат.
-            </li>
-            <li>Після тесту на сторінці «Граматика» з'явиться маршрут: теми вашого рівня по порядку, першими — ті, де були помилки.</li>
+            {TEST_LEVELS.length === 1 ? (
+              // A language whose topics end at one level (German A1): the test checks that level and no more.
+              <>
+                <li>
+                  Тест перевіряє лише рівень {TEST_LEVELS[0]}: {BLOCK_SIZE} запитань з різних тем, кілька хвилин. Рівень зараховано, якщо правильних відповідей щонайменше {PASS_MARK}.
+                </li>
+                <li>Вищих рівнів тест не покаже: їхніх тем у курсі ще немає. Він скаже, чи впевнено ви знаєте {TEST_LEVELS[0]}, і які теми варто повторити.</li>
+                <li>Після тесту на сторінці «Граматика» з'явиться маршрут: теми {TEST_LEVELS[0]} по порядку, першими — ті, де були помилки.</li>
+              </>
+            ) : (
+              <>
+                <li>
+                  Запитання йдуть блоками по {BLOCK_SIZE} від {TEST_LEVELS[0]} до {TEST_LEVELS.at(-1)}, до {BLOCK_SIZE * TEST_LEVELS.length} запитань
+                  {testIsPartial ? `. Вищих рівнів тест поки не перевіряє: їхніх тем у курсі ще немає.` : ', 15–20 хвилин.'}
+                </li>
+                <li>
+                  Одна помилка не зупиняє тест: він іде далі до наступного рівня, а тема з помилкою просто потрапить у маршрут. Тест зупиниться сам, лише якщо цілий блок вийде невірним — це знак, що рівень явно зарано. Натиснувши «✕», можна завершити раніше й подивитись результат.
+                </li>
+                <li>Після тесту на сторінці «Граматика» з'явиться маршрут: теми вашого рівня по порядку, першими — ті, де були помилки.</li>
+              </>
+            )}
             <li>Відповіді записуються, як у звичайних вправах, тож помилки потраплять у «Роботу над помилками».</li>
           </ul>
           <button onClick={() => setStarted(true)} className="btn-primary w-full sm:w-auto">

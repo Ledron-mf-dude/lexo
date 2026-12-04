@@ -24,6 +24,17 @@
 //   + right option
 //   - wrong option
 //   = Explanation in Ukrainian: where the text says so, why the other options fail.
+//
+// A language with articles (German) writes a noun with its article: `- der Bahnhof — вокзал`. The article is kept
+// apart (`GlossEntry.article`), so the word is found in the text in any case form (zum Bahnhof), and it is saved to
+// the dictionary with its gender. Words of other languages are matched by any letters, not only A–Z.
+
+export interface ParseOptions {
+  /** Articles that may start a glossary noun (`LangConfig.articles`): «der Bahnhof» → article der, term Bahnhof. */
+  articles?: string[]
+  /** Words are made of any letters (German ä ö ü ß), not only A–Z (English, as before). */
+  unicode?: boolean
+}
 
 export const READING_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const
 export type ReadingLevel = (typeof READING_LEVELS)[number]
@@ -49,7 +60,12 @@ export interface GlossEntry {
   /** Forms in which the term appears in the text, when they are not simple endings (brought, went). */
   forms: string[]
   uk: string
+  /** The article of a noun (German `der`), written before the term in the file; the term itself is without it. */
+  article?: string
 }
+
+/** The glossary word as the learner sees and saves it: with its article, if it has one. */
+export const glossLabel = (g: GlossEntry) => (g.article ? `${g.article} ${g.term}` : g.term)
 
 export interface GrammarNote {
   slug: string
@@ -86,7 +102,22 @@ function frontMatter(raw: string): { meta: Record<string, string>; body: string 
   return { meta, body: match[2].replace(/\r\n/g, '\n').trim() }
 }
 
-const countWords = (text: string) => (text.match(/[A-Za-z]+(?:['’][A-Za-z]+)*/g) ?? []).length
+const countWords = (text: string, unicode = false) => (text.match(unicode ? /\p{L}+(?:['’]\p{L}+)*/gu : /[A-Za-z]+(?:['’][A-Za-z]+)*/g) ?? []).length
+
+/**
+ * A glossary term or one of its listed forms appears in the text (the first word may carry an ending). The build warns
+ * about a term it cannot find, since such a word would not be underlined.
+ */
+export function appearsIn(text: string, term: string, forms: string[], unicode = false): boolean {
+  const letter = unicode ? String.raw`\p{L}` : String.raw`\w`
+  return [term, ...forms].some((t) => {
+    const words = t.toLowerCase().replace(/\([^)]*\)/g, ' ').split(/\s+/).filter((w) => w && !/^(sth|sb|one's)$/.test(w))
+    if (words.length === 0) return false
+    const esc = (w: string) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    const re = words.map((w, i) => (i === 0 && w.length > 3 ? `${esc(w.replace(/[ey]$/, ''))}${letter}*` : esc(w))).join(String.raw`[\s${letter}'’-]*?\s`)
+    return unicode ? new RegExp(String.raw`(?<!\p{L})` + re, 'iu').test(text) : new RegExp(String.raw`\b` + re, 'i').test(text)
+  })
+}
 
 function sections(body: string): { text: string; parts: Map<string, string[]> } {
   const [text, ...rest] = body.split(/^## /m)
@@ -98,7 +129,7 @@ function sections(body: string): { text: string; parts: Map<string, string[]> } 
   return { text: text.trim(), parts }
 }
 
-function glossary(lines: string[], warn: (msg: string) => void): GlossEntry[] {
+function glossary(lines: string[], warn: (msg: string) => void, articles: string[] = []): GlossEntry[] {
   const out: GlossEntry[] = []
   for (const line of lines) {
     const m = line.match(/^- (.+)$/)
@@ -108,7 +139,11 @@ function glossary(lines: string[], warn: (msg: string) => void): GlossEntry[] {
       continue
     }
     const forms = left.match(/\[([^\]]+)\]/)?.[1].split(',').map((s) => s.trim()).filter(Boolean) ?? []
-    out.push({ term: left.replace(/\[[^\]]*\]/, '').replace(/\s+/g, ' ').trim(), forms, uk: right.join(' — ').trim() })
+    const term = left.replace(/\[[^\]]*\]/, '').replace(/\s+/g, ' ').trim()
+    // «der Bahnhof»: an article and one noun. A longer phrase keeps its words as they are.
+    const noun = term.match(/^(\p{L}+) (\p{Lu}[\p{L}-]*)$/u)
+    if (noun && articles.includes(noun[1])) out.push({ term: noun[2], forms, uk: right.join(' — ').trim(), article: noun[1] })
+    else out.push({ term, forms, uk: right.join(' — ').trim() })
   }
   return out
 }
@@ -157,7 +192,11 @@ function questions(lines: string[], warn: (msg: string) => void): ReadingQuestio
 }
 
 /** Parses every text; problems are reported through `warn` and the faulty part is left out, not the whole text. */
-export function parseTexts(files: [slug: string, raw: string][], warn: (msg: string) => void): { metas: TextMeta[]; contents: Map<string, TextContent> } {
+export function parseTexts(
+  files: [slug: string, raw: string][],
+  warn: (msg: string) => void,
+  { articles, unicode = false }: ParseOptions = {},
+): { metas: TextMeta[]; contents: Map<string, TextContent> } {
   const metas: TextMeta[] = []
   const contents = new Map<string, TextContent>()
   for (const [slug, raw] of files) {
@@ -171,11 +210,11 @@ export function parseTexts(files: [slug: string, raw: string][], warn: (msg: str
     const { text, parts } = sections(body)
     const content: TextContent = {
       paragraphs: text.split(/\n\s*\n/).map((p) => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean),
-      glossary: glossary(parts.get('Слова') ?? [], w),
+      glossary: glossary(parts.get('Слова') ?? [], w, articles),
       grammar: grammarNotes(parts.get('Граматика') ?? [], w),
       questions: questions(parts.get('Запитання') ?? [], w),
     }
-    const words = countWords(text)
+    const words = countWords(text, unicode)
     contents.set(slug, content)
     metas.push({
       slug,

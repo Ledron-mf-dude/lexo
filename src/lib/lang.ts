@@ -1,6 +1,6 @@
 import { contentLangs, contentSections } from 'virtual:lexo/packs'
 import { getAccent } from './accent'
-import { LETTER_FOLDS } from './content/folds'
+import { LETTER_FOLDS, NOUN_ARTICLES } from './content/folds'
 
 /**
  * Study languages (docs/PLAN-guest-and-languages.md, §4). Everything language-specific the app needs is here, so
@@ -87,7 +87,7 @@ export const LANGS: Record<Lang, LangConfig> = {
     ocr: 'deu',
     wiktionary: 'German',
     chars: ['ä', 'ö', 'ü', 'ß'],
-    articles: ['der', 'die', 'das'],
+    articles: NOUN_ARTICLES.de,
     answers: { contractions: false, folds: LETTER_FOLDS.de, capitals: true },
     shortsExamples: 'kennen чи wissen, nach чи in, viel чи viele',
     features: { accent: false, verbDrills: false, writing: false, morphology: false },
@@ -103,7 +103,7 @@ export const LANGS: Record<Lang, LangConfig> = {
     ocr: 'spa',
     wiktionary: 'Spanish',
     chars: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
-    articles: ['el', 'la'],
+    articles: NOUN_ARTICLES.es,
     answers: { contractions: false, folds: LETTER_FOLDS.es, ignore: '¿¡' },
     shortsExamples: 'ser чи estar, por чи para, saber чи conocer',
     features: { accent: false, verbDrills: false, writing: false, morphology: false },

@@ -3,7 +3,7 @@ import { langContent } from './langContent'
 import type { ReadingLevel, TextContent, TextMeta } from './content/reading'
 import { loadPlacement, studyLevelAfter } from './learningPath'
 
-export { READING_LEVELS, type GlossEntry, type ReadingLevel, type ReadingQuestion, type TextContent, type TextMeta } from './content/reading'
+export { glossLabel, READING_LEVELS, type GlossEntry, type ReadingLevel, type ReadingQuestion, type TextContent, type TextMeta } from './content/reading'
 
 // Graded texts are Markdown files in src/content/<lang>/reading, prepared by the content plugin (vite/lexoContent.ts):
 // the list comes with the language's content (lib/langContent.ts), a text loads when it is opened.
