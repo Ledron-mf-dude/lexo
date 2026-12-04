@@ -1,0 +1,43 @@
+# Німецька A1: що показати носієві мови
+
+Контент написано й двічі вичитано моделлю. Нижче місця, де стандарт і жива мова розходяться або де
+рішення спірне. Людина, яка добре знає німецьку, має підтвердити або поправити кожне.
+
+## Подано як помилку, хоча в розмовній мові трапляється
+
+| Тема (файл) | Що позначено помилкою | Що вважаємо правильним |
+|---|---|---|
+| numbers (`numbers-4`) | *drei fünfzig Euro* | *drei Euro fünfzig* |
+| conjunctions, negation | *nicht in Köln, aber in Bonn* | *nicht in Köln, sondern in Bonn* |
+| imperative | *Nehm!*, *Les!* | *Nimm!*, *Lies!* |
+| ja-nein-doch (`-3`, `-19`) | *Ja* у відповідь на заперечне питання | *Doch* / *Nein* |
+| prepositions-dative | *aus Ukraine* | *aus der Ukraine* |
+| in-nach-zu | *Wo gehst du?* | *Wohin gehst du?* |
+| sein-haben | *Ich habe nicht Zeit* | *Ich habe keine Zeit* |
+| dates-ordinals | *in 1998* | *1998* / *im Jahr 1998* |
+
+## Формулювання, які варто перевірити
+
+- **sein-haben, стаття:** *Ich bin kalt* подано лише як «я нечуйна людина»; воно може означати й
+  «я холодний на дотик».
+- **dative-22:** прийнято порядок *Gefällt die Stadt deiner Schwester?*, який можна прочитати і як
+  родовий відмінок. Чіткіше *Gefällt deiner Schwester die Stadt?*
+- **clock-time-8:** «13:00 — Es ist ein Uhr» правильно в розмові, офіційно *dreizehn Uhr*.
+- **sein-haben-26:** прийнято *Zwei Kinder hat meine Schwester*; граматично, але без контексту дивно.
+- **zu-hause-nach-hause, стаття:** радить писати окремо; Duden дозволяє й *zuhause* / *nachhause*.
+- **perfekt-23:** *heute früh* означає і «сьогодні вранці», і «сьогодні рано».
+- **man-6:** дистрактор *Hier spricht Mann Englisch* теоретично читається як прізвище.
+- **imperative-4:** не взято в тест рівня, бо розмовне *Ess!* конкурує з *Iss!*.
+
+## Тексти для читання
+
+- Кілька пізніших текстів мають закінчення прикметників понад A1: *ein tolles Wochenende*,
+  *eine kleine Party*, *in einem Hotel im Zentrum*, *am ersten Tag*.
+- *Den Verkäufer kennt sie schon lange*: природно, але для A1 трохи позначений порядок слів.
+- Регіональні слова з поясненням у словничку: *Apfelschorle*, *Biergarten*, *Brezel*, *ein Pfund*.
+
+## Відоме обмеження рушія
+
+У темі `spelling-capitals` пари, що різняться лише великою літерою або `ß`/`ss`, не дають вправи
+«Знайди помилку»: при вводі такі відмінності пробачаються. Великі літери перевіряються запитаннями
+з вибором і суворими пропусками (`strict`).
