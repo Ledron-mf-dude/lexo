@@ -1,5 +1,6 @@
 import type { Progress, Tag, Word } from '../../types'
 import { builtInColor } from '../tagTaxonomy'
+import { studyLang } from '../lang'
 import { all, newId, put, remove, type ProgressRec, type TagRec, type WordRec } from './local'
 
 /**
@@ -79,7 +80,7 @@ export function ensureTags(names: string[]): string[] {
 export function addWords(words: NewWord[], created = Date.now()): string[] {
   const recs = words.map((w) => ({
     id: newId(),
-    lang: w.lang ?? 'en',
+    lang: w.lang ?? studyLang,
     term: w.term,
     translation: w.translation,
     definition: w.definition ?? null,
@@ -103,7 +104,18 @@ export function deleteWords(ids: string[]) {
   remove('progress', ids)
 }
 
-/** Ids of words that are not deleted. */
+/** Language of a word record; words stored before languages existed are English. */
+export const langOf = (w: { lang?: string }) => w.lang ?? 'en'
+
+/**
+ * Live words of the study language. Each language has its own dictionary, schedules and practice log; tags are
+ * shared (docs/PLAN-guest-and-languages.md, §3.2).
+ */
+export function langWords(): WordRec[] {
+  return all('words').filter((w) => langOf(w) === studyLang)
+}
+
+/** Ids of the study language's words that are not deleted. */
 export function liveWordIds(): Set<string> {
-  return new Set(all('words').map((w) => w.id))
+  return new Set(langWords().map((w) => w.id))
 }

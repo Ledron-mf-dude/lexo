@@ -1,15 +1,19 @@
 /**
- * A plain-English definition and an example sentence for known words (src/content/wordDetails.json, keyed by the
+ * A plain-English definition and an example sentence for known words (src/content/<lang>/wordDetails.json, keyed by the
  * lowercased term). Used to fill empty fields: what the user wrote is never replaced.
  */
 
+import { loadLangFile } from './lang'
+
 export type DetailsDictionary = Record<string, [definition: string, example: string]>
 
+// One file per language (src/content/<lang>/wordDetails.json); only the study language's is loaded.
+const DETAILS = import.meta.glob('../content/*/wordDetails.json', { import: 'default' })
 let dictionary: Promise<DetailsDictionary> | null = null
 
 /** ≈110 KB of text: a separate chunk, loaded only where details are offered. */
 export function loadWordDetails(): Promise<DetailsDictionary> {
-  dictionary ??= import('../content/en/wordDetails.json').then((m) => m.default as unknown as DetailsDictionary)
+  dictionary ??= loadLangFile<DetailsDictionary>(DETAILS, 'wordDetails.json', {})
   return dictionary
 }
 

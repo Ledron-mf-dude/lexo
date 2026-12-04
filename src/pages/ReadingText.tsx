@@ -13,6 +13,7 @@ import { baseForms, findPhrases, STOPWORDS, tokenize } from '../lib/textWords'
 import { draftTranslations } from '../lib/translate'
 import { useTitle } from '../lib/useTitle'
 import { loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
+import { lp } from '../lib/lang'
 
 /** Text size of the reading view, per device. */
 const readingSizePref = createPref('readingSize', ['base', 'large'] as const, 'base')
@@ -34,7 +35,7 @@ export default function ReadingText() {
   if (!meta)
     return (
       <section className="space-y-4">
-        <Link to="/reading" className="text-sm text-accent hover:underline">
+        <Link to={lp('/reading')} className="text-sm text-accent hover:underline">
           ← Тексти
         </Link>
         <p className="text-white/60">Такого тексту немає.</p>
@@ -89,7 +90,7 @@ function TextView({ meta }: { meta: TextMeta }) {
   return (
     <article className="mx-auto max-w-2xl space-y-6">
       <header className="space-y-2">
-        <Link to="/reading" className="text-sm text-accent hover:underline">
+        <Link to={lp('/reading')} className="text-sm text-accent hover:underline">
           ← Тексти
         </Link>
         <p className="flex flex-wrap items-center gap-2 text-xs text-white/55">
@@ -149,7 +150,7 @@ function TextView({ meta }: { meta: TextMeta }) {
       {content.grammar.length > 0 && <GrammarNotes content={content} />}
 
       {next && (
-        <Link to={`/reading/${next.slug}`} className="glass flex items-center justify-between gap-3 rounded-2xl p-4 transition-colors hover:border-accent/40">
+        <Link to={lp(`/reading/${next.slug}`)} className="glass flex items-center justify-between gap-3 rounded-2xl p-4 transition-colors hover:border-accent/40">
           <span>
             <span className="block text-xs text-white/55">Наступний текст</span>
             <span className="flex items-center gap-2">
@@ -514,7 +515,7 @@ function GrammarNotes({ content }: { content: TextContent }) {
                 <RichText text={g.note} />
               </p>
               {article && (
-                <Link to={`/grammar/${g.slug}`} className="inline-block text-sm text-accent hover:underline">
+                <Link to={lp(`/grammar/${g.slug}`)} className="inline-block text-sm text-accent hover:underline">
                   Правило: {article.title} →
                 </Link>
               )}

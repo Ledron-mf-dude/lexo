@@ -8,12 +8,18 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import './lib/theme'
 import App from './App.tsx'
+import { deviceDataReady } from './lib/deviceData'
 import { reloadForNewVersion } from './lib/lazyPage'
 
 // A preloaded chunk of the old version is gone after a deploy: reload once instead of failing.
 window.addEventListener('vite:preloadError', (event) => {
   if (reloadForNewVersion()) event.preventDefault()
 })
+// The study language is decided by lib/lang.ts (from the address or the saved choice) when it is first imported.
+// Its content loads with the first content page (lib/lazyPage.ts), as the grammar index did before languages, so the
+// word pages do not wait for it; the device results are moved into the store now (lib/deviceData.ts).
+void deviceDataReady()
+
 // The app restores scroll itself when going back (Layout), so the browser should not jump on its own.
 history.scrollRestoration = 'manual'
 

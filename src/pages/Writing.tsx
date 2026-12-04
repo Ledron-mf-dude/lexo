@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, Navigate } from 'react-router-dom'
 import { bySlug } from '../lib/grammar'
 import { checkText, sentenceCards, type Issue } from '../lib/languageTool'
 import { count, WORD } from '../lib/plural'
 import { useTitle } from '../lib/useTitle'
 import { addCards, loadCards, removeCard } from '../lib/writingCards'
+import { langConfig, lp } from '../lib/lang'
 
 // Everyday topics that make a learner use several tenses; the English line is a hint, not a text to copy.
 const TOPICS: [string, string][] = [
@@ -30,6 +31,11 @@ const words = (text: string) => text.trim().split(/\s+/).filter(Boolean).length
 
 /** Writing coach: `/grammar/writing`. Write a few sentences, get them checked, turn the mistakes into personal cards. */
 export default function Writing() {
+  // The rules behind the check (LanguageTool rule ids → articles) are English only for now (lib/lang.ts `features`).
+  return langConfig.features.writing ? <WritingCoach /> : <Navigate to={lp('/grammar')} replace />
+}
+
+function WritingCoach() {
   useTitle('Тренер письма')
   const [topic, setTopic] = useState(() => Math.floor(Math.random() * TOPICS.length))
   const [text, setText] = useState('')
@@ -92,7 +98,7 @@ export default function Writing() {
   const n = words(text)
   return (
     <section className="page-text space-y-5">
-      <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
+      <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
         ← До граматики
       </Link>
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Тренер письма</h1>
@@ -159,7 +165,7 @@ export default function Writing() {
                         ))}
                       </div>
                       {article && (
-                        <Link to={`/grammar/${article.slug}`} className="inline-block text-xs text-accent hover:underline">
+                        <Link to={lp(`/grammar/${article.slug}`)} className="inline-block text-xs text-accent hover:underline">
                           Стаття: {article.title}
                         </Link>
                       )}
@@ -211,7 +217,7 @@ export default function Writing() {
             <button onClick={() => setShowCards((s) => !s)} className="text-sm text-white/50 hover:text-white">
               Мої картки · {cards.length} {showCards ? '▴' : '▾'}
             </button>
-            <Link to="/grammar/practice?type=mine" className="btn-ghost text-sm">
+            <Link to={lp('/grammar/practice?type=mine')} className="btn-ghost text-sm">
               Тренувати мої помилки
             </Link>
           </div>

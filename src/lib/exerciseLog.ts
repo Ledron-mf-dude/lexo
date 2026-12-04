@@ -1,4 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
+import { studyLang } from './lang'
 import { all, newId, put, ready } from './store/local'
 
 export interface LogRow {
@@ -10,7 +11,9 @@ export interface LogRow {
 
 async function readLog(): Promise<LogRow[]> {
   await ready()
+  // Slugs may repeat across languages, so the log of each language is read apart.
   return all('answers')
+    .filter((a) => (a.lang ?? 'en') === studyLang)
     .sort((a, b) => b.at - a.at || b.u - a.u)
     .map((a) => ({ article_slug: a.slug, question_id: a.questionId, correct: a.correct, answered_at: new Date(a.at).toISOString() }))
 }
@@ -21,7 +24,7 @@ export function useExerciseLog() {
 }
 
 function logAnswer(a: { slug: string; questionId: string; correct: boolean }) {
-  put('answers', [{ id: newId(), lang: 'en', slug: a.slug, questionId: a.questionId, correct: a.correct, at: Date.now() }])
+  put('answers', [{ id: newId(), lang: studyLang, slug: a.slug, questionId: a.questionId, correct: a.correct, at: Date.now() }])
 }
 
 /** Logs grammar answers on the device. */

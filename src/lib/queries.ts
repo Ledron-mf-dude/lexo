@@ -2,7 +2,7 @@ import { useMutation, useQuery } from '@tanstack/react-query'
 import type { PracticeMode, Progress, Tag, Word } from '../types'
 import { setRecordings } from './speech'
 import { all, get, newId, patch, put, ready, remove, type WordRec } from './store/local'
-import { addWords, deleteWords, ensureTags, toProgress, toTag, toWord, type WordWithTags } from './store/model'
+import { addWords, deleteWords, ensureTags, langWords, liveWordIds, toProgress, toTag, toWord, type WordWithTags } from './store/model'
 import { builtInColor } from './tagTaxonomy'
 
 /**
@@ -35,7 +35,7 @@ function byNewest(a: WordWithTags, b: WordWithTags) {
 async function readWords(): Promise<WordWithTags[]> {
   await ready()
   const liveTags = new Set(all('tags').map((t) => t.id))
-  const rows = all('words')
+  const rows = langWords()
     .map((w) => toWord(w, liveTags))
     .sort(byNewest)
   setRecordings(rows)
@@ -111,7 +111,7 @@ export function useImportWords() {
       onProgress?: (done: number, total: number) => void
     }): Promise<ImportResult> => {
       await ready()
-      const existing = new Set(all('words').map((w) => w.term.toLowerCase()))
+      const existing = new Set(langWords().map((w) => w.term.toLowerCase()))
       const fresh: WordInput[] = []
       for (const w of args.words) {
         const key = w.term.toLowerCase()
@@ -154,7 +154,11 @@ export function useImportWords() {
 
 async function readProgress(): Promise<Progress[]> {
   await ready()
-  return all('progress').map(toProgress)
+  // A schedule's id is its word's id: only the study language's words are practised.
+  const words = liveWordIds()
+  return all('progress')
+    .filter((p) => words.has(p.id))
+    .map(toProgress)
 }
 
 export function useProgress() {

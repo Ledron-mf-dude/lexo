@@ -1,5 +1,7 @@
-import { banks, fixes, ids } from 'virtual:lexo/exercises'
 import { canon, type Question } from './content/questions'
+import { langConfig } from './lang'
+import { langContent } from './langContent'
+import { normalize } from './text'
 
 export type { Question } from './content/questions'
 
@@ -9,9 +11,11 @@ export interface Item {
   q: Question
 }
 
-// Question banks are JSON files in src/content/exercises, one per article slug, plus the «Знайди помилку» pairs of
+// Question banks are JSON files in src/content/<lang>/exercises, one per article slug, plus the «Знайди помилку» pairs of
 // each article. The content plugin (vite/lexoContent.ts) validates them at build time. The ids of every topic are
 // always here (progress and statuses need only them); the questions of a topic load when it is practised.
+
+const { banks, fixes, ids } = langContent().exercises
 
 /** Question ids per topic. */
 export const exerciseIds = new Map(Object.entries(ids))
@@ -65,9 +69,18 @@ export const bankOf = (slug: string): Question[] => {
 
 export const itemsOf = (slug: string): Item[] => bankOf(slug).map((q) => ({ slug, q }))
 
+// Answer comparison follows the study language (lib/lang.ts `answers`): English spells out contractions; other
+// languages compare case-, space- and punctuation-insensitively, ignoring their own marks such as Spanish `¿ ¡`.
+const IGNORED = langConfig.answers.ignore ? new RegExp(`[${langConfig.answers.ignore}]`, 'g') : null
+const plain = (s: string) =>
+  normalize((IGNORED ? s.replace(IGNORED, ' ') : s).replace(/[.,!?;:]/g, ' '))
+    .replace(/\s+/g, ' ')
+    .trim()
+const compareForm = langConfig.answers.contractions ? canon : plain
+
 export function isCorrectText(input: string, accepted: string[]): boolean {
-  const a = canon(input)
-  return a !== '' && accepted.some((x) => canon(x) === a)
+  const a = compareForm(input)
+  return a !== '' && accepted.some((x) => compareForm(x) === a)
 }
 
 /** The line that stands for the question in the review of mistakes. */

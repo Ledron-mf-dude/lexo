@@ -1,8 +1,10 @@
 /**
  * Built-in tags that group vocabulary by meaning ("Теми") and by kind of expression ("Мова").
  * Tags with other names are the user's own and are shown as "Мої теги".
- * A dictionary of topic codes for known words lives in src/content/wordTopics.json (loaded on demand).
+ * A dictionary of topic codes for known words lives in src/content/<lang>/wordTopics.json (loaded on demand).
  */
+
+import { langConfig, loadLangFile } from './lang'
 
 export type TagGroup = 'topic' | 'language' | 'own'
 
@@ -79,11 +81,13 @@ export function groupTags<T extends { name: string }>(tags: T[]): { group: TagGr
 
 export type TopicDictionary = Record<string, string>
 
+// One file per language (src/content/<lang>/wordTopics.json); only the study language's is loaded.
+const TOPICS = import.meta.glob('../content/*/wordTopics.json', { import: 'default' })
 let dictionary: Promise<TopicDictionary> | null = null
 
 /** The dictionary of known words (≈1100 entries) is a separate chunk: it loads only when tags are suggested. */
 export function loadTopicDictionary(): Promise<TopicDictionary> {
-  dictionary ??= import('../content/en/wordTopics.json').then((m) => m.default as TopicDictionary)
+  dictionary ??= loadLangFile<TopicDictionary>(TOPICS, 'wordTopics.json', {})
   return dictionary
 }
 
@@ -98,8 +102,11 @@ export function suggestTags(term: string, dict: TopicDictionary | null): string[
 
   const words = key.replace(/[.,!?…]+$/, '').split(/\s+/).filter(Boolean)
   const codes: string[] = []
-  if (/[.!?]$/.test(key) && words.length >= 3) codes.push(key.endsWith('?') && words.length <= 6 ? 'PH' : 'SE')
-  else if (words.length >= 2 && words.length <= 3 && PARTICLES.has(words[words.length - 1]) && !NOT_VERBS.has(words[0])) codes.push('PV')
+  const sentence = /[.!?]$/.test(key) && words.length >= 3
+  if (sentence) codes.push(key.endsWith('?') && words.length <= 6 ? 'PH' : 'SE')
+  // Phrasal verbs, `(+ing)` and light-verb expressions are English shapes (lib/lang.ts `morphology`).
+  if (!langConfig.features.morphology) return codes.map((code) => BUILT_IN[code].name)
+  if (!sentence && words.length >= 2 && words.length <= 3 && PARTICLES.has(words[words.length - 1]) && !NOT_VERBS.has(words[0])) codes.push('PV')
   if (/\(\+ ?ing\)/.test(key)) codes.push('GR')
   if (/^(be|get|have|make|take|do) \w+/.test(key) && codes.length === 0 && words.length >= 2) codes.push('EX')
   return codes.map((code) => BUILT_IN[code].name)

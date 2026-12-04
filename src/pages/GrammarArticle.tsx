@@ -13,6 +13,7 @@ import { articleSections, headingId } from '../lib/articleText'
 import { articleSummaryPref } from '../lib/prefs'
 import { useTitle } from '../lib/useTitle'
 import { textsForGrammar } from '../lib/reading'
+import { lp } from '../lib/lang'
 
 export default function GrammarArticle() {
   const { slug = '' } = useParams()
@@ -29,7 +30,7 @@ export default function GrammarArticle() {
   if (!article) {
     return (
       <section className="space-y-4">
-        <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
+        <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
           ← До статей
         </Link>
         <p className="glass rounded-3xl p-8 text-center text-white/50">Статтю не знайдено.</p>
@@ -56,25 +57,25 @@ export default function GrammarArticle() {
     // A wide screen keeps the text at a readable width and moves the contents to a sticky column beside it.
     <article className="xl:flex xl:items-start xl:justify-center xl:gap-8">
       <div className="page-text min-w-0 space-y-4 xl:mx-0">
-        <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
+        <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
           ← До статей
         </Link>
         <div className="space-y-2">
           <div className="flex flex-wrap items-center gap-2">
             <Link
-              to={`/grammar?cat=${encodeURIComponent(article.category)}`}
+              to={lp(`/grammar?cat=${encodeURIComponent(article.category)}`)}
               className="text-xs tracking-widest text-white/55 uppercase hover:text-white"
             >
               {article.category}
             </Link>
             {article.levels.map((l) => (
-              <Link key={l} to={`/grammar?level=${encodeURIComponent(l)}`}>
+              <Link key={l} to={lp(`/grammar?level=${encodeURIComponent(l)}`)}>
                 <LevelBadge level={l} />
               </Link>
             ))}
             {bank && (
               // The exercises are also at the end of the article; this shortcut saves scrolling through it on a repeat visit.
-              <Link to={`/grammar/${slug}/exercises`} className="ml-auto rounded-full border border-accent/40 px-3 py-1 text-xs text-accent transition-colors hover:bg-accent/10">
+              <Link to={lp(`/grammar/${slug}/exercises`)} className="ml-auto rounded-full border border-accent/40 px-3 py-1 text-xs text-accent transition-colors hover:bg-accent/10">
                 Вправи · {bank.length}
               </Link>
             )}
@@ -127,11 +128,11 @@ export default function GrammarArticle() {
             </div>
             <div className="flex w-full gap-2 *:flex-1 sm:w-auto sm:*:flex-none">
               {stats.mistakes.length > 0 && (
-                <button onClick={() => navigate(`/grammar/${slug}/exercises`, { state: { mistakes: true } })} className="btn-ghost">
+                <button onClick={() => navigate(lp(`/grammar/${slug}/exercises`), { state: { mistakes: true } })} className="btn-ghost">
                   Повторити помилки
                 </button>
               )}
-              <button onClick={() => navigate(`/grammar/${slug}/exercises`)} className="btn-primary">
+              <button onClick={() => navigate(lp(`/grammar/${slug}/exercises`))} className="btn-primary">
                 {stats.attempted === 0 || stats.attempted === bank.length ? 'Пройти вправи' : 'Продовжити'}
               </button>
             </div>
@@ -164,7 +165,7 @@ export default function GrammarArticle() {
             <h2 className="text-sm tracking-widest text-white/55 uppercase">Тема в текстах</h2>
             <div className="flex flex-wrap gap-2">
               {inTexts.map((t) => (
-                <Link key={t.slug} to={`/reading/${t.slug}`} className="glass flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm text-white/70 transition-colors hover:bg-white/10 hover:text-white">
+                <Link key={t.slug} to={lp(`/reading/${t.slug}`)} className="glass flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm text-white/70 transition-colors hover:bg-white/10 hover:text-white">
                   <span className="text-[0.6875rem] text-white/55">{t.level}</span> {t.title}
                 </Link>
               ))}
@@ -177,7 +178,7 @@ export default function GrammarArticle() {
             <h2 className="text-sm tracking-widest text-white/55 uppercase">Пов'язані статті</h2>
             <div className="flex flex-wrap gap-2">
               {related.map((r) => (
-                <Link key={r.slug} to={`/grammar/${r.slug}`} className="glass rounded-full px-3 py-1.5 text-sm text-white/70 transition-colors hover:bg-white/10 hover:text-white">
+                <Link key={r.slug} to={lp(`/grammar/${r.slug}`)} className="glass rounded-full px-3 py-1.5 text-sm text-white/70 transition-colors hover:bg-white/10 hover:text-white">
                   {label(r.title)}
                 </Link>
               ))}

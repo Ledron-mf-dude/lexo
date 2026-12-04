@@ -1,4 +1,6 @@
 import { lazy, type ComponentType } from 'react'
+import { deviceDataReady } from './deviceData'
+import { loadLangContent } from './langContent'
 
 const RELOADED_KEY = 'lexo.reloadedForNewVersion'
 
@@ -26,20 +28,26 @@ function loaded() {
   }
 }
 
-/** `React.lazy` that reloads the page once when the chunk is gone after a deploy. */
+/**
+ * `React.lazy` that reloads the page once when the chunk is gone after a deploy. The page chunk runs only after the
+ * study language's content (lib/langContent.ts) and the device data (lib/deviceData.ts) are in memory, so the
+ * content modules can build their indexes at load and pages can read results synchronously.
+ */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export function lazyPage<T extends ComponentType<any>>(load: () => Promise<{ default: T }>) {
   return lazy(() =>
-    load().then(
-      (module) => {
-        loaded()
-        return module
-      },
-      (error: unknown) => {
-        // Never resolves: the page is reloading.
-        if (reloadForNewVersion()) return new Promise<{ default: T }>(() => {})
-        throw error
-      },
-    ),
+    Promise.all([loadLangContent(), deviceDataReady()])
+      .then(load)
+      .then(
+        (module) => {
+          loaded()
+          return module
+        },
+        (error: unknown) => {
+          // Never resolves: the page is reloading.
+          if (reloadForNewVersion()) return new Promise<{ default: T }>(() => {})
+          throw error
+        },
+      ),
   )
 }

@@ -1,5 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
-import { getAccent, onAccentChange } from './accent'
+import { onAccentChange } from './accent'
+import { langConfig, speechCodes } from './lang'
 
 /** Pronunciation through the browser's own speech synthesis: free, offline-capable, no server. */
 export const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window
@@ -8,12 +9,13 @@ const AUTO_KEY = 'lexo.speech.auto'
 
 let voice: SpeechSynthesisVoice | undefined
 
-// The voice follows the British / American choice (Account → Озвучування); any English voice if that one is missing.
+// The voice of the study language (lib/lang.ts); for English it follows the British / American choice (Account →
+// Озвучування). Any voice of the language if that one is missing.
 function pickVoice() {
   const voices = window.speechSynthesis.getVoices()
-  const wanted = getAccent() === 'US' ? 'en-US' : 'en-GB'
+  const wanted = speechCodes()[0]
   const lang = (v: SpeechSynthesisVoice) => v.lang.replace('_', '-')
-  voice = voices.find((v) => lang(v) === wanted) ?? voices.find((v) => lang(v).startsWith('en'))
+  voice = voices.find((v) => lang(v) === wanted) ?? voices.find((v) => lang(v).startsWith(langConfig.code))
 }
 
 if (canSpeak) {
@@ -68,7 +70,7 @@ export function speak(text: string, rate = 0.9) {
 function synthesize(clean: string, rate: number) {
   if (!canSpeak || clean === '') return
   const u = new SpeechSynthesisUtterance(clean)
-  u.lang = voice?.lang ?? 'en-US'
+  u.lang = voice?.lang ?? langConfig.recognition
   if (voice) u.voice = voice
   u.rate = rate
   window.speechSynthesis.speak(u)
@@ -97,7 +99,7 @@ export function speakParts(parts: string[], rate: number, onPart: (i: number) =>
     if (i >= parts.length) return finish()
     onPart(i)
     const u = new SpeechSynthesisUtterance(spoken(parts[i]))
-    u.lang = voice?.lang ?? 'en-US'
+    u.lang = voice?.lang ?? langConfig.recognition
     if (voice) u.voice = voice
     u.rate = rate
     u.onend = () => next(i + 1)

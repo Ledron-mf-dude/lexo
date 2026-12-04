@@ -3,8 +3,8 @@ import { createStore, delMany, entries, setMany, type UseStore } from 'idb-keyva
 /**
  * The device is the source of truth for user data (docs/PLAN-guest-and-languages.md, §3).
  *
- * Records live in memory and are persisted to IndexedDB in packs: one pack for each of `words`, `tags` and
- * `progress`, and one per month for the logs (`reviews-2026-12`, `answers-2026-12`), so an answer rewrites only
+ * Records live in memory and are persisted to IndexedDB in packs: one pack for each of `words`, `tags`, `progress`
+ * and `device`, and one per month for the logs (`reviews-2026-12`, `answers-2026-12`), so an answer rewrites only
  * the current month. Writes are persisted after a short pause and at once when the page is hidden or closed.
  *
  * Every record has `id`, `u` (time of its last change, ms) and, once deleted, `d`: deleted records stay as
@@ -82,17 +82,28 @@ export interface AnswerRec extends Rec {
   at: number
 }
 
+/**
+ * A per-language result that lived in localStorage before (lib/deviceData.ts): the placement test, reading results,
+ * writing cards. The id is `<lang>.<key>`, so each one is a single record that the newer copy replaces.
+ */
+export interface DeviceRec extends Rec {
+  lang: string
+  key: string
+  value: unknown
+}
+
 export interface Records {
   words: WordRec
   tags: TagRec
   progress: ProgressRec
   reviews: ReviewRec
   answers: AnswerRec
+  device: DeviceRec
 }
 
 export type Collection = keyof Records
 
-export const COLLECTIONS: Collection[] = ['words', 'tags', 'progress', 'reviews', 'answers']
+export const COLLECTIONS: Collection[] = ['words', 'tags', 'progress', 'reviews', 'answers', 'device']
 
 /** Logs are packed by month of the answer, which never changes, so a record never moves between packs. */
 const LOGS: ReadonlySet<Collection> = new Set(['reviews', 'answers'])

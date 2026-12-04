@@ -1,8 +1,9 @@
+import { readDevice, writeDevice } from './deviceData'
 import type { Item } from './exercises'
 
 /**
  * Personal «find the mistake» cards made from the learner's own writing: the sentence as written and as corrected.
- * Kept per browser; answers are logged under the pseudo-topic `my-writing`, like any other exercise.
+ * Kept per language with the other device data (lib/deviceData.ts); answers are logged under the pseudo-topic `my-writing`, like any other exercise.
  */
 
 export const MY_WRITING = 'my-writing'
@@ -16,14 +17,8 @@ export interface WritingCard {
   date: string
 }
 
-const KEY = 'lexo.writing.cards'
-
 export function loadCards(): WritingCard[] {
-  try {
-    return JSON.parse(localStorage.getItem(KEY) ?? '[]') as WritingCard[]
-  } catch {
-    return []
-  }
+  return readDevice<WritingCard[]>('writingCards') ?? []
 }
 
 function hash(text: string): string {
@@ -39,20 +34,12 @@ export function addCards(cards: Omit<WritingCard, 'id' | 'date'>[]): number {
   const fresh = cards
     .map((c) => ({ ...c, id: `w-${hash(c.wrong)}`, date: new Date().toISOString() }))
     .filter((c) => !ids.has(c.id) && ids.add(c.id))
-  try {
-    localStorage.setItem(KEY, JSON.stringify([...fresh, ...saved].slice(0, 500)))
-  } catch {
-    return 0
-  }
+  if (fresh.length > 0) writeDevice('writingCards', [...fresh, ...saved].slice(0, 500))
   return fresh.length
 }
 
 export function removeCard(id: string) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(loadCards().filter((c) => c.id !== id)))
-  } catch {
-    // nothing to do
-  }
+  writeDevice('writingCards', loadCards().filter((c) => c.id !== id))
 }
 
 /** The cards as quiz items («Знайди помилку» questions). */

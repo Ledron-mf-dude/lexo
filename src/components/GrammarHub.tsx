@@ -8,6 +8,7 @@ import { count, NEW_QUESTION, QUESTION } from '../lib/plural'
 import { grammarPanelPref } from '../lib/prefs'
 import { ContrastPairs } from './GrammarReview'
 import LearningPath from './LearningPath'
+import { langConfig, lp } from '../lib/lang'
 
 interface Props {
   log: LogRow[] | undefined
@@ -50,14 +51,14 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
         title: 'Граматика на сьогодні',
         text: `${count(due, QUESTION)} з помилками чекають повторення. Кожне повертається через 1 → 3 → 7 → 14 днів, доки не закріпиться.`,
         label: `Повторити · ${due}`,
-        to: '/grammar/practice?review=1',
+        to: lp('/grammar/practice?review=1'),
       }
     if (!placement)
       return {
         title: 'Почніть із тесту рівня',
         text: '15–20 хвилин: тест визначить рівень, а маршрут покаже теми по порядку, першими — ті, де були помилки.',
         label: 'Пройти тест',
-        to: '/grammar/placement',
+        to: lp('/grammar/placement'),
       }
     if (nextTopic && route) {
       const p = progress.get(nextTopic.slug)
@@ -67,15 +68,15 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
         title: nextTopic.title,
         text: `Наступна тема маршруту · ${route.level} · ${state}`,
         label: p && p.attempted > 0 ? 'Продовжити' : 'Почати',
-        to: `/grammar/${nextTopic.slug}/exercises`,
-        aside: { label: 'Читати', to: `/grammar/${nextTopic.slug}` },
+        to: lp(`/grammar/${nextTopic.slug}/exercises`),
+        aside: { label: 'Читати', to: lp(`/grammar/${nextTopic.slug}`) },
       }
     }
     return {
       title: 'Маршрут пройдено',
       text: 'Усі теми вашого рівня засвоєно. Тримайте форму змішаними вправами: першими в них ідуть запитання, яких ви ще не бачили.',
       label: 'Змішані вправи',
-      to: `/grammar/practice?${mixedQuery}`,
+      to: lp(`/grammar/practice?${mixedQuery}`),
     }
   })()
 
@@ -114,28 +115,33 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
         <button onClick={() => toggle('pairs')} data-on={panel === 'pairs'} aria-expanded={panel === 'pairs'} className="chip">
           Контрастні пари {panel === 'pairs' ? '▴' : '▾'}
         </button>
-        <button onClick={() => navigate(`/grammar/practice?${mixedQuery}`)} className="chip" title="15 запитань з усіх тем або з вибраних фільтрів; першими — ті, яких ви ще не бачили">
+        <button onClick={() => navigate(lp(`/grammar/practice?${mixedQuery}`))} className="chip" title="15 запитань з усіх тем або з вибраних фільтрів; першими — ті, яких ви ще не бачили">
           Змішані{filterLabel ? ` · ${filterLabel}` : ''}
         </button>
         {fixCount > 0 && (
-          <button onClick={() => navigate(`/grammar/practice?${practiceQuery({ type: 'fix' })}`)} className="chip" title={`${fixCount} речень із розділів «Типові помилки»`}>
+          <button onClick={() => navigate(lp(`/grammar/practice?${practiceQuery({ type: 'fix' })}`))} className="chip" title={`${fixCount} речень із розділів «Типові помилки»`}>
             Знайди помилку
           </button>
         )}
         {mistakes > 0 && (
-          <button onClick={() => navigate('/grammar/practice?mistakes=1')} className="chip">
+          <button onClick={() => navigate(lp('/grammar/practice?mistakes=1'))} className="chip">
             Помилки · {mistakes}
           </button>
         )}
         <button onClick={onShorts} data-on={shortsOn} aria-pressed={shortsOn} className="chip" title="Короткі теми «що обрати»: say чи tell, lie чи lay, until чи by… Корисні на будь-якому рівні">
           Короткі теми
         </button>
-        <button onClick={() => navigate('/grammar/practice?type=words')} className="chip" title="Вправи на реченнях-прикладах ваших слів: поставити дієслово у форму, скласти речення">
-          На моїх словах
-        </button>
-        <button onClick={() => navigate('/grammar/writing')} className="chip" title="Напишіть кілька речень: перевірка знайде помилки, а з них вийдуть ваші картки">
-          Тренер письма
-        </button>
+        {/* Both have English-only rules for now (lib/lang.ts `features`). */}
+        {langConfig.features.verbDrills && (
+          <button onClick={() => navigate(lp('/grammar/practice?type=words'))} className="chip" title="Вправи на реченнях-прикладах ваших слів: поставити дієслово у форму, скласти речення">
+            На моїх словах
+          </button>
+        )}
+        {langConfig.features.writing && (
+          <button onClick={() => navigate(lp('/grammar/writing'))} className="chip" title="Напишіть кілька речень: перевірка знайде помилки, а з них вийдуть ваші картки">
+            Тренер письма
+          </button>
+        )}
       </div>
 
       {panel === 'route' && <LearningPath progress={progress} placement={placement} onChange={setPlacement} />}

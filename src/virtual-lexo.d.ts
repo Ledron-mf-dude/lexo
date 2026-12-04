@@ -1,19 +1,28 @@
-// Virtual modules of the content plugin (vite/lexoContent.ts). The data is typed where it is imported
-// (lib/grammar.ts, lib/exercises.ts): an ambient declaration cannot import the types by a relative path.
+// Virtual modules of the content plugin (vite/lexoContent.ts). The data is typed where it is used
+// (lib/langContent.ts, lib/grammar.ts, lib/exercises.ts, lib/reading.ts): an ambient declaration cannot import the
+// types by a relative path.
 
-declare module 'virtual:lexo/grammar' {
-  export const articles: unknown[]
-  export const contents: Record<string, () => Promise<{ body: string; terms: string[] }>>
-  export const loadSearch: () => Promise<[slug: string, text: string][]>
-}
-
-declare module 'virtual:lexo/exercises' {
-  export const ids: Record<string, string[]>
-  export const fixes: Record<string, number>
-  export const banks: Record<string, () => Promise<unknown[]>>
-}
-
-declare module 'virtual:lexo/reading' {
-  export const texts: unknown[]
-  export const contents: Record<string, () => Promise<unknown>>
+declare module 'virtual:lexo/packs' {
+  /** Languages with a content folder (`src/content/<lang>/`), sorted. */
+  export const contentLangs: string[]
+  /** The content pack of each of those languages (`virtual:lexo/<lang>/pack`). */
+  export const packs: Record<string, () => Promise<{
+    grammar: {
+      articles: unknown[]
+      contents: Record<string, () => Promise<{ body: string; terms: string[] }>>
+      loadSearch: () => Promise<[slug: string, text: string][]>
+    }
+    exercises: {
+      ids: Record<string, string[]>
+      fixes: Record<string, number>
+      banks: Record<string, () => Promise<unknown[]>>
+    }
+    reading: {
+      texts: unknown[]
+      contents: Record<string, () => Promise<unknown>>
+    }
+    placement: Record<string, string[]>
+    route: Record<string, string[]>
+    pairs: [string, string][]
+  }>>
 }

@@ -5,6 +5,7 @@ import type { Question } from '../lib/exercises'
 import { bySlug, loadArticle } from '../lib/grammar'
 import { ruleSectionIndex } from '../lib/ruleFinder'
 import ArticleMarkdown from './ArticleMarkdown'
+import { lp } from '../lib/lang'
 
 /**
  * «Правило» during a quiz: the article section that explains the question, over the quiz, so the deck is not lost.
@@ -65,7 +66,7 @@ export default function RuleSheet({ slug, q, onClose }: { slug: string; q: Quest
         )}
         <ArticleMarkdown body={sections[index].body} />
         <div className="flex gap-2 *:flex-1">
-          <Link to={`/grammar/${slug}`} className="btn-ghost text-center">
+          <Link to={lp(`/grammar/${slug}`)} className="btn-ghost text-center">
             Уся стаття
           </Link>
           <button onClick={onClose} className="btn-primary">

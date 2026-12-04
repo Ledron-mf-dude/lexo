@@ -14,12 +14,15 @@ export const queryClient = new QueryClient({
 })
 
 /** Query keys built from each collection. Words hide their deleted tags and log rows of deleted words. */
+// Progress is read for the words of the study language, so a change of words refreshes it too.
+// Device results (placement, reading, writing cards) are read through lib/deviceData.ts, not through queries.
 const KEYS: Record<Collection, string[]> = {
-  words: ['words', 'review_log'],
+  words: ['words', 'review_log', 'progress'],
   tags: ['tags', 'words'],
   progress: ['progress'],
   reviews: ['review_log'],
   answers: ['exercise_log'],
+  device: [],
 }
 
 // Changes of one action (a word and its schedule, an import) are refreshed together.

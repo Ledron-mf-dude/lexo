@@ -2,6 +2,7 @@ import { useMemo } from 'react'
 import { topicStats, type LogRow } from './exerciseLog'
 import { exerciseIds } from './exercises'
 import { bySlug } from './grammar'
+import { langContent } from './langContent'
 import { loadCards, MY_WRITING } from './writingCards'
 
 /**
@@ -63,50 +64,8 @@ export function reviewSummary(schedule: ReviewEntry[], now = Date.now()) {
 }
 
 // Topics learners often mix up. A session on a pair hides the topic name, so each question needs the rule recognised.
-const PAIRS: [string, string][] = [
-  ['present-perfect', 'past-tenses'],
-  ['present-simple-vs-continuous', 'stative-verbs'],
-  ['future-forms', 'future-simple-shall-will'],
-  ['gerund-or-infinitive', 'gerund-after-verbs'],
-  ['modals-obligation', 'modals-speculation'],
-  ['may-might', 'modals-speculation'],
-  ['conditionals', 'unreal-past'],
-  ['wish-if-only', 'unreal-past'],
-  ['countable-uncountable', 'quantifiers'],
-  ['articles', 'countable-uncountable'],
-  ['during-for-while-since', 'present-perfect'],
-  ['so-such', 'too-enough'],
-  ['comparatives-superlatives', 'as-as'],
-  ['prepositions-time', 'prepositions-place'],
-  ['passive-voice', 'passive-reporting-have-something-done'],
-  ['relative-clauses', 'participle-clauses'],
-  ['reported-speech', 'indirect-questions'],
-  ['can-could-be-able-to', 'past-modals'],
-  ['there-is-are', 'there-vs-it'],
-  ['pronouns', 'reflexive-pronouns'],
-  ['adjectives-adverbs', 'ed-ing-adjectives'],
-  ['used-to', 'past-tenses'],
-  ['present-simple', 'present-continuous'],
-  ['be-going-to', 'future-simple-shall-will'],
-  ['past-continuous', 'irregular-verbs'],
-  ['present-perfect', 'present-perfect-continuous'],
-  ['past-perfect', 'past-perfect-continuous'],
-  ['must-have-to', 'should-ought-had-better'],
-  ['modals-speculation', 'past-modals'],
-  ['zero-first-conditional', 'second-conditional'],
-  ['second-conditional', 'third-conditional'],
-  ['third-conditional', 'mixed-conditionals'],
-  ['some-any-no', 'much-many-a-lot-of'],
-  ['both-either-neither', 'all-whole-every'],
-  ['prepositions-place', 'at-in-on-place-details'],
-  ['gerund-after-verbs', 'infinitive-of-purpose'],
-  ['verb-object-infinitive', 'make-let-help'],
-  ['reported-speech', 'reported-questions-commands'],
-  ['adjectives-adverbs', 'adverbs-two-forms'],
-  ['do-make', 'delexical-verbs'],
-]
-
-export const CONTRAST_PAIRS = PAIRS.filter(([a, b]) => bySlug.has(a) && bySlug.has(b))
+// The pairs of the study language: src/content/<lang>/pairs.json.
+export const CONTRAST_PAIRS = langContent().pairs.filter(([a, b]) => bySlug.has(a) && bySlug.has(b))
 
 /** Short topic name for chips: the title up to its first colon, bracket or dash. */
 export const shortTitle = (slug: string) => (bySlug.get(slug)?.title ?? slug).split(/[:(—]/)[0].trim()

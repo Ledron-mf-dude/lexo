@@ -1,3 +1,4 @@
+import { langConfig } from './lang'
 import { levenshtein } from './text'
 
 /**
@@ -49,7 +50,7 @@ export interface Listening {
 export function startListening(onInterim?: (text: string) => void): Listening {
   if (!Ctor) throw new Error('Розпізнавання мовлення не підтримується в цьому браузері.')
   const rec = new Ctor()
-  rec.lang = 'en-US'
+  rec.lang = langConfig.recognition
   rec.interimResults = true
   rec.maxAlternatives = 5
   rec.continuous = false

@@ -87,11 +87,14 @@ export type LegacyTable = keyof LegacyData
 export const LEGACY_TABLES: LegacyTable[] = ['words', 'tags', 'word_tags', 'progress', 'review_log', 'exercise_log']
 
 /** The device's records by collection, tombstones included (`raw`). */
-export type DeviceRecords = { [C in Collection]: Records[C][] }
+export type DeviceRecords = { [C in LegacyCollection]: Records[C][] }
+
+/** What the old account had: everything but the per-device results, which never left the browser. */
+type LegacyCollection = Exclude<Collection, 'device'>
 
 export interface LegacyPlan {
   /** Records to merge into the store: only the ones the device lacks or has an older copy of. */
-  recs: { [C in Collection]: Records[C][] }
+  recs: { [C in LegacyCollection]: Records[C][] }
   /** Words and tags matched to ones already on the device (by term or name) instead of being added. */
   matched: { words: number; tags: number }
 }
@@ -150,7 +153,8 @@ export function planLegacyImport(data: LegacyData, device: DeviceRecords): Legac
   }
 
   // Words: a live device word with the same term (and another id) takes the old word's place.
-  const wordByTerm = new Map(device.words.filter((w) => !w.d).map((w) => [termKey(w.term), w.id]))
+  // The old account was English only: a German word spelled the same is not the same word.
+  const wordByTerm = new Map(device.words.filter((w) => !w.d && (w.lang ?? 'en') === 'en').map((w) => [termKey(w.term), w.id]))
   const deviceWordIds = new Set(device.words.map((w) => w.id))
   const wordId = new Map<string, string>()
   const words: WordRec[] = []

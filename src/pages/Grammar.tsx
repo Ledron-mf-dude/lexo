@@ -9,6 +9,7 @@ import { LEVELS, SHORTS, articles, categories, courseStep, levelCounts, loadText
 import { buildRoute, loadPlacement, topicProgress, topicStatus } from '../lib/learningPath'
 import { ARTICLE, count } from '../lib/plural'
 import { useTitle } from '../lib/useTitle'
+import { langKey, lp } from '../lib/lang'
 
 /** Per-topic exercise progress shown on each row: questions whose latest answer was right, out of all. */
 type Progress = Map<string, { mastered: number; total: number; attempted: number }>
@@ -17,7 +18,7 @@ const coarse = window.matchMedia('(pointer: coarse)').matches
 
 type View = 'category' | 'level'
 
-const OPEN_KEY = 'lexo.grammarOpen'
+const OPEN_KEY = langKey('lexo.grammarOpen')
 
 /** Groups of the article list the user has opened, remembered on this device (null: never chosen, use the default). */
 function loadOpen(): string[] | null {
@@ -287,7 +288,7 @@ function ArticleRow({ hit, progress, showCategory }: { hit: Hit; progress?: { ma
   const unseen = progress ? progress.total - progress.attempted : 0
   return (
     <li>
-      <Link to={`/grammar/${article.slug}`} className="block h-full px-4 py-3 transition-colors hover:bg-white/6">
+      <Link to={lp(`/grammar/${article.slug}`)} className="block h-full px-4 py-3 transition-colors hover:bg-white/6">
         <div className="flex items-start justify-between gap-3">
           <p className="font-medium">{article.title}</p>
           <span className="flex shrink-0 gap-1">

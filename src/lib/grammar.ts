@@ -1,12 +1,13 @@
-import courseOrder from '../content/en/route.json'
 import MiniSearch from 'minisearch'
-import { articles as indexArticles, contents, loadSearch } from 'virtual:lexo/grammar'
+import { langContent } from './langContent'
 import { LEVELS, type Article, type ArticleContent, type Level } from './content/articles'
 
 export { LEVELS, normalizeTerm, type Article, type ArticleContent, type Level } from './content/articles'
 
-// Articles are Markdown files in src/content/grammar. The content plugin (vite/lexoContent.ts) parses them at build
-// time: their metadata is always here, the body and terms load when the article is opened, full-text search on the first query.
+// Articles are Markdown files in src/content/<lang>/grammar. The content plugin (vite/lexoContent.ts) parses them at build
+// time: their metadata comes with the language's content (lib/langContent.ts), the body and terms load when the article
+// is opened, full-text search on the first query.
+const { articles: indexArticles, contents, loadSearch } = langContent().grammar
 export const articles = indexArticles as Article[]
 
 export const bySlug = new Map(articles.map((a) => [a.slug, a]))
@@ -31,8 +32,8 @@ export const levelIndex = (level: Level) => LEVELS.indexOf(level)
 /** The level a learner first meets the topic at; undefined for a short topic, which has no level. */
 export const startLevel = (a: Article): Level | undefined => [...a.levels].sort((x, y) => levelIndex(x) - levelIndex(y))[0]
 
-// The course order: src/content/route.json lists the topics of each level in the order they are best learned.
-const courseSteps = new Map<string, number>(Object.values(courseOrder as Record<string, string[]>).flat().map((slug, i) => [slug, i]))
+// The course order: src/content/<lang>/route.json lists the topics of each level in the order they are best learned.
+const courseSteps = new Map<string, number>(Object.values(langContent().route).flat().map((slug, i) => [slug, i]))
 /** Place of a topic in the course; a topic missing from route.json comes after the listed ones. */
 export const courseStep = (slug: string) => courseSteps.get(slug) ?? Number.MAX_SAFE_INTEGER
 

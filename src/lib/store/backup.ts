@@ -1,24 +1,28 @@
 import type { Collection, Rec, Records } from './local'
 
 /**
- * The backup file (Account → «Резервна копія»): every record of the local store, tombstones included, plus the
- * per-device results that still live in localStorage (placement test, reading, writing cards). Restoring merges
- * record by record, the newer `u` winning, so a backup never undoes a later change and can be restored twice.
+ * The backup file (Account → «Резервна копія»): every record of the local store, tombstones included. Restoring
+ * merges record by record, the newer `u` winning, so a backup never undoes a later change and can be restored twice.
  * Pure: no browser APIs, so it can be checked in Node.
  *
  * Format, version 1:
  * { "format": "lexo-backup", "version": 1, "schema": <store schema>, "exported": "<ISO time>",
- *   "collections": { "words": [...], "tags": [...], "progress": [...], "reviews": [...], "answers": [...] },
+ *   "collections": { "words": [...], "tags": [...], "progress": [...], "reviews": [...], "answers": [...], "device": [...] },
  *   "device": { "lexo.placement": "<raw localStorage value>", ... } }
+ *
+ * The per-language results (placement test, reading, writing cards) were localStorage values before languages came
+ * (stage 4) and are now the `device` collection. A file still carries the English ones in the old `device` map, so
+ * an app from before stage 4 restores them; a file without the `device` collection (made before stage 4) is read
+ * from that map. Both are additions an older app ignores, so the version stays 1.
  */
 
 export const BACKUP_FORMAT = 'lexo-backup'
 /** Bumped when the file layout changes; an app refuses files of a newer version. */
 export const BACKUP_VERSION = 1
 
-const COLLECTIONS: Collection[] = ['words', 'tags', 'progress', 'reviews', 'answers']
+const COLLECTIONS: Collection[] = ['words', 'tags', 'progress', 'reviews', 'answers', 'device']
 
-/** localStorage keys carried in a backup; restored only where the device has none. */
+/** localStorage keys of the English results before stage 4, as the `device` map of a file has them. */
 export const DEVICE_KEYS = ['lexo.placement', 'lexo.reading', 'lexo.writing.cards'] as const
 
 export interface BackupFile {
@@ -49,6 +53,7 @@ const VALID: { [C in Collection]: (r: Record<string, unknown>) => boolean } = {
   progress: (r) => num(r.ease_factor) && num(r.interval_days) && num(r.repetitions) && str(r.due_at) && num(r.recall_ease_factor),
   reviews: (r) => str(r.wordId) && str(r.mode) && bool(r.correct) && num(r.at),
   answers: (r) => str(r.lang) && str(r.slug) && str(r.questionId) && bool(r.correct) && num(r.at),
+  device: (r) => str(r.lang) && str(r.key) && 'value' in r,
 }
 
 /** Log tombstones keep `at` (it decides their pack), so they need it too. */

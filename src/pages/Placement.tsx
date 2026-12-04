@@ -7,6 +7,7 @@ import { bySlug, type Level } from '../lib/grammar'
 import { BLOCK_SIZE, drawBlock, PASS_MARK, passedLevel, PLACEMENT_LEVELS, placementSlugs, savePlacement, studyLevelAfter, type Placement as Result } from '../lib/learningPath'
 import { useTitle } from '../lib/useTitle'
 import { Feedback, QuestionView, type Outcome } from './ExerciseQuiz'
+import { lp } from '../lib/lang'
 
 
 /**
@@ -98,7 +99,7 @@ export default function Placement() {
             <ul className="glass divide-y divide-white/6 overflow-hidden rounded-2xl text-sm">
               {result.weak.map((slug) => (
                 <li key={slug}>
-                  <Link to={`/grammar/${slug}`} className="block px-4 py-2.5 hover:bg-white/5">
+                  <Link to={lp(`/grammar/${slug}`)} className="block px-4 py-2.5 hover:bg-white/5">
                     {bySlug.get(slug)?.title}
                   </Link>
                 </li>
@@ -107,7 +108,7 @@ export default function Placement() {
           </div>
         )}
         <div className="flex flex-wrap gap-2">
-          <button onClick={() => navigate('/grammar')} className="btn-primary">
+          <button onClick={() => navigate(lp('/grammar'))} className="btn-primary">
             До маршруту
           </button>
           <button
@@ -132,7 +133,7 @@ export default function Placement() {
   if (!started) {
     return (
       <section className="page-narrow space-y-5">
-        <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
+        <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
           ← До граматики
         </Link>
         <div className="glass space-y-4 rounded-[2rem] p-6 sm:p-8">

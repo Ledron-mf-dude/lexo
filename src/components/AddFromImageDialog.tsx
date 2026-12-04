@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type DragEvent } from 'react'
+import { langConfig } from '../lib/lang'
 import { createOcr, type Ocr, type OcrLanguages, type OcrProgress } from '../lib/ocr'
 import { count, WORD, WORD_GEN } from '../lib/plural'
 import { useImportWords, type WordInput, type WordWithTags } from '../lib/queries'
@@ -20,7 +21,7 @@ const DRAFT_PARALLEL = 3
  * Always English and Ukrainian together: with the English model alone the Cyrillic text of a list is read as Latin
  * gibberish, which is hard to tell from words. The Ukrainian model also reads Russian letters well enough to skip them.
  */
-const LANGUAGES: OcrLanguages = 'eng+ukr'
+const LANGUAGES: OcrLanguages = `${langConfig.ocr}+ukr`
 
 /** «call sb back» is asked as «call someone back»: MyMemory does not know the dictionary's placeholders. */
 const forTranslation = (term: string) =>

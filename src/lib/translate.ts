@@ -3,6 +3,8 @@
  * Only the chosen word or phrase is sent, never the pasted text around it. The result is a suggestion the user checks.
  */
 
+import { langConfig } from './lang'
+
 const cache = new Map<string, Promise<string[]>>()
 
 const tidy = (s: string, source: string) => {
@@ -16,7 +18,7 @@ const tidy = (s: string, source: string) => {
 }
 
 async function fetchDrafts(text: string): Promise<string[]> {
-  const res = await fetch(`https://api.mymemory.translated.net/get?langpair=en|uk&q=${encodeURIComponent(text)}`)
+  const res = await fetch(`https://api.mymemory.translated.net/get?langpair=${langConfig.translate}|uk&q=${encodeURIComponent(text)}`)
   if (!res.ok) throw new Error(`MyMemory: ${res.status}`)
   const json = (await res.json()) as {
     responseData?: { translatedText?: string }

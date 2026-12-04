@@ -7,7 +7,8 @@
  * - `words-<lang>-<0..15>`: words of a language, bucket by a hash of the word id;
  * - `progress-<0..7>`: SM-2 schedules, bucket by a hash of the word id (a schedule's id is its word's id);
  * - `reviews-<yyyy>-<mm>-<0..7>` and `answers-<lang>-<yyyy>-<mm>-<0..7>`: log rows by the UTC time of the answer,
- *   a month split into eight parts of 4 days (1–4, 5–8, …, 29–31).
+ *   a month split into eight parts of 4 days (1–4, 5–8, …, 29–31);
+ * - `device-<lang>`: per-language results kept on the device (placement test, reading, writing cards).
  *
  * A record never moves: the bucket depends only on fields that do not change (id, lang, answer time), so editing a
  * word rewrites one document and a practice session writes only the current part of the month. Log packs are
@@ -26,9 +27,9 @@ export interface SyncRec {
   at?: number
 }
 
-export type SyncCollection = 'words' | 'tags' | 'progress' | 'reviews' | 'answers'
+export type SyncCollection = 'words' | 'tags' | 'progress' | 'reviews' | 'answers' | 'device'
 
-export const SYNC_COLLECTIONS: SyncCollection[] = ['words', 'tags', 'progress', 'reviews', 'answers']
+export const SYNC_COLLECTIONS: SyncCollection[] = ['words', 'tags', 'progress', 'reviews', 'answers', 'device']
 
 export const WORD_BUCKETS = 16
 export const PROGRESS_BUCKETS = 8
@@ -81,6 +82,8 @@ export function cloudPackOf(collection: SyncCollection, rec: SyncRec): string {
       return `reviews-${period(Number(rec.at) || 0)}`
     case 'answers':
       return `answers-${lang(rec.lang)}-${period(Number(rec.at) || 0)}`
+    case 'device':
+      return `device-${lang(rec.lang)}`
   }
 }
 

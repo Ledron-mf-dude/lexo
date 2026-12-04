@@ -1,7 +1,10 @@
 import { topicStats, type LogRow } from './exerciseLog'
 import { exerciseIds, shuffle, itemsOf, type Item } from './exercises'
 import { articles, courseStep, LEVELS, startLevel, type Article, type Level } from './grammar'
-import placementIds from '../content/en/placement.json'
+import { clearDevice, readDevice, writeDevice } from './deviceData'
+import { langContent } from './langContent'
+
+const placementIds = langContent().placement as Partial<Record<Level, string[]>>
 
 /**
  * Placement test and learning path. The test walks up the levels in blocks of a few questions.
@@ -36,31 +39,18 @@ export function passedLevel(scores: Partial<Record<Level, number>>): Level | nul
   return passed
 }
 
-const KEY = 'lexo.placement'
-
+// The result belongs to the study language and syncs with the other device data (lib/deviceData.ts).
 export function loadPlacement(): Placement | null {
-  try {
-    return JSON.parse(localStorage.getItem(KEY) ?? 'null') as Placement | null
-  } catch {
-    return null
-  }
+  return readDevice<Placement>('placement') ?? null
 }
 
 export function savePlacement(p: Placement) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify(p))
-  } catch {
-    // private mode: the result is shown but not remembered
-  }
+  writeDevice('placement', p)
 }
 
 /** Clears the saved placement result, so the route offers the test again instead of picking up where it left off. */
 export function resetPlacement() {
-  try {
-    localStorage.removeItem(KEY)
-  } catch {
-    // private mode: nothing was remembered anyway
-  }
+  clearDevice('placement')
 }
 
 /** The level to study after the test: the first one not passed (C2 once everything is passed). */
@@ -74,7 +64,7 @@ export function studyLevelAfter(passed: Level | null): Level {
 export const placementSlugs: string[] = [
   ...new Set(
     PLACEMENT_LEVELS.flatMap((level) => {
-      const ids = (placementIds as Partial<Record<Level, string[]>>)[level] ?? []
+      const ids = placementIds[level] ?? []
       return ids.length > 0 ? ids.map((id) => id.replace(/-\d+$/, '')) : articles.filter((a) => startLevel(a) === level).map((a) => a.slug)
     }),
   ),
@@ -91,13 +81,13 @@ export function drawBlock(level: Level): Item[] {
 }
 
 /**
- * The questions the test may ask at a level: a hand-picked list (src/content/placement.json) of gap questions
+ * The questions the test may ask at a level: a hand-picked list (src/content/<lang>/placement.json) of gap questions
  * of that level with one clear answer. A topic's bank also holds harder and theory questions, and the test
  * offers no «my answer is right too», so it does not draw from whole banks.
  */
 function placementPool(level: Level): Item[] {
   const items: Item[] = []
-  for (const id of (placementIds as Partial<Record<Level, string[]>>)[level] ?? []) {
+  for (const id of placementIds[level] ?? []) {
     const slug = id.replace(/-\d+$/, '')
     const item = itemsOf(slug).find((i) => i.q.id === id)
     if (item) items.push(item)

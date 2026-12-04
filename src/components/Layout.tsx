@@ -3,15 +3,16 @@ import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-do
 import ErrorBoundary from './ErrorBoundary'
 import GuestDataHint from './GuestDataHint'
 import OfflineBanner from './OfflineBanner'
+import { lp } from '../lib/lang'
 
 /** Pages that show the guest's «keep your data» hint: the start pages, not quizzes or articles. */
-const HINT_PAGES = new Set(['/practice', '/words', '/grammar'])
+const HINT_PAGES = new Set(['/practice', '/words', lp('/grammar')])
 
 const navItems = [
   { to: '/practice', label: 'Практика', icon: '◐' },
   { to: '/words', label: 'Слова', icon: '☰' },
-  { to: '/grammar', label: 'Граматика', icon: '§' },
-  { to: '/reading', label: 'Читання', icon: '¶' },
+  { to: lp('/grammar'), label: 'Граматика', icon: '§' },
+  { to: lp('/reading'), label: 'Читання', icon: '¶' },
   { to: '/stats', label: 'Статистика', icon: '▤' },
 ]
 

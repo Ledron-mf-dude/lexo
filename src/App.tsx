@@ -2,6 +2,7 @@ import { QueryClientProvider } from '@tanstack/react-query'
 import { Suspense } from 'react'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import ErrorBoundary from './components/ErrorBoundary'
+import { LangRoute, OldContentLink } from './components/LangRoute'
 import Layout from './components/Layout'
 import { AuthProvider } from './lib/auth'
 import { lazyPage } from './lib/lazyPage'
@@ -39,18 +40,25 @@ export default function App() {
               <Route index element={<Navigate to="/practice" replace />} />
               <Route path="practice" element={<Practice />} />
               <Route path="words" element={<Words />} />
-              <Route path="grammar" element={<Suspense fallback={loading}><Grammar /></Suspense>} />
-              <Route path="grammar/practice" element={<Suspense fallback={loading}><MixedQuiz /></Suspense>} />
-              <Route path="grammar/placement" element={<Suspense fallback={loading}><Placement /></Suspense>} />
-              <Route path="grammar/writing" element={<Suspense fallback={loading}><Writing /></Suspense>} />
-              <Route path="grammar/:slug" element={<Suspense fallback={loading}><GrammarArticle /></Suspense>} />
-              <Route path="grammar/:slug/exercises" element={<Suspense fallback={loading}><ExerciseQuiz /></Suspense>} />
-              <Route path="reading" element={<Suspense fallback={loading}><Reading /></Suspense>} />
-              <Route path="reading/:slug" element={<Suspense fallback={loading}><ReadingText /></Suspense>} />
               <Route path="account" element={<Account />} />
               <Route path="account/import" element={<Suspense fallback={loading}><LegacyImport /></Suspense>} />
               <Route path="tags" element={<Tags />} />
               <Route path="stats" element={<Suspense fallback={loading}><Stats /></Suspense>} />
+              {/* Content pages carry their language: /en/grammar/<slug>, /de/reading/<slug>. Vocabulary pages above use
+                  the study language of lib/lang.ts. Static routes stay before the parametric ones. */}
+              <Route path=":lang" element={<LangRoute />}>
+                <Route path="grammar" element={<Suspense fallback={loading}><Grammar /></Suspense>} />
+                <Route path="grammar/practice" element={<Suspense fallback={loading}><MixedQuiz /></Suspense>} />
+                <Route path="grammar/placement" element={<Suspense fallback={loading}><Placement /></Suspense>} />
+                <Route path="grammar/writing" element={<Suspense fallback={loading}><Writing /></Suspense>} />
+                <Route path="grammar/:slug" element={<Suspense fallback={loading}><GrammarArticle /></Suspense>} />
+                <Route path="grammar/:slug/exercises" element={<Suspense fallback={loading}><ExerciseQuiz /></Suspense>} />
+                <Route path="reading" element={<Suspense fallback={loading}><Reading /></Suspense>} />
+                <Route path="reading/:slug" element={<Suspense fallback={loading}><ReadingText /></Suspense>} />
+              </Route>
+              {/* Addresses from before languages (bookmarks, the installed app): the same page under the language. */}
+              <Route path="grammar/*" element={<OldContentLink />} />
+              <Route path="reading/*" element={<OldContentLink />} />
               <Route path="*" element={<Navigate to="/practice" replace />} />
             </Route>
           </Routes>

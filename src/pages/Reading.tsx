@@ -5,6 +5,7 @@ import { createPref } from '../lib/prefs'
 import { READING_LEVELS, studyReadingLevel, texts, useReadResults, type ReadingLevel, type TextMeta } from '../lib/reading'
 import { count, TEXT_GEN, WORD } from '../lib/plural'
 import { useTitle } from '../lib/useTitle'
+import { lp } from '../lib/lang'
 
 const LEVEL_NAMES: Record<ReadingLevel, string> = {
   A1: 'Початковий',
@@ -16,7 +17,7 @@ const LEVEL_NAMES: Record<ReadingLevel, string> = {
 }
 
 /** The level filter of the list, per device. */
-const readingLevelPref = createPref('readingLevel', ['all', ...READING_LEVELS] as const, 'all')
+const readingLevelPref = createPref('readingLevel', ['all', ...READING_LEVELS] as const, 'all', { perLang: true })
 
 export default function Reading() {
   useTitle('Читання')
@@ -42,7 +43,7 @@ export default function Reading() {
       </header>
 
       {next && (
-        <Link to={`/reading/${next.slug}`} className="glass block space-y-1.5 rounded-3xl p-5 transition-colors hover:border-accent/40">
+        <Link to={lp(`/reading/${next.slug}`)} className="glass block space-y-1.5 rounded-3xl p-5 transition-colors hover:border-accent/40">
           <p className="text-xs tracking-widest text-white/55 uppercase">{Object.keys(results).length === 0 ? 'Почніть із цього тексту' : 'Наступний текст'}</p>
           <p className="flex items-center gap-2 text-lg">
             <LevelBadge level={next.level} />
@@ -95,7 +96,7 @@ export default function Reading() {
 
 function TextCard({ text, result }: { text: TextMeta; result?: { score: number; total: number } }) {
   return (
-    <Link to={`/reading/${text.slug}`} className="glass flex h-full flex-col gap-1 rounded-2xl p-4 transition-colors hover:border-accent/40">
+    <Link to={lp(`/reading/${text.slug}`)} className="glass flex h-full flex-col gap-1 rounded-2xl p-4 transition-colors hover:border-accent/40">
       <span className="flex items-start justify-between gap-2">
         <span className="font-medium">{text.title}</span>
         {result ? (

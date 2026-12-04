@@ -1,11 +1,13 @@
 import { useSyncExternalStore } from 'react'
+import { langKey } from './lang'
 
 /**
  * A small per-device preference kept in localStorage under `lexo.<name>`, readable from React with `use()`.
  * Private mode or blocked storage falls back to the default; the value then lasts until the tab is closed.
+ * `perLang`: the value belongs to the study language (a filter of its content), see `langKey` in lib/lang.ts.
  */
-export function createPref<T extends string>(name: string, allowed: readonly T[], fallback: T) {
-  const key = `lexo.${name}`
+export function createPref<T extends string>(name: string, allowed: readonly T[], fallback: T, { perLang = false } = {}) {
+  const key = perLang ? langKey(`lexo.${name}`) : `lexo.${name}`
   const listeners = new Set<() => void>()
   let value: T = (() => {
     try {

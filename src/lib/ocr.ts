@@ -5,7 +5,8 @@
  */
 import type { Cell, OcrLine } from './wordList'
 
-export type OcrLanguages = 'eng' | 'eng+ukr'
+/** Tesseract models joined by `+`: the study language's (lib/lang.ts `ocr`) and `ukr`. */
+export type OcrLanguages = string
 
 export interface OcrProgress {
   /** «load»: the library and the language models; «read»: the recognition itself. */

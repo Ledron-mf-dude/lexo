@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { buildRoute, PLACEMENT_LEVELS, resetPlacement, savePlacement, type Placement, type TopicProgress, type TopicStatus } from '../lib/learningPath'
+import { lp } from '../lib/lang'
 
 const DOT: Record<TopicStatus, string> = {
   new: 'border border-white/30',
@@ -37,7 +38,7 @@ export default function LearningPath({ progress, placement, onChange }: { progre
         <div>
           <p className="font-medium">Ваш маршрут</p>
           <p className="text-sm text-white/60">
-            Найточніше маршрут складе <Link to="/grammar/placement" className="text-accent hover:underline">тест рівня</Link>. Якщо рівень ви знаєте, оберіть його самі: маршрут
+            Найточніше маршрут складе <Link to={lp('/grammar/placement')} className="text-accent hover:underline">тест рівня</Link>. Якщо рівень ви знаєте, оберіть його самі: маршрут
             почнеться з тем цього рівня.
           </p>
         </div>
@@ -61,7 +62,7 @@ export default function LearningPath({ progress, placement, onChange }: { progre
           Ваш маршрут <span className="text-white/60">· {route.level}</span>
         </p>
         <div className="flex items-center gap-2 text-xs text-white/55">
-          <Link to="/grammar/placement" className="hover:text-white">
+          <Link to={lp('/grammar/placement')} className="hover:text-white">
             {Object.keys(placement.scores).length > 0 ? `тест: ${placement.passed ?? 'A1'} · пройти ще раз` : 'рівень обрано вручну · пройти тест'}
           </Link>
           <span aria-hidden="true">·</span>
@@ -87,10 +88,10 @@ export default function LearningPath({ progress, placement, onChange }: { progre
             <p className="truncate">{first.article.title}</p>
           </div>
           <div className="flex w-full gap-2 *:flex-1 sm:w-auto sm:*:flex-none">
-            <Link to={`/grammar/${first.article.slug}`} className="btn-ghost text-center">
+            <Link to={lp(`/grammar/${first.article.slug}`)} className="btn-ghost text-center">
               Читати
             </Link>
-            <Link to={`/grammar/${first.article.slug}/exercises`} className="btn-primary text-center">
+            <Link to={lp(`/grammar/${first.article.slug}/exercises`)} className="btn-primary text-center">
               Вправи
             </Link>
           </div>
@@ -103,7 +104,7 @@ export default function LearningPath({ progress, placement, onChange }: { progre
         <ul className="divide-y divide-white/6 text-sm">
           {shown.map(({ article, status, weak }) => (
             <li key={article.slug}>
-              <Link to={`/grammar/${article.slug}`} className="flex items-center gap-2.5 py-2 hover:text-accent">
+              <Link to={lp(`/grammar/${article.slug}`)} className="flex items-center gap-2.5 py-2 hover:text-accent">
                 <span className={`size-2 shrink-0 rounded-full ${DOT[status]}`} aria-label={status === 'progress' ? 'в процесі' : 'не почато'} />
                 <span className="min-w-0 flex-1 truncate">{article.title}</span>
                 {weak && <span className="shrink-0 text-xs text-bad/80">помилка в тесті</span>}
@@ -121,7 +122,7 @@ export default function LearningPath({ progress, placement, onChange }: { progre
         <ul className="divide-y divide-white/6 text-sm text-white/50">
           {route.done.map((a) => (
             <li key={a.slug}>
-              <Link to={`/grammar/${a.slug}`} className="flex items-center gap-2.5 py-2 hover:text-white">
+              <Link to={lp(`/grammar/${a.slug}`)} className="flex items-center gap-2.5 py-2 hover:text-white">
                 <span className={`size-2 shrink-0 rounded-full ${DOT.done}`} aria-label="засвоєно" />
                 <span className="min-w-0 flex-1 truncate">{a.title}</span>
               </Link>

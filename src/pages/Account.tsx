@@ -5,6 +5,7 @@ import { useTags, useWords } from '../lib/queries'
 import { canSpeak, setAutoSpeak, speak, useAutoSpeak } from '../lib/speech'
 import { useTitle } from '../lib/useTitle'
 import { setAccent, useAccent } from '../lib/accent'
+import { availableLangs, langConfig, LANGS, studyLang, switchLang } from '../lib/lang'
 import { setTheme, themePref } from '../lib/theme'
 
 export default function Account() {
@@ -22,6 +23,23 @@ export default function Account() {
       <CloudAccount />
 
       <DataSafety words={words.data} tags={tags.data} />
+
+      {/* Only languages with content are offered; while English is the only one, there is nothing to choose. */}
+      {availableLangs.length > 1 && (
+        <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
+          <span>
+            <span className="block text-lg font-light">Мова навчання</span>
+            <span className="block text-xs text-white/55">У кожної мови свій словник, вправи й результати; теги спільні. Сторінка перезавантажиться.</span>
+          </span>
+          <div className="segmented">
+            {availableLangs.map((l) => (
+              <button key={l} onClick={() => l !== studyLang && switchLang(l, '/account')} data-on={l === studyLang}>
+                {LANGS[l].name}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
         <span>
@@ -51,23 +69,27 @@ export default function Account() {
             </span>
             <input type="checkbox" checked={autoSpeak} onChange={(e) => setAutoSpeak(e.target.checked)} className="size-5 shrink-0 accent-accent" />
           </label>
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <span className="text-sm text-white/70">
-              Вимова
-              <span className="block text-xs text-white/55">Голос, транскрипція й запис для нових слів, правопис у «Тренері письма». Уже збережені записи не змінюються.</span>
-            </span>
-            <div className="segmented">
-              <button onClick={() => setAccent('GB')} data-on={accent === 'GB'}>
-                Британська
+          {langConfig.features.accent && (
+            <>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <span className="text-sm text-white/70">
+                  Вимова
+                  <span className="block text-xs text-white/55">Голос, транскрипція й запис для нових слів, правопис у «Тренері письма». Уже збережені записи не змінюються.</span>
+                </span>
+                <div className="segmented">
+                  <button onClick={() => setAccent('GB')} data-on={accent === 'GB'}>
+                    Британська
+                  </button>
+                  <button onClick={() => setAccent('US')} data-on={accent === 'US'}>
+                    Американська
+                  </button>
+                </div>
+              </div>
+              <button onClick={() => speak(accent === 'US' ? 'Hello! This is how words will sound. Color, center, schedule.' : 'Hello! This is how words will sound. Colour, centre, schedule.')} className="btn-ghost text-sm">
+                Перевірити звук
               </button>
-              <button onClick={() => setAccent('US')} data-on={accent === 'US'}>
-                Американська
-              </button>
-            </div>
-          </div>
-          <button onClick={() => speak(accent === 'US' ? 'Hello! This is how words will sound. Color, center, schedule.' : 'Hello! This is how words will sound. Colour, centre, schedule.')} className="btn-ghost text-sm">
-            Перевірити звук
-          </button>
+            </>
+          )}
         </div>
       )}
 

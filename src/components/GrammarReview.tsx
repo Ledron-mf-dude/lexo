@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { pairTitle, type useGrammarReview } from '../lib/grammarReview'
+import { lp } from '../lib/lang'
 
 const SHOWN_PAIRS = 3
 
@@ -20,7 +21,7 @@ export function ContrastPairs({ pairs }: { pairs: Pairs }) {
         {shown.map(({ pair, both }) => (
           <button
             key={pair.join()}
-            onClick={() => navigate(`/grammar/practice?pair=${pair.join(',')}`)}
+            onClick={() => navigate(lp(`/grammar/practice?pair=${pair.join(',')}`))}
             className={`chip ${both ? 'border-bad/40! text-white' : ''}`}
             title={both ? 'В обох темах є ваші помилки' : undefined}
           >

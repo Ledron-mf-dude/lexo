@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import type { Plugin } from 'vite'
 import { parseArticles, type ArticleContent } from '../src/lib/content/articles.ts'
@@ -6,26 +6,28 @@ import { mistakeQuestions, validQuestions, type Question } from '../src/lib/cont
 import { parseTexts, type TextContent } from '../src/lib/content/reading.ts'
 
 /**
- * Grammar articles and exercise banks as virtual modules, prepared at build time.
+ * Content of each study language as virtual modules, prepared at build time. A language is a folder
+ * `src/content/<lang>/` (two lowercase letters) with `grammar/`, `exercises/`, `reading/`, `placement.json`,
+ * `route.json` and `pairs.json`; any of them may be missing while a language is being written.
  *
- *  - `virtual:lexo/grammar`   article metadata (always loaded) and a loader per article (body and terms) and for full-text search;
- *  - `virtual:lexo/exercises` question ids per topic (enough for progress everywhere) and a loader per topic bank;
- *  - `virtual:lexo/reading`   reading-text metadata and a loader per text;
- *  - `virtual:lexo/article/<slug>`, `virtual:lexo/bank/<slug>`, `virtual:lexo/text/<slug>`, `virtual:lexo/search`: the lazily loaded parts.
+ *  - `virtual:lexo/packs`        the languages that have content and a loader per language (tiny, in the main bundle);
+ *  - `virtual:lexo/<lang>/pack`  one language: article metadata, question ids per topic, reading-text metadata, the
+ *                                placement list, the course order and the contrast pairs, with a loader per article,
+ *                                bank and text and for full-text search (lib/langContent.ts loads it once per page);
+ *  - `virtual:lexo/<lang>/article/<slug>`, `…/bank/<slug>`, `…/text/<slug>`, `…/search`: the lazily loaded parts.
  *
- * So the Grammar page loads a small index instead of every article and question, and a topic loads only its own text.
+ * So a page loads the small index of its own language only, and a topic loads only its own text.
  */
 
 const PREFIX = 'virtual:lexo/'
 const RESOLVED = '\0' + PREFIX
+const LANG_DIR = /^[a-z]{2}$/
 
 interface Content {
-  grammar: string
-  exercises: string
+  pack: string
   articles: Map<string, ArticleContent>
   banks: Map<string, Question[]>
   search: string
-  reading: string
   texts: Map<string, TextContent>
 }
 
@@ -41,22 +43,32 @@ function appearsIn(text: string, term: string, forms: string[]): boolean {
 }
 
 export function lexoContent(root = process.cwd()): Plugin {
-  const grammarDir = resolve(root, 'src/content/en/grammar')
-  const exercisesDir = resolve(root, 'src/content/en/exercises')
-  const readingDir = resolve(root, 'src/content/en/reading')
-  let cache: Content | null = null
+  const contentDir = resolve(root, 'src/content')
+  const cache = new Map<string, Content>()
 
-  function build(warn: (msg: string) => void): Content {
-    const files = readdirSync(grammarDir)
-      .filter((f) => f.endsWith('.md'))
-      .map((f): [string, string] => [f.replace(/\.md$/, ''), readFileSync(join(grammarDir, f), 'utf8')])
-    const { articles, contents, texts: searchTexts } = parseArticles(files)
+  const languages = () => readdirSync(contentDir).filter((d) => LANG_DIR.test(d) && statSync(join(contentDir, d)).isDirectory()).sort()
+
+  function files(dir: string, ext: string): [string, string][] {
+    if (!existsSync(dir)) return []
+    return readdirSync(dir)
+      .filter((f) => f.endsWith(ext))
+      .map((f): [string, string] => [f.slice(0, -ext.length), readFileSync(join(dir, f), 'utf8')])
+  }
+
+  function json(file: string, fallback: unknown): unknown {
+    return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : fallback
+  }
+
+  function build(lang: string, warn: (msg: string) => void): Content {
+    const dir = join(contentDir, lang)
+    // English keeps its warnings as they were; other languages name themselves.
+    const say = lang === 'en' ? warn : (msg: string) => warn(`[${lang}] ${msg}`)
+    const { articles, contents, texts: searchTexts } = parseArticles(files(join(dir, 'grammar'), '.md'))
 
     const banks = new Map<string, Question[]>()
-    for (const f of readdirSync(exercisesDir).filter((f) => f.endsWith('.json'))) {
-      const slug = f.replace(/\.json$/, '')
-      const data = JSON.parse(readFileSync(join(exercisesDir, f), 'utf8')) as { questions?: unknown[] }
-      const valid = validQuestions(data, (q) => warn(`Invalid exercise skipped in ${slug}: ${JSON.stringify(q).slice(0, 200)}`))
+    for (const [slug, text] of files(join(dir, 'exercises'), '.json')) {
+      const data = JSON.parse(text) as { questions?: unknown[] }
+      const valid = validQuestions(data, (q) => say(`Invalid exercise skipped in ${slug}: ${JSON.stringify(q).slice(0, 200)}`))
       if (valid.length > 0) banks.set(slug, valid)
     }
     // «Знайди помилку» comes from the «Типові помилки» lines of each article.
@@ -65,38 +77,40 @@ export function lexoContent(root = process.cwd()): Plugin {
       if (fixes.length > 0) banks.set(slug, [...(banks.get(slug) ?? []), ...fixes])
     }
 
-    const readingFiles = readdirSync(readingDir)
-      .filter((f) => f.endsWith('.md'))
-      .map((f): [string, string] => [f.replace(/\.md$/, ''), readFileSync(join(readingDir, f), 'utf8')])
-    const { metas, contents: texts } = parseTexts(readingFiles, warn)
+    const { metas, contents: texts } = parseTexts(files(join(dir, 'reading'), '.md'), say)
     const slugs = new Set(articles.map((a) => a.slug))
     for (const [slug, t] of texts) {
       const full = t.paragraphs.join(' ')
-      for (const g of t.grammar) if (!slugs.has(g.slug)) warn(`reading/${slug}: no grammar article «${g.slug}»`)
-      for (const g of t.glossary) if (!appearsIn(full, g.term, g.forms)) warn(`reading/${slug}: glossary term not in the text: ${g.term}`)
+      for (const g of t.grammar) if (!slugs.has(g.slug)) say(`reading/${slug}: no grammar article «${g.slug}»`)
+      for (const g of t.glossary) if (!appearsIn(full, g.term, g.forms)) say(`reading/${slug}: glossary term not in the text: ${g.term}`)
     }
 
-    const loader = (kind: string, slug: string) => `${JSON.stringify(slug)}: () => import(${JSON.stringify(`${PREFIX}${kind}/${slug}`)}).then((m) => m.default)`
+    const loader = (kind: string, slug: string) => `${JSON.stringify(slug)}: () => import(${JSON.stringify(`${PREFIX}${lang}/${kind}/${slug}`)}).then((m) => m.default)`
     const ids = Object.fromEntries([...banks].map(([slug, qs]) => [slug, qs.map((q) => q.id)]))
     const types = Object.fromEntries([...banks].map(([slug, qs]) => [slug, qs.filter((q) => q.type === 'fix').length]))
     return {
-      grammar: [
-        `export const articles = ${JSON.stringify(articles)}`,
-        `export const contents = {${[...contents.keys()].map((s) => loader('article', s)).join(',\n')}}`,
-        `export const loadSearch = () => import(${JSON.stringify(`${PREFIX}search`)}).then((m) => m.default)`,
-      ].join('\n'),
-      exercises: [
-        `export const ids = ${JSON.stringify(ids)}`,
-        `export const fixes = ${JSON.stringify(types)}`,
-        `export const banks = {${[...banks.keys()].map((s) => loader('bank', s)).join(',\n')}}`,
+      pack: [
+        `export const grammar = {`,
+        `articles: ${JSON.stringify(articles)},`,
+        `contents: {${[...contents.keys()].map((s) => loader('article', s)).join(',\n')}},`,
+        `loadSearch: () => import(${JSON.stringify(`${PREFIX}${lang}/search`)}).then((m) => m.default),`,
+        `}`,
+        `export const exercises = {`,
+        `ids: ${JSON.stringify(ids)},`,
+        `fixes: ${JSON.stringify(types)},`,
+        `banks: {${[...banks.keys()].map((s) => loader('bank', s)).join(',\n')}},`,
+        `}`,
+        `export const reading = {`,
+        `texts: ${JSON.stringify(metas)},`,
+        `contents: {${metas.map((m) => loader('text', m.slug)).join(',\n')}},`,
+        `}`,
+        `export const placement = ${JSON.stringify(json(join(dir, 'placement.json'), {}))}`,
+        `export const route = ${JSON.stringify(json(join(dir, 'route.json'), {}))}`,
+        `export const pairs = ${JSON.stringify(json(join(dir, 'pairs.json'), []))}`,
       ].join('\n'),
       articles: contents,
       banks,
       search: `export default ${JSON.stringify([...searchTexts])}`,
-      reading: [
-        `export const texts = ${JSON.stringify(metas)}`,
-        `export const contents = {${metas.map((m) => loader('text', m.slug)).join(',\n')}}`,
-      ].join('\n'),
       texts,
     }
   }
@@ -108,21 +122,32 @@ export function lexoContent(root = process.cwd()): Plugin {
     },
     load(id) {
       if (!id.startsWith(RESOLVED)) return
-      cache ??= build((msg) => this.warn(msg))
       const path = id.slice(RESOLVED.length)
-      if (path === 'grammar') return cache.grammar
-      if (path === 'exercises') return cache.exercises
-      if (path === 'search') return cache.search
-      if (path === 'reading') return cache.reading
-      if (path.startsWith('text/')) return `export default ${JSON.stringify(cache.texts.get(path.slice(5)) ?? { paragraphs: [], glossary: [], grammar: [], questions: [] })}`
-      if (path.startsWith('article/')) return `export default ${JSON.stringify(cache.articles.get(path.slice(8)) ?? { body: '', terms: [] })}`
-      if (path.startsWith('bank/')) return `export default ${JSON.stringify(cache.banks.get(path.slice(5)) ?? [])}`
+      if (path === 'packs') {
+        const langs = languages()
+        return [
+          `export const contentLangs = ${JSON.stringify(langs)}`,
+          `export const packs = {${langs.map((l) => `${l}: () => import(${JSON.stringify(`${PREFIX}${l}/pack`)})`).join(',\n')}}`,
+        ].join('\n')
+      }
+      const [lang, kind, ...rest] = path.split('/')
+      if (!LANG_DIR.test(lang)) return
+      let content = cache.get(lang)
+      if (!content) cache.set(lang, (content = build(lang, (msg) => this.warn(msg))))
+      const slug = rest.join('/')
+      if (kind === 'pack') return content.pack
+      if (kind === 'search') return content.search
+      if (kind === 'text') return `export default ${JSON.stringify(content.texts.get(slug) ?? { paragraphs: [], glossary: [], grammar: [], questions: [] })}`
+      if (kind === 'article') return `export default ${JSON.stringify(content.articles.get(slug) ?? { body: '', terms: [] })}`
+      if (kind === 'bank') return `export default ${JSON.stringify(content.banks.get(slug) ?? [])}`
     },
-    // Editing an article, a bank or a reading text in dev rebuilds the content and reloads the page.
+    // Editing the content of a language in dev rebuilds it and reloads the page. The vocabulary dictionaries
+    // (wordTopics.json and the like) are ordinary JSON imports and are left to Vite.
     handleHotUpdate({ file, server }) {
       const f = file.replace(/\\/g, '/')
-      if (!['grammar', 'exercises', 'reading'].some((dir) => f.includes(`/src/content/en/${dir}/`))) return
-      cache = null
+      const m = f.match(/\/src\/content\/([a-z]{2})\/(grammar\/|exercises\/|reading\/|placement\.json|route\.json|pairs\.json)/)
+      if (!m) return
+      cache.delete(m[1])
       for (const mod of server.moduleGraph.idToModuleMap.values()) if (mod.id?.startsWith(RESOLVED)) server.moduleGraph.invalidateModule(mod)
       server.ws.send({ type: 'full-reload' })
       return []

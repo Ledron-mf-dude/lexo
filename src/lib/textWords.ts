@@ -1,4 +1,10 @@
-/** Splitting a pasted English text into words, finding the ones already in the dictionary, guessing base forms. */
+/** Splitting a pasted text into words, finding the ones already in the dictionary, guessing base forms. */
+
+import { langConfig } from './lang'
+
+// English rules (endings, stop words, ASCII words) apply only where the study language has them (lib/lang.ts
+// `morphology`); other languages split on any letters and look words up as written.
+const ENGLISH = langConfig.features.morphology
 
 export interface Token {
   text: string
@@ -7,7 +13,7 @@ export interface Token {
   start: number
 }
 
-const WORD = /[A-Za-z]+(?:['’][A-Za-z]+)*(?:-[A-Za-z]+)*/g
+const WORD = ENGLISH ? /[A-Za-z]+(?:['’][A-Za-z]+)*(?:-[A-Za-z]+)*/g : /\p{L}+(?:['’]\p{L}+)*(?:-\p{L}+)*/gu
 
 export function tokenize(text: string): Token[] {
   const tokens: Token[] = []
@@ -29,13 +35,16 @@ export const STOPWORDS = new Set(
     "i you he she it we they me him her us them my your his its our their mine yours this that these those there here " +
     "what which who whom whose when where why how not no yes all any some each every both either neither one two " +
     "very too also just only even more most much many such own same other another s t don't i'm it's that's"
-  ).split(' '),
+  )
+    .split(' ')
+    .filter(() => ENGLISH),
 )
 
 /** Possible dictionary forms of an inflected word, most likely first: "studies" -> studies, study; "stopped" -> stop. */
 export function baseForms(word: string): string[] {
   const w = word.toLowerCase().replace(/’/g, "'")
   const out = [w]
+  if (!ENGLISH) return out
   const add = (s: string) => s.length >= 2 && out.push(s)
   if (w.endsWith("'s")) add(w.slice(0, -2))
   if (w.endsWith('ies')) add(w.slice(0, -3) + 'y')

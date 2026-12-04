@@ -1,4 +1,5 @@
 import { getAccent } from './accent'
+import { langConfig, langKey } from './lang'
 
 /**
  * Online dictionary data for words the built-in dictionary does not know, from English Wiktionary
@@ -84,8 +85,15 @@ async function fetchWikitext(title: string): Promise<string | null> {
   return json.parse?.wikitext ?? null
 }
 
-function englishSection(wikitext: string): string | null {
-  const m = wikitext.match(/(?:^|\n)==\s*English\s*==[ \t]*\n([\s\S]*?)(?=\n==[^=]|$)/)
+// English Wiktionary describes words of every language; the study language's entry is its own section
+// (`==English==`, `==German==`), with templates tagged by the language code (`{{IPA|en|…}}`, `{{audio|de|…}}`).
+const CODE = langConfig.code
+const SECTION = new RegExp(String.raw`(?:^|\n)==\s*${langConfig.wiktionary}\s*==[ \t]*\n([\s\S]*?)(?=\n==[^=]|$)`)
+const IPA = new RegExp(String.raw`\{\{IPA\|${CODE}\|([^}]+)\}\}`, 'g')
+const AUDIO = new RegExp(String.raw`\{\{audio\|${CODE}\|([^|}]+)([^}]*)\}\}`, 'g')
+
+function languageSection(wikitext: string): string | null {
+  const m = wikitext.match(SECTION)
   return m ? m[1] : null
 }
 
@@ -94,18 +102,19 @@ const UK = /\b(RP|UK|SSB|Received|Southern England|British)\b|en-(uk|gb)-/i
 const US = /\b(GA|US|General American|American)\b|en-us-/i
 
 function pick<T>(items: T[], describe: (x: T) => string): T | undefined {
+  if (!langConfig.features.accent) return items[0]
   const [first, second] = getAccent() === 'US' ? [US, UK] : [UK, US]
   return items.find((x) => first.test(describe(x))) ?? items.find((x) => second.test(describe(x))) ?? items[0]
 }
 
 function parsePronunciation(section: string) {
-  const ipas = [...section.matchAll(/\{\{IPA\|en\|([^}]+)\}\}/g)].flatMap((m) => {
+  const ipas = [...section.matchAll(IPA)].flatMap((m) => {
     const parts = m[1].split('|')
     const accent = parts.find((p) => p.startsWith('a=')) ?? ''
     const ipa = parts.find((p) => /^[/[]/.test(p))
     return ipa ? [{ ipa, accent }] : []
   })
-  const audios = [...section.matchAll(/\{\{audio\|en\|([^|}]+)([^}]*)\}\}/g)].map((m) => ({ file: m[1].trim(), rest: m[2] }))
+  const audios = [...section.matchAll(AUDIO)].map((m) => ({ file: m[1].trim(), rest: m[2] }))
   const ipa = pick(ipas, (x) => x.accent)?.ipa ?? null
   const file = pick(audios, (x) => `${x.file} ${x.rest}`)?.file
   const audio = file ? `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file.replace(/ /g, '_'))}` : null
@@ -125,8 +134,8 @@ const ODD_SENSE = /\b(obsolete|archaic|dated|rare|heraldry|dialect|nautical|vulg
 async function fetchDetails(title: string, term: string): Promise<{ definition: string | null; example: string | null }> {
   const res = await fetch(`${WIKI}/api/rest_v1/page/definition/${encodeURIComponent(title.replace(/ /g, '_'))}`)
   if (!res.ok) return { definition: null, example: null }
-  const json = (await res.json()) as { en?: { definitions: RestDefinition[] }[] }
-  const senses = (json.en ?? []).flatMap((e) => e.definitions)
+  const json = (await res.json()) as Record<string, { definitions: RestDefinition[] }[] | undefined>
+  const senses = (json[CODE] ?? []).flatMap((e) => e.definitions)
   let definition: string | null = null
   let example: string | null = null
   for (const s of senses) {
@@ -142,7 +151,7 @@ async function fetchDetails(title: string, term: string): Promise<{ definition: 
 }
 
 // Words Wiktionary does not have: remembered per browser, so a bulk lookup does not ask for them again.
-const MISSING_KEY = 'lexo.wiktionary.missing'
+const MISSING_KEY = langKey('lexo.wiktionary.missing')
 
 function readMissing(): Set<string> {
   try {
@@ -173,7 +182,7 @@ async function lookup(term: string, withDetails: boolean): Promise<OnlineEntry |
   // Page titles are case-sensitive: "Monday" is a page, "monday" redirects or is missing; try as typed, then lowercase.
   for (const t of [...new Set([title, title.toLowerCase()])]) {
     const wikitext = await fetchWikitext(t)
-    const section = wikitext && englishSection(wikitext)
+    const section = wikitext && languageSection(wikitext)
     if (!section) continue
     const pron = parsePronunciation(section)
     const details = withDetails ? await fetchDetails(t, title) : { definition: null, example: null }

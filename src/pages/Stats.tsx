@@ -14,6 +14,7 @@ import { count, DAY, plural, REVIEW, WORD } from '../lib/plural'
 import { useTitle } from '../lib/useTitle'
 import { levelOf, useWordLevels, WORD_LEVELS } from '../lib/wordLevels'
 import type { Progress } from '../types'
+import { lp } from '../lib/lang'
 
 const dateLabel = (d: Date) => d.toLocaleDateString('uk-UA', { day: 'numeric', month: 'short' })
 const weekday = (d: Date) => d.toLocaleDateString('uk-UA', { weekday: 'short' })
@@ -279,12 +280,12 @@ export default function Stats() {
               <ul className="space-y-1.5">
                 {grammar.weak.map((t) => (
                   <li key={t.article.slug} className="flex items-center justify-between gap-3 text-sm">
-                    <Link to={`/grammar/${t.article.slug}`} className="min-w-0 truncate hover:text-accent">
+                    <Link to={lp(`/grammar/${t.article.slug}`)} className="min-w-0 truncate hover:text-accent">
                       {t.article.title}
                     </Link>
                     <span className="flex shrink-0 items-center gap-3">
                       <span className="text-white/55">помилок {t.mistakes.length}</span>
-                      <button onClick={() => navigate(`/grammar/${t.article.slug}/exercises`, { state: { mistakes: true } })} className="text-accent hover:underline">
+                      <button onClick={() => navigate(lp(`/grammar/${t.article.slug}/exercises`), { state: { mistakes: true } })} className="text-accent hover:underline">
                         повторити
                       </button>
                     </span>
@@ -311,7 +312,7 @@ export default function Stats() {
                       <li key={t.article.slug}>
                         <Meter
                           label={
-                            <Link to={`/grammar/${t.article.slug}`} className="hover:text-accent">
+                            <Link to={lp(`/grammar/${t.article.slug}`)} className="hover:text-accent">
                               {t.article.title}
                             </Link>
                           }

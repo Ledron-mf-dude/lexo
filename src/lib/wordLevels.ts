@@ -1,7 +1,8 @@
+import { loadLangFile } from './lang'
 import { useEffect, useState } from 'react'
 
 /**
- * CEFR level of built-in words (src/content/wordLevels.json, keyed by the lowercased term). The levels are this
+ * CEFR level of built-in words (src/content/<lang>/wordLevels.json, keyed by the lowercased term). The levels are this
  * project's own estimate, not Cambridge's English Vocabulary Profile. Personal sentences, names and narrow jargon
  * have no level; neither have words added later that are not in the built-in list.
  */
@@ -14,10 +15,12 @@ export type LevelFilter = WordLevel | typeof NO_LEVEL
 
 export type LevelDictionary = Record<string, WordLevel>
 
+// One file per language (src/content/<lang>/wordLevels.json); only the study language's is loaded.
+const LEVELS_FILES = import.meta.glob('../content/*/wordLevels.json', { import: 'default' })
 let dictionary: Promise<LevelDictionary> | null = null
 
 export function loadWordLevels(): Promise<LevelDictionary> {
-  dictionary ??= import('../content/en/wordLevels.json').then((m) => m.default as unknown as LevelDictionary)
+  dictionary ??= loadLangFile<LevelDictionary>(LEVELS_FILES, 'wordLevels.json', {})
   return dictionary
 }
 

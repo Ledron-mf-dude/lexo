@@ -4,11 +4,13 @@ import rehypeRaw from 'rehype-raw'
 import remarkGfm from 'remark-gfm'
 import { Link } from 'react-router-dom'
 import { headingId, textOf } from '../lib/articleText'
+import { lp } from '../lib/lang'
 
-// Links to other articles are app-internal routes; everything else opens normally.
+// Links to other articles are app-internal routes of the study language (the articles write them as `/grammar/<slug>`);
+// everything else opens normally.
 function ArticleLink({ href = '', children }: ComponentProps<'a'>) {
   return href.startsWith('/grammar/') ? (
-    <Link to={href} className="text-accent no-underline hover:underline">
+    <Link to={lp(href)} className="text-accent no-underline hover:underline">
       {children}
     </Link>
   ) : (

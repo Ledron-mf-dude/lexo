@@ -17,6 +17,7 @@ import { useWords } from '../lib/queries'
 import { sentenceDrills } from '../lib/sentenceDrills'
 import { pairTitle, reviewSchedule, reviewSummary } from '../lib/grammarReview'
 import { syncSoon } from '../lib/store/sync'
+import { langConfig, lp } from '../lib/lang'
 
 const MIXED_DECK_SIZE = 15
 
@@ -51,7 +52,7 @@ export default function ExerciseQuiz() {
   if (!article || !bankIds) {
     return (
       <section className="space-y-4">
-        <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
+        <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
           ← До статей
         </Link>
         <p className="glass rounded-3xl p-8 text-center text-white/50">Для цієї теми ще немає вправ.</p>
@@ -74,7 +75,7 @@ export default function ExerciseQuiz() {
       log={log}
       size={topicDeckSize(pool.length > 0 ? pool.length : all.length)}
       topic={slug}
-      back={{ to: `/grammar/${slug}`, label: 'До статті' }}
+      back={{ to: lp(`/grammar/${slug}`), label: 'До статті' }}
       onRestart={() => setAttempt((n) => n + 1)}
     />
   )
@@ -89,7 +90,8 @@ export function MixedQuiz() {
   const mistakes = params.get('mistakes') === '1'
   const fixOnly = params.get('type') === 'fix'
   const mine = params.get('type') === 'mine'
-  const myWords = params.get('type') === 'words'
+  // English-only rules (lib/lang.ts `features`): in another language the address gives the mixed quiz instead.
+  const myWords = params.get('type') === 'words' && langConfig.features.verbDrills
   // Drills from the user's own example sentences need the word list (loaded for every page anyway).
   const words = useWords()
   const review = params.get('review') === '1'
@@ -147,7 +149,7 @@ export function MixedQuiz() {
   if (pool.length === 0) {
     return (
       <section className="space-y-4">
-        <Link to="/grammar" className="text-sm text-white/50 hover:text-white">
+        <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
           ← До статей
         </Link>
         <p className="glass rounded-3xl p-8 text-center text-white/50">
@@ -165,7 +167,7 @@ export function MixedQuiz() {
       size={pair ? 16 : MIXED_DECK_SIZE}
       ordered={ordered}
       showTopic={showTopic}
-      back={{ to: '/grammar', label: 'До граматики' }}
+      back={{ to: lp('/grammar'), label: 'До граматики' }}
       onRestart={() => setAttempt((n) => n + 1)}
     />
   )
@@ -258,7 +260,7 @@ function Quiz({ title, pool, log, size, topic, showTopic, ordered, back, onResta
             {missed.map(({ item: m, outcome: o }) => (
               <div key={`${m.slug}/${m.q.id}`} className="glass space-y-1.5 rounded-2xl p-4 text-sm">
                 {showTopic && (
-                  <Link to={`/grammar/${m.slug}`} className="text-xs text-accent hover:underline">
+                  <Link to={lp(`/grammar/${m.slug}`)} className="text-xs text-accent hover:underline">
                     {bySlug.get(m.slug)?.title}
                   </Link>
                 )}
@@ -336,10 +338,10 @@ function NextTopic({ topic }: { topic: string }) {
             <p className="truncate">{next.title}</p>
           </div>
           <div className="flex w-full gap-2 *:flex-1 sm:w-auto sm:*:flex-none">
-            <Link to={`/grammar/${next.slug}`} className="btn-ghost text-center">
+            <Link to={lp(`/grammar/${next.slug}`)} className="btn-ghost text-center">
               Читати
             </Link>
-            <Link to={`/grammar/${next.slug}/exercises`} className="btn-primary text-center">
+            <Link to={lp(`/grammar/${next.slug}/exercises`)} className="btn-primary text-center">
               Вправи
             </Link>
           </div>
