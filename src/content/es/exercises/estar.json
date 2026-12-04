@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "estar-1",
+      "type": "choice",
+      "q": "Yo ___ en el trabajo hasta las cinco.",
+      "options": [
+        "estoy",
+        "estás",
+        "está",
+        "soy"
+      ],
+      "answer": 0,
+      "why": "Де людина — *estar*; з *yo* — *estoy*: *Estoy en el trabajo.* *soy* місце не називає; *estás* — «ти», *está* — «він / вона»."
+    },
+    {
+      "id": "estar-2",
+      "type": "choice",
+      "q": "¿Dónde ___ las llaves?",
+      "options": [
+        "están",
+        "está",
+        "hay",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Питаємо, де відомі речі (*las llaves*), — *estar* у множині: *¿Dónde están las llaves?* *está* — однина; *hay* не вживають з *las*; *son* місце не називає."
+    },
+    {
+      "id": "estar-3",
+      "type": "choice",
+      "q": "— ¿Cómo ___, Pablo? — Muy bien, ¿y tú?",
+      "options": [
+        "estás",
+        "eres",
+        "está",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Питаємо про самопочуття, і відповідь *Muy bien* — це *estar*; з Пабло на «ти» — *¿Cómo estás?* *¿Cómo eres?* питає про характер, *está* — форма *usted* чи «він», *son* — множина."
+    },
+    {
+      "id": "estar-4",
+      "type": "choice",
+      "q": "Оберіть правильно написане речення.",
+      "options": [
+        "Esta sopa está muy caliente.",
+        "Está sopa esta muy caliente.",
+        "Esta sopa esta muy caliente.",
+        "Está sopa está muy caliente."
+      ],
+      "answer": 0,
+      "why": "*esta* без знака — «ця» (перед іменником), *está* зі знаком — дієслово «є»: *Esta sopa está muy caliente.* — Цей суп дуже гарячий. В інших варіантах знак стоїть не там або його бракує."
+    },
+    {
+      "id": "estar-5",
+      "type": "choice",
+      "q": "Las ventanas ___ abiertas.",
+      "options": [
+        "están",
+        "está",
+        "son",
+        "estamos"
+      ],
+      "answer": 0,
+      "why": "Вікна відчинені — це їхній стан зараз, тому *estar*; *las ventanas* — «вони»: *están*. *está* — однина, *son abiertas* так про стан не кажуть, *estamos* — «ми»."
+    },
+    {
+      "id": "estar-6",
+      "type": "choice",
+      "q": "Ana y yo ___ en un hotel cerca de la playa.",
+      "options": [
+        "estamos",
+        "están",
+        "estáis",
+        "somos"
+      ],
+      "answer": 0,
+      "why": "*Ana y yo* — це «ми», тому *estamos*; де ми — *estar*. *están* — «вони», *estáis* — «ви», *somos en un hotel* — помилка: *ser* не називає місце людей."
+    },
+    {
+      "id": "estar-7",
+      "type": "choice",
+      "q": "Hoy mi abuela ___ un poco enferma.",
+      "options": [
+        "está",
+        "es",
+        "hay",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Хвора сьогодні — це стан, тому *estar*: *Hoy mi abuela está un poco enferma.* *es* не пасує до *hoy* і тимчасового стану; *hay* не вживають з *mi abuela*; *están* — множина."
+    },
+    {
+      "id": "estar-8",
+      "type": "choice",
+      "q": "Carlos, ¿tú ___ cansado?",
+      "options": [
+        "estás",
+        "eres",
+        "está",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Втома — стан, тому *estar*; підмет *tú* — *estás*. *eres* — *ser*, яким стан не описують; *está* — «він» чи *usted*; *están* — множина."
+    },
+    {
+      "id": "estar-9",
+      "type": "choice",
+      "q": "¡Hola, mamá! ___ en la estación. Llego en diez minutos.",
+      "options": [
+        "Estoy",
+        "Soy",
+        "Estás",
+        "Es"
+      ],
+      "answer": 0,
+      "why": "Говорить про себе (*Llego* — я приїду) і про місце — *estoy*: *Estoy en la estación.* *Soy* місце не називає; *Estás* — «ти»; *Es* — «він / вона»."
+    },
+    {
+      "id": "estar-10",
+      "type": "choice",
+      "q": "Mi hermana está muy ___ después del trabajo.",
+      "options": [
+        "cansada",
+        "cansado",
+        "cansadas",
+        "cansados"
+      ],
+      "answer": 0,
+      "why": "Прикметник після *estar* узгоджується з підметом: *mi hermana* — жіночий рід, однина, тому *cansada*. *cansado* — чоловічий рід, *cansadas / cansados* — множина."
+    },
+    {
+      "id": "estar-11",
+      "type": "choice",
+      "q": "Pablo ___ en casa. Está en el gimnasio.",
+      "options": [
+        "no está",
+        "no es",
+        "no hay",
+        "no estás"
+      ],
+      "answer": 0,
+      "why": "«Пабло немає вдома» — *Pablo no está en casa*: про відому людину і місце — *estar*. *no es* місце не називає, *no hay* не вживають з іменем, *no estás* — «ти»."
+    },
+    {
+      "id": "estar-12",
+      "type": "choice",
+      "q": "— ¿Cómo ___ usted, señora García? — Muy bien, gracias.",
+      "options": [
+        "está",
+        "estás",
+        "es",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Самопочуття — *estar*; з *usted* дієслово в третій особі однини: *¿Cómo está usted?* *estás* — форма «ти», *¿Cómo es usted?* питає про характер, а не про справи; *están* — *ustedes*, кілька людей."
+    },
+    {
+      "id": "estar-13",
+      "type": "choice",
+      "q": "Valencia ___ en la costa, al este de España.",
+      "options": [
+        "está",
+        "es",
+        "hay",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Де місто — *estar*: *Valencia está en la costa* (на узбережжі). *es en* місце міста не називає; *hay* не вживають з назвою; *están* — множина."
+    },
+    {
+      "id": "estar-14",
+      "type": "fill",
+      "q": "Vosotros ___ (estar) en clase ahora.",
+      "answer": [
+        "estáis"
+      ],
+      "why": "Де ви зараз — *estar*; з *vosotros* — *estáis*, зі знаком наголосу на *á*."
+    },
+    {
+      "id": "estar-15",
+      "type": "fill",
+      "q": "Yo ___ (estar) un poco cansado hoy.",
+      "answer": [
+        "estoy"
+      ],
+      "why": "Втома — стан, тому *estar*; з *yo* — неправильна форма *estoy*."
+    },
+    {
+      "id": "estar-16",
+      "type": "fill",
+      "q": "Las tiendas ___ (estar) cerradas los domingos.",
+      "answer": [
+        "están"
+      ],
+      "why": "Зачинені — стан, *estar*; *las tiendas* — «вони», тому *están*."
+    },
+    {
+      "id": "estar-17",
+      "type": "fill",
+      "q": "Mi madre está muy ___ (contento) con la noticia.",
+      "answer": [
+        "contenta"
+      ],
+      "why": "Прикметник після *estar* узгоджується з підметом: *mi madre* — жіночий рід, однина, тому *contenta*."
+    },
+    {
+      "id": "estar-18",
+      "type": "fill",
+      "q": "Tú ___ (estar) en la cocina, ¿verdad?",
+      "answer": [
+        "estás"
+      ],
+      "why": "Де ти — *estar*; з *tú* — *estás*."
+    },
+    {
+      "id": "estar-19",
+      "type": "fill",
+      "q": "La comida ya está ___ (frío).",
+      "answer": [
+        "fría"
+      ],
+      "why": "*la comida* — жіночий рід, однина, тому *fría*: *La comida ya está fría.* — Їжа вже холодна (охолола)."
+    },
+    {
+      "id": "estar-20",
+      "type": "fill",
+      "q": "¿Dónde ___ (estar) el baño, por favor?",
+      "answer": [
+        "está"
+      ],
+      "why": "Де відома річ (*el baño*) — *estar*; однина — *está*: *¿Dónde está el baño?*"
+    },
+    {
+      "id": "estar-21",
+      "type": "order",
+      "words": [
+        "El",
+        "hotel",
+        "está",
+        "cerca",
+        "de",
+        "la",
+        "playa"
+      ],
+      "answer": [
+        "El hotel está cerca de la playa"
+      ],
+      "hint": "Готель недалеко від пляжу.",
+      "why": "Де знаходиться відома річ — *estar*: *El hotel está cerca de la playa.*"
+    },
+    {
+      "id": "estar-22",
+      "type": "order",
+      "words": [
+        "Dónde",
+        "está",
+        "la",
+        "estación"
+      ],
+      "answer": [
+        "Dónde está la estación"
+      ],
+      "hint": "Де вокзал?",
+      "why": "Питання про місце: *¿Dónde está la estación?* Питальне слово на початку, далі *está* і підмет."
+    },
+    {
+      "id": "estar-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "no",
+        "estoy",
+        "bien"
+      ],
+      "answer": [
+        "Hoy no estoy bien",
+        "No estoy bien hoy"
+      ],
+      "hint": "Сьогодні мені недобре.",
+      "why": "*bien* — лише з *estar*; *no* стоїть перед дієсловом. *hoy* може бути на початку або в кінці."
+    },
+    {
+      "id": "estar-24",
+      "type": "order",
+      "words": [
+        "Mis",
+        "padres",
+        "están",
+        "en",
+        "Valencia"
+      ],
+      "answer": [
+        "Mis padres están en Valencia"
+      ],
+      "hint": "Мої батьки у Валенсії.",
+      "why": "Де люди — *estar*; *mis padres* — «вони», тому *están*."
+    },
+    {
+      "id": "estar-25",
+      "type": "order",
+      "words": [
+        "La",
+        "sopa",
+        "está",
+        "muy",
+        "fría"
+      ],
+      "answer": [
+        "La sopa está muy fría"
+      ],
+      "hint": "Суп дуже холодний.",
+      "why": "Суп охолов — це стан, тому *estar*: *La sopa está muy fría.* *muy* стоїть перед прикметником."
+    }
+  ]
+}

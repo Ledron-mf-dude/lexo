@@ -1,0 +1,307 @@
+{
+  "questions": [
+    {
+      "id": "plural-nouns-1",
+      "type": "choice",
+      "q": "el lápiz → los ___",
+      "options": [
+        "lápices",
+        "lápizes",
+        "lápiz",
+        "lápizs"
+      ],
+      "answer": 0,
+      "why": "Слово на *-z* у множині міняє *z* на *c* і додає *-es*: *lápices*. Перед *e* іспанська пише *c*, тому *lápizes* — помилка; *lápiz* і *lápizs* — без потрібного *-es*."
+    },
+    {
+      "id": "plural-nouns-2",
+      "type": "choice",
+      "q": "la canción → las ___",
+      "options": [
+        "canciones",
+        "canciónes",
+        "cancións",
+        "canción"
+      ],
+      "answer": 0,
+      "why": "Після *-ión* додаємо *-es*, і знак наголосу зникає: наголос лишився на *o*, а слово тепер закінчується на *-s* з наголосом на передостанньому складі — *canciones*. *canciónes* — зайвий знак; *cancións* — без *e*."
+    },
+    {
+      "id": "plural-nouns-3",
+      "type": "choice",
+      "q": "el joven → los ___",
+      "options": [
+        "jóvenes",
+        "jovenes",
+        "jóvens",
+        "joven"
+      ],
+      "answer": 0,
+      "why": "У множині наголос лишається на *jo*, а це вже третій склад з кінця, тому з'являється знак: *jóvenes*. *jovenes* — без знака; *jóvens* — без *e*; *joven* — однина."
+    },
+    {
+      "id": "plural-nouns-4",
+      "type": "choice",
+      "q": "el lunes → los ___",
+      "options": [
+        "lunes",
+        "luneses",
+        "lunés",
+        "lunese"
+      ],
+      "answer": 0,
+      "why": "Слово на *-s* з ненаголошеним останнім складом не змінюється: *el lunes → los lunes*, змінюється лише артикль."
+    },
+    {
+      "id": "plural-nouns-5",
+      "type": "choice",
+      "q": "Tengo dos ___: un hermano y una hermana.",
+      "options": [
+        "hermanos",
+        "hermanas",
+        "hermano",
+        "hermanes"
+      ],
+      "answer": 0,
+      "why": "Брат і сестра разом — чоловічий рід множини: *dos hermanos*. *hermanas* — лише сестри; *hermano* — однина; *hermanes* — такої форми немає, після голосної *-s*."
+    },
+    {
+      "id": "plural-nouns-6",
+      "type": "choice",
+      "q": "___ ciudades de España son muy bonitas.",
+      "options": [
+        "Las",
+        "Los",
+        "La",
+        "El"
+      ],
+      "answer": 0,
+      "why": "*ciudad* — жіночого роду, множина — *las ciudades*. *Los* — чоловічий рід, *La* і *El* — однина."
+    },
+    {
+      "id": "plural-nouns-7",
+      "type": "choice",
+      "q": "En la mesa hay ___ flores.",
+      "options": [
+        "unas",
+        "unos",
+        "una",
+        "un"
+      ],
+      "answer": 0,
+      "why": "*flor* — жіночого роду, у множині — *unas flores* (якісь квіти). *unos* — чоловічий рід; *una / un* — однина."
+    },
+    {
+      "id": "plural-nouns-8",
+      "type": "choice",
+      "q": "el autobús → los ___",
+      "options": [
+        "autobuses",
+        "autobúses",
+        "autobús",
+        "autobuss"
+      ],
+      "answer": 0,
+      "why": "Після приголосної — *-es*; знак наголосу зникає, бо наголошений *bu* тепер передостанній склад слова на *-s*: *autobuses*."
+    },
+    {
+      "id": "plural-nouns-9",
+      "type": "choice",
+      "q": "Mis ___ viven en Málaga: mi padre y mi madre.",
+      "options": [
+        "padres",
+        "padre",
+        "madres",
+        "padrés"
+      ],
+      "answer": 0,
+      "why": "Тато й мама разом — *los padres*, чоловічий рід множини. *padre* — однина; *madres* — лише матері; *padrés* — зайвий знак наголосу."
+    },
+    {
+      "id": "plural-nouns-10",
+      "type": "choice",
+      "q": "el país → los ___",
+      "options": [
+        "países",
+        "paises",
+        "paíss",
+        "país"
+      ],
+      "answer": 0,
+      "why": "Після *-s* з наголосом на останньому складі — *-es*: *países*. Знак над *í* лишається, бо він показує, що *a* та *í* — окремі склади."
+    },
+    {
+      "id": "plural-nouns-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Los hoteles son caros.",
+        "Los hotels son caros.",
+        "Las hoteles son caros.",
+        "Los hoteles es caros."
+      ],
+      "answer": 0,
+      "why": "*hotel* закінчується на приголосну, тому *hoteles*; рід чоловічий — *los*; підмет у множині — *son*."
+    },
+    {
+      "id": "plural-nouns-12",
+      "type": "choice",
+      "q": "el examen → los ___",
+      "options": [
+        "exámenes",
+        "examenes",
+        "exámens",
+        "examen"
+      ],
+      "answer": 0,
+      "why": "Наголос лишається на *xa*, і в множині це третій склад з кінця — пишемо знак: *exámenes*."
+    },
+    {
+      "id": "plural-nouns-13",
+      "type": "choice",
+      "q": "Voy al cine dos ___ al mes.",
+      "options": [
+        "veces",
+        "vezes",
+        "vez",
+        "vecés"
+      ],
+      "answer": 0,
+      "why": "*vez → veces*: *z* перед *e* стає *c*. *dos* вимагає множини, тому не *vez*; *vecés* — зайвий знак."
+    },
+    {
+      "id": "plural-nouns-14",
+      "type": "fill",
+      "q": "una mesa → dos ___",
+      "answer": [
+        "mesas"
+      ],
+      "why": "Після голосної — *-s*: *mesas*."
+    },
+    {
+      "id": "plural-nouns-15",
+      "type": "fill",
+      "q": "un profesor → dos ___",
+      "answer": [
+        "profesores"
+      ],
+      "why": "Після приголосної — *-es*: *profesores*."
+    },
+    {
+      "id": "plural-nouns-16",
+      "type": "fill",
+      "q": "una luz → muchas ___",
+      "answer": [
+        "luces"
+      ],
+      "why": "На *-z* — *-ces*: *luz → luces*."
+    },
+    {
+      "id": "plural-nouns-17",
+      "type": "fill",
+      "q": "el mes → los ___",
+      "answer": [
+        "meses"
+      ],
+      "why": "*mes* — один склад, наголос на ньому, тому множина з *-es*: *meses*."
+    },
+    {
+      "id": "plural-nouns-18",
+      "type": "fill",
+      "q": "el martes → los ___",
+      "answer": [
+        "martes"
+      ],
+      "why": "Останній склад *-tes* ненаголошений, тому слово не змінюється: *los martes*."
+    },
+    {
+      "id": "plural-nouns-19",
+      "type": "fill",
+      "q": "la estación → las ___",
+      "answer": [
+        "estaciones"
+      ],
+      "strict": true,
+      "why": "*-ión* → *-iones*, і знак наголосу зникає: *estaciones*. Тут рахується саме написання: *estaciónes* — помилка."
+    },
+    {
+      "id": "plural-nouns-20",
+      "type": "fill",
+      "q": "En el parque hay ___ niños.",
+      "hint": "(якісь; артикль)",
+      "answer": [
+        "unos"
+      ],
+      "why": "Неозначений артикль множини чоловічого роду — *unos*: *unos niños* (якісь діти)."
+    },
+    {
+      "id": "plural-nouns-21",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "dos",
+        "hermanos",
+        "y",
+        "una",
+        "hermana"
+      ],
+      "answer": [
+        "Tengo dos hermanos y una hermana",
+        "Tengo una hermana y dos hermanos"
+      ],
+      "hint": "У мене два брати і сестра.",
+      "why": "*hermano → hermanos*: після голосної *-s*. Порядок «брати — сестра» можна змінити."
+    },
+    {
+      "id": "plural-nouns-22",
+      "type": "order",
+      "words": [
+        "Los",
+        "lunes",
+        "trabajo",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "Los lunes trabajo en casa",
+        "Trabajo en casa los lunes"
+      ],
+      "hint": "По понеділках я працюю вдома.",
+      "why": "*el lunes → los lunes*: слово не змінюється, лише артикль. *los lunes* може стояти на початку або в кінці."
+    },
+    {
+      "id": "plural-nouns-23",
+      "type": "order",
+      "words": [
+        "Mis",
+        "padres",
+        "son",
+        "de",
+        "Ucrania"
+      ],
+      "answer": [
+        "Mis padres son de Ucrania"
+      ],
+      "hint": "Мої батьки з України.",
+      "why": "*los padres* — тато й мама; підмет у множині, тому *son*."
+    },
+    {
+      "id": "plural-nouns-24",
+      "type": "order",
+      "words": [
+        "Hay",
+        "unos",
+        "lápices",
+        "en",
+        "la",
+        "mesa"
+      ],
+      "answer": [
+        "Hay unos lápices en la mesa",
+        "En la mesa hay unos lápices"
+      ],
+      "hint": "На столі є олівці.",
+      "why": "*lápiz → lápices*, артикль *unos*. Місце *en la mesa* може стояти в кінці або на початку."
+    }
+  ]
+}

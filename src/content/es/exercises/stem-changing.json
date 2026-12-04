@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "stem-changing-1",
+      "type": "choice",
+      "q": "Yo ___ un café con leche, por favor.",
+      "options": [
+        "quiero",
+        "quero",
+        "queremos",
+        "quieres"
+      ],
+      "answer": 0,
+      "why": "*querer* змінює *e → ie* у формі *yo*: *quiero*. *quero* — без зміни голосної; *queremos* — «ми», *quieres* — «ти»."
+    },
+    {
+      "id": "stem-changing-2",
+      "type": "choice",
+      "q": "Nosotros no ___ ir a la fiesta.",
+      "options": [
+        "podemos",
+        "puedemos",
+        "pueden",
+        "puedo"
+      ],
+      "answer": 0,
+      "why": "У *nosotros* наголос на закінченні, тому корінь не змінюється: *podemos*. *puedemos* — зайва зміна; *pueden* — «вони», *puedo* — «я»."
+    },
+    {
+      "id": "stem-changing-3",
+      "type": "choice",
+      "q": "La clase ___ a las nueve.",
+      "options": [
+        "empieza",
+        "empeza",
+        "empiezan",
+        "empezamos"
+      ],
+      "answer": 0,
+      "why": "*empezar* — *e → ie*; *la clase* — «вона», тому *empieza*. *empeza* — без зміни; *empiezan* — множина; *empezamos* — «ми»."
+    },
+    {
+      "id": "stem-changing-4",
+      "type": "choice",
+      "q": "Mis abuelos ___ la siesta todos los días.",
+      "options": [
+        "duermen",
+        "dormen",
+        "duerme",
+        "dormimos"
+      ],
+      "answer": 0,
+      "why": "*dormir* — *o → ue*; *mis abuelos* — «вони»: *duermen la siesta* (сплять після обіду). *dormen* — без зміни; *duerme* — однина; *dormimos* — «ми»."
+    },
+    {
+      "id": "stem-changing-5",
+      "type": "choice",
+      "q": "¿Cuánto ___ estos zapatos?",
+      "options": [
+        "cuestan",
+        "cuesta",
+        "costan",
+        "cuestas"
+      ],
+      "answer": 0,
+      "why": "*costar* — *o → ue*; *estos zapatos* — множина, тому *cuestan*. *cuesta* — для однієї речі; *costan* — без зміни; *cuestas* — «ти»."
+    },
+    {
+      "id": "stem-changing-6",
+      "type": "choice",
+      "q": "Los sábados mi hijo ___ al fútbol.",
+      "options": [
+        "juega",
+        "juga",
+        "juegan",
+        "jugamos"
+      ],
+      "answer": 0,
+      "why": "*jugar* — єдине дієслово з *u → ue*; *mi hijo* — «він»: *juega*. *juga* — без зміни; *juegan* — «вони»; *jugamos* — «ми»."
+    },
+    {
+      "id": "stem-changing-7",
+      "type": "choice",
+      "q": "En el restaurante yo siempre ___ pescado.",
+      "options": [
+        "pido",
+        "pregunto",
+        "pide",
+        "pedimos"
+      ],
+      "answer": 0,
+      "why": "Замовити страву — *pedir* (*e → i*), з *yo* — *pido*. *pregunto* — «питаю», а не «замовляю»; *pide* — «він»; *pedimos* — «ми»."
+    },
+    {
+      "id": "stem-changing-8",
+      "type": "choice",
+      "q": "¿Vosotros ___ té o café?",
+      "options": [
+        "preferís",
+        "prefierís",
+        "prefieren",
+        "preferimos"
+      ],
+      "answer": 0,
+      "why": "У *vosotros* корінь не змінюється: *preferís*. *prefierís* — зайва зміна; *prefieren* — «вони» чи *ustedes*; *preferimos* — «ми»."
+    },
+    {
+      "id": "stem-changing-9",
+      "type": "choice",
+      "q": "Perdón, no ___. ¿Puede repetir, por favor?",
+      "options": [
+        "entiendo",
+        "entendo",
+        "entiendes",
+        "entender"
+      ],
+      "answer": 0,
+      "why": "Говорить про себе — *yo*; *entender* — *e → ie*: *No entiendo.* *entendo* — без зміни; *entiendes* — «ти»; *entender* — інфінітив."
+    },
+    {
+      "id": "stem-changing-10",
+      "type": "choice",
+      "q": "¿A qué hora ___ tú a casa?",
+      "options": [
+        "vuelves",
+        "volves",
+        "vuelve",
+        "volvéis"
+      ],
+      "answer": 0,
+      "why": "*volver* — *o → ue*; з *tú* — *vuelves*. *volves* — без зміни; *vuelve* — «він»; *volvéis* — «ви»."
+    },
+    {
+      "id": "stem-changing-11",
+      "type": "choice",
+      "q": "Яка форма *pensar* — без зміни голосної?",
+      "options": [
+        "pensamos",
+        "piensas",
+        "piensan",
+        "pienso"
+      ],
+      "answer": 0,
+      "why": "Без зміни лишаються *nosotros* і *vosotros*: *pensamos*. *piensas, piensan, pienso* — у «черевику», з *ie*."
+    },
+    {
+      "id": "stem-changing-12",
+      "type": "choice",
+      "q": "El camarero ___ la comida.",
+      "options": [
+        "sirve",
+        "serve",
+        "sirven",
+        "servimos"
+      ],
+      "answer": 0,
+      "why": "*servir* — *e → i*; *el camarero* (офіціант) — «він»: *sirve*. *serve* — без зміни; *sirven* — «вони»; *servimos* — «ми»."
+    },
+    {
+      "id": "stem-changing-13",
+      "type": "choice",
+      "q": "Ana, ¿tú ___ ayudarme un momento?",
+      "options": [
+        "puedes",
+        "puede",
+        "podemos",
+        "puedo"
+      ],
+      "answer": 0,
+      "why": "*poder* — *o → ue*; з *tú* — *puedes*. *puede* — «вона» чи *usted*; *podemos* — «ми»; *puedo* — «я»."
+    },
+    {
+      "id": "stem-changing-14",
+      "type": "fill",
+      "q": "Yo ___ (dormir) ocho horas cada noche.",
+      "answer": [
+        "duermo"
+      ],
+      "why": "*dormir* — *o → ue*; з *yo* — *duermo*."
+    },
+    {
+      "id": "stem-changing-15",
+      "type": "fill",
+      "q": "Nosotros ___ (volver) a casa a las siete.",
+      "answer": [
+        "volvemos"
+      ],
+      "why": "У *nosotros* корінь не змінюється: *volvemos*."
+    },
+    {
+      "id": "stem-changing-16",
+      "type": "fill",
+      "q": "¿Tú ___ (querer) un té?",
+      "answer": [
+        "quieres"
+      ],
+      "why": "*querer* — *e → ie*; з *tú* — *quieres*."
+    },
+    {
+      "id": "stem-changing-17",
+      "type": "fill",
+      "q": "La tienda ___ (cerrar) a las ocho de la tarde.",
+      "answer": [
+        "cierra"
+      ],
+      "why": "*cerrar* — *e → ie*; *la tienda* — «вона»: *cierra*."
+    },
+    {
+      "id": "stem-changing-18",
+      "type": "fill",
+      "q": "Mis hijos ___ (jugar) al baloncesto.",
+      "answer": [
+        "juegan"
+      ],
+      "why": "*jugar* — *u → ue*; *mis hijos* — «вони»: *juegan*."
+    },
+    {
+      "id": "stem-changing-19",
+      "type": "fill",
+      "q": "¿Qué ___ (preferir) vosotros: carne o pescado?",
+      "answer": [
+        "preferís"
+      ],
+      "why": "У *vosotros* зміни немає: *preferís*, зі знаком наголосу на *í*."
+    },
+    {
+      "id": "stem-changing-20",
+      "type": "fill",
+      "q": "Yo no ___ (encontrar) mis llaves.",
+      "answer": [
+        "encuentro"
+      ],
+      "why": "*encontrar* — *o → ue*; з *yo* — *encuentro*."
+    },
+    {
+      "id": "stem-changing-21",
+      "type": "fill",
+      "q": "El profesor ___ (repetir) la frase dos veces.",
+      "answer": [
+        "repite"
+      ],
+      "why": "*repetir* — *e → i* у наголошеному складі; *el profesor* — «він»: *repite*."
+    },
+    {
+      "id": "stem-changing-22",
+      "type": "order",
+      "words": [
+        "No",
+        "puedo",
+        "venir",
+        "mañana"
+      ],
+      "answer": [
+        "No puedo venir mañana",
+        "Mañana no puedo venir"
+      ],
+      "hint": "Завтра я не можу прийти.",
+      "why": "*poder* — *o → ue*: *puedo*; після нього — інфінітив *venir*. *mañana* — на початку або в кінці."
+    },
+    {
+      "id": "stem-changing-23",
+      "type": "order",
+      "words": [
+        "La",
+        "película",
+        "empieza",
+        "a",
+        "las",
+        "ocho"
+      ],
+      "answer": [
+        "La película empieza a las ocho",
+        "A las ocho empieza la película"
+      ],
+      "hint": "Фільм починається о восьмій.",
+      "why": "*empezar* — *e → ie*: *empieza*. Час може стояти в кінці або на початку."
+    },
+    {
+      "id": "stem-changing-24",
+      "type": "order",
+      "words": [
+        "Quieres",
+        "un",
+        "café"
+      ],
+      "answer": [
+        "Quieres un café"
+      ],
+      "hint": "Хочеш кави?",
+      "why": "*querer* — *e → ie*: *¿Quieres un café?* Займенник *tú* не потрібен."
+    },
+    {
+      "id": "stem-changing-25",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "juega",
+        "al",
+        "tenis"
+      ],
+      "answer": [
+        "Mi hermano juega al tenis"
+      ],
+      "hint": "Мій брат грає в теніс.",
+      "why": "*jugar* — *u → ue*: *juega*; у грі — *jugar a*, а *a + el = al*."
+    },
+    {
+      "id": "stem-changing-26",
+      "type": "order",
+      "words": [
+        "Siempre",
+        "pido",
+        "una",
+        "pizza"
+      ],
+      "answer": [
+        "Siempre pido una pizza",
+        "Pido siempre una pizza"
+      ],
+      "hint": "Я завжди замовляю піцу.",
+      "why": "*pedir* — *e → i*: *pido*. *siempre* стоїть перед дієсловом або одразу після нього."
+    }
+  ]
+}

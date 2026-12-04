@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "accents-spelling-1",
+      "type": "choice",
+      "q": "Як правильно пишеться «кава»?",
+      "options": [
+        "café",
+        "cafe",
+        "cáfe",
+        "cafè"
+      ],
+      "answer": 0,
+      "why": "Наголос на останньому складі, а слово закінчується на голосну, тому знак потрібен: *café*. Без знака читали б *CA-fe*; *cáfe* — знак не на тому складі; *è* в іспанській не буває, лише *é*."
+    },
+    {
+      "id": "accents-spelling-2",
+      "type": "choice",
+      "q": "Як правильно пишеться «пісня»?",
+      "options": [
+        "canción",
+        "cancion",
+        "cáncion",
+        "canciòn"
+      ],
+      "answer": 0,
+      "why": "Наголос на останньому складі *-ción*, а слово закінчується на *-n*, тому знак потрібен: *canción*. *cáncion* — знак не на тому складі; знак іспанською лише *´*, не *`*."
+    },
+    {
+      "id": "accents-spelling-3",
+      "type": "choice",
+      "q": "Як правильно пишеться «дерево»?",
+      "options": [
+        "árbol",
+        "arbol",
+        "arból",
+        "árból"
+      ],
+      "answer": 0,
+      "why": "Слово закінчується на *-l*, тож без знака наголос був би на останньому складі; а він на першому — *ÁR-bol*, тому знак: *árbol*. *arból* — наголос не там; два знаки в слові не буває."
+    },
+    {
+      "id": "accents-spelling-4",
+      "type": "choice",
+      "q": "Як правильно пишеться «телефон»?",
+      "options": [
+        "teléfono",
+        "telefono",
+        "telefóno",
+        "teléfonó"
+      ],
+      "answer": 0,
+      "why": "Наголос на третьому складі з кінця (*te-LÉ-fo-no*) — знак завжди: *teléfono*. *telefóno* — наголос не там; двох знаків у слові не буває."
+    },
+    {
+      "id": "accents-spelling-5",
+      "type": "choice",
+      "q": "___ eres de Madrid, ¿verdad?",
+      "options": [
+        "Tú",
+        "Tu",
+        "Te",
+        "Ti"
+      ],
+      "answer": 0,
+      "why": "Займенник «ти» — *tú* зі знаком. *Tu* без знака — «твій», він стоїть перед іменником; *te* — «тебе, тобі»; *ti* — лише після прийменника (*para ti*)."
+    },
+    {
+      "id": "accents-spelling-6",
+      "type": "choice",
+      "q": "¿Dónde está ___ hermana?",
+      "options": [
+        "tu",
+        "tú",
+        "ti",
+        "te"
+      ],
+      "answer": 0,
+      "why": "Перед іменником — «твій, твоя»: *tu* без знака: *¿Dónde está tu hermana?* *tú* — «ти»; *ti* і *te* — форми «тебе»."
+    },
+    {
+      "id": "accents-spelling-7",
+      "type": "choice",
+      "q": "___ es mi profesor de español.",
+      "options": [
+        "Él",
+        "El",
+        "Le",
+        "Lo"
+      ],
+      "answer": 0,
+      "why": "«Він» — *él* зі знаком. *El* без знака — артикль, він стоїть перед іменником; *le* і *lo* — «йому», «його», підметом вони не бувають."
+    },
+    {
+      "id": "accents-spelling-8",
+      "type": "choice",
+      "q": "A ___ me gusta mucho el té.",
+      "options": [
+        "mí",
+        "mi",
+        "yo",
+        "me"
+      ],
+      "answer": 0,
+      "why": "Після прийменника *a* — *mí* зі знаком: *A mí me gusta.* *mi* без знака — «мій»; *a yo* — помилка; *me* вже стоїть перед *gusta*."
+    },
+    {
+      "id": "accents-spelling-9",
+      "type": "choice",
+      "q": "— ¿Quieres un ___? — No, gracias, prefiero un café.",
+      "options": [
+        "té",
+        "te",
+        "ti",
+        "tú"
+      ],
+      "answer": 0,
+      "why": "«Чай» — *té* зі знаком; *te* без знака — «тебе, тобі». *ti* і *tú* — займенники."
+    },
+    {
+      "id": "accents-spelling-10",
+      "type": "choice",
+      "q": "el joven → los ___",
+      "options": [
+        "jóvenes",
+        "jovenes",
+        "jóvens",
+        "jovénes"
+      ],
+      "answer": 0,
+      "why": "У множині наголос лишається на *jo*, а це тепер третій склад з кінця, тому знак з'являється: *jóvenes*. *jovenes* — без знака; *jovénes* — знак не на тому складі."
+    },
+    {
+      "id": "accents-spelling-11",
+      "type": "choice",
+      "q": "Оберіть правильно написане речення.",
+      "options": [
+        "Mi cumpleaños es en mayo.",
+        "Mi cumpleaños es en Mayo.",
+        "Mi cumpleanos es en mayo.",
+        "Mi cumpleaños es en máyo."
+      ],
+      "answer": 0,
+      "why": "Місяці пишемо з малої: *en mayo*. *cumpleaños* пишеться з *ñ*, без неї це помилка; *máyo* — зайвий знак: слово на голосну з наголосом на передостанньому складі знака не має."
+    },
+    {
+      "id": "accents-spelling-12",
+      "type": "choice",
+      "q": "Оберіть правильно написане речення.",
+      "options": [
+        "¿Hablas español?",
+        "Hablas español?",
+        "¿Hablas Español?",
+        "¿Hablas español¿"
+      ],
+      "answer": 0,
+      "why": "Питання відкриває *¿* і закриває *?*; мови пишемо з малої: *¿Hablas español?*"
+    },
+    {
+      "id": "accents-spelling-13",
+      "type": "choice",
+      "q": "Чому *lápiz* пишеться зі знаком наголосу?",
+      "options": [
+        "Наголос на передостанньому складі, а слово закінчується на -z.",
+        "Наголос на останньому складі.",
+        "Усі слова на -z мають знак.",
+        "Знак показує, як читати z."
+      ],
+      "answer": 0,
+      "why": "Слово на приголосну, крім *-n* і *-s*, без знака мало б наголос на останньому складі; у *lápiz* він на першому (*LÁ-piz*), тому знак. *luz, feliz* — на *-z*, але без знака."
+    },
+    {
+      "id": "accents-spelling-14",
+      "type": "fill",
+      "q": "Yo soy de Sevilla. Y ___, ¿de dónde eres?",
+      "hint": "(ти)",
+      "answer": [
+        "tú"
+      ],
+      "strict": true,
+      "why": "Займенник «ти» пишеться зі знаком наголосу — *tú*; *tu* без знака означає «твій». Тут рахується саме написання."
+    },
+    {
+      "id": "accents-spelling-15",
+      "type": "fill",
+      "q": "Vivo con mi hermano y voy al trabajo con ___.",
+      "hint": "(ним)",
+      "answer": [
+        "él"
+      ],
+      "strict": true,
+      "why": "Займенник «він, ним» — *él* зі знаком; *el* без знака — артикль. Тут рахується саме написання."
+    },
+    {
+      "id": "accents-spelling-16",
+      "type": "fill",
+      "q": "¿Este regalo es para ___? ¡Gracias!",
+      "hint": "(мене)",
+      "answer": [
+        "mí"
+      ],
+      "strict": true,
+      "why": "Після прийменника (*para, a, de*) — *mí* зі знаком; *mi* без знака — «мій». Тут рахується саме написання."
+    },
+    {
+      "id": "accents-spelling-17",
+      "type": "fill",
+      "q": "— ¿Vienes al cine? — ¡Claro que ___!",
+      "hint": "(так)",
+      "answer": [
+        "sí"
+      ],
+      "strict": true,
+      "why": "«Так» — *sí* зі знаком наголосу; *si* — «якщо». *¡Claro que sí!* — Звичайно!"
+    },
+    {
+      "id": "accents-spelling-18",
+      "type": "fill",
+      "q": "Y tú, ¿___ quieres beber?",
+      "hint": "(що)",
+      "answer": [
+        "qué"
+      ],
+      "strict": true,
+      "why": "Питальне *qué* — зі знаком наголосу; *que* без знака — сполучник «що, який» не в питанні. Знак *¿* стоїть після *Y tú,* — там, де починається питання."
+    },
+    {
+      "id": "accents-spelling-19",
+      "type": "fill",
+      "q": "Hoy no tomo café, tomo ___.",
+      "hint": "(чай)",
+      "answer": [
+        "té"
+      ],
+      "strict": true,
+      "why": "«Чай» — *té* зі знаком, щоб відрізнити від займенника *te* (тебе, тобі)."
+    },
+    {
+      "id": "accents-spelling-20",
+      "type": "fill",
+      "q": "Las ___ de este grupo son muy bonitas.",
+      "hint": "(canción, множина)",
+      "answer": [
+        "canciones"
+      ],
+      "strict": true,
+      "why": "У множині *canción → canciones*: наголос лишився на *o*, а слово на *-s* з наголосом на передостанньому складі знака не потребує. *canciónes* — помилка."
+    },
+    {
+      "id": "accents-spelling-21",
+      "type": "fill",
+      "q": "La reunión es el próximo ___.",
+      "hint": "(понеділок)",
+      "answer": [
+        "lunes"
+      ],
+      "strict": true,
+      "why": "Дні тижня пишемо з малої літери: *el lunes*. Тут рахується написання, тому *Lunes* — помилка."
+    },
+    {
+      "id": "accents-spelling-22",
+      "type": "fill",
+      "q": "Mi amiga Olena es ___.",
+      "hint": "(українка)",
+      "answer": [
+        "ucraniana"
+      ],
+      "strict": true,
+      "why": "Національності пишемо з малої: *ucraniana*. З великої — лише назва країни: *Ucrania*."
+    },
+    {
+      "id": "accents-spelling-23",
+      "type": "order",
+      "words": [
+        "Cómo",
+        "te",
+        "llamas"
+      ],
+      "answer": [
+        "Cómo te llamas"
+      ],
+      "hint": "Як тебе звати?",
+      "why": "Питальне *cómo* — зі знаком наголосу: *¿Cómo te llamas?*"
+    },
+    {
+      "id": "accents-spelling-24",
+      "type": "order",
+      "words": [
+        "Y",
+        "tú",
+        "de",
+        "dónde",
+        "eres"
+      ],
+      "answer": [
+        "Y tú, de dónde eres"
+      ],
+      "hint": "А ти звідки?",
+      "why": "*tú* і *dónde* — зі знаком. На письмі *¿* стоїть після коми, там, де починається питання: *Y tú, ¿de dónde eres?*"
+    },
+    {
+      "id": "accents-spelling-25",
+      "type": "order",
+      "words": [
+        "Hablo",
+        "español",
+        "y",
+        "un",
+        "poco",
+        "de",
+        "inglés"
+      ],
+      "answer": [
+        "Hablo español y un poco de inglés"
+      ],
+      "hint": "Я розмовляю іспанською і трохи англійською.",
+      "why": "Назви мов — з малої літери; *inglés* має знак, бо наголос на останньому складі слова на *-s*."
+    }
+  ]
+}

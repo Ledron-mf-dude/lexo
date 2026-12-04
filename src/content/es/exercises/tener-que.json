@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "tener-que-1",
+      "type": "choice",
+      "q": "Mañana yo ___ que trabajar temprano.",
+      "options": [
+        "tengo",
+        "tienes",
+        "hay",
+        "tiene"
+      ],
+      "answer": 0,
+      "why": "Обов'язок конкретної людини (*yo*) — *tener que*: *Tengo que trabajar temprano* (рано). *tienes* — «ти», *tiene* — «він / вона»; *yo hay que* — помилка: *hay que* людину не називає."
+    },
+    {
+      "id": "tener-que-2",
+      "type": "choice",
+      "q": "En la biblioteca ___ hablar en voz baja: es la norma para todos.",
+      "options": [
+        "hay que",
+        "hay",
+        "tiene",
+        "tener que"
+      ],
+      "answer": 0,
+      "why": "Правило для всіх, без особи — *hay que* + інфінітив. *hay hablar* і *tiene hablar* — без *que*, так не кажуть; *tener que* — інфінітив, а потрібна особова форма."
+    },
+    {
+      "id": "tener-que-3",
+      "type": "choice",
+      "q": "Mi padre ___ que ir al médico.",
+      "options": [
+        "tiene",
+        "tengo",
+        "hay",
+        "tienen"
+      ],
+      "answer": 0,
+      "why": "*mi padre* — «він», тому *tiene que*. *tengo* — «я», *tienen* — «вони»; *Mi padre hay que* — помилка, бо *hay que* не має підмета."
+    },
+    {
+      "id": "tener-que-4",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Necesito un taxi.",
+        "Tengo que un taxi.",
+        "Hay que un taxi.",
+        "Necesito que un taxi."
+      ],
+      "answer": 0,
+      "why": "Потрібна річ (іменник) — *necesitar* + іменник: *Necesito un taxi.* *tener que* і *hay que* потребують інфінітива, а *que* після *necesito* тут зайве."
+    },
+    {
+      "id": "tener-que-5",
+      "type": "choice",
+      "q": "Nosotros ___ que estudiar para el examen.",
+      "options": [
+        "tenemos",
+        "tienen",
+        "hay",
+        "tenéis"
+      ],
+      "answer": 0,
+      "why": "Підмет *nosotros* — *tenemos que*. *tienen* — «вони», *tenéis* — «ви»; *Nosotros hay que* — помилка: з особою — *tener que*."
+    },
+    {
+      "id": "tener-que-6",
+      "type": "choice",
+      "q": "Hoy es domingo y yo no ___ que ir a la oficina.",
+      "options": [
+        "tengo",
+        "hay",
+        "tiene",
+        "tener"
+      ],
+      "answer": 0,
+      "why": "«Мені не треба» — *no tengo que*: заперечення *no* перед *tener*. *yo no hay que* — без особи; *tiene* — «він»; *tener* — інфінітив, а потрібна форма *yo*."
+    },
+    {
+      "id": "tener-que-7",
+      "type": "choice",
+      "q": "Marta, ¿tú ___ que trabajar el sábado?",
+      "options": [
+        "tienes",
+        "tiene",
+        "hay",
+        "tengo"
+      ],
+      "answer": 0,
+      "why": "Підмет *tú* — *tienes que*. *tiene* — «він» чи *usted*; *tengo* — «я»; *tú hay que* — помилка."
+    },
+    {
+      "id": "tener-que-8",
+      "type": "choice",
+      "q": "Esta noche tengo que ___ la cena.",
+      "options": [
+        "preparar",
+        "preparo",
+        "prepara",
+        "preparando"
+      ],
+      "answer": 0,
+      "why": "Після *tener que* — завжди інфінітив: *tengo que preparar la cena.* *preparo, prepara* — особові форми, *preparando* — gerundio."
+    },
+    {
+      "id": "tener-que-9",
+      "type": "choice",
+      "q": "Що означає *No tienes que venir mañana*?",
+      "options": [
+        "Ти не мусиш приходити завтра.",
+        "Тобі не можна приходити завтра.",
+        "Ти не хочеш приходити завтра.",
+        "Ти не можеш прийти завтра."
+      ],
+      "answer": 0,
+      "why": "*no tener que* — «не мусити, не обов'язково»: прийти можна, але не треба. Це не заборона (*no se puede*), не небажання (*no quieres*) і не неможливість (*no puedes*)."
+    },
+    {
+      "id": "tener-que-10",
+      "type": "choice",
+      "q": "Para hablar bien español ___ practicar todos los días.",
+      "options": [
+        "hay que",
+        "hay",
+        "es que",
+        "está que"
+      ],
+      "answer": 0,
+      "why": "Загальна порада, без особи — *hay que* + інфінітив. *hay practicar* — без *que*; *es que* і *está que* так не вживають."
+    },
+    {
+      "id": "tener-que-11",
+      "type": "choice",
+      "q": "Vosotros ___ que llegar a las nueve.",
+      "options": [
+        "tenéis",
+        "tienen",
+        "tienes",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Підмет *vosotros* — *tenéis que*. *tienen* — «вони» чи *ustedes*, *tienes* — «ти»; *Vosotros hay que* — помилка."
+    },
+    {
+      "id": "tener-que-12",
+      "type": "choice",
+      "q": "Estoy muy cansado. ___ descansar.",
+      "options": [
+        "Necesito",
+        "Necesito que",
+        "Tengo",
+        "Hay"
+      ],
+      "answer": 0,
+      "why": "*necesitar* + інфінітив — без *que*: *Necesito descansar.* *Necesito que descansar* — зайве *que*; *Tengo descansar* і *Hay descansar* — без потрібного *que*."
+    },
+    {
+      "id": "tener-que-13",
+      "type": "fill",
+      "q": "Mis hermanos ___ (tener) que limpiar su habitación.",
+      "answer": [
+        "tienen"
+      ],
+      "why": "*mis hermanos* — «вони», тому *tienen que*, з *ie* в корені."
+    },
+    {
+      "id": "tener-que-14",
+      "type": "fill",
+      "q": "Tú ___ (tener) que llamar a tu madre.",
+      "answer": [
+        "tienes"
+      ],
+      "why": "З *tú* — *tienes que*: *Tienes que llamar a tu madre.*"
+    },
+    {
+      "id": "tener-que-15",
+      "type": "fill",
+      "q": "Mañana tengo examen: tengo ___ estudiar.",
+      "hint": "(одне слово)",
+      "answer": [
+        "que"
+      ],
+      "why": "Між *tener* і інфінітивом завжди стоїть *que*: *tengo que estudiar*."
+    },
+    {
+      "id": "tener-que-16",
+      "type": "fill",
+      "q": "Para entrar en el museo ___ que comprar una entrada.",
+      "hint": "(загальне правило, без особи)",
+      "answer": [
+        "hay"
+      ],
+      "why": "Правило для всіх відвідувачів — *hay que*: *hay que comprar una entrada* (квиток)."
+    },
+    {
+      "id": "tener-que-17",
+      "type": "fill",
+      "q": "Yo ___ (necesitar) un ordenador nuevo.",
+      "answer": [
+        "necesito"
+      ],
+      "why": "Потрібна річ — *necesitar* + іменник; з *yo* — *necesito*."
+    },
+    {
+      "id": "tener-que-18",
+      "type": "fill",
+      "q": "Vosotros no ___ (tener) que pagar: es gratis.",
+      "answer": [
+        "tenéis"
+      ],
+      "why": "З *vosotros* — *tenéis*; *no tener que* — «не мусити»: платити не треба, бо *gratis* (безкоштовно)."
+    },
+    {
+      "id": "tener-que-19",
+      "type": "fill",
+      "q": "Ana ___ (tener) que trabajar el sábado.",
+      "answer": [
+        "tiene"
+      ],
+      "why": "*Ana* — «вона», тому *tiene que*."
+    },
+    {
+      "id": "tener-que-20",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "que",
+        "trabajar",
+        "mañana"
+      ],
+      "answer": [
+        "Tengo que trabajar mañana",
+        "Mañana tengo que trabajar"
+      ],
+      "hint": "Завтра мені треба працювати.",
+      "why": "*tener que* + інфінітив; *mañana* може стояти на початку або в кінці."
+    },
+    {
+      "id": "tener-que-21",
+      "type": "order",
+      "words": [
+        "Hay",
+        "que",
+        "comprar",
+        "pan"
+      ],
+      "answer": [
+        "Hay que comprar pan"
+      ],
+      "hint": "Треба купити хліба.",
+      "why": "Загальне «треба» — *hay que* + інфінітив: *Hay que comprar pan.*"
+    },
+    {
+      "id": "tener-que-22",
+      "type": "order",
+      "words": [
+        "No",
+        "tienes",
+        "que",
+        "venir"
+      ],
+      "answer": [
+        "No tienes que venir"
+      ],
+      "hint": "Ти не мусиш приходити.",
+      "why": "*no* стоїть перед *tener*: *No tienes que venir.* — це «не обов'язково», а не заборона."
+    },
+    {
+      "id": "tener-que-23",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermana",
+        "tiene",
+        "que",
+        "estudiar",
+        "hoy"
+      ],
+      "answer": [
+        "Mi hermana tiene que estudiar hoy",
+        "Hoy mi hermana tiene que estudiar"
+      ],
+      "hint": "Сьогодні моїй сестрі треба вчитися.",
+      "why": "*mi hermana* — «вона», тому *tiene que*; *hoy* — на початку або в кінці."
+    },
+    {
+      "id": "tener-que-24",
+      "type": "order",
+      "words": [
+        "Necesitamos",
+        "un",
+        "coche",
+        "nuevo"
+      ],
+      "answer": [
+        "Necesitamos un coche nuevo"
+      ],
+      "hint": "Нам потрібна нова машина.",
+      "why": "Потрібна річ — *necesitar* + іменник, без *que*. Прикметник *nuevo* — після іменника."
+    }
+  ]
+}
