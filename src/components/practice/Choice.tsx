@@ -3,6 +3,7 @@ import { useSpeakOnShow } from '../../lib/speech'
 import type { Grade } from '../../lib/sm2'
 import SpeakButton from '../SpeakButton'
 import type { Card } from '../../lib/session'
+import { termLabel } from '../../lib/study'
 
 const NO_OPTIONS: string[] = []
 
@@ -60,7 +61,7 @@ export default function Choice({ card, onGrade }: Props) {
         <div className="space-y-3">
           <p className="text-xs tracking-widest text-white/55 uppercase">Оберіть переклад</p>
           <p className="flex items-center justify-center gap-2 text-4xl font-light tracking-tight break-words">
-            {card.word.term}
+            {termLabel(card.word)}
             <SpeakButton text={card.word.term} />
           </p>
           {answered && card.word.example && <p className="text-sm text-white/55 italic">{card.word.example}</p>}

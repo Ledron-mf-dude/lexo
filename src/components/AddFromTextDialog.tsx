@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { langConfig, studyLang } from '../lib/lang'
+import { pluralOf, termLabel } from '../lib/study'
 import { count, WORD, WORD_GEN } from '../lib/plural'
 import { useImportWords, type WordInput, type WordWithTags } from '../lib/queries'
 import { playRecording, speak } from '../lib/speech'
@@ -30,6 +32,18 @@ interface Item {
   ipa: string
   pos: string
   audio: string
+  /** German and Spanish nouns, from Wiktionary: the article of the gender and the plural. */
+  article: string
+  plural: string
+}
+
+/** German writes nouns with a capital: a word keeps the case it has in the text (the user can still edit it). */
+const KEEP_CASE = Boolean(langConfig.answers.capitals)
+
+const PLACEHOLDER: Record<string, string> = {
+  en: 'Paste an English text here…',
+  de: 'Fügen Sie hier einen deutschen Text ein…',
+  es: 'Pega aquí un texto en español…',
 }
 
 const clean = (term: string) => term.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()
@@ -53,7 +67,8 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
     loadTopicDictionary().then(setTopics, () => {})
   }, [])
 
-  const mine = useMemo(() => new Map(words.map((w) => [clean(w.term), w])), [words])
+  // A noun's plural is found too: «Tische» in a text is the word Tisch already in the dictionary.
+  const mine = useMemo(() => new Map(words.flatMap((w) => [...(w.plural ? [[clean(w.plural), w] as const] : []), [clean(w.term), w] as const])), [words])
   const phrases = useMemo(() => words.map((w) => w.term).filter((t) => clean(t).includes(' ')), [words])
   const tokens = useMemo(() => tokenize(text), [text])
 
@@ -87,8 +102,8 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
 
   /** The term for a selection: one word in its base form, or a phrase with its first word in the base form. */
   function termFor(from: number, to: number): string {
-    const parts = tokens.slice(from, to + 1).filter((t) => t.word).map((t) => t.text.toLowerCase())
-    parts[0] = lemma(parts[0], inVocabulary)
+    const parts = tokens.slice(from, to + 1).filter((t) => t.word).map((t) => (KEEP_CASE ? t.text : t.text.toLowerCase()))
+    if (!KEEP_CASE) parts[0] = lemma(parts[0], inVocabulary)
     return parts.join(' ')
   }
 
@@ -101,7 +116,7 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
     const hit = items.find((it) => i >= it.from && i <= it.to)
     if (hit) return setItems((list) => list.filter((it) => it !== hit))
     const term = termFor(i, i)
-    const item: Item = { id: nextId.current++, from: i, to: i, term, translation: '', drafts: [], definition: '', example: exampleFor(i), ipa: '', pos: '', audio: '' }
+    const item: Item = { id: nextId.current++, from: i, to: i, term, translation: '', drafts: [], definition: '', example: exampleFor(i), ipa: '', pos: '', audio: '', article: '', plural: '' }
     setItems((list) => [...list, item].sort((a, b) => a.from - b.from))
   }
 
@@ -112,7 +127,7 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
     if (!tokens[j] || items.some((it) => it !== item && j >= it.from && j <= it.to)) return
     const from = side < 0 ? j : item.from
     const to = side > 0 ? j : item.to
-    update(item.id, { from, to, term: termFor(from, to), translation: '', drafts: [], ipa: '', pos: '', audio: '', definition: '' })
+    update(item.id, { from, to, term: termFor(from, to), translation: '', drafts: [], ipa: '', pos: '', audio: '', definition: '', article: '', plural: '' })
   }
 
   function update(id: number, patch: Partial<Item>) {
@@ -142,6 +157,8 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
             ipa: entry.ipa ?? '',
             pos: entry.pos ?? '',
             audio: entry.audio ?? '',
+            article: entry.article ?? '',
+            plural: entry.plural ?? '',
             definition: cur.definition || entry.definition || '',
             example: cur.example || entry.example || '',
           })),
@@ -163,6 +180,7 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
       ipa: it.ipa,
       pos: it.pos,
       audio_url: it.audio,
+      ...(it.article && { article: it.article, plural: it.plural }),
     }))
     importWords.mutate({ words: list, extraTag: '' })
   }
@@ -198,14 +216,15 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
         ) : !picking ? (
           <div className="space-y-3">
             <p className="text-sm text-white/50">
-              Вставте абзац англійською: з документації, статті чи листа. Далі побачите, які слова вже є у словнику, і торкнетеся нових, щоб їх додати.
+              Вставте абзац {langConfig.forms.instr}: з документації, статті чи листа. Далі побачите, які слова вже є у словнику, і торкнетеся нових, щоб їх додати.
             </p>
             <textarea
               rows={8}
               maxLength={MAX_TEXT}
               value={text}
               onChange={(e) => setText(e.target.value)}
-              placeholder="Paste an English text here…"
+              placeholder={PLACEHOLDER[studyLang] ?? ''}
+              lang={studyLang}
               className="field"
             />
             <div className="flex justify-end gap-2">
@@ -269,8 +288,9 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
                     <div className="flex items-center gap-1.5">
                       <input
                         value={it.term}
-                        onChange={(e) => update(it.id, { term: e.target.value, drafts: [], ipa: '', pos: '', audio: '' })}
+                        onChange={(e) => update(it.id, { term: e.target.value, drafts: [], ipa: '', pos: '', audio: '', article: '', plural: '' })}
                         aria-label="Слово"
+                        lang={studyLang}
                         className="field min-w-0 flex-1 py-1.5 font-medium"
                       />
                       <button type="button" onClick={() => extend(it, -1)} title="Додати слово ліворуч" className="rounded-lg px-2 py-1 text-sm text-white/50 hover:bg-white/10 hover:text-white">
@@ -283,8 +303,9 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
                         ✕
                       </button>
                     </div>
-                    {(it.ipa || it.audio) && (
+                    {(it.ipa || it.audio || it.article) && (
                       <p className="flex items-center gap-2 text-sm text-white/60">
+                        {it.article && <span>{termLabel(it)}{it.plural && `, мн. ${pluralOf(it)}`}</span>}
                         {it.ipa && <span className="font-mono">{it.ipa}</span>}
                         <button type="button" onClick={() => (it.audio ? playRecording(it.audio, it.term) : speak(it.term))} className="text-accent hover:underline">
                           ▶

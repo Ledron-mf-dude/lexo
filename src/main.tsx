@@ -10,6 +10,7 @@ import './lib/theme'
 import App from './App.tsx'
 import { deviceDataReady } from './lib/deviceData'
 import { reloadForNewVersion } from './lib/lazyPage'
+import { studyRulesReady } from './lib/study'
 
 // A preloaded chunk of the old version is gone after a deploy: reload once instead of failing.
 window.addEventListener('vite:preloadError', (event) => {
@@ -23,8 +24,12 @@ void deviceDataReady()
 // The app restores scroll itself when going back (Layout), so the browser should not jump on its own.
 history.scrollRestoration = 'manual'
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+const render = () =>
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  )
+// German and Spanish answer rules are a chunk of their own (lib/study.ts); English renders at once, as before.
+if (studyRulesReady) void studyRulesReady.finally(render)
+else render()

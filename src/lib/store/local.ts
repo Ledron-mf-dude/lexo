@@ -13,8 +13,13 @@ import { createStore, delMany, entries, setMany, type UseStore } from 'idb-keyva
  * Without IndexedDB (private mode, blocked storage) the store keeps working in memory for the session.
  */
 
-/** Bumped when the shape of stored records changes; kept in the `meta` pack. */
-export const SCHEMA_VERSION = 1
+/**
+ * Bumped when the shape of stored records changes; kept in the `meta` pack, the cloud `meta` and backup files.
+ * - 1: stages 1–4.
+ * - 2: words may have `article` and `plural` (German and Spanish nouns). Only added fields, so records of version 1
+ *   are read as they are; an older app refuses to sync with a cloud or restore a file of version 2 and asks to reload.
+ */
+export const SCHEMA_VERSION = 2
 
 export interface Rec {
   id: string
@@ -34,6 +39,10 @@ export interface WordRec extends Rec {
   pos: string | null
   audio_url: string | null
   note: string | null
+  /** Noun gender as its article (`der`, `la`), for languages that have articles; absent on other words (schema 2). */
+  article?: string | null
+  /** Plural form of a noun, without the article (`Tische`); absent when unknown (schema 2). */
+  plural?: string | null
   /** Replaces the old `word_tags` table. */
   tagIds: string[]
   /** Creation time, ms. */

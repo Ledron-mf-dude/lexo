@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { WordWithTags } from '../../lib/queries'
 import type { Card } from '../../lib/session'
+import { findOptions } from '../../lib/study'
 import { findInExample } from '../../lib/text'
 
 interface Props {
@@ -28,7 +29,7 @@ export default function Passage({ card, onDone }: Props) {
   const group = card.group ?? NO_WORDS
   const [items] = useState(() =>
     shuffled(group.flatMap((w) => {
-      const blank = w.example ? findInExample(w.term, w.example) : null
+      const blank = w.example ? findInExample(w.term, w.example, findOptions(w)) : null
       return blank ? [{ word: w, blank }] : []
     })),
   )

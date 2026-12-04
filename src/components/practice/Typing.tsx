@@ -1,7 +1,10 @@
-import { useState, type FormEvent } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
+import { langConfig, studyLang } from '../../lib/lang'
+import type { Checked } from '../../lib/langRules'
 import type { Grade } from '../../lib/sm2'
 import type { Card } from '../../lib/session'
-import { checkTyped, type TypedResult } from '../../lib/text'
+import { articleLabel, checkTerm, hasArticles, notesText, termLabel } from '../../lib/study'
+import CharBar from '../CharBar'
 import Verdict from './Verdict'
 
 interface Props {
@@ -9,15 +12,20 @@ interface Props {
   onGrade: (grade: Grade) => void
 }
 
-/** Show the translation, the user types the word. Small typos are accepted with a lower grade. */
+/**
+ * Show the translation, the user types the word. Small typos are accepted with a lower grade. A German or Spanish
+ * noun is typed with its article (`der Tisch`): the gender is learnt with the word.
+ */
 export default function Typing({ card, onGrade }: Props) {
   const { word } = card
   const [value, setValue] = useState('')
-  const [result, setResult] = useState<TypedResult | null>(null)
+  const [checked, setChecked] = useState<Checked | null>(null)
+  const input = useRef<HTMLInputElement>(null)
+  const withArticle = hasArticles && Boolean(word.article)
 
   function submit(e: FormEvent) {
     e.preventDefault()
-    if (result === null && value.trim() !== '') setResult(checkTyped(value, word.term))
+    if (checked === null && value.trim() !== '') setChecked(checkTerm(value, word))
   }
 
   return (
@@ -29,14 +37,18 @@ export default function Typing({ card, onGrade }: Props) {
           {word.definition && <p className="text-sm text-white/55">{word.definition}</p>}
           <p className="text-xs text-white/50">
             {word.term.length} символів, починається на «{word.term[0]}»
+            {withArticle && <span className="block">з артиклем: {langConfig.articles!.join(' / ')}</span>}
           </p>
         </div>
       </div>
 
-      {result === null ? (
+      {checked === null ? (
         <form onSubmit={submit} className="space-y-2">
+          <CharBar target={input} className="sm:justify-center" />
           <input
+            ref={input}
             autoFocus
+            lang={studyLang}
             autoComplete="off"
             autoCapitalize="off"
             spellCheck={false}
@@ -46,7 +58,7 @@ export default function Typing({ card, onGrade }: Props) {
             className="field text-center text-lg"
           />
           <div className="grid grid-cols-2 gap-2">
-            <button type="button" onClick={() => setResult('wrong')} className="btn-ghost">
+            <button type="button" onClick={() => setChecked({ result: 'wrong', notes: [] })} className="btn-ghost">
               Не знаю
             </button>
             <button disabled={value.trim() === ''} className="btn-primary">
@@ -55,7 +67,7 @@ export default function Typing({ card, onGrade }: Props) {
           </div>
         </form>
       ) : (
-        <Verdict result={result} expected={word.term} word={word} onGrade={onGrade} />
+        <Verdict result={checked.result} expected={termLabel(word)} label={articleLabel(checked)} notes={notesText(checked.notes)} word={word} onGrade={onGrade} />
       )}
     </div>
   )

@@ -6,7 +6,8 @@ import TagPicker from '../components/TagPicker'
 import WordOfDay from '../components/WordOfDay'
 import { useProgress, useTags, useWords, type WordWithTags } from '../lib/queries'
 import { canRecognize } from '../lib/recognition'
-import { canSpeak } from '../lib/speech'
+import { canSpeak, useVoiceMissing } from '../lib/speech'
+import NoVoiceNote from '../components/NoVoiceNote'
 import { EXERCISES as ALL_EXERCISES, countSources, pickWords, type Exercise, type SessionConfig, type Source } from '../lib/session'
 import type { Progress } from '../types'
 import { useTitle } from '../lib/useTitle'
@@ -15,7 +16,7 @@ import { matchesLevel, useWordLevels, WORD_LEVELS, type LevelFilter } from '../l
 import { practiceSettingsPref } from '../lib/prefs'
 
 // Listening needs speech synthesis and speaking needs speech recognition; browsers without them do not show those exercises.
-const EXERCISES = ALL_EXERCISES.filter((e) => ((e.value !== 'listen' && e.value !== 'dictation') || canSpeak) && (e.value !== 'speak' || canRecognize))
+const SPOKEN_EXERCISES = ALL_EXERCISES.filter((e) => ((e.value !== 'listen' && e.value !== 'dictation') || canSpeak) && (e.value !== 'speak' || canRecognize))
 
 // Ready-made complexes: every word goes through all of the listed exercises in one session.
 const PRESETS: { title: string; modes: Exercise[] }[] = [
@@ -26,7 +27,7 @@ const PRESETS: { title: string; modes: Exercise[] }[] = [
 
 // Recognising a word comes before producing it; the grid shows the two kinds apart.
 const EXERCISE_GROUPS: { title: string; modes: Exercise[] }[] = [
-  { title: 'Впізнати', modes: ['choice', 'match', 'matchdef', 'flashcard', 'cloze', 'passage'] },
+  { title: 'Впізнати', modes: ['choice', 'match', 'matchdef', 'flashcard', 'gender', 'cloze', 'passage'] },
   { title: 'Відтворити', modes: ['translation', 'gaps', 'scramble', 'listen', 'dictation', 'typing', 'speak'] },
 ]
 
@@ -36,7 +37,7 @@ const MODES_KEY = 'lexo.practice.modes'
 function loadModes(): Exercise[] {
   try {
     const saved = JSON.parse(localStorage.getItem(MODES_KEY) ?? '[]') as string[]
-    return saved.filter((m): m is Exercise => EXERCISES.some((e) => e.value === m))
+    return saved.filter((m): m is Exercise => SPOKEN_EXERCISES.some((e) => e.value === m))
   } catch {
     return []
   }
@@ -62,6 +63,9 @@ interface NavState {
 export default function Practice() {
   useTitle('Практика')
   const nav = (useLocation().state as NavState | null) ?? null
+  // Without a voice for German or Spanish, listening exercises would be silent: they are not offered.
+  const noVoice = useVoiceMissing()
+  const EXERCISES = noVoice ? SPOKEN_EXERCISES.filter((e) => e.value !== 'listen' && e.value !== 'dictation') : SPOKEN_EXERCISES
   const fromArticle = nav?.wordIds && nav.title ? { wordIds: nav.wordIds, title: nav.title } : null
   const words = useWords()
   const tags = useTags()
@@ -150,14 +154,14 @@ export default function Practice() {
     config.modes.length === 0
       ? ''
       : complex
-        ? `Комплекс по порядку: ${config.modes.map((m) => `«${EXERCISES.find((e) => e.value === m)!.label}»`).join(' → ')}. Спершу всі слова в першій вправі, потім усі в наступній (близько ${wordCount * config.modes.length} карток). Розклад повторень оновиться один раз, після останньої вправи.`
+        ? `Комплекс по порядку: ${config.modes.map((m) => `«${SPOKEN_EXERCISES.find((e) => e.value === m)!.label}»`).join(' → ')}. Спершу всі слова в першій вправі, потім усі в наступній (близько ${wordCount * config.modes.length} карток). Розклад повторень оновиться один раз, після останньої вправи.`
         : 'Усі слова — в одній вправі.'
 
   const label = 'text-xs tracking-widest text-white/55 uppercase'
 
   // What the session will be, in one line, so the settings can stay folded away.
   const modesSummary =
-    config.modes.length === 0 ? 'вправи: авто' : complex ? `комплекс із ${count(config.modes.length, EXERCISE_GEN)}` : `«${EXERCISES.find((e) => e.value === config.modes[0])!.label}»`
+    config.modes.length === 0 ? 'вправи: авто' : complex ? `комплекс із ${count(config.modes.length, EXERCISE_GEN)}` : `«${SPOKEN_EXERCISES.find((e) => e.value === config.modes[0])!.label}»`
   const summary = [
     count(wordCount, WORD),
     modesSummary,
@@ -172,6 +176,7 @@ export default function Practice() {
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Практика</h1>
 
       <DailyGoal />
+      <NoVoiceNote />
 
       <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
         {sources.map((s) => (

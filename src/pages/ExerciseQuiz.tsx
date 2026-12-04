@@ -1,6 +1,6 @@
 import { Suspense, use, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
-import { bankOf, correctAnswer, drawDeck, exerciseIds, isCorrectText, isUnseen, itemsOf, prioritize, promptOf, shuffle, loadQuestions, withVariant, type Item, type Question } from '../lib/exercises'
+import { bankOf, checkText, correctAnswer, drawDeck, exerciseIds, isCorrectText, isUnseen, itemsOf, prioritize, promptOf, shuffle, loadQuestions, withVariant, type Item, type Question } from '../lib/exercises'
 import { allMistakes, answerHistory, topicStats, useExerciseLog, useLogAnswer, type LogRow } from '../lib/exerciseLog'
 import { useFocusMode } from '../lib/focusMode'
 import { buildRoute, loadPlacement, topicProgress, topicStatus } from '../lib/learningPath'
@@ -17,7 +17,8 @@ import { useWords } from '../lib/queries'
 import { sentenceDrills } from '../lib/sentenceDrills'
 import { pairTitle, reviewSchedule, reviewSummary } from '../lib/grammarReview'
 import { syncSoon } from '../lib/store/sync'
-import { langConfig, lp } from '../lib/lang'
+import { langConfig, lp, studyLang } from '../lib/lang'
+import CharBar from '../components/CharBar'
 
 const MIXED_DECK_SIZE = 15
 
@@ -30,6 +31,10 @@ const topicDeckSize = (bankSize: number) => {
 export interface Outcome {
   correct: boolean
   given: string
+  /** German, Spanish: a right answer spelled plainly (`ae` for `ä`, no accent) gets this remark. */
+  note?: string
+  /** …and the accepted answer it matched, properly spelled. */
+  spelled?: string
 }
 
 /** Waits for the answer log once (it decides "repeat mistakes"), then keeps the quiz mounted through background refetches. */
@@ -385,7 +390,7 @@ function canOverride(q: Question, outcome: Outcome) {
  */
 function otherAnswers(q: Question, outcome: Outcome): string[] {
   if (q.type !== 'fill' && q.type !== 'order') return []
-  const shown = outcome.correct ? outcome.given : q.answer[0]
+  const shown = outcome.correct ? (outcome.spelled ?? outcome.given) : q.answer[0]
   const out: string[] = []
   for (const a of q.answer) {
     if (/^\(.*\)$|^[—–-]$|^no article$/i.test(a.trim()) || isCorrectText(a, [shown, ...out])) continue
@@ -400,7 +405,8 @@ const AUTO_NEXT_MS = 1500
 /** The verdict after an answer. On a phone it is a sheet at the bottom of the screen, with «Далі» under the thumb. */
 export function Feedback({ q, outcome, last, onNext, onOverride, slug }: FeedbackProps) {
   const [rule, setRule] = useState(false)
-  const auto = autoNextPref.use() === 'on' && outcome.correct && !rule
+  // A remark on the spelling waits to be read, like a wrong answer.
+  const auto = autoNextPref.use() === 'on' && outcome.correct && !outcome.note && !rule
   const [armed, setArmed] = useState(false)
   const hasRule = slug !== undefined && bySlug.has(slug)
   const others = otherAnswers(q, outcome)
@@ -441,7 +447,7 @@ export function Feedback({ q, outcome, last, onNext, onOverride, slug }: Feedbac
     <div className="space-y-3 max-md:fixed max-md:inset-x-0 max-md:bottom-0 max-md:z-20 max-md:max-h-[70dvh] max-md:overflow-y-auto max-md:rounded-t-3xl max-md:border-t max-md:border-white/10 max-md:bg-panel max-md:p-4 max-md:pb-[max(1rem,env(safe-area-inset-bottom))] max-md:shadow-[0_-12px_40px_rgb(0_0_0/0.5)]">
       <div className={`glass rounded-2xl p-4 ${outcome.correct ? 'border-good/40!' : 'border-bad/40!'}`}>
         <div className="flex items-baseline justify-between gap-3">
-          <p className={`text-sm ${outcome.correct ? 'text-good' : 'text-bad'}`}>{outcome.correct ? 'Правильно' : 'Неправильно'}</p>
+          <p className={`text-sm ${outcome.correct ? 'text-good' : 'text-bad'}`}>{outcome.correct ? (outcome.note ? 'Правильно із зауваженням' : 'Правильно') : 'Неправильно'}</p>
           {hasRule && (
             <button onClick={() => setRule(true)} className="text-sm text-accent hover:underline">
               Правило
@@ -463,9 +469,15 @@ export function Feedback({ q, outcome, last, onNext, onOverride, slug }: Feedbac
           </div>
         ) : solved(q) ? (
           // The whole sentence with the right answer in place reads better than the answer alone; a right typed answer is shown as typed.
-          <p className="mt-1 text-lg">{solved(q, outcome.correct && q.type === 'fill' ? outcome.given : undefined)}</p>
+          <p className="mt-1 text-lg">{solved(q, outcome.correct && q.type === 'fill' ? (outcome.spelled ?? outcome.given) : undefined)}</p>
         ) : (
           !outcome.correct && <p className="mt-1 text-lg">{correctAnswer(q)}</p>
+        )}
+        {outcome.note && (
+          <p className="mt-1 text-sm text-white/65">
+            {outcome.spelled && q.type === 'fix' && <span className="block text-base text-white/80">Пишеться: {outcome.spelled}</span>}
+            {outcome.note}
+          </p>
         )}
         {others.length > 0 && <p className="mt-1 text-sm text-white/50">Також правильно: {others.join(' · ')}</p>}
         {q.why && (
@@ -615,14 +627,18 @@ function FillQ({ q, outcome, onAnswer }: QProps<Extract<Question, { type: 'fill'
   }, [])
   function submit(e: FormEvent) {
     e.preventDefault()
-    if (!outcome && value.trim() !== '') onAnswer({ correct: isCorrectText(value, q.answer), given: value.trim() })
+    if (outcome || value.trim() === '') return
+    const v = checkText(value, q.answer)
+    onAnswer({ correct: v.correct, given: value.trim(), ...(v.note && { note: v.note, spelled: v.spelled }) })
   }
   return (
     <div className="space-y-3">
       <Prompt text={q.q} hint={q.hint} />
       <form onSubmit={submit} className="space-y-2">
+        {!outcome && <CharBar target={input} className="sm:justify-center" />}
         <input
           ref={input}
+          lang={studyLang}
           disabled={outcome !== null}
           autoComplete="off"
           autoCapitalize="off"
@@ -751,7 +767,8 @@ function FixQ({ q, outcome, onAnswer }: QProps<Extract<Question, { type: 'fix' }
   function submit(e: FormEvent) {
     e.preventDefault()
     if (outcome || value.trim() === '') return
-    onAnswer({ correct: !q.showRight && isCorrectText(value, q.answer), given: q.showRight ? 'Є помилка' : value.trim() })
+    const v = q.showRight ? { correct: false } : checkText(value, q.answer)
+    onAnswer({ correct: v.correct, given: q.showRight ? 'Є помилка' : value.trim(), ...('note' in v && v.note && { note: v.note, spelled: v.spelled }) })
   }
 
   return (
@@ -774,8 +791,10 @@ function FixQ({ q, outcome, onAnswer }: QProps<Extract<Question, { type: 'fix' }
       ) : (
         <form onSubmit={submit} className="space-y-2">
           <p className="text-center text-sm text-white/60">Виправте речення</p>
+          {!outcome && <CharBar target={input} className="sm:justify-center" />}
           <input
             ref={input}
+            lang={studyLang}
             disabled={outcome !== null}
             autoComplete="off"
             autoCapitalize="off"

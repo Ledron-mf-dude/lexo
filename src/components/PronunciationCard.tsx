@@ -70,6 +70,11 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
             if (entry.audio) fill.audio_url = entry.audio
             if (!w.definition?.trim() && entry.definition) fill.definition = entry.definition
             if (!w.example?.trim() && entry.example) fill.example = entry.example
+            // German and Spanish nouns: the gender and the plural, unless the user gave them.
+            if (!w.article && entry.article) {
+              fill.article = entry.article
+              if (!w.plural && entry.plural) fill.plural = entry.plural
+            }
             if (Object.keys(fill).length > 1) {
               pending.push(fill)
               progress.found++

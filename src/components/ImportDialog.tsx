@@ -1,5 +1,6 @@
 import { useState, type ChangeEvent } from 'react'
 import { ACCEPTED_FILES, parseFiles, parsePasted, type ParseResult } from '../lib/importFormats'
+import { langConfig } from '../lib/lang'
 import { useImportWords } from '../lib/queries'
 import { loadTopicDictionary, suggestTags } from '../lib/tagTaxonomy'
 import { fillFor, loadWordDetails } from '../lib/wordDetails'
@@ -153,7 +154,7 @@ export default function ImportDialog({ onClose }: Props) {
                   </p>
                   <p>
                     Рядків {parsed.totalRows}, слів до імпорту <b>{words.length}</b>
-                    {parsed.swapped && <span className="text-white/60"> · стовпці переставлено: англійське слово першим</span>}
+                    {parsed.swapped && <span className="text-white/60"> · стовпці переставлено: {langConfig.forms.neut} слово першим</span>}
                   </p>
                   {parsed.merged.length > 0 && (
                     <p className="text-white/50">
@@ -189,7 +190,7 @@ export default function ImportDialog({ onClose }: Props) {
                   </label>
                   <label className="flex cursor-pointer items-center gap-2">
                     <input type="checkbox" checked={autoDetails} onChange={(e) => setAutoDetails(e.target.checked)} className="size-4 accent-accent" />
-                    Додати пояснення англійською і приклад, де слово відоме
+                    Додати пояснення {langConfig.forms.instr} і приклад, де слово відоме
                   </label>
                   {hasFileTags && (
                     <label className="flex cursor-pointer items-center gap-2">

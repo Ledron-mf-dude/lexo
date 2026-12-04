@@ -1,8 +1,11 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { langConfig, studyLang } from '../../lib/lang'
+import { foldedWords, notesText } from '../../lib/study'
 import type { Grade } from '../../lib/sm2'
 import type { Card } from '../../lib/session'
 import { speak } from '../../lib/speech'
 import type { TypedResult } from '../../lib/text'
+import CharBar from '../CharBar'
 import Verdict from './Verdict'
 
 interface Props {
@@ -35,6 +38,7 @@ export default function Dictation({ card, onGrade }: Props) {
   const sentence = card.word.example ?? ''
   const [value, setValue] = useState('')
   const [result, setResult] = useState<TypedResult | null>(null)
+  const input = useRef<HTMLTextAreaElement>(null)
 
   useEffect(() => {
     speak(sentence)
@@ -44,9 +48,13 @@ export default function Dictation({ card, onGrade }: Props) {
     e.preventDefault()
     if (result || value.trim() === '') return
     const expected = wordsOf(sentence)
-    const errors = wordErrors(wordsOf(value), expected)
+    const typed = wordsOf(value)
+    const raw = wordErrors(typed, expected)
+    // German and Spanish: «Strasse» for «Straße», «como» for «cómo» are the same word, with a remark.
+    const folds = langConfig.answers.folds
+    const errors = raw > 0 && folds ? wordErrors(foldedWords(typed), foldedWords(expected)) : raw
     // One slip per ~7 words is «almost»: the ear caught the sentence, the spelling needs another look.
-    setResult(errors === 0 ? 'exact' : errors <= Math.max(1, Math.round(expected.length / 7)) ? 'typo' : 'wrong')
+    setResult(raw === 0 ? 'exact' : errors === 0 ? 'note' : errors <= Math.max(1, Math.round(expected.length / 7)) ? 'typo' : 'wrong')
   }
 
   return (
@@ -71,7 +79,10 @@ export default function Dictation({ card, onGrade }: Props) {
 
       {result === null ? (
         <form onSubmit={submit} className="space-y-2">
+          <CharBar target={input} className="sm:justify-center" />
           <textarea
+            ref={input}
+            lang={studyLang}
             rows={2}
             value={value}
             onChange={(e) => setValue(e.target.value)}
@@ -96,7 +107,7 @@ export default function Dictation({ card, onGrade }: Props) {
       ) : (
         <>
           {result !== 'exact' && value.trim() && <p className="text-center text-sm text-white/60">Ви написали: «{value.trim()}»</p>}
-          <Verdict result={result} expected={sentence} onGrade={onGrade} typoLabel="Майже — одне-два слова відрізняються" />
+          <Verdict result={result} expected={sentence} notes={result === 'note' ? notesText(['spelling']) : []} onGrade={onGrade} typoLabel="Майже — одне-два слова відрізняються" />
         </>
       )}
     </div>

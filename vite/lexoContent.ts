@@ -10,7 +10,9 @@ import { parseTexts, type TextContent } from '../src/lib/content/reading.ts'
  * `src/content/<lang>/` (two lowercase letters) with `grammar/`, `exercises/`, `reading/`, `placement.json`,
  * `route.json` and `pairs.json`; any of them may be missing while a language is being written.
  *
- *  - `virtual:lexo/packs`        the languages that have content and a loader per language (tiny, in the main bundle);
+ *  - `virtual:lexo/packs`        the languages that have content, a loader per language and `contentSections` (how
+ *                                many grammar articles and reading texts each has, so a vocabulary-only language
+ *                                hides those sections without loading its pack; tiny, in the main bundle);
  *  - `virtual:lexo/<lang>/pack`  one language: article metadata, question ids per topic, reading-text metadata, the
  *                                placement list, the course order and the contrast pairs, with a loader per article,
  *                                bank and text and for full-text search (lib/langContent.ts loads it once per page);
@@ -125,8 +127,13 @@ export function lexoContent(root = process.cwd()): Plugin {
       const path = id.slice(RESOLVED.length)
       if (path === 'packs') {
         const langs = languages()
+        // How many articles and texts each language has, so a language with vocabulary only can hide those sections
+        // without loading its pack.
+        const countMd = (dir: string) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.md')).length : 0)
+        const sections = Object.fromEntries(langs.map((l) => [l, { grammar: countMd(join(contentDir, l, 'grammar')), reading: countMd(join(contentDir, l, 'reading')) }]))
         return [
           `export const contentLangs = ${JSON.stringify(langs)}`,
+          `export const contentSections = ${JSON.stringify(sections)}`,
           `export const packs = {${langs.map((l) => `${l}: () => import(${JSON.stringify(`${PREFIX}${l}/pack`)})`).join(',\n')}}`,
         ].join('\n')
       }

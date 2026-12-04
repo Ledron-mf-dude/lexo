@@ -3,6 +3,7 @@ import { useSpeakOnShow } from '../../lib/speech'
 import { intervalLabel, type Grade, type SrsState } from '../../lib/sm2'
 import SpeakButton from '../SpeakButton'
 import type { Card } from '../../lib/session'
+import { pluralOf, termLabel } from '../../lib/study'
 
 interface Props {
   card: Card
@@ -21,8 +22,10 @@ const grades: { grade: Grade; label: string; style: string }[] = [
 export default function Flashcard({ card, state, onGrade }: Props) {
   const [revealed, setRevealed] = useState(false)
   const { word, reverse } = card
-  const front = reverse ? word.translation : word.term
-  const back = reverse ? word.term : word.translation
+  // A German or Spanish noun shows its article: «der Tisch».
+  const front = reverse ? word.translation : termLabel(word)
+  const back = reverse ? termLabel(word) : word.translation
+  const plural = pluralOf(word)
   // The English side is the front, or the back once revealed (reverse cards).
   const englishShown = !reverse || revealed
   useSpeakOnShow(word.term, englishShown)
@@ -59,6 +62,7 @@ export default function Flashcard({ card, state, onGrade }: Props) {
             <div className="space-y-2 border-t border-white/10 pt-4">
               <p className="text-2xl text-accent break-words">{back}</p>
               {reverse && word.ipa && <p className="font-mono text-sm text-white/60">{word.ipa}</p>}
+              {plural && <p className="text-sm text-white/55">мн. {plural}</p>}
               {word.definition && <p className="text-sm text-white/50">{word.definition}</p>}
               {word.example && <p className="text-sm text-white/55 italic">{word.example}</p>}
               {word.note && <p className="text-sm text-accent/80">💡 {word.note}</p>}

@@ -14,6 +14,9 @@ import type { Collection, Rec, Records } from './local'
  * (stage 4) and are now the `device` collection. A file still carries the English ones in the old `device` map, so
  * an app from before stage 4 restores them; a file without the `device` collection (made before stage 4) is read
  * from that map. Both are additions an older app ignores, so the version stays 1.
+ *
+ * `schema` is the store's SCHEMA_VERSION (lib/store/local.ts). A file of schema 1 (before German and Spanish nouns)
+ * is read as it is; an app refuses a file of a newer schema than its own.
  */
 
 export const BACKUP_FORMAT = 'lexo-backup'
@@ -48,7 +51,9 @@ const bool = (v: unknown) => typeof v === 'boolean'
 
 /** Fields a live record of each collection must have; a tombstone needs only `id` and `u`. */
 const VALID: { [C in Collection]: (r: Record<string, unknown>) => boolean } = {
-  words: (r) => str(r.lang) && str(r.term) && str(r.translation) && Array.isArray(r.tagIds) && r.tagIds.every(str) && num(r.created) && strOrNull(r.definition) && strOrNull(r.example),
+  // `article` and `plural` came with schema 2 and are absent from older files.
+  words: (r) =>
+    str(r.lang) && str(r.term) && str(r.translation) && Array.isArray(r.tagIds) && r.tagIds.every(str) && num(r.created) && strOrNull(r.definition) && strOrNull(r.example) && strOrNull(r.article) && strOrNull(r.plural),
   tags: (r) => str(r.name) && strOrNull(r.color),
   progress: (r) => num(r.ease_factor) && num(r.interval_days) && num(r.repetitions) && str(r.due_at) && num(r.recall_ease_factor),
   reviews: (r) => str(r.wordId) && str(r.mode) && bool(r.correct) && num(r.at),

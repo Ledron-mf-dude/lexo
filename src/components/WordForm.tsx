@@ -4,6 +4,9 @@ import { playRecording, speak } from '../lib/speech'
 import { lookupOnline, posLabel, type OnlineEntry } from '../lib/wiktionary'
 import { BUILT_IN, loadTopicDictionary, suggestTags, type TopicDictionary } from '../lib/tagTaxonomy'
 import { fillFor, loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
+import { langConfig, studyLang } from '../lib/lang'
+import { hasArticles, splitTerm } from '../lib/study'
+import CharBar from './CharBar'
 import TagInput from './TagInput'
 
 interface Props {
@@ -25,6 +28,11 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
   // Wiktionary entry for the typed word: looked up a moment after typing stops, kept only while the term still matches.
   const [online, setOnline] = useState<{ term: string; entry: OnlineEntry | null } | null>(null)
   const term = form.term.trim()
+  // «der Tisch, -e» typed as the term: the dictionaries are asked about «Tisch» (it is split on saving, lib/queries.ts).
+  const split = hasArticles && !form.article ? splitTerm(term) : null
+  const lookupTerm = split?.term ?? term
+  /** Which study-language field the letter bar sits under (German, Spanish). */
+  const [typing, setTyping] = useState<'term' | 'example'>('term')
 
   useEffect(() => {
     loadTopicDictionary().then(setDict, () => {})
@@ -32,11 +40,11 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
   }, [])
 
   useEffect(() => {
-    if (term.length < 2 || !navigator.onLine) return
+    if (lookupTerm.length < 2 || !navigator.onLine) return
     let live = true
     const t = setTimeout(() => {
-      lookupOnline(term).then(
-        (entry) => live && setOnline({ term, entry }),
+      lookupOnline(lookupTerm).then(
+        (entry) => live && setOnline({ term: lookupTerm, entry }),
         () => {}, // offline or Wiktionary unavailable: the form works as before
       )
     }, 600)
@@ -44,14 +52,18 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
       live = false
       clearTimeout(t)
     }
-  }, [term])
+  }, [lookupTerm])
 
-  const entry = online?.term === term ? online.entry : null
+  const entry = online?.term === lookupTerm ? online.entry : null
   // A changed word keeps nothing of the old one's pronunciation.
   const sameWord = term === (initial?.term ?? '').trim()
   const ipa = (sameWord && form.ipa) || entry?.ipa || ''
   const pos = (sameWord && form.pos) || entry?.pos || ''
   const audio = (sameWord && form.audio_url) || entry?.audio || ''
+  // Gender and plural of a German or Spanish noun: the user's choice, else what the typed term says («der Tisch, -e»),
+  // else Wiktionary's. Shown in the fields, so a wrong guess is seen and changed before saving.
+  const article = form.article ?? split?.article ?? (sameWord ? undefined : entry?.article) ?? ''
+  const plural = form.plural ?? split?.plural ?? (sameWord ? undefined : entry?.plural) ?? ''
 
   // Empty definition or example: the built-in dictionary (plain English) first, Wiktionary for the rest. Filled only on a tap.
   const local = details && term ? fillFor(form, details) : null
@@ -72,7 +84,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
   // Transcription, part of speech and recording are not the user's writing: they are saved with the word without asking.
   function submit(e: FormEvent) {
     e.preventDefault()
-    onSubmit({ ...form, ipa, pos, audio_url: audio })
+    onSubmit({ ...form, ...(split && { term: split.term }), ipa, pos, audio_url: audio, ...(hasArticles && { article, plural: article ? plural : '' }) })
   }
 
   return (
@@ -86,11 +98,37 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         <input
           required
           autoFocus
-          placeholder="Слово"
+          placeholder={hasArticles ? `Слово (можна з артиклем: ${langConfig.articles?.[0]} …)` : 'Слово'}
           value={form.term}
           onChange={(e) => set('term', e.target.value)}
+          onFocus={() => setTyping('term')}
+          lang={studyLang}
           className="field"
         />
+        {typing === 'term' && <CharBar className="mx-0! px-0!" />}
+        {hasArticles && (
+          <div className="flex gap-2">
+            <select value={article} onChange={(e) => set('article', e.target.value)} aria-label="Рід (артикль)" className="field w-auto shrink-0">
+              <option value="">не іменник</option>
+              {langConfig.articles?.map((a) => (
+                <option key={a} value={a}>
+                  {a}
+                </option>
+              ))}
+            </select>
+            {article && (
+              <input
+                placeholder="Множина (необов'язково)"
+                value={plural}
+                onChange={(e) => set('plural', e.target.value)}
+                onFocus={() => setTyping('term')}
+                lang={studyLang}
+                aria-label="Множина"
+                className="field min-w-0 flex-1"
+              />
+            )}
+          </div>
+        )}
         <input
           required
           placeholder="Переклад"
@@ -129,7 +167,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         )}
         <textarea
           rows={2}
-          placeholder="Пояснення англійською простими словами (необов'язково)"
+          placeholder={`Пояснення ${langConfig.forms.instr} простими словами (необов'язково)`}
           value={form.definition}
           onChange={(e) => set('definition', e.target.value)}
           className="field"
@@ -139,8 +177,11 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
           placeholder="Приклад речення (необов'язково)"
           value={form.example}
           onChange={(e) => set('example', e.target.value)}
+          onFocus={() => setTyping('example')}
+          lang={studyLang}
           className="field"
         />
+        {typing === 'example' && <CharBar className="mx-0! px-0!" />}
         <textarea
           rows={2}
           placeholder="Асоціація або підказка: як запам'ятати (необов'язково)"

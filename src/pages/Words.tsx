@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { hasArticles, pluralOf } from '../lib/study'
 import { Link, useLocation } from 'react-router-dom'
 import AddFromImageDialog from '../components/AddFromImageDialog'
 import AddFromTextDialog from '../components/AddFromTextDialog'
@@ -125,6 +126,8 @@ export default function Words() {
       pos: w.pos ?? '',
       ...('note' in w && { note: w.note ?? '' }),
       audio_url: w.audio_url ?? '',
+      ...(w.article && { article: w.article }),
+      ...(w.plural && { plural: w.plural }),
       tagNames: w.tagIds.map((id) => tagById.get(id)?.name).filter((n): n is string => Boolean(n)),
     })
   }
@@ -249,7 +252,10 @@ export default function Words() {
                     aria-expanded={expanded}
                     className="flex min-w-0 flex-1 flex-col py-1.5 text-left sm:flex-row sm:items-baseline sm:gap-3"
                   >
-                    <span className="max-w-full truncate font-medium sm:max-w-[45%] sm:shrink-0">{w.term}</span>
+                    <span className="max-w-full truncate font-medium sm:max-w-[45%] sm:shrink-0">
+                      {hasArticles && w.article && <span className="font-light text-white/55">{w.article} </span>}
+                      {w.term}
+                    </span>
                     <span className="min-w-0 truncate text-sm font-light text-white/55 sm:text-base">{w.translation}</span>
                   </button>
                   {levelOf(w.term, levels) && (
@@ -262,10 +268,11 @@ export default function Words() {
                 </div>
                 {expanded && (
                   <div className="space-y-2 px-3 pb-3 text-sm">
-                    {(w.ipa || w.pos) && (
+                    {(w.ipa || w.pos || pluralOf(w)) && (
                       <p className="flex flex-wrap gap-x-2 text-white/60">
                         {w.ipa && <span className="font-mono text-white/65">{w.ipa}</span>}
                         {w.pos && <span>{posLabel(w.pos)}</span>}
+                        {pluralOf(w) && <span>мн. {pluralOf(w)}</span>}
                       </p>
                     )}
                     {w.definition && <p className="text-white/55">{w.definition}</p>}

@@ -3,6 +3,7 @@ import type { PracticeMode, Progress, Tag, Word } from '../types'
 import { setRecordings } from './speech'
 import { all, get, newId, patch, put, ready, remove, type WordRec } from './store/local'
 import { addWords, deleteWords, ensureTags, langWords, liveWordIds, toProgress, toTag, toWord, type WordWithTags } from './store/model'
+import { splitTerm } from './study'
 import { builtInColor } from './tagTaxonomy'
 
 /**
@@ -25,6 +26,19 @@ export interface WordInput {
   audio_url?: string
   /** Personal hint; undefined leaves it as it is. */
   note?: string
+  /**
+   * German and Spanish nouns: the article (gender) and the plural; undefined leaves them as they are, '' clears them.
+   * A term typed with its article («der Tisch, -e») is split into these when no article is given.
+   */
+  article?: string
+  plural?: string
+}
+
+/** The term, article and plural to store: a noun typed with its article is split (lib/study.ts `splitTerm`). */
+function nounFields(input: Pick<WordInput, 'term' | 'article' | 'plural'>): { term: string; article?: string; plural?: string } {
+  const split = input.article ? null : splitTerm(input.term)
+  if (!split) return { term: input.term, article: input.article, plural: input.plural }
+  return { term: split.term, article: split.article ?? '', plural: input.plural?.trim() || split.plural || '' }
 }
 
 /** Newest first; words of one import share their creation time, so term and id keep the order stable. */
@@ -63,8 +77,9 @@ const orNull = (s: string) => s.trim() || null
 export function useSaveWord() {
   return useMutation({
     mutationFn: async (input: WordInput) => {
+      const noun = nounFields(input)
       const fields = {
-        term: input.term.trim(),
+        term: noun.term.trim(),
         translation: input.translation.trim(),
         definition: orNull(input.definition),
         example: orNull(input.example),
@@ -72,6 +87,8 @@ export function useSaveWord() {
         ...(input.pos !== undefined && { pos: orNull(input.pos) }),
         ...(input.audio_url !== undefined && { audio_url: orNull(input.audio_url) }),
         ...(input.note !== undefined && { note: orNull(input.note) }),
+        ...(noun.article !== undefined && { article: orNull(noun.article) }),
+        ...(noun.plural !== undefined && { plural: orNull(noun.plural) }),
       }
       const tagIds = [...new Set(ensureTags(input.tagNames))]
       if (input.id) patch('words', [{ id: input.id, ...fields, tagIds }])
@@ -113,7 +130,9 @@ export function useImportWords() {
       await ready()
       const existing = new Set(langWords().map((w) => w.term.toLowerCase()))
       const fresh: WordInput[] = []
-      for (const w of args.words) {
+      for (const input of args.words) {
+        // «der Tisch, -e» in a list is the noun Tisch with its article and plural.
+        const w = { ...input, ...nounFields(input) }
         const key = w.term.toLowerCase()
         if (existing.has(key)) continue
         existing.add(key)
@@ -140,6 +159,8 @@ export function useImportWords() {
             ipa: w.ipa || null,
             pos: w.pos || null,
             audio_url: w.audio_url || null,
+            article: w.article || null,
+            plural: w.plural || null,
             tagIds: [...new Set(w.tagNames.map((n) => tagIdByName.get(n)!))],
           })),
           created,
@@ -254,7 +275,7 @@ export function useTagActions() {
 }
 
 /** Fields to write into a word (only the empty ones are filled by callers). */
-export type WordFill = { id: string } & Partial<Pick<Word, 'definition' | 'example' | 'audio_url' | 'ipa' | 'pos'>>
+export type WordFill = { id: string } & Partial<Pick<Word, 'definition' | 'example' | 'audio_url' | 'ipa' | 'pos' | 'article' | 'plural'>>
 
 /** Updates the given fields of several words. */
 export async function updateWords(fills: WordFill[]) {

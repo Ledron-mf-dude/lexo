@@ -3,7 +3,8 @@ import { NavLink, Outlet, useLocation, useNavigationType } from 'react-router-do
 import ErrorBoundary from './ErrorBoundary'
 import GuestDataHint from './GuestDataHint'
 import OfflineBanner from './OfflineBanner'
-import { lp } from '../lib/lang'
+import LangSwitcher from './LangSwitcher'
+import { hasGrammar, hasReading, lp } from '../lib/lang'
 
 /** Pages that show the guest's «keep your data» hint: the start pages, not quizzes or articles. */
 const HINT_PAGES = new Set(['/practice', '/words', lp('/grammar')])
@@ -11,10 +12,11 @@ const HINT_PAGES = new Set(['/practice', '/words', lp('/grammar')])
 const navItems = [
   { to: '/practice', label: 'Практика', icon: '◐' },
   { to: '/words', label: 'Слова', icon: '☰' },
-  { to: lp('/grammar'), label: 'Граматика', icon: '§' },
-  { to: lp('/reading'), label: 'Читання', icon: '¶' },
+  { to: lp('/grammar'), label: 'Граматика', icon: '§', show: hasGrammar },
+  { to: lp('/reading'), label: 'Читання', icon: '¶', show: hasReading },
   { to: '/stats', label: 'Статистика', icon: '▤' },
-]
+  // A language with vocabulary only (German and Spanish for now) has no grammar or reading tab.
+].filter((item) => item.show !== false)
 
 /** A new page opens at the top; Back returns to where the previous page was scrolled (e.g. the grammar list). */
 function ScrollRestoration() {
@@ -61,6 +63,7 @@ export default function Layout() {
       <ScrollRestoration />
       <nav className="app-nav glass max-md:bg-panel! fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-10 flex justify-around rounded-3xl p-1.5 md:sticky md:top-6 md:w-20 md:flex-col lg:w-48 md:justify-start md:gap-1 md:self-start">
         <span className="hidden bg-gradient-to-r from-accent to-accent-alt bg-clip-text pt-2 pb-3 text-center text-lg font-light text-transparent md:block lg:px-3 lg:text-left lg:text-2xl">Lexo</span>
+        <LangSwitcher align="left" className="mb-2 hidden justify-center md:flex lg:justify-start lg:px-3" />
         {navItems.map((item) => (
           <NavLink
             key={item.to}
@@ -88,9 +91,12 @@ export default function Layout() {
 
       <header className="app-header flex items-center justify-between px-4 pt-[max(1rem,env(safe-area-inset-top))] md:hidden">
         <span className="bg-gradient-to-r from-accent to-accent-alt bg-clip-text text-xl font-light text-transparent">Lexo</span>
-        <NavLink to="/account" aria-label="Акаунт" className="-m-2 grid size-10 place-items-center text-lg text-white/50 hover:text-white">
-          ⚙
-        </NavLink>
+        <span className="flex items-center gap-2">
+          <LangSwitcher />
+          <NavLink to="/account" aria-label="Акаунт" className="-mr-2 grid size-10 place-items-center text-lg text-white/50 hover:text-white">
+            ⚙
+          </NavLink>
+        </span>
       </header>
 
       <main className="app-main min-w-0 flex-1 px-4 pt-4 pb-28 md:p-0">

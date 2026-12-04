@@ -1,4 +1,4 @@
-import { contentLangs } from 'virtual:lexo/packs'
+import { contentLangs, contentSections } from 'virtual:lexo/packs'
 import { getAccent } from './accent'
 
 /**
@@ -20,12 +20,16 @@ export interface AnswerRules {
   folds?: Record<string, string>
   /** Characters ignored in answers (Spanish `¿ ¡`). */
   ignore?: string
+  /** Nouns are capitalised (German): a typed word that lost a capital is right with a remark. */
+  capitals?: boolean
 }
 
 export interface LangConfig {
   code: Lang
   /** Name in Ukrainian: «Англійська». */
   name: string
+  /** The name in the phrases of the interface: «англійською», «англійського (голосу)», «англійське (слово)». */
+  forms: { instr: string; gen: string; neut: string }
   /** BCP-47 codes of the browser voice, preferred first. English follows `lib/accent.ts` (`speechCodes`). */
   speech: string[]
   /** BCP-47 code of speech recognition, also the language of an utterance when no voice of the language is found. */
@@ -57,6 +61,7 @@ export const LANGS: Record<Lang, LangConfig> = {
   en: {
     code: 'en',
     name: 'Англійська',
+    forms: { instr: 'англійською', gen: 'англійського', neut: 'англійське' },
     speech: ['en-GB', 'en-US'],
     recognition: 'en-US',
     languageTool: 'en-GB',
@@ -70,6 +75,7 @@ export const LANGS: Record<Lang, LangConfig> = {
   de: {
     code: 'de',
     name: 'Німецька',
+    forms: { instr: 'німецькою', gen: 'німецького', neut: 'німецьке' },
     speech: ['de-DE', 'de-AT', 'de-CH'],
     recognition: 'de-DE',
     languageTool: 'de-DE',
@@ -78,12 +84,13 @@ export const LANGS: Record<Lang, LangConfig> = {
     wiktionary: 'German',
     chars: ['ä', 'ö', 'ü', 'ß'],
     articles: ['der', 'die', 'das'],
-    answers: { contractions: false, folds: { ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' } },
+    answers: { contractions: false, folds: { ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' }, capitals: true },
     features: { accent: false, verbDrills: false, writing: false, morphology: false },
   },
   es: {
     code: 'es',
     name: 'Іспанська',
+    forms: { instr: 'іспанською', gen: 'іспанського', neut: 'іспанське' },
     speech: ['es-ES', 'es-MX', 'es-US'],
     recognition: 'es-ES',
     languageTool: 'es',
@@ -92,7 +99,8 @@ export const LANGS: Record<Lang, LangConfig> = {
     wiktionary: 'Spanish',
     chars: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
     articles: ['el', 'la'],
-    answers: { contractions: false, folds: { á: 'a', é: 'e', í: 'i', ó: 'o', ú: 'u' }, ignore: '¿¡' },
+    // ñ is a letter of its own (año, ano), so it is not folded; the accents and the diaeresis are.
+    answers: { contractions: false, folds: { á: 'a', é: 'e', í: 'i', ó: 'o', ú: 'u', ü: 'u' }, ignore: '¿¡' },
     features: { accent: false, verbDrills: false, writing: false, morphology: false },
   },
 }
@@ -148,6 +156,13 @@ function decide(): Lang {
 export const studyLang: Lang = decide()
 
 export const langConfig: LangConfig = LANGS[studyLang]
+
+/**
+ * Whether the study language has grammar articles / reading texts yet. A language may start with vocabulary only
+ * (German and Spanish in stage 5): the sections are then left out of the navigation, and their addresses show «скоро».
+ */
+export const hasGrammar = (contentSections[studyLang]?.grammar ?? 0) > 0
+export const hasReading = (contentSections[studyLang]?.reading ?? 0) > 0
 
 /** Makes another language the study language and reloads the page into `path` (a route such as `/de/grammar`). */
 export function switchLang(lang: Lang, path = '/practice') {

@@ -2,11 +2,18 @@ import QuizSettings from '../components/QuizSettings'
 import CloudAccount from '../components/CloudAccount'
 import DataSafety from '../components/DataSafety'
 import { useTags, useWords } from '../lib/queries'
-import { canSpeak, setAutoSpeak, speak, useAutoSpeak } from '../lib/speech'
+import { canSpeak, setAutoSpeak, speak, useAutoSpeak, useVoiceMissing } from '../lib/speech'
 import { useTitle } from '../lib/useTitle'
 import { setAccent, useAccent } from '../lib/accent'
-import { availableLangs, langConfig, LANGS, studyLang, switchLang } from '../lib/lang'
+import NoVoiceNote from '../components/NoVoiceNote'
+import { availableLangs, hasGrammar, langConfig, LANGS, studyLang, switchLang } from '../lib/lang'
 import { setTheme, themePref } from '../lib/theme'
+
+/** A sentence to try the voice of a language without the British / American choice. */
+const SAMPLE: Partial<Record<string, string>> = {
+  de: 'Hallo! So klingen die Wörter. Der Tisch, die Straße, das Mädchen.',
+  es: '¡Hola! Así suenan las palabras. La canción, el niño, el año.',
+}
 
 export default function Account() {
   useTitle('Акаунт')
@@ -15,6 +22,7 @@ export default function Account() {
   const autoSpeak = useAutoSpeak()
   const accent = useAccent()
   const theme = themePref.use()
+  const noVoice = useVoiceMissing()
 
   return (
     <section className="page-text space-y-5">
@@ -90,14 +98,22 @@ export default function Account() {
               </button>
             </>
           )}
+          {!langConfig.features.accent && !noVoice && SAMPLE[studyLang] && (
+            <button onClick={() => speak(SAMPLE[studyLang]!)} className="btn-ghost text-sm">
+              Перевірити звук
+            </button>
+          )}
         </div>
       )}
+      {canSpeak && <NoVoiceNote />}
 
+      {hasGrammar && (
       <div className="glass space-y-3 rounded-3xl p-6">
         <h2 className="text-lg font-light">Граматичні вправи</h2>
         <p className="text-sm text-white/50">Скільки запитань давати за одне коло теми і чи переходити далі самому після правильної відповіді. Налаштування діє на цьому пристрої.</p>
         <QuizSettings deckSize />
       </div>
+      )}
     </section>
   )
 }

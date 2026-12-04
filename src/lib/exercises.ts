@@ -1,7 +1,7 @@
 import { canon, type Question } from './content/questions'
 import { langConfig } from './lang'
 import { langContent } from './langContent'
-import { normalize } from './text'
+import { matchAnswer, notesText, plainAnswer } from './study'
 
 export type { Question } from './content/questions'
 
@@ -70,17 +70,29 @@ export const bankOf = (slug: string): Question[] => {
 export const itemsOf = (slug: string): Item[] => bankOf(slug).map((q) => ({ slug, q }))
 
 // Answer comparison follows the study language (lib/lang.ts `answers`): English spells out contractions; other
-// languages compare case-, space- and punctuation-insensitively, ignoring their own marks such as Spanish `¿ ¡`.
-const IGNORED = langConfig.answers.ignore ? new RegExp(`[${langConfig.answers.ignore}]`, 'g') : null
-const plain = (s: string) =>
-  normalize((IGNORED ? s.replace(IGNORED, ' ') : s).replace(/[.,!?;:]/g, ' '))
-    .replace(/\s+/g, ' ')
-    .trim()
-const compareForm = langConfig.answers.contractions ? canon : plain
+// languages compare case-, space- and punctuation-insensitively, ignoring their own marks such as Spanish `¿ ¡`, and
+// take a plain spelling of their letters (`ae` for `ä`, no accent) as right with a remark (lib/langRules.ts).
+const compareForm = langConfig.answers.contractions ? canon : plainAnswer
 
 export function isCorrectText(input: string, accepted: string[]): boolean {
   const a = compareForm(input)
   return a !== '' && accepted.some((x) => compareForm(x) === a)
+}
+
+export interface TextVerdict {
+  correct: boolean
+  /** A remark for a right answer spelled plainly («правильно із зауваженням»). */
+  note?: string
+  /** The accepted answer, properly spelled, that a remarked answer matched. */
+  spelled?: string
+}
+
+/** A typed answer with the language's remarks: `Strasse` for `Straße` is right, with the proper spelling shown. */
+export function checkText(input: string, accepted: string[]): TextVerdict {
+  if (!langConfig.answers.folds) return { correct: isCorrectText(input, accepted) }
+  const m = matchAnswer(input, accepted, compareForm)
+  if (!m.folded) return { correct: m.correct }
+  return { correct: true, note: notesText(['spelling'])[0], spelled: m.matched }
 }
 
 /** The line that stands for the question in the review of mistakes. */

@@ -1,6 +1,6 @@
 import { useEffect, useSyncExternalStore } from 'react'
 import { onAccentChange } from './accent'
-import { langConfig, speechCodes } from './lang'
+import { langConfig, speechCodes, studyLang } from './lang'
 
 /** Pronunciation through the browser's own speech synthesis: free, offline-capable, no server. */
 export const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window
@@ -8,14 +8,19 @@ export const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in wi
 const AUTO_KEY = 'lexo.speech.auto'
 
 let voice: SpeechSynthesisVoice | undefined
+/** The browser has listed its voices (Chrome lists them a moment after the page loads). */
+let voicesListed = false
+const voiceListeners = new Set<() => void>()
 
 // The voice of the study language (lib/lang.ts); for English it follows the British / American choice (Account →
 // Озвучування). Any voice of the language if that one is missing.
 function pickVoice() {
   const voices = window.speechSynthesis.getVoices()
+  voicesListed = voices.length > 0
   const wanted = speechCodes()[0]
   const lang = (v: SpeechSynthesisVoice) => v.lang.replace('_', '-')
   voice = voices.find((v) => lang(v) === wanted) ?? voices.find((v) => lang(v).startsWith(langConfig.code))
+  voiceListeners.forEach((l) => l())
 }
 
 if (canSpeak) {
@@ -24,6 +29,27 @@ if (canSpeak) {
   window.speechSynthesis.addEventListener('voiceschanged', pickVoice)
   onAccentChange(pickVoice)
 }
+
+/**
+ * The device has no voice for German or Spanish: the browser would read the word with another language's voice, so
+ * nothing is synthesised and the interface says why (recordings still play). English keeps the browser's behaviour.
+ */
+export function voiceMissing(): boolean {
+  return canSpeak && studyLang !== 'en' && voicesListed && !voice
+}
+
+export function useVoiceMissing(): boolean {
+  return useSyncExternalStore(
+    (cb) => {
+      voiceListeners.add(cb)
+      return () => voiceListeners.delete(cb)
+    },
+    voiceMissing,
+  )
+}
+
+/** Speech for listening exercises: synthesis exists and has a voice of the study language (as far as is known yet). */
+export const canSpeakStudy = () => canSpeak && !voiceMissing()
 
 /** "get sth done (informal)" -> "get sth done": what is in brackets is a note, not something to pronounce. */
 function spoken(text: string): string {
@@ -67,8 +93,11 @@ export function speak(text: string, rate = 0.9) {
   synthesize(clean, rate)
 }
 
+/** Whether `text` has a recording of a real speaker (a word with `audio_url`). */
+export const hasRecording = (text: string) => recordings.has(spoken(text).toLowerCase())
+
 function synthesize(clean: string, rate: number) {
-  if (!canSpeak || clean === '') return
+  if (!canSpeak || clean === '' || voiceMissing()) return
   const u = new SpeechSynthesisUtterance(clean)
   u.lang = voice?.lang ?? langConfig.recognition
   if (voice) u.voice = voice
@@ -86,7 +115,7 @@ let partsDone: (() => void) | null = null
  */
 export function speakParts(parts: string[], rate: number, onPart: (i: number) => void, onDone: () => void) {
   stopSpeaking()
-  if (!canSpeak) return onDone()
+  if (!canSpeak || voiceMissing()) return onDone()
   const id = sequence
   partsDone = onDone
   const finish = () => {

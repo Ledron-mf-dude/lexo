@@ -5,6 +5,8 @@
 declare module 'virtual:lexo/packs' {
   /** Languages with a content folder (`src/content/<lang>/`), sorted. */
   export const contentLangs: string[]
+  /** Articles and reading texts per language: a language may have vocabulary before it has either. */
+  export const contentSections: Record<string, { grammar: number; reading: number }>
   /** The content pack of each of those languages (`virtual:lexo/<lang>/pack`). */
   export const packs: Record<string, () => Promise<{
     grammar: {

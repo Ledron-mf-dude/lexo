@@ -117,7 +117,8 @@ export default function Stats() {
         log,
         topicsStarted: grammar.started,
         topicsMastered: topics.filter((t) => t.total > 0 && t.mastered === t.total).length,
-      }),
+        // A language without grammar yet has no grammar achievements to chase.
+      }).filter((t) => topics.length > 0 || !t.id.startsWith('grammar')),
     [progress, log, grammar.started, topics],
   )
 
@@ -268,68 +269,71 @@ export default function Stats() {
           </Card>
         )}
 
-        <Card
-          title="Граматика"
-          note={`правильно ${grammar.mastered} з ${grammar.total} запитань · тем засвоєно ${topics.filter((t) => topicStatus(t) === 'done').length}, розпочато ${grammar.started} з ${topics.length}`}
-        >
-          <Meter label="Загальний прогрес" value={grammar.mastered} max={grammar.total} right={`${percent(grammar.mastered, grammar.total)}%`} color="bg-accent-alt" />
+        {/* A language with vocabulary only (no grammar yet) has no grammar card. */}
+        {topics.length > 0 && (
+          <Card
+            title="Граматика"
+            note={`правильно ${grammar.mastered} з ${grammar.total} запитань · тем засвоєно ${topics.filter((t) => topicStatus(t) === 'done').length}, розпочато ${grammar.started} з ${topics.length}`}
+          >
+            <Meter label="Загальний прогрес" value={grammar.mastered} max={grammar.total} right={`${percent(grammar.mastered, grammar.total)}%`} color="bg-accent-alt" />
 
-          {grammar.weak.length > 0 && (
+            {grammar.weak.length > 0 && (
+              <div className="space-y-2">
+                <h3 className="text-sm tracking-widest text-white/55 uppercase">Що повторити</h3>
+                <ul className="space-y-1.5">
+                  {grammar.weak.map((t) => (
+                    <li key={t.article.slug} className="flex items-center justify-between gap-3 text-sm">
+                      <Link to={lp(`/grammar/${t.article.slug}`)} className="min-w-0 truncate hover:text-accent">
+                        {t.article.title}
+                      </Link>
+                      <span className="flex shrink-0 items-center gap-3">
+                        <span className="text-white/55">помилок {t.mistakes.length}</span>
+                        <button onClick={() => navigate(lp(`/grammar/${t.article.slug}/exercises`), { state: { mistakes: true } })} className="text-accent hover:underline">
+                          повторити
+                        </button>
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             <div className="space-y-2">
-              <h3 className="text-sm tracking-widest text-white/55 uppercase">Що повторити</h3>
-              <ul className="space-y-1.5">
-                {grammar.weak.map((t) => (
-                  <li key={t.article.slug} className="flex items-center justify-between gap-3 text-sm">
-                    <Link to={lp(`/grammar/${t.article.slug}`)} className="min-w-0 truncate hover:text-accent">
-                      {t.article.title}
-                    </Link>
-                    <span className="flex shrink-0 items-center gap-3">
-                      <span className="text-white/55">помилок {t.mistakes.length}</span>
-                      <button onClick={() => navigate(lp(`/grammar/${t.article.slug}/exercises`), { state: { mistakes: true } })} className="text-accent hover:underline">
-                        повторити
-                      </button>
-                    </span>
-                  </li>
-                ))}
-              </ul>
+              <h3 className="text-sm tracking-widest text-white/55 uppercase">За темами</h3>
+              {categories.map((c) => {
+                const rows = topics.filter((t) => t.article.category === c.name)
+                if (rows.length === 0) return null
+                const total = rows.reduce((s, t) => s + t.total, 0)
+                const mastered = rows.reduce((s, t) => s + t.mastered, 0)
+                return (
+                  <details key={c.name} className="group rounded-2xl bg-white/5 px-4 py-3">
+                    <summary className="cursor-pointer list-none">
+                      <Meter label={c.name} value={mastered} max={total} right={`${mastered} / ${total}`} color="bg-accent-alt" />
+                    </summary>
+                    <ul className="mt-3 space-y-2.5 border-t border-white/10 pt-3">
+                      {rows.map((t) => (
+                        <li key={t.article.slug}>
+                          <Meter
+                            label={
+                              <Link to={lp(`/grammar/${t.article.slug}`)} className="hover:text-accent">
+                                {t.article.title}
+                              </Link>
+                            }
+                            value={t.mastered}
+                            max={t.total}
+                            right={t.attempted === 0 ? 'не розпочато' : topicStatus(t) === 'done' ? '✓ засвоєно' : `${t.mastered} / ${t.total}`}
+                            color="bg-accent-alt"
+                          />
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )
+              })}
             </div>
-          )}
-
-          <div className="space-y-2">
-            <h3 className="text-sm tracking-widest text-white/55 uppercase">За темами</h3>
-            {categories.map((c) => {
-              const rows = topics.filter((t) => t.article.category === c.name)
-              if (rows.length === 0) return null
-              const total = rows.reduce((s, t) => s + t.total, 0)
-              const mastered = rows.reduce((s, t) => s + t.mastered, 0)
-              return (
-                <details key={c.name} className="group rounded-2xl bg-white/5 px-4 py-3">
-                  <summary className="cursor-pointer list-none">
-                    <Meter label={c.name} value={mastered} max={total} right={`${mastered} / ${total}`} color="bg-accent-alt" />
-                  </summary>
-                  <ul className="mt-3 space-y-2.5 border-t border-white/10 pt-3">
-                    {rows.map((t) => (
-                      <li key={t.article.slug}>
-                        <Meter
-                          label={
-                            <Link to={lp(`/grammar/${t.article.slug}`)} className="hover:text-accent">
-                              {t.article.title}
-                            </Link>
-                          }
-                          value={t.mastered}
-                          max={t.total}
-                          right={t.attempted === 0 ? 'не розпочато' : topicStatus(t) === 'done' ? '✓ засвоєно' : `${t.mastered} / ${t.total}`}
-                          color="bg-accent-alt"
-                        />
-                      </li>
-                    ))}
-                  </ul>
-                </details>
-              )
-            })}
-          </div>
-          <p className="text-xs text-white/50">«Правильно» — запитання, на яке остання відповідь була правильною. Тема засвоєна, коли таких щонайменше 80% її запитань.</p>
-        </Card>
+            <p className="text-xs text-white/50">«Правильно» — запитання, на яке остання відповідь була правильною. Тема засвоєна, коли таких щонайменше 80% її запитань.</p>
+          </Card>
+        )}
       </div>
 
       {!demo && stats.monthTotal === 0 && grammar.started === 0 && (

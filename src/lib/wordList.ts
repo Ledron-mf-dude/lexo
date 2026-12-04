@@ -27,7 +27,13 @@ export const LOW_CONFIDENCE = 65
 
 const MAX_TERM_WORDS = 7
 const CYRILLIC = /[Ѐ-ӿ]/g
-const LATIN = /[A-Za-z]/g
+const ENGLISH_LETTERS = /[A-Za-z]/g
+// German and Spanish words have letters with diacritics (Straße, canción): they count as Latin too.
+const LATIN_LETTERS = /[A-Za-zÀ-ÖØ-öø-ÿ]/g
+/** The letters of the list's language; set by `parseWordLines` for one call (the module keeps no other state). */
+let LATIN = ENGLISH_LETTERS
+/** German nouns are written with a capital, which is kept. */
+let keepCase = false
 
 const count = (s: string, re: RegExp) => s.match(re)?.length ?? 0
 
@@ -104,13 +110,13 @@ function runsOf(piece: string, conf: number): Run[] {
 }
 
 function tidyEdges(s: string): string {
-  const t = s.replace(/^[\s"'“”«».,;:!?\-–—]+/, '').replace(/[\s"'“”«».,;:!?\-–—]+$/, '').trim()
+  const t = s.replace(/^[\s"'“”«».,;:!?¿¡\-–—]+/, '').replace(/[\s"'“”«».,;:!?\-–—]+$/, '').trim()
   // A bracket cut off by the edge of the cell ("(formal") is noise; a balanced pair is a note and stays.
   return count(t, /\(/g) === count(t, /\)/g) ? t : t.replace(/[()]/g, '').trim()
 }
 
 /** Lower case, except for abbreviations (UK, TV). */
-const normalizeTerm = (s: string) => (/^[A-Z]{2,}$/.test(s) ? s : s.toLowerCase())
+const normalizeTerm = (s: string) => (keepCase || /^[A-Z]{2,}$/.test(s) ? s : s.toLowerCase())
 
 /**
  * An English run that is a whole sentence. After a word it is the «example» column; at the start of a line a short
@@ -171,6 +177,11 @@ function placeholders(term: string): string {
 export interface ParseOptions {
   /** Take the translation printed in the picture. Off: only the English words are read and everything in Cyrillic is ignored. */
   translations?: boolean
+  /**
+   * The language of the words (lib/lang.ts code), English by default. German and Spanish count letters with
+   * diacritics as Latin, and German keeps the capital of a noun. The rest of the rules are the same.
+   */
+  lang?: string
 }
 
 interface Entry extends Candidate {
@@ -238,6 +249,9 @@ function valid(c: Candidate): boolean {
 
 /** Words and translations from the lines of a picture, without repeats (the first translation wins). */
 export function parseWordLines(lines: OcrLine[], options: ParseOptions = {}): Candidate[] {
+  const lang = options.lang ?? 'en'
+  LATIN = lang === 'en' ? ENGLISH_LETTERS : LATIN_LETTERS
+  keepCase = lang === 'de'
   const byTerm = new Map<string, Candidate>()
   for (const line of lines) {
     for (const c of parseLine(line, options.translations ?? true)) {

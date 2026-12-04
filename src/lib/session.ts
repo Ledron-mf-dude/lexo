@@ -1,11 +1,13 @@
 import type { PracticeMode, Progress } from '../types'
 import type { WordWithTags } from './queries'
+import { langConfig } from './lang'
 import { canRecognize } from './recognition'
-import { canSpeak } from './speech'
+import { canSpeakStudy } from './speech'
+import { findOptions, hasArticles } from './study'
 import { findInExample, pickGaps, scrambleLetters, type Blank } from './text'
 
 export type Source = 'today' | 'new' | 'hard' | 'all' | 'subset'
-export type ModeChoice = 'auto' | 'flashcard' | 'translation' | 'choice' | 'typing' | 'scramble' | 'gaps' | 'cloze' | 'passage' | 'match' | 'matchdef' | 'listen' | 'dictation' | 'speak'
+export type ModeChoice = 'auto' | 'flashcard' | 'translation' | 'choice' | 'typing' | 'scramble' | 'gaps' | 'cloze' | 'passage' | 'match' | 'matchdef' | 'listen' | 'dictation' | 'speak' | 'gender'
 export type Exercise = Exclude<ModeChoice, 'auto'>
 
 /** Listed in teaching order (recognise first, recall last); a complex runs its exercises in the order the user picked them. */
@@ -23,6 +25,8 @@ export const EXERCISES: { value: Exercise; label: string }[] = [
   { value: 'dictation', label: 'Диктант речень' },
   { value: 'speak', label: 'Вимова' },
   { value: 'typing', label: 'Введення слова' },
+  // German and Spanish nouns: the gender, as its article (lib/lang.ts `articles`).
+  ...(hasArticles ? [{ value: 'gender' as const, label: `Рід: ${langConfig.articles!.join(' / ')}` }] : []),
 ]
 
 /** Exercises where the learner produces the English word (recall); they update the word's recall schedule. The rest are recognition. */
@@ -182,7 +186,7 @@ function termDistractors(target: WordWithTags, all: WordWithTags[]): string[] {
 
 type Resolved = Exclude<ModeChoice, 'auto'>
 
-const blankOf = (word: WordWithTags): Blank | null => (word.example ? findInExample(word.term, word.example) : null)
+const blankOf = (word: WordWithTags): Blank | null => (word.example ? findInExample(word.term, word.example, findOptions(word)) : null)
 
 function eligible(mode: Resolved, word: WordWithTags, canChoose: boolean): boolean {
   const term = word.term
@@ -202,14 +206,16 @@ function eligible(mode: Resolved, word: WordWithTags, canChoose: boolean): boole
       return blankOf(word) !== null
     case 'dictation':
       // A whole sentence to write down: long ones are more about memory than listening.
-      return canSpeak && Boolean(word.example?.trim()) && word.example!.length <= 140
+      return canSpeakStudy() && Boolean(word.example?.trim()) && word.example!.length <= 140
     case 'matchdef':
       return Boolean(word.definition?.trim())
     case 'listen':
-      return canSpeak && term.length <= 40
+      return canSpeakStudy() && term.length <= 40
     case 'speak':
       // Full sentences are too long to recognise reliably in one go.
       return canRecognize && term.length <= 40 && term.split(/\s+/).length <= 5
+    case 'gender':
+      return hasArticles && Boolean(word.article)
     default:
       return true
   }
@@ -232,7 +238,8 @@ function pickAuto(word: WordWithTags, prog: Progress, canChoose: boolean): Resol
     : prog.repetitions >= 2
   const recallReps = prog.recall_repetitions ?? 0
   let pool: Resolved[]
-  if (!wantRecall) pool = prog.repetitions < 2 ? ['choice', 'choice', 'flashcard'] : ['choice', 'flashcard', 'cloze']
+  // `gender` is offered only for nouns with an article (German, Spanish), so English draws as before.
+  if (!wantRecall) pool = prog.repetitions < 2 ? ['choice', 'choice', 'flashcard'] : ['choice', 'flashcard', 'cloze', 'gender']
   else if (recallReps < 2) pool = ['gaps', 'scramble', 'translation']
   else if (recallReps < 4) pool = ['typing', 'translation', 'gaps', 'listen']
   else pool = ['typing', 'typing', 'listen', 'dictation', 'translation']
@@ -255,6 +262,7 @@ export function makeCard(word: WordWithTags, prog: Progress, all: WordWithTags[]
   if (resolved === 'cloze') {
     return { ...base, word, mode: 'cloze', reverse: false, blank: blankOf(word)!, options: shuffle([word.term, ...termDistractors(word, all)]) }
   }
+  if (resolved === 'gender') return { ...base, word, mode: 'gender', reverse: false }
   if (resolved === 'listen') return { ...base, word, mode: 'listen', reverse: true }
   if (resolved === 'speak') return { ...base, word, mode: 'speak', reverse: true }
   if (resolved === 'dictation') return { ...base, word, mode: 'dictation', reverse: false }

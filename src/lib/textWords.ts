@@ -1,9 +1,11 @@
 /** Splitting a pasted text into words, finding the ones already in the dictionary, guessing base forms. */
 
 import { langConfig } from './lang'
+import { studyBaseForms, studyRulesReady } from './study'
 
 // English rules (endings, stop words, ASCII words) apply only where the study language has them (lib/lang.ts
-// `morphology`); other languages split on any letters and look words up as written.
+// `morphology`). German and Spanish split on any letters and have their own, more cautious, endings and stop words
+// (lib/langRules.ts `baseFormsOf`, `stopwordsOf`).
 const ENGLISH = langConfig.features.morphology
 
 export interface Token {
@@ -39,12 +41,14 @@ export const STOPWORDS = new Set(
     .split(' ')
     .filter(() => ENGLISH),
 )
+// German and Spanish stop words come with their rules, which main.tsx loads before the first render.
+void studyRulesReady?.then((r) => r.stopwordsOf(langConfig.code).forEach((w) => STOPWORDS.add(w)))
 
 /** Possible dictionary forms of an inflected word, most likely first: "studies" -> studies, study; "stopped" -> stop. */
 export function baseForms(word: string): string[] {
   const w = word.toLowerCase().replace(/’/g, "'")
+  if (!ENGLISH) return studyBaseForms(word)
   const out = [w]
-  if (!ENGLISH) return out
   const add = (s: string) => s.length >= 2 && out.push(s)
   if (w.endsWith("'s")) add(w.slice(0, -2))
   if (w.endsWith('ies')) add(w.slice(0, -3) + 'y')
@@ -82,6 +86,9 @@ function termWords(term: string): string[] {
     .map((w) => (/^(sth|sb|something|someone|somebody|one's|smb)$/.test(w) ? '*' : w))
 }
 
+// `\\w` and `\\b` know only ASCII letters: enough for English, not for «Straße» or «canción».
+const LETTER = ENGLISH ? '\\w' : '\\p{L}'
+
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 /**
@@ -97,12 +104,12 @@ export function findPhrases(text: string, terms: string[]): { start: number; end
     while (words.at(-1) === '*') words.pop()
     if (words.filter((w) => w !== '*').length < 2) continue
     const parts = words.map((w, i) => {
-      if (w === '*') return "(?:[\\w'’-]+\\s+){1,3}?"
+      if (w === '*') return `(?:[${LETTER}'’-]+\\s+){1,3}?`
       // The first word may be inflected: a prefix plus any ending.
-      const body = i === 0 && w.length > 3 ? `${escapeRe(w.replace(/e$/, ''))}\\w*` : escapeRe(w)
+      const body = i === 0 && w.length > 3 ? `${escapeRe(w.replace(/e$/, ''))}[${LETTER}]*` : escapeRe(w)
       return i < words.length - 1 ? `${body}\\s+` : body
     })
-    const re = new RegExp(`\\b${parts.join('')}\\b`, 'gi')
+    const re = ENGLISH ? new RegExp(`\\b${parts.join('')}\\b`, 'gi') : new RegExp(`(?<!\\p{L})${parts.join('')}(?!\\p{L})`, 'giu')
     for (const m of text.matchAll(re)) found.push({ start: m.index, end: m.index + m[0].length, term })
   }
   return found

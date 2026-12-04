@@ -1,8 +1,11 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { studyLang } from '../../lib/lang'
+import type { Checked } from '../../lib/langRules'
 import { speak } from '../../lib/speech'
 import type { Grade } from '../../lib/sm2'
 import type { Card } from '../../lib/session'
-import { checkTyped, type TypedResult } from '../../lib/text'
+import { checkTerm, notesText } from '../../lib/study'
+import CharBar from '../CharBar'
 import Verdict from './Verdict'
 
 interface Props {
@@ -14,7 +17,8 @@ interface Props {
 export default function Listen({ card, onGrade }: Props) {
   const { word } = card
   const [value, setValue] = useState('')
-  const [result, setResult] = useState<TypedResult | null>(null)
+  const [checked, setChecked] = useState<Checked | null>(null)
+  const input = useRef<HTMLInputElement>(null)
 
   useEffect(() => {
     speak(word.term)
@@ -22,7 +26,8 @@ export default function Listen({ card, onGrade }: Props) {
 
   function submit(e: FormEvent) {
     e.preventDefault()
-    if (result === null && value.trim() !== '') setResult(checkTyped(value, word.term))
+    // Only the word is heard, so a noun's article is not asked for here.
+    if (checked === null && value.trim() !== '') setChecked(checkTerm(value, word, { article: false }))
   }
 
   return (
@@ -47,10 +52,13 @@ export default function Listen({ card, onGrade }: Props) {
         </div>
       </div>
 
-      {result === null ? (
+      {checked === null ? (
         <form onSubmit={submit} className="space-y-2">
+          <CharBar target={input} className="sm:justify-center" />
           <input
+            ref={input}
             autoFocus
+            lang={studyLang}
             autoComplete="off"
             autoCapitalize="off"
             spellCheck={false}
@@ -60,7 +68,7 @@ export default function Listen({ card, onGrade }: Props) {
             className="field text-center text-lg"
           />
           <div className="grid grid-cols-2 gap-2">
-            <button type="button" onClick={() => setResult('wrong')} className="btn-ghost">
+            <button type="button" onClick={() => setChecked({ result: 'wrong', notes: [] })} className="btn-ghost">
               Не розібрав
             </button>
             <button disabled={value.trim() === ''} className="btn-primary">
@@ -69,7 +77,7 @@ export default function Listen({ card, onGrade }: Props) {
           </div>
         </form>
       ) : (
-        <Verdict result={result} expected={word.term} word={word} onGrade={onGrade} />
+        <Verdict result={checked.result} expected={word.term} notes={notesText(checked.notes)} word={word} onGrade={onGrade} />
       )}
     </div>
   )

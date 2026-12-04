@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import type { WordWithTags } from '../../lib/queries'
 import type { Card } from '../../lib/session'
 import { speak, useAutoSpeak } from '../../lib/speech'
+import { termLabel } from '../../lib/study'
 
 const NO_WORDS: WordWithTags[] = []
 
@@ -101,7 +102,7 @@ export default function Match({ card, onDone }: Props) {
               disabled={doneLeft.has(w.id)}
               className={`glass min-h-14 rounded-2xl px-3 py-2 text-left font-medium break-words transition-colors ${style(pickL === w.id, doneLeft.has(w.id), wrong?.l === w.id)}`}
             >
-              {w.term}
+              {termLabel(w)}
             </button>
           ))}
         </div>

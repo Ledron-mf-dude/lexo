@@ -20,7 +20,8 @@ export function levenshtein(a: string, b: string): number {
   return prev[b.length]
 }
 
-export type TypedResult = 'exact' | 'typo' | 'wrong'
+/** `note`: right, but spelled in a way that earns a remark (`ae` for `ä`, a missing accent, a lowercase German noun). */
+export type TypedResult = 'exact' | 'note' | 'typo' | 'wrong'
 
 /** Short words must be exact; longer ones tolerate 1 (>= 5 letters) or 2 (>= 10 letters) slips. */
 export function checkTyped(answer: string, expected: string): TypedResult {
@@ -77,19 +78,30 @@ export interface Blank {
   after: string
 }
 
+/** How another language finds its words in a sentence (lib/langRules.ts): its own endings, and stored forms such as a plural. */
+export interface FindOptions {
+  /** A regex source for the first word with its endings; English endings when omitted. */
+  inflect?: (token: string) => string
+  /** Whole forms tried first, as written (an irregular plural: Äpfel for Apfel). */
+  forms?: string[]
+}
+
 /**
  * Finds `term` inside `example` (the first word may be inflected: "looking forward to" for "look forward to")
  * and splits the sentence around it. Null when the term is not in the sentence, or is a pattern like "get sth done".
  */
-export function findInExample(term: string, example: string): Blank | null {
+export function findInExample(term: string, example: string, options: FindOptions = {}): Blank | null {
   const tokens = term
     .replace(/\([^)]*\)/g, ' ')
     .toLowerCase()
     .split(/\s+/)
     .filter((t) => /^[\p{L}'-]+$/u.test(t))
   if (tokens.length === 0 || tokens.length > 4 || tokens.some((t) => /^(sth|sb|smth|smb|someone|something)$/.test(t))) return null
-  const pattern = tokens.map((t, i) => (i === 0 ? inflected(t) : escapeRe(t))).join('\\s+')
-  const m = new RegExp(`(?<![\\p{L}])(${pattern})(?![\\p{L}])`, 'iu').exec(example)
-  if (!m) return null
-  return { before: example.slice(0, m.index), found: m[1], after: example.slice(m.index + m[1].length) }
+  const inflect = options.inflect ?? inflected
+  const patterns = [tokens.map((t, i) => (i === 0 ? inflect(t) : escapeRe(t))).join('\\s+'), ...(options.forms ?? []).filter((f) => f.trim()).map((f) => escapeRe(f.trim()))]
+  for (const pattern of patterns) {
+    const m = new RegExp(`(?<![\\p{L}])(${pattern})(?![\\p{L}])`, 'iu').exec(example)
+    if (m) return { before: example.slice(0, m.index), found: m[1], after: example.slice(m.index + m[1].length) }
+  }
+  return null
 }

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type DragEvent } from 'react'
-import { langConfig } from '../lib/lang'
+import { langConfig, studyLang } from '../lib/lang'
 import { createOcr, type Ocr, type OcrLanguages, type OcrProgress } from '../lib/ocr'
 import { count, WORD, WORD_GEN } from '../lib/plural'
 import { useImportWords, type WordInput, type WordWithTags } from '../lib/queries'
@@ -112,7 +112,7 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
     setPhase('reading')
     try {
       const ocr = await getOcr()
-      const options = { translations: pictureTranslations }
+      const options = { translations: pictureTranslations, lang: studyLang }
       const found: Candidate[] = []
       for (const [i, image] of images.entries()) {
         setPosition([i + 1, images.length])

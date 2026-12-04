@@ -11,7 +11,7 @@ import { all, newId, put, remove, type ProgressRec, type TagRec, type WordRec } 
 export type WordWithTags = Word & { tagIds: string[] }
 
 /** Fields of a new word; everything else gets a default. */
-export type NewWord = Pick<WordRec, 'term' | 'translation'> & Partial<Pick<WordRec, 'definition' | 'example' | 'ipa' | 'pos' | 'audio_url' | 'note' | 'tagIds' | 'lang'>>
+export type NewWord = Pick<WordRec, 'term' | 'translation'> & Partial<Pick<WordRec, 'definition' | 'example' | 'ipa' | 'pos' | 'audio_url' | 'note' | 'tagIds' | 'lang' | 'article' | 'plural'>>
 
 export function toWord(r: WordRec, liveTags: Set<string>): WordWithTags {
   return {
@@ -25,6 +25,9 @@ export function toWord(r: WordRec, liveTags: Set<string>): WordWithTags {
     ipa: r.ipa,
     pos: r.pos,
     note: r.note,
+    // Only nouns of languages with articles have these (schema 2); other words, and every older record, lack them.
+    ...(r.article && { article: r.article }),
+    ...(r.plural && { plural: r.plural }),
     created_at: new Date(r.created).toISOString(),
     // A deleted tag disappears from its words here, so deleting it does not rewrite every word.
     tagIds: r.tagIds.filter((id) => liveTags.has(id)),
@@ -89,6 +92,9 @@ export function addWords(words: NewWord[], created = Date.now()): string[] {
     pos: w.pos ?? null,
     audio_url: w.audio_url ?? null,
     note: w.note ?? null,
+    // Written only when there is a value, so an English word is stored exactly as before.
+    ...(w.article && { article: w.article }),
+    ...(w.plural && { plural: w.plural }),
     tagIds: w.tagIds ?? [],
     created,
   }))

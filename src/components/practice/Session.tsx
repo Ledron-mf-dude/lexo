@@ -1,11 +1,13 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { useCallback, useEffect, useState } from 'react'
+import { Suspense, useCallback, useEffect, useState } from 'react'
 import { useFocusMode } from '../../lib/focusMode'
+import { lazyPage } from '../../lib/lazyPage'
 import { useReviewWord, type WordWithTags } from '../../lib/queries'
 import { EXERCISES, RECALL_MODES, buildQueue, type Card, type Exercise } from '../../lib/session'
 import { canSpeak, setAutoSpeak, useAutoSpeak } from '../../lib/speech'
 import { complexGrade, schedule, worseGrade, type Grade, type SrsState } from '../../lib/sm2'
 import { syncSoon } from '../../lib/store/sync'
+import { termLabel } from '../../lib/study'
 import type { Progress } from '../../types'
 import SpeakButton from '../SpeakButton'
 import Dictation from './Dictation'
@@ -19,6 +21,9 @@ import Match from './Match'
 import Scramble from './Scramble'
 import Speak from './Speak'
 import Typing from './Typing'
+
+// «Рід» exists only for languages with articles: its chunk is loaded for German and Spanish, never for English.
+const Gender = lazyPage(() => import('./Gender'))
 
 interface Props {
   words: WordWithTags[]
@@ -212,7 +217,7 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
                 .map((w) => (
                   <li key={w.id} className="flex items-center justify-between gap-2 rounded-xl bg-white/5 px-3 py-1.5">
                     <span className="min-w-0 break-words">
-                      <span className="font-medium">{w.term}</span> <span className="text-white/50">— {w.translation}</span>
+                      <span className="font-medium">{termLabel(w)}</span> <span className="text-white/50">— {w.translation}</span>
                     </span>
                     <SpeakButton text={w.term} className="size-8" />
                   </li>
@@ -296,6 +301,10 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
             <Scramble card={card} onGrade={onGrade} />
           ) : card.mode === 'gaps' ? (
             <Gaps card={card} onGrade={onGrade} />
+          ) : card.mode === 'gender' ? (
+            <Suspense fallback={null}>
+              <Gender card={card} onGrade={onGrade} />
+            </Suspense>
           ) : (
             <Flashcard card={card} state={stateOf(card.word.id)} onGrade={onGrade} />
           )}

@@ -24,12 +24,15 @@ export function loadWordLevels(): Promise<LevelDictionary> {
   return dictionary
 }
 
-/** The level dictionary, or null while it loads (then levels are simply not shown yet). */
+/**
+ * The level dictionary, or null while it loads (then levels are simply not shown yet). A language without a level
+ * list yet (German, Spanish) stays null, so the level filters and badges are hidden instead of showing «без рівня».
+ */
 export function useWordLevels(): LevelDictionary | null {
   const [levels, setLevels] = useState<LevelDictionary | null>(null)
   useEffect(() => {
     let live = true
-    loadWordLevels().then((d) => live && setLevels(d), () => {})
+    loadWordLevels().then((d) => live && Object.keys(d).length > 0 && setLevels(d), () => {})
     return () => {
       live = false
     }

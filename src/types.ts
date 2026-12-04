@@ -12,6 +12,9 @@ export interface Word {
   pos: string | null
   /** Personal hint or association. */
   note: string | null
+  /** German and Spanish nouns: the article that marks the gender (`der`, `la`) and the plural form (`Tische`). */
+  article?: string | null
+  plural?: string | null
   created_at: string
 }
 
@@ -55,3 +58,4 @@ export type PracticeMode =
   | 'speak'
   | 'passage'
   | 'dictation'
+  | 'gender'

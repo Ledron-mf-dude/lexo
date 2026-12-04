@@ -1,7 +1,9 @@
 import { useRef, useState } from 'react'
 import type { Grade } from '../../lib/sm2'
 import type { Card } from '../../lib/session'
+import { studyLang } from '../../lib/lang'
 import { normalize, type TypedResult } from '../../lib/text'
+import CharBar from '../CharBar'
 import Verdict from './Verdict'
 
 interface Props {
@@ -40,6 +42,9 @@ export default function Gaps({ card, onGrade }: Props) {
     }
   }
 
+  /** The letter bar types into the first empty gap when no gap has the focus. */
+  const firstEmpty = () => inputs.current.find((_, g) => values[g] === '') ?? null
+
   function onKeyDown(g: number, key: string) {
     if (key === 'Backspace' && values[g] === '' && g > 0) inputs.current[g - 1]?.focus()
   }
@@ -54,6 +59,7 @@ export default function Gaps({ card, onGrade }: Props) {
         </div>
       </div>
 
+      {result === null && <CharBar target={firstEmpty} className="sm:justify-center" />}
       <div className="flex flex-wrap justify-center gap-1.5 text-2xl">
         {chars.map((ch, i) => {
           const g = gaps.indexOf(i)
@@ -65,6 +71,7 @@ export default function Gaps({ card, onGrade }: Props) {
                 inputs.current[g] = el
               }}
               autoFocus={g === 0}
+              lang={studyLang}
               disabled={result !== null}
               value={result !== null ? chars[i] : values[g]}
               onChange={(e) => onChange(g, e.target.value)}

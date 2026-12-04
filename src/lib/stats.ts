@@ -121,6 +121,7 @@ export const MODE_LABELS: Record<string, string> = {
   speak: 'Вимова',
   passage: 'Текст із пропусками',
   dictation: 'Диктант речень',
+  gender: 'Рід іменника',
   definition: 'За визначенням',
   speed: 'Швидкий раунд',
 }

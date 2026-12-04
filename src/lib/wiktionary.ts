@@ -1,10 +1,13 @@
 import { getAccent } from './accent'
 import { langConfig, langKey } from './lang'
+import { ipaFromExpanded, languageSection, parsePronunciation, pronunciationTemplate } from './wiktionaryParse'
 
 /**
  * Online dictionary data for words the built-in dictionary does not know, from English Wiktionary
  * (free, no key, CORS-enabled; text under CC BY-SA, recordings from Wikimedia Commons).
  * Gives the transcription, a pronunciation recording, parts of speech and, when asked, a definition and an example.
+ * German and Spanish entries are the `==German==` / `==Spanish==` sections of the same English Wiktionary; their
+ * nouns also give the gender (as an article) and the plural (lib/wiktionaryNouns.ts, loaded only for those languages).
  */
 
 const WIKI = 'https://en.wiktionary.org'
@@ -15,14 +18,14 @@ export interface OnlineEntry {
   audio: string | null
   /** English part-of-speech names, comma-separated: "noun, verb". */
   pos: string | null
+  /** German and Spanish nouns: the article of the gender and the plural form, when the headword gives them. */
+  article: string | null
+  plural: string | null
   definition: string | null
   example: string | null
   /** The Wiktionary page, for attribution. */
   page: string
 }
-
-const POS_HEADINGS =
-  'Noun|Verb|Adjective|Adverb|Phrase|Idiom|Proverb|Prepositional phrase|Preposition|Conjunction|Interjection|Pronoun|Determiner|Numeral|Particle|Contraction'
 
 const POS_LABELS: Record<string, string> = {
   noun: 'ім.',
@@ -88,38 +91,38 @@ async function fetchWikitext(title: string): Promise<string | null> {
 // English Wiktionary describes words of every language; the study language's entry is its own section
 // (`==English==`, `==German==`), with templates tagged by the language code (`{{IPA|en|…}}`, `{{audio|de|…}}`).
 const CODE = langConfig.code
-const SECTION = new RegExp(String.raw`(?:^|\n)==\s*${langConfig.wiktionary}\s*==[ \t]*\n([\s\S]*?)(?=\n==[^=]|$)`)
-const IPA = new RegExp(String.raw`\{\{IPA\|${CODE}\|([^}]+)\}\}`, 'g')
-const AUDIO = new RegExp(String.raw`\{\{audio\|${CODE}\|([^|}]+)([^}]*)\}\}`, 'g')
-
-function languageSection(wikitext: string): string | null {
-  const m = wikitext.match(SECTION)
-  return m ? m[1] : null
-}
 
 // The chosen variety first (British by default, as taught in Ukrainian schools), then the other, then whatever there is.
 const UK = /\b(RP|UK|SSB|Received|Southern England|British)\b|en-(uk|gb)-/i
 const US = /\b(GA|US|General American|American)\b|en-us-/i
+// German and Spanish: the variety of the voice (de-DE, es-ES) first.
+const REGION: Record<string, RegExp> = { de: /Germany/i, es: /Spain/i }
 
 function pick<T>(items: T[], describe: (x: T) => string): T | undefined {
-  if (!langConfig.features.accent) return items[0]
+  if (!langConfig.features.accent) return items.find((x) => REGION[CODE]?.test(describe(x))) ?? items[0]
   const [first, second] = getAccent() === 'US' ? [US, UK] : [UK, US]
   return items.find((x) => first.test(describe(x))) ?? items.find((x) => second.test(describe(x))) ?? items[0]
 }
 
-function parsePronunciation(section: string) {
-  const ipas = [...section.matchAll(IPA)].flatMap((m) => {
-    const parts = m[1].split('|')
-    const accent = parts.find((p) => p.startsWith('a=')) ?? ''
-    const ipa = parts.find((p) => /^[/[]/.test(p))
-    return ipa ? [{ ipa, accent }] : []
-  })
-  const audios = [...section.matchAll(AUDIO)].map((m) => ({ file: m[1].trim(), rest: m[2] }))
-  const ipa = pick(ipas, (x) => x.accent)?.ipa ?? null
-  const file = pick(audios, (x) => `${x.file} ${x.rest}`)?.file
+/** The transcription a pronunciation template writes itself (`{{es-pr}}`), expanded by the Wiktionary API. */
+async function expandedIpa(template: string, title: string): Promise<string | null> {
+  const url = `${WIKI}/w/api.php?action=expandtemplates&format=json&formatversion=2&origin=*&prop=wikitext&title=${encodeURIComponent(title)}&text=${encodeURIComponent(template)}`
+  const res = await fetch(url)
+  if (!res.ok) return null
+  const json = (await res.json()) as { expandtemplates?: { wikitext?: string } }
+  return ipaFromExpanded(json.expandtemplates?.wikitext ?? '')
+}
+
+async function readEntry(section: string, title: string) {
+  const p = parsePronunciation(section, CODE)
+  let ipa = pick(p.ipas, (x) => x.accent)?.ipa ?? null
+  const template = ipa ? null : pronunciationTemplate(section, CODE)
+  if (template) ipa = await expandedIpa(template, title).catch(() => null)
+  const file = pick(p.audios, (x) => `${x.file} ${x.describe}`)?.file
   const audio = file ? `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file.replace(/ /g, '_'))}` : null
-  const pos = [...new Set([...section.matchAll(new RegExp(`\\n={3,5}\\s*(${POS_HEADINGS})\\s*={3,5}`, 'g'))].map((m) => m[1].toLowerCase()))]
-  return { ipa, audio, pos: pos.length > 0 ? pos.slice(0, 3).join(', ') : null }
+  const nouns = CODE === 'de' || CODE === 'es' ? await import('./wiktionaryNouns') : null
+  const noun = nouns && (CODE === 'de' ? nouns.germanNoun(section, title) : nouns.spanishNoun(section, title))
+  return { ipa, audio, pos: p.pos.length > 0 ? p.pos.slice(0, 3).join(', ') : null, article: noun?.article ?? null, plural: noun?.plural ?? null }
 }
 
 interface RestDefinition {
@@ -140,7 +143,8 @@ async function fetchDetails(title: string, term: string): Promise<{ definition: 
   let example: string | null = null
   for (const s of senses) {
     const text = htmlText(s.definition)
-    if (!definition && text.length >= 8 && text.length <= 160 && !ODD_SENSE.test(text) && !mentions(text, term)) definition = text
+    // For other languages the senses are English glosses («table»), not a definition in the language: none is taken.
+    if (!definition && CODE === 'en' && text.length >= 8 && text.length <= 160 && !ODD_SENSE.test(text) && !mentions(text, term)) definition = text
     if (!example) {
       const candidates = [...(s.parsedExamples ?? []).map((e) => e.example), ...(s.examples ?? [])].map(htmlText)
       example = candidates.find((ex) => ex.length <= 160 && mentions(ex, term)) ?? null
@@ -182,9 +186,9 @@ async function lookup(term: string, withDetails: boolean): Promise<OnlineEntry |
   // Page titles are case-sensitive: "Monday" is a page, "monday" redirects or is missing; try as typed, then lowercase.
   for (const t of [...new Set([title, title.toLowerCase()])]) {
     const wikitext = await fetchWikitext(t)
-    const section = wikitext && languageSection(wikitext)
+    const section = wikitext && languageSection(wikitext, langConfig.wiktionary)
     if (!section) continue
-    const pron = parsePronunciation(section)
+    const pron = await readEntry(section, t)
     const details = withDetails ? await fetchDetails(t, title) : { definition: null, example: null }
     return { ...pron, ...details, page: `${WIKI}/wiki/${encodeURIComponent(t.replace(/ /g, '_'))}` }
   }
