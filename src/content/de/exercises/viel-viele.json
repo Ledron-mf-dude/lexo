@@ -1,0 +1,267 @@
+{
+  "questions": [
+    {
+      "id": "viel-viele-1",
+      "type": "choice",
+      "q": "Ich habe heute ___ Zeit.",
+      "options": [
+        "viel",
+        "viele",
+        "sehr"
+      ],
+      "answer": 0,
+      "why": "*die Zeit* — однина, її не рахують поштучно, тому *viel Zeit*. *viele* — лише з множиною, *sehr* — «дуже» перед прикметником, а не перед іменником."
+    },
+    {
+      "id": "viel-viele-2",
+      "type": "choice",
+      "q": "In Hamburg gibt es ___ Brücken.",
+      "options": [
+        "viele",
+        "viel",
+        "sehr"
+      ],
+      "answer": 0,
+      "why": "*Brücken* (мости) — множина, тому *viele Brücken*. *viel* — з одниною (*viel Wasser*); *viel Brücken* можна почути в розмові, але правильно — *viele*. *sehr* перед іменником не ставлять."
+    },
+    {
+      "id": "viel-viele-3",
+      "type": "choice",
+      "q": "Mein Vater arbeitet ___.",
+      "options": [
+        "viel",
+        "viele",
+        "sehr"
+      ],
+      "answer": 0,
+      "why": "«Багато» стосується дії, іменника немає — *viel*: *Er arbeitet viel.* *viele* потребує іменника в множині, а *sehr* саме з *arbeiten* не вживають: «дуже багато» — *sehr viel*."
+    },
+    {
+      "id": "viel-viele-4",
+      "type": "choice",
+      "q": "Das Essen ist ___ gut.",
+      "options": [
+        "sehr",
+        "viel",
+        "viele"
+      ],
+      "answer": 0,
+      "why": "«Дуже» перед прикметником — *sehr*: *sehr gut*. *viel* і *viele* означають «багато» і перед звичайним прикметником не стоять."
+    },
+    {
+      "id": "viel-viele-5",
+      "type": "choice",
+      "q": "___ Leute fahren mit dem Fahrrad zur Arbeit.",
+      "options": [
+        "Viele",
+        "Viel",
+        "Sehr"
+      ],
+      "answer": 0,
+      "why": "*Leute* — завжди множина, тому *viele Leute*. *viel* — з одниною; *sehr* перед іменником не ставлять."
+    },
+    {
+      "id": "viel-viele-6",
+      "type": "choice",
+      "q": "Es ist heiß. Trink ___ Wasser!",
+      "options": [
+        "viel",
+        "viele",
+        "sehr"
+      ],
+      "answer": 0,
+      "why": "*das Wasser* — речовина в однині, тому *viel Wasser*. *viele* — для множини, *sehr* — для прикметників."
+    },
+    {
+      "id": "viel-viele-7",
+      "type": "choice",
+      "q": "Wir haben leider nur ___ Geld.",
+      "options": [
+        "wenig",
+        "wenige",
+        "viele"
+      ],
+      "answer": 0,
+      "why": "*das Geld* — однина, тому «мало» — *wenig Geld*. *wenige* і *viele* — для множини; до того ж *nur viele* не має сенсу."
+    },
+    {
+      "id": "viel-viele-8",
+      "type": "choice",
+      "q": "Du bist immer müde. Du schläfst zu ___.",
+      "options": [
+        "wenig",
+        "wenige",
+        "sehr"
+      ],
+      "answer": 0,
+      "why": "«Мало» стосується дії (*schlafen*), іменника немає — *wenig*: *Du schläfst zu wenig.* *wenige* — лише з множиною, *zu sehr* так не кажуть."
+    },
+    {
+      "id": "viel-viele-9",
+      "type": "choice",
+      "q": "Die neue Wohnung ist ___ größer.",
+      "options": [
+        "viel",
+        "sehr",
+        "viele"
+      ],
+      "answer": 0,
+      "why": "Перед порівнянням (*größer*) «набагато» — *viel*: *viel größer*. *sehr* ставлять лише перед звичайним прикметником (*sehr groß*), а *viele* — перед множиною."
+    },
+    {
+      "id": "viel-viele-10",
+      "type": "choice",
+      "q": "Ich habe ___ Bücher zu Hause.",
+      "options": [
+        "viele",
+        "viel",
+        "sehr"
+      ],
+      "answer": 0,
+      "why": "*Bücher* — множина (*ein Buch — zwei Bücher*), тому *viele Bücher*. *viel* — з одниною, *sehr* перед іменником не ставлять."
+    },
+    {
+      "id": "viel-viele-11",
+      "type": "choice",
+      "q": "Er hat ___ Arbeit.",
+      "options": [
+        "viel",
+        "viele",
+        "sehr"
+      ],
+      "answer": 0,
+      "why": "*die Arbeit* — однина, її не рахують, тому *viel Arbeit*. *viele* — для множини, *sehr* — для прикметників."
+    },
+    {
+      "id": "viel-viele-12",
+      "type": "choice",
+      "q": "Sie spricht ___ schnell.",
+      "options": [
+        "sehr",
+        "viel",
+        "viele"
+      ],
+      "answer": 0,
+      "why": "*schnell* — прислівник, а «дуже» перед ним — *sehr*: *sehr schnell*. *viel* і *viele* — «багато» з іменником чи дієсловом."
+    },
+    {
+      "id": "viel-viele-13",
+      "type": "fill",
+      "q": "Wir haben heute ___ Arbeit.",
+      "answer": [
+        "viel"
+      ],
+      "why": "*die Arbeit* — однина, яку не рахують: *viel Arbeit*.",
+      "hint": "(багато)"
+    },
+    {
+      "id": "viel-viele-14",
+      "type": "fill",
+      "q": "Lea hat ___ Freundinnen.",
+      "answer": [
+        "viele"
+      ],
+      "why": "*Freundinnen* — множина, тому *viele Freundinnen*.",
+      "hint": "(багато)"
+    },
+    {
+      "id": "viel-viele-15",
+      "type": "fill",
+      "q": "Ich esse ___ Obst.",
+      "answer": [
+        "viel"
+      ],
+      "why": "*das Obst* (фрукти) в німецькій — однина, яку не рахують, тому *viel Obst*, хоч в українській «фрукти» — множина.",
+      "hint": "(багато)"
+    },
+    {
+      "id": "viel-viele-16",
+      "type": "fill",
+      "q": "Heute ist es ___ kalt.",
+      "answer": [
+        "sehr"
+      ],
+      "why": "«Дуже» перед прикметником — *sehr*: *sehr kalt*. *viel kalt* — помилка.",
+      "hint": "(дуже)"
+    },
+    {
+      "id": "viel-viele-17",
+      "type": "fill",
+      "q": "In der Stadt gibt es ___ Cafés.",
+      "answer": [
+        "viele"
+      ],
+      "why": "*Cafés* — множина (*ein Café — zwei Cafés*), тому *viele Cafés*.",
+      "hint": "(багато)"
+    },
+    {
+      "id": "viel-viele-18",
+      "type": "fill",
+      "q": "___ Spaß im Urlaub!",
+      "answer": [
+        "Viel"
+      ],
+      "why": "*der Spaß* (задоволення) — однина, тому *Viel Spaß!* Так само *Viel Glück!*",
+      "hint": "(побажання: гарно відпочити)"
+    },
+    {
+      "id": "viel-viele-19",
+      "type": "fill",
+      "q": "Du isst zu ___.",
+      "answer": [
+        "viel"
+      ],
+      "why": "Іменника немає, «багато» стосується дії — *viel*: *Du isst zu viel* — ти їси забагато.",
+      "hint": "(багато)"
+    },
+    {
+      "id": "viel-viele-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "heute",
+        "viel",
+        "Zeit"
+      ],
+      "answer": [
+        "Ich habe heute viel Zeit",
+        "Heute habe ich viel Zeit"
+      ],
+      "why": "*viel Zeit* — однина. Дієслово на другому місці; на першому — підмет або *heute*.",
+      "hint": "Сьогодні в мене багато часу."
+    },
+    {
+      "id": "viel-viele-21",
+      "type": "order",
+      "words": [
+        "Viele",
+        "Leute",
+        "lernen",
+        "Deutsch"
+      ],
+      "answer": [
+        "Viele Leute lernen Deutsch",
+        "Deutsch lernen viele Leute"
+      ],
+      "why": "*Leute* — множина, тому *viele Leute*, і дієслово теж у множині: *lernen*. В українській «багато людей вивчає» — однина.",
+      "hint": "Багато людей вивчає німецьку."
+    },
+    {
+      "id": "viel-viele-22",
+      "type": "order",
+      "words": [
+        "Mein",
+        "Vater",
+        "arbeitet",
+        "sehr",
+        "viel"
+      ],
+      "answer": [
+        "Mein Vater arbeitet sehr viel"
+      ],
+      "why": "«Дуже багато» — *sehr viel*: *sehr* підсилює *viel*, а *viel* стосується дії.",
+      "hint": "Мій тато дуже багато працює."
+    }
+  ]
+}
