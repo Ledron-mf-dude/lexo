@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "present-regular-1",
+      "type": "choice",
+      "q": "Yo ___ en una oficina.",
+      "options": [
+        "trabajo",
+        "trabaja",
+        "trabajas",
+        "trabajar"
+      ],
+      "answer": 0,
+      "why": "З *yo* закінчення завжди *-o*: *Yo trabajo en una oficina.* *trabaja* — для *él / ella / usted*, *trabajas* — для *tú*, *trabajar* — інфінітив, а реченню потрібна особова форма."
+    },
+    {
+      "id": "present-regular-2",
+      "type": "choice",
+      "q": "¿Tú ___ carne?",
+      "options": [
+        "comes",
+        "come",
+        "como",
+        "comemos"
+      ],
+      "answer": 0,
+      "why": "*comer* — дієслово на -er, з *tú* закінчення *-es*: *¿Tú comes carne?* *come* — для *él / ella / usted*, *como* — для *yo*, *comemos* — для *nosotros*."
+    },
+    {
+      "id": "present-regular-3",
+      "type": "choice",
+      "q": "Nosotros ___ en un piso pequeño.",
+      "options": [
+        "vivimos",
+        "vivemos",
+        "viven",
+        "vivís"
+      ],
+      "answer": 0,
+      "why": "*vivir* — дієслово на -ir, з *nosotros* — *-imos*: *vivimos*. *vivemos* — помилкове закінчення дієслів на -er (*comemos*); *viven* — для *ellos*, *vivís* — для *vosotros*."
+    },
+    {
+      "id": "present-regular-4",
+      "type": "choice",
+      "q": "Mis padres ___ mucho.",
+      "options": [
+        "leen",
+        "lee",
+        "leemos",
+        "leéis"
+      ],
+      "answer": 0,
+      "why": "*Mis padres* = *ellos*, тому закінчення *-en*: *Mis padres leen mucho.* *lee* — однина (*mi padre lee*), *leemos* — «ми», *leéis* — «ви»."
+    },
+    {
+      "id": "present-regular-5",
+      "type": "choice",
+      "q": "¿Vosotros ___ inglés?",
+      "options": [
+        "habláis",
+        "hablan",
+        "hablamos",
+        "hablas"
+      ],
+      "answer": 0,
+      "why": "З *vosotros* дієслово на -ar закінчується на *-áis*: *¿Vosotros habláis inglés?* *hablan* — форма *ellos / ustedes*; у Латинській Америці скажуть *¿Ustedes hablan inglés?*, але з *vosotros* вона неможлива. *hablamos* — «ми», *hablas* — «ти»."
+    },
+    {
+      "id": "present-regular-6",
+      "type": "choice",
+      "q": "Ana ___ en un banco.",
+      "options": [
+        "trabaja",
+        "trabajo",
+        "trabajan",
+        "trabajas"
+      ],
+      "answer": 0,
+      "why": "*Ana* = *ella*, третя особа однини: *-a* для дієслів на -ar. *trabajo* — «я працюю», *trabajan* — «вони», *trabajas* — «ти»."
+    },
+    {
+      "id": "present-regular-7",
+      "type": "choice",
+      "q": "Señor López, ¿usted ___ aquí?",
+      "options": [
+        "vive",
+        "vives",
+        "vivo",
+        "viven"
+      ],
+      "answer": 0,
+      "why": "*usted* (ввічливе «Ви» до однієї людини) має форму третьої особи: *¿Usted vive aquí?* *vives* — форма *tú*, з *usted* її не поєднують; *vivo* — «я», *viven* — кілька людей."
+    },
+    {
+      "id": "present-regular-8",
+      "type": "choice",
+      "q": "Juan y yo ___ en el mismo edificio.",
+      "options": [
+        "trabajamos",
+        "trabajan",
+        "trabaja",
+        "trabajáis"
+      ],
+      "answer": 0,
+      "why": "*Juan y yo* — це «ми», *nosotros*: *trabajamos*. *trabajan* сказали б про *Juan y Ana* (вони), *trabaja* — про одного, *trabajáis* — «ви»."
+    },
+    {
+      "id": "present-regular-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No bebo café.",
+        "Bebo no café.",
+        "No café bebo.",
+        "Yo no beber café."
+      ],
+      "answer": 0,
+      "why": "*no* стоїть прямо перед дієсловом: *No bebo café.* Після дієслова чи перед іменником *no* не ставлять, а інфінітив *beber* не може бути присудком."
+    },
+    {
+      "id": "present-regular-10",
+      "type": "choice",
+      "q": "Los niños ___ en el parque.",
+      "options": [
+        "corren",
+        "corre",
+        "corremos",
+        "corréis"
+      ],
+      "answer": 0,
+      "why": "*Los niños* = *ellos*, *correr* на -er: *-en*, *corren*. *corre* — однина, *corremos* — «ми», *corréis* — «ви»."
+    },
+    {
+      "id": "present-regular-11",
+      "type": "choice",
+      "q": "Pablo, ¿dónde ___ tú?",
+      "options": [
+        "vives",
+        "vive",
+        "vivís",
+        "vivo"
+      ],
+      "answer": 0,
+      "why": "З *tú* закінчення *-es*: *¿Dónde vives tú?* *vive* — для *él* чи *usted*, *vivís* — для *vosotros*, *vivo* — для *yo*."
+    },
+    {
+      "id": "present-regular-12",
+      "type": "choice",
+      "q": "Ella ___ una carta a su abuela.",
+      "options": [
+        "escribe",
+        "escribes",
+        "escribo",
+        "escriben"
+      ],
+      "answer": 0,
+      "why": "*escribir* на -ir, з *ella* — *-e*: *Ella escribe una carta.* У третій особі однини -er і -ir однакові (*come, escribe*). *escribes* — «ти», *escribo* — «я», *escriben* — «вони»."
+    },
+    {
+      "id": "present-regular-13",
+      "type": "choice",
+      "q": "Mañana ___ hasta las ocho.",
+      "hint": "(я)",
+      "options": [
+        "trabajo",
+        "trabajar",
+        "trabajando",
+        "trabajado"
+      ],
+      "answer": 0,
+      "why": "Заплановане найближче майбутнє з часовим словом передає звичайний presente: *Mañana trabajo hasta las ocho.* *trabajar* — інфінітив, *trabajando* і *trabajado* — не особові форми, самі вони не бувають присудком."
+    },
+    {
+      "id": "present-regular-14",
+      "type": "fill",
+      "q": "Yo ___ (estudiar) español por las tardes.",
+      "answer": [
+        "estudio"
+      ],
+      "why": "З *yo* — *-o*: *estudi-* + *-o* = *estudio*."
+    },
+    {
+      "id": "present-regular-15",
+      "type": "fill",
+      "q": "¿Tú ___ (beber) café por la mañana?",
+      "answer": [
+        "bebes"
+      ],
+      "why": "*beber* на -er, з *tú* — *-es*: *¿Bebes café por la mañana?* Не *bebas*: *-as* — закінчення дієслів на -ar."
+    },
+    {
+      "id": "present-regular-16",
+      "type": "fill",
+      "q": "Nosotros ___ (escribir) muchos correos.",
+      "answer": [
+        "escribimos"
+      ],
+      "why": "*escribir* на -ir, з *nosotros* — *-imos*: *escribimos*. Саме тут -ir відрізняється від -er (*comemos*)."
+    },
+    {
+      "id": "present-regular-17",
+      "type": "fill",
+      "q": "Vosotros ___ (comer) muy tarde.",
+      "answer": [
+        "coméis"
+      ],
+      "why": "*comer* з *vosotros* — *coméis*, зі знаком наголосу на *é*. Без знака відповідь теж зараховується, але пишеться *coméis*."
+    },
+    {
+      "id": "present-regular-18",
+      "type": "fill",
+      "q": "Mi madre ___ (cocinar) muy bien.",
+      "answer": [
+        "cocina"
+      ],
+      "why": "*Mi madre* = *ella*: *cocin-* + *-a* = *cocina*."
+    },
+    {
+      "id": "present-regular-19",
+      "type": "fill",
+      "q": "Ellos no ___ (comprender) la pregunta.",
+      "answer": [
+        "comprenden"
+      ],
+      "why": "*comprender* на -er, з *ellos* — *-en*: *Ellos no comprenden la pregunta.* *no* стоїть перед дієсловом."
+    },
+    {
+      "id": "present-regular-20",
+      "type": "fill",
+      "q": "¿A qué hora ___ (abrir) la tienda?",
+      "answer": [
+        "abre"
+      ],
+      "why": "Підмет — *la tienda* (вона), тому третя особа однини: *abre*. У питанні з *¿A qué hora…?* підмет стоїть після дієслова."
+    },
+    {
+      "id": "present-regular-21",
+      "type": "fill",
+      "q": "Mis amigos y yo ___ (vivir) cerca del centro.",
+      "answer": [
+        "vivimos"
+      ],
+      "why": "*Mis amigos y yo* — це «ми»: *vivimos*. Не *viven*: *yo* в групі робить її першою особою."
+    },
+    {
+      "id": "present-regular-22",
+      "type": "order",
+      "words": [
+        "No",
+        "hablo",
+        "francés"
+      ],
+      "answer": [
+        "No hablo francés"
+      ],
+      "hint": "Я не розмовляю французькою.",
+      "why": "*no* — прямо перед дієсловом; займенник *yo* не потрібен, бо *hablo* вже означає «я розмовляю»."
+    },
+    {
+      "id": "present-regular-23",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "trabaja",
+        "en",
+        "un",
+        "hotel"
+      ],
+      "answer": [
+        "Mi hermano trabaja en un hotel"
+      ],
+      "hint": "Мій брат працює в готелі.",
+      "why": "Підмет *mi hermano* (він) + *trabaja* + де: *Mi hermano trabaja en un hotel.*"
+    },
+    {
+      "id": "present-regular-24",
+      "type": "order",
+      "words": [
+        "Leemos",
+        "el",
+        "periódico",
+        "todos",
+        "los",
+        "días"
+      ],
+      "answer": [
+        "Leemos el periódico todos los días",
+        "Todos los días leemos el periódico"
+      ],
+      "hint": "Ми читаємо газету щодня.",
+      "why": "*Leemos* — «ми читаємо», займенник не потрібен. *todos los días* (щодня) може стояти в кінці або на початку речення."
+    },
+    {
+      "id": "present-regular-25",
+      "type": "order",
+      "words": [
+        "Los",
+        "sábados",
+        "no",
+        "trabajo"
+      ],
+      "answer": [
+        "Los sábados no trabajo",
+        "No trabajo los sábados"
+      ],
+      "hint": "По суботах я не працюю.",
+      "why": "*no* — перед дієсловом *trabajo*. «По суботах» — *los sábados*, без прийменника; цей вираз може стояти на початку чи в кінці."
+    },
+    {
+      "id": "present-regular-26",
+      "type": "order",
+      "words": [
+        "Ana",
+        "vive",
+        "con",
+        "sus",
+        "padres"
+      ],
+      "answer": [
+        "Ana vive con sus padres"
+      ],
+      "hint": "Ана живе з батьками.",
+      "why": "*Ana* (вона) + *vive* (третя особа однини дієслова на -ir) + *con sus padres*. «З батьками» — *con sus padres*, з присвійним *sus*."
+    }
+  ]
+}

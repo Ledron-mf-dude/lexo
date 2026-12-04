@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "adjective-agreement-1",
+      "type": "choice",
+      "q": "Mi piso es muy ___.",
+      "options": [
+        "pequeño",
+        "pequeña",
+        "pequeños",
+        "pequeñas"
+      ],
+      "answer": 0,
+      "why": "*el piso* — чоловічого роду, хоч «квартира» в українській жіночого. Тому *pequeño*: *Mi piso es muy pequeño.* *pequeña* — для *la casa*, *pequeños / pequeñas* — множина."
+    },
+    {
+      "id": "adjective-agreement-2",
+      "type": "choice",
+      "q": "Las ventanas de mi casa son ___.",
+      "options": [
+        "grandes",
+        "grande",
+        "grandas",
+        "granda"
+      ],
+      "answer": 0,
+      "why": "*grande* закінчується на *-e*, тому однаковий для обох родів і в множині просто отримує *-s*: *grandes*. Форм *granda* і *grandas* немає; *grande* — однина, а *las ventanas* — множина."
+    },
+    {
+      "id": "adjective-agreement-3",
+      "type": "choice",
+      "q": "Tengo una amiga ___.",
+      "options": [
+        "alemana",
+        "alemán",
+        "alemanes",
+        "alemanas"
+      ],
+      "answer": 0,
+      "why": "Національність на приголосну має жіночу форму: *alemán* → *alemana*, і знак наголосу зникає. *una amiga alemán* — помилка роду; *alemanes / alemanas* — множина, а *amiga* одна."
+    },
+    {
+      "id": "adjective-agreement-4",
+      "type": "choice",
+      "q": "Hoy es un ___ día para ir a la playa.",
+      "options": [
+        "buen",
+        "bueno",
+        "buena",
+        "buenos"
+      ],
+      "answer": 0,
+      "why": "Перед іменником чоловічого роду однини *bueno* скорочується до *buen*: *un buen día*. *un bueno día* — так не кажуть; *buena* — жіночий рід (*una buena idea*), *buenos* — множина."
+    },
+    {
+      "id": "adjective-agreement-5",
+      "type": "choice",
+      "q": "Madrid es una ___ ciudad.",
+      "options": [
+        "gran",
+        "grande",
+        "grandes",
+        "granda"
+      ],
+      "answer": 0,
+      "why": "Перед іменником в однині *grande* стає *gran* — і для чоловічого, і для жіночого роду: *una gran ciudad* (велике, значне місто). Після іменника було б *una ciudad grande*. *grandes* — множина, *granda* не існує."
+    },
+    {
+      "id": "adjective-agreement-6",
+      "type": "choice",
+      "q": "Los ejercicios de hoy son ___.",
+      "options": [
+        "difíciles",
+        "difícils",
+        "difícil",
+        "difícilos"
+      ],
+      "answer": 0,
+      "why": "*difícil* закінчується на приголосну, тому множина — *-es*: *difíciles*. *difícils* і *difícilos* — неіснуючі форми, *difícil* — однина."
+    },
+    {
+      "id": "adjective-agreement-7",
+      "type": "choice",
+      "q": "Juan y Marta son muy ___.",
+      "options": [
+        "simpáticos",
+        "simpáticas",
+        "simpático",
+        "simpática"
+      ],
+      "answer": 0,
+      "why": "Чоловік і жінка разом — чоловічий рід множини: *Juan y Marta son simpáticos.* *simpáticas* — лише про жінок, *simpático / simpática* — однина."
+    },
+    {
+      "id": "adjective-agreement-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Tengo un coche rojo.",
+        "Tengo un coche rojos.",
+        "Tengo un coche roja.",
+        "Tengo una coche rojo."
+      ],
+      "answer": 0,
+      "why": "*el coche* — чоловічого роду, однина: *un coche rojo*, колір після іменника. *rojos* — множина, *roja* — жіночий рід, *una coche* — неправильний артикль."
+    },
+    {
+      "id": "adjective-agreement-9",
+      "type": "choice",
+      "q": "No me gusta la leche ___.",
+      "options": [
+        "fría",
+        "frío",
+        "fríos",
+        "frías"
+      ],
+      "answer": 0,
+      "why": "*la leche* — жіночого роду (в українській «молоко» середнього), тому *fría*: *la leche fría*. *frío* — для чоловічого роду, *fríos / frías* — множина."
+    },
+    {
+      "id": "adjective-agreement-10",
+      "type": "choice",
+      "q": "Mis hermanas son ___.",
+      "options": [
+        "jóvenes",
+        "joven",
+        "jóven",
+        "jóvenas"
+      ],
+      "answer": 0,
+      "why": "*joven* однаковий для обох родів, множина *-es*, і з'являється знак наголосу: *jóvenes*. *joven* — однина, *jóven* в однині пишеться без знака, *jóvenas* не існує."
+    },
+    {
+      "id": "adjective-agreement-11",
+      "type": "choice",
+      "q": "¿Usted es ___, señora García?",
+      "options": [
+        "mexicana",
+        "mexicano",
+        "mexicanos",
+        "mexicanas"
+      ],
+      "answer": 0,
+      "why": "З *usted* прикметник узгоджується зі статтю людини: до пані — *mexicana*. *mexicano* — про чоловіка, *mexicanos / mexicanas* — множина, а *usted* — одна людина."
+    },
+    {
+      "id": "adjective-agreement-12",
+      "type": "choice",
+      "q": "La gente de este pueblo es muy ___.",
+      "options": [
+        "amable",
+        "amables",
+        "amabla",
+        "amablas"
+      ],
+      "answer": 0,
+      "why": "*la gente* (люди) — іменник в однині, тому й дієслово *es*, і прикметник в однині: *amable*. *amables* — множина, яку тягне українське «люди привітні». *amabla / amablas* не існують: *amable* однаковий для обох родів."
+    },
+    {
+      "id": "adjective-agreement-13",
+      "type": "fill",
+      "q": "Tengo dos perros ___ (negro).",
+      "answer": [
+        "negros"
+      ],
+      "why": "*perros* — чоловічий рід множини, тому *negro* → *negros*. Колір стоїть після іменника."
+    },
+    {
+      "id": "adjective-agreement-14",
+      "type": "fill",
+      "q": "Mi madre es ___ (español).",
+      "answer": [
+        "española"
+      ],
+      "why": "Національність на приголосну отримує *-a* в жіночому роді: *español* → *española*. Пишемо з малої літери."
+    },
+    {
+      "id": "adjective-agreement-15",
+      "type": "fill",
+      "q": "Es una película muy ___ (interesante).",
+      "answer": [
+        "interesante"
+      ],
+      "why": "*interesante* закінчується на *-e*, тому однаковий для обох родів: *una película interesante*. Форми *interesanta* немає."
+    },
+    {
+      "id": "adjective-agreement-16",
+      "type": "fill",
+      "q": "Las chicas están ___ (cansado).",
+      "answer": [
+        "cansadas"
+      ],
+      "why": "Після *estar* прикметник узгоджується з підметом: *las chicas* — жіночий рід множини, тому *cansadas*."
+    },
+    {
+      "id": "adjective-agreement-17",
+      "type": "fill",
+      "q": "Hoy tengo un ___ (malo) día.",
+      "answer": [
+        "mal"
+      ],
+      "why": "Перед іменником чоловічого роду однини *malo* скорочується до *mal*: *un mal día*. Після іменника було б *un día malo*."
+    },
+    {
+      "id": "adjective-agreement-18",
+      "type": "fill",
+      "q": "Mis abuelos son ___ (francés).",
+      "answer": [
+        "franceses"
+      ],
+      "why": "*abuelos* — чоловіча множина (дідусь і бабуся разом теж *abuelos*). *francés* + *-es* = *franceses*, знак наголосу зникає."
+    },
+    {
+      "id": "adjective-agreement-19",
+      "type": "fill",
+      "q": "Necesito unos zapatos ___ (azul).",
+      "answer": [
+        "azules"
+      ],
+      "why": "*azul* однаковий для обох родів, а множина після приголосної — *-es*: *zapatos azules*."
+    },
+    {
+      "id": "adjective-agreement-20",
+      "type": "fill",
+      "q": "Las preguntas del examen son ___ (fácil).",
+      "answer": [
+        "fáciles"
+      ],
+      "why": "*fácil* закінчується на приголосну: множина *-es* — *fáciles*, знак наголосу лишається на тому самому складі."
+    },
+    {
+      "id": "adjective-agreement-21",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "una",
+        "casa",
+        "blanca"
+      ],
+      "answer": [
+        "Tengo una casa blanca"
+      ],
+      "hint": "У мене білий будинок.",
+      "why": "Колір стоїть після іменника й узгоджується з ним: *la casa* — жіночий рід, тому *blanca*."
+    },
+    {
+      "id": "adjective-agreement-22",
+      "type": "order",
+      "words": [
+        "Mis",
+        "amigos",
+        "son",
+        "muy",
+        "simpáticos"
+      ],
+      "answer": [
+        "Mis amigos son muy simpáticos"
+      ],
+      "hint": "Мої друзі дуже симпатичні.",
+      "why": "Після *ser* прикметник узгоджується з підметом: *mis amigos* — чоловіча множина, тому *simpáticos*. *muy* стоїть перед прикметником."
+    },
+    {
+      "id": "adjective-agreement-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "un",
+        "buen",
+        "libro"
+      ],
+      "answer": [
+        "Es un buen libro"
+      ],
+      "hint": "Це хороша книжка.",
+      "why": "*buen* — коротка форма *bueno*, вона стоїть лише перед іменником чоловічого роду однини: *un buen libro*."
+    },
+    {
+      "id": "adjective-agreement-24",
+      "type": "order",
+      "words": [
+        "Vivimos",
+        "en",
+        "un",
+        "piso",
+        "pequeño"
+      ],
+      "answer": [
+        "Vivimos en un piso pequeño"
+      ],
+      "hint": "Ми живемо в маленькій квартирі.",
+      "why": "Прикметник після іменника; *el piso* — чоловічого роду, тож *pequeño*, хоча «квартира» в українській жіночого."
+    },
+    {
+      "id": "adjective-agreement-25",
+      "type": "order",
+      "words": [
+        "Me",
+        "gusta",
+        "la",
+        "comida",
+        "española"
+      ],
+      "answer": [
+        "Me gusta la comida española",
+        "La comida española me gusta"
+      ],
+      "hint": "Мені подобається іспанська кухня.",
+      "why": "Національність завжди стоїть після іменника й пишеться з малої: *la comida española*. Річ, що подобається, може стояти й на початку: *La comida española me gusta.*"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "about": "Spanish A1 grammar: the topic plan of stage 7 (docs/PLAN-guest-and-languages.md). A planning file for writers and scripts/check-content.ts; the app does not load it. batch 0 = exemplar, already written; 1-5 = writer batches. Spain Spanish is the base; a Latin American form is noted only where a learner must know it. Titles are exact: «Title» cross-references must match a title or an alias here. Short «X чи Y» topics have levels [] and stay out of route.json.",
+  "categories": [
+    "Вимова й письмо",
+    "Іменники, артиклі, займенники",
+    "Дієслова",
+    "Конструкції",
+    "Майбутній і минулий час",
+    "Запитання та заперечення",
+    "Прийменники",
+    "Прикметники та прислівники",
+    "Числа й час",
+    "Складні речення",
+    "Короткі теми"
+  ],
+  "topics": [
+    {
+      "slug": "alphabet-pronunciation",
+      "title": "Алфавіт і вимова: ñ, ll, j, h, c, z, r",
+      "category": "Вимова й письмо",
+      "levels": ["A1"],
+      "aliases": ["Вимова", "Алфавіт", "El alfabeto", "Іспанські літери"],
+      "tags": ["alfabeto", "pronunciación", "ñ", "ll", "ch", "j", "g", "h", "c", "z", "r", "rr", "qu", "вимова", "літери", "seseo"],
+      "scope": "Назви літер, п'ять чистих голосних (a, e, i, o, u без редукції), ñ, ll і y (в Іспанії переважно [й]), ch, j і g перед e / i [х], німа h, c перед e / i і z — [θ] в Іспанії, [с] у Латинській Америці (seseo, знати обов'язково), qu / gu / gü, r і rr, b = v. Без транскрипції. Наголос і знак наголосу — у «Наголос, знак наголосу й ¿ ¡».",
+      "batch": 1
+    },
+    {
+      "slug": "accents-spelling",
+      "title": "Наголос, знак наголосу й ¿ ¡",
+      "category": "Вимова й письмо",
+      "levels": ["A1"],
+      "aliases": ["Наголос", "Знак наголосу", "La tilde", "Перевернуті знаки", "Правопис"],
+      "tags": ["tilde", "acento", "¿", "¡", "tú", "él", "sí", "qué", "café", "canción", "árbol", "наголос", "правопис", "велика літера"],
+      "scope": "Де наголос без знака (слово на голосну, -n, -s — передостанній склад; інакше — останній), коли пишемо знак (café, canción, árbol, teléfono), знак, що розрізняє слова (tú / tu, él / el, sí / si, mí / mi, té / te, qué / que у питаннях), знак зникає або з'являється в множині (canción → canciones, joven → jóvenes), ¿ ¡ на початку речення, мала літера в днях, місяцях, мовах і національностях. Без складоподілу й дифтонгів поглиблено. Тут доречні суворі пропуски (strict).",
+      "batch": 2
+    },
+    {
+      "slug": "noun-gender",
+      "title": "Рід іменників: el і la",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Рід іменників", "Género", "Чоловічий і жіночий рід"],
+      "tags": ["género", "el", "la", "-o", "-a", "-ción", "-dad", "el día", "el problema", "la mano", "рід", "іменник", "чоловічий рід", "жіночий рід"],
+      "scope": "-o — чоловічий, -a — жіночий, винятки (el día, el mapa, el problema, el idioma, la mano, la foto, la moto, la radio), -ción / -sión / -dad / -tad — жіночий, -or / -aje — чоловічий (але la flor), -e і приголосна — запам'ятовувати з артиклем, люди й професії (el profesor / la profesora, el / la estudiante), рід, що не збігається з українським (el coche, la leche, el piso). El agua — лише згадати. Узгодження прикметника — у «Прикметники: рід, число й місце».",
+      "batch": 1
+    },
+    {
+      "slug": "plural-nouns",
+      "title": "Множина: -s, -es (libros, ciudades)",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Множина", "Plural", "Множина іменників"],
+      "tags": ["plural", "-s", "-es", "-ces", "los", "las", "unos", "unas", "libros", "ciudades", "lápices", "множина"],
+      "scope": "-s після голосної, -es після приголосної (ciudades, profesores), -z → -ces (lápiz → lápices, vez → veces), знак наголосу в множині (canción → canciones, joven → jóvenes), незмінні на -s (el lunes → los lunes), los padres / los hermanos / los tíos як змішана група («батьки», «брати й сестри»), los / las, unos / unas. Множина прикметників — коротко з посиланням на «Прикметники: рід, число й місце».",
+      "batch": 2
+    },
+    {
+      "slug": "articles",
+      "title": "Артиклі: el, un чи без артикля",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Артиклі", "Означений артикль", "Неозначений артикль", "Artículos"],
+      "tags": ["artículo", "el", "la", "los", "las", "un", "una", "unos", "unas", "артикль", "означений", "неозначений"],
+      "scope": "el / la / los / las і un / una / unos / unas; означений — відоме, єдине, загальне (Me gusta el café, El agua es buena), дні тижня (el lunes), señor / señora + прізвище (el señor López, але ¡Hola, señor López!); неозначений — нове, «якийсь»; без артикля — професія після ser (Soy médico), загальна кількість (Compro pan, No tengo coche), після hay — un / una або нічого. El agua — лише згадати. Злиття al / del — коротко, докладніше у «A і de: al, del, особове a».",
+      "batch": 3
+    },
+    {
+      "slug": "subject-pronouns",
+      "title": "Особові займенники: yo, tú, usted, vosotros",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Особові займенники", "Pronombres personales", "Tú чи usted"],
+      "tags": ["yo", "tú", "él", "ella", "usted", "nosotros", "vosotros", "ellos", "ustedes", "займенники", "ввічлива форма", "на Ви"],
+      "scope": "yo, tú, él, ella, usted, nosotros / nosotras, vosotros / vosotras, ellos / ellas, ustedes; usted і ustedes з дієсловом третьої особи; коли tú і коли usted (в Іспанії tú вживають ширше); vosotros лише в Іспанії, у Латинській Америці ustedes для всіх (знати обов'язково); займенник зазвичай пропускається (Hablo español) і вживається для наголосу чи протиставлення; tú / tu, él / el. Займенники-додатки — у «Займенники-додатки: lo, la, me, te».",
+      "batch": 1
+    },
+    {
+      "slug": "possessives",
+      "title": "Присвійні слова: mi, tu, su, nuestro",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Присвійні займенники", "Posesivos", "Mi tu su"],
+      "tags": ["posesivos", "mi", "mis", "tu", "tus", "su", "sus", "nuestro", "nuestra", "vuestro", "мій", "твій", "його", "її", "наш"],
+      "scope": "mi(s), tu(s), su(s), nuestro / -a / -os / -as, vuestro / -a / -os / -as; узгодження з річчю, а не з власником (nuestras casas, mis padres); su(s) = його, її, їхній, Ваш — уточнення de él / de ella коротко; tu без знака (tú — займенник); без артикля перед ними (mi casa, не la mi casa); de + ім'я замість «-ин» (el coche de Ana). Довгі форми mío, tuyo — лише згадати (A2).",
+      "batch": 3
+    },
+    {
+      "slug": "demonstratives",
+      "title": "Вказівні слова: este, ese, aquel",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Вказівні займенники", "Demostrativos", "Este ese aquel"],
+      "tags": ["este", "esta", "estos", "estas", "ese", "esa", "aquel", "aquella", "esto", "eso", "aquí", "ahí", "allí", "цей", "той"],
+      "scope": "este / ese / aquel за відстанню (тут, там біля тебе, далеко), рід і число (esta, estos, esas, aquellas), esto / eso / aquello для невідомої речі чи ситуації (¿Qué es esto? Eso es verdad), aquí / ahí / allí. Без знака наголосу (éste — старе написання). esta (ця) ≠ está (є, перебуває).",
+      "batch": 4
+    },
+    {
+      "slug": "object-pronouns",
+      "title": "Займенники-додатки: lo, la, me, te",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A1"],
+      "aliases": ["Прямий додаток", "Pronombres de objeto directo", "Lo la los las"],
+      "tags": ["lo", "la", "los", "las", "me", "te", "nos", "os", "mí", "ti", "conmigo", "contigo", "його", "її", "мене", "тебе"],
+      "scope": "me, te, lo, la, nos, os, los, las як прямий додаток; місце перед особовою формою (Lo compro, No la veo) і з інфінітивом чи ir a (Voy a comprarlo / Lo voy a comprar); lo / la за родом слова (el libro → lo, la mesa → la); le / les лише в gustar — у «Gustar: me gusta, me gustan»; після прийменника mí, ti (para mí, con él), conmigo / contigo. Leísmo (le для чоловіка в Іспанії) — лише згадати, не подавати як помилку. Два займенники разом (se lo) — A2.",
+      "batch": 5
+    },
+    {
+      "slug": "present-regular",
+      "title": "Presente: дієслова на -ar, -er, -ir",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Presente", "Теперішній час", "Відмінювання дієслів"],
+      "tags": ["presente", "hablar", "comer", "vivir", "-ar", "-er", "-ir", "hablo", "hablas", "habla", "теперішній час", "відмінювання", "закінчення дієслів"],
+      "scope": "Закінчення трьох дієвідмін, -er і -ir різняться лише в nosotros / vosotros, займенник пропускається, presente для звички, для «зараз» і для найближчого майбутнього з часовим словом, питання й no перед дієсловом. Зміна голосної — у «Дієслова зі зміною голосної: quiero, puedo, pido»; неправильне yo — у «Неправильна форма yo: hago, tengo, salgo, conozco»; ser, estar, tener, ir — окремі теми; дія саме зараз — у «Estar + gerundio: estoy comiendo».",
+      "batch": 0
+    },
+    {
+      "slug": "ser",
+      "title": "Ser: хто, який, звідки",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Дієслово ser", "Soy eres es"],
+      "tags": ["ser", "soy", "eres", "es", "somos", "sois", "son", "бути", "професія", "національність", "походження"],
+      "scope": "soy, eres, es, somos, sois, son; ser + ім'я, професія без артикля (Soy profesora), національність, ser de (походження, власник, матеріал: Es de Ana, Es de madera), опис і характер (alto, simpático), час і день (Son las tres, Hoy es lunes), ціна (¿Cuánto es?). Протиставлення з estar — у «Ser чи estar».",
+      "batch": 1
+    },
+    {
+      "slug": "estar",
+      "title": "Estar: де і як",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Дієслово estar", "Estoy estás está"],
+      "tags": ["estar", "estoy", "estás", "está", "estamos", "estáis", "están", "де", "стан", "самопочуття", "bien", "mal"],
+      "scope": "estoy, estás, está, estamos, estáis, están (знак наголосу; esta ≠ está), де хтось чи щось (Madrid está en España, ¿Dónde está el baño?), стан і самопочуття (estoy cansado, ¿Cómo estás?, la sopa está fría), estar bien / mal, прикметник стану узгоджується. Hay чи está — у «Hay чи está»; estar + gerundio — у «Estar + gerundio: estoy comiendo»; протиставлення з ser — у «Ser чи estar».",
+      "batch": 2
+    },
+    {
+      "slug": "tener",
+      "title": "Tener: мати, вік, tener hambre",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Дієслово tener", "Вік", "Tener hambre"],
+      "tags": ["tener", "tengo", "tienes", "tiene", "tenemos", "tenéis", "tienen", "años", "hambre", "sed", "frío", "calor", "мати", "вік"],
+      "scope": "tengo, tienes, tiene, tenemos, tenéis, tienen; володіння й родина (Tengo dos hermanos), вік (Tengo veinte años — не soy), tener hambre / sed / frío / calor / sueño / miedo / prisa / razón, mucho / mucha з ними (Tengo mucha hambre, не muy hambre), без артикля в загальному значенні (¿Tienes coche?). Tener que — у «Tener que і hay que: обов'язок».",
+      "batch": 3
+    },
+    {
+      "slug": "stem-changing",
+      "title": "Дієслова зі зміною голосної: quiero, puedo, pido",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Зміна кореневої голосної", "Verbos con diptongo", "e → ie", "o → ue"],
+      "tags": ["querer", "quiero", "poder", "puedo", "pedir", "pido", "dormir", "duermo", "jugar", "juego", "preferir", "empezar", "volver", "e → ie", "o → ue", "e → i"],
+      "scope": "e → ie (querer, empezar, preferir, cerrar, pensar, entender), o → ue (poder, dormir, volver, encontrar, costar, recordar), u → ue (jugar), e → i (pedir, repetir, servir); зміна в усіх формах, крім nosotros і vosotros («черевик»); tener і venir мають ще й неправильне yo (tengo, tienes) — коротко з посиланням на «Неправильна форма yo: hago, tengo, salgo, conozco». Зворотні зі зміною (me acuesto) — лише згадати.",
+      "batch": 2
+    },
+    {
+      "slug": "irregular-yo",
+      "title": "Неправильна форма yo: hago, tengo, salgo, conozco",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Неправильні дієслова", "Verbos irregulares en yo", "Форма yo"],
+      "tags": ["hacer", "hago", "poner", "pongo", "salir", "salgo", "traer", "traigo", "ver", "veo", "dar", "doy", "saber", "sé", "conocer", "conozco", "decir", "digo"],
+      "scope": "hacer → hago, poner → pongo, salir → salgo, traer → traigo, ver → veo, dar → doy, saber → sé, conocer → conozco (і -cer / -cir: traduzco), tener → tengo і venir → vengo (+ зміна голосної в інших формах), decir → digo (+ e → i); решта форм правильні (haces, sales). ser, estar, ir — окремі теми; різниця saber / conocer — у «Saber чи conocer».",
+      "batch": 3
+    },
+    {
+      "slug": "ir-venir",
+      "title": "Ir і venir: voy, vengo",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Дієслово ir", "Дієслово venir", "Дієслова руху"],
+      "tags": ["ir", "voy", "vas", "va", "vamos", "vais", "van", "venir", "vengo", "vienes", "ir a", "ir en", "a pie", "йти", "їхати", "приходити"],
+      "scope": "voy, vas, va, vamos, vais, van; vengo, vienes, viene, venimos, venís, vienen; ir a + місце (Voy a Madrid, Voy al cine), ir en + транспорт (en metro, en coche, але a pie), venir de (звідки), ir = і «йти», і «їхати»; ir — від мовця, venir — до мовця (¿Vienes a mi casa?), ¡Vamos! Ir a + інфінітив — у «Ir a + інфінітив: voy a comer»; al / del — у «A і de: al, del, особове a».",
+      "batch": 4
+    },
+    {
+      "slug": "reflexive-verbs",
+      "title": "Зворотні дієслова: me llamo, me levanto",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Зворотні дієслова", "Verbos reflexivos", "Me llamo"],
+      "tags": ["llamarse", "me llamo", "levantarse", "ducharse", "acostarse", "vestirse", "me", "te", "se", "nos", "os", "-ся", "щоденні дії"],
+      "scope": "me, te, se, nos, os, se; llamarse, щоденні дії (levantarse, despertarse, ducharse, lavarse, vestirse, acostarse), місце займенника (перед особовою формою; з інфінітивом — у кінці або перед: Voy a ducharme / Me voy a duchar), зі зміною голосної (me acuesto, me visto), артикль замість присвійного (Me lavo las manos), не всі «-ся» в українській зворотні в іспанській і навпаки (Me levanto — встаю).",
+      "batch": 4
+    },
+    {
+      "slug": "estar-gerund",
+      "title": "Estar + gerundio: estoy comiendo",
+      "category": "Дієслова",
+      "levels": ["A1"],
+      "aliases": ["Gerundio", "Тривала дія", "Estoy haciendo"],
+      "tags": ["gerundio", "estar", "-ando", "-iendo", "estoy comiendo", "leyendo", "durmiendo", "зараз", "тривала дія"],
+      "scope": "Gerundio -ando / -iendo, неправильні (leyendo, oyendo, durmiendo, pidiendo, diciendo), коли вживати (дія саме зараз, тимчасова ситуація: Estoy viviendo con mis padres), коли досить presente (звичка, факт; tener, querer, saber не вживаються з estar + gerundio), займенник: Me estoy duchando / Estoy duchándome (знак наголосу). Без seguir / llevar + gerundio (A2).",
+      "batch": 5
+    },
+    {
+      "slug": "gustar",
+      "title": "Gustar: me gusta, me gustan",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Me gusta", "Подобатися", "Encantar"],
+      "tags": ["gustar", "me gusta", "me gustan", "te gusta", "le gusta", "nos gusta", "les gusta", "encantar", "a mí también", "a mí tampoco", "подобатися", "любити"],
+      "scope": "me / te / le / nos / os / les gusta(n); gusta + однина чи інфінітив, gustan + множина; іменник з артиклем (Me gusta el café); a mí / a ti / a Ana для наголосу чи уточнення, займенник лишається (A Ana le gusta); no me gusta (nada); también / tampoco у відповідь (A mí también / A mí tampoco / A mí sí / A mí no); encantar так само; me gustaría + інфінітив коротко. Інші дієслова цього типу (doler, interesar) — лише згадати.",
+      "batch": 0
+    },
+    {
+      "slug": "hay",
+      "title": "Hay: є, існує",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Haber", "Hay un", "Є в наявності"],
+      "tags": ["hay", "haber", "no hay", "¿hay…?", "hay un", "hay una", "hay muchos", "є", "існує", "немає"],
+      "scope": "hay + однина і множина (одна форма: hay un banco, hay dos bancos), hay + un / una / число / mucho / algún / без артикля (Hay agua, Hay sillas), ніколи hay + el / la / mi / ім'я, ¿Hay…? і no hay, ¿Qué hay…? Hay que — коротко з посиланням на «Tener que і hay que: обов'язок». Hay чи está — у «Hay чи está».",
+      "batch": 3
+    },
+    {
+      "slug": "tener-que",
+      "title": "Tener que і hay que: обов'язок",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Hay que", "Обов'язок", "Треба"],
+      "tags": ["tener que", "tengo que", "hay que", "necesitar", "deber", "треба", "мусити", "потрібно"],
+      "scope": "tener que + інфінітив (особисто: Tengo que trabajar), hay que + інфінітив (загально, безособово: Hay que comprar pan), no tener que = «не мусити» (No tienes que venir), necesitar + іменник чи інфінітив, que не пропускається (не tengo trabajar). Deber — лише згадати (A2).",
+      "batch": 2
+    },
+    {
+      "slug": "poder-querer",
+      "title": "Poder і querer + інфінітив",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Poder", "Querer", "Можу і хочу"],
+      "tags": ["poder", "puedo", "puedes", "querer", "quiero", "quisiera", "me gustaría", "saber nadar", "можу", "хочу", "прохання", "дозвіл"],
+      "scope": "puedo / quiero + інфінітив без прийменника, ¿Puedes…? прохання, ¿Puedo…? дозвіл, no se puede, querer + іменник (Quiero un café), quiero / quisiera / me gustaría ввічливо, saber + інфінітив як вміння (Sé nadar) проти poder (можливість), te quiero — про людей. Форми зі зміною голосної — посилання на «Дієслова зі зміною голосної: quiero, puedo, pido».",
+      "batch": 4
+    },
+    {
+      "slug": "weather",
+      "title": "Погода: hace calor, llueve, está nublado",
+      "category": "Конструкції",
+      "levels": ["A1"],
+      "aliases": ["Погода", "El tiempo", "Hace calor"],
+      "tags": ["tiempo", "hace calor", "hace frío", "hace sol", "hace viento", "llueve", "nieva", "está nublado", "hay niebla", "погода", "пори року"],
+      "scope": "¿Qué tiempo hace?, hace + calor / frío / sol / viento / buen tiempo / mal tiempo, llueve / nieva (і está lloviendo), está nublado, hay niebla; hace mucho calor (не muy calor); три «тепло-холодно»: hace frío (погода), tengo frío (мені), está frío (річ); пори року з артиклем (en verano, en invierno). Без майбутнього й минулого.",
+      "batch": 5
+    },
+    {
+      "slug": "ir-a-infinitive",
+      "title": "Ir a + інфінітив: voy a comer",
+      "category": "Майбутній і минулий час",
+      "levels": ["A1"],
+      "aliases": ["Ir a", "Майбутній час", "Futuro próximo"],
+      "tags": ["ir a", "voy a", "vas a", "va a", "vamos a", "futuro", "плани", "майбутнє", "збираюся"],
+      "scope": "voy / vas / va / vamos / vais / van + a + інфінітив, плани й намір, часові слова (mañana, esta tarde, este fin de semana, la semana que viene), питання й заперечення (No voy a salir), a не пропускається, займенники (Voy a llamarte / Te voy a llamar), vamos a + інфінітив = «давайте». Presente для запланованого — коротко; futuro simple (comeré) — лише згадати (A2).",
+      "batch": 4
+    },
+    {
+      "slug": "participle",
+      "title": "Participio: hablado, comido, hecho",
+      "category": "Майбутній і минулий час",
+      "levels": ["A1"],
+      "aliases": ["Дієприкметник", "Participio pasado"],
+      "tags": ["participio", "-ado", "-ido", "hecho", "dicho", "visto", "escrito", "abierto", "vuelto", "puesto", "roto", "leído", "дієприкметник"],
+      "scope": "-ado для -ar, -ido для -er / -ir, неправильні (hecho, dicho, visto, escrito, abierto, vuelto, puesto, roto, muerto, descubierto), leído / oído / traído зі знаком наголосу, у perfecto не змінюється (Hemos comido, María ha salido), як прикметник після estar узгоджується (La puerta está abierta). Сам час — у «Pretérito perfecto: he comido».",
+      "batch": 5
+    },
+    {
+      "slug": "preterito-perfecto",
+      "title": "Pretérito perfecto: he comido",
+      "category": "Майбутній і минулий час",
+      "levels": ["A1"],
+      "aliases": ["Pretérito perfecto", "Минулий час", "He hablado"],
+      "tags": ["pretérito perfecto", "haber", "he", "has", "ha", "hemos", "habéis", "han", "hoy", "esta semana", "ya", "todavía no", "nunca", "минулий час"],
+      "scope": "he, has, ha, hemos, habéis, han + participio; в Іспанії — сьогодні, цього тижня / року, ya, todavía no, досвід (¿Has estado en México?), nunca; у Латинській Америці в цих випадках частіше pretérito indefinido (comí) — знати, що так кажуть, без форм; haber і participio не розділяються (Ya he comido, не He ya comido), займенник перед he (Me he levantado, No lo he visto). Форми participio — у «Participio: hablado, comido, hecho»; indefinido — A2.",
+      "batch": 5
+    },
+    {
+      "slug": "question-words",
+      "title": "Питальні слова: qué, dónde, cuándo, cómo",
+      "category": "Запитання та заперечення",
+      "levels": ["A1"],
+      "aliases": ["Питальні слова", "Interrogativos", "Питання з питальним словом"],
+      "tags": ["qué", "quién", "dónde", "adónde", "de dónde", "cuándo", "cómo", "cuánto", "cuántos", "cuál", "por qué", "porque", "питання"],
+      "scope": "qué, quién / quiénes, dónde / adónde / de dónde, cuándo, cómo, cuánto / cuánta / cuántos / cuántas (узгодження), cuál / cuáles, por qué і porque у відповідь; знак наголосу в питальних словах, ¿ на початку, підмет після дієслова (¿Dónde vive Ana?), прийменник на початку (¿De dónde eres? ¿Con quién vives? ¿A qué hora…?), qué чи cuál на рівні A1 (¿Cuál es tu número?).",
+      "batch": 1
+    },
+    {
+      "slug": "yes-no-questions",
+      "title": "Загальні питання: ¿Hablas español?",
+      "category": "Запитання та заперечення",
+      "levels": ["A1"],
+      "aliases": ["Загальні питання", "Питання так чи ні", "Sí і no"],
+      "tags": ["preguntas", "¿…?", "sí", "no", "¿verdad?", "¿no?", "інтонація", "питання", "так", "ні"],
+      "scope": "Порядок як у ствердженні, різниця — інтонація й ¿?, можлива інверсія підмета (¿Ana habla inglés? / ¿Habla Ana inglés?), відповіді sí / no і No, no… (Ні, не…), sí зі знаком (si — «якщо»), ¿verdad? і ¿no? в кінці, ввічливі питання з usted (¿Habla usted inglés?). Питальні слова — у «Питальні слова: qué, dónde, cuándo, cómo».",
+      "batch": 2
+    },
+    {
+      "slug": "negation",
+      "title": "Заперечення: no, nunca, nada, nadie",
+      "category": "Запитання та заперечення",
+      "levels": ["A1"],
+      "aliases": ["Заперечення", "Negación", "Подвійне заперечення"],
+      "tags": ["no", "nunca", "nada", "nadie", "tampoco", "ni", "ninguno", "не", "ніколи", "нічого", "ніхто"],
+      "scope": "no перед дієсловом і перед займенником (No lo sé, No me gusta), подвійне заперечення як в українській (No veo a nadie, No tengo nada, No voy nunca / Nunca voy), nada / nadie / nunca на початку без no, tampoco, ni… ni коротко, No, no… у відповідь. Ninguno — лише згадати. Algo / alguien — у парі з nada / nadie коротко.",
+      "batch": 3
+    },
+    {
+      "slug": "a-de",
+      "title": "A і de: al, del, особове a",
+      "category": "Прийменники",
+      "levels": ["A1"],
+      "aliases": ["Прийменник a", "Прийменник de", "Al і del", "Особове a"],
+      "tags": ["a", "de", "al", "del", "a + el", "de + el", "veo a", "soy de", "el libro de", "особове a", "прийменники"],
+      "scope": "a + el = al, de + el = del (але a él, de El Salvador — згадати), a — куди (Voy a Madrid, Llego a casa), de — звідки, чий, з чого (Soy de Ucrania, el libro de Ana, de madera, la clase de español); особове a перед людиною-додатком (Veo a María, Busco a mi hermano; без a: Busco un piso; tener без a: Tengo dos hermanos). Інші прийменники — у «Прийменники місця: en, entre, cerca de» і «Прийменники часу: a las, por la mañana, en mayo».",
+      "batch": 4
+    },
+    {
+      "slug": "prepositions-place",
+      "title": "Прийменники місця: en, entre, cerca de",
+      "category": "Прийменники",
+      "levels": ["A1"],
+      "aliases": ["Прийменники місця", "Preposiciones de lugar", "Де?"],
+      "tags": ["en", "encima de", "sobre", "debajo de", "delante de", "detrás de", "al lado de", "cerca de", "lejos de", "entre", "enfrente de", "a la derecha", "a la izquierda", "де"],
+      "scope": "en (у, на), encima de / sobre, debajo de, delante de, detrás de, al lado de, cerca de / lejos de, entre, enfrente de, a la derecha / a la izquierda de, dentro de / fuera de; з estar (El libro está en la mesa), de + el = del (al lado del banco), en casa (де) / a casa (куди). Hay чи está — у «Hay чи está».",
+      "batch": 3
+    },
+    {
+      "slug": "prepositions-time",
+      "title": "Прийменники часу: a las, por la mañana, en mayo",
+      "category": "Прийменники",
+      "levels": ["A1"],
+      "aliases": ["Прийменники часу", "Preposiciones de tiempo"],
+      "tags": ["a las", "por la mañana", "por la tarde", "por la noche", "de la mañana", "en mayo", "en verano", "el lunes", "los lunes", "desde", "hasta", "antes de", "después de", "коли"],
+      "scope": "a las + година, por la mañana / tarde / noche (і de la mañana після години: a las ocho de la mañana), en + місяць / рік / пора року, el lunes / los lunes без прийменника, el fin de semana, desde / hasta, de… a…, antes de / después de + іменник чи інфінітив, durante. Котра година — у «Котра година: ¿Qué hora es?»; дати — у «Дати, дні тижня й місяці: el 5 de mayo».",
+      "batch": 1
+    },
+    {
+      "slug": "adjective-agreement",
+      "title": "Прикметники: рід, число й місце",
+      "category": "Прикметники та прислівники",
+      "levels": ["A1"],
+      "aliases": ["Прикметники", "Узгодження прикметників", "Adjetivos"],
+      "tags": ["adjetivos", "alto", "alta", "altos", "altas", "grande", "azul", "español", "española", "buen", "mal", "gran", "прикметник", "рід", "число", "узгодження"],
+      "scope": "-o / -a / -os / -as, одна форма для обох родів на -e і на приголосну (grande, azul, fácil), множина -s / -es (azules, jóvenes, felices), національності (español → española, inglés → inglesa), місце після іменника (una casa blanca), перед — buen / mal / gran і слова кількості (mucho, otro), чоловіча множина для змішаної групи, узгодження після ser / estar, la gente — однина. Порівняння — у «Порівняння: más que, menos que, tan como».",
+      "batch": 0
+    },
+    {
+      "slug": "comparatives",
+      "title": "Порівняння: más que, menos que, tan como",
+      "category": "Прикметники та прислівники",
+      "levels": ["A1"],
+      "aliases": ["Порівняння", "Comparativos", "Más que"],
+      "tags": ["más que", "menos que", "tan como", "tanto como", "mejor", "peor", "mayor", "menor", "más de", "el más", "порівняння", "вищий ступінь"],
+      "scope": "más / menos + прикметник, іменник чи прислівник + que, tan + прикметник + como, tanto / tanta / tantos / tantas + іменник + como, mejor / peor / mayor / menor (не más bueno про якість), más de + число, займенник після que (más alto que yo), найвищий ступінь el / la más… de коротко. -ísimo — лише згадати.",
+      "batch": 5
+    },
+    {
+      "slug": "adverbs-frequency",
+      "title": "Як часто: siempre, a veces, nunca",
+      "category": "Прикметники та прислівники",
+      "levels": ["A1"],
+      "aliases": ["Прислівники частоти", "Frecuencia", "Як часто"],
+      "tags": ["siempre", "casi siempre", "normalmente", "a menudo", "a veces", "casi nunca", "nunca", "todos los días", "una vez a la semana", "¿con qué frecuencia?", "частота"],
+      "scope": "siempre, casi siempre, normalmente, a menudo, a veces, casi nunca, nunca, todos los días / todas las semanas, una vez / dos veces a la semana, cada día; місце в реченні (на початку чи після дієслова), nunca перед дієсловом без no або no… nunca, ¿Con qué frecuencia…? Soler + інфінітив — лише згадати (A2).",
+      "batch": 5
+    },
+    {
+      "slug": "numbers",
+      "title": "Числа: від нуля до мільйона, ціни й телефон",
+      "category": "Числа й час",
+      "levels": ["A1"],
+      "aliases": ["Числа", "Números", "Кількісні числівники"],
+      "tags": ["números", "uno", "un", "una", "dieciséis", "veintiuno", "treinta y uno", "cien", "ciento", "doscientos", "mil", "millón", "euros", "числа", "ціни"],
+      "scope": "0–100, 16–29 одним словом (dieciséis, veintidós), від 31 через y (treinta y uno), uno → un / una перед іменником (veintiún años, veintiuna personas), cien / ciento (cien euros, ciento diez), 200–900 з родом (doscientas personas), mil без un, un millón de, ціни (2,50 € — dos euros con cincuenta / dos cincuenta), кома в десяткових, номер телефону. Порядкові — у «Дати, дні тижня й місяці: el 5 de mayo».",
+      "batch": 1
+    },
+    {
+      "slug": "clock-time",
+      "title": "Котра година: ¿Qué hora es?",
+      "category": "Числа й час",
+      "levels": ["A1"],
+      "aliases": ["Котра година", "La hora", "Час на годиннику"],
+      "tags": ["hora", "es la una", "son las dos", "y cuarto", "y media", "menos cuarto", "¿a qué hora?", "en punto", "mediodía", "година", "час"],
+      "scope": "¿Qué hora es? — Es la una / Son las dos (однина лише з una), y cuarto / y media / menos cuarto / y diez / menos veinte, en punto, ¿A qué hora…? — A las…, de la mañana / de la tarde / de la noche, mediodía / medianoche, 24-годинний формат у розкладах (a las 18:30 — a las dieciocho treinta). Прийменники часу ширше — у «Прийменники часу: a las, por la mañana, en mayo».",
+      "batch": 2
+    },
+    {
+      "slug": "dates",
+      "title": "Дати, дні тижня й місяці: el 5 de mayo",
+      "category": "Числа й час",
+      "levels": ["A1"],
+      "aliases": ["Дати", "Дні тижня", "Місяці", "La fecha"],
+      "tags": ["fecha", "lunes", "martes", "enero", "mayo", "el 5 de mayo", "primero", "segundo", "tercero", "hoy", "mañana", "ayer", "дата", "дні тижня", "місяці", "порядкові числа"],
+      "scope": "Дні й місяці з малої, el lunes / los lunes, дата: el 5 de mayo (кількісне число; для першого числа el uno і el primero), ¿Qué día es hoy? / ¿A qué día estamos?, рік (en 2025 — en dos mil veinticinco), порядкові primero–décimo (primer / tercer piso, la segunda calle), hoy / mañana / ayer / pasado mañana. День народження: Mi cumpleaños es el…",
+      "batch": 4
+    },
+    {
+      "slug": "conjunctions",
+      "title": "Сполучники: y, o, pero, porque",
+      "category": "Складні речення",
+      "levels": ["A1"],
+      "aliases": ["Сполучники", "Conjunciones", "Porque"],
+      "tags": ["y", "e", "o", "u", "pero", "porque", "por qué", "cuando", "que", "también", "і", "або", "але", "тому що"],
+      "scope": "y (→ e перед i- / hi-: padre e hijo), o (→ u перед o- / ho-: siete u ocho), pero, porque (≠ ¿por qué?), cuando + presente (Cuando llueve, leo), que після creo / pienso / dice (Creo que…), коми. Sino — лише згадати (A2).",
+      "batch": 5
+    },
+    {
+      "slug": "ser-estar",
+      "title": "Ser чи estar",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Ser vs estar", "Estar чи ser"],
+      "tags": ["ser", "estar", "soy", "estoy", "es", "está", "бути", "стан", "характер", "місце"],
+      "scope": "Ser — хто, що, яке за природою, звідки, час, чиє, подія відбувається (La fiesta es en mi casa); estar — де, стан, самопочуття, bien / mal; прикметники зі зміною значення (aburrido, listo, malo, rico). Hay — окрема тема «Hay чи está».",
+      "batch": 0
+    },
+    {
+      "slug": "hay-estar",
+      "title": "Hay чи está",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Hay vs estar", "Estar чи hay"],
+      "tags": ["hay", "está", "están", "є", "де", "un", "el"],
+      "scope": "hay — є щось нове, невідоме (un / una / число / mucho / без артикля): Hay un banco cerca; está / están — де відома річ чи людина (el / la / mi / це / ім'я): El banco está cerca. Питання ¿Hay…? і ¿Dónde está…?",
+      "batch": 2
+    },
+    {
+      "slug": "saber-conocer",
+      "title": "Saber чи conocer",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Saber vs conocer", "Conocer чи saber"],
+      "tags": ["saber", "conocer", "sé", "conozco", "знати", "вміти", "бути знайомим"],
+      "scope": "saber — факт, інформація (Sé dónde vive), вміння + інфінітив (Sé nadar), sé / no sé; conocer — бути знайомим з людиною, містом, річчю (Conozco a Ana — особове a, Conozco Madrid), «познайомитися» (Encantado de conocerte) коротко; форми sé і conozco.",
+      "batch": 1
+    },
+    {
+      "slug": "muy-mucho",
+      "title": "Muy чи mucho",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Muy vs mucho", "Mucho чи muy"],
+      "tags": ["muy", "mucho", "mucha", "muchos", "muchas", "muchísimo", "дуже", "багато"],
+      "scope": "muy + прикметник чи прислівник (muy bien, muy alto), mucho після дієслова (Trabajo mucho, Me gusta mucho), mucho / mucha / muchos / muchas + іменник (mucha gente, Tengo mucha hambre, Hace mucho calor), «дуже» без слова після — mucho (¿Te gusta? — Sí, mucho), muchísimo коротко.",
+      "batch": 3
+    },
+    {
+      "slug": "por-para",
+      "title": "Por чи para",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Por vs para", "Para чи por"],
+      "tags": ["por", "para", "por qué", "para qué", "gracias por", "por la mañana", "для", "щоб", "через", "по"],
+      "scope": "На рівні A1: para — мета (para aprender, ¿para qué?), адресат (para ti), призначення (una mesa para dos), напрямок (el tren para Madrid); por — причина (por eso, ¿por qué?), частина доби (por la mañana), рух через / по (por el parque), gracias por, por teléfono. Без пасиву, ціни й обміну (A2+).",
+      "batch": 4
+    }
+  ]
+}

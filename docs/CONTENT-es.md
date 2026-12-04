@@ -1,0 +1,231 @@
+# Spanish A1 grammar: guide for writers
+
+You write the article and the exercise bank of the topics of **one batch** of
+[src/content/es/syllabus.json](../src/content/es/syllabus.json). Read this file, then the «Grammar content»,
+«Exercises» and «Conventions» sections of [CLAUDE.md](../CLAUDE.md), then the four finished exemplars:
+
+| Kind | Article | Bank |
+| --- | --- | --- |
+| verb forms | `src/content/es/grammar/present-regular.md` | `src/content/es/exercises/present-regular.json` |
+| agreement | `…/grammar/adjective-agreement.md` | `…/exercises/adjective-agreement.json` |
+| construction | `…/grammar/gustar.md` | `…/exercises/gustar.json` |
+| short «X чи Y» | `…/grammar/ser-estar.md` | `…/exercises/ser-estar.json` |
+
+Match their depth, tone and layout. UI and explanations are Ukrainian; every example is Spanish. The German guide
+([docs/CONTENT-de.md](CONTENT-de.md)) was the model for this one: the format is the same, the language rules differ.
+
+## 1. Your files
+
+- For each slug of your batch: `src/content/es/grammar/<slug>.md` and `src/content/es/exercises/<slug>.json`.
+  Nothing else. Do not edit the syllabus, `route.json`, other batches, the exemplars or code. If the plan of a
+  topic looks wrong (scope, title), keep to it and say so in your report.
+- The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to A2.
+  Stay inside it; mention a neighbouring topic in one line with a cross-reference instead of teaching it.
+- Line endings CRLF (the repo uses them for content). Banks: 2-space JSON, as in the exemplars.
+
+## 2. Article
+
+Front matter, one `key: value` per line; list values are split on commas:
+
+```
+---
+title: <exactly the syllabus title>
+category: <exactly the syllabus category>
+levels: [A1]            ← short «X чи Y» topics: levels: []
+aliases: [<every syllabus alias>, <more if useful, no commas inside one alias>]
+tags: [<Spanish forms and Ukrainian search words; start from the syllabus tags>]
+---
+```
+
+Body, in this order:
+
+1. An intro paragraph (2–4 sentences): what the form is for, how it differs from Ukrainian, the one key example.
+2. 3–6 body sections `## …`: forms (a table), uses, questions and negation, contrasts. Name sections with the Spanish
+   words they explain (`## Formas: gusta і gustan`, `## Ser: хто, який, звідки`): «Правило» in the quiz opens the
+   section that shares the most words with the explanation (`why`) and the answer of the question (`lib/ruleFinder.ts`;
+   Spanish subject pronouns and fillers such as *pero, también, hoy* are ignored there, articles and prepositions count).
+3. `## Як вибрати` — 3–6 numbered steps that pick the right form.
+4. `## Пастки перекладу` — 3–6 bullets: where the Ukrainian sentence leads to a wrong Spanish one.
+5. `## Типові помилки` — last section, 7–12 lines (short topics 4–7):
+   `- ✗ *wrong sentence* → ✓ *right sentence*`, optionally `/ *another right sentence*` and a short note in brackets.
+
+Length: 650–1400 words for an A1 topic (exemplars 865–980), 300–700 for a short one (ser-estar: 490). Only `##`
+headings.
+
+Formatting:
+
+- Spanish in `*italics*`, the form being taught in `**bold**` inside it: `*Me **gusta** el café.*`
+  Translation after « — »: `- *Mi padre **es** médico.* — Мій батько лікар.`
+- Endings may be bolded inside a word in tables: `habl**o**`, `com**emos**`.
+- Write `¿ ?` and `¡ !` in every Spanish question and exclamation, also inside italics: `*¿Dónde **vives**?*`.
+- Tables for paradigms (person × form, gender × number). Keep tables narrow (2–4 columns).
+- Put the full stop inside a closing italic span when it ends in bold: `*Me gusta la comida **española**.*`
+
+### Cross-references
+
+Write `«Exact title»` (or an alias) of another syllabus topic after a cue, as the exemplars do:
+`Докладніше — «Estar: де і як».`, `(див. «Ser чи estar»)`, `— у «Рід іменників: el і la»`. The build turns it into a
+link once that article exists; until then it is plain text, and the checker lists it as a «link to a planned article».
+A title that matches nothing is an error. Other «…» in the text are ordinary Ukrainian quotes («Я студент») and are
+left alone, so never write a reference without a cue.
+
+## 3. Exercise bank
+
+`{ "questions": [ … ] }`, **22–26 questions**: about half `choice`, at least 5 `fill`, at least 3 (better 4–5)
+`order`. Ids are `<slug>-1`, `<slug>-2`, … unique in the bank and never renumbered later (the answer log and a future
+placement test refer to them; the test finds the topic by cutting `-<number>` off the id). «Знайди помилку» questions
+are generated from `## Типові помилки`; do not write them in JSON.
+
+```json
+{ "id": "a-de-1", "type": "choice", "q": "Esta tarde voy ___ cine.", "options": ["al", "a el", "en el", "del"], "answer": 0,
+  "why": "Куди — *a*, а *a + el* завжди зливається в *al*: *voy al cine*. *a el* окремо не пишуть, *en el* — де, а не куди, *del* — звідки чи чий." }
+{ "id": "tener-9", "type": "fill", "q": "Mi hija ___ (tener) seis años.", "answer": ["tiene"],
+  "why": "Вік — через *tener*, не *ser*: *Mi hija tiene seis años.* З *ella* — *tiene*, з дифтонгом *ie*." }
+{ "id": "question-words-7", "type": "fill", "q": "¿___ vives? — En Valencia.", "answer": ["Dónde"], "hint": "(де?)",
+  "why": "Питаємо про місце — *dónde*; *adónde* — куди, *de dónde* — звідки. Питальне слово пишеться зі знаком наголосу." }
+{ "id": "accents-spelling-4", "type": "fill", "q": "Yo soy de Sevilla. Y ___, ¿de dónde eres?", "answer": ["tú"], "strict": true, "hint": "(ти)",
+  "why": "Займенник «ти» пишеться зі знаком наголосу — *tú*; *tu* без знака означає «твій». Тут рахується саме написання." }
+{ "id": "adverbs-frequency-20", "type": "order", "words": ["Los", "domingos", "como", "con", "mis", "padres"],
+  "answer": ["Los domingos como con mis padres", "Como con mis padres los domingos"], "hint": "По неділях я обідаю з батьками.",
+  "why": "Часовий вираз *los domingos* може стояти на початку або в кінці; займенник *yo* не потрібен." }
+```
+
+- `choice`: 3–4 options, exactly one right in context; the options are shuffled on screen, so never «обидва»,
+  «усі варіанти» or a reference to a position. A question without a gap is fine (`"q": "Оберіть правильне речення."`).
+- `fill`: `q` has `___` (one gap). The base verb or adjective goes in brackets in `q` (`___ (vivir)`, `___ (negro)`), any
+  other cue in `hint` (`(я)`, `(ser чи estar?)`, `(займенник)`, `(Вам, ввічливо)`).
+- `order`: `words` are the tiles in the sentence's order, without punctuation and without `¿ ¡` (a comma inside the
+  sentence may be written in an answer). Every answer is built from exactly these words. `hint` is the Ukrainian
+  sentence. No final punctuation and no `¿ ¡` in answers.
+
+### Explanations (`why`)
+
+Ukrainian, 1–3 sentences: the rule, why this answer fits *this* sentence, and for `choice` why the tempting wrong
+options fail. Spanish in `*italics*`. Compare with Ukrainian where it helps (gender that differs: *el piso*, *la leche*;
+«мені подобається» = *me gusta*; «мені 20 років» = *tengo 20 años*). Mention accepted alternatives.
+
+### One right answer, or all of them
+
+Spanish is freer than it looks: the subject pronoun is usually dropped, the subject may follow the verb, time words
+and the thing that is liked may move to the front. So:
+
+- **Order.** List **every natural order** (`gustar-21`: *Me gusta mucho el café* / *El café me gusta mucho*;
+  `present-regular-25`: *Los sábados no trabajo* / *No trabajo los sábados*), or build the sentence so only one exists:
+  a short sentence without a time word, a fixed frame. Do not list orders that are grammatical but odd without context
+  (*En un hotel trabaja mi hermano*).
+- **Dropped subject.** A form of the third person is «він», «вона», «Ви» at once: *¿Dónde ___ ?* with *vive* and *vives*
+  both fits. Name the subject in `q` (*Pablo, ¿dónde ___ tú?*) or in `hint` (`(я)`, `(ви, ввічливо)`).
+- **Choice distractors must be wrong, not just less usual.** Check every distractor as a full sentence:
+  *Pablo está muy simpático* (he is being nice today), *Hoy estamos a lunes*, *La sopa es fría* (a cold soup, such as
+  gazpacho), *Lo veo / Le veo* (leísmo, accepted in Spain for a man), *A mis padres le gusta* (common in speech) are all
+  possible Spanish. Prefer a context that rules the distractor out, or another distractor.
+- **Spain vs Latin America.** The base is Spain: *vosotros*, *coger*, *el ordenador*, *pretérito perfecto* for today.
+  A Latin American form is never a distractor that the learner must reject: *¿Ustedes hablan inglés?* is right in
+  both, *Tú y Marta cocinan* is right in Latin America. If a gap could take the Latin American form, give a cue
+  (`(ви — vosotros)`) or choose another sentence. Mention a Latin American form only where a learner must know it
+  (*ustedes* for «ви», *seseo*, *indefinido* instead of *perfecto*), in one line.
+- **Fill gaps where several forms fit** (*muy* / *mucho*, *ser* / *estar*, *tener que* / *hay que*, *por* / *para*,
+  *gusta* / *encanta*) get a cue, or list all.
+- **Mistake pairs** must be wrong in any context. Pick the clear-cut ones, add words that rule out the right reading,
+  and put other natural corrections after ` / `. A colloquial or regional form gets a note (`(розмовне)`,
+  `(у Латинській Америці …)`, `(латиноамериканське)`) — such a line is shown in the article but gives no quiz question.
+
+## 4. What the quiz engine does with Spanish
+
+- **Typed answers** (`fill`, «Знайди помилку») are compared ignoring case, extra spaces, `. , ! ? ; :` and `¿ ¡`.
+  A word typed **without its accent mark** (`donde` for `dónde`, `vivis` for `vivís`) or with `u` for `ü` counts as right
+  **with a remark** (the learner may lack the keys) and the proper spelling is shown. **`ñ` is not folded**: `ano` for
+  `año` is wrong. A character bar (á é í ó ú ñ ü ¿ ¡) sits above the input.
+- So a missing accent never decides an answer. When the accent *is* the point — *tú / tu*, *él / el*, *sí / si*,
+  *mí / mi*, *qué / que*, *está / esta*, *sé / se*, a written accent in the spelling topic — use `"strict": true` or a
+  `choice` question. With `strict` the answer must be spelled exactly (accents, `ñ`, `ü` and also capitals; only spaces,
+  punctuation and `¿ ¡` do not matter — so never put a strict gap at the start of a sentence, where it would demand a
+  capital), an answer right except for the accent gets «Неправильно» and a remark that the accent mark counts here, and
+  there is no «Мій варіант теж правильний». Use `strict` only there: in a *ser / estar* gap, *esta* for *está* is a
+  spelling slip, not a grammar mistake, and the default remark is the right reaction.
+- **«Знайди помилку»** is generated from each `- ✗ … → ✓ …` line. It is **skipped** when: the two sentences differ only
+  in an accent mark or `ü` (`*¿Donde vives?* → *¿Dónde vives?*`: the typed check forgives exactly that difference), only
+  in a capital, only in punctuation or `¿ ¡`; the wrong sentence is one word; a span has `…` or `/`; the note says
+  розмовн, формальн, застар, регіон, латиноамер, Латинськ or Лат. Ам. Skipped lines still show in the article. The
+  checker warns about each skipped line: rewrite it (an accent mistake can still be a `choice` or a strict `fill`)
+  unless the note is on purpose. A pair that differs in `ñ` (*anos* → *años*) is generated.
+- **Order tiles** are compared case-insensitively and without `¿ ¡`, so the capital of the first tile is a hint.
+- **No speech** in articles or quizzes. Examples are read only on the vocabulary pages.
+- After the answer the quiz shows the other accepted answers («Також правильно») and lets the learner count an
+  unrecognised `fill` / `order` answer as right — but not in the placement test, and not for a strict gap.
+
+## 5. Language
+
+- **Spain Spanish (castellano peninsular), RAE spelling** (*solo* without an accent, *este / ese* without accents).
+  *vosotros* forms are taught and used; *ustedes* is the polite plural and the Latin American «ви».
+- **A1 vocabulary only**: family, food, home, city, transport, work, school, weather, time, hobbies, shopping.
+  A word beyond A1 gets a translation in brackets the first time: *el ayuntamiento (мерія)*.
+- Sentences short and natural, the kind an A1 learner hears in Spain. Names: Ana, Pablo, Marta, Juan, Lucía, Carlos,
+  Olena, Oleh, el señor López, la señora García. Places: Madrid, Barcelona, Sevilla, Valencia, Málaga, Bilbao, México,
+  Argentina, Ucrania. Ukrainian cities have two Spanish spellings in use (*Kiev / Kyiv*, *Leópolis / Lviv*): prefer
+  *Ucrania* or a Spanish city in sentences.
+- Watch the words that are false friends or differ from Latin America: *el piso* (квартира в Іспанії), *el coche*,
+  *coger* (брати; in Latin America vulgar — avoid it), *el móvil*, *el ordenador*, *zumo*, *conducir*.
+- **When you are not sure a form is correct, choose another example.** Do not guess gender (*el mapa, la mano*),
+  a stem change, an irregular participle or a preposition.
+- **Original content only.** Instituto Cervantes (Plan curricular) and DELE A1 lists may tell you what A1 covers; never
+  copy their wording, tables or examples, or those of textbooks.
+- Ukrainian: plain, second person plural («оберіть», «зверніть увагу»), terms as in the exemplars (presente, gerundio,
+  participio, pretérito perfecto stay Spanish; «підмет», «додаток», «рід», «число», «знак наголосу», «інфінітив»).
+
+### Traps for Ukrainian speakers (use them in «Пастки перекладу» and in the distractors)
+
+- One «бути» → *ser* / *estar* / *hay*; «мені 20 років» → *tengo 20 años*; «мені холодно» → *tengo frío*, «холодно»
+  (погода) → *hace frío*.
+- Gender that differs from Ukrainian (*el piso, el coche, la leche, el mapa, la foto*) — and the article is needed where
+  Ukrainian has none (*Me gusta **el** café*, *el lunes*).
+- «Мені подобається» → *me gusta* + a / *gustan* by the thing, not by the person.
+- Double negation is normal, as in Ukrainian (*No veo a nadie*), but *nadie / nunca* before the verb take no *no*.
+- The personal *a* before a person as object (*Veo **a** María*), which Ukrainian lacks.
+- Adjective after the noun (*una casa blanca*); *muy* before adjectives, *mucho* after verbs and before nouns.
+- «Ви» to one person → *usted* + third person; «ви» to several → *vosotros* in Spain, *ustedes* in Latin America.
+- Subject pronouns are not needed (*Hablo español*), and «я теж» after *gustar* is *a mí también*.
+
+## 6. Self-check before you finish
+
+- [ ] Title, category, levels and all aliases copied exactly from the syllabus.
+- [ ] Sections: intro, 3–6 body sections, `## Як вибрати`, `## Пастки перекладу`, `## Типові помилки` last.
+- [ ] Every «…» after a cue is a syllabus title or alias; the checker reports no unresolved reference.
+- [ ] 22–26 questions, ids `<slug>-N`, ≥ 8 choice, ≥ 5 fill, ≥ 3 order.
+- [ ] Each choice: exactly one option right; each distractor checked as a full sentence, also in Latin America.
+- [ ] Each fill: one gap, a cue where several forms fit or the subject is dropped, `strict` only where the accent is the point.
+- [ ] Each order: every natural order listed; nothing odd listed; no `¿ ¡` or punctuation on tiles.
+- [ ] Each mistake pair wrong in any context, not an accent-only difference, and generated (no «skipped» warning without a reason).
+- [ ] Every `why` explains this sentence and the tempting wrong option; English nowhere.
+- [ ] Spanish re-read once only for correctness: gender and agreement, verb ending and stem change, accent marks,
+      `¿ ¡`, articles, *ser / estar*, prepositions (*a, de, en*), *al / del*.
+- [ ] Topic stays inside its `scope`; A2 material only mentioned.
+
+## 7. Validate
+
+```bash
+node scripts/check-content.ts es --batch <N>      # your batch: every topic must be ✓ (or ! with a reason)
+node scripts/check-content.ts es --only <slug>    # one topic while writing
+npm run build                                      # no "[es] Invalid exercise skipped" warnings
+```
+
+The checker uses the build's own parsers. It reports missing files, front matter that differs from the syllabus,
+missing or misplaced sections, unresolved cross-references, question count and mix, duplicate or badly formed ids,
+`choice` answers out of range, `fill` without `___`, `order` answers not built from the tiles, punctuation or `¿ ¡` on
+tiles, mistake lines the generator skips, non-CRLF files and route problems. Errors (✗) make it exit with 1; warnings
+(!) do not; lines with «·» are information. Topics of other batches show as «missing» when you check the whole
+language: that is expected.
+
+If you open the app to look at your topic, use `npx vite --port 5180` (5173 and 5174 are used by others), then
+`http://localhost:5180/lexo/?mock=1`, run `localStorage.setItem('lexo.lang','es')` in the console and reload, and
+stop the server when done. The Spanish Grammar page lists only the written topics; pages have the language in the
+address (`#/es/grammar`, `#/es/grammar/<slug>`).
+
+## 8. After the 44 topics
+
+As for German (stage 6 finish, [docs/CONTENT-de.md](CONTENT-de.md) §8): `placement.json` (A1 question ids from 15–20
+core topics, gap questions with one right answer, never `strict`), `pairs.json` (topics Ukrainian speakers confuse:
+*ser* + *estar*, *estar* + *hay*, *tener-que* + *poder-querer*, *a-de* + *prepositions-place*…; both need a bank) and
+A1 reading texts in `src/content/es/reading/` (90–160 words, glossary nouns with their article: `- el billete — квиток`,
+a verb or a form not in the dictionary form in brackets: `- vivir [vive]`, questions in Spanish). They are checked by
+`node scripts/check-content.ts es` for the whole language.

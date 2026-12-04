@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "gustar-1",
+      "type": "choice",
+      "q": "Me ___ el chocolate.",
+      "options": [
+        "gusta",
+        "gustan",
+        "gusto",
+        "gustas"
+      ],
+      "answer": 0,
+      "why": "Підмет — *el chocolate*, одна річ, тому *gusta*: *Me gusta el chocolate.* *gustan* — для кількох речей; *gusto* і *gustas* узгоджували б дієслово з людиною, а в *gustar* воно узгоджується з тим, що подобається."
+    },
+    {
+      "id": "gustar-2",
+      "type": "choice",
+      "q": "¿Te ___ las películas de acción?",
+      "options": [
+        "gustan",
+        "gusta",
+        "gustas",
+        "gusto"
+      ],
+      "answer": 0,
+      "why": "*las películas* — множина, тому *gustan*: *¿Te gustan las películas de acción?* *gusta* — для однієї речі; *gustas* — «ти подобаєшся», тут не підходить."
+    },
+    {
+      "id": "gustar-3",
+      "type": "choice",
+      "q": "A mi hermano ___ gusta el fútbol.",
+      "options": [
+        "le",
+        "lo",
+        "se",
+        "les"
+      ],
+      "answer": 0,
+      "why": "«Йому подобається» — *le gusta*, і з *a mi hermano* займенник *le* лишається: *A mi hermano le gusta el fútbol.* *lo* — прямий додаток («його бачу»), *se* — зворотний займенник, *les* — для кількох людей."
+    },
+    {
+      "id": "gustar-4",
+      "type": "choice",
+      "q": "A mis padres ___ gusta viajar.",
+      "options": [
+        "les",
+        "los",
+        "nos",
+        "se"
+      ],
+      "answer": 0,
+      "why": "*mis padres* — «вони», тому *les*: *A mis padres les gusta viajar.* *los* — прямий додаток, після *gustar* він неможливий; *nos* — «нам», *se* — зворотний займенник."
+    },
+    {
+      "id": "gustar-5",
+      "type": "choice",
+      "q": "A nosotros ___ gusta mucho bailar.",
+      "options": [
+        "nos",
+        "os",
+        "les",
+        "me"
+      ],
+      "answer": 0,
+      "why": "*a nosotros* — «нам», займенник *nos*: *A nosotros nos gusta mucho bailar.* *os* — «вам», *les* — «їм», *me* — «мені»."
+    },
+    {
+      "id": "gustar-6",
+      "type": "choice",
+      "q": "Nos ___ bailar y cantar.",
+      "options": [
+        "gusta",
+        "gustan",
+        "gustamos",
+        "gustáis"
+      ],
+      "answer": 0,
+      "why": "Дії (інфінітиви) — навіть кілька — дають однину: *Nos gusta bailar y cantar.* *gustan* — лише з іменниками в множині; *gustamos* і *gustáis* узгоджували б дієслово з людьми."
+    },
+    {
+      "id": "gustar-7",
+      "type": "choice",
+      "q": "Me gusta el cine. — A mí ___.",
+      "hint": "(і мені теж)",
+      "options": [
+        "también",
+        "tampoco",
+        "sí",
+        "mucho"
+      ],
+      "answer": 0,
+      "why": "Згода зі стверджувальним реченням — *también*: *A mí también.* *tampoco* — згода з запереченням; *A mí sí* відповідає на *No me gusta…*; *A mí mucho* так не кажуть."
+    },
+    {
+      "id": "gustar-8",
+      "type": "choice",
+      "q": "No me gusta el frío. — A mí ___.",
+      "hint": "(і мені не подобається)",
+      "options": [
+        "tampoco",
+        "también",
+        "sí",
+        "nada"
+      ],
+      "answer": 0,
+      "why": "Згода з запереченням — *tampoco*: *A mí tampoco.* *también* — згода зі ствердженням; *A mí sí* означало б «а мені подобається»; *nada* так у відповідь не вживають."
+    },
+    {
+      "id": "gustar-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "A Ana le gusta el té.",
+        "A Ana gusta el té.",
+        "A Ana le gustan el té.",
+        "Ana gusta el té."
+      ],
+      "answer": 0,
+      "why": "Потрібні і *a* перед ім'ям, і займенник *le*, а дієслово — в однині, бо *el té* — одна річ: *A Ana le gusta el té.* Без *le* речення неправильне; *gustan* — множина; *Ana gusta el té* — калька з «Ана любить»."
+    },
+    {
+      "id": "gustar-10",
+      "type": "choice",
+      "q": "Señora, ¿___ gusta la comida española?",
+      "hint": "(Вам, ввічливо)",
+      "options": [
+        "le",
+        "te",
+        "se",
+        "la"
+      ],
+      "answer": 0,
+      "why": "Ввічливе «Вам» в однині — *le*, як і для «йому, їй»: *¿Le gusta la comida española?* *te* — до знайомого на «ти»; *se* і *la* з *gustar* не вживаються."
+    },
+    {
+      "id": "gustar-11",
+      "type": "choice",
+      "q": "Me ___ los perros: tengo tres.",
+      "options": [
+        "encantan",
+        "encanta",
+        "encanto",
+        "encantas"
+      ],
+      "answer": 0,
+      "why": "*encantar* будується як *gustar*: дієслово узгоджується з *los perros* (множина) — *encantan*. *encanta* — для однієї речі, *encanto* і *encantas* узгоджували б його з людиною."
+    },
+    {
+      "id": "gustar-12",
+      "type": "choice",
+      "q": "No me gusta ___ el pescado.",
+      "hint": "(зовсім)",
+      "options": [
+        "nada",
+        "muy",
+        "poco",
+        "tampoco"
+      ],
+      "answer": 0,
+      "why": "«Зовсім не подобається» — *No me gusta nada*. *muy* стоїть лише перед прикметником чи прислівником; *no… poco* так не кажуть; *tampoco* означає «теж ні»."
+    },
+    {
+      "id": "gustar-13",
+      "type": "choice",
+      "q": "Me ___ visitar Argentina algún día.",
+      "hint": "(я б хотів)",
+      "options": [
+        "gustaría",
+        "gusta",
+        "gustan",
+        "gustarían"
+      ],
+      "answer": 0,
+      "why": "Бажання на майбутнє, «я б хотів» — *me gustaría* + інфінітив. *me gusta visitar* — «мені подобається відвідувати» (звичка), з *algún día* не поєднується; *gustan / gustarían* — множина, а інфінітив дає однину."
+    },
+    {
+      "id": "gustar-14",
+      "type": "fill",
+      "q": "A Pedro ___ gusta cocinar.",
+      "hint": "(займенник)",
+      "answer": [
+        "le"
+      ],
+      "why": "Ім'я з *a* не замінює займенник: *A Pedro le gusta cocinar.* *le* — «йому»."
+    },
+    {
+      "id": "gustar-15",
+      "type": "fill",
+      "q": "¿Os ___ (gustar) los museos?",
+      "answer": [
+        "gustan"
+      ],
+      "why": "*los museos* — множина, тому *gustan*: *¿Os gustan los museos?* *os* — «вам», але дієслово узгоджується не з ним."
+    },
+    {
+      "id": "gustar-16",
+      "type": "fill",
+      "q": "Me ___ (gustar) mucho tu casa.",
+      "answer": [
+        "gusta"
+      ],
+      "why": "*tu casa* — одна річ, тому *gusta*. *mucho* стоїть після дієслова."
+    },
+    {
+      "id": "gustar-17",
+      "type": "fill",
+      "q": "A nosotros ___ gusta el mar.",
+      "hint": "(займенник)",
+      "answer": [
+        "nos"
+      ],
+      "why": "*a nosotros* потребує займенника *nos*: *A nosotros nos gusta el mar.*"
+    },
+    {
+      "id": "gustar-18",
+      "type": "fill",
+      "q": "A ellas ___ gustan los gatos.",
+      "hint": "(займенник)",
+      "answer": [
+        "les"
+      ],
+      "why": "«Їм» — *les*, і для чоловіків, і для жінок: *A ellas les gustan los gatos.* Не *las*: це прямий додаток."
+    },
+    {
+      "id": "gustar-19",
+      "type": "fill",
+      "q": "No me gusta el café. — A mí ___.",
+      "hint": "(і мені ні)",
+      "answer": [
+        "tampoco"
+      ],
+      "why": "Згода з запереченням — *tampoco*: *A mí tampoco.* *también* — лише після ствердження."
+    },
+    {
+      "id": "gustar-20",
+      "type": "fill",
+      "q": "Me gusta ___ cine francés.",
+      "hint": "(артикль)",
+      "answer": [
+        "el"
+      ],
+      "why": "Іменник після *gustar* вживаємо з означеним артиклем, навіть коли говоримо про річ загалом: *Me gusta el cine francés.*"
+    },
+    {
+      "id": "gustar-21",
+      "type": "order",
+      "words": [
+        "Me",
+        "gusta",
+        "mucho",
+        "el",
+        "café"
+      ],
+      "answer": [
+        "Me gusta mucho el café",
+        "El café me gusta mucho"
+      ],
+      "hint": "Мені дуже подобається кава.",
+      "why": "*me* перед дієсловом, *mucho* — після нього. Те, що подобається, може стояти в кінці або на початку: *El café me gusta mucho.*"
+    },
+    {
+      "id": "gustar-22",
+      "type": "order",
+      "words": [
+        "A",
+        "Ana",
+        "le",
+        "gustan",
+        "los",
+        "perros"
+      ],
+      "answer": [
+        "A Ana le gustan los perros",
+        "Le gustan los perros a Ana"
+      ],
+      "hint": "Ані подобаються собаки.",
+      "why": "*a Ana* і *le* разом: *A Ana le gustan los perros.* *gustan* — бо *los perros* у множині. *a Ana* може стояти й у кінці."
+    },
+    {
+      "id": "gustar-23",
+      "type": "order",
+      "words": [
+        "No",
+        "nos",
+        "gusta",
+        "el",
+        "frío"
+      ],
+      "answer": [
+        "No nos gusta el frío",
+        "El frío no nos gusta"
+      ],
+      "hint": "Нам не подобається холод.",
+      "why": "*no* — перед займенником: *No nos gusta el frío.* Підмет *el frío* може стояти й на початку."
+    },
+    {
+      "id": "gustar-24",
+      "type": "order",
+      "words": [
+        "Te",
+        "gusta",
+        "bailar"
+      ],
+      "answer": [
+        "Te gusta bailar"
+      ],
+      "hint": "Тобі подобається танцювати?",
+      "why": "Питання має той самий порядок, що й ствердження, лише зі знаками *¿ ?*: *¿Te gusta bailar?*"
+    },
+    {
+      "id": "gustar-25",
+      "type": "order",
+      "words": [
+        "A",
+        "mí",
+        "me",
+        "encanta",
+        "leer"
+      ],
+      "answer": [
+        "A mí me encanta leer"
+      ],
+      "hint": "А я обожнюю читати.",
+      "why": "*a mí* на початку наголошує «а я», але *me* лишається: *A mí me encanta leer.* Після *a* — форма *mí* зі знаком наголосу."
+    }
+  ]
+}

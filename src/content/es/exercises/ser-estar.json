@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "ser-estar-1",
+      "type": "choice",
+      "q": "Mi padre ___ profesor.",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "estás"
+      ],
+      "answer": 0,
+      "why": "Професія — *ser*: *Mi padre es profesor.* *está* — для місця чи стану; *son* — множина; *estás* — форма *tú*."
+    },
+    {
+      "id": "ser-estar-2",
+      "type": "choice",
+      "q": "Yo ahora ___ en la oficina.",
+      "options": [
+        "estoy",
+        "soy",
+        "estás",
+        "es"
+      ],
+      "answer": 0,
+      "why": "Де хтось — *estar*; з *yo* — *estoy*. *soy en la oficina* — помилка: *ser* місце людини не називає. *estás* — «ти», *es* — «він / вона»."
+    },
+    {
+      "id": "ser-estar-3",
+      "type": "choice",
+      "q": "¿De dónde ___ tú?",
+      "options": [
+        "eres",
+        "estás",
+        "es",
+        "está"
+      ],
+      "answer": 0,
+      "why": "Походження — *ser de*: *¿De dónde eres?* *¿Dónde estás?* питає, де людина зараз, а з *de* так не кажуть. *es / está* — третя особа, а підмет *tú*."
+    },
+    {
+      "id": "ser-estar-4",
+      "type": "choice",
+      "q": "Mi café ya ___ frío. Pido otro.",
+      "options": [
+        "está",
+        "es",
+        "son",
+        "están"
+      ],
+      "answer": 0,
+      "why": "Кава охолола — це її стан зараз, тому *estar*: *Mi café ya está frío.* *es frío* описувало б саму природу напою; *son / están* — множина."
+    },
+    {
+      "id": "ser-estar-5",
+      "type": "choice",
+      "q": "Hoy ___ martes.",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "estás"
+      ],
+      "answer": 0,
+      "why": "День тижня, дата, година — *ser*: *Hoy es martes.* *está martes* так не кажуть; *son* — множина (лише з годинами: *son las dos*); *estás* — «ти»."
+    },
+    {
+      "id": "ser-estar-6",
+      "type": "choice",
+      "q": "¿Cómo ___? — Bien, gracias.",
+      "options": [
+        "estás",
+        "eres",
+        "es",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Відповідь *Bien* — про самопочуття, а це *estar*: *¿Cómo estás?* *¿Cómo eres?* питає про характер і вигляд («який ти?»), *¿Cómo es?* — «який він?», на це не відповідають *Bien, gracias*."
+    },
+    {
+      "id": "ser-estar-7",
+      "type": "choice",
+      "q": "La fiesta ___ en casa de Marta.",
+      "options": [
+        "es",
+        "está",
+        "son",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "Де відбувається подія (вечірка, концерт, урок) — *ser*: *La fiesta es en casa de Marta.* Це виняток із правила «місце — *estar*», яке стосується людей і речей. *son* — множина; *hay* не вживають з *la fiesta*."
+    },
+    {
+      "id": "ser-estar-8",
+      "type": "choice",
+      "q": "Mis vecinos ___ italianos.",
+      "options": [
+        "son",
+        "están",
+        "es",
+        "estamos"
+      ],
+      "answer": 0,
+      "why": "Національність — *ser*; *mis vecinos* — «вони»: *son*. *están* — для місця чи стану, *es* — однина, *estamos* — «ми»."
+    },
+    {
+      "id": "ser-estar-9",
+      "type": "choice",
+      "q": "No hay nada que hacer y los niños ___ aburridos.",
+      "options": [
+        "están",
+        "son",
+        "es",
+        "está"
+      ],
+      "answer": 0,
+      "why": "Дітям нудно зараз — це стан: *están aburridos*. *son aburridos* означало б «вони нудні люди», що не пасує до контексту. *es / está* — однина."
+    },
+    {
+      "id": "ser-estar-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Estoy bien, gracias.",
+        "Soy bien, gracias.",
+        "Es bien, gracias.",
+        "Somos bien, gracias."
+      ],
+      "answer": 0,
+      "why": "*bien* і *mal* вживаються лише з *estar*: *Estoy bien.* З *ser* вони неможливі ні в якій особі."
+    },
+    {
+      "id": "ser-estar-11",
+      "type": "choice",
+      "q": "El banco ___ al lado del supermercado.",
+      "options": [
+        "está",
+        "es",
+        "hay",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Де знаходиться відома річ (*el banco*) — *estar*: *El banco está al lado del supermercado.* *es* місце будівлі не називає; *hay* не вживають з *el*; *son* — множина."
+    },
+    {
+      "id": "ser-estar-12",
+      "type": "choice",
+      "q": "¿___ listos, chicos? Nos vamos.",
+      "options": [
+        "Estáis",
+        "Sois",
+        "Es",
+        "Está"
+      ],
+      "answer": 0,
+      "why": "«Готові?» — це стан: *estar listo*. З *chicos* (ви) — *¿Estáis listos?* *¿Sois listos?* означає «ви кмітливі?»; *es / está* — однина."
+    },
+    {
+      "id": "ser-estar-13",
+      "type": "fill",
+      "q": "Yo ___ de Ucrania.",
+      "hint": "(ser чи estar?)",
+      "answer": [
+        "soy"
+      ],
+      "why": "Походження — *ser de*: *Soy de Ucrania.*"
+    },
+    {
+      "id": "ser-estar-14",
+      "type": "fill",
+      "q": "Nosotros ___ en el parque.",
+      "hint": "(ser чи estar?)",
+      "answer": [
+        "estamos"
+      ],
+      "why": "Де ми зараз — *estar*; з *nosotros* — *estamos*."
+    },
+    {
+      "id": "ser-estar-15",
+      "type": "fill",
+      "q": "¿Dónde ___ los niños?",
+      "hint": "(ser чи estar?)",
+      "answer": [
+        "están"
+      ],
+      "why": "Питаємо, де люди, — *estar*; *los niños* — «вони», тому *están*. Без знака наголосу теж зараховано, але пишеться *están*."
+    },
+    {
+      "id": "ser-estar-16",
+      "type": "fill",
+      "q": "Mi hermana ___ enfermera.",
+      "hint": "(ser чи estar?)",
+      "answer": [
+        "es"
+      ],
+      "why": "Професія — *ser*, без артикля: *Mi hermana es enfermera.*"
+    },
+    {
+      "id": "ser-estar-17",
+      "type": "fill",
+      "q": "La puerta ___ abierta.",
+      "hint": "(ser чи estar?)",
+      "answer": [
+        "está"
+      ],
+      "why": "Двері відчинені — це стан, у якому вони зараз: *La puerta está abierta.*"
+    },
+    {
+      "id": "ser-estar-18",
+      "type": "fill",
+      "q": "___ las tres y media.",
+      "hint": "(котра година; ser чи estar?)",
+      "answer": [
+        "Son"
+      ],
+      "why": "Година — *ser*; з годинами від двох — множина: *Son las tres y media.* (*Es la una* — лише з першою годиною.)"
+    },
+    {
+      "id": "ser-estar-19",
+      "type": "fill",
+      "q": "Hoy ___ muy cansada.",
+      "hint": "(я; ser чи estar?)",
+      "answer": [
+        "estoy"
+      ],
+      "why": "Втома — це стан, тому *estar*; з *yo* — *estoy*: *Hoy estoy muy cansada.*"
+    },
+    {
+      "id": "ser-estar-20",
+      "type": "order",
+      "words": [
+        "Mi",
+        "casa",
+        "está",
+        "cerca",
+        "del",
+        "centro"
+      ],
+      "answer": [
+        "Mi casa está cerca del centro"
+      ],
+      "hint": "Мій будинок недалеко від центру.",
+      "why": "Де знаходиться будинок — *estar*: *Mi casa está cerca del centro.* *de + el = del*."
+    },
+    {
+      "id": "ser-estar-21",
+      "type": "order",
+      "words": [
+        "Somos",
+        "de",
+        "Ucrania"
+      ],
+      "answer": [
+        "Somos de Ucrania"
+      ],
+      "hint": "Ми з України.",
+      "why": "Походження — *ser de*; займенник *nosotros* не потрібен: *Somos de Ucrania.*"
+    },
+    {
+      "id": "ser-estar-22",
+      "type": "order",
+      "words": [
+        "Estoy",
+        "muy",
+        "cansado",
+        "hoy"
+      ],
+      "answer": [
+        "Estoy muy cansado hoy",
+        "Hoy estoy muy cansado"
+      ],
+      "hint": "Сьогодні я дуже втомлений.",
+      "why": "Стан — *estar*. *hoy* може стояти на початку або в кінці речення."
+    },
+    {
+      "id": "ser-estar-23",
+      "type": "order",
+      "words": [
+        "Marta",
+        "es",
+        "una",
+        "persona",
+        "muy",
+        "alegre"
+      ],
+      "answer": [
+        "Marta es una persona muy alegre"
+      ],
+      "hint": "Марта — дуже життєрадісна людина.",
+      "why": "Характер — *ser*: *Marta es una persona muy alegre.* Прикметник *alegre* стоїть після іменника."
+    },
+    {
+      "id": "ser-estar-24",
+      "type": "order",
+      "words": [
+        "El",
+        "libro",
+        "es",
+        "de",
+        "mi",
+        "hermano"
+      ],
+      "answer": [
+        "El libro es de mi hermano"
+      ],
+      "hint": "Книжка мого брата.",
+      "why": "Чиє — *ser de*: *El libro es de mi hermano.*"
+    }
+  ]
+}
