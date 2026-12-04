@@ -184,4 +184,37 @@ generator skips, non-CRLF files and route problems. Errors (✗) make it exit wi
 
 If you open the app to look at your topic, use `npx vite --port 5180` (5173 and 5174 are used by others), then
 `http://localhost:5180/lexo/?mock=1`, run `localStorage.setItem('lexo.lang','de')` in the console and reload, and
-stop the server when done. The German Grammar page lists only the written topics.
+stop the server when done. The German Grammar page lists only the written topics. German pages have the language in
+the address (`#/de/grammar`, `#/de/reading/<slug>`); an old `#/grammar` address opens English.
+
+## 8. Placement test, contrast pairs, reading texts
+
+These came after the 44 topics (stage 6 finish) and are checked by `node scripts/check-content.ts de` (whole language
+only, not with `--batch` / `--only`).
+
+- **`placement.json`** lists question ids per level (`{ "A1": [...] }`). The test asks 6 questions per level, one per
+  topic, 5 right to pass, and offers no «Мій варіант теж правильний». So a listed question is a `choice` or `fill` with
+  a gap, of a topic of that level, **not `strict`**, and has exactly one right answer with no cue needed beyond its own
+  `hint`. A level needs ids from at least 6 topics; give 1–2 per topic from 15–20 core topics so blocks vary.
+  **Ids are referenced, never renumber them.** If a reviewer changes a listed question so that it no longer fits
+  (several right answers, strict), replace its id here. A1 is the only German level: the test and the Grammar page say
+  that it checks A1 only. When A2 is written, add an `"A2"` list and its topics' levels, and the texts adapt by
+  themselves (`testIsPartial` in lib/learningPath.ts).
+- **`pairs.json`** lists two-topic pairs that Ukrainian speakers confuse (`[["accusative", "dative"], …]`). Both slugs
+  need an article and a bank; a confusion inside one topic (nicht / kein) is not a pair. The session alternates the
+  two topics with the topic name hidden.
+- **Reading texts** `src/content/de/reading/<slug>.md`, format at the top of `src/lib/content/reading.ts`, like the
+  English ones:
+  - A1: 90–160 words; the list sorts a level by length, so a harder text should also be a longer one. Original
+    everyday German, A1 words; a non-A1 word goes into the glossary. Dialogue in „…“ quotes.
+  - `## Слова`: a noun **with its article** (`- der Bahnhof — вокзал`): the article is kept apart, the noun is found in
+    any form of the text (*zum Bahnhof*) and saved to the dictionary with its gender. A plural-only noun is written
+    without an article (`- Eltern — батьки (тільки множина)`), or it would be saved as feminine. A verb or a noun whose
+    form in the text is not the dictionary form gets the form in brackets (`- kosten [kostet]`, `- der Kunde [Kunden]`):
+    German endings are guessed cautiously and a missed form is not underlined. A separable verb lists its conjugated
+    part only (`- aufstehen [steht]`), because a phrase is underlined only when its words stand next to each other.
+    The checker reports a word that would not be underlined.
+  - `## Граматика`: 3–4 lines, `slug — *sentence copied from the text* — пояснення`, the form in *italics*.
+  - `## Запитання`: 4–5 questions **in German** at A1 (the text's own words), options short, exactly one `+`,
+    explanations in Ukrainian quoting the sentence of the text and saying why the tempting option is wrong; never
+    «перший варіант», since options are shuffled.
