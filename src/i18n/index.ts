@@ -18,6 +18,7 @@ const CATALOGS: Partial<Record<Native, () => Promise<{ default: Catalog }>>> = {
   uk: () => import('./uk'),
   en: () => import('./en'),
   de: () => import('./de'),
+  es: () => import('./es'),
 }
 
 /** BCP-47 locale of dates and numbers per language of the interface. */
