@@ -6,7 +6,7 @@ import { useFocusMode } from '../lib/focusMode'
 import { buildRoute, loadPlacement, topicProgress, topicStatus } from '../lib/learningPath'
 import { LEVELS, articles, bySlug, loadArticle, type Level } from '../lib/grammar'
 import { t } from '../i18n'
-import UkOnlyNote from '../components/UkOnlyNote'
+import ExplainNote from '../components/ExplainNote'
 import { autoNextPref, deckSizePref } from '../lib/prefs'
 import { useTitle } from '../lib/useTitle'
 import QuizSettings from '../components/QuizSettings'
@@ -315,7 +315,7 @@ function Quiz({ title, pool, log, size, topic, showTopic, ordered, back, onResta
         {showTopic ? bySlug.get(item.slug)?.title : title.split(/[:(—]/)[0].trim()}
         {isUnseen(item, history) && <span className="ml-2 rounded-full border border-accent/40 px-1.5 py-px text-accent">{t('quiz.new')}</span>}
       </p>
-      <UkOnlyNote className="-mt-3 text-center" />
+      <ExplainNote shown={q.lang} className="-mt-3 text-center" />
 
       <div key={index} className="flex flex-1 flex-col">
         <QuestionView q={q} outcome={outcome} onAnswer={answer} />

@@ -26,6 +26,7 @@ const uk = {
   'charKeys.type': 'Ввести {ch}',
   'charKeys.caps': 'Великі літери',
   'content.ukOnly': 'Пояснення поки що є лише українською.',
+  'content.enFallback': 'Пояснень вашою мовою тут ще немає, тому вони англійською.',
 
   // ── Account ──
   'account.title': 'Акаунт',

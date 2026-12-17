@@ -10,12 +10,19 @@ import { LETTER_FOLDS } from './folds.ts'
  * is the spelling itself (`Sie` / `sie`, `fährt` / `fahrt`, `tú` / `tu`); otherwise case does not matter and `ae` / `ss`
  * or a missing accent count with a remark.
  */
-export type Question =
+export type Question = (
   | { id: string; type: 'choice'; q: string; options: string[]; answer: number; why: string; hint?: string }
   | { id: string; type: 'fill'; q: string; answer: string[]; why: string; hint?: string; strict?: boolean }
   | { id: string; type: 'order'; words: string[]; answer: string[]; why: string; hint?: string }
   /** «Знайди помилку»: `wrong` is shown (or, with `showRight`, the corrected sentence); `answer` lists accepted corrections. */
   | { id: string; type: 'fix'; wrong: string; answer: string[]; why: string; hint?: string; showRight?: boolean }
+) & {
+  /**
+   * The language of `why` and `hint` when a translation layer gave them (lib/content/layer.ts); absent for the
+   * Ukrainian base. The question itself, its answers and its id never change with it.
+   */
+  lang?: string
+}
 
 // Contractions are spelled out on both sides, so «It is raining» matches «It's raining» and «do not» matches «don't».
 // `'s` is expanded only after pronouns (elsewhere it is usually a possessive); `'d` is taken as «would».
@@ -82,7 +89,7 @@ function quizForm(s: string, lang: string): string {
 }
 
 /** Short, stable id from the wrong sentence, so the answer log keeps pointing at the same pair. */
-function fixId(text: string): string {
+export function fixId(text: string): string {
   let h = 5381
   for (const ch of text) h = ((h << 5) + h + ch.charCodeAt(0)) | 0
   return `fix-${(h >>> 0).toString(36)}`
@@ -94,10 +101,21 @@ const cleanNote = (s: string) =>
     .replace(/^[\s(—–-]+|[\s)]+$/g, '')
     .trim()
 
-/** «Знайди помилку» questions from an article body of the study language `lang`. */
-export function mistakeQuestions(body: string, lang = 'en'): Question[] {
-  const notClearCut = lang === 'en' ? NOT_CLEAR_CUT : NOT_CLEAR_CUT_OTHER
-  const out = new Map<string, Question>()
+/** One `- ✗ *wrong* (note) → ✓ *right* / *right* (note)` line of «Типові помилки», as written. */
+export interface MistakePair {
+  id: string
+  wrong: string
+  /** The corrections in their italic spans, bold marks removed. */
+  answer: string[]
+  /** The note between the wrong sentence and the arrow (raw). */
+  before: string
+  /** The explanation the quiz shows: both notes, cleaned. */
+  why: string
+}
+
+/** Every mistake pair of an article body, in order, whether or not the quiz can use it. */
+export function mistakePairs(body: string): MistakePair[] {
+  const out: MistakePair[] = []
   for (const line of body.split(/\r?\n/)) {
     const m = line.match(MISTAKE_LINE)
     if (!m) continue
@@ -110,12 +128,20 @@ export function mistakeQuestions(body: string, lang = 'en'): Question[] {
       if (!rest.startsWith('/')) break
       rest = rest.slice(1).trim()
     }
+    out.push({ id: fixId(wrong), wrong, answer, before: m[2], why: [cleanNote(m[2]), cleanNote(rest)].filter(Boolean).join('; ') })
+  }
+  return out
+}
+
+/** «Знайди помилку» questions from an article body of the study language `lang`. */
+export function mistakeQuestions(body: string, lang = 'en'): Question[] {
+  const notClearCut = lang === 'en' ? NOT_CLEAR_CUT : NOT_CLEAR_CUT_OTHER
+  const out = new Map<string, Question>()
+  for (const { id, wrong, answer, before, why } of mistakePairs(body)) {
     // Truncated examples («…»), alternatives inside one span and changes that are only punctuation (or, outside English,
     // only a capital or a plain spelling of a letter) cannot be checked as typed text.
-    if (answer.length === 0 || notClearCut.test(m[2]) || wrong.split(' ').length < 2) continue
+    if (answer.length === 0 || notClearCut.test(before) || wrong.split(' ').length < 2) continue
     if ([wrong, ...answer].some((t) => /…|\.\.\.|\//.test(t)) || answer.some((a) => quizForm(a, lang) === quizForm(wrong, lang))) continue
-    const why = [cleanNote(m[2]), cleanNote(rest)].filter(Boolean).join('; ')
-    const id = fixId(wrong)
     if (!out.has(id)) out.set(id, { id, type: 'fix', wrong, answer, why })
   }
   return [...out.values()]

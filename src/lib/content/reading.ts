@@ -54,12 +54,15 @@ export interface TextMeta {
   /** Grammar articles the text practises (slugs from «Граматика»). */
   grammar: string[]
   questions: number
+  /** The language of the summary, topic, glossary and explanations when a translation layer gave them; absent: Ukrainian. */
+  explain?: string
 }
 
 export interface GlossEntry {
   term: string
   /** Forms in which the term appears in the text, when they are not simple endings (brought, went). */
   forms: string[]
+  /** The translation, in the reader's language when a translation layer gave it (the name stays from the Ukrainian base). */
   uk: string
   /** The article of a noun (German `der`), written before the term in the file; the term itself is without it. */
   article?: string

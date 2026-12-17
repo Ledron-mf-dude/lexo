@@ -5,7 +5,7 @@ import { tr } from '../i18n/react'
 import LevelBadge from '../components/LevelBadge'
 import RichText from '../components/RichText'
 import SpeakButton from '../components/SpeakButton'
-import UkOnlyNote from '../components/UkOnlyNote'
+import ExplainNote from '../components/ExplainNote'
 import { bySlug } from '../lib/grammar'
 import { createPref } from '../lib/prefs'
 import { useSaveWord, useWords, type WordWithTags } from '../lib/queries'
@@ -109,7 +109,7 @@ function TextView({ meta }: { meta: TextMeta }) {
         </p>
         <h1 className="text-2xl font-light tracking-tight sm:text-3xl">{meta.title}</h1>
         <p className="text-sm text-white/60">{meta.summary}</p>
-        <UkOnlyNote />
+        <ExplainNote shown={meta.explain} />
       </header>
 
       <div className="flex flex-wrap items-center gap-2">

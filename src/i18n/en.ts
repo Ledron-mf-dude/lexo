@@ -27,6 +27,7 @@ const en: Catalog = {
   'charKeys.type': 'Type {ch}',
   'charKeys.caps': 'Capital letters',
   'content.ukOnly': 'Explanations are only available in Ukrainian for now.',
+  'content.enFallback': 'These explanations are not yet available in your language, so they are shown in English.',
 
   // ── Account ──
   'account.title': 'Account',

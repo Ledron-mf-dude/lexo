@@ -7,7 +7,7 @@ import { ruleSectionIndex } from '../lib/ruleFinder'
 import ArticleMarkdown from './ArticleMarkdown'
 import { lp } from '../lib/lang'
 import { t } from '../i18n'
-import UkOnlyNote from './UkOnlyNote'
+import ExplainNote from './ExplainNote'
 
 /**
  * «Правило» during a quiz: the article section that explains the question, over the quiz, so the deck is not lost.
@@ -57,7 +57,7 @@ export default function RuleSheet({ slug, q, onClose }: { slug: string; q: Quest
             ✕
           </button>
         </div>
-        <UkOnlyNote className="-mt-2" />
+        <ExplainNote shown={article.explain} className="-mt-2" />
         {sections.length > 1 && (
           <div className="chip-row">
             {sections.map((s, i) => (
