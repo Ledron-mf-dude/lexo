@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Lexo is an English vocabulary trainer with spaced repetition, a grammar knowledge base, and grammar exercises. It is a PWA built with Vite 8, React 19, TypeScript, and Tailwind v4. User data lives on the device (IndexedDB) and the app needs no sign-in; an optional Google sign-in (Firebase Auth + Firestore) adds a cloud copy and sync between devices. The site is deployed to GitHub Pages at `/lexo/`. There is no custom backend.
 
-The interface is in the reader's own language (Ukrainian, English; German and Spanish fall back to English until their catalogs exist), see «Interface languages». Grammar and reading explanations are in Ukrainian only, and the examples are in the study language.
+The interface is in the reader's own language (Ukrainian, English, Spanish; German falls back to English until its catalog exists), see «Interface languages». Grammar and reading explanations are in Ukrainian only, and the examples are in the study language.
 
 ## Commands
 
