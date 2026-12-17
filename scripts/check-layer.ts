@@ -223,7 +223,8 @@ export function checkLayer({ study, native, strict, quiet, only, batch, level }:
           if (gaps(o.q) !== gaps(q.q)) p.errors.push(`${q.id}: "q" has ${gaps(o.q)} gap(s), the base ${gaps(q.q)}`)
           // Outside brackets (the cue) the sentence is the study language's and stays as it is.
           const bare = (s: string) => s.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim()
-          if (bare(o.q) !== bare(q.q)) p.warnings.push(`${q.id}: "q" differs from the base outside brackets: «${bare(o.q)}» / «${bare(q.q)}»`)
+          // A question that is an instruction in Ukrainian («Оберіть правильне речення.») is translated whole.
+          if (!CYRILLIC.test(bare(q.q)) && bare(o.q) !== bare(q.q)) p.warnings.push(`${q.id}: "q" differs from the base outside brackets: «${bare(o.q)}» / «${bare(q.q)}»`)
         }
       } else if (o.q !== undefined) p.errors.push(`${q.id}: a ${q.type} question has no "q"`)
       if (o.options !== undefined) {
