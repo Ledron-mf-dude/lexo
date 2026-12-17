@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useRef, useState } from 'react'
 import type { Grade } from '../../lib/sm2'
 import type { Card } from '../../lib/session'
@@ -53,7 +54,7 @@ export default function Gaps({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-44 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-3">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Допишіть пропущені літери</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.gaps.prompt')}</p>
           <p className="text-3xl font-light tracking-tight break-words">{word.translation}</p>
           {word.definition && <p className="text-sm text-white/55">{word.definition}</p>}
         </div>
@@ -90,7 +91,7 @@ export default function Gaps({ card, onGrade }: Props) {
 
       {result === null ? (
         <button onClick={() => setResult('wrong')} className="btn-ghost w-full">
-          Не знаю
+          {t('ex.dontKnow')}
         </button>
       ) : (
         <Verdict result={result} expected={word.term} word={word} onGrade={onGrade} />

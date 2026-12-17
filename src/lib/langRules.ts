@@ -118,25 +118,6 @@ export function matchText(input: string, accepted: string[], form: (s: string) =
 /** Words of a sentence for dictation, folded: so «Strasse» and «Straße» are the same word there. */
 export const foldWords = (words: string[], folds?: Record<string, string>) => words.map((w) => fold(w, folds))
 
-const NOTE_TEXT: Record<string, Partial<Record<NoteKind, string>>> = {
-  de: {
-    spelling: 'ae, oe, ue і ss замість ä, ö, ü і ß зараховуються, але так пишуть лише без потрібних клавіш.',
-    case: 'Іменники (і початок речення) в німецькій пишуться з великої літери.',
-    'article-missing': 'Іменник вчимо разом з артиклем: від нього залежить рід.',
-    'article-wrong': 'Слово правильне, але рід інший.',
-  },
-  es: {
-    spelling: 'Без знака наголосу (á, é, í, ó, ú) чи ü теж зараховано, але слово пишеться з ним.',
-    'article-missing': 'Іменник вчимо разом з артиклем: від нього залежить рід.',
-    'article-wrong': 'Слово правильне, але рід інший.',
-  },
-}
-
-/** Ukrainian remarks for the notes of an answer. */
-export function noteText(notes: NoteKind[], lang: string): string[] {
-  return [...new Set(notes)].map((n) => NOTE_TEXT[lang]?.[n] ?? '').filter(Boolean)
-}
-
 // ---- nouns ------------------------------------------------------------------------------------------------------
 
 /** The article of the plural: German `die`, Spanish `los` / `las`. */

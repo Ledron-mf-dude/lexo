@@ -6,8 +6,10 @@ import { canSpeak, setAutoSpeak, speak, useAutoSpeak, useVoiceMissing } from '..
 import { useTitle } from '../lib/useTitle'
 import { setAccent, useAccent } from '../lib/accent'
 import NoVoiceNote from '../components/NoVoiceNote'
-import { availableLangs, hasGrammar, langConfig, LANGS, studyLang, switchLang } from '../lib/lang'
+import { availableLangs, hasGrammar, langConfig, studyLang, switchLang } from '../lib/lang'
 import { setTheme, themePref } from '../lib/theme'
+import { hasCatalog, t } from '../i18n'
+import { NATIVE_NAMES, NATIVES, nativeLang, switchNative } from '../lib/native'
 
 /** A sentence to try the voice of a language without the British / American choice. */
 const SAMPLE: Partial<Record<string, string>> = {
@@ -16,7 +18,7 @@ const SAMPLE: Partial<Record<string, string>> = {
 }
 
 export default function Account() {
-  useTitle('Акаунт')
+  useTitle(t('account.title'))
   const words = useWords()
   const tags = useTags()
   const autoSpeak = useAutoSpeak()
@@ -26,23 +28,42 @@ export default function Account() {
 
   return (
     <section className="page-text space-y-5">
-      <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Акаунт</h1>
+      <h1 className="text-2xl font-light tracking-tight sm:text-3xl">{t('account.title')}</h1>
 
       <CloudAccount />
 
       <DataSafety words={words.data} tags={tags.data} />
 
+      {/* The interface language, each written in itself: a reader who cannot read the current one still finds theirs. */}
+      <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
+        <span>
+          <span className="block text-lg font-light">
+            <span aria-hidden>🌐 </span>
+            {t('account.native')}
+          </span>
+          <span className="block text-xs text-white/55">{t('account.nativeHint')}</span>
+          {!hasCatalog(nativeLang()) && <span className="mt-1 block text-xs text-warn">{t('account.nativeFallback')}</span>}
+        </span>
+        <div className="segmented">
+          {NATIVES.map((l) => (
+            <button key={l} lang={l} onClick={() => l !== nativeLang() && switchNative(l)} data-on={l === nativeLang()}>
+              {NATIVE_NAMES[l]}
+            </button>
+          ))}
+        </div>
+      </div>
+
       {/* Only languages with content are offered; while English is the only one, there is nothing to choose. */}
       {availableLangs.length > 1 && (
         <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
           <span>
-            <span className="block text-lg font-light">Мова навчання</span>
-            <span className="block text-xs text-white/55">У кожної мови свій словник, вправи й результати; теги спільні. Сторінка перезавантажиться.</span>
+            <span className="block text-lg font-light">{t('account.studyLang')}</span>
+            <span className="block text-xs text-white/55">{t('account.studyLangHint')}</span>
           </span>
           <div className="segmented">
             {availableLangs.map((l) => (
               <button key={l} onClick={() => l !== studyLang && switchLang(l, '/account')} data-on={l === studyLang}>
-                {LANGS[l].name}
+                {t('lang.name', { lang: l })}
               </button>
             ))}
           </div>
@@ -51,29 +72,29 @@ export default function Account() {
 
       <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-3xl p-6">
         <span>
-          <span className="block text-lg font-light">Вигляд</span>
-          <span className="block text-xs text-white/55">Світла тема зручніша вдень, темна — ввечері. «Як у системі» перемикається разом із телефоном чи комп'ютером.</span>
+          <span className="block text-lg font-light">{t('account.look')}</span>
+          <span className="block text-xs text-white/55">{t('account.lookHint')}</span>
         </span>
         <div className="segmented">
           <button onClick={() => setTheme('dark')} data-on={theme === 'dark'}>
-            Темна
+            {t('account.themeDark')}
           </button>
           <button onClick={() => setTheme('light')} data-on={theme === 'light'}>
-            Світла
+            {t('account.themeLight')}
           </button>
           <button onClick={() => setTheme('system')} data-on={theme === 'system'}>
-            Як у системі
+            {t('account.themeSystem')}
           </button>
         </div>
       </div>
 
       {canSpeak && (
         <div className="glass space-y-3 rounded-3xl p-6">
-          <h2 className="text-lg font-light">Озвучування</h2>
+          <h2 className="text-lg font-light">{t('account.speech')}</h2>
           <label className="flex cursor-pointer items-center justify-between gap-4">
             <span className="text-sm text-white/70">
-              Вимовляти слово автоматично під час практики
-              <span className="block text-xs text-white/55">Кнопка 🔊 біля слова працює завжди. Налаштування діє на цьому пристрої.</span>
+              {t('account.autoSpeak')}
+              <span className="block text-xs text-white/55">{t('account.autoSpeakHint')}</span>
             </span>
             <input type="checkbox" checked={autoSpeak} onChange={(e) => setAutoSpeak(e.target.checked)} className="size-5 shrink-0 accent-accent" />
           </label>
@@ -81,26 +102,26 @@ export default function Account() {
             <>
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <span className="text-sm text-white/70">
-                  Вимова
-                  <span className="block text-xs text-white/55">Голос, транскрипція й запис для нових слів, правопис у «Тренері письма». Уже збережені записи не змінюються.</span>
+                  {t('account.accent')}
+                  <span className="block text-xs text-white/55">{t('account.accentHint')}</span>
                 </span>
                 <div className="segmented">
                   <button onClick={() => setAccent('GB')} data-on={accent === 'GB'}>
-                    Британська
+                    {t('account.accentGB')}
                   </button>
                   <button onClick={() => setAccent('US')} data-on={accent === 'US'}>
-                    Американська
+                    {t('account.accentUS')}
                   </button>
                 </div>
               </div>
               <button onClick={() => speak(accent === 'US' ? 'Hello! This is how words will sound. Color, center, schedule.' : 'Hello! This is how words will sound. Colour, centre, schedule.')} className="btn-ghost text-sm">
-                Перевірити звук
+                {t('account.testVoice')}
               </button>
             </>
           )}
           {!langConfig.features.accent && !noVoice && SAMPLE[studyLang] && (
             <button onClick={() => speak(SAMPLE[studyLang]!)} className="btn-ghost text-sm">
-              Перевірити звук
+              {t('account.testVoice')}
             </button>
           )}
         </div>
@@ -109,8 +130,8 @@ export default function Account() {
 
       {hasGrammar && (
       <div className="glass space-y-3 rounded-3xl p-6">
-        <h2 className="text-lg font-light">Граматичні вправи</h2>
-        <p className="text-sm text-white/50">Скільки запитань давати за одне коло теми і чи переходити далі самому після правильної відповіді. Налаштування діє на цьому пристрої.</p>
+        <h2 className="text-lg font-light">{t('account.quiz')}</h2>
+        <p className="text-sm text-white/50">{t('account.quizHint')}</p>
         <QuizSettings deckSize />
       </div>
       )}

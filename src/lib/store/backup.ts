@@ -41,7 +41,16 @@ export function makeBackup(collections: BackupFile['collections'], device: Recor
   return { format: BACKUP_FORMAT, version: BACKUP_VERSION, schema, exported: now.toISOString(), collections, device }
 }
 
-export class BackupError extends Error {}
+/** Why a file cannot be restored; the UI turns the kind into a message for the user (this module stays pure). */
+export type BackupErrorKind = 'notJson' | 'notBackup' | 'noVersion' | 'newer' | 'noData' | 'broken'
+
+export class BackupError extends Error {
+  readonly kind: BackupErrorKind
+  constructor(kind: BackupErrorKind) {
+    super(`backup: ${kind}`)
+    this.kind = kind
+  }
+}
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
 const str = (v: unknown) => typeof v === 'string'
@@ -70,25 +79,25 @@ export interface ParsedBackup {
   skipped: number
 }
 
-/** Reads and checks a backup file. Throws a BackupError with a message for the user. */
+/** Reads and checks a backup file. Throws a BackupError with the kind of the problem. */
 export function parseBackup(text: string, appSchema: number): ParsedBackup {
   let v: unknown
   try {
     v = JSON.parse(text)
   } catch {
-    throw new BackupError('Це не файл резервної копії Lexo: його не вдалося прочитати як JSON.')
+    throw new BackupError('notJson')
   }
-  if (!isObj(v) || v.format !== BACKUP_FORMAT) throw new BackupError('Це не файл резервної копії Lexo.')
-  if (!num(v.version) || !num(v.schema)) throw new BackupError('Файл резервної копії пошкоджений: немає версії.')
+  if (!isObj(v) || v.format !== BACKUP_FORMAT) throw new BackupError('notBackup')
+  if (!num(v.version) || !num(v.schema)) throw new BackupError('noVersion')
   if ((v.version as number) > BACKUP_VERSION || (v.schema as number) > appSchema)
-    throw new BackupError('Цю копію створила новіша версія Lexo. Оновіть сторінку (або застосунок) і спробуйте ще раз.')
-  if (!isObj(v.collections)) throw new BackupError('Файл резервної копії пошкоджений: немає даних.')
+    throw new BackupError('newer')
+  if (!isObj(v.collections)) throw new BackupError('noData')
 
   let skipped = 0
   const collections = {} as BackupFile['collections']
   for (const c of COLLECTIONS) {
     const list = v.collections[c]
-    if (list !== undefined && !Array.isArray(list)) throw new BackupError('Файл резервної копії пошкоджений.')
+    if (list !== undefined && !Array.isArray(list)) throw new BackupError('broken')
     const out: Rec[] = []
     for (const r of (list ?? []) as unknown[]) {
       const ok =

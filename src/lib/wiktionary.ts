@@ -1,5 +1,6 @@
 import { getAccent } from './accent'
 import { langConfig, langKey } from './lang'
+import { t, type MessageKey } from '../i18n'
 import { ipaFromExpanded, languageSection, parsePronunciation, pronunciationTemplate } from './wiktionaryParse'
 
 /**
@@ -27,30 +28,34 @@ export interface OnlineEntry {
   page: string
 }
 
-const POS_LABELS: Record<string, string> = {
-  noun: 'ім.',
-  verb: 'дієсл.',
-  adjective: 'прикм.',
-  adverb: 'присл.',
-  phrase: 'фраза',
-  idiom: 'ідіома',
-  proverb: 'прислів’я',
-  'prepositional phrase': 'фраза',
-  preposition: 'прийм.',
-  conjunction: 'спол.',
-  interjection: 'виг.',
-  pronoun: 'займ.',
-  determiner: 'означ.',
-  numeral: 'числ.',
-  particle: 'част.',
-  contraction: 'скор.',
+// Short labels of the parts of speech (catalog keys `wiktionary.pos.*`).
+const POS_KEYS: Record<string, MessageKey> = {
+  noun: 'wiktionary.pos.noun',
+  verb: 'wiktionary.pos.verb',
+  adjective: 'wiktionary.pos.adjective',
+  adverb: 'wiktionary.pos.adverb',
+  phrase: 'wiktionary.pos.phrase',
+  idiom: 'wiktionary.pos.idiom',
+  proverb: 'wiktionary.pos.proverb',
+  'prepositional phrase': 'wiktionary.pos.phrase',
+  preposition: 'wiktionary.pos.preposition',
+  conjunction: 'wiktionary.pos.conjunction',
+  interjection: 'wiktionary.pos.interjection',
+  pronoun: 'wiktionary.pos.pronoun',
+  determiner: 'wiktionary.pos.determiner',
+  numeral: 'wiktionary.pos.numeral',
+  particle: 'wiktionary.pos.particle',
+  contraction: 'wiktionary.pos.contraction',
 }
 
-/** "noun, verb" -> "ім., дієсл." */
+/** "noun, verb" -> "ім., дієсл." (in the interface's language) */
 export const posLabel = (pos: string) =>
   pos
     .split(',')
-    .map((p) => POS_LABELS[p.trim()] ?? p.trim())
+    .map((p) => {
+      const key = POS_KEYS[p.trim()]
+      return key ? t(key) : p.trim()
+    })
     .join(', ')
 
 /** "get sth done (informal)" -> "get something done": the form Wiktionary uses for page titles. */

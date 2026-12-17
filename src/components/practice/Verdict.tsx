@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect } from 'react'
 import { useSpeakOnShow } from '../../lib/speech'
 import type { Grade } from '../../lib/sm2'
@@ -26,12 +27,12 @@ const GRADE: Record<TypedResult, Grade> = { exact: 'good', note: 'good', typo: '
  * Feedback after a typed / assembled answer. A perfect answer moves on by itself;
  * a remark, a typo or a miss waits for the user so the correct spelling can be read.
  */
-export default function Verdict({ result, expected, onGrade, typoLabel = 'Майже — є одруківка', label, notes = [], word }: Props) {
+export default function Verdict({ result, expected, onGrade, typoLabel, label, notes = [], word }: Props) {
   useSpeakOnShow(expected)
   useEffect(() => {
     if (result === 'exact') {
-      const t = setTimeout(() => onGrade('good'), 800)
-      return () => clearTimeout(t)
+      const timer = setTimeout(() => onGrade('good'), 800)
+      return () => clearTimeout(timer)
     }
     function onKey(e: KeyboardEvent) {
       if (e.key === 'Enter' || e.key === ' ') {
@@ -43,13 +44,13 @@ export default function Verdict({ result, expected, onGrade, typoLabel = 'Май
     return () => window.removeEventListener('keydown', onKey)
   }, [result, onGrade])
 
-  if (result === 'exact') return <p className="text-center text-good">Правильно</p>
+  if (result === 'exact') return <p className="text-center text-good">{t('verdict.right')}</p>
 
   // A noun's article and plural are shown with it, whatever the exercise asked for.
   const noun = word ? termLabel(word) : expected
   const plural = word ? pluralOf(word) : null
   const tone = result === 'note' ? 'good' : result === 'typo' ? 'accent' : 'bad'
-  const heading = label ?? (result === 'note' ? 'Правильно із зауваженням' : result === 'typo' ? typoLabel : 'Неправильно')
+  const heading = label ?? (result === 'note' ? t('verdict.note') : result === 'typo' ? (typoLabel ?? t('verdict.typo')) : t('verdict.wrong'))
 
   return (
     <div className="space-y-3">
@@ -63,7 +64,7 @@ export default function Verdict({ result, expected, onGrade, typoLabel = 'Май
           <p className="text-sm text-white/60">
             {noun !== expected && noun}
             {noun !== expected && plural && ' · '}
-            {plural && `мн. ${plural}`}
+            {plural && t('ex.plural', { plural })}
           </p>
         )}
         {notes.map((n) => (
@@ -81,7 +82,7 @@ export default function Verdict({ result, expected, onGrade, typoLabel = 'Май
         {word?.note && <p className="mt-2 text-sm text-white/60">💡 {word.note}</p>}
       </div>
       <button onClick={() => onGrade(GRADE[result])} className="btn-primary w-full">
-        Далі
+        {t('ex.next')}
       </button>
     </div>
   )

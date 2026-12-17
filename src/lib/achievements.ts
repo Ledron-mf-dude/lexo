@@ -1,3 +1,4 @@
+import { t, type MessageKey } from '../i18n'
 import type { Progress } from '../types'
 import { activity, dayKey, streak, type ReviewRow } from './stats'
 
@@ -5,7 +6,10 @@ import { activity, dayKey, streak, type ReviewRow } from './stats'
 export interface Track {
   id: string
   title: string
+  /** What the value counts, without the number: «днів поспіль з повтореннями». */
   hint: string
+  /** The same for one tier, with its number (the tier's tooltip). */
+  tierHint: (n: number) => string
   value: number
   tiers: number[]
 }
@@ -40,14 +44,22 @@ export function tracks({ wordCount, progress, log, topicsStarted, topicsMastered
   const bestDay = Math.max(0, ...days.map((d) => d.total))
   const perfectDays = days.filter((d) => d.total >= 20 && d.correct === d.total).length
   const bestStreak = Math.max(streak(log), longestStreak(log))
+  const track = (id: string, key: string, value: number, tiers: number[]): Track => ({
+    id,
+    title: t(`achievements.${key}.title` as MessageKey),
+    hint: t(`achievements.${key}.hint` as MessageKey),
+    tierHint: (n) => t(`achievements.${key}.tier` as MessageKey, { n }),
+    value,
+    tiers,
+  })
   return [
-    { id: 'streak', title: 'Серія днів', hint: 'днів поспіль з повтореннями', value: bestStreak, tiers: [3, 7, 14, 30, 60] },
-    { id: 'dictionary', title: 'Словник', hint: 'слів у словнику', value: wordCount, tiers: [50, 100, 250, 500, 1000] },
-    { id: 'mature', title: 'Міцна пам\'ять', hint: 'слів, які ви пам\'ятаєте 3+ тижні', value: mature, tiers: [10, 50, 100, 250, 500] },
-    { id: 'marathon', title: 'Марафон', hint: 'карток за один день', value: bestDay, tiers: [25, 50, 100, 200] },
-    { id: 'perfect', title: 'Без єдиної помилки', hint: 'днів, коли ви відповіли на 20+ карток без помилок', value: perfectDays, tiers: [1, 3, 7, 14] },
-    { id: 'grammar-started', title: 'Дослідник граматики', hint: 'тем граматики розпочато', value: topicsStarted, tiers: [1, 5, 15, 30, 60] },
-    { id: 'grammar-mastered', title: 'Знавець граматики', hint: 'тем граматики опановано повністю', value: topicsMastered, tiers: [1, 3, 10, 25] },
+    track('streak', 'streak', bestStreak, [3, 7, 14, 30, 60]),
+    track('dictionary', 'dictionary', wordCount, [50, 100, 250, 500, 1000]),
+    track('mature', 'mature', mature, [10, 50, 100, 250, 500]),
+    track('marathon', 'marathon', bestDay, [25, 50, 100, 200]),
+    track('perfect', 'perfect', perfectDays, [1, 3, 7, 14]),
+    track('grammar-started', 'grammarStarted', topicsStarted, [1, 5, 15, 30, 60]),
+    track('grammar-mastered', 'grammarMastered', topicsMastered, [1, 3, 10, 25]),
   ]
 }
 

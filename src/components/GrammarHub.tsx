@@ -5,11 +5,11 @@ import { fixCount } from '../lib/exercises'
 import { CONTRAST_PAIRS, useGrammarReview } from '../lib/grammarReview'
 import { articles, SHORTS } from '../lib/grammar'
 import { BLOCK_SIZE, buildRoute, hasPlacementTest, loadPlacement, savePlacement, TEST_LEVELS, testIsPartial, type TopicProgress } from '../lib/learningPath'
-import { count, NEW_QUESTION, QUESTION } from '../lib/plural'
 import { grammarPanelPref } from '../lib/prefs'
 import { ContrastPairs } from './GrammarReview'
 import LearningPath from './LearningPath'
 import { langConfig, lp } from '../lib/lang'
+import { t } from '../i18n'
 
 interface Props {
   log: LogRow[] | undefined
@@ -53,17 +53,17 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
   const action: Action = (() => {
     if (due > 0)
       return {
-        title: 'Граматика на сьогодні',
-        text: `${count(due, QUESTION)} з помилками чекають повторення. Кожне повертається через 1 → 3 → 7 → 14 днів, доки не закріпиться.`,
-        label: `Повторити · ${due}`,
+        title: t('hub.review.title'),
+        text: t('hub.review.text', { n: due }),
+        label: t('hub.review.label', { n: due }),
         to: lp('/grammar/practice?review=1'),
       }
     // A language without its test yet (German A1 pilot) starts the route from A1; a level can be picked in «Маршрут».
     if (!placement && !hasPlacementTest)
       return {
-        title: 'Почніть з основ',
-        text: 'Маршрут поведе темами A1 по порядку. Якщо рівень ви вже знаєте, оберіть його в панелі «Маршрут».',
-        label: 'Почати маршрут',
+        title: t('hub.basics.title'),
+        text: t('hub.basics.text'),
+        label: t('hub.basics.label'),
         to: lp('/grammar'),
         onClick: () => {
           const p = { passed: null, scores: {}, weak: [], date: new Date().toISOString() }
@@ -73,31 +73,36 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
       }
     if (!placement)
       return {
-        title: 'Почніть із тесту рівня',
+        title: t('hub.test.title'),
         text: !testIsPartial
-          ? '15–20 хвилин: тест визначить рівень, а маршрут покаже теми по порядку, першими — ті, де були помилки.'
+          ? t('hub.test.textFull')
           : TEST_LEVELS.length === 1
-            ? `${BLOCK_SIZE} запитань, кілька хвилин: тест перевіряє лише ${TEST_LEVELS[0]} (вищих рівнів у курсі ще немає), а маршрут покаже теми ${TEST_LEVELS[0]} по порядку, першими — ті, де були помилки.`
-            : `Тест визначить рівень від ${TEST_LEVELS[0]} до ${TEST_LEVELS.at(-1)} (вищих у курсі ще немає), а маршрут покаже теми по порядку, першими — ті, де були помилки.`,
-        label: 'Пройти тест',
+            ? t('hub.test.textOne', { n: BLOCK_SIZE, level: TEST_LEVELS[0] })
+            : t('hub.test.textRange', { from: TEST_LEVELS[0], to: TEST_LEVELS.at(-1) ?? '' }),
+        label: t('hub.test.label'),
         to: lp('/grammar/placement'),
       }
     if (nextTopic && route) {
       const p = progress.get(nextTopic.slug)
       const unseen = p ? p.total - p.attempted : 0
-      const state = !p || p.attempted === 0 ? 'ще не розпочато' : [`правильно ${p.mastered} з ${p.total}`, unseen > 0 && count(unseen, NEW_QUESTION)].filter(Boolean).join(' · ')
+      const text =
+        !p || p.attempted === 0
+          ? t('hub.next.notStarted', { level: route.level })
+          : unseen > 0
+            ? t('hub.next.progressNew', { level: route.level, n: p.mastered, total: p.total, unseen })
+            : t('hub.next.progress', { level: route.level, n: p.mastered, total: p.total })
       return {
         title: nextTopic.title,
-        text: `Наступна тема маршруту · ${route.level} · ${state}`,
-        label: p && p.attempted > 0 ? 'Продовжити' : 'Почати',
+        text,
+        label: p && p.attempted > 0 ? t('hub.next.continue') : t('hub.next.start'),
         to: lp(`/grammar/${nextTopic.slug}/exercises`),
-        aside: { label: 'Читати', to: lp(`/grammar/${nextTopic.slug}`) },
+        aside: { label: t('hub.next.read'), to: lp(`/grammar/${nextTopic.slug}`) },
       }
     }
     return {
-      title: 'Маршрут пройдено',
-      text: 'Усі теми вашого рівня засвоєно. Тримайте форму змішаними вправами: першими в них ідуть запитання, яких ви ще не бачили.',
-      label: 'Змішані вправи',
+      title: t('hub.done.title'),
+      text: t('hub.done.text'),
+      label: t('hub.done.label'),
       to: lp(`/grammar/practice?${mixedQuery}`),
     }
   })()
@@ -108,13 +113,12 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
     <div className="space-y-3">
       <div className="glass space-y-3 rounded-2xl p-4">
         <div className="min-w-0">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Сьогодні</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('hub.today')}</p>
           <p className="mt-1 font-medium">{action.title}</p>
           <p className="text-sm text-white/60">{action.text}</p>
           {due === 0 && next && (
             <p className="mt-1 text-xs text-white/55">
-              Повторення: {next.days === 1 ? 'завтра' : `через ${next.days} дн.`}
-              {next.count > 0 && ` · ${count(next.count, QUESTION)}`}
+              {next.count > 0 ? t('hub.nextReviewCount', { days: next.days, n: next.count }) : t('hub.nextReview', { days: next.days })}
             </p>
           )}
         </div>
@@ -136,42 +140,43 @@ export default function GrammarHub({ log, progress, filterLabel, practiceQuery, 
         </div>
       </div>
 
-      <div className="chip-row" role="group" aria-label="Інструменти">
+      <div className="chip-row" role="group" aria-label={t('hub.tools')}>
         <button onClick={() => toggle('route')} data-on={panel === 'route'} aria-expanded={panel === 'route'} className="chip">
-          Маршрут {panel === 'route' ? '▴' : '▾'}
+          {t('hub.chip.route')} {panel === 'route' ? '▴' : '▾'}
         </button>
         {CONTRAST_PAIRS.length > 0 && (
           <button onClick={() => toggle('pairs')} data-on={panel === 'pairs'} aria-expanded={panel === 'pairs'} className="chip">
-            Контрастні пари {panel === 'pairs' ? '▴' : '▾'}
+            {t('hub.chip.pairs')} {panel === 'pairs' ? '▴' : '▾'}
           </button>
         )}
-        <button onClick={() => navigate(lp(`/grammar/practice?${mixedQuery}`))} className="chip" title="15 запитань з усіх тем або з вибраних фільтрів; першими — ті, яких ви ще не бачили">
-          Змішані{filterLabel ? ` · ${filterLabel}` : ''}
+        <button onClick={() => navigate(lp(`/grammar/practice?${mixedQuery}`))} className="chip" title={t('hub.chip.mixedHint')}>
+          {filterLabel ? t('hub.chip.mixedFiltered', { filter: filterLabel }) : t('hub.chip.mixed')}
         </button>
         {fixCount > 0 && (
-          <button onClick={() => navigate(lp(`/grammar/practice?${practiceQuery({ type: 'fix' })}`))} className="chip" title={`${fixCount} речень із розділів «Типові помилки»`}>
-            Знайди помилку
+          <button onClick={() => navigate(lp(`/grammar/practice?${practiceQuery({ type: 'fix' })}`))} className="chip" title={t('hub.chip.fixHint', { n: fixCount })}>
+            {t('hub.chip.fix')}
           </button>
         )}
         {mistakes > 0 && (
           <button onClick={() => navigate(lp('/grammar/practice?mistakes=1'))} className="chip">
-            Помилки · {mistakes}
+            {t('hub.chip.mistakes', { n: mistakes })}
           </button>
         )}
         {hasShorts && (
-          <button onClick={onShorts} data-on={shortsOn} aria-pressed={shortsOn} className="chip" title={`Короткі теми «що обрати»: ${langConfig.shortsExamples}… Корисні на будь-якому рівні`}>
-            Короткі теми
+          <button onClick={onShorts} data-on={shortsOn} aria-pressed={shortsOn} className="chip" title={t('hub.chip.shortsHint', { examples: langConfig.shortsExamples.map(([a, b]) => t('hub.chip.shortsPair', { a, b })).join(', ') })}
+          >
+            {t('hub.chip.shorts')}
           </button>
         )}
         {/* Both have English-only rules for now (lib/lang.ts `features`). */}
         {langConfig.features.verbDrills && (
-          <button onClick={() => navigate(lp('/grammar/practice?type=words'))} className="chip" title="Вправи на реченнях-прикладах ваших слів: поставити дієслово у форму, скласти речення">
-            На моїх словах
+          <button onClick={() => navigate(lp('/grammar/practice?type=words'))} className="chip" title={t('hub.chip.myWordsHint')}>
+            {t('hub.chip.myWords')}
           </button>
         )}
         {langConfig.features.writing && (
-          <button onClick={() => navigate(lp('/grammar/writing'))} className="chip" title="Напишіть кілька речень: перевірка знайде помилки, а з них вийдуть ваші картки">
-            Тренер письма
+          <button onClick={() => navigate(lp('/grammar/writing'))} className="chip" title={t('hub.chip.writingHint')}>
+            {t('hub.chip.writing')}
           </button>
         )}
       </div>

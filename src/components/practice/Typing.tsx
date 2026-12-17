@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useRef, useState, type FormEvent } from 'react'
 import { langConfig, studyLang } from '../../lib/lang'
 import type { Checked } from '../../lib/langRules'
@@ -32,12 +33,12 @@ export default function Typing({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-56 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-3">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Введіть слово</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.typing.prompt')}</p>
           <p className="text-3xl font-light tracking-tight break-words">{word.translation}</p>
           {word.definition && <p className="text-sm text-white/55">{word.definition}</p>}
           <p className="text-xs text-white/50">
-            {word.term.length} символів, починається на «{word.term[0]}»
-            {withArticle && <span className="block">з артиклем: {langConfig.articles!.join(' / ')}</span>}
+            {t('ex.typing.hint', { n: word.term.length, first: word.term[0] })}
+            {withArticle && <span className="block">{t('ex.typing.withArticle', { articles: langConfig.articles!.join(' / ') })}</span>}
           </p>
         </div>
       </div>
@@ -54,15 +55,15 @@ export default function Typing({ card, onGrade }: Props) {
             spellCheck={false}
             value={value}
             onChange={(e) => setValue(e.target.value)}
-            placeholder="Ваша відповідь"
+            placeholder={t('ex.typing.placeholder')}
             className="field text-center text-lg"
           />
           <div className="grid grid-cols-2 gap-2">
             <button type="button" onClick={() => setChecked({ result: 'wrong', notes: [] })} className="btn-ghost">
-              Не знаю
+              {t('ex.dontKnow')}
             </button>
             <button disabled={value.trim() === ''} className="btn-primary">
-              Перевірити
+              {t('ex.check')}
             </button>
           </div>
         </form>

@@ -16,25 +16,22 @@ import { useDeleteWord, useProgress, useSaveWord, useTags, useWords, type WordIn
 import { HARD_ERRORS } from '../lib/session'
 import { useTitle } from '../lib/useTitle'
 import type { Progress } from '../types'
+import { t, type MessageKey } from '../i18n'
+import { tagLabel } from '../lib/tagTaxonomy'
 
 type Status = 'new' | 'due' | 'hard' | 'learning' | 'known'
 
-const STATUS: Record<Status, { label: string; dot: string; text: string }> = {
-  new: { label: 'нове', dot: 'border border-white/30', text: 'text-white/60' },
-  due: { label: 'до повторення', dot: 'bg-accent', text: 'text-accent' },
-  hard: { label: 'складне', dot: 'bg-bad', text: 'text-bad' },
-  learning: { label: 'вчиться', dot: 'bg-white/40', text: 'text-white/55' },
-  known: { label: 'вивчене', dot: 'bg-good', text: 'text-good' },
+const STATUS: Record<Status, { dot: string; text: string }> = {
+  new: { dot: 'border border-white/30', text: 'text-white/60' },
+  due: { dot: 'bg-accent', text: 'text-accent' },
+  hard: { dot: 'bg-bad', text: 'text-bad' },
+  learning: { dot: 'bg-white/40', text: 'text-white/55' },
+  known: { dot: 'bg-good', text: 'text-good' },
 }
 
-const FILTERS: { value: Status | null; label: string }[] = [
-  { value: null, label: 'Усі' },
-  { value: 'new', label: 'Нові' },
-  { value: 'due', label: 'До повторення' },
-  { value: 'learning', label: 'Вчаться' },
-  { value: 'hard', label: 'Складні' },
-  { value: 'known', label: 'Вивчені' },
-]
+const statusLabel = (s: Status) => t(`words.status.${s}` as MessageKey)
+
+const FILTERS: (Status | null)[] = [null, 'new', 'due', 'learning', 'hard', 'known']
 
 /** "Known" is the same threshold as a mature card in statistics: an interval of three weeks or more. */
 function statusOf(p: Progress | undefined, now: number): Status {
@@ -55,7 +52,7 @@ function statuses(words: WordWithTags[], progress: Progress[]): Map<string, Stat
 const PAGE = 100
 
 export default function Words() {
-  useTitle('Слова')
+  useTitle(t('words.title'))
   const words = useWords()
   const tags = useTags()
   const progress = useProgress()
@@ -137,14 +134,14 @@ export default function Words() {
   }
 
   function onDelete(w: WordWithTags) {
-    if (window.confirm(`Видалити слово «${w.term}»? Прогрес вивчення цього слова теж зникне.`)) remove.mutate(w.id)
+    if (window.confirm(t('words.deleteConfirm', { term: w.term }))) remove.mutate(w.id)
   }
 
   return (
     <section className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-2xl font-light tracking-tight sm:text-3xl">
-          Слова <span className="text-lg text-white/55">{words.data?.length ?? ''}</span>
+          {t('words.title')} <span className="text-lg text-white/55">{words.data?.length ?? ''}</span>
         </h1>
         {/* On a phone «Додати» stays next to the title and the three import buttons share the next line. */}
         <button
@@ -154,17 +151,17 @@ export default function Words() {
           }}
           className="btn-primary px-3 text-sm whitespace-nowrap sm:order-last sm:px-[1.1rem] sm:text-base"
         >
-          + Додати
+          {t('words.add')}
         </button>
         <div className="flex w-full gap-2 text-sm *:flex-1 sm:ml-auto sm:w-auto sm:text-base sm:*:flex-none">
           <button onClick={() => setImporting(true)} className="btn-ghost px-3 sm:px-[1.1rem]">
-            Імпорт
+            {t('words.import')}
           </button>
           <button onClick={() => setFromText(true)} className="btn-ghost px-3 whitespace-nowrap sm:px-[1.1rem]">
-            З тексту
+            {t('words.fromText')}
           </button>
           <button onClick={() => setFromImage(true)} className="btn-ghost px-3 whitespace-nowrap sm:px-[1.1rem]">
-            З картинки
+            {t('words.fromImage')}
           </button>
         </div>
       </div>
@@ -172,7 +169,7 @@ export default function Words() {
       <input
         type="search"
         enterKeyHint="search"
-        placeholder="Пошук за словом або перекладом"
+        placeholder={t('words.search')}
         value={query}
         onChange={(e) => filter(() => setQuery(e.target.value))}
         className="field"
@@ -180,32 +177,32 @@ export default function Words() {
 
       <div className="relative flex flex-wrap items-center gap-2">
         <SelectMenu
-          label="Статус"
+          label={t('words.statusFilter')}
           value={status}
           width="sm:w-64"
-          options={FILTERS.map((f) => ({ ...f, count: f.value === null ? words.data?.length : (statusCounts.get(f.value) ?? 0) }))}
+          options={FILTERS.map((value) => ({ value, label: t(`words.filter.${value ?? 'all'}` as MessageKey), count: value === null ? words.data?.length : (statusCounts.get(value) ?? 0) }))}
           onChange={(v) => filter(() => setStatus(v))}
         />
         {levels && (
           <SelectMenu<LevelFilter>
-            label="Рівень"
+            label={t('words.levelFilter')}
             value={level}
             width="sm:w-56"
             options={[
-              { value: null, label: 'Усі', count: words.data?.length },
+              { value: null, label: t('words.filter.all'), count: words.data?.length },
               ...WORD_LEVELS.map((l) => ({ value: l, label: l, count: levelCounts.get(l) ?? 0 })),
-              { value: NO_LEVEL, label: 'Без рівня', count: levelCounts.get(NO_LEVEL) ?? 0 },
+              { value: NO_LEVEL, label: t('words.noLevel'), count: levelCounts.get(NO_LEVEL) ?? 0 },
             ]}
             onChange={(v) => filter(() => setLevel(v))}
           />
         )}
         {(tags.data?.length ?? 0) > 0 && <TagPicker tags={tags.data!} selected={activeTags} counts={tagCounts} onChange={(ids) => filter(() => setActiveTags(ids))} />}
         <Link to="/tags" className="rounded-xl px-2 py-2 text-sm text-accent hover:underline">
-          Керувати тегами
+          {t('words.manageTags')}
         </Link>
         {words.data && filtered && (
           <span className="ml-auto text-sm text-white/60">
-            {visible.length} з {words.data.length}
+            {t('words.shown', { shown: visible.length, total: words.data.length })}
             <button
               onClick={() =>
                 filter(() => {
@@ -217,7 +214,7 @@ export default function Words() {
               }
               className="ml-2 text-accent hover:underline"
             >
-              скинути
+              {t('words.reset')}
             </button>
           </span>
         )}
@@ -226,14 +223,14 @@ export default function Words() {
       {words.data && !filtered && <FillDetailsCard words={words.data} />}
       {words.data && !filtered && <PronunciationCard words={words.data} />}
 
-      {words.isLoading && <p className="animate-pulse text-white/50">Завантаження…</p>}
+      {words.isLoading && <p className="animate-pulse text-white/50">{t('app.loading')}</p>}
       {words.error && <p className="text-bad">{(words.error as Error).message}</p>}
       {words.data && visible.length === 0 && (
         <div className="glass space-y-3 rounded-3xl p-8 text-center text-white/50">
-          <p>{words.data.length === 0 ? 'Слів ще немає. Додайте перше або імпортуйте список з Anki.' : 'Нічого не знайдено.'}</p>
+          <p>{words.data.length === 0 ? t('words.empty') : t('words.nothingFound')}</p>
           {words.data.length === 0 && (
             <button onClick={() => setImporting(true)} className="btn-ghost">
-              Імпортувати
+              {t('words.importButton')}
             </button>
           )}
         </div>
@@ -242,7 +239,8 @@ export default function Words() {
       {visible.length > 0 && (
         <ul className="card-list">
           {visible.slice(0, limit).map((w) => {
-            const st = STATUS[statusById.get(w.id) ?? 'new']
+            const wordStatus = statusById.get(w.id) ?? 'new'
+            const st = { ...STATUS[wordStatus], label: statusLabel(wordStatus) }
             const expanded = open === w.id
             return (
               <li key={w.id} className={expanded ? 'bg-white/4' : ''}>
@@ -259,7 +257,7 @@ export default function Words() {
                     <span className="min-w-0 truncate text-sm font-light text-white/55 sm:text-base">{w.translation}</span>
                   </button>
                   {levelOf(w.term, levels) && (
-                    <span title="Рівень CEFR (оцінка)" className="w-6 shrink-0 text-center text-[0.625rem] text-white/55 tabular-nums">
+                    <span title={t('words.levelTitle')} className="w-6 shrink-0 text-center text-[0.625rem] text-white/55 tabular-nums">
                       {levelOf(w.term, levels)}
                     </span>
                   )}
@@ -272,7 +270,7 @@ export default function Words() {
                       <p className="flex flex-wrap gap-x-2 text-white/60">
                         {w.ipa && <span className="font-mono text-white/65">{w.ipa}</span>}
                         {w.pos && <span>{posLabel(w.pos)}</span>}
-                        {pluralOf(w) && <span>мн. {pluralOf(w)}</span>}
+                        {pluralOf(w) && <span>{t('words.plural', { form: pluralOf(w)! })}</span>}
                       </p>
                     )}
                     {w.definition && <p className="text-white/55">{w.definition}</p>}
@@ -288,16 +286,16 @@ export default function Words() {
                             className="inline-flex items-center gap-1 rounded-full bg-white/8 px-2 py-0.5 text-xs text-white/60 hover:bg-white/12"
                           >
                             {tag?.color && <span className="size-1.5 rounded-full" style={{ background: tag.color }} aria-hidden />}
-                            {tag?.name}
+                            {tag && tagLabel(tag.name)}
                           </button>
                         )
                       })}
                       <span className="ml-auto flex gap-1">
                         <button onClick={() => startEdit(w)} className="rounded-lg px-2.5 py-1 text-white/60 hover:bg-white/8 hover:text-white">
-                          Змінити
+                          {t('words.edit')}
                         </button>
                         <button onClick={() => onDelete(w)} className="rounded-lg px-2.5 py-1 text-white/60 hover:bg-bad/10 hover:text-bad">
-                          Видалити
+                          {t('words.delete')}
                         </button>
                       </span>
                     </div>
@@ -311,7 +309,7 @@ export default function Words() {
 
       {visible.length > limit && (
         <button onClick={() => setLimit((n) => n + PAGE * 2)} className="btn-ghost w-full">
-          Показати ще · залишилось {visible.length - limit}
+          {t('words.showMore', { n: visible.length - limit })}
         </button>
       )}
 

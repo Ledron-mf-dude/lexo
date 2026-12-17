@@ -1,3 +1,4 @@
+import { t, type MessageKey } from '../../i18n'
 import { useEffect, useState } from 'react'
 import { useSpeakOnShow } from '../../lib/speech'
 import { intervalLabel, type Grade, type SrsState } from '../../lib/sm2'
@@ -11,11 +12,11 @@ interface Props {
   onGrade: (grade: Grade) => void
 }
 
-const grades: { grade: Grade; label: string; style: string }[] = [
-  { grade: 'again', label: 'Знову', style: 'text-bad' },
-  { grade: 'hard', label: 'Важко', style: 'text-white/70' },
-  { grade: 'good', label: 'Добре', style: 'text-accent' },
-  { grade: 'easy', label: 'Легко', style: 'text-good' },
+const grades: { grade: Grade; style: string }[] = [
+  { grade: 'again', style: 'text-bad' },
+  { grade: 'hard', style: 'text-white/70' },
+  { grade: 'good', style: 'text-accent' },
+  { grade: 'easy', style: 'text-good' },
 ]
 
 /** Classic recall card: front -> reveal -> self-grade. `card.reverse` swaps the sides. */
@@ -55,20 +56,20 @@ export default function Flashcard({ card, state, onGrade }: Props) {
         className="glass grid min-h-72 w-full place-items-center rounded-[2rem] p-8 text-center"
       >
         <div className="space-y-4">
-          <p className="text-xs tracking-widest text-white/55 uppercase">{reverse ? 'Переклад → слово' : 'Слово → переклад'}</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{reverse ? t('session.mode.translation') : t('session.mode.flashcard')}</p>
           <p className="text-4xl font-light tracking-tight break-words">{front}</p>
           {!reverse && word.ipa && <p className="-mt-2 font-mono text-sm text-white/60">{word.ipa}</p>}
           {revealed ? (
             <div className="space-y-2 border-t border-white/10 pt-4">
               <p className="text-2xl text-accent break-words">{back}</p>
               {reverse && word.ipa && <p className="font-mono text-sm text-white/60">{word.ipa}</p>}
-              {plural && <p className="text-sm text-white/55">мн. {plural}</p>}
+              {plural && <p className="text-sm text-white/55">{t('ex.plural', { plural })}</p>}
               {word.definition && <p className="text-sm text-white/50">{word.definition}</p>}
               {word.example && <p className="text-sm text-white/55 italic">{word.example}</p>}
               {word.note && <p className="text-sm text-accent/80">💡 {word.note}</p>}
             </div>
           ) : (
-            <p className="text-sm text-white/50">Натисніть, щоб показати відповідь</p>
+            <p className="text-sm text-white/50">{t('ex.flashcard.reveal')}</p>
           )}
         </div>
       </button>
@@ -77,7 +78,7 @@ export default function Flashcard({ card, state, onGrade }: Props) {
         <div className="grid grid-cols-4 gap-2">
           {grades.map((g, i) => (
             <button key={g.grade} onClick={() => onGrade(g.grade)} className="glass rounded-2xl px-2 py-3 transition-colors hover:bg-white/15">
-              <span className={`block text-sm ${g.style}`}>{g.label}</span>
+              <span className={`block text-sm ${g.style}`}>{t(`ex.grade.${g.grade}` as MessageKey)}</span>
               <span className="block text-xs text-white/55">{intervalLabel(state, g.grade)}</span>
               <span className="hidden text-[0.625rem] text-white/50 md:block">{i + 1}</span>
             </button>

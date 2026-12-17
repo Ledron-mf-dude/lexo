@@ -11,7 +11,8 @@ import NoVoiceNote from '../components/NoVoiceNote'
 import { EXERCISES as ALL_EXERCISES, countSources, pickWords, type Exercise, type SessionConfig, type Source } from '../lib/session'
 import type { Progress } from '../types'
 import { useTitle } from '../lib/useTitle'
-import { count, EXERCISE, EXERCISE_GEN, WORD } from '../lib/plural'
+import { t, type MessageKey } from '../i18n'
+import { tr } from '../i18n/react'
 import { matchesLevel, useWordLevels, WORD_LEVELS, type LevelFilter } from '../lib/wordLevels'
 import { practiceSettingsPref } from '../lib/prefs'
 
@@ -19,16 +20,16 @@ import { practiceSettingsPref } from '../lib/prefs'
 const SPOKEN_EXERCISES = ALL_EXERCISES.filter((e) => ((e.value !== 'listen' && e.value !== 'dictation') || canSpeak) && (e.value !== 'speak' || canRecognize))
 
 // Ready-made complexes: every word goes through all of the listed exercises in one session.
-const PRESETS: { title: string; modes: Exercise[] }[] = [
-  { title: 'Швидкий', modes: ['choice', 'typing'] },
-  { title: 'Повний', modes: ['choice', 'translation', 'scramble', 'typing'] },
-  { title: 'Змішаний', modes: ['match', 'cloze', 'listen', 'typing'] },
+const PRESETS: { titleKey: MessageKey; modes: Exercise[] }[] = [
+  { titleKey: 'practice.preset.quick', modes: ['choice', 'typing'] },
+  { titleKey: 'practice.preset.full', modes: ['choice', 'translation', 'scramble', 'typing'] },
+  { titleKey: 'practice.preset.mixed', modes: ['match', 'cloze', 'listen', 'typing'] },
 ]
 
 // Recognising a word comes before producing it; the grid shows the two kinds apart.
-const EXERCISE_GROUPS: { title: string; modes: Exercise[] }[] = [
-  { title: 'Впізнати', modes: ['choice', 'match', 'matchdef', 'flashcard', 'gender', 'cloze', 'passage'] },
-  { title: 'Відтворити', modes: ['translation', 'gaps', 'scramble', 'listen', 'dictation', 'typing', 'speak'] },
+const EXERCISE_GROUPS: { titleKey: MessageKey; modes: Exercise[] }[] = [
+  { titleKey: 'practice.group.recognise', modes: ['choice', 'match', 'matchdef', 'flashcard', 'gender', 'cloze', 'passage'] },
+  { titleKey: 'practice.group.recall', modes: ['translation', 'gaps', 'scramble', 'listen', 'dictation', 'typing', 'speak'] },
 ]
 
 const MODES_KEY = 'lexo.practice.modes'
@@ -61,7 +62,7 @@ interface NavState {
 }
 
 export default function Practice() {
-  useTitle('Практика')
+  useTitle(t('nav.practice'))
   const nav = (useLocation().state as NavState | null) ?? null
   // Without a voice for German or Spanish, listening exercises would be silent: they are not offered.
   const noVoice = useVoiceMissing()
@@ -100,21 +101,24 @@ export default function Practice() {
 
   const sources: { value: Source; title: string; hint: string; count: number }[] = [
     ...(config.subset
-      ? [{ value: 'subset' as Source, title: `Слова: ${config.subset.title}`, hint: 'вибрані слова з вашого словника', count: config.subset.ids.length }]
+      ? [{ value: 'subset' as Source, title: t('practice.source.subset', { title: config.subset.title }), hint: t('practice.source.subsetHint'), count: config.subset.ids.length }]
       : []),
     {
       value: 'today',
-      title: 'Сьогодні',
-      hint: `${counts.due} до повторення + ${counts.fresh} нових${counts.later > 0 ? ` · ще ${counts.later} пізніше` : ''}`,
+      title: t('practice.source.today'),
+      hint:
+        counts.later > 0
+          ? t('practice.source.todayHintLater', { due: counts.due, fresh: counts.fresh, later: counts.later })
+          : t('practice.source.todayHint', { due: counts.due, fresh: counts.fresh }),
       count: counts.due + counts.fresh,
     },
-    { value: 'new', title: 'Нові слова', hint: 'ще жодного разу не вчені', count: counts.fresh },
-    { value: 'hard', title: 'Складні', hint: 'часті помилки', count: counts.hard },
-    { value: 'all', title: 'Весь словник', hint: 'без огляду на розклад', count: counts.all },
+    { value: 'new', title: t('practice.source.new'), hint: t('practice.source.newHint'), count: counts.fresh },
+    { value: 'hard', title: t('practice.source.hard'), hint: t('practice.source.hardHint'), count: counts.hard },
+    { value: 'all', title: t('practice.source.all'), hint: t('practice.source.allHint'), count: counts.all },
   ]
   const available = sources.find((s) => s.value === config.source)?.count ?? 0
 
-  if (words.isLoading || progress.isLoading) return <p className="text-white/50">Завантаження…</p>
+  if (words.isLoading || progress.isLoading) return <p className="text-white/50">{t('practice.loading')}</p>
   const error = (words.error ?? progress.error) as Error | null
   if (error) return <p className="text-bad">{error.message}</p>
 
@@ -150,30 +154,31 @@ export default function Practice() {
 
   const wordCount = Math.min(available, config.limit)
   const complex = config.modes.length >= 2
+  const quoted = (m: Exercise) => t('practice.quoted', { name: SPOKEN_EXERCISES.find((e) => e.value === m)!.label })
   const modeHint =
     config.modes.length === 0
       ? ''
       : complex
-        ? `Комплекс по порядку: ${config.modes.map((m) => `«${SPOKEN_EXERCISES.find((e) => e.value === m)!.label}»`).join(' → ')}. Спершу всі слова в першій вправі, потім усі в наступній (близько ${wordCount * config.modes.length} карток). Розклад повторень оновиться один раз, після останньої вправи.`
-        : 'Усі слова — в одній вправі.'
+        ? t('practice.modeHintComplex', { modes: config.modes.map(quoted).join(' → '), cards: wordCount * config.modes.length })
+        : t('practice.modeHintSingle')
 
   const label = 'text-xs tracking-widest text-white/55 uppercase'
 
   // What the session will be, in one line, so the settings can stay folded away.
   const modesSummary =
-    config.modes.length === 0 ? 'вправи: авто' : complex ? `комплекс із ${count(config.modes.length, EXERCISE_GEN)}` : `«${SPOKEN_EXERCISES.find((e) => e.value === config.modes[0])!.label}»`
+    config.modes.length === 0 ? t('practice.summary.auto') : complex ? t('practice.summary.complex', { n: config.modes.length }) : quoted(config.modes[0])
   const summary = [
-    count(wordCount, WORD),
+    t('practice.summary.words', { n: wordCount }),
     modesSummary,
-    levelFilter.length > 0 && config.source !== 'subset' ? `рівень ${levelFilter.join(', ')}` : null,
-    config.tagIds.length > 0 ? `тегів: ${config.tagIds.length}` : null,
+    levelFilter.length > 0 && config.source !== 'subset' ? t('practice.summary.level', { levels: levelFilter.join(', ') }) : null,
+    config.tagIds.length > 0 ? t('practice.summary.tags', { n: config.tagIds.length }) : null,
   ]
     .filter(Boolean)
     .join(' · ')
 
   return (
     <section className="mx-auto max-w-6xl space-y-6">
-      <h1 className="text-2xl font-light tracking-tight sm:text-3xl">Практика</h1>
+      <h1 className="text-2xl font-light tracking-tight sm:text-3xl">{t('nav.practice')}</h1>
 
       <DailyGoal />
       <NoVoiceNote />
@@ -198,16 +203,18 @@ export default function Practice() {
       {/* Start comes right after the source: most sessions keep the settings as they are. */}
       <div className="space-y-2 lg:mx-auto lg:max-w-xl">
         <button onClick={start} disabled={available === 0} className="btn-primary w-full py-3 text-lg">
-          {available === 0 ? 'Немає слів для цього вибору' : `Почати · ${count(wordCount, WORD)}${complex ? ` × ${count(config.modes.length, EXERCISE)}` : ''}`}
+          {available === 0
+            ? t('practice.noWords')
+            : complex
+              ? t('practice.startComplex', { n: wordCount, m: config.modes.length })
+              : t('practice.start', { n: wordCount })}
         </button>
         <button
           onClick={() => practiceSettingsPref.set(settingsOpen ? 'closed' : 'open')}
           aria-expanded={settingsOpen}
           className="flex w-full items-center justify-between gap-3 rounded-2xl px-1 py-1 text-left text-sm text-white/50 hover:text-white"
         >
-          <span className="min-w-0">
-            Налаштування <span className="text-white/55">· {summary}</span>
-          </span>
+          <span className="min-w-0">{tr('practice.settings', { summary, s: (text) => <span className="text-white/55">{text}</span> })}</span>
           <span aria-hidden="true">{settingsOpen ? '▴' : '▾'}</span>
         </button>
       </div>
@@ -216,7 +223,7 @@ export default function Practice() {
         <div className="space-y-6">
           <div className="relative flex flex-wrap items-end gap-x-6 gap-y-4">
             <div className="space-y-2">
-              <p className={label}>Кількість слів</p>
+              <p className={label}>{t('practice.limit')}</p>
               <div className="segmented">
                 {limits.map((n) => (
                   <button key={n} onClick={() => setConfig((c) => ({ ...c, limit: n }))} data-on={config.limit === n} className="min-w-11">
@@ -228,7 +235,7 @@ export default function Practice() {
             {levels && config.source !== 'subset' && (
               <div className="space-y-2">
                 <p className={label}>
-                  Рівень <span className="tracking-normal normal-case">{levelFilter.length === 0 ? '· усі' : ''}</span>
+                  {t('practice.level')} <span className="tracking-normal normal-case">{levelFilter.length === 0 ? t('practice.levelAll') : ''}</span>
                 </p>
                 <div className="flex flex-wrap gap-1.5">
                   {WORD_LEVELS.map((l) => (
@@ -248,7 +255,7 @@ export default function Practice() {
             {(tags.data?.length ?? 0) > 0 && (
               <div className="min-w-0 space-y-2">
                 <p className={label}>
-                  Теги <span className="tracking-normal normal-case">{config.tagIds.length === 0 ? '· усі слова' : ''}</span>
+                  {t('practice.tags')} <span className="tracking-normal normal-case">{config.tagIds.length === 0 ? t('practice.tagsAll') : ''}</span>
                 </p>
                 <TagPicker tags={tags.data!} selected={config.tagIds} counts={tagCounts} onChange={(ids) => setConfig((c) => ({ ...c, tagIds: ids }))} />
               </div>
@@ -257,20 +264,20 @@ export default function Practice() {
 
           <div className="space-y-3">
             <div className="flex items-baseline justify-between gap-3">
-              <p className={label}>Вправи</p>
+              <p className={label}>{t('practice.exercises')}</p>
               {config.modes.length > 0 && (
                 <button onClick={() => setModes([])} className="text-xs text-white/60 hover:text-white">
-                  скинути
+                  {t('practice.reset')}
                 </button>
               )}
             </div>
             <button onClick={() => setModes([])} data-on={config.modes.length === 0} className="tile w-full">
-              <span className="font-medium">Авто</span>
-              <span className="text-xs text-white/60">вправа залежить від того, наскільки слово вже вивчене</span>
+              <span className="font-medium">{t('practice.auto')}</span>
+              <span className="text-xs text-white/60">{t('practice.autoHint')}</span>
             </button>
             {EXERCISE_GROUPS.map((group) => (
-              <div key={group.title} className="space-y-1.5">
-                <p className="text-xs text-white/55">{group.title}</p>
+              <div key={group.titleKey} className="space-y-1.5">
+                <p className="text-xs text-white/55">{t(group.titleKey)}</p>
                 <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-3 lg:grid-cols-4">
                   {EXERCISES.filter((e) => group.modes.includes(e.value)).map((e) => {
                     const on = config.modes.includes(e.value)
@@ -287,13 +294,13 @@ export default function Practice() {
               </div>
             ))}
             <div className="space-y-1.5">
-              <p className="text-xs text-white/55">Готові комплекси</p>
+              <p className="text-xs text-white/55">{t('practice.presets')}</p>
               <div className="grid gap-1.5 sm:grid-cols-3">
                 {PRESETS.map((preset) => {
                   const on = preset.modes.join() === config.modes.join()
                   return (
-                    <button key={preset.title} onClick={() => setModes(preset.modes)} data-on={on} className="tile flex-col items-start! gap-0.5!">
-                      <span className="font-medium">{preset.title}</span>
+                    <button key={preset.titleKey} onClick={() => setModes(preset.modes)} data-on={on} className="tile flex-col items-start! gap-0.5!">
+                      <span className="font-medium">{t(preset.titleKey)}</span>
                       <span className="text-xs text-white/60">{preset.modes.map((m) => EXERCISES.find((e) => e.value === m)?.label).filter(Boolean).join(' → ')}</span>
                     </button>
                   )
@@ -303,7 +310,7 @@ export default function Practice() {
             {config.modes.length > 0 && <p className="text-sm text-white/55">{modeHint}</p>}
             {config.modes.some((m) => ['cloze', 'passage', 'dictation', 'matchdef'].includes(m)) && (
               <p className="text-xs text-white/50">
-                «Слово в реченні», «Текст із пропусками» й «Диктант речень» працюють для слів із прикладом, «Слово ↔ пояснення» — для слів із визначенням. Інші слова цю вправу пропускають.
+                {t('practice.needsExample')}
               </p>
             )}
           </div>

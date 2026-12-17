@@ -8,6 +8,8 @@
  * the router starts.
  */
 
+import { t } from '../i18n'
+
 const STATE = 'lexo.oauthState'
 const RETURN = 'lexo.returnTo'
 const COOKIE = 'lexo_state'
@@ -70,7 +72,7 @@ export function startGoogleSignIn(clientId: string) {
     localStorage.setItem(STATE, state)
     localStorage.setItem(RETURN, safeRoute(location.hash))
   } catch {
-    throw new Error('Браузер не дозволяє зберігати дані (можливо, це приватне вікно), тому вхід неможливий.')
+    throw new Error(t('signIn.noStorage'))
   }
   document.cookie = `${COOKIE}=${state}; Max-Age=900; Path=/; SameSite=Lax${secure()}`
   const q = new URLSearchParams({

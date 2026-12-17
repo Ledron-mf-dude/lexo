@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect, useState } from 'react'
 import type { Grade } from '../../lib/sm2'
 import type { Card } from '../../lib/session'
@@ -40,7 +41,7 @@ export default function Scramble({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-44 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-3">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Складіть слово</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.scramble.prompt')}</p>
           <p className="text-3xl font-light tracking-tight break-words">{word.translation}</p>
           {word.definition && <p className="text-sm text-white/55">{word.definition}</p>}
         </div>
@@ -75,10 +76,10 @@ export default function Scramble({ card, onGrade }: Props) {
           </div>
           <div className="grid grid-cols-2 gap-2">
             <button onClick={() => setPicked((p) => p.slice(0, -1))} disabled={picked.length === 0} className="btn-ghost">
-              ⌫ Стерти
+              {t('ex.scramble.erase')}
             </button>
             <button onClick={() => setGaveUp(true)} className="btn-ghost">
-              Не знаю
+              {t('ex.dontKnow')}
             </button>
           </div>
         </>

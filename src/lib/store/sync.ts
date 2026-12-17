@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { t } from '../../i18n'
 import { CLOUD_AVAILABLE, FAKE_CLOUD, FIREBASE_CONFIG, GOOGLE_CLIENT_ID } from '../cloudConfig'
 import { googleReturn, startGoogleSignIn } from '../googleSignIn'
 import { isOnline, onOnlineChange } from '../offline'
@@ -45,6 +46,39 @@ export interface OwnerInfo {
 
 export type SyncStatus = 'off' | 'connecting' | 'syncing' | 'synced' | 'offline' | 'error'
 
+/**
+ * What went wrong, kept as a kind and translated where it is shown (`syncErrorText`): the sign-in return is handled
+ * when this module is imported, before the catalog of the interface has loaded.
+ */
+export type SyncError =
+  | { kind: 'sync' }
+  | { kind: 'denied' }
+  | { kind: 'tooLarge'; pack: string; kb: number }
+  | { kind: 'newerSchema' }
+  | { kind: 'signIn' }
+  | { kind: 'staleLink' }
+  | { kind: 'googleIncomplete' }
+
+/** The message for the user of a sync or sign-in error. */
+export function syncErrorText(e: SyncError): string {
+  switch (e.kind) {
+    case 'denied':
+      return t('sync.error.denied')
+    case 'tooLarge':
+      return t('sync.error.tooLarge', { pack: e.pack, kb: e.kb })
+    case 'newerSchema':
+      return t('sync.error.newerSchema')
+    case 'signIn':
+      return t('sync.error.signIn')
+    case 'staleLink':
+      return t('sync.error.staleLink')
+    case 'googleIncomplete':
+      return t('sync.error.googleIncomplete')
+    default:
+      return t('sync.error.generic')
+  }
+}
+
 export interface SyncState {
   /** Sign-in can be offered (the cloud is configured in this build). */
   available: boolean
@@ -58,7 +92,7 @@ export interface SyncState {
   lastSync: number | null
   /** Changes made on this device that the cloud does not have yet. */
   pending: number
-  error: string | null
+  error: SyncError | null
   /** Whose data is on this device; null for a guest who never signed in. */
   owner: OwnerInfo | null
   /** Signed in, but the device holds another account's data: sync waits for the user's choice. */
@@ -177,7 +211,7 @@ function loadAdapter(): Promise<CloudAdapter> {
     let a: CloudAdapter
     if (import.meta.env.DEV && FAKE_CLOUD) a = (await import('./fakeCloud')).createFakeCloud(FAKE_CLOUD)
     else if (FIREBASE_CONFIG) a = await (await import('./firestore')).createFirestoreCloud(FIREBASE_CONFIG)
-    else throw new Error('Вхід не налаштований у цій збірці.')
+    else throw new Error(t('sync.error.notConfigured'))
     adapter = a
     a.onUser(onUser)
     return a
@@ -324,10 +358,10 @@ function fail(e: unknown) {
     return
   }
   console.warn('Lexo sync:', e)
-  let error = 'Не вдалося синхронізувати. Спробуйте ще раз трохи згодом.'
-  if (code === 'permission-denied') error = 'Хмара відмовила в доступі. Можливо, правила Firestore ще не налаштовані.'
-  else if (e instanceof PackTooLargeError) error = `Пакет даних «${e.pack}» завеликий для хмари (${Math.round(e.bytes / 1024)} КБ).`
-  else if (e instanceof NewerSchemaError) error = 'Дані в хмарі записала новіша версія Lexo. Оновіть сторінку.'
+  let error: SyncError = { kind: 'sync' }
+  if (code === 'permission-denied') error = { kind: 'denied' }
+  else if (e instanceof PackTooLargeError) error = { kind: 'tooLarge', pack: e.pack, kb: Math.round(e.bytes / 1024) }
+  else if (e instanceof NewerSchemaError) error = { kind: 'newerSchema' }
   set({ status: 'error', error })
   scheduleRetry()
 }
@@ -543,10 +577,10 @@ function start() {
       .catch((e) => {
         signingIn = false
         console.warn('Lexo sign-in:', e)
-        set({ loading: false, status: 'error', error: 'Не вдалося увійти через Google. Спробуйте ще раз.' })
+        set({ loading: false, status: 'error', error: { kind: 'signIn' } })
       })
   } else if (back && 'error' in back && back.error !== 'access_denied') {
-    set({ error: back.error === 'state' ? 'Вхід перервано: посилання входу застаріло. Спробуйте ще раз.' : 'Google не завершив вхід. Спробуйте ще раз.' })
+    set({ error: { kind: back.error === 'state' ? 'staleLink' : 'googleIncomplete' } })
   }
   if (saved.signedIn && !signingIn)
     loadAdapter().catch((e) => {

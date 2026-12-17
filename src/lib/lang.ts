@@ -27,19 +27,17 @@ export interface AnswerRules {
 
 export interface LangConfig {
   code: Lang
-  /** Name in Ukrainian: «Англійська». */
-  name: string
-  /** The name in the phrases of the interface: «англійською», «англійського (голосу)», «англійське (слово)». */
-  forms: { instr: string; gen: string; neut: string }
+  // The language's name and its forms in sentences are messages of the catalogs (src/i18n): `t('lang.name', { lang })`,
+  // and a sentence that needs another form selects it by `{lang, select, en {…} de {…} es {…} other {…}}`.
   /** BCP-47 codes of the browser voice, preferred first. English follows `lib/accent.ts` (`speechCodes`). */
   speech: string[]
   /** BCP-47 code of speech recognition, also the language of an utterance when no voice of the language is found. */
   recognition: string
   /** LanguageTool `language`. */
   languageTool: string
-  /** MyMemory source language (`langpair=<translate>|uk`). */
+  /** MyMemory source language (`langpair=<translate>|<reader's language>`). */
   translate: string
-  /** Tesseract model read together with `ukr`. */
+  /** Tesseract model, read together with the model of the reader's language (lib/ocr.ts). */
   ocr: string
   /** Wiktionary section heading of the language: `==English==`. */
   wiktionary: string
@@ -48,8 +46,8 @@ export interface LangConfig {
   /** Articles that mark noun gender, when the language has them: `der die das` (stage 5). */
   articles?: string[]
   answers: AnswerRules
-  /** Examples of the short «X чи Y» topics for the hint of their chip on the Grammar page. */
-  shortsExamples: string
+  /** Examples of the short «X or Y» topics for the hint of their chip on the Grammar page. */
+  shortsExamples: [string, string][]
   /**
    * Features with English-only rules today. Off means hidden, not run with English rules:
    * - `accent`: the British / American choice (voice, transcription, spelling check);
@@ -63,8 +61,6 @@ export interface LangConfig {
 export const LANGS: Record<Lang, LangConfig> = {
   en: {
     code: 'en',
-    name: 'Англійська',
-    forms: { instr: 'англійською', gen: 'англійського', neut: 'англійське' },
     speech: ['en-GB', 'en-US'],
     recognition: 'en-US',
     languageTool: 'en-GB',
@@ -73,13 +69,11 @@ export const LANGS: Record<Lang, LangConfig> = {
     wiktionary: 'English',
     chars: [],
     answers: { contractions: true },
-    shortsExamples: 'say чи tell, lie чи lay, until чи by',
+    shortsExamples: [['say', 'tell'], ['lie', 'lay'], ['until', 'by']],
     features: { accent: true, verbDrills: true, writing: true, morphology: true },
   },
   de: {
     code: 'de',
-    name: 'Німецька',
-    forms: { instr: 'німецькою', gen: 'німецького', neut: 'німецьке' },
     speech: ['de-DE', 'de-AT', 'de-CH'],
     recognition: 'de-DE',
     languageTool: 'de-DE',
@@ -89,13 +83,11 @@ export const LANGS: Record<Lang, LangConfig> = {
     chars: ['ä', 'ö', 'ü', 'ß'],
     articles: NOUN_ARTICLES.de,
     answers: { contractions: false, folds: LETTER_FOLDS.de, capitals: true },
-    shortsExamples: 'kennen чи wissen, nach чи in, viel чи viele',
+    shortsExamples: [['kennen', 'wissen'], ['nach', 'in'], ['viel', 'viele']],
     features: { accent: false, verbDrills: false, writing: false, morphology: false },
   },
   es: {
     code: 'es',
-    name: 'Іспанська',
-    forms: { instr: 'іспанською', gen: 'іспанського', neut: 'іспанське' },
     speech: ['es-ES', 'es-MX', 'es-US'],
     recognition: 'es-ES',
     languageTool: 'es',
@@ -105,7 +97,7 @@ export const LANGS: Record<Lang, LangConfig> = {
     chars: ['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
     articles: NOUN_ARTICLES.es,
     answers: { contractions: false, folds: LETTER_FOLDS.es, ignore: '¿¡' },
-    shortsExamples: 'ser чи estar, por чи para, saber чи conocer',
+    shortsExamples: [['ser', 'estar'], ['por', 'para'], ['saber', 'conocer']],
     features: { accent: false, verbDrills: false, writing: false, morphology: false },
   },
 }

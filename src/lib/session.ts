@@ -1,3 +1,4 @@
+import { t, type MessageKey } from '../i18n'
 import type { PracticeMode, Progress } from '../types'
 import type { WordWithTags } from './queries'
 import { langConfig } from './lang'
@@ -11,22 +12,26 @@ export type ModeChoice = 'auto' | 'flashcard' | 'translation' | 'choice' | 'typi
 export type Exercise = Exclude<ModeChoice, 'auto'>
 
 /** Listed in teaching order (recognise first, recall last); a complex runs its exercises in the order the user picked them. */
-export const EXERCISES: { value: Exercise; label: string }[] = [
-  { value: 'choice', label: 'Вибір відповіді' },
-  { value: 'match', label: 'Підбір пар' },
-  { value: 'matchdef', label: 'Слово ↔ пояснення' },
-  { value: 'flashcard', label: 'Слово → переклад' },
-  { value: 'translation', label: 'Переклад → слово' },
-  { value: 'cloze', label: 'Слово в реченні' },
-  { value: 'passage', label: 'Текст із пропусками' },
-  { value: 'gaps', label: 'Пропущені літери' },
-  { value: 'scramble', label: 'Складання з літер' },
-  { value: 'listen', label: 'Аудіювання' },
-  { value: 'dictation', label: 'Диктант речень' },
-  { value: 'speak', label: 'Вимова' },
-  { value: 'typing', label: 'Введення слова' },
+export const EXERCISES: { value: Exercise; readonly label: string }[] = [
+  ...(['choice', 'match', 'matchdef', 'flashcard', 'translation', 'cloze', 'passage', 'gaps', 'scramble', 'listen', 'dictation', 'speak', 'typing'] as const).map(
+    (value) => ({
+      value,
+      get label() {
+        return t(`session.mode.${value}` as MessageKey)
+      },
+    }),
+  ),
   // German and Spanish nouns: the gender, as its article (lib/lang.ts `articles`).
-  ...(hasArticles ? [{ value: 'gender' as const, label: `Рід: ${langConfig.articles!.join(' / ')}` }] : []),
+  ...(hasArticles
+    ? [
+        {
+          value: 'gender' as const,
+          get label() {
+            return t('session.mode.gender', { articles: langConfig.articles!.join(' / ') })
+          },
+        },
+      ]
+    : []),
 ]
 
 /** Exercises where the learner produces the English word (recall); they update the word's recall schedule. The rest are recognition. */

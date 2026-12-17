@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect, useState } from 'react'
 import type { WordWithTags } from '../../lib/queries'
 import type { Card } from '../../lib/session'
@@ -74,8 +75,8 @@ export default function Match({ card, onDone }: Props) {
 
   useEffect(() => {
     if (!finished) return
-    const t = setTimeout(() => onDone(mistakes), 700)
-    return () => clearTimeout(t)
+    const timer = setTimeout(() => onDone(mistakes), 700)
+    return () => clearTimeout(timer)
   }, [finished, mistakes, onDone])
 
   const style = (picked: boolean, done: boolean, isWrong: boolean) =>
@@ -90,8 +91,8 @@ export default function Match({ card, onDone }: Props) {
   return (
     <div className="space-y-4">
       <div className="text-center">
-        <p className="text-xs tracking-widest text-white/55 uppercase">Знайдіть пари</p>
-        <p className="mt-1 text-sm text-white/60">Торкніться слова, а потім {byDefinition ? 'його пояснення' : 'його перекладу'}</p>
+        <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.match.prompt')}</p>
+        <p className="mt-1 text-sm text-white/60">{byDefinition ? t('ex.match.hintDefinition') : t('ex.match.hintTranslation')}</p>
       </div>
       <div className="grid grid-cols-2 gap-3">
         <div className="grid content-start gap-2">

@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect, useState } from 'react'
 import { useSpeakOnShow } from '../../lib/speech'
 import type { Grade } from '../../lib/sm2'
@@ -25,8 +26,8 @@ export default function Cloze({ card, onGrade }: Props) {
   useEffect(() => {
     if (!answered) return
     if (isRight) {
-      const t = setTimeout(() => onGrade('good'), 1400)
-      return () => clearTimeout(t)
+      const timer = setTimeout(() => onGrade('good'), 1400)
+      return () => clearTimeout(timer)
     }
   }, [answered, isRight, onGrade])
 
@@ -55,7 +56,7 @@ export default function Cloze({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-56 place-items-center rounded-[2rem] p-6 text-center">
         <div className="space-y-3">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Вставте потрібне слово</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.cloze.prompt')}</p>
           <p className="text-2xl leading-snug font-light break-words">
             {blank?.before}
             {answered ? (
@@ -65,7 +66,7 @@ export default function Cloze({ card, onGrade }: Props) {
             )}
             {blank?.after}
           </p>
-          <p className="text-sm text-white/55">підказка: {word.translation}</p>
+          <p className="text-sm text-white/55">{t('ex.cloze.hint', { translation: word.translation })}</p>
           {answered && <SpeakButton text={full} />}
         </div>
       </div>
@@ -85,7 +86,7 @@ export default function Cloze({ card, onGrade }: Props) {
 
       {answered && !isRight && (
         <button onClick={() => onGrade('again', picked ?? undefined)} className="btn-primary w-full">
-          Далі
+          {t('ex.next')}
         </button>
       )}
     </div>

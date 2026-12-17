@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
+import { t } from '../i18n'
 import { useOnline } from '../lib/offline'
-import { CHANGE, count } from '../lib/plural'
 import { useSync } from '../lib/store/sync'
 
 const LINE = 'mb-3 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs text-white/70'
@@ -17,26 +17,25 @@ export default function OfflineBanner() {
   if (!online)
     return (
       <p role="status" className={LINE}>
-        Немає мережі. Слова, вправи й прогрес працюють і зберігаються на пристрої; переклади, вимова з Wiktionary і перевірка письма запрацюють, коли мережа повернеться.
-        {sync.user && sync.pending > 0 && ` Зміни, ще не відправлені в хмару (${count(sync.pending, CHANGE)}), підуть туди тоді ж.`}
+        {sync.user && sync.pending > 0 ? t('offline.textPending', { n: sync.pending }) : t('offline.text')}
       </p>
     )
   if (onAccount || !sync.user) return null
   if (sync.conflict)
     return (
       <p role="status" className={LINE}>
-        Синхронізація чекає на рішення: на пристрої дані іншого акаунта.{' '}
+        {t('offline.conflict')}{' '}
         <Link to="/account" className="text-accent underline">
-          Вирішити
+          {t('offline.resolve')}
         </Link>
       </p>
     )
   if (sync.status === 'error')
     return (
       <p role="status" className={LINE}>
-        Не вдалося синхронізувати з хмарою; дані збережені на пристрої.{' '}
+        {t('offline.syncError')}{' '}
         <Link to="/account" className="text-accent underline">
-          Докладніше
+          {t('offline.details')}
         </Link>
       </p>
     )

@@ -1,3 +1,4 @@
+import { t } from '../i18n'
 import { canSpeak, hasRecording, speak, useVoiceMissing } from '../lib/speech'
 
 interface Props {
@@ -18,8 +19,8 @@ export default function SpeakButton({ text, className = '' }: Props) {
         speak(text)
       }}
       disabled={silent}
-      title={silent ? 'На пристрої немає голосу цієї мови' : undefined}
-      aria-label={`Вимовити «${text}»`}
+      title={silent ? t('speak.noVoice') : undefined}
+      aria-label={t('speak.say', { text })}
       className={`inline-grid size-9 shrink-0 place-items-center rounded-full text-white/60 transition-colors hover:bg-white/10 hover:text-accent disabled:opacity-30 ${className}`}
     >
       <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>

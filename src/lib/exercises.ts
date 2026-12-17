@@ -1,3 +1,4 @@
+import { t } from '../i18n'
 import { canon, type Question } from './content/questions'
 import { langConfig } from './lang'
 import { langContent } from './langContent'
@@ -101,10 +102,7 @@ const strictForm = (s: string) =>
     .trim()
 
 /** What a strict gap is about, per study language (German and English keep the first remark). */
-const STRICT_NOTES: Partial<Record<string, string>> = {
-  es: 'У цьому завданні важить точне написання: знак наголосу (á, é, í, ó, ú), ñ, ü.',
-}
-const STRICT_NOTE = STRICT_NOTES[langConfig.code] ?? 'У цьому завданні важить точне написання: велика чи мала літера, умлаут, ß.'
+const strictNote = () => (langConfig.code === 'es' ? t('exercises.strictNoteEs') : t('exercises.strictNote'))
 
 /**
  * A typed answer with the language's remarks: `Strasse` for `Straße` is right, with the proper spelling shown.
@@ -115,7 +113,7 @@ export function checkText(input: string, accepted: string[], strict = false): Te
   if (strict) {
     const a = strictForm(input)
     if (a !== '' && accepted.some((x) => strictForm(x) === a)) return { correct: true }
-    return isCorrectText(input, accepted) || (langConfig.answers.folds && matchAnswer(input, accepted, compareForm).correct) ? { correct: false, note: STRICT_NOTE } : { correct: false }
+    return isCorrectText(input, accepted) || (langConfig.answers.folds && matchAnswer(input, accepted, compareForm).correct) ? { correct: false, note: strictNote() } : { correct: false }
   }
   if (!langConfig.answers.folds) return { correct: isCorrectText(input, accepted) }
   const m = matchAnswer(input, accepted, compareForm)
@@ -134,7 +132,7 @@ export function promptOf(q: Question): string {
 /** Human-readable correct answer, shown after a wrong attempt. */
 export function correctAnswer(q: Question): string {
   if (q.type === 'choice') return q.options[q.answer]
-  if (q.type === 'fix' && q.showRight) return 'Речення правильне'
+  if (q.type === 'fix' && q.showRight) return t('exercises.sentenceRight')
   return q.answer[0]
 }
 

@@ -1,3 +1,4 @@
+import { t, type MessageKey } from '../i18n'
 import { langConfig, studyLang } from './lang'
 import type * as LangRules from './langRules'
 import type { Checked, NoteKind, NounParts, Rules } from './langRules'
@@ -49,13 +50,33 @@ export function checkTerm(answer: string, word: { term: string; article?: string
 
 /** Heading of a verdict that the article decided. */
 export function articleLabel(c: Checked): string | undefined {
-  if (c.notes.includes('article-wrong')) return 'Не той рід'
-  if (c.notes.includes('article-missing')) return 'Слово правильне, але без артикля'
+  if (c.notes.includes('article-wrong')) return t('study.articleWrong')
+  if (c.notes.includes('article-missing')) return t('study.articleMissing')
   return undefined
 }
 
-/** Ukrainian remarks for the notes of an answer. */
-export const notesText = (notes: NoteKind[]) => (ENGLISH || notes.length === 0 ? [] : rulesModule().noteText(notes, studyLang))
+/** The message of a note in the study language, or null when the language has no remark for it. */
+function noteKey(note: NoteKind): MessageKey | null {
+  const de = studyLang === 'de'
+  const es = studyLang === 'es'
+  if (!de && !es) return null
+  switch (note) {
+    case 'spelling':
+      return de ? 'notes.de.spelling' : 'notes.es.spelling'
+    case 'case':
+      return de ? 'notes.de.case' : null
+    case 'article-missing':
+      return 'notes.articleMissing'
+    case 'article-wrong':
+      return 'notes.articleWrong'
+  }
+}
+
+/** Remarks for the notes of an answer, in the reader's language. */
+export const notesText = (notes: NoteKind[]): string[] =>
+  ENGLISH || notes.length === 0
+    ? []
+    : [...new Set(notes)].map(noteKey).filter((k): k is MessageKey => k !== null).map((k) => t(k))
 
 /** `der Tisch` for a noun with an article, otherwise the term. */
 export const termLabel = (w: { term: string; article?: string | null }) => (hasArticles && w.article ? `${w.article} ${w.term}` : w.term)
@@ -70,7 +91,7 @@ export const splitTerm = (term: string): NounParts | null => (hasArticles ? rule
 export function findOptions(word: { plural?: string | null }): FindOptions {
   if (ENGLISH) return {}
   const { inflectedPattern } = rulesModule()
-  return { inflect: (t) => inflectedPattern(t, studyLang), forms: word.plural ? [word.plural] : [] }
+  return { inflect: (s) => inflectedPattern(s, studyLang), forms: word.plural ? [word.plural] : [] }
 }
 
 /** Words of a sentence with the language's plain spellings (`Strasse` for `Straße`), for comparing a dictation. */

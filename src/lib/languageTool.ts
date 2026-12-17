@@ -1,4 +1,6 @@
+import { t } from '../i18n'
 import { languageToolCode } from './lang'
+import { nativeLang } from './native'
 
 /**
  * Writing check through the public LanguageTool API (free, no key, CORS-enabled; about 20 requests a minute and
@@ -73,10 +75,10 @@ export async function checkText(text: string): Promise<Issue[]> {
   const res = await fetch('https://api.languagetool.org/v2/check', {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ text, language: languageToolCode(), motherTongue: 'uk', level: 'picky' }),
+    body: new URLSearchParams({ text, language: languageToolCode(), motherTongue: nativeLang(), level: 'picky' }),
   })
-  if (res.status === 429) throw new Error('Забагато перевірок за хвилину. Зачекайте трохи й спробуйте ще раз.')
-  if (!res.ok) throw new Error(`Сервіс перевірки недоступний (${res.status}). Спробуйте пізніше.`)
+  if (res.status === 429) throw new Error(t('languageTool.tooMany'))
+  if (!res.ok) throw new Error(t('languageTool.unavailable', { status: String(res.status) }))
   const json = (await res.json()) as { matches: Match[] }
   return json.matches.map((m) => {
     // The sentence around the mistake: the closest occurrence that starts before it.

@@ -1,3 +1,4 @@
+import { t, type MessageKey } from '../i18n'
 import type { Item, Question } from './exercises'
 import { IRREGULAR, IRREGULAR_BY_FORM, type IrregularVerb } from './irregularVerbs'
 
@@ -39,22 +40,23 @@ type Tense =
   | 'passive-perfect'
   | 'passive-future'
 
-const TENSES: Record<Tense, { name: string; slug: string; rule: string }> = {
-  'present-simple': { name: 'Present Simple', slug: 'present-simple-vs-continuous', rule: 'Present Simple — звичка, факт, розклад. Після he / she / it дієслово отримує -s.' },
-  'present-simple-neg': { name: 'Present Simple, заперечення', slug: 'present-simple-vs-continuous', rule: 'Заперечення в Present Simple: *don\'t / doesn\'t* + початкова форма. Закінчення -s переходить у *does*, тому після *doesn\'t* дієслово без -s.' },
-  'present-continuous': { name: 'Present Continuous', slug: 'present-simple-vs-continuous', rule: 'Present Continuous — дія триває зараз або це тимчасова ситуація: *am / is / are* + -ing.' },
-  'past-simple': { name: 'Past Simple', slug: 'past-tenses', rule: 'Past Simple — завершена дія в минулому: правильні дієслова + -ed, неправильні — друга форма (V2).' },
-  'past-simple-neg': { name: 'Past Simple, заперечення', slug: 'past-tenses', rule: 'Заперечення в Past Simple: *didn\'t* + початкова форма. Минулий час уже «сидить» у *did*, тому не *didn\'t went*.' },
-  'past-continuous': { name: 'Past Continuous', slug: 'past-tenses', rule: 'Past Continuous — дія тривала в певний момент минулого: *was / were* + -ing.' },
-  'present-perfect': { name: 'Present Perfect', slug: 'present-perfect', rule: 'Present Perfect — результат чи досвід, важливий зараз: *have / has* + третя форма (V3).' },
-  'present-perfect-continuous': { name: 'Present Perfect Continuous', slug: 'present-perfect', rule: 'Present Perfect Continuous — дія почалася в минулому й триває досі: *have / has been* + -ing.' },
-  'past-perfect': { name: 'Past Perfect', slug: 'past-perfect', rule: 'Past Perfect — дія сталася раніше за інший момент у минулому: *had* + третя форма (V3).' },
-  'future-simple': { name: 'Future Simple (will)', slug: 'future-simple-shall-will', rule: 'Future Simple: *will* + початкова форма, для всіх осіб однаково.' },
-  'going-to': { name: 'be going to', slug: 'future-forms', rule: 'План чи намір: *am / is / are going to* + початкова форма.' },
-  'passive-present': { name: 'Present Simple, пасив', slug: 'passive-voice', rule: 'Пасив у Present Simple: *am / is / are* + третя форма (V3). Важливо, що робиться, а не хто.' },
-  'passive-past': { name: 'Past Simple, пасив', slug: 'passive-voice', rule: 'Пасив у Past Simple: *was / were* + третя форма (V3).' },
-  'passive-perfect': { name: 'Present Perfect, пасив', slug: 'passive-voice', rule: 'Пасив у Present Perfect: *have / has been* + третя форма (V3).' },
-  'passive-future': { name: 'Future Simple, пасив', slug: 'passive-voice', rule: 'Пасив у майбутньому: *will be* + третя форма (V3).' },
+// The name and the rule of each tense are messages (drills.tense.<key>, drills.rule.<key>).
+const TENSES: Record<Tense, { key: string; slug: string }> = {
+  'present-simple': { key: 'presentSimple', slug: 'present-simple-vs-continuous' },
+  'present-simple-neg': { key: 'presentSimpleNeg', slug: 'present-simple-vs-continuous' },
+  'present-continuous': { key: 'presentContinuous', slug: 'present-simple-vs-continuous' },
+  'past-simple': { key: 'pastSimple', slug: 'past-tenses' },
+  'past-simple-neg': { key: 'pastSimpleNeg', slug: 'past-tenses' },
+  'past-continuous': { key: 'pastContinuous', slug: 'past-tenses' },
+  'present-perfect': { key: 'presentPerfect', slug: 'present-perfect' },
+  'present-perfect-continuous': { key: 'presentPerfectContinuous', slug: 'present-perfect' },
+  'past-perfect': { key: 'pastPerfect', slug: 'past-perfect' },
+  'future-simple': { key: 'futureSimple', slug: 'future-simple-shall-will' },
+  'going-to': { key: 'goingTo', slug: 'future-forms' },
+  'passive-present': { key: 'passivePresent', slug: 'passive-voice' },
+  'passive-past': { key: 'passivePast', slug: 'passive-voice' },
+  'passive-perfect': { key: 'passivePerfect', slug: 'passive-voice' },
+  'passive-future': { key: 'passiveFuture', slug: 'passive-voice' },
 }
 
 // ---- Forms of a verb ---------------------------------------------------------------------------------------------
@@ -112,21 +114,21 @@ function spellingNote(v: VerbForms, form: Form, used: string): string {
   const b = v.base
   if ((form === 'past' || form === 'participle') && v.irregular) {
     const i = v.irregular
-    return `*${b}* — неправильне дієслово: *${b} → ${i.past.join(' / ')} → ${i.participle.join(' / ')}*.`
+    return t('drills.spelling.irregular', { b, past: i.past.join(' / '), participle: i.participle.join(' / ') })
   }
   if (form === 'past' || form === 'participle') {
-    if (b.endsWith('e')) return `*${b}* закінчується на -e, тож додаємо лише -d: *${used}*.`
-    if (/[^aeiou]y$/.test(b)) return `Приголосна + y → -ied: *${b} → ${used}*.`
-    if (used.endsWith(b.at(-1)! + b.at(-1)! + 'ed')) return `Наголошений склад «приголосна-голосна-приголосна» — кінцева приголосна подвоюється: *${b} → ${used}*.`
-    return `Правильне дієслово: *${b} + -ed → ${used}*.`
+    if (b.endsWith('e')) return t('drills.spelling.e', { b, used })
+    if (/[^aeiou]y$/.test(b)) return t('drills.spelling.y', { b, used })
+    if (used.endsWith(b.at(-1)! + b.at(-1)! + 'ed')) return t('drills.spelling.double', { b, used })
+    return t('drills.spelling.regular', { b, used })
   }
   if (form === 'ing') {
-    if (b.endsWith('ie')) return `-ie → -ying: *${b} → ${used}*.`
-    if (/[^e]e$/.test(b) && !used.includes(b)) return `Німе -e випадає перед -ing: *${b} → ${used}*.`
-    if (used.endsWith(b.at(-1)! + b.at(-1)! + 'ing')) return `Кінцева приголосна подвоюється: *${b} → ${used}*.`
+    if (b.endsWith('ie')) return t('drills.spelling.ie', { b, used })
+    if (/[^e]e$/.test(b) && !used.includes(b)) return t('drills.spelling.silentE', { b, used })
+    if (used.endsWith(b.at(-1)! + b.at(-1)! + 'ing')) return t('drills.spelling.doubleIng', { b, used })
     return ''
   }
-  if (form === 's' && used !== b + 's') return `Після he / she / it: *${b} → ${used}*.`
+  if (form === 's' && used !== b + 's') return t('drills.spelling.s', { b, used })
   return ''
 }
 
@@ -150,17 +152,18 @@ const PARTICLES = new Set('up down out off on in over away back through along ar
 // Main verbs whose forms are also auxiliaries: a group made of them is left alone.
 const AUX_VERBS = new Set(['be', 'have', 'do'])
 
+// Time words of the sentence and the note about each (drills.marker.<key>).
 const TIME_WORDS: [RegExp, string][] = [
-  [/\byesterday\b/i, '*yesterday* — завершений момент у минулому'],
-  [/\b\w+ ago\b/i, '*ago* — «тому», точка в минулому'],
-  [/\blast (night|week|month|year|summer|winter|spring|autumn|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i, '*last …* — минулий завершений період'],
-  [/\bin (1[89]|20)\d\d\b/, 'рік у минулому — завершений час'],
-  [/\b(already|just|yet|ever|never)\b/i, '*already / just / yet / ever / never* — типові маркери Present Perfect'],
-  [/\bsince\b/i, '*since* — «відтоді як», дія триває досі'],
-  [/\bfor (\w+ )?(years?|months?|weeks?|days?|hours?|ages|a long time)\b/i, '*for* + період — як довго триває'],
-  [/\b(now|right now|at the moment|currently)\b/i, '*now / at the moment* — дія відбувається зараз'],
-  [/\b(every|usually|always|often|sometimes|rarely|seldom)\b/i, 'слова частоти — звичка, повторювана дія'],
-  [/\b(tomorrow|next (week|month|year)|soon)\b/i, 'майбутній час у реченні'],
+  [/\byesterday\b/i, 'yesterday'],
+  [/\b\w+ ago\b/i, 'ago'],
+  [/\blast (night|week|month|year|summer|winter|spring|autumn|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b/i, 'last'],
+  [/\bin (1[89]|20)\d\d\b/, 'year'],
+  [/\b(already|just|yet|ever|never)\b/i, 'perfect'],
+  [/\bsince\b/i, 'since'],
+  [/\bfor (\w+ )?(years?|months?|weeks?|days?|hours?|ages|a long time)\b/i, 'for'],
+  [/\b(now|right now|at the moment|currently)\b/i, 'now'],
+  [/\b(every|usually|always|often|sometimes|rarely|seldom)\b/i, 'frequency'],
+  [/\b(tomorrow|next (week|month|year)|soon)\b/i, 'future'],
 ]
 
 interface Group {
@@ -279,12 +282,20 @@ export function formDrill(w: DrillWord): Item | null {
   const g = findGroup(sentence, own?.verb ?? null, own?.particles ?? [], own?.sure ?? false)
   if (!g) return null
   const answer = sentence.slice(g.from, g.to)
-  const t = TENSES[g.tense]
+  const tense = TENSES[g.tense]
+  const tenseName = t(`drills.tense.${tense.key}` as MessageKey)
   const cue = [g.verb.base, ...g.particles].join(' ')
   const isOwn = own?.verb.base === g.verb.base
-  const markers = TIME_WORDS.filter(([re]) => re.test(sentence)).map(([, note]) => note)
+  const markers = TIME_WORDS.filter(([re]) => re.test(sentence)).map(([, key]) => t(`drills.marker.${key}` as MessageKey))
   const spelling = spellingNote(g.verb, g.mainForm, g.main)
-  const why = [t.rule, spelling, markers.length > 0 ? `Підказка в реченні: ${markers[0]}.` : '', `Відповідь: *${answer}*.`].filter(Boolean).join(' ')
+  const why = [
+    t(`drills.rule.${tense.key}` as MessageKey),
+    spelling,
+    markers.length > 0 ? t('drills.why.marker', { marker: markers[0] }) : '',
+    t('drills.why.answer', { answer }),
+  ]
+    .filter(Boolean)
+    .join(' ')
   const accepted = [answer]
   // «will» and «shall» are both right after I / we.
   if (g.tense === 'future-simple' && /^(I|we) /i.test(sentence.slice(Math.max(0, g.from - 3)))) accepted.push(answer.replace(/^will/i, 'shall'))
@@ -297,10 +308,10 @@ export function formDrill(w: DrillWord): Item | null {
     type: 'fill',
     q: `${sentence.slice(0, g.from)}___${sentence.slice(g.to)}`,
     answer: [...new Set(accepted)],
-    hint: `${cue}${isOwn && w.translation ? ` (${w.translation})` : ''} → ${t.name}`,
+    hint: `${cue}${isOwn && w.translation ? ` (${w.translation})` : ''} → ${tenseName}`,
     why,
   }
-  return { slug: t.slug, q }
+  return { slug: tense.slug, q }
 }
 
 /** «Складіть речення» from a short sentence without commas, quotes or brackets (those have several right orders). */
@@ -316,8 +327,8 @@ export function orderDrill(w: DrillWord): Item | null {
       type: 'order',
       words: parts,
       answer: [sentence],
-      hint: `Речення до слова «${w.term}»${w.translation ? ` — ${w.translation}` : ''}`,
-      why: `Звичайний порядок: підмет → присудок → додаток → місце → час. Прислівники частоти стоять перед основним дієсловом. Речення з вашого словника: *${sentence}.*`,
+      hint: w.translation ? t('drills.order.hintTranslation', { term: w.term, translation: w.translation }) : t('drills.order.hint', { term: w.term }),
+      why: t('drills.order.why', { sentence }),
     },
   }
 }

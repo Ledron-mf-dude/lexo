@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
-import { count, WORD_GEN } from '../lib/plural'
+import { t } from '../i18n'
+import { tr } from '../i18n/react'
 import { updateWords, type WordFill, type WordWithTags } from '../lib/queries'
 import { isKnownMissing, lookupOnline } from '../lib/wiktionary'
 import { loadWordDetails } from '../lib/wordDetails'
@@ -32,9 +33,9 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
   if (state === 'finished' && run) {
     return (
       <p className="glass rounded-2xl p-4 text-sm text-good">
-        Готово: транскрипцію й вимову додано до {count(run.found, WORD_GEN)}.
-        {run.done - run.found - run.failed > 0 && <span className="text-white/60"> У Wiktionary не знайшлося {count(run.done - run.found - run.failed, WORD_GEN)}.</span>}
-        {run.failed > 0 && <span className="text-white/60"> Не вдалося перевірити {count(run.failed, WORD_GEN)} (мережа), спробуйте пізніше.</span>}
+        {t('pronunciation.done', { n: run.found })}
+        {run.done - run.found - run.failed > 0 && <span className="text-white/60"> {t('pronunciation.notFound', { n: run.done - run.found - run.failed })}</span>}
+        {run.failed > 0 && <span className="text-white/60"> {t('pronunciation.failed', { n: run.failed })}</span>}
       </p>
     )
   }
@@ -103,9 +104,9 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
   return (
     <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-2xl p-4">
       <div className="min-w-0 flex-1">
-        <p className="font-medium">Транскрипція і вимова</p>
+        <p className="font-medium">{t('pronunciation.title')}</p>
         <p className="text-sm text-white/60">
-          Для {count(todo.length, WORD_GEN)} ще немає транскрипції. Візьмемо її з Wiktionary разом із записом вимови живим голосом і частиною мови; словам, яких немає у вбудованому словнику, додамо й пояснення з прикладом. Заповнюються тільки порожні поля.
+          {t('pronunciation.text', { n: todo.length })}
         </p>
         {state === 'running' && run && (
           <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/10">
@@ -114,20 +115,22 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
         )}
         {error && <p className="mt-1 text-sm text-bad">{error}</p>}
         <p className="mt-1 text-xs text-white/50">
-          Дані:{' '}
-          <a href="https://en.wiktionary.org" target="_blank" rel="noreferrer" className="hover:text-white/60">
-            Wiktionary
-          </a>{' '}
-          (CC BY-SA), записи — Wikimedia Commons.
+          {tr('pronunciation.source', {
+            link: (s) => (
+              <a href="https://en.wiktionary.org" target="_blank" rel="noreferrer" className="hover:text-white/60">
+                {s}
+              </a>
+            ),
+          })}
         </p>
       </div>
       {state === 'running' ? (
         <button onClick={() => (stop.current = true)} className="btn-ghost w-full sm:w-auto">
-          Зупинити · {run ? `${run.done} / ${run.total}` : '…'}
+          {t('pronunciation.stop', { progress: run ? `${run.done} / ${run.total}` : '…' })}
         </button>
       ) : (
         <button onClick={start} className="btn-primary w-full sm:w-auto">
-          Додати з Wiktionary
+          {t('pronunciation.start')}
         </button>
       )}
     </div>

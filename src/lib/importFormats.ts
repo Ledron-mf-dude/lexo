@@ -6,6 +6,8 @@
  * - JSON (an array of objects or pairs), and plain text pasted from anywhere ("word - translation" per line).
  */
 
+import { t } from '../i18n'
+
 export interface ImportedWord {
   term: string
   translation: string
@@ -107,7 +109,7 @@ function tableToRows(table: string[][], clean: (v: string) => string = (v) => v.
       const englishFirst = /english|англійськ/i.test(r[0])
       return { term: clean(englishFirst ? r[2] : r[3]), translation: clean(englishFirst ? r[3] : r[2]), definition: '', example: '', tagNames: [] }
     })
-    return { rows, format: 'Google Перекладач' }
+    return { rows, format: t('importFormats.googleTranslate') }
   }
   const header = headerColumns(table[0])
   const cols = header ?? { term: 0, translation: 1, definition: 2, example: 3, tags: -1 }
@@ -166,11 +168,11 @@ export function parseText(text: string): { rows: Row[]; format: string } {
   const lines = clean.split(/\r?\n/).filter((l) => l.trim() !== '')
   if (lines[0]?.startsWith('#separator') || lines[0]?.startsWith('#html')) return { rows: parseAnkiText(lines), format: 'Anki (.txt)' }
   const sep = detectSeparator(lines)
-  if (!sep) throw new Error('Не вдалося розпізнати, де слово, а де переклад. Потрібні два стовпці через табуляцію, «;», «,» або « - ».')
+  if (!sep) throw new Error(t('importFormats.noSeparator'))
   // Word lists like "cat - кіт" split only at the first dash: translations may contain dashes too.
   const table = /^[\t;|,]$/.test(sep) ? parseRows(clean, sep) : lines.map((l) => [l.slice(0, l.indexOf(sep)), l.slice(l.indexOf(sep) + sep.length)])
   const { rows, format } = tableToRows(table)
-  return { rows, format: format ?? (sep === '\t' ? 'TSV / Quizlet' : /^[;,]$/.test(sep) ? 'CSV' : 'Текстовий список') }
+  return { rows, format: format ?? (sep === '\t' ? 'TSV / Quizlet' : /^[;,]$/.test(sep) ? 'CSV' : t('importFormats.textList')) }
 }
 
 // ---- JSON --------------------------------------------------------------------------------------------------
@@ -178,7 +180,7 @@ export function parseText(text: string): { rows: Row[]; format: string } {
 export function parseJson(text: string): Row[] {
   let data = JSON.parse(text) as unknown
   if (data && !Array.isArray(data) && typeof data === 'object') data = Object.values(data as object).find(Array.isArray) ?? []
-  if (!Array.isArray(data)) throw new Error('У JSON немає списку слів.')
+  if (!Array.isArray(data)) throw new Error(t('importFormats.noJsonList'))
   const items = data as unknown[]
   if (items.every(Array.isArray)) return tableToRows((items as unknown[][]).map((r) => r.map((c) => String(c ?? '')))).rows
   // Objects are read one by one: different entries may name the same field differently ("translation" / "meaning").
@@ -209,7 +211,7 @@ export async function parseXlsx(buffer: ArrayBuffer): Promise<Row[]> {
     .filter((p) => /^xl\/worksheets\/sheet\d+\.xml$/.test(p))
     .sort((a, b) => Number(a.match(/\d+/)![0]) - Number(b.match(/\d+/)![0]))[0]
   const sheet = sheetPath ? xml(sheetPath) : null
-  if (!sheet) throw new Error('У файлі Excel не знайдено аркуша.')
+  if (!sheet) throw new Error(t('importFormats.noSheet'))
   const colIndex = (ref: string) => [...ref.replace(/\d+/g, '')].reduce((n, ch) => n * 26 + ch.charCodeAt(0) - 64, 0) - 1
   const table = [...sheet.getElementsByTagName('row')].map((row) => {
     const out: string[] = []
@@ -239,7 +241,7 @@ export async function parseApkg(buffer: ArrayBuffer): Promise<Row[]> {
     const { decompress } = await import('fzstd')
     bytes = decompress(files['collection.anki21b'])
   } else bytes = files['collection.anki21'] ?? files['collection.anki2']
-  if (!bytes) throw new Error('Це не колода Anki: у файлі немає колекції.')
+  if (!bytes) throw new Error(t('importFormats.notAnki'))
 
   const SQL = await initSqlJs({ locateFile: () => wasmUrl })
   const db = new SQL.Database(bytes)
@@ -307,7 +309,7 @@ export async function parseFiles(files: File[]): Promise<ParseResult> {
       groups.push(await parseXlsx(await file.arrayBuffer()))
       formats.push('Excel')
     } else if (ext === 'xls') {
-      throw new Error('Старий формат .xls не підтримується: збережіть файл як .xlsx або CSV.')
+      throw new Error(t('importFormats.xls'))
     } else if (ext === 'json') {
       groups.push(parseJson(await file.text()))
       formats.push('JSON')

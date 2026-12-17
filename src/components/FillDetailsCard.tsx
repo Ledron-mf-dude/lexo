@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { count, WORD_GEN } from '../lib/plural'
+import { t } from '../i18n'
 import { useFillDetails, type WordWithTags } from '../lib/queries'
 import { fillFor, loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
 
@@ -25,7 +25,7 @@ export default function FillDetailsCard({ words }: { words: WordWithTags[] }) {
   }, [dict, words])
 
   if (fill.isSuccess) {
-    return <p className="glass rounded-2xl p-4 text-sm text-good">Готово: пояснення й приклади додано до {count(fill.data, WORD_GEN)}.</p>
+    return <p className="glass rounded-2xl p-4 text-sm text-good">{t('fillDetails.done', { n: fill.data })}</p>
   }
   if (fills.length === 0) return null
 
@@ -33,9 +33,9 @@ export default function FillDetailsCard({ words }: { words: WordWithTags[] }) {
   return (
     <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-2xl p-4">
       <div className="min-w-0 flex-1">
-        <p className="font-medium">Доповнити пояснення й приклади</p>
+        <p className="font-medium">{t('fillDetails.title')}</p>
         <p className="text-sm text-white/60">
-          {withoutBoth > 0 ? `У ${count(withoutBoth, WORD_GEN)} немає ні пояснення, ні прикладу. ` : ''}Для {count(fills.length, WORD_GEN)} є пояснення простою англійською і приклад. Заповнюються тільки порожні поля. Після цього запрацюють вправи «Слово в реченні» і «Слово ↔ пояснення».
+          {withoutBoth > 0 ? t('fillDetails.textMissing', { missing: withoutBoth, n: fills.length }) : t('fillDetails.text', { n: fills.length })}
         </p>
         {fill.error && <p className="mt-1 text-sm text-bad">{(fill.error as Error).message}</p>}
       </div>
@@ -44,7 +44,7 @@ export default function FillDetailsCard({ words }: { words: WordWithTags[] }) {
         disabled={fill.isPending}
         className="btn-primary w-full sm:w-auto"
       >
-        {fill.isPending ? (progress ? `${progress[0]} / ${progress[1]}` : 'Зберігаю…') : 'Доповнити'}
+        {fill.isPending ? (progress ? `${progress[0]} / ${progress[1]}` : t('fillDetails.saving')) : t('fillDetails.button')}
       </button>
     </div>
   )

@@ -2,7 +2,8 @@ import { useEffect, useState, type FormEvent } from 'react'
 import type { WordInput } from '../lib/queries'
 import { playRecording, speak } from '../lib/speech'
 import { lookupOnline, posLabel, type OnlineEntry } from '../lib/wiktionary'
-import { BUILT_IN, loadTopicDictionary, suggestTags, type TopicDictionary } from '../lib/tagTaxonomy'
+import { BUILT_IN, loadTopicDictionary, suggestTags, tagLabel, type TopicDictionary } from '../lib/tagTaxonomy'
+import { t } from '../i18n'
 import { fillFor, loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
 import { langConfig, studyLang } from '../lib/lang'
 import { hasArticles, splitTerm } from '../lib/study'
@@ -42,7 +43,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
   useEffect(() => {
     if (lookupTerm.length < 2 || !navigator.onLine) return
     let live = true
-    const t = setTimeout(() => {
+    const timer = setTimeout(() => {
       lookupOnline(lookupTerm).then(
         (entry) => live && setOnline({ term: lookupTerm, entry }),
         () => {}, // offline or Wiktionary unavailable: the form works as before
@@ -50,7 +51,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
     }, 600)
     return () => {
       live = false
-      clearTimeout(t)
+      clearTimeout(timer)
     }
   }, [lookupTerm])
 
@@ -75,7 +76,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
 
   // Tags that fit the word (known words from the topic dictionary, others by their shape), minus those already added.
   const suggested = form.term.trim() ? suggestTags(form.term, dict).filter((n) => !form.tagNames.includes(n)) : []
-  const allNames = [...new Set([...suggestions, ...Object.values(BUILT_IN).map((t) => t.name)])]
+  const allNames = [...new Set([...suggestions, ...Object.values(BUILT_IN).map((tag) => tag.name)])]
 
   function set<K extends keyof WordInput>(key: K, value: WordInput[K]) {
     setForm((f) => ({ ...f, [key]: value }))
@@ -94,11 +95,11 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         onClick={(e) => e.stopPropagation()}
         className="dialog max-w-lg space-y-3"
       >
-        <h2 className="text-xl font-light">{initial?.id ? 'Редагувати слово' : 'Нове слово'}</h2>
+        <h2 className="text-xl font-light">{initial?.id ? t('wordForm.editTitle') : t('wordForm.newTitle')}</h2>
         <input
           required
           autoFocus
-          placeholder={hasArticles ? `Слово (можна з артиклем: ${langConfig.articles?.[0]} …)` : 'Слово'}
+          placeholder={hasArticles ? t('wordForm.termWithArticle', { article: langConfig.articles?.[0] ?? '' }) : t('wordForm.term')}
           value={form.term}
           onChange={(e) => set('term', e.target.value)}
           onFocus={() => setTyping('term')}
@@ -108,8 +109,8 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         {typing === 'term' && <CharBar className="mx-0! px-0!" />}
         {hasArticles && (
           <div className="flex gap-2">
-            <select value={article} onChange={(e) => set('article', e.target.value)} aria-label="Рід (артикль)" className="field w-auto shrink-0">
-              <option value="">не іменник</option>
+            <select value={article} onChange={(e) => set('article', e.target.value)} aria-label={t('wordForm.gender')} className="field w-auto shrink-0">
+              <option value="">{t('wordForm.notNoun')}</option>
               {langConfig.articles?.map((a) => (
                 <option key={a} value={a}>
                   {a}
@@ -118,12 +119,12 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
             </select>
             {article && (
               <input
-                placeholder="Множина (необов'язково)"
+                placeholder={t('wordForm.pluralPlaceholder')}
                 value={plural}
                 onChange={(e) => set('plural', e.target.value)}
                 onFocus={() => setTyping('term')}
                 lang={studyLang}
-                aria-label="Множина"
+                aria-label={t('wordForm.plural')}
                 className="field min-w-0 flex-1"
               />
             )}
@@ -131,7 +132,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         )}
         <input
           required
-          placeholder="Переклад"
+          placeholder={t('wordForm.translation')}
           value={form.translation}
           onChange={(e) => set('translation', e.target.value)}
           className="field"
@@ -144,9 +145,9 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
               type="button"
               onClick={() => (audio ? playRecording(audio, term) : speak(term))}
               className="rounded-full px-2 py-0.5 text-accent hover:bg-accent/10"
-              aria-label={`Прослухати «${term}»`}
+              aria-label={t('wordForm.listenLabel', { term })}
             >
-              ▶ {audio ? 'запис вимови' : 'прослухати'}
+              ▶ {audio ? t('wordForm.recording') : t('wordForm.listen')}
             </button>
             {entry && (
               <a href={entry.page} target="_blank" rel="noreferrer" className="ml-auto text-xs text-white/50 hover:text-white/60">
@@ -161,20 +162,22 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
             onClick={() => setForm((f) => ({ ...f, definition: fill.definition ?? f.definition, example: fill.example ?? f.example }))}
             className="text-left text-sm text-accent hover:underline"
           >
-            ↳ Підставити {fill.definition && fill.example ? 'пояснення й приклад' : fill.definition ? 'пояснення' : 'приклад'}
-            {fromWiktionary ? (local ? ' зі словника та Wiktionary' : ' з Wiktionary') : ' зі словника'}
+            {t('wordForm.fill', {
+              what: fill.definition && fill.example ? 'both' : fill.definition ? 'definition' : 'example',
+              from: fromWiktionary ? (local ? 'both' : 'wiktionary') : 'dictionary',
+            })}
           </button>
         )}
         <textarea
           rows={2}
-          placeholder={`Пояснення ${langConfig.forms.instr} простими словами (необов'язково)`}
+          placeholder={t('wordForm.definition', { lang: studyLang })}
           value={form.definition}
           onChange={(e) => set('definition', e.target.value)}
           className="field"
         />
         <textarea
           rows={2}
-          placeholder="Приклад речення (необов'язково)"
+          placeholder={t('wordForm.example')}
           value={form.example}
           onChange={(e) => set('example', e.target.value)}
           onFocus={() => setTyping('example')}
@@ -184,7 +187,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         {typing === 'example' && <CharBar className="mx-0! px-0!" />}
         <textarea
           rows={2}
-          placeholder="Асоціація або підказка: як запам'ятати (необов'язково)"
+          placeholder={t('wordForm.note')}
           value={form.note ?? ''}
           onChange={(e) => set('note', e.target.value)}
           className="field"
@@ -193,7 +196,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         <TagInput value={form.tagNames} onChange={(tags) => set('tagNames', tags)} suggestions={allNames} />
         {suggested.length > 0 && (
           <div className="flex flex-wrap items-center gap-1.5 text-sm">
-            <span className="text-xs text-white/55">Підходять:</span>
+            <span className="text-xs text-white/55">{t('wordForm.suggested')}</span>
             {suggested.map((name) => (
               <button
                 key={name}
@@ -201,7 +204,7 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
                 onClick={() => set('tagNames', [...form.tagNames, name])}
                 className="rounded-full border border-dashed border-accent/40 px-2.5 py-0.5 text-xs text-accent/90 hover:bg-accent/10"
               >
-                + {name}
+                + {tagLabel(name)}
               </button>
             ))}
           </div>
@@ -209,10 +212,10 @@ export default function WordForm({ initial, suggestions, saving, error, onSubmit
         {error && <p className="text-sm text-bad">{error}</p>}
         <div className="flex justify-end gap-2 pt-2">
           <button type="button" onClick={onCancel} className="btn-ghost">
-            Скасувати
+            {t('wordForm.cancel')}
           </button>
           <button disabled={saving} className="btn-primary">
-            {saving ? 'Збереження…' : 'Зберегти'}
+            {saving ? t('wordForm.saving') : t('wordForm.save')}
           </button>
         </div>
       </form>

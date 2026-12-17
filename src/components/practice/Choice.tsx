@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect, useState } from 'react'
 import { useSpeakOnShow } from '../../lib/speech'
 import type { Grade } from '../../lib/sm2'
@@ -29,8 +30,8 @@ export default function Choice({ card, onGrade }: Props) {
   useEffect(() => {
     if (!answered) return
     if (isRight) {
-      const t = setTimeout(() => onGrade('good'), 900)
-      return () => clearTimeout(t)
+      const timer = setTimeout(() => onGrade('good'), 900)
+      return () => clearTimeout(timer)
     }
   }, [answered, isRight, onGrade])
 
@@ -59,7 +60,7 @@ export default function Choice({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-56 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-3">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Оберіть переклад</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.choice.prompt')}</p>
           <p className="flex items-center justify-center gap-2 text-4xl font-light tracking-tight break-words">
             {termLabel(card.word)}
             <SpeakButton text={card.word.term} />
@@ -83,7 +84,7 @@ export default function Choice({ card, onGrade }: Props) {
 
       {answered && !isRight && (
         <button onClick={() => onGrade('again', picked ?? undefined)} className="btn-primary w-full">
-          Далі
+          {t('ex.next')}
         </button>
       )}
     </div>

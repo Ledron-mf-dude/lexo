@@ -3,10 +3,27 @@
  * WebAssembly worker. Its script and the language models (about 4 MB per language) are downloaded from the jsDelivr CDN
  * on first use and kept in the browser's cache, so the library is loaded only when the dialog needs it.
  */
+import { t } from '../i18n'
+import { langConfig } from './lang'
+import { nativeLang, type Native } from './native'
 import type { Cell, OcrLine } from './wordList'
 
-/** Tesseract models joined by `+`: the study language's (lib/lang.ts `ocr`) and `ukr`. */
+/** Tesseract models joined by `+`: the study language's (lib/lang.ts `ocr`) and the reader's language's. */
 export type OcrLanguages = string
+
+/** The Tesseract model of each reader's language (lib/native.ts). */
+const NATIVE_MODELS: Record<Native, string> = { uk: 'ukr', en: 'eng', de: 'deu', es: 'spa' }
+
+/**
+ * The models for a word list: the study language's and the reader's, one model when they are the same. With the
+ * study language's model alone a Ukrainian translation column is read as Latin gibberish, which is hard to tell from
+ * words; the Ukrainian model also reads Russian letters well enough to skip them.
+ */
+export function ocrLanguages(): OcrLanguages {
+  const study = langConfig.ocr
+  const native = NATIVE_MODELS[nativeLang()]
+  return study === native ? study : `${study}+${native}`
+}
 
 export interface OcrProgress {
   /** «load»: the library and the language models; «read»: the recognition itself. */
@@ -57,7 +74,7 @@ export async function prepareImage(file: Blob): Promise<HTMLCanvasElement> {
   canvas.width = Math.max(1, Math.round(img.width * scale))
   canvas.height = Math.max(1, Math.round(img.height * scale))
   const ctx = canvas.getContext('2d', { willReadFrequently: true })
-  if (!ctx) throw new Error('Браузер не дає обробити картинку.')
+  if (!ctx) throw new Error(t('ocr.noCanvas'))
   ctx.fillStyle = '#fff' // a transparent PNG would turn black
   ctx.fillRect(0, 0, canvas.width, canvas.height)
   ctx.drawImage(img.source, 0, 0, canvas.width, canvas.height)
@@ -125,7 +142,7 @@ export async function createOcr(langs: OcrLanguages, onProgress: (p: OcrProgress
       logger: (m) => onProgress({ stage: m.status === 'recognizing text' ? 'read' : 'load', fraction: m.progress }),
     })
   } catch {
-    throw new Error('Не вдалося завантажити модуль розпізнавання. При першому запуску потрібен інтернет (близько 5–10 МБ, далі це зберігається в браузері).')
+    throw new Error(t('ocr.loadFailed'))
   }
   // Spaces between columns stay wide, so the cells can be told apart.
   await worker.setParameters({ preserve_interword_spaces: '1' })

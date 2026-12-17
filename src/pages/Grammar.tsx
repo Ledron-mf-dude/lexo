@@ -7,9 +7,9 @@ import { exerciseIds } from '../lib/exercises'
 import { allMistakes, useExerciseLog } from '../lib/exerciseLog'
 import { LEVELS, SHORTS, articles, categories, courseStep, levelCounts, loadTextSearch, searchArticles, startLevel, textSearchReady, type Article, type Hit, type Level } from '../lib/grammar'
 import { buildRoute, loadPlacement, topicProgress, topicStatus } from '../lib/learningPath'
-import { ARTICLE, count } from '../lib/plural'
 import { useTitle } from '../lib/useTitle'
 import { langKey, lp } from '../lib/lang'
+import { t } from '../i18n'
 
 /** Per-topic exercise progress shown on each row: questions whose latest answer was right, out of all. */
 type Progress = Map<string, { mastered: number; total: number; attempted: number }>
@@ -38,7 +38,7 @@ function saveOpen(groups: string[]) {
 }
 
 export default function Grammar() {
-  useTitle('Граматика')
+  useTitle(t('nav.grammar'))
   const [params, setParams] = useSearchParams()
   const q = params.get('q') ?? ''
   const level = (LEVELS as readonly string[]).includes(params.get('level') ?? '') ? (params.get('level') as Level) : null
@@ -138,7 +138,7 @@ export default function Grammar() {
   return (
     <section className="space-y-5">
       <h1 className="text-2xl font-light tracking-tight sm:text-3xl">
-        Граматика <span className="text-lg text-white/55">{articles.length}</span>
+        {t('nav.grammar')} <span className="text-lg text-white/55">{articles.length}</span>
       </h1>
 
       <input
@@ -147,27 +147,27 @@ export default function Grammar() {
         enterKeyHint="search"
         value={q}
         onChange={(e) => update({ q: e.target.value || null })}
-        placeholder={coarse ? 'Пошук за назвою чи темою' : 'Пошук за назвою чи темою  ·  натисніть /'}
+        placeholder={coarse ? t('grammar.search') : t('grammar.searchKey')}
         className="field"
       />
 
       <div className="relative flex flex-wrap items-center gap-2">
-        <div className="segmented" role="group" aria-label="Рівень">
+        <div className="segmented" role="group" aria-label={t('grammar.levelGroup')}>
           <button onClick={() => update({ level: null })} data-on={level === null}>
-            Усі рівні
+            {t('grammar.allLevels')}
           </button>
           {/* Only levels that have topics: a language being written (German, A1 only) shows just those. */}
           {LEVELS.filter((l) => levelCounts[l] > 0 || level === l).map((l) => (
-            <button key={l} onClick={() => update({ level: level === l ? null : l })} data-on={level === l} title={count(levelCounts[l], ARTICLE)}>
+            <button key={l} onClick={() => update({ level: level === l ? null : l })} data-on={level === l} title={t('grammar.levelArticles', { n: levelCounts[l] })}>
               {l}
             </button>
           ))}
         </div>
         <SelectMenu
-          label="Тема"
+          label={t('grammar.topic')}
           value={category}
           width="sm:w-80"
-          options={[{ value: null, label: 'Усі теми', count: articles.length }, ...categories.map((c) => ({ value: c.name, label: c.name, count: c.count }))]}
+          options={[{ value: null, label: t('grammar.allTopics'), count: articles.length }, ...categories.map((c) => ({ value: c.name, label: c.name, count: c.count }))]}
           onChange={(v) => update({ cat: v })}
         />
       </div>
@@ -187,17 +187,17 @@ export default function Grammar() {
       {!searching && (
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-white/60">
           <span>
-            {filtered ? `Показано ${shown} з ${articles.length}` : count(articles.length, ARTICLE)}
+            {filtered ? t('grammar.shown', { n: shown, total: articles.length }) : t('grammar.total', { n: articles.length })}
             {filtered && (
               <button onClick={() => update({ level: null, cat: null })} className="ml-3 text-accent hover:underline">
-                скинути фільтри
+                {t('grammar.resetFilters')}
               </button>
             )}
           </span>
-          <div className="segmented" role="group" aria-label="Групувати">
+          <div className="segmented" role="group" aria-label={t('grammar.groupBy')}>
             {(['category', 'level'] as const).map((v) => (
               <button key={v} onClick={() => update({ view: v === 'category' ? null : v })} data-on={view === v}>
-                {v === 'category' ? 'За темами' : 'За рівнями'}
+                {v === 'category' ? t('grammar.byTopic') : t('grammar.byLevel')}
               </button>
             ))}
           </div>
@@ -206,21 +206,21 @@ export default function Grammar() {
 
       {shown === 0 && (
         <p className="glass rounded-3xl p-8 text-center text-white/50">
-          {searching ? `Нічого не знайдено за запитом «${q}».` : 'Немає статей за цими фільтрами.'}
+          {searching ? t('grammar.notFound', { q }) : t('grammar.noArticles')}
         </p>
       )}
 
       {searching ? (
         <>
           {primary.length > 0 && (
-            <Section title="За назвою та темою" count={primary.length}>
+            <Section title={t('grammar.byTitle')} count={primary.length}>
               {primary.map((h) => (
                 <ArticleRow key={h.article.slug} hit={h} progress={progress.get(h.article.slug)} showCategory />
               ))}
             </Section>
           )}
           {textHits.length > 0 && (
-            <Section title="Згадується в тексті статей" count={textHits.length} muted>
+            <Section title={t('grammar.inText')} count={textHits.length} muted>
               {textHits.map((h) => (
                 <ArticleRow key={h.article.slug} hit={h} progress={progress.get(h.article.slug)} showCategory />
               ))}
@@ -231,7 +231,7 @@ export default function Grammar() {
         groups.map(([name, items]) => (
           <Section
             key={name}
-            title={view !== 'level' ? name : name === SHORTS ? `${SHORTS} · поза рівнями` : `Рівень ${name}${name === studyLevel ? ' · ваш' : ''}`}
+            title={view !== 'level' ? name : name === SHORTS ? t('grammar.shortsGroup') : name === studyLevel ? t('grammar.levelYours', { level: name }) : t('grammar.level', { level: name })}
             count={items.length}
             learned={items.filter((h) => topicStatus(progress.get(h.article.slug)) === 'done').length}
             open={isOpen(name)}
@@ -263,7 +263,7 @@ function Section({ title, count, muted, learned, open = true, onToggle, children
   const heading = (
     <>
       {title} <span className="text-white/50">{count}</span>
-      {learned !== undefined && learned > 0 && <span className="ml-2 tracking-normal text-good normal-case">засвоєно {learned}</span>}
+      {learned !== undefined && learned > 0 && <span className="ml-2 tracking-normal text-good normal-case">{t('grammar.learned', { n: learned })}</span>}
     </>
   )
   return (
@@ -301,13 +301,13 @@ function ArticleRow({ hit, progress, showCategory }: { hit: Hit; progress?: { ma
         {showCategory && <p className="text-xs text-white/55">{article.category}</p>}
         {snippet && <p className="mt-1 text-sm text-white/60">{snippet}</p>}
         {progress && progress.attempted > 0 && (
-          <div className="mt-2.5 flex items-center gap-2 text-xs text-white/55" title="Запитання, на які остання відповідь була правильною. Тема засвоєна від 80%.">
+          <div className="mt-2.5 flex items-center gap-2 text-xs text-white/55" title={t('grammar.progressHint')}>
             <div className="h-1 flex-1 overflow-hidden rounded-full bg-white/8">
               <div className={`h-full rounded-full ${done ? 'bg-good' : 'bg-accent-alt'}`} style={{ width: `${(progress.mastered / progress.total) * 100}%` }} />
             </div>
             {/* Unseen questions come first in the next round, so this shows where there is still something new. */}
-            {unseen > 0 && <span className="shrink-0 text-accent">нових {unseen}</span>}
-            <span className={`tabular-nums ${done ? 'text-good' : ''}`}>{done ? '✓ засвоєно' : `${progress.mastered} / ${progress.total}`}</span>
+            {unseen > 0 && <span className="shrink-0 text-accent">{t('grammar.new', { n: unseen })}</span>}
+            <span className={`tabular-nums ${done ? 'text-good' : ''}`}>{done ? t('grammar.done') : `${progress.mastered} / ${progress.total}`}</span>
           </div>
         )}
       </Link>

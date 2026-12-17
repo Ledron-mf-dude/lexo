@@ -6,6 +6,8 @@ import { bySlug, loadArticle } from '../lib/grammar'
 import { ruleSectionIndex } from '../lib/ruleFinder'
 import ArticleMarkdown from './ArticleMarkdown'
 import { lp } from '../lib/lang'
+import { t } from '../i18n'
+import UkOnlyNote from './UkOnlyNote'
 
 /**
  * «Правило» during a quiz: the article section that explains the question, over the quiz, so the deck is not lost.
@@ -43,7 +45,7 @@ export default function RuleSheet({ slug, q, onClose }: { slug: string; q: Quest
 
   if (!article || sections.length === 0) return null
   return (
-    <div className="fixed inset-0 z-30 flex items-end justify-center bg-black/60 sm:items-center sm:p-6" onClick={onClose} role="dialog" aria-modal="true" aria-label="Правило">
+    <div className="fixed inset-0 z-30 flex items-end justify-center bg-black/60 sm:items-center sm:p-6" onClick={onClose} role="dialog" aria-modal="true" aria-label={t('rule.title')}>
       <div
         ref={panel}
         onClick={(e) => e.stopPropagation()}
@@ -51,10 +53,11 @@ export default function RuleSheet({ slug, q, onClose }: { slug: string; q: Quest
       >
         <div className="flex items-start justify-between gap-3">
           <p className="min-w-0 text-sm text-white/50">{article.title}</p>
-          <button onClick={onClose} aria-label="Закрити правило" className="-m-2 grid size-10 shrink-0 place-items-center text-white/50 hover:text-white">
+          <button onClick={onClose} aria-label={t('rule.close')} className="-m-2 grid size-10 shrink-0 place-items-center text-white/50 hover:text-white">
             ✕
           </button>
         </div>
+        <UkOnlyNote className="-mt-2" />
         {sections.length > 1 && (
           <div className="chip-row">
             {sections.map((s, i) => (
@@ -67,10 +70,10 @@ export default function RuleSheet({ slug, q, onClose }: { slug: string; q: Quest
         <ArticleMarkdown body={sections[index].body} />
         <div className="flex gap-2 *:flex-1">
           <Link to={lp(`/grammar/${slug}`)} className="btn-ghost text-center">
-            Уся стаття
+            {t('rule.article')}
           </Link>
           <button onClick={onClose} className="btn-primary">
-            Назад до вправи
+            {t('rule.back')}
           </button>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useState } from 'react'
 import type { WordWithTags } from '../../lib/queries'
 import type { Card } from '../../lib/session'
@@ -91,7 +92,7 @@ export default function Passage({ card, onDone }: Props) {
   return (
     <div className="space-y-4">
       <div className="glass space-y-3 rounded-[2rem] p-5 sm:p-7">
-        <p className="text-xs tracking-widest text-white/55 uppercase">Вставте слова в текст</p>
+        <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.passage.prompt')}</p>
         <ol className="space-y-3 text-lg leading-9">
           {items.map((it, i) => (
             <li key={it.word.id} className="flex gap-2">
@@ -129,11 +130,11 @@ export default function Passage({ card, onDone }: Props) {
 
       {checked ? (
         <button onClick={finish} className="btn-primary w-full">
-          Далі
+          {t('ex.next')}
         </button>
       ) : (
         <button onClick={() => setChecked(true)} disabled={!full} className="btn-primary w-full">
-          Перевірити
+          {t('ex.check')}
         </button>
       )}
     </div>

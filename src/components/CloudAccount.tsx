@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { CHANGE, count } from '../lib/plural'
+import { fmtDate, fmtTime, t } from '../i18n'
+import { tr } from '../i18n/react'
 import { isPersistent } from '../lib/store/local'
-import { resolveConflict, signIn, signOut, syncNow, useSync, type OwnerInfo, type SyncState } from '../lib/store/sync'
+import { resolveConflict, signIn, signOut, syncErrorText, syncNow, useSync, type OwnerInfo, type SyncState } from '../lib/store/sync'
 
 /** The account card of the Account page: sign-in with Google, the account, sync state, sign-out. */
 export default function CloudAccount() {
@@ -12,14 +13,15 @@ export default function CloudAccount() {
 }
 
 function who(o: OwnerInfo) {
-  return o.email ?? o.name ?? 'іншого акаунта'
+  return o.email ?? o.name ?? t('cloud.otherAccount')
 }
 
-function when(ms: number) {
+/** «Синхронізовано сьогодні о 14:05.» / «Синхронізовано 3 грудня о 14:05.» */
+function syncedAt(ms: number) {
   const d = new Date(ms)
-  const time = d.toLocaleTimeString('uk-UA', { hour: '2-digit', minute: '2-digit' })
-  if (d.toDateString() === new Date().toDateString()) return `сьогодні о ${time}`
-  return `${d.toLocaleDateString('uk-UA', { day: 'numeric', month: 'long' })} о ${time}`
+  const time = fmtTime(d)
+  if (d.toDateString() === new Date().toDateString()) return t('cloud.syncedToday', { time })
+  return t('cloud.syncedOn', { date: fmtDate(d, { day: 'numeric', month: 'long' }), time })
 }
 
 /** Runs an action with a busy flag and shows its error. */
@@ -32,7 +34,7 @@ function useAction() {
     try {
       await fn()
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Щось пішло не так. Спробуйте ще раз.')
+      setError(e instanceof Error ? e.message : t('cloud.error.generic'))
     } finally {
       setBusy(false)
     }
@@ -45,31 +47,29 @@ function Guest({ state }: { state: SyncState }) {
   const owner = state.owner
   return (
     <div className="glass space-y-3 rounded-3xl p-6">
-      <h2 className="text-lg font-light">Дані на цьому пристрої</h2>
-      <p className="text-sm text-white/55">
-        {isPersistent()
-          ? 'Вхід не потрібен: слова, прогрес і відповіді зберігаються в цьому браузері й працюють без мережі.'
-          : 'Браузер не дозволяє зберігати дані (можливо, це приватне вікно): після закриття вкладки слова й прогрес зникнуть.'}
-      </p>
+      <h2 className="text-lg font-light">{t('cloud.guestTitle')}</h2>
+      <p className="text-sm text-white/55">{isPersistent() ? t('cloud.guestStored') : t('cloud.guestMemory')}</p>
       {state.available ? (
         state.loading ? (
-          <p className="text-sm text-white/55">Відновлюємо вхід…</p>
+          <p className="text-sm text-white/55">{t('cloud.restoring')}</p>
         ) : (
           <>
             <p className="text-sm text-white/55">
               {owner
-                ? `Тут лишилися дані акаунта ${who(owner)}. Увійдіть ним знову, щоб синхронізувати зміни${state.pending > 0 ? ` (не відправлено: ${count(state.pending, CHANGE)})` : ''}.`
-                : 'Увійдіть через Google, щоб мати резервну копію в хмарі й ті самі слова та прогрес на телефоні й комп’ютері. Усе, що вже є на пристрої, перейде в акаунт.'}
+                ? state.pending > 0
+                  ? t('cloud.ownerLeftPending', { who: who(owner), n: state.pending })
+                  : t('cloud.ownerLeft', { who: who(owner) })
+                : t('cloud.signInHint')}
             </p>
             <button onClick={() => void run(signIn)} disabled={busy} className="btn-primary">
-              {state.fake ? 'Увійти (тестова хмара)' : 'Увійти через Google'}
+              {state.fake ? t('cloud.signInFake') : t('cloud.signIn')}
             </button>
           </>
         )
       ) : (
-        <p className="text-xs text-white/45">Вхід і синхронізація між пристроями в цій збірці не налаштовані.</p>
+        <p className="text-xs text-white/45">{t('cloud.notConfigured')}</p>
       )}
-      {(error ?? state.error) && <p className="text-sm text-bad">{error ?? state.error}</p>}
+      {(error ?? state.error) && <p className="text-sm text-bad">{error ?? syncErrorText(state.error!)}</p>}
     </div>
   )
 }
@@ -77,18 +77,18 @@ function Guest({ state }: { state: SyncState }) {
 function Status({ state }: { state: SyncState }) {
   const { busy, run } = useAction()
   let text: string
-  if (state.status === 'connecting' || state.status === 'syncing') text = 'Синхронізація…'
-  else if (state.status === 'offline') text = 'Немає зв’язку з хмарою: зміни збережені на пристрої й відправляться, коли мережа повернеться.'
-  else if (state.status === 'error') text = state.error ?? 'Не вдалося синхронізувати.'
-  else text = state.lastSync ? `Синхронізовано ${when(state.lastSync)}.` : 'Ще не синхронізовано.'
+  if (state.status === 'connecting' || state.status === 'syncing') text = t('cloud.syncing')
+  else if (state.status === 'offline') text = t('cloud.offline')
+  else if (state.status === 'error') text = state.error ? syncErrorText(state.error) : t('cloud.syncFailed')
+  else text = state.lastSync ? syncedAt(state.lastSync) : t('cloud.neverSynced')
   return (
     <div className="space-y-2">
       <p className={`text-sm ${state.status === 'error' ? 'text-bad' : 'text-white/60'}`} role="status">
         {text}
-        {state.pending > 0 && state.status !== 'syncing' && <span className="block text-xs text-white/45">Ще не відправлено: {count(state.pending, CHANGE)}.</span>}
+        {state.pending > 0 && state.status !== 'syncing' && <span className="block text-xs text-white/45">{t('cloud.pending', { n: state.pending })}</span>}
       </p>
       <button onClick={() => void run(syncNow)} disabled={busy || state.status === 'syncing'} className="btn-ghost text-sm">
-        {state.status === 'error' ? 'Повторити' : 'Синхронізувати зараз'}
+        {state.status === 'error' ? t('cloud.retry') : t('cloud.syncNow')}
       </button>
     </div>
   )
@@ -98,8 +98,8 @@ function SignedIn({ state }: { state: SyncState }) {
   const user = state.user!
   const { busy, error, run } = useAction()
   function eraseAndLeave() {
-    const unsent = state.pending > 0 ? ` ${count(state.pending, CHANGE)} ще не відправлено в хмару і буде втрачено.` : ''
-    if (window.confirm(`Вийти й видалити слова, прогрес і відповіді з цього пристрою? У хмарі акаунта вони лишаться.${unsent}`)) void run(() => signOut({ erase: true }))
+    const question = state.pending > 0 ? t('cloud.eraseConfirmPending', { n: state.pending }) : t('cloud.eraseConfirm')
+    if (window.confirm(question)) void run(() => signOut({ erase: true }))
   }
   return (
     <div className="glass space-y-4 rounded-3xl p-6">
@@ -114,17 +114,17 @@ function SignedIn({ state }: { state: SyncState }) {
           {user.email && <span className="block truncate text-sm text-white/55">{user.email}</span>}
         </span>
       </div>
-      <p className="text-sm text-white/55">Слова, прогрес і відповіді зберігаються на пристрої та синхронізуються з хмарою акаунта.</p>
+      <p className="text-sm text-white/55">{t('cloud.signedInText')}</p>
       <Status state={state} />
       <div className="flex flex-wrap gap-2 border-t border-white/10 pt-4">
         <button onClick={() => void run(() => signOut())} disabled={busy} className="btn-ghost text-sm">
-          Вийти
+          {t('cloud.signOut')}
         </button>
         <button onClick={eraseAndLeave} disabled={busy} className="btn-ghost text-sm text-white/60">
-          Вийти й стерти дані з пристрою
+          {t('cloud.signOutErase')}
         </button>
       </div>
-      <p className="text-xs text-white/45">Після виходу дані лишаються на пристрої й працюють без входу; зміни потраплять у хмару, коли ви ввійдете знову.</p>
+      <p className="text-xs text-white/45">{t('cloud.signOutHint')}</p>
       {error && <p className="text-sm text-bad">{error}</p>}
     </div>
   )
@@ -136,26 +136,24 @@ function Conflict({ state, other }: { state: SyncState; other: OwnerInfo }) {
   return (
     <div className="glass space-y-3 rounded-3xl border border-warn/40 p-6" role="alertdialog" aria-labelledby="conflict-title">
       <h2 id="conflict-title" className="text-lg font-light">
-        На пристрої дані іншого акаунта
+        {t('cloud.conflictTitle')}
       </h2>
       <p className="text-sm text-white/70">
-        Ви ввійшли як <b>{user.email ?? user.name}</b>, а слова й прогрес на цьому пристрої належать акаунту <b>{who(other)}</b>. Синхронізація чекає на ваше рішення.
-        {state.pending > 0 && <span className="text-warn"> Ще не відправлено в хмару того акаунта: {count(state.pending, CHANGE)}.</span>}
+        {tr('cloud.conflictText', { me: user.email ?? user.name ?? '', other: who(other), b: (s) => <b>{s}</b> })}
+        {state.pending > 0 && <span className="text-warn"> {t('cloud.conflictPending', { n: state.pending })}</span>}
       </p>
       <div className="grid gap-2 sm:grid-cols-3">
         <button onClick={() => void run(() => resolveConflict('replace'))} disabled={busy} className="btn-primary text-sm">
-          Замінити даними {user.email ?? 'цього акаунта'}
+          {user.email != null ? t('cloud.replaceWith', { email: user.email }) : t('cloud.replace')}
         </button>
         <button onClick={() => void run(() => resolveConflict('merge'))} disabled={busy} className="btn-ghost text-sm">
-          Об’єднати з цим акаунтом
+          {t('cloud.merge')}
         </button>
         <button onClick={() => void run(() => resolveConflict('cancel'))} disabled={busy} className="btn-ghost text-sm">
-          Скасувати вхід
+          {t('cloud.cancelSignIn')}
         </button>
       </div>
-      <p className="text-xs text-white/45">
-        «Замінити» прибирає з пристрою дані {who(other)} (у його хмарі лишається те, що вже відправлено) і завантажує дані цього акаунта. «Об’єднати» додає все з пристрою в цей акаунт.
-      </p>
+      <p className="text-xs text-white/45">{t('cloud.conflictHint', { other: who(other) })}</p>
       {error && <p className="text-sm text-bad">{error}</p>}
     </div>
   )

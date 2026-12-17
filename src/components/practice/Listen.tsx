@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { studyLang } from '../../lib/lang'
 import type { Checked } from '../../lib/langRules'
@@ -34,20 +35,20 @@ export default function Listen({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-56 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-4">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Послухайте й введіть слово</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.listen.prompt')}</p>
           <div className="flex justify-center gap-3">
-            <button type="button" onClick={() => speak(word.term)} aria-label="Прослухати ще раз" className="grid size-20 place-items-center rounded-full bg-accent/20 text-accent transition-colors hover:bg-accent/30">
+            <button type="button" onClick={() => speak(word.term)} aria-label={t('ex.listenAgain')} className="grid size-20 place-items-center rounded-full bg-accent/20 text-accent transition-colors hover:bg-accent/30">
               <svg viewBox="0 0 24 24" className="size-9" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="M11 5 6 9H3v6h3l5 4V5Z" />
                 <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" />
               </svg>
             </button>
             <button type="button" onClick={() => speak(word.term, 0.55)} className="rounded-full border border-white/12 px-4 text-sm text-white/55 transition-colors hover:text-white">
-              Повільно
+              {t('ex.slow')}
             </button>
           </div>
           <p className="text-xs text-white/50">
-            {word.term.length} символів · переклад: {word.translation}
+            {t('ex.listen.hint', { n: word.term.length, translation: word.translation })}
           </p>
         </div>
       </div>
@@ -64,15 +65,15 @@ export default function Listen({ card, onGrade }: Props) {
             spellCheck={false}
             value={value}
             onChange={(e) => setValue(e.target.value)}
-            placeholder="Що ви почули?"
+            placeholder={t('ex.listen.placeholder')}
             className="field text-center text-lg"
           />
           <div className="grid grid-cols-2 gap-2">
             <button type="button" onClick={() => setChecked({ result: 'wrong', notes: [] })} className="btn-ghost">
-              Не розібрав
+              {t('ex.notHeard')}
             </button>
             <button disabled={value.trim() === ''} className="btn-primary">
-              Перевірити
+              {t('ex.check')}
             </button>
           </div>
         </form>

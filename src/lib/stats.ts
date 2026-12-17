@@ -1,3 +1,4 @@
+import { t, type MessageKey } from '../i18n'
 import type { Progress } from '../types'
 
 export interface ReviewRow {
@@ -108,22 +109,9 @@ export function modeStats(log: ReviewRow[]): ModeStat[] {
   return [...map.values()].sort((a, b) => b.total - a.total)
 }
 
-export const MODE_LABELS: Record<string, string> = {
-  flashcard: 'Слово → переклад',
-  translation: 'Переклад → слово',
-  choice: 'Вибір відповіді',
-  typing: 'Введення слова',
-  scramble: 'Складання з літер',
-  gaps: 'Пропущені літери',
-  cloze: 'Слово в реченні',
-  match: 'Підбір пар',
-  listen: 'Аудіювання',
-  speak: 'Вимова',
-  passage: 'Текст із пропусками',
-  dictation: 'Диктант речень',
-  gender: 'Рід іменника',
-  definition: 'За визначенням',
-  speed: 'Швидкий раунд',
-}
+const MODES = new Set(['flashcard', 'translation', 'choice', 'typing', 'scramble', 'gaps', 'cloze', 'match', 'listen', 'speak', 'passage', 'dictation', 'gender', 'definition', 'speed'])
+
+/** The name of a practice mode in «Точність за режимами»; an unknown mode shows its id. */
+export const modeLabel = (mode: string) => (MODES.has(mode) ? t(`stats.mode.${mode}` as MessageKey) : mode)
 
 export const percent = (part: number, whole: number) => (whole === 0 ? 0 : Math.round((part / whole) * 100))

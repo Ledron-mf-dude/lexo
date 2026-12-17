@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type DragEvent } from 'react'
-import { langConfig, studyLang } from '../lib/lang'
-import { createOcr, type Ocr, type OcrLanguages, type OcrProgress } from '../lib/ocr'
-import { count, WORD, WORD_GEN } from '../lib/plural'
+import { t } from '../i18n'
+import { tr } from '../i18n/react'
+import { studyLang } from '../lib/lang'
+import { nativeLang } from '../lib/native'
+import { createOcr, ocrLanguages, type Ocr, type OcrProgress } from '../lib/ocr'
 import { useImportWords, type WordInput, type WordWithTags } from '../lib/queries'
 import { loadTopicDictionary, suggestTags, type TopicDictionary } from '../lib/tagTaxonomy'
 import { baseForms } from '../lib/textWords'
-import { draftTranslations } from '../lib/translate'
+import { canDraft, draftTranslations } from '../lib/translate'
 import { fillFor, loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
 import { parseWordLines, type Candidate } from '../lib/wordList'
 
@@ -16,12 +18,6 @@ interface Props {
 
 /** MyMemory is asked for a few words at a time: a hundred requests at once would be refused. */
 const DRAFT_PARALLEL = 3
-
-/**
- * Always English and Ukrainian together: with the English model alone the Cyrillic text of a list is read as Latin
- * gibberish, which is hard to tell from words. The Ukrainian model also reads Russian letters well enough to skip them.
- */
-const LANGUAGES: OcrLanguages = `${langConfig.ocr}+ukr`
 
 /** «call sb back» is asked as «call someone back»: MyMemory does not know the dictionary's placeholders. */
 const forTranslation = (term: string) =>
@@ -60,6 +56,10 @@ interface Preview {
  * to the word, or a draft from MyMemory. Only the words are sent to online services, never the picture.
  */
 export default function AddFromImageDialog({ words, onClose }: Props) {
+  // A reader whose language is written in Latin letters: the script cannot tell a translation column from the words,
+  // so each line gives one word and translations are never taken from the picture (lib/wordList.ts `oneWordPerLine`).
+  const latinReader = nativeLang() !== 'uk'
+  const drafts = canDraft()
   const [phase, setPhase] = useState<Phase>('pick')
   // Pictures often come with translations (a teacher's list): by default they are ignored and MyMemory is asked.
   const [pictureTranslations, setPictureTranslations] = useState(false)
@@ -95,7 +95,7 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
 
   function getOcr(): Promise<Ocr> {
     if (!ocrRef.current) {
-      const ocr = createOcr(LANGUAGES, setProgress)
+      const ocr = createOcr(ocrLanguages(), setProgress)
       ocr.catch(() => {
         if (ocrRef.current === ocr) ocrRef.current = null
       })
@@ -106,13 +106,13 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
 
   async function readFiles(files: File[]) {
     const images = files.filter((f) => f.type.startsWith('image/'))
-    if (images.length === 0) return setError('Це не картинка: оберіть фото чи скріншот (JPG, PNG).')
+    if (images.length === 0) return setError(t('fromImage.notImage'))
     setError('')
     setProgress(null)
     setPhase('reading')
     try {
       const ocr = await getOcr()
-      const options = { translations: pictureTranslations, lang: studyLang }
+      const options = { translations: pictureTranslations && !latinReader, oneWordPerLine: latinReader, lang: studyLang }
       const found: Candidate[] = []
       for (const [i, image] of images.entries()) {
         setPosition([i + 1, images.length])
@@ -125,12 +125,12 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
         found.push(...list)
         const url = URL.createObjectURL(image)
         urls.current.push(url)
-        setPreviews((p) => [...p, { name: image.name || 'Картинка', url }])
+        setPreviews((p) => [...p, { name: image.name || t('fromImage.pictureName'), url }])
       }
       const taken = new Set(rows.map((r) => clean(r.term)))
       const fresh = found.filter((c, i) => !taken.has(clean(c.term)) && found.findIndex((x) => clean(x.term) === clean(c.term)) === i)
       if (fresh.length === 0 && rows.length === 0) {
-        setError('Слів на картинці не знайдено. Спробуйте чіткіше фото або інший режим розпізнавання.')
+        setError(t('fromImage.nothingFound'))
         return setPhase('pick')
       }
       setRows((list) => [
@@ -144,7 +144,7 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
             example: c.example,
             drafts: [],
             auto: false,
-            draft: c.translation || known ? 'none' : 'wait',
+            draft: c.translation || known || !drafts ? 'none' : 'wait',
             uncertain: c.uncertain,
             include: !known,
           }
@@ -192,7 +192,7 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
 
   function setTerm(id: number, term: string) {
     // A typed or printed translation stays; a draft belongs to the old word and is asked for again.
-    patch(id, (r) => (r.translation.trim() && !r.auto ? { term } : { term, translation: '', drafts: [], auto: false, draft: 'wait' }))
+    patch(id, (r) => (r.translation.trim() && !r.auto ? { term } : { term, translation: '', drafts: [], auto: false, draft: drafts ? 'wait' : 'none' }))
   }
 
   // Draft translations for the words the picture gave without one, a few at a time.
@@ -258,7 +258,7 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
 
   const picker = (
     <label className="btn-ghost cursor-pointer text-center text-sm">
-      {phase === 'review' ? 'Додати ще картинку' : 'Обрати картинку'}
+      {phase === 'review' ? t('fromImage.addPicture') : t('fromImage.choosePicture')}
       <input type="file" accept="image/*" multiple onChange={onFiles} className="sr-only" />
     </label>
   )
@@ -266,40 +266,38 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
   return (
     <div className="dialog-backdrop" onClick={busy ? undefined : onClose}>
       <div onClick={(e) => e.stopPropagation()} className="dialog max-w-2xl space-y-4">
-        <h2 className="text-xl font-light">Слова з картинки</h2>
+        <h2 className="text-xl font-light">{t('fromImage.title')}</h2>
 
         {importWords.isSuccess ? (
           <div className="space-y-4">
             <p className="text-good">
-              Додано {count(importWords.data.added, WORD)}.
-              {importWords.data.skipped > 0 && <span className="text-white/50"> Пропущено {count(importWords.data.skipped, WORD_GEN)}: вони вже були у словнику.</span>}
+              {t('fromImage.added', { n: importWords.data.added })}
+              {importWords.data.skipped > 0 && <span className="text-white/50"> {t('fromImage.skipped', { n: importWords.data.skipped })}</span>}
             </p>
             <div className="flex justify-end gap-2">
               <button onClick={reset} className="btn-ghost">
-                Ще картинка
+                {t('fromImage.another')}
               </button>
               <button onClick={onClose} className="btn-primary">
-                Готово
+                {t('fromImage.done')}
               </button>
             </div>
           </div>
         ) : phase === 'pick' ? (
           <div className="space-y-3">
-            <p className="text-sm text-white/50">
-              Додайте фото чи скріншот зі списком слів: від вчителя, з підручника. Текст читається прямо в браузері, сама картинка нікуди не надсилається. Далі ви перевірите слова й переклади, а додасться лише те, чого ще немає у словнику.
-            </p>
+            <p className="text-sm text-white/50">{t('fromImage.intro')}</p>
 
-            <label className="flex cursor-pointer items-start gap-2 text-sm">
-              <input type="checkbox" checked={pictureTranslations} onChange={(e) => setPictureTranslations(e.target.checked)} className="mt-0.5 size-4 shrink-0 accent-accent" />
-              <span>
-                Взяти переклади з картинки
-                <span className="block text-xs text-white/55">
-                  {pictureTranslations
-                    ? 'Переклади з картинки підуть у словник як є. Підходить, коли вони українською.'
-                    : 'Усе кирилицею на картинці буде проігноровано, а переклади знайде MyMemory: це чернетки, їх варто переглянути.'}
+            {latinReader ? (
+              <p className="text-xs text-white/55">{drafts ? t('fromImage.oneWordPerLine') : t('fromImage.oneWordPerLineNoDrafts')}</p>
+            ) : (
+              <label className="flex cursor-pointer items-start gap-2 text-sm">
+                <input type="checkbox" checked={pictureTranslations} onChange={(e) => setPictureTranslations(e.target.checked)} className="mt-0.5 size-4 shrink-0 accent-accent" />
+                <span>
+                  {t('fromImage.takeTranslations')}
+                  <span className="block text-xs text-white/55">{pictureTranslations ? t('fromImage.takeTranslationsOn') : t('fromImage.takeTranslationsOff')}</span>
                 </span>
-              </span>
-            </label>
+              </label>
+            )}
 
             <div
               onDragOver={(e) => {
@@ -310,15 +308,15 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
               onDrop={onDrop}
               className={`flex flex-col items-center gap-3 rounded-2xl border border-dashed p-6 text-center text-sm text-white/60 ${dragging ? 'border-accent bg-accent/10' : 'border-white/20'}`}
             >
-              <p>Перетягніть картинку сюди або вставте з буфера (Ctrl+V).</p>
+              <p>{t('fromImage.drop')}</p>
               {picker}
             </div>
-            <p className="text-xs text-white/55">Вперше завантажується модуль розпізнавання (5–10 МБ), далі він зберігається в браузері.</p>
+            <p className="text-xs text-white/55">{t('fromImage.firstLoad')}</p>
 
             {error && <p className="text-sm text-bad">{error}</p>}
             <div className="flex justify-end">
               <button onClick={onClose} className="btn-ghost">
-                Скасувати
+                {t('fromImage.cancel')}
               </button>
             </div>
           </div>
@@ -326,36 +324,34 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
           <div className="space-y-3 py-4">
             <p className="animate-pulse text-white/70">
               {progress?.stage === 'read'
-                ? `Розпізнаю${position[1] > 1 ? ` картинку ${position[0]} з ${position[1]}` : ''}… ${Math.round(progress.fraction * 100)}%`
-                : 'Завантажую модуль розпізнавання…'}
+                ? position[1] > 1
+                  ? t('fromImage.readingOf', { i: position[0], n: position[1], pct: Math.round(progress.fraction * 100) })
+                  : t('fromImage.reading', { pct: Math.round(progress.fraction * 100) })
+                : t('fromImage.loading')}
             </p>
-            <p className="text-xs text-white/55">Перший запуск довший: модуль і мовні дані завантажуються один раз.</p>
+            <p className="text-xs text-white/55">{t('fromImage.firstRun')}</p>
           </div>
         ) : (
           <div className="space-y-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2 text-sm text-white/60">
               <span>
-                Знайдено: {rows.length} · нових: {rows.length - knownCount}
-                {knownCount > 0 && (
-                  <>
-                    {' '}
-                    · у словнику: <span className="text-good/80">{knownCount}</span>
-                  </>
-                )}
+                {knownCount > 0
+                  ? tr('fromImage.foundKnown', { found: rows.length, fresh: rows.length - knownCount, known: knownCount, b: (s) => <span className="text-good/80">{s}</span> })
+                  : t('fromImage.found', { found: rows.length, fresh: rows.length - knownCount })}
               </span>
               <span className="flex gap-3">
                 <button onClick={() => setRows((l) => l.map((r) => ({ ...r, include: !isKnown(r.term) })))} className="text-accent hover:underline">
-                  Позначити всі
+                  {t('fromImage.selectAll')}
                 </button>
                 <button onClick={() => setRows((l) => l.map((r) => ({ ...r, include: false })))} className="text-accent hover:underline">
-                  Зняти позначки
+                  {t('fromImage.selectNone')}
                 </button>
               </span>
             </div>
 
             {previews.length > 0 && (
               <details className="text-sm text-white/50">
-                <summary className="cursor-pointer hover:text-white">Показати картинку</summary>
+                <summary className="cursor-pointer hover:text-white">{t('fromImage.showPicture')}</summary>
                 <div className="mt-2 space-y-2">
                   {previews.map((p) => (
                     <img key={p.url} src={p.url} alt={p.name} className="max-h-72 w-full rounded-xl object-contain" />
@@ -376,25 +372,25 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
                         checked={r.include && !known}
                         disabled={known}
                         onChange={(e) => patch(r.id, { include: e.target.checked })}
-                        aria-label={`Додати «${r.term}»`}
+                        aria-label={t('fromImage.include', { term: r.term })}
                         className="size-5 shrink-0 accent-accent"
                       />
-                      <input value={r.term} onChange={(e) => setTerm(r.id, e.target.value)} aria-label="Слово" className="field min-w-0 flex-1 py-1.5 font-medium" />
+                      <input value={r.term} onChange={(e) => setTerm(r.id, e.target.value)} aria-label={t('fromImage.term')} className="field min-w-0 flex-1 py-1.5 font-medium" />
                       {r.uncertain && !known && (
-                        <span title="Розпізнано не зовсім упевнено: порівняйте з картинкою" className="shrink-0 text-xs text-warn">
-                          перевірте
+                        <span title={t('fromImage.uncertainTitle')} className="shrink-0 text-xs text-warn">
+                          {t('fromImage.uncertain')}
                         </span>
                       )}
                     </div>
                     {known ? (
-                      <p className="text-xs text-white/55">Уже є у словнику — буде пропущено.</p>
+                      <p className="text-xs text-white/55">{t('fromImage.known')}</p>
                     ) : (
                       <>
                         <input
                           value={r.translation}
                           onChange={(e) => patch(r.id, { translation: e.target.value, auto: false })}
-                          placeholder={r.draft === 'wait' ? 'Шукаю переклад…' : 'Переклад'}
-                          aria-label="Переклад"
+                          placeholder={r.draft === 'wait' ? t('fromImage.searching') : t('fromImage.translation')}
+                          aria-label={t('fromImage.translation')}
                           className="field py-1.5"
                         />
                         {r.drafts.length > 1 && (
@@ -406,7 +402,7 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
                             ))}
                           </div>
                         )}
-                        {similar && <p className="text-xs text-white/55">У словнику є схоже слово: {similar}</p>}
+                        {similar && <p className="text-xs text-white/55">{t('fromImage.similar', { term: similar })}</p>}
                         {r.example && <p className="text-sm text-white/60 italic">{r.example}</p>}
                       </>
                     )}
@@ -415,32 +411,32 @@ export default function AddFromImageDialog({ words, onClose }: Props) {
               })}
             </ul>
 
-            <input placeholder="Тег для цих слів, наприклад «Урок 12» (необов'язково)" value={extraTag} onChange={(e) => setExtraTag(e.target.value)} className="field" />
+            <input placeholder={t('fromImage.tagPlaceholder')} value={extraTag} onChange={(e) => setExtraTag(e.target.value)} className="field" />
 
             {error && <p className="text-sm text-bad">{error}</p>}
             {importWords.error && <p className="text-sm text-bad">{(importWords.error as Error).message}</p>}
             {pending.length > 0 && (
               <p className="animate-pulse text-sm text-white/60">
-                Шукаю переклади: лишилось {pending.length}
+                {t('fromImage.pending', { n: pending.length })}
               </p>
             )}
             {pending.length === 0 && withoutTranslation > 0 && (
               <p className="text-sm text-warn">
-                Без перекладу: {withoutTranslation}. Впишіть переклад, інакше {withoutTranslation === 1 ? 'це слово' : 'ці слова'} не додадуться.
+                {t('fromImage.noTranslation', { n: withoutTranslation })}
               </p>
             )}
             {pending.length === 0 && uncertainCount > 0 && (
-              <p className="text-xs text-white/55">Слова з позначкою «перевірте» порівняйте з картинкою: розпізнавання могло помилитися.</p>
+              <p className="text-xs text-white/55">{t('fromImage.uncertainHint')}</p>
             )}
 
             <div className="flex flex-wrap items-center justify-end gap-2">
-              <p className="mr-auto text-xs text-white/50">Переклад-чернетка — MyMemory. Надсилаються лише слова, не картинка.</p>
+              <p className="mr-auto text-xs text-white/50">{drafts ? t('fromImage.draftsNote') : ''}</p>
               {picker}
               <button onClick={onClose} className="btn-ghost" disabled={importWords.isPending}>
-                Скасувати
+                {t('fromImage.cancel')}
               </button>
               <button onClick={save} disabled={ready.length === 0 || pending.length > 0 || importWords.isPending} className="btn-primary">
-                {importWords.isPending ? 'Зберігаю…' : `Додати ${count(ready.length, WORD)}`}
+                {importWords.isPending ? t('fromImage.saving') : t('fromImage.add', { n: ready.length })}
               </button>
             </div>
           </div>

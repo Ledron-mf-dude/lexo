@@ -1,13 +1,22 @@
 import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { BackupError, exportBackup, restoreBackup, type RestoreResult } from '../lib/backupFile'
+import { t, type MessageKey } from '../i18n'
+import { BackupError, exportBackup, restoreBackup, type BackupErrorKind, type RestoreResult } from '../lib/backupFile'
 import { requestPersistence, usePersistence } from '../lib/dataGuard'
 import { LEGACY_AVAILABLE } from '../lib/legacyImport'
-import { count, RECORD } from '../lib/plural'
 import { useSync } from '../lib/store/sync'
 import type { Tag } from '../types'
 import type { WordWithTags } from '../lib/store/model'
 import { downloadText, wordsToText } from '../lib/wordsExport'
+
+const BACKUP_ERRORS: Record<BackupErrorKind, MessageKey> = {
+  notJson: 'backup.error.notJson',
+  notBackup: 'backup.error.notBackup',
+  noVersion: 'backup.error.noVersion',
+  newer: 'backup.error.newer',
+  noData: 'backup.error.noData',
+  broken: 'backup.error.broken',
+}
 
 /** Account → «Збереження даних»: whether the browser keeps the data, a backup file both ways, the old account. */
 export default function DataSafety({ words, tags }: { words: WordWithTags[] | undefined; tags: Tag[] | undefined }) {
@@ -23,7 +32,7 @@ export default function DataSafety({ words, tags }: { words: WordWithTags[] | un
     try {
       await exportBackup()
     } catch {
-      setMessage({ ok: false, text: 'Не вдалося зберегти файл. Спробуйте ще раз.' })
+      setMessage({ ok: false, text: t('dataSafety.saveFailed') })
     } finally {
       setBusy(false)
     }
@@ -37,7 +46,7 @@ export default function DataSafety({ words, tags }: { words: WordWithTags[] | un
       const r = await restoreBackup(await file.text())
       setMessage({ ok: true, text: describe(r, sync.user !== null) })
     } catch (e) {
-      setMessage({ ok: false, text: e instanceof BackupError ? e.message : 'Не вдалося прочитати файл.' })
+      setMessage({ ok: false, text: e instanceof BackupError ? t(BACKUP_ERRORS[e.kind]) : t('dataSafety.readFailed') })
     } finally {
       setBusy(false)
       if (fileRef.current) fileRef.current.value = ''
@@ -51,38 +60,33 @@ export default function DataSafety({ words, tags }: { words: WordWithTags[] | un
 
   return (
     <div id="backup" className="glass space-y-4 rounded-3xl p-6">
-      <h2 className="text-lg font-light">Збереження даних</h2>
+      <h2 className="text-lg font-light">{t('dataSafety.title')}</h2>
 
       <div className="space-y-2">
         <p className="text-sm text-white/70">
           {persistence === 'persisted'
-            ? 'Сховище захищене: браузер не очистить дані Lexo сам, навіть коли бракуватиме місця.'
+            ? t('dataSafety.persisted')
             : persistence === 'unsupported'
-              ? 'Цей браузер не повідомляє, чи захищене сховище. Він може очистити дані сайту, яким довго не користувались.'
-              : 'Сховище не захищене: браузер може очистити дані сайту, яким довго не користувались, або коли бракує місця.'}
+              ? t('dataSafety.unsupported')
+              : t('dataSafety.notPersisted')}
         </p>
         {persistence === 'not-persisted' && (
           <button onClick={() => void requestPersistence()} className="btn-ghost text-sm">
-            Попросити браузер зберігати дані
+            {t('dataSafety.askPersist')}
           </button>
         )}
-        {persistence === 'not-persisted' && (
-          <p className="text-xs text-white/45">Браузер вирішує сам: частіше погоджується для сайту, встановленого як застосунок або доданого в закладки.</p>
-        )}
+        {persistence === 'not-persisted' && <p className="text-xs text-white/45">{t('dataSafety.askPersistHint')}</p>}
       </div>
 
       <div className="space-y-2 border-t border-white/10 pt-4">
-        <h3 className="font-light">Резервна копія файлом</h3>
-        <p className="text-sm text-white/55">
-          Усі слова, теги, прогрес, відповіді, результати тесту рівня й читання в одному файлі. Відновлення додає з файлу лише те, чого на
-          пристрої немає або що тут старіше, тож свіжіші зміни не пропадуть.{sync.user ? ' Відновлене потрапить і в хмару акаунта.' : ''}
-        </p>
+        <h3 className="font-light">{t('dataSafety.backupTitle')}</h3>
+        <p className="text-sm text-white/55">{sync.user ? t('dataSafety.backupTextCloud') : t('dataSafety.backupText')}</p>
         <div className="flex flex-wrap gap-2">
           <button onClick={() => void save()} disabled={busy} className="btn-primary text-sm">
-            Зберегти копію
+            {t('dataSafety.save')}
           </button>
           <button onClick={() => fileRef.current?.click()} disabled={busy} className="btn-ghost text-sm">
-            Відновити з файлу
+            {t('dataSafety.restore')}
           </button>
           <input ref={fileRef} type="file" accept=".json,application/json" className="hidden" onChange={(e) => void restore(e.target.files?.[0])} />
         </div>
@@ -94,19 +98,19 @@ export default function DataSafety({ words, tags }: { words: WordWithTags[] | un
       </div>
 
       <div className="space-y-2 border-t border-white/10 pt-4">
-        <h3 className="font-light">Слова текстом</h3>
-        <p className="text-sm text-white/55">Слова, переклади й теги без прогресу. Такий файл можна імпортувати на сторінці «Слова» або передати іншій людині.</p>
+        <h3 className="font-light">{t('dataSafety.wordsTitle')}</h3>
+        <p className="text-sm text-white/55">{t('dataSafety.wordsText')}</p>
         <button onClick={exportWords} disabled={!words || !tags} className="btn-ghost text-sm">
-          {words ? `Експортувати слова (${words.length})` : 'Завантаження…'}
+          {words ? t('dataSafety.exportWords', { n: words.length }) : t('dataSafety.loading')}
         </button>
       </div>
 
       {LEGACY_AVAILABLE && (
         <div className="space-y-2 border-t border-white/10 pt-4">
-          <h3 className="font-light">Старий акаунт з паролем</h3>
-          <p className="text-sm text-white/55">Якщо ви входили в Lexo поштою й паролем, перенесіть звідти слова, прогрес і відповіді.</p>
+          <h3 className="font-light">{t('dataSafety.legacyTitle')}</h3>
+          <p className="text-sm text-white/55">{t('dataSafety.legacyText')}</p>
           <Link to="/account/import" className="btn-ghost inline-block text-sm">
-            Перенести дані зі старого акаунта
+            {t('dataSafety.legacyLink')}
           </Link>
         </div>
       )}
@@ -117,10 +121,11 @@ export default function DataSafety({ words, tags }: { words: WordWithTags[] | un
 function describe(r: RestoreResult, signedIn: boolean): string {
   const taken = Object.values(r.taken).reduce((a, b) => a + b, 0)
   const parts: string[] = []
-  parts.push(taken > 0 ? `Відновлено: ${count(taken, RECORD)}.` : 'Нового у файлі немає: усе вже є на пристрої.')
-  if (r.same > 0 && taken > 0) parts.push(`Уже були на пристрої: ${count(r.same, RECORD)}.`)
-  if (r.device > 0) parts.push('Відновлено й результати тесту рівня, читання чи письма.')
-  if (r.skipped > 0) parts.push(`Пошкоджені й пропущені: ${count(r.skipped, RECORD)}.`)
-  if (taken > 0 && signedIn) parts.push('Зміни відправляються в хмару.')
+  // Whole sentences, one after another.
+  parts.push(taken > 0 ? t('dataSafety.restored', { n: taken }) : t('dataSafety.nothingNew'))
+  if (r.same > 0 && taken > 0) parts.push(t('dataSafety.same', { n: r.same }))
+  if (r.device > 0) parts.push(t('dataSafety.deviceRestored'))
+  if (r.skipped > 0) parts.push(t('dataSafety.skipped', { n: r.skipped }))
+  if (taken > 0 && signedIn) parts.push(t('dataSafety.sending'))
   return parts.join(' ')
 }

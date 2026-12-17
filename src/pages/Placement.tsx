@@ -8,6 +8,8 @@ import { BLOCK_SIZE, drawBlock, PASS_MARK, passedLevel, TEST_LEVELS, placementSl
 import { useTitle } from '../lib/useTitle'
 import { Feedback, QuestionView, type Outcome } from './ExerciseQuiz'
 import { lp } from '../lib/lang'
+import { t } from '../i18n'
+import UkOnlyNote from '../components/UkOnlyNote'
 
 
 /**
@@ -18,7 +20,7 @@ import { lp } from '../lib/lang'
 export default function Placement() {
   // The questions of the test's topics load first (the route shows «Завантаження…» meanwhile).
   use(loadQuestions(placementSlugs))
-  useTitle('Тест рівня')
+  useTitle(t('placement.tabTitle'))
   const navigate = useNavigate()
   const { mutate: logAnswer } = useLogAnswer()
   const [started, setStarted] = useState(false)
@@ -66,11 +68,11 @@ export default function Placement() {
     return (
       <section className="page-narrow space-y-5">
         <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
-          ← До граматики
+          {t('placement.backToGrammar')}
         </Link>
         <div className="glass space-y-2 rounded-[2rem] p-6 sm:p-8">
-          <h1 className="text-2xl font-light tracking-tight">Тест рівня з'явиться пізніше</h1>
-          <p className="text-white/60">Поки маршрут починається з тем A1 або з рівня, який ви оберете самі на сторінці «Граматика».</p>
+          <h1 className="text-2xl font-light tracking-tight">{t('placement.later')}</h1>
+          <p className="text-white/60">{t('placement.laterText')}</p>
         </div>
       </section>
     )
@@ -82,17 +84,17 @@ export default function Placement() {
     return (
       <section className="page-narrow space-y-5">
         <div className="glass space-y-3 rounded-[2rem] p-8 text-center">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Ваш рівень граматики</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('placement.result.title')}</p>
           {/* A test that ends below C2 (German: A1 only) cannot tell how far above its last level the learner is: no «+». */}
           <p className="text-5xl font-light">{result.passed ?? 'A1'}{allPassed && !testIsPartial ? '+' : ''}</p>
           <p className="text-white/55">
             {result.passed === null
-              ? 'Почнімо з основ: маршрут відкриється з тем A1.'
+              ? t('placement.result.none')
               : allPassed && testIsPartial
-                ? `Рівень ${result.passed} пройдено. Вищих рівнів тест поки не перевіряє: їхніх тем у курсі ще немає. У маршруті — теми ${study}, щоб закріпити, першими — ті, де були помилки.`
+                ? t('placement.result.partialAll', { level: result.passed, study })
                 : allPassed
-                  ? `Усі рівні тесту пройдено. У маршруті — теми ${study}, щоб закріпити.`
-                  : `Далі — теми рівня ${study}.`}
+                  ? t('placement.result.all', { study })
+                  : t('placement.result.next', { study })}
           </p>
         </div>
         <div className="glass space-y-2 rounded-2xl p-4">
@@ -113,7 +115,7 @@ export default function Placement() {
         </div>
         {result.weak.length > 0 && (
           <div className="space-y-2">
-            <h2 className="text-sm tracking-widest text-white/55 uppercase">Теми з помилками</h2>
+            <h2 className="text-sm tracking-widest text-white/55 uppercase">{t('placement.result.weak')}</h2>
             <ul className="glass divide-y divide-white/6 overflow-hidden rounded-2xl text-sm">
               {result.weak.map((slug) => (
                 <li key={slug}>
@@ -127,7 +129,7 @@ export default function Placement() {
         )}
         <div className="flex flex-wrap gap-2">
           <button onClick={() => navigate(lp('/grammar'))} className="btn-primary">
-            До маршруту
+            {t('placement.result.toRoute')}
           </button>
           <button
             onClick={() => {
@@ -141,7 +143,7 @@ export default function Placement() {
             }}
             className="btn-ghost"
           >
-            Пройти ще раз
+            {t('placement.result.again')}
           </button>
         </div>
       </section>
@@ -152,36 +154,36 @@ export default function Placement() {
     return (
       <section className="page-narrow space-y-5">
         <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
-          ← До граматики
+          {t('placement.backToGrammar')}
         </Link>
         <div className="glass space-y-4 rounded-[2rem] p-6 sm:p-8">
-          <h1 className="text-2xl font-light tracking-tight">Тест рівня граматики</h1>
+          <h1 className="text-2xl font-light tracking-tight">{t('placement.intro.title')}</h1>
           <ul className="list-disc space-y-1.5 pl-5 text-white/60">
             {TEST_LEVELS.length === 1 ? (
               // A language whose topics end at one level (German A1): the test checks that level and no more.
               <>
-                <li>
-                  Тест перевіряє лише рівень {TEST_LEVELS[0]}: {BLOCK_SIZE} запитань з різних тем, кілька хвилин. Рівень зараховано, якщо правильних відповідей щонайменше {PASS_MARK}.
-                </li>
-                <li>Вищих рівнів тест не покаже: їхніх тем у курсі ще немає. Він скаже, чи впевнено ви знаєте {TEST_LEVELS[0]}, і які теми варто повторити.</li>
-                <li>Після тесту на сторінці «Граматика» з'явиться маршрут: теми {TEST_LEVELS[0]} по порядку, першими — ті, де були помилки.</li>
+                <li>{t('placement.intro.oneLevel', { level: TEST_LEVELS[0], n: BLOCK_SIZE, pass: PASS_MARK })}</li>
+                <li>{t('placement.intro.oneLevelHigher', { level: TEST_LEVELS[0] })}</li>
+                <li>{t('placement.intro.oneLevelRoute', { level: TEST_LEVELS[0] })}</li>
               </>
             ) : (
               <>
                 <li>
-                  Запитання йдуть блоками по {BLOCK_SIZE} від {TEST_LEVELS[0]} до {TEST_LEVELS.at(-1)}, до {BLOCK_SIZE * TEST_LEVELS.length} запитань
-                  {testIsPartial ? `. Вищих рівнів тест поки не перевіряє: їхніх тем у курсі ще немає.` : ', 15–20 хвилин.'}
+                  {t(testIsPartial ? 'placement.intro.blocksPartial' : 'placement.intro.blocks', {
+                    size: BLOCK_SIZE,
+                    from: TEST_LEVELS[0],
+                    to: TEST_LEVELS.at(-1) ?? '',
+                    n: BLOCK_SIZE * TEST_LEVELS.length,
+                  })}
                 </li>
-                <li>
-                  Одна помилка не зупиняє тест: він іде далі до наступного рівня, а тема з помилкою просто потрапить у маршрут. Тест зупиниться сам, лише якщо цілий блок вийде невірним — це знак, що рівень явно зарано. Натиснувши «✕», можна завершити раніше й подивитись результат.
-                </li>
-                <li>Після тесту на сторінці «Граматика» з'явиться маршрут: теми вашого рівня по порядку, першими — ті, де були помилки.</li>
+                <li>{t('placement.intro.mistakes')}</li>
+                <li>{t('placement.intro.route')}</li>
               </>
             )}
-            <li>Відповіді записуються, як у звичайних вправах, тож помилки потраплять у «Роботу над помилками».</li>
+            <li>{t('placement.intro.log')}</li>
           </ul>
           <button onClick={() => setStarted(true)} className="btn-primary w-full sm:w-auto">
-            Почати тест
+            {t('placement.intro.start')}
           </button>
         </div>
       </section>
@@ -192,7 +194,7 @@ export default function Placement() {
   return (
     <section className="page-narrow space-y-5">
       <div className="flex items-center gap-3 text-sm text-white/50">
-        <button onClick={() => finish(scores)} aria-label="Завершити тест" className="hover:text-white">
+        <button onClick={() => finish(scores)} aria-label={t('placement.finish')} className="hover:text-white">
           ✕
         </button>
         <div className="h-1 flex-1 overflow-hidden rounded-full bg-white/10">
@@ -202,6 +204,7 @@ export default function Placement() {
           {level} · {index + 1} / {block.length}
         </span>
       </div>
+      <UkOnlyNote className="-mt-3 text-center" />
       {/* No topic name above the question: in a test it would be a hint. */}
       <div key={`${level}-${index}`}>
         <QuestionView q={item.q} outcome={outcome} onAnswer={answer} />

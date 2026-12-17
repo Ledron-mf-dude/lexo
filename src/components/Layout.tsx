@@ -5,18 +5,19 @@ import GuestDataHint from './GuestDataHint'
 import OfflineBanner from './OfflineBanner'
 import LangSwitcher from './LangSwitcher'
 import { hasGrammar, hasReading, lp } from '../lib/lang'
+import { t, type MessageKey } from '../i18n'
 
 /** Pages that show the guest's «keep your data» hint: the start pages, not quizzes or articles. */
 const HINT_PAGES = new Set(['/practice', '/words', lp('/grammar')])
 
-const navItems = [
-  { to: '/practice', label: 'Практика', icon: '◐' },
-  { to: '/words', label: 'Слова', icon: '☰' },
-  { to: lp('/grammar'), label: 'Граматика', icon: '§', show: hasGrammar },
-  { to: lp('/reading'), label: 'Читання', icon: '¶', show: hasReading },
-  { to: '/stats', label: 'Статистика', icon: '▤' },
+const navItems = ([
+  { to: '/practice', label: 'nav.practice', icon: '◐' },
+  { to: '/words', label: 'nav.words', icon: '☰' },
+  { to: lp('/grammar'), label: 'nav.grammar', icon: '§', show: hasGrammar },
+  { to: lp('/reading'), label: 'nav.reading', icon: '¶', show: hasReading },
+  { to: '/stats', label: 'nav.stats', icon: '▤' },
   // A language with vocabulary only (German and Spanish for now) has no grammar or reading tab.
-].filter((item) => item.show !== false)
+] as const satisfies { to: string; label: MessageKey; icon: string; show?: boolean }[]).filter((item) => !('show' in item) || item.show !== false)
 
 /** A new page opens at the top; Back returns to where the previous page was scrolled (e.g. the grammar list). */
 function ScrollRestoration() {
@@ -75,7 +76,7 @@ export default function Layout() {
             }
           >
             <span className="text-base leading-none lg:w-4 lg:text-center">{item.icon}</span>
-            {item.label}
+            {t(item.label)}
           </NavLink>
         ))}
         <NavLink
@@ -85,7 +86,7 @@ export default function Layout() {
           }
         >
           <span className="text-base leading-none lg:w-4 lg:text-center">⚙</span>
-          Акаунт
+          {t('nav.account')}
         </NavLink>
       </nav>
 
@@ -93,7 +94,7 @@ export default function Layout() {
         <span className="bg-gradient-to-r from-accent to-accent-alt bg-clip-text text-xl font-light text-transparent">Lexo</span>
         <span className="flex items-center gap-2">
           <LangSwitcher />
-          <NavLink to="/account" aria-label="Акаунт" className="-mr-2 grid size-10 place-items-center text-lg text-white/50 hover:text-white">
+          <NavLink to="/account" aria-label={t('nav.account')} className="-mr-2 grid size-10 place-items-center text-lg text-white/50 hover:text-white">
             ⚙
           </NavLink>
         </span>

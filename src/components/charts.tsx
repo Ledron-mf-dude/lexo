@@ -19,7 +19,8 @@ interface BarChartProps {
   /** Height in px at the normal root size (16px). */
   height?: number
   ariaLabel: string
-  unit: string
+  /** A bar's value with its unit, for the screen-reader table: «5 повторень». */
+  unit: (n: number) => string
 }
 
 export function BarChart({ data, color = 'bg-accent', height = 132, ariaLabel, unit }: BarChartProps) {
@@ -81,7 +82,7 @@ export function BarChart({ data, color = 'bg-accent', height = 132, ariaLabel, u
             <tr key={d.key}>
               <th>{d.label}</th>
               <td>
-                {d.value} {unit}
+                {unit(d.value)}
               </td>
             </tr>
           ))}

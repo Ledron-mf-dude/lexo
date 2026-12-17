@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
-import { count, TAG, WORD, WORD_GEN } from '../lib/plural'
 import { useAutoTag, type WordWithTags } from '../lib/queries'
-import { BUILT_IN, GROUP_LABELS, isBuiltInTag, loadTopicDictionary, suggestTags, type TopicDictionary } from '../lib/tagTaxonomy'
+import { BUILT_IN, groupLabel, isBuiltInTag, loadTopicDictionary, suggestTags, tagLabel, type TopicDictionary } from '../lib/tagTaxonomy'
+import { t } from '../i18n'
+import { tr } from '../i18n/react'
 import type { Tag } from '../types'
 
 interface Props {
@@ -14,8 +15,8 @@ interface Props {
 export default function AutoTagDialog({ words, tags, onClose }: Props) {
   const [dict, setDict] = useState<TopicDictionary | null>(null)
   const [loadError, setLoadError] = useState<string | null>(null)
-  const oldTags = useMemo(() => tags.filter((t) => !isBuiltInTag(t.name)), [tags])
-  const [remove, setRemove] = useState<Set<string>>(() => new Set(oldTags.map((t) => t.id)))
+  const oldTags = useMemo(() => tags.filter((tag) => !isBuiltInTag(tag.name)), [tags])
+  const [remove, setRemove] = useState<Set<string>>(() => new Set(oldTags.map((tag) => tag.id)))
   const [progress, setProgress] = useState<[number, number] | null>(null)
   const autoTag = useAutoTag()
 
@@ -23,7 +24,7 @@ export default function AutoTagDialog({ words, tags, onClose }: Props) {
     loadTopicDictionary().then(setDict, (e: Error) => setLoadError(e.message))
   }, [])
 
-  const tagName = useMemo(() => new Map(tags.map((t) => [t.id, t.name])), [tags])
+  const tagName = useMemo(() => new Map(tags.map((tag) => [tag.id, tag.name])), [tags])
   const counts = useMemo(() => {
     const map = new Map<string, number>()
     for (const w of words) for (const id of w.tagIds) map.set(id, (map.get(id) ?? 0) + 1)
@@ -55,28 +56,27 @@ export default function AutoTagDialog({ words, tags, onClose }: Props) {
   const groups = (['topic', 'language'] as const).map((g) => ({
     group: g,
     items: Object.values(BUILT_IN)
-      .filter((t) => t.group === g)
-      .map((t) => ({ ...t, n: plan?.perTag.get(t.name) ?? 0 }))
-      .filter((t) => t.n > 0),
+      .filter((tag) => tag.group === g)
+      .map((tag) => ({ ...tag, n: plan?.perTag.get(tag.name) ?? 0 }))
+      .filter((tag) => tag.n > 0),
   }))
 
   return (
     <div className="dialog-backdrop" onClick={autoTag.isPending ? undefined : onClose}>
       <div onClick={(e) => e.stopPropagation()} className="dialog max-w-xl space-y-4">
-        <h2 className="text-xl font-light">Розкласти слова за темами</h2>
+        <h2 className="text-xl font-light">{t('autoTag.title')}</h2>
 
         {loadError && <p className="text-bad">{loadError}</p>}
-        {!plan && !loadError && <p className="animate-pulse text-white/50">Підбираю теги…</p>}
+        {!plan && !loadError && <p className="animate-pulse text-white/50">{t('autoTag.loading')}</p>}
 
         {done ? (
           <>
             <p className="text-good">
-              Готово: теги додано до {count(done.tagged, WORD_GEN)}
-              {done.removed > 0 && `, видалено ${count(done.removed, TAG)}`}.
+              {done.removed > 0 ? t('autoTag.doneRemoved', { n: done.tagged, removed: done.removed }) : t('autoTag.done', { n: done.tagged })}
             </p>
             <div className="flex justify-end">
               <button onClick={onClose} className="btn-primary">
-                Закрити
+                {t('autoTag.close')}
               </button>
             </div>
           </>
@@ -84,21 +84,20 @@ export default function AutoTagDialog({ words, tags, onClose }: Props) {
           plan && (
             <>
               <p className="text-sm text-white/60">
-                Кожне слово отримає 1–3 теги за значенням (<i>почуття й емоції</i>, <i>робота й кар'єра</i>…) і за типом виразу (<i>фразові дієслова</i>,{' '}
-                <i>герундій</i>…). Теги, які вже є на словах, залишаться.
+                {tr('autoTag.intro', { i: (s) => <i>{s}</i> })}
               </p>
 
               {groups.map(
                 ({ group, items }) =>
                   items.length > 0 && (
                     <div key={group} className="space-y-1.5">
-                      <p className="text-xs tracking-widest text-white/55 uppercase">{GROUP_LABELS[group]}</p>
+                      <p className="text-xs tracking-widest text-white/55 uppercase">{groupLabel(group)}</p>
                       <div className="flex flex-wrap gap-1.5">
-                        {items.map((t) => (
-                          <span key={t.name} className="inline-flex items-center gap-1.5 rounded-full bg-white/6 px-2.5 py-1 text-xs text-white/75">
-                            <span className="size-2 rounded-full" style={{ background: t.color }} aria-hidden />
-                            {t.name}
-                            <span className="text-white/55 tabular-nums">{t.n}</span>
+                        {items.map((tag) => (
+                          <span key={tag.name} className="inline-flex items-center gap-1.5 rounded-full bg-white/6 px-2.5 py-1 text-xs text-white/75">
+                            <span className="size-2 rounded-full" style={{ background: tag.color }} aria-hidden />
+                            {tagLabel(tag.name)}
+                            <span className="text-white/55 tabular-nums">{tag.n}</span>
                           </span>
                         ))}
                       </div>
@@ -107,36 +106,39 @@ export default function AutoTagDialog({ words, tags, onClose }: Props) {
               )}
 
               <p className="text-sm">
-                Нові теги отримають <span className="text-accent">{count(plan.links.length, WORD)}</span> з {words.length}.
+                {tr('autoTag.willGet', { n: plan.links.length, total: words.length, hl: (s) => <span className="text-accent">{s}</span> })}
                 {plan.untagged.length > 0 && (
                   <span className="text-white/60">
                     {' '}
-                    Без теми залишаться {plan.untagged.length}: {plan.untagged.slice(0, 5).map((w) => w.term).join(', ')}
-                    {plan.untagged.length > 5 && '…'} — їм можна додати теги вручну.
+                    {t('autoTag.untagged', {
+                      n: plan.untagged.length,
+                      list: plan.untagged.slice(0, 5).map((w) => w.term).join(', '),
+                      more: plan.untagged.length > 5 ? '…' : '',
+                    })}
                   </span>
                 )}
               </p>
 
               {oldTags.length > 0 && (
                 <div className="space-y-2 rounded-2xl bg-white/4 p-3">
-                  <p className="text-sm text-white/70">Видалити старі теги? Слова залишаться, зникне лише позначка.</p>
+                  <p className="text-sm text-white/70">{t('autoTag.removeOld')}</p>
                   <div className="flex flex-wrap gap-x-4 gap-y-1.5">
-                    {oldTags.map((t) => (
-                      <label key={t.id} className="flex cursor-pointer items-center gap-2 text-sm">
+                    {oldTags.map((tag) => (
+                      <label key={tag.id} className="flex cursor-pointer items-center gap-2 text-sm">
                         <input
                           type="checkbox"
-                          checked={remove.has(t.id)}
+                          checked={remove.has(tag.id)}
                           onChange={(e) =>
                             setRemove((cur) => {
                               const next = new Set(cur)
-                              if (e.target.checked) next.add(t.id)
-                              else next.delete(t.id)
+                              if (e.target.checked) next.add(tag.id)
+                              else next.delete(tag.id)
                               return next
                             })
                           }
                           className="size-4 accent-accent"
                         />
-                        {t.name} <span className="text-white/55">{counts.get(t.id) ?? 0}</span>
+                        {tagLabel(tag.name)} <span className="text-white/55">{counts.get(tag.id) ?? 0}</span>
                       </label>
                     ))}
                   </div>
@@ -147,10 +149,10 @@ export default function AutoTagDialog({ words, tags, onClose }: Props) {
 
               <div className="flex flex-wrap justify-end gap-2">
                 <button onClick={onClose} disabled={autoTag.isPending} className="btn-ghost">
-                  Скасувати
+                  {t('autoTag.cancel')}
                 </button>
                 <button onClick={apply} disabled={autoTag.isPending || (plan.links.length === 0 && remove.size === 0)} className="btn-primary">
-                  {autoTag.isPending ? (progress ? `Зберігаю… ${progress[0]} / ${progress[1]}` : 'Зберігаю…') : 'Застосувати'}
+                  {autoTag.isPending ? (progress ? t('autoTag.savingProgress', { done: progress[0], total: progress[1] }) : t('autoTag.saving')) : t('autoTag.apply')}
                 </button>
               </div>
             </>

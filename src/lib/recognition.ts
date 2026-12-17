@@ -1,3 +1,4 @@
+import { t, type MessageKey } from '../i18n'
 import { langConfig } from './lang'
 import { levenshtein } from './text'
 
@@ -33,12 +34,12 @@ const Ctor: RecognitionCtor | undefined =
 
 export const canRecognize = Boolean(Ctor)
 
-const ERRORS: Record<string, string> = {
-  'not-allowed': 'Немає доступу до мікрофона. Дозвольте його в налаштуваннях браузера або пропустіть вправу.',
-  'service-not-allowed': 'Браузер не дозволяє розпізнавання мовлення на цій сторінці.',
-  'no-speech': 'Нічого не почуто. Спробуйте ще раз, трохи голосніше.',
-  'audio-capture': 'Мікрофон не знайдено.',
-  network: 'Для розпізнавання потрібен інтернет.',
+const ERRORS: Record<string, MessageKey> = {
+  'not-allowed': 'recognition.error.notAllowed',
+  'service-not-allowed': 'recognition.error.serviceNotAllowed',
+  'no-speech': 'recognition.error.noSpeech',
+  'audio-capture': 'recognition.error.audioCapture',
+  network: 'recognition.error.network',
 }
 
 export interface Listening {
@@ -48,7 +49,7 @@ export interface Listening {
 }
 
 export function startListening(onInterim?: (text: string) => void): Listening {
-  if (!Ctor) throw new Error('Розпізнавання мовлення не підтримується в цьому браузері.')
+  if (!Ctor) throw new Error(t('recognition.unsupported'))
   const rec = new Ctor()
   rec.lang = langConfig.recognition
   rec.interimResults = true
@@ -66,7 +67,7 @@ export function startListening(onInterim?: (text: string) => void): Listening {
     }
     rec.onerror = (e) => {
       if (e.error === 'aborted') resolve([])
-      else reject(new Error(ERRORS[e.error] ?? `Помилка розпізнавання: ${e.error}`))
+      else reject(new Error(ERRORS[e.error] ? t(ERRORS[e.error]) : t('recognition.error.other', { code: e.error })))
     }
     rec.onend = () => resolve(heard)
   })

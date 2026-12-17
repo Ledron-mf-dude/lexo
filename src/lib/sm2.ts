@@ -1,3 +1,5 @@
+import { t } from '../i18n'
+
 /** SM-2-style spaced repetition (Anki-like: again / hard / good / easy). */
 
 export type Grade = 'again' | 'hard' | 'good' | 'easy'
@@ -51,11 +53,11 @@ export function schedule(state: SrsState, grade: Grade, now: Date = new Date()):
 
 /** Short label for the button under a grade, e.g. "10 хв", "6 д", "2 міс". */
 export function intervalLabel(state: SrsState, grade: Grade): string {
-  if (grade === 'again') return `${AGAIN_MINUTES} хв`
+  if (grade === 'again') return t('sm2.minutes', { n: AGAIN_MINUTES })
   const days = schedule(state, grade).interval_days
-  if (days < 30) return `${days} д`
-  if (days < 365) return `${Math.round(days / 30)} міс`
-  return `${(days / 365).toFixed(1)} р`
+  if (days < 30) return t('sm2.days', { n: days })
+  if (days < 365) return t('sm2.months', { n: Math.round(days / 30) })
+  return t('sm2.years', { n: (days / 365).toFixed(1) })
 }
 
 const RANK: Record<Grade, number> = { again: 0, hard: 1, good: 2, easy: 3 }

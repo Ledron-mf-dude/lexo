@@ -182,10 +182,51 @@ export interface ParseOptions {
    * diacritics as Latin, and German keeps the capital of a noun. The rest of the rules are the same.
    */
   lang?: string
+  /**
+   * The reader's language is written in Latin letters too (English, German, Spanish), so the script cannot tell a
+   * word from its translation: each line gives one word, the first piece of it (before a separator, or the first
+   * column), and the rest of the line is skipped except a sentence after the word, which is its example.
+   * `translations` is ignored then (nothing is taken as a translation). Off (the default): the translations are in
+   * Cyrillic (a Ukrainian reader) and are told apart by their script.
+   */
+  oneWordPerLine?: boolean
 }
 
 interface Entry extends Candidate {
   cell: number
+}
+
+/** One word per line, for a reader whose language is written in Latin letters too (`oneWordPerLine`). */
+function parseLineLatin(line: OcrLine): Candidate[] {
+  const cells = line.filter((c) => /[\p{L}]/u.test(c.text) && !isTranscription(c.text))
+  let word: Candidate | null = null
+  // The first piece of the line with letters is the word; if it is not a valid one, the line gives nothing.
+  let tried = false
+  for (const cell of cells) {
+    for (const piece of strip(cell.text).split(SEPARATOR).map((p) => p.trim()).filter(Boolean)) {
+      for (const run of runsOf(piece, cell.conf)) {
+        if (run.kind !== 'lat') continue
+        if (word) {
+          // Only an example sentence is taken after the word; a translation or anything else is skipped.
+          if (!word.example && isSentence(run.text, true)) word.example = run.text.replace(/^[\s"'“”«»]+|[\s"'“”«»]+$/g, '').replace(/\s+([.,;!?])/g, '$1')
+          continue
+        }
+        if (tried) return []
+        tried = true
+        if (isSentence(run.text, false)) return []
+        const text = tidyEdges(run.text)
+        const marks = text.replace(/[|~^_{}<>\\@#$%*=¢©®™]/g, '')
+        const term = placeholders(marks.replace(/(?<=[A-Za-z])[015](?=[A-Za-z])/g, (d) => ({ '0': 'o', '1': 'l', '5': 's' })[d]!))
+        const odd = /'/.test(term) && !/(n't|'s|'re|'ve|'ll|'d|'m)\b/i.test(term.replace(/\bone's\b/g, ''))
+        const candidate: Candidate = { term: normalizeTerm(term), translation: '', example: '', uncertain: run.conf < LOW_CONFIDENCE || term !== text || odd }
+        if (!valid(candidate)) return []
+        word = candidate
+      }
+      // The rest of the word's piece (and of its cell) is its translation: skipped.
+      if (word) break
+    }
+  }
+  return word ? [word] : []
 }
 
 function parseLine(line: OcrLine, keepTranslations: boolean): Candidate[] {
@@ -254,7 +295,7 @@ export function parseWordLines(lines: OcrLine[], options: ParseOptions = {}): Ca
   keepCase = lang === 'de'
   const byTerm = new Map<string, Candidate>()
   for (const line of lines) {
-    for (const c of parseLine(line, options.translations ?? true)) {
+    for (const c of options.oneWordPerLine ? parseLineLatin(line) : parseLine(line, options.translations ?? true)) {
       const old = byTerm.get(c.term)
       if (!old) byTerm.set(c.term, c)
       else {

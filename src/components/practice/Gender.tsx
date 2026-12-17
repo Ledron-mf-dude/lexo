@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect, useState } from 'react'
 import { langConfig } from '../../lib/lang'
 import type { Grade } from '../../lib/sm2'
@@ -26,8 +27,8 @@ export default function Gender({ card, onGrade }: Props) {
 
   useEffect(() => {
     if (!answered || !isRight) return
-    const t = setTimeout(() => onGrade('good'), 900)
-    return () => clearTimeout(t)
+    const timer = setTimeout(() => onGrade('good'), 900)
+    return () => clearTimeout(timer)
   }, [answered, isRight, onGrade])
 
   useEffect(() => {
@@ -55,13 +56,13 @@ export default function Gender({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-56 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-3">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Який рід?</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.gender.prompt')}</p>
           <p className="flex items-center justify-center gap-2 text-4xl font-light tracking-tight break-words">
             {answered ? termLabel(word) : `… ${word.term}`}
             <SpeakButton text={word.term} />
           </p>
           <p className="text-sm text-white/55">{word.translation}</p>
-          {answered && plural && <p className="text-sm text-white/55">мн. {plural}</p>}
+          {answered && plural && <p className="text-sm text-white/55">{t('ex.plural', { plural })}</p>}
           {answered && word.example && <p className="text-sm text-white/55 italic">{word.example}</p>}
         </div>
       </div>
@@ -77,7 +78,7 @@ export default function Gender({ card, onGrade }: Props) {
 
       {answered && !isRight && (
         <button onClick={() => onGrade('again', picked ?? undefined)} className="btn-primary w-full">
-          Далі
+          {t('ex.next')}
         </button>
       )}
     </div>

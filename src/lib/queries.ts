@@ -4,7 +4,8 @@ import { setRecordings } from './speech'
 import { all, get, newId, patch, put, ready, remove, type WordRec } from './store/local'
 import { addWords, deleteWords, ensureTags, langWords, liveWordIds, toProgress, toTag, toWord, type WordWithTags } from './store/model'
 import { splitTerm } from './study'
-import { builtInColor } from './tagTaxonomy'
+import { builtInColor, canonicalTag, tagLabel } from './tagTaxonomy'
+import { compareText, t } from '../i18n'
 
 /**
  * React hooks over the local store (lib/store). Queries read the device; mutations write to it, and the store's
@@ -67,7 +68,7 @@ export function useTags() {
       await ready()
       return all('tags')
         .map(toTag)
-        .sort((a, b) => a.name.localeCompare(b.name, 'uk'))
+        .sort((a, b) => compareText(tagLabel(a.name), tagLabel(b.name)))
     },
   })
 }
@@ -90,7 +91,7 @@ export function useSaveWord() {
         ...(noun.article !== undefined && { article: orNull(noun.article) }),
         ...(noun.plural !== undefined && { plural: orNull(noun.plural) }),
       }
-      const tagIds = [...new Set(ensureTags(input.tagNames))]
+      const tagIds = [...new Set(ensureTags(input.tagNames.map(canonicalTag)))]
       if (input.id) patch('words', [{ id: input.id, ...fields, tagIds }])
       else addWords([{ ...fields, tagIds }])
     },
@@ -138,8 +139,12 @@ export function useImportWords() {
         existing.add(key)
         fresh.push(w)
       }
-      const extra = args.extraTag.trim()
-      const withTags = fresh.map((w) => ({ ...w, tagNames: extra ? [...new Set([...w.tagNames, extra])] : w.tagNames }))
+      // Tag names typed by the user or read from a file: a built-in tag's shown name («travel») is that tag.
+      const extra = canonicalTag(args.extraTag)
+      const withTags = fresh.map((w) => {
+        const names = w.tagNames.map(canonicalTag)
+        return { ...w, tagNames: extra ? [...new Set([...names, extra])] : [...new Set(names)] }
+      })
 
       const tagNames = [...new Set(withTags.flatMap((w) => w.tagNames))]
       const tagIds = ensureTags(tagNames)
@@ -241,15 +246,18 @@ export const TAG_COLORS = ['#7c9bff', '#5eead4', '#6ee7b7', '#fbbf24', '#fb7185'
 /** Create / rename / recolour / delete / merge tags. */
 export function useTagActions() {
   const create = useMutation({
-    mutationFn: async (name: string) => {
-      if (all('tags').some((t) => t.name === name.trim())) throw new Error('Тег із такою назвою вже існує.')
-      put('tags', [{ id: newId(), name: name.trim(), color: builtInColor(name.trim()) ?? null }])
+    mutationFn: async (typed: string) => {
+      // A built-in tag typed under its shown name («travel») is stored by its own name (lib/tagTaxonomy.ts).
+      const name = canonicalTag(typed)
+      if (all('tags').some((tag) => tag.name === name)) throw new Error(t('queries.tagExists'))
+      put('tags', [{ id: newId(), name, color: builtInColor(name) ?? null }])
     },
   })
   const rename = useMutation({
-    mutationFn: async ({ id, name }: { id: string; name: string }) => {
-      if (all('tags').some((t) => t.name === name.trim() && t.id !== id)) throw new Error('Тег із такою назвою вже існує.')
-      patch('tags', [{ id, name: name.trim() }])
+    mutationFn: async ({ id, name: typed }: { id: string; name: string }) => {
+      const name = canonicalTag(typed)
+      if (all('tags').some((tag) => tag.name === name && tag.id !== id)) throw new Error(t('queries.tagExists'))
+      patch('tags', [{ id, name }])
     },
   })
   const recolor = useMutation({

@@ -7,6 +7,7 @@ import Layout from './components/Layout'
 import { AuthProvider } from './lib/auth'
 import { lazyPage } from './lib/lazyPage'
 import { queryClient } from './lib/queryClient'
+import { t } from './i18n'
 import Account from './pages/Account'
 import Practice from './pages/Practice'
 import Tags from './pages/Tags'
@@ -25,7 +26,10 @@ const ReadingText = lazyPage(() => import('./pages/ReadingText'))
 const LegacyImport = lazyPage(() => import('./pages/LegacyImport'))
 
 // Shown while a lazily loaded section (grammar, statistics) downloads.
-const loading = <p className="animate-pulse text-white/55">Завантаження…</p>
+function Loading() {
+  return <p className="animate-pulse text-white/55">{t('app.loading')}</p>
+}
+const loading = <Loading />
 
 // HashRouter: GitHub Pages has no server-side fallback for deep links.
 export default function App() {

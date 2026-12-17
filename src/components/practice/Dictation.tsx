@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { langConfig, studyLang } from '../../lib/lang'
 import { foldedWords, notesText } from '../../lib/study'
@@ -61,19 +62,19 @@ export default function Dictation({ card, onGrade }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-48 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-4">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Запишіть речення</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.dictation.prompt')}</p>
           <div className="flex items-center justify-center gap-3">
-            <button type="button" onClick={() => speak(sentence)} aria-label="Прослухати ще раз" className="grid size-16 place-items-center rounded-full bg-accent/20 text-accent transition-colors hover:bg-accent/30">
+            <button type="button" onClick={() => speak(sentence)} aria-label={t('ex.listenAgain')} className="grid size-16 place-items-center rounded-full bg-accent/20 text-accent transition-colors hover:bg-accent/30">
               <svg viewBox="0 0 24 24" className="size-7" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="M11 5 6 9H3v6h3l5 4V5Z" />
                 <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" />
               </svg>
             </button>
             <button type="button" onClick={() => speak(sentence, 0.6)} className="rounded-full border border-white/12 px-4 py-2 text-sm text-white/55 transition-colors hover:text-white">
-              Повільно
+              {t('ex.slow')}
             </button>
           </div>
-          <p className="text-sm text-white/55">Підказка: у реченні є слово «{card.word.translation}»</p>
+          <p className="text-sm text-white/55">{t('ex.dictation.hint', { translation: card.word.translation })}</p>
         </div>
       </div>
 
@@ -92,22 +93,22 @@ export default function Dictation({ card, onGrade }: Props) {
             autoComplete="off"
             autoCapitalize="sentences"
             spellCheck={false}
-            placeholder="Що ви почули"
+            placeholder={t('ex.dictation.placeholder')}
             className="field text-center text-lg"
           />
           <div className="grid grid-cols-2 gap-2">
             <button type="button" onClick={() => setResult('wrong')} className="btn-ghost">
-              Не розібрав
+              {t('ex.notHeard')}
             </button>
             <button disabled={value.trim() === ''} className="btn-primary">
-              Перевірити
+              {t('ex.check')}
             </button>
           </div>
         </form>
       ) : (
         <>
-          {result !== 'exact' && value.trim() && <p className="text-center text-sm text-white/60">Ви написали: «{value.trim()}»</p>}
-          <Verdict result={result} expected={sentence} notes={result === 'note' ? notesText(['spelling']) : []} onGrade={onGrade} typoLabel="Майже — одне-два слова відрізняються" />
+          {result !== 'exact' && value.trim() && <p className="text-center text-sm text-white/60">{t('ex.dictation.youWrote', { text: value.trim() })}</p>}
+          <Verdict result={result} expected={sentence} notes={result === 'note' ? notesText(['spelling']) : []} onGrade={onGrade} typoLabel={t('ex.dictation.typo')} />
         </>
       )}
     </div>

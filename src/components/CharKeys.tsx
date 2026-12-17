@@ -1,4 +1,5 @@
 import { useEffect, useState, type RefObject } from 'react'
+import { t } from '../i18n'
 import { langConfig, studyLang } from '../lib/lang'
 
 type Field = HTMLInputElement | HTMLTextAreaElement
@@ -62,14 +63,14 @@ export default function CharKeys({ target, className = '' }: CharBarProps) {
 
   const key = 'chip min-w-9 justify-center px-2.5 py-1 text-base'
   return (
-    <div role="toolbar" aria-label="Літери мови" className={`chip-row ${className}`} onMouseDown={(e) => e.preventDefault()}>
+    <div role="toolbar" aria-label={t('charKeys.label')} className={`chip-row ${className}`} onMouseDown={(e) => e.preventDefault()}>
       {chars.map((ch) => (
-        <button key={ch} type="button" tabIndex={-1} onClick={() => press(ch)} className={key} aria-label={`Ввести ${caps ? upper(ch) : ch}`}>
+        <button key={ch} type="button" tabIndex={-1} onClick={() => press(ch)} className={key} aria-label={t('charKeys.type', { ch: caps ? upper(ch) : ch })}>
           {caps ? upper(ch) : ch}
         </button>
       ))}
       {hasCaps && (
-        <button type="button" tabIndex={-1} onClick={() => setCaps((c) => !c)} data-on={caps} aria-pressed={caps} className={key} aria-label="Великі літери">
+        <button type="button" tabIndex={-1} onClick={() => setCaps((c) => !c)} data-on={caps} aria-pressed={caps} className={key} aria-label={t('charKeys.caps')}>
           ⇧
         </button>
       )}

@@ -1,22 +1,26 @@
 /**
- * Built-in tags that group vocabulary by meaning ("Теми") and by kind of expression ("Мова").
- * Tags with other names are the user's own and are shown as "Мої теги".
+ * Built-in tags that group vocabulary by meaning (group «topic») and by kind of expression («language»).
+ * Tags with other names are the user's own («own»).
  * A dictionary of topic codes for known words lives in src/content/<lang>/wordTopics.json (loaded on demand).
+ *
+ * A built-in tag is stored by its Ukrainian `name` (as it always was: the names in users' data, in article `wordTags`
+ * and in older app versions stay valid), and recognised by that name as its two-letter code. The interface shows it
+ * in the reader's language: `tagLabel(name)` (catalog keys `tag.<CODE>`). A tag the reader types under its shown name
+ * («travel») is the built-in one (`canonicalTag`).
  */
 
+import { compareText, t, type MessageKey } from '../i18n'
 import { langConfig, loadLangFile } from './lang'
 
 export type TagGroup = 'topic' | 'language' | 'own'
 
-export const GROUP_LABELS: Record<TagGroup, string> = {
-  topic: 'Теми',
-  language: 'Мова',
-  own: 'Мої теги',
-}
+/** The heading of a group of tags. */
+export const groupLabel = (group: TagGroup) => t(`tags.group.${group}` as MessageKey)
 
 export const GROUP_ORDER: TagGroup[] = ['topic', 'language', 'own']
 
 interface BuiltInTag {
+  /** The stored name (Ukrainian, never shown in another interface language: `tagLabel`). */
   name: string
   group: Exclude<TagGroup, 'own'>
   color: string
@@ -62,8 +66,27 @@ export const BUILT_IN: Record<string, BuiltInTag> = {
 }
 
 const BY_NAME = new Map(Object.values(BUILT_IN).map((t) => [t.name, t]))
+const CODE_OF = new Map(Object.entries(BUILT_IN).map(([code, t]) => [t.name, code]))
 // Display order inside a group: the order of BUILT_IN.
 const ORDER = new Map(Object.values(BUILT_IN).map((t, i) => [t.name, i]))
+
+/** The code of a built-in tag by its stored name («спорт» → SP), or undefined for the user's own tag. */
+export const tagCode = (name: string) => CODE_OF.get(name)
+
+/** A tag's name as the interface shows it: a built-in tag in the reader's language, the user's own as it was typed. */
+export function tagLabel(name: string): string {
+  const code = CODE_OF.get(name)
+  return code ? t(`tag.${code}` as MessageKey) : name
+}
+
+/** The stored name for a tag name the reader typed: a built-in tag's shown name gives its stored name. */
+export function canonicalTag(input: string): string {
+  const typed = input.trim()
+  if (BY_NAME.has(typed)) return typed
+  const lower = typed.toLocaleLowerCase()
+  for (const [name, code] of CODE_OF) if (t(`tag.${code}` as MessageKey).toLocaleLowerCase() === lower) return name
+  return typed
+}
 
 export const isBuiltInTag = (name: string) => BY_NAME.has(name)
 export const groupOf = (name: string): TagGroup => BY_NAME.get(name)?.group ?? 'own'
@@ -75,7 +98,7 @@ export function groupTags<T extends { name: string }>(tags: T[]): { group: TagGr
     group,
     tags: tags
       .filter((t) => groupOf(t.name) === group)
-      .sort((a, b) => (group === 'own' ? a.name.localeCompare(b.name, 'uk') : ORDER.get(a.name)! - ORDER.get(b.name)!)),
+      .sort((a, b) => (group === 'own' ? compareText(a.name, b.name) : ORDER.get(a.name)! - ORDER.get(b.name)!)),
   })).filter((g) => g.tags.length > 0)
 }
 

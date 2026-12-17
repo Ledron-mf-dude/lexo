@@ -1,4 +1,5 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
+import { t } from '../i18n'
 import { isOnline } from './offline'
 import { flush, merge, raw, ready } from './store/local'
 import { LEGACY_TABLES, planLegacyImport, type DeviceRecords, type LegacyData, type LegacyTable } from './store/legacy'
@@ -46,28 +47,28 @@ export interface LegacyResult {
   matched: { words: number; tags: number }
 }
 
-const PAUSED =
-  'Сервер старого акаунта не відповідає. Найчастіше це означає, що проєкт Supabase призупинено через неактивність: його треба відновити в панелі Supabase. Спробуйте пізніше.'
-const OFFLINE = 'Немає з’єднання з інтернетом. Підключіться до мережі й спробуйте ще раз.'
+const PAUSED = () => t('legacy.error.paused')
+const OFFLINE = () => t('legacy.error.offline')
 
 /** A message for the user from a failed auth or REST call. */
 function describe(e: { status?: number; code?: string; message?: string } | null | undefined, stage: 'auth' | 'read'): string {
-  if (!isOnline()) return OFFLINE
+  if (!isOnline()) return OFFLINE()
   const status = e?.status ?? 0
   const code = e?.code ?? ''
   const message = (e?.message ?? '').toLowerCase()
   // A paused project answers 540; an unreachable one (or one without CORS headers while paused) fails the fetch.
   if (status === 0 || status === 540 || status >= 500 || message.includes('failed to fetch') || message.includes('networkerror') || message.includes('load failed'))
-    return PAUSED
-  if (status === 429 || code === 'over_request_rate_limit') return 'Забагато спроб входу. Зачекайте кілька хвилин і спробуйте ще раз.'
+    return PAUSED()
+  if (status === 429 || code === 'over_request_rate_limit') return t('legacy.error.rateLimit')
   if (stage === 'auth') {
-    if (code === 'invalid_credentials' || message.includes('invalid login credentials')) return 'Неправильна пошта або пароль.'
-    if (code === 'email_not_confirmed') return 'Пошту цього акаунта так і не підтвердили, тому вхід неможливий.'
-    if (code === 'user_banned') return 'Цей акаунт заблоковано.'
-    if (code === 'refresh_token_not_found' || code === 'session_expired' || message.includes('refresh token')) return 'Збережений вхід застарів. Увійдіть поштою й паролем.'
+    if (code === 'invalid_credentials' || message.includes('invalid login credentials')) return t('legacy.error.credentials')
+    if (code === 'email_not_confirmed') return t('legacy.error.notConfirmed')
+    if (code === 'user_banned') return t('legacy.error.banned')
+    if (code === 'refresh_token_not_found' || code === 'session_expired' || message.includes('refresh token')) return t('legacy.error.sessionExpired')
   }
-  if (status === 401 || status === 403) return 'Старий сервер не прийняв вхід. Увійдіть ще раз.'
-  return `Не вдалося ${stage === 'auth' ? 'увійти' : 'прочитати дані'}: ${e?.message || 'невідома помилка'}.`
+  if (status === 401 || status === 403) return t('legacy.error.rejected')
+  if (!e?.message) return stage === 'auth' ? t('legacy.error.authUnknown') : t('legacy.error.readUnknown')
+  return stage === 'auth' ? t('legacy.error.auth', { message: e.message }) : t('legacy.error.read', { message: e.message })
 }
 
 /** The ref of the project, as in its storage key `sb-<ref>-auth-token`. */
@@ -111,7 +112,7 @@ export function forgetLegacySession() {
 }
 
 async function client(): Promise<SupabaseClient> {
-  if (!URL_ || !KEY) throw new LegacyError('Перенесення не налаштоване в цій збірці.')
+  if (!URL_ || !KEY) throw new LegacyError(t('legacy.error.notConfigured'))
   const { createClient } = await import('@supabase/supabase-js')
   return createClient(URL_, KEY, {
     // The session lives only in memory, for this import.
@@ -146,20 +147,20 @@ export type LegacySignIn = { email: string; password: string } | { stored: true 
  * user. The imported records count as changes made here, so a signed-in device sends them to its cloud.
  */
 export async function importLegacy(how: LegacySignIn, onProgress: (p: LegacyProgress) => void): Promise<LegacyResult> {
-  if (!isOnline()) throw new LegacyError(OFFLINE)
+  if (!isOnline()) throw new LegacyError(OFFLINE())
   let sb: SupabaseClient
   try {
     sb = await client()
   } catch (e) {
     if (e instanceof LegacyError) throw e
     // The chunk of supabase-js could not be downloaded.
-    throw new LegacyError(OFFLINE)
+    throw new LegacyError(OFFLINE())
   }
   let email: string | null = null
   try {
     if ('stored' in how) {
       const s = storedLegacySession()
-      if (!s) throw new LegacyError('Збереженого входу вже немає. Увійдіть поштою й паролем.')
+      if (!s) throw new LegacyError(t('legacy.error.noStoredSession'))
       const { data, error } = await sb.auth.setSession({ access_token: s.access_token, refresh_token: s.refresh_token })
       if (error || !data.session) throw new LegacyError(describe(error, 'auth'))
       email = data.session.user.email ?? s.email
@@ -170,7 +171,7 @@ export async function importLegacy(how: LegacySignIn, onProgress: (p: LegacyProg
     }
 
     const data = {} as Record<LegacyTable, unknown[]>
-    for (const t of LEGACY_TABLES) data[t] = await readTable(sb, t, onProgress)
+    for (const table of LEGACY_TABLES) data[table] = await readTable(sb, table, onProgress)
 
     await ready()
     const device: DeviceRecords = { words: raw('words'), tags: raw('tags'), progress: raw('progress'), reviews: raw('reviews'), answers: raw('answers') }
@@ -182,7 +183,7 @@ export async function importLegacy(how: LegacySignIn, onProgress: (p: LegacyProg
     forgetLegacySession()
     return {
       email,
-      read: Object.fromEntries(LEGACY_TABLES.map((t) => [t, data[t].length])) as Record<LegacyTable, number>,
+      read: Object.fromEntries(LEGACY_TABLES.map((table) => [table, data[table].length])) as Record<LegacyTable, number>,
       added: {
         words: plan.recs.words.length,
         tags: plan.recs.tags.length,

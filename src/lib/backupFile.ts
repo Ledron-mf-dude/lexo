@@ -1,6 +1,6 @@
 import { noteBackup } from './dataGuard'
 import { LEGACY_KEYS, type DeviceKey } from './deviceData'
-import { BackupError, makeBackup, newerThanDevice, parseBackup } from './store/backup'
+import { makeBackup, newerThanDevice, parseBackup } from './store/backup'
 import { COLLECTIONS, flush, merge, raw, ready, SCHEMA_VERSION, type Collection, type DeviceRec } from './store/local'
 import { syncSoon } from './store/sync'
 import { downloadText } from './wordsExport'
@@ -67,4 +67,4 @@ export async function restoreBackup(text: string): Promise<RestoreResult> {
   return { taken, same: total - takenTotal, skipped, device }
 }
 
-export { BackupError }
+export { BackupError, type BackupErrorKind } from './store/backup'

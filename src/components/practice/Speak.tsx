@@ -1,3 +1,5 @@
+import { t } from '../../i18n'
+import { studyLang } from '../../lib/lang'
 import { useEffect, useRef, useState } from 'react'
 import { checkSpoken, startListening, type Listening, type SpokenResult } from '../../lib/recognition'
 import type { Grade } from '../../lib/sm2'
@@ -42,7 +44,7 @@ export default function Speak({ card, onGrade, onSkip }: Props) {
       const alternatives = await s.result
       setListening(false)
       if (alternatives.length === 0) {
-        setError('Нічого не почуто. Натисніть мікрофон і скажіть слово.')
+        setError(t('ex.speak.nothingHeard'))
         return
       }
       setHeard(alternatives[0])
@@ -60,7 +62,7 @@ export default function Speak({ card, onGrade, onSkip }: Props) {
     <div className="space-y-4">
       <div className="glass grid min-h-56 place-items-center rounded-[2rem] p-8 text-center">
         <div className="space-y-3">
-          <p className="text-xs tracking-widest text-white/55 uppercase">Скажіть англійською</p>
+          <p className="text-xs tracking-widest text-white/55 uppercase">{t('ex.speak.prompt', { lang: studyLang })}</p>
           <p className="text-3xl font-light tracking-tight break-words">{word.translation}</p>
           {word.definition && <p className="text-sm text-white/55">{word.definition}</p>}
         </div>
@@ -68,8 +70,8 @@ export default function Speak({ card, onGrade, onSkip }: Props) {
 
       {result !== null ? (
         <>
-          {heard && result !== 'exact' && <p className="text-center text-sm text-white/60">Почули: «{heard}»</p>}
-          <Verdict result={result} expected={word.term} word={word} onGrade={onGrade} typoLabel="Майже — звучить трохи інакше" />
+          {heard && result !== 'exact' && <p className="text-center text-sm text-white/60">{t('ex.speak.heard', { heard })}</p>}
+          <Verdict result={result} expected={word.term} word={word} onGrade={onGrade} typoLabel={t('ex.speak.typo')} />
         </>
       ) : (
         <div className="space-y-4">
@@ -77,7 +79,7 @@ export default function Speak({ card, onGrade, onSkip }: Props) {
             <button
               type="button"
               onClick={listen}
-              aria-label={listening ? 'Зупинити запис' : 'Почати говорити'}
+              aria-label={listening ? t('ex.speak.stop') : t('ex.speak.start')}
               className={`relative grid size-20 place-items-center rounded-full transition-colors ${listening ? 'bg-bad/25 text-bad' : 'bg-accent/20 text-accent hover:bg-accent/30'}`}
             >
               {listening && <span className="absolute inset-0 animate-ping rounded-full bg-bad/20" aria-hidden />}
@@ -87,21 +89,25 @@ export default function Speak({ card, onGrade, onSkip }: Props) {
               </svg>
             </button>
             <p className="min-h-6 text-center text-sm text-white/55">
-              {listening ? interim || 'Слухаю…' : heard ? `Почули: «${heard}» — не те слово, спробуйте ще (${MAX_TRIES - tries})` : 'Натисніть і скажіть слово'}
+              {listening
+                ? interim || t('ex.speak.listening')
+                : heard
+                  ? t('ex.speak.tryAgain', { heard, n: MAX_TRIES - tries })
+                  : t('ex.speak.tapAndSay')}
             </p>
             {error && <p className="text-center text-sm text-bad">{error}</p>}
           </div>
 
           <div className="grid grid-cols-2 gap-2">
             <button type="button" onClick={() => setResult('wrong')} className="btn-ghost">
-              Показати слово
+              {t('ex.speak.showWord')}
             </button>
             <button type="button" onClick={() => onSkip(false)} className="btn-ghost">
-              Пропустити
+              {t('ex.speak.skip')}
             </button>
           </div>
           <button type="button" onClick={() => onSkip(true)} className="w-full text-center text-sm text-white/55 hover:text-white">
-            Не можу говорити зараз — пропустити всі такі картки
+            {t('ex.speak.skipAll')}
           </button>
         </div>
       )}

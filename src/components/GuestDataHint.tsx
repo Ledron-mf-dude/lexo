@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { t } from '../i18n'
 import { dismissHint, useDataCounts, useHintState, worthKeeping } from '../lib/dataGuard'
-import { ANSWER, count, WORD } from '../lib/plural'
 import { signIn, useSync } from '../lib/store/sync'
 
 /** A backup file this recent makes the backup advice unnecessary for now. */
@@ -20,24 +20,26 @@ export default function GuestDataHint() {
   if (hint.dismissed || sync.user || sync.loading || sync.owner || !worthKeeping(counts)) return null
   if (!sync.available && hint.backupAt !== null && now - hint.backupAt < BACKUP_FRESH) return null
 
-  const what = [counts.words > 0 && count(counts.words, WORD), counts.answers > 0 && count(counts.answers, ANSWER)].filter(Boolean).join(' і ')
+  const what =
+    counts.words > 0 && counts.answers > 0
+      ? t('guestHint.what.both', { words: counts.words, answers: counts.answers })
+      : counts.words > 0
+        ? t('guestHint.what.words', { n: counts.words })
+        : t('guestHint.what.answers', { n: counts.answers })
   return (
-    <aside className="glass mb-4 space-y-2 rounded-3xl p-4 text-sm" aria-label="Збереження даних">
-      <p className="text-white/70">
-        На цьому пристрої вже {what}. Браузер може очистити дані сайту, яким довго не користувались, а з телефоном вони можуть загубитися.{' '}
-        {sync.available ? 'Увійдіть через Google, щоб мати копію в хмарі, або збережіть резервну копію файлом.' : 'Збережіть резервну копію файлом, щоб не втратити їх.'}
-      </p>
+    <aside className="glass mb-4 space-y-2 rounded-3xl p-4 text-sm" aria-label={t('guestHint.label')}>
+      <p className="text-white/70">{t('guestHint.text', { what, cloud: sync.available ? 'yes' : 'no' })}</p>
       <div className="flex flex-wrap gap-2">
         {sync.available && (
           <button onClick={() => void signIn()} className="btn-primary text-sm">
-            {sync.fake ? 'Увійти (тестова хмара)' : 'Увійти через Google'}
+            {sync.fake ? t('guestHint.signInFake') : t('guestHint.signIn')}
           </button>
         )}
         <Link to="/account" className={`${sync.available ? 'btn-ghost' : 'btn-primary'} text-sm`}>
-          Резервна копія
+          {t('guestHint.backup')}
         </Link>
         <button onClick={dismissHint} className="btn-ghost text-sm text-white/55">
-          Не зараз
+          {t('guestHint.notNow')}
         </button>
       </div>
     </aside>

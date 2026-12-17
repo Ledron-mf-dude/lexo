@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
-import { availableLangs, LANGS, studyLang, switchLang, type Lang } from '../lib/lang'
+import { t } from '../i18n'
+import { availableLangs, studyLang, switchLang, type Lang } from '../lib/lang'
+import { NATIVE_NAMES, NATIVES, nativeLang, switchNative } from '../lib/native'
 
 /**
  * Where a page goes in another language: the vocabulary pages stay (they show that language's words), a grammar or
@@ -17,9 +19,15 @@ interface Props {
   align?: 'right' | 'left'
 }
 
+const item = 'flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2 text-left text-sm transition-colors'
+const on = 'bg-white/10 text-accent'
+const off = 'text-white/75 hover:bg-white/5 hover:text-white'
+
 /**
- * The study language as a small button with its code («EN»), opening the list of languages. Choosing one reloads the
- * page (lib/lang.ts `switchLang`). Nothing while the build has one language.
+ * The study language as a small button with its code («EN») and a globe, opening the list of study languages and
+ * below it the languages of the interface, each written in itself (🌐), so a reader who cannot read the current
+ * interface finds their own. Choosing one reloads the page (lib/lang.ts `switchLang`, lib/native.ts `switchNative`).
+ * With one study language the button still opens the interface list.
  */
 export default function LangSwitcher({ className = '', align = 'right' }: Props) {
   const [open, setOpen] = useState(false)
@@ -39,7 +47,6 @@ export default function LangSwitcher({ className = '', align = 'right' }: Props)
     }
   }, [open])
 
-  if (availableLangs.length < 2) return null
   return (
     <div ref={box} className={`relative ${className}`}>
       <button
@@ -47,23 +54,48 @@ export default function LangSwitcher({ className = '', align = 'right' }: Props)
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-haspopup="menu"
-        aria-label={`Мова навчання: ${LANGS[studyLang].name}`}
+        aria-label={t('langSwitcher.label', { name: t('lang.name', { lang: studyLang }) })}
         className="chip px-2.5 py-1 text-xs tracking-wider uppercase"
       >
+        <span aria-hidden>🌐 </span>
         {studyLang} <span aria-hidden>▾</span>
       </button>
       {open && (
         <div role="menu" className={`bg-panel absolute top-full z-30 mt-1.5 min-w-40 space-y-0.5 rounded-2xl border border-white/10 p-1.5 shadow-xl ${align === 'right' ? 'right-0' : 'left-0'}`}>
-          {availableLangs.map((l) => (
+          {availableLangs.length > 1 && (
+            <>
+              <p className="px-3 pt-1 pb-0.5 text-[0.6875rem] tracking-widest text-white/45 uppercase">{t('langSwitcher.study')}</p>
+              {availableLangs.map((l) => (
+                <button
+                  key={l}
+                  type="button"
+                  role="menuitemradio"
+                  aria-checked={l === studyLang}
+                  onClick={() => (l === studyLang ? setOpen(false) : switchLang(l, pathIn(l, pathname)))}
+                  className={`${item} ${l === studyLang ? on : off}`}
+                >
+                  {t('lang.name', { lang: l })}
+                  <span className="text-xs text-white/50 uppercase">{l}</span>
+                </button>
+              ))}
+              <div className="my-1 border-t border-white/10" />
+            </>
+          )}
+          <p className="px-3 pt-1 pb-0.5 text-[0.6875rem] tracking-widest text-white/45 uppercase">
+            <span aria-hidden>🌐 </span>
+            {t('langSwitcher.interface')}
+          </p>
+          {NATIVES.map((l) => (
             <button
               key={l}
               type="button"
               role="menuitemradio"
-              aria-checked={l === studyLang}
-              onClick={() => (l === studyLang ? setOpen(false) : switchLang(l, pathIn(l, pathname)))}
-              className={`flex w-full items-center justify-between gap-3 rounded-xl px-3 py-2 text-left text-sm transition-colors ${l === studyLang ? 'bg-white/10 text-accent' : 'text-white/75 hover:bg-white/5 hover:text-white'}`}
+              aria-checked={l === nativeLang()}
+              lang={l}
+              onClick={() => (l === nativeLang() ? setOpen(false) : switchNative(l))}
+              className={`${item} ${l === nativeLang() ? on : off}`}
             >
-              {LANGS[l].name}
+              {NATIVE_NAMES[l]}
               <span className="text-xs text-white/50 uppercase">{l}</span>
             </button>
           ))}

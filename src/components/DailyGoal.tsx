@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useReviewLog } from '../lib/reviewLog'
-import { CARD, count, DAY, plural } from '../lib/plural'
+import { t } from '../i18n'
+import { tr } from '../i18n/react'
 import { activity, streak } from '../lib/stats'
 
 const GOAL_KEY = 'lexo.goal'
@@ -61,10 +62,10 @@ export default function DailyGoal() {
       </div>
 
       <div className="min-w-0 flex-1 space-y-1.5">
-        <p className="font-medium">{reached ? 'Ціль на сьогодні виконано' : 'Щоденна ціль'}</p>
+        <p className="font-medium">{reached ? t('dailyGoal.reached') : t('dailyGoal.title')}</p>
         <p className="flex flex-wrap gap-x-3 text-sm text-white/60">
-          <button onClick={() => setEditing((e) => !e)} aria-expanded={editing} title="Змінити щоденну ціль" className="hover:text-white">
-            {today} з <span className="underline decoration-white/25 decoration-dotted underline-offset-4">{goal}</span> {plural(goal, CARD)}
+          <button onClick={() => setEditing((e) => !e)} aria-expanded={editing} title={t('dailyGoal.change')} className="hover:text-white">
+            {tr('dailyGoal.progress', { today, goal, u: (s) => <span className="underline decoration-white/25 decoration-dotted underline-offset-4">{s}</span> })}
           </button>
           {days > 0 && (
             <>
@@ -72,13 +73,13 @@ export default function DailyGoal() {
                 <svg viewBox="0 0 24 24" className="size-3.5" fill="currentColor" aria-hidden>
                   <path d="M12 2c1 4-2 5-2 8 0 1.5 1 2.5 2 2.5S14 11.500 14 10c2 1.500 4 4 4 7a6 6 0 0 1-12 0c0-3 1.500-5 2.500-6.500C9 12 9.500 8 12 2Z" />
                 </svg>
-                {count(days, DAY)} поспіль
+                {t('dailyGoal.streak', { n: days })}
               </span>
             </>
           )}
         </p>
         {editing && (
-          <div className="flex gap-1.5" role="group" aria-label="Щоденна ціль">
+          <div className="flex gap-1.5" role="group" aria-label={t('dailyGoal.title')}>
             {GOALS.map((n) => (
               <button
                 key={n}

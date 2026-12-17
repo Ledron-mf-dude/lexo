@@ -1,3 +1,4 @@
+import { t } from '../../i18n'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Suspense, useCallback, useEffect, useState } from 'react'
 import { useFocusMode } from '../../lib/focusMode'
@@ -199,18 +200,22 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
   if (!card) {
     const answers = stats.right + stats.wrong
     const accuracy = answers > 0 ? Math.round((stats.right / answers) * 100) : 0
+    const results = [
+      t('session.done.words', { n: words.length }),
+      t('session.done.answers', { n: answers }),
+      ...(answers > 0
+        ? [t('session.done.right', { n: stats.right }), t('session.done.wrong', { n: stats.wrong }), t('session.done.accuracy', { n: accuracy })]
+        : []),
+      ...(stats.skipped > 0 ? [t('session.done.skipped', { n: stats.skipped })] : []),
+    ]
     return (
       <div className="glass space-y-4 rounded-[2rem] p-8 text-center">
-        <h2 className="text-3xl font-light">Сесію завершено</h2>
-        <p className="text-white/60">
-          Слів: {words.length} · відповідей {answers}
-          {answers > 0 && ` · правильно ${stats.right} · помилок ${stats.wrong} · точність ${accuracy}%`}
-          {stats.skipped > 0 && ` · пропущено ${stats.skipped}`}
-        </p>
-        {combo.best >= 3 && <p className="text-sm text-warn">Найдовша серія без помилок: {combo.best}</p>}
+        <h2 className="text-3xl font-light">{t('session.done.title')}</h2>
+        <p className="text-white/60">{results.join(' · ')}</p>
+        {combo.best >= 3 && <p className="text-sm text-warn">{t('session.done.bestStreak', { n: combo.best })}</p>}
         {failed.size > 0 && (
           <div className="space-y-2 pt-2 text-left">
-            <p className="text-center text-xs tracking-widest text-white/55 uppercase">Слова, у яких були помилки · {failed.size}</p>
+            <p className="text-center text-xs tracking-widest text-white/55 uppercase">{t('session.done.failed', { n: failed.size })}</p>
             <ul className="space-y-1.5">
               {words
                 .filter((w) => failed.has(w.id))
@@ -226,7 +231,7 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
           </div>
         )}
         <button onClick={onFinish} className="btn-primary">
-          Готово
+          {t('session.done.finish')}
         </button>
       </div>
     )
@@ -248,7 +253,7 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
   return (
     <div className="space-y-5">
       <div className="flex items-center gap-3 text-sm text-white/50">
-        <button onClick={onFinish} aria-label="Вийти з сесії" className="hover:text-white">
+        <button onClick={onFinish} aria-label={t('session.exit')} className="hover:text-white">
           ✕
         </button>
         <div className="h-1 flex-1 overflow-hidden rounded-full bg-white/10">
@@ -259,11 +264,11 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
           <button
             onClick={() => setAutoSpeak(!autoSpeak)}
             aria-pressed={autoSpeak}
-            aria-label="Озвучувати слова автоматично"
-            title="Озвучувати слова автоматично"
+            aria-label={t('session.autoSpeak')}
+            title={t('session.autoSpeak')}
             className={`rounded-full border px-2.5 py-1 text-xs transition-colors ${autoSpeak ? 'border-accent bg-accent/20 text-accent' : 'border-white/12 text-white/60'}`}
           >
-            {autoSpeak ? 'Звук: увімк.' : 'Звук: вимк.'}
+            {autoSpeak ? t('session.soundOn') : t('session.soundOff')}
           </button>
         )}
         <span>
@@ -271,7 +276,7 @@ export default function Session({ words, allWords, progress, modes, onFinish }: 
         </span>
       </div>
 
-      {card.retry && rounds.length >= 2 && <p className="text-center text-xs tracking-widest text-white/55 uppercase">Повтор помилки</p>}
+      {card.retry && rounds.length >= 2 && <p className="text-center text-xs tracking-widest text-white/55 uppercase">{t('session.retry')}</p>}
 
       <AnimatePresence mode="wait">
         <motion.div
@@ -333,22 +338,22 @@ function RoundIntro({ round, modes, words, onStart, onSkip, onExit }: { round: E
 
   return (
     <div className="space-y-5">
-      <button onClick={onExit} aria-label="Вийти з сесії" className="text-sm text-white/50 hover:text-white">
+      <button onClick={onExit} aria-label={t('session.exit')} className="text-sm text-white/50 hover:text-white">
         ✕
       </button>
       <div className="glass space-y-4 rounded-[2rem] p-8 text-center">
         <p className="text-xs tracking-widest text-white/55 uppercase">
-          Вправа {index + 1} з {modes.length}
+          {t('session.round.of', { n: index + 1, total: modes.length })}
         </p>
         <h2 className="text-3xl font-light">{label}</h2>
-        <p className="text-white/50">Слів у цьому колі: {words}</p>
-        {next && <p className="text-sm text-white/55">Далі: {next}</p>}
+        <p className="text-white/50">{t('session.round.words', { n: words })}</p>
+        {next && <p className="text-sm text-white/55">{t('session.round.next', { name: next })}</p>}
         <button onClick={onStart} className="btn-primary w-full">
-          Почати
+          {t('session.round.start')}
         </button>
         {onSkip && (
           <button onClick={onSkip} className="w-full text-sm text-white/60 hover:text-white">
-            Не можу говорити зараз — пропустити цю вправу
+            {t('session.round.skipSpeak')}
           </button>
         )}
       </div>

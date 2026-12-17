@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { t } from '../i18n'
+import { tr } from '../i18n/react'
 import { langConfig, studyLang } from '../lib/lang'
 import { pluralOf, termLabel } from '../lib/study'
-import { count, WORD, WORD_GEN } from '../lib/plural'
 import { useImportWords, type WordInput, type WordWithTags } from '../lib/queries'
 import { playRecording, speak } from '../lib/speech'
 import { loadTopicDictionary, suggestTags, type TopicDictionary } from '../lib/tagTaxonomy'
 import { baseForms, findPhrases, lemma, sentenceAt, STOPWORDS, tokenize } from '../lib/textWords'
-import { draftTranslations } from '../lib/translate'
+import { canDraft, draftTranslations } from '../lib/translate'
 import { lookupOnline } from '../lib/wiktionary'
 import { loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
 
@@ -188,13 +189,13 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
   return (
     <div className="dialog-backdrop" onClick={importWords.isPending ? undefined : onClose}>
       <div onClick={(e) => e.stopPropagation()} className="dialog max-w-2xl space-y-4">
-        <h2 className="text-xl font-light">Слова з тексту</h2>
+        <h2 className="text-xl font-light">{t('fromText.title')}</h2>
 
         {importWords.isSuccess ? (
           <div className="space-y-4">
             <p className="text-good">
-              Додано {count(importWords.data.added, WORD)}.
-              {importWords.data.skipped > 0 && <span className="text-white/50"> Пропущено {count(importWords.data.skipped, WORD_GEN)}: вони вже були у словнику.</span>}
+              {t('fromText.added', { n: importWords.data.added })}
+              {importWords.data.skipped > 0 && <span className="text-white/50"> {t('fromText.skipped', { n: importWords.data.skipped })}</span>}
             </p>
             <div className="flex justify-end gap-2">
               <button
@@ -206,18 +207,16 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
                 }}
                 className="btn-ghost"
               >
-                Ще текст
+                {t('fromText.another')}
               </button>
               <button onClick={onClose} className="btn-primary">
-                Готово
+                {t('fromText.done')}
               </button>
             </div>
           </div>
         ) : !picking ? (
           <div className="space-y-3">
-            <p className="text-sm text-white/50">
-              Вставте абзац {langConfig.forms.instr}: з документації, статті чи листа. Далі побачите, які слова вже є у словнику, і торкнетеся нових, щоб їх додати.
-            </p>
+            <p className="text-sm text-white/50">{t('fromText.intro', { lang: studyLang })}</p>
             <textarea
               rows={8}
               maxLength={MAX_TEXT}
@@ -229,10 +228,10 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
             />
             <div className="flex justify-end gap-2">
               <button onClick={onClose} className="btn-ghost">
-                Скасувати
+                {t('fromText.cancel')}
               </button>
               <button onClick={() => setPicking(true)} disabled={!tokens.some((t) => t.word)} className="btn-primary">
-                Далі
+                {t('fromText.next')}
               </button>
             </div>
           </div>
@@ -240,7 +239,7 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
           <div className="space-y-4">
             <div className="flex flex-wrap items-baseline justify-between gap-2 text-sm text-white/60">
               <span>
-                Нових слів: {stats.fresh} · у словнику: <span className="text-good/80">{stats.known}</span>
+                {tr('fromText.stats', { fresh: stats.fresh, known: stats.known, b: (s) => <span className="text-good/80">{s}</span> })}
               </span>
               <button
                 onClick={() => {
@@ -249,22 +248,22 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
                 }}
                 className="text-accent hover:underline"
               >
-                Змінити текст
+                {t('fromText.changeText')}
               </button>
             </div>
 
             <p className="glass max-h-[40vh] overflow-y-auto rounded-2xl p-4 text-lg leading-9 whitespace-pre-wrap">
-              {tokens.map((t, i) => {
-                if (!t.word) return <span key={i}>{t.text}</span>
+              {tokens.map((tok, i) => {
+                if (!tok.word) return <span key={i}>{tok.text}</span>
                 const known = knownAt.get(i)
                 if (known)
                   return (
-                    <span key={i} title={`У словнику: ${known}`} className="text-good/80 underline decoration-good/30 decoration-dotted underline-offset-4">
-                      {t.text}
+                    <span key={i} title={t('fromText.knownTitle', { term: known })} className="text-good/80 underline decoration-good/30 decoration-dotted underline-offset-4">
+                      {tok.text}
                     </span>
                   )
                 const selected = items.some((it) => i >= it.from && i <= it.to)
-                const stop = STOPWORDS.has(t.text.toLowerCase())
+                const stop = STOPWORDS.has(tok.text.toLowerCase())
                 return (
                   <button
                     key={i}
@@ -272,14 +271,12 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
                     onClick={() => toggle(i)}
                     className={`rounded-md px-0.5 transition-colors ${selected ? 'bg-accent/25 text-accent' : stop ? 'text-white/55 hover:bg-white/10' : 'hover:bg-white/10'}`}
                   >
-                    {t.text}
+                    {tok.text}
                   </button>
                 )
               })}
             </p>
-            <p className="text-xs text-white/55">
-              Торкніться нового слова, щоб додати; ще раз — щоб прибрати. Фразу зберете кнопками ‹+ і +› біля слова. Зелені слова вже є у словнику.
-            </p>
+            <p className="text-xs text-white/55">{t('fromText.tapHint')}</p>
 
             {items.length > 0 && (
               <ul className="space-y-2">
@@ -289,34 +286,34 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
                       <input
                         value={it.term}
                         onChange={(e) => update(it.id, { term: e.target.value, drafts: [], ipa: '', pos: '', audio: '', article: '', plural: '' })}
-                        aria-label="Слово"
+                        aria-label={t('fromText.term')}
                         lang={studyLang}
                         className="field min-w-0 flex-1 py-1.5 font-medium"
                       />
-                      <button type="button" onClick={() => extend(it, -1)} title="Додати слово ліворуч" className="rounded-lg px-2 py-1 text-sm text-white/50 hover:bg-white/10 hover:text-white">
+                      <button type="button" onClick={() => extend(it, -1)} title={t('fromText.extendLeft')} className="rounded-lg px-2 py-1 text-sm text-white/50 hover:bg-white/10 hover:text-white">
                         ‹+
                       </button>
-                      <button type="button" onClick={() => extend(it, 1)} title="Додати слово праворуч" className="rounded-lg px-2 py-1 text-sm text-white/50 hover:bg-white/10 hover:text-white">
+                      <button type="button" onClick={() => extend(it, 1)} title={t('fromText.extendRight')} className="rounded-lg px-2 py-1 text-sm text-white/50 hover:bg-white/10 hover:text-white">
                         +›
                       </button>
-                      <button type="button" onClick={() => setItems((list) => list.filter((x) => x !== it))} aria-label="Прибрати" className="rounded-lg px-2 py-1 text-white/55 hover:bg-bad/10 hover:text-bad">
+                      <button type="button" onClick={() => setItems((list) => list.filter((x) => x !== it))} aria-label={t('fromText.remove')} className="rounded-lg px-2 py-1 text-white/55 hover:bg-bad/10 hover:text-bad">
                         ✕
                       </button>
                     </div>
                     {(it.ipa || it.audio || it.article) && (
                       <p className="flex items-center gap-2 text-sm text-white/60">
-                        {it.article && <span>{termLabel(it)}{it.plural && `, мн. ${pluralOf(it)}`}</span>}
+                        {it.article && <span>{it.plural ? t('fromText.nounPlural', { term: termLabel(it), plural: pluralOf(it) ?? '' }) : termLabel(it)}</span>}
                         {it.ipa && <span className="font-mono">{it.ipa}</span>}
                         <button type="button" onClick={() => (it.audio ? playRecording(it.audio, it.term) : speak(it.term))} className="text-accent hover:underline">
                           ▶
                         </button>
                       </p>
                     )}
-                    {mine.has(clean(it.term)) && <p className="text-xs text-white/55">Уже є у словнику — буде пропущено.</p>}
+                    {mine.has(clean(it.term)) && <p className="text-xs text-white/55">{t('fromText.known')}</p>}
                     <input
                       value={it.translation}
                       onChange={(e) => update(it.id, { translation: e.target.value })}
-                      placeholder="Переклад"
+                      placeholder={t('fromText.translation')}
                       className="field py-1.5"
                     />
                     {it.drafts.length > 1 && (
@@ -336,16 +333,16 @@ export default function AddFromTextDialog({ words, onClose }: Props) {
 
             {importWords.error && <p className="text-sm text-bad">{(importWords.error as Error).message}</p>}
             <div className="flex flex-wrap items-center justify-end gap-2">
-              <p className="mr-auto text-xs text-white/50">Переклад-чернетка — MyMemory, вимова — Wiktionary. Надсилаються лише вибрані слова, не весь текст.</p>
+              <p className="mr-auto text-xs text-white/50">{canDraft() ? t('fromText.servicesNote') : t('fromText.servicesNoteNoDrafts')}</p>
               <button onClick={onClose} className="btn-ghost" disabled={importWords.isPending}>
-                Скасувати
+                {t('fromText.cancel')}
               </button>
               <button onClick={save} disabled={items.length === 0 || missingTranslation.length > 0 || importWords.isPending} className="btn-primary">
                 {importWords.isPending
-                  ? 'Зберігаю…'
+                  ? t('fromText.saving')
                   : missingTranslation.length > 0 && items.length > 0
-                    ? `Немає перекладу: ${missingTranslation.length}`
-                    : `Додати ${count(items.length - already.length, WORD)}`}
+                    ? t('fromText.missing', { n: missingTranslation.length })
+                    : t('fromText.add', { n: items.length - already.length })}
               </button>
             </div>
           </div>

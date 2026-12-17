@@ -1,8 +1,11 @@
 import { Suspense, use, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import { t } from '../i18n'
+import { tr } from '../i18n/react'
 import LevelBadge from '../components/LevelBadge'
 import RichText from '../components/RichText'
 import SpeakButton from '../components/SpeakButton'
+import UkOnlyNote from '../components/UkOnlyNote'
 import { bySlug } from '../lib/grammar'
 import { createPref } from '../lib/prefs'
 import { useSaveWord, useWords, type WordWithTags } from '../lib/queries'
@@ -11,7 +14,7 @@ import { canSpeak, speakParts, stopSpeaking, useVoiceMissing } from '../lib/spee
 import { hasArticles, termLabel } from '../lib/study'
 import { loadTopicDictionary, suggestTags, type TopicDictionary } from '../lib/tagTaxonomy'
 import { baseForms, findPhrases, STOPWORDS, tokenize } from '../lib/textWords'
-import { draftTranslations } from '../lib/translate'
+import { canDraft, draftTranslations } from '../lib/translate'
 import { useTitle } from '../lib/useTitle'
 import { loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
 import { langConfig, lp, studyLang } from '../lib/lang'
@@ -36,18 +39,18 @@ const splitSentences = (p: string) =>
 export default function ReadingText() {
   const { slug = '' } = useParams()
   const meta = textBySlug.get(slug)
-  useTitle(meta?.title ?? 'Читання')
+  useTitle(meta?.title ?? t('reading.title'))
   if (!meta)
     return (
       <section className="space-y-4">
         <Link to={lp('/reading')} className="text-sm text-accent hover:underline">
-          ← Тексти
+          {t('readingText.back')}
         </Link>
-        <p className="text-white/60">Такого тексту немає.</p>
+        <p className="text-white/60">{t('readingText.notFound')}</p>
       </section>
     )
   return (
-    <Suspense fallback={<p className="text-white/50">Завантаження…</p>}>
+    <Suspense fallback={<p className="text-white/50">{t('app.loading')}</p>}>
       <TextView key={slug} meta={meta} />
     </Suspense>
   )
@@ -92,20 +95,21 @@ function TextView({ meta }: { meta: TextMeta }) {
 
   let sentenceNo = 0
   // The next text in the list order (by level, shorter first).
-  const next = texts[texts.findIndex((t) => t.slug === meta.slug) + 1]
+  const next = texts[texts.findIndex((x) => x.slug === meta.slug) + 1]
 
   return (
     <article className="mx-auto max-w-2xl space-y-6">
       <header className="space-y-2">
         <Link to={lp('/reading')} className="text-sm text-accent hover:underline">
-          ← Тексти
+          {t('readingText.back')}
         </Link>
         <p className="flex flex-wrap items-center gap-2 text-xs text-white/55">
           <LevelBadge level={meta.level} />
-          {meta.topic} · {meta.minutes} хв
+          {t('readingText.meta', { topic: meta.topic, minutes: meta.minutes })}
         </p>
         <h1 className="text-2xl font-light tracking-tight sm:text-3xl">{meta.title}</h1>
         <p className="text-sm text-white/60">{meta.summary}</p>
+        <UkOnlyNote />
       </header>
 
       <div className="flex flex-wrap items-center gap-2">
@@ -113,27 +117,27 @@ function TextView({ meta }: { meta: TextMeta }) {
           <button
             onClick={listen}
             disabled={silent}
-            title={silent ? `На пристрої немає ${langConfig.forms.gen} голосу` : undefined}
+            title={silent ? t('readingText.noVoice', { lang: studyLang }) : undefined}
             className={`${playing !== null ? 'btn-primary' : 'btn-ghost'} text-sm disabled:opacity-40`}
           >
-            {playing !== null ? '■ Зупинити' : '▶ Слухати текст'}
+            {playing !== null ? t('readingText.stop') : t('readingText.listen')}
           </button>
         )}
         {canSpeak && !silent && (
-          <div className="segmented" aria-label="Швидкість">
+          <div className="segmented" aria-label={t('readingText.speed')}>
             <button onClick={() => readingRatePref.set('slow')} data-on={rate === 'slow'}>
-              Повільно
+              {t('readingText.slow')}
             </button>
             <button onClick={() => readingRatePref.set('normal')} data-on={rate === 'normal'}>
-              Звичайно
+              {t('readingText.normal')}
             </button>
           </div>
         )}
-        <div className="segmented ml-auto" aria-label="Розмір тексту">
-          <button onClick={() => readingSizePref.set('base')} data-on={size === 'base'} aria-label="Звичайний шрифт">
+        <div className="segmented ml-auto" aria-label={t('readingText.size')}>
+          <button onClick={() => readingSizePref.set('base')} data-on={size === 'base'} aria-label={t('readingText.sizeBase')}>
             A
           </button>
-          <button onClick={() => readingSizePref.set('large')} data-on={size === 'large'} aria-label="Великий шрифт" className="text-base!">
+          <button onClick={() => readingSizePref.set('large')} data-on={size === 'large'} aria-label={t('readingText.sizeLarge')} className="text-base!">
             A+
           </button>
         </div>
@@ -154,7 +158,7 @@ function TextView({ meta }: { meta: TextMeta }) {
         ))}
       </div>
       <p className="-mt-3 px-1 text-xs text-white/55">
-        Торкніться слова — побачите переклад. <span className="text-accent">Підкреслені</span> — ключові слова тексту, <span className="text-good">зелені</span> — уже у вашому словнику.
+        {tr('readingText.tapHint', { u: (s) => <span className="text-accent">{s}</span>, g: (s) => <span className="text-good">{s}</span> })}
       </p>
 
       {content.questions.length > 0 && <Questions slug={meta.slug} questions={content.questions} />}
@@ -164,7 +168,7 @@ function TextView({ meta }: { meta: TextMeta }) {
       {next && (
         <Link to={lp(`/reading/${next.slug}`)} className="glass flex items-center justify-between gap-3 rounded-2xl p-4 transition-colors hover:border-accent/40">
           <span>
-            <span className="block text-xs text-white/55">Наступний текст</span>
+            <span className="block text-xs text-white/55">{t('readingText.next')}</span>
             <span className="flex items-center gap-2">
               <LevelBadge level={next.level} /> {next.title}
             </span>
@@ -187,11 +191,11 @@ function Sentence({ text, glossary, mine, onPick }: { text: string; glossary: Gl
     const phraseForms = glossary.flatMap((g) => [g.term, ...g.forms].filter((f) => f.includes(' ')).map((f) => [f, g] as const))
     for (const span of findPhrases(text, phraseForms.map(([f]) => f))) {
       const entry = phraseForms.find(([f]) => f === span.term)![1]
-      tokens.forEach((t, i) => t.word && t.start >= span.start && t.start < span.end && at.set(i, entry))
+      tokens.forEach((x, i) => x.word && x.start >= span.start && x.start < span.end && at.set(i, entry))
     }
-    tokens.forEach((t, i) => {
-      if (!t.word || at.has(i)) return
-      const lower = t.text.toLowerCase().replace(/’/g, "'")
+    tokens.forEach((x, i) => {
+      if (!x.word || at.has(i)) return
+      const lower = x.text.toLowerCase().replace(/’/g, "'")
       const forms = baseForms(lower)
       const entry = glossary.find((g) => !g.term.includes(' ') && (forms.includes(g.term.toLowerCase()) || g.forms.some((f) => f.toLowerCase() === lower)))
       if (entry) at.set(i, entry)
@@ -270,8 +274,8 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
   function translateSentence() {
     setSentenceUk('…')
     draftTranslations(sentence).then(
-      (d) => setSentenceUk(d[0] ?? 'Переклад недоступний.'),
-      () => setSentenceUk('Переклад недоступний: немає мережі або вичерпано ліміт.'),
+      (d) => setSentenceUk(d[0] ?? t('readingText.sentenceNone')),
+      () => setSentenceUk(t('readingText.sentenceFailed')),
     )
   }
 
@@ -289,7 +293,7 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
       <div
         onClick={(e) => e.stopPropagation()}
         role="dialog"
-        aria-label={`Слово «${picked.term}»`}
+        aria-label={t('readingText.wordDialog', { term: picked.term })}
         className="max-h-[80dvh] w-full max-w-md space-y-3 overflow-y-auto rounded-t-3xl border-t border-white/10 bg-panel p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-[0_-12px_40px_rgb(0_0_0/0.35)] sm:rounded-3xl sm:border"
       >
         <div className="flex items-start justify-between gap-2">
@@ -298,9 +302,9 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
               {picked.term}
               <SpeakButton text={picked.term} />
             </p>
-            {clean(picked.surface) !== clean(entry?.term ?? known?.term ?? picked.term) && <p className="text-sm text-white/55">у тексті: {picked.surface}</p>}
+            {clean(picked.surface) !== clean(entry?.term ?? known?.term ?? picked.term) && <p className="text-sm text-white/55">{t('readingText.inText', { surface: picked.surface })}</p>}
           </div>
-          <button onClick={onClose} aria-label="Закрити" className="-m-1 grid size-9 shrink-0 place-items-center rounded-full text-white/55 hover:bg-white/10 hover:text-white">
+          <button onClick={onClose} aria-label={t('readingText.close')} className="-m-1 grid size-9 shrink-0 place-items-center rounded-full text-white/55 hover:bg-white/10 hover:text-white">
             ✕
           </button>
         </div>
@@ -310,9 +314,9 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
         ) : entry ? (
           <p className="text-lg text-accent">{entry.uk}</p>
         ) : drafts === null ? (
-          <p className="text-sm text-white/55">Шукаю переклад…</p>
+          <p className="text-sm text-white/55">{t('readingText.searching')}</p>
         ) : drafts.length === 0 ? (
-          <p className="text-sm text-white/55">Чернетки перекладу немає — впишіть свій нижче.</p>
+          <p className="text-sm text-white/55">{t('readingText.noDraft')}</p>
         ) : (
           <div className="flex flex-wrap gap-1.5">
             {drafts.map((d) => (
@@ -333,29 +337,29 @@ function WordSheet({ picked, details, topics, onClose }: { picked: Picked; detai
             <p className="text-white/60">{sentenceUk}</p>
           ) : (
             <button onClick={translateSentence} className="text-accent hover:underline">
-              Перекласти речення
+              {t('readingText.translateSentence')}
             </button>
           )}
         </div>
 
         {known ? (
-          <p className="text-sm text-good">✓ Уже у вашому словнику</p>
+          <p className="text-sm text-good">{t('readingText.known')}</p>
         ) : save.isSuccess ? (
-          <p className="text-sm text-good">✓ Додано у словник, речення стало прикладом.</p>
+          <p className="text-sm text-good">{t('readingText.added')}</p>
         ) : (
           <div className="space-y-2">
             {!entry && (
               <div className="grid grid-cols-[1fr_1fr] gap-2">
-                <input value={term} onChange={(e) => setTerm(e.target.value)} aria-label="Слово" className="field py-1.5" />
-                <input value={translation} onChange={(e) => setTranslation(e.target.value)} placeholder="Переклад" aria-label="Переклад" className="field py-1.5" />
+                <input value={term} onChange={(e) => setTerm(e.target.value)} aria-label={t('readingText.word')} className="field py-1.5" />
+                <input value={translation} onChange={(e) => setTranslation(e.target.value)} placeholder={t('readingText.translation')} aria-label={t('readingText.translation')} className="field py-1.5" />
               </div>
             )}
             {error && <p className="text-sm text-bad">{error}</p>}
             <button onClick={add} disabled={!translation.trim() || !term.trim() || save.isPending} className="btn-primary w-full">
-              {save.isPending ? 'Додаю…' : 'Додати у словник'}
+              {save.isPending ? t('readingText.adding') : t('readingText.add')}
             </button>
-            {!entry && hasArticles && <p className="text-xs text-white/50">Іменник запишіть з артиклем ({langConfig.articles!.join(' / ')}): так у словнику збережеться і рід.</p>}
-            {!entry && <p className="text-xs text-white/50">Чернетка перекладу — MyMemory: надсилається лише це слово чи речення.</p>}
+            {!entry && hasArticles && <p className="text-xs text-white/50">{t('readingText.articleHint', { articles: langConfig.articles!.join(' / ') })}</p>}
+            {!entry && canDraft() && <p className="text-xs text-white/50">{t('readingText.draftNote')}</p>}
           </div>
         )}
       </div>
@@ -394,10 +398,10 @@ function Glossary({ content, mine, topics, details }: { content: TextContent; mi
   return (
     <section className="space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2 px-1">
-        <h2 className="text-lg font-light">Слова з тексту</h2>
+        <h2 className="text-lg font-light">{t('readingText.glossary')}</h2>
         {fresh.length > 0 && (
           <button onClick={() => addAll(fresh)} disabled={busy} className="text-sm text-accent hover:underline disabled:opacity-50">
-            {busy ? 'Додаю…' : `Додати нові у словник (${fresh.length})`}
+            {busy ? t('readingText.adding') : t('readingText.addNew', { n: fresh.length })}
           </button>
         )}
       </div>
@@ -412,11 +416,11 @@ function Glossary({ content, mine, topics, details }: { content: TextContent; mi
                 <span className="text-white/60"> — {g.uk}</span>
               </span>
               {have ? (
-                <span className="shrink-0 text-sm text-good" title="У словнику">
+                <span className="shrink-0 text-sm text-good" title={t('readingText.inDictionary')}>
                   ✓
                 </span>
               ) : (
-                <button onClick={() => addAll([g])} disabled={busy} aria-label={`Додати «${glossLabel(g)}» у словник`} className="grid size-8 shrink-0 place-items-center rounded-full text-lg text-accent hover:bg-white/10 disabled:opacity-50">
+                <button onClick={() => addAll([g])} disabled={busy} aria-label={t('readingText.addOne', { term: glossLabel(g) })} className="grid size-8 shrink-0 place-items-center rounded-full text-lg text-accent hover:bg-white/10 disabled:opacity-50">
                   +
                 </button>
               )}
@@ -426,7 +430,7 @@ function Glossary({ content, mine, topics, details }: { content: TextContent; mi
       </ul>
       {shown.length < content.glossary.length && (
         <button onClick={() => setAll(true)} className="w-full text-sm text-accent hover:underline">
-          Усі слова ({content.glossary.length})
+          {t('readingText.allWords', { n: content.glossary.length })}
         </button>
       )}
     </section>
@@ -466,8 +470,8 @@ function Questions({ slug, questions: source }: { slug: string; questions: Readi
   return (
     <section className="space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-2 px-1">
-        <h2 className="text-lg font-light">Перевірте розуміння</h2>
-        {best && !done && <span className="text-xs text-white/55">найкраще: {best.score}/{best.total}</span>}
+        <h2 className="text-lg font-light">{t('readingText.questions')}</h2>
+        {best && !done && <span className="text-xs text-white/55">{t('readingText.best', { score: best.score, total: best.total })}</span>}
       </div>
       <ol className="space-y-3">
         {questions.map((q, i) => {
@@ -494,7 +498,7 @@ function Questions({ slug, questions: source }: { slug: string; questions: Readi
               </div>
               {chosen !== null && (
                 <p className="text-sm text-white/70">
-                  <span className={chosen === q.answer ? 'text-good' : 'text-bad'}>{chosen === q.answer ? 'Правильно. ' : 'Ні. '}</span>
+                  <span className={chosen === q.answer ? 'text-good' : 'text-bad'}>{chosen === q.answer ? t('readingText.right') : t('readingText.wrong')}{' '}</span>
                   <RichText text={q.why} />
                 </p>
               )}
@@ -505,11 +509,14 @@ function Questions({ slug, questions: source }: { slug: string; questions: Readi
       {done && (
         <div className="glass flex flex-wrap items-center justify-between gap-3 rounded-2xl p-4">
           <p>
-            Результат: <span className={score === questions.length ? 'text-good' : ''}>{score} з {questions.length}</span>
-            {score === questions.length ? ' — текст зрозуміло повністю.' : ' — перечитайте абзаци, де була помилка.'}
+            {tr(score === questions.length ? 'readingText.resultFull' : 'readingText.resultPartial', {
+              score,
+              total: questions.length,
+              s: (text) => <span className={score === questions.length ? 'text-good' : ''}>{text}</span>,
+            })}
           </p>
           <button onClick={restart} className="btn-ghost text-sm">
-            Ще раз
+            {t('readingText.again')}
           </button>
         </div>
       )}
@@ -521,7 +528,7 @@ function Questions({ slug, questions: source }: { slug: string; questions: Readi
 function GrammarNotes({ content }: { content: TextContent }) {
   return (
     <section className="space-y-3">
-      <h2 className="px-1 text-lg font-light">Граматика в тексті</h2>
+      <h2 className="px-1 text-lg font-light">{t('readingText.grammar')}</h2>
       <ul className="space-y-2">
         {content.grammar.map((g, i) => {
           const article = bySlug.get(g.slug)
@@ -535,7 +542,7 @@ function GrammarNotes({ content }: { content: TextContent }) {
               </p>
               {article && (
                 <Link to={lp(`/grammar/${g.slug}`)} className="inline-block text-sm text-accent hover:underline">
-                  Правило: {article.title} →
+                  {t('readingText.rule', { title: article.title })}
                 </Link>
               )}
             </li>
