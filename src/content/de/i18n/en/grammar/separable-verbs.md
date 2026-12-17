@@ -22,7 +22,7 @@ Many German verbs have a prefix that **breaks away** in a sentence and goes to t
 | abholen | Ich **hole** dich am Bahnhof **ab**. | to pick up, to collect |
 | einladen | Wir **laden** euch **ein**. | to invite |
 
-The stem is conjugated as usual, vowel change included: *fernsehen* → *er sieht fern*, *anfangen* → *er fängt an*, *einladen* → *er lädt ein* (see [“Verbs with a vowel change: fahren — fährt”](/grammar/stem-changing-verbs)).
+The stem is conjugated as usual, vowel change included: *fernsehen* → *er sieht fern*, *anfangen* → *er fängt an*, *einladen* → *er lädt ein* (see [“Stem-changing verbs: fahren — fährt”](/grammar/stem-changing-verbs)).
 
 These prefixes separate: **an-, auf-, aus-, ein-, mit-, zu-, ab-, vor-, weg-, zurück-, fern-**.
 

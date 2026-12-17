@@ -68,7 +68,7 @@ For planned future events German usually uses the present tense, as long as a ti
 
 Note that the verb is still in second place, so after *Morgen* comes the verb first, then the subject (see [“Word order: the verb in second place”](/grammar/verb-second)).
 
-Verbs that change their vowel (*fahren — du fährst*) are in [“Verbs with a vowel change: fahren — fährt”](/grammar/stem-changing-verbs); separable verbs (*aufstehen*) are in [“Separable verbs: aufstehen, einkaufen”](/grammar/separable-verbs); *sein* and *haben* are in [“Sein and haben: to be and to have”](/grammar/sein-haben).
+Verbs that change their vowel (*fahren — du fährst*) are in [“Stem-changing verbs: fahren — fährt”](/grammar/stem-changing-verbs); separable verbs (*aufstehen*) are in [“Separable verbs: aufstehen, einkaufen”](/grammar/separable-verbs); *sein* and *haben* are in [“Sein and haben: to be and to have”](/grammar/sein-haben).
 
 ## How to choose
 

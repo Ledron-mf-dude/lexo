@@ -52,7 +52,7 @@ Verbs whose vowel changes from **e** to **i** or **ie** (*du nimmst, du isst, du
 
 These forms never take an *-e*: *Nimm!*, not *Nimme!*
 
-The change **a → ä** (*du fährst, du schläfst*) and **au → äu** (*du läufst*), however, does **not** carry over into the imperative: ***Fahr** langsam!*, ***Schlaf** gut!*, ***Lauf**!* More on these verbs in [“Verbs with a vowel change: fahren — fährt”](/grammar/stem-changing-verbs).
+The change **a → ä** (*du fährst, du schläfst*) and **au → äu** (*du läufst*), however, does **not** carry over into the imperative: ***Fahr** langsam!*, ***Schlaf** gut!*, ***Lauf**!* More on these verbs in [“Stem-changing verbs: fahren — fährt”](/grammar/stem-changing-verbs).
 
 ## Sei! Seid! Seien Sie! — the imperative of sein
 

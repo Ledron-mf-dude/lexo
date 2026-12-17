@@ -91,3 +91,13 @@ article's title when you translate it, or update the links.
 | es | estar-gerund | Estar + gerund: estoy comiendo |
 | es | negation | Negation: no, nunca, nada, nadie |
 | es | yes-no-questions | Yes/no questions: ¿Hablas español? |
+
+## Terms added with the A1 courses
+
+Both courses: imperative; comparative, superlative; conjunction; finite verb (the conjugated verb); ordinal / cardinal number; contraction (*zum*, *im*; *al*, *del*); capital letter, lower case; compound noun; agree, agreement.
+
+German course: modal verb; stem-changing verb (vowel change); umlaut; Eszett (sharp s); diphthong; position 1 / 2, inversion; official / everyday time; uncountable; predicate; inseparable prefix; dummy subject *es*; verb of position / verb of movement. Sounds are given as English sound-outs in brackets: [eye], [ee], [oy], [ts], [sht], [kh].
+
+Spanish course: personal *a*; demonstrative; past participle (participio); pretérito perfecto, pretérito indefinido (kept in Spanish); state verb; adverb of frequency; adverb of place; boot verb; accent mark; tilde (on *ñ*); rolled *r* / tap; silent letter; seseo; question tag; 24-hour clock.
+
+Every A1 article of both courses is translated, so the link titles are the titles in the layer files.

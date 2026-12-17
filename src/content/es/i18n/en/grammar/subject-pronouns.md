@@ -31,7 +31,7 @@ Two pronouns differ from other words only by their accent mark:
 - *tú* is “you”, *tu* is “your”: ***Tú** eres mi amigo.* — You are my friend. *Es **tu** libro.* — It’s your book.
 - *él* is “he”, *el* is the article “the”: ***Él** es el profesor.* — He is the teacher.
 
-Without the accent mark the word means something else, so always write it. More on the accent mark in [“Stress, the accent mark and ¿ ¡”](/grammar/accents-spelling).
+Without the accent mark the word means something else, so always write it. More on the accent mark in [“Stress, accent marks and ¿ ¡”](/grammar/accents-spelling).
 
 ## Usted and ustedes: the formal you
 

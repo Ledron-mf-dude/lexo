@@ -5,7 +5,7 @@ aliases: [Akkusativ, Accusative case, Direct object]
 tags: [Akkusativ, den, einen, keinen, meinen, ihn, wen, was, haben, brauchen, accusative, direct object, object, him, whom]
 ---
 
-The accusative is the case of the direct object: **whom** or **what** we see, have or buy: *Ich sehe **den** Bus.* — I see the bus. English shows it only in a few pronouns (*he → him*, *who → whom*); German shows it mostly in the **article**, not in the noun, and only in the **masculine**. What cases are in general is in [“Nominative: the subject and cases in German”](/grammar/nominative).
+The accusative is the case of the direct object: **whom** or **what** we see, have or buy: *Ich sehe **den** Bus.* — I see the bus. English shows it only in a few pronouns (*he → him*, *who → whom*); German shows it mostly in the **article**, not in the noun, and only in the **masculine**. What cases are in general is in [“Nominative: the subject and the cases in German”](/grammar/nominative).
 
 ## Forms
 

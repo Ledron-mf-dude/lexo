@@ -5,7 +5,7 @@ aliases: [Dativ, Dative, Dative case, Indirect object]
 tags: [Dativ, dem, der, den, einem, einer, wem, helfen, gefallen, gehören, danken, schmecken, mit, bei, zum, zur, dative, indirect object, to whom]
 ---
 
-The dative answers the question **wem?** (to whom?, whom?) and is close to the English indirect object: *Ich gebe **dem** Kind einen Apfel.* — I give the child an apple. As in the accusative, it is mainly the article that changes, but now **in every gender** and in the plural. The dative comes after some verbs (*helfen, danken, gefallen*) and after the prepositions *mit, bei, zu*. What cases are in general is in [“Nominative: the subject and cases in German”](/grammar/nominative).
+The dative answers the question **wem?** (to whom?, whom?) and is close to the English indirect object: *Ich gebe **dem** Kind einen Apfel.* — I give the child an apple. As in the accusative, it is mainly the article that changes, but now **in every gender** and in the plural. The dative comes after some verbs (*helfen, danken, gefallen*) and after the prepositions *mit, bei, zu*. What cases are in general is in [“Nominative: the subject and the cases in German”](/grammar/nominative).
 
 ## Forms
 

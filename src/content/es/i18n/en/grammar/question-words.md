@@ -51,7 +51,7 @@ Before *es* / *son* the A1 rule is simple: if you want a definition, use *qué* 
 - A preposition never stands at the end of a question, as it often does in English (*Who do you live with?*): it goes before the question word. *¿**Con** quién vives?* — Who do you live with? *¿**De** quién es?* — Whose is it? *¿**A** qué hora abre el banco?* — What time does the bank open? *¿**De** qué color es?* — What colour is it?
 - The marks *¿ ?* enclose only the question itself: *Y tú, ¿dónde vives?*
 
-Questions without a question word (*¿Hablas español?*) are in [“Yes/no questions: ¿Hablas español?”](/grammar/yes-no-questions). On the accent mark in these words, see [“Stress, the accent mark and ¿ ¡”](/grammar/accents-spelling).
+Questions without a question word (*¿Hablas español?*) are in [“Yes/no questions: ¿Hablas español?”](/grammar/yes-no-questions). On the accent mark in these words, see [“Stress, accent marks and ¿ ¡”](/grammar/accents-spelling).
 
 ## How to choose
 

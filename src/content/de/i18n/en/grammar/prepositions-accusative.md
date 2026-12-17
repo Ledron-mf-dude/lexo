@@ -22,7 +22,7 @@ Five prepositions — *für, ohne, durch, gegen, um* — are always followed by 
 - *Ich komme **gegen** acht Uhr.* — I’ll come at about eight.
 - *Der Kurs beginnt **um** acht Uhr.* — The course starts at eight.
 
-*Um* with a time means the exact hour, *gegen* an approximate one. The other time prepositions (*am*, *im*) are in [“Time prepositions: um, am, im”](/grammar/prepositions-time).
+*Um* with a time means the exact hour, *gegen* an approximate one. The other time prepositions (*am*, *im*) are in [“Prepositions of time: um, am, im”](/grammar/prepositions-time).
 
 ## Article forms after them
 

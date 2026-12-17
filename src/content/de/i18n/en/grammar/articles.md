@@ -41,7 +41,7 @@ Compare: *Ich habe **eine** Wohnung. **Die** Wohnung ist klein.* The first sente
 
 ## Plural without an article
 
-An indefinite plural is just the noun: *Ich kaufe **Äpfel**.* *Wir haben zwei **Kinder**.* *In Köln gibt es viele **Museen**.* For known things, use *die*: ***Die** Äpfel sind sehr gut.* Noun plurals are in [“Noun plurals (Plural)”](/grammar/plural-nouns).
+An indefinite plural is just the noun: *Ich kaufe **Äpfel**.* *Wir haben zwei **Kinder**.* *In Köln gibt es viele **Museen**.* For known things, use *die*: ***Die** Äpfel sind sehr gut.* Noun plurals are in [“The plural of nouns (Plural)”](/grammar/plural-nouns).
 
 ## No article
 

@@ -15,7 +15,7 @@ Every German noun has a gender: masculine (**der**), feminine (**die**) or neute
 | feminine | **die** | *die Lampe, die Frau, die Milch, die Uhr* |
 | neuter | **das** | *das Buch, das Kind, das Wasser, das Auto* |
 
-In the plural all genders share one article, **die**: *die Tische, die Lampen, die Bücher*. How the plural is formed is in [“Noun plurals (Plural)”](/grammar/plural-nouns).
+In the plural all genders share one article, **die**: *die Tische, die Lampen, die Bücher*. How the plural is formed is in [“The plural of nouns (Plural)”](/grammar/plural-nouns).
 
 The gender decides the pronoun: *der Tisch* → *er*, *die Lampe* → *sie*, *das Buch* → *es* (see [“Personal pronouns: ich, du, Sie, er, sie, es”](/grammar/personal-pronouns)). It also decides the forms of the article in the cases: *den Tisch*, *dem Tisch*.
 

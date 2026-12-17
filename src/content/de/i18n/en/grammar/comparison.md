@@ -55,7 +55,7 @@ Three words have special forms, much like English *good — better*:
 - *Ich trinke gern Tee, aber **lieber** Kaffee.* — I like tea, but I prefer coffee.
 - *Ich spiele **lieber** Fußball **als** Tennis.* — I prefer playing football to tennis.
 
-*mehr* never changes: *mehr Zeit, mehr Bücher*. *lieber* is German’s *prefer*: *Was trinkst du **lieber**, Tee oder Kaffee?* — What do you prefer, tea or coffee? There is no verb to put it in; *lieber* simply follows the verb. More on *gern* and *mögen* in [“Möchten, mögen, gern: wishes and likes”](/grammar/moechten-moegen).
+*mehr* never changes: *mehr Zeit, mehr Bücher*. *lieber* is German’s *prefer*: *Was trinkst du **lieber**, Tee oder Kaffee?* — What do you prefer, tea or coffee? There is no verb to put it in; *lieber* simply follows the verb. More on *gern* and *mögen* in [“Möchten, mögen, gern: wanting and liking”](/grammar/moechten-moegen).
 
 ## So … wie: the same
 

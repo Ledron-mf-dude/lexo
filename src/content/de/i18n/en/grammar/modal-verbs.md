@@ -43,7 +43,7 @@ The infinitive does not change and has no *zu*: *Ich kann schwimmen* (not *Ich k
 
 - **können** — can, to be able to; to know how to: *Ich **kann** schwimmen.* *Heute **kann** ich nicht, ich bin krank.*
 - **müssen** — must, to have to (there is no way round it): *Ich **muss** jetzt gehen.* *Du **musst** mehr schlafen.*
-- **wollen** — to want to, to intend to (a firm wish, a plan): *Wir **wollen** ein Haus kaufen.* It never means future “will”. A polite request uses *möchten*: *Ich möchte einen Kaffee* (see [“Möchten, mögen, gern: wishes and likes”](/grammar/moechten-moegen)).
+- **wollen** — to want to, to intend to (a firm wish, a plan): *Wir **wollen** ein Haus kaufen.* It never means future “will”. A polite request uses *möchten*: *Ich möchte einen Kaffee* (see [“Möchten, mögen, gern: wanting and liking”](/grammar/moechten-moegen)).
 - **dürfen** — may, to be allowed to: *Hier **darf** man parken.* ***Darf** ich das Fenster öffnen?* — May I open the window?
 - **sollen** — to be supposed to, should; advice, a request or a task from someone else: *Der Arzt sagt, ich **soll** viel Wasser trinken.* ***Soll** ich dir helfen?* — Shall I help you?
 

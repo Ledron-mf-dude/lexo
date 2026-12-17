@@ -71,7 +71,7 @@ The irregular ones are *quinientos* (500), *setecientos* (700), *novecientos* (9
 - €2.50 is read *dos euros **con** cincuenta* (*céntimos*) or simply *dos cincuenta*.
 - *El billete cuesta ciento veinte euros.* — The ticket costs a hundred and twenty euros.
 
-A phone number is said one digit at a time or in pairs: *seis, uno, dos…* or *seis, doce, treinta y cuatro…* The question is: *¿Cuál es tu número de teléfono?* Age is said with *tener*: *Tengo treinta y un años.* — I’m thirty-one. Ordinal numbers (*primero, segundo*) and dates are in [“Dates, days and months: el 5 de mayo”](/grammar/dates).
+A phone number is said one digit at a time or in pairs: *seis, uno, dos…* or *seis, doce, treinta y cuatro…* The question is: *¿Cuál es tu número de teléfono?* Age is said with *tener*: *Tengo treinta y un años.* — I’m thirty-one. Ordinal numbers (*primero, segundo*) and dates are in [“Dates, days of the week and months: el 5 de mayo”](/grammar/dates).
 
 ## How to choose
 

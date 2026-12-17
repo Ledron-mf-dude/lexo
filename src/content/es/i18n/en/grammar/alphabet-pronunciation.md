@@ -42,7 +42,7 @@ The five vowels always sound clear and short, stressed or not:
 - The vowels do not glide as in English *no* (“noh-oo”) or *day* (“deh-ee”): Spanish *no* is one pure, short [o], and *de* one pure [e].
 - *e* is never read like English *ee*: *me* rhymes with *get* without the *t*, not with *see*.
 
-Where the stress falls and when the accent mark is written is in [“Stress, the accent mark and ¿ ¡”](/grammar/accents-spelling).
+Where the stress falls and when the accent mark is written is in [“Stress, accent marks and ¿ ¡”](/grammar/accents-spelling).
 
 ## Ñ, ll, y, ch
 

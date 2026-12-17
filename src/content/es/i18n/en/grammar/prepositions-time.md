@@ -39,7 +39,7 @@ A month, a season and a year take *en*, just as English takes *in*:
 - *Llueve mucho **en** invierno.* — It rains a lot in winter.
 - *Termino la universidad **en** 2027.* — I finish university in 2027.
 
-Unlike English, the names of months are written with a small letter: *enero, mayo, octubre*. An exact date (*el 5 de mayo*) is in [“Dates, days and months: el 5 de mayo”](/grammar/dates).
+Unlike English, the names of months are written with a small letter: *enero, mayo, octubre*. An exact date (*el 5 de mayo*) is in [“Dates, days of the week and months: el 5 de mayo”](/grammar/dates).
 
 ## El lunes and los lunes: no preposition
 
