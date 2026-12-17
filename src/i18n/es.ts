@@ -29,6 +29,7 @@ const es: Catalog = {
   'charKeys.type': 'Escribir {ch}',
   'charKeys.caps': 'Mayúsculas',
   'content.ukOnly': 'Por ahora las explicaciones solo están en ucraniano.',
+  'content.enFallback': 'Estas explicaciones aún no están en tu idioma, por eso aparecen en inglés.',
 
   // ── Account ──
   'account.title': 'Cuenta',

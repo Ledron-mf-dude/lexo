@@ -7,12 +7,21 @@ declare module 'virtual:lexo/packs' {
   export const contentLangs: string[]
   /** Articles and reading texts per language: a language may have vocabulary before it has either. */
   export const contentSections: Record<string, { grammar: number; reading: number }>
-  /** The content pack of each of those languages (`virtual:lexo/<lang>/pack`). */
-  export const packs: Record<string, () => Promise<{
+  /** The content pack of each of those languages (`virtual:lexo/<lang>/pack`), explained in Ukrainian. */
+  export const packs: Record<string, () => Promise<Pack>>
+  /**
+   * The same packs explained for readers of other languages (`virtual:lexo/<lang>-<native>/pack`), per study language
+   * and reader language with a translation layer (`src/content/<lang>/i18n/<native>/`).
+   */
+  export const explained: Record<string, Record<string, () => Promise<Pack>>>
+
+  export interface Pack {
     grammar: {
       articles: unknown[]
       contents: Record<string, () => Promise<{ body: string; terms: string[] }>>
       loadSearch: () => Promise<[slug: string, text: string][]>
+      /** The name of the «Короткі теми» category in the reader's language, when a layer gives it. */
+      shorts?: string
     }
     exercises: {
       ids: Record<string, string[]>
@@ -26,5 +35,5 @@ declare module 'virtual:lexo/packs' {
     placement: Record<string, string[]>
     route: Record<string, string[]>
     pairs: [string, string][]
-  }>>
+  }
 }

@@ -9,7 +9,7 @@ import { useTitle } from '../lib/useTitle'
 import { Feedback, QuestionView, type Outcome } from './ExerciseQuiz'
 import { lp } from '../lib/lang'
 import { t } from '../i18n'
-import UkOnlyNote from '../components/UkOnlyNote'
+import ExplainNote from '../components/ExplainNote'
 
 
 /**
@@ -204,7 +204,7 @@ export default function Placement() {
           {level} · {index + 1} / {block.length}
         </span>
       </div>
-      <UkOnlyNote className="-mt-3 text-center" />
+      <ExplainNote shown={item.q.lang} className="-mt-3 text-center" />
       {/* No topic name above the question: in a test it would be a hint. */}
       <div key={`${level}-${index}`}>
         <QuestionView q={item.q} outcome={outcome} onAnswer={answer} />

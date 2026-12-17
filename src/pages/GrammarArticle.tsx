@@ -9,12 +9,13 @@ import { bySlug, loadArticle } from '../lib/grammar'
 import { topicStatus } from '../lib/learningPath'
 import { useTags, useWords } from '../lib/queries'
 import { articleSections, headingId } from '../lib/articleText'
+import { sectionRole } from '../lib/content/layer'
 import { articleSummaryPref } from '../lib/prefs'
 import { useTitle } from '../lib/useTitle'
 import { textsForGrammar } from '../lib/reading'
 import { lp } from '../lib/lang'
 import { t } from '../i18n'
-import UkOnlyNote from '../components/UkOnlyNote'
+import ExplainNote from '../components/ExplainNote'
 
 export default function GrammarArticle() {
   const { slug = '' } = useParams()
@@ -43,8 +44,8 @@ export default function GrammarArticle() {
   const content = use(loadArticle(slug))
   const fullBody = content.body
   const topicWords = words.data && tags.data ? wordsForArticle(article, content, words.data, tags.data) : []
-  // «Як вибрати» is the article's cheat sheet: it opens the page as «Коротко» instead of closing it.
-  const summary = articleSections(fullBody).find((s) => s.title === 'Як вибрати')
+  // «Як вибрати» (in any language of the explanations) is the article's cheat sheet: it opens the page as «Коротко» instead of closing it.
+  const summary = articleSections(fullBody).find((s) => sectionRole(s.title) === 'choose')
   const body = summary ? fullBody.replace(summary.body, '') : fullBody
 
   const inTexts = textsForGrammar(article.slug)
@@ -83,14 +84,14 @@ export default function GrammarArticle() {
           </div>
           <h1 className="text-2xl font-light tracking-tight break-words sm:text-3xl">{article.title}</h1>
         </div>
-        <UkOnlyNote />
+        <ExplainNote shown={article.explain} />
         {sections.length >= 4 && (
           <nav aria-label={t('article.contents')} className="chip-row xl:hidden">
             {sections.map((title) => (
               <button
                 key={title}
                 onClick={() => document.getElementById(headingId(title))?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
-                className={`rounded-full border px-3 py-1 text-xs transition-colors ${title.startsWith('Типові помилки') ? 'border-bad/30 text-bad/80 hover:text-bad' : 'border-white/12 text-white/55 hover:text-white'}`}
+                className={`rounded-full border px-3 py-1 text-xs transition-colors ${sectionRole(title, true) === 'mistakes' ? 'border-bad/30 text-bad/80 hover:text-bad' : 'border-white/12 text-white/55 hover:text-white'}`}
               >
                 {title}
               </button>
@@ -197,7 +198,7 @@ export default function GrammarArticle() {
             <button
               key={title}
               onClick={() => document.getElementById(headingId(title))?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
-              className={`block w-full rounded-xl px-3 py-1.5 text-left text-sm transition-colors hover:bg-white/6 ${title.startsWith('Типові помилки') ? 'text-bad/80 hover:text-bad' : 'text-white/60 hover:text-white'}`}
+              className={`block w-full rounded-xl px-3 py-1.5 text-left text-sm transition-colors hover:bg-white/6 ${sectionRole(title, true) === 'mistakes' ? 'text-bad/80 hover:text-bad' : 'text-white/60 hover:text-white'}`}
             >
               {title}
             </button>

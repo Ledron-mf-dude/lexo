@@ -1,5 +1,6 @@
 import MiniSearch from 'minisearch'
 import { langContent } from './langContent'
+import { nativeLang } from './native'
 import { LEVELS, type Article, type ArticleContent, type Level } from './content/articles'
 
 export { LEVELS, normalizeTerm, type Article, type ArticleContent, type Level } from './content/articles'
@@ -7,7 +8,7 @@ export { LEVELS, normalizeTerm, type Article, type ArticleContent, type Level } 
 // Articles are Markdown files in src/content/<lang>/grammar. The content plugin (vite/lexoContent.ts) parses them at build
 // time: their metadata comes with the language's content (lib/langContent.ts), the body and terms load when the article
 // is opened, full-text search on the first query.
-const { articles: indexArticles, contents, loadSearch } = langContent().grammar
+const { articles: indexArticles, contents, loadSearch, shorts } = langContent().grammar
 export const articles = indexArticles as Article[]
 
 export const bySlug = new Map(articles.map((a) => [a.slug, a]))
@@ -37,11 +38,20 @@ const courseSteps = new Map<string, number>(Object.values(langContent().route).f
 /** Place of a topic in the course; a topic missing from route.json comes after the listed ones. */
 export const courseStep = (slug: string) => courseSteps.get(slug) ?? Number.MAX_SAFE_INTEGER
 
-/** Category of the short «X or Y» topics: useful at any level, so they have no level and stay out of the route. */
-export const SHORTS = 'Короткі теми'
+/**
+ * Category of the short «X or Y» topics: useful at any level, so they have no level and stay out of the route. A pack
+ * explained in another language names it in that language.
+ */
+export const SHORTS = shorts ?? 'Короткі теми'
+
+/** The language the explanations of an article are shown in (a translation layer's, else the Ukrainian base). */
+export const explainLang = (a: Article | undefined) => a?.explain ?? 'uk'
+
+// Categories in the order of the language they are named in (the reader's, when the pack is explained in it).
+const categoryLocale = articles.some((a) => a.explain) ? nativeLang() : 'uk'
 
 export const categories: { name: string; count: number }[] = [...new Set(articles.map((a) => a.category))]
-  .sort((a, b) => a.localeCompare(b, 'uk'))
+  .sort((a, b) => a.localeCompare(b, categoryLocale))
   .map((name) => ({ name, count: articles.filter((a) => a.category === name).length }))
 
 export const levelCounts: Record<Level, number> = Object.fromEntries(
