@@ -19,6 +19,9 @@ import { chainFor, EXPLAIN_LOCALES, fixNotesOf, overlayBank, overlayText, parseB
  *                                placement list, the course order and the contrast pairs, with a loader per article,
  *                                bank and text and for full-text search (lib/langContent.ts loads it once per page);
  *  - `virtual:lexo/<lang>/article/<slug>`, `…/bank/<slug>`, `…/text/<slug>`, `…/search`: the lazily loaded parts.
+ *  - `virtual:lexo/<lang>-<native>/…`: the same, explained for a reader of `<native>` from the translation layers in
+ *                                `src/content/<lang>/i18n/` (lib/content/layer.ts); `packs` lists them as `explained`.
+ *                                Parts no layer changes are imported from the Ukrainian pack's modules.
  *
  * So a page loads the small index of its own language only, and a topic loads only its own text.
  */
