@@ -1,4 +1,6 @@
-// First: takes a Google sign-in token out of the URL hash before the HashRouter reads it as a route.
+// First: the reader's language is decided before anything writes its first `lexo.*` key (lib/native.ts).
+import './lib/native'
+// Then: takes a Google sign-in token out of the URL hash before the HashRouter reads it as a route.
 import './lib/googleSignIn'
 import './dev/mock'
 // Sync starts with the page: it restores the sign-in and sends changes left unsent last time.
@@ -11,6 +13,7 @@ import App from './App.tsx'
 import { deviceDataReady } from './lib/deviceData'
 import { reloadForNewVersion } from './lib/lazyPage'
 import { studyRulesReady } from './lib/study'
+import { i18nReady } from './i18n'
 
 // A preloaded chunk of the old version is gone after a deploy: reload once instead of failing.
 window.addEventListener('vite:preloadError', (event) => {
@@ -30,6 +33,8 @@ const render = () =>
       <App />
     </StrictMode>,
   )
-// German and Spanish answer rules are a chunk of their own (lib/study.ts); English renders at once, as before.
-if (studyRulesReady) void studyRulesReady.finally(render)
-else render()
+// The catalog of the interface's language is a chunk of its own (src/i18n), and so are the German and Spanish answer
+// rules (lib/study.ts): the first render waits for both, so `t()` and the rules stay synchronous.
+// A catalog chunk of an old version gone after a deploy: reload once, as for a page chunk.
+i18nReady.catch(() => reloadForNewVersion())
+void Promise.allSettled([i18nReady, studyRulesReady]).then(render)
