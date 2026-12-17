@@ -204,6 +204,9 @@ export function linkArticles(drafts: Draft[], { quotes = {}, locale = 'uk', name
           ? part
           : part.replace(re, (whole, ...groups: unknown[]) => {
               const ref = groups.find((g) => typeof g === 'string') as string
+              // Already the text of a Markdown link (`[“Title”](/grammar/…)`, written so in a translation).
+              const at = groups.find((g) => typeof g === 'number') as number
+              if (part[at - 1] === '[' && part[at + whole.length] === ']') return whole
               const slug = resolveRef(ref, d.slug)
               if (!slug) return whole
               links.add(slug)
