@@ -55,7 +55,7 @@ La cuchara es femenina en español, pero *der Löffel* es masculino, así que *e
 
 ## El sujeto siempre está
 
-En español el sujeto suele omitirse, porque la terminación del verbo ya indica la persona: *Vivo en Kiev. Trabajo de profesor.* En alemán no: *Ich wohne in Kyjiw. Ich arbeite als Lehrer.* La terminación también indica la persona, pero el pronombre es obligatorio. Incluso el tiempo atmosférico y la hora llevan el sujeto *es*, donde el español no pone nada: *Es regnet.* — Llueve (ver [«Es impersonal: Es regnet, Wie geht es?»](/grammar/es-impersonal)). Cuando otra palabra va delante, el sujeto pasa detrás del verbo, pero no desaparece: *Heute arbeite **ich** nicht.*
+En español el sujeto suele omitirse, porque la terminación del verbo ya indica la persona: *Vivo en Kyiv. Trabajo de profesor.* En alemán no: *Ich wohne in Kyjiw. Ich arbeite als Lehrer.* La terminación también indica la persona, pero el pronombre es obligatorio. Incluso el tiempo atmosférico y la hora llevan el sujeto *es*, donde el español no pone nada: *Es regnet.* — Llueve (ver [«Es impersonal: Es regnet, Wie geht es?»](/grammar/es-impersonal)). Cuando otra palabra va delante, el sujeto pasa detrás del verbo, pero no desaparece: *Heute arbeite **ich** nicht.*
 
 Las formas *mich, dich, mir, dir, ihn* para el complemento están en [«Pronombres en acusativo y dativo: mich, mir»](/grammar/pronouns-accusative-dative).
 

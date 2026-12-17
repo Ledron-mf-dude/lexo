@@ -75,7 +75,7 @@ Una pregunta con palabra interrogativa (*wo, wann, wer…*) no se responde con *
 - «Tú no hablas alemán. — ¡Que sí!» — ***Doch**!*: para contradecir una afirmación también se usa *doch*, no *ja*. Basta con esa palabra.
 - «No tengo coche» — *Ich habe **kein** Auto*, no *Ich habe nicht Auto*: el «no» del español va delante del verbo, pero en alemán un sustantivo sin artículo o con *ein* se niega con *kein*.
 - «No, no tengo hermanos» — *Nein, ich habe **keinen** Bruder* (o *keine Brüder*): *kein* toma la terminación del caso, como *ein*.
-- «¿Dónde vives? — En Kiev» — *Wo wohnst du? — In Kyjiw.*: a una pregunta con *wo* no se responde *Ja, in Kyjiw*.
+- «¿Dónde vives? — En Kyiv» — *Wo wohnst du? — In Kyjiw.*: a una pregunta con *wo* no se responde *Ja, in Kyjiw*.
 
 ## Errores frecuentes
 

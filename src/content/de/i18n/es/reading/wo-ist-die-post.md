@@ -31,10 +31,10 @@ summary: Oleh acaba de llegar a Colonia y busca Correos: cómo preguntar el cami
 
 ## Questions
 ? Was möchte Oleh heute machen?
-= *Heute möchte er ein Paket nach Kyjiw schicken.* Oleh viaja mañana, y no a Kiev, sino a Bonn.
+= *Heute möchte er ein Paket nach Kyjiw schicken.* Oleh viaja mañana, y no a Kyiv, sino a Bonn.
 ? Wo ist die Post?
 = *Die Post ist neben der Apotheke, gegenüber vom Kino.* El cine está enfrente, no al lado.
 ? Wie kommt Oleh zur Post?
 = La mujer dice que a pie es más rápido, y Oleh va andando: *Oleh geht geradeaus und dann links.*
 ? Wohin fährt Oleh morgen?
-= *morgen fährt er nach Bonn.* Vive en Colonia, y a Kiev solo va el paquete.
+= *morgen fährt er nach Bonn.* Vive en Colonia, y a Kyiv solo va el paquete.

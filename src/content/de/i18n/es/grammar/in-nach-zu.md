@@ -13,7 +13,7 @@ La mayoría de las ciudades y los países se usan sin artículo, y con ellos es 
 
 - *Wir fahren **nach** Berlin.* — Vamos a Berlín.
 - *Im Sommer fliegt Olena **nach** Spanien.* — En verano Olena vuela a España.
-- *Der Zug fährt **nach** Kyjiw.* — El tren va a Kiev.
+- *Der Zug fährt **nach** Kyjiw.* — El tren va a Kyiv.
 
 También *nach links*, *nach rechts* (a la izquierda, a la derecha). *Nach Hause* (a casa) es una expresión fija (ver [«Zu Hause o nach Hause»](/grammar/zu-hause-nach-hause)).
 

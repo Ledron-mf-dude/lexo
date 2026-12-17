@@ -83,7 +83,7 @@ Los verbos que cambian la vocal (*fahren — du fährst*) están en [«Verbos co
 - «Estoy leyendo (ahora)» — *Ich lese gerade*: ni *bin* ni gerundio.
 - «Voy a visitar a la abuela mañana» — *Morgen **besuche** ich Oma*: no hace falta un verbo como *ir a*.
 - «Llevo diez minutos esperando» — *Ich **warte** schon zehn Minuten*: presente + *schon*.
-- «Vivo en Kiev» — *Ich wohne in Kyjiw*: la terminación no basta, el sujeto *ich* es obligatorio.
+- «Vivo en Kyiv» — *Ich wohne in Kyjiw*: la terminación no basta, el sujeto *ich* es obligatorio.
 - «Mañana yo visito…» — el orden libre del español no vale: no *Morgen ich besuche*, sino *Morgen **besuche ich***.
 - «Vosotros jugáis» — *ihr spiel**t***, no *ihr spielen*: la forma de *ihr* termina en *-t*, como la de *er*.
 - «Usted vive» va con la forma de *él*, pero *Sie* con la de *ellos*: *Wohn**en** Sie in Hamburg?*
