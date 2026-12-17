@@ -5,6 +5,7 @@
 //   node scripts/check-content.ts de --batch 2       only the topics of batch 2 of src/content/de/syllabus.json
 //   node scripts/check-content.ts de --only a,b      only these slugs
 //   node scripts/check-content.ts en --quiet         problems only, no line per clean topic
+//   node scripts/check-content.ts de --native en     the English layer of the explanations (scripts/check-layer.ts)
 //
 // A language with a syllabus.json (a plan of topics, see docs/CONTENT-de.md) is checked against it: titles,
 // categories, levels and aliases must match, a planned topic without files is reported as missing, and the
@@ -81,6 +82,14 @@ const flag = (name: string) => {
 const quiet = args.includes('--quiet')
 const batchArg = flag('--batch')
 const onlyArg = flag('--only')?.split(',').map((s) => s.trim())
+
+// A translation layer of the explanations (src/content/<lang>/i18n/<native>/) is checked against the base by
+// scripts/check-layer.ts: `--native <lang> [--strict] [--level A1]` besides the flags above.
+const nativeArg = flag('--native')
+if (nativeArg) {
+  const { checkLayer } = await import('./check-layer.ts')
+  process.exit(checkLayer({ study: lang, native: nativeArg, strict: args.includes('--strict'), quiet, only: onlyArg, batch: batchArg, level: flag('--level') }))
+}
 
 const dir = resolve(import.meta.dirname, '..', 'src', 'content', lang)
 if (!existsSync(dir)) {
