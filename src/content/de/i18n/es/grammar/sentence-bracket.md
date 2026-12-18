@@ -55,7 +55,7 @@ Dentro del paréntesis va todo lo demás: el sujeto (si no está en primera posi
 - *Heute **kann** ich dich leider nicht **abholen**.* — Hoy, por desgracia, no puedo recogerte.
 - *Ich **habe** dich gestern im Park **gesehen**.* — Ayer te vi en el parque.
 
-***nicht***, cuando niega toda la oración, va **delante de la segunda parte** del paréntesis, después del complemento y del tiempo. No va delante del primer verbo, como *no* en español:
+***nicht***, cuando niega toda la oración, va **delante de la segunda parte** del paréntesis, después del complemento y del tiempo. A diferencia del *no* español, no va delante del verbo conjugado:
 
 - *Ich **kann** heute **nicht** kommen.*
 - *Wir **haben** den Film **nicht** gesehen.*
