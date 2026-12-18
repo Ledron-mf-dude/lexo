@@ -43,7 +43,7 @@ Für Gleichheit gibt es zwei Formen:
 
 ## Mejor, peor, mayor, menor
 
-Vier Adjektive haben eine eigene Komparativform, wie im Deutschen *besser*:
+Vier Adjektive haben eine eigene Komparativform, wie im Deutschen „besser“:
 
 | Adjektiv | Komparativ | Beispiel |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ Nach *que* und *como* stehen Subjektpronomen: **yo, tú**, nicht *mí, ti* – w
 
 Vor einer Zahl heißt „mehr als“ **más de**, „weniger als“ **menos de**:
 
-- *En mi clase hay **más de** veinte estudiantes.* – In meiner Klasse sind mehr als zwanzig Studierende.
+- *En mi clase hay **más de** veinte estudiantes.* – In meinem Kurs sind mehr als zwanzig Studierende.
 - *El billete cuesta **menos de** diez euros.* – Die Fahrkarte kostet weniger als zehn Euro.
 
 ## El más alto de la clase: der Superlativ
@@ -96,11 +96,11 @@ Vor einer Zahl heißt „mehr als“ **más de**, „weniger als“ **menos de**
 - „Größer“, „billiger“ – *más alto*, *más barato*: Eine Komparativendung wie *-er* gibt es nicht.
 - „Größer als“ – *más alto **que***. Wer umgangssprachlich „größer wie ich“ sagt, schreibt leicht *más alto como*: Nach *más / menos* steht immer *que*.
 - „So groß wie“, „genauso groß wie“ – *tan alto **como***, nicht *tan alto que*.
-- „So viele Freundinnen wie“ – *tantas amigas como*: *tanto* richtet sich nach dem Nomen, das deutsche „so viel“ nicht.
+- „So viele Freundinnen wie“ – *tantas amigas como*: *tanto* richtet sich in Genus und Numerus nach dem Nomen; das deutsche „so viele“ kennt kein Genus.
 - „Besser“ – *mejor*, nicht *más mejor* und nicht *más bueno*.
-- „Meine Schwester ist älter“ – *Mi hermana es mayor*: Beim Alter von Menschen *mayor*, nicht *más vieja*.
+- „Meine Schwester ist älter“ – *Mi hermana es mayor*: Beim Alter von Menschen sagt man *mayor*; *más vieja* klingt nach „alt, betagt“ und ist unhöflich.
 - „Mehr als hundert Bücher“ – *más **de** cien libros*: Vor einer Zahl wird „als“ zu *de*.
-- „Das beste in der Stadt“ – *el mejor **de** la ciudad*: Nach einem Superlativ ist „in“ *de*, nicht *en*.
+- „Der Beste in der Stadt“ – *el mejor **de** la ciudad*: Nach einem Superlativ ist „in“ *de*, nicht *en*.
 
 ## Typische Fehler
 

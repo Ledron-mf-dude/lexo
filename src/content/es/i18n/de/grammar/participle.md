@@ -54,7 +54,7 @@ Den Akzent im Allgemeinen erklärt [„Betonung, Akzent und ¿ ¡“](/grammar/a
 
 Nach *haber* (*he, has, ha, hemos, habéis, han*) ist das Partizip immer gleich, auf **-o**, für jedes Genus und jeden Numerus – genau wie im deutschen Perfekt (*sie ist gegangen*, *sie sind gegangen*):
 
-- *María **ha salido**.* – María ist hinausgegangen. Nicht *ha salida*.
+- *María **ha salido**.* – María ist weggegangen. Nicht *ha salida*.
 - *Las chicas **han comido**.* – Die Mädchen haben gegessen. Nicht *han comidas*.
 - *Hemos **visto** la película.*
 
@@ -86,7 +86,7 @@ Nach *estar* (und vor oder nach einem Nomen) ist das Partizip ein gewöhnliches 
 
 - „Ich habe gemacht“ – *He hecho*, nicht *He hacido*: Wie deutsch *gebracht* ist die Form unregelmäßig.
 - „Hast du gesehen?“ – *¿Has visto?*, nicht *¿Has vido?*
-- „Sie ist hinausgegangen“ – *Ha salido*: Das Spanische bildet das Perfekt immer mit *haber*, auch wo das Deutsche „sein“ nimmt, und das Partizip stimmt nicht mit „sie“ überein.
+- „Sie ist weggegangen“ – *Ha salido*: Das Spanische bildet das Perfekt immer mit *haber*, auch wo das Deutsche „sein“ nimmt, und das Partizip stimmt nicht mit „sie“ überein.
 - „Die Tür ist offen“ – *La puerta está abierta*: *estar*, nicht *ser*, und die feminine Form, denn *la puerta* ist feminin.
 - „Die Läden sind geschlossen“ – *Las tiendas están cerradas*: Hier ist die Übereinstimmung Pflicht, obwohl deutsch „geschlossen“ unverändert bleibt.
 - „Mein Handy ist kaputt“ – *El móvil está roto*, nicht *rompido*.
