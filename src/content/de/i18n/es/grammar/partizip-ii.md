@@ -99,7 +99,7 @@ La raíz se comporta como sin prefijo: *kaufen → gekauft*, así que *einkaufen
 - «Hecho», «dicho», «puesto» son irregulares en español, pero *machen*, *sagen*, *legen* son regulares en alemán: *gemacht*, *gesagt*, *gelegt*. No traslades la irregularidad del español.
 - «Te llamé» — *Ich habe dich **angerufen***, no *geanrufen*: *ge-* va detrás del prefijo.
 - «Visité a mi abuela» — *Ich habe meine Oma **besucht***: los verbos con *be-* no llevan *ge-*.
-- «Estudié en Kyiv» — *Ich habe in Kyjiw **studiert***, no *gestudiert*.
+- «Estudié en Kiev» — *Ich habe in Kyjiw **studiert***, no *gestudiert*.
 - «He leído el libro» — *Ich habe das Buch **gelesen***: *lesen* es irregular, y *gelest* es un error.
 
 ## Errores frecuentes

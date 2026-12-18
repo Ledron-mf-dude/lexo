@@ -5,7 +5,7 @@ aliases: [Kennen vs wissen, Wissen o kennen, Conocer o saber en alemán]
 tags: [kennen, wissen, weiß, kenne, kennenlernen, conocer, saber, conocer a alguien]
 ---
 
-Los dos verbos se traducen por «saber» o «conocer», y la diferencia es la misma que en español: **kennen** es «conocer» una persona, un lugar, una cosa (*Ich kenne Anna* — Conozco a Anna); **wissen** es «saber» un hecho, una respuesta, una información (*Ich weiß, wo sie wohnt* — Sé dónde vive). Si dudas, piensa en español: donde dices «conozco», va *kennen*; donde dices «sé», casi siempre *wissen*.
+Los dos verbos se traducen por «saber» o «conocer», y la diferencia es la misma que en español: **kennen** es «conocer» a una persona, un lugar o una cosa (*Ich kenne Anna* — Conozco a Anna); **wissen** es «saber» un hecho, una respuesta, una información (*Ich weiß, wo sie wohnt* — Sé dónde vive). Si dudas, piensa en español: donde dices «conozco», va *kennen*; donde dices «sé», casi siempre *wissen*.
 
 ## Kennen + persona, lugar, cosa
 
@@ -36,7 +36,7 @@ Después de *wissen* va una palabra interrogativa (*wo, wann, wie, wer, was*), *
 | ihr | **wisst** |
 | sie / Sie | **wissen** |
 
-*ich weiß* y *er weiß* son iguales y no llevan terminación, como los verbos modales (*ich kann, er kann*). En singular se escribe *ß*; con *wir / ihr / sie*, *ss*. *kennen* es un verbo regular normal: *ich kenne, du kennst, er kennt*.
+*ich weiß* y *er weiß* son iguales y no llevan terminación, como los verbos modales (*ich kann, er kann*). En singular se escribe *ß*; con *wir / ihr / sie*, *ss*. *kennen*, en cambio, se conjuga en presente como un verbo regular: *ich kenne, du kennst, er kennt*.
 
 ## Cómo elegir
 

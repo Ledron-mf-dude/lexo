@@ -5,7 +5,7 @@ aliases: [Trennbare Verben, Prefijos separables, Verbos con prefijo, Verbos sepa
 tags: [trennbare Verben, aufstehen, einkaufen, anrufen, fernsehen, mitkommen, ankommen, anfangen, prefijo, prefijo separable, verbo separable, levantarse, llamar]
 ---
 
-Muchos verbos alemanes tienen un prefijo que en la oración **se separa** y se va al **final**: *aufstehen* → *Ich **stehe** um sieben Uhr **auf**.* — Me levanto a las siete. En español el verbo es siempre una sola palabra (*me levanto*), así que este paréntesis se olvida con facilidad. En el diccionario estos verbos se escriben juntos, y el acento cae en el prefijo: ***auf**stehen*, ***ein**kaufen*.
+Muchos verbos alemanes tienen un prefijo que en la oración **se separa** y se va al **final**: *aufstehen* → *Ich **stehe** um sieben Uhr **auf**.* — Me levanto a las siete. En español el verbo es siempre una sola palabra (*me levanto*), así que es fácil olvidar el prefijo al final. En el diccionario estos verbos se escriben juntos, y el acento cae en el prefijo: ***auf**stehen*, ***ein**kaufen*.
 
 ## Cómo funciona
 
