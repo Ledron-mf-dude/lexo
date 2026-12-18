@@ -101,3 +101,502 @@ German course: modal verb; stem-changing verb (vowel change); umlaut; Eszett (sh
 Spanish course: personal *a*; demonstrative; past participle (participio); pretérito perfecto, pretérito indefinido (kept in Spanish); state verb; adverb of frequency; adverb of place; boot verb; accent mark; tilde (on *ñ*); rolled *r* / tap; silent letter; seseo; question tag; 24-hour clock.
 
 Every A1 article of both courses is translated, so the link titles are the titles in the layer files.
+
+## English course
+
+The English course (`src/content/en/`, 297 articles, 54 texts) has its first layer in English: `src/content/en/i18n/en/`,
+the course explained to a reader who reads English (docs/TRANSLATOR-BRIEF.md §3, «When `<native>` is the study
+language»). German and Spanish readers of the English course fall back to it until their own layers exist. The work
+plan of the batches is `src/content/en/i18n/batches.json`; the category names are in `src/content/en/i18n/en/names.json`.
+The pilot is `parts-of-speech`, `to-be` and the text `a-family-photo`.
+
+### The English course in English (monolingual)
+
+- **Reader:** a learner who reads English well enough to study from an English-only grammar, from about B1. Write
+  plain English that such a reader follows at the first reading: short sentences, everyday words, one idea per
+  sentence, no idioms in the explanations. The articles of C1 and C2 may use the words of their topic, not harder
+  prose. Address the reader as *you*; imperatives as in the base (“Put the adjective before the noun”).
+- **Spelling and typography:** British spelling as the base (*colour*, *centre*, *practise* as a verb,
+  *-ise* / *-ize* as the base writes the word); where the base notes an American form (*амер.*, AmE), keep the
+  note as “AmE …” (*favourite* (AmE *favorite*)). “Double quotes”, ‘single’ inside them, ’ as the apostrophe in the
+  explanations; references to other articles are `[“Title”](/grammar/<slug>)` with the titles of the table below.
+  The straight `'` inside English examples, forms and titles stays as in the base (*It's*, *don't*).
+- **Terms:** a term is introduced once in plain words where the base introduces it (“the **subject** — who or what does
+  the action”), then used as in the tables. Tense names keep their capitals as in the base titles (*Present Simple*,
+  *Past Perfect Continuous*); *continuous* is the course’s word for what the other courses call *progressive*.
+- **No translations of examples.** Where the base translates an example into Ukrainian, say what it means in other
+  English words, or leave it out when the example is clear: *I'm cold* (= I feel cold), *I have a cold* (= I am ill).
+  A table «Українською | Англійською» becomes a table of meanings or situations (“temperature, age | *I am cold* / *I am
+  25*”), not a list of translations.
+- **Comparisons with Ukrainian go away.** «В українській…», «українською кажемо…» and remarks that only make sense to a
+  Ukrainian speaker are dropped or rewritten as a fact about English (“English always needs a subject”). Where the base
+  explains a mistake by Ukrainian (a calque), say what is wrong in English terms (*I have 25 years* — age takes
+  *be*). A general remark that “many languages” do something else is allowed when it explains a common mistake.
+- **The traps section** has the heading `## Easily confused` (not “Translation traps”): forms of English itself that
+  are easy to mix up inside the topic (*its / it's*, *who's / whose*, *good / well*, *lie / lay*, *fewer / less*,
+  *since / for*, *used to / be used to*, *say / tell*); a British or American usage the reader may know (*I just ate*
+  / *I've just eaten*, *have got* / *have*, *gotten*); a usage common in speech but not accepted in a test or in formal
+  writing (*less people*, *me and him went*, *who* for *whom*, *could of*). Keep the base’s points that are about
+  English itself (many are); drop those that are only about Ukrainian. 4–7 points with an example each, only from the
+  topic and its level.
+- **Explanations of questions (`why`):** the rule in plain words and why the answer fits this sentence; for `choice`
+  why the tempting wrong option fails, naming it by its text, never by its place. No translation of the sentence:
+  «“полийте”» becomes “(giving water to the plants)”. Keep the length of the base.
+- **`hint` and `q`:** a cue that is a Ukrainian translation of the word to use becomes a description of its meaning
+  or function, without giving the answer away: «(на)» → “(position: on top of a surface)”, «(але)» → “(a contrast)”,
+  «(артикль)» → “(article)”. A hint that is a translation of the whole sentence to build becomes a short description
+  of it: «Звідки ти?» → “(a question about someone’s home country)”. English cues of the base (“(to be)”, “(her /
+  hers)”) are not repeated in the overlay.
+- **Reading glossary (`## Words`):** instead of a translation, a short explanation in simple English: a definition or
+  a synonym, never the word itself or a word of the same family (*aunt — the sister of your mother or father*, *wear —
+  have clothes on your body*). Phrases are explained as a whole (*take a picture — make a photo*). «Додати у словник»
+  saves this text as the word’s translation, so keep it under about ten words.
+- **Mistakes section:** the sentences stay exactly as in the base; a note in brackets says what is wrong in English
+  terms: «(agree — дієслово)» → “(agree is a verb)”.
+
+### Terms of the English course
+
+| Term | Meaning | Base (uk) |
+|---|---|---|
+| Present Simple, Present Continuous, Past Simple, Past Continuous, Present Perfect (Continuous), Past Perfect (Continuous), Future Simple, Future Continuous, Future Perfect (Continuous) | tense names, capitalised as in the base | Present Simple… (as in the base) |
+| tense; simple / continuous / perfect form, perfect aspect | *continuous*, not *progressive*, in this course | час; проста / тривала / перфектна форма |
+| base form (bare infinitive), to-infinitive | *go*; *to go* | початкова форма, інфінітив з to |
+| -ing form, gerund | *swimming* used as a noun: *I like swimming* | герундій, форма на -ing |
+| past participle | *done*, *gone*, *worked* | третя форма, дієприкметник минулого часу |
+| modal verb | *can, must, should, might* | модальне дієслово |
+| auxiliary verb | *do, be, have* in questions, negatives and tenses | допоміжне дієслово |
+| main verb | the verb that carries the meaning | смислове дієслово |
+| short form (contraction) | *I'm*, *isn't*, *don't* | скорочення, скорочена форма |
+| short answer | *Yes, I do.* / *No, she isn't.* | коротка відповідь |
+| question tag | *…, isn't it?* | розділове питання, question tag |
+| subject question | *Who called you?* (no *do*) | питання до підмета |
+| indirect question | *Can you tell me where the station is?* | непряме питання |
+| negative question | *Don't you like it?* | заперечне питання |
+| dummy subject *it* / *there* | the empty subject: *It is cold*, *There is a park* | формальний (підготовчий) підмет |
+| dummy object *it* | *I find **it** hard to…* | формальний додаток *it* |
+| noun: countable, uncountable; singular, plural | *a book* / *water* | лічильний, нелічильний |
+| determiner, quantifier | *the, my, this*; *some, much, few, all* | означальне слово, кількісне слово |
+| possessive adjective, possessive pronoun, possessive *'s* | *my* / *mine* / *Anna's* | присвійний прикметник, займенник, присвійна форма |
+| personal pronoun: subject pronoun, object pronoun | *I* / *me* | особовий займенник: у ролі підмета, додатка |
+| reflexive pronoun | *myself*, *themselves* | зворотний займенник |
+| demonstrative | *this, that, these, those* | вказівне слово |
+| indefinite pronoun | *something, anybody, nobody* | неозначений займенник |
+| generic pronoun | *you, one, they* for people in general | узагальнений займенник |
+| adverb of frequency, of manner, of degree | *always*; *slowly*; *very, quite* | прислівник частотності, способу дії, ступеня |
+| comparative, superlative; modifier | *bigger, the biggest*; *much bigger* | вищий, найвищий ступінь; підсилювач |
+| gradable / non-gradable adjective | *tired* / *exhausted* | градуйований / неградуйований прикметник |
+| -ed / -ing adjective | *bored* / *boring* | прикметник на -ed / -ing |
+| compound noun, compound adjective | *bus stop*; *well-known* | складний іменник, прикметник |
+| collective noun | *team, family, police* | збірний іменник |
+| preposition of place, time, movement | *at, on*; *in, by*; *into, across* | прийменник місця, часу, руху |
+| phrasal verb, particle; three-part phrasal verb | *give up* (*up* is the particle); *put up with* | фразове дієслово, частка |
+| collocation, fixed expression | *heavy rain*, *make a decision*; *at last* | колокація, сталий вираз |
+| delexical verb | *have, take, give* + noun: *take a look* | делексичне дієслово |
+| stative verb, dynamic verb | *know, like* / *run, eat* | дієслово стану, дієслово дії |
+| transitive, intransitive verb | *raise sth* / *rise* | перехідне, неперехідне дієслово |
+| verb pattern | *want to do*, *enjoy doing*, *make sb do* | модель дієслова |
+| active, passive (voice) | *They built it.* / *It was built.* | активний, пасивний стан |
+| clause: main clause, subordinate clause | | речення: головне, підрядне |
+| relative clause: defining, non-defining; relative pronoun | *the man **who** called*; *, which…* | означальне підрядне: обмежувальне, необмежувальне |
+| time clause, conditional clause (*if*-clause), result clause | *when I arrive*; *if it rains*; *I'll stay at home* | підрядне часу, умови, головне |
+| conditional: zero, first, second, third, mixed | | умовне речення: нульового, першого… типу |
+| reported speech, direct speech; reporting verb | *She said (that)…*; *admit, refuse, suggest* | непряма, пряма мова; дієслово мовлення |
+| backshift | *is* → *was* in reported speech | зсув часів |
+| imperative | *Open the door.* | наказовий спосіб |
+| subjunctive | *I suggest that he **go**.* | subjunctive, умовний спосіб |
+| unreal past | *I wish I **knew**.*, *It's time we **left**.* | нереальний минулий час |
+| conjunction, paired (correlative) conjunctions | *and, because*; *both … and* | сполучник, парні сполучники |
+| linking word, discourse marker, sequencing word | *however*; *anyway, well*; *first, then* | слово-зв’язка, дискурсивний маркер |
+| sentence: simple, compound, complex | | речення: просте, складносурядне, складнопідрядне |
+| word order; inversion; fronting; end-weight | *Never **have I** seen…*; *This I know.* | порядок слів; інверсія; винесення на початок |
+| cleft sentence | *It was Tom who…*, *What I need is…* | речення з виділенням |
+| emphasis, emphatic *do* | *I **do** like it.* | емфаза, емфатичне *do* |
+| ellipsis, substitution | leaving words out; *so*, *one*, *do so* | еліпсис, заміна |
+| participle clause, non-finite clause, absolute clause | *Feeling tired, I…*; *the meeting over* | дієприкметниковий, неособовий, незалежний зворот |
+| noun clause | *What he said surprised me.* | підрядне в ролі іменника |
+| nominalisation | *the decision* for *decide* | номіналізація |
+| hedging, vague language, distancing | *sort of*, *it seems*, *is said to* | пом’якшення, нечіткі вирази |
+| register: formal, informal, neutral | | стиль: офіційний, розмовний, нейтральний |
+| prefix, suffix, word formation, conversion, clipping | *un-*, *-ness*; *a run*; *phone* | префікс, суфікс, словотвір, конверсія, скорочення |
+| spoken grammar: heads, tails | *That house, it's…*; *…, he is, my brother* | граматика усного мовлення |
+| British English (BrE), American English (AmE) | the base is British | британська, американська англійська |
+| spelling rule; vowel, consonant (sound and letter) | doubling: *stop → stopped* | правило правопису; голосний, приголосний |
+| agree, agreement | subject–verb agreement: *he **works*** | узгодження |
+| time marker | *yesterday, already, at the moment*: words that point to a tense | слова-маркери часу |
+
+### Titles
+
+The final titles of the English course’s articles in English. Translators of the English layer use them verbatim as the
+article’s `title` and as the text of every link to it; other readers’ layers translate them. The level is the base’s
+(`levels`); — marks a short topic («Короткі теми»). The table is in route order (`src/content/en/route.json`), then
+the short topics in alphabetical order.
+
+| Slug | Levels | Title |
+|---|---|---|
+| parts-of-speech | A1 | Parts of speech and sentence structure |
+| to-be | A1, A2 | The verb to be: forms, possessives and questions |
+| pronouns | A1, A2 | Pronouns: personal and possessive, me or I |
+| possessive-adjectives-pronouns | A1, A2 | My or mine: possessive words and whose |
+| demonstratives | A1 | This, that, these, those (demonstratives) |
+| plural-nouns | A1 | Plural nouns: a/an, -s, -es and irregular forms |
+| articles | A1, A2, B1 | Articles: a / an / the / no article |
+| there-is-are | A1 | There is / there are |
+| have-got | A1 | Have got (possession) |
+| numbers-dates-time | A1, A2 | Numbers, dates and time |
+| it-preparatory-subject | A1, A2 | It as a dummy subject: It's cold, It's 5 o'clock, It takes |
+| prepositions-place | A1 | Prepositions of place: at, in, on, next to, under, between |
+| prepositions-time | A1 | Prepositions of time: at, in, on, by, until, before, after |
+| present-simple | A1 | Present Simple: form and use |
+| spelling-rules | A1, A2 | Spelling of endings: -s, -ing, -ed, -er, -ly |
+| adverbs-of-frequency | A1 | Adverbs of frequency: always, usually, never |
+| negation | A1, A2 | Negation: not, no, never, nobody |
+| short-answers | A1 | Short answers: Yes, I do / No, she isn't |
+| questions | A1, A2 | Questions in English: word order and question words |
+| question-words | A1, A2 | Question words: what, which, who, whose, how |
+| word-order | A1 | Word order in a sentence |
+| imperative | A1 | The imperative: orders, requests and instructions |
+| present-continuous | A1, A2 | Present Continuous: form and use |
+| present-simple-vs-continuous | A1, A2, B1 | Present Simple and Present Continuous |
+| like-love-hate-ing | A1, A2 | Like, love, hate + -ing |
+| can-could-be-able-to | A1, B1 | Can, could, be able to (ability, possibility, permission) |
+| modal-verbs-basics | A1, A2 | Modal verbs: the general rules |
+| would-like | A1 | Would you like…? I'd like… (polite offers and requests) |
+| countable-uncountable | A1, A2 | Countable and uncountable nouns |
+| some-any-no | A1, A2 | Some, any, no: when to use which |
+| much-many-a-lot-of | A1, A2 | Much, many, a lot of: large and small amounts |
+| quantifiers | A1, A2, B1, B1+ | Quantifiers: much, many, few, little, some, any, all, both, either, neither |
+| possessive-forms | A1, B2 | Possessive forms: 's, s', of, whose |
+| adjectives-adverbs | A1 | Adjectives and adverbs: slow or slowly |
+| adverbs-of-manner | A1, A2 | Adverbs of manner: slowly, well, fast |
+| comparatives-superlatives | A1, A2, B1 | Comparatives and superlatives of adjectives and adverbs |
+| irregular-verbs | A1, A2 | Past Simple: forms, was/were and irregular verbs |
+| past-tenses | A1, A2, B1, B1+ | Past tenses: Past Simple, Continuous, Perfect |
+| time-markers | A1, A2, B1 | Time markers: words that signal a tense |
+| conjunctions | A1 | Conjunctions: and, but, or, so, because |
+| be-going-to | A1, A2 | Be going to: plans and predictions |
+| future-simple-shall-will | A1, A2 | Future Simple: will and shall |
+| future-forms | A1, A2, B1 | The future: Present Continuous, be going to, Present Simple, Future Simple |
+| there-vs-it | A1, B2 | There or it: dummy subjects |
+| past-continuous | A2, B1 | Past Continuous: form and use |
+| used-to | A2, B1, B1+ | Used to, would, be used to, get used to |
+| present-perfect | A2, B1, B1+ | Present Perfect: simple, continuous and the difference from Past Simple |
+| present-perfect-vs-past-simple | A2, B1 | Present Perfect or Past Simple |
+| tenses-overview | A2, B1, B1+ | Overview of all English tenses |
+| stative-verbs | A2, B1 | Stative verbs and dynamic verbs |
+| subject-questions | A2 | Subject questions and questions with a preposition |
+| question-tags | A2, B1 | Question tags, so am I, neither do I |
+| so-neither-do-i | A2, B1 | So do I, Neither do I (agreeing) |
+| what-like-how | A2 | What is it like, look like, How is…: asking for a description |
+| word-order-questions-negatives | A2 | Word order in questions and negatives |
+| making-suggestions | A2 | Suggestions: Let's, Shall we, Why don't we, How about |
+| must-have-to | A2, B1 | Must and have to (obligation) |
+| should-ought-had-better | A2, B1 | Should, ought to, had better (advice) |
+| requests-offers-permission | A2, B1 | Requests, offers, permission (Can I…? Could you…? Shall I…?) |
+| may-might | A2 | May and might: the difference |
+| modals-obligation | A2, B1, B1+, B2 | Modal verbs: obligation, prohibition, advice |
+| zero-first-conditional | A2, B1 | Zero and First Conditional: real conditions |
+| future-time-clauses | A2, B1, B1+ | Time clauses about the future: when, as soon as, before, until |
+| conditionals | A2, B1, B1+, B2 | Conditionals: zero, first, second, third, mixed |
+| time-clauses | A2, B1 | Time clauses: when, while, as soon as, until |
+| sequencing-words | A2 | Sequencing words: first, then, after that, finally |
+| because-so-although | A2, B1 | Because, so, but, although: reason, result, contrast |
+| contrast-purpose-reason-result | A2, B1, B2 | Contrast, purpose, reason, result (although, so that, because of, therefore) |
+| relative-pronouns-basics | A2 | Who, which, that, where: first relative clauses |
+| relative-clauses | A2, B1, B2 | Relative clauses: who, which, that, where, whose |
+| infinitive-of-purpose | A2, B1 | The infinitive of purpose: to, in order to, so as to |
+| gerund-after-verbs | A2, B1, B1+ | The gerund (-ing form) |
+| verbs-two-objects | A2 | Verbs with two objects: give, send, show, buy |
+| passive-voice | A2, B1, B1+ | Passive voice |
+| reported-speech | A2, B1 | Reported speech |
+| articles-fixed-expressions | A2, B1 | No article: go to school, by car, at home |
+| one-ones | A2 | One / ones instead of a noun |
+| indefinite-pronouns | A2 | Something, anything, nobody, everyone… |
+| both-either-neither | A2, B1 | Both, either, neither |
+| most-most-of | A2 | Most, most of, the most, mostly |
+| as-as | A2, B1 | As … as (equal comparison) |
+| adverbs-of-degree | A2 | Adverbs of degree: very, too, quite, a bit, really |
+| too-enough | A2, B1 | Too and enough |
+| no-longer-anymore | A2 | No longer, any longer, anymore |
+| prepositions-movement | A2 | Prepositions of movement: to, into, through, across, along, past |
+| at-in-on-place-details | A2, B1 | At, in, on: tricky cases of place |
+| prepositions-by-with | A2, B1 | By, with, in, on: manner, means, transport |
+| on-time-in-time | A2 | On time or in time, at the end or in the end |
+| double-negatives | A2, B1+ | Double negatives: I don't know anything |
+| exclamations | A2, B1 | Exclamations: What a…! How…! So, such |
+| do-make | A2, B1+ | Do or make: word combinations |
+| verb-go | A2 | The verb go: patterns and fixed expressions |
+| verb-get | A2, B1+, B2 | The verb get: meanings and expressions |
+| phrasal-verbs | A2, B1 | Phrasal verbs: what they are and how to use them |
+| confusing-words | A2, B1, B1+ | Words often confused: say and tell, lend and borrow… |
+| present-perfect-continuous | B1, B1+ | Present Perfect Continuous: form and use |
+| past-perfect | B1, B1+ | Past Perfect Simple and Past Perfect Continuous |
+| second-conditional | B1 | Second Conditional: imaginary situations |
+| modals-speculation | B1, B1+, B2 | Modal verbs of deduction: might, may, should, must, can't |
+| could-be-comparative | B1, B1+ | Could be + comparative adjective |
+| would-rather | B1, B1+ | Would rather (preference) |
+| gerund-or-infinitive | B1, B1+ | Gerund or infinitive: verb patterns |
+| verb-object-infinitive | B1, B1+ | Verb + object + to-infinitive: want sb to do |
+| reported-questions-commands | B1 | Reported questions and commands: asked if, told me to |
+| all-whole-every | B1 | All, whole, every, each |
+| another-other | B1 | Another, other, others, the other, the others |
+| reflexive-pronouns | B1, B2 | Reflexive pronouns: myself, yourself, each other |
+| articles-geographical-names | B1, B1+ | Articles with geographical names and names of people |
+| so-such | B1, B1+ | So, such, such a, so much, so many |
+| ed-ing-adjectives | B1, B1+ | Adjectives in -ed and -ing: bored or boring |
+| comparative-modifiers | B1, B2 | Modifying comparatives: a bit, a lot, much |
+| superlatives-advanced | B1, B1+ | Superlatives in detail: by far the best, one of the most |
+| adverbs-two-forms | B1, B1+ | Adverbs with two forms: hard and hardly, late and lately |
+| compound-adjectives | B1, B2 | Compound adjectives: a two-day trip, well-known |
+| during-for-while-since | B1 | For, since, from, during, while: the difference |
+| adjective-preposition | B1 | Adjective + preposition (afraid of, good at, interested in) |
+| verb-preposition | B1 | Verb + preposition (depend on, listen to, wait for) |
+| prepositions-end-of-sentence | B1, B1+ | Prepositions at the end of a sentence: Who are you talking to? |
+| delexical-verbs | B1 | Have, take, give + noun: have a shower, take a look |
+| phrasal-verbs-common | B1 | Common phrasal verbs (B1) |
+| prefixes | B1, B2 | Prefixes: un-, dis-, re-, over- and others |
+| suffixes | B1, B2 | Suffixes: -tion, -ness, -ful, -less, -ly and others |
+| punctuation | B1, B2 | Punctuation: comma, apostrophe, colon, capital letters |
+| narrative-tenses | B1+, B2 | Narrative tenses: past tenses in a story |
+| past-perfect-continuous | B1+, B2 | Past Perfect Continuous: form and use |
+| future-continuous-perfect | B1+ | Future Continuous, Future Perfect and Future Perfect Continuous |
+| third-conditional | B1+, B2 | Third Conditional: the unreal past |
+| unless-in-case-as-long-as | B1+, B2 | Unless, in case, as long as, provided |
+| wish-if-only | B1+, B2 | Wish, if only, it's time (wishes and regrets) |
+| past-modals | B1+, B2 | Modal verbs in the past: should have, could have, must have |
+| probability-should-will | B1+, B2 | Probability with should and will |
+| likely-unlikely-bound | B1+ | Likely, unlikely, bound, definitely, probably |
+| indirect-questions | B1+ | Indirect questions (polite questions) |
+| negative-questions | B1+ | Negative questions: Don't you…? Isn't it…? |
+| reporting-verbs | B1+ | Reporting verbs: admit doing, refuse to do, suggest… |
+| passive-reporting-have-something-done | B1+, B2 | Passive: it is said that…, have something done |
+| make-let-help | B1+, B2 | Make, let, help, have, get: making and letting |
+| infinitive-forms | B1+, B2 | Infinitive forms (Present, Continuous, Perfect) |
+| verbs-of-the-senses | B1+, B2 | Verbs of the senses: look, sound, feel, smell, taste |
+| prefer-would-prefer | B1+ | Prefer, would prefer, would rather, would sooner |
+| auxiliary-verbs | B1+, B2 | Auxiliary verbs: do, be, have |
+| emphasis-do-does-did | B1+, B2 | Emphatic do / does / did: I do like it |
+| seem | B1+, B2 | Seem: how things appear |
+| adjective-order | B1+ | Adjective order |
+| adjectives-without-noun | B1+ | Adjectives without a noun: the rich, the young |
+| adjective-infinitive | B1+ | Adjective + to-infinitive: easy to use, glad to see you |
+| already-still-yet | B1+ | Already, still, yet: the difference |
+| adverb-position | B1+ | Position of adverbs |
+| pretty-rather-quite-fairly | B1+ | Pretty, rather, quite, fairly: degrees of quality |
+| the-more-the-more | B1+ | The … the … (the more, the better) |
+| collective-nouns | B1+, B2 | Collective nouns: team, family, police — is or are |
+| correlative-conjunctions | B1+, B2 | Paired conjunctions: both … and, either … or, neither … nor |
+| sentence-types | B1+, B2 | Sentence types: simple, compound, complex |
+| wh-ever-words | B1+ | Whatever, whenever, wherever, whoever, however |
+| prepositional-phrases | B1+, B2 | Fixed prepositional phrases: at last, by mistake, on purpose |
+| phrasal-verbs-three-part | B1+, B2 | Three-part phrasal verbs: look forward to, put up with |
+| collocations | B1+, B2 | Collocations: heavy rain, make a decision |
+| word-formation | B1+, B2 | Word formation: prefixes and suffixes |
+| perfect-aspect | B2, C1 | Perfect forms: the common idea (perfect aspect) |
+| future-in-the-past | B2 | Future in the past |
+| other-ways-future | B2 | Other ways to talk about the future: be about to, be due to, be to |
+| mixed-conditionals | B2 | Mixed conditionals |
+| conditionals-advanced | B2 | Conditionals: unless, provided, otherwise, inversion |
+| unreal-past | B2 | The unreal past: as if, suppose, it's time, I'd rather you |
+| as-if-as-though | B2 | As if, as though, like |
+| be-supposed-to | B2 | Be supposed to, be meant to, be expected to |
+| gerund-infinitive-complex | B2 | Gerund and infinitive: complex forms and the object |
+| transitive-intransitive | B2, C1 | Transitive and intransitive verbs |
+| participle-clauses | B2, C1 | Participle clauses |
+| reply-questions | B2 | Reply questions and echo questions: Have you? You did what? |
+| subject-verb-agreement | B2, C1 | Subject–verb agreement |
+| generic-pronouns | B2 | Generic pronouns: you, one, they, people |
+| compound-nouns | B2 | Compound nouns |
+| gradable-adjectives | B2 | Gradable and non-gradable adjectives: very tired, absolutely exhausted |
+| cleft-sentences | B2 | Cleft sentences: It was Tom who…, What I need is… |
+| inversion | B2, C1 | Inversion: never have I… |
+| distancing | B2 | Distancing: apparently, it seems, is said to |
+| british-american-grammar | B2 | British and American grammar |
+| discourse-markers | B2 | Discourse markers |
+| ellipsis-substitution | B2 | Ellipsis and substitution |
+| noun-preposition | B2 | Noun + preposition (reason for, increase in, key to) |
+| phrasal-verbs-advanced | B2 | Phrasal verbs with several meanings (B2) |
+| present-tenses-advanced | C1 | Present Simple and Continuous: advanced uses |
+| past-tenses-advanced | C1 | Past tenses: advanced uses (narrative, politeness, the unreal) |
+| future-advanced | C1 | The future: advanced shades of meaning |
+| modals-can-may-advanced | C1 | Can, be able to, may, might: advanced meanings |
+| modals-will-would-should | C1 | Will, would, should: advanced meanings |
+| need-dare | C1 | Need and dare: modal or ordinary verbs |
+| passive-advanced | C1 | The passive: difficult cases |
+| reported-speech-advanced | C1 | Reported speech: advanced level |
+| questions-advanced | C1 | Questions: negative, checking and rhetorical |
+| relative-clauses-advanced | C1 | Relative clauses: advanced level |
+| noun-clauses | C1 | Noun clauses: that, what, whether |
+| articles-advanced | C1 | Articles: advanced level |
+| quantifiers-advanced | C1 | Quantifiers: advanced level |
+| comparison-advanced | C1 | Comparison: advanced structures |
+| emphasis | C1 | Emphasis: do, the very, at all, on earth |
+| subjunctive | C1 | Subjunctive: suggest that he go, it's essential that |
+| word-order-advanced | C1 | Word order: fronting, end-weight, concession |
+| fronting | C1, C2 | Fronting: putting words at the start of the sentence |
+| comment-clauses | C1 | Comment clauses: to be honest, as far as I know, apparently |
+| hedging-vague-language | C1 | Hedging and vague language: sort of, or so, tend to |
+| linking-advanced | C1 | Linking words (C1): given that, in that, albeit |
+| nominalisation | C1 | Nominalisation: a noun instead of a verb |
+| word-formation-advanced | C1 | Word formation (C1): conversion, clipping, -wise, -proof |
+| complex-prepositions | C1 | Complex prepositions: in view of, by means of, with regard to |
+| prepositions-advanced | C1 | Prepositions: at the end of a clause and difficult structures |
+| phrasal-verbs-particles | C1 | Phrasal verbs: what the particles mean |
+| spoken-grammar | C1, C2 | Spoken grammar: ellipsis, heads and tails |
+| modality-c2 | C2 | Modality: fine shades of meaning |
+| conditionals-c2 | C2 | Conditionals: finer points (were to, but for, if anything) |
+| non-finite-c2 | C2 | Non-finite forms: his leaving, for him to go, only to find |
+| absolute-clauses | C2 | Absolute clauses: the meeting over, weather permitting |
+| inversion-c2 | C2 | Inversion: stylistic types |
+| cleft-advanced | C2 | Cleft sentences in detail: all I did, the thing is, it's not that |
+| dummy-it | C2 | It as a dummy object: I find it hard to… |
+| formulaic-subjunctive | C2 | Fixed phrases with the subjunctive: be that as it may, come what may |
+| determiners-c2 | C2 | Rare quantity phrases: many a, the odd, what little |
+| noun-phrases-complex | C2 | Complex noun phrases: modifiers before and after the noun |
+| focus-adverbs | C2 | Focus words: only, even, alone, merely |
+| comparison-idioms | C2 | Comparative phrases: all the better, none the wiser, let alone |
+| reference-cohesion | C2 | Reference in a text: the former, the latter, that of, do so |
+| formal-connectors | C2 | Formal connectors: notwithstanding, thereby, whereupon |
+| register-grammar | C2 | Grammar and register: formal and informal |
+| block-language | C2 | Reduced grammar: headlines, notes, notices |
+| above-over | — | Above or over |
+| accept-except | — | Accept, except or expect |
+| actually-currently | — | Actually or currently |
+| advice-advise | — | Advice or advise |
+| affect-effect | — | Affect or effect |
+| ago-before | — | Ago or before |
+| almost-most | — | Almost or most |
+| alone-lonely | — | Alone or lonely |
+| also-too-as-well | — | Also, too, as well or either |
+| although-however | — | Although or however |
+| amount-number-quantity | — | Amount of, number of, quantity of |
+| arrive-get-reach | — | Arrive, get or reach |
+| at-first-firstly | — | At first, first or firstly |
+| been-gone | — | Have been or have gone |
+| beside-besides | — | Beside or besides |
+| between-among | — | Between or among |
+| big-large-great | — | Big, large or great |
+| borrow-lend | — | Borrow or lend |
+| bring-take | — | Bring or take |
+| clean-wash | — | Clean or wash |
+| come-go | — | Come or go |
+| control-check | — | Control or check |
+| double-subjects | — | Double subjects: My brother he… |
+| each-every | — | Each or every |
+| economic-economical | — | Economic or economical |
+| especially-specially | — | Especially or specially |
+| even-though-even-if | — | Even though, even if or even so |
+| everyday-every-day | — | Everyday or every day |
+| farther-further | — | Farther or further |
+| fit-suit-match | — | Fit, suit, match or go with |
+| fun-funny | — | Fun or funny |
+| good-well | — | Good or well |
+| hear-listen | — | Hear or listen |
+| house-home | — | House or home |
+| if-whether | — | If or whether |
+| ill-sick | — | Ill or sick |
+| in-the-end-at-the-end | — | In the end or at the end |
+| instead-instead-of | — | Instead or instead of |
+| its-it-s | — | Its or it's, whose or who's |
+| job-work | — | Job or work |
+| last-the-last | — | Last or the last, next or the next |
+| lay-lie | — | Lay or lie |
+| learn-study-teach | — | Learn, study or teach |
+| less-fewer | — | Less or fewer |
+| like-as | — | Like or as |
+| little-a-little | — | Little or a little, few or a few |
+| look-watch-see | — | Look, watch or see |
+| lose-loose-miss | — | Lose, loose or miss |
+| made-of-from | — | Made of, made from or made with |
+| maybe-may-be | — | Maybe or may be |
+| never-ever | — | Never or ever |
+| on-the-other-hand-on-the-contrary | — | On the other hand or on the contrary |
+| opportunity-possibility | — | Opportunity, possibility or chance |
+| person-people | — | Person, people or persons |
+| price-cost | — | Price, cost or value |
+| raise-rise | — | Raise or rise |
+| remember-forget-to-ing | — | Remember and forget: to do or doing |
+| remind-remember | — | Remind, remember or recall |
+| rob-steal | — | Rob or steal |
+| say-tell | — | Say or tell |
+| sensible-sensitive | — | Sensible or sensitive |
+| speak-talk | — | Speak or talk |
+| such-as-like | — | Such as, like or for example |
+| then-than | — | Then or than |
+| travel-trip-journey | — | Travel, trip, journey or voyage |
+| try-to-doing | — | Try to do or try doing |
+| until-by | — | Until or by |
+| wait-expect-look-forward | — | Wait, expect or look forward to |
+| whereas-while | — | Whereas or while |
+| who-whom | — | Who or whom |
+| win-beat-earn | — | Win, beat, earn or gain |
+| wish-hope-expect | — | Wish, hope or expect |
+
+### Reading topics
+
+The `topic` of each reading overlay of the English course. Base topics shared with the German and Spanish courses keep
+the names of their English layers (*Family*, *Travel*, *Shopping*, *Food*, *Home*, *Introductions*, *Everyday life*,
+*Town*).
+
+| Slug | Level | Topic |
+|---|---|---|
+| a-busy-morning | A1 | Everyday life |
+| a-family-photo | A1 | Family |
+| a-letter-to-a-new-friend | A1 | Introductions |
+| at-the-market | A1 | Shopping |
+| in-the-cafe | A1 | Food |
+| my-best-friend | A1 | People |
+| my-room | A1 | Home |
+| the-new-neighbour | A1 | People |
+| the-weather-today | A1 | Weather |
+| a-rainy-holiday | A2 | Travel |
+| a-weekend-in-lviv | A2 | Travel |
+| at-the-doctors | A2 | Health |
+| choosing-a-new-phone | A2 | Shopping |
+| cooking-with-grandma | A2 | Food |
+| learning-to-drive | A2 | Learning |
+| my-first-day-at-work | A2 | Work |
+| the-birthday-surprise | A2 | Celebrations |
+| the-lost-phone | A2 | Adventures |
+| a-festival-in-the-mountains | B1 | Culture |
+| bikes-in-the-city | B1 | Town |
+| how-i-stopped-translating | B1 | Learning |
+| living-with-flatmates | B1 | Home |
+| online-shopping-mistakes | B1 | Shopping |
+| the-job-interview | B1 | Career |
+| the-night-bus | B1 | Adventures |
+| why-i-started-running | B1 | Sport |
+| working-from-home | B1 | Work |
+| a-weekend-without-screens | B2 | Technology |
+| checking-the-news | B2 | Media |
+| learning-from-failure | B2 | Career |
+| the-four-day-week | B2 | Work |
+| the-noise-next-door | B2 | Town |
+| the-side-project | B2 | Technology |
+| the-volunteers | B2 | Society |
+| why-we-need-sleep | B2 | Health |
+| why-we-procrastinate | B2 | Psychology |
+| gardens-on-the-roof | C1 | Environment |
+| small-languages | C1 | Language |
+| the-attention-economy | C1 | Technology |
+| the-bilingual-brain | C1 | Science |
+| the-ethics-of-self-driving-cars | C1 | Technology |
+| the-psychology-of-queues | C1 | Psychology |
+| the-return-of-vinyl | C1 | Culture |
+| trust-in-remote-teams | C1 | Business |
+| working-with-ai | C1 | Technology |
+| a-translators-notes | C2 | Language |
+| in-defence-of-boredom | C2 | Ideas |
+| in-praise-of-amateurs | C2 | Society |
+| maps-and-territories | C2 | Ideas |
+| the-art-of-the-apology | C2 | Culture |
+| the-city-remembers | C2 | Town |
+| the-footnote | C2 | Language |
+| the-slow-city | C2 | Society |
+| the-uses-of-silence | C2 | Communication |
+
+### Terms added with the A1 batches of the English course
+
+| Term | Used for |
+|---|---|
+| linking verb | *be, look, feel, seem, taste* + adjective |
+| double possessive | *a friend of mine*, *a friend of Tom's* |

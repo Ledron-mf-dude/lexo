@@ -3,6 +3,7 @@
 //
 //   node scripts/check-content.ts de --native en                  every topic and text of the German course
 //   node scripts/check-content.ts de --native en --batch 2        the topics of batch 2 of syllabus.json
+//   node scripts/check-content.ts en --native en --batch A1-1     the topics and texts of a batch of i18n/batches.json
 //   node scripts/check-content.ts en --native de --level A1       the English topics of a level (no syllabus there)
 //   node scripts/check-content.ts de --native en --only a,b       only these slugs (articles, banks and texts)
 //   … --strict                                                    a missing translation is an error, not a list
@@ -70,14 +71,27 @@ export function checkLayer({ study, native, strict, quiet, only, batch, level }:
   const parsed = parseArticles([...baseArticles])
   const baseMeta = new Map(parsed.articles.map((a) => [a.slug, a]))
   let slugs = [...new Set([...baseArticles.keys(), ...baseBanks.keys()])].sort()
+  // The texts of a batch of i18n/batches.json (the English course's work plan); a syllabus batch has none.
+  let batchTexts: string[] | undefined
   if (batch !== undefined) {
     const file = join(root, 'syllabus.json')
-    if (!existsSync(file)) {
-      console.error('--batch needs a syllabus.json; the English course takes --level')
+    const workPlan = join(root, 'i18n', 'batches.json')
+    if (existsSync(file)) {
+      const plan = (JSON.parse(read(file)) as { topics: { slug: string; batch: number }[] }).topics
+      slugs = plan.filter((t) => String(t.batch) === batch).map((t) => t.slug)
+    } else if (existsSync(workPlan)) {
+      const plan = (JSON.parse(read(workPlan)) as { batches: { id: string; topics: string[]; texts: string[] }[] }).batches
+      const b = plan.find((x) => x.id === batch)
+      if (!b) {
+        console.error(`--batch: one of ${plan.map((x) => x.id).join(', ')} (i18n/batches.json)`)
+        return 2
+      }
+      slugs = b.topics
+      batchTexts = b.texts
+    } else {
+      console.error('--batch needs a syllabus.json or i18n/batches.json; otherwise use --level')
       return 2
     }
-    const plan = (JSON.parse(read(file)) as { topics: { slug: string; batch: number }[] }).topics
-    slugs = plan.filter((t) => String(t.batch) === batch).map((t) => t.slug)
   }
   if (level) {
     if (!(LEVELS as readonly string[]).includes(level) && level !== 'short') {
@@ -90,7 +104,7 @@ export function checkLayer({ study, native, strict, quiet, only, batch, level }:
     })
   }
   if (only) slugs = slugs.filter((s) => only.includes(s))
-  const textSlugs = [...baseTexts.keys()].filter((s) => (only ? only.includes(s) : batch === undefined && !level))
+  const textSlugs = [...baseTexts.keys()].filter((s) => (only ? only.includes(s) : batchTexts ? batchTexts.includes(s) : batch === undefined && !level))
 
   const layerArticles = filesOf(join(layer, 'grammar'), '.md')
   const layerBanks = filesOf(join(layer, 'exercises'), '.json')

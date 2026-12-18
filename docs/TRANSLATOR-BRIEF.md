@@ -9,11 +9,20 @@ Parameters of your task:
 
 - `<study>`: the course (`src/content/<study>/`).
 - `<native>`: the reader's language you write in.
-- the topics: a list of slugs, or a batch of `src/content/<study>/syllabus.json` (German and Spanish), or a level of
-  the English course (`--level A1`; English has no syllabus: its 297 articles carry `levels` in their front matter).
-  Reading texts are named by slug too.
+- the topics: a list of slugs, or a batch of `src/content/<study>/syllabus.json` (German and Spanish), or a batch of
+  `src/content/en/i18n/batches.json` (English: it has no syllabus; its 297 articles carry `levels` in their front
+  matter). Reading texts are named by slug too.
 
 Nothing in the app needs changing for a layer: the build finds the files.
+
+**The English course’s work plan** is `src/content/en/i18n/batches.json`, the same for every reader’s language:
+`{ "batches": [ { "id": "A1-1", "topics": [slugs…], "texts": [slugs…] }, … ] }`. Each article and each text is in
+exactly one batch: articles grouped by their first level in the order of `route.json` (5–7 per batch, at most about 250
+questions), the short topics in `S-1` … `S-7` (10–11 each), the texts of a level spread over that level’s batches. A translator
+takes one batch id, translates its topics and texts, and checks them with
+`node scripts/check-content.ts en --native <native> --batch <id>`; batches can be done in any order and in parallel,
+because titles (`docs/TERMS-<native>.md`) and category names (`names.json`) are fixed beforehand. Do not edit
+`batches.json`; report a batch that is too large.
 
 ## 1. Read first
 
@@ -24,7 +33,8 @@ Nothing in the app needs changing for a layer: the build finds the files.
 - For German and Spanish courses: `docs/CONTENT-<study>.md` (how the base was written) and `docs/REVIEW-<study>.md`.
 - The pilot, as the model of tone, depth and format: `src/content/de/i18n/en/` (`sein-haben`, `perfekt`,
   `ja-nein-doch`, the text `hallo-ich-bin-olena`) and `src/content/es/i18n/en/` (`ser-estar`, `gustar`,
-  `present-regular`, one text).
+  `present-regular`, one text). For the English course, and for every monolingual layer: `src/content/en/i18n/en/`
+  (`parts-of-speech`, `to-be`, the text `a-family-photo`).
 - For each of your topics: the base article `src/content/<study>/grammar/<slug>.md` and bank
   `src/content/<study>/exercises/<slug>.json`, in full. For each text: `src/content/<study>/reading/<slug>.md`.
 
@@ -187,7 +197,7 @@ to it only if the base gains a category.
 ## 4. Verify
 
 ```bash
-node scripts/check-content.ts <study> --native <native> --only <slug,slug,…>   # or --batch N / --level A1
+node scripts/check-content.ts <study> --native <native> --only <slug,slug,…>   # or --batch N (English: --batch A1-1) / --level A1
 npm run build
 ```
 
