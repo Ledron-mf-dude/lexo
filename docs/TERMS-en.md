@@ -593,3 +593,10 @@ the names of their English layers (*Family*, *Travel*, *Shopping*, *Food*, *Home
 | the-footnote | C2 | Language |
 | the-slow-city | C2 | Society |
 | the-uses-of-silence | C2 | Communication |
+
+### Terms added with the A1 batches of the English course
+
+| Term | Used for |
+|---|---|
+| linking verb | *be, look, feel, seem, taste* + adjective |
+| double possessive | *a friend of mine*, *a friend of Tom's* |
