@@ -74,11 +74,11 @@ Wird das Pronomen angehängt, bekommt das Gerundium einen Akzent, damit die Beto
 
 ## Übersetzungsfallen
 
-- „Ich esse gerade“ – *Estoy comiendo*: Das Gerundium steht nie allein ohne *estar* (nicht *Yo comiendo*). Das deutsche „gerade“ allein reicht nicht; du brauchst die Form von *estar*.
+- „Ich esse gerade“ – *Estoy comiendo*: Das „gerade“ steckt in der Form von *estar*. Das Gerundium allein ist kein Verb des Satzes (nicht *Yo comiendo*).
 - Das „ist“ in „sie ist am Lernen“ heißt *está*, nie *es*: *Marta **está** estudiando*.
 - „Er schläft“ – *Está durmiendo*, nicht *dormiendo*: Bei *dormir* wird *o* zu *u*. „Sie liest“ – *Está leyendo*, nicht *leiendo*.
 - Das Deutsche sagt „ich habe“, „ich will“, „ich weiß“ ohne Unterschied zwischen Moment und Dauer. Diese Verben bleiben im Spanischen im *presente*: *Tengo un coche*, *Quiero un café*, *Sé la respuesta* – nie *Estoy teniendo*, *Estoy queriendo*.
-- „Ich laufe jeden Tag“ – *Corro todos los días*: Eine Gewohnheit steht im *presente*, auch wenn sie gerade in deinem Leben „läuft“.
+- „Ich laufe jeden Tag“ – *Corro todos los días*: Eine Gewohnheit steht im *presente*; „jeden Tag“ ist kein „gerade“.
 - „Morgen esse ich mit Ana zu Abend“ – *Mañana ceno con Ana*: Für Pläne nimmt das Spanische nicht *estar* + Gerundium.
 - Das Gerundium ist kein Nomen wie „das Schwimmen“: „Ich schwimme gern“ heißt *Me gusta nadar*, mit dem Infinitiv.
 

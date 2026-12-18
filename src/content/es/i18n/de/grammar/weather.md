@@ -74,7 +74,7 @@ Nach *estar* ist *frío* ein Adjektiv und stimmt überein: *La sopa está **frí
 
 - „Es ist kalt“ (Wetter) – *Hace frío*, nicht *Es frío*: Das deutsche „es ist“ wird hier nicht zu *es*.
 - „Es regnet“ – *Llueve* oder *Está lloviendo*, ohne Wort für „es“.
-- „Mir ist kalt“ – *Tengo frío*, wörtlich „ich habe Kälte“. Nicht *Me es frío* nach dem deutschen Dativ und nicht *Soy frío* (das heißt „ich bin ein kalter Mensch“).
+- „Mir ist kalt“ – *Tengo frío*, wörtlich „ich habe Kälte“. Nicht *Me es frío* nach dem deutschen „mir“ und nicht *Soy frío* (das heißt „ich bin ein kalter Mensch“).
 - „Es ist sehr heiß“ – *Hace **mucho** calor*, nicht *muy calor*: *calor* ist ein Nomen.
 - „Es ist bewölkt“ – *Está nublado*, aber „es ist neblig“ – *Hay niebla*.
 - „Der Kaffee ist kalt“ – *El café está frío*: hier *estar*, denn es geht um eine Sache.

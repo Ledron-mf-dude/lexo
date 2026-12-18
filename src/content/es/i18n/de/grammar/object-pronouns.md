@@ -5,7 +5,7 @@ aliases: [Objektpronomen, Akkusativpronomen, Direkte Objektpronomen, Pronombres 
 tags: [lo, la, los, las, me, te, nos, os, mí, ti, conmigo, contigo, ihn, sie, es, dich, mich, uns, euch, Akkusativ, direktes Objekt, Pronomen]
 ---
 
-Damit man ein Nomen nicht wiederholt, ersetzt das Spanische es durch ein kurzes Objektpronomen: *¿Compras el pan? — Sí, **lo** compro.* – Kaufst du das Brot? – Ja, ich kaufe es. Anders als im Deutschen steht dieses Pronomen **vor** dem konjugierten Verb. Und es richtet sich nach dem Genus des **spanischen** Nomens, nicht des deutschen: *el pan* ist maskulin, also ***lo** compro*, obwohl es auf Deutsch „das Brot“ – „es“ heißt. Ein Neutrum gibt es nicht.
+Damit man ein Nomen nicht wiederholt, ersetzt das Spanische es durch ein kurzes Objektpronomen: *¿Compras el pan? — Sí, **lo** compro.* – Kaufst du das Brot? – Ja, ich kaufe es. Anders als im Deutschen steht dieses Pronomen **vor** dem konjugierten Verb. Und es richtet sich nach dem Genus des **spanischen** Nomens, nicht des deutschen: *el pan* ist maskulin, also ***lo** compro*, obwohl es auf Deutsch „das Brot“ – „es“ heißt. Neutrale Nomen gibt es im Spanischen nicht.
 
 ## Formen: me, te, lo, la, nos, os, los, las
 
@@ -55,7 +55,7 @@ Für einen ganzen Gedanken statt einer Sache sagt man **lo**: *No **lo** sé.* �
 
 - *le* und *les* antworten auf „wem?“: Es sind Dativpronomen. Auf A1 begegnen sie dir bei *gustar*: *A Ana **le** gusta el cine.* (siehe [„Gustar: me gusta, me gustan“](/grammar/gustar)).
 - Bei der Frage „wen? was?“ brauchst du *lo, la, los, las*: *Veo a Ana* → ***La** veo.*
-- Manche Verben haben im Spanischen ein direktes Objekt, wo das Deutsche einen Dativ oder eine Präposition hat: *ayudar* (helfen – „wem?“), *esperar* (warten auf), *llamar* (anrufen): ***La** ayudo.* – Ich helfe ihr. *Te llamo mañana.* – Ich rufe dich morgen an.
+- Manche Verben haben im Spanischen ein direktes Objekt, wo das Deutsche einen Dativ oder eine Präposition hat: *ayudar* (helfen – „wem?“), *esperar* (warten auf): ***La** ayudo.* – Ich helfe ihr. ***Te** espero.* – Ich warte auf dich. *llamar* (anrufen) hat wie im Deutschen ein direktes Objekt: *Te llamo mañana.* – Ich rufe dich morgen an.
 - In Spanien sagt man für einen Mann oft *le* statt *lo*: ***Le** veo* = ***Lo** veo*. Das ist kein Fehler: Die Norm erlaubt es (*leísmo*). Lerne *lo*, das man überall sagt, aber versteh *le veo*.
 - Zwei Pronomen zusammen (*se lo doy*) sind ein Thema für A2.
 
@@ -85,8 +85,8 @@ Nach *para, con, de, sin, a* stehen nicht *me, te, lo …*, sondern die Subjektf
 ## Übersetzungsfallen
 
 - „Ich sehe ihn“ – ***Lo** veo*: Das Pronomen steht vor dem Verb, nicht *Veo lo* wie in der deutschen Wortstellung, und nicht *Veo él*.
-- „Das Buch? Ich lese es“ – ***Lo** leo*: Das deutsche „es“ hat keine Entsprechung, entscheidend ist *el libro* (maskulin). Umgekehrt: „Der Schlüssel? Ich habe ihn“ – ***La** tengo*, weil *la llave* feminin ist.
-- „Ich warte auf dich“, „Ich suche sie“ – ***Te** espero*, ***La** busco*: *esperar* braucht kein „auf“, sondern ein direktes Objekt.
+- „Das Buch? Ich lese es“ – ***Lo** leo*: Nicht das deutsche „es“ entscheidet, sondern das Genus von *el libro* (maskulin). Umgekehrt: „Der Schlüssel? Ich habe ihn“ – ***La** tengo*, weil *la llave* feminin ist.
+- „Ich warte auf dich“ – ***Te** espero*: *esperar* braucht kein „auf“, sondern ein direktes Objekt.
 - „Ich helfe ihr“ – ***La** ayudo*: Im Deutschen Dativ, im Spanischen ein direktes Objekt.
 - „Mit mir“, „mit dir“ – *conmigo*, *contigo*, nicht *con mí*, *con ti*.
 - „Für mich“ – *para mí*, nicht *para me* und nicht *para yo*.

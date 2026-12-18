@@ -44,7 +44,7 @@ In Spanien erzählt man Ereignisse von heute im *perfecto*: *Hoy **he comido** p
 
 ## Wortstellung: ya he comido, me he levantado
 
-- *haber* und das Partizip werden **nie getrennt** – anders als in der deutschen Satzklammer (*ich habe schon gegessen*). Das Partizip steht direkt nach *haber*, nicht am Satzende. *ya, nunca, todavía no* stehen vor *haber* oder am Satzende:
+- *haber* und das Partizip werden **nie getrennt** – anders als in der deutschen Satzklammer („ich habe schon gegessen“). Das Partizip steht direkt nach *haber*, nicht am Satzende. *ya, nunca, todavía no* stehen vor *haber* oder am Satzende:
   - ***Ya he comido.*** / *He comido **ya**.* Nicht *He ya comido*.
   - ***Nunca he estado** en Argentina.* / *No he estado **nunca** en Argentina.*
 - Das Subjekt steht vor *haber* oder nach dem Partizip, aber nicht dazwischen: *¿**Has estado** tú en Sevilla?* / *¿Tú has estado en Sevilla?*

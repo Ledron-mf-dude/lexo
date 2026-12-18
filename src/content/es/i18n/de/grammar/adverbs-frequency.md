@@ -5,7 +5,7 @@ aliases: [Häufigkeitsadverbien, Frecuencia, Wie oft, Con qué frecuencia]
 tags: [siempre, casi siempre, normalmente, a menudo, a veces, casi nunca, nunca, todos los días, todas las semanas, una vez a la semana, dos veces, cada día, ¿con qué frecuencia?, Häufigkeit, immer, manchmal, nie, oft, jeden Tag, zweimal pro Woche]
 ---
 
-Um zu sagen, wie oft etwas passiert, hat das Spanische eine Reihe von Wörtern von **siempre** (immer) bis **nunca** (nie) und Ausdrücke wie *todos los días* (jeden Tag) und *dos veces a la semana* (zweimal pro Woche). Das Verb steht im *presente*: *Siempre **desayuno** en casa.* – Ich frühstücke immer zu Hause. Diese Wörter stehen am Satzanfang oder nach dem Verb, und anders als im Deutschen rückt das Verb nach ihnen nicht hinter das Subjekt. *nunca* vor dem Verb braucht kein *no*; nach dem Verb schon – eine doppelte Verneinung, die das Deutsche nicht kennt.
+Um zu sagen, wie oft etwas passiert, hat das Spanische eine Reihe von Wörtern von **siempre** (immer) bis **nunca** (nie) und Ausdrücke wie *todos los días* (jeden Tag) und *dos veces a la semana* (zweimal pro Woche). Das Verb steht im *presente*: *Siempre **desayuno** en casa.* – Ich frühstücke immer zu Hause. Diese Wörter stehen am Satzanfang oder nach dem Verb. *nunca* vor dem Verb braucht kein *no*; steht es nach dem Verb, kommt *no* davor – eine doppelte Verneinung, die das Deutsche nicht kennt.
 
 ## Von siempre bis nunca
 
@@ -31,7 +31,7 @@ Um zu sagen, wie oft etwas passiert, hat das Spanische eine Reihe von Wörtern v
 - **todos los lunes**, **los sábados** – jeden Montag, samstags: *Los sábados como con mis abuelos.* (siehe [„Datum, Wochentage und Monate: el 5 de mayo“](/grammar/dates)).
 - **cada** + Singular – jeder, jede: ***cada** día*, ***cada** semana*. *cada* bleibt immer gleich.
 - **una vez / dos veces** + **a la** semana / **al** mes / **al** año: *Voy al gimnasio **dos veces a la semana**.* – Ich gehe zweimal pro Woche ins Fitnessstudio. *Veo a mis tíos **una vez al año**.* Möglich ist auch *dos veces **por** semana* (ohne Artikel).
-- Der Plural von *vez* ist **veces** (*z* → *c* vor *e*): *una vez, dos veces, tres veces*. Ein Wort wie „einmal“ oder „zweimal“ gibt es nicht.
+- Der Plural von *vez* ist **veces** (*z* → *c* vor *e*): *una vez, dos veces, tres veces*. Ein einzelnes Wort wie „zweimal“ gibt es nicht: *dos veces*.
 
 ## Stellung im Satz
 
