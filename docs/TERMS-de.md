@@ -273,3 +273,16 @@ German grammar for advanced learners (docs/TRANSLATOR-BRIEF.md §3, «When `<nat
   text as the word's translation.
 - **Mistakes section:** the notes say what is wrong in German terms (*falscher Fall*, *Verb nicht an Position 2*);
   the sentences stay as in the base.
+
+## Terms added with the A1 layers
+
+| Term | Used for |
+|---|---|
+| Dativpronomen | *le / les* with *gustar* (indirect object pronoun) |
+| *leísmo* | *le veo* for *lo veo*; kept in Spanish, in italics |
+| Stiefelverben | alias for verbs with a vowel change («boot verbs») |
+| Satzmelodie | intonation of a question |
+| halbe Stunde, Viertel nach, Viertel vor | clock time |
+| Tageszeit | part of the day |
+| Verkehrsmittel | means of transport (*en autobús*) |
+| Possessivartikel | also for the Spanish short forms *mi, tu, su* |

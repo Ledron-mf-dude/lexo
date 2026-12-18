@@ -273,3 +273,19 @@ Spanish grammar for advanced learners (docs/TRANSLATOR-BRIEF.md §3, «When `<na
   this text as the word's translation.
 - **Mistakes section:** the notes say what is wrong in Spanish terms (*falta la a personal*, *concordancia*); the
   sentences stay as in the base.
+
+## Terms added with the A1 layers
+
+| Term | Used for |
+|---|---|
+| poseedor | the owner that decides between *sein*, *ihr* and *Ihr* |
+| posición cero | the place of *und, aber, oder, denn, sondern* (Position 0) |
+| pronombre impersonal, sujeto impersonal | *man* |
+| *se* impersonal | the Spanish construction that *man* replaces |
+| vocal larga, vocal breve | long and short vowels |
+| ortografía antigua | spellings from before the reform (*daß*, *muß*) |
+| expresión interrogativa | a question phrase (*Wie spät*, *Um wie viel Uhr*) |
+| palabra W, preguntas con W | W-words and W-questions |
+| sustantivo compuesto | compound noun (the last part gives the gender) |
+
+Place names in Spanish text: «Kyiv» (as in the Spanish course), «Colonia», «Viena»; German examples keep *Kyjiw*.
