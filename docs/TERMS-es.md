@@ -309,3 +309,515 @@ Place names in Spanish text: «Kyiv» (as in the Spanish course), «Colonia», �
 | forma neutra | *esto, eso, aquello* |
 | contracción obligatoria | *al*, *del* |
 | pronombre de complemento indirecto, gentilicio, verbo de estado | as in the table above |
+
+## English course
+
+The English course (`src/content/en/`, 297 articles, 54 texts) explained in Spanish: `src/content/en/i18n/es/`, written
+by batches of `src/content/en/i18n/batches.json` (docs/TRANSLATOR-BRIEF.md). The category names are in
+`src/content/en/i18n/es/names.json`; the titles and reading topics are fixed below. The English layer
+(`src/content/en/i18n/en/`) is complete and may be read to understand what a point of the base means, but the source is
+the Ukrainian base, and the traps section is written anew for a Spanish speaker. The house rules above (register *tú*,
+comillas «…», RAE spelling, ¿ ¡) hold here too.
+
+### The English course in Spanish
+
+- **Reader:** a speaker of Spanish learning English, from A1 to C2. Write the Spanish of a good ELE-style grammar of
+  English for Spaniards: short sentences, everyday words, the terms of the table below. A1–A2 articles avoid terms the
+  reader may not know yet, or explain them in passing («el **sujeto**, quien hace la acción»). Spain Spanish as
+  elsewhere in this document, understood in Latin America (*ordenador*, *coche*, *vosotros* only where natural; no
+  slang).
+- **English examples stay English**, exactly as in the base, in *italics*, with the straight `'` of the base (*It's*,
+  *don't*). A translation follows after a raya, in plain text: *I'm cold.* — Tengo frío. A literal rendering that is
+  not English or not Spanish is marked: *I have 25 years* (calco de «tengo 25 años»). Where the base translates an
+  example into Ukrainian, translate it into Spanish; a table that compares Ukrainian and English gets the columns
+  «Español | Inglés».
+- **Comparisons with Ukrainian become comparisons with Spanish**, or go away. Spanish matters where it leads to a
+  mistake: the dropped subject (*Is raining*), *tener* for age, hunger, cold (*I have 25 years*), the article with
+  general nouns (*The life is hard*), plural adjectives (*reds cars*), double negation (*I don't know nothing*),
+  *desde hace* (*I live here since three years*), the pretérito perfecto of Spain for a finished time (*I have seen him
+  yesterday*), *gente* / *información* / *consejo* (*people is*, *informations*, *an advice*), *hacer* for both *do*
+  and *make*, false friends (*actually* ≠ actualmente, *assist* ≠ asistir, *sensible* ≠ sensible, *embarrassed* ≠
+  embarazada), prepositions (*depend of*, *married with*, *think in*), *explain me*, *I am agree*.
+- **The traps section** is `## Trampas de traducción`: where Spanish leads to a wrong English form inside the topic,
+  4–7 points with an example each (✗ the calque, ✓ the English form, a few words on why). Keep the base's points that
+  also hold for a Spanish speaker (many do: articles, *since / for*, the Present Perfect); drop the ones about Ukrainian
+  only (missing articles, aspect of Ukrainian verbs, Cyrillic look-alikes).
+- **Tense names stay in English**, with the capitals of the base: *el Present Simple*, *el Past Perfect Continuous*
+  (masculine: *el tiempo*). They are not translated as *presente simple* or *pretérito*: a Spanish name would suggest a
+  Spanish tense that does not match (*el pretérito perfecto* ≠ *the Present Perfect*). Where it helps, compare:
+  «el Present Perfect se parece a nuestro pretérito perfecto (*he comido*), pero no se usa con un tiempo terminado».
+  *Continuous*, not *progressive*, in Spanish too: *la forma continua*.
+- **The -ing form:** *la forma -ing* is the general term; *el gerundio* is the -ing form used as a noun (*I like
+  **swimming***), as in Spanish textbooks of English. Say once, where the base introduces it, that the English gerund
+  is not the Spanish gerundio: *nadando* is not a noun, *swimming* in *Swimming is fun* is (— Nadar es divertido).
+  *Estar* + gerundio is the comparison for the continuous forms.
+- **English terms without a good Spanish name stay English** in italics the first time, then plain: *phrasal verb*
+  (masculine, plural *phrasal verbs*), *question tag*, *heads* and *tails*. The others are Spanish (table below):
+  *verbo modal*, *verbo auxiliar*, *estilo indirecto*, *oración de relativo*.
+- **Conditionals** are named in Spanish by their type: *el condicional cero*, *el primer condicional*, *el segundo
+  condicional*, *el tercer condicional*, *el condicional mixto* (not *First Conditional*): these are types of sentence,
+  not tense names.
+- **British English is the base**, as in the base; an American form is noted as «en inglés americano (AmE)…»:
+  *favourite* (AmE *favorite*). *Inglés británico (BrE)*, *inglés americano (AmE)*.
+- **Short topics** («Temas breves»): the traps section says which Spanish word covers both English words, when one
+  does (*llevar* for *bring* / *take*, *prestar* for *lend* / *borrow*, *robar* for *rob* / *steal*).
+- **Explanations of questions (`why`):** the rule, why the answer fits, why the tempting wrong option fails (by its
+  text, never by its place); a short Spanish translation of the sentence where it helps. A Ukrainian cue in `hint` or
+  `q` becomes the Spanish word: a pronoun cue → «(ella)», a conjunction → «(pero)», the word for “article” →
+  «(artículo)»; a cue that is a Ukrainian translation of the sentence to build becomes its Spanish translation:
+  «(¿De dónde eres?)». If a Spanish cue would give the answer away where the Ukrainian one did not (a Spanish
+  cognate of the English word), describe the meaning instead and report it.
+- **Reading glossary (`## Words`):** the Spanish translation, short (the app's “add to dictionary” saves it as the
+  word's translation): *aunt — tía*, *take a picture — hacer una foto*. A verb as an infinitive (*wear — llevar puesto*),
+  a noun without an article unless Spanish needs one to be clear.
+- **Mistakes section:** the sentences stay exactly as in the base; a note in brackets says what is wrong in Spanish:
+  «(agree es un verbo)».
+
+### Terms of the English course
+
+The rows follow «Terms of the English course» of docs/TERMS-en.md. Where the table at the top of this document has
+the term (sujeto, complemento directo, infinitivo, raíz, terminación, verbo irregular, persona, comparativo,
+imperativo, conjunción, contracción…), use it.
+
+| Term | Meaning | English |
+|---|---|---|
+| Present Simple, Present Continuous, Past Simple, Past Continuous, Present Perfect (Continuous), Past Perfect (Continuous), Future Simple, Future Continuous, Future Perfect (Continuous) | nombres de los tiempos en inglés, con mayúscula; masculinos: *el Past Simple* | tense names |
+| tiempo verbal; forma simple / continua / perfecta; aspecto perfecto | *continua*, no *progresiva* | tense; simple / continuous / perfect form, perfect aspect |
+| forma base (infinitivo sin *to*), infinitivo con *to* | *go*; *to go* | base form (bare infinitive), to-infinitive |
+| forma -ing, gerundio | *swimming*; gerundio = forma -ing como sustantivo: *I like swimming*; no es el gerundio español | -ing form, gerund |
+| participio (pasado) | *done*, *gone*, *worked*; «tercera forma» solo en la tabla de verbos irregulares | past participle |
+| verbo modal | *can, must, should, might* | modal verb |
+| verbo auxiliar | *do, be, have* en preguntas, negaciones y tiempos | auxiliary verb |
+| verbo principal | el que lleva el significado | main verb |
+| forma contraída (contracción) | *I'm*, *isn't*, *don't* | short form (contraction) |
+| respuesta corta | *Yes, I do.* / *No, she isn't.* | short answer |
+| *question tag* (coletilla interrogativa) | *…, isn't it?* | question tag |
+| pregunta de sujeto | *Who called you?* (sin *do*) | subject question |
+| pregunta indirecta | *Can you tell me where the station is?* | indirect question |
+| pregunta negativa | *Don't you like it?* | negative question |
+| sujeto formal *it* / *there* | el sujeto vacío: *It is cold*, *There is a park* (el español no lo necesita: «Hace frío», «Hay un parque») | dummy subject |
+| complemento formal *it* | *I find **it** hard to…* | dummy object *it* |
+| sustantivo contable, incontable; singular, plural | *a book* / *water* | countable, uncountable noun |
+| determinante, cuantificador | *the, my, this*; *some, much, few, all* | determiner, quantifier |
+| adjetivo posesivo, pronombre posesivo, genitivo sajón (*'s*) | *my* / *mine* / *Anna's* | possessive adjective, pronoun, possessive *'s* |
+| pronombre personal: pronombre sujeto, pronombre objeto | *I* / *me* | subject pronoun, object pronoun |
+| pronombre reflexivo | *myself*, *themselves* | reflexive pronoun |
+| demostrativo | *this, that, these, those* | demonstrative |
+| pronombre indefinido | *something, anybody, nobody* | indefinite pronoun |
+| pronombre genérico | *you, one, they* para la gente en general (como el *se* impersonal) | generic pronoun |
+| adverbio de frecuencia, de modo, de grado | *always*; *slowly*; *very, quite* | adverb of frequency, manner, degree |
+| comparativo, superlativo; modificador | *bigger, the biggest*; *much bigger* | comparative, superlative; modifier |
+| adjetivo graduable / no graduable | *tired* / *exhausted* | gradable / non-gradable adjective |
+| adjetivo en -ed / en -ing | *bored* / *boring* | -ed / -ing adjective |
+| sustantivo compuesto, adjetivo compuesto | *bus stop*; *well-known* | compound noun, adjective |
+| sustantivo colectivo | *team, family, police* | collective noun |
+| preposición de lugar, de tiempo, de movimiento | *at, on*; *in, by*; *into, across* | preposition of place, time, movement |
+| *phrasal verb*, partícula; *phrasal verb* de tres partes | *give up* (*up* es la partícula); *put up with*; masculino: *el phrasal verb* | phrasal verb, particle |
+| colocación, expresión fija | *heavy rain*, *make a decision*; *at last* | collocation, fixed expression |
+| verbo de apoyo | *have, take, give* + sustantivo: *take a look* | delexical verb |
+| verbo de estado, verbo dinámico | *know, like* / *run, eat* | stative verb, dynamic verb |
+| verbo transitivo, intransitivo | *raise sth* / *rise* | transitive, intransitive verb |
+| patrón verbal | *want to do*, *enjoy doing*, *make sb do* | verb pattern |
+| voz activa, voz pasiva; la pasiva | *They built it.* / *It was built.* | active, passive (voice) |
+| oración principal, oración subordinada | | main clause, subordinate clause |
+| oración de relativo especificativa, explicativa; pronombre relativo | *the man **who** called*; *, which…* | defining, non-defining relative clause; relative pronoun |
+| oración temporal, oración condicional (con *if*), oración principal (la consecuencia) | *when I arrive*; *if it rains*; *I'll stay at home* | time clause, conditional clause, result clause |
+| condicional cero, primer, segundo, tercer condicional, condicional mixto | tipos de oración condicional | zero, first, second, third, mixed conditional |
+| estilo indirecto, estilo directo; verbo introductorio | *She said (that)…*; *admit, refuse, suggest* | reported speech, direct speech; reporting verb |
+| cambio de tiempos (*backshift*) | *is* → *was* en estilo indirecto | backshift |
+| imperativo | *Open the door.* | imperative |
+| subjuntivo | *I suggest that he **go**.*; mucho más raro que el subjuntivo español | subjunctive |
+| pasado irreal | *I wish I **knew**.*, *It's time we **left**.* (en español, subjuntivo: «ojalá supiera») | unreal past |
+| conjunción, conjunciones correlativas | *and, because*; *both … and* | conjunction, paired (correlative) conjunctions |
+| conector, marcador del discurso, conector de secuencia | *however*; *anyway, well*; *first, then* | linking word, discourse marker, sequencing word |
+| oración simple, compuesta, compleja | compuesta: coordinadas (*and, but*); compleja: con subordinada | simple, compound, complex sentence |
+| orden de las palabras; inversión; anteposición; peso final | *Never **have I** seen…*; *This I know.*; lo largo, al final | word order; inversion; fronting; end-weight |
+| oración escindida | *It was Tom who…*, *What I need is…* (como «Fue Tom quien…») | cleft sentence |
+| énfasis, *do* enfático | *I **do** like it.* | emphasis, emphatic *do* |
+| elipsis, sustitución | omitir palabras; *so*, *one*, *do so* | ellipsis, substitution |
+| oración de participio, construcción no personal, construcción absoluta | *Feeling tired, I…*; *the meeting over* | participle clause, non-finite clause, absolute clause |
+| oración sustantiva | *What he said surprised me.* | noun clause |
+| nominalización | *the decision* en lugar de *decide* | nominalisation |
+| atenuación, lenguaje impreciso, distanciamiento | *sort of*, *it seems*, *is said to* | hedging, vague language, distancing |
+| registro formal, informal, neutro | | register |
+| prefijo, sufijo, formación de palabras, conversión, acortamiento | *un-*, *-ness*; *a run*; *phone* | prefix, suffix, word formation, conversion, clipping |
+| gramática de la lengua hablada: *heads*, *tails* | *That house, it's…*; *…, he is, my brother* | spoken grammar |
+| inglés británico (BrE), inglés americano (AmE) | la base es británica | British, American English |
+| regla ortográfica; vocal, consonante (sonido y letra) | duplicación: *stop → stopped* | spelling rule; vowel, consonant |
+| concordancia (sujeto-verbo), concordar | *he **works*** | agreement, agree |
+| marcador de tiempo | *yesterday, already, at the moment*: palabras que indican un tiempo verbal | time marker |
+| verbo copulativo | *be, look, feel, seem, taste* + adjetivo | linking verb |
+| doble posesivo | *a friend of mine*, *a friend of Tom's* | double possessive |
+| falso amigo | *actually* ≠ actualmente, *sensible* ≠ sensible | false friend |
+| calco | *I have 25 years* por «tengo 25 años» | calque |
+
+### Titles
+
+The final titles of the English course's articles in Spanish. Translators use them verbatim as the article's `title`
+and as the text of every link to it: `[«Say o tell»](/grammar/say-tell)`. English words that are the topic stay English
+(and keep the base's straight `'`); the conjunction before them follows Spanish spelling (*u* before an *o-*, *e*
+before an *i-* sound: *Above u over*, *contables e incontables*). Levels and order as in docs/TERMS-en.md (route
+order, then the short topics alphabetically); — marks a short topic («Temas breves»).
+
+| Slug | Levels | Title |
+|---|---|---|
+| parts-of-speech | A1 | Las partes de la oración y la estructura de la frase |
+| to-be | A1, A2 | El verbo to be: formas, posesivos y preguntas |
+| pronouns | A1, A2 | Pronombres: personales y posesivos, me o I |
+| possessive-adjectives-pronouns | A1, A2 | My o mine: los posesivos y whose |
+| demonstratives | A1 | This, that, these, those (demostrativos) |
+| plural-nouns | A1 | El plural de los sustantivos: a/an, -s, -es y formas irregulares |
+| articles | A1, A2, B1 | Artículos: a / an / the / sin artículo |
+| there-is-are | A1 | There is / there are |
+| have-got | A1 | Have got (posesión) |
+| numbers-dates-time | A1, A2 | Los números, las fechas y la hora |
+| it-preparatory-subject | A1, A2 | It como sujeto formal: It's cold, It's 5 o'clock, It takes |
+| prepositions-place | A1 | Preposiciones de lugar: at, in, on, next to, under, between |
+| prepositions-time | A1 | Preposiciones de tiempo: at, in, on, by, until, before, after |
+| present-simple | A1 | Present Simple: forma y uso |
+| spelling-rules | A1, A2 | La ortografía de las terminaciones: -s, -ing, -ed, -er, -ly |
+| adverbs-of-frequency | A1 | Adverbios de frecuencia: always, usually, never |
+| negation | A1, A2 | La negación: not, no, never, nobody |
+| short-answers | A1 | Respuestas cortas: Yes, I do / No, she isn't |
+| questions | A1, A2 | Las preguntas en inglés: orden de las palabras y palabras interrogativas |
+| question-words | A1, A2 | Palabras interrogativas: what, which, who, whose, how |
+| word-order | A1 | El orden de las palabras en la oración |
+| imperative | A1 | El imperativo: órdenes, peticiones e instrucciones |
+| present-continuous | A1, A2 | Present Continuous: forma y uso |
+| present-simple-vs-continuous | A1, A2, B1 | Present Simple y Present Continuous |
+| like-love-hate-ing | A1, A2 | Like, love, hate + -ing |
+| can-could-be-able-to | A1, B1 | Can, could, be able to (capacidad, posibilidad, permiso) |
+| modal-verbs-basics | A1, A2 | Los verbos modales: reglas generales |
+| would-like | A1 | Would you like…? I'd like… (ofrecimientos y peticiones corteses) |
+| countable-uncountable | A1, A2 | Sustantivos contables e incontables |
+| some-any-no | A1, A2 | Some, any, no: cuándo usar cada uno |
+| much-many-a-lot-of | A1, A2 | Much, many, a lot of: mucho y poco |
+| quantifiers | A1, A2, B1, B1+ | Cuantificadores: much, many, few, little, some, any, all, both, either, neither |
+| possessive-forms | A1, B2 | Las formas posesivas: 's, s', of, whose |
+| adjectives-adverbs | A1 | Adjetivos y adverbios: slow o slowly |
+| adverbs-of-manner | A1, A2 | Adverbios de modo: slowly, well, fast |
+| comparatives-superlatives | A1, A2, B1 | Comparativos y superlativos de adjetivos y adverbios |
+| irregular-verbs | A1, A2 | Past Simple: formas, was/were y verbos irregulares |
+| past-tenses | A1, A2, B1, B1+ | Los tiempos del pasado: Past Simple, Continuous, Perfect |
+| time-markers | A1, A2, B1 | Marcadores de tiempo: palabras que indican un tiempo verbal |
+| conjunctions | A1 | Conjunciones: and, but, or, so, because |
+| be-going-to | A1, A2 | Be going to: planes y predicciones |
+| future-simple-shall-will | A1, A2 | Future Simple: will y shall |
+| future-forms | A1, A2, B1 | El futuro: Present Continuous, be going to, Present Simple, Future Simple |
+| there-vs-it | A1, B2 | There o it: sujetos formales |
+| past-continuous | A2, B1 | Past Continuous: forma y uso |
+| used-to | A2, B1, B1+ | Used to, would, be used to, get used to |
+| present-perfect | A2, B1, B1+ | Present Perfect: simple, continuo y la diferencia con el Past Simple |
+| present-perfect-vs-past-simple | A2, B1 | Present Perfect o Past Simple |
+| tenses-overview | A2, B1, B1+ | Todos los tiempos verbales del inglés: visión general |
+| stative-verbs | A2, B1 | Verbos de estado y verbos dinámicos |
+| subject-questions | A2 | Preguntas de sujeto y preguntas con preposición |
+| question-tags | A2, B1 | Question tags, so am I, neither do I |
+| so-neither-do-i | A2, B1 | So do I, Neither do I (mostrar acuerdo) |
+| what-like-how | A2 | What is it like, look like, How is…: pedir una descripción |
+| word-order-questions-negatives | A2 | El orden de las palabras en preguntas y negaciones |
+| making-suggestions | A2 | Sugerencias: Let's, Shall we, Why don't we, How about |
+| must-have-to | A2, B1 | Must y have to (obligación) |
+| should-ought-had-better | A2, B1 | Should, ought to, had better (consejos) |
+| requests-offers-permission | A2, B1 | Peticiones, ofrecimientos, permiso (Can I…? Could you…? Shall I…?) |
+| may-might | A2 | May y might: la diferencia |
+| modals-obligation | A2, B1, B1+, B2 | Los verbos modales: obligación, prohibición, consejo |
+| zero-first-conditional | A2, B1 | Condicional cero y primer condicional: condiciones reales |
+| future-time-clauses | A2, B1, B1+ | Oraciones temporales sobre el futuro: when, as soon as, before, until |
+| conditionals | A2, B1, B1+, B2 | Oraciones condicionales: condicional cero, primero, segundo, tercero y mixto |
+| time-clauses | A2, B1 | Oraciones temporales: when, while, as soon as, until |
+| sequencing-words | A2 | Conectores de secuencia: first, then, after that, finally |
+| because-so-although | A2, B1 | Because, so, but, although: causa, consecuencia, contraste |
+| contrast-purpose-reason-result | A2, B1, B2 | Contraste, finalidad, causa, consecuencia (although, so that, because of, therefore) |
+| relative-pronouns-basics | A2 | Who, which, that, where: las primeras oraciones de relativo |
+| relative-clauses | A2, B1, B2 | Oraciones de relativo: who, which, that, where, whose |
+| infinitive-of-purpose | A2, B1 | El infinitivo de finalidad: to, in order to, so as to |
+| gerund-after-verbs | A2, B1, B1+ | El gerundio (forma -ing) |
+| verbs-two-objects | A2 | Verbos con dos complementos: give, send, show, buy |
+| passive-voice | A2, B1, B1+ | La voz pasiva |
+| reported-speech | A2, B1 | El estilo indirecto |
+| articles-fixed-expressions | A2, B1 | Sin artículo: go to school, by car, at home |
+| one-ones | A2 | One / ones en lugar de un sustantivo |
+| indefinite-pronouns | A2 | Something, anything, nobody, everyone… |
+| both-either-neither | A2, B1 | Both, either, neither |
+| most-most-of | A2 | Most, most of, the most, mostly |
+| as-as | A2, B1 | As … as (comparación de igualdad) |
+| adverbs-of-degree | A2 | Adverbios de grado: very, too, quite, a bit, really |
+| too-enough | A2, B1 | Too y enough |
+| no-longer-anymore | A2 | No longer, any longer, anymore |
+| prepositions-movement | A2 | Preposiciones de movimiento: to, into, through, across, along, past |
+| at-in-on-place-details | A2, B1 | At, in, on: casos difíciles de lugar |
+| prepositions-by-with | A2, B1 | By, with, in, on: modo, medio, transporte |
+| on-time-in-time | A2 | On time o in time, at the end o in the end |
+| double-negatives | A2, B1+ | La doble negación: I don't know anything |
+| exclamations | A2, B1 | Exclamaciones: What a…! How…! So, such |
+| do-make | A2, B1+ | Do o make: combinaciones de palabras |
+| verb-go | A2 | El verbo go: estructuras y expresiones fijas |
+| verb-get | A2, B1+, B2 | El verbo get: significados y expresiones |
+| phrasal-verbs | A2, B1 | Phrasal verbs: qué son y cómo se usan |
+| confusing-words | A2, B1, B1+ | Palabras que se confunden: say y tell, lend y borrow… |
+| present-perfect-continuous | B1, B1+ | Present Perfect Continuous: forma y uso |
+| past-perfect | B1, B1+ | Past Perfect Simple y Past Perfect Continuous |
+| second-conditional | B1 | Segundo condicional: situaciones imaginarias |
+| modals-speculation | B1, B1+, B2 | Verbos modales de deducción: might, may, should, must, can't |
+| could-be-comparative | B1, B1+ | Could be + adjetivo comparativo |
+| would-rather | B1, B1+ | Would rather (preferencia) |
+| gerund-or-infinitive | B1, B1+ | Gerundio o infinitivo: patrones verbales |
+| verb-object-infinitive | B1, B1+ | Verbo + complemento + infinitivo con to: want sb to do |
+| reported-questions-commands | B1 | Preguntas y órdenes en estilo indirecto: asked if, told me to |
+| all-whole-every | B1 | All, whole, every, each |
+| another-other | B1 | Another, other, others, the other, the others |
+| reflexive-pronouns | B1, B2 | Pronombres reflexivos: myself, yourself, each other |
+| articles-geographical-names | B1, B1+ | Artículos con nombres geográficos y nombres de persona |
+| so-such | B1, B1+ | So, such, such a, so much, so many |
+| ed-ing-adjectives | B1, B1+ | Adjetivos en -ed y en -ing: bored o boring |
+| comparative-modifiers | B1, B2 | Modificadores del comparativo: a bit, a lot, much |
+| superlatives-advanced | B1, B1+ | El superlativo en detalle: by far the best, one of the most |
+| adverbs-two-forms | B1, B1+ | Adverbios con dos formas: hard y hardly, late y lately |
+| compound-adjectives | B1, B2 | Adjetivos compuestos: a two-day trip, well-known |
+| during-for-while-since | B1 | For, since, from, during, while: la diferencia |
+| adjective-preposition | B1 | Adjetivo + preposición (afraid of, good at, interested in) |
+| verb-preposition | B1 | Verbo + preposición (depend on, listen to, wait for) |
+| prepositions-end-of-sentence | B1, B1+ | Preposiciones al final de la oración: Who are you talking to? |
+| delexical-verbs | B1 | Have, take, give + sustantivo: have a shower, take a look |
+| phrasal-verbs-common | B1 | Phrasal verbs frecuentes (B1) |
+| prefixes | B1, B2 | Prefijos: un-, dis-, re-, over- y otros |
+| suffixes | B1, B2 | Sufijos: -tion, -ness, -ful, -less, -ly y otros |
+| punctuation | B1, B2 | La puntuación: coma, apóstrofo, dos puntos, mayúsculas |
+| narrative-tenses | B1+, B2 | Tiempos narrativos: el pasado en un relato |
+| past-perfect-continuous | B1+, B2 | Past Perfect Continuous: forma y uso |
+| future-continuous-perfect | B1+ | Future Continuous, Future Perfect y Future Perfect Continuous |
+| third-conditional | B1+, B2 | Tercer condicional: el pasado irreal |
+| unless-in-case-as-long-as | B1+, B2 | Unless, in case, as long as, provided |
+| wish-if-only | B1+, B2 | Wish, if only, it's time (deseos y lamentos) |
+| past-modals | B1+, B2 | Verbos modales en pasado: should have, could have, must have |
+| probability-should-will | B1+, B2 | La probabilidad con should y will |
+| likely-unlikely-bound | B1+ | Likely, unlikely, bound, definitely, probably |
+| indirect-questions | B1+ | Preguntas indirectas (preguntas corteses) |
+| negative-questions | B1+ | Preguntas negativas: Don't you…? Isn't it…? |
+| reporting-verbs | B1+ | Verbos introductorios: admit doing, refuse to do, suggest… |
+| passive-reporting-have-something-done | B1+, B2 | La pasiva: it is said that…, have something done |
+| make-let-help | B1+, B2 | Make, let, help, have, get: hacer que y dejar |
+| infinitive-forms | B1+, B2 | Las formas del infinitivo (simple, continua, perfecta) |
+| verbs-of-the-senses | B1+, B2 | Verbos de los sentidos: look, sound, feel, smell, taste |
+| prefer-would-prefer | B1+ | Prefer, would prefer, would rather, would sooner |
+| auxiliary-verbs | B1+, B2 | Verbos auxiliares: do, be, have |
+| emphasis-do-does-did | B1+, B2 | Do / does / did enfático: I do like it |
+| seem | B1+, B2 | Seem: cómo parecen las cosas |
+| adjective-order | B1+ | El orden de los adjetivos |
+| adjectives-without-noun | B1+ | Adjetivos sin sustantivo: the rich, the young |
+| adjective-infinitive | B1+ | Adjetivo + infinitivo con to: easy to use, glad to see you |
+| already-still-yet | B1+ | Already, still, yet: la diferencia |
+| adverb-position | B1+ | La posición de los adverbios |
+| pretty-rather-quite-fairly | B1+ | Pretty, rather, quite, fairly: grados de intensidad |
+| the-more-the-more | B1+ | The … the … (the more, the better) |
+| collective-nouns | B1+, B2 | Sustantivos colectivos: team, family, police — is o are |
+| correlative-conjunctions | B1+, B2 | Conjunciones correlativas: both … and, either … or, neither … nor |
+| sentence-types | B1+, B2 | Tipos de oración: simple, compuesta, compleja |
+| wh-ever-words | B1+ | Whatever, whenever, wherever, whoever, however |
+| prepositional-phrases | B1+, B2 | Expresiones fijas con preposición: at last, by mistake, on purpose |
+| phrasal-verbs-three-part | B1+, B2 | Phrasal verbs de tres partes: look forward to, put up with |
+| collocations | B1+, B2 | Colocaciones: heavy rain, make a decision |
+| word-formation | B1+, B2 | Formación de palabras: prefijos y sufijos |
+| perfect-aspect | B2, C1 | Las formas perfectas: la idea común (aspecto perfecto) |
+| future-in-the-past | B2 | El futuro en el pasado |
+| other-ways-future | B2 | Otras formas de hablar del futuro: be about to, be due to, be to |
+| mixed-conditionals | B2 | Condicionales mixtos |
+| conditionals-advanced | B2 | Condicionales: unless, provided, otherwise, inversión |
+| unreal-past | B2 | El pasado irreal: as if, suppose, it's time, I'd rather you |
+| as-if-as-though | B2 | As if, as though, like |
+| be-supposed-to | B2 | Be supposed to, be meant to, be expected to |
+| gerund-infinitive-complex | B2 | Gerundio e infinitivo: formas complejas y el complemento |
+| transitive-intransitive | B2, C1 | Verbos transitivos e intransitivos |
+| participle-clauses | B2, C1 | Oraciones de participio |
+| reply-questions | B2 | Preguntas de reacción y preguntas eco: Have you? You did what? |
+| subject-verb-agreement | B2, C1 | Concordancia entre sujeto y verbo |
+| generic-pronouns | B2 | Pronombres genéricos: you, one, they, people |
+| compound-nouns | B2 | Sustantivos compuestos |
+| gradable-adjectives | B2 | Adjetivos graduables y no graduables: very tired, absolutely exhausted |
+| cleft-sentences | B2 | Oraciones escindidas: It was Tom who…, What I need is… |
+| inversion | B2, C1 | La inversión: never have I… |
+| distancing | B2 | El distanciamiento: apparently, it seems, is said to |
+| british-american-grammar | B2 | Gramática británica y americana |
+| discourse-markers | B2 | Marcadores del discurso |
+| ellipsis-substitution | B2 | Elipsis y sustitución |
+| noun-preposition | B2 | Sustantivo + preposición (reason for, increase in, key to) |
+| phrasal-verbs-advanced | B2 | Phrasal verbs con varios significados (B2) |
+| present-tenses-advanced | C1 | Present Simple y Continuous: usos avanzados |
+| past-tenses-advanced | C1 | Los tiempos del pasado: usos avanzados (narración, cortesía, lo irreal) |
+| future-advanced | C1 | El futuro: matices avanzados |
+| modals-can-may-advanced | C1 | Can, be able to, may, might: significados avanzados |
+| modals-will-would-should | C1 | Will, would, should: significados avanzados |
+| need-dare | C1 | Need y dare: verbos modales u ordinarios |
+| passive-advanced | C1 | La pasiva: casos difíciles |
+| reported-speech-advanced | C1 | El estilo indirecto: nivel avanzado |
+| questions-advanced | C1 | Preguntas: negativas, de confirmación y retóricas |
+| relative-clauses-advanced | C1 | Oraciones de relativo: nivel avanzado |
+| noun-clauses | C1 | Oraciones sustantivas: that, what, whether |
+| articles-advanced | C1 | Artículos: nivel avanzado |
+| quantifiers-advanced | C1 | Cuantificadores: nivel avanzado |
+| comparison-advanced | C1 | La comparación: estructuras avanzadas |
+| emphasis | C1 | El énfasis: do, the very, at all, on earth |
+| subjunctive | C1 | El subjuntivo: suggest that he go, it's essential that |
+| word-order-advanced | C1 | El orden de las palabras: anteposición, peso final, concesión |
+| fronting | C1, C2 | La anteposición: llevar palabras al principio de la oración |
+| comment-clauses | C1 | Incisos de comentario: to be honest, as far as I know, apparently |
+| hedging-vague-language | C1 | Atenuación y lenguaje impreciso: sort of, or so, tend to |
+| linking-advanced | C1 | Conectores (C1): given that, in that, albeit |
+| nominalisation | C1 | La nominalización: un sustantivo en lugar de un verbo |
+| word-formation-advanced | C1 | Formación de palabras (C1): conversión, acortamiento, -wise, -proof |
+| complex-prepositions | C1 | Locuciones preposicionales: in view of, by means of, with regard to |
+| prepositions-advanced | C1 | Preposiciones: al final de la oración y estructuras difíciles |
+| phrasal-verbs-particles | C1 | Phrasal verbs: qué significan las partículas |
+| spoken-grammar | C1, C2 | Gramática de la lengua hablada: elipsis, heads y tails |
+| modality-c2 | C2 | La modalidad: matices finos |
+| conditionals-c2 | C2 | Condicionales: matices (were to, but for, if anything) |
+| non-finite-c2 | C2 | Formas no personales: his leaving, for him to go, only to find |
+| absolute-clauses | C2 | Construcciones absolutas: the meeting over, weather permitting |
+| inversion-c2 | C2 | La inversión: tipos estilísticos |
+| cleft-advanced | C2 | Oraciones escindidas en detalle: all I did, the thing is, it's not that |
+| dummy-it | C2 | It como complemento formal: I find it hard to… |
+| formulaic-subjunctive | C2 | Expresiones fijas con subjuntivo: be that as it may, come what may |
+| determiners-c2 | C2 | Expresiones de cantidad poco comunes: many a, the odd, what little |
+| noun-phrases-complex | C2 | Sintagmas nominales complejos: modificadores antes y después del sustantivo |
+| focus-adverbs | C2 | Adverbios de foco: only, even, alone, merely |
+| comparison-idioms | C2 | Expresiones comparativas: all the better, none the wiser, let alone |
+| reference-cohesion | C2 | La referencia en el texto: the former, the latter, that of, do so |
+| formal-connectors | C2 | Conectores formales: notwithstanding, thereby, whereupon |
+| register-grammar | C2 | Gramática y registro: formal e informal |
+| block-language | C2 | Gramática reducida: titulares, notas, avisos |
+| above-over | — | Above u over |
+| accept-except | — | Accept, except o expect |
+| actually-currently | — | Actually o currently |
+| advice-advise | — | Advice o advise |
+| affect-effect | — | Affect o effect |
+| ago-before | — | Ago o before |
+| almost-most | — | Almost o most |
+| alone-lonely | — | Alone o lonely |
+| also-too-as-well | — | Also, too, as well o either |
+| although-however | — | Although o however |
+| amount-number-quantity | — | Amount of, number of, quantity of |
+| arrive-get-reach | — | Arrive, get o reach |
+| at-first-firstly | — | At first, first o firstly |
+| been-gone | — | Have been o have gone |
+| beside-besides | — | Beside o besides |
+| between-among | — | Between o among |
+| big-large-great | — | Big, large o great |
+| borrow-lend | — | Borrow o lend |
+| bring-take | — | Bring o take |
+| clean-wash | — | Clean o wash |
+| come-go | — | Come o go |
+| control-check | — | Control o check |
+| double-subjects | — | El sujeto doble: My brother he… |
+| each-every | — | Each o every |
+| economic-economical | — | Economic o economical |
+| especially-specially | — | Especially o specially |
+| even-though-even-if | — | Even though, even if o even so |
+| everyday-every-day | — | Everyday o every day |
+| farther-further | — | Farther o further |
+| fit-suit-match | — | Fit, suit, match o go with |
+| fun-funny | — | Fun o funny |
+| good-well | — | Good o well |
+| hear-listen | — | Hear o listen |
+| house-home | — | House o home |
+| if-whether | — | If o whether |
+| ill-sick | — | Ill o sick |
+| in-the-end-at-the-end | — | In the end o at the end |
+| instead-instead-of | — | Instead o instead of |
+| its-it-s | — | Its o it's, whose o who's |
+| job-work | — | Job o work |
+| last-the-last | — | Last o the last, next o the next |
+| lay-lie | — | Lay o lie |
+| learn-study-teach | — | Learn, study o teach |
+| less-fewer | — | Less o fewer |
+| like-as | — | Like o as |
+| little-a-little | — | Little o a little, few o a few |
+| look-watch-see | — | Look, watch o see |
+| lose-loose-miss | — | Lose, loose o miss |
+| made-of-from | — | Made of, made from o made with |
+| maybe-may-be | — | Maybe o may be |
+| never-ever | — | Never o ever |
+| on-the-other-hand-on-the-contrary | — | On the other hand u on the contrary |
+| opportunity-possibility | — | Opportunity, possibility o chance |
+| person-people | — | Person, people o persons |
+| price-cost | — | Price, cost o value |
+| raise-rise | — | Raise o rise |
+| remember-forget-to-ing | — | Remember y forget: to do o doing |
+| remind-remember | — | Remind, remember o recall |
+| rob-steal | — | Rob o steal |
+| say-tell | — | Say o tell |
+| sensible-sensitive | — | Sensible o sensitive |
+| speak-talk | — | Speak o talk |
+| such-as-like | — | Such as, like o for example |
+| then-than | — | Then o than |
+| travel-trip-journey | — | Travel, trip, journey o voyage |
+| try-to-doing | — | Try to do o try doing |
+| until-by | — | Until o by |
+| wait-expect-look-forward | — | Wait, expect o look forward to |
+| whereas-while | — | Whereas o while |
+| who-whom | — | Who o whom |
+| win-beat-earn | — | Win, beat, earn o gain |
+| wish-hope-expect | — | Wish, hope o expect |
+
+### Reading topics
+
+The `topic` of each reading overlay of the English course. Base topics shared with the German and Spanish courses
+keep the names above (*Familia*, *Viajes*, *Compras*, *Comida*, *Vivienda*, *Presentaciones*, *Vida diaria*, *En la
+ciudad*); the same base topic always gets the same name.
+
+| Slug | Level | Topic |
+|---|---|---|
+| a-busy-morning | A1 | Vida diaria |
+| a-family-photo | A1 | Familia |
+| a-letter-to-a-new-friend | A1 | Presentaciones |
+| at-the-market | A1 | Compras |
+| in-the-cafe | A1 | Comida |
+| my-best-friend | A1 | Personas |
+| my-room | A1 | Vivienda |
+| the-new-neighbour | A1 | Personas |
+| the-weather-today | A1 | Tiempo atmosférico |
+| a-rainy-holiday | A2 | Viajes |
+| a-weekend-in-lviv | A2 | Viajes |
+| at-the-doctors | A2 | Salud |
+| choosing-a-new-phone | A2 | Compras |
+| cooking-with-grandma | A2 | Comida |
+| learning-to-drive | A2 | Aprendizaje |
+| my-first-day-at-work | A2 | Trabajo |
+| the-birthday-surprise | A2 | Celebraciones |
+| the-lost-phone | A2 | Aventuras |
+| a-festival-in-the-mountains | B1 | Cultura |
+| bikes-in-the-city | B1 | En la ciudad |
+| how-i-stopped-translating | B1 | Aprendizaje |
+| living-with-flatmates | B1 | Vivienda |
+| online-shopping-mistakes | B1 | Compras |
+| the-job-interview | B1 | Carrera profesional |
+| the-night-bus | B1 | Aventuras |
+| why-i-started-running | B1 | Deporte |
+| working-from-home | B1 | Trabajo |
+| a-weekend-without-screens | B2 | Tecnología |
+| checking-the-news | B2 | Medios de comunicación |
+| learning-from-failure | B2 | Carrera profesional |
+| the-four-day-week | B2 | Trabajo |
+| the-noise-next-door | B2 | En la ciudad |
+| the-side-project | B2 | Tecnología |
+| the-volunteers | B2 | Sociedad |
+| why-we-need-sleep | B2 | Salud |
+| why-we-procrastinate | B2 | Psicología |
+| gardens-on-the-roof | C1 | Medio ambiente |
+| small-languages | C1 | Idiomas |
+| the-attention-economy | C1 | Tecnología |
+| the-bilingual-brain | C1 | Ciencia |
+| the-ethics-of-self-driving-cars | C1 | Tecnología |
+| the-psychology-of-queues | C1 | Psicología |
+| the-return-of-vinyl | C1 | Cultura |
+| trust-in-remote-teams | C1 | Empresa |
+| working-with-ai | C1 | Tecnología |
+| a-translators-notes | C2 | Idiomas |
+| in-defence-of-boredom | C2 | Ideas |
+| in-praise-of-amateurs | C2 | Sociedad |
+| maps-and-territories | C2 | Ideas |
+| the-art-of-the-apology | C2 | Cultura |
+| the-city-remembers | C2 | En la ciudad |
+| the-footnote | C2 | Idiomas |
+| the-slow-city | C2 | Sociedad |
+| the-uses-of-silence | C2 | Comunicación |
