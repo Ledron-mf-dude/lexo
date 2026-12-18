@@ -154,7 +154,9 @@ summary: One line for the list of texts.
 
 `{ "categories": { "<base category>": "<name in your language>" } }` with every category of the course, so the topic
 list is in one language even before all articles are translated. Create it with your first batch; later batches add
-to it only if the base gains a category.
+to it only if the base gains a category. For the English course it is written before the batches start, together
+with the titles and reading topics of the «English course» section of `docs/TERMS-<native>.md`: use them, do not
+edit them, and report a name that does not fit.
 
 ## 3. How to write
 
