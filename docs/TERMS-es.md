@@ -289,3 +289,23 @@ Spanish grammar for advanced learners (docs/TRANSLATOR-BRIEF.md §3, «When `<na
 | sustantivo compuesto | compound noun (the last part gives the gender) |
 
 Place names in Spanish text: «Kyiv» (as in the Spanish course), «Colonia», «Viena»; German examples keep *Kyjiw*.
+
+## Terms added with the Spanish layer of the Spanish course
+
+| Term | Used for |
+|---|---|
+| sílaba tónica / átona, penúltima / antepenúltima sílaba | stress |
+| signo de apertura | ¿ ¡ |
+| dígrafo | ch, ll, rr |
+| diéresis | ü |
+| r vibrante simple / múltiple | r and rr |
+| verbos bota | alias for the stem-changing verbs |
+| pregunta total | alias of pregunta de sí o no |
+| tratamiento de cortesía | the usted forms |
+| cifra, unidad, decena, centena | numbers; ordinals are written 1.º / 1.ª |
+| estación del año | season |
+| destinatario, finalidad, causa | *para* and *por* |
+| marcador de tiempo | time words such as *mañana* |
+| forma neutra | *esto, eso, aquello* |
+| contracción obligatoria | *al*, *del* |
+| pronombre de complemento indirecto, gentilicio, verbo de estado | as in the table above |

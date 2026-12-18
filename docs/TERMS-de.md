@@ -286,3 +286,24 @@ German grammar for advanced learners (docs/TRANSLATOR-BRIEF.md §3, «When `<nat
 | Tageszeit | part of the day |
 | Verkehrsmittel | means of transport (*en autobús*) |
 | Possessivartikel | also for the Spanish short forms *mi, tu, su* |
+
+## Terms added with the German layer of the German course
+
+| Term | Used for |
+|---|---|
+| Wer-Fall, Wen-Fall, Wem-Fall | plain names, given once next to Nominativ, Akkusativ, Dativ |
+| Position 0 | conjunctions that do not count as a position (*und, aber, oder, denn, sondern*) |
+| Mittelfeld | the inside of the Satzklammer |
+| Berichtigung | the use of *nicht …, sondern* |
+| Zustandsänderung | change of state (Perfekt with *sein*) |
+| Ach-Laut, Ich-Laut, Doppelvokal | pronunciation |
+| Vorsilbe (betont / unbetont) | prefix of a separable or inseparable verb |
+| natürliches Geschlecht | next to Genus (plural Genera) |
+| Nullartikel | no article |
+| Ordnungszahl | alias of Ordinalzahl |
+| Indefinitpronomen | alias for *man* |
+| Rechtschreibreform, alte Schreibung | *daß*, *muß* |
+| Standarddeutsch, Umgangssprache, umgangssprachlich | register notes |
+| duzen | saying *du* |
+
+Sounds are written in rough German notation ([ai], [oi], [schp], [ts]), not in IPA.
