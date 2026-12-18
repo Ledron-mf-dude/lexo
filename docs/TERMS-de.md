@@ -2,7 +2,8 @@
 
 The terms the German explanations use (docs/TRANSLATOR-BRIEF.md §3): the German course explained in German
 (`src/content/de/i18n/de/`, a monolingual layer, see the last section) and the Spanish course explained in German
-(`src/content/es/i18n/de/`). One term per concept across both courses; add a row when you introduce a new one. The
+(`src/content/es/i18n/de/`), and the English course explained in German (`src/content/en/i18n/de/`, section «English
+course»). One term per concept across the courses; add a row when you introduce a new one. The
 terms are those of mainstream German school grammars and DaF / Spanish textbooks for German speakers. The rows follow
 docs/TERMS-en.md, so the English column says which English term each one replaces.
 
@@ -307,3 +308,513 @@ German grammar for advanced learners (docs/TRANSLATOR-BRIEF.md §3, «When `<nat
 | duzen | saying *du* |
 
 Sounds are written in rough German notation ([ai], [oi], [schp], [ts]), not in IPA.
+
+## English course
+
+The English course (`src/content/en/`, 297 articles, 54 texts) explained in German: `src/content/en/i18n/de/`. The
+work plan of the batches is `src/content/en/i18n/batches.json`; the category names are in
+`src/content/en/i18n/de/names.json`. The model of tone and format is the English layer `src/content/en/i18n/en/`
+(`parts-of-speech`, `to-be`, the text `a-family-photo`) together with the German pilot articles of the other courses
+(`src/content/de/i18n/de/`, `src/content/es/i18n/de/`). The house rules at the top of this file hold here too
+(*du*, „…“, current spelling, German terms as nouns); this section adds what is particular to explaining English.
+
+### House rules for the English course
+
+- **Reader:** a German speaker learning English, from beginner (A1) to advanced (C2). German school English is the
+  background: the reader has met *simple present*, *will-future*, *if-Sätze* and *Signalwörter* at school. Write the
+  German of a good grammar for German learners of English (Klett, Cornelsen, Langenscheidt style): short sentences,
+  everyday words, the terms of the table below. Explain from German, not from Ukrainian.
+- **English stays English.** Every example, form and sentence of the base stays exactly as it is, in *italics* or
+  **bold** as in the base, with its straight `'` (*It's*, *don't*). A translation of an example follows it after a
+  dash, in plain text without quotes: *I'm cold.* – Mir ist kalt. A literal rendering that is not German goes in quotes
+  and is marked: *I'm 25.* – wörtlich „Ich bin 25“. Leave out a translation when the example is clear without one.
+- **Comparisons:** what the base says about Ukrainian (a remark on Ukrainian usage, a table of Ukrainian and English
+  sentences) becomes the comparison with German, or goes away when German behaves like English. Such a table becomes
+  „Deutsch | Englisch“ with German sentences on the left and the English of the base on the right. Add a comparison
+  where German itself leads into a mistake.
+- **The traps section** is `## Übersetzungsfallen`: places where German leads to a wrong English form. Typical points
+  (use only those of the topic and its level, 4–7 with an example each; keep the base's points that also hold for a
+  German speaker):
+  - false friends: *become* ≠ *bekommen*, *also* ≠ *also*, *still* ≠ *still*, *actual* ≠ *aktuell*, *eventually* ≠
+    *eventuell*, *sensible* ≠ *sensibel*, *control* ≠ *kontrollieren*, *chef*, *gift*, *handy*;
+  - German *Perfekt* for a finished past time: ✗ *I have seen him yesterday.* → ✓ *I saw him yesterday.*;
+  - German *Präsens* with *seit* or for the future: ✗ *I live here since 2020.* → ✓ *I have lived here since 2020.*;
+    *Ich rufe dich morgen an.* – ✓ *I'll call you tomorrow.*;
+  - verb in second place after an adverb: ✗ *Yesterday went I…* → ✓ *Yesterday I went…*; no *do* in German questions
+    and negatives: ✗ *Like you coffee?* → ✓ *Do you like coffee?*;
+  - *will* ≠ *wollen* (*I will* = „ich werde“), *must not* ≠ *muss nicht* (*mustn't* = „darf nicht“), *when* / *if*
+    for *wenn*, *as* / *like* for *wie*, *make* / *do* for *machen*, *since* / *for* for *seit*;
+  - nouns that are countable in German and not in English (*information*, *advice*, *news*, *furniture*), the article
+    with abstract and general nouns (*das Leben* → *life*), *the* with names of streets and lakes;
+  - commas: German puts a comma before *dass* and before every relative clause; English has none before *that* and
+    none before a defining relative clause;
+  - capitals: nouns are small in English; days, months, languages and nationalities are capitalised (*Monday*,
+    *English*); *I* is always capital.
+- **Mistakes section:** the sentences stay exactly as in the base; the notes say what is wrong in German grammar terms:
+  „(Partizip II nach *have*)“, „(*agree* ist ein Verb)“, „(falsche Zeitform: Signalwort *yesterday*)“.
+- **Explanations of questions (`why`):** the rule and why the answer fits this sentence, naming a wrong option by its
+  text, never by its place. A translation of the sentence may help („*She has lived here for years* – sie wohnt seit
+  Jahren hier“), but is not required.
+- **`hint` and `q`:** a Ukrainian cue becomes its German equivalent: a pronoun „(sie)“, a conjunction „(aber)“, the
+  word „(Artikel)“. Where one German word stands for two English ones and the cue must choose (*wenn* for *when* /
+  *if*, *seit* for *since* / *for*), add what decides it: „(wenn: Bedingung)“. A hint that translates the whole
+  sentence to build becomes the German sentence: „(Woher kommst du?)“. English cues of the base are not repeated.
+- **Reading glossary (`## Words`):** the German translation of the word in the sense of the text, short (the app's
+  "add to dictionary" button saves it as the word's translation): *aunt — Tante*, *take a picture — ein Foto machen*. A noun gets its
+  German article when the gender helps (*neighbour — der Nachbar / die Nachbarin*).
+- **Tense names** stay English, as in the base titles and as the reader knows them from school: *das Present Simple*,
+  *das Present Continuous*, *das Past Simple*, *das Present Perfect*, *das Future Simple* (neuter, like *das Präsens*).
+  Use the course's names, not the school variants (*simple present*, *present progressive*, *will-future*,
+  *going-to-future*); give a school variant once in an article where it helps, and in `aliases`. *Continuous* is the
+  course's word; in German it is the *Verlaufsform*.
+- **Other English names:** *Phrasal Verb* (das, plural *Phrasal Verbs*), *Question Tag* (das, plural *Question Tags*),
+  *Subjunctive* (der; not „Konjunktiv“, which the reader knows as a German form with other rules) and *Conditional* in
+  `aliases` only; in the text, *Bedingungssatz Typ 0 / 1 / 2 / 3*, *gemischter Bedingungssatz*.
+- **Titles** (table below) are final: translators use them verbatim as `title` and as the text of every link,
+  `[„Present Perfect oder Past Simple“](/grammar/present-perfect-vs-past-simple)`. English words that are the topic stay
+  English and keep the base's capital at the start (*Say oder tell*); *or* is *oder*, *and* is *und*.
+  A title starting with an English word is capitalised as in the base even in the middle of a link text.
+- **Language names:** *Englisch*, *im Englischen*, *britisches Englisch* (BrE), *amerikanisches Englisch* (AmE). The
+  base is British: keep its AmE notes as „AmE …“ (*favourite* (AmE *favorite*)).
+
+### Terms of the English course
+
+One term per concept, following the rows of «Terms of the English course» in docs/TERMS-en.md. Terms already in the
+tables above (Subjekt, Objekt, Hilfsverb, Infinitiv, Imperativ, Komparativ, Konjunktion, Kongruenz…) are used as there.
+
+| Term | Meaning | English |
+|---|---|---|
+| Present Simple, Present Continuous, Past Simple, Past Continuous, Present Perfect (Continuous), Past Perfect (Continuous), Future Simple, Future Continuous, Future Perfect (Continuous) | English names, neuter: *das Present Perfect*; school variants (*simple present*, *present progressive*, *will-future*) only once and in `aliases` | tense names |
+| Zeitform; einfache Form, Verlaufsform, Perfektform; perfektischer Aspekt | *Zeitform*, not *Zeit*, where it could be read as time | tense; simple / continuous / perfect form, perfect aspect |
+| Grundform (Infinitiv ohne *to*), *to*-Infinitiv | *go*; *to go* | base form (bare infinitive), to-infinitive |
+| -ing-Form, Gerundium | *-ing-Form* for the form; *Gerundium* when it is used as a noun: *I like swimming* | -ing form, gerund |
+| Partizip II (*past participle*, „3. Form“) | *done*, *gone*, *worked*; „3. Form“ only next to the table of irregular verbs | past participle |
+| Modalverb | *can, must, should, might* | modal verb |
+| Hilfsverb | *do, be, have* in questions, negatives and tenses | auxiliary verb |
+| Vollverb | the verb that carries the meaning | main verb |
+| Kurzform | *I'm*, *isn't*, *don't* | short form (contraction) |
+| Kurzantwort | *Yes, I do.* / *No, she isn't.* | short answer |
+| Question Tag (Frageanhängsel) | *…, isn't it?* | question tag |
+| Frage nach dem Subjekt (Subjektfrage) | *Who called you?* (ohne *do*) | subject question |
+| indirekte Frage | *Can you tell me where the station is?* | indirect question |
+| verneinte Frage | *Don't you like it?* | negative question |
+| formales Subjekt *it* / *there* (Platzhalter) | *It is cold*, *There is a park* | dummy subject *it* / *there* |
+| formales Objekt *it* | *I find **it** hard to…* | dummy object *it* |
+| zählbar, nicht zählbar; Singular, Plural | *a book* / *water* | countable, uncountable; singular, plural |
+| Begleiter, Mengenwort | *the, my, this*; *some, much, few, all* | determiner, quantifier |
+| Possessivartikel, Possessivpronomen, s-Genitiv | *my* / *mine* / *Anna's* | possessive adjective, possessive pronoun, possessive *'s* |
+| Personalpronomen: Subjektpronomen, Objektpronomen | *I* / *me* | personal pronoun: subject pronoun, object pronoun |
+| Reflexivpronomen | *myself*, *themselves* | reflexive pronoun |
+| Demonstrativbegleiter, Demonstrativpronomen | *this, that, these, those* | demonstrative |
+| Indefinitpronomen | *something, anybody, nobody* | indefinite pronoun |
+| verallgemeinerndes Pronomen | *you, one, they* für Menschen allgemein (deutsch *man*) | generic pronoun |
+| Häufigkeitsadverb, Adverb der Art und Weise, Gradadverb | *always*; *slowly*; *very, quite* | adverb of frequency, of manner, of degree |
+| Komparativ, Superlativ; Verstärker | *bigger, the biggest*; *much bigger* | comparative, superlative; modifier |
+| steigerbares / nicht steigerbares Adjektiv | *tired* / *exhausted* | gradable / non-gradable adjective |
+| Adjektiv auf -ed / -ing | *bored* / *boring* | -ed / -ing adjective |
+| zusammengesetztes Nomen (Kompositum), zusammengesetztes Adjektiv | *bus stop*; *well-known* | compound noun, compound adjective |
+| Sammelbegriff | *team, family, police* | collective noun |
+| Präposition des Ortes, der Zeit, der Richtung | *at, on*; *in, by*; *into, across* | preposition of place, time, movement |
+| Phrasal Verb, Partikel; dreiteiliges Phrasal Verb | *give up* (*up* ist die Partikel); *put up with* | phrasal verb, particle; three-part phrasal verb |
+| Kollokation, feste Wendung | *heavy rain*, *make a decision*; *at last* | collocation, fixed expression |
+| Funktionsverb (delexikalisches Verb) | *have, take, give* + Nomen: *take a look* (wie deutsch *eine Entscheidung treffen*) | delexical verb |
+| Zustandsverb, Handlungsverb | *know, like* / *run, eat* | stative verb, dynamic verb |
+| transitives, intransitives Verb | *raise sth* / *rise* | transitive, intransitive verb |
+| Verbmuster | *want to do*, *enjoy doing*, *make sb do* | verb pattern |
+| Aktiv, Passiv | *They built it.* / *It was built.* | active, passive (voice) |
+| Satz: Hauptsatz, Nebensatz | | clause: main clause, subordinate clause |
+| Relativsatz: notwendiger, nicht notwendiger; Relativpronomen | *the man **who** called*; *, which…* | relative clause: defining, non-defining; relative pronoun |
+| Temporalsatz, Bedingungssatz (*if*-Satz), Hauptsatz | *when I arrive*; *if it rains*; *I'll stay at home* | time clause, conditional clause, result clause |
+| Bedingungssatz Typ 0, Typ 1, Typ 2, Typ 3, gemischter Bedingungssatz | Arabic numbers; *Conditional* only in `aliases` | conditional: zero, first, second, third, mixed |
+| indirekte Rede, direkte Rede; einleitendes Verb | *She said (that)…*; *admit, refuse, suggest* | reported speech, direct speech; reporting verb |
+| Zeitverschiebung (*backshift*) | *is* → *was* in der indirekten Rede | backshift |
+| Imperativ | *Open the door.* | imperative |
+| Subjunctive | *I suggest that he **go**.*; not „Konjunktiv“ | subjunctive |
+| irreale Vergangenheit | *I wish I **knew**.*, *It's time we **left**.* | unreal past |
+| Konjunktion, zweiteilige Konjunktion | *and, because*; *both … and* | conjunction, paired (correlative) conjunctions |
+| Verknüpfungswort, Diskursmarker, Wort für die Reihenfolge | *however*; *anyway, well*; *first, then* | linking word, discourse marker, sequencing word |
+| einfacher Satz, Satzreihe, Satzgefüge | | sentence: simple, compound, complex |
+| Wortstellung; Inversion; Voranstellung; Endgewicht | *Never **have I** seen…*; *This I know.* | word order; inversion; fronting; end-weight |
+| Spaltsatz | *It was Tom who…*, *What I need is…* | cleft sentence |
+| Hervorhebung, betontes *do* | *I **do** like it.* | emphasis, emphatic *do* |
+| Ellipse, Ersetzung | Wörter weglassen; *so*, *one*, *do so* | ellipsis, substitution |
+| Partizipialsatz, infiniter Satz, absolute Konstruktion | *Feeling tired, I…*; *the meeting over* | participle clause, non-finite clause, absolute clause |
+| Inhaltssatz | Nebensatz an der Stelle eines Nomens: *What he said surprised me.* | noun clause |
+| Nominalisierung | *the decision* für *decide* | nominalisation |
+| Abschwächung, vage Ausdrücke, Distanzierung | *sort of*, *it seems*, *is said to* | hedging, vague language, distancing |
+| Register (Stilebene): formell, informell, neutral | *umgangssprachlich* for spoken informal use | register: formal, informal, neutral |
+| Präfix, Suffix, Wortbildung, Konversion, Kürzung | *un-*, *-ness*; *a run*; *phone* | prefix, suffix, word formation, conversion, clipping |
+| gesprochene Grammatik: Head (vorangestellter Satzteil), Tail (Nachtrag) | *That house, it's…*; *…, he is, my brother* | spoken grammar: heads, tails |
+| britisches Englisch (BrE), amerikanisches Englisch (AmE) | die Basis ist britisch | British English, American English |
+| Rechtschreibregel; Vokal, Konsonant (Laut und Buchstabe) | Verdopplung: *stop → stopped* | spelling rule; vowel, consonant |
+| Kongruenz (übereinstimmen) | Subjekt und Verb: *he **works*** | agree, agreement |
+| Signalwort | *yesterday, already, at the moment*: Wörter, die eine Zeitform anzeigen | time marker |
+| Kopulaverb | *be, look, feel, seem, taste* + Adjektiv | linking verb |
+| doppelter Genitiv | *a friend of mine*, *a friend of Tom's* | double possessive |
+
+### Titles of the English course
+
+The final German titles of the English course's articles, with the same slugs, levels and order as «Titles» in
+docs/TERMS-en.md (route order, then the short topics alphabetically; — marks a short topic, „Kurzthemen“).
+
+| Slug | Levels | Title |
+|---|---|---|
+| parts-of-speech | A1 | Wortarten und Satzbau |
+| to-be | A1, A2 | Das Verb to be: Formen, Besitz und Fragen |
+| pronouns | A1, A2 | Pronomen: Personal- und Possessivpronomen, me oder I |
+| possessive-adjectives-pronouns | A1, A2 | My oder mine: Possessivwörter und whose |
+| demonstratives | A1 | This, that, these, those (Demonstrativbegleiter) |
+| plural-nouns | A1 | Der Plural der Nomen: a/an, -s, -es und unregelmäßige Formen |
+| articles | A1, A2, B1 | Artikel: a / an / the / kein Artikel |
+| there-is-are | A1 | There is / there are |
+| have-got | A1 | Have got (Besitz) |
+| numbers-dates-time | A1, A2 | Zahlen, Datum und Uhrzeit |
+| it-preparatory-subject | A1, A2 | It als formales Subjekt: It's cold, It's 5 o'clock, It takes |
+| prepositions-place | A1 | Präpositionen des Ortes: at, in, on, next to, under, between |
+| prepositions-time | A1 | Präpositionen der Zeit: at, in, on, by, until, before, after |
+| present-simple | A1 | Present Simple: Form und Gebrauch |
+| spelling-rules | A1, A2 | Rechtschreibung der Endungen: -s, -ing, -ed, -er, -ly |
+| adverbs-of-frequency | A1 | Häufigkeitsadverbien: always, usually, never |
+| negation | A1, A2 | Verneinung: not, no, never, nobody |
+| short-answers | A1 | Kurzantworten: Yes, I do / No, she isn't |
+| questions | A1, A2 | Fragen im Englischen: Wortstellung und Fragewörter |
+| question-words | A1, A2 | Fragewörter: what, which, who, whose, how |
+| word-order | A1 | Die Wortstellung im Satz |
+| imperative | A1 | Der Imperativ: Aufforderungen, Bitten und Anleitungen |
+| present-continuous | A1, A2 | Present Continuous: Form und Gebrauch |
+| present-simple-vs-continuous | A1, A2, B1 | Present Simple und Present Continuous |
+| like-love-hate-ing | A1, A2 | Like, love, hate + -ing |
+| can-could-be-able-to | A1, B1 | Can, could, be able to (Fähigkeit, Möglichkeit, Erlaubnis) |
+| modal-verbs-basics | A1, A2 | Modalverben: die allgemeinen Regeln |
+| would-like | A1 | Would you like…? I'd like… (höfliche Angebote und Bitten) |
+| countable-uncountable | A1, A2 | Zählbare und nicht zählbare Nomen |
+| some-any-no | A1, A2 | Some, any, no: was wann? |
+| much-many-a-lot-of | A1, A2 | Much, many, a lot of: große und kleine Mengen |
+| quantifiers | A1, A2, B1, B1+ | Mengenwörter: much, many, few, little, some, any, all, both, either, neither |
+| possessive-forms | A1, B2 | Besitzformen: 's, s', of, whose |
+| adjectives-adverbs | A1 | Adjektive und Adverbien: slow oder slowly |
+| adverbs-of-manner | A1, A2 | Adverbien der Art und Weise: slowly, well, fast |
+| comparatives-superlatives | A1, A2, B1 | Komparativ und Superlativ von Adjektiven und Adverbien |
+| irregular-verbs | A1, A2 | Past Simple: Formen, was/were und unregelmäßige Verben |
+| past-tenses | A1, A2, B1, B1+ | Die Vergangenheitsformen: Past Simple, Continuous, Perfect |
+| time-markers | A1, A2, B1 | Signalwörter: Wörter, die eine Zeitform anzeigen |
+| conjunctions | A1 | Konjunktionen: and, but, or, so, because |
+| be-going-to | A1, A2 | Be going to: Pläne und Vorhersagen |
+| future-simple-shall-will | A1, A2 | Future Simple: will und shall |
+| future-forms | A1, A2, B1 | Die Zukunft: Present Continuous, be going to, Present Simple, Future Simple |
+| there-vs-it | A1, B2 | There oder it: formale Subjekte |
+| past-continuous | A2, B1 | Past Continuous: Form und Gebrauch |
+| used-to | A2, B1, B1+ | Used to, would, be used to, get used to |
+| present-perfect | A2, B1, B1+ | Present Perfect: einfache Form, Verlaufsform und der Unterschied zum Past Simple |
+| present-perfect-vs-past-simple | A2, B1 | Present Perfect oder Past Simple |
+| tenses-overview | A2, B1, B1+ | Überblick über alle Zeitformen des Englischen |
+| stative-verbs | A2, B1 | Zustandsverben und Handlungsverben |
+| subject-questions | A2 | Fragen nach dem Subjekt und Fragen mit Präposition |
+| question-tags | A2, B1 | Question Tags, so am I, neither do I |
+| so-neither-do-i | A2, B1 | So do I, Neither do I (Zustimmung) |
+| what-like-how | A2 | What is it like, look like, How is…: nach einer Beschreibung fragen |
+| word-order-questions-negatives | A2 | Wortstellung in Fragen und verneinten Sätzen |
+| making-suggestions | A2 | Vorschläge: Let's, Shall we, Why don't we, How about |
+| must-have-to | A2, B1 | Must und have to (Pflicht) |
+| should-ought-had-better | A2, B1 | Should, ought to, had better (Ratschläge) |
+| requests-offers-permission | A2, B1 | Bitten, Angebote, Erlaubnis (Can I…? Could you…? Shall I…?) |
+| may-might | A2 | May und might: der Unterschied |
+| modals-obligation | A2, B1, B1+, B2 | Modalverben: Pflicht, Verbot, Rat |
+| zero-first-conditional | A2, B1 | Bedingungssätze Typ 0 und Typ 1: reale Bedingungen |
+| future-time-clauses | A2, B1, B1+ | Temporalsätze über die Zukunft: when, as soon as, before, until |
+| conditionals | A2, B1, B1+, B2 | Bedingungssätze: Typ 0, 1, 2, 3 und gemischte |
+| time-clauses | A2, B1 | Temporalsätze: when, while, as soon as, until |
+| sequencing-words | A2 | Wörter für die Reihenfolge: first, then, after that, finally |
+| because-so-although | A2, B1 | Because, so, but, although: Grund, Folge, Gegensatz |
+| contrast-purpose-reason-result | A2, B1, B2 | Gegensatz, Zweck, Grund, Folge (although, so that, because of, therefore) |
+| relative-pronouns-basics | A2 | Who, which, that, where: die ersten Relativsätze |
+| relative-clauses | A2, B1, B2 | Relativsätze: who, which, that, where, whose |
+| infinitive-of-purpose | A2, B1 | Der Infinitiv des Zwecks: to, in order to, so as to |
+| gerund-after-verbs | A2, B1, B1+ | Das Gerundium (-ing-Form) |
+| verbs-two-objects | A2 | Verben mit zwei Objekten: give, send, show, buy |
+| passive-voice | A2, B1, B1+ | Das Passiv |
+| reported-speech | A2, B1 | Die indirekte Rede |
+| articles-fixed-expressions | A2, B1 | Ohne Artikel: go to school, by car, at home |
+| one-ones | A2 | One / ones statt eines Nomens |
+| indefinite-pronouns | A2 | Something, anything, nobody, everyone… |
+| both-either-neither | A2, B1 | Both, either, neither |
+| most-most-of | A2 | Most, most of, the most, mostly |
+| as-as | A2, B1 | As … as (Vergleich bei Gleichheit) |
+| adverbs-of-degree | A2 | Gradadverbien: very, too, quite, a bit, really |
+| too-enough | A2, B1 | Too und enough |
+| no-longer-anymore | A2 | No longer, any longer, anymore |
+| prepositions-movement | A2 | Präpositionen der Richtung: to, into, through, across, along, past |
+| at-in-on-place-details | A2, B1 | At, in, on: knifflige Fälle beim Ort |
+| prepositions-by-with | A2, B1 | By, with, in, on: Art und Weise, Mittel, Verkehrsmittel |
+| on-time-in-time | A2 | On time oder in time, at the end oder in the end |
+| double-negatives | A2, B1+ | Doppelte Verneinung: I don't know anything |
+| exclamations | A2, B1 | Ausrufe: What a…! How…! So, such |
+| do-make | A2, B1+ | Do oder make: Wortverbindungen |
+| verb-go | A2 | Das Verb go: Muster und feste Wendungen |
+| verb-get | A2, B1+, B2 | Das Verb get: Bedeutungen und Wendungen |
+| phrasal-verbs | A2, B1 | Phrasal Verbs: was sie sind und wie man sie verwendet |
+| confusing-words | A2, B1, B1+ | Oft verwechselte Wörter: say und tell, lend und borrow… |
+| present-perfect-continuous | B1, B1+ | Present Perfect Continuous: Form und Gebrauch |
+| past-perfect | B1, B1+ | Past Perfect Simple und Past Perfect Continuous |
+| second-conditional | B1 | Bedingungssatz Typ 2: gedachte Situationen |
+| modals-speculation | B1, B1+, B2 | Modalverben für Vermutungen: might, may, should, must, can't |
+| could-be-comparative | B1, B1+ | Could be + Komparativ |
+| would-rather | B1, B1+ | Would rather (Vorliebe) |
+| gerund-or-infinitive | B1, B1+ | Gerundium oder Infinitiv: Verbmuster |
+| verb-object-infinitive | B1, B1+ | Verb + Objekt + to-Infinitiv: want sb to do |
+| reported-questions-commands | B1 | Fragen und Aufforderungen in der indirekten Rede: asked if, told me to |
+| all-whole-every | B1 | All, whole, every, each |
+| another-other | B1 | Another, other, others, the other, the others |
+| reflexive-pronouns | B1, B2 | Reflexivpronomen: myself, yourself, each other |
+| articles-geographical-names | B1, B1+ | Artikel bei geografischen Namen und Personennamen |
+| so-such | B1, B1+ | So, such, such a, so much, so many |
+| ed-ing-adjectives | B1, B1+ | Adjektive auf -ed und -ing: bored oder boring |
+| comparative-modifiers | B1, B2 | Komparative verstärken: a bit, a lot, much |
+| superlatives-advanced | B1, B1+ | Der Superlativ im Detail: by far the best, one of the most |
+| adverbs-two-forms | B1, B1+ | Adverbien mit zwei Formen: hard und hardly, late und lately |
+| compound-adjectives | B1, B2 | Zusammengesetzte Adjektive: a two-day trip, well-known |
+| during-for-while-since | B1 | For, since, from, during, while: der Unterschied |
+| adjective-preposition | B1 | Adjektiv + Präposition (afraid of, good at, interested in) |
+| verb-preposition | B1 | Verb + Präposition (depend on, listen to, wait for) |
+| prepositions-end-of-sentence | B1, B1+ | Präpositionen am Satzende: Who are you talking to? |
+| delexical-verbs | B1 | Have, take, give + Nomen: have a shower, take a look |
+| phrasal-verbs-common | B1 | Häufige Phrasal Verbs (B1) |
+| prefixes | B1, B2 | Präfixe: un-, dis-, re-, over- und andere |
+| suffixes | B1, B2 | Suffixe: -tion, -ness, -ful, -less, -ly und andere |
+| punctuation | B1, B2 | Zeichensetzung: Komma, Apostroph, Doppelpunkt, Großbuchstaben |
+| narrative-tenses | B1+, B2 | Erzählzeiten: die Vergangenheitsformen in einer Geschichte |
+| past-perfect-continuous | B1+, B2 | Past Perfect Continuous: Form und Gebrauch |
+| future-continuous-perfect | B1+ | Future Continuous, Future Perfect und Future Perfect Continuous |
+| third-conditional | B1+, B2 | Bedingungssatz Typ 3: die irreale Vergangenheit |
+| unless-in-case-as-long-as | B1+, B2 | Unless, in case, as long as, provided |
+| wish-if-only | B1+, B2 | Wish, if only, it's time (Wünsche und Bedauern) |
+| past-modals | B1+, B2 | Modalverben in der Vergangenheit: should have, could have, must have |
+| probability-should-will | B1+, B2 | Wahrscheinlichkeit mit should und will |
+| likely-unlikely-bound | B1+ | Likely, unlikely, bound, definitely, probably |
+| indirect-questions | B1+ | Indirekte Fragen (höfliche Fragen) |
+| negative-questions | B1+ | Verneinte Fragen: Don't you…? Isn't it…? |
+| reporting-verbs | B1+ | Einleitende Verben der indirekten Rede: admit doing, refuse to do, suggest… |
+| passive-reporting-have-something-done | B1+, B2 | Passiv: it is said that…, have something done |
+| make-let-help | B1+, B2 | Make, let, help, have, get: veranlassen und zulassen |
+| infinitive-forms | B1+, B2 | Formen des Infinitivs (Present, Continuous, Perfect) |
+| verbs-of-the-senses | B1+, B2 | Verben der Sinneswahrnehmung: look, sound, feel, smell, taste |
+| prefer-would-prefer | B1+ | Prefer, would prefer, would rather, would sooner |
+| auxiliary-verbs | B1+, B2 | Hilfsverben: do, be, have |
+| emphasis-do-does-did | B1+, B2 | Betontes do / does / did: I do like it |
+| seem | B1+, B2 | Seem: wie etwas wirkt |
+| adjective-order | B1+ | Die Reihenfolge der Adjektive |
+| adjectives-without-noun | B1+ | Adjektive ohne Nomen: the rich, the young |
+| adjective-infinitive | B1+ | Adjektiv + to-Infinitiv: easy to use, glad to see you |
+| already-still-yet | B1+ | Already, still, yet: der Unterschied |
+| adverb-position | B1+ | Die Stellung der Adverbien |
+| pretty-rather-quite-fairly | B1+ | Pretty, rather, quite, fairly: Abstufungen |
+| the-more-the-more | B1+ | The … the … (the more, the better) |
+| collective-nouns | B1+, B2 | Sammelbegriffe: team, family, police – is oder are |
+| correlative-conjunctions | B1+, B2 | Zweiteilige Konjunktionen: both … and, either … or, neither … nor |
+| sentence-types | B1+, B2 | Satztypen: einfacher Satz, Satzreihe, Satzgefüge |
+| wh-ever-words | B1+ | Whatever, whenever, wherever, whoever, however |
+| prepositional-phrases | B1+, B2 | Feste Wendungen mit Präposition: at last, by mistake, on purpose |
+| phrasal-verbs-three-part | B1+, B2 | Dreiteilige Phrasal Verbs: look forward to, put up with |
+| collocations | B1+, B2 | Kollokationen: heavy rain, make a decision |
+| word-formation | B1+, B2 | Wortbildung: Präfixe und Suffixe |
+| perfect-aspect | B2, C1 | Die Perfektformen: die gemeinsame Idee (perfektischer Aspekt) |
+| future-in-the-past | B2 | Die Zukunft in der Vergangenheit |
+| other-ways-future | B2 | Weitere Mittel für die Zukunft: be about to, be due to, be to |
+| mixed-conditionals | B2 | Gemischte Bedingungssätze |
+| conditionals-advanced | B2 | Bedingungssätze: unless, provided, otherwise, Inversion |
+| unreal-past | B2 | Die irreale Vergangenheit: as if, suppose, it's time, I'd rather you |
+| as-if-as-though | B2 | As if, as though, like |
+| be-supposed-to | B2 | Be supposed to, be meant to, be expected to |
+| gerund-infinitive-complex | B2 | Gerundium und Infinitiv: komplexe Formen und das Objekt |
+| transitive-intransitive | B2, C1 | Transitive und intransitive Verben |
+| participle-clauses | B2, C1 | Partizipialsätze |
+| reply-questions | B2 | Rückfragen und Echofragen: Have you? You did what? |
+| subject-verb-agreement | B2, C1 | Kongruenz von Subjekt und Verb |
+| generic-pronouns | B2 | Verallgemeinernde Pronomen: you, one, they, people |
+| compound-nouns | B2 | Zusammengesetzte Nomen |
+| gradable-adjectives | B2 | Steigerbare und nicht steigerbare Adjektive: very tired, absolutely exhausted |
+| cleft-sentences | B2 | Spaltsätze: It was Tom who…, What I need is… |
+| inversion | B2, C1 | Inversion: never have I… |
+| distancing | B2 | Distanzierung: apparently, it seems, is said to |
+| british-american-grammar | B2 | Britische und amerikanische Grammatik |
+| discourse-markers | B2 | Diskursmarker |
+| ellipsis-substitution | B2 | Ellipse und Ersetzung |
+| noun-preposition | B2 | Nomen + Präposition (reason for, increase in, key to) |
+| phrasal-verbs-advanced | B2 | Phrasal Verbs mit mehreren Bedeutungen (B2) |
+| present-tenses-advanced | C1 | Present Simple und Continuous: fortgeschrittener Gebrauch |
+| past-tenses-advanced | C1 | Vergangenheitsformen: fortgeschrittener Gebrauch (Erzählung, Höflichkeit, Irreales) |
+| future-advanced | C1 | Die Zukunft: feine Bedeutungsunterschiede |
+| modals-can-may-advanced | C1 | Can, be able to, may, might: fortgeschrittene Bedeutungen |
+| modals-will-would-should | C1 | Will, would, should: fortgeschrittene Bedeutungen |
+| need-dare | C1 | Need und dare: Modalverb oder Vollverb |
+| passive-advanced | C1 | Das Passiv: schwierige Fälle |
+| reported-speech-advanced | C1 | Indirekte Rede für Fortgeschrittene |
+| questions-advanced | C1 | Fragen: verneint, rückversichernd, rhetorisch |
+| relative-clauses-advanced | C1 | Relativsätze für Fortgeschrittene |
+| noun-clauses | C1 | Inhaltssätze: that, what, whether |
+| articles-advanced | C1 | Artikel für Fortgeschrittene |
+| quantifiers-advanced | C1 | Mengenwörter für Fortgeschrittene |
+| comparison-advanced | C1 | Vergleiche: anspruchsvolle Strukturen |
+| emphasis | C1 | Hervorhebung: do, the very, at all, on earth |
+| subjunctive | C1 | Subjunctive: suggest that he go, it's essential that |
+| word-order-advanced | C1 | Wortstellung: Voranstellung, Endgewicht, Einräumung |
+| fronting | C1, C2 | Voranstellung: Satzteile an den Satzanfang stellen |
+| comment-clauses | C1 | Kommentierende Einschübe: to be honest, as far as I know, apparently |
+| hedging-vague-language | C1 | Abschwächung und vage Ausdrücke: sort of, or so, tend to |
+| linking-advanced | C1 | Verknüpfungswörter (C1): given that, in that, albeit |
+| nominalisation | C1 | Nominalisierung: ein Nomen statt eines Verbs |
+| word-formation-advanced | C1 | Wortbildung (C1): Konversion, Kürzung, -wise, -proof |
+| complex-prepositions | C1 | Mehrteilige Präpositionen: in view of, by means of, with regard to |
+| prepositions-advanced | C1 | Präpositionen: am Satzende und in schwierigen Strukturen |
+| phrasal-verbs-particles | C1 | Phrasal Verbs: was die Partikeln bedeuten |
+| spoken-grammar | C1, C2 | Grammatik der gesprochenen Sprache: Ellipse, Heads und Tails |
+| modality-c2 | C2 | Modalität: feine Bedeutungsnuancen |
+| conditionals-c2 | C2 | Bedingungssätze: Feinheiten (were to, but for, if anything) |
+| non-finite-c2 | C2 | Infinite Formen: his leaving, for him to go, only to find |
+| absolute-clauses | C2 | Absolute Konstruktionen: the meeting over, weather permitting |
+| inversion-c2 | C2 | Inversion: stilistische Typen |
+| cleft-advanced | C2 | Spaltsätze im Detail: all I did, the thing is, it's not that |
+| dummy-it | C2 | It als formales Objekt: I find it hard to… |
+| formulaic-subjunctive | C2 | Feste Wendungen mit dem Subjunctive: be that as it may, come what may |
+| determiners-c2 | C2 | Seltene Mengenausdrücke: many a, the odd, what little |
+| noun-phrases-complex | C2 | Komplexe Nominalgruppen: Attribute vor und nach dem Nomen |
+| focus-adverbs | C2 | Fokuswörter: only, even, alone, merely |
+| comparison-idioms | C2 | Vergleichende Wendungen: all the better, none the wiser, let alone |
+| reference-cohesion | C2 | Verweise im Text: the former, the latter, that of, do so |
+| formal-connectors | C2 | Formelle Verknüpfungswörter: notwithstanding, thereby, whereupon |
+| register-grammar | C2 | Grammatik und Register: formell und informell |
+| block-language | C2 | Verkürzte Grammatik: Schlagzeilen, Notizen, Aushänge |
+| above-over | — | Above oder over |
+| accept-except | — | Accept, except oder expect |
+| actually-currently | — | Actually oder currently |
+| advice-advise | — | Advice oder advise |
+| affect-effect | — | Affect oder effect |
+| ago-before | — | Ago oder before |
+| almost-most | — | Almost oder most |
+| alone-lonely | — | Alone oder lonely |
+| also-too-as-well | — | Also, too, as well oder either |
+| although-however | — | Although oder however |
+| amount-number-quantity | — | Amount of, number of, quantity of |
+| arrive-get-reach | — | Arrive, get oder reach |
+| at-first-firstly | — | At first, first oder firstly |
+| been-gone | — | Have been oder have gone |
+| beside-besides | — | Beside oder besides |
+| between-among | — | Between oder among |
+| big-large-great | — | Big, large oder great |
+| borrow-lend | — | Borrow oder lend |
+| bring-take | — | Bring oder take |
+| clean-wash | — | Clean oder wash |
+| come-go | — | Come oder go |
+| control-check | — | Control oder check |
+| double-subjects | — | Doppeltes Subjekt: My brother he… |
+| each-every | — | Each oder every |
+| economic-economical | — | Economic oder economical |
+| especially-specially | — | Especially oder specially |
+| even-though-even-if | — | Even though, even if oder even so |
+| everyday-every-day | — | Everyday oder every day |
+| farther-further | — | Farther oder further |
+| fit-suit-match | — | Fit, suit, match oder go with |
+| fun-funny | — | Fun oder funny |
+| good-well | — | Good oder well |
+| hear-listen | — | Hear oder listen |
+| house-home | — | House oder home |
+| if-whether | — | If oder whether |
+| ill-sick | — | Ill oder sick |
+| in-the-end-at-the-end | — | In the end oder at the end |
+| instead-instead-of | — | Instead oder instead of |
+| its-it-s | — | Its oder it's, whose oder who's |
+| job-work | — | Job oder work |
+| last-the-last | — | Last oder the last, next oder the next |
+| lay-lie | — | Lay oder lie |
+| learn-study-teach | — | Learn, study oder teach |
+| less-fewer | — | Less oder fewer |
+| like-as | — | Like oder as |
+| little-a-little | — | Little oder a little, few oder a few |
+| look-watch-see | — | Look, watch oder see |
+| lose-loose-miss | — | Lose, loose oder miss |
+| made-of-from | — | Made of, made from oder made with |
+| maybe-may-be | — | Maybe oder may be |
+| never-ever | — | Never oder ever |
+| on-the-other-hand-on-the-contrary | — | On the other hand oder on the contrary |
+| opportunity-possibility | — | Opportunity, possibility oder chance |
+| person-people | — | Person, people oder persons |
+| price-cost | — | Price, cost oder value |
+| raise-rise | — | Raise oder rise |
+| remember-forget-to-ing | — | Remember und forget: to do oder doing |
+| remind-remember | — | Remind, remember oder recall |
+| rob-steal | — | Rob oder steal |
+| say-tell | — | Say oder tell |
+| sensible-sensitive | — | Sensible oder sensitive |
+| speak-talk | — | Speak oder talk |
+| such-as-like | — | Such as, like oder for example |
+| then-than | — | Then oder than |
+| travel-trip-journey | — | Travel, trip, journey oder voyage |
+| try-to-doing | — | Try to do oder try doing |
+| until-by | — | Until oder by |
+| wait-expect-look-forward | — | Wait, expect oder look forward to |
+| whereas-while | — | Whereas oder while |
+| who-whom | — | Who oder whom |
+| win-beat-earn | — | Win, beat, earn oder gain |
+| wish-hope-expect | — | Wish, hope oder expect |
+
+### Reading topics of the English course
+
+The `topic` of each reading overlay of the English course. Topics shared with the German and Spanish courses keep
+their German names (*Familie*, *Reisen*, *Einkaufen*, *Essen*, *Wohnen*, *Sich vorstellen*, *Alltag*, *In der Stadt*).
+
+| Slug | Level | Topic |
+|---|---|---|
+| a-busy-morning | A1 | Alltag |
+| a-family-photo | A1 | Familie |
+| a-letter-to-a-new-friend | A1 | Sich vorstellen |
+| at-the-market | A1 | Einkaufen |
+| in-the-cafe | A1 | Essen |
+| my-best-friend | A1 | Menschen |
+| my-room | A1 | Wohnen |
+| the-new-neighbour | A1 | Menschen |
+| the-weather-today | A1 | Wetter |
+| a-rainy-holiday | A2 | Reisen |
+| a-weekend-in-lviv | A2 | Reisen |
+| at-the-doctors | A2 | Gesundheit |
+| choosing-a-new-phone | A2 | Einkaufen |
+| cooking-with-grandma | A2 | Essen |
+| learning-to-drive | A2 | Lernen |
+| my-first-day-at-work | A2 | Arbeit |
+| the-birthday-surprise | A2 | Feste |
+| the-lost-phone | A2 | Abenteuer |
+| a-festival-in-the-mountains | B1 | Kultur |
+| bikes-in-the-city | B1 | In der Stadt |
+| how-i-stopped-translating | B1 | Lernen |
+| living-with-flatmates | B1 | Wohnen |
+| online-shopping-mistakes | B1 | Einkaufen |
+| the-job-interview | B1 | Karriere |
+| the-night-bus | B1 | Abenteuer |
+| why-i-started-running | B1 | Sport |
+| working-from-home | B1 | Arbeit |
+| a-weekend-without-screens | B2 | Technik |
+| checking-the-news | B2 | Medien |
+| learning-from-failure | B2 | Karriere |
+| the-four-day-week | B2 | Arbeit |
+| the-noise-next-door | B2 | In der Stadt |
+| the-side-project | B2 | Technik |
+| the-volunteers | B2 | Gesellschaft |
+| why-we-need-sleep | B2 | Gesundheit |
+| why-we-procrastinate | B2 | Psychologie |
+| gardens-on-the-roof | C1 | Umwelt |
+| small-languages | C1 | Sprache |
+| the-attention-economy | C1 | Technik |
+| the-bilingual-brain | C1 | Wissenschaft |
+| the-ethics-of-self-driving-cars | C1 | Technik |
+| the-psychology-of-queues | C1 | Psychologie |
+| the-return-of-vinyl | C1 | Kultur |
+| trust-in-remote-teams | C1 | Wirtschaft |
+| working-with-ai | C1 | Technik |
+| a-translators-notes | C2 | Sprache |
+| in-defence-of-boredom | C2 | Ideen |
+| in-praise-of-amateurs | C2 | Gesellschaft |
+| maps-and-territories | C2 | Ideen |
+| the-art-of-the-apology | C2 | Kultur |
+| the-city-remembers | C2 | In der Stadt |
+| the-footnote | C2 | Sprache |
+| the-slow-city | C2 | Gesellschaft |
+| the-uses-of-silence | C2 | Kommunikation |

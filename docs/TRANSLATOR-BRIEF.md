@@ -35,6 +35,10 @@ because titles (`docs/TERMS-<native>.md`) and category names (`names.json`) are 
   `ja-nein-doch`, the text `hallo-ich-bin-olena`) and `src/content/es/i18n/en/` (`ser-estar`, `gustar`,
   `present-regular`, one text). For the English course, and for every monolingual layer: `src/content/en/i18n/en/`
   (`parts-of-speech`, `to-be`, the text `a-family-photo`).
+- For the English course in another reader's language (`de`, `es`): the titles, reading topics and terms are in the
+  section «English course» of `docs/TERMS-<native>.md`, and `names.json` exists already. The English layer
+  (`src/content/en/i18n/en/`) explains every article without Ukrainian and may help you read the base, but the base
+  stays the source: your traps section is the translation traps of your reader, not «Easily confused».
 - For each of your topics: the base article `src/content/<study>/grammar/<slug>.md` and bank
   `src/content/<study>/exercises/<slug>.json`, in full. For each text: `src/content/<study>/reading/<slug>.md`.
 
