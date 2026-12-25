@@ -59,6 +59,9 @@ A preposition cannot come straight before *that*, so *it* goes between them:
 
 - *I'll **see to it that** everyone gets a copy.* — I will make sure that…
 - *You can **depend on it that** she'll be late.*
+
+Two fixed expressions have no preposition but the same *it* after *have*:
+
 - *Rumour **has it that** they're getting married.* — people say that…
 - *As luck would **have it**, a taxi was just passing.* — by a lucky chance…
 

@@ -59,6 +59,9 @@ Eine Präposition kann nicht vor *that* stehen, deshalb tritt *it* dazwischen:
 
 - *I'll **see to it that** everyone gets a copy.* – Ich sorge dafür, dass …
 - *You can **depend on it that** she'll be late.*
+
+Ohne Präposition, aber mit demselben *it* nach *have* stehen zwei feste Wendungen:
+
 - *Rumour **has it that** they're getting married.* – Man munkelt, dass …
 - *As luck would **have it**, a taxi was just passing.* – Wie es der Zufall wollte, …
 

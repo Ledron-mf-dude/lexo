@@ -45,7 +45,7 @@ A city, then, remembers in at least three registers at once — the declared, th
 ## Граматика
 - absolute-clauses — the habits of residents *proving* more durable than the decisions of councils — Незалежний дієприкметниковий зворот із власним підметом (*the habits … proving*): = *because the habits prove…*
 - absolute-clauses — The pockmarked stone of a facade, *its scars carefully left unrepaired* — Абсолютна конструкція без дієслова-зв'язки: книжна стислість, типова для описів.
-- emphasis — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Інверсія з прикметниками на початку: присудок *are* перед довгим підметом.
+- fronting — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Інверсія з прикметниками на початку: присудок *are* перед довгим підметом.
 - noun-phrases-complex — the route the older residents take to avoid a square that was, within living memory, a place of fear — Іменна група з двома підрядними, одне вкладене в інше, без *which / that* на першому рівні.
 - ellipsis-substitution — vanishing as those who carry it *do* — *Do* замість повтору дієслова: *as those who carry it vanish*.
 

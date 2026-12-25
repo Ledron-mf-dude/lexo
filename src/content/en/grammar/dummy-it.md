@@ -60,6 +60,9 @@ tags: [find it hard, consider it, make it clear, take it that, appreciate it if,
 
 - *I'll **see to it that** everyone gets a copy.* — простежу, щоб…
 - *You can **depend on it that** she'll be late.*
+
+Без прийменника, але з таким самим *it* після *have* — два сталі вирази:
+
 - *Rumour **has it that** they're getting married.* — подейкують, що…
 - *As luck would **have it**, a taxi was just passing.* — на щастя (за збігом)…
 

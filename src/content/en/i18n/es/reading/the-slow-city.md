@@ -38,7 +38,7 @@ summary: El movimiento de las «ciudades lentas»: pequeñas localidades que ren
 - inversion-c2 — *Hardly had the twentieth century taught* towns… *when* a handful of them began to wonder… — Inversión después de *Hardly*, con Past Perfect y *when*: «Apenas… cuando…». No confundas las parejas: *Hardly / Scarcely … when*, pero *No sooner … than*.
 - conditionals-c2 — *Should the movement prove* durable, it will be because… — Inversión condicional con *should* en lugar de *If the movement proves*: es formal y tiene el matiz de «si llegara a».
 - double-negatives — *Not infrequently*, the people best placed… — Lítotes: se niega lo contrario (*not infrequently* = «con cierta frecuencia»). Suaviza la afirmación y añade ironía.
-- cleft-advanced — it is a question of *who gets to set the pace, and for whom* — Preguntas subordinadas que completan el atributo: trasladan el énfasis de la velocidad a quién tiene poder sobre ella.
+- noun-clauses — it is a question of *who gets to set the pace, and for whom* — Preguntas subordinadas que completan el atributo: trasladan el énfasis de la velocidad a quién tiene poder sobre ella.
 - relative-clauses-advanced — the anonymous suburbs *the movement defines itself against* — Oración de relativo sin *which* y con la preposición al final: *defines itself against (them)*. Es más natural que *against which the movement defines itself*.
 
 ## Questions

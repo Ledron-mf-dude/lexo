@@ -33,7 +33,7 @@ summary: Un ensayo sobre cómo las ciudades guardan la memoria: en los nombres d
 ## Grammar
 - absolute-clauses — the habits of residents *proving* more durable than the decisions of councils — Una construcción absoluta con sujeto propio (*the habits … proving*): = *because the habits prove…*
 - absolute-clauses — The pockmarked stone of a facade, *its scars carefully left unrepaired* — Una construcción absoluta con participio y sin *be*: la concisión del estilo literario, típica de las descripciones.
-- emphasis — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Inversión con los adjetivos al principio: el verbo *are* va delante de un sujeto largo.
+- fronting — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Inversión con los adjetivos al principio: el verbo *are* va delante de un sujeto largo.
 - noun-phrases-complex — the route the older residents take to avoid a square that was, within living memory, a place of fear — Un sintagma nominal con dos oraciones de relativo, una dentro de la otra; la primera va sin *which / that*.
 - ellipsis-substitution — vanishing as those who carry it *do* — *Do* en lugar de repetir el verbo: *as those who carry it vanish*.
 

@@ -33,7 +33,7 @@ summary: Ein Essay darüber, wie Städte sich erinnern: in Straßennamen, in Nar
 ## Grammar
 - absolute-clauses — the habits of residents *proving* more durable than the decisions of councils — Eine absolute Konstruktion mit eigenem Subjekt (*the habits … proving*): „wobei sich die Gewohnheiten … als beständiger erweisen“.
 - absolute-clauses — The pockmarked stone of a facade, *its scars carefully left unrepaired* — Eine absolute Konstruktion ohne *be*: knappe Schriftsprache, typisch für Beschreibungen.
-- emphasis — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Inversion mit Adjektiven am Satzanfang: *are* steht vor dem langen Subjekt.
+- fronting — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Inversion mit Adjektiven am Satzanfang: *are* steht vor dem langen Subjekt.
 - noun-phrases-complex — the route the older residents take to avoid a square that was, within living memory, a place of fear — Eine Nominalgruppe mit zwei Relativsätzen, von denen einer im anderen steckt. Beim ersten fehlt *which / that*, was im Deutschen nicht möglich ist.
 - ellipsis-substitution — vanishing as those who carry it *do* — *Do* statt einer Wiederholung des Verbs: *as those who carry it vanish*.
 

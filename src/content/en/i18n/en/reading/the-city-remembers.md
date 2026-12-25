@@ -33,7 +33,7 @@ summary: An essay on how cities keep their memory — in street names, scars on 
 ## Grammar
 - absolute-clauses — the habits of residents *proving* more durable than the decisions of councils — An absolute participle clause with its own subject (*the habits … proving*): = *because the habits prove…*
 - absolute-clauses — The pockmarked stone of a facade, *its scars carefully left unrepaired* — An absolute construction without a linking verb: a compact, literary style typical of descriptions.
-- emphasis — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Inversion with adjectives at the front: the verb *are* comes before a long subject.
+- fronting — *Less deliberate, and in some ways more eloquent, are* the marks the city did not intend to leave. — Inversion with adjectives at the front: the verb *are* comes before a long subject.
 - noun-phrases-complex — the route the older residents take to avoid a square that was, within living memory, a place of fear — A noun phrase with two clauses, one inside the other, with no *which / that* in the first one.
 - ellipsis-substitution — vanishing as those who carry it *do* — *Do* replaces the repeated verb: *as those who carry it vanish*.
 

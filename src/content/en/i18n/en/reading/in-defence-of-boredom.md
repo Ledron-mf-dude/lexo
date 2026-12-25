@@ -38,7 +38,7 @@ summary: An essay on why boredom, which we try so hard to escape, may be not an 
 ## Grammar
 - inversion-c2 — *Rarely is there* now a moment… that cannot be filled. — Inversion after a negative adverb at the start: *Rarely is there* instead of *There is rarely*. It gives a literary emphasis.
 - inversion-c2 — *Only when* that supply is interrupted *do we discover* what our own minds produce… — After *Only when…* the inversion moves to the main clause: *do we discover*.
-- formulaic-subjunctive — an apparatus for ensuring that no one *need* ever experience it — The subjunctive after *ensure that*: *need* with no -s. It sounds elevated and literary; the neutral form is *needs*.
+- need-dare — an apparatus for ensuring that no one *need* ever experience it — The modal verb *need*: no *-s* and no *to*, like *can* or *must*. It is used with a negative (*no one*). It sounds elevated and literary; the neutral form is *needs to*.
 - cleft-advanced — *It is in this state… that* unexpected connections are made — An it-cleft that focuses on a circumstance: in exactly this state.
 - non-finite-c2 — *To defend* the former *is not to make light of* the latter. — A to-infinitive as the subject and after *is*: defending the first kind does not mean treating the second as unimportant.
 

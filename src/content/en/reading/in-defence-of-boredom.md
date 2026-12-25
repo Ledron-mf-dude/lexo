@@ -48,7 +48,7 @@ Even so, the voluntary kind deserves a better reputation than it currently enjoy
 ## Граматика
 - inversion-c2 — *Rarely is there* now a moment… that cannot be filled. — Інверсія після заперечного прислівника на початку: *Rarely is there* замість *There is rarely*. Книжний наголос.
 - inversion-c2 — *Only when* that supply is interrupted *do we discover* what our own minds produce… — Після *Only when…* інверсія переходить у головне речення: *do we discover*.
-- formulaic-subjunctive — an apparatus for ensuring that no one *need* ever experience it — Subjunctive після *ensure that*: *need* без -s. Звучить піднесено-книжно; нейтрально — *needs*.
+- need-dare — an apparatus for ensuring that no one *need* ever experience it — Модальне *need*: без *-s* і без *to*, як *can* чи *must*. Уживається із запереченням (*no one*). Звучить піднесено-книжно; нейтрально — *needs to*.
 - cleft-advanced — *It is in this state… that* unexpected connections are made — Розщеплене речення з виділенням обставини: саме в цьому стані.
 - non-finite-c2 — *To defend* the former *is not to make light of* the latter. — Інфінітив як підмет і як іменна частина: «Захищати перше не означає применшувати друге».
 

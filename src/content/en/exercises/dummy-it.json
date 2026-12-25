@@ -136,12 +136,12 @@
    "q": "It ___ out that the restaurant was closed on Mondays.",
    "options": [
     "turned",
-    "came",
+    "ran",
     "found",
     "went"
    ],
    "answer": 0,
-   "why": "*It turned out that…* — виявилося. *came out*, *found out*, *went out* — інший зміст."
+   "why": "*It turned out that…* — виявилося. *ran out*, *found out*, *went out* — інший зміст."
   },
   {
    "id": "dummy-it-12",
@@ -207,7 +207,9 @@
     "morning"
    ],
    "answer": [
-    "I find it difficult to concentrate in the morning"
+    "I find it difficult to concentrate in the morning",
+    "In the morning I find it difficult to concentrate",
+    "In the morning, I find it difficult to concentrate"
    ],
    "why": "*find it difficult to* — формальне *it*."
   },
@@ -226,7 +228,9 @@
     "me"
    ],
    "answer": [
-    "I would appreciate it if you could help me"
+    "I would appreciate it if you could help me",
+    "If you could help me I would appreciate it",
+    "If you could help me, I would appreciate it"
    ],
    "why": "*I would appreciate it if…*"
   },

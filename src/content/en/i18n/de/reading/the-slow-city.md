@@ -38,7 +38,7 @@ summary: Die Bewegung der „langsamen Städte“: Kleinstädte, die sich bewuss
 - inversion-c2 — *Hardly had the twentieth century taught* towns… *when* a handful of them began to wonder… — Inversion nach *Hardly* mit Past Perfect und *when*: „Kaum hatte …, da …“. Verwechsle die Paare nicht: *Hardly / Scarcely … when*, aber *No sooner … than*.
 - conditionals-c2 — *Should the movement prove* durable, it will be because… — Bedingungssatz mit Inversion: *should* statt *If the movement proves*. Formell, wie deutsch „Sollte sich die Bewegung als … erweisen“.
 - double-negatives — *Not infrequently*, the people best placed… — Eine Litotes: Man verneint das Gegenteil (*not infrequently* = „nicht selten“, also recht oft). Das schwächt die Aussage ab und klingt ironisch.
-- cleft-advanced — it is a question of *who gets to set the pace, and for whom* — wh-Sätze nach *a question of*: Sie lenken den Blick vom Tempo selbst auf die Macht über das Tempo.
+- noun-clauses — it is a question of *who gets to set the pace, and for whom* — wh-Sätze nach *a question of*: Sie lenken den Blick vom Tempo selbst auf die Macht über das Tempo.
 - relative-clauses-advanced — the anonymous suburbs *the movement defines itself against* — Relativsatz ohne *which* und mit der Präposition am Ende: *defines itself against (them)*. Das klingt natürlicher als *against which the movement defines itself*.
 
 ## Questions
