@@ -58,12 +58,12 @@
       "q": "Ich verspreche dir: Ich ___ dich jeden Tag anrufen.",
       "options": [
         "werde",
-        "würde",
+        "wird",
         "bin",
         "habe"
       ],
       "answer": 0,
-      "why": "Обіцянка — Futur I: *werde* + інфінітив. *würde* — «подзвонив би», обіцянкою це не є; *bin* і *habe* з інфінітивом *anrufen* не поєднуються."
+      "why": "Обіцянка — Futur I: *werde* + інфінітив. *wird* — форма для *er, sie, es*, а не для *ich*; *bin* і *habe* з інфінітивом *anrufen* не поєднуються."
     },
     {
       "id": "werden-future-6",
@@ -176,7 +176,8 @@
       "answer": [
         "werden"
       ],
-      "why": "Підмет *die Tage* — множина, тому *werden*: «дні стають коротшими»."
+      "why": "Підмет *die Tage* — множина, тому *werden*: «дні стають коротшими».",
+      "hint": "(Präsens)"
     },
     {
       "id": "werden-future-15",
@@ -185,7 +186,8 @@
       "answer": [
         "werdet"
       ],
-      "why": "Форма для *ihr* — *werdet*, без зміни голосної."
+      "why": "Форма для *ihr* — *werdet*, без зміни голосної.",
+      "hint": "(Präsens)"
     },
     {
       "id": "werden-future-16",

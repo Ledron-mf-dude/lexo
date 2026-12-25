@@ -105,7 +105,7 @@ tags: [Passiv, wird gemacht, wird gebaut, werden gebaut, werden, Partizip II, vo
 
 - ✗ *Hier wird ein Haus bauen.* → ✓ *Hier wird ein Haus **gebaut**.*
 - ✗ *Hier baut sich eine neue Schule.* → ✓ *Hier **wird** eine neue Schule **gebaut**.* / *Hier **baut man** eine neue Schule.*
-- ✗ *Die Fenster wird heute geputzt.* → ✓ *Die Fenster **werden** heute geputzt.*
+- ✗ *Die Fenster wird heute geputzt.* → ✓ *Die Fenster **werden** heute geputzt.* / ***Das** Fenster wird heute geputzt.*
 - ✗ *Den Computer wird morgen repariert.* → ✓ ***Der** Computer wird morgen repariert.*
 - ✗ *In Österreich ist Deutsch gesprochen.* → ✓ *In Österreich **wird** Deutsch gesprochen.*
 - ✗ *Mich wird oft zu Partys eingeladen.* → ✓ ***Ich werde** oft zu Partys eingeladen.*

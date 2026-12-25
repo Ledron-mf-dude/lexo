@@ -31,7 +31,7 @@ tags: [deshalb, darum, deswegen, trotzdem, dann, danach, sonst, Konjunktionaladv
 
 - *Mein Auto ist kaputt, **deshalb** fahre ich mit dem Bus.* — Моя машина зламалася, тому я їду автобусом.
 - *Lea hat morgen eine Prüfung, **darum** lernt sie heute.* — У Леї завтра іспит, тому вона сьогодні вчиться.
-- *Das Hotel war zu teuer, **deswegen** haben wir privat gewohnt.* — Готель був задорогий, тому ми жили приватно.
+- *Das Hotel war zu teuer, **deswegen** haben wir bei Freunden gewohnt.* — Готель був задорогий, тому ми жили в друзів.
 
 ## Trotzdem — «все одно»
 
@@ -70,7 +70,7 @@ tags: [deshalb, darum, deswegen, trotzdem, dann, danach, sonst, Konjunktionaladv
 | weil | причину | у кінці | *Ich bleibe zu Hause, **weil** ich krank **bin**.* |
 | deshalb | наслідок | одразу після | *Ich bin krank, **deshalb** **bleibe** ich zu Hause.* |
 
-Із *denn* і *weil* спершу звучить наслідок, а потім причина; із *deshalb* — навпаки. Докладніше про перші два — «Сполучники: und, aber, oder, denn, sondern» і «Weil: чому? і дієслово в кінці».
+Із *denn* (і зазвичай із *weil*) спершу звучить наслідок, а потім причина; із *deshalb* — навпаки. Докладніше про перші два — «Сполучники: und, aber, oder, denn, sondern» і «Weil: чому? і дієслово в кінці».
 
 ## Як вибрати
 
@@ -95,6 +95,6 @@ tags: [deshalb, darum, deswegen, trotzdem, dann, danach, sonst, Konjunktionaladv
 - ✗ *Zuerst essen wir, dann wir gehen ins Kino.* → ✓ *Zuerst essen wir, dann **gehen wir** ins Kino.*
 - ✗ *Beeil dich, sonst du verpasst den Bus.* → ✓ *Beeil dich, sonst **verpasst du** den Bus.*
 - ✗ *Es regnet, aber gehen wir spazieren.* → ✓ *Es regnet, aber **wir gehen** spazieren.* (aber місця не займає)
-- ✗ *Ich bleibe zu Hause, deshalb ich krank bin.* → ✓ *Ich bleibe zu Hause, **weil** ich krank bin.* (це причина)
-- ✗ *Ich habe Hunger, deshalb ich etwas esse.* → ✓ *Ich habe Hunger, deshalb **esse ich** etwas.*
+- ✗ *Ich bleibe zu Hause, deshalb ich krank bin.* → ✓ *Ich bleibe zu Hause, **weil** ich krank bin.* / *Ich bleibe zu Hause, **denn** ich bin krank.* (це причина)
+- ✗ *Ich habe Hunger, deshalb ich etwas esse.* → ✓ *Ich habe Hunger, deshalb **esse ich** etwas.* / *Ich habe Hunger, ich esse **deshalb** etwas.*
 - ✗ *Das Auto ist kaputt, denn fahre ich mit dem Bus.* → ✓ *Das Auto ist kaputt, **deshalb** fahre ich mit dem Bus.* / *Das Auto ist kaputt, **darum** fahre ich mit dem Bus.* / *Das Auto ist kaputt, **deswegen** fahre ich mit dem Bus.*

@@ -55,6 +55,8 @@ tags: [gegenüber, entlang, vorbei, vorbeigehen, bis zu, bis zur, über, durch, 
 - *Wir gehen **den Fluss entlang**.* — Ми йдемо вздовж річки. (der Fluss)
 - *Fahren Sie immer **diesen Weg entlang**.* — Їдьте весь час цією дорогою.
 
+Інколи *entlang* стоїть і перед іменником, але тоді відмінок інший: ***entlang der** Straße*. Для опису дороги запам'ятайте перший варіант.
+
 ## An der Kirche vorbei
 
 **An** + **Dativ** + **vorbei** — «повз»:

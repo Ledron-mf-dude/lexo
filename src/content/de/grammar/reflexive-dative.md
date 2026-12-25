@@ -70,7 +70,7 @@ tags: [mir, dir, sich, sich die Hände waschen, sich die Zähne putzen, sich etw
 
 ## Місце займенника в реченні
 
-Займенник стоїть близько до дієслова, перед річчю: *Ich putze **mir** jeden Abend die Zähne.* У питанні й після іншого слова на початку він іде за підметом: *Wäschst **du dir** die Hände? Heute kaufe **ich mir** ein Eis.*
+Займенник стоїть близько до дієслова, перед річчю-іменником: *Ich putze **mir** jeden Abend die Zähne.* У питанні й після іншого слова на початку він іде за підметом: *Wäschst **du dir** die Hände? Heute kaufe **ich mir** ein Eis.*
 
 ## Як вибрати
 

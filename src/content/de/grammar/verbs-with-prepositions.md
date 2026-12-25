@@ -78,8 +78,8 @@ tags: [warten auf, denken an, sich freuen auf, sich freuen über, sprechen über
 
 ## Типові помилки
 
-- ✗ *Ich warte den Bus.* → ✓ *Ich warte **auf** den Bus.*
-- ✗ *Wir warten für dich.* → ✓ *Wir warten **auf** dich.*
+- ✗ *Ich warte an der Haltestelle den Bus.* → ✓ *Ich warte an der Haltestelle **auf** den Bus.*
+- ✗ *Beeil dich, wir warten schon für dich!* → ✓ *Beeil dich, wir warten schon **auf** dich!*
 - ✗ *Er denkt oft von seiner Familie.* → ✓ *Er denkt oft **an seine** Familie.*
 - ✗ *Tom interessiert sich mit Musik.* → ✓ *Tom interessiert sich **für** Musik.*
 - ✗ *Ich träume über ein Haus am Meer.* → ✓ *Ich träume **von einem** Haus am Meer.*

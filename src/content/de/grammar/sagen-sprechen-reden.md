@@ -16,7 +16,7 @@ tags: [sagen, sprechen, reden, erzählen, sich unterhalten, gesagt, gesprochen, 
 - ***Sag mir** bitte, wo du bist.* — Скажи мені, будь ласка, де ти.
 - *Was hast du **gesagt**?* — Що ти сказав?
 
-Сталі сполуки: *Guten Tag **sagen**, die Wahrheit **sagen**, Ja oder Nein **sagen**, die Meinung **sagen***.
+Сталі сполуки: *Guten Tag **sagen**, die Wahrheit **sagen**, Ja oder Nein **sagen**, seine Meinung **sagen***.
 
 ## Sprechen: мова й розмова
 

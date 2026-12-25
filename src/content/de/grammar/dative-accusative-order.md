@@ -64,6 +64,8 @@ tags: [geben, schenken, zeigen, schicken, bringen, kaufen, erklären, empfehlen,
 - *Ich schicke **sie dir** morgen.* — Я надішлю її тобі завтра. (die E-Mail)
 - *Er hat **es uns** erklärt.* — Він нам це пояснив.
 
+Це правило для *es, ihn, sie*. Вказівне **das** («це»), навпаки, стоїть після Dativ: *Erklär mir **das**!* — Поясни мені це!
+
 | Додатки | Порядок | Приклад |
 | --- | --- | --- |
 | іменник + іменник | Dativ, Akkusativ | *dem Kind das Buch* |

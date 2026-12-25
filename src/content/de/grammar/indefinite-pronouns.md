@@ -97,7 +97,7 @@ tags: [jemand, niemand, etwas, nichts, alle, alles, einige, irgendwo, хтось
 
 ## Типові помилки
 
-- ✗ *Niemand hat nicht angerufen.* → ✓ ***Niemand** hat angerufen.*
+- ✗ *Es war ganz ruhig, niemand hat nicht angerufen.* → ✓ *Es war ganz ruhig, **niemand** hat angerufen.*
 - ✗ *Es ist so laut, ich habe nichts nicht verstanden.* → ✓ *Es ist so laut, ich habe **nichts** verstanden.*
 - ✗ *Ich bin neu und kenne hier nicht jemanden.* → ✓ *Ich bin neu und kenne hier **niemanden**.* / *Ich bin neu und kenne hier **niemand**.*
 - ✗ *Alles sind schon da, wir können essen.* → ✓ ***Alle** sind schon da, wir können essen.*

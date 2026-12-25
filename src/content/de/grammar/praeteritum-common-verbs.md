@@ -66,7 +66,7 @@ tags: [ging, kam, sagte, machte, gab, fand, wusste, dachte, sah, blieb, fuhr, st
 - *Ich **wusste** die Antwort nicht.* — Я не знав відповіді.
 - *Oma **dachte** oft an uns.* — Бабуся часто думала про нас.
 
-Так само поводяться *konnte*, *musste*, *wollte* — у «Präteritum модальних дієслів: konnte, musste, wollte».
+Схожі на них і форми *konnte*, *musste*, *wollte* — у «Präteritum модальних дієслів: konnte, musste, wollte».
 
 ## Префікс у кінці: Er stand auf
 

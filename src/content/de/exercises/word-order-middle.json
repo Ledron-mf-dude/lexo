@@ -42,15 +42,15 @@
     {
       "id": "word-order-middle-4",
       "type": "choice",
-      "q": "Ich habe ___ getroffen.",
+      "q": "Das Kleid ist neu. Ich habe ___ gekauft.",
       "options": [
-        "ihn gestern im Park",
-        "gestern im Park ihn",
-        "im Park gestern ihn",
-        "im Park ihn gestern"
+        "es gestern in Köln",
+        "gestern in Köln es",
+        "in Köln gestern es",
+        "in Köln es gestern"
       ],
       "answer": 0,
-      "why": "Займенник *ihn* стоїть одразу після *habe*, далі час (*gestern*) і місце (*im Park*). У кінці середини речення займенник не ставлять."
+      "why": "Займенник *es* стоїть одразу після *habe*, далі час (*gestern*) і місце (*in Köln*). Після часу чи місця *es* не ставлять."
     },
     {
       "id": "word-order-middle-5",

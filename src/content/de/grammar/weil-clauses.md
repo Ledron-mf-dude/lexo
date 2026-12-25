@@ -83,9 +83,9 @@ tags: [weil, denn, da, warum, Nebensatz, Verb am Ende, дієслово в кі�
 - ✗ *Ich bleibe zu Hause, weil ich bin krank.* → ✓ *Ich bleibe zu Hause, weil ich krank **bin**.* / *Ich bleibe zu Hause, **denn** ich bin krank.*
 - ✗ *Ich komme nicht, weil ich muss arbeiten.* → ✓ *Ich komme nicht, weil ich arbeiten **muss**.* / *Ich komme nicht, **denn** ich muss arbeiten.*
 - ✗ *Ich komme nicht, weil ich muss lernen heute.* → ✓ *Ich komme nicht, weil ich heute lernen **muss**.* / *Ich komme nicht, **denn** ich muss heute lernen.*
-- ✗ *Sie ist traurig, weil er ist gefahren nach Hause.* → ✓ *Sie ist traurig, weil er nach Hause gefahren **ist**.*
-- ✗ *Ich bin müde, weil ich früh stehe auf.* → ✓ *Ich bin müde, weil ich früh **aufstehe**.*
-- ✗ *Er lernt Deutsch, weil wohnt er in Köln.* → ✓ *Er lernt Deutsch, weil **er** in Köln **wohnt**.*
+- ✗ *Sie ist traurig, weil er ist gefahren nach Hause.* → ✓ *Sie ist traurig, weil er nach Hause gefahren **ist**.* / *Sie ist traurig, **denn** er ist nach Hause gefahren.*
+- ✗ *Ich bin müde, weil ich früh stehe auf.* → ✓ *Ich bin müde, weil ich früh **aufstehe**.* / *Ich bin müde, **denn** ich stehe früh auf.*
+- ✗ *Er lernt Deutsch, weil wohnt er in Köln.* → ✓ *Er lernt Deutsch, weil **er** in Köln **wohnt**.* / *Er lernt Deutsch, **denn** er wohnt in Köln.*
 - ✗ *Wir essen jetzt, denn wir Hunger haben.* → ✓ *Wir essen jetzt, denn wir **haben** Hunger.* / *Wir essen jetzt, **weil** wir Hunger haben.*
-- ✗ *Ich kaufe das nicht, weil es teuer.* → ✓ *Ich kaufe das nicht, weil es teuer **ist**.*
+- ✗ *Ich kaufe das nicht, weil es teuer.* → ✓ *Ich kaufe das nicht, weil es teuer **ist**.* / *Ich kaufe das nicht, **denn** es ist teuer.*
 - ✗ *Tom ist froh, weil er hat eine neue Wohnung.* → ✓ *Tom ist froh, weil er eine neue Wohnung **hat**.* / *Tom ist froh, **denn** er hat eine neue Wohnung.*

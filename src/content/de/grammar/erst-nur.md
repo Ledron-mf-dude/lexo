@@ -59,6 +59,6 @@ tags: [erst, nur, erst um acht, erst zehn, schon, nur noch, zuerst, лише, т
 - ✗ *Es ist nur sieben Uhr, wir haben noch Zeit.* → ✓ *Es ist **erst** sieben Uhr, wir haben noch Zeit.*
 - ✗ *Ich bin müde, ich bin nur um zwei Uhr nachts nach Hause gekommen.* → ✓ *Ich bin müde, ich bin **erst** um zwei Uhr nachts nach Hause gekommen.* (пізніше, ніж звичайно)
 - ✗ *Mein Sohn ist nur drei Jahre alt und geht noch nicht zur Schule.* → ✓ *Mein Sohn ist **erst** drei Jahre alt und geht noch nicht zur Schule.*
-- ✗ *Ich habe erst einen Bruder und keine Schwester.* → ✓ *Ich habe **nur** einen Bruder und keine Schwester.*
+- ✗ *Das Brot ist billig, es kostet erst zwei Euro.* → ✓ *Das Brot ist billig, es kostet **nur** zwei Euro.*
 - ✗ *Schnell, wir haben erst noch fünf Minuten!* → ✓ *Schnell, wir haben **nur noch** fünf Minuten!*
 - ✗ *Erst Anna weiß das, alle anderen nicht.* → ✓ ***Nur** Anna weiß das, alle anderen nicht.*

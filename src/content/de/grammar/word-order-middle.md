@@ -96,7 +96,7 @@ tags: [tekamolo, Mittelfeld, temporal, kausal, modal, lokal, nicht, Wortstellung
 - ✗ *Ich muss nach Köln morgen fahren.* → ✓ *Ich muss **morgen nach Köln** fahren.*
 - ✗ *Wir wollen ins Kino heute Abend gehen.* → ✓ *Wir wollen **heute Abend ins Kino** gehen.*
 - ✗ *Ich habe getroffen ihn gestern im Park.* → ✓ *Ich habe **ihn gestern** im Park **getroffen**.*
-- ✗ *Ich rufe morgen dich an.* → ✓ *Ich rufe **dich morgen** an.*
+- ✗ *Ich habe gestern es gekauft.* → ✓ *Ich habe **es gestern** gekauft.* / *Gestern habe **ich es** gekauft.*
 - ✗ *Ich nicht gehe heute zur Arbeit.* → ✓ *Ich gehe heute **nicht** zur Arbeit.*
 - ✗ *Er hat den Brief gelesen nicht.* → ✓ *Er hat den Brief **nicht** gelesen.*
 - ✗ *Wir fahren am Sonntag ins Museum nicht.* → ✓ *Wir fahren am Sonntag **nicht** ins Museum.*

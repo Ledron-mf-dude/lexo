@@ -19,7 +19,7 @@ tags: [um zu, zum, wozu, damit, Finalsatz, Ziel, щоб, навіщо, мета]
 - Перед *um* завжди стоїть **кома**.
 - Після *um* **немає підмета**: хто діє, зрозуміло з головного речення. *Ich spare Geld, um …* — машину теж купую я.
 - Усі додатки, час і місце стоять **між** *um* і *zu*.
-- *Nicht* — перед другою частиною: *Ich nehme ein Taxi, um **nicht** zu spät **zu kommen**.* — Я беру таксі, щоб не запізнитися.
+- *Nicht* теж стоїть після *um*, перед тим, що заперечуємо: *Ich nehme ein Taxi, um **nicht** zu spät **zu kommen**.* — Я беру таксі, щоб не запізнитися.
 
 Речення мети може стояти першим. Тоді після коми йде дієслово: ***Um** Geld **zu** sparen, **koche** ich zu Hause.* — Щоб заощадити, я готую вдома.
 
@@ -29,7 +29,7 @@ tags: [um zu, zum, wozu, damit, Finalsatz, Ziel, щоб, навіщо, мета]
 
 - *einkaufen* → *Ich fahre in die Stadt, um **einzukaufen**.* — Я їду в місто, щоб зробити покупки.
 - *anrufen* → *Er geht in den Flur, um seine Mutter **anzurufen**.* — Він іде в коридор, щоб подзвонити мамі.
-- *aufstehen* → *Ich gehe früh ins Bett, um früh **aufzustehen**.* — Я рано лягаю, щоб рано встати.
+- *aufstehen* → *Ich stelle den Wecker, um früh **aufzustehen**.* — Я ставлю будильник, щоб рано встати.
 
 Те саме *zu* є і в реченнях без *um* — див. «Zu + інфінітив: Ich habe vor zu kommen».
 
@@ -85,7 +85,7 @@ tags: [um zu, zum, wozu, damit, Finalsatz, Ziel, щоб, навіщо, мета]
 ## Типові помилки
 
 - ✗ *Ich lerne Deutsch, um zu in Berlin arbeiten.* → ✓ *Ich lerne Deutsch, um in Berlin **zu arbeiten**.*
-- ✗ *Ich spare Geld, für ein Auto zu kaufen.* → ✓ *Ich spare Geld, **um** ein Auto zu kaufen.*
+- ✗ *Ich spare Geld, für ein Auto zu kaufen.* → ✓ *Ich spare Geld, **um** ein Auto zu kaufen.* / *Ich spare Geld **für ein Auto**.*
 - ✗ *Wir fahren in die Stadt, um zu einkaufen.* → ✓ *Wir fahren in die Stadt, um **einzukaufen**.*
 - ✗ *Er geht nach draußen, um seine Frau zu anrufen.* → ✓ *Er geht nach draußen, um seine Frau **anzurufen**.*
 - ✗ *Sie lernt viel, um sie eine gute Note zu bekommen.* → ✓ *Sie lernt viel, **um eine** gute Note zu bekommen.* (після um немає підмета)

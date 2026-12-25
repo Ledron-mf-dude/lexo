@@ -100,11 +100,11 @@
       "options": [
         "Alle",
         "Alles",
-        "Alle die",
+        "Jede",
         "Allen"
       ],
       "answer": 0,
-      "why": "Перед іменником у множині — *alle*, без артикля *die*. *Alles* стоїть саме й означає «усе», *Allen* — Dativ."
+      "why": "Перед іменником у множині — *alle*, без артикля *die*. *Alles* стоїть саме й означає «усе», *Jede* буває лише з одниною, *Allen* — Dativ."
     },
     {
       "id": "indefinite-pronouns-9",
@@ -189,9 +189,10 @@
       "q": "___ hat angerufen, aber ich weiß nicht, wer.",
       "answer": [
         "Jemand",
-        "Irgendjemand"
+        "Irgendjemand",
+        "Irgendwer"
       ],
-      "why": "Телефонувала людина, але невідомо яка: *Jemand*. Дієслово в однині — *hat*. *Irgendjemand* теж правильно.",
+      "why": "Телефонувала людина, але невідомо яка: *Jemand*. Дієслово в однині — *hat*. *Irgendjemand* і розмовне *Irgendwer* теж правильні.",
       "hint": "(хтось)"
     },
     {
@@ -201,7 +202,8 @@
       "answer": [
         "haben"
       ],
-      "why": "*Alle* — «усі», множина, тому *haben*. Однина була б після *alles* або *jemand*."
+      "why": "*Alle* — «усі», множина, тому *haben*. Однина була б після *alles* або *jemand*.",
+      "hint": "(Perfekt)"
     },
     {
       "id": "indefinite-pronouns-17",
@@ -278,9 +280,10 @@
         "da"
       ],
       "answer": [
-        "Sind alle Gäste schon da"
+        "Sind alle Gäste schon da",
+        "Sind schon alle Gäste da"
       ],
-      "why": "*alle Gäste* — множина без артикля, тому дієслово *Sind*.",
+      "why": "*alle Gäste* — множина без артикля, тому дієслово *Sind*. *schon* може стояти й перед *alle Gäste*.",
       "hint": "Усі гості вже тут?"
     },
     {

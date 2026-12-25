@@ -87,7 +87,7 @@ tags: [vor, seit, in, ab, bis, bis zum, während, nach, zwischen, vor zwei Jahre
 ## Пастки перекладу
 
 - «Два роки тому» — ***vor** zwei Jahren*: *vor* стоїть попереду, а множина в Dativ має *-n*.
-- «Я вчу німецьку вже рік» — *Ich lerne **seit** einem Jahr Deutsch*: дієслово в Präsens, *schon* можна додати, але *seit* потрібне.
+- «Я вчу німецьку вже рік» — *Ich lerne **seit** einem Jahr Deutsch*: дієслово в Präsens, українське «вже» — це *seit*, а *schon* можна додати: *schon **seit** einem Jahr*.
 - «Через п'ять хвилин» — ***in** fünf Minuten*. *Durch* і *über* тут не підходять: *durch* — це «крізь».
 - «До вечора» — *bis **zum** Abend*, але «до п'ятниці» — *bis Freitag*.
 - «З понеділка» — ***seit** Montag* (уже триває) або ***ab** Montag* (ще почнеться).

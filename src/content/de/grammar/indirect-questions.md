@@ -58,7 +58,7 @@ tags: [ob, wo, wann, warum, wissen Sie, können Sie mir sagen, ich weiß nicht, 
 
 - Після *ich weiß nicht, ich frage, ich bin nicht sicher* зазвичай стоїть *ob*: відповіді ще немає.
 - Після *ich weiß, ich glaube, ich hoffe, ich bin sicher* — *dass* (див. «Dass: Ich glaube, dass du recht hast»).
-- Українське «якщо» — завжди *wenn*. Але в розмові ми іноді кажемо «спитай, якщо він має час», маючи на увазі «чи»; німецькою тут лише *ob*: *Frag ihn, **ob** er Zeit hat.*
+- Українське «якщо» — це *wenn*, а не *ob*. Але в розмові ми іноді кажемо «спитай, якщо він має час», маючи на увазі «чи»; німецькою тут лише *ob*: *Frag ihn, **ob** er Zeit hat.*
 
 ## Як вибрати
 
@@ -83,7 +83,7 @@ tags: [ob, wo, wann, warum, wissen Sie, können Sie mir sagen, ich weiß nicht, 
 - ✗ *Ich weiß nicht, kommt Anna heute.* → ✓ *Ich weiß nicht, **ob** Anna heute **kommt**.*
 - ✗ *Ich frage ihn, dass er Zeit hat.* → ✓ *Ich frage ihn, **ob** er Zeit hat.*
 - ✗ *Ich bin nicht sicher, wenn das richtig ist.* → ✓ *Ich bin nicht sicher, **ob** das richtig ist.*
-- ✗ *Ich weiß nicht, ob wann der Kurs beginnt.* → ✓ *Ich weiß nicht, **wann** der Kurs beginnt.*
+- ✗ *Ich weiß nicht, ob wann der Kurs beginnt.* → ✓ *Ich weiß nicht, **wann** der Kurs beginnt.* / *Ich weiß nicht, **ob** der Kurs beginnt.*
 - ✗ *Weißt du, wann fängt der Film an?* → ✓ *Weißt du, wann der Film **anfängt**?*
 - ✗ *Ich weiß nicht, was soll ich machen.* → ✓ *Ich weiß nicht, was ich machen **soll**.*
 - ✗ *Sie fragt, ob ich habe Hunger.* → ✓ *Sie fragt, ob ich Hunger **habe**.*

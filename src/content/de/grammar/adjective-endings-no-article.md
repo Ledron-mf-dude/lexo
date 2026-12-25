@@ -20,7 +20,7 @@ tags: [kalter Kaffee, kaltes Wasser, frische Milch, gute Freunde, viele neue, zw
 
 - ***Kalter** Kaffee schmeckt mir nicht.* — Холодна кава мені не смакує. (Nominativ)
 - *Ich trinke gern **kalten** Kaffee.* — Я люблю холодну каву. (Akkusativ)
-- *Wasch die Hände mit **warmem** Wasser!* — Помий руки теплою водою! (Dativ)
+- *Wasch dir die Hände mit **warmem** Wasser!* — Помий руки теплою водою! (Dativ)
 - *Ich esse Brot mit **frischer** Butter.* — Я їм хліб зі свіжим маслом. (Dativ, *die Butter*)
 
 Так само у звертаннях: ***Lieber** Tom*, ***Liebe** Anna*, ***Liebe** Freunde*.

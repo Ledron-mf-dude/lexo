@@ -58,7 +58,7 @@ tags: [größeres, der größte, am größten, der beste, höher, näher, nächs
 - *heiß* → *der **heißeste** Tag* — найспекотніший день
 - *interessant* → *das **interessanteste** Buch* — найцікавіша книжка
 
-Головний виняток — *groß*: *der **größte** Park*, без *-e-*.
+Головний виняток — *groß*: *der **größte** Park*, без *-e-*. Не потребують *-e-* і прикметники на *-end*: *spannend* → *der **spannendste** Film* — найцікавіший фільм.
 
 ## Gut, viel, hoch, nah, teuer
 

@@ -42,7 +42,7 @@
     {
       "id": "prepositions-time-more-4",
       "type": "choice",
-      "q": "Lukas ist im Juni nach Köln gekommen, aber ___ einer Woche war er schon wieder weg.",
+      "q": "Lukas ist im Juni nach Köln gekommen, aber schon ___ einer Woche war er wieder weg.",
       "options": [
         "nach",
         "in",
@@ -89,7 +89,7 @@
         "den Essen"
       ],
       "answer": 0,
-      "why": "*Während* + Genitiv: *das Essen → des Essens*. *das Essen* — Nominativ або Akkusativ, а форм *dem Essens* і *den Essen* для цього слова немає."
+      "why": "*Während* + Genitiv: *das Essen → des Essens*. *das Essen* — Nominativ або Akkusativ, *dem Essens* змішує Dativ і Genitiv, а *den* — не артикль Genitiv."
     },
     {
       "id": "prepositions-time-more-8",
@@ -275,7 +275,8 @@
       ],
       "answer": [
         "In einem Monat fahren wir nach Wien",
-        "Wir fahren in einem Monat nach Wien"
+        "Wir fahren in einem Monat nach Wien",
+        "Nach Wien fahren wir in einem Monat"
       ],
       "why": "Від зараз уперед — *in* + Dativ: *in einem Monat*. Якщо час на початку, підмет стоїть після дієслова.",
       "hint": "Через місяць ми їдемо до Відня."

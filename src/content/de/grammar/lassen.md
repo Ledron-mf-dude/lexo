@@ -75,7 +75,7 @@ tags: [lassen, lässt, lasse, lass, lass uns, reparieren lassen, sich die Haare 
 
 ## Інфінітив без zu, у кінці
 
-Після *lassen* інфінітив стоїть **без zu**, як після модальних дієслів, і завжди в кінці речення:
+Після *lassen* інфінітив стоїть **без zu**, як після модальних дієслів, і в кінці речення. У підрядному реченні останнім іде саме *lassen*, а інфінітив — перед ним:
 
 - *Er **lässt** heute sein Fahrrad **reparieren**.*
 - *Er **lässt** sein Fahrrad heute **nicht reparieren**.*
@@ -103,10 +103,10 @@ tags: [lassen, lässt, lasse, lass, lass uns, reparieren lassen, sich die Haare 
 - ✗ *Er lasst das Auto reparieren.* → ✓ *Er **lässt** das Auto reparieren.*
 - ✗ *Ich lasse das Auto zu reparieren.* → ✓ *Ich lasse das Auto **reparieren**.*
 - ✗ *Lass mir bitte schlafen!* → ✓ *Lass **mich** bitte schlafen!*
-- ✗ *Lass wir ins Kino gehen!* → ✓ *Lass **uns** ins Kino gehen!*
+- ✗ *Lass wir ins Kino gehen!* → ✓ *Lass **uns** ins Kino gehen!* / ***Lasst uns** ins Kino gehen!*
 - ✗ *Ich lasse reparieren meine Uhr.* → ✓ *Ich lasse meine Uhr **reparieren**.*
 - ✗ *Ich habe mein Handy im Bus gelasst.* → ✓ *Ich habe mein Handy im Bus **gelassen**.*
 - ✗ *Heute lasse ich allein zu Hause, ich bin müde.* → ✓ *Heute **bleibe** ich allein zu Hause, ich bin müde.*
 - ✗ *Ich lasse mich beim Friseur die Haare schneiden.* → ✓ *Ich lasse **mir** beim Friseur die Haare schneiden.* / *Ich lasse **mir** die Haare beim Friseur schneiden.*
 - ✗ *Ich muss mein Fahrrad lassen reparieren.* → ✓ *Ich muss mein Fahrrad **reparieren lassen**.*
-- ✗ *Wir lassen die Fenster geputzt.* → ✓ *Wir lassen die Fenster **putzen**.*
+- ✗ *Wir lassen die Fenster von einer Firma geputzt.* → ✓ *Wir lassen die Fenster von einer Firma **putzen**.*
