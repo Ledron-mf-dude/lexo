@@ -10,6 +10,10 @@ const base = process.env.VITE_BASE ?? '/lexo/'
 // https://vite.dev/config/
 export default defineConfig({
   base,
+  // Agents' worktrees in .claude/ are whole copies of the project: without these two lines the dev server scans each
+  // copy's index.html for dependencies and watches every file in them.
+  optimizeDeps: { entries: ['index.html'] },
+  server: { watch: { ignored: ['**/.claude/**'] } },
   build: {
     // The full-text search chunk holds the plain text of every article (~800 kB, ~230 kB gzipped); it loads on the first search query only.
     chunkSizeWarningLimit: 1000,

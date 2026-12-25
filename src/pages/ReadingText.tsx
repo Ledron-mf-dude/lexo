@@ -221,16 +221,23 @@ function Sentence({ text, glossary, mine, onPick }: { text: string; glossary: Gl
       onPick({ surface, term, sentence: text, entry, known })
     }
     return (
-      <button
+      // A span, not a button: a button is always an inline block, and a line may then break before the full stop after it.
+      <span
         key={i}
-        type="button"
+        role="button"
+        tabIndex={0}
         onClick={pick}
-        className={`rounded-sm text-left transition-colors hover:bg-white/10 ${
+        onKeyDown={(e) => {
+          if (e.key !== 'Enter' && e.key !== ' ') return
+          e.preventDefault()
+          pick()
+        }}
+        className={`rounded-sm transition-colors hover:bg-white/10 ${
           known ? 'text-good' : ''
-        } ${entry ? 'underline decoration-accent/60 decoration-dotted decoration-2 underline-offset-[0.375rem]' : ''} ${stop ? 'cursor-text' : ''}`}
+        } ${entry ? 'underline decoration-accent/60 decoration-dotted decoration-2 underline-offset-[0.375rem]' : ''} ${stop ? 'cursor-text' : 'cursor-pointer'}`}
       >
         {t.text}
-      </button>
+      </span>
     )
   })
 }

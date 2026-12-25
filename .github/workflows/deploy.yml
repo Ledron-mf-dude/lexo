@@ -24,6 +24,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Catalogs, content and every translation layer: a broken one must not reach the site.
+      - run: npm run check
+      - run: npm run lint
       - run: npm run build
         env:
           # The app is served from https://<user>.github.io/<repo>/

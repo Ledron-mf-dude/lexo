@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { useLocation } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import DailyGoal from '../components/DailyGoal'
 import Session from '../components/practice/Session'
 import TagPicker from '../components/TagPicker'
@@ -15,6 +15,7 @@ import { t, type MessageKey } from '../i18n'
 import { tr } from '../i18n/react'
 import { matchesLevel, useWordLevels, WORD_LEVELS, type LevelFilter } from '../lib/wordLevels'
 import { practiceSettingsPref } from '../lib/prefs'
+import { hasGrammar, hasReading, lp } from '../lib/lang'
 
 // Listening needs speech synthesis and speaking needs speech recognition; browsers without them do not show those exercises.
 const SPOKEN_EXERCISES = ALL_EXERCISES.filter((e) => ((e.value !== 'listen' && e.value !== 'dictation') || canSpeak) && (e.value !== 'speak' || canRecognize))
@@ -150,6 +151,34 @@ export default function Practice() {
   function start() {
     const picked = pickWords(pool, progressById, config)
     if (picked.length > 0) setRunning(picked)
+  }
+
+  // No word of this language yet (a new device, or a language just chosen): say what to do instead of four empty tiles.
+  if (words.data && words.data.length === 0) {
+    return (
+      <section className="mx-auto max-w-6xl space-y-6">
+        <h1 className="text-2xl font-light tracking-tight sm:text-3xl">{t('nav.practice')}</h1>
+        <div className="glass space-y-4 rounded-3xl p-6 sm:p-8 lg:mx-auto lg:max-w-xl">
+          <h2 className="text-xl font-light">{t('practice.first.title')}</h2>
+          <p className="text-white/60">{t('practice.first.text')}</p>
+          <div className="flex flex-wrap gap-2">
+            <Link to="/words" className="btn-primary">
+              {t('practice.first.add')}
+            </Link>
+            {hasGrammar && (
+              <Link to={lp('/grammar')} className="btn-ghost">
+                {t('nav.grammar')}
+              </Link>
+            )}
+            {hasReading && (
+              <Link to={lp('/reading')} className="btn-ghost">
+                {t('nav.reading')}
+              </Link>
+            )}
+          </div>
+        </div>
+      </section>
+    )
   }
 
   const wordCount = Math.min(available, config.limit)
