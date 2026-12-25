@@ -33,4 +33,4 @@ summary: Lea writes to a friend about her weekend: football in the park, the cin
 ? Wie war der Film?
 = *Der Film war lustig, aber ein bisschen zu lang.* — funny, but a bit too long.
 ? Wer hat am Mittwoch Geburtstag?
-= *Am Nachmittag hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* — *sie* here means Lea’s gran.
+= *Am Abend hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* — *sie* here means Lea’s gran.

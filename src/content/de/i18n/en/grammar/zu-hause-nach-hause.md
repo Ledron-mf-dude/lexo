@@ -46,7 +46,7 @@ The form **Hause** with *-e* exists only in these three phrases. When you mean t
 - *In diesem **Haus** wohnen zehn Familien.* — Ten families live in this building.
 - *Es regnet, gehen wir **ins Haus**!* — It’s raining, let’s go inside!
 
-*im Haus* means “in the house, indoors”, not “at home” in the sense of “not at work, not out”. Write *zu Hause* and *nach Hause* as two words, with a capital *H*: *Hause* is a noun.
+*im Haus* means “in the house, indoors”, not “at home” in the sense of “not at work, not out”. Write *zu Hause* and *nach Hause* as two words, with a capital *H*: *Hause* is a noun. The one-word spelling (*zuhause*, *nachhause*) is also allowed.
 
 ## How to choose
 

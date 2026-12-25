@@ -45,7 +45,7 @@ tags: [zu Hause, nach Hause, von zu Hause, das Haus, im Haus, ins Haus, вдом
 - *In diesem **Haus** wohnen zehn Familien.* — У цьому будинку живуть десять сімей.
 - *Es regnet, gehen wir **ins Haus**!* — Дощ, ходімо в дім (усередину)!
 
-*im Haus* — «у будинку, всередині», а не «вдома» в значенні «не на роботі, не в місті». Пишіть *zu Hause* і *nach Hause* окремо і з великої *H*: *Hause* — іменник.
+*im Haus* — «у будинку, всередині», а не «вдома» в значенні «не на роботі, не в місті». Пишіть *zu Hause* і *nach Hause* окремо і з великої *H*: *Hause* — іменник. Написання разом (*zuhause*, *nachhause*) теж допустиме.
 
 ## Як вибрати
 

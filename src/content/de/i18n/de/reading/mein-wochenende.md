@@ -33,4 +33,4 @@ summary: Lea schreibt einer Freundin von ihrem Wochenende: Fußball im Park, Kin
 ? Wie war der Film?
 = *Der Film war lustig, aber ein bisschen zu lang.*
 ? Wer hat am Mittwoch Geburtstag?
-= *Am Nachmittag hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* – *sie* meint hier Leas Oma.
+= *Am Abend hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* – *sie* meint hier Leas Oma.
