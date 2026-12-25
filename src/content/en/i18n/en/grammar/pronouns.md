@@ -51,7 +51,6 @@ To check, take away the other person. *Anna and (I / me) are friends.* → *(I /
 
 For *you, one, they* meaning “people in general”, see [“Generic pronouns: you, one, they, people”](/grammar/generic-pronouns).
 
-
 When you do not know a person’s gender, or it does not matter, `they / their / them` are used for one person too: *Someone left **their** umbrella.* / *Ask your doctor — **they** will explain.* The verb is still plural: *they **are***. See [“Something, anything, nobody, everyone…”](/grammar/indefinite-pronouns).
 
 ## You, it, they

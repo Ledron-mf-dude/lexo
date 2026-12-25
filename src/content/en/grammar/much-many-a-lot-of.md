@@ -75,7 +75,7 @@ tags: [much, many, a lot of, lots of, a lot, how much, how many, too much, too m
 - *"How **many** do you need?" — "Not **many**."*
 - *I like it **very much** / **a lot**.*
 
-`Very much` і `a lot` стоять **після** додатка: *I like this song **very much*** (не *I very much like* у розмові й не *I very like*).
+`Very much` і `a lot` стоять **після** додатка: *I like this song **very much*** (не *I very like*; *I very much like* можливе, але в розмові рідкісне).
 
 ## Дієслово після a lot of
 

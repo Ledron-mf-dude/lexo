@@ -100,7 +100,7 @@ tags: [time markers, always, usually, often, now, at the moment, every day, yest
 
 - Маркер підказує час, але вирішує зміст: *already* зазвичай з Present Perfect, але в американській трапляється й з Past Simple.
 - «Два роки тому» — *ago*, лише з Past Simple.
-- «Я бачив його з понеділка» неприродне й українською; англійською — *I haven't seen him since Monday*.
+- «Я не бачив його з понеділка» — *I haven't seen him since Monday*, не *I didn't see him since Monday*.
 - «Наступного тижня» — *next week*, без прийменника.
 - «П'ять років» про тривалість — ***for** five years*; *since* вимагає точки відліку: *since 2019*.
 

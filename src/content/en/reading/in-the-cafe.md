@@ -30,7 +30,7 @@ At the end, Tom asks for the bill. It is three hundred and twenty hryvnias. Tom 
 - waitress — офіціантка
 - table — стіл, столик
 - what would you like — що бажаєте
-- I'd like — я хотів би, будь ласка
+- I'd like — я хотів би / я хотіла б
 - cheese — сир
 - sandwich — сендвіч, бутерброд
 - omelette — омлет

@@ -51,7 +51,6 @@ tags: [pronouns, subject pronouns, object pronouns, possessive adjectives, posse
 
 Про *you, one, they* у значенні «люди загалом» — «Узагальнені займенники: you, one, they, people».
 
-
 Коли стать невідома, `they / their / them` уживають і в однині: *Someone left **their** umbrella.* / *Ask your doctor — **they** will explain.* Дієслово при цьому в множині: *they **are***. Див. «Indefinite pronouns».
 
 ## You, it, they
