@@ -99,7 +99,7 @@ The same marker can appear in different tenses; the meaning decides:
 
 - **already in BrE and AmE.** The marker suggests a tense, but the meaning decides: *already* usually goes with the Present Perfect, but in American English it also appears with the Past Simple (*I already ate*).
 - **two years ago / ago two years.** *ago* counts back from now and takes the Past Simple. It comes after the period, never before it: *two years ago*.
-- **since / for.** *since* needs a starting point (*since Monday*, *since 2019*); a length of time takes *for*: ***for** five years*.
+- **since / for.** *since* needs a starting point (*since Monday*, *since 2019*); a length of time takes *for*: ***for** five years*. With *since Monday* use the Present Perfect: *I haven't seen him since Monday*, not *I didn't see him since Monday*.
 - **next week / on next week.** *next*, *last*, *this* and *every* take no preposition: *next week*, *last Monday*.
 - **When did… / When have…** A question about the moment something happened (*When…?*) takes the Past Simple: *When did you arrive?*, not *When have you arrived?*
 

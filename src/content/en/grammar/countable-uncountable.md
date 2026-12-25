@@ -110,7 +110,7 @@ tags: [countable, uncountable, some, any, a piece of, advice, information, furni
 ## Пастки перекладу
 
 - Слова, лічильні в українській, але нелічильні в англійській: *advice, information, news, furniture, luggage, homework, work, research, equipment*.
-- «Порада» — *a piece of advice* або *some advice*, не *an advice*.
+- «Одна порада» — *a piece of advice* або *some advice*, не *an advice*.
 - «Новини погані» — *The news is bad*: однина. «Гроші на столі» — *The money **is** on the table*: теж однина, хоча в українській множина.
 - «Меблі нові» — українська множина не означає англійську: *The furniture **is** new.*
 - «Волосся» — *hair* (нелічильне); *hairs* — окремі волосини.

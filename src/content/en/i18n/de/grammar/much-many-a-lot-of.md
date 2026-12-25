@@ -74,7 +74,7 @@ Wenn nach dem Wort kein Nomen steht, fällt `of` weg:
 - *"How **many** do you need?" — "Not **many**."*
 - *I like it **very much** / **a lot**.*
 
-`Very much` und `a lot` stehen **nach** dem Objekt: *I like this song **very much*** (nicht *I very much like* im Gespräch und nicht *I very like*).
+`Very much` und `a lot` stehen **nach** dem Objekt: *I like this song **very much*** (nicht *I very like*; *I very much like* ist möglich, aber im Gespräch selten).
 
 ## Das Verb nach a lot of
 

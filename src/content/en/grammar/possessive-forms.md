@@ -76,7 +76,7 @@ tags: [possessive, 's, s', of, whose, two hours' walk, a friend of mine, при�
 - **Спільне**: 's лише в кінці — *Tom and Anna's flat* (одна квартира).
 - **Окреме**: 's в обох — *Tom's and Anna's flats* (дві різні).
 
-## Of + займенник чи 's
+## Довгі назви: of чи 's
 
 З довгими назвами природніше **of**: *the name **of** the street where I grew up* (не *the street where I grew up's name*).
 

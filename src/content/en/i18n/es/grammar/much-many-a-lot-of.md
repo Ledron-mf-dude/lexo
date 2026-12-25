@@ -74,7 +74,7 @@ Cuando no hay sustantivo después, desaparece `of`:
 - *"How **many** do you need?" — "Not **many**."*
 - *I like it **very much** / **a lot**.*
 
-`Very much` y `a lot` van **después** del complemento: *I like this song **very much*** (no *I very much like* en la conversación, y nunca *I very like*).
+`Very much` y `a lot` van **después** del complemento: *I like this song **very much*** (nunca *I very like*; *I very much like* es posible, pero raro en la conversación).
 
 ## El verbo después de a lot of
 
