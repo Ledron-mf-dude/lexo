@@ -61,13 +61,13 @@ Pablo sale de la tienda muy contento. Ya tiene el regalo, y todavía le queda di
 ## Запитання
 ? ¿Por qué busca Pablo una chaqueta?
 - Porque tiene frío.
-- Porque mañana es su cumpleaños.
+- Porque mañana cumple años él.
 + Porque quiere hacerle un regalo a su hermana.
 = *Querría una chaqueta para mi hermana. Mañana es su cumpleaños.* День народження в сестри, а не в Пабло.
 ? ¿Por qué no compra Pablo la chaqueta azul?
 + Porque es muy cara.
 - Porque no es cómoda.
-- Porque no hay su talla.
+- Porque no tienen su talla.
 = *Uf, es demasiado cara para mí.* Продавець каже, що синя куртка якраз *muy cómoda*, а про брак розміру не йдеться.
 ? ¿Cuánto paga Pablo?
 - Ochenta euros.
