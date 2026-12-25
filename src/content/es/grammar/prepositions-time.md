@@ -2,7 +2,7 @@
 title: Прийменники часу: a las, por la mañana, en mayo
 category: Прийменники
 levels: [A1]
-aliases: [Прийменники часу, Preposiciones de tiempo, Коли]
+aliases: [Прийменники часу, Preposiciones de tiempo]
 tags: [a las, a la una, por la mañana, por la tarde, por la noche, de la mañana, en mayo, en verano, el lunes, los lunes, el fin de semana, desde, hasta, de a, antes de, después de, durante, коли, о котрій, вранці, увечері]
 ---
 

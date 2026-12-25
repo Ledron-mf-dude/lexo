@@ -2,7 +2,7 @@
 title: Прийменники часу: um, am, im
 category: Прийменники
 levels: [A1]
-aliases: [Temporale Präpositionen, Um am im, Von bis, Коли]
+aliases: [Temporale Präpositionen, Um am im, Von bis]
 tags: [um, am, im, in der Nacht, von bis, ab, vor, nach, Uhrzeit, Wochentag, Monat, Jahreszeit, wann, коли, час, прийменники часу]
 ---
 

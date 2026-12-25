@@ -80,7 +80,7 @@ tags: [dass, das, glauben, denken, hoffen, finden, meinen, wissen, sagen, es ist
 3. Можна замінити на *es* або *dieses* → *das*; не можна → *dass*.
 4. Без *dass* — звичайний порядок: *Ich glaube, er kommt.*
 5. «Хочу, щоб хтось …» → *Ich möchte, dass …*; «хочу сам» → *Ich möchte* + інфінітив.
-6. Не «що», а «чи», «де», «коли» → інший сполучник: див. «Непрямі питання: ob, wo, wann».
+6. Не «що», а *чи*, *де*, *коли* → інший сполучник: див. «Непрямі питання: ob, wo, wann».
 
 ## Пастки перекладу
 

@@ -26,7 +26,7 @@ tags: [wenn, dann, Bedingung, Nebensatz am Anfang, immer wenn, якщо, кол�
 
 Чи це «якщо», чи «коли», підказує ситуація: *Wenn du kommst, kochen wir zusammen* може означати обидва. Про майбутнє в реченні з *wenn* кажемо в **Präsens**: *Wenn ich zu Hause **bin**…* — «коли я **буду** вдома».
 
-Про подію в минулому, а також про питання «коли?» — у «Als, wenn чи wann».
+Про подію в минулому, а також про питання *wann?* — у «Als, wenn чи wann».
 
 ## Порядок слів після wenn
 
