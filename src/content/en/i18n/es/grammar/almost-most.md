@@ -15,7 +15,7 @@ tags: [almost, most, almost all, most of, almost everyone, nearly, casi, casi to
 
 ## Almost: casi
 
-*almost* modifica a **otra palabra**: *all, every, everyone, no, nobody, always, never*, un número o un adjetivo.
+*almost* modifica a **otra palabra**: *all, every, everyone, no, nobody, always, never*, un número, un adjetivo o un verbo.
 
 - ***Almost all** students passed.* = casi todos.
 - ***Almost everyone** was there.*

@@ -23,7 +23,7 @@ All three mean “come to a place”. The difference is in the **prepositions**:
 
 ## Without a place
 
-*arrive* and *get* can be used without a place: *When did you **arrive**?* / *What time did you **get in**?* (*get in* is informal for “arrive”, about people and transport: *The train **gets in** at 8.*). *reach* is not used without an object: ~~*When did you reach?*~~
+*arrive* and *get in* can be used without a place: *When did you **arrive**?* / *What time did you **get in**?* (*get in* is informal for “arrive”, about people and transport: *The train **gets in** at 8.*). *reach* is not used without an object: ~~*When did you reach?*~~
 
 ## Home, here, there
 

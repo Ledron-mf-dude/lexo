@@ -23,7 +23,6 @@ Con este significado, delante de *whereas / while* se suele poner una coma.
 
 - *The phone rang **while** I was having a shower.*
 - ***While** you were out, your brother called.*
-
 - Si el sujeto es el mismo, se puede abreviar: *She fell asleep **while watching** the film.*
 
 Aquí *whereas* es imposible: no expresa tiempo.

@@ -33,7 +33,7 @@ Una lista de argumentos: *firstly… secondly… finally / lastly*. Aquí tambi�
 ## For the first time: por primera vez
 
 - *I saw the sea **for the first time** when I was ten.*
-- *It was **the first time** I had flown.* — Detrás de *it was the first time* la oración va directamente, sin *for* y sin *when*.
+- *It was **the first time** I had flown.* — Detrás de *it was the first time* la oración va directamente: ni *for* delante de *the first time* ni *when* detrás.
 
 ## El final: la misma diferencia
 

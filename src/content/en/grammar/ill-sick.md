@@ -51,7 +51,7 @@ tags: [ill, sick, be sick, feel sick, fall ill, get sick, sick leave, illness, d
 - «Я на лікарняному» — *I'm **off sick*** (BrE) / *I'm **on sick leave***.
 - «Мене нудить» — *I **feel sick***.
 - «Мені набридло» — *I'm **sick of** it*.
-- «Хвороба» — *illness* або *disease* (конкретна інфекційна).
+- «Хвороба» — *illness* або *disease* (конкретна хвороба, часто інфекційна або певного органа: *heart disease*).
 
 ## Типові помилки
 
