@@ -19,7 +19,7 @@ Complex prepositions are groups of words that work as one preposition: *in view 
 
 ## Easily confused
 
-- **on behalf of / in behalf of.** The fixed phrase is *on behalf of the company*; *in behalf of* is a mistake.
+- **on behalf of / in behalf of / on the behalf of.** The fixed phrase is *on behalf of the company*; *in behalf of* is found only in AmE, and *on the behalf of* is a mistake.
 - **with regard to / regarding / with regards.** Say *with regard to* or *regarding*; *regarding to* and *in regard of* do not exist, and *With regards* is a way to end a letter.
 - **regardless of / regardless.** Before a noun you need *of*: *regardless **of** age*.
 - **despite / in spite of.** *in spite of the rain* or *despite the rain*, but never *despite of*.
@@ -107,7 +107,7 @@ On register, see [“Grammar and register: formal and informal”](/grammar/regi
 
 - ✗ *Owing to it was snowing, the school was closed.* → ✓ *Owing to **the snow**, the school was closed.* / *Owing to **the fact that** it was snowing, the school was closed.*
 - ✗ *I'm writing in regard of your recent order.* → ✓ *I'm writing **with regard to** your recent order.*
-- ✗ *She spoke at the meeting in behalf of her team.* → ✓ *She spoke at the meeting **on** behalf of her team.*
+- ✗ *She spoke at the meeting on the behalf of her team.* → ✓ *She spoke at the meeting **on behalf of** her team.*
 - ✗ *They moved to Spain with a view to open a hotel.* → ✓ *They moved to Spain with a view to **opening** a hotel.*
 - ✗ *Anyone can apply, regardless their age.* → ✓ *Anyone can apply, regardless **of** their age.*
 - ✗ *Despite of the heavy rain, we went for a walk.* → ✓ ***Despite** the heavy rain, we went for a walk.* / *In spite of the heavy rain, we went for a walk.*

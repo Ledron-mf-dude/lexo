@@ -38,7 +38,7 @@ In two-syllable pairs the noun is stressed on the **first** syllable, the verb o
 | an **OB**ject | to ob**JECT** |
 | **CON**duct, an **IM**port, a **CON**tract, **PRO**gress | to con**DUCT**, to im**PORT**, to con**TRACT**, to pro**GRESS** |
 
-In other pairs the last sound changes, and sometimes the spelling too: *advi**c**e — advi**s**e, practi**c**e — practi**s**e* (BrE; AmE *practice* for both), *belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* — the noun is /juːs/, the verb /juːz/; *close* — the adjective is /kləʊs/, the verb /kləʊz/.
+In other pairs the last sound changes, and sometimes the spelling too: *advi**c**e — advi**s**e, belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* — the noun is /juːs/, the verb /juːz/; *close* — the adjective is /kləʊs/, the verb /kləʊz/. *Practi**c**e — practi**s**e* (BrE; AmE *practice* for both) differ only in spelling; they sound the same.
 
 ## Compounding
 

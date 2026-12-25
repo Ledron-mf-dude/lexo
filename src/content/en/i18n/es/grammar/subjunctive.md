@@ -125,7 +125,7 @@ La inversión formal, sin *if*: ***Were** the company **to** close, …* (mira [
 - ***Were it not for** your help, I would be lost.* = *If it weren't for your help…*
 - ***Had it not been for** the rain, we would have won.* = *If it hadn't been for the rain…*
 
-En la conversación es más frecuente *if it weren't / wasn't for*, *if it hadn't been for* o simplemente *without*: ***Without** your help, I'd be lost.* Sobre el pasado irreal, mira [«Tercer condicional: el pasado irreal»](/grammar/third-conditional).
+En la conversación es más frecuente *if it weren't / wasn't for*, *if it hadn't been for* o simplemente *without*: ***Without** your help, I'd be lost.*
 
 ## As it were, if I were you
 

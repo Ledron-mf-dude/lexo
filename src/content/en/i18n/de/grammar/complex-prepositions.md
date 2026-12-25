@@ -20,7 +20,7 @@ Mehrteilige Präpositionen sind mehrere Wörter, die zusammen wie eine einzige P
 ## Übersetzungsfallen
 
 - „Trotz des Regens“ – *despite the rain* oder *in spite of the rain*, aber nicht *despite of*: Der deutsche Genitiv verleitet zu *of*.
-- „Im Namen der Firma“ – *on behalf of the company*, nicht *in behalf of*.
+- „Im Namen der Firma“ – *on behalf of the company*, nicht *on the behalf of*; *in behalf of* kommt nur im AmE vor.
 - „In Bezug auf Ihren Brief“ – *with regard **to** your letter*, nicht *in regard on*.
 - „Unabhängig vom Alter“ – *regardless **of** age*, nicht *from*.
 - „Weil es regnete“ – *because it was raining* oder *owing to the rain*. *Owing to it was raining* geht nicht: Nach einer Präposition steht kein Satz.
@@ -108,7 +108,7 @@ Mehr zu den Stilebenen in [„Grammatik und Register: formell und informell“](
 
 - ✗ *Owing to it was snowing, the school was closed.* → ✓ *Owing to **the snow**, the school was closed.* / *Owing to **the fact that** it was snowing, the school was closed.* (nach *owing to* steht kein Satz)
 - ✗ *I'm writing in regard of your recent order.* → ✓ *I'm writing **with regard to** your recent order.* (feste Form *with regard to*)
-- ✗ *She spoke at the meeting in behalf of her team.* → ✓ *She spoke at the meeting **on** behalf of her team.* (feste Form *on behalf of*)
+- ✗ *She spoke at the meeting on the behalf of her team.* → ✓ *She spoke at the meeting **on behalf of** her team.* (ohne *the*)
 - ✗ *They moved to Spain with a view to open a hotel.* → ✓ *They moved to Spain with a view to **opening** a hotel.* (*to* ist hier eine Präposition, also *-ing*)
 - ✗ *Anyone can apply, regardless their age.* → ✓ *Anyone can apply, regardless **of** their age.* (*regardless* braucht *of*)
 - ✗ *Despite of the heavy rain, we went for a walk.* → ✓ ***Despite** the heavy rain, we went for a walk.* / *In spite of the heavy rain, we went for a walk.* (*despite* steht ohne *of*)

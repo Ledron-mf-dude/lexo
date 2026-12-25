@@ -19,7 +19,7 @@ Las locuciones preposicionales son varias palabras que funcionan como una sola p
 
 ## Trampas de traducción
 
-- «En nombre de la empresa» — *on behalf of the company*, no *in behalf of*.
+- «En nombre de la empresa» — *on behalf of the company*, no *on the behalf of*; *in behalf of* solo se usa en AmE.
 - «A pesar de la lluvia» — *in spite of the rain* o *despite the rain*, pero no *despite of*: el «de» español tienta a añadirlo.
 - «Debido a que llovía» — *because it was raining* o *owing to the rain*. En español basta con añadir «que»; *owing to it was raining* u *owing to that it was raining* son calcos.
 - «De acuerdo con la ley» — *in accordance with the law* o *according to the law*; la mezcla *in accordance to* es incorrecta.
@@ -108,7 +108,7 @@ Sobre los registros: [«Gramática y registro: formal e informal»](/grammar/reg
 
 - ✗ *Owing to it was snowing, the school was closed.* → ✓ *Owing to **the snow**, the school was closed.* / *Owing to **the fact that** it was snowing, the school was closed.*
 - ✗ *I'm writing in regard of your recent order.* → ✓ *I'm writing **with regard to** your recent order.*
-- ✗ *She spoke at the meeting in behalf of her team.* → ✓ *She spoke at the meeting **on** behalf of her team.*
+- ✗ *She spoke at the meeting on the behalf of her team.* → ✓ *She spoke at the meeting **on behalf of** her team.*
 - ✗ *They moved to Spain with a view to open a hotel.* → ✓ *They moved to Spain with a view to **opening** a hotel.*
 - ✗ *Anyone can apply, regardless their age.* → ✓ *Anyone can apply, regardless **of** their age.*
 - ✗ *Despite of the heavy rain, we went for a walk.* → ✓ ***Despite** the heavy rain, we went for a walk.* / *In spite of the heavy rain, we went for a walk.*

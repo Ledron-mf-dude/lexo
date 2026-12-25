@@ -20,7 +20,7 @@ tags: [in view of, in light of, by means of, by way of, with regard to, in terms
 
 ## Пастки перекладу
 
-- «Від імені компанії» — *on behalf of the company*, не *in behalf of*.
+- «Від імені компанії» — *on behalf of the company*, не *on the behalf of*; *in behalf of* трапляється лише в AmE.
 - «З погляду ціни» — *in terms of price*: слово «погляд» не перекладається.
 - «Незалежно від віку» — *regardless **of** age*: українське «від» спокушає пропустити *of* або сказати *from*.
 - «Незважаючи на дощ» — *in spite of the rain* або *despite the rain*, але не *despite of*.
@@ -109,7 +109,7 @@ tags: [in view of, in light of, by means of, by way of, with regard to, in terms
 
 - ✗ *Owing to it was snowing, the school was closed.* → ✓ *Owing to **the snow**, the school was closed.* / *Owing to **the fact that** it was snowing, the school was closed.*
 - ✗ *I'm writing in regard of your recent order.* → ✓ *I'm writing **with regard to** your recent order.*
-- ✗ *She spoke at the meeting in behalf of her team.* → ✓ *She spoke at the meeting **on** behalf of her team.*
+- ✗ *She spoke at the meeting on the behalf of her team.* → ✓ *She spoke at the meeting **on behalf of** her team.*
 - ✗ *They moved to Spain with a view to open a hotel.* → ✓ *They moved to Spain with a view to **opening** a hotel.*
 - ✗ *Anyone can apply, regardless their age.* → ✓ *Anyone can apply, regardless **of** their age.*
 - ✗ *Despite of the heavy rain, we went for a walk.* → ✓ ***Despite** the heavy rain, we went for a walk.* / *In spite of the heavy rain, we went for a walk.*

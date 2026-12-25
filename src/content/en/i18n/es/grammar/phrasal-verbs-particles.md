@@ -77,7 +77,7 @@ La partícula también puede añadir solo un matiz a un verbo corriente:
 ## In e into: hacia dentro, participación, ceder
 
 - **Hacia dentro**: *let somebody **in**, break **in**, plug **in**, fill **in** a form*.
-- **Participación**: *join **in**, take part **in**, chip **in*** (poner dinero entre todos).
+- **Participación**: *join **in**, chip **in*** (poner dinero entre todos).
 - **Rendirse, ceder**: *give **in**, hand **in***.
 - **Cambio de estado, choque** (*into*): *turn **into**, burst **into** tears, run **into**, look **into***.
 

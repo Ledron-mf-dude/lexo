@@ -79,7 +79,7 @@ Die Partikel kann einem gewöhnlichen Verb auch nur eine Nuance hinzufügen:
 ## In und into: hinein, Teilnahme, Nachgeben
 
 - **Hinein**: *let somebody **in**, break **in**, plug **in**, fill **in** a form*.
-- **Teilnahme**: *join **in**, take part **in**, chip **in*** (Geld zusammenlegen).
+- **Teilnahme**: *join **in**, chip **in*** (Geld zusammenlegen).
 - **Nachgeben, abgeben**: *give **in**, hand **in***.
 - **Zustandsänderung, Zusammentreffen** (*into*): *turn **into**, burst **into** tears, run **into**, look **into***.
 

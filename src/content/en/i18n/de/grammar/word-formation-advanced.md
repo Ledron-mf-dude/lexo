@@ -38,7 +38,7 @@ Bei zweisilbigen Paaren wird das Nomen auf der **ersten** Silbe betont, das Verb
 | an **OB**ject | to ob**JECT** |
 | **CON**duct, an **IM**port, a **CON**tract, **PRO**gress | to con**DUCT**, to im**PORT**, to con**TRACT**, to pro**GRESS** |
 
-Bei anderen Paaren ändert sich der Endlaut, die Schreibung oder beides: *advi**c**e — advi**s**e, practi**c**e — practi**s**e* (BrE; im AmE beide *practice*), *belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* – Nomen /juːs/, Verb /juːz/; *close* – Adjektiv /kləʊs/, Verb /kləʊz/.
+Bei anderen Paaren ändert sich der Endlaut und manchmal auch die Schreibung: *advi**c**e — advi**s**e, belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* – Nomen /juːs/, Verb /juːz/; *close* – Adjektiv /kləʊs/, Verb /kləʊz/. *Practi**c**e — practi**s**e* (BrE; im AmE beide *practice*) unterscheiden sich nur in der Schreibung, die Aussprache ist gleich.
 
 ## Zusammensetzung
 
