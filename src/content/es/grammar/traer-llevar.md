@@ -16,7 +16,7 @@ tags: [traer, llevar, traigo, llevo, traje, trajo, trajeron, traído, tráeme, l
 
 ## Llevar: туди, від мене
 
-- *Mañana **llevo** el coche al taller (майстерня).* — Завтра відвезу машину в майстерню.
+- *Mañana **llevo** el coche al taller.* — Завтра відвезу машину в майстерню.
 - *Este autobús te **lleva** al centro.* — Цей автобус довезе тебе до центру.
 - *Esta noche voy a tu casa y **llevo** el vino.* — Сьогодні ввечері я прийду до тебе і принесу вино.
 
