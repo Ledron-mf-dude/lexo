@@ -27,7 +27,7 @@ A **cleft sentence** (a “split” sentence) puts **one part** of a sentence in
 
 ## It-cleft
 
-**It is / was + the word in focus + who / that / when / where + the rest**
+**It is / was + the word in focus + who / that + the rest**
 
 | Ordinary sentence | With emphasis |
 | --- | --- |

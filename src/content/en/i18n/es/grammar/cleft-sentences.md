@@ -28,7 +28,7 @@ Una **oración escindida** (*cleft sentence*, literalmente «partida») destaca 
 
 ## It-cleft
 
-**It is / was + lo destacado + who / that / when / where + el resto**
+**It is / was + lo destacado + who / that + el resto**
 
 | Oración normal | Con énfasis |
 | --- | --- |

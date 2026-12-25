@@ -136,7 +136,7 @@ En detalle, en [«Construcciones absolutas: the meeting over, weather permitting
 
 ## Errores frecuentes
 
-- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* (la acción es del sujeto de la oración principal)
+- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* / *While I was walking home, the rain started.* (la acción es del sujeto de la oración principal)
 - ✗ *Having finish work, she left.* → ✓ ***Having finished** work…*
 - ✗ *The man stood there is my uncle.* → ✓ *The man **standing** there…*
 - ✗ *Writing in 1900, the book is old.* → ✓ ***Written** in 1900…* (el libro fue escrito: pasiva)

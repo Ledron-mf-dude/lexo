@@ -82,7 +82,7 @@ tags: [reply questions, echo questions, short questions, have you, did she, real
 - *"I'm getting married." — "You're getting **married**?"*
 - *"He failed the exam." — "He **failed**?"*
 
-Якщо перепитуєте **питання**, яке поставили вам, порядок слів стає прямим: *"Where are you going?" — "Where **am I** going? Home, of course."* / *"Do you like it?" — "**Do I like it?** I love it!"*
+Якщо перепитуєте **питання**, яке поставили вам, порядок слів лишається питальним, міняється лише особа: *"Where are you going?" — "Where **am I** going? Home, of course."* / *"Do you like it?" — "**Do I like it?** I love it!"*
 
 ## Перепитування одним словом
 
@@ -106,7 +106,7 @@ tags: [reply questions, echo questions, short questions, have you, did she, real
 - Не плутайте з тегом: «Я не їм м'яса. — Справді?» = *Don't you?* (знак той самий), а не *Do you?*
 - «Ти заплатив скільки?!» — *You paid how much?*, а не *How much you paid?*
 - «Що-що він зробив?» — *He did what?*
-- «Куди я йду? Додому.» — *Where am I going? Home.* — перепитане питання має прямий порядок слів.
+- «Куди я йду? Додому.» — *Where am I going? Home.* — перепитане питання зберігає питальний порядок слів, а не *Where I am going?*
 
 ## Типові помилки
 

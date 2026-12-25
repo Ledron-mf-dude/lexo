@@ -81,7 +81,7 @@ You can repeat the whole sentence as a statement with question intonation. This 
 - *"I'm getting married." — "You're getting **married**?"*
 - *"He failed the exam." — "He **failed**?"*
 
-If you repeat a **question** that someone asked you, the word order changes to match the new speaker: *"Where are you going?" — "Where **am I** going? Home, of course."* / *"Do you like it?" — "**Do I like it?** I love it!"*
+If you repeat a **question** that someone asked you, it keeps question word order and only the person changes: *"Where are you going?" — "Where **am I** going? Home, of course."* / *"Do you like it?" — "**Do I like it?** I love it!"*
 
 ## Checking with one word
 

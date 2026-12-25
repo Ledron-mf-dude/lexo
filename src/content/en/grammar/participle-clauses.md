@@ -136,7 +136,7 @@ Participle clause — скорочена підрядна частина: зам
 
 ## Типові помилки
 
-- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* (дія — підмета головного речення)
+- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* / *While I was walking home, the rain started.* (дія — підмета головного речення)
 - ✗ *Having finish work, she left.* → ✓ ***Having finished** work…*
 - ✗ *The man stood there is my uncle.* → ✓ *The man **standing** there…*
 - ✗ *Writing in 1900, the book is old.* → ✓ ***Written** in 1900…* (книгу написали — пасив)

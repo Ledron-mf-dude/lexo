@@ -82,7 +82,7 @@ The verb is written as two words, the noun as one: *The plane **took off** late.
 
 ## Noun + 's + noun as the name of a kind
 
-Some fixed names have `'s` even though they do not mean that something belongs to a particular person: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** licence* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Here `'s` means “made for” or “coming from”. Learn these names as whole units.
+Some fixed names have `'s` even though they do not mean that something belongs to a particular person: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** license* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Here `'s` means “made for” or “coming from”. Learn these names as whole units.
 
 ## Countable or uncountable, and the article
 

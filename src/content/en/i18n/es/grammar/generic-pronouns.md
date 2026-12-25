@@ -127,7 +127,7 @@ Cuando el sexo no se conoce o no importa, después de *someone, anyone, everyone
 
 ## Errores frecuentes
 
-- ✗ *Is not allowed to smoke here.* (falta el sujeto) → ✓ ***You** aren't allowed to smoke here.* / *Smoking **is not allowed** here.* / *It is not allowed to smoke here.*
+- ✗ *Is not allowed to smoke here.* (falta el sujeto) → ✓ ***You** aren't allowed to smoke here.* / *Smoking **is not allowed** here.* / *It is not permitted to smoke here.*
 - ✗ *Say that it will rain.* (calco de «dicen que») → ✓ ***They** say that it will rain.* / *People say that it will rain.* / *It is said that it will rain.*
 - ✗ *One should always check your facts before posting.* → ✓ *One should always check **one's** facts before posting.* / *You should always check your facts before posting.*
 - ✗ *Here can buy tickets.* → ✓ ***You** can buy tickets here.*

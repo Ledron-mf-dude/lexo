@@ -28,7 +28,7 @@ Ein **Spaltsatz** (*cleft sentence*) hebt **einen Teil** des Satzes hervor: Dies
 
 ## It-cleft
 
-**It is / was + das Hervorgehobene + who / that / when / where + Rest**
+**It is / was + das Hervorgehobene + who / that + Rest**
 
 | Normaler Satz | Mit Hervorhebung |
 | --- | --- |

@@ -128,7 +128,7 @@ tags: [generic pronouns, you, one, they, people, we, impersonal, one's, oneself,
 
 ## Типові помилки
 
-- ✗ *Is not allowed to smoke here.* → ✓ ***You** aren't allowed to smoke here.* / *Smoking **is not allowed** here.* / *It is not allowed to smoke here.*
+- ✗ *Is not allowed to smoke here.* → ✓ ***You** aren't allowed to smoke here.* / *Smoking **is not allowed** here.* / *It is not permitted to smoke here.*
 - ✗ *Say that it will rain.* → ✓ ***They** say that it will rain.* / *People say that it will rain.* / *It is said that it will rain.*
 - ✗ *One should always check your facts before posting.* → ✓ *One should always check **one's** facts before posting.* / *You should always check your facts before posting.*
 - ✗ *Here can buy tickets.* → ✓ ***You** can buy tickets here.*

@@ -82,7 +82,7 @@ El verbo se escribe separado; el sustantivo, junto o con guion: *The plane **too
 
 ## Sustantivo + 's + sustantivo como nombre de una clase
 
-Algunos nombres fijos llevan `'s`, aunque no indiquen que algo pertenece a una persona concreta: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** licence* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Aquí `'s` significa «para» o «procedente de». Apréndelos como un bloque.
+Algunos nombres fijos llevan `'s`, aunque no indiquen que algo pertenece a una persona concreta: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** license* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Aquí `'s` significa «para» o «procedente de». Apréndelos como un bloque.
 
 ## Contables o incontables, y el artículo
 

@@ -20,7 +20,7 @@ Este artículo completa [«Oraciones condicionales: condicional cero, primero, s
 | **in case** | por si | Take a coat **in case** it's cold. |
 | **otherwise / or else** | si no, de lo contrario | Leave now, **otherwise** you'll miss it. |
 
-- *Unless* nombra el único caso en que la acción principal no ocurrirá. Por eso no se usa cuando *if … not* da una causa: *I'd be happier **if** I **didn't** work so much* (no *unless I worked*), ni para empezar una pregunta: *What will you do **if** you **don't** pass?*
+- *Unless* nombra el único caso en que la acción principal no ocurrirá. Por eso no se usa cuando *if … not* da una causa: *I'd be happier **if** I **didn't** work so much* (no *unless I worked*), ni en una pregunta sobre la consecuencia («¿qué pasará si no…?»): *What will you do **if** you **don't** pass?*
 - Detrás de todas estas palabras, el futuro se expresa con el presente, no con *will*: *provided it **is** free*, *in case it **rains***.
 - *in case* no es «si»: *Take a coat **in case** it's cold* (cógelo ya, por si acaso) — *Put on a coat **if** it's cold* (solo cuando haga frío). Con un sustantivo, *in case of*: *In case of fire, use the stairs.*
 
