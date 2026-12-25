@@ -60,7 +60,7 @@ Here `'d` is **would**, not *had*: *I'd rather* = *I would rather*. The past (*I
 - *I'd prefer it **if** you **didn't** smoke.* — a polite request.
 - *I'd prefer **that you stay**.* — a formal version, more common in AmE.
 
-After *would prefer it if* and *would rather* + a person comes the Past Simple, but it is about **the present or the future**: this is the “unreal past”, as after *wish* (compare [“Third Conditional: the unreal past”](/grammar/third-conditional)).
+After *would prefer it if* and *would rather* + a person comes the Past Simple, but it is about **the present or the future**: this is the “unreal past”, as after *wish* (see [“The unreal past: as if, suppose, it's time, I'd rather you”](/grammar/unreal-past)).
 
 ## Short answers
 
@@ -97,7 +97,7 @@ After *would prefer it if* and *would rather* + a person comes the Past Simple, 
 - ✗ *I'd rather walk to work to take the bus.* → ✓ *I'd rather walk to work **than** take the bus.*
 - ✗ *I'm preferring tea to coffee.* → ✓ *I **prefer** tea to coffee.*
 - ✗ *I'd prefer it if you don't tell anyone about this.* → ✓ *I'd prefer it if you **didn't** tell anyone about this.*
-- ✗ *I had rather stay at home tonight.* → ✓ *I **would** rather stay at home tonight.* / *I'd rather stay at home tonight.*
+- ✗ *I had rather stay at home tonight.* → ✓ *I **would** rather stay at home tonight.* / *I'd rather stay at home tonight.* (*had rather* is old-fashioned)
 - ✗ *I'd prefer not go.* → ✓ *I'd prefer not **to go**.*
 
 See also [“Would rather (preference)”](/grammar/would-rather) and [“Wish, if only, it's time (wishes and regrets)”](/grammar/wish-if-only).

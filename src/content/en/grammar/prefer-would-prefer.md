@@ -60,7 +60,7 @@ tags: [prefer, would prefer, would rather, would sooner, preference, перев�
 - *I'd prefer it **if** you **didn't** smoke.* — м'яке прохання.
 - *I'd prefer **that you stay**.* — формальний варіант, частіше в AmE.
 
-Після *would prefer it if* і *would rather* + особа стоїть Past Simple, але йдеться про **теперішнє чи майбутнє** — це «нереальне минуле», як після *wish*.
+Після *would prefer it if* і *would rather* + особа стоїть Past Simple, але йдеться про **теперішнє чи майбутнє** — це нереальне минуле, як після *wish* (див. «Нереальний минулий час: as if, suppose, it's time, I'd rather you»).
 
 ## Короткі відповіді
 
@@ -97,7 +97,7 @@ tags: [prefer, would prefer, would rather, would sooner, preference, перев�
 - ✗ *I'd rather walk to work to take the bus.* → ✓ *I'd rather walk to work **than** take the bus.*
 - ✗ *I'm preferring tea to coffee.* → ✓ *I **prefer** tea to coffee.*
 - ✗ *I'd prefer it if you don't tell anyone about this.* → ✓ *I'd prefer it if you **didn't** tell anyone about this.*
-- ✗ *I had rather stay at home tonight.* → ✓ *I **would** rather stay at home tonight.* / *I'd rather stay at home tonight.*
+- ✗ *I had rather stay at home tonight.* → ✓ *I **would** rather stay at home tonight.* / *I'd rather stay at home tonight.* (*had rather* — застаріле)
 - ✗ *I'd prefer not go.* → ✓ *I'd prefer not **to go**.*
 
 Див. також «Would rather (краще б)» і «Wish, if only, it's time».

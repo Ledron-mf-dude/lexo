@@ -117,7 +117,7 @@ Bei Adjektiven, die schon einen äußersten Grad ausdrücken (*essential, exhaus
 - ✗ *My brother is a very high man.* → ✓ *My brother is a very **tall** man.* (Menschen sind *tall*)
 - ✗ *Please make attention to the instructions.* → ✓ *Please **pay** attention to the instructions.* (festes Verb: *pay attention*)
 - ✗ *You should always say the truth.* → ✓ *You should always **tell** the truth.* (die Wahrheit sagen – *tell the truth*)
-- ✗ *I lost the chance to study abroad.* → ✓ *I **missed** the chance to study abroad.* (eine Chance verpassen – *miss a chance*)
+- ✗ *We got up late and lost the train.* → ✓ *We got up late and **missed** the train.* (den Zug verpassen – *miss a train*)
 - ✗ *He wins a lot of money as a lawyer.* → ✓ *He **earns** a lot of money as a lawyer.* / *He makes a lot of money as a lawyer.* (*win* heißt „gewinnen“, nicht „verdienen“)
 - ✗ *She always holds her promises.* → ✓ *She always **keeps** her promises.* (ein Versprechen halten – *keep a promise*)
 - ✗ *I took two kilos of weight on holiday.* → ✓ *I **put on** two kilos on holiday.* / *I gained two kilos on holiday.* (zunehmen – *put on / gain*)

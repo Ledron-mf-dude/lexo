@@ -111,7 +111,7 @@ Not *such hot* and not *so a hot day*. The full story is in the article [“So, 
 - ***really*** is the most general: *I **really** like it.* / *It's **really** good.* / *I **really do** like it.*
 - ***indeed*** comes after *very* + adjective, and is bookish: *Thank you **very much indeed**.* / *It was **very** good **indeed**.*
 
-Not *indeed good* at the start without *very*: *indeed* makes something that is already strong even stronger.
+Not *indeed good* without *very*: *indeed* makes something that is already strong even stronger.
 
 ## Common mistakes
 

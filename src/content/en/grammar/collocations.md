@@ -25,7 +25,7 @@ tags: [collocations, heavy rain, strong coffee, pay attention, catch a cold, kee
 - «Зробити фото» — *take a photo*; «прийняти рішення» — *make a decision*; «звертати увагу» — *pay attention (to)*.
 - «Ставити питання» — *ask a question*, не *put a question* у звичайній розмові.
 - «Говорити правду» — *tell the truth*, не *say the truth*.
-- «Втратити можливість» — *miss a chance*, не *lose a chance*.
+- «Спізнитися на потяг», «втратити нагоду» — *miss a train*, *miss a chance*; *lose a train* не кажуть, а *lose a chance* — рідше.
 - «Заробляти гроші» — *earn / make money*, не *win money* (це «виграти»).
 - «Набрати вагу» — *put on / gain weight*; «скинути вагу» — *lose weight*.
 - «Скласти іспит» (успішно) — *pass an exam*; «складати іспит» (процес) — *take an exam*.
@@ -120,7 +120,7 @@ tags: [collocations, heavy rain, strong coffee, pay attention, catch a cold, kee
 - ✗ *My brother is a very high man.* → ✓ *My brother is a very **tall** man.*
 - ✗ *Please make attention to the instructions.* → ✓ *Please **pay** attention to the instructions.*
 - ✗ *You should always say the truth.* → ✓ *You should always **tell** the truth.*
-- ✗ *I lost the chance to study abroad.* → ✓ *I **missed** the chance to study abroad.*
+- ✗ *We got up late and lost the train.* → ✓ *We got up late and **missed** the train.*
 - ✗ *He wins a lot of money as a lawyer.* → ✓ *He **earns** a lot of money as a lawyer.* / *He makes a lot of money as a lawyer.*
 - ✗ *She always holds her promises.* → ✓ *She always **keeps** her promises.*
 - ✗ *I took two kilos of weight on holiday.* → ✓ *I **put on** two kilos on holiday.* / *I gained two kilos on holiday.*

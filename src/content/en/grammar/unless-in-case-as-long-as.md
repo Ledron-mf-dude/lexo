@@ -95,7 +95,7 @@ tags: [conditionals, unless, in case, in case of, as long as, so long as, provid
 3. «Лише за умови, що» — *as long as* (розмовно), *provided (that)* (нейтрально), *on condition that* (офіційно).
 4. Умова нічого не змінює — *even if*; результат однаковий в обох випадках — *whether or not*.
 5. Наслідок невиконання — *otherwise / or else* після завершеного речення.
-6. Після всіх цих слів про майбутнє — теперішній час, не *will*.
+6. Після слів умови (*unless, in case, as long as, provided, even if*…) про майбутнє — теперішній час, не *will*. Після *otherwise / or else* іде наслідок, тож там *will* правильне.
 
 ## Пастки перекладу
 
