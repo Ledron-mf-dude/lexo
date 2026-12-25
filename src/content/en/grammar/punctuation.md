@@ -40,7 +40,7 @@ tags: [punctuation, comma, semicolon, colon, apostrophe, quotation marks, capita
 | Звертання | *Thanks for your help, **Olena**.* |
 | *Yes / No*, question tag | ***Yes,** I do.* / *It's cold, **isn't it?*** |
 | Пряма мова | *"I'm tired," she said.* |
-| Дата й місце | *on 5 May, 2024* / *Lviv, Ukraine* |
+| Дата й місце | *on May 5, 2024* (AmE; у BrE без коми: *on 5 May 2024*) / *Lviv, Ukraine* |
 
 **Кома перед and у переліку.** *bread, cheese and tomatoes* (звичніше для BrE) і *bread, cheese, and tomatoes* (Oxford comma, звичніше для AmE) — обидва варіанти правильні. Головне — писати однаково в усьому тексті.
 

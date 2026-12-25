@@ -131,7 +131,7 @@ Cómo combinar los tiempos en una historia se explica en [«Tiempos narrativos: 
 - ✗ *When I arrived, the film already started.* (empezó antes de que yo llegara) → ✓ *When I arrived, the film **had already started**.*
 - ✗ *I had been knowing her for years.* → ✓ *I **had known** her for years.* (know es un verbo de estado)
 - ✗ *She was tired because she has been running all day.* (con was, el punto de referencia es el pasado) → ✓ *She was tired because she **had been running** all day.*
-- ✗ *It was the first time I saw the sea.* → ✓ *It was the first time I **had seen** the sea.*
+- ✗ *It was the first time I have seen the sea.* → ✓ *It was the first time I **had seen** the sea.* / *It was the first time I **saw** the sea.*
 - ✗ *Had you went there before?* → ✓ *Had you **gone** there before?* (después de had, el participio)
 - ✗ *I had been waiting since two hours.* (la duración va con for) → ✓ *I had been waiting **for** two hours.*
 - ✗ *By the time we arrived, the shop has closed.* → ✓ *By the time we arrived, the shop **had closed**.*

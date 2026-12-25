@@ -39,7 +39,7 @@ The English comma follows its own logic. It shows **a pause or extra information
 | Speaking to someone by name | *Thanks for your help, **Olena**.* |
 | *Yes / No*, a question tag | ***Yes,** I do.* / *It's cold, **isn't it?*** |
 | Direct speech | *"I'm tired," she said.* |
-| A date and a place | *on 5 May, 2024* / *Lviv, Ukraine* |
+| A date and a place | *on May 5, 2024* (AmE; BrE has no comma: *on 5 May 2024*) / *Lviv, Ukraine* |
 
 **A comma before and in a list.** *bread, cheese and tomatoes* (more usual in BrE) and *bread, cheese, and tomatoes* (the Oxford comma, more usual in AmE) are both correct. What matters is to write the same way in the whole text.
 

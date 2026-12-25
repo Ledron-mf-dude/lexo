@@ -30,7 +30,7 @@ So wählst du:
 Bei Verben heißen diese Präfixe nicht „nicht“, sondern „rückgängig machen“:
 
 - ***un**lock, **un**pack, **un**plug, **un**tie, **un**do, **un**dress, **un**load* – aufschließen, auspacken …
-- ***dis**appear, **dis**connect, **dis**cover, **dis**continue, **dis**qualify*
+- ***dis**appear, **dis**connect, **dis**continue, **dis**qualify*
 
 *I **don't** lock the door* (ich schließe nicht ab) ≠ *I **unlock** the door* (ich schließe auf).
 

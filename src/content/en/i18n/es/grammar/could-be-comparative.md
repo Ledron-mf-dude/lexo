@@ -43,7 +43,7 @@ A menudo es una crítica cortés: *The service **could be better**.* = el servic
 | --- | --- | --- |
 | corto (1 sílaba) | + **-er** | warm → **warmer**, big → **bigger** |
 | terminado en -y | y → **-ier** | easy → **easier**, happy → **happier** |
-| largo (2 sílabas o más) | **more** + adjetivo | **more** interesting, **more** comfortable |
+| largo (3 sílabas o más) y la mayoría de los de 2 | **more** + adjetivo | **more** interesting, **more** comfortable |
 | irregulares | formas propias | good → **better**, bad → **worse**, far → **further** |
 
 No juntes las dos maneras: *more better*, *more cheaper* son errores.
@@ -107,7 +107,7 @@ Para el presente se usa **couldn't be**, no *can't be*: *It **couldn't be** bett
 - ✗ *It could be better yesterday.* (sobre el pasado, could have been) → ✓ *It **could have been** better yesterday.*
 - ✗ *It could has been worse.* (después de could, siempre have) → ✓ *It could **have** been worse.*
 - ✗ *"How are you?" — "It couldn't be good."* → ✓ *"How are you?" — "It **couldn't be better**."*
-- ✗ *I couldn't care more what he thinks.* (significa lo contrario de «me da igual») → ✓ *I couldn't care **less** what he thinks.*
+- ✗ *I couldn't care more what he thinks. It's not important to me.* (significa lo contrario de «me da igual») → ✓ *I couldn't care **less** what he thinks. It's not important to me.*
 - ✗ *I couldn't agree with you most.* → ✓ *I couldn't agree with you **more**.*
 - ✗ *The weather can't be better today!* → ✓ *The weather **couldn't** be better today!*
 - ✗ *This room could be very bigger.* (very no va con el comparativo) → ✓ *This room could be **much** bigger.* / *This room could be a lot bigger.*

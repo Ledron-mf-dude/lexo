@@ -130,7 +130,7 @@ How to combine tenses in a story is in [“Narrative tenses: past tenses in a st
 - ✗ *When I arrived, the film already started.* → ✓ *When I arrived, the film **had already started**.*
 - ✗ *I had been knowing her for years.* → ✓ *I **had known** her for years.* (know is a state)
 - ✗ *She was tired because she has been running all day.* → ✓ *She was tired because she **had been running** all day.*
-- ✗ *It was the first time I saw the sea.* → ✓ *It was the first time I **had seen** the sea.*
+- ✗ *It was the first time I have seen the sea.* → ✓ *It was the first time I **had seen** the sea.* / *It was the first time I **saw** the sea.*
 - ✗ *Had you went there before?* → ✓ *Had you **gone** there before?* (after had comes V3)
 - ✗ *I had been waiting since two hours.* → ✓ *I had been waiting **for** two hours.*
 - ✗ *By the time we arrived, the shop has closed.* → ✓ *By the time we arrived, the shop **had closed**.*

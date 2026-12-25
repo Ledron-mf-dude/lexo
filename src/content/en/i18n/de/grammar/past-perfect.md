@@ -132,7 +132,7 @@ Wie man die Zeitformen in einer Geschichte verbindet, zeigt [„Erzählzeiten: d
 - ✗ *When I arrived, the film already started.* (die frühere Handlung braucht das Past Perfect) → ✓ *When I arrived, the film **had already started**.*
 - ✗ *I had been knowing her for years.* → ✓ *I **had known** her for years.* (*know* ist ein Zustandsverb)
 - ✗ *She was tired because she has been running all day.* (Bezugspunkt in der Vergangenheit) → ✓ *She was tired because she **had been running** all day.*
-- ✗ *It was the first time I saw the sea.* → ✓ *It was the first time I **had seen** the sea.*
+- ✗ *It was the first time I have seen the sea.* → ✓ *It was the first time I **had seen** the sea.* / *It was the first time I **saw** the sea.*
 - ✗ *Had you went there before?* → ✓ *Had you **gone** there before?* (nach *had* steht das Partizip II)
 - ✗ *I had been waiting since two hours.* (*since* nur mit Zeitpunkt) → ✓ *I had been waiting **for** two hours.*
 - ✗ *By the time we arrived, the shop has closed.* → ✓ *By the time we arrived, the shop **had closed**.*

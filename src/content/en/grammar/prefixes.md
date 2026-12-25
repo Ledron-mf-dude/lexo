@@ -24,14 +24,14 @@ tags: [prefixes, un-, in-, im-, il-, ir-, dis-, non-, mis-, re-, over-, under-, 
 
 - `im-`, `il-`, `ir-` — це той самий `in-`, який підлаштувався під першу літеру кореня. Але правило працює лише в один бік: перед *p, l, r* буває й `un-`: ***un**pleasant, **un**popular, **un**lucky, **un**reliable, **un**real*.
 - Якщо сумніваєтеся між `un-` та `in-`, перевірте в словнику. Корисна підказка: `un-` приєднується майже до всіх прикметників на *-ed* та *-ing* (*unmarried, uninteresting*) і на *-able* (*unforgettable, uncomfortable*); `in-` — до слів на *-ible* (*invisible, incredible, inflexible*).
-- `non-` лише класифікує, без оцінки: *a **non-**professional* (не фахівець) — *an **un**professional answer* (непрофесійна, погана відповідь).
+- `non-` лише класифікує, без оцінки: *a non-professional* (не фахівець) — *an **un**professional answer* (непрофесійна, погана відповідь).
 
 ## Un- і dis- з дієсловами: зворотна дія
 
 З дієсловами ці префікси означають не «не», а «зробити навпаки»:
 
 - ***un**lock, **un**pack, **un**plug, **un**tie, **un**do, **un**dress, **un**load* — відімкнути, розпакувати…
-- ***dis**appear, **dis**connect, **dis**cover, **dis**continue, **dis**qualify*
+- ***dis**appear, **dis**connect, **dis**continue, **dis**qualify*
 
 *I **don't** lock the door* (не замикаю) ≠ *I **unlock** the door* (відмикаю).
 
@@ -112,7 +112,7 @@ tags: [prefixes, un-, in-, im-, il-, ir-, dis-, non-, mis-, re-, over-, under-, 
 - «Пере-» буває різним: «переписати» — ***re**write*, «пересмажити» — ***over**cook*, «переоцінити» — ***over**estimate*, «перекласти» — *translate* (без префікса).
 - «Неправильно зрозуміти» — одне слово ***mis**understand*, а не *understand wrong*.
 - «Проспати» — ***over**sleep*; «недооцінити» — ***under**estimate*.
-- «Колишній чоловік» — ***ex-**husband*; *former* теж можна, але *ex-* звичайніше в розмові.
+- «Колишній чоловік» — *ex-husband*; *former* теж можна, але *ex-* звичайніше в розмові.
 - «Безцінний досвід» — *invaluable experience*: слово не заперечне.
 
 ## Типові помилки

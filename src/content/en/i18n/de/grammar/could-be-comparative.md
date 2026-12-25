@@ -42,7 +42,7 @@ Oft ist das höfliche Kritik: *The service **could be better**.* = Der Service i
 | --- | --- | --- |
 | kurz (1 Silbe) | + **-er** | warm → **warmer**, big → **bigger** |
 | auf -y | y → **-ier** | easy → **easier**, happy → **happier** |
-| lang (2+ Silben) | **more** + Adjektiv | **more** interesting, **more** comfortable |
+| lang (3+ Silben) und die meisten zweisilbigen | **more** + Adjektiv | **more** interesting, **more** comfortable |
 | unregelmäßig | eigene Formen | good → **better**, bad → **worse**, far → **further** |
 
 Verbinde nicht beide Muster: *more better*, *more cheaper* sind falsch.
@@ -106,7 +106,7 @@ Noch eine milde Art, dasselbe zu sagen: *The room **isn't as clean as it could b
 - ✗ *It could be better yesterday.* (Vergangenheit: *could have been*) → ✓ *It **could have been** better yesterday.*
 - ✗ *It could has been worse.* (nach *could* die Grundform *have*) → ✓ *It could **have** been worse.*
 - ✗ *"How are you?" — "It couldn't be good."* (höchste Bewertung: Komparativ) → ✓ *"How are you?" — "It **couldn't be better**."*
-- ✗ *I couldn't care more what he thinks.* („völlig egal“: *less*) → ✓ *I couldn't care **less** what he thinks.*
+- ✗ *I couldn't care more what he thinks. It's not important to me.* („völlig egal“: *less*) → ✓ *I couldn't care **less** what he thinks. It's not important to me.*
 - ✗ *I couldn't agree with you most.* (Komparativ, nicht Superlativ) → ✓ *I couldn't agree with you **more**.*
 - ✗ *The weather can't be better today!* (feste Form: *couldn't be*) → ✓ *The weather **couldn't** be better today!*
 - ✗ *This room could be very bigger.* (vor dem Komparativ kein *very*) → ✓ *This room could be **much** bigger.* / *This room could be a lot bigger.*

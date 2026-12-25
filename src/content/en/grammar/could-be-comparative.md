@@ -42,7 +42,7 @@ tags: [could be, couldn't be better, could have been, comparative, warmer, cheap
 | --- | --- | --- |
 | короткий (1 склад) | + **-er** | warm → **warmer**, big → **bigger** |
 | на -y | y → **-ier** | easy → **easier**, happy → **happier** |
-| довгий (2+ склади) | **more** + прикметник | **more** interesting, **more** comfortable |
+| довгий (3+ склади) і більшість двоскладових | **more** + прикметник | **more** interesting, **more** comfortable |
 | неправильні | окремі форми | good → **better**, bad → **worse**, far → **further** |
 
 Не поєднуйте обидва способи: *more better*, *more cheaper* — помилка.
@@ -106,7 +106,7 @@ tags: [could be, couldn't be better, could have been, comparative, warmer, cheap
 - ✗ *It could be better yesterday.* → ✓ *It **could have been** better yesterday.*
 - ✗ *It could has been worse.* → ✓ *It could **have** been worse.*
 - ✗ *"How are you?" — "It couldn't be good."* → ✓ *"How are you?" — "It **couldn't be better**."*
-- ✗ *I couldn't care more what he thinks.* → ✓ *I couldn't care **less** what he thinks.*
+- ✗ *I couldn't care more what he thinks. It's not important to me.* → ✓ *I couldn't care **less** what he thinks. It's not important to me.*
 - ✗ *I couldn't agree with you most.* → ✓ *I couldn't agree with you **more**.*
 - ✗ *The weather can't be better today!* → ✓ *The weather **couldn't** be better today!*
 - ✗ *This room could be very bigger.* → ✓ *This room could be **much** bigger.* / *This room could be a lot bigger.*
