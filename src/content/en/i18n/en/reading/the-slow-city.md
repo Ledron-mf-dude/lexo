@@ -38,7 +38,7 @@ summary: The “slow city” movement: small towns that choose not to race for s
 - inversion-c2 — *Hardly had the twentieth century taught* towns… *when* a handful of them began to wonder… — Inversion after *Hardly* with the Past Perfect and *when*: one thing happened right after another. Do not mix up the pairs: *Hardly / Scarcely … when*, but *No sooner … than*.
 - conditionals-c2 — *Should the movement prove* durable, it will be because… — A conditional with inversion: *should* instead of *If the movement proves*. It is formal and suggests “if it happens to”.
 - double-negatives — *Not infrequently*, the people best placed… — Litotes: denying the opposite (*not infrequently* = quite often). It softens the statement and adds irony.
-- cleft-advanced — it is a question of *who gets to set the pace, and for whom* — Wh-clauses after *a question of*: they move the focus from speed itself to power over speed.
+- noun-clauses — it is a question of *who gets to set the pace, and for whom* — Wh-clauses after *a question of*: they move the focus from speed itself to power over speed.
 - relative-clauses-advanced — the anonymous suburbs *the movement defines itself against* — A relative clause without *which*, with the preposition at the end: *defines itself against (them)*. This is more natural than *against which the movement defines itself*.
 
 ## Questions

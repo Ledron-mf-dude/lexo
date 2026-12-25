@@ -99,7 +99,7 @@ tags: [absolute clause, the meeting over, her voice trembling, with prices risin
 
 - ✓ ***The work done**, they went home.* — зворот.
 - ✓ *When **the work was done**, they went home.* — підрядне зі сполучником.
-- ✗ ~~*The work was done, they went home.*~~ — два речення, з'єднані самою комою (comma splice).
+- ~~*The work was done, they went home.*~~ — неправильно: два речення, з'єднані самою комою (comma splice).
 
 ## Типові помилки
 

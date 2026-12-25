@@ -38,7 +38,7 @@ summary: Ein Essay darüber, warum die Langeweile, vor der wir so eifrig fliehen
 ## Grammar
 - inversion-c2 — *Rarely is there* now a moment… that cannot be filled. — Inversion nach einem verneinenden Adverb am Satzanfang: *Rarely is there* statt *There is rarely*. Eine Hervorhebung im gehobenen Stil.
 - inversion-c2 — *Only when* that supply is interrupted *do we discover* what our own minds produce… — Nach *Only when…* steht die Inversion im Hauptsatz: *do we discover*.
-- formulaic-subjunctive — an apparatus for ensuring that no one *need* ever experience it — *need* ohne *-s* und ohne *to*: Hier ist es ein Modalverb und so unveränderlich wie die Verben in den festen Wendungen. Das klingt gehoben; neutral wäre *needs to*.
+- need-dare — an apparatus for ensuring that no one *need* ever experience it — *need* ohne *-s* und ohne *to*: Hier ist es ein Modalverb wie *can* oder *must* und steht bei einer Verneinung (*no one*). Das klingt gehoben; neutral wäre *needs to*.
 - cleft-advanced — *It is in this state… that* unexpected connections are made — Ein It-cleft, das einen Umstand hervorhebt: genau in diesem Zustand.
 - non-finite-c2 — *To defend* the former *is not to make light of* the latter. — Der *to*-Infinitiv als Subjekt und nach *is*: „Das eine zu verteidigen heißt nicht, das andere zu verharmlosen.“
 

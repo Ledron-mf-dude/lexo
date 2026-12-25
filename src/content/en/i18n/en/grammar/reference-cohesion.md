@@ -64,7 +64,7 @@ After *that / those* there can be another preposition or a participle, not only 
 ## It, this, that
 
 - **it** continues a topic that is already known, usually a thing: *The report is long. **It** has 200 pages.*
-- **this** points to a whole idea just stated and makes it the new topic: *Half the staff resigned. **This** shocked the owners.* (*It shocked…* would be read as “the report / the company shocked them”.)
+- **this** points to a whole idea just stated and makes it the new topic: *Half the staff resigned. **This** shocked the owners.* (*It* is weaker here: the reader would first look for a single thing named earlier.)
 - **that** puts an idea at a distance — someone else’s, or one the writer does not agree with: *Some say prices will fall. I doubt **that**.*
 
 ## Do so, so, not

@@ -38,7 +38,7 @@ summary: Un ensayo sobre por qué el aburrimiento, del que huimos con tanto empe
 ## Grammar
 - inversion-c2 — *Rarely is there* now a moment… that cannot be filled. — Inversión después de un adverbio negativo al principio: *Rarely is there* en lugar de *There is rarely*. Es un énfasis literario.
 - inversion-c2 — *Only when* that supply is interrupted *do we discover* what our own minds produce… — Después de *Only when…*, la inversión pasa a la oración principal: *do we discover*.
-- formulaic-subjunctive — an apparatus for ensuring that no one *need* ever experience it — *need* no lleva -s aunque el sujeto sea *no one*, como los verbos de las expresiones fijas con subjuntivo. Suena elevado y literario; la forma neutra es *needs to*.
+- need-dare — an apparatus for ensuring that no one *need* ever experience it — *need* es aquí un verbo modal: sin *-s* y sin *to*, como *can* o *must*. Se usa con una negación (*no one*). Suena elevado y literario; la forma neutra es *needs to*.
 - cleft-advanced — *It is in this state… that* unexpected connections are made — Una oración escindida que destaca una circunstancia: es precisamente en ese estado cuando surgen las conexiones.
 - non-finite-c2 — *To defend* the former *is not to make light of* the latter. — El infinitivo como sujeto y como atributo: «Defender lo primero no es quitar importancia a lo segundo».
 

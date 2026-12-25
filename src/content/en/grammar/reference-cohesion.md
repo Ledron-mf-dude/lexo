@@ -65,7 +65,7 @@ tags: [the former, the latter, that of, those of, those who, such, such behaviou
 ## It, this, that
 
 - **it** продовжує вже відому тему — предмет: *The report is long. **It** has 200 pages.*
-- **this** вказує на цілу щойно висловлену думку й робить її новою темою: *Half the staff resigned. **This** shocked the owners.* (*It shocked…* читалося б як «звіт / компанія шокувала».)
+- **this** вказує на цілу щойно висловлену думку й робить її новою темою: *Half the staff resigned. **This** shocked the owners.* (*It* тут слабше: читач спершу шукав би окремий предмет, названий раніше.)
 - **that** відсуває думку — чужу або ту, з якою автор не згоден: *Some say prices will fall. I doubt **that**.*
 
 ## Do so, so, not

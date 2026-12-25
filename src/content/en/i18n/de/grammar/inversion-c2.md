@@ -103,7 +103,7 @@ In Erzählungen ist nach der direkten Rede Inversion mit einem Nomen möglich: *
 - ✗ *So tired I was that I fell asleep at my desk.* → ✓ *So tired **was I** that I fell asleep at my desk.*
 - ✗ *Look, here comes he now!* → ✓ *Look, here **he comes** now!*
 - ✗ *Hadn't it been for the map, we would have got lost.* → ✓ ***Had it not been** for the map, we would have got lost.*
-- ✗ *Down the rain came and we all got soaked.* → ✓ *Down **came the rain** and we all got soaked.*
+- ✗ *Down did the rain come and we all got soaked.* → ✓ *Down **came the rain** and we all got soaked.*
 - ✗ *Not a single word she said during the meeting.* → ✓ *Not a single word **did she say** during the meeting.*
 - ✗ *Was I to win the lottery, I would buy a house.* → ✓ ***Were I to** win the lottery, I would buy a house.*
 - ✗ *Gone the days are when we could leave our doors unlocked.* → ✓ ***Gone are the days** when we could leave our doors unlocked.*

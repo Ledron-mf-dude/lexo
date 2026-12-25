@@ -66,7 +66,7 @@ Detrás de *that / those* puede ir no solo *of*, sino también otra preposición
 ## It, this, that
 
 - **it** continúa con un tema ya conocido, una cosa: *The report is long. **It** has 200 pages.*
-- **this** señala toda la idea que se acaba de expresar y la convierte en el nuevo tema («esto»): *Half the staff resigned. **This** shocked the owners.* (*It shocked…* se entendería como «el informe / la empresa sorprendió».)
+- **this** señala toda la idea que se acaba de expresar y la convierte en el nuevo tema («esto»): *Half the staff resigned. **This** shocked the owners.* (*It* sería más débil aquí: el lector buscaría primero una cosa concreta ya nombrada.)
 - **that** toma distancia de una idea, ajena o con la que el autor no está de acuerdo («eso»): *Some say prices will fall. I doubt **that**.*
 
 ## Do so, so, not
