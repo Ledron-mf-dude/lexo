@@ -82,7 +82,7 @@ Das Verb schreibt man getrennt, das Nomen zusammen oder mit Bindestrich: *The pl
 
 ## Nomen + 's + Nomen als Bezeichnung einer Art
 
-Einige feste Bezeichnungen haben `'s`, obwohl die Sache keiner bestimmten Person gehört: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** licence* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Hier heißt `'s` „bestimmt für“ oder „stammt von“. Lern solche Bezeichnungen als Ganzes.
+Einige feste Bezeichnungen haben `'s`, obwohl die Sache keiner bestimmten Person gehört: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** license* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Hier heißt `'s` „bestimmt für“ oder „stammt von“. Lern solche Bezeichnungen als Ganzes.
 
 ## Zählbarkeit und Artikel
 

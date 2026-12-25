@@ -25,7 +25,7 @@ tags: [cleft sentences, it was who, what I need is, wh-cleft, emphasis, all I wa
 
 ## It-cleft
 
-**It is / was + виділене слово + who / that / when / where + решта**
+**It is / was + виділене слово + who / that + решта**
 
 | Звичайне речення | З наголосом |
 | --- | --- |

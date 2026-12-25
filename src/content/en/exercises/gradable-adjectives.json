@@ -213,9 +213,11 @@
    "type": "fill",
    "q": "I haven't eaten all day. I'm absolutely ___. (hungry)",
    "answer": [
-    "starving"
+    "starving",
+    "famished",
+    "ravenous"
    ],
-   "why": "Після *absolutely* потрібен крайній прикметник: *hungry* → *starving*.",
+   "why": "Після *absolutely* потрібен крайній прикметник: *hungry* → *starving* (також *famished*, *ravenous*).",
    "hint": "(крайній відповідник hungry)"
   },
   {
@@ -298,9 +300,14 @@
    "type": "fill",
    "q": "I'm not ___ ready. Give me two more minutes.",
    "answer": [
-    "quite"
+    "quite",
+    "completely",
+    "fully",
+    "entirely",
+    "totally"
    ],
-   "why": "*not quite* — «не зовсім»: *I'm not quite ready.*"
+   "why": "*not quite* — «не зовсім»: *I'm not quite ready.* Також можливі *completely, fully, entirely, totally*.",
+   "hint": "(не зовсім)"
   },
   {
    "id": "gradable-adjectives-26",

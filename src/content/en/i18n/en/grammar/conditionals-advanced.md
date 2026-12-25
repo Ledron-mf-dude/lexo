@@ -20,7 +20,7 @@ This article adds to [“Conditionals: zero, first, second, third, mixed”](/gr
 | **in case** | as a precaution, because it may happen | Take a coat **in case** it's cold. |
 | **otherwise / or else** | if not, then… | Leave now, **otherwise** you'll miss it. |
 
-- *Unless* means “except if”: it names the only case when the main action will not happen. So it is not used when *if … not* means “because … not”: *I'd be happier **if** I **didn't** work so much* (not *unless I worked*), and it does not start a question: *What will you do **if** you **don't** pass?*
+- *Unless* means “except if”: it names the only case when the main action will not happen. So it is not used when *if … not* means “because … not”: *I'd be happier **if** I **didn't** work so much* (not *unless I worked*), and it is not used in a question about the result (“what if … not?”): *What will you do **if** you **don't** pass?*
 - After all these words, use a present tense for the future, not *will*: *provided it **is** free*, *in case it **rains***.
 - *in case* is not “if”: *Take a coat **in case** it's cold* (take it now, before you know) — *Put on a coat **if** it's cold* (only when it turns out to be cold). With a noun, use *in case of*: *In case of fire, use the stairs.*
 

@@ -136,7 +136,7 @@ More in [“Absolute clauses: the meeting over, weather permitting”](/grammar/
 
 ## Common mistakes
 
-- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* (the action belongs to the subject of the main clause)
+- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* / *While I was walking home, the rain started.* (the action belongs to the subject of the main clause)
 - ✗ *Having finish work, she left.* → ✓ ***Having finished** work…*
 - ✗ *The man stood there is my uncle.* → ✓ *The man **standing** there…*
 - ✗ *Writing in 1900, the book is old.* → ✓ ***Written** in 1900…* (someone wrote the book: passive)

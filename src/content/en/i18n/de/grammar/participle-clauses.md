@@ -136,7 +136,7 @@ Ausführlich in [„Absolute Konstruktionen: the meeting over, weather permittin
 
 ## Typische Fehler
 
-- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* (die Handlung gehört zum Subjekt des Hauptsatzes)
+- ✗ *Walking home, the rain started.* → ✓ *Walking home, **I got caught** in the rain.* / *While I was walking home, the rain started.* (die Handlung gehört zum Subjekt des Hauptsatzes)
 - ✗ *Having finish work, she left.* → ✓ ***Having finished** work…*
 - ✗ *The man stood there is my uncle.* → ✓ *The man **standing** there…*
 - ✗ *Writing in 1900, the book is old.* → ✓ ***Written** in 1900…* (das Buch wurde geschrieben – Passiv)

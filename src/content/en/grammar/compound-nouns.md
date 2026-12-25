@@ -82,7 +82,7 @@ tags: [compound nouns, bus stop, toothpaste, swimming pool, mother-in-law, plura
 
 ## Іменник + 's + іменник як назва виду
 
-Деякі сталі назви мають `'s`, хоч і не означають належність конкретній людині: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** licence* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Тут `'s` означає «призначений для» або «походить від». Запам'ятовуйте такі назви цілими.
+Деякі сталі назви мають `'s`, хоч і не означають належність конкретній людині: *a **children's** book, **women's** clothes, a **men's** room, a **girls'** school, a **driver's** license* (AmE; BrE *a driving licence*), ***goat's** cheese, a **bird's** nest, a **doctor's** appointment*. Тут `'s` означає «призначений для» або «походить від». Запам'ятовуйте такі назви цілими.
 
 ## Лічильність і артикль
 

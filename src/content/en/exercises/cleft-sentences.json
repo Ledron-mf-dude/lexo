@@ -353,13 +353,13 @@
    "type": "choice",
    "q": "This is the house. ___ I grew up.",
    "options": [
-    "It's where",
+    "This is what",
     "That's what",
     "This is where",
     "This is which"
    ],
    "answer": 2,
-   "why": "Зворотний cleft про місце: *This is where I grew up.* *That's what* — про річ, а не місце; *This is which* — неграматично; *It's where* без попереднього контексту звучить незграбно, а тут ми показуємо будинок (*This*)."
+   "why": "Зворотний cleft про місце: *This is where I grew up.* *This is what* і *That's what* — про річ, а не місце; *This is which* — неграматично."
   },
   {
    "id": "cleft-sentences-29",
@@ -393,9 +393,10 @@
    "type": "fill",
    "q": "It's not the money ___ worries me — it's the time.",
    "answer": [
-    "that"
+    "that",
+    "which"
    ],
-   "why": "It-cleft виділяє *the money*; про річ підрядна частина починається з *that*: *It's not the money that worries me.*"
+   "why": "It-cleft виділяє *the money*; про річ підрядна частина починається з *that* (рідше *which*): *It's not the money that worries me.*"
   },
   {
    "id": "cleft-sentences-32",
@@ -420,9 +421,10 @@
    "type": "fill",
    "q": "The reason I called ___ that I need your advice.",
    "answer": [
-    "is"
+    "is",
+    "was"
    ],
-   "why": "*The reason (why) … is that…* — дієслово *is*, далі *that*, а не *because*."
+   "why": "*The reason (why) … is that…* — дієслово *is* (або *was*, бо *called* — минуле), далі *that*, а не *because*."
   },
   {
    "id": "cleft-sentences-35",

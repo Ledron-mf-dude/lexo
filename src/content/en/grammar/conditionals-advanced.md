@@ -21,7 +21,7 @@ tags: [unless, provided that, as long as, supposing, otherwise, but for, if it w
 | **in case** | на випадок | Take a coat **in case** it's cold. |
 | **otherwise / or else** | інакше | Leave now, **otherwise** you'll miss it. |
 
-- *Unless* означає «хіба що»: воно називає єдиний випадок, коли головна дія не відбудеться. Тому його не вживаємо, коли *if … not* означає «через те, що не»: *I'd be happier **if** I **didn't** work so much* (не *unless I worked*), і не починаємо ним питання: *What will you do **if** you **don't** pass?*
+- *Unless* означає «хіба що»: воно називає єдиний випадок, коли головна дія не відбудеться. Тому його не вживаємо, коли *if … not* означає «через те, що не»: *I'd be happier **if** I **didn't** work so much* (не *unless I worked*), і не ставимо в питання про наслідок («що буде, якщо не…»): *What will you do **if** you **don't** pass?*
 - Після всіх цих слів про майбутнє — теперішній час, не *will*: *provided it **is** free*, *in case it **rains***.
 - *in case* — не «якщо»: *Take a coat **in case** it's cold* (візьми заздалегідь) — *Put on a coat **if** it's cold* (лише коли буде холодно). З іменником — *in case of*: *In case of fire, use the stairs.*
 
