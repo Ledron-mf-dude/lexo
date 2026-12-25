@@ -57,7 +57,7 @@ tags: [traer, llevar, traigo, llevo, traje, trajo, trajeron, traído, tráeme, l
 ## Типові помилки
 
 - ✗ *Camarero, ¿me lleva la cuenta a esta mesa, por favor?* → ✓ *Camarero, ¿me **trae** la cuenta a esta mesa, por favor?*
-- ✗ *Ven aquí y llévame el móvil.* → ✓ *Ven aquí y **tráeme** el móvil.*
+- ✗ *Tengo sed. Ven aquí y llévame un vaso de agua, por favor.* → ✓ *Tengo sed. Ven aquí y **tráeme** un vaso de agua, por favor.*
 - ✗ *Yo traio el pan todos los días.* → ✓ *Yo **traigo** el pan todos los días.*
 - ✗ *Ayer Ana vino a mi casa y traió un pastel.* → ✓ *Ayer Ana vino a mi casa y **trajo** un pastel.*
 - ✗ *Mis amigos me trajieron flores.* → ✓ *Mis amigos me **trajeron** flores.*

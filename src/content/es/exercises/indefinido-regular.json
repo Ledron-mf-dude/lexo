@@ -109,15 +109,15 @@
     {
       "id": "indefinido-regular-9",
       "type": "choice",
-      "q": "У якому реченні *trabajamos* — минулий час?",
+      "q": "У якому реченні «trabajamos» — минулий час?",
       "options": [
         "El viernes pasado trabajamos hasta las ocho.",
-        "Trabajamos todos los días hasta las ocho.",
+        "Normalmente trabajamos hasta las ocho.",
         "Mañana trabajamos hasta las ocho.",
         "Ahora trabajamos en casa."
       ],
       "answer": 0,
-      "why": "Форма *nosotros* в дієсловах на -ar однакова в presente та indefinido, час показує контекст: *el viernes pasado* — минуле. *todos los días* і *ahora* — теперішнє, *mañana* — план на майбутнє."
+      "why": "Форма *nosotros* в дієсловах на -ar однакова в presente та indefinido, час показує контекст: *el viernes pasado* — минуле. *normalmente* і *ahora* — теперішнє, *mañana* — план на майбутнє."
     },
     {
       "id": "indefinido-regular-10",
@@ -194,6 +194,7 @@
         "trabajó"
       ],
       "strict": true,
+      "hint": "(indefinido)",
       "why": "*Marta* — третя особа, дієслово на -ar: *trabajó*. Знак наголосу тут обов'язковий: *trabajo* без нього — «я працюю»."
     },
     {
@@ -212,6 +213,7 @@
       "answer": [
         "conocí"
       ],
+      "hint": "(indefinido)",
       "why": "«Я» в дієсловах на -er — *-í*: *conocí*. Форма *conozco* — лише в presente."
     },
     {
@@ -221,6 +223,7 @@
       "answer": [
         "saliste"
       ],
+      "hint": "(indefinido)",
       "why": "*tú* в дієсловах на -ir — *-iste*, без *-s*: *saliste*. *anoche* вимагає минулого часу."
     },
     {
@@ -230,6 +233,7 @@
       "answer": [
         "salimos"
       ],
+      "hint": "(indefinido)",
       "why": "*nosotros* в дієсловах на -ir — *-imos*: *salimos*. Така сама форма є в presente, але *ayer* показує, що це минуле."
     },
     {
@@ -239,6 +243,7 @@
       "answer": [
         "aprendisteis"
       ],
+      "hint": "(indefinido)",
       "why": "*vosotros* в дієсловах на -er — *-isteis*: *aprendisteis*. *aprendéis* — теперішній час, а мова про торік."
     },
     {
@@ -263,7 +268,8 @@
       ],
       "answer": [
         "Ayer comimos en casa de Marta",
-        "Comimos en casa de Marta ayer"
+        "Comimos en casa de Marta ayer",
+        "Comimos ayer en casa de Marta"
       ],
       "hint": "Учора ми їли вдома в Марти.",
       "why": "«Ми» в минулому від *comer* — *comimos*. *ayer* може стояти на початку або в кінці."
@@ -299,7 +305,8 @@
       ],
       "answer": [
         "Anoche no salimos de casa",
-        "No salimos de casa anoche"
+        "No salimos de casa anoche",
+        "No salimos anoche de casa"
       ],
       "hint": "Учора ввечері ми не виходили з дому.",
       "why": "*no* стоїть прямо перед дієсловом, а *anoche* — на початку або в кінці. «З дому» — *de casa*."

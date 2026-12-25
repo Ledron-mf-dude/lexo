@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "check": "node scripts/check-i18n.ts en && node scripts/check-i18n.ts de && node scripts/check-i18n.ts es && node scripts/check-content.ts en --quiet && node scripts/check-content.ts en --native en --strict --quiet && node scripts/check-content.ts en --native de --strict --quiet && node scripts/check-content.ts en --native es --strict --quiet && node scripts/check-content.ts de --quiet && node scripts/check-content.ts de --native en --strict --quiet && node scripts/check-content.ts de --native de --strict --quiet && node scripts/check-content.ts de --native es --strict --quiet && node scripts/check-content.ts es --quiet && node scripts/check-content.ts es --native en --strict --quiet && node scripts/check-content.ts es --native de --strict --quiet && node scripts/check-content.ts es --native es --strict --quiet",
+    "check": "node scripts/check-i18n.ts en && node scripts/check-i18n.ts de && node scripts/check-i18n.ts es && node scripts/check-content.ts en --quiet && node scripts/check-content.ts en --native en --strict --quiet && node scripts/check-content.ts en --native de --strict --quiet && node scripts/check-content.ts en --native es --strict --quiet && node scripts/check-content.ts de --quiet && node scripts/check-content.ts de --native en --quiet && node scripts/check-content.ts de --native de --quiet && node scripts/check-content.ts de --native es --quiet && node scripts/check-content.ts es --quiet && node scripts/check-content.ts es --native en --quiet && node scripts/check-content.ts es --native de --quiet && node scripts/check-content.ts es --native es --quiet",
     "preview": "vite preview"
   },
   "dependencies": {

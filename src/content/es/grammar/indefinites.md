@@ -38,7 +38,7 @@ tags: [algo, alguien, nada, nadie, algún, alguna, algunos, ningún, ninguna, ni
 | однина | **algún** libro | **alguna** revista |
 | множина | **algunos** libros | **algunas** revistas |
 
-- В однині — «якийсь, будь-який»: *¿Hay **algún** banco por aquí?* — Тут є якийсь банк?
+- В однині — «якийсь, який-небудь»: *¿Hay **algún** banco por aquí?* — Тут є якийсь банк?
 - У множині — «кілька, деякі»: *Tengo **algunos** amigos en Bilbao.* — У мене є кілька друзів у Більбао. ***Algunas** tiendas abren los domingos.* — Деякі магазини працюють у неділю.
 - **alguna vez** — «колись, коли-небудь»: *¿Has estado **alguna vez** en Sevilla?* — Ти колись бував у Севільї?
 

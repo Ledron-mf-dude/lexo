@@ -25,7 +25,7 @@ tags: [nos vemos, se quieren, conocerse, ponerse, ponerse nervioso, dormirse, ll
 
 ## Почуття: enfadarse, preocuparse, alegrarse
 
-Багато почуттів іспанська передає зворотним дієсловом, і кожне має свій прийменник:
+Багато почуттів іспанська передає зворотним дієсловом, часто зі своїм прийменником:
 
 | Дієслово | Значення | Приклад |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ tags: [nos vemos, se quieren, conocerse, ponerse, ponerse nervioso, dormirse, ll
 - «Я схожий на батька» — *Me parezco **a** mi padre*, не *en mi padre*.
 - «Я сердюся на тебе» — *Me enfado **contigo***: *con*, а не *en* чи *a*.
 - «Я заснув» — ***me dormí***, а *dormí* — «я поспав».
-- «Ми ладнаємо» — *Nos llevamos **bien***: українське «-ся» тут зникло, а іспанське *nos* потрібне.
+- «Ми ладнаємо» — *Nos llevamos **bien***: українською «-ся» немає, а іспанське *nos* обов'язкове.
 
 ## Типові помилки
 

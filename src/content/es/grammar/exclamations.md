@@ -51,7 +51,7 @@ tags: [¡qué…!, ¡qué bonito!, ¡qué frío!, ¡qué bien!, ¡cuánto!, ¡cu
 | чоловічий рід | *¡**Cuánto** ruido!* | *¡**Cuántos** coches!* |
 | жіночий рід | *¡**Cuánta** gente!* | *¡**Cuántas** flores!* |
 
-Перед дієсловом форма одна — *cuánto*: *¡**Cuánto** trabajas!* — Як багато ти працюєш! *¡Cuánto **cuesta**!* — Як дорого коштує!
+Перед дієсловом форма одна — *cuánto*: *¡**Cuánto** trabajas!* — Як багато ти працюєш! *¡Cuánto **cuesta**!* — Скільки ж це коштує!
 
 Ті самі слова в питаннях — у «Питальні слова: qué, dónde, cuándo, cómo».
 
@@ -76,7 +76,7 @@ tags: [¡qué…!, ¡qué bonito!, ¡qué frío!, ¡qué bien!, ¡cuánto!, ¡cu
 
 1. Після слова стоїть прикметник, прислівник або іменник без «багато» — *qué*.
 2. Є іменник **і** прикметник — *qué* + іменник + *más / tan* + прикметник.
-3. «Скільки, як багато» — *cuánto, cuánta, cuántos, cuántas* за іменником.
+3. «Скільки, як багато» — *cuánto, cuánta, cuántos, cuántas*, узгоджене з іменником.
 4. Одразу далі дієслово — *cómo* (як) або *cuánto* (як багато).
 5. Підмет — після дієслова.
 
@@ -90,7 +90,7 @@ tags: [¡qué…!, ¡qué bonito!, ¡qué frío!, ¡qué bien!, ¡cuánto!, ¡cu
 
 ## Типові помилки
 
-- ✗ *¡Qué un día bonito!* → ✓ *¡Qué día **más** bonito!* / *¡Qué día tan bonito!*
+- ✗ *¡Qué un día bonito!* → ✓ *¡Qué día **más** bonito!* / *¡Qué día tan bonito!* / *¡Qué bonito día!*
 - ✗ *¡Qué es bonito este parque!* → ✓ *¡Qué **bonito es** este parque!*
 - ✗ *¡Qué guapa Ana está hoy!* → ✓ *¡Qué guapa **está Ana** hoy!* / *¡Qué guapa está hoy Ana!*
 - ✗ *¡Cuánto gente hay aquí!* → ✓ *¡**Cuánta** gente hay aquí!*

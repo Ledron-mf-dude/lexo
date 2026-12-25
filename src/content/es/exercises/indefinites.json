@@ -42,7 +42,7 @@
     {
       "id": "indefinites-4",
       "type": "choice",
-      "q": "Oigo voces. ¿Hay ___ en la cocina?",
+      "q": "Oigo un ruido. ¿Hay ___ en la cocina?",
       "options": [
         "alguien",
         "algún",
@@ -50,7 +50,7 @@
         "alguna"
       ],
       "answer": 0,
-      "why": "Голоси — це люди, а в питанні «хтось» — *alguien*: *¿Hay alguien en la cocina?* *algún* потребує іменника, *alguna* замінює іменник, якого тут не було, *nada* — «нічого»."
+      "why": "«Хтось» у питанні — *alguien*: *¿Hay alguien en la cocina?* *algún* потребує іменника, *alguna* замінює іменник, якого тут не було, *nada* — «нічого»."
     },
     {
       "id": "indefinites-5",
@@ -242,7 +242,7 @@
     {
       "id": "indefinites-21",
       "type": "fill",
-      "q": "¿___ de vosotras habla francés?",
+      "q": "¿___ (alguno) de vosotras habla francés?",
       "hint": "(хтось із вас)",
       "answer": [
         "Alguna"
@@ -331,7 +331,8 @@
       ],
       "answer": [
         "Algunas tiendas abren los domingos",
-        "Los domingos abren algunas tiendas"
+        "Los domingos abren algunas tiendas",
+        "Los domingos algunas tiendas abren"
       ],
       "hint": "Деякі магазини працюють у неділю.",
       "why": "*tiendas* — жіночий рід, множина: *algunas*. Часовий вираз може стояти в кінці або на початку."

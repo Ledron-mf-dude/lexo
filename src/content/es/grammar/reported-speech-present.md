@@ -87,7 +87,7 @@ tags: [dice que, dicen que, ha dicho que, pregunta si, pregunta dónde, no sé s
 - ✗ *Ana dice está cansada.* → ✓ *Ana dice **que** está cansada.*
 - ✗ *Ana dice de que no tiene tiempo.* → ✓ *Ana dice **que** no tiene tiempo.*
 - ✗ *Mis padres dice que vienen mañana.* → ✓ *Mis padres **dicen** que vienen mañana.*
-- ✗ *Marta me pregunta que tengo hambre.* → ✓ *Marta me pregunta **si** tengo hambre.*
+- ✗ *Marta me pregunta que tengo hambre.* → ✓ *Marta me pregunta **si** tengo hambre.* / *Marta me pregunta que si tengo hambre.*
 - ✗ *No sé Ana está en casa.* → ✓ *No sé **si** Ana está en casa.* / *No sé si está Ana en casa.*
 - ✗ *Creo Pablo no viene hoy.* → ✓ *Creo **que** Pablo no viene hoy.*
 - ✗ *¿Sabes cuándo salir el tren?* → ✓ *¿Sabes cuándo **sale** el tren?*

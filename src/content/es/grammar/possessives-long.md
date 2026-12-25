@@ -88,10 +88,10 @@ tags: [mío, mía, míos, tuyo, suyo, nuestro, vuestro, el mío, un amigo mío, 
 
 ## Типові помилки
 
-- ✗ *Esta maleta es mi.* → ✓ *Esta maleta es **mía**.*
+- ✗ *Esta maleta es mi.* → ✓ *Esta maleta es **mía**.* / *Esta es mi maleta.*
 - ✗ *Este es mío libro.* → ✓ *Este es **mi** libro.* / *Este libro es mío.*
 - ✗ *Esta chaqueta es mío.* → ✓ *Esta chaqueta es **mía**.*
-- ✗ *Un mi amigo vive en Bilbao.* → ✓ *Un amigo **mío** vive en Bilbao.*
+- ✗ *Un mi amigo vive en Bilbao.* → ✓ *Un amigo **mío** vive en Bilbao.* / *Mi amigo vive en Bilbao.*
 - ✗ *Lucía es una amiga de mí.* → ✓ *Lucía es una amiga **mía**.*
 - ✗ *Tu coche es azul y mío es rojo.* → ✓ *Tu coche es azul y **el mío** es rojo.*
 - ✗ *Mi casa es pequeña, pero la tu es grande.* → ✓ *Mi casa es pequeña, pero la **tuya** es grande.*

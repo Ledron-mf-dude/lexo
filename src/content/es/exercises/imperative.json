@@ -6,13 +6,13 @@
       "q": "Pablo, ___ más despacio, por favor.",
       "options": [
         "habla",
-        "hablas",
+        "hables",
         "hablad",
         "hable"
       ],
       "answer": 0,
       "hint": "(tú)",
-      "why": "До друга (*tú*) — форма presente без *-s*: *habla*. *hablas* — «ти говориш», *hablad* — до кількох (*vosotros*), *hable* — на «Ви» (*usted*)."
+      "why": "До друга (*tú*) — форма presente без *-s*: *habla*. *hables* як наказ — лише в забороні (*no hables*), *hablad* — до кількох (*vosotros*), *hable* — на «Ви» (*usted*)."
     },
     {
       "id": "imperative-2",
@@ -34,13 +34,13 @@
       "q": "Ana, ___ los deberes antes de cenar.",
       "options": [
         "hace",
-        "haces",
+        "hagas",
         "haz",
         "haga"
       ],
       "answer": 2,
       "hint": "(tú)",
-      "why": "*hacer* — одна з восьми коротких форм: *haz*. *hace* і *haces* — «робить, робиш» у presente, *haga* — на «Ви»."
+      "why": "*hacer* — одна з восьми коротких форм: *haz*. *hace* — «він робить», *hagas* як наказ — лише в забороні (*no hagas*), *haga* — на «Ви»."
     },
     {
       "id": "imperative-4",
@@ -48,13 +48,13 @@
       "q": "Niños, ___ a la mesa, la comida está lista.",
       "options": [
         "ven",
-        "venís",
-        "venir",
+        "vienen",
+        "vened",
         "venid"
       ],
       "answer": 3,
       "hint": "(vosotros)",
-      "why": "До кількох на «ти» — інфінітив із *-d* замість *-r*: *venir → venid*. *ven* — до однієї людини, *venís* — «ви приходите», presente; інфінітив *venir* наказом бути не може."
+      "why": "До кількох на «ти» — інфінітив із *-d* замість *-r*: *venir → venid*. *ven* — до однієї людини, *vienen* — «вони приходять», presente; форми *vened* немає: голосна як в інфінітиві."
     },
     {
       "id": "imperative-5",
@@ -103,25 +103,25 @@
       "q": "Carlos, ___ al médico hoy mismo. Tienes fiebre.",
       "options": [
         "va",
-        "vas",
+        "id",
         "vaya",
         "ve"
       ],
       "answer": 3,
-      "why": "*ir* у *tú* — *ve*: «сходи до лікаря». *va, vas* — presente, *vaya* — на «Ви», а тут *tienes*, тобто «ти»."
+      "why": "*ir* у *tú* — *ve*: «сходи до лікаря». *va* — presente, *id* — до кількох друзів, *vaya* — на «Ви», а тут *tienes*, тобто «ти»."
     },
     {
       "id": "imperative-9",
       "type": "choice",
-      "q": "___ bueno y ayuda a tu hermana.",
+      "q": "Pablo, ___ bueno y ayuda a tu hermana.",
       "options": [
-        "Sé",
-        "Eres",
-        "Es",
-        "Sea"
+        "sé",
+        "eres",
+        "ser",
+        "sea"
       ],
       "answer": 0,
-      "why": "*ser* у *tú* — *sé*, зі знаком наголосу. *eres* і *es* — presente; *sea* — на «Ви», а поряд стоять *ayuda* і *tu*."
+      "why": "*ser* у *tú* — *sé*, зі знаком наголосу. *eres* — presente, *ser* — інфінітив; *sea* — на «Ви», а поряд стоять *ayuda* і *tu*."
     },
     {
       "id": "imperative-10",
@@ -130,12 +130,12 @@
       "options": [
         "cierra",
         "cerrad",
-        "cerráis",
+        "cierre",
         "cierrad"
       ],
       "answer": 1,
       "hint": "(vosotros)",
-      "why": "*vosotros*: *cerrar → cerrad*, без дифтонга, бо форму робимо від інфінітива. *cierrad* не існує, *cierra* — до одного, *cerráis* — «ви зачиняєте»."
+      "why": "*vosotros*: *cerrar → cerrad*, без дифтонга, бо форму робимо від інфінітива. *cierrad* не існує, *cierra* — до одного, *cierre* — до одного на «Ви»."
     },
     {
       "id": "imperative-11",
@@ -143,13 +143,13 @@
       "q": "Marta, ___ la mesa, por favor. Vamos a comer.",
       "options": [
         "pone",
-        "pones",
+        "pongas",
         "pon",
         "ponga"
       ],
       "answer": 2,
       "hint": "(tú)",
-      "why": "*poner* — коротка форма *pon*: *pon la mesa* (накрий на стіл). *pone, pones* — presente, *ponga* — на «Ви»."
+      "why": "*poner* — коротка форма *pon*: *pon la mesa* (накрий на стіл). *pone* — presente, *pongas* як наказ — лише в забороні (*no pongas*), *ponga* — на «Ви»."
     },
     {
       "id": "imperative-12",
@@ -246,7 +246,8 @@
       ],
       "answer": [
         "Abre la ventana por favor",
-        "Por favor abre la ventana"
+        "Por favor abre la ventana",
+        "Abre por favor la ventana"
       ],
       "hint": "Відчини вікно, будь ласка.",
       "why": "*tú*: *abres* без *-s* — *abre*. *Por favor* може стояти на початку або в кінці."

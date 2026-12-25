@@ -97,7 +97,7 @@ tags: [indefinido, imperfecto, cuando, mientras, llovía, salí, era, fue, de re
 - ✗ *Cuando tuve diez años, vivíamos en Bilbao.* → ✓ *Cuando **tenía** diez años, vivíamos en Bilbao.*
 - ✗ *Yo nacía en 1998 en un pueblo pequeño.* → ✓ *Yo **nací** en 1998 en un pueblo pequeño.* / *Nací en 1998 en un pueblo pequeño.*
 - ✗ *Estábamos en el parque y de repente empezaba a llover.* → ✓ *Estábamos en el parque y de repente **empezó** a llover.*
-- ✗ *El año pasado yo iba solo dos veces al cine.* → ✓ *El año pasado yo **fui** solo dos veces al cine.* / *El año pasado fui solo dos veces al cine.*
+- ✗ *El año pasado yo iba solo dos veces al cine.* → ✓ *El año pasado yo **fui** solo dos veces al cine.* / *El año pasado fui solo dos veces al cine.* / *El año pasado solo fui dos veces al cine.*
 - ✗ *Mi padre trabajaba allí diez años y después cambió de trabajo.* → ✓ *Mi padre **trabajó** allí diez años y después cambió de trabajo.*
 - ✗ *Ayer, cuando salí de casa, hizo mucho sol.* → ✓ *Ayer, cuando salí de casa, **hacía** mucho sol.*
 - ✗ *Cuando fui pequeña, me gustaba dibujar.* → ✓ *Cuando **era** pequeña, me gustaba dibujar.*

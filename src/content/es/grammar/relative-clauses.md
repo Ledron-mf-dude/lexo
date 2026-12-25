@@ -91,7 +91,7 @@ tags: [que, donde, lo que, el que, la que, los que, las que, quien, con quien, l
 - ✗ *El libro que lo leo es muy interesante.* → ✓ *El libro **que leo** es muy interesante.*
 - ✗ *Las fotos que las hizo Ana son bonitas.* → ✓ *Las fotos **que hizo** Ana son bonitas.* / *Las fotos que Ana hizo son bonitas.*
 - ✗ *Tengo un amigo vive en Bilbao.* → ✓ *Tengo un amigo **que** vive en Bilbao.*
-- ✗ *El hotel que dormimos era muy caro.* → ✓ *El hotel **donde** dormimos era muy caro.* / *El hotel en el que dormimos era muy caro.*
+- ✗ *El hotel que dormimos era muy caro.* → ✓ *El hotel **donde** dormimos era muy caro.* / *El hotel en el que dormimos era muy caro.* / *El hotel en que dormimos era muy caro.*
 - ✗ *Todo que necesito está en la maleta.* → ✓ *Todo **lo que** necesito está en la maleta.*
 - ✗ *Que dices es verdad.* → ✓ ***Lo que** dices es verdad.*
 - ✗ *Los chicos ques estudian aquí son de Ucrania.* → ✓ *Los chicos **que** estudian aquí son de Ucrania.*

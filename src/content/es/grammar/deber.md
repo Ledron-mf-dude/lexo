@@ -94,10 +94,10 @@ tags: [deber, debes, debo, no debes, deberías, debería, deber de, lo mejor es,
 
 - ✗ *Debes que descansar más.* → ✓ ***Debes descansar** más.* / *Tienes que descansar más.*
 - ✗ *Debo a estudiar para el examen.* → ✓ ***Debo estudiar** para el examen.*
-- ✗ *Yo debe llamar a mi madre.* → ✓ *Yo **debo** llamar a mi madre.*
+- ✗ *Yo debe llamar a mi madre.* → ✓ *Yo **debo** llamar a mi madre.* / *Yo debería llamar a mi madre.*
 - ✗ *Los niños debe dormir más.* → ✓ *Los niños **deben** dormir más.* / *Los niños deberían dormir más.*
 - ✗ *Deberías descansas un poco.* → ✓ *Deberías **descansar** un poco.*
-- ✗ *Tú debería hablar con el profesor.* → ✓ *Tú **deberías** hablar con el profesor.*
-- ✗ *Vosotros debes escuchar a la profesora.* → ✓ *Vosotros **debéis** escuchar a la profesora.*
-- ✗ *Lo mejor es que descansar.* → ✓ *Lo mejor es **descansar**.*
+- ✗ *Tú debería hablar con el profesor.* → ✓ *Tú **deberías** hablar con el profesor.* / *Tú debes hablar con el profesor.*
+- ✗ *Vosotros debes escuchar a la profesora.* → ✓ *Vosotros **debéis** escuchar a la profesora.* / *Vosotros deberíais escuchar a la profesora.*
+- ✗ *Lo mejor es que descansar.* → ✓ *Lo mejor es **descansar**.* / *Lo mejor es que descanses.*
 - ✗ *¿Por qué no hablando con ella?* → ✓ *¿Por qué no **hablas** con ella?* / *¿Por qué no hablar con ella?*

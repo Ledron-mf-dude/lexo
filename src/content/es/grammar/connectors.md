@@ -82,8 +82,8 @@ tags: [como, así que, por eso, entonces, sino, sino que, no solo sino también,
 - ✗ *Como estoy cansado, así que no salgo.* → ✓ ***Como** estoy cansado, no salgo.* / *Estoy cansado, así que no salgo.*
 - ✗ *Aunque es caro, pero lo compro.* → ✓ ***Aunque** es caro, lo compro.* / *Es caro, pero lo compro.*
 - ✗ *No solo habla inglés, pero también francés.* → ✓ *No solo habla inglés, **sino** también francés.*
-- ✗ *No salimos porque el frío.* → ✓ *No salimos **por** el frío.*
-- ✗ *Mi hermano no es médico, sino es profesor.* → ✓ *Mi hermano no es médico, **sino** profesor.*
+- ✗ *No salimos porque el frío.* → ✓ *No salimos **por** el frío.* / *No salimos porque hace frío.*
+- ✗ *Mi hermano no es médico, sino es profesor.* → ✓ *Mi hermano no es médico, **sino** profesor.* / *Mi hermano no es médico, sino que es profesor.*
 - ✗ *La casa no es grande, sino me gusta mucho.* → ✓ *La casa no es grande, **pero** me gusta mucho.*
-- ✗ *Lo siento, no puedo ir: es trabajo mañana por la mañana.* → ✓ *Lo siento, no puedo ir: **es que** trabajo mañana por la mañana.*
+- ✗ *Lo siento, no puedo ir: es trabajo mañana por la mañana.* → ✓ *Lo siento, no puedo ir: **es que** trabajo mañana por la mañana.* / *Lo siento, no puedo ir porque trabajo mañana por la mañana.*
 - ✗ *El hotel es barato y además de está cerca.* → ✓ *El hotel es barato y **además** está cerca.*

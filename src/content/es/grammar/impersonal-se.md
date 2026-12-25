@@ -89,5 +89,5 @@ tags: [se, se habla, se vende, se venden, se puede, no se puede, se come bien, �
 - ✗ *Aquí no puede se fumar.* → ✓ *Aquí no **se puede** fumar.*
 - ✗ *En España la gente cenan tarde.* → ✓ *En España la gente **cena** tarde.*
 - ✗ *Se dicen que Málaga es muy bonita.* → ✓ ***Se dice** que Málaga es muy bonita.* / *Dicen que Málaga es muy bonita.*
-- ✗ *En Argentina se hablan español.* → ✓ *En Argentina se **habla** español.*
+- ✗ *En Argentina se hablan español.* → ✓ *En Argentina se **habla** español.* / *En Argentina hablan español.*
 - ✗ *¿Cómo se escriben tu apellido?* → ✓ *¿Cómo se **escribe** tu apellido?*

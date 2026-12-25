@@ -102,5 +102,5 @@ tags: [si, si llueve, si puedes, si tienes tiempo, si quieres, presente, futuro,
 - ✗ *Si haga sol, iremos a la playa.* → ✓ *Si **hace** sol, iremos a la playa.*
 - ✗ *Si es buen tiempo mañana, comeremos fuera.* → ✓ *Si **hace** buen tiempo mañana, comeremos fuera.*
 - ✗ *Si tienes tiempo, llamarme esta tarde.* → ✓ *Si tienes tiempo, **llámame** esta tarde.*
-- ✗ *Si no vienes, yo ir solo al cine.* → ✓ *Si no vienes, yo **iré** solo al cine.* / *Si no vienes, yo voy solo al cine.*
+- ✗ *Si no vienes, yo ir solo al cine.* → ✓ *Si no vienes, yo **iré** solo al cine.* / *Si no vienes, yo voy solo al cine.* / *Si no vienes, yo voy a ir solo al cine.*
 - ✗ *Si te duele la cabeza, tienes descansar.* → ✓ *Si te duele la cabeza, tienes **que** descansar.*

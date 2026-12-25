@@ -65,7 +65,7 @@ tags: [doler, me duele, me duelen, interesar, parecer, me parece, encantar, mole
 - Враження від завершеної події — indefinido: *Me **gustó** la película.* — Фільм мені сподобався. *Me **gustaron** las fotos.*
 - Стан чи опис — imperfecto: *Ayer no trabajé: me **dolía** la cabeza.* — Учора я не працював: у мене боліла голова.
 
-Про людей обережно: *Me gusta Pablo* — це романтична симпатія. Просто приємна людина — *Pablo me **cae bien***; поки досить упізнавати цей вираз.
+Про людей обережно: *Me gusta Pablo* — це зазвичай романтична симпатія. Просто приємна людина — *Pablo me **cae bien***; поки досить упізнавати цей вираз.
 
 ## Як вибрати
 

@@ -39,7 +39,7 @@ tags: [me lo, me la, te lo, te la, se lo, se la, se los, se las, nos lo, os lo, 
 
 - ***Se lo** doy **a él**.* — Я даю це йому.
 - ***Se lo** digo **a ella**, no a él.* — Я кажу це їй, а не йому.
-- ***Se lo** explico **a ustedes**.* — Я пояснюю це Вам.
+- ***Se lo** explico **a ustedes**.* — Я пояснюю це Вам (кільком).
 
 Це *se* не має нічого спільного зі зворотним *se* (*se levanta*).
 

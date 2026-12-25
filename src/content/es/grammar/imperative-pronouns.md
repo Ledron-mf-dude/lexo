@@ -77,7 +77,7 @@ tags: [dime, dímelo, dámelo, ponlo, siéntate, levántate, levantaos, siéntes
 | compra | c**ó**mpralo | c**ó**mpramelo |
 | escribe | escr**í**beme | escr**í**bemelo |
 
-Просте правило: коротка форма з одного складу + один займенник — без знака (*dime, ponte, hazlo*). Форма з двох чи більше складів на *-a* або *-e* + займенник, а також будь-яка форма + два займенники — зі знаком. Загальні правила — у «Наголос, знак наголосу й ¿ ¡».
+Просте правило: коротка форма з одного складу + один займенник — без знака (*dime, ponte, hazlo*). Форма з двох чи більше складів на *-a*, *-e*, *-an* або *-en* + займенник (*cómpralo, siéntense*), а також будь-яка форма + два займенники — зі знаком. Загальні правила — у «Наголос, знак наголосу й ¿ ¡».
 
 У забороні займенник, навпаки, стоїть перед дієсловом: *No **lo** compres.* — Не купуй його. Про це — у «Заборона: no hables, no comas, no vayas».
 
@@ -100,7 +100,7 @@ tags: [dime, dímelo, dámelo, ponlo, siéntate, levántate, levantaos, siéntes
 ## Типові помилки
 
 - ✗ *Pablo, me di la verdad, por favor.* → ✓ *Pablo, **dime** la verdad, por favor.*
-- ✗ *Me pon un café, por favor.* → ✓ ***Ponme** un café, por favor.*
+- ✗ *Me pon un café, por favor.* → ✓ ***Ponme** un café, por favor.* / *Póngame un café, por favor.*
 - ✗ *¿Los deberes? Los haz ahora mismo.* → ✓ *¿Los deberes? **Hazlos** ahora mismo.*
 - ✗ *¿Qué pasa? Dilome, por favor.* → ✓ *¿Qué pasa? **Dímelo**, por favor.*
 - ✗ *Este libro es de Ana. Dálelo hoy.* → ✓ *Este libro es de Ana. **Dáselo** hoy.*

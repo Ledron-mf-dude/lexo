@@ -116,5 +116,5 @@ Imperativo — це форми «говори», «ходіть», «візьм�
 - ✗ *Señor López, haz usted la reserva hoy.* → ✓ *Señor López, **haga** usted la reserva hoy.* / *Señor López, haga la reserva hoy.*
 - ✗ *Doctor, dice la verdad, por favor.* → ✓ *Doctor, **diga** la verdad, por favor.*
 - ✗ *Niños, come la fruta, por favor.* → ✓ *Niños, **comed** la fruta, por favor.* / *Niños, coman la fruta, por favor.*
-- ✗ *Vosotros esperáis aquí un momento, por favor, y hablad más bajo.* → ✓ *Vosotros **esperad** aquí un momento, por favor, y hablad más bajo.*
+- ✗ *Chicos, cierrad la puerta, por favor.* → ✓ *Chicos, **cerrad** la puerta, por favor.* / *Chicos, cierren la puerta, por favor.*
 - ✗ *Señora García, vene mañana a las diez.* → ✓ *Señora García, **venga** mañana a las diez.*

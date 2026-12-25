@@ -92,7 +92,7 @@ tags: [subjuntivo, quiero que, espero que, ojalá, que tengas, venga, vengas, ha
 - «…щоб ти **прийшов**» — українською форма минулого часу, але іспанською *vengas*, а не *viniste*.
 - «Коли я **прийду**» — *Cuando **llegue***, не *cuando llegaré*. Лише в питанні «коли?» буває futuro: *¿Cuándo llegarás?*
 - «Сподіваюся, що ти **здоровий**» — *Espero que **estés** bien*: після *espero que* не *estás*.
-- «Гарного дня!» — *¡Que tengas un buen día!* або коротко *¡Buen día!*
+- «Гарного дня!» — *¡Que tengas un buen día!* або коротше *¡Que tengas buen día!*
 
 ## Типові помилки
 

@@ -52,8 +52,8 @@ tags: [ya, todavía, todavía no, ya no, aún, aún no, ¡ya voy!, вже, ще,
 ## Типові помилки
 
 - ✗ *He ya comido en casa.* → ✓ ***Ya he** comido en casa.* / *He comido ya en casa.*
-- ✗ *He todavía no terminado el trabajo.* → ✓ ***Todavía no he** terminado el trabajo.* / *No he terminado todavía el trabajo.*
-- ✗ *No todavía ha llegado el tren.* → ✓ ***Todavía no** ha llegado el tren.* / *No ha llegado todavía el tren.* / *El tren todavía no ha llegado.*
-- ✗ *Marta ya más no vive aquí.* → ✓ *Marta **ya no** vive aquí.* / *Marta no vive más aquí.*
+- ✗ *He todavía no terminado el trabajo.* → ✓ ***Todavía no he** terminado el trabajo.* / *No he terminado todavía el trabajo.* / *No he terminado el trabajo todavía.*
+- ✗ *No todavía ha llegado el tren.* → ✓ ***Todavía no** ha llegado el tren.* / *No ha llegado todavía el tren.* / *El tren todavía no ha llegado.* / *El tren no ha llegado todavía.*
+- ✗ *Marta ya más no vive aquí.* → ✓ *Marta **ya no** vive aquí.* / *Marta no vive ya aquí.* / *Marta no vive más aquí.*
 - ✗ *Todavía un café, por favor.* → ✓ ***Otro** café, por favor.* / *Un café más, por favor.*
 - ✗ *Mi abuelo no ya trabaja.* → ✓ *Mi abuelo **ya no** trabaja.* / *Mi abuelo no trabaja ya.*

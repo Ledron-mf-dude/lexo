@@ -120,7 +120,7 @@
     {
       "id": "past-time-markers-10",
       "type": "choice",
-      "q": "Ayer no dormí en casa: ___ dormí en un hotel.",
+      "q": "Hoy estoy cansada: ___ dormí muy mal.",
       "options": [
         "mañana",
         "anoche",
@@ -128,7 +128,7 @@
         "al lunes pasado"
       ],
       "answer": 1,
-      "why": "Ніч після вчорашнього дня — *anoche*. *mañana* — «завтра», *la semana que viene* — «наступного тижня», а *al lunes pasado* неправильно: кажуть *el lunes pasado*."
+      "why": "«Минулої ночі» — *anoche*. *mañana* — «завтра», *la semana que viene* — «наступного тижня», а *al lunes pasado* неправильно: кажуть *el lunes pasado*."
     },
     {
       "id": "past-time-markers-11",
@@ -223,10 +223,11 @@
       "type": "fill",
       "q": "Vivimos en Valencia ___ cinco años y en 2020 volvimos a Bilbao.",
       "answer": [
-        "durante"
+        "durante",
+        "por"
       ],
       "hint": "(протягом)",
-      "why": "Дія тривала п'ять років і закінчилася — *durante cinco años*. *hace cinco años* означало б «п'ять років тому»."
+      "why": "Дія тривала п'ять років і закінчилася — *durante cinco años*. У Латинській Америці часто кажуть і *por cinco años*. *hace cinco años* означало б «п'ять років тому»."
     },
     {
       "id": "past-time-markers-20",

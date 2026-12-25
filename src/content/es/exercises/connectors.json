@@ -184,10 +184,13 @@
       "type": "fill",
       "q": "___ no tengo dinero, este año no puedo viajar.",
       "answer": [
-        "Como"
+        "Como",
+        "Ya que",
+        "Puesto que",
+        "Dado que"
       ],
       "hint": "(оскільки)",
-      "why": "Причина стоїть на початку речення, тому *como*. *porque* звичайно йде після головної думки."
+      "why": "Причина стоїть на початку речення, тому *como*. Так само вживають *ya que*. *porque* звичайно йде після головної думки."
     },
     {
       "id": "connectors-16",
@@ -204,17 +207,19 @@
       "type": "fill",
       "q": "Hoy es fiesta, ___ que las tiendas están cerradas.",
       "answer": [
-        "así"
+        "así",
+        "por lo"
       ],
       "hint": "(тож)",
-      "why": "Наслідок — *así que*, «тож, отже», два окремі слова."
+      "why": "Наслідок — *así que*, «тож, отже», два окремі слова. Можна й *por lo que*."
     },
     {
       "id": "connectors-18",
       "type": "fill",
       "q": "No vamos a la playa ___ llueve mucho.",
       "answer": [
-        "porque"
+        "porque",
+        "ya que"
       ],
       "hint": "(бо)",
       "why": "Причина стоїть після головної думки і має дієслово *llueve* — *porque*, одне слово без знака наголосу."
@@ -224,7 +229,9 @@
       "type": "fill",
       "q": "Ayer no fuimos a la playa ___ la lluvia.",
       "answer": [
-        "por"
+        "por",
+        "a causa de",
+        "debido a"
       ],
       "hint": "(через)",
       "why": "Після «через» — іменник *la lluvia*, отже *por*. *porque* потребувало б дієслова: *porque llovía*."
