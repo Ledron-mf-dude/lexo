@@ -107,9 +107,9 @@ The general rules for adding endings are in [“Spelling of endings: -s, -ing, -
 Some suffixes move the stress to the syllable **right before them**: `-tion, -sion, -ity, -ic, -ical, -ian`.
 
 - *EDucate → edu**CA**tion*, *inFORM → infor**MA**tion*
-- *ELEctric → elec**TRI**city*, *POSSible → possi**BI**lity*
+- *eLECtric → elec**TRI**city*, *POSSible → possi**BI**lity*
 - *PHOtograph → pho**TO**graphy → photo**GRA**phic*
-- *MUsic → mu**SI**cian*, *ecoNOMy → eco**NO**mic*
+- *MUsic → mu**SI**cian*, *eCOnomy → eco**NO**mic*
 
 The suffix `-ee` is stressed itself: *employ**EE**, train**EE***. Most others (*-ness, -ment, -ful, -less, -ly, -er*) do not change the stress.
 

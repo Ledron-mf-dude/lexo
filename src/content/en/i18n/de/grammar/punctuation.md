@@ -40,7 +40,7 @@ Die englische Zeichensetzung ist einfacher als die deutsche, folgt aber einer an
 | Anrede | *Thanks for your help, **Olena**.* |
 | *Yes / No*, Question Tag | ***Yes,** I do.* / *It's cold, **isn't it?*** |
 | Direkte Rede | *"I'm tired," she said.* |
-| Datum und Ort | *on 5 May, 2024* / *Lviv, Ukraine* |
+| Datum und Ort | *on May 5, 2024* (AmE; BrE ohne Komma: *on 5 May 2024*) / *Lviv, Ukraine* |
 
 **Komma vor and in der Aufzählung.** *bread, cheese and tomatoes* (üblicher im BrE) und *bread, cheese, and tomatoes* (Oxford comma, üblicher im AmE) – beides ist richtig. Wichtig ist nur, dass du im ganzen Text bei einer Variante bleibst.
 

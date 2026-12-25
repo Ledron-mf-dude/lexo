@@ -108,9 +108,9 @@ tags: [suffixes, -tion, -sion, -ment, -ness, -ity, -ance, -ence, -ship, -hood, -
 Деякі суфікси перетягують наголос на склад **перед собою**: `-tion, -sion, -ity, -ic, -ical, -ian`.
 
 - *EDucate → edu**CA**tion*, *inFORM → infor**MA**tion*
-- *ELEctric → elec**TRI**city*, *POSSible → possi**BI**lity*
+- *eLECtric → elec**TRI**city*, *POSSible → possi**BI**lity*
 - *PHOtograph → pho**TO**graphy → photo**GRA**phic*
-- *MUsic → mu**SI**cian*, *ecoNOMy → eco**NO**mic*
+- *MUsic → mu**SI**cian*, *eCOnomy → eco**NO**mic*
 
 Суфікс `-ee` сам наголошений: *employ**EE**, train**EE***. Більшість інших (*-ness, -ment, -ful, -less, -ly, -er*) наголосу не змінюють.
 

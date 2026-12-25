@@ -23,14 +23,14 @@ Cómo elegir entre ellos:
 
 - `im-`, `il-`, `ir-` son el mismo `in-`, adaptado a la primera letra de la raíz. Pero la regla funciona en un solo sentido: ante *p, l, r* también puede ir `un-`: ***un**pleasant, **un**popular, **un**lucky, **un**reliable, **un**real*.
 - Si dudas entre `un-` e `in-`, consulta el diccionario. Una pista útil: `un-` se une a casi todos los adjetivos en *-ed* e *-ing* (*unmarried, uninteresting*) y en *-able* (*unforgettable, uncomfortable*); `in-`, a las palabras en *-ible* (*invisible, incredible, inflexible*).
-- `non-` solo clasifica, sin valorar: *a **non-**professional* (alguien que no es profesional) — *an **un**professional answer* (una respuesta poco profesional, mala).
+- `non-` solo clasifica, sin valorar: *a non-professional* (alguien que no es profesional) — *an **un**professional answer* (una respuesta poco profesional, mala).
 
 ## Un- y dis- con verbos: la acción contraria
 
 Con los verbos, estos prefijos no significan «no», sino «hacer lo contrario», como nuestro «des-»:
 
 - ***un**lock, **un**pack, **un**plug, **un**tie, **un**do, **un**dress, **un**load* — abrir con llave, deshacer (la maleta), desenchufar, desatar…
-- ***dis**appear, **dis**connect, **dis**cover, **dis**continue, **dis**qualify*
+- ***dis**appear, **dis**connect, **dis**continue, **dis**qualify*
 
 *I **don't** lock the door* (no cierro con llave) ≠ *I **unlock** the door* (abro con llave).
 
@@ -113,7 +113,7 @@ Compara: *I **didn't understand** you* (no te entendí en absoluto) — *I **mis
 - «Entender mal», «escribir mal», «oír mal»: en inglés, una sola palabra con *mis-*: ***mis**understand*, ***mis**spell*, ***mis**hear*, no *understand bad*.
 - «Quedarse dormido» (y llegar tarde) — ***over**sleep*; «subestimar» — ***under**estimate*, no *subestimate*; «sobrestimar» — ***over**estimate*.
 - «Volver a escribir», «volver a abrir» — ***re**write*, ***re**open*: el inglés usa *re-* mucho más que el español. No se dice *return to write*.
-- «Exmarido» — ***ex-**husband*: en español va sin guion; en inglés, con él. *Former* también es posible, pero en la conversación *ex-* es más habitual.
+- «Exmarido» — *ex-husband*: en español va sin guion; en inglés, con él. *Former* también es posible, pero en la conversación *ex-* es más habitual.
 - «Una experiencia inestimable» — *an invaluable experience*: la palabra no es negativa.
 
 ## Errores frecuentes

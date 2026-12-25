@@ -23,14 +23,14 @@ How to choose:
 
 - `im-`, `il-`, `ir-` are the same `in-`, changed to match the first letter of the root. But the rule works only one way: `un-` can also come before *p, l, r*: ***un**pleasant, **un**popular, **un**lucky, **un**reliable, **un**real*.
 - If you are not sure between `un-` and `in-`, check a dictionary. A useful hint: `un-` goes with almost all adjectives in *-ed* and *-ing* (*unmarried, uninteresting*) and in *-able* (*unforgettable, uncomfortable*); `in-` goes with words in *-ible* (*invisible, incredible, inflexible*).
-- `non-` only classifies, without judging: *a **non-**professional* (someone who is not a professional) — *an **un**professional answer* (a bad answer, not what a professional should give).
+- `non-` only classifies, without judging: *a non-professional* (someone who is not a professional) — *an **un**professional answer* (a bad answer, not what a professional should give).
 
 ## Un- and dis- with verbs: the opposite action
 
 With verbs these prefixes do not mean “not”; they mean “do the opposite”:
 
 - ***un**lock, **un**pack, **un**plug, **un**tie, **un**do, **un**dress, **un**load* — open a lock, take things out of a bag…
-- ***dis**appear, **dis**connect, **dis**cover, **dis**continue, **dis**qualify*
+- ***dis**appear, **dis**connect, **dis**continue, **dis**qualify*
 
 *I **don't** lock the door* (I leave it as it is) ≠ *I **unlock** the door* (I open the lock).
 

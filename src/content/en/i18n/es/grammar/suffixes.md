@@ -107,9 +107,9 @@ Las reglas generales para añadir terminaciones están en [«La ortografía de l
 Algunos sufijos atraen el acento a la sílaba **que tienen delante**: `-tion, -sion, -ity, -ic, -ical, -ian`.
 
 - *EDucate → edu**CA**tion*, *inFORM → infor**MA**tion*
-- *ELEctric → elec**TRI**city*, *POSSible → possi**BI**lity*
+- *eLECtric → elec**TRI**city*, *POSSible → possi**BI**lity*
 - *PHOtograph → pho**TO**graphy → photo**GRA**phic*
-- *MUsic → mu**SI**cian*, *ecoNOMy → eco**NO**mic*
+- *MUsic → mu**SI**cian*, *eCOnomy → eco**NO**mic*
 
 El sufijo `-ee` lleva él mismo el acento: *employ**EE**, train**EE***. La mayoría de los demás (*-ness, -ment, -ful, -less, -ly, -er*) no lo cambian.
 

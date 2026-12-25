@@ -41,7 +41,7 @@ It is often polite criticism: *The service **could be better**.* = the service i
 | --- | --- | --- |
 | short (1 syllable) | + **-er** | warm → **warmer**, big → **bigger** |
 | ending in -y | y → **-ier** | easy → **easier**, happy → **happier** |
-| long (2+ syllables) | **more** + adjective | **more** interesting, **more** comfortable |
+| long (3+ syllables) and most with 2 | **more** + adjective | **more** interesting, **more** comfortable |
 | irregular | special forms | good → **better**, bad → **worse**, far → **further** |
 
 Do not combine the two ways: *more better*, *more cheaper* are mistakes.
@@ -105,7 +105,7 @@ About the present, say **couldn't be**, not *can't be*: *It **couldn't be** bett
 - ✗ *It could be better yesterday.* → ✓ *It **could have been** better yesterday.*
 - ✗ *It could has been worse.* → ✓ *It could **have** been worse.*
 - ✗ *"How are you?" — "It couldn't be good."* → ✓ *"How are you?" — "It **couldn't be better**."*
-- ✗ *I couldn't care more what he thinks.* → ✓ *I couldn't care **less** what he thinks.*
+- ✗ *I couldn't care more what he thinks. It's not important to me.* → ✓ *I couldn't care **less** what he thinks. It's not important to me.*
 - ✗ *I couldn't agree with you most.* → ✓ *I couldn't agree with you **more**.*
 - ✗ *The weather can't be better today!* → ✓ *The weather **couldn't** be better today!*
 - ✗ *This room could be very bigger.* → ✓ *This room could be **much** bigger.* / *This room could be a lot bigger.*

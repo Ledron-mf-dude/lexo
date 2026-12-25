@@ -107,9 +107,9 @@ Die allgemeinen Regeln für Endungen findest du in [„Rechtschreibung der Endun
 Manche Suffixe ziehen die Betonung auf die Silbe **vor sich**: `-tion, -sion, -ity, -ic, -ical, -ian`.
 
 - *EDucate → edu**CA**tion*, *inFORM → infor**MA**tion*
-- *ELEctric → elec**TRI**city*, *POSSible → possi**BI**lity*
+- *eLECtric → elec**TRI**city*, *POSSible → possi**BI**lity*
 - *PHOtograph → pho**TO**graphy → photo**GRA**phic*
-- *MUsic → mu**SI**cian*, *ecoNOMy → eco**NO**mic*
+- *MUsic → mu**SI**cian*, *eCOnomy → eco**NO**mic*
 
 Das Suffix `-ee` ist selbst betont: *employ**EE**, train**EE***. Die meisten anderen (*-ness, -ment, -ful, -less, -ly, -er*) ändern die Betonung nicht. Achte bei Wörtern auf *-tion* besonders darauf: Im Deutschen betonst du die letzte Silbe (*Information*), im Englischen die vorletzte.
 

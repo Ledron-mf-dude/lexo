@@ -55,7 +55,7 @@
   {
    "id": "all-whole-every-5",
    "type": "choice",
-   "q": "I know ___ about this town. I grew up here.",
+   "q": "Ask me about this town — I know ___! I grew up here.",
    "options": [
     "all",
     "everything",
@@ -257,9 +257,10 @@
    "type": "fill",
    "q": "I go to the gym every ___ day.",
    "answer": [
-    "other"
+    "other",
+    "second"
    ],
-   "why": "*every other day* — через день.",
+   "why": "*every other day* — через день. Так само можна сказати *every second day*.",
    "hint": "(через день)"
   },
   {

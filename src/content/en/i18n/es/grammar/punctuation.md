@@ -40,7 +40,7 @@ La puntuación inglesa se parece bastante a la española: la coma marca una **pa
 | Nombre de la persona a la que hablas | *Thanks for your help, **Olena**.* |
 | *Yes / No*, *question tag* | ***Yes,** I do.* / *It's cold, **isn't it?*** |
 | Estilo directo | *"I'm tired," she said.* |
-| Fecha y lugar | *on 5 May, 2024* / *Lviv, Ukraine* |
+| Fecha y lugar | *on May 5, 2024* (AmE; en BrE, sin coma: *on 5 May 2024*) / *Lviv, Ukraine* |
 
 **La coma delante de and en una enumeración.** *bread, cheese and tomatoes* (más habitual en BrE y como en español) y *bread, cheese, and tomatoes* (*Oxford comma*, más habitual en AmE): las dos son correctas. Lo importante es escribir igual en todo el texto.
 
