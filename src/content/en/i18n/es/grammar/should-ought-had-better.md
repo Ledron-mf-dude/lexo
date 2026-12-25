@@ -20,7 +20,7 @@ tags: [should, shouldn't, ought to, had better, 'd better, had better not, shoul
 - «Más vale que te quedes», «mejor quédate» — *You'd better stay*. No ✗ *better to stay* ni ✗ *You better to stay*.
 - «Mejor no lo llames» — *You'd better **not** call him*: *not* va después de *better*.
 - *Had better* tiene forma de pasado, pero habla del **presente o el futuro**. «Deberías haberte quedado», sobre el pasado, es *You **should have** stayed* (mira [«Verbos modales en pasado: should have, could have, must have»](/grammar/past-modals)).
-- «Creo que no deberías…» — en inglés la negación va en *think*: *I **don't think** you **should** go*, mejor que *I think you shouldn't go*.
+- «Creo que no deberías…» — en inglés la negación va en *think*: *I **don't think** you **should** go*. *I think you shouldn't go* también es posible, pero suena más tajante.
 - «Debes» de consejo no siempre es *must*: para un consejo, *should*; *must* suena a obligación (✗ *You must eat more fruit* como simple consejo suena demasiado fuerte).
 
 ## Should: formas

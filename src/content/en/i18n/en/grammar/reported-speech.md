@@ -109,7 +109,7 @@ Other verbs for orders and advice (*warn, advise, remind, invite*) are in [“Re
 - ✗ *She said me that she was tired.* → ✓ *She **told** me / She **said** (that)…*
 - ✗ *He asked where did I live.* → ✓ *He asked where **I lived**.*
 - ✗ *She told me don't be late.* → ✓ *She told me **not to be** late.*
-- ✗ *He said he will call tomorrow.* (the message is no longer current) → ✓ *He said he **would** call the next day.* / *He said he would call tomorrow.*
+- ✗ *Last month he said he will call the next day.* → ✓ *Last month he said he **would** call the next day.*
 - ✗ *She asked me if I am ready.* → ✓ *She asked me if I **was** ready.*
 - ✗ *He asked me do I like coffee.* → ✓ *He asked me **if I liked** coffee.*
 - ✗ *She told to me to wait.* → ✓ *She told **me** to wait.*

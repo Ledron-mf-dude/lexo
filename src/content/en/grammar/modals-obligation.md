@@ -112,7 +112,7 @@ wordTags: [модальні дієслова]
 | **be required to** | вимога правил чи закону | *Drivers **are required to** carry a licence.* |
 | **be obliged to** | змушений обставинами чи обов'язком | *We **were obliged to** cancel the flight.* |
 | **shall** | юридичні документи, договори | *The tenant **shall** pay the rent monthly.* |
-| **be supposed to** | так велять правила, але дотримуються не завжди | ***We're** supposed to wear a badge.* |
+| **be supposed to** | так велять правила, але дотримуються не завжди | ***We're supposed to** wear a badge.* |
 
 Докладніше про останню — «Be supposed to, be meant to, be expected to»; про *be to* як план — «Інші способи говорити про майбутнє: be about to, be due to, be to».
 

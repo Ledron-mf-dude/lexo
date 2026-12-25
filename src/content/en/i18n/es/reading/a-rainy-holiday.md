@@ -33,7 +33,7 @@ summary: Una semana en la playa en la que no paró de llover, y por qué la fami
 
 ## Questions
 ? What woke the narrator up on the first morning?
-= *I woke up early because something was knocking on the roof. It was rain.* Lo despertó el ruido de la lluvia en el tejado.
+= *I woke up early because something was knocking on the roof. It was rain.* Fue el ruido de la lluvia en el tejado.
 ? How long did the rain last?
 = El padre dijo que sería un solo día, pero *it rained the next day too, and the day after that*, y el sol no salió hasta *on the last day*: llovió casi toda la semana.
 ? What changed the family's mood?

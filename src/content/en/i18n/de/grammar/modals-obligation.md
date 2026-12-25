@@ -114,7 +114,7 @@ Auf B2 solltest du auch die förmlichen Arten erkennen, über eine Pflicht zu sp
 | **be required to** | von Regeln oder Gesetz verlangt | *Drivers **are required to** carry a licence.* |
 | **be obliged to** | durch Umstände oder Pflicht gezwungen | *We **were obliged to** cancel the flight.* |
 | **shall** | Gesetze, Verträge | *The tenant **shall** pay the rent monthly.* |
-| **be supposed to** | so sagen es die Regeln, aber man hält sich nicht immer daran | ***We're** supposed to wear a badge.* |
+| **be supposed to** | so sagen es die Regeln, aber man hält sich nicht immer daran | ***We're supposed to** wear a badge.* |
 
 Mehr zu der letzten Form: [„Be supposed to, be meant to, be expected to“](/grammar/be-supposed-to); zu *be to* als Plan: [„Weitere Mittel für die Zukunft: be about to, be due to, be to“](/grammar/other-ways-future).
 

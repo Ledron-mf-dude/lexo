@@ -113,7 +113,7 @@ En el nivel B2 conviene reconocer también las formas oficiales de hablar de una
 | **be required to** | lo exigen las normas o la ley | *Drivers **are required to** carry a licence.* |
 | **be obliged to** | obligado por las circunstancias o el deber | *We **were obliged to** cancel the flight.* |
 | **shall** | documentos jurídicos, contratos | *The tenant **shall** pay the rent monthly.* |
-| **be supposed to** | lo dicen las normas, pero no siempre se cumple | ***We're** supposed to wear a badge.* |
+| **be supposed to** | lo dicen las normas, pero no siempre se cumple | ***We're supposed to** wear a badge.* |
 
 Más sobre la última en [«Be supposed to, be meant to, be expected to»](/grammar/be-supposed-to); sobre *be to* como plan, en [«Otras formas de hablar del futuro: be about to, be due to, be to»](/grammar/other-ways-future).
 
