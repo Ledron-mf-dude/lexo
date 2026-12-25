@@ -102,6 +102,171 @@ Spanish course: personal *a*; demonstrative; past participle (participio); pret�
 
 Every A1 article of both courses is translated, so the link titles are the titles in the layer files.
 
+## Terms added with A2
+
+Terms the A2 topics of the German and Spanish courses need. Terms of the tables above stay as they are.
+
+German course:
+
+| Term | Used for |
+|---|---|
+| main clause, subordinate clause | *Ich bleibe zu Hause, weil ich krank bin.*; the German Hauptsatz and Nebensatz; name a type by its first word: *weil*-clause, *dass*-clause, *wenn*-clause |
+| subordinating conjunction | *weil, dass, wenn, als, ob*: sends the finite verb to the end |
+| linking adverb | *deshalb, trotzdem, dann, sonst*: takes position 1, the verb follows |
+| indirect question | *Ich weiß nicht, wo er wohnt.* |
+| relative clause, relative pronoun | *der Mann, der dort steht* |
+| infinitive clause with *zu*, purpose clause (*um … zu*) | *Ich habe vor zu kommen*; *um Deutsch zu lernen* |
+| genitive | *das Auto meines Bruders*; lower case, like the other cases |
+| n-declension (weak nouns) | *den Studenten, Herrn Weber*; “n-declension” in titles and as the main term |
+| adjective ending | *der neu**e** Tisch*, *ein neu**er** Tisch*; not “strong / weak endings”: name the type by the article (after *der*, after *ein*, without an article) |
+| Konjunktiv II | *könnte, würde, hätte, wäre, sollte*; kept in German, not “subjunctive” |
+| Futur I | *ich werde anrufen*; kept in German |
+| passive, active | *Hier wird Deutsch gesprochen*; *werden* + past participle |
+| mixed verb | *bringen – brachte – gebracht*: a vowel change and *-t* |
+| reflexive verb, reflexive pronoun (accusative, dative) | *sich freuen*; *mich* / *mir* |
+| verb with a preposition | *warten auf* + accusative |
+| da-compound, wo-compound | *darauf, damit*; *worauf, womit* |
+| indefinite pronoun | *jemand, niemand, etwas, nichts, man* |
+| standalone pronoun | *meiner, einer, keiner* used without a noun; not “possessive pronoun” for the whole group |
+| middle of the sentence (Mittelfeld) | everything inside the sentence bracket |
+| time, reason, manner, place | the order known in German as TeKaMoLo |
+
+Spanish course:
+
+| Term | Used for |
+|---|---|
+| pretérito indefinido, pretérito imperfecto | *hablé* / *hablaba*; kept in Spanish, *indefinido* and *imperfecto* for short; not “preterite”, “imperfect” (once each in `aliases`) |
+| futuro simple, condicional | *hablaré* / *hablaría*; kept in Spanish |
+| presente de subjuntivo, subjuntivo | *quiero que vengas*; kept in Spanish; “subjunctive” once in `aliases` |
+| imperative: affirmative, negative | *habla* / *no hables* |
+| periphrasis (plural periphrases) | *empezar a, acabar de, soler* + infinitive; *seguir, llevar* + gerund |
+| indirect object pronoun, doubling | *le*; ***le** doy el libro **a Ana*** |
+| reciprocal | *nos vemos*: each other |
+| impersonal *se* | *se habla*, *se venden* (the verb agrees with the thing) |
+| short / long possessive | *mi* / *mío* |
+| quantifier | *poco, bastante, demasiado, todo* |
+| indefinite word | *algo, alguien, algún*; not *indefinido*, which is the tense |
+| relative clause, relative pronoun | *que, donde, lo que* |
+| absolute superlative | *buenísimo*, the ending *-ísimo* |
+| linking word | *como, así que, aunque, sin embargo* |
+| real condition, *si*-clause, main clause | *si llueve, me quedo en casa* |
+| reported speech, direct speech | *dice que…*, *pregunta si…* |
+| exclamation | *¡Qué bonito!* |
+| background, event | the roles of the imperfecto and the indefinido in a story |
+
+## Titles of the A2 topics
+
+The final titles of the A2 articles (and of the short topics written with them) of the German and Spanish courses.
+Translators use them verbatim as the article’s `title` and as the text of every link to it.
+
+| Course | Slug | Title |
+|---|---|---|
+| de | adjective-endings-definite | Adjective endings after der, die, das: der neue Tisch |
+| de | adjective-endings-indefinite | Adjective endings after ein, kein, mein: ein neuer Tisch |
+| de | adjective-endings-no-article | Adjective endings without an article: kalter Kaffee, gute Freunde |
+| de | als-wenn-wann | Als, wenn or wann |
+| de | comparison-before-noun | Comparatives and superlatives before a noun: ein größeres Haus, der größte |
+| de | da-wo-compounds | Worauf? Darauf: asking and answering about things |
+| de | dass-clauses | Dass: Ich glaube, dass du recht hast |
+| de | dative-accusative-order | Dative and accusative together: Ich gebe dem Kind das Buch |
+| de | deshalb-trotzdem | Deshalb, trotzdem, dann, sonst: linking two sentences |
+| de | dieser-jeder-welcher | Dieser, jeder, welcher and was für ein |
+| de | directions | Finding your way: gegenüber, entlang, an … vorbei |
+| de | erst-nur | Erst or nur: only |
+| de | genitive | Genitive and von: das Auto meines Bruders |
+| de | indefinite-pronouns | Jemand, niemand, etwas, nichts, alle, alles |
+| de | indirect-questions | Indirect questions: ob, wo, wann |
+| de | lassen | Lassen: leaving, letting, having something done |
+| de | n-declension | N-declension: den Studenten, dem Kollegen, Herrn Weber |
+| de | partizip-ii-irregular | Partizip II of irregular verbs: gebracht, geblieben |
+| de | passive-present | The passive in the present: Hier wird Deutsch gesprochen |
+| de | perfekt-haben-sein | Perfekt with haben and sein: hat angefangen, ist eingeschlafen |
+| de | places-an-auf-in | Am Meer, in den Bergen, auf der Insel: where and where to |
+| de | polite-requests | Könnte, würde, hätte gern: polite requests |
+| de | praeteritum-common-verbs | Präteritum of common verbs: ging, kam, sagte |
+| de | praeteritum-modals | Präteritum of modal verbs: konnte, musste, wollte |
+| de | prepositions-time-more | Vor, seit, in, bis, während: points in time and duration |
+| de | reflexive-dative | Reflexive verbs with the dative: Ich wasche mir die Hände |
+| de | reflexive-verbs | Reflexive verbs: sich freuen, sich treffen |
+| de | relative-clauses | Relative clauses: der Mann, der dort steht |
+| de | sagen-sprechen-reden | Sagen, sprechen, reden or erzählen |
+| de | schon-noch | Schon, noch, noch nicht, nicht mehr |
+| de | standalone-pronouns | Pronouns without a noun: meiner, einer, keiner |
+| de | stellen-stehen | Stellen or stehen, legen or liegen: movement and position |
+| de | um-zu | Um … zu and zum: what for? |
+| de | verbs-with-prepositions | Verbs with prepositions: warten auf, denken an |
+| de | weil-clauses | Weil: giving a reason, with the verb at the end |
+| de | wenn-clauses | Wenn: if and when, with the subordinate clause first |
+| de | werden-future | Werden and Futur I: Es wird kalt, ich werde anrufen |
+| de | wishes-advice | Ich würde gern, du solltest: wishes and advice |
+| de | word-order-middle | Word order in the middle of the sentence: time, reason, manner, place |
+| de | zu-infinitive | Zu + infinitive: Ich habe vor zu kommen |
+| es | adverbs-mente | Adverbs in -mente: rápidamente, fácilmente |
+| es | bien-bueno | Bien or bueno |
+| es | condicional | Condicional: me gustaría, podría, hablaría |
+| es | connectors | Linking words: como, así que, sino, aunque |
+| es | deber | Deber: debes, deberías |
+| es | desde-hace | Desde, desde hace, hace… que: how long |
+| es | double-object-pronouns | Two object pronouns together: me lo, se lo |
+| es | exclamations | Exclamations: ¡Qué bonito!, ¡Cuánta gente! |
+| es | futuro-simple | Futuro simple: hablaré, tendré, habrá |
+| es | gerund-uses | More uses of the gerund: estaba comiendo, sigo trabajando |
+| es | gustar-verbs | Verbs like gustar: me duele, me interesa, me parece |
+| es | imperative-negative | The negative imperative: no hables, no comas, no vayas |
+| es | imperative-pronouns | The imperative with pronouns: dímelo, siéntate |
+| es | imperative | The imperative: habla, hablad, hable |
+| es | imperfecto | Pretérito imperfecto: hablaba, comía, era |
+| es | impersonal-se | Impersonal se: se habla, se venden |
+| es | indefinido-imperfecto | Indefinido and imperfecto together: llovía cuando salí |
+| es | indefinido-irregular | Indefinido of irregular verbs: fui, hice, tuve, estuve |
+| es | indefinido-regular | Pretérito indefinido: hablé, comí, viví |
+| es | indefinido-stem-changes | Indefinido with vowel and spelling changes: pidió, durmió, leyó, llegué |
+| es | indefinites | Indefinite words: algo, alguien, algún, ningún |
+| es | indirect-object-pronouns | Indirect object pronouns: me, te, le, les |
+| es | infinitive-periphrases | Periphrases with the infinitive: empezar a, acabar de, soler |
+| es | ir-irse | Ir or irse |
+| es | past-time-markers | Time markers of the past: ayer, hace dos años, de repente |
+| es | pedir-preguntar | Pedir or preguntar |
+| es | perfecto-indefinido | Pretérito perfecto or indefinido: he ido, fui |
+| es | por-para-uses | More uses of por and para: price, exchange, deadline |
+| es | possessives-long | Long possessives: mío, tuyo, suyo |
+| es | quantifiers | Quantifiers: poco, bastante, demasiado, todo, otro |
+| es | quedar-quedarse | Quedar or quedarse |
+| es | reflexive-reciprocal | More on reflexive verbs: nos vemos, me pongo |
+| es | relative-clauses | Relative clauses: que, donde, lo que |
+| es | reported-speech-present | Reported speech in the present: dice que, pregunta si |
+| es | ser-estar-adjectives | Ser and estar with adjectives: es verde, está verde |
+| es | si-clauses | Real conditions: si llueve, me quedo en casa |
+| es | subjuntivo-intro | Presente de subjuntivo: quiero que vengas, ojalá |
+| es | superlatives | Superlatives: el más alto, buenísimo |
+| es | traer-llevar | Traer or llevar |
+| es | ya-todavia | Ya or todavía |
+
+### Reading topics of A2
+
+The `topic` of each A2 reading overlay.
+
+| Course | Slug | Topic |
+|---|---|---|
+| de | annas-traum | Plans |
+| de | der-erste-arbeitstag | Work |
+| de | eine-kaputte-kaffeemaschine | Services |
+| de | eine-warme-jacke | Shopping |
+| de | einladung-zur-party | Friends |
+| de | im-falschen-zug | Travel |
+| de | karneval-in-koeln | Celebrations |
+| de | max-ist-krank | Health |
+| de | umzug-nach-leipzig | Home |
+| es | el-primer-dia-de-trabajo | Work |
+| es | el-tren-equivocado | Travel |
+| es | las-fallas-de-valencia | Celebrations |
+| es | los-veranos-en-el-pueblo | Childhood |
+| es | me-duele-la-garganta | Health |
+| es | un-hotel-en-asturias | Plans |
+| es | un-regalo-para-mi-hermana | Shopping |
+| es | una-nota-para-marta | Home |
+| es | vienes-a-mi-cumpleanos | Invitations |
+
 ## English course
 
 The English course (`src/content/en/`, 297 articles, 54 texts) has its first layer in English: `src/content/en/i18n/en/`,

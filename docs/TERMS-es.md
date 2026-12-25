@@ -134,66 +134,130 @@ every link to it. The category names are in the layer's `names.json`.
 | Course | Slug | Title |
 |---|---|---|
 | de | accusative | Acusativo: el complemento directo (den, einen) |
+| de | adjective-endings-definite | Terminaciones del adjetivo tras der, die, das: der neue Tisch |
+| de | adjective-endings-indefinite | Terminaciones del adjetivo tras ein, kein, mein: ein neuer Tisch |
+| de | adjective-endings-no-article | Terminaciones del adjetivo sin artículo: kalter Kaffee, gute Freunde |
 | de | adjectives-after-sein | Adjetivos después de sein: Das Haus ist groß |
 | de | alphabet-pronunciation | Alfabeto y pronunciación: ä, ö, ü, ß, ei, ie, sch |
+| de | als-wenn-wann | Als, wenn o wann |
 | de | articles | Artículos: der, ein o sin artículo |
 | de | clock-time | La hora: Wie spät ist es? |
+| de | comparison-before-noun | Comparativo y superlativo ante el sustantivo: ein größeres Haus, der größte |
 | de | comparison | Comparaciones: größer als, so groß wie, lieber |
 | de | conjunctions | Conjunciones: und, aber, oder, denn, sondern |
+| de | da-wo-compounds | Worauf? Darauf: preguntar y responder sobre cosas |
+| de | dass-clauses | Dass: Ich glaube, dass du recht hast |
 | de | dates-ordinals | Números ordinales y fechas: am ersten Mai |
+| de | dative-accusative-order | Dativo y acusativo juntos: Ich gebe dem Kind das Buch |
 | de | dative | Dativo: lo básico (dem, einem, mit dem Bus) |
+| de | deshalb-trotzdem | Deshalb, trotzdem, dann, sonst: unir dos oraciones |
+| de | dieser-jeder-welcher | Dieser, jeder, welcher y was für ein |
+| de | directions | Indicar el camino: gegenüber, entlang, an … vorbei |
+| de | erst-nur | Erst o nur: solo |
 | de | es-gibt | Es gibt: hay |
 | de | es-impersonal | Es impersonal: Es regnet, Wie geht es? |
+| de | genitive | Genitivo y von: das Auto meines Bruders |
 | de | imperative | El imperativo: Komm! Kommen Sie! |
 | de | in-nach-zu | Nach, in o zu: ¿adónde? |
+| de | indefinite-pronouns | Jemand, niemand, etwas, nichts, alle, alles |
+| de | indirect-questions | Preguntas indirectas: ob, wo, wann |
 | de | ja-nein-doch | Ja, nein, doch: cómo responder a una pregunta |
 | de | kennen-wissen | Kennen o wissen |
+| de | lassen | Lassen: dejar, permitir, mandar hacer |
 | de | man | Man: el sujeto impersonal (man sagt, man kann) |
 | de | modal-verbs | Verbos modales: können, müssen, wollen, dürfen, sollen |
 | de | moechten-moegen | Möchten, mögen, gern: deseos y gustos |
+| de | n-declension | La declinación en -n: den Studenten, dem Kollegen, Herrn Weber |
 | de | negation | La negación: nicht y kein |
 | de | nominative | Nominativo: el sujeto y los casos del alemán |
 | de | noun-gender | El género de los sustantivos: der, die, das |
 | de | numbers | Los números: del cero al millón, precios y teléfonos |
+| de | partizip-ii-irregular | Partizip II de los verbos irregulares: gebracht, geblieben |
 | de | partizip-ii | Partizip II: gemacht, gefahren, eingekauft |
+| de | passive-present | La pasiva en presente: Hier wird Deutsch gesprochen |
+| de | perfekt-haben-sein | Perfekt con haben y sein: hat angefangen, ist eingeschlafen |
 | de | perfekt | Perfekt: el pasado de la conversación |
 | de | personal-pronouns | Pronombres personales: ich, du, Sie, er, sie, es |
+| de | places-an-auf-in | Am Meer, in den Bergen, auf der Insel: dónde y adónde |
 | de | plural-nouns | El plural de los sustantivos (Plural) |
+| de | polite-requests | Könnte, würde, hätte gern: peticiones corteses |
 | de | possessive-articles | Posesivos: mein, dein, sein, ihr, unser |
+| de | praeteritum-common-verbs | Präteritum de los verbos frecuentes: ging, kam, sagte |
+| de | praeteritum-modals | Präteritum de los verbos modales: konnte, musste, wollte |
 | de | praeteritum-sein-haben | Präteritum: war y hatte |
 | de | prepositions-accusative | Preposiciones con acusativo: für, ohne, durch, gegen, um |
 | de | prepositions-dative | Preposiciones con dativo: mit, bei, von, zu, aus, nach, seit |
+| de | prepositions-time-more | Vor, seit, in, bis, während: momento y duración |
 | de | prepositions-time | Preposiciones de tiempo: um, am, im |
 | de | present-tense | Präsens: el presente de los verbos regulares |
 | de | pronouns-accusative-dative | Pronombres en acusativo y dativo: mich, mir |
+| de | reflexive-dative | Verbos reflexivos con dativo: Ich wasche mir die Hände |
+| de | reflexive-verbs | Verbos reflexivos: sich freuen, sich treffen |
+| de | relative-clauses | Oraciones de relativo: der Mann, der dort steht |
+| de | sagen-sprechen-reden | Sagen, sprechen, reden o erzählen |
+| de | schon-noch | Schon, noch, noch nicht, nicht mehr |
 | de | sein-haben | Sein y haben: ser, estar y tener |
 | de | sentence-bracket | El paréntesis verbal: el segundo verbo al final |
 | de | separable-verbs | Verbos separables: aufstehen, einkaufen |
 | de | spelling-capitals | Ortografía: mayúsculas, Sie y ß o ss |
+| de | standalone-pronouns | Pronombres sin sustantivo: meiner, einer, keiner |
+| de | stellen-stehen | Stellen o stehen, legen o liegen: colocación y posición |
 | de | stem-changing-verbs | Verbos con cambio vocálico: fahren – fährt |
 | de | two-way-prepositions | Wechselpräpositionen: wo? o wohin? |
+| de | um-zu | Um … zu y zum: ¿para qué? |
 | de | verb-second | Orden de las palabras: el verbo en segunda posición |
+| de | verbs-with-prepositions | Verbos con preposición: warten auf, denken an |
 | de | viel-viele | Viel o viele |
 | de | w-questions | Preguntas con W: wer, was, wo, wann, wie, woher |
+| de | weil-clauses | Weil: expresar la causa, con el verbo al final |
+| de | wenn-clauses | Wenn: si y cuando, con la subordinada en primer lugar |
+| de | werden-future | Werden y Futur I: Es wird kalt, ich werde anrufen |
+| de | wishes-advice | Ich würde gern, du solltest: deseos y consejos |
+| de | word-order-middle | Orden de las palabras en el centro de la oración: tiempo, causa, modo, lugar |
 | de | yes-no-questions | Preguntas de sí o no: el verbo va primero |
 | de | zu-hause-nach-hause | Zu Hause o nach Hause |
+| de | zu-infinitive | Zu + infinitivo: Ich habe vor zu kommen |
 | es | a-de | A y de: al, del, a personal |
 | es | accents-spelling | El acento, la tilde y los signos ¿ ¡ |
 | es | adjective-agreement | Concordancia del adjetivo: género, número y posición |
 | es | adverbs-frequency | Adverbios de frecuencia: siempre, a veces, nunca |
+| es | adverbs-mente | Adverbios en -mente: rápidamente, fácilmente |
 | es | alphabet-pronunciation | El alfabeto y la pronunciación: ñ, ll, j, h, c, z, r |
 | es | articles | Artículos: el, un o sin artículo |
+| es | bien-bueno | Bien o bueno |
 | es | clock-time | La hora: ¿Qué hora es? |
 | es | comparatives | Comparativos: más que, menos que, tan como |
+| es | condicional | Condicional: me gustaría, podría, hablaría |
 | es | conjunctions | Conjunciones: y, o, pero, porque |
+| es | connectors | Conectores: como, así que, sino, aunque |
 | es | dates | Fechas, días de la semana y meses: el 5 de mayo |
+| es | deber | Deber: debes, deberías |
 | es | demonstratives | Demostrativos: este, ese, aquel |
+| es | desde-hace | Desde, desde hace, hace… que: cuánto tiempo |
+| es | double-object-pronouns | Dos pronombres de complemento juntos: me lo, se lo |
 | es | estar-gerund | Estar + gerundio: estoy comiendo |
 | es | estar | Estar: dónde y cómo |
+| es | exclamations | Exclamaciones: ¡Qué bonito!, ¡Cuánta gente! |
+| es | futuro-simple | Futuro simple: hablaré, tendré, habrá |
+| es | gerund-uses | Más usos del gerundio: estaba comiendo, sigo trabajando |
+| es | gustar-verbs | Verbos como gustar: me duele, me interesa, me parece |
 | es | gustar | Gustar: me gusta, me gustan |
 | es | hay-estar | Hay o está |
 | es | hay | Hay: decir que algo existe |
+| es | imperative-negative | El imperativo negativo: no hables, no comas, no vayas |
+| es | imperative-pronouns | El imperativo con pronombres: dímelo, siéntate |
+| es | imperative | El imperativo: habla, hablad, hable |
+| es | imperfecto | Pretérito imperfecto: hablaba, comía, era |
+| es | impersonal-se | Se impersonal: se habla, se venden |
+| es | indefinido-imperfecto | Indefinido e imperfecto juntos: llovía cuando salí |
+| es | indefinido-irregular | Indefinido de los verbos irregulares: fui, hice, tuve, estuve |
+| es | indefinido-regular | Pretérito indefinido: hablé, comí, viví |
+| es | indefinido-stem-changes | Indefinido con cambios vocálicos y ortográficos: pidió, durmió, leyó, llegué |
+| es | indefinites | Palabras indefinidas: algo, alguien, algún, ningún |
+| es | indirect-object-pronouns | Pronombres de complemento indirecto: me, te, le, les |
+| es | infinitive-periphrases | Perífrasis de infinitivo: empezar a, acabar de, soler |
 | es | ir-a-infinitive | Ir a + infinitivo: voy a comer |
+| es | ir-irse | Ir o irse |
 | es | ir-venir | Ir y venir: voy, vengo |
 | es | irregular-yo | Verbos con yo irregular: hago, tengo, salgo, conozco |
 | es | muy-mucho | Muy o mucho |
@@ -202,24 +266,40 @@ every link to it. The category names are in the layer's `names.json`.
 | es | numbers | Los números: del cero al millón, precios y teléfonos |
 | es | object-pronouns | Pronombres de complemento: lo, la, me, te |
 | es | participle | El participio: hablado, comido, hecho |
+| es | past-time-markers | Marcadores de tiempo del pasado: ayer, hace dos años, de repente |
+| es | pedir-preguntar | Pedir o preguntar |
+| es | perfecto-indefinido | Pretérito perfecto o indefinido: he ido, fui |
 | es | plural-nouns | El plural: -s, -es (libros, ciudades) |
 | es | poder-querer | Poder y querer + infinitivo |
+| es | por-para-uses | Más usos de por y para: precio, intercambio, plazo |
 | es | por-para | Por o para |
+| es | possessives-long | Posesivos tónicos: mío, tuyo, suyo |
 | es | possessives | Posesivos: mi, tu, su, nuestro |
 | es | prepositions-place | Preposiciones de lugar: en, entre, cerca de |
 | es | prepositions-time | Preposiciones de tiempo: a las, por la mañana, en mayo |
 | es | present-regular | Presente: verbos en -ar, -er e -ir |
 | es | preterito-perfecto | Pretérito perfecto: he comido |
+| es | quantifiers | Cuantificadores: poco, bastante, demasiado, todo, otro |
+| es | quedar-quedarse | Quedar o quedarse |
 | es | question-words | Palabras interrogativas: qué, dónde, cuándo, cómo |
+| es | reflexive-reciprocal | Más sobre los verbos reflexivos: nos vemos, me pongo |
 | es | reflexive-verbs | Verbos reflexivos: me llamo, me levanto |
+| es | relative-clauses | Oraciones de relativo: que, donde, lo que |
+| es | reported-speech-present | Estilo indirecto en presente: dice que, pregunta si |
 | es | saber-conocer | Saber o conocer |
+| es | ser-estar-adjectives | Ser y estar con adjetivos: es verde, está verde |
 | es | ser-estar | Ser o estar |
 | es | ser | Ser: quién, cómo, de dónde |
+| es | si-clauses | Condiciones reales: si llueve, me quedo en casa |
 | es | stem-changing | Verbos con cambio vocálico: quiero, puedo, pido |
 | es | subject-pronouns | Pronombres personales sujeto: yo, tú, usted, vosotros |
+| es | subjuntivo-intro | Presente de subjuntivo: quiero que vengas, ojalá |
+| es | superlatives | Superlativos: el más alto, buenísimo |
 | es | tener-que | Tener que y hay que: la obligación |
 | es | tener | Tener: posesión, edad, tener hambre |
+| es | traer-llevar | Traer o llevar |
 | es | weather | Hablar del tiempo: hace calor, llueve, está nublado |
+| es | ya-todavia | Ya o todavía |
 | es | yes-no-questions | Preguntas de sí o no: ¿Hablas español? |
 
 ### Reading topics
@@ -228,24 +308,42 @@ The `topic` of each reading overlay (the base topics are the same in both course
 
 | Course | Slug | Topic |
 |---|---|---|
+| de | annas-traum | Planes |
 | de | auf-dem-markt | Compras |
+| de | der-erste-arbeitstag | Trabajo |
 | de | ein-ganz-normaler-tag | Vida diaria |
 | de | ein-wochenende-in-muenchen | Viajes |
+| de | eine-kaputte-kaffeemaschine | Servicios |
+| de | eine-warme-jacke | Compras |
+| de | einladung-zur-party | Amigos |
 | de | hallo-ich-bin-olena | Presentaciones |
+| de | im-falschen-zug | Viajes |
+| de | karneval-in-koeln | Celebraciones |
+| de | max-ist-krank | Salud |
 | de | mein-wochenende | Tiempo libre |
 | de | meine-familie | Familia |
+| de | umzug-nach-leipzig | Vivienda |
 | de | unsere-neue-wohnung | Vivienda |
 | de | was-essen-wir-heute | Comida |
 | de | wo-ist-die-post | En la ciudad |
 | es | donde-esta-la-estacion | En la ciudad |
+| es | el-primer-dia-de-trabajo | Trabajo |
+| es | el-tren-equivocado | Viajes |
 | es | en-el-mercado | Compras |
 | es | hola-me-llamo-olena | Presentaciones |
+| es | las-fallas-de-valencia | Celebraciones |
+| es | los-veranos-en-el-pueblo | Infancia |
+| es | me-duele-la-garganta | Salud |
 | es | mi-familia | Familia |
 | es | un-dia-normal | Vida diaria |
 | es | un-fin-de-semana-genial | Tiempo libre |
+| es | un-hotel-en-asturias | Planes |
 | es | un-piso-nuevo | Vivienda |
+| es | un-regalo-para-mi-hermana | Compras |
 | es | una-comida-ucraniana | Comida |
+| es | una-nota-para-marta | Vivienda |
 | es | vacaciones-en-el-norte | Viajes |
+| es | vienes-a-mi-cumpleanos | Invitaciones |
 
 ## The Spanish course in Spanish (monolingual)
 
@@ -309,6 +407,48 @@ Place names in Spanish text: «Kyiv» (as in the Spanish course), «Colonia», �
 | forma neutra | *esto, eso, aquello* |
 | contracción obligatoria | *al*, *del* |
 | pronombre de complemento indirecto, gentilicio, verbo de estado | as in the table above |
+
+## Terms added with A2
+
+Terms the A2 topics of the German and Spanish courses need. Terms of the tables above stay as they are.
+
+| Term | Used for |
+|---|---|
+| oración principal, oración subordinada; subordinada con *weil*, *dass*, *wenn* | main clause, subordinate clause (Hauptsatz, Nebensatz); in German: verbo conjugado al final |
+| conjunción subordinante | *weil, dass, wenn, als, ob* |
+| adverbio conector | *deshalb, trotzdem, dann, sonst*: takes position 1, the verb follows |
+| pregunta indirecta | *Ich weiß nicht, wo er wohnt.*; *no sé dónde vive* |
+| oración de relativo, pronombre relativo | *der Mann, der dort steht*; *que, donde, lo que* |
+| oración de infinitivo con *zu*, oración final (*um … zu*) | *Ich habe vor zu kommen*; *um Deutsch zu lernen* |
+| genitivo | *das Auto meines Bruders*; lower case, like the other cases |
+| declinación en -n (N-Deklination) | *den Studenten, Herrn Weber*; the German name once in brackets; «sustantivos débiles» only in `aliases` |
+| terminación del adjetivo | *der neu**e** Tisch*; the types are named by the article (tras *der*, tras *ein*, sin artículo), not fuerte / débil / mixta |
+| Konjunktiv II | *könnte, würde, hätte, wäre, sollte*; stays German, not «subjuntivo» (it often matches the Spanish condicional) |
+| Futur I | *ich werde anrufen*; stays German |
+| voz pasiva (la pasiva), voz activa | *Hier wird Deutsch gesprochen*; *werden* + participio |
+| verbo mixto | *bringen – brachte – gebracht* |
+| verbo reflexivo, pronombre reflexivo en acusativo / en dativo | *sich freuen*; *mich* / *mir* |
+| verbo con preposición (verbo de régimen) | *warten auf* + acusativo |
+| adverbio pronominal | *darauf, damit*, *worauf, womit*; in running text «las palabras con *da(r)-* y *wo(r)-*» |
+| pronombre indefinido, palabra indefinida | *jemand, nichts*; *algo, alguien, algún*; not «los indefinidos», to keep it apart from the tense |
+| pronombre sin sustantivo | *meiner, einer, keiner* |
+| centro de la oración (Mittelfeld) | the inside of the paréntesis verbal; order: tiempo, causa, modo, lugar (TeKaMoLo) |
+| pretérito indefinido, pretérito imperfecto | *hablé* / *hablaba*; «indefinido» and «imperfecto» for short, lower case |
+| futuro simple, condicional | *hablaré* / *hablaría*; the RAE's «condicional simple» only in `aliases` |
+| presente de subjuntivo, subjuntivo; indicativo | *quiero que vengas* / *sé que vienes* |
+| imperativo afirmativo, imperativo negativo | *habla* / *no hables* |
+| perífrasis de infinitivo, perífrasis de gerundio | *empezar a, acabar de, soler*; *seguir, llevar* |
+| duplicación del complemento | ***le** doy el libro **a Ana*** |
+| verbo recíproco | *nos vemos*: el uno al otro |
+| *se* impersonal, pasiva refleja | *se habla* / *se venden pisos*: «se impersonal» is the name of the topic; «pasiva refleja» once, where the verb agrees with the thing |
+| posesivo átono, posesivo tónico | *mi* / *mío* |
+| cuantificador | *poco, bastante, demasiado, todo* |
+| superlativo relativo, superlativo absoluto | *el más alto* / *buenísimo* |
+| conector | *como, así que, aunque, sin embargo* |
+| condición real, oración condicional (con *si*) | *si llueve, me quedo en casa* |
+| estilo indirecto, estilo directo | *dice que…*, *pregunta si…* |
+| oración exclamativa, exclamación | *¡Qué bonito!* |
+| fondo, acontecimiento | the roles of the imperfecto and the indefinido in a story |
 
 ## English course
 
