@@ -41,7 +41,7 @@ tags: [subjuntivo, quiero que, espero que, ojalá, que tengas, venga, vengas, ha
 - **ser** — *sea, seas, sea, seamos, seáis, sean*
 - **estar** — *esté, estés, esté, estemos, estéis, estén*
 
-Зміна голосної зберігається: *quiero → quiera*, *puedo → pueda*, *llueve → llueva*; лише у формах *nosotros* і *vosotros* голосна лишається звичайною: *queramos, podáis*. А в *llegar* і *buscar* змінюється письмо: *llegue, busque*.
+Зміна голосної зберігається: *quiero → quiera*, *puedo → pueda*, *llueve → llueva*; лише у формах *nosotros* і *vosotros* дієслів на *-ar* та *-er* голосна лишається звичайною: *queramos, podáis*. А в *llegar* і *buscar* змінюється письмо: *llegue, busque*.
 
 ## Quiero que, espero que: бажання щодо іншого
 

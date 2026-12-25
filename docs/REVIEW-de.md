@@ -41,3 +41,25 @@
 У темі `spelling-capitals` пари, що різняться лише великою літерою або `ß`/`ss`, не дають вправи
 «Знайди помилку»: при вводі такі відмінності пробачаються. Великі літери перевіряються запитаннями
 з вибором і суворими пропусками (`strict`).
+
+## A2: що показати носієві мови
+
+Подано як помилку або не згадано, хоча в мовленні трапляється:
+
+- **perfekt-haben-sein, stellen-stehen:** *stehen, sitzen, liegen* лише з *haben*; південне *ist gestanden* не згадано.
+- **weil-clauses:** *weil* з дієсловом на другому місці позначено як помилку; розмовного вжитку не згадано.
+- **dative-accusative-order:** два займенники суворо «Akkusativ перед Dativ» (*Ich schicke dir sie* — помилка).
+- **erst-nur:** *nur* з віком і годиною (*nur drei Jahre alt*) вважається помилкою; у пропусках прийнято *bloß*.
+- **word-order-middle:** порядок у середині речення — тенденція; пари на зразок *Ich muss nach Köln morgen fahren*
+  позначено як помилки, хоча вони радше неприродні, ніж неможливі.
+- **prepositions-time-more:** *während* лише з Genitiv.
+- **directions:** *die Straße entlang*; *entlang der Straße* прийнято як другу відповідь; *gegenüber von* — розмовне.
+- **n-declension:** *Nachbar* не входить до пар із помилками; в одному пропуску очікується *Nachbarn*.
+- **sagen-sprechen-reden:** *reden* про володіння мовою вважається помилкою.
+- **genitive:** *Annas Auto* без апострофа; правило 2024 року про апостроф у назвах закладів не згадано.
+
+Тексти для читання:
+
+- **umzug-nach-leipzig:** *von einem Dorf nach Leipzig gezogen* (*aus einem Dorf* звичніше).
+- **der-erste-arbeitstag:** *war nervös, weil er früher nur … gearbeitet hat* (строго — *hatte*, але це понад A2).
+- **karneval-in-koeln:** *Kamelle* і *Kölsch* пояснено в тексті.

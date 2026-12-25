@@ -40,7 +40,7 @@ Drei Verben musst du extra lernen:
 - **ser** – *sea, seas, sea, seamos, seáis, sean*
 - **estar** – *esté, estés, esté, estemos, estéis, estén*
 
-Der Vokalwechsel bleibt erhalten: *quiero → quiera*, *puedo → pueda*, *llueve → llueva*; nur bei *nosotros* und *vosotros* bleibt der normale Vokal: *queramos, podáis*. Bei *llegar* und *buscar* ändert sich die Schreibung: *llegue, busque*.
+Der Vokalwechsel bleibt erhalten: *quiero → quiera*, *puedo → pueda*, *llueve → llueva*; nur bei *nosotros* und *vosotros* der Verben auf *-ar* und *-er* bleibt der normale Vokal: *queramos, podáis*. Bei *llegar* und *buscar* ändert sich die Schreibung: *llegue, busque*.
 
 ## Quiero que, espero que: Wünsche an andere
 

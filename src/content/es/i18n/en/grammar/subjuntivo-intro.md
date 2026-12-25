@@ -40,7 +40,7 @@ Learn three verbs separately:
 - **ser** — *sea, seas, sea, seamos, seáis, sean*
 - **estar** — *esté, estés, esté, estemos, estéis, estén*
 
-Vowel changes stay: *quiero → quiera*, *puedo → pueda*, *llueve → llueva*; only the *nosotros* and *vosotros* forms keep the plain vowel: *queramos, podáis*. In *llegar* and *buscar* the spelling changes: *llegue, busque*.
+Vowel changes stay: *quiero → quiera*, *puedo → pueda*, *llueve → llueva*; only the *nosotros* and *vosotros* forms of *-ar* and *-er* verbs keep the plain vowel: *queramos, podáis*. In *llegar* and *buscar* the spelling changes: *llegue, busque*.
 
 ## Quiero que, espero que: wishes about someone else
 

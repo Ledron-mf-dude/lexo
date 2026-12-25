@@ -72,7 +72,7 @@ Imperativo — це форми «говори», «ходіть», «візьм�
 | pongo | **ponga** | salgo | **salga** |
 | tengo | **tenga** | vengo | **venga** |
 
-- Окремо запам'ятайте *ir* → **vaya** і *ser* → **sea**.
+- Окремо запам'ятайте *ir* → **vaya**, *ser* → **sea**, *dar* → **dé** і *estar* → **esté**.
 - Правопис зберігає звук: *bus**qu**e, pa**gu**e, cru**c**e*.
 - *Señor López, **venga** mañana a las diez.* — Пане Лопес, приходьте завтра о десятій.
 

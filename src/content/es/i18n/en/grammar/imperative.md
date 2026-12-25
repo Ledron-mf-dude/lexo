@@ -71,7 +71,7 @@ The stem comes from the *yo* form of the presente, so an irregular *yo* shows he
 | pongo | **ponga** | salgo | **salga** |
 | tengo | **tenga** | vengo | **venga** |
 
-- Learn *ir* → **vaya** and *ser* → **sea** separately.
+- Learn *ir* → **vaya** and *ser* → **sea**, *dar* → **dé** and *estar* → **esté** separately.
 - The spelling keeps the sound: *bus**qu**e, pa**gu**e, cru**c**e*.
 - *Señor López, **venga** mañana a las diez.* — Mr López, come tomorrow at ten.
 

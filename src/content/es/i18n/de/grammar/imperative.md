@@ -71,7 +71,7 @@ Den Stamm nimmst du von der *yo*-Form des *presente*, deshalb siehst du eine unr
 | pongo | **ponga** | salgo | **salga** |
 | tengo | **tenga** | vengo | **venga** |
 
-- Merk dir extra *ir* → **vaya** und *ser* → **sea**.
+- Merk dir extra *ir* → **vaya**, *ser* → **sea**, *dar* → **dé** und *estar* → **esté**.
 - Die Schreibung erhält den Laut: *bus**qu**e, pa**gu**e, cru**c**e*.
 - *Señor López, **venga** mañana a las diez.* – Herr López, kommen Sie morgen um zehn.
 
