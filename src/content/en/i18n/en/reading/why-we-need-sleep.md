@@ -28,7 +28,7 @@ summary: What happens to the brain at night, why “I’ll catch up on sleep at 
 - habit — something you do regularly
 
 ## Grammar
-- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* much better. — The second conditional: an imagined situation now. *If* + Past Simple, and *would* + verb in the main clause. The past tense here is not about the past; it shows that the situation is unreal.
+- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* — and think — much better. — The second conditional: an imagined situation now. *If* + Past Simple, and *would* + verb in the main clause. The past tense here is not about the past; it shows that the situation is unreal.
 - relative-clauses — this process, *which works* far less efficiently when we are awake, may help… — A non-defining relative clause between commas adds information. Only *which* is possible in it, not *that*.
 - present-perfect — A driver who *has been awake* for eighteen hours… — A state that has lasted up to the moment we talk about → Present Perfect with *for*.
 - gerund-after-verbs — *going* to bed and *getting up* at roughly the same time… *putting* screens away — The gerund names actions in a list of advice, like nouns.

@@ -27,7 +27,7 @@ summary: Denys, un estudiante, describe su pequeña habitación en la residencia
 ## Grammar
 - there-is-are — *There is* a bed next to the window. … *There are* two boxes… — *There is* para el singular, *there are* para el plural: el «hay» del español, que en inglés cambia con el número. Así se presenta lo que hay en la habitación.
 - there-is-are — *There isn't* a wardrobe in my room. — La negación: *there isn't* (= *there is not*), «no hay». Para el plural, *there aren't any…*
-- prepositions-place — *under* the bed, *in front of* the bed, *above* the desk, *behind* the door, *between* the window and the shelf — Las preposiciones de lugar responden a la pregunta «¿dónde?». *Between* es «entre» dos cosas. Fíjate en que *under*, *above* y *behind* no llevan *of*, aunque en español digamos «debajo de», «encima de», «detrás de».
+- prepositions-place — *under* the bed… *in front of* the bed… *above* the desk… *behind* the door… *between* the window and the shelf — Las preposiciones de lugar responden a la pregunta «¿dónde?». *Between* es «entre» dos cosas. Fíjate en que *under*, *above* y *behind* no llevan *of*, aunque en español digamos «debajo de», «encima de», «detrás de».
 
 ## Questions
 ? Where are Denys's winter clothes?

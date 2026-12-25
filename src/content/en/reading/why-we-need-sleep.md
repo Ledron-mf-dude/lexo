@@ -42,7 +42,7 @@ So what actually helps? Experts mostly agree on a few simple habits: going to be
 - habit [habits] — звичка
 
 ## Граматика
-- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* much better. — Друга умова: уявна ситуація зараз. *If* + Past Simple, головна частина — *would* + дієслово. Минулий час тут не про минуле, а про нереальність.
+- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* — and think — much better. — Друга умова: уявна ситуація зараз. *If* + Past Simple, головна частина — *would* + дієслово. Минулий час тут не про минуле, а про нереальність.
 - relative-clauses — this process, *which works* far less efficiently when we are awake, may help… — Неозначальне підрядне в комах додає інформацію. У ньому лише *which*, не *that*.
 - present-perfect — A driver who *has been awake* for eighteen hours… — Стан, що триває до моменту, про який ідеться, → Present Perfect з *for*.
 - gerund-after-verbs — *going* to bed and *getting up* at roughly the same time… *putting* screens away — Герундій як назва дії в переліку порад, як іменник: «лягати… вставати… відкладати».

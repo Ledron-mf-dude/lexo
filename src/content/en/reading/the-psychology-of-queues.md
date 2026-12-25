@@ -47,7 +47,7 @@ Underlying all of this is a simple insight: waiting is not just a logistical pro
 ## Граматика
 - relative-clauses-advanced — an airport *whose* passengers complained… A wait *whose* length is unknown… — *Whose* — «чий, чия»: для людей і речей. Тут — для аеропорту й очікування.
 - gerund-infinitive-complex — *Being told* that you will wait fifteen minutes and then *being served* after ten produces a small sense of relief — Пасивний герундій (*being* + V3) у ролі підмета: «те, що вам кажуть… і обслуговують…».
-- comparison-advanced — our frustration depends *far less on* the actual time *than on* how that time is perceived — Порівняння двох чинників: *far less on X than on Y*.
+- comparison-advanced — our frustration depends *far less on* the actual time involved *than on* how that time is perceived — Порівняння двох чинників: *far less on X than on Y*.
 - linking-advanced — *Rather than speeding up* the baggage handlers, the airport moved the arrival gates… — *Rather than* + -ing — «замість того щоб».
 - passive-voice — watch others who arrived later *being served* first — Пасив після дієслова сприйняття: *watch somebody being served* — «бачити, як когось обслуговують».
 

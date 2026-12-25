@@ -27,7 +27,7 @@ summary: Denys, a student, describes his small room in a student hostel: where t
 ## Grammar
 - there-is-are — *There is* a bed next to the window. … *There are* two boxes… — *There is* for one thing, *there are* for more than one. This is how Denys introduces what is in his room.
 - there-is-are — *There isn't* a wardrobe in my room. — The negative: *there isn't* (= *there is not*). For the plural: *there aren't any…*
-- prepositions-place — *under* the bed, *in front of* the bed, *above* the desk, *behind* the door, *between* the window and the shelf — Prepositions of place answer the question “Where?”. *Between* is for a place with one thing on each side.
+- prepositions-place — *under* the bed… *in front of* the bed… *above* the desk… *behind* the door… *between* the window and the shelf — Prepositions of place answer the question “Where?”. *Between* is for a place with one thing on each side.
 
 ## Questions
 ? Where are Denys's winter clothes?

@@ -428,9 +428,16 @@ if (readingFiles.length > 0 && whole) {
     if (!m.topic || !m.summary) errors.push('front matter: needs topic and summary')
     for (const g of t.grammar) {
       if (!articleRaw.has(g.slug)) errors.push(`grammar: no article «${g.slug}»`)
-      // The example is a sentence of the text with the form in *italics*; «…» may join two pieces of it.
-      for (const piece of g.example.replace(/\*/g, '').split('…'))
-        if (piece.trim() && !flat.includes(piece.replace(/\s+/g, ' ').trim())) errors.push(`grammar: example not found in the text: ${piece.trim()}`)
+      // The example is a sentence of the text with the form in *italics*; «…» may join two pieces of it. A piece may
+      // be the start of a longer sentence closed with its own full stop or quote mark, or start with a capital of its own.
+      for (const piece of g.example.replace(/\*/g, '').split('…')) {
+        const p = piece.replace(/\s+/g, ' ').trim()
+        if (!p || flat.includes(p)) continue
+        const cut = p.replace(/[.!?,;:"“”„'’]+$/, '')
+        const lower = cut.charAt(0).toLowerCase() + cut.slice(1)
+        const upper = cut.charAt(0).toUpperCase() + cut.slice(1)
+        if (!cut || !(flat.includes(cut) || flat.includes(lower) || flat.includes(upper))) errors.push(`grammar: example not found in the text: ${p}`)
+      }
     }
     for (const g of t.glossary) {
       if (!appearsIn(full, g.term, g.forms, unicode)) errors.push(`glossary: not in the text: ${g.term}`)

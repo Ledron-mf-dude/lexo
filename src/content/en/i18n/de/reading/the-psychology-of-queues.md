@@ -35,7 +35,7 @@ summary: Warum zehn Minuten in der Schlange manchmal wie eine Stunde wirken und 
 ## Grammar
 - relative-clauses-advanced — an airport *whose* passengers complained… A wait *whose* length is unknown… — *Whose* – „dessen, deren“: für Personen und Sachen. Hier steht es für einen Flughafen und das Warten.
 - gerund-infinitive-complex — *Being told* that you will wait fifteen minutes and then *being served* after ten produces a small sense of relief — Gerundium im Passiv (*being* + Partizip II) als Subjekt: „Wenn einem gesagt wird, … und man dann nach zehn Minuten bedient wird, …“.
-- comparison-advanced — our frustration depends *far less on* the actual time *than on* how that time is perceived — Vergleich zweier Faktoren: *far less on X than on Y* – „weit weniger von X als von Y“.
+- comparison-advanced — our frustration depends *far less on* the actual time involved *than on* how that time is perceived — Vergleich zweier Faktoren: *far less on X than on Y* – „weit weniger von X als von Y“.
 - linking-advanced — *Rather than speeding up* the baggage handlers, the airport moved the arrival gates… — *Rather than* + -ing – „anstatt … zu …“.
 - passive-voice — watch others who arrived later *being served* first — Passiv nach einem Verb der Wahrnehmung: *watch somebody being served* – „zusehen, wie jemand bedient wird“.
 

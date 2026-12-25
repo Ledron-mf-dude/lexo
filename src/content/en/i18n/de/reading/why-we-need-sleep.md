@@ -28,7 +28,7 @@ summary: Was nachts im Gehirn geschieht, warum Ausschlafen am Wochenende nicht r
 - habit — die Gewohnheit
 
 ## Grammar
-- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* much better. — Bedingungssatz Typ 2, eine gedachte Situation in der Gegenwart: *if* + Past Simple, im Hauptsatz *would* + Grundform. Die Vergangenheitsform meint hier nicht die Vergangenheit, sondern etwas Irreales.
+- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* — and think — much better. — Bedingungssatz Typ 2, eine gedachte Situation in der Gegenwart: *if* + Past Simple, im Hauptsatz *would* + Grundform. Die Vergangenheitsform meint hier nicht die Vergangenheit, sondern etwas Irreales.
 - relative-clauses — this process, *which works* far less efficiently when we are awake, may help… — Ein nicht notwendiger Relativsatz zwischen Kommas gibt eine zusätzliche Information. Hier steht nur *which*, nie *that*.
 - present-perfect — A driver who *has been awake* for eighteen hours… — Ein Zustand, der bis zu dem Moment andauert, um den es geht → Present Perfect mit *for*. Im Deutschen steht hier das Präsens („seit achtzehn Stunden wach ist“).
 - gerund-after-verbs — *going* to bed and *getting up* at roughly the same time… *putting* screens away — Das Gerundium benennt Handlungen in einer Liste von Ratschlägen, wie ein Nomen: „ins Bett gehen, aufstehen, weglegen“.

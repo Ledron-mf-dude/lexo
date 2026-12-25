@@ -35,7 +35,7 @@ summary: Why ten minutes in a queue sometimes feel like an hour and sometimes pa
 ## Grammar
 - relative-clauses-advanced — an airport *whose* passengers complained… A wait *whose* length is unknown… — *Whose* shows possession, for people and things. Here it refers to an airport and a wait.
 - gerund-infinitive-complex — *Being told* that you will wait fifteen minutes and then *being served* after ten produces a small sense of relief — A passive gerund (*being* + past participle) as the subject: the fact that someone tells you… and then serves you…
-- comparison-advanced — our frustration depends *far less on* the actual time *than on* how that time is perceived — A comparison of two factors: *far less on X than on Y*.
+- comparison-advanced — our frustration depends *far less on* the actual time involved *than on* how that time is perceived — A comparison of two factors: *far less on X than on Y*.
 - linking-advanced — *Rather than speeding up* the baggage handlers, the airport moved the arrival gates… — *Rather than* + -ing means “instead of”.
 - passive-voice — watch others who arrived later *being served* first — A passive after a verb of perception: *watch somebody being served* means to see someone receive service.
 

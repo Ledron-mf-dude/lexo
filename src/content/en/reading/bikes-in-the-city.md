@@ -43,7 +43,7 @@ Will the people of our city actually use the bikes? Nobody knows yet. But if the
 - district — район
 
 ## Граматика
-- passive-voice — The project *is being paid for* by the city council… the stations *are* already *being built*. — Пасив у Present Continuous (*is / are being* + V3): дія відбувається зараз, і важливо, що робиться, а не хто.
+- passive-voice — The project *is being paid for* by the city council… stations *are* already *being built*. — Пасив у Present Continuous (*is / are being* + V3): дія відбувається зараз, і важливо, що робиться, а не хто.
 - passive-voice — If the project is successful, another three hundred bikes *will be added*. — Пасив у майбутньому: *will be* + V3.
 - conditionals — *If* more people *cycle* to work, there *will be* fewer cars. — Реальна умова: *if* + Present Simple, далі *will*. Українською після «якщо» буває майбутній час («якщо більше людей їздитимуть»), англійською — ні.
 - quantifiers — there will be *fewer* cars, not more — *Fewer* — для злічуваних (*cars*), *less* — для незлічуваних (*less traffic*).

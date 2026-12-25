@@ -28,7 +28,7 @@ summary: Qué hace el cerebro por la noche, por qué no funciona «ya dormiré e
 - habit [habits] — costumbre, hábito
 
 ## Grammar
-- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* much better. — Segundo condicional: una situación imaginaria del presente. *If* + Past Simple y, en la oración principal, *would* + verbo. El pasado no habla aquí del pasado, sino de algo irreal («si tratáramos…»).
+- conditionals — *If* we *treated* sleep as seriously as diet and exercise, many of us *would feel* — and think — much better. — Segundo condicional: una situación imaginaria del presente. *If* + Past Simple y, en la oración principal, *would* + verbo. El pasado no habla aquí del pasado, sino de algo irreal («si tratáramos…»).
 - relative-clauses — this process, *which works* far less efficiently when we are awake, may help… — La oración de relativo explicativa, entre comas, añade información. En ella solo se usa *which*, no *that*.
 - present-perfect — A driver who *has been awake* for eighteen hours… — Un estado que dura hasta el momento del que se habla → Present Perfect con *for*. En español: «lleva dieciocho horas despierto».
 - gerund-after-verbs — *going* to bed and *getting up* at roughly the same time… *putting* screens away — El gerundio inglés nombra una acción, como un sustantivo, en una lista de consejos. En español va el infinitivo: «acostarse, levantarse, guardar».

@@ -27,7 +27,7 @@ summary: Der Student Denys beschreibt sein kleines Zimmer im Wohnheim: was wo st
 ## Grammar
 - there-is-are — *There is* a bed next to the window. … *There are* two boxes… — *There is* steht beim Singular, *there are* beim Plural. So führt Denys ein, was es in seinem Zimmer gibt – wo das Deutsche „da steht“, „da liegt“ oder „es gibt“ sagt.
 - there-is-are — *There isn't* a wardrobe in my room. — Die Verneinung: *there isn't* (= *there is not*). Im Plural – *there aren't any…*
-- prepositions-place — *under* the bed, *in front of* the bed, *above* the desk, *behind* the door, *between* the window and the shelf — Präpositionen des Ortes beantworten die Frage „wo?“. *Between* steht zwischen zwei Dingen. Anders als im Deutschen ändert sich das Nomen danach nicht: kein Dativ, einfach *the bed*.
+- prepositions-place — *under* the bed… *in front of* the bed… *above* the desk… *behind* the door… *between* the window and the shelf — Präpositionen des Ortes beantworten die Frage „wo?“. *Between* steht zwischen zwei Dingen. Anders als im Deutschen ändert sich das Nomen danach nicht: kein Dativ, einfach *the bed*.
 
 ## Questions
 ? Where are Denys's winter clothes?

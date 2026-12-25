@@ -29,7 +29,7 @@ summary: La ciudad pone en marcha un servicio de bicicletas compartidas: quién 
 - district — barrio, distrito
 
 ## Grammar
-- passive-voice — The project *is being paid for* by the city council… the stations *are* already *being built*. — Pasiva en Present Continuous (*is / are being* + participio): la acción está en curso, e importa qué se hace, no quién lo hace. En español diríamos «ya se están construyendo las estaciones».
+- passive-voice — The project *is being paid for* by the city council… stations *are* already *being built*. — Pasiva en Present Continuous (*is / are being* + participio): la acción está en curso, e importa qué se hace, no quién lo hace. En español diríamos «ya se están construyendo las estaciones».
 - passive-voice — If the project is successful, another three hundred bikes *will be added*. — Pasiva en futuro: *will be* + participio («se añadirán»).
 - conditionals — *If* more people *cycle* to work, there *will be* fewer cars. — Condición real: *if* + Present Simple y, en la otra parte, *will*. Igual que en español, «si» va con presente y no con futuro: «si más gente va en bici, habrá menos coches».
 - quantifiers — there will be *fewer* cars, not more — *Fewer* con contables (*cars*), *less* con incontables (*less traffic*). En español, «menos» sirve para los dos.

@@ -29,7 +29,7 @@ summary: Die Stadt führt Leihfahrräder ein. Wer dafür ist, wer dagegen und wa
 - district — der Stadtteil, der Bezirk
 
 ## Grammar
-- passive-voice — The project *is being paid for* by the city council… the stations *are* already *being built*. — Das Passiv im Present Continuous (*is / are being* + Partizip II): Es passiert gerade, und wichtig ist, was gemacht wird, nicht von wem.
+- passive-voice — The project *is being paid for* by the city council… stations *are* already *being built*. — Das Passiv im Present Continuous (*is / are being* + Partizip II): Es passiert gerade, und wichtig ist, was gemacht wird, nicht von wem.
 - passive-voice — If the project is successful, another three hundred bikes *will be added*. — Das Passiv in der Zukunft: *will be* + Partizip II.
 - conditionals — *If* more people *cycle* to work, there *will be* fewer cars. — Eine reale Bedingung (Typ 1): *if* + Present Simple, im Hauptsatz *will*. Nach *if* steht kein *will* – wie im Deutschen: „wenn mehr Leute mit dem Rad fahren“.
 - quantifiers — there will be *fewer* cars, not more — *Fewer* steht bei zählbaren Nomen (*cars*), *less* bei nicht zählbaren (*less traffic*). Im Deutschen heißt beides „weniger“.

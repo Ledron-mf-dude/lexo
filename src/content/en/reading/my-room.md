@@ -39,7 +39,7 @@ My room is quite dark, because the window is small. I want a big green plant and
 ## Граматика
 - there-is-are — *There is* a bed next to the window. … *There are* two boxes… — *There is* для однини, *there are* для множини. Так вводимо те, що є в кімнаті.
 - there-is-are — *There isn't* a wardrobe in my room. — Заперечення: *there isn't* (= *there is not*). Для множини — *there aren't any…*
-- prepositions-place — *under* the bed, *in front of* the bed, *above* the desk, *behind* the door, *between* the window and the shelf — Прийменники місця відповідають на питання «де?». *Between* — між двома предметами.
+- prepositions-place — *under* the bed… *in front of* the bed… *above* the desk… *behind* the door… *between* the window and the shelf — Прийменники місця відповідають на питання «де?». *Between* — між двома предметами.
 
 ## Запитання
 ? Where are Denys's winter clothes?

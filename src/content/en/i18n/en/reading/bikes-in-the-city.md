@@ -29,7 +29,7 @@ summary: The city is starting a bike-sharing scheme. Who is for it, who is again
 - district — one part of a city
 
 ## Grammar
-- passive-voice — The project *is being paid for* by the city council… the stations *are* already *being built*. — The passive in the Present Continuous (*is / are being* + past participle): the action is happening now, and what is done matters more than who does it.
+- passive-voice — The project *is being paid for* by the city council… stations *are* already *being built*. — The passive in the Present Continuous (*is / are being* + past participle): the action is happening now, and what is done matters more than who does it.
 - passive-voice — If the project is successful, another three hundred bikes *will be added*. — The passive in the future: *will be* + past participle.
 - conditionals — *If* more people *cycle* to work, there *will be* fewer cars. — A real condition: *if* + Present Simple, then *will*. The *if* clause takes the Present Simple even though it is about the future: not *if more people will cycle*.
 - quantifiers — there will be *fewer* cars, not more — *Fewer* is for countable nouns (*cars*), *less* for uncountable ones (*less traffic*).

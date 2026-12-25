@@ -35,7 +35,7 @@ summary: Por qué diez minutos de cola a veces parecen una hora y a veces pasan 
 ## Grammar
 - relative-clauses-advanced — an airport *whose* passengers complained… A wait *whose* length is unknown… — *Whose* — «cuyo, cuya»: vale para personas y para cosas. Aquí se refiere a un aeropuerto y a una espera.
 - gerund-infinitive-complex — *Being told* that you will wait fifteen minutes and then *being served* after ten produces a small sense of relief — El gerundio pasivo (*being* + participio) como sujeto: «que te digan que… y que luego te atiendan…». El español usa aquí «que» + subjuntivo.
-- comparison-advanced — our frustration depends *far less on* the actual time *than on* how that time is perceived — Compara dos factores: *far less on X than on Y* — «mucho menos de X que de Y». La preposición *on* se repite.
+- comparison-advanced — our frustration depends *far less on* the actual time involved *than on* how that time is perceived — Compara dos factores: *far less on X than on Y* — «mucho menos de X que de Y». La preposición *on* se repite.
 - linking-advanced — *Rather than speeding up* the baggage handlers, the airport moved the arrival gates… — *Rather than* + -ing — «en lugar de» + infinitivo.
 - passive-voice — watch others who arrived later *being served* first — La pasiva detrás de un verbo de percepción: *watch somebody being served* — «ver cómo atienden a alguien».
 
