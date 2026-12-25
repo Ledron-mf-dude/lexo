@@ -101,5 +101,5 @@ How to build questions: [“Yes/no questions: ¿Hablas español?”](/grammar/ye
 - ✗ *Tu eres mi mejor amigo.* → ✓ ***Tú** eres mi mejor amigo.* (only the accent mark)
 - ✗ *¿Que quieres comer?* → ✓ *¿**Qué** quieres comer?* (only the accent mark)
 - ✗ *Si, hablo español.* → ✓ ***Sí**, hablo español.* (only the accent mark)
-- ✗ *Hablas inglés?* → ✓ ***¿**Hablas inglés?* (only the question mark)
+- ✗ *Hablas inglés?* → ✓ ***¿Hablas** inglés?* (only the question mark)
 - ✗ *Hoy es Lunes.* → ✓ *Hoy es **lunes**.* (only the small letter)

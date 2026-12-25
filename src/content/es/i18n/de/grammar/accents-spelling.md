@@ -103,5 +103,5 @@ Wie man Fragen bildet, steht in [„Ja/Nein-Fragen: ¿Hablas español?“](/gram
 - ✗ *Tu eres mi mejor amigo.* → ✓ ***Tú** eres mi mejor amigo.* (nur der Akzent)
 - ✗ *¿Que quieres comer?* → ✓ *¿**Qué** quieres comer?* (nur der Akzent)
 - ✗ *Si, hablo español.* → ✓ ***Sí**, hablo español.* (nur der Akzent)
-- ✗ *Hablas inglés?* → ✓ ***¿**Hablas inglés?* (nur das Fragezeichen)
+- ✗ *Hablas inglés?* → ✓ ***¿Hablas** inglés?* (nur das Fragezeichen)
 - ✗ *Hoy es Lunes.* → ✓ *Hoy es **lunes**.* (nur die Kleinschreibung)

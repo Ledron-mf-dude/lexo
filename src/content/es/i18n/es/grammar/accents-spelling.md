@@ -101,5 +101,5 @@ Cómo se forman las preguntas: [«Preguntas de sí o no: ¿Hablas español?»](/
 - ✗ *Tu eres mi mejor amigo.* → ✓ ***Tú** eres mi mejor amigo.* (solo la tilde)
 - ✗ *¿Que quieres comer?* → ✓ *¿**Qué** quieres comer?* (solo la tilde)
 - ✗ *Si, hablo español.* → ✓ ***Sí**, hablo español.* (solo la tilde)
-- ✗ *Hablas inglés?* → ✓ ***¿**Hablas inglés?* (solo el signo de interrogación)
+- ✗ *Hablas inglés?* → ✓ ***¿Hablas** inglés?* (solo el signo de interrogación)
 - ✗ *Hoy es Lunes.* → ✓ *Hoy es **lunes**.* (solo la minúscula)
