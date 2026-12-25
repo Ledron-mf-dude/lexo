@@ -60,7 +60,7 @@ tags: [am Meer, ans Meer, an den See, in die Berge, auf die Insel, auf dem Land,
 
 ***Auf dem Land*** — це «за містом, у сільській місцевості». Про конкретне село кажуть *im Dorf*: *Sie wohnt **in einem Dorf** bei Köln.*
 
-## Kreta, die Krim: острови з назвою
+## Kreta, die Krim: острови й півострови з назвою
 
 Якщо острів має назву **без артикля**, то «де?» — *auf*, а «куди?» — *nach*, як із містами:
 

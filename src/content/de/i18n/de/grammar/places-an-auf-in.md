@@ -59,7 +59,7 @@ Genauso gehen die anderen Himmelsrichtungen: *im Norden, im Osten, im Westen*. I
 
 ***Auf dem Land*** heißt „nicht in der Stadt“. Bei einem bestimmten Dorf sagt man *im Dorf*: *Sie wohnt **in einem Dorf** bei Köln.*
 
-## Kreta, die Krim: Inseln mit Namen
+## Kreta, die Krim: Inseln und Halbinseln mit Namen
 
 Hat eine Insel einen Namen **ohne Artikel**, steht bei *wo?* *auf*, bei *wohin?* aber *nach*, wie bei Städten:
 

@@ -59,7 +59,7 @@ The other points of the compass work the same way: *im Norden, im Osten, im West
 
 ***Auf dem Land*** means “in the countryside”. For a particular village say *im Dorf*: *Sie wohnt **in einem Dorf** bei Köln.* — She lives in a village near Cologne.
 
-## Kreta, die Krim: islands with a name
+## Kreta, die Krim: islands and peninsulas with a name
 
 If an island has a name **without an article**, “where?” is *auf* and “where to?” is *nach*, as with towns:
 
