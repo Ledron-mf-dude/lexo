@@ -101,5 +101,5 @@ tags: [tilde, acento, ¿, ¡, tú, tu, él, el, sí, si, mí, mi, té, te, qué,
 - ✗ *Tu eres mi mejor amigo.* → ✓ ***Tú** eres mi mejor amigo.* (лише знак наголосу)
 - ✗ *¿Que quieres comer?* → ✓ *¿**Qué** quieres comer?* (лише знак наголосу)
 - ✗ *Si, hablo español.* → ✓ ***Sí**, hablo español.* (лише знак наголосу)
-- ✗ *Hablas inglés?* → ✓ ***¿**Hablas inglés?* (лише знак питання)
+- ✗ *Hablas inglés?* → ✓ ***¿Hablas** inglés?* (лише знак питання)
 - ✗ *Hoy es Lunes.* → ✓ *Hoy es **lunes**.* (лише мала літера)
