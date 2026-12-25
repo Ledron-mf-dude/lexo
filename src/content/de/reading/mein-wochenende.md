@@ -10,7 +10,7 @@ wie geht es dir? Ich hatte ein tolles Wochenende!
 
 Am Samstag war das Wetter sehr schön. Am Vormittag bin ich mit Max in den Park gegangen. Wir haben Fußball gespielt und ein Eis gegessen. Am Nachmittag habe ich mein Zimmer aufgeräumt. Das war nicht so toll! Am Abend sind wir ins Kino gegangen. Der Film war lustig, aber ein bisschen zu lang. Danach haben wir in einem Restaurant Pizza gegessen.
 
-Am Sonntag hat es geregnet. Ich bin lange im Bett geblieben und habe ein Buch gelesen. Am Abend habe ich noch Hausaufgaben gemacht und bin früh ins Bett gegangen. Am Nachmittag hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag, und wir machen eine kleine Party. Kommst du auch? Hast du Zeit?
+Am Sonntag hat es geregnet. Ich bin lange im Bett geblieben und habe ein Buch gelesen. Am Nachmittag habe ich noch Hausaufgaben gemacht. Am Abend hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag, und wir machen eine kleine Party. Kommst du auch? Hast du Zeit?
 
 Und du? Was hast du am Wochenende gemacht? Schreib mir bald!
 
@@ -61,4 +61,4 @@ Lea
 - Lea.
 + Die Oma von Lea.
 - Anna.
-= *Am Nachmittag hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* — *sie* тут означає бабусю.
+= *Am Abend hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* — *sie* тут означає бабусю.

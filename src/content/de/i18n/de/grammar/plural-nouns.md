@@ -47,7 +47,7 @@ Eine feste Regel gibt es nicht, aber gute Hinweise:
 - Feminine Nomen auf **-in** → **-innen** (mit doppeltem *n*): *die Lehrerin — die Lehrerinnen*, *die Freundin — die Freundinnen*.
 - Nomen auf **-chen** und **-lein** bleiben gleich: *das Mädchen — die Mädchen*, *das Brötchen — die Brötchen*.
 - Maskuline und neutrale Nomen auf **-er, -el, -en** bleiben meist gleich oder bekommen nur einen Umlaut: *der Lehrer — die Lehrer*, *der Kuchen — die Kuchen*, *der Apfel — die Äpfel*.
-- Wörter aus dem Englischen oder Französischen und Nomen auf **-i, -o, -y** → **-s** (auf *-a* nur manche: *die Oma — die Omas*, aber *die Pizza — die Pizzen*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
+- Wörter aus dem Englischen oder Französischen und Nomen auf **-i, -o, -y** → **-s** (auf *-a* nur manche: *die Oma — die Omas*, aber *die Pizza — die Pizzen* oder *die Pizzas*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
 
 Das Genus hilft beim Raten, deshalb lernst du beides zusammen (siehe [„Das Genus der Nomen: der, die, das“](/grammar/noun-gender)).
 
@@ -65,11 +65,11 @@ Schreib neue Wörter genauso auf: *das Haus, ¨-er* – dann kennst du sofort be
 
 ## Nur Singular oder nur Plural
 
-Manche Nomen stehen immer im **Singular**, obwohl sie viele Dinge meinen; andere gibt es **nur im Plural**:
+Manche Nomen stehen im **Singular**, obwohl sie viele Dinge meinen; andere gibt es **nur im Plural**:
 
 - *das Geld* – Singular: *Das Geld **ist** auf dem Tisch.*
 - *das Obst* – Singular: *Das Obst **ist** frisch.*
-- *die Brille* – ein Gegenstand, Singular: *Meine Brille **ist** neu.*
+- *die Brille* – ein Gegenstand, Singular: *Meine Brille **ist** neu.* Der Plural steht nur für mehrere: *zwei Brillen*.
 - *die Leute* – nur Plural: *Die Leute **sind** nett.*
 - *die Eltern* – nur Plural: *Meine Eltern **wohnen** in Lwiw.*
 

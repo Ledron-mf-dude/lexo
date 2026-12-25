@@ -47,7 +47,7 @@ No hay una regla completa, pero sí pistas fiables:
 - Femeninos en **-in** → **-innen** (con doble *n*): *die Lehrerin — die Lehrerinnen*, *die Freundin — die Freundinnen*.
 - Las palabras en **-chen** y **-lein** no cambian: *das Mädchen — die Mädchen*, *das Brötchen — die Brötchen* (panecillos).
 - Los masculinos y neutros en **-er, -el, -en** normalmente no cambian, o solo toman Umlaut: *der Lehrer — die Lehrer*, *der Kuchen — die Kuchen*, *der Apfel — die Äpfel*.
-- Las palabras del inglés o del francés y las terminadas en **-i, -o, -y** → **-s** (en *-a*, solo algunas: *die Oma — die Omas*, pero *die Pizza — die Pizzen*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
+- Las palabras del inglés o del francés y las terminadas en **-i, -o, -y** → **-s** (en *-a*, solo algunas: *die Oma — die Omas*, pero *die Pizza — die Pizzen* o *die Pizzas*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
 
 El género ayuda a adivinar el plural, así que apréndelos juntos (ver [«El género de los sustantivos: der, die, das»](/grammar/noun-gender)).
 
@@ -69,7 +69,7 @@ Algunas palabras van en **singular** en alemán donde el español usa el plural,
 
 - *das Obst* — la fruta (singular, como en español): *Das Obst **ist** frisch.*
 - *das Geld* — el dinero (singular, como en español): *Das Geld **ist** auf dem Tisch.*
-- *die Brille* — las gafas (¡en singular!): *Meine Brille **ist** neu.* — Mis gafas son nuevas.
+- *die Brille* — las gafas (¡un solo par va en singular!): *Meine Brille **ist** neu.* — Mis gafas son nuevas. El plural es para varios pares: *zwei Brillen*.
 - *die Leute* — la gente (¡solo plural!): *Die Leute **sind** nett.* — La gente es simpática.
 - *die Eltern* — los padres (solo plural): *Meine Eltern **wohnen** in Lwiw.*
 

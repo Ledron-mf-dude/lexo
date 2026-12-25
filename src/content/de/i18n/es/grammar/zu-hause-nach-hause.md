@@ -46,7 +46,7 @@ En español «casa» es a la vez el hogar y el edificio; en alemán la forma **H
 - *In diesem **Haus** wohnen zehn Familien.* — En este edificio viven diez familias.
 - *Es regnet, gehen wir **ins Haus**!* — Llueve, ¡vamos dentro!
 
-*im Haus* significa «en el edificio, dentro», no «en casa» en el sentido de «no en el trabajo, no fuera». *zu Hause* y *nach Hause* se escriben en dos palabras, con *H* mayúscula: *Hause* es un sustantivo.
+*im Haus* significa «en el edificio, dentro», no «en casa» en el sentido de «no en el trabajo, no fuera». *zu Hause* y *nach Hause* se escriben en dos palabras, con *H* mayúscula: *Hause* es un sustantivo. También se admite escribirlas en una palabra (*zuhause*, *nachhause*).
 
 ## Cómo elegir
 

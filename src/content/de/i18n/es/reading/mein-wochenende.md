@@ -33,4 +33,4 @@ summary: Lea le escribe a una amiga sobre su fin de semana: fútbol en el parque
 ? Wie war der Film?
 = *Der Film war lustig, aber ein bisschen zu lang.* — divertida, pero un poco demasiado larga.
 ? Wer hat am Mittwoch Geburtstag?
-= *Am Nachmittag hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* — aquí *sie* es la abuela de Lea.
+= *Am Abend hat meine Oma angerufen. Am Mittwoch hat sie Geburtstag* — aquí *sie* es la abuela de Lea.

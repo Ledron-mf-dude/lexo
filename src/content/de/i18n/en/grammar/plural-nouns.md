@@ -47,7 +47,7 @@ There is no complete rule, but there are reliable clues:
 - Feminine words in **-in** → **-innen** (with a double *n*): *die Lehrerin — die Lehrerinnen*, *die Freundin — die Freundinnen*.
 - Words in **-chen** and **-lein** do not change: *das Mädchen — die Mädchen*, *das Brötchen — die Brötchen* (bread rolls).
 - Masculine and neuter words in **-er, -el, -en** usually do not change, or take only an umlaut: *der Lehrer — die Lehrer*, *der Kuchen — die Kuchen*, *der Apfel — die Äpfel*.
-- Words from English or French and words in **-i, -o, -y** → **-s** (in *-a*, only some: *die Oma — die Omas*, but *die Pizza — die Pizzen*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
+- Words from English or French and words in **-i, -o, -y** → **-s** (in *-a*, only some: *die Oma — die Omas*, but *die Pizza — die Pizzen* or *die Pizzas*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
 
 The gender helps you guess the plural, so learn both together (see [“Noun gender: der, die, das”](/grammar/noun-gender)).
 
@@ -69,7 +69,7 @@ Some words are **singular** in German where English uses a plural, and the other
 
 - *das Obst* — fruit (singular, as in English): *Das Obst **ist** frisch.*
 - *das Geld* — money (singular, as in English): *Das Geld **ist** auf dem Tisch.*
-- *die Brille* — glasses (singular!): *Meine Brille **ist** neu.* — My glasses are new.
+- *die Brille* — glasses (one pair is singular!): *Meine Brille **ist** neu.* — My glasses are new. The plural is for several pairs: *zwei Brillen*.
 - *die Leute* — people (plural only): *Die Leute **sind** nett.*
 - *die Eltern* — parents (plural only): *Meine Eltern **wohnen** in Lwiw.*
 

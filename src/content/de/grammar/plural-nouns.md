@@ -48,7 +48,7 @@ tags: [Plural, die, -e, -er, -en, -n, -s, Umlaut, Kinder, Bücher, Autos, мно
 - Жіночі слова на **-in** → **-innen** (з подвоєним *n*): *die Lehrerin — die Lehrerinnen*, *die Freundin — die Freundinnen*.
 - Слова на **-chen** і **-lein** не змінюються: *das Mädchen — die Mädchen*, *das Brötchen — die Brötchen* (булочки).
 - Чоловічі й середні слова на **-er, -el, -en** зазвичай не змінюються або отримують лише умлаут: *der Lehrer — die Lehrer*, *der Kuchen — die Kuchen*, *der Apfel — die Äpfel*.
-- Слова з англійської чи французької та слова на **-i, -o, -y** → **-s** (на *-a* — лише деякі: *die Oma — die Omas*, але *die Pizza — die Pizzen*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
+- Слова з англійської чи французької та слова на **-i, -o, -y** → **-s** (на *-a* — лише деякі: *die Oma — die Omas*, але *die Pizza — die Pizzen* або *die Pizzas*): *das Handy — die Handys*, *das Café — die Cafés*, *das Foto — die Fotos*.
 
 Рід допомагає вгадати множину, тому вчіть обидва разом (див. «Рід іменників: der, die, das»).
 
@@ -70,7 +70,7 @@ tags: [Plural, die, -e, -er, -en, -n, -s, Umlaut, Kinder, Bücher, Autos, мно
 
 - *das Geld* — гроші (однина): *Das Geld **ist** auf dem Tisch.*
 - *das Obst* — фрукти (однина): *Das Obst **ist** frisch.*
-- *die Brille* — окуляри (однина): *Meine Brille **ist** neu.*
+- *die Brille* — окуляри (одна пара — однина): *Meine Brille **ist** neu.* Множина — про кілька пар: *zwei Brillen*.
 - *die Leute* — люди (лише множина): *Die Leute **sind** nett.*
 - *die Eltern* — батьки (лише множина): *Meine Eltern **wohnen** in Lwiw.*
 
