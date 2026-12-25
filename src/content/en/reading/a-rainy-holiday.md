@@ -45,7 +45,7 @@ On the last day, the sun finally came out. We swam for ten minutes, but the wate
 
 ## Запитання
 ? What woke the narrator up on the first morning?
-- His sister crying.
+- The narrator's sister crying.
 + The sound of rain on the roof.
 - The weather app.
 = *I woke up early because something was knocking on the roof. It was rain.*

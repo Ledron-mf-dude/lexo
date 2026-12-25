@@ -21,7 +21,7 @@ wordTags: [модальні дієслова]
 - «Тобі краще залишитися» — *You'd better stay*. Не *better to stay* і не *You better to stay*.
 - «Краще не дзвони йому» — *You'd better **not** call him*: *not* стоїть після *better*.
 - *Had better* має форму минулого, але говорить про **теперішнє чи майбутнє**. «Тобі краще було б…» про минуле — *You **should have** stayed* (див. «Модальні дієслова в минулому: should have, could have, must have»).
-- «Я думаю, тобі не варто…» — англійською заперечення ставлять у *think*: *I **don't think** you **should** go*, а не *I think you shouldn't go*.
+- «Я думаю, тобі не варто…» — англійською заперечення ставлять у *think*: *I **don't think** you **should** go*. *I think you shouldn't go* теж можливо, але звучить різкіше.
 
 ## Should: форми
 

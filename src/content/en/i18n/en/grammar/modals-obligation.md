@@ -112,7 +112,7 @@ At B2 it is useful to recognise the formal ways to talk about obligation.
 | **be required to** | required by rules or the law | *Drivers **are required to** carry a licence.* |
 | **be obliged to** | forced by circumstances or duty | *We **were obliged to** cancel the flight.* |
 | **shall** | legal documents, contracts | *The tenant **shall** pay the rent monthly.* |
-| **be supposed to** | the rules say so, but people do not always follow them | ***We're** supposed to wear a badge.* |
+| **be supposed to** | the rules say so, but people do not always follow them | ***We're supposed to** wear a badge.* |
 
 More about the last one in [“Be supposed to, be meant to, be expected to”](/grammar/be-supposed-to); about *be to* as a plan in [“Other ways to talk about the future: be about to, be due to, be to”](/grammar/other-ways-future).
 

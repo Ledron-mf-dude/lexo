@@ -23,7 +23,7 @@ tags: [say tell, speak talk, lend borrow, bring take, remember remind, lose miss
 ## Пастки перекладу
 
 - Українське «сказати мені» має два англійські відповідники: *tell me* і *say to me*. *Say me* — помилка.
-- «Позич мені ручку» — *Lend me your pen* (ти даєш), а не *Borrow me*. Українське «позичити» означає і «дати», і «взяти» — англійська розрізняє.
+- «Позич мені ручку» — *Lend me your pen* (ти даєш), а не *Borrow me*. Українське «позичити» означає і «дати в борг», і «взяти в борг» — англійська розрізняє.
 - «Я спізнився на потяг» — *I missed the train*, не *I lost the train*.
 - «Вечірка була весела» — *The party was fun*; *funny* означає «смішна».
 - «Вона навчила мене плавати» — *She taught me to swim*, не *She learned me*.
