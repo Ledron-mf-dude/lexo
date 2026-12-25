@@ -1,5 +1,5 @@
 {
-  "about": "German A1 grammar: the topic plan of stage 6 (docs/PLAN-guest-and-languages.md). A planning file for writers and scripts/check-content.ts; the app does not load it. batch 0 = exemplar, already written; 1-5 = writer batches. Titles are exact: «Title» cross-references must match a title or an alias here. Short «X чи Y» topics have levels [] and stay out of route.json.",
+  "about": "German A1–A2 grammar: the topic plan. A1 is batches 0-5 (stage 6 of docs/PLAN-guest-and-languages.md), A2 is batches 6-10. A planning file for writers and scripts/check-content.ts; the app does not load it. batch 0 = exemplar, already written; 1-5 = A1 writer batches, 6-10 = A2 writer batches. Titles are exact: «Title» cross-references must match a title or an alias here. Short «X чи Y» topics have levels [] and stay out of route.json.",
   "categories": [
     "Вимова й письмо",
     "Іменники, артиклі, займенники",
@@ -456,6 +456,406 @@
       "tags": ["zu Hause", "nach Hause", "von zu Hause", "das Haus", "вдома", "додому"],
       "scope": "Zu Hause — де? (вдома), nach Hause — куди? (додому), von zu Hause — звідки, Hause з -e лише в цих виразах, das Haus як будівля (im Haus, ins Haus).",
       "batch": 3
+    },
+    {
+      "slug": "perfekt-haben-sein",
+      "title": "Perfekt із haben і sein: hat angefangen, ist eingeschlafen",
+      "category": "Минулий час",
+      "levels": ["A2"],
+      "aliases": ["Вибір haben чи sein", "Sein у Perfekt"],
+      "tags": ["Perfekt", "haben", "sein", "ist eingeschlafen", "hat angefangen", "ist geworden", "hat gestanden", "допоміжне дієслово", "минулий час"],
+      "scope": "Продовження «Perfekt: минулий час у розмові»: там загальне правило, тут складні випадки. Зміна стану (einschlafen, aufwachen, werden, wachsen, sterben) → sein; haben у anfangen, aufhören, beginnen, стану (stehen, sitzen, liegen, schlafen) і зворотних дієслів; fahren / fliegen з прямим додатком (Ich habe das Auto gefahren), пара aufgestanden / gestanden. Місце nicht, schon, noch nie і двох Partizip після одного допоміжного (Ich habe gekocht und gegessen). Форми Partizip — у «Partizip II неправильних дієслів: gebracht, geblieben»; ist gestanden (півд.), Perfekt модальних і Plusquamperfekt — ні.",
+      "batch": 6
+    },
+    {
+      "slug": "partizip-ii-irregular",
+      "title": "Partizip II неправильних дієслів: gebracht, geblieben",
+      "category": "Минулий час",
+      "levels": ["A2"],
+      "aliases": ["Неправильні дієслова в Perfekt", "Unregelmäßige Verben"],
+      "tags": ["gebracht", "gedacht", "gewusst", "geblieben", "genommen", "gefunden", "verloren", "bekommen", "vergessen", "ge-en", "неправильні дієслова", "три форми"],
+      "scope": "Продовження «Partizip II: gemacht, gefahren, eingekauft»: там утворення й часті дієслова A1, тут групи за голосною (ei → ie / i: geblieben, geschnitten; i → u: gefunden, getrunken; e → o: genommen, geholfen; e → e: gegeben), змішані на ge-…-t (gebracht, gedacht, gekannt, gewusst), з префіксом без ge- (verloren, bekommen, vergessen, verstanden, empfohlen) і відокремлювані (mitgenommen, stattgefunden). Як учити дієслово трьома формами. Вибір haben чи sein — у «Perfekt із haben і sein: hat angefangen, ist eingeschlafen»; форми Präteritum — у «Präteritum частих дієслів: ging, kam, sagte».",
+      "batch": 6
+    },
+    {
+      "slug": "praeteritum-modals",
+      "title": "Präteritum модальних дієслів: konnte, musste, wollte",
+      "category": "Минулий час",
+      "levels": ["A2"],
+      "aliases": ["Модальні дієслова в минулому", "Konnte", "Musste"],
+      "tags": ["konnte", "musste", "wollte", "durfte", "sollte", "mochte", "Präteritum", "Modalverben", "минулий час", "міг", "мусив", "хотів"],
+      "scope": "Konnte, musste, wollte, durfte, sollte за особами (без умлаута, ich / er без -t), інфінітив у кінці, у розмові саме Präteritum, а не Perfekt; «хотів» — wollte, бо möchten не має минулого. Відрізнити musste nicht («не треба було») від durfte nicht («не можна було») і konnte від könnte (ввічливі форми — у «Könnte, würde, hätte gern: ввічливі прохання»). Теперішній час і значення — у «Модальні дієслова: können, müssen, wollen, dürfen, sollen»; hat machen können — ні.",
+      "batch": 6
+    },
+    {
+      "slug": "weil-clauses",
+      "title": "Weil: чому? і дієслово в кінці",
+      "category": "Складні речення",
+      "levels": ["A2"],
+      "aliases": ["Weil", "Weil чи denn", "Підрядне речення причини", "Nebensatz"],
+      "tags": ["weil", "denn", "warum", "Nebensatz", "Verb am Ende", "дієслово в кінці", "тому що", "бо", "підрядне речення", "причина"],
+      "scope": "Базова стаття про порядок слів у підрядному реченні: сполучник, підмет, відмінюване дієслово в самому кінці, кома; модальне й haben / sein після інфінітива чи Partizip (weil ich arbeiten muss, weil er gefahren ist), відокремлюваний префікс разом (weil ich früh aufstehe). Weil відповідає на warum?, weil чи denn (denn не змінює порядку, див. «Сполучники: und, aber, oder, denn, sondern»). Підрядне на початку — лише приклад, докладно в «Wenn: якщо і коли, підрядне на початку»; da «оскільки» — згадка; weil з прямим порядком у розмові та obwohl — ні.",
+      "batch": 6
+    },
+    {
+      "slug": "dass-clauses",
+      "title": "Dass: Ich glaube, dass du recht hast",
+      "category": "Складні речення",
+      "levels": ["A2"],
+      "aliases": ["Dass", "Dass чи das", "Підрядне речення з dass"],
+      "tags": ["dass", "das", "glauben", "denken", "hoffen", "wissen", "sagen", "es ist gut dass", "що", "щоб", "з'ясувальне речення"],
+      "scope": "Dass після glauben, denken, finden, hoffen, wissen, sagen, meinen і після Es ist schön / wichtig / schade, dass…; dass чи das (сполучник чи артикль / займенник), кома обов'язкова, речення без dass із прямим порядком (Ich glaube, er kommt). Українське «щоб» після «хочу» — Ich möchte, dass du kommst. Загальний порядок слів — у «Weil: чому? і дієслово в кінці», ob і питальні слова — у «Непрямі питання: ob, wo, wann»; непряма мова з Konjunktiv — ні.",
+      "batch": 6
+    },
+    {
+      "slug": "adjective-endings-definite",
+      "title": "Закінчення прикметників після der, die, das: der neue Tisch",
+      "category": "Прикметники та прислівники",
+      "levels": ["A2"],
+      "aliases": ["Прикметник після означеного артикля", "Слабка відміна прикметників"],
+      "tags": ["der neue", "den neuen", "dem neuen", "die neuen", "-e", "-en", "Adjektivdeklination", "прикметник", "закінчення", "означений артикль"],
+      "scope": "Базова стаття про прикметник перед іменником (після sein закінчення немає — «Прикметник після sein: Das Haus ist groß»). Лише два закінчення, -e і -en: -e у Nominativ однини всіх родів та Akkusativ жіночого й середнього, -en в Akkusativ чоловічого, у всьому Dativ і всій множині; dunkel → dunkle, teuer → teure, hoch → hohe, незмінні rosa / lila. Після ein / kein / mein — у «Закінчення прикметників після ein, kein, mein: ein neuer Tisch», після dieser / jeder — лише згадка, Genitiv — у «Genitiv і von: das Auto meines Bruders».",
+      "batch": 6
+    },
+    {
+      "slug": "reflexive-verbs",
+      "title": "Зворотні дієслова: sich freuen, sich treffen",
+      "category": "Дієслова",
+      "levels": ["A2"],
+      "aliases": ["Зворотні дієслова", "Reflexive Verben", "Sich"],
+      "tags": ["sich", "mich", "dich", "uns", "euch", "sich freuen", "sich treffen", "sich waschen", "sich fühlen", "reflexiv", "зворотний займенник", "-ся"],
+      "scope": "Займенник в Akkusativ (ich freue mich, er freut sich), його місце після дієслова й після підмета в інверсії (Heute fühle ich mich gut), у питанні, наказі та Perfekt із haben (Ich habe mich gefreut). Не збігається з українським «-ся»: sich fühlen, sich beeilen, sich ausruhen, але lachen, lernen, beginnen без sich. Sich у Dativ — у «Зворотні дієслова з Dativ: Ich wasche mir die Hände»; прийменники після них (sich freuen auf) — у «Дієслова з прийменниками: warten auf, denken an».",
+      "batch": 6
+    },
+    {
+      "slug": "schon-noch",
+      "title": "Schon, noch, noch nicht, nicht mehr",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Schon чи noch", "Noch nicht чи nicht mehr"],
+      "tags": ["schon", "noch", "noch nicht", "nicht mehr", "noch ein", "kein mehr", "вже", "ще", "ще не", "вже не", "більше не"],
+      "scope": "Чотири точки: schon «вже», noch «ще (досі)», noch nicht / noch kein «ще не», nicht mehr / kein … mehr «вже не»; відповіді на Bist du schon fertig? і Wohnst du noch hier?, noch ein Kaffee «ще один». Головна пастка — «вже не» це nicht mehr, а не schon nicht. Erst «лише, щойно» — у «Erst чи nur: лише»; schon mal / noch nie — лише в прикладах.",
+      "batch": 6
+    },
+    {
+      "slug": "wenn-clauses",
+      "title": "Wenn: якщо і коли, підрядне на початку",
+      "category": "Складні речення",
+      "levels": ["A2"],
+      "aliases": ["Wenn", "Умовне речення", "Підрядне речення на початку"],
+      "tags": ["wenn", "dann", "Bedingung", "Nebensatz am Anfang", "якщо", "коли", "щоразу", "умова", "порядок слів"],
+      "scope": "Wenn як реальна умова («якщо») і як «коли» про теперішнє, майбутнє й повторюване (Wenn ich Zeit habe, lese ich). Базова стаття про підрядне на початку: воно займає перше місце, тому далі одразу дієслово головного речення, dann необов'язкове; те саме з weil і dass. Порядок усередині підрядного — у «Weil: чому? і дієслово в кінці»; wenn чи als у минулому та wann — у «Als, wenn чи wann»; falls і нереальна умова (wenn ich Zeit hätte) — ні.",
+      "batch": 7
+    },
+    {
+      "slug": "adjective-endings-indefinite",
+      "title": "Закінчення прикметників після ein, kein, mein: ein neuer Tisch",
+      "category": "Прикметники та прислівники",
+      "levels": ["A2"],
+      "aliases": ["Прикметник після неозначеного артикля", "Мішана відміна прикметників"],
+      "tags": ["ein neuer", "ein neues", "eine neue", "einen neuen", "einem neuen", "keine neuen", "Adjektivdeklination", "прикметник", "закінчення", "неозначений артикль"],
+      "scope": "Продовження «Закінчення прикметників після der, die, das: der neue Tisch»: рід видно на прикметнику там, де ein його не показує (ein neuer Tisch, ein neues Haus), решта як після означеного артикля (einen neuen, mit einem neuen, einer neuen). Те саме після kein і mein / dein / unser, у множині — -en (keine neuen, meine neuen Schuhe). Множина без артикля (neue Schuhe) — у «Закінчення прикметників без артикля: kalter Kaffee, gute Freunde»; Genitiv — ні.",
+      "batch": 7
+    },
+    {
+      "slug": "dative-accusative-order",
+      "title": "Dativ і Akkusativ разом: Ich gebe dem Kind das Buch",
+      "category": "Порядок слів",
+      "levels": ["A2"],
+      "aliases": ["Порядок додатків", "Два додатки", "Ich gebe es dir"],
+      "tags": ["geben", "schenken", "zeigen", "schicken", "bringen", "erklären", "Dativ", "Akkusativ", "es ihm", "порядок додатків", "кому що"],
+      "scope": "Дієслова з двома додатками (geben, schenken, zeigen, schicken, bringen, kaufen, erklären, empfehlen) і порядок: два іменники — спершу Dativ; займенник перед іменником (Ich gebe es dem Kind, Ich gebe ihm das Buch); два займенники — спершу Akkusativ (Ich gebe es ihm). Dativ із присвійними й множиною (meinem Bruder, meinen Freunden) у цих реченнях. Самі форми — у «Dativ: основи (dem, einem, mit dem Bus)» і «Займенники в Akkusativ і Dativ: mich, mir»; час, місце й спосіб — у «Порядок слів у середині речення: час, причина, спосіб, місце».",
+      "batch": 7
+    },
+    {
+      "slug": "polite-requests",
+      "title": "Könnte, würde, hätte gern: ввічливі прохання",
+      "category": "Модальні дієслова",
+      "levels": ["A2"],
+      "aliases": ["Ввічливі прохання", "Könnten Sie", "Ich hätte gern"],
+      "tags": ["könnte", "könnten Sie", "würde", "würden Sie", "hätte gern", "dürfte ich", "Konjunktiv II", "Höflichkeit", "ввічливість", "прохання", "замовлення"],
+      "scope": "Konjunktiv II як готові ввічливі форми: Könnten Sie / Könntest du…?, Würden Sie … bitte…?, Ich hätte gern…, Dürfte ich…?; форми könnte, würde, hätte за особами, інфінітив у кінці, шкала від наказу до ввічливого прохання. Відрізнити könnte від konnte і hätte від hatte. Наказ — у «Імператив: наказовий спосіб (Komm! Kommen Sie!)»; бажання й поради — у «Ich würde gern, du solltest: бажання й поради»; нереальна умова — ні.",
+      "batch": 7
+    },
+    {
+      "slug": "stellen-stehen",
+      "title": "Stellen чи stehen, legen чи liegen: поставити й стояти",
+      "category": "Прийменники",
+      "levels": ["A2"],
+      "aliases": ["Stellen чи stehen", "Legen чи liegen", "Hängen setzen sitzen"],
+      "tags": ["stellen", "stehen", "legen", "liegen", "setzen", "sitzen", "hängen", "stecken", "wohin", "wo", "поставити", "покласти", "стояти", "лежати"],
+      "scope": "Продовження «Wechselpräpositionen: wo? чи wohin?»: пари дія — стан, stellen / legen / setzen / hängen + wohin? + Akkusativ і stehen / liegen / sitzen / hängen + wo? + Dativ. Правильні й неправильні форми Perfekt (gestellt — gestanden, gelegt — gelegen, gesetzt — gesessen, gehängt — gehangen), що про предмет кажуть stehen, а що liegen (тарілка steht, книжка liegt), stecken коротко. Сам список дев'яти прийменників не повторювати; sich setzen / sich hinlegen — лише приклад.",
+      "batch": 7
+    },
+    {
+      "slug": "deshalb-trotzdem",
+      "title": "Deshalb, trotzdem, dann, sonst: зв'язок двох речень",
+      "category": "Складні речення",
+      "levels": ["A2"],
+      "aliases": ["Deshalb", "Trotzdem", "Сполучні прислівники"],
+      "tags": ["deshalb", "darum", "deswegen", "trotzdem", "dann", "danach", "sonst", "Konjunktionaladverb", "тому", "проте", "інакше", "потім"],
+      "scope": "Прислівники, що займають перше місце, тож дієслово йде одразу після них (Ich bin müde, deshalb gehe ich…) або стоять після дієслова (Ich gehe deshalb…). Значення: deshalb / darum / deswegen (наслідок), trotzdem (всупереч), dann / danach (послідовність), sonst (інакше). Три типи поруч: denn, weil, deshalb — причина чи наслідок і місце дієслова; aber чи trotzdem. Obwohl — лише згадка, це B1.",
+      "batch": 7
+    },
+    {
+      "slug": "verbs-with-prepositions",
+      "title": "Дієслова з прийменниками: warten auf, denken an",
+      "category": "Дієслова",
+      "levels": ["A2"],
+      "aliases": ["Дієслова з прийменниками", "Verben mit Präpositionen", "Warten auf"],
+      "tags": ["warten auf", "denken an", "sich freuen auf", "sich freuen über", "sprechen über", "sich interessieren für", "träumen von", "Angst haben vor", "керування дієслів", "прийменники"],
+      "scope": "Близько 15 дієслів A2 з прийменником і відмінком: auf / an / über / für / um + Akkusativ (warten auf, denken an, sich freuen auf / über, sich interessieren für, sich kümmern um), mit / von / nach + Dativ (sprechen mit, träumen von, fragen nach), Angst haben vor. Прийменник не збігається з українським, вивчаємо дієслово разом із ним; питання про людину (Auf wen wartest du?). Worauf / darauf — у «Worauf? Darauf: питання й відповідь про річ»; teilnehmen an і рідші сполуки — ні.",
+      "batch": 7
+    },
+    {
+      "slug": "erst-nur",
+      "title": "Erst чи nur: лише",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Nur чи erst"],
+      "tags": ["erst", "nur", "erst um acht", "erst zehn", "schon", "лише", "тільки", "щойно", "аж"],
+      "scope": "Nur обмежує кількість чи вибір (nur zehn Euro, nur Anna), erst — «лише зараз / аж о…», ще мало або пізніше, ніж чекали (erst zehn Jahre alt, Er kommt erst um acht); пара nur zwei Stunden (і більше не буде) / erst zwei Stunden (і ще триває), erst — протилежність schon. Zuerst «спочатку» і der erste — одним рядком. Schon і noch самі по собі — у «Schon, noch, noch nicht, nicht mehr».",
+      "batch": 7
+    },
+    {
+      "slug": "praeteritum-common-verbs",
+      "title": "Präteritum частих дієслів: ging, kam, sagte",
+      "category": "Минулий час",
+      "levels": ["A2"],
+      "aliases": ["Präteritum чи Perfekt", "Präteritum правильних дієслів"],
+      "tags": ["ging", "kam", "sagte", "machte", "gab", "fand", "wusste", "dachte", "sah", "blieb", "Präteritum", "розповідь", "минулий час"],
+      "scope": "Правильні на -te (machte, arbeitete, sagte), часті неправильні (ging, kam, gab, sah, fand, blieb, fuhr, stand, sprach, schrieb) без закінчення в ich / er, змішані (dachte, brachte, wusste, kannte); префікс у кінці (Er stand auf). Де його вживають: письмова розповідь, казка, новини, тоді як у розмові — Perfekt; для читання досить упізнавати форму й знаходити інфінітив. War / hatte — у «Präteritum: war і hatte», модальні — у «Präteritum модальних дієслів: konnte, musste, wollte»; рідкісні форми й Plusquamperfekt — ні.",
+      "batch": 8
+    },
+    {
+      "slug": "als-wenn-wann",
+      "title": "Als, wenn чи wann",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Als чи wenn", "Коли німецькою"],
+      "tags": ["als", "wenn", "wann", "als ich Kind war", "jedes Mal", "коли", "одного разу", "щоразу"],
+      "scope": "Три німецькі «коли»: als — один раз або один період у минулому (Als ich Kind war…), wenn — теперішнє, майбутнє й повторюване в минулому (Immer wenn…), wann — питання про час, пряме й непряме (Ich weiß nicht, wann er kommt). Дієслово в кінці й підрядне на початку — у «Wenn: якщо і коли, підрядне на початку»; als у порівнянні (größer als) — лише згадка.",
+      "batch": 8
+    },
+    {
+      "slug": "indirect-questions",
+      "title": "Непрямі питання: ob, wo, wann",
+      "category": "Складні речення",
+      "levels": ["A2"],
+      "aliases": ["Непрямі питання", "Indirekte Fragen", "Ob", "Ob чи dass"],
+      "tags": ["ob", "wo", "wann", "warum", "wissen Sie", "können Sie mir sagen", "indirekte Frage", "чи", "непряме питання"],
+      "scope": "Питання всередині речення: W-слово лишається, дієслово йде в кінець (Ich weiß nicht, wo er wohnt), загальне питання отримує ob (Weißt du, ob sie kommt?); ввічливі початки Können Sie mir sagen, … / Wissen Sie, …; крапка чи знак питання за головним реченням. Ob чи dass (невідомо чи факт), ob чи wenn (обидва інколи «якщо / чи»). Прямі питання — у «W-питання: wer, was, wo, wann, wie, woher»; непряма мова й ob … oder nicht докладно — ні.",
+      "batch": 8
+    },
+    {
+      "slug": "reflexive-dative",
+      "title": "Зворотні дієслова з Dativ: Ich wasche mir die Hände",
+      "category": "Дієслова",
+      "levels": ["A2"],
+      "aliases": ["Sich у Dativ", "Mir чи mich зворотне"],
+      "tags": ["mir", "dir", "sich", "sich die Hände waschen", "sich die Zähne putzen", "sich etwas kaufen", "sich vorstellen", "Dativ", "частини тіла", "зворотні дієслова"],
+      "scope": "Продовження «Зворотні дієслова: sich freuen, sich treffen»: якщо в реченні є ще прямий додаток, займенник стоїть у Dativ (Ich wasche mich — Ich wasche mir die Hände), відмінність видно лише в ich / du. Частини тіла з артиклем, а не з mein (sich die Zähne putzen, sich die Haare kämmen), sich etwas kaufen / ansehen / wünschen / merken, sich vorstellen «уявити» (Dativ) і «представитися» (Akkusativ). Mir tut der Kopf weh — лише приклад для порівняння.",
+      "batch": 8
+    },
+    {
+      "slug": "da-wo-compounds",
+      "title": "Worauf? Darauf: питання й відповідь про річ",
+      "category": "Прийменники",
+      "levels": ["A2"],
+      "aliases": ["Worauf", "Darauf", "Präpositionaladverbien", "Займенникові прислівники"],
+      "tags": ["worauf", "wofür", "womit", "woran", "darauf", "dafür", "damit", "daran", "darüber", "da(r)-", "wo(r)-", "на що", "на це"],
+      "scope": "Wo(r)- + прийменник для питання про річ, da(r)- + прийменник замість «на це, з цим»; -r- перед голосною (worauf, darüber). Про людину — прийменник + wen / wem / займенник (Auf wen? — Auf ihn), про річ — Worauf? — Darauf; розмовне Auf was? — згадка. Самі дієслова й відмінки — у «Дієслова з прийменниками: warten auf, denken an»; darauf, dass… і damit як сполучник «щоб» — лише згадка, це B1.",
+      "batch": 8
+    },
+    {
+      "slug": "adjective-endings-no-article",
+      "title": "Закінчення прикметників без артикля: kalter Kaffee, gute Freunde",
+      "category": "Прикметники та прислівники",
+      "levels": ["A2"],
+      "aliases": ["Прикметник без артикля", "Сильна відміна прикметників"],
+      "tags": ["kalter Kaffee", "kaltes Wasser", "frische Milch", "gute Freunde", "viele neue", "zwei kleine", "mit kaltem Wasser", "прикметник", "закінчення", "без артикля"],
+      "scope": "Без артикля прикметник бере закінчення означеного артикля: kalter Kaffee, kaltes Wasser, frische Milch, mit frischem Brot, mit guten Freunden; найчастіше це множина (gute Freunde, після чисел: zwei kleine Kinder) і речовини. Після viele, einige, wenige, andere — як без артикля (viele neue Bücher), після alle — як після die (alle neuen Bücher). Наприкінці зведена таблиця трьох типів із посиланням на «Закінчення прикметників після der, die, das: der neue Tisch» і «Закінчення прикметників після ein, kein, mein: ein neuer Tisch»; Genitiv — ні.",
+      "batch": 8
+    },
+    {
+      "slug": "dieser-jeder-welcher",
+      "title": "Dieser, jeder, welcher і was für ein",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A2"],
+      "aliases": ["Dieser", "Jeder", "Welcher чи was für ein", "Вказівні слова"],
+      "tags": ["dieser", "diese", "dieses", "jeder", "jede", "alle", "welcher", "was für ein", "цей", "кожен", "який", "вказівні займенники"],
+      "scope": "Слова із закінченнями означеного артикля: dieser, jeder (лише однина, множина — alle), welcher у Nominativ, Akkusativ і Dativ (diesen Mann, in dieser Stadt, jeden Tag). Welcher? (вибір із відомих → der rote) чи Was für ein? (який за властивістю → ein roter), was für + множина й речовина. Прикметник після dieser / jeder / welcher має закінчення, як після der. Самостійні einer / meiner — у «Самостійні займенники: meiner, einer, keiner»; jener, mancher, derselbe — ні.",
+      "batch": 8
+    },
+    {
+      "slug": "zu-infinitive",
+      "title": "Zu + інфінітив: Ich habe vor zu kommen",
+      "category": "Конструкції",
+      "levels": ["A2"],
+      "aliases": ["Infinitiv mit zu", "Інфінітив із zu"],
+      "tags": ["zu", "Infinitiv mit zu", "versuchen", "vergessen", "anfangen", "Lust haben", "es ist schön", "aufzustehen", "інфінітив"],
+      "scope": "Zu + інфінітив у кінці після versuchen, vergessen, anfangen, aufhören, hoffen, vorhaben, Lust / Zeit haben, Es ist schön / schwer…; zu всередині відокремлюваних (aufzustehen, einzukaufen), кома. Без zu — після модальних, möchten, gehen, sehen, hören, lassen, bleiben. Zu + інфінітив чи dass (той самий чи інший підмет). Мета — у «Um … zu і zum: навіщо?»; brauchen nicht zu, haben / sein + zu — ні.",
+      "batch": 8
+    },
+    {
+      "slug": "relative-clauses",
+      "title": "Підрядні означальні: der Mann, der dort steht",
+      "category": "Складні речення",
+      "levels": ["A2"],
+      "aliases": ["Relativsätze", "Relativsatz", "Означальне підрядне речення"],
+      "tags": ["Relativsatz", "Relativpronomen", "der", "die", "das", "den", "який", "що", "відносний займенник", "означальне речення"],
+      "scope": "Відносний займенник der / die / das / die у Nominativ і den / die / das / die в Akkusativ: рід і число від іменника, відмінок від ролі в підрядному (der Mann, der … / der Mann, den ich kenne). Дієслово в кінці, коми з обох боків, підрядне одразу після іменника, в тому числі всередині речення; українське «який» і «що» — не welcher і не was. Dativ, з прийменником (mit dem), was і wo як відносні — лише згадка, це B1.",
+      "batch": 9
+    },
+    {
+      "slug": "um-zu",
+      "title": "Um … zu і zum: навіщо?",
+      "category": "Складні речення",
+      "levels": ["A2"],
+      "aliases": ["Um zu", "Речення мети", "Zum + інфінітив"],
+      "tags": ["um zu", "zum", "wozu", "damit", "Finalsatz", "Ziel", "щоб", "навіщо", "мета"],
+      "scope": "Um … zu + інфінітив для мети, коли підмет той самий (Ich lerne Deutsch, um in Berlin zu arbeiten), кома, zu всередині відокремлюваних (um einzukaufen), модальні лише за потреби (um … zu können). Zum + іменникований інфінітив (zum Lesen, zum Kochen), питання Wozu?; «щоб» не завжди um … zu: після möchten — dass. Damit для різних підметів — один приклад, докладно на B1. Zu без um — у «Zu + інфінітив: Ich habe vor zu kommen»; ohne … zu, statt … zu — ні.",
+      "batch": 9
+    },
+    {
+      "slug": "genitive",
+      "title": "Genitiv і von: das Auto meines Bruders",
+      "category": "Відмінки",
+      "levels": ["A2"],
+      "aliases": ["Genitiv", "Родовий відмінок", "Von замість Genitiv"],
+      "tags": ["Genitiv", "des", "der", "eines", "meines", "-s", "-es", "wessen", "von", "Annas Auto", "родовий відмінок", "чий", "належність"],
+      "scope": "Імена з -s без апострофа (Annas Auto), Genitiv артиклів і присвійних: des / eines / meines + -(e)s у чоловічому й середньому, der / einer / meiner у жіночому й множині; на другому місці після іменника (die Tür des Hauses). У розмові von + Dativ (das Auto von meinem Bruder), wessen? — упізнавати. Прикметник у Genitiv (des neuen Autos) — лише приклад; während — у «Vor, seit, in, bis, während: відлік і тривалість», wegen — згадка; trotz і дієслова з Genitiv — ні.",
+      "batch": 9
+    },
+    {
+      "slug": "word-order-middle",
+      "title": "Порядок слів у середині речення: час, причина, спосіб, місце",
+      "category": "Порядок слів",
+      "levels": ["A2"],
+      "aliases": ["TeKaMoLo", "Середина речення", "Місце nicht у реченні"],
+      "tags": ["tekamolo", "Mittelfeld", "temporal", "kausal", "modal", "lokal", "nicht", "Wortstellung", "порядок слів", "час перед місцем"],
+      "scope": "TeKaMoLo: час → причина → спосіб → місце (Ich fahre morgen wegen der Arbeit mit dem Zug nach Köln); це звичний порядок, а не залізне правило; загальніший час перед точнішим (morgen um acht), одна з частин може стояти на початку. Займенники одразу після дієслова, відомий додаток перед часом. Місце nicht у довгому реченні: після часу й відомого додатка, перед способом і місцем, перед словом, яке заперечуємо. Вибір nicht чи kein — у «Заперечення: nicht і kein»; два додатки — у «Dativ і Akkusativ разом: Ich gebe dem Kind das Buch».",
+      "batch": 9
+    },
+    {
+      "slug": "wishes-advice",
+      "title": "Ich würde gern, du solltest: бажання й поради",
+      "category": "Модальні дієслова",
+      "levels": ["A2"],
+      "aliases": ["Бажання й поради", "Du solltest", "Ich wäre gern"],
+      "tags": ["würde gern", "wäre gern", "hätte gern", "solltest", "könntest", "an deiner Stelle", "Konjunktiv II", "порада", "бажання", "пропозиція"],
+      "scope": "Бажання: ich würde gern + інфінітив, ich wäre gern, ich hätte gern (мрія, а не замовлення), lieber; поради й пропозиції: du solltest, du könntest, an deiner Stelle würde ich…, Wir könnten…; форми wäre і sollte за особами. Sollst (хтось велить) чи solltest (раджу). Прохання й замовлення — у «Könnte, würde, hätte gern: ввічливі прохання»; wenn ich … hätte, würde ich… — лише один приклад, умовні речення й минулий Konjunktiv II — B1.",
+      "batch": 9
+    },
+    {
+      "slug": "werden-future",
+      "title": "Werden і Futur I: Es wird kalt, ich werde anrufen",
+      "category": "Дієслова",
+      "levels": ["A2"],
+      "aliases": ["Werden", "Futur I", "Майбутній час"],
+      "tags": ["werden", "wird", "wirst", "Futur I", "geworden", "morgen", "ставати", "майбутній час", "прогноз", "обіцянка"],
+      "scope": "Werden як «ставати»: форми (du wirst, er wird), + прикметник, професія, вік (Er wird Arzt, Sie wird 30), Perfekt ist geworden. Futur I = werden + інфінітив у кінці для прогнозу, обіцянки й наміру; для планів із часовим словом звичайний Präsens (Morgen fahre ich…), werden чи wollen. Не плутати з würde; припущення (Er wird wohl zu Hause sein) — згадка. Третя роль werden — у «Passiv Präsens: Hier wird Deutsch gesprochen».",
+      "batch": 9
+    },
+    {
+      "slug": "indefinite-pronouns",
+      "title": "Jemand, niemand, etwas, nichts, alle, alles",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A2"],
+      "aliases": ["Неозначені займенники", "Indefinitpronomen", "Alle чи alles"],
+      "tags": ["jemand", "niemand", "etwas", "nichts", "alle", "alles", "einige", "irgendwo", "хтось", "ніхто", "щось", "нічого", "усі", "усе"],
+      "scope": "Jemand / niemand (люди; jemanden / jemandem, у розмові й без закінчення), etwas / nichts (речі), alle (усі) чи alles (усе) з узгодженням дієслова (Alle sind da. Alles ist gut.), einige / ein paar. Одне заперечення в реченні: Niemand kommt, а не Niemand kommt nicht. Etwas Neues, nichts Besonderes — як готові фрази; irgend- — кілька прикладів. Man — у «Man: безособові речення (man sagt, man kann)»; einer / keiner — у «Самостійні займенники: meiner, einer, keiner».",
+      "batch": 9
+    },
+    {
+      "slug": "places-an-auf-in",
+      "title": "Am Meer, in den Bergen, auf der Insel: де і куди",
+      "category": "Прийменники",
+      "levels": ["A2"],
+      "aliases": ["An auf in з місцями", "Am Meer чи ans Meer", "Auf dem Land"],
+      "tags": ["am Meer", "ans Meer", "an den See", "in die Berge", "auf die Insel", "auf dem Land", "am Strand", "im Wald", "де", "куди", "відпустка", "природа"],
+      "scope": "Який прийменник потрібен місцю: an — вода й край (am Meer / ans Meer, am See, am Strand, an der Grenze), in — простір (in den Bergen / in die Berge, im Wald, im Süden), auf — поверхня, острів, село, подія (auf der Insel, auf dem Land, auf der Party, auf dem Markt); пара wo? / wohin? для кожного. Вибір nach / in / zu для міст, країн і установ — у «Nach, in чи zu: куди?»; саме правило відмінка — у «Wechselpräpositionen: wo? чи wohin?»; шлях містом — у «Дорога містом: gegenüber, entlang, an … vorbei».",
+      "batch": 9
+    },
+    {
+      "slug": "comparison-before-noun",
+      "title": "Ступені порівняння перед іменником: ein größeres Haus, der größte",
+      "category": "Прикметники та прислівники",
+      "levels": ["A2"],
+      "aliases": ["Найвищий ступінь", "Superlativ", "Komparativ перед іменником"],
+      "tags": ["größeres", "der größte", "am größten", "der beste", "höher", "näher", "teurer", "immer besser", "viel größer", "Superlativ", "Komparativ", "найвищий ступінь"],
+      "scope": "Продовження «Порівняння: größer als, so groß wie, lieber»: ступінь + звичайне закінчення прикметника (ein größeres Haus, der größere Tisch), der / die / das …-ste перед іменником чи am …-sten після дієслова, -este після t / d / s / z (die älteste, але die größte), неправильні hoch — höher — am höchsten, nah — näher — am nächsten, gut, viel, teuer — teurer. Mehr і weniger без закінчення, viel / etwas größer, immer besser, einer der größten — лише приклад. Самі закінчення — у трьох статтях про прикметник; je … desto — ні.",
+      "batch": 10
+    },
+    {
+      "slug": "passive-present",
+      "title": "Passiv Präsens: Hier wird Deutsch gesprochen",
+      "category": "Дієслова",
+      "levels": ["A2"],
+      "aliases": ["Passiv", "Пасивний стан", "Vorgangspassiv"],
+      "tags": ["Passiv", "wird gemacht", "werden", "Partizip II", "von", "man", "пасив", "пасивний стан", "робиться", "виконавець"],
+      "scope": "Werden у Präsens + Partizip II у кінці, коли важлива дія, а не виконавець (Das Haus wird gebaut), Akkusativ активного речення стає підметом, виконавець — von + Dativ. Активне речення, пасив і man як варіанти; українські «-ся» та «-но / -то»; wird gemacht (пасив) чи wird machen (Futur I, див. «Werden і Futur I: Es wird kalt, ich werde anrufen»). Wurde gebaut — лише впізнавати; Passiv із модальними, ist gebaut і Perfekt пасиву — B1.",
+      "batch": 10
+    },
+    {
+      "slug": "lassen",
+      "title": "Lassen: залишити, дозволити, віддати в ремонт",
+      "category": "Дієслова",
+      "levels": ["A2"],
+      "aliases": ["Lassen + інфінітив", "Lass uns"],
+      "tags": ["lassen", "lässt", "lass uns", "reparieren lassen", "sich die Haare schneiden lassen", "gelassen", "залишити", "дозволити", "доручити"],
+      "scope": "Форми (du lässt, er lässt) і чотири вживання: залишити (Ich lasse das Handy zu Hause, Perfekt hat gelassen), дозволити (Lass mich schlafen), доручити комусь (Ich lasse das Auto reparieren, sich die Haare schneiden lassen), запропонувати (Lass uns gehen). Інфінітив без zu в кінці; «я підстригся» в перукаря — з lassen. Verlassen — одним рядком; Perfekt із двома інфінітивами (hat reparieren lassen) і sich lassen як «можна» — ні.",
+      "batch": 10
+    },
+    {
+      "slug": "n-declension",
+      "title": "N-Deklination: den Studenten, dem Kollegen, Herrn Weber",
+      "category": "Відмінки",
+      "levels": ["A2"],
+      "aliases": ["N-Deklination", "Слабкі іменники"],
+      "tags": ["n-Deklination", "Student", "Kollege", "Kunde", "Junge", "Nachbar", "Mensch", "Herr", "Herrn", "-en", "-n", "слабка відміна"],
+      "scope": "Чоловічі іменники, що мають -(e)n усюди, крім Nominativ однини: на -e (der Kollege, Junge, Kunde), на -ent / -ant / -ist (der Student, Tourist, Polizist), а також der Herr (Herrn, множина Herren), Nachbar, Mensch. Як упізнати групу й не сплутати -n із множиною; звертання й адреса (Herrn Weber). Der Name (den Namen, des Namens) — одним рядком; der Deutsche, der Bekannte (іменники з прикметників) — лише згадка; Genitiv цієї групи — приклад.",
+      "batch": 10
+    },
+    {
+      "slug": "prepositions-time-more",
+      "title": "Vor, seit, in, bis, während: відлік і тривалість",
+      "category": "Прийменники",
+      "levels": ["A2"],
+      "aliases": ["Vor чи seit", "Bis чи ab", "Während"],
+      "tags": ["vor", "seit", "in", "ab", "bis", "während", "nach", "zwischen", "vor zwei Jahren", "in einer Woche", "тому", "через", "протягом"],
+      "scope": "Продовження «Прийменники часу: um, am, im»: проміжки й відлік. Vor zwei Jahren («тому», минулий час) чи seit zwei Jahren («уже», Präsens), in einer Woche («через») чи nach einer Woche, ab чи seit, bis (bis Freitag, bis zum Abend), zwischen + Dativ, während + Genitiv як готові фрази (während des Essens), тривалість в Akkusativ (den ganzen Tag, zwei Stunden lang). Значення місця (vor dem Haus) — ні; bevor, nachdem, während як сполучники — B1.",
+      "batch": 10
+    },
+    {
+      "slug": "directions",
+      "title": "Дорога містом: gegenüber, entlang, an … vorbei",
+      "category": "Прийменники",
+      "levels": ["A2"],
+      "aliases": ["Опис дороги", "Wegbeschreibung", "Gegenüber"],
+      "tags": ["gegenüber", "entlang", "vorbei", "bis zu", "über", "durch", "um", "geradeaus", "links", "rechts", "Weg", "дорога", "напрямок"],
+      "scope": "Описати шлях: gegenüber + Dativ (gegenüber dem Bahnhof / dem Bahnhof gegenüber), die Straße entlang (Akkusativ перед entlang), an + Dativ … vorbei, bis zu + Dativ, durch / um / über + Akkusativ, zuerst links, dann geradeaus; питання Wie komme ich zum…? і відповідь наказом. Самі durch, um — у «Прийменники з Akkusativ: für, ohne, durch, gegen, um»; nach / in / zu — у «Nach, in чи zu: куди?». Hin- / her- (hinein, heraus) — лише згадка.",
+      "batch": 10
+    },
+    {
+      "slug": "standalone-pronouns",
+      "title": "Самостійні займенники: meiner, einer, keiner",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["A2"],
+      "aliases": ["Meiner", "Einer чи ein", "Keiner", "Займенники без іменника"],
+      "tags": ["meiner", "meins", "deiner", "einer", "eins", "keiner", "keins", "welche", "без іменника", "мій", "один", "жоден"],
+      "scope": "Займенник замість іменника отримує закінчення артикля: Das ist meiner / meine / meins, einer / eine / eins, keiner / keine / keins; найпомітніша різниця — mein Tisch, але meiner, ein Buch, але eins. Akkusativ (Ich nehme einen. Ich habe keinen.), множина й речовина без кількості — welche / welchen (Brauchst du Eier? — Ich habe welche.), Dativ (mit meinem) — приклади. З іменником — у «Присвійні слова: mein, dein, sein, ihr, unser»; der meinige, einer von… докладно — ні.",
+      "batch": 10
+    },
+    {
+      "slug": "sagen-sprechen-reden",
+      "title": "Sagen, sprechen, reden чи erzählen",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Sagen чи sprechen", "Говорити німецькою"],
+      "tags": ["sagen", "sprechen", "reden", "erzählen", "sich unterhalten", "сказати", "говорити", "розмовляти", "розповідати"],
+      "scope": "Sagen + що саме (Er sagt, dass… / Sag mir…), sprechen — мова й розмова (Deutsch sprechen, mit Anna sprechen über), reden — балакати, близьке до sprechen, але не про володіння мовою, erzählen — розповісти історію (Dativ + Akkusativ або von). Сталі сполуки: Guten Tag sagen, die Wahrheit sagen, am Telefon sprechen. Прийменники й відмінки — у «Дієслова з прийменниками: warten auf, denken an»; sich unterhalten — лише згадка.",
+      "batch": 10
     }
   ]
 }

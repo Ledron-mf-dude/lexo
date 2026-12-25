@@ -1,7 +1,7 @@
-# Spanish A1 grammar: guide for writers
+# Spanish A1–A2 grammar: guide for writers
 
 You write the article and the exercise bank of the topics of **one batch** of
-[src/content/es/syllabus.json](../src/content/es/syllabus.json). Read this file, then the «Grammar content»,
+[src/content/es/syllabus.json](../src/content/es/syllabus.json) (A1: batches 0–5, A2: batches 6–10). Read this file, then the «Grammar content»,
 «Exercises» and «Conventions» sections of [CLAUDE.md](../CLAUDE.md), then the four finished exemplars:
 
 | Kind | Article | Bank |
@@ -19,7 +19,9 @@ Match their depth, tone and layout. UI and explanations are Ukrainian; every exa
 - For each slug of your batch: `src/content/es/grammar/<slug>.md` and `src/content/es/exercises/<slug>.json`.
   Nothing else. Do not edit the syllabus, `route.json`, other batches, the exemplars or code. If the plan of a
   topic looks wrong (scope, title), keep to it and say so in your report.
-- The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to A2.
+- The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to a
+  later level (A2 for an A1 topic, B1 for an A2 one). An A2 topic that continues an A1 one says what is new: read the
+  A1 article first and do not teach it again.
   Stay inside it; mention a neighbouring topic in one line with a cross-reference instead of teaching it.
 - Line endings CRLF (the repo uses them for content). Banks: 2-space JSON, as in the exemplars.
 
@@ -31,7 +33,7 @@ Front matter, one `key: value` per line; list values are split on commas:
 ---
 title: <exactly the syllabus title>
 category: <exactly the syllabus category>
-levels: [A1]            ← short «X чи Y» topics: levels: []
+levels: [A1]            ← A2 topics: levels: [A2]; short «X чи Y» topics: levels: []
 aliases: [<every syllabus alias>, <more if useful, no commas inside one alias>]
 tags: [<Spanish forms and Ukrainian search words; start from the syllabus tags>]
 ---
@@ -49,7 +51,7 @@ Body, in this order:
 5. `## Типові помилки` — last section, 7–12 lines (short topics 4–7):
    `- ✗ *wrong sentence* → ✓ *right sentence*`, optionally `/ *another right sentence*` and a short note in brackets.
 
-Length: 650–1400 words for an A1 topic (exemplars 865–980), 300–700 for a short one (ser-estar: 490). Only `##`
+Length: 650–1400 words for an A1 topic (exemplars 865–980), 700–1500 for an A2 topic, 300–700 for a short one (ser-estar: 490). Only `##`
 headings.
 
 Formatting:
@@ -158,9 +160,10 @@ and the thing that is liked may move to the front. So:
 
 - **Spain Spanish (castellano peninsular), RAE spelling** (*solo* without an accent, *este / ese* without accents).
   *vosotros* forms are taught and used; *ustedes* is the polite plural and the Latin American «ви».
-- **A1 vocabulary only**: family, food, home, city, transport, work, school, weather, time, hobbies, shopping.
-  A word beyond A1 gets a translation in brackets the first time: *el ayuntamiento (мерія)*.
-- Sentences short and natural, the kind an A1 learner hears in Spain. Names: Ana, Pablo, Marta, Juan, Lucía, Carlos,
+- **Vocabulary of the level only**: A1 topics use A1 words (family, food, home, city, transport, work, school, weather,
+  time, hobbies, shopping), A2 topics A1–A2 words (also travel, health, clothes, services, plans, past events).
+  A word beyond the level gets a translation in brackets the first time: *el ayuntamiento (мерія)*.
+- Sentences short and natural, the kind an A1–A2 learner hears in Spain. Names: Ana, Pablo, Marta, Juan, Lucía, Carlos,
   Olena, Oleh, el señor López, la señora García. Places: Madrid, Barcelona, Sevilla, Valencia, Málaga, Bilbao, México,
   Argentina, Ucrania. Ukrainian cities have two Spanish spellings in use (*Kiev / Kyiv*, *Leópolis / Lviv*): prefer
   *Ucrania* or a Spanish city in sentences.
@@ -168,7 +171,7 @@ and the thing that is liked may move to the front. So:
   *coger* (брати; in Latin America vulgar — avoid it), *el móvil*, *el ordenador*, *zumo*, *conducir*.
 - **When you are not sure a form is correct, choose another example.** Do not guess gender (*el mapa, la mano*),
   a stem change, an irregular participle or a preposition.
-- **Original content only.** Instituto Cervantes (Plan curricular) and DELE A1 lists may tell you what A1 covers; never
+- **Original content only.** Instituto Cervantes (Plan curricular) and DELE A1 / A2 lists may tell you what a level covers; never
   copy their wording, tables or examples, or those of textbooks.
 - Ukrainian: plain, second person plural («оберіть», «зверніть увагу»), terms as in the exemplars (presente, gerundio,
   participio, pretérito perfecto stay Spanish; «підмет», «додаток», «рід», «число», «знак наголосу», «інфінітив»).
@@ -199,7 +202,7 @@ and the thing that is liked may move to the front. So:
 - [ ] Every `why` explains this sentence and the tempting wrong option; English nowhere.
 - [ ] Spanish re-read once only for correctness: gender and agreement, verb ending and stem change, accent marks,
       `¿ ¡`, articles, *ser / estar*, prepositions (*a, de, en*), *al / del*.
-- [ ] Topic stays inside its `scope`; A2 material only mentioned.
+- [ ] Topic stays inside its `scope`; material of a later level only mentioned (A1 topic: A2 material; A2 topic: B1 material).
 
 ## 7. Validate
 
@@ -221,11 +224,11 @@ If you open the app to look at your topic, use `npx vite --port 5180` (5173 and 
 stop the server when done. The Spanish Grammar page lists only the written topics; pages have the language in the
 address (`#/es/grammar`, `#/es/grammar/<slug>`).
 
-## 8. After the 44 topics
+## 8. After the topics of a level
 
-As for German (stage 6 finish, [docs/CONTENT-de.md](CONTENT-de.md) §8): `placement.json` (A1 question ids from 15–20
-core topics, gap questions with one right answer, never `strict`), `pairs.json` (topics Ukrainian speakers confuse:
+As for German (stage 6 finish, [docs/CONTENT-de.md](CONTENT-de.md) §8): `placement.json` (a list per level, `"A1"` and
+`"A2"`: question ids from 15–20 core topics of that level, gap questions with one right answer, never `strict`), `pairs.json` (topics Ukrainian speakers confuse:
 *ser* + *estar*, *estar* + *hay*, *tener-que* + *poder-querer*, *a-de* + *prepositions-place*…; both need a bank) and
-A1 reading texts in `src/content/es/reading/` (90–160 words, glossary nouns with their article: `- el billete — квиток`,
+reading texts in `src/content/es/reading/` (A1: 90–160 words, A2: 140–230 words; glossary nouns with their article: `- el billete — квиток`,
 a verb or a form not in the dictionary form in brackets: `- vivir [vive]`, questions in Spanish). They are checked by
 `node scripts/check-content.ts es` for the whole language.

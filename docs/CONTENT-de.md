@@ -1,8 +1,9 @@
-# German A1 grammar: guide for writers
+# German A1–A2 grammar: guide for writers
 
 You write the article and the exercise bank of the topics of **one batch** of
-[src/content/de/syllabus.json](../src/content/de/syllabus.json). Read this file, then the «Grammar content»,
-«Exercises» and «Conventions» sections of [CLAUDE.md](../CLAUDE.md), then the four finished exemplars:
+[src/content/de/syllabus.json](../src/content/de/syllabus.json) (batches 0–5 are A1, 6–10 are A2). Read this file, then the «Grammar content»,
+«Exercises» and «Conventions» sections of [CLAUDE.md](../CLAUDE.md), then the four finished exemplars
+(A1; an A2 topic has the same layout). For an A2 topic also read the A1 articles its `scope` names:
 
 | Kind | Article | Bank |
 | --- | --- | --- |
@@ -18,7 +19,9 @@ Match their depth, tone and layout. UI and explanations are Ukrainian; every exa
 - For each slug of your batch: `src/content/de/grammar/<slug>.md` and `src/content/de/exercises/<slug>.json`.
   Nothing else. Do not edit the syllabus, `route.json`, other batches, the exemplars or code. If the plan of a
   topic looks wrong (scope, title), keep to it and say so in your report.
-- The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to A2.
+- The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to a
+  later level (A1 topics: to A2; A2 topics: to B1). An A2 topic that continues an A1 one recalls it in a line or two with
+  a cross-reference and teaches what is new.
   Stay inside it; mention a neighbouring topic in one line with a cross-reference instead of teaching it.
 - Line endings CRLF (the repo uses them for content). Banks: 2-space JSON, as in the exemplars.
 
@@ -30,7 +33,7 @@ Front matter, one `key: value` per line; list values are split on commas:
 ---
 title: <exactly the syllabus title>
 category: <exactly the syllabus category>
-levels: [A1]            ← short «X чи Y» topics: levels: []
+levels: [A1]            ← A2 topics: levels: [A2]; short «X чи Y» topics: levels: []
 aliases: [<every syllabus alias>, <more if useful, no commas inside one alias>]
 tags: [<German forms and Ukrainian search words; start from the syllabus tags>]
 ---
@@ -47,7 +50,7 @@ Body, in this order:
 5. `## Типові помилки` — last section, 7–12 lines (short topics 4–7):
    `- ✗ *wrong sentence* → ✓ *right sentence*`, optionally `/ *another right sentence*` and a short note in brackets.
 
-Length: 650–1400 words for an A1 topic (exemplars 775–870), 300–700 for a short one. Only `##` headings.
+Length: 650–1400 words for an A1 topic (exemplars 775–870), 700–1500 for an A2 topic, 300–700 for a short one. Only `##` headings.
 
 Formatting:
 
@@ -144,12 +147,14 @@ German is stricter here than English because word order is free and gender and c
 ## 5. Language
 
 - Standard German of Germany, new orthography (*dass, muss, Fluss, Straße, weiß*). No Austrian or Swiss forms.
-- **A1 vocabulary only**: family, food, home, city, transport, work, school, weather, time, hobbies, shopping.
-  A word beyond A1 gets a translation in brackets the first time: *die Ampel (світлофор)*.
-- Sentences short and natural, the kind an A1 learner hears. Names: Anna, Tom, Lukas, Lea, Max, Olena, Oleh,
+- **Vocabulary of the topic's level only.** A1: family, food, home, city, transport, work, school, weather, time,
+  hobbies, shopping. A2 (A1–A2 words): also health, travel, services, media, feelings, plans, everyday office and
+  neighbours. A word beyond the level gets a translation in brackets the first time: *die Ampel (світлофор)*.
+- Sentences short and natural, the kind a learner of the level hears. An A2 article uses the grammar of A1 and of
+  earlier A2 batches freely; a form of a later batch only where it is unavoidable. Names: Anna, Tom, Lukas, Lea, Max, Olena, Oleh,
   Herr Weber, Frau Klein. Cities: Berlin, München, Hamburg, Köln, Wien, Kyjiw, Lwiw.
 - **When you are not sure a form is correct, choose another example.** Do not guess gender, plural or a Partizip.
-- **Original content only.** Goethe A1 lists and textbooks may tell you what A1 covers; never copy their wording,
+- **Original content only.** Goethe A1 and A2 lists and textbooks may tell you what a level covers; never copy their wording,
   tables or examples.
 - Ukrainian: plain, second person plural («оберіть», «зверніть увагу»), terms as in the exemplars (Nominativ,
   Akkusativ, Dativ, Partizip II, Präsens, Perfekt stay German; «підмет», «додаток», «рід», «відмінок»).
@@ -166,7 +171,7 @@ German is stricter here than English because word order is free and gender and c
 - [ ] Each mistake pair wrong in any context and generated (no «skipped» warning without a reason).
 - [ ] Every `why` explains this sentence and the tempting wrong option; English nowhere.
 - [ ] German re-read once only for correctness: gender, case ending, verb ending, verb position, umlaut, ß/ss.
-- [ ] Topic stays inside its `scope`; A2 material only mentioned.
+- [ ] Topic stays inside its `scope`; material of a later level only mentioned (A1 topics: A2; A2 topics: B1).
 
 ## 7. Validate
 
@@ -189,24 +194,24 @@ the address (`#/de/grammar`, `#/de/reading/<slug>`); an old `#/grammar` address 
 
 ## 8. Placement test, contrast pairs, reading texts
 
-These came after the 44 topics (stage 6 finish) and are checked by `node scripts/check-content.ts de` (whole language
+These come after the topics of a level and are checked by `node scripts/check-content.ts de` (whole language
 only, not with `--batch` / `--only`).
 
-- **`placement.json`** lists question ids per level (`{ "A1": [...] }`). The test asks 6 questions per level, one per
+- **`placement.json`** lists question ids per level (`{ "A1": [...], "A2": [...] }`). The test asks 6 questions per level, one per
   topic, 5 right to pass, and offers no «Мій варіант теж правильний». So a listed question is a `choice` or `fill` with
   a gap, of a topic of that level, **not `strict`**, and has exactly one right answer with no cue needed beyond its own
   `hint`. A level needs ids from at least 6 topics; give 1–2 per topic from 15–20 core topics so blocks vary.
   **Ids are referenced, never renumber them.** If a reviewer changes a listed question so that it no longer fits
-  (several right answers, strict), replace its id here. A1 is the only German level: the test and the Grammar page say
-  that it checks A1 only. When A2 is written, add an `"A2"` list and its topics' levels, and the texts adapt by
-  themselves (`testIsPartial` in lib/learningPath.ts).
+  (several right answers, strict), replace its id here. The `"A2"` list takes ids of A2 topics only (short topics have
+  no level and stay out). The test and the Grammar page say by themselves which levels it checks (`testIsPartial` in
+  lib/learningPath.ts).
 - **`pairs.json`** lists two-topic pairs that Ukrainian speakers confuse (`[["accusative", "dative"], …]`). Both slugs
   need an article and a bank; a confusion inside one topic (nicht / kein) is not a pair. The session alternates the
   two topics with the topic name hidden.
 - **Reading texts** `src/content/de/reading/<slug>.md`, format at the top of `src/lib/content/reading.ts`, like the
   English ones:
-  - A1: 90–160 words; the list sorts a level by length, so a harder text should also be a longer one. Original
-    everyday German, A1 words; a non-A1 word goes into the glossary. Dialogue in „…“ quotes.
+  - A1: 90–160 words, A2: 140–230 words; the list sorts a level by length, so a harder text should also be a longer one. Original
+    everyday German, words of the level (A2: A1–A2 words); a word beyond it goes into the glossary. Dialogue in „…“ quotes.
   - `## Слова`: a noun **with its article** (`- der Bahnhof — вокзал`): the article is kept apart, the noun is found in
     any form of the text (*zum Bahnhof*) and saved to the dictionary with its gender. A plural-only noun is written
     without an article (`- Eltern — батьки (тільки множина)`), or it would be saved as feminine. A verb or a noun whose
@@ -215,6 +220,6 @@ only, not with `--batch` / `--only`).
     part only (`- aufstehen [steht]`), because a phrase is underlined only when its words stand next to each other.
     The checker reports a word that would not be underlined.
   - `## Граматика`: 3–4 lines, `slug — *sentence copied from the text* — пояснення`, the form in *italics*.
-  - `## Запитання`: 4–5 questions **in German** at A1 (the text's own words), options short, exactly one `+`,
+  - `## Запитання`: 4–5 questions **in German** at the text's level (the text's own words), options short, exactly one `+`,
     explanations in Ukrainian quoting the sentence of the text and saying why the tempting option is wrong; never
     «перший варіант», since options are shuffled.
