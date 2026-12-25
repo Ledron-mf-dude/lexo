@@ -119,7 +119,7 @@ Con los adjetivos «extremos», que ya expresan el grado máximo (*essential, ex
 - ✗ *My brother is a very high man.* → ✓ *My brother is a very **tall** man.*
 - ✗ *Please make attention to the instructions.* → ✓ *Please **pay** attention to the instructions.*
 - ✗ *You should always say the truth.* → ✓ *You should always **tell** the truth.*
-- ✗ *I lost the chance to study abroad.* → ✓ *I **missed** the chance to study abroad.*
+- ✗ *We got up late and lost the train.* → ✓ *We got up late and **missed** the train.*
 - ✗ *He wins a lot of money as a lawyer.* → ✓ *He **earns** a lot of money as a lawyer.* / *He makes a lot of money as a lawyer.*
 - ✗ *She always holds her promises.* → ✓ *She always **keeps** her promises.*
 - ✗ *I took two kilos of weight on holiday.* → ✓ *I **put on** two kilos on holiday.* / *I gained two kilos on holiday.*

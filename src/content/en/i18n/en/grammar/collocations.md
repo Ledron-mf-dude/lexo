@@ -22,7 +22,7 @@ A **collocation** is a group of words that usually go together: *heavy rain*, *s
 - ***bad* / *strong* with illness.** A cough, a cold or a headache that is serious is *bad*: *a bad cough, a bad cold*.
 - ***tall* / *high*.** People, buildings and trees are *tall*; mountains, prices and levels are *high*.
 - ***say* / *tell*.** *tell the truth*, *tell a lie*, *tell a joke*; not *say the truth*.
-- ***miss* / *lose*.** A chance you did not use is *missed*: *miss a chance*, not *lose a chance*.
+- ***miss* / *lose*.** A train you were too late for is *missed*: *miss a train*, not *lose a train*. A chance is usually *missed* too; *lose a chance* is less common.
 - ***earn* / *win*.** You *earn* (or *make*) money by working; you *win* money in a game or a competition.
 - ***pass* / *take*.** *take an exam* means sit it; *pass an exam* means succeed in it.
 
@@ -115,7 +115,7 @@ With non-gradable adjectives, which already mean an extreme (*essential, exhaust
 - ✗ *My brother is a very high man.* (people are *tall*) → ✓ *My brother is a very **tall** man.*
 - ✗ *Please make attention to the instructions.* (*pay attention*) → ✓ *Please **pay** attention to the instructions.*
 - ✗ *You should always say the truth.* (*tell the truth*) → ✓ *You should always **tell** the truth.*
-- ✗ *I lost the chance to study abroad.* (*miss a chance*) → ✓ *I **missed** the chance to study abroad.*
+- ✗ *We got up late and lost the train.* (*miss a train*) → ✓ *We got up late and **missed** the train.*
 - ✗ *He wins a lot of money as a lawyer.* (you *win* in a game) → ✓ *He **earns** a lot of money as a lawyer.* / *He makes a lot of money as a lawyer.*
 - ✗ *She always holds her promises.* (*keep a promise*) → ✓ *She always **keeps** her promises.*
 - ✗ *I took two kilos of weight on holiday.* (*put on* or *gain* weight) → ✓ *I **put on** two kilos on holiday.* / *I gained two kilos on holiday.*

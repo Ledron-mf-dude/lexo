@@ -94,7 +94,7 @@ Las variantes formales con inversión (*Should you need…*, *Had I known…*) y
 3. «Siempre que», «con la condición de que» — *as long as* (en la conversación), *provided (that)* (neutro), *on condition that* (formal).
 4. ¿La condición no cambia nada? — *even if*; ¿el resultado es el mismo en los dos casos? — *whether or not*.
 5. ¿La consecuencia de no hacerlo? — *otherwise / or else*, detrás de una oración completa.
-6. Después de todas estas palabras, al hablar del futuro, un tiempo de presente, no *will*.
+6. Después de las palabras de condición (*unless, in case, as long as, provided, even if*…), al hablar del futuro, un tiempo de presente, no *will*. Detrás de *otherwise / or else* va la consecuencia, y ahí *will* es correcto.
 
 ## Trampas de traducción
 

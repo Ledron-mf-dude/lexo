@@ -167,7 +167,7 @@ tags: [word formation, prefixes, suffixes, un-, dis-, im-, in-, ir-, il-, mis-, 
 ## Пастки перекладу
 
 - «Неможливий» — *impossible*, не *unpossible*: перед *p* — *im-*.
-- «Порада» (іменник) — *advice*, «радити» (дієслово) — *advise*.
+- Іменник *advice* — порада, дієслово *advise* — радити.
 - «Роботодавець» — *employer*, «працівник» — *employee*.
 - «Вимова» — *pronunciation*, без *-o-* після *n*, хоча дієслово *pronounce*.
 

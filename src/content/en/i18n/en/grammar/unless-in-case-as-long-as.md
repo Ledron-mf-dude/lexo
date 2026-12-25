@@ -94,7 +94,7 @@ Formal versions with inversion (*Should you need…*, *Had I known…*) and *but
 3. “Only on condition that” — *as long as* (informal), *provided (that)* (neutral), *on condition that* (official).
 4. The condition changes nothing — *even if*; the result is the same either way — *whether or not*.
 5. The result of not doing something — *otherwise / or else* after a complete sentence.
-6. After all these words, about the future — the present, not *will*.
+6. After the condition words (*unless, in case, as long as, provided, even if*…), about the future — the present, not *will*. After *otherwise / or else* comes the result, so *will* is right there.
 
 ## Easily confused
 

@@ -112,7 +112,7 @@ tags: [emphatic do, I do like, she does look, I did tell you, do sit down, own, 
 - ***really*** — найуніверсальніше: *I **really** like it.* / *It's **really** good.* / *I **really do** like it.*
 - ***indeed*** — після *very* + прикметник, книжно: *Thank you **very much indeed**.* / *It was **very** good **indeed**.*
 
-Не *indeed good* на початку без *very*: *indeed* підсилює вже підсилене.
+Не *indeed good* без *very*: *indeed* підсилює вже підсилене.
 
 ## Типові помилки
 

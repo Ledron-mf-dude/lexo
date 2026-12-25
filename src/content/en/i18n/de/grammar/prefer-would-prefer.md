@@ -60,7 +60,7 @@ Nach `would rather` vergleichst du mit **than** (nicht *to*): *I'd rather read *
 - *I'd prefer it **if** you **didn't** smoke.* – eine sanfte Bitte.
 - *I'd prefer **that you stay**.* – eine formelle Variante, häufiger im AmE.
 
-Nach *would prefer it if* und nach *would rather* + Person steht das Past Simple, obwohl es um **Gegenwart oder Zukunft** geht – das ist die „irreale Vergangenheit“ wie nach *wish* (siehe [„Die irreale Vergangenheit: as if, suppose, it's time, I'd rather you“](/grammar/unreal-past); vergleiche auch [„Bedingungssatz Typ 3: die irreale Vergangenheit“](/grammar/third-conditional)).
+Nach *would prefer it if* und nach *would rather* + Person steht das Past Simple, obwohl es um **Gegenwart oder Zukunft** geht – das ist die „irreale Vergangenheit“ wie nach *wish* (siehe [„Die irreale Vergangenheit: as if, suppose, it's time, I'd rather you“](/grammar/unreal-past)).
 
 ## Kurzantworten
 
@@ -97,7 +97,7 @@ Nach *would prefer it if* und nach *would rather* + Person steht das Past Simple
 - ✗ *I'd rather walk to work to take the bus.* (Vergleich mit *than*) → ✓ *I'd rather walk to work **than** take the bus.*
 - ✗ *I'm preferring tea to coffee.* (Zustandsverb) → ✓ *I **prefer** tea to coffee.*
 - ✗ *I'd prefer it if you don't tell anyone about this.* (irreale Vergangenheit) → ✓ *I'd prefer it if you **didn't** tell anyone about this.*
-- ✗ *I had rather stay at home tonight.* (*'d* = *would*) → ✓ *I **would** rather stay at home tonight.* / *I'd rather stay at home tonight.*
+- ✗ *I had rather stay at home tonight.* (*'d* = *would*; *had rather* ist veraltet) → ✓ *I **would** rather stay at home tonight.* / *I'd rather stay at home tonight.*
 - ✗ *I'd prefer not go.* (*to* fehlt) → ✓ *I'd prefer not **to go**.*
 
 Siehe auch [„Would rather (Vorliebe)“](/grammar/would-rather) und [„Wish, if only, it's time (Wünsche und Bedauern)“](/grammar/wish-if-only).
