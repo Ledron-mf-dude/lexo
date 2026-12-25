@@ -34,7 +34,7 @@ tags: [at first, first, firstly, first of all, for the first time, at last, last
 ## For the first time: вперше
 
 - *I saw the sea **for the first time** when I was ten.*
-- *It was **the first time** I had flown.* — після *the first time* без *for* і без *when*.
+- *It was **the first time** I had flown.* — після *it was the first time* речення йде одразу; ні *for* перед *the first time*, ні *when* після нього не потрібні.
 
 ## Кінець: така сама різниця
 

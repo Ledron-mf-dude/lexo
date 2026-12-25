@@ -16,7 +16,7 @@ tags: [almost, most, almost all, most of, almost everyone, nearly, майже, �
 
 ## Almost: майже
 
-*almost* уточнює **інше слово**: *all, every, everyone, no, nobody, always, never*, число чи прикметник.
+*almost* уточнює **інше слово**: *all, every, everyone, no, nobody, always, never*, число, прикметник чи дієслово.
 
 - ***Almost all** students passed.* = майже всі.
 - ***Almost everyone** was there.*

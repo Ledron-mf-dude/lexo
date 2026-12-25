@@ -48,7 +48,7 @@ tags: [advice, advise, practice, practise, licence, license, a piece of advice, 
 
 ## Пастки перекладу
 
-- «Порада» — ***a piece of** advice* або просто *advice*, не *an advice*.
+- «Одна порада» — ***a piece of** advice* або просто *advice*, не *an advice*.
 - «Дати пораду» — *give (some) advice*, не *give an advise*.
 - «Поради» — *advice* без *-s*: *Thanks for the advice.*
 - «Права водія» — *driving licence* (BrE) / *driver's license* (AmE).

@@ -33,7 +33,7 @@ A list of arguments: *firstly… secondly… finally / lastly*. Plain *first* al
 ## For the first time: never before
 
 - *I saw the sea **for the first time** when I was ten.*
-- *It was **the first time** I had flown.* — after *the first time* there is no *for* and no *when*.
+- *It was **the first time** I had flown.* — after *it was the first time* the clause follows directly: no *for* before *the first time* and no *when* after it.
 
 ## The end: the same difference
 

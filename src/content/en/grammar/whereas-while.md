@@ -24,7 +24,6 @@ tags: [whereas, while, whilst, тоді як, а, у той час як, пок�
 
 - *The phone rang **while** I was having a shower.*
 - ***While** you were out, your brother called.*
-
 - Коли підмет той самий, можна коротко: *She fell asleep **while watching** the film.*
 
 Тут *whereas* неможливе: воно не означає часу.

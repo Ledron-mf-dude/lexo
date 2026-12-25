@@ -24,7 +24,7 @@ tags: [arrive, arrive in, arrive at, get to, reach, get home, arrive home, пр�
 
 ## Без місця
 
-*arrive* і *get* можуть стояти й без місця: *When did you **arrive**?* / *What time did you **get in**?* (*get in* — розмовне «приїхати, прибути», про людей і транспорт: *The train **gets in** at 8.*). *reach* без додатка не вживають: ~~*When did you reach?*~~
+*arrive* і *get in* можуть стояти й без місця: *When did you **arrive**?* / *What time did you **get in**?* (*get in* — розмовне «приїхати, прибути», про людей і транспорт: *The train **gets in** at 8.*). *reach* без додатка не вживають: ~~*When did you reach?*~~
 
 ## Home, here, there
 

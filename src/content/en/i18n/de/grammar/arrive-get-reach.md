@@ -23,7 +23,7 @@ Alle drei bedeuten „ankommen, erreichen“. Der Unterschied liegt in den **Pr�
 
 ## Ohne Ortsangabe
 
-*arrive* und *get* gehen auch ohne Ort: *When did you **arrive**?* / *What time did you **get in**?* (*get in* – umgangssprachlich „ankommen“, bei Personen und Verkehrsmitteln: *The train **gets in** at 8.*). *reach* braucht immer ein Objekt: ~~*When did you reach?*~~
+*arrive* und *get in* gehen auch ohne Ort: *When did you **arrive**?* / *What time did you **get in**?* (*get in* – umgangssprachlich „ankommen“, bei Personen und Verkehrsmitteln: *The train **gets in** at 8.*). *reach* braucht immer ein Objekt: ~~*When did you reach?*~~
 
 ## Home, here, there
 

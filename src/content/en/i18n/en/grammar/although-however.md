@@ -26,7 +26,7 @@ After *although* comes a whole clause, not a noun: ~~*although the rain*~~ → *
 - *The hotel was expensive. The service, **however**, was excellent.*
 - *The hotel was expensive; **however**, the service was excellent.*
 
-The commas are needed: ~~*It was cold however we went out.*~~
+The punctuation is needed: ~~*It was cold however we went out.*~~
 
 ## Though at the end
 

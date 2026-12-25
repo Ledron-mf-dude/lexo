@@ -23,7 +23,6 @@ In this meaning there is usually a comma before *whereas / while*.
 
 - *The phone rang **while** I was having a shower.*
 - ***While** you were out, your brother called.*
-
 - When the subject is the same, you can make it short: *She fell asleep **while watching** the film.*
 
 *Whereas* is impossible here: it has no time meaning.

@@ -15,7 +15,7 @@ tags: [almost, most, almost all, most of, almost everyone, nearly, not quite, mo
 
 ## Almost: not quite
 
-*almost* changes the meaning of **another word**: *all, every, everyone, no, nobody, always, never*, a number or an adjective.
+*almost* changes the meaning of **another word**: *all, every, everyone, no, nobody, always, never*, a number, an adjective or a verb.
 
 - ***Almost all** students passed.* = all but a few.
 - ***Almost everyone** was there.*

@@ -27,7 +27,7 @@ tags: [although, however, though, even though, хоча, однак, проте,
 - *The hotel was expensive. The service, **however**, was excellent.*
 - *The hotel was expensive; **however**, the service was excellent.*
 
-Коми з обох боків обов'язкові: ~~*It was cold however we went out.*~~
+Розділові знаки обов'язкові: ~~*It was cold however we went out.*~~
 
 ## Though в кінці
 

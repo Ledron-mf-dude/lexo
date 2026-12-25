@@ -61,5 +61,5 @@ En sentido figurado: *a **journey** of self-discovery*.
 - ✗ *We had a wonderful travel to Italy last summer.* → ✓ *We had a wonderful **trip** to Italy last summer.*
 - ✗ *I'm going on a travel next week.* → ✓ *I'm going on a **trip** next week.*
 - ✗ *She has gone to Warsaw on a business travel.* → ✓ *She has gone to Warsaw on a business **trip**.*
-- ✗ *My travels to work takes forty minutes.* → ✓ *My **journey** to work takes forty minutes.*
+- ✗ *It's a forty-minute travel to work.* → ✓ *It's a forty-minute **journey** to work.* / *It's a forty-minute **commute** to work.*
 - ✗ *I want to trip around the world.* → ✓ *I want to **travel** around the world.*
