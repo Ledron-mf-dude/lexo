@@ -1,0 +1,340 @@
+{
+  "questions": [
+    {
+      "id": "por-para-uses-1",
+      "type": "choice",
+      "q": "He vendido la bici ___ cien euros.",
+      "options": [
+        "por",
+        "para",
+        "entre",
+        "hacia"
+      ],
+      "answer": 0,
+      "why": "Ціна при *vender* і *comprar* — *por*: *por cien euros*. *para* показує мету чи адресата, а гроші тут — те, на що обміняли річ."
+    },
+    {
+      "id": "por-para-uses-2",
+      "type": "choice",
+      "q": "¿Puedes terminar el trabajo ___ el viernes? Es el último día.",
+      "options": [
+        "por",
+        "para",
+        "de",
+        "con"
+      ],
+      "answer": 1,
+      "why": "Строк, до якого щось має бути готове, — *para el viernes*. *por* із днем строку не означає."
+    },
+    {
+      "id": "por-para-uses-3",
+      "type": "choice",
+      "q": "Te cambio mi bocadillo ___ tu ensalada.",
+      "options": [
+        "para",
+        "de",
+        "por",
+        "en"
+      ],
+      "answer": 2,
+      "why": "Обмін — *cambiar una cosa por otra*. Українське «на» тут не перекладаємо ні як *para*, ні як *en*."
+    },
+    {
+      "id": "por-para-uses-4",
+      "type": "choice",
+      "q": "___ mí, el verano es la mejor estación del año.",
+      "options": [
+        "Por",
+        "A",
+        "De",
+        "Para"
+      ],
+      "answer": 3,
+      "why": "Думка, «як на мене», — *para mí*. *Por mí* означає «щодо мене, я не проти» чи «заради мене», а *a mí* потребує дієслова на зразок *gustar*."
+    },
+    {
+      "id": "por-para-uses-5",
+      "type": "choice",
+      "q": "Tomo esta pastilla dos veces ___ día.",
+      "options": [
+        "por",
+        "para",
+        "en",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Скільки разів на проміжок — *por* без артикля: *dos veces por día*. Можна також *dos veces al día*, але не *en día*."
+    },
+    {
+      "id": "por-para-uses-6",
+      "type": "choice",
+      "q": "Tu hija lee muy bien ___ su edad: ¡solo tiene cinco años!",
+      "options": [
+        "por",
+        "para",
+        "de",
+        "en"
+      ],
+      "answer": 1,
+      "why": "Порівняння з нормою, «як на свій вік», — *para su edad*. *por su edad* означало б «через вік», а малий вік — не причина добре читати."
+    },
+    {
+      "id": "por-para-uses-7",
+      "type": "choice",
+      "q": "Mañana te mando las fotos ___ correo electrónico.",
+      "options": [
+        "para",
+        "de",
+        "por",
+        "a"
+      ],
+      "answer": 2,
+      "why": "Засіб зв'язку — *por*: *por correo electrónico, por internet, por teléfono*. *para* називало б мету, а не спосіб."
+    },
+    {
+      "id": "por-para-uses-8",
+      "type": "choice",
+      "q": "¡___ fin han llegado los abuelos!",
+      "options": [
+        "Para",
+        "De",
+        "Con",
+        "Por"
+      ],
+      "answer": 3,
+      "why": "«Нарешті» — сталий вираз *por fin*. Інші прийменники з *fin* тут такого значення не дають."
+    },
+    {
+      "id": "por-para-uses-9",
+      "type": "choice",
+      "q": "Marta está enferma, así que hoy doy yo la clase ___ ella (замість неї).",
+      "options": [
+        "por",
+        "para",
+        "a",
+        "de"
+      ],
+      "answer": 0,
+      "why": "«Замість когось» — *por*: *doy la clase por ella*. *para ella* означало б, що урок призначено їй."
+    },
+    {
+      "id": "por-para-uses-10",
+      "type": "choice",
+      "q": "Toma, este regalo es ___ ti. ¡Ábrelo!",
+      "options": [
+        "por",
+        "para",
+        "a",
+        "en"
+      ],
+      "answer": 1,
+      "why": "Ти отримуєш подарунок, отже ти адресат — *para ti*. *por ti* — «заради тебе» чи «замість тебе», це не про того, кому дають річ."
+    },
+    {
+      "id": "por-para-uses-11",
+      "type": "choice",
+      "q": "—¿Vienes a mi fiesta? —¡___ supuesto!",
+      "options": [
+        "Para",
+        "De",
+        "Por",
+        "En"
+      ],
+      "answer": 2,
+      "why": "«Звичайно!» — сталий вираз *¡Por supuesto!* Його запам'ятовують цілим."
+    },
+    {
+      "id": "por-para-uses-12",
+      "type": "choice",
+      "q": "La cena tiene que estar lista ___ las nueve: los invitados llegan a esa hora.",
+      "options": [
+        "por",
+        "de",
+        "con",
+        "para"
+      ],
+      "answer": 3,
+      "why": "Крайній строк — *para las nueve*, «до дев'ятої». *por* і *de* строку не позначають."
+    },
+    {
+      "id": "por-para-uses-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Quiero cambiar estos zapatos por otros.",
+        "Quiero cambiar estos zapatos para otros.",
+        "Quiero cambiar estos zapatos a otros.",
+        "Quiero cambiar estos zapatos en otros."
+      ],
+      "answer": 0,
+      "why": "Поміняти одне на інше — *cambiar… por…* Українське «на» збиває на *a* чи *en*, але *cambiar* в обміні вимагає *por*."
+    },
+    {
+      "id": "por-para-uses-14",
+      "type": "fill",
+      "q": "Hemos pagado veinte euros ___ la cena.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(por чи para? ціна)",
+      "why": "*pagar… por* — «заплатити за»: вечеря — те, що отримали за гроші."
+    },
+    {
+      "id": "por-para-uses-15",
+      "type": "fill",
+      "q": "Los deberes son ___ mañana, no para hoy.",
+      "answer": [
+        "para"
+      ],
+      "hint": "(por чи para?)",
+      "why": "Строк завдання — *para mañana*, так само як *para hoy* у другій частині."
+    },
+    {
+      "id": "por-para-uses-16",
+      "type": "fill",
+      "q": "Me gusta mucho la fruta, ___ ejemplo, las naranjas.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(por чи para?)",
+      "why": "«Наприклад» — завжди *por ejemplo*."
+    },
+    {
+      "id": "por-para-uses-17",
+      "type": "fill",
+      "q": "Hace mucho calor ___ ser abril.",
+      "answer": [
+        "para"
+      ],
+      "hint": "(por чи para? як на квітень)",
+      "why": "Порівнюємо з тим, чого чекають від квітня: *para ser abril*. *por* назвало б причину."
+    },
+    {
+      "id": "por-para-uses-18",
+      "type": "fill",
+      "q": "He reservado el hotel ___ internet.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(por чи para?)",
+      "why": "Засіб — *por internet*, як *por teléfono*. Артикля не потрібно."
+    },
+    {
+      "id": "por-para-uses-19",
+      "type": "fill",
+      "q": "Voy a la piscina dos veces ___ semana.",
+      "answer": [
+        "por",
+        "a la"
+      ],
+      "hint": "(на тиждень)",
+      "why": "«Двічі на тиждень» — *dos veces por semana* без артикля або *dos veces a la semana* з артиклем."
+    },
+    {
+      "id": "por-para-uses-20",
+      "type": "fill",
+      "q": "___ mi padre, el fútbol es lo más importante del mundo.",
+      "answer": [
+        "Para"
+      ],
+      "hint": "(por чи para? на його думку)",
+      "why": "Чия це думка — *para mi padre*. *Por mi padre* було б «заради батька»."
+    },
+    {
+      "id": "por-para-uses-21",
+      "type": "fill",
+      "q": "En el concierto había ___ lo menos mil personas.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(por чи para?)",
+      "why": "«Щонайменше» — сталий вираз *por lo menos*."
+    },
+    {
+      "id": "por-para-uses-22",
+      "type": "fill",
+      "q": "No puedo ir a la reunión. ¿Puedes ir tú ___ mí?",
+      "answer": [
+        "por"
+      ],
+      "hint": "(por чи para? замість мене)",
+      "why": "Замість мене — *por mí*. Після прийменника — *mí*, зі знаком наголосу."
+    },
+    {
+      "id": "por-para-uses-23",
+      "type": "order",
+      "words": [
+        "Vendió",
+        "su",
+        "coche",
+        "por",
+        "dos",
+        "mil",
+        "euros"
+      ],
+      "answer": [
+        "Vendió su coche por dos mil euros"
+      ],
+      "hint": "Він продав свою машину за дві тисячі євро.",
+      "why": "Ціна — *por*. *Dos mil* уживається без *de*: *dos mil euros*."
+    },
+    {
+      "id": "por-para-uses-24",
+      "type": "order",
+      "words": [
+        "Necesito",
+        "esta",
+        "chaqueta",
+        "para",
+        "el",
+        "sábado"
+      ],
+      "answer": [
+        "Necesito esta chaqueta para el sábado",
+        "Para el sábado necesito esta chaqueta"
+      ],
+      "hint": "Мені потрібна ця куртка на суботу.",
+      "why": "Строк — *para el sábado*; *el sábado* без прийменника означало б «у суботу»."
+    },
+    {
+      "id": "por-para-uses-25",
+      "type": "order",
+      "words": [
+        "Para",
+        "mí",
+        "este",
+        "es",
+        "el",
+        "mejor",
+        "restaurante"
+      ],
+      "answer": [
+        "Para mí este es el mejor restaurante",
+        "Este es el mejor restaurante para mí",
+        "Este es para mí el mejor restaurante"
+      ],
+      "hint": "Як на мене, це найкращий ресторан.",
+      "why": "Думка — *para mí*, найчастіше на початку. *mí* пишеться зі знаком наголосу."
+    },
+    {
+      "id": "por-para-uses-26",
+      "type": "order",
+      "words": [
+        "Hablo",
+        "con",
+        "ella",
+        "dos",
+        "veces",
+        "por",
+        "semana"
+      ],
+      "answer": [
+        "Hablo con ella dos veces por semana",
+        "Dos veces por semana hablo con ella",
+        "Hablo dos veces por semana con ella"
+      ],
+      "hint": "Я розмовляю з нею двічі на тиждень.",
+      "why": "Частота — *dos veces por semana*, без артикля. Цей вираз може стояти й на початку."
+    }
+  ]
+}

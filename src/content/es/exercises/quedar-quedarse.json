@@ -1,0 +1,297 @@
+{
+  "questions": [
+    {
+      "id": "quedar-quedarse-1",
+      "type": "choice",
+      "q": "Esta noche no salgo: ___ en casa.",
+      "options": [
+        "me quedo",
+        "quedo",
+        "me quedan",
+        "quedo me"
+      ],
+      "answer": 0,
+      "why": "«Залишаюся вдома» — *quedarse*, із займенником: *me quedo en casa*. *quedo* без *me* — «домовляюся про зустріч»; *me quedan* — «у мене лишилося»; займенник стоїть перед дієсловом."
+    },
+    {
+      "id": "quedar-quedarse-2",
+      "type": "choice",
+      "q": "¿___ a las ocho para tomar un café?",
+      "options": [
+        "Nos quedamos",
+        "Quedamos",
+        "Quedarnos",
+        "Quedar"
+      ],
+      "answer": 1,
+      "why": "Пропонуємо зустрітися — *quedar* без займенника: *¿Quedamos a las ocho?* *Nos quedamos* — «залишаємося», а інфінітив не показує особи."
+    },
+    {
+      "id": "quedar-quedarse-3",
+      "type": "choice",
+      "q": "Solo ___ dos entradas para el concierto.",
+      "options": [
+        "queda",
+        "se queda",
+        "quedan",
+        "quedamos"
+      ],
+      "answer": 2,
+      "why": "«Лишилося два квитки» — дієслово узгоджується з *dos entradas*: *quedan*. *queda* — однина; *se queda* — «залишається десь», *quedamos* — «ми»."
+    },
+    {
+      "id": "quedar-quedarse-4",
+      "type": "choice",
+      "q": "No ___ leche en la nevera. ¿Compras tú?",
+      "options": [
+        "quedan",
+        "se quedan",
+        "quedas",
+        "queda"
+      ],
+      "answer": 3,
+      "why": "*Leche* — однина: *no queda leche*, «молока не лишилося». Займенник *se* додавав би «залишаються десь», а молоко просто закінчилося."
+    },
+    {
+      "id": "quedar-quedarse-5",
+      "type": "choice",
+      "q": "He quedado ___ Ana a las seis en el metro.",
+      "options": [
+        "con",
+        "a",
+        "de",
+        "en"
+      ],
+      "answer": 0,
+      "why": "Домовитися **з** кимось — *quedar con*: *He quedado con Ana*. Інші прийменники перед людиною тут не вживаються."
+    },
+    {
+      "id": "quedar-quedarse-6",
+      "type": "choice",
+      "q": "En Sevilla nos quedamos ___ un hotel del centro.",
+      "options": [
+        "a",
+        "en",
+        "de",
+        "hasta"
+      ],
+      "answer": 1,
+      "why": "*Quedarse en* + місце — «зупинитися, залишитися в»: *en un hotel*. *a* — напрямок («куди»), *de* — «з», *hasta* — «до», про час."
+    },
+    {
+      "id": "quedar-quedarse-7",
+      "type": "choice",
+      "q": "Що означає «Hemos quedado a las ocho»?",
+      "options": [
+        "Ми залишилися там до восьмої.",
+        "Нам лишилося вісім годин.",
+        "Ми домовилися зустрітися о восьмій.",
+        "О восьмій ми були вдома."
+      ],
+      "answer": 2,
+      "why": "*Quedar* + час, без *nos*, — домовленість про зустріч. «Залишилися» було б *nos hemos quedado*, «лишилося вісім годин» — *quedan ocho horas*."
+    },
+    {
+      "id": "quedar-quedarse-8",
+      "type": "choice",
+      "q": "Що означає «Quedan cinco minutos»?",
+      "options": [
+        "Ми зустрінемося за п'ять хвилин.",
+        "Вони залишаться на п'ять хвилин.",
+        "Ми запізнилися на п'ять хвилин.",
+        "Лишилося п'ять хвилин."
+      ],
+      "answer": 3,
+      "why": "Підмет — *cinco minutos*, тож *quedan* — «лишилося». «Вони залишаться» було б *se quedan cinco minutos*."
+    },
+    {
+      "id": "quedar-quedarse-9",
+      "type": "choice",
+      "q": "Mis amigos ___ una semana en mi casa.",
+      "options": [
+        "se quedan",
+        "quedan",
+        "te quedas",
+        "se queda"
+      ],
+      "answer": 0,
+      "why": "Друзі залишаються пожити — *quedarse*, а з «вони» — *se quedan*. *quedan* без *se* — «домовляються зустрітися», *se queda* — однина, *te quedas* — «ти»."
+    },
+    {
+      "id": "quedar-quedarse-10",
+      "type": "choice",
+      "q": "Esta tarde no puedo: ___ con Pablo para estudiar.",
+      "options": [
+        "he quedada",
+        "he quedado",
+        "ha quedado",
+        "quedarse"
+      ],
+      "answer": 1,
+      "why": "«Я домовився» — *he quedado con*. Participio після *haber* не змінюється, тому не *quedada*; *ha* — третя особа, а йдеться про «я»."
+    },
+    {
+      "id": "quedar-quedarse-11",
+      "type": "choice",
+      "q": "¿Cuánto tiempo ___ para las vacaciones?",
+      "options": [
+        "quedan",
+        "quedas",
+        "queda",
+        "quedamos"
+      ],
+      "answer": 2,
+      "why": "*Tiempo* — однина: *¿Cuánto tiempo queda?* «Скільки часу лишилося?». *quedan* підійшло б до *cuántos días*."
+    },
+    {
+      "id": "quedar-quedarse-12",
+      "type": "choice",
+      "q": "El niño está enfermo. Hoy ___ en casa con su abuela.",
+      "options": [
+        "queda",
+        "quedan",
+        "te quedas",
+        "se queda"
+      ],
+      "answer": 3,
+      "why": "Дитина залишається вдома: *quedarse*, третя особа — *se queda*. *queda con su abuela* означало б, що він домовляється з нею про зустріч."
+    },
+    {
+      "id": "quedar-quedarse-13",
+      "type": "fill",
+      "q": "Hoy ___ (nosotros, quedarse) en casa porque llueve.",
+      "answer": [
+        "nos quedamos"
+      ],
+      "hint": "(presente)",
+      "why": "«Залишаємося» — *quedarse*, із займенником *nos*: *nos quedamos*."
+    },
+    {
+      "id": "quedar-quedarse-14",
+      "type": "fill",
+      "q": "¿Con quién ___ (tú, quedar) ayer?",
+      "answer": [
+        "quedaste"
+      ],
+      "why": "*Quedar con* — домовитися про зустріч; *ayer* вимагає indefinido: *quedaste*, без *te*."
+    },
+    {
+      "id": "quedar-quedarse-15",
+      "type": "fill",
+      "q": "Solo ___ (quedar) un huevo en la nevera.",
+      "answer": [
+        "queda"
+      ],
+      "hint": "(presente)",
+      "why": "Узгоджуємо з *un huevo* — однина: *queda*, «лишилося одне яйце»."
+    },
+    {
+      "id": "quedar-quedarse-16",
+      "type": "fill",
+      "q": "___ (quedar) tres días para mi cumpleaños.",
+      "answer": [
+        "Quedan"
+      ],
+      "hint": "(presente)",
+      "why": "Підмет — *tres días*, множина: *Quedan tres días*. Українське «лишилося» форми не змінює."
+    },
+    {
+      "id": "quedar-quedarse-17",
+      "type": "fill",
+      "q": "¿Por qué no ___ (tú, quedarse) a cenar?",
+      "answer": [
+        "te quedas"
+      ],
+      "hint": "(presente)",
+      "why": "Пропонуємо залишитися на вечерю — *quedarse*: *te quedas*. Без *te* це була б домовленість про зустріч."
+    },
+    {
+      "id": "quedar-quedarse-18",
+      "type": "fill",
+      "q": "¿Quieres ___ (quedar) conmigo el sábado para ir de compras?",
+      "answer": [
+        "quedar"
+      ],
+      "why": "Після *quieres* — інфінітив. Зустрітися з кимось — *quedar conmigo*, без займенника."
+    },
+    {
+      "id": "quedar-quedarse-19",
+      "type": "fill",
+      "q": "Puedes ___ (tú, quedarse) aquí hasta el lunes.",
+      "answer": [
+        "quedarte"
+      ],
+      "why": "Після *puedes* — інфінітив із займенником особи «ти» в кінці: *quedarte*. Те саме значить *Te puedes quedar*."
+    },
+    {
+      "id": "quedar-quedarse-20",
+      "type": "order",
+      "words": [
+        "He",
+        "quedado",
+        "con",
+        "Marta",
+        "a",
+        "las",
+        "siete"
+      ],
+      "answer": [
+        "He quedado con Marta a las siete",
+        "He quedado a las siete con Marta",
+        "A las siete he quedado con Marta"
+      ],
+      "hint": "Я домовився зустрітися з Мартою о сьомій.",
+      "why": "*Quedar con* + людина, без *me*. Час можна поставити в кінці, перед людиною або на початку."
+    },
+    {
+      "id": "quedar-quedarse-21",
+      "type": "order",
+      "words": [
+        "No",
+        "queda",
+        "pan",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "No queda pan en casa",
+        "En casa no queda pan"
+      ],
+      "hint": "Удома не лишилося хліба.",
+      "why": "*Pan* — однина, тож *no queda*; артикля немає. Місце — в кінці або на початку."
+    },
+    {
+      "id": "quedar-quedarse-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "quedo",
+        "aquí",
+        "hasta",
+        "mañana"
+      ],
+      "answer": [
+        "Me quedo aquí hasta mañana",
+        "Me quedo hasta mañana aquí",
+        "Hasta mañana me quedo aquí"
+      ],
+      "hint": "Я залишаюся тут до завтра.",
+      "why": "«Залишаюся» — *me quedo*, займенник перед дієсловом. Час *hasta mañana* може стояти в різних місцях."
+    },
+    {
+      "id": "quedar-quedarse-23",
+      "type": "order",
+      "words": [
+        "Dónde",
+        "quedamos",
+        "mañana"
+      ],
+      "answer": [
+        "Dónde quedamos mañana",
+        "Mañana dónde quedamos"
+      ],
+      "hint": "Де ми завтра зустрінемося?",
+      "why": "Місце зустрічі — *¿Dónde quedamos?*, без *nos*: із *nos* це було б «де ми залишимося»."
+    }
+  ]
+}

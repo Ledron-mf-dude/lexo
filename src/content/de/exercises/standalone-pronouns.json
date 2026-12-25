@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "standalone-pronouns-1",
+      "type": "choice",
+      "q": "Dein Koffer ist schwarz, ___ ist rot.",
+      "options": [
+        "meiner",
+        "mein",
+        "meins",
+        "meinen"
+      ],
+      "answer": 0,
+      "why": "Іменника після займенника немає, тому потрібне закінчення артикля: *der Koffer → meiner*. *mein* стоїть лише перед іменником, *meins* — для середнього роду, *meinen* — Akkusativ."
+    },
+    {
+      "id": "standalone-pronouns-2",
+      "type": "choice",
+      "q": "Mein Fahrrad ist alt. Ist ___ neu?",
+      "options": [
+        "deins",
+        "dein",
+        "deiner",
+        "deinen"
+      ],
+      "answer": 0,
+      "why": "*das Fahrrad* → без іменника *deins*. *dein* вимагало б іменника (*dein Fahrrad*), а *deiner* — для чоловічого роду, хоч українською «велосипед» саме такий."
+    },
+    {
+      "id": "standalone-pronouns-3",
+      "type": "choice",
+      "q": "Hast du ein Wörterbuch? — Nein, ich habe ___.",
+      "options": [
+        "keins",
+        "kein",
+        "keinen",
+        "nicht"
+      ],
+      "answer": 0,
+      "why": "Іменник пропущено: *kein Wörterbuch → keins*. *keinen* — чоловічий рід, а *nicht* не замінює додатка після *haben*."
+    },
+    {
+      "id": "standalone-pronouns-4",
+      "type": "choice",
+      "q": "Möchtest du einen Apfel? — Ja, ich nehme gern ___.",
+      "options": [
+        "einen",
+        "einer",
+        "ein",
+        "eins"
+      ],
+      "answer": 0,
+      "why": "*der Apfel* — додаток після *nehmen*, Akkusativ: *einen*. *einer* — Nominativ, *eins* — середній рід, а *ein* без іменника не вживаємо."
+    },
+    {
+      "id": "standalone-pronouns-5",
+      "type": "choice",
+      "q": "Brauchst du noch Eier? — Nein, ich habe noch ___.",
+      "options": [
+        "welche",
+        "eine",
+        "einen",
+        "welchen"
+      ],
+      "answer": 0,
+      "why": "Яєць кілька, кількість не названо, тому *welche*. *eine* означало б одну річ жіночого роду, а *welchen* — чоловічий рід, наприклад *Zucker*."
+    },
+    {
+      "id": "standalone-pronouns-6",
+      "type": "choice",
+      "q": "Hier sind vier Stühle, aber ___ ist kaputt.",
+      "options": [
+        "einer",
+        "ein",
+        "eins",
+        "einen"
+      ],
+      "answer": 0,
+      "why": "*der Stuhl*, підмет — *einer*. *ein* потребує іменника, *eins* — середній рід, а *einen* — Akkusativ."
+    },
+    {
+      "id": "standalone-pronouns-7",
+      "type": "choice",
+      "q": "Ich habe keinen Zucker mehr. Hast du ___?",
+      "options": [
+        "welchen",
+        "einen",
+        "welche",
+        "welcher"
+      ],
+      "answer": 0,
+      "why": "Цукор не рахують, тому не *einen*, а *welch-*: *der Zucker*, Akkusativ → *welchen*. *welcher* — Nominativ, *welche* — жіночий рід або множина."
+    },
+    {
+      "id": "standalone-pronouns-8",
+      "type": "choice",
+      "q": "Mein Auto ist in der Werkstatt. Kann ich mit ___ fahren?",
+      "options": [
+        "deinem",
+        "deins",
+        "deiner",
+        "dein"
+      ],
+      "answer": 0,
+      "why": "Після *mit* — Dativ: *das Auto → mit deinem*. *deins* — Nominativ або Akkusativ, а *deiner* у Dativ — жіночий рід."
+    },
+    {
+      "id": "standalone-pronouns-9",
+      "type": "choice",
+      "q": "Das ist nicht deine Jacke, das ist ___!",
+      "options": [
+        "meine",
+        "meiner",
+        "meins",
+        "mein"
+      ],
+      "answer": 0,
+      "why": "*die Jacke* → *meine*: у жіночому роді форма однакова з іменником і без нього. *meiner* — чоловічий рід, *meins* — середній."
+    },
+    {
+      "id": "standalone-pronouns-10",
+      "type": "choice",
+      "q": "Ich suche ein Café. — Dort an der Ecke ist ___.",
+      "options": [
+        "eins",
+        "ein",
+        "einer",
+        "einen"
+      ],
+      "answer": 0,
+      "why": "*das Café* без іменника → *eins*. *einer* було б про щось чоловічого роду, а *ein* не стоїть саме."
+    },
+    {
+      "id": "standalone-pronouns-11",
+      "type": "choice",
+      "q": "Unser Hund ist klein. Und wie groß ist ___?",
+      "options": [
+        "eurer",
+        "euer",
+        "eures",
+        "euren"
+      ],
+      "answer": 0,
+      "why": "*der Hund*, підмет: *euer* + *-er* → *eurer* (одне *e* випадає). *euer* стоїть лише перед іменником, *eures* — середній рід, *euren* — Akkusativ."
+    },
+    {
+      "id": "standalone-pronouns-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Das ist nicht mein Buch, meins ist blau.",
+        "Das ist nicht meins Buch, mein ist blau.",
+        "Das ist nicht mein Buch, mein ist blau.",
+        "Das ist nicht mein Buch, meiner ist blau."
+      ],
+      "answer": 0,
+      "why": "Перед іменником — *mein Buch*, самостійно — *meins*. *meiner* не підходить, бо *das Buch* — середнього роду.",
+      "hint": "Це не моя книжка, моя синя."
+    },
+    {
+      "id": "standalone-pronouns-13",
+      "type": "fill",
+      "q": "Ist das Ihr Schlüssel? — Ja, das ist ___.",
+      "answer": [
+        "meiner"
+      ],
+      "why": "*der Schlüssel* + Nominativ після *ist*: *meiner*. Коротке *mein* потребує іменника.",
+      "hint": "(мій)"
+    },
+    {
+      "id": "standalone-pronouns-14",
+      "type": "fill",
+      "q": "Dein Zimmer ist groß, ___ ist leider klein.",
+      "answer": [
+        "meins",
+        "meines"
+      ],
+      "why": "*das Zimmer* → *meins*. Повніша форма *meines* теж правильна, але рідша в розмові.",
+      "hint": "(моя кімната)"
+    },
+    {
+      "id": "standalone-pronouns-15",
+      "type": "fill",
+      "q": "Hast du einen Bruder? — Nein, ich habe ___.",
+      "answer": [
+        "keinen"
+      ],
+      "why": "*der Bruder* в Akkusativ: *keinen*. Українською досить «не маю», а німецькою після *haben* потрібен додаток.",
+      "hint": "(жодного)"
+    },
+    {
+      "id": "standalone-pronouns-16",
+      "type": "fill",
+      "q": "Ich habe zwei Schwestern. ___ wohnt in Wien, die andere in Bern.",
+      "answer": [
+        "Eine"
+      ],
+      "why": "*die Schwester*, підмет: *eine*. У жіночому роді форма така сама, як перед іменником.",
+      "hint": "(одна)"
+    },
+    {
+      "id": "standalone-pronouns-17",
+      "type": "fill",
+      "q": "Wir brauchen ein Taxi. — Da kommt ___!",
+      "answer": [
+        "eins",
+        "eines"
+      ],
+      "why": "*das Taxi* → *eins*. Можлива й повніша форма *eines*, але *ein* без іменника — помилка.",
+      "hint": "(одне)"
+    },
+    {
+      "id": "standalone-pronouns-18",
+      "type": "fill",
+      "q": "Haben wir noch Kartoffeln? — Ja, im Keller sind ___.",
+      "answer": [
+        "welche"
+      ],
+      "why": "Множина без кількості: *welche*. Українською його не перекладаємо: «так, є в підвалі».",
+      "hint": "(трохи є; займенник)"
+    },
+    {
+      "id": "standalone-pronouns-19",
+      "type": "fill",
+      "q": "Drei Gäste sind da, aber ___ hat Hunger.",
+      "answer": [
+        "keiner"
+      ],
+      "why": "*der Gast*, підмет в однині: *keiner* — «жоден». Дієслово *hat* теж показує однину.",
+      "hint": "(жоден)"
+    },
+    {
+      "id": "standalone-pronouns-20",
+      "type": "order",
+      "words": [
+        "Ist",
+        "das",
+        "dein",
+        "Schirm",
+        "oder",
+        "meiner"
+      ],
+      "answer": [
+        "Ist das dein Schirm oder meiner"
+      ],
+      "why": "Перед іменником — *dein*, а друге слово стоїть самостійно: *der Schirm → meiner*.",
+      "hint": "Це твоя парасоля чи моя?"
+    },
+    {
+      "id": "standalone-pronouns-21",
+      "type": "order",
+      "words": [
+        "Mein",
+        "Handy",
+        "ist",
+        "neu",
+        "und",
+        "deins",
+        "ist",
+        "alt"
+      ],
+      "answer": [
+        "Mein Handy ist neu und deins ist alt"
+      ],
+      "why": "*Mein* стоїть перед *Handy*, а *deins* — самостійне: *das Handy*. Після *und* порядок слів звичайний.",
+      "hint": "Мій телефон новий, а твій старий."
+    },
+    {
+      "id": "standalone-pronouns-22",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "auch",
+        "keinen"
+      ],
+      "answer": [
+        "Hast du auch keinen"
+      ],
+      "why": "*der Schlüssel* в Akkusativ — *keinen*. У питанні дієслово стоїть першим.",
+      "hint": "У тебе теж немає (наприклад, ключа)?"
+    },
+    {
+      "id": "standalone-pronouns-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "brauche",
+        "Eier",
+        "und",
+        "Lea",
+        "hat",
+        "welche"
+      ],
+      "answer": [
+        "Ich brauche Eier und Lea hat welche"
+      ],
+      "why": "*welche* замінює *Eier*: множина, кількість не названо.",
+      "hint": "Мені потрібні яйця, а в Леї вони є."
+    },
+    {
+      "id": "standalone-pronouns-24",
+      "type": "order",
+      "words": [
+        "Kann",
+        "ich",
+        "mit",
+        "deinem",
+        "fahren"
+      ],
+      "answer": [
+        "Kann ich mit deinem fahren"
+      ],
+      "why": "Після *mit* — Dativ: *das Fahrrad → deinem*. Інфінітив — у кінці.",
+      "hint": "Можна мені поїхати твоїм (велосипедом)?"
+    }
+  ]
+}

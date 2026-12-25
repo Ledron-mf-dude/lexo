@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "indefinido-imperfecto-1",
+      "type": "choice",
+      "q": "Ayer ___ cuando salí de casa, así que volví a por el paraguas.",
+      "options": [
+        "llovía",
+        "llovió",
+        "llueve",
+        "llover"
+      ],
+      "answer": 0,
+      "hint": "(дощ уже йшов)",
+      "why": "Дощ уже йшов, коли людина вийшла: це тло, тому imperfecto — *llovía*. *llovió* подало б дощ як окрему завершену подію, а не як те, що тривало навколо; *llueve* — теперішній час, *llover* — інфінітив."
+    },
+    {
+      "id": "indefinido-imperfecto-2",
+      "type": "choice",
+      "q": "Anoche yo dormía cuando de repente ___ el teléfono.",
+      "options": [
+        "sonó",
+        "sonaba",
+        "sonar",
+        "sonaron"
+      ],
+      "answer": 0,
+      "why": "*dormía* — дія в процесі, а дзвінок її перервав: подія стоїть в indefinido — *sonó*. *de repente* теж вказує на подію, тому *sonaba* не підходить; *sonar* — інфінітив, *sonaron* — множина, а телефон один."
+    },
+    {
+      "id": "indefinido-imperfecto-3",
+      "type": "choice",
+      "q": "___ tres años en Málaga y después volví a Ucrania.",
+      "options": [
+        "Viví",
+        "Vivía",
+        "Vivo",
+        "Vivir"
+      ],
+      "answer": 0,
+      "hint": "(я)",
+      "why": "Сказано, скільки все тривало (*tres años*), і період закінчився, тому indefinido: *Viví tres años en Málaga.* *Vivía* описувало б життя без меж; українське «жив» тут не підказує. *Vivo* — теперішній час, *Vivir* — інфінітив."
+    },
+    {
+      "id": "indefinido-imperfecto-4",
+      "type": "choice",
+      "q": "Cuando ___ diez años, mi familia y yo nos fuimos a Bilbao.",
+      "options": [
+        "tenía",
+        "tuve",
+        "era",
+        "fui"
+      ],
+      "answer": 0,
+      "hint": "(я)",
+      "why": "Вік — це тло події, тому imperfecto, і вік виражаємо через *tener*: *cuando tenía diez años*. *tuve* для віку так не вживають; *era* і *fui* — від *ser*, а «мені десять років» іспанською — *tener*."
+    },
+    {
+      "id": "indefinido-imperfecto-5",
+      "type": "choice",
+      "q": "El año pasado ___ dos veces a Valencia: en mayo y en octubre.",
+      "options": [
+        "fui",
+        "iba",
+        "voy",
+        "era"
+      ],
+      "answer": 0,
+      "hint": "(я)",
+      "why": "Названо, скільки разів (*dos veces*), отже поїздки завершені й полічені: indefinido — *fui*. *iba* — для звички без кількості (*iba todos los veranos*); *voy* — теперішній час, *era* — від *ser*."
+    },
+    {
+      "id": "indefinido-imperfecto-6",
+      "type": "choice",
+      "q": "Mientras yo ___, mi hermano ponía la mesa.",
+      "options": [
+        "cocinaba",
+        "cociné",
+        "cocino",
+        "cocinar"
+      ],
+      "answer": 0,
+      "why": "Дві дії тривали водночас, а *mientras* вводить дію в процесі: imperfecto — *Mientras yo cocinaba, mi hermano ponía la mesa.* *cociné* подало б готування як завершену подію; *cocino* — теперішній час, *cocinar* — інфінітив."
+    },
+    {
+      "id": "indefinido-imperfecto-7",
+      "type": "choice",
+      "q": "Cuando llegamos al hotel, ya ___ las doce de la noche.",
+      "options": [
+        "eran",
+        "fueron",
+        "era",
+        "son"
+      ],
+      "answer": 0,
+      "why": "Година в розповіді — тло, тому imperfecto, а *las doce* — множина: *eran las doce*. *fueron* для години не вживають, *era* — лише для *la una*, *son* — теперішній час."
+    },
+    {
+      "id": "indefinido-imperfecto-8",
+      "type": "choice",
+      "q": "Marta abrió la ventana porque ___ mucho calor en la habitación.",
+      "options": [
+        "hacía",
+        "hizo",
+        "hace",
+        "era"
+      ],
+      "answer": 0,
+      "why": "Спека вже була, і через неї Марта відчинила вікно: причина — тло, тому *hacía*. *hizo* описувало б завершений період (*ayer hizo calor*); *hace* — теперішній час; про погоду й температуру кажемо *hacer calor*, не *ser*."
+    },
+    {
+      "id": "indefinido-imperfecto-9",
+      "type": "choice",
+      "q": "Estábamos en el parque y, de repente, un niño ___ a llorar.",
+      "options": [
+        "empezó",
+        "empezaba",
+        "empezar",
+        "empezaron"
+      ],
+      "answer": 0,
+      "why": "*de repente* — «раптом»: на тлі (*estábamos en el parque*) сталася подія, тому indefinido — *empezó*. *empezaba* робило б із неї тло; *empezar* — інфінітив, *empezaron* — множина, а дитина одна."
+    },
+    {
+      "id": "indefinido-imperfecto-10",
+      "type": "choice",
+      "q": "Mi primera profesora ___ Carmen y era muy simpática.",
+      "options": [
+        "se llamaba",
+        "se llamó",
+        "llamaba",
+        "se llamaban"
+      ],
+      "answer": 0,
+      "why": "Ім'я в розповіді про минуле — опис, як і *era simpática*: imperfecto — *se llamaba*. *se llamó* подає ім'я як подію, так не кажуть; *llamaba* без *se* — «дзвонила»; *se llamaban* — множина."
+    },
+    {
+      "id": "indefinido-imperfecto-11",
+      "type": "choice",
+      "q": "¿Qué tal fue el concierto? — ___ genial. Duró dos horas y cantaron todas mis canciones favoritas.",
+      "options": [
+        "Fue",
+        "Era",
+        "Fueron",
+        "Estuve"
+      ],
+      "answer": 0,
+      "why": "Концерт оцінюємо цілком, як завершену подію, тому indefinido: *Fue genial.* *Era* описувало б щось без меж, а тут сказано, що все тривало дві години; *Fueron* — множина, *Estuve* — «я був»."
+    },
+    {
+      "id": "indefinido-imperfecto-12",
+      "type": "choice",
+      "q": "¡Qué sorpresa! Yo no ___ que vivías en Madrid.",
+      "options": [
+        "sabía",
+        "supe",
+        "sé",
+        "conocía"
+      ],
+      "answer": 0,
+      "why": "«Я не знав» — стан, тому imperfecto: *no sabía*. *supe* означає «дізнався»; *sé* — теперішній час, а несподіванка вже минула; *conocer* не вживають із *que* + речення."
+    },
+    {
+      "id": "indefinido-imperfecto-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення: «Коли я була мала, ми жили в селі».",
+      "options": [
+        "Cuando era pequeña, vivíamos en un pueblo.",
+        "Cuando fui pequeña, vivíamos en un pueblo.",
+        "Cuando era pequeña, vivimos en un pueblo.",
+        "Cuando tenía pequeña, vivíamos en un pueblo."
+      ],
+      "answer": 0,
+      "why": "Дитинство й місце проживання — опис, тому обидва дієслова в imperfecto: *era, vivíamos*. *cuando fui pequeña* не кажуть; *vivimos* — «живемо» або завершене «прожили», до *cuando era pequeña* воно не пасує; *tener* — для віку в роках (*tenía cinco años*)."
+    },
+    {
+      "id": "indefinido-imperfecto-14",
+      "type": "fill",
+      "q": "Ayer, cuando ___ (salir) de casa, hacía sol.",
+      "answer": [
+        "salí"
+      ],
+      "hint": "(я)",
+      "why": "Вихід — подія, а сонце — тло: *cuando salí de casa, hacía sol*. З *yo* indefinido від *salir* — *salí*."
+    },
+    {
+      "id": "indefinido-imperfecto-15",
+      "type": "fill",
+      "q": "Anoche yo veía una película cuando me ___ (llamar) Marta.",
+      "answer": [
+        "llamó"
+      ],
+      "why": "Фільм тривав (*veía*), а дзвінок Марти — подія, яка сталася посеред нього: indefinido, *Marta llamó*."
+    },
+    {
+      "id": "indefinido-imperfecto-16",
+      "type": "fill",
+      "q": "En esta foto de su boda, mi abuela ___ (tener) veinte años.",
+      "answer": [
+        "tenía"
+      ],
+      "why": "Вік у минулому — опис, тому imperfecto: *tenía veinte años*. *tuvo* для віку не вживають."
+    },
+    {
+      "id": "indefinido-imperfecto-17",
+      "type": "fill",
+      "q": "Ana y Carlos se conocieron cuando ___ (ser) estudiantes.",
+      "answer": [
+        "eran"
+      ],
+      "why": "Познайомилися — подія (*se conocieron*), а «були студентами» — тло, тому imperfecto: *eran*."
+    },
+    {
+      "id": "indefinido-imperfecto-18",
+      "type": "fill",
+      "q": "Mi padre ___ (trabajar) diez años en esa empresa y después cambió de trabajo.",
+      "answer": [
+        "trabajó"
+      ],
+      "why": "Названо, скільки тривала вся робота (*diez años*), і вона закінчилася, тому indefinido: *trabajó diez años*. Українське «працював» недоконане, але правило тут — за тривалістю."
+    },
+    {
+      "id": "indefinido-imperfecto-19",
+      "type": "fill",
+      "q": "Mientras nosotros ___ (dormir), alguien entró en el jardín.",
+      "answer": [
+        "dormíamos"
+      ],
+      "why": "Після *mientras* дія в процесі — imperfecto: *dormíamos*. На цьому тлі сталася подія — *entró*."
+    },
+    {
+      "id": "indefinido-imperfecto-20",
+      "type": "fill",
+      "q": "Cuando bajé del tren, mi tía ya me ___ (esperar) en la estación.",
+      "answer": [
+        "esperaba"
+      ],
+      "why": "Тітка вже чекала, коли людина вийшла з потяга: дія в процесі, imperfecto — *esperaba*. Подія тут — *bajé*."
+    },
+    {
+      "id": "indefinido-imperfecto-21",
+      "type": "fill",
+      "q": "Ayer perdí el autobús y ___ (volver) a casa a pie.",
+      "answer": [
+        "volví"
+      ],
+      "hint": "(я)",
+      "why": "Дві події одна за одною: спізнився на автобус і повернувся пішки. Обидві — indefinido: *perdí, volví*."
+    },
+    {
+      "id": "indefinido-imperfecto-22",
+      "type": "order",
+      "words": [
+        "Llovía",
+        "cuando",
+        "salí",
+        "de",
+        "casa"
+      ],
+      "answer": [
+        "Llovía cuando salí de casa",
+        "Cuando salí de casa llovía"
+      ],
+      "hint": "Коли я вийшов з дому, йшов дощ.",
+      "why": "Дощ — тло (*llovía*), вихід — подія (*salí*). Частина з *cuando* може стояти й на початку: *Cuando salí de casa, llovía.*"
+    },
+    {
+      "id": "indefinido-imperfecto-23",
+      "type": "order",
+      "words": [
+        "Mi",
+        "abuela",
+        "dormía",
+        "cuando",
+        "llegué"
+      ],
+      "answer": [
+        "Mi abuela dormía cuando llegué",
+        "Cuando llegué mi abuela dormía"
+      ],
+      "hint": "Моя бабуся спала, коли я прийшов.",
+      "why": "Сон тривав — imperfecto *dormía*; прихід — подія, indefinido *llegué*. Частину з *cuando* можна поставити першою."
+    },
+    {
+      "id": "indefinido-imperfecto-24",
+      "type": "order",
+      "words": [
+        "No",
+        "salí",
+        "porque",
+        "llovía"
+      ],
+      "answer": [
+        "No salí porque llovía"
+      ],
+      "hint": "Я не вийшов, бо йшов дощ.",
+      "why": "Причина — тло, тому *llovía*, а рішення не виходити — подія: *no salí*. *porque* стоїть у середині, перед причиною."
+    },
+    {
+      "id": "indefinido-imperfecto-25",
+      "type": "order",
+      "words": [
+        "Fuimos",
+        "tres",
+        "veces",
+        "a",
+        "la",
+        "playa"
+      ],
+      "answer": [
+        "Fuimos tres veces a la playa",
+        "Fuimos a la playa tres veces"
+      ],
+      "hint": "Ми тричі їздили на пляж.",
+      "why": "Кількість разів (*tres veces*) вимагає indefinido: *fuimos*, а не *íbamos*. Вираз *tres veces* може стояти одразу після дієслова або в кінці."
+    }
+  ]
+}

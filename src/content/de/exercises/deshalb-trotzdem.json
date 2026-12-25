@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "deshalb-trotzdem-1",
+      "type": "choice",
+      "q": "Ich bin müde, deshalb ___ ins Bett.",
+      "options": [
+        "gehe ich",
+        "ich gehe",
+        "ich gehen",
+        "gehen ich"
+      ],
+      "answer": 0,
+      "why": "*deshalb* займає перше місце, тому далі одразу дієслово: *deshalb gehe ich ins Bett*. *ich gehe* — український порядок «тому я йду»."
+    },
+    {
+      "id": "deshalb-trotzdem-2",
+      "type": "choice",
+      "q": "Es regnet, ___ gehen wir spazieren.",
+      "options": [
+        "trotzdem",
+        "aber",
+        "weil",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Дощ, а ми все одно гуляємо — *trotzdem*, і після нього одразу дієслово. Після *aber* і *denn* було б *wir gehen*, а після *weil* дієслово стояло б у кінці."
+    },
+    {
+      "id": "deshalb-trotzdem-3",
+      "type": "choice",
+      "q": "Mein Auto ist kaputt, ___ fahre ich mit dem Bus.",
+      "options": [
+        "deshalb",
+        "trotzdem",
+        "weil",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Автобус — наслідок поломки: *deshalb* («тому»). *trotzdem* («все одно») не пасує за змістом, а *weil* і *denn* вводять причину й мають інший порядок слів."
+    },
+    {
+      "id": "deshalb-trotzdem-4",
+      "type": "choice",
+      "q": "Zieh dich warm an, ___ wirst du krank.",
+      "options": [
+        "sonst",
+        "deshalb",
+        "weil",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Застереження «інакше захворієш» — *sonst*. *deshalb* («тому») означало б, що хворієш через теплий одяг, а *weil* і *denn* вводять причину й мають інший порядок слів."
+    },
+    {
+      "id": "deshalb-trotzdem-5",
+      "type": "choice",
+      "q": "Ich bin müde, ___ ich gehe jetzt ins Bett.",
+      "options": [
+        "und",
+        "deshalb",
+        "darum",
+        "dann"
+      ],
+      "answer": 0,
+      "why": "Після пропуску — підмет *ich*, а потім дієслово. Такий порядок можливий лише після *und*, яке місця не займає; *deshalb, darum* і *dann* потребують *gehe ich*."
+    },
+    {
+      "id": "deshalb-trotzdem-6",
+      "type": "choice",
+      "q": "Wir essen zuerst, ___ gehen wir ins Kino.",
+      "options": [
+        "danach",
+        "weil",
+        "sonst",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "*zuerst* («спочатку») чекає на «потім»: *danach*. *sonst* — «інакше», а після *weil* і *denn* порядок слів інший, і це була б причина."
+    },
+    {
+      "id": "deshalb-trotzdem-7",
+      "type": "choice",
+      "q": "Das Handy ist sehr teuer. Tom kauft es ___.",
+      "options": [
+        "trotzdem",
+        "weil",
+        "sonst",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Телефон дорогий, а Том усе одно його купує — *trotzdem*. Тут воно стоїть у середині, після дієслова й займенника. *sonst* — «інакше», а *weil* і *denn* («бо») стоять на початку речення з причиною, а не в кінці."
+    },
+    {
+      "id": "deshalb-trotzdem-8",
+      "type": "choice",
+      "q": "Ich bleibe heute zu Hause, ___ ich krank bin.",
+      "options": [
+        "weil",
+        "deshalb",
+        "denn",
+        "trotzdem"
+      ],
+      "answer": 0,
+      "why": "Хвороба — причина, а дієслово *bin* стоїть у кінці: це *weil*. Після *denn* було б *ich bin krank*, а *deshalb* вводить наслідок, не причину."
+    },
+    {
+      "id": "deshalb-trotzdem-9",
+      "type": "choice",
+      "q": "Ich bleibe heute zu Hause, ___ ich bin krank.",
+      "options": [
+        "denn",
+        "weil",
+        "deshalb",
+        "trotzdem"
+      ],
+      "answer": 0,
+      "why": "Причина, а порядок звичайний, *ich bin*, — це *denn*. *weil* поставило б *bin* у кінець, а після *deshalb* і *trotzdem* дієслово йшло б перед *ich*."
+    },
+    {
+      "id": "deshalb-trotzdem-10",
+      "type": "choice",
+      "q": "Lea hat morgen eine Prüfung. ___ lernt sie heute den ganzen Tag.",
+      "options": [
+        "Deswegen",
+        "Trotzdem",
+        "Sonst",
+        "Weil"
+      ],
+      "answer": 0,
+      "why": "Навчання — наслідок: *deswegen* («тому»), те саме, що *deshalb*. *Trotzdem* суперечить змісту, *Sonst* — «інакше», а після *Weil* дієслово було б у кінці."
+    },
+    {
+      "id": "deshalb-trotzdem-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Es regnet, aber wir gehen spazieren.",
+        "Es regnet, aber gehen wir spazieren.",
+        "Es regnet, trotzdem wir gehen spazieren.",
+        "Es regnet, trotzdem wir spazieren gehen."
+      ],
+      "answer": 0,
+      "why": "*aber* місця не займає: далі підмет і дієслово, *wir gehen*. *trotzdem* займає перше місце, тож після нього було б *gehen wir*."
+    },
+    {
+      "id": "deshalb-trotzdem-12",
+      "type": "choice",
+      "q": "Wir müssen jetzt gehen, sonst ___ den Zug.",
+      "options": [
+        "verpassen wir",
+        "wir verpassen",
+        "wir verpasst",
+        "verpasst wir"
+      ],
+      "answer": 0,
+      "why": "*sonst* («інакше») стоїть на першому місці, одразу за ним — дієслово: *sonst verpassen wir*. Для *wir* закінчення *-en*."
+    },
+    {
+      "id": "deshalb-trotzdem-13",
+      "type": "fill",
+      "q": "Ich habe Hunger, deshalb ___ (kochen) ich jetzt etwas.",
+      "answer": [
+        "koche"
+      ],
+      "why": "Після *deshalb* одразу дієслово: *koche ich*; для *ich* — закінчення *-e*."
+    },
+    {
+      "id": "deshalb-trotzdem-14",
+      "type": "fill",
+      "q": "Es ist schon spät, ___ arbeitet Anna noch.",
+      "answer": [
+        "trotzdem",
+        "dennoch"
+      ],
+      "why": "Пізно, а Анна все одно працює: *trotzdem*. Після нього одразу дієслово *arbeitet*, тому *aber* тут неможливе.",
+      "hint": "(все одно)"
+    },
+    {
+      "id": "deshalb-trotzdem-15",
+      "type": "fill",
+      "q": "Beeil dich, ___ kommst du zu spät!",
+      "answer": [
+        "sonst",
+        "ansonsten"
+      ],
+      "why": "Застереження «інакше запізнишся» — *sonst*, і одразу дієслово *kommst*.",
+      "hint": "(інакше)"
+    },
+    {
+      "id": "deshalb-trotzdem-16",
+      "type": "fill",
+      "q": "Das Restaurant war voll, ___ haben wir zu Hause gegessen.",
+      "answer": [
+        "deshalb",
+        "darum",
+        "deswegen",
+        "daher"
+      ],
+      "why": "Вечеря вдома — наслідок: «тому» — *deshalb*, *darum* або *deswegen*. Після нього одразу дієслово *haben*.",
+      "hint": "(тому)"
+    },
+    {
+      "id": "deshalb-trotzdem-17",
+      "type": "fill",
+      "q": "Zuerst machen wir die Hausaufgaben, dann ___ (spielen) wir Fußball.",
+      "answer": [
+        "spielen"
+      ],
+      "why": "*dann* займає перше місце, тож далі дієслово: *dann spielen wir*. Для *wir* — *-en*."
+    },
+    {
+      "id": "deshalb-trotzdem-18",
+      "type": "fill",
+      "q": "Er ist krank, trotzdem ___ (fahren) er heute zur Arbeit.",
+      "answer": [
+        "fährt"
+      ],
+      "why": "Після *trotzdem* одразу дієслово, а *fahren* для *er* змінює голосну: *fährt*."
+    },
+    {
+      "id": "deshalb-trotzdem-19",
+      "type": "fill",
+      "q": "Ich gehe heute nicht aus, ___ ich habe kein Geld.",
+      "answer": [
+        "denn"
+      ],
+      "why": "Далі причина, а порядок звичайний, *ich habe*, тому *denn*. *weil* поставило б *habe* в кінець.",
+      "hint": "(бо; denn чи weil?)"
+    },
+    {
+      "id": "deshalb-trotzdem-20",
+      "type": "order",
+      "words": [
+        "Deshalb",
+        "gehe",
+        "ich",
+        "heute",
+        "früh",
+        "ins",
+        "Bett"
+      ],
+      "answer": [
+        "Deshalb gehe ich heute früh ins Bett",
+        "Ich gehe deshalb heute früh ins Bett",
+        "Ich gehe heute deshalb früh ins Bett",
+        "Heute gehe ich deshalb früh ins Bett"
+      ],
+      "why": "*Deshalb* на першому місці — далі одразу дієслово. Або на початку підмет чи час, а *deshalb* — після дієслова.",
+      "hint": "Тому сьогодні я йду спати рано."
+    },
+    {
+      "id": "deshalb-trotzdem-21",
+      "type": "order",
+      "words": [
+        "Trotzdem",
+        "kaufe",
+        "ich",
+        "das",
+        "Handy"
+      ],
+      "answer": [
+        "Trotzdem kaufe ich das Handy",
+        "Ich kaufe das Handy trotzdem",
+        "Ich kaufe trotzdem das Handy",
+        "Das Handy kaufe ich trotzdem"
+      ],
+      "why": "Після *Trotzdem* — дієслово, а тоді підмет: *kaufe ich*. У середині речення *trotzdem* стоїть після дієслова.",
+      "hint": "Я все одно куплю цей телефон."
+    },
+    {
+      "id": "deshalb-trotzdem-22",
+      "type": "order",
+      "words": [
+        "Nimm",
+        "einen",
+        "Schirm",
+        "mit",
+        "sonst",
+        "wirst",
+        "du",
+        "nass"
+      ],
+      "answer": [
+        "Nimm einen Schirm mit, sonst wirst du nass"
+      ],
+      "why": "*sonst* відкриває друге речення, і після нього одразу дієслово: *sonst wirst du nass*.",
+      "hint": "Візьми парасольку, інакше намокнеш."
+    },
+    {
+      "id": "deshalb-trotzdem-23",
+      "type": "order",
+      "words": [
+        "Zuerst",
+        "frühstücke",
+        "ich",
+        "dann",
+        "gehe",
+        "ich",
+        "zur",
+        "Arbeit"
+      ],
+      "answer": [
+        "Zuerst frühstücke ich, dann gehe ich zur Arbeit",
+        "Ich frühstücke zuerst, dann gehe ich zur Arbeit"
+      ],
+      "why": "І *zuerst*, і *dann* займають перше місце у своєму реченні, тому після кожного — дієслово: *frühstücke ich*, *gehe ich*.",
+      "hint": "Спочатку я снідаю, потім іду на роботу."
+    }
+  ]
+}

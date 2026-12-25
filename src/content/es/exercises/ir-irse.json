@@ -1,0 +1,301 @@
+{
+  "questions": [
+    {
+      "id": "ir-irse-1",
+      "type": "choice",
+      "q": "Es muy tarde. ___, ¡hasta mañana!",
+      "options": [
+        "Me voy",
+        "Voy",
+        "Me va",
+        "Se voy"
+      ],
+      "answer": 0,
+      "hint": "(я йду звідси)",
+      "why": "Людина прощається й залишає місце, мети не названо: *irse* — *Me voy*. *Voy* без мети означало б «іду (до тебе)»; у *Me va* і *Se voy* займенник і форма різних осіб."
+    },
+    {
+      "id": "ir-irse-2",
+      "type": "choice",
+      "q": "Todos los días ___ al trabajo en metro.",
+      "options": [
+        "voy",
+        "me va",
+        "vas a",
+        "irme"
+      ],
+      "answer": 0,
+      "hint": "(я)",
+      "why": "Регулярний шлях, важлива мета (*al trabajo*): *ir a* — *voy*. *me va* поєднує різні особи; *vas a* дало б два *a* поспіль; *irme* — інфінітив."
+    },
+    {
+      "id": "ir-irse-3",
+      "type": "choice",
+      "q": "Ayer Pablo ___ de la fiesta a las once porque estaba cansado.",
+      "options": [
+        "se fue",
+        "fue",
+        "se fueron",
+        "me fui"
+      ],
+      "answer": 0,
+      "why": "«Пішов з вечірки» — залишив місце, *irse de*: *se fue de la fiesta*. *fue* без *se* з *de* + місце, яке залишають, не вживається; *se fueron* — множина, *me fui* — «я»."
+    },
+    {
+      "id": "ir-irse-4",
+      "type": "choice",
+      "q": "¡Marta, la cena está lista! — ¡Ya ___!",
+      "options": [
+        "voy",
+        "me voy",
+        "vas",
+        "me va"
+      ],
+      "answer": 0,
+      "hint": "(уже йду до столу)",
+      "why": "Марту кличуть до столу, і вона йде до того, хто кличе: *¡Ya voy!* *me voy* означало б «я вже йду звідси», а це протилежне; *vas* — «ти», *me va* — різні особи."
+    },
+    {
+      "id": "ir-irse-5",
+      "type": "choice",
+      "q": "¿Dónde está Lucía? — No está aquí, ___ a Barcelona y vuelve en agosto.",
+      "options": [
+        "se ha ido",
+        "ha irse",
+        "se ha ida",
+        "me he ido"
+      ],
+      "answer": 0,
+      "why": "Лусія поїхала, і тут її немає: *irse a* у perfecto — *se ha ido*. Після *haber* participio незмінне, тому не *ida*; *ha irse* містить інфінітив; *me he ido* — «я»."
+    },
+    {
+      "id": "ir-irse-6",
+      "type": "choice",
+      "q": "Chicos, ¿ya ___? Son solo las nueve.",
+      "options": [
+        "os vais",
+        "se vais",
+        "os van",
+        "nos vais"
+      ],
+      "answer": 0,
+      "why": "«Ви вже йдете?» до друзів — *vosotros*: займенник *os* і форма *vais*. В інших варіантах займенник і форма не збігаються в особі."
+    },
+    {
+      "id": "ir-irse-7",
+      "type": "choice",
+      "q": "Estoy cansada de este sitio. ¡___ de aquí!",
+      "options": [
+        "Vámonos",
+        "Vámosnos",
+        "Vamos nos",
+        "Vámonosla"
+      ],
+      "answer": 0,
+      "why": "«Ходімо звідси!» — готовий вираз *¡Vámonos!*: *vamos* втрачає *-s* перед *nos* і пишеться разом. *Vámosnos* зберігає зайву *-s*; окремо займенник не пишуть; *la* тут зайве."
+    },
+    {
+      "id": "ir-irse-8",
+      "type": "choice",
+      "q": "El año pasado ___ dos veces a Valencia de vacaciones.",
+      "options": [
+        "fuimos",
+        "nos fue",
+        "fuimos de",
+        "íbamos nos"
+      ],
+      "answer": 0,
+      "hint": "(ми)",
+      "why": "Дві поїздки, важлива мета: *ir a* — *fuimos a Valencia*. *nos fue* поєднує різні особи; *de a* поспіль неможливе; займенник після особової форми не ставлять."
+    },
+    {
+      "id": "ir-irse-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення: «Ана пішла з дому о восьмій».",
+      "options": [
+        "Ana se fue de casa a las ocho.",
+        "Ana fue de casa a las ocho.",
+        "Ana se fue en casa a las ocho.",
+        "Ana me fue de casa a las ocho."
+      ],
+      "answer": 0,
+      "why": "Залишити місце — *irse de*: *se fue de casa*. Без *se* з *de casa* речення хибне; *en* означає «де», а не «звідки»; *me* не відповідає підмету *Ana*."
+    },
+    {
+      "id": "ir-irse-10",
+      "type": "choice",
+      "q": "Mis vecinos ___ del barrio el mes pasado. Ahora viven en Málaga.",
+      "options": [
+        "se fueron",
+        "fueron",
+        "se fue",
+        "nos fuimos"
+      ],
+      "answer": 0,
+      "why": "Сусіди залишили район: *irse de* у минулому, «вони» — *se fueron*. *fueron* без *se* не означає «виїхали звідси»; *se fue* — однина, *nos fuimos* — «ми»."
+    },
+    {
+      "id": "ir-irse-11",
+      "type": "choice",
+      "q": "¿A qué hora ___ de la oficina? — A las seis.",
+      "options": [
+        "sales",
+        "vas",
+        "te sales a",
+        "vienes a"
+      ],
+      "answer": 0,
+      "hint": "(ти, виходити)",
+      "why": "«Виходиш з офісу» — *salir de*: *sales de la oficina*; можна було б сказати й *te vas*. *vas* без *te* з *de* не каже «йдеш звідти»; *a de* поспіль неможливе."
+    },
+    {
+      "id": "ir-irse-12",
+      "type": "fill",
+      "q": "Ya son las diez, Ana. ¿Cuándo ___ (irse) tú?",
+      "answer": [
+        "te vas"
+      ],
+      "hint": "(presente)",
+      "why": "*irse* з *tú*: займенник *te* + *vas*."
+    },
+    {
+      "id": "ir-irse-13",
+      "type": "fill",
+      "q": "Nosotros ___ (irse) mañana a las siete.",
+      "answer": [
+        "nos vamos"
+      ],
+      "hint": "(presente)",
+      "why": "*nosotros* — *nos vamos*: займенник відповідає підмету, не *se*."
+    },
+    {
+      "id": "ir-irse-14",
+      "type": "fill",
+      "q": "Los domingos mis hijos y yo ___ (ir) a la piscina.",
+      "answer": [
+        "vamos"
+      ],
+      "hint": "(presente)",
+      "why": "Регулярний шлях до мети — *ir a* без займенника: *vamos a la piscina*."
+    },
+    {
+      "id": "ir-irse-15",
+      "type": "fill",
+      "q": "Ayer yo me fui ___ la fiesta a medianoche.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(з вечірки)",
+      "why": "Місце, яке залишають, — з *de*: *irse de la fiesta*."
+    },
+    {
+      "id": "ir-irse-16",
+      "type": "fill",
+      "q": "Anoche Carlos ___ (irse) sin decir adiós.",
+      "answer": [
+        "se fue"
+      ],
+      "why": "«Пішов, не попрощавшись» — *irse*; indefinido третьої особи — *se fue*."
+    },
+    {
+      "id": "ir-irse-17",
+      "type": "fill",
+      "q": "¡Pablo, ven aquí! — ¡Ya ___!",
+      "answer": [
+        "voy"
+      ],
+      "hint": "(іду!)",
+      "why": "Відповідь на поклик — *¡Ya voy!*, без *me*: рух до того, хто кличе."
+    },
+    {
+      "id": "ir-irse-18",
+      "type": "fill",
+      "q": "Mi hermana ya no vive aquí: ___ ha ido a México.",
+      "answer": [
+        "se"
+      ],
+      "hint": "(займенник)",
+      "why": "*irse a* — «поїхати й залишити»: *se ha ido*. Займенник стоїть перед *haber*."
+    },
+    {
+      "id": "ir-irse-19",
+      "type": "fill",
+      "q": "¿Vosotros ya ___ (irse)? — Sí, es tarde.",
+      "answer": [
+        "os vais"
+      ],
+      "hint": "(presente)",
+      "why": "*vosotros* — займенник *os* і форма *vais*: *¿Ya os vais?*"
+    },
+    {
+      "id": "ir-irse-20",
+      "type": "order",
+      "words": [
+        "Me",
+        "voy",
+        "de",
+        "aquí"
+      ],
+      "answer": [
+        "Me voy de aquí"
+      ],
+      "hint": "Я йду звідси.",
+      "why": "*irse de* — залишити місце: *me voy de aquí*, займенник перед дієсловом."
+    },
+    {
+      "id": "ir-irse-21",
+      "type": "order",
+      "words": [
+        "Pablo",
+        "se",
+        "fue",
+        "de",
+        "casa",
+        "a",
+        "las",
+        "ocho"
+      ],
+      "answer": [
+        "Pablo se fue de casa a las ocho",
+        "A las ocho Pablo se fue de casa",
+        "Pablo se fue a las ocho de casa"
+      ],
+      "hint": "Пабло пішов з дому о восьмій.",
+      "why": "«Пішов з дому» — *se fue de casa*. Час може стояти в кінці, на початку або після дієслова."
+    },
+    {
+      "id": "ir-irse-22",
+      "type": "order",
+      "words": [
+        "Por",
+        "qué",
+        "te",
+        "vas",
+        "tan",
+        "pronto"
+      ],
+      "answer": [
+        "Por qué te vas tan pronto"
+      ],
+      "hint": "Чому ти йдеш так рано?",
+      "why": "Після питального слова — займенник і дієслово: *te vas*."
+    },
+    {
+      "id": "ir-irse-23",
+      "type": "order",
+      "words": [
+        "Los",
+        "lunes",
+        "voy",
+        "al",
+        "gimnasio"
+      ],
+      "answer": [
+        "Los lunes voy al gimnasio",
+        "Voy al gimnasio los lunes"
+      ],
+      "hint": "По понеділках я ходжу в спортзал.",
+      "why": "Регулярний шлях до мети — *ir a*, без *me*. *los lunes* — на початку або в кінці."
+    }
+  ]
+}

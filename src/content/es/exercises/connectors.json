@@ -1,0 +1,324 @@
+{
+  "questions": [
+    {
+      "id": "connectors-1",
+      "type": "choice",
+      "q": "___ llueve mucho, nos quedamos en casa.",
+      "options": [
+        "Como",
+        "Sino",
+        "Así que",
+        "Por eso"
+      ],
+      "answer": 0,
+      "why": "Причина стоїть на початку — *como*, «оскільки». *Así que* й *por eso* вводять наслідок, а дощ тут — причина; *sino* потребує заперечення."
+    },
+    {
+      "id": "connectors-2",
+      "type": "choice",
+      "q": "Mi coche no es rojo, ___ azul.",
+      "options": [
+        "pero",
+        "sino",
+        "así que",
+        "porque"
+      ],
+      "answer": 1,
+      "why": "«Не червоний, а синій»: друге замінює перше — *sino*. *pero* («але») не виправляє сказане, а лише додає, тому тут не підходить."
+    },
+    {
+      "id": "connectors-3",
+      "type": "choice",
+      "q": "Estoy muy cansada, ___ me voy a la cama.",
+      "options": [
+        "sino",
+        "como",
+        "así que",
+        "además de"
+      ],
+      "answer": 2,
+      "why": "Іти спати — наслідок утоми: *así que*, «тож». *como* стояло б перед причиною на початку речення."
+    },
+    {
+      "id": "connectors-4",
+      "type": "choice",
+      "q": "___ el piso es pequeño, me gusta mucho.",
+      "options": [
+        "Sino",
+        "Así que",
+        "Sin embargo",
+        "Aunque"
+      ],
+      "answer": 3,
+      "why": "«Хоча квартира мала» — *aunque*. *Sin embargo* («проте») з'єднує не дві частини одного речення, а два окремі, і стояло б перед *me gusta*."
+    },
+    {
+      "id": "connectors-5",
+      "type": "choice",
+      "q": "El restaurante es caro. ___, la comida no es muy buena.",
+      "options": [
+        "Sin embargo",
+        "Sino",
+        "Aunque",
+        "Porque"
+      ],
+      "answer": 0,
+      "why": "Нове речення, що суперечить очікуванню, починає *sin embargo*, «проте». *Aunque* і *porque* потребують другої частини, а *sino* — заперечення перед собою."
+    },
+    {
+      "id": "connectors-6",
+      "type": "choice",
+      "q": "No solo habla español, ___ también italiano.",
+      "options": [
+        "pero",
+        "sino",
+        "como",
+        "porque"
+      ],
+      "answer": 1,
+      "why": "«Не лише…, а й» — *no solo… sino también*. *pero* в цій парі не вживається, хоч українською теж можна сказати «але й»."
+    },
+    {
+      "id": "connectors-7",
+      "type": "choice",
+      "q": "Perdona por llegar tarde, ___ he perdido el autobús.",
+      "options": [
+        "sino",
+        "así que",
+        "es que",
+        "por"
+      ],
+      "answer": 2,
+      "why": "Виправдання в розмові — *es que*, «річ у тім, що». *así que* зробило б автобус наслідком запізнення, а після *por* не стоїть особове дієслово."
+    },
+    {
+      "id": "connectors-8",
+      "type": "choice",
+      "q": "No salimos ___ el frío.",
+      "options": [
+        "porque",
+        "como",
+        "sino",
+        "por"
+      ],
+      "answer": 3,
+      "why": "Після «через» іде іменник *el frío*, тому *por*. *porque* і *como* вимагають дієслова: *porque hace frío*."
+    },
+    {
+      "id": "connectors-9",
+      "type": "choice",
+      "q": "El hotel está cerca de la playa y, ___, es muy barato.",
+      "options": [
+        "además",
+        "sino",
+        "porque",
+        "como"
+      ],
+      "answer": 0,
+      "why": "Додаємо ще одну перевагу — *además*, «крім того». *porque* і *como* називають причину, а після *y* вони тут не мають сенсу."
+    },
+    {
+      "id": "connectors-10",
+      "type": "choice",
+      "q": "No hablo bien inglés, ___ lo entiendo.",
+      "options": [
+        "sino",
+        "pero",
+        "como",
+        "por"
+      ],
+      "answer": 1,
+      "why": "Перша частина лишається правдою, друга додає інше — *pero*. *sino* виправляло б сказане («не це, а те»), а тут виправляти нічого."
+    },
+    {
+      "id": "connectors-11",
+      "type": "choice",
+      "q": "Mañana tengo un examen, ___ no puedo salir esta noche.",
+      "options": [
+        "por",
+        "sino",
+        "por eso",
+        "como"
+      ],
+      "answer": 2,
+      "why": "Наслідок — *por eso*, «тому». Саме *por* стоїть перед іменником або інфінітивом, *sino* — після заперечення."
+    },
+    {
+      "id": "connectors-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Como no tengo coche, así que voy en autobús.",
+        "Así que no tengo coche, voy en autobús.",
+        "Sino no tengo coche, voy en autobús.",
+        "Como no tengo coche, voy en autobús."
+      ],
+      "answer": 3,
+      "why": "Причина на початку — *como*, і далі одразу головна думка. *así que* поруч із *como* зайве, а саме воно вводить наслідок, не причину."
+    },
+    {
+      "id": "connectors-13",
+      "type": "choice",
+      "q": "La casa no es grande, ___ es muy bonita.",
+      "options": [
+        "pero",
+        "sino",
+        "como",
+        "por"
+      ],
+      "answer": 0,
+      "why": "«Невелика, але гарна»: обидві думки правдиві — *pero*. *sino* підійшло б, якби друге замінювало перше: *no es grande, sino pequeña*."
+    },
+    {
+      "id": "connectors-14",
+      "type": "fill",
+      "q": "Yo no quiero té, ___ café.",
+      "answer": [
+        "sino"
+      ],
+      "hint": "(а)",
+      "why": "Українське «а» після заперечення — *sino*: одне відкидаємо, інше ставимо на його місце."
+    },
+    {
+      "id": "connectors-15",
+      "type": "fill",
+      "q": "___ no tengo dinero, este año no puedo viajar.",
+      "answer": [
+        "Como"
+      ],
+      "hint": "(оскільки)",
+      "why": "Причина стоїть на початку речення, тому *como*. *porque* звичайно йде після головної думки."
+    },
+    {
+      "id": "connectors-16",
+      "type": "fill",
+      "q": "___ la playa está lejos, vamos a pie.",
+      "answer": [
+        "Aunque"
+      ],
+      "hint": "(хоча)",
+      "why": "«Хоча далеко, йдемо пішки» — *aunque*. «Але» в другій частині вже не потрібне."
+    },
+    {
+      "id": "connectors-17",
+      "type": "fill",
+      "q": "Hoy es fiesta, ___ que las tiendas están cerradas.",
+      "answer": [
+        "así"
+      ],
+      "hint": "(тож)",
+      "why": "Наслідок — *así que*, «тож, отже», два окремі слова."
+    },
+    {
+      "id": "connectors-18",
+      "type": "fill",
+      "q": "No vamos a la playa ___ llueve mucho.",
+      "answer": [
+        "porque"
+      ],
+      "hint": "(бо)",
+      "why": "Причина стоїть після головної думки і має дієслово *llueve* — *porque*, одне слово без знака наголосу."
+    },
+    {
+      "id": "connectors-19",
+      "type": "fill",
+      "q": "Ayer no fuimos a la playa ___ la lluvia.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(через)",
+      "why": "Після «через» — іменник *la lluvia*, отже *por*. *porque* потребувало б дієслова: *porque llovía*."
+    },
+    {
+      "id": "connectors-20",
+      "type": "fill",
+      "q": "—¿Vienes al cine? —No puedo, ___ que tengo que estudiar.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(річ у тім, що)",
+      "why": "Виправдання чи пояснення відмови — *es que*. Воно м'якше за просте *porque*."
+    },
+    {
+      "id": "connectors-21",
+      "type": "fill",
+      "q": "No solo hemos comprado pan, ___ también fruta.",
+      "answer": [
+        "sino"
+      ],
+      "hint": "(а й)",
+      "why": "Пара *no solo… sino también* — «не лише…, а й». Після *sino* немає дієслова, тому *que* не потрібне."
+    },
+    {
+      "id": "connectors-22",
+      "type": "order",
+      "words": [
+        "Como",
+        "estoy",
+        "enfermo",
+        "no",
+        "voy",
+        "a",
+        "trabajar"
+      ],
+      "answer": [
+        "Como estoy enfermo no voy a trabajar"
+      ],
+      "hint": "Оскільки я хворий, я не йду на роботу.",
+      "why": "*Como* в значенні «оскільки» стоїть на початку, разом із причиною. На письмі після *enfermo* — кома."
+    },
+    {
+      "id": "connectors-23",
+      "type": "order",
+      "words": [
+        "Aunque",
+        "es",
+        "caro",
+        "lo",
+        "compro"
+      ],
+      "answer": [
+        "Aunque es caro lo compro",
+        "Lo compro aunque es caro"
+      ],
+      "hint": "Хоч він і дорогий, я його купую.",
+      "why": "Частина з *aunque* може стояти першою або другою. *pero* поруч із *aunque* не вживають."
+    },
+    {
+      "id": "connectors-24",
+      "type": "order",
+      "words": [
+        "No",
+        "es",
+        "mi",
+        "hermano",
+        "sino",
+        "mi",
+        "primo"
+      ],
+      "answer": [
+        "No es mi hermano sino mi primo"
+      ],
+      "hint": "Це не мій брат, а мій двоюрідний брат.",
+      "why": "«Не…, а…» — *no… sino…*, без другого *es*. На письмі перед *sino* — кома."
+    },
+    {
+      "id": "connectors-25",
+      "type": "order",
+      "words": [
+        "Es",
+        "tarde",
+        "así",
+        "que",
+        "tomamos",
+        "un",
+        "taxi"
+      ],
+      "answer": [
+        "Es tarde así que tomamos un taxi"
+      ],
+      "hint": "Уже пізно, тож ми беремо таксі.",
+      "why": "Спершу причина (*es tarde*), потім *así que* й наслідок. На письмі перед *así que* — кома."
+    }
+  ]
+}

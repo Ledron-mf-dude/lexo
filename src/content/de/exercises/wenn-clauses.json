@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "wenn-clauses-1",
+      "type": "choice",
+      "q": "Wenn ich Zeit habe, ___ Musik.",
+      "options": [
+        "höre ich",
+        "ich höre",
+        "ich hören",
+        "hören ich"
+      ],
+      "answer": 0,
+      "why": "Речення з *wenn* займає перше місце, тому після коми одразу йде дієслово, а потім підмет: *…, höre ich Musik.* *ich höre* — український порядок «я слухаю»; *hören* не узгоджене з *ich*."
+    },
+    {
+      "id": "wenn-clauses-2",
+      "type": "choice",
+      "q": "Ich rufe dich an, ___ ich zu Hause bin.",
+      "options": [
+        "wenn",
+        "wann",
+        "ob",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "«Коли буду вдома» — подія в майбутньому, тому *wenn*. *wann* лише питає про час (*Wann bist du zu Hause?*), *ob* — «чи», *dass* — «що»."
+    },
+    {
+      "id": "wenn-clauses-3",
+      "type": "choice",
+      "q": "___ es morgen regnet, bleiben wir zu Hause.",
+      "options": [
+        "Wenn",
+        "Wann",
+        "Dass",
+        "Dann"
+      ],
+      "answer": 0,
+      "why": "Дощ — умова: «якщо завтра піде дощ» — *wenn*. *Wann* — питальне слово, *Dass* — «що», а *Dann* («то») стоїть у головному реченні, після коми."
+    },
+    {
+      "id": "wenn-clauses-4",
+      "type": "choice",
+      "q": "Wenn es kalt ist, dann ___ mit dem Bus.",
+      "options": [
+        "fahre ich",
+        "ich fahre",
+        "ich fahren",
+        "fahren ich"
+      ],
+      "answer": 0,
+      "why": "Після *dann* одразу стоїть дієслово: *dann fahre ich*. Українське «то я їду» підштовхує до *dann ich fahre*, але так німецькою не кажуть."
+    },
+    {
+      "id": "wenn-clauses-5",
+      "type": "choice",
+      "q": "Wenn der Zug um acht ___, bin ich um neun zu Hause.",
+      "options": [
+        "ankommt",
+        "kommt an",
+        "an kommt",
+        "ankommen"
+      ],
+      "answer": 0,
+      "why": "Після *wenn* дієслово йде в кінець, і префікс знову пишемо разом: *ankommt*. *kommt an* — порядок простого речення, *ankommen* не узгоджене з *der Zug*."
+    },
+    {
+      "id": "wenn-clauses-6",
+      "type": "choice",
+      "q": "Wenn du ___, ruf mich bitte an.",
+      "options": [
+        "mitkommen willst",
+        "willst mitkommen",
+        "mit willst kommen",
+        "mitkommen will"
+      ],
+      "answer": 0,
+      "why": "У підрядному реченні відмінюване дієслово — останнє, після інфінітива: *mitkommen willst*. *willst mitkommen* — порядок простого речення, *will* — форма для *ich* і *er*."
+    },
+    {
+      "id": "wenn-clauses-7",
+      "type": "choice",
+      "q": "Weil der Bus nicht kommt, ___ zu Fuß.",
+      "options": [
+        "gehen wir",
+        "wir gehen",
+        "wir geht",
+        "geht wir"
+      ],
+      "answer": 0,
+      "why": "Підрядне з *weil* на початку теж займає перше місце, тому далі дієслово: *gehen wir zu Fuß*. *wir gehen* було б правильним лише на початку речення."
+    },
+    {
+      "id": "wenn-clauses-8",
+      "type": "choice",
+      "q": "Dass du Deutsch lernst, ___ toll.",
+      "options": [
+        "finde ich",
+        "ich finde",
+        "ich finden",
+        "finden ich"
+      ],
+      "answer": 0,
+      "why": "Речення з *dass* стоїть першим, тож після коми — дієслово, а тоді підмет: *finde ich toll*. Порядок *ich finde* можливий, коли головне речення перше: *Ich finde es toll, dass…*"
+    },
+    {
+      "id": "wenn-clauses-9",
+      "type": "choice",
+      "q": "Immer ___ ich spät Kaffee trinke, schlafe ich schlecht.",
+      "options": [
+        "wenn",
+        "wann",
+        "ob",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Подія повторюється: «щоразу, коли» — *immer wenn*. *wann* — лише в питаннях про час, *ob* — «чи», *dass* — «що»."
+    },
+    {
+      "id": "wenn-clauses-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Wenn du müde bist, kannst du schlafen.",
+        "Wenn du müde bist, du kannst schlafen.",
+        "Wenn du bist müde, kannst du schlafen.",
+        "Wenn müde du bist, kannst du schlafen."
+      ],
+      "answer": 0,
+      "why": "Дієслово підрядного — у кінці (*müde bist*), а головне речення починається з дієслова: *kannst du*. Біля коми зустрічаються два дієслова: *bist, kannst*."
+    },
+    {
+      "id": "wenn-clauses-11",
+      "type": "choice",
+      "q": "Wenn ich morgen fertig ___, rufe ich dich an.",
+      "options": [
+        "bin",
+        "war",
+        "bist",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Українською «коли я буду готовий», а в німецькому реченні з *wenn* про майбутнє вживаємо Präsens: *fertig bin*. *war* — минуле, *bist* — форма для *du*, а *sein* не відмінено."
+    },
+    {
+      "id": "wenn-clauses-12",
+      "type": "choice",
+      "q": "___ du Hunger hast, mach dir ein Brot.",
+      "options": [
+        "Wenn",
+        "Ob",
+        "Wann",
+        "Denn"
+      ],
+      "answer": 0,
+      "why": "«Якщо ти голодний» — умова, тому *wenn*. *ob* означає «чи», *wann* питає про час, а *denn* («бо») не починає підрядного речення."
+    },
+    {
+      "id": "wenn-clauses-13",
+      "type": "fill",
+      "q": "Wenn ich müde ___ (sein), gehe ich früh ins Bett.",
+      "answer": [
+        "bin"
+      ],
+      "why": "Підмет — *ich*, отже *bin*; після *wenn* дієслово стоїть у кінці підрядного: *wenn ich müde bin*."
+    },
+    {
+      "id": "wenn-clauses-14",
+      "type": "fill",
+      "q": "Wenn meine Oma uns besucht, ___ (kochen) sie immer Suppe.",
+      "answer": [
+        "kocht"
+      ],
+      "why": "Після підрядного одразу йде дієслово головного речення: *kocht sie*. Підмет *sie* (вона) — закінчення *-t*."
+    },
+    {
+      "id": "wenn-clauses-15",
+      "type": "fill",
+      "q": "___ das Wetter schön ist, fahren wir ans Meer.",
+      "answer": [
+        "Wenn",
+        "Falls"
+      ],
+      "why": "«Якщо погода гарна» — умова: *wenn*, дієслово *ist* у кінці. *Falls* («у разі якщо») теж правильне.",
+      "hint": "(якщо)"
+    },
+    {
+      "id": "wenn-clauses-16",
+      "type": "fill",
+      "q": "Wenn der Film spät ___ (aufhören), nehmen wir ein Taxi.",
+      "answer": [
+        "aufhört"
+      ],
+      "why": "У підрядному реченні відокремлюване дієслово пишемо разом у кінці: *der Film hört auf* → *wenn der Film spät aufhört*."
+    },
+    {
+      "id": "wenn-clauses-17",
+      "type": "fill",
+      "q": "Ruf mich bitte an, wenn du Hilfe ___ (brauchen).",
+      "answer": [
+        "brauchst"
+      ],
+      "why": "Головне речення тут перше, а після *wenn* дієслово однаково в кінці: *wenn du Hilfe brauchst*; для *du* — *-st*."
+    },
+    {
+      "id": "wenn-clauses-18",
+      "type": "fill",
+      "q": "Weil er morgen eine Prüfung hat, ___ (lernen) er heute den ganzen Tag.",
+      "answer": [
+        "lernt"
+      ],
+      "why": "Підрядне з *weil* стоїть першим, тож далі дієслово, а тоді підмет: *lernt er*. Для *er* — закінчення *-t*."
+    },
+    {
+      "id": "wenn-clauses-19",
+      "type": "fill",
+      "q": "Wenn man krank ist, ___ (müssen) man im Bett bleiben.",
+      "answer": [
+        "muss"
+      ],
+      "why": "Одразу після коми — відмінюване дієслово: *muss man*. *man* має форму третьої особи однини, а *müssen* там без *-t*: *muss*."
+    },
+    {
+      "id": "wenn-clauses-20",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "habe",
+        "lese",
+        "ich",
+        "ein",
+        "Buch"
+      ],
+      "answer": [
+        "Wenn ich Zeit habe, lese ich ein Buch",
+        "Ich lese ein Buch, wenn ich Zeit habe"
+      ],
+      "why": "Якщо *wenn* на початку, після коми йде дієслово: *lese ich*. Можна почати й з головного речення: *Ich lese ein Buch, wenn ich Zeit habe.*",
+      "hint": "Коли я маю час, я читаю книжку."
+    },
+    {
+      "id": "wenn-clauses-21",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "es",
+        "morgen",
+        "regnet",
+        "bleiben",
+        "wir",
+        "zu",
+        "Hause"
+      ],
+      "answer": [
+        "Wenn es morgen regnet, bleiben wir zu Hause",
+        "Wir bleiben zu Hause, wenn es morgen regnet",
+        "Wenn es regnet, bleiben wir morgen zu Hause",
+        "Wir bleiben morgen zu Hause, wenn es regnet",
+        "Morgen bleiben wir zu Hause, wenn es regnet"
+      ],
+      "why": "Дієслово *regnet* — у кінці підрядного, далі одразу *bleiben wir*. Слово *morgen* може стояти в будь-якій із двох частин.",
+      "hint": "Якщо завтра піде дощ, ми залишимося вдома."
+    },
+    {
+      "id": "wenn-clauses-22",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "es",
+        "regnet",
+        "dann",
+        "fahren",
+        "wir",
+        "mit",
+        "dem",
+        "Bus"
+      ],
+      "answer": [
+        "Wenn es regnet, dann fahren wir mit dem Bus"
+      ],
+      "why": "*dann* («то») відкриває головне речення, а одразу після нього — дієслово: *dann fahren wir*, а не *dann wir fahren*.",
+      "hint": "Якщо піде дощ, то ми поїдемо автобусом."
+    },
+    {
+      "id": "wenn-clauses-23",
+      "type": "order",
+      "words": [
+        "Weil",
+        "ich",
+        "krank",
+        "bin",
+        "gehe",
+        "ich",
+        "nicht",
+        "zur",
+        "Arbeit"
+      ],
+      "answer": [
+        "Weil ich krank bin, gehe ich nicht zur Arbeit",
+        "Ich gehe nicht zur Arbeit, weil ich krank bin"
+      ],
+      "why": "Після підрядного з *weil* на початку — дієслово, потім підмет: *gehe ich*. Якщо головне речення перше, у ньому звичайний порядок: *Ich gehe nicht zur Arbeit.*",
+      "hint": "Оскільки я хворий, я не йду на роботу."
+    },
+    {
+      "id": "wenn-clauses-24",
+      "type": "order",
+      "words": [
+        "Rufst",
+        "du",
+        "mich",
+        "an",
+        "wenn",
+        "du",
+        "zu",
+        "Hause",
+        "bist"
+      ],
+      "answer": [
+        "Rufst du mich an, wenn du zu Hause bist",
+        "Wenn du zu Hause bist, rufst du mich an"
+      ],
+      "why": "У питанні дієслово на початку: *Rufst du mich an*; після *wenn* дієслово *bist* — у кінці. Українське майбутнє «будеш» — німецький Präsens.",
+      "hint": "Ти подзвониш мені, коли будеш удома?"
+    }
+  ]
+}

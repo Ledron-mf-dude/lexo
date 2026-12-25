@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "lassen-1",
+      "type": "choice",
+      "q": "Tom ist kein Mechaniker. Er ___ sein Auto reparieren.",
+      "options": [
+        "lässt",
+        "lasst",
+        "lasse",
+        "last"
+      ],
+      "answer": 0,
+      "why": "Форма для *er* має умлаут: *er lässt*. *lasst* — форма для *ihr*, *lasse* — для *ich*. Машину ремонтує хтось інший, тому *lassen* + інфінітив."
+    },
+    {
+      "id": "lassen-2",
+      "type": "choice",
+      "q": "Meine Uhr ist kaputt. Ich lasse sie morgen ___.",
+      "options": [
+        "reparieren",
+        "zu reparieren",
+        "repariert",
+        "repariere"
+      ],
+      "answer": 0,
+      "why": "Після *lassen* — інфінітив без *zu*, у кінці: *lasse … reparieren*. *zu* зайве, як і після модальних дієслів, а *repariert* — Partizip II."
+    },
+    {
+      "id": "lassen-3",
+      "type": "choice",
+      "q": "Bitte lass ___ schlafen, ich bin so müde!",
+      "options": [
+        "mich",
+        "mir",
+        "ich",
+        "mein"
+      ],
+      "answer": 0,
+      "why": "Після *lassen* людина стоїть в Akkusativ: *lass mich schlafen*. Українське «дай мені» підказує *mir*, але це помилка."
+    },
+    {
+      "id": "lassen-4",
+      "type": "choice",
+      "q": "Es ist schon spät, Anna. ___ nach Hause gehen!",
+      "options": [
+        "Lass uns",
+        "Lass wir",
+        "Lassen uns",
+        "Lasst euch"
+      ],
+      "answer": 0,
+      "why": "«Ходімо» до однієї людини — *Lass uns* + інфінітив. *wir* тут не підмет, тож потрібен Akkusativ *uns*, а *lassen* — не форма наказу до Анни."
+    },
+    {
+      "id": "lassen-5",
+      "type": "choice",
+      "q": "Ich gehe zum Friseur und ___.",
+      "options": [
+        "lasse mir die Haare schneiden",
+        "schneide mir die Haare",
+        "lasse mich die Haare zu schneiden",
+        "lasse mir die Haare geschnitten"
+      ],
+      "answer": 0,
+      "why": "Стриже перукар, тому *lassen* + інфінітив: *lasse mir die Haare schneiden*. *schneide mir die Haare* означало б, що ви стрижете себе самі, а *zu* і Partizip II після *lassen* не ставлять."
+    },
+    {
+      "id": "lassen-6",
+      "type": "choice",
+      "q": "Wo ist dein Handy? — Ich habe es zu Hause ___.",
+      "options": [
+        "gelassen",
+        "geblieben",
+        "gelasst",
+        "lassen"
+      ],
+      "answer": 0,
+      "why": "«Залишив» — *hat gelassen*. *geblieben* — від *bleiben* «залишитися самому», і воно має *sein*; форми *gelasst* немає."
+    },
+    {
+      "id": "lassen-7",
+      "type": "choice",
+      "q": "Heute ___ ich zu Hause, denn ich bin krank.",
+      "options": [
+        "bleibe",
+        "lasse",
+        "verlasse",
+        "lässt"
+      ],
+      "answer": 0,
+      "why": "«Залишатися» самому — *bleiben*. *lassen* потребує додатка: *Ich lasse das Auto zu Hause*, а *verlassen* — «покидати»."
+    },
+    {
+      "id": "lassen-8",
+      "type": "choice",
+      "q": "Was bedeutet: „Olena lässt ihre Wohnung putzen“?",
+      "options": [
+        "Хтось інший прибирає квартиру Олени.",
+        "Олена сама прибирає квартиру.",
+        "Олена не дозволяє прибирати квартиру.",
+        "Олена покидає квартиру."
+      ],
+      "answer": 0,
+      "why": "*lassen* + інфінітив — «доручити комусь»: прибирає інша людина. Якби Олена прибирала сама, було б *Olena putzt ihre Wohnung*."
+    },
+    {
+      "id": "lassen-9",
+      "type": "choice",
+      "q": "Die Eltern lassen ___ Sohn am Wochenende lange schlafen.",
+      "options": [
+        "ihren",
+        "ihrem",
+        "ihr",
+        "ihre"
+      ],
+      "answer": 0,
+      "why": "Той, кому дозволяють, — в Akkusativ: *der Sohn → ihren Sohn*. Українське «дозволяють синові» веде до *ihrem*, але *lassen* не бере Dativ."
+    },
+    {
+      "id": "lassen-10",
+      "type": "choice",
+      "q": "Mein Computer ist kaputt, ich muss ihn ___.",
+      "options": [
+        "reparieren lassen",
+        "lassen reparieren",
+        "reparieren gelassen",
+        "zu reparieren lassen"
+      ],
+      "answer": 0,
+      "why": "Після *muss* обидва дієслова в кінці: спершу *reparieren*, а останнім — *lassen*. *zu* зайве, а *gelassen* після модального дієслова не буває."
+    },
+    {
+      "id": "lassen-11",
+      "type": "choice",
+      "q": "Max und Lea, ___ uns jetzt anfangen!",
+      "options": [
+        "lasst",
+        "lasse",
+        "lässt",
+        "lassen"
+      ],
+      "answer": 0,
+      "why": "Звертаємося до двох друзів (*ihr*), тому *lasst uns*. *lässt* — форма для *er*, *lassen* — для *wir* або *Sie*, а не наказ друзям."
+    },
+    {
+      "id": "lassen-12",
+      "type": "choice",
+      "q": "Er ___ das Haus jeden Morgen um sieben und fährt zur Arbeit.",
+      "options": [
+        "verlässt",
+        "bleibt",
+        "lasst",
+        "gelassen"
+      ],
+      "answer": 0,
+      "why": "«Виходить із дому» — *das Haus verlassen*, форма *er verlässt*. *bleibt* — «залишається», а *gelassen* — Partizip II і без *hat* не стоїть."
+    },
+    {
+      "id": "lassen-13",
+      "type": "fill",
+      "q": "___ (lassen) du deinen Hund oft allein?",
+      "answer": [
+        "Lässt"
+      ],
+      "why": "У формі *du* — умлаут: *du lässt*. Тут це «залишати»: *den Hund allein lassen*."
+    },
+    {
+      "id": "lassen-14",
+      "type": "fill",
+      "q": "Meine Schwester ___ (lassen) mich nie mit ihrem Fahrrad fahren.",
+      "answer": [
+        "lässt"
+      ],
+      "why": "*Meine Schwester* = *sie*, тому *lässt*. Значення — «дозволяти»: *mich … fahren lassen*."
+    },
+    {
+      "id": "lassen-15",
+      "type": "fill",
+      "q": "Ich habe meinen Schlüssel im Büro ___ (lassen).",
+      "answer": [
+        "gelassen"
+      ],
+      "why": "Perfekt зі значенням «залишити»: *hat gelassen*. Partizip II закінчується на *-en*."
+    },
+    {
+      "id": "lassen-16",
+      "type": "fill",
+      "q": "Lass ___ (wir) heute Abend Pizza essen!",
+      "answer": [
+        "uns"
+      ],
+      "why": "«Давай…» — *Lass uns* + інфінітив. Після *lass* стоїть Akkusativ: *wir → uns*."
+    },
+    {
+      "id": "lassen-17",
+      "type": "fill",
+      "q": "Frau Klein lässt ___ beim Friseur die Haare schneiden.",
+      "answer": [
+        "sich"
+      ],
+      "why": "Стрижуть саме її, тому з *Frau Klein* — зворотне *sich*: *sich die Haare schneiden lassen*.",
+      "hint": "(собі)"
+    },
+    {
+      "id": "lassen-18",
+      "type": "fill",
+      "q": "Lass ___ (er) doch spielen! Er hat heute keine Hausaufgaben.",
+      "answer": [
+        "ihn"
+      ],
+      "why": "Людина після *lassen* — в Akkusativ: *er → ihn*. *ihm* було б Dativ, як в українській «дай йому»."
+    },
+    {
+      "id": "lassen-19",
+      "type": "fill",
+      "q": "Ich komme nicht mit, ich ___ zu Hause.",
+      "answer": [
+        "bleibe"
+      ],
+      "why": "Додатка немає: лишаюся я сам, тому *bleiben*. *lasse* потребувало б того, що я залишаю.",
+      "hint": "(lassen чи bleiben?)"
+    },
+    {
+      "id": "lassen-20",
+      "type": "order",
+      "words": [
+        "Wo",
+        "lässt",
+        "du",
+        "dein",
+        "Auto",
+        "reparieren"
+      ],
+      "answer": [
+        "Wo lässt du dein Auto reparieren"
+      ],
+      "why": "*lässt* — на другому місці, інфінітив *reparieren* без *zu* — у кінці.",
+      "hint": "Де ти ремонтуєш машину (у якого майстра)?"
+    },
+    {
+      "id": "lassen-21",
+      "type": "order",
+      "words": [
+        "Lass",
+        "uns",
+        "ins",
+        "Kino",
+        "gehen"
+      ],
+      "answer": [
+        "Lass uns ins Kino gehen"
+      ],
+      "why": "Пропозиція — *Lass uns*, далі місце, а інфінітив *gehen* — у кінці.",
+      "hint": "Ходімо в кіно!"
+    },
+    {
+      "id": "lassen-22",
+      "type": "order",
+      "words": [
+        "Lassen",
+        "Sie",
+        "mich",
+        "bitte",
+        "schlafen"
+      ],
+      "answer": [
+        "Lassen Sie mich bitte schlafen",
+        "Bitte lassen Sie mich schlafen"
+      ],
+      "why": "Ввічливий наказ — *Lassen Sie*, людина — в Akkusativ (*mich*), інфінітив — у кінці. *Bitte* може стояти й на початку.",
+      "hint": "Дайте мені, будь ласка, поспати."
+    },
+    {
+      "id": "lassen-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "lässt",
+        "sich",
+        "die",
+        "Haare",
+        "schneiden"
+      ],
+      "answer": [
+        "Er lässt sich die Haare schneiden"
+      ],
+      "why": "Після *lässt* — *sich*, потім *die Haare*, а в кінці — *schneiden*.",
+      "hint": "Він стрижеться (у перукаря)."
+    },
+    {
+      "id": "lassen-24",
+      "type": "order",
+      "words": [
+        "Wir",
+        "müssen",
+        "die",
+        "Heizung",
+        "reparieren",
+        "lassen"
+      ],
+      "answer": [
+        "Wir müssen die Heizung reparieren lassen",
+        "Die Heizung müssen wir reparieren lassen"
+      ],
+      "why": "З модальним дієсловом *lassen* — у самому кінці, після *reparieren*.",
+      "hint": "Нам треба викликати майстра, щоб полагодив опалення."
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "questions": [
+    {
+      "id": "indefinite-pronouns-1",
+      "type": "choice",
+      "q": "Hallo? Ist hier ___?",
+      "options": [
+        "jemand",
+        "etwas",
+        "alles",
+        "jemandem"
+      ],
+      "answer": 0,
+      "why": "Питаємо про людину — *jemand*. *etwas* і *alles* — про речі, а *jemandem* — Dativ («комусь»); тут це підмет, тобто Nominativ.",
+      "hint": "(хтось)"
+    },
+    {
+      "id": "indefinite-pronouns-2",
+      "type": "choice",
+      "q": "Niemand ___.",
+      "options": [
+        "hat mich gefragt",
+        "hat mich nicht gefragt",
+        "haben mich gefragt",
+        "hat mich kein gefragt"
+      ],
+      "answer": 0,
+      "why": "*Niemand* уже заперечує все речення, тому *nicht* зайве, хоч українською «ніхто не питав». Дієслово — в однині: *hat*.",
+      "hint": "Мене ніхто не питав."
+    },
+    {
+      "id": "indefinite-pronouns-3",
+      "type": "choice",
+      "q": "___ sind schon da, wir können anfangen.",
+      "options": [
+        "Alle",
+        "Alles",
+        "Jemand",
+        "Niemand"
+      ],
+      "answer": 0,
+      "why": "*sind* — множина, ідеться про людей: *Alle*. *Alles* («усе»), *Jemand* і *Niemand* вимагають однини: *ist*."
+    },
+    {
+      "id": "indefinite-pronouns-4",
+      "type": "choice",
+      "q": "Mach dir keine Sorgen, ___ ist in Ordnung.",
+      "options": [
+        "alles",
+        "alle",
+        "allen",
+        "einige"
+      ],
+      "answer": 0,
+      "why": "«Усе гаразд» — про справи, дієслово в однині *ist*: *alles*. *alle* означає «усі» й потребує *sind*."
+    },
+    {
+      "id": "indefinite-pronouns-5",
+      "type": "choice",
+      "q": "Hast du Hunger? — Ja, ich habe heute noch ___ gegessen.",
+      "options": [
+        "nichts",
+        "niemand",
+        "nicht etwas",
+        "nichts nicht"
+      ],
+      "answer": 0,
+      "why": "Їжа — річ, відповідь заперечна: *noch nichts*. *nicht etwas* німецькою зливається в *nichts*, а друге заперечення *nicht* зайве."
+    },
+    {
+      "id": "indefinite-pronouns-6",
+      "type": "choice",
+      "q": "Ich bin neu in der Stadt und kenne ___.",
+      "options": [
+        "niemanden",
+        "niemandem",
+        "niemands",
+        "nicht jemanden"
+      ],
+      "answer": 0,
+      "why": "*kennen* + Akkusativ: *niemanden*. *niemandem* — Dativ («нікому»), а «не + хтось» — це одне слово *niemand*."
+    },
+    {
+      "id": "indefinite-pronouns-7",
+      "type": "choice",
+      "q": "Lea ist nicht allein im Café, sie spricht mit ___.",
+      "options": [
+        "jemandem",
+        "jemanden",
+        "alles",
+        "jemands"
+      ],
+      "answer": 0,
+      "why": "Після *mit* — Dativ: *jemandem*, із *-m*, як у *dem*. *jemanden* — Akkusativ, а *alles* — про речі."
+    },
+    {
+      "id": "indefinite-pronouns-8",
+      "type": "choice",
+      "q": "___ Kinder in der Klasse lernen Deutsch.",
+      "options": [
+        "Alle",
+        "Alles",
+        "Alle die",
+        "Allen"
+      ],
+      "answer": 0,
+      "why": "Перед іменником у множині — *alle*, без артикля *die*. *Alles* стоїть саме й означає «усе», *Allen* — Dativ."
+    },
+    {
+      "id": "indefinite-pronouns-9",
+      "type": "choice",
+      "q": "Möchten Sie Wasser? — Nein, ich möchte lieber etwas ___.",
+      "options": [
+        "anderes",
+        "anders",
+        "andere",
+        "ander"
+      ],
+      "answer": 0,
+      "why": "«Щось інше» — *etwas anderes*. *anders* — «інакше», воно описує дію: *Ich mache das anders.*"
+    },
+    {
+      "id": "indefinite-pronouns-10",
+      "type": "choice",
+      "q": "Was hast du am Wochenende gemacht? — Ach, nichts ___.",
+      "options": [
+        "Besonderes",
+        "besonders",
+        "Besondere",
+        "besonderen"
+      ],
+      "answer": 0,
+      "why": "Готова фраза *nichts Besonderes* («нічого особливого»): прикметник з великої літери й на *-es*. *besonders* — «особливо»."
+    },
+    {
+      "id": "indefinite-pronouns-11",
+      "type": "choice",
+      "q": "Er hat niemandem ___ gesagt.",
+      "options": [
+        "etwas",
+        "nicht",
+        "kein",
+        "niemand"
+      ],
+      "answer": 0,
+      "why": "«Нікому нічого не сказав»: у німецькій заперечне лише одне слово, *niemandem*, тому «нічого» стає *etwas*. *nicht* було б другим запереченням.",
+      "hint": "Він нікому нічого не сказав."
+    },
+    {
+      "id": "indefinite-pronouns-12",
+      "type": "choice",
+      "q": "Ich bleibe nur ___ Tage in Köln.",
+      "options": [
+        "ein paar",
+        "etwas",
+        "alles",
+        "ein Paar"
+      ],
+      "answer": 0,
+      "why": "«Кілька днів» — *ein paar Tage*, з малої. *ein Paar* з великої — це пара: *ein Paar Schuhe*. *etwas* перед іменником — «трохи», не про дні.",
+      "hint": "(кілька)"
+    },
+    {
+      "id": "indefinite-pronouns-13",
+      "type": "choice",
+      "q": "Wo ist meine Brille? Sie muss ___ hier liegen.",
+      "options": [
+        "irgendwo",
+        "irgendwann",
+        "irgendjemand",
+        "irgendetwas"
+      ],
+      "answer": 0,
+      "why": "Питання про місце — *irgendwo* («десь»). *irgendwann* — «колись», *irgendjemand* — «хто-небудь», *irgendetwas* — «що-небудь»."
+    },
+    {
+      "id": "indefinite-pronouns-14",
+      "type": "fill",
+      "q": "Es ist dunkel, ich sehe ___.",
+      "answer": [
+        "nichts"
+      ],
+      "why": "«Нічого не бачу» — *Ich sehe nichts*, одне заперечення без *nicht*.",
+      "hint": "(нічого)"
+    },
+    {
+      "id": "indefinite-pronouns-15",
+      "type": "fill",
+      "q": "___ hat angerufen, aber ich weiß nicht, wer.",
+      "answer": [
+        "Jemand",
+        "Irgendjemand"
+      ],
+      "why": "Телефонувала людина, але невідомо яка: *Jemand*. Дієслово в однині — *hat*. *Irgendjemand* теж правильно.",
+      "hint": "(хтось)"
+    },
+    {
+      "id": "indefinite-pronouns-16",
+      "type": "fill",
+      "q": "Alle ___ (haben) das Buch schon gelesen.",
+      "answer": [
+        "haben"
+      ],
+      "why": "*Alle* — «усі», множина, тому *haben*. Однина була б після *alles* або *jemand*."
+    },
+    {
+      "id": "indefinite-pronouns-17",
+      "type": "fill",
+      "q": "Alles ___ (sein) gestern sehr teuer.",
+      "answer": [
+        "war"
+      ],
+      "why": "*Alles* — однина, а *gestern* показує минуле: *war*.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "indefinite-pronouns-18",
+      "type": "fill",
+      "q": "Ich möchte dir ___ zeigen. Hast du kurz Zeit?",
+      "answer": [
+        "etwas",
+        "was",
+        "irgendetwas"
+      ],
+      "why": "Показати хочуть якусь річ — *etwas*. У розмові кажуть також *was*.",
+      "hint": "(щось)"
+    },
+    {
+      "id": "indefinite-pronouns-19",
+      "type": "fill",
+      "q": "Kennst du hier ___? — Ja, den Mann am Fenster.",
+      "answer": [
+        "jemanden",
+        "jemand"
+      ],
+      "why": "*kennen* + Akkusativ: *jemanden*. У розмові закінчення часто відпадає, тому *jemand* теж зараховано.",
+      "hint": "(когось)"
+    },
+    {
+      "id": "indefinite-pronouns-20",
+      "type": "order",
+      "words": [
+        "Niemand",
+        "hat",
+        "mir",
+        "geholfen"
+      ],
+      "answer": [
+        "Niemand hat mir geholfen",
+        "Mir hat niemand geholfen"
+      ],
+      "why": "*Niemand* — підмет, дієслово *hat* — друге, *geholfen* — у кінці. *nicht* не потрібне.",
+      "hint": "Мені ніхто не допоміг."
+    },
+    {
+      "id": "indefinite-pronouns-21",
+      "type": "order",
+      "words": [
+        "Möchtest",
+        "du",
+        "etwas",
+        "trinken"
+      ],
+      "answer": [
+        "Möchtest du etwas trinken"
+      ],
+      "why": "Питання починається з *Möchtest*; *etwas* стоїть перед інфінітивом *trinken*.",
+      "hint": "Хочеш чогось випити?"
+    },
+    {
+      "id": "indefinite-pronouns-22",
+      "type": "order",
+      "words": [
+        "Sind",
+        "alle",
+        "Gäste",
+        "schon",
+        "da"
+      ],
+      "answer": [
+        "Sind alle Gäste schon da"
+      ],
+      "why": "*alle Gäste* — множина без артикля, тому дієслово *Sind*.",
+      "hint": "Усі гості вже тут?"
+    },
+    {
+      "id": "indefinite-pronouns-23",
+      "type": "order",
+      "words": [
+        "Hat",
+        "jemand",
+        "meinen",
+        "Schlüssel",
+        "gesehen"
+      ],
+      "answer": [
+        "Hat jemand meinen Schlüssel gesehen"
+      ],
+      "why": "*jemand* — підмет в однині: *Hat*; Partizip II *gesehen* — у кінці.",
+      "hint": "Хтось бачив мій ключ?"
+    },
+    {
+      "id": "indefinite-pronouns-24",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "nichts",
+        "gesagt"
+      ],
+      "answer": [
+        "Warum hast du nichts gesagt"
+      ],
+      "why": "*nichts* стоїть перед Partizip II і вже є запереченням, тому *nicht* не додаємо.",
+      "hint": "Чому ти нічого не сказав?"
+    }
+  ]
+}

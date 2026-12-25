@@ -1,0 +1,319 @@
+{
+  "questions": [
+    {
+      "id": "word-order-middle-1",
+      "type": "choice",
+      "q": "Яке речення має звичайний порядок «час → спосіб → місце»?",
+      "options": [
+        "Ich fahre morgen mit dem Bus zur Arbeit.",
+        "Ich fahre zur Arbeit mit dem Bus morgen.",
+        "Ich fahre mit dem Bus zur Arbeit morgen.",
+        "Ich morgen fahre mit dem Bus zur Arbeit."
+      ],
+      "answer": 0,
+      "why": "*morgen* (час) → *mit dem Bus* (спосіб) → *zur Arbeit* (місце). Напрямок стоїть у кінці, а *Ich morgen fahre* порушує й головне правило: дієслово має бути другим."
+    },
+    {
+      "id": "word-order-middle-2",
+      "type": "choice",
+      "q": "Wir möchten ___ gehen.",
+      "options": [
+        "heute Abend ins Kino",
+        "ins Kino heute Abend",
+        "Kino heute Abend ins",
+        "ins heute Abend Kino"
+      ],
+      "answer": 0,
+      "why": "Час перед місцем: *heute Abend* → *ins Kino*, а інфінітив *gehen* — у кінці. *ins Kino heute Abend* повторює вільний український порядок."
+    },
+    {
+      "id": "word-order-middle-3",
+      "type": "choice",
+      "q": "Der Deutschkurs beginnt ___.",
+      "options": [
+        "morgen um neun",
+        "um neun morgen",
+        "um morgen neun",
+        "neun Uhr morgen um"
+      ],
+      "answer": 0,
+      "why": "Загальніший час (*morgen*) іде перед точнішим (*um neun*). Прийменник *um* завжди стоїть просто перед годиною."
+    },
+    {
+      "id": "word-order-middle-4",
+      "type": "choice",
+      "q": "Ich habe ___ getroffen.",
+      "options": [
+        "ihn gestern im Park",
+        "gestern im Park ihn",
+        "im Park gestern ihn",
+        "im Park ihn gestern"
+      ],
+      "answer": 0,
+      "why": "Займенник *ihn* стоїть одразу після *habe*, далі час (*gestern*) і місце (*im Park*). У кінці середини речення займенник не ставлять."
+    },
+    {
+      "id": "word-order-middle-5",
+      "type": "choice",
+      "q": "Ich gehe heute ___.",
+      "options": [
+        "nicht zur Arbeit",
+        "zur Arbeit nicht",
+        "zur nicht Arbeit",
+        "nicht Arbeit zur"
+      ],
+      "answer": 0,
+      "why": "Коли заперечуємо все речення, *nicht* стоїть після часу й перед місцем: *heute nicht zur Arbeit*. Прийменник від іменника не відриваємо."
+    },
+    {
+      "id": "word-order-middle-6",
+      "type": "choice",
+      "q": "Hast du den Film gesehen? — Nein, ich habe ___.",
+      "options": [
+        "ihn noch nicht gesehen",
+        "noch nicht ihn gesehen",
+        "ihn gesehen noch nicht",
+        "nicht noch ihn gesehen"
+      ],
+      "answer": 0,
+      "why": "Займенник *ihn* — одразу після дієслова, *noch nicht* — перед Partizip II, а *gesehen* — в самому кінці."
+    },
+    {
+      "id": "word-order-middle-7",
+      "type": "choice",
+      "q": "Mit dem Fahrrad ___ zur Schule.",
+      "options": [
+        "fährt Lea jeden Tag",
+        "Lea fährt jeden Tag",
+        "jeden Tag Lea fährt",
+        "jeden Tag fährt Lea"
+      ],
+      "answer": 0,
+      "why": "Перше місце вже зайняте (*Mit dem Fahrrad*), тому далі одразу дієслово, потім підмет і час. *jeden Tag fährt* дало б дві частини перед дієсловом."
+    },
+    {
+      "id": "word-order-middle-8",
+      "type": "choice",
+      "q": "Ich bringe ___ in die Werkstatt.",
+      "options": [
+        "das Auto morgen",
+        "morgen in das Auto",
+        "das morgen Auto",
+        "Auto das morgen"
+      ],
+      "answer": 0,
+      "why": "Відомий додаток *das Auto* стоїть перед часом, а напрямок *in die Werkstatt* — у кінці. Артикль від іменника не відривається."
+    },
+    {
+      "id": "word-order-middle-9",
+      "type": "choice",
+      "q": "Er ruft ___ nicht an.",
+      "options": [
+        "mich heute",
+        "heute mich",
+        "heute ich",
+        "ich heute"
+      ],
+      "answer": 0,
+      "why": "Займенник *mich* іде одразу після дієслова, перед часом, а *nicht* — після часу перед префіксом *an*. *ich* — Nominativ, тут потрібен додаток."
+    },
+    {
+      "id": "word-order-middle-10",
+      "type": "choice",
+      "q": "Яке речення означає «Я прийду не сьогодні, а завтра»?",
+      "options": [
+        "Ich komme nicht heute, sondern morgen.",
+        "Ich komme heute, nicht morgen.",
+        "Ich nicht komme heute, sondern morgen.",
+        "Nicht ich komme heute, sondern morgen."
+      ],
+      "answer": 0,
+      "why": "Заперечуємо одне слово, тому *nicht* стоїть просто перед *heute*, а виправлення починається з *sondern*. *Nicht ich* заперечувало б особу: «не я, а хтось інший», а *heute, nicht morgen* — навпаки, «сьогодні, а не завтра»."
+    },
+    {
+      "id": "word-order-middle-11",
+      "type": "choice",
+      "q": "Wir haben ___ gefrühstückt.",
+      "options": [
+        "heute mit Oma im Garten",
+        "im Garten mit Oma heute",
+        "mit Oma im Garten heute",
+        "im heute Garten mit Oma"
+      ],
+      "answer": 0,
+      "why": "Час (*heute*) → спосіб, з ким (*mit Oma*) → місце (*im Garten*). Час ближче до дієслова, місце — ближче до кінця.",
+      "hint": "звичайний порядок"
+    },
+    {
+      "id": "word-order-middle-12",
+      "type": "choice",
+      "q": "До якої групи належить *mit dem Zug* у реченні *Ich fahre am Montag mit dem Zug nach Wien*?",
+      "options": [
+        "спосіб (modal)",
+        "час (temporal)",
+        "місце (lokal)",
+        "причина (kausal)"
+      ],
+      "answer": 0,
+      "why": "*mit dem Zug* відповідає на питання «як? чим?» (*wie? womit?*), тому стоїть між часом *am Montag* і місцем *nach Wien*."
+    },
+    {
+      "id": "word-order-middle-13",
+      "type": "fill",
+      "q": "Ich fahre heute ___ mit dem Auto, ich nehme den Bus.",
+      "answer": [
+        "nicht"
+      ],
+      "why": "Заперечуємо спосіб: *nicht* стоїть після часу *heute* і перед *mit dem Auto*. *kein* тут неможливе, бо далі прийменник.",
+      "hint": "(заперечення)"
+    },
+    {
+      "id": "word-order-middle-14",
+      "type": "fill",
+      "q": "Der Termin ist am Montag ___ zehn Uhr.",
+      "answer": [
+        "um"
+      ],
+      "why": "Спершу день (*am Montag*), потім точніший час — година з прийменником *um*.",
+      "hint": "(о котрій?)"
+    },
+    {
+      "id": "word-order-middle-15",
+      "type": "fill",
+      "q": "Lea ist krank. Tom besucht ___ heute Abend.",
+      "answer": [
+        "sie"
+      ],
+      "why": "*Lea* — «вона», додаток в Akkusativ — *sie*. Займенник стоїть одразу після дієслова, перед часом *heute Abend*.",
+      "hint": "(її)"
+    },
+    {
+      "id": "word-order-middle-16",
+      "type": "fill",
+      "q": "Morgen ___ (fahren) wir mit dem Zug nach Hamburg.",
+      "answer": [
+        "fahren"
+      ],
+      "why": "Перше місце зайняв час, тому дієслово *fahren* — друге, а підмет *wir* — після нього."
+    },
+    {
+      "id": "word-order-middle-17",
+      "type": "fill",
+      "q": "Ich kann am Wochenende leider nicht ___ (kommen).",
+      "answer": [
+        "kommen"
+      ],
+      "why": "Після *kann* — інфінітив у кінці; *nicht* стоїть просто перед ним, а час — раніше."
+    },
+    {
+      "id": "word-order-middle-18",
+      "type": "fill",
+      "q": "Ich komme nicht am Samstag, ___ am Sonntag.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "*nicht* заперечує лише *am Samstag*, а правильний день додаємо через *sondern* («а»). *aber* після такого заперечення не підходить.",
+      "hint": "(а)"
+    },
+    {
+      "id": "word-order-middle-19",
+      "type": "order",
+      "words": [
+        "Ich",
+        "fahre",
+        "morgen",
+        "mit",
+        "dem",
+        "Zug",
+        "nach",
+        "Köln"
+      ],
+      "answer": [
+        "Ich fahre morgen mit dem Zug nach Köln",
+        "Morgen fahre ich mit dem Zug nach Köln",
+        "Mit dem Zug fahre ich morgen nach Köln",
+        "Nach Köln fahre ich morgen mit dem Zug"
+      ],
+      "why": "Час → спосіб → місце. Одну частину можна винести на початок, решта зберігає порядок, а дієслово лишається другим.",
+      "hint": "Завтра я їду поїздом до Кельна."
+    },
+    {
+      "id": "word-order-middle-20",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "mich",
+        "gestern",
+        "nicht",
+        "angerufen"
+      ],
+      "answer": [
+        "Warum hast du mich gestern nicht angerufen"
+      ],
+      "why": "Займенник *mich* — одразу після підмета, далі час *gestern*, *nicht* і Partizip II.",
+      "hint": "Чому ти мені вчора не подзвонив?"
+    },
+    {
+      "id": "word-order-middle-21",
+      "type": "order",
+      "words": [
+        "Gehst",
+        "du",
+        "am",
+        "Sonntag",
+        "nicht",
+        "ins",
+        "Museum"
+      ],
+      "answer": [
+        "Gehst du am Sonntag nicht ins Museum"
+      ],
+      "why": "*nicht* стоїть після часу *am Sonntag* і перед місцем *ins Museum*.",
+      "hint": "Ти не йдеш у неділю в музей?"
+    },
+    {
+      "id": "word-order-middle-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "ihn",
+        "gestern",
+        "im",
+        "Supermarkt",
+        "gesehen"
+      ],
+      "answer": [
+        "Ich habe ihn gestern im Supermarkt gesehen",
+        "Gestern habe ich ihn im Supermarkt gesehen",
+        "Im Supermarkt habe ich ihn gestern gesehen",
+        "Ihn habe ich gestern im Supermarkt gesehen"
+      ],
+      "why": "Займенник *ihn* іде перед часом, час — перед місцем, *gesehen* — у кінці. Якщо починаємо з часу чи місця, *ihn* стоїть після *ich*.",
+      "hint": "Я бачив його вчора в супермаркеті."
+    },
+    {
+      "id": "word-order-middle-23",
+      "type": "order",
+      "words": [
+        "Können",
+        "wir",
+        "uns",
+        "morgen",
+        "um",
+        "sieben",
+        "vor",
+        "dem",
+        "Kino",
+        "treffen"
+      ],
+      "answer": [
+        "Können wir uns morgen um sieben vor dem Kino treffen"
+      ],
+      "why": "Займенник *uns* — одразу після підмета, далі *morgen* перед *um sieben*, потім місце, а *treffen* — у кінці.",
+      "hint": "Чи можемо ми зустрітися завтра о сьомій перед кінотеатром?"
+    }
+  ]
+}

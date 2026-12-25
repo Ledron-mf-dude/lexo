@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "perfekt-haben-sein-1",
+      "type": "choice",
+      "q": "Das Baby ___ endlich eingeschlafen.",
+      "options": [
+        "ist",
+        "hat",
+        "sind",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "*einschlafen* — зміна стану: дитина не спала, а тепер спить, тому *sein*; для *das Baby* — *ist*. *hat* підходить до *schlafen* (*Das Baby hat geschlafen* — спало), *sind* — множина, *bin* — для *ich*."
+    },
+    {
+      "id": "perfekt-haben-sein-2",
+      "type": "choice",
+      "q": "Beeil dich! Der Film ___ schon angefangen.",
+      "options": [
+        "hat",
+        "ist",
+        "habt",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "*anfangen* бере *haben*, хоч «почався» й схоже на зміну стану: *Der Film hat angefangen.* *ist* — найчастіша помилка, *habt* — для *ihr*, *sind* — множина."
+    },
+    {
+      "id": "perfekt-haben-sein-3",
+      "type": "choice",
+      "q": "Ich ___ heute Nacht sehr schlecht geschlafen.",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "*schlafen* — стан, який триває, а не змінюється, тому *haben*: *Ich habe schlecht geschlafen.* *bin* потрібне для *einschlafen* (*Ich bin eingeschlafen* — заснув), *hat* та *ist* — не форми для *ich*."
+    },
+    {
+      "id": "perfekt-haben-sein-4",
+      "type": "choice",
+      "q": "Im Oktober ___ es plötzlich kalt geworden.",
+      "options": [
+        "ist",
+        "hat",
+        "sind",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "*werden* — «ставати», типова зміна стану, тому Perfekt із *sein*: *Es ist kalt geworden.* *hat* з *geworden* не вживають, *sind* і *habe* — не форми для *es*."
+    },
+    {
+      "id": "perfekt-haben-sein-5",
+      "type": "choice",
+      "q": "Ich ___ das Auto in die Garage gefahren.",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "Тут є прямий додаток *das Auto* (що я загнав?), тому *fahren* бере *haben*. *bin* було б без додатка: *Ich bin nach Hause gefahren.* *hat* та *ist* — не для *ich*."
+    },
+    {
+      "id": "perfekt-haben-sein-6",
+      "type": "choice",
+      "q": "Wir ___ letzte Woche nach Hamburg umgezogen.",
+      "options": [
+        "sind",
+        "haben",
+        "ist",
+        "habt"
+      ],
+      "answer": 0,
+      "why": "*umziehen* («переїхати») — зміна місця, тому *sein*; для *wir* — *sind*. *haben* тут — помилка, *ist* — для *er / sie*, *habt* — для *ihr*."
+    },
+    {
+      "id": "perfekt-haben-sein-7",
+      "type": "choice",
+      "q": "Ich ___ mich sehr über dein Geschenk gefreut.",
+      "options": [
+        "habe",
+        "bin",
+        "hat",
+        "war"
+      ],
+      "answer": 0,
+      "why": "Дієслова з *sich* (*sich freuen*) завжди беруть *haben*: *Ich habe mich gefreut.* *bin* і *war* тут неможливі, *hat* — для *er / sie*."
+    },
+    {
+      "id": "perfekt-haben-sein-8",
+      "type": "choice",
+      "q": "Es ___ aufgehört zu regnen. Wir können gehen!",
+      "options": [
+        "hat",
+        "ist",
+        "haben",
+        "bist"
+      ],
+      "answer": 0,
+      "why": "*aufhören* («перестати»), як *anfangen* і *beginnen*, бере *haben*: *Es hat aufgehört.* *ist* — типова помилка, *haben* і *bist* — не форми для *es*."
+    },
+    {
+      "id": "perfekt-haben-sein-9",
+      "type": "choice",
+      "q": "Ich bin heute schon um fünf Uhr ___ und habe Kaffee gekocht.",
+      "options": [
+        "aufgestanden",
+        "gestanden",
+        "aufgesteht",
+        "aufstehen"
+      ],
+      "answer": 0,
+      "why": "«Встав» — *aufstehen* → *ist aufgestanden*. *gestanden* — від *stehen* («стояв»), тут воно не має сенсу. *aufgesteht* — неправильна форма, *aufstehen* — інфінітив."
+    },
+    {
+      "id": "perfekt-haben-sein-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Wir haben noch nie Sushi gegessen.",
+        "Wir haben Sushi gegessen noch nie.",
+        "Wir noch nie haben Sushi gegessen.",
+        "Wir sind noch nie Sushi gegessen."
+      ],
+      "answer": 0,
+      "why": "*noch nie* стоїть усередині рамки, а *gegessen* — у самому кінці. *haben* має бути на другому місці. *sind* не підходить: *essen* має додаток (*Sushi*), тому *haben*.",
+      "hint": "Ми ще ніколи не їли суші."
+    },
+    {
+      "id": "perfekt-haben-sein-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich bin nach Hause gekommen und habe gekocht.",
+        "Ich bin nach Hause gekommen und gekocht.",
+        "Ich habe nach Hause gekommen und gekocht.",
+        "Ich habe nach Hause gekommen und bin gekocht."
+      ],
+      "answer": 0,
+      "why": "*kommen* бере *sein*, а *kochen* — *haben*, тому потрібні обидва допоміжні. Одне на двох вистачає, лише коли воно однакове: *Ich habe gekocht und gegessen.*",
+      "hint": "Я прийшов додому й приготував їсти."
+    },
+    {
+      "id": "perfekt-haben-sein-12",
+      "type": "choice",
+      "q": "Wo ist mein Handy? Gestern ___ es noch auf dem Tisch gelegen.",
+      "options": [
+        "hat",
+        "haben",
+        "habe",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "*liegen* — стан, який триває, тому *haben*; підмет *es* (*das Handy*) — *hat*. *haben* — множина, *habe* — для *ich*, а *sind* не підходить ні за дієсловом, ні за особою."
+    },
+    {
+      "id": "perfekt-haben-sein-13",
+      "type": "fill",
+      "q": "Seine Großeltern ___ vor zehn Jahren gestorben.",
+      "answer": [
+        "sind"
+      ],
+      "why": "*sterben* («померти») — зміна стану, тому *sein*; підмет *Großeltern* у множині — *sind*.",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-haben-sein-14",
+      "type": "fill",
+      "q": "Wann ___ der Unterricht begonnen?",
+      "answer": [
+        "hat"
+      ],
+      "why": "*beginnen*, як і *anfangen*, бере *haben*; для *der Unterricht* — *hat*: *Wann hat der Unterricht begonnen?*",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-haben-sein-15",
+      "type": "fill",
+      "q": "Du ___ aber gewachsen! Wie groß bist du jetzt?",
+      "answer": [
+        "bist"
+      ],
+      "why": "*wachsen* («рости») — зміна стану, тому *sein*; для *du* — *bist*: *Du bist aber gewachsen!*",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-haben-sein-16",
+      "type": "fill",
+      "q": "Mein Vater ___ mich gestern zum Arzt gefahren.",
+      "answer": [
+        "hat"
+      ],
+      "why": "Є прямий додаток *mich* (кого відвіз?), тому *fahren* тут бере *haben*: *Er hat mich gefahren.* Без додатка було б *Er ist zum Arzt gefahren.*",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-haben-sein-17",
+      "type": "fill",
+      "q": "Ich ___ heute um sechs Uhr aufgewacht.",
+      "answer": [
+        "bin"
+      ],
+      "why": "*aufwachen* («прокинутися») — перехід від сну, зміна стану, тому *sein*; для *ich* — *bin*.",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-haben-sein-18",
+      "type": "fill",
+      "q": "Meine Schwester ist Ärztin ___ (werden).",
+      "answer": [
+        "geworden"
+      ],
+      "why": "Partizip II від *werden* — *geworden*; допоміжне *ist*, бо «стати» — це зміна: *Sie ist Ärztin geworden.*"
+    },
+    {
+      "id": "perfekt-haben-sein-19",
+      "type": "fill",
+      "q": "Wir ___ die Wohnung geputzt und eingekauft.",
+      "answer": [
+        "haben"
+      ],
+      "why": "*putzen* і *einkaufen* обидва беруть *haben*, тому допоміжне потрібне лише раз: *Wir haben geputzt und eingekauft.*",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "perfekt-haben-sein-20",
+      "type": "order",
+      "words": [
+        "Der",
+        "Kurs",
+        "hat",
+        "schon",
+        "angefangen"
+      ],
+      "answer": [
+        "Der Kurs hat schon angefangen"
+      ],
+      "why": "*anfangen* бере *haben*; *schon* стоїть усередині рамки, перед *angefangen*.",
+      "hint": "Курс уже почався."
+    },
+    {
+      "id": "perfekt-haben-sein-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "gestern",
+        "sofort",
+        "eingeschlafen"
+      ],
+      "answer": [
+        "Ich bin gestern sofort eingeschlafen",
+        "Gestern bin ich sofort eingeschlafen"
+      ],
+      "why": "*einschlafen* — зміна стану, тому *bin* на другому місці, а *eingeschlafen* — у кінці. З *Gestern* на початку підмет іде після *bin*.",
+      "hint": "Учора я одразу заснув."
+    },
+    {
+      "id": "perfekt-haben-sein-22",
+      "type": "order",
+      "words": [
+        "Bist",
+        "du",
+        "noch",
+        "nie",
+        "geflogen"
+      ],
+      "answer": [
+        "Bist du noch nie geflogen"
+      ],
+      "why": "У питанні *bist* — на початку (*fliegen* — рух, тому *sein*); *noch nie* стоїть перед Partizip II.",
+      "hint": "Ти ще ніколи не літав?"
+    },
+    {
+      "id": "perfekt-haben-sein-23",
+      "type": "order",
+      "words": [
+        "Habt",
+        "ihr",
+        "gut",
+        "geschlafen"
+      ],
+      "answer": [
+        "Habt ihr gut geschlafen"
+      ],
+      "why": "*schlafen* — стан без зміни, тому *haben*; у питанні *habt* — перше, *geschlafen* — останнє.",
+      "hint": "Ви добре спали?"
+    },
+    {
+      "id": "perfekt-haben-sein-24",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "gekocht",
+        "und",
+        "gegessen"
+      ],
+      "answer": [
+        "Wir haben gekocht und gegessen",
+        "Wir haben gegessen und gekocht"
+      ],
+      "why": "Обидва дієслова беруть *haben*, тому воно стоїть лише раз, а обидва Partizip II — у кінці. За граматикою їх можна поміняти місцями.",
+      "hint": "Ми готували і їли."
+    }
+  ]
+}

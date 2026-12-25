@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "praeteritum-common-verbs-1",
+      "type": "choice",
+      "q": "Der Vater ___ gestern spät nach Hause.",
+      "options": [
+        "kam",
+        "kamt",
+        "kommte",
+        "kamen"
+      ],
+      "answer": 0,
+      "why": "*kommen* — неправильне дієслово: *kam*, і для *er* закінчення немає. *kamt* — форма для *ihr*, *kamen* — для множини, а *kommte* не існує."
+    },
+    {
+      "id": "praeteritum-common-verbs-2",
+      "type": "choice",
+      "q": "Anna ___ „Guten Morgen“ und machte das Fenster auf.",
+      "options": [
+        "sagte",
+        "sagtet",
+        "sagten",
+        "gesagt"
+      ],
+      "answer": 0,
+      "why": "*sagen* — правильне дієслово: основа + *-te*, для *sie* (вона) без додаткового закінчення: *Anna sagte*. *sagtet* — для *ihr*, *sagten* — для множини, *gesagt* — Partizip II, йому потрібне *hat*."
+    },
+    {
+      "id": "praeteritum-common-verbs-3",
+      "type": "choice",
+      "q": "Es war einmal ein Mädchen. Es ___ allein in einem kleinen Haus.",
+      "options": [
+        "lebte",
+        "lebtet",
+        "gelebt",
+        "lebten"
+      ],
+      "answer": 0,
+      "why": "Казка йде в Präteritum: *leben* → *lebte*. Підмет *es* (*das Mädchen*) — однина, тому не *lebten*; *gelebt* без *hat* присудком бути не може."
+    },
+    {
+      "id": "praeteritum-common-verbs-4",
+      "type": "choice",
+      "q": "Wir ___ damals in einem alten Haus.",
+      "options": [
+        "wohnten",
+        "wohnte",
+        "wohntet",
+        "gewohnt"
+      ],
+      "answer": 0,
+      "why": "З *wir* до *-te* додаємо *-n*: *wir wohnten*. *wohnte* — для *ich / er*, *wohntet* — для *ihr*, *gewohnt* — Partizip II і потребує *haben*."
+    },
+    {
+      "id": "praeteritum-common-verbs-5",
+      "type": "choice",
+      "q": "Frau Klein ___ von 2010 bis 2012 in Hamburg.",
+      "options": [
+        "arbeitete",
+        "arbeite",
+        "arbeitetet",
+        "arbeitte"
+      ],
+      "answer": 0,
+      "why": "Основа *arbeit-* закінчується на *-t*, тому перед *-te* вставляємо *-e-*: *arbeitete*. *arbeitte* без цього *-e-* не вимовити, *arbeite* — Präsens для *ich*, *arbeitetet* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-common-verbs-6",
+      "type": "choice",
+      "q": "Який інфінітив у форми *blieb*?",
+      "options": [
+        "bleiben",
+        "lieben",
+        "schreiben",
+        "leben"
+      ],
+      "answer": 0,
+      "why": "*blieb* — від *bleiben* (залишатися): *ei* змінюється на *ie*. *lieben* і *leben* правильні: *liebte*, *lebte*; у *schreiben* зміна та сама, але форма — *schrieb*."
+    },
+    {
+      "id": "praeteritum-common-verbs-7",
+      "type": "choice",
+      "q": "Який інфінітив у форми *stand*?",
+      "options": [
+        "stehen",
+        "stellen",
+        "sitzen",
+        "studieren"
+      ],
+      "answer": 0,
+      "why": "*stand* — від *stehen* (стояти). *stellen* — правильне дієслово: *stellte*; *studieren* — *studierte*; *sitzen* — *saß*."
+    },
+    {
+      "id": "praeteritum-common-verbs-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Der Mann stand früh auf.",
+        "Der Mann aufstand früh.",
+        "Der Mann stand auf früh.",
+        "Der Mann stehte früh auf."
+      ],
+      "answer": 0,
+      "why": "*aufstehen* відокремлюване: *stand* — на другому місці, *auf* — у самому кінці. Разом у головному реченні вони не стоять, а *stehen* неправильне: *stand*, не *stehte*."
+    },
+    {
+      "id": "praeteritum-common-verbs-9",
+      "type": "choice",
+      "q": "Ich ___ die Antwort leider nicht.",
+      "options": [
+        "wusste",
+        "wisste",
+        "weißte",
+        "wusstet"
+      ],
+      "answer": 0,
+      "why": "*wissen* — мішане дієслово: нова голосна *u* плюс *-te*: *wusste*. Форм *wisste* і *weißte* немає, *wusstet* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-common-verbs-10",
+      "type": "choice",
+      "q": "Meine Oma ___ oft an ihre alte Schule.",
+      "options": [
+        "dachte",
+        "denkte",
+        "dachtet",
+        "dachten"
+      ],
+      "answer": 0,
+      "why": "*denken* змінює основу й бере *-te*: *dachte*. *denkte* утворено за зразком *sagte*, але *denken* не правильне дієслово; *dachten* — для множини, *dachtet* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-common-verbs-11",
+      "type": "choice",
+      "q": "Im Winter 2010 ___ es viel Schnee.",
+      "options": [
+        "gab",
+        "gabt",
+        "gebte",
+        "gaben"
+      ],
+      "answer": 0,
+      "why": "«Було» — *es gab*: неправильне *geben* → *gab* без закінчення. *gaben* не підходить, бо підмет — *es*, а не сніг; *gebte* не існує, *gabt* — для *ihr*."
+    },
+    {
+      "id": "praeteritum-common-verbs-12",
+      "type": "choice",
+      "q": "Die Touristen ___ das Hotel nicht.",
+      "options": [
+        "fanden",
+        "fand",
+        "findeten",
+        "fandet"
+      ],
+      "answer": 0,
+      "why": "*finden* → *fand*, а з множиною *die Touristen* — *fanden*. *fand* — для однини, *fandet* — для *ihr*, *findeten* — неіснуюча «правильна» форма."
+    },
+    {
+      "id": "praeteritum-common-verbs-13",
+      "type": "choice",
+      "q": "Gestern hat Lukas lange mit seiner Oma ___.",
+      "options": [
+        "gesprochen",
+        "sprach",
+        "sprechen",
+        "gesprecht"
+      ],
+      "answer": 0,
+      "why": "У реченні вже є *hat*, отже, це Perfekt і в кінці стоїть Partizip II: *hat … gesprochen*. *sprach* — Präteritum, воно вживається саме, без *hat*: *Lukas sprach lange mit seiner Oma.*"
+    },
+    {
+      "id": "praeteritum-common-verbs-14",
+      "type": "fill",
+      "q": "Der Bus ___ (fahren) um acht Uhr ab.",
+      "answer": [
+        "fuhr"
+      ],
+      "why": "*abfahren* у Präteritum: *fahren* → *fuhr*, без закінчення, а префікс *ab* лишається в кінці.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "praeteritum-common-verbs-15",
+      "type": "fill",
+      "q": "Die Kinder ___ (spielen) den ganzen Tag im Garten.",
+      "answer": [
+        "spielten"
+      ],
+      "why": "*spielen* правильне: *spiel-* + *-te*, а для множини ще *-n*: *die Kinder spielten*.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "praeteritum-common-verbs-16",
+      "type": "fill",
+      "q": "Mein Bruder ___ (schreiben) einen langen Brief.",
+      "answer": [
+        "schrieb"
+      ],
+      "why": "*schreiben* → *schrieb*: *ei* змінюється на *ie*, а для *er* закінчення немає.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "praeteritum-common-verbs-17",
+      "type": "fill",
+      "q": "Ich ___ (kennen) die Stadt noch nicht.",
+      "answer": [
+        "kannte"
+      ],
+      "why": "*kennen* — мішане дієслово: голосна *a* і закінчення *-te*: *ich kannte*.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "praeteritum-common-verbs-18",
+      "type": "fill",
+      "q": "Wir ___ (bleiben) drei Tage in Wien.",
+      "answer": [
+        "blieben"
+      ],
+      "why": "*bleiben* → *blieb*, з *wir* додаємо *-en*: *wir blieben*.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "praeteritum-common-verbs-19",
+      "type": "fill",
+      "q": "Meine Tante ___ (bringen) uns immer Schokolade mit.",
+      "answer": [
+        "brachte"
+      ],
+      "why": "*bringen* — мішане дієслово: *brachte*. Префікс *mit* (*mitbringen* — приносити з собою) стоїть у кінці.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "praeteritum-common-verbs-20",
+      "type": "fill",
+      "q": "Lea ___ (sehen) einen Hund auf der Straße.",
+      "answer": [
+        "sah"
+      ],
+      "why": "*sehen* → *sah*; для *sie* (вона) без закінчення, тому не *saht* і не *sahte*.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "praeteritum-common-verbs-21",
+      "type": "fill",
+      "q": "Der Zug kam um zehn Uhr an. Der Infinitiv ist ___.",
+      "answer": [
+        "ankommen"
+      ],
+      "why": "*kam* — від *kommen*, а *an* у кінці речення — його префікс. Разом у словнику: *ankommen* (прибувати).",
+      "hint": "(інфінітив дієслова з першого речення)"
+    },
+    {
+      "id": "praeteritum-common-verbs-22",
+      "type": "order",
+      "words": [
+        "Der",
+        "Zug",
+        "fuhr",
+        "um",
+        "neun",
+        "Uhr",
+        "ab"
+      ],
+      "answer": [
+        "Der Zug fuhr um neun Uhr ab",
+        "Um neun Uhr fuhr der Zug ab"
+      ],
+      "why": "*abfahren*: *fuhr* — на другому місці, префікс *ab* — у самому кінці. На початку може стояти підмет або час.",
+      "hint": "Потяг відправився о дев'ятій годині."
+    },
+    {
+      "id": "praeteritum-common-verbs-23",
+      "type": "order",
+      "words": [
+        "Am",
+        "Abend",
+        "ging",
+        "er",
+        "nach",
+        "Hause"
+      ],
+      "answer": [
+        "Am Abend ging er nach Hause",
+        "Er ging am Abend nach Hause"
+      ],
+      "why": "*ging* — друге місце в реченні. Якщо почати з *Am Abend*, підмет *er* іде після дієслова.",
+      "hint": "Увечері він пішов додому."
+    },
+    {
+      "id": "praeteritum-common-verbs-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "Mädchen",
+        "fand",
+        "im",
+        "Garten",
+        "einen",
+        "Schlüssel"
+      ],
+      "answer": [
+        "Das Mädchen fand im Garten einen Schlüssel",
+        "Das Mädchen fand einen Schlüssel im Garten",
+        "Im Garten fand das Mädchen einen Schlüssel",
+        "Einen Schlüssel fand das Mädchen im Garten"
+      ],
+      "why": "*fand* (від *finden*) стоїть на другому місці; на першому може бути підмет, місце або додаток.",
+      "hint": "Дівчинка знайшла в саду ключ."
+    },
+    {
+      "id": "praeteritum-common-verbs-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "standen",
+        "um",
+        "sechs",
+        "Uhr",
+        "auf"
+      ],
+      "answer": [
+        "Wir standen um sechs Uhr auf",
+        "Um sechs Uhr standen wir auf"
+      ],
+      "why": "*aufstehen* з *wir*: *standen … auf*. Відмінювана частина — друга, префікс — останній.",
+      "hint": "Ми встали о шостій годині."
+    }
+  ]
+}

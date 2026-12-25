@@ -1,0 +1,351 @@
+{
+  "questions": [
+    {
+      "id": "superlatives-1",
+      "type": "choice",
+      "q": "Madrid es la ciudad más grande ___ España.",
+      "options": [
+        "de",
+        "en",
+        "que",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Після найвищого ступеня група йде з *de*: *la ciudad más grande de España*. *en* — калька з українського «в», *que* — «ніж» у порівнянні двох, *a* — напрямок."
+    },
+    {
+      "id": "superlatives-2",
+      "type": "choice",
+      "q": "Es el restaurante ___ caro del barrio.",
+      "options": [
+        "más",
+        "el más",
+        "mejor",
+        "mayor"
+      ],
+      "answer": 0,
+      "why": "Артикль уже стоїть перед іменником, удруге він не потрібен: *el restaurante más caro*. *mejor* і *mayor* — самостійні форми, вони не поєднуються з *caro*."
+    },
+    {
+      "id": "superlatives-3",
+      "type": "choice",
+      "q": "Pablo es ___ alto de la clase.",
+      "options": [
+        "el más",
+        "más",
+        "lo más",
+        "la más"
+      ],
+      "answer": 0,
+      "why": "«Найвищий» — з артиклем: *el más alto de la clase*. Без артикля *más alto* — «вищий», воно потребує *que*; *la* — жіночий рід, *lo más* — не про людину."
+    },
+    {
+      "id": "superlatives-4",
+      "type": "choice",
+      "q": "Es ___ restaurante de la ciudad: la comida es buenísima.",
+      "options": [
+        "el mejor",
+        "el más bueno",
+        "mejor",
+        "la mejor"
+      ],
+      "answer": 0,
+      "why": "«Найкращий» — *el mejor*, перед іменником. *el más bueno restaurante* не кажуть, без артикля буде «кращий», а *restaurante* — чоловічий рід, тому не *la*."
+    },
+    {
+      "id": "superlatives-5",
+      "type": "choice",
+      "q": "Lucía tiene doce años, Ana diez y Juan ocho. Lucía es la ___.",
+      "options": [
+        "mayor",
+        "mayora",
+        "menor",
+        "peor"
+      ],
+      "answer": 0,
+      "why": "Найстарша серед дітей — *la mayor*; форма однакова для обох родів, *mayora* не існує. *menor* — наймолодший (це Хуан), *peor* — «найгірша»."
+    },
+    {
+      "id": "superlatives-6",
+      "type": "choice",
+      "q": "Esta sopa está ___.",
+      "options": [
+        "riquísima",
+        "ricísima",
+        "riquísimo",
+        "muy riquísima"
+      ],
+      "answer": 0,
+      "why": "*rico* → *riquísimo*, бо *c* перед *í* змінила б звук; *la sopa* — жіночий рід, тому *riquísima*. *ricísima* — помилка в написанні, а *muy* з *-ísimo* не поєднується."
+    },
+    {
+      "id": "superlatives-7",
+      "type": "choice",
+      "q": "El examen fue ___: todos aprobaron (склали).",
+      "options": [
+        "facilísimo",
+        "facísimo",
+        "muy facilísimo",
+        "facilísima"
+      ],
+      "answer": 0,
+      "why": "*fácil* закінчується на приголосну, тож суфікс просто додаємо: *facilísimo*. У *facísimo* загублено *l*, *muy* зайве, а *el examen* — чоловічий рід."
+    },
+    {
+      "id": "superlatives-8",
+      "type": "choice",
+      "q": "Es un río ___.",
+      "options": [
+        "larguísimo",
+        "largísimo",
+        "larguísima",
+        "muy larguísimo"
+      ],
+      "answer": 0,
+      "why": "*largo* → *larguísimo*: *gu* зберігає твердий звук [ґ]. *largísimo* читалося б зі звуком [х], *larguísima* — жіночий рід, а *muy* зайве."
+    },
+    {
+      "id": "superlatives-9",
+      "type": "choice",
+      "q": "Es uno de los museos más ___ de Madrid.",
+      "options": [
+        "famosos",
+        "famoso",
+        "famosa",
+        "famosas"
+      ],
+      "answer": 0,
+      "why": "«Один із найвідоміших» — прикметник узгоджується з *los museos*: *famosos*. *famoso* узгоджено з *uno*, а це помилка; *famosa* і *famosas* — жіночий рід."
+    },
+    {
+      "id": "superlatives-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Es la chica más simpática de la clase.",
+        "Es la chica la más simpática de la clase.",
+        "Es chica más simpática de la clase.",
+        "Es la chica más simpático de la clase."
+      ],
+      "answer": 0,
+      "why": "Один артикль — перед іменником, потім *más* + прикметник, узгоджений з *chica*: *simpática*. Другий артикль зайвий, а зовсім без артикля найвищого ступеня немає."
+    },
+    {
+      "id": "superlatives-11",
+      "type": "choice",
+      "q": "Este hotel es ___ caro de los tres: solo cuarenta euros por noche.",
+      "options": [
+        "el menos",
+        "el más",
+        "menos",
+        "el menor"
+      ],
+      "answer": 0,
+      "why": "Сорок євро — це мало, тож «найменш дорогий»: *el menos caro de los tres*. *el más* суперечить змісту, *menos* без артикля потребує *que*, *el menor* не стоїть перед прикметником."
+    },
+    {
+      "id": "superlatives-12",
+      "type": "choice",
+      "q": "___ del viaje fue la comida.",
+      "options": [
+        "Lo mejor",
+        "El mejor",
+        "Mejor",
+        "Lo más mejor"
+      ],
+      "answer": 0,
+      "why": "«Найкраще» без іменника — *lo mejor*. *el mejor* замінює іменник чоловічого роду, якого тут немає; *más* з *mejor* не поєднується."
+    },
+    {
+      "id": "superlatives-13",
+      "type": "choice",
+      "q": "Ayer fue ___ día del año: todo salió mal.",
+      "options": [
+        "el peor",
+        "el más peor",
+        "peor",
+        "la peor"
+      ],
+      "answer": 0,
+      "why": "«Найгірший» — *el peor*, без *más*. *día* — чоловічого роду, хоч і закінчується на *-a*, тому не *la*; без артикля найвищого ступеня немає."
+    },
+    {
+      "id": "superlatives-14",
+      "type": "choice",
+      "q": "Hoy tengo ___ trabajo.",
+      "options": [
+        "muchísimo",
+        "muchísima",
+        "muy mucho",
+        "muchísimos"
+      ],
+      "answer": 0,
+      "why": "*mucho* → *muchísimo*, узгоджується з *trabajo* (чоловічий рід, однина). *muy mucho* не кажуть, *muchísima* і *muchísimos* мають інший рід чи число."
+    },
+    {
+      "id": "superlatives-15",
+      "type": "fill",
+      "q": "Este postre está ___ (bueno).",
+      "hint": "(одним словом, -ísimo)",
+      "answer": [
+        "buenísimo"
+      ],
+      "why": "*bueno* → відкидаємо *-o*, додаємо *-ísimo*: *buenísimo*. *el postre* — чоловічий рід."
+    },
+    {
+      "id": "superlatives-16",
+      "type": "fill",
+      "q": "La película es ___ (aburrido).",
+      "hint": "(одним словом, -ísimo)",
+      "answer": [
+        "aburridísima"
+      ],
+      "why": "*aburrido* → *aburridísimo*, а *la película* — жіночий рід: *aburridísima*."
+    },
+    {
+      "id": "superlatives-17",
+      "type": "fill",
+      "q": "Las entradas del concierto son ___ (caro).",
+      "hint": "(одним словом, -ísimo)",
+      "answer": [
+        "carísimas"
+      ],
+      "why": "*caro* → *carísimo*; *las entradas* — жіночий рід, множина: *carísimas*."
+    },
+    {
+      "id": "superlatives-18",
+      "type": "fill",
+      "q": "Es el edificio más alto ___ la ciudad.",
+      "hint": "(прийменник)",
+      "answer": [
+        "de"
+      ],
+      "why": "Після найвищого ступеня — *de*, не *en*: *el edificio más alto de la ciudad*."
+    },
+    {
+      "id": "superlatives-19",
+      "type": "fill",
+      "q": "Marta y Lucía son ___ más simpáticas de la clase.",
+      "hint": "(артикль)",
+      "answer": [
+        "las"
+      ],
+      "why": "«Найпривітніші» — з артиклем, а мова про двох дівчат: *las más simpáticas*."
+    },
+    {
+      "id": "superlatives-20",
+      "type": "fill",
+      "q": "Para mí, es la ___ playa de Málaga: me encanta.",
+      "hint": "(найкращий)",
+      "answer": [
+        "mejor"
+      ],
+      "why": "«Найкращий пляж» — *la mejor playa*: *mejor* стоїть перед іменником і не має *más*."
+    },
+    {
+      "id": "superlatives-21",
+      "type": "fill",
+      "q": "Compro estos zapatos: son los ___ caros de la tienda, solo quince euros.",
+      "hint": "(más чи menos?)",
+      "answer": [
+        "menos"
+      ],
+      "why": "«Найменш дорогі» — *los menos caros*. П'ятнадцять євро — низька ціна, тому не *más*."
+    },
+    {
+      "id": "superlatives-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "la",
+        "ciudad",
+        "más",
+        "bonita",
+        "de",
+        "España"
+      ],
+      "answer": [
+        "Es la ciudad más bonita de España"
+      ],
+      "hint": "Це найгарніше місто Іспанії.",
+      "why": "Порядок: артикль + іменник + *más* + прикметник + *de*."
+    },
+    {
+      "id": "superlatives-23",
+      "type": "order",
+      "words": [
+        "Lucía",
+        "es",
+        "la",
+        "más",
+        "alta",
+        "de",
+        "la",
+        "clase"
+      ],
+      "answer": [
+        "Lucía es la más alta de la clase",
+        "La más alta de la clase es Lucía"
+      ],
+      "hint": "Лусія найвища в класі.",
+      "why": "Без іменника артикль стоїть прямо перед *más*: *la más alta*; «у класі» — *de la clase*."
+    },
+    {
+      "id": "superlatives-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "el",
+        "mejor",
+        "restaurante",
+        "del",
+        "barrio"
+      ],
+      "answer": [
+        "Es el mejor restaurante del barrio"
+      ],
+      "hint": "Це найкращий ресторан району.",
+      "why": "*mejor* стоїть перед іменником; *de + el = del*."
+    },
+    {
+      "id": "superlatives-25",
+      "type": "order",
+      "words": [
+        "Es",
+        "una",
+        "de",
+        "las",
+        "playas",
+        "más",
+        "famosas",
+        "de",
+        "España"
+      ],
+      "answer": [
+        "Es una de las playas más famosas de España"
+      ],
+      "hint": "Це один із найвідоміших пляжів Іспанії.",
+      "why": "*una de las* + іменник у множині + *más* + прикметник у множині. *una*, бо *la playa* — жіночий рід."
+    },
+    {
+      "id": "superlatives-26",
+      "type": "order",
+      "words": [
+        "Lo",
+        "mejor",
+        "de",
+        "la",
+        "ciudad",
+        "es",
+        "el",
+        "parque"
+      ],
+      "answer": [
+        "Lo mejor de la ciudad es el parque",
+        "El parque es lo mejor de la ciudad"
+      ],
+      "hint": "Найкраще в місті — це парк.",
+      "why": "«Найкраще» без іменника — *lo mejor*, далі *de*. Частини речення можна поміняти місцями."
+    }
+  ]
+}

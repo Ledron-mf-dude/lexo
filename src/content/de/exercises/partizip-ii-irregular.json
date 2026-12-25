@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "partizip-ii-irregular-1",
+      "type": "choice",
+      "q": "Hast du die Getränke ___?",
+      "options": [
+        "gebracht",
+        "gebringt",
+        "gebrungen",
+        "gebrachten"
+      ],
+      "answer": 0,
+      "why": "*bringen* — змішане дієслово: голосна змінюється, а закінчення *-t*: *gebracht*. *gebringt* утворене, як від правильного, *gebrungen* — за зразком *gesungen*, але таких форм немає.",
+      "hint": "Ти приніс напої?"
+    },
+    {
+      "id": "partizip-ii-irregular-2",
+      "type": "choice",
+      "q": "Ich bin gestern zu Hause ___.",
+      "options": [
+        "geblieben",
+        "gebleibt",
+        "gebleiben",
+        "geblieb"
+      ],
+      "answer": 0,
+      "why": "*bleiben* належить до групи *ei → ie* і має закінчення *-en*: *geblieben*. *gebleibt* і *gebleiben* зберігають *ei*, а *geblieb* не має закінчення."
+    },
+    {
+      "id": "partizip-ii-irregular-3",
+      "type": "choice",
+      "q": "Er hat das Brot ___.",
+      "options": [
+        "geschnitten",
+        "geschneidet",
+        "geschnieden",
+        "geschneiden"
+      ],
+      "answer": 0,
+      "why": "*schneiden*: *ei → i* з подвоєним *tt* — *geschnitten*. Решта форм не існує: дієслово неправильне, тому *-et* не підходить, і *ei* не зберігається.",
+      "hint": "Він нарізав хліб."
+    },
+    {
+      "id": "partizip-ii-irregular-4",
+      "type": "choice",
+      "q": "Wir haben auf der Party viel ___.",
+      "options": [
+        "gesungen",
+        "gesingt",
+        "gesangen",
+        "singen"
+      ],
+      "answer": 0,
+      "why": "*singen* змінює *i → u*, як *trinken* і *finden*: *gesungen*. *gesingt* і *gesangen* не існують, *singen* — інфінітив, а після *haben* потрібен Partizip II.",
+      "hint": "На вечірці ми багато співали."
+    },
+    {
+      "id": "partizip-ii-irregular-5",
+      "type": "choice",
+      "q": "Der Nachbar hat uns beim Umzug ___.",
+      "options": [
+        "geholfen",
+        "gehelft",
+        "gehilft",
+        "gehelfen"
+      ],
+      "answer": 0,
+      "why": "*helfen* належить до групи *e → o*: *geholfen*. Голосна *i* є лише в Präsens (*er hilft*), тому *gehilft* — помилка; *gehelft* і *gehelfen* теж не існують.",
+      "hint": "Сусід допоміг нам із переїздом."
+    },
+    {
+      "id": "partizip-ii-irregular-6",
+      "type": "choice",
+      "q": "Ich habe leider meinen Schlüssel ___.",
+      "options": [
+        "verloren",
+        "geverloren",
+        "verliert",
+        "verlieren"
+      ],
+      "answer": 0,
+      "why": "Після *ver-* префікса *ge-* немає, а *ie* змінюється на *o*: *verloren*. *geverloren* має зайве *ge-*, *verliert* — Präsens, *verlieren* — інфінітив.",
+      "hint": "На жаль, я загубив ключ."
+    },
+    {
+      "id": "partizip-ii-irregular-7",
+      "type": "choice",
+      "q": "Das habe ich nicht ___.",
+      "options": [
+        "gewusst",
+        "gewisst",
+        "gewissen",
+        "geweißt"
+      ],
+      "answer": 0,
+      "why": "*wissen* — змішане дієслово: *i → u* і закінчення *-t*: *gewusst*. *gewisst* і *geweißt* не існують, а *Gewissen* — це іменник «совість».",
+      "hint": "Я цього не знав."
+    },
+    {
+      "id": "partizip-ii-irregular-8",
+      "type": "choice",
+      "q": "Wer hat dir dieses Restaurant ___?",
+      "options": [
+        "empfohlen",
+        "geempfohlen",
+        "empfehlt",
+        "empfiehlt"
+      ],
+      "answer": 0,
+      "why": "*empfehlen* має префікс *emp-*, тому без *ge-*, а голосна *e → o*: *empfohlen*. *geempfohlen* має зайве *ge-*, *empfiehlt* — Präsens, *empfehlt* — форма для *ihr*.",
+      "hint": "Хто порадив тобі цей ресторан?"
+    },
+    {
+      "id": "partizip-ii-irregular-9",
+      "type": "choice",
+      "q": "Das Konzert hat am Freitag ___.",
+      "options": [
+        "stattgefunden",
+        "gestattfunden",
+        "stattgefindet",
+        "stattfunden"
+      ],
+      "answer": 0,
+      "why": "*stattfinden* відокремлюється, тому *ge-* стоїть між *statt* і основою: *stattgefunden*. *finden* має *u*, отже *stattgefindet* — помилка.",
+      "hint": "Концерт відбувся в п'ятницю."
+    },
+    {
+      "id": "partizip-ii-irregular-10",
+      "type": "choice",
+      "q": "Ich habe gestern eine E-Mail von Lea ___.",
+      "options": [
+        "bekommen",
+        "gebekommen",
+        "bekommt",
+        "bekam"
+      ],
+      "answer": 0,
+      "why": "*bekommen* не отримує *ge-*, і його Partizip II збігається з інфінітивом. *bekommt* — Präsens, *bekam* — Präteritum, його з *habe* не поєднують."
+    },
+    {
+      "id": "partizip-ii-irregular-11",
+      "type": "choice",
+      "q": "Entschuldigung, ich habe deinen Namen ___.",
+      "options": [
+        "vergessen",
+        "vergesst",
+        "gevergessen",
+        "vergisst"
+      ],
+      "answer": 0,
+      "why": "*vergessen* має той самий Partizip II, що й інфінітив: *vergessen*. З *ver-* немає *ge-*; *vergisst* і *vergesst* — форми Präsens."
+    },
+    {
+      "id": "partizip-ii-irregular-12",
+      "type": "choice",
+      "q": "Оберіть дієслово, яке подано трьома правильними формами.",
+      "options": [
+        "nehmen — nimmt — hat genommen",
+        "nehmen — nehmt — hat genommen",
+        "nehmen — nimmt — hat genehmt",
+        "nehmen — nimmt — ist genommen"
+      ],
+      "answer": 0,
+      "why": "*nehmen*: у Präsens *er nimmt*, у Partizip II *e → o* — *genommen*, допоміжне *haben*, бо є додаток (*den Bus nehmen*). *nehmt* — форма для *ihr*, *genehmt* не існує."
+    },
+    {
+      "id": "partizip-ii-irregular-13",
+      "type": "fill",
+      "q": "Wo hast du deine Brille ___ (finden)?",
+      "answer": [
+        "gefunden"
+      ],
+      "why": "*finden* змінює *i → u*: *gefunden*, як *getrunken* і *gesungen*."
+    },
+    {
+      "id": "partizip-ii-irregular-14",
+      "type": "fill",
+      "q": "Ich habe oft an dich ___ (denken).",
+      "answer": [
+        "gedacht"
+      ],
+      "why": "*denken* — змішане дієслово: *gedacht*, з *-ach-* і закінченням *-t*, як *gebracht*."
+    },
+    {
+      "id": "partizip-ii-irregular-15",
+      "type": "fill",
+      "q": "Meine Oma hat mir 50 Euro ___ (geben).",
+      "answer": [
+        "gegeben"
+      ],
+      "why": "*geben* зберігає *e*: *gegeben*. Голосна *i* є лише в Präsens: *sie gibt*."
+    },
+    {
+      "id": "partizip-ii-irregular-16",
+      "type": "fill",
+      "q": "Hast du den Regenschirm ___ (mitnehmen)?",
+      "answer": [
+        "mitgenommen"
+      ],
+      "why": "Відокремлюваний префікс стоїть перед *ge-*, а *nehmen* має *o*: *mit + genommen* = *mitgenommen*."
+    },
+    {
+      "id": "partizip-ii-irregular-17",
+      "type": "fill",
+      "q": "Tut mir leid, das habe ich nicht ___ (verstehen).",
+      "answer": [
+        "verstanden"
+      ],
+      "why": "*verstehen* поводиться, як *stehen → gestanden*, але без *ge-*: *verstanden*."
+    },
+    {
+      "id": "partizip-ii-irregular-18",
+      "type": "fill",
+      "q": "Wir haben auf dem Markt alte Freunde ___ (treffen).",
+      "answer": [
+        "getroffen"
+      ],
+      "why": "*treffen* належить до групи *e → o*: *getroffen*, як *genommen* і *geholfen*."
+    },
+    {
+      "id": "partizip-ii-irregular-19",
+      "type": "fill",
+      "q": "Ich habe seinen Bruder gut ___ (kennen).",
+      "answer": [
+        "gekannt"
+      ],
+      "why": "*kennen* змінює *e → a* і має закінчення *-t*: *gekannt*. Так само *nennen → genannt*."
+    },
+    {
+      "id": "partizip-ii-irregular-20",
+      "type": "fill",
+      "q": "Am Abend hat sie ein rotes Kleid ___ (tragen).",
+      "answer": [
+        "getragen"
+      ],
+      "why": "*tragen* зберігає *a* і має закінчення *-en*: *getragen*. Умлаут є лише в Präsens: *sie trägt*."
+    },
+    {
+      "id": "partizip-ii-irregular-21",
+      "type": "order",
+      "words": [
+        "Hat",
+        "dir",
+        "der",
+        "Film",
+        "gefallen"
+      ],
+      "answer": [
+        "Hat dir der Film gefallen"
+      ],
+      "why": "*gefallen* з префіксом *ge-* має Partizip II, однаковий з інфінітивом. Займенник *dir* стоїть перед підметом-іменником, *gefallen* — у кінці.",
+      "hint": "Тобі сподобався фільм?"
+    },
+    {
+      "id": "partizip-ii-irregular-22",
+      "type": "order",
+      "words": [
+        "Wer",
+        "hat",
+        "das",
+        "Fenster",
+        "geschlossen"
+      ],
+      "answer": [
+        "Wer hat das Fenster geschlossen"
+      ],
+      "why": "*schließen* → *geschlossen* (*ie → o*); Partizip II стоїть у самому кінці.",
+      "hint": "Хто зачинив вікно?"
+    },
+    {
+      "id": "partizip-ii-irregular-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "sind",
+        "drei",
+        "Tage",
+        "geblieben"
+      ],
+      "answer": [
+        "Wir sind drei Tage geblieben",
+        "Drei Tage sind wir geblieben"
+      ],
+      "why": "*bleiben* → *geblieben* з допоміжним *sein*. *sind* — на другому місці, *geblieben* — у кінці.",
+      "hint": "Ми пробули три дні."
+    },
+    {
+      "id": "partizip-ii-irregular-24",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "mir",
+        "nicht",
+        "geholfen"
+      ],
+      "answer": [
+        "Warum hast du mir nicht geholfen"
+      ],
+      "why": "*helfen* → *geholfen* (*e → o*). *nicht* стоїть перед Partizip II, а він — останній.",
+      "hint": "Чому ти мені не допоміг?"
+    }
+  ]
+}

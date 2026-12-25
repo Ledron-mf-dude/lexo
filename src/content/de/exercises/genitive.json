@@ -1,0 +1,319 @@
+{
+  "questions": [
+    {
+      "id": "genitive-1",
+      "type": "choice",
+      "q": "Das ist das Auto ___ Bruders.",
+      "options": [
+        "meines",
+        "meinem",
+        "meiner",
+        "mein"
+      ],
+      "answer": 0,
+      "why": "*Bruders* з *-s* — це Genitiv чоловічого роду, тому *meines*. *meinem* — Dativ, він потребує *von* і форми *Bruder*; *meiner* — жіночий рід або множина."
+    },
+    {
+      "id": "genitive-2",
+      "type": "choice",
+      "q": "Der Beruf ___ Mutter ist sehr interessant.",
+      "options": [
+        "meiner",
+        "meines",
+        "meine",
+        "meinem"
+      ],
+      "answer": 0,
+      "why": "*Die Mutter* — жіночий рід, у Genitiv *meiner*, а сам іменник не змінюється. *meines* — для чоловічого й середнього роду, *meine* — Nominativ."
+    },
+    {
+      "id": "genitive-3",
+      "type": "choice",
+      "q": "Wo ist ___ Handy? Er sucht es überall.",
+      "options": [
+        "Toms",
+        "von Tom",
+        "der Tom",
+        "des Tom"
+      ],
+      "answer": 0,
+      "why": "До імені додаємо *-s* і ставимо його перед іменником, без артикля: *Toms Handy*. *von Tom* стояло б після іменника: *das Handy von Tom*."
+    },
+    {
+      "id": "genitive-4",
+      "type": "choice",
+      "q": "Як правильно написати «машина Анни»?",
+      "options": [
+        "Annas Auto",
+        "Anna's Auto",
+        "Anna Auto",
+        "Autos Anna"
+      ],
+      "answer": 0,
+      "why": "Ім'я + *-s* без апострофа, на відміну від англійської: *Annas Auto*. *-s* отримує власник, а не річ, тому *Autos Anna* неможливе."
+    },
+    {
+      "id": "genitive-5",
+      "type": "choice",
+      "q": "Die Fenster ___ sind sehr alt.",
+      "options": [
+        "des Hauses",
+        "des Haus",
+        "der Hauses",
+        "dem Haus"
+      ],
+      "answer": 0,
+      "why": "*Das Haus* — середній рід: *des*, а іменник після *-s* отримує *-es*: *des Hauses*. *des Haus* — закінчення загубилося; *dem Haus* — Dativ, він тут потребував би *von*."
+    },
+    {
+      "id": "genitive-6",
+      "type": "choice",
+      "q": "Hast du die Adresse ___?",
+      "options": [
+        "der Schule",
+        "des Schule",
+        "die Schule",
+        "der Schules"
+      ],
+      "answer": 0,
+      "why": "*Die Schule* — жіночий рід, у Genitiv артикль *der*, а іменник без закінчення. *des* — лише для чоловічого й середнього роду."
+    },
+    {
+      "id": "genitive-7",
+      "type": "choice",
+      "q": "Das Fahrrad ___ ist kaputt.",
+      "options": [
+        "von meinem Bruder",
+        "von meines Bruders",
+        "von mein Bruder",
+        "meinem Bruder"
+      ],
+      "answer": 0,
+      "why": "Після *von* завжди Dativ, і іменник без *-s*: *von meinem Bruder*. *von meines Bruders* змішує два способи, а сам Dativ без *von* належність тут не показує."
+    },
+    {
+      "id": "genitive-8",
+      "type": "choice",
+      "q": "Kennst du die Namen ___?",
+      "options": [
+        "der Kinder",
+        "der Kindern",
+        "des Kinder",
+        "den Kindern"
+      ],
+      "answer": 0,
+      "why": "Множина в Genitiv: *der*, а іменник як у Nominativ — *der Kinder*. *-n* буває лише в Dativ: *mit den Kindern*."
+    },
+    {
+      "id": "genitive-9",
+      "type": "choice",
+      "q": "___ Tasche ist das? — Das ist Leas Tasche.",
+      "options": [
+        "Wessen",
+        "Wer",
+        "Wem",
+        "Wen"
+      ],
+      "answer": 0,
+      "why": "*Wessen?* — «чий?», «чия?», і воно не змінюється. *Wem* питає «кому?»: *Wem gehört die Tasche?*, а просто перед іменником не стоїть."
+    },
+    {
+      "id": "genitive-10",
+      "type": "choice",
+      "q": "Am Ende ___ bekomme ich mein Geld.",
+      "options": [
+        "des Monats",
+        "der Monat",
+        "des Monat",
+        "dem Monat"
+      ],
+      "answer": 0,
+      "why": "*Der Monat* — чоловічий рід, Genitiv *des Monats* з *-s* на іменнику. *der Monat* — Nominativ: у чоловічому роді в Genitiv *der* не буває."
+    },
+    {
+      "id": "genitive-11",
+      "type": "choice",
+      "q": "Das ist der Garten ___ Nachbarn. Sie wohnen seit zehn Jahren hier.",
+      "options": [
+        "unserer",
+        "unseres",
+        "unsere",
+        "unserem"
+      ],
+      "answer": 0,
+      "why": "*Sie wohnen* показує, що сусідів кілька, а в множині Genitiv — *unserer*. *unseres* було б для одного сусіда.",
+      "hint": "(наші сусіди, множина)"
+    },
+    {
+      "id": "genitive-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Die Freundin von meinem Sohn heißt Lea.",
+        "Die Freundin von meinen Sohn heißt Lea.",
+        "Die Freundin von meinem Sohnes heißt Lea.",
+        "Die Freundin meinem Sohn heißt Lea."
+      ],
+      "answer": 0,
+      "why": "*Der Sohn* після *von* — у Dativ: *von meinem Sohn*. *meinen* — Akkusativ, а *-es* на іменнику буває в Genitiv, без *von*.",
+      "hint": "Подругу мого сина звуть Леа."
+    },
+    {
+      "id": "genitive-13",
+      "type": "choice",
+      "q": "Як сказати «склянка води»?",
+      "options": [
+        "ein Glas Wasser",
+        "ein Glas des Wasser",
+        "ein Glas vom Wassers",
+        "eines Glas Wasser"
+      ],
+      "answer": 0,
+      "why": "Після слів кількості (*ein Glas, ein Kilo, eine Flasche*) іменник стоїть просто, без Genitiv. Український родовий «води» тут не підказка."
+    },
+    {
+      "id": "genitive-14",
+      "type": "fill",
+      "q": "Die Farbe des ___ (Auto) gefällt mir nicht.",
+      "answer": [
+        "Autos"
+      ],
+      "why": "Після *des* іменник середнього роду отримує *-s*: *des Autos*."
+    },
+    {
+      "id": "genitive-15",
+      "type": "fill",
+      "q": "Das ist die Telefonnummer ___ Chefin.",
+      "answer": [
+        "meiner"
+      ],
+      "why": "*Die Chefin* — жіночий рід, Genitiv — *meiner*; *-s* на іменнику немає.",
+      "hint": "(mein)"
+    },
+    {
+      "id": "genitive-16",
+      "type": "fill",
+      "q": "Am Anfang ___ Films war es langweilig.",
+      "answer": [
+        "des"
+      ],
+      "why": "*Der Film* — чоловічий рід; *Films* уже має *-s*, тому артикль — *des*.",
+      "hint": "(означений артикль)"
+    },
+    {
+      "id": "genitive-17",
+      "type": "fill",
+      "q": "___ (Olena) Wohnung ist klein, aber gemütlich.",
+      "answer": [
+        "Olenas"
+      ],
+      "why": "Ім'я власника перед іменником отримує *-s* без апострофа: *Olenas Wohnung*."
+    },
+    {
+      "id": "genitive-18",
+      "type": "fill",
+      "q": "Das ist das Büro ___ Herrn Weber.",
+      "answer": [
+        "von"
+      ],
+      "why": "*Büro* вже має артикль, а власник стоїть після нього без Genitiv-закінчення, тому потрібне *von* + Dativ: *von Herrn Weber*.",
+      "hint": "(прийменник)"
+    },
+    {
+      "id": "genitive-19",
+      "type": "fill",
+      "q": "Das Zimmer ___ Tochter ist ganz oben.",
+      "answer": [
+        "unserer"
+      ],
+      "why": "*Die Tochter* — жіночий рід, у Genitiv *unser* отримує *-er*: *unserer Tochter*.",
+      "hint": "(unser)"
+    },
+    {
+      "id": "genitive-20",
+      "type": "order",
+      "words": [
+        "Wie",
+        "heißt",
+        "die",
+        "Freundin",
+        "deines",
+        "Bruders"
+      ],
+      "answer": [
+        "Wie heißt die Freundin deines Bruders"
+      ],
+      "why": "Спершу річ чи особа, про яку мова (*die Freundin*), потім власник у Genitiv: *deines Bruders*.",
+      "hint": "Як звуть дівчину твого брата?"
+    },
+    {
+      "id": "genitive-21",
+      "type": "order",
+      "words": [
+        "Ist",
+        "das",
+        "der",
+        "Schlüssel",
+        "von",
+        "deiner",
+        "Schwester"
+      ],
+      "answer": [
+        "Ist das der Schlüssel von deiner Schwester"
+      ],
+      "why": "Питання починається з *Ist*; *von* + Dativ стоїть після іменника: *der Schlüssel von deiner Schwester*.",
+      "hint": "Це ключ твоєї сестри?"
+    },
+    {
+      "id": "genitive-22",
+      "type": "order",
+      "words": [
+        "Die",
+        "Wohnung",
+        "meiner",
+        "Eltern",
+        "ist",
+        "sehr",
+        "hell"
+      ],
+      "answer": [
+        "Die Wohnung meiner Eltern ist sehr hell"
+      ],
+      "why": "*Die Wohnung meiner Eltern* — одна частина речення, вона займає перше місце, а *ist* — друге.",
+      "hint": "Квартира моїх батьків дуже світла."
+    },
+    {
+      "id": "genitive-23",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "Annas",
+        "neuen",
+        "Freund"
+      ],
+      "answer": [
+        "Kennst du Annas neuen Freund"
+      ],
+      "why": "Ім'я з *-s* стоїть перед іменником і перед прикметником: *Annas neuen Freund*. Артикль тут зайвий.",
+      "hint": "Ти знаєш нового хлопця Анни?"
+    },
+    {
+      "id": "genitive-24",
+      "type": "order",
+      "words": [
+        "Wo",
+        "ist",
+        "die",
+        "Brille",
+        "meines",
+        "Vaters"
+      ],
+      "answer": [
+        "Wo ist die Brille meines Vaters"
+      ],
+      "why": "Після *Wo* — дієслово, далі *die Brille* і власник у Genitiv: *meines Vaters*.",
+      "hint": "Де окуляри мого тата?"
+    }
+  ]
+}

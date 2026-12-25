@@ -1,0 +1,342 @@
+{
+  "questions": [
+    {
+      "id": "indefinido-regular-1",
+      "type": "choice",
+      "q": "Ayer ___ con mi madre por teléfono.",
+      "hint": "(я)",
+      "options": [
+        "hablé",
+        "habló",
+        "hablo",
+        "hablaste"
+      ],
+      "answer": 0,
+      "why": "Дія закінчилася вчора, а «я» в дієсловах на -ar — *-é*: *Ayer hablé con mi madre.* *habló* — «він, вона», *hablaste* — «ти», *hablo* — теперішній час, з *ayer* він не поєднується."
+    },
+    {
+      "id": "indefinido-regular-2",
+      "type": "choice",
+      "q": "Anoche Ana ___ en un restaurante italiano.",
+      "options": [
+        "cenó",
+        "cené",
+        "cena",
+        "cenaron"
+      ],
+      "answer": 0,
+      "why": "*Ana* — третя особа однини, *cenar* — на -ar, тому *-ó*: *Anoche Ana cenó…* *cené* — «я», *cenaron* — «вони», *cena* — теперішній час, а *anoche* вказує на минуле."
+    },
+    {
+      "id": "indefinido-regular-3",
+      "type": "choice",
+      "q": "El año pasado mis padres ___ a Italia.",
+      "options": [
+        "viajaron",
+        "viajó",
+        "viajan",
+        "viajieron"
+      ],
+      "answer": 0,
+      "why": "*mis padres* — «вони», а в *viajar* (на -ar) закінчення *-aron*: *viajaron*. *-ieron* мають лише дієслова на -er та -ir; *viajó* — однина, *viajan* — теперішній час."
+    },
+    {
+      "id": "indefinido-regular-4",
+      "type": "choice",
+      "q": "El lunes pasado Pablo ___ una carta a su abuela.",
+      "options": [
+        "escribió",
+        "escribí",
+        "escribe",
+        "escribó"
+      ],
+      "answer": 0,
+      "why": "*escribir* — на -ir, третя особа однини — *-ió*: *Pablo escribió una carta.* *escribí* — «я», *escribe* — теперішній час, а форма *escribó* не існує: закінчення *-ó* без *i* мають дієслова на -ar."
+    },
+    {
+      "id": "indefinido-regular-5",
+      "type": "choice",
+      "q": "¿Qué ___ tú ayer en el supermercado?",
+      "options": [
+        "compraste",
+        "compró",
+        "compras",
+        "compré"
+      ],
+      "answer": 0,
+      "why": "З *tú* дієслова на -ar мають *-aste*, без *-s* на кінці: *¿Qué compraste?* *compró* — «він», *compré* — «я», *compras* — теперішній час, а мова про вчора."
+    },
+    {
+      "id": "indefinido-regular-6",
+      "type": "choice",
+      "q": "¿Vosotros ___ el partido anoche?",
+      "options": [
+        "visteis",
+        "vieron",
+        "vimos",
+        "veis"
+      ],
+      "answer": 0,
+      "why": "*vosotros* — закінчення *-isteis*: *¿Visteis el partido anoche?* *vieron* — «вони» або *ustedes*, *vimos* — «ми», *veis* — теперішній час, що не поєднується з *anoche*."
+    },
+    {
+      "id": "indefinido-regular-7",
+      "type": "choice",
+      "q": "У якому реченні йдеться про минуле?",
+      "options": [
+        "Habló con Ana.",
+        "Hablo con Ana.",
+        "Habla con Ana.",
+        "Hablas con Ana."
+      ],
+      "answer": 0,
+      "why": "*habló* зі знаком наголосу на останньому складі — «він поговорив». *hablo* без знака — «я розмовляю», *habla* і *hablas* — теж теперішній час."
+    },
+    {
+      "id": "indefinido-regular-8",
+      "type": "choice",
+      "q": "Normalmente comemos en casa, pero ayer ___ en un bar.",
+      "hint": "(ми)",
+      "options": [
+        "comimos",
+        "comemos",
+        "comieron",
+        "comamos"
+      ],
+      "answer": 0,
+      "why": "У дієслів на -er «ми» в минулому — *-imos*: *ayer comimos*. *comemos* — теперішній час (зазвичай), *comieron* — «вони»; *comamos* минулого часу не передає."
+    },
+    {
+      "id": "indefinido-regular-9",
+      "type": "choice",
+      "q": "У якому реченні *trabajamos* — минулий час?",
+      "options": [
+        "El viernes pasado trabajamos hasta las ocho.",
+        "Trabajamos todos los días hasta las ocho.",
+        "Mañana trabajamos hasta las ocho.",
+        "Ahora trabajamos en casa."
+      ],
+      "answer": 0,
+      "why": "Форма *nosotros* в дієсловах на -ar однакова в presente та indefinido, час показує контекст: *el viernes pasado* — минуле. *todos los días* і *ahora* — теперішнє, *mañana* — план на майбутнє."
+    },
+    {
+      "id": "indefinido-regular-10",
+      "type": "choice",
+      "q": "Anoche ___ tarde a casa.",
+      "hint": "(я)",
+      "options": [
+        "volví",
+        "vuelví",
+        "volvé",
+        "volvió"
+      ],
+      "answer": 0,
+      "why": "Зміна *o → ue* є лише в presente (*vuelvo*), а в indefinido корінь звичайний: *volví*. *volver* — на -er, тому «я» — *-í*, а не *-é*; *volvió* — «він, вона»."
+    },
+    {
+      "id": "indefinido-regular-11",
+      "type": "choice",
+      "q": "Ayer ___ todas las ventanas y salí de casa.",
+      "hint": "(я)",
+      "options": [
+        "cerré",
+        "cierré",
+        "cerrí",
+        "cierro"
+      ],
+      "answer": 0,
+      "why": "*cerrar* втрачає *ie* в indefinido: *cierro*, але *cerré*. *cerrí* — закінчення дієслів на -er та -ir, *cierro* — теперішній час, а поруч стоїть *ayer*."
+    },
+    {
+      "id": "indefinido-regular-12",
+      "type": "choice",
+      "q": "Mi abuela nació en 1940 y ___ toda su vida en Sevilla.",
+      "options": [
+        "vivió",
+        "vivó",
+        "viví",
+        "vivieron"
+      ],
+      "answer": 0,
+      "why": "Ціле життя подано як завершене, *mi abuela* — третя особа: *vivió*. *vivó* без *i* — помилкова форма, *viví* — «я», *vivieron* — «вони»."
+    },
+    {
+      "id": "indefinido-regular-13",
+      "type": "choice",
+      "q": "Як правильно написати «Учора він побачив Ану»?",
+      "options": [
+        "Ayer vio a Ana.",
+        "Ayer vió a Ana.",
+        "Ayer vi a Ana.",
+        "Ayer ve a Ana."
+      ],
+      "answer": 0,
+      "why": "*vio* має один склад, тому пишеться без знака наголосу. *vió* — помилка в написанні, *vi* — «я побачив», *ve* — теперішній час."
+    },
+    {
+      "id": "indefinido-regular-14",
+      "type": "choice",
+      "q": "Ayer Lucía salió de casa a las ocho, compró el periódico y ___ en un bar.",
+      "options": [
+        "desayunó",
+        "desayuno",
+        "desayuna",
+        "desayuné"
+      ],
+      "answer": 0,
+      "why": "Події йдуть одна за одною, тож усі дієслова — в indefinido: *salió, compró, desayunó*. *desayuno* без знака — «я снідаю», *desayuna* — теперішній час, *desayuné* — «я поснідав»."
+    },
+    {
+      "id": "indefinido-regular-15",
+      "type": "fill",
+      "q": "Ayer Marta ___ (trabajar) hasta las nueve.",
+      "answer": [
+        "trabajó"
+      ],
+      "strict": true,
+      "why": "*Marta* — третя особа, дієслово на -ar: *trabajó*. Знак наголосу тут обов'язковий: *trabajo* без нього — «я працюю»."
+    },
+    {
+      "id": "indefinido-regular-16",
+      "type": "fill",
+      "q": "La semana pasada mis amigos ___ (comer) en mi casa.",
+      "answer": [
+        "comieron"
+      ],
+      "why": "*mis amigos* — «вони», *comer* — на -er, тому *-ieron*: *comieron*."
+    },
+    {
+      "id": "indefinido-regular-17",
+      "type": "fill",
+      "q": "El verano pasado yo ___ (conocer) a mucha gente.",
+      "answer": [
+        "conocí"
+      ],
+      "why": "«Я» в дієсловах на -er — *-í*: *conocí*. Форма *conozco* — лише в presente."
+    },
+    {
+      "id": "indefinido-regular-18",
+      "type": "fill",
+      "q": "¿A qué hora ___ (salir) tú anoche?",
+      "answer": [
+        "saliste"
+      ],
+      "why": "*tú* в дієсловах на -ir — *-iste*, без *-s*: *saliste*. *anoche* вимагає минулого часу."
+    },
+    {
+      "id": "indefinido-regular-19",
+      "type": "fill",
+      "q": "Ayer nosotros no ___ (salir) de casa.",
+      "answer": [
+        "salimos"
+      ],
+      "why": "*nosotros* в дієсловах на -ir — *-imos*: *salimos*. Така сама форма є в presente, але *ayer* показує, що це минуле."
+    },
+    {
+      "id": "indefinido-regular-20",
+      "type": "fill",
+      "q": "¿Dónde ___ (aprender) vosotros a bailar el año pasado?",
+      "answer": [
+        "aprendisteis"
+      ],
+      "why": "*vosotros* в дієсловах на -er — *-isteis*: *aprendisteis*. *aprendéis* — теперішній час, а мова про торік."
+    },
+    {
+      "id": "indefinido-regular-21",
+      "type": "fill",
+      "q": "Carlos ___ (nacer) en Bilbao en 1995.",
+      "answer": [
+        "nació"
+      ],
+      "why": "*Carlos* — третя особа, *nacer* — на -er: *nació*. Українське «народився» має «-ся», а іспанське *nacer* зворотного займенника не має."
+    },
+    {
+      "id": "indefinido-regular-22",
+      "type": "order",
+      "words": [
+        "Ayer",
+        "comimos",
+        "en",
+        "casa",
+        "de",
+        "Marta"
+      ],
+      "answer": [
+        "Ayer comimos en casa de Marta",
+        "Comimos en casa de Marta ayer"
+      ],
+      "hint": "Учора ми їли вдома в Марти.",
+      "why": "«Ми» в минулому від *comer* — *comimos*. *ayer* може стояти на початку або в кінці."
+    },
+    {
+      "id": "indefinido-regular-23",
+      "type": "order",
+      "words": [
+        "Mis",
+        "padres",
+        "vivieron",
+        "cinco",
+        "años",
+        "en",
+        "Argentina"
+      ],
+      "answer": [
+        "Mis padres vivieron cinco años en Argentina",
+        "Mis padres vivieron en Argentina cinco años"
+      ],
+      "hint": "Мої батьки прожили п'ять років в Аргентині.",
+      "why": "Період завершився, тому indefinido: *vivieron*. Місце й тривалість можна поміняти місцями."
+    },
+    {
+      "id": "indefinido-regular-24",
+      "type": "order",
+      "words": [
+        "Anoche",
+        "no",
+        "salimos",
+        "de",
+        "casa"
+      ],
+      "answer": [
+        "Anoche no salimos de casa",
+        "No salimos de casa anoche"
+      ],
+      "hint": "Учора ввечері ми не виходили з дому.",
+      "why": "*no* стоїть прямо перед дієсловом, а *anoche* — на початку або в кінці. «З дому» — *de casa*."
+    },
+    {
+      "id": "indefinido-regular-25",
+      "type": "order",
+      "words": [
+        "A",
+        "qué",
+        "hora",
+        "llegó",
+        "el",
+        "tren"
+      ],
+      "answer": [
+        "A qué hora llegó el tren"
+      ],
+      "hint": "О котрій годині прибув поїзд?",
+      "why": "Після питального виразу йде дієслово, а потім підмет: *¿A qué hora llegó el tren?* *el tren* — третя особа, тому *llegó*."
+    },
+    {
+      "id": "indefinido-regular-26",
+      "type": "order",
+      "words": [
+        "Ana",
+        "abrió",
+        "la",
+        "puerta",
+        "y",
+        "entró"
+      ],
+      "answer": [
+        "Ana abrió la puerta y entró"
+      ],
+      "hint": "Ана відчинила двері й увійшла.",
+      "why": "Дві події одна за одною — обидві в indefinido: *abrir → abrió*, *entrar → entró*."
+    }
+  ]
+}

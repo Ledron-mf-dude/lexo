@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "condicional-1",
+      "type": "choice",
+      "q": "Este verano me ___ viajar a Italia, pero no tengo dinero.",
+      "options": [
+        "gustaría",
+        "gustarías",
+        "gustaríamos",
+        "gustarían"
+      ],
+      "answer": 0,
+      "why": "Бажання — *me gustaría* + інфінітив. Подобається сама дія *viajar*, тому дієслово в однині третьої особи; «я» вже є в *me*, отже *gustarías* чи *gustaríamos* зайві."
+    },
+    {
+      "id": "condicional-2",
+      "type": "choice",
+      "q": "Perdone, ¿me ___ decir dónde está la estación?",
+      "options": [
+        "podré",
+        "podría",
+        "poder",
+        "poderías"
+      ],
+      "answer": 1,
+      "why": "Ввічливе прохання до незнайомця — *¿Me podría decir…?* *podré* — «я зможу», *poder* — інфінітив, а форми *poderías* немає: основа *poder* у condicional — *podr-*."
+    },
+    {
+      "id": "condicional-3",
+      "type": "choice",
+      "q": "Yo que tú, ___ al médico.",
+      "options": [
+        "irías",
+        "iríais",
+        "iría",
+        "ir"
+      ],
+      "answer": 2,
+      "why": "*Yo que tú* — «на твоєму місці я…», тому потрібна форма *yo*: *iría*. *irías* — «ти пішов би», хоч порада й адресована «тобі»."
+    },
+    {
+      "id": "condicional-4",
+      "type": "choice",
+      "q": "¿Una cena en la playa? ¡___ genial!",
+      "options": [
+        "Serías",
+        "Ser",
+        "Seríamos",
+        "Sería"
+      ],
+      "answer": 3,
+      "why": "Уявна ситуація: «було б чудово» — *sería*, третя особа однини, бо йдеться про вечерю. *Ser* утворює condicional правильно: *ser + ía*."
+    },
+    {
+      "id": "condicional-5",
+      "type": "choice",
+      "q": "Con más dinero, nosotros ___ una casa en el campo.",
+      "options": [
+        "tendríamos",
+        "teneríamos",
+        "tendríais",
+        "tendrían"
+      ],
+      "answer": 0,
+      "why": "З *nosotros* закінчення *-íamos*, а основа *tener* неправильна — *tendr-*: *tendríamos*. *teneríamos* не існує, *tendríais* — *vosotros*, *tendrían* — *ellos*."
+    },
+    {
+      "id": "condicional-6",
+      "type": "choice",
+      "q": "Con más tiempo, mis padres ___ mucho más.",
+      "options": [
+        "viajaría",
+        "viajarían",
+        "viajaríais",
+        "viajar"
+      ],
+      "answer": 1,
+      "why": "*Mis padres* — вони, отже *viajarían*. *viajaría* — однина, *viajaríais* — для *vosotros*, а інфінітив сам присудком не буває."
+    },
+    {
+      "id": "condicional-7",
+      "type": "choice",
+      "q": "Tengo dos días libres. ¿Qué ___ tú en mi lugar?",
+      "options": [
+        "hacerías",
+        "haría",
+        "harías",
+        "haríais"
+      ],
+      "answer": 2,
+      "why": "Основа *hacer* у condicional — *har-*, з *tú* — *harías*. Форма *hacerías* помилкова, *haría* — «я / він», *haríais* — «ви»."
+    },
+    {
+      "id": "condicional-8",
+      "type": "choice",
+      "q": "¿Te ___ venir conmigo al concierto?",
+      "options": [
+        "gustarías",
+        "gustarían",
+        "gustar",
+        "gustaría"
+      ],
+      "answer": 3,
+      "why": "Запрошення: *¿Te gustaría…?* «Тобі» — це *te*, а дієслово залежить від *venir*, тому стоїть в однині. *gustarías* — типова калька з «ти хотів би»."
+    },
+    {
+      "id": "condicional-9",
+      "type": "choice",
+      "q": "Y vosotros, ¿___ vivir en otro país?",
+      "options": [
+        "podríais",
+        "poderíais",
+        "podríamos",
+        "podría"
+      ],
+      "answer": 0,
+      "why": "З *vosotros* — закінчення *-íais*, основа *podr-*: *podríais*. *poderíais* має правильну основу, якої в *poder* тут немає; *podríamos* — «ми»."
+    },
+    {
+      "id": "condicional-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Me encantaría conozco Argentina.",
+        "Me encantaría conocer Argentina.",
+        "Yo encantaría conocer Argentina.",
+        "Me encantarían conocer Argentina."
+      ],
+      "answer": 1,
+      "why": "Бажання — *me encantaría* + інфінітив *conocer*. Після *encantaría* не може стояти особова форма *conozco*, без *me* речення не має сенсу, а множини *encantarían* інфінітив не вимагає."
+    },
+    {
+      "id": "condicional-11",
+      "type": "choice",
+      "q": "Яке речення — ввічливе прохання?",
+      "options": [
+        "¿Cerraste la ventana ayer?",
+        "Siempre cierras la ventana.",
+        "¿Podrías cerrar la ventana, por favor?",
+        "Yo cerraría la ventana."
+      ],
+      "answer": 2,
+      "why": "*¿Podrías…?* — «чи не міг би ти…?». *Yo cerraría* — «я б зачинив»: це порада чи думка, а не прохання; решта речень просто про факти."
+    },
+    {
+      "id": "condicional-12",
+      "type": "choice",
+      "q": "Ana ___ la verdad, pero tiene miedo.",
+      "options": [
+        "deciría",
+        "diciría",
+        "dirías",
+        "diría"
+      ],
+      "answer": 3,
+      "why": "*decir* у condicional має основу *dir-*: *Ana diría* — «сказала б». Форм *deciría* і *diciría* немає, а *dirías* — «ти сказав би»."
+    },
+    {
+      "id": "condicional-13",
+      "type": "choice",
+      "q": "Mi hermano tiene un coche. Con un coche yo también ___ los fines de semana.",
+      "options": [
+        "saldría",
+        "saliría",
+        "saldrías",
+        "saldrían"
+      ],
+      "answer": 0,
+      "why": "Основа *salir* — *saldr-*, з *yo* — *saldría*: «я теж виїжджав би». *saliría* — неправильна основа, *saldrías* — «ти», *saldrían* — «вони»."
+    },
+    {
+      "id": "condicional-14",
+      "type": "fill",
+      "q": "Yo que tú, ___ (hablar) con la profesora.",
+      "answer": [
+        "hablaría"
+      ],
+      "hint": "(condicional)",
+      "why": "Порада *yo que tú* вимагає форми *yo*: інфінітив *hablar* + *-ía*. Діє уявний «я», тому не *hablarías*."
+    },
+    {
+      "id": "condicional-15",
+      "type": "fill",
+      "q": "A Pablo le ___ (encantar) vivir en Sevilla, pero trabaja en Bilbao.",
+      "answer": [
+        "encantaría"
+      ],
+      "hint": "(condicional)",
+      "why": "Мрія, яка поки не збулася: *le encantaría* — «дуже хотів би». Дієслово в однині, бо «подобається» дія *vivir*."
+    },
+    {
+      "id": "condicional-16",
+      "type": "fill",
+      "q": "¿___ (poder, tú) ayudarme con la cena, por favor?",
+      "answer": [
+        "Podrías"
+      ],
+      "hint": "(condicional, ввічливо)",
+      "why": "Ввічливе «чи не міг би ти» — *¿Podrías…?*, з основою *podr-* і закінченням *-ías* для *tú*."
+    },
+    {
+      "id": "condicional-17",
+      "type": "fill",
+      "q": "En tu lugar, yo no ___ (decir) nada.",
+      "answer": [
+        "diría"
+      ],
+      "hint": "(condicional)",
+      "why": "*En tu lugar* — «на твоєму місці», далі condicional. *decir* → *dir-* + *ía*."
+    },
+    {
+      "id": "condicional-18",
+      "type": "fill",
+      "q": "Perdone, ¿___ (poder, usted) repetir, por favor?",
+      "answer": [
+        "podría"
+      ],
+      "hint": "(condicional, ввічливо)",
+      "why": "До незнайомця (*perdone*) — форма *usted*: *podría*. *Podrías* було б звертанням на «ти»."
+    },
+    {
+      "id": "condicional-19",
+      "type": "fill",
+      "q": "Sin los niños, nosotros ___ (salir) más.",
+      "answer": [
+        "saldríamos"
+      ],
+      "hint": "(condicional)",
+      "why": "Уявна ситуація з *nosotros*: *saldr-* + *-íamos*. Основа така сама, як у futuro *saldremos*."
+    },
+    {
+      "id": "condicional-20",
+      "type": "fill",
+      "q": "Tengo hambre. Ahora mismo ___ (comer, yo) una pizza entera.",
+      "answer": [
+        "comería"
+      ],
+      "hint": "(condicional)",
+      "why": "«З'їв би» — *comería*: інфінітив *comer* + *-ía*. *comía* без *-er-* — це минуле «я їв»."
+    },
+    {
+      "id": "condicional-21",
+      "type": "fill",
+      "q": "¿Vivir cerca del mar? ¡Eso ___ (ser) fantástico!",
+      "answer": [
+        "sería"
+      ],
+      "hint": "(condicional)",
+      "why": "«Це було б чудово» — *eso sería*. *ser* тут правильне: *ser + ía*."
+    },
+    {
+      "id": "condicional-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "gustaría",
+        "aprender",
+        "a",
+        "cocinar"
+      ],
+      "answer": [
+        "Me gustaría aprender a cocinar"
+      ],
+      "hint": "Я хотів би навчитися готувати.",
+      "why": "*Me gustaría* + інфінітив; *aprender* потребує *a* перед наступним дієсловом. Підмет *yo* тут не ставимо."
+    },
+    {
+      "id": "condicional-23",
+      "type": "order",
+      "words": [
+        "Podrías",
+        "cerrar",
+        "la",
+        "puerta",
+        "por",
+        "favor"
+      ],
+      "answer": [
+        "Podrías cerrar la puerta por favor",
+        "Por favor podrías cerrar la puerta",
+        "Podrías por favor cerrar la puerta"
+      ],
+      "hint": "Чи не міг би ти зачинити двері, будь ласка?",
+      "why": "*Podrías* + інфінітив — ввічливе прохання; українське «не» зникає. *Por favor* може стояти на початку, в середині або в кінці."
+    },
+    {
+      "id": "condicional-24",
+      "type": "order",
+      "words": [
+        "Yo",
+        "que",
+        "tú",
+        "tomaría",
+        "un",
+        "taxi"
+      ],
+      "answer": [
+        "Yo que tú tomaría un taxi",
+        "Tomaría un taxi yo que tú"
+      ],
+      "hint": "На твоєму місці я взяв би таксі.",
+      "why": "*Yo que tú* — сталий вираз, його слова не розриваються; далі condicional у формі *yo*: *tomaría*."
+    },
+    {
+      "id": "condicional-25",
+      "type": "order",
+      "words": [
+        "A",
+        "Marta",
+        "le",
+        "encantaría",
+        "vivir",
+        "en",
+        "Málaga"
+      ],
+      "answer": [
+        "A Marta le encantaría vivir en Málaga",
+        "Le encantaría vivir en Málaga a Marta"
+      ],
+      "hint": "Марті дуже хотілося б жити в Малазі.",
+      "why": "*A Marta* і *le* називають ту саму людину, і *le* обов'язкове. Після *encantaría* — інфінітив."
+    }
+  ]
+}

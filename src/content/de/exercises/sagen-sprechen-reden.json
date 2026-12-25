@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "id": "sagen-sprechen-reden-1",
+      "type": "choice",
+      "q": "Tom ___, dass er morgen kommt.",
+      "options": [
+        "sagt",
+        "spricht",
+        "redet",
+        "unterhält sich"
+      ],
+      "answer": 0,
+      "why": "Після дієслова йде сам зміст (*dass…*), тому *sagen*. *sprechen*, *reden* та *sich unterhalten* називають розмову і *dass* після себе не мають."
+    },
+    {
+      "id": "sagen-sprechen-reden-2",
+      "type": "choice",
+      "q": "Olena ___ drei Sprachen: Ukrainisch, Deutsch und Englisch.",
+      "options": [
+        "spricht",
+        "sagt",
+        "redet",
+        "erzählt"
+      ],
+      "answer": 0,
+      "why": "Володіти мовою — лише *sprechen*. *reden* — «балакати», про знання мови його не вживаємо, а *sagen* потребує конкретних слів."
+    },
+    {
+      "id": "sagen-sprechen-reden-3",
+      "type": "choice",
+      "q": "Kannst du mir bitte ___, wie spät es ist?",
+      "options": [
+        "sagen",
+        "sprechen",
+        "reden"
+      ],
+      "answer": 0,
+      "why": "Далі йде потрібна інформація (*wie spät es ist*), тому *sagen* + Dativ: *mir sagen*. *sprechen* і *reden* називають лише розмову."
+    },
+    {
+      "id": "sagen-sprechen-reden-4",
+      "type": "choice",
+      "q": "Opa ___ den Kindern jeden Abend eine Geschichte.",
+      "options": [
+        "erzählt",
+        "sagt",
+        "spricht",
+        "redet"
+      ],
+      "answer": 0,
+      "why": "Історію «розповідають»: *erzählen* + Dativ (*den Kindern*) + Akkusativ (*eine Geschichte*). *sagen* — про окремі слова, а *reden* не має такого додатка."
+    },
+    {
+      "id": "sagen-sprechen-reden-5",
+      "type": "choice",
+      "q": "Guten Tag, Klein hier. Kann ich bitte mit Herrn Weber ___?",
+      "options": [
+        "sprechen",
+        "sagen",
+        "erzählen",
+        "antworten"
+      ],
+      "answer": 0,
+      "why": "*mit* + людина — це розмова, тому *sprechen*. *sagen* і *erzählen* потребують змісту: що саме сказати чи розповісти."
+    },
+    {
+      "id": "sagen-sprechen-reden-6",
+      "type": "choice",
+      "q": "Sag ___ bitte, wo du bist.",
+      "options": [
+        "mir",
+        "mich",
+        "mit mir",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "Кому сказати — Dativ без прийменника: *Sag mir*. *mit mir* поєднується з *sprechen*, а *mich* — Akkusativ."
+    },
+    {
+      "id": "sagen-sprechen-reden-7",
+      "type": "choice",
+      "q": "Erzähl uns ___ deiner Reise!",
+      "options": [
+        "von",
+        "über",
+        "mit",
+        "an"
+      ],
+      "answer": 0,
+      "why": "*erzählen von* + Dativ: *von deiner Reise*. *über* потребувало б Akkusativ: *über deine Reise*."
+    },
+    {
+      "id": "sagen-sprechen-reden-8",
+      "type": "choice",
+      "q": "Wir haben lange über den Urlaub ___.",
+      "options": [
+        "gesprochen",
+        "gesagt",
+        "gesprecht",
+        "gesagen"
+      ],
+      "answer": 0,
+      "why": "Говорити про щось — *sprechen über*, Partizip II — *gesprochen*. *gesagt* не поєднується так з *über*, а форм *gesprecht* і *gesagen* немає."
+    },
+    {
+      "id": "sagen-sprechen-reden-9",
+      "type": "choice",
+      "q": "Meine Nachbarin ___ immer „Guten Morgen“ zu mir.",
+      "options": [
+        "sagt",
+        "spricht",
+        "redet",
+        "erzählt"
+      ],
+      "answer": 0,
+      "why": "Названо самі слова — «Guten Morgen», тому *sagen*. Сталі сполуки: *Guten Tag sagen, Ja sagen*."
+    },
+    {
+      "id": "sagen-sprechen-reden-10",
+      "type": "choice",
+      "q": "Was passt? „Lukas ___ mit seinem Bruder über Fußball.“",
+      "options": [
+        "redet",
+        "sagt",
+        "erzählt sich",
+        "sagt sich"
+      ],
+      "answer": 0,
+      "why": "*mit* + людина та *über* + тема — розмова: *reden* (або *sprechen*). *sagen* потребує самих слів, а не теми."
+    },
+    {
+      "id": "sagen-sprechen-reden-11",
+      "type": "choice",
+      "q": "Der Lehrer hat uns eine lustige Geschichte ___.",
+      "options": [
+        "erzählt",
+        "geerzählt",
+        "gesprochen",
+        "geredet"
+      ],
+      "answer": 0,
+      "why": "*erzählen* має невідокремлюваний префікс *er-*, тому Partizip II без *ge-*: *erzählt*. *gesprochen* і *geredet* не поєднуються з *Geschichte*."
+    },
+    {
+      "id": "sagen-sprechen-reden-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Sie sagt, dass sie müde ist.",
+        "Sie spricht, dass sie müde ist.",
+        "Sie redet, dass sie müde ist.",
+        "Sie sagt mich, dass sie müde ist."
+      ],
+      "answer": 0,
+      "why": "Перед *dass* — *sagen*. Якщо додаємо, кому, потрібен Dativ: *Sie sagt mir*, а не *mich*.",
+      "hint": "Вона каже, що втомлена."
+    },
+    {
+      "id": "sagen-sprechen-reden-13",
+      "type": "fill",
+      "q": "___ (sprechen) du Ukrainisch?",
+      "answer": [
+        "Sprichst"
+      ],
+      "why": "Голосна *e* змінюється на *i* у формах *du* та *er*: *du sprichst*."
+    },
+    {
+      "id": "sagen-sprechen-reden-14",
+      "type": "fill",
+      "q": "Mein Bruder ___ (reden) den ganzen Tag über Autos.",
+      "answer": [
+        "redet"
+      ],
+      "why": "Основа *red-* закінчується на *-d*, тому перед *-t* з'являється *-e-*: *er redet*."
+    },
+    {
+      "id": "sagen-sprechen-reden-15",
+      "type": "fill",
+      "q": "Der Arzt hat ___ (sagen), dass ich zu Hause bleiben soll.",
+      "answer": [
+        "gesagt"
+      ],
+      "why": "*sagen* — правильне дієслово: *gesagt*. Далі йде зміст — речення з *dass*."
+    },
+    {
+      "id": "sagen-sprechen-reden-16",
+      "type": "fill",
+      "q": "Ich habe gestern mit meiner Chefin ___ (sprechen).",
+      "answer": [
+        "gesprochen"
+      ],
+      "why": "Partizip II від *sprechen* — *gesprochen*, з *o* та *-en*."
+    },
+    {
+      "id": "sagen-sprechen-reden-17",
+      "type": "fill",
+      "q": "Können Sie mir bitte Ihren Namen ___?",
+      "answer": [
+        "sagen"
+      ],
+      "why": "Ім'я — це конкретна інформація, яку просять назвати: *den Namen sagen*. *sprechen* тут не підходить.",
+      "hint": "(sagen чи sprechen?)"
+    },
+    {
+      "id": "sagen-sprechen-reden-18",
+      "type": "fill",
+      "q": "Tom ___ sehr gut Spanisch.",
+      "answer": [
+        "spricht"
+      ],
+      "why": "Про володіння мовою — *sprechen*, у формі *er* — *spricht*.",
+      "hint": "(reden чи sprechen?)"
+    },
+    {
+      "id": "sagen-sprechen-reden-19",
+      "type": "fill",
+      "q": "Oma hat uns viel von ihrer Schulzeit ___.",
+      "answer": [
+        "erzählt"
+      ],
+      "why": "Про минуле розповідають: *erzählen von*. Partizip II — *erzählt*, без *ge-*.",
+      "hint": "(sagen чи erzählen?)"
+    },
+    {
+      "id": "sagen-sprechen-reden-20",
+      "type": "order",
+      "words": [
+        "Was",
+        "hat",
+        "der",
+        "Arzt",
+        "gesagt"
+      ],
+      "answer": [
+        "Was hat der Arzt gesagt"
+      ],
+      "why": "*Was* запитує про зміст слів, тому *sagen*; Partizip II — у кінці.",
+      "hint": "Що сказав лікар?"
+    },
+    {
+      "id": "sagen-sprechen-reden-21",
+      "type": "order",
+      "words": [
+        "Sprechen",
+        "Sie",
+        "auch",
+        "Englisch"
+      ],
+      "answer": [
+        "Sprechen Sie auch Englisch"
+      ],
+      "why": "Мова — з *sprechen*, без прийменника. У питанні дієслово — перше.",
+      "hint": "Ви говорите й англійською?"
+    },
+    {
+      "id": "sagen-sprechen-reden-22",
+      "type": "order",
+      "words": [
+        "Erzählst",
+        "du",
+        "uns",
+        "eine",
+        "Geschichte"
+      ],
+      "answer": [
+        "Erzählst du uns eine Geschichte"
+      ],
+      "why": "Кому — Dativ (*uns*), що — Akkusativ (*eine Geschichte*).",
+      "hint": "Розкажеш нам історію?"
+    },
+    {
+      "id": "sagen-sprechen-reden-23",
+      "type": "order",
+      "words": [
+        "Kann",
+        "ich",
+        "kurz",
+        "mit",
+        "dir",
+        "reden"
+      ],
+      "answer": [
+        "Kann ich kurz mit dir reden",
+        "Kann ich mit dir kurz reden"
+      ],
+      "why": "*reden mit* + Dativ; інфінітив після *kann* — у кінці.",
+      "hint": "Можна з тобою хвилинку поговорити?"
+    },
+    {
+      "id": "sagen-sprechen-reden-24",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "mit",
+        "dem",
+        "Lehrer",
+        "gesprochen"
+      ],
+      "answer": [
+        "Hast du mit dem Lehrer gesprochen"
+      ],
+      "why": "*sprechen mit* + Dativ: *mit dem Lehrer*; Partizip II *gesprochen* — у кінці.",
+      "hint": "Ти поговорив з учителем?"
+    }
+  ]
+}

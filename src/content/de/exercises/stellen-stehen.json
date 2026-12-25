@@ -1,0 +1,297 @@
+{
+  "questions": [
+    {
+      "id": "stellen-stehen-1",
+      "type": "choice",
+      "q": "Ich ___ die Flasche auf den Tisch.",
+      "options": [
+        "stelle",
+        "stehe",
+        "liege",
+        "sitze"
+      ],
+      "answer": 0,
+      "why": "Дія з додатком (*die Flasche*), куди? — *stellen* + Akkusativ: *auf den Tisch*. *stehe, liege, sitze* — стан, додатка вони не мають."
+    },
+    {
+      "id": "stellen-stehen-2",
+      "type": "choice",
+      "q": "Das Buch ___ auf dem Tisch.",
+      "options": [
+        "liegt",
+        "legt",
+        "stellt",
+        "setzt"
+      ],
+      "answer": 0,
+      "why": "Книжка вже там, де? — стан: *liegen* + Dativ (*auf dem Tisch*). *legt, stellt, setzt* — дії, які хтось робить із чимось."
+    },
+    {
+      "id": "stellen-stehen-3",
+      "type": "choice",
+      "q": "Ich habe den Brief auf den Tisch ___.",
+      "options": [
+        "gelegt",
+        "gelegen",
+        "gestanden",
+        "gesessen"
+      ],
+      "answer": 0,
+      "why": "*den Brief* — додаток, *auf den Tisch* — куди? Це дія *legen*, її Partizip II правильний: *gelegt*. *gelegen* — від *liegen* (лежати)."
+    },
+    {
+      "id": "stellen-stehen-4",
+      "type": "choice",
+      "q": "Der Brief hat drei Tage auf dem Tisch ___.",
+      "options": [
+        "gelegen",
+        "gelegt",
+        "gestellt",
+        "gesetzt"
+      ],
+      "answer": 0,
+      "why": "*auf dem Tisch* — де?, Dativ, отже стан: *liegen* → *gelegen*. *gelegt* означало б, що хтось кладе лист, і потребувало б додатка."
+    },
+    {
+      "id": "stellen-stehen-5",
+      "type": "choice",
+      "q": "Mama setzt das Kind auf ___ Stuhl.",
+      "options": [
+        "den",
+        "dem",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*setzen* — дія, куди? — Akkusativ: *der Stuhl* → *auf den Stuhl*. *dem* було б після *sitzen*: *Das Kind sitzt auf dem Stuhl.*"
+    },
+    {
+      "id": "stellen-stehen-6",
+      "type": "choice",
+      "q": "Das Bild hängt jetzt an ___ Wand im Wohnzimmer.",
+      "options": [
+        "der",
+        "die",
+        "den",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "Картина вже висить, де? — Dativ: *die Wand* → *an der Wand*. *an die Wand* — куди?, коли її вішають: *Ich hänge das Bild an die Wand.*"
+    },
+    {
+      "id": "stellen-stehen-7",
+      "type": "choice",
+      "q": "Wir haben die Lampe über den Tisch ___.",
+      "options": [
+        "gehängt",
+        "gehangen",
+        "gestanden",
+        "gelegen"
+      ],
+      "answer": 0,
+      "why": "*die Lampe* — додаток, *über den Tisch* — куди? Дія *hängen* має правильну форму *gehängt*; *gehangen* — стан «висіла»."
+    },
+    {
+      "id": "stellen-stehen-8",
+      "type": "choice",
+      "q": "Der Teller ___ schon auf dem Tisch.",
+      "options": [
+        "steht",
+        "stellt",
+        "legt",
+        "setzt"
+      ],
+      "answer": 0,
+      "why": "Стан, де? — *auf dem Tisch*. Тарілка має дно, тому німецькою вона «стоїть»: *steht*. *stellt, legt, setzt* — дії, що потребують додатка."
+    },
+    {
+      "id": "stellen-stehen-9",
+      "type": "choice",
+      "q": "Köln ___ am Rhein.",
+      "options": [
+        "liegt",
+        "legt",
+        "stellt",
+        "sitzt"
+      ],
+      "answer": 0,
+      "why": "Про розташування міст кажемо *liegen*: *Köln liegt am Rhein.* *legt* і *stellt* — дії, а *sitzen* — про людей чи тварин."
+    },
+    {
+      "id": "stellen-stehen-10",
+      "type": "choice",
+      "q": "Wohin hast du meine Schlüssel gelegt? — ___.",
+      "options": [
+        "Auf den Schrank",
+        "Auf dem Schrank",
+        "Auf der Schrank",
+        "Im Schrank"
+      ],
+      "answer": 0,
+      "why": "Питання *wohin?* і дія *legen* потребують Akkusativ: *auf den Schrank*. *Auf dem Schrank* та *Im Schrank* відповідають на питання *wo?*."
+    },
+    {
+      "id": "stellen-stehen-11",
+      "type": "choice",
+      "q": "Die Kinder haben zwei Stunden vor dem Computer ___.",
+      "options": [
+        "gesessen",
+        "gesetzt",
+        "gesitzt",
+        "gelegt"
+      ],
+      "answer": 0,
+      "why": "Стан *sitzen*: Partizip II неправильний — *gesessen*. *gesetzt* — від дії *setzen* («посадити»), форми *gesitzt* немає."
+    },
+    {
+      "id": "stellen-stehen-12",
+      "type": "choice",
+      "q": "Ich ___ das Handy in die Tasche.",
+      "options": [
+        "stecke",
+        "stehe",
+        "liege",
+        "sitze"
+      ],
+      "answer": 0,
+      "why": "*stecken* — засунути всередину: *in die Tasche*, куди? — Akkusativ. *stehe, liege, sitze* — дієслова стану, вони не мають додатка *das Handy*."
+    },
+    {
+      "id": "stellen-stehen-13",
+      "type": "fill",
+      "q": "Ich stelle die Blumen auf ___ Tisch.",
+      "answer": [
+        "den"
+      ],
+      "why": "*stellen* — дія, куди? — Akkusativ: *der Tisch* → *auf den Tisch*.",
+      "hint": "(der Tisch; означений артикль)"
+    },
+    {
+      "id": "stellen-stehen-14",
+      "type": "fill",
+      "q": "Das Auto steht vor ___ Haus.",
+      "answer": [
+        "dem"
+      ],
+      "why": "*stehen* — стан, де? — Dativ: *das Haus* → *vor dem Haus*.",
+      "hint": "(das Haus; означений артикль)"
+    },
+    {
+      "id": "stellen-stehen-15",
+      "type": "fill",
+      "q": "Wo ist mein Pass? — Er ___ auf dem Schreibtisch.",
+      "answer": [
+        "liegt"
+      ],
+      "why": "Стан, де? — *auf dem Schreibtisch*. Паспорт плоский, тому він лежить: *liegt*. *legt* — дія «кладе».",
+      "hint": "(liegen чи legen?)"
+    },
+    {
+      "id": "stellen-stehen-16",
+      "type": "fill",
+      "q": "Oleh ___ das Fahrrad in den Keller.",
+      "answer": [
+        "stellt"
+      ],
+      "why": "*das Fahrrad* — додаток, *in den Keller* — куди? Отже, дія: *stellen*. *steht* — стан, без додатка.",
+      "hint": "(stellen чи stehen?)"
+    },
+    {
+      "id": "stellen-stehen-17",
+      "type": "fill",
+      "q": "Das Bett hat früher an der Wand ___ (stehen).",
+      "answer": [
+        "gestanden"
+      ],
+      "why": "Стан *stehen* має неправильну форму: *gestanden*. *gestellt* — від дії *stellen*."
+    },
+    {
+      "id": "stellen-stehen-18",
+      "type": "fill",
+      "q": "Hast du die Milch in den Kühlschrank ___ (stellen)?",
+      "answer": [
+        "gestellt"
+      ],
+      "why": "Дія *stellen* — правильне дієслово: *gestellt*. *gestanden* — від *stehen*."
+    },
+    {
+      "id": "stellen-stehen-19",
+      "type": "fill",
+      "q": "Das Bild hat lange im Flur ___ (hängen).",
+      "answer": [
+        "gehangen"
+      ],
+      "why": "*im Flur* — де?, отже стан: *gehangen*. *gehängt* кажемо про дію: *Ich habe das Bild in den Flur gehängt.*"
+    },
+    {
+      "id": "stellen-stehen-20",
+      "type": "order",
+      "words": [
+        "Stellst",
+        "du",
+        "die",
+        "Teller",
+        "auf",
+        "den",
+        "Tisch"
+      ],
+      "answer": [
+        "Stellst du die Teller auf den Tisch"
+      ],
+      "why": "Дія *stellen*: що? — *die Teller*, куди? — *auf den Tisch* (Akkusativ). Дієслово в питанні — на початку.",
+      "hint": "Ти поставиш тарілки на стіл?"
+    },
+    {
+      "id": "stellen-stehen-21",
+      "type": "order",
+      "words": [
+        "Wer",
+        "hat",
+        "das",
+        "Bild",
+        "an",
+        "die",
+        "Wand",
+        "gehängt"
+      ],
+      "answer": [
+        "Wer hat das Bild an die Wand gehängt"
+      ],
+      "why": "Дія, куди? — *an die Wand*. Partizip II дії — *gehängt*, і він стоїть у кінці.",
+      "hint": "Хто повісив картину на стіну?"
+    },
+    {
+      "id": "stellen-stehen-22",
+      "type": "order",
+      "words": [
+        "Deine",
+        "Jacke",
+        "hängt",
+        "im",
+        "Schrank"
+      ],
+      "answer": [
+        "Deine Jacke hängt im Schrank",
+        "Im Schrank hängt deine Jacke"
+      ],
+      "why": "Стан, де? — *im Schrank* (Dativ). Дієслово на другому місці, на першому — підмет або місце.",
+      "hint": "Твоя куртка висить у шафі."
+    },
+    {
+      "id": "stellen-stehen-23",
+      "type": "order",
+      "words": [
+        "Wo",
+        "hat",
+        "mein",
+        "Handy",
+        "gelegen"
+      ],
+      "answer": [
+        "Wo hat mein Handy gelegen"
+      ],
+      "why": "*wo?* питає про стан, тому *liegen* → *gelegen*; Partizip II стоїть у кінці.",
+      "hint": "Де лежав мій телефон?"
+    }
+  ]
+}

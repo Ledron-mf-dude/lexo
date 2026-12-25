@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "gerund-uses-1",
+      "type": "choice",
+      "q": "Cuando llamaste, yo ___ cenando.",
+      "options": [
+        "estaba",
+        "era",
+        "estoy",
+        "he"
+      ],
+      "answer": 0,
+      "why": "Дія саме тривала, коли її перервав дзвінок: *estaba cenando*. *era* — від *ser*, з gerundio не поєднується; *estoy* — теперішнє, а після *he* потрібне participio."
+    },
+    {
+      "id": "gerund-uses-2",
+      "type": "choice",
+      "q": "Ayer ___ estudiando toda la tarde, de tres a ocho.",
+      "options": [
+        "estoy",
+        "estuve",
+        "soy",
+        "era"
+      ],
+      "answer": 1,
+      "why": "Завершений проміжок (*toda la tarde, de tres a ocho*) учора — *estuve estudiando*. *estoy* — про зараз, а *ser* (*soy, era*) із gerundio не вживають."
+    },
+    {
+      "id": "gerund-uses-3",
+      "type": "choice",
+      "q": "Hoy he ___ trabajando desde las ocho hasta las tres.",
+      "options": [
+        "estando",
+        "estuve",
+        "estado",
+        "sido"
+      ],
+      "answer": 2,
+      "why": "Після *he* — participio: *he estado trabajando*. *estando* — gerundio, *estuve* — інший час, а *sido* — від *ser*."
+    },
+    {
+      "id": "gerund-uses-4",
+      "type": "choice",
+      "q": "—¿Todavía vives en Bilbao? —Sí, sigo ___ allí.",
+      "options": [
+        "vivir",
+        "a vivir",
+        "vivido",
+        "viviendo"
+      ],
+      "answer": 3,
+      "why": "«Досі живу» — *seguir* + gerundio: *sigo viviendo*. Ні інфінітива, ні прийменника *a* після *seguir* немає."
+    },
+    {
+      "id": "gerund-uses-5",
+      "type": "choice",
+      "q": "Mi abuelo tiene ochenta años y ___ trabajando.",
+      "options": [
+        "sigue",
+        "sigo",
+        "tiene",
+        "es"
+      ],
+      "answer": 0,
+      "why": "«І далі працює» — *sigue trabajando*, форма для *él*. *sigo* — «я», а *tiene* та *es* з gerundio такої фрази не утворюють."
+    },
+    {
+      "id": "gerund-uses-6",
+      "type": "choice",
+      "q": "___ dos años viviendo en Málaga.",
+      "options": [
+        "Voy",
+        "Llevo",
+        "Soy",
+        "Sigo"
+      ],
+      "answer": 1,
+      "why": "Тривалість, що веде до сьогодні, — *llevar* + час + gerundio: *Llevo dos años viviendo*. *Sigo* означає «досі» й проміжку *dos años* перед gerundio не приймає."
+    },
+    {
+      "id": "gerund-uses-7",
+      "type": "choice",
+      "q": "Llevamos media hora ___ el autobús.",
+      "options": [
+        "esperar",
+        "a esperar",
+        "esperando",
+        "esperado"
+      ],
+      "answer": 2,
+      "why": "Після *llevar* + час стоїть gerundio: *esperando*. Інфінітив можливий лише після *sin*: *sin esperar*."
+    },
+    {
+      "id": "gerund-uses-8",
+      "type": "choice",
+      "q": "Aprendo palabras nuevas ___ canciones.",
+      "options": [
+        "escuchar",
+        "escucho",
+        "escuchado",
+        "escuchando"
+      ],
+      "answer": 3,
+      "why": "«Як?» — слухаючи: *escuchando*, без прийменника. Інфінітив чи друга особова форма без сполучника тут неможливі."
+    },
+    {
+      "id": "gerund-uses-9",
+      "type": "choice",
+      "q": "¿Cuánto tiempo ___ estudiando español, Juan?",
+      "options": [
+        "llevas",
+        "eres",
+        "haces",
+        "pones"
+      ],
+      "answer": 0,
+      "why": "«Скільки ти вже вивчаєш» — *¿Cuánto tiempo llevas estudiando?* *hacer* теж буває з часом, але лише як *hace* (*¿Cuánto tiempo hace que estudias?*), не *haces*."
+    },
+    {
+      "id": "gerund-uses-10",
+      "type": "choice",
+      "q": "A las diez de la noche mis hijos ya ___ durmiendo.",
+      "options": [
+        "eran",
+        "estaban",
+        "estaba",
+        "han"
+      ],
+      "answer": 1,
+      "why": "Момент у минулому — imperfecto дієслова *estar*; *mis hijos* — множина: *estaban durmiendo*. *estaba* — однина, *eran* — від *ser*, після *han* потрібне participio."
+    },
+    {
+      "id": "gerund-uses-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Sigo a estudiar español.",
+        "Sigo estudiar español.",
+        "Sigo estudiando español.",
+        "Sigo de estudiar español."
+      ],
+      "answer": 2,
+      "why": "*seguir* + gerundio, без прийменника й без інфінітива: *Sigo estudiando español* — «Я й далі вивчаю іспанську»."
+    },
+    {
+      "id": "gerund-uses-12",
+      "type": "choice",
+      "q": "Estoy muy cansado: llevo tres días sin ___.",
+      "options": [
+        "durmiendo",
+        "duermo",
+        "dormido",
+        "dormir"
+      ],
+      "answer": 3,
+      "why": "Після прийменника *sin* завжди інфінітив: *sin dormir*. *durmiendo* стояло б без *sin* і означало б протилежне — «вже три дні сплю»."
+    },
+    {
+      "id": "gerund-uses-13",
+      "type": "choice",
+      "q": "Як сказати «Коли я вийшов, ішов дощ»?",
+      "options": [
+        "Cuando salí, estaba lloviendo.",
+        "Cuando salí, era lloviendo.",
+        "Cuando salí, estaba llover.",
+        "Cuando salí, está lloviendo."
+      ],
+      "answer": 0,
+      "why": "Дощ уже тривав у той момент: *estaba lloviendo*. *era* — не те дієслово, *llover* — інфінітив замість gerundio, *está* — теперішній час."
+    },
+    {
+      "id": "gerund-uses-14",
+      "type": "fill",
+      "q": "Cuando entré en la habitación, Ana ___ (estar) leyendo.",
+      "answer": [
+        "estaba"
+      ],
+      "hint": "(минуле)",
+      "why": "Коли я ввійшов, читання саме тривало — imperfecto: *estaba leyendo*."
+    },
+    {
+      "id": "gerund-uses-15",
+      "type": "fill",
+      "q": "Esta mañana hemos ___ (estar) limpiando la casa.",
+      "answer": [
+        "estado"
+      ],
+      "why": "Після *hemos* — participio: *estado*, незмінне для всіх осіб. Далі вже gerundio *limpiando*."
+    },
+    {
+      "id": "gerund-uses-16",
+      "type": "fill",
+      "q": "Mis padres ___ (seguir) viviendo en el pueblo. No quieren vivir en la ciudad.",
+      "answer": [
+        "siguen"
+      ],
+      "hint": "(тепер)",
+      "why": "«Досі живуть» — *siguen viviendo*. *seguir* змінює *e* на *i* у формі *ellos*."
+    },
+    {
+      "id": "gerund-uses-17",
+      "type": "fill",
+      "q": "Llevo un mes ___ (buscar) piso en Madrid.",
+      "answer": [
+        "buscando"
+      ],
+      "why": "*llevar* + час + gerundio: *Llevo un mes buscando* — «шукаю вже місяць»."
+    },
+    {
+      "id": "gerund-uses-18",
+      "type": "fill",
+      "q": "Ayer nosotros ___ (estar) hablando dos horas por teléfono.",
+      "answer": [
+        "estuvimos"
+      ],
+      "hint": "(минуле)",
+      "why": "Завершена дія з тривалістю *dos horas* учора — indefinido: *estuvimos hablando*. *estábamos* описувало б один момент, а не весь проміжок."
+    },
+    {
+      "id": "gerund-uses-19",
+      "type": "fill",
+      "q": "Y vosotros, ¿cuánto tiempo ___ (llevar) esperando? El camarero viene ahora.",
+      "answer": [
+        "lleváis"
+      ],
+      "hint": "(тепер)",
+      "why": "Чекають досі, тому *llevar* у presente: *lleváis esperando*."
+    },
+    {
+      "id": "gerund-uses-20",
+      "type": "fill",
+      "q": "Por la mañana llovía, y ahora ___ (seguir) lloviendo.",
+      "answer": [
+        "sigue"
+      ],
+      "why": "Дощ не припинився: *sigue lloviendo* — «дощ іде й далі». Для погоди — третя особа однини."
+    },
+    {
+      "id": "gerund-uses-21",
+      "type": "fill",
+      "q": "Mi hermano gana dinero ___ (dar) clases de inglés.",
+      "answer": [
+        "dando"
+      ],
+      "hint": "(як? у який спосіб?)",
+      "why": "Спосіб дії — gerundio: *dando* — «даючи». Прийменник перед ним не потрібен."
+    },
+    {
+      "id": "gerund-uses-22",
+      "type": "order",
+      "words": [
+        "Sigo",
+        "trabajando",
+        "en",
+        "el",
+        "mismo",
+        "hospital"
+      ],
+      "answer": [
+        "Sigo trabajando en el mismo hospital"
+      ],
+      "hint": "Я досі працюю в тій самій лікарні.",
+      "why": "«Досі» передає *sigo*, а «працюю» стає gerundio — *trabajando*."
+    },
+    {
+      "id": "gerund-uses-23",
+      "type": "order",
+      "words": [
+        "Llevo",
+        "tres",
+        "años",
+        "estudiando",
+        "español"
+      ],
+      "answer": [
+        "Llevo tres años estudiando español",
+        "Llevo estudiando español tres años"
+      ],
+      "hint": "Я вивчаю іспанську вже три роки.",
+      "why": "*llevo* в presente, бо навчання триває. Проміжок зазвичай стоїть одразу після *llevar*, але може бути й у кінці."
+    },
+    {
+      "id": "gerund-uses-24",
+      "type": "order",
+      "words": [
+        "Estaba",
+        "durmiendo",
+        "cuando",
+        "sonó",
+        "el",
+        "teléfono"
+      ],
+      "answer": [
+        "Estaba durmiendo cuando sonó el teléfono",
+        "Cuando sonó el teléfono estaba durmiendo",
+        "Estaba durmiendo cuando el teléfono sonó",
+        "Cuando el teléfono sonó estaba durmiendo"
+      ],
+      "hint": "Я спав, коли задзвонив телефон.",
+      "why": "Тривала дія — *estaba durmiendo*, коротка, що її перервала, — *sonó*."
+    },
+    {
+      "id": "gerund-uses-25",
+      "type": "order",
+      "words": [
+        "Estuve",
+        "cocinando",
+        "toda",
+        "la",
+        "tarde"
+      ],
+      "answer": [
+        "Estuve cocinando toda la tarde",
+        "Estuve toda la tarde cocinando",
+        "Toda la tarde estuve cocinando"
+      ],
+      "hint": "Я готував увесь вечір.",
+      "why": "*toda la tarde* — завершений проміжок, тому *estuve*, а не *estaba*. Вираз часу може стояти і між *estuve* та gerundio."
+    }
+  ]
+}

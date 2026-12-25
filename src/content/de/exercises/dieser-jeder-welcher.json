@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "dieser-jeder-welcher-1",
+      "type": "choice",
+      "q": "___ Mann dort ist mein Chef.",
+      "options": [
+        "Dieser",
+        "Diese",
+        "Diesen",
+        "Dieses"
+      ],
+      "answer": 0,
+      "why": "*der Mann* — підмет (Nominativ), тому *-er*, як в артикля *der*: *Dieser Mann*. *Diesen* — Akkusativ, *Diese* — жіночий рід або множина, *Dieses* — середній."
+    },
+    {
+      "id": "dieser-jeder-welcher-2",
+      "type": "choice",
+      "q": "Kennst du ___ Film?",
+      "options": [
+        "diesen",
+        "dieser",
+        "dieses",
+        "diesem"
+      ],
+      "answer": 0,
+      "why": "*kennen* бере Akkusativ: *den Film* → *diesen Film*. *dieser* — Nominativ, *diesem* — Dativ, *dieses* — середній рід."
+    },
+    {
+      "id": "dieser-jeder-welcher-3",
+      "type": "choice",
+      "q": "Ich stehe ___ Tag um sechs Uhr auf.",
+      "options": [
+        "jeden",
+        "jeder",
+        "jedem",
+        "alle"
+      ],
+      "answer": 0,
+      "why": "«Щодня» — час без прийменника, він стоїть в Akkusativ: *jeden Tag*. *jeder* — Nominativ, *jedem* — Dativ, а *alle* потребує множини: *alle Tage*."
+    },
+    {
+      "id": "dieser-jeder-welcher-4",
+      "type": "choice",
+      "q": "___ Kind bekommt ein Eis.",
+      "options": [
+        "Jedes",
+        "Jeder",
+        "Jede",
+        "Alle"
+      ],
+      "answer": 0,
+      "why": "*das Kind* → *jedes Kind*, однина, тому й *bekommt*. *Alle* потребує множини: *Alle Kinder bekommen*; *Jeder* і *Jede* — інший рід."
+    },
+    {
+      "id": "dieser-jeder-welcher-5",
+      "type": "choice",
+      "q": "___ Kinder bekommen ein Eis.",
+      "options": [
+        "Alle",
+        "Jede",
+        "Jedes",
+        "Jeder"
+      ],
+      "answer": 0,
+      "why": "*Kinder bekommen* — множина, а *jeder* множини не має: «усі» — *alle*. З *jedes* було б *Jedes Kind bekommt*."
+    },
+    {
+      "id": "dieser-jeder-welcher-6",
+      "type": "choice",
+      "q": "In ___ Stadt wohnst du?",
+      "options": [
+        "welcher",
+        "welche",
+        "welchem",
+        "welches"
+      ],
+      "answer": 0,
+      "why": "«Де?» після *in* — Dativ: *in der Stadt* → *in welcher Stadt*. *welche* — Nominativ чи Akkusativ, *welchem* — для чоловічого й середнього роду."
+    },
+    {
+      "id": "dieser-jeder-welcher-7",
+      "type": "choice",
+      "q": "___ Kleid nimmst du, das rote oder das blaue?",
+      "options": [
+        "Welches",
+        "Was für ein",
+        "Welche",
+        "Welcher"
+      ],
+      "answer": 0,
+      "why": "Вибір із двох відомих суконь, у відповіді *das*: *welches?* *Was für ein* питало б, якого типу сукня. *das Kleid* — середній рід, тому не *Welche* і не *Welcher*."
+    },
+    {
+      "id": "dieser-jeder-welcher-8",
+      "type": "choice",
+      "q": "___ Auto möchtest du kaufen? — Ein kleines, rotes.",
+      "options": [
+        "Was für ein",
+        "Was für einen",
+        "Welcher",
+        "Welchen"
+      ],
+      "answer": 0,
+      "why": "Відповідь з *ein* описує властивості, тому *was für ein?* *das Auto* в Akkusativ — *ein*, не *einen*; *Welcher* і *Welchen* — чоловічий рід."
+    },
+    {
+      "id": "dieser-jeder-welcher-9",
+      "type": "choice",
+      "q": "___ Bücher liest du gern? — Krimis.",
+      "options": [
+        "Was für",
+        "Was für ein",
+        "Was für eine",
+        "Welcher"
+      ],
+      "answer": 0,
+      "why": "Питаємо про тип книжок, а *Bücher* — множина, тож *ein* зникає: *was für Bücher*. *Was für ein* і *Was für eine* — лише для однини."
+    },
+    {
+      "id": "dieser-jeder-welcher-10",
+      "type": "choice",
+      "q": "Dieser ___ Computer ist sehr schnell.",
+      "options": [
+        "neue",
+        "neuer",
+        "neuen",
+        "neues"
+      ],
+      "answer": 0,
+      "why": "Після *dieser* прикметник має закінчення, як після *der*: *der neue* → *dieser neue Computer*. *neuer* стоїть після *ein*, *neuen* — в Akkusativ: *diesen neuen Computer*."
+    },
+    {
+      "id": "dieser-jeder-welcher-11",
+      "type": "choice",
+      "q": "Wir wohnen in ___ Haus.",
+      "options": [
+        "diesem",
+        "dieses",
+        "dieser",
+        "diesen"
+      ],
+      "answer": 0,
+      "why": "*wohnen in* відповідає на «де?», тому Dativ: *dem Haus* → *diesem Haus*. *dieses* — Akkusativ, *dieser* — Dativ жіночого роду."
+    },
+    {
+      "id": "dieser-jeder-welcher-12",
+      "type": "choice",
+      "q": "Was für ___ Kaffee möchtest du? — Einen starken.",
+      "options": [
+        "einen",
+        "ein",
+        "eine",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Відмінок дає дієслово: *möchten* + Akkusativ, *der Kaffee* → *einen Kaffee*, як і у відповіді *Einen starken*. *ein* — Nominativ, *eine* — жіночий рід."
+    },
+    {
+      "id": "dieser-jeder-welcher-13",
+      "type": "choice",
+      "q": "Mit ___ Bus fährst du? — Mit dem Bus Nummer 10.",
+      "options": [
+        "welchem",
+        "welcher",
+        "welchen",
+        "welches"
+      ],
+      "answer": 0,
+      "why": "Після *mit* — Dativ: *dem Bus* → *welchem Bus*. Те саме закінчення видно у відповіді: *mit dem*. *welchen* — Akkusativ, *welcher* — Nominativ."
+    },
+    {
+      "id": "dieser-jeder-welcher-14",
+      "type": "fill",
+      "q": "Ich gehe ___ Woche zweimal schwimmen.",
+      "answer": [
+        "jede"
+      ],
+      "why": "*die Woche* в Akkusativ лишається з *-e*: *jede Woche* — «щотижня».",
+      "hint": "(кожен)"
+    },
+    {
+      "id": "dieser-jeder-welcher-15",
+      "type": "fill",
+      "q": "Wie findest du ___ Kleid?",
+      "answer": [
+        "dieses"
+      ],
+      "why": "*das Kleid* — середній рід: *das* → *dieses*, в Akkusativ так само, як у Nominativ.",
+      "hint": "(цей)"
+    },
+    {
+      "id": "dieser-jeder-welcher-16",
+      "type": "fill",
+      "q": "___ Zug fährt nach Köln? — Der Zug um neun Uhr.",
+      "answer": [
+        "Welcher"
+      ],
+      "why": "Вибираємо з відомих потягів, у відповіді *der*: *der Zug* → *Welcher Zug*.",
+      "hint": "(котрий?)"
+    },
+    {
+      "id": "dieser-jeder-welcher-17",
+      "type": "fill",
+      "q": "Ich möchte ___ Pullover hier, bitte.",
+      "answer": [
+        "diesen"
+      ],
+      "why": "*möchten* + Akkusativ: *den Pullover* → *diesen Pullover*.",
+      "hint": "(цей)"
+    },
+    {
+      "id": "dieser-jeder-welcher-18",
+      "type": "fill",
+      "q": "Im Hotel gibt es in ___ Zimmer einen Fernseher.",
+      "answer": [
+        "jedem"
+      ],
+      "why": "«Де?» — Dativ: *dem Zimmer* → *in jedem Zimmer*.",
+      "hint": "(кожен)"
+    },
+    {
+      "id": "dieser-jeder-welcher-19",
+      "type": "fill",
+      "q": "Was für ___ Wohnung sucht ihr? — Eine große.",
+      "answer": [
+        "eine"
+      ],
+      "why": "*die Wohnung* — жіночий рід, в Akkusativ *eine*; те саме бачимо у відповіді.",
+      "hint": "(неозначений артикль)"
+    },
+    {
+      "id": "dieser-jeder-welcher-20",
+      "type": "fill",
+      "q": "Diese ___ (alt) Häuser sind sehr schön.",
+      "answer": [
+        "alten"
+      ],
+      "why": "Після *diese* у множині прикметник має *-en*, як після *die*: *die alten Häuser*."
+    },
+    {
+      "id": "dieser-jeder-welcher-21",
+      "type": "order",
+      "words": [
+        "Welcher",
+        "Bus",
+        "fährt",
+        "zum",
+        "Bahnhof"
+      ],
+      "answer": [
+        "Welcher Bus fährt zum Bahnhof"
+      ],
+      "why": "*Welcher Bus* — підмет і перше місце водночас, *fährt* — друге.",
+      "hint": "Котрий автобус їде до вокзалу?"
+    },
+    {
+      "id": "dieser-jeder-welcher-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "für",
+        "ein",
+        "Auto",
+        "hast",
+        "du"
+      ],
+      "answer": [
+        "Was für ein Auto hast du",
+        "Was hast du für ein Auto"
+      ],
+      "why": "*Was für ein Auto* стоїть на початку разом; у розмові *was* може відірватися: *Was hast du für ein Auto?*",
+      "hint": "Яка в тебе машина?"
+    },
+    {
+      "id": "dieser-jeder-welcher-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "lerne",
+        "jeden",
+        "Tag",
+        "Deutsch"
+      ],
+      "answer": [
+        "Ich lerne jeden Tag Deutsch",
+        "Jeden Tag lerne ich Deutsch",
+        "Deutsch lerne ich jeden Tag"
+      ],
+      "why": "*jeden Tag* — Akkusativ часу. На початку може стояти підмет, час або додаток, дієслово — друге.",
+      "hint": "Я щодня вчу німецьку."
+    },
+    {
+      "id": "dieser-jeder-welcher-24",
+      "type": "order",
+      "words": [
+        "Diesen",
+        "Film",
+        "kenne",
+        "ich",
+        "nicht"
+      ],
+      "answer": [
+        "Diesen Film kenne ich nicht",
+        "Ich kenne diesen Film nicht"
+      ],
+      "why": "*diesen Film* — додаток в Akkusativ; може стояти й на початку, тоді підмет іде після *kenne*.",
+      "hint": "Цього фільму я не знаю."
+    },
+    {
+      "id": "dieser-jeder-welcher-25",
+      "type": "order",
+      "words": [
+        "In",
+        "dieser",
+        "Stadt",
+        "wohnen",
+        "viele",
+        "Studenten"
+      ],
+      "answer": [
+        "In dieser Stadt wohnen viele Studenten",
+        "Viele Studenten wohnen in dieser Stadt"
+      ],
+      "why": "*in* + Dativ: *der Stadt* → *in dieser Stadt*. Дієслово в множині, бо підмет — *viele Studenten*.",
+      "hint": "У цьому місті живе багато студентів."
+    }
+  ]
+}

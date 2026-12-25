@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "indirect-questions-1",
+      "type": "choice",
+      "q": "Ich weiß nicht, ___.",
+      "options": [
+        "wo er wohnt",
+        "wo wohnt er",
+        "er wohnt wo",
+        "wo er wohnen"
+      ],
+      "answer": 0,
+      "why": "У непрямому питанні дієслово йде в кінець: *wo er wohnt*. *wo wohnt er* — порядок прямого питання (*Wo wohnt er?*), а *wohnen* не узгоджене з *er*."
+    },
+    {
+      "id": "indirect-questions-2",
+      "type": "choice",
+      "q": "Weißt du, ___ Anna heute kommt? — Nein, ich habe sie nicht gefragt.",
+      "options": [
+        "ob",
+        "wenn",
+        "als",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Пряме питання — *Kommt Anna heute?*, без питального слова, тому всередині речення з'являється *ob* — «чи». *wenn* — «якщо», *als* — «коли» про минуле, *denn* — «бо»."
+    },
+    {
+      "id": "indirect-questions-3",
+      "type": "choice",
+      "q": "Können Sie mir sagen, wann ___?",
+      "options": [
+        "der Zug ankommt",
+        "kommt der Zug an",
+        "der Zug kommt an",
+        "ankommt der Zug"
+      ],
+      "answer": 0,
+      "why": "Після *wann* у непрямому питанні спершу підмет, а дієслово — в самому кінці, і префікс зростається з ним: *ankommt*. *kommt der Zug an* — порядок прямого питання."
+    },
+    {
+      "id": "indirect-questions-4",
+      "type": "choice",
+      "q": "Ich frage meine Mutter, ___ sie morgen Zeit hat.",
+      "options": [
+        "ob",
+        "dass",
+        "als",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Відповіді ще немає («чи має вона час»), тому після *fragen* — *ob*. *dass* вводить факт: *Ich weiß, dass sie Zeit hat.*"
+    },
+    {
+      "id": "indirect-questions-5",
+      "type": "choice",
+      "q": "Ich bin sicher, ___ sie heute kommt. Sie hat es mir gesagt.",
+      "options": [
+        "dass",
+        "ob",
+        "als",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Вона сама це сказала, отже, це факт: *dass* — «що». *ob* підійшло б до *Ich bin nicht sicher, …*, коли відповідь невідома."
+    },
+    {
+      "id": "indirect-questions-6",
+      "type": "choice",
+      "q": "Wissen Sie, ___ das kostet?",
+      "options": [
+        "wie viel",
+        "wie viele",
+        "wie lange",
+        "wer"
+      ],
+      "answer": 0,
+      "why": "Питаємо про ціну: *wie viel das kostet*. *wie viele* — про те, що рахують поштучно, *wie lange* — про тривалість, *wer* — про людину."
+    },
+    {
+      "id": "indirect-questions-7",
+      "type": "choice",
+      "q": "Er weiß noch nicht, ob er am Samstag ___.",
+      "options": [
+        "kommen kann",
+        "kann kommen",
+        "kommen können",
+        "kommt kann"
+      ],
+      "answer": 0,
+      "why": "Коли дієслів два, останнім стоїть відмінюване: *kommen kann*. *kann kommen* — порядок звичайного речення, *können* не узгоджене з *er*."
+    },
+    {
+      "id": "indirect-questions-8",
+      "type": "choice",
+      "q": "Оберіть правильне непряме питання до «Kommt Lea mit?»",
+      "options": [
+        "Weißt du, ob Lea mitkommt?",
+        "Weißt du, ob Lea kommt mit?",
+        "Weißt du, ob kommt Lea mit?",
+        "Weißt du, dass kommt Lea mit?"
+      ],
+      "answer": 0,
+      "why": "Питання без питального слова отримує *ob*, а *mitkommen* стоїть у кінці разом: *ob Lea mitkommt*. *kommt … mit* окремо буває лише в головному реченні."
+    },
+    {
+      "id": "indirect-questions-9",
+      "type": "choice",
+      "q": "Ich weiß nicht, ___ er so traurig ist.",
+      "options": [
+        "warum",
+        "weil",
+        "denn",
+        "als"
+      ],
+      "answer": 0,
+      "why": "Причини ми не знаємо, тобто питаємо «чому»: *warum*. *weil* і *denn* — «бо», вони причину називають, а не питають про неї."
+    },
+    {
+      "id": "indirect-questions-10",
+      "type": "choice",
+      "q": "Оберіть речення з правильним порядком слів і знаком у кінці.",
+      "options": [
+        "Ich weiß nicht, wo mein Handy ist.",
+        "Ich weiß nicht, wo mein Handy ist?",
+        "Ich weiß nicht, wo ist mein Handy?",
+        "Wissen Sie, wo mein Handy ist."
+      ],
+      "answer": 0,
+      "why": "Знак залежить від головного речення: *Ich weiß nicht* — твердження, тож крапка. *Wissen Sie, …* — питання, йому потрібен знак питання; *wo ist mein Handy* — порядок прямого питання."
+    },
+    {
+      "id": "indirect-questions-11",
+      "type": "choice",
+      "q": "Weißt du, was ___?",
+      "options": [
+        "Tom gestern gekauft hat",
+        "hat Tom gestern gekauft",
+        "Tom hat gestern gekauft",
+        "Tom gestern hat gekauft"
+      ],
+      "answer": 0,
+      "why": "У Perfekt останнім стоїть відмінюване *hat*: *was Tom gestern gekauft hat*. *hat Tom gestern gekauft* — порядок прямого питання."
+    },
+    {
+      "id": "indirect-questions-12",
+      "type": "choice",
+      "q": "___ ich am Samstag Zeit habe, weiß ich noch nicht.",
+      "options": [
+        "Ob",
+        "Wenn",
+        "Weil",
+        "Als"
+      ],
+      "answer": 0,
+      "why": "«Чи матиму час, ще не знаю»: відповідь невідома, тому *ob*, навіть на початку речення. *Wenn* — «якщо», умова, а *ich weiß noch nicht* потребує самого питання."
+    },
+    {
+      "id": "indirect-questions-13",
+      "type": "fill",
+      "q": "Ich bin nicht sicher, ___ das richtig ist.",
+      "answer": [
+        "ob"
+      ],
+      "why": "Пряме питання — *Ist das richtig?*; без питального слова його вводить *ob*, а *ist* стоїть у кінці.",
+      "hint": "(чи)"
+    },
+    {
+      "id": "indirect-questions-14",
+      "type": "fill",
+      "q": "Können Sie mir sagen, ___ die Toilette ist?",
+      "answer": [
+        "wo"
+      ],
+      "why": "Питальне слово лишається таким, як у прямому питанні *Wo ist die Toilette?*, лише *ist* іде в кінець.",
+      "hint": "(де)"
+    },
+    {
+      "id": "indirect-questions-15",
+      "type": "fill",
+      "q": "Weißt du, wie spät es ___ (sein)?",
+      "answer": [
+        "ist"
+      ],
+      "why": "*sein* з підметом *es* — *ist*, і в непрямому питанні воно стоїть у кінці: *wie spät es ist*."
+    },
+    {
+      "id": "indirect-questions-16",
+      "type": "fill",
+      "q": "Er fragt, wann der Kurs ___ (anfangen).",
+      "answer": [
+        "anfängt"
+      ],
+      "why": "У кінці підрядного речення префікс не відривається: *anfängt*; *a* змінюється на *ä*, бо підмет — *der Kurs*.",
+      "hint": "(Präsens)"
+    },
+    {
+      "id": "indirect-questions-17",
+      "type": "fill",
+      "q": "Ich möchte wissen, ob du morgen ___ (arbeiten).",
+      "answer": [
+        "arbeitest"
+      ],
+      "why": "Дієслово стоїть у кінці й узгоджується з підметом *du*: *arbeitest*.",
+      "hint": "(Präsens)"
+    },
+    {
+      "id": "indirect-questions-18",
+      "type": "fill",
+      "q": "Wissen Sie, ___ hier wohnt? — Ja, Familie Weber.",
+      "answer": [
+        "wer"
+      ],
+      "why": "Питаємо про людей, це підмет: *wer* — «хто». Прямо було б *Wer wohnt hier?*",
+      "hint": "(хто)"
+    },
+    {
+      "id": "indirect-questions-19",
+      "type": "fill",
+      "q": "Ich habe vergessen, ___ sie heißt.",
+      "answer": [
+        "wie"
+      ],
+      "why": "Про ім'я німецькою питають *Wie heißt sie?*, дослівно «як», тому й тут *wie*, а не *was*.",
+      "hint": "(питання про ім'я)"
+    },
+    {
+      "id": "indirect-questions-20",
+      "type": "fill",
+      "q": "Ich hoffe, ___ das Wetter morgen gut ist.",
+      "answer": [
+        "dass"
+      ],
+      "why": "*hoffen* вводить думку, а не питання, тому *dass* — «що». *ob* стояло б після *ich weiß nicht*.",
+      "hint": "(ob чи dass?)"
+    },
+    {
+      "id": "indirect-questions-21",
+      "type": "order",
+      "words": [
+        "Weißt",
+        "du",
+        "wo",
+        "Anna",
+        "arbeitet"
+      ],
+      "answer": [
+        "Weißt du, wo Anna arbeitet"
+      ],
+      "why": "Головне питання *Weißt du* стоїть першим, далі *wo*, підмет і дієслово в кінці.",
+      "hint": "Ти знаєш, де працює Анна?"
+    },
+    {
+      "id": "indirect-questions-22",
+      "type": "order",
+      "words": [
+        "Können",
+        "Sie",
+        "mir",
+        "sagen",
+        "wann",
+        "der",
+        "Bus",
+        "fährt"
+      ],
+      "answer": [
+        "Können Sie mir sagen, wann der Bus fährt"
+      ],
+      "why": "Ввічливий початок *Können Sie mir sagen*, потім *wann*, підмет *der Bus* і дієслово *fährt* у кінці.",
+      "hint": "Можете мені сказати, коли їде автобус?"
+    },
+    {
+      "id": "indirect-questions-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "weiß",
+        "nicht",
+        "ob",
+        "er",
+        "kommt"
+      ],
+      "answer": [
+        "Ich weiß nicht, ob er kommt",
+        "Ob er kommt, weiß ich nicht"
+      ],
+      "why": "*ob* — «чи», *kommt* — у кінці своєї частини. Якщо почати з *Ob er kommt*, далі відразу йде *weiß*.",
+      "hint": "Я не знаю, чи він прийде."
+    },
+    {
+      "id": "indirect-questions-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "möchte",
+        "wissen",
+        "was",
+        "das",
+        "kostet"
+      ],
+      "answer": [
+        "Ich möchte wissen, was das kostet",
+        "Was das kostet, möchte ich wissen"
+      ],
+      "why": "Прямо — *Was kostet das?*, а всередині речення *kostet* іде в кінець: *was das kostet*.",
+      "hint": "Я хочу знати, скільки це коштує."
+    },
+    {
+      "id": "indirect-questions-25",
+      "type": "order",
+      "words": [
+        "Sie",
+        "fragt",
+        "ob",
+        "wir",
+        "Zeit",
+        "haben"
+      ],
+      "answer": [
+        "Sie fragt, ob wir Zeit haben",
+        "Ob wir Zeit haben, fragt sie"
+      ],
+      "why": "Після *fragt* — *ob*, далі підмет *wir*, а *haben* узгоджується з ним і стоїть у кінці.",
+      "hint": "Вона питає, чи ми маємо час."
+    }
+  ]
+}

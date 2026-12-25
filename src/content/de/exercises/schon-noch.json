@@ -1,0 +1,319 @@
+{
+  "questions": [
+    {
+      "id": "schon-noch-1",
+      "type": "choice",
+      "q": "Bist du fertig? — Nein, ___. Ich brauche noch zehn Minuten.",
+      "options": [
+        "noch nicht",
+        "nicht mehr",
+        "schon nicht",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "Робота ще не закінчена, потрібно десять хвилин: «ще ні» — *noch nicht*. *nicht mehr* — «вже ні», *schon nicht* так не вживають, а *noch* без *nicht* не заперечує."
+    },
+    {
+      "id": "schon-noch-2",
+      "type": "choice",
+      "q": "Wohnt Tom noch in Köln? — Nein, er wohnt ___ dort. Er ist nach Berlin umgezogen.",
+      "options": [
+        "nicht mehr",
+        "noch nicht",
+        "schon nicht",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "Том жив там, а тепер ні: «вже не» — *nicht mehr*. *noch nicht* означало б, що він лише збирається туди, *schon nicht* — дослівний переклад з української."
+    },
+    {
+      "id": "schon-noch-3",
+      "type": "choice",
+      "q": "Es ist erst sechs Uhr, aber Lea ist ___ wach.",
+      "options": [
+        "schon",
+        "noch nicht",
+        "nicht mehr",
+        "mehr"
+      ],
+      "answer": 0,
+      "why": "*aber* вказує на несподіване: рано, а Лея вже не спить — *schon wach*. *noch nicht* суперечило б *aber*, *nicht mehr wach* — «вже спить».",
+      "hint": "(вже)"
+    },
+    {
+      "id": "schon-noch-4",
+      "type": "choice",
+      "q": "Es ist zwei Uhr nachts und du bist ___ wach? Geh schlafen!",
+      "options": [
+        "noch",
+        "schon",
+        "noch nicht",
+        "nicht mehr"
+      ],
+      "answer": 0,
+      "why": "Стан триває довше, ніж треба: «ще, досі» — *noch wach*. *schon wach* кажуть уранці, коли хтось рано прокинувся.",
+      "hint": "(досі)"
+    },
+    {
+      "id": "schon-noch-5",
+      "type": "choice",
+      "q": "Wir haben ___ Milch mehr. Kannst du welche kaufen?",
+      "options": [
+        "keine",
+        "nicht",
+        "noch",
+        "schon"
+      ],
+      "answer": 0,
+      "why": "*Milch* стоїть без артикля, тому заперечуємо *kein*: *keine Milch mehr* — «вже немає молока». *noch* і *schon* з *mehr* у кінці тут не поєднуються."
+    },
+    {
+      "id": "schon-noch-6",
+      "type": "choice",
+      "q": "Anna ist 18. Sie hat ___ Führerschein, aber sie macht gerade einen Kurs.",
+      "options": [
+        "noch keinen",
+        "keinen mehr",
+        "noch nicht",
+        "schon einen"
+      ],
+      "answer": 0,
+      "why": "Прав (*der Führerschein*) ще немає, але вона вчиться: *noch keinen* перед іменником. *keinen mehr* — «вже немає», *schon einen* суперечить *aber*, а *nicht* іменник без артикля не заперечує."
+    },
+    {
+      "id": "schon-noch-7",
+      "type": "choice",
+      "q": "Mein Opa arbeitet ___. Er ist 75 und seit zehn Jahren zu Hause.",
+      "options": [
+        "nicht mehr",
+        "noch nicht",
+        "schon",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "Дідусь працював, а тепер ні: *nicht mehr*. *noch nicht* — «ще не» — для 75 років не має сенсу, а *noch* означало б, що він досі працює."
+    },
+    {
+      "id": "schon-noch-8",
+      "type": "choice",
+      "q": "Der Kaffee ist gut! Ich möchte ___ Kaffee.",
+      "options": [
+        "noch einen",
+        "einen noch",
+        "schon einen",
+        "einen mehr"
+      ],
+      "answer": 0,
+      "why": "«Ще одну» — *noch ein*, і *noch* стоїть перед артиклем: *noch einen Kaffee*. *einen noch* — неправильний порядок, *schon* — «вже».",
+      "hint": "(ще одну)"
+    },
+    {
+      "id": "schon-noch-9",
+      "type": "choice",
+      "q": "Warst du schon mal in Wien? — Nein, ___.",
+      "options": [
+        "noch nie",
+        "nicht mehr",
+        "schon nie",
+        "nie mehr"
+      ],
+      "answer": 0,
+      "why": "Питання про досвід зі *schon mal*, заперечна відповідь — *noch nie* («ще ніколи»). *nicht mehr* і *nie mehr* означали б, що раніше ви там бували, *schon nie* не кажуть."
+    },
+    {
+      "id": "schon-noch-10",
+      "type": "choice",
+      "q": "Beeil dich! Der Film hat ___ angefangen.",
+      "options": [
+        "schon",
+        "noch nicht",
+        "nicht mehr",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "Треба поспішати, бо фільм уже йде: *schon*. *noch nicht* означало б, що час іще є, а *noch* саме з *angefangen* тут не поєднується.",
+      "hint": "(вже)"
+    },
+    {
+      "id": "schon-noch-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich habe keine Zeit mehr.",
+        "Ich habe schon nicht Zeit.",
+        "Ich habe mehr keine Zeit.",
+        "Ich habe keine mehr Zeit."
+      ],
+      "answer": 0,
+      "why": "«Вже немає часу» — *keine Zeit mehr*: *kein* перед іменником, *mehr* — після нього.",
+      "hint": "У мене вже немає часу."
+    },
+    {
+      "id": "schon-noch-12",
+      "type": "choice",
+      "q": "Max ist fünf. Er geht ___ in die Schule, nur in den Kindergarten.",
+      "options": [
+        "noch nicht",
+        "nicht mehr",
+        "schon",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "Максові п'ять, школа попереду: «ще не» — *noch nicht*. *nicht mehr* — «вже не» — кажуть про те, що скінчилося; *kein* стоїть лише перед іменником без артикля."
+    },
+    {
+      "id": "schon-noch-13",
+      "type": "fill",
+      "q": "Früher habe ich geraucht, aber jetzt rauche ich nicht ___.",
+      "answer": [
+        "mehr"
+      ],
+      "why": "«Більше не, вже не» — *nicht mehr*: раніше було, тепер ні."
+    },
+    {
+      "id": "schon-noch-14",
+      "type": "fill",
+      "q": "Ist Tom da? — Nein, er ist ___ nicht da. Er kommt um acht.",
+      "answer": [
+        "noch"
+      ],
+      "why": "Том ще прийде, тому «ще не» — *noch nicht*.",
+      "hint": "(ще не)"
+    },
+    {
+      "id": "schon-noch-15",
+      "type": "fill",
+      "q": "Wohnst du ___ bei deinen Eltern? — Ja, aber nächstes Jahr ziehe ich um.",
+      "answer": [
+        "noch",
+        "immer noch",
+        "noch immer"
+      ],
+      "why": "Питаємо, чи стан досі триває: *noch*. Відповідь підтверджує: поки що так.",
+      "hint": "(досі)"
+    },
+    {
+      "id": "schon-noch-16",
+      "type": "fill",
+      "q": "Entschuldigung, können wir ___ ein Wasser haben?",
+      "answer": [
+        "noch"
+      ],
+      "why": "«Ще одну воду» — *noch ein Wasser*; *noch* стоїть перед артиклем.",
+      "hint": "(ще одну)"
+    },
+    {
+      "id": "schon-noch-17",
+      "type": "fill",
+      "q": "Ich habe ___ gegessen, danke. Ich habe keinen Hunger.",
+      "answer": [
+        "schon",
+        "bereits"
+      ],
+      "why": "Голоду немає, бо я вже поїв: *schon* стоїть перед Partizip II. Так само можна сказати *bereits*.",
+      "hint": "(вже)"
+    },
+    {
+      "id": "schon-noch-18",
+      "type": "fill",
+      "q": "Wir haben ___ Geld mehr. Wir können das nicht kaufen.",
+      "answer": [
+        "kein"
+      ],
+      "why": "*Geld* — середній рід, без артикля, тому *kein … mehr*: «вже немає грошей».",
+      "hint": "(вже немає)"
+    },
+    {
+      "id": "schon-noch-19",
+      "type": "fill",
+      "q": "Lea hat ___ keine Kinder, aber sie möchte später zwei.",
+      "answer": [
+        "noch"
+      ],
+      "why": "Діти в планах на майбутнє, отже, «ще немає» — *noch keine*.",
+      "hint": "(ще немає)"
+    },
+    {
+      "id": "schon-noch-20",
+      "type": "order",
+      "words": [
+        "Bist",
+        "du",
+        "schon",
+        "fertig"
+      ],
+      "answer": [
+        "Bist du schon fertig"
+      ],
+      "why": "У питанні дієслово перше, *schon* стоїть перед *fertig*.",
+      "hint": "Ти вже готовий?"
+    },
+    {
+      "id": "schon-noch-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "arbeitet",
+        "nicht",
+        "mehr",
+        "hier"
+      ],
+      "answer": [
+        "Er arbeitet nicht mehr hier",
+        "Er arbeitet hier nicht mehr",
+        "Hier arbeitet er nicht mehr"
+      ],
+      "why": "«Вже не» — *nicht mehr*, ці два слова стоять разом. *hier* може бути після них, перед ними або на початку.",
+      "hint": "Він тут уже не працює."
+    },
+    {
+      "id": "schon-noch-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "noch",
+        "keinen",
+        "Hunger"
+      ],
+      "answer": [
+        "Ich habe noch keinen Hunger"
+      ],
+      "why": "*Hunger* — іменник, тому «ще не» — *noch keinen*, разом перед ним.",
+      "hint": "Я ще не голодний."
+    },
+    {
+      "id": "schon-noch-23",
+      "type": "order",
+      "words": [
+        "Möchtest",
+        "du",
+        "noch",
+        "einen",
+        "Tee"
+      ],
+      "answer": [
+        "Möchtest du noch einen Tee"
+      ],
+      "why": "«Ще один» — *noch einen*: *noch* перед артиклем.",
+      "hint": "Хочеш ще один чай?"
+    },
+    {
+      "id": "schon-noch-24",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "keine",
+        "Zeit",
+        "mehr"
+      ],
+      "answer": [
+        "Warum hast du keine Zeit mehr"
+      ],
+      "why": "*keine* — перед іменником *Zeit*, а *mehr* — після нього.",
+      "hint": "Чому в тебе вже немає часу?"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "questions": [
+    {
+      "id": "directions-1",
+      "type": "choice",
+      "q": "Entschuldigung, wie komme ich ___ Bahnhof?",
+      "options": [
+        "zum",
+        "zur",
+        "nach",
+        "bis"
+      ],
+      "answer": 0,
+      "why": "До місця в місті — *zu* + Dativ: *der Bahnhof → zum Bahnhof*. *zur* — для жіночого роду (*zur Post*), *nach* — для міст і країн (*nach Köln*), а після *bis* бракує *zum*."
+    },
+    {
+      "id": "directions-2",
+      "type": "choice",
+      "q": "Gehen Sie ___ Fluss entlang, dann sehen Sie das Hotel.",
+      "options": [
+        "den",
+        "der",
+        "das",
+        "des"
+      ],
+      "answer": 0,
+      "why": "Перед *entlang* іменник стоїть в Akkusativ: *der Fluss → den Fluss entlang*. *der* — Nominativ, а *Fluss* чоловічого роду, хоч українською «річка» — жіночого."
+    },
+    {
+      "id": "directions-3",
+      "type": "choice",
+      "q": "Gehen Sie an ___ Kirche vorbei.",
+      "options": [
+        "der",
+        "die",
+        "den",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*an … vorbei* завжди з Dativ, хоч ми й рухаємося: *die Kirche → an der Kirche vorbei*. *die* — Akkusativ, він тут не підходить."
+    },
+    {
+      "id": "directions-4",
+      "type": "choice",
+      "q": "Die Apotheke ist gegenüber ___ Supermarkt.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*gegenüber* + Dativ: *der Supermarkt → gegenüber dem Supermarkt*. *den* — Akkusativ, а *der* — Nominativ."
+    },
+    {
+      "id": "directions-5",
+      "type": "choice",
+      "q": "Gehen Sie geradeaus ___ Ampel und dann links.",
+      "options": [
+        "bis zur",
+        "bis zum",
+        "bis die",
+        "bis der"
+      ],
+      "answer": 0,
+      "why": "«До світлофора» — *bis zu* + Dativ: *die Ampel → bis zur Ampel*. *bis zum* — для чоловічого й середнього роду, а без *zu* перед артиклем *bis* тут не вживаємо."
+    },
+    {
+      "id": "directions-6",
+      "type": "choice",
+      "q": "Das Museum ist auf der anderen Seite. Gehen Sie ___ Brücke.",
+      "options": [
+        "über die",
+        "über der",
+        "über den",
+        "durch der"
+      ],
+      "answer": 0,
+      "why": "Перейти на інший бік — *über* + Akkusativ: *über die Brücke*. *über der* — Dativ («над мостом»), *über den* — чоловічий рід, а *durch* — «крізь», і воно теж не має Dativ."
+    },
+    {
+      "id": "directions-7",
+      "type": "choice",
+      "q": "Der Weg geht ___ Park, dort sind viele alte Bäume.",
+      "options": [
+        "durch den",
+        "durch dem",
+        "über dem",
+        "entlang den"
+      ],
+      "answer": 0,
+      "why": "Всередині парку, крізь нього — *durch* + Akkusativ: *durch den Park*. *durch* ніколи не має Dativ (*dem*), а *entlang* мало б стояти після іменника."
+    },
+    {
+      "id": "directions-8",
+      "type": "choice",
+      "q": "Zuerst ___ links, dann immer geradeaus.",
+      "options": [
+        "gehen Sie",
+        "Sie gehen",
+        "gehen",
+        "Sie geht"
+      ],
+      "answer": 0,
+      "why": "*Zuerst* займає перше місце, тому далі дієслово, а потім *Sie*: *Zuerst gehen Sie links*. *Sie gehen* порушує правило другого місця."
+    },
+    {
+      "id": "directions-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Der Bus fährt an der Schule vorbei.",
+        "Der Bus fährt an die Schule vorbei.",
+        "Der Bus fährt vorbei die Schule.",
+        "Der Bus vorbeifährt an der Schule."
+      ],
+      "answer": 0,
+      "why": "«Повз» — *an* + Dativ + *vorbei*, а *vorbei* стоїть у кінці, як відокремлюваний префікс. *an die Schule* — Akkusativ, а без *an* конструкція неповна.",
+      "hint": "Автобус їде повз школу."
+    },
+    {
+      "id": "directions-10",
+      "type": "choice",
+      "q": "Im Café sitzt eine Frau ___ und liest.",
+      "options": [
+        "mir gegenüber",
+        "gegenüber mich",
+        "mich gegenüber",
+        "gegenüber ich"
+      ],
+      "answer": 0,
+      "why": "Займенник стоїть перед *gegenüber*, у Dativ: *mir gegenüber* — «навпроти мене». *mich* — Akkusativ, *ich* — Nominativ."
+    },
+    {
+      "id": "directions-11",
+      "type": "choice",
+      "q": "Nehmen Sie ___ Straße links.",
+      "options": [
+        "die erste",
+        "der ersten",
+        "die ersten",
+        "den ersten"
+      ],
+      "answer": 0,
+      "why": "*nehmen* + Akkusativ, *die Straße* — жіночого роду: *die erste Straße links* — «перша вулиця ліворуч». *den ersten* — чоловічий рід, *die ersten* — множина."
+    },
+    {
+      "id": "directions-12",
+      "type": "choice",
+      "q": "Die Bäckerei ist gleich ___ Ecke.",
+      "options": [
+        "um die",
+        "um der",
+        "um den",
+        "um dem"
+      ],
+      "answer": 0,
+      "why": "*um* завжди з Akkusativ, а *die Ecke* — жіночого роду: *um die Ecke* — «за рогом». *der* і *dem* — Dativ, *den* — чоловічий рід."
+    },
+    {
+      "id": "directions-13",
+      "type": "fill",
+      "q": "Gehen Sie immer ___ Weg entlang.",
+      "answer": [
+        "den"
+      ],
+      "why": "Перед *entlang* — Akkusativ: *der Weg → den Weg entlang*.",
+      "hint": "(der Weg; означений артикль)"
+    },
+    {
+      "id": "directions-14",
+      "type": "fill",
+      "q": "Wie komme ich ___ Post?",
+      "answer": [
+        "zur"
+      ],
+      "why": "*zu* + *der* = *zur*, бо *die Post* жіночого роду. Питання *Wie komme ich zu…?* завжди з Dativ.",
+      "hint": "(до; die Post)"
+    },
+    {
+      "id": "directions-15",
+      "type": "fill",
+      "q": "Wir fahren gerade am Rathaus ___.",
+      "answer": [
+        "vorbei"
+      ],
+      "why": "«Повз ратушу» — *am Rathaus vorbei*: до *an* + Dativ потрібна друга частина в кінці.",
+      "hint": "(повз)"
+    },
+    {
+      "id": "directions-16",
+      "type": "fill",
+      "q": "Das Kino ist gegenüber ___ Schule.",
+      "answer": [
+        "der"
+      ],
+      "why": "*gegenüber* + Dativ: *die Schule → der Schule*. У розмові кажуть і *gegenüber von der Schule*.",
+      "hint": "(die Schule; означений артикль)"
+    },
+    {
+      "id": "directions-17",
+      "type": "fill",
+      "q": "Gehen Sie über ___ Platz, dort ist die Bank.",
+      "answer": [
+        "den"
+      ],
+      "why": "Перетнути площу — *über* + Akkusativ: *der Platz → den Platz*.",
+      "hint": "(der Platz; означений артикль)"
+    },
+    {
+      "id": "directions-18",
+      "type": "fill",
+      "q": "Biegen Sie an der Kreuzung rechts ___.",
+      "answer": [
+        "ab"
+      ],
+      "why": "«Повернути» — *abbiegen*. Префікс *ab* відокремлюється й стоїть у кінці.",
+      "hint": "(abbiegen)"
+    },
+    {
+      "id": "directions-19",
+      "type": "fill",
+      "q": "Fahren Sie bis ___ Rathaus und dann links.",
+      "answer": [
+        "zum"
+      ],
+      "why": "*bis zu* + Dativ: *das Rathaus → bis zum Rathaus*.",
+      "hint": "(das Rathaus)"
+    },
+    {
+      "id": "directions-20",
+      "type": "order",
+      "words": [
+        "Wie",
+        "komme",
+        "ich",
+        "zum",
+        "Rathaus"
+      ],
+      "answer": [
+        "Wie komme ich zum Rathaus"
+      ],
+      "why": "Після *Wie* — дієслово, потім підмет, а місце — у Dativ: *zum Rathaus*.",
+      "hint": "Як пройти до ратуші?"
+    },
+    {
+      "id": "directions-21",
+      "type": "order",
+      "words": [
+        "Gehen",
+        "Sie",
+        "die",
+        "Straße",
+        "entlang"
+      ],
+      "answer": [
+        "Gehen Sie die Straße entlang"
+      ],
+      "why": "Ввічливий наказ починається з дієслова, а *entlang* стоїть після іменника.",
+      "hint": "Ідіть уздовж вулиці."
+    },
+    {
+      "id": "directions-22",
+      "type": "order",
+      "words": [
+        "Gehen",
+        "Sie",
+        "am",
+        "Park",
+        "vorbei"
+      ],
+      "answer": [
+        "Gehen Sie am Park vorbei"
+      ],
+      "why": "*am Park* — Dativ, а *vorbei* закриває речення.",
+      "hint": "Пройдіть повз парк."
+    },
+    {
+      "id": "directions-23",
+      "type": "order",
+      "words": [
+        "Ist",
+        "die",
+        "Bank",
+        "gegenüber",
+        "dem",
+        "Bahnhof"
+      ],
+      "answer": [
+        "Ist die Bank gegenüber dem Bahnhof",
+        "Ist die Bank dem Bahnhof gegenüber"
+      ],
+      "why": "*gegenüber* + Dativ може стояти перед іменником або після нього.",
+      "hint": "Банк навпроти вокзалу?"
+    },
+    {
+      "id": "directions-24",
+      "type": "order",
+      "words": [
+        "Gehen",
+        "Sie",
+        "über",
+        "die",
+        "Brücke",
+        "und",
+        "dann",
+        "links"
+      ],
+      "answer": [
+        "Gehen Sie über die Brücke und dann links"
+      ],
+      "why": "*über* + Akkusativ: *die Brücke*; наступний крок додаємо через *und dann*.",
+      "hint": "Перейдіть міст, а потім ліворуч."
+    }
+  ]
+}

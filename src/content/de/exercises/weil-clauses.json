@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "weil-clauses-1",
+      "type": "choice",
+      "q": "Ich trinke viel Tee, weil ich ___.",
+      "options": [
+        "krank bin",
+        "bin krank",
+        "krank",
+        "bin ich krank"
+      ],
+      "answer": 0,
+      "why": "Після *weil* відмінюване дієслово — у самому кінці: *weil ich krank bin*. *bin krank* — порядок звичайного речення, а без *bin* речення неповне, хоч українською «я хворий» дієслова не має."
+    },
+    {
+      "id": "weil-clauses-2",
+      "type": "choice",
+      "q": "Tom kommt nicht mit, ___ er heute keine Zeit hat.",
+      "options": [
+        "weil",
+        "denn",
+        "deshalb",
+        "warum"
+      ],
+      "answer": 0,
+      "why": "*hat* стоїть у кінці — отже, це підрядне речення з *weil*. Після *denn* було б *denn er hat heute keine Zeit*; *deshalb* означає «тому» й вимагає *hat* одразу після себе; *warum* — «чому»."
+    },
+    {
+      "id": "weil-clauses-3",
+      "type": "choice",
+      "q": "Ich lerne jeden Abend, ___ ich habe bald eine Prüfung.",
+      "options": [
+        "denn",
+        "weil",
+        "da",
+        "warum"
+      ],
+      "answer": 0,
+      "why": "*habe* стоїть на другому місці, після підмета, — це порядок після *denn*. *weil* і *da* відправляють дієслово в кінець: *weil ich bald eine Prüfung habe*."
+    },
+    {
+      "id": "weil-clauses-4",
+      "type": "choice",
+      "q": "Lea kann heute nicht kommen, weil sie ___.",
+      "options": [
+        "arbeiten muss",
+        "muss arbeiten",
+        "arbeiten müssen",
+        "muss arbeitet"
+      ],
+      "answer": 0,
+      "why": "Модальне дієслово відмінюється, тому воно останнє, а інфінітив — перед ним: *weil sie arbeiten muss*. *muss arbeiten* — порядок звичайного речення, *müssen* — не форма для *sie* (вона).",
+      "hint": "(вона)"
+    },
+    {
+      "id": "weil-clauses-5",
+      "type": "choice",
+      "q": "Max ist nicht da, weil er nach Hamburg ___.",
+      "options": [
+        "gefahren ist",
+        "ist gefahren",
+        "gefahren hat",
+        "fahren ist"
+      ],
+      "answer": 0,
+      "why": "У Perfekt відмінюване *ist* переходить у самий кінець, після Partizip II: *gefahren ist*. *hat* не підходить, бо *fahren* означає рух; *fahren* — не Partizip II."
+    },
+    {
+      "id": "weil-clauses-6",
+      "type": "choice",
+      "q": "Ich gehe früh ins Bett, weil ich morgen früh ___.",
+      "options": [
+        "aufstehe",
+        "stehe auf",
+        "aufstehen",
+        "auf stehe"
+      ],
+      "answer": 0,
+      "why": "У кінці підрядного речення префікс і основа зустрічаються й пишуться разом: *aufstehe*. *stehe auf* — порядок головного речення, *aufstehen* — інфінітив, а підмет тут *ich*."
+    },
+    {
+      "id": "weil-clauses-7",
+      "type": "choice",
+      "q": "Warum bist du so müde? — ___",
+      "options": [
+        "Weil ich schlecht geschlafen habe.",
+        "Denn ich habe schlecht geschlafen.",
+        "Weil ich habe schlecht geschlafen.",
+        "Weil schlecht geschlafen ich habe."
+      ],
+      "answer": 0,
+      "why": "На *Warum?* відповідають із *weil*, а *habe* стоїть у самому кінці. З *denn* відповідь не починають; *weil ich habe …* — порядок звичайного речення."
+    },
+    {
+      "id": "weil-clauses-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Wir bleiben hier, weil es regnet.",
+        "Wir bleiben hier, weil regnet es.",
+        "Wir bleiben hier, denn es regnet ist.",
+        "Wir bleiben hier, weil es regnet ist."
+      ],
+      "answer": 0,
+      "why": "Підмет *es* — одразу після *weil*, дієслово *regnet* — останнє. Друге дієслово *ist* тут зайве: «іде дощ» — просто *es regnet*.",
+      "hint": "Ми лишаємося тут, бо йде дощ."
+    },
+    {
+      "id": "weil-clauses-9",
+      "type": "choice",
+      "q": "Ich kaufe die Jacke nicht, weil sie mir ___.",
+      "options": [
+        "nicht gefällt",
+        "gefällt nicht",
+        "nicht gefallen",
+        "ist nicht gefällt"
+      ],
+      "answer": 0,
+      "why": "*nicht* стоїть перед дієсловом, а дієслово — у самому кінці: *weil sie mir nicht gefällt*. *gefällt nicht* — порядок головного речення, *gefallen* — інфінітив."
+    },
+    {
+      "id": "weil-clauses-10",
+      "type": "choice",
+      "q": "Wir haben Hunger, weil wir heute noch nichts ___.",
+      "options": [
+        "gegessen haben",
+        "haben gegessen",
+        "gegessen sind",
+        "essen haben"
+      ],
+      "answer": 0,
+      "why": "Спершу Partizip II, а відмінюване *haben* — останнє: *gegessen haben*. *sind* не підходить, бо *essen* бере *haben*; *essen* — інфінітив, а не Partizip II."
+    },
+    {
+      "id": "weil-clauses-11",
+      "type": "choice",
+      "q": "Weil ich kein Geld habe, ___.",
+      "options": [
+        "kaufe ich nichts",
+        "ich kaufe nichts",
+        "ich nichts kaufe",
+        "nichts ich kaufe"
+      ],
+      "answer": 0,
+      "why": "Підрядне речення займає перше місце, тому головне починається з дієслова: *kaufe ich nichts*. *ich kaufe nichts* було б другим місцем для підмета, а не для дієслова."
+    },
+    {
+      "id": "weil-clauses-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich rufe dich an, weil ich Hilfe brauche.",
+        "Ich rufe dich an weil, ich Hilfe brauche.",
+        "Ich rufe dich an, weil Hilfe ich brauche.",
+        "Ich rufe dich an, weil ich brauche Hilfe."
+      ],
+      "answer": 0,
+      "why": "Кома стоїть перед *weil*, далі підмет *ich*, а дієслово *brauche* — у кінці. *weil ich brauche Hilfe* зберігає порядок звичайного речення.",
+      "hint": "Я телефоную тобі, бо мені потрібна допомога."
+    },
+    {
+      "id": "weil-clauses-13",
+      "type": "fill",
+      "q": "Anna lernt Spanisch, weil ihr Freund aus Spanien ___ (kommen).",
+      "answer": [
+        "kommt"
+      ],
+      "why": "Підмет *ihr Freund* — третя особа: *kommt*; після *weil* дієслово стоїть у кінці."
+    },
+    {
+      "id": "weil-clauses-14",
+      "type": "fill",
+      "q": "Ich fahre mit dem Bus, weil mein Auto kaputt ___ (sein).",
+      "answer": [
+        "ist"
+      ],
+      "why": "Підмет *mein Auto* — *ist*. Українською «бо моя машина зламана» дієслова немає, а німецькою воно стоїть у кінці."
+    },
+    {
+      "id": "weil-clauses-15",
+      "type": "fill",
+      "q": "Er ist froh, weil seine Ferien morgen ___ (anfangen).",
+      "answer": [
+        "anfangen"
+      ],
+      "why": "Підмет *seine Ferien* — множина, тому *anfangen*. У кінці підрядного речення префікс не відривається."
+    },
+    {
+      "id": "weil-clauses-16",
+      "type": "fill",
+      "q": "Ich bleibe zu Hause, ___ ich habe Kopfschmerzen.",
+      "answer": [
+        "denn"
+      ],
+      "why": "*habe* — одразу після підмета, на другому місці, тому сполучник — *denn*. Після *weil* було б *weil ich Kopfschmerzen habe*.",
+      "hint": "(weil чи denn?)"
+    },
+    {
+      "id": "weil-clauses-17",
+      "type": "fill",
+      "q": "Ich bleibe zu Hause, ___ ich Kopfschmerzen habe.",
+      "answer": [
+        "weil"
+      ],
+      "why": "*habe* стоїть у кінці, тому це *weil*. Після *denn* порядок був би звичайний: *denn ich habe Kopfschmerzen*.",
+      "hint": "(weil чи denn?)"
+    },
+    {
+      "id": "weil-clauses-18",
+      "type": "fill",
+      "q": "Sie spart Geld, weil sie ein Haus kaufen ___ (wollen).",
+      "answer": [
+        "will"
+      ],
+      "why": "*sie spart* — «вона», тому *will*. Модальне дієслово стоїть останнім, після інфінітива *kaufen*.",
+      "hint": "(вона)"
+    },
+    {
+      "id": "weil-clauses-19",
+      "type": "fill",
+      "q": "Wir kommen später, weil wir den Zug nicht bekommen ___ (haben).",
+      "answer": [
+        "haben"
+      ],
+      "why": "Perfekt після *weil*: Partizip II *bekommen*, а відмінюване *haben* — у самому кінці."
+    },
+    {
+      "id": "weil-clauses-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "esse",
+        "nichts",
+        "weil",
+        "ich",
+        "keinen",
+        "Hunger",
+        "habe"
+      ],
+      "answer": [
+        "Ich esse nichts, weil ich keinen Hunger habe",
+        "Weil ich keinen Hunger habe, esse ich nichts"
+      ],
+      "why": "Після *weil* — підмет, а *habe* — у кінці. Якщо почати з *weil*, головне речення починається з дієслова: *esse ich nichts*.",
+      "hint": "Я нічого не їм, бо не голодний."
+    },
+    {
+      "id": "weil-clauses-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "kommt",
+        "nicht",
+        "weil",
+        "er",
+        "arbeiten",
+        "muss"
+      ],
+      "answer": [
+        "Er kommt nicht, weil er arbeiten muss",
+        "Weil er arbeiten muss, kommt er nicht"
+      ],
+      "why": "Модальне *muss* — останнє в підрядному реченні, інфінітив *arbeiten* — перед ним.",
+      "hint": "Він не прийде, бо мусить працювати."
+    },
+    {
+      "id": "weil-clauses-22",
+      "type": "order",
+      "words": [
+        "Bist",
+        "du",
+        "müde",
+        "weil",
+        "du",
+        "früh",
+        "aufgestanden",
+        "bist"
+      ],
+      "answer": [
+        "Bist du müde, weil du früh aufgestanden bist"
+      ],
+      "why": "Головне речення — питання, тому починається з *Bist*. У підрядному Partizip II *aufgestanden*, а *bist* — у самому кінці.",
+      "hint": "Ти втомлений, бо рано встав?"
+    },
+    {
+      "id": "weil-clauses-23",
+      "type": "order",
+      "words": [
+        "Lernst",
+        "du",
+        "Deutsch",
+        "weil",
+        "du",
+        "in",
+        "Wien",
+        "wohnst"
+      ],
+      "answer": [
+        "Lernst du Deutsch, weil du in Wien wohnst"
+      ],
+      "why": "У питанні *Lernst* — перше; після *weil* — підмет *du*, а *wohnst* — у кінці.",
+      "hint": "Ти вчиш німецьку, бо живеш у Відні?"
+    },
+    {
+      "id": "weil-clauses-24",
+      "type": "order",
+      "words": [
+        "Weil",
+        "es",
+        "kalt",
+        "ist",
+        "trage",
+        "ich",
+        "eine",
+        "Jacke"
+      ],
+      "answer": [
+        "Weil es kalt ist, trage ich eine Jacke",
+        "Ich trage eine Jacke, weil es kalt ist"
+      ],
+      "why": "Підрядне з *weil* закінчується на *ist*. Після нього головне речення починається з дієслова *trage*, а в зворотному порядку воно звичайне.",
+      "hint": "Оскільки холодно, я ношу куртку."
+    }
+  ]
+}

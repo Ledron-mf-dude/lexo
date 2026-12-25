@@ -1,0 +1,297 @@
+{
+  "questions": [
+    {
+      "id": "double-object-pronouns-1",
+      "type": "choice",
+      "q": "—¿Le das el libro a Pablo? —Sí, ___ doy ahora.",
+      "options": [
+        "se lo",
+        "le lo",
+        "lo se",
+        "se la"
+      ],
+      "answer": 0,
+      "why": "*le* перед *lo* завжди стає *se*: *se lo doy*. *le lo* не буває, «кому» стоїть перед «що», тому не *lo se*; *el libro* — чоловічий рід, отже не *la*."
+    },
+    {
+      "id": "double-object-pronouns-2",
+      "type": "choice",
+      "q": "Me gusta esta foto. ¿___ mandas, por favor?",
+      "options": [
+        "La me",
+        "Me la",
+        "Me lo",
+        "Mi la"
+      ],
+      "answer": 1,
+      "why": "Спочатку «кому» (*me*), потім «що» (*la foto → la*): *¿Me la mandas?* *la me* — неправильний порядок, *lo* — чоловічий рід, *mi* — «мій»."
+    },
+    {
+      "id": "double-object-pronouns-3",
+      "type": "choice",
+      "q": "Las llaves son de Ana. Luego ___ doy.",
+      "options": [
+        "se la",
+        "les las",
+        "se las",
+        "las se"
+      ],
+      "answer": 2,
+      "why": "Рід і число беремо від речі: *las llaves → las*; «їй» перед *las* — *se*. *se la* було б про одну річ, *les las* — два займенники на *l-*, а *las se* — неправильний порядок."
+    },
+    {
+      "id": "double-object-pronouns-4",
+      "type": "choice",
+      "q": "No entendemos el ejercicio. ¿___ explicas?",
+      "options": [
+        "Lo nos",
+        "Nos la",
+        "Nosotros lo",
+        "Nos lo"
+      ],
+      "answer": 3,
+      "why": "«Нам його» — *nos lo*: кому + що, *el ejercicio → lo*. *lo nos* — обернений порядок, *la* — жіночий рід, *nosotros* — підмет, а не додаток."
+    },
+    {
+      "id": "double-object-pronouns-5",
+      "type": "choice",
+      "q": "Tu regalo está aquí. Voy a ___ ahora mismo.",
+      "options": [
+        "dártelo",
+        "te lo dar",
+        "darlote",
+        "lo darte"
+      ],
+      "answer": 0,
+      "why": "Обидва займенники приєднуємо до інфінітива в порядку «кому + що» і ставимо знак наголосу: *dártelo*. Між *a* та інфінітивом їх не ставлять, а *darlote* — обернений порядок."
+    },
+    {
+      "id": "double-object-pronouns-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Te voy a explicarlo.",
+        "Te lo voy a explicar.",
+        "Lo voy a explicarte.",
+        "Voy te lo a explicar."
+      ],
+      "answer": 1,
+      "why": "Пару не розділяють: або обидва займенники перед *voy*, або обидва в кінці (*explicártelo*). В інших реченнях займенники стоять нарізно або вклинюються між *voy* і *a*."
+    },
+    {
+      "id": "double-object-pronouns-7",
+      "type": "choice",
+      "q": "—¿Marta sabe la noticia? —Sí, ya ___ he contado.",
+      "options": [
+        "le la",
+        "se le",
+        "se la",
+        "la se"
+      ],
+      "answer": 2,
+      "why": "*contar la noticia a Marta*: *le + la → se la*, обидва перед *he*. *le la* неможливе, *se le* не називає новини, *la se* — неправильний порядок."
+    },
+    {
+      "id": "double-object-pronouns-8",
+      "type": "choice",
+      "q": "Le compro un regalo a mi madre. = ___ compro.",
+      "options": [
+        "Se la",
+        "Le lo",
+        "Lo le",
+        "Se lo"
+      ],
+      "answer": 3,
+      "why": "Займенник «що» повторює рід речі: *un regalo → lo*, хоч подарунок для мами. *se la* означало б річ жіночого роду, а *le lo* і *lo le* не існують."
+    },
+    {
+      "id": "double-object-pronouns-9",
+      "type": "choice",
+      "q": "Si queréis ver los billetes, ___ enseño.",
+      "options": [
+        "os los",
+        "los os",
+        "os lo",
+        "vosotros los"
+      ],
+      "answer": 0,
+      "why": "«Вам (vosotros) їх» — *os los*: *los billetes* — множина. *los os* — обернений порядок, *os lo* — однина, *vosotros* — підмет."
+    },
+    {
+      "id": "double-object-pronouns-10",
+      "type": "choice",
+      "q": "—¿Le has dicho la verdad a Carlos? —No, ___.",
+      "options": [
+        "se la no he dicho",
+        "no se la he dicho",
+        "no le la he dicho",
+        "no he se la dicho"
+      ],
+      "answer": 1,
+      "why": "Порядок: *no* + *se la* + *he* + participio. *le la* замінюємо на *se la*, між *he* і *dicho* нічого не ставимо, а *no* іде перед обома займенниками."
+    },
+    {
+      "id": "double-object-pronouns-11",
+      "type": "choice",
+      "q": "Mis abuelos no tienen esta foto. Hoy ___ mando.",
+      "options": [
+        "les la",
+        "ses la",
+        "se la",
+        "se las"
+      ],
+      "answer": 2,
+      "why": "«Їм» — *les*, але перед *la* воно стає *se*, без закінчення множини: *se la mando*. *ses* не існує, *se las* — кілька фотографій, а тут одна: *esta foto*."
+    },
+    {
+      "id": "double-object-pronouns-12",
+      "type": "choice",
+      "q": "El niño no entiende la palabra y su madre está ___.",
+      "options": [
+        "explicándolela",
+        "explicándolase",
+        "se la explicando",
+        "explicándosela"
+      ],
+      "answer": 3,
+      "why": "До gerundio приєднуємо *se* (кому) + *la* (*la palabra*): *explicándosela*. *le + la* неможливе, *-lase* — обернений порядок; перед gerundio займенники не ставлять, лише перед *está*: *se la está explicando*."
+    },
+    {
+      "id": "double-object-pronouns-13",
+      "type": "fill",
+      "q": "—¿Me dejas el coche? —Sí, ___ dejo.",
+      "answer": [
+        "te lo"
+      ],
+      "hint": "(тобі його)",
+      "why": "«Тобі його» — *te lo*: *el coche → lo*. У питанні *me*, у відповіді — *te*."
+    },
+    {
+      "id": "double-object-pronouns-14",
+      "type": "fill",
+      "q": "Doña Carmen quiere los documentos. Mañana ___ llevo.",
+      "answer": [
+        "se los"
+      ],
+      "hint": "(їй їх)",
+      "why": "«Їй їх»: *le + los → se los*. *los documentos* — чоловічий рід, множина."
+    },
+    {
+      "id": "double-object-pronouns-15",
+      "type": "fill",
+      "q": "¿Esta chaqueta? ___ compró mi hermana.",
+      "answer": [
+        "Me la"
+      ],
+      "hint": "(мені її)",
+      "why": "«Мені її»: *la chaqueta → la*, а *me* стоїть першим: *Me la compró mi hermana.*"
+    },
+    {
+      "id": "double-object-pronouns-16",
+      "type": "fill",
+      "q": "Pablo no sabe que hay examen. Tengo que ___ (decir).",
+      "answer": [
+        "decírselo"
+      ],
+      "hint": "(йому це, одним словом)",
+      "why": "«Сказати йому це» — інфінітив + *se* + *lo*: *decírselo*, зі знаком наголосу. Можна й *se lo tengo que decir*, але тоді займенники стоять перед *tengo*."
+    },
+    {
+      "id": "double-object-pronouns-17",
+      "type": "fill",
+      "q": "Tenemos hambre y la sopa está lista. Mi padre ___ sirve ahora.",
+      "answer": [
+        "nos la"
+      ],
+      "hint": "(нам її)",
+      "why": "«Нам її» — *nos la*: *la sopa* жіночого роду."
+    },
+    {
+      "id": "double-object-pronouns-18",
+      "type": "fill",
+      "q": "No se lo digo a él, se lo digo a ___.",
+      "answer": [
+        "ella"
+      ],
+      "hint": "(їй)",
+      "why": "*se* однакове для «йому» та «їй», тому уточнюємо: *a él*, *a ella*. Після прийменника — та сама форма, що й у підмета."
+    },
+    {
+      "id": "double-object-pronouns-19",
+      "type": "fill",
+      "q": "Si no entendéis los ejercicios, ___ explico otra vez.",
+      "answer": [
+        "os los"
+      ],
+      "hint": "(вам їх, vosotros)",
+      "why": "«Вам їх» для *vosotros* — *os los*: *los ejercicios → los*."
+    },
+    {
+      "id": "double-object-pronouns-20",
+      "type": "order",
+      "words": [
+        "Ana",
+        "me",
+        "lo",
+        "ha",
+        "dicho"
+      ],
+      "answer": [
+        "Ana me lo ha dicho",
+        "Me lo ha dicho Ana"
+      ],
+      "hint": "Ана мені це сказала.",
+      "why": "*me lo* — кому + що, разом перед *ha*. Підмет *Ana* може стояти на початку або в кінці."
+    },
+    {
+      "id": "double-object-pronouns-21",
+      "type": "order",
+      "words": [
+        "No",
+        "se",
+        "lo",
+        "digo",
+        "a",
+        "nadie"
+      ],
+      "answer": [
+        "No se lo digo a nadie"
+      ],
+      "hint": "Я нікому цього не кажу.",
+      "why": "*no* стоїть перед парою *se lo*, а *a nadie* — після дієслова."
+    },
+    {
+      "id": "double-object-pronouns-22",
+      "type": "order",
+      "words": [
+        "Te",
+        "la",
+        "quiero",
+        "enseñar"
+      ],
+      "answer": [
+        "Te la quiero enseñar"
+      ],
+      "hint": "Я хочу тобі її показати.",
+      "why": "Інфінітив окремо, тож обидва займенники — перед особовою формою: *te la quiero enseñar*. Другий варіант — *quiero enseñártela*."
+    },
+    {
+      "id": "double-object-pronouns-23",
+      "type": "order",
+      "words": [
+        "Se",
+        "las",
+        "he",
+        "dado",
+        "a",
+        "Pablo"
+      ],
+      "answer": [
+        "Se las he dado a Pablo",
+        "A Pablo se las he dado"
+      ],
+      "hint": "Я віддав їх Пабло (ключі).",
+      "why": "*le + las → se las*; пара стоїть перед *he*. *A Pablo* уточнює, хто такий *se*."
+    }
+  ]
+}

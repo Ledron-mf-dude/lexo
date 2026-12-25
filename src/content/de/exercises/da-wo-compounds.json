@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "da-wo-compounds-1",
+      "type": "choice",
+      "q": "___ wartest du? — Auf den Bus.",
+      "options": [
+        "Worauf",
+        "Auf wen",
+        "Wofür",
+        "Woauf"
+      ],
+      "answer": 0,
+      "why": "Автобус — річ, тому прийменник *auf* зливається з *wo-*, а перед голосною з'являється *-r-*: *Worauf*. *Auf wen* питає про людину, *Wofür* — з іншим прийменником, *Woauf* без *-r-* не існує."
+    },
+    {
+      "id": "da-wo-compounds-2",
+      "type": "choice",
+      "q": "___ wartest du? — Auf meine Schwester.",
+      "options": [
+        "Auf wen",
+        "Worauf",
+        "Auf wem",
+        "Wen"
+      ],
+      "answer": 0,
+      "why": "Сестра — людина, тому прийменник + *wen*: *warten auf* бере Akkusativ. *Worauf* — лише про речі, *wem* — Dativ, а *Wen* без *auf* не підходить до *warten*."
+    },
+    {
+      "id": "da-wo-compounds-3",
+      "type": "choice",
+      "q": "___ interessierst du dich? — Für Musik.",
+      "options": [
+        "Wofür",
+        "Für wen",
+        "Worauf",
+        "Worfür"
+      ],
+      "answer": 0,
+      "why": "*sich interessieren für*, а музика — річ: *Wofür*. *Für wen* — про людину. *-r-* вставляємо лише перед голосною, тому не *Worfür*."
+    },
+    {
+      "id": "da-wo-compounds-4",
+      "type": "choice",
+      "q": "Die Party ist am Samstag. Ich freue mich schon ___.",
+      "options": [
+        "darauf",
+        "dafür",
+        "damit",
+        "daauf"
+      ],
+      "answer": 0,
+      "why": "Чекати на майбутнє з радістю — *sich freuen auf*, вечірка — подія, а не людина: *darauf*. *dafür* і *damit* мають інші прийменники, *daauf* бракує *-r-*."
+    },
+    {
+      "id": "da-wo-compounds-5",
+      "type": "choice",
+      "q": "___ fährst du zur Arbeit? — Mit dem Fahrrad.",
+      "options": [
+        "Womit",
+        "Mit wem",
+        "Wovon",
+        "Wormit"
+      ],
+      "answer": 0,
+      "why": "Велосипед — річ: *mit* + *wo-* = *Womit*. *Mit wem* запитало б, з якою людиною ви їдете, *Wovon* — інший прийменник; *-r-* перед *m* не потрібне."
+    },
+    {
+      "id": "da-wo-compounds-6",
+      "type": "choice",
+      "q": "___ gehst du heute ins Kino? — Mit Lea.",
+      "options": [
+        "Mit wem",
+        "Womit",
+        "Mit wen",
+        "Wem"
+      ],
+      "answer": 0,
+      "why": "Леа — людина, тому *mit* + *wem* (після *mit* — Dativ). *Womit* питає про річ, *wen* — Akkusativ, а без *mit* загубилося б «з»."
+    },
+    {
+      "id": "da-wo-compounds-7",
+      "type": "choice",
+      "q": "Herr Weber ist nett. Ich habe gestern ___ gesprochen.",
+      "options": [
+        "mit ihm",
+        "damit",
+        "mit ihn",
+        "womit"
+      ],
+      "answer": 0,
+      "why": "Йдеться про людину, тому прийменник + займенник: *mit ihm* (Dativ). *damit* замінює лише речі, *ihn* — Akkusativ, а *womit* — питальне слово."
+    },
+    {
+      "id": "da-wo-compounds-8",
+      "type": "choice",
+      "q": "Mein neues Handy ist super. Ich bin sehr zufrieden ___.",
+      "options": [
+        "damit",
+        "darmit",
+        "womit",
+        "mit es"
+      ],
+      "answer": 0,
+      "why": "Телефон — річ: *mit* + *da-* = *damit*. *-r-* потрібне лише перед голосною; *mit es* не кажуть, а *womit* — питання."
+    },
+    {
+      "id": "da-wo-compounds-9",
+      "type": "choice",
+      "q": "___ denkst du? — An den Urlaub.",
+      "options": [
+        "Woran",
+        "An wen",
+        "Woan",
+        "Worauf"
+      ],
+      "answer": 0,
+      "why": "*denken an*, а відпустка — не людина: *Woran*, з *-r-* перед голосною. *An wen* — про людину, у *Worauf* інший прийменник."
+    },
+    {
+      "id": "da-wo-compounds-10",
+      "type": "choice",
+      "q": "Es gibt ein Problem. Können wir ___ sprechen?",
+      "options": [
+        "darüber",
+        "daüber",
+        "über es",
+        "darauf"
+      ],
+      "answer": 0,
+      "why": "«Поговорити про це» — *über* + *da(r)-* = *darüber*. *daüber* бракує *-r-*, *über es* про річ не кажуть, а *sprechen auf* не вживають."
+    },
+    {
+      "id": "da-wo-compounds-11",
+      "type": "choice",
+      "q": "Оберіть правильну форму: *da-* + *um*.",
+      "options": [
+        "darum",
+        "daum",
+        "daurum",
+        "derum"
+      ],
+      "answer": 0,
+      "why": "*um* починається з голосної, тому між частинами вставляємо *-r-*: *darum*. Перша частина завжди *da-*, не *der-*."
+    },
+    {
+      "id": "da-wo-compounds-12",
+      "type": "choice",
+      "q": "Tom hat morgen eine Prüfung. Er hat Angst ___.",
+      "options": [
+        "davor",
+        "darvor",
+        "wovor",
+        "vor sie"
+      ],
+      "answer": 0,
+      "why": "*Angst haben vor*, а іспит — річ: *davor*. *vor sie* — хибний відмінок, бо тут *vor* бере Dativ; *-r-* перед *v* не потрібне, *wovor* — питання."
+    },
+    {
+      "id": "da-wo-compounds-13",
+      "type": "choice",
+      "q": "Das ist meine Oma. Ich denke oft ___.",
+      "options": [
+        "an sie",
+        "daran",
+        "an ihr",
+        "woran"
+      ],
+      "answer": 0,
+      "why": "Бабуся — людина, тому *an* + займенник; *denken an* бере Akkusativ: *an sie*. *daran* — «про це», *ihr* — Dativ."
+    },
+    {
+      "id": "da-wo-compounds-14",
+      "type": "fill",
+      "q": "___ freut ihr euch? — Auf die Ferien.",
+      "answer": [
+        "Worauf"
+      ],
+      "why": "*sich freuen auf*, канікули — не людина: *wo-* + *-r-* + *auf*.",
+      "hint": "(одне слово)"
+    },
+    {
+      "id": "da-wo-compounds-15",
+      "type": "fill",
+      "q": "___ habt ihr gesprochen? — Über den Film.",
+      "answer": [
+        "Worüber"
+      ],
+      "why": "Відповідь із *über* і про річ, тому *wo-* + *-r-* + *über*: *Worüber*.",
+      "hint": "(одне слово)"
+    },
+    {
+      "id": "da-wo-compounds-16",
+      "type": "fill",
+      "q": "Du hast mir geholfen. Ich danke dir ___.",
+      "answer": [
+        "dafür"
+      ],
+      "why": "*danken für*; допомога — ситуація, а не людина: *dafür* — «за це».",
+      "hint": "(за це)"
+    },
+    {
+      "id": "da-wo-compounds-17",
+      "type": "fill",
+      "q": "___ hast du gestern telefoniert? — Mit Olena.",
+      "answer": [
+        "Mit wem"
+      ],
+      "why": "Олена — людина, тому два слова: *mit* + *wem* у Dativ. *Womit* питало б про річ.",
+      "hint": "(два слова)"
+    },
+    {
+      "id": "da-wo-compounds-18",
+      "type": "fill",
+      "q": "Hier ist ein Stift. Du kannst ___ schreiben.",
+      "answer": [
+        "damit"
+      ],
+      "why": "Писати ручкою — *mit dem Stift*; річ разом із прийменником замінює *damit*.",
+      "hint": "(нею: mit + da-)"
+    },
+    {
+      "id": "da-wo-compounds-19",
+      "type": "fill",
+      "q": "Morgen ist der Test. Denk bitte ___!",
+      "answer": [
+        "daran"
+      ],
+      "why": "*denken an* + річ: *da-* + *-r-* + *an* = *daran*.",
+      "hint": "(про це)"
+    },
+    {
+      "id": "da-wo-compounds-20",
+      "type": "fill",
+      "q": "___ bittest du ihn? — Um Hilfe.",
+      "answer": [
+        "Worum"
+      ],
+      "why": "*bitten um* — просити про щось; допомога — не людина, тому *wo-* + *-r-* + *um*.",
+      "hint": "(одне слово)"
+    },
+    {
+      "id": "da-wo-compounds-21",
+      "type": "order",
+      "words": [
+        "Woran",
+        "denkst",
+        "du",
+        "gerade"
+      ],
+      "answer": [
+        "Woran denkst du gerade"
+      ],
+      "why": "*denken an* + річ — *Woran*; далі, як у кожному W-питанні, дієслово й підмет.",
+      "hint": "Про що ти зараз думаєш?"
+    },
+    {
+      "id": "da-wo-compounds-22",
+      "type": "order",
+      "words": [
+        "Mit",
+        "wem",
+        "hast",
+        "du",
+        "gesprochen"
+      ],
+      "answer": [
+        "Mit wem hast du gesprochen"
+      ],
+      "why": "Про людину — *Mit wem*. Ці два слова разом займають перше місце, *hast* — друге, Partizip II — у кінці.",
+      "hint": "З ким ти говорив?"
+    },
+    {
+      "id": "da-wo-compounds-23",
+      "type": "order",
+      "words": [
+        "Dafür",
+        "interessiere",
+        "ich",
+        "mich",
+        "nicht"
+      ],
+      "answer": [
+        "Dafür interessiere ich mich nicht",
+        "Ich interessiere mich nicht dafür",
+        "Ich interessiere mich dafür nicht"
+      ],
+      "why": "*sich interessieren für*: «цим» — *dafür*. Воно може стояти на початку, тоді підмет іде після дієслова.",
+      "hint": "Я цим не цікавлюся."
+    },
+    {
+      "id": "da-wo-compounds-24",
+      "type": "order",
+      "words": [
+        "Wir",
+        "freuen",
+        "uns",
+        "schon",
+        "darauf"
+      ],
+      "answer": [
+        "Wir freuen uns schon darauf",
+        "Darauf freuen wir uns schon"
+      ],
+      "why": "*sich freuen auf* + річ = *darauf*. Дієслово *freuen* лишається на другому місці.",
+      "hint": "Ми вже чекаємо на це з радістю."
+    },
+    {
+      "id": "da-wo-compounds-25",
+      "type": "order",
+      "words": [
+        "Worüber",
+        "habt",
+        "ihr",
+        "gestern",
+        "gesprochen"
+      ],
+      "answer": [
+        "Worüber habt ihr gestern gesprochen"
+      ],
+      "why": "*Worüber* — перше місце, *habt* — друге, далі підмет і час, *gesprochen* — у кінці.",
+      "hint": "Про що ви вчора говорили?"
+    }
+  ]
+}

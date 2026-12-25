@@ -1,0 +1,307 @@
+{
+  "questions": [
+    {
+      "id": "reported-speech-present-1",
+      "type": "choice",
+      "q": "Ana: «Estoy cansada». → Ana dice ___ cansada.",
+      "options": [
+        "que está",
+        "está",
+        "que estoy",
+        "de que está"
+      ],
+      "answer": 0,
+      "why": "Після *dice* потрібне *que*, а «я» Ани стає «вона»: *Ana dice que está cansada*. *que estoy* означало б, що втомлені ви; *decir* не має *de*."
+    },
+    {
+      "id": "reported-speech-present-2",
+      "type": "choice",
+      "q": "Pablo me dice: «Tengo tu libro». → Pablo dice que tiene ___ libro.",
+      "options": [
+        "tu",
+        "mi",
+        "su",
+        "me"
+      ],
+      "answer": 1,
+      "why": "Пабло говорить до мене, тож його «твоя книжка» — це моя: *mi libro*. *su libro* була б його власна; *me* — не присвійне слово."
+    },
+    {
+      "id": "reported-speech-present-3",
+      "type": "choice",
+      "q": "Marta quiere saber una cosa: pregunta ___ vienes mañana.",
+      "options": [
+        "que",
+        "sí",
+        "si",
+        "de"
+      ],
+      "answer": 2,
+      "why": "Питання без питального слова («чи ти прийдеш?») приєднує *si* — «чи». Одне *que* цього не передає, *sí* зі знаком — «так»."
+    },
+    {
+      "id": "reported-speech-present-4",
+      "type": "choice",
+      "q": "No sé ___ Ana tiene coche.",
+      "options": [
+        "sí",
+        "o",
+        "cuál",
+        "si"
+      ],
+      "answer": 3,
+      "why": "«Не знаю, чи» — *no sé si*, без знака наголосу. *sí* — «так», *o* — «або», *cuál* питає «який із»."
+    },
+    {
+      "id": "reported-speech-present-5",
+      "type": "choice",
+      "q": "¿Me puede decir ___ la estación?",
+      "options": [
+        "dónde está",
+        "dónde hay",
+        "está dónde",
+        "dónde estar"
+      ],
+      "answer": 0,
+      "why": "Вокзал конкретний, з артиклем, тож *dónde está*. *hay* з *la* не поєднується; питальне слово стоїть перед дієсловом, а дієслово має особову форму."
+    },
+    {
+      "id": "reported-speech-present-6",
+      "type": "choice",
+      "q": "Perdona, ¿sabes ___ hora es?",
+      "options": [
+        "que",
+        "qué",
+        "si",
+        "cómo"
+      ],
+      "answer": 1,
+      "why": "Питальне слово й у непрямому питанні має знак наголосу: *¿Sabes qué hora es?* *que* без знака — сполучник «що»; *si* і *cómo* перед *hora* не стоять."
+    },
+    {
+      "id": "reported-speech-present-7",
+      "type": "choice",
+      "q": "Carlos: «Vivo con mis padres». → Carlos dice que vive con ___ padres.",
+      "options": [
+        "mis",
+        "su",
+        "sus",
+        "tus"
+      ],
+      "answer": 2,
+      "why": "«Мої» Карлоса — для нас «його»: *sus padres*. Слово узгоджується з *padres*, тому *sus*, а не *su*; *mis* і *tus* — це вже чужі батьки."
+    },
+    {
+      "id": "reported-speech-present-8",
+      "type": "choice",
+      "q": "Las chicas: «Nos gusta la paella». → Las chicas dicen que ___ gusta la paella.",
+      "options": [
+        "nos",
+        "os",
+        "se",
+        "les"
+      ],
+      "answer": 3,
+      "why": "«Нам» дівчат у переказі стає «їм»: *les gusta*. *nos* означало б «нам» разом із мовцем, *os* — «вам», а *se* з *gustar* так не вживають."
+    },
+    {
+      "id": "reported-speech-present-9",
+      "type": "choice",
+      "q": "Mi madre me pregunta: «¿Tienes hambre?» → Mi madre me pregunta si ___ hambre.",
+      "options": [
+        "tengo",
+        "tienes",
+        "tiene",
+        "tener"
+      ],
+      "answer": 0,
+      "why": "Мама питає мене, тож її «ти» — це я: *si tengo hambre*. *tienes* — про співрозмовника, *tiene* — про третю особу."
+    },
+    {
+      "id": "reported-speech-present-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No sé ¿cuándo llega el tren?",
+        "No sé cuándo llega el tren.",
+        "No sé cuando llega el tren.",
+        "No sé cuándo llegar el tren."
+      ],
+      "answer": 1,
+      "why": "У непрямому питанні немає *¿ ?* всередині, але знак наголосу на *cuándo* лишається. Дієслово — в особовій формі: *llega*, не *llegar*."
+    },
+    {
+      "id": "reported-speech-present-11",
+      "type": "choice",
+      "q": "El señor López ha dicho ___ hoy no trabaja.",
+      "options": [
+        "si",
+        "qué",
+        "que",
+        "de que"
+      ],
+      "answer": 2,
+      "why": "Переказуємо твердження — *ha dicho que*, без знака наголосу. *si* — для питань, *qué* — «що?», а *de* після *decir* зайве."
+    },
+    {
+      "id": "reported-speech-present-12",
+      "type": "choice",
+      "q": "Creo ___ la película empieza a las ocho.",
+      "options": [
+        "si",
+        "de que",
+        "qué",
+        "que"
+      ],
+      "answer": 3,
+      "why": "«Думаю, що» — *creo que*; пропустити *que* не можна, а *de* зайве. *si* «чи» вживають, коли ви питаєте або не знаєте, а не думаєте."
+    },
+    {
+      "id": "reported-speech-present-13",
+      "type": "choice",
+      "q": "Juan: «¿Dónde vive Ana?» → Juan pregunta ___.",
+      "options": [
+        "dónde vive Ana",
+        "si dónde vive Ana",
+        "que vive Ana",
+        "dónde vivir Ana"
+      ],
+      "answer": 0,
+      "why": "Є питальне слово — воно саме з'єднує частини: *pregunta dónde vive Ana*. *si* додають лише до питань без питального слова; *vivir* — інфінітив."
+    },
+    {
+      "id": "reported-speech-present-14",
+      "type": "fill",
+      "q": "Lucía dice ___ no tiene tiempo.",
+      "answer": [
+        "que"
+      ],
+      "hint": "(що)",
+      "why": "Після *dice* сполучник *que* обов'язковий, хоч у розмовній українській «що» часом випадає."
+    },
+    {
+      "id": "reported-speech-present-15",
+      "type": "fill",
+      "q": "Mi vecino pregunta ___ tenemos perro.",
+      "answer": [
+        "si"
+      ],
+      "hint": "(чи)",
+      "why": "Питання «Чи є у вас собака?» без питального слова — *pregunta si*. Пишемо без знака наголосу."
+    },
+    {
+      "id": "reported-speech-present-16",
+      "type": "fill",
+      "q": "Olena: «Soy de Ucrania». → Olena dice que ___ (ser) de Ucrania.",
+      "answer": [
+        "es"
+      ],
+      "why": "Особа змінюється: «я» Олени → «вона», тому *es*. Час лишається теперішнім."
+    },
+    {
+      "id": "reported-speech-present-17",
+      "type": "fill",
+      "q": "Mis amigos: «No podemos venir». → Mis amigos dicen que no ___ (poder) venir.",
+      "answer": [
+        "pueden"
+      ],
+      "why": "«Ми» друзів — для нас «вони»: *pueden*, зі зміною *o → ue*."
+    },
+    {
+      "id": "reported-speech-present-18",
+      "type": "fill",
+      "q": "¿Sabes ___ vive Pablo?",
+      "answer": [
+        "dónde"
+      ],
+      "strict": true,
+      "hint": "(де?)",
+      "why": "Непряме питання «де живе» — *dónde* зі знаком наголосу; *donde* без знака — «де» в означальному реченні (*la calle donde vive*). Тут рахується саме написання."
+    },
+    {
+      "id": "reported-speech-present-19",
+      "type": "fill",
+      "q": "Pablo: «Me levanto a las seis». → Pablo dice que ___ levanta a las seis.",
+      "answer": [
+        "se"
+      ],
+      "why": "Разом з особою змінюється займенник: *me levanto* → *se levanta*."
+    },
+    {
+      "id": "reported-speech-present-20",
+      "type": "fill",
+      "q": "Mi hermano: «¿Me ayudas?» → Mi hermano pregunta si ___ ayudo.",
+      "answer": [
+        "lo",
+        "le"
+      ],
+      "hint": "(йому, його)",
+      "why": "«Мені» брата — для мене «йому»: *si lo ayudo*; з *ayudar* в Іспанії часто кажуть і *le ayudo*. Дієслово теж змінилося: *ayudas* → *ayudo*."
+    },
+    {
+      "id": "reported-speech-present-21",
+      "type": "order",
+      "words": [
+        "Ana",
+        "dice",
+        "que",
+        "está",
+        "enferma"
+      ],
+      "answer": [
+        "Ana dice que está enferma"
+      ],
+      "hint": "Ана каже, що вона хвора.",
+      "why": "*Dice que* + та сама теперішня форма, але в третій особі: *está*. Займенник *ella* не потрібен."
+    },
+    {
+      "id": "reported-speech-present-22",
+      "type": "order",
+      "words": [
+        "No",
+        "sé",
+        "si",
+        "tienen",
+        "hambre"
+      ],
+      "answer": [
+        "No sé si tienen hambre"
+      ],
+      "hint": "Не знаю, чи вони голодні.",
+      "why": "*No sé si* — «не знаю, чи»; далі звичайне *presente*: *tienen hambre*."
+    },
+    {
+      "id": "reported-speech-present-23",
+      "type": "order",
+      "words": [
+        "Sabes",
+        "dónde",
+        "está",
+        "el",
+        "banco"
+      ],
+      "answer": [
+        "Sabes dónde está el banco"
+      ],
+      "hint": "Ти знаєш, де банк?",
+      "why": "Непряме питання всередині прямого: *dónde* зі знаком наголосу, після нього дієслово, а потім підмет *el banco*."
+    },
+    {
+      "id": "reported-speech-present-24",
+      "type": "order",
+      "words": [
+        "Marta",
+        "pregunta",
+        "cuándo",
+        "empieza",
+        "la",
+        "clase"
+      ],
+      "answer": [
+        "Marta pregunta cuándo empieza la clase"
+      ],
+      "hint": "Марта питає, коли починається урок.",
+      "why": "Питальне слово *cuándo* саме з'єднує частини, ні *que*, ні *si* не потрібні. Підмет *la clase* — після дієслова."
+    }
+  ]
+}

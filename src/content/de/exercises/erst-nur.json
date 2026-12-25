@@ -1,0 +1,299 @@
+{
+  "questions": [
+    {
+      "id": "erst-nur-1",
+      "type": "choice",
+      "q": "Mein Sohn ist ___ drei Jahre alt. Er geht noch nicht zur Schule.",
+      "options": [
+        "erst",
+        "nur",
+        "schon",
+        "zuerst"
+      ],
+      "answer": 0,
+      "why": "Вік: «ще лише три», і він росте далі — *erst*. *nur* обмежує кількість остаточно, *schon* («уже») суперечить другому реченню, *zuerst* — «спочатку»."
+    },
+    {
+      "id": "erst-nur-2",
+      "type": "choice",
+      "q": "Ich habe ___ zehn Euro dabei. Mehr habe ich nicht.",
+      "options": [
+        "nur",
+        "erst",
+        "zuerst",
+        "schon"
+      ],
+      "answer": 0,
+      "why": "Кількість, і більше немає — *nur*. *erst* означало б «поки що десять, буде більше», а друге речення каже протилежне."
+    },
+    {
+      "id": "erst-nur-3",
+      "type": "choice",
+      "q": "Der Film beginnt nicht um sieben, sondern ___ um neun.",
+      "options": [
+        "erst",
+        "zuerst",
+        "schon",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "О дев'ятій — пізніше, ніж чекали: «аж о дев'ятій» — *erst*. *schon* означало б «раніше», *zuerst* — «спочатку», а *noch* — «ще»."
+    },
+    {
+      "id": "erst-nur-4",
+      "type": "choice",
+      "q": "___ Anna weiß das. Alle anderen wissen es nicht.",
+      "options": [
+        "Nur",
+        "Erst",
+        "Schon",
+        "Zuerst"
+      ],
+      "answer": 0,
+      "why": "«Тільки Анна» — вибір, інших немає: *nur*. *Erst* — про час, *Schon* — «уже», *Zuerst* — «спочатку»."
+    },
+    {
+      "id": "erst-nur-5",
+      "type": "choice",
+      "q": "Wir haben noch Zeit, es ist ___ sieben Uhr.",
+      "options": [
+        "erst",
+        "nur",
+        "schon",
+        "zuerst"
+      ],
+      "answer": 0,
+      "why": "Ще рано, тому *erst sieben Uhr* — «ще лише сьома». *schon* сказали б, якби було пізно; *nur* з годиною на годиннику не вживаємо."
+    },
+    {
+      "id": "erst-nur-6",
+      "type": "choice",
+      "q": "Es ist ___ zehn Uhr! Schnell, wir kommen zu spät!",
+      "options": [
+        "schon",
+        "erst",
+        "nur",
+        "zuerst"
+      ],
+      "answer": 0,
+      "why": "Пізно, треба поспішати: *schon* («уже»). *erst* — його протилежність: «ще лише десята, час є»."
+    },
+    {
+      "id": "erst-nur-7",
+      "type": "choice",
+      "q": "Що означає *Ich habe erst zehn Seiten gelesen*?",
+      "options": [
+        "Поки що лише десять сторінок, я читаю далі.",
+        "Десять сторінок, і більше не читатиму.",
+        "Спочатку я прочитав десять сторінок, а потім щось інше.",
+        "Я прочитав аж десять сторінок, це багато."
+      ],
+      "answer": 0,
+      "why": "*erst* перед кількістю — «поки що лише»: мало, але буде більше. «І більше не буду» — це *nur zehn Seiten*, а «спочатку» — *zuerst*."
+    },
+    {
+      "id": "erst-nur-8",
+      "type": "choice",
+      "q": "Das Hotel ist billig: Ein Zimmer kostet ___ vierzig Euro.",
+      "options": [
+        "nur",
+        "erst",
+        "zuerst",
+        "schon"
+      ],
+      "answer": 0,
+      "why": "Ціна мала — *nur vierzig Euro*. *erst* говорить про час чи про те, що ще зросте; *schon* не пасує до «дешево» в такому реченні."
+    },
+    {
+      "id": "erst-nur-9",
+      "type": "choice",
+      "q": "Lea arbeitet sonntags nicht. Sie arbeitet ___ von Montag bis Freitag.",
+      "options": [
+        "nur",
+        "erst",
+        "schon",
+        "zuerst"
+      ],
+      "answer": 0,
+      "why": "Обмежений вибір днів, інших немає — *nur*. *erst* означало б «пізніше, ніж чекали», а тут ідеться не про це."
+    },
+    {
+      "id": "erst-nur-10",
+      "type": "choice",
+      "q": "Ich wohne ___ seit zwei Wochen hier und kenne noch niemanden.",
+      "options": [
+        "erst",
+        "erste",
+        "zuerst",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "Два тижні — ще мало, і я живу тут далі: *erst seit zwei Wochen*. *noch* і *zuerst* («спочатку») із *seit* тут не поєднуються, а *erste* — «перший», лише перед іменником."
+    },
+    {
+      "id": "erst-nur-11",
+      "type": "choice",
+      "q": "___ koche ich, dann essen wir zusammen.",
+      "options": [
+        "Zuerst",
+        "Nur",
+        "Schon",
+        "Erste"
+      ],
+      "answer": 0,
+      "why": "«Спочатку…, потім…» — *zuerst…, dann…*. *Nur* — «тільки», *Schon* — «уже», а *erste* — «перший», перед іменником: *der erste Tag*."
+    },
+    {
+      "id": "erst-nur-12",
+      "type": "choice",
+      "q": "Schnell! Der Zug fährt gleich, wir haben ___ fünf Minuten.",
+      "options": [
+        "nur noch",
+        "erst noch",
+        "erst",
+        "zuerst"
+      ],
+      "answer": 0,
+      "why": "Часу стає дедалі менше — «залишилося лише»: *nur noch*. *erst* означає, що чогось буде більше, тому тут не підходить."
+    },
+    {
+      "id": "erst-nur-13",
+      "type": "fill",
+      "q": "Heute schlafe ich lange. Ich stehe ___ um elf Uhr auf.",
+      "answer": [
+        "erst"
+      ],
+      "why": "«Аж об одинадцятій», пізніше, ніж звичайно, — *erst um elf Uhr*.",
+      "hint": "(erst чи nur?)"
+    },
+    {
+      "id": "erst-nur-14",
+      "type": "fill",
+      "q": "Ich nehme keinen Kuchen, ich möchte ___ einen Kaffee.",
+      "answer": [
+        "nur",
+        "bloß"
+      ],
+      "why": "Обмежений вибір: кава, і більше нічого — *nur*.",
+      "hint": "(erst чи nur?)"
+    },
+    {
+      "id": "erst-nur-15",
+      "type": "fill",
+      "q": "Das Baby ist ___ zwei Monate alt.",
+      "answer": [
+        "erst"
+      ],
+      "why": "Вік: ще лише два місяці, і дитина росте — *erst*.",
+      "hint": "(erst чи nur?)"
+    },
+    {
+      "id": "erst-nur-16",
+      "type": "fill",
+      "q": "Ich habe keine Schwester, ich habe ___ einen Bruder.",
+      "answer": [
+        "nur",
+        "bloß"
+      ],
+      "why": "Кількість остаточна: один брат, і все — *nur*.",
+      "hint": "(erst чи nur?)"
+    },
+    {
+      "id": "erst-nur-17",
+      "type": "fill",
+      "q": "Lukas kommt heute nicht. Er kommt ___ morgen.",
+      "answer": [
+        "erst"
+      ],
+      "why": "Пізніше, ніж чекали: «аж завтра» — *erst morgen*.",
+      "hint": "(erst чи nur?)"
+    },
+    {
+      "id": "erst-nur-18",
+      "type": "fill",
+      "q": "Wir lernen ___ seit einem Monat Deutsch, aber es macht Spaß.",
+      "answer": [
+        "erst"
+      ],
+      "why": "Місяць — ще мало, і навчання триває: *erst seit einem Monat*.",
+      "hint": "(erst чи nur?)"
+    },
+    {
+      "id": "erst-nur-19",
+      "type": "fill",
+      "q": "Du bist ja ___ hier! Es ist doch erst fünf Uhr.",
+      "answer": [
+        "schon"
+      ],
+      "why": "Раніше, ніж чекали, — «уже»: *schon*. Це протилежність до *erst*.",
+      "hint": "(уже)"
+    },
+    {
+      "id": "erst-nur-20",
+      "type": "order",
+      "words": [
+        "Der",
+        "Kurs",
+        "beginnt",
+        "erst",
+        "im",
+        "März"
+      ],
+      "answer": [
+        "Der Kurs beginnt erst im März",
+        "Erst im März beginnt der Kurs"
+      ],
+      "why": "«Аж у березні» — *erst im März*. *erst* стоїть перед словами про час і разом із ними може перейти на початок.",
+      "hint": "Курс починається лише в березні."
+    },
+    {
+      "id": "erst-nur-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "nur",
+        "einen",
+        "Bruder"
+      ],
+      "answer": [
+        "Ich habe nur einen Bruder"
+      ],
+      "why": "*nur* стоїть перед тим, що обмежує: *nur einen Bruder*.",
+      "hint": "У мене лише один брат."
+    },
+    {
+      "id": "erst-nur-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "ist",
+        "erst",
+        "acht",
+        "Uhr"
+      ],
+      "answer": [
+        "Es ist erst acht Uhr"
+      ],
+      "why": "З годиною — *erst*, перед *acht Uhr*: ще рано.",
+      "hint": "Ще лише восьма година."
+    },
+    {
+      "id": "erst-nur-23",
+      "type": "order",
+      "words": [
+        "Warum",
+        "kommst",
+        "du",
+        "erst",
+        "jetzt"
+      ],
+      "answer": [
+        "Warum kommst du erst jetzt",
+        "Warum kommst du jetzt erst"
+      ],
+      "why": "Пізніше, ніж чекали: *erst jetzt*. Після *warum* одразу дієслово.",
+      "hint": "Чому ти приходиш лише зараз?"
+    }
+  ]
+}

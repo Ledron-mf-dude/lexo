@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "relative-clauses-1",
+      "type": "choice",
+      "q": "La chica ___ vive aquí es mi prima.",
+      "options": [
+        "que",
+        "quien",
+        "la quien",
+        "lo que"
+      ],
+      "answer": 0,
+      "why": "«Яка» після іменника — *que*, і для людей теж. *quien* без прийменника й коми тут не вживають, *lo que* означає «те, що» і не може стояти після іменника."
+    },
+    {
+      "id": "relative-clauses-2",
+      "type": "choice",
+      "q": "La ciudad ___ vivo está cerca del mar.",
+      "options": [
+        "que",
+        "donde",
+        "lo que",
+        "la que"
+      ],
+      "answer": 1,
+      "why": "«Місто, де я живу» — *la ciudad donde vivo*: у місті щось відбувається. *que vivo* неправильно, бо живуть **у** місті; *lo que* і *la que* після іменника без прийменника не стоять."
+    },
+    {
+      "id": "relative-clauses-3",
+      "type": "choice",
+      "q": "No entiendo ___ dices.",
+      "options": [
+        "que",
+        "el que",
+        "lo que",
+        "donde"
+      ],
+      "answer": 2,
+      "why": "Іменника немає, йдеться про «те, що» — *lo que dices*. Саме *que* цього не передає; *el que* — «той, який», *donde* — місце, а *decir* питає «що?»."
+    },
+    {
+      "id": "relative-clauses-4",
+      "type": "choice",
+      "q": "El libro ___ es muy interesante.",
+      "options": [
+        "que lo leo",
+        "lo que leo",
+        "quien leo",
+        "que leo"
+      ],
+      "answer": 3,
+      "why": "*que* вже замінює «яку», тому зайвого *lo* немає: *el libro que leo*. *lo que* вживають без іменника, а *quien* — лише про людей."
+    },
+    {
+      "id": "relative-clauses-5",
+      "type": "choice",
+      "q": "Tengo unos amigos ___ en Bilbao.",
+      "options": [
+        "que viven",
+        "que vive",
+        "viven",
+        "quienes viven"
+      ],
+      "answer": 0,
+      "why": "*que* не змінюється й не пропускається, а дієслово узгоджується з *amigos*: *que viven*. *vive* — однина; просто *viven* не з'єднує двох речень; *quienes* тут не вживають."
+    },
+    {
+      "id": "relative-clauses-6",
+      "type": "choice",
+      "q": "Todo ___ necesito está en la maleta.",
+      "options": [
+        "que",
+        "lo que",
+        "el que",
+        "donde"
+      ],
+      "answer": 1,
+      "why": "«Усе, що» — *todo lo que*. *todo que* копіює українську будову; *el que* — про конкретну річ, а *donde* — про місце."
+    },
+    {
+      "id": "relative-clauses-7",
+      "type": "choice",
+      "q": "—¿Qué camisa quieres? —___ está en la silla.",
+      "options": [
+        "El que",
+        "Lo que",
+        "La que",
+        "La quien"
+      ],
+      "answer": 2,
+      "why": "«Ту, яка» — артикль за пропущеним іменником: *la camisa → la que*. *el que* — чоловічий рід, *lo que* — «те, що», а форми *la quien* немає."
+    },
+    {
+      "id": "relative-clauses-8",
+      "type": "choice",
+      "q": "Oleh conoce el bar ___ está en la plaza.",
+      "options": [
+        "donde",
+        "quien",
+        "lo que",
+        "que"
+      ],
+      "answer": 3,
+      "why": "Бар тут — підмет речення: «бар, який стоїть на площі», тому *que*. *donde* потрібне, коли там хтось щось робить (*el bar donde desayuno*); *quien* — про людей."
+    },
+    {
+      "id": "relative-clauses-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "La película que vimos ayer es italiana.",
+        "La película que la vimos ayer es italiana.",
+        "La película quien vimos ayer es italiana.",
+        "La película vimos ayer es italiana."
+      ],
+      "answer": 0,
+      "why": "Після іменника — незмінне *que*, без зайвого *la* й без пропуску. *quien* про речі не кажуть."
+    },
+    {
+      "id": "relative-clauses-10",
+      "type": "choice",
+      "q": "Este es el restaurante ___ comimos el sábado pasado.",
+      "options": [
+        "lo que",
+        "donde",
+        "quien",
+        "el que"
+      ],
+      "answer": 1,
+      "why": "Ми обідали **в** ресторані, тому *donde* (або *en el que*). *el que* без *en* тут не підходить, *lo que* — «те, що», *quien* — про людину."
+    },
+    {
+      "id": "relative-clauses-11",
+      "type": "choice",
+      "q": "___ más me gusta de España es la comida.",
+      "options": [
+        "Que",
+        "El que",
+        "Lo que",
+        "Donde"
+      ],
+      "answer": 2,
+      "why": "«Те, що мені найбільше подобається» — *lo que más me gusta*. *Que* не може само означати «те, що»; *el que* потребує відомого іменника чоловічого роду."
+    },
+    {
+      "id": "relative-clauses-12",
+      "type": "choice",
+      "q": "Los zapatos ___ compré son muy cómodos.",
+      "options": [
+        "los que",
+        "ques",
+        "quienes",
+        "que"
+      ],
+      "answer": 3,
+      "why": "*que* однакове для однини й множини: *los zapatos que compré*. Множини *ques* не існує, *los que* вживають без іменника, *quienes* — лише про людей."
+    },
+    {
+      "id": "relative-clauses-13",
+      "type": "fill",
+      "q": "El chico ___ trabaja en la farmacia es mi vecino.",
+      "answer": [
+        "que"
+      ],
+      "hint": "(який)",
+      "why": "«Хлопець, який працює» — *el chico que trabaja*, без коми і без *quien*."
+    },
+    {
+      "id": "relative-clauses-14",
+      "type": "fill",
+      "q": "La casa ___ nací ya no existe.",
+      "answer": [
+        "donde",
+        "en que",
+        "en la que"
+      ],
+      "hint": "(де)",
+      "why": "У домі щось сталося — *la casa donde nací*. Можна й *en la que nací*. *donde* тут без знака наголосу, бо це не питання."
+    },
+    {
+      "id": "relative-clauses-15",
+      "type": "fill",
+      "q": "No sé ___ quiere Pablo.",
+      "answer": [
+        "lo que",
+        "qué"
+      ],
+      "hint": "(те, що)",
+      "why": "«Я не знаю, чого хоче Пабло» — *lo que quiere* («те, що») або непряме питання *qué quiere*."
+    },
+    {
+      "id": "relative-clauses-16",
+      "type": "fill",
+      "q": "Mi hermana hace todo ___ dice su profesora.",
+      "answer": [
+        "lo que"
+      ],
+      "hint": "(усе, що)",
+      "why": "«Усе, що» — *todo lo que*: без *lo* речення неправильне."
+    },
+    {
+      "id": "relative-clauses-17",
+      "type": "fill",
+      "q": "Estas llaves no son ___ que busco.",
+      "answer": [
+        "las"
+      ],
+      "hint": "(ті, які)",
+      "why": "«Не ті, які» — артикль за пропущеним іменником: *las llaves → las que busco*."
+    },
+    {
+      "id": "relative-clauses-18",
+      "type": "fill",
+      "q": "Este es el pueblo ___ viven mis abuelos.",
+      "answer": [
+        "donde"
+      ],
+      "strict": true,
+      "hint": "(де)",
+      "why": "Без знака наголосу: *donde* з'єднує речення («село, де…»). *dónde* пишуть лише в питаннях, а тут рахується саме написання."
+    },
+    {
+      "id": "relative-clauses-19",
+      "type": "fill",
+      "q": "Los estudiantes que ___ (vivir) lejos llegan en autobús.",
+      "answer": [
+        "viven"
+      ],
+      "why": "*que* не змінюється, але дієслово узгоджується з *los estudiantes*: *viven*."
+    },
+    {
+      "id": "relative-clauses-20",
+      "type": "order",
+      "words": [
+        "La",
+        "sopa",
+        "que",
+        "has",
+        "hecho",
+        "está",
+        "muy",
+        "buena"
+      ],
+      "answer": [
+        "La sopa que has hecho está muy buena"
+      ],
+      "hint": "Суп, який ти зварив, дуже смачний.",
+      "why": "*que has hecho* стоїть одразу після *la sopa*, без коми й без зайвого *la*."
+    },
+    {
+      "id": "relative-clauses-21",
+      "type": "order",
+      "words": [
+        "No",
+        "entiendo",
+        "lo",
+        "que",
+        "dices"
+      ],
+      "answer": [
+        "No entiendo lo que dices"
+      ],
+      "hint": "Я не розумію того, що ти кажеш.",
+      "why": "«Те, що» — *lo que*; воно починає другу частину речення."
+    },
+    {
+      "id": "relative-clauses-22",
+      "type": "order",
+      "words": [
+        "El",
+        "hotel",
+        "donde",
+        "dormimos",
+        "era",
+        "muy",
+        "caro"
+      ],
+      "answer": [
+        "El hotel donde dormimos era muy caro"
+      ],
+      "hint": "Готель, де ми ночували, був дуже дорогий.",
+      "why": "*donde* іде одразу після місця, яке пояснює: *el hotel donde dormimos*."
+    },
+    {
+      "id": "relative-clauses-23",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "una",
+        "amiga",
+        "que",
+        "habla",
+        "cuatro",
+        "idiomas"
+      ],
+      "answer": [
+        "Tengo una amiga que habla cuatro idiomas"
+      ],
+      "hint": "У мене є подруга, яка розмовляє чотирма мовами.",
+      "why": "*que* приєднує пояснення до *una amiga*; пропустити його не можна."
+    }
+  ]
+}

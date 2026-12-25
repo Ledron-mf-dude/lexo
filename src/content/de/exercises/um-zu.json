@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "um-zu-1",
+      "type": "choice",
+      "q": "Ich lerne Deutsch, ___ in Wien zu studieren.",
+      "options": [
+        "um",
+        "für",
+        "dass",
+        "weil"
+      ],
+      "answer": 0,
+      "why": "Мета й та сама особа — *um … zu*: *um in Wien zu studieren*. *für* з інфінітивом не вживається; після *dass* і *weil* потрібні підмет і відмінюване дієслово."
+    },
+    {
+      "id": "um-zu-2",
+      "type": "choice",
+      "q": "Wir fahren in die Stadt, um ___.",
+      "options": [
+        "einzukaufen",
+        "zu einkaufen",
+        "einkaufen",
+        "einkaufen zu"
+      ],
+      "answer": 0,
+      "why": "*einkaufen* — відокремлюване дієслово, тому *zu* стоїть між префіксом і основою: *einzukaufen*. *zu einkaufen* — типова помилка, а зовсім без *zu* після *um* не можна."
+    },
+    {
+      "id": "um-zu-3",
+      "type": "choice",
+      "q": "Er spart Geld, um ___.",
+      "options": [
+        "ein Fahrrad zu kaufen",
+        "zu ein Fahrrad kaufen",
+        "zu kaufen ein Fahrrad",
+        "er ein Fahrrad zu kaufen"
+      ],
+      "answer": 0,
+      "why": "Додаток стоїть між *um* і *zu*, а *zu* + інфінітив — у кінці: *ein Fahrrad zu kaufen*. Підмета *er* після *um* не буває: заощаджує й купує та сама людина."
+    },
+    {
+      "id": "um-zu-4",
+      "type": "choice",
+      "q": "Ich möchte, ___ du mich morgen anrufst.",
+      "options": [
+        "dass",
+        "um",
+        "zum",
+        "wozu"
+      ],
+      "answer": 0,
+      "why": "«Хочу, щоб ти…» — це бажання про іншу особу: *Ich möchte, dass du …*. Після *um* не може стояти підмет *du* і відмінюване дієслово."
+    },
+    {
+      "id": "um-zu-5",
+      "type": "choice",
+      "q": "___ brauchst du so viel Mehl? — Um Brot zu backen.",
+      "options": [
+        "Wozu",
+        "Wohin",
+        "Woher",
+        "Wann"
+      ],
+      "answer": 0,
+      "why": "Відповідь *um … zu* називає мету, тому питання — *Wozu?* («навіщо?»). *Wohin* питає про напрямок, *Woher* — «звідки»."
+    },
+    {
+      "id": "um-zu-6",
+      "type": "choice",
+      "q": "Mein Opa braucht zum ___ eine Brille.",
+      "options": [
+        "Lesen",
+        "gelesen",
+        "zu lesen",
+        "liest"
+      ],
+      "answer": 0,
+      "why": "Після *zum* стоїть іменник, утворений від інфінітива: *zum Lesen*. *zu lesen* потребувало б *um*, а двох *zu* поспіль не буває, адже *zum* = *zu dem*."
+    },
+    {
+      "id": "um-zu-7",
+      "type": "choice",
+      "q": "Ich nehme ein Taxi, um ___.",
+      "options": [
+        "nicht zu spät zu kommen",
+        "nicht zu spät kommen",
+        "zu nicht spät kommen",
+        "nicht zu kommen spät"
+      ],
+      "answer": 0,
+      "why": "Перше *zu* — частина *zu spät* («запізно»), друге стоїть перед інфінітивом *kommen*. Тому потрібні обидва: *nicht zu spät zu kommen*."
+    },
+    {
+      "id": "um-zu-8",
+      "type": "choice",
+      "q": "Um fit zu bleiben, ___.",
+      "options": [
+        "macht Lea viel Sport",
+        "Lea macht viel Sport",
+        "Lea viel Sport macht",
+        "viel Sport Lea macht"
+      ],
+      "answer": 0,
+      "why": "Речення мети займає перше місце, тому далі одразу йде дієслово: *macht Lea …*. *Lea macht* було б правильним, якби речення починалося з *Lea*."
+    },
+    {
+      "id": "um-zu-9",
+      "type": "choice",
+      "q": "Sie geht auf den Balkon, um ihre Freundin ___.",
+      "options": [
+        "anzurufen",
+        "zu anrufen",
+        "anrufen",
+        "an zu rufen"
+      ],
+      "answer": 0,
+      "why": "*anrufen* має префікс *an-*, *zu* вставляємо всередину й пишемо разом: *anzurufen*. *an zu rufen* окремо не пишуть."
+    },
+    {
+      "id": "um-zu-10",
+      "type": "choice",
+      "q": "Warum bleibst du zu Hause? — ___",
+      "options": [
+        "Weil ich krank bin.",
+        "Um ich krank bin.",
+        "Um krank zu sein.",
+        "Zum Krank."
+      ],
+      "answer": 0,
+      "why": "Хвороба — причина, а не мета, тому *weil*. *Um krank zu sein* означало б «щоб бути хворим», тобто навмисно."
+    },
+    {
+      "id": "um-zu-11",
+      "type": "choice",
+      "q": "Ich spreche langsam, ___ du mich verstehst.",
+      "options": [
+        "damit",
+        "um",
+        "zum",
+        "wozu"
+      ],
+      "answer": 0,
+      "why": "Говорю я, а розумієш ти: особи різні, тому *damit* + дієслово в кінці. *um … zu* працює лише тоді, коли в обох частинах діє та сама особа."
+    },
+    {
+      "id": "um-zu-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich gehe in die Küche, um Kaffee zu machen.",
+        "Ich gehe in die Küche, um zu Kaffee machen.",
+        "Ich gehe in die Küche, für Kaffee zu machen.",
+        "Ich gehe in die Küche, um ich Kaffee mache."
+      ],
+      "answer": 0,
+      "why": "*um* — на початку, *zu machen* — у кінці, *Kaffee* — між ними. *für* тут замінює *um* за зразком «для», а після *um* не ставлять *ich*.",
+      "hint": "Я йду на кухню, щоб зробити каву."
+    },
+    {
+      "id": "um-zu-13",
+      "type": "choice",
+      "q": "Ich brauche ein Visum, um in Kanada ___.",
+      "options": [
+        "arbeiten zu können",
+        "zu arbeiten können",
+        "zu können arbeiten",
+        "arbeiten können"
+      ],
+      "answer": 0,
+      "why": "З двох дієслів останнє — модальне, і *zu* стоїть саме перед ним: *arbeiten zu können*. *zu arbeiten können* ставить *zu* не до того дієслова."
+    },
+    {
+      "id": "um-zu-14",
+      "type": "fill",
+      "q": "Tom ist nach Köln gefahren, ___ seine Eltern zu besuchen.",
+      "answer": [
+        "um"
+      ],
+      "why": "*zu besuchen* у кінці й мета поїздки — отже, *um … zu*. Їде й відвідує той самий Том."
+    },
+    {
+      "id": "um-zu-15",
+      "type": "fill",
+      "q": "Ich stehe früh auf, um den Zug nicht ___ (verpassen).",
+      "answer": [
+        "zu verpassen"
+      ],
+      "why": "Префікс *ver-* не відокремлюється, тому *zu* стоїть окремо перед інфінітивом: *zu verpassen*.",
+      "hint": "(запізнитися на поїзд; два слова)"
+    },
+    {
+      "id": "um-zu-16",
+      "type": "fill",
+      "q": "Sie geht früh ins Bett, um morgen um fünf ___ (aufstehen).",
+      "answer": [
+        "aufzustehen"
+      ],
+      "why": "*auf-* — відокремлюваний префікс, тому *zu* стоїть усередині: *aufzustehen*."
+    },
+    {
+      "id": "um-zu-17",
+      "type": "fill",
+      "q": "Ich habe leider nichts ___ Schreiben. Hast du einen Stift?",
+      "answer": [
+        "zum"
+      ],
+      "why": "Готовий вислів *etwas / nichts zum Schreiben*: *Schreiben* тут іменник з великої літери, *zum* = *zu dem*.",
+      "hint": "(для писання; одне слово)"
+    },
+    {
+      "id": "um-zu-18",
+      "type": "fill",
+      "q": "Ich möchte, ___ ihr leise seid.",
+      "answer": [
+        "dass"
+      ],
+      "why": "Бажання стосується інших людей (*ihr*), тому «щоб» — *dass*, а не *um*.",
+      "hint": "(щоб)"
+    },
+    {
+      "id": "um-zu-19",
+      "type": "fill",
+      "q": "___ brauchst du das Messer? — Zum Kochen.",
+      "answer": [
+        "Wozu",
+        "Wofür"
+      ],
+      "why": "*Zum Kochen* називає мету, тому питаємо *Wozu?* — «навіщо?», «для чого?». У розмові так само вживають *Wofür?*",
+      "hint": "(навіщо?)"
+    },
+    {
+      "id": "um-zu-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "lerne",
+        "Deutsch",
+        "um",
+        "in",
+        "Berlin",
+        "zu",
+        "arbeiten"
+      ],
+      "answer": [
+        "Ich lerne Deutsch, um in Berlin zu arbeiten",
+        "Um in Berlin zu arbeiten, lerne ich Deutsch"
+      ],
+      "why": "*um* починає другу частину, *zu arbeiten* її закінчує. Якщо почати з мети, далі йде дієслово *lerne*.",
+      "hint": "Я вчу німецьку, щоб працювати в Берліні."
+    },
+    {
+      "id": "um-zu-21",
+      "type": "order",
+      "words": [
+        "Wozu",
+        "brauchst",
+        "du",
+        "so",
+        "viele",
+        "Eier"
+      ],
+      "answer": [
+        "Wozu brauchst du so viele Eier"
+      ],
+      "why": "Питальне слово *Wozu*, потім дієслово, підмет і додаток.",
+      "hint": "Навіщо тобі стільки яєць?"
+    },
+    {
+      "id": "um-zu-22",
+      "type": "order",
+      "words": [
+        "Brauchst",
+        "du",
+        "das",
+        "Auto",
+        "um",
+        "zur",
+        "Arbeit",
+        "zu",
+        "fahren"
+      ],
+      "answer": [
+        "Brauchst du das Auto, um zur Arbeit zu fahren"
+      ],
+      "why": "Питання починається з дієслова; у частині мети *zur Arbeit* стоїть між *um* і *zu fahren*.",
+      "hint": "Тобі потрібна машина, щоб їздити на роботу?"
+    },
+    {
+      "id": "um-zu-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "geht",
+        "nach",
+        "Hause",
+        "um",
+        "das",
+        "Essen",
+        "vorzubereiten"
+      ],
+      "answer": [
+        "Er geht nach Hause, um das Essen vorzubereiten",
+        "Um das Essen vorzubereiten, geht er nach Hause"
+      ],
+      "why": "*vorbereiten* — відокремлюване, тому *zu* стоїть усередині: *vorzubereiten*, а саме слово — у кінці.",
+      "hint": "Він іде додому, щоб приготувати їжу."
+    },
+    {
+      "id": "um-zu-24",
+      "type": "order",
+      "words": [
+        "Zum",
+        "Kochen",
+        "brauche",
+        "ich",
+        "einen",
+        "großen",
+        "Topf"
+      ],
+      "answer": [
+        "Zum Kochen brauche ich einen großen Topf",
+        "Ich brauche zum Kochen einen großen Topf",
+        "Ich brauche einen großen Topf zum Kochen",
+        "Einen großen Topf brauche ich zum Kochen"
+      ],
+      "why": "*Zum Kochen* може стояти на початку, у середині або в кінці, але *brauche* завжди на другому місці.",
+      "hint": "Для готування мені потрібна велика каструля."
+    }
+  ]
+}

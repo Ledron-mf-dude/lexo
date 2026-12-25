@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "zu-infinitive-1",
+      "type": "choice",
+      "q": "Ich versuche, jeden Tag Deutsch ___.",
+      "options": [
+        "zu lernen",
+        "lernen",
+        "zu lerne",
+        "gelernt"
+      ],
+      "answer": 0,
+      "why": "Після *versuchen* друге дієслово стоїть з *zu* в кінці: *zu lernen*. Самого *lernen* мало, хоч українською кажемо просто «намагаюся вчити»; після *zu* буває лише інфінітив, не *lerne*."
+    },
+    {
+      "id": "zu-infinitive-2",
+      "type": "choice",
+      "q": "Wir müssen heute noch ___.",
+      "options": [
+        "einkaufen",
+        "einzukaufen",
+        "zu einkaufen",
+        "eingekauft"
+      ],
+      "answer": 0,
+      "why": "*müssen* — модальне дієслово, після нього інфінітив без *zu*: *einkaufen*. *einzukaufen* підійшло б після *Wir haben vor, …*"
+    },
+    {
+      "id": "zu-infinitive-3",
+      "type": "choice",
+      "q": "Hast du Lust, heute Abend mit mir ins Kino ___?",
+      "options": [
+        "zu gehen",
+        "gehen",
+        "gehst",
+        "gegangen"
+      ],
+      "answer": 0,
+      "why": "Після *Lust haben* — *zu* + інфінітив у кінці: *zu gehen*. *gehst* потребувало б власного підмета, а його в цій групі немає."
+    },
+    {
+      "id": "zu-infinitive-4",
+      "type": "choice",
+      "q": "Ich habe vergessen, meine Mutter ___.",
+      "options": [
+        "anzurufen",
+        "zu anrufen",
+        "anrufen",
+        "zu anzurufen"
+      ],
+      "answer": 0,
+      "why": "*vergessen* вимагає *zu*, а у відокремлюваному *anrufen* воно стає між префіксом і основою: *anzurufen*, одне слово. Окремо, *zu anrufen*, не пишуть."
+    },
+    {
+      "id": "zu-infinitive-5",
+      "type": "choice",
+      "q": "Es ist nicht leicht, um fünf Uhr ___.",
+      "options": [
+        "aufzustehen",
+        "zu aufstehen",
+        "aufstehen",
+        "auf zu stehen"
+      ],
+      "answer": 0,
+      "why": "Після *Es ist (nicht) leicht* — *zu*; *aufstehen* відокремлюване, тому *zu* всередині й разом: *aufzustehen*."
+    },
+    {
+      "id": "zu-infinitive-6",
+      "type": "choice",
+      "q": "Am Samstag gehen wir ___.",
+      "options": [
+        "schwimmen",
+        "zu schwimmen",
+        "schwimmt",
+        "geschwommen"
+      ],
+      "answer": 0,
+      "why": "Після *gehen* інфінітив стоїть без *zu*: *schwimmen gehen* — «іти плавати». Так само *einkaufen gehen*, *tanzen gehen*."
+    },
+    {
+      "id": "zu-infinitive-7",
+      "type": "choice",
+      "q": "Ich hoffe, dich bald ___.",
+      "options": [
+        "zu sehen",
+        "sehen",
+        "gesehen",
+        "sehe"
+      ],
+      "answer": 0,
+      "why": "*hoffen* + *zu* + інфінітив: сподіваюся і бачу той самий «я», тому *dass* не потрібне. *sehe* не може стояти без підмета."
+    },
+    {
+      "id": "zu-infinitive-8",
+      "type": "choice",
+      "q": "Ich möchte, ___.",
+      "options": [
+        "dass du mir hilfst",
+        "dich mir zu helfen",
+        "du mir zu helfen",
+        "dass du hilfst mir"
+      ],
+      "answer": 0,
+      "why": "Хочу я, а допомагаєш ти — підмети різні, тому *dass* + підмет + дієслово в кінці. Інфінітив із *zu* власного підмета мати не може."
+    },
+    {
+      "id": "zu-infinitive-9",
+      "type": "choice",
+      "q": "Es ist spät. Lass mich bitte ___!",
+      "options": [
+        "schlafen",
+        "zu schlafen",
+        "schlafe",
+        "geschlafen"
+      ],
+      "answer": 0,
+      "why": "*lassen* («дозволити, дати») бере інфінітив без *zu*: *Lass mich schlafen!* *zu schlafen* стояло б, наприклад, після *versuchen*."
+    },
+    {
+      "id": "zu-infinitive-10",
+      "type": "choice",
+      "q": "Ich höre meinen Nachbarn jeden Abend ___.",
+      "options": [
+        "singen",
+        "zu singen",
+        "singt",
+        "gesungen"
+      ],
+      "answer": 0,
+      "why": "Після *hören* і *sehen* інфінітив без *zu*: «чую, як сусід співає» — *Ich höre ihn singen*. *singt* потребувало б окремого речення."
+    },
+    {
+      "id": "zu-infinitive-11",
+      "type": "choice",
+      "q": "Lukas hat endlich aufgehört ___.",
+      "options": [
+        "zu rauchen",
+        "rauchen",
+        "geraucht",
+        "raucht"
+      ],
+      "answer": 0,
+      "why": "Після *aufhören* — *zu* + інфінітив: *aufgehört zu rauchen*. Після самого *zu* + інфінітив без інших слів кома не обов'язкова."
+    },
+    {
+      "id": "zu-infinitive-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich habe vor, im Sommer nach Berlin zu fahren.",
+        "Ich habe vor, zu fahren im Sommer nach Berlin.",
+        "Ich habe vor, im Sommer nach Berlin fahren.",
+        "Ich habe vor, im Sommer zu nach Berlin fahren."
+      ],
+      "answer": 0,
+      "why": "Після *vorhaben* потрібне *zu*, і воно разом з інфінітивом стоїть у самому кінці: *zu fahren*. Час і місце йдуть перед ним."
+    },
+    {
+      "id": "zu-infinitive-13",
+      "type": "choice",
+      "q": "Ich freue mich, dass ___.",
+      "options": [
+        "meine Eltern morgen kommen",
+        "meine Eltern morgen zu kommen",
+        "kommen meine Eltern morgen",
+        "meine Eltern kommen zu morgen"
+      ],
+      "answer": 0,
+      "why": "Після *dass* — звичайне підрядне: підмет і відмінюване дієслово в кінці. *zu* + інфінітив і *dass* разом не поєднуються."
+    },
+    {
+      "id": "zu-infinitive-14",
+      "type": "fill",
+      "q": "Vergiss nicht, Brot ___ (kaufen)!",
+      "answer": [
+        "zu kaufen"
+      ],
+      "why": "Після *vergessen* інфінітив стоїть із *zu*: *Brot zu kaufen*.",
+      "hint": "(із zu чи без?)"
+    },
+    {
+      "id": "zu-infinitive-15",
+      "type": "fill",
+      "q": "Es ist schön, wieder zu Hause ___ (sein).",
+      "answer": [
+        "zu sein"
+      ],
+      "why": "Після *Es ist schön* потрібне *zu* + інфінітив. *zu* в *zu Hause* — інше слово, воно його не замінює.",
+      "hint": "(із zu чи без?)"
+    },
+    {
+      "id": "zu-infinitive-16",
+      "type": "fill",
+      "q": "Wir haben vor, am Sonntag Oma ___ (besuchen).",
+      "answer": [
+        "zu besuchen"
+      ],
+      "why": "*vorhaben* вимагає *zu*; префікс *be-* не відокремлюється, тому *zu* стоїть окремо перед дієсловом.",
+      "hint": "(із zu чи без?)"
+    },
+    {
+      "id": "zu-infinitive-17",
+      "type": "fill",
+      "q": "Ich habe keine Zeit, heute ___ (einkaufen).",
+      "answer": [
+        "einzukaufen"
+      ],
+      "why": "Після *Zeit haben* — *zu*, а *ein-* відокремлюється, тому *zu* всередині: *einzukaufen*.",
+      "hint": "(із zu чи без?)"
+    },
+    {
+      "id": "zu-infinitive-18",
+      "type": "fill",
+      "q": "Kannst du mir bitte ___ (helfen)?",
+      "answer": [
+        "helfen"
+      ],
+      "why": "*können* — модальне, інфінітив без *zu*: *Kannst du mir helfen?*",
+      "hint": "(із zu чи без?)"
+    },
+    {
+      "id": "zu-infinitive-19",
+      "type": "fill",
+      "q": "Mein Sohn fängt an, Englisch ___ (lernen).",
+      "answer": [
+        "zu lernen"
+      ],
+      "why": "*anfangen* бере *zu* + інфінітив. Префікс *an* належить до *fängt* і стоїть перед комою.",
+      "hint": "(із zu чи без?)"
+    },
+    {
+      "id": "zu-infinitive-20",
+      "type": "fill",
+      "q": "Sie versucht, morgens früher ___ (aufstehen).",
+      "answer": [
+        "aufzustehen"
+      ],
+      "why": "*versuchen* + *zu*; у відокремлюваному *aufstehen* воно стає в середину: *aufzustehen*.",
+      "hint": "(із zu чи без?)"
+    },
+    {
+      "id": "zu-infinitive-21",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "Zeit",
+        "mir",
+        "zu",
+        "helfen"
+      ],
+      "answer": [
+        "Hast du Zeit, mir zu helfen"
+      ],
+      "why": "Після *Zeit haben* — *zu* + інфінітив у кінці, а *mir* стоїть перед ним.",
+      "hint": "Ти маєш час мені допомогти?"
+    },
+    {
+      "id": "zu-infinitive-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "heute",
+        "keine",
+        "Lust",
+        "zu",
+        "kochen"
+      ],
+      "answer": [
+        "Ich habe heute keine Lust zu kochen",
+        "Heute habe ich keine Lust zu kochen",
+        "Ich habe keine Lust, heute zu kochen"
+      ],
+      "why": "*Lust haben* + *zu* + інфінітив; *zu kochen* завжди останнє.",
+      "hint": "Сьогодні мені не хочеться готувати."
+    },
+    {
+      "id": "zu-infinitive-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "ist",
+        "schön",
+        "dich",
+        "zu",
+        "sehen"
+      ],
+      "answer": [
+        "Es ist schön, dich zu sehen"
+      ],
+      "why": "*Es ist schön* + *zu* + інфінітив. Додаток *dich* стоїть перед *zu sehen*.",
+      "hint": "Приємно тебе бачити."
+    },
+    {
+      "id": "zu-infinitive-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "vergessen",
+        "das",
+        "Fenster",
+        "zuzumachen"
+      ],
+      "answer": [
+        "Ich habe vergessen, das Fenster zuzumachen"
+      ],
+      "why": "*zumachen* відокремлюване: *zu* стає після префікса, тому *zuzumachen*.",
+      "hint": "Я забув зачинити вікно."
+    },
+    {
+      "id": "zu-infinitive-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "gehen",
+        "heute",
+        "schwimmen"
+      ],
+      "answer": [
+        "Wir gehen heute schwimmen",
+        "Heute gehen wir schwimmen"
+      ],
+      "why": "Після *gehen* інфінітив без *zu*, у кінці речення.",
+      "hint": "Сьогодні ми йдемо плавати."
+    }
+  ]
+}

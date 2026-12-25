@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "id": "adjective-endings-indefinite-1",
+      "type": "choice",
+      "q": "Das ist ein ___ Tisch.",
+      "options": [
+        "neuer",
+        "neue",
+        "neues",
+        "neuen"
+      ],
+      "answer": 0,
+      "why": "*ein* не показує роду, тому його показує прикметник: *der Tisch* → *ein neuer Tisch*. *neue* було б після *der* (*der neue Tisch*), *neues* — для *das*, *neuen* — після *einen*."
+    },
+    {
+      "id": "adjective-endings-indefinite-2",
+      "type": "choice",
+      "q": "Wir haben ein ___ Auto gekauft.",
+      "options": [
+        "neues",
+        "neuer",
+        "neue",
+        "neuen"
+      ],
+      "answer": 0,
+      "why": "*das Auto* — середній рід: після *ein* прикметник бере *-es*, як у *das*: *ein neues Auto*. В Akkusativ середній рід не змінюється, тому не *neuen*; *neuer* — для *der*."
+    },
+    {
+      "id": "adjective-endings-indefinite-3",
+      "type": "choice",
+      "q": "Ich brauche einen ___ Mantel.",
+      "options": [
+        "warmen",
+        "warmer",
+        "warme",
+        "warm"
+      ],
+      "answer": 0,
+      "why": "*einen* уже показує чоловічий рід і Akkusativ, тому прикметник на *-en*: *einen warmen Mantel*. *warmer* — лише після *ein* у Nominativ; без закінчення прикметник перед іменником не стоїть."
+    },
+    {
+      "id": "adjective-endings-indefinite-4",
+      "type": "choice",
+      "q": "Anna wohnt in einer ___ Wohnung.",
+      "options": [
+        "kleinen",
+        "kleiner",
+        "kleine",
+        "kleines"
+      ],
+      "answer": 0,
+      "why": "Після *in* (wo?) — Dativ: *einer*, а прикметник у Dativ завжди на *-en*: *in einer kleinen Wohnung*. Він не повторює *-er* артикля; *kleine* — для Nominativ та Akkusativ."
+    },
+    {
+      "id": "adjective-endings-indefinite-5",
+      "type": "choice",
+      "q": "Das ist eine ___ Idee!",
+      "options": [
+        "gute",
+        "guten",
+        "guter",
+        "gutes"
+      ],
+      "answer": 0,
+      "why": "*die Idee*, Nominativ: після *eine* прикметник на *-e*: *eine gute Idee*. *guten* було б у Dativ (*mit einer guten Idee*) чи множині; *guter* і *gutes* — для *der* і *das* після *ein*."
+    },
+    {
+      "id": "adjective-endings-indefinite-6",
+      "type": "choice",
+      "q": "Meine ___ Schuhe sind sehr bequem.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer",
+        "neues"
+      ],
+      "answer": 0,
+      "why": "*Schuhe* — множина, а після *meine* у множині прикметник завжди на *-en*: *meine neuen Schuhe*. *meine neue…* — лише про одну річ жіночого роду: *meine neue Lampe*."
+    },
+    {
+      "id": "adjective-endings-indefinite-7",
+      "type": "choice",
+      "q": "Das ist unser ___ Lehrer.",
+      "options": [
+        "neuer",
+        "neue",
+        "neuen",
+        "neues"
+      ],
+      "answer": 0,
+      "why": "*unser* змінюється, як *ein*, а *-er* у ньому — частина слова. Рід (*der Lehrer*) показує прикметник: *unser neuer Lehrer*, як *mein neuer Lehrer*. *neue* було б після *der*."
+    },
+    {
+      "id": "adjective-endings-indefinite-8",
+      "type": "choice",
+      "q": "Ich fahre mit einem ___ Freund nach Hamburg.",
+      "options": [
+        "guten",
+        "gutem",
+        "guter",
+        "gute"
+      ],
+      "answer": 0,
+      "why": "Після *mit* — Dativ: *einem*, а прикметник після нього на *-en*: *mit einem guten Freund*. Закінчення *-em* має лише артикль, прикметник його не повторює."
+    },
+    {
+      "id": "adjective-endings-indefinite-9",
+      "type": "choice",
+      "q": "Wo ist dein ___ Fahrrad?",
+      "options": [
+        "altes",
+        "alter",
+        "alte",
+        "alten"
+      ],
+      "answer": 0,
+      "why": "*das Fahrrad*: *dein* без закінчення, як *ein*, тому рід показує прикметник: *dein altes Fahrrad*. *alte* було б після *das* (*das alte Fahrrad*), *alter* — для *der*."
+    },
+    {
+      "id": "adjective-endings-indefinite-10",
+      "type": "choice",
+      "q": "Wir haben leider keine ___ Brötchen mehr.",
+      "options": [
+        "frischen",
+        "frische",
+        "frisches",
+        "frischer"
+      ],
+      "answer": 0,
+      "why": "*Brötchen* тут множина (*keine*), а після *keine* у множині — *-en*: *keine frischen Brötchen*. *frische* без *-n* буває, коли артикля немає зовсім; *frisches* — після *ein* в однині."
+    },
+    {
+      "id": "adjective-endings-indefinite-11",
+      "type": "choice",
+      "q": "Dort steht ein ___ Mann und wartet.",
+      "options": [
+        "junger",
+        "junge",
+        "jungen",
+        "junges"
+      ],
+      "answer": 0,
+      "why": "*der Mann* — підмет, Nominativ; після *ein* рід показує прикметник: *ein junger Mann*. *junge* — після *der*, *jungen* — після *einen* чи *einem*."
+    },
+    {
+      "id": "adjective-endings-indefinite-12",
+      "type": "choice",
+      "q": "Lukas hat ___ Hund.",
+      "options": [
+        "einen kleinen",
+        "ein kleiner",
+        "einen kleiner",
+        "ein kleinen"
+      ],
+      "answer": 0,
+      "why": "Після *haben* — Akkusativ, *der Hund* → *einen*, а прикметник після *einen* — на *-en*: *einen kleinen Hund*. *ein kleiner Hund* — Nominativ: *Das ist ein kleiner Hund.*"
+    },
+    {
+      "id": "adjective-endings-indefinite-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich suche ein ruhiges Hotel.",
+        "Ich suche ein ruhige Hotel.",
+        "Ich suche einen ruhigen Hotel.",
+        "Ich suche ein ruhiger Hotel."
+      ],
+      "answer": 0,
+      "why": "*das Hotel* — середній рід, хоч українською «готель» чоловічого. В Akkusativ *ein* лишається *ein*, і рід показує прикметник: *ein ruhiges Hotel*."
+    },
+    {
+      "id": "adjective-endings-indefinite-14",
+      "type": "fill",
+      "q": "Das ist ein ___ (gut) Film.",
+      "answer": [
+        "guter"
+      ],
+      "why": "*der Film*, Nominativ: *ein* роду не показує, тому прикметник бере *-er*: *ein guter Film*."
+    },
+    {
+      "id": "adjective-endings-indefinite-15",
+      "type": "fill",
+      "q": "Tom hat ein ___ (klein) Zimmer.",
+      "answer": [
+        "kleines"
+      ],
+      "why": "*das Zimmer* — середній рід: після *ein* прикметник на *-es* і в Nominativ, і в Akkusativ: *ein kleines Zimmer*."
+    },
+    {
+      "id": "adjective-endings-indefinite-16",
+      "type": "fill",
+      "q": "Ich möchte eine ___ (warm) Suppe, bitte.",
+      "answer": [
+        "warme"
+      ],
+      "why": "*die Suppe* — жіночий рід: після *eine* прикметник на *-e*, і в Akkusativ він не змінюється: *eine warme Suppe*."
+    },
+    {
+      "id": "adjective-endings-indefinite-17",
+      "type": "fill",
+      "q": "Wir wohnen in einem ___ (alt) Haus.",
+      "answer": [
+        "alten"
+      ],
+      "why": "*in* + wo? — Dativ. Після *einem* прикметник на *-en*: *in einem alten Haus*, а не *altem*."
+    },
+    {
+      "id": "adjective-endings-indefinite-18",
+      "type": "fill",
+      "q": "Frau Klein sucht einen ___ (neu) Job.",
+      "answer": [
+        "neuen"
+      ],
+      "why": "*der Job* в Akkusativ — *einen*, а прикметник після *einen* завжди на *-en*: *einen neuen Job*."
+    },
+    {
+      "id": "adjective-endings-indefinite-19",
+      "type": "fill",
+      "q": "Meine ___ (klein) Kinder gehen noch nicht zur Schule.",
+      "answer": [
+        "kleinen"
+      ],
+      "why": "*Kinder* — множина; після *meine* у множині — *-en*: *meine kleinen Kinder*."
+    },
+    {
+      "id": "adjective-endings-indefinite-20",
+      "type": "fill",
+      "q": "Das ist mein ___ (neu) Kollege.",
+      "answer": [
+        "neuer"
+      ],
+      "why": "*der Kollege*, Nominativ; *mein* без закінчення, як *ein*, тому рід показує прикметник: *mein neuer Kollege*."
+    },
+    {
+      "id": "adjective-endings-indefinite-21",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "ein",
+        "neues",
+        "Handy"
+      ],
+      "answer": [
+        "Hast du ein neues Handy"
+      ],
+      "why": "*das Handy* — середній рід: *ein neues Handy*. Прикметник стоїть між артиклем та іменником, а дієслово в питанні — на початку.",
+      "hint": "У тебе новий телефон?"
+    },
+    {
+      "id": "adjective-endings-indefinite-22",
+      "type": "order",
+      "words": [
+        "Wo",
+        "sind",
+        "meine",
+        "schwarzen",
+        "Schuhe"
+      ],
+      "answer": [
+        "Wo sind meine schwarzen Schuhe"
+      ],
+      "why": "Множина після *meine* — прикметник на *-en*: *meine schwarzen Schuhe*. Після *wo* одразу дієслово.",
+      "hint": "Де мої чорні черевики?"
+    },
+    {
+      "id": "adjective-endings-indefinite-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "suche",
+        "eine",
+        "kleine",
+        "Wohnung",
+        "in",
+        "Berlin"
+      ],
+      "answer": [
+        "Ich suche eine kleine Wohnung in Berlin",
+        "In Berlin suche ich eine kleine Wohnung",
+        "Ich suche in Berlin eine kleine Wohnung"
+      ],
+      "why": "*die Wohnung* — жіночий рід: *eine kleine Wohnung*, без змін в Akkusativ. На першому місці може стояти підмет або місце, дієслово — завжди друге.",
+      "hint": "Я шукаю маленьку квартиру в Берліні."
+    },
+    {
+      "id": "adjective-endings-indefinite-24",
+      "type": "order",
+      "words": [
+        "Wohnt",
+        "ihr",
+        "in",
+        "einem",
+        "großen",
+        "Haus"
+      ],
+      "answer": [
+        "Wohnt ihr in einem großen Haus"
+      ],
+      "why": "*in* + wo? — Dativ: *in einem Haus*, а прикметник після *einem* — на *-en*: *großen*.",
+      "hint": "Ви живете у великому будинку?"
+    }
+  ]
+}

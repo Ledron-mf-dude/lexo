@@ -1,0 +1,301 @@
+{
+  "questions": [
+    {
+      "id": "n-declension-1",
+      "type": "choice",
+      "q": "Kennst du schon meinen neuen ___? Er heißt Lukas.",
+      "options": [
+        "Kollegen",
+        "Kollege",
+        "Kollegin",
+        "Kolleges"
+      ],
+      "answer": 0,
+      "why": "*der Kollege* належить до N-Deklination: в Akkusativ — *meinen Kollegen*. Форма *Kollege* — лише Nominativ однини, а *Kollegin* — жінка, з *meine neue*."
+    },
+    {
+      "id": "n-declension-2",
+      "type": "choice",
+      "q": "Der ___ möchte bezahlen.",
+      "options": [
+        "Kunde",
+        "Kunden",
+        "Kundes",
+        "Kunder"
+      ],
+      "answer": 0,
+      "why": "Підмет в однині — Nominativ, а тут закінчення немає: *der Kunde*. *Kunden* — це інші відмінки або множина: *die Kunden möchten*."
+    },
+    {
+      "id": "n-declension-3",
+      "type": "choice",
+      "q": "Guten Morgen, ___ Weber! Wie geht es Ihnen?",
+      "options": [
+        "Herr",
+        "Herrn",
+        "Herren",
+        "Herrs"
+      ],
+      "answer": 0,
+      "why": "Звертання — це Nominativ, тому *Herr*. *Herrn* потрібне в Akkusativ і Dativ (*mit Herrn Weber*), а *Herren* — множина."
+    },
+    {
+      "id": "n-declension-4",
+      "type": "choice",
+      "q": "Ich habe morgen einen Termin bei ___ Weber.",
+      "options": [
+        "Herrn",
+        "Herr",
+        "Herren",
+        "dem Herr"
+      ],
+      "answer": 0,
+      "why": "Після *bei* — Dativ, а *Herr* в однині має тоді *-n*: *bei Herrn Weber*. *Herren* — множина, а артикль перед прізвищем тут не потрібен."
+    },
+    {
+      "id": "n-declension-5",
+      "type": "choice",
+      "q": "Der Polizist hilft dem ___, sein Hotel zu finden.",
+      "options": [
+        "Touristen",
+        "Tourist",
+        "Touristin",
+        "Tourists"
+      ],
+      "answer": 0,
+      "why": "Слова на *-ist* — з N-Deklination. *helfen* вимагає Dativ: *dem Touristen*. *Touristin* — жіночий рід, з ним було б *der Touristin*."
+    },
+    {
+      "id": "n-declension-6",
+      "type": "choice",
+      "q": "Welches Wort bekommt im Akkusativ kein -n oder -en?",
+      "options": [
+        "der Lehrer",
+        "der Student",
+        "der Junge",
+        "der Nachbar"
+      ],
+      "answer": 0,
+      "why": "*Der Lehrer* — звичайний іменник: *den Lehrer*. *Student* (*-ent*), *Junge* (людина на *-e*) та *Nachbar* належать до N-Deklination: *den Studenten, den Jungen, den Nachbarn*."
+    },
+    {
+      "id": "n-declension-7",
+      "type": "choice",
+      "q": "Das Geschenk ist für ___.",
+      "options": [
+        "einen Jungen",
+        "einen Junge",
+        "ein Jungen",
+        "einem Junge"
+      ],
+      "answer": 0,
+      "why": "*für* + Akkusativ: змінюються артикль та іменник — *einen Jungen*. *einem* — Dativ, а *Junge* без *-n* буває лише в Nominativ."
+    },
+    {
+      "id": "n-declension-8",
+      "type": "choice",
+      "q": "Ich verstehe diesen ___ nicht. Was will er?",
+      "options": [
+        "Menschen",
+        "Mensch",
+        "Menschens",
+        "Menscher"
+      ],
+      "answer": 0,
+      "why": "*der Mensch* в Akkusativ — *diesen Menschen*. Слово коротке й не закінчується на *-e*, але належить до цієї групи, його треба запам'ятати."
+    },
+    {
+      "id": "n-declension-9",
+      "type": "choice",
+      "q": "„Ich helfe den Studenten.“ Wie vielen Personen helfe ich?",
+      "options": [
+        "Mehreren Studenten.",
+        "Nur einem Studenten.",
+        "Keinem Studenten.",
+        "Einer Studentin."
+      ],
+      "answer": 0,
+      "why": "*helfen* вимагає Dativ. Однина була б *dem Studenten*, а *den Studenten* у Dativ — множина. *Einer Studentin* — форма жіночого роду."
+    },
+    {
+      "id": "n-declension-10",
+      "type": "choice",
+      "q": "Unser ___ ist heute krank.",
+      "options": [
+        "Praktikant",
+        "Praktikanten",
+        "Praktikants",
+        "Praktikante"
+      ],
+      "answer": 0,
+      "why": "Підмет в однині стоїть у Nominativ, без закінчення: *unser Praktikant*. *Praktikanten* — це Akkusativ, Dativ або множина."
+    },
+    {
+      "id": "n-declension-11",
+      "type": "choice",
+      "q": "Ich arbeite gern mit meiner ___ Anna zusammen.",
+      "options": [
+        "Kollegin",
+        "Kollegen",
+        "Kollege",
+        "Kolleginnen"
+      ],
+      "answer": 0,
+      "why": "Анна — жінка: *die Kollegin*, *mit meiner Kollegin*. Жіночі форми в однині не змінюються; *Kollegen* — чоловічий рід (*mit meinem Kollegen*)."
+    },
+    {
+      "id": "n-declension-12",
+      "type": "choice",
+      "q": "Was schreibt man auf den Brief?",
+      "options": [
+        "An Herrn Tom Weber",
+        "An Herr Tom Weber",
+        "An Herren Tom Weber",
+        "An der Herr Tom Weber"
+      ],
+      "answer": 0,
+      "why": "*An* + Akkusativ («кому? на чиє ім'я?»), тому *Herrn*. *Herr* пишуть у самому листі як звертання: *Sehr geehrter Herr Weber*."
+    },
+    {
+      "id": "n-declension-13",
+      "type": "fill",
+      "q": "Die Ärztin spricht mit dem ___ (Patient).",
+      "answer": [
+        "Patienten"
+      ],
+      "why": "Слова на *-ent* мають *-en* в усіх відмінках, крім Nominativ однини; після *mit* — Dativ: *dem Patienten*."
+    },
+    {
+      "id": "n-declension-14",
+      "type": "fill",
+      "q": "Hast du den ___ (Polizist) gefragt?",
+      "answer": [
+        "Polizisten"
+      ],
+      "why": "*fragen* + Akkusativ. Слово на *-ist* отримує *-en*: *den Polizisten*."
+    },
+    {
+      "id": "n-declension-15",
+      "type": "fill",
+      "q": "Ich möchte bitte ___ (Herr) Weber sprechen.",
+      "answer": [
+        "Herrn"
+      ],
+      "why": "Пан Вебер — додаток в Akkusativ, а не підмет, тому *Herrn Weber*. *Herren* — множина."
+    },
+    {
+      "id": "n-declension-16",
+      "type": "fill",
+      "q": "Der ___ (Junge) spielt allein im Garten.",
+      "answer": [
+        "Junge"
+      ],
+      "why": "Це підмет в однині, Nominativ, тому *-n* не потрібне: *der Junge*. *Die Jungen spielen* — уже кілька."
+    },
+    {
+      "id": "n-declension-17",
+      "type": "fill",
+      "q": "Wir haben einen netten ___ (Nachbar), er hilft uns oft.",
+      "answer": [
+        "Nachbarn"
+      ],
+      "why": "Після *haben* — Akkusativ: *einen netten Nachbarn*. *Nachbar* отримує лише *-n*."
+    },
+    {
+      "id": "n-declension-18",
+      "type": "fill",
+      "q": "Der Verkäufer zeigt dem ___ (Kunde) ein Handy.",
+      "answer": [
+        "Kunden"
+      ],
+      "why": "Кому показує? — Dativ: *dem Kunden*. Іменники на *-e* додають *-n*."
+    },
+    {
+      "id": "n-declension-19",
+      "type": "fill",
+      "q": "Mein Bruder hat einen guten ___ (Lehrer).",
+      "answer": [
+        "Lehrer"
+      ],
+      "why": "*der Lehrer* до N-Deklination не належить, тому змінюються лише артикль і прикметник: *einen guten Lehrer*."
+    },
+    {
+      "id": "n-declension-20",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "den",
+        "neuen",
+        "Kollegen"
+      ],
+      "answer": [
+        "Kennst du den neuen Kollegen"
+      ],
+      "why": "Питання починається з дієслова; *den neuen Kollegen* — Akkusativ однини, тому *-n*.",
+      "hint": "Ти знаєш нового колегу?"
+    },
+    {
+      "id": "n-declension-21",
+      "type": "order",
+      "words": [
+        "Haben",
+        "Sie",
+        "Herrn",
+        "Weber",
+        "gesehen"
+      ],
+      "answer": [
+        "Haben Sie Herrn Weber gesehen"
+      ],
+      "why": "*sehen* + Akkusativ: *Herrn Weber*. Partizip II *gesehen* — у кінці.",
+      "hint": "Ви бачили пана Вебера?"
+    },
+    {
+      "id": "n-declension-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "fragen",
+        "einen",
+        "Polizisten"
+      ],
+      "answer": [
+        "Wir fragen einen Polizisten"
+      ],
+      "why": "Після дієслова — додаток в Akkusativ: *einen Polizisten*.",
+      "hint": "Ми питаємо поліцейського."
+    },
+    {
+      "id": "n-declension-23",
+      "type": "order",
+      "words": [
+        "Hilfst",
+        "du",
+        "dem",
+        "Jungen"
+      ],
+      "answer": [
+        "Hilfst du dem Jungen"
+      ],
+      "why": "*helfen* вимагає Dativ: *der Junge → dem Jungen*.",
+      "hint": "Ти допомагаєш хлопцеві?"
+    },
+    {
+      "id": "n-declension-24",
+      "type": "order",
+      "words": [
+        "Wohnst",
+        "du",
+        "bei",
+        "einem",
+        "Studenten"
+      ],
+      "answer": [
+        "Wohnst du bei einem Studenten"
+      ],
+      "why": "*bei* + Dativ: *einem Studenten*, з *-en*, бо слово закінчується на *-ent*.",
+      "hint": "Ти живеш у студента?"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "passive-present-1",
+      "type": "choice",
+      "q": "In dieser Straße ___ gerade ein neues Hotel gebaut.",
+      "options": [
+        "wird",
+        "werden",
+        "hat",
+        "wurden"
+      ],
+      "answer": 0,
+      "why": "Passiv — це *werden* + Partizip II. Підмет *ein neues Hotel* — один, тому *wird*. *werden* і *wurden* — для множини, а *hat … gebaut* вимагало б того, хто будує."
+    },
+    {
+      "id": "passive-present-2",
+      "type": "choice",
+      "q": "Die Zimmer ___ jeden Morgen geputzt.",
+      "options": [
+        "werden",
+        "wird",
+        "haben",
+        "werdet"
+      ],
+      "answer": 0,
+      "why": "*Die Zimmer* — множина, тому *werden*. *wird* підійшло б для однієї кімнати, *werdet* — форма для *ihr*, а *haben* означало б, що кімнати прибирають самі."
+    },
+    {
+      "id": "passive-present-3",
+      "type": "choice",
+      "q": "In diesem Laden wird Ukrainisch ___.",
+      "options": [
+        "gesprochen",
+        "sprechen",
+        "spricht",
+        "gesprecht"
+      ],
+      "answer": 0,
+      "why": "Після *wird* у пасиві — Partizip II: *sprechen → gesprochen*. З інфінітивом *sprechen* це було б майбутнє і бракувало б того, хто говорить, а форми *gesprecht* немає."
+    },
+    {
+      "id": "passive-present-4",
+      "type": "choice",
+      "q": "___ wird morgen repariert.",
+      "options": [
+        "Der Computer",
+        "Den Computer",
+        "Dem Computer",
+        "Des Computers"
+      ],
+      "answer": 0,
+      "why": "Предмет дії в пасиві — підмет, тому Nominativ: *der Computer*. Українське «комп'ютер ремонтують» підказує знахідний, але *den Computer* — додаток активного речення: *Man repariert den Computer.*"
+    },
+    {
+      "id": "passive-present-5",
+      "type": "choice",
+      "q": "Das Frühstück wird ___ Vater gemacht.",
+      "options": [
+        "von meinem",
+        "von mein",
+        "von meinen",
+        "von meiner"
+      ],
+      "answer": 0,
+      "why": "Виконавець у пасиві — *von* + Dativ: *von meinem Vater*. *meinen* — Akkusativ, *mein* — Nominativ, а *meiner* підійшло б до жіночого роду (*von meiner Mutter*)."
+    },
+    {
+      "id": "passive-present-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Hier wird im Sommer viel Eis verkauft.",
+        "Hier wird im Sommer viel Eis verkaufen.",
+        "Hier verkauft sich im Sommer viel Eis von uns.",
+        "Hier wird verkauft im Sommer viel Eis."
+      ],
+      "answer": 0,
+      "why": "*Wird* — на другому місці, Partizip II *verkauft* — у самому кінці. Інфінітив *verkaufen* пасиву не утворює, а «-ся» в слові «продається» не перекладаємо через *sich*.",
+      "hint": "Улітку тут продають багато морозива."
+    },
+    {
+      "id": "passive-present-7",
+      "type": "choice",
+      "q": "Wann ___ du vom Bahnhof abgeholt?",
+      "options": [
+        "wirst",
+        "wird",
+        "bist",
+        "hast"
+      ],
+      "answer": 0,
+      "why": "«Коли тебе забирають?» — пасив: *werden* у формі *du* — *wirst*. *hast … abgeholt* потребувало б додатка (кого?), а *wird* — форма для *er*."
+    },
+    {
+      "id": "passive-present-8",
+      "type": "choice",
+      "q": "Was passt? „Anna wird ihr Auto verkaufen.“",
+      "options": [
+        "Anna will oder plant das: Zukunft.",
+        "Das Auto ist schon verkauft.",
+        "Ein anderer Mensch verkauft Anna.",
+        "Man hat Annas Auto gekauft."
+      ],
+      "answer": 0,
+      "why": "Після *wird* стоїть інфінітив *verkaufen*, тому це майбутнє: Анна продасть машину. Пасив мав би Partizip II: *Das Auto wird verkauft.*"
+    },
+    {
+      "id": "passive-present-9",
+      "type": "choice",
+      "q": "Man öffnet das Museum um zehn. = Um zehn ___ geöffnet.",
+      "options": [
+        "wird das Museum",
+        "werden das Museum",
+        "wird dem Museum",
+        "wirst das Museum"
+      ],
+      "answer": 0,
+      "why": "Akkusativ *das Museum* стає підметом, а дієслово — *wird* + Partizip II. *werden* не підходить, бо музей один, а *dem Museum* — Dativ."
+    },
+    {
+      "id": "passive-present-10",
+      "type": "choice",
+      "q": "Ich glaube, dass die Pizza gleich ___.",
+      "options": [
+        "gebracht wird",
+        "wird gebracht",
+        "gebracht werden",
+        "bringen wird"
+      ],
+      "answer": 0,
+      "why": "Після *dass* відмінюване дієслово — останнє, а Partizip II — перед ним: *gebracht wird*. *wird gebracht* — порядок звичайного речення, *werden* не пасує до однієї піци."
+    },
+    {
+      "id": "passive-present-11",
+      "type": "choice",
+      "q": "Zuerst ___ die Kartoffeln gewaschen und dann geschnitten.",
+      "options": [
+        "werden",
+        "wird",
+        "haben",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Рецепт описує дію, а не того, хто готує, тому пасив. *Die Kartoffeln* — множина: *werden*. *sein* — інфінітив, а *haben* зробило б картоплю виконавцем."
+    },
+    {
+      "id": "passive-present-12",
+      "type": "choice",
+      "q": "Tom kocht heute. = Das Essen wird heute ___ gekocht.",
+      "options": [
+        "von Tom",
+        "mit Tom",
+        "Tom",
+        "für Tom"
+      ],
+      "answer": 0,
+      "why": "Той, хто діє, у пасиві стоїть після *von*: *von Tom*. *mit Tom* — «разом із Томом», *für Tom* — «для Тома», і тоді зміст інший."
+    },
+    {
+      "id": "passive-present-13",
+      "type": "fill",
+      "q": "Das Paket ___ morgen gebracht.",
+      "answer": [
+        "wird"
+      ],
+      "why": "Пасив: *werden* + Partizip II *gebracht*. Підмет *das Paket* — третя особа однини: *wird*.",
+      "hint": "(werden)"
+    },
+    {
+      "id": "passive-present-14",
+      "type": "fill",
+      "q": "Wo ___ diese Schuhe gemacht? — In Italien.",
+      "answer": [
+        "werden"
+      ],
+      "why": "*Diese Schuhe* — множина, тому *werden*. Українською — «де роблять ці черевики?».",
+      "hint": "(werden; теперішній час)"
+    },
+    {
+      "id": "passive-present-15",
+      "type": "fill",
+      "q": "Hier wird ein Parkplatz ___ (bauen).",
+      "answer": [
+        "gebaut"
+      ],
+      "why": "Після *wird* у пасиві — Partizip II: *bauen → gebaut*. Парковка нічого не будує, тож це не майбутнє."
+    },
+    {
+      "id": "passive-present-16",
+      "type": "fill",
+      "q": "Der Brief wird heute ___ (schreiben).",
+      "answer": [
+        "geschrieben"
+      ],
+      "why": "Partizip II неправильного дієслова *schreiben* — *geschrieben*; воно стоїть у кінці речення."
+    },
+    {
+      "id": "passive-present-17",
+      "type": "fill",
+      "q": "Die Kinder werden ___ ihrer Tante abgeholt.",
+      "answer": [
+        "von"
+      ],
+      "why": "Виконавець дії після пасиву — *von* + Dativ: *von ihrer Tante* — «їхньою тіткою».",
+      "hint": "(тітка забирає дітей)"
+    },
+    {
+      "id": "passive-present-18",
+      "type": "fill",
+      "q": "Ich ___ oft zu Partys eingeladen.",
+      "answer": [
+        "werde"
+      ],
+      "why": "«Мене часто запрошують»: українською — «мене», а німецькою *ich* — підмет, тому *werde*.",
+      "hint": "(werden)"
+    },
+    {
+      "id": "passive-present-19",
+      "type": "fill",
+      "q": "In der Schweiz ___ auch Französisch gesprochen.",
+      "answer": [
+        "wird"
+      ],
+      "why": "Мова тут — підмет в однині: *Französisch wird gesprochen*. *Auch* і місце на вибір форми не впливають.",
+      "hint": "(werden)"
+    },
+    {
+      "id": "passive-present-20",
+      "type": "order",
+      "words": [
+        "Wird",
+        "das",
+        "Fahrrad",
+        "heute",
+        "repariert"
+      ],
+      "answer": [
+        "Wird das Fahrrad heute repariert"
+      ],
+      "why": "У загальному питанні *wird* — перше, Partizip II *repariert* — останнє.",
+      "hint": "Велосипед сьогодні ремонтують?"
+    },
+    {
+      "id": "passive-present-21",
+      "type": "order",
+      "words": [
+        "Wann",
+        "werden",
+        "die",
+        "Fenster",
+        "geputzt"
+      ],
+      "answer": [
+        "Wann werden die Fenster geputzt"
+      ],
+      "why": "Після питального слова — *werden* (вікон кілька), потім підмет, а Partizip II — у кінці.",
+      "hint": "Коли миють вікна?"
+    },
+    {
+      "id": "passive-present-22",
+      "type": "order",
+      "words": [
+        "Hier",
+        "wird",
+        "ein",
+        "Hotel",
+        "gebaut"
+      ],
+      "answer": [
+        "Hier wird ein Hotel gebaut",
+        "Ein Hotel wird hier gebaut"
+      ],
+      "why": "*Wird* — на другому місці, *gebaut* — у кінці. На початку може стояти місце або підмет.",
+      "hint": "Тут будують готель."
+    },
+    {
+      "id": "passive-present-23",
+      "type": "order",
+      "words": [
+        "Wird",
+        "das",
+        "Essen",
+        "von",
+        "deinem",
+        "Bruder",
+        "gekocht"
+      ],
+      "answer": [
+        "Wird das Essen von deinem Bruder gekocht"
+      ],
+      "why": "Виконавець — *von* + Dativ, він стоїть перед Partizip II, яке закриває речення.",
+      "hint": "Їжу готує твій брат?"
+    },
+    {
+      "id": "passive-present-24",
+      "type": "order",
+      "words": [
+        "Die",
+        "Rechnung",
+        "wird",
+        "nicht",
+        "bezahlt"
+      ],
+      "answer": [
+        "Die Rechnung wird nicht bezahlt"
+      ],
+      "why": "*Nicht* стоїть перед Partizip II: *nicht bezahlt*, а *wird* — на другому місці.",
+      "hint": "Рахунок не оплачують."
+    }
+  ]
+}

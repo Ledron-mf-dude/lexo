@@ -1,0 +1,346 @@
+{
+  "questions": [
+    {
+      "id": "indirect-object-pronouns-1",
+      "type": "choice",
+      "q": "___ doy el libro a Ana.",
+      "options": [
+        "Le",
+        "La",
+        "Lo",
+        "Las"
+      ],
+      "answer": 0,
+      "why": "Кому? — Ані, тому *le*, і воно лишається разом з *a Ana*: *Le doy el libro a Ana.* *la* і *lo* відповідають на «кого? що?», а рід Ани тут нічого не змінює; *las* — ще й множина."
+    },
+    {
+      "id": "indirect-object-pronouns-2",
+      "type": "choice",
+      "q": "A mis abuelos ___ escribo todas las semanas.",
+      "options": [
+        "les",
+        "los",
+        "las",
+        "se"
+      ],
+      "answer": 0,
+      "why": "«Їм» — *les*: *A mis abuelos les escribo.* *los* і *las* — «їх» (кого?), а *escribir* питає «кому?»; *se* — зворотний займенник."
+    },
+    {
+      "id": "indirect-object-pronouns-3",
+      "type": "choice",
+      "q": "Pablo ___ da su número de teléfono.",
+      "hint": "(мені)",
+      "options": [
+        "me",
+        "mí",
+        "yo",
+        "mi"
+      ],
+      "answer": 0,
+      "why": "«Мені» перед дієсловом — *me*: *Pablo me da su número.* *mí* стоїть лише після прийменника (*a mí*), *yo* — підмет, *mi* — «мій»."
+    },
+    {
+      "id": "indirect-object-pronouns-4",
+      "type": "choice",
+      "q": "No entendemos el ejercicio. ¿___ explicas la regla?",
+      "hint": "(нам)",
+      "options": [
+        "Nos",
+        "Nosotros",
+        "Os",
+        "Nuestros"
+      ],
+      "answer": 0,
+      "why": "«Нам» — *nos*: *¿Nos explicas la regla?* *nosotros* — «ми», підмет або форма після прийменника; *os* — «вам», *nuestros* — «наші»."
+    },
+    {
+      "id": "indirect-object-pronouns-5",
+      "type": "choice",
+      "q": "Es el cumpleaños de mi madre. ___ compro flores.",
+      "options": [
+        "Le",
+        "La",
+        "Ella",
+        "Lo"
+      ],
+      "answer": 0,
+      "why": "«Їй» — *le*, та сама форма, що й «йому». *la* — «її» (кого?): купую не маму, а квіти для неї; *ella* — підмет, *lo* — «його» (кого? що?)."
+    },
+    {
+      "id": "indirect-object-pronouns-6",
+      "type": "choice",
+      "q": "¿El periódico? ___ leo por la mañana.",
+      "options": [
+        "Lo",
+        "Le",
+        "La",
+        "Les"
+      ],
+      "answer": 0,
+      "why": "Читаю що? — газету, це прямий додаток: *lo* (*el periódico* — чоловічий рід). *le* і *les* — «кому?», *la* — для жіночого роду."
+    },
+    {
+      "id": "indirect-object-pronouns-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No le digo nada.",
+        "Le no digo nada.",
+        "No digo le nada.",
+        "No lo digo nada."
+      ],
+      "answer": 0,
+      "why": "Порядок: *no* + займенник + дієслово: *No le digo nada.* *no* не ставимо після займенника, займенник не ставимо після особової форми, а «кому» — *le*, не *lo*."
+    },
+    {
+      "id": "indirect-object-pronouns-8",
+      "type": "choice",
+      "q": "Quiero ___ un reloj a mi hermano.",
+      "options": [
+        "regalarle",
+        "le regalar",
+        "regalarlo",
+        "a él regalar"
+      ],
+      "answer": 0,
+      "why": "З інфінітивом займенник пишемо разом у кінці: *regalarle*. *le regalar* — неможливий порядок, *regalarlo* — «подарувати його», а «що» вже названо: *un reloj*; *a él* не стоїть між *quiero* та інфінітивом."
+    },
+    {
+      "id": "indirect-object-pronouns-9",
+      "type": "choice",
+      "q": "Señora García, ¿___ envío la factura (рахунок) hoy?",
+      "options": [
+        "le",
+        "la",
+        "te",
+        "ella"
+      ],
+      "answer": 0,
+      "why": "Ввічливе «Вам» — *le* для чоловіка й для жінки: *¿Le envío la factura?* *la* — «Вас, її» (кого?), *te* — «тобі», а до пані Гарсії звертаємося на «Ви»; *ella* — «вона»."
+    },
+    {
+      "id": "indirect-object-pronouns-10",
+      "type": "choice",
+      "q": "¿Qué ___ regaláis vosotros a vuestros padres?",
+      "options": [
+        "les",
+        "los",
+        "os",
+        "nos"
+      ],
+      "answer": 0,
+      "why": "Кому? — *a vuestros padres*, «їм»: *les*. *os* було б «собі, вам», *nos* — «нам», *los* — «їх» (кого?)."
+    },
+    {
+      "id": "indirect-object-pronouns-11",
+      "type": "choice",
+      "q": "Le escribo ___.",
+      "hint": "(саме їй, а не йому)",
+      "options": [
+        "a ella",
+        "a la",
+        "ella",
+        "a su"
+      ],
+      "answer": 0,
+      "why": "Уточнюємо через *a* + займенник: *Le escribo a ella.* Після прийменника стоїть *ella*, а не *la*; без *a* слово *ella* було б підметом, *su* — «її» (чия?)."
+    },
+    {
+      "id": "indirect-object-pronouns-12",
+      "type": "choice",
+      "q": "A vosotros ___ digo siempre la verdad.",
+      "options": [
+        "os",
+        "vos",
+        "vosotros",
+        "nos"
+      ],
+      "answer": 0,
+      "why": "*a vosotros* потребує займенника *os*: *A vosotros os digo la verdad.* *nos* — «нам», *vosotros* удруге не повторюємо, а *vos* — не форма від *vosotros*."
+    },
+    {
+      "id": "indirect-object-pronouns-13",
+      "type": "choice",
+      "q": "Marta está enferma. ___ llamo esta tarde.",
+      "hint": "(їй)",
+      "options": [
+        "La",
+        "Lo",
+        "Las",
+        "Ella"
+      ],
+      "answer": 0,
+      "why": "*llamar* має прямий додаток, хоч українською «кому»: *La llamo.* *lo* — про чоловіка, *las* — про кількох жінок, *ella* — підмет, а телефоную я."
+    },
+    {
+      "id": "indirect-object-pronouns-14",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Te doy mi dirección.",
+        "Doy te mi dirección.",
+        "Doy a tú mi dirección.",
+        "Ti doy mi dirección."
+      ],
+      "answer": 0,
+      "why": "«Тобі» — *te* перед дієсловом: *Te doy mi dirección.* Після дієслова *te* не стоїть, *ti* буває лише після прийменника, а *a tú* неможливе."
+    },
+    {
+      "id": "indirect-object-pronouns-15",
+      "type": "fill",
+      "q": "A Ana ___ regalé un libro ayer.",
+      "hint": "(займенник)",
+      "answer": [
+        "le"
+      ],
+      "why": "Людину названо через *a*, але займенник лишається: *A Ana le regalé un libro.* «Їй» — *le*, не *la*."
+    },
+    {
+      "id": "indirect-object-pronouns-16",
+      "type": "fill",
+      "q": "A mis hijos ___ leo un cuento todas las noches.",
+      "hint": "(займенник)",
+      "answer": [
+        "les"
+      ],
+      "why": "*a mis hijos* — кілька людей, «їм», тому *les*."
+    },
+    {
+      "id": "indirect-object-pronouns-17",
+      "type": "fill",
+      "q": "El profesor ___ explicó el ejercicio.",
+      "hint": "(нам)",
+      "answer": [
+        "nos"
+      ],
+      "why": "«Нам» — *nos*: *El profesor nos explicó el ejercicio.* Займенник стоїть перед дієсловом і в минулому часі."
+    },
+    {
+      "id": "indirect-object-pronouns-18",
+      "type": "fill",
+      "q": "Mañana ___ envío las fotos, Pablo.",
+      "hint": "(тобі)",
+      "answer": [
+        "te"
+      ],
+      "why": "«Тобі» — *te*: *Mañana te envío las fotos.* Займенник — перед особовою формою."
+    },
+    {
+      "id": "indirect-object-pronouns-19",
+      "type": "fill",
+      "q": "Mañana es el cumpleaños de Lucía. Voy a ___ un mensaje.",
+      "hint": "(escribir + їй, одним словом)",
+      "answer": [
+        "escribirle"
+      ],
+      "why": "Після *voy a* займенник додаємо до інфінітива: *escribir + le = escribirle*. «Їй» — *le*."
+    },
+    {
+      "id": "indirect-object-pronouns-20",
+      "type": "fill",
+      "q": "Quiero ___ la verdad a mis padres.",
+      "hint": "(decir + їм, одним словом)",
+      "answer": [
+        "decirles"
+      ],
+      "why": "*mis padres* — «їм», *les*, а після *quiero* займенник приєднуємо до інфінітива: *decirles*."
+    },
+    {
+      "id": "indirect-object-pronouns-21",
+      "type": "fill",
+      "q": "¿El coche? ___ vendí el año pasado.",
+      "hint": "(займенник)",
+      "answer": [
+        "Lo"
+      ],
+      "why": "Продав що? — машину; *el coche* — чоловічий рід, прямий додаток: *lo*. *le* — лише «кому»."
+    },
+    {
+      "id": "indirect-object-pronouns-22",
+      "type": "order",
+      "words": [
+        "Le",
+        "doy",
+        "el",
+        "libro",
+        "a",
+        "Ana"
+      ],
+      "answer": [
+        "Le doy el libro a Ana",
+        "Le doy a Ana el libro",
+        "A Ana le doy el libro"
+      ],
+      "hint": "Я даю книжку Ані.",
+      "why": "*le* стоїть перед дієсловом і лишається разом з *a Ana*. *a Ana* може бути в кінці, після дієслова або на початку."
+    },
+    {
+      "id": "indirect-object-pronouns-23",
+      "type": "order",
+      "words": [
+        "Mis",
+        "padres",
+        "me",
+        "compraron",
+        "un",
+        "ordenador"
+      ],
+      "answer": [
+        "Mis padres me compraron un ordenador"
+      ],
+      "hint": "Батьки купили мені комп'ютер.",
+      "why": "«Мені» — *me* перед дієсловом, а річ — після нього: *me compraron un ordenador*."
+    },
+    {
+      "id": "indirect-object-pronouns-24",
+      "type": "order",
+      "words": [
+        "Voy",
+        "a",
+        "escribirle",
+        "una",
+        "carta"
+      ],
+      "answer": [
+        "Voy a escribirle una carta"
+      ],
+      "hint": "Я напишу йому листа.",
+      "why": "Займенник приєднано до інфінітива: *escribirle*. *ir a* + інфінітив передає намір."
+    },
+    {
+      "id": "indirect-object-pronouns-25",
+      "type": "order",
+      "words": [
+        "Nos",
+        "cuentas",
+        "la",
+        "historia"
+      ],
+      "answer": [
+        "Nos cuentas la historia"
+      ],
+      "hint": "Ти розкажеш нам цю історію?",
+      "why": "«Нам» — *nos* перед дієсловом: *¿Nos cuentas la historia?* Питання має той самий порядок слів."
+    },
+    {
+      "id": "indirect-object-pronouns-26",
+      "type": "order",
+      "words": [
+        "Esta",
+        "noche",
+        "te",
+        "envío",
+        "las",
+        "fotos"
+      ],
+      "answer": [
+        "Esta noche te envío las fotos",
+        "Te envío las fotos esta noche",
+        "Te envío esta noche las fotos"
+      ],
+      "hint": "Сьогодні ввечері я надішлю тобі фото.",
+      "why": "*te* стоїть прямо перед *envío*, а *esta noche* може бути на початку, у кінці або після дієслова."
+    }
+  ]
+}

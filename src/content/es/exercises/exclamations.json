@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "exclamations-1",
+      "type": "choice",
+      "q": "¡___ bonito!",
+      "options": [
+        "Qué",
+        "Cómo",
+        "Cuánto",
+        "Que"
+      ],
+      "answer": 0,
+      "why": "Перед прикметником у вигуку стоїть *qué*: *¡Qué bonito!* *Cómo* і *cuánto* — перед дієсловом (*¡Cómo llueve!*), а *que* без знака наголосу — «що», сполучник."
+    },
+    {
+      "id": "exclamations-2",
+      "type": "choice",
+      "q": "¡___ gente hay en la playa!",
+      "options": [
+        "Cuánto",
+        "Cuánta",
+        "Cuántas",
+        "Cómo"
+      ],
+      "answer": 1,
+      "why": "*Gente* — жіночий рід, однина: *cuánta gente*, хоч українською «людей» — множина. *Cuánto* — чоловічий рід, *cuántas* — множина, *cómo* перед іменником не стоїть."
+    },
+    {
+      "id": "exclamations-3",
+      "type": "choice",
+      "q": "¡Qué ___ está Ana hoy!",
+      "options": [
+        "guapo",
+        "una guapa",
+        "guapa",
+        "guapas"
+      ],
+      "answer": 2,
+      "why": "Прикметник узгоджується з *Ana*: *guapa*. Артикля після *qué* немає, *guapo* — чоловічий рід, *guapas* — множина."
+    },
+    {
+      "id": "exclamations-4",
+      "type": "choice",
+      "q": "¡Qué día ___!",
+      "options": [
+        "un bonito",
+        "muy bonito",
+        "mucho bonito",
+        "más bonito"
+      ],
+      "answer": 3,
+      "why": "*Qué* + іменник + *más* (або *tan*) + прикметник: *¡Qué día más bonito!* *muy* і *mucho* у цій конструкції не вживають, артикль *un* зайвий."
+    },
+    {
+      "id": "exclamations-5",
+      "type": "choice",
+      "q": "¡___ llueve! Coge el paraguas.",
+      "options": [
+        "Cómo",
+        "Qué",
+        "Cuánta",
+        "Cuál"
+      ],
+      "answer": 0,
+      "why": "Перед самим дієсловом — *cómo*: *¡Cómo llueve!* — «Як ллє!». *Qué* потребує прикметника, прислівника чи іменника, *cuánta* — іменника, а *cuál* у вигуках не вживають."
+    },
+    {
+      "id": "exclamations-6",
+      "type": "choice",
+      "q": "¡Qué ___ cantas!",
+      "options": [
+        "bueno",
+        "bien",
+        "buena",
+        "buen"
+      ],
+      "answer": 1,
+      "why": "Описуємо дію *cantas*, тому прислівник: *qué bien*. *Bueno, buena, buen* — прикметники, вони описують людину чи річ."
+    },
+    {
+      "id": "exclamations-7",
+      "type": "choice",
+      "q": "¡___ coches hay en esta calle!",
+      "options": [
+        "Cuánto",
+        "Cuántas",
+        "Cuántos",
+        "Cómo"
+      ],
+      "answer": 2,
+      "why": "*Coches* — чоловічий рід, множина: *cuántos*. *cuánto* — однина, *cuántas* — жіночий рід, а *cómo* стоїть перед дієсловом."
+    },
+    {
+      "id": "exclamations-8",
+      "type": "choice",
+      "q": "—He perdido el móvil. —¡Qué ___! ¿Te ayudo a buscarlo?",
+      "options": [
+        "suerte",
+        "bien",
+        "guapo",
+        "pena"
+      ],
+      "answer": 3,
+      "why": "Співчуття — *¡Qué pena!* «Як шкода!». *¡Qué suerte!* «Пощастило!» і *¡Qué bien!* «Чудово!» — реакції на добру новину, *guapo* — про зовнішність."
+    },
+    {
+      "id": "exclamations-9",
+      "type": "choice",
+      "q": "—¿Estás enfadado conmigo? —¡Qué ___! Estoy muy contento.",
+      "options": [
+        "va",
+        "vas",
+        "vaya",
+        "voy"
+      ],
+      "answer": 0,
+      "why": "*¡Qué va!* — готовий вираз: «Та ні! Де там!». Він не змінюється, тому інших форм *ir* тут не буває."
+    },
+    {
+      "id": "exclamations-10",
+      "type": "choice",
+      "q": "¡Qué ojos más ___ tiene el niño!",
+      "options": [
+        "bonito",
+        "bonitos",
+        "bonitas",
+        "bonita"
+      ],
+      "answer": 1,
+      "why": "Прикметник узгоджується з *ojos* — чоловічий рід, множина: *bonitos*. На те, що дитина одна, він не зважає."
+    },
+    {
+      "id": "exclamations-11",
+      "type": "choice",
+      "q": "¡___ sueño tengo! Me voy a la cama.",
+      "options": [
+        "Cómo",
+        "Cuánta",
+        "Qué",
+        "Muy"
+      ],
+      "answer": 2,
+      "why": "*Sueño* — іменник, тож *qué sueño*. *Cuánta* — жіночий рід, а *sueño* — чоловічий; *cómo* — для дієслова, *muy* вигуку не утворює."
+    },
+    {
+      "id": "exclamations-12",
+      "type": "choice",
+      "q": "Оберіть правильний вигук.",
+      "options": [
+        "¡Qué es grande tu piso!",
+        "¡Qué un piso grande!",
+        "¡Qué muy grande es tu piso!",
+        "¡Qué grande es tu piso!"
+      ],
+      "answer": 3,
+      "why": "Прикметник стоїть одразу після *qué*, далі дієслово й підмет: *¡Qué grande es tu piso!* Ні *es*, ні *un*, ні *muy* після *qué* не ставлять."
+    },
+    {
+      "id": "exclamations-13",
+      "type": "choice",
+      "q": "—Mañana no tenemos que trabajar. —¡Qué ___!",
+      "options": [
+        "bien",
+        "buen",
+        "pena",
+        "miedo"
+      ],
+      "answer": 0,
+      "why": "Радіємо новині: *¡Qué bien!* — «Як добре!». *buen* стоїть лише перед іменником, *pena* — «шкода», *miedo* — «страшно»: до вихідного вони не пасують."
+    },
+    {
+      "id": "exclamations-14",
+      "type": "fill",
+      "q": "¡___ caro es este hotel!",
+      "answer": [
+        "Qué"
+      ],
+      "hint": "(який)",
+      "why": "Перед прикметником *caro* — *qué*: *¡Qué caro es!* «Який дорогий!»"
+    },
+    {
+      "id": "exclamations-15",
+      "type": "fill",
+      "q": "¡___ libros tienes!",
+      "answer": [
+        "Cuántos"
+      ],
+      "hint": "(як багато)",
+      "why": "*Libros* — чоловічий рід, множина: *cuántos libros*. *¡Qué libros!* хвалило б самі книжки, а не їх кількість."
+    },
+    {
+      "id": "exclamations-16",
+      "type": "fill",
+      "q": "¡___ comida hay en la mesa!",
+      "answer": [
+        "Cuánta"
+      ],
+      "hint": "(як багато)",
+      "why": "*Comida* — жіночий рід, однина: *cuánta comida*."
+    },
+    {
+      "id": "exclamations-17",
+      "type": "fill",
+      "q": "¡Qué ciudad ___ bonita!",
+      "answer": [
+        "más",
+        "tan"
+      ],
+      "hint": "(одне слово перед прикметником)",
+      "why": "*Qué* + іменник + *más* або *tan* + прикметник: *¡Qué ciudad más bonita!* і *¡Qué ciudad tan bonita!* — обидва правильні."
+    },
+    {
+      "id": "exclamations-18",
+      "type": "fill",
+      "q": "¡Cuánto ___ (trabajar) tú!",
+      "answer": [
+        "trabajas"
+      ],
+      "hint": "(presente)",
+      "why": "*Cuánto* перед дієсловом — «як багато», форма не змінюється; дієслово — за особою: *tú trabajas*."
+    },
+    {
+      "id": "exclamations-19",
+      "type": "fill",
+      "q": "¡Qué flores tan ___ (bonito)!",
+      "answer": [
+        "bonitas"
+      ],
+      "why": "*Flores* — жіночий рід, множина, тому *bonitas*."
+    },
+    {
+      "id": "exclamations-20",
+      "type": "fill",
+      "q": "Mira, ¡___ simpático es tu perro!",
+      "answer": [
+        "qué"
+      ],
+      "strict": true,
+      "hint": "(який)",
+      "why": "У вигуку *qué* має знак наголосу, як і в питанні. *Que* без знака — «що» або «який» усередині речення. Тут рахується саме написання."
+    },
+    {
+      "id": "exclamations-21",
+      "type": "order",
+      "words": [
+        "Qué",
+        "rica",
+        "está",
+        "la",
+        "sopa"
+      ],
+      "answer": [
+        "Qué rica está la sopa"
+      ],
+      "hint": "Який смачний суп!",
+      "why": "Після *qué* — прикметник *rica* (узгоджений із *la sopa*), далі дієслово, а підмет — у кінці."
+    },
+    {
+      "id": "exclamations-22",
+      "type": "order",
+      "words": [
+        "Qué",
+        "casa",
+        "más",
+        "grande",
+        "tienes"
+      ],
+      "answer": [
+        "Qué casa más grande tienes",
+        "Qué casa tienes más grande"
+      ],
+      "hint": "Який у тебе великий будинок!",
+      "why": "*Qué* + іменник + *más* + прикметник, без артикля *una*. У розмові дієслово буває й одразу після іменника."
+    },
+    {
+      "id": "exclamations-23",
+      "type": "order",
+      "words": [
+        "Cuántos",
+        "amigos",
+        "tiene",
+        "tu",
+        "hermana"
+      ],
+      "answer": [
+        "Cuántos amigos tiene tu hermana"
+      ],
+      "hint": "Скільки ж друзів у твоєї сестри!",
+      "why": "*Cuántos* узгоджується з *amigos*, а підмет *tu hermana* стоїть після дієслова."
+    },
+    {
+      "id": "exclamations-24",
+      "type": "order",
+      "words": [
+        "Qué",
+        "bien",
+        "habla",
+        "español",
+        "tu",
+        "hermano"
+      ],
+      "answer": [
+        "Qué bien habla español tu hermano",
+        "Qué bien habla tu hermano español"
+      ],
+      "hint": "Як добре твій брат говорить іспанською!",
+      "why": "Описуємо дію — прислівник *bien* одразу після *qué*. Підмет іде після дієслова."
+    }
+  ]
+}

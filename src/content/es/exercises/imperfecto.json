@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "id": "imperfecto-1",
+      "type": "choice",
+      "q": "De pequeño yo ___ al fútbol todos los días.",
+      "options": [
+        "jugaba",
+        "jugaía",
+        "juego",
+        "juegaba"
+      ],
+      "answer": 0,
+      "why": "Звичка в минулому — imperfecto, а *jugar* (на -ar) має *-aba*: *jugaba*. *-ía* — закінчення дієслів на -er та -ir, *juegaba* помилково зберігає *ue*, *juego* — теперішній час."
+    },
+    {
+      "id": "imperfecto-2",
+      "type": "choice",
+      "q": "Antes mis abuelos ___ en un pueblo.",
+      "options": [
+        "vivían",
+        "viviban",
+        "vivía",
+        "viven"
+      ],
+      "answer": 0,
+      "why": "*vivir* — на -ir, «вони» — *-ían*: *vivían*. *-aban* мають лише дієслова на -ar, форми *viviban* немає; *vivía* — однина, *viven* — теперішній час, а *antes* означає «раніше»."
+    },
+    {
+      "id": "imperfecto-3",
+      "type": "choice",
+      "q": "Mi abuelo ___ muy alto y muy simpático.",
+      "options": [
+        "era",
+        "eran",
+        "eras",
+        "fueron"
+      ],
+      "answer": 0,
+      "why": "Який був дідусь — опис людини, *ser* → *era*. *eran* — «вони», *eras* — «ти», *fueron* — множина indefinido, а дідусь один."
+    },
+    {
+      "id": "imperfecto-4",
+      "type": "choice",
+      "q": "En esta foto Lucía ___ seis años.",
+      "options": [
+        "tenía",
+        "era",
+        "tenían",
+        "estaba"
+      ],
+      "answer": 0,
+      "why": "Вік — через *tener*, і в минулому це опис: *tenía seis años*. *era* і *estaba* — калька з українського «було», *tenían* — множина."
+    },
+    {
+      "id": "imperfecto-5",
+      "type": "choice",
+      "q": "De niños, todos los veranos nosotros ___ a la playa.",
+      "options": [
+        "íbamos",
+        "iban",
+        "vamos",
+        "ibábamos"
+      ],
+      "answer": 0,
+      "why": "*ir* — неправильне: *íbamos*, зі знаком наголосу на *í*. *iban* — «вони», *ibábamos* — форма з зайвим закінченням, а *vamos* — теперішній час: *de niños* («у дитинстві») його виключає."
+    },
+    {
+      "id": "imperfecto-6",
+      "type": "choice",
+      "q": "___ las diez de la noche y no había nadie en la calle.",
+      "options": [
+        "Eran",
+        "Era",
+        "Estaban",
+        "Tenían"
+      ],
+      "answer": 0,
+      "why": "Година в минулому — *eran* для множини (*las diez*). *era* — лише для *la una*; *estar* і *tener* про годину не вживають."
+    },
+    {
+      "id": "imperfecto-7",
+      "type": "choice",
+      "q": "Antes en esta plaza ___ muchos árboles.",
+      "options": [
+        "había",
+        "habían",
+        "eran",
+        "estaban"
+      ],
+      "answer": 0,
+      "why": "Минуле від *hay* — *había*, одна форма для однини й множини. *habían* тут — помилка; *eran* і *estaban* не передають «було, існувало» з *muchos*."
+    },
+    {
+      "id": "imperfecto-8",
+      "type": "choice",
+      "q": "Antes ___ en un banco, ahora trabajo en casa.",
+      "hint": "(я)",
+      "options": [
+        "trabajaba",
+        "trabajo",
+        "trabajaban",
+        "trabajabas"
+      ],
+      "answer": 0,
+      "why": "*antes… ahora…* протиставляє колишню звичку й теперішнє: *trabajaba*. *trabajo* — теперішній час, *trabajaban* — «вони», *trabajabas* — «ти»."
+    },
+    {
+      "id": "imperfecto-9",
+      "type": "choice",
+      "q": "De niña, Marta ___ la tele por la tarde.",
+      "options": [
+        "veía",
+        "vía",
+        "veaba",
+        "veían"
+      ],
+      "answer": 0,
+      "why": "*ver* зберігає *e* перед закінченням: *veía*. *vía* утворено за правилом, але *ver* — виняток; *veaba* має закінчення дієслів на -ar, *veían* — «вони»."
+    },
+    {
+      "id": "imperfecto-10",
+      "type": "choice",
+      "q": "¿Vosotros ___ en la misma clase?",
+      "options": [
+        "estabais",
+        "estaban",
+        "estabas",
+        "estábamos"
+      ],
+      "answer": 0,
+      "why": "*vosotros* в дієсловах на -ar — *-abais*: *estabais*. *estaban* — «вони» або *ustedes*, *estabas* — «ти», *estábamos* — «ми»."
+    },
+    {
+      "id": "imperfecto-11",
+      "type": "choice",
+      "q": "У якому реченні йдеться про звичку в минулому?",
+      "options": [
+        "Los sábados íbamos al cine.",
+        "El sábado pasado fuimos al cine.",
+        "Este sábado vamos al cine.",
+        "Los sábados vamos al cine."
+      ],
+      "answer": 0,
+      "why": "*íbamos* (imperfecto) + *los sábados* — «щосуботи ходили». *fuimos* — один раз у минулому, *Este sábado vamos* — план, *Los sábados vamos* — теперішня звичка."
+    },
+    {
+      "id": "imperfecto-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Hacía frío y llovía.",
+        "Hacía frío y lloveba.",
+        "Hacaba frío y llovía.",
+        "Hacía frío y lluvía."
+      ],
+      "answer": 0,
+      "why": "Опис погоди — imperfecto: *hacer → hacía*, *llover → llovía*, обидва на -er, тому *-ía*. *lloveba* і *hacaba* мають закінчення дієслів на -ar, а в *lluvía* помилковий корінь: імперфект беремо від *llover*, з *o*."
+    },
+    {
+      "id": "imperfecto-13",
+      "type": "choice",
+      "q": "Mi hermana y yo ___ mucho de pequeñas.",
+      "options": [
+        "cantábamos",
+        "cantaban",
+        "cantabas",
+        "cantabais"
+      ],
+      "answer": 0,
+      "why": "*Mi hermana y yo* — це «ми»: *cantábamos*, зі знаком наголосу. *cantaban* — «вони», *cantabas* — «ти», *cantabais* — «ви»."
+    },
+    {
+      "id": "imperfecto-14",
+      "type": "fill",
+      "q": "De pequeña, Olena ___ (comer) fruta todos los días.",
+      "answer": [
+        "comía"
+      ],
+      "why": "Щоденна звичка дитинства — imperfecto; *comer* — на -er: *comía*."
+    },
+    {
+      "id": "imperfecto-15",
+      "type": "fill",
+      "q": "Cuando yo ___ (ser) niño, no tenía móvil.",
+      "answer": [
+        "era"
+      ],
+      "why": "*ser* — один із трьох винятків: *era*. *Cuando era niño* — «коли я був малим»."
+    },
+    {
+      "id": "imperfecto-16",
+      "type": "fill",
+      "q": "Antes mis padres ___ (ir) al trabajo en autobús, ahora van en coche.",
+      "answer": [
+        "iban"
+      ],
+      "why": "*ir* → *iba*, «вони» — *iban*. *antes* показує колишню звичку."
+    },
+    {
+      "id": "imperfecto-17",
+      "type": "fill",
+      "q": "La casa de mis abuelos ___ (tener) un jardín muy grande.",
+      "hint": "(imperfecto)",
+      "answer": [
+        "tenía"
+      ],
+      "why": "Опис місця в минулому — imperfecto, а *tener* тут правильне: *tenía*."
+    },
+    {
+      "id": "imperfecto-18",
+      "type": "fill",
+      "q": "Antes tú ___ (hablar) muy poco en clase.",
+      "answer": [
+        "hablabas"
+      ],
+      "why": "*hablar* — на -ar, *tú* — *-abas*: *hablabas*. Це звичка в минулому, на неї вказує *antes*."
+    },
+    {
+      "id": "imperfecto-19",
+      "type": "fill",
+      "q": "Mis tíos siempre ___ (cenar) a las diez cuando vivían en Madrid.",
+      "answer": [
+        "cenaban"
+      ],
+      "why": "*siempre* — повторювана дія, *cenar* — на -ar, «вони» — *cenaban*."
+    },
+    {
+      "id": "imperfecto-20",
+      "type": "fill",
+      "q": "En mi calle ___ un cine, pero ahora hay un banco.",
+      "hint": "(hay → imperfecto)",
+      "answer": [
+        "había"
+      ],
+      "why": "Минуле від *hay* в описі — *había*: *Había un cine.* «Був, існував» — не *era* і не *estaba*."
+    },
+    {
+      "id": "imperfecto-21",
+      "type": "order",
+      "words": [
+        "De",
+        "pequeña",
+        "vivía",
+        "en",
+        "Valencia"
+      ],
+      "answer": [
+        "De pequeña vivía en Valencia",
+        "Vivía en Valencia de pequeña"
+      ],
+      "hint": "У дитинстві я жила у Валенсії.",
+      "why": "*vivir* → *vivía*. *de pequeña* може стояти на початку або в кінці; займенник *yo* не потрібен."
+    },
+    {
+      "id": "imperfecto-22",
+      "type": "order",
+      "words": [
+        "Todos",
+        "los",
+        "domingos",
+        "comíamos",
+        "con",
+        "mis",
+        "abuelos"
+      ],
+      "answer": [
+        "Todos los domingos comíamos con mis abuelos",
+        "Comíamos con mis abuelos todos los domingos"
+      ],
+      "hint": "Щонеділі ми обідали з бабусею й дідусем.",
+      "why": "Звичка — imperfecto: *comíamos*. Часовий вираз стоїть на початку або в кінці."
+    },
+    {
+      "id": "imperfecto-23",
+      "type": "order",
+      "words": [
+        "Mi",
+        "abuela",
+        "tenía",
+        "los",
+        "ojos",
+        "verdes"
+      ],
+      "answer": [
+        "Mi abuela tenía los ojos verdes"
+      ],
+      "hint": "У моєї бабусі були зелені очі.",
+      "why": "Опис людини — *tener* в imperfecto: *tenía*. Про частини тіла — з артиклем *los*, колір — після іменника."
+    },
+    {
+      "id": "imperfecto-24",
+      "type": "order",
+      "words": [
+        "Antes",
+        "no",
+        "había",
+        "metro",
+        "en",
+        "esta",
+        "ciudad"
+      ],
+      "answer": [
+        "Antes no había metro en esta ciudad",
+        "Antes en esta ciudad no había metro",
+        "En esta ciudad antes no había metro",
+        "En esta ciudad no había metro antes",
+        "No había metro en esta ciudad antes",
+        "No había metro antes en esta ciudad"
+      ],
+      "hint": "Раніше в цьому місті не було метро.",
+      "why": "«Не було» про наявність — *no había*, без артикля. *antes* і місце можна ставити на початку або в кінці."
+    },
+    {
+      "id": "imperfecto-25",
+      "type": "order",
+      "words": [
+        "Eran",
+        "las",
+        "tres",
+        "de",
+        "la",
+        "tarde"
+      ],
+      "answer": [
+        "Eran las tres de la tarde"
+      ],
+      "hint": "Була третя година дня.",
+      "why": "Година в минулому — imperfecto *eran* (множина, бо *las tres*); «дня» — *de la tarde*."
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-intro-1",
+      "type": "choice",
+      "q": "Quiero que tú ___ conmigo al médico.",
+      "options": [
+        "vengas",
+        "vienes",
+        "venir",
+        "vendrás"
+      ],
+      "answer": 0,
+      "why": "Я хочу, щоб прийшла інша людина: *quiero que* + subjuntivo — *vengas*. *vienes* і *vendrás* — звичайні форми (indicativo), після *quiero que* їх не вживають; *venir* пасує лише без *que*, коли особа та сама."
+    },
+    {
+      "id": "subjuntivo-intro-2",
+      "type": "choice",
+      "q": "Mi hermana quiere ___ médica.",
+      "options": [
+        "es",
+        "ser",
+        "sea",
+        "siendo"
+      ],
+      "answer": 1,
+      "why": "Сестра хоче сама бути лікаркою: особа та сама, тож *quiere* + інфінітив — *ser*. Форма *sea* потребувала б *que* й іншої людини: *quiere que yo sea médica*."
+    },
+    {
+      "id": "subjuntivo-intro-3",
+      "type": "choice",
+      "q": "Ojalá mañana ___ sol.",
+      "options": [
+        "hace",
+        "hará",
+        "haga",
+        "hacer"
+      ],
+      "answer": 2,
+      "why": "Після *ojalá* «хоч би» — subjuntivo: *haga*, від *hago*. *hace* і *hará* повідомляють про факт, а тут бажання; *hacer* — інфінітив."
+    },
+    {
+      "id": "subjuntivo-intro-4",
+      "type": "choice",
+      "q": "Espero que ustedes ___ un buen viaje.",
+      "options": [
+        "tienen",
+        "tener",
+        "tenga",
+        "tengan"
+      ],
+      "answer": 3,
+      "why": "*Espero que* + subjuntivo, а з *ustedes* — *tengan*. *tienen* — indicativo, *tenga* — однина (*usted*), *tener* можливе лише без *que*."
+    },
+    {
+      "id": "subjuntivo-intro-5",
+      "type": "choice",
+      "q": "Cuando ___ a casa esta noche, te llamaré.",
+      "options": [
+        "llegue",
+        "llego",
+        "llegaré",
+        "llegar"
+      ],
+      "answer": 0,
+      "why": "*Cuando* про майбутнє (*esta noche*) — subjuntivo: *cuando llegue*. *llegaré* — калька з «коли прийду», *llego* пасує лише до звички, *llegar* не показує особи."
+    },
+    {
+      "id": "subjuntivo-intro-6",
+      "type": "choice",
+      "q": "¡Que ___ un buen día, Ana!",
+      "options": [
+        "tienes",
+        "tengas",
+        "tener",
+        "ten"
+      ],
+      "answer": 1,
+      "why": "Побажання починається з *que* + subjuntivo: *¡Que tengas un buen día!* *tienes* — indicativo, *ten* — imperativo, він стоїть без *que*."
+    },
+    {
+      "id": "subjuntivo-intro-7",
+      "type": "choice",
+      "q": "Los padres quieren que sus hijos ___ más fruta.",
+      "options": [
+        "comen",
+        "comer",
+        "coman",
+        "comerán"
+      ],
+      "answer": 2,
+      "why": "Хочуть батьки, а їсти мають діти — особи різні: *que* + subjuntivo, *coman*. Дієслова на *-er* отримують *a*: *comen → coman*."
+    },
+    {
+      "id": "subjuntivo-intro-8",
+      "type": "choice",
+      "q": "Як сказати «Я хочу, щоб ти мені допоміг»?",
+      "options": [
+        "Quiero que me ayudas.",
+        "Quiero para que me ayudes.",
+        "Quiero me ayudar.",
+        "Quiero que me ayudes."
+      ],
+      "answer": 3,
+      "why": "«Хочу, щоб» — *quiero que* + subjuntivo: *ayudes*. *ayudas* — indicativo; *para que* після *quiero* зайве, хоч українською й є «щоб»."
+    },
+    {
+      "id": "subjuntivo-intro-9",
+      "type": "choice",
+      "q": "Cuando ___ a casa, siempre me quito los zapatos.",
+      "options": [
+        "llego",
+        "llegue",
+        "llegaré",
+        "llegar"
+      ],
+      "answer": 0,
+      "why": "*Siempre* показує звичку, а не майбутнє, тому *presente* indicativo: *cuando llego*. *llegue* потрібне про майбутнє: *Cuando llegue, te llamaré.*"
+    },
+    {
+      "id": "subjuntivo-intro-10",
+      "type": "choice",
+      "q": "Quiero que vosotros ___ más español en clase.",
+      "options": [
+        "habláis",
+        "habléis",
+        "hablar",
+        "hablaréis"
+      ],
+      "answer": 1,
+      "why": "Після *quiero que* — subjuntivo; у дієслів на *-ar* з'являється *e*: *habláis → habléis*. *hablaréis* — futuro, *hablar* — інфінітив."
+    },
+    {
+      "id": "subjuntivo-intro-11",
+      "type": "choice",
+      "q": "Pablo está enfermo. Espero que ___ mejor pronto.",
+      "options": [
+        "está",
+        "estar",
+        "esté",
+        "estás"
+      ],
+      "answer": 2,
+      "why": "*Espero que* + subjuntivo: *esté*. *está* — indicativo, *estás* — ще й «ти», а йдеться про Пабло."
+    },
+    {
+      "id": "subjuntivo-intro-12",
+      "type": "choice",
+      "q": "No quiero que los niños ___ solos al parque.",
+      "options": [
+        "van",
+        "ir",
+        "irán",
+        "vayan"
+      ],
+      "answer": 3,
+      "why": "Subjuntivo від *ir* — *vaya, vayas… vayan*; *los niños* — *vayan*. *van* та *irán* — indicativo, *ir* після *que* неможливе."
+    },
+    {
+      "id": "subjuntivo-intro-13",
+      "type": "choice",
+      "q": "Ви бачите, що друзі обідають, і кажете: «¡Que ___!»",
+      "options": [
+        "aproveche",
+        "aprovecha",
+        "aprovechar",
+        "aprovechará"
+      ],
+      "answer": 0,
+      "why": "«Смачного!» — *¡Que aproveche!*, побажання з *que* + subjuntivo. *aprovecha* — indicativo або imperativo, з *que* у побажанні не вживається."
+    },
+    {
+      "id": "subjuntivo-intro-14",
+      "type": "fill",
+      "q": "Quiero que tú ___ (hablar) con Pablo.",
+      "answer": [
+        "hables"
+      ],
+      "why": "*Quiero que* + subjuntivo; у *hablar* замість *a* — *e*: *hables*."
+    },
+    {
+      "id": "subjuntivo-intro-15",
+      "type": "fill",
+      "q": "Mis padres quieren que yo ___ (estudiar) más.",
+      "answer": [
+        "estudie"
+      ],
+      "why": "Хочуть батьки, а вчитися маю я: *que yo estudie*. Форма *yo* збігається з формою *él / ella*."
+    },
+    {
+      "id": "subjuntivo-intro-16",
+      "type": "fill",
+      "q": "Ojalá Marta ___ (venir) a la fiesta el sábado.",
+      "answer": [
+        "venga"
+      ],
+      "hint": "(presente de subjuntivo)",
+      "why": "*Ojalá* + subjuntivo. Основа — від *vengo*: *venga*."
+    },
+    {
+      "id": "subjuntivo-intro-17",
+      "type": "fill",
+      "q": "Cuando ___ (tú, tener) tiempo, llámame.",
+      "answer": [
+        "tengas"
+      ],
+      "why": "Йдеться про майбутнє, тому *cuando* + subjuntivo: *tengas*, від *tengo*. Українською — «коли матимеш»."
+    },
+    {
+      "id": "subjuntivo-intro-18",
+      "type": "fill",
+      "q": "Espero que vosotros ___ (estar) bien.",
+      "answer": [
+        "estéis"
+      ],
+      "hint": "(presente de subjuntivo)",
+      "why": "*Espero que* + subjuntivo: *vosotros estéis*, зі знаком наголосу. *estáis* — indicativo."
+    },
+    {
+      "id": "subjuntivo-intro-19",
+      "type": "fill",
+      "q": "Tengo hambre. Quiero ___ (comer) algo.",
+      "answer": [
+        "comer"
+      ],
+      "hint": "(я сам)",
+      "why": "Хочу я, і їсти буду я — особа та сама, тому інфінітив без *que*: *quiero comer*."
+    },
+    {
+      "id": "subjuntivo-intro-20",
+      "type": "fill",
+      "q": "Espero que el examen ___ (ser) fácil.",
+      "answer": [
+        "sea"
+      ],
+      "hint": "(presente de subjuntivo)",
+      "why": "Надія щодо чогось іншого — *espero que* + subjuntivo. *ser* неправильне: *sea*."
+    },
+    {
+      "id": "subjuntivo-intro-21",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "que",
+        "vengas",
+        "a",
+        "mi",
+        "casa"
+      ],
+      "answer": [
+        "Quiero que vengas a mi casa"
+      ],
+      "hint": "Я хочу, щоб ти прийшов до мене додому.",
+      "why": "Хочу я, а прийти маєш ти: *quiero que* + subjuntivo *vengas*. *Que* не пропускається."
+    },
+    {
+      "id": "subjuntivo-intro-22",
+      "type": "order",
+      "words": [
+        "Ojalá",
+        "no",
+        "llueva",
+        "mañana"
+      ],
+      "answer": [
+        "Ojalá no llueva mañana",
+        "Ojalá mañana no llueva"
+      ],
+      "hint": "Хоч би завтра не було дощу.",
+      "why": "*Ojalá* стоїть на початку, після нього — subjuntivo *llueva*; *no* — перед дієсловом."
+    },
+    {
+      "id": "subjuntivo-intro-23",
+      "type": "order",
+      "words": [
+        "Te",
+        "llamo",
+        "cuando",
+        "llegue"
+      ],
+      "answer": [
+        "Te llamo cuando llegue",
+        "Cuando llegue te llamo"
+      ],
+      "hint": "Я зателефоную тобі, коли приїду.",
+      "why": "*Cuando* про майбутнє + subjuntivo: *llegue*. Частина з *cuando* може стояти й першою."
+    },
+    {
+      "id": "subjuntivo-intro-24",
+      "type": "order",
+      "words": [
+        "Espero",
+        "que",
+        "tengas",
+        "un",
+        "buen",
+        "viaje"
+      ],
+      "answer": [
+        "Espero que tengas un buen viaje"
+      ],
+      "hint": "Сподіваюся, що в тебе буде гарна подорож.",
+      "why": "*Espero que* + subjuntivo: *tengas*, хоч українською «буде»."
+    }
+  ]
+}

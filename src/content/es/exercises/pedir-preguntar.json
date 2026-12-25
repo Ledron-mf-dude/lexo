@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "pedir-preguntar-1",
+      "type": "choice",
+      "q": "¿Qué vas a ___? — Un café con leche, por favor.",
+      "options": [
+        "pedir",
+        "preguntar",
+        "pides",
+        "preguntas"
+      ],
+      "answer": 0,
+      "why": "Замовляти в кафе — *pedir*, а після *vas a* — інфінітив. *preguntar* — питати, щоб дізнатися; *pides* і *preguntas* — особові форми."
+    },
+    {
+      "id": "pedir-preguntar-2",
+      "type": "choice",
+      "q": "Voy a ___ a Ana si viene a la fiesta.",
+      "options": [
+        "preguntarle",
+        "pedirle",
+        "preguntarla",
+        "pedirla"
+      ],
+      "answer": 0,
+      "why": "Хочемо дізнатися, *si viene* — «чи прийде», тому *preguntar*, а людина — «кому», *le*. *pedir* — просити щось; *la* — «кого», тут не підходить."
+    },
+    {
+      "id": "pedir-preguntar-3",
+      "type": "choice",
+      "q": "Cuando tengo problemas, le ___ ayuda a mi hermano.",
+      "hint": "(я)",
+      "options": [
+        "pido",
+        "pregunto",
+        "pide",
+        "pregunta"
+      ],
+      "answer": 0,
+      "why": "Допомогу просять, щоб її отримати, — *pedir ayuda*; «я» — *pido*. *pregunto* означало б «питаю», *pide* і *pregunta* — третя особа."
+    },
+    {
+      "id": "pedir-preguntar-4",
+      "type": "choice",
+      "q": "Le ___ a un señor dónde está la estación.",
+      "hint": "(я)",
+      "options": [
+        "pregunto",
+        "pido",
+        "hago",
+        "pregunta"
+      ],
+      "answer": 0,
+      "why": "Далі йде питальне слово *dónde* — хочемо дізнатися, тож *pregunto*. *pido* — «прошу (річ)», а *hago* потребує слів *una pregunta*; *pregunta* — третя особа."
+    },
+    {
+      "id": "pedir-preguntar-5",
+      "type": "choice",
+      "q": "¿Puedo ___ una pregunta?",
+      "options": [
+        "hacerte",
+        "preguntarte",
+        "pedirte",
+        "decirte"
+      ],
+      "answer": 0,
+      "why": "«Поставити запитання» — *hacer una pregunta*: *¿Puedo hacerte una pregunta?* *preguntar una pregunta* — помилкове повторення, *pedir* і *decir* з *pregunta* так не вживають."
+    },
+    {
+      "id": "pedir-preguntar-6",
+      "type": "choice",
+      "q": "Ya hemos terminado de comer. Vamos a ___ la cuenta.",
+      "options": [
+        "pedir",
+        "preguntar",
+        "pedimos",
+        "preguntamos"
+      ],
+      "answer": 0,
+      "why": "Рахунок просимо, щоб нам його принесли, — *pedir la cuenta*. *preguntar* — лише про інформацію, а після *vamos a* потрібен інфінітив, не *pedimos*."
+    },
+    {
+      "id": "pedir-preguntar-7",
+      "type": "choice",
+      "q": "Una señora ha llamado y ha preguntado ___ ti.",
+      "options": [
+        "por",
+        "para",
+        "de",
+        "en"
+      ],
+      "answer": 0,
+      "why": "«Питати про когось» — *preguntar por*: *ha preguntado por ti*. *de* — калька, *para* — «для», *en* — «в»."
+    },
+    {
+      "id": "pedir-preguntar-8",
+      "type": "choice",
+      "q": "El niño tiene sed y ___ agua.",
+      "options": [
+        "pide",
+        "pregunta",
+        "piden",
+        "preguntan"
+      ],
+      "answer": 0,
+      "why": "Дитина хоче отримати воду — *pide agua*, з *e → i*. *pregunta* — про інформацію, *piden* і *preguntan* — множина."
+    },
+    {
+      "id": "pedir-preguntar-9",
+      "type": "choice",
+      "q": "Todos los días mi vecina me ___ cómo estoy.",
+      "options": [
+        "pregunta",
+        "pide",
+        "preguntan",
+        "piden"
+      ],
+      "answer": 0,
+      "why": "Далі питальне слово *cómo* — сусідка хоче дізнатися, тому *pregunta*. *pide* — «просить», а множина не підходить до *mi vecina*."
+    },
+    {
+      "id": "pedir-preguntar-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Le pido un favor a Pablo.",
+        "Le pregunto un favor a Pablo.",
+        "Lo pido un favor a Pablo.",
+        "Le pido por un favor a Pablo."
+      ],
+      "answer": 0,
+      "why": "*pedir un favor* — без прийменника, а людина — «кому», *le*. *preguntar* — питати, *lo* — «його» (що?), *por* — калька з «просити про»."
+    },
+    {
+      "id": "pedir-preguntar-11",
+      "type": "choice",
+      "q": "Has llegado muy tarde. Tienes que ___ perdón a tu hermana.",
+      "options": [
+        "pedirle",
+        "preguntarle",
+        "pedirla",
+        "hacerle"
+      ],
+      "answer": 0,
+      "why": "«Просити вибачення» — *pedir perdón*, «в неї» — *le*: *pedirle perdón*. *preguntar* і *hacer* з *perdón* не поєднуються, *la* — «кого»."
+    },
+    {
+      "id": "pedir-preguntar-12",
+      "type": "choice",
+      "q": "Los turistas ___ cuánto cuesta la entrada.",
+      "options": [
+        "preguntan",
+        "piden",
+        "pregunta",
+        "pide"
+      ],
+      "answer": 0,
+      "why": "Хочуть дізнатися ціну: перед *cuánto* — *preguntan*. *piden* — «просять (дати)», а *los turistas* — множина."
+    },
+    {
+      "id": "pedir-preguntar-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Los niños hacen muchas preguntas.",
+        "Los niños preguntan muchas preguntas.",
+        "Los niños piden muchas preguntas.",
+        "Los niños hace muchas preguntas."
+      ],
+      "answer": 0,
+      "why": "Зі словом *pregunta* вживаємо *hacer*: *hacen muchas preguntas*. *hace* — однина, а *preguntar* і *pedir* з *preguntas* тут не кажуть."
+    },
+    {
+      "id": "pedir-preguntar-14",
+      "type": "fill",
+      "q": "En este restaurante yo siempre ___ una ensalada.",
+      "hint": "(pedir чи preguntar?; presente)",
+      "answer": [
+        "pido"
+      ],
+      "why": "Замовляти страву — *pedir*; «я» — *pido*, зі зміною *e → i*."
+    },
+    {
+      "id": "pedir-preguntar-15",
+      "type": "fill",
+      "q": "¿Por qué no le ___ tú a tu madre dónde están las llaves?",
+      "hint": "(pedir чи preguntar?; presente)",
+      "answer": [
+        "preguntas"
+      ],
+      "why": "Хочемо дізнатися, *dónde* — тому *preguntar*; *tú* — *preguntas*."
+    },
+    {
+      "id": "pedir-preguntar-16",
+      "type": "fill",
+      "q": "Los clientes ___ la carta (меню) al camarero.",
+      "hint": "(pedir чи preguntar?; presente)",
+      "answer": [
+        "piden"
+      ],
+      "why": "Меню просять, щоб його принесли, — *pedir*; «вони» — *piden*."
+    },
+    {
+      "id": "pedir-preguntar-17",
+      "type": "fill",
+      "q": "Mi abuela siempre ___ por mis amigos.",
+      "hint": "(pedir чи preguntar?; presente)",
+      "answer": [
+        "pregunta"
+      ],
+      "why": "«Питати про когось» — *preguntar por*; *mi abuela* — *pregunta*."
+    },
+    {
+      "id": "pedir-preguntar-18",
+      "type": "fill",
+      "q": "Pablo, ¿te puedo ___ un favor?",
+      "hint": "(pedir чи preguntar?)",
+      "answer": [
+        "pedir"
+      ],
+      "why": "Послугу просять — *pedir un favor*; після *puedo* — інфінітив."
+    },
+    {
+      "id": "pedir-preguntar-19",
+      "type": "fill",
+      "q": "Tenemos hambre: ___ dos pizzas por teléfono.",
+      "hint": "(ми; pedir чи preguntar?; presente)",
+      "answer": [
+        "pedimos"
+      ],
+      "why": "Замовляти їжу — *pedir*; у *nosotros* зміни голосної немає: *pedimos*."
+    },
+    {
+      "id": "pedir-preguntar-20",
+      "type": "fill",
+      "q": "¿Puedo ___ una pregunta, profesor?",
+      "hint": "(дієслово)",
+      "answer": [
+        "hacer",
+        "hacerle",
+        "hacerte"
+      ],
+      "why": "«Поставити запитання» — *hacer una pregunta*. Можна додати, кому: *hacerle* (Вам) або *hacerte* (тобі)."
+    },
+    {
+      "id": "pedir-preguntar-21",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "hacerte",
+        "una",
+        "pregunta"
+      ],
+      "answer": [
+        "Quiero hacerte una pregunta"
+      ],
+      "hint": "Я хочу поставити тобі запитання.",
+      "why": "*hacer una pregunta*, а *te* пишемо разом з інфінітивом: *hacerte*."
+    },
+    {
+      "id": "pedir-preguntar-22",
+      "type": "order",
+      "words": [
+        "Le",
+        "pido",
+        "ayuda",
+        "a",
+        "mi",
+        "hermano"
+      ],
+      "answer": [
+        "Le pido ayuda a mi hermano",
+        "Le pido a mi hermano ayuda",
+        "A mi hermano le pido ayuda"
+      ],
+      "hint": "Я прошу брата про допомогу.",
+      "why": "*pedir ayuda* — без прийменника «про»; *le* лишається разом з *a mi hermano*."
+    },
+    {
+      "id": "pedir-preguntar-23",
+      "type": "order",
+      "words": [
+        "Ana",
+        "pregunta",
+        "a",
+        "qué",
+        "hora",
+        "sale",
+        "el",
+        "tren"
+      ],
+      "answer": [
+        "Ana pregunta a qué hora sale el tren"
+      ],
+      "hint": "Ана питає, о котрій відходить потяг.",
+      "why": "Хоче дізнатися — *pregunta*; після питального виразу *a qué hora* спершу дієслово, потім підмет."
+    },
+    {
+      "id": "pedir-preguntar-24",
+      "type": "order",
+      "words": [
+        "Pablo",
+        "pregunta",
+        "si",
+        "vienes",
+        "con",
+        "nosotros"
+      ],
+      "answer": [
+        "Pablo pregunta si vienes con nosotros"
+      ],
+      "hint": "Пабло питає, чи ти йдеш з нами.",
+      "why": "«Чи» після *preguntar* — *si*: *pregunta si vienes*."
+    }
+  ]
+}

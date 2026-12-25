@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "imperative-negative-1",
+      "type": "choice",
+      "q": "Pablo, no ___ tan alto, por favor.",
+      "options": [
+        "hables",
+        "habla",
+        "hablad",
+        "hablando"
+      ],
+      "answer": 0,
+      "why": "Заборона для *tú*: дієслово на -ar отримує *-es* — *no hables*. *habla* і *hablad* — форми наказу без *no*, а *hablando* — gerundio."
+    },
+    {
+      "id": "imperative-negative-2",
+      "type": "choice",
+      "q": "¡Niños, por favor, no ___ en el sofá!",
+      "options": [
+        "comed",
+        "comáis",
+        "come",
+        "comiendo"
+      ],
+      "answer": 1,
+      "why": "До дітей на «ви» (*vosotros*): -er → *-áis*, *no comáis*. *comed* і *come* вживаються лише без *no*."
+    },
+    {
+      "id": "imperative-negative-3",
+      "type": "choice",
+      "q": "Señora García, no ___ esa puerta, por favor.",
+      "options": [
+        "abre",
+        "abrid",
+        "abra",
+        "abrir"
+      ],
+      "answer": 2,
+      "why": "*Señora García* — звертання на *usted*: *abrir* → *no abra*. *abre* — наказ на «ти» чи «вона відчиняє», *abrid* — наказ для *vosotros*."
+    },
+    {
+      "id": "imperative-negative-4",
+      "type": "choice",
+      "q": "Marta, no ___ eso: es peligroso.",
+      "options": [
+        "haz",
+        "haced",
+        "hace",
+        "hagas"
+      ],
+      "answer": 3,
+      "why": "Основа від *yo hago*: *no hagas*. Коротка форма *haz* живе тільки в наказі без *no*; *hace* — «він / вона робить»."
+    },
+    {
+      "id": "imperative-negative-5",
+      "type": "choice",
+      "q": "Juan, no ___ a esa playa: hay muchas olas.",
+      "options": [
+        "vayas",
+        "ve",
+        "id",
+        "ir"
+      ],
+      "answer": 0,
+      "why": "*ir* у забороні неправильне: *no vayas*. *ve* та *id* — форми наказу («іди», «ідіть»), після *no* вони неможливі."
+    },
+    {
+      "id": "imperative-negative-6",
+      "type": "choice",
+      "q": "No te ___, Ana: todo está bien.",
+      "options": [
+        "preocúpate",
+        "preocupes",
+        "preocupe",
+        "preocupad"
+      ],
+      "answer": 1,
+      "why": "*te* вже показує *tú*, отже й дієслово у формі *tú*: *no te preocupes*. *preocupe* — форма *usted*, з нею було б *se*; *preocúpate* — наказ."
+    },
+    {
+      "id": "imperative-negative-7",
+      "type": "choice",
+      "q": "Пабло збирається торкнутися гарячої плити. Що йому сказати?",
+      "options": [
+        "No hazlo.",
+        "No hágaslo.",
+        "No lo hagas.",
+        "Lo no hagas."
+      ],
+      "answer": 2,
+      "why": "У забороні займенник стоїть окремо між *no* і дієсловом: *no lo hagas*. У кінці (*hazlo*) він стоїть лише в наказі, а перед *no* — ніколи."
+    },
+    {
+      "id": "imperative-negative-8",
+      "type": "choice",
+      "q": "—¿Abro la ventana? —No, no la ___, tengo frío.",
+      "options": [
+        "abre",
+        "abrid",
+        "abrir",
+        "abras"
+      ],
+      "answer": 3,
+      "why": "«Не відчиняй» — *no abras*: дієслово на -ir отримує *-as*. *abre* і *abrid* — наказ «відчини / відчиніть»."
+    },
+    {
+      "id": "imperative-negative-9",
+      "type": "choice",
+      "q": "Chicos, no ___ tarde a clase.",
+      "options": [
+        "lleguéis",
+        "llegéis",
+        "llegad",
+        "llegués"
+      ],
+      "answer": 0,
+      "why": "*Chicos* — *vosotros*: *-éis*. Перед *e* пишемо *gu*, щоб зберегти звук: *lleguéis*. *llegad* — наказ без *no*."
+    },
+    {
+      "id": "imperative-negative-10",
+      "type": "choice",
+      "q": "Hijo, no ___ malo con tu hermana.",
+      "options": [
+        "sé",
+        "seas",
+        "sed",
+        "siendo"
+      ],
+      "answer": 1,
+      "why": "*ser* у забороні — *no seas*. *sé* і *sed* («будь», «будьте») після *no* не вживаються, *siendo* — gerundio."
+    },
+    {
+      "id": "imperative-negative-11",
+      "type": "choice",
+      "q": "Es un secreto: no se lo ___ a nadie, Pablo.",
+      "options": [
+        "di",
+        "decid",
+        "digas",
+        "decir"
+      ],
+      "answer": 2,
+      "why": "Основа від *yo digo*: *no digas*. *di* та *decid* — форми наказу, у забороні їх немає; *decir* — інфінітив, а не звертання."
+    },
+    {
+      "id": "imperative-negative-12",
+      "type": "choice",
+      "q": "Як сказати другові «Не виходь»?",
+      "options": [
+        "No sal.",
+        "No salid.",
+        "No salgues.",
+        "No salgas."
+      ],
+      "answer": 3,
+      "why": "Основа від *yo salgo* + *-as*: *no salgas*. *sal* і *salid* уживаються лише без *no*, а форми *salgues* немає: *-gu-* пишуть у дієсловах на -gar."
+    },
+    {
+      "id": "imperative-negative-13",
+      "type": "choice",
+      "q": "Señores, no ___ aquí, por favor.",
+      "options": [
+        "aparquen",
+        "aparcan",
+        "aparcen",
+        "aparcad"
+      ],
+      "answer": 0,
+      "why": "Кілька незнайомців — *ustedes*: *aparcar* → *no aparquen*, з *qu* перед *e*. *aparcen* змінило б звук, *aparcan* — «вони паркують», *aparcad* — наказ для *vosotros*."
+    },
+    {
+      "id": "imperative-negative-14",
+      "type": "fill",
+      "q": "Ana, no ___ (comer) tanto chocolate.",
+      "answer": [
+        "comas"
+      ],
+      "hint": "(ти)",
+      "why": "-er → *-as* для *tú*: *no comas*. *come* — це «їж» або «він їсть»."
+    },
+    {
+      "id": "imperative-negative-15",
+      "type": "fill",
+      "q": "Niños, no ___ (tocar) los cuadros.",
+      "answer": [
+        "toquéis"
+      ],
+      "hint": "(vosotros)",
+      "why": "-ar → *-éis*, а *c* перед *e* стає *qu*: *no toquéis*. *Tocad* — форма наказу."
+    },
+    {
+      "id": "imperative-negative-16",
+      "type": "fill",
+      "q": "Señor López, no ___ (venir) mañana: la oficina está cerrada.",
+      "answer": [
+        "venga"
+      ],
+      "hint": "(usted)",
+      "why": "Основа від *yo vengo*, для *usted* — *-a*: *no venga*. *No vengas* було б звертанням на «ти»."
+    },
+    {
+      "id": "imperative-negative-17",
+      "type": "fill",
+      "q": "Pablo, no ___ (poner) los pies en la mesa.",
+      "answer": [
+        "pongas"
+      ],
+      "hint": "(ти)",
+      "why": "*yo pongo* → *no pongas*. Форма *pon* можлива тільки без *no*."
+    },
+    {
+      "id": "imperative-negative-18",
+      "type": "fill",
+      "q": "Marta, no ___ (volver) muy tarde.",
+      "answer": [
+        "vuelvas"
+      ],
+      "hint": "(ти)",
+      "why": "Зміна *o → ue*, як у presente (*vuelvo*), і закінчення *-as* для дієслова на -er: *no vuelvas*."
+    },
+    {
+      "id": "imperative-negative-19",
+      "type": "fill",
+      "q": "Por favor, no ___ (empezar) sin mí.",
+      "answer": [
+        "empieces"
+      ],
+      "hint": "(ти)",
+      "why": "Зміна *e → ie* (*empiezo*), а *z* перед *e* стає *c*: *no empieces*."
+    },
+    {
+      "id": "imperative-negative-20",
+      "type": "fill",
+      "q": "No te ___ (levantar): todavía estás enferma.",
+      "answer": [
+        "levantes"
+      ],
+      "hint": "(ти)",
+      "why": "-ar → *-es*: *no te levantes*. *te* стоїть перед дієсловом, а не приєднується, як у *levántate*."
+    },
+    {
+      "id": "imperative-negative-21",
+      "type": "fill",
+      "q": "—¿Compro el pan? —No, no ___ compres, ya hay pan en casa.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник)",
+      "why": "*El pan* — чоловічий рід, тому *lo*. У забороні займенник стоїть між *no* і дієсловом: *no lo compres*."
+    },
+    {
+      "id": "imperative-negative-22",
+      "type": "order",
+      "words": [
+        "No",
+        "me",
+        "lo",
+        "digas",
+        "todavía"
+      ],
+      "answer": [
+        "No me lo digas todavía",
+        "Todavía no me lo digas"
+      ],
+      "hint": "Не кажи мені цього поки що.",
+      "why": "У забороні обидва займенники стоять перед дієсловом: спершу *me*, потім *lo*. *Todavía* може стояти на початку або в кінці."
+    },
+    {
+      "id": "imperative-negative-23",
+      "type": "order",
+      "words": [
+        "No",
+        "te",
+        "preocupes",
+        "por",
+        "el",
+        "examen"
+      ],
+      "answer": [
+        "No te preocupes por el examen"
+      ],
+      "hint": "Не хвилюйся через іспит.",
+      "why": "*te* між *no* і дієсловом: *no te preocupes*. Хвилюватися через щось — *por*."
+    },
+    {
+      "id": "imperative-negative-24",
+      "type": "order",
+      "words": [
+        "No",
+        "hagas",
+        "ruido",
+        "por",
+        "favor"
+      ],
+      "answer": [
+        "No hagas ruido por favor",
+        "Por favor no hagas ruido"
+      ],
+      "hint": "Не шуми, будь ласка.",
+      "why": "*hacer ruido* — шуміти; заборона для *tú* — *no hagas*. *Por favor* може стояти на початку або в кінці."
+    },
+    {
+      "id": "imperative-negative-25",
+      "type": "order",
+      "words": [
+        "No",
+        "lleguéis",
+        "tarde",
+        "a",
+        "la",
+        "cena"
+      ],
+      "answer": [
+        "No lleguéis tarde a la cena"
+      ],
+      "hint": "Не запізнюйтеся на вечерю.",
+      "why": "«Запізнюватися» — *llegar tarde*; заборона для *vosotros* — *no lleguéis*, з *gu* перед *e*."
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "id": "ya-todavia-1",
+      "type": "choice",
+      "q": "No tengo hambre, gracias. ___ he comido.",
+      "options": [
+        "Ya",
+        "Todavía no",
+        "Ya no",
+        "Todavía"
+      ],
+      "answer": 0,
+      "why": "Людина не голодна, бо вже поїла: *Ya he comido*. *Todavía no* («ще не») суперечить змістові, *Ya no* — «більше не», *Todavía* — про те, що триває досі."
+    },
+    {
+      "id": "ya-todavia-2",
+      "type": "choice",
+      "q": "—¿Ha llegado el tren? —No, ___. Llega en diez minutos.",
+      "options": [
+        "ya no",
+        "todavía no",
+        "ya",
+        "ya sí"
+      ],
+      "answer": 1,
+      "why": "Потяг ще прийде — «ще ні», *todavía no*. *ya no* означає «більше ні», а *ya* і *ya sí* суперечать слову *No*."
+    },
+    {
+      "id": "ya-todavia-3",
+      "type": "choice",
+      "q": "Marta vivió diez años en Madrid, pero ___ vive allí. Ahora vive en Sevilla.",
+      "options": [
+        "todavía",
+        "ya",
+        "ya no",
+        "todavía no"
+      ],
+      "answer": 2,
+      "why": "Жила, але це скінчилося — *ya no vive allí*. *todavía* означало б, що вона й досі там; *todavía no* — що вона туди ще не переїхала."
+    },
+    {
+      "id": "ya-todavia-4",
+      "type": "choice",
+      "q": "Mi abuelo tiene ochenta años, pero ___ trabaja: le encanta su profesión.",
+      "options": [
+        "ya no",
+        "todavía no",
+        "otro",
+        "todavía"
+      ],
+      "answer": 3,
+      "why": "Він і досі працює — *todavía trabaja*. *ya no* («більше не») і *todavía no* («ще не») суперечать змістові, а *otro* стоїть перед іменником."
+    },
+    {
+      "id": "ya-todavia-5",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Todavía no he cenado.",
+        "He todavía no cenado.",
+        "No todavía he cenado.",
+        "Todavía he no cenado."
+      ],
+      "answer": 0,
+      "why": "*Todavía no* стоїть перед *haber*, а *he* і *cenado* не розділяються. Можна також *No he cenado todavía*."
+    },
+    {
+      "id": "ya-todavia-6",
+      "type": "choice",
+      "q": "Este café está muy bueno. ¡___ café, por favor!",
+      "options": [
+        "Todavía",
+        "Otro",
+        "Todavía un",
+        "Ya un"
+      ],
+      "answer": 1,
+      "why": "«Ще одну каву» — *otro café*. *todavía* — «ще» лише в значенні «досі», тож для добавки не годиться."
+    },
+    {
+      "id": "ya-todavia-7",
+      "type": "choice",
+      "q": "—¿___ has visto esta película? —Sí, la vi el sábado.",
+      "options": [
+        "Ya no",
+        "Todavía",
+        "Ya",
+        "Aún"
+      ],
+      "answer": 2,
+      "why": "«Ти вже бачив?» — *¿Ya has visto…?* *Todavía* і *Aún* тут могли б стояти лише з *no* («ще не»), а *Ya no* — «більше не»."
+    },
+    {
+      "id": "ya-todavia-8",
+      "type": "choice",
+      "q": "La niña solo tiene seis meses: ___ sabe andar.",
+      "options": [
+        "ya no",
+        "ya",
+        "todavía",
+        "todavía no"
+      ],
+      "answer": 3,
+      "why": "Вона ще не вміє ходити, але навчиться — *todavía no*. *ya no* — «більше не вміє», *ya* і *todavía* означали б, що вміє."
+    },
+    {
+      "id": "ya-todavia-9",
+      "type": "choice",
+      "q": "Pablo dejó el fútbol el año pasado: ___ juega.",
+      "options": [
+        "ya no",
+        "todavía",
+        "ya",
+        "no ya"
+      ],
+      "answer": 0,
+      "why": "Грав і кинув — *ya no juega*. *todavía* («досі») суперечить слову *dejó*, *ya* — «вже грає», а порядку *no ya* тут не буває."
+    },
+    {
+      "id": "ya-todavia-10",
+      "type": "choice",
+      "q": "Son las ocho y media y el banco abre a las nueve: ___ está abierto.",
+      "options": [
+        "ya no",
+        "todavía no",
+        "ya",
+        "todavía"
+      ],
+      "answer": 1,
+      "why": "До відкриття пів години — «ще не»: *todavía no está abierto*. *ya no* сказали б увечері, після закриття."
+    },
+    {
+      "id": "ya-todavia-11",
+      "type": "choice",
+      "q": "—¡Pablo, la cena está lista! —¡___ voy!",
+      "options": [
+        "Todavía",
+        "Aún",
+        "Ya",
+        "Otro"
+      ],
+      "answer": 2,
+      "why": "«Уже йду!» — сталий вислів *¡Ya voy!* *Todavía* і *Aún* («досі») тут не мають змісту."
+    },
+    {
+      "id": "ya-todavia-12",
+      "type": "choice",
+      "q": "—¿Todavía trabajas en el hospital? —No, ___. Ahora trabajo en una escuela.",
+      "options": [
+        "todavía",
+        "ya",
+        "ya sí",
+        "ya no"
+      ],
+      "answer": 3,
+      "why": "Працював, але перестав — «уже ні», *ya no*. *todavía* і *ya* суперечать слову *No*."
+    },
+    {
+      "id": "ya-todavia-13",
+      "type": "fill",
+      "q": "Son las once y mi hijo ___ está en la cama. ¡Duerme mucho!",
+      "answer": [
+        "todavía",
+        "aún"
+      ],
+      "hint": "(досі)",
+      "why": "Стан триває досі — *todavía* (або *aún*), без *no*."
+    },
+    {
+      "id": "ya-todavia-14",
+      "type": "fill",
+      "q": "Mi hermana ___ no ha terminado los deberes. Le queda un ejercicio.",
+      "answer": [
+        "todavía",
+        "aún"
+      ],
+      "hint": "(ще)",
+      "why": "«Ще не закінчила» — *todavía no* або *aún no*: залишилася одна вправа."
+    },
+    {
+      "id": "ya-todavia-15",
+      "type": "fill",
+      "q": "No hace falta comprar pan: ___ lo he comprado yo.",
+      "answer": [
+        "ya"
+      ],
+      "hint": "(вже)",
+      "why": "Дія вже сталася — *ya*. Воно стоїть перед займенником і *he*."
+    },
+    {
+      "id": "ya-todavia-16",
+      "type": "fill",
+      "q": "Antes comía carne, pero ahora ___ no como.",
+      "answer": [
+        "ya"
+      ],
+      "hint": "(більше не)",
+      "why": "«Більше не їм» — *ya no como*: раніше їв, а тепер ні."
+    },
+    {
+      "id": "ya-todavia-17",
+      "type": "fill",
+      "q": "—¿Ya has leído el libro? —No, todavía ___.",
+      "answer": [
+        "no"
+      ],
+      "hint": "(ще ні)",
+      "why": "Коротка відповідь «ще ні» — *todavía no*; саме *todavía* означало б «досі»."
+    },
+    {
+      "id": "ya-todavia-18",
+      "type": "fill",
+      "q": "¿Me trae ___ botella de agua, por favor?",
+      "answer": [
+        "otra"
+      ],
+      "hint": "(ще одну)",
+      "why": "«Ще одну» — *otra*, без *una*: *la botella* жіночого роду. *todavía* тут не підходить."
+    },
+    {
+      "id": "ya-todavia-19",
+      "type": "fill",
+      "q": "—¿Vives con tus padres? —Sí, ___ vivo con ellos.",
+      "answer": [
+        "todavía",
+        "aún"
+      ],
+      "hint": "(досі)",
+      "why": "«Так, досі живу» — *todavía* або *aún* перед дієсловом."
+    },
+    {
+      "id": "ya-todavia-20",
+      "type": "order",
+      "words": [
+        "Ya",
+        "he",
+        "comido"
+      ],
+      "answer": [
+        "Ya he comido",
+        "He comido ya"
+      ],
+      "hint": "Я вже поїв.",
+      "why": "*ya* — перед *he* або в кінці, але не між *he* і *comido*."
+    },
+    {
+      "id": "ya-todavia-21",
+      "type": "order",
+      "words": [
+        "Todavía",
+        "no",
+        "he",
+        "terminado",
+        "el",
+        "libro"
+      ],
+      "answer": [
+        "Todavía no he terminado el libro",
+        "No he terminado el libro todavía",
+        "No he terminado todavía el libro"
+      ],
+      "hint": "Я ще не дочитав книжку.",
+      "why": "*Todavía no* — перед *he*, або *no* перед *he*, а *todavía* після participio."
+    },
+    {
+      "id": "ya-todavia-22",
+      "type": "order",
+      "words": [
+        "Ya",
+        "no",
+        "vivo",
+        "en",
+        "Madrid"
+      ],
+      "answer": [
+        "Ya no vivo en Madrid",
+        "No vivo ya en Madrid",
+        "En Madrid ya no vivo",
+        "No vivo en Madrid ya"
+      ],
+      "hint": "Я більше не живу в Мадриді.",
+      "why": "«Більше не» — *ya no* перед дієсловом. Якщо *ya* стоїть далі, *no* все одно перед дієсловом."
+    },
+    {
+      "id": "ya-todavia-23",
+      "type": "order",
+      "words": [
+        "Todavía",
+        "vivimos",
+        "en",
+        "Valencia"
+      ],
+      "answer": [
+        "Todavía vivimos en Valencia",
+        "Vivimos todavía en Valencia",
+        "Vivimos en Valencia todavía"
+      ],
+      "hint": "Ми досі живемо у Валенсії.",
+      "why": "Стан триває — *todavía* без *no*, найчастіше перед дієсловом."
+    }
+  ]
+}

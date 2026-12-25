@@ -1,0 +1,309 @@
+{
+  "questions": [
+    {
+      "id": "indefinido-stem-changes-1",
+      "type": "choice",
+      "q": "Ayer Ana ___ una pizza en el restaurante.",
+      "options": [
+        "pidió",
+        "pedió",
+        "pedí",
+        "pidieron"
+      ],
+      "answer": 0,
+      "why": "*pedir* — дієслово на -ir зі зміною e → i, і в третій особі це видно: *Ana pidió*. Форми *pedió* немає, *pedí* — «я замовив», *pidieron* — «вони замовили»."
+    },
+    {
+      "id": "indefinido-stem-changes-2",
+      "type": "choice",
+      "q": "Yo ___ la cuenta y Pablo pagó.",
+      "options": [
+        "pidí",
+        "pedí",
+        "pidió",
+        "pido"
+      ],
+      "answer": 1,
+      "why": "У *yo* голосна залишається як в інфінітиві: *pedí*. Зміна e → i буває лише в третій особі, тому *pidí* не існує; *pidió* — «він попросив», а *pido* — теперішній час, поряд із *pagó* він не підходить."
+    },
+    {
+      "id": "indefinido-stem-changes-3",
+      "type": "choice",
+      "q": "Anoche los niños ___ en casa de la abuela.",
+      "options": [
+        "dormieron",
+        "duermieron",
+        "durmieron",
+        "durmió"
+      ],
+      "answer": 2,
+      "why": "*dormir* у третій особі змінює o → u: *los niños durmieron*. *dormieron* — без зміни, *duermieron* — з дифтонгом із presente, обох форм немає; *durmió* — однина."
+    },
+    {
+      "id": "indefinido-stem-changes-4",
+      "type": "choice",
+      "q": "Mi abuelo ___ en 2012.",
+      "options": [
+        "morió",
+        "muerió",
+        "murí",
+        "murió"
+      ],
+      "answer": 3,
+      "why": "*morir* змінюється як *dormir*: *murió, murieron*. *morió* і *muerió* не існують: в indefinido немає ні *o* в третій особі, ні дифтонга *ue*. У *yo* теж не *murí*, а *morí*."
+    },
+    {
+      "id": "indefinido-stem-changes-5",
+      "type": "choice",
+      "q": "Hacía frío y Carlos ___ la ventana.",
+      "options": [
+        "cerró",
+        "cierró",
+        "cirró",
+        "cerré"
+      ],
+      "answer": 0,
+      "why": "Дієслова на -ar голосної в indefinido не змінюють: *cierra*, але *cerró*. *cierró* і *cirró* — неправильні форми, *cerré* — «я зачинив», а підмет тут Карлос."
+    },
+    {
+      "id": "indefinido-stem-changes-6",
+      "type": "choice",
+      "q": "Mis padres ___ del viaje el domingo pasado.",
+      "options": [
+        "vuelvieron",
+        "volvieron",
+        "vulvieron",
+        "volvió"
+      ],
+      "answer": 1,
+      "why": "*volver* — дієслово на -er, тому голосна не змінюється: *volvieron*. Дифтонг *ue* є лише в presente (*vuelven*), зміна o → u — лише в дієслів на -ir; *volvió* — однина."
+    },
+    {
+      "id": "indefinido-stem-changes-7",
+      "type": "choice",
+      "q": "Lucía ___ el correo y contestó enseguida.",
+      "options": [
+        "leió",
+        "leo",
+        "leyó",
+        "leí"
+      ],
+      "answer": 2,
+      "why": "Між двома голосними *i* переходить у *y*: *leyó*. *leió* так не пишуть, *leo* — теперішній час, *leí* — «я прочитав», а йдеться про Лусію."
+    },
+    {
+      "id": "indefinido-stem-changes-8",
+      "type": "choice",
+      "q": "El año pasado mi hermano se ___ en la calle y fue al hospital.",
+      "options": [
+        "caió",
+        "cayeron",
+        "caí",
+        "cayó"
+      ],
+      "answer": 3,
+      "why": "*caerse* у третій особі має *y*: *se cayó*. *caió* — помилка запису, *cayeron* — множина, *caí* — форма *yo*."
+    },
+    {
+      "id": "indefinido-stem-changes-9",
+      "type": "choice",
+      "q": "Ayer yo ___ a la oficina a las ocho.",
+      "options": [
+        "llegué",
+        "llegé",
+        "llegó",
+        "llego"
+      ],
+      "answer": 0,
+      "why": "Перед *é* пишемо *gu*, щоб зберегти звук [г]: *llegué*. *llegé* читалося б із звуком «х», *llegó* — «він прийшов», а *llego* — теперішній час і до *ayer* не пасує."
+    },
+    {
+      "id": "indefinido-stem-changes-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ayer buscé las llaves en el coche.",
+        "Ayer busqué las llaves en el coche.",
+        "Ayer yo buscó las llaves en el coche.",
+        "Ayer busquó las llaves en el coche."
+      ],
+      "answer": 1,
+      "why": "*buscar* у *yo* — *busqué*: *c* перед *é* замінюємо на *qu*. У *buscé* звук був би інший, *buscó* — форма *él*, а *busquó* зайве: перед *o* буква *c* і так звучить [к]."
+    },
+    {
+      "id": "indefinido-stem-changes-11",
+      "type": "choice",
+      "q": "Marta ___ rápido y salió de casa.",
+      "options": [
+        "se vestió",
+        "se viste",
+        "se vistió",
+        "me vestí"
+      ],
+      "answer": 2,
+      "why": "*vestirse* — на -ir, зміна e → i у третій особі: *se vistió*. *se vestió* — без потрібної зміни; *se viste* — теперішній час, а поряд минулий *salió*; *me vestí* — «я одягнувся»."
+    },
+    {
+      "id": "indefinido-stem-changes-12",
+      "type": "choice",
+      "q": "—¿Tú ___ ese libro el verano pasado? —Sí, en una semana.",
+      "options": [
+        "leyste",
+        "leyó",
+        "leyiste",
+        "leíste"
+      ],
+      "answer": 3,
+      "why": "Буква *y* буває лише в *él* і *ellos*. У *tú* — *leíste*, зі знаком наголосу над *í*. *leyó* — форма *él / usted*, а решта варіантів не існує."
+    },
+    {
+      "id": "indefinido-stem-changes-13",
+      "type": "fill",
+      "q": "El camarero nos ___ (servir) el café.",
+      "answer": [
+        "sirvió"
+      ],
+      "hint": "(indefinido)",
+      "why": "*servir* — дієслово на -ir з e → i у третій особі: *el camarero sirvió*. У *yo* було б *serví*."
+    },
+    {
+      "id": "indefinido-stem-changes-14",
+      "type": "fill",
+      "q": "Olena ___ (preferir) el té y yo pedí un zumo.",
+      "answer": [
+        "prefirió"
+      ],
+      "hint": "(indefinido)",
+      "why": "*preferir* у третій особі indefinido: e → i, *prefirió*. Дифтонг *ie* (*prefiere*) — лише в presente."
+    },
+    {
+      "id": "indefinido-stem-changes-15",
+      "type": "fill",
+      "q": "Nosotros ___ (dormir) en un hotel cerca de la playa.",
+      "answer": [
+        "dormimos"
+      ],
+      "hint": "(indefinido)",
+      "why": "У *nosotros* голосна не змінюється: *dormimos*. Зміна o → u є лише в *durmió* і *durmieron*."
+    },
+    {
+      "id": "indefinido-stem-changes-16",
+      "type": "fill",
+      "q": "Ayer mis vecinos ___ (oír) un ruido y llamaron a la policía.",
+      "answer": [
+        "oyeron"
+      ],
+      "why": "*oír* у третій особі множини — *oyeron*: *i* між голосними пишемо як *y*. Порівняйте: *oí*, *oíste*."
+    },
+    {
+      "id": "indefinido-stem-changes-17",
+      "type": "fill",
+      "q": "Ayer yo ___ (empezar) un curso de cocina.",
+      "answer": [
+        "empecé"
+      ],
+      "why": "В -zar перед *é* пишемо *c*: *empezar → empecé*. В інших формах *z* залишається: *empezaste, empezó*."
+    },
+    {
+      "id": "indefinido-stem-changes-18",
+      "type": "fill",
+      "q": "Anoche yo ___ (pagar) la cena con tarjeta.",
+      "answer": [
+        "pagué"
+      ],
+      "why": "*pagar* у *yo* — *pagué*: *u* зберігає звук [г] перед *é*. В *él* — просто *pagó*."
+    },
+    {
+      "id": "indefinido-stem-changes-19",
+      "type": "fill",
+      "q": "El partido ___ (empezar) a las nueve de la noche, y ganó el Valencia.",
+      "answer": [
+        "empezó"
+      ],
+      "hint": "(indefinido)",
+      "why": "Підмет *el partido* — третя особа: *empezó*. Дієслово на -ar, тому *e* не стає *ie*, а *z* перед *o* не змінюється."
+    },
+    {
+      "id": "indefinido-stem-changes-20",
+      "type": "fill",
+      "q": "Los estudiantes ___ (repetir) la frase tres veces y luego la escribieron.",
+      "answer": [
+        "repitieron"
+      ],
+      "hint": "(indefinido)",
+      "why": "*repetir* змінює e → i у третій особі: *repitió, repitieron*. Час підказує *escribieron*."
+    },
+    {
+      "id": "indefinido-stem-changes-21",
+      "type": "order",
+      "words": [
+        "Ana",
+        "pidió",
+        "un",
+        "café",
+        "con",
+        "leche"
+      ],
+      "answer": [
+        "Ana pidió un café con leche"
+      ],
+      "hint": "Ана замовила каву з молоком.",
+      "why": "*pedir* у третій особі — *pidió*, з *i*. Підмет, дієслово, додаток — звичайний порядок."
+    },
+    {
+      "id": "indefinido-stem-changes-22",
+      "type": "order",
+      "words": [
+        "Los",
+        "niños",
+        "durmieron",
+        "muy",
+        "bien"
+      ],
+      "answer": [
+        "Los niños durmieron muy bien"
+      ],
+      "hint": "Діти спали дуже добре.",
+      "why": "*durmieron* — третя особа множини зі зміною o → u; *muy bien* стоїть після дієслова."
+    },
+    {
+      "id": "indefinido-stem-changes-23",
+      "type": "order",
+      "words": [
+        "Ayer",
+        "llegué",
+        "tarde",
+        "a",
+        "clase"
+      ],
+      "answer": [
+        "Ayer llegué tarde a clase",
+        "Llegué tarde a clase ayer",
+        "Ayer llegué a clase tarde"
+      ],
+      "hint": "Учора я запізнився на заняття.",
+      "why": "*llegar tarde* — «запізнитися», у *yo* — *llegué*. *Ayer* може стояти на початку або далі в реченні."
+    },
+    {
+      "id": "indefinido-stem-changes-24",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermana",
+        "leyó",
+        "el",
+        "libro",
+        "en",
+        "dos",
+        "días"
+      ],
+      "answer": [
+        "Mi hermana leyó el libro en dos días",
+        "En dos días mi hermana leyó el libro",
+        "Mi hermana leyó en dos días el libro"
+      ],
+      "hint": "Моя сестра прочитала книжку за два дні.",
+      "why": "*leer* у третій особі — *leyó*, з *y*. «За два дні» — *en dos días*, найчастіше в кінці речення."
+    }
+  ]
+}

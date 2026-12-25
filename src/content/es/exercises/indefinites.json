@@ -1,0 +1,340 @@
+{
+  "questions": [
+    {
+      "id": "indefinites-1",
+      "type": "choice",
+      "q": "¿Tienes ___ libro en español?",
+      "options": [
+        "algún",
+        "alguno",
+        "alguna",
+        "algunos"
+      ],
+      "answer": 0,
+      "why": "Перед іменником чоловічого роду в однині *alguno* скорочується: *algún libro*. *alguno* стоїть без іменника, *alguna* — жіночий рід, *algunos* — множина."
+    },
+    {
+      "id": "indefinites-2",
+      "type": "choice",
+      "q": "No tengo ___ hermana, solo hermanos.",
+      "options": [
+        "ninguna",
+        "ningún",
+        "nada",
+        "nadie"
+      ],
+      "answer": 0,
+      "why": "«Жодної» перед *hermana* (жіночий рід) — *ninguna*. *ningún* — лише перед чоловічим родом, а *nada* і *nadie* перед іменником не стоять."
+    },
+    {
+      "id": "indefinites-3",
+      "type": "choice",
+      "q": "En este pueblo no hay ___ hotel.",
+      "options": [
+        "ningún",
+        "ninguno",
+        "ninguna",
+        "nada"
+      ],
+      "answer": 0,
+      "why": "*hotel* — чоловічий рід, однина, тому скорочена форма: *ningún hotel*. *ninguno* — без іменника, *ninguna* — жіночий рід, *nada* («нічого») з іменником не поєднується."
+    },
+    {
+      "id": "indefinites-4",
+      "type": "choice",
+      "q": "Oigo voces. ¿Hay ___ en la cocina?",
+      "options": [
+        "alguien",
+        "algún",
+        "nada",
+        "alguna"
+      ],
+      "answer": 0,
+      "why": "Голоси — це люди, а в питанні «хтось» — *alguien*: *¿Hay alguien en la cocina?* *algún* потребує іменника, *alguna* замінює іменник, якого тут не було, *nada* — «нічого»."
+    },
+    {
+      "id": "indefinites-5",
+      "type": "choice",
+      "q": "¿Quieres beber ___ frío?",
+      "options": [
+        "algo",
+        "algún",
+        "alguien",
+        "alguna"
+      ],
+      "answer": 0,
+      "why": "«Щось холодне» — *algo* + прикметник: *algo frío*. *alguien* — про людину, *algún* потребує іменника, *alguna* — жіночий рід, а *frío* — чоловічий."
+    },
+    {
+      "id": "indefinites-6",
+      "type": "choice",
+      "q": "No conozco ___ en esta ciudad.",
+      "options": [
+        "a nadie",
+        "nadie",
+        "a nada",
+        "a ningún"
+      ],
+      "answer": 0,
+      "why": "Людина-додаток — з особовим *a*: *No conozco a nadie.* Без *a* речення неправильне, *nada* — про речі, *ningún* потребує іменника."
+    },
+    {
+      "id": "indefinites-7",
+      "type": "choice",
+      "q": "___ de mis amigos habla chino.",
+      "options": [
+        "Ninguno",
+        "Ningún",
+        "Ningunos",
+        "Nada"
+      ],
+      "answer": 0,
+      "why": "Перед *de* — повна форма в однині: *Ninguno de mis amigos habla chino.* *ningún* стоїть лише перед іменником, множини тут немає (і дієслово *habla* — в однині), *nada* — про речі."
+    },
+    {
+      "id": "indefinites-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No ha venido ninguno.",
+        "Ninguno no ha venido.",
+        "Ha venido ninguno.",
+        "No ninguno ha venido."
+      ],
+      "answer": 0,
+      "why": "*ninguno* після дієслова вимагає *no*: *No ha venido ninguno.* Якщо *ninguno* стоїть першим, *no* зайве: *Ninguno ha venido.*"
+    },
+    {
+      "id": "indefinites-9",
+      "type": "choice",
+      "q": "___ estudiantes trabajan por la noche.",
+      "options": [
+        "Algunos",
+        "Algún",
+        "Alguien",
+        "Alguno"
+      ],
+      "answer": 0,
+      "why": "«Деякі» — множина: *Algunos estudiantes trabajan…* *algún* — однина, *alguien* і *alguno* перед іменником не стоять."
+    },
+    {
+      "id": "indefinites-10",
+      "type": "choice",
+      "q": "¿Has estado ___ vez en México?",
+      "options": [
+        "alguna",
+        "algún",
+        "algo",
+        "alguno"
+      ],
+      "answer": 0,
+      "why": "*vez* — жіночого роду, тому *alguna vez* — «колись». *algún* і *alguno* — чоловічий рід, *algo* перед іменником не вживаємо."
+    },
+    {
+      "id": "indefinites-11",
+      "type": "choice",
+      "q": "¿Tienes sellos (марки)? — No, no tengo ___.",
+      "options": [
+        "ninguno",
+        "ningún",
+        "ningunos",
+        "alguno"
+      ],
+      "answer": 0,
+      "why": "Іменник пропущено, тому повна форма в однині: *no tengo ninguno*. *ningún* потребує іменника поруч, *ningunos* так не вживаємо, а в запереченні замість *alguno* — *ninguno*."
+    },
+    {
+      "id": "indefinites-12",
+      "type": "choice",
+      "q": "¿Quiere algo más? — No, ___ más, gracias.",
+      "options": [
+        "nada",
+        "nadie",
+        "ningún",
+        "algo"
+      ],
+      "answer": 0,
+      "why": "*algo más* → у запереченні *nada más*: «більше нічого». *nadie* — про людей, *ningún* потребує іменника, *algo* після *No* не підходить."
+    },
+    {
+      "id": "indefinites-13",
+      "type": "choice",
+      "q": "Buenos días. Necesito hablar con ___ del banco.",
+      "options": [
+        "alguien",
+        "algo",
+        "algún",
+        "nadie"
+      ],
+      "answer": 0,
+      "why": "Говорять із людиною, речення стверджувальне: *con alguien del banco*. *algo* — про річ, *algún* потребує іменника, *nadie* вимагало б *no* перед дієсловом."
+    },
+    {
+      "id": "indefinites-14",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No tengo ningún problema.",
+        "No tengo ningunos problemas.",
+        "Tengo ningún problema.",
+        "No tengo ninguno problema."
+      ],
+      "answer": 0,
+      "why": "*ningún* + іменник в однині, а *no* — перед дієсловом: *No tengo ningún problema.* *problema* — чоловічого роду, тому форма скорочена."
+    },
+    {
+      "id": "indefinites-15",
+      "type": "fill",
+      "q": "No tengo ___ (ninguno) amigo en Bilbao.",
+      "answer": [
+        "ningún"
+      ],
+      "why": "Перед *amigo* (чоловічий рід, однина) *ninguno* скорочується до *ningún*."
+    },
+    {
+      "id": "indefinites-16",
+      "type": "fill",
+      "q": "En este texto hay ___ (alguno) palabras difíciles.",
+      "answer": [
+        "algunas"
+      ],
+      "why": "*palabras* — жіночий рід, множина: *algunas palabras* — «кілька слів, деякі слова»."
+    },
+    {
+      "id": "indefinites-17",
+      "type": "fill",
+      "q": "¿Conoces ___ (alguno) restaurante barato por aquí?",
+      "answer": [
+        "algún"
+      ],
+      "why": "Перед *restaurante* (чоловічий рід, однина) — скорочена форма *algún*."
+    },
+    {
+      "id": "indefinites-18",
+      "type": "fill",
+      "q": "No he visto a ___ en la oficina: todos están de vacaciones.",
+      "hint": "(нікого)",
+      "answer": [
+        "nadie"
+      ],
+      "why": "«Нікого» — *nadie*, з *a* перед ним і *no* перед дієсловом: *No he visto a nadie.*"
+    },
+    {
+      "id": "indefinites-19",
+      "type": "fill",
+      "q": "Tengo hambre. Quiero comer ___.",
+      "hint": "(щось)",
+      "answer": [
+        "algo"
+      ],
+      "why": "«Щось» про річ у ствердженні — *algo*: *Quiero comer algo.*"
+    },
+    {
+      "id": "indefinites-20",
+      "type": "fill",
+      "q": "Hay tres farmacias en el barrio, pero ___ está abierta.",
+      "hint": "(жодна)",
+      "answer": [
+        "ninguna"
+      ],
+      "why": "Іменник пропущено, *la farmacia* — жіночий рід: *ninguna*. Воно стоїть перед дієсловом, тому *no* не потрібне."
+    },
+    {
+      "id": "indefinites-21",
+      "type": "fill",
+      "q": "¿___ de vosotras habla francés?",
+      "hint": "(хтось із вас)",
+      "answer": [
+        "Alguna"
+      ],
+      "why": "«Хтось із вас» — *alguno de*, а *vosotras* — жінки, тому *alguna*. Дієслово — в однині."
+    },
+    {
+      "id": "indefinites-22",
+      "type": "order",
+      "words": [
+        "No",
+        "hay",
+        "ningún",
+        "banco",
+        "por",
+        "aquí"
+      ],
+      "answer": [
+        "No hay ningún banco por aquí",
+        "Por aquí no hay ningún banco",
+        "No hay por aquí ningún banco"
+      ],
+      "hint": "Тут немає жодного банку.",
+      "why": "*no* перед *hay*, а після нього — *ningún* + іменник в однині. *por aquí* можна винести на початок."
+    },
+    {
+      "id": "indefinites-23",
+      "type": "order",
+      "words": [
+        "No",
+        "conozco",
+        "a",
+        "nadie",
+        "en",
+        "Madrid"
+      ],
+      "answer": [
+        "No conozco a nadie en Madrid",
+        "En Madrid no conozco a nadie"
+      ],
+      "hint": "Я нікого не знаю в Мадриді.",
+      "why": "Подвійне заперечення *no… nadie* і особове *a* перед *nadie*. Місце може стояти на початку або в кінці."
+    },
+    {
+      "id": "indefinites-24",
+      "type": "order",
+      "words": [
+        "Quieres",
+        "algo",
+        "de",
+        "comer"
+      ],
+      "answer": [
+        "Quieres algo de comer"
+      ],
+      "hint": "Хочеш чогось поїсти?",
+      "why": "«Щось поїсти» — *algo de* + інфінітив: *algo de comer*."
+    },
+    {
+      "id": "indefinites-25",
+      "type": "order",
+      "words": [
+        "Ninguno",
+        "de",
+        "mis",
+        "hermanos",
+        "vive",
+        "en",
+        "España"
+      ],
+      "answer": [
+        "Ninguno de mis hermanos vive en España"
+      ],
+      "hint": "Жоден із моїх братів не живе в Іспанії.",
+      "why": "*Ninguno de* + множина, а дієслово — в однині. *ninguno* стоїть перед дієсловом, тому *no* немає."
+    },
+    {
+      "id": "indefinites-26",
+      "type": "order",
+      "words": [
+        "Algunas",
+        "tiendas",
+        "abren",
+        "los",
+        "domingos"
+      ],
+      "answer": [
+        "Algunas tiendas abren los domingos",
+        "Los domingos abren algunas tiendas"
+      ],
+      "hint": "Деякі магазини працюють у неділю.",
+      "why": "*tiendas* — жіночий рід, множина: *algunas*. Часовий вираз може стояти в кінці або на початку."
+    }
+  ]
+}

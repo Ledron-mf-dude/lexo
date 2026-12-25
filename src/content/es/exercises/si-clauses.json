@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "si-clauses-1",
+      "type": "choice",
+      "q": "Si mañana ___, nos quedaremos en casa.",
+      "options": [
+        "llueve",
+        "lloverá",
+        "llover",
+        "llueva"
+      ],
+      "answer": 0,
+      "why": "Після *si* «якщо» майбутнє виражає *presente*: *Si mañana llueve*. Українською тут «піде дощ», але *lloverá* після умовного *si* неможливе; *llueva* — subjuntivo, з *si* його теж не вживають; *llover* — інфінітив."
+    },
+    {
+      "id": "si-clauses-2",
+      "type": "choice",
+      "q": "Si tienes tiempo esta tarde, ___.",
+      "options": [
+        "llamarme",
+        "llámame",
+        "me llames",
+        "llamas me"
+      ],
+      "answer": 1,
+      "why": "У другій частині прохання, отже imperativo: *llámame*. *llamarme* — інфінітив; *me llames* — форма для заборони (*no me llames*); у *llamas me* займенник не на місці."
+    },
+    {
+      "id": "si-clauses-3",
+      "type": "choice",
+      "q": "Si ___ temprano, cogeremos el tren de las ocho.",
+      "options": [
+        "nos levantaremos",
+        "levantarnos",
+        "nos levantamos",
+        "nos levantar"
+      ],
+      "answer": 2,
+      "why": "Умова після *si* — у *presente*: *Si nos levantamos temprano*. Futuro (*cogeremos*) стоїть лише в другій частині, тому *nos levantaremos* тут зайве; інфінітив не показує особи."
+    },
+    {
+      "id": "si-clauses-4",
+      "type": "choice",
+      "q": "Si no ___ hoy el trabajo, lo terminaré mañana.",
+      "options": [
+        "terminaré",
+        "terminar",
+        "termine",
+        "termino"
+      ],
+      "answer": 3,
+      "why": "Після *si* — *presente*: *Si no termino hoy*. *terminaré* правильне в результаті (*lo terminaré mañana*), але не в умові. *termine* — subjuntivo, *terminar* — інфінітив."
+    },
+    {
+      "id": "si-clauses-5",
+      "type": "choice",
+      "q": "—¿Vienes con nosotros? —___, claro.",
+      "options": [
+        "Sí",
+        "Si",
+        "Se",
+        "Sin"
+      ],
+      "answer": 0,
+      "why": "Це відповідь «так», тому *sí* зі знаком наголосу. *Si* без знака — «якщо»; *se* — займенник, *sin* — «без»."
+    },
+    {
+      "id": "si-clauses-6",
+      "type": "choice",
+      "q": "___ quieres, te ayudo con las maletas.",
+      "options": [
+        "Sí",
+        "Si",
+        "Su",
+        "Sin"
+      ],
+      "answer": 1,
+      "why": "«Якщо хочеш» — *si* без знака наголосу: *Si quieres, te ayudo.* *Sí* зі знаком — «так»; *su* — «його, її», *sin* — «без»."
+    },
+    {
+      "id": "si-clauses-7",
+      "type": "choice",
+      "q": "Si tienen hambre, los niños ___ comer fruta.",
+      "options": [
+        "puede",
+        "poder",
+        "pueden",
+        "puedes"
+      ],
+      "answer": 2,
+      "why": "У результаті може стояти *poder* + інфінітив. Підмет *los niños* — множина, тож *pueden*. *puede* — однина, *puedes* — «ти», *poder* — інфінітив."
+    },
+    {
+      "id": "si-clauses-8",
+      "type": "choice",
+      "q": "Si el autobús ___ tarde, perderemos el avión.",
+      "options": [
+        "llegará",
+        "llegar",
+        "llegue",
+        "llega"
+      ],
+      "answer": 3,
+      "why": "«Якщо автобус запізниться» — в іспанській *presente*: *Si el autobús llega tarde*. Futuro має лише результат, *perderemos*. *llegue* (subjuntivo) після умовного *si* не вживають."
+    },
+    {
+      "id": "si-clauses-9",
+      "type": "choice",
+      "q": "No sé si Ana tiene coche. ___ tiene coche, iremos a la playa.",
+      "options": [
+        "Si",
+        "Cuando",
+        "Sí",
+        "Porque"
+      ],
+      "answer": 0,
+      "why": "Мовець не знає, чи є машина, отже це умова: *Si tiene coche*. *Cuando* — «коли», про те, що точно буде, а *porque* називало б відому причину; *sí* зі знаком — «так»."
+    },
+    {
+      "id": "si-clauses-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Si Ana vendrá, haremos una paella.",
+        "Si Ana viene, haremos una paella.",
+        "Si Ana venir, haremos una paella.",
+        "Si Ana viene, hacer una paella."
+      ],
+      "answer": 1,
+      "why": "Схема — *si* + *presente*, далі futuro: *Si Ana viene, haremos una paella.* *vendrá* після *si* — калька з «якщо Ана прийде»; інфінітиви *venir* і *hacer* не можуть бути присудком."
+    },
+    {
+      "id": "si-clauses-11",
+      "type": "choice",
+      "q": "Si no entiendes algo, ___ a la profesora.",
+      "options": [
+        "preguntar",
+        "preguntando",
+        "pregunta",
+        "preguntado"
+      ],
+      "answer": 2,
+      "why": "Порада для «ти» — imperativo: *pregunta*. Інфінітив, gerundio і participio самі не передають поради «запитай»."
+    },
+    {
+      "id": "si-clauses-12",
+      "type": "choice",
+      "q": "Te ayudaré con la cena ___.",
+      "options": [
+        "si querrás",
+        "si querer",
+        "sí quieres",
+        "si quieres"
+      ],
+      "answer": 3,
+      "why": "Умова може стояти й другою, але час не змінюється: *si* + *presente*, *si quieres*. *querrás* — futuro, після «якщо» його немає; *sí* зі знаком — «так»."
+    },
+    {
+      "id": "si-clauses-13",
+      "type": "choice",
+      "q": "Si el domingo ___ buen tiempo, iremos a la playa.",
+      "options": [
+        "hace",
+        "hará",
+        "es",
+        "haga"
+      ],
+      "answer": 0,
+      "why": "Погода — *hacer*, а після *si* — *presente*: *Si hace buen tiempo*. *hará* — futuro, *haga* — subjuntivo, обидва після умовного *si* помилкові; *es buen tiempo* так про погоду не кажуть."
+    },
+    {
+      "id": "si-clauses-14",
+      "type": "fill",
+      "q": "Si Marta no ___ (venir) mañana, la llamaremos.",
+      "answer": [
+        "viene"
+      ],
+      "why": "Хоч ідеться про завтра, після *si* — *presente*: *viene*, а не *vendrá*. Futuro є в результаті: *la llamaremos*."
+    },
+    {
+      "id": "si-clauses-15",
+      "type": "fill",
+      "q": "Si ___ (vosotros, poder) salir antes, cogeréis el tren de las seis.",
+      "answer": [
+        "podéis"
+      ],
+      "why": "Умова — у *presente*: *si podéis*. У *vosotros* голосна *o* не змінюється: *puedo*, але *podéis*."
+    },
+    {
+      "id": "si-clauses-16",
+      "type": "fill",
+      "q": "Si estudias cada día, ___ (tú, aprobar) el examen.",
+      "answer": [
+        "aprobarás"
+      ],
+      "hint": "(futuro simple)",
+      "why": "У результаті про майбутнє — futuro: *aprobarás*. А от в умові лишається *presente*: *si estudias*."
+    },
+    {
+      "id": "si-clauses-17",
+      "type": "fill",
+      "q": "Si tienes frío, ___ (cerrar) la ventana.",
+      "answer": [
+        "cierra"
+      ],
+      "hint": "(tú, imperativo)",
+      "why": "Прохання до «ти» — imperativo: *cierra*, зі зміною *e → ie*, як у *cierras*."
+    },
+    {
+      "id": "si-clauses-18",
+      "type": "fill",
+      "q": "Si no ___ (yo, desayunar), siempre me duele la cabeza.",
+      "answer": [
+        "desayuno"
+      ],
+      "hint": "(presente)",
+      "why": "Це правило, яке справджується щоразу: в обох частинах *presente* — *Si no desayuno, me duele la cabeza.*"
+    },
+    {
+      "id": "si-clauses-19",
+      "type": "fill",
+      "q": "Si esta noche ___ (haber) un buen partido en la tele, lo veremos.",
+      "answer": [
+        "hay"
+      ],
+      "why": "Після *si* — *presente*, навіть про сьогоднішній вечір: *hay*, а не *habrá*."
+    },
+    {
+      "id": "si-clauses-20",
+      "type": "fill",
+      "q": "—¿Quieres café? —Claro que ___.",
+      "answer": [
+        "sí"
+      ],
+      "strict": true,
+      "hint": "(так)",
+      "why": "«Звісно, так» — *Claro que sí*, зі знаком наголосу. *si* без знака означає «якщо» або «чи»; тут рахується саме написання."
+    },
+    {
+      "id": "si-clauses-21",
+      "type": "order",
+      "words": [
+        "Si",
+        "llueve",
+        "me",
+        "quedo",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "Si llueve, me quedo en casa",
+        "Me quedo en casa si llueve"
+      ],
+      "hint": "Якщо йде дощ, я лишаюся вдома.",
+      "why": "Умова з *si* може стояти першою (тоді після неї кома) або другою. Обидві частини в *presente*, бо це звичка."
+    },
+    {
+      "id": "si-clauses-22",
+      "type": "order",
+      "words": [
+        "Si",
+        "tienes",
+        "hambre",
+        "come",
+        "algo"
+      ],
+      "answer": [
+        "Si tienes hambre, come algo",
+        "Come algo si tienes hambre"
+      ],
+      "hint": "Якщо ти голодний, з'їж щось.",
+      "why": "Умова — *si tienes hambre*, результат — imperativo *come*. Частини можна поміняти місцями."
+    },
+    {
+      "id": "si-clauses-23",
+      "type": "order",
+      "words": [
+        "Te",
+        "llamaré",
+        "si",
+        "llego",
+        "tarde"
+      ],
+      "answer": [
+        "Te llamaré si llego tarde",
+        "Si llego tarde, te llamaré"
+      ],
+      "hint": "Я зателефоную тобі, якщо запізнюся.",
+      "why": "Futuro *te llamaré* — у результаті, а після *si* — *presente*: *llego*, хоч українською «запізнюся»."
+    },
+    {
+      "id": "si-clauses-24",
+      "type": "order",
+      "words": [
+        "Si",
+        "quieres",
+        "podemos",
+        "ir",
+        "al",
+        "cine"
+      ],
+      "answer": [
+        "Si quieres, podemos ir al cine",
+        "Podemos ir al cine si quieres"
+      ],
+      "hint": "Якщо хочеш, можемо піти в кіно.",
+      "why": "Після *si* — *presente* *quieres*; у результаті — *poder* + інфінітив. Порядок частин вільний."
+    }
+  ]
+}

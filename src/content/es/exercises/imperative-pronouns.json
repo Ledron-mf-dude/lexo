@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "imperative-pronouns-1",
+      "type": "choice",
+      "q": "Pablo, ___ la verdad, por favor.",
+      "options": [
+        "dime",
+        "me di",
+        "me dice",
+        "dígame"
+      ],
+      "answer": 0,
+      "hint": "(скажи мені — tú)",
+      "why": "Прохання до друга: *di* + *me* одним словом — *dime*. У стверджувальному наказі займенник не може стояти попереду (*me di*); *me dice* — «він мені каже», не наказ; *dígame* — форма *usted*, а до Пабло звертаємося на ім'я й на «ти»."
+    },
+    {
+      "id": "imperative-pronouns-2",
+      "type": "choice",
+      "q": "Este vestido es muy bonito y barato. ¡___, Lucía!",
+      "options": [
+        "Cómpralo",
+        "Lo compra",
+        "Cómprala",
+        "Cómpralos"
+      ],
+      "answer": 0,
+      "hint": "(купи — tú)",
+      "why": "*el vestido* — чоловічий рід, однина, тому *lo*, і в наказі він приєднується в кінці: *Cómpralo*. *Lo compra* — «вона його купує»; *la* — жіночий рід, *los* — множина."
+    },
+    {
+      "id": "imperative-pronouns-3",
+      "type": "choice",
+      "q": "Pablo, son las ocho. ¡___!",
+      "options": [
+        "Levántate",
+        "Te levanta",
+        "Levántese",
+        "Levantaos"
+      ],
+      "answer": 0,
+      "hint": "(вставай — tú)",
+      "why": "*levantarse* у наказі для *tú*: *levanta* + *te* = *Levántate*. *Te levanta* — «він тебе піднімає»; *Levántese* — для *usted*; *Levantaos* — до кількох дітей чи друзів."
+    },
+    {
+      "id": "imperative-pronouns-4",
+      "type": "choice",
+      "q": "Buenos días, señor López. ___ aquí, por favor.",
+      "options": [
+        "Siéntese",
+        "Siéntate",
+        "Sentaos",
+        "Se sienta"
+      ],
+      "answer": 0,
+      "hint": "(сідайте — usted)",
+      "why": "До *señor López* — ввічлива форма *usted*: *siente* + *se* = *Siéntese*. *Siéntate* — на «ти», *Sentaos* — до кількох друзів, *Se sienta* — «він сідає», не наказ."
+    },
+    {
+      "id": "imperative-pronouns-5",
+      "type": "choice",
+      "q": "Niños, ___ las manos, vamos a comer.",
+      "options": [
+        "lavaos",
+        "lavados",
+        "lavadse",
+        "lávate"
+      ],
+      "answer": 0,
+      "hint": "(помийте собі — vosotros)",
+      "why": "*lavad* + *os*: перед *os* літера *-d* зникає — *lavaos*. *lavados* — participio («помиті»); у *lavadse* займенник третьої особи, а потрібен *os*; *lávate* — до однієї дитини."
+    },
+    {
+      "id": "imperative-pronouns-6",
+      "type": "choice",
+      "q": "Tengo una sorpresa. — ¿Qué es? ¡___!",
+      "options": [
+        "Dímelo",
+        "Dilome",
+        "Me lo di",
+        "Dímela"
+      ],
+      "answer": 0,
+      "hint": "(скажи мені це)",
+      "why": "Спочатку «кому» (*me*), потім «що» (*lo*), і все після дієслова: *di* + *me* + *lo*. *Dilome* має хибний порядок; *Me lo di* ставить займенники перед наказом; *la* не підходить: «це» як ціла думка — *lo*."
+    },
+    {
+      "id": "imperative-pronouns-7",
+      "type": "choice",
+      "q": "Esta maleta es de Marta. ___, por favor.",
+      "options": [
+        "Dásela",
+        "Dálela",
+        "Dáselo",
+        "Dalasé"
+      ],
+      "answer": 0,
+      "hint": "(віддай їй її)",
+      "why": "*le* + *la* → *se la*: *da* + *se* + *la* = *Dásela*. *Dálela* неможливе, бо двох займенників на *l-* поруч не буває; *Dáselo* не узгоджено з *la maleta*; у *Dalasé* хибний порядок."
+    },
+    {
+      "id": "imperative-pronouns-8",
+      "type": "choice",
+      "q": "Яке слово написано правильно?",
+      "options": [
+        "dímelo",
+        "dimelo",
+        "dimeló",
+        "di me lo"
+      ],
+      "answer": 0,
+      "why": "Наголос лишається на *di*, а це третій склад від кінця, тому потрібен знак: *dímelo*. *dimelo* без знака читали б із наголосом на *me*; *dimeló* позначає не той склад; займенники пишуться разом із наказом."
+    },
+    {
+      "id": "imperative-pronouns-9",
+      "type": "choice",
+      "q": "Яке слово написано правильно?",
+      "options": [
+        "dime",
+        "díme",
+        "dimé",
+        "di-me"
+      ],
+      "answer": 0,
+      "why": "*di* + *me* — два склади з наголосом на передостанньому, слово закінчується на голосну, тому знак не потрібен: *dime*. Він з'явиться лише з другим займенником — *dímelo*. Дефіса в іспанських наказах немає."
+    },
+    {
+      "id": "imperative-pronouns-10",
+      "type": "choice",
+      "q": "Carlos no sabe nada. ___ un mensaje, Ana.",
+      "options": [
+        "Escríbele",
+        "Le escribe",
+        "Escríbelo",
+        "Escríbese"
+      ],
+      "answer": 0,
+      "hint": "(напиши йому — tú)",
+      "why": "«Напиши йому»: непрямий додаток *le* приєднується до наказу — *Escríbele*. *Le escribe* — «вона йому пише»; *lo* — «його» як річ, а річ уже названо (*un mensaje*); *se* окремо замість *le* не вживають."
+    },
+    {
+      "id": "imperative-pronouns-11",
+      "type": "choice",
+      "q": "Marta, hace mucho frío. ___ el abrigo.",
+      "options": [
+        "Ponte",
+        "Ponse",
+        "Te pon",
+        "Poneos"
+      ],
+      "answer": 0,
+      "hint": "(одягни)",
+      "why": "*ponerse* для *tú*: коротка форма *pon* + *te* = *Ponte*. *Ponse* змішує *tú* і *se*; у *Te pon* займенник стоїть не на своєму місці; *Poneos* — до кількох людей, а Марта одна."
+    },
+    {
+      "id": "imperative-pronouns-12",
+      "type": "choice",
+      "q": "¿Las ventanas? ___, por favor, que hace calor.",
+      "options": [
+        "Ábrelas",
+        "Las abre",
+        "Ábrelos",
+        "Ábrela"
+      ],
+      "answer": 0,
+      "hint": "(відчини — tú)",
+      "why": "*las ventanas* — жіночий рід, множина, тому *las*, приєднане до *abre*: *Ábrelas*. *Las abre* — «він їх відчиняє»; *los* і *la* не узгоджені з *las ventanas*."
+    },
+    {
+      "id": "imperative-pronouns-13",
+      "type": "fill",
+      "q": "El café está en la mesa. ___ (tomar + lo) ahora, Pablo.",
+      "answer": [
+        "Tómalo"
+      ],
+      "hint": "(tú)",
+      "why": "Наказ для *tú* — *toma*, займенник *lo* (*el café*) додаємо в кінці. Наголос лишається на *to*, тому пишемо знак: *Tómalo*."
+    },
+    {
+      "id": "imperative-pronouns-14",
+      "type": "fill",
+      "q": "Ana, ___ (dar + me) tu número de teléfono, por favor.",
+      "answer": [
+        "dame"
+      ],
+      "hint": "(tú)",
+      "why": "*da* + *me* = *dame*, одним словом і без знака наголосу: складів лише два."
+    },
+    {
+      "id": "imperative-pronouns-15",
+      "type": "fill",
+      "q": "Señora, ___ (sentarse) aquí, por favor.",
+      "answer": [
+        "siéntese"
+      ],
+      "hint": "(usted)",
+      "why": "Форма *usted* від *sentarse*: *siente* + *se* = *siéntese*, зі зміною *e* → *ie* і знаком наголосу."
+    },
+    {
+      "id": "imperative-pronouns-16",
+      "type": "fill",
+      "q": "Chicos, ya es tarde. ¡___ (levantarse)!",
+      "answer": [
+        "Levantaos",
+        "Levántense"
+      ],
+      "hint": "(vosotros)",
+      "why": "*vosotros*: *levantad* + *os*, а *-d* зникає — *Levantaos*. У Латинській Америці сказали б *Levántense*."
+    },
+    {
+      "id": "imperative-pronouns-17",
+      "type": "fill",
+      "q": "Los deberes son para mañana. ___ (hacer + los) ahora, Pablo.",
+      "answer": [
+        "Hazlos"
+      ],
+      "hint": "(tú)",
+      "why": "*hacer* має коротку форму *haz*; *los deberes* → *los*: *Hazlos*. Знак наголосу не потрібен."
+    },
+    {
+      "id": "imperative-pronouns-18",
+      "type": "fill",
+      "q": "Es tu turno (черга), Lucía. ___ (lavarse) las manos.",
+      "answer": [
+        "Lávate"
+      ],
+      "hint": "(tú)",
+      "why": "*lava* + *te* = *Lávate*: руки свої, тому дієслово зворотне. Наголос на третьому складі від кінця — зі знаком."
+    },
+    {
+      "id": "imperative-pronouns-19",
+      "type": "fill",
+      "q": "Es un secreto, pero ___ (decir + me + lo), Ana.",
+      "answer": [
+        "dímelo"
+      ],
+      "hint": "(tú)",
+      "why": "Порядок «кому» + «що»: *di* + *me* + *lo* = *dímelo*. З двома займенниками знак наголосу обов'язковий."
+    },
+    {
+      "id": "imperative-pronouns-20",
+      "type": "fill",
+      "q": "Este regalo es para Pablo. ___ (dar + le + lo) tú, Ana.",
+      "answer": [
+        "Dáselo"
+      ],
+      "hint": "(tú)",
+      "why": "*le* перед *lo* стає *se*: *da* + *se* + *lo* = *Dáselo*. Форми *dálelo* немає."
+    },
+    {
+      "id": "imperative-pronouns-21",
+      "type": "order",
+      "words": [
+        "Dime",
+        "la",
+        "verdad",
+        "por",
+        "favor"
+      ],
+      "answer": [
+        "Dime la verdad por favor",
+        "Por favor dime la verdad"
+      ],
+      "hint": "Скажи мені правду, будь ласка.",
+      "why": "*dime* — одне слово: *di* + *me*. *por favor* стоїть у кінці або на початку."
+    },
+    {
+      "id": "imperative-pronouns-22",
+      "type": "order",
+      "words": [
+        "Ponte",
+        "el",
+        "abrigo"
+      ],
+      "answer": [
+        "Ponte el abrigo"
+      ],
+      "hint": "Одягни пальто.",
+      "why": "*ponerse* для *tú* — *ponte*, а одяг — з артиклем: *el abrigo*, не *tu abrigo*."
+    },
+    {
+      "id": "imperative-pronouns-23",
+      "type": "order",
+      "words": [
+        "Escríbeme",
+        "un",
+        "mensaje",
+        "mañana"
+      ],
+      "answer": [
+        "Escríbeme un mensaje mañana",
+        "Mañana escríbeme un mensaje",
+        "Escríbeme mañana un mensaje"
+      ],
+      "hint": "Напиши мені завтра повідомлення.",
+      "why": "Займенник *me* приєднаний до наказу: *escribe* + *me* = *escríbeme*. *mañana* може стояти на початку, після дієслова або в кінці."
+    },
+    {
+      "id": "imperative-pronouns-24",
+      "type": "order",
+      "words": [
+        "Siéntese",
+        "aquí",
+        "señora",
+        "García"
+      ],
+      "answer": [
+        "Siéntese aquí señora García",
+        "Señora García siéntese aquí"
+      ],
+      "hint": "Сідайте тут, пані Гарсія.",
+      "why": "*siéntese* — форма *usted* із *se* в кінці. Звертання може стояти на початку або в кінці."
+    }
+  ]
+}

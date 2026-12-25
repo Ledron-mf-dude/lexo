@@ -1,0 +1,299 @@
+{
+  "questions": [
+    {
+      "id": "polite-requests-1",
+      "type": "choice",
+      "q": "Entschuldigung, ___ Sie mir bitte helfen?",
+      "options": [
+        "könnten",
+        "konnten",
+        "könntest",
+        "hätten"
+      ],
+      "answer": 0,
+      "why": "Ввічливе прохання зараз — *könnten Sie*, з Umlaut. *konnten* — минуле («змогли»), *könntest* — форма для *du*, а після *hätten* інфінітив *helfen* не ставимо."
+    },
+    {
+      "id": "polite-requests-2",
+      "type": "choice",
+      "q": "Guten Tag, ich ___ gern ein Kilo Tomaten.",
+      "options": [
+        "hätte",
+        "hatte",
+        "würde",
+        "könnte"
+      ],
+      "answer": 0,
+      "why": "Замовляємо річ: *ich hätte gern* + Akkusativ. *hatte* — минуле «мав», а *würde* і *könnte* потребують інфінітива (*Ich würde gern … kaufen*)."
+    },
+    {
+      "id": "polite-requests-3",
+      "type": "choice",
+      "q": "Anna, ___ du bitte das Radio leiser machen?",
+      "options": [
+        "würdest",
+        "würden",
+        "würde",
+        "wurdest"
+      ],
+      "answer": 0,
+      "why": "До Анни звертаємося на «ти», тому *würdest du*. *würden* — для *Sie*, *würde* — для *ich / er*, а *wurdest* без Umlaut — минуле від *werden*."
+    },
+    {
+      "id": "polite-requests-4",
+      "type": "choice",
+      "q": "___ ich Sie kurz etwas fragen?",
+      "options": [
+        "Dürfte",
+        "Hätte",
+        "Würde",
+        "Dürften"
+      ],
+      "answer": 0,
+      "why": "Просимо дозволу — *Dürfte ich …?* («чи можна мені»). *Hätte* не поєднується тут з інфінітивом, *Würde ich* не питає про дозвіл, а *Dürften* — форма множини."
+    },
+    {
+      "id": "polite-requests-5",
+      "type": "choice",
+      "q": "Könnten Sie bitte ___?",
+      "options": [
+        "das Fenster öffnen",
+        "öffnen das Fenster",
+        "das Fenster zu öffnen",
+        "das Fenster öffnet"
+      ],
+      "answer": 0,
+      "why": "Після *könnten* інфінітив стоїть у самому кінці й без *zu*: *Könnten Sie bitte das Fenster öffnen?* *öffnet* — відмінена форма, а тут потрібен інфінітив."
+    },
+    {
+      "id": "polite-requests-6",
+      "type": "choice",
+      "q": "Ich hätte gern ___, bitte.",
+      "options": [
+        "einen Tee",
+        "ein Tee",
+        "einem Tee",
+        "einen Tee trinken"
+      ],
+      "answer": 0,
+      "why": "*Ich hätte gern* — «що?», Akkusativ: *der Tee* → *einen Tee*. *ein* — Nominativ, *einem* — Dativ, а інфінітив (*trinken*) буває з *würde*, не з *hätte*."
+    },
+    {
+      "id": "polite-requests-7",
+      "type": "choice",
+      "q": "Herr Weber, ___ bitte hier warten?",
+      "options": [
+        "würden Sie",
+        "würdest du",
+        "würdet ihr",
+        "wurden Sie"
+      ],
+      "answer": 0,
+      "why": "До пана Вебера звертаємося на «Ви»: *würden Sie … warten?* *würdest du* і *würdet ihr* — на «ти», *wurden* без Umlaut — минуле від *werden*."
+    },
+    {
+      "id": "polite-requests-8",
+      "type": "choice",
+      "q": "Яке прохання найввічливіше?",
+      "options": [
+        "Könnten Sie bitte die Tür zumachen?",
+        "Machen Sie die Tür zu!",
+        "Machen Sie bitte die Tür zu.",
+        "Können Sie die Tür zumachen?"
+      ],
+      "answer": 0,
+      "why": "*Könnten Sie bitte …?* — найввічливіша форма: Konjunktiv II разом із *bitte*. *Können Sie* — нейтральне, а *Machen Sie … zu* — імператив, і навіть із *bitte* він звучить пряміше."
+    },
+    {
+      "id": "polite-requests-9",
+      "type": "choice",
+      "q": "Gestern war ich krank. Ich ___ nicht zur Arbeit gehen.",
+      "options": [
+        "konnte",
+        "könnte",
+        "konntest",
+        "könnten"
+      ],
+      "answer": 0,
+      "why": "*Gestern* — минуле, тому без Umlaut: *ich konnte nicht* («не міг»). *könnte* означає «міг би» — про зараз; *konntest* — для *du*."
+    },
+    {
+      "id": "polite-requests-10",
+      "type": "choice",
+      "q": "Letztes Jahr ___ wir einen Hund.",
+      "options": [
+        "hatten",
+        "hätten",
+        "hätte",
+        "hatte"
+      ],
+      "answer": 0,
+      "why": "*Letztes Jahr* — минуле: *wir hatten*, без Umlaut. *hätten* — ввічлива форма про зараз (*Wir hätten gern…*); *hatte* — для *ich* і *er*."
+    },
+    {
+      "id": "polite-requests-11",
+      "type": "choice",
+      "q": "Чоловік у кафе каже: «Мені каву, будь ласка». Як це звучить ввічливо?",
+      "options": [
+        "Ich hätte gern einen Kaffee.",
+        "Ich hatte gern einen Kaffee.",
+        "Ich würde gern einen Kaffee.",
+        "Ich hätte gern ein Kaffee."
+      ],
+      "answer": 0,
+      "why": "*Ich hätte gern* + Akkusativ: *einen Kaffee*. *hatte* — минуле, *würde* без інфінітива неможливе, а *ein Kaffee* — Nominativ."
+    },
+    {
+      "id": "polite-requests-12",
+      "type": "choice",
+      "q": "Kinder, ___ ihr bitte leise sein?",
+      "options": [
+        "könntet",
+        "könntest",
+        "könnten",
+        "könnte"
+      ],
+      "answer": 0,
+      "why": "Кілька дітей — *ihr*, закінчення *-t*: *könntet ihr*. *könntest* — для *du*, *könnten* — для *Sie* і *wir*, *könnte* — для *ich / er*."
+    },
+    {
+      "id": "polite-requests-13",
+      "type": "fill",
+      "q": "Entschuldigung, ___ (können) Sie das bitte wiederholen?",
+      "answer": [
+        "könnten"
+      ],
+      "why": "Ввічлива форма для *Sie* — *könnten*, з Umlaut і *-en*. Інфінітив *wiederholen* — у кінці.",
+      "hint": "(ввічливо: чи не могли б)"
+    },
+    {
+      "id": "polite-requests-14",
+      "type": "fill",
+      "q": "Ich ___ (haben) gern zwei Brötchen, bitte.",
+      "answer": [
+        "hätte"
+      ],
+      "why": "Замовлення: *ich hätte gern*. *hatte* без Umlaut — минуле «мав».",
+      "hint": "(ввічливе замовлення)"
+    },
+    {
+      "id": "polite-requests-15",
+      "type": "fill",
+      "q": "Lukas, ___ (können) du mir bitte das Salz geben?",
+      "answer": [
+        "könntest"
+      ],
+      "why": "До Лукаса — на «ти»: *könntest du*, закінчення *-st*. Інфінітив *geben* — у кінці.",
+      "hint": "(ввічливо: чи не міг би)"
+    },
+    {
+      "id": "polite-requests-16",
+      "type": "fill",
+      "q": "___ (werden) Sie bitte kurz warten?",
+      "answer": [
+        "Würden"
+      ],
+      "why": "Ввічливе прохання з *würde*: для *Sie* — *würden*, а інфінітив *warten* іде в кінець.",
+      "hint": "(ввічливо, Konjunktiv II)"
+    },
+    {
+      "id": "polite-requests-17",
+      "type": "fill",
+      "q": "Wir ___ (haben) gern einen Tisch für vier Personen.",
+      "answer": [
+        "hätten"
+      ],
+      "why": "Ввічливе прохання від імені *wir* — *wir hätten gern* + Akkusativ: *einen Tisch*.",
+      "hint": "(ввічливо)"
+    },
+    {
+      "id": "polite-requests-18",
+      "type": "fill",
+      "q": "___ (dürfen) ich bitte Ihr Telefon benutzen?",
+      "answer": [
+        "Dürfte"
+      ],
+      "why": "Дуже ввічливе питання про дозвіл: *Dürfte ich …?* Форма для *ich* — *dürfte*, з Umlaut; *durfte* — минуле.",
+      "hint": "(ввічливо, Konjunktiv II)"
+    },
+    {
+      "id": "polite-requests-19",
+      "type": "fill",
+      "q": "Könntest du mich morgen um acht ___ (дзвонити)?",
+      "answer": [
+        "anrufen"
+      ],
+      "why": "Після *könntest* — інфінітив у кінці, і префікс не відривається: *anrufen*.",
+      "hint": "(an…)"
+    },
+    {
+      "id": "polite-requests-20",
+      "type": "order",
+      "words": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "bitte",
+        "helfen"
+      ],
+      "answer": [
+        "Könnten Sie mir bitte helfen",
+        "Könnten Sie mir helfen, bitte"
+      ],
+      "why": "Дієслово *könnten* — на початку питання, інфінітив *helfen* — у кінці, *bitte* — звичайно після займенника *mir*.",
+      "hint": "Чи не могли б Ви мені допомогти?"
+    },
+    {
+      "id": "polite-requests-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "hätte",
+        "gern",
+        "einen",
+        "Kaffee"
+      ],
+      "answer": [
+        "Ich hätte gern einen Kaffee",
+        "Einen Kaffee hätte ich gern"
+      ],
+      "why": "*hätte* — на другому місці, *gern* — після нього (чи після підмета), *einen Kaffee* — Akkusativ. Інфінітив не потрібен.",
+      "hint": "Мені, будь ласка, каву."
+    },
+    {
+      "id": "polite-requests-22",
+      "type": "order",
+      "words": [
+        "Würdest",
+        "du",
+        "bitte",
+        "das",
+        "Fenster",
+        "zumachen"
+      ],
+      "answer": [
+        "Würdest du bitte das Fenster zumachen",
+        "Würdest du das Fenster bitte zumachen",
+        "Würdest du das Fenster zumachen, bitte"
+      ],
+      "why": "*Würdest* — на початку, а інфінітив *zumachen* — разом і в самому кінці. *bitte* може стояти перед *das Fenster* або після нього.",
+      "hint": "Ти не міг би зачинити вікно?"
+    },
+    {
+      "id": "polite-requests-23",
+      "type": "order",
+      "words": [
+        "Dürfte",
+        "ich",
+        "Sie",
+        "etwas",
+        "fragen"
+      ],
+      "answer": [
+        "Dürfte ich Sie etwas fragen"
+      ],
+      "why": "*Dürfte ich* — ввічливе питання про дозвіл; додатки *Sie* та *etwas* — у середині, інфінітив *fragen* — у кінці.",
+      "hint": "Чи можна Вас дещо запитати?"
+    }
+  ]
+}

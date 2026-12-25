@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "impersonal-se-1",
+      "type": "choice",
+      "q": "En este restaurante se ___ muy bien.",
+      "options": [
+        "come",
+        "comen",
+        "comer",
+        "comes"
+      ],
+      "answer": 0,
+      "why": "Йдеться про людей загалом, речі-підмета в реченні немає, тому *se* + однина: *se come bien* — «тут смачно годують». *comen* — множина, *comes* — «ти», *comer* — інфінітив."
+    },
+    {
+      "id": "impersonal-se-2",
+      "type": "choice",
+      "q": "En Argentina se ___ español.",
+      "options": [
+        "hablan",
+        "habla",
+        "hablar",
+        "hablas"
+      ],
+      "answer": 1,
+      "why": "*Español* — однина, отже *se habla*. *hablan* без *se* теж можна сказати (*hablan español*), але *se hablan* потребує множини, наприклад *dos lenguas*."
+    },
+    {
+      "id": "impersonal-se-3",
+      "type": "choice",
+      "q": "¿Cómo ___ «дякую» en español?",
+      "options": [
+        "se dicen",
+        "se decir",
+        "se dice",
+        "es dicho"
+      ],
+      "answer": 2,
+      "why": "Запитуємо, як кажуть загалом: *¿Cómo se dice…?* Одне слово — однина, тому не *se dicen*; *decir* — інфінітив, а *es dicho* — калька пасиву."
+    },
+    {
+      "id": "impersonal-se-4",
+      "type": "choice",
+      "q": "En esta calle ___ dos pisos.",
+      "options": [
+        "se vende",
+        "venden se",
+        "se vender",
+        "se venden"
+      ],
+      "answer": 3,
+      "why": "Дієслово узгоджується з річчю: *dos pisos* — множина, отже *se venden*. *se vende* — для однієї квартири: *se vende piso*. *se* стоїть перед дієсловом."
+    },
+    {
+      "id": "impersonal-se-5",
+      "type": "choice",
+      "q": "En este bar no ___ fumar.",
+      "options": [
+        "se puede",
+        "se pueden",
+        "puede se",
+        "se poder"
+      ],
+      "answer": 0,
+      "why": "«Не можна» — *no se puede* + інфінітив, завжди однина, бо *fumar* — дія, а не кілька речей. *se* стоїть перед *puede*, після *no*."
+    },
+    {
+      "id": "impersonal-se-6",
+      "type": "choice",
+      "q": "En verano la gente ___ a la playa.",
+      "options": [
+        "van",
+        "va",
+        "vas",
+        "ir"
+      ],
+      "answer": 1,
+      "why": "*La gente* — іменник в однині, хоч українською «люди йдуть»: *la gente va*. *van* було б із *las personas*."
+    },
+    {
+      "id": "impersonal-se-7",
+      "type": "choice",
+      "q": "___ que mañana va a nevar.",
+      "options": [
+        "Se dicen",
+        "La gente dicen",
+        "Dicen",
+        "Dicen se"
+      ],
+      "answer": 2,
+      "why": "«Кажуть, що» — третя особа множини без підмета: *Dicen que…* Із *se* перед *que* потрібна однина (*Se dice que*), а *la gente* теж вимагає однини."
+    },
+    {
+      "id": "impersonal-se-8",
+      "type": "choice",
+      "q": "Primero ___ las patatas y después se fríen.",
+      "options": [
+        "se corta",
+        "se cortar",
+        "cortan se",
+        "se cortan"
+      ],
+      "answer": 3,
+      "why": "У рецептах дієслово узгоджується з продуктом: *las patatas* — *se cortan*, як і далі *se fríen*. *se corta* — для однини, наприклад *el pan*."
+    },
+    {
+      "id": "impersonal-se-9",
+      "type": "choice",
+      "q": "¿Cómo ___ tu apellido?",
+      "options": [
+        "se escribe",
+        "se escriben",
+        "escribe se",
+        "es escribe"
+      ],
+      "answer": 0,
+      "why": "*Tu apellido* — однина: *¿Cómo se escribe tu apellido?* *se escriben* — для кількох слів; *se* стоїть перед дієсловом, а *es* тут зайве."
+    },
+    {
+      "id": "impersonal-se-10",
+      "type": "choice",
+      "q": "___ camareros para el verano.",
+      "options": [
+        "Se busca",
+        "Se buscan",
+        "Buscan se",
+        "Se buscar"
+      ],
+      "answer": 1,
+      "why": "Оголошення: *camareros* — множина, тому *Se buscan camareros*. *Se busca* — для одного: *Se busca camarero*."
+    },
+    {
+      "id": "impersonal-se-11",
+      "type": "choice",
+      "q": "У якому реченні «se» означає «люди загалом»?",
+      "options": [
+        "Ana se levanta a las siete.",
+        "Los niños se lavan las manos.",
+        "Aquí se vive tranquilo.",
+        "Mi hermana se llama Marta."
+      ],
+      "answer": 2,
+      "why": "*Aquí se vive tranquilo* — «тут живеться спокійно», хто саме — не важливо. В інших реченнях є конкретна людина, а *se* належить до зворотного дієслова."
+    },
+    {
+      "id": "impersonal-se-12",
+      "type": "choice",
+      "q": "En España ___ más tarde que en Ucrania.",
+      "options": [
+        "se cenan",
+        "cenarse",
+        "es cena",
+        "se cena"
+      ],
+      "answer": 3,
+      "why": "Вечеряють люди загалом, речі-підмета немає — *se* + однина: *se cena*. *cenarse* — інфінітив, *es cena* — не присудок цього речення."
+    },
+    {
+      "id": "impersonal-se-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "En este hotel se habla inglés.",
+        "En este hotel es habla inglés.",
+        "En este hotel habla se inglés.",
+        "En este hotel se hablar inglés."
+      ],
+      "answer": 0,
+      "why": "*Se* + дієслово в третій особі: *se habla inglés*. Замість *se* не можна поставити *es*, *se* не йде після особової форми, а інфінітив *hablar* не є присудком."
+    },
+    {
+      "id": "impersonal-se-14",
+      "type": "fill",
+      "q": "En España se ___ (comer) entre las dos y las tres.",
+      "answer": [
+        "come"
+      ],
+      "hint": "(presente)",
+      "why": "Люди загалом, без речі-підмета: *se come* — «обідають». Дієслово в однині."
+    },
+    {
+      "id": "impersonal-se-15",
+      "type": "fill",
+      "q": "En esta tienda se ___ (vender) libros antiguos.",
+      "answer": [
+        "venden"
+      ],
+      "hint": "(presente)",
+      "why": "*Libros antiguos* — множина, тому *se venden*. Дієслово узгоджується з тим, що продають."
+    },
+    {
+      "id": "impersonal-se-16",
+      "type": "fill",
+      "q": "Aquí se ___ (vender) pan todos los días.",
+      "answer": [
+        "vende"
+      ],
+      "hint": "(presente)",
+      "why": "*Pan* — однина, тож *se vende pan*. Слова *todos los días* лише кажуть, коли."
+    },
+    {
+      "id": "impersonal-se-17",
+      "type": "fill",
+      "q": "¿Cómo ___ escribe esta palabra?",
+      "answer": [
+        "se"
+      ],
+      "hint": "(як пишеться)",
+      "why": "«Як пишеться» — безособове *¿Cómo se escribe?* *Se* стоїть перед дієсловом."
+    },
+    {
+      "id": "impersonal-se-18",
+      "type": "fill",
+      "q": "En mi barrio la gente ___ (ser) muy amable.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(presente)",
+      "why": "*La gente* — однина жіночого роду: *la gente es amable*, хоч українською «люди привітні»."
+    },
+    {
+      "id": "impersonal-se-19",
+      "type": "fill",
+      "q": "Primero se ___ (lavar) los tomates.",
+      "answer": [
+        "lavan"
+      ],
+      "hint": "(рецепт, presente)",
+      "why": "Узгоджуємо з *los tomates*: множина — *se lavan*. В українському рецепті тут «миємо» або «помити»."
+    },
+    {
+      "id": "impersonal-se-20",
+      "type": "fill",
+      "q": "En la tele ___ (decir) que va a llover.",
+      "answer": [
+        "dicen"
+      ],
+      "hint": "(кажуть: «вони», presente)",
+      "why": "Третя особа множини без підмета — «кажуть»: *dicen que*. Займенник *ellos* не ставлять, бо невідомо, хто саме."
+    },
+    {
+      "id": "impersonal-se-21",
+      "type": "order",
+      "words": [
+        "Aquí",
+        "no",
+        "se",
+        "puede",
+        "nadar"
+      ],
+      "answer": [
+        "Aquí no se puede nadar",
+        "No se puede nadar aquí"
+      ],
+      "hint": "Тут не можна плавати.",
+      "why": "*No* стоїть перед *se*, далі *puede* + інфінітив. Слово *aquí* — на початку або в кінці."
+    },
+    {
+      "id": "impersonal-se-22",
+      "type": "order",
+      "words": [
+        "En",
+        "esta",
+        "ciudad",
+        "se",
+        "vive",
+        "muy",
+        "bien"
+      ],
+      "answer": [
+        "En esta ciudad se vive muy bien",
+        "Se vive muy bien en esta ciudad"
+      ],
+      "hint": "У цьому місті дуже добре живеться.",
+      "why": "*Se vive* — однина, бо йдеться про людей загалом. Місце може стояти на початку або в кінці."
+    },
+    {
+      "id": "impersonal-se-23",
+      "type": "order",
+      "words": [
+        "Cómo",
+        "se",
+        "dice",
+        "esto",
+        "en",
+        "español"
+      ],
+      "answer": [
+        "Cómo se dice esto en español",
+        "Cómo se dice en español esto"
+      ],
+      "hint": "Як це сказати іспанською?",
+      "why": "*¿Cómo se dice…?* — готове питання: *se* перед дієсловом, *esto* після нього."
+    },
+    {
+      "id": "impersonal-se-24",
+      "type": "order",
+      "words": [
+        "Se",
+        "venden",
+        "pisos",
+        "en",
+        "el",
+        "centro"
+      ],
+      "answer": [
+        "Se venden pisos en el centro",
+        "En el centro se venden pisos"
+      ],
+      "hint": "Продаються квартири в центрі.",
+      "why": "*Pisos* — множина, тому *se venden*. Місце можна винести на початок."
+    }
+  ]
+}

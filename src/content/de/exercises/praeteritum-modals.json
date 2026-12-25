@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "praeteritum-modals-1",
+      "type": "choice",
+      "q": "Ich ___ gestern nicht kommen, ich war krank.",
+      "options": [
+        "konnte",
+        "könnte",
+        "konntet",
+        "kann"
+      ],
+      "answer": 0,
+      "why": "Ідеться про вчора: «не міг» — *konnte*, без умлаута. *könnte* — «міг би», *konntet* — форма для *ihr*, *kann* — теперішній час."
+    },
+    {
+      "id": "praeteritum-modals-2",
+      "type": "choice",
+      "q": "Lukas ___ am Samstag lange arbeiten.",
+      "options": [
+        "musste",
+        "musstet",
+        "müsst",
+        "mussten"
+      ],
+      "answer": 0,
+      "why": "*er / sie / es* у Präteritum не має *-t*: *er musste*. *musstet* — для *ihr*, *mussten* — множина, *müsst* — теперішній час для *ihr*."
+    },
+    {
+      "id": "praeteritum-modals-3",
+      "type": "choice",
+      "q": "Gestern ___ ich ins Kino gehen, aber es gab keine Karten mehr.",
+      "options": [
+        "wollte",
+        "möchte",
+        "will",
+        "wolltest"
+      ],
+      "answer": 0,
+      "why": "«Хотів» про минуле — *wollte*: у *möchten* минулого часу немає. *möchte* і *will* — про теперішнє, *wolltest* — для *du*."
+    },
+    {
+      "id": "praeteritum-modals-4",
+      "type": "choice",
+      "q": "Am Sonntag hatte ich frei. Ich ___ nicht arbeiten.",
+      "options": [
+        "musste",
+        "durfte",
+        "müsste",
+        "musstest"
+      ],
+      "answer": 0,
+      "why": "Вихідний — потреби не було, «не треба було»: *musste nicht*. *durfte nicht* означало б заборону, а про неї тут немає мови; *müsste* — не минуле, *musstest* — для *du*.",
+      "hint": "(не треба було)"
+    },
+    {
+      "id": "praeteritum-modals-5",
+      "type": "choice",
+      "q": "Im Krankenhaus ___ wir nicht rauchen. Das war verboten.",
+      "options": [
+        "durften",
+        "mussten",
+        "durfte",
+        "dürfen"
+      ],
+      "answer": 0,
+      "why": "*Das war verboten* — заборона в минулому: «не можна було» — *durften nicht*. *mussten nicht* — «не треба було», *durfte* — не для *wir*, *dürfen* — теперішній час."
+    },
+    {
+      "id": "praeteritum-modals-6",
+      "type": "choice",
+      "q": "___ du gestern gut schlafen?",
+      "options": [
+        "Konntest",
+        "Konntet",
+        "Könntest",
+        "Konnte"
+      ],
+      "answer": 0,
+      "why": "Для *du* — *-test*: *konntest*. *Konntet* — для *ihr*, *Konnte* — для *ich / er*, а *Könntest* з умлаутом означає «чи міг би ти», що не поєднується з *gestern*."
+    },
+    {
+      "id": "praeteritum-modals-7",
+      "type": "choice",
+      "q": "Wir haben den Bus nicht bekommen und ___ zu Fuß gehen.",
+      "options": [
+        "mussten",
+        "müssen",
+        "musstet",
+        "musste"
+      ],
+      "answer": 0,
+      "why": "Розповідь про минуле, підмет *wir*: *mussten*. *müssen* — теперішній час, *musstet* — для *ihr*, *musste* — для *ich / er*."
+    },
+    {
+      "id": "praeteritum-modals-8",
+      "type": "choice",
+      "q": "Meine Tochter ___ schon mit vier Jahren schwimmen. Heute ist sie zwanzig.",
+      "options": [
+        "konnte",
+        "könnte",
+        "kann",
+        "konnten"
+      ],
+      "answer": 0,
+      "why": "«Уміла» в минулому — *konnte*. Доньці вже двадцять, тому *kann* з *mit vier Jahren* не підходить; *könnte* — «могла б», *konnten* — множина."
+    },
+    {
+      "id": "praeteritum-modals-9",
+      "type": "choice",
+      "q": "Der Chef hat gestern angerufen: Ich ___ sofort ins Büro kommen.",
+      "options": [
+        "sollte",
+        "sollt",
+        "solltest",
+        "sollten"
+      ],
+      "answer": 0,
+      "why": "Хтось сказав, що треба зробити, — *sollen*; для *ich* у Präteritum — *sollte*. *sollt* — теперішній час для *ihr*, *solltest* — для *du*, *sollten* — множина."
+    },
+    {
+      "id": "praeteritum-modals-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ihr konntet gestern nicht mitkommen.",
+        "Ihr konnte gestern nicht mitkommen.",
+        "Ihr konntet nicht mitkommen gestern mit.",
+        "Ihr könntet gestern nicht mitkommt."
+      ],
+      "answer": 0,
+      "why": "Для *ihr* — *konntet*, інфінітив *mitkommen* — цілим у самому кінці. *konnte* — для *ich / er*; *mitkommt* — не інфінітив, а префікс *mit* двічі не ставлять.",
+      "hint": "Ви не змогли вчора піти з нами."
+    },
+    {
+      "id": "praeteritum-modals-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Er wollte Arzt werden.",
+        "Er wolltet Arzt werden.",
+        "Er wollte werden Arzt.",
+        "Er möchtete Arzt werden."
+      ],
+      "answer": 0,
+      "why": "*er wollte* — без *-t*, а інфінітив *werden* — у кінці. *wolltet* — для *ihr*, форми *möchtete* немає.",
+      "hint": "Він хотів стати лікарем."
+    },
+    {
+      "id": "praeteritum-modals-12",
+      "type": "choice",
+      "q": "Als Kind ___ ich keinen Kaffee trinken. Meine Eltern haben es verboten.",
+      "options": [
+        "durfte",
+        "musste",
+        "dürfte",
+        "durften"
+      ],
+      "answer": 0,
+      "why": "Батьки заборонили — «не можна було», тобто *durfte* + *keinen*. *musste keinen* — «не треба було», *dürfte* — не минуле, *durften* — множина."
+    },
+    {
+      "id": "praeteritum-modals-13",
+      "type": "fill",
+      "q": "Wir ___ (wollen) letztes Jahr nach Wien fahren.",
+      "answer": [
+        "wollten"
+      ],
+      "why": "*wollen* у Präteritum для *wir*: *woll- + -te- + -n* = *wollten*."
+    },
+    {
+      "id": "praeteritum-modals-14",
+      "type": "fill",
+      "q": "Warum ___ (können) ihr gestern nicht kommen?",
+      "answer": [
+        "konntet"
+      ],
+      "why": "Для *ihr* — *-tet*: *konntet*, без умлаута. *könntet* означало б «могли б»."
+    },
+    {
+      "id": "praeteritum-modals-15",
+      "type": "fill",
+      "q": "Ich ___ (müssen) gestern zum Arzt gehen.",
+      "answer": [
+        "musste"
+      ],
+      "why": "*müssen* втрачає умлаут: *ich musste*. *gestern* показує, що це минуле."
+    },
+    {
+      "id": "praeteritum-modals-16",
+      "type": "fill",
+      "q": "Früher ___ (dürfen) man hier parken, heute ist es verboten.",
+      "answer": [
+        "durfte"
+      ],
+      "why": "*man* — третя особа однини: *durfte*, без *-t* і без умлаута. *Früher* вказує на минуле."
+    },
+    {
+      "id": "praeteritum-modals-17",
+      "type": "fill",
+      "q": "Du ___ (sollen) doch gestern anrufen! Warum hast du es vergessen?",
+      "answer": [
+        "solltest"
+      ],
+      "why": "Була домовленість, що ти подзвониш: *sollen* у Präteritum для *du* — *solltest*."
+    },
+    {
+      "id": "praeteritum-modals-18",
+      "type": "fill",
+      "q": "Gestern ___ ich ein neues Handy kaufen, aber es war zu teuer.",
+      "answer": [
+        "wollte"
+      ],
+      "why": "«Хотів» — *wollte*: *möchte* не має минулого часу, тому тут не підходить.",
+      "hint": "(я хотів)"
+    },
+    {
+      "id": "praeteritum-modals-19",
+      "type": "fill",
+      "q": "Meine Eltern ___ (können) früher gut tanzen.",
+      "answer": [
+        "konnten"
+      ],
+      "why": "*Meine Eltern* = *sie* (вони), тому *konnten*; «уміли» — теж *können*."
+    },
+    {
+      "id": "praeteritum-modals-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "konnte",
+        "gestern",
+        "nicht",
+        "schlafen"
+      ],
+      "answer": [
+        "Ich konnte gestern nicht schlafen",
+        "Gestern konnte ich nicht schlafen"
+      ],
+      "why": "*konnte* — на другому місці, *nicht* — перед інфінітивом, *schlafen* — у кінці. З *Gestern* на початку підмет іде після *konnte*.",
+      "hint": "Учора я не міг спати."
+    },
+    {
+      "id": "praeteritum-modals-21",
+      "type": "order",
+      "words": [
+        "Musstest",
+        "du",
+        "am",
+        "Samstag",
+        "arbeiten"
+      ],
+      "answer": [
+        "Musstest du am Samstag arbeiten"
+      ],
+      "why": "У питанні *musstest* — на початку, інфінітив *arbeiten* — у кінці. Підмет — *du*, а не «тобі».",
+      "hint": "Тобі треба було працювати в суботу?"
+    },
+    {
+      "id": "praeteritum-modals-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "wollten",
+        "euch",
+        "nicht",
+        "stören"
+      ],
+      "answer": [
+        "Wir wollten euch nicht stören"
+      ],
+      "why": "*wollten* — на другому місці; займенник *euch* стоїть перед *nicht*, а інфінітив *stören* — останній.",
+      "hint": "Ми не хотіли вам заважати."
+    },
+    {
+      "id": "praeteritum-modals-23",
+      "type": "order",
+      "words": [
+        "Warum",
+        "durftest",
+        "du",
+        "nicht",
+        "mitkommen"
+      ],
+      "answer": [
+        "Warum durftest du nicht mitkommen"
+      ],
+      "why": "«Не можна було» — *durfte nicht*; для *du* — *durftest*. *mitkommen* після модального стоїть цілим у кінці.",
+      "hint": "Чому тобі не можна було піти з нами?"
+    },
+    {
+      "id": "praeteritum-modals-24",
+      "type": "order",
+      "words": [
+        "Als",
+        "Kind",
+        "mochte",
+        "ich",
+        "keinen",
+        "Fisch"
+      ],
+      "answer": [
+        "Als Kind mochte ich keinen Fisch",
+        "Ich mochte als Kind keinen Fisch"
+      ],
+      "why": "*mochte* — Präteritum від *mögen* — стоїть на другому місці, після *Als Kind* або після підмета.",
+      "hint": "У дитинстві я не любив риби."
+    }
+  ]
+}

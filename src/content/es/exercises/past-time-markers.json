@@ -1,0 +1,307 @@
+{
+  "questions": [
+    {
+      "id": "past-time-markers-1",
+      "type": "choice",
+      "q": "Compré este ordenador ___.",
+      "options": [
+        "hace dos años",
+        "dos años hace",
+        "hacen dos años",
+        "hace dos año"
+      ],
+      "answer": 0,
+      "why": "«Два роки тому» — *hace* перед часом: *hace dos años*. *dos años hace* копіює український порядок; *hace* не має множини, а після *dos* іменник стоїть у множині — *años*."
+    },
+    {
+      "id": "past-time-markers-2",
+      "type": "choice",
+      "q": "___ fui a un concierto con mis amigos.",
+      "options": [
+        "En el viernes pasado",
+        "El viernes pasado",
+        "El viernes pasada",
+        "Mañana"
+      ],
+      "answer": 1,
+      "why": "«Минулої п'ятниці» — *el viernes pasado*: з артиклем і без *en*. *viernes* чоловічого роду, тому не *pasada*; *mañana* — «завтра», а *fui* — минуле."
+    },
+    {
+      "id": "past-time-markers-3",
+      "type": "choice",
+      "q": "La semana ___ tuvimos tres exámenes.",
+      "options": [
+        "pasado",
+        "pasó",
+        "pasada",
+        "pasadas"
+      ],
+      "answer": 2,
+      "why": "*La semana* — жіночий рід, однина, тому *pasada*. *pasado* — для *el mes, el año*; *pasó* — дієслово («минув»), *pasadas* — множина."
+    },
+    {
+      "id": "past-time-markers-4",
+      "type": "choice",
+      "q": "Mis padres se casaron en mayo ___ 1995.",
+      "options": [
+        "en",
+        "a",
+        "el",
+        "de"
+      ],
+      "answer": 3,
+      "why": "Між місяцем і роком стоїть *de*: *en mayo de 1995*. Прийменник *en* уже є перед місяцем, другий раз він не потрібен; *a* і *el* тут не вживають."
+    },
+    {
+      "id": "past-time-markers-5",
+      "type": "choice",
+      "q": "Estábamos en la playa y ___ empezó a llover.",
+      "options": [
+        "de repente",
+        "por repente",
+        "repente",
+        "en repente"
+      ],
+      "answer": 0,
+      "why": "«Раптом» — сталий вираз *de repente*, лише з прийменником *de*. Решта варіантів не існує."
+    },
+    {
+      "id": "past-time-markers-6",
+      "type": "choice",
+      "q": "El sábado llegamos a Málaga muy tarde. ___ fuimos a la playa.",
+      "options": [
+        "Mañana",
+        "Al día siguiente",
+        "El día que viene",
+        "Al día que viene"
+      ],
+      "answer": 1,
+      "why": "У розповіді про минуле «наступного дня» — *al día siguiente*. *Mañana* рахують від сьогодні, і воно вимагає майбутнього часу; *el día que viene* — теж про майбутнє, а *al día que viene* не кажуть зовсім."
+    },
+    {
+      "id": "past-time-markers-7",
+      "type": "choice",
+      "q": "Viví en Bilbao ___ y después volví a Ucrania.",
+      "options": [
+        "durante de tres años",
+        "en tres años",
+        "durante tres años",
+        "durante tres año"
+      ],
+      "answer": 2,
+      "why": "Скільки тривала закінчена дія — *durante tres años* або просто *tres años*. Після *durante* немає *de*; *en tres años* означає «за три роки» і з *vivir* не пасує; після *tres* — множина *años*."
+    },
+    {
+      "id": "past-time-markers-8",
+      "type": "choice",
+      "q": "Esperamos una hora y ¡___ llegó el autobús!",
+      "options": [
+        "en final",
+        "de fin",
+        "por final",
+        "por fin"
+      ],
+      "answer": 3,
+      "why": "Довго чекали — «нарешті», *por fin*. *en final*, *de fin* і *por final* так не кажуть. Інший сталий вираз, *al final*, означає «зрештою»."
+    },
+    {
+      "id": "past-time-markers-9",
+      "type": "choice",
+      "q": "___ la cena vimos una película.",
+      "options": [
+        "Después de",
+        "Después",
+        "Luego",
+        "Más tarde"
+      ],
+      "answer": 0,
+      "why": "Перед іменником «після» — *después de*: *después de la cena*. *Después, luego* і *más tarde* означають «потім» і приєднати іменник не можуть."
+    },
+    {
+      "id": "past-time-markers-10",
+      "type": "choice",
+      "q": "Ayer no dormí en casa: ___ dormí en un hotel.",
+      "options": [
+        "mañana",
+        "anoche",
+        "la semana que viene",
+        "al lunes pasado"
+      ],
+      "answer": 1,
+      "why": "Ніч після вчорашнього дня — *anoche*. *mañana* — «завтра», *la semana que viene* — «наступного тижня», а *al lunes pasado* неправильно: кажуть *el lunes pasado*."
+    },
+    {
+      "id": "past-time-markers-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Nací en 1998 año.",
+        "Nací en año 1998.",
+        "Nací en 1998.",
+        "Nací 1998."
+      ],
+      "answer": 2,
+      "why": "Рік називаємо з *en*: *en 1998*. Слово *año* можливе лише перед числом і з артиклем: *en el año 1998*. Без *en* речення теж неправильне."
+    },
+    {
+      "id": "past-time-markers-12",
+      "type": "choice",
+      "q": "Primero fuimos al museo y ___ comimos en un restaurante.",
+      "options": [
+        "después de",
+        "hace",
+        "pasado",
+        "luego"
+      ],
+      "answer": 3,
+      "why": "Після *primero* («спочатку») іде *luego* — «потім». *después de* потребує іменника або інфінітива (*después de la cena*), а тут *comimos*; *hace* потребує проміжку часу (*hace una hora*), *pasado* — іменника (*el mes pasado*)."
+    },
+    {
+      "id": "past-time-markers-13",
+      "type": "fill",
+      "q": "Marta llamó ___ una hora, pero tú no estabas.",
+      "answer": [
+        "hace"
+      ],
+      "hint": "(годину тому)",
+      "why": "«Годину тому» — *hace una hora*. *hace* стоїть перед часом і не змінюється."
+    },
+    {
+      "id": "past-time-markers-14",
+      "type": "fill",
+      "q": "El mes ___ mi hermano encontró trabajo.",
+      "answer": [
+        "pasado"
+      ],
+      "hint": "(минулого місяця)",
+      "why": "*El mes* — чоловічий рід, тому *pasado*: «минулого місяця». З *la semana* було б *pasada*."
+    },
+    {
+      "id": "past-time-markers-15",
+      "type": "fill",
+      "q": "___ cenamos en casa de Ana y volvimos a las doce de la noche.",
+      "answer": [
+        "Anoche"
+      ],
+      "hint": "(учора ввечері, одне слово)",
+      "why": "«Учора ввечері» одним словом — *anoche*. Воно стоїть без артикля і без прийменника."
+    },
+    {
+      "id": "past-time-markers-16",
+      "type": "fill",
+      "q": "Hoy es miércoles. ___, el lunes, tuve un examen.",
+      "answer": [
+        "Anteayer",
+        "Antes de ayer"
+      ],
+      "hint": "(позавчора)",
+      "why": "Понеділок від середи — це «позавчора»: *anteayer*, або трьома словами *antes de ayer*."
+    },
+    {
+      "id": "past-time-markers-17",
+      "type": "fill",
+      "q": "Mi abuela nació ___ 1945.",
+      "answer": [
+        "en"
+      ],
+      "why": "Рік — з прийменником *en*: *en 1945*. Слово *año* не потрібне."
+    },
+    {
+      "id": "past-time-markers-18",
+      "type": "fill",
+      "q": "Primero hicimos la compra y ___ preparamos la cena.",
+      "answer": [
+        "después",
+        "luego",
+        "más tarde"
+      ],
+      "hint": "(потім)",
+      "why": "Друга подія після *primero* — *después*, *luego* або *más tarde*."
+    },
+    {
+      "id": "past-time-markers-19",
+      "type": "fill",
+      "q": "Vivimos en Valencia ___ cinco años y en 2020 volvimos a Bilbao.",
+      "answer": [
+        "durante"
+      ],
+      "hint": "(протягом)",
+      "why": "Дія тривала п'ять років і закінчилася — *durante cinco años*. *hace cinco años* означало б «п'ять років тому»."
+    },
+    {
+      "id": "past-time-markers-20",
+      "type": "order",
+      "words": [
+        "Hace",
+        "tres",
+        "días",
+        "fui",
+        "al",
+        "médico"
+      ],
+      "answer": [
+        "Hace tres días fui al médico",
+        "Fui al médico hace tres días",
+        "Fui hace tres días al médico"
+      ],
+      "hint": "Три дні тому я ходив до лікаря.",
+      "why": "«Три дні тому» — *hace tres días*, *hace* завжди перед часом. Весь вираз може стояти на початку або в кінці."
+    },
+    {
+      "id": "past-time-markers-21",
+      "type": "order",
+      "words": [
+        "El",
+        "año",
+        "pasado",
+        "viajamos",
+        "a",
+        "México"
+      ],
+      "answer": [
+        "El año pasado viajamos a México",
+        "Viajamos a México el año pasado",
+        "Viajamos el año pasado a México"
+      ],
+      "hint": "Минулого року ми їздили до Мексики.",
+      "why": "*El año pasado* — з артиклем і без *en*. Вираз часу можна поставити на початок або далі."
+    },
+    {
+      "id": "past-time-markers-22",
+      "type": "order",
+      "words": [
+        "De",
+        "repente",
+        "empezó",
+        "a",
+        "llover"
+      ],
+      "answer": [
+        "De repente empezó a llover",
+        "Empezó a llover de repente",
+        "Empezó de repente a llover"
+      ],
+      "hint": "Раптом почався дощ.",
+      "why": "*De repente* найчастіше відкриває речення, але може стояти й далі. *empezar a* + інфінітив — «почати»."
+    },
+    {
+      "id": "past-time-markers-23",
+      "type": "order",
+      "words": [
+        "Al",
+        "día",
+        "siguiente",
+        "volvimos",
+        "a",
+        "casa"
+      ],
+      "answer": [
+        "Al día siguiente volvimos a casa",
+        "Volvimos a casa al día siguiente",
+        "Volvimos al día siguiente a casa"
+      ],
+      "hint": "Наступного дня ми повернулися додому.",
+      "why": "У розповіді «наступного дня» — *al día siguiente*: *a + el = al*."
+    }
+  ]
+}

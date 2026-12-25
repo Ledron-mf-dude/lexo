@@ -1,0 +1,316 @@
+{
+  "questions": [
+    {
+      "id": "dative-accusative-order-1",
+      "type": "choice",
+      "q": "Ich gebe ___ das Buch.",
+      "options": [
+        "dem Kind",
+        "das Kind",
+        "den Kind",
+        "der Kind"
+      ],
+      "answer": 0,
+      "why": "Кому? — Dativ: *das Kind* → *dem Kind*. Він стоїть перед річчю в Akkusativ: *dem Kind das Buch*. *das Kind* — Nominativ чи Akkusativ, а *den* і *der* не пасують до середнього роду в однині."
+    },
+    {
+      "id": "dative-accusative-order-2",
+      "type": "choice",
+      "q": "Wo ist das Buch? — Ich gebe ___.",
+      "options": [
+        "es dem Kind",
+        "dem Kind es",
+        "es das Kind",
+        "das Kind es"
+      ],
+      "answer": 0,
+      "why": "Займенник *es* (замість *das Buch*) стоїть перед іменником: *es dem Kind*. Людина — у Dativ, тому *dem*, а не *das*."
+    },
+    {
+      "id": "dative-accusative-order-3",
+      "type": "choice",
+      "q": "Hast du die E-Mail? — Nein, aber Tom schickt ___ heute.",
+      "options": [
+        "sie mir",
+        "mir sie",
+        "sie mich",
+        "mich sie"
+      ],
+      "answer": 0,
+      "why": "Два займенники: спершу Akkusativ (*sie* = *die E-Mail*), потім Dativ (*mir*): *sie mir*. *mich* — Akkusativ, а тут питання «кому?»."
+    },
+    {
+      "id": "dative-accusative-order-4",
+      "type": "choice",
+      "q": "Wir schenken ___ ein Fahrrad.",
+      "options": [
+        "unserem Sohn",
+        "unseren Sohn",
+        "unser Sohn",
+        "zu unserem Sohn"
+      ],
+      "answer": 0,
+      "why": "*schenken* — «кому? що?»: *der Sohn* у Dativ — *unserem Sohn*. *unseren* — Akkusativ, *unser* — Nominativ, а прийменник *zu* тут зайвий."
+    },
+    {
+      "id": "dative-accusative-order-5",
+      "type": "choice",
+      "q": "Ich zeige ___ die Stadt.",
+      "options": [
+        "meinen Freunden",
+        "meinen Freunde",
+        "meine Freunde",
+        "meiner Freunden"
+      ],
+      "answer": 0,
+      "why": "Кому? — Dativ множини: *meinen* і *-n* в іменнику: *meinen Freunden*. *meine Freunde* — Nominativ чи Akkusativ, а *meiner* — жіночий рід однини."
+    },
+    {
+      "id": "dative-accusative-order-6",
+      "type": "choice",
+      "q": "Kannst du ___ die Regel erklären?",
+      "options": [
+        "mir",
+        "mich",
+        "ich",
+        "mein"
+      ],
+      "answer": 0,
+      "why": "Пояснюють «кому?» — Dativ *mir*; *die Regel* — «що?», Akkusativ. *mich* — Akkusativ, *ich* — підмет, *mein* — «мій»."
+    },
+    {
+      "id": "dative-accusative-order-7",
+      "type": "choice",
+      "q": "Der Schlüssel liegt dort. Kannst du ___ geben?",
+      "options": [
+        "ihn mir",
+        "mir ihn",
+        "er mir",
+        "ihn mich"
+      ],
+      "answer": 0,
+      "why": "*der Schlüssel* як додаток — *ihn*. Обидва додатки — займенники, тому спершу Akkusativ, потім Dativ: *ihn mir*. *er* — підмет, *mich* — не Dativ."
+    },
+    {
+      "id": "dative-accusative-order-8",
+      "type": "choice",
+      "q": "Der Kellner bringt ___ die Suppe.",
+      "options": [
+        "den Gästen",
+        "den Gäste",
+        "die Gäste",
+        "der Gästen"
+      ],
+      "answer": 0,
+      "why": "*die Gäste* — множина, у Dativ — *den Gästen*, з *-n* в іменнику. *die Gäste* — не Dativ, а *den Gäste* бракує *-n*."
+    },
+    {
+      "id": "dative-accusative-order-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Oleh kauft seinem Sohn ein Eis.",
+        "Oleh kauft seinen Sohn ein Eis.",
+        "Oleh kauft sein Sohn ein Eis.",
+        "Oleh kauft ein Eis seinen Sohn."
+      ],
+      "answer": 0,
+      "why": "Спершу «кому» в Dativ, потім «що» в Akkusativ: *seinem Sohn ein Eis*. *seinen Sohn* — Akkusativ: виходило б, що Олег купує сина."
+    },
+    {
+      "id": "dative-accusative-order-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich schicke ihr ein Foto.",
+        "Ich schicke ein Foto ihr.",
+        "Ich schicke sie ein Foto.",
+        "Ich schicke zu ihr ein Foto."
+      ],
+      "answer": 0,
+      "why": "Займенник стоїть перед іменником: *ihr ein Foto*. «Їй» — Dativ *ihr*, а не *sie*; прийменник *zu* з адресатом при *schicken* тут не потрібен."
+    },
+    {
+      "id": "dative-accusative-order-11",
+      "type": "choice",
+      "q": "Welches Restaurant können Sie ___ empfehlen?",
+      "options": [
+        "uns",
+        "wir",
+        "unser",
+        "unseren"
+      ],
+      "answer": 0,
+      "why": "Радять «кому?» — Dativ від *wir* — *uns*; «що» тут — *welches Restaurant*. *wir* — підмет, а *unser* і *unseren* — «наш», після них потрібен іменник."
+    },
+    {
+      "id": "dative-accusative-order-12",
+      "type": "choice",
+      "q": "Der Lehrer hat die Regel nicht erklärt. — Doch, er hat ___ gestern erklärt.",
+      "options": [
+        "sie uns",
+        "uns sie",
+        "sie wir",
+        "uns ihr"
+      ],
+      "answer": 0,
+      "why": "*die Regel* → *sie* (Akkusativ), «нам» → *uns* (Dativ). Для двох займенників порядок — Akkusativ, Dativ: *sie uns*. *wir* — підмет, *ihr* — Dativ, а не Akkusativ."
+    },
+    {
+      "id": "dative-accusative-order-13",
+      "type": "fill",
+      "q": "Lea schenkt ___ Mutter Blumen.",
+      "answer": [
+        "ihrer"
+      ],
+      "why": "Кому? — Dativ. *die Mutter* — жіночий рід, тому *ihre* → *ihrer*: *Lea schenkt ihrer Mutter Blumen.*",
+      "hint": "(своїй; ihr)"
+    },
+    {
+      "id": "dative-accusative-order-14",
+      "type": "fill",
+      "q": "Ich zeige ___ Bruder das Foto.",
+      "answer": [
+        "meinem"
+      ],
+      "why": "*zeigen*: кому? — Dativ. *der Bruder* → *meinem Bruder*, а *das Foto* — річ в Akkusativ.",
+      "hint": "(mein)"
+    },
+    {
+      "id": "dative-accusative-order-15",
+      "type": "fill",
+      "q": "Das ist Annas Buch. Ich bringe ___ ihr morgen.",
+      "answer": [
+        "es"
+      ],
+      "why": "*das Buch* → *es*. Обидва додатки — займенники, тому «що» стоїть перед «кому»: *es ihr*.",
+      "hint": "(займенник замість das Buch)"
+    },
+    {
+      "id": "dative-accusative-order-16",
+      "type": "fill",
+      "q": "Opa liest den ___ (das Kind, множина) ein Buch vor.",
+      "answer": [
+        "Kindern"
+      ],
+      "why": "Dativ множини: *den* і *-n* в іменнику: *die Kinder* → *den Kindern*. Спершу «кому», потім «що»."
+    },
+    {
+      "id": "dative-accusative-order-17",
+      "type": "fill",
+      "q": "Wo ist mein Kaffee? — Ich bringe ___ dir gleich.",
+      "answer": [
+        "ihn"
+      ],
+      "why": "*der Kaffee* як додаток — *ihn*. Два займенники: спершу Akkusativ, потім Dativ: *ihn dir*.",
+      "hint": "(займенник замість der Kaffee)"
+    },
+    {
+      "id": "dative-accusative-order-18",
+      "type": "fill",
+      "q": "Wir kennen die Stadt nicht. Können Sie ___ den Weg zeigen?",
+      "answer": [
+        "uns"
+      ],
+      "why": "*zeigen* — «кому?», тобто Dativ: *wir* → *uns*. Він стоїть перед *den Weg*, бо займенник іде першим.",
+      "hint": "(нам)"
+    },
+    {
+      "id": "dative-accusative-order-19",
+      "type": "fill",
+      "q": "Der Arzt empfiehlt ___ Mann einen Tee.",
+      "answer": [
+        "dem"
+      ],
+      "why": "Кому? — Dativ: *der Mann* → *dem Mann*. *einen Tee* — «що», Akkusativ.",
+      "hint": "(der Mann; означений артикль)"
+    },
+    {
+      "id": "dative-accusative-order-20",
+      "type": "order",
+      "words": [
+        "Schenkst",
+        "du",
+        "deiner",
+        "Mutter",
+        "eine",
+        "Blume"
+      ],
+      "answer": [
+        "Schenkst du deiner Mutter eine Blume"
+      ],
+      "why": "Два іменники: спершу «кому» (*deiner Mutter*, Dativ), потім «що» (*eine Blume*, Akkusativ).",
+      "hint": "Ти даруєш мамі квітку?"
+    },
+    {
+      "id": "dative-accusative-order-21",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "es",
+        "mir",
+        "erklären"
+      ],
+      "answer": [
+        "Kannst du es mir erklären"
+      ],
+      "why": "Два займенники: спершу Akkusativ (*es*), потім Dativ (*mir*), а інфінітив — у кінці.",
+      "hint": "Можеш мені це пояснити?"
+    },
+    {
+      "id": "dative-accusative-order-22",
+      "type": "order",
+      "words": [
+        "Zeigen",
+        "Sie",
+        "mir",
+        "bitte",
+        "das",
+        "Zimmer"
+      ],
+      "answer": [
+        "Zeigen Sie mir bitte das Zimmer",
+        "Bitte zeigen Sie mir das Zimmer",
+        "Zeigen Sie mir das Zimmer bitte"
+      ],
+      "why": "Займенник *mir* іде перед іменником *das Zimmer*: *mir das Zimmer*. *Bitte* може стояти й на початку чи в кінці.",
+      "hint": "Покажіть мені, будь ласка, кімнату."
+    },
+    {
+      "id": "dative-accusative-order-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "schicke",
+        "meinen",
+        "Freunden",
+        "ein",
+        "Foto"
+      ],
+      "answer": [
+        "Ich schicke meinen Freunden ein Foto",
+        "Meinen Freunden schicke ich ein Foto"
+      ],
+      "why": "«Кому» — Dativ множини *meinen Freunden*, потім «що» — *ein Foto*. Додаток може стояти й на початку, тоді підмет — після дієслова.",
+      "hint": "Я надсилаю друзям фото."
+    },
+    {
+      "id": "dative-accusative-order-24",
+      "type": "order",
+      "words": [
+        "Wann",
+        "gibst",
+        "du",
+        "ihm",
+        "das",
+        "Geld"
+      ],
+      "answer": [
+        "Wann gibst du ihm das Geld"
+      ],
+      "why": "Займенник *ihm* стоїть перед іменником *das Geld*; після *wann* одразу дієслово.",
+      "hint": "Коли ти даси йому гроші?"
+    }
+  ]
+}

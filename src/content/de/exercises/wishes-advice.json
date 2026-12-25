@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "wishes-advice-1",
+      "type": "choice",
+      "q": "Ich ___ gern ein Haus mit Garten.",
+      "options": [
+        "hätte",
+        "würde",
+        "wäre",
+        "sollte"
+      ],
+      "answer": 0,
+      "why": "Мрія щось мати — *hätte gern* + Akkusativ. *würde* потребує ще інфінітива в кінці (*würde gern … haben*), а *wäre* — «був би»."
+    },
+    {
+      "id": "wishes-advice-2",
+      "type": "choice",
+      "q": "Ich ___ gern nach Japan reisen.",
+      "options": [
+        "würde",
+        "hätte",
+        "wäre",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "У кінці стоїть інфінітив *reisen*, тому *würde gern*. *hätte* і *wäre* вживаються без інфінітива: *Ich hätte gern Urlaub. Ich wäre gern in Japan.*"
+    },
+    {
+      "id": "wishes-advice-3",
+      "type": "choice",
+      "q": "Mir ist so kalt! Ich ___ jetzt gern in Spanien.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde",
+        "werde"
+      ],
+      "answer": 0,
+      "why": "Мрія десь бути — *wäre gern* + місце. *würde* і *werde* без інфінітива тут не мають змісту, а *hätte* — «мав би»."
+    },
+    {
+      "id": "wishes-advice-4",
+      "type": "choice",
+      "q": "Du hast Fieber. Du ___ zum Arzt gehen.",
+      "options": [
+        "solltest",
+        "solltet",
+        "sollte",
+        "sollten"
+      ],
+      "answer": 0,
+      "why": "Порада для *du* — *solltest*. *solltet* — форма для *ihr*, *sollte* — для *ich* та *er*, *sollten* — для *wir* і *Sie*."
+    },
+    {
+      "id": "wishes-advice-5",
+      "type": "choice",
+      "q": "Ви радите подрузі від себе більше спати. Що ви скажете?",
+      "options": [
+        "Du solltest mehr schlafen.",
+        "Du sollst mehr schlafen.",
+        "Du solltest mehr zu schlafen.",
+        "Du wärst mehr schlafen."
+      ],
+      "answer": 0,
+      "why": "Власна порада — *du solltest* + інфінітив без *zu*. *Du sollst* означає, що цього вимагає хтось інший, наприклад лікар."
+    },
+    {
+      "id": "wishes-advice-6",
+      "type": "choice",
+      "q": "An deiner Stelle ___ zum Arzt gehen.",
+      "options": [
+        "würde ich",
+        "ich würde",
+        "hätte ich",
+        "ich hätte"
+      ],
+      "answer": 0,
+      "why": "*An deiner Stelle* займає перше місце, тому далі дієслово, а потім підмет. З інфінітивом *gehen* поєднується *würde*, а не *hätte*."
+    },
+    {
+      "id": "wishes-advice-7",
+      "type": "choice",
+      "q": "___ würde ich mit dem Chef sprechen.",
+      "options": [
+        "An deiner Stelle",
+        "Auf deiner Stelle",
+        "An deine Stelle",
+        "In deinem Platz"
+      ],
+      "answer": 0,
+      "why": "Сталий вислів «на твоєму місці» — *an deiner Stelle*: прийменник *an* і Dativ, бо *die Stelle → deiner*. *auf* — калька з українського «на»."
+    },
+    {
+      "id": "wishes-advice-8",
+      "type": "choice",
+      "q": "Gehen wir heute aus? — Nein, ich würde ___ zu Hause bleiben.",
+      "options": [
+        "lieber",
+        "gern lieber",
+        "besser gern",
+        "liebst"
+      ],
+      "answer": 0,
+      "why": "Хочеться іншого, ніж пропонують, тому *lieber* («краще, радше»). Воно замінює *gern*, тому разом ці слова не ставлять."
+    },
+    {
+      "id": "wishes-advice-9",
+      "type": "choice",
+      "q": "Was machen wir am Wochenende? — Wir ___ eine Radtour machen.",
+      "options": [
+        "könnten",
+        "könnte",
+        "könntet",
+        "wären"
+      ],
+      "answer": 0,
+      "why": "Пропозиція для *wir* — *könnten*. *könnte* — форма *ich* та *er*, *könntet* — *ihr*, а *wären* не поєднується з інфінітивом *machen*."
+    },
+    {
+      "id": "wishes-advice-10",
+      "type": "choice",
+      "q": "Anna würde gern Gitarre ___.",
+      "options": [
+        "spielen",
+        "spielt",
+        "zu spielen",
+        "gespielt"
+      ],
+      "answer": 0,
+      "why": "Після *würde* — інфінітив у кінці, без *zu*. Форма *spielt* зайва: відмінюване дієслово тут уже *würde*."
+    },
+    {
+      "id": "wishes-advice-11",
+      "type": "choice",
+      "q": "Der Arzt hat gesagt: «Trinken Sie viel!» Як ви передасте це татові?",
+      "options": [
+        "Du sollst viel trinken.",
+        "Du wärst viel trinken.",
+        "Du hättest viel trinken.",
+        "Du sollst viel zu trinken."
+      ],
+      "answer": 0,
+      "why": "Чужу вимогу передаємо через *sollst* + інфінітив без *zu*. *wärst* і *hättest* з інфінітивом *trinken* тут не поєднуються."
+    },
+    {
+      "id": "wishes-advice-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Tom wäre gern Pilot.",
+        "Tom würde gern Pilot.",
+        "Tom hätte gern Pilot.",
+        "Tom wäre gern Pilot sein."
+      ],
+      "answer": 0,
+      "why": "«Хотів би бути» — *wäre gern*, і слово «бути» вже є в *wäre*, тому *sein* зайве. *würde* без інфінітива неповне.",
+      "hint": "Том хотів би бути пілотом."
+    },
+    {
+      "id": "wishes-advice-13",
+      "type": "choice",
+      "q": "Wenn ich mehr Zeit hätte, ___ ich mehr lesen.",
+      "options": [
+        "würde",
+        "wäre",
+        "hätte",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "«Якби я мав більше часу, я б більше читав»: у другій частині *würde* + інфінітив *lesen*. *wäre* і *hätte* з простим інфінітивом тут не поєднуються."
+    },
+    {
+      "id": "wishes-advice-14",
+      "type": "fill",
+      "q": "Du ___ (sein) jetzt gern im Urlaub, oder?",
+      "answer": [
+        "wärst",
+        "wärest"
+      ],
+      "why": "Мрія десь бути, підмет *du* — *wärst*. Повніша форма *wärest* теж правильна, але рідша.",
+      "hint": "(мрія, не факт)"
+    },
+    {
+      "id": "wishes-advice-15",
+      "type": "fill",
+      "q": "Lukas ___ (haben) gern einen Hund, aber seine Wohnung ist zu klein.",
+      "answer": [
+        "hätte"
+      ],
+      "why": "Собаки ще немає, це мрія, тому *hätte gern*. Для *er* форма без *-t*: *er hätte*.",
+      "hint": "(мрія, не факт)"
+    },
+    {
+      "id": "wishes-advice-16",
+      "type": "fill",
+      "q": "Ihr seht müde aus. Ihr ___ (sollen) eine Pause machen.",
+      "answer": [
+        "solltet"
+      ],
+      "why": "Порада для *ihr* — *solltet* з *-et* на кінці.",
+      "hint": "(ваша порада, а не чиясь вимога)"
+    },
+    {
+      "id": "wishes-advice-17",
+      "type": "fill",
+      "q": "An Ihrer Stelle ___ ich ein Taxi nehmen.",
+      "answer": [
+        "würde"
+      ],
+      "why": "*An Ihrer Stelle* + *würde ich* + інфінітив у кінці: «на Вашому місці я взяв би таксі».",
+      "hint": "(взяв би)"
+    },
+    {
+      "id": "wishes-advice-18",
+      "type": "fill",
+      "q": "Kaffee? Nein danke, ich hätte ___ einen Tee.",
+      "answer": [
+        "lieber"
+      ],
+      "why": "Замість кави хочеться чаю — *lieber*, вищий ступінь від *gern*.",
+      "hint": "(краще, радше)"
+    },
+    {
+      "id": "wishes-advice-19",
+      "type": "fill",
+      "q": "Wir ___ gern in einer großen Stadt leben.",
+      "answer": [
+        "würden"
+      ],
+      "why": "Інфінітив *leben* у кінці, підмет *wir* — *würden gern*.",
+      "hint": "(werden: «хотіли б»)"
+    },
+    {
+      "id": "wishes-advice-20",
+      "type": "order",
+      "words": [
+        "An",
+        "deiner",
+        "Stelle",
+        "würde",
+        "ich",
+        "mehr",
+        "schlafen"
+      ],
+      "answer": [
+        "An deiner Stelle würde ich mehr schlafen",
+        "Ich würde an deiner Stelle mehr schlafen"
+      ],
+      "why": "Після *An deiner Stelle* одразу *würde*, потім *ich*; інфінітив *schlafen* — у кінці.",
+      "hint": "На твоєму місці я б більше спав."
+    },
+    {
+      "id": "wishes-advice-21",
+      "type": "order",
+      "words": [
+        "Du",
+        "solltest",
+        "nicht",
+        "so",
+        "viel",
+        "arbeiten"
+      ],
+      "answer": [
+        "Du solltest nicht so viel arbeiten"
+      ],
+      "why": "*solltest* — друге, інфінітив *arbeiten* — у кінці, а *nicht* стоїть перед *so viel*.",
+      "hint": "Тобі не варто так багато працювати."
+    },
+    {
+      "id": "wishes-advice-22",
+      "type": "order",
+      "words": [
+        "Würdest",
+        "du",
+        "gern",
+        "in",
+        "Berlin",
+        "wohnen"
+      ],
+      "answer": [
+        "Würdest du gern in Berlin wohnen"
+      ],
+      "why": "Питання починається з *Würdest*, далі підмет, *gern*, місце, а інфінітив — останній.",
+      "hint": "Ти хотів би жити в Берліні?"
+    },
+    {
+      "id": "wishes-advice-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "könnten",
+        "am",
+        "Sonntag",
+        "schwimmen",
+        "gehen"
+      ],
+      "answer": [
+        "Wir könnten am Sonntag schwimmen gehen",
+        "Am Sonntag könnten wir schwimmen gehen"
+      ],
+      "why": "*könnten* — на другому місці, а *schwimmen gehen* — у кінці. Час можна винести на початок.",
+      "hint": "У неділю ми могли б піти поплавати."
+    },
+    {
+      "id": "wishes-advice-24",
+      "type": "order",
+      "words": [
+        "Wärst",
+        "du",
+        "jetzt",
+        "gern",
+        "am",
+        "Meer"
+      ],
+      "answer": [
+        "Wärst du jetzt gern am Meer"
+      ],
+      "why": "Питання починається з *Wärst*; інфінітив не потрібен, бо «бути» вже є в *wärst*.",
+      "hint": "Ти хотів би зараз бути на морі?"
+    }
+  ]
+}

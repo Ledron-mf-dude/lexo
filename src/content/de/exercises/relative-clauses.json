@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "relative-clauses-1",
+      "type": "choice",
+      "q": "Der Mann, ___ im dritten Stock wohnt, ist sehr freundlich.",
+      "options": [
+        "der",
+        "den",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*Der Mann* — чоловічий рід, а в підрядному він сам щось робить (*wohnt*), тобто це підмет: *der*. *den* було б для додатка, якби жив хтось інший; *die* і *das* — інший рід."
+    },
+    {
+      "id": "relative-clauses-2",
+      "type": "choice",
+      "q": "Ist das der Mantel, ___ du gestern gekauft hast?",
+      "options": [
+        "den",
+        "der",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*Der Mantel* — чоловічий рід. Підмет у підрядному — *du*, а пальто купили, тому це Akkusativ: *den*. *der* було б, якби пальто саме щось робило."
+    },
+    {
+      "id": "relative-clauses-3",
+      "type": "choice",
+      "q": "Die Frau, ___ ich nach dem Weg gefragt habe, war sehr nett.",
+      "options": [
+        "die",
+        "der",
+        "den",
+        "sie"
+      ],
+      "answer": 0,
+      "why": "*Die Frau* — жіночий рід, а *die* однакове в Nominativ і Akkusativ. *den* — лише чоловічий рід, хоч українською «яку» теж знахідний; *sie* не може приєднувати підрядне речення."
+    },
+    {
+      "id": "relative-clauses-4",
+      "type": "choice",
+      "q": "Das Kind, ___ dort im Garten spielt, ist mein Sohn.",
+      "options": [
+        "das",
+        "der",
+        "es",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "*Das Kind* — середній рід, тому *das*. *der* підказує слово *Sohn*, але рід беремо від іменника перед комою; *dass* — сполучник «що», а не «який»."
+    },
+    {
+      "id": "relative-clauses-5",
+      "type": "choice",
+      "q": "Die Nachbarn, ___ über uns wohnen, sind oft laut.",
+      "options": [
+        "die",
+        "der",
+        "den",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*Die Nachbarn* — множина, тому *die*. *der* і *den* підійшли б лише для одного сусіда: *der Nachbar, der …*."
+    },
+    {
+      "id": "relative-clauses-6",
+      "type": "choice",
+      "q": "Wie heißt der Kollege, ___?",
+      "options": [
+        "der dir immer hilft",
+        "der hilft dir immer",
+        "der immer hilft dir",
+        "er dir immer hilft"
+      ],
+      "answer": 0,
+      "why": "У підрядному означальному дієслово стоїть у кінці: *der dir immer hilft*. *der hilft dir immer* — порядок звичайного речення, а *er* не може означати «який»."
+    },
+    {
+      "id": "relative-clauses-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Das Café, das am Markt liegt, ist teuer.",
+        "Das Café das am Markt liegt ist teuer.",
+        "Das Café, das am Markt liegt ist teuer.",
+        "Das Café, das liegt am Markt, ist teuer."
+      ],
+      "answer": 0,
+      "why": "Підрядне стоїть усередині головного, тому коми потрібні з обох боків, а дієслово *liegt* — останнє перед другою комою.",
+      "hint": "Кафе, яке розташоване біля ринку, дороге."
+    },
+    {
+      "id": "relative-clauses-8",
+      "type": "choice",
+      "q": "Der Zug, ___ wir nehmen wollen, fährt um acht ab.",
+      "options": [
+        "den",
+        "der",
+        "das",
+        "die"
+      ],
+      "answer": 0,
+      "why": "Підмет підрядного — *wir*, а поїзд — додаток до *nehmen*, тому *den*. Те, що в головному реченні *der Zug* — підмет (*fährt ab*), на вибір не впливає."
+    },
+    {
+      "id": "relative-clauses-9",
+      "type": "choice",
+      "q": "Ich suche den Schlüssel, ___ gestern noch auf dem Tisch lag.",
+      "options": [
+        "der",
+        "den",
+        "das",
+        "die"
+      ],
+      "answer": 0,
+      "why": "У підрядному ключ — підмет до *lag*, тому *der*. *den* стоїть перед *Schlüssel* через *suche*, але відмінок цього *den* у підрядне не переходить."
+    },
+    {
+      "id": "relative-clauses-10",
+      "type": "choice",
+      "q": "Das Mädchen, ___ neben Tom sitzt, heißt Lea.",
+      "options": [
+        "das",
+        "die",
+        "der",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*Das Mädchen* — середній рід, тому *das*, хоч ідеться про дівчину й українською «яка». *die* було б правильним після *die Frau*."
+    },
+    {
+      "id": "relative-clauses-11",
+      "type": "choice",
+      "q": "Як сказати «книжка, що лежить на столі»?",
+      "options": [
+        "das Buch, das auf dem Tisch liegt",
+        "das Buch, dass auf dem Tisch liegt",
+        "das Buch, die auf dem Tisch liegt",
+        "das Buch, das liegt auf dem Tisch"
+      ],
+      "answer": 0,
+      "why": "«Що» тут означає «яка», а *Buch* — середнього роду: *das* з одним *s*. *dass* — сполучник після *ich weiß, ich glaube*; *liegt* має стояти в кінці."
+    },
+    {
+      "id": "relative-clauses-12",
+      "type": "choice",
+      "q": "Der Film, den wir gestern ___, war langweilig.",
+      "options": [
+        "gesehen haben",
+        "haben gesehen",
+        "gesehen hat",
+        "sehen haben"
+      ],
+      "answer": 0,
+      "why": "Підмет підрядного — *wir*, тому *haben*, і воно останнє, після Partizip II *gesehen*. *haben gesehen* — порядок не для підрядного речення."
+    },
+    {
+      "id": "relative-clauses-13",
+      "type": "choice",
+      "q": "Die Schuhe, ___ ich bestellt habe, sind zu klein.",
+      "options": [
+        "die",
+        "den",
+        "das",
+        "welchen"
+      ],
+      "answer": 0,
+      "why": "*Die Schuhe* — множина, Akkusativ множини — *die*. *den* в Akkusativ буває лише в чоловічому роді однини, а *welchen* не відповідає множині *Schuhe* в Akkusativ."
+    },
+    {
+      "id": "relative-clauses-14",
+      "type": "fill",
+      "q": "Der Arzt, ___ meine Oma operiert hat, arbeitet in Köln.",
+      "answer": [
+        "der"
+      ],
+      "why": "Оперував саме лікар, тобто він — підмет підрядного: *der*. *den meine Oma operiert hat* означало б, що бабуся оперувала лікаря.",
+      "hint": "(der чи den? Лікар оперував бабусю.)"
+    },
+    {
+      "id": "relative-clauses-15",
+      "type": "fill",
+      "q": "Der Hund, ___ wir im Park gesehen haben, war riesig.",
+      "answer": [
+        "den"
+      ],
+      "why": "Підмет — *wir*, собаку бачили, тому це Akkusativ чоловічого роду: *den*.",
+      "hint": "(der чи den?)"
+    },
+    {
+      "id": "relative-clauses-16",
+      "type": "fill",
+      "q": "Das Hotel, ___ ihr gebucht habt, liegt direkt am Strand.",
+      "answer": [
+        "das"
+      ],
+      "why": "*Das Hotel* — середній рід, а *das* однакове в Nominativ і Akkusativ. Українське «який» тут не підказка: рід беремо німецький.",
+      "hint": "(der, den, die чи das?)"
+    },
+    {
+      "id": "relative-clauses-17",
+      "type": "fill",
+      "q": "Die Bluse, ___ du heute trägst, gefällt mir.",
+      "answer": [
+        "die"
+      ],
+      "why": "*Die Bluse* — жіночий рід. Це додаток (*du trägst sie*), але *die* в Akkusativ не змінюється.",
+      "hint": "(der, den, die чи das?)"
+    },
+    {
+      "id": "relative-clauses-18",
+      "type": "fill",
+      "q": "Kennst du die Leute, die neben uns ___ (wohnen)?",
+      "answer": [
+        "wohnen"
+      ],
+      "why": "*Die* стосується множини *die Leute*, тому дієслово теж у множині: *wohnen*, і стоїть воно в кінці."
+    },
+    {
+      "id": "relative-clauses-19",
+      "type": "fill",
+      "q": "Ist das die Tasche, die du ___ (suchen)?",
+      "answer": [
+        "suchst"
+      ],
+      "why": "Підмет підрядного — *du*, тому *suchst*. *die* — тут додаток, дієслово з ним не узгоджується."
+    },
+    {
+      "id": "relative-clauses-20",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "die",
+        "Frau",
+        "die",
+        "dort",
+        "am",
+        "Fenster",
+        "sitzt"
+      ],
+      "answer": [
+        "Kennst du die Frau, die dort am Fenster sitzt"
+      ],
+      "why": "Питання починається з *Kennst*, підрядне йде одразу після *die Frau*, а дієслово *sitzt* — у самому кінці.",
+      "hint": "Ти знаєш жінку, яка сидить там біля вікна?"
+    },
+    {
+      "id": "relative-clauses-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "suche",
+        "eine",
+        "Wohnung",
+        "die",
+        "einen",
+        "Balkon",
+        "hat"
+      ],
+      "answer": [
+        "Ich suche eine Wohnung, die einen Balkon hat"
+      ],
+      "why": "*Die Wohnung* → *die*; дієслово *hat* стоїть у кінці підрядного, після *einen Balkon*.",
+      "hint": "Я шукаю квартиру, яка має балкон."
+    },
+    {
+      "id": "relative-clauses-22",
+      "type": "order",
+      "words": [
+        "Der",
+        "Kuchen",
+        "den",
+        "du",
+        "gebacken",
+        "hast",
+        "schmeckt",
+        "super"
+      ],
+      "answer": [
+        "Der Kuchen, den du gebacken hast, schmeckt super"
+      ],
+      "why": "Підрядне *den du gebacken hast* стоїть одразу після *Der Kuchen*; у ньому *hast* — останнє. Після нього йде дієслово головного речення *schmeckt*.",
+      "hint": "Пиріг, який ти спік, дуже смачний."
+    },
+    {
+      "id": "relative-clauses-23",
+      "type": "order",
+      "words": [
+        "Wo",
+        "ist",
+        "das",
+        "Buch",
+        "das",
+        "ich",
+        "gestern",
+        "gekauft",
+        "habe"
+      ],
+      "answer": [
+        "Wo ist das Buch, das ich gestern gekauft habe"
+      ],
+      "why": "Після *das Buch* — *das*, далі підмет *ich*, час, Partizip II, а відмінюване *habe* — останнє.",
+      "hint": "Де книжка, яку я вчора купив?"
+    },
+    {
+      "id": "relative-clauses-24",
+      "type": "order",
+      "words": [
+        "Wie",
+        "heißt",
+        "der",
+        "Film",
+        "den",
+        "ihr",
+        "sehen",
+        "wollt"
+      ],
+      "answer": [
+        "Wie heißt der Film, den ihr sehen wollt"
+      ],
+      "why": "Дивитися фільм хочете *ihr*, тому *der Film* у підрядному — додаток *den*. Модальне *wollt* стоїть після інфінітива *sehen*.",
+      "hint": "Як називається фільм, який ви хочете подивитися?"
+    }
+  ]
+}

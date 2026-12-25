@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "reflexive-dative-1",
+      "type": "choice",
+      "q": "Ich wasche ___ die Hände.",
+      "options": [
+        "mir",
+        "mich",
+        "sich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "У реченні вже є додаток в Akkusativ — *die Hände*, тому займенник стоїть у Dativ: *mir*. *mich* правильне, коли речі немає: *Ich wasche mich.*"
+    },
+    {
+      "id": "reflexive-dative-2",
+      "type": "choice",
+      "q": "Ich wasche ___ jeden Morgen mit kaltem Wasser.",
+      "options": [
+        "mich",
+        "mir",
+        "sich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "Іншого додатка в Akkusativ тут немає (*mit kaltem Wasser* — обставина з прийменником), тому *mich*. *mir* з'явилося б разом із річчю: *Ich wasche mir die Hände.*"
+    },
+    {
+      "id": "reflexive-dative-3",
+      "type": "choice",
+      "q": "Putzt du ___ abends immer die Zähne?",
+      "options": [
+        "dir",
+        "dich",
+        "sich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "*die Zähne* — додаток в Akkusativ, отже, займенник у Dativ: *dir*. *dich* — Akkusativ, а двох таких додатків тут бути не може; *sich* — не для *du*."
+    },
+    {
+      "id": "reflexive-dative-4",
+      "type": "choice",
+      "q": "Anna kauft ___ ein Kleid für die Party.",
+      "options": [
+        "sich",
+        "sie",
+        "ihn",
+        "mich"
+      ],
+      "answer": 0,
+      "why": "«Собі» для третьої особи — *sich*, і в Akkusativ, і в Dativ. *sie*, *ihn* і *mich* — Akkusativ, а його місце вже зайняла річ: *ein Kleid*.",
+      "hint": "(собі)"
+    },
+    {
+      "id": "reflexive-dative-5",
+      "type": "choice",
+      "q": "Ich sehe ___ heute Abend einen Film an.",
+      "options": [
+        "mir",
+        "mich",
+        "sich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "*sich etwas ansehen*: фільм — в Akkusativ (*einen Film*), тому займенник у Dativ: *mir*. *Ich sehe mich an* — «дивлюся на себе», наприклад у дзеркало."
+    },
+    {
+      "id": "reflexive-dative-6",
+      "type": "choice",
+      "q": "Kannst du ___ diese Nummer merken?",
+      "options": [
+        "dir",
+        "dich",
+        "sich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "*sich etwas merken* — запам'ятати: *diese Nummer* в Akkusativ, займенник у Dativ — *dir*. *sich* до *du* не підходить."
+    },
+    {
+      "id": "reflexive-dative-7",
+      "type": "choice",
+      "q": "Guten Tag, ich möchte ___ kurz vorstellen: Ich bin Olena.",
+      "options": [
+        "mich",
+        "mir",
+        "sich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "Олена називає своє ім'я, тобто представляється: *sich vorstellen* з Akkusativ — *mich*. *mir* означало б «уявити собі», і тоді бракувало б того, що саме."
+    },
+    {
+      "id": "reflexive-dative-8",
+      "type": "choice",
+      "q": "Ein Leben ohne Handy kann ich ___ nicht vorstellen.",
+      "options": [
+        "mir",
+        "mich",
+        "sich",
+        "ich"
+      ],
+      "answer": 0,
+      "why": "«Уявити собі» — *sich etwas vorstellen* з Dativ: річ в Akkusativ — *ein Leben ohne Handy*, займенник — *mir*. *mich* означало б «представитися»."
+    },
+    {
+      "id": "reflexive-dative-9",
+      "type": "choice",
+      "q": "Wir putzen ___ nach dem Essen die Zähne.",
+      "options": [
+        "uns",
+        "sich",
+        "unser",
+        "wir"
+      ],
+      "answer": 0,
+      "why": "Для *wir* зворотний займенник — *uns*, однаковий в Akkusativ і Dativ. *sich* — лише для *er, sie, es, Sie*, *unser* — «наш»."
+    },
+    {
+      "id": "reflexive-dative-10",
+      "type": "choice",
+      "q": "Was wünschst du ___ zum Geburtstag?",
+      "options": [
+        "dir",
+        "dich",
+        "sich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "*sich etwas wünschen*: річ тут — *was*, тому займенник у Dativ: *dir*. *dich* — типова помилка: *was* теж рахується як додаток."
+    },
+    {
+      "id": "reflexive-dative-11",
+      "type": "choice",
+      "q": "Es ist kalt. Zieh ___ bitte eine Jacke an!",
+      "options": [
+        "dir",
+        "dich",
+        "sich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "Є річ — *eine Jacke*, тому Dativ: *Zieh dir eine Jacke an!* Без куртки було б *Zieh dich an!* — «Одягайся!»."
+    },
+    {
+      "id": "reflexive-dative-12",
+      "type": "choice",
+      "q": "Wir sind spät. Zieh ___ schnell an!",
+      "options": [
+        "dich",
+        "dir",
+        "sich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "Одягу як додатка в реченні немає, займенник сам: Akkusativ *dich*. *dir* потребує речі: *Zieh dir eine Jacke an!*"
+    },
+    {
+      "id": "reflexive-dative-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich putze mir jeden Abend die Zähne.",
+        "Ich putze mich jeden Abend die Zähne.",
+        "Ich putze die Zähne mir jeden Abend.",
+        "Ich mir putze jeden Abend die Zähne."
+      ],
+      "answer": 0,
+      "why": "Займенник у Dativ (*mir*, бо є *die Zähne*) стоїть одразу після дієслова, а дієслово — на другому місці. *mich* з іншим додатком не поєднується."
+    },
+    {
+      "id": "reflexive-dative-14",
+      "type": "fill",
+      "q": "Ich kämme ___ die Haare.",
+      "answer": [
+        "mir"
+      ],
+      "why": "Є додаток *die Haare*, тому Dativ: *mir*. Без нього — *Ich kämme mich.*",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-dative-15",
+      "type": "fill",
+      "q": "Hast du ___ schon die Hände gewaschen?",
+      "answer": [
+        "dir"
+      ],
+      "why": "*die Hände* — Akkusativ, тому для *du* займенник у Dativ: *dir*.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-dative-16",
+      "type": "fill",
+      "q": "Mein Sohn putzt ___ nicht gern die Zähne.",
+      "answer": [
+        "sich"
+      ],
+      "why": "Для третьої особи форма одна — *sich*: *Mein Sohn putzt sich die Zähne.* *ihm* означало б, що зуби чистять комусь іншому.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-dative-17",
+      "type": "fill",
+      "q": "Ich wünsche ___ ein neues Fahrrad.",
+      "answer": [
+        "mir"
+      ],
+      "why": "*sich etwas wünschen*: *ein neues Fahrrad* в Akkusativ, займенник у Dativ — *mir*.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-dative-18",
+      "type": "fill",
+      "q": "Kinder, wascht ___ bitte die Hände!",
+      "answer": [
+        "euch"
+      ],
+      "why": "Наказ до кількох дітей — форма *ihr*, її зворотний займенник — *euch*.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-dative-19",
+      "type": "fill",
+      "q": "Ich habe ___ gestern neue Schuhe gekauft.",
+      "answer": [
+        "mir"
+      ],
+      "why": "«Купити собі» — *sich etwas kaufen*; *neue Schuhe* — Akkusativ, тому *mir*, а не *mich*.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-dative-20",
+      "type": "fill",
+      "q": "Es ist kalt, du musst ___ warm anziehen.",
+      "answer": [
+        "dich"
+      ],
+      "why": "Додатка-речі немає: *warm* лише каже, як одягнутися. Тому Akkusativ — *dich*.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-dative-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "wasche",
+        "mir",
+        "die",
+        "Hände"
+      ],
+      "answer": [
+        "Ich wasche mir die Hände",
+        "Die Hände wasche ich mir"
+      ],
+      "why": "*die Hände* — Akkusativ, отже, *mir*. Займенник стоїть після дієслова або після підмета *ich*, якщо той іде за дієсловом.",
+      "hint": "Я мию руки."
+    },
+    {
+      "id": "reflexive-dative-22",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "dir",
+        "die",
+        "Zähne",
+        "geputzt"
+      ],
+      "answer": [
+        "Hast du dir die Zähne geputzt"
+      ],
+      "why": "Питання починається з *Hast*, далі підмет *du*, займенник *dir* і річ, а Partizip II — у кінці.",
+      "hint": "Ти почистив зуби?"
+    },
+    {
+      "id": "reflexive-dative-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "sehen",
+        "uns",
+        "heute",
+        "einen",
+        "Film",
+        "an"
+      ],
+      "answer": [
+        "Wir sehen uns heute einen Film an",
+        "Heute sehen wir uns einen Film an",
+        "Einen Film sehen wir uns heute an"
+      ],
+      "why": "*sich etwas ansehen*: *uns* близько до дієслова, префікс *an* — у кінці. На початку може бути підмет, час або додаток.",
+      "hint": "Сьогодні ми дивимося фільм."
+    },
+    {
+      "id": "reflexive-dative-24",
+      "type": "order",
+      "words": [
+        "Was",
+        "wünschst",
+        "du",
+        "dir",
+        "zum",
+        "Geburtstag"
+      ],
+      "answer": [
+        "Was wünschst du dir zum Geburtstag"
+      ],
+      "why": "Питальне слово, дієслово, підмет, а відразу за ним займенник *dir*: річ тут — *was*, тому Dativ.",
+      "hint": "Що ти хочеш на день народження?"
+    },
+    {
+      "id": "reflexive-dative-25",
+      "type": "order",
+      "words": [
+        "Ich",
+        "kann",
+        "mir",
+        "das",
+        "nicht",
+        "vorstellen"
+      ],
+      "answer": [
+        "Ich kann mir das nicht vorstellen",
+        "Das kann ich mir nicht vorstellen"
+      ],
+      "why": "«Уявити» — *sich etwas vorstellen* з Dativ: *mir*. Інфінітив після *kann* стоїть у кінці.",
+      "hint": "Я не можу собі цього уявити."
+    }
+  ]
+}

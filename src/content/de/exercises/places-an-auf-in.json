@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "places-an-auf-in-1",
+      "type": "choice",
+      "q": "Unser Hotel liegt direkt ___ Meer.",
+      "options": [
+        "am",
+        "ans",
+        "ins",
+        "aufs"
+      ],
+      "answer": 0,
+      "why": "*liegt* — питання *wo?*, тож Dativ, а біля води стоїть *an*: *am Meer*. *ans*, *ins* і *aufs* — форми для *wohin?*, руху тут немає."
+    },
+    {
+      "id": "places-an-auf-in-2",
+      "type": "choice",
+      "q": "Wohin fahrt ihr im Winter? — ___",
+      "options": [
+        "In die Berge.",
+        "In den Bergen.",
+        "Auf den Bergen.",
+        "Nach Berge."
+      ],
+      "answer": 0,
+      "why": "*Wohin?* — Akkusativ: *in die Berge*. *In den Bergen* відповідає на *wo?*, а *nach* уживають із містами й країнами без артикля."
+    },
+    {
+      "id": "places-an-auf-in-3",
+      "type": "choice",
+      "q": "Meine Großeltern haben einen Garten. Sie wohnen ___.",
+      "options": [
+        "auf dem Land",
+        "auf das Land",
+        "in das Land",
+        "nach Land"
+      ],
+      "answer": 0,
+      "why": "«У селі, за містом» — *auf dem Land*; *wohnen* — це *wo?*, тож Dativ. *auf das Land* відповідало б на «куди?»."
+    },
+    {
+      "id": "places-an-auf-in-4",
+      "type": "choice",
+      "q": "Rügen ist sehr schön. Wir waren zwei Wochen ___ Insel.",
+      "options": [
+        "auf der",
+        "in der",
+        "an der",
+        "auf die"
+      ],
+      "answer": 0,
+      "why": "З островом — *auf*, а *waren* — питання *wo?*: *auf der Insel*. *auf die Insel* було б після *fahren*; *in* — калька для «усередині»."
+    },
+    {
+      "id": "places-an-auf-in-5",
+      "type": "choice",
+      "q": "Wohin geht ihr? — An ___ Strand.",
+      "options": [
+        "den",
+        "dem",
+        "die",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*Der Strand* і питання *wohin?* — Akkusativ: *an den Strand*. *an dem* (= *am*) *Strand* відповідає на *wo?*"
+    },
+    {
+      "id": "places-an-auf-in-6",
+      "type": "choice",
+      "q": "Ich habe Lea ___ Party kennengelernt.",
+      "options": [
+        "auf einer",
+        "auf eine",
+        "in eine",
+        "an einer"
+      ],
+      "answer": 0,
+      "why": "Подія — *auf*, а познайомилися де? — Dativ: *auf einer Party*. *auf eine Party* підходить після *gehen*: *Ich gehe auf eine Party.*"
+    },
+    {
+      "id": "places-an-auf-in-7",
+      "type": "choice",
+      "q": "Hamburg liegt ___ von Deutschland.",
+      "options": [
+        "im Norden",
+        "am Norden",
+        "auf dem Norden",
+        "in den Norden"
+      ],
+      "answer": 0,
+      "why": "Зі сторонами світу — *in*, і *liegt* питає *wo?*: *im Norden*. Українське «на півночі» підказує *auf*, але це помилка."
+    },
+    {
+      "id": "places-an-auf-in-8",
+      "type": "choice",
+      "q": "Frankfurt an der Oder liegt ___ Grenze zu Polen.",
+      "options": [
+        "an der",
+        "in der",
+        "an die",
+        "in die"
+      ],
+      "answer": 0,
+      "why": "Кордон — це край, тому *an*; *liegt* — Dativ, *die Grenze → der Grenze*. *an die Grenze* — «до кордону», куди?"
+    },
+    {
+      "id": "places-an-auf-in-9",
+      "type": "choice",
+      "q": "Das Wasser war warm, und wir sind lange ___ geschwommen.",
+      "options": [
+        "im See",
+        "an den See",
+        "auf den See",
+        "nach dem See"
+      ],
+      "answer": 0,
+      "why": "Плавали у воді, в межах озера — *wo?*, *im See*. *am See* — на березі, а *an den See* — «до озера», куди їдуть."
+    },
+    {
+      "id": "places-an-auf-in-10",
+      "type": "choice",
+      "q": "Im Juni fliegen wir ___ Kreta.",
+      "options": [
+        "nach",
+        "auf",
+        "in",
+        "an"
+      ],
+      "answer": 0,
+      "why": "Острів із назвою без артикля: «куди?» — *nach Kreta*, як із містами. *auf Kreta* відповідає на «де?», хоч українською в обох випадках «на»."
+    },
+    {
+      "id": "places-an-auf-in-11",
+      "type": "choice",
+      "q": "Gehst du ___ Markt? Dann bring bitte Tomaten mit.",
+      "options": [
+        "auf den",
+        "auf dem",
+        "auf das",
+        "an dem"
+      ],
+      "answer": 0,
+      "why": "*Gehst* — *wohin?*, Akkusativ чоловічого роду: *auf den Markt*. *auf dem Markt* — «на ринку», де?"
+    },
+    {
+      "id": "places-an-auf-in-12",
+      "type": "choice",
+      "q": "Am Wochenende fahren wir an ___ See bei Potsdam und baden dort.",
+      "options": [
+        "den",
+        "die",
+        "dem",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*Der See* — озеро, куди? — *an den See*. *Die See* — це море, воно біля Потсдама неможливе; *dem* відповідає на *wo?*",
+      "hint": "(озеро)"
+    },
+    {
+      "id": "places-an-auf-in-13",
+      "type": "choice",
+      "q": "Die Kinder suchen Pilze (гриби) ___.",
+      "options": [
+        "im Wald",
+        "auf dem Wald",
+        "in den Wald",
+        "nach dem Wald"
+      ],
+      "answer": 0,
+      "why": "Ліс — простір, усередині якого ми перебуваємо: *in*, де? — *im Wald*. *auf dem Wald* було б «зверху на лісі»."
+    },
+    {
+      "id": "places-an-auf-in-14",
+      "type": "fill",
+      "q": "Letzten Sommer waren wir zwei Wochen ___ Meer.",
+      "answer": [
+        "am",
+        "an dem"
+      ],
+      "why": "*waren* — *wo?*, біля води — *an*: *an dem → am Meer*.",
+      "hint": "(на морі; одне слово)"
+    },
+    {
+      "id": "places-an-auf-in-15",
+      "type": "fill",
+      "q": "Ich bin so müde! Morgen fahre ich endlich ___ Meer.",
+      "answer": [
+        "ans",
+        "an das"
+      ],
+      "why": "*fahre* — *wohin?*, Akkusativ: *an das → ans Meer*.",
+      "hint": "(an + артикль)"
+    },
+    {
+      "id": "places-an-auf-in-16",
+      "type": "fill",
+      "q": "Die Stadt ist uns zu laut, wir ziehen ___ Land.",
+      "answer": [
+        "aufs",
+        "auf das"
+      ],
+      "why": "Переїжджаємо «куди?» — *auf das Land*, коротко *aufs Land*. *auf dem Land* — уже там живемо.",
+      "hint": "(auf + артикль)"
+    },
+    {
+      "id": "places-an-auf-in-17",
+      "type": "fill",
+      "q": "Olena wandert gern in den ___ (Berge).",
+      "answer": [
+        "Bergen"
+      ],
+      "why": "Ходить походами «де?» — Dativ множини, а в ньому іменник отримує *-n*: *in den Bergen*."
+    },
+    {
+      "id": "places-an-auf-in-18",
+      "type": "fill",
+      "q": "Im Sommer fahren wir auf ___ Insel Rügen.",
+      "answer": [
+        "die"
+      ],
+      "why": "*Die Insel*, куди? — Akkusativ: *auf die Insel*. *auf der Insel* — де?",
+      "hint": "(означений артикль)"
+    },
+    {
+      "id": "places-an-auf-in-19",
+      "type": "fill",
+      "q": "Warst du schon einmal ___ Kreta?",
+      "answer": [
+        "auf"
+      ],
+      "why": "Де? — на острові: *auf Kreta*. *nach Kreta* — лише для напрямку.",
+      "hint": "(на Криті)"
+    },
+    {
+      "id": "places-an-auf-in-20",
+      "type": "order",
+      "words": [
+        "Fahrt",
+        "ihr",
+        "im",
+        "Sommer",
+        "ans",
+        "Meer"
+      ],
+      "answer": [
+        "Fahrt ihr im Sommer ans Meer"
+      ],
+      "why": "Питання починається з дієслова; час *im Sommer* — перед напрямком *ans Meer*.",
+      "hint": "Ви їдете влітку на море?"
+    },
+    {
+      "id": "places-an-auf-in-21",
+      "type": "order",
+      "words": [
+        "Am",
+        "Wochenende",
+        "fahren",
+        "wir",
+        "in",
+        "die",
+        "Berge"
+      ],
+      "answer": [
+        "Am Wochenende fahren wir in die Berge",
+        "Wir fahren am Wochenende in die Berge",
+        "In die Berge fahren wir am Wochenende"
+      ],
+      "why": "Куди? — *in die Berge*. На першому місці може бути час, підмет або напрямок, а дієслово — завжди друге.",
+      "hint": "На вихідних ми їдемо в гори."
+    },
+    {
+      "id": "places-an-auf-in-22",
+      "type": "order",
+      "words": [
+        "Liegt",
+        "das",
+        "Hotel",
+        "direkt",
+        "am",
+        "Strand"
+      ],
+      "answer": [
+        "Liegt das Hotel direkt am Strand"
+      ],
+      "why": "*Liegt* — на початку питання; *direkt* стоїть перед *am Strand*, до якого належить.",
+      "hint": "Готель розташований прямо на пляжі?"
+    },
+    {
+      "id": "places-an-auf-in-23",
+      "type": "order",
+      "words": [
+        "Möchtest",
+        "du",
+        "lieber",
+        "auf",
+        "dem",
+        "Land",
+        "wohnen"
+      ],
+      "answer": [
+        "Möchtest du lieber auf dem Land wohnen"
+      ],
+      "why": "Де жити? — *auf dem Land*; інфінітив *wohnen* — у кінці.",
+      "hint": "Ти б радше жив у селі?"
+    },
+    {
+      "id": "places-an-auf-in-24",
+      "type": "order",
+      "words": [
+        "Mein",
+        "Onkel",
+        "hat",
+        "ein",
+        "Haus",
+        "am",
+        "See"
+      ],
+      "answer": [
+        "Mein Onkel hat ein Haus am See",
+        "Am See hat mein Onkel ein Haus"
+      ],
+      "why": "Біля озера, де? — *am See*. Місце можна винести на початок, тоді підмет стоїть після *hat*.",
+      "hint": "Мій дядько має будинок біля озера."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "werden-future-1",
+      "type": "choice",
+      "q": "Mach bitte das Licht an, es ___ dunkel.",
+      "options": [
+        "wird",
+        "werdet",
+        "wirst",
+        "werde"
+      ],
+      "answer": 0,
+      "why": "*es* — третя особа: *wird*, з *d* і без *-t*. *wirst* — форма *du*, *werde* — *ich*, *werdet* — *ihr*."
+    },
+    {
+      "id": "werden-future-2",
+      "type": "choice",
+      "q": "Warum ___ du immer so schnell müde?",
+      "options": [
+        "wirst",
+        "wird",
+        "werdest",
+        "wirdst"
+      ],
+      "answer": 0,
+      "why": "Форма для *du* — *wirst*, без *d*. *wirdst* змішує її з *er wird*, а *werdest* не враховує зміни голосної."
+    },
+    {
+      "id": "werden-future-3",
+      "type": "choice",
+      "q": "Es ist spät ___. Wir müssen nach Hause.",
+      "options": [
+        "geworden",
+        "gewerdet",
+        "werden",
+        "gewerden"
+      ],
+      "answer": 0,
+      "why": "Perfekt від *werden* — *ist geworden* з *o* в основі. Після *ist* потрібен Partizip II, а не інфінітив *werden*."
+    },
+    {
+      "id": "werden-future-4",
+      "type": "choice",
+      "q": "Lea ___ letztes Jahr Lehrerin geworden.",
+      "options": [
+        "ist",
+        "hat",
+        "wird",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "*werden* означає зміну, тому Perfekt іде з *sein*: *ist geworden*. *hat* — найчастіша помилка в цій формі."
+    },
+    {
+      "id": "werden-future-5",
+      "type": "choice",
+      "q": "Ich verspreche dir: Ich ___ dich jeden Tag anrufen.",
+      "options": [
+        "werde",
+        "würde",
+        "bin",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "Обіцянка — Futur I: *werde* + інфінітив. *würde* — «подзвонив би», обіцянкою це не є; *bin* і *habe* з інфінітивом *anrufen* не поєднуються."
+    },
+    {
+      "id": "werden-future-6",
+      "type": "choice",
+      "q": "Er wird uns am Samstag ___.",
+      "options": [
+        "besuchen",
+        "besucht",
+        "zu besuchen",
+        "besuche"
+      ],
+      "answer": 0,
+      "why": "У Futur I у кінці стоїть інфінітив без *zu*: *wird … besuchen*. *besucht* — форма Präsens або Partizip II."
+    },
+    {
+      "id": "werden-future-7",
+      "type": "choice",
+      "q": "Morgen ___.",
+      "options": [
+        "wird es regnen",
+        "es wird regnen",
+        "wird regnen es",
+        "es regnen wird"
+      ],
+      "answer": 0,
+      "why": "*Morgen* займає перше місце, *wird* — друге, підмет *es* — після нього, а інфінітив — у кінці."
+    },
+    {
+      "id": "werden-future-8",
+      "type": "choice",
+      "q": "Meine Schwester ___ nächste Woche zwanzig.",
+      "options": [
+        "wird",
+        "hat",
+        "werde",
+        "wirst"
+      ],
+      "answer": 0,
+      "why": "Про вік, якого ще тільки досягнуть, кажуть *werden*: *sie wird zwanzig*. Українською «їй виповнюється», тобто підмет інший, а *hat* про вік не вживають."
+    },
+    {
+      "id": "werden-future-9",
+      "type": "choice",
+      "q": "Was möchtest du nach der Schule ___? — Arzt oder Lehrer.",
+      "options": [
+        "werden",
+        "wirst",
+        "geworden",
+        "zu werden"
+      ],
+      "answer": 0,
+      "why": "Про майбутню професію питають *Was möchtest du werden?* Після *möchte* — інфінітив без *zu*, а відмінювана форма *wirst* зайва: відмінюване дієслово тут — *möchtest*."
+    },
+    {
+      "id": "werden-future-10",
+      "type": "choice",
+      "q": "Як найприродніше сказати «Завтра я їду до Кельна» (квиток уже є)?",
+      "options": [
+        "Morgen fahre ich nach Köln.",
+        "Morgen ich fahre nach Köln.",
+        "Morgen werde ich nach Köln.",
+        "Morgen würde ich nach Köln fahren."
+      ],
+      "answer": 0,
+      "why": "План зі словом *morgen* — звичайний Präsens. *werde* без інфінітива неповне, а *würde … fahren* — «поїхав би»."
+    },
+    {
+      "id": "werden-future-11",
+      "type": "choice",
+      "q": "Що означає *Ich will Deutsch lernen*?",
+      "options": [
+        "Я хочу вчити німецьку.",
+        "Я вчитиму німецьку.",
+        "Я хотів би вчити німецьку.",
+        "Я вчив німецьку."
+      ],
+      "answer": 0,
+      "why": "*ich will* — від *wollen*, «хочу». Майбутній час — *ich werde lernen*, а «хотів би» — *ich würde gern lernen*. Не плутайте з англійським *will*."
+    },
+    {
+      "id": "werden-future-12",
+      "type": "choice",
+      "q": "Gestern war es noch warm, aber heute ist es kalt ___.",
+      "options": [
+        "geworden",
+        "gewerdet",
+        "wird",
+        "werden"
+      ],
+      "answer": 0,
+      "why": "Погода змінилася, зміна вже сталася: *ist … geworden*. *werden* — інфінітив, після *ist* він тут неможливий."
+    },
+    {
+      "id": "werden-future-13",
+      "type": "choice",
+      "q": "Ich glaube, dass es am Wochenende ___.",
+      "options": [
+        "regnen wird",
+        "wird regnen",
+        "regnet wird",
+        "regnen werdet"
+      ],
+      "answer": 0,
+      "why": "Після *dass* відмінюване *wird* переходить у самий кінець, інфінітив — перед ним. *wird regnen* — порядок звичайного речення."
+    },
+    {
+      "id": "werden-future-14",
+      "type": "fill",
+      "q": "Im Herbst ___ (werden) die Tage kürzer.",
+      "answer": [
+        "werden"
+      ],
+      "why": "Підмет *die Tage* — множина, тому *werden*: «дні стають коротшими»."
+    },
+    {
+      "id": "werden-future-15",
+      "type": "fill",
+      "q": "Kinder, wann ___ (werden) ihr endlich fertig?",
+      "answer": [
+        "werdet"
+      ],
+      "why": "Форма для *ihr* — *werdet*, без зміни голосної."
+    },
+    {
+      "id": "werden-future-16",
+      "type": "fill",
+      "q": "Mein Onkel ist krank, aber er ___ (werden) bald wieder gesund.",
+      "answer": [
+        "wird"
+      ],
+      "why": "*er* — *wird*: «одужає», буквально «стане здоровим». Це *werden* + прикметник."
+    },
+    {
+      "id": "werden-future-17",
+      "type": "fill",
+      "q": "Du bist aber groß ___ (werden)!",
+      "answer": [
+        "geworden"
+      ],
+      "why": "*bist* + Partizip II: *geworden*. Префікс *ge-* і *o* в основі."
+    },
+    {
+      "id": "werden-future-18",
+      "type": "fill",
+      "q": "Keine Sorge, wir ___ dir beim Umzug helfen.",
+      "answer": [
+        "werden"
+      ],
+      "why": "Обіцянка: *werden* + інфінітив *helfen* у кінці, підмет *wir*.",
+      "hint": "(Futur I)"
+    },
+    {
+      "id": "werden-future-19",
+      "type": "fill",
+      "q": "Ich ___ das nie vergessen, das verspreche ich dir.",
+      "answer": [
+        "werde"
+      ],
+      "why": "Обіцянка — Futur I: *ich werde … vergessen*. *würde* з Umlaut означало б «забув би».",
+      "hint": "(Futur I)"
+    },
+    {
+      "id": "werden-future-20",
+      "type": "order",
+      "words": [
+        "Wirst",
+        "du",
+        "mir",
+        "morgen",
+        "helfen"
+      ],
+      "answer": [
+        "Wirst du mir morgen helfen"
+      ],
+      "why": "Питання починається з *Wirst*; займенник *mir* — перед часом, інфінітив — у кінці.",
+      "hint": "Ти мені завтра допоможеш?"
+    },
+    {
+      "id": "werden-future-21",
+      "type": "order",
+      "words": [
+        "Es",
+        "wird",
+        "bald",
+        "regnen"
+      ],
+      "answer": [
+        "Es wird bald regnen",
+        "Bald wird es regnen"
+      ],
+      "why": "*wird* — завжди друге, інфінітив *regnen* — останній. Час *bald* може стояти на початку.",
+      "hint": "Скоро піде дощ."
+    },
+    {
+      "id": "werden-future-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "willst",
+        "du",
+        "später",
+        "werden"
+      ],
+      "answer": [
+        "Was willst du später werden"
+      ],
+      "why": "Модальне *willst* — друге, а *werden* як інфінітив — у кінці. Про професію питають *was*.",
+      "hint": "Ким ти хочеш стати згодом?"
+    },
+    {
+      "id": "werden-future-23",
+      "type": "order",
+      "words": [
+        "Meine",
+        "Tochter",
+        "wird",
+        "morgen",
+        "zehn"
+      ],
+      "answer": [
+        "Meine Tochter wird morgen zehn",
+        "Morgen wird meine Tochter zehn"
+      ],
+      "why": "*wird* — на другому місці, вік — у кінці. Якщо почати з *Morgen*, підмет стоїть після дієслова.",
+      "hint": "Моїй доньці завтра виповнюється десять."
+    },
+    {
+      "id": "werden-future-24",
+      "type": "order",
+      "words": [
+        "Warum",
+        "ist",
+        "er",
+        "so",
+        "böse",
+        "geworden"
+      ],
+      "answer": [
+        "Warum ist er so böse geworden"
+      ],
+      "why": "Perfekt: *ist* — після питального слова, *geworden* — у самому кінці.",
+      "hint": "Чому він так розсердився?"
+    }
+  ]
+}

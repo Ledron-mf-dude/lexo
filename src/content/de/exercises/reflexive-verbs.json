@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "reflexive-verbs-1",
+      "type": "choice",
+      "q": "Ich freue ___ sehr!",
+      "options": [
+        "mich",
+        "sich",
+        "mir",
+        "dich"
+      ],
+      "answer": 0,
+      "why": "Зворотний займенник узгоджується з підметом: *ich — mich*. *sich* — лише для *er, sie, es, sie, Sie*, *dich* — для *du*, а *mir* — Dativ, тут потрібен Akkusativ."
+    },
+    {
+      "id": "reflexive-verbs-2",
+      "type": "choice",
+      "q": "Wir treffen ___ um sieben Uhr vor dem Kino.",
+      "options": [
+        "uns",
+        "sich",
+        "ihnen",
+        "wir"
+      ],
+      "answer": 0,
+      "why": "Для *wir* — *uns*: *Wir treffen uns.* Українське «-ся» однакове для всіх осіб, тому хочеться сказати *sich*, але це форма третьої особи. *ihnen* — Dativ («їм»), *wir* — Nominativ."
+    },
+    {
+      "id": "reflexive-verbs-3",
+      "type": "choice",
+      "q": "Anna fühlt ___ heute nicht gut.",
+      "options": [
+        "sich",
+        "ihr",
+        "mich",
+        "sie"
+      ],
+      "answer": 0,
+      "why": "*Anna* = *sie* (вона), третя особа — *sich*: *Anna fühlt sich nicht gut.* *ihr* і *sie* — звичайні займенники, *mich* — для *ich*."
+    },
+    {
+      "id": "reflexive-verbs-4",
+      "type": "choice",
+      "q": "Beeil ___! Der Zug fährt in fünf Minuten.",
+      "options": [
+        "dich",
+        "du",
+        "dir",
+        "sich"
+      ],
+      "answer": 0,
+      "why": "Наказ до *du*: підмет зникає, а зворотний займенник *dich* лишається. *sich* — для *Sie* (*Beeilen Sie sich!*), *dir* — Dativ."
+    },
+    {
+      "id": "reflexive-verbs-5",
+      "type": "choice",
+      "q": "Guten Tag, Frau Klein! Setzen Sie ___ bitte!",
+      "options": [
+        "sich",
+        "Ihnen",
+        "euch",
+        "Sie"
+      ],
+      "answer": 0,
+      "why": "До ввічливого *Sie* зворотний займенник — *sich*, з малої літери. *Ihnen* — Dativ («Вам»), *euch* — для *ihr*."
+    },
+    {
+      "id": "reflexive-verbs-6",
+      "type": "choice",
+      "q": "Lea ___ sich sehr über das Geschenk gefreut.",
+      "options": [
+        "hat",
+        "ist",
+        "wird",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "Дієслова з *sich* утворюють Perfekt із *haben*: *Lea hat sich gefreut.* *ist* — типова помилка, *wird* з *gefreut* тут не поєднується, *sind* — множина."
+    },
+    {
+      "id": "reflexive-verbs-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Heute fühle ich mich besser.",
+        "Heute fühle mich ich besser.",
+        "Heute ich fühle mich besser.",
+        "Heute mich fühle ich besser."
+      ],
+      "answer": 0,
+      "why": "*fühle* — на другому місці, за ним підмет-займенник *ich*, і лише потім *mich*. Перед дієсловом може стояти тільки одна частина речення — *Heute*.",
+      "hint": "Сьогодні я почуваюся краще."
+    },
+    {
+      "id": "reflexive-verbs-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Der Kurs beginnt um neun Uhr.",
+        "Der Kurs beginnt sich um neun Uhr.",
+        "Der Kurs sich beginnt um neun Uhr.",
+        "Der Kurs beginnt ihn um neun Uhr."
+      ],
+      "answer": 0,
+      "why": "«Починатися» — просто *beginnen*, без *sich*: українське «-ся» тут не перекладаємо.",
+      "hint": "Курс починається о дев'ятій."
+    },
+    {
+      "id": "reflexive-verbs-9",
+      "type": "choice",
+      "q": "Wann trefft ihr ___ morgen?",
+      "options": [
+        "euch",
+        "sich",
+        "dir",
+        "ihr"
+      ],
+      "answer": 0,
+      "why": "Підмет *ihr* → *euch*. *sich* — для третьої особи та *Sie*, *dir* — Dativ від *du*, а *ihr* — сам підмет."
+    },
+    {
+      "id": "reflexive-verbs-10",
+      "type": "choice",
+      "q": "Es ist spät, wir müssen ___.",
+      "options": [
+        "uns beeilen",
+        "beeilen uns",
+        "sich beeilen",
+        "beeilen"
+      ],
+      "answer": 0,
+      "why": "З модальним дієсловом займенник стоїть перед інфінітивом: *wir müssen uns beeilen*. *sich* не відповідає підмету *wir*, а без займенника *beeilen* не вживають."
+    },
+    {
+      "id": "reflexive-verbs-11",
+      "type": "choice",
+      "q": "Warum ___? Das ist nicht lustig!",
+      "options": [
+        "lachst du",
+        "lachst du dich",
+        "lachst dich du",
+        "lachst du sich"
+      ],
+      "answer": 0,
+      "why": "«Сміятися» — *lachen*, без зворотного займенника. «-ся» є лише в українському дієслові.",
+      "hint": "Чому ти смієшся?"
+    },
+    {
+      "id": "reflexive-verbs-12",
+      "type": "choice",
+      "q": "Ich bin müde, weil ich ___ heute noch nicht ausgeruht habe.",
+      "options": [
+        "mich",
+        "sich",
+        "mir",
+        "dich"
+      ],
+      "answer": 0,
+      "why": "*sich ausruhen* («відпочивати»): для *ich* — *mich*; у підрядному реченні він стоїть одразу після підмета. *mir* — Dativ, *sich* — третя особа."
+    },
+    {
+      "id": "reflexive-verbs-13",
+      "type": "fill",
+      "q": "Freust du ___? Morgen haben wir frei!",
+      "answer": [
+        "dich"
+      ],
+      "why": "*sich freuen*: для *du* — *dich*. У питанні займенник стоїть після підмета.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-verbs-14",
+      "type": "fill",
+      "q": "Meine Kinder waschen ___ jeden Morgen.",
+      "answer": [
+        "sich"
+      ],
+      "why": "*Meine Kinder* = *sie* (вони), тому *sich*: діти миються самі.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-verbs-15",
+      "type": "fill",
+      "q": "Kinder, zieht ___ bitte schnell an!",
+      "answer": [
+        "euch"
+      ],
+      "why": "Наказ до *ihr*: займенник *euch*, а префікс *an* — у кінці: *Zieht euch an!*",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-verbs-16",
+      "type": "fill",
+      "q": "Letzte Woche ___ ich mich erkältet.",
+      "answer": [
+        "habe"
+      ],
+      "why": "*sich erkälten* («застудитися») має *sich*, тому Perfekt із *haben*; для *ich* — *habe*. *bin* можливе лише без *mich*: *Ich bin erkältet.*",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "reflexive-verbs-17",
+      "type": "fill",
+      "q": "Am Sonntag ruhen wir ___ aus.",
+      "answer": [
+        "uns"
+      ],
+      "why": "*sich ausruhen*: для *wir* — *uns*. Займенник стоїть після підмета, префікс *aus* — у кінці.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-verbs-18",
+      "type": "fill",
+      "q": "Er ___ (fühlen) sich in der neuen Wohnung sehr wohl.",
+      "answer": [
+        "fühlt"
+      ],
+      "why": "Підмет *er* → *fühlt*, а *sich* стоїть одразу після дієслова: *Er fühlt sich wohl.*"
+    },
+    {
+      "id": "reflexive-verbs-19",
+      "type": "fill",
+      "q": "Tom, du musst ___ entschuldigen!",
+      "answer": [
+        "dich"
+      ],
+      "why": "*sich entschuldigen* («вибачитися»): для *du* — *dich*. Займенник стоїть перед інфінітивом.",
+      "hint": "(зворотний займенник)"
+    },
+    {
+      "id": "reflexive-verbs-20",
+      "type": "order",
+      "words": [
+        "Heute",
+        "fühle",
+        "ich",
+        "mich",
+        "gut"
+      ],
+      "answer": [
+        "Heute fühle ich mich gut",
+        "Ich fühle mich heute gut"
+      ],
+      "why": "З *Heute* на початку *mich* іде після *ich*; якщо починає підмет, *mich* стоїть одразу після дієслова.",
+      "hint": "Сьогодні я добре почуваюся."
+    },
+    {
+      "id": "reflexive-verbs-21",
+      "type": "order",
+      "words": [
+        "Wo",
+        "treffen",
+        "wir",
+        "uns"
+      ],
+      "answer": [
+        "Wo treffen wir uns"
+      ],
+      "why": "Питальне слово, дієслово, підмет *wir*, а після нього — *uns*.",
+      "hint": "Де ми зустрінемося?"
+    },
+    {
+      "id": "reflexive-verbs-22",
+      "type": "order",
+      "words": [
+        "Setzen",
+        "Sie",
+        "sich",
+        "bitte"
+      ],
+      "answer": [
+        "Setzen Sie sich bitte",
+        "Bitte setzen Sie sich"
+      ],
+      "why": "У ввічливому наказі дієслово перше, далі *Sie*, а за ним *sich*. *Bitte* може стояти на початку або в кінці.",
+      "hint": "Сідайте, будь ласка."
+    },
+    {
+      "id": "reflexive-verbs-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "mich",
+        "sehr",
+        "gefreut"
+      ],
+      "answer": [
+        "Ich habe mich sehr gefreut"
+      ],
+      "why": "Perfekt із *haben*: *mich* — одразу після *habe*, *gefreut* — у кінці.",
+      "hint": "Я дуже зрадів."
+    },
+    {
+      "id": "reflexive-verbs-24",
+      "type": "order",
+      "words": [
+        "Warum",
+        "musst",
+        "du",
+        "dich",
+        "beeilen"
+      ],
+      "answer": [
+        "Warum musst du dich beeilen"
+      ],
+      "why": "Після *musst* — підмет *du*, далі *dich*, а інфінітив *beeilen* — останній.",
+      "hint": "Чому тобі треба поспішати?"
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "traer-llevar-1",
+      "type": "choice",
+      "q": "Camarero, estamos en esta mesa. ¿Nos ___ la cuenta, por favor?",
+      "options": [
+        "trae",
+        "lleva",
+        "viene",
+        "va"
+      ],
+      "answer": 0,
+      "why": "Рахунок має опинитися тут, біля нас, — *traer*. *lleva* — «віднесе» кудись від нас, а *venir* і *ir* не мають додатка."
+    },
+    {
+      "id": "traer-llevar-2",
+      "type": "choice",
+      "q": "Ahora estoy en mi casa. Esta noche voy a tu casa y ___ el postre.",
+      "options": [
+        "traigo",
+        "llevo",
+        "vengo",
+        "voy"
+      ],
+      "answer": 1,
+      "why": "Мовець рухається від себе (*voy a tu casa*), тому *llevo*, хоч українською «принесу». *traigo* сказав би той, хто вже в тебе вдома."
+    },
+    {
+      "id": "traer-llevar-3",
+      "type": "choice",
+      "q": "Cada mañana salgo de casa y ___ a los niños al colegio.",
+      "options": [
+        "traigo",
+        "vengo",
+        "llevo",
+        "voy"
+      ],
+      "answer": 2,
+      "why": "Від дому до іншого місця — *llevar*. Людей теж «відводять» цим дієсловом; *ir* і *venir* не можуть мати додатка *a los niños*."
+    },
+    {
+      "id": "traer-llevar-4",
+      "type": "choice",
+      "q": "Estoy en el sofá. Ven aquí y ___ el periódico, por favor.",
+      "options": [
+        "llévame",
+        "vete",
+        "voy",
+        "tráeme"
+      ],
+      "answer": 3,
+      "why": "«Іди сюди» — отже й газета рухається сюди, до мене: *tráeme*. *llévame* означало б рух від мовця."
+    },
+    {
+      "id": "traer-llevar-5",
+      "type": "choice",
+      "q": "Mi abuela ve mal y siempre ___ gafas.",
+      "options": [
+        "lleva",
+        "pone",
+        "viste",
+        "va"
+      ],
+      "answer": 0,
+      "why": "Носити на собі одяг чи окуляри — *llevar*. *poner* без *se* — «класти», а *vestir* з окулярами не вживають."
+    },
+    {
+      "id": "traer-llevar-6",
+      "type": "choice",
+      "q": "No puedo comer este plato porque ___ ajo.",
+      "options": [
+        "pone",
+        "lleva",
+        "va",
+        "viene"
+      ],
+      "answer": 1,
+      "why": "«Має в собі, містить» про страву — *llevar*: *lleva ajo*. *va* і *viene* — дієслова руху, а *pone* — «він кладе»."
+    },
+    {
+      "id": "traer-llevar-7",
+      "type": "choice",
+      "q": "¿Qué me has ___ de Argentina? —Un regalo. Toma, es para ti.",
+      "options": [
+        "llevado",
+        "trajo",
+        "traído",
+        "traer"
+      ],
+      "answer": 2,
+      "why": "Подарунок уже тут, у мене, — *traer*; після *has* — participio *traído*. *trajo* — форма indefinido, *llevado* — рух в інше місце."
+    },
+    {
+      "id": "traer-llevar-8",
+      "type": "choice",
+      "q": "Yo siempre ___ pan cuando vengo a esta casa.",
+      "options": [
+        "traio",
+        "traeo",
+        "trayo",
+        "traigo"
+      ],
+      "answer": 3,
+      "why": "*vengo* показує рух сюди, а форма *yo* від *traer* неправильна — *traigo*, з *-go*, як *vengo*. Решти форм не існує."
+    },
+    {
+      "id": "traer-llevar-9",
+      "type": "choice",
+      "q": "Ayer Juan vino a mi casa y ___ una tarta muy rica.",
+      "options": [
+        "trajo",
+        "traió",
+        "trajió",
+        "traje"
+      ],
+      "answer": 0,
+      "why": "*vino a mi casa* — сюди, отже *traer*; indefinido для *él* — *trajo*, без знака наголосу. *traje* — «я приніс»."
+    },
+    {
+      "id": "traer-llevar-10",
+      "type": "choice",
+      "q": "Quiero una pizza para ___: no voy a comer aquí.",
+      "options": [
+        "traer",
+        "llevar",
+        "venir",
+        "ir"
+      ],
+      "answer": 1,
+      "why": "«На виніс» — сталий вираз *para llevar*: ви заберете їжу в інше місце. *para traer* так не кажуть."
+    },
+    {
+      "id": "traer-llevar-11",
+      "type": "choice",
+      "q": "Este autobús va al centro: te ___ a la plaza Mayor.",
+      "options": [
+        "trae",
+        "va",
+        "lleva",
+        "viene"
+      ],
+      "answer": 2,
+      "why": "Автобус їде туди (*va*), тому *te lleva* — «довезе тебе». *va* й *viene* не можуть мати додатка *te* в такому значенні."
+    },
+    {
+      "id": "traer-llevar-12",
+      "type": "choice",
+      "q": "Ви вдома й телефонуєте подрузі, яка в себе. Як сказати «Завтра я принесу тобі книжку»?",
+      "options": [
+        "Mañana te traigo el libro a tu casa.",
+        "Mañana te vengo el libro a tu casa.",
+        "Mañana te voy el libro a tu casa.",
+        "Mañana te llevo el libro a tu casa."
+      ],
+      "answer": 3,
+      "why": "Її дім — не там, де ви зараз, тож рух іде від вас: *llevo*. *traigo* означало б «принесу сюди», а *vengo* і *voy* не мають додатка."
+    },
+    {
+      "id": "traer-llevar-13",
+      "type": "choice",
+      "q": "Estoy en el salón. ___ un vaso de agua de la cocina, por favor.",
+      "options": [
+        "Tráeme",
+        "Llévame",
+        "Ven",
+        "Vete"
+      ],
+      "answer": 0,
+      "why": "Вода має прийти сюди, до мене, — *tráeme*. *Llévame* — «віднеси від мене» або «відвези мене», напрямок протилежний."
+    },
+    {
+      "id": "traer-llevar-14",
+      "type": "fill",
+      "q": "Estoy en mi mesa. ¿Me ___ un café, Ana? (ти)",
+      "answer": [
+        "traes",
+        "traerías"
+      ],
+      "hint": "(traer чи llevar?)",
+      "why": "Кава рухається до мовця, тому *traer*; з *tú* — *traes*. Можна й ввічливіше: *traerías*."
+    },
+    {
+      "id": "traer-llevar-15",
+      "type": "fill",
+      "q": "Mañana vamos a casa de Pablo. Nosotros ___ el vino.",
+      "answer": [
+        "llevamos",
+        "llevaremos"
+      ],
+      "hint": "(traer чи llevar?)",
+      "why": "*vamos* — рух в інше місце, отже *llevar*: *llevamos el vino*, хоч українською «принесемо»."
+    },
+    {
+      "id": "traer-llevar-16",
+      "type": "fill",
+      "q": "Espérame aquí: ahora mismo te ___ (traer, yo) el café.",
+      "answer": [
+        "traigo"
+      ],
+      "why": "Я повернуся сюди з кавою — *traer*. Форма *yo* неправильна: *traigo*."
+    },
+    {
+      "id": "traer-llevar-17",
+      "type": "fill",
+      "q": "Ayer mis padres me ___ (traer) un regalo de Sevilla.",
+      "answer": [
+        "trajeron"
+      ],
+      "why": "Indefinido від *traer* має основу *traj-*, а з *ellos* — *-eron*, без *i*: *trajeron*."
+    },
+    {
+      "id": "traer-llevar-18",
+      "type": "fill",
+      "q": "Hoy Marta ___ un vestido rojo muy bonito.",
+      "answer": [
+        "lleva"
+      ],
+      "hint": "(traer чи llevar? на ній)",
+      "why": "Те, що на людині зараз, — *llevar*: *lleva un vestido rojo*."
+    },
+    {
+      "id": "traer-llevar-19",
+      "type": "fill",
+      "q": "Mi abuelo no puede ir solo al hospital: tengo que ___ a mi abuelo en coche.",
+      "answer": [
+        "llevar"
+      ],
+      "hint": "(traer чи llevar?)",
+      "why": "Рух в інше місце, *al hospital*, — *llevar*. Після *tengo que* стоїть інфінітив."
+    },
+    {
+      "id": "traer-llevar-20",
+      "type": "fill",
+      "q": "El gazpacho ___ tomate, pepino y ajo.",
+      "answer": [
+        "lleva"
+      ],
+      "hint": "(traer чи llevar?)",
+      "why": "Склад страви — *llevar*: *lleva tomate*. Так само можна сказати *tiene tomate*."
+    },
+    {
+      "id": "traer-llevar-21",
+      "type": "fill",
+      "q": "—¿Vienes a mi fiesta? —Sí, voy y ___ (yo) mi guitarra.",
+      "answer": [
+        "llevo",
+        "llevaré"
+      ],
+      "hint": "(traer чи llevar?)",
+      "why": "Відповідь — *voy*, рух від мовця до друга, тому *llevo*. Господар питав би: *¿Traes la guitarra?*"
+    },
+    {
+      "id": "traer-llevar-22",
+      "type": "order",
+      "words": [
+        "Llevo",
+        "a",
+        "los",
+        "niños",
+        "al",
+        "parque"
+      ],
+      "answer": [
+        "Llevo a los niños al parque",
+        "Llevo al parque a los niños"
+      ],
+      "hint": "Я веду дітей у парк.",
+      "why": "Рух в інше місце — *llevar*. Перед людьми як додатком — *a*, а *a + el* зливається в *al*."
+    },
+    {
+      "id": "traer-llevar-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "traes",
+        "un",
+        "vaso",
+        "de",
+        "agua",
+        "por",
+        "favor"
+      ],
+      "answer": [
+        "Me traes un vaso de agua por favor",
+        "Por favor me traes un vaso de agua",
+        "Me traes por favor un vaso de agua"
+      ],
+      "hint": "Принесеш мені склянку води, будь ласка?",
+      "why": "До мовця — *traer*. Займенник *me* стоїть перед особовою формою."
+    },
+    {
+      "id": "traer-llevar-24",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermana",
+        "lleva",
+        "una",
+        "chaqueta",
+        "azul"
+      ],
+      "answer": [
+        "Mi hermana lleva una chaqueta azul"
+      ],
+      "hint": "На моїй сестрі синя куртка.",
+      "why": "Одяг на людині — *llevar*. Колір стоїть після іменника: *una chaqueta azul*."
+    },
+    {
+      "id": "traer-llevar-25",
+      "type": "order",
+      "words": [
+        "Ana",
+        "nos",
+        "ha",
+        "traído",
+        "un",
+        "pastel"
+      ],
+      "answer": [
+        "Ana nos ha traído un pastel"
+      ],
+      "hint": "Ана принесла нам торт.",
+      "why": "Торт уже тут, у нас, — *ha traído*. *nos* стоїть перед *ha*; розривати *ha traído* не можна."
+    }
+  ]
+}

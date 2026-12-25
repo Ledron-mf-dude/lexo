@@ -1,0 +1,296 @@
+{
+  "questions": [
+    {
+      "id": "bien-bueno-1",
+      "type": "choice",
+      "q": "Ana canta muy ___.",
+      "options": [
+        "bien",
+        "buena",
+        "bueno",
+        "buen"
+      ],
+      "answer": 0,
+      "why": "Як співає? — дію описує прислівник *bien*, він не змінюється. *buena* і *bueno* — прикметники (*una buena cantante*), *buen* стоїть лише перед іменником."
+    },
+    {
+      "id": "bien-bueno-2",
+      "type": "choice",
+      "q": "Es una ___ idea.",
+      "options": [
+        "bien",
+        "buena",
+        "buen",
+        "bueno"
+      ],
+      "answer": 1,
+      "why": "Яка ідея? — прикметник, узгоджений з *idea* (жіночий рід): *buena*. Форма *buen* — лише перед чоловічим родом, *bien* іменника так не описує."
+    },
+    {
+      "id": "bien-bueno-3",
+      "type": "choice",
+      "q": "Pablo es un ___ amigo.",
+      "options": [
+        "bueno",
+        "bien",
+        "buen",
+        "buena"
+      ],
+      "answer": 2,
+      "why": "Перед іменником чоловічого роду в однині *bueno* скорочується: *un buen amigo*. Повна форма — після іменника або після *ser*: *Es bueno*."
+    },
+    {
+      "id": "bien-bueno-4",
+      "type": "choice",
+      "q": "Hoy hace ___ tiempo: llueve y hace frío.",
+      "options": [
+        "malo",
+        "mala",
+        "malos",
+        "mal"
+      ],
+      "answer": 3,
+      "why": "*Malo* перед чоловічим родом в однині втрачає *-o*: *mal tiempo*. *Tiempo* — чоловічий рід, тому не *mala*."
+    },
+    {
+      "id": "bien-bueno-5",
+      "type": "choice",
+      "q": "La sopa está muy ___. ¿Me das un poco más?",
+      "options": [
+        "buena",
+        "bueno",
+        "buen",
+        "buenos"
+      ],
+      "answer": 0,
+      "why": "Про смак — *estar* + *bueno*, узгоджене з *la sopa*: *está buena* «смачна». *bueno* — чоловічий рід, *buen* — лише перед іменником."
+    },
+    {
+      "id": "bien-bueno-6",
+      "type": "choice",
+      "q": "—¿Cómo está tu madre? —Está ___, gracias.",
+      "options": [
+        "buen",
+        "bien",
+        "bueno",
+        "bienes"
+      ],
+      "answer": 1,
+      "why": "Самопочуття — *estar bien*, для чоловіків і жінок однаково. *bueno* не узгоджується з *madre*, *buen* потребує іменника, а *bienes* — це «майно»."
+    },
+    {
+      "id": "bien-bueno-7",
+      "type": "choice",
+      "q": "Estos zapatos son muy ___: tengo los míos desde hace diez años.",
+      "options": [
+        "bien",
+        "buenas",
+        "buenos",
+        "buen"
+      ],
+      "answer": 2,
+      "why": "*Ser* + якість речі — прикметник: *son buenos*, узгоджений із *zapatos*. *son bien* так не кажуть, *buenas* — жіночий рід."
+    },
+    {
+      "id": "bien-bueno-8",
+      "type": "choice",
+      "q": "¿Puedes hablar más alto? No te oigo ___.",
+      "options": [
+        "bueno",
+        "buen",
+        "buena",
+        "bien"
+      ],
+      "answer": 3,
+      "why": "Як чую? — прислівник: *no te oigo bien*. *Bueno, buena, buen* — прикметники, з дієсловом *oír* вони не поєднуються."
+    },
+    {
+      "id": "bien-bueno-9",
+      "type": "choice",
+      "q": "Yo hablo inglés mal, pero mi hermano habla todavía ___.",
+      "options": [
+        "peor",
+        "malo",
+        "más malo",
+        "mala"
+      ],
+      "answer": 0,
+      "why": "«Ще гірше» — *peor*, спільний вищий ступінь для *mal* і *malo*. *malo, mala, más malo* — прикметники, а йдеться про те, як він говорить."
+    },
+    {
+      "id": "bien-bueno-10",
+      "type": "choice",
+      "q": "Este hotel es ___ que el otro.",
+      "options": [
+        "más bien",
+        "mejor",
+        "más buen",
+        "bien"
+      ],
+      "answer": 1,
+      "why": "«Кращий за» — *mejor que*. *más bien* означає «радше», *más buen* не існує, а *bien* не порівнює."
+    },
+    {
+      "id": "bien-bueno-11",
+      "type": "choice",
+      "q": "Що означає «Las fresas están buenas»?",
+      "options": [
+        "Полуниці корисні для здоров'я.",
+        "Полуниць багато.",
+        "Полуниці смачні.",
+        "Полуниці дешеві."
+      ],
+      "answer": 2,
+      "why": "*Estar bueno* про їжу — «смачний» (ось ця страва зараз). Корисність для здоров'я — *ser bueno*: *Las fresas son buenas para la salud*."
+    },
+    {
+      "id": "bien-bueno-12",
+      "type": "choice",
+      "q": "—¿Quedamos a las seis? —Vale, está ___.",
+      "options": [
+        "buen",
+        "buena",
+        "buenas",
+        "bien"
+      ],
+      "answer": 3,
+      "why": "«Гаразд, добре» — *está bien*. *buen* потребує іменника після себе, а жіночому роду *buena, buenas* немає з чим узгодитися."
+    },
+    {
+      "id": "bien-bueno-13",
+      "type": "choice",
+      "q": "Mis notas son ___: tengo que estudiar más.",
+      "options": [
+        "malas",
+        "mal",
+        "malos",
+        "mala"
+      ],
+      "answer": 0,
+      "why": "Які оцінки? — *ser* + прикметник, узгоджений з *notas*: *malas*. *mal* — прислівник («погано»), *malos* — чоловічий рід, *mala* — однина."
+    },
+    {
+      "id": "bien-bueno-14",
+      "type": "fill",
+      "q": "Marta es una ___ (bueno) profesora.",
+      "answer": [
+        "buena"
+      ],
+      "why": "Перед жіночим родом форма не скорочується: *una buena profesora*."
+    },
+    {
+      "id": "bien-bueno-15",
+      "type": "fill",
+      "q": "Es un ___ (bueno) hotel, pero muy caro.",
+      "answer": [
+        "buen"
+      ],
+      "why": "Перед чоловічим родом в однині — *buen*: *un buen hotel*. Після іменника було б *un hotel bueno*."
+    },
+    {
+      "id": "bien-bueno-16",
+      "type": "fill",
+      "q": "Duermo muy ___ en este hotel: hay mucho ruido.",
+      "answer": [
+        "mal"
+      ],
+      "hint": "(погано)",
+      "why": "Як сплю? — прислівник *mal*, він не змінюється. *malo* описувало б іменник."
+    },
+    {
+      "id": "bien-bueno-17",
+      "type": "fill",
+      "q": "Los tomates de mi abuelo son muy ___ (bueno).",
+      "answer": [
+        "buenos"
+      ],
+      "why": "Після *ser* прикметник узгоджується з підметом: *los tomates* — *buenos*."
+    },
+    {
+      "id": "bien-bueno-18",
+      "type": "fill",
+      "q": "Este café es malo, pero ese es todavía ___.",
+      "answer": [
+        "peor"
+      ],
+      "hint": "(гірший, одним словом)",
+      "why": "Вищий ступінь від *malo* — *peor*: «ще гірший»."
+    },
+    {
+      "id": "bien-bueno-19",
+      "type": "fill",
+      "q": "No me siento ___: me duele la cabeza.",
+      "answer": [
+        "bien"
+      ],
+      "hint": "(добре)",
+      "why": "Самопочуття — *sentirse bien*, прислівник, однаковий для всіх."
+    },
+    {
+      "id": "bien-bueno-20",
+      "type": "order",
+      "words": [
+        "Tu",
+        "hermana",
+        "baila",
+        "muy",
+        "bien"
+      ],
+      "answer": [
+        "Tu hermana baila muy bien",
+        "Baila muy bien tu hermana"
+      ],
+      "hint": "Твоя сестра дуже добре танцює.",
+      "why": "Як танцює? — прислівник *bien*, одразу після *muy*; з *hermana* він не узгоджується."
+    },
+    {
+      "id": "bien-bueno-21",
+      "type": "order",
+      "words": [
+        "Es",
+        "un",
+        "buen",
+        "restaurante"
+      ],
+      "answer": [
+        "Es un buen restaurante"
+      ],
+      "hint": "Це хороший ресторан.",
+      "why": "Перед чоловічим родом *bueno* стає *buen*: *un buen restaurante*."
+    },
+    {
+      "id": "bien-bueno-22",
+      "type": "order",
+      "words": [
+        "Esta",
+        "paella",
+        "está",
+        "muy",
+        "buena"
+      ],
+      "answer": [
+        "Esta paella está muy buena",
+        "Está muy buena esta paella"
+      ],
+      "hint": "Ця паелья дуже смачна.",
+      "why": "Смак — *estar* + прикметник, узгоджений з *paella*: *buena*."
+    },
+    {
+      "id": "bien-bueno-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "no",
+        "me",
+        "encuentro",
+        "bien"
+      ],
+      "answer": [
+        "Hoy no me encuentro bien",
+        "No me encuentro bien hoy"
+      ],
+      "hint": "Сьогодні я погано почуваюся.",
+      "why": "*Encontrarse bien* — «добре почуватися», з прислівником. *Hoy* — на початку або в кінці."
+    }
+  ]
+}

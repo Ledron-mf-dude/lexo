@@ -1,0 +1,345 @@
+{
+  "questions": [
+    {
+      "id": "indefinido-irregular-1",
+      "type": "choice",
+      "q": "El verano pasado ___ a Barcelona en tren.",
+      "hint": "(я)",
+      "options": [
+        "fui",
+        "fue",
+        "fuiste",
+        "voy"
+      ],
+      "answer": 0,
+      "why": "«Я поїхав» від *ir* — *fui*: *Fui a Barcelona.* *fue* — «він, вона», *fuiste* — «ти», *voy* — теперішній час, а мова про минуле літо."
+    },
+    {
+      "id": "indefinido-irregular-2",
+      "type": "choice",
+      "q": "Ayer Ana ___ al médico.",
+      "options": [
+        "fue",
+        "fui",
+        "fueron",
+        "va"
+      ],
+      "answer": 0,
+      "why": "*Ana* — третя особа, *ir* → *fue*, без знака наголосу. *fui* — «я», *fueron* — «вони», *va* — теперішній час, з *ayer* не поєднується."
+    },
+    {
+      "id": "indefinido-irregular-3",
+      "type": "choice",
+      "q": "La fiesta de ayer ___ muy divertida.",
+      "options": [
+        "fue",
+        "fui",
+        "fueron",
+        "hizo"
+      ],
+      "answer": 0,
+      "why": "Яка була вечірка — *ser*, а форма *ser* для «вона» — *fue*. *fui* — «я», *fueron* — множина, *hizo* — від *hacer* («зробив»)."
+    },
+    {
+      "id": "indefinido-irregular-4",
+      "type": "choice",
+      "q": "¿Qué ___ tú el fin de semana pasado?",
+      "options": [
+        "hiciste",
+        "hizo",
+        "haciste",
+        "haces"
+      ],
+      "answer": 0,
+      "why": "*hacer* має корінь *hic-*, а з *tú* закінчення *-iste*: *hiciste*. *hizo* — «він, вона», форма *haciste* не існує, *haces* — теперішній час."
+    },
+    {
+      "id": "indefinido-irregular-5",
+      "type": "choice",
+      "q": "Ayer Pablo ___ la cena para todos.",
+      "options": [
+        "hizo",
+        "hació",
+        "hice",
+        "hace"
+      ],
+      "answer": 0,
+      "why": "Третя особа від *hacer* — *hizo*, через *z*. *hació* — помилка: дієслово неправильне; *hice* — «я», *hace* — теперішній час."
+    },
+    {
+      "id": "indefinido-irregular-6",
+      "type": "choice",
+      "q": "El sábado pasado no ___ salir: trabajé todo el día.",
+      "hint": "(я)",
+      "options": [
+        "pude",
+        "podí",
+        "pudo",
+        "puedo"
+      ],
+      "answer": 0,
+      "why": "*poder* → корінь *pud-*, «я» — *-e*: *pude*. *podí* утворено як правильне дієслово, *pudo* — «він, вона», *puedo* — теперішній час."
+    },
+    {
+      "id": "indefinido-irregular-7",
+      "type": "choice",
+      "q": "Mis amigos ___ a verme ayer.",
+      "options": [
+        "vinieron",
+        "venieron",
+        "vino",
+        "vienen"
+      ],
+      "answer": 0,
+      "why": "*venir* → *vin-*, «вони» — *-ieron*: *vinieron*. Корінь *ven-* у цьому часі не вживаємо, *vino* — однина, *vienen* — теперішній час."
+    },
+    {
+      "id": "indefinido-irregular-8",
+      "type": "choice",
+      "q": "Ayer mis padres me ___ la verdad.",
+      "options": [
+        "dijeron",
+        "dijieron",
+        "decieron",
+        "dicen"
+      ],
+      "answer": 0,
+      "why": "Після кореня на *j* закінчення «вони» — *-eron* без *i*: *dijeron*. *dijieron* і *decieron* — помилкові форми, *dicen* — теперішній час."
+    },
+    {
+      "id": "indefinido-irregular-9",
+      "type": "choice",
+      "q": "Ayer ___ muchos coches en el centro.",
+      "options": [
+        "hubo",
+        "hubieron",
+        "hay",
+        "fueron"
+      ],
+      "answer": 0,
+      "why": "Минуле від *hay* — *hubo*, одна форма й для множини: *Hubo muchos coches.* *hubieron* тут — помилка, *hay* — теперішній час, *fueron* — від *ser / ir*, а мова про наявність."
+    },
+    {
+      "id": "indefinido-irregular-10",
+      "type": "choice",
+      "q": "¿Quién ___ el pan ayer?",
+      "options": [
+        "trajo",
+        "trajó",
+        "traje",
+        "trae"
+      ],
+      "answer": 0,
+      "why": "*traer* → *traj-*, третя особа — *-o* без знака наголосу: *trajo*. *traje* — «я», *trae* — теперішній час; *trajó* зі знаком — помилка, бо наголос падає на корінь."
+    },
+    {
+      "id": "indefinido-irregular-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ayer tuve mucho trabajo.",
+        "Ayer tuvé mucho trabajo.",
+        "Ayer tení mucho trabajo.",
+        "Ayer tengo mucho trabajo."
+      ],
+      "answer": 0,
+      "why": "*tener* → *tuv-*, «я» — *tuve*, наголос на корені, тому без знака. *tení* утворено як правильне дієслово, *tengo* — теперішній час, а *ayer* — це вчора."
+    },
+    {
+      "id": "indefinido-irregular-12",
+      "type": "choice",
+      "q": "У якому реченні *fue* — від дієслова *ir*?",
+      "options": [
+        "Ana fue al banco ayer.",
+        "Su abuelo fue médico.",
+        "La película fue muy larga.",
+        "El viaje fue muy bonito."
+      ],
+      "answer": 0,
+      "why": "*ir* впізнаємо за напрямком: *fue al banco* — «пішла до банку». В інших реченнях *fue* — від *ser*: ким був дідусь, яким був фільм, якою була подорож."
+    },
+    {
+      "id": "indefinido-irregular-13",
+      "type": "choice",
+      "q": "Ayer ___ en casa todo el día.",
+      "hint": "(я)",
+      "options": [
+        "estuve",
+        "fui",
+        "estuvo",
+        "estoy"
+      ],
+      "answer": 0,
+      "why": "Де хтось був — *estar*: *estuve en casa*. *fui* — «я пішов» або «я був (кимось)», з *en casa* не підходить; *estuvo* — «він, вона», *estoy* — теперішній час."
+    },
+    {
+      "id": "indefinido-irregular-14",
+      "type": "choice",
+      "q": "Що означає *Ayer supe la verdad*?",
+      "options": [
+        "Учора я дізнався правду.",
+        "Учора я сказав правду.",
+        "Учора я хотів правди.",
+        "Учора він дізнався правду."
+      ],
+      "answer": 0,
+      "why": "*saber* в indefinido — це подія: *supe* — «я дізнався». «Сказав» — *dije*, «хотів» — *quise*, а «він дізнався» — *supo*."
+    },
+    {
+      "id": "indefinido-irregular-15",
+      "type": "fill",
+      "q": "Ayer yo ___ (dar) un paseo por el parque.",
+      "hint": "(indefinido)",
+      "answer": [
+        "di"
+      ],
+      "why": "*dar* бере закінчення дієслів на -er: *di, diste, dio*. Форма *di* має один склад, тому знака наголосу немає."
+    },
+    {
+      "id": "indefinido-irregular-16",
+      "type": "fill",
+      "q": "Anoche mi madre ___ (poner) la mesa y cenamos.",
+      "hint": "(indefinido)",
+      "answer": [
+        "puso"
+      ],
+      "why": "*poner* → корінь *pus-*, третя особа — *-o*: *puso la mesa* — «накрила на стіл»."
+    },
+    {
+      "id": "indefinido-irregular-17",
+      "type": "fill",
+      "q": "El lunes pasado nosotros ___ (tener) una reunión muy larga.",
+      "hint": "(indefinido)",
+      "answer": [
+        "tuvimos"
+      ],
+      "why": "*tener* → *tuv-*, «ми» — *-imos*: *tuvimos*. *tenemos* — теперішній час."
+    },
+    {
+      "id": "indefinido-irregular-18",
+      "type": "fill",
+      "q": "¿Dónde ___ (estar) vosotros el domingo pasado?",
+      "hint": "(indefinido)",
+      "answer": [
+        "estuvisteis"
+      ],
+      "why": "*estar* → *estuv-*, *vosotros* — *-isteis*: *estuvisteis*."
+    },
+    {
+      "id": "indefinido-irregular-19",
+      "type": "fill",
+      "q": "El año pasado mis primos ___ (venir) a España.",
+      "hint": "(indefinido)",
+      "answer": [
+        "vinieron"
+      ],
+      "why": "*venir* → *vin-*, «вони» — *-ieron*: *vinieron*. Це не *j*-корінь, тому *i* лишається."
+    },
+    {
+      "id": "indefinido-irregular-20",
+      "type": "fill",
+      "q": "Ayer Marta me ___ (decir) la verdad.",
+      "hint": "(indefinido)",
+      "answer": [
+        "dijo"
+      ],
+      "why": "*decir* → *dij-*, третя особа — *-o* без знака наголосу: *dijo*."
+    },
+    {
+      "id": "indefinido-irregular-21",
+      "type": "fill",
+      "q": "Anoche Juan ___ (conducir) cuatro horas.",
+      "hint": "(indefinido)",
+      "answer": [
+        "condujo"
+      ],
+      "why": "*conducir* → *conduj-*, як *decir → dij-*: *condujo*."
+    },
+    {
+      "id": "indefinido-irregular-22",
+      "type": "order",
+      "words": [
+        "El",
+        "domingo",
+        "fuimos",
+        "a",
+        "la",
+        "playa"
+      ],
+      "answer": [
+        "El domingo fuimos a la playa",
+        "Fuimos a la playa el domingo"
+      ],
+      "hint": "У неділю ми їздили на пляж.",
+      "why": "*ir* → *fuimos*, куди — *a la playa*. *el domingo* може стояти на початку або в кінці."
+    },
+    {
+      "id": "indefinido-irregular-23",
+      "type": "order",
+      "words": [
+        "Qué",
+        "hicisteis",
+        "ayer",
+        "por",
+        "la",
+        "tarde"
+      ],
+      "answer": [
+        "Qué hicisteis ayer por la tarde"
+      ],
+      "hint": "Що ви робили вчора після обіду?",
+      "why": "Питальне слово *qué* — на початку, далі *hicisteis* (*hacer*, *vosotros*). *ayer por la tarde* — сталий вираз."
+    },
+    {
+      "id": "indefinido-irregular-24",
+      "type": "order",
+      "words": [
+        "No",
+        "pude",
+        "dormir",
+        "en",
+        "el",
+        "tren"
+      ],
+      "answer": [
+        "No pude dormir en el tren",
+        "En el tren no pude dormir"
+      ],
+      "hint": "Я не міг спати в поїзді.",
+      "why": "*poder* → *pude*, після нього інфінітив. *no* — перед *pude*, а місце можна винести на початок."
+    },
+    {
+      "id": "indefinido-irregular-25",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "me",
+        "dijo",
+        "la",
+        "verdad"
+      ],
+      "answer": [
+        "Mi hermano me dijo la verdad"
+      ],
+      "hint": "Мій брат сказав мені правду.",
+      "why": "*decir* → *dijo*; займенник *me* стоїть перед дієсловом."
+    },
+    {
+      "id": "indefinido-irregular-26",
+      "type": "order",
+      "words": [
+        "Tuvimos",
+        "que",
+        "esperar",
+        "dos",
+        "horas"
+      ],
+      "answer": [
+        "Tuvimos que esperar dos horas"
+      ],
+      "hint": "Нам довелося чекати дві години.",
+      "why": "*tener que* у минулому — *tuvimos que* + інфінітив: «нам довелося, ми мусили»."
+    }
+  ]
+}

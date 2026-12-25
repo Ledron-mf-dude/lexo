@@ -1,0 +1,301 @@
+{
+  "questions": [
+    {
+      "id": "perfecto-indefinido-1",
+      "type": "choice",
+      "q": "Ayer yo ___ al cine con Marta.",
+      "options": [
+        "fui",
+        "he ido",
+        "voy",
+        "he fui"
+      ],
+      "answer": 0,
+      "why": "*Ayer* — день, що вже закінчився, тому indefinido: *fui*. *he ido* пасує до *hoy* чи *esta semana*, але не до *ayer*; *voy* — теперішній час, а *he fui* змішує два часи."
+    },
+    {
+      "id": "perfecto-indefinido-2",
+      "type": "choice",
+      "q": "La semana pasada nosotros ___ el Museo del Prado.",
+      "options": [
+        "hemos visitado",
+        "visitamos",
+        "han visitado",
+        "hemos visitamos"
+      ],
+      "answer": 1,
+      "why": "*La semana pasada* — закінчений проміжок, отже indefinido: *visitamos*. *hemos visitado* підійшло б до *esta semana*; *han* — не та особа, *hemos visitamos* — два часи разом."
+    },
+    {
+      "id": "perfecto-indefinido-3",
+      "type": "choice",
+      "q": "___ he visto a Pablo en el metro.",
+      "options": [
+        "Ayer",
+        "La semana pasada",
+        "Esta mañana",
+        "Hace dos días"
+      ],
+      "answer": 2,
+      "why": "*he visto* — perfecto, тож проміжок має ще тривати: *esta mañana* — ранок сьогоднішнього дня. *Ayer, la semana pasada, hace dos días* вимагають indefinido: *vi*."
+    },
+    {
+      "id": "perfecto-indefinido-4",
+      "type": "choice",
+      "q": "___ hemos trabajado mucho.",
+      "options": [
+        "El año pasado",
+        "En 2018",
+        "Hace un año",
+        "Este año"
+      ],
+      "answer": 3,
+      "why": "Perfecto *hemos trabajado* — про проміжок, що ще триває: *este año*. *El año pasado, en 2018, hace un año* уже минули, з ними — *trabajamos*."
+    },
+    {
+      "id": "perfecto-indefinido-5",
+      "type": "choice",
+      "q": "—¿Has estado en Sevilla? —Sí, ___ en 2019.",
+      "options": [
+        "estuve",
+        "he estado",
+        "estoy",
+        "he estuve"
+      ],
+      "answer": 0,
+      "why": "Питання — про досвід (perfecto), а у відповіді є дата, *en 2019*, тому indefinido: *estuve*. *he estado* з датою в минулому не вживають, *estoy* — теперішній час."
+    },
+    {
+      "id": "perfecto-indefinido-6",
+      "type": "choice",
+      "q": "Hace dos días ___ a mi profesora en el supermercado.",
+      "options": [
+        "he visto",
+        "vi",
+        "veo",
+        "he vi"
+      ],
+      "answer": 1,
+      "why": "*Hace dos días* — «два дні тому», закінчений момент: *vi*. *he visto* стояло б із *hoy*; *veo* — теперішній час."
+    },
+    {
+      "id": "perfecto-indefinido-7",
+      "type": "choice",
+      "q": "Mi hijo ___ en 2015.",
+      "options": [
+        "ha nacido",
+        "ha nació",
+        "nació",
+        "han nacido"
+      ],
+      "answer": 2,
+      "why": "Рік 2015 давно закінчився — indefinido: *nació*. *ha nacido* кажуть про дитину, яка з'явилася сьогодні чи цього місяця; *ha nació* — неможливе поєднання."
+    },
+    {
+      "id": "perfecto-indefinido-8",
+      "type": "choice",
+      "q": "Nunca ___ paella. Hoy quiero probarla.",
+      "options": [
+        "he comí",
+        "soy comido",
+        "tengo comido",
+        "he comido"
+      ],
+      "answer": 3,
+      "why": "Досвід дотепер із *nunca* — perfecto: *haber* + participio, *he comido*. Після *he* не може стояти *comí*, а *ser* і *tener* цього часу не утворюють."
+    },
+    {
+      "id": "perfecto-indefinido-9",
+      "type": "choice",
+      "q": "¿___ alguna vez en México?",
+      "options": [
+        "Has estado",
+        "Has estuviste",
+        "Has sido",
+        "Tienes estado"
+      ],
+      "answer": 0,
+      "why": "«Чи бував колись» — досвід без дати: *¿Has estado alguna vez…?* Після *has* потрібне participio *estado*, а не *estuviste*; *has sido* — від *ser*, а місце називає *estar*; *tener* тут не допоміжне."
+    },
+    {
+      "id": "perfecto-indefinido-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Anoche he cenado en casa de Ana.",
+        "Anoche cené en casa de Ana.",
+        "Anoche he cené en casa de Ana.",
+        "Anoche cenado en casa de Ana."
+      ],
+      "answer": 1,
+      "why": "*Anoche* (учора ввечері) — закінчений проміжок, тому *cené*. *he cenado* пасує до *esta noche*, а *cenado* без *haber* — не час, а лише participio."
+    },
+    {
+      "id": "perfecto-indefinido-11",
+      "type": "choice",
+      "q": "—¿Cuándo ___ a España? —Hace tres años.",
+      "options": [
+        "has llegado",
+        "llegarás",
+        "llegaste",
+        "has llegaste"
+      ],
+      "answer": 2,
+      "why": "Відповідь — *hace tres años*, тобто закінчений момент, отже й питання в indefinido: *¿Cuándo llegaste?* *has llegado* — про сьогодні, *llegarás* — про майбутнє."
+    },
+    {
+      "id": "perfecto-indefinido-12",
+      "type": "choice",
+      "q": "—¿Has visto esta película? —Sí, la ___ el sábado pasado.",
+      "options": [
+        "he visto",
+        "ha visto",
+        "veo",
+        "vi"
+      ],
+      "answer": 3,
+      "why": "*El sábado pasado* називає закінчений день, тому відповідь переходить в indefinido: *la vi*. *he visto* було б добре без дати: *Sí, ya la he visto*."
+    },
+    {
+      "id": "perfecto-indefinido-13",
+      "type": "fill",
+      "q": "El mes pasado Ana ___ (viajar) dos veces a Bilbao.",
+      "answer": [
+        "viajó"
+      ],
+      "why": "*El mes pasado* закінчився — indefinido, *ella viajó*. З *este mes* було б *ha viajado*."
+    },
+    {
+      "id": "perfecto-indefinido-14",
+      "type": "fill",
+      "q": "Este mes Ana ___ (viajar) dos veces a Bilbao.",
+      "answer": [
+        "ha viajado"
+      ],
+      "hint": "(норма Іспанії)",
+      "why": "*Este mes* ще триває, тому в Іспанії — perfecto: *ha viajado*. З *el mes pasado* було б *viajó*. У Латинській Америці *viajó* кажуть і тут."
+    },
+    {
+      "id": "perfecto-indefinido-15",
+      "type": "fill",
+      "q": "¿Qué ___ (hacer) tú ayer por la tarde?",
+      "answer": [
+        "hiciste"
+      ],
+      "why": "*Ayer* — indefinido: *¿Qué hiciste?* Питання *¿Qué has hecho?* ставлять про сьогодні."
+    },
+    {
+      "id": "perfecto-indefinido-16",
+      "type": "fill",
+      "q": "Todavía no ___ (yo, ver) esa serie, pero quiero verla.",
+      "answer": [
+        "he visto"
+      ],
+      "hint": "(норма Іспанії)",
+      "why": "*Todavía no* — «ще не»: проміжок триває дотепер, тож perfecto: *he visto*, з неправильним participio *visto*. У Латинській Америці можна почути й *no vi*."
+    },
+    {
+      "id": "perfecto-indefinido-17",
+      "type": "fill",
+      "q": "—¿Has probado el gazpacho? —Sí, lo ___ (yo, probar) el verano pasado en Málaga.",
+      "answer": [
+        "probé"
+      ],
+      "why": "Питання про досвід — perfecto, але відповідь має дату, *el verano pasado*, отже indefinido: *lo probé*."
+    },
+    {
+      "id": "perfecto-indefinido-18",
+      "type": "fill",
+      "q": "Hoy mis hermanos ___ (desayunar) a las seis.",
+      "answer": [
+        "han desayunado"
+      ],
+      "hint": "(норма Іспанії)",
+      "why": "*Hoy* ще триває: *han desayunado*. Підмет — множина, тому *han*. *Hoy desayunaron* — звичайне речення в Латинській Америці."
+    },
+    {
+      "id": "perfecto-indefinido-19",
+      "type": "fill",
+      "q": "Cervantes ___ (escribir) el Quijote hace más de cuatrocientos años.",
+      "answer": [
+        "escribió"
+      ],
+      "why": "Дія належить до давно закінченого часу (*hace más de cuatrocientos años*), тому indefinido: *escribió*."
+    },
+    {
+      "id": "perfecto-indefinido-20",
+      "type": "order",
+      "words": [
+        "El",
+        "año",
+        "pasado",
+        "fuimos",
+        "a",
+        "Italia"
+      ],
+      "answer": [
+        "El año pasado fuimos a Italia",
+        "Fuimos a Italia el año pasado",
+        "Fuimos el año pasado a Italia"
+      ],
+      "hint": "Торік ми їздили до Італії.",
+      "why": "*El año pasado* — закінчений проміжок, тому *fuimos*, а не *hemos ido*. Вираз часу може стояти на початку або далі."
+    },
+    {
+      "id": "perfecto-indefinido-21",
+      "type": "order",
+      "words": [
+        "Esta",
+        "mañana",
+        "he",
+        "desayunado",
+        "en",
+        "un",
+        "bar"
+      ],
+      "answer": [
+        "Esta mañana he desayunado en un bar",
+        "He desayunado en un bar esta mañana",
+        "He desayunado esta mañana en un bar"
+      ],
+      "hint": "Сьогодні вранці я снідав у барі.",
+      "why": "*Esta mañana* — частина сьогоднішнього дня, тому perfecto. *he* і *desayunado* не розділяються."
+    },
+    {
+      "id": "perfecto-indefinido-22",
+      "type": "order",
+      "words": [
+        "Nunca",
+        "he",
+        "estado",
+        "en",
+        "Argentina"
+      ],
+      "answer": [
+        "Nunca he estado en Argentina",
+        "En Argentina nunca he estado"
+      ],
+      "hint": "Я ніколи не був в Аргентині.",
+      "why": "Досвід без дати — perfecto. *Nunca* стоїть перед *he*, і другого заперечення *no* не треба."
+    },
+    {
+      "id": "perfecto-indefinido-23",
+      "type": "order",
+      "words": [
+        "Hace",
+        "dos",
+        "días",
+        "compré",
+        "un",
+        "coche"
+      ],
+      "answer": [
+        "Hace dos días compré un coche",
+        "Compré un coche hace dos días",
+        "Compré hace dos días un coche"
+      ],
+      "hint": "Два дні тому я купив машину.",
+      "why": "*Hace dos días* — закінчений момент, отже indefinido *compré*. Слово *hace* стоїть перед часом: *hace dos días*."
+    }
+  ]
+}

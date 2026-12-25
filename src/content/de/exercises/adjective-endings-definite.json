@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "id": "adjective-endings-definite-1",
+      "type": "choice",
+      "q": "Der ___ Tisch steht in der Küche.",
+      "options": [
+        "neue",
+        "neuer",
+        "neuen",
+        "neu"
+      ],
+      "answer": 0,
+      "why": "*Der Tisch* — підмет, Nominativ однини, тому *-e*: *der neue Tisch*. *neuer* буває після *ein* (*ein neuer Tisch*), *neuen* — після *den* чи *dem*, а без закінчення прикметник стоїть лише після *sein*."
+    },
+    {
+      "id": "adjective-endings-definite-2",
+      "type": "choice",
+      "q": "Ich kaufe den ___ Mantel.",
+      "options": [
+        "schwarzen",
+        "schwarze",
+        "schwarzer",
+        "schwarz"
+      ],
+      "answer": 0,
+      "why": "*den Mantel* — Akkusativ чоловічого роду: артикль змінився, тож прикметник має *-en*. *schwarze* було б у Nominativ: *der schwarze Mantel*."
+    },
+    {
+      "id": "adjective-endings-definite-3",
+      "type": "choice",
+      "q": "Das ___ Kind schläft schon.",
+      "options": [
+        "kleine",
+        "kleines",
+        "kleinen",
+        "klein"
+      ],
+      "answer": 0,
+      "why": "*Das Kind* — підмет, однина: після *das* закінчення *-e*. *kleines* буває після *ein* (*ein kleines Kind*), бо там рід показує прикметник, а тут його вже показує *das*."
+    },
+    {
+      "id": "adjective-endings-definite-4",
+      "type": "choice",
+      "q": "Wie findest du die ___ Lampe?",
+      "options": [
+        "neue",
+        "neuen",
+        "neuer",
+        "neues"
+      ],
+      "answer": 0,
+      "why": "*die Lampe* — Akkusativ жіночого роду, він збігається з Nominativ, тому *-e*. *neuen* потрібне в множині (*die neuen Lampen*) і в Dativ (*der neuen Lampe*)."
+    },
+    {
+      "id": "adjective-endings-definite-5",
+      "type": "choice",
+      "q": "Die ___ Nachbarn sind sehr nett.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer",
+        "neu"
+      ],
+      "answer": 0,
+      "why": "*Nachbarn* — множина (*sind*), а в множині після *die* завжди *-en*. *neue* було б в однині жіночого роду: *die neue Nachbarin*."
+    },
+    {
+      "id": "adjective-endings-definite-6",
+      "type": "choice",
+      "q": "Wir wohnen in dem ___ Haus dort.",
+      "options": [
+        "weißen",
+        "weiße",
+        "weißes",
+        "weißem"
+      ],
+      "answer": 0,
+      "why": "*in dem Haus* (де?) — Dativ, а в Dativ завжди *-en*. *weißem* повторює закінчення артикля *dem*, але прикметнику воно тут не потрібне."
+    },
+    {
+      "id": "adjective-endings-definite-7",
+      "type": "choice",
+      "q": "Sie hilft der ___ Frau.",
+      "options": [
+        "alten",
+        "alte",
+        "alter",
+        "altes"
+      ],
+      "answer": 0,
+      "why": "*helfen* вимагає Dativ: *der Frau* — жіночий рід у Dativ, тому *-en*. *alte* підходить лише до *die alte Frau* (Nominativ, Akkusativ)."
+    },
+    {
+      "id": "adjective-endings-definite-8",
+      "type": "choice",
+      "q": "Der Pullover ist ___, aber er gefällt mir.",
+      "options": [
+        "teuer",
+        "teure",
+        "teurer",
+        "teuren"
+      ],
+      "answer": 0,
+      "why": "Прикметник стоїть після *sein*, а не перед іменником, тому без закінчення: *teuer*. *teure* і *teuren* — лише перед іменником, а *teurer* — «дорожчий» — тут не має з чим порівнювати.",
+      "hint": "(дорогий)"
+    },
+    {
+      "id": "adjective-endings-definite-9",
+      "type": "choice",
+      "q": "Ist das ___ Restaurant am Markt gut?",
+      "options": [
+        "teure",
+        "teures",
+        "teuer",
+        "teuren"
+      ],
+      "answer": 0,
+      "why": "*das Restaurant* — Nominativ, тому *-e*, а *teuer* перед закінченням губить *-e-*: *teure*. *teures* буває після *ein*, *teuer* без закінчення — лише після *sein*, *teuren* — у Dativ і множині."
+    },
+    {
+      "id": "adjective-endings-definite-10",
+      "type": "choice",
+      "q": "Lea trägt heute das ___ Kleid.",
+      "options": [
+        "rosa",
+        "rosae",
+        "rosanes",
+        "rosen"
+      ],
+      "answer": 0,
+      "why": "*rosa* не змінюється: *das rosa Kleid*. Так само *lila*. *Rosen* — це «троянди», а *rosae* і *rosanes* — неправильні форми."
+    },
+    {
+      "id": "adjective-endings-definite-11",
+      "type": "choice",
+      "q": "Ich spreche oft mit den ___ Kollegen.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer",
+        "neues"
+      ],
+      "answer": 0,
+      "why": "Після *mit* — Dativ, та ще й множина (*den Kollegen*), тому *-en*. *neue* у множині після артикля не буває."
+    },
+    {
+      "id": "adjective-endings-definite-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Der kleine schwarze Hund ist süß.",
+        "Der kleine schwarzer Hund ist süß.",
+        "Der klein schwarze Hund ist süß.",
+        "Der kleinen schwarzen Hund ist süß."
+      ],
+      "answer": 0,
+      "why": "Кілька прикметників перед іменником мають однакове закінчення: *der kleine schwarze Hund* — Nominativ однини, тому *-e* в обох.",
+      "hint": "Маленький чорний собака милий."
+    },
+    {
+      "id": "adjective-endings-definite-13",
+      "type": "fill",
+      "q": "Der ___ (alt) Mann wohnt allein.",
+      "answer": [
+        "alte"
+      ],
+      "why": "*Der Mann* — підмет, Nominativ однини, тому *-e*: *der alte Mann*."
+    },
+    {
+      "id": "adjective-endings-definite-14",
+      "type": "fill",
+      "q": "Kennst du den ___ (neu) Lehrer?",
+      "answer": [
+        "neuen"
+      ],
+      "why": "*den Lehrer* — Akkusativ чоловічого роду, тому *-en*. Українське «нового» — теж змінена форма."
+    },
+    {
+      "id": "adjective-endings-definite-15",
+      "type": "fill",
+      "q": "Ich nehme das ___ (grün) Hemd.",
+      "answer": [
+        "grüne"
+      ],
+      "why": "*das Hemd* в Akkusativ не змінюється, артикль словниковий — закінчення *-e*."
+    },
+    {
+      "id": "adjective-endings-definite-16",
+      "type": "fill",
+      "q": "Wo sind die ___ (rot) Schuhe?",
+      "answer": [
+        "roten"
+      ],
+      "why": "*Schuhe* — множина, а після *die* в множині — *-en*: *die roten Schuhe*."
+    },
+    {
+      "id": "adjective-endings-definite-17",
+      "type": "fill",
+      "q": "Er wohnt bei der ___ (jung) Familie im ersten Stock.",
+      "answer": [
+        "jungen"
+      ],
+      "why": "Після *bei* — Dativ: *der Familie*. У Dativ завжди *-en*. *der* тут жіночий рід, а не чоловічий."
+    },
+    {
+      "id": "adjective-endings-definite-18",
+      "type": "fill",
+      "q": "Siehst du den ___ (hoch) Baum dort?",
+      "answer": [
+        "hohen"
+      ],
+      "why": "*den Baum* — Akkusativ чоловічого роду, тому *-en*; *hoch* перед закінченням губить *c*: *hohen*."
+    },
+    {
+      "id": "adjective-endings-definite-19",
+      "type": "fill",
+      "q": "Ich habe Angst in der ___ (dunkel) Straße.",
+      "answer": [
+        "dunklen"
+      ],
+      "why": "*in der Straße* (де?) — Dativ, отже *-en*; *dunkel* губить друге *-e-*: *dunklen*."
+    },
+    {
+      "id": "adjective-endings-definite-20",
+      "type": "order",
+      "words": [
+        "Der",
+        "neue",
+        "Lehrer",
+        "ist",
+        "nett"
+      ],
+      "answer": [
+        "Der neue Lehrer ist nett"
+      ],
+      "why": "Перед іменником прикметник має закінчення (*neue*), після *sein* — ні (*nett*).",
+      "hint": "Новий учитель приємний."
+    },
+    {
+      "id": "adjective-endings-definite-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "möchte",
+        "den",
+        "roten",
+        "Apfel"
+      ],
+      "answer": [
+        "Ich möchte den roten Apfel",
+        "Den roten Apfel möchte ich"
+      ],
+      "why": "*den Apfel* — Akkusativ, прикметник має *-en* і стоїть між артиклем та іменником.",
+      "hint": "Я хочу червоне яблуко."
+    },
+    {
+      "id": "adjective-endings-definite-22",
+      "type": "order",
+      "words": [
+        "Wie",
+        "gefällt",
+        "dir",
+        "das",
+        "neue",
+        "Sofa"
+      ],
+      "answer": [
+        "Wie gefällt dir das neue Sofa"
+      ],
+      "why": "*das Sofa* — підмет, Nominativ: *das neue Sofa*. Займенник *dir* стоїть перед ним.",
+      "hint": "Як тобі новий диван?"
+    },
+    {
+      "id": "adjective-endings-definite-23",
+      "type": "order",
+      "words": [
+        "Wo",
+        "sind",
+        "die",
+        "kleinen",
+        "Gläser"
+      ],
+      "answer": [
+        "Wo sind die kleinen Gläser"
+      ],
+      "why": "Множина: *die kleinen Gläser*, прикметник із *-en* — між артиклем та іменником.",
+      "hint": "Де маленькі склянки?"
+    },
+    {
+      "id": "adjective-endings-definite-24",
+      "type": "order",
+      "words": [
+        "Kommst",
+        "du",
+        "mit",
+        "dem",
+        "letzten",
+        "Zug"
+      ],
+      "answer": [
+        "Kommst du mit dem letzten Zug"
+      ],
+      "why": "Після *mit* — Dativ: *dem letzten Zug*, з *-en*. У питанні дієслово перше.",
+      "hint": "Ти приїдеш останнім потягом?"
+    }
+  ]
+}

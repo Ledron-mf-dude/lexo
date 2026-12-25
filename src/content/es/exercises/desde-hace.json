@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "desde-hace-1",
+      "type": "choice",
+      "q": "Vivo en Bilbao ___ tres años.",
+      "options": [
+        "desde hace",
+        "desde",
+        "hace que",
+        "desde que"
+      ],
+      "answer": 0,
+      "why": "*tres años* — проміжок, скільки це триває, тому *desde hace*. *desde* потребує точки початку (*desde 2020*); *hace que* так не стоїть (було б *Hace tres años que vivo…*); *desde que* — перед дієсловом."
+    },
+    {
+      "id": "desde-hace-2",
+      "type": "choice",
+      "q": "Trabajo en esta empresa ___ 2020.",
+      "options": [
+        "desde",
+        "desde hace",
+        "hace",
+        "desde que"
+      ],
+      "answer": 0,
+      "why": "*2020* — момент початку, а не проміжок, тому просто *desde*. *desde hace* і *hace* потребують тривалості (*cinco años*); після *desde que* йде речення з дієсловом."
+    },
+    {
+      "id": "desde-hace-3",
+      "type": "choice",
+      "q": "Hace dos años ___ estudio español.",
+      "options": [
+        "que",
+        "desde",
+        "cuando",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Будова *hace* + проміжок + *que* + дієслово: *Hace dos años que estudio español.* *desde* стояло б перед *hace* (*desde hace dos años*); *cuando* і *de* з'єднати ці частини не можуть."
+    },
+    {
+      "id": "desde-hace-4",
+      "type": "choice",
+      "q": "Ana ___ en Valencia desde hace cinco años y le gusta mucho su barrio.",
+      "options": [
+        "vive",
+        "vivió",
+        "vivir",
+        "vivirá"
+      ],
+      "answer": 0,
+      "why": "Ана живе там досі, тому presente: *vive desde hace cinco años*. *vivió* — закінчена дія, вона не поєднується з *desde hace*; *vivir* — інфінітив, *vivirá* — майбутнє."
+    },
+    {
+      "id": "desde-hace-5",
+      "type": "choice",
+      "q": "¿___ vives en esta casa? — Desde mayo.",
+      "options": [
+        "Desde cuándo",
+        "Cuándo",
+        "Hasta cuándo",
+        "Desde cuánto"
+      ],
+      "answer": 0,
+      "why": "Відповідь *Desde mayo* називає початок, тому питаємо *¿Desde cuándo?* *Cuándo* — «коли», без початку; *Hasta cuándo* питає про кінець; *Desde cuánto* так не кажуть."
+    },
+    {
+      "id": "desde-hace-6",
+      "type": "choice",
+      "q": "¿Cuánto tiempo ___ conoces a Lucía? — Tres años.",
+      "options": [
+        "hace que",
+        "hace",
+        "desde",
+        "hacen que"
+      ],
+      "answer": 0,
+      "why": "«Скільки часу ти знаєш…?» — *¿Cuánto tiempo hace que…?* Без *que* дві частини не з'єднані; *desde* після *cuánto tiempo* не ставлять; *hace* завжди в однині, тому не *hacen*."
+    },
+    {
+      "id": "desde-hace-7",
+      "type": "choice",
+      "q": "___ vivo en España, ceno más tarde.",
+      "options": [
+        "Desde que",
+        "Desde",
+        "Desde hace",
+        "Hace"
+      ],
+      "answer": 0,
+      "why": "Далі йде дієслово *vivo*, тому «відколи» — *Desde que*. *Desde* стоїть перед моментом (*desde mayo*), *Desde hace* і *Hace* — перед проміжком (*dos años*)."
+    },
+    {
+      "id": "desde-hace-8",
+      "type": "choice",
+      "q": "Pablo está enfermo ___ el lunes.",
+      "options": [
+        "desde",
+        "desde hace",
+        "hace",
+        "desde que"
+      ],
+      "answer": 0,
+      "why": "*el lunes* — момент, коли почалося, тому *desde*. *desde hace* і *hace* вимагають тривалості: *desde hace tres días*; *desde que* — перед дієсловом."
+    },
+    {
+      "id": "desde-hace-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення: «Я давно не бачу Карлоса».",
+      "options": [
+        "Hace mucho tiempo que no veo a Carlos.",
+        "Hacen mucho tiempo que no veo a Carlos.",
+        "Desde mucho tiempo que no veo a Carlos.",
+        "Hace mucho tiempo que no veo Carlos."
+      ],
+      "answer": 0,
+      "why": "*hace* + проміжок + *que* + presente: *Hace mucho tiempo que no veo a Carlos.* *hacen* неможливе, бо *hace* не змінюється; *desde* перед проміжком потребує *hace*; перед людиною-додатком потрібне *a*."
+    },
+    {
+      "id": "desde-hace-10",
+      "type": "choice",
+      "q": "Trabajo ___ lunes a viernes.",
+      "options": [
+        "de",
+        "entre",
+        "del",
+        "desde hace"
+      ],
+      "answer": 0,
+      "why": "Пара *de… a* без артиклів: *de lunes a viernes* — «з понеділка до п'ятниці». *entre* поєднується не з *a*, а з *y* (*entre lunes y viernes*); *del* містить артикль, а тут його немає; *desde hace* — для тривалості."
+    },
+    {
+      "id": "desde-hace-11",
+      "type": "choice",
+      "q": "Esta tarde estoy en la oficina desde las tres ___ las siete.",
+      "options": [
+        "hasta",
+        "que",
+        "de",
+        "hace"
+      ],
+      "answer": 0,
+      "why": "Кінець проміжку — *hasta*: *desde las tres hasta las siete*. *que*, *de* і *hace* кінець не називають; пара з *a* — *de tres a siete*."
+    },
+    {
+      "id": "desde-hace-12",
+      "type": "choice",
+      "q": "Te espero desde hace ___.",
+      "options": [
+        "una hora",
+        "la una",
+        "las dos y media",
+        "esta mañana"
+      ],
+      "answer": 0,
+      "why": "Після *desde hace* — проміжок: *una hora*. *la una*, *las dos y media*, *esta mañana* — моменти, вони стоять після простого *desde*."
+    },
+    {
+      "id": "desde-hace-13",
+      "type": "fill",
+      "q": "Estudio español ___ enero.",
+      "answer": [
+        "desde"
+      ],
+      "hint": "(з січня й досі)",
+      "why": "*enero* — момент початку, тому *desde*, без *hace*: «з січня»."
+    },
+    {
+      "id": "desde-hace-14",
+      "type": "fill",
+      "q": "Mis padres viven en este piso desde ___ veinte años.",
+      "answer": [
+        "hace"
+      ],
+      "why": "*veinte años* — проміжок, тому *desde hace*. *hace* не змінюється, хоч років багато."
+    },
+    {
+      "id": "desde-hace-15",
+      "type": "fill",
+      "q": "Hace una hora ___ te espero.",
+      "answer": [
+        "que"
+      ],
+      "why": "Коли речення починається з *hace* + проміжок, а дія триває, далі потрібне *que*: *Hace una hora que te espero.*"
+    },
+    {
+      "id": "desde-hace-16",
+      "type": "fill",
+      "q": "¿Desde ___ trabajas en el hospital? — Desde marzo.",
+      "answer": [
+        "cuándo"
+      ],
+      "hint": "(відколи?)",
+      "why": "«Відколи?» — *¿desde cuándo?*, двома словами, *cuándo* зі знаком наголосу."
+    },
+    {
+      "id": "desde-hace-17",
+      "type": "fill",
+      "q": "Marta ___ (estar) en Málaga desde el viernes. Vuelve mañana.",
+      "answer": [
+        "está"
+      ],
+      "why": "Марта досі там (повертається завтра), тому presente: *está desde el viernes*."
+    },
+    {
+      "id": "desde-hace-18",
+      "type": "fill",
+      "q": "Mañana trabajo desde las nueve ___ las tres.",
+      "answer": [
+        "hasta",
+        "a"
+      ],
+      "hint": "(до)",
+      "why": "«До третьої» — *hasta*, у парі з *desde*: *desde las nueve hasta las tres*. У розмові тут кажуть і *a*, але його звична пара — *de*."
+    },
+    {
+      "id": "desde-hace-19",
+      "type": "fill",
+      "q": "___ que tiene perro, Carlos pasea mucho.",
+      "answer": [
+        "Desde"
+      ],
+      "hint": "(відколи)",
+      "why": "«Відколи» перед дієсловом — *desde que*: *Desde que tiene perro…*"
+    },
+    {
+      "id": "desde-hace-20",
+      "type": "fill",
+      "q": "¿Cuánto tiempo ___ que vives aquí? — Dos años.",
+      "answer": [
+        "hace"
+      ],
+      "why": "*¿Cuánto tiempo hace que…?* — готова рамка питання; *hace* завжди в однині."
+    },
+    {
+      "id": "desde-hace-21",
+      "type": "order",
+      "words": [
+        "Vivo",
+        "aquí",
+        "desde",
+        "hace",
+        "dos",
+        "años"
+      ],
+      "answer": [
+        "Vivo aquí desde hace dos años",
+        "Desde hace dos años vivo aquí"
+      ],
+      "hint": "Я живу тут два роки.",
+      "why": "*dos años* — проміжок, тому *desde hace*; дієслово — у presente, бо дія триває."
+    },
+    {
+      "id": "desde-hace-22",
+      "type": "order",
+      "words": [
+        "Hace",
+        "seis",
+        "meses",
+        "que",
+        "trabajo",
+        "aquí"
+      ],
+      "answer": [
+        "Hace seis meses que trabajo aquí"
+      ],
+      "hint": "Я працюю тут уже шість місяців.",
+      "why": "Порядок сталий: *hace* + проміжок + *que* + дієслово в presente."
+    },
+    {
+      "id": "desde-hace-23",
+      "type": "order",
+      "words": [
+        "Desde",
+        "cuándo",
+        "estudias",
+        "español"
+      ],
+      "answer": [
+        "Desde cuándo estudias español"
+      ],
+      "hint": "Відколи ти вчиш іспанську?",
+      "why": "*¿Desde cuándo?* стоїть на початку, за ним — дієслово в presente."
+    },
+    {
+      "id": "desde-hace-24",
+      "type": "order",
+      "words": [
+        "Estamos",
+        "aquí",
+        "desde",
+        "las",
+        "diez"
+      ],
+      "answer": [
+        "Estamos aquí desde las diez",
+        "Desde las diez estamos aquí"
+      ],
+      "hint": "Ми тут із десятої години.",
+      "why": "*las diez* — момент початку, тому *desde* без *hace*."
+    }
+  ]
+}

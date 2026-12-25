@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "dass-clauses-1",
+      "type": "choice",
+      "q": "Ich glaube, ___ du recht hast.",
+      "options": [
+        "dass",
+        "das",
+        "was",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Після *glauben* «що» — сполучник *dass*, а *hast* стоїть у кінці. *das* — артикль або «це», *was* — «що?» у питанні, *denn* — «бо», і після нього порядок був би звичайний."
+    },
+    {
+      "id": "dass-clauses-2",
+      "type": "choice",
+      "q": "Wir hoffen, dass Anna morgen wieder gesund ___.",
+      "options": [
+        "ist",
+        "sein",
+        "bist",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "Підмет — *Anna*, тому *ist*; після *dass* відмінюване дієслово останнє. *sein* — інфінітив, *bist* — для *du*, *sind* — множина."
+    },
+    {
+      "id": "dass-clauses-3",
+      "type": "choice",
+      "q": "Lea sagt, dass sie heute nicht ___.",
+      "options": [
+        "kommen kann",
+        "kann kommen",
+        "kommen können",
+        "kann kommt"
+      ],
+      "answer": 0,
+      "why": "Два дієслова після *dass*: спершу інфінітив, останнім — відмінюване *kann*. *kann kommen* — порядок звичайного речення, а *können* не узгоджене з *sie* (вона).",
+      "hint": "(вона)"
+    },
+    {
+      "id": "dass-clauses-4",
+      "type": "choice",
+      "q": "Ich weiß ___ nicht. Frag bitte Tom!",
+      "options": [
+        "das",
+        "dass",
+        "weil",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Тут немає другого речення: «я цього не знаю» — займенник *das*. Його можна замінити на *es*: *Ich weiß es nicht.* *dass* вимагає після себе підмета й дієслова."
+    },
+    {
+      "id": "dass-clauses-5",
+      "type": "choice",
+      "q": "Es ist schade, dass ihr schon nach Hause ___.",
+      "options": [
+        "gehen müsst",
+        "müsst gehen",
+        "gehen musst",
+        "gehen muss"
+      ],
+      "answer": 0,
+      "why": "Підмет *ihr* → *müsst*, і воно стоїть останнім, після інфінітива. *müsst gehen* — порядок звичайного речення, *musst* — для *du*, *muss* — для *ich / er*."
+    },
+    {
+      "id": "dass-clauses-6",
+      "type": "choice",
+      "q": "Ich glaube, er ___ morgen nicht.",
+      "options": [
+        "kommt",
+        "kommen",
+        "dass kommt",
+        "kommst"
+      ],
+      "answer": 0,
+      "why": "Сполучника *dass* немає, тому порядок звичайний: *er kommt* з дієсловом на другому місці. *kommen* і *kommst* не узгоджені з *er*, а *dass* не може стояти після підмета."
+    },
+    {
+      "id": "dass-clauses-7",
+      "type": "choice",
+      "q": "Meine Eltern möchten, ___ ich sie am Sonntag besuche.",
+      "options": [
+        "dass",
+        "das",
+        "um",
+        "was"
+      ],
+      "answer": 0,
+      "why": "«Хочуть, щоб я…» — діє інша людина, тому *möchten, dass*. *das* — артикль або «це», *was* — питальне «що», *um* без *zu* з інфінітивом тут не працює."
+    },
+    {
+      "id": "dass-clauses-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich finde, dass das Zimmer zu klein ist.",
+        "Ich finde, das dass Zimmer zu klein ist.",
+        "Ich finde, das das Zimmer zu klein ist.",
+        "Ich finde, dass dass Zimmer zu klein ist."
+      ],
+      "answer": 0,
+      "why": "Спершу сполучник *dass*, потім артикль *das* при іменнику *Zimmer*, а *ist* — у кінці.",
+      "hint": "Я вважаю, що кімната замала."
+    },
+    {
+      "id": "dass-clauses-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich möchte, dass du mir hilfst.",
+        "Ich möchte, dass du mir halfst.",
+        "Ich möchte dich mir helfen.",
+        "Ich möchte, dass du hilfst mir."
+      ],
+      "answer": 0,
+      "why": "«Хочу, щоб ти допоміг» — *möchte, dass* + теперішній час і дієслово в кінці: *hilfst*. *halfst* — минулий час, як в українському «щоб допоміг», але німецькою так не кажуть.",
+      "hint": "Я хочу, щоб ти мені допоміг."
+    },
+    {
+      "id": "dass-clauses-10",
+      "type": "choice",
+      "q": "Er sagt, dass er dich gestern ___.",
+      "options": [
+        "angerufen hat",
+        "hat angerufen",
+        "angerufen ist",
+        "anrufen hat"
+      ],
+      "answer": 0,
+      "why": "У Perfekt після *dass* спершу Partizip II, а *hat* — останнє. *ist* не підходить: *anrufen* має додаток *dich*, тому *haben*; *anrufen* — не Partizip II."
+    },
+    {
+      "id": "dass-clauses-11",
+      "type": "choice",
+      "q": "Ich denke, dass der Kurs um neun Uhr ___.",
+      "options": [
+        "anfängt",
+        "fängt an",
+        "anfangen",
+        "anfangt"
+      ],
+      "answer": 0,
+      "why": "У кінці підрядного речення префікс і основа стоять разом: *anfängt*, з *ä* для *der Kurs*. *fängt an* — порядок головного речення."
+    },
+    {
+      "id": "dass-clauses-12",
+      "type": "choice",
+      "q": "Es ist wichtig, ___.",
+      "options": [
+        "dass du genug schläfst",
+        "dass du schläfst genug",
+        "dass genug schläfst du",
+        "das du genug schläfst"
+      ],
+      "answer": 0,
+      "why": "Після *dass* — підмет *du*, а *schläfst* — у самому кінці. Сполучник пишемо з *ss*: *das* — це артикль або «це»."
+    },
+    {
+      "id": "dass-clauses-13",
+      "type": "fill",
+      "q": "Ich hoffe, ___ du bald wieder gesund bist.",
+      "answer": [
+        "dass"
+      ],
+      "why": "Дієслово *bist* стоїть у кінці, отже, потрібен сполучник «що» — *dass* з *ss*.",
+      "hint": "(що)",
+      "strict": true
+    },
+    {
+      "id": "dass-clauses-14",
+      "type": "fill",
+      "q": "Entschuldigung, ich habe ___ nicht gewusst.",
+      "answer": [
+        "das"
+      ],
+      "why": "Це займенник «це», його можна замінити на *es*, тому одне *s*: *Ich habe das nicht gewusst.*",
+      "hint": "(цього)",
+      "strict": true
+    },
+    {
+      "id": "dass-clauses-15",
+      "type": "fill",
+      "q": "Tom meint, dass die Karten zu viel ___ (kosten).",
+      "answer": [
+        "kosten"
+      ],
+      "why": "Підмет *die Karten* — множина: *kosten*. Після *dass* дієслово стоїть у кінці."
+    },
+    {
+      "id": "dass-clauses-16",
+      "type": "fill",
+      "q": "Weißt du, dass Lukas ein neues Auto ___ (haben)?",
+      "answer": [
+        "hat"
+      ],
+      "why": "Підмет — *Lukas*, тому *hat*; воно останнє в реченні з *dass*."
+    },
+    {
+      "id": "dass-clauses-17",
+      "type": "fill",
+      "q": "Mein Vater will, dass ich jeden Tag Deutsch ___ (lernen).",
+      "answer": [
+        "lerne"
+      ],
+      "why": "«Хоче, щоб я вчив» — *will, dass* + теперішній час; для *ich* — *lerne*. Українська минула форма після «щоб» тут не переноситься."
+    },
+    {
+      "id": "dass-clauses-18",
+      "type": "fill",
+      "q": "Schön, dass ihr gekommen ___!",
+      "answer": [
+        "seid"
+      ],
+      "why": "*kommen* бере *sein*; підмет *ihr* → *seid*. Допоміжне дієслово стоїть останнім.",
+      "hint": "(haben чи sein?)"
+    },
+    {
+      "id": "dass-clauses-19",
+      "type": "fill",
+      "q": "Ich finde, der Film ___ (sein) sehr lustig.",
+      "answer": [
+        "ist"
+      ],
+      "why": "Речення без *dass* має звичайний порядок: підмет *der Film*, далі *ist*. З *dass* було б *dass der Film sehr lustig ist*."
+    },
+    {
+      "id": "dass-clauses-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "glaube",
+        "dass",
+        "er",
+        "recht",
+        "hat"
+      ],
+      "answer": [
+        "Ich glaube, dass er recht hat",
+        "Dass er recht hat, glaube ich"
+      ],
+      "why": "*dass* + підмет *er* + *hat* у кінці. Рідше підрядне речення ставлять наперед, і тоді головне починається з *glaube*.",
+      "hint": "Я думаю, що він має рацію."
+    },
+    {
+      "id": "dass-clauses-21",
+      "type": "order",
+      "words": [
+        "Weißt",
+        "du",
+        "dass",
+        "Anna",
+        "geheiratet",
+        "hat"
+      ],
+      "answer": [
+        "Weißt du, dass Anna geheiratet hat"
+      ],
+      "why": "Питання починається з *Weißt*; після *dass* Partizip II *geheiratet*, а *hat* — останнє.",
+      "hint": "Ти знаєш, що Анна вийшла заміж?"
+    },
+    {
+      "id": "dass-clauses-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "ist",
+        "schön",
+        "dass",
+        "du",
+        "da",
+        "bist"
+      ],
+      "answer": [
+        "Es ist schön, dass du da bist"
+      ],
+      "why": "*Es ist schön* + *dass*; *bist* стоїть у самому кінці, хоча українською «ти тут» дієслова немає.",
+      "hint": "Чудово, що ти тут."
+    },
+    {
+      "id": "dass-clauses-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "hoffe",
+        "es",
+        "geht",
+        "dir",
+        "gut"
+      ],
+      "answer": [
+        "Ich hoffe, es geht dir gut",
+        "Ich hoffe, dir geht es gut",
+        "Es geht dir gut, hoffe ich"
+      ],
+      "why": "Речення без *dass* зберігає звичайний порядок: *geht* — на другому місці.",
+      "hint": "Сподіваюся, у тебе все добре."
+    },
+    {
+      "id": "dass-clauses-24",
+      "type": "order",
+      "words": [
+        "Möchtest",
+        "du",
+        "dass",
+        "ich",
+        "dir",
+        "helfe"
+      ],
+      "answer": [
+        "Möchtest du, dass ich dir helfe"
+      ],
+      "why": "«Щоб» після «хочеш» — *dass*, а *helfe* — у кінці, у теперішньому часі.",
+      "hint": "Ти хочеш, щоб я тобі допоміг?"
+    }
+  ]
+}

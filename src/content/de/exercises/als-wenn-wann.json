@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "id": "als-wenn-wann-1",
+      "type": "choice",
+      "q": "___ ich zehn Jahre alt war, hatte ich einen Hund.",
+      "options": [
+        "Als",
+        "Wenn",
+        "Wann",
+        "Denn"
+      ],
+      "answer": 0,
+      "why": "Десять років людині буває один раз, і це минуле, тому *als*. *Wenn* у минулому означало б «щоразу», *wann* — лише питання про час, а *denn* («бо») не ставить дієслово в кінець."
+    },
+    {
+      "id": "als-wenn-wann-2",
+      "type": "choice",
+      "q": "Immer ___ es regnete, blieben wir zu Hause.",
+      "options": [
+        "wenn",
+        "als",
+        "wann",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "*Immer* показує, що дія повторювалася («щоразу, коли»), тому навіть у минулому — *wenn*. *als* — для одного разу, *wann* — для питання «о котрій?»."
+    },
+    {
+      "id": "als-wenn-wann-3",
+      "type": "choice",
+      "q": "Weißt du, ___ der Film beginnt? — Um acht.",
+      "options": [
+        "wann",
+        "wenn",
+        "als",
+        "wer"
+      ],
+      "answer": 0,
+      "why": "Відповідь *um acht* показує, що питають про час: *wann*. Українською теж «коли», але *wenn* означає «якщо / щоразу коли», а *als* — подію в минулому."
+    },
+    {
+      "id": "als-wenn-wann-4",
+      "type": "choice",
+      "q": "___ ich morgen Zeit habe, rufe ich dich an.",
+      "options": [
+        "Wenn",
+        "Als",
+        "Wann",
+        "Denn"
+      ],
+      "answer": 0,
+      "why": "*morgen* — майбутнє, тому *wenn*. *Als* говорить лише про минуле, а *wann* потрібне тільки в питанні, прямому чи непрямому."
+    },
+    {
+      "id": "als-wenn-wann-5",
+      "type": "choice",
+      "q": "___ kommst du heute nach Hause? — Um sechs.",
+      "options": [
+        "Wann",
+        "Wenn",
+        "Als",
+        "Wer"
+      ],
+      "answer": 0,
+      "why": "Це пряме питання про час, відповідь — *um sechs*: *wann?* З *wenn* і *als* питання не починають: вони з'єднують два речення."
+    },
+    {
+      "id": "als-wenn-wann-6",
+      "type": "choice",
+      "q": "___ ich gestern nach Hause kam, war niemand da.",
+      "options": [
+        "Als",
+        "Wenn",
+        "Wann",
+        "Dass"
+      ],
+      "answer": 0,
+      "why": "*gestern* — один конкретний раз у минулому, тому *als*. *Wenn* підійшло б до *morgen* або до *immer*, *wann* — до питання."
+    },
+    {
+      "id": "als-wenn-wann-7",
+      "type": "choice",
+      "q": "Jedes Mal, ___ Oma zu uns kam, brachte sie Kuchen mit.",
+      "options": [
+        "wenn",
+        "als",
+        "wann",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "*Jedes Mal* — «щоразу»: дія повторювалася, тому *wenn*, хоч речення й про минуле. *als* — лише для одного разу."
+    },
+    {
+      "id": "als-wenn-wann-8",
+      "type": "choice",
+      "q": "Ich weiß nicht, ___ der Zug kommt. Um neun oder um zehn?",
+      "options": [
+        "wann",
+        "wenn",
+        "als",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Йдеться про час (*um neun oder um zehn?*), це питання всередині речення: *wann*. *wenn* після *ich weiß nicht* — типова помилка через українське «коли»."
+    },
+    {
+      "id": "als-wenn-wann-9",
+      "type": "choice",
+      "q": "Mein Bruder ist größer ___ ich.",
+      "options": [
+        "als",
+        "wenn",
+        "wann",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Це не «коли», а «ніж»: після *größer* у порівнянні стоїть *als*. *wenn* і *wann* порівнювати не можуть."
+    },
+    {
+      "id": "als-wenn-wann-10",
+      "type": "choice",
+      "q": "___ wir letztes Jahr in Wien waren, haben wir das Museum besucht.",
+      "options": [
+        "Als",
+        "Wenn",
+        "Wann",
+        "Denn"
+      ],
+      "answer": 0,
+      "why": "Одна поїздка минулого року (*letztes Jahr*) — *als*. З Perfekt *als* поєднується так само, як із Präteritum; *wenn* означало б багато поїздок."
+    },
+    {
+      "id": "als-wenn-wann-11",
+      "type": "choice",
+      "q": "Im Sommer, ___ es heiß ist, gehen wir an den See.",
+      "options": [
+        "wenn",
+        "als",
+        "wann",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Теперішній час і звичка («коли спекотно») — *wenn*. *als* у значенні «коли» — про минуле, а питання тут немає, тому й не *wann*."
+    },
+    {
+      "id": "als-wenn-wann-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Als ich 2015 nach Berlin kam, konnte ich kein Deutsch.",
+        "Wenn ich 2015 nach Berlin kam, konnte ich kein Deutsch.",
+        "Wann ich 2015 nach Berlin kam, konnte ich kein Deutsch.",
+        "Als ich kam 2015 nach Berlin, konnte ich kein Deutsch."
+      ],
+      "answer": 0,
+      "why": "Приїзд у 2015 році — одна подія в минулому: *als*, а дієслово *kam* стоїть у кінці своєї частини. *Wenn* означало б «щоразу», *Wann* — питання."
+    },
+    {
+      "id": "als-wenn-wann-13",
+      "type": "fill",
+      "q": "___ ich gestern aufgestanden bin, hat es geregnet.",
+      "answer": [
+        "Als"
+      ],
+      "why": "*gestern* — один раз у минулому, тому *als*; *wenn* означало б, що так буває щоразу.",
+      "hint": "(als, wenn чи wann?)"
+    },
+    {
+      "id": "als-wenn-wann-14",
+      "type": "fill",
+      "q": "Er hat gefragt, ___ der Kurs beginnt. Um acht oder um neun?",
+      "answer": [
+        "wann"
+      ],
+      "why": "Після *er hat gefragt* — питання про час (*um acht oder um neun?*), тому *wann*.",
+      "hint": "(als, wenn чи wann?)"
+    },
+    {
+      "id": "als-wenn-wann-15",
+      "type": "fill",
+      "q": "Ich freue mich immer, ___ du mich besuchst.",
+      "answer": [
+        "wenn"
+      ],
+      "why": "*immer* і теперішній час — дія повторюється: *wenn*.",
+      "hint": "(als, wenn чи wann?)"
+    },
+    {
+      "id": "als-wenn-wann-16",
+      "type": "fill",
+      "q": "Früher war ich immer müde, ___ ich von der Schule kam.",
+      "answer": [
+        "wenn"
+      ],
+      "why": "Минуле, але *immer* — щоразу після школи, тому *wenn*, а не *als*.",
+      "hint": "(als, wenn чи wann?)"
+    },
+    {
+      "id": "als-wenn-wann-17",
+      "type": "fill",
+      "q": "Können Sie mir sagen, ___ der nächste Bus fährt? — Um zehn Uhr.",
+      "answer": [
+        "wann"
+      ],
+      "why": "Відповідь *um zehn Uhr* — час; після *Können Sie mir sagen* питальне слово лишається: *wann*.",
+      "hint": "(als, wenn чи wann?)"
+    },
+    {
+      "id": "als-wenn-wann-18",
+      "type": "fill",
+      "q": "___ Lukas fünf war, konnte er schon lesen.",
+      "answer": [
+        "Als"
+      ],
+      "why": "П'ять років Лукасові було один раз, це один період у минулому: *als*.",
+      "hint": "(als, wenn чи wann?)"
+    },
+    {
+      "id": "als-wenn-wann-19",
+      "type": "fill",
+      "q": "___ du nach Hause kommst, ruf mich bitte an!",
+      "answer": [
+        "Wenn"
+      ],
+      "why": "Прихід додому ще попереду, тому *wenn*: *als* — лише для минулого, *wann* — для питання.",
+      "hint": "(als, wenn чи wann?)"
+    },
+    {
+      "id": "als-wenn-wann-20",
+      "type": "order",
+      "words": [
+        "Als",
+        "ich",
+        "Kind",
+        "war",
+        "wohnten",
+        "wir",
+        "in",
+        "Köln"
+      ],
+      "answer": [
+        "Als ich Kind war, wohnten wir in Köln",
+        "Wir wohnten in Köln, als ich Kind war"
+      ],
+      "why": "Дитинство — один період у минулому: *als*, а *war* стоїть у кінці. Якщо ця частина перша, далі відразу дієслово: *wohnten wir*.",
+      "hint": "Коли я був дитиною, ми жили в Кельні."
+    },
+    {
+      "id": "als-wenn-wann-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "weiß",
+        "nicht",
+        "wann",
+        "er",
+        "kommt"
+      ],
+      "answer": [
+        "Ich weiß nicht, wann er kommt",
+        "Wann er kommt, weiß ich nicht"
+      ],
+      "why": "Непряме питання про час — *wann*, дієслово *kommt* у кінці. Можна почати й з *Wann er kommt*, тоді далі *weiß ich nicht*.",
+      "hint": "Я не знаю, коли він прийде."
+    },
+    {
+      "id": "als-wenn-wann-22",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "ich",
+        "krank",
+        "war",
+        "kochte",
+        "Oma",
+        "immer",
+        "Suppe"
+      ],
+      "answer": [
+        "Wenn ich krank war, kochte Oma immer Suppe",
+        "Immer wenn ich krank war, kochte Oma Suppe",
+        "Oma kochte immer Suppe, wenn ich krank war",
+        "Oma kochte Suppe, immer wenn ich krank war"
+      ],
+      "why": "*immer* — дія повторювалася, тому й у минулому *wenn*. Дієслово *war* — у кінці своєї частини.",
+      "hint": "Коли я хворів, бабуся завжди варила суп."
+    },
+    {
+      "id": "als-wenn-wann-23",
+      "type": "order",
+      "words": [
+        "Wann",
+        "beginnt",
+        "der",
+        "Kurs"
+      ],
+      "answer": [
+        "Wann beginnt der Kurs"
+      ],
+      "why": "Пряме питання про час: *wann*, дієслово на другому місці, потім підмет.",
+      "hint": "Коли починається курс?"
+    }
+  ]
+}

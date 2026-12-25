@@ -1,0 +1,309 @@
+{
+  "questions": [
+    {
+      "id": "futuro-simple-1",
+      "type": "choice",
+      "q": "No te preocupes, yo te ___ mañana por la tarde.",
+      "options": [
+        "llamaré",
+        "llamará",
+        "llamarás",
+        "llamaréis"
+      ],
+      "answer": 0,
+      "why": "Обіцянка про майбутнє, підмет — *yo*: інфінітив *llamar* + *-é* = *llamaré*. *llamará* — «він / вона», *llamarás* — «ти», *llamaréis* — «ви»."
+    },
+    {
+      "id": "futuro-simple-2",
+      "type": "choice",
+      "q": "Mañana Ana y Pablo ___ en un restaurante nuevo.",
+      "options": [
+        "comerán",
+        "comerá",
+        "comán",
+        "comeren"
+      ],
+      "answer": 0,
+      "why": "Двоє людей — «вони»: *comer* + *-án* = *comerán*. *comerá* — однина; *comán* і *comeren* не існують: інфінітив має лишитися цілим, а закінчення — *-án*."
+    },
+    {
+      "id": "futuro-simple-3",
+      "type": "choice",
+      "q": "El año que viene mi hermana y yo ___ un viaje a Argentina.",
+      "options": [
+        "haremos",
+        "haceremos",
+        "harán",
+        "haréis"
+      ],
+      "answer": 0,
+      "why": "*hacer* має коротку основу *har-*, а «сестра і я» — це «ми»: *haremos*. *haceremos* — неіснуюча форма, *harán* — «вони», *haréis* — «ви»."
+    },
+    {
+      "id": "futuro-simple-4",
+      "type": "choice",
+      "q": "¿Vosotros ___ venir a la fiesta el sábado?",
+      "options": [
+        "podréis",
+        "poderéis",
+        "podréis a",
+        "podrán"
+      ],
+      "answer": 0,
+      "why": "*poder* втрачає голосну: *podr-* + *-éis* = *podréis*. *poderéis* — неіснуюча форма; після *poder* інфінітив іде без *a*; *podrán* — «вони», а підмет *vosotros*."
+    },
+    {
+      "id": "futuro-simple-5",
+      "type": "choice",
+      "q": "En agosto ___ muchos turistas en la playa.",
+      "options": [
+        "habrá",
+        "habrán",
+        "será",
+        "estará"
+      ],
+      "answer": 0,
+      "why": "Наявність у майбутньому — *habrá*, від *hay*. Форма одна, хоч туристів багато, тому не *habrán*; *será* і *estará* — однина, вони не пасують до *muchos turistas* і не означають наявності."
+    },
+    {
+      "id": "futuro-simple-6",
+      "type": "choice",
+      "q": "Carlos no está en clase. ¿Dónde ___? — No sé, quizás en el médico.",
+      "options": [
+        "estará",
+        "será",
+        "habrá",
+        "estarás"
+      ],
+      "answer": 0,
+      "why": "Припущення про теперішнє («цікаво, де він») — futuro від *estar*, бо це місце людини: *¿Dónde estará?* *será* — від *ser*, не для місця людини; *habrá* — від *hay*; *estarás* — «ти»."
+    },
+    {
+      "id": "futuro-simple-7",
+      "type": "choice",
+      "q": "¿Qué hora es? — No tengo reloj, pero ya es de noche: ___ las diez.",
+      "options": [
+        "serán",
+        "será",
+        "estarán",
+        "habrán"
+      ],
+      "answer": 0,
+      "why": "Здогад про годину — futuro від *ser*, у множині через *las diez*: *Serán las diez.* *será* — лише для *la una*; *estar* і *haber* з годинами не вживаються."
+    },
+    {
+      "id": "futuro-simple-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення: «Завтра я працюватиму вдома».",
+      "options": [
+        "Mañana trabajaré en casa.",
+        "Mañana seré trabajar en casa.",
+        "Mañana trabajeré en casa.",
+        "Mañana voy trabajaré en casa."
+      ],
+      "answer": 0,
+      "why": "Futuro — одне слово: *trabajar* + *-é* = *trabajaré*. Українське «буду працювати» не перекладаємо через *ser*; *trabajeré* має хибну голосну, бо інфінітив — *trabajar*; *voy* не поєднується з futuro."
+    },
+    {
+      "id": "futuro-simple-9",
+      "type": "choice",
+      "q": "Mis tíos ___ de Ucrania el domingo.",
+      "options": [
+        "vendrán",
+        "venirán",
+        "vendrá",
+        "vienerán"
+      ],
+      "answer": 0,
+      "why": "*venir* має основу *vendr-*, а *mis tíos* — «вони»: *vendrán*. *venirán* і *vienerán* — неіснуючі форми, *vendrá* — однина."
+    },
+    {
+      "id": "futuro-simple-10",
+      "type": "choice",
+      "q": "Marta, te prometo que te ___ la verdad.",
+      "options": [
+        "diré",
+        "deciré",
+        "dirá",
+        "dicé"
+      ],
+      "answer": 0,
+      "why": "*decir* має коротку основу *dir-*, а обіцяю я: *te diré*. *deciré* і *dicé* не існують, *dirá* — «він / вона»."
+    },
+    {
+      "id": "futuro-simple-11",
+      "type": "choice",
+      "q": "Pablo cumple años mañana: ___ treinta años.",
+      "options": [
+        "tendrá",
+        "será",
+        "tenerá",
+        "habrá"
+      ],
+      "answer": 0,
+      "why": "Вік — через *tener*, і в майбутньому теж: *tendrá treinta años*, з основою *tendr-*. *será* — калька з «буде»; *tenerá* — неіснуюча форма; *habrá* означає наявність."
+    },
+    {
+      "id": "futuro-simple-12",
+      "type": "choice",
+      "q": "Mañana, según el pronóstico (прогноз), ___ en el norte y hará sol en el sur.",
+      "options": [
+        "lloverá",
+        "lloverán",
+        "será llover",
+        "llueverá"
+      ],
+      "answer": 0,
+      "why": "Прогноз погоди — futuro: *llover* + *-á* = *lloverá*, завжди в однині. *lloverán* — множина; *será llover* — калька з «буде дощити»; *llueverá* — хибна форма, бо голосна в futuro не змінюється."
+    },
+    {
+      "id": "futuro-simple-13",
+      "type": "fill",
+      "q": "Algún día yo ___ (vivir) cerca del mar.",
+      "answer": [
+        "viviré"
+      ],
+      "hint": "(futuro simple)",
+      "why": "Далеке майбутнє, підмет *yo*: цілий інфінітив *vivir* + *-é* = *viviré*."
+    },
+    {
+      "id": "futuro-simple-14",
+      "type": "fill",
+      "q": "¿Qué ___ (hacer) tú después del examen?",
+      "answer": [
+        "harás"
+      ],
+      "hint": "(futuro simple)",
+      "why": "Основа *har-* + закінчення *-ás* для *tú*: *harás*. Форми *hacerás* немає."
+    },
+    {
+      "id": "futuro-simple-15",
+      "type": "fill",
+      "q": "Mañana nosotros ___ (tener) una reunión a las nueve.",
+      "answer": [
+        "tendremos"
+      ],
+      "hint": "(futuro simple)",
+      "why": "*tener* → *tendr-*, з *nosotros* — *tendremos*, без знака наголосу."
+    },
+    {
+      "id": "futuro-simple-16",
+      "type": "fill",
+      "q": "Señora García, ¿a qué hora ___ (salir) usted mañana?",
+      "answer": [
+        "saldrá"
+      ],
+      "hint": "(futuro simple)",
+      "why": "*salir* → *saldr-*; *usted* має форму третьої особи: *saldrá*."
+    },
+    {
+      "id": "futuro-simple-17",
+      "type": "fill",
+      "q": "Mañana ___ (haber) un concierto en la plaza.",
+      "answer": [
+        "habrá"
+      ],
+      "hint": "(futuro simple)",
+      "why": "Майбутнє від *hay* — *habrá*: «завтра буде концерт». Не *será*: йдеться про наявність події."
+    },
+    {
+      "id": "futuro-simple-18",
+      "type": "fill",
+      "q": "Los niños ___ (ir) al colegio en autobús.",
+      "answer": [
+        "irán"
+      ],
+      "hint": "(futuro simple)",
+      "why": "В *ir* futuro правильний: *ir* + *-án* = *irán*, бо *los niños* — «вони»."
+    },
+    {
+      "id": "futuro-simple-19",
+      "type": "fill",
+      "q": "Mamá, mañana yo ___ (poner) la mesa, te lo prometo.",
+      "answer": [
+        "pondré"
+      ],
+      "hint": "(futuro simple)",
+      "why": "*poner* → *pondr-*, з *yo* — *pondré*. Обіцянка — типове місце для futuro."
+    },
+    {
+      "id": "futuro-simple-20",
+      "type": "fill",
+      "q": "El teléfono de Lucía no contesta. ___ (estar) en el metro.",
+      "answer": [
+        "Estará"
+      ],
+      "hint": "(мабуть, вона…)",
+      "why": "Ми не знаємо напевно, а припускаємо про теперішнє: futuro *Estará* — «мабуть, вона в метро»."
+    },
+    {
+      "id": "futuro-simple-21",
+      "type": "order",
+      "words": [
+        "Mañana",
+        "lloverá",
+        "en",
+        "Bilbao"
+      ],
+      "answer": [
+        "Mañana lloverá en Bilbao",
+        "Lloverá mañana en Bilbao",
+        "Mañana en Bilbao lloverá",
+        "En Bilbao lloverá mañana",
+        "Lloverá en Bilbao mañana"
+      ],
+      "hint": "Завтра в Більбао дощитиме.",
+      "why": "Прогноз — futuro: *llover* + *-á*. Слова про час і місце можуть стояти на початку або після дієслова."
+    },
+    {
+      "id": "futuro-simple-22",
+      "type": "order",
+      "words": [
+        "No",
+        "podré",
+        "ir",
+        "a",
+        "tu",
+        "fiesta"
+      ],
+      "answer": [
+        "No podré ir a tu fiesta"
+      ],
+      "hint": "Я не зможу піти на твою вечірку.",
+      "why": "*no* стоїть перед дієсловом, а після *podré* — інфінітив без прийменника: *podré ir*."
+    },
+    {
+      "id": "futuro-simple-23",
+      "type": "order",
+      "words": [
+        "Algún",
+        "día",
+        "viajaremos",
+        "a",
+        "Argentina"
+      ],
+      "answer": [
+        "Algún día viajaremos a Argentina",
+        "Viajaremos a Argentina algún día",
+        "Viajaremos algún día a Argentina"
+      ],
+      "hint": "Колись ми поїдемо до Аргентини.",
+      "why": "Далеке майбутнє — futuro: *viajar* + *-emos*. *algún día* може стояти на початку, після дієслова або в кінці."
+    },
+    {
+      "id": "futuro-simple-24",
+      "type": "order",
+      "words": [
+        "Te",
+        "diré",
+        "la",
+        "verdad"
+      ],
+      "answer": [
+        "Te diré la verdad"
+      ],
+      "hint": "Я скажу тобі правду.",
+      "why": "Займенник *te* стоїть перед дієсловом, а *decir* має основу *dir-*: *te diré*."
+    }
+  ]
+}

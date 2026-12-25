@@ -1,0 +1,342 @@
+{
+  "questions": [
+    {
+      "id": "gustar-verbs-1",
+      "type": "choice",
+      "q": "Me ___ la cabeza.",
+      "options": [
+        "duele",
+        "duelen",
+        "duelo",
+        "dole"
+      ],
+      "answer": 0,
+      "why": "Болить одна річ — *la cabeza*, тому *duele*, зі зміною *o → ue*. *duelen* — для кількох, *duelo* узгоджує дієслово з «я», *dole* — без потрібної зміни голосної."
+    },
+    {
+      "id": "gustar-verbs-2",
+      "type": "choice",
+      "q": "A mi abuelo le ___ las piernas.",
+      "options": [
+        "duelen",
+        "duele",
+        "dolen",
+        "duelo"
+      ],
+      "answer": 0,
+      "why": "*las piernas* — множина, тому *duelen*, хоч дідусь один. *duele* — для однієї частини тіла, у *dolen* бракує *ue*, *duelo* — форма для *yo*."
+    },
+    {
+      "id": "gustar-verbs-3",
+      "type": "choice",
+      "q": "Doctora, me duele ___ espalda.",
+      "options": [
+        "la",
+        "el",
+        "mía",
+        "las"
+      ],
+      "answer": 0,
+      "why": "Частини тіла після *me duele* — з артиклем; *espalda* жіночого роду: *la espalda*. *el* — чоловічий рід, *las* — множина, а чия це спина, вже сказало *me*, тому *mía* зайве."
+    },
+    {
+      "id": "gustar-verbs-4",
+      "type": "choice",
+      "q": "A Marta ___ interesan los museos.",
+      "options": [
+        "le",
+        "la",
+        "se",
+        "ella"
+      ],
+      "answer": 0,
+      "why": "Кого цікавлять — *le*, як у *le gusta*, і з *a Marta* він лишається. *la* — прямий додаток, *se* — зворотний займенник, *ella* — підмет, а підмет тут *los museos*."
+    },
+    {
+      "id": "gustar-verbs-5",
+      "type": "choice",
+      "q": "No me ___ los deportes.",
+      "options": [
+        "interesan",
+        "interesa",
+        "intereso",
+        "interesamos"
+      ],
+      "answer": 0,
+      "why": "Підмет — *los deportes*, множина: *No me interesan los deportes.* *interesa* — для однієї речі, *intereso* та *interesamos* узгоджували б дієслово з людьми."
+    },
+    {
+      "id": "gustar-verbs-6",
+      "type": "choice",
+      "q": "¿Te ___ abrir la ventana? Hace calor.",
+      "options": [
+        "importa",
+        "importan",
+        "importas",
+        "importo"
+      ],
+      "answer": 0,
+      "why": "Ввічливе прохання — *¿Te importa* + інфінітив*?* Інфінітив — це однина, тому *importa*. *importan* — для кількох речей, *importas* та *importo* узгоджено з людиною."
+    },
+    {
+      "id": "gustar-verbs-7",
+      "type": "choice",
+      "q": "Quiero comprar el pan, pero me ___ veinte céntimos.",
+      "options": [
+        "faltan",
+        "falta",
+        "falto",
+        "faltas"
+      ],
+      "answer": 0,
+      "why": "Бракує *veinte céntimos* — множина, тому *faltan*. Українське «бракує» не змінюється, тому легко помилково сказати *falta*; *falto* і *faltas* — форми для «я» і «ти»."
+    },
+    {
+      "id": "gustar-verbs-8",
+      "type": "choice",
+      "q": "Esa chaqueta te ___ muy bien.",
+      "options": [
+        "queda",
+        "quedan",
+        "quedas",
+        "es"
+      ],
+      "answer": 0,
+      "why": "«Тобі личить» — *te queda bien*; *esa chaqueta* — однина. *quedan* — для кількох речей, *quedas* — форма для *tú*, а *es* з *bien* не поєднується."
+    },
+    {
+      "id": "gustar-verbs-9",
+      "type": "choice",
+      "q": "Los zapatos me quedan ___.",
+      "options": [
+        "pequeños",
+        "pequeño",
+        "pequeñas",
+        "pequeñamente"
+      ],
+      "answer": 0,
+      "why": "Прикметник після *quedar* узгоджується з одягом: *los zapatos* — чоловічий рід, множина, тому *pequeños*. Прислівник тут не потрібен."
+    },
+    {
+      "id": "gustar-verbs-10",
+      "type": "choice",
+      "q": "Me parece ___ Ana está enferma.",
+      "options": [
+        "que",
+        "a",
+        "como",
+        "de"
+      ],
+      "answer": 0,
+      "why": "«Мені здається, що…» — *me parece que* + речення. *que* пропустити не можна, а *a, de, como* в цій конструкції не вживаємо."
+    },
+    {
+      "id": "gustar-verbs-11",
+      "type": "choice",
+      "q": "Las habitaciones del hotel me ___ caras.",
+      "options": [
+        "parecen",
+        "parece",
+        "parezco",
+        "pareces"
+      ],
+      "answer": 0,
+      "why": "*las habitaciones* — множина, тому *parecen* і *caras*. *parece* — для однієї речі або перед *que*, *parezco* й *pareces* — форми для «я» і «ти»."
+    },
+    {
+      "id": "gustar-verbs-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "A Pablo le duele el estómago.",
+        "A Pablo duele el estómago.",
+        "Pablo duele el estómago.",
+        "A Pablo le duelen el estómago."
+      ],
+      "answer": 0,
+      "why": "Потрібні *a* перед ім'ям, займенник *le* та однина, бо *el estómago* — одна річ. Без *le* речення неправильне, *duelen* — множина, а *Pablo duele* робить людину підметом."
+    },
+    {
+      "id": "gustar-verbs-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Me encanta este barrio.",
+        "Encanto este barrio.",
+        "Me encantan este barrio.",
+        "Me encanto este barrio."
+      ],
+      "answer": 0,
+      "why": "*encantar* будується як *gustar*: *me* + *encanta*, бо *este barrio* — одна річ. *encanto* узгоджено з «я», *encantan* — множина."
+    },
+    {
+      "id": "gustar-verbs-14",
+      "type": "choice",
+      "q": "Ayer vi las fotos de tu boda y me ___ mucho.",
+      "options": [
+        "gustaron",
+        "gustó",
+        "gusté",
+        "gustaste"
+      ],
+      "answer": 0,
+      "why": "Враження від побаченого вчора — indefinido, а *las fotos* — множина: *me gustaron*. *gustó* — для однієї речі, *gusté* і *gustaste* узгоджували б дієслово з «я» чи «ти»."
+    },
+    {
+      "id": "gustar-verbs-15",
+      "type": "fill",
+      "q": "Me ___ (doler) los pies: he caminado mucho.",
+      "hint": "(presente)",
+      "answer": [
+        "duelen"
+      ],
+      "why": "*los pies* — множина, а *doler* має зміну *o → ue*: *duelen*."
+    },
+    {
+      "id": "gustar-verbs-16",
+      "type": "fill",
+      "q": "¿Te ___ (doler) la garganta (горло)?",
+      "hint": "(presente)",
+      "answer": [
+        "duele"
+      ],
+      "why": "*la garganta* — однина: *¿Te duele la garganta?* Артикль *la*, не *tu*."
+    },
+    {
+      "id": "gustar-verbs-17",
+      "type": "fill",
+      "q": "A nosotros ___ interesa mucho la historia.",
+      "hint": "(займенник)",
+      "answer": [
+        "nos"
+      ],
+      "why": "*a nosotros* потребує займенника *nos*, як у *nos gusta*: *A nosotros nos interesa la historia.*"
+    },
+    {
+      "id": "gustar-verbs-18",
+      "type": "fill",
+      "q": "Me ___ (molestar) los ruidos por la noche.",
+      "hint": "(presente)",
+      "answer": [
+        "molestan"
+      ],
+      "why": "Заважають *los ruidos* — множина: *molestan*. З людиною (*me*) дієслово не узгоджується."
+    },
+    {
+      "id": "gustar-verbs-19",
+      "type": "fill",
+      "q": "¿Qué te ___ (parecer) mi nuevo piso?",
+      "hint": "(presente)",
+      "answer": [
+        "parece"
+      ],
+      "why": "*mi nuevo piso* — одна річ, тому *parece*: *¿Qué te parece mi nuevo piso?* — «Як тобі моя нова квартира?»"
+    },
+    {
+      "id": "gustar-verbs-20",
+      "type": "fill",
+      "q": "Estos pantalones te ___ (quedar) muy bien.",
+      "hint": "(presente)",
+      "answer": [
+        "quedan"
+      ],
+      "why": "*estos pantalones* — множина, тому *quedan*: *te quedan bien* — «тобі личать»."
+    },
+    {
+      "id": "gustar-verbs-21",
+      "type": "fill",
+      "q": "A mis padres ___ encanta viajar.",
+      "hint": "(займенник)",
+      "answer": [
+        "les"
+      ],
+      "why": "*a mis padres* — «їм», *les*. Інфінітив *viajar* дає однину *encanta*."
+    },
+    {
+      "id": "gustar-verbs-22",
+      "type": "order",
+      "words": [
+        "A",
+        "Lucía",
+        "le",
+        "duele",
+        "la",
+        "espalda"
+      ],
+      "answer": [
+        "A Lucía le duele la espalda",
+        "Le duele la espalda a Lucía"
+      ],
+      "hint": "У Лусії болить спина.",
+      "why": "Людина — *a Lucía* і *le* разом, частина тіла — з артиклем *la*. *a Lucía* найчастіше стоїть на початку, але може бути й у кінці."
+    },
+    {
+      "id": "gustar-verbs-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "parece",
+        "que",
+        "va",
+        "a",
+        "llover"
+      ],
+      "answer": [
+        "Me parece que va a llover"
+      ],
+      "hint": "Мені здається, що буде дощ.",
+      "why": "Думка — *me parece que* + речення; далі *ir a* + інфінітив про найближче майбутнє."
+    },
+    {
+      "id": "gustar-verbs-24",
+      "type": "order",
+      "words": [
+        "Estos",
+        "zapatos",
+        "me",
+        "quedan",
+        "pequeños"
+      ],
+      "answer": [
+        "Estos zapatos me quedan pequeños",
+        "Me quedan pequeños estos zapatos"
+      ],
+      "hint": "Ці черевики на мене малі.",
+      "why": "Підмет — *estos zapatos*, тому *quedan* і *pequeños* у множині; *me* — перед дієсловом."
+    },
+    {
+      "id": "gustar-verbs-25",
+      "type": "order",
+      "words": [
+        "Te",
+        "importa",
+        "cerrar",
+        "la",
+        "puerta"
+      ],
+      "answer": [
+        "Te importa cerrar la puerta"
+      ],
+      "hint": "Ти не проти зачинити двері?",
+      "why": "Ввічливе прохання: *¿Te importa* + інфінітив*?* Після інфінітива — іменник з артиклем."
+    },
+    {
+      "id": "gustar-verbs-26",
+      "type": "order",
+      "words": [
+        "No",
+        "me",
+        "interesa",
+        "nada",
+        "el",
+        "fútbol"
+      ],
+      "answer": [
+        "No me interesa nada el fútbol",
+        "El fútbol no me interesa nada"
+      ],
+      "hint": "Мене зовсім не цікавить футбол.",
+      "why": "*no* стоїть перед *me*, а *nada* («зовсім») — після дієслова; *el fútbol* — з артиклем."
+    }
+  ]
+}

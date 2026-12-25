@@ -1,0 +1,290 @@
+{
+  "questions": [
+    {
+      "id": "quantifiers-1",
+      "type": "choice",
+      "q": "En esta calle hay ___ ruido. No puedo dormir.",
+      "options": [
+        "demasiado",
+        "demasiada",
+        "demasiados",
+        "pocos"
+      ],
+      "answer": 0,
+      "why": "*el ruido* — чоловічий рід, однина, тому *demasiado ruido*. *demasiada* — для жіночого роду, *demasiados* і *pocos* — для множини."
+    },
+    {
+      "id": "quantifiers-2",
+      "type": "choice",
+      "q": "Esta chaqueta es ___ cara para mí.",
+      "options": [
+        "demasiada",
+        "demasiado",
+        "demasiadas",
+        "demasiados"
+      ],
+      "answer": 1,
+      "why": "Перед прикметником *demasiado* не змінюється: *demasiado cara*. Рід показує лише прикметник *cara*, а форми на *-a, -as, -os* стоять тільки перед іменником."
+    },
+    {
+      "id": "quantifiers-3",
+      "type": "choice",
+      "q": "Hay ___ sillas para todos los invitados.",
+      "options": [
+        "bastante",
+        "bastantas",
+        "bastantes",
+        "un poco de"
+      ],
+      "answer": 2,
+      "why": "*sillas* — множина, тому *bastantes*. Форми *bastantas* немає, *bastante* — перед одниною, а *un poco de* — лише перед тим, що не рахують штуками."
+    },
+    {
+      "id": "quantifiers-4",
+      "type": "choice",
+      "q": "Vinieron ___ personas a la reunión, solo cuatro.",
+      "options": [
+        "pocos",
+        "poco",
+        "un poco de",
+        "pocas"
+      ],
+      "answer": 3,
+      "why": "*personas* — жіночий рід, множина: *pocas personas*. *pocos* — чоловічий рід, *poco* — однина; *un poco de* з *personas* не поєднують, бо людей рахують."
+    },
+    {
+      "id": "quantifiers-5",
+      "type": "choice",
+      "q": "¿Quieres ___ queso con el pan?",
+      "options": [
+        "un poco de",
+        "un poco",
+        "una poca de",
+        "pocos"
+      ],
+      "answer": 0,
+      "why": "«Трохи сиру» — *un poco de queso*. Перед іменником потрібне *de*; *un poco* не має жіночого роду; *pocos* — для множини."
+    },
+    {
+      "id": "quantifiers-6",
+      "type": "choice",
+      "q": "Camarero, ___ café, por favor.",
+      "options": [
+        "un otro",
+        "otro",
+        "otro un",
+        "otra"
+      ],
+      "answer": 1,
+      "why": "«Ще одну каву» — *otro café*, без *un*. *café* — чоловічий рід, тому не *otra*."
+    },
+    {
+      "id": "quantifiers-7",
+      "type": "choice",
+      "q": "Ana estudia ___ días en la biblioteca.",
+      "options": [
+        "todos",
+        "todo el",
+        "todos los",
+        "cada"
+      ],
+      "answer": 2,
+      "why": "«Щодня» — *todos los días*, з артиклем. *todo el* — для однини (*todo el día*), а після *cada* іменник теж в однині: *cada día*."
+    },
+    {
+      "id": "quantifiers-8",
+      "type": "choice",
+      "q": "Ayer llovió ___ noche.",
+      "options": [
+        "toda",
+        "todo la",
+        "todas las",
+        "toda la"
+      ],
+      "answer": 3,
+      "why": "«Усю ніч» — *toda la noche*: *todo* + артикль + іменник, обидва жіночого роду. *todas las* вимагає множини *noches*, а *toda* без артикля тут неправильно."
+    },
+    {
+      "id": "quantifiers-9",
+      "type": "choice",
+      "q": "___ estudiante tiene que traer su libro.",
+      "options": [
+        "Cada",
+        "Cadas",
+        "Todos los",
+        "Varios"
+      ],
+      "answer": 0,
+      "why": "Іменник в однині — *cada estudiante*; *cada* не змінюється. Після *todos los* і *varios* стояла б множина *estudiantes*."
+    },
+    {
+      "id": "quantifiers-10",
+      "type": "choice",
+      "q": "Mi hermana trabaja ___ y está cansada.",
+      "options": [
+        "demasiada",
+        "demasiado",
+        "bastantes",
+        "un poco de"
+      ],
+      "answer": 1,
+      "why": "Після дієслова слово кількості незмінне: *trabaja demasiado*. *demasiada* і *bastantes* потребують іменника, *un poco de* — теж."
+    },
+    {
+      "id": "quantifiers-11",
+      "type": "choice",
+      "q": "No podemos comprar el piso: tenemos ___ dinero.",
+      "options": [
+        "un poco de",
+        "pocos",
+        "poco",
+        "bastante"
+      ],
+      "answer": 2,
+      "why": "Грошей мало, і тому купити не можна — *poco dinero*. *un poco de dinero* («трохи грошей є») і *bastante* («досить») суперечать змістові; *pocos* — для множини."
+    },
+    {
+      "id": "quantifiers-12",
+      "type": "choice",
+      "q": "Oleh ha vivido en ___ países: España, Italia y México.",
+      "options": [
+        "varias",
+        "cada",
+        "otro",
+        "varios"
+      ],
+      "answer": 3,
+      "why": "«У кількох країнах»: *el país* — чоловічий рід, тому *varios países*. *varias* — жіночий рід, *cada* і *otro* стоять з одниною."
+    },
+    {
+      "id": "quantifiers-13",
+      "type": "fill",
+      "q": "En la nevera hay ___ (poco) leche. Voy a comprar más.",
+      "answer": [
+        "poca"
+      ],
+      "why": "*la leche* — жіночий рід, хоч молоко українською середнього: *poca leche*."
+    },
+    {
+      "id": "quantifiers-14",
+      "type": "fill",
+      "q": "Hay ___ (demasiado) coches en el centro.",
+      "answer": [
+        "demasiados"
+      ],
+      "why": "Перед іменником *demasiado* узгоджується: *coches* — чоловічий рід, множина, отже *demasiados*."
+    },
+    {
+      "id": "quantifiers-15",
+      "type": "fill",
+      "q": "Estos ejercicios son ___ (demasiado) difíciles.",
+      "answer": [
+        "demasiado"
+      ],
+      "why": "Далі прикметник, а не іменник, тому форма незмінна: *demasiado difíciles*."
+    },
+    {
+      "id": "quantifiers-16",
+      "type": "fill",
+      "q": "Vivimos en Sevilla, pero mis tíos viven en ___ ciudad.",
+      "answer": [
+        "otra"
+      ],
+      "hint": "(інший)",
+      "why": "«В іншому місті» — *en otra ciudad*: без *una*, жіночий рід, бо *la ciudad*."
+    },
+    {
+      "id": "quantifiers-17",
+      "type": "fill",
+      "q": "Hemos estado en la playa todo ___ día.",
+      "answer": [
+        "el"
+      ],
+      "why": "«Увесь день» — *todo el día*: між *todo* та іменником стоїть артикль."
+    },
+    {
+      "id": "quantifiers-18",
+      "type": "fill",
+      "q": "Mi abuelo camina una hora ___ día.",
+      "answer": [
+        "cada"
+      ],
+      "hint": "(кожен)",
+      "why": "Іменник *día* в однині й без артикля — це *cada día*, «кожного дня». Те саме з множиною — *todos los días*."
+    },
+    {
+      "id": "quantifiers-19",
+      "type": "fill",
+      "q": "Dos cervezas más, por favor. = ___ dos cervezas, por favor.",
+      "answer": [
+        "Otras"
+      ],
+      "hint": "(otro)",
+      "why": "«Ще дві» — *otras dos*: *otro* узгоджується з *cervezas* і стоїть перед числом."
+    },
+    {
+      "id": "quantifiers-20",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "un",
+        "poco",
+        "de",
+        "agua"
+      ],
+      "answer": [
+        "Quiero un poco de agua"
+      ],
+      "hint": "Я хочу трохи води.",
+      "why": "Перед іменником — *un poco de*: *un poco de agua*."
+    },
+    {
+      "id": "quantifiers-21",
+      "type": "order",
+      "words": [
+        "Todos",
+        "mis",
+        "amigos",
+        "hablan",
+        "inglés"
+      ],
+      "answer": [
+        "Todos mis amigos hablan inglés"
+      ],
+      "hint": "Усі мої друзі розмовляють англійською.",
+      "why": "*todos* стоїть перед присвійним словом: *todos mis amigos*, так само як перед артиклем: *todos los amigos*."
+    },
+    {
+      "id": "quantifiers-22",
+      "type": "order",
+      "words": [
+        "Este",
+        "hotel",
+        "es",
+        "demasiado",
+        "caro"
+      ],
+      "answer": [
+        "Este hotel es demasiado caro"
+      ],
+      "hint": "Цей готель занадто дорогий.",
+      "why": "*demasiado* перед прикметником незмінне: *demasiado caro*."
+    },
+    {
+      "id": "quantifiers-23",
+      "type": "order",
+      "words": [
+        "Trabajo",
+        "todos",
+        "los",
+        "días"
+      ],
+      "answer": [
+        "Trabajo todos los días",
+        "Todos los días trabajo"
+      ],
+      "hint": "Я працюю щодня.",
+      "why": "«Щодня» — *todos los días*, обов'язково з *los*. Вираз часу може стояти на початку або в кінці."
+    }
+  ]
+}

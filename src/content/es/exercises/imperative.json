@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "id": "imperative-1",
+      "type": "choice",
+      "q": "Pablo, ___ más despacio, por favor.",
+      "options": [
+        "habla",
+        "hablas",
+        "hablad",
+        "hable"
+      ],
+      "answer": 0,
+      "hint": "(tú)",
+      "why": "До друга (*tú*) — форма presente без *-s*: *habla*. *hablas* — «ти говориш», *hablad* — до кількох (*vosotros*), *hable* — на «Ви» (*usted*)."
+    },
+    {
+      "id": "imperative-2",
+      "type": "choice",
+      "q": "Señora García, ___ aquí un momento, por favor.",
+      "options": [
+        "espera",
+        "espere",
+        "esperad",
+        "espero"
+      ],
+      "answer": 1,
+      "hint": "(usted)",
+      "why": "На «Ви» до однієї людини дієслова на -ar мають *-e*: *espere*. *espera* — на «ти», *esperad* — до кількох друзів, *espero* — «я чекаю»."
+    },
+    {
+      "id": "imperative-3",
+      "type": "choice",
+      "q": "Ana, ___ los deberes antes de cenar.",
+      "options": [
+        "hace",
+        "haces",
+        "haz",
+        "haga"
+      ],
+      "answer": 2,
+      "hint": "(tú)",
+      "why": "*hacer* — одна з восьми коротких форм: *haz*. *hace* і *haces* — «робить, робиш» у presente, *haga* — на «Ви»."
+    },
+    {
+      "id": "imperative-4",
+      "type": "choice",
+      "q": "Niños, ___ a la mesa, la comida está lista.",
+      "options": [
+        "ven",
+        "venís",
+        "venir",
+        "venid"
+      ],
+      "answer": 3,
+      "hint": "(vosotros)",
+      "why": "До кількох на «ти» — інфінітив із *-d* замість *-r*: *venir → venid*. *ven* — до однієї людини, *venís* — «ви приходите», presente; інфінітив *venir* наказом бути не може."
+    },
+    {
+      "id": "imperative-5",
+      "type": "choice",
+      "q": "Perdone, ¿la farmacia? —___ todo recto y gire a la izquierda.",
+      "options": [
+        "Siga",
+        "Sigue",
+        "Sigues",
+        "Seguid"
+      ],
+      "answer": 0,
+      "why": "Поряд стоїть *gire* — форма *usted*, тож і друга дія на «Ви»: *siga*. *sigue* — на «ти», *seguid* — до кількох, *sigues* — «ти йдеш далі»."
+    },
+    {
+      "id": "imperative-6",
+      "type": "choice",
+      "q": "Lucía, ___ cuidado: hay un coche.",
+      "options": [
+        "tiene",
+        "ten",
+        "tienes",
+        "tenga"
+      ],
+      "answer": 1,
+      "hint": "(tú)",
+      "why": "«Обережно!» — *tener cuidado*, а *tener* у *tú* має коротку форму *ten*. *tiene, tienes* — presente, *tenga* — на «Ви»."
+    },
+    {
+      "id": "imperative-7",
+      "type": "choice",
+      "q": "Doctor, ___ la verdad: ¿es grave?",
+      "options": [
+        "di",
+        "dice",
+        "diga",
+        "digas"
+      ],
+      "answer": 2,
+      "hint": "(usted)",
+      "why": "На «Ви» основа береться з *yo*: *digo → diga*. *di* — на «ти», *dice* — «він каже», а *digas* у стверджувальному наказі не вживають."
+    },
+    {
+      "id": "imperative-8",
+      "type": "choice",
+      "q": "Carlos, ___ al médico hoy mismo. Tienes fiebre.",
+      "options": [
+        "va",
+        "vas",
+        "vaya",
+        "ve"
+      ],
+      "answer": 3,
+      "why": "*ir* у *tú* — *ve*: «сходи до лікаря». *va, vas* — presente, *vaya* — на «Ви», а тут *tienes*, тобто «ти»."
+    },
+    {
+      "id": "imperative-9",
+      "type": "choice",
+      "q": "___ bueno y ayuda a tu hermana.",
+      "options": [
+        "Sé",
+        "Eres",
+        "Es",
+        "Sea"
+      ],
+      "answer": 0,
+      "why": "*ser* у *tú* — *sé*, зі знаком наголосу. *eres* і *es* — presente; *sea* — на «Ви», а поряд стоять *ayuda* і *tu*."
+    },
+    {
+      "id": "imperative-10",
+      "type": "choice",
+      "q": "Chicos, ___ la ventana, que hace frío.",
+      "options": [
+        "cierra",
+        "cerrad",
+        "cerráis",
+        "cierrad"
+      ],
+      "answer": 1,
+      "hint": "(vosotros)",
+      "why": "*vosotros*: *cerrar → cerrad*, без дифтонга, бо форму робимо від інфінітива. *cierrad* не існує, *cierra* — до одного, *cerráis* — «ви зачиняєте»."
+    },
+    {
+      "id": "imperative-11",
+      "type": "choice",
+      "q": "Marta, ___ la mesa, por favor. Vamos a comer.",
+      "options": [
+        "pone",
+        "pones",
+        "pon",
+        "ponga"
+      ],
+      "answer": 2,
+      "hint": "(tú)",
+      "why": "*poner* — коротка форма *pon*: *pon la mesa* (накрий на стіл). *pone, pones* — presente, *ponga* — на «Ви»."
+    },
+    {
+      "id": "imperative-12",
+      "type": "choice",
+      "q": "—¿Puedo entrar? —Sí, ___, amiga mía.",
+      "options": [
+        "pasas, pasas",
+        "pasar, pasar",
+        "pasad, pasad",
+        "pasa, pasa"
+      ],
+      "answer": 3,
+      "why": "Дозвіл часто повторюють двічі: *pasa, pasa*. До подруги — форма *tú* без *-s*; *pasad* — до кількох людей, а *pasas* і *pasar* — не наказ."
+    },
+    {
+      "id": "imperative-13",
+      "type": "fill",
+      "q": "Olena, ___ (escribir) tu nombre aquí.",
+      "answer": [
+        "escribe"
+      ],
+      "hint": "(tú)",
+      "why": "*tú*: *escribes* без *-s* — *escribe*. На «Ви» було б *escriba*."
+    },
+    {
+      "id": "imperative-14",
+      "type": "fill",
+      "q": "Señor, ___ (escribir) su nombre aquí, por favor.",
+      "answer": [
+        "escriba"
+      ],
+      "hint": "(usted)",
+      "why": "*usted*: дієслова на -ir мають *-a*: *escriba*. Підказка — *Señor* і *su nombre*."
+    },
+    {
+      "id": "imperative-15",
+      "type": "fill",
+      "q": "Oleh, ___ (salir) de la cocina, por favor.",
+      "answer": [
+        "sal"
+      ],
+      "hint": "(tú)",
+      "why": "*salir* — одна з восьми неправильних форм *tú*: *sal*. *sale* — «він виходить»."
+    },
+    {
+      "id": "imperative-16",
+      "type": "fill",
+      "q": "Señora López, ___ (venir) mañana a las nueve.",
+      "answer": [
+        "venga"
+      ],
+      "hint": "(usted)",
+      "why": "*usted* від основи *yo*: *vengo → venga*. *ven* — лише на «ти»."
+    },
+    {
+      "id": "imperative-17",
+      "type": "fill",
+      "q": "Pablo y Ana, ___ (leer) el texto, por favor.",
+      "answer": [
+        "leed"
+      ],
+      "hint": "(vosotros)",
+      "why": "До двох друзів у *vosotros*: *leer → leed*. У Латинській Америці сказали б *lean* (*ustedes*)."
+    },
+    {
+      "id": "imperative-18",
+      "type": "fill",
+      "q": "Lucía, ___ (volver) pronto a casa.",
+      "answer": [
+        "vuelve"
+      ],
+      "hint": "(tú)",
+      "why": "*tú*: *vuelves* без *-s* — *vuelve*. Дифтонг *ue* залишається, як у presente."
+    },
+    {
+      "id": "imperative-19",
+      "type": "fill",
+      "q": "Señores, ___ (tomar) la primera calle a la derecha.",
+      "answer": [
+        "tomen"
+      ],
+      "hint": "(ustedes)",
+      "why": "До кількох людей на «Ви» — *ustedes*: *tome + n = tomen*. *tomad* — до друзів."
+    },
+    {
+      "id": "imperative-20",
+      "type": "order",
+      "words": [
+        "Abre",
+        "la",
+        "ventana",
+        "por",
+        "favor"
+      ],
+      "answer": [
+        "Abre la ventana por favor",
+        "Por favor abre la ventana"
+      ],
+      "hint": "Відчини вікно, будь ласка.",
+      "why": "*tú*: *abres* без *-s* — *abre*. *Por favor* може стояти на початку або в кінці."
+    },
+    {
+      "id": "imperative-21",
+      "type": "order",
+      "words": [
+        "Haz",
+        "los",
+        "deberes",
+        "ahora"
+      ],
+      "answer": [
+        "Haz los deberes ahora",
+        "Haz ahora los deberes",
+        "Ahora haz los deberes"
+      ],
+      "hint": "Зроби домашнє завдання зараз.",
+      "why": "Наказ починається з дієслова: *haz* — коротка форма від *hacer*. *Ahora* може стояти в різних місцях."
+    },
+    {
+      "id": "imperative-22",
+      "type": "order",
+      "words": [
+        "Gire",
+        "a",
+        "la",
+        "derecha"
+      ],
+      "answer": [
+        "Gire a la derecha"
+      ],
+      "hint": "Поверніть праворуч.",
+      "why": "*girar* на «Ви» — *gire*; «праворуч» — *a la derecha*, з артиклем."
+    },
+    {
+      "id": "imperative-23",
+      "type": "order",
+      "words": [
+        "Ten",
+        "cuidado",
+        "con",
+        "el",
+        "perro"
+      ],
+      "answer": [
+        "Ten cuidado con el perro"
+      ],
+      "hint": "Обережно з собакою! (tú)",
+      "why": "«Бути обережним» — *tener cuidado con*; у *tú* — коротка форма *ten*."
+    }
+  ]
+}

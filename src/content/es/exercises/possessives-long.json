@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "possessives-long-1",
+      "type": "choice",
+      "q": "Esta maleta es ___.",
+      "options": [
+        "mía",
+        "mi",
+        "mío",
+        "mías"
+      ],
+      "answer": 0,
+      "hint": "(моя)",
+      "why": "Після *ser* без іменника — довга форма, а *la maleta* — жіночий рід, однина: *mía*. *mi* стоїть лише перед іменником; *mío* — чоловічий рід, *mías* — множина."
+    },
+    {
+      "id": "possessives-long-2",
+      "type": "choice",
+      "q": "¿Dónde está ___ móvil? No lo encuentro.",
+      "options": [
+        "mi",
+        "mío",
+        "mía",
+        "el mío"
+      ],
+      "answer": 0,
+      "why": "Далі йде іменник *móvil*, тому потрібна коротка форма: *mi móvil*. Довгі *mío* і *mía* перед іменником не стоять, а *el mío* вже саме заміняє іменник."
+    },
+    {
+      "id": "possessives-long-3",
+      "type": "choice",
+      "q": "Mi coche es rojo, pero ___ es azul.",
+      "options": [
+        "el tuyo",
+        "tuyo",
+        "la tuya",
+        "el tu"
+      ],
+      "answer": 0,
+      "hint": "(твоя машина)",
+      "why": "Іменник *coche* не повторюємо, лишається артикль: *el tuyo*. *tuyo* без артикля підметом тут бути не може; *la tuya* — жіночий рід, а *el coche* — чоловічий; *tu* не вживається без іменника."
+    },
+    {
+      "id": "possessives-long-4",
+      "type": "choice",
+      "q": "¿___ es esta mochila? — Es de Marta.",
+      "options": [
+        "De quién",
+        "Quién",
+        "Cuál",
+        "A quién"
+      ],
+      "answer": 0,
+      "why": "«Чий?» іспанською — *¿de quién?*, і відповідь теж із *de*: *Es de Marta.* *Quién* питає «хто», *Cuál* — «котрий», *A quién* — «кому» або «кого»."
+    },
+    {
+      "id": "possessives-long-5",
+      "type": "choice",
+      "q": "Un amigo ___ trabaja en ese hotel.",
+      "options": [
+        "mío",
+        "mi",
+        "el mío",
+        "mía"
+      ],
+      "answer": 0,
+      "hint": "(один із моїх друзів)",
+      "why": "«Один мій друг» — *un amigo* + довга форма: *un amigo mío*. *mi* стояло б перед іменником і без *un*; *el mío* заміняє іменник, а він уже є; *mía* — жіночий рід."
+    },
+    {
+      "id": "possessives-long-6",
+      "type": "choice",
+      "q": "Pablo, ¿estas llaves son ___?",
+      "options": [
+        "tuyas",
+        "tuyos",
+        "tus",
+        "tuya"
+      ],
+      "answer": 0,
+      "hint": "(твої)",
+      "why": "*las llaves* — жіночий рід, множина: *tuyas*. Те, що Пабло — чоловік, не важить, тому не *tuyos*; *tus* потребує іменника; *tuya* — однина."
+    },
+    {
+      "id": "possessives-long-7",
+      "type": "choice",
+      "q": "Tu habitación es muy grande. ___ es más pequeña.",
+      "options": [
+        "La mía",
+        "El mío",
+        "Mía",
+        "La mi"
+      ],
+      "answer": 0,
+      "hint": "(моя кімната)",
+      "why": "*la habitación* — жіночий рід, тому *la mía*: артикль + довга форма замість іменника. *El mío* — чоловічий рід; *Mía* тут потребує артикля; *mi* без іменника не вживається."
+    },
+    {
+      "id": "possessives-long-8",
+      "type": "choice",
+      "q": "Señor López, ¿este paraguas es ___?",
+      "options": [
+        "suyo",
+        "su",
+        "suya",
+        "vuestro"
+      ],
+      "answer": 0,
+      "hint": "(Ваш, ввічливо)",
+      "why": "До однієї людини на «Ви» — *suyo*, у роді від *el paraguas* (чоловічий). *su* стоїть лише перед іменником; *suya* — жіночий рід; *vuestro* — до кількох друзів."
+    },
+    {
+      "id": "possessives-long-9",
+      "type": "choice",
+      "q": "¿Este perro es de Ana o de Carlos? — Es ___, Carlos no tiene perro.",
+      "options": [
+        "de ella",
+        "de él",
+        "de su",
+        "ella"
+      ],
+      "answer": 0,
+      "why": "*suyo* тут було б незрозумілим, тому кажемо *de* + особа: собака Анин — *de ella*. *de él* суперечить другій частині (у Карлоса собаки немає); після *de* потрібен займенник, а не *su*; *Es ella* — «це вона»."
+    },
+    {
+      "id": "possessives-long-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення: «Це мої двоюрідні сестри».",
+      "options": [
+        "Estas son mis primas.",
+        "Estas son mías primas.",
+        "Estas son las mis primas.",
+        "Estas son primas mis."
+      ],
+      "answer": 0,
+      "why": "Перед іменником — коротка форма без артикля: *mis primas*. *mías* перед іменником не стоїть; артикль і *mis* разом не вживаються; *mis* після іменника неможливе — там було б *primas mías*."
+    },
+    {
+      "id": "possessives-long-11",
+      "type": "choice",
+      "q": "Mis padres viven en Valencia. ¿Dónde viven ___?",
+      "options": [
+        "los tuyos",
+        "tuyos",
+        "las tuyas",
+        "tus"
+      ],
+      "answer": 0,
+      "hint": "(твої батьки)",
+      "why": "*los padres* не повторюємо: артикль *los* + *tuyos*. Без артикля *tuyos* підметом бути не може; *las tuyas* — жіночий рід; *tus* потребує іменника (*tus padres*)."
+    },
+    {
+      "id": "possessives-long-12",
+      "type": "choice",
+      "q": "Marta es una compañera ___, trabajamos en la misma oficina.",
+      "options": [
+        "nuestra",
+        "nuestro",
+        "nuestras",
+        "la nuestra"
+      ],
+      "answer": 0,
+      "hint": "(наша)",
+      "why": "Після іменника — довга форма, узгоджена з *compañera*: *una compañera nuestra*, «одна з наших колег». *nuestro* — чоловічий рід, *nuestras* — множина; артикль перед *nuestra* потрібен лише замість іменника."
+    },
+    {
+      "id": "possessives-long-13",
+      "type": "fill",
+      "q": "Estos zapatos no son ___, son de mi hermano.",
+      "answer": [
+        "míos"
+      ],
+      "hint": "(мої)",
+      "why": "*los zapatos* — чоловічий рід, множина: *míos*. Після *ser* артикля немає."
+    },
+    {
+      "id": "possessives-long-14",
+      "type": "fill",
+      "q": "Tu abrigo es negro y ___ mío es gris.",
+      "answer": [
+        "el"
+      ],
+      "hint": "(артикль)",
+      "why": "Довга форма заміняє іменник *abrigo* (чоловічий рід), тому перед нею артикль *el*: *el mío*."
+    },
+    {
+      "id": "possessives-long-15",
+      "type": "fill",
+      "q": "¿De ___ son estas gafas? — Son de mi madre.",
+      "answer": [
+        "quién",
+        "quiénes"
+      ],
+      "why": "«Чий?» — *¿de quién?*; *son* узгоджене з *las gafas*. *¿De quiénes?* можливе, якщо ви гадаєте, що власників кілька."
+    },
+    {
+      "id": "possessives-long-16",
+      "type": "fill",
+      "q": "Chicos, ¿este balón (м'яч) es ___?",
+      "answer": [
+        "vuestro",
+        "suyo"
+      ],
+      "hint": "(ваш — vosotros)",
+      "why": "До кількох друзів — *vuestro*, за родом *el balón*. У Латинській Америці кажуть *suyo* (de ustedes)."
+    },
+    {
+      "id": "possessives-long-17",
+      "type": "fill",
+      "q": "Ayer cené con una amiga ___.",
+      "answer": [
+        "mía"
+      ],
+      "hint": "(моя)",
+      "why": "«Одна моя подруга» — *una amiga mía*: довга форма після іменника, жіночий рід."
+    },
+    {
+      "id": "possessives-long-18",
+      "type": "fill",
+      "q": "Esta casa es ___, la compramos en 2015.",
+      "answer": [
+        "nuestra"
+      ],
+      "hint": "(наша)",
+      "why": "Власники — «ми» (*compramos*), а форма узгоджується з *la casa*: *nuestra*."
+    },
+    {
+      "id": "possessives-long-19",
+      "type": "fill",
+      "q": "Mi bici es vieja, pero la ___ es nueva, Pablo.",
+      "answer": [
+        "tuya"
+      ],
+      "hint": "(твій)",
+      "why": "*la bici* — жіночий рід, тому *la tuya* — «твій велосипед». Рід — від іспанського слова, хоч українською «велосипед» чоловічого роду."
+    },
+    {
+      "id": "possessives-long-20",
+      "type": "fill",
+      "q": "He perdido ___ llaves. ¿Las has visto?",
+      "answer": [
+        "mis",
+        "las"
+      ],
+      "hint": "(мої)",
+      "why": "Перед іменником — коротка форма у множині: *mis llaves*, а не *mías*. З артиклем *las llaves* теж правильно."
+    },
+    {
+      "id": "possessives-long-21",
+      "type": "order",
+      "words": [
+        "Este",
+        "paraguas",
+        "no",
+        "es",
+        "mío"
+      ],
+      "answer": [
+        "Este paraguas no es mío",
+        "No es mío este paraguas"
+      ],
+      "hint": "Ця парасолька не моя.",
+      "why": "Після *ser* — довга форма без артикля; *no* стоїть перед дієсловом."
+    },
+    {
+      "id": "possessives-long-22",
+      "type": "order",
+      "words": [
+        "Un",
+        "amigo",
+        "mío",
+        "vive",
+        "en",
+        "Sevilla"
+      ],
+      "answer": [
+        "Un amigo mío vive en Sevilla",
+        "En Sevilla vive un amigo mío"
+      ],
+      "hint": "Один мій друг живе в Севільї.",
+      "why": "*mío* стоїть одразу після іменника: *un amigo mío* — «один мій друг»."
+    },
+    {
+      "id": "possessives-long-23",
+      "type": "order",
+      "words": [
+        "De",
+        "quién",
+        "son",
+        "estos",
+        "libros"
+      ],
+      "answer": [
+        "De quién son estos libros",
+        "Estos libros de quién son"
+      ],
+      "hint": "Чиї це книжки?",
+      "why": "«Чиї?» — *¿de quién?* + *son*, бо книжок кілька. У розмові річ можна назвати й першою."
+    },
+    {
+      "id": "possessives-long-24",
+      "type": "order",
+      "words": [
+        "Mi",
+        "casa",
+        "es",
+        "pequeña",
+        "y",
+        "la",
+        "tuya",
+        "es",
+        "grande"
+      ],
+      "answer": [
+        "Mi casa es pequeña y la tuya es grande",
+        "La tuya es grande y mi casa es pequeña"
+      ],
+      "hint": "Мій дім маленький, а твій великий.",
+      "why": "Перед іменником — *mi casa*, замість іменника — *la tuya*: артикль + довга форма."
+    }
+  ]
+}
