@@ -77,7 +77,7 @@ A particle can also simply add a shade of meaning to an ordinary verb:
 ## In and into: inside, taking part, giving way
 
 - **Inside**: *let somebody **in**, break **in**, plug **in**, fill **in** a form*.
-- **Taking part**: *join **in**, take part **in**, chip **in*** (give some money together with others).
+- **Taking part**: *join **in**, chip **in*** (give some money together with others).
 - **Giving way, handing over**: *give **in**, hand **in***.
 - **A change of state, a collision** (*into*): *turn **into**, burst **into** tears, run **into**, look **into***.
 

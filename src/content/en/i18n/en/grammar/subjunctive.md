@@ -80,7 +80,7 @@ After *It's time* and *I'd rather* + another person we use the **past** form, no
 - *It's (high) time we **left**.* — not *we leave*.
 - *I'd rather you **didn't** tell anyone.* — not *you not tell*.
 
-This is the unreal past — see [“The unreal past: as if, suppose, it's time, I'd rather you”](/grammar/unreal-past); for unreal events in the past see [“Third Conditional: the unreal past”](/grammar/third-conditional). Fixed phrases such as *Be that as it may* are in the article [“Fixed phrases with the subjunctive: be that as it may, come what may”](/grammar/formulaic-subjunctive).
+This is the unreal past — see [“The unreal past: as if, suppose, it's time, I'd rather you”](/grammar/unreal-past). Fixed phrases such as *Be that as it may* are in the article [“Fixed phrases with the subjunctive: be that as it may, come what may”](/grammar/formulaic-subjunctive).
 
 ## Fixed phrases
 

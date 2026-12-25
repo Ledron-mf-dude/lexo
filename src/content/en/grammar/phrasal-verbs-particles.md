@@ -77,7 +77,7 @@ tags: [phrasal verbs, particles, up, down, out, off, on, over, through, away, ba
 ## In і into: всередину, участь, поступка
 
 - **Усередину**: *let somebody **in**, break **in**, plug **in**, fill **in** a form*.
-- **Участь**: *join **in**, take part **in**, chip **in*** (скинутися грошима).
+- **Участь**: *join **in**, chip **in*** (скинутися грошима).
 - **Здатися, поступитися**: *give **in**, hand **in***.
 - **Зміна стану, зіткнення** (*into*): *turn **into**, burst **into** tears, run **into**, look **into***.
 

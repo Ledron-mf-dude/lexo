@@ -38,7 +38,7 @@ En estas parejas de dos sílabas, el sustantivo se acentúa en la **primera** s�
 | an **OB**ject | to ob**JECT** |
 | **CON**duct, an **IM**port, a **CON**tract, **PRO**gress | to con**DUCT**, to im**PORT**, to con**TRACT**, to pro**GRESS** |
 
-En otras parejas cambia el último sonido y, a veces, también la escritura: *advi**c**e — advi**s**e, practi**c**e — practi**s**e* (BrE; en AmE, *practice* en los dos casos), *belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* — sustantivo /juːs/, verbo /juːz/; *close* — adjetivo /kləʊs/, verbo /kləʊz/.
+En otras parejas cambia el último sonido y, a veces, también la escritura: *advi**c**e — advi**s**e, belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* — sustantivo /juːs/, verbo /juːz/; *close* — adjetivo /kləʊs/, verbo /kləʊz/. *Practi**c**e — practi**s**e* (BrE; en AmE, *practice* en los dos casos) solo se diferencian en la escritura: se pronuncian igual.
 
 ## Composición
 

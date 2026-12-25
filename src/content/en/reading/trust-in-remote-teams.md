@@ -65,7 +65,7 @@ None of this means that remote teams are doomed to be less cohesive than co-loca
 - Cognitive trust is personal; affective trust is about deadlines.
 + Cognitive trust is about reliability; affective trust is about feeling that colleagues care about you.
 - They are two names for the same thing.
-= Когнітивна довіра *rests on reliability*, афективна — *about believing that colleagues care about you as a person*. Перший варіант міняє їх місцями.
+= Когнітивна довіра *rests on reliability*, афективна — *about believing that colleagues care about you as a person*. Варіант, де когнітивна довіра особиста, міняє їх місцями.
 ? Which kind of trust do remote teams usually neglect, and why does the author think it matters?
 - Cognitive trust, because deadlines are invisible.
 + Affective trust, because it makes people willing to raise problems early.

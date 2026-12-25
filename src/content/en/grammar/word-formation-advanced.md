@@ -39,7 +39,7 @@ tags: [conversion, zero derivation, to google, a must, compounding, clipping, bl
 | an **OB**ject | to ob**JECT** |
 | **CON**duct, an **IM**port, a **CON**tract, **PRO**gress | to con**DUCT**, to im**PORT**, to con**TRACT**, to pro**GRESS** |
 
-В інших парах змінюється останній звук, а часом і написання: *advi**c**e — advi**s**e, practi**c**e — practi**s**e* (BrE; в AmE обидва *practice*), *belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* — іменник /juːs/, дієслово /juːz/; *close* — прикметник /kləʊs/, дієслово /kləʊz/.
+В інших парах змінюється останній звук, а часом і написання: *advi**c**e — advi**s**e, belie**f** — belie**v**e, proo**f** — pro**v**e, hal**f** — hal**v**e, brea**th** — brea**the**, ba**th** — ba**the***; *use* — іменник /juːs/, дієслово /juːz/; *close* — прикметник /kləʊs/, дієслово /kləʊz/. *Practi**c**e — practi**s**e* (BrE; в AmE обидва *practice*) відрізняються лише написанням, вимова однакова.
 
 ## Складання
 

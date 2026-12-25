@@ -81,7 +81,7 @@ tags: [subjunctive, suggest that, insist that, recommend that, it's essential th
 - *It's (high) time we **left**.* — не *we leave*.
 - *I'd rather you **didn't** tell anyone.* — не *you not tell*.
 
-Це «нереальне минуле» — див. «Нереальний минулий час: as if, suppose, it's time, I'd rather you». Сталі вирази на зразок *Be that as it may* — у статті «Сталі вирази із subjunctive: be that as it may, come what may».
+Це нереальне минуле — див. «Нереальний минулий час: as if, suppose, it's time, I'd rather you». Сталі вирази на зразок *Be that as it may* — у статті «Сталі вирази із subjunctive: be that as it may, come what may».
 
 ## Сталі вирази
 
