@@ -39,7 +39,7 @@ tags: [fue construido, fueron, por, se construyó, se construyeron, викона
 - *Esta iglesia **se construyó** en el siglo XV.* — Цю церкву збудували в XV столітті.
 - *Las entradas **se vendieron** en una hora.* — Квитки продали за годину.
 
-Виконавця тут **не називають**: *El puente se construyó por los romanos* — помилка. Важливо, хто це зробив? Беріть *fue construido por* або активне речення.
+Виконавця тут **не називають**: *El puente se construyó por los romanos* — помилка (таке *por* трапляється хіба що в мові законів). Важливо, хто це зробив? Беріть *fue construido por* або активне речення.
 
 ## Lo construyeron en 1950: найприродніше в розмові
 
@@ -88,7 +88,7 @@ tags: [fue construido, fueron, por, se construyó, se construyeron, викона
 
 ## Типові помилки
 
-- ✗ *Fui dado un libro por mi cumpleaños.* → ✓ ***Me dieron** un libro por mi cumpleaños.*
+- ✗ *Fui dado un libro por mi cumpleaños.* → ✓ ***Me dieron** un libro por mi cumpleaños.* / *Me regalaron un libro por mi cumpleaños.*
 - ✗ *La catedral fue construido en el siglo XV.* → ✓ *La catedral fue **construida** en el siglo XV.* / *La catedral se construyó en el siglo XV.*
 - ✗ *Las cartas fueron escrito por Ana.* → ✓ *Las cartas fueron **escritas** por Ana.*
 - ✗ *El puente se construyó por los romanos.* → ✓ *El puente **fue construido** por los romanos.* / *El puente lo construyeron los romanos.* / *Los romanos construyeron el puente.*
@@ -96,4 +96,4 @@ tags: [fue construido, fueron, por, se construyó, se construyeron, викона
 - ✗ *Se ha vendido todas las entradas.* → ✓ *Se **han** vendido todas las entradas.*
 - ✗ *La novela fue escribida por una profesora.* → ✓ *La novela fue **escrita** por una profesora.*
 - ✗ *Ana fue regalada un coche.* → ✓ ***A Ana le regalaron** un coche.*
-- ✗ *Esta casa construyeron en 1950.* → ✓ *Esta casa **la** construyeron en 1950.* / *Esta casa se construyó en 1950.* / *Esta casa fue construida en 1950.*
+- ✗ *Esta casa construyeron en 1950.* → ✓ *Esta casa **la** construyeron en 1950.* / *Esta casa se construyó en 1950.* / *Esta casa fue construida en 1950.* / *Construyeron esta casa en 1950.*

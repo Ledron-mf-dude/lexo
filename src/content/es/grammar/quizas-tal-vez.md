@@ -6,11 +6,11 @@ aliases: [Quizás + subjuntivo, A lo mejor, Puede que, Expresar probabilidad]
 tags: [quizá, quizás, tal vez, a lo mejor, puede que, es posible que, es probable que, probablemente, posiblemente, seguramente, seguro que, igual, можливо, мабуть, може, напевно, ймовірність]
 ---
 
-Українське «може, він хворий» іспанською можна сказати багатьма способами: *A lo mejor **está** enfermo*, *Puede que **esté** enfermo*, *Quizás **esté** enfermo*. Значення майже те саме, а от форму дієслова диктує саме вступне слово. Їх три групи: лише **indicativo**, лише **subjuntivo** і такі, де можна обидва.
+Українське «може, він хворий» іспанською можна сказати багатьма способами: *A lo mejor **está** enfermo*, *Puede que **esté** enfermo*, *Quizás **esté** enfermo*. Значення майже те саме, а от форму дієслова диктує саме вступне слово. Їх три групи: з **indicativo**, лише з **subjuntivo** і такі, де можна обидва.
 
 | Група | Слова |
 | --- | --- |
-| лише indicativo | a lo mejor, seguro que, seguramente |
+| indicativo | a lo mejor, seguro que, seguramente |
 | лише subjuntivo | puede que, es posible que, es probable que |
 | обидва | quizá(s), tal vez, probablemente, posiblemente |
 
@@ -26,7 +26,7 @@ tags: [quizá, quizás, tal vez, a lo mejor, puede que, es posible que, es proba
 - ***Seguro que** te **gusta** la película.* — Фільм тобі точно сподобається.
 - ***Seguramente llegarán** tarde.* — Мабуть, вони запізняться.
 
-Зверніть увагу: *seguramente* слабше, ніж *seguro que*. Це не «безпечно» і не «на сто відсотків», а саме «мабуть».
+Зверніть увагу: *seguramente* слабше, ніж *seguro que*. Це не «безпечно» і не «на сто відсотків», а саме «мабуть». Зрідка після *seguramente* ви почуєте й subjuntivo (*Seguramente lleguen tarde*); самі вживайте indicativo.
 
 У розмові в Іспанії в цьому значенні кажуть і *igual*: *Igual **vamos** al cine.* — Може, підемо в кіно (розмовне, теж з indicativo).
 

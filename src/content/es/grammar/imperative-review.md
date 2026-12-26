@@ -42,7 +42,7 @@ tags: [haz, haga, haced, hagan, hagamos, vamos, vámonos, sentémonos, que pase,
 - *levantemos* + *nos* → ***Levantémonos** ya.* — Вставаймо вже.
 - *vamos* + *nos* → ***Vámonos**, es tarde.* — Ходімо звідси, пізно.
 
-З іншими займенниками *-s* лишається: ***Hagámoslo** juntos.* — Зробімо це разом. У забороні займенник стоїть попереду, тому нічого не зникає: *No **nos sentemos** aquí.*
+Перед *lo, la, le* та іншими *-s* лишається: ***Hagámoslo** juntos.* — Зробімо це разом. (Зникає воно ще перед *se*: *digamos* + *se* + *lo* → *digámoselo*.) У забороні займенник стоїть попереду, тому нічого не зникає: *No **nos sentemos** aquí.*
 
 ## Que pase, que entren: «нехай»
 
@@ -105,8 +105,8 @@ tags: [haz, haga, haced, hagan, hagamos, vamos, vámonos, sentémonos, que pase,
 
 - ✗ *Es un secreto: no dímelo ahora.* → ✓ *Es un secreto: no **me lo digas** ahora.*
 - ✗ *Chicos, no sentaos en el suelo.* → ✓ *Chicos, no **os sentéis** en el suelo.* / *Chicos, no se sienten en el suelo.*
-- ✗ *Sentémosnos en esta mesa.* → ✓ ***Sentémonos** en esta mesa.*
-- ✗ *Es tarde, vámosnos a casa.* → ✓ *Es tarde, **vámonos** a casa.*
+- ✗ *Sentémosnos en esta mesa.* → ✓ ***Sentémonos** en esta mesa.* / *Vamos a sentarnos en esta mesa.*
+- ✗ *Es tarde, vámosnos a casa.* → ✓ *Es tarde, **vámonos** a casa.* / *Es tarde, vamos a casa.*
 - ✗ *Que pasa el siguiente, por favor.* → ✓ *Que **pase** el siguiente, por favor.*
 - ✗ *Señora García, dime su nombre, por favor.* → ✓ *Señora García, **dígame** su nombre, por favor.*
 - ✗ *Niños, no haced ruido, por favor.* → ✓ *Niños, no **hagáis** ruido, por favor.* / *Niños, no hagan ruido, por favor.*

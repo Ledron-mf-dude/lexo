@@ -267,6 +267,177 @@ The `topic` of each A2 reading overlay.
 | es | una-nota-para-marta | Home |
 | es | vienes-a-mi-cumpleanos | Invitations |
 
+## Terms added with B1
+
+Terms the B1 topics of the German and Spanish courses need. Terms of the tables above stay as they are.
+
+Both courses:
+
+| Term | Used for |
+|---|---|
+| unreal condition | *Wenn ich Zeit hätte, würde ich kommen*; *si tuviera tiempo, viajaría*; the pair of “real condition”; not “second / third conditional” (a comparison with English may name them) |
+| unreal wish | *Wenn ich doch Zeit hätte!*; *ojalá tuviera tiempo* |
+| assumption | a guess about what is probably true: *Er wird wohl schlafen*, *sie muss krank sein*; *estará en casa*; not “supposition”, “speculation” |
+| reported speech, direct speech; reported question, reported request | *Er sagt, er sei krank*; *dijo que vendría*; *me pidió que viniera*; not “indirect speech” (once in `aliases`); “indirect question” stays for *Ich weiß nicht, wo er wohnt* |
+| agent | who does the action in a passive sentence: *von einem Kind*, *por los romanos* |
+| action, state | *wird geöffnet* / *ist geöffnet*; *fue cerrada* / *está cerrada* |
+| reason, result; concession | *da, wegen*, *ya que*; *sodass*, *por lo tanto*; *obwohl, trotz*, *aunque, a pesar de*; “result”, not “consequence”; in running text explain a concession in plain words (something is in the way, but it happens all the same) |
+| same subject, different subjects | the choice between an infinitive and a clause: *um … zu* / *damit*, *para* / *para que* |
+
+German course:
+
+| Term | Used for |
+|---|---|
+| Plusquamperfekt | *hatte gemacht, war gegangen*; kept in German; “past perfect” once in `aliases` |
+| Präteritum in stories, vowel pattern | *rief, begann, verließ*; the groups of irregular verbs (Ablautreihen): *bleiben – blieb – geblieben* |
+| Konjunktiv II: *würde* + infinitive, one-word form | *würde kommen* / *käme, wäre, hätte*; not “synthetic form” |
+| Konjunktiv II in the past | *hätte gemacht, wäre gekommen*; there is only one past form |
+| Konjunktiv I | *er sei, er habe, er könne*; kept in German, like Konjunktiv II; not “subjunctive” |
+| passive in the past: Präteritum, Perfekt | *wurde gebaut* / *ist gebaut worden*; name the tense in German: “the passive in the Perfekt” |
+| passive with a modal verb, passive infinitive | *muss gemacht werden*; *gemacht werden* |
+| Zustandspassiv | *Das Fenster ist geöffnet*; kept in German, explained once as “the passive of state”; the passive with *werden* is simply “the passive” |
+| passive without a subject | *Gestern wurde getanzt* |
+| preposition with the genitive | *wegen, trotz, während, statt*; as “preposition with the dative” |
+| conjunction, preposition, adverb | the three kinds of *before*: *bevor* / *vor* / *vorher*; for *bevor*, “subordinating conjunction” where word order matters |
+| relative pronoun in the dative, in the genitive; preposition + relative pronoun | *dem, denen*; *dessen, deren*; *mit der, auf den* |
+| relative *was*, relative *wo* | *alles, was ich weiß*; *die Stadt, wo ich wohne* |
+| owner | the noun that decides between *dessen* and *deren*; not “possessor” |
+| infinitive clause with *ohne … zu*, *statt … zu* | *ohne etwas zu sagen*; named by its words, like the purpose clause with *um … zu* |
+| paired conjunction | *sowohl … als auch, weder … noch, entweder … oder*; as in the English course |
+| Partizip I | *schlafend*; “Partizip I” in titles and headings, “present participle” in running text; pairs with Partizip II / past participle |
+| participle as an adjective | *das schlafende Kind, die gekochten Eier* |
+| nominalised adjective | *der Deutsche, ein Bekannter, das Gute, etwas Neues*: written with a capital, with adjective endings; not “adjectival noun” |
+| adjective or noun with a preposition | *stolz auf, Interesse an*; as “verb with a preposition” |
+| direction: towards the speaker, away from the speaker | *her* / *hin* |
+| da-compound before a clause | *Ich freue mich **darauf**, dass du kommst*: it points forward to the clause |
+| *brauchen*, *haben*, *sein* + *zu* | *du brauchst nicht zu warten* = need not; *ich habe zu tun* = have to; *das ist zu verstehen* = can or must be done |
+| double infinitive | *hat reparieren **lassen***: an infinitive in place of the past participle |
+| *sich lassen* + infinitive | *Das lässt sich machen*: can be done |
+| hearsay | *Er **soll** reich sein*: people say so |
+| modal particle | *doch, mal, ja, denn, eben, halt*; not “filler word”, “flavouring particle” |
+| sentence negation, partial negation | *nicht* denies the whole sentence / one part of it: *nicht heute, sondern morgen* |
+| Nachfeld | what comes after the sentence bracket: *mehr gearbeitet **als ich***; kept in German; “after the bracket” in running text |
+| placeholder *es* | *Es kamen viele Gäste*: fills position 1 and disappears when something else stands there; not the dummy subject (*Es regnet*), which stays |
+| *es* pointing forward | *Es freut mich, dass du kommst*; *Ich finde es gut, dass …* |
+
+Spanish course:
+
+| Term | Used for |
+|---|---|
+| pretérito pluscuamperfecto | *había comido*; kept in Spanish, *pluscuamperfecto* for short; “past perfect”, “pluperfect” only in `aliases` |
+| perfecto de subjuntivo, imperfecto de subjuntivo | *haya llegado* / *hablara, tuviera*; kept in Spanish; the form in *-ra* is taught, *-se* (*hablase*) is only recognised |
+| indicativo | the pair of *subjuntivo*; kept in Spanish; not “indicative” |
+| trigger | the word or phrase that calls for the subjuntivo: *quiero que, me alegro de que, dudo que* |
+| verb of influence; feeling, reaction; doubt | the groups of triggers: *pedir, recomendar*; *me alegro de que*; *no creo que* |
+| impersonal expression | *es importante que, hace falta que, es verdad que* |
+| futuro perfecto | *habré terminado*; kept in Spanish; “future perfect” once in `aliases` |
+| futuro, condicional for assumptions | *estará en casa* (now), *serían las diez* (in the past) |
+| future in the past | *dijo que **vendría*** |
+| backshift | *está* → *estaba* after *dijo que*; as in the English course |
+| periphrasis in the past | *iba a salir, acababa de llegar, llevaba dos años viviendo* |
+| verb with a preposition | *pensar en, soñar con, depender de* |
+| neuter *lo* | *lo bueno, lo mío, lo de ayer*; not “neuter article” for *lo* in *no lo sé*, which is a pronoun |
+| preposition + article + *que* | *con la que, en el que*; *quien* for people |
+| known / unknown (wanted) thing | *un piso que tiene* / *que tenga terraza*; not “antecedent” |
+| short form (of an adjective) | *gran, primer, tercer, buen* before a noun; not “apocope” |
+| infinitive after a preposition | *al llegar, antes de salir, sin decir nada* |
+| verb of change | *ponerse, volverse, hacerse, quedarse, convertirse en* |
+| *let’s* form, *que* + subjuntivo | *hagamos, vámonos*; *que pase* (let them come in): part of the imperative table |
+| passive with *ser*, passive with *se* | *fue construido* / *se construyó*; “passive with *se*” for the *pasiva refleja* (the Spanish name once); impersonal *se* stays the name of the A2 topic and of *se habla, se busca a…* |
+| accidental *se* | *se me cayó el vaso*: *se* + the person affected + a verb that agrees with the thing; for *se accidental* |
+| resulting state | *está cerrada*: *estar* + past participle |
+| doubling, object at the front | *el libro ya **lo** he leído*; *a mí me gusta* |
+| leísmo, laísmo | *le vi* for *lo vi* (accepted for a man); *la dije* (not standard); kept in Spanish, explained once |
+| diminutive | *casita, cafecito*; the endings *-ito, -cito, -ecito* |
+
+## Titles of the B1 topics
+
+The final titles of the B1 articles (and of the short topics written with them) of the German and Spanish courses.
+Translators use them verbatim as the article’s `title` and as the text of every link to it.
+
+| Course | Slug | Title |
+|---|---|---|
+| de | adjective-endings-genitive | Adjective endings: genitive, comparatives, several adjectives |
+| de | adjectives-nouns-prepositions | Adjectives and nouns with prepositions: stolz auf, Interesse an |
+| de | aendern-wechseln | Ändern, verändern or wechseln |
+| de | bevor-nachdem | Bevor, nachdem, sobald: before, after, as soon as |
+| de | brauchen-haben-sein-zu | Brauchen, haben and sein + zu: need not, have to, can be done |
+| de | bringen-holen-mitnehmen | Bringen, holen or mitnehmen |
+| de | da-compounds-clauses | Darauf, dass …: a da-compound before a clause |
+| de | da-sodass-falls | Da, sodass, falls: reason, result, condition |
+| de | damit-um-zu | Damit or um … zu: so that, in order to |
+| de | entweder-zwar | Entweder … oder, zwar … aber, einerseits … andererseits |
+| de | es-placeholder | The uses of es: Es freut mich, dass … |
+| de | future-assumptions | Futur I with wohl: assumptions, promises, predictions |
+| de | genitive-prepositions | Prepositions with the genitive: wegen, trotz, während, statt |
+| de | hin-her | Hin or her |
+| de | indirect-speech | Reported speech: Er sagt, er sei krank |
+| de | je-desto | Je … desto: the more, the better |
+| de | konjunktiv-ii-forms | Konjunktiv II: wäre, hätte, würde, käme |
+| de | konjunktiv-ii-past | Konjunktiv II in the past: hätte gemacht, wäre gekommen |
+| de | lassen-more | Lassen in the Perfekt and sich lassen: hat reparieren lassen |
+| de | modal-particles | Modal particles: doch, mal, ja, denn, eben, halt |
+| de | modals-hearsay-assumptions | Er soll reich sein, sie muss krank sein: hearsay and assumptions |
+| de | nominalised-adjectives | Nominalised adjectives: der Deutsche, ein Bekannter |
+| de | obwohl | Obwohl: although, even though |
+| de | ohne-statt-zu | Ohne … zu and statt … zu: without doing, instead of doing |
+| de | participles-adjectives | Partizip I and II as adjectives: das schlafende Kind |
+| de | passive-modals | The passive with modal verbs: muss gemacht werden |
+| de | passive-past | The passive in the past: wurde gebaut, ist gebaut worden |
+| de | plusquamperfekt | Plusquamperfekt: hatte gemacht, war gegangen |
+| de | praeteritum-narrative | Präteritum in stories: rief, begann, verließ |
+| de | relative-dative-prepositions | Relative clauses with the dative and prepositions: die Frau, mit der ich spreche |
+| de | relative-genitive | Relative dessen and deren: der Mann, dessen Auto hier steht |
+| de | relative-was-wo | Relative was and wo: alles, was ich weiß |
+| de | sowohl-weder | Sowohl … als auch, weder … noch, nicht nur … sondern auch |
+| de | unreal-conditions | Unreal conditions: Wenn ich Zeit hätte, würde ich kommen |
+| de | unreal-wishes-als-ob | Wenn ich doch Zeit hätte! Als ob: unreal wishes and comparisons |
+| de | verbs-with-prepositions-more | More verbs with prepositions: sich bewerben um, teilnehmen an |
+| de | vor-bevor-vorher | Vor, bevor or vorher, nach, nachdem or nachher |
+| de | waehrend-seitdem-bis | Während, seitdem, bis, solange: two actions in time |
+| de | word-order-nicht-nachfeld | Where nicht goes and the Nachfeld: what comes after the bracket |
+| de | zustandspassiv | Zustandspassiv: Das Fenster ist geöffnet |
+| es | adjective-position | Adjectives before or after the noun: un gran hombre, un hombre grande |
+| es | aunque-indicativo-subjuntivo | Aunque llueve or aunque llueva |
+| es | cause-consequence | Reason and result: ya que, debido a, por lo tanto, tan… que |
+| es | change-verbs | Verbs of change: ponerse, volverse, hacerse, quedarse |
+| es | comparatives-extended | More on comparisons: más de lo que, cuanto más, el doble |
+| es | condicional-uses | More uses of the condicional: yo en tu lugar, serían las diez, dijo que vendría |
+| es | connectors-text | Linking words in a text: sin embargo, en cambio, a pesar de |
+| es | diminutives | Diminutives: casita, cafecito, poquito |
+| es | futuro-perfecto | Futuro perfecto and assumptions: habré terminado, estará en casa |
+| es | imperative-review | All the forms of the imperative: haz, haced, hagamos, que pase |
+| es | imperfecto-subjuntivo | Imperfecto de subjuntivo: hablara, tuviera, fuera |
+| es | indefinites-extended | More indefinite words: cualquiera, cada uno, los demás |
+| es | infinitive-clauses | The infinitive after prepositions: al llegar, antes de salir, sin decir nada |
+| es | lo-neuter | Lo + adjective: lo bueno, lo mío, lo de ayer |
+| es | para-para-que | Para or para que |
+| es | passive | The passive: fue construido, se construyó, lo construyeron |
+| es | past-tenses-narration | The four past tenses in a story: he ido, fui, iba, había ido |
+| es | perfecto-subjuntivo | Perfecto de subjuntivo: espero que haya llegado |
+| es | periphrases-extended | More on periphrases: iba a salir, acababa de llegar, llevaba dos años |
+| es | pluscuamperfecto | Pretérito pluscuamperfecto: había comido |
+| es | por-para-extended | Other meanings of por and para: por hacer, por si acaso, para siempre |
+| es | pronoun-doubling | More on object pronouns: el libro ya lo he leído, no lo sé |
+| es | quizas-tal-vez | Expressing probability: quizás, tal vez, a lo mejor, puede que |
+| es | recordar-acordarse | Recordar or acordarse |
+| es | relative-prepositions | Relative clauses with prepositions: con quien, en el que, al que |
+| es | relative-subjuntivo | Relative clauses with the subjuntivo: busco un piso que tenga terraza |
+| es | reported-commands | Reported requests: dice que vengas, me pidió que viniera |
+| es | reported-speech-past | Reported speech in the past: dijo que estaba, que vendría |
+| es | sabia-supe | Sabía or supe |
+| es | se-accidental | Accidental se: se me cayó, se nos olvidó |
+| es | ser-estar-participle | Ser and estar with the past participle: fue cerrada, está cerrada, está de vacaciones |
+| es | si-unreal | Unreal conditions: si tuviera tiempo, viajaría |
+| es | subjuntivo-emotions | Feelings and reactions: me alegro de que estés aquí |
+| es | subjuntivo-forms | All the forms of the presente de subjuntivo: sepa, pidamos, busque |
+| es | subjuntivo-impersonal | Es importante que vengas, es verdad que viene |
+| es | subjuntivo-influence | Wishes and requests: te pido que vengas, prefiero que sea hoy |
+| es | subjuntivo-opinion | Opinion and doubt: creo que es, no creo que sea |
+| es | subjuntivo-time | Time and the subjuntivo: hasta que llegue, en cuanto pueda, antes de que |
+| es | tardar-durar | Tardar or durar |
+| es | verbs-prepositions | Verbs with prepositions: pensar en, soñar con, depender de |
+
 ## English course
 
 The English course (`src/content/en/`, 297 articles, 54 texts) has its first layer in English: `src/content/en/i18n/en/`,

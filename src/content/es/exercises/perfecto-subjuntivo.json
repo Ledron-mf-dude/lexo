@@ -7,11 +7,11 @@
       "options": [
         "hayas tenido",
         "has tenido",
-        "habrás tenido",
+        "tienes",
         "hayas tener"
       ],
       "answer": 0,
-      "why": "Подорож уже закінчилася, а *espero que* потребує subjuntivo: *hayas tenido*. *Has tenido* і *habrás tenido* — indicativo, а після *hayas* стоїть participio, не інфінітив."
+      "why": "Подорож уже закінчилася, а *espero que* потребує subjuntivo: *hayas tenido*. *Has tenido* і *tienes* — indicativo, а після *hayas* стоїть participio, не інфінітив."
     },
     {
       "id": "perfecto-subjuntivo-2",
@@ -184,7 +184,9 @@
       "type": "fill",
       "q": "Me alegro de que vosotros ___ (aprobar) el examen de esta mañana.",
       "answer": [
-        "hayáis aprobado"
+        "hayáis aprobado",
+        "aprobarais",
+        "aprobaseis"
       ],
       "hint": "(що ви склали)",
       "why": "Іспит уже складено, а *me alegro de que* потребує subjuntivo: *hayáis aprobado*."
@@ -194,7 +196,9 @@
       "type": "fill",
       "q": "Es posible que Ana ___ (perder) el autobús: no ha llegado todavía.",
       "answer": [
-        "haya perdido"
+        "haya perdido",
+        "perdiera",
+        "perdiese"
       ],
       "hint": "(що вже спізнилася)",
       "why": "*Es posible que* + subjuntivo; дія вже могла статися — *haya perdido*."
@@ -214,7 +218,8 @@
       "type": "fill",
       "q": "Creo que los niños ya se ___ (dormir).",
       "answer": [
-        "han dormido"
+        "han dormido",
+        "durmieron"
       ],
       "hint": "(що вже заснули)",
       "why": "*Creo que* без заперечення — indicativo: *han dormido*. Після *no creo que* було б *hayan dormido*."
@@ -224,7 +229,9 @@
       "type": "fill",
       "q": "Siento mucho que tu abuelo ___ (estar) enfermo esta semana.",
       "answer": [
-        "haya estado"
+        "haya estado",
+        "estuviera",
+        "estuviese"
       ],
       "hint": "(що був, а тепер здоровий)",
       "why": "*Siento mucho que* + subjuntivo; хвороба вже позаду — *haya estado*."
@@ -234,7 +241,9 @@
       "type": "fill",
       "q": "¡Qué pena que se ___ (romper) la cámara!",
       "answer": [
-        "haya roto"
+        "haya roto",
+        "rompiera",
+        "rompiese"
       ],
       "hint": "(що зламалася)",
       "why": "Оцінка того, що сталося: *qué pena que* + *haya roto*. Participio від *romper* — *roto*."

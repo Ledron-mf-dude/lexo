@@ -21,7 +21,7 @@ tags: [busco, necesito, quiero, que tenga, que sepa, que hable, no hay nadie que
 Subjuntivo часто з'являється після *buscar, necesitar, querer* + **un, una, alguien, algo**: ви називаєте вимоги, а не конкретну річ.
 
 - *Necesito un ordenador que no **pese** mucho.* — Мені потрібен комп'ютер, який не важить багато.
-- *Quiero leer algo que me **haga** reír.* — Хочу почитати щось таке, щоб мене розсмішило.
+- *Quiero leer algo que me **haga** reír.* — Хочу почитати щось, що мене розсмішить.
 
 Але саме дієслово *buscar* ще нічого не вирішує. Якщо ви шукаєте конкретну річ, яку вже знаєте, буде indicativo, і зазвичай стоїть **el, la, ese** чи *mi*:
 
@@ -96,6 +96,6 @@ Subjuntivo часто з'являється після *buscar, necesitar, quere
 - ✗ *Todavía no tengo piso: busco uno que tiene dos habitaciones.* → ✓ *Todavía no tengo piso: busco uno que **tenga** dos habitaciones.*
 - ✗ *Tengo una hermana que trabaje en un hospital.* → ✓ *Tengo una hermana que **trabaja** en un hospital.*
 - ✗ *En esta tienda no hay nada que me gusta.* → ✓ *En esta tienda no hay nada que me **guste**.*
-- ✗ *Puedes llamarme cuando quieres.* → ✓ *Puedes llamarme cuando **quieras**.*
+- ✗ *Llámame mañana cuando quieres.* → ✓ *Llámame mañana cuando **quieras**.*
 - ✗ *Necesito a alguien que me ayuda con la mudanza.* → ✓ *Necesito a alguien que me **ayude** con la mudanza.* (la mudanza — переїзд)
 - ✗ *No tengo ningún amigo que toca la guitarra.* → ✓ *No tengo ningún amigo que **toque** la guitarra.*

@@ -73,9 +73,9 @@ Condicional теж веде до цієї форми, хоч ідеться пр
 
 ## Ojalá tuviera, quisiera, como si: мрія і ввічливість
 
-- **Ojalá** + presente — це ще можливо: *Ojalá mañana **haga** sol.* **Ojalá** + imperfecto — зараз це не так, лише мрія: *Ojalá **tuviera** coche.* — Якби ж у мене була машина (її немає).
+- **Ojalá** + presente — це ще можливо: *Ojalá mañana **haga** sol.* **Ojalá** + imperfecto — зараз це не так або майже неможливо, лише мрія: *Ojalá **tuviera** coche.* — Якби ж у мене була машина (її немає).
 - **Quisiera** — дуже ввічливе «я хотів би»: *Quisiera hablar con el director.* Саме по собі, без сигналу.
-- **Como si** — «наче»: *Habla como si **fuera** el jefe.* — Говорить, наче він начальник. Після *como si* завжди imperfecto, ніколи presente.
+- **Como si** — «наче»: *Habla como si **fuera** el jefe.* — Говорить, наче він начальник. Після *como si* ніколи не ставимо presente: про «зараз» — лише imperfecto.
 
 Умова *si tuviera…* — окрема тема: «Нереальна умова: si tuviera tiempo, viajaría».
 

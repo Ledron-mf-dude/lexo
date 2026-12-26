@@ -25,7 +25,7 @@ tags: [lo sé, no lo es, lo parece, el libro lo, a Ana la, consigo, a sí mismo,
 
 ## A mí me, a ti te: контраст
 
-*A mí, a ti, a él, a ella* ніколи не стоять самі: поруч має бути короткий займенник. Довга форма лише підкреслює, про кого мова:
+Коли в реченні є дієслово, *a mí, a ti, a él, a ella* не стоять при ньому самі: поруч має бути короткий займенник. Довга форма лише підкреслює, про кого мова:
 
 - ***A mí me** han invitado, pero **a ti** no.* — Мене запросили, а тебе ні.
 - ***A ella la** vi en el metro.* — Її я бачив у метро.
@@ -71,7 +71,7 @@ tags: [lo sé, no lo es, lo parece, el libro lo, a Ana la, consigo, a sí mismo,
 
 ## Le vi ayer: leísmo і laísmo
 
-В Іспанії про чоловіка часто кажуть *le* замість *lo*: *A Pablo **le** vi ayer* = *A Pablo **lo** vi ayer*. Це leísmo, норма його приймає. Ви можете завжди казати *lo*.
+В Іспанії про чоловіка часто кажуть *le* замість *lo*: *A Pablo **le** vi ayer* = *A Pablo **lo** vi ayer*. Це leísmo; для чоловіка в однині норма його приймає. Ви можете завжди казати *lo*.
 
 У Мадриді та в Кастилії почуєте й *la* в значенні «їй»: *La dije la verdad*. Це laísmo; норма його не приймає, тож кажіть ***Le** dije la verdad*, а *la dije* лише впізнавайте.
 
@@ -95,7 +95,7 @@ tags: [lo sé, no lo es, lo parece, el libro lo, a Ana la, consigo, a sí mismo,
 ## Типові помилки
 
 - ✗ *Este libro ya he leído dos veces.* → ✓ *Este libro ya **lo** he leído dos veces.* / *Ya he leído este libro dos veces.*
-- ✗ *A Marta no he llamado todavía.* → ✓ *A Marta no **la** he llamado todavía.* / *Todavía no he llamado a Marta.* / *No he llamado a Marta todavía.*
+- ✗ *A Marta no he llamado todavía.* → ✓ *A Marta no **la** he llamado todavía.* / *A Marta todavía no la he llamado.* / *Todavía no he llamado a Marta.* / *No he llamado a Marta todavía.*
 - ✗ *Las fotos lo he guardado en el ordenador.* → ✓ *Las fotos **las** he guardado en el ordenador.* / *He guardado las fotos en el ordenador.*
 - ✗ *Ayer lo compré un ordenador nuevo.* → ✓ *Ayer **compré** un ordenador nuevo.*
 - ✗ *Ayer vi a ella en el metro.* → ✓ *Ayer **la** vi a ella en el metro.* / *Ayer la vi en el metro.*

@@ -80,11 +80,11 @@ Condicional тут замінює **imperfecto**: стан, вік, час, кі
 ## Типові помилки
 
 - ✗ *Yo en tu lugar irías al médico.* → ✓ *Yo en tu lugar **iría** al médico.*
-- ✗ *Ana prometió que me llamará ayer, pero no llamó.* → ✓ *Ana prometió que me **llamaría** ayer, pero no llamó.*
+- ✗ *Ana prometió que me llamará ayer, pero no llamó.* → ✓ *Ana prometió que me **llamaría** ayer, pero no llamó.* / *Ana prometió que me iba a llamar ayer, pero no llamó.*
 - ✗ *Anoche serán las diez cuando Pablo llegó.* → ✓ *Anoche **serían** las diez cuando Pablo llegó.* / *Anoche eran las diez cuando Pablo llegó.*
 - ✗ *Cuando conocí a mi mujer, ella tendrá veinte años.* → ✓ *Cuando conocí a mi mujer, ella **tendría** veinte años.* / *Cuando conocí a mi mujer, ella tenía veinte años.*
 - ✗ *Pensaba que el examen de ayer será difícil, pero fue fácil.* → ✓ *Pensaba que el examen de ayer **sería** difícil, pero fue fácil.* / *Pensaba que el examen de ayer iba a ser difícil, pero fue fácil.*
-- ✗ *Mi hermano dijo que hacería la cena.* → ✓ *Mi hermano dijo que **haría** la cena.*
+- ✗ *Mi hermano dijo que hacería la cena.* → ✓ *Mi hermano dijo que **haría** la cena.* / *Mi hermano dijo que iba a hacer la cena.*
 - ✗ *Deberías que descansar más.* → ✓ *Deberías **descansar** más.* / *Tendrías que descansar más.*
 - ✗ *Sería las once cuando volvimos a casa.* → ✓ ***Serían** las once cuando volvimos a casa.* / *Eran las once cuando volvimos a casa.*
 - ✗ *Yo que tú, hablar con el jefe.* → ✓ *Yo que tú, **hablaría** con el jefe.*

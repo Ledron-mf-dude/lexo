@@ -22,7 +22,7 @@ tags: [-ito, -ita, -cito, -ecito, -illo, -ón, -azo, casita, cafecito, poquito, 
 
 Наголос завжди падає на *-**i**to*, тому знак наголосу зі слова зникає: *árbol → arbolito*.
 
-Рід **не змінюється**, а множина звичайна: *la mesa → la mesita*, *los gatos → los gatitos*. *Mano* закінчується на *-o*, але вона жіночого роду: *la mano → **la manita***.
+Рід **не змінюється**, а множина звичайна: *la mesa → la mesita*, *los gatos → los gatitos*. *Mano* закінчується на *-o*, але вона жіночого роду: *la mano → **la manita*** (у Латинській Америці часто *la manito*, теж жіночого роду).
 
 ## Cafecito, jovencita, florecita: -cito, -ecito
 
@@ -37,6 +37,8 @@ tags: [-ito, -ita, -cito, -ecito, -illo, -ón, -azo, casita, cafecito, poquito, 
 
 - *flor → flor**ecita***, *sol → sol**ecito***
 - *pez* (риба) *→ pec**ecito***, *luz → luc**ecita***
+
+В Іспанії *-ecito* мають і двоскладові слова з *ie, ue* в корені: *pueblo → puebl**ecito***, *viejo → viej**ecito***.
 
 У різних країнах кажуть по-різному: в Іспанії *florecita, pueblecito*, а в Латинській Америці часто *florcita, pueblito*. Від *café* в Іспанії почуєте ще й *cafelito* чи *cafetito*. Це не помилки, а звички. Тож нові слова краще запам'ятовувати готовими.
 

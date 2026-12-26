@@ -60,7 +60,7 @@ tags: [sin embargo, no obstante, en cambio, mientras que, a pesar de, a pesar de
 3. «Попри» + іменник або інфінітив — *a pesar de*; + речення з дієсловом — *a pesar de que*.
 4. Кажете те саме іншими словами — *es decir*.
 5. «Навіть» — *incluso*; «ще» — *aún*.
-6. Після зв'язки на початку речення ставте кому. Виняток — *mientras que*, *a pesar de* і *a pesar de que*: одразу після них коми немає.
+6. Після зв'язки на початку речення ставте кому. Виняток — *mientras que*, *a pesar de (que)*, *incluso* й *aun*: одразу після них коми немає.
 
 ## Пастки перекладу
 

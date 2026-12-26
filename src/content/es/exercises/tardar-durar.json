@@ -21,7 +21,7 @@
         "Me dura",
         "Tardo",
         "Me tarda",
-        "Hago"
+        "Se dura"
       ],
       "answer": 1,
       "why": "Мені потрібен час, щоб дістатися, — *tardar en* + інфінітив. Підмет — «я», тому *tardo*, а не *me tarda*; *durar* кажуть про подію: *El viaje dura media hora*."
@@ -42,7 +42,7 @@
     {
       "id": "tardar-durar-4",
       "type": "choice",
-      "q": "¿Cuánto ___ en tren de Madrid a Valencia?",
+      "q": "¿Cuánto ___ en llegar a Valencia en tren?",
       "options": [
         "se está",
         "es",
@@ -70,7 +70,7 @@
       "type": "choice",
       "q": "¿Cuánto ___ la reunión de ayer?",
       "options": [
-        "tardó en",
+        "tardó",
         "duró",
         "se tardó",
         "tardaste"
@@ -201,23 +201,19 @@
       "type": "fill",
       "q": "¿Cuánto ___ el curso de español? — Tres meses.",
       "answer": [
-        "dura",
-        "durará",
-        "duró"
+        "dura"
       ],
-      "hint": "(tardar чи durar?)",
-      "why": "Курс — подія з початком і кінцем: *durar*. Час може бути різним (*dura, durará, duró*), а *tarda* не підходить."
+      "hint": "(tardar чи durar? presente)",
+      "why": "Курс — подія з початком і кінцем: *durar*, отже *dura*. *Tarda* сказали б про того, кому потрібен час, щоб щось зробити."
     },
     {
       "id": "tardar-durar-18",
       "type": "fill",
-      "q": "El autobús ___ veinte minutos en llegar al centro.",
+      "q": "El autobús siempre ___ veinte minutos en llegar al centro.",
       "answer": [
-        "tarda",
-        "tardó",
-        "tardará"
+        "tarda"
       ],
-      "hint": "(tardar чи durar? норма Іспанії)",
+      "hint": "(tardar чи durar? presente, норма Іспанії)",
       "why": "Автобус добирається до місця — *tardar en llegar*. *Durar* сказали б про поїздку: *El viaje dura veinte minutos*."
     },
     {

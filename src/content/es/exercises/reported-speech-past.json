@@ -68,7 +68,7 @@
     {
       "id": "reported-speech-past-6",
       "type": "choice",
-      "q": "«Mañana te llamo». → En mayo de 2015 me dijo que me llamaría ___.",
+      "q": "«Mañana te llamo». → En mayo de 2015 Juan me dijo que me llamaría ___.",
       "options": [
         "mañana",
         "al día siguiente",
@@ -133,7 +133,7 @@
     {
       "id": "reported-speech-past-11",
       "type": "choice",
-      "q": "Hace un mes estuve en Sevilla. Un amigo de allí me dijo: «Vivo aquí». → Me dijo que vivía ___.",
+      "q": "Hace un mes estuve en Sevilla y un amigo me dijo: «Vivo aquí». Ahora estoy en Madrid y lo cuento: me dijo que vivía ___.",
       "options": [
         "aquí",
         "mañana",
@@ -271,7 +271,8 @@
         "trabajo"
       ],
       "answer": [
-        "Ana me contó que había cambiado de trabajo"
+        "Ana me contó que había cambiado de trabajo",
+        "Me contó Ana que había cambiado de trabajo"
       ],
       "hint": "Ана розповіла мені, що змінила роботу.",
       "why": "Зміна роботи сталася до розмови — *había cambiado*. *Había* і participio не розділяємо."

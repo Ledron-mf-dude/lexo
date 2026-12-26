@@ -87,11 +87,11 @@ tags: [ya que, puesto que, debido a, gracias a, por culpa de, por lo tanto, de m
 ## Типові помилки
 
 - ✗ *Hace tanto frío como no quiero salir.* → ✓ *Hace tanto frío **que** no quiero salir.*
-- ✗ *El partido se canceló debido la lluvia.* → ✓ *El partido se canceló debido **a** la lluvia.*
+- ✗ *El partido se canceló debido la lluvia.* → ✓ *El partido se canceló debido **a** la lluvia.* / *El partido se canceló por la lluvia.*
 - ✗ *La película era tanto aburrida que me dormí.* → ✓ *La película era **tan** aburrida que me dormí.*
 - ✗ *Había tan gente que no pudimos entrar.* → ✓ *Había **tanta** gente que no pudimos entrar.*
 - ✗ *Ayer comí tan que me dolió el estómago.* → ✓ *Ayer comí **tanto** que me dolió el estómago.*
 - ✗ *Llegamos tarde ya que el tráfico.* → ✓ *Llegamos tarde **debido al** tráfico.* / *Llegamos tarde por el tráfico.* / *Llegamos tarde por culpa del tráfico.*
 - ✗ *Gracias de tu ayuda, encontré piso.* → ✓ *Gracias **a** tu ayuda, encontré piso.*
 - ✗ *Anoche estaba tan nervioso que no pudiera dormir.* → ✓ *Anoche estaba tan nervioso que no **pude** dormir.* / *Anoche estaba tan nervioso que no podía dormir.*
-- ✗ *Debido a que el mal tiempo, no hubo vuelos.* → ✓ *Debido **al** mal tiempo, no hubo vuelos.*
+- ✗ *Debido a que el mal tiempo, no hubo vuelos.* → ✓ *Debido **al** mal tiempo, no hubo vuelos.* / *Debido a que hacía mal tiempo, no hubo vuelos.*

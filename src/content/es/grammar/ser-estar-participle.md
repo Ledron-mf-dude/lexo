@@ -95,7 +95,7 @@ tags: [fue cerrada, está cerrada, está hecho, está prohibido, estar de, estar
 - ✗ *El banco ya es cerrado, vuelve mañana.* → ✓ *El banco ya **está** cerrado, vuelve mañana.*
 - ✗ *Las entradas ya están comprado.* → ✓ *Las entradas ya están **compradas**.*
 - ✗ *La cena ya es hecha, podéis sentaros.* → ✓ *La cena ya **está** hecha, podéis sentaros.*
-- ✗ *Este puente está construido por los romanos hace dos mil años.* → ✓ *Este puente **fue** construido por los romanos hace dos mil años.*
+- ✗ *Este puente está construido por los romanos hace dos mil años.* → ✓ *Este puente **fue** construido por los romanos hace dos mil años.* / *Este puente lo construyeron los romanos hace dos mil años.*
 - ✗ *Los cuadros fueron robado anoche.* → ✓ *Los cuadros fueron **robados** anoche.*
 - ✗ *Somos de vacaciones hasta el lunes.* → ✓ ***Estamos** de vacaciones hasta el lunes.*
 - ✗ *Hoy somos a cinco de mayo.* → ✓ *Hoy **estamos** a cinco de mayo.* / *Hoy es cinco de mayo.*

@@ -71,7 +71,7 @@ Imperfecto далі відступати нікуди, тому він лиша�
 *Venir* і *traer* означають рух **сюди**, до мовця. Якщо ви переказуєте вже з іншого місця, беріть *ir* і *llevar*:
 
 - *«Mañana **vengo** a la oficina» → Dijo que al día siguiente **iría** a la oficina.*
-- *«Te **traeré** el libro aquí» → Dijo que me **llevaría** el libro allí.*
+- *«Te **traeré** el libro a la oficina» → Dijo que me **llevaría** el libro a la oficina.*
 
 Коли ви й досі на тому самому місці, *venir* і *traer* лишаються. Різницю повторіть у «Ir і venir: voy, vengo» та «Traer чи llevar».
 
@@ -89,7 +89,7 @@ Imperfecto далі відступати нікуди, тому він лиша�
 ## Пастки перекладу
 
 - «Сказав, що **втомлений**» — *Dijo que **estaba** cansado*: українською дієслова в теперішньому часі ніби немає, а іспанською потрібен imperfecto.
-- «Сказала, що **прийде**» (а не прийшла) — *Dijo que **vendría***, не *vendrá*.
+- «Сказала, що **прийде**» (а не прийшла) — *Dijo que **vendría***. *Vendrá* можливе, лише якщо цей день ще попереду.
 - «Запитав, чи я **маю** машину» — *Me preguntó si **tenía** coche*.
 - «Сказав, що зателефонує **завтра**» (розмова була торік) — *…que llamaría **al día siguiente***. Українською теж кажемо «наступного дня».
 - «Я думала, ти **вдома**» — *Pensaba **que estabas** en casa*: і *que*, і зсув часу.

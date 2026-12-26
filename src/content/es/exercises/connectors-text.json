@@ -72,11 +72,11 @@
       "options": [
         "sin embargo",
         "es decir",
-        "por cierto",
+        "incluso",
         "en cambio"
       ],
       "answer": 1,
-      "why": "Те саме іншими словами: перше число — це завтра, «тобто» *es decir*. *Por cierto* — «до речі», решта слів протиставляють."
+      "why": "Те саме іншими словами: перше число — це завтра, «тобто» *es decir*. *Incluso* — «навіть», решта слів протиставляють."
     },
     {
       "id": "connectors-text-7",
@@ -138,10 +138,10 @@
         "En conclusión",
         "Es decir",
         "Por cierto",
-        "Sin embargo"
+        "En resumen"
       ],
       "answer": 2,
-      "why": "Раптом згадали інше — «до речі»: *por cierto*. *Es decir* пояснювало б сказане, *en conclusión* — підсумовувало."
+      "why": "Раптом згадали інше — «до речі»: *por cierto*. *Es decir* пояснювало б сказане, *en conclusión* й *en resumen* — підсумовували."
     },
     {
       "id": "connectors-text-12",
@@ -253,7 +253,7 @@
         "playa"
       ],
       "answer": [
-        "A pesar de la lluvia fuimos a la playa",
+        "A pesar de la lluvia, fuimos a la playa",
         "Fuimos a la playa a pesar de la lluvia"
       ],
       "hint": "Попри дощ ми пішли на пляж.",
@@ -270,9 +270,9 @@
         "director"
       ],
       "answer": [
-        "Todos vinieron incluso el director",
-        "Vinieron todos incluso el director",
-        "Todos incluso el director vinieron"
+        "Todos vinieron, incluso el director",
+        "Vinieron todos, incluso el director",
+        "Todos, incluso el director, vinieron"
       ],
       "hint": "Прийшли всі, навіть директор.",
       "why": "*Incluso* «навіть» стоїть перед словом, яке виділяє: *incluso el director*."
@@ -307,8 +307,8 @@
         "perfecto"
       ],
       "answer": [
-        "En resumen fue un viaje perfecto",
-        "Fue un viaje perfecto en resumen"
+        "En resumen, fue un viaje perfecto",
+        "Fue un viaje perfecto, en resumen"
       ],
       "hint": "Коротко кажучи, це була ідеальна подорож.",
       "why": "*En resumen* підсумовує і найчастіше стоїть на початку, з комою після нього."

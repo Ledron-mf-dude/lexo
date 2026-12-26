@@ -55,5 +55,5 @@ Subjuntivo можливий і про **відомий факт**, коли ви
 - ✗ *Aunque ayer llueva mucho, salimos a pasear.* → ✓ *Aunque ayer **llovió** mucho, salimos a pasear.*
 - ✗ *Aunque es caro, pero lo compraré.* → ✓ *Aunque es caro, lo compraré.* / *Es caro, pero lo compraré.* / *Aunque sea caro, lo compraré.*
 - ✗ *Aunque que estoy cansado, voy a salir.* → ✓ ***Aunque** estoy cansado, voy a salir.* / *A pesar de que estoy cansado, voy a salir.* / *Aunque esté cansado, voy a salir.*
-- ✗ *A pesar de llueve, vamos a salir.* → ✓ *A pesar de **que** llueve, vamos a salir.* / *Aunque llueve, vamos a salir.*
+- ✗ *A pesar de llueve, vamos a salir.* → ✓ *A pesar de **que** llueve, vamos a salir.* / *Aunque llueve, vamos a salir.* / *Aunque llueva, vamos a salir.*
 - ✗ *Todavía no sé el precio, pero lo compraré aunque es caro.* → ✓ *Todavía no sé el precio, pero lo compraré aunque **sea** caro.*

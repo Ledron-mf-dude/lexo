@@ -32,7 +32,7 @@ tags: [cuando, en cuanto, hasta que, antes de que, después de que, mientras, si
 - *Espera aquí **hasta que vuelva**.* — Чекай тут, поки я не повернуся. (ще попереду)
 - *No saldremos **hasta que pare** de llover.* — Ми не вийдемо, поки не припиниться дощ.
 - *Esperé **hasta que volvió** Ana.* — Я чекав, поки Ана не повернулася. (уже сталося)
-- *Los sábados duermo **hasta que me despierta** el gato.* — У суботу я сплю, доки мене не розбудить кіт. (звичка)
+- *Los sábados duermo **hasta que me despierta** el gato.* — По суботах я сплю, доки мене не розбудить кіт. (звичка)
 
 Після заперечного речення ви можете почути й *hasta que **no***: *No saldremos hasta que no pare de llover.* Це теж трапляється, але без *no* простіше й завжди правильно.
 
@@ -75,7 +75,7 @@ tags: [cuando, en cuanto, hasta que, antes de que, después de que, mientras, si
 
 - «Щойно **прийду**, зателефоную» — *En cuanto **llegue**, te llamaré*: українське майбутнє після «щойно» не стає *llegaré*.
 - «Чекай, поки я **не** повернуся» — *Espera hasta que **vuelva***: «не» зникає.
-- «Перш ніж ти підеш» — *antes **de que** te vayas*: не забудьте *de*.
+- «Перш ніж ти підеш» — *antes **de que** te vayas*: *перш ніж* — це звичайно *antes de que*; коротше *antes que* теж правильне, але рідше.
 - «Коли я приходжу» і «коли я прийду» — *cuando **llego*** і *cuando **llegue***: українською різниця у виді дієслова, іспанською — у способі.
 - «Не знаю, коли він прийде» — *No sé **cuándo vendrá***: тут саме futuro, бо це питання.
 
@@ -84,7 +84,7 @@ tags: [cuando, en cuanto, hasta que, antes de que, después de que, mientras, si
 - ✗ *En cuanto llegaré a Madrid, te llamaré.* → ✓ *En cuanto **llegue** a Madrid, te llamaré.*
 - ✗ *Espera aquí hasta que volveré.* → ✓ *Espera aquí hasta que **vuelva**.*
 - ✗ *Vámonos antes de que empieza a llover.* → ✓ *Vámonos antes de que **empiece** a llover.*
-- ✗ *Quiero hablar contigo antes que te vas.* → ✓ *Quiero hablar contigo antes **de que te vayas**.*
+- ✗ *Quiero hablar contigo antes que te vas.* → ✓ *Quiero hablar contigo antes **de que te vayas**.* / *Quiero hablar contigo antes que te vayas.*
 - ✗ *Ayer esperé hasta que vuelva Ana.* → ✓ *Ayer esperé hasta que **volvió** Ana.*
 - ✗ *Cuando tendrás tiempo, escríbeme.* → ✓ *Cuando **tengas** tiempo, escríbeme.*
 - ✗ *Todos los días, cuando llegue a casa, ceno con mis hijos.* → ✓ *Todos los días, cuando **llego** a casa, ceno con mis hijos.*

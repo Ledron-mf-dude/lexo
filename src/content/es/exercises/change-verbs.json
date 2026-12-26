@@ -46,7 +46,7 @@
       "options": [
         "se puso",
         "se hizo",
-        "se volvió",
+        "se convirtió",
         "se quedó"
       ],
       "answer": 3,
@@ -110,12 +110,12 @@
       "q": "Mi abuela ___ ciega después de una enfermedad.",
       "options": [
         "se quedó",
-        "se puso",
+        "llegó a ser",
         "se hizo",
         "se convirtió"
       ],
       "answer": 0,
-      "why": "Втрата зору після події — *quedarse ciega*. *ponerse* — для того, що минає, *hacerse* — для власного вибору."
+      "why": "Втрата зору після події — *quedarse ciega*. *llegar a ser* — про досягнення після зусиль, *hacerse* — для власного вибору."
     },
     {
       "id": "change-verbs-10",
@@ -216,7 +216,7 @@
     {
       "id": "change-verbs-19",
       "type": "fill",
-      "q": "Olena estudia medicina: quiere ___ (hacerse) médica.",
+      "q": "Olena estudia medicina: quiere ___ médica.", "hint": "(стати, одне слово)",
       "answer": [
         "hacerse"
       ],

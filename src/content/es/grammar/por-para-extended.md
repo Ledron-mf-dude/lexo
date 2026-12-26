@@ -87,7 +87,7 @@ tags: [por hacer, estar por, para siempre, por mí, para mí, por si, por si aca
 ## Пастки перекладу
 
 - «Я йду **по** хліб» — *Voy **a por** pan*: не *sobre* і не *en*.
-- «Раптом піде дощ» — *por si **llueve***: після *por si* не *lloverá* і не *llueva*.
+- «Раптом піде дощ» — *por si **llueve***: після *por si* не *lloverá* і не *llueva* (*por si **lloviera*** теж правильне, лише непевніше).
 - «**Як на** дитину, він дуже спокійний» — ***Para ser** un niño, es muy tranquilo*: не *como*.
 - «До речі» — ***por** cierto*, хоч *cierto* й означає «правильний, певний».
 - «Щодо мене» — ***por** mí*, а «як на мене» — ***para** mí*.
@@ -101,5 +101,5 @@ tags: [por hacer, estar por, para siempre, por mí, para mí, por si, por si aca
 - ✗ *Por mí, el libro es más interesante que la película.* → ✓ ***Para** mí, el libro es más interesante que la película.*
 - ✗ *Para cierto, ¿has llamado a tu madre?* → ✓ ***Por** cierto, ¿has llamado a tu madre?*
 - ✗ *Para lo visto, mañana no hay clase.* → ✓ ***Por** lo visto, mañana no hay clase.*
-- ✗ *¿Hay una farmacia para aquí?* → ✓ *¿Hay una farmacia **por** aquí?* / *¿Hay una farmacia aquí?*
+- ✗ *¿Hay una farmacia para aquí?* → ✓ *¿Hay una farmacia **por** aquí?* / *¿Hay una farmacia aquí?* / *¿Hay una farmacia cerca de aquí?*
 - ✗ *Tiene ochenta años, pero por ser tan mayor corre muy rápido.* → ✓ *Tiene ochenta años, pero **para** ser tan mayor corre muy rápido.*

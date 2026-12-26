@@ -95,7 +95,7 @@ tags: [dice que, me ha dicho que, me pidió que, me dijo que, pedir que, про�
 - ✗ *Mi jefe me dijo venir más temprano.* → ✓ *Mi jefe me dijo **que viniera** más temprano.* / *Mi jefe me dijo que venga más temprano.*
 - ✗ *Ayer Ana me pidió que la ayudo con la mudanza.* → ✓ *Ayer Ana me pidió que la **ayudara** con la mudanza.* / *Ayer Ana me pidió que la ayude con la mudanza.*
 - ✗ *Mis padres me dijeron para que volviera pronto.* → ✓ *Mis padres me dijeron **que** volviera pronto.*
-- ✗ *Ayer la profesora me pidió que leería el texto en voz alta.* → ✓ *Ayer la profesora me pidió que **leyera** el texto en voz alta.*
+- ✗ *Ayer la profesora me pidió que leería el texto en voz alta.* → ✓ *Ayer la profesora me pidió que **leyera** el texto en voz alta.* / *Ayer la profesora me pidió que lea el texto en voz alta.*
 - ✗ *Pablo me preguntó que lo llevara al aeropuerto.* → ✓ *Pablo me **pidió** que lo llevara al aeropuerto.* / *Pablo me dijo que lo llevara al aeropuerto.*
 - ✗ *Por favor, dile a Juan que me llama cuando llegue.* → ✓ *Por favor, dile a Juan que me **llame** cuando llegue.*
 - ✗ *Mi hermano quiere su libro y me dice que le lo dé.* → ✓ *Mi hermano quiere su libro y me dice que **se** lo dé.*

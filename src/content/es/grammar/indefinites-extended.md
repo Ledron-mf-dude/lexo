@@ -103,5 +103,5 @@ tags: [cualquier, cualquiera, cada uno, cada una, cada dos días, los demás, la
 - ✗ *Tengo dos hermanas y las ambas viven en Madrid.* → ✓ *Tengo dos hermanas y **ambas** viven en Madrid.* / *Tengo dos hermanas y las dos viven en Madrid.*
 - ✗ *Ana se quedó y los demases se fueron.* → ✓ *Ana se quedó y los **demás** se fueron.*
 - ✗ *He dormido mucho y no tengo nada sueño.* → ✓ *He dormido mucho y no tengo **nada de** sueño.* / *He dormido mucho y no tengo sueño.*
-- ✗ *Algún de mis amigos vive en Bilbao.* → ✓ ***Alguno** de mis amigos vive en Bilbao.*
+- ✗ *Algún de mis amigos vive en Bilbao.* → ✓ ***Alguno** de mis amigos vive en Bilbao.* / *Uno de mis amigos vive en Bilbao.*
 - ✗ *Voy al gimnasio en cada dos días.* → ✓ *Voy al gimnasio **cada dos días**.*

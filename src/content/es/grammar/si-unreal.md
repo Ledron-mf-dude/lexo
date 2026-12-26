@@ -6,7 +6,7 @@ aliases: [Нереальна умова, Condicionales irreales, Si tuviera, Si 
 tags: [si tuviera, si fuera, si pudiera, si + imperfecto de subjuntivo, condicional, якби, умова]
 ---
 
-Українське «якби» малює уявну ситуацію: насправді все інакше. В іспанській таке речення має дві різні форми: після **si** — imperfecto de subjuntivo, а в другій частині — condicional. *Si **tuviera** tiempo, **viajaría** más.* — Якби я мав час, я б більше подорожував (але часу немає). Українською «б» стоїть двічі, іспанською condicional — лише один раз, і ніколи не після *si*.
+Українське «якби» малює уявну ситуацію: насправді все інакше. В іспанській таке речення має дві різні форми: після **si** — imperfecto de subjuntivo, а в другій частині — condicional. *Si **tuviera** tiempo, **viajaría** más.* — Якби я мав час, я б більше подорожував (але часу немає). Українською «б» стоїть двічі, іспанською condicional — лише один раз, і ніколи не після умовного *si*.
 
 ## Si tuviera, viajaría: дві частини
 

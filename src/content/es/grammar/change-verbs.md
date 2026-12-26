@@ -98,11 +98,11 @@ tags: [ponerse, volverse, hacerse, quedarse, convertirse en, llegar a ser, se pu
 
 ## Типові помилки
 
-- ✗ *Mi hermano estudió mucho y se puso médico.* → ✓ *Mi hermano estudió mucho y **se hizo** médico.*
+- ✗ *Mi hermano estudió mucho y se puso médico.* → ✓ *Mi hermano estudió mucho y **se hizo** médico.* / *Mi hermano estudió mucho y llegó a ser médico.*
 - ✗ *Antes del examen Marta se hizo muy nerviosa.* → ✓ *Antes del examen Marta **se puso** muy nerviosa.*
 - ✗ *El pueblo se convirtió una ciudad grande.* → ✓ *El pueblo se convirtió **en** una ciudad grande.*
 - ✗ *La empresa cerró y mi padre se puso sin trabajo.* → ✓ *La empresa cerró y mi padre **se quedó** sin trabajo.*
-- ✗ *Ayer me hice dormido en el sofá.* → ✓ *Ayer **me quedé** dormido en el sofá.* / *Ayer me dormí en el sofá.*
+- ✗ *Ayer me puse dormido en el sofá.* → ✓ *Ayer **me quedé** dormido en el sofá.* / *Ayer me dormí en el sofá.*
 - ✗ *Carlos se ha volvido muy egoísta.* → ✓ *Carlos se ha **vuelto** muy egoísta.*
 - ✗ *Después de muchos años llegó ser directora.* → ✓ *Después de muchos años llegó **a** ser directora.*
 - ✗ *Al ver al profesor, Ana puso roja.* → ✓ *Al ver al profesor, Ana **se puso** roja.*
