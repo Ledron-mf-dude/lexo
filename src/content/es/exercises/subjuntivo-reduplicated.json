@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-reduplicated-1",
+      "type": "choice",
+      "q": "Digas lo que ___, no voy a cambiar de opinión.",
+      "options": [
+        "digas",
+        "dices",
+        "dirás",
+        "dijeras"
+      ],
+      "answer": 0,
+      "why": "«Хоч би що ти казав» — дві однакові форми subjuntivo: *digas lo que digas*. *dices* — indicativo, а *dijeras* пасувало б лише до першого *dijeras*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-2",
+      "type": "choice",
+      "q": "___ lo que pase, siempre estaré a tu lado.",
+      "options": [
+        "Pasa",
+        "Pase",
+        "Pasará",
+        "Pasar"
+      ],
+      "answer": 1,
+      "why": "Перше дієслово повторює форму другого: *pase lo que pase* — «хай там що». Indicativo *pasa* чи *pasará* схему ламає."
+    },
+    {
+      "id": "subjuntivo-reduplicated-3",
+      "type": "choice",
+      "q": "Han llamado al timbre. No abras la puerta, sea ___ sea.",
+      "options": [
+        "que",
+        "alguien",
+        "quien",
+        "nadie"
+      ],
+      "answer": 2,
+      "why": "«Хоч би хто то був» — *sea quien sea*: між дієсловами стоїть відносне слово про людину. *Alguien* і *nadie* речень не з'єднують, саме *que* тут не вживають."
+    },
+    {
+      "id": "subjuntivo-reduplicated-4",
+      "type": "choice",
+      "q": "___ donde vayan, los turistas siempre encuentran un bar.",
+      "options": [
+        "Van",
+        "Irán",
+        "Vaya",
+        "Vayan"
+      ],
+      "answer": 3,
+      "why": "Обидва дієслова однакові: *vayan donde vayan*. *Vaya* не узгоджується з множиною *los turistas*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-5",
+      "type": "choice",
+      "q": "___ o no, mañana tienes que ir al dentista.",
+      "options": [
+        "Quieras",
+        "Quieres",
+        "Querrás",
+        "Querer"
+      ],
+      "answer": 0,
+      "why": "«Хочеш не хочеш» — *quieras o no*: байдужість до вибору передає subjuntivo, а не українське «хочеш» *quieres*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-6",
+      "type": "choice",
+      "q": "Tanto si ___ como si no, la boda será en el jardín.",
+      "options": [
+        "llueva",
+        "llueve",
+        "lloverá",
+        "llover"
+      ],
+      "answer": 1,
+      "why": "*Tanto si… como si* містить звичайне *si*, тому indicativo: *llueve*. Subjuntivo був би без *si*: *llueva o no llueva*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-7",
+      "type": "choice",
+      "q": "Aquel político ya no convencía: dijera lo que ___, nadie lo creía.",
+      "options": [
+        "diga",
+        "decía",
+        "dijera",
+        "diría"
+      ],
+      "answer": 2,
+      "why": "Розповідь про минуле, обидві форми — imperfecto de subjuntivo: *dijera lo que dijera*. *diga* пасує до *diga lo que diga* про тепер."
+    },
+    {
+      "id": "subjuntivo-reduplicated-8",
+      "type": "choice",
+      "q": "Як сказати «Що б він не казав, я йому не вірю»?",
+      "options": [
+        "Diga lo que no diga, no le creo.",
+        "No diga lo que diga, no le creo.",
+        "Que diga que diga, no le creo.",
+        "Diga lo que diga, no le creo."
+      ],
+      "answer": 3,
+      "why": "Українське «не» в «що б не» — не заперечення, тому іспанською його немає: *diga lo que diga*. Між дієсловами стоїть *lo que*, а не саме *que*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-9",
+      "type": "choice",
+      "q": "Hables ___ hables, todos te dirán lo mismo.",
+      "options": [
+        "con quien",
+        "quien",
+        "quien con",
+        "con que"
+      ],
+      "answer": 0,
+      "why": "*Hablar con* — прийменник стоїть перед відносним словом: *hables con quien hables*. Без *con* зв'язок з дієсловом губиться."
+    },
+    {
+      "id": "subjuntivo-reduplicated-10",
+      "type": "choice",
+      "q": "Quiero esa casa, cueste lo que ___.",
+      "options": [
+        "cuesta",
+        "cueste",
+        "costará",
+        "costaría"
+      ],
+      "answer": 1,
+      "why": "«Хоч би скільки коштувала» — *cueste lo que cueste*: друга форма точно повторює першу."
+    },
+    {
+      "id": "subjuntivo-reduplicated-11",
+      "type": "choice",
+      "q": "___ como sea, tenemos que llegar antes de las ocho.",
+      "options": [
+        "Es",
+        "Será",
+        "Sea",
+        "Siendo"
+      ],
+      "answer": 2,
+      "why": "«Хай там як» — *sea como sea*: два однакові subjuntivo. Indicativo *es* чи *será* тут неможливий."
+    },
+    {
+      "id": "subjuntivo-reduplicated-12",
+      "type": "choice",
+      "q": "Llueva o ___ sol, salgo a correr todos los días.",
+      "options": [
+        "hace",
+        "hará",
+        "hacer",
+        "haga"
+      ],
+      "answer": 3,
+      "why": "Дві можливості через *o*, обидві в subjuntivo: *llueva o haga sol*. *hace* стояло б після *si*: *tanto si llueve como si hace sol*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-13",
+      "type": "choice",
+      "q": "Hagáis lo que ___, hacedlo juntos.",
+      "options": [
+        "hagáis",
+        "hacéis",
+        "haga",
+        "haréis"
+      ],
+      "answer": 0,
+      "why": "Форма та особа повторюються: *hagáis lo que hagáis* (vosotros). *haga* — інша особа, *hacéis* і *haréis* — indicativo."
+    },
+    {
+      "id": "subjuntivo-reduplicated-14",
+      "type": "choice",
+      "q": "Es ingeniera informática, ___, trabaja con ordenadores.",
+      "options": [
+        "sea lo que sea",
+        "o sea",
+        "sea como sea",
+        "quieras o no"
+      ],
+      "answer": 1,
+      "why": "Потрібне пояснення «тобто» — *o sea*. *Sea lo que sea* означає «хоч би що то було», *sea como sea* — «хай там як»."
+    },
+    {
+      "id": "subjuntivo-reduplicated-15",
+      "type": "fill",
+      "q": "Haga lo que ___ (yo, hacer), mi jefe nunca está contento.",
+      "answer": [
+        "haga"
+      ],
+      "why": "«Хоч би що я робив» — друга форма повторює першу: *haga lo que haga*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-16",
+      "type": "fill",
+      "q": "Estés donde ___ (tú, estar) esta noche, llámame.",
+      "answer": [
+        "estés"
+      ],
+      "why": "«Де б ти не був» — *estés donde estés*, двічі presente de subjuntivo."
+    },
+    {
+      "id": "subjuntivo-reduplicated-17",
+      "type": "fill",
+      "q": "___ (venir) quien venga, la fiesta empieza a las diez.",
+      "answer": [
+        "Venga"
+      ],
+      "why": "«Хоч би хто прийшов» — *venga quien venga*: перше дієслово таке саме, як друге."
+    },
+    {
+      "id": "subjuntivo-reduplicated-18",
+      "type": "fill",
+      "q": "Pasara lo que ___ (pasar), mi abuela nunca perdía la calma.",
+      "answer": [
+        "pasara"
+      ],
+      "why": "Минуле (*perdía*), тому обидва дієслова в imperfecto de subjuntivo; друге повторює перше: *pasara lo que pasara*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-19",
+      "type": "fill",
+      "q": "Tanto si me ayudas como si ___, acabaré hoy.",
+      "answer": [
+        "no"
+      ],
+      "hint": "(чи ні)",
+      "why": "«Допоможеш чи ні» — *tanto si… como si no*. Повторювати дієслово не треба."
+    },
+    {
+      "id": "subjuntivo-reduplicated-20",
+      "type": "fill",
+      "q": "Compremos lo que ___ (nosotros, comprar), los niños siempre quieren otra cosa.",
+      "answer": [
+        "compremos"
+      ],
+      "why": "«Хоч би що ми купили» — *compremos lo que compremos*: та сама особа й той самий subjuntivo."
+    },
+    {
+      "id": "subjuntivo-reduplicated-21",
+      "type": "fill",
+      "q": "Sean cuales ___ (ser) los resultados, os llamaré el lunes.",
+      "answer": [
+        "sean"
+      ],
+      "why": "*Los resultados* — множина, тому *sean cuales sean*: узгоджуються й дієслова, і *cuales*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-22",
+      "type": "order",
+      "words": [
+        "Digan",
+        "lo",
+        "que",
+        "digan",
+        "lo",
+        "haré"
+      ],
+      "answer": [
+        "Digan lo que digan, lo haré",
+        "Lo haré digan lo que digan"
+      ],
+      "hint": "Хай кажуть що завгодно, я це зроблю.",
+      "why": "Дві однакові форми subjuntivo навколо *lo que*. Зворот може стояти й у кінці."
+    },
+    {
+      "id": "subjuntivo-reduplicated-23",
+      "type": "order",
+      "words": [
+        "Pase",
+        "lo",
+        "que",
+        "pase",
+        "no",
+        "te",
+        "enfades"
+      ],
+      "answer": [
+        "Pase lo que pase, no te enfades",
+        "No te enfades pase lo que pase"
+      ],
+      "hint": "Хай там що станеться, не сердься.",
+      "why": "*Pase lo que pase* — «хоч би що сталося»; *no* належить лише до заборони *no te enfades*."
+    },
+    {
+      "id": "subjuntivo-reduplicated-24",
+      "type": "order",
+      "words": [
+        "Quieras",
+        "o",
+        "no",
+        "tienes",
+        "que",
+        "decírselo"
+      ],
+      "answer": [
+        "Quieras o no, tienes que decírselo",
+        "Tienes que decírselo quieras o no"
+      ],
+      "hint": "Хочеш не хочеш, а сказати йому треба.",
+      "why": "Вибір із двох — *quieras o no*, subjuntivo."
+    },
+    {
+      "id": "subjuntivo-reduplicated-25",
+      "type": "order",
+      "words": [
+        "Vaya",
+        "donde",
+        "vaya",
+        "siempre",
+        "lleva",
+        "el",
+        "ordenador"
+      ],
+      "answer": [
+        "Vaya donde vaya, siempre lleva el ordenador",
+        "Siempre lleva el ordenador vaya donde vaya",
+        "Vaya donde vaya, lleva siempre el ordenador",
+        "Lleva siempre el ordenador vaya donde vaya"
+      ],
+      "hint": "Куди б він не йшов, він завжди бере комп'ютер.",
+      "why": "*Vaya donde vaya* — дві однакові форми третьої особи; «не» не перекладаємо."
+    }
+  ]
+}

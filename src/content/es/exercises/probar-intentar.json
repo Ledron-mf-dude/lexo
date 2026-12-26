@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "probar-intentar-1",
+      "type": "choice",
+      "q": "¿Has ___ el gazpacho? Está buenísimo.",
+      "options": [
+        "probado",
+        "intentado",
+        "tratado",
+        "tratado de"
+      ],
+      "answer": 0,
+      "why": "Їжу куштують — *probar* + іменник: *has probado el gazpacho*. *Intentar* і *tratar de* — про зусилля, далі зазвичай інфінітив."
+    },
+    {
+      "id": "probar-intentar-2",
+      "type": "choice",
+      "q": "___ abrir la ventana, pero no pude.",
+      "options": [
+        "Intenté de",
+        "Intenté",
+        "Traté",
+        "Me probé"
+      ],
+      "answer": 1,
+      "why": "Зусилля, щоб удалося, — *intentar* + інфінітив без прийменника. *Traté* потребує *de*: *traté de abrir*; *me probé* — «я приміряв»."
+    },
+    {
+      "id": "probar-intentar-3",
+      "type": "choice",
+      "q": "Es muy tarde. Trata ___ dormir un poco.",
+      "options": [
+        "a",
+        "en",
+        "de",
+        "por"
+      ],
+      "answer": 2,
+      "why": "*Tratar de* + інфінітив — «намагатися». Прийменник завжди *de*; *a* буває після *probar*."
+    },
+    {
+      "id": "probar-intentar-4",
+      "type": "choice",
+      "q": "Esta novela ___ una familia que emigra a Argentina.",
+      "options": [
+        "se trata de",
+        "intenta",
+        "prueba",
+        "trata de"
+      ],
+      "answer": 3,
+      "why": "Книжка має тему — *tratar de* + іменник. *Se trata de* безособове й підмета *esta novela* не приймає; *intentar* і *probar* теми не називають."
+    },
+    {
+      "id": "probar-intentar-5",
+      "type": "choice",
+      "q": "Me gustan estos zapatos. ¿Puedo ___?",
+      "options": [
+        "probármelos",
+        "intentarlos",
+        "tratarlos",
+        "probarme"
+      ],
+      "answer": 0,
+      "why": "Приміряти — *probarse*: *me* + *los* (туфлі) = *probármelos*. Саме *probarme* не каже, що приміряємо, а *intentar* з одягом не вживають."
+    },
+    {
+      "id": "probar-intentar-6",
+      "type": "choice",
+      "q": "¿El ordenador no va? Prueba ___ apagarlo y encenderlo.",
+      "options": [
+        "de",
+        "a",
+        "en",
+        "por"
+      ],
+      "answer": 1,
+      "why": "Дія на пробу — *probar a* + інфінітив: «спробуй вимкнути, подивися, що буде». *De* пасує до *tratar*: *trata de apagarlo*."
+    },
+    {
+      "id": "probar-intentar-7",
+      "type": "choice",
+      "q": "Intentaré que Ana ___ a la cena.",
+      "options": [
+        "viene",
+        "venir",
+        "venga",
+        "vendrá"
+      ],
+      "answer": 2,
+      "why": "Зусилля стосуються іншої особи — *intentar que* + subjuntivo: *venga*. Інфінітив можливий лише без *que* й для тієї самої особи."
+    },
+    {
+      "id": "probar-intentar-8",
+      "type": "choice",
+      "q": "No es un error pequeño: ___ un problema muy serio.",
+      "options": [
+        "se trata",
+        "se intenta",
+        "se prueba",
+        "se trata de"
+      ],
+      "answer": 3,
+      "why": "«Ідеться про, це» — безособове *se trata de* + іменник; *de* обов'язкове. *Intentar* і *probar* такого значення не мають."
+    },
+    {
+      "id": "probar-intentar-9",
+      "type": "choice",
+      "q": "El abogado no pudo ___ que su cliente estaba en casa esa noche.",
+      "options": [
+        "probar",
+        "intentar",
+        "tratar",
+        "probarse"
+      ],
+      "answer": 0,
+      "why": "*Probar que* — «довести, що». *Intentar que* означало б «постаратися, щоб» і потребувало б subjuntivo, а тут indicativo *estaba*."
+    },
+    {
+      "id": "probar-intentar-10",
+      "type": "choice",
+      "q": "Siempre ___ la sopa antes de echarle sal.",
+      "options": [
+        "probo",
+        "pruebo",
+        "intento",
+        "trato"
+      ],
+      "answer": 1,
+      "why": "Куштувати — *probar*, зі зміною *o* — *ue*: *pruebo*. Форми *probo* немає, *intentar* і *tratar* з їжею не поєднуються."
+    },
+    {
+      "id": "probar-intentar-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Intento de aprender algo nuevo cada día.",
+        "Intento a aprender algo nuevo cada día.",
+        "Intento aprender algo nuevo cada día.",
+        "Trato aprender algo nuevo cada día."
+      ],
+      "answer": 2,
+      "why": "*Intentar* + інфінітив без прийменника. *De* потрібне лише після *tratar*: *trato de aprender*."
+    },
+    {
+      "id": "probar-intentar-12",
+      "type": "choice",
+      "q": "Si la talla 40 te queda pequeña, ___ la 42.",
+      "options": [
+        "inténtate",
+        "trátate",
+        "trata de",
+        "pruébate"
+      ],
+      "answer": 3,
+      "why": "Приміряти — *probarse*: *pruébate la 42*. *Intentar* і *tratar de* — про зусилля для дії, а не про одяг."
+    },
+    {
+      "id": "probar-intentar-13",
+      "type": "choice",
+      "q": "«¿De qué trata la película?» Що це означає?",
+      "options": [
+        "Про що цей фільм?",
+        "Що намагаються зробити у фільмі?",
+        "Де показують цей фільм?",
+        "Чи варто подивитися цей фільм?"
+      ],
+      "answer": 0,
+      "why": "*Tratar de* + тема — «бути про щось». «Намагатися» — теж *tratar de*, але з інфінітивом: *tratan de escapar*."
+    },
+    {
+      "id": "probar-intentar-14",
+      "type": "fill",
+      "q": "¿Quieres ___ un poco de mi tarta?",
+      "answer": [
+        "probar"
+      ],
+      "hint": "(скуштувати)",
+      "why": "Їжу куштують — *probar*. Після *quieres* — інфінітив."
+    },
+    {
+      "id": "probar-intentar-15",
+      "type": "fill",
+      "q": "Llevo una hora intentando ___ (abrir) esta caja.",
+      "answer": [
+        "abrir"
+      ],
+      "why": "*Intentar* + інфінітив без прийменника: *intentando abrir*."
+    },
+    {
+      "id": "probar-intentar-16",
+      "type": "fill",
+      "q": "Siempre trato ___ llegar diez minutos antes.",
+      "answer": [
+        "de"
+      ],
+      "why": "*Tratar de* + інфінітив — «намагатися». Без *de* так сказати не можна."
+    },
+    {
+      "id": "probar-intentar-17",
+      "type": "fill",
+      "q": "Los médicos creen que se trata ___ una enfermedad poco frecuente.",
+      "answer": [
+        "de"
+      ],
+      "why": "Безособове *se trata de* — «ідеться про, це». Прийменник лише *de*."
+    },
+    {
+      "id": "probar-intentar-18",
+      "type": "fill",
+      "q": "Carlos ___ (probar) el café y lo deja en la mesa: está muy caliente.",
+      "answer": [
+        "prueba"
+      ],
+      "why": "*Probar* змінює *o* на *ue*: *prueba*. Друге дієслово *deja* показує, що все в presente."
+    },
+    {
+      "id": "probar-intentar-19",
+      "type": "fill",
+      "q": "Intentaremos que todos ___ (estar) contentos con la decisión.",
+      "answer": [
+        "estén"
+      ],
+      "why": "*Intentar que* + subjuntivo: *estén*. Ми докладаємо зусиль, а задоволені мають бути інші."
+    },
+    {
+      "id": "probar-intentar-20",
+      "type": "fill",
+      "q": "Si esta llave no abre, prueba ___ abrir con la otra.",
+      "answer": [
+        "a"
+      ],
+      "why": "Дія на пробу — *probar a* + інфінітив. *De* стояло б після *tratar*."
+    },
+    {
+      "id": "probar-intentar-21",
+      "type": "fill",
+      "q": "Ayer me ___ (probar) tres vestidos y no compré ninguno.",
+      "answer": [
+        "probé"
+      ],
+      "why": "Приміряти — *probarse*; учора — indefinido: *me probé*. У цьому часі голосна не змінюється."
+    },
+    {
+      "id": "probar-intentar-22",
+      "type": "order",
+      "words": [
+        "Intenté",
+        "llamarte",
+        "varias",
+        "veces"
+      ],
+      "answer": [
+        "Intenté llamarte varias veces",
+        "Varias veces intenté llamarte",
+        "Intenté varias veces llamarte"
+      ],
+      "hint": "Я кілька разів намагався тобі подзвонити.",
+      "why": "*Intentar* + інфінітив без прийменника. *Te* приєднано до *llamar*."
+    },
+    {
+      "id": "probar-intentar-23",
+      "type": "order",
+      "words": [
+        "Trata",
+        "de",
+        "dormir",
+        "un",
+        "poco"
+      ],
+      "answer": [
+        "Trata de dormir un poco"
+      ],
+      "hint": "Постарайся трохи поспати.",
+      "why": "*Tratar de* + інфінітив — «намагатися, старатися»; тут наказ для *tú*."
+    },
+    {
+      "id": "probar-intentar-24",
+      "type": "order",
+      "words": [
+        "El",
+        "artículo",
+        "trata",
+        "de",
+        "la",
+        "vida",
+        "en",
+        "el",
+        "campo"
+      ],
+      "answer": [
+        "El artículo trata de la vida en el campo"
+      ],
+      "hint": "Стаття про життя в селі.",
+      "why": "Тема статті — *trata de*, без *se*: у речення є підмет *el artículo*."
+    },
+    {
+      "id": "probar-intentar-25",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "probarme",
+        "esta",
+        "chaqueta"
+      ],
+      "answer": [
+        "Quiero probarme esta chaqueta"
+      ],
+      "hint": "Я хочу приміряти цю куртку.",
+      "why": "Приміряти — *probarse*; підмет «я», тому *probarme*. *Intentar* з одягом не вживають."
+    }
+  ]
+}

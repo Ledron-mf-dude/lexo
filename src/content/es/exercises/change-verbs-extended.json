@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "change-verbs-extended-1",
+      "type": "choice",
+      "q": "Mi hermano no cambia nunca, pero yo ___ un poco cada año.",
+      "options": [
+        "envejezco",
+        "envejeco",
+        "envejezo",
+        "envejesco"
+      ],
+      "answer": 0,
+      "why": "Дієслова на *-ecer* у формі *yo* мають *c → zc*: *envejezco*, як *conozco*. Так само в subjuntivo: *envejezca*."
+    },
+    {
+      "id": "change-verbs-extended-2",
+      "type": "choice",
+      "q": "Lucía empezó de secretaria y en enero ___ directora del departamento.",
+      "options": [
+        "se puso",
+        "pasó a ser",
+        "se quedó",
+        "acabó de ser"
+      ],
+      "answer": 1,
+      "why": "Нова посада — *pasar a ser* + іменник. *Ponerse* приймає лише прикметник, *quedarse* — про стан після події, а *acabó de ser* означало б «перестала бути»."
+    },
+    {
+      "id": "change-verbs-extended-3",
+      "type": "choice",
+      "q": "Todos decían que la película era buenísima, pero ___ bastante aburrida.",
+      "options": [
+        "se resultó",
+        "se puso",
+        "resultó",
+        "pasó a"
+      ],
+      "answer": 2,
+      "why": "«Виявилася нудною» — *resultó aburrida*, без *se*. *Ponerse* — про настрій чи вигляд, а після *pasó a* потрібен інфінітив."
+    },
+    {
+      "id": "change-verbs-extended-4",
+      "type": "choice",
+      "q": "No encontró trabajo de profesor y al final acabó ___ camarero en un hotel.",
+      "options": [
+        "a",
+        "por",
+        "en",
+        "de"
+      ],
+      "answer": 3,
+      "why": "*Acabar de* + професія — ким людина зрештою стала. Після *de* немає артикля: *acabó de camarero*."
+    },
+    {
+      "id": "change-verbs-extended-5",
+      "type": "choice",
+      "q": "¿Qué tal el examen? — ¡Estupendo! Me ha ___ muy bien.",
+      "options": [
+        "salido",
+        "puesto",
+        "vuelto",
+        "hecho"
+      ],
+      "answer": 0,
+      "why": "Успіх чи невдача — *salir bien / mal*: *me ha salido muy bien*. *Ponerse* й *volverse* описують зміну людини, а не результат."
+    },
+    {
+      "id": "change-verbs-extended-6",
+      "type": "choice",
+      "q": "Hemos pintado el salón y ha ___ precioso.",
+      "options": [
+        "puesto",
+        "quedado",
+        "vuelto",
+        "hecho"
+      ],
+      "answer": 1,
+      "why": "Вигляд готової роботи передає *quedar* + прикметник: *ha quedado precioso*. *Ponerse, volverse, hacerse* потребують *se* і тут не підходять за змістом."
+    },
+    {
+      "id": "change-verbs-extended-7",
+      "type": "choice",
+      "q": "Cuando oyó la noticia, la abuela ___ mucho.",
+      "options": [
+        "entristeció",
+        "se puso",
+        "se entristeció",
+        "se hizo"
+      ],
+      "answer": 2,
+      "why": "«Засмутитися» — *entristecerse*, із *se*. Без *se* дієслово означає «засмутити когось», а *se puso* потребує прикметника: *se puso muy triste*."
+    },
+    {
+      "id": "change-verbs-extended-8",
+      "type": "choice",
+      "q": "Ahora como mejor y hago deporte: he ___ ocho kilos.",
+      "options": [
+        "alargado",
+        "envejecido",
+        "madurado",
+        "adelgazado"
+      ],
+      "answer": 3,
+      "why": "«Схуднути на вісім кілограмів» — *adelgazar ocho kilos*, без прийменника. *Alargar* — «подовжити», *madurar* — «дозріти»."
+    },
+    {
+      "id": "change-verbs-extended-9",
+      "type": "choice",
+      "q": "Як сказати «Він розбагатів завдяки нафті»?",
+      "options": [
+        "Se hizo rico con el petróleo.",
+        "Se quedó rico con el petróleo.",
+        "Acabó de rico con el petróleo.",
+        "Pasó rico con el petróleo."
+      ],
+      "answer": 0,
+      "why": "Багатство як поступовий розвиток — *hacerse rico* (або *enriquecerse*). *Quedarse* — про стан після втрати чи події, а *acabar de* потребує професії."
+    },
+    {
+      "id": "change-verbs-extended-10",
+      "type": "choice",
+      "q": "En primavera los días se ___: hay más horas de luz.",
+      "options": [
+        "engordan",
+        "alargan",
+        "envejecen",
+        "adelgazan"
+      ],
+      "answer": 1,
+      "why": "*Largo → alargarse*: дні стають довшими. *Engordar* і *adelgazar* — про вагу, *envejecer* — про вік."
+    },
+    {
+      "id": "change-verbs-extended-11",
+      "type": "choice",
+      "q": "Es muy tímido: cuando le hablan en público, ___ enseguida.",
+      "options": [
+        "enroja",
+        "enrojeza",
+        "enrojece",
+        "rojece"
+      ],
+      "answer": 2,
+      "why": "*Rojo → enrojecer*, за схемою *en-…-ecer*: *enrojece*. Можна сказати й *se pone rojo*."
+    },
+    {
+      "id": "change-verbs-extended-12",
+      "type": "choice",
+      "q": "Llevaba diez horas andando y ___ agotada.",
+      "options": [
+        "acabó de",
+        "pasó a",
+        "se hizo",
+        "acabó"
+      ],
+      "answer": 3,
+      "why": "Стан у фіналі — *acabar* + прикметник без прийменника: *acabó agotada*. *Acabar de* стоїть перед професією або інфінітивом."
+    },
+    {
+      "id": "change-verbs-extended-13",
+      "type": "choice",
+      "q": "Su salud ha ___ mucho: ya puede salir a pasear sola.",
+      "options": [
+        "mejorado",
+        "empeorado",
+        "enfermado",
+        "envejecido"
+      ],
+      "answer": 0,
+      "why": "Вона вже виходить сама, отже здоров'я покращилося — *mejorar*, без *se*. *Empeorado* — протилежне: «погіршилося»."
+    },
+    {
+      "id": "change-verbs-extended-14",
+      "type": "fill",
+      "q": "No quiero que mis padres ___ (envejecer) solos.",
+      "answer": [
+        "envejezcan"
+      ],
+      "why": "Після *no quiero que* — subjuntivo, а в ньому *c → zc*: *envejezcan*."
+    },
+    {
+      "id": "change-verbs-extended-15",
+      "type": "fill",
+      "q": "En pocos años pasó ___ ser la persona más importante de la empresa.",
+      "answer": [
+        "a"
+      ],
+      "why": "*Pasar a ser* — «стати, перейти в новий статус»; прийменник *a* обов'язковий."
+    },
+    {
+      "id": "change-verbs-extended-16",
+      "type": "fill",
+      "q": "Después de andar veinte kilómetros, las chicas acabaron ___ (agotado).",
+      "answer": [
+        "agotadas"
+      ],
+      "why": "Прикметник після *acabar* узгоджується з підметом: *las chicas → agotadas*."
+    },
+    {
+      "id": "change-verbs-extended-17",
+      "type": "fill",
+      "q": "El invierno pasado ___ (enfermar, yo) y estuve dos semanas en casa.",
+      "answer": [
+        "enfermé",
+        "me enfermé"
+      ],
+      "why": "Завершена подія, тому indefinido. В Іспанії *enfermar* без *se* — *enfermé*, у Латинській Америці — *me enfermé*."
+    },
+    {
+      "id": "change-verbs-extended-18",
+      "type": "fill",
+      "q": "¡Qué buena cocinera! La sopa te ha quedado ___ (riquísimo).",
+      "answer": [
+        "riquísima"
+      ],
+      "why": "Прикметник після *quedar* узгоджується з річчю: *la sopa → riquísima*. Займенник *te* показує, хто готував."
+    },
+    {
+      "id": "change-verbs-extended-19",
+      "type": "fill",
+      "q": "Últimamente ___ canso mucho en el trabajo.",
+      "answer": [
+        "me"
+      ],
+      "why": "«Втомлюватися» — *cansarse*, із займенником: *me canso*. Без нього *cansar* означає «втомлювати когось»."
+    },
+    {
+      "id": "change-verbs-extended-20",
+      "type": "fill",
+      "q": "El tiempo ha ___ (empeorar) mucho desde ayer: ahora hace frío y llueve.",
+      "answer": [
+        "empeorado"
+      ],
+      "why": "Одне дієслово замість «стати гіршим» — *empeorar*, тут без *se*, хоч українською «погіршилася»."
+    },
+    {
+      "id": "change-verbs-extended-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "abuelo",
+        "ha",
+        "envejecido",
+        "mucho",
+        "este",
+        "año"
+      ],
+      "answer": [
+        "Mi abuelo ha envejecido mucho este año",
+        "Este año mi abuelo ha envejecido mucho",
+        "Este año ha envejecido mucho mi abuelo"
+      ],
+      "hint": "Дідусь дуже постарів цього року.",
+      "why": "*Envejecer* — одне дієслово без *se*. *Este año* може стояти на початку або в кінці."
+    },
+    {
+      "id": "change-verbs-extended-22",
+      "type": "order",
+      "words": [
+        "La",
+        "fiesta",
+        "resultó",
+        "un",
+        "éxito"
+      ],
+      "answer": [
+        "La fiesta resultó un éxito",
+        "Resultó un éxito la fiesta"
+      ],
+      "hint": "Вечірка виявилася успішною.",
+      "why": "*Resultar* + іменник — «виявитися чимось», без *se* і без прийменника."
+    },
+    {
+      "id": "change-verbs-extended-23",
+      "type": "order",
+      "words": [
+        "Acabó",
+        "de",
+        "profesor",
+        "en",
+        "un",
+        "pueblo"
+      ],
+      "answer": [
+        "Acabó de profesor en un pueblo"
+      ],
+      "hint": "Зрештою він став учителем у селі.",
+      "why": "*Acabar de* + професія без артикля — чим усе закінчилося для людини."
+    },
+    {
+      "id": "change-verbs-extended-24",
+      "type": "order",
+      "words": [
+        "La",
+        "tarta",
+        "te",
+        "ha",
+        "quedado",
+        "muy",
+        "rica"
+      ],
+      "answer": [
+        "La tarta te ha quedado muy rica",
+        "Te ha quedado muy rica la tarta"
+      ],
+      "hint": "Торт тобі дуже вдався.",
+      "why": "*Quedar* + прикметник — результат роботи; *rica* узгоджується з *la tarta*."
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "questions": [
+    {
+      "id": "quantities-extended-1",
+      "type": "choice",
+      "q": "Uno de cada tres vecinos tiene perro, es decir, ___ de los vecinos.",
+      "options": [
+        "un tercio",
+        "un tercero",
+        "un tres",
+        "la tercera"
+      ],
+      "answer": 0,
+      "why": "Один із трьох — це третина: *un tercio*. *Un tercero* — «хтось третій», а *la tercera* потребує слова *parte*: *la tercera parte de los vecinos*."
+    },
+    {
+      "id": "quantities-extended-2",
+      "type": "choice",
+      "q": "En esta región viven cinco ___ personas.",
+      "options": [
+        "millones",
+        "millones de",
+        "millón de",
+        "millón"
+      ],
+      "answer": 1,
+      "why": "*Millón* — іменник: після *cinco* він у множині, а перед тим, що рахуємо, стоїть *de*: *cinco millones de personas*. Українською тут досить родового відмінка."
+    },
+    {
+      "id": "quantities-extended-3",
+      "type": "choice",
+      "q": "El ascensor no funciona y vivimos en el piso ___.",
+      "options": [
+        "onceavo",
+        "undécima",
+        "once",
+        "onces"
+      ],
+      "answer": 2,
+      "why": "Після десятого в розмові беруть просте число після іменника: *el piso once*. *Onceavo* — це дріб «одна одинадцята», а *undécima* жіночого роду, тоді як *piso* — чоловічого."
+    },
+    {
+      "id": "quantities-extended-4",
+      "type": "choice",
+      "q": "___ hermanos estudian en la misma universidad: Pablo, Medicina, y Luis, Derecho.",
+      "options": [
+        "Los ambos",
+        "Ambos los",
+        "Sendos",
+        "Ambos"
+      ],
+      "answer": 3,
+      "why": "«Обидва» — *ambos* без жодного артикля. *Los dos hermanos* теж правильно, але *los ambos* — ні. *Sendos* означає «кожному по одному»."
+    },
+    {
+      "id": "quantities-extended-5",
+      "type": "choice",
+      "q": "Más de uno se ___ quejado del precio de las entradas.",
+      "options": [
+        "ha",
+        "han",
+        "hemos",
+        "habéis"
+      ],
+      "answer": 0,
+      "why": "*Más de uno* означає кількох, але дієслово стоїть в однині, бо поруч *uno*: *más de uno se ha quejado*."
+    },
+    {
+      "id": "quantities-extended-6",
+      "type": "choice",
+      "q": "Compra ___ de huevos: voy a hacer dos tortillas grandes.",
+      "options": [
+        "un doce",
+        "una docena",
+        "doce",
+        "unos doce"
+      ],
+      "answer": 1,
+      "why": "Перед *de huevos* потрібне слово-група: *una docena de huevos*. Число *doce* стоїть просто перед іменником: *doce huevos*."
+    },
+    {
+      "id": "quantities-extended-7",
+      "type": "choice",
+      "q": "Había ___ personas en la plaza; no cabía nadie más.",
+      "options": [
+        "miles",
+        "mil de",
+        "miles de",
+        "unas miles"
+      ],
+      "answer": 2,
+      "why": "«Тисячі людей» — *miles de personas*: *miles* тут іменник і потребує *de*. Точне число *mil* — без *de*: *mil personas*."
+    },
+    {
+      "id": "quantities-extended-8",
+      "type": "choice",
+      "q": "Як в Іспанії читають число 2,5?",
+      "options": [
+        "dos quintos",
+        "dos y quinto",
+        "segundo coma cinco",
+        "dos coma cinco"
+      ],
+      "answer": 3,
+      "why": "Десяткову кому називають словом *coma*: *dos coma cinco*. *Dos quintos* — це дріб «дві п'яті»."
+    },
+    {
+      "id": "quantities-extended-9",
+      "type": "choice",
+      "q": "«Las dos actrices recibieron sendos premios». Що це означає?",
+      "options": [
+        "кожна отримала по одній нагороді",
+        "обидві отримали одну спільну нагороду",
+        "кожна отримала по дві нагороди",
+        "нагороду отримала лише одна з них"
+      ],
+      "answer": 0,
+      "why": "*Sendos* — «кожному по одному», тож нагород дві, по одній на актрису. Це слово не означає «обидва»: для цього є *ambos*."
+    },
+    {
+      "id": "quantities-extended-10",
+      "type": "choice",
+      "q": "En la sala había ___ doscientas personas, pero no las conté.",
+      "options": [
+        "unos",
+        "unas",
+        "alrededor",
+        "cerca"
+      ],
+      "answer": 1,
+      "why": "Приблизна кількість — *unos / unas*, за родом іменника: *personas* жіночого роду, тому *unas doscientas personas*. *Alrededor* і *cerca* потребували б *de*."
+    },
+    {
+      "id": "quantities-extended-11",
+      "type": "choice",
+      "q": "Esperamos el autobús una hora y ___.",
+      "options": [
+        "medio",
+        "mitad",
+        "media",
+        "la mitad"
+      ],
+      "answer": 2,
+      "why": "«Півтори години» — *una hora y media*: *media* узгоджується з *hora*. *La mitad* — «половина чогось»: *la mitad de la clase*."
+    },
+    {
+      "id": "quantities-extended-12",
+      "type": "choice",
+      "q": "La habitación cuesta ___ veinte euros por noche.",
+      "options": [
+        "cien",
+        "cientos",
+        "un cien",
+        "ciento"
+      ],
+      "answer": 3,
+      "why": "Перед меншим числом сотня має форму *ciento*: *ciento veinte euros*. *Cien* — лише рівно 100 або перед *mil*."
+    },
+    {
+      "id": "quantities-extended-13",
+      "type": "choice",
+      "q": "Яке речення неправильне?",
+      "options": [
+        "Los mayoría de los alumnos aprobaron.",
+        "La mayoría de los alumnos aprobó.",
+        "La mayoría de los alumnos aprobaron.",
+        "La mitad de los alumnos aprobó."
+      ],
+      "answer": 0,
+      "why": "*Mayoría* — іменник жіночого роду в однині, тому *la mayoría*. Дієслово може стояти в однині (*aprobó*) або в множині (*aprobaron*) — обидва варіанти правильні."
+    },
+    {
+      "id": "quantities-extended-14",
+      "type": "choice",
+      "q": "Mi profesora tiene ___ años, quizá veintiséis o veintisiete.",
+      "options": [
+        "veintitantas",
+        "veintitantos",
+        "una veintena",
+        "veintes"
+      ],
+      "answer": 1,
+      "why": "«Двадцять із гаком» — *veintitantos*, чоловічий рід, як *años*. Після *una veintena* потрібне було б *de*."
+    },
+    {
+      "id": "quantities-extended-15",
+      "type": "fill",
+      "q": "Solo ha venido la ___ de los invitados: veinte de cuarenta.",
+      "answer": [
+        "mitad"
+      ],
+      "why": "Двадцять із сорока — половина: *la mitad de los invitados*. *Medio* так не вживають, бо воно стоїть просто перед іменником: *medio kilo*."
+    },
+    {
+      "id": "quantities-extended-16",
+      "type": "fill",
+      "q": "Dos ___ de la población viven en ciudades.",
+      "answer": [
+        "tercios"
+      ],
+      "hint": "(дві третини: 2/3)",
+      "why": "«Третина» — *un tercio*, «дві третини» — *dos tercios*. Дріб — іменник, тому має множину, а далі йде *de*."
+    },
+    {
+      "id": "quantities-extended-17",
+      "type": "fill",
+      "q": "En la biblioteca hay un millón ___ libros.",
+      "answer": [
+        "de"
+      ],
+      "why": "Після *un millón* перед іменником завжди *de*: *un millón de libros*. Після *mil* його немає: *mil libros*."
+    },
+    {
+      "id": "quantities-extended-18",
+      "type": "fill",
+      "q": "El museo tiene más de ___ (500) pinturas.",
+      "answer": [
+        "quinientas"
+      ],
+      "why": "Сотні від 200 мають рід: *la pintura* — *quinientas pinturas*. Сама форма неправильна: *quinientos*, а не «cincocientos»."
+    },
+    {
+      "id": "quantities-extended-19",
+      "type": "fill",
+      "q": "El cuarenta ___ ciento de los trabajadores va en metro.",
+      "answer": [
+        "por"
+      ],
+      "why": "«Відсоток» — *por ciento*: *el cuarenta por ciento de los trabajadores*. Перед числом стоїть артикль *el*."
+    },
+    {
+      "id": "quantities-extended-20",
+      "type": "fill",
+      "q": "Hemos comprado un kilo y ___ de naranjas.",
+      "answer": [
+        "medio"
+      ],
+      "hint": "(півтора кілограма)",
+      "why": "«Півтора» — *uno y medio*; з *kilo* чоловічого роду — *un kilo y medio*. З *hora* було б *una hora y media*."
+    },
+    {
+      "id": "quantities-extended-21",
+      "type": "fill",
+      "q": "«Siglo XXI» se lee «siglo ___».",
+      "answer": [
+        "veintiuno"
+      ],
+      "why": "Після десятого століття називають простим числом після іменника: *siglo veintiuno*. Число стоїть не перед іменником, тому не скорочується до *veintiún*."
+    },
+    {
+      "id": "quantities-extended-22",
+      "type": "order",
+      "words": [
+        "Vinieron",
+        "unas",
+        "cien",
+        "personas"
+      ],
+      "answer": [
+        "Vinieron unas cien personas",
+        "Unas cien personas vinieron"
+      ],
+      "hint": "Прийшло близько ста людей.",
+      "why": "«Близько ста» — *unas cien*: *unas* у жіночому роді, як *personas*. Підмет найчастіше стоїть після *vinieron*, бо він тут — нова інформація."
+    },
+    {
+      "id": "quantities-extended-23",
+      "type": "order",
+      "words": [
+        "La",
+        "mayoría",
+        "de",
+        "los",
+        "alumnos",
+        "ha",
+        "aprobado",
+        "el",
+        "examen"
+      ],
+      "answer": [
+        "La mayoría de los alumnos ha aprobado el examen",
+        "Ha aprobado el examen la mayoría de los alumnos"
+      ],
+      "hint": "Більшість учнів склала іспит.",
+      "why": "*La mayoría de* + артикль + іменник у множині. Дієслово тут в однині (*ha aprobado*), але *han aprobado* теж було б правильно."
+    },
+    {
+      "id": "quantities-extended-24",
+      "type": "order",
+      "words": [
+        "El",
+        "veinte",
+        "por",
+        "ciento",
+        "de",
+        "los",
+        "clientes",
+        "paga",
+        "en",
+        "efectivo"
+      ],
+      "answer": [
+        "El veinte por ciento de los clientes paga en efectivo",
+        "Paga en efectivo el veinte por ciento de los clientes",
+        "En efectivo paga el veinte por ciento de los clientes"
+      ],
+      "hint": "Двадцять відсотків клієнтів платить готівкою.",
+      "why": "Перед відсотком стоїть артикль *el*, після *por ciento* — *de*: *el veinte por ciento de los clientes*."
+    },
+    {
+      "id": "quantities-extended-25",
+      "type": "order",
+      "words": [
+        "Ambos",
+        "equipos",
+        "jugaron",
+        "muy",
+        "bien"
+      ],
+      "answer": [
+        "Ambos equipos jugaron muy bien"
+      ],
+      "hint": "Обидві команди зіграли дуже добре.",
+      "why": "*Ambos* стоїть просто перед іменником, без артикля. *El equipo* чоловічого роду, хоча українська «команда» — жіночого."
+    },
+    {
+      "id": "quantities-extended-26",
+      "type": "order",
+      "words": [
+        "Necesito",
+        "media",
+        "docena",
+        "de",
+        "huevos"
+      ],
+      "answer": [
+        "Necesito media docena de huevos"
+      ],
+      "hint": "Мені потрібно пів дюжини яєць.",
+      "why": "*Media docena* — без артикля *una*, а перед *huevos* — *de*."
+    }
+  ]
+}

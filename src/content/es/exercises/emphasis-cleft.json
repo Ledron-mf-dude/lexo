@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "emphasis-cleft-1",
+      "type": "choice",
+      "q": "Fue Marta ___ me dio la noticia.",
+      "options": [
+        "quien",
+        "lo que",
+        "cuando",
+        "cual"
+      ],
+      "answer": 0,
+      "why": "Виділяємо людину — *quien* (або *la que*). *Lo que* — про думку чи дію, *cuando* — про час, а *cual* без артикля тут неможливе."
+    },
+    {
+      "id": "emphasis-cleft-2",
+      "type": "choice",
+      "q": "Es aquí ___ trabaja mi padre.",
+      "options": [
+        "quien",
+        "donde",
+        "cuando",
+        "lo que"
+      ],
+      "answer": 1,
+      "why": "*Aquí* — місце, тому *donde*: «саме тут працює мій батько». *Quien* вказувало б на людину, *cuando* — на час."
+    },
+    {
+      "id": "emphasis-cleft-3",
+      "type": "choice",
+      "q": "Fue entonces ___ me di cuenta del error.",
+      "options": [
+        "donde",
+        "quien",
+        "cuando",
+        "lo que"
+      ],
+      "answer": 2,
+      "why": "*Entonces* — момент часу, тому відносне слово — *cuando*: «саме тоді я помітив помилку»."
+    },
+    {
+      "id": "emphasis-cleft-4",
+      "type": "choice",
+      "q": "Es así ___ se hace una buena tortilla.",
+      "options": [
+        "cuando",
+        "quien",
+        "lo que",
+        "como"
+      ],
+      "answer": 3,
+      "why": "*Así* — спосіб, тому *como*: «ось так роблять добру тортилью». *Lo que* виділяло б річ чи думку."
+    },
+    {
+      "id": "emphasis-cleft-5",
+      "type": "choice",
+      "q": "Es ___ Ana con quien quiero hablar, no contigo.",
+      "options": [
+        "con",
+        "a",
+        "para",
+        "de"
+      ],
+      "answer": 0,
+      "why": "Прийменник повторюється перед обома частинами: *hablar con* — *es con Ana con quien*. Другий прийменник у реченні вже *con*, тож перший такий самий."
+    },
+    {
+      "id": "emphasis-cleft-6",
+      "type": "choice",
+      "q": "___ necesito es que alguien me escuche.",
+      "options": [
+        "El que",
+        "Lo que",
+        "Que",
+        "Lo cual"
+      ],
+      "answer": 1,
+      "why": "«Те, чого я потребую» — думка без роду, тому *lo que*. *El que* означало б «той, який», а *lo cual* не може починати речення."
+    },
+    {
+      "id": "emphasis-cleft-7",
+      "type": "choice",
+      "q": "Lo que quiero es que me ___ la verdad.",
+      "options": [
+        "dices",
+        "dirás",
+        "digas",
+        "decir"
+      ],
+      "answer": 2,
+      "why": "Особи різні (я хочу — ти кажеш), тож після *que* потрібен subjuntivo: *digas*. Інфінітив можливий лише без *que*: *Lo que quiero es decir la verdad*."
+    },
+    {
+      "id": "emphasis-cleft-8",
+      "type": "choice",
+      "q": "—Tú nunca has estado en Sevilla. —¡___ que he estado! Dos veces.",
+      "options": [
+        "Si",
+        "Tal",
+        "Aun",
+        "Sí"
+      ],
+      "answer": 3,
+      "why": "Спростовуємо чужі слова: *sí que* + дієслово. *Si* без знака наголосу — «якщо»."
+    },
+    {
+      "id": "emphasis-cleft-9",
+      "type": "choice",
+      "q": "Él no quiere venir a la excursión, pero yo ___.",
+      "options": [
+        "sí",
+        "si",
+        "también",
+        "tampoco"
+      ],
+      "answer": 0,
+      "why": "Протиставляємо «він — ні, а я — так»: *yo sí*. *También* і *tampoco* означали б згоду з ним, а тут є *pero*; *si* без знака — «якщо»."
+    },
+    {
+      "id": "emphasis-cleft-10",
+      "type": "choice",
+      "q": "Як сказати «Це Ана подзвонила»?",
+      "options": [
+        "Es Ana llamó.",
+        "Fue Ana quien llamó.",
+        "Ana fue llamó.",
+        "Lo que Ana llamó."
+      ],
+      "answer": 1,
+      "why": "Схема: *ser* + виділене + відносне слово + дієслово. Без *quien* два дієслова поруч стояти не можуть."
+    },
+    {
+      "id": "emphasis-cleft-11",
+      "type": "choice",
+      "q": "Quería ir a la fiesta. ___ que estaba enfermo.",
+      "options": [
+        "El que pasa es",
+        "Lo que es pasa",
+        "Lo que pasa es",
+        "Que pasa es"
+      ],
+      "answer": 2,
+      "why": "«Річ у тім, що» — сталий вислів *lo que pasa es que*. *El que* вказувало б на людину чи річ із назвою."
+    },
+    {
+      "id": "emphasis-cleft-12",
+      "type": "choice",
+      "q": "___ mejor se come es en este bar.",
+      "options": [
+        "Quien",
+        "Lo que",
+        "Que",
+        "Donde"
+      ],
+      "answer": 3,
+      "why": "Виділяємо місце *en este bar*, тому починаємо з *donde*. *Quien* і *lo que* стосувалися б людини чи речі."
+    },
+    {
+      "id": "emphasis-cleft-13",
+      "type": "choice",
+      "q": "Mi jefe nunca me escuchaba. Fue por eso ___ dejé el trabajo.",
+      "options": [
+        "por lo que",
+        "por quien",
+        "donde",
+        "cuando"
+      ],
+      "answer": 0,
+      "why": "Виділено *por eso* — прийменник повторюємо, а «це» передає *lo que*: *por eso por lo que*. *Por quien* — лише про людину."
+    },
+    {
+      "id": "emphasis-cleft-14",
+      "type": "choice",
+      "q": "—¿Quién ha roto el vaso? —Lo siento, ___ sido yo.",
+      "options": [
+        "ha",
+        "he",
+        "es",
+        "hay"
+      ],
+      "answer": 1,
+      "why": "*Ser* узгоджується з *yo*: *he sido yo*. Українське «це» не перекладаємо, і третя особа *ha* тут неможлива."
+    },
+    {
+      "id": "emphasis-cleft-15",
+      "type": "fill",
+      "q": "Fuimos nosotros ___ que organizamos la fiesta.",
+      "answer": [
+        "los"
+      ],
+      "why": "Виділяємо кількох людей — *los que* (або *quienes*, але тоді без *que*). Артикль у множині чоловічого роду, як *nosotros*."
+    },
+    {
+      "id": "emphasis-cleft-16",
+      "type": "fill",
+      "q": "Es a Pablo a ___ tienes que preguntar.",
+      "answer": [
+        "quien"
+      ],
+      "hint": "(відносне слово про людину)",
+      "why": "*Preguntar a* — прийменник *a* повторюється: *a Pablo a quien*. З артиклем було б *al que*, але тут *a* вже стоїть окремо."
+    },
+    {
+      "id": "emphasis-cleft-17",
+      "type": "fill",
+      "q": "Fue en esta plaza ___ nos conocimos hace diez años.",
+      "answer": [
+        "donde",
+        "en donde",
+        "en la que"
+      ],
+      "hint": "(відносне слово про місце)",
+      "why": "*En esta plaza* — місце, тож *donde*. Можливе й *en la que* з повтором прийменника."
+    },
+    {
+      "id": "emphasis-cleft-18",
+      "type": "fill",
+      "q": "Es en verano ___ vienen más turistas a la costa.",
+      "answer": [
+        "cuando"
+      ],
+      "hint": "(відносне слово про час)",
+      "why": "*En verano* — час, тому *cuando*. У Латинській Америці почуєте тут і просте *que*, в Іспанії кажуть *cuando*."
+    },
+    {
+      "id": "emphasis-cleft-19",
+      "type": "fill",
+      "q": "Lo que quiero es ___ (dormir) hasta las diez.",
+      "answer": [
+        "dormir"
+      ],
+      "why": "Особа та сама (я хочу — я сплю), тому після *es* — інфінітив. Якби спав хтось інший, було б *que duermas*."
+    },
+    {
+      "id": "emphasis-cleft-20",
+      "type": "fill",
+      "q": "—No me crees. —Yo ___ que te creo, pero nadie más te cree.",
+      "answer": [
+        "sí"
+      ],
+      "strict": true,
+      "hint": "(«таки, справді»)",
+      "why": "Підсилюємо ствердження — *sí que*, зі знаком наголосу. *Si* без знака — «якщо». Тут рахується саме написання."
+    },
+    {
+      "id": "emphasis-cleft-21",
+      "type": "fill",
+      "q": "___ (ser, минулий час) tú quien me llamó anoche, ¿verdad?",
+      "answer": [
+        "Fuiste"
+      ],
+      "why": "*Ser* узгоджується з *tú*, а подія вчорашня, тому *fuiste tú*. Друге дієслово після *quien* стоїть у третій особі: *llamó*."
+    },
+    {
+      "id": "emphasis-cleft-22",
+      "type": "order",
+      "words": [
+        "Fue",
+        "mi",
+        "hermana",
+        "quien",
+        "encontró",
+        "las",
+        "llaves"
+      ],
+      "answer": [
+        "Fue mi hermana quien encontró las llaves",
+        "Quien encontró las llaves fue mi hermana",
+        "Mi hermana fue quien encontró las llaves"
+      ],
+      "hint": "Саме моя сестра знайшла ключі.",
+      "why": "*Ser* + людина + *quien* + дієслово. Можна й навпаки: *Quien encontró las llaves fue mi hermana*."
+    },
+    {
+      "id": "emphasis-cleft-23",
+      "type": "order",
+      "words": [
+        "Lo",
+        "que",
+        "quiero",
+        "es",
+        "dormir"
+      ],
+      "answer": [
+        "Lo que quiero es dormir",
+        "Dormir es lo que quiero"
+      ],
+      "hint": "Я хочу одного — спати.",
+      "why": "*Lo que quiero es…* відкладає головне на кінець. Особа та сама, тому далі інфінітив *dormir*."
+    },
+    {
+      "id": "emphasis-cleft-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "aquí",
+        "donde",
+        "vive",
+        "Ana"
+      ],
+      "answer": [
+        "Es aquí donde vive Ana",
+        "Aquí es donde vive Ana",
+        "Donde vive Ana es aquí",
+        "Es aquí donde Ana vive",
+        "Aquí es donde Ana vive",
+        "Donde Ana vive es aquí"
+      ],
+      "hint": "Саме тут живе Ана.",
+      "why": "Місце *aquí* виділяємо через *ser* і *donde*. *Aquí* може стояти й на самому початку."
+    },
+    {
+      "id": "emphasis-cleft-25",
+      "type": "order",
+      "words": [
+        "Este",
+        "libro",
+        "sí",
+        "que",
+        "me",
+        "ha",
+        "gustado"
+      ],
+      "answer": [
+        "Este libro sí que me ha gustado",
+        "Sí que me ha gustado este libro"
+      ],
+      "hint": "А ця книжка мені таки сподобалася.",
+      "why": "*Sí que* стоїть перед займенником і дієсловом: *sí que me ha gustado*."
+    }
+  ]
+}

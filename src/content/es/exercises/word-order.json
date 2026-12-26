@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "word-order-1",
+      "type": "choice",
+      "q": "—¿Quién ha llamado? —___.",
+      "options": [
+        "Ha llamado Ana",
+        "Ha Ana llamado",
+        "Llamado ha Ana",
+        "A Ana ha llamado"
+      ],
+      "answer": 0,
+      "why": "Нове тут — «хто», тому підмет стоїть у кінці: *Ha llamado Ana*. *Ha* і *llamado* не розривають, а *a Ana* означало б «Ані»."
+    },
+    {
+      "id": "word-order-2",
+      "type": "choice",
+      "q": "Somos ocho y en esta mesa ___ dos sillas.",
+      "options": [
+        "falta",
+        "faltan",
+        "faltamos",
+        "se falta"
+      ],
+      "answer": 1,
+      "why": "Підмет — *dos sillas*, він стоїть після дієслова, але дієслово однаково у множині: *faltan*. В українській «бракує» — однина, звідси помилка."
+    },
+    {
+      "id": "word-order-3",
+      "type": "choice",
+      "q": "El libro ___ es muy divertido.",
+      "options": [
+        "que lo escribió mi padre",
+        "escribió mi padre",
+        "que escribió mi padre",
+        "que escribió a mi padre"
+      ],
+      "answer": 2,
+      "why": "В означальному реченні підмет *mi padre* природно стоїть після дієслова. Займенник *lo* зайвий, бо його роль уже виконує *que*, а *a mi padre* зробило б батька додатком."
+    },
+    {
+      "id": "word-order-4",
+      "type": "choice",
+      "q": "Eso ya ___ sabía desde ayer.",
+      "options": [
+        "la",
+        "le",
+        "se",
+        "lo"
+      ],
+      "answer": 3,
+      "why": "Додаток *eso* винесено на початок, тож його повторює займенник. *Eso* — «це», без роду, тому *lo*."
+    },
+    {
+      "id": "word-order-5",
+      "type": "choice",
+      "q": "A tus hermanas ___ vi ayer en el mercado.",
+      "options": [
+        "las",
+        "la",
+        "se",
+        "lo"
+      ],
+      "answer": 0,
+      "why": "Означений додаток спереду повторюємо займенником за родом і числом: *tus hermanas* — *las*."
+    },
+    {
+      "id": "word-order-6",
+      "type": "choice",
+      "q": "___ he estado en Argentina, pero me gustaría ir.",
+      "options": [
+        "No nunca",
+        "Nunca",
+        "Nunca no",
+        "Nada"
+      ],
+      "answer": 1,
+      "why": "Заперечне слово перед дієсловом не терпить *no*: *Nunca he estado*. Або навпаки: *No he estado nunca*."
+    },
+    {
+      "id": "word-order-7",
+      "type": "choice",
+      "q": "Después de tantos años aquí, nada ___ sorprende.",
+      "options": [
+        "no me",
+        "me no",
+        "me",
+        "no"
+      ],
+      "answer": 2,
+      "why": "*Nada* стоїть перед дієсловом, тому *no* зникає: *nada me sorprende*. Українське «ніщо мене **не** дивує» має два заперечення, іспанська тут — одне."
+    },
+    {
+      "id": "word-order-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "He ya terminado el informe.",
+        "He el informe terminado ya.",
+        "Ya terminado he el informe.",
+        "Ya he terminado el informe."
+      ],
+      "answer": 3,
+      "why": "Між *haber* і participio нічого не ставимо. Прислівник *ya* — перед *he* або після *terminado*."
+    },
+    {
+      "id": "word-order-9",
+      "type": "choice",
+      "q": "Últimamente ___ cosas muy extrañas en este edificio.",
+      "options": [
+        "ocurren",
+        "ocurre",
+        "ocurrimos",
+        "ocurrir"
+      ],
+      "answer": 0,
+      "why": "Підмет — *cosas muy extrañas*, множина, хоч він і після дієслова: *ocurren*. *Ocurre* пасувало б лише до однини: *ocurre algo extraño*."
+    },
+    {
+      "id": "word-order-10",
+      "type": "choice",
+      "q": "Pablo está muy callado. No sé ___.",
+      "options": [
+        "que quiere Pablo",
+        "qué quiere Pablo",
+        "quiere qué Pablo",
+        "lo qué quiere Pablo"
+      ],
+      "answer": 1,
+      "why": "У непрямому питанні лишаються питальне слово зі знаком наголосу і порядок «дієслово + підмет»: *qué quiere Pablo*. *Que* без знака — сполучник «що»."
+    },
+    {
+      "id": "word-order-11",
+      "type": "choice",
+      "q": "Dinero ___, pero tengo mucho tiempo.",
+      "options": [
+        "no lo tengo",
+        "no se tengo",
+        "no tengo",
+        "tengo no"
+      ],
+      "answer": 2,
+      "why": "*Dinero* без артикля — неозначений додаток, тож займенника не додаємо: *Dinero no tengo*. З означеним було б інакше: *El dinero no lo tengo*."
+    },
+    {
+      "id": "word-order-12",
+      "type": "choice",
+      "q": "Яке речення означає «Правду знає лише Ана, більше ніхто»?",
+      "options": [
+        "Ana solo sabe la verdad.",
+        "Ana sabe solo la verdad.",
+        "Ana sabe la verdad sola.",
+        "Solo Ana sabe la verdad."
+      ],
+      "answer": 3,
+      "why": "*Solo* стоїть просто перед тим, що обмежує: *solo Ana*. В інших реченнях воно стосується того, що Ана знає, або її самотності."
+    },
+    {
+      "id": "word-order-13",
+      "type": "choice",
+      "q": "Ana habla inglés y alemán. Яке речення додає: «Вона знає ще й французьку»?",
+      "options": [
+        "Ana habla también francés.",
+        "También Ana habla francés.",
+        "Ana tampoco habla francés.",
+        "Ana habla francés, y yo también."
+      ],
+      "answer": 0,
+      "why": "*También* перед *francés* додає ще одну мову. *También Ana* означало б, що французькою говорить хтось і Ана теж."
+    },
+    {
+      "id": "word-order-14",
+      "type": "fill",
+      "q": "Las entradas ___ compré ayer por internet.",
+      "answer": [
+        "las"
+      ],
+      "hint": "(займенник)",
+      "why": "*Las entradas* — означений додаток на початку, тож його повторює займенник жіночого роду у множині: *las compré*."
+    },
+    {
+      "id": "word-order-15",
+      "type": "fill",
+      "q": "Podemos empezar: ya no ___ (faltar) nadie.",
+      "answer": [
+        "falta"
+      ],
+      "why": "Підмет — *nadie*, однина, тому *falta*. Перед дієсловом є *no*, бо *nadie* стоїть після нього."
+    },
+    {
+      "id": "word-order-16",
+      "type": "fill",
+      "q": "A Ana ___ conocí en la universidad.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(займенник)",
+      "why": "*A Ana* стоїть перед дієсловом, тож потрібен займенник: *la conocí*. Без нього речення неповне."
+    },
+    {
+      "id": "word-order-17",
+      "type": "fill",
+      "q": "¿Te gustó la canción que ___ (cantar) mis hermanos anoche?",
+      "answer": [
+        "cantaron"
+      ],
+      "why": "Підмет — *mis hermanos*, він після дієслова, тому множина: *cantaron*. Час indefinido, бо *anoche*."
+    },
+    {
+      "id": "word-order-18",
+      "type": "fill",
+      "q": "En mi barrio ya no ___ (existir, presente) tiendas pequeñas.",
+      "answer": [
+        "existen"
+      ],
+      "why": "*Tiendas pequeñas* — підмет після дієслова, множина: *existen*. Не плутайте з *hay*, яке не змінюється."
+    },
+    {
+      "id": "word-order-19",
+      "type": "fill",
+      "q": "___ me ha llamado en todo el día: el móvil no ha sonado.",
+      "answer": [
+        "Nadie"
+      ],
+      "hint": "(ніхто)",
+      "why": "*Nadie* перед дієсловом — без *no*. Після дієслова було б *No me ha llamado nadie*."
+    },
+    {
+      "id": "word-order-20",
+      "type": "fill",
+      "q": "Este verano ___ (llegar, pretérito perfecto) miles de turistas a la ciudad.",
+      "answer": [
+        "han llegado"
+      ],
+      "why": "Підмет *miles de turistas* стоїть після дієслова й вимагає множини: *han llegado*."
+    },
+    {
+      "id": "word-order-21",
+      "type": "order",
+      "words": [
+        "Ha",
+        "llegado",
+        "tu",
+        "hermano"
+      ],
+      "answer": [
+        "Ha llegado tu hermano"
+      ],
+      "hint": "— Хто приїхав? — Приїхав твій брат.",
+      "why": "На питання «хто?» нове — *tu hermano*, тому підмет у кінці. *Tu hermano ha llegado* відповідало б на питання «що з братом?»."
+    },
+    {
+      "id": "word-order-22",
+      "type": "order",
+      "words": [
+        "Esta",
+        "película",
+        "no",
+        "la",
+        "he",
+        "visto"
+      ],
+      "answer": [
+        "Esta película no la he visto",
+        "No la he visto esta película"
+      ],
+      "hint": "— А цей фільм? — Цього фільму я не бачив.",
+      "why": "*Esta película* — відомий означений додаток, тож поруч є займенник *la*: він стоїть перед *he*."
+    },
+    {
+      "id": "word-order-23",
+      "type": "order",
+      "words": [
+        "Nunca",
+        "he",
+        "estado",
+        "en",
+        "México"
+      ],
+      "answer": [
+        "Nunca he estado en México",
+        "En México nunca he estado"
+      ],
+      "hint": "Я ніколи не був у Мексиці.",
+      "why": "*Nunca* перед дієсловом, тому *no* не потрібне. Місце можна винести на початок."
+    },
+    {
+      "id": "word-order-24",
+      "type": "order",
+      "words": [
+        "Últimamente",
+        "han",
+        "ocurrido",
+        "cosas",
+        "muy",
+        "extrañas"
+      ],
+      "answer": [
+        "Últimamente han ocurrido cosas muy extrañas",
+        "Han ocurrido últimamente cosas muy extrañas",
+        "Han ocurrido cosas muy extrañas últimamente"
+      ],
+      "hint": "Останнім часом сталися дуже дивні речі.",
+      "why": "Після *ocurrir* підмет природно стоїть за дієсловом. *Han* у множині, бо *cosas*; *últimamente* рухається вільно, але не між *han* і *ocurrido*."
+    },
+    {
+      "id": "word-order-25",
+      "type": "order",
+      "words": [
+        "El",
+        "coche",
+        "que",
+        "compró",
+        "Pablo",
+        "es",
+        "eléctrico"
+      ],
+      "answer": [
+        "El coche que compró Pablo es eléctrico",
+        "El coche que Pablo compró es eléctrico",
+        "Es eléctrico el coche que compró Pablo",
+        "Es eléctrico el coche que Pablo compró"
+      ],
+      "hint": "Машина, яку купив Пабло, електрична.",
+      "why": "У реченні з *que* підмет може стояти після дієслова (*que compró Pablo*, частіше) або перед ним. Займенник *lo* не потрібен."
+    }
+  ]
+}

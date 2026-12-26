@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "time-clauses-extended-1",
+      "type": "choice",
+      "q": "Nada más ___ al hotel, nos dimos una ducha.",
+      "options": [
+        "llegar",
+        "llegado",
+        "lleguemos",
+        "llegando"
+      ],
+      "answer": 0,
+      "why": "Після *nada más* («одразу після») стоїть інфінітив: *nada más llegar*. Українське «прибувши» не дає ні gerundio *llegando*, ні *llegado*."
+    },
+    {
+      "id": "time-clauses-extended-2",
+      "type": "choice",
+      "q": "No te preocupes: a medida que ___ el tiempo, irás entendiendo mejor a la gente.",
+      "options": [
+        "pasó",
+        "pase",
+        "pasará",
+        "pasaría"
+      ],
+      "answer": 1,
+      "why": "Дія ще попереду, тому після *a medida que* — subjuntivo *pase*. Futuro *pasará* після сполучника часу не ставлять; воно лише в головній частині: *irás entendiendo*."
+    },
+    {
+      "id": "time-clauses-extended-3",
+      "type": "choice",
+      "q": "De niño, a medida que ___, me interesaba cada vez más por la música.",
+      "options": [
+        "crezca",
+        "crecerá",
+        "crecía",
+        "crecería"
+      ],
+      "answer": 2,
+      "why": "Ідеться про минуле: дві дії йшли паралельно, тож indicativo, imperfecto *crecía*. *crezca* було б про майбутнє."
+    },
+    {
+      "id": "time-clauses-extended-4",
+      "type": "choice",
+      "q": "Cuanto más ___, mejor hablarás.",
+      "options": [
+        "practicarás",
+        "practicar",
+        "practicarías",
+        "practiques"
+      ],
+      "answer": 3,
+      "why": "Коли результат у майбутньому (*hablarás*), після *cuanto más* потрібен subjuntivo: *practiques*. Futuro стоїть лише в другій частині."
+    },
+    {
+      "id": "time-clauses-extended-5",
+      "type": "choice",
+      "q": "Hace un mes Ana me prometió que me llamaría en cuanto ___ a casa, pero no lo hizo.",
+      "options": [
+        "llegara",
+        "llegaría",
+        "llegará",
+        "llegar"
+      ],
+      "answer": 0,
+      "why": "Майбутнє, побачене з минулого: *en cuanto llegue* стає *en cuanto llegara*. Condicional *llegaría* після сполучника часу неможливий, він лише в головній частині: *llamaría*."
+    },
+    {
+      "id": "time-clauses-extended-6",
+      "type": "choice",
+      "q": "El ladrón escapó antes de que ___ la policía.",
+      "options": [
+        "llegó",
+        "llegara",
+        "llegaba",
+        "llegaría"
+      ],
+      "answer": 1,
+      "why": "*Antes de que* завжди вимагає subjuntivo, а розповідь про минуле — imperfecto de subjuntivo: *llegara*. *llegó* помилкове, хоч поліція справді приїхала."
+    },
+    {
+      "id": "time-clauses-extended-7",
+      "type": "choice",
+      "q": "Mi hermana es muy deportista, ___ yo no hago nada de ejercicio.",
+      "options": [
+        "a medida que",
+        "una vez que",
+        "mientras que",
+        "desde que"
+      ],
+      "answer": 2,
+      "why": "Тут не час, а протиставлення «тоді як, а» — *mientras que*. *a medida que* означає «у міру того як», *desde que* — «відколи»."
+    },
+    {
+      "id": "time-clauses-extended-8",
+      "type": "choice",
+      "q": "Puedes quedarte en mi casa mientras no ___ ruido por la noche.",
+      "options": [
+        "harás",
+        "hacer",
+        "harías",
+        "hagas"
+      ],
+      "answer": 3,
+      "why": "*Mientras* тут означає «за умови, що», тому subjuntivo: *hagas*. Futuro після *mientras* не вживають."
+    },
+    {
+      "id": "time-clauses-extended-9",
+      "type": "choice",
+      "q": "Tan pronto como ___ los resultados, se los enviaremos por correo.",
+      "options": [
+        "tengamos",
+        "tendremos",
+        "tuvimos",
+        "tener"
+      ],
+      "answer": 0,
+      "why": "Результатів ще немає, тож після *tan pronto como* — subjuntivo *tengamos*. Українське «матимемо» спокушає сказати *tendremos*, але futuro є лише в головній частині."
+    },
+    {
+      "id": "time-clauses-extended-10",
+      "type": "choice",
+      "q": "Desde que ___ en el campo, duermo mucho mejor.",
+      "options": [
+        "viva",
+        "vivo",
+        "viviré",
+        "vivir"
+      ],
+      "answer": 1,
+      "why": "*Desde que* називає точку, яка вже минула, тому indicativo: *vivo*. Subjuntivo *viva* був би для дії, що ще попереду."
+    },
+    {
+      "id": "time-clauses-extended-11",
+      "type": "choice",
+      "q": "Es urgente: necesito que termines el informe ___.",
+      "options": [
+        "cuanto más",
+        "una vez que",
+        "cuanto antes",
+        "tan pronto como"
+      ],
+      "answer": 2,
+      "why": "«Якнайшвидше» — *cuanto antes*, окремий вислів без дієслова. *cuanto más* потребує порівняння, *una vez que* і *tan pronto como* — дієслова далі."
+    },
+    {
+      "id": "time-clauses-extended-12",
+      "type": "choice",
+      "q": "Як сказати «Щойно Ана вийшла, почався дощ»?",
+      "options": [
+        "Nada más haya salido Ana, empezó a llover.",
+        "Nada más saliendo Ana, empezó a llover.",
+        "Nada más salga Ana, empezó a llover.",
+        "Nada más salir Ana, empezó a llover."
+      ],
+      "answer": 3,
+      "why": "Після *nada más* — інфінітив, а підмет стоїть за ним: *nada más salir Ana*. Ні gerundio, ні особової форми дієслова тут немає."
+    },
+    {
+      "id": "time-clauses-extended-13",
+      "type": "choice",
+      "q": "Una vez que ___ el contrato, ya no podrás cambiar nada.",
+      "options": [
+        "hayas firmado",
+        "habrás firmado",
+        "firmarás",
+        "firmar"
+      ],
+      "answer": 0,
+      "why": "Підпис ще попереду, тому після *una vez que* — subjuntivo; *hayas firmado* підкреслює завершеність (можна й *firmes*). Futuro *firmarás* тут неможливе."
+    },
+    {
+      "id": "time-clauses-extended-14",
+      "type": "fill",
+      "q": "Una vez que ___ (terminar, tú) la carrera, te será más fácil encontrar trabajo.",
+      "answer": [
+        "termines",
+        "hayas terminado"
+      ],
+      "why": "Навчання ще триває, отже subjuntivo: *termines* або *hayas terminado*. Українське «закінчиш» не стає *terminarás*."
+    },
+    {
+      "id": "time-clauses-extended-15",
+      "type": "fill",
+      "q": "En la fiesta de mañana, conforme ___ (ir) llegando los invitados, dales algo de beber.",
+      "answer": [
+        "vayan"
+      ],
+      "why": "Вечірка завтра, тож після *conforme* — subjuntivo *vayan*. *Ir* + gerundio малює, як гості приходять один за одним."
+    },
+    {
+      "id": "time-clauses-extended-16",
+      "type": "fill",
+      "q": "No nos iremos hasta que no ___ (hablar, nosotros) con el director.",
+      "answer": [
+        "hablemos",
+        "hayamos hablado"
+      ],
+      "why": "Розмова ще попереду: *hablemos* або *hayamos hablado*. Друге *no* необов'язкове й сенсу не змінює, бо головна частина заперечна."
+    },
+    {
+      "id": "time-clauses-extended-17",
+      "type": "fill",
+      "q": "Cuantos más libros ___ (leer, tú), más palabras aprenderás.",
+      "answer": [
+        "leas"
+      ],
+      "why": "У другій частині futuro *aprenderás*, тому після *cuantos más* — subjuntivo *leas*. Про звичку було б *lees… aprendes*."
+    },
+    {
+      "id": "time-clauses-extended-18",
+      "type": "fill",
+      "q": "Ayer, apenas ___ (salir, yo) de casa, empezó a nevar.",
+      "answer": [
+        "salí",
+        "había salido"
+      ],
+      "why": "*Apenas* тут — «щойно», про минулий факт: *salí* (або *había salido*). Subjuntivo був би лише про майбутнє: *apenas salga*."
+    },
+    {
+      "id": "time-clauses-extended-19",
+      "type": "fill",
+      "q": "El año pasado, antes de que ___ (nacer) su hija, Pablo dejó de fumar.",
+      "answer": [
+        "naciera",
+        "naciese"
+      ],
+      "why": "*Antes de que* завжди із subjuntivo; у розповіді про минуле — *naciera* (або *naciese*). *nació* тут помилкове, хоч дочка справді народилася."
+    },
+    {
+      "id": "time-clauses-extended-20",
+      "type": "fill",
+      "q": "El lunes pasado me prometieron que me avisarían cuando ___ (saber, ellos) algo.",
+      "answer": [
+        "supieran",
+        "supiesen",
+        "sepan"
+      ],
+      "why": "«Коли знатимуть» із погляду минулого — *supieran* або *supiesen*. Якщо новин ще чекають, можливе й *sepan*, але ніколи не *sabrían*."
+    },
+    {
+      "id": "time-clauses-extended-21",
+      "type": "order",
+      "words": [
+        "Nada",
+        "más",
+        "llegar",
+        "a",
+        "casa",
+        "encendí",
+        "la",
+        "tele"
+      ],
+      "answer": [
+        "Nada más llegar a casa encendí la tele",
+        "Encendí la tele nada más llegar a casa"
+      ],
+      "hint": "Щойно прийшовши додому, я ввімкнув телевізор.",
+      "why": "*Nada más* + інфінітив — «одразу після». Цей зворот може стояти на початку або в кінці."
+    },
+    {
+      "id": "time-clauses-extended-22",
+      "type": "order",
+      "words": [
+        "Avísame",
+        "tan",
+        "pronto",
+        "como",
+        "sepas",
+        "algo"
+      ],
+      "answer": [
+        "Avísame tan pronto como sepas algo",
+        "Tan pronto como sepas algo avísame"
+      ],
+      "hint": "Дай мені знати, щойно про щось дізнаєшся.",
+      "why": "Новина ще попереду, тому *sepas*. Частина з *tan pronto como* може стояти й першою."
+    },
+    {
+      "id": "time-clauses-extended-23",
+      "type": "order",
+      "words": [
+        "Cuanto",
+        "más",
+        "duermo",
+        "más",
+        "cansado",
+        "estoy"
+      ],
+      "answer": [
+        "Cuanto más duermo más cansado estoy",
+        "Estoy más cansado cuanto más duermo"
+      ],
+      "hint": "Що більше я сплю, то більше втомлений.",
+      "why": "Це звичка, тому обидва дієслова в indicativo: *duermo, estoy*. Українське «то» не перекладаємо."
+    },
+    {
+      "id": "time-clauses-extended-24",
+      "type": "order",
+      "words": [
+        "Una",
+        "vez",
+        "que",
+        "firmes",
+        "no",
+        "podrás",
+        "cambiar",
+        "nada"
+      ],
+      "answer": [
+        "Una vez que firmes no podrás cambiar nada",
+        "No podrás cambiar nada una vez que firmes"
+      ],
+      "hint": "Коли підпишеш, нічого не зможеш змінити.",
+      "why": "Після *una vez que* про майбутнє — subjuntivo *firmes*; futuro *podrás* лише в головній частині."
+    }
+  ]
+}

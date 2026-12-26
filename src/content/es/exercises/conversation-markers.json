@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "conversation-markers-1",
+      "type": "choice",
+      "q": "—¿Estás cansado? —¡___! Estoy perfectamente.",
+      "options": [
+        "Qué va",
+        "Desde luego",
+        "Claro que sí",
+        "Por supuesto"
+      ],
+      "answer": 0,
+      "why": "Друга фраза заперечує втому, тож потрібне «та де там» — *¡qué va!*. *Desde luego, claro que sí, por supuesto* означали б згоду."
+    },
+    {
+      "id": "conversation-markers-2",
+      "type": "choice",
+      "q": "—¿Me ayudas con las maletas? —___, ahora mismo voy.",
+      "options": [
+        "Qué va",
+        "Vale",
+        "Ni hablar",
+        "Anda ya"
+      ],
+      "answer": 1,
+      "why": "Людина погоджується й іде допомагати: *vale*, «гаразд». *Qué va, ni hablar, anda ya* — різні способи сказати «ні»."
+    },
+    {
+      "id": "conversation-markers-3",
+      "type": "choice",
+      "q": "¡___ que llevaba paraguas! Empezó a llover muchísimo.",
+      "options": [
+        "Ni hablar",
+        "Qué va",
+        "Menos mal",
+        "Anda ya"
+      ],
+      "answer": 2,
+      "why": "Полегшення «добре, що…» — *menos mal que* + indicativo. Решта висловів заперечують чужі слова й не приєднують речення з *que*."
+    },
+    {
+      "id": "conversation-markers-4",
+      "type": "choice",
+      "q": "En la calle, a una señora mayor: «___, perdone, ¿sabe dónde está la estación?»",
+      "options": [
+        "Oye",
+        "Oíd",
+        "Oigo",
+        "Oiga"
+      ],
+      "answer": 3,
+      "why": "Звертаємося на *usted* (*perdone, sabe*), тому *oiga*. *Oye* — до друга, *oíd* — до кількох друзів, *oigo* — «я чую»."
+    },
+    {
+      "id": "conversation-markers-5",
+      "type": "choice",
+      "q": "—¿Por qué llegas tan tarde? —___ había mucho tráfico.",
+      "options": [
+        "Es que",
+        "Ni hablar",
+        "Qué va",
+        "Vale ya"
+      ],
+      "answer": 0,
+      "why": "Пояснення або виправдання в розмові починає *es que*, «річ у тім, що». *Qué va* й *ni hablar* заперечують, а не пояснюють."
+    },
+    {
+      "id": "conversation-markers-6",
+      "type": "choice",
+      "q": "—¡Mañana me caso! —¡___! ¡Enhorabuena!",
+      "options": [
+        "Ni hablar",
+        "No me digas",
+        "Qué va",
+        "Vale ya"
+      ],
+      "answer": 1,
+      "why": "Радісний подив — *¡no me digas!*, «та невже!». *Ni hablar* і *qué va* заперечили б новину, а *vale ya* — «годі вже»."
+    },
+    {
+      "id": "conversation-markers-7",
+      "type": "choice",
+      "q": "«—Este piso es muy barato. —Ya, pero está muy lejos». Що тут означає ya?",
+      "options": [
+        "«вже»",
+        "«зараз»",
+        "«розумію, згоден»",
+        "«більше ні»"
+      ],
+      "answer": 2,
+      "why": "*Ya* у відповіді показує, що ви почули й визнаєте аргумент; далі *pero* вводить ваш. Значення «вже» тут немає, бо немає дії."
+    },
+    {
+      "id": "conversation-markers-8",
+      "type": "choice",
+      "q": "—¿Puedo conducir tu coche nuevo? —¡___! Tú no tienes carné.",
+      "options": [
+        "Por supuesto",
+        "Claro",
+        "Vale",
+        "Ni hablar"
+      ],
+      "answer": 3,
+      "why": "Рішуча відмова — *¡ni hablar!*, «і мови бути не може». Решта — дозвіл, а він суперечить другій фразі."
+    },
+    {
+      "id": "conversation-markers-9",
+      "type": "choice",
+      "q": "Perdimos el tren, no había taxis y empezó a llover; ___, que volvimos a casa a las tres.",
+      "options": [
+        "total",
+        "ni hablar",
+        "qué va",
+        "anda ya"
+      ],
+      "answer": 0,
+      "why": "Підсумок розповіді — *total, que*, «коротше». Інші вислови — це відповіді на чужі слова."
+    },
+    {
+      "id": "conversation-markers-10",
+      "type": "choice",
+      "q": "—¿Seguro que vienes? —¡Que sí, ___ voy!",
+      "options": [
+        "qué",
+        "que",
+        "de",
+        "lo"
+      ],
+      "answer": 1,
+      "why": "Нетерпляче повторення: *que sí, que voy*, «та йду, йду». *Qué* зі знаком наголосу — питальне слово."
+    },
+    {
+      "id": "conversation-markers-11",
+      "type": "choice",
+      "q": "—¿Puedo abrir la ventana? —___, hace mucho calor.",
+      "options": [
+        "Claro sí que",
+        "Que claro sí",
+        "Claro que sí",
+        "Sí que claro"
+      ],
+      "answer": 2,
+      "why": "«Звичайно» — *claro* або *claro que sí*, саме в такому порядку."
+    },
+    {
+      "id": "conversation-markers-12",
+      "type": "choice",
+      "q": "Hace un día precioso, ¿___?",
+      "options": [
+        "verdadero",
+        "vale",
+        "qué va",
+        "verdad"
+      ],
+      "answer": 3,
+      "why": "Чекаємо, що співрозмовник підтвердить: *¿verdad?*, «правда ж?». *¿Vale?* просить згоди на пропозицію, а тут пропозиції немає; *verdadero* — «справжній»."
+    },
+    {
+      "id": "conversation-markers-13",
+      "type": "choice",
+      "q": "Оберіть речення з правильною пунктуацією.",
+      "options": [
+        "Bueno, nos vamos ya.",
+        "Bueno nos, vamos ya.",
+        "Bueno nos vamos, ya.",
+        "Bueno nos vamos ya,"
+      ],
+      "answer": 0,
+      "why": "Розмовне слово на початку репліки відділяє кома: *Bueno, nos vamos ya*. *Nos* від дієслова комою не відділяють."
+    },
+    {
+      "id": "conversation-markers-14",
+      "type": "choice",
+      "q": "Ana питає подругу Марту, чи та прийде. Марта: «Hombre, claro que voy». Що тут означає hombre?",
+      "options": [
+        "Марта називає Ану чоловіком",
+        "вигук «та ну, звісно»",
+        "Марта кличе свого чоловіка",
+        "Марта говорить про якогось чоловіка"
+      ],
+      "answer": 1,
+      "why": "*Hombre* на початку репліки — вигук, його кажуть і чоловікам, і жінкам. Зі словом «чоловік» він тут уже не пов'язаний."
+    },
+    {
+      "id": "conversation-markers-15",
+      "type": "fill",
+      "q": "—¿Te ha costado mucho? —¡Qué ___! Estaba de rebajas.",
+      "answer": [
+        "va"
+      ],
+      "why": "«Та де там!» — сталий вислів *¡qué va!*. Знижки показують, що відповідь — «ні»."
+    },
+    {
+      "id": "conversation-markers-16",
+      "type": "fill",
+      "q": "Menos mal que ayer ___ (llegar, vosotros) a tiempo.",
+      "answer": [
+        "llegasteis"
+      ],
+      "why": "Після *menos mal que* — indicativo, бо це факт. *Ayer* просить indefinido: *llegasteis*."
+    },
+    {
+      "id": "conversation-markers-17",
+      "type": "fill",
+      "q": "No puedo salir esta noche; ___ que mañana tengo un examen.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(«річ у тім, що»)",
+      "why": "Виправдання вводить *es que*. Форма *es* тут не змінюється."
+    },
+    {
+      "id": "conversation-markers-18",
+      "type": "fill",
+      "q": "—¿Me prestas mil euros? —¡___ hablar! No tengo ni cien.",
+      "answer": [
+        "Ni"
+      ],
+      "why": "Рішуча відмова — *¡ni hablar!*, завжди з інфінітивом."
+    },
+    {
+      "id": "conversation-markers-19",
+      "type": "fill",
+      "q": "A ___, ¿qué te duele?",
+      "answer": [
+        "ver"
+      ],
+      "hint": "(«ану, подивімося»)",
+      "why": "*A ver* — «ану, ну ж бо». Воно звучить так само, як *haber*, але пишеться двома словами."
+    },
+    {
+      "id": "conversation-markers-20",
+      "type": "fill",
+      "q": "___ (oír, usted), señora, ¿es suyo este bolso?",
+      "answer": [
+        "Oiga"
+      ],
+      "why": "Привертаємо увагу незнайомої людини на *usted*: *oiga*. Другові сказали б *oye*."
+    },
+    {
+      "id": "conversation-markers-21",
+      "type": "fill",
+      "q": "No me ha llamado, o ___, no quiere venir.",
+      "answer": [
+        "sea"
+      ],
+      "hint": "(«тобто»)",
+      "why": "«Тобто» в розмові — *o sea*, окремо, два слова. Офіційніше — *es decir*."
+    },
+    {
+      "id": "conversation-markers-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "que",
+        "no",
+        "me",
+        "apetece",
+        "salir"
+      ],
+      "answer": [
+        "Es que no me apetece salir",
+        "Es que salir no me apetece",
+        "Salir es que no me apetece"
+      ],
+      "hint": "Та просто мені не хочеться виходити.",
+      "why": "*Es que* виправдовує й найчастіше починає репліку: далі йде звичайне речення в indicativo."
+    },
+    {
+      "id": "conversation-markers-23",
+      "type": "order",
+      "words": [
+        "Menos",
+        "mal",
+        "que",
+        "has",
+        "venido"
+      ],
+      "answer": [
+        "Menos mal que has venido"
+      ],
+      "hint": "Добре, що ти прийшов.",
+      "why": "*Menos mal que* + indicativo: *has venido*. Subjuntivo тут не потрібен, на відміну від *me alegro de que hayas venido*."
+    },
+    {
+      "id": "conversation-markers-24",
+      "type": "order",
+      "words": [
+        "Oye",
+        "me",
+        "dejas",
+        "tu",
+        "móvil"
+      ],
+      "answer": [
+        "Oye, me dejas tu móvil",
+        "Me dejas tu móvil, oye"
+      ],
+      "hint": "Слухай, позичиш мені свій телефон?",
+      "why": "*Oye* привертає увагу друга й відділяється комою; найчастіше воно стоїть на початку."
+    },
+    {
+      "id": "conversation-markers-25",
+      "type": "order",
+      "words": [
+        "Que",
+        "sí",
+        "que",
+        "voy",
+        "contigo"
+      ],
+      "answer": [
+        "Que sí, que voy contigo",
+        "Que voy contigo, que sí"
+      ],
+      "hint": "Та йду, йду з тобою!",
+      "why": "*Que* на початку кожної частини показує, що ви повторюєте вже сказане."
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "como-si-1",
+      "type": "choice",
+      "q": "Habla del tema como si lo ___ todo.",
+      "options": [
+        "supiera",
+        "sabe",
+        "sepa",
+        "sabría"
+      ],
+      "answer": 0,
+      "why": "Після *como si* лише минулі форми subjuntivo; дія одночасна, тому imperfecto — *supiera*. Presente *sabe*, *sepa* й condicional *sabría* тут неможливі."
+    },
+    {
+      "id": "como-si-2",
+      "type": "choice",
+      "q": "Entró pálida, como si ___ un fantasma en la escalera.",
+      "options": [
+        "haya visto",
+        "hubiera visto",
+        "vea",
+        "había visto"
+      ],
+      "answer": 1,
+      "why": "Вона нібито побачила привида ще до того, як зайшла, отже дія раніша: pluscuamperfecto de subjuntivo — *hubiera visto*. *haya visto* і *vea* не стоять після *como si*, а *había visto* — indicativo."
+    },
+    {
+      "id": "como-si-3",
+      "type": "choice",
+      "q": "Cuida a ese perro como si ___ su hijo.",
+      "options": [
+        "sea",
+        "es",
+        "fuera",
+        "sería"
+      ],
+      "answer": 2,
+      "why": "Собака — не син, це уявне порівняння: *como si fuera*. Presente *sea* чи *es* після *como si* неможливий, хоч головне дієслово в presente."
+    },
+    {
+      "id": "como-si-4",
+      "type": "choice",
+      "q": "Mañana te recibirán como si ___ de la familia.",
+      "options": [
+        "seas",
+        "serás",
+        "eres",
+        "fueras"
+      ],
+      "answer": 3,
+      "why": "Головне дієслово в майбутньому, але після *como si* це не важить: однаково imperfecto de subjuntivo — *fueras*."
+    },
+    {
+      "id": "como-si-5",
+      "type": "choice",
+      "q": "Me duele la espalda como si ayer ___ diez horas cargando cajas.",
+      "options": [
+        "hubiera estado",
+        "estaría",
+        "esté",
+        "he estado"
+      ],
+      "answer": 0,
+      "why": "*Ayer* показує, що уявна дія раніша, тому *hubiera estado*. *he estado* — indicativo, про справжній факт; *estaría* після *como si* не вживають."
+    },
+    {
+      "id": "como-si-6",
+      "type": "choice",
+      "q": "¡___ fueras mi padre para hablarme así!",
+      "options": [
+        "Como",
+        "Ni que",
+        "Que",
+        "Quién"
+      ],
+      "answer": 1,
+      "why": "Вигук-докір «можна подумати, ти мій батько!» — *ni que* + imperfecto de subjuntivo. *Como* без *si* уявного порівняння не дає, а *quién* потребує третьої особи."
+    },
+    {
+      "id": "como-si-7",
+      "type": "choice",
+      "q": "Mira qué nubes: ___ va a llover.",
+      "options": [
+        "como si",
+        "ni que",
+        "parece que",
+        "igual que si"
+      ],
+      "answer": 2,
+      "why": "Дощ цілком можливий, це здогад: *parece que* + indicativo *va*. *Como si*, *igual que si* і *ni que* говорять про уявне й потребують форми *fuera*."
+    },
+    {
+      "id": "como-si-8",
+      "type": "choice",
+      "q": "Se cayó de la bici, se levantó y siguió ___.",
+      "options": [
+        "como nada",
+        "si nada",
+        "como que nada",
+        "como si nada"
+      ],
+      "answer": 3,
+      "why": "Сталий вислів «ніби нічого не сталося» — *como si nada*, без дієслова. Без *si* він не існує."
+    },
+    {
+      "id": "como-si-9",
+      "type": "choice",
+      "q": "Як сказати «Він поводиться, ніби він начальник» (насправді це не так)?",
+      "options": [
+        "Se comporta como si fuera el jefe.",
+        "Se comporta como si es el jefe.",
+        "Se comporta como si sería el jefe.",
+        "Se comporta como si sea el jefe."
+      ],
+      "answer": 0,
+      "why": "Уявне порівняння: *como si* + imperfecto de subjuntivo — *fuera*. Ні presente (*es*, *sea*), ні condicional (*sería*) після *como si* не ставлять."
+    },
+    {
+      "id": "como-si-10",
+      "type": "choice",
+      "q": "Ana no ha venido y no contesta: ___ enferma.",
+      "options": [
+        "como si estuviera",
+        "parece que está",
+        "ni que estuviera",
+        "igual que si está"
+      ],
+      "answer": 1,
+      "why": "Ана справді може бути хвора — це припущення, а не гра уяви: *parece que está*. *como si estuviera enferma* описує того, хто насправді здоровий."
+    },
+    {
+      "id": "como-si-11",
+      "type": "choice",
+      "q": "¡Te lo advierto! Como no me ___ la verdad, me enfado.",
+      "options": [
+        "dijeras",
+        "decir",
+        "digas",
+        "dirías"
+      ],
+      "answer": 2,
+      "why": "Тут немає *si*: це погроза *como* + presente de subjuntivo — *digas*. *dijeras* було б після *como si*, а це вже порівняння, а не умова."
+    },
+    {
+      "id": "como-si-12",
+      "type": "choice",
+      "q": "En la fiesta Carlos bailaba ___ nadie lo estuviera mirando.",
+      "options": [
+        "parece que",
+        "ni que",
+        "si",
+        "como si"
+      ],
+      "answer": 3,
+      "why": "Танцював так, ніби ніхто не дивиться: *como si* + *estuviera*. Саме *si* поставило б умову, а *ni que* починає окремий вигук."
+    },
+    {
+      "id": "como-si-13",
+      "type": "choice",
+      "q": "¿Todavía no estás listo? ¡Ni que ___ a una boda!",
+      "options": [
+        "fuéramos",
+        "vamos",
+        "vayamos",
+        "iremos"
+      ],
+      "answer": 0,
+      "why": "*Ni que* вимагає тих самих форм, що й *como si*: *fuéramos*. Presente *vamos*, *vayamos* і futuro тут не годяться."
+    },
+    {
+      "id": "como-si-14",
+      "type": "fill",
+      "q": "Me hablas como si yo ___ (ser) un niño pequeño.",
+      "answer": [
+        "fuera",
+        "fuese"
+      ],
+      "why": "*Como si* + imperfecto de subjuntivo, бо дії одночасні: *fuera* або *fuese*. Час *hablas* на вибір не впливає."
+    },
+    {
+      "id": "como-si-15",
+      "type": "fill",
+      "q": "Pablo gasta dinero como si ___ (tener) un banco en casa.",
+      "answer": [
+        "tuviera",
+        "tuviese"
+      ],
+      "why": "Банку вдома немає — це уявна картина, одночасна з *gasta*: *tuviera* або *tuviese*."
+    },
+    {
+      "id": "como-si-16",
+      "type": "fill",
+      "q": "Estoy agotado, como si anoche no ___ (yo, dormir) nada, y dormí diez horas.",
+      "answer": [
+        "hubiera dormido",
+        "hubiese dormido"
+      ],
+      "why": "*Anoche* — раніше, ніж *estoy agotado*, тому pluscuamperfecto de subjuntivo: *hubiera dormido* (або *hubiese dormido*)."
+    },
+    {
+      "id": "como-si-17",
+      "type": "fill",
+      "q": "Era su primer encuentro, pero se saludaron como si ya ___ (conocerse).",
+      "answer": [
+        "se conocieran",
+        "se conociesen",
+        "se hubieran conocido",
+        "se hubiesen conocido"
+      ],
+      "why": "Вони не були знайомі, тож це уявне: *como si ya se conocieran*. З наголосом на попередній зустрічі можливе й *se hubieran conocido*."
+    },
+    {
+      "id": "como-si-18",
+      "type": "fill",
+      "q": "Actúa ___ si no le importara nadie.",
+      "answer": [
+        "como"
+      ],
+      "why": "«Ніби» — два слова: *como si*. Після них *importara*, imperfecto de subjuntivo."
+    },
+    {
+      "id": "como-si-19",
+      "type": "fill",
+      "q": "Nunca me preguntas nada: es como si no te ___ (importar) mis problemas.",
+      "answer": [
+        "importaran",
+        "importasen"
+      ],
+      "why": "Після *como si* — imperfecto de subjuntivo. Підмет — *mis problemas*, тому множина: *importaran* або *importasen*."
+    },
+    {
+      "id": "como-si-20",
+      "type": "fill",
+      "q": "¿Mil euros por un bolso? ¡Ni que ___ (ser) de oro!",
+      "answer": [
+        "fuera",
+        "fuese"
+      ],
+      "why": "Вигук *ni que* («можна подумати, що…») має ті самі форми, що й *como si*: *fuera* або *fuese*."
+    },
+    {
+      "id": "como-si-21",
+      "type": "fill",
+      "q": "___ que va a nevar: hace muchísimo frío.",
+      "answer": [
+        "Parece"
+      ],
+      "hint": "(здається)",
+      "why": "Сніг справді можливий, це враження, а не уявне порівняння: *parece que* + indicativo *va*."
+    },
+    {
+      "id": "como-si-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "trata",
+        "como",
+        "si",
+        "fuera",
+        "su",
+        "hija"
+      ],
+      "answer": [
+        "Me trata como si fuera su hija"
+      ],
+      "hint": "Вона ставиться до мене, ніби я її донька.",
+      "why": "*Como si* + *fuera*: порівняння уявне, а дії одночасні."
+    },
+    {
+      "id": "como-si-23",
+      "type": "order",
+      "words": [
+        "Habla",
+        "español",
+        "como",
+        "si",
+        "hubiera",
+        "nacido",
+        "en",
+        "Sevilla"
+      ],
+      "answer": [
+        "Habla español como si hubiera nacido en Sevilla"
+      ],
+      "hint": "Він говорить іспанською, ніби народився в Севільї.",
+      "why": "Народження — раніша дія, тому *hubiera nacido*, pluscuamperfecto de subjuntivo."
+    },
+    {
+      "id": "como-si-24",
+      "type": "order",
+      "words": [
+        "Entró",
+        "en",
+        "casa",
+        "como",
+        "si",
+        "no",
+        "hubiera",
+        "pasado",
+        "nada"
+      ],
+      "answer": [
+        "Entró en casa como si no hubiera pasado nada",
+        "Como si no hubiera pasado nada, entró en casa"
+      ],
+      "hint": "Він зайшов додому, ніби нічого не сталося.",
+      "why": "Те, що «сталося», було раніше, тому *hubiera pasado*. Після *no* і дієслова *nada* лишається — подвійне заперечення нормальне."
+    },
+    {
+      "id": "como-si-25",
+      "type": "order",
+      "words": [
+        "Ni",
+        "que",
+        "fuera",
+        "tan",
+        "difícil"
+      ],
+      "answer": [
+        "Ni que fuera tan difícil"
+      ],
+      "hint": "Можна подумати, це так важко!",
+      "why": "*Ni que* + imperfecto de subjuntivo — розмовний вигук-докір: насправді це не важко."
+    }
+  ]
+}

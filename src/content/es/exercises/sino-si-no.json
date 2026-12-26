@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "id": "sino-si-no-1",
+      "type": "choice",
+      "q": "Hoy no es lunes, ___ martes.",
+      "options": [
+        "sino",
+        "si no",
+        "pero",
+        "sino que"
+      ],
+      "answer": 0,
+      "why": "Виправляємо: не понеділок, а вівторок — *sino*, одним словом. *Sino que* потребує дієслова, а *si no* означає «якщо не»."
+    },
+    {
+      "id": "sino-si-no-2",
+      "type": "choice",
+      "q": "___ estudias, no aprobarás.",
+      "options": [
+        "Sino",
+        "Si no",
+        "Sino que",
+        "Pero"
+      ],
+      "answer": 1,
+      "why": "«Якщо не вчитимешся» — умова: *si* + *no*, двома словами. Перевірка: *Si tú no estudias* — підмет вставляється."
+    },
+    {
+      "id": "sino-si-no-3",
+      "type": "choice",
+      "q": "Pablo no llamó, ___ mandó un mensaje.",
+      "options": [
+        "sino",
+        "si no",
+        "sino que",
+        "si no que"
+      ],
+      "answer": 2,
+      "why": "Не подзвонив, а написав: заміна, а далі особове дієслово *mandó*, тому *sino que*. Саме *sino* стоїть перед іменником чи інфінітивом."
+    },
+    {
+      "id": "sino-si-no-4",
+      "type": "choice",
+      "q": "El piso no es barato, ___ me gusta mucho.",
+      "options": [
+        "sino",
+        "sino que",
+        "si no",
+        "pero"
+      ],
+      "answer": 3,
+      "why": "Обидві думки правдиві: і недешевий, і подобається. Ми додаємо, а не замінюємо, тому *pero*. *Sino* пояснило б, який він насправді: *sino caro*."
+    },
+    {
+      "id": "sino-si-no-5",
+      "type": "choice",
+      "q": "Date prisa; ___, llegaremos tarde.",
+      "options": [
+        "si no",
+        "sino",
+        "sino que",
+        "pero"
+      ],
+      "answer": 0,
+      "why": "«Інакше запізнимося» — *si no*, двома словами: це скорочене «якщо не поквапишся». Після нього ставимо кому."
+    },
+    {
+      "id": "sino-si-no-6",
+      "type": "choice",
+      "q": "No solo habla francés, ___ también alemán.",
+      "options": [
+        "si no",
+        "sino",
+        "pero",
+        "y"
+      ],
+      "answer": 1,
+      "why": "Пара «не лише…, а й…» — *no solo… sino también*, *sino* одним словом. *Pero* в цій парі не вживають."
+    },
+    {
+      "id": "sino-si-no-7",
+      "type": "choice",
+      "q": "Mi hermano no solo cocina bien, ___ además friega los platos.",
+      "options": [
+        "si no que",
+        "pero que",
+        "sino que",
+        "y que"
+      ],
+      "answer": 2,
+      "why": "«Не лише…, а ще й» перед дієсловом *friega* — *sino que además*. *Sino* пишемо разом, бо умови «якщо не» тут немає."
+    },
+    {
+      "id": "sino-si-no-8",
+      "type": "choice",
+      "q": "Nadie ___ tú sabe la verdad.",
+      "options": [
+        "si no",
+        "pero",
+        "y",
+        "sino"
+      ],
+      "answer": 3,
+      "why": "Книжне *sino* зі значенням «крім»: ніхто, крім тебе. Пишеться одним словом, бо це не умова."
+    },
+    {
+      "id": "sino-si-no-9",
+      "type": "choice",
+      "q": "У якому реченні потрібне si no (двома словами)?",
+      "options": [
+        "… te gusta, lo cambiamos.",
+        "No fui yo, … Carlos.",
+        "No quiero carne, … pescado.",
+        "No trabaja, … que estudia."
+      ],
+      "answer": 0,
+      "why": "*Si no te gusta* — «якщо тобі не подобається», умова. В інших реченнях є «не…, а…», тобто *sino* (перед дієсловом *sino que*)."
+    },
+    {
+      "id": "sino-si-no-10",
+      "type": "choice",
+      "q": "Yo soy de Sevilla ___ ella es de Bilbao.",
+      "options": [
+        "sino",
+        "y",
+        "si no",
+        "sino que"
+      ],
+      "answer": 1,
+      "why": "Українське «а» тут просто порівнює: заперечення немає, тому *y*. *Sino* можливе лише після «не»."
+    },
+    {
+      "id": "sino-si-no-11",
+      "type": "choice",
+      "q": "Marta no está en casa, ___ podemos esperarla aquí.",
+      "options": [
+        "sino",
+        "sino que",
+        "pero",
+        "si no"
+      ],
+      "answer": 2,
+      "why": "«Але можемо почекати» — нова думка, а не виправлення: *pero*. *Sino que* замінило б перше твердження, а Марти справді немає."
+    },
+    {
+      "id": "sino-si-no-12",
+      "type": "choice",
+      "q": "Як сказати «Він не подзвонив, а прийшов»?",
+      "options": [
+        "No llamó, si no que vino.",
+        "No llamó, sino vino.",
+        "No llamó, si no vino.",
+        "No llamó, sino que vino."
+      ],
+      "answer": 3,
+      "why": "Заміна дії перед особовим дієсловом — *sino que vino*. *Si no vino* означало б «якщо не прийшов»."
+    },
+    {
+      "id": "sino-si-no-13",
+      "type": "choice",
+      "q": "Últimamente no hace ___ quejarse.",
+      "options": [
+        "sino",
+        "si no",
+        "pero",
+        "y"
+      ],
+      "answer": 0,
+      "why": "*No hace sino* + інфінітив — «тільки й робить, що»; те саме, що *no hace más que quejarse*. Це *sino*, одним словом."
+    },
+    {
+      "id": "sino-si-no-14",
+      "type": "fill",
+      "q": "Compra pan; ___, no podremos hacer bocadillos.",
+      "answer": [
+        "si no"
+      ],
+      "strict": true,
+      "hint": "(sino чи si no?)",
+      "why": "«Інакше» — *si no*, двома словами: якщо не купиш. Тут рахується саме написання."
+    },
+    {
+      "id": "sino-si-no-15",
+      "type": "fill",
+      "q": "No quiero vino, ___ agua.",
+      "answer": [
+        "sino"
+      ],
+      "strict": true,
+      "hint": "(sino чи si no?)",
+      "why": "«Не вино, а воду» — заміна, *sino* одним словом. Тут рахується саме написання."
+    },
+    {
+      "id": "sino-si-no-16",
+      "type": "fill",
+      "q": "Te esperaré, pero ___ llegas a las ocho, me iré.",
+      "answer": [
+        "si no"
+      ],
+      "strict": true,
+      "hint": "(sino чи si no?)",
+      "why": "«Якщо не прийдеш» — умова: *si no*. Підмет вставляється: *si tú no llegas*."
+    },
+    {
+      "id": "sino-si-no-17",
+      "type": "fill",
+      "q": "El problema no es el dinero, ___ el tiempo.",
+      "answer": [
+        "sino"
+      ],
+      "strict": true,
+      "hint": "(sino чи si no?)",
+      "why": "«Не гроші, а час»: перше відкидаємо, друге ставимо на його місце — *sino*."
+    },
+    {
+      "id": "sino-si-no-18",
+      "type": "fill",
+      "q": "Dime qué te pasa, porque ___ me lo cuentas, no puedo ayudarte.",
+      "answer": [
+        "si no"
+      ],
+      "strict": true,
+      "hint": "(sino чи si no?)",
+      "why": "«Якщо не розкажеш» — умова, двома словами. Перевірка: *si tú no me lo cuentas*."
+    },
+    {
+      "id": "sino-si-no-19",
+      "type": "fill",
+      "q": "No compró el coche, sino ___ lo alquiló.",
+      "answer": [
+        "que"
+      ],
+      "hint": "(одне слово)",
+      "why": "Далі особове дієслово *alquiló*, тому *sino que*: «не купив, а орендував»."
+    },
+    {
+      "id": "sino-si-no-20",
+      "type": "fill",
+      "q": "Mis padres no viven en Madrid, ___ en un pueblo cercano.",
+      "answer": [
+        "sino"
+      ],
+      "strict": true,
+      "hint": "(sino чи si no?)",
+      "why": "«Не в Мадриді, а в селі поблизу» — виправлення, *sino* одним словом."
+    },
+    {
+      "id": "sino-si-no-21",
+      "type": "fill",
+      "q": "No tengo coche, ___ tengo una bici muy buena.",
+      "answer": [
+        "pero"
+      ],
+      "hint": "(але)",
+      "why": "Перше лишається правдою, друге додається: *pero*. Замість машини велосипед не «виправляє» сказаного, тож *sino* не годиться."
+    },
+    {
+      "id": "sino-si-no-22",
+      "type": "order",
+      "words": [
+        "No",
+        "es",
+        "médico",
+        "sino",
+        "enfermero"
+      ],
+      "answer": [
+        "No es médico, sino enfermero"
+      ],
+      "hint": "Він не лікар, а медбрат.",
+      "why": "Після «не» замінюємо одну професію іншою: *sino*."
+    },
+    {
+      "id": "sino-si-no-23",
+      "type": "order",
+      "words": [
+        "No",
+        "solo",
+        "canta",
+        "sino",
+        "que",
+        "también",
+        "baila"
+      ],
+      "answer": [
+        "No solo canta, sino que también baila",
+        "No solo canta, sino que baila también"
+      ],
+      "hint": "Вона не лише співає, а й танцює.",
+      "why": "*No solo… sino que también*: *que* потрібне перед дієсловом *baila*."
+    },
+    {
+      "id": "sino-si-no-24",
+      "type": "order",
+      "words": [
+        "Si",
+        "no",
+        "tienes",
+        "prisa",
+        "podemos",
+        "tomar",
+        "un",
+        "café"
+      ],
+      "answer": [
+        "Si no tienes prisa, podemos tomar un café",
+        "Podemos tomar un café si no tienes prisa"
+      ],
+      "hint": "Якщо не поспішаєш, можемо випити кави.",
+      "why": "Умова «якщо не» — *si no*; вона може стояти першою або другою."
+    },
+    {
+      "id": "sino-si-no-25",
+      "type": "order",
+      "words": [
+        "No",
+        "lo",
+        "tiró",
+        "sino",
+        "que",
+        "lo",
+        "regaló"
+      ],
+      "answer": [
+        "No lo tiró, sino que lo regaló"
+      ],
+      "hint": "Він цього не викинув, а подарував.",
+      "why": "Заміна дії: *sino que* + особове дієслово *regaló*."
+    }
+  ]
+}

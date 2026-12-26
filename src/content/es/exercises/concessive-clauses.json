@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "id": "concessive-clauses-1",
+      "type": "choice",
+      "q": "Aunque me lo ___ de rodillas, no volvería con él.",
+      "options": [
+        "pidiera",
+        "pediría",
+        "pide",
+        "pedirá"
+      ],
+      "answer": 0,
+      "why": "«Навіть якби попросив» — уявна перешкода, а далі condicional *volvería*: *aunque* + imperfecto de subjuntivo *pidiera*. *pediría* — калька з українського «б»."
+    },
+    {
+      "id": "concessive-clauses-2",
+      "type": "choice",
+      "q": "Aunque el piso ___ más barato, no lo habríamos comprado.",
+      "options": [
+        "habría sido",
+        "hubiera sido",
+        "sea",
+        "ha sido"
+      ],
+      "answer": 1,
+      "why": "*No lo habríamos comprado* показує нездійснене минуле, тому *aunque* + pluscuamperfecto de subjuntivo: *hubiera sido*. *habría sido* стоїть у частині з результатом, а не після *aunque*."
+    },
+    {
+      "id": "concessive-clauses-3",
+      "type": "choice",
+      "q": "Por ___ caro que sea, quiero ese piso.",
+      "options": [
+        "mucho",
+        "tan",
+        "muy",
+        "tanto"
+      ],
+      "answer": 2,
+      "why": "Перед прикметником — *por muy… que*. *Mucho* стоїть перед іменником або самостійно з дієсловом: *por mucho dinero que cueste*, *por mucho que cueste*."
+    },
+    {
+      "id": "concessive-clauses-4",
+      "type": "choice",
+      "q": "Por ___ paciencia que tenga, un día se cansará.",
+      "options": [
+        "mucho",
+        "muy",
+        "tanta",
+        "mucha"
+      ],
+      "answer": 3,
+      "why": "*Paciencia* — іменник жіночого роду, тому *por mucha… que*: слово узгоджується. *Muy* — лише для прикметників і прислівників."
+    },
+    {
+      "id": "concessive-clauses-5",
+      "type": "choice",
+      "q": "Por más que ___ la puerta, ahora mismo no consigo abrirla.",
+      "options": [
+        "empujo",
+        "empujar",
+        "empujando",
+        "empujaría"
+      ],
+      "answer": 0,
+      "why": "Після *por más que* — особове дієслово. Я справді зараз штовхаю двері, це факт: indicativo *empujo*. Інфінітив, gerundio й condicional тут не підходять."
+    },
+    {
+      "id": "concessive-clauses-6",
+      "type": "choice",
+      "q": "___ sabiendo que era peligroso, siguió adelante.",
+      "options": [
+        "Aún",
+        "Aun",
+        "A pesar de",
+        "Pese a"
+      ],
+      "answer": 1,
+      "why": "«Навіть знаючи» — *aun* + gerundio, без знака наголосу. *Aún* — «ще»; після *a pesar de* і *pese a* стоїть інфінітив: *a pesar de saber*."
+    },
+    {
+      "id": "concessive-clauses-7",
+      "type": "choice",
+      "q": "Con ___ lista que es Marta, no entiendo cómo suspendió.",
+      "options": [
+        "la",
+        "el",
+        "lo",
+        "que"
+      ],
+      "answer": 2,
+      "why": "Зворот *con lo* + прикметник + *que*: *lo* незмінне, хоч *lista* жіночого роду. *La lista* — це «список»."
+    },
+    {
+      "id": "concessive-clauses-8",
+      "type": "choice",
+      "q": "Con lo ___ que canta, nunca ha querido subir a un escenario.",
+      "options": [
+        "bueno",
+        "buena",
+        "mejor",
+        "bien"
+      ],
+      "answer": 3,
+      "why": "*Canta* — дієслово, тож потрібен прислівник: *con lo bien que canta*. *Buena* описує людину: *con lo buena que es*."
+    },
+    {
+      "id": "concessive-clauses-9",
+      "type": "choice",
+      "q": "___ la lluvia, el concierto no se canceló.",
+      "options": [
+        "Pese a",
+        "Pese a que",
+        "Aunque",
+        "Por más que"
+      ],
+      "answer": 0,
+      "why": "Далі іменник *la lluvia*, тому *pese a* (= *a pesar de*). Решта потребує дієслова: *aunque llovía*, *pese a que llovía*."
+    },
+    {
+      "id": "concessive-clauses-10",
+      "type": "choice",
+      "q": "___ no tenía experiencia, consiguió el trabajo.",
+      "options": [
+        "A pesar de",
+        "A pesar de que",
+        "Pese a",
+        "Aun"
+      ],
+      "answer": 1,
+      "why": "Далі особове дієслово *tenía*, тому потрібне *que*: *a pesar de que*. Без *que* був би інфінітив: *a pesar de no tener experiencia*; *aun* стоїть із gerundio."
+    },
+    {
+      "id": "concessive-clauses-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Aunque estaba cansada, pero terminó el informe.",
+        "Por muy estaba cansada, terminó el informe.",
+        "Aunque estaba cansada, terminó el informe.",
+        "Aun estaba cansada, terminó el informe."
+      ],
+      "answer": 2,
+      "why": "*Aunque* вже містить «хоча», тож *pero* зайве. *Por muy* потребує *que* (*por muy cansada que estuviera*), а *aun* — gerundio (*aun estando cansada*)."
+    },
+    {
+      "id": "concessive-clauses-12",
+      "type": "choice",
+      "q": "«Será muy simpático, pero a mí no me lo parece». Що означає тут будова з Será?",
+      "options": [
+        "Він стане симпатичним згодом.",
+        "Він симпатичний, і я з цим згоден.",
+        "Він мусить бути симпатичнішим.",
+        "Може, він і симпатичний, але я так не вважаю."
+      ],
+      "answer": 3,
+      "why": "Futuro тут — поступка, а не майбутнє: «може, й так, але…». Після нього природно йде *pero* з власною думкою."
+    },
+    {
+      "id": "concessive-clauses-13",
+      "type": "choice",
+      "q": "No te lo diré por mucho que ___.",
+      "options": [
+        "insistas",
+        "insistirás",
+        "insistir",
+        "insistirías"
+      ],
+      "answer": 0,
+      "why": "«Скільки не наполягай» — ще невідоме, тому *por mucho que* + subjuntivo: *insistas*. Futuro й condicional після цього звороту не ставимо."
+    },
+    {
+      "id": "concessive-clauses-14",
+      "type": "choice",
+      "q": "Las ventas subieron en verano, ___ los beneficios no crecieron.",
+      "options": [
+        "aun",
+        "si bien",
+        "pese a",
+        "a pesar de"
+      ],
+      "answer": 1,
+      "why": "*Si bien* — книжне «хоча» перед реченням з дієсловом в indicativo. *Pese a* і *a pesar de* без *que* стоять перед іменником чи інфінітивом, *aun* — перед gerundio."
+    },
+    {
+      "id": "concessive-clauses-15",
+      "type": "fill",
+      "q": "Aunque ___ (yo, tener) dinero, que no lo tengo, no me compraría ese coche.",
+      "answer": [
+        "tuviera",
+        "tuviese"
+      ],
+      "why": "*Que no lo tengo* — перешкода уявна: «навіть якби мав». *Aunque* + imperfecto de subjuntivo: *tuviera* або *tuviese*."
+    },
+    {
+      "id": "concessive-clauses-16",
+      "type": "fill",
+      "q": "Por muy tarde que ___ (tú, llegar) esta noche, llámame.",
+      "answer": [
+        "llegues"
+      ],
+      "why": "«Хоч би як пізно ти прийшов» — ще невідоме, тому subjuntivo: *llegues* (з *u* перед *e*)."
+    },
+    {
+      "id": "concessive-clauses-17",
+      "type": "fill",
+      "q": "Aun ___ (estar) enferma, Lucía fue a trabajar ayer.",
+      "answer": [
+        "estando"
+      ],
+      "why": "*Aun* + gerundio — «навіть хвора»: *aun estando enferma*. Інфінітив був би після *a pesar de*."
+    },
+    {
+      "id": "concessive-clauses-18",
+      "type": "fill",
+      "q": "Con lo cansado que ___ (yo, estar) ayer, no sé cómo llegué a casa.",
+      "answer": [
+        "estaba"
+      ],
+      "why": "*Con lo… que* називає факт, тому indicativo; стан у минулому — imperfecto *estaba*."
+    },
+    {
+      "id": "concessive-clauses-19",
+      "type": "fill",
+      "q": "Por ___ que lo intento, no consigo dormirme.",
+      "answer": [
+        "más",
+        "mucho"
+      ],
+      "hint": "(скільки не…)",
+      "why": "Підсилюємо дієслово: *por más que* або *por mucho que*. *Muy* потребувало б прикметника чи прислівника."
+    },
+    {
+      "id": "concessive-clauses-20",
+      "type": "fill",
+      "q": "Ayer llovió todo el día. Pero aunque no ___ (llover), no habríamos salido: estábamos agotados.",
+      "answer": [
+        "hubiera llovido",
+        "hubiese llovido"
+      ],
+      "why": "Насправді дощ був, тож «навіть якби не було» — нездійснене минуле: *aunque* + *hubiera llovido* або *hubiese llovido*, далі *habríamos salido*."
+    },
+    {
+      "id": "concessive-clauses-21",
+      "type": "fill",
+      "q": "Pese ___ que era domingo, había mucho tráfico.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(одне слово)",
+      "why": "*Pese* завжди з *a*: *pese a que* + дієслово, *pese a* + іменник."
+    },
+    {
+      "id": "concessive-clauses-22",
+      "type": "order",
+      "words": [
+        "Por",
+        "más",
+        "que",
+        "lo",
+        "intento",
+        "no",
+        "me",
+        "sale"
+      ],
+      "answer": [
+        "Por más que lo intento, no me sale",
+        "No me sale por más que lo intento"
+      ],
+      "hint": "Скільки не намагаюся, у мене не виходить.",
+      "why": "Факт, тому *por más que* + indicativo *intento*. Українське «не» після «скільки» не перекладаємо."
+    },
+    {
+      "id": "concessive-clauses-23",
+      "type": "order",
+      "words": [
+        "Por",
+        "muy",
+        "caro",
+        "que",
+        "sea",
+        "lo",
+        "compraré"
+      ],
+      "answer": [
+        "Por muy caro que sea, lo compraré",
+        "Lo compraré por muy caro que sea"
+      ],
+      "hint": "Хоч би яке воно дороге було, я куплю.",
+      "why": "*Por muy* + прикметник + *que* + subjuntivo: ціна ще невідома."
+    },
+    {
+      "id": "concessive-clauses-24",
+      "type": "order",
+      "words": [
+        "Con",
+        "lo",
+        "bien",
+        "que",
+        "cocina",
+        "siempre",
+        "come",
+        "fuera"
+      ],
+      "answer": [
+        "Con lo bien que cocina, siempre come fuera",
+        "Con lo bien que cocina, come siempre fuera"
+      ],
+      "hint": "Так гарно готує, а завжди їсть не вдома.",
+      "why": "*Con lo* + прислівник *bien* + *que*: результат не відповідає очікуванню. *Siempre* може стояти до або після дієслова."
+    },
+    {
+      "id": "concessive-clauses-25",
+      "type": "order",
+      "words": [
+        "Aun",
+        "sabiendo",
+        "la",
+        "verdad",
+        "no",
+        "dijo",
+        "nada"
+      ],
+      "answer": [
+        "Aun sabiendo la verdad, no dijo nada",
+        "No dijo nada aun sabiendo la verdad"
+      ],
+      "hint": "Навіть знаючи правду, він нічого не сказав.",
+      "why": "*Aun* без знака наголосу + gerundio: «навіть знаючи»."
+    }
+  ]
+}

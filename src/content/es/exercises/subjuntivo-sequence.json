@@ -1,0 +1,340 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-sequence-1",
+      "type": "choice",
+      "q": "Este sábado quiero que ___ a mi casa.",
+      "options": [
+        "vengas",
+        "vinieras",
+        "vienes",
+        "vendrás"
+      ],
+      "answer": 0,
+      "why": "Головне дієслово *quiero* — у presente, а прихід попереду: presente de subjuntivo — *vengas*. *vinieras* пасує після *quería* чи *me gustaría*."
+    },
+    {
+      "id": "subjuntivo-sequence-2",
+      "type": "choice",
+      "q": "El jueves pasado Pablo quería que yo lo ___ al aeropuerto.",
+      "options": [
+        "lleve",
+        "llevara",
+        "llevaría",
+        "llevé"
+      ],
+      "answer": 1,
+      "why": "*Quería* — минуле, тому imperfecto de subjuntivo: *llevara*. *lleve* — для *quiere que*; українською «щоб я відвіз» однакове в обох випадках, звідси й помилка."
+    },
+    {
+      "id": "subjuntivo-sequence-3",
+      "type": "choice",
+      "q": "Me encantaría que mañana ___ conmigo al teatro.",
+      "options": [
+        "vendrías",
+        "vienes",
+        "vinieras",
+        "vendrás"
+      ],
+      "answer": 2,
+      "why": "Після condicional *me encantaría que* — imperfecto de subjuntivo, хоч ідеться про завтра: *vinieras*. Другого *-ría* немає: *vendrías* — калька з українського «б»."
+    },
+    {
+      "id": "subjuntivo-sequence-4",
+      "type": "choice",
+      "q": "Siento mucho que ayer ___ tanto tiempo en la puerta.",
+      "options": [
+        "esperes",
+        "esperaste",
+        "esperas",
+        "hayas esperado"
+      ],
+      "answer": 3,
+      "why": "Чекання вже позаду, а *siento* — зараз: perfecto de subjuntivo *hayas esperado* (можна було б і *esperaras*). *esperes* — про тепер чи майбутнє, *esperaste* — indicativo, якого після *siento que* «шкода» не ставимо."
+    },
+    {
+      "id": "subjuntivo-sequence-5",
+      "type": "choice",
+      "q": "Cuando llegué, me dio pena que Marta ya ___.",
+      "options": [
+        "se hubiera ido",
+        "se vaya",
+        "se ha ido",
+        "se iría"
+      ],
+      "answer": 0,
+      "why": "Головне — в минулому (*me dio pena*), а Марта пішла ще раніше (*ya*): pluscuamperfecto de subjuntivo — *se hubiera ido*."
+    },
+    {
+      "id": "subjuntivo-sequence-6",
+      "type": "choice",
+      "q": "Le diré que me ___ en cuanto pueda.",
+      "options": [
+        "llamara",
+        "llame",
+        "llamar",
+        "llamaría"
+      ],
+      "answer": 1,
+      "why": "Після futuro *diré* — presente de subjuntivo: *llame*. *llamara* було б після *le dije que*."
+    },
+    {
+      "id": "subjuntivo-sequence-7",
+      "type": "choice",
+      "q": "No creo que el ladrón de anoche ___ Carlos: estaba de viaje.",
+      "options": [
+        "sea",
+        "será",
+        "fuera",
+        "sería"
+      ],
+      "answer": 2,
+      "why": "Подія минула вчора ввечері (*anoche*), тож після *no creo que* — *fuera*, хоч головне дієслово в presente. Порівняйте: *Creo que fue él* → *No creo que fuera él*."
+    },
+    {
+      "id": "subjuntivo-sequence-8",
+      "type": "choice",
+      "q": "Dile a Ana que ___ más despacio, no la entiendo.",
+      "options": [
+        "hablara",
+        "hablaría",
+        "hablar",
+        "hable"
+      ],
+      "answer": 3,
+      "why": "Після наказу *dile que* — presente de subjuntivo: *hable*. Українське «щоб говорила» схоже на минулий час, але *hablara* потребує минулого: *Le dije que hablara*."
+    },
+    {
+      "id": "subjuntivo-sequence-9",
+      "type": "choice",
+      "q": "Fue una suerte que aquel día no ___.",
+      "options": [
+        "lloviera",
+        "llueva",
+        "lloverá",
+        "llover"
+      ],
+      "answer": 0,
+      "why": "*Fue una suerte que* — оцінка в минулому, дія одночасна: imperfecto de subjuntivo *lloviera*. *llueva* — після *es una suerte que*."
+    },
+    {
+      "id": "subjuntivo-sequence-10",
+      "type": "choice",
+      "q": "Як сказати «Я хотів, щоб ти мені допоміг»?",
+      "options": [
+        "Quería que me ayudarías.",
+        "Quería que me ayudaras.",
+        "Quería que me ayudabas.",
+        "Quería que me ayudaste."
+      ],
+      "answer": 1,
+      "why": "*Quería que* + imperfecto de subjuntivo: *ayudaras*. Решта — condicional та indicativo, яких після *querer que* не буває."
+    },
+    {
+      "id": "subjuntivo-sequence-11",
+      "type": "choice",
+      "q": "En aquella época muchos padres no dejaban que sus hijas ___ solas de noche.",
+      "options": [
+        "salgan",
+        "salían",
+        "salieran",
+        "saldrían"
+      ],
+      "answer": 2,
+      "why": "*En aquella época… no dejaban que* — минуле, дія одночасна: *salieran*. *salgan* — для теперішнього *no dejan que*."
+    },
+    {
+      "id": "subjuntivo-sequence-12",
+      "type": "choice",
+      "q": "Busqué a alguien que ___ ruso, pero no encontré a nadie.",
+      "options": [
+        "hable",
+        "hablaría",
+        "habló",
+        "hablara"
+      ],
+      "answer": 3,
+      "why": "Невідома людина — subjuntivo, а *busqué* — минуле, тому *hablara*. *hable* пасує після *busco a alguien que*."
+    },
+    {
+      "id": "subjuntivo-sequence-13",
+      "type": "choice",
+      "q": "El lunes el profesor se alegró de que todos ___ el examen de la semana anterior.",
+      "options": [
+        "hubieran aprobado",
+        "aprueben",
+        "han aprobado",
+        "aprobarían"
+      ],
+      "answer": 0,
+      "why": "Зрадів у понеділок, а іспит був ще раніше (*de la semana anterior*): *hubieran aprobado*. *aprueben* — про майбутнє з погляду теперішнього."
+    },
+    {
+      "id": "subjuntivo-sequence-14",
+      "type": "choice",
+      "q": "Te lo repetiré hasta que lo ___.",
+      "options": [
+        "entendieras",
+        "entiendas",
+        "entiendes",
+        "entenderás"
+      ],
+      "answer": 1,
+      "why": "Головне дієслово — futuro, розуміння ще попереду: presente de subjuntivo *entiendas*. *entendieras* — для минулого: *Te lo repetía para que lo entendieras*."
+    },
+    {
+      "id": "subjuntivo-sequence-15",
+      "type": "fill",
+      "q": "Mis padres quieren que ___ (yo, estudiar) Derecho el año que viene.",
+      "answer": [
+        "estudie"
+      ],
+      "why": "*Quieren que* — теперішнє, навчання попереду: presente de subjuntivo *estudie*."
+    },
+    {
+      "id": "subjuntivo-sequence-16",
+      "type": "fill",
+      "q": "Cuando terminé el instituto, mis padres querían que yo ___ (estudiar) Derecho, pero elegí Música.",
+      "answer": [
+        "estudiara",
+        "estudiase"
+      ],
+      "why": "*Querían que* — минуле, тому imperfecto de subjuntivo: *estudiara* або *estudiase*."
+    },
+    {
+      "id": "subjuntivo-sequence-17",
+      "type": "fill",
+      "q": "Me gustaría que vosotros me ___ (ayudar) con la cena esta noche.",
+      "answer": [
+        "ayudarais",
+        "ayudaseis"
+      ],
+      "why": "Після condicional *me gustaría que* — imperfecto de subjuntivo, хоч ідеться про сьогоднішній вечір: *ayudarais* або *ayudaseis*."
+    },
+    {
+      "id": "subjuntivo-sequence-18",
+      "type": "fill",
+      "q": "Me alegro de que el viernes pasado ___ (tú, pasarlo) bien en la fiesta.",
+      "answer": [
+        "lo pasaras",
+        "lo pasases",
+        "lo hayas pasado"
+      ],
+      "why": "Я радий зараз, а вечірка вже минула: *lo pasaras* (*lo pasases*) або *lo hayas pasado*. Presente *lo pases* говорило б про майбутнє."
+    },
+    {
+      "id": "subjuntivo-sequence-19",
+      "type": "fill",
+      "q": "El médico me ha dicho que ___ (yo, beber) más agua a partir de ahora.",
+      "answer": [
+        "beba",
+        "bebiera",
+        "bebiese"
+      ],
+      "why": "Порада ще чинна (*a partir de ahora*), тому після *me ha dicho que* найприродніше *beba*. Форма *bebiera* теж правильна."
+    },
+    {
+      "id": "subjuntivo-sequence-20",
+      "type": "fill",
+      "q": "Anoche el vecino nos pidió que ___ (nosotros, bajar) la música.",
+      "answer": [
+        "bajáramos",
+        "bajásemos"
+      ],
+      "why": "*Nos pidió que* — минуле: imperfecto de subjuntivo *bajáramos* (зі знаком наголосу) або *bajásemos*."
+    },
+    {
+      "id": "subjuntivo-sequence-21",
+      "type": "fill",
+      "q": "Espero que ya ___ (tú, terminar) el informe que te pedí ayer.",
+      "answer": [
+        "hayas terminado"
+      ],
+      "why": "*Espero* — зараз, а завершення з *ya* має бути вже позаду: perfecto de subjuntivo *hayas terminado*."
+    },
+    {
+      "id": "subjuntivo-sequence-22",
+      "type": "fill",
+      "q": "Entonces no conocía a nadie en la ciudad que ___ (poder) ayudarme.",
+      "answer": [
+        "pudiera",
+        "pudiese"
+      ],
+      "why": "*No conocía a nadie que* — subjuntivo, а головне дієслово в минулому: *pudiera* або *pudiese*."
+    },
+    {
+      "id": "subjuntivo-sequence-23",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "que",
+        "vengas",
+        "a",
+        "verme",
+        "mañana"
+      ],
+      "answer": [
+        "Quiero que vengas a verme mañana",
+        "Quiero que vengas mañana a verme",
+        "Quiero que mañana vengas a verme",
+        "Mañana quiero que vengas a verme"
+      ],
+      "hint": "Я хочу, щоб ти завтра прийшов мене провідати.",
+      "why": "*Quiero que* + presente de subjuntivo *vengas*, хоч українською «прийшов»."
+    },
+    {
+      "id": "subjuntivo-sequence-24",
+      "type": "order",
+      "words": [
+        "Me",
+        "pidió",
+        "que",
+        "no",
+        "dijera",
+        "nada"
+      ],
+      "answer": [
+        "Me pidió que no dijera nada"
+      ],
+      "hint": "Він попросив, щоб я нічого не казав.",
+      "why": "*Me pidió que* — минуле, тому *dijera*. *No… nada* — звичайне подвійне заперечення."
+    },
+    {
+      "id": "subjuntivo-sequence-25",
+      "type": "order",
+      "words": [
+        "Me",
+        "gustaría",
+        "que",
+        "me",
+        "llamaras",
+        "más",
+        "a",
+        "menudo"
+      ],
+      "answer": [
+        "Me gustaría que me llamaras más a menudo"
+      ],
+      "hint": "Я хотів би, щоб ти дзвонив мені частіше.",
+      "why": "Після *me gustaría que* — imperfecto de subjuntivo *llamaras*, а не друге *-ría*."
+    },
+    {
+      "id": "subjuntivo-sequence-26",
+      "type": "order",
+      "words": [
+        "Siento",
+        "que",
+        "no",
+        "pudieras",
+        "venir",
+        "ayer"
+      ],
+      "answer": [
+        "Siento que no pudieras venir ayer",
+        "Siento que ayer no pudieras venir"
+      ],
+      "hint": "Шкода, що ти вчора не зміг прийти.",
+      "why": "Почуття — зараз, подія — учора: *siento que* + *pudieras*. *Ayer* може стояти в кінці або після *que*."
+    }
+  ]
+}

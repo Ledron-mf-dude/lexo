@@ -1,0 +1,316 @@
+{
+  "questions": [
+    {
+      "id": "relative-extended-1",
+      "type": "choice",
+      "q": "Es una autora ___ libros se han traducido a veinte idiomas.",
+      "options": [
+        "cuyos",
+        "cuya",
+        "cuyo",
+        "los cuales"
+      ],
+      "answer": 0,
+      "why": "«Чиї книжки»: *cuyo* узгоджується з тим, що належить, — *libros*, тому *cuyos*. *cuya* взято за родом авторки, а *los cuales* не означає «чий»."
+    },
+    {
+      "id": "relative-extended-2",
+      "type": "choice",
+      "q": "Tengo un compañero ___ mujer trabaja en la tele.",
+      "options": [
+        "cuyo",
+        "cuya",
+        "la cual",
+        "quien"
+      ],
+      "answer": 1,
+      "why": "Після пропуску *mujer* — жіночий рід, отже *cuya*. *cuyo* узгоджено з *compañero*, а власник на форму не впливає."
+    },
+    {
+      "id": "relative-extended-3",
+      "type": "choice",
+      "q": "Pablo llegó dos horas tarde, ___ me molestó mucho.",
+      "options": [
+        "el cual",
+        "cuyo",
+        "lo cual",
+        "quien"
+      ],
+      "answer": 2,
+      "why": "Роздратував не Пабло, а весь факт запізнення, тому нейтральне *lo cual* (можна й *lo que*). *el cual* і *quien* вказували б на самого Пабло."
+    },
+    {
+      "id": "relative-extended-4",
+      "type": "choice",
+      "q": "El libro ___ estoy leyendo es de mi hermana.",
+      "options": [
+        "el cual",
+        "cuyo",
+        "quien",
+        "que"
+      ],
+      "answer": 3,
+      "why": "Це уточнення без прийменника й без ком, тому лише *que*. *el cual* можливе після прийменника або коми, *quien* — тільки про людей."
+    },
+    {
+      "id": "relative-extended-5",
+      "type": "choice",
+      "q": "En la cocina hay una ventana a través de ___ se ve el mar.",
+      "options": [
+        "la cual",
+        "el cual",
+        "lo cual",
+        "cuya"
+      ],
+      "answer": 0,
+      "why": "*La ventana* — жіночий рід однини, тому *la cual* (можна й *la que*). *lo cual* стосується цілої думки, а не предмета."
+    },
+    {
+      "id": "relative-extended-6",
+      "type": "choice",
+      "q": "Що означає *Los alumnos, que habían aprobado, se fueron de viaje*?",
+      "options": [
+        "Поїхали лише ті учні, які склали іспит.",
+        "Усі ці учні склали іспит, і всі поїхали.",
+        "Учні склали іспит уже після подорожі.",
+        "Поїхали ті учні, які не склали іспиту."
+      ],
+      "answer": 1,
+      "why": "Коми показують додаткову інформацію про всіх учнів. «Лише ті, хто склав» — без ком: *Los alumnos que habían aprobado se fueron*."
+    },
+    {
+      "id": "relative-extended-7",
+      "type": "choice",
+      "q": "Як сказати «Лише ті пасажири, які мали квиток, сіли в потяг»?",
+      "options": [
+        "Los pasajeros, que tenían billete, subieron al tren.",
+        "Los pasajeros los cuales tenían billete subieron al tren.",
+        "Los pasajeros que tenían billete subieron al tren.",
+        "Los pasajeros cuyos tenían billete subieron al tren."
+      ],
+      "answer": 2,
+      "why": "Уточнення «лише ті» — *que* без ком. З комами вийшло б, що квиток мали всі, а *los cuales* в уточненні без прийменника неможливе."
+    },
+    {
+      "id": "relative-extended-8",
+      "type": "choice",
+      "q": "Mi jefa, ___ lleva veinte años en la empresa, conoce a todo el mundo.",
+      "options": [
+        "cuya",
+        "lo cual",
+        "lo que",
+        "quien"
+      ],
+      "answer": 3,
+      "why": "Додаткове речення з комами про людину: *quien* (або *que*). *lo cual* і *lo que* стосуються цілої думки, а *cuya* потребує іменника після себе."
+    },
+    {
+      "id": "relative-extended-9",
+      "type": "choice",
+      "q": "Puede que mañana llueva, en ___ caso cenaremos dentro.",
+      "options": [
+        "cuyo",
+        "cual",
+        "que",
+        "el cual"
+      ],
+      "answer": 0,
+      "why": "Сталий вислів *en cuyo caso* — «а в такому разі». Форма чоловічого роду, бо *el caso*."
+    },
+    {
+      "id": "relative-extended-10",
+      "type": "choice",
+      "q": "Es un país ___ historia me interesa mucho.",
+      "options": [
+        "cuyo",
+        "cuya",
+        "cual",
+        "cuya la"
+      ],
+      "answer": 1,
+      "why": "«Історія якого» — *cuya historia*, за родом слова *historia*. Артикля після *cuya* немає, а саме *cual* присвійності не виражає."
+    },
+    {
+      "id": "relative-extended-11",
+      "type": "choice",
+      "q": "Perdí el último tren, razón por ___ llegué tan tarde.",
+      "options": [
+        "el cual",
+        "lo cual",
+        "la cual",
+        "cuya"
+      ],
+      "answer": 2,
+      "why": "*Razón* — жіночий рід, тому *razón por la cual*. *por lo cual* можливе лише без слова *razón*: *…, por lo cual llegué tarde*."
+    },
+    {
+      "id": "relative-extended-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Las personas quienes viven aquí son muy amables.",
+        "Las personas las cuales viven aquí son muy amables.",
+        "Las personas cuyas viven aquí son muy amables.",
+        "Las personas que viven aquí son muy amables."
+      ],
+      "answer": 3,
+      "why": "В уточненні без ком і без прийменника — лише *que*. *quienes* і *las cuales* потребують коми або прийменника."
+    },
+    {
+      "id": "relative-extended-13",
+      "type": "choice",
+      "q": "Що означає *cuanto* в реченні *Nos contó todo cuanto sabía*?",
+      "options": [
+        "усе, що",
+        "коли",
+        "скільки разів",
+        "якого"
+      ],
+      "answer": 0,
+      "why": "*Todo cuanto* — книжне *todo lo que*: «розповів нам усе, що знав». Самі можете казати *todo lo que sabía*."
+    },
+    {
+      "id": "relative-extended-14",
+      "type": "fill",
+      "q": "Vivo en un edificio ___ ventanas dan al parque.",
+      "answer": [
+        "cuyas"
+      ],
+      "hint": "(чиї)",
+      "why": "*Cuyo* узгоджується з *ventanas*, а не з *edificio*: *cuyas ventanas*, без артикля."
+    },
+    {
+      "id": "relative-extended-15",
+      "type": "fill",
+      "q": "Es un pueblo ___ habitantes son casi todos mayores.",
+      "answer": [
+        "cuyos"
+      ],
+      "hint": "(чиї)",
+      "why": "*Los habitantes* — чоловічий рід множини, тому *cuyos habitantes*. Власник (*pueblo*) стоїть в однині, але на форму не впливає."
+    },
+    {
+      "id": "relative-extended-16",
+      "type": "fill",
+      "q": "Todavía no me han contestado, ___ cual me parece muy raro.",
+      "answer": [
+        "lo"
+      ],
+      "why": "Дивним є весь факт, що не відповіли, тож нейтральне *lo cual*. *El cual* потребувало б іменника чоловічого роду."
+    },
+    {
+      "id": "relative-extended-17",
+      "type": "fill",
+      "q": "Estos son los documentos sin ___ cuales no puedes viajar.",
+      "answer": [
+        "los"
+      ],
+      "why": "*Los cuales* узгоджується з *los documentos*. Артикль у *el cual* завжди такий, як в іменника перед ним."
+    },
+    {
+      "id": "relative-extended-18",
+      "type": "fill",
+      "q": "Mi hermano, con ___ comparto piso, es médico.",
+      "answer": [
+        "quien"
+      ],
+      "hint": "(одне слово)",
+      "why": "Після прийменника про людину — *quien*: *con quien comparto piso*. Без обмеження в одне слово можна й *con el que* або *con el cual*."
+    },
+    {
+      "id": "relative-extended-19",
+      "type": "fill",
+      "q": "Es un actor ___ nombre nunca recuerdo.",
+      "answer": [
+        "cuyo"
+      ],
+      "hint": "(чий)",
+      "why": "*El nombre* — чоловічий рід однини, отже *cuyo nombre*. Артикль перед *nombre* зникає."
+    },
+    {
+      "id": "relative-extended-20",
+      "type": "fill",
+      "q": "Mis tías, ___ acababan de llegar de viaje, estaban muy cansadas.",
+      "answer": [
+        "que",
+        "quienes",
+        "las cuales"
+      ],
+      "why": "Додаткова інформація про людей між комами: *que* або *quienes* (книжне — *las cuales*). *Quien* тут замало, бо тіток кілька."
+    },
+    {
+      "id": "relative-extended-21",
+      "type": "order",
+      "words": [
+        "Es",
+        "un",
+        "escritor",
+        "cuyas",
+        "novelas",
+        "me",
+        "encantan"
+      ],
+      "answer": [
+        "Es un escritor cuyas novelas me encantan"
+      ],
+      "hint": "Це письменник, чиї романи я обожнюю.",
+      "why": "*Cuyas* — за *novelas*, хоч письменник — чоловік. Артикля після *cuyas* немає."
+    },
+    {
+      "id": "relative-extended-22",
+      "type": "order",
+      "words": [
+        "Suspendió",
+        "el",
+        "examen",
+        "lo",
+        "cual",
+        "no",
+        "me",
+        "sorprende"
+      ],
+      "answer": [
+        "Suspendió el examen lo cual no me sorprende"
+      ],
+      "hint": "Він не склав іспиту, що мене не дивує.",
+      "why": "*Lo cual* підсумовує все попереднє речення; на письмі перед ним кома."
+    },
+    {
+      "id": "relative-extended-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "un",
+        "barrio",
+        "cuya",
+        "historia",
+        "conozco",
+        "bien"
+      ],
+      "answer": [
+        "Es un barrio cuya historia conozco bien"
+      ],
+      "hint": "Це район, історію якого я добре знаю.",
+      "why": "*Cuya* узгоджується з *historia*, а не з *barrio*."
+    },
+    {
+      "id": "relative-extended-24",
+      "type": "order",
+      "words": [
+        "La",
+        "empresa",
+        "para",
+        "la",
+        "cual",
+        "trabajo",
+        "es",
+        "alemana"
+      ],
+      "answer": [
+        "La empresa para la cual trabajo es alemana"
+      ],
+      "hint": "Фірма, на яку я працюю, німецька.",
+      "why": "Прийменник стоїть перед *la cual*, а рід — за *la empresa*. У розмові звичніше *para la que*."
+    }
+  ]
+}

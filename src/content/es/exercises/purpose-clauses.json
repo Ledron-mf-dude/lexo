@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "id": "purpose-clauses-1",
+      "type": "choice",
+      "q": "El ayuntamiento ha cerrado la calle a fin de que los niños ___ jugar.",
+      "options": [
+        "puedan",
+        "pueden",
+        "podrán",
+        "poder"
+      ],
+      "answer": 0,
+      "why": "*A fin de que* — офіційне *para que*, після нього subjuntivo: *puedan*. Інфінітив *poder* стояв би без *que*, а підмети тут різні."
+    },
+    {
+      "id": "purpose-clauses-2",
+      "type": "choice",
+      "q": "Nos hemos reunido con el fin de ___ una solución.",
+      "options": [
+        "que encontrar",
+        "encontrar",
+        "encontremos",
+        "encontrando"
+      ],
+      "answer": 1,
+      "why": "Зібралися ми, шукаємо теж ми — та сама особа: *con el fin de* + інфінітив. Особова форма без *que* неможлива, а *que* з інфінітивом не поєднується."
+    },
+    {
+      "id": "purpose-clauses-3",
+      "type": "choice",
+      "q": "Buenos días. Vengo a que me ___ el ordenador, que no funciona.",
+      "options": [
+        "arreglan",
+        "arreglar",
+        "arreglen",
+        "arreglarán"
+      ],
+      "answer": 2,
+      "why": "Приходжу я, а лагодитимуть інші: *a que* + subjuntivo — *arreglen*. *arreglar* було б без *que*: *vengo a arreglar* — «лагодитиму я сам»."
+    },
+    {
+      "id": "purpose-clauses-4",
+      "type": "choice",
+      "q": "El lunes fui al dentista a que me ___ una muela.",
+      "options": [
+        "mira",
+        "miraría",
+        "miró",
+        "mirara"
+      ],
+      "answer": 3,
+      "why": "Мета після руху в минулому (*fui*): *a que* + imperfecto de subjuntivo — *mirara*. *miró* — indicativo, він повідомляв би факт, а не мету."
+    },
+    {
+      "id": "purpose-clauses-5",
+      "type": "choice",
+      "q": "Explícalo de manera que todos lo ___, también los niños.",
+      "options": [
+        "entiendan",
+        "entienden",
+        "entenderán",
+        "entender"
+      ],
+      "answer": 0,
+      "why": "«Так, щоб усі зрозуміли» — мета, тому *de manera que* + subjuntivo: *entiendan*. Indicativo показав би вже готовий наслідок."
+    },
+    {
+      "id": "purpose-clauses-6",
+      "type": "choice",
+      "q": "Perdimos el último tren, de modo que ___ que volver en taxi.",
+      "options": [
+        "tuviéramos",
+        "tuvimos",
+        "tengamos",
+        "tener"
+      ],
+      "answer": 1,
+      "why": "Тут *de modo que* — «тож», справжній наслідок: indicativo *tuvimos*. Subjuntivo означав би мету, але потяг ми пропустили не навмисно."
+    },
+    {
+      "id": "purpose-clauses-7",
+      "type": "choice",
+      "q": "Date prisa, no ___ que perdamos el tren.",
+      "options": [
+        "es",
+        "será",
+        "sea",
+        "siendo"
+      ],
+      "answer": 2,
+      "why": "«Щоб бува не запізнитися» — сталий вислів *no sea que* + subjuntivo. Indicativo *es* чи *será* тут не вживають."
+    },
+    {
+      "id": "purpose-clauses-8",
+      "type": "choice",
+      "q": "Guarda el recibo, no vaya a ser que lo ___ después.",
+      "options": [
+        "necesitas",
+        "necesitarás",
+        "necesitar",
+        "necesites"
+      ],
+      "answer": 3,
+      "why": "*No vaya a ser que* («а раптом») завжди з subjuntivo: *necesites*. Futuro *necesitarás* — калька з українського «знадобиться»."
+    },
+    {
+      "id": "purpose-clauses-9",
+      "type": "choice",
+      "q": "Acércate, ___ te vea bien.",
+      "options": [
+        "que",
+        "para",
+        "a",
+        "porque"
+      ],
+      "answer": 0,
+      "why": "Після наказу мету вводить саме *que* + subjuntivo: *que te vea*. *Para* без *que* потребує інфінітива, *porque* пояснює причину."
+    },
+    {
+      "id": "purpose-clauses-10",
+      "type": "choice",
+      "q": "El profesor habla despacio ___ los alumnos puedan tomar notas.",
+      "options": [
+        "para",
+        "para que",
+        "a fin de",
+        "con el fin de"
+      ],
+      "answer": 1,
+      "why": "Підмети різні й далі особове дієслово *puedan*, тож потрібне *que*: *para que*. *A fin de* і *con el fin de* теж годилися б, але лише з *que*."
+    },
+    {
+      "id": "purpose-clauses-11",
+      "type": "choice",
+      "q": "La empresa ha bajado los precios ___ atraer a más clientes.",
+      "options": [
+        "con el fin de que",
+        "para que",
+        "con el fin de",
+        "a fin de que"
+      ],
+      "answer": 2,
+      "why": "Та сама особа (компанія) і далі інфінітив *atraer*, тому без *que*: *con el fin de*. Вислови з *que* потребують subjuntivo."
+    },
+    {
+      "id": "purpose-clauses-12",
+      "type": "choice",
+      "q": "Ponte una chaqueta, ___ tengas frío.",
+      "options": [
+        "para que",
+        "a que",
+        "que sea",
+        "no sea que"
+      ],
+      "answer": 3,
+      "why": "«Щоб бува не змерзнути» — *no sea que tengas frío*: заперечення вже у вислові. *Para que tengas frío* означало б «щоб тобі було холодно»."
+    },
+    {
+      "id": "purpose-clauses-13",
+      "type": "choice",
+      "q": "Ayer el director nos reunió para que le ___ nuestra opinión.",
+      "options": [
+        "diéramos",
+        "damos",
+        "daríamos",
+        "dimos"
+      ],
+      "answer": 0,
+      "why": "*Nos reunió* — минуле, тому після *para que* imperfecto de subjuntivo: *diéramos*. Indicativo й condicional після *para que* неможливі."
+    },
+    {
+      "id": "purpose-clauses-14",
+      "type": "choice",
+      "q": "Mis abuelos vienen a ___ este fin de semana.",
+      "options": [
+        "que nos ven",
+        "vernos",
+        "que vernos",
+        "nos ver"
+      ],
+      "answer": 1,
+      "why": "Приїжджають вони, бачитимуть нас теж вони: *a* + інфінітив, займенник у кінці — *vernos*. *A que* потрібне, лише коли діє інша особа."
+    },
+    {
+      "id": "purpose-clauses-15",
+      "type": "fill",
+      "q": "Te lo repito a fin de que no ___ (haber) malentendidos (непорозумінь).",
+      "answer": [
+        "haya"
+      ],
+      "why": "*A fin de que* + subjuntivo. Від безособового *hay* — *haya*, завжди в однині."
+    },
+    {
+      "id": "purpose-clauses-16",
+      "type": "fill",
+      "q": "Cada domingo vamos a casa de la abuela a que nos ___ (ella, contar) historias.",
+      "answer": [
+        "cuente"
+      ],
+      "why": "Ідемо ми, розповідає бабуся: *a que* + subjuntivo. *Contar* змінює *o → ue*: *cuente*."
+    },
+    {
+      "id": "purpose-clauses-17",
+      "type": "fill",
+      "q": "Por favor, escribe claro, de modo que yo lo ___ (entender) sin problemas.",
+      "answer": [
+        "entienda"
+      ],
+      "why": "«Так, щоб я зрозумів» — мета, тому subjuntivo *entienda*. *Entiendo* означало б, що я вже розумію."
+    },
+    {
+      "id": "purpose-clauses-18",
+      "type": "fill",
+      "q": "Apaga el horno, no sea que ___ (quemarse) la comida.",
+      "answer": [
+        "se queme"
+      ],
+      "why": "*No sea que* + subjuntivo: *se queme*. Ще одне *no* не потрібне."
+    },
+    {
+      "id": "purpose-clauses-19",
+      "type": "fill",
+      "q": "El año pasado nos llevaron a un barrio antiguo a que ___ (nosotros, conocer) la ciudad de verdad.",
+      "answer": [
+        "conociéramos",
+        "conociésemos"
+      ],
+      "why": "Везли інші, пізнавали ми — *a que*; головне дієслово в минулому, тому *conociéramos* або *conociésemos*."
+    },
+    {
+      "id": "purpose-clauses-20",
+      "type": "fill",
+      "q": "El curso se organiza con el objetivo ___ que los jóvenes encuentren empleo.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(одне слово)",
+      "why": "*Con el objetivo de que*: прийменник *de* лишається і перед *que*, і перед інфінітивом."
+    },
+    {
+      "id": "purpose-clauses-21",
+      "type": "fill",
+      "q": "Se han instalado cámaras con el fin de ___ (mejorar) la seguridad.",
+      "answer": [
+        "mejorar"
+      ],
+      "why": "*Con el fin de* без *que* — інфінітив."
+    },
+    {
+      "id": "purpose-clauses-22",
+      "type": "fill",
+      "q": "Ven aquí, ___ te vea la herida (рана).",
+      "answer": [
+        "que"
+      ],
+      "hint": "(щоб; одне слово)",
+      "why": "Після наказу в розмові мету вводить саме *que* + subjuntivo: *que te vea la herida*."
+    },
+    {
+      "id": "purpose-clauses-23",
+      "type": "order",
+      "words": [
+        "He",
+        "venido",
+        "a",
+        "que",
+        "me",
+        "ayudes"
+      ],
+      "answer": [
+        "He venido a que me ayudes"
+      ],
+      "hint": "Я прийшов, щоб ти мені допоміг.",
+      "why": "Після дієслова руху — *a que* + subjuntivo, бо діяти має інша особа."
+    },
+    {
+      "id": "purpose-clauses-24",
+      "type": "order",
+      "words": [
+        "Llévate",
+        "el",
+        "paraguas",
+        "no",
+        "vaya",
+        "a",
+        "ser",
+        "que",
+        "llueva"
+      ],
+      "answer": [
+        "Llévate el paraguas, no vaya a ser que llueva"
+      ],
+      "hint": "Візьми парасольку, щоб бува не потрапити під дощ.",
+      "why": "*No vaya a ser que* + subjuntivo *llueva*, без другого *no*."
+    },
+    {
+      "id": "purpose-clauses-25",
+      "type": "order",
+      "words": [
+        "Lo",
+        "hizo",
+        "con",
+        "el",
+        "fin",
+        "de",
+        "ayudarnos"
+      ],
+      "answer": [
+        "Lo hizo con el fin de ayudarnos"
+      ],
+      "hint": "Він зробив це, щоб нам допомогти.",
+      "why": "Та сама особа, тому *con el fin de* + інфінітив; займенник приєднується в кінці."
+    },
+    {
+      "id": "purpose-clauses-26",
+      "type": "order",
+      "words": [
+        "Habla",
+        "de",
+        "modo",
+        "que",
+        "todos",
+        "te",
+        "entiendan"
+      ],
+      "answer": [
+        "Habla de modo que todos te entiendan",
+        "Habla de modo que te entiendan todos"
+      ],
+      "hint": "Говори так, щоб тебе всі розуміли.",
+      "why": "«Так, щоб» — *de modo que* + subjuntivo *entiendan*."
+    }
+  ]
+}

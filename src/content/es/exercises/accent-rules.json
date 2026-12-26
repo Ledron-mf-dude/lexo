@@ -1,0 +1,341 @@
+{
+  "questions": [
+    {
+      "id": "accent-rules-1",
+      "type": "choice",
+      "q": "España es un ___ con muchas costas.",
+      "options": [
+        "país",
+        "pais",
+        "páis",
+        "paìs"
+      ],
+      "answer": 0,
+      "why": "Наголошена *i* поруч з *a* — два склади, тому знак обов'язковий, хоч слово й закінчується на *-s*: *pa-ís*. Знак завжди стоїть над наголошеною голосною й нахилений праворуч."
+    },
+    {
+      "id": "accent-rules-2",
+      "type": "choice",
+      "q": "Яке слово написано правильно?",
+      "options": [
+        "arbol",
+        "ciudad",
+        "dificil",
+        "telefono"
+      ],
+      "answer": 1,
+      "why": "*Ciudad* — aguda на *-d*, а *iu* — один склад, тому знака немає. Решті він потрібен: *árbol* і *difícil* — llanas на *-l*, *teléfono* — esdrújula."
+    },
+    {
+      "id": "accent-rules-3",
+      "type": "choice",
+      "q": "Mañana tengo dos ___.",
+      "options": [
+        "examenes",
+        "exámens",
+        "exámenes",
+        "examénes"
+      ],
+      "answer": 2,
+      "why": "*Examen* — llana на *-n*, без знака. У множині наголос стає третім з кінця, і знак з'являється: *exámenes*."
+    },
+    {
+      "id": "accent-rules-4",
+      "type": "choice",
+      "q": "En mi clase hay tres ___.",
+      "options": [
+        "ingléses",
+        "inglésés",
+        "inglésas",
+        "ingleses"
+      ],
+      "answer": 3,
+      "why": "*Inglés* — aguda на *-s*, зі знаком. *In-gle-ses* уже llana на *-s*, тож знак зникає."
+    },
+    {
+      "id": "accent-rules-5",
+      "type": "choice",
+      "q": "Mis dos hijos tienen ___ muy diferentes.",
+      "options": [
+        "caracteres",
+        "carácteres",
+        "carácters",
+        "caractéres"
+      ],
+      "answer": 0,
+      "why": "У слова *carácter* наголос у множині пересувається: *carac-te-res*. Це llana на *-s*, тому без знака."
+    },
+    {
+      "id": "accent-rules-6",
+      "type": "choice",
+      "q": "Яке слово — esdrújula?",
+      "options": [
+        "canción",
+        "médico",
+        "árbol",
+        "ciudad"
+      ],
+      "answer": 1,
+      "why": "*Mé-di-co*: наголос на третьому складі з кінця, тому знак завжди. *Canción* і *ciudad* — agudas, *árbol* — llana."
+    },
+    {
+      "id": "accent-rules-7",
+      "type": "choice",
+      "q": "Яке слово — sobresdrújula?",
+      "options": [
+        "dígame",
+        "dígalo",
+        "dígamelo",
+        "diga"
+      ],
+      "answer": 2,
+      "why": "*Dí-ga-me-lo*: наголос на четвертому складі з кінця. *Dígame* і *dígalo* — esdrújulas, *diga* — llana."
+    },
+    {
+      "id": "accent-rules-8",
+      "type": "choice",
+      "q": "¿Has terminado el informe? — No, ___ no.",
+      "options": [
+        "aun",
+        "aún",
+        "áun"
+      ],
+      "answer": 1,
+      "why": "*Aún* зі знаком означає *todavía*, «ще». *Aun* без знака — «навіть»: *aun así*. Знак — над *u*, бо наголос на ній."
+    },
+    {
+      "id": "accent-rules-9",
+      "type": "choice",
+      "q": "No ___ si Pablo viene a la cena.",
+      "options": [
+        "se",
+        "si",
+        "sé"
+      ],
+      "answer": 2,
+      "why": "«Я знаю» — *sé*, зі знаком. *Se* без знака — зворотний займенник: *se llama Pablo*."
+    },
+    {
+      "id": "accent-rules-10",
+      "type": "choice",
+      "q": "Quiero que el jefe me ___ una respuesta hoy.",
+      "options": [
+        "dé",
+        "de",
+        "dió"
+      ],
+      "answer": 0,
+      "why": "Форма subjuntivo від *dar* — *dé*, зі знаком, щоб відрізнити її від прийменника *de*. *Dio* пишуть без знака, і тут воно не підходить."
+    },
+    {
+      "id": "accent-rules-11",
+      "type": "choice",
+      "q": "Оберіть правильно написане речення.",
+      "options": [
+        "Pablo se fué y no me dio nada.",
+        "Pablo se fue y no me dió nada.",
+        "Pablo se fue y no me dio nada.",
+        "Pablo se fué y no me dió nada."
+      ],
+      "answer": 2,
+      "why": "*Fue* і *dio* мають по одному складу і не мають пари, тому знака немає: так само *fui, vio*."
+    },
+    {
+      "id": "accent-rules-12",
+      "type": "choice",
+      "q": "Este regalo es para ___.",
+      "options": [
+        "tí",
+        "tú",
+        "te",
+        "ti"
+      ],
+      "answer": 3,
+      "why": "Після прийменника — *ti*, без знака, бо слова-пари воно не має. Знак у *mí* потрібен, щоб відрізнити його від *mi* («мій»)."
+    },
+    {
+      "id": "accent-rules-13",
+      "type": "choice",
+      "q": "Con este mapa puedes encontrar el hotel ___.",
+      "options": [
+        "fácilmente",
+        "facilmente",
+        "facílmente",
+        "facilménte"
+      ],
+      "answer": 0,
+      "why": "Прислівник на *-mente* зберігає знак прикметника: *fácil → fácilmente*."
+    },
+    {
+      "id": "accent-rules-14",
+      "type": "choice",
+      "q": "Оберіть переклад: «Я не знаю, коли він прийде».",
+      "options": [
+        "No sé cuando viene.",
+        "No sé cuándo viene.",
+        "No se cuándo viene.",
+        "No se cuando viene."
+      ],
+      "answer": 1,
+      "why": "*Sé* — «я знаю», зі знаком. *Cuándo* теж має знак, бо це непряме питання; *cuando* без знака — «коли» у звичайному реченні часу."
+    },
+    {
+      "id": "accent-rules-15",
+      "type": "choice",
+      "q": "Чому в слові «río» є знак, хоча воно закінчується на голосну?",
+      "options": [
+        "Наголос падає на третій склад з кінця.",
+        "Знак відрізняє його від іншого слова.",
+        "Наголошена í стоїть поруч з o, це два склади.",
+        "Усі короткі іменники мають знак."
+      ],
+      "answer": 2,
+      "why": "Це зіяння: наголошена *í* поруч із сильною голосною завжди має знак — *rí-o, dí-a, frí-o*. Складів лише два, тож esdrújula тут не може бути."
+    },
+    {
+      "id": "accent-rules-16",
+      "type": "fill",
+      "q": "¿Prefieres un ___ con limón o un café?",
+      "answer": [
+        "té"
+      ],
+      "strict": true,
+      "hint": "(чай)",
+      "why": "Напій — *té*, зі знаком; *te* без знака — «тебе, тобі». Тут рахується саме написання."
+    },
+    {
+      "id": "accent-rules-17",
+      "type": "fill",
+      "q": "Necesito ___ tiempo para terminar el informe.",
+      "answer": [
+        "más"
+      ],
+      "strict": true,
+      "hint": "(більше)",
+      "why": "«Більше» — *más*, зі знаком. *Mas* без знака — книжне «але». Тут рахується саме написання."
+    },
+    {
+      "id": "accent-rules-18",
+      "type": "fill",
+      "q": "A mi hermana le gusta el jazz, pero a ___ no me interesa.",
+      "answer": [
+        "mí"
+      ],
+      "strict": true,
+      "hint": "(мені)",
+      "why": "Після прийменника «мені» — *mí*, зі знаком; *mi* без знака — «мій, моя»: *mi hermana*."
+    },
+    {
+      "id": "accent-rules-19",
+      "type": "fill",
+      "q": "El museo está al otro lado del ___.",
+      "answer": [
+        "río"
+      ],
+      "strict": true,
+      "hint": "(річка)",
+      "why": "Наголошена *i* поруч з *o* — два склади, тому знак обов'язковий: *río*. Без знака рахується як помилка."
+    },
+    {
+      "id": "accent-rules-20",
+      "type": "fill",
+      "q": "Los ___ (joven) de mi barrio juegan al baloncesto.",
+      "answer": [
+        "jóvenes"
+      ],
+      "strict": true,
+      "why": "*Joven* знака не має, а в множині наголос стає третім з кінця: *jóvenes*."
+    },
+    {
+      "id": "accent-rules-21",
+      "type": "fill",
+      "q": "Si sabes la respuesta, ___ (di + me + lo).",
+      "answer": [
+        "dímelo"
+      ],
+      "strict": true,
+      "why": "Дієслово й займенники пишемо разом. *Dí-me-lo* — esdrújula, тому знак з'являється, хоч *di* його не має."
+    },
+    {
+      "id": "accent-rules-22",
+      "type": "fill",
+      "q": "Mi hijo aprendió a leer muy ___ (rápido + -mente).",
+      "answer": [
+        "rápidamente"
+      ],
+      "strict": true,
+      "why": "Прикметник *rápido* має жіночу форму *rápida* і зберігає свій знак: *rápidamente*."
+    },
+    {
+      "id": "accent-rules-23",
+      "type": "order",
+      "words": [
+        "No",
+        "sé",
+        "dónde",
+        "está",
+        "la",
+        "estación"
+      ],
+      "answer": [
+        "No sé dónde está la estación"
+      ],
+      "hint": "Я не знаю, де вокзал.",
+      "why": "*Sé* — «я знаю», *dónde* — непряме питання, *está* — aguda на голосну: усі три слова мають знак."
+    },
+    {
+      "id": "accent-rules-24",
+      "type": "order",
+      "words": [
+        "Dime",
+        "cuándo",
+        "vuelves",
+        "a",
+        "tu",
+        "país"
+      ],
+      "answer": [
+        "Dime cuándo vuelves a tu país"
+      ],
+      "hint": "Скажи мені, коли повернешся до своєї країни.",
+      "why": "*Cuándo* має знак, бо це непряме питання; *tu* — «твій», без знака; *país* — зіяння, завжди зі знаком."
+    },
+    {
+      "id": "accent-rules-25",
+      "type": "order",
+      "words": [
+        "Aún",
+        "no",
+        "sé",
+        "qué",
+        "quiero"
+      ],
+      "answer": [
+        "Aún no sé qué quiero",
+        "No sé aún qué quiero",
+        "No sé qué quiero aún"
+      ],
+      "hint": "Я ще не знаю, чого хочу.",
+      "why": "*Aún* = *todavía*, тому зі знаком; *sé* — «знаю», *qué* — непряме питання."
+    },
+    {
+      "id": "accent-rules-26",
+      "type": "order",
+      "words": [
+        "Él",
+        "vive",
+        "aquí",
+        "y",
+        "tú",
+        "vives",
+        "allí"
+      ],
+      "answer": [
+        "Él vive aquí y tú vives allí",
+        "Tú vives allí y él vive aquí"
+      ],
+      "hint": "Він живе тут, а ти живеш там.",
+      "why": "Займенники *él* і *tú* мають знак, бо існують *el* (артикль) і *tu* («твій»)."
+    }
+  ]
+}

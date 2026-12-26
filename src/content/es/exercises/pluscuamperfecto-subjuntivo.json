@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "pluscuamperfecto-subjuntivo-1",
+      "type": "choice",
+      "q": "Cuando llegamos, nos extrañó que la tienda ya ___.",
+      "options": [
+        "hubiera cerrado",
+        "había cerrado",
+        "habría cerrado",
+        "ha cerrado"
+      ],
+      "answer": 0,
+      "why": "*Nos extrañó que* — почуття, отже subjuntivo, а магазин зачинився ще до нашого приходу: *hubiera cerrado*. *Había cerrado* — правильний час, але indicativo; *habría cerrado* — condicional, після такого сигналу він не стоїть."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-2",
+      "type": "choice",
+      "q": "He suspendido el examen. Ojalá ___ más.",
+      "options": [
+        "había estudiado",
+        "hubiera estudiado",
+        "habría estudiado",
+        "haya estudiado"
+      ],
+      "answer": 1,
+      "why": "Іспит уже не складено, тож це жаль про минуле: *ojalá hubiera estudiado*. *Haya estudiado* означало б, що ми ще не знаємо, вчився я чи ні, а *habría* і *había* після *ojalá* не вживають."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-3",
+      "type": "choice",
+      "q": "Ojalá ___ más dinero ahora mismo: me compraría este piso.",
+      "options": [
+        "hubiera tenido",
+        "tendría",
+        "tuviera",
+        "haya tenido"
+      ],
+      "answer": 2,
+      "why": "*Ahora mismo* — мрія про теперішнє, тому *ojalá tuviera*. *Hubiera tenido* — жаль про минуле, а *tendría* — condicional, після *ojalá* він неможливий."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-4",
+      "type": "choice",
+      "q": "Pablo salió hace dos horas y no sé nada de él. Ojalá ___ bien a casa.",
+      "options": [
+        "hubiera llegado",
+        "ha llegado",
+        "habría llegado",
+        "haya llegado"
+      ],
+      "answer": 3,
+      "why": "Ми ще не знаємо, чи він доїхав, і сподіваємося: *ojalá haya llegado*. *Hubiera llegado* означало б «шкода, що не доїхав», а *ha llegado* — indicativo, який після *ojalá* не стоїть."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-5",
+      "type": "choice",
+      "q": "En aquella empresa no había nadie que ___ en el extranjero antes.",
+      "options": [
+        "hubiera trabajado",
+        "había trabajado",
+        "habría trabajado",
+        "ha trabajado"
+      ],
+      "answer": 0,
+      "why": "*No había nadie que* — такої людини не існувало, тому subjuntivo; досвід мав бути ще раніше — *hubiera trabajado*. *Había trabajado* сказали б про реальну людину: *Había una chica que había trabajado…*"
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-6",
+      "type": "choice",
+      "q": "¡Enhorabuena, Lucía! Me alegro de que ___ el trabajo.",
+      "options": [
+        "hubieras conseguido",
+        "hayas conseguido",
+        "has conseguido",
+        "habrás conseguido"
+      ],
+      "answer": 1,
+      "why": "Головне дієслово *me alegro* — у теперішньому, тому дія, що вже сталася, стоїть у perfecto de subjuntivo: *hayas conseguido*. *Hubieras conseguido* — пара до минулого *me alegré*."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-7",
+      "type": "choice",
+      "q": "Nos dio pena que vosotros no ___ venir a la boda del sábado pasado.",
+      "options": [
+        "habíais podido",
+        "habríais podido",
+        "hubierais podido",
+        "hubieran podido"
+      ],
+      "answer": 2,
+      "why": "*Nos dio pena que* вимагає subjuntivo, а підмет *vosotros* — форми *hubierais*. *Hubieran* — це *ellos* або *ustedes*, *habíais* — indicativo."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Era raro que Marta no había llamado.",
+        "Era raro que Marta no habría llamado.",
+        "Era raro que Marta no ha llamado.",
+        "Era raro que Marta no hubiera llamado."
+      ],
+      "answer": 3,
+      "why": "Оцінка *era raro que* потребує subjuntivo, а дія сталася раніше: *hubiera llamado*. Інші три речення мають після сигналу indicativo чи condicional."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-9",
+      "type": "choice",
+      "q": "Оберіть переклад: «Якби ж я взяв із собою парасольку!» (а я вже мокрий).",
+      "options": [
+        "¡Ojalá hubiera traído el paraguas!",
+        "¡Ojalá habría traído el paraguas!",
+        "¡Ojalá traiga el paraguas!",
+        "¡Ojalá haya traído el paraguas!"
+      ],
+      "answer": 0,
+      "why": "Парасольки немає, змінити цього не можна — *ojalá hubiera traído*. *Ojalá haya traído* — «сподіваюся, що взяв», *ojalá traiga* — надія на майбутнє, а *habría* після *ojalá* — помилка."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-10",
+      "type": "choice",
+      "q": "Ojalá hubieras visto aquella película. Що це означає?",
+      "options": [
+        "Можливо, ти її бачив, я не знаю.",
+        "Ти її не бачив, і мені шкода.",
+        "Сподіваюся, ти її скоро подивишся.",
+        "Ти її бачив, і я радий."
+      ],
+      "answer": 1,
+      "why": "*Ojalá* + *hubiera* + participio говорить про те, чого не сталося: ти фільму не бачив. «Можливо, бачив» — *ojalá hayas visto*, «подивишся» — *ojalá veas*."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-11",
+      "type": "choice",
+      "q": "Yo no creía que mis padres ya ___ las maletas.",
+      "options": [
+        "hubiera hecho",
+        "hubieran hacido",
+        "hubieran hecho",
+        "habrían hecho"
+      ],
+      "answer": 2,
+      "why": "Підмет *mis padres* — множина, тому *hubieran*, а participio від *hacer* — *hecho*. *Hubiera* — однина, форми *hacido* не існує."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-12",
+      "type": "choice",
+      "q": "A mi jefa le molestó que nadie la ___ antes.",
+      "options": [
+        "había avisado",
+        "habría avisado",
+        "hubiera avisar",
+        "hubiera avisado"
+      ],
+      "answer": 3,
+      "why": "*Le molestó que* — почуття, а попередити мали ще раніше: *hubiera avisado*. *Había avisado* стояло б після *porque*: *se enfadó porque nadie la había avisado*. Після *hubiera* потрібне participio, не інфінітив."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-13",
+      "type": "fill",
+      "q": "Cuando volví a casa, me sorprendió que los niños ya se ___ (dormir).",
+      "answer": [
+        "hubieran dormido",
+        "hubiesen dormido"
+      ],
+      "why": "*Me sorprendió que* потребує subjuntivo, а *ya* показує, що діти заснули ще до мого повернення: *hubieran dormido*. *Hubiesen dormido* — рівноправний варіант."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-14",
+      "type": "fill",
+      "q": "Ojalá ___ (nacer, yo) en una ciudad con mar, pero nací en Madrid.",
+      "answer": [
+        "hubiera nacido",
+        "hubiese nacido"
+      ],
+      "why": "Факт уже не змінити (*nací en Madrid*), тому *ojalá hubiera nacido*. Можна й *hubiese nacido*."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-15",
+      "type": "fill",
+      "q": "Hemos perdido el tren. Ojalá ___ (salir, nosotros) antes de casa.",
+      "answer": [
+        "hubiéramos salido",
+        "hubiésemos salido"
+      ],
+      "why": "Потяг уже пішов — це жаль про минуле: *hubiéramos salido*. Форма *nosotros* має знак наголосу; *hubiésemos salido* теж правильне."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-16",
+      "type": "fill",
+      "q": "Quería hablar de aquella novela, pero no encontré a nadie que ya la ___ (leer).",
+      "answer": [
+        "hubiera leído",
+        "hubiese leído"
+      ],
+      "why": "*No encontré a nadie que* — такої людини немає, отже subjuntivo; прочитати мали раніше (*ya*): *hubiera leído* або *hubiese leído*."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-17",
+      "type": "fill",
+      "q": "Fue una lástima que el museo ya ___ (haber) cerrado cuando llegamos.",
+      "answer": [
+        "hubiera",
+        "hubiese"
+      ],
+      "why": "*Fue una lástima que* — оцінка, тож *haber* стоїть у subjuntivo: *hubiera cerrado*. *Había* було б indicativo. *Hubiese* означає те саме."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-18",
+      "type": "fill",
+      "q": "Ojalá no ___ (haber, yo) comprado nunca este coche: siempre está en el taller.",
+      "answer": [
+        "hubiera",
+        "hubiese"
+      ],
+      "why": "Машину я купив і тепер шкодую: *ojalá no hubiera comprado*. Українське «краще б я не купував» не веде до *habría*. *Hubiese* теж правильне."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-19",
+      "type": "fill",
+      "q": "Mis abuelos dudaban de que nosotros ___ (haber) apagado el gas.",
+      "answer": [
+        "hubiéramos",
+        "hubiésemos"
+      ],
+      "why": "*Dudaban de que* — сумнів у минулому, а газ мали вимкнути раніше: *hubiéramos apagado*. Варіант *hubiésemos* рівноправний."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-20",
+      "type": "fill",
+      "q": "Ojalá me lo ___ (haber, tú) dicho antes; ahora ya es tarde.",
+      "answer": [
+        "hubieras",
+        "hubieses"
+      ],
+      "why": "Ти не сказав, і вже пізно — жаль про минуле: *ojalá me lo hubieras dicho*. З *tú* — *hubieras* або *hubieses*."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-21",
+      "type": "order",
+      "words": [
+        "Ojalá",
+        "hubieras",
+        "venido",
+        "con",
+        "nosotros"
+      ],
+      "answer": [
+        "Ojalá hubieras venido con nosotros"
+      ],
+      "hint": "Шкода, що ти не пішов із нами.",
+      "why": "*Ojalá* + *hubieras* + participio: ти не прийшов, і мені шкода. Українське «не» тут зникає."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "alegré",
+        "de",
+        "que",
+        "todo",
+        "hubiera",
+        "salido",
+        "bien"
+      ],
+      "answer": [
+        "Me alegré de que todo hubiera salido bien",
+        "Me alegré de que hubiera salido todo bien",
+        "Me alegré de que hubiera salido bien todo"
+      ],
+      "hint": "Я зрадів, що все вийшло добре.",
+      "why": "*Me alegré de que* + subjuntivo, а все вийшло добре ще до цього: *hubiera salido*. Підмет *todo* може стояти й після дієслова, але не між *hubiera* і *salido*."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-23",
+      "type": "order",
+      "words": [
+        "No",
+        "creía",
+        "que",
+        "lo",
+        "hubieras",
+        "hecho",
+        "tú",
+        "solo"
+      ],
+      "answer": [
+        "No creía que lo hubieras hecho tú solo",
+        "No creía que tú solo lo hubieras hecho",
+        "No creía que tú lo hubieras hecho solo"
+      ],
+      "hint": "Я не думав, що ти зробив це сам.",
+      "why": "*No creía que* — сумнів у минулому, дія ще раніша: *hubieras hecho*. Займенник *lo* стоїть перед *hubieras*."
+    },
+    {
+      "id": "pluscuamperfecto-subjuntivo-24",
+      "type": "order",
+      "words": [
+        "Ojalá",
+        "no",
+        "hubiéramos",
+        "vendido",
+        "la",
+        "casa"
+      ],
+      "answer": [
+        "Ojalá no hubiéramos vendido la casa"
+      ],
+      "hint": "Краще б ми не продавали будинок.",
+      "why": "Будинок уже продано, і ми шкодуємо: *ojalá no hubiéramos vendido*. *No* стоїть перед *hubiéramos*, а participio не змінюється."
+    }
+  ]
+}

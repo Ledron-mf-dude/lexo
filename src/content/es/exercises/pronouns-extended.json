@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "pronouns-extended-1",
+      "type": "choice",
+      "q": "Tenía tanta hambre que ___ toda la tortilla.",
+      "options": [
+        "me comí",
+        "se comí",
+        "me comió",
+        "comíme"
+      ],
+      "answer": 0,
+      "why": "Повна кількість (*toda la tortilla*) — *comerse*; займенник і дієслово в одній особі: *yo me comí*. *Se* — для третьої особи, а після особової форми займенник не приєднують."
+    },
+    {
+      "id": "pronouns-extended-2",
+      "type": "choice",
+      "q": "Niños, antes de cenar tenéis que lavaros ___ manos.",
+      "options": [
+        "vuestras",
+        "las",
+        "os",
+        "sus"
+      ],
+      "answer": 1,
+      "why": "Власника вже показує *-os* у *lavaros*, тому перед частиною тіла — артикль: *las manos*. Українське «свої руки» тягне до *vuestras*, але тут воно зайве."
+    },
+    {
+      "id": "pronouns-extended-3",
+      "type": "choice",
+      "q": "A mi vecina ___ robaron el bolso en el metro.",
+      "options": [
+        "la",
+        "lo",
+        "le",
+        "se"
+      ],
+      "answer": 2,
+      "why": "«У неї вкрали» — непрямий додаток: *le robaron*. Прямий додаток тут — *el bolso*, тож *la* неправильне."
+    },
+    {
+      "id": "pronouns-extended-4",
+      "type": "choice",
+      "q": "A Marta ___ pregunté la hora, pero no llevaba reloj.",
+      "options": [
+        "la",
+        "lo",
+        "se",
+        "le"
+      ],
+      "answer": 3,
+      "why": "*Preguntar* — «кому?»: *le pregunté*. Українською «запитати її», тому тягне до *la*, але в нормі це помилка (laísmo)."
+    },
+    {
+      "id": "pronouns-extended-5",
+      "type": "choice",
+      "q": "Esta novela es tan buena que me ___ leí en dos días.",
+      "options": [
+        "la",
+        "le",
+        "lo",
+        "se"
+      ],
+      "answer": 0,
+      "why": "Прочитав повністю — *leerse*; *esta novela* — річ, жіночий рід: *me la leí*. *Le* про річ — помилка."
+    },
+    {
+      "id": "pronouns-extended-6",
+      "type": "choice",
+      "q": "A mi hermana ___ vi ayer en el mercado.",
+      "options": [
+        "le",
+        "la",
+        "lo",
+        "se"
+      ],
+      "answer": 1,
+      "why": "*Ver* — «кого?»: *la vi*. *Le* замість прямого додатка норма приймає лише про чоловіка, не про жінку."
+    },
+    {
+      "id": "pronouns-extended-7",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Mis hijos se beben leche por la mañana.",
+        "Mis hijos les beben leche por la mañana.",
+        "Mis hijos beben leche por la mañana.",
+        "Mis hijos beben se leche por la mañana."
+      ],
+      "answer": 2,
+      "why": "Кількості не названо, тому без *se*: *beben leche*. *Se beben* потребує кількості: *se beben un vaso de leche*."
+    },
+    {
+      "id": "pronouns-extended-8",
+      "type": "choice",
+      "q": "Juan se rompió ___ pierna esquiando.",
+      "options": [
+        "su",
+        "le",
+        "suya",
+        "la"
+      ],
+      "answer": 3,
+      "why": "Чия нога, показує *se*, тому перед нею артикль: *se rompió la pierna*. Можна й *una pierna*, але не *su*."
+    },
+    {
+      "id": "pronouns-extended-9",
+      "type": "choice",
+      "q": "«Anda, no te me enfades». Що це означає?",
+      "options": [
+        "Ну, не сердься на мене.",
+        "Ну, я на тебе не серджуся.",
+        "Ну, не серди мене.",
+        "Ну, ти ніколи не сердишся."
+      ],
+      "answer": 0,
+      "why": "*Enfadarse* — «сердитися», тому *no te enfades* — «не сердься». Додаткове *me* показує, що це хвилює того, хто говорить."
+    },
+    {
+      "id": "pronouns-extended-10",
+      "type": "choice",
+      "q": "«El niño no me come nada». Що це означає?",
+      "options": [
+        "Дитина нічого в мене не забирає.",
+        "Дитина в мене нічого не їсть, і я хвилююся.",
+        "Я нічого не даю дитині їсти.",
+        "Дитина не хоче, щоб я їв."
+      ],
+      "answer": 1,
+      "why": "*Me* тут — зацікавлена особа: дитина нічого не їсть, і мене це турбує. Без *me* факт той самий, лише без особистого ставлення."
+    },
+    {
+      "id": "pronouns-extended-11",
+      "type": "choice",
+      "q": "—¿Has visto mi paraguas? —Sí, ___ he dejado en la entrada.",
+      "options": [
+        "le",
+        "la",
+        "lo",
+        "les"
+      ],
+      "answer": 2,
+      "why": "*El paraguas* — річ чоловічого роду, прямий додаток: *lo*. *Le* замість речі — помилка, навіть там, де про чоловіка кажуть *le he visto*."
+    },
+    {
+      "id": "pronouns-extended-12",
+      "type": "choice",
+      "q": "A mis abuelos ___ encanta pasear por el puerto.",
+      "options": [
+        "los",
+        "las",
+        "se",
+        "les"
+      ],
+      "answer": 3,
+      "why": "*Encantar*, як і *gustar*, має непрямий додаток «кому?»: *les encanta*. *Los* і *las* — прямий додаток, а його тут немає."
+    },
+    {
+      "id": "pronouns-extended-13",
+      "type": "choice",
+      "q": "Ayer vi a Ana y ___ dije que la reunión empezaba a las diez.",
+      "options": [
+        "le",
+        "la",
+        "lo",
+        "se"
+      ],
+      "answer": 0,
+      "why": "«Сказати їй» — «кому?», тому *le dije*. *La dije* — laísmo: у Мадриді таке чути, але норма цього не приймає."
+    },
+    {
+      "id": "pronouns-extended-14",
+      "type": "fill",
+      "q": "Mi hijo ___ bebió dos vasos de agua seguidos.",
+      "answer": [
+        "se"
+      ],
+      "hint": "(займенник: випив повністю)",
+      "why": "Названо кількість (*dos vasos*) — *beberse*; підмет *mi hijo*, тому *se bebió*. Без *se* речення теж можливе, але займенник підкреслює «випив повністю»."
+    },
+    {
+      "id": "pronouns-extended-15",
+      "type": "fill",
+      "q": "Cierra ___ ojos, que tengo una sorpresa para ti.",
+      "answer": [
+        "los"
+      ],
+      "hint": "(артикль)",
+      "why": "Частина тіла — з артиклем: *cierra los ojos*, без *tus*."
+    },
+    {
+      "id": "pronouns-extended-16",
+      "type": "fill",
+      "q": "A Lucía ___ han robado la bici.",
+      "answer": [
+        "le"
+      ],
+      "why": "«У Лусії вкрали» — людина стоїть у непрямому додатку: *le han robado la bici*."
+    },
+    {
+      "id": "pronouns-extended-17",
+      "type": "fill",
+      "q": "—¿Queda paella? —No, ya nos ___ hemos comido toda.",
+      "answer": [
+        "la"
+      ],
+      "why": "*Comerse* + *la paella*: *nos* відповідає підмету «ми», *la* замінює *la paella*."
+    },
+    {
+      "id": "pronouns-extended-18",
+      "type": "fill",
+      "q": "A tu hermana ___ interesa mucho la historia.",
+      "answer": [
+        "le"
+      ],
+      "why": "*Interesar* — як *gustar*, «кому?»: *le interesa*. *La* тут було б laísmo."
+    },
+    {
+      "id": "pronouns-extended-19",
+      "type": "fill",
+      "q": "¿Las llaves? Carlos ___ dejó en la mesa.",
+      "answer": [
+        "las"
+      ],
+      "why": "*Las llaves* — річ, прямий додаток на початку речення повторюємо: *las dejó*."
+    },
+    {
+      "id": "pronouns-extended-20",
+      "type": "fill",
+      "q": "El libro era tan divertido que ___ leí entero en una tarde.",
+      "answer": [
+        "me lo",
+        "lo"
+      ],
+      "hint": "(один або два займенники)",
+      "why": "*El libro* — *lo*; «прочитав повністю» — *leerse*, тому *me lo leí entero*. Просте *lo leí* теж правильне, а *le leí* про річ — ні."
+    },
+    {
+      "id": "pronouns-extended-21",
+      "type": "fill",
+      "q": "Olena, quítate ___ abrigo: aquí hace mucho calor.",
+      "answer": [
+        "el"
+      ],
+      "hint": "(артикль)",
+      "why": "Одяг: власника показує *te* в *quítate*, тому перед іменником артикль *el*, а не *tu*."
+    },
+    {
+      "id": "pronouns-extended-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "he",
+        "leído",
+        "el",
+        "libro",
+        "en",
+        "un",
+        "día"
+      ],
+      "answer": [
+        "Me he leído el libro en un día",
+        "En un día me he leído el libro",
+        "Me he leído en un día el libro"
+      ],
+      "hint": "Я прочитав книжку за один день.",
+      "why": "*Leerse* + ціла книжка — доведено до кінця. *Me* стоїть перед *he*."
+    },
+    {
+      "id": "pronouns-extended-23",
+      "type": "order",
+      "words": [
+        "Ana",
+        "se",
+        "ha",
+        "roto",
+        "el",
+        "brazo"
+      ],
+      "answer": [
+        "Ana se ha roto el brazo",
+        "Se ha roto el brazo Ana"
+      ],
+      "hint": "Ана зламала руку.",
+      "why": "Власника показує *se*, тому *el brazo* з артиклем, без *su*."
+    },
+    {
+      "id": "pronouns-extended-24",
+      "type": "order",
+      "words": [
+        "Anoche",
+        "nos",
+        "robaron",
+        "el",
+        "coche"
+      ],
+      "answer": [
+        "Anoche nos robaron el coche",
+        "Nos robaron el coche anoche",
+        "Nos robaron anoche el coche"
+      ],
+      "hint": "Учора ввечері в нас украли машину.",
+      "why": "«У нас украли» — *nos robaron*; перед *coche* артикль, а не *nuestro*."
+    },
+    {
+      "id": "pronouns-extended-25",
+      "type": "order",
+      "words": [
+        "A",
+        "Marta",
+        "le",
+        "dije",
+        "la",
+        "verdad"
+      ],
+      "answer": [
+        "A Marta le dije la verdad",
+        "Le dije la verdad a Marta",
+        "Le dije a Marta la verdad"
+      ],
+      "hint": "Марті я сказав правду.",
+      "why": "*Decir* — «кому?», тому *le*. *A Marta* може стояти на початку, після дієслова або в кінці, а *le* лишається."
+    }
+  ]
+}

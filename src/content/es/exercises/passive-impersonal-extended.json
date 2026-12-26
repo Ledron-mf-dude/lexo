@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "passive-impersonal-extended-1",
+      "type": "choice",
+      "q": "Ayer ___ a los dos ladrones que robaron en el museo.",
+      "options": [
+        "se detuvo",
+        "se detuvieron",
+        "fueron detenidos",
+        "fue detenido"
+      ],
+      "answer": 0,
+      "why": "Після *se* йде конкретна людина з *a*, тому дієслово в однині: *se detuvo a los ladrones*. Пасив *fueron detenidos* не поєднується з *a*: *Los ladrones fueron detenidos*."
+    },
+    {
+      "id": "passive-impersonal-extended-2",
+      "type": "choice",
+      "q": "Con la crisis ___ muchas tiendas del centro.",
+      "options": [
+        "se cerró",
+        "se cerraron",
+        "se cerró a",
+        "fue cerrado"
+      ],
+      "answer": 1,
+      "why": "*Tiendas* — річ, без *a*, тому дієслово узгоджується з нею: *se cerraron*. Однина *se cerró a* буває лише з людьми."
+    },
+    {
+      "id": "passive-impersonal-extended-3",
+      "type": "choice",
+      "q": "A los pasajeros ___ del retraso por correo electrónico.",
+      "options": [
+        "se les informaron",
+        "fueron informados",
+        "se les informó",
+        "se informaron"
+      ],
+      "answer": 2,
+      "why": "*Se* + займенник + однина: *se les informó*, хоч пасажирів багато. З пасивом *fueron informados* не було б *a* на початку."
+    },
+    {
+      "id": "passive-impersonal-extended-4",
+      "type": "choice",
+      "q": "Al principio es duro vivir en otro país, pero al final ___ a todo.",
+      "options": [
+        "se se acostumbra",
+        "uno acostumbra",
+        "se uno acostumbra",
+        "uno se acostumbra"
+      ],
+      "answer": 3,
+      "why": "*Acostumbrarse* вже має *se*, друге *se* неможливе, тому узагальнене *uno se acostumbra*. *Uno* стоїть перед *se*."
+    },
+    {
+      "id": "passive-impersonal-extended-5",
+      "type": "choice",
+      "q": "Cuando se es ___, no se piensa en la jubilación.",
+      "options": [
+        "joven",
+        "jóvenes",
+        "juventud",
+        "los jóvenes"
+      ],
+      "answer": 0,
+      "why": "Після безособового *se es* прикметник стоїть в однині: *joven*. Йдеться про людину взагалі, хоч українською можна сказати «коли ми молоді»."
+    },
+    {
+      "id": "passive-impersonal-extended-6",
+      "type": "choice",
+      "q": "A Cervantes ___ el padre de la novela moderna.",
+      "options": [
+        "se le consideran",
+        "se le considera",
+        "es considerado",
+        "se les considera"
+      ],
+      "answer": 1,
+      "why": "Одна людина — *le*, а дієслово після безособового *se* в однині: *se le considera*. З *es considerado* речення почалося б без *a*: *Cervantes es considerado…*"
+    },
+    {
+      "id": "passive-impersonal-extended-7",
+      "type": "choice",
+      "q": "Está previsto que la nueva línea de metro ___ en mayo.",
+      "options": [
+        "abre",
+        "abrirá",
+        "abra",
+        "abrir"
+      ],
+      "answer": 2,
+      "why": "Після *está previsto que* стоїть subjuntivo: *abra*. Українське «відкриється» спокушає взяти futuro, але план іще не факт."
+    },
+    {
+      "id": "passive-impersonal-extended-8",
+      "type": "choice",
+      "q": "La nueva directora ha sido ___ esta mañana.",
+      "options": [
+        "elegido",
+        "elegir",
+        "eligiendo",
+        "elegida"
+      ],
+      "answer": 3,
+      "why": "У пасиві participio узгоджується з підметом: *la directora → elegida*. *Sido* не змінюється, а *elegida* — так."
+    },
+    {
+      "id": "passive-impersonal-extended-9",
+      "type": "choice",
+      "q": "У якому реченні *se* безособове («люди взагалі»)?",
+      "options": [
+        "En esta empresa se trabaja mucho.",
+        "Ana se peina delante del espejo.",
+        "Ya se lo dije ayer a Pablo.",
+        "Perdona, se me ha caído el vaso."
+      ],
+      "answer": 0,
+      "why": "*Se trabaja mucho* — «тут багато працюють», підмета немає. *Se peina* — зворотне, *se lo dije* — «йому», *se me ha caído* — мимовільна подія."
+    },
+    {
+      "id": "passive-impersonal-extended-10",
+      "type": "choice",
+      "q": "У якому реченні *se* означає «йому» або «їй»?",
+      "options": [
+        "Aquí se vive muy bien.",
+        "¿El libro? Se lo di ayer.",
+        "Mis abuelos se quieren mucho.",
+        "Se me olvidó tu cumpleaños."
+      ],
+      "answer": 1,
+      "why": "Перед *lo, la, los, las* займенник *le* стає *se*: *se lo di* — «я йому (їй) її дав». *Se quieren* — взаємне, *se vive* — безособове."
+    },
+    {
+      "id": "passive-impersonal-extended-11",
+      "type": "choice",
+      "q": "Es fácil de entender: si ___ mucho y no te mueves, engordas.",
+      "options": [
+        "comen",
+        "come",
+        "comes",
+        "comemos"
+      ],
+      "answer": 2,
+      "why": "Узагальнене *tú* — «будь-хто»: *si comes…, engordas*. Форми *te mueves* і *engordas* уже показують другу особу, тож інша не підходить."
+    },
+    {
+      "id": "passive-impersonal-extended-12",
+      "type": "choice",
+      "q": "Як правильно сказати, що дім належав дідусеві й бабусі?",
+      "options": [
+        "Esta casa fue tenida por mis abuelos.",
+        "Esta casa fue tenido de mis abuelos.",
+        "Esta casa se tuvo por mis abuelos.",
+        "Esta casa era de mis abuelos."
+      ],
+      "answer": 3,
+      "why": "*Tener* не має пасиву з *ser*, тому *era de* або *pertenecía a*. Після *se* виконавця з *por* теж не називають."
+    },
+    {
+      "id": "passive-impersonal-extended-13",
+      "type": "choice",
+      "q": "Mi jefa ya no está: ___ sustituida por un compañero de Bilbao.",
+      "options": [
+        "ha sido",
+        "ha",
+        "se ha",
+        "ha tenido"
+      ],
+      "answer": 0,
+      "why": "Пасив у perfecto: *ha sido* + participio, а виконавця вводить *por*. Без *sido* речення не є пасивом, а *tener* тут зайве."
+    },
+    {
+      "id": "passive-impersonal-extended-14",
+      "type": "fill",
+      "q": "Anoche se ___ (rescatar) a cinco turistas en la montaña.",
+      "answer": [
+        "rescató"
+      ],
+      "why": "Люди з *a* не є підметом, тому однина: *se rescató a cinco turistas*. *Rescataron* можливе лише без *se*."
+    },
+    {
+      "id": "passive-impersonal-extended-15",
+      "type": "fill",
+      "q": "El mes pasado se ___ (abrir) dos hoteles nuevos en la costa.",
+      "answer": [
+        "abrieron"
+      ],
+      "why": "*Dos hoteles* — річ, без *a*, отже дієслово в множині: *se abrieron*."
+    },
+    {
+      "id": "passive-impersonal-extended-16",
+      "type": "fill",
+      "q": "El puente nuevo va a ser ___ (inaugurar) por el alcalde.",
+      "answer": [
+        "inaugurado"
+      ],
+      "why": "*Ir a* + *ser* + participio; воно узгоджується з *el puente*: *inaugurado*. Виконавця додає *por*."
+    },
+    {
+      "id": "passive-impersonal-extended-17",
+      "type": "fill",
+      "q": "Las obras han ___ (ser) aprobadas por el ayuntamiento.",
+      "answer": [
+        "sido"
+      ],
+      "why": "Пасив у perfecto: *han sido aprobadas*. *Sido* незмінне, узгоджується лише *aprobadas*."
+    },
+    {
+      "id": "passive-impersonal-extended-18",
+      "type": "fill",
+      "q": "A Marta se ___ considera la mejor médica del hospital.",
+      "answer": [
+        "la",
+        "le"
+      ],
+      "hint": "(займенник)",
+      "why": "Між *se* та дієсловом стоїть займенник, що заміняє Марту: *la* або *le*. Дієслово в однині, бо речення безособове."
+    },
+    {
+      "id": "passive-impersonal-extended-19",
+      "type": "fill",
+      "q": "Cuando ___ se levanta a las cinco todos los días, acaba agotado.",
+      "answer": [
+        "uno"
+      ],
+      "hint": "(узагальнено: я, як і кожен)",
+      "why": "*Levantarse* вже має *se*, тому «людина взагалі» — *uno*: *cuando uno se levanta*."
+    },
+    {
+      "id": "passive-impersonal-extended-20",
+      "type": "fill",
+      "q": "Está previsto que las clases ___ (empezar) el 10 de septiembre.",
+      "answer": [
+        "empiecen"
+      ],
+      "why": "*Está previsto que* + subjuntivo: *empiecen*, зі зміною *e → ie* і *z → c*."
+    },
+    {
+      "id": "passive-impersonal-extended-21",
+      "type": "order",
+      "words": [
+        "Se",
+        "busca",
+        "a",
+        "los",
+        "dos",
+        "turistas",
+        "desaparecidos"
+      ],
+      "answer": [
+        "Se busca a los dos turistas desaparecidos"
+      ],
+      "hint": "Розшукують двох зниклих туристів.",
+      "why": "Конкретні люди з *a*, тому *se busca* в однині, хоч туристів двоє."
+    },
+    {
+      "id": "passive-impersonal-extended-22",
+      "type": "order",
+      "words": [
+        "Uno",
+        "nunca",
+        "se",
+        "cansa",
+        "de",
+        "aprender"
+      ],
+      "answer": [
+        "Uno nunca se cansa de aprender",
+        "Nunca se cansa uno de aprender"
+      ],
+      "hint": "Вчитися ніколи не набридає.",
+      "why": "*Cansarse* вже має *se*, тож узагальнений підмет — *uno*. Він може стояти й після дієслова."
+    },
+    {
+      "id": "passive-impersonal-extended-23",
+      "type": "order",
+      "words": [
+        "Se",
+        "les",
+        "avisó",
+        "del",
+        "cambio",
+        "de",
+        "horario"
+      ],
+      "answer": [
+        "Se les avisó del cambio de horario"
+      ],
+      "hint": "Їх попередили про зміну розкладу.",
+      "why": "Порядок: *se* + займенник + дієслово в однині — *se les avisó*."
+    },
+    {
+      "id": "passive-impersonal-extended-24",
+      "type": "order",
+      "words": [
+        "La",
+        "ley",
+        "va",
+        "a",
+        "ser",
+        "aprobada",
+        "mañana"
+      ],
+      "answer": [
+        "La ley va a ser aprobada mañana",
+        "Mañana va a ser aprobada la ley",
+        "Mañana la ley va a ser aprobada",
+        "La ley mañana va a ser aprobada"
+      ],
+      "hint": "Закон буде ухвалено завтра.",
+      "why": "*Va a ser* + participio жіночого роду за *la ley*. *Mañana* може стояти на початку або в кінці."
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "connectors-formal-1",
+      "type": "choice",
+      "q": "___ precio, podemos hablarlo más adelante.",
+      "options": [
+        "En cuanto al",
+        "En cuanto el",
+        "En cuanto",
+        "En cuanto a la"
+      ],
+      "answer": 0,
+      "why": "«Щодо ціни» — *en cuanto a* + *el precio* = *en cuanto al precio*. *En cuanto* без *a* означає «щойно» і потребує дієслова; *la* не пасує до чоловічого роду."
+    },
+    {
+      "id": "connectors-formal-2",
+      "type": "choice",
+      "q": "La empresa ha perdido muchos clientes; ___, tendrá que reducir gastos.",
+      "options": [
+        "con todo",
+        "por consiguiente",
+        "si bien",
+        "a saber"
+      ],
+      "answer": 1,
+      "why": "Друга частина — наслідок першої: «отже», *por consiguiente*. *Con todo* і *si bien* протиставляють, а *a saber* вводить перелік."
+    },
+    {
+      "id": "connectors-formal-3",
+      "type": "choice",
+      "q": "El proyecto es muy interesante. ___, su coste es demasiado alto.",
+      "options": [
+        "De este modo",
+        "A saber",
+        "Ahora bien",
+        "Por consiguiente"
+      ],
+      "answer": 2,
+      "why": "Застереження після похвали — *ahora bien*, «однак». *De este modo* і *por consiguiente* вводили б наслідок, а висока ціна не випливає з цікавості."
+    },
+    {
+      "id": "connectors-formal-4",
+      "type": "choice",
+      "q": "___ el informe es breve, contiene todos los datos necesarios.",
+      "options": [
+        "Con todo",
+        "Ahora bien",
+        "Asimismo",
+        "Si bien"
+      ],
+      "answer": 3,
+      "why": "«Хоча» всередині речення — *si bien*, без коми після неї. *Con todo* і *ahora bien* починають окреме речення, і після них стоїть кома."
+    },
+    {
+      "id": "connectors-formal-5",
+      "type": "choice",
+      "q": "Початок офіційного листа: «___ García: Me dirijo a usted para solicitar información».",
+      "options": [
+        "Estimado señor",
+        "Estimado el señor",
+        "Estimada señor",
+        "Estimado don"
+      ],
+      "answer": 0,
+      "why": "Звертаємося без артикля: *Estimado señor García*. *Don* ставлять перед ім'ям, а не перед самим прізвищем: *don Carlos*."
+    },
+    {
+      "id": "connectors-formal-6",
+      "type": "choice",
+      "q": "Який знак ставлять після звертання в іспанському листі за правилами RAE?",
+      "options": [
+        "Estimada señora López!",
+        "Estimada señora López:",
+        "Estimada señora López.",
+        "Estimada señora López,"
+      ],
+      "answer": 1,
+      "why": "Після звертання — двокрапка. Знак оклику — українська звичка, а кома — англійська."
+    },
+    {
+      "id": "connectors-formal-7",
+      "type": "choice",
+      "q": "Le agradecería que me ___ una copia del documento.",
+      "options": [
+        "envía",
+        "enviará",
+        "enviara",
+        "enviar"
+      ],
+      "answer": 2,
+      "why": "Після *le agradecería que* — imperfecto de subjuntivo: *enviara* (або *enviase*), бо головне дієслово в condicional."
+    },
+    {
+      "id": "connectors-formal-8",
+      "type": "choice",
+      "q": "Яка формула закінчує офіційний лист?",
+      "options": [
+        "Un beso muy fuerte",
+        "Venga, hasta luego",
+        "Un abrazo, tío",
+        "Un cordial saludo"
+      ],
+      "answer": 3,
+      "why": "В офіційному листі прощаються *Un cordial saludo* або *Atentamente*. *Un beso* і *un abrazo* — для рідних і друзів."
+    },
+    {
+      "id": "connectors-formal-9",
+      "type": "choice",
+      "q": "Quedo a la espera ___ su respuesta.",
+      "options": [
+        "de",
+        "a",
+        "por",
+        "en"
+      ],
+      "answer": 0,
+      "why": "«Чекаю на Вашу відповідь» — сталий вислів *quedo a la espera de*. Українське «на» тут не перекладаємо як *en* чи *por*."
+    },
+    {
+      "id": "connectors-formal-10",
+      "type": "choice",
+      "q": "Оберіть речення з правильною пунктуацією.",
+      "options": [
+        "Creo, que los precios van a subir.",
+        "Creo que los precios van a subir.",
+        "Creo que, los precios van a subir.",
+        "Creo que los precios, van a subir."
+      ],
+      "answer": 1,
+      "why": "Перед *que* і після нього коми немає, на відміну від українського «що». Підмет від присудка кома теж не відділяє."
+    },
+    {
+      "id": "connectors-formal-11",
+      "type": "choice",
+      "q": "El curso es para principiantes; ___, para personas que nunca han estudiado español.",
+      "options": [
+        "con todo",
+        "ahora bien",
+        "dicho de otro modo",
+        "si bien"
+      ],
+      "answer": 2,
+      "why": "Те саме пояснено іншими словами — *dicho de otro modo*. *Con todo* і *ahora bien* протиставляють, а *si bien* — «хоча»."
+    },
+    {
+      "id": "connectors-formal-12",
+      "type": "choice",
+      "q": "Яке речення підходить для офіційного листа?",
+      "options": [
+        "Oye, dime los horarios.",
+        "Es que no sé los horarios, ¿vale?",
+        "A ver si me dices los horarios.",
+        "Le ruego que me informe de los horarios."
+      ],
+      "answer": 3,
+      "why": "Офіційно — *usted* і ввічлива формула *le ruego que* + subjuntivo. *Oye, es que, a ver, vale* — слова розмови."
+    },
+    {
+      "id": "connectors-formal-13",
+      "type": "choice",
+      "q": "___ destacar que el número de visitantes ha aumentado un diez por ciento.",
+      "options": [
+        "Cabe",
+        "Hay",
+        "Tiene",
+        "Va"
+      ],
+      "answer": 0,
+      "why": "«Варто зазначити» — *cabe destacar que*. З *hay* і *tiene* потрібне було б *que*, а з *va* — *a*."
+    },
+    {
+      "id": "connectors-formal-14",
+      "type": "choice",
+      "q": "La biblioteca ofrece cursos gratuitos. ___, organiza exposiciones cada mes.",
+      "options": [
+        "En cuanto a",
+        "Asimismo",
+        "Si bien",
+        "A saber"
+      ],
+      "answer": 1,
+      "why": "Додаємо ще один факт — *asimismo*, «так само, крім того». Після *en cuanto a* потрібен іменник, *si bien* — «хоча», *a saber* вводить перелік."
+    },
+    {
+      "id": "connectors-formal-15",
+      "type": "fill",
+      "q": "___ cuanto a su pregunta, le responderemos mañana.",
+      "answer": [
+        "En"
+      ],
+      "why": "«Щодо Вашого запитання» — *en cuanto a*. Вислів починається з *en* і закінчується на *a*."
+    },
+    {
+      "id": "connectors-formal-16",
+      "type": "fill",
+      "q": "Con respecto ___ su solicitud, necesitamos más datos.",
+      "answer": [
+        "a"
+      ],
+      "why": "«Стосовно Вашої заяви» — *con respecto a*. Без *a* цей вислів не приєднує іменника."
+    },
+    {
+      "id": "connectors-formal-17",
+      "type": "fill",
+      "q": "Señor López, le agradecería que nos ___ (confirmar) su asistencia.",
+      "answer": [
+        "confirmara",
+        "confirmase"
+      ],
+      "hint": "(usted)",
+      "why": "Після *le agradecería que* — imperfecto de subjuntivo; звертаємося на *usted*, тож третя особа: *confirmara* або *confirmase*."
+    },
+    {
+      "id": "connectors-formal-18",
+      "type": "fill",
+      "q": "Dos ciudades, ___ saber, Madrid y Barcelona, reciben la mayoría de los turistas.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(«а саме»)",
+      "why": "Перед переліком в офіційному тексті — *a saber*, «а саме»."
+    },
+    {
+      "id": "connectors-formal-19",
+      "type": "fill",
+      "q": "La fábrica cerró en mayo. En ___, muchas familias se fueron del pueblo.",
+      "answer": [
+        "consecuencia"
+      ],
+      "hint": "(внаслідок цього; слово на c…)",
+      "why": "Наслідок закриття — *en consecuencia*, синонім *por consiguiente*. Після вислову — кома."
+    },
+    {
+      "id": "connectors-formal-20",
+      "type": "fill",
+      "q": "Me ___ (dirigirse) a ustedes para presentar una queja.",
+      "answer": [
+        "dirijo"
+      ],
+      "hint": "(yo)",
+      "why": "*Dirigirse* у першій особі пишеться з *j*: *me dirijo*. Це звичайний початок офіційного листа."
+    },
+    {
+      "id": "connectors-formal-21",
+      "type": "fill",
+      "q": "Hay ventajas y problemas, pero en ___, la experiencia ha sido positiva.",
+      "answer": [
+        "definitiva"
+      ],
+      "hint": "(зрештою; слово на d…)",
+      "why": "Підсумок усього тексту — *en definitiva*. Схоже *en suma* теж підсумовує, але підказка просить слово на *d*."
+    },
+    {
+      "id": "connectors-formal-22",
+      "type": "order",
+      "words": [
+        "Quedo",
+        "a",
+        "la",
+        "espera",
+        "de",
+        "su",
+        "respuesta"
+      ],
+      "answer": [
+        "Quedo a la espera de su respuesta"
+      ],
+      "hint": "Чекаю на Вашу відповідь.",
+      "why": "Стала формула в кінці листа: *a la espera de*, з прийменником *de*."
+    },
+    {
+      "id": "connectors-formal-23",
+      "type": "order",
+      "words": [
+        "En",
+        "cuanto",
+        "al",
+        "precio",
+        "podemos",
+        "negociar"
+      ],
+      "answer": [
+        "En cuanto al precio, podemos negociar",
+        "Podemos negociar en cuanto al precio"
+      ],
+      "hint": "Щодо ціни, можемо домовитися.",
+      "why": "*En cuanto a* + *el precio* = *al precio*. Тема зазвичай стоїть на початку, з комою після неї."
+    },
+    {
+      "id": "connectors-formal-24",
+      "type": "order",
+      "words": [
+        "Le",
+        "agradecería",
+        "que",
+        "me",
+        "enviara",
+        "más",
+        "información"
+      ],
+      "answer": [
+        "Le agradecería que me enviara más información"
+      ],
+      "hint": "Я був би Вам вдячний, якби Ви надіслали мені більше інформації.",
+      "why": "*Le agradecería que* + imperfecto de subjuntivo. Українське «якби» тут — *que*, а не *si*."
+    },
+    {
+      "id": "connectors-formal-25",
+      "type": "order",
+      "words": [
+        "Si",
+        "bien",
+        "el",
+        "hotel",
+        "es",
+        "caro",
+        "el",
+        "servicio",
+        "es",
+        "excelente"
+      ],
+      "answer": [
+        "Si bien el hotel es caro, el servicio es excelente",
+        "El servicio es excelente, si bien el hotel es caro"
+      ],
+      "hint": "Хоча готель дорогий, обслуговування чудове.",
+      "why": "*Si bien* — «хоча», стоїть перед тим, чому протиставляємо: *si bien el hotel es caro*. *Pero* в другій частині не потрібне."
+    }
+  ]
+}

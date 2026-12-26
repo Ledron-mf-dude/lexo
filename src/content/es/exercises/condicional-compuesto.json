@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "condicional-compuesto-1",
+      "type": "choice",
+      "q": "Ayer te ___, pero no tenía batería.",
+      "options": [
+        "habría llamado",
+        "llamaría",
+        "habré llamado",
+        "haya llamado"
+      ],
+      "answer": 0,
+      "why": "Учора минуло, дзвінка не було: *habría llamado*. *Llamaría* — «зателефонував би» зараз або завтра; *habré llamado* — здогад «мабуть, зателефонував»."
+    },
+    {
+      "id": "condicional-compuesto-2",
+      "type": "choice",
+      "q": "Me ___ ir a tu boda, pero estaba en el hospital.",
+      "options": [
+        "gustaría",
+        "habría gustado",
+        "habré gustado",
+        "habrían gustado"
+      ],
+      "answer": 1,
+      "why": "Весілля вже відбулося, бажання не здійснилося — *me habría gustado*. *Me gustaría* — про майбутнє; *habrían* не підходить, бо далі інфінітив *ir*, а з ним дієслово в однині."
+    },
+    {
+      "id": "condicional-compuesto-3",
+      "type": "choice",
+      "q": "Aquel día mentiste. Yo en tu lugar ___ la verdad.",
+      "options": [
+        "habrías dicho",
+        "habría decido",
+        "habría dicho",
+        "haya dicho"
+      ],
+      "answer": 2,
+      "why": "Порада заднім числом: *yo en tu lugar habría dicho*, у формі *yo*. *Habrías* — форма *tú*, а participio від *decir* — *dicho*, не *decido*."
+    },
+    {
+      "id": "condicional-compuesto-4",
+      "type": "choice",
+      "q": "Anoche llamé a Ana a las once y no contestó: ya se ___.",
+      "options": [
+        "acostará",
+        "habría acostada",
+        "haya acostado",
+        "habría acostado"
+      ],
+      "answer": 3,
+      "why": "Здогад про те, що сталося ще до мого дзвінка: *se habría acostado* — «мабуть, уже лягла». Participio після *haber* не змінюється, тому *acostada* — помилка; *acostará* — про майбутнє чи теперішнє."
+    },
+    {
+      "id": "condicional-compuesto-5",
+      "type": "choice",
+      "q": "El lunes Marta dijo que para el viernes ya ___ el informe.",
+      "options": [
+        "habría terminado",
+        "habré terminado",
+        "habría terminada",
+        "terminó"
+      ],
+      "answer": 0,
+      "why": "Її слова були *habré terminado*, а після *dijo* вони стають *habría terminado*. *Habré* — форма *yo*, *terminó* суперечить «до п'ятниці», а participio після *haber* не змінюється."
+    },
+    {
+      "id": "condicional-compuesto-6",
+      "type": "choice",
+      "q": "Ahora mismo ___ un café, pero no hay ninguna cafetería abierta.",
+      "options": [
+        "me habría tomado",
+        "me tomaría",
+        "me tomé",
+        "me haya tomado"
+      ],
+      "answer": 1,
+      "why": "*Ahora mismo* — бажання в теперішньому, тому простий condicional: *me tomaría*. *Me habría tomado* — про те, що не вийшло колись раніше."
+    },
+    {
+      "id": "condicional-compuesto-7",
+      "type": "choice",
+      "q": "Cuando salí, la calle estaba mojada. ___ por la noche.",
+      "options": [
+        "Haya llovido",
+        "Lloverá",
+        "Habría llovido",
+        "Habría llovida"
+      ],
+      "answer": 2,
+      "why": "Ми не бачили дощу, а здогадуємося; дощ був раніше за *cuando salí* — *habría llovido*. *Lloverá* — про майбутнє, *haya llovido* потребує слова-сигналу, participio не має форми на *-a* після *haber*."
+    },
+    {
+      "id": "condicional-compuesto-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Yo que tú no habrías vendido el coche.",
+        "Yo que tú no habría vender el coche.",
+        "Yo que tú no haya vendido el coche.",
+        "Yo que tú no habría vendido el coche."
+      ],
+      "answer": 3,
+      "why": "Після *yo que tú* — форма *yo* і participio: *no habría vendido*. *Habrías* — форма *tú*, *vender* — інфінітив, *haya* — subjuntivo."
+    },
+    {
+      "id": "condicional-compuesto-9",
+      "type": "choice",
+      "q": "Оберіть переклад: «Я б залюбки залишився, але останній автобус відходив о десятій».",
+      "options": [
+        "Me habría quedado con gusto, pero el último autobús salía a las diez.",
+        "Me habré quedado con gusto, pero el último autobús salía a las diez.",
+        "Me haya quedado con gusto, pero el último autobús salía a las diez.",
+        "Me había quedado con gusto, pero el último autobús salía a las diez."
+      ],
+      "answer": 0,
+      "why": "Вечір минув, я не залишився — *me habría quedado*. *Me habré quedado* — «мабуть, залишився», *me había quedado* — «я (таки) залишився раніше»."
+    },
+    {
+      "id": "condicional-compuesto-10",
+      "type": "choice",
+      "q": "«No contestó: habría salido». Що означає друга частина?",
+      "options": [
+        "Він вийшов би, але не захотів.",
+        "Мабуть, він на той час уже вийшов.",
+        "Він вийде трохи пізніше.",
+        "Він точно вийшов, я бачив."
+      ],
+      "answer": 1,
+      "why": "Тут *habría salido* — здогад: пояснюємо, чому він не відповів. Факт був би *había salido*, а здогад — *habría salido*."
+    },
+    {
+      "id": "condicional-compuesto-11",
+      "type": "choice",
+      "q": "Nosotros ___ antes, pero perdimos el tren.",
+      "options": [
+        "habríais llegado",
+        "habríamos llegados",
+        "habríamos llegado",
+        "habremos llegado"
+      ],
+      "answer": 2,
+      "why": "З *nosotros* — *habríamos*, participio незмінне: *llegado*. *Habríais* — форма *vosotros*, *habremos llegado* — «вже приїдемо» або «мабуть, приїхали»."
+    },
+    {
+      "id": "condicional-compuesto-12",
+      "type": "choice",
+      "q": "Supongo que cuando tú llegaste a casa de mis padres, ellos ya ___.",
+      "options": [
+        "habría cenado",
+        "habrían cenados",
+        "hayan cenado",
+        "habrían cenado"
+      ],
+      "answer": 3,
+      "why": "Здогад про дію, що закінчилася до *cuando llegaste*: *habrían cenado*. Підмет *ellos* потребує множини *habrían*, а participio лишається *cenado*."
+    },
+    {
+      "id": "condicional-compuesto-13",
+      "type": "choice",
+      "q": "Знаю: «Había perdido las llaves». Здогадуюся: «___ las llaves».",
+      "options": [
+        "Habría perdido",
+        "Habrá perdido",
+        "Perdería",
+        "Haya perdido"
+      ],
+      "answer": 0,
+      "why": "Здогад зберігає крок у часі: *había perdido → habría perdido*. *Habrá perdido* — пара до *ha perdido*, *perdería* — до *perdía*."
+    },
+    {
+      "id": "condicional-compuesto-14",
+      "type": "fill",
+      "q": "Anoche ___ (salir, yo) con vosotros, pero me dolía la cabeza.",
+      "answer": [
+        "habría salido",
+        "hubiera salido",
+        "hubiese salido"
+      ],
+      "why": "Учорашній вечір минув, я не вийшов — *habría salido*. У цьому значенні так само правильно *hubiera salido*. *Saldría* — про сьогодні чи завтра."
+    },
+    {
+      "id": "condicional-compuesto-15",
+      "type": "fill",
+      "q": "Nos ___ (gustar) mucho conocer a tu abuela, pero murió antes de nuestra boda.",
+      "answer": [
+        "habría gustado",
+        "hubiera gustado",
+        "hubiese gustado"
+      ],
+      "why": "Бажання вже не здійсниться: *nos habría gustado*. Далі інфінітив *conocer*, тому однина. *Hubiera gustado* означає те саме."
+    },
+    {
+      "id": "condicional-compuesto-16",
+      "type": "fill",
+      "q": "Ayer cometiste un error: yo en tu lugar no ___ (firmar) aquel contrato.",
+      "answer": [
+        "habría firmado",
+        "hubiera firmado",
+        "hubiese firmado"
+      ],
+      "why": "Договір уже підписано, це докір заднім числом: *yo en tu lugar no habría firmado*. Форма *yo*, бо я ставлю себе на твоє місце."
+    },
+    {
+      "id": "condicional-compuesto-17",
+      "type": "fill",
+      "q": "Hace un año nos prometieron que antes del verano ya ___ (haber) terminado las obras.",
+      "answer": [
+        "habrían"
+      ],
+      "why": "Обіцянка звучала *habremos terminado*, а після *prometieron* — *habrían terminado*. Підмет — «вони», тому множина. *Hubieran* тут не годиться: це не нездійснене бажання, а переказане майбутнє."
+    },
+    {
+      "id": "condicional-compuesto-18",
+      "type": "fill",
+      "q": "Cuando llegué a la oficina, Pablo ya se ___ (haber) ido a casa.",
+      "answer": [
+        "habría"
+      ],
+      "hint": "(мабуть)",
+      "why": "«Мабуть, уже пішов» — здогад про дію до *cuando llegué*: *se habría ido*. Без «мабуть» було б *se había ido*."
+    },
+    {
+      "id": "condicional-compuesto-19",
+      "type": "fill",
+      "q": "¿Tú qué ___ (hacer) en mi lugar aquel día?",
+      "answer": [
+        "habrías hecho",
+        "hubieras hecho",
+        "hubieses hecho"
+      ],
+      "why": "*Aquel día* минув, тому не *harías*, а *habrías hecho*. Питаємо в *tú*, participio від *hacer* — *hecho*."
+    },
+    {
+      "id": "condicional-compuesto-20",
+      "type": "fill",
+      "q": "Con un poco más de tiempo, ayer ___ (ver, nosotros) también el museo.",
+      "answer": [
+        "habríamos visto",
+        "hubiéramos visto",
+        "hubiésemos visto"
+      ],
+      "why": "Учора часу забракло, музею ми не побачили: *habríamos visto*. Participio від *ver* — *visto*. *Hubiéramos visto* теж правильне."
+    },
+    {
+      "id": "condicional-compuesto-21",
+      "type": "order",
+      "words": [
+        "Te",
+        "habría",
+        "llamado",
+        "pero",
+        "no",
+        "tenía",
+        "tu",
+        "número"
+      ],
+      "answer": [
+        "Te habría llamado, pero no tenía tu número"
+      ],
+      "hint": "Я б тобі зателефонував, але не мав твого номера.",
+      "why": "Дзвінка не було, причина — після *pero*. Займенник *te* стоїть перед *habría*."
+    },
+    {
+      "id": "condicional-compuesto-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "habría",
+        "encantado",
+        "verte",
+        "en",
+        "la",
+        "fiesta"
+      ],
+      "answer": [
+        "Me habría encantado verte en la fiesta"
+      ],
+      "hint": "Я б дуже хотів побачити тебе на вечірці (але не вийшло).",
+      "why": "*Me habría encantado* + інфінітив — нездійснене бажання; займенник *te* приєднується до інфінітива: *verte*."
+    },
+    {
+      "id": "condicional-compuesto-23",
+      "type": "order",
+      "words": [
+        "Yo",
+        "en",
+        "tu",
+        "lugar",
+        "habría",
+        "esperado",
+        "un",
+        "poco",
+        "más"
+      ],
+      "answer": [
+        "Yo en tu lugar habría esperado un poco más",
+        "Yo habría esperado un poco más en tu lugar",
+        "En tu lugar yo habría esperado un poco más"
+      ],
+      "hint": "Я на твоєму місці почекав би ще трохи (але ти вже пішов).",
+      "why": "Порада заднім числом: *yo en tu lugar* + *habría esperado*. Вислів *en tu lugar* може стояти й на початку або в кінці."
+    },
+    {
+      "id": "condicional-compuesto-24",
+      "type": "order",
+      "words": [
+        "Dijo",
+        "que",
+        "a",
+        "las",
+        "ocho",
+        "ya",
+        "habría",
+        "llegado"
+      ],
+      "answer": [
+        "Dijo que a las ocho ya habría llegado",
+        "Dijo que ya habría llegado a las ocho",
+        "Dijo que habría llegado ya a las ocho"
+      ],
+      "hint": "Він сказав, що о восьмій уже приїде.",
+      "why": "*Habré llegado* після *dijo* стає *habría llegado*. Українською тут майбутній час."
+    }
+  ]
+}

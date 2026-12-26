@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "reported-speech-extended-1",
+      "type": "choice",
+      "q": "«Yo no he roto el espejo». → Pablo ___ que hubiera roto el espejo.",
+      "options": [
+        "negó",
+        "admitió",
+        "prometió",
+        "aseguró"
+      ],
+      "answer": 0,
+      "why": "Пабло каже, що це неправда, — *negar* («заперечити»), і після нього subjuntivo *hubiera roto*. *Admitió* й *aseguró* мають indicativo та протилежний зміст."
+    },
+    {
+      "id": "reported-speech-extended-2",
+      "type": "choice",
+      "q": "«Sí, es verdad, me equivoqué». → Marta ___ que se había equivocado.",
+      "options": [
+        "negó",
+        "reconoció",
+        "propuso",
+        "exigió"
+      ],
+      "answer": 1,
+      "why": "Марта погоджується, що помилилася, — *reconocer* («визнати») + indicativo. *Negó* суперечить її *sí*, а *propuso* і *exigió* передають вплив на інших."
+    },
+    {
+      "id": "reported-speech-extended-3",
+      "type": "choice",
+      "q": "«¿Por qué no vamos al teatro?» → Aquella tarde Lucía propuso que ___ al teatro.",
+      "options": [
+        "iríamos",
+        "íbamos",
+        "fuéramos",
+        "fuimos"
+      ],
+      "answer": 2,
+      "why": "*Proponer que* впливає на інших, тому потрібен subjuntivo, а в минулому — *fuéramos*. Condicional *iríamos* після *proponer que* не стоїть."
+    },
+    {
+      "id": "reported-speech-extended-4",
+      "type": "choice",
+      "q": "«A las ocho ya habré terminado». → Carlos dijo que a las ocho ya ___, pero a las nueve seguía trabajando.",
+      "options": [
+        "habrá terminado",
+        "haya terminado",
+        "ha terminado",
+        "habría terminado"
+      ],
+      "answer": 3,
+      "why": "Futuro perfecto в переказі стає condicional compuesto: *habré → habría terminado*. *habrá* неможливе: восьма вже минула, а роботу не закінчено."
+    },
+    {
+      "id": "reported-speech-extended-5",
+      "type": "choice",
+      "q": "«Espero que vengáis a mi boda». → En 2019 Ana nos dijo que esperaba que ___ a su boda.",
+      "options": [
+        "fuéramos",
+        "iríamos",
+        "vamos",
+        "fuimos"
+      ],
+      "answer": 0,
+      "why": "*Espero* стало *esperaba*, тому й subjuntivo відступає: *vengáis → fuéramos*. Indicativo *vamos* чи *fuimos* після *esperar que* не вживають."
+    },
+    {
+      "id": "reported-speech-extended-6",
+      "type": "choice",
+      "q": "«Si tuviera dinero, me compraría un barco». → Hace años Juan me dijo que, si ___ dinero, se compraría un barco.",
+      "options": [
+        "tendría",
+        "tuviera",
+        "tenga",
+        "tendrá"
+      ],
+      "answer": 1,
+      "why": "Нереальна умова в переказі не змінюється: *si tuviera…, se compraría*. Після *si* не ставлять ні condicional *tendría*, ні *tenga*."
+    },
+    {
+      "id": "reported-speech-extended-7",
+      "type": "choice",
+      "q": "«¡Enhorabuena por el premio!» → Mis compañeros me ___ por el premio.",
+      "options": [
+        "disculparon",
+        "invitaron",
+        "felicitaron",
+        "rogaron"
+      ],
+      "answer": 2,
+      "why": "*¡Enhorabuena!* — привітання, отже *felicitar por*. *Disculpar* — «вибачити», *invitar* потребує *a*, *rogar* — «дуже просити»."
+    },
+    {
+      "id": "reported-speech-extended-8",
+      "type": "choice",
+      "q": "«Perdonad, he llegado tarde». → Oleh se disculpó ___ llegar tarde.",
+      "options": [
+        "para",
+        "a",
+        "en",
+        "por"
+      ],
+      "answer": 3,
+      "why": "«Вибачитися за» — *disculparse por* + інфінітив або іменник. *Para* назвало б мету, а запізнення — причина вибачень."
+    },
+    {
+      "id": "reported-speech-extended-9",
+      "type": "choice",
+      "q": "«Te llamaré mañana, de verdad». → Pablo me prometió ___ al día siguiente.",
+      "options": [
+        "llamarme",
+        "de llamarme",
+        "que llamarme",
+        "a llamarme"
+      ],
+      "answer": 0,
+      "why": "Обіцяє й телефонуватиме та сама особа, тому після *prometer* одразу інфінітив, без прийменника й без *que*. З *que* було б *que me llamaría*."
+    },
+    {
+      "id": "reported-speech-extended-10",
+      "type": "choice",
+      "q": "«¡Hay muchísimo ruido en esta habitación!» → El cliente se quejó ___ había mucho ruido en la habitación.",
+      "options": [
+        "por",
+        "de que",
+        "en que",
+        "a que"
+      ],
+      "answer": 1,
+      "why": "*Quejarse* керує прийменником *de*, і перед *que* він лишається: *se quejó de que había ruido*."
+    },
+    {
+      "id": "reported-speech-extended-11",
+      "type": "choice",
+      "q": "«¿Quieres cenar con nosotros?» → Mis vecinos me ___ a cenar.",
+      "options": [
+        "propusieron",
+        "pidieron",
+        "invitaron",
+        "sugirieron"
+      ],
+      "answer": 2,
+      "why": "Після пропуску *a cenar*, а прийменник *a* має лише *invitar*. *Proponer* і *sugerir* — без *a*: *me propusieron cenar con ellos*."
+    },
+    {
+      "id": "reported-speech-extended-12",
+      "type": "choice",
+      "q": "«Quiero que todos entreguéis el informe el lunes. ¡Sin excusas!» → La jefa ___ que todos entregáramos el informe el lunes.",
+      "options": [
+        "aseguró",
+        "contestó",
+        "reconoció",
+        "exigió"
+      ],
+      "answer": 3,
+      "why": "Це вимога, тому *exigir que* + subjuntivo *entregáramos*. Після *aseguró, contestó, reconoció* стояв би indicativo, бо вони передають інформацію."
+    },
+    {
+      "id": "reported-speech-extended-13",
+      "type": "choice",
+      "q": "— ¿Vas a venir? — Sí, claro. → Le pregunté a Ana si iba a venir y me dijo ___.",
+      "options": [
+        "que sí",
+        "de sí",
+        "lo sí",
+        "de que sí"
+      ],
+      "answer": 0,
+      "why": "Коротку згоду переказуємо через *que*: *me dijo que sí*. *Decir* не має *de*, тому *de que sí* — помилка."
+    },
+    {
+      "id": "reported-speech-extended-14",
+      "type": "fill",
+      "q": "«No creo que haya llegado el paquete». → El lunes pasado Marta me dijo que no creía que ___ (llegar) el paquete.",
+      "answer": [
+        "hubiera llegado",
+        "hubiese llegado"
+      ],
+      "why": "Perfecto de subjuntivo після *creía* стає pluscuamperfecto: *haya llegado → hubiera llegado* (або *hubiese llegado*)."
+    },
+    {
+      "id": "reported-speech-extended-15",
+      "type": "fill",
+      "q": "«Yo no estuve allí». → El hombre negó ___ (estar) allí aquella noche.",
+      "answer": [
+        "haber estado"
+      ],
+      "hint": "(інфінітив: дія була раніше)",
+      "why": "Та сама особа, тому *negar* + інфінітив, а дія була до розмови: *haber estado*. *No* не потрібне: заперечення вже є в *negó*."
+    },
+    {
+      "id": "reported-speech-extended-16",
+      "type": "fill",
+      "q": "«Por favor, esperen un momento». → La secretaria nos rogó que ___ (esperar) un momento.",
+      "answer": [
+        "esperáramos",
+        "esperásemos"
+      ],
+      "why": "*Rogar que* — прохання, тому subjuntivo, а після *rogó* — imperfecto: *esperáramos* або *esperásemos*. «Ви» стає «ми»."
+    },
+    {
+      "id": "reported-speech-extended-17",
+      "type": "fill",
+      "q": "«Me gustaría vivir en el campo». → En aquella cena Olena nos contó que le ___ (gustar) vivir en el campo.",
+      "answer": [
+        "gustaría"
+      ],
+      "why": "Condicional у переказі не змінюється: *gustaría*. Змінюється лише займенник: *me → le*."
+    },
+    {
+      "id": "reported-speech-extended-18",
+      "type": "fill",
+      "q": "«Gracias por todo, hijo». → Al despedirse, la abuela me ___ (dar) las gracias por todo.",
+      "answer": [
+        "dio"
+      ],
+      "why": "*Gracias* переказуємо виразом *dar las gracias*: *me dio las gracias*. Це одна завершена дія, тому indefinido."
+    },
+    {
+      "id": "reported-speech-extended-19",
+      "type": "fill",
+      "q": "___ los médicos, la operación ha ido muy bien.",
+      "answer": [
+        "Según"
+      ],
+      "hint": "(за словами)",
+      "why": "Джерело слів вводить *según* — просто перед іменником, без *de*: *según los médicos*."
+    },
+    {
+      "id": "reported-speech-extended-20",
+      "type": "fill",
+      "q": "«¿Por qué no probáis la tortilla?» → Aquel día el camarero nos sugirió que ___ (probar) la tortilla.",
+      "answer": [
+        "probáramos",
+        "probásemos"
+      ],
+      "why": "*Sugerir que* — порада, отже subjuntivo; після *sugirió* — imperfecto *probáramos* (або *probásemos*)."
+    },
+    {
+      "id": "reported-speech-extended-21",
+      "type": "fill",
+      "q": "«El restaurante es buenísimo». → Ana me aseguró que el restaurante ___ (ser) buenísimo.",
+      "answer": [
+        "era",
+        "es"
+      ],
+      "why": "*Asegurar* повідомляє, тому indicativo. Зі зсувом часу — *era*; якщо ресторан і досі добрий, можна лишити *es*. Subjuntivo тут неможливий."
+    },
+    {
+      "id": "reported-speech-extended-22",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "negó",
+        "haber",
+        "usado",
+        "mi",
+        "ordenador"
+      ],
+      "answer": [
+        "Mi hermano negó haber usado mi ordenador"
+      ],
+      "hint": "Мій брат заперечив, що користувався моїм комп'ютером.",
+      "why": "Та сама особа, тож *negar* + інфінітив; дія раніша, тому *haber usado*. Окремого *no* немає."
+    },
+    {
+      "id": "reported-speech-extended-23",
+      "type": "order",
+      "words": [
+        "El",
+        "jefe",
+        "propuso",
+        "que",
+        "trabajáramos",
+        "desde",
+        "casa"
+      ],
+      "answer": [
+        "El jefe propuso que trabajáramos desde casa"
+      ],
+      "hint": "Начальник запропонував, щоб ми працювали з дому.",
+      "why": "*Proponer que* + subjuntivo; після *propuso* — imperfecto *trabajáramos*."
+    },
+    {
+      "id": "reported-speech-extended-24",
+      "type": "order",
+      "words": [
+        "Ana",
+        "me",
+        "dio",
+        "las",
+        "gracias",
+        "por",
+        "la",
+        "ayuda"
+      ],
+      "answer": [
+        "Ana me dio las gracias por la ayuda"
+      ],
+      "hint": "Ана подякувала мені за допомогу.",
+      "why": "«Подякувати за» — *dar las gracias por*. Займенник *me* стоїть перед дієсловом."
+    },
+    {
+      "id": "reported-speech-extended-25",
+      "type": "order",
+      "words": [
+        "Nos",
+        "prometieron",
+        "que",
+        "todo",
+        "estaría",
+        "listo"
+      ],
+      "answer": [
+        "Nos prometieron que todo estaría listo",
+        "Nos prometieron que estaría todo listo",
+        "Nos prometieron que estaría listo todo"
+      ],
+      "hint": "Нам пообіцяли, що все буде готове.",
+      "why": "*Prometer que* + indicativo: *estará* після *prometieron* стає condicional *estaría*. *Todo* може стояти й після дієслова."
+    }
+  ]
+}

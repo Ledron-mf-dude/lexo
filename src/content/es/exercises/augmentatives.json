@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "augmentatives-1",
+      "type": "choice",
+      "q": "«¡Vaya cochazo se ha comprado Luis!» Що каже мовець?",
+      "options": [
+        "У Луїса розкішна машина.",
+        "У Луїса стара розбита машина.",
+        "Луїс купив іграшкову машинку.",
+        "Луїс ударився об машину."
+      ],
+      "answer": 0,
+      "why": "*-azo* після *¡vaya…!* — захват: *un cochazo* — розкішна машина. Значення «удар» це слово тут не має, бо Луїс машину купив."
+    },
+    {
+      "id": "augmentatives-2",
+      "type": "choice",
+      "q": "Se enfadó tanto que salió de casa dando un ___.",
+      "options": [
+        "portón",
+        "portazo",
+        "portal",
+        "portero"
+      ],
+      "answer": 1,
+      "why": "«Грюкнути дверима» — *dar un portazo*: *-azo* називає удар чи різкий звук. *Portón* — ворота, *portal* — під'їзд, *portero* — консьєрж або воротар."
+    },
+    {
+      "id": "augmentatives-3",
+      "type": "choice",
+      "q": "Яке слово показує, що дім бідний і поганий?",
+      "options": [
+        "casita",
+        "casona",
+        "casucha",
+        "casera"
+      ],
+      "answer": 2,
+      "why": "*-ucha* — зневажливий суфікс: *una casucha* — халупа. *Casita* — маленький милий дім, *casona* — великий, а *casera* — «домашня» або «власниця житла»."
+    },
+    {
+      "id": "augmentatives-4",
+      "type": "choice",
+      "q": "En el autobús alguien me dio un ___ en las costillas.",
+      "options": [
+        "codo",
+        "codito",
+        "codera",
+        "codazo"
+      ],
+      "answer": 3,
+      "why": "Удар ліктем — *un codazo*. *Codo* — сам лікоть, *codito* — маленький лікоть, а *codera* — налокітник, до того ж жіночого роду."
+    },
+    {
+      "id": "augmentatives-5",
+      "type": "choice",
+      "q": "En el salón hay un sofá y un ___ donde lee mi abuelo.",
+      "options": [
+        "sillón",
+        "sillín",
+        "sillazo",
+        "silla"
+      ],
+      "answer": 0,
+      "why": "*La silla* → *el sillón*, «крісло»: суфікс змінив і рід, і річ. *Sillín* — сидіння велосипеда, а *silla* жіночого роду, тож *un* до неї не пасує."
+    },
+    {
+      "id": "augmentatives-6",
+      "type": "choice",
+      "q": "Mi hijo es muy ___: me hace cien preguntas al día.",
+      "options": [
+        "preguntazo",
+        "preguntón",
+        "pregunto",
+        "pregunta"
+      ],
+      "answer": 1,
+      "why": "Людина, що робить щось забагато, — *-ón*: *preguntar → preguntón*. *-azo* не утворює слів про вдачу."
+    },
+    {
+      "id": "augmentatives-7",
+      "type": "choice",
+      "q": "No digas ___ delante de los niños, por favor.",
+      "options": [
+        "palabrazos",
+        "palabrones",
+        "palabrotas",
+        "palabruzas"
+      ],
+      "answer": 2,
+      "why": "«Лайка» — *una palabrota*, від *palabra* + *-ota*, жіночий рід. Решти форм немає."
+    },
+    {
+      "id": "augmentatives-8",
+      "type": "choice",
+      "q": "Los calcetines están en el primer ___ del armario.",
+      "options": [
+        "caja",
+        "cajita",
+        "cajonera",
+        "cajón"
+      ],
+      "answer": 3,
+      "why": "«Шухляда» — *el cajón*, самостійне слово, не «великий ящик». *Primer* стоїть лише перед чоловічим родом, а решта слів жіночого."
+    },
+    {
+      "id": "augmentatives-9",
+      "type": "choice",
+      "q": "«No quiero que salgas con esa gentuza». Як мовець ставиться до цих людей?",
+      "options": [
+        "Зневажає їх.",
+        "Захоплюється ними.",
+        "Жаліє їх.",
+        "Соромиться перед ними."
+      ],
+      "answer": 0,
+      "why": "*-uza* — зневажливий суфікс: *gentuza* — погань, набрід. Це образливе слово, його досить упізнавати."
+    },
+    {
+      "id": "augmentatives-10",
+      "type": "choice",
+      "q": "У якому слові -ón не означає ні «великий», ні «надто»?",
+      "options": [
+        "cabezón",
+        "camisón",
+        "problemón",
+        "preguntón"
+      ],
+      "answer": 1,
+      "why": "*Camisón* — нічна сорочка, давно окреме слово, як *cajón* чи *cinturón*. *Problemón* — велика проблема, *preguntón* — той, хто забагато питає."
+    },
+    {
+      "id": "augmentatives-11",
+      "type": "choice",
+      "q": "Quiere decidirlo todo y da órdenes a todo el mundo: es un ___.",
+      "options": [
+        "mandazo",
+        "mandito",
+        "mandón",
+        "manducho"
+      ],
+      "answer": 2,
+      "why": "Хто надто любить наказувати (*mandar*) — *mandón*, для жінки *mandona*. Решти форм немає."
+    },
+    {
+      "id": "augmentatives-12",
+      "type": "choice",
+      "q": "De repente hubo un ___ y toda la ciudad se quedó sin luz.",
+      "options": [
+        "apagazo",
+        "apagado",
+        "apagote",
+        "apagón"
+      ],
+      "answer": 3,
+      "why": "Раптова різка дія — *-ón*: *apagar → un apagón*, «світло вимкнулося». *Apagado* — «вимкнений», це прикметник."
+    },
+    {
+      "id": "augmentatives-13",
+      "type": "choice",
+      "q": "¡Qué ___! Marcó desde treinta metros y el portero ni la vio.",
+      "options": [
+        "golazo",
+        "golucho",
+        "golaco",
+        "goluza"
+      ],
+      "answer": 0,
+      "why": "Захват — *-azo*: *un golazo*, чудовий гол. *-ucho, -aco, -uza* виражають зневагу, і таких форм від *gol* не вживають."
+    },
+    {
+      "id": "augmentatives-14",
+      "type": "choice",
+      "q": "Marta tiene unos ojos enormes y preciosos: tiene unos ___.",
+      "options": [
+        "ojazas",
+        "ojazos",
+        "ojuchos",
+        "ojeras"
+      ],
+      "answer": 1,
+      "why": "«Великі гарні очі» — *ojazos*, чоловічий рід, як *el ojo*. *Ojeras* — темні кола під очима."
+    },
+    {
+      "id": "augmentatives-15",
+      "type": "fill",
+      "q": "Jugando al fútbol recibió un ___ (balón → -azo) en la cara.",
+      "answer": [
+        "balonazo"
+      ],
+      "why": "Удар предметом — *-azo*: *balón → balonazo*. Знак наголосу зі слова *balón* зникає, бо наголос переходить на *-azo*."
+    },
+    {
+      "id": "augmentatives-16",
+      "type": "fill",
+      "q": "Mi hermano duerme diez horas al día: es un ___ (dormir → -ón).",
+      "answer": [
+        "dormilón"
+      ],
+      "why": "Хто забагато спить — *dormilón*, з *-il-* перед суфіксом. Про сестру було б *dormilona*."
+    },
+    {
+      "id": "augmentatives-17",
+      "type": "fill",
+      "q": "Sirve la sopa con el ___ (cuchara → -ón).",
+      "answer": [
+        "cucharón"
+      ],
+      "why": "*La cuchara* → *el cucharón*, «черпак»: суфікс змінив рід на чоловічий."
+    },
+    {
+      "id": "augmentatives-18",
+      "type": "fill",
+      "q": "Volvió a las cinco de la mañana con sus ___ (amigo → -ote).",
+      "answer": [
+        "amigotes"
+      ],
+      "why": "*Amigo* → *amigote*, «дружок», з відтінком несхвалення. Перед *o* літера *g* не змінюється; після *sus* потрібна множина."
+    },
+    {
+      "id": "augmentatives-19",
+      "type": "fill",
+      "q": "Este perro está muy ___ (flaco → -ucho): hay que darle más comida.",
+      "answer": [
+        "flacucho"
+      ],
+      "why": "*Flaco → flacucho*, «худющий». Перед *u* літера *c* уже читається як [к], тому нічого не міняємо."
+    },
+    {
+      "id": "augmentatives-20",
+      "type": "fill",
+      "q": "Hemos perdido los pasaportes en el aeropuerto. ¡Vaya ___ (problema → -ón)!",
+      "answer": [
+        "problemón"
+      ],
+      "why": "*Problema → problemón*, «величезна проблема». Слово чоловічого роду, як і *el problema*."
+    },
+    {
+      "id": "augmentatives-21",
+      "type": "fill",
+      "q": "¡Se casan Ana y Pablo! ¡Menudo ___ (noticia → -ón)!",
+      "answer": [
+        "notición"
+      ],
+      "why": "*La noticia* → *el notición*, «сенсація»: із суфіксом слово стає чоловічого роду, тому *menudo*."
+    },
+    {
+      "id": "augmentatives-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "dieron",
+        "un",
+        "empujón",
+        "en",
+        "el",
+        "metro"
+      ],
+      "answer": [
+        "Me dieron un empujón en el metro",
+        "En el metro me dieron un empujón"
+      ],
+      "hint": "У метро мене штовхнули.",
+      "why": "Українське «штовхнути» тут — *dar un empujón*: різка дія на *-ón*, чоловічий рід. Місце може стояти на початку або в кінці."
+    },
+    {
+      "id": "augmentatives-23",
+      "type": "order",
+      "words": [
+        "Cerró",
+        "la",
+        "puerta",
+        "de",
+        "un",
+        "portazo"
+      ],
+      "answer": [
+        "Cerró la puerta de un portazo",
+        "De un portazo cerró la puerta"
+      ],
+      "hint": "Він грюкнув дверима.",
+      "why": "*De un portazo* — «одним ударом дверей». *Portazo* чоловічого роду, хоча *la puerta* — жіночого."
+    },
+    {
+      "id": "augmentatives-24",
+      "type": "order",
+      "words": [
+        "El",
+        "ratón",
+        "del",
+        "ordenador",
+        "no",
+        "funciona"
+      ],
+      "answer": [
+        "El ratón del ordenador no funciona",
+        "No funciona el ratón del ordenador"
+      ],
+      "hint": "Комп'ютерна миша не працює.",
+      "why": "*Ratón* — самостійне слово, а не «великий щур». Підмет може стояти перед *no funciona* або після нього."
+    },
+    {
+      "id": "augmentatives-25",
+      "type": "order",
+      "words": [
+        "Tu",
+        "hermana",
+        "tiene",
+        "unos",
+        "ojazos",
+        "increíbles"
+      ],
+      "answer": [
+        "Tu hermana tiene unos ojazos increíbles",
+        "Tiene unos ojazos increíbles tu hermana"
+      ],
+      "hint": "У твоєї сестри неймовірні очі.",
+      "why": "*Ojazos* — чоловічий рід, множина, як *los ojos*; *-azo* тут виражає захват, а не удар."
+    }
+  ]
+}

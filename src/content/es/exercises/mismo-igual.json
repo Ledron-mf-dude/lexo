@@ -1,0 +1,291 @@
+{
+  "questions": [
+    {
+      "id": "mismo-igual-1",
+      "type": "choice",
+      "q": "Ana y yo vivimos en ___ calle: ella en el número 5 y yo en el 9.",
+      "options": [
+        "la misma",
+        "la igual",
+        "misma",
+        "el mismo"
+      ],
+      "answer": 0,
+      "why": "Вулиця одна на двох — *la misma calle*. *Igual* перед іменником так не ставлять, а *mismo* потребує артикля й узгодження: *calle* — жіночого роду."
+    },
+    {
+      "id": "mismo-igual-2",
+      "type": "choice",
+      "q": "Tu móvil es ___ que el mío: hasta tiene el mismo color.",
+      "options": [
+        "mismo",
+        "igual",
+        "iguales",
+        "lo igual"
+      ],
+      "answer": 1,
+      "why": "Телефонів два, вони однакові — *igual que*. *Mismo* без артикля не вживають, *iguales* — множина."
+    },
+    {
+      "id": "mismo-igual-3",
+      "type": "choice",
+      "q": "Estas dos camisas son ___. ¿Cuál es la tuya?",
+      "options": [
+        "mismas",
+        "igualas",
+        "iguales",
+        "unas mismas"
+      ],
+      "answer": 2,
+      "why": "Сорочок дві, на вигляд однакові — *iguales*. *Igual* не має форми на *-a*, а *mismas* потребує артикля *las*."
+    },
+    {
+      "id": "mismo-igual-4",
+      "type": "choice",
+      "q": "Los dos hermanos piensan ___ en todo.",
+      "options": [
+        "iguales",
+        "mismo",
+        "los mismos",
+        "igual"
+      ],
+      "answer": 3,
+      "why": "*Igual* описує дію *piensan* — «однаково», тому незмінне. *Iguales* описувало б людей: *Los dos son iguales*."
+    },
+    {
+      "id": "mismo-igual-5",
+      "type": "choice",
+      "q": "Tenemos el mismo problema ___ vosotros.",
+      "options": [
+        "que",
+        "como",
+        "de",
+        "a"
+      ],
+      "answer": 0,
+      "why": "Після *el mismo* порівнюємо через *que*. Українське «як» підштовхує до *como*, але тут це помилка."
+    },
+    {
+      "id": "mismo-igual-6",
+      "type": "choice",
+      "q": "¿Té o café? — Me da ___.",
+      "options": [
+        "mismo",
+        "igual",
+        "iguales",
+        "el mismo"
+      ],
+      "answer": 1,
+      "why": "*Me da igual* — «мені однаково». Із *mismo* вислів інший: *me da lo mismo*, з *lo*."
+    },
+    {
+      "id": "mismo-igual-7",
+      "type": "choice",
+      "q": "No llames al técnico, puedo arreglarlo yo ___.",
+      "options": [
+        "mismos",
+        "el mismo",
+        "mismo",
+        "propio"
+      ],
+      "answer": 2,
+      "why": "*Yo mismo* — «я сам, особисто». Артикля тут немає, форма узгоджується з одним чоловіком: *mismo*."
+    },
+    {
+      "id": "mismo-igual-8",
+      "type": "choice",
+      "q": "Siempre me cuentas ___: ya lo sé de memoria.",
+      "options": [
+        "el igual",
+        "lo igual",
+        "mismo",
+        "lo mismo"
+      ],
+      "answer": 3,
+      "why": "«Те саме» без іменника — *lo mismo*. *Lo igual* так не вживають, а самого *mismo* недостатньо."
+    },
+    {
+      "id": "mismo-igual-9",
+      "type": "choice",
+      "q": "Necesito el informe ahora ___, no puedo esperar.",
+      "options": [
+        "mismo",
+        "misma",
+        "mismos",
+        "lo mismo"
+      ],
+      "answer": 0,
+      "why": "*Ahora mismo* — «просто зараз». Після прислівника *mismo* не змінюється: *aquí mismo, hoy mismo*."
+    },
+    {
+      "id": "mismo-igual-10",
+      "type": "choice",
+      "q": "Оберіть переклад: «Ми народилися того самого дня».",
+      "options": [
+        "Nacimos el igual día.",
+        "Nacimos el mismo día.",
+        "Nacimos el día igual.",
+        "Nacimos mismo día."
+      ],
+      "answer": 1,
+      "why": "День один — *el mismo día*: артикль + *mismo* перед іменником. *Igual* означає «однаковий», а не «той самий»."
+    },
+    {
+      "id": "mismo-igual-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Mi bolso es mismo que el tuyo.",
+        "Mi bolso es iguales que el tuyo.",
+        "Mi bolso es igual que el tuyo.",
+        "Mi bolso es el igual que el tuyo."
+      ],
+      "answer": 2,
+      "why": "Сумок дві, вони однакові — *igual que*, без артикля й в однині, бо підмет *mi bolso*."
+    },
+    {
+      "id": "mismo-igual-12",
+      "type": "choice",
+      "q": "A Marta y a mí nos gusta ___ música.",
+      "options": [
+        "la igual",
+        "misma",
+        "una igual",
+        "la misma"
+      ],
+      "answer": 3,
+      "why": "Музика, яка подобається обом, одна — *la misma música*. *Igual* перед іменником не ставлять."
+    },
+    {
+      "id": "mismo-igual-13",
+      "type": "fill",
+      "q": "Olena va a la ___ (mismo) clase que yo.",
+      "answer": [
+        "misma"
+      ],
+      "why": "*Mismo* узгоджується з іменником: *la misma clase*."
+    },
+    {
+      "id": "mismo-igual-14",
+      "type": "fill",
+      "q": "Tus zapatos y los míos son ___ (igual).",
+      "answer": [
+        "iguales"
+      ],
+      "why": "Підмет — множина, тому *iguales*. Роду *igual* не розрізняє."
+    },
+    {
+      "id": "mismo-igual-15",
+      "type": "fill",
+      "q": "Mi coche es igual ___ el tuyo, pero más viejo.",
+      "answer": [
+        "que"
+      ],
+      "why": "«Такий самий, як» — *igual que*. *Como* тут не вживають."
+    },
+    {
+      "id": "mismo-igual-16",
+      "type": "fill",
+      "q": "Mi hermana nació el mismo año ___ yo.",
+      "answer": [
+        "que"
+      ],
+      "why": "*El mismo… que*: «того самого року, що і я». Після *el mismo* — *que*, а не *como*."
+    },
+    {
+      "id": "mismo-igual-17",
+      "type": "fill",
+      "q": "Al final hemos llegado a la ___ conclusión que vosotros.",
+      "answer": [
+        "misma"
+      ],
+      "hint": "(mismo чи igual?)",
+      "why": "Висновок той самий — *la misma conclusión que*. *Igual* між артиклем та іменником не стоїть."
+    },
+    {
+      "id": "mismo-igual-18",
+      "type": "fill",
+      "q": "La directora ___ me llamó para darme la noticia.",
+      "answer": [
+        "misma"
+      ],
+      "hint": "(сама, особисто)",
+      "why": "«Сама директорка», особисто — *la directora misma*, у жіночому роді. *Sola* означало б «на самоті»."
+    },
+    {
+      "id": "mismo-igual-19",
+      "type": "order",
+      "words": [
+        "Trabajamos",
+        "en",
+        "la",
+        "misma",
+        "empresa"
+      ],
+      "answer": [
+        "Trabajamos en la misma empresa"
+      ],
+      "hint": "Ми працюємо в тій самій фірмі.",
+      "why": "*La misma* стоїть перед іменником і узгоджується з *empresa*."
+    },
+    {
+      "id": "mismo-igual-20",
+      "type": "order",
+      "words": [
+        "Tu",
+        "chaqueta",
+        "es",
+        "igual",
+        "que",
+        "la",
+        "mía"
+      ],
+      "answer": [
+        "Tu chaqueta es igual que la mía"
+      ],
+      "hint": "Твоя куртка така сама, як моя.",
+      "why": "Курток дві, вони однакові: *igual que*. *Igual* стоїть після дієслова, без артикля."
+    },
+    {
+      "id": "mismo-igual-21",
+      "type": "order",
+      "words": [
+        "Me",
+        "da",
+        "igual",
+        "lo",
+        "que",
+        "digan"
+      ],
+      "answer": [
+        "Me da igual lo que digan",
+        "Lo que digan me da igual"
+      ],
+      "hint": "Мені байдуже, що вони скажуть.",
+      "why": "*Me da igual* — сталий вислів, *igual* у ньому не змінюється."
+    },
+    {
+      "id": "mismo-igual-22",
+      "type": "order",
+      "words": [
+        "Siempre",
+        "pedimos",
+        "lo",
+        "mismo",
+        "en",
+        "este",
+        "bar"
+      ],
+      "answer": [
+        "Siempre pedimos lo mismo en este bar",
+        "En este bar siempre pedimos lo mismo",
+        "En este bar pedimos siempre lo mismo",
+        "Pedimos siempre lo mismo en este bar",
+        "Pedimos lo mismo siempre en este bar",
+        "En este bar pedimos lo mismo siempre"
+      ],
+      "hint": "У цьому барі ми завжди замовляємо те саме.",
+      "why": "«Те саме» без іменника — *lo mismo*."
+    }
+  ]
+}

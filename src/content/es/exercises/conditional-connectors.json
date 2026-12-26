@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "id": "conditional-connectors-1",
+      "type": "choice",
+      "q": "Te dejo el coche con tal de que me lo ___ mañana.",
+      "options": [
+        "devuelvas",
+        "devuelves",
+        "devolverás",
+        "devolver"
+      ],
+      "answer": 0,
+      "why": "Після *con tal de que* («за умови, що») завжди subjuntivo: *devuelvas*. *devolverás* — калька з «повернеш», а *devuelves* годилося б після *si*: *si me lo devuelves mañana*."
+    },
+    {
+      "id": "conditional-connectors-2",
+      "type": "choice",
+      "q": "Iremos andando a la playa, a no ser que ___ mucho calor.",
+      "options": [
+        "hace",
+        "haga",
+        "hará",
+        "haría"
+      ],
+      "answer": 1,
+      "why": "*A no ser que* («хіба що») вимагає subjuntivo: *haga*. Futuro *hará* й condicional *haría* після цього сполучника неможливі, а *hace* — форма для *si*."
+    },
+    {
+      "id": "conditional-connectors-3",
+      "type": "choice",
+      "q": "Puedes quedarte en mi casa ___ no fumes dentro.",
+      "options": [
+        "si",
+        "porque",
+        "siempre y cuando",
+        "por si"
+      ],
+      "answer": 2,
+      "why": "Це вимога, без якої гостя не приймуть: *siempre y cuando* + subjuntivo *fumes*. Після *si* і *por si* тут мало б бути *fumas*, а *porque* пояснює причину, а не умову."
+    },
+    {
+      "id": "conditional-connectors-4",
+      "type": "choice",
+      "q": "No llegaremos a tiempo, ___ salgamos ahora mismo.",
+      "options": [
+        "siempre que",
+        "con tal de que",
+        "en caso de que",
+        "a menos que"
+      ],
+      "answer": 3,
+      "why": "Запізнимося — за винятком одного випадку: *a menos que* «якщо тільки не». *siempre que* і *con tal de que* означають «за умови, що» й дали б нісенітницю: не встигнемо за умови, що вийдемо зараз."
+    },
+    {
+      "id": "conditional-connectors-5",
+      "type": "choice",
+      "q": "Llévate mi número ___ necesites ayuda.",
+      "options": [
+        "en caso de que",
+        "a no ser que",
+        "si",
+        "porque"
+      ],
+      "answer": 0,
+      "why": "Допомога, може, й знадобиться, і ми до цього готуємося: *en caso de que* + subjuntivo *necesites*. Після *si* було б *necesitas*; *a no ser que* означало б «хіба що тобі потрібна допомога»."
+    },
+    {
+      "id": "conditional-connectors-6",
+      "type": "choice",
+      "q": "Siempre que ___ a Sevilla, comemos en ese bar: ya nos conocen todos.",
+      "options": [
+        "vayamos",
+        "vamos",
+        "iremos",
+        "ir"
+      ],
+      "answer": 1,
+      "why": "Тут *siempre que* — «щоразу як»: це звичка (*ya nos conocen todos*), тому indicativo *vamos*. Subjuntivo *vayamos* зробив би з цього умову на майбутнє."
+    },
+    {
+      "id": "conditional-connectors-7",
+      "type": "choice",
+      "q": "Te ayudaré con la mudanza siempre que me ___ con tiempo, porque trabajo casi todos los sábados.",
+      "options": [
+        "avisas",
+        "avisarás",
+        "avises",
+        "avisar"
+      ],
+      "answer": 2,
+      "why": "*Siempre que* тут — «за умови, що»: допоможу, якщо попередиш заздалегідь. Умова вимагає subjuntivo — *avises*. *avisas* означало б «щоразу, як попереджаєш», а йдеться про один переїзд."
+    },
+    {
+      "id": "conditional-connectors-8",
+      "type": "choice",
+      "q": "¡Cuidado con ese jarrón (ваза)! Como lo ___, lo pagas tú.",
+      "options": [
+        "rompes",
+        "romperás",
+        "romper",
+        "rompas"
+      ],
+      "answer": 3,
+      "why": "Застереження «тільки спробуй розбити» — *como* + subjuntivo: *rompas*. З indicativo *como* означає «оскільки», але ваза ще ціла, тож причини немає."
+    },
+    {
+      "id": "conditional-connectors-9",
+      "type": "choice",
+      "q": "Como ___ sin batería, no pude llamarte.",
+      "options": [
+        "estaba",
+        "esté",
+        "estaría",
+        "estar"
+      ],
+      "answer": 0,
+      "why": "Тут *como* — «оскільки»: телефон справді був розряджений, це причина. Тому indicativo: *estaba*. *esté* пасувало б до застереження на майбутнє."
+    },
+    {
+      "id": "conditional-connectors-10",
+      "type": "choice",
+      "q": "De ___ antes la noticia, te habría llamado.",
+      "options": [
+        "hubiera sabido",
+        "haber sabido",
+        "había sabido",
+        "habiendo sabido"
+      ],
+      "answer": 1,
+      "why": "*De* + інфінітив замінює *si*-частину; про минуле — *de haber* + participio. *hubiera sabido* потребує *si*: *Si hubiera sabido antes la noticia…*"
+    },
+    {
+      "id": "conditional-connectors-11",
+      "type": "choice",
+      "q": "De ___ así, la empresa tendrá que cerrar dentro de un año.",
+      "options": [
+        "siga",
+        "sigue",
+        "seguir",
+        "siguiendo"
+      ],
+      "answer": 2,
+      "why": "Після *de* в значенні умови стоїть інфінітив: *de seguir así* = *si sigue así*. Особова форма чи gerundio після прийменника *de* тут неможливі."
+    },
+    {
+      "id": "conditional-connectors-12",
+      "type": "choice",
+      "q": "Aquella noche mis padres me dejaron ir al concierto con tal de que ___ antes de las doce.",
+      "options": [
+        "vuelva",
+        "volvería",
+        "volví",
+        "volviera"
+      ],
+      "answer": 3,
+      "why": "Головне дієслово в минулому (*dejaron*), тому imperfecto de subjuntivo: *volviera*. *vuelva* — для теперішнього (*me dejan ir con tal de que vuelva*), а condicional *volvería* після *con tal de que* не вживають."
+    },
+    {
+      "id": "conditional-connectors-13",
+      "type": "choice",
+      "q": "Як сказати «Я прийду, хіба що захворію»?",
+      "options": [
+        "Iré, a no ser que me ponga enfermo.",
+        "Iré, a no ser que no me ponga enfermo.",
+        "Iré, a no ser que me pongo enfermo.",
+        "Iré, a no ser que me pondré enfermo."
+      ],
+      "answer": 0,
+      "why": "*A no ser que* вже містить заперечення, тож ще одне *no* перевернуло б зміст. Дієслово — у subjuntivo: *me ponga*, а не *me pongo* чи *me pondré*."
+    },
+    {
+      "id": "conditional-connectors-14",
+      "type": "choice",
+      "q": "___ incendio, no utilicen el ascensor.",
+      "options": [
+        "En caso de que",
+        "En caso de",
+        "A menos que",
+        "Siempre que"
+      ],
+      "answer": 1,
+      "why": "Далі стоїть іменник *incendio*, тому *en caso de* без *que*. Решта сполучників з *que* потребують дієслова: *en caso de que haya un incendio*."
+    },
+    {
+      "id": "conditional-connectors-15",
+      "type": "fill",
+      "q": "Te lo cuento con tal de que no se lo ___ (tú, decir) a nadie.",
+      "answer": [
+        "digas"
+      ],
+      "why": "Умова «аби лиш ти нікому не казав»: *con tal de que* + subjuntivo. *Decir* неправильне: *digo → digas*."
+    },
+    {
+      "id": "conditional-connectors-16",
+      "type": "fill",
+      "q": "Mañana iremos en bici, a menos que ___ (llover).",
+      "answer": [
+        "llueva",
+        "esté lloviendo"
+      ],
+      "why": "*A menos que* («хіба що») завжди з subjuntivo: *llueva*. Другого *no* не треба, бо виняток уже закладено в сполучнику."
+    },
+    {
+      "id": "conditional-connectors-17",
+      "type": "fill",
+      "q": "En caso de que no ___ (tú, encontrar) la calle, llámame.",
+      "answer": [
+        "encuentres",
+        "encontraras",
+        "encontrases"
+      ],
+      "why": "*En caso de que* + subjuntivo: *encuentres*, зі зміною *o → ue*. Можна й *encontraras*, якщо мовець вважає це малоймовірним."
+    },
+    {
+      "id": "conditional-connectors-18",
+      "type": "fill",
+      "q": "¡Te lo digo por última vez! Como no ___ (tú, recoger) tu habitación, esta tarde no sales.",
+      "answer": [
+        "recojas"
+      ],
+      "why": "Це погроза, отже *como* + subjuntivo. У *recoger* перед *a* пишемо *j*: *recojo → recojas*. *Recoges* означало б «оскільки ти не прибираєш»."
+    },
+    {
+      "id": "conditional-connectors-19",
+      "type": "fill",
+      "q": "De ___ (yo, saber) que venías, habría comprado más comida.",
+      "answer": [
+        "haber sabido",
+        "saber"
+      ],
+      "why": "*De* + інфінітив = *si hubiera sabido*. Про минуле найточніше *de haber sabido*; коротше *de saber* теж кажуть."
+    },
+    {
+      "id": "conditional-connectors-20",
+      "type": "fill",
+      "q": "Siempre que ___ (nosotros, tener) vacaciones, vamos al pueblo de mis abuelos: es una tradición.",
+      "answer": [
+        "tenemos"
+      ],
+      "why": "*Es una tradición* — отже, *siempre que* означає «щоразу як», а це звичка: presente indicativo *tenemos*. Subjuntivo *tengamos* було б умовою."
+    },
+    {
+      "id": "conditional-connectors-21",
+      "type": "fill",
+      "q": "En caso ___ perder la tarjeta, llame al banco.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(одне слово)",
+      "why": "Перед інфінітивом — *en caso de*: *en caso de perder la tarjeta*. *Que* з'являється лише перед особовим дієсловом."
+    },
+    {
+      "id": "conditional-connectors-22",
+      "type": "fill",
+      "q": "El año pasado nos dejaron llevar al perro al hotel, siempre y cuando no ___ (ladrar) por la noche.",
+      "answer": [
+        "ladrara",
+        "ladrase"
+      ],
+      "why": "Дозвіл був у минулому (*nos dejaron*), тому після *siempre y cuando* imperfecto de subjuntivo: *ladrara* або *ladrase*."
+    },
+    {
+      "id": "conditional-connectors-23",
+      "type": "order",
+      "words": [
+        "Te",
+        "lo",
+        "presto",
+        "siempre",
+        "que",
+        "me",
+        "lo",
+        "devuelvas"
+      ],
+      "answer": [
+        "Te lo presto siempre que me lo devuelvas",
+        "Siempre que me lo devuelvas, te lo presto"
+      ],
+      "hint": "Позичу тобі це за умови, що ти мені його повернеш.",
+      "why": "«За умови, що» — *siempre que* + subjuntivo *devuelvas*. Умова може стояти й першою."
+    },
+    {
+      "id": "conditional-connectors-24",
+      "type": "order",
+      "words": [
+        "Iremos",
+        "a",
+        "pie",
+        "a",
+        "no",
+        "ser",
+        "que",
+        "llueva"
+      ],
+      "answer": [
+        "Iremos a pie, a no ser que llueva",
+        "A no ser que llueva, iremos a pie"
+      ],
+      "hint": "Підемо пішки, хіба що буде дощ.",
+      "why": "*A no ser que* + subjuntivo *llueva*, без додаткового *no*."
+    },
+    {
+      "id": "conditional-connectors-25",
+      "type": "order",
+      "words": [
+        "De",
+        "haberlo",
+        "sabido",
+        "no",
+        "habría",
+        "venido"
+      ],
+      "answer": [
+        "De haberlo sabido, no habría venido",
+        "No habría venido de haberlo sabido"
+      ],
+      "hint": "Якби я знав, не прийшов би.",
+      "why": "*De haber* + participio замінює *si lo hubiera sabido*; займенник *lo* приєднується до *haber*."
+    },
+    {
+      "id": "conditional-connectors-26",
+      "type": "order",
+      "words": [
+        "Como",
+        "no",
+        "te",
+        "calles",
+        "me",
+        "voy"
+      ],
+      "answer": [
+        "Como no te calles, me voy"
+      ],
+      "hint": "Якщо не замовкнеш, я піду. (погроза)",
+      "why": "Погроза — *como* + subjuntivo: *no te calles*. Частина з таким *como* стоїть на початку."
+    }
+  ]
+}

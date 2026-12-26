@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "american-spanish-1",
+      "type": "choice",
+      "q": "У Мехіко мама гукає двох своїх дітей: «Niños, ¿dónde ___ ustedes?»",
+      "options": [
+        "están",
+        "estáis",
+        "está",
+        "estás"
+      ],
+      "answer": 0,
+      "why": "У Мексиці до будь-якої групи — *ustedes* + третя особа множини: *están*. *Estáis* — форма *vosotros*, з *ustedes* її не поєднують."
+    },
+    {
+      "id": "american-spanish-2",
+      "type": "choice",
+      "q": "У Мадриді Пабло питає друзів: «Chicos, ¿vosotros ___ a la fiesta?»",
+      "options": [
+        "venéis",
+        "venís",
+        "viene",
+        "vienes"
+      ],
+      "answer": 1,
+      "why": "В Іспанії до друзів — *vosotros*, а від *venir* це *venís*. Форми *venéis* немає, бо дієслово на *-ir*."
+    },
+    {
+      "id": "american-spanish-3",
+      "type": "choice",
+      "q": "В Аргентині подруга питає: «¿Vos ___ hermanos?»",
+      "options": [
+        "tenéis",
+        "tenemos",
+        "tenés",
+        "tienen"
+      ],
+      "answer": 2,
+      "why": "Аргентинська форма для *vos* — *tenés*, з наголосом на останньому складі. *Tenéis* — це *vosotros*, а *vos* — одна людина."
+    },
+    {
+      "id": "american-spanish-4",
+      "type": "choice",
+      "q": "Аргентинець каже: «Vos sos muy simpática». Як це сказати в Іспанії?",
+      "options": [
+        "Vosotros sois muy simpáticos.",
+        "Usted es muy simpática.",
+        "Ellas son muy simpáticas.",
+        "Tú eres muy simpática."
+      ],
+      "answer": 3,
+      "why": "*Vos* — це «ти», одна людина, а *sos* = *eres*. Подібність до *vosotros* оманлива."
+    },
+    {
+      "id": "american-spanish-5",
+      "type": "choice",
+      "q": "Мексиканець каже: «Mi carro está en el taller». Як це слово в Іспанії?",
+      "options": [
+        "coche",
+        "camión",
+        "carril",
+        "tren"
+      ],
+      "answer": 0,
+      "why": "*El carro* у Мексиці й Колумбії — *el coche* в Іспанії, «машина». *Camión* — вантажівка, *carril* — смуга дороги."
+    },
+    {
+      "id": "american-spanish-6",
+      "type": "choice",
+      "q": "Мексиканка каже: «Perdí mi celular». Що вона загубила?",
+      "options": [
+        "целулоїдну плівку",
+        "мобільний телефон",
+        "годинник",
+        "ноутбук"
+      ],
+      "answer": 1,
+      "why": "*El celular* у Латинській Америці — те саме, що *el móvil* в Іспанії."
+    },
+    {
+      "id": "american-spanish-7",
+      "type": "choice",
+      "q": "Аргентинка каже: «Recién llegué a casa». Що це означає?",
+      "options": [
+        "Я скоро прийду додому.",
+        "Я ще не прийшла додому.",
+        "Я щойно прийшла додому.",
+        "Я давно не була вдома."
+      ],
+      "answer": 2,
+      "why": "*Recién* + дієслово в минулому — «щойно». В Іспанії сказали б *Acabo de llegar a casa*."
+    },
+    {
+      "id": "american-spanish-8",
+      "type": "choice",
+      "q": "En Madrid pides un zumo de naranja; en México, un ___ de naranja.",
+      "options": [
+        "saco",
+        "boleto",
+        "departamento",
+        "jugo"
+      ],
+      "answer": 3,
+      "why": "«Сік» — *zumo* в Іспанії і *jugo* в Америці. *Boleto* — квиток, *departamento* — квартира."
+    },
+    {
+      "id": "american-spanish-9",
+      "type": "choice",
+      "q": "Перуанець каже: «Hoy desayuné tarde». Як у Мадриді зазвичай сказати те саме про сьогоднішній ранок?",
+      "options": [
+        "Hoy he desayunado tarde.",
+        "Hoy había desayunado tarde.",
+        "Hoy desayunaba tarde.",
+        "Hoy desayunaré tarde."
+      ],
+      "answer": 0,
+      "why": "Про сьогодні в Іспанії — pretérito perfecto: *he desayunado*. *Había desayunado* — дія перед іншою минулою, *desayunaré* — майбутнє."
+    },
+    {
+      "id": "american-spanish-10",
+      "type": "choice",
+      "q": "Якого слова краще уникати в Мексиці й Аргентині, бо там воно грубе?",
+      "options": [
+        "tomar",
+        "coger",
+        "agarrar",
+        "subir"
+      ],
+      "answer": 1,
+      "why": "*Coger* в Іспанії — звичайне «брати, сідати на», але в багатьох країнах Америки — грубе. Там кажуть *tomar el autobús, agarrar el bolso*."
+    },
+    {
+      "id": "american-spanish-11",
+      "type": "choice",
+      "q": "Яке речення змішує дві системи й тому неправильне всюди?",
+      "options": [
+        "Ustedes tienen razón.",
+        "Vosotros tenéis razón.",
+        "Vosotros tienen razón.",
+        "Vos tenés razón."
+      ],
+      "answer": 2,
+      "why": "*Vosotros* потребує *tenéis*, а *tienen* — *ustedes*. Решта речень правильні: Америка або ввічливо, Іспанія, Аргентина."
+    },
+    {
+      "id": "american-spanish-12",
+      "type": "choice",
+      "q": "Мексиканка каже: «Vivimos en un departamento pequeño». Як це слово в Іспанії?",
+      "options": [
+        "despacho",
+        "garaje",
+        "pueblo",
+        "piso"
+      ],
+      "answer": 3,
+      "why": "*El departamento* в Мексиці — квартира, в Іспанії *el piso*. *Despacho* — кабінет."
+    },
+    {
+      "id": "american-spanish-13",
+      "type": "choice",
+      "q": "Аргентинець каже другові: «Vení acá». Що це в Іспанії?",
+      "options": [
+        "Ven aquí.",
+        "Vete de aquí.",
+        "Vine aquí.",
+        "Venía aquí."
+      ],
+      "answer": 0,
+      "why": "*Vení* — наказ для *vos*, тобто *ven*, а *acá* = *aquí*. *Vine* і *venía* — минулий час."
+    },
+    {
+      "id": "american-spanish-14",
+      "type": "choice",
+      "q": "У кафе в Мехіко: «Un café no más, por favor». Чого хоче клієнт?",
+      "options": [
+        "більше ніякої кави",
+        "лише каву",
+        "ще одну каву",
+        "каву без цукру"
+      ],
+      "answer": 1,
+      "why": "*No más* (*nomás*) в Америці — «лише». В Іспанії сказали б *Solo un café, por favor*."
+    },
+    {
+      "id": "american-spanish-15",
+      "type": "fill",
+      "q": "En México dicen «celular»; en España, «teléfono ___».",
+      "answer": [
+        "móvil"
+      ],
+      "why": "В Іспанії мобільний — *el móvil* або *el teléfono móvil*."
+    },
+    {
+      "id": "american-spanish-16",
+      "type": "fill",
+      "q": "En México trabajan con la computadora; en España, con el ___.",
+      "answer": [
+        "ordenador"
+      ],
+      "hint": "(комп'ютер)",
+      "why": "Комп'ютер в Іспанії — *el ordenador*, чоловічий рід; *la computadora* — американське слово, жіночого роду."
+    },
+    {
+      "id": "american-spanish-17",
+      "type": "fill",
+      "q": "En Perú comen papas fritas; en España, ___ fritas.",
+      "answer": [
+        "patatas"
+      ],
+      "why": "*La papa* в Америці — *la patata* в Іспанії. Обидва слова жіночого роду, тому *fritas*."
+    },
+    {
+      "id": "american-spanish-18",
+      "type": "fill",
+      "q": "У Мехіко, до друзів: «Ustedes ___ (ser) mis mejores amigos».",
+      "answer": [
+        "son"
+      ],
+      "why": "*Ustedes* завжди з третьою особою множини: *son*. У Мадриді до друзів сказали б *vosotros sois*."
+    },
+    {
+      "id": "american-spanish-19",
+      "type": "fill",
+      "q": "En Argentina: «Vos podés venir»; en España: «Tú ___ (poder) venir».",
+      "answer": [
+        "puedes"
+      ],
+      "why": "З *tú* голосна в корені змінюється: *puedes*. Форма для *vos* — *podés*, без зміни й з наголосом на кінці."
+    },
+    {
+      "id": "american-spanish-20",
+      "type": "fill",
+      "q": "En México: «¿Ustedes quieren café?»; en España, entre amigos: «¿Vosotros ___ (querer) café?»",
+      "answer": [
+        "queréis"
+      ],
+      "why": "*Vosotros* — *queréis*, без зміни голосної в корені. Американське *ustedes quieren* в Іспанії звучить ввічливо, як «Ви»."
+    },
+    {
+      "id": "american-spanish-21",
+      "type": "fill",
+      "q": "En México: «¿Ya comiste?»; en Madrid, el mismo día: «¿Ya ___ (comer, tú)?»",
+      "answer": [
+        "has comido"
+      ],
+      "hint": "(pretérito perfecto)",
+      "why": "Про сьогодні з *ya* в Іспанії кажуть *has comido*, а в Мексиці — *comiste*. Зміст однаковий."
+    },
+    {
+      "id": "american-spanish-22",
+      "type": "order",
+      "words": [
+        "Ustedes",
+        "son",
+        "muy",
+        "amables"
+      ],
+      "answer": [
+        "Ustedes son muy amables",
+        "Son ustedes muy amables",
+        "Son muy amables ustedes"
+      ],
+      "hint": "Ви дуже люб'язні. (ustedes)",
+      "why": "*Ustedes* — з *son*, у будь-якій країні. Підмет може стояти й після дієслова."
+    },
+    {
+      "id": "american-spanish-23",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "maneja",
+        "un",
+        "carro",
+        "viejo"
+      ],
+      "answer": [
+        "Mi hermano maneja un carro viejo",
+        "Mi hermano maneja un viejo carro"
+      ],
+      "hint": "Мій брат водить стару машину. (так кажуть у Мексиці)",
+      "why": "*Manejar un carro* в Мексиці — те саме, що *conducir un coche* в Іспанії."
+    },
+    {
+      "id": "american-spanish-24",
+      "type": "order",
+      "words": [
+        "La",
+        "película",
+        "recién",
+        "empezó"
+      ],
+      "answer": [
+        "La película recién empezó",
+        "Recién empezó la película"
+      ],
+      "hint": "Фільм щойно почався. (так кажуть в Аргентині)",
+      "why": "*Recién* стоїть просто перед дієсловом. В Іспанії — *La película acaba de empezar*."
+    },
+    {
+      "id": "american-spanish-25",
+      "type": "order",
+      "words": [
+        "Vos",
+        "sos",
+        "mi",
+        "mejor",
+        "amigo"
+      ],
+      "answer": [
+        "Vos sos mi mejor amigo",
+        "Mi mejor amigo sos vos",
+        "Sos vos mi mejor amigo"
+      ],
+      "hint": "Ти мій найкращий друг. (так кажуть в Аргентині)",
+      "why": "*Vos sos* — аргентинське *tú eres*. *Sos* — форма дієслова *ser* лише для *vos*."
+    }
+  ]
+}

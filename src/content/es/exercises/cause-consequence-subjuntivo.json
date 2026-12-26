@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "cause-consequence-subjuntivo-1",
+      "type": "choice",
+      "q": "No voy a la fiesta, no porque no ___, sino porque tengo que trabajar.",
+      "options": [
+        "quiera",
+        "quiero",
+        "querré",
+        "querer"
+      ],
+      "answer": 0,
+      "why": "Причину «не хочу» ви відкидаєте, а після *no porque* стоїть subjuntivo: *no porque no quiera*. Справжня причина йде після *sino porque* в indicativo: *tengo*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-2",
+      "type": "choice",
+      "q": "No es que el piso ___ caro, es que está demasiado lejos.",
+      "options": [
+        "es",
+        "sea",
+        "será",
+        "ser"
+      ],
+      "answer": 1,
+      "why": "*No es que* відкидає припущення, тому після нього subjuntivo — *sea*. Indicativo *es* підійшов би лише після *es que*, де названо справжню причину."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-3",
+      "type": "choice",
+      "q": "Llovió toda la noche, de ahí que ___ el partido.",
+      "options": [
+        "cancelaron",
+        "cancelarían",
+        "cancelaran",
+        "cancelar"
+      ],
+      "answer": 2,
+      "why": "Після *de ahí que* завжди subjuntivo, хоч матч справді скасували: *cancelaran*. *cancelaron* було б правильно після *por eso*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-4",
+      "type": "choice",
+      "q": "Cerraron la carretera, ___ llegamos dos horas tarde.",
+      "options": [
+        "de ahí que",
+        "dado que",
+        "no porque",
+        "con lo cual"
+      ],
+      "answer": 3,
+      "why": "Наслідок-факт з indicativo *llegamos* вводить *con lo cual*. *de ahí que* вимагало б *llegáramos*, а *dado que* називає причину, а не наслідок."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-5",
+      "type": "choice",
+      "q": "___ gritar en el concierto, me quedé sin voz.",
+      "options": [
+        "De tanto",
+        "Dado que",
+        "Por lo tanto",
+        "A causa"
+      ],
+      "answer": 0,
+      "why": "Перед інфінітивом стоїть *de tanto*: «від того, що так багато кричав». *dado que* потребує дієслова в особовій формі, *por lo tanto* означає «отже»."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-6",
+      "type": "choice",
+      "q": "___ no quedan entradas para hoy, iremos mañana.",
+      "options": [
+        "A causa de",
+        "Dado que",
+        "De ahí que",
+        "Por lo tanto"
+      ],
+      "answer": 1,
+      "why": "Далі йде ціле речення з indicativo (*quedan*), і це причина: *dado que*. *a causa de* стоїть перед іменником, *de ahí que* і *por lo tanto* вводять наслідок."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-7",
+      "type": "choice",
+      "q": "El aeropuerto estuvo cerrado ___ la niebla.",
+      "options": [
+        "dado que",
+        "visto que",
+        "a causa de",
+        "con lo cual"
+      ],
+      "answer": 2,
+      "why": "Після пропуску лише іменник *la niebla*, тому *a causa de*. *dado que* і *visto que* потребують речення з дієсловом."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-8",
+      "type": "choice",
+      "q": "No te llamo porque ___ dinero, sino porque quiero saber cómo estás.",
+      "options": [
+        "necesito",
+        "necesitaré",
+        "necesitar",
+        "necesite"
+      ],
+      "answer": 3,
+      "why": "Продовження *sino porque* показує, що першу причину відкинуто: *no… porque necesite*. З *necesito* вийшло б «не дзвоню, бо мені потрібні гроші»."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-9",
+      "type": "choice",
+      "q": "Що означає *No me voy porque esté enfadado, sino porque es tarde*?",
+      "options": [
+        "Я йду, але не через те, що серджуся: просто вже пізно.",
+        "Я не йду, бо серджуся, та й уже пізно.",
+        "Я не йду, хоча серджуся і вже пізно.",
+        "Я серджуся, бо вже пізно, і тому не йду."
+      ],
+      "answer": 0,
+      "why": "Subjuntivo *esté* показує, що *no* заперечує причину, а не дію: людина йде. «Не йду, бо серджуся» було б *No me voy porque estoy enfadado*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-10",
+      "type": "choice",
+      "q": "Discutieron hasta tal punto que ___ de hablarse durante un año.",
+      "options": [
+        "dejen",
+        "dejaron",
+        "dejar",
+        "dejando"
+      ],
+      "answer": 1,
+      "why": "*Hasta tal punto que* вводить справжній наслідок, тому indicativo: *dejaron*. Subjuntivo серед слів наслідку потребує *de ahí que*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No es que no me gusta, es que no tengo hambre.",
+        "No es que no me guste, es que no tenga hambre.",
+        "No es que no me guste, es que no tengo hambre.",
+        "No es que no me gusta, es que no tenga hambre."
+      ],
+      "answer": 2,
+      "why": "Відкинуте припущення — subjuntivo (*no es que no me guste*), справжня причина — indicativo (*es que no tengo hambre*)."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-12",
+      "type": "choice",
+      "q": "El hotel está junto al mar, ___ sus precios.",
+      "options": [
+        "de ahí que",
+        "con lo cual",
+        "dado que",
+        "de ahí"
+      ],
+      "answer": 3,
+      "why": "Після пропуску лише іменник, дієслова немає: *de ahí sus precios* — «звідси його ціни». *de ahí que* потребує дієслова в subjuntivo: *de ahí que sea tan caro*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-13",
+      "type": "choice",
+      "q": "¿Todavía estás así? Ya es muy tarde, ___ date prisa.",
+      "options": [
+        "conque",
+        "de ahí que",
+        "dado que",
+        "a causa de"
+      ],
+      "answer": 0,
+      "why": "Розмовне *conque* («тож») легко поєднується з наказом: *conque date prisa*. *de ahí que* наказу не вводить, *dado que* назвало б причину."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-14",
+      "type": "fill",
+      "q": "En este barrio hay dos universidades, de ahí que ___ (vivir) aquí tantos estudiantes.",
+      "answer": [
+        "vivan"
+      ],
+      "why": "Наслідок реальний, але *de ahí que* все одно вимагає subjuntivo: *vivan*. З *por eso* було б *viven*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-15",
+      "type": "fill",
+      "q": "No es que no ___ (tener, yo) ganas de verte, es que estoy agotado.",
+      "answer": [
+        "tenga"
+      ],
+      "why": "*No es que* відкидає хибне пояснення, тому subjuntivo *tenga*; справжнє пояснення — *es que estoy*, в indicativo."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-16",
+      "type": "fill",
+      "q": "Hoy me quedo en casa, no porque ___ (estar, yo) enfermo, sino porque quiero descansar.",
+      "answer": [
+        "esté"
+      ],
+      "why": "Хвороба — відкинута причина: *no porque esté*. Справжня причина після *sino porque* — indicativo *quiero*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-17",
+      "type": "fill",
+      "q": "Pablo no estudia español porque lo obliguen, sino porque le ___ (gustar).",
+      "answer": [
+        "gusta"
+      ],
+      "why": "Після *sino porque* названо справжню причину, отже indicativo: *gusta*. Subjuntivo *obliguen* стоїть лише при відкинутій причині."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-18",
+      "type": "fill",
+      "q": "De tanto ___ (leer, él) con poca luz, Pablo acabó con dolor de cabeza.",
+      "answer": [
+        "leer"
+      ],
+      "why": "Після *de tanto* дієслово не відмінюється: інфінітив *leer*. Хто читав, видно з другої частини речення."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-19",
+      "type": "fill",
+      "q": "Visto que nadie ___ (contestar) ahora al teléfono, les voy a escribir un correo.",
+      "answer": [
+        "contesta"
+      ],
+      "why": "*Visto que* називає справжню, очевидну причину, тому indicativo: *contesta*. Subjuntivo тут не потрібен."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-20",
+      "type": "fill",
+      "q": "Perdió el pasaporte, de ahí que no ___ (poder) viajar la semana pasada.",
+      "answer": [
+        "pudiera",
+        "pudiese",
+        "haya podido"
+      ],
+      "why": "*De ahí que* + subjuntivo; ідеться про минуле, тому *pudiera* або *pudiese* (можливе й *haya podido*). *pudo* підійшло б після *por eso*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-21",
+      "type": "order",
+      "words": [
+        "No",
+        "es",
+        "que",
+        "sea",
+        "difícil",
+        "es",
+        "que",
+        "no",
+        "tengo",
+        "tiempo"
+      ],
+      "answer": [
+        "No es que sea difícil es que no tengo tiempo"
+      ],
+      "hint": "Не те щоб це було складно, просто я не маю часу.",
+      "why": "Спершу відкинуте припущення із subjuntivo (*no es que sea*), потім справжня причина з indicativo (*es que no tengo*)."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-22",
+      "type": "order",
+      "words": [
+        "De",
+        "tanto",
+        "esperar",
+        "me",
+        "quedé",
+        "dormido"
+      ],
+      "answer": [
+        "De tanto esperar me quedé dormido",
+        "Me quedé dormido de tanto esperar"
+      ],
+      "hint": "Я так довго чекав, що заснув.",
+      "why": "*De tanto* + інфінітив — причина «від довгого чекання». Вона може стояти на початку або в кінці."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-23",
+      "type": "order",
+      "words": [
+        "Había",
+        "mucho",
+        "tráfico",
+        "de",
+        "ahí",
+        "que",
+        "llegáramos",
+        "tarde"
+      ],
+      "answer": [
+        "Había mucho tráfico de ahí que llegáramos tarde"
+      ],
+      "hint": "Були великі затори, тому ми запізнилися.",
+      "why": "*De ahí que* вводить наслідок і вимагає subjuntivo навіть про факт: *llegáramos*, а не *llegamos*."
+    },
+    {
+      "id": "cause-consequence-subjuntivo-24",
+      "type": "order",
+      "words": [
+        "No",
+        "lo",
+        "digo",
+        "porque",
+        "esté",
+        "enfadado"
+      ],
+      "answer": [
+        "No lo digo porque esté enfadado",
+        "Lo digo no porque esté enfadado"
+      ],
+      "hint": "Я кажу це не тому, що серджуся.",
+      "why": "Subjuntivo *esté* показує, що заперечено причину, а не дію: людина це каже. *No* може стояти перед дієсловом або просто перед *porque*."
+    }
+  ]
+}

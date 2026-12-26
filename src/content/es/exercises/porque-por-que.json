@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "porque-por-que-1",
+      "type": "choice",
+      "q": "Ana, ¿___ lloras?",
+      "options": [
+        "por qué",
+        "porque",
+        "porqué",
+        "por que"
+      ],
+      "answer": 0,
+      "why": "Це питання «чому?», тому два слова зі знаком наголосу: *por qué*. *porque* — відповідь, «тому що»."
+    },
+    {
+      "id": "porque-por-que-2",
+      "type": "choice",
+      "q": "Hoy no voy al trabajo ___ estoy enfermo.",
+      "options": [
+        "por qué",
+        "porque",
+        "porqué",
+        "por que"
+      ],
+      "answer": 1,
+      "why": "Тут причина, «бо»: одне слово без знака наголосу — *porque*. *por qué* поставило б питання."
+    },
+    {
+      "id": "porque-por-que-3",
+      "type": "choice",
+      "q": "Nadie entiende el ___ de su decisión.",
+      "options": [
+        "por qué",
+        "porque",
+        "porqué",
+        "por que"
+      ],
+      "answer": 2,
+      "why": "Перед пропуском артикль *el*, отже це іменник «причина»: *el porqué*. Решта написань артикля не приймає."
+    },
+    {
+      "id": "porque-por-que-4",
+      "type": "choice",
+      "q": "No sé ___ Pablo se ha enfadado conmigo.",
+      "options": [
+        "porque",
+        "porqué",
+        "por que",
+        "por qué"
+      ],
+      "answer": 3,
+      "hint": "(чому)",
+      "why": "Непряме питання: «не знаю, чому». Знака питання немає, але пишемо так само — *por qué*."
+    },
+    {
+      "id": "porque-por-que-5",
+      "type": "choice",
+      "q": "Me duele la cabeza; ___ me quedo en casa.",
+      "options": [
+        "por eso",
+        "porque",
+        "por qué",
+        "porqué"
+      ],
+      "answer": 0,
+      "why": "Друга частина — наслідок, «тому»: *por eso*. *Porque* означає «тому що» і вводило б причину."
+    },
+    {
+      "id": "porque-por-que-6",
+      "type": "choice",
+      "q": "Mi abuela fue el motivo ___ vine a vivir a España.",
+      "options": [
+        "porque",
+        "por el que",
+        "por qué",
+        "porqué"
+      ],
+      "answer": 1,
+      "why": "«Причина, з якої» — прийменник + відносне слово: *el motivo por el que*. *Por qué* — лише в питаннях, *porque* — «тому що»."
+    },
+    {
+      "id": "porque-por-que-7",
+      "type": "choice",
+      "q": "Як запропонувати: «А чом би нам не піти в кіно?»",
+      "options": [
+        "¿Porque no vamos al cine?",
+        "¿Porqué no vamos al cine?",
+        "¿Por qué no vamos al cine?",
+        "¿El porqué no vamos al cine?"
+      ],
+      "answer": 2,
+      "why": "Пропозиція будується як питання: *¿Por qué no…?*, два слова зі знаком наголосу."
+    },
+    {
+      "id": "porque-por-que-8",
+      "type": "choice",
+      "q": "¿___ quieres este cuchillo? — Para cortar el pan.",
+      "options": [
+        "Porque",
+        "Porqué",
+        "Por que",
+        "Para qué"
+      ],
+      "answer": 3,
+      "why": "Відповідь *para…* називає мету, тому питання — *para qué*, «навіщо». *Porque* і *porqué* взагалі не є питальними словами."
+    },
+    {
+      "id": "porque-por-que-9",
+      "type": "choice",
+      "q": "Queremos conocer los ___ de este cambio.",
+      "options": [
+        "porqués",
+        "por qués",
+        "porques",
+        "por que"
+      ],
+      "answer": 0,
+      "why": "Іменник *el porqué* має множину *los porqués*: одне слово зі знаком наголосу."
+    },
+    {
+      "id": "porque-por-que-10",
+      "type": "choice",
+      "q": "Explícame ___ no me llamaste ayer.",
+      "options": [
+        "porque",
+        "por qué",
+        "porqué",
+        "el porqué"
+      ],
+      "answer": 1,
+      "why": "Після *explícame* йде непряме питання з дієсловом: *por qué no me llamaste*. *El porqué* — іменник, після нього було б *de*: *el porqué de tu silencio*."
+    },
+    {
+      "id": "porque-por-que-11",
+      "type": "choice",
+      "q": "¿Por qué estudias español? — ___ me encanta España.",
+      "options": [
+        "Por qué",
+        "Porqué",
+        "Porque",
+        "Por que"
+      ],
+      "answer": 2,
+      "why": "На *¿por qué?* відповідає *porque* — «тому що», одне слово без знака наголосу."
+    },
+    {
+      "id": "porque-por-que-12",
+      "type": "choice",
+      "q": "Як сказати «Не питай мене, чому я це зробив»?",
+      "options": [
+        "No me preguntes porque lo hice.",
+        "No me preguntes el por qué lo hice.",
+        "No me preguntes porqué lo hice.",
+        "No me preguntes por qué lo hice."
+      ],
+      "answer": 3,
+      "why": "«Не питай, чому я це зробив» — непряме питання, отже *por qué*. *Porque* означало б «не питай, бо я це зробив», а *porqué* в одне слово — лише іменник."
+    },
+    {
+      "id": "porque-por-que-13",
+      "type": "choice",
+      "q": "¿Por qué has llegado tarde? — ___ había mucho tráfico.",
+      "options": [
+        "Porque",
+        "Por eso",
+        "Por qué",
+        "Porqué"
+      ],
+      "answer": 0,
+      "why": "Відповідь називає причину — *porque*. *Por eso* («тому») вводить наслідок, а затори — причина запізнення."
+    },
+    {
+      "id": "porque-por-que-14",
+      "type": "fill",
+      "q": "Marta, ¿___ no comes nada? ¿Estás enferma?",
+      "answer": [
+        "por qué"
+      ],
+      "strict": true,
+      "hint": "(чому)",
+      "why": "Пряме питання про причину: два слова, *qué* зі знаком наголосу. Тут рахується саме написання."
+    },
+    {
+      "id": "porque-por-que-15",
+      "type": "fill",
+      "q": "No salimos ___ está lloviendo.",
+      "answer": [
+        "porque"
+      ],
+      "strict": true,
+      "hint": "(бо)",
+      "why": "Дощ — причина, тож *porque*: одне слово, без знака наголосу."
+    },
+    {
+      "id": "porque-por-que-16",
+      "type": "fill",
+      "q": "Los niños siempre quieren saber el ___ de las cosas.",
+      "answer": [
+        "porqué"
+      ],
+      "strict": true,
+      "hint": "(причина)",
+      "why": "Артикль *el* показує, що це іменник: *el porqué*, одне слово зі знаком наголосу."
+    },
+    {
+      "id": "porque-por-que-17",
+      "type": "fill",
+      "q": "Dime ___ te ríes.",
+      "answer": [
+        "por qué"
+      ],
+      "strict": true,
+      "hint": "(чому)",
+      "why": "Непряме питання після *dime*: *por qué*, як і в прямому *¿Por qué te ríes?*"
+    },
+    {
+      "id": "porque-por-que-18",
+      "type": "fill",
+      "q": "La razón por ___ que dejé el trabajo es personal.",
+      "answer": [
+        "la"
+      ],
+      "why": "«Причина, з якої» — *la razón por la que*; артикль узгоджується з *la razón*."
+    },
+    {
+      "id": "porque-por-que-19",
+      "type": "fill",
+      "q": "Estoy cansadísimo y no sé ___.",
+      "answer": [
+        "por qué"
+      ],
+      "strict": true,
+      "hint": "(чому)",
+      "why": "Навіть без дієслова після себе це питання: «не знаю чому» — *no sé por qué*."
+    },
+    {
+      "id": "porque-por-que-20",
+      "type": "fill",
+      "q": "Mañana tengo un examen, ___ eso hoy no salgo.",
+      "answer": [
+        "por"
+      ],
+      "why": "«Тому» — *por eso*, два слова. Воно веде до наслідку, а *porque* — до причини."
+    },
+    {
+      "id": "porque-por-que-21",
+      "type": "fill",
+      "q": "Me gustaría entender los ___ de tu decisión.",
+      "answer": [
+        "porqués"
+      ],
+      "strict": true,
+      "hint": "(причини, множина)",
+      "why": "Після *los* — множина іменника: *los porqués*, зі знаком наголосу."
+    },
+    {
+      "id": "porque-por-que-22",
+      "type": "order",
+      "words": [
+        "No",
+        "sé",
+        "por",
+        "qué",
+        "me",
+        "mira",
+        "así"
+      ],
+      "answer": [
+        "No sé por qué me mira así"
+      ],
+      "hint": "Я не знаю, чому він на мене так дивиться.",
+      "why": "Непряме питання: *por qué* у два слова, *qué* зі знаком наголосу."
+    },
+    {
+      "id": "porque-por-que-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "quedo",
+        "en",
+        "casa",
+        "porque",
+        "estoy",
+        "cansado"
+      ],
+      "answer": [
+        "Me quedo en casa porque estoy cansado",
+        "Porque estoy cansado me quedo en casa"
+      ],
+      "hint": "Я залишаюся вдома, бо втомився.",
+      "why": "*Porque* вводить причину й зазвичай стоїть у другій частині речення."
+    },
+    {
+      "id": "porque-por-que-24",
+      "type": "order",
+      "words": [
+        "No",
+        "entiendo",
+        "el",
+        "porqué",
+        "de",
+        "su",
+        "enfado"
+      ],
+      "answer": [
+        "No entiendo el porqué de su enfado"
+      ],
+      "hint": "Я не розумію причини його гніву.",
+      "why": "*El porqué de* + іменник — «причина чогось»: іменник із артиклем."
+    },
+    {
+      "id": "porque-por-que-25",
+      "type": "order",
+      "words": [
+        "Por",
+        "qué",
+        "no",
+        "cenamos",
+        "juntos",
+        "esta",
+        "noche"
+      ],
+      "answer": [
+        "Por qué no cenamos juntos esta noche",
+        "Por qué no cenamos esta noche juntos",
+        "Esta noche por qué no cenamos juntos"
+      ],
+      "hint": "Чом би нам не повечеряти разом сьогодні ввечері?",
+      "why": "*¿Por qué no…?* — звичайний спосіб щось запропонувати."
+    }
+  ]
+}

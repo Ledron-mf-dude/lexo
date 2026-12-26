@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "articles-extended-1",
+      "type": "choice",
+      "q": "___ agua de esta fuente está muy fría.",
+      "options": [
+        "El",
+        "La",
+        "Los",
+        "Las"
+      ],
+      "answer": 0,
+      "why": "*Agua* починається з наголошеного *a-*, тому в однині перед ним *el*, хоча слово жіночого роду: *el agua fría*. *Las* можливе лише з множиною: *las aguas*."
+    },
+    {
+      "id": "articles-extended-2",
+      "type": "choice",
+      "q": "Tengo ___ hambre. ¿Cenamos ya?",
+      "options": [
+        "mucho",
+        "mucha",
+        "muy",
+        "muchas"
+      ],
+      "answer": 1,
+      "why": "*Hambre* — жіночого роду (*el hambre*), і *mucho* узгоджується за звичайним правилом: *mucha hambre*. Змінюються лише *el* і *un*. *Muy* перед іменником не стоїть."
+    },
+    {
+      "id": "articles-extended-3",
+      "type": "choice",
+      "q": "No podemos beber ___ agua: está sucia.",
+      "options": [
+        "este",
+        "esto",
+        "esta",
+        "estas"
+      ],
+      "answer": 2,
+      "why": "Вказівні слова перед *agua* лишаються жіночими: *esta agua*. Форма *este agua* — часта помилка, бо здається, що після *el agua* потрібен чоловічий рід."
+    },
+    {
+      "id": "articles-extended-4",
+      "type": "choice",
+      "q": "Nuestra clase es en ___ aula pequeña del segundo piso.",
+      "options": [
+        "la",
+        "unas",
+        "lo",
+        "un"
+      ],
+      "answer": 3,
+      "why": "*Aula* починається з наголошеного *a-*, тому *un aula*, а прикметник лишається жіночим: *pequeña*. *La aula* — помилка, *unas* потребує множини."
+    },
+    {
+      "id": "articles-extended-5",
+      "type": "choice",
+      "q": "El aula 5 es demasiado ___ para treinta estudiantes.",
+      "options": [
+        "pequeña",
+        "pequeño",
+        "pequeñas",
+        "pequeños"
+      ],
+      "answer": 0,
+      "why": "*Aula* — жіночого роду, *el* тут лише через наголошене *a-*. Тому прикметник жіночий: *pequeña*."
+    },
+    {
+      "id": "articles-extended-6",
+      "type": "choice",
+      "q": "Gracias por recomendarme a la doctora Ruiz. Es ___.",
+      "options": [
+        "médica excelente",
+        "una médica excelente",
+        "la médica excelente",
+        "una médico excelentes"
+      ],
+      "answer": 1,
+      "why": "Є оцінка (*excelente*), тому потрібен *una*. Без артикля сказали б лише про професію: *Es médica*. *La* тут не годиться: ми не вибираємо одну з уже згаданих."
+    },
+    {
+      "id": "articles-extended-7",
+      "type": "choice",
+      "q": "Quiero un café con ___, por favor.",
+      "options": [
+        "la leche",
+        "una leche",
+        "leche",
+        "las leches"
+      ],
+      "answer": 2,
+      "why": "Важливий лише тип кави — «з молоком», тому після *con* артикля немає: *café con leche*. *La leche* означало б якесь конкретне, вже згадане молоко."
+    },
+    {
+      "id": "articles-extended-8",
+      "type": "choice",
+      "q": "___ gatos duermen unas quince horas al día: es normal en estos animales.",
+      "options": [
+        "Unos",
+        "Las",
+        "Algunos",
+        "Los"
+      ],
+      "answer": 3,
+      "why": "Ідеться про всіх котів загалом (*es normal en estos animales*), тому *los gatos*. *Unos* й *algunos* — лише «якісь, деякі»; *las* не узгоджується з *gatos*."
+    },
+    {
+      "id": "articles-extended-9",
+      "type": "choice",
+      "q": "En la clase faltan ___: no todos podemos sentarnos.",
+      "options": [
+        "sillas",
+        "silla",
+        "la silla",
+        "una silla"
+      ],
+      "answer": 0,
+      "why": "Бракує невизначеної кількості стільців, тому підмет після дієслова — без артикля: *faltan sillas*. Однина не узгоджується з *faltan*."
+    },
+    {
+      "id": "articles-extended-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Me preocupa contaminación.",
+        "Me preocupa la contaminación.",
+        "Me preocupan la contaminación.",
+        "Me preocupa contaminaciones."
+      ],
+      "answer": 1,
+      "why": "*Preocupar* будується як *gustar*: річ загалом — з артиклем, *la contaminación*. Без артикля речення неповне, а *preocupan* потребує множини."
+    },
+    {
+      "id": "articles-extended-11",
+      "type": "choice",
+      "q": "___ García han comprado una casa en la costa.",
+      "options": [
+        "El",
+        "La",
+        "Los",
+        "Lo"
+      ],
+      "answer": 2,
+      "why": "Уся родина — *los* + прізвище без змін: *los García*. *El* чи *la García* не узгоджується з множиною *han comprado*."
+    },
+    {
+      "id": "articles-extended-12",
+      "type": "choice",
+      "q": "Este libro habla de ___ España de los años veinte.",
+      "options": [
+        "el",
+        "lo",
+        "las",
+        "la"
+      ],
+      "answer": 3,
+      "why": "Назва країни з уточненням (*de los años veinte*) потребує артикля, а *España* — жіночого роду: *la España de los años veinte*."
+    },
+    {
+      "id": "articles-extended-13",
+      "type": "choice",
+      "q": "En la montaña vimos ___ águilas muy grandes.",
+      "options": [
+        "unas",
+        "unos",
+        "un",
+        "el"
+      ],
+      "answer": 0,
+      "why": "*Águila* — жіночого роду. *El* і *un* бувають лише в однині (*un águila*), а в множині все звичайно: *unas águilas*."
+    },
+    {
+      "id": "articles-extended-14",
+      "type": "choice",
+      "q": "___ hache no se pronuncia en español.",
+      "options": [
+        "El",
+        "La",
+        "Lo",
+        "Las"
+      ],
+      "answer": 1,
+      "why": "Назви літер — жіночого роду й мають *la*, навіть якщо починаються з наголошеного *a-* чи *ha-*: *la a, la hache*. Це виняток із правила *el agua*."
+    },
+    {
+      "id": "articles-extended-15",
+      "type": "fill",
+      "q": "___ hambre es todavía un problema muy grave en algunos países.",
+      "answer": [
+        "El"
+      ],
+      "hint": "(артикль)",
+      "why": "Голод як явище загалом — з означеним артиклем, а перед наголошеним *ha-* це *el*: *el hambre*."
+    },
+    {
+      "id": "articles-extended-16",
+      "type": "fill",
+      "q": "Las ___ (frío) aguas del norte no me gustan para nadar.",
+      "answer": [
+        "frías"
+      ],
+      "why": "*Agua* — жіночого роду, у множині: *las frías aguas*. Прикметник узгоджується за родом слова, а не за артиклем *el*."
+    },
+    {
+      "id": "articles-extended-17",
+      "type": "fill",
+      "q": "El área más ___ (turístico) de la isla está en el sur.",
+      "answer": [
+        "turística"
+      ],
+      "why": "*Área* — жіночого роду, хоч і з артиклем *el*. Тому *turística*."
+    },
+    {
+      "id": "articles-extended-18",
+      "type": "fill",
+      "q": "Ana y yo trabajamos en ___ misma área: el marketing.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(артикль)",
+      "why": "Між артиклем та іменником стоїть *misma*, тому діє звичайне *la*: *la misma área*. *El* буває лише одразу перед *área*."
+    },
+    {
+      "id": "articles-extended-19",
+      "type": "fill",
+      "q": "Mi hermano vive en ___ India desde hace dos años.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(артикль)",
+      "why": "*La India* — одна з назв країн, які мають артикль. Так само *el Reino Unido, los Países Bajos*."
+    },
+    {
+      "id": "articles-extended-20",
+      "type": "fill",
+      "q": "Carlos es ___ abogado muy bueno, pero también muy caro.",
+      "answer": [
+        "un"
+      ],
+      "hint": "(артикль)",
+      "why": "Є оцінка *muy bueno*, тому *un abogado muy bueno*. Просто про професію — *Es abogado*, без артикля."
+    },
+    {
+      "id": "articles-extended-21",
+      "type": "fill",
+      "q": "Me encantan ___ novelas policíacas: leo una cada semana.",
+      "answer": [
+        "las"
+      ],
+      "hint": "(артикль)",
+      "why": "Після *encantar* річ загалом має означений артикль: *las novelas policíacas*. Українською артикля немає, тому його легко пропустити."
+    },
+    {
+      "id": "articles-extended-22",
+      "type": "order",
+      "words": [
+        "No",
+        "tengo",
+        "coche",
+        "pero",
+        "tengo",
+        "bici"
+      ],
+      "answer": [
+        "No tengo coche, pero tengo bici",
+        "Tengo bici, pero no tengo coche"
+      ],
+      "hint": "Я не маю машини, але маю велосипед.",
+      "why": "Важливо лише, чи є така річ, тому обидва іменники без артикля: *tengo coche, tengo bici*."
+    },
+    {
+      "id": "articles-extended-23",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermana",
+        "es",
+        "una",
+        "profesora",
+        "muy",
+        "buena"
+      ],
+      "answer": [
+        "Mi hermana es una profesora muy buena",
+        "Es una profesora muy buena mi hermana"
+      ],
+      "hint": "Моя сестра — дуже добра викладачка.",
+      "why": "З оцінкою *muy buena* потрібен *una*. Без неї було б *Mi hermana es profesora*. Підмет може стояти й у кінці."
+    },
+    {
+      "id": "articles-extended-24",
+      "type": "order",
+      "words": [
+        "El",
+        "agua",
+        "del",
+        "mar",
+        "está",
+        "muy",
+        "fría"
+      ],
+      "answer": [
+        "El agua del mar está muy fría",
+        "Está muy fría el agua del mar"
+      ],
+      "hint": "Вода в морі дуже холодна.",
+      "why": "*El* — лише через наголошене *a-*, а прикметник жіночий: *fría*."
+    },
+    {
+      "id": "articles-extended-25",
+      "type": "order",
+      "words": [
+        "Los",
+        "niños",
+        "necesitan",
+        "dormir",
+        "mucho"
+      ],
+      "answer": [
+        "Los niños necesitan dormir mucho"
+      ],
+      "hint": "Дітям треба багато спати (дітям загалом).",
+      "why": "Ідеться про всіх дітей, тому підмет має артикль: *los niños*. *Niños necesitan…* на початку речення — помилка."
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "si-past-unreal-1",
+      "type": "choice",
+      "q": "Si ___ que venías, habría hecho una tarta.",
+      "options": [
+        "hubiera sabido",
+        "habría sabido",
+        "sabría",
+        "haya sabido"
+      ],
+      "answer": 0,
+      "why": "Я не знав, і торта немає: умова в минулому — *si hubiera sabido*. *Habría* і *sabría* одразу після *si* не ставлять, *haya* після умовного *si* теж неможливе."
+    },
+    {
+      "id": "si-past-unreal-2",
+      "type": "choice",
+      "q": "Si me lo hubieras pedido ayer, te ___.",
+      "options": [
+        "habré ayudado",
+        "habría ayudado",
+        "ayudaré",
+        "haya ayudado"
+      ],
+      "answer": 1,
+      "why": "Умова минула й не здійснилася, наслідок теж: *te habría ayudado*. *Ayudaré* пасує до реальної умови: *Si me lo pides, te ayudaré*."
+    },
+    {
+      "id": "si-past-unreal-3",
+      "type": "choice",
+      "q": "Si hubieras dormido anoche, ahora no ___ tan cansado.",
+      "options": [
+        "habrías estado",
+        "estarás",
+        "estarías",
+        "estés"
+      ],
+      "answer": 2,
+      "why": "Умова в минулому (*anoche*), а наслідок тепер (*ahora*) — тому простий condicional *estarías*. *Habrías estado* говорило б про втому в минулому."
+    },
+    {
+      "id": "si-past-unreal-4",
+      "type": "choice",
+      "q": "Pablo siempre ha sido muy tímido. Si ___ más valiente, se lo habría dicho hace años.",
+      "options": [
+        "sería",
+        "habría sido",
+        "sea",
+        "fuera"
+      ],
+      "answer": 3,
+      "why": "Умова описує його вдачу загалом, тому *si fuera*; наслідок — у минулому: *habría dicho*. *Sería* і *habría sido* після *si* не вживають."
+    },
+    {
+      "id": "si-past-unreal-5",
+      "type": "choice",
+      "q": "___ sido por ti, no habría encontrado trabajo.",
+      "options": [
+        "Si no hubiera",
+        "Si no habría",
+        "Si no haya",
+        "Si no había"
+      ],
+      "answer": 0,
+      "why": "«Якби не ти» про минуле — сталий вислів *si no hubiera sido por ti*. Форма *habría* стоїть лише в іншій частині: *no habría encontrado*."
+    },
+    {
+      "id": "si-past-unreal-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Si habríamos salido antes, no habríamos perdido el avión.",
+        "Si hubiéramos salido antes, no habríamos perdido el avión.",
+        "Si hubiéramos salido antes, no habremos perdido el avión.",
+        "Si hayamos salido antes, no habríamos perdido el avión."
+      ],
+      "answer": 1,
+      "why": "*Si* + *hubiéramos salido*, а в іншій частині — *habríamos perdido*. Після *si* не буває ні *habríamos*, ні *hayamos*; *habremos* — майбутнє, а літак уже полетів."
+    },
+    {
+      "id": "si-past-unreal-7",
+      "type": "choice",
+      "q": "Оберіть переклад: «Якби ти мені вчора зателефонував, я б зустрів тебе на вокзалі».",
+      "options": [
+        "Si me habrías llamado ayer, te habría esperado en la estación.",
+        "Si me hubieras llamado ayer, te esperaré en la estación.",
+        "Si me hubieras llamado ayer, te habría esperado en la estación.",
+        "Si me llamarías ayer, te esperaría en la estación."
+      ],
+      "answer": 2,
+      "why": "Учора — і умова, і наслідок у минулому: *si hubieras llamado… habría esperado*. «Якби ти зателефонував» не можна передати через *habrías* чи *llamarías* після *si*."
+    },
+    {
+      "id": "si-past-unreal-8",
+      "type": "choice",
+      "q": "«Si hubiera comprado aquel piso, ahora viviría en el centro». Що це означає?",
+      "options": [
+        "Я купив квартиру й живу в центрі.",
+        "Можливо, я ще куплю цю квартиру.",
+        "Я купив квартиру, але не живу в центрі.",
+        "Я не купив квартири й не живу в центрі."
+      ],
+      "answer": 3,
+      "why": "*Si hubiera comprado* — умова, якої не було: квартири я не купив. *Ahora viviría* — уявний теперішній наслідок, отже насправді я живу не в центрі."
+    },
+    {
+      "id": "si-past-unreal-9",
+      "type": "choice",
+      "q": "No tenemos coche. Si lo ___, te llevaríamos ahora al aeropuerto.",
+      "options": [
+        "tuviéramos",
+        "tendríamos",
+        "tengamos",
+        "tendremos"
+      ],
+      "answer": 0,
+      "why": "Машини немає тепер, наслідок теж теперішній — звичайна нереальна умова: *si lo tuviéramos, te llevaríamos*. Condicional, futuro й presente de subjuntivo після *si* не ставлять."
+    },
+    {
+      "id": "si-past-unreal-10",
+      "type": "choice",
+      "q": "Si el examen de ayer ___ más fácil, todos habríamos aprobado.",
+      "options": [
+        "habría sido",
+        "hubiera sido",
+        "haya sido",
+        "será"
+      ],
+      "answer": 1,
+      "why": "Іспит був учора, тож умова минула: *si hubiera sido*. *Habría sido* пасувало б до частини без *si*."
+    },
+    {
+      "id": "si-past-unreal-11",
+      "type": "choice",
+      "q": "Si Ana no ___ el móvil en casa, ayer nos habría avisado.",
+      "options": [
+        "habría dejado",
+        "haya dejado",
+        "hubiera dejado",
+        "dejará"
+      ],
+      "answer": 2,
+      "why": "Насправді вона забула телефон: *si no hubiera dejado*. *Habría* після *si* — найчастіша помилка, бо українською «б» є в обох частинах."
+    },
+    {
+      "id": "si-past-unreal-12",
+      "type": "choice",
+      "q": "Si hubieras estudiado Medicina, hoy ___ médico.",
+      "options": [
+        "serás",
+        "seas",
+        "habrás sido",
+        "serías"
+      ],
+      "answer": 3,
+      "why": "Умова в минулому, а *hoy* показує теперішній наслідок: *serías*. *Serás* говорить про реальне майбутнє, *seas* тут не має сигналу."
+    },
+    {
+      "id": "si-past-unreal-13",
+      "type": "fill",
+      "q": "Si ___ (ver, yo) tu mensaje ayer, te habría contestado enseguida.",
+      "answer": [
+        "hubiera visto",
+        "hubiese visto"
+      ],
+      "why": "Я не бачив повідомлення: *si hubiera visto*. Participio від *ver* — *visto*. *Hubiese visto* означає те саме, а *habría visto* після *si* — помилка."
+    },
+    {
+      "id": "si-past-unreal-14",
+      "type": "fill",
+      "q": "Si no hubiera llovido tanto el domingo, ___ (ir, nosotros) a la playa.",
+      "answer": [
+        "habríamos ido",
+        "hubiéramos ido",
+        "hubiésemos ido"
+      ],
+      "why": "Неділя минула, на пляж ми не поїхали: *habríamos ido*. У цій частині правильне й *hubiéramos ido*."
+    },
+    {
+      "id": "si-past-unreal-15",
+      "type": "fill",
+      "q": "Si hubieras desayunado esta mañana, ahora no ___ (tener) tanta hambre.",
+      "answer": [
+        "tendrías"
+      ],
+      "why": "Умова в минулому, а голод — зараз (*ahora*), тому простий condicional *tendrías*, а не *habrías tenido*."
+    },
+    {
+      "id": "si-past-unreal-16",
+      "type": "fill",
+      "q": "Si no ___ (haber) sido por tu ayuda, aquel año habría dejado los estudios.",
+      "answer": [
+        "hubiera",
+        "hubiese"
+      ],
+      "why": "«Якби не твоя допомога» — *si no hubiera sido por tu ayuda*. Після *si* — *hubiera* або *hubiese*, але не *habría*."
+    },
+    {
+      "id": "si-past-unreal-17",
+      "type": "fill",
+      "q": "¿Qué ___ (hacer, tú) si hubieras perdido el pasaporte en aquel viaje?",
+      "answer": [
+        "habrías hecho",
+        "hubieras hecho",
+        "hubieses hecho"
+      ],
+      "why": "Подорож минула, питаємо про уявний минулий наслідок: *qué habrías hecho*. *Harías* пасувало б до *si perdieras*. *Hubieras hecho* теж правильне."
+    },
+    {
+      "id": "si-past-unreal-18",
+      "type": "fill",
+      "q": "Soy muy tímida. Si no lo ___ (ser), ayer habría hablado con él en la fiesta.",
+      "answer": [
+        "fuera",
+        "fuese"
+      ],
+      "why": "*Soy tímida* — постійна риса, тому умова в imperfecto de subjuntivo: *si no lo fuera*. Наслідок учорашній: *habría hablado*."
+    },
+    {
+      "id": "si-past-unreal-19",
+      "type": "fill",
+      "q": "Si me ___ (avisar, vosotros) ayer, os habría preparado la cena.",
+      "answer": [
+        "hubierais avisado",
+        "hubieseis avisado"
+      ],
+      "why": "Ви не попередили: *si me hubierais avisado*. З *vosotros* — *hubierais* або *hubieseis*."
+    },
+    {
+      "id": "si-past-unreal-20",
+      "type": "fill",
+      "q": "Si Carlos no hubiera gastado todo su dinero, ahora ___ (poder) comprar un coche.",
+      "answer": [
+        "podría"
+      ],
+      "why": "*Ahora* — наслідок теперішній, тож простий condicional: *podría*. Умова (*no hubiera gastado*) лишається в минулому — це мішаний тип."
+    },
+    {
+      "id": "si-past-unreal-21",
+      "type": "order",
+      "words": [
+        "Si",
+        "lo",
+        "hubiera",
+        "sabido",
+        "habría",
+        "venido",
+        "antes"
+      ],
+      "answer": [
+        "Si lo hubiera sabido, habría venido antes",
+        "Habría venido antes si lo hubiera sabido"
+      ],
+      "hint": "Якби я це знав, я б прийшов раніше.",
+      "why": "*Hubiera* — поруч із *si*, *habría* — в іншій частині. Порядок частин вільний; кома потрібна, коли *si* стоїть на початку."
+    },
+    {
+      "id": "si-past-unreal-22",
+      "type": "order",
+      "words": [
+        "Si",
+        "hubieras",
+        "venido",
+        "te",
+        "habrías",
+        "divertido",
+        "mucho"
+      ],
+      "answer": [
+        "Si hubieras venido, te habrías divertido mucho",
+        "Te habrías divertido mucho si hubieras venido"
+      ],
+      "hint": "Якби ти прийшов, тобі було б дуже весело.",
+      "why": "Ти не прийшов — *si hubieras venido*; наслідок — *te habrías divertido*, із займенником перед *habrías*."
+    },
+    {
+      "id": "si-past-unreal-23",
+      "type": "order",
+      "words": [
+        "Si",
+        "no",
+        "hubiera",
+        "sido",
+        "por",
+        "ti",
+        "habría",
+        "perdido",
+        "el",
+        "avión"
+      ],
+      "answer": [
+        "Si no hubiera sido por ti, habría perdido el avión",
+        "Habría perdido el avión si no hubiera sido por ti"
+      ],
+      "hint": "Якби не ти, я б запізнився на літак.",
+      "why": "Українською в «якби не ти» дієслова немає, а іспанською потрібне *si no hubiera sido por ti*."
+    },
+    {
+      "id": "si-past-unreal-24",
+      "type": "order",
+      "words": [
+        "Si",
+        "hubiéramos",
+        "reservado",
+        "ahora",
+        "tendríamos",
+        "mesa"
+      ],
+      "answer": [
+        "Si hubiéramos reservado, ahora tendríamos mesa",
+        "Ahora tendríamos mesa si hubiéramos reservado",
+        "Tendríamos mesa ahora si hubiéramos reservado",
+        "Si hubiéramos reservado, tendríamos mesa ahora"
+      ],
+      "hint": "Якби ми забронювали, зараз мали б столик.",
+      "why": "Умова минула (*hubiéramos reservado*), наслідок теперішній (*ahora tendríamos*) — мішаний тип."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "id": "wishes-1",
+      "type": "choice",
+      "q": "Ojalá mañana ___ sol: queremos comer en el campo.",
+      "options": [
+        "haga",
+        "hace",
+        "hará",
+        "haría"
+      ],
+      "answer": 0,
+      "why": "Після *ojalá* лише subjuntivo; гарна погода завтра цілком можлива, тому presente — *haga*. *hará* — калька з майбутнього, *haría* — з українського «б»."
+    },
+    {
+      "id": "wishes-2",
+      "type": "choice",
+      "q": "No me da tiempo a nada. ¡Ojalá el día ___ treinta horas!",
+      "options": [
+        "tenga",
+        "tuviera",
+        "tendría",
+        "tiene"
+      ],
+      "answer": 1,
+      "why": "У добі не буде тридцяти годин — бажання нереальне, тому imperfecto de subjuntivo: *tuviera*. *tenga* лишало б надію, а condicional *tendría* після *ojalá* неможливий."
+    },
+    {
+      "id": "wishes-3",
+      "type": "choice",
+      "q": "Suspendí el examen. ¡Ojalá ___ más la semana pasada!",
+      "options": [
+        "haya estudiado",
+        "habría estudiado",
+        "hubiera estudiado",
+        "he estudiado"
+      ],
+      "answer": 2,
+      "why": "Минуле вже не змінити, це жаль: *ojalá* + pluscuamperfecto de subjuntivo — *hubiera estudiado*. *haya estudiado* — коли результат ще невідомий; *habría* після *ojalá* не вживають."
+    },
+    {
+      "id": "wishes-4",
+      "type": "choice",
+      "q": "Ana salió hace dos horas y no sé nada de ella. Ojalá ___ bien.",
+      "options": [
+        "ha llegado",
+        "habrá llegado",
+        "llegó",
+        "haya llegado"
+      ],
+      "answer": 3,
+      "why": "Ана вже або доїхала, або ні, а мовець цього не знає: perfecto de subjuntivo — *haya llegado*. Решта форм — indicativo, якого після *ojalá* не буває."
+    },
+    {
+      "id": "wishes-5",
+      "type": "choice",
+      "q": "— Me voy a la cama, estoy muerto. — ¡___!",
+      "options": [
+        "Que descanses",
+        "Que descansas",
+        "Qué descanses",
+        "Quién descanse"
+      ],
+      "answer": 0,
+      "why": "Побажання — *que* + subjuntivo: *Que descanses*. *Que* тут без знака наголосу; *qué* — слово вигуку (*¡Qué bien!*), а *descansas* — indicativo."
+    },
+    {
+      "id": "wishes-6",
+      "type": "choice",
+      "q": "¡Quién ___ volver a tener veinte años!",
+      "options": [
+        "pueda",
+        "pudiera",
+        "pudieras",
+        "poder"
+      ],
+      "answer": 1,
+      "why": "«От би мені» — *quién* + imperfecto de subjuntivo в третій особі: *pudiera*. Форма *pudieras* не годиться, бо підмет — *quién*; *pueda* — не той час."
+    },
+    {
+      "id": "wishes-7",
+      "type": "choice",
+      "q": "Як сказати «Хай робить, що хоче»?",
+      "options": [
+        "Que hace lo que quiere.",
+        "Que haga lo que querrá.",
+        "Que haga lo que quiera.",
+        "Quién haga lo que quiera."
+      ],
+      "answer": 2,
+      "why": "«Хай» — *que* + subjuntivo *haga*; «що хоче» тут невизначене, тому теж subjuntivo — *lo que quiera*. *Que hace* — уже не дозвіл, а повідомлення."
+    },
+    {
+      "id": "wishes-8",
+      "type": "choice",
+      "q": "Mañana tienes la entrevista, ¿no? ¡Que ___ mucha suerte!",
+      "options": [
+        "tienes",
+        "tendrás",
+        "tener",
+        "tengas"
+      ],
+      "answer": 3,
+      "why": "Побажання «хай тобі щастить» — *que* + presente de subjuntivo: *tengas*. Futuro *tendrás* пророкує, а не бажає."
+    },
+    {
+      "id": "wishes-9",
+      "type": "choice",
+      "q": "Te deseo ___ todo te salga bien.",
+      "options": [
+        "que",
+        "para que",
+        "ojalá",
+        "de que"
+      ],
+      "answer": 0,
+      "why": "«Бажаю, щоб» — *desear que* + subjuntivo. *Para que* означає мету, а не зміст бажання; прийменника *de* дієслово *desear* не потребує."
+    },
+    {
+      "id": "wishes-10",
+      "type": "choice",
+      "q": "¡Qué casa tan bonita! ¡___ viviera aquí!",
+      "options": [
+        "Que",
+        "Quién",
+        "Qué",
+        "Cuál"
+      ],
+      "answer": 1,
+      "why": "«От би мені тут жити!» — *¡Quién viviera aquí!* Дієслово в третій особі, хоч ідеться про мене. *Que* в побажаннях потребує presente (*que viva*), *qué* і *cuál* до цього звороту не належать."
+    },
+    {
+      "id": "wishes-11",
+      "type": "choice",
+      "q": "No pude ir al concierto. ¡Quién ___ estado allí!",
+      "options": [
+        "haya",
+        "hubieras",
+        "hubiera",
+        "ha"
+      ],
+      "answer": 2,
+      "why": "Нагоду втрачено, тому *quién* + pluscuamperfecto de subjuntivo: *hubiera estado*. Форма *hubieras* не узгоджується з *quién*."
+    },
+    {
+      "id": "wishes-12",
+      "type": "choice",
+      "q": "Що думає мовець, коли каже «Ojalá viniera Marta»?",
+      "options": [
+        "Марта, мабуть, уже прийшла, але я ще не знаю.",
+        "Марта вчора не прийшла, і мені шкода.",
+        "Марта точно прийде завтра.",
+        "Навряд чи Марта прийде, хоч я б дуже хотів."
+      ],
+      "answer": 3,
+      "why": "Imperfecto після *ojalá* — бажання, у яке мало віриться. «Ще не знаю, чи прийшла» — *Ojalá haya venido*, «не прийшла, шкода» — *Ojalá hubiera venido*."
+    },
+    {
+      "id": "wishes-13",
+      "type": "choice",
+      "q": "Al final de la boda todos gritaron: «¡___ los novios!»",
+      "options": [
+        "Vivan",
+        "Viven",
+        "Vivirán",
+        "Vivid"
+      ],
+      "answer": 0,
+      "why": "Формула *¡viva…!* узгоджується з підметом: *los novios* — *vivan*, subjuntivo. *Viven* просто повідомляє, що вони живуть."
+    },
+    {
+      "id": "wishes-14",
+      "type": "fill",
+      "q": "Ojalá ___ (yo, poder) ir contigo, pero tengo que trabajar.",
+      "answer": [
+        "pudiera",
+        "pudiese"
+      ],
+      "why": "*Tengo que trabajar* — отже, піти не вийде: нереальне бажання, imperfecto de subjuntivo — *pudiera* або *pudiese*."
+    },
+    {
+      "id": "wishes-15",
+      "type": "fill",
+      "q": "¡Que ___ (vosotros, pasar) un buen fin de semana!",
+      "answer": [
+        "paséis"
+      ],
+      "why": "Побажання: *que* + presente de subjuntivo. *Pasar*, vosotros — *paséis*."
+    },
+    {
+      "id": "wishes-16",
+      "type": "fill",
+      "q": "Me han dicho que estás enfermo. ¡Que te ___ (mejorar) pronto!",
+      "answer": [
+        "mejores"
+      ],
+      "why": "«Одужуй!» — *¡Que te mejores!* Після *que* в побажанні subjuntivo, а *te* показує особу tú."
+    },
+    {
+      "id": "wishes-17",
+      "type": "fill",
+      "q": "Ojalá no ___ (llover) el sábado pasado: tuvimos que cancelar la excursión.",
+      "answer": [
+        "hubiera llovido",
+        "hubiese llovido"
+      ],
+      "why": "Дощ уже був, змінити нічого не можна: *ojalá no hubiera llovido* (або *hubiese llovido*)."
+    },
+    {
+      "id": "wishes-18",
+      "type": "fill",
+      "q": "¡Quién ___ (saber) cantar como tú!",
+      "answer": [
+        "supiera",
+        "supiese"
+      ],
+      "why": "«Якби ж я вмів!» — *quién* + imperfecto de subjuntivo в третій особі: *supiera* або *supiese*."
+    },
+    {
+      "id": "wishes-19",
+      "type": "fill",
+      "q": "— Carlos no quiere venir con nosotros. — Pues que no ___ (venir).",
+      "answer": [
+        "venga"
+      ],
+      "why": "«То хай не йде» — *que* + presente de subjuntivo в третій особі: *venga*."
+    },
+    {
+      "id": "wishes-20",
+      "type": "fill",
+      "q": "Te deseo que ___ (tú, ser) muy feliz en tu nueva casa.",
+      "answer": [
+        "seas"
+      ],
+      "why": "*Desear que* + subjuntivo: *seas*. Українське «щоб ти був» має форму минулого, але іспанською тут presente."
+    },
+    {
+      "id": "wishes-21",
+      "type": "fill",
+      "q": "Ayer hice el examen y todavía no sé la nota. ¡Ojalá ___ (yo, aprobar)!",
+      "answer": [
+        "haya aprobado",
+        "apruebe",
+        "aprobara",
+        "aprobase"
+      ],
+      "why": "Іспит позаду, результат невідомий: *ojalá haya aprobado*. Можна думати й про майбутню оцінку — *apruebe*, а без великої надії — *aprobara*."
+    },
+    {
+      "id": "wishes-22",
+      "type": "order",
+      "words": [
+        "Ojalá",
+        "tuviera",
+        "más",
+        "tiempo",
+        "libre"
+      ],
+      "answer": [
+        "Ojalá tuviera más tiempo libre"
+      ],
+      "hint": "Якби ж я мав більше вільного часу.",
+      "why": "Часу бракує, тому нереальне бажання: *ojalá* + *tuviera*."
+    },
+    {
+      "id": "wishes-23",
+      "type": "order",
+      "words": [
+        "Que",
+        "tengáis",
+        "un",
+        "buen",
+        "viaje"
+      ],
+      "answer": [
+        "Que tengáis un buen viaje"
+      ],
+      "hint": "Гарної вам подорожі!",
+      "why": "Побажання кільком людям: *que* + *tengáis*, presente de subjuntivo."
+    },
+    {
+      "id": "wishes-24",
+      "type": "order",
+      "words": [
+        "Quién",
+        "pudiera",
+        "vivir",
+        "cerca",
+        "del",
+        "mar"
+      ],
+      "answer": [
+        "Quién pudiera vivir cerca del mar"
+      ],
+      "hint": "От би мені жити біля моря!",
+      "why": "*Quién* + *pudiera* — мрія про себе, хоча дієслово в третій особі."
+    },
+    {
+      "id": "wishes-25",
+      "type": "order",
+      "words": [
+        "Ojalá",
+        "no",
+        "hubiera",
+        "dicho",
+        "nada"
+      ],
+      "answer": [
+        "Ojalá no hubiera dicho nada"
+      ],
+      "hint": "Краще б я нічого не казав.",
+      "why": "Жаль про минуле: *ojalá* + *hubiera dicho*. *No… nada* — звичайне подвійне заперечення."
+    },
+    {
+      "id": "wishes-26",
+      "type": "order",
+      "words": [
+        "Te",
+        "deseo",
+        "que",
+        "todo",
+        "salga",
+        "bien"
+      ],
+      "answer": [
+        "Te deseo que todo salga bien",
+        "Te deseo que salga todo bien",
+        "Te deseo que salga bien todo"
+      ],
+      "hint": "Бажаю тобі, щоб усе вийшло добре.",
+      "why": "*Desear que* + subjuntivo *salga*; підмет *todo* може стояти до або після дієслова."
+    }
+  ]
+}

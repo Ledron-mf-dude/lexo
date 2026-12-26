@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-mood-change-1",
+      "type": "choice",
+      "q": "Ana dice que ___ mañana a las diez: ya ha comprado el billete de tren.",
+      "options": [
+        "viene",
+        "venga",
+        "viniera",
+        "venir"
+      ],
+      "answer": 0,
+      "why": "Ана повідомляє про свій приїзд («каже, що приїде»), тому indicativo: *viene*. *venga* означало б, що вона просить приїхати когось іншого."
+    },
+    {
+      "id": "subjuntivo-mood-change-2",
+      "type": "choice",
+      "q": "Tengo la tensión baja y el médico me ha dicho que ___ más agua.",
+      "options": [
+        "bebo",
+        "beba",
+        "bebí",
+        "beber"
+      ],
+      "answer": 1,
+      "why": "Лікар радить, а не повідомляє: «сказав, щоб я пив» — subjuntivo *beba*. *bebo* означало б, що лікар розповідає мені про мої звички."
+    },
+    {
+      "id": "subjuntivo-mood-change-3",
+      "type": "choice",
+      "q": "¡Qué pena, Pablo! Siento que no ___ venir a la boda.",
+      "options": [
+        "puedes",
+        "podrás",
+        "puedas",
+        "poder"
+      ],
+      "answer": 2,
+      "why": "*Qué pena* показує, що *siento* тут — «мені шкода», а жаль вимагає subjuntivo: *puedas*. З indicativo *siento que* означає «відчуваю»."
+    },
+    {
+      "id": "subjuntivo-mood-change-4",
+      "type": "choice",
+      "q": "No veo a nadie, pero siento que alguien me ___.",
+      "options": [
+        "mire",
+        "mirara",
+        "mirar",
+        "mira"
+      ],
+      "answer": 3,
+      "why": "Тут *siento* — «відчуваю», це враження, а не жаль, тому indicativo: *mira*. *mire* означало б «мені шкода, що хтось дивиться»."
+    },
+    {
+      "id": "subjuntivo-mood-change-5",
+      "type": "choice",
+      "q": "Fui muy injusto contigo. Es normal, entiendo que ___ enfadada conmigo.",
+      "options": [
+        "estés",
+        "estar",
+        "estarías",
+        "estando"
+      ],
+      "answer": 0,
+      "why": "*Entiendo que* означає «розумію твої почуття, це нормально», тому subjuntivo: *estés*. Інфінітив неможливий, бо особи різні: розумію я, сердишся ти."
+    },
+    {
+      "id": "subjuntivo-mood-change-6",
+      "type": "choice",
+      "q": "Parece mentira que ya ___ diez años desde que nos conocimos.",
+      "options": [
+        "han pasado",
+        "hayan pasado",
+        "pasarán",
+        "pasaban"
+      ],
+      "answer": 1,
+      "why": "*Parece mentira que* — «аж не віриться»: це подив, тому subjuntivo, хоч роки справді минули. *han pasado* підійшло б після *es verdad que*."
+    },
+    {
+      "id": "subjuntivo-mood-change-7",
+      "type": "choice",
+      "q": "No parece que ___ a llover, así que deja el paraguas en casa.",
+      "options": [
+        "va",
+        "irá",
+        "vaya",
+        "iba"
+      ],
+      "answer": 2,
+      "why": "Із *no* враження заперечено, і потрібен subjuntivo: *no parece que vaya*. Без *no* було б *parece que va a llover*."
+    },
+    {
+      "id": "subjuntivo-mood-change-8",
+      "type": "choice",
+      "q": "Ви питаєте столик у ресторані, а вам кажуть: *Me temo que no hay sitio*. Що це означає?",
+      "options": [
+        "Я боюся, коли забагато людей.",
+        "Я не хочу, щоб Ви тут сідали.",
+        "Мені страшно, що місць не вистачить.",
+        "На жаль, вільних місць, мабуть, немає."
+      ],
+      "answer": 3,
+      "why": "*Me temo que* + indicativo — ввічливий спосіб повідомити неприємну новину. Справжній страх — *temo que* + subjuntivo."
+    },
+    {
+      "id": "subjuntivo-mood-change-9",
+      "type": "choice",
+      "q": "Mi abuela insiste en que me ___ a comer, y no puedo decirle que no.",
+      "options": [
+        "quede",
+        "quedo",
+        "quedaba",
+        "quedar"
+      ],
+      "answer": 0,
+      "why": "Бабуся просить: «наполягає, щоб я залишився» — subjuntivo *quede*. Indicativo після *insistir en que* передає твердження: *insiste en que tiene razón*."
+    },
+    {
+      "id": "subjuntivo-mood-change-10",
+      "type": "choice",
+      "q": "Pablo insiste en que él no ___ el espejo: dice que ni siquiera estaba en casa.",
+      "options": [
+        "rompa",
+        "rompió",
+        "romperá",
+        "romper"
+      ],
+      "answer": 1,
+      "why": "Тут *insistir* — «наполягати, що так було»: Пабло стверджує, отже indicativo *rompió*. *rompa* передавало б вимогу, а не розповідь."
+    },
+    {
+      "id": "subjuntivo-mood-change-11",
+      "type": "choice",
+      "q": "No digas que no lo ___: te lo expliqué ayer.",
+      "options": [
+        "sepas",
+        "supieras",
+        "sabes",
+        "saber"
+      ],
+      "answer": 2,
+      "why": "Заперечено наказ (*no digas*), а не думку, тому друга частина зберігає indicativo: *sabes*. *sepas* тут — зайве перенесення правила *no creo que*."
+    },
+    {
+      "id": "subjuntivo-mood-change-12",
+      "type": "choice",
+      "q": "El hecho de que Marta no ___ no significa que esté enfadada.",
+      "options": [
+        "contestar",
+        "contestando",
+        "contestado",
+        "conteste"
+      ],
+      "answer": 3,
+      "why": "Після *el hecho de que* потрібна особова форма, зазвичай subjuntivo: *conteste*. Інфінітив і gerundio після *que* не стоять."
+    },
+    {
+      "id": "subjuntivo-mood-change-13",
+      "type": "choice",
+      "q": "¡Cuidado! Te advierto que no ___ esa puerta: el perro está suelto.",
+      "options": [
+        "abras",
+        "abres",
+        "abrías",
+        "abrir"
+      ],
+      "answer": 0,
+      "why": "Це застереження «не відчиняй», тобто вплив, тому subjuntivo: *no abras*. Indicativo лишається для інформації: *Te advierto que el perro está suelto*."
+    },
+    {
+      "id": "subjuntivo-mood-change-14",
+      "type": "fill",
+      "q": "Dile a Pablo que ___ (llamar) a su madre: está muy preocupada por él.",
+      "answer": [
+        "llame"
+      ],
+      "why": "«Скажи, щоб зателефонував» — прохання, тому subjuntivo *llame*. *Dile que llama* було б повідомленням про чийсь дзвінок."
+    },
+    {
+      "id": "subjuntivo-mood-change-15",
+      "type": "fill",
+      "q": "Te aviso de que la reunión ___ (empezar) a las nueve, no a las diez.",
+      "answer": [
+        "empieza",
+        "empezará",
+        "va a empezar"
+      ],
+      "why": "*Avisar* тут лише повідомляє час, тому indicativo: *empieza* (можна й майбутнє *empezará, va a empezar*). Subjuntivo був би в проханні: *Avísale de que venga antes*."
+    },
+    {
+      "id": "subjuntivo-mood-change-16",
+      "type": "fill",
+      "q": "Parece increíble que a tu edad todavía no ___ (saber, tú) cocinar.",
+      "answer": [
+        "sepas"
+      ],
+      "why": "*Parece increíble que* — подив, а не повідомлення, тому subjuntivo: *sepas*, хоч це правда."
+    },
+    {
+      "id": "subjuntivo-mood-change-17",
+      "type": "fill",
+      "q": "Siento mucho que ___ (estar, vosotros) enfermos. ¡Mejoraos pronto!",
+      "answer": [
+        "estéis"
+      ],
+      "why": "*Siento mucho* — жаль, отже subjuntivo. Для *vosotros* — *estéis*."
+    },
+    {
+      "id": "subjuntivo-mood-change-18",
+      "type": "fill",
+      "q": "No creas que ___ (ser) fácil aprender un idioma: hace falta mucho tiempo.",
+      "answer": [
+        "es",
+        "sea"
+      ],
+      "why": "Після заборони *no creas que* звичайний indicativo *es*: мовець підказує, як насправді. *sea* трапляється рідше, але теж можливе."
+    },
+    {
+      "id": "subjuntivo-mood-change-19",
+      "type": "fill",
+      "q": "El hecho de que ___ (ser, él) rico no le da derecho a hablarme así.",
+      "answer": [
+        "sea",
+        "es"
+      ],
+      "why": "*El hecho de que* на початку зазвичай має subjuntivo *sea*: факт відомий, головне сказано далі. *es* теж правильне, коли підкреслюють сам факт."
+    },
+    {
+      "id": "subjuntivo-mood-change-20",
+      "type": "fill",
+      "q": "Insisto ___ que me dejes pagar la cuenta.",
+      "answer": [
+        "en"
+      ],
+      "why": "*Insistir* керує прийменником *en*, і перед *que* він лишається: *insisto en que*. Далі *dejes*, бо це прохання."
+    },
+    {
+      "id": "subjuntivo-mood-change-21",
+      "type": "order",
+      "words": [
+        "Siento",
+        "que",
+        "no",
+        "puedas",
+        "quedarte",
+        "más",
+        "tiempo"
+      ],
+      "answer": [
+        "Siento que no puedas quedarte más tiempo"
+      ],
+      "hint": "Шкода, що ти не можеш залишитися довше.",
+      "why": "*Siento que* у значенні «шкода» потребує subjuntivo *puedas*. Займенник *te* приєднується до інфінітива."
+    },
+    {
+      "id": "subjuntivo-mood-change-22",
+      "type": "order",
+      "words": [
+        "Parece",
+        "mentira",
+        "que",
+        "tengas",
+        "treinta",
+        "años"
+      ],
+      "answer": [
+        "Parece mentira que tengas treinta años"
+      ],
+      "hint": "Аж не віриться, що тобі тридцять років.",
+      "why": "Після *parece mentira que* — subjuntivo *tengas*; вік передає *tener*."
+    },
+    {
+      "id": "subjuntivo-mood-change-23",
+      "type": "order",
+      "words": [
+        "Mi",
+        "madre",
+        "insiste",
+        "en",
+        "que",
+        "coma",
+        "más"
+      ],
+      "answer": [
+        "Mi madre insiste en que coma más"
+      ],
+      "hint": "Мама наполягає, щоб я більше їв.",
+      "why": "«Щоб» після *insistir* — це *en que* + subjuntivo: *coma*. З indicativo речення означало б «наполягає, що я більше їм»."
+    },
+    {
+      "id": "subjuntivo-mood-change-24",
+      "type": "order",
+      "words": [
+        "No",
+        "digas",
+        "que",
+        "no",
+        "te",
+        "avisé"
+      ],
+      "answer": [
+        "No digas que no te avisé"
+      ],
+      "hint": "Не кажи, що я тебе не попередив.",
+      "why": "Після заперечного наказу *no digas que* лишається indicativo: *avisé*."
+    }
+  ]
+}
