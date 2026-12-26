@@ -30,7 +30,7 @@ tags: [ya que, puesto que, debido a, gracias a, por culpa de, por lo tanto, de m
 
 *A* і *de* зливаються з артиклем: *debido **al** mal tiempo*, *por culpa **del** tráfico*. Якщо далі йде ціле речення, додайте *que*: *debido **a que** hacía mal tiempo*.
 
-**Por** + інфінітив пояснює причину дією тієї самої людини: *Lo despidieron **por llegar** tarde todos los días.* — Його звільнили за те, що він щодня запізнювався.
+**Por** + інфінітив пояснює причину тим, що зробила людина, про яку йдеться: *Lo despidieron **por llegar** tarde todos los días.* — Його звільнили за те, що він щодня запізнювався.
 
 ## Por lo tanto, de modo que: отже
 

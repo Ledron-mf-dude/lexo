@@ -29,7 +29,7 @@ These expressions are followed by a **noun**, not a clause. Your choice shows yo
 
 *A* and *de* contract with the article: *debido **al** mal tiempo*, *por culpa **del** tráfico*. If a whole clause follows, add *que*: *debido **a que** hacía mal tiempo*.
 
-**Por** + infinitive gives as the reason something the same person did: *Lo despidieron **por llegar** tarde todos los días.* — He was fired for being late every day.
+**Por** + infinitive gives as the reason something the person in question did: *Lo despidieron **por llegar** tarde todos los días.* — He was fired for being late every day.
 
 ## Por lo tanto, de modo que: therefore, so
 
