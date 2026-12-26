@@ -244,3 +244,27 @@ only, not with `--batch` / `--only`).
   - `## Запитання`: 4–5 questions **in German** at the text's level (the text's own words), options short, exactly one `+`,
     explanations in Ukrainian quoting the sentence of the text and saying why the tempting option is wrong; never
     «перший варіант», since options are shuffled.
+
+## B2 (batches 16–20)
+
+Everything above holds; a B2 topic has `levels: [B2]` and the same layout. What differs:
+
+- **Read first:** the B1 articles your `scope` names (with their banks) and one finished B1 topic of the same kind. A B2 topic
+  that continues a B1 one recalls it in a line or two with a cross-reference and teaches only what is new.
+- **Length:** 800–1600 words for a B2 topic, 300–700 for a short one; 22–26 questions as before.
+- **Scope:** material of C1 is only mentioned. Register matters at B2: say where a form is written, formal, colloquial or
+  regional, and give a form that is only informal or regional a note in the mistakes section (which keeps it out of the quiz).
+- **Language:** words of A1–B2 (Goethe / telc B2 range): work, studies, society, media, environment, science and technology in everyday
+  terms, opinions and arguments. No literary, legal or narrowly technical words. Sentences as a B2 learner reads them in a
+  newspaper or hears in a discussion: up to about 20 words, three clauses at most. The grammar of all earlier levels and
+  earlier B2 batches is used freely.
+- **One right answer:** at B2 many gaps allow two forms (Konjunktiv I or II in reported speech, *indem* / *dadurch, dass*, *obwohl* / *obgleich*, Passiv or a Passiv alternative). Give a gap only where the context leaves one, list every
+  accepted form in `answer`, and never offer two acceptable forms as options of one `choice` question.
+- **Explanations** stay in plain Ukrainian: a B2 topic is harder, its wording must not be.
+- **Placement `"B2"`:** 30–36 ids of B2 topics only, 1–2 per topic, from at least 15 topics; gap questions with one right
+  answer, never `strict`.
+- **Pairs:** 8–12 new pairs of topics that are confused, at least half of them B2 with B2 or B2 with its B1 predecessor.
+- **Reading:** nine texts, `level: B2`, 300–420 words: an article, a report, an opinion piece with arguments, a formal letter
+  or e-mail, an interview, a review. 14–18 glossary entries, 5 questions (at least two about what the text implies: a reason,
+  an attitude, a conclusion), 4 grammar notes, at least three of them to B2 topics; together the nine texts should cover most
+  B2 topics.

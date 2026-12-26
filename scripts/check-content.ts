@@ -26,14 +26,14 @@ const REQUIRED = ['Як вибрати', 'Пастки перекладу', 'Т�
 const BANK_MIN = 22
 const BANK_MAX = 26
 const MIX_MIN: Record<string, number> = { choice: 8, fill: 5, order: 3 }
-const WORDS_LEVELED: [number, number] = [650, 1500]
+const WORDS_LEVELED: [number, number] = [650, 1600]
 const WORDS_SHORT: [number, number] = [300, 700]
 const MISTAKES_MIN_LEVELED = 7
 const MISTAKES_MIN_SHORT = 4
 // lib/learningPath.ts BLOCK_SIZE: the placement test asks this many questions per level, one per topic.
 const PLACEMENT_BLOCK = 6
 // Length of a reading text of a planned language, by level (docs/CONTENT-de.md).
-const READING_WORDS: Partial<Record<ReadingLevel, [number, number]>> = { A1: [90, 160], A2: [140, 230], B1: [220, 320] }
+const READING_WORDS: Partial<Record<ReadingLevel, [number, number]>> = { A1: [90, 160], A2: [140, 230], B1: [220, 320], B2: [300, 420] }
 
 /**
  * Whether the reading page (src/pages/ReadingText.tsx `Sentence`) would underline some word of a glossary entry in a
