@@ -1,5 +1,5 @@
 {
-  "about": "Spanish A1–A2 grammar: the topic plan (docs/PLAN-guest-and-languages.md; A1 is stage 7). A planning file for writers and scripts/check-content.ts; the app does not load it. A1: batch 0 = exemplar, 1-5 = writer batches, all written. A2: batches 6-10, 8 topics each. Spain Spanish is the base; a Latin American form is noted only where a learner must know it. Titles are exact: «Title» cross-references must match a title or an alias here. Short «X чи Y» topics have levels [] and stay out of route.json.",
+  "about": "Spanish A1–B1 grammar: the topic plan (docs/PLAN-guest-and-languages.md; A1 is stage 7). A planning file for writers and scripts/check-content.ts; the app does not load it. A1: batch 0 = exemplar, 1-5 = writer batches, all written. A2: batches 6-10, B1: batches 11-15, 8 topics each. Spain Spanish is the base; a Latin American form is noted only where a learner must know it. Titles are exact: «Title» cross-references must match a title or an alias here. Short «X чи Y» topics have levels [] and stay out of route.json.",
   "categories": [
     "Вимова й письмо",
     "Іменники, артиклі, займенники",
@@ -853,6 +853,406 @@
       "tags": ["bien", "bueno", "buena", "buen", "mal", "malo", "está bien", "está bueno", "добре", "добрий", "смачний"],
       "scope": "bien / mal — прислівники, незмінні, як (Cocina bien, Habla mal, Estoy bien); bueno / malo — прикметники, узгоджуються з іменником (una idea buena, un buen libro — buen / mal перед чоловічим родом); ser bueno (якісний, добрий), estar bueno (про їжу — смачний) і estar bien (усе гаразд); спільний вищий ступінь mejor / peor. ¡Bueno…! як вставне слово і bien + прикметник — один рядок. Bien / muy — у «Muy чи mucho».",
       "batch": 10
+    },
+    {
+      "slug": "pluscuamperfecto",
+      "title": "Pretérito pluscuamperfecto: había comido",
+      "category": "Майбутній і минулий час",
+      "levels": ["B1"],
+      "aliases": ["Pretérito pluscuamperfecto", "Pluscuamperfecto", "Había comido", "Передминулий час"],
+      "tags": ["había", "habías", "habíamos", "habían", "ya", "todavía no", "nunca", "antes", "передминулий", "раніше", "минулий час"],
+      "scope": "había, habías, había, habíamos, habíais, habían + participio; форми participio вже є в «Participio: hablado, comido, hecho», місце займенника й нерозривність haber + participio — як у «Pretérito perfecto: he comido» (Ya lo había visto). Нове: дія, що сталася до іншого моменту в минулому (Cuando llegamos, la película ya había empezado), причина минулої події (Estaba cansado porque había dormido mal), перший досвід (Nunca había comido pulpo). Cuando llegué, se fue проти Cuando llegué, ya se había ido; українською обидва — простий минулий, тому орієнтир «вже / до того». Коли порядок ясний з antes чи después, indefinido теж можливий — не подавати як помилку. Усі часи разом — у «Чотири минулі часи в розповіді: he ido, fui, iba, había ido»; переказ слів — у «Переказ у минулому: dijo que estaba, que vendría».",
+      "batch": 11
+    },
+    {
+      "slug": "past-tenses-narration",
+      "title": "Чотири минулі часи в розповіді: he ido, fui, iba, había ido",
+      "category": "Майбутній і минулий час",
+      "levels": ["B1"],
+      "aliases": ["Чотири минулі часи", "Los tiempos del pasado", "Минулі часи в розповіді"],
+      "tags": ["perfecto", "indefinido", "imperfecto", "pluscuamperfecto", "contar", "розповідь", "історія", "минулі часи", "mientras", "de repente"],
+      "scope": "Продовження тем «Pretérito perfecto чи indefinido: he ido, fui» та «Indefinido й imperfecto разом: llovía cuando salí», форм і самих цих двох виборів не повторювати: тут усі чотири часи в одній зв'язній розповіді. Ролі: indefinido рухає події, imperfecto малює тло, pluscuamperfecto повертає назад, perfecto пов'язує історію з теперішнім (Hoy me ha pasado algo increíble). Нове: перехід між ролями в межах абзацу, estaba + gerundio поруч з indefinido, одне дієслово в різних часах (llovía / llovió / había llovido), оцінка історії (Fue una noche horrible) проти опису (Era una noche fría). Приклади й запитання — на 2–3 речення, щоб контекст визначав час. Sabía / supe — у «Sabía чи supe».",
+      "batch": 11
+    },
+    {
+      "slug": "subjuntivo-forms",
+      "title": "Усі форми presente de subjuntivo: sepa, pidamos, busque",
+      "category": "Дієслова",
+      "levels": ["B1"],
+      "aliases": ["Форми subjuntivo", "Subjuntivo irregular", "Неправильний subjuntivo"],
+      "tags": ["sepa", "haya", "dé", "vaya", "sea", "esté", "conozca", "pida", "durmamos", "piense", "pensemos", "busque", "llegue", "неправильні форми", "зміна голосної"],
+      "scope": "Продовження теми «Presente de subjuntivo: quiero que vengas, ojalá», де були правильні дієслова й кілька частих форм (tenga, haga, vaya, sea, esté). Нове — повна система: основа від yo у всіх особах (conozca, salga, oiga, traiga, vea); шість дієслів не від yo: ser, estar, ir, haber (haya), saber (sepa), dar (dé, des, dé, demos, deis, den); -ar і -er зі зміною голосної: зміна всюди, крім nosotros і vosotros (piense, pensemos; vuelva, volvamos); -ir: у nosotros і vosotros e → i, o → u (sienta, sintamos; duerma, durmamos), pedir — i всюди (pida, pidamos); зміни на письмі (busque, llegue, empiece, siga). Знак наголосу: dé, esté, estés, estén, habléis. Вживання — лише знайомі quiero que, ojalá, cuando; нові — у «Бажання й прохання: te pido que vengas, prefiero que sea hoy» і далі.",
+      "batch": 11
+    },
+    {
+      "slug": "subjuntivo-influence",
+      "title": "Бажання й прохання: te pido que vengas, prefiero que sea hoy",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Subjuntivo після бажання", "Verbos de influencia", "Te recomiendo que"],
+      "tags": ["querer que", "pedir que", "preferir que", "necesitar que", "recomendar que", "aconsejar que", "permitir que", "prohibir que", "прохання", "порада", "бажання"],
+      "scope": "Продовження теми «Presente de subjuntivo: quiero que vengas, ojalá» (quiero que, espero que): тепер інші дієслова впливу на іншу людину. preferir, necesitar, desear, pedir, recomendar, aconsejar, sugerir, permitir, prohibir, dejar + que + subjuntivo (Te pido que me ayudes, Mi médico me recomienda que duerma más); займенник me / te / le називає того, кого просять. Та сама особа — інфінітив (Prefiero ir solo проти Prefiero que vayas tú). Після recomendar, aconsejar, permitir, prohibir, dejar можливий і інфінітив (Te recomiendo probar la paella) — не подавати як помилку. Українське «щоб» тут — que, а не para que. Presente в головній частині; минуле (Me pidió que viniera) — у «Imperfecto de subjuntivo: hablara, tuviera, fuera»; decir que як прохання — у «Переказ прохань: dice que vengas, me pidió que viniera».",
+      "batch": 11
+    },
+    {
+      "slug": "periphrases-extended",
+      "title": "Перифрази докладніше: iba a salir, acababa de llegar, llevaba dos años",
+      "category": "Конструкції",
+      "levels": ["B1"],
+      "aliases": ["Перифрази докладніше", "Iba a + інфінітив", "Acababa de", "Deber de"],
+      "tags": ["iba a", "acababa de", "dejó de", "volvió a", "llevaba", "seguir sin", "llevar sin", "ir + gerundio", "venir + gerundio", "deber de", "перифрази"],
+      "scope": "Продовження тем «Перифрази з інфінітивом: empezar a, acabar de, soler» і «Gerundio докладніше: estaba comiendo, sigo trabajando», де перифрази були переважно в presente. Нове: минулий час перифрази — iba a + інфінітив (намір, що не здійснився: Iba a llamarte, pero…), acababa de (щойно до того: Acababa de llegar cuando…), estaba a punto de, llevaba + час + gerundio (Llevaba dos años viviendo allí); indefinido для разової зміни (Dejé de fumar, Volvió a llamar, Empezó a llover) проти imperfecto; seguir sin і llevar sin + інфінітив (Sigo sin entenderlo, Llevo dos días sin dormir); ir + gerundio — поступово (Va mejorando), venir + gerundio — лише впізнавати; deber de — припущення (Debe de estar en casa; і deber без de часто вживають так само — не помилка). Acabar + gerundio, llegar a + інфінітив — B2.",
+      "batch": 11
+    },
+    {
+      "slug": "verbs-prepositions",
+      "title": "Дієслова з прийменниками: pensar en, soñar con, depender de",
+      "category": "Прийменники",
+      "levels": ["B1"],
+      "aliases": ["Дієслова з прийменниками", "Verbos con preposición", "Pensar en", "Soñar con"],
+      "tags": ["pensar en", "soñar con", "depender de", "enamorarse de", "casarse con", "confiar en", "contar con", "quejarse de", "darse cuenta de", "invitar a", "tratar de", "quedarse con", "quedar en", "керування дієслів"],
+      "scope": "Продовження теми «A і de: al, del, особове a»: там прийменники руху й належності, тут — прийменник, якого вимагає дієслово. en: pensar, confiar, fijarse, insistir, quedar en (домовитися про щось); con: soñar, casarse, contar, quedarse con (узяти собі), estar de acuerdo; de: depender, enamorarse, quejarse, darse cuenta, despedirse, tratar de + інфінітив; a: invitar, ayudar, aprender, enseñar, atreverse, acostumbrarse, parecerse; por: preocuparse, interesarse. Де українська має інший прийменник чи його немає: esperar, mirar + річ без прийменника (чекати на, дивитися на), entrar en + місце. Прийменник стоїть на початку питання (¿En qué piensas?) і лишається перед que (Me doy cuenta de que…). Creo que, pienso que — без de. Acordarse de — у «Recordar чи acordarse»; el chico con el que — у «Означальні речення з прийменником: con quien, en el que, al que».",
+      "batch": 11
+    },
+    {
+      "slug": "lo-neuter",
+      "title": "Lo + прикметник: lo bueno, lo mío, lo de ayer",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["B1"],
+      "aliases": ["Lo + прикметник", "Lo neutro", "Lo bueno", "Lo de"],
+      "tags": ["lo bueno", "lo malo", "lo mejor", "lo importante", "lo mío", "lo de", "lo bonito que", "todo lo que", "середній рід", "найголовніше"],
+      "scope": "Lo que вже є в «Означальні речення: que, donde, lo que», lo mejor / lo peor — коротко в «Найвищий ступінь: el más alto, buenísimo». Нове: lo + прикметник чоловічого роду однини = «те, що є таким» (Lo bueno es que está cerca, Lo difícil es empezar, Lo primero es…); lo mío, lo tuyo, lo nuestro (моя справа, моє); lo de + іменник, людина чи час — «та історія з…» (¿Sabes lo de Ana?, lo de ayer); todo lo que, lo único que; lo + прикметник + que — «який, наскільки» (No sabes lo caras que son las entradas) — прикметник узгоджується, коротко. Lo не ставлять перед іменником: el problema, а не lo problema; el bueno (той, хороший) проти lo bueno (хороше). lo importante es que + subjuntivo — згадати з посиланням на «Es importante que vengas, es verdad que viene». Lo як займенник — у «Займенники докладніше: el libro ya lo he leído, no lo sé».",
+      "batch": 11
+    },
+    {
+      "slug": "sabia-supe",
+      "title": "Sabía чи supe",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Sabía vs supe", "Supe чи sabía", "Conocía чи conocí", "Quería чи quise"],
+      "tags": ["sabía", "supe", "conocía", "conocí", "quería", "quise", "podía", "pude", "tenía", "tuve", "дізнався", "познайомився"],
+      "scope": "Дієслова, у яких imperfecto й indefinido перекладають різними словами; у «Indefinido й imperfecto разом: llovía cuando salí» їх лише згадано. sabía — знав, supe — дізнався; conocía — був знайомий, conocí — познайомився; quería — хотів, quise — (спробував) захотів, no quise — відмовився; podía — мав змогу, pude — зміг, вдалося, no pude — не вдалося; tenía que — мав (невідомо, чи зробив), tuve que — довелося; tenía / tuve una idea, noticias. Речення, де обидва часи природні, не давати без контексту.",
+      "batch": 11
+    },
+    {
+      "slug": "subjuntivo-emotions",
+      "title": "Почуття й оцінка: me alegro de que estés aquí",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Subjuntivo після почуттів", "Verbos de emoción", "Me alegro de que", "Me gusta que"],
+      "tags": ["me gusta que", "me molesta que", "me alegro de que", "siento que", "me preocupa que", "tengo miedo de que", "qué pena que", "почуття", "радість", "жаль"],
+      "scope": "Продовження тем «Дієслова типу gustar: me duele, me interesa, me parece» і «Бажання й прохання: te pido que vengas, prefiero que sea hoy»: реакція на дію іншої людини чи на факт + que + subjuntivo, навіть коли факт реальний. me gusta / encanta / molesta / preocupa / sorprende / da miedo que (присудок в однині), me alegro de que, siento que, tengo miedo de que, estoy contento de que, ¡Qué pena que…!, ¡Qué bien que…! Та сама особа — інфінітив (Me alegro de verte, Me gusta cocinar). sentir que: «шкода» + subjuntivo проти «відчуваю» + indicativo. Українське «що» нічого не каже про спосіб. Реакція на вже завершене (Me alegro de que hayas venido) — у «Perfecto de subjuntivo: espero que haya llegado»; es bueno que, es importante que — у «Es importante que vengas, es verdad que viene».",
+      "batch": 12
+    },
+    {
+      "slug": "subjuntivo-impersonal",
+      "title": "Es importante que vengas, es verdad que viene",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Безособові вирази з que", "Es importante que", "Es verdad que", "Hace falta que"],
+      "tags": ["es importante que", "es necesario que", "es mejor que", "es normal que", "es posible que", "es verdad que", "está claro que", "hace falta que", "es raro que", "безособові вирази"],
+      "scope": "Продовження тем «Tener que і hay que: обов'язок» та «Бажання й прохання: te pido que vengas, prefiero que sea hoy»: оцінка без особи. es importante / necesario / mejor / normal / lógico / raro / posible / una pena que, está bien / mal que, hace falta que + subjuntivo; без que — інфінітив для всіх (Es importante dormir bien). Констатація факту — indicativo: es verdad / cierto / seguro / evidente que, está claro que; їх заперечення — subjuntivo (No es verdad que sea caro). Два запитання для вибору: я оцінюю чи повідомляю? є конкретна особа чи ні? Es seguro que, але seguro que без es — розмовне, один рядок. Думка від себе (no creo que) — у «Думка й сумнів: creo que es, no creo que sea»; lo importante es que — у «Lo + прикметник: lo bueno, lo mío, lo de ayer».",
+      "batch": 12
+    },
+    {
+      "slug": "subjuntivo-opinion",
+      "title": "Думка й сумнів: creo que es, no creo que sea",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Думка і сумнів", "No creo que", "Dudo que", "Opinión y duda"],
+      "tags": ["creo que", "no creo que", "pienso que", "no pienso que", "me parece que", "no me parece que", "dudo que", "no estoy seguro de que", "думка", "сумнів"],
+      "scope": "Creo que + indicativo вже є в «Сполучники: y, o, pero, porque», me parece que — у «Дієслова типу gustar: me duele, me interesa, me parece». Нове: заперечена думка — no creo / no pienso / no me parece / no estoy seguro de que + subjuntivo (No creo que venga), dudo que + subjuntivo без no; для контрасту — creo que no viene (заперечення в другій частині, indicativo). Питання ¿Crees que…? — indicativo; subjuntivo там можливий, але не давати як помилку. no sé si + indicativo; висловити думку: en mi opinión, para mí, estoy de acuerdo con / en que, no estoy de acuerdo con que (лише впізнавати). Українське «не думаю, що прийде» — майбутній час, іспанською presente de subjuntivo, а не futuro. Imaginarse, suponer + indicativo — один рядок. Quizás, puede que — у «Вирази ймовірності: quizás, tal vez, a lo mejor, puede que».",
+      "batch": 12
+    },
+    {
+      "slug": "relative-prepositions",
+      "title": "Означальні речення з прийменником: con quien, en el que, al que",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Означальні речення з прийменником", "En el que", "Con quien", "El cual"],
+      "tags": ["el que", "la que", "los que", "las que", "quien", "quienes", "al que", "del que", "en que", "cuyo", "el cual", "прийменник", "який"],
+      "scope": "Продовження теми «Означальні речення: que, donde, lo que», де con quien і en el que лише впізнавали. Прийменник + el / la / los / las que: рід і число — за іменником, прийменник — від дієслова (la chica con la que trabajo, el tema del que hablamos), злиття al que, del que; про людей також прийменник + quien / quienes (la chica con quien trabajo) — обидва правильні. Особове a (el hombre al que vi). en el que = donde для місця; el día (en) que — для часу. Прийменник ніколи не в кінці й не зникає. el que / quien = «той, хто» (El que llega tarde espera). lo que, donde — не повторювати; el cual і cuyo — лише впізнавати. Subjuntivo після que — у «Шукаю такого, щоб: busco un piso que tenga terraza»; прийменники дієслів — у «Дієслова з прийменниками: pensar en, soñar con, depender de».",
+      "batch": 12
+    },
+    {
+      "slug": "adjective-position",
+      "title": "Місце прикметника: un gran hombre, un hombre grande",
+      "category": "Прикметники та прислівники",
+      "levels": ["B1"],
+      "aliases": ["Місце прикметника", "Posición del adjetivo", "Gran чи grande", "Primer і tercer"],
+      "tags": ["gran", "grande", "viejo", "antiguo", "pobre", "nuevo", "único", "propio", "cierto", "medio", "primer", "tercer", "перед іменником", "після іменника"],
+      "scope": "Продовження теми «Прикметники: рід, число й місце», де прикметник стоїть після іменника, а перед ним — buen, mal, gran. Нове: зміна значення за місцем — gran / grande, viejo, antiguo, pobre, único, nuevo, cierto, propio (un viejo amigo — давній, un amigo viejo — старий; mi antigua casa — колишня); скорочення primer, tercer лише перед чоловічим родом однини (el tercer piso, la tercera calle), gran перед обома родами; порядкові, mejor / peor і último зазвичай перед іменником; описове місце перед іменником у літературі (la blanca nieve) — лише впізнавати. Два прикметники разом (una mesa redonda pequeña, vino tinto español) — коротко. Речення, де обидва місця природні й означають те саме, не давати як помилку.",
+      "batch": 12
+    },
+    {
+      "slug": "infinitive-clauses",
+      "title": "Інфінітив після прийменників: al llegar, antes de salir, sin decir nada",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Інфінітив після прийменників", "Al + інфінітив", "Antes de + інфінітив", "Sin + інфінітив"],
+      "tags": ["al llegar", "antes de", "después de", "sin", "hasta", "por", "para", "nada más", "дієприслівник", "інфінітив"],
+      "scope": "Короткий спосіб з'єднати дві дії однієї людини; para + інфінітив уже є в «Por чи para». al + інфінітив — «коли, щойно» (Al salir de casa, vi a Ana), antes de, después de, hasta, sin (Se fue sin decir nada), por + інфінітив — причина (Me multaron por aparcar mal), nada más + інфінітив — один рядок. Після прийменника завжди інфінітив, ніколи gerundio: українське «не сказавши», «вийшовши», «перед тим як вийти» → sin decir, al salir, antes de salir. Займенник у кінці (después de ducharme, sin verlo); кома, коли ця частина перша. Інша особа — особове речення (antes de que, para que): у «Час і subjuntivo: hasta que llegue, en cuanto pueda, antes de que» та «Para чи para que». después de haber comido і de + інфінітив як умова — лише впізнавати.",
+      "batch": 12
+    },
+    {
+      "slug": "comparatives-extended",
+      "title": "Порівняння докладніше: más de lo que, cuanto más, el doble",
+      "category": "Прикметники та прислівники",
+      "levels": ["B1"],
+      "aliases": ["Порівняння докладніше", "Más de lo que", "Cuanto más", "Cada vez más"],
+      "tags": ["más de lo que", "menos de lo que", "tanto como", "cuanto más", "cada vez más", "el mismo que", "igual que", "igual de", "el doble", "la mitad"],
+      "scope": "Продовження тем «Порівняння: más que, menos que, tan como» і «Найвищий ступінь: el más alto, buenísimo»; más que, tan como, el más… de не повторювати. Нове: más / menos + прикметник + de lo que + речення (Es más caro de lo que pensaba), з іменником — más dinero del que, más gente de la que — коротко; дієслово + tanto como (No trabajo tanto como tú), no… tan… como як звичніша заміна menos… que; igual de + прикметник + que, igual que, el mismo / la misma + іменник + que; cuanto más…, más… (Cuanto más leo, más aprendo) і cada vez más / menos; el doble de, la mitad de, tres veces más. no más de (не більше ніж) проти no… más que (лише) — коротко. Mismo чи igual у складніших випадках, а також cuanto más + subjuntivo — B2.",
+      "batch": 12
+    },
+    {
+      "slug": "para-para-que",
+      "title": "Para чи para que",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Para vs para que", "Para que чи para", "Para que + subjuntivo"],
+      "tags": ["para que", "para", "subjuntivo", "мета", "щоб", "a fin de que"],
+      "scope": "Мета: para + інфінітив уже є в «Por чи para»; тут вибір. Та сама особа в обох частинах — інфінітив (Estudio para aprobar), різні особи — para que + завжди subjuntivo (Te lo explico para que lo entiendas); українське «щоб» не розрізняє. para que no — «щоб не» (Habla bajo para que no se despierte); ¿para qué? окремо й зі знаком наголосу. Після querer, pedir — que без para: у «Бажання й прохання: te pido que vengas, prefiero que sea hoy». Також sin / sin que — один рядок; a fin de que — лише впізнавати; минуле (para que vinieras) — у «Imperfecto de subjuntivo: hablara, tuviera, fuera».",
+      "batch": 12
+    },
+    {
+      "slug": "subjuntivo-time",
+      "title": "Час і subjuntivo: hasta que llegue, en cuanto pueda, antes de que",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Час і subjuntivo", "En cuanto", "Hasta que", "Antes de que"],
+      "tags": ["cuando", "en cuanto", "hasta que", "antes de que", "después de que", "mientras", "siempre que", "cada vez que", "щойно", "поки", "перш ніж"],
+      "scope": "Продовження теми «Presente de subjuntivo: quiero que vengas, ojalá», де було лише cuando + subjuntivo про майбутнє. Нове: та сама логіка для en cuanto, hasta que, después de que, mientras, cada vez que — subjuntivo, коли дія ще попереду (En cuanto llegue, te llamo; Espera hasta que vuelva), indicativo для звички й минулого (Cuando llego, ceno; Esperé hasta que volvió); antes de que — завжди subjuntivo. Після цих слів не ставлять futuro, хоч українською «коли прийду»; натомість питальне cuándo — з futuro (No sé cuándo vendrá). Українське «поки не прийде» → hasta que venga, зазвичай без no. Після después de que про минуле трапляється й subjuntivo — не подавати як помилку. Та сама особа — antes de / después de + інфінітив: у «Інфінітив після прийменників: al llegar, antes de salir, sin decir nada».",
+      "batch": 13
+    },
+    {
+      "slug": "relative-subjuntivo",
+      "title": "Шукаю такого, щоб: busco un piso que tenga terraza",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Означальні речення із subjuntivo", "Busco un piso que tenga", "Lo que quieras"],
+      "tags": ["busco", "necesito", "que tenga", "no hay nadie que", "hay alguien que", "lo que quieras", "donde quieras", "невідомий", "відомий"],
+      "scope": "Продовження тем «Означальні речення: que, donde, lo que» і «Означальні речення з прийменником: con quien, en el que, al que», де після que був лише indicativo. Відома, конкретна річ — indicativo (Tengo un piso que tiene terraza), невідома чи лише бажана — subjuntivo (Busco un piso que tenga terraza); un / alguien / algo проти el / ese; питання про існування (¿Hay alguien que hable ucraniano?) і заперечення (No hay nadie que lo sepa, No conozco a nadie que…). Без особового a для невідомої людини (Busco un camarero que hable inglés проти Busco al camarero que habla inglés). Вільний вибір: lo que quieras, donde quieras, cuando quieras, como quieras. Речення, де обидва способи можливі з різним змістом, давати лише з контекстом. Минуле (Buscaba un piso que tuviera…) — у «Imperfecto de subjuntivo: hablara, tuviera, fuera».",
+      "batch": 13
+    },
+    {
+      "slug": "quizas-tal-vez",
+      "title": "Вирази ймовірності: quizás, tal vez, a lo mejor, puede que",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Quizás + subjuntivo", "A lo mejor", "Puede que", "Expresar probabilidad"],
+      "tags": ["quizá", "quizás", "tal vez", "a lo mejor", "puede que", "probablemente", "posiblemente", "seguramente", "seguro que", "можливо", "мабуть"],
+      "scope": "Після «Думка й сумнів: creo que es, no creo que sea»: як сказати «можливо, мабуть». a lo mejor, seguro que, seguramente + indicativo; puede que, es posible / probable que + завжди subjuntivo; quizá(s), tal vez, probablemente, posiblemente — обидва способи: subjuntivo звучить непевніше, indicativo — впевненіше, тож жоден не помилка, а в питаннях давати лише випадки з одним рішенням; після дієслова — лише indicativo (Viene mañana, quizás). Igual = a lo mejor — розмовне, один рядок. puede que проти puede + інфінітив. Українське «може» → не puede саме по собі. Здогад самим часом (Estará en casa) — у «Futuro perfecto і здогад: habré terminado, estará en casa»; deber de — у «Перифрази докладніше: iba a salir, acababa de llegar, llevaba dos años».",
+      "batch": 13
+    },
+    {
+      "slug": "imperative-review",
+      "title": "Усі форми наказу: haz, haced, hagamos, que pase",
+      "category": "Дієслова",
+      "levels": ["B1"],
+      "aliases": ["Усі форми наказу", "Hagamos", "Imperativo de nosotros", "Que pase"],
+      "tags": ["haz", "haga", "haced", "hagan", "hagamos", "vamos", "vámonos", "sentémonos", "que pase", "no me lo digas", "наказ", "давайте"],
+      "scope": "Повторення й розширення тем «Imperativo: habla, hablad, hable», «Заборона: no hables, no comas, no vayas» та «Imperativo із займенниками: dímelo, siéntate»: одна таблиця всіх осіб, ствердно й заперечно, без нового пояснення форм. Нове: nosotros — «давайте» (hagamos, comamos, no vayamos; vamos замість vayamos; vámonos, sentémonos без -s), у розмові частіше vamos a + інфінітив; que + subjuntivo для третьої особи (Que pase el siguiente) і для повторення наказу (¡Que vengas!); перехід ствердження → заборона з одним і двома займенниками (Dímelo → No me lo digas, Sentaos → No os sentéis); зміна tú → usted. Пом'якшення: ¿Te importa…?, ¿Podrías…? — один рядок. Переказ наказу — у «Переказ прохань: dice que vengas, me pidió que viniera».",
+      "batch": 13
+    },
+    {
+      "slug": "change-verbs",
+      "title": "Дієслова зміни: ponerse, volverse, hacerse, quedarse",
+      "category": "Дієслова",
+      "levels": ["B1"],
+      "aliases": ["Verbos de cambio", "Volverse", "Hacerse", "Convertirse en"],
+      "tags": ["ponerse", "volverse", "hacerse", "quedarse", "convertirse en", "llegar a ser", "стати", "зміна стану"],
+      "scope": "Ponerse nervioso вже є в «Зворотні дієслова докладніше: nos vemos, me pongo», quedarse «залишитися» — у «Quedar чи quedarse». Нове — як перекласти «стати»: ponerse — тимчасовий стан, вигляд, здоров'я (ponerse rojo, enfermo), volverse — стійка зміна характеру (Se ha vuelto muy egoísta), hacerse — професія, переконання, власний вибір, поступовий розвиток (hacerse médico, hacerse rico), quedarse — результат події (quedarse sin trabajo, ciego, dormido), convertirse en + іменник (El pueblo se convirtió en una ciudad), llegar a ser — після зусиль. ponerse не вживають з іменниками. Окремі дієслова: enfadarse, cansarse, envejecer. Багато прикметників поєднуються з кількома дієсловами — у питаннях лише однозначні випадки.",
+      "batch": 13
+    },
+    {
+      "slug": "indefinites-extended",
+      "title": "Неозначені слова докладніше: cualquiera, cada uno, los demás",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["B1"],
+      "aliases": ["Неозначені слова докладніше", "Cualquiera", "Cada uno", "Los demás", "Todo el mundo"],
+      "tags": ["cualquier", "cualquiera", "cada uno", "los demás", "todo el mundo", "ambos", "nadie más", "algo de", "nada de", "будь-який", "кожен", "решта"],
+      "scope": "Продовження тем «Неозначені слова: algo, alguien, algún, ningún» і «Скільки: poco, bastante, demasiado, todo, otro»; algún, ningún, todo, otro не повторювати. Нове: cualquier + іменник обох родів (cualquier día, cualquier persona), cualquiera без іменника й після нього (Cualquiera puede hacerlo, un libro cualquiera), cualquiera de; cada uno / una (de) + однина, cada dos días; todo el mundo + однина; los / las demás, lo demás, el resto de; ambos = los dos; alguien / nadie más, algo / nada de + іменник (No tengo nada de hambre); alguno de mis amigos, а не alguien de mis amigos. «Будь-хто» й «хто завгодно» проти «ніхто»: cualquiera не вживають у запереченні замість nadie. cualesquiera, sendos — не потрібні; quien sea, lo que sea — один рядок.",
+      "batch": 13
+    },
+    {
+      "slug": "por-para-extended",
+      "title": "Por і para в інших значеннях: por hacer, por si acaso, para siempre",
+      "category": "Прийменники",
+      "levels": ["B1"],
+      "aliases": ["Por і para в інших значеннях", "Estar por", "Por si acaso", "Ir a por"],
+      "tags": ["por hacer", "estar por", "para siempre", "por mí", "para mí", "por si", "por si acaso", "ir a por", "por lo visto", "para ser", "сталі вирази"],
+      "scope": "Продовження тем «Por чи para» і «Por і para докладніше: ціна, обмін, строк»; мету, причину, ціну, строк, засіб не повторювати. Нове для por: por + інфінітив — ще не зроблене (Quedan dos cartas por escribir), estar por + інфінітив — лише впізнавати, ir a por (Іспанія: Voy a por pan), por si (acaso) + indicativo (Llevo paraguas por si llueve), por mí — «щодо мене, я не проти» проти para mí — «на мою думку, для мене», приблизний час і місце (por aquí, por Navidad), сталі por lo visto, por casualidad, por cierto. Нове для para: para ser tan joven — «як на», para siempre, para entonces, no estar para bromas — один рядок. Дія чиїмись силами (por + виконавець) — у «Пасив: fue construido, se construyó, lo construyeron»; para que — у «Para чи para que».",
+      "batch": 13
+    },
+    {
+      "slug": "aunque-indicativo-subjuntivo",
+      "title": "Aunque llueve чи aunque llueva",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Aunque + subjuntivo", "Aunque llueva", "Aunque чи a pesar de"],
+      "tags": ["aunque", "llueve", "llueva", "a pesar de que", "хоча", "навіть якщо"],
+      "scope": "Aunque + indicativo («хоча», факт, про який повідомляю) вже є в «Сполучники думки: como, así que, sino, aunque». Нове: aunque + subjuntivo — «навіть якщо», дія ще не відома або не важлива (Aunque llueva mañana, iremos), а також відомий факт, який я відкидаю (Aunque sea caro, lo quiero) — тому про факт обидва способи можливі, помилкою не подавати; про невідоме майбутнє — зазвичай subjuntivo. Українська підказка: «хоча» / «навіть якщо». a pesar de — у «Зв'язки в тексті: sin embargo, en cambio, a pesar de»; aunque + imperfecto de subjuntivo — B2.",
+      "batch": 13
+    },
+    {
+      "slug": "futuro-perfecto",
+      "title": "Futuro perfecto і здогад: habré terminado, estará en casa",
+      "category": "Майбутній і минулий час",
+      "levels": ["B1"],
+      "aliases": ["Futuro perfecto", "Futuro compuesto", "Futuro de probabilidad", "Habré terminado"],
+      "tags": ["habré", "habrás", "habrá", "habremos", "habrán", "estará", "serán", "припущення", "здогад", "para mañana"],
+      "scope": "Продовження теми «Futuro simple: hablaré, tendré, habrá», де припущення про теперішнє згадано коротко. Futuro simple як здогад про зараз (¿Quién será? Estará en casa, Tendrá unos treinta años) — «мабуть, напевно». Нове: habré, habrás, habrá, habremos, habréis, habrán + participio — здогад про щойно минуле (Habrá perdido el tren) і дія, завершена до моменту в майбутньому (A las ocho ya habré terminado; para el viernes, dentro de un año). Відповідність: está → estará, ha ido → habrá ido. Здогад про віддаленіше минуле (Serían las diez) — у «Condicional докладніше: yo en tu lugar, serían las diez, dijo que vendría»; слова ймовірності — у «Вирази ймовірності: quizás, tal vez, a lo mejor, puede que».",
+      "batch": 14
+    },
+    {
+      "slug": "condicional-uses",
+      "title": "Condicional докладніше: yo en tu lugar, serían las diez, dijo que vendría",
+      "category": "Дієслова",
+      "levels": ["B1"],
+      "aliases": ["Condicional докладніше", "Usos del condicional", "Yo en tu lugar", "Майбутнє в минулому"],
+      "tags": ["condicional", "yo que tú", "yo en tu lugar", "serían", "tendría", "vendría", "порада", "здогад", "майбутнє в минулому"],
+      "scope": "Продовження теми «Condicional: me gustaría, podría, hablaría»; форми, me gustaría й podrías не повторювати. Нове: поради різної сили (yo en tu lugar + condicional, поруч із deberías з «Deber: debes, deberías»); здогад про минуле (Serían las diez cuando llegó, Tendría unos veinte años) як пара до estará; майбутнє, побачене з минулого (Dijo que vendría, Sabía que lo harías). Українське «б / би» → condicional, але «що прийде» після «сказав» — теж condicional, хоч українською майбутній час. habría + participio (Me habría gustado ir) — лише впізнавати, повністю B2. Повний переказ слів — у «Переказ у минулому: dijo que estaba, que vendría»; si tuviera… — у «Нереальна умова: si tuviera tiempo, viajaría».",
+      "batch": 14
+    },
+    {
+      "slug": "perfecto-subjuntivo",
+      "title": "Perfecto de subjuntivo: espero que haya llegado",
+      "category": "Дієслова",
+      "levels": ["B1"],
+      "aliases": ["Perfecto de subjuntivo", "Pretérito perfecto de subjuntivo", "Haya llegado"],
+      "tags": ["haya", "hayas", "hayamos", "hayáis", "hayan", "espero que", "me alegro de que", "no creo que", "cuando haya"],
+      "scope": "haya, hayas, haya, hayamos, hayáis, hayan + participio. Нових слів-сигналів немає: ті самі, що в темах «Почуття й оцінка: me alegro de que estés aquí», «Думка й сумнів: creo que es, no creo que sea» та «Es importante que vengas, es verdad que viene», але дія вже завершена до цього моменту: Me alegro de que vengas (прийдеш) проти Me alegro de que hayas venido (прийшов); No creo que haya salido; дія, що завершиться в майбутньому (Cuando hayas terminado, llámame) — коротко; Es la mejor película que he visto — і subjuntivo можливий, не давати в питаннях. Відповідність he comido → haya comido. Про датоване минуле (ayer) можливий і imperfecto de subjuntivo — один рядок, не подавати як помилку.",
+      "batch": 14
+    },
+    {
+      "slug": "imperfecto-subjuntivo",
+      "title": "Imperfecto de subjuntivo: hablara, tuviera, fuera",
+      "category": "Дієслова",
+      "levels": ["B1"],
+      "aliases": ["Imperfecto de subjuntivo", "Subjuntivo imperfecto", "Quería que vinieras", "Ojalá tuviera"],
+      "tags": ["hablara", "comiera", "tuviera", "fuera", "hiciera", "dijera", "viniera", "pudiera", "quisiera", "ojalá", "como si", "hablase"],
+      "scope": "Утворення від indefinido без винятків: ellos hablaron → hablara, comieron → comiera, tuvieron → tuviera, fueron → fuera, dijeron → dijera, pidieron → pidiera, durmieron → durmiera; -ra, -ras, -ra, -ramos, -rais, -ran, знак наголосу в nosotros (habláramos, tuviéramos); форми на -se — лише впізнавати. Вживання на B1: ті самі сигнали, що для presente de subjuntivo, але головне дієслово в минулому чи condicional (Quería que vinieras, Me gustaría que me ayudaras, Me pidió que esperara, para que lo vieras); ojalá + нездійсненне (Ojalá tuviera más tiempo) проти ojalá tenga; ввічливе quisiera; como si — один рядок. Умова — у «Нереальна умова: si tuviera tiempo, viajaría», переказ прохань — у «Переказ прохань: dice que vengas, me pidió que viniera». hubiera + participio — B2.",
+      "batch": 14
+    },
+    {
+      "slug": "passive",
+      "title": "Пасив: fue construido, se construyó, lo construyeron",
+      "category": "Конструкції",
+      "levels": ["B1"],
+      "aliases": ["Пасивний стан", "Voz pasiva", "Pasiva refleja", "Ser + participio"],
+      "tags": ["fue construido", "fueron", "por", "se construyó", "se construyeron", "виконавець", "ser + participio", "пасивний стан"],
+      "scope": "Продовження теми «Безособове se: se habla, se venden» (se vende / se venden в presente). Нове: ser + participio, узгоджений з підметом, + por + виконавець (El puente fue construido por los romanos, Las cartas fueron escritas…) — книжне, газети, історія; pasiva refleja в інших часах (Se construyó en 1950, Se han vendido todas las entradas) — без por + виконавець; найприродніша в розмові 3-тя особа множини (Lo construyeron en 1950) або додаток на початку (El puente lo construyeron los romanos). Українське «був збудований» і «збудовано» — підказка. Непрямий додаток не стає підметом: не Fui dado un libro, а Me dieron un libro. Se + особове a (Se busca a…) — лише впізнавати. Результат (está construido) — у «Ser і estar з participio: fue cerrada, está cerrada, está de vacaciones».",
+      "batch": 14
+    },
+    {
+      "slug": "se-accidental",
+      "title": "Se мимоволі: se me cayó, se nos olvidó",
+      "category": "Конструкції",
+      "levels": ["B1"],
+      "aliases": ["Se мимоволі", "Se accidental", "Se involuntario", "Se me ha caído"],
+      "tags": ["se me cayó", "se me olvidó", "se me perdió", "se te rompió", "se nos acabó", "se le quemó", "випадково", "мимоволі"],
+      "scope": "Дія, що трапилася не навмисно: se + me / te / le / nos / os / les + дієслово, узгоджене з річчю, а не з людиною (Se me cayó el vaso, Se me cayeron las llaves; Se nos ha acabado la leche). Дієслова: caer, romper, perder, olvidar, quemar, acabar, estropear, ocurrir (Se me ocurre una idea). Уточнення a + людина (A Pablo se le olvidó la cita); порядок лише se me, ніколи me se. Контраст: Rompí el vaso (зробив я) / Se me rompió el vaso; Olvidé las llaves / Se me olvidaron las llaves — обидва правильні. Схема, як у «Дієслова типу gustar: me duele, me interesa, me parece»; інші se — у «Безособове se: se habla, se venden» та «Два займенники разом: me lo, se lo», один рядок.",
+      "batch": 14
+    },
+    {
+      "slug": "connectors-text",
+      "title": "Зв'язки в тексті: sin embargo, en cambio, a pesar de",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Зв'язки в тексті", "Conectores del discurso", "Sin embargo", "A pesar de", "En cambio"],
+      "tags": ["sin embargo", "no obstante", "en cambio", "mientras que", "a pesar de", "a pesar de que", "es decir", "o sea", "por un lado", "en primer lugar", "incluso", "aun", "en resumen"],
+      "scope": "Продовження теми «Сполучники думки: como, así que, sino, aunque» (pero, sino, aunque, además, sin embargo лише названо). Протиставлення: sin embargo / no obstante між реченнями, en cambio (двоє різних), mientras que; допуст: a pesar de + іменник чи інфінітив, a pesar de que + indicativo; порядок: en primer lugar, por un lado… por otro (lado), por último; пояснення: es decir, o sea; підсилення: incluso, aun = incluso проти aún = todavía; підсумок: en resumen, en conclusión; por cierto — до речі. Кома після зв'язки, крапка чи крапка з комою перед sin embargo. Писемне проти розмовного. Причина й наслідок — у «Причина й наслідок: ya que, debido a, por lo tanto, tan… que»; aunque — у «Aunque llueve чи aunque llueva».",
+      "batch": 14
+    },
+    {
+      "slug": "recordar-acordarse",
+      "title": "Recordar чи acordarse",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Recordar vs acordarse", "Acordarse чи recordar", "Acordarse de"],
+      "tags": ["recordar", "acordarse de", "me acuerdo", "recuerdo", "olvidar", "olvidarse de", "пам'ятати", "нагадати"],
+      "scope": "«Пам'ятати, згадувати»: recordar + що (Recuerdo su nombre), без se і без de; acordarse de + що (Me acuerdo de su nombre, Me acuerdo de que…) — зворотне й з de. Обидва правильні, помилка — змішування (не me recuerdo de, не acuerdo su nombre). recordar також «нагадувати» (Recuérdame que compre pan, Me recuerda a mi abuela); acordar без se — «домовитися», один рядок. Та сама пара: olvidar algo / olvidarse de algo; Se me olvidó — у «Se мимоволі: se me cayó, se nos olvidó». Зміна o → ue: recuerdo, me acuerdo.",
+      "batch": 14
+    },
+    {
+      "slug": "si-unreal",
+      "title": "Нереальна умова: si tuviera tiempo, viajaría",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Нереальна умова", "Condicionales irreales", "Si tuviera", "Si + imperfecto de subjuntivo"],
+      "tags": ["si tuviera", "si fuera", "si pudiera", "si + imperfecto de subjuntivo", "condicional", "якби", "умова"],
+      "scope": "Продовження теми «Реальна умова: si llueve, me quedo en casa» (реальна умова). si + imperfecto de subjuntivo, а в другій частині condicional: уявне теперішнє чи малоймовірне майбутнє (Si tuviera tiempo, viajaría más; Si me tocara la lotería…), порада Si yo fuera tú / Yo que tú; порядок частин і кома; питання ¿Qué harías si…? Українське «якби… б» має «б» двічі, а іспанською після si ніколи не condicional (не si tendría) і не presente de subjuntivo (не si tenga). Контраст реального й нереального (Si tengo tiempo, voy / Si tuviera tiempo, iría). Форми — у «Imperfecto de subjuntivo: hablara, tuviera, fuera» та «Condicional: me gustaría, podría, hablaría». Нездійснене минуле (Si hubiera sabido…) — B2, один рядок.",
+      "batch": 15
+    },
+    {
+      "slug": "reported-speech-past",
+      "title": "Переказ у минулому: dijo que estaba, que vendría",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Переказ у минулому", "Estilo indirecto en pasado", "Dijo que", "Узгодження часів"],
+      "tags": ["dijo que", "me contó que", "preguntó si", "explicó que", "al día siguiente", "el día anterior", "ese día", "непряма мова", "зсув часів"],
+      "scope": "Продовження теми «Переказ слів: dice que, pregunta si», де час не змінювався; зміну осіб, si та питальні слова не повторювати. Нове — зсув часів після dijo / contó / preguntó / explicó que: presente → imperfecto (dijo que estaba cansado), perfecto й indefinido → pluscuamperfecto (dijo que había llegado), futuro → condicional (dijo que vendría), voy a → iba a; imperfecto лишається. Українська часів не зсуває — головна пастка. Якщо сказане досі чинне, presente теж можливий, а indefinido часто не змінюють — не подавати як помилку. Слова часу й місця: hoy → ese día, mañana → al día siguiente, ayer → el día anterior, aquí → allí, este → ese; venir → ir, traer → llevar. Переказ наказів — у «Переказ прохань: dice que vengas, me pidió que viniera».",
+      "batch": 15
+    },
+    {
+      "slug": "reported-commands",
+      "title": "Переказ прохань: dice que vengas, me pidió que viniera",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Переказ прохань", "Dice que vengas", "Me pidió que", "Переказ наказу"],
+      "tags": ["dice que", "me ha dicho que", "me pidió que", "me dijo que", "pedir que", "прохання", "наказ", "непряма мова"],
+      "scope": "Наказ і прохання в переказі: imperativo → que + subjuntivo. Після presente і perfecto — presente de subjuntivo («Ven» → Dice que vengas, Me ha pedido que lo ayude), після минулого — imperfecto de subjuntivo (Me dijo que viniera, Me pidió que no llegara tarde). Подвійне decir: повідомлення + indicativo (Dice que viene) проти прохання + subjuntivo (Dice que vengas); дієслова pedir, ordenar, mandar, aconsejar, recordar. Зміна осіб і місця займенників («Dámelo» → Me dice que se lo dé). Після preguntar такого que немає — у «Pedir чи preguntar». Не decir + інфінітив для «сказав зробити» (не Me dijo venir). Форми — у «Усі форми presente de subjuntivo: sepa, pidamos, busque» та «Imperfecto de subjuntivo: hablara, tuviera, fuera», переказ повідомлень — у «Переказ у минулому: dijo que estaba, que vendría».",
+      "batch": 15
+    },
+    {
+      "slug": "ser-estar-participle",
+      "title": "Ser і estar з participio: fue cerrada, está cerrada, está de vacaciones",
+      "category": "Прикметники та прислівники",
+      "levels": ["B1"],
+      "aliases": ["Ser і estar з participio", "Está cerrada", "Estar de + іменник"],
+      "tags": ["fue cerrada", "está cerrada", "está hecho", "está prohibido", "estar de", "estar a", "orgulloso", "vivo", "moreno", "результат", "процес"],
+      "scope": "Продовження тем «Ser і estar з прикметниками: es verde, está verde» і «Пасив: fue construido, se construyó, lo construyeron». ser + participio — подія, хтось це робить (La tienda fue cerrada por la policía), estar + participio — стан після неї (La tienda está cerrada; La cena ya está hecha; Está prohibido fumar), обидва узгоджуються; минуле: estaba cerrada (було зачинено) проти fue cerrada (зачинили). Українське «зачинено» — зазвичай estar. Нові сталі: estar de + іменник (de vacaciones, de viaje, de pie, de buen humor, de camarero — тимчасова робота), estar a + дата, ціна, градуси (Estamos a 5 de mayo, a dos euros el kilo). Нові пари значень: orgulloso, vivo, moreno, claro; пари з A1 і A2 не повторювати.",
+      "batch": 15
+    },
+    {
+      "slug": "pronoun-doubling",
+      "title": "Займенники докладніше: el libro ya lo he leído, no lo sé",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["B1"],
+      "aliases": ["Займенники докладніше", "Подвоєння додатка", "Lo sé", "Duplicación del complemento"],
+      "tags": ["lo sé", "no lo es", "lo parece", "el libro lo", "a Ana la", "consigo", "a sí mismo", "leísmo", "подвоєння", "займенники"],
+      "scope": "Продовження тем «Займенники-додатки: lo, la, me, te» та «Непрямий додаток: me, te, le, les» (Le doy el libro a Ana). Нове: прямий додаток на початку повторюється займенником (El libro ya lo he leído, A Ana la vi ayer), після дієслова — ні (He leído el libro); a mí me, a ti te для контрасту; todo + lo (Lo sabe todo); lo замість цілої думки (No lo sé, Ya te lo dije) і замість прикметника чи професії після ser, estar, parecer (Es médico, pero no lo parece) — незмінне lo; consigo, a sí mismo, uno mismo — коротко. Leísmo (Le vi ayer про чоловіка) — прийняте в Іспанії, не помилка; laísmo — лише впізнавати. Два займенники разом — у «Два займенники разом: me lo, se lo», lo + прикметник — у «Lo + прикметник: lo bueno, lo mío, lo de ayer».",
+      "batch": 15
+    },
+    {
+      "slug": "cause-consequence",
+      "title": "Причина й наслідок: ya que, debido a, por lo tanto, tan… que",
+      "category": "Складні речення",
+      "levels": ["B1"],
+      "aliases": ["Причина й наслідок", "Causa y consecuencia", "Ya que", "Por lo tanto", "Debido a"],
+      "tags": ["ya que", "puesto que", "debido a", "gracias a", "por culpa de", "por lo tanto", "de modo que", "tan que", "tanto que", "тому що", "отже"],
+      "scope": "Продовження теми «Сполучники думки: como, así que, sino, aunque» (porque, como, por eso, así que, es que — не повторювати). Причина: ya que, puesto que + indicativo (відома чи офіційна), debido a + іменник, gracias a (добре), por culpa de (погано), por + інфінітив; наслідок: por lo tanto, por eso, de modo que, de manera que + indicativo; ступінь і наслідок: tan + прикметник чи прислівник + que (Estaba tan cansado que me dormí), tanto / tanta / tantos / tantas + іменник + que, дієслово + tanto que. Усюди indicativo; no porque + subjuntivo і de modo que + subjuntivo (мета) — лише впізнавати. tan… que (так, що) проти tan… como (так, як) з «Порівняння: más que, menos que, tan como». Інші зв'язки — у «Зв'язки в тексті: sin embargo, en cambio, a pesar de».",
+      "batch": 15
+    },
+    {
+      "slug": "diminutives",
+      "title": "Зменшувальні слова: casita, cafecito, poquito",
+      "category": "Іменники, артиклі, займенники",
+      "levels": ["B1"],
+      "aliases": ["Зменшувальні слова", "Diminutivos", "Casita", "Зменшувальні суфікси"],
+      "tags": ["-ito", "-ita", "-cito", "-ecito", "-illo", "-ón", "-azo", "casita", "cafecito", "poquito", "panecillo", "суфікси"],
+      "scope": "Творення -ito / -ita: casa → casita, perro → perrito, árbol → arbolito; -cito після -n, -r, -e (joven → jovencito, café → cafecito), -ecito в односкладових (flor → florecita); на письмі: poco → poquito, amigo → amiguito, taza → tacita. Вживаність варіантів різна за країнами — у питаннях лише поширені форми. Рід зберігається (la mano → la manita). Значення: розмір, ніжність, ввічливість (un momentito, un cafecito), прикметники й прислівники (cerquita, despacito); як в українській, але не всюди доречно в офіційній мові. Слова, що вже не зменшувальні: bocadillo, ventanilla, bolsillo. Збільшувальні -ón, -azo (un golazo) і -illo, -ico як регіональні — лише впізнавати. -ísimo — у «Найвищий ступінь: el más alto, buenísimo».",
+      "batch": 15
+    },
+    {
+      "slug": "tardar-durar",
+      "title": "Tardar чи durar",
+      "category": "Короткі теми",
+      "levels": [],
+      "aliases": ["Tardar vs durar", "Durar чи tardar", "Tardar en"],
+      "tags": ["tardar en", "durar", "se tarda", "llevar tiempo", "cuánto tarda", "cuánto dura", "тривати", "забирати час"],
+      "scope": "durar — подія чи річ триває (La película dura dos horas, Las pilas duran poco), підмет — подія; tardar (en + інфінітив) — комусь чи чомусь потрібен час, щоб щось зробити чи прибути (Tardo media hora en llegar, El tren tarda dos horas), також «баритися» (¡No tardes!); безособове se tarda (¿Cuánto se tarda en coche?). Українське «триває / займає» → не tomar чи ocupar. Поїздка: El viaje dura dos horas / Tardamos dos horas en llegar. llevar tiempo (Me lleva una hora) — один рядок; llevar + gerundio — у «Gerundio докладніше: estaba comiendo, sigo trabajando»; скільки триває досі — у «Desde, desde hace, hace… que: як довго».",
+      "batch": 15
     }
   ]
 }

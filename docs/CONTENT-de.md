@@ -1,9 +1,12 @@
-# German A1–A2 grammar: guide for writers
+# German A1–B1 grammar: guide for writers
 
 You write the article and the exercise bank of the topics of **one batch** of
-[src/content/de/syllabus.json](../src/content/de/syllabus.json) (batches 0–5 are A1, 6–10 are A2). Read this file, then the «Grammar content»,
+[src/content/de/syllabus.json](../src/content/de/syllabus.json) (batches 0–5 are A1, 6–10 are A2,
+11–15 are B1). Read this file, then the «Grammar content»,
 «Exercises» and «Conventions» sections of [CLAUDE.md](../CLAUDE.md), then the four finished exemplars
-(A1; an A2 topic has the same layout). For an A2 topic also read the A1 articles its `scope` names:
+(A1; an A2 or B1 topic has the same layout). For an A2 or B1 topic also read the earlier articles its `scope` names.
+For B1 also look at a finished A2 topic of the same kind: `praeteritum-common-verbs` (verb forms),
+`relative-clauses` or `weil-clauses` (clauses), `adjective-endings-definite` (endings), `als-wenn-wann` (short).
 
 | Kind | Article | Bank |
 | --- | --- | --- |
@@ -20,8 +23,11 @@ Match their depth, tone and layout. UI and explanations are Ukrainian; every exa
   Nothing else. Do not edit the syllabus, `route.json`, other batches, the exemplars or code. If the plan of a
   topic looks wrong (scope, title), keep to it and say so in your report.
 - The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to a
-  later level (A1 topics: to A2; A2 topics: to B1). An A2 topic that continues an A1 one recalls it in a line or two with
-  a cross-reference and teaches what is new.
+  later level (A1 topics: to A2; A2 topics: to B1; B1 topics: to B2). A topic that continues one of a lower level
+  recalls it in a line or two with a cross-reference and teaches what is new. For B1 this matters most: «Продовження «…»»
+  in a `scope` means the learner has read that article, so do not print its tables again unless the `scope` asks for a
+  summary. «Упізнавати» means one or two examples and no typed question on that form; «згадка» is one line;
+  «ні» stays out.
   Stay inside it; mention a neighbouring topic in one line with a cross-reference instead of teaching it.
 - Line endings CRLF (the repo uses them for content). Banks: 2-space JSON, as in the exemplars.
 
@@ -33,7 +39,7 @@ Front matter, one `key: value` per line; list values are split on commas:
 ---
 title: <exactly the syllabus title>
 category: <exactly the syllabus category>
-levels: [A1]            ← A2 topics: levels: [A2]; short «X чи Y» topics: levels: []
+levels: [A1]            ← A2 topics: levels: [A2]; B1 topics: levels: [B1]; short «X чи Y» topics: levels: []
 aliases: [<every syllabus alias>, <more if useful, no commas inside one alias>]
 tags: [<German forms and Ukrainian search words; start from the syllabus tags>]
 ---
@@ -50,7 +56,8 @@ Body, in this order:
 5. `## Типові помилки` — last section, 7–12 lines (short topics 4–7):
    `- ✗ *wrong sentence* → ✓ *right sentence*`, optionally `/ *another right sentence*` and a short note in brackets.
 
-Length: 650–1400 words for an A1 topic (exemplars 775–870), 700–1500 for an A2 topic, 300–700 for a short one. Only `##` headings.
+Length: 650–1400 words for an A1 topic (exemplars 775–870), 700–1500 for an A2 or B1 topic, 300–700 for a short one
+(of any level). Only `##` headings.
 
 Formatting:
 
@@ -71,7 +78,7 @@ a cue.
 
 ## 3. Exercise bank
 
-`{ "questions": [ … ] }`, **22–26 questions**: about half `choice`, at least 5 `fill`, at least 3 (better 4–5)
+`{ "questions": [ … ] }`, **22–26 questions** at every level: about half `choice`, at least 5 `fill`, at least 3 (better 4–5)
 `order`. Ids are `<slug>-1`, `<slug>-2`, … unique in the bank and never renumbered later (the answer log and the
 placement test refer to them; the test finds the topic by cutting `-<number>` off the id). «Знайди помилку» questions
 are generated from `## Типові помилки`; do not write them in JSON.
@@ -115,11 +122,18 @@ German is stricter here than English because word order is free and gender and c
 - **Choice distractors must be wrong, not just less usual.** Check that no distractor makes another valid sentence:
   *Ruf mich auf* (call on me in class), *Ich stehe an* (I queue), *Anna und Tom sind zwei Kinder* are all correct
   German. Prefix verbs are productive: test a distractor prefix with the verb before using it.
+- **B1 connectors and clauses.** Several often fit: *da* / *weil*, *seit* / *seitdem*, *damit* / *um … zu*,
+  *desto* / *umso*, *statt* / *anstatt*, *wo* / *in dem*, *würde kommen* / *käme*,
+  *sowohl … als auch* / *nicht nur … sondern auch*. In a `choice` put only one of such a pair among the options (*sodass* / *deshalb* or *obwohl* / *trotzdem* are fine: the verb position decides); in a
+  `fill` list both or give a cue. A main and a subordinate clause can change places (*Ich komme, wenn …* / *Wenn …, komme
+  ich*): in an `order` question list both orders if the tiles allow them, or pick a sentence where only one works
+  (*sodass*, a question).
 - **`sie` / `Sie`.** Without a cue *sie* may be «вона», «вони» or «Ви»: add `hint` `(вона)`, `(вони)`, `(ви, ввічливо)`
   or make the verb form decide (*sie hat* = вона).
 - **Fill gaps where several forms fit** (*kein* / *nicht*, *möchte* / *will*, *in* / *nach*) get a cue, or list all.
 - **Mistake pairs** must be wrong in any context. *Er ist nicht Arzt* is correct with *sondern*; *Hast du Zeit heute?*
-  is common speech. Pick the clear-cut ones, add words that rule out the right reading, and put other natural
+  is common speech. At B1 beware of *wegen* + Dativ and
+  *brauchen* without *zu* (colloquial), Futur I for a plan (correct, only heavier), Perfekt for Präteritum. Pick the clear-cut ones, add words that rule out the right reading, and put other natural
   corrections after ` / `. Regional or colloquial forms get a note (`(розмовне)`, `(австрійське)`) or stay out.
 
 ## 4. What the quiz engine does with German
@@ -150,11 +164,13 @@ German is stricter here than English because word order is free and gender and c
 - **Vocabulary of the topic's level only.** A1: family, food, home, city, transport, work, school, weather, time,
   hobbies, shopping. A2 (A1–A2 words): also health, travel, services, media, feelings, plans, everyday office and
   neighbours. A word beyond the level gets a translation in brackets the first time: *die Ampel (світлофор)*.
-- Sentences short and natural, the kind a learner of the level hears. An A2 article uses the grammar of A1 and of
-  earlier A2 batches freely; a form of a later batch only where it is unavoidable. Names: Anna, Tom, Lukas, Lea, Max, Olena, Oleh,
+  B1 (A1–B1 words): also job applications and training, environment, news, media and the internet, consumer matters,
+  society, relationships, opinions and arguments. No B2 abstractions, idioms or officialese; new grammar goes with easy words.
+- Sentences short and natural, the kind a learner of the level hears (B1: usually up to 15 words, two clauses at most). An A2 article uses the grammar of A1 and of
+  earlier A2 batches freely, a B1 article that of A1, A2 and earlier B1 batches; a form of a later batch only where it is unavoidable. Names: Anna, Tom, Lukas, Lea, Max, Olena, Oleh,
   Herr Weber, Frau Klein. Cities: Berlin, München, Hamburg, Köln, Wien, Kyjiw, Lwiw.
 - **When you are not sure a form is correct, choose another example.** Do not guess gender, plural or a Partizip.
-- **Original content only.** Goethe A1 and A2 lists and textbooks may tell you what a level covers; never copy their wording,
+- **Original content only.** Goethe and telc lists (A1, A2, B1) and textbooks may tell you what a level covers; never copy their wording,
   tables or examples.
 - Ukrainian: plain, second person plural («оберіть», «зверніть увагу»), terms as in the exemplars (Nominativ,
   Akkusativ, Dativ, Partizip II, Präsens, Perfekt stay German; «підмет», «додаток», «рід», «відмінок»).
@@ -171,7 +187,8 @@ German is stricter here than English because word order is free and gender and c
 - [ ] Each mistake pair wrong in any context and generated (no «skipped» warning without a reason).
 - [ ] Every `why` explains this sentence and the tempting wrong option; English nowhere.
 - [ ] German re-read once only for correctness: gender, case ending, verb ending, verb position, umlaut, ß/ss.
-- [ ] Topic stays inside its `scope`; material of a later level only mentioned (A1 topics: A2; A2 topics: B1).
+- [ ] B1: nothing of the earlier article the `scope` continues is taught again; interchangeable connectors are not both options.
+- [ ] Topic stays inside its `scope`; material of a later level only mentioned (A1 topics: A2; A2 topics: B1; B1 topics: B2).
 
 ## 7. Validate
 
@@ -197,21 +214,25 @@ the address (`#/de/grammar`, `#/de/reading/<slug>`); an old `#/grammar` address 
 These come after the topics of a level and are checked by `node scripts/check-content.ts de` (whole language
 only, not with `--batch` / `--only`).
 
-- **`placement.json`** lists question ids per level (`{ "A1": [...], "A2": [...] }`). The test asks 6 questions per level, one per
+- **`placement.json`** lists question ids per level (`{ "A1": [...], "A2": [...], "B1": [...] }`). The test asks 6 questions per level, one per
   topic, 5 right to pass, and offers no «Мій варіант теж правильний». So a listed question is a `choice` or `fill` with
   a gap, of a topic of that level, **not `strict`**, and has exactly one right answer with no cue needed beyond its own
   `hint`. A level needs ids from at least 6 topics; give 1–2 per topic from 15–20 core topics so blocks vary.
   **Ids are referenced, never renumber them.** If a reviewer changes a listed question so that it no longer fits
-  (several right answers, strict), replace its id here. The `"A2"` list takes ids of A2 topics only (short topics have
-  no level and stay out). The test and the Grammar page say by themselves which levels it checks (`testIsPartial` in
+  (several right answers, strict), replace its id here. The `"A2"` list takes ids of A2 topics only, the `"B1"` list
+  ids of B1 topics only (short topics have no level and stay out). For B1 prefer gaps where the form decides (the verb
+  after *obwohl* / *trotzdem*, *worden* / *geworden*, *dem* / *denen* / *dessen*, *hätte* / *hatte*) over gaps where several
+  connectors fit. The test and the Grammar page say by themselves which levels it checks (`testIsPartial` in
   lib/learningPath.ts).
 - **`pairs.json`** lists two-topic pairs that Ukrainian speakers confuse (`[["accusative", "dative"], …]`). Both slugs
   need an article and a bank; a confusion inside one topic (nicht / kein) is not a pair. The session alternates the
   two topics with the topic name hidden.
 - **Reading texts** `src/content/de/reading/<slug>.md`, format at the top of `src/lib/content/reading.ts`, like the
   English ones:
-  - A1: 90–160 words, A2: 140–230 words; the list sorts a level by length, so a harder text should also be a longer one. Original
-    everyday German, words of the level (A2: A1–A2 words); a word beyond it goes into the glossary. Dialogue in „…“ quotes.
+  - A1: 90–160 words, A2: 140–230 words, B1: 220–320 words; the list sorts a level by length, so a harder text should also be a longer one. Original
+    everyday German, words of the level (A2: A1–A2 words, B1: A1–B1 words); a word beyond it goes into the glossary. Dialogue in „…“ quotes.
+    B1 texts may also be a short report, a forum post, a letter or an opinion with arguments for and against, told in
+    Präteritum where it is written narrative; `level: B1` in the front matter, and the grammar notes point to B1 topics.
   - `## Слова`: a noun **with its article** (`- der Bahnhof — вокзал`): the article is kept apart, the noun is found in
     any form of the text (*zum Bahnhof*) and saved to the dictionary with its gender. A plural-only noun is written
     without an article (`- Eltern — батьки (тільки множина)`), or it would be saved as feminine. A verb or a noun whose

@@ -1,7 +1,8 @@
-# Spanish A1–A2 grammar: guide for writers
+# Spanish A1–B1 grammar: guide for writers
 
 You write the article and the exercise bank of the topics of **one batch** of
-[src/content/es/syllabus.json](../src/content/es/syllabus.json) (A1: batches 0–5, A2: batches 6–10). Read this file, then the «Grammar content»,
+[src/content/es/syllabus.json](../src/content/es/syllabus.json) (A1: batches 0–5, A2: batches 6–10,
+B1: batches 11–15). Read this file, then the «Grammar content»,
 «Exercises» and «Conventions» sections of [CLAUDE.md](../CLAUDE.md), then the four finished exemplars:
 
 | Kind | Article | Bank |
@@ -10,6 +11,9 @@ You write the article and the exercise bank of the topics of **one batch** of
 | agreement | `…/grammar/adjective-agreement.md` | `…/exercises/adjective-agreement.json` |
 | construction | `…/grammar/gustar.md` | `…/exercises/gustar.json` |
 | short «X чи Y» | `…/grammar/ser-estar.md` | `…/exercises/ser-estar.json` |
+
+For a B1 topic also read two A2 articles with their banks, `indefinido-imperfecto` and `subjuntivo-intro`: a contrast that
+needs context, and the subjuntivo that most B1 topics build on.
 
 Match their depth, tone and layout. UI and explanations are Ukrainian; every example is Spanish. The German guide
 ([docs/CONTENT-de.md](CONTENT-de.md)) was the model for this one: the format is the same, the language rules differ.
@@ -20,8 +24,9 @@ Match their depth, tone and layout. UI and explanations are Ukrainian; every exa
   Nothing else. Do not edit the syllabus, `route.json`, other batches, the exemplars or code. If the plan of a
   topic looks wrong (scope, title), keep to it and say so in your report.
 - The topic's `scope` in the syllabus says what the article covers and what it leaves to another article or to a
-  later level (A2 for an A1 topic, B1 for an A2 one). An A2 topic that continues an A1 one says what is new: read the
-  A1 article first and do not teach it again.
+  later level (A2 for an A1 topic, B1 for an A2 one, B2 for a B1 one). An A2 or B1 topic that continues an earlier one
+  says what is new («Продовження теми …», «Нове: …»): read the earlier article first and do not teach it again; one
+  reminder line or a small table with a cross-reference is enough.
   Stay inside it; mention a neighbouring topic in one line with a cross-reference instead of teaching it.
 - Line endings CRLF (the repo uses them for content). Banks: 2-space JSON, as in the exemplars.
 
@@ -33,7 +38,7 @@ Front matter, one `key: value` per line; list values are split on commas:
 ---
 title: <exactly the syllabus title>
 category: <exactly the syllabus category>
-levels: [A1]            ← A2 topics: levels: [A2]; short «X чи Y» topics: levels: []
+levels: [A1]            ← A2 topics: levels: [A2]; B1 topics: levels: [B1]; short «X чи Y» topics: levels: []
 aliases: [<every syllabus alias>, <more if useful, no commas inside one alias>]
 tags: [<Spanish forms and Ukrainian search words; start from the syllabus tags>]
 ---
@@ -51,7 +56,7 @@ Body, in this order:
 5. `## Типові помилки` — last section, 7–12 lines (short topics 4–7):
    `- ✗ *wrong sentence* → ✓ *right sentence*`, optionally `/ *another right sentence*` and a short note in brackets.
 
-Length: 650–1400 words for an A1 topic (exemplars 865–980), 700–1500 for an A2 topic, 300–700 for a short one (ser-estar: 490). Only `##`
+Length: 650–1400 words for an A1 topic (exemplars 865–980), 700–1500 for an A2 or a B1 topic, 300–700 for a short one (ser-estar: 490). Only `##`
 headings.
 
 Formatting:
@@ -73,7 +78,7 @@ left alone, so never write a reference without a cue.
 
 ## 3. Exercise bank
 
-`{ "questions": [ … ] }`, **22–26 questions**: about half `choice`, at least 5 `fill`, at least 3 (better 4–5)
+`{ "questions": [ … ] }`, **22–26 questions** at every level, short topics too: about half `choice`, at least 5 `fill`, at least 3 (better 4–5)
 `order`. Ids are `<slug>-1`, `<slug>-2`, … unique in the bank and never renumbered later (the answer log and a future
 placement test refer to them; the test finds the topic by cutting `-<number>` off the id). «Знайди помилку» questions
 are generated from `## Типові помилки`; do not write them in JSON.
@@ -128,6 +133,19 @@ and the thing that is liked may move to the front. So:
   (*ustedes* for «ви», *seseo*, *indefinido* instead of *perfecto*), in one line.
 - **Fill gaps where several forms fit** (*muy* / *mucho*, *ser* / *estar*, *tener que* / *hay que*, *por* / *para*,
   *gusta* / *encanta*) get a cue, or list all.
+- **B1: two moods or two tenses are often both right.** Give a gap only where the context leaves one, and never offer
+  the other as a wrong option when it only changes the nuance:
+  - *aunque llueve / aunque llueva*, *quizás viene / quizás venga*, *busco un piso que tiene / que tenga*: add the
+    context that decides (*No sé si lloverá, pero aunque ___…*), or choose a trigger with one mood (*puede que*,
+    *a lo mejor*, *antes de que*, *no hay nadie que*).
+  - *¿Crees que es / sea…?*, *después de que llegó / llegara*, *Te recomiendo probar / que pruebes*,
+    *Dijo que está / estaba*, *Dijo que llegó / había llegado*: both are accepted; list both or do not ask.
+  - Imperfecto de subjuntivo has two forms: a `fill` with *tuviera* also lists *tuviese* (the articles teach *-ra* only).
+  - *sin embargo / no obstante*, *ya que / puesto que*, *el que / quien* after a preposition for people, *hacerse /
+    volverse* with some adjectives: synonyms are never distractors of each other.
+  - A past tense in a story needs its story: write 2–3 short sentences in `q`, not one bare sentence.
+  - A `fill` of a verb names the infinitive in `q` and the subject; when the mood or tense is the point, the `hint` must not
+    give it away, and when it is not the point, the `hint` names it (`(condicional)`).
 - **Mistake pairs** must be wrong in any context. Pick the clear-cut ones, add words that rule out the right reading,
   and put other natural corrections after ` / `. A colloquial or regional form gets a note (`(розмовне)`,
   `(у Латинській Америці …)`, `(латиноамериканське)`) — such a line is shown in the article but gives no quiz question.
@@ -161,9 +179,12 @@ and the thing that is liked may move to the front. So:
 - **Spain Spanish (castellano peninsular), RAE spelling** (*solo* without an accent, *este / ese* without accents).
   *vosotros* forms are taught and used; *ustedes* is the polite plural and the Latin American «ви».
 - **Vocabulary of the level only**: A1 topics use A1 words (family, food, home, city, transport, work, school, weather,
-  time, hobbies, shopping), A2 topics A1–A2 words (also travel, health, clothes, services, plans, past events).
+  time, hobbies, shopping), A2 topics A1–A2 words (also travel, health, clothes, services, plans, past events), B1 topics A1–B1
+  words (also work and studies, media and internet, feelings and opinions, environment, housing, relationships, news;
+  about the DELE B1 range, no literary, legal or technical words).
   A word beyond the level gets a translation in brackets the first time: *el ayuntamiento (мерія)*.
-- Sentences short and natural, the kind an A1–A2 learner hears in Spain. Names: Ana, Pablo, Marta, Juan, Lucía, Carlos,
+- Sentences short and natural, the kind an A1–A2 learner hears in Spain; at B1 two clauses are normal, three are too many,
+  and the grammar beside the taught point stays at A1–A2. Names: Ana, Pablo, Marta, Juan, Lucía, Carlos,
   Olena, Oleh, el señor López, la señora García. Places: Madrid, Barcelona, Sevilla, Valencia, Málaga, Bilbao, México,
   Argentina, Ucrania. Ukrainian cities have two Spanish spellings in use (*Kiev / Kyiv*, *Leópolis / Lviv*): prefer
   *Ucrania* or a Spanish city in sentences.
@@ -171,7 +192,7 @@ and the thing that is liked may move to the front. So:
   *coger* (брати; in Latin America vulgar — avoid it), *el móvil*, *el ordenador*, *zumo*, *conducir*.
 - **When you are not sure a form is correct, choose another example.** Do not guess gender (*el mapa, la mano*),
   a stem change, an irregular participle or a preposition.
-- **Original content only.** Instituto Cervantes (Plan curricular) and DELE A1 / A2 lists may tell you what a level covers; never
+- **Original content only.** Instituto Cervantes (Plan curricular) and DELE A1 / A2 / B1 lists may tell you what a level covers; never
   copy their wording, tables or examples, or those of textbooks.
 - Ukrainian: plain, second person plural («оберіть», «зверніть увагу»), terms as in the exemplars (presente, gerundio,
   participio, pretérito perfecto stay Spanish; «підмет», «додаток», «рід», «число», «знак наголосу», «інфінітив»).
@@ -187,6 +208,12 @@ and the thing that is liked may move to the front. So:
 - The personal *a* before a person as object (*Veo **a** María*), which Ukrainian lacks.
 - Adjective after the noun (*una casa blanca*); *muy* before adjectives, *mucho* after verbs and before nouns.
 - «Ви» to one person → *usted* + third person; «ви» to several → *vosotros* in Spain, *ustedes* in Latin America.
+- B1: «щоб» is *que* after a wish or a request (*Quiero **que** vengas*) and *para que* for a purpose; «що» never shows
+  whether the subjuntivo is needed (*Me alegro de que **estés** aquí*, *Creo que **estás** cansado*).
+- B1: «коли прийду», «поки не прийде» are future in Ukrainian, but *cuando llegue*, *hasta que llegue* in Spanish.
+- B1: «якби я мав…, я б…» has «б» in both parts; after *si* never a condicional (*Si **tuviera** tiempo, **iría***).
+- B1: Ukrainian does not shift tenses in reported speech (*Dijo que **estaba** cansado* — «сказав, що втомлений»).
+- B1: «стати» → *ponerse, volverse, hacerse, quedarse, convertirse en*; «не сказавши» → *sin decir*, not a gerundio.
 - Subject pronouns are not needed (*Hablo español*), and «я теж» after *gustar* is *a mí también*.
 
 ## 6. Self-check before you finish
@@ -202,7 +229,8 @@ and the thing that is liked may move to the front. So:
 - [ ] Every `why` explains this sentence and the tempting wrong option; English nowhere.
 - [ ] Spanish re-read once only for correctness: gender and agreement, verb ending and stem change, accent marks,
       `¿ ¡`, articles, *ser / estar*, prepositions (*a, de, en*), *al / del*.
-- [ ] Topic stays inside its `scope`; material of a later level only mentioned (A1 topic: A2 material; A2 topic: B1 material).
+- [ ] Topic stays inside its `scope`; material of a later level only mentioned (A1 topic: A2 material; A2 topic: B1 material; B1 topic: B2 material).
+- [ ] B1: each mood or tense question has a context that leaves one form; accepted doubles are listed or not asked.
 
 ## 7. Validate
 
@@ -226,9 +254,25 @@ address (`#/es/grammar`, `#/es/grammar/<slug>`).
 
 ## 8. After the topics of a level
 
-As for German (stage 6 finish, [docs/CONTENT-de.md](CONTENT-de.md) §8): `placement.json` (a list per level, `"A1"` and
-`"A2"`: question ids from 15–20 core topics of that level, gap questions with one right answer, never `strict`), `pairs.json` (topics Ukrainian speakers confuse:
+As for German (stage 6 finish, [docs/CONTENT-de.md](CONTENT-de.md) §8): `placement.json` (a list per level, `"A1"`,
+`"A2"` and `"B1"`: question ids from 15–20 core topics of that level, gap questions with one right answer, never `strict`), `pairs.json` (topics Ukrainian speakers confuse:
 *ser* + *estar*, *estar* + *hay*, *tener-que* + *poder-querer*, *a-de* + *prepositions-place*…; both need a bank) and
-reading texts in `src/content/es/reading/` (A1: 90–160 words, A2: 140–230 words; glossary nouns with their article: `- el billete — квиток`,
+reading texts in `src/content/es/reading/` (A1: 90–160 words, A2: 140–230 words, B1: 220–320 words; glossary nouns with their article: `- el billete — квиток`,
 a verb or a form not in the dictionary form in brackets: `- vivir [vive]`, questions in Spanish). They are checked by
 `node scripts/check-content.ts es` for the whole language.
+
+For B1:
+
+- **Placement `"B1"`**: 30–36 ids of B1 topics only (short topics have no level and stay out), 1–2 per topic. Take the ones
+  that separate the level: `pluscuamperfecto`, `past-tenses-narration`, `subjuntivo-forms`, the subjuntivo triggers,
+  `subjuntivo-time`, `relative-prepositions`, `imperfecto-subjuntivo`, `si-unreal`, `reported-speech-past`, `se-accidental`,
+  `change-verbs`, `verbs-prepositions`. Leave out questions whose second mood or tense some speakers accept: the test has no
+  «Мій варіант теж правильний».
+- **Pairs** worth adding: `past-tenses-narration` + `pluscuamperfecto`, `subjuntivo-opinion` + `subjuntivo-emotions`,
+  `subjuntivo-impersonal` + `subjuntivo-opinion`, `si-clauses` + `si-unreal`, `reported-speech-past` + `reported-commands`,
+  `relative-prepositions` + `relative-subjuntivo`, `passive` + `ser-estar-participle`, `impersonal-se` + `se-accidental`,
+  `subjuntivo-time` + `infinitive-clauses`, `futuro-perfecto` + `condicional-uses`.
+- **Reading texts**, about 9, 220–320 words: stories in several past tenses, an opinion, a letter or an e-mail, a short news
+  item, a dialogue with advice. Vocabulary A1–B1, a word beyond it in the glossary (12–18 entries); 4–5 questions in Spanish, at
+  least one about a reason or an opinion that the text implies; 3–4 grammar notes, at least two to B1 topics. A
+  subjuntivo or an irregular past form of a glossary verb goes in brackets (`- conseguir [consiga]`).

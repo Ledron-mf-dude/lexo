@@ -33,7 +33,7 @@ const MISTAKES_MIN_SHORT = 4
 // lib/learningPath.ts BLOCK_SIZE: the placement test asks this many questions per level, one per topic.
 const PLACEMENT_BLOCK = 6
 // Length of a reading text of a planned language, by level (docs/CONTENT-de.md).
-const READING_WORDS: Partial<Record<ReadingLevel, [number, number]>> = { A1: [90, 160], A2: [140, 230] }
+const READING_WORDS: Partial<Record<ReadingLevel, [number, number]>> = { A1: [90, 160], A2: [140, 230], B1: [220, 320] }
 
 /**
  * Whether the reading page (src/pages/ReadingText.tsx `Sentence`) would underline some word of a glossary entry in a
