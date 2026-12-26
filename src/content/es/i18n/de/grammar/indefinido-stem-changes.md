@@ -92,7 +92,7 @@ Der Grund ist einfach: *ge* würde man wie [che] mit dem *ch* aus *ach* lesen un
 ## Übersetzungsfallen
 
 - „Er hat bestellt“ – *pidió*, aber „ich habe bestellt“ – *pedí*. Im deutschen Perfekt bleibt „bestellt“ immer gleich, und auch im Präteritum haben „ich“ und „er“ dieselbe Form (*ich schlief, er schlief*); im Spanischen unterscheiden sich gerade diese beiden: *dormí*, aber *durmió*.
-- „Er hat gut geschlafen“ – ***Durmió** bien*, nicht *duermió*: Der Doppelvokal aus *duerme* kommt nicht mit ins *indefinido*.
+- „Er hat gut geschlafen“ – ***Durmió** bien*, nicht *duermió*: Der Doppelvokal aus *duerme* kommt nicht mit in den *indefinido*.
 - „Ich bin angekommen“ – *llegué*, aber „er ist angekommen“ – *llegó*: Das *u* schreibt man nur vor *é*, und man spricht es nicht.
 - „Sie ist hingefallen“ – ***Se cayó***: Das spanische Verb ist reflexiv, das deutsche „hinfallen“ nicht.
 - „Ich habe zugemacht, er hat zugemacht“ – *cerré, cerró*: Bei -ar wechselt der Vokal nicht, obwohl es im *presente* *cierro* heißt.

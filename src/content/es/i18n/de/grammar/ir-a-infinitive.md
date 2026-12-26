@@ -65,10 +65,10 @@ Aber nie zwischen *a* und dem Infinitiv: nicht *Voy a te llamar*.
 
 Die Situation macht es klar: ein Ausrufezeichen und *¡Vamos!* zeigen die Aufforderung.
 
-## Presente für die Zukunft und das futuro
+## Presente für die Zukunft und der futuro
 
-- Für Fahrpläne und feste Termine nimmt das Spanische oft einfach das *presente* mit einer Zeitangabe, wie das Deutsche: *Mañana **trabajo** hasta las tres.* – Morgen arbeite ich bis drei. *El tren **sale** a las ocho.* – Der Zug fährt um acht.
-- Es gibt auch ein eigenes Futur, das *futuro simple* (*comeré, iré*), ähnlich wie *ich werde essen*. Es kommt auf A2; auf A1 reicht *ir a*.
+- Für Fahrpläne und feste Termine nimmt das Spanische oft einfach den *presente* mit einer Zeitangabe, wie das Deutsche: *Mañana **trabajo** hasta las tres.* – Morgen arbeite ich bis drei. *El tren **sale** a las ocho.* – Der Zug fährt um acht.
+- Es gibt auch ein eigenes Futur, der *futuro simple* (*comeré, iré*), ähnlich wie *ich werde essen*. Es kommt auf A2; auf A1 reicht *ir a*.
 
 ## Wie wähle ich?
 

@@ -49,7 +49,7 @@ Der Zeitraum ist hier das ganze Leben bis jetzt, und auch der läuft noch.
 
 ## Im Gespräch: ¿Has estado? — Sí, estuve en 2019
 
-Ein Gespräch beginnt oft im *perfecto* und wechselt ins *indefinido*, sobald ein Datum oder Einzelheiten dazukommen:
+Ein Gespräch beginnt oft im *perfecto* und wechselt in den *indefinido*, sobald ein Datum oder Einzelheiten dazukommen:
 
 - *¿**Has estado** en Sevilla?* – Warst du schon einmal in Sevilla? (Erfahrung)
 - *Sí, **estuve** en 2019.* – Ja, 2019. (Datum)
@@ -62,7 +62,7 @@ Auch die Frage *¿**Cuándo**…?* nach etwas Vergangenem steht meist im *indefi
 
 ## Hoy comí: So sagt man es in anderen Ländern
 
-In Lateinamerika und auch im Norden Spaniens (zum Beispiel in Galicien und Asturien) benutzt man das *indefinido* auch für heute: *Hoy **comí** en casa.* *¿Ya **comiste**?* Dort ist das ganz normales, richtiges Spanisch, also wundere dich nicht, wenn du es hörst. In diesem Kurs halten wir uns an die Norm des größten Teils von Spanien: *Hoy **he comido** en casa.*
+In Lateinamerika und auch im Norden Spaniens (zum Beispiel in Galicien und Asturien) benutzt man den *indefinido* auch für heute: *Hoy **comí** en casa.* *¿Ya **comiste**?* Dort ist das ganz normales, richtiges Spanisch, also wundere dich nicht, wenn du es hörst. In diesem Kurs halten wir uns an die Norm des größten Teils von Spanien: *Hoy **he comido** en casa.*
 
 Bei *ayer* oder *la semana pasada* ist die Wahl dagegen überall einfach: *indefinido*.
 
@@ -71,7 +71,7 @@ Bei *ayer* oder *la semana pasada* ist die Wahl dagegen überall einfach: *indef
 1. Such die Zeitangabe. *ayer, anoche, el lunes pasado, en 2010, hace dos días* – *indefinido*.
 2. *hoy, esta mañana, esta semana, este año* – *perfecto*.
 3. Kein Datum, es geht um Erfahrung oder um „schon / noch nicht“ (*alguna vez, nunca, ya, todavía no*) – *perfecto*.
-4. Du antwortest auf eine Frage nach Erfahrung und sagst dazu, wann es war – wechsle ins *indefinido*.
+4. Du antwortest auf eine Frage nach Erfahrung und sagst dazu, wann es war – wechsle in den *indefinido*.
 5. Du erzählst weiter von demselben abgeschlossenen Ereignis – bleib im *indefinido*.
 
 ## Übersetzungsfallen

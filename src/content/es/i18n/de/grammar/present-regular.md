@@ -49,7 +49,7 @@ Die Form der 3. Person hat mehrere Bedeutungen: *Vive en Madrid* heißt „er wo
 
 ## Presente: jetzt, immer und morgen
 
-Das *presente* wird ähnlich verwendet wie das deutsche Präsens:
+Der *presente* wird ähnlich verwendet wie das deutsche Präsens:
 
 - eine Gewohnheit, eine Tatsache: *Ceno a las nueve.* – Ich esse um neun zu Abend. *Los bancos abren a las ocho.* – Die Banken öffnen um acht.
 - was in dieser Zeit gerade läuft: *Ahora trabajo en casa.* – Zurzeit arbeite ich von zu Hause.

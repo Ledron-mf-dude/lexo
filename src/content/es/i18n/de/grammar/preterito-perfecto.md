@@ -5,7 +5,7 @@ aliases: [Pretérito perfecto, Perfecto, Vergangenheit, Perfekt im Spanischen, H
 tags: [pretérito perfecto, haber, he, has, ha, hemos, habéis, han, hoy, esta semana, este año, ya, todavía no, nunca, alguna vez, Vergangenheit, heute, schon, noch nicht, schon einmal, nie]
 ---
 
-Das *pretérito perfecto* ist die erste Vergangenheitsform, die man in Spanien lernt: *haber* im *presente* (*he, has, ha…*) + Partizip. *Hoy **he comido** paella.* – Heute habe ich Paella gegessen. Es sieht aus wie das deutsche Perfekt (*ich habe gegessen*), wird aber enger gebraucht. Das Deutsche erzählt im Gespräch fast jede Vergangenheit im Perfekt, auch „gestern“ oder „letztes Jahr“. Das Spanische nimmt das *pretérito perfecto* nur, wenn die Vergangenheit mit der Gegenwart verbunden ist: Es ist heute, in dieser Woche oder in diesem Jahr passiert, oder es geht um Erfahrung – „Warst du schon einmal …?“
+Der *pretérito perfecto* ist die erste Vergangenheitsform, die man in Spanien lernt: *haber* im *presente* (*he, has, ha…*) + Partizip. *Hoy **he comido** paella.* – Heute habe ich Paella gegessen. Es sieht aus wie das deutsche Perfekt (*ich habe gegessen*), wird aber enger gebraucht. Das Deutsche erzählt im Gespräch fast jede Vergangenheit im Perfekt, auch „gestern“ oder „letztes Jahr“. Das Spanische nimmt den *pretérito perfecto* nur, wenn die Vergangenheit mit der Gegenwart verbunden ist: Es ist heute, in dieser Woche oder in diesem Jahr passiert, oder es geht um Erfahrung – „Warst du schon einmal …?“
 
 ## Formen: he, has, ha + Partizip
 
@@ -36,11 +36,11 @@ Das *pretérito perfecto* ist die erste Vergangenheitsform, die man in Spanien l
    - *¿**Has estado** alguna vez en México?* – Warst du schon einmal in Mexiko?
    - ***Nunca he visto** la nieve.* – Ich habe noch nie Schnee gesehen.
 
-Für *ayer*, *el año pasado*, *en 2020* (ein abgeschlossener Zeitraum) nehmen Spanier eine andere Zeitform, das *pretérito indefinido* (*Ayer **comí** paella*). Es kommt auf Niveau A2. Hier führt dich das Deutsche in die Irre: „Gestern habe ich Paella gegessen“ ist im Spanischen kein *perfecto*.
+Für *ayer*, *el año pasado*, *en 2020* (ein abgeschlossener Zeitraum) nehmen Spanier eine andere Zeitform, den *pretérito indefinido* (*Ayer **comí** paella*). Er kommt auf Niveau A2. Hier führt dich das Deutsche in die Irre: „Gestern habe ich Paella gegessen“ ist im Spanischen kein *perfecto*.
 
 ## Spanien und Lateinamerika
 
-In Spanien erzählt man Ereignisse von heute im *perfecto*: *Hoy **he comido** paella*. In Lateinamerika ist in solchen Sätzen das *indefinido* üblicher: *Hoy **comí** paella*, *¿**Comiste**?* Beides ist in seinem Land richtig; auf diesem Niveau lernst du das *perfecto* und erkennst das *indefinido* nur wieder.
+In Spanien erzählt man Ereignisse von heute im *perfecto*: *Hoy **he comido** paella*. In Lateinamerika ist in solchen Sätzen der *indefinido* üblicher: *Hoy **comí** paella*, *¿**Comiste**?* Beides ist in seinem Land richtig; auf diesem Niveau lernst du das *perfecto* und erkennst den *indefinido* nur wieder.
 
 ## Wortstellung: ya he comido, me he levantado
 
@@ -72,7 +72,7 @@ In Spanien erzählt man Ereignisse von heute im *perfecto*: *Hoy **he comido** p
 - „Ich bin nach Hause gegangen“, „sie ist gekommen“ – *He ido a casa*, *Ha venido*: Das Spanische kennt kein Perfekt mit „sein“; das Hilfsverb ist immer *haber*, nie *ser* oder *estar*.
 - „Hast du schon gegessen?“ – *¿Ya has comido?*, nicht *¿Has ya comido?*: Nichts steht zwischen *haber* und dem Partizip.
 - „Warst du schon in Sevilla?“ – *¿Has estado en Sevilla?* oder *¿Tú has estado…?*, nicht *¿Has tú estado…?*: Auch das Subjekt steht nicht dazwischen.
-- „Gestern habe ich Paella gegessen“ – kein *perfecto*: *ayer* verlangt das *indefinido* (*Ayer comí paella*), auch wenn das Deutsche hier das Perfekt nimmt.
+- „Gestern habe ich Paella gegessen“ – kein *perfecto*: *ayer* verlangt den *indefinido* (*Ayer comí paella*), auch wenn das Deutsche hier das Perfekt nimmt.
 - „Heute bin ich früh aufgestanden“ – *Hoy me he levantado temprano*: Das Pronomen steht vor *he*, nicht *He me levantado*.
 - „Ich war noch nie in Mexiko“ – *Nunca he estado en México* oder *No he estado nunca en México*; nicht *Nunca no he estado*. Das deutsche Präteritum „war“ wird hier zum *perfecto*, denn es geht um Erfahrung.
 

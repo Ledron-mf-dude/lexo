@@ -5,7 +5,7 @@ aliases: [Participio, Partizip, Partizip Perfekt, Participio pasado, Participio 
 tags: [participio, -ado, -ido, hecho, dicho, visto, escrito, abierto, vuelto, puesto, roto, muerto, leído, oído, cerrado, Partizip, unregelmäßige Verben, gemacht, gesehen]
 ---
 
-Das Partizip (*participio*) ist die Form auf **-ado** oder **-ido**, das spanische Gegenstück zum deutschen Partizip II (*gesprochen*, *gegessen*, *gemacht*): *hablar* → *habl**ado***, *comer* → *com**ido***. Wie im Deutschen hat es zwei Aufgaben: Mit *haber* bildet es eine Vergangenheit, das *pretérito perfecto* (*He **comido**.* – Ich habe gegessen), und nach *estar* ist es ein Adjektiv (*La puerta está **abierta**.* – Die Tür ist offen). Die meisten Verben bilden es nach der Regel, aber etwa zehn häufige haben eine eigene Form – wie deutsch *gesehen* oder *gebracht*: Lerne sie auswendig.
+Das Partizip (*participio*) ist die Form auf **-ado** oder **-ido**, das spanische Gegenstück zum deutschen Partizip II (*gesprochen*, *gegessen*, *gemacht*): *hablar* → *habl**ado***, *comer* → *com**ido***. Wie im Deutschen hat es zwei Aufgaben: Mit *haber* bildet es eine Vergangenheit, den *pretérito perfecto* (*He **comido**.* – Ich habe gegessen), und nach *estar* ist es ein Adjektiv (*La puerta está **abierta**.* – Die Tür ist offen). Die meisten Verben bilden es nach der Regel, aber etwa zehn häufige haben eine eigene Form – wie deutsch *gesehen* oder *gebracht*: Lerne sie auswendig.
 
 ## Das Partizip: -ado und -ido
 

@@ -37,7 +37,7 @@ Die Präposition gehört zur Periphrase: Du kannst sie nicht weglassen und nicht
 - *El tren **acaba de** salir.* – Der Zug ist gerade abgefahren.
 - *¿**Acabáis de** comer?* – Habt ihr gerade gegessen?
 
-Erzählst du von früher, nimmst du das imperfecto: *Acababa de salir cuando llamaste.* – Ich war gerade hinausgegangen, als du angerufen hast.
+Erzählst du von früher, nimmst du den imperfecto: *Acababa de salir cuando llamaste.* – Ich war gerade hinausgegangen, als du angerufen hast.
 
 ## Ende: terminar de, dejar de
 

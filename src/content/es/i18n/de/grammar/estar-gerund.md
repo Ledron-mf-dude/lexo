@@ -48,7 +48,7 @@ Beispiele:
 
 Verneinung und Frage funktionieren wie bei jedem Verb: *No **estoy durmiendo**.* *¿**Estás estudiando**?*
 
-## Wann das presente reicht: Gewohnheit und Tatsache
+## Wann der presente reicht: Gewohnheit und Tatsache
 
 - Gewohnheit, Fahrplan, Tatsache: das einfache *presente*: *Todos los días **como** a las dos.* – Ich esse jeden Tag um zwei zu Mittag. *Mi padre **trabaja** en un banco.* – Mein Vater arbeitet bei einer Bank (das ist sein Beruf).
 - Zustandsverben stehen nicht mit *estar* + Gerundium: *tener*, *querer*, *saber*, *conocer*, *ser*, *gustar*. Man sagt ***Tengo** un coche*, ***Quiero** un café*, ***Sé** la respuesta*, nicht *Estoy teniendo…*
