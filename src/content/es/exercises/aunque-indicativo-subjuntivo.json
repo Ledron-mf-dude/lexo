@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "id": "aunque-indicativo-subjuntivo-1",
+      "type": "choice",
+      "q": "No sé si lloverá mañana, pero aunque ___, iremos a la playa.",
+      "options": [
+        "llueva",
+        "llueve",
+        "lloverá",
+        "llover"
+      ],
+      "answer": 0,
+      "why": "«Навіть якщо буде дощ»: ми не знаємо, чи він буде (*no sé si*), тому subjuntivo — *llueva*. *llueve* й *lloverá* подавали б дощ як факт."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-2",
+      "type": "choice",
+      "q": "Aunque ayer ___ mucho, salimos a pasear.",
+      "options": [
+        "llueva",
+        "llovió",
+        "lloverá",
+        "llover"
+      ],
+      "answer": 1,
+      "why": "*Ayer* — дощ справді був, це факт: «хоча вчора йшов дощ» — *llovió*. *llueva* — про те, що ще невідоме."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-3",
+      "type": "choice",
+      "q": "*No sé el precio, pero aunque sea caro, lo compraré.* Що означає *aunque sea caro*?",
+      "options": [
+        "хоча це дорого, я це знаю",
+        "бо це дорого",
+        "навіть якщо це дорого",
+        "якщо це недорого"
+      ],
+      "answer": 2,
+      "why": "Ціни мовець не знає, тому *aunque sea* — «навіть якщо». «Хоча це дорого» як факт — *aunque es caro*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-4",
+      "type": "choice",
+      "q": "No sé cómo estaré mañana, pero aunque ___ cansado, iré a tu fiesta.",
+      "options": [
+        "estoy",
+        "estuve",
+        "estar",
+        "esté"
+      ],
+      "answer": 3,
+      "why": "Мій завтрашній стан невідомий: «навіть якщо буду втомлений» — *esté*. *estoy* — про факт зараз, *estuve* — про минуле."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-5",
+      "type": "choice",
+      "q": "Quizás me digas que no, pero aunque me ___ que no, te lo voy a preguntar.",
+      "options": [
+        "digas",
+        "dices",
+        "decir",
+        "dijiste"
+      ],
+      "answer": 0,
+      "why": "Відповіді ще немає (*quizás*), тож «навіть якщо скажеш» — subjuntivo *digas*. *dices* подавало б відмову як факт."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-6",
+      "type": "choice",
+      "q": "Aunque Ana ___ en Madrid el año pasado, no vio el Museo del Prado.",
+      "options": [
+        "esté",
+        "estuvo",
+        "estará",
+        "estar"
+      ],
+      "answer": 1,
+      "why": "Поїздка справді відбулася (*el año pasado*), тому indicativo минулого: *estuvo*. *esté* — про невідоме чи майбутнє."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-7",
+      "type": "choice",
+      "q": "___ llovía mucho, salimos a pasear.",
+      "options": [
+        "A pesar de",
+        "A pesar",
+        "Aunque",
+        "Pero"
+      ],
+      "answer": 2,
+      "why": "Перед дієсловом «хоча» — *aunque*. *A pesar de* стоїть перед іменником, а перед дієсловом йому потрібне ще *que*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-8",
+      "type": "choice",
+      "q": "___ la lluvia, salimos a pasear.",
+      "options": [
+        "Aunque",
+        "A pesar de que",
+        "A pesar",
+        "A pesar de"
+      ],
+      "answer": 3,
+      "why": "Перед іменником «попри» — *a pesar de la lluvia*. *Aunque* й *a pesar de que* вводять речення з дієсловом: *aunque llovía*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Aunque es caro, lo compro.",
+        "Aunque es caro, pero lo compro.",
+        "Aunque que es caro, lo compro.",
+        "Aunque ser caro, lo compro."
+      ],
+      "answer": 0,
+      "why": "Після *aunque* не буває ні другого *pero*, ні *que*, ні інфінітива: *Aunque es caro, lo compro*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-10",
+      "type": "choice",
+      "q": "Todavía no sabemos el precio, pero compraremos la casa aunque ___ cara.",
+      "options": [
+        "es",
+        "sea",
+        "ser",
+        "fue"
+      ],
+      "answer": 1,
+      "why": "Ціна невідома: «навіть якщо буде дорого» — *aunque sea*. *es* суперечить першій частині: ми цього ще не знаємо."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-11",
+      "type": "choice",
+      "q": "No importa el tiempo: aunque mañana ___ mucho frío, jugaremos al fútbol.",
+      "options": [
+        "hizo",
+        "hacer",
+        "haga",
+        "hacía"
+      ],
+      "answer": 2,
+      "why": "«Навіть якщо завтра буде холодно» — subjuntivo *haga*. *hizo* й *hacía* — минуле, а йдеться про завтра."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-12",
+      "type": "choice",
+      "q": "*Aunque viene Pablo, no voy a la fiesta.* Що знає мовець?",
+      "options": [
+        "Пабло точно не прийде.",
+        "Невідомо, чи Пабло прийде.",
+        "Пабло точно прийде."
+      ],
+      "answer": 2,
+      "why": "*viene* — indicativo, тобто факт: «хоча Пабло прийде». «Навіть якщо прийде» — *aunque venga*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-13",
+      "type": "choice",
+      "q": "— Este piso es muy caro. — Sí, ya lo sé, pero aunque ___ caro, me gusta mucho.",
+      "options": [
+        "sea",
+        "ser",
+        "sean",
+        "siendo"
+      ],
+      "answer": 0,
+      "why": "Факт обом відомий, і мовець його відкидає: *aunque sea caro*. Можна сказати й *aunque es caro*; *sean* — множина, а *piso* — однина."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-14",
+      "type": "fill",
+      "q": "No sé si vendrá Marta, pero aunque no ___ (venir), haremos la fiesta.",
+      "answer": [
+        "venga"
+      ],
+      "why": "«Навіть якщо не прийде»: ми ще не знаємо, тому subjuntivo — *venga*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-15",
+      "type": "fill",
+      "q": "Puede que el examen sea difícil, pero aunque ___ (ser) difícil, lo vas a aprobar.",
+      "answer": [
+        "sea"
+      ],
+      "why": "Чи іспит складний, невідомо (*puede que*), тож *aunque sea*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-16",
+      "type": "fill",
+      "q": "Aunque ayer ___ (yo, estar) enfermo, fui a trabajar.",
+      "answer": [
+        "estuve",
+        "estaba"
+      ],
+      "why": "Хвороба вчора — факт, тому indicativo: *estaba* (стан) або *estuve* (учора загалом)."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-17",
+      "type": "fill",
+      "q": "No sé si querrás escucharme, pero aunque no ___ (tú, querer), te lo diré.",
+      "answer": [
+        "quieras"
+      ],
+      "why": "«Навіть якщо не захочеш» — ще невідомо, тож subjuntivo: *quieras*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-18",
+      "type": "fill",
+      "q": "A pesar ___ que está cansada, Ana va al gimnasio.",
+      "answer": [
+        "de"
+      ],
+      "why": "*A pesar de que* + речення = *aunque*. Прийменник *de* обов'язковий."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-19",
+      "type": "fill",
+      "q": "No sé qué tiempo hará, pero ___ llueva, saldremos.",
+      "answer": [
+        "aunque"
+      ],
+      "hint": "(навіть якщо)",
+      "why": "«Навіть якщо піде дощ» — *aunque llueva*. Слово *si* зі subjuntivo *llueva* не поєднується."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-20",
+      "type": "order",
+      "words": [
+        "Vamos",
+        "a",
+        "salir",
+        "aunque",
+        "llueva"
+      ],
+      "answer": [
+        "Vamos a salir aunque llueva",
+        "Aunque llueva vamos a salir"
+      ],
+      "hint": "Ми вийдемо, навіть якщо буде дощ.",
+      "why": "«Навіть якщо» — *aunque* + subjuntivo *llueva*. Частини можна поміняти місцями."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-21",
+      "type": "order",
+      "words": [
+        "Lo",
+        "compraré",
+        "aunque",
+        "sea",
+        "caro"
+      ],
+      "answer": [
+        "Lo compraré aunque sea caro",
+        "Aunque sea caro lo compraré"
+      ],
+      "hint": "Я куплю це, навіть якщо воно дороге.",
+      "why": "*Aunque sea* — «навіть якщо»; *lo* стоїть перед дієсловом *compraré*."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-22",
+      "type": "order",
+      "words": [
+        "Ana",
+        "fue",
+        "a",
+        "la",
+        "fiesta",
+        "aunque",
+        "estaba",
+        "cansada"
+      ],
+      "answer": [
+        "Ana fue a la fiesta aunque estaba cansada",
+        "Aunque estaba cansada Ana fue a la fiesta",
+        "Aunque Ana estaba cansada fue a la fiesta",
+        "Ana aunque estaba cansada fue a la fiesta"
+      ],
+      "hint": "Ана пішла на вечірку, хоча була втомлена.",
+      "why": "Утома — факт у минулому, тому *aunque estaba*, indicativo."
+    },
+    {
+      "id": "aunque-indicativo-subjuntivo-23",
+      "type": "order",
+      "words": [
+        "No",
+        "lo",
+        "haré",
+        "aunque",
+        "me",
+        "lo",
+        "pidas"
+      ],
+      "answer": [
+        "No lo haré aunque me lo pidas",
+        "Aunque me lo pidas no lo haré"
+      ],
+      "hint": "Я цього не зроблю, навіть якщо ти мене попросиш.",
+      "why": "«Навіть якщо попросиш» — *aunque* + subjuntivo *pidas*; займенники *me lo* — перед дієсловом."
+    }
+  ]
+}

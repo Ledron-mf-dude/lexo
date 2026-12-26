@@ -10,7 +10,7 @@ tags: [bevor, ehe, nachdem, sobald, Temporalsatz, перш ніж, після т
 
 ## Bevor: спершу інше, потім це
 
-Після *bevor* стоїть дія, яка буде **пізніше**. Час дієслова в обох частинах **однаковий**:
+Після *bevor* стоїть дія, яка буде **пізніше**. Час дієслова в обох частинах зазвичай **однаковий**:
 
 | Час | Приклад |
 | --- | --- |
@@ -89,12 +89,12 @@ tags: [bevor, ehe, nachdem, sobald, Temporalsatz, перш ніж, після т
 
 ## Типові помилки
 
-- ✗ *Nach ich gegessen habe, gehe ich spazieren.* → ✓ ***Nachdem** ich gegessen habe, gehe ich spazieren.*
+- ✗ *Nach ich gegessen habe, gehe ich spazieren.* → ✓ ***Nachdem** ich gegessen habe, gehe ich spazieren.* / *Nach **dem Essen** gehe ich spazieren.*
 - ✗ *Nachdem er isst, geht er spazieren.* → ✓ *Nachdem er **gegessen hat**, geht er spazieren.*
 - ✗ *Nachdem ich hatte geduscht, frühstückte ich.* → ✓ *Nachdem ich **geduscht hatte**, frühstückte ich.*
 - ✗ *Nachdem wir gegessen hatten, wir gingen ins Kino.* → ✓ *Nachdem wir gegessen hatten, **gingen wir** ins Kino.* / *Wir gingen ins Kino, nachdem wir gegessen hatten.*
 - ✗ *Bevor gehen, mache ich das Licht aus.* → ✓ *Bevor **ich gehe**, mache ich das Licht aus.*
 - ✗ *Ich rufe dich an, bevor ich nicht losfahre.* → ✓ *Ich rufe dich an, bevor ich losfahre.* (без nicht)
-- ✗ *Vor ich schlafen gehe, lese ich ein Buch.* → ✓ ***Bevor** ich schlafen gehe, lese ich ein Buch.*
+- ✗ *Vor ich schlafen gehe, lese ich ein Buch.* → ✓ ***Bevor** ich schlafen gehe, lese ich ein Buch.* / *Vor **dem Schlafen** lese ich ein Buch.*
 - ✗ *Sobald ich bin zu Hause, schreibe ich dir.* → ✓ *Sobald ich zu Hause **bin**, schreibe ich dir.*
 - ✗ *Nachdem der Zug abgefahren hatte, gingen wir nach Hause.* → ✓ *Nachdem der Zug abgefahren **war**, gingen wir nach Hause.*

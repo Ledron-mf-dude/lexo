@@ -16,7 +16,7 @@ tags: [während, seit, seitdem, bis, solange, Temporalsatz, поки, доки, 
 - *Ich habe Radio gehört, **während** ich auf dich **gewartet habe**.* — Я слухав радіо, поки чекав на тебе.
 - ***Während** wir **aßen**, klingelte das Telefon.* — Поки ми їли, задзвонив телефон.
 
-Друге значення — **протиставлення**, «тоді як»: ***Während** mein Bruder gern **kocht**, esse ich lieber im Restaurant.* — Тоді як мій брат любить готувати, я радше їм у ресторані. Тут ідеться не про час, а про різницю.
+Друге значення — **протиставлення**, «тоді як»: ***Während** mein Bruder gern **kocht**, esse ich lieber im Restaurant.* — Тоді як мій брат любить готувати, я волію їсти в ресторані. Тут ідеться не про час, а про різницю.
 
 ## Während des Essens чи während wir essen
 
@@ -97,6 +97,6 @@ tags: [während, seit, seitdem, bis, solange, Temporalsatz, поки, доки, 
 - ✗ *Seitdem ich wohne hier, habe ich viele Freunde.* → ✓ *Seitdem ich hier **wohne**, habe ich viele Freunde.* / ***Seit** ich hier **wohne**, habe ich viele Freunde.*
 - ✗ *Ich bin glücklich, seitdem ich hier arbeitete.* → ✓ *Ich bin glücklich, seitdem ich hier **arbeite**.* / *Ich bin glücklich, **seit** ich hier **arbeite**.*
 - ✗ *Während des wir essen, sehen wir nicht fern.* → ✓ *Während **wir essen**, sehen wir nicht fern.* / *Während **des Essens** sehen wir nicht fern.*
-- ✗ *Bis du Fieber hast, musst du im Bett bleiben.* → ✓ ***Solange** du Fieber hast, musst du im Bett bleiben.*
+- ✗ *Bis du Fieber hast, musst du im Bett bleiben.* → ✓ ***Solange** du Fieber hast, musst du im Bett bleiben.* / ***Wenn** du Fieber hast, musst du im Bett bleiben.*
 - ✗ *Solange du bist krank, gehst du nicht zur Schule.* → ✓ *Solange du krank **bist**, gehst du nicht zur Schule.*
 - ✗ *Wir warten, bis kommt der Bus.* → ✓ *Wir warten, bis **der Bus kommt**.*

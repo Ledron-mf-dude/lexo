@@ -90,4 +90,4 @@ tags: [damit, um … zu, dass, zum, Finalsatz, щоб, для того щоб, �
 - ✗ *Sie ruft im Hotel an, damit nach dem Preis zu fragen.* → ✓ *Sie ruft im Hotel an, **um** nach dem Preis zu fragen.*
 - ✗ *Mach bitte das Fenster zu, damit die Kinder frieren nicht.* → ✓ *Mach bitte das Fenster zu, damit die Kinder **nicht frieren**.*
 - ✗ *Ich helfe dir jetzt, damit du morgen fertig warst.* → ✓ *Ich helfe dir jetzt, damit du morgen fertig **bist**.*
-- ✗ *Sag deinem Bruder, damit er mich anruft.* → ✓ *Sag deinem Bruder, **dass** er mich anrufen **soll**.*
+- ✗ *Sag deinem Bruder, damit er mich anruft.* → ✓ *Sag deinem Bruder, **dass** er mich anrufen **soll**.* / *Sag deinem Bruder, er **soll** mich anrufen.*

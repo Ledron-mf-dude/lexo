@@ -21,7 +21,7 @@ tags: [nicht, Nachfeld, Mittelfeld, Satzklammer, sondern, als, wie, запере
 | що | *Ich habe **nicht das Buch** gelesen, sondern die Zeitung.* |
 | коли | *Ich komme **nicht heute**, sondern morgen.* |
 
-*Nicht alle* і *alle … nicht* теж різняться: ***Nicht alle** sind gekommen* — «прийшли не всі», тобто хтось прийшов.
+«Не всі» — це *nicht alle*: ***Nicht alle** sind gekommen* — хтось прийшов, а хтось ні. Речення *Alle sind nicht gekommen* двозначне, тому «ніхто не прийшов» кажуть інакше: *Niemand ist gekommen.*
 
 Якщо заперечуємо іменник без артикля чи з *ein*, потрібне *kein* — див. «Заперечення: nicht і kein».
 
@@ -31,6 +31,7 @@ tags: [nicht, Nachfeld, Mittelfeld, Satzklammer, sondern, als, wie, запере
 
 - **прийменниковий додаток**: *Ich warte **nicht auf** den Bus.* — Я не чекаю на автобус.
 - **прикметник або прислівник**: *Das Hotel ist **nicht teuer**.* *Er singt **nicht gut**.*
+- **місце або напрямок, без яких дієслово неповне**: *Er wohnt **nicht in** Berlin.* *Wir fahren heute **nicht nach** Köln.*
 - **друга частина рамки**: *Ich kann dich heute **nicht abholen**.* *Sie ruft uns **nicht an**.*
 
 Порівняйте: *Ich kenne den Mann **nicht**.* (додаток без прийменника, *nicht* після нього) — *Ich erinnere mich **nicht an** den Mann.* (додаток із прийменником, *nicht* перед ним).
@@ -73,7 +74,7 @@ tags: [nicht, Nachfeld, Mittelfeld, Satzklammer, sondern, als, wie, запере
 
 1. Заперечуєте одне слово й виправляєте → *nicht* прямо перед ним, далі *sondern*.
 2. Заперечуєте все речення → *nicht* після додатка й часу.
-3. Є прийменниковий додаток, прикметник чи друга частина дієслова → *nicht* перед ними.
+3. Є прийменниковий додаток, напрямок, прикметник чи друга частина дієслова → *nicht* перед ними.
 4. Підрядне → *nicht* перед дієсловами в кінці.
 5. Порівняння з *als / wie*, підрядне, група з *zu*, *und zwar* → після рамки.
 
@@ -96,4 +97,4 @@ tags: [nicht, Nachfeld, Mittelfeld, Satzklammer, sondern, als, wie, запере
 - ✗ *Er hat als ich mehr gearbeitet.* → ✓ *Er hat mehr gearbeitet **als ich**.* / *Er hat mehr als ich gearbeitet.*
 - ✗ *Ich habe, dass du umziehst, gehört.* → ✓ *Ich habe **gehört**, dass du umziehst.*
 - ✗ *Er hat vergessen, zu schließen die Tür.* → ✓ *Er hat vergessen, die Tür **zu schließen**.*
-- ✗ *Tom kommt nicht, und Lea kommt auch.* → ✓ *Tom kommt nicht, und Lea kommt auch **nicht**.*
+- ✗ *Tom kommt nicht, und Lea kommt auch.* → ✓ *Tom kommt nicht, und Lea kommt auch **nicht**.* / *Tom kommt nicht, und Lea auch **nicht**.*

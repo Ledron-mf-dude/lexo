@@ -106,4 +106,4 @@ tags: [doch, mal, ja, denn, eben, halt, eigentlich, Modalpartikel, частки,
 - ✗ *Das ja ist eine gute Idee!* → ✓ *Das ist **ja** eine gute Idee!*
 - ✗ *Wie denn heißt du?* → ✓ *Wie heißt du **denn**?*
 - ✗ *Du doch weißt das!* → ✓ *Du weißt das **doch**!* / *Das weißt du **doch**!*
-- ✗ *Mach zu mal das Fenster!* → ✓ *Mach **mal** das Fenster **zu**!*
+- ✗ *Mach zu mal das Fenster!* → ✓ *Mach **mal** das Fenster **zu**!* / *Mach das Fenster **mal zu**!*

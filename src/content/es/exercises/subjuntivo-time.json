@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-time-1",
+      "type": "choice",
+      "q": "En cuanto ___ a Madrid, te llamaré.",
+      "options": [
+        "llegue",
+        "llegaré",
+        "llego",
+        "llegar"
+      ],
+      "answer": 0,
+      "why": "Приїзд ще попереду, тому *en cuanto* + subjuntivo: *llegue*. *llegaré* — калька з «щойно приїду»: після *en cuanto* futuro не ставлять; *llego* — про звичку, а тут *te llamaré*."
+    },
+    {
+      "id": "subjuntivo-time-2",
+      "type": "choice",
+      "q": "Ayer esperé en la puerta hasta que Ana ___ del trabajo.",
+      "options": [
+        "vuelva",
+        "volvió",
+        "volverá",
+        "volver"
+      ],
+      "answer": 1,
+      "why": "*Ayer* — це вже факт, тож після *hasta que* indicativo: *volvió*. *vuelva* пасує, коли дія ще попереду: *Espera hasta que vuelva*."
+    },
+    {
+      "id": "subjuntivo-time-3",
+      "type": "choice",
+      "q": "Cenaremos antes de que ___ la película.",
+      "options": [
+        "empieza",
+        "empezará",
+        "empiece",
+        "empezar"
+      ],
+      "answer": 2,
+      "why": "Після *antes de que* завжди subjuntivo: *empiece*. Інфінітив *empezar* стоїть без *que* (*antes de empezar*), а *empieza* й *empezará* — indicativo."
+    },
+    {
+      "id": "subjuntivo-time-4",
+      "type": "choice",
+      "q": "Todos los días, cuando ___ del trabajo, compro el pan.",
+      "options": [
+        "salga",
+        "saldré",
+        "salir",
+        "salgo"
+      ],
+      "answer": 3,
+      "why": "*Todos los días* — звичка, тому після *cuando* звичайний presente: *salgo*. *salga* означало б, що дія ще попереду."
+    },
+    {
+      "id": "subjuntivo-time-5",
+      "type": "choice",
+      "q": "¿Cuándo ___ tus padres a España? — El mes que viene.",
+      "options": [
+        "vendrán",
+        "vengan",
+        "venir",
+        "viniendo"
+      ],
+      "answer": 0,
+      "why": "Це питання «коли?», а не сполучник: питальне *cuándo* вимагає indicativo, тут futuro *vendrán*. *vengan* було б після сполучника: *Cuando vengan, cenaremos*."
+    },
+    {
+      "id": "subjuntivo-time-6",
+      "type": "choice",
+      "q": "Voy a esperar aquí hasta que ___ de llover.",
+      "options": [
+        "para",
+        "pare",
+        "parará",
+        "parar"
+      ],
+      "answer": 1,
+      "why": "Дощ іще йде, його кінець попереду: *hasta que* + subjuntivo — *pare*. *para* і *parará* — indicativo, *parar* після *que* неможливе."
+    },
+    {
+      "id": "subjuntivo-time-7",
+      "type": "choice",
+      "q": "Normalmente escucho la radio mientras ___.",
+      "options": [
+        "cocine",
+        "cocinaré",
+        "cocino",
+        "cocinar"
+      ],
+      "answer": 2,
+      "why": "*Normalmente* показує звичку, дві дії тривають одночасно: *mientras* + presente — *cocino*. *cocine* потребувало б майбутнього."
+    },
+    {
+      "id": "subjuntivo-time-8",
+      "type": "choice",
+      "q": "Mientras ___ en esta casa, tendrás que ayudar a limpiar.",
+      "options": [
+        "vivirás",
+        "vivir",
+        "viviendo",
+        "vivas"
+      ],
+      "answer": 3,
+      "why": "*Mientras* «доти, доки» про майбутнє — із subjuntivo: *vivas*. *vivirás* — калька з «поки житимеш»."
+    },
+    {
+      "id": "subjuntivo-time-9",
+      "type": "choice",
+      "q": "Cada vez que ___ a Sevilla, visito a mis tíos.",
+      "options": [
+        "voy",
+        "vaya",
+        "iré",
+        "ir"
+      ],
+      "answer": 0,
+      "why": "*Visito* — те, що я роблю регулярно, отже, звичка: *cada vez que voy*. *vaya* було б про майбутнє: *Cada vez que vaya, los visitaré*."
+    },
+    {
+      "id": "subjuntivo-time-10",
+      "type": "choice",
+      "q": "Después de que ___ los invitados, limpiaremos la cocina.",
+      "options": [
+        "se irán",
+        "se vayan",
+        "se van",
+        "irse"
+      ],
+      "answer": 1,
+      "why": "Гості ще не пішли (*limpiaremos* — майбутнє), тому *después de que* + subjuntivo: *se vayan*. *se irán* — futuro, його після *después de que* не вживають."
+    },
+    {
+      "id": "subjuntivo-time-11",
+      "type": "choice",
+      "q": "Te llamé en cuanto ___ la noticia.",
+      "options": [
+        "sepa",
+        "sabré",
+        "supe",
+        "saber"
+      ],
+      "answer": 2,
+      "why": "*Te llamé* — минуле, дія вже відбулася: *en cuanto supe*. *sepa* — для майбутнього: *Te llamaré en cuanto sepa algo*."
+    },
+    {
+      "id": "subjuntivo-time-12",
+      "type": "choice",
+      "q": "Як сказати «Не виходь, поки я не прийду»?",
+      "options": [
+        "No salgas hasta que yo llegaré.",
+        "No salgas hasta yo llegue.",
+        "No salgas hasta que yo llego.",
+        "No salgas hasta que yo llegue."
+      ],
+      "answer": 3,
+      "why": "«Поки не» — *hasta que*, а дія попереду, тож subjuntivo: *llegue*. Українське «не» перекладати не треба; *hasta* без *que* не може приєднати речення."
+    },
+    {
+      "id": "subjuntivo-time-13",
+      "type": "choice",
+      "q": "Siempre me levanto antes de que ___ el despertador.",
+      "options": [
+        "suene",
+        "suena",
+        "sonará",
+        "sonar"
+      ],
+      "answer": 0,
+      "why": "*Siempre* показує звичку, але після *antes de que* це не важить: там завжди subjuntivo — *suene*."
+    },
+    {
+      "id": "subjuntivo-time-14",
+      "type": "fill",
+      "q": "Avísame cuando ___ (tú, terminar) el trabajo.",
+      "answer": [
+        "termines"
+      ],
+      "why": "Прохання стосується майбутнього, тому *cuando* + subjuntivo: *termines*. Українською — «коли закінчиш»."
+    },
+    {
+      "id": "subjuntivo-time-15",
+      "type": "fill",
+      "q": "Ahora no tengo tiempo, pero en cuanto ___ (yo, poder), te ayudaré.",
+      "answer": [
+        "pueda"
+      ],
+      "why": "Дія ще попереду: *en cuanto* + subjuntivo. *Poder* змінює голосну: *puedo → pueda*."
+    },
+    {
+      "id": "subjuntivo-time-16",
+      "type": "fill",
+      "q": "No nos iremos hasta que ___ (dejar) de llover.",
+      "answer": [
+        "deje"
+      ],
+      "why": "*Hasta que* про майбутнє — subjuntivo: *deje*. Українською «поки не перестане», але *no* тут не потрібне."
+    },
+    {
+      "id": "subjuntivo-time-17",
+      "type": "fill",
+      "q": "Quiero llegar a casa antes de que ___ (ser) de noche.",
+      "answer": [
+        "sea"
+      ],
+      "why": "Після *antes de que* завжди subjuntivo; *ser* неправильне — *sea*."
+    },
+    {
+      "id": "subjuntivo-time-18",
+      "type": "fill",
+      "q": "Ayer, en cuanto ___ (llegar) el tren, subimos.",
+      "answer": [
+        "llegó"
+      ],
+      "why": "*Ayer* і *subimos* — минуле, тож факт: *en cuanto llegó*, indefinido."
+    },
+    {
+      "id": "subjuntivo-time-19",
+      "type": "fill",
+      "q": "Los domingos, cuando ___ (nosotros, ir) a la playa, siempre comemos paella.",
+      "answer": [
+        "vamos"
+      ],
+      "why": "*Siempre* — звичка, тому presente indicativo: *cuando vamos*."
+    },
+    {
+      "id": "subjuntivo-time-20",
+      "type": "fill",
+      "q": "Recoge la mesa antes de que ___ (volver) tus padres.",
+      "answer": [
+        "vuelvan"
+      ],
+      "why": "*Antes de que* + subjuntivo. Підмет — *tus padres*, а в *volver* змінюється голосна: *vuelvan*."
+    },
+    {
+      "id": "subjuntivo-time-21",
+      "type": "order",
+      "words": [
+        "Te",
+        "llamaré",
+        "en",
+        "cuanto",
+        "llegue",
+        "a",
+        "casa"
+      ],
+      "answer": [
+        "Te llamaré en cuanto llegue a casa",
+        "En cuanto llegue a casa te llamaré"
+      ],
+      "hint": "Я зателефоную тобі, щойно прийду додому.",
+      "why": "*En cuanto* про майбутнє + subjuntivo *llegue*. Частина з *en cuanto* може стояти й першою."
+    },
+    {
+      "id": "subjuntivo-time-22",
+      "type": "order",
+      "words": [
+        "Espera",
+        "aquí",
+        "hasta",
+        "que",
+        "vuelva",
+        "Ana"
+      ],
+      "answer": [
+        "Espera aquí hasta que vuelva Ana",
+        "Espera aquí hasta que Ana vuelva"
+      ],
+      "hint": "Чекай тут, поки Ана не повернеться.",
+      "why": "*Hasta que* + subjuntivo *vuelva*; українське «не» не перекладаємо. Підмет може стояти до або після дієслова."
+    },
+    {
+      "id": "subjuntivo-time-23",
+      "type": "order",
+      "words": [
+        "Vámonos",
+        "antes",
+        "de",
+        "que",
+        "empiece",
+        "a",
+        "llover"
+      ],
+      "answer": [
+        "Vámonos antes de que empiece a llover"
+      ],
+      "hint": "Ходімо, перш ніж почнеться дощ.",
+      "why": "*Antes de que* завжди з subjuntivo: *empiece*. Між *antes* і *que* обов'язкове *de*."
+    },
+    {
+      "id": "subjuntivo-time-24",
+      "type": "order",
+      "words": [
+        "Tomo",
+        "un",
+        "café",
+        "cuando",
+        "salgo",
+        "del",
+        "trabajo"
+      ],
+      "answer": [
+        "Tomo un café cuando salgo del trabajo",
+        "Cuando salgo del trabajo tomo un café"
+      ],
+      "hint": "Я п'ю каву, коли виходжу з роботи.",
+      "why": "Це звичка, тому *cuando salgo*, а не *salga*. Обидві частини можна поміняти місцями."
+    },
+    {
+      "id": "subjuntivo-time-25",
+      "type": "order",
+      "words": [
+        "Nos",
+        "quedamos",
+        "en",
+        "casa",
+        "hasta",
+        "que",
+        "dejó",
+        "de",
+        "llover"
+      ],
+      "answer": [
+        "Nos quedamos en casa hasta que dejó de llover",
+        "Hasta que dejó de llover nos quedamos en casa"
+      ],
+      "hint": "Ми сиділи вдома, поки не перестав дощ.",
+      "why": "Дощ уже перестав — це факт у минулому, тому *hasta que dejó*, indefinido."
+    }
+  ]
+}

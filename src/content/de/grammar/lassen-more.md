@@ -19,9 +19,9 @@ tags: [lassen, hat reparieren lassen, lässt sich, ließ, Ersatzinfinitiv, zwei 
 
 - *Er **ließ** das Auto reparieren.* — Він віддав машину в ремонт.
 - *Die Eltern **ließen** die Kinder lange spielen.* — Батьки дозволили дітям довго гратися.
-- *Sie **ließ** ihre Tasche im Bus.* — Вона залишила сумку в автобусі.
+- *Sie **ließ** ihre Tasche im Auto.* — Вона залишила сумку в машині.
 
-Решта речення така сама, як у Präsens: інфінітив без *zu* в кінці. *Ließ* частіше трапляється в розповіді й текстах, у розмові — Perfekt.
+Для *du* та *ihr* форма однакова — *ließt*, але вона рідкісна. Решта речення така сама, як у Präsens: інфінітив без *zu* в кінці. *Ließ* частіше трапляється в розповіді й текстах, у розмові — Perfekt.
 
 ## Hat reparieren lassen: Perfekt із двома інфінітивами
 
@@ -39,12 +39,14 @@ tags: [lassen, hat reparieren lassen, lässt sich, ließ, Ersatzinfinitiv, zwei 
 
 ## Hat gelassen: коли lassen саме
 
-*Gelassen* вживаємо лише тоді, коли іншого дієслова немає, тобто в значенні «залишив»:
+*Gelassen* вживаємо тоді, коли іншого дієслова немає, тобто в значенні «залишив»:
 
 - *Ich habe den Schirm zu Hause **gelassen**.* — Я залишив парасольку вдома.
 - *Wo hast du den Hund **gelassen**?* — Де ти залишив собаку?
 
 Порівняйте: *Ich habe das Rad im Hof **gelassen*** (залишив у дворі) — *Ich habe das Rad **reparieren lassen*** (віддав у ремонт).
+
+Виняток — сталі пари *liegen lassen* і *stehen lassen* («забути, залишити»): тут правильні обидві форми, *Ich habe den Schirm im Zug **liegen lassen*** і ***liegen gelassen***.
 
 ## Muss reparieren lassen, werde reparieren lassen
 
@@ -58,7 +60,7 @@ tags: [lassen, hat reparieren lassen, lässt sich, ließ, Ersatzinfinitiv, zwei 
 
 ## Sich lassen: Das lässt sich machen
 
-*Sich lassen* + інфінітив означає, що щось **можна** (або не можна) зробити. Підмет — річ, а не людина:
+*Sich lassen* + інфінітив означає, що щось **можна** (або не можна) зробити. Підмет — зазвичай річ, а не людина:
 
 - *Das Fenster **lässt sich** nicht öffnen.* — Вікно не відчиняється.
 - *Das Problem **lässt sich** leicht lösen.* — Проблему легко розв'язати.
@@ -92,7 +94,7 @@ tags: [lassen, hat reparieren lassen, lässt sich, ließ, Ersatzinfinitiv, zwei 
 - «Я **відремонтував** телефон» (у майстерні) — *Ich habe das Handy **reparieren lassen***.
 - «Вікно не **відчиняється**» — *Das Fenster **lässt sich** nicht öffnen*: українське «-ся» тут — *lässt sich*.
 - «Це **можна** зробити» — *Das **lässt sich** machen*, без *zu* і без *können*.
-- «Я **залишив** ключ» — *Ich habe den Schlüssel **gelassen***, а «я **залишився**» — *Ich bin **geblieben***.
+- «Я **залишив** ключ вдома» — *Ich habe den Schlüssel zu Hause **gelassen***, а «я **залишився** вдома» — *Ich bin zu Hause **geblieben***.
 
 ## Типові помилки
 

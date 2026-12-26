@@ -94,7 +94,7 @@
     {
       "id": "je-desto-8",
       "type": "choice",
-      "q": "Je weniger Geld wir ausgeben, ___ können wir kaufen.",
+      "q": "Je billiger die Bücher sind, ___ können wir kaufen.",
       "options": [
         "desto mehr Bücher",
         "desto Bücher mehr",
@@ -307,16 +307,16 @@
         "du",
         "losfährst",
         "desto",
-        "schneller",
-        "bist",
-        "du",
-        "da"
+        "leerer",
+        "ist",
+        "die",
+        "Straße"
       ],
       "answer": [
-        "Je früher du losfährst, desto schneller bist du da"
+        "Je früher du losfährst, desto leerer ist die Straße"
       ],
-      "why": "Відокремлюване дієслово в частині з *je* стоїть у кінці разом: *losfährst*. Після *desto schneller* — *bist du*.",
-      "hint": "Що раніше ти виїдеш, то швидше будеш на місці."
+      "hint": "Що раніше ти виїдеш, то порожнішою буде дорога.",
+      "why": "Відокремлюване дієслово в частині з *je* стоїть у кінці разом: *losfährst*. Після *desto leerer* — дієслово *ist*, а потім підмет."
     }
   ]
 }

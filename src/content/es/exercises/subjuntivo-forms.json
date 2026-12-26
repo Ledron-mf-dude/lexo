@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-forms-1",
+      "type": "choice",
+      "q": "Ojalá Pablo ___ la respuesta.",
+      "options": [
+        "sepa",
+        "sabe",
+        "saba",
+        "sabrá"
+      ],
+      "answer": 0,
+      "why": "*Saber* — одне з шести дієслів з особливою основою: *sepa*. *sabe* і *sabrá* — indicativo, після *ojalá* воно не стоїть, а форми *saba* немає."
+    },
+    {
+      "id": "subjuntivo-forms-2",
+      "type": "choice",
+      "q": "Espero que ___ sitio en el restaurante.",
+      "options": [
+        "hay",
+        "haya",
+        "habe",
+        "ha"
+      ],
+      "answer": 1,
+      "why": "Subjuntivo від *hay* — *haya*. *hay* — indicativo, *ha* — допоміжне слово в *ha comido*, а форми *habe* в іспанській немає."
+    },
+    {
+      "id": "subjuntivo-forms-3",
+      "type": "choice",
+      "q": "Ana, quiero que me ___ tu número de teléfono.",
+      "options": [
+        "das",
+        "dar",
+        "des",
+        "den"
+      ],
+      "answer": 2,
+      "why": "*Dar* має форми *dé, des, dé…*; з *tú* — *des*. *das* — indicativo, *dar* — інфінітив, *den* — форма для *ellos / ustedes*, а тут *tu número*."
+    },
+    {
+      "id": "subjuntivo-forms-4",
+      "type": "choice",
+      "q": "Quiero que nosotros ___ juntos en una solución.",
+      "options": [
+        "piensemos",
+        "pensamos",
+        "piensamos",
+        "pensemos"
+      ],
+      "answer": 3,
+      "why": "*Pensar* — дієслово на *-ar*: у *nosotros* голосна не змінюється, *pensemos*. *piensemos* — зайва зміна, *pensamos* — indicativo, *piensamos* не існує."
+    },
+    {
+      "id": "subjuntivo-forms-5",
+      "type": "choice",
+      "q": "Ojalá ___ bien esta noche; mañana tenemos un examen.",
+      "options": [
+        "durmamos",
+        "duermamos",
+        "dormamos",
+        "dormimos"
+      ],
+      "answer": 0,
+      "why": "У дієслів на *-ir* в *nosotros* *o → u*: *durmamos*. *duermamos* має зміну з інших осіб (*duerma*), *dormamos* — без зміни, *dormimos* — indicativo."
+    },
+    {
+      "id": "subjuntivo-forms-6",
+      "type": "choice",
+      "q": "¿Quieres que ___ una pizza para los dos?",
+      "options": [
+        "pedamos",
+        "pidamos",
+        "pedimos",
+        "pidemos"
+      ],
+      "answer": 1,
+      "hint": "(nosotros)",
+      "why": "*Pedir* має *i* в усіх особах: *pidamos*. *pedamos* — без зміни голосної, *pedimos* — indicativo, *pidemos* має закінчення дієслів на *-ar*."
+    },
+    {
+      "id": "subjuntivo-forms-7",
+      "type": "choice",
+      "q": "Chicos, espero que ___ pronto a visitarnos.",
+      "options": [
+        "vuelváis",
+        "volvéis",
+        "volváis",
+        "volveréis"
+      ],
+      "answer": 2,
+      "why": "*Volver* — на *-er*, тож у *vosotros* голосна звичайна: *volváis*. *vuelváis* — зайва зміна, *volvéis* і *volveréis* — indicativo."
+    },
+    {
+      "id": "subjuntivo-forms-8",
+      "type": "choice",
+      "q": "Cuando ___ a casa esta noche, llámame.",
+      "options": [
+        "llegas",
+        "lleges",
+        "llegarás",
+        "llegues"
+      ],
+      "answer": 3,
+      "why": "*Cuando* про майбутнє — subjuntivo, а перед *e* пишемо *gu*: *llegues*. *lleges* читалося б з іншим звуком, *llegas* і *llegarás* — indicativo."
+    },
+    {
+      "id": "subjuntivo-forms-9",
+      "type": "choice",
+      "q": "Quiero que el profesor ___ la regla otra vez.",
+      "options": [
+        "explique",
+        "explice",
+        "explica",
+        "expliqué"
+      ],
+      "answer": 0,
+      "why": "Щоб зберегти звук [k], *c → qu*: *explique*. *explice* читалося б інакше, *explica* — indicativo, а *expliqué* — «я пояснив»."
+    },
+    {
+      "id": "subjuntivo-forms-10",
+      "type": "choice",
+      "q": "Quiero que mis padres ___ a mi novio.",
+      "options": [
+        "conocan",
+        "conozcan",
+        "conocen",
+        "conozquen"
+      ],
+      "answer": 1,
+      "why": "Основа — від *conozco*: *conozc-* + *-an*. *conocan* бере основу з інфінітива, *conocen* — indicativo, *conozquen* має закінчення дієслів на *-ar*."
+    },
+    {
+      "id": "subjuntivo-forms-11",
+      "type": "choice",
+      "q": "Espero que ustedes ___ estudiando español.",
+      "options": [
+        "siguan",
+        "segan",
+        "sigan",
+        "siguen"
+      ],
+      "answer": 2,
+      "why": "Від *sigo*: *sigan*. Перед *a* буква *u* вже не потрібна, тому не *siguan*; *segan* — без зміни *e → i*, *siguen* — indicativo."
+    },
+    {
+      "id": "subjuntivo-forms-12",
+      "type": "choice",
+      "q": "Cuando ___ a Ana el lunes, dile que la quiero mucho.",
+      "options": [
+        "ves",
+        "verás",
+        "vas",
+        "veas"
+      ],
+      "answer": 3,
+      "why": "Йдеться про майбутній понеділок, тому *cuando* + subjuntivo: *veo → veas*. *ves* і *verás* — indicativo, а *vas* — від *ir*."
+    },
+    {
+      "id": "subjuntivo-forms-13",
+      "type": "choice",
+      "q": "Яке з цих дієслів НЕ утворює subjuntivo від форми *yo*?",
+      "options": [
+        "saber",
+        "salir",
+        "traer",
+        "oír"
+      ],
+      "answer": 0,
+      "why": "*Sé → sepa*: форма *yo* не допомагає. А *salgo → salga*, *traigo → traiga*, *oigo → oiga* — за правилом."
+    },
+    {
+      "id": "subjuntivo-forms-14",
+      "type": "fill",
+      "q": "Niños, espero que vosotros ___ (dormir) bien.",
+      "answer": [
+        "durmáis"
+      ],
+      "why": "У *vosotros* дієслово *dormir* має *u*: *durmáis*, не *duermáis* і не *dormáis*."
+    },
+    {
+      "id": "subjuntivo-forms-15",
+      "type": "fill",
+      "q": "Ojalá ___ (empezar) pronto el buen tiempo.",
+      "answer": [
+        "empiece"
+      ],
+      "hint": "(presente de subjuntivo)",
+      "why": "*e → ie*, а перед *e* замість *z* пишемо *c*: *empiece*."
+    },
+    {
+      "id": "subjuntivo-forms-16",
+      "type": "fill",
+      "q": "Quiero que los niños ___ (oír) esta canción.",
+      "answer": [
+        "oigan"
+      ],
+      "why": "Від *oigo*: *oig-* + *-an* — *oigan*."
+    },
+    {
+      "id": "subjuntivo-forms-17",
+      "type": "fill",
+      "q": "¿Quieres que te ___ (yo, traer) un café?",
+      "answer": [
+        "traiga"
+      ],
+      "why": "Від *traigo*: *traiga*. Форма *yo* збігається з формою *él / ella*."
+    },
+    {
+      "id": "subjuntivo-forms-18",
+      "type": "fill",
+      "q": "Ojalá ___ (nosotros, encontrar) un piso barato.",
+      "answer": [
+        "encontremos"
+      ],
+      "hint": "(presente de subjuntivo)",
+      "why": "*Encontrar* — на *-ar*, у *nosotros* зміни *o → ue* немає: *encontremos*."
+    },
+    {
+      "id": "subjuntivo-forms-19",
+      "type": "fill",
+      "q": "Mañana llegan mis suegros. Quiero que ___ (ellos, sentirse) como en casa.",
+      "answer": [
+        "se sientan"
+      ],
+      "hint": "(suegros — батьки чоловіка чи дружини)",
+      "why": "*Sentirse* має *ie* в *ellos*: *se sientan*; у *nosotros* було б *nos sintamos*. Займенник *se* стоїть перед дієсловом."
+    },
+    {
+      "id": "subjuntivo-forms-20",
+      "type": "fill",
+      "q": "Espero que el jefe me ___ (dar) una respuesta hoy.",
+      "answer": [
+        "dé"
+      ],
+      "strict": true,
+      "hint": "(presente de subjuntivo)",
+      "why": "Subjuntivo від *dar* пишеться зі знаком наголосу — *dé*, щоб відрізнятися від прийменника *de*. Тут рахується саме написання."
+    },
+    {
+      "id": "subjuntivo-forms-21",
+      "type": "fill",
+      "q": "Quiero que me ___ (tú, buscar) un hotel cerca de la playa.",
+      "answer": [
+        "busques"
+      ],
+      "why": "Щоб зберегти звук [k], *c → qu*: *busques*."
+    },
+    {
+      "id": "subjuntivo-forms-22",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "que",
+        "sepas",
+        "la",
+        "verdad"
+      ],
+      "answer": [
+        "Quiero que sepas la verdad"
+      ],
+      "hint": "Я хочу, щоб ти знав правду.",
+      "why": "Після *quiero que* — subjuntivo, а *saber* має особливу форму: *sepas*."
+    },
+    {
+      "id": "subjuntivo-forms-23",
+      "type": "order",
+      "words": [
+        "Espero",
+        "que",
+        "no",
+        "pierdas",
+        "el",
+        "tren"
+      ],
+      "answer": [
+        "Espero que no pierdas el tren"
+      ],
+      "hint": "Сподіваюся, що ти не пропустиш потяг.",
+      "why": "*Perder* у формі *tú* має *ie*: *pierdas*. *No* стоїть перед дієсловом."
+    },
+    {
+      "id": "subjuntivo-forms-24",
+      "type": "order",
+      "words": [
+        "Cuando",
+        "lo",
+        "sepa",
+        "te",
+        "llamaré"
+      ],
+      "answer": [
+        "Cuando lo sepa te llamaré",
+        "Te llamaré cuando lo sepa"
+      ],
+      "hint": "Коли я це знатиму, я тобі зателефоную.",
+      "why": "*Cuando* про майбутнє — subjuntivo *sepa*, а друга частина — futuro. Частини можна поміняти місцями."
+    },
+    {
+      "id": "subjuntivo-forms-25",
+      "type": "order",
+      "words": [
+        "Ojalá",
+        "haya",
+        "entradas",
+        "para",
+        "el",
+        "concierto"
+      ],
+      "answer": [
+        "Ojalá haya entradas para el concierto"
+      ],
+      "hint": "Хоч би були квитки на концерт.",
+      "why": "*Ojalá* стоїть на початку, далі subjuntivo від *hay* — *haya*."
+    }
+  ]
+}

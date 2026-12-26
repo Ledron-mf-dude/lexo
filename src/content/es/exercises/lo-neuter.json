@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "lo-neuter-1",
+      "type": "choice",
+      "q": "___ bueno de este piso es que está cerca del metro.",
+      "options": [
+        "Lo",
+        "El",
+        "La",
+        "Los"
+      ],
+      "answer": 0,
+      "why": "Ідеться не про хорошу річ, а про добру сторону квартири: *lo bueno*. *El bueno* назвало б конкретний предмет чи людину; *la* і *los* не поєднуються з *bueno*."
+    },
+    {
+      "id": "lo-neuter-2",
+      "type": "choice",
+      "q": "___ problema es que no tengo tiempo.",
+      "options": [
+        "Lo",
+        "El",
+        "La",
+        "Las"
+      ],
+      "answer": 1,
+      "why": "*Problema* — іменник, до того ж чоловічого роду: *el problema*. *Lo* перед іменником не ставлять; *la* — пастка через закінчення *-a*."
+    },
+    {
+      "id": "lo-neuter-3",
+      "type": "choice",
+      "q": "Lo más ___ en la vida es la salud.",
+      "options": [
+        "importantes",
+        "importancia",
+        "importante",
+        "importantemente"
+      ],
+      "answer": 2,
+      "why": "Після *lo* — прикметник в однині: *lo más importante*. *importancia* — іменник, перед ним *lo* неможливе, а *importantemente* — прислівник, він нічого тут не називає."
+    },
+    {
+      "id": "lo-neuter-4",
+      "type": "choice",
+      "q": "¿Te has enterado de ___ Ana? Ha dejado el trabajo.",
+      "options": [
+        "lo que",
+        "lo",
+        "el que",
+        "lo de"
+      ],
+      "answer": 3,
+      "hint": "(enterarse de — дізнатися про)",
+      "why": "«Історія з Аною» — *lo de Ana*. *lo que* потребує після себе дієслова (*lo que dijo Ana*), а саме *lo* чи *el que* перед ім'ям не стоїть."
+    },
+    {
+      "id": "lo-neuter-5",
+      "type": "choice",
+      "q": "Cocinar no es ___: todo me sale mal.",
+      "options": [
+        "lo mío",
+        "el mío",
+        "la mía",
+        "lo mi"
+      ],
+      "answer": 0,
+      "why": "«Це не моє», тобто мені не вдається, — *no es lo mío*. *el mío, la mía* називають конкретну річ, а після *lo* потрібна довга форма *mío*, не *mi*."
+    },
+    {
+      "id": "lo-neuter-6",
+      "type": "choice",
+      "q": "En la película hay dos hermanos, uno simpático y otro muy malo. ___ se llama Carlos.",
+      "options": [
+        "Lo malo",
+        "El malo",
+        "La mala",
+        "Lo mal"
+      ],
+      "answer": 1,
+      "why": "Ідеться про людину, іменник *hermano* пропущено: *el malo* — «той злий». *Lo malo* означало б «погане, погана сторона», *la mala* — жінка."
+    },
+    {
+      "id": "lo-neuter-7",
+      "type": "choice",
+      "q": "Ya te he contado ___ sé, no hay nada más.",
+      "options": [
+        "todo que",
+        "todo el que",
+        "todo lo que",
+        "lo todo que"
+      ],
+      "answer": 2,
+      "why": "«Усе, що» — *todo lo que*. Без *lo* так не кажуть, *todo el que* — «кожен, хто», а порядок *lo todo que* неможливий."
+    },
+    {
+      "id": "lo-neuter-8",
+      "type": "choice",
+      "q": "No te imaginas ___ son estos ejercicios.",
+      "options": [
+        "los difíciles que",
+        "lo difíciles",
+        "los difícil que",
+        "lo difíciles que"
+      ],
+      "answer": 3,
+      "why": "«Наскільки важкі» — *lo* + прикметник + *que*. *Lo* не змінюється, а *difíciles* узгоджене з *ejercicios*; без *que* конструкція неповна."
+    },
+    {
+      "id": "lo-neuter-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Lo mejor del viaje fue la comida.",
+        "El mejor del viaje fue la comida.",
+        "Lo mejores del viaje fue la comida.",
+        "Lo mejor cosa del viaje fue la comida."
+      ],
+      "answer": 0,
+      "why": "«Найкраще в подорожі» — *lo mejor*, без множини. Чоловічий *el mejor* не пасує до *la comida*, а перед іменником *cosa* було б *la mejor cosa*."
+    },
+    {
+      "id": "lo-neuter-10",
+      "type": "choice",
+      "q": "Як сказати «Найважче — почати»?",
+      "options": [
+        "El más difícil es empezar.",
+        "Lo más difícil es empezar.",
+        "La más difícil es empezar.",
+        "Más lo difícil es empezar."
+      ],
+      "answer": 1,
+      "why": "Ідея, а не річ: *lo más difícil*. *El / la más difícil* — «найважчий, найважча» з кількох, а *más* стоїть після *lo*."
+    },
+    {
+      "id": "lo-neuter-11",
+      "type": "choice",
+      "q": "___ que necesito es un poco de silencio.",
+      "options": [
+        "El único",
+        "La única",
+        "Lo único",
+        "Único"
+      ],
+      "answer": 2,
+      "why": "«Єдине, що» — *lo único que*. *El único que* і *la única que* — «єдиний, хто», тобто про людину чи річ; без артикля фраза неможлива."
+    },
+    {
+      "id": "lo-neuter-12",
+      "type": "choice",
+      "q": "Hay dos jerséis en la mesa. ¿Quieres el rojo o ___?",
+      "options": [
+        "lo azul",
+        "la azul",
+        "los azul",
+        "el azul"
+      ],
+      "answer": 3,
+      "why": "Конкретний светр, іменник пропущено: *el (jersey) azul*. *Lo azul* — «усе синє» взагалі, *la* — не той рід, *los* потребує множини *azules*."
+    },
+    {
+      "id": "lo-neuter-13",
+      "type": "choice",
+      "q": "Hemos pedido cosas diferentes, así que cada uno paga ___.",
+      "options": [
+        "lo suyo",
+        "lo su",
+        "los suyo",
+        "la suyo"
+      ],
+      "answer": 0,
+      "why": "«Кожен платить за своє» — *lo suyo*. Після *lo* — довга форма *suyo*, а *los* і *la* з нею не узгоджуються."
+    },
+    {
+      "id": "lo-neuter-14",
+      "type": "fill",
+      "q": "___ malo es que mañana trabajo.",
+      "answer": [
+        "Lo"
+      ],
+      "hint": "(артикль)",
+      "why": "«Погано те, що…» — *lo malo es que*: погана сторона ситуації, а не конкретна річ."
+    },
+    {
+      "id": "lo-neuter-15",
+      "type": "fill",
+      "q": "Siento mucho ___ de ayer: no quería gritar.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(те, що сталося)",
+      "why": "«Учорашнє, те, що сталося вчора» — *lo de ayer*."
+    },
+    {
+      "id": "lo-neuter-16",
+      "type": "fill",
+      "q": "¿Has visto lo ___ (guapo) que están las niñas con esos vestidos?",
+      "answer": [
+        "guapas"
+      ],
+      "why": "У *lo* + прикметник + *que* прикметник узгоджується: *las niñas* — *guapas*. Незмінне лише *lo*."
+    },
+    {
+      "id": "lo-neuter-17",
+      "type": "fill",
+      "q": "Lo más ___ (divertido) de la fiesta fueron los juegos.",
+      "answer": [
+        "divertido"
+      ],
+      "why": "Після *lo más* — чоловічий рід однини, хоч далі йде множина *los juegos*: *lo más divertido*."
+    },
+    {
+      "id": "lo-neuter-18",
+      "type": "fill",
+      "q": "Nosotros hacemos lo ___ y vosotros, lo vuestro.",
+      "answer": [
+        "nuestro"
+      ],
+      "hint": "(наше)",
+      "why": "*Lo nuestro* — «наша справа, наше». Після *lo* присвійна форма стоїть у чоловічому роді однини."
+    },
+    {
+      "id": "lo-neuter-19",
+      "type": "fill",
+      "q": "El piso es perfecto. ___ único problema es el precio.",
+      "answer": [
+        "El"
+      ],
+      "hint": "(артикль)",
+      "why": "Далі є іменник *problema* (чоловічий рід), тому *el único problema*. *Lo único* вживають без іменника."
+    },
+    {
+      "id": "lo-neuter-20",
+      "type": "fill",
+      "q": "No te preocupes, creo todo ___ que me has contado.",
+      "answer": [
+        "lo"
+      ],
+      "why": "«Усе, що» — *todo lo que*. Пропускати *lo* не можна."
+    },
+    {
+      "id": "lo-neuter-21",
+      "type": "order",
+      "words": [
+        "Lo",
+        "más",
+        "difícil",
+        "es",
+        "encontrar",
+        "un",
+        "piso",
+        "barato"
+      ],
+      "answer": [
+        "Lo más difícil es encontrar un piso barato",
+        "Encontrar un piso barato es lo más difícil"
+      ],
+      "hint": "Найважче — знайти дешеву квартиру.",
+      "why": "*Lo más difícil* — ідея, тому *lo*. Обидві частини навколо *es* можна поміняти місцями."
+    },
+    {
+      "id": "lo-neuter-22",
+      "type": "order",
+      "words": [
+        "Lo",
+        "bueno",
+        "es",
+        "que",
+        "vivimos",
+        "cerca",
+        "del",
+        "mar"
+      ],
+      "answer": [
+        "Lo bueno es que vivimos cerca del mar"
+      ],
+      "hint": "Добре те, що ми живемо біля моря.",
+      "why": "*Lo bueno es que* + факт: добра сторона ситуації, тому *lo*, а не *el*."
+    },
+    {
+      "id": "lo-neuter-23",
+      "type": "order",
+      "words": [
+        "Ya",
+        "me",
+        "han",
+        "contado",
+        "lo",
+        "de",
+        "tu",
+        "hermano"
+      ],
+      "answer": [
+        "Ya me han contado lo de tu hermano",
+        "Me han contado ya lo de tu hermano"
+      ],
+      "hint": "Мені вже розповіли про історію з твоїм братом.",
+      "why": "*Lo de tu hermano* — «та історія з твоїм братом». *Ya* стоїть на початку або після participio."
+    },
+    {
+      "id": "lo-neuter-24",
+      "type": "order",
+      "words": [
+        "Todo",
+        "lo",
+        "que",
+        "dice",
+        "Pablo",
+        "es",
+        "verdad"
+      ],
+      "answer": [
+        "Todo lo que dice Pablo es verdad",
+        "Todo lo que Pablo dice es verdad",
+        "Es verdad todo lo que dice Pablo",
+        "Es verdad todo lo que Pablo dice"
+      ],
+      "hint": "Усе, що каже Пабло, — правда.",
+      "why": "«Усе, що» — *todo lo que*. Підмет *Pablo* може стояти до або після *dice*."
+    }
+  ]
+}

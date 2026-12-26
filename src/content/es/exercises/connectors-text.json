@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "connectors-text-1",
+      "type": "choice",
+      "q": "Estudió muchísimo para el examen. ___, no aprobó.",
+      "options": [
+        "Sin embargo",
+        "Es decir",
+        "Por eso",
+        "A pesar de"
+      ],
+      "answer": 0,
+      "why": "Результат несподіваний — «проте»: *sin embargo*. *Es decir* пояснює, *por eso* вводить наслідок, а після *a pesar de* потрібен іменник чи інфінітив, а не кома."
+    },
+    {
+      "id": "connectors-text-2",
+      "type": "choice",
+      "q": "___ la lluvia, salimos a pasear.",
+      "options": [
+        "A pesar de que",
+        "A pesar de",
+        "Sin embargo",
+        "Aunque"
+      ],
+      "answer": 1,
+      "why": "Далі іменник *la lluvia* — *a pesar de*. *A pesar de que* і *aunque* потребують дієслова (*llovía*), а *sin embargo* з'єднує два речення."
+    },
+    {
+      "id": "connectors-text-3",
+      "type": "choice",
+      "q": "___ estaba enferma, Ana fue a trabajar.",
+      "options": [
+        "A pesar de",
+        "Sin embargo",
+        "A pesar de que",
+        "En cambio"
+      ],
+      "answer": 2,
+      "why": "Далі особове дієслово *estaba*, тому потрібне *que*: *a pesar de que*. *A pesar de* пасувало б до *estar enferma*, а *sin embargo* і *en cambio* не приєднують підрядного речення."
+    },
+    {
+      "id": "connectors-text-4",
+      "type": "choice",
+      "q": "Mi hermana es muy tranquila. Yo, ___, no paro nunca.",
+      "options": [
+        "es decir",
+        "por último",
+        "incluso",
+        "en cambio"
+      ],
+      "answer": 3,
+      "why": "Порівнюємо двох різних людей: «натомість» — *en cambio*. *Es decir* — «тобто», *por último* — «нарешті», *incluso* — «навіть»."
+    },
+    {
+      "id": "connectors-text-5",
+      "type": "choice",
+      "q": "Yo vivo en la ciudad, ___ mis padres viven en un pueblo.",
+      "options": [
+        "mientras que",
+        "en cambio que",
+        "a pesar de",
+        "sin embargo de"
+      ],
+      "answer": 0,
+      "why": "«Тоді як» в одному реченні — *mientras que*. *En cambio* вживають без *que*, а після *a pesar de* немає особового дієслова."
+    },
+    {
+      "id": "connectors-text-6",
+      "type": "choice",
+      "q": "Quedamos el día 1, ___, mañana.",
+      "options": [
+        "sin embargo",
+        "es decir",
+        "por cierto",
+        "en cambio"
+      ],
+      "answer": 1,
+      "why": "Те саме іншими словами: перше число — це завтра, «тобто» *es decir*. *Por cierto* — «до речі», решта слів протиставляють."
+    },
+    {
+      "id": "connectors-text-7",
+      "type": "choice",
+      "q": "En la boda bailaron todos, ___ mi abuelo, que tiene noventa años.",
+      "options": [
+        "aún",
+        "sin embargo",
+        "incluso",
+        "en resumen"
+      ],
+      "answer": 2,
+      "why": "«Навіть дідусь» — *incluso*. *Aún* зі знаком наголосу означає «ще», *sin embargo* — «проте», *en resumen* — «коротко кажучи»."
+    },
+    {
+      "id": "connectors-text-8",
+      "type": "choice",
+      "q": "___, quiero daros las gracias por venir. En segundo lugar, voy a presentar el proyecto.",
+      "options": [
+        "En primero lugar",
+        "Por último",
+        "En resumen",
+        "En primer lugar"
+      ],
+      "answer": 3,
+      "why": "Перший пункт переліку — *en primer lugar*; перед іменником *primero* скорочується. *Por último* і *en resumen* завершують, а не починають."
+    },
+    {
+      "id": "connectors-text-9",
+      "type": "choice",
+      "q": "Por un lado, el piso es barato; ___, está muy lejos del centro.",
+      "options": [
+        "por otro",
+        "por otra lado",
+        "en otro lugar",
+        "en cambio que"
+      ],
+      "answer": 0,
+      "why": "Пара до *por un lado* — *por otro (lado)*, чоловічий рід, бо *el lado*. *Otra lado* не узгоджено."
+    },
+    {
+      "id": "connectors-text-10",
+      "type": "choice",
+      "q": "La película fue larga, triste y sin final. ___, no me gustó.",
+      "options": [
+        "En cambio",
+        "En resumen",
+        "Mientras que",
+        "A pesar de"
+      ],
+      "answer": 1,
+      "why": "Підбиваємо підсумок сказаного: *en resumen*. *En cambio* порівнює двох різних, *mientras que* з'єднує частини одного речення, а після *a pesar de* потрібен іменник чи інфінітив."
+    },
+    {
+      "id": "connectors-text-11",
+      "type": "choice",
+      "q": "Nos vemos el sábado. ___, ¿has hablado con Marta?",
+      "options": [
+        "En conclusión",
+        "Es decir",
+        "Por cierto",
+        "Sin embargo"
+      ],
+      "answer": 2,
+      "why": "Раптом згадали інше — «до речі»: *por cierto*. *Es decir* пояснювало б сказане, *en conclusión* — підсумовувало."
+    },
+    {
+      "id": "connectors-text-12",
+      "type": "choice",
+      "q": "___ tener mucho trabajo, siempre ayuda a sus amigos.",
+      "options": [
+        "A pesar de que",
+        "Aunque",
+        "Mientras que",
+        "A pesar de"
+      ],
+      "answer": 3,
+      "why": "Далі інфінітив *tener*, особа та сама: *a pesar de*. *A pesar de que*, *aunque* і *mientras que* потребують особового дієслова: *aunque tiene*."
+    },
+    {
+      "id": "connectors-text-13",
+      "type": "choice",
+      "q": "Оберіть речення з правильною пунктуацією.",
+      "options": [
+        "El hotel es caro; sin embargo, las habitaciones son pequeñas.",
+        "El hotel es caro sin embargo las habitaciones, son pequeñas.",
+        "El hotel es caro sin, embargo las habitaciones son pequeñas.",
+        "El hotel, es caro sin embargo las habitaciones son pequeñas."
+      ],
+      "answer": 0,
+      "why": "Перед *sin embargo* — крапка або крапка з комою, після нього — кома. Сам вислів не розриваємо, а підмет комою від дієслова не відділяємо."
+    },
+    {
+      "id": "connectors-text-14",
+      "type": "fill",
+      "q": "A pesar ___ frío, los niños juegan en la calle.",
+      "answer": [
+        "del"
+      ],
+      "hint": "(прийменник + артикль)",
+      "why": "*A pesar de* + *el frío*: *de + el* зливається в *del*."
+    },
+    {
+      "id": "connectors-text-15",
+      "type": "fill",
+      "q": "A pesar de ___ había mucha gente, encontramos mesa.",
+      "answer": [
+        "que"
+      ],
+      "why": "Далі особове дієслово *había*, тому *a pesar de que*."
+    },
+    {
+      "id": "connectors-text-16",
+      "type": "fill",
+      "q": "A pesar de ___ (estar) cansado, Pablo terminó el trabajo.",
+      "answer": [
+        "estar"
+      ],
+      "why": "Після *a pesar de* без *que* — інфінітив: втомлений і закінчив той самий Пабло."
+    },
+    {
+      "id": "connectors-text-17",
+      "type": "fill",
+      "q": "Estoy muy preocupado: son las doce y Ana ___ no ha llegado.",
+      "answer": [
+        "aún"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Ще» = *todavía*, тому *aún* зі знаком наголосу. *Aun* без знака означає «навіть». Тут рахується саме написання."
+    },
+    {
+      "id": "connectors-text-18",
+      "type": "fill",
+      "q": "Por un ___, me gusta la ciudad; por otro, echo de menos el campo.",
+      "answer": [
+        "lado"
+      ],
+      "hint": "(з одного боку)",
+      "why": "«З одного боку… з іншого» — *por un lado… por otro*."
+    },
+    {
+      "id": "connectors-text-19",
+      "type": "fill",
+      "q": "Me gustaría ir a la fiesta. Sin ___, tengo que estudiar.",
+      "answer": [
+        "embargo"
+      ],
+      "hint": "(проте)",
+      "why": "«Проте» — сталий вислів *sin embargo*, далі кома."
+    },
+    {
+      "id": "connectors-text-20",
+      "type": "fill",
+      "q": "Primero cenamos, después dimos un paseo y, por ___, tomamos un helado.",
+      "answer": [
+        "último"
+      ],
+      "hint": "(наостанок)",
+      "why": "Останній пункт переліку — *por último*. *Por fin* означає «нарешті!» після довгого чекання."
+    },
+    {
+      "id": "connectors-text-21",
+      "type": "order",
+      "words": [
+        "A",
+        "pesar",
+        "de",
+        "la",
+        "lluvia",
+        "fuimos",
+        "a",
+        "la",
+        "playa"
+      ],
+      "answer": [
+        "A pesar de la lluvia fuimos a la playa",
+        "Fuimos a la playa a pesar de la lluvia"
+      ],
+      "hint": "Попри дощ ми пішли на пляж.",
+      "why": "*A pesar de* + іменник *la lluvia*. Ця частина може стояти на початку (тоді після неї кома) або в кінці."
+    },
+    {
+      "id": "connectors-text-22",
+      "type": "order",
+      "words": [
+        "Todos",
+        "vinieron",
+        "incluso",
+        "el",
+        "director"
+      ],
+      "answer": [
+        "Todos vinieron incluso el director",
+        "Vinieron todos incluso el director",
+        "Todos incluso el director vinieron"
+      ],
+      "hint": "Прийшли всі, навіть директор.",
+      "why": "*Incluso* «навіть» стоїть перед словом, яке виділяє: *incluso el director*."
+    },
+    {
+      "id": "connectors-text-23",
+      "type": "order",
+      "words": [
+        "Ana",
+        "trabaja",
+        "mientras",
+        "que",
+        "Pablo",
+        "estudia"
+      ],
+      "answer": [
+        "Ana trabaja mientras que Pablo estudia",
+        "Pablo estudia mientras que Ana trabaja"
+      ],
+      "hint": "Ана працює, тоді як Пабло навчається.",
+      "why": "*Mientras que* порівнює двох різних в одному реченні; обидві частини мають своє дієслово."
+    },
+    {
+      "id": "connectors-text-24",
+      "type": "order",
+      "words": [
+        "En",
+        "resumen",
+        "fue",
+        "un",
+        "viaje",
+        "perfecto"
+      ],
+      "answer": [
+        "En resumen fue un viaje perfecto",
+        "Fue un viaje perfecto en resumen"
+      ],
+      "hint": "Коротко кажучи, це була ідеальна подорож.",
+      "why": "*En resumen* підсумовує і найчастіше стоїть на початку, з комою після нього."
+    }
+  ]
+}

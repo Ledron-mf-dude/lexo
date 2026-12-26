@@ -14,7 +14,7 @@ tags: [es, es freut mich, es ist wichtig, es kommt darauf an, es geht um, es han
 
 - *Wo ist mein Buch? — Ich habe **es** nicht gesehen.* — Я її не бачив. (das Buch)
 - *Kommt Tom heute? — Ich weiß **es** nicht.* — Не знаю.
-- *Ist sie Ärztin? — Ja, sie ist **es**.* — Так, вона лікарка.
+- *Ist das Tom am Telefon? — Ja, er ist **es**.* — Так, це він.
 
 Як додаток, *es* **не стоїть на першому місці**. Щоб почати з «це», беремо *das*: ***Das** weiß ich nicht.*
 
@@ -26,7 +26,7 @@ tags: [es, es freut mich, es ist wichtig, es kommt darauf an, es geht um, es han
 - *Hier riecht **es** nach Kaffee.* — Тут пахне кавою.
 - *Mir geht **es** gut.* — У мене все гаразд.
 
-Це *es* **лишається завжди**, навіть після дієслова: *Heute regnet **es**.* *Um sechs hat **es** geklingelt.*
+Це *es* **лишається**, навіть коли на початку стоїть інше слово: *Heute regnet **es**.* *Um sechs hat **es** geklingelt.* Виняток — відчуття з *mir*: кажемо просто *Mir ist kalt*, без *es*.
 
 ## Es freut mich, dass: вказівник наперед
 
@@ -44,7 +44,7 @@ tags: [es, es freut mich, es ist wichtig, es kommt darauf an, es geht um, es han
 | ***Es** freut mich, dass du kommst.* | *Dass du kommst, **freut** mich.* |
 | ***Es** ist wichtig, pünktlich zu sein.* | *Pünktlich zu sein **ist** wichtig.* |
 
-Якщо ж на початку стоїть інше коротке слово, а підрядне лишається в кінці, *es* зазвичай зберігаємо: *Heute ist **es** wichtig, pünktlich zu sein.* Після *mich* і *mir* його часто пропускають: *Mich freut (es), dass du kommst.* Про саме підрядне — у «Dass: Ich glaube, dass du recht hast».
+Якщо ж на початку стоїть **інше слово**, а підрядне лишається в кінці, *es* не зникає, а переходить за дієслово: *Heute ist **es** wichtig, pünktlich zu sein.* Лише після *mich* чи *mir* на початку його часто пропускають: *Mich freut (es), dass du kommst.* Про саме підрядне — у «Dass: Ich glaube, dass du recht hast».
 
 ## Ich finde es gut, dass: es як додаток
 
@@ -88,7 +88,7 @@ tags: [es, es freut mich, es ist wichtig, es kommt darauf an, es geht um, es han
 
 1. В українському реченні немає підмета (звук, погода, самопочуття) → *es*, на будь-якому місці.
 2. Підмет — *dass* чи група з *zu* у кінці → на початку *es*: *Es ist schön, dass …*
-3. Підрядне стоїть першим → без *es*, одразу дієслово.
+3. Підрядне стоїть першим → без *es*, одразу дієслово. Першим стоїть інше слово → *es* після дієслова: *Heute ist es wichtig, …*
 4. Новий підмет після дієслова (*Es kamen …*) → *es* лише на першому місці.
 5. *Geht um, kommt auf … an, handelt sich um* → *es* завжди.
 6. «Це» як додаток на початку → *das*, а не *es*.
@@ -104,7 +104,7 @@ tags: [es, es freut mich, es ist wichtig, es kommt darauf an, es geht um, es han
 ## Типові помилки
 
 - ✗ *Dass du kommst, es freut mich.* → ✓ *Dass du kommst, **freut mich**.* / *Es freut mich, dass du kommst.*
-- ✗ *Ist sehr wichtig, pünktlich zu sein.* → ✓ ***Es** ist sehr wichtig, pünktlich zu sein.*
+- ✗ *Warum ist so wichtig, pünktlich zu sein?* → ✓ *Warum ist **es** so wichtig, pünktlich zu sein?*
 - ✗ *Er ist schade, dass Lea krank ist.* → ✓ ***Es** ist schade, dass Lea krank ist.*
 - ✗ *Es kam gestern viele Gäste.* → ✓ *Es **kamen** gestern viele Gäste.* / *Gestern kamen viele Gäste.*
 - ✗ *Gestern es kamen viele Gäste.* → ✓ *Gestern **kamen** viele Gäste.* / *Es kamen gestern viele Gäste.*

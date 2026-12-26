@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "futuro-perfecto-1",
+      "type": "choice",
+      "q": "¿Dónde está Pablo? — No lo sé seguro. ___ en casa.",
+      "options": [
+        "Estará",
+        "Será",
+        "Habrá",
+        "Estaré"
+      ],
+      "answer": 0,
+      "why": "Здогад про зараз — futuro simple, а місце людини — *estar*: *Estará en casa.* *Será* від *ser* і *habrá* від *hay* не кажуть, де перебуває конкретна людина; *estaré* — форма «я»."
+    },
+    {
+      "id": "futuro-perfecto-2",
+      "type": "choice",
+      "q": "Llaman a la puerta. ¿Quién ___ a estas horas?",
+      "options": [
+        "estará",
+        "será",
+        "tendrá",
+        "serán"
+      ],
+      "answer": 1,
+      "why": "«Хто б це міг бути?» — здогад про теперішнє від *¿Quién es?*, тому *será*. *Estará* й *tendrá* — від інших дієслів, а *serán* — множина, яка з *quién* не узгоджується."
+    },
+    {
+      "id": "futuro-perfecto-3",
+      "type": "choice",
+      "q": "No sé la edad de la profesora, pero ___ unos treinta años.",
+      "options": [
+        "será",
+        "habrá",
+        "tendrá",
+        "estará"
+      ],
+      "answer": 2,
+      "why": "Вік — через *tener*, і в здогаді теж: *tendrá unos treinta años* «їй, мабуть, років тридцять». *Será*, *habrá* й *estará* віку так не називають."
+    },
+    {
+      "id": "futuro-perfecto-4",
+      "type": "choice",
+      "q": "Mañana a las ocho yo ya ___ el trabajo.",
+      "options": [
+        "había terminado",
+        "terminé",
+        "habré terminar",
+        "habré terminado"
+      ],
+      "answer": 3,
+      "why": "Дія завершиться до моменту в майбутньому — *habré* + participio: *habré terminado*. *Había terminado* й *terminé* — минуле, з *mañana* не поєднуються; після *habré* інфінітив неможливий."
+    },
+    {
+      "id": "futuro-perfecto-5",
+      "type": "choice",
+      "q": "Marta no ha venido todavía. ___ el autobús.",
+      "options": [
+        "Habrá perdido",
+        "Será perdido",
+        "Habrá perder",
+        "Habré perdido"
+      ],
+      "answer": 0,
+      "why": "Здогад про те, що щойно сталося: *ha perdido → habrá perdido*. Допоміжне дієслово — *haber*, а не *ser*; після нього стоїть participio, а не *perder*; *habré* — форма «я»."
+    },
+    {
+      "id": "futuro-perfecto-6",
+      "type": "choice",
+      "q": "Para el viernes nosotros ya ___ toda la casa.",
+      "options": [
+        "habremos pintada",
+        "habremos pintado",
+        "habrán pintado",
+        "habremos pintar"
+      ],
+      "answer": 1,
+      "why": "*Para el viernes* — строк, до якого дія завершиться: *habremos pintado*. Participio після *haber* не узгоджується з *casa*, тому не *pintada*; *habrán* — форма «вони»."
+    },
+    {
+      "id": "futuro-perfecto-7",
+      "type": "choice",
+      "q": "Як сказати «Мабуть, вони забули про зустріч (сьогодні)»?",
+      "options": [
+        "Se habrá olvidado de la cita.",
+        "Se olvidarán de la cita.",
+        "Se habrán olvidado de la cita.",
+        "Se estarán olvidado de la cita."
+      ],
+      "answer": 2,
+      "why": "«Мабуть, забули» — здогад про те, що сталося: *se habrán olvidado*. *Se olvidarán* означає «забудуть», *habrá* — однина, «він забув», а *estarán olvidado* — неможлива форма: participio тут іде лише з *haber*."
+    },
+    {
+      "id": "futuro-perfecto-8",
+      "type": "choice",
+      "q": "¿Qué significa «Serán las seis»?",
+      "options": [
+        "Точно шоста.",
+        "Це було о шостій.",
+        "Уже минула шоста.",
+        "Мабуть, зараз шоста."
+      ],
+      "answer": 3,
+      "why": "Futuro тут говорить про теперішнє, якого ми не знаємо напевно: *Serán las seis* — «мабуть, шоста». Точний час — *Son las seis*."
+    },
+    {
+      "id": "futuro-perfecto-9",
+      "type": "choice",
+      "q": "Dentro de un año mis hijos ___ la escuela.",
+      "options": [
+        "habrán terminado",
+        "habrá terminado",
+        "habrán terminados",
+        "habrán terminar"
+      ],
+      "answer": 0,
+      "why": "*Mis hijos* — «вони», тому *habrán*, а participio лишається незмінним: *habrán terminado*. *Habrá* — однина, *terminados* узгоджено помилково."
+    },
+    {
+      "id": "futuro-perfecto-10",
+      "type": "choice",
+      "q": "Marta tiene los ojos rojos esta mañana. ___ mal.",
+      "options": [
+        "Habrá durmido",
+        "Habrá dormido",
+        "Será dormido",
+        "Habré dormido"
+      ],
+      "answer": 1,
+      "why": "Бачимо наслідок і здогадуємося про причину: *Habrá dormido mal* «мабуть, погано спала». Participio — *dormido*, без зміни *o → u*; *habré* — це «я»."
+    },
+    {
+      "id": "futuro-perfecto-11",
+      "type": "choice",
+      "q": "No encuentro mis gafas. ¿Dónde las ___?",
+      "options": [
+        "habré ponido",
+        "habré puestas",
+        "habré puesto",
+        "seré puesto"
+      ],
+      "answer": 2,
+      "why": "Я запитую сам себе про те, що вже сталося: *¿Dónde las habré puesto?* Participio від *poner* — *puesto*, і воно не змінюється навіть після *las*."
+    },
+    {
+      "id": "futuro-perfecto-12",
+      "type": "choice",
+      "q": "Cuando llegues a casa esta noche, nosotros ya ___.",
+      "options": [
+        "habíamos cenado",
+        "cenábamos",
+        "habremos cenar",
+        "habremos cenado"
+      ],
+      "answer": 3,
+      "why": "Вечеря завершиться до твого приходу, а він ще попереду: *ya habremos cenado*. *Habíamos cenado* говорить про момент у минулому, *cenar* після *habremos* неможливе."
+    },
+    {
+      "id": "futuro-perfecto-13",
+      "type": "choice",
+      "q": "Pablo está muy contento. ¿Qué le ___?",
+      "options": [
+        "habrá pasado",
+        "habrá pasar",
+        "será pasado",
+        "habrán pasado"
+      ],
+      "answer": 0,
+      "why": "«Що ж із ним сталося?» — *¿Qué le habrá pasado?* Підмет — *qué*, тому однина *habrá*, а не *habrán*; допоміжне дієслово — *haber*, не *ser*."
+    },
+    {
+      "id": "futuro-perfecto-14",
+      "type": "fill",
+      "q": "Para mañana yo ya ___ (leer) el libro.",
+      "answer": [
+        "habré leído"
+      ],
+      "hint": "(futuro perfecto)",
+      "why": "До завтра читання вже завершиться: *habré leído*. Після *yo* — *habré*, а participio від *leer* пишеться зі знаком наголосу: *leído*."
+    },
+    {
+      "id": "futuro-perfecto-15",
+      "type": "fill",
+      "q": "No sé qué hora es, no tengo reloj. ___ (ser) las cuatro.",
+      "answer": [
+        "Serán"
+      ],
+      "hint": "(мабуть)",
+      "why": "Здогад про зараз — futuro simple. *Las cuatro* — множина, тому *serán*, як і *son las cuatro*."
+    },
+    {
+      "id": "futuro-perfecto-16",
+      "type": "fill",
+      "q": "¿Por qué no contesta Ana? — No sé, ___ (estar) en una reunión.",
+      "answer": [
+        "estará"
+      ],
+      "hint": "(мабуть, вона на нараді)",
+      "why": "Ми не знаємо, а припускаємо, що вона зараз на нараді: *estará*. *Está* означало б, що ми це знаємо."
+    },
+    {
+      "id": "futuro-perfecto-17",
+      "type": "fill",
+      "q": "Los vecinos no están. Se ___ (ir) de vacaciones.",
+      "answer": [
+        "habrán ido"
+      ],
+      "hint": "(мабуть, поїхали)",
+      "why": "Здогад про те, що вже сталося: *se han ido → se habrán ido*. *Los vecinos* — множина, тому *habrán*."
+    },
+    {
+      "id": "futuro-perfecto-18",
+      "type": "fill",
+      "q": "Dentro de dos horas vosotros ya ___ (hacer) el examen.",
+      "answer": [
+        "habréis hecho"
+      ],
+      "hint": "(futuro perfecto)",
+      "why": "*Vosotros* — *habréis*, participio від *hacer* — *hecho*. Через дві години іспит уже буде позаду."
+    },
+    {
+      "id": "futuro-perfecto-19",
+      "type": "fill",
+      "q": "Hoy Juan no ha traído el libro. Lo ___ (olvidar) en casa.",
+      "answer": [
+        "habrá olvidado"
+      ],
+      "hint": "(мабуть, забув)",
+      "why": "Факт звучав би *lo ha olvidado*, а здогад — *lo habrá olvidado*. Займенник *lo* стоїть перед *habrá*."
+    },
+    {
+      "id": "futuro-perfecto-20",
+      "type": "fill",
+      "q": "¿Tú ya ___ (volver) de Madrid el lunes que viene?",
+      "answer": [
+        "habrás vuelto"
+      ],
+      "hint": "(futuro perfecto)",
+      "why": "Питаємо, чи до понеділка повернення вже відбудеться: *habrás vuelto*. Participio від *volver* неправильне — *vuelto*."
+    },
+    {
+      "id": "futuro-perfecto-21",
+      "type": "order",
+      "words": [
+        "Ana",
+        "ya",
+        "habrá",
+        "llegado",
+        "a",
+        "casa"
+      ],
+      "answer": [
+        "Ana ya habrá llegado a casa",
+        "Ana habrá llegado ya a casa",
+        "Ya habrá llegado Ana a casa",
+        "Ya habrá llegado a casa Ana",
+        "Ana habrá llegado a casa ya"
+      ],
+      "hint": "Ана, мабуть, уже дійшла додому.",
+      "why": "Здогад про завершене — *habrá llegado*; ці два слова стоять поруч. *Ya* може стояти перед *habrá* або після participio."
+    },
+    {
+      "id": "futuro-perfecto-22",
+      "type": "order",
+      "words": [
+        "Dónde",
+        "estarán",
+        "mis",
+        "llaves"
+      ],
+      "answer": [
+        "Dónde estarán mis llaves"
+      ],
+      "hint": "Цікаво, де мої ключі?",
+      "why": "Futuro в питанні передає «цікаво»: *¿Dónde estarán mis llaves?* Ключів кілька, тому *estarán*."
+    },
+    {
+      "id": "futuro-perfecto-23",
+      "type": "order",
+      "words": [
+        "No",
+        "lo",
+        "habrá",
+        "visto"
+      ],
+      "answer": [
+        "No lo habrá visto"
+      ],
+      "hint": "Мабуть, він цього не бачив.",
+      "why": "*No* і займенник *lo* стоять перед *habrá*, а *visto* — одразу після нього."
+    },
+    {
+      "id": "futuro-perfecto-24",
+      "type": "order",
+      "words": [
+        "A",
+        "las",
+        "ocho",
+        "ya",
+        "habremos",
+        "cenado"
+      ],
+      "answer": [
+        "A las ocho ya habremos cenado",
+        "Ya habremos cenado a las ocho",
+        "A las ocho habremos cenado ya",
+        "Habremos cenado ya a las ocho"
+      ],
+      "hint": "О восьмій ми вже повечеряємо.",
+      "why": "Вечеря завершиться до восьмої — *habremos cenado*. Час *a las ocho* може стояти на початку або в кінці."
+    }
+  ]
+}

@@ -101,6 +101,6 @@ tags: [Konjunktiv II, Vergangenheit, hätte gemacht, wäre gekommen, beinahe, fa
 - ✗ *Wenn ich hätte das gewusst, wäre ich zu Hause geblieben.* → ✓ *Wenn ich das **gewusst hätte**, wäre ich zu Hause geblieben.*
 - ✗ *Wenn du gefragt hättest, ich hätte dir geholfen.* → ✓ *Wenn du gefragt hättest, **hätte ich** dir geholfen.*
 - ✗ *Ich hätte fast vom Fahrrad gefallen.* → ✓ *Ich **wäre** fast vom Fahrrad gefallen.*
-- ✗ *Wir hätten fast den Zug nicht verpasst, aber zum Glück war er noch da.* → ✓ *Wir hätten **fast den Zug verpasst**, aber zum Glück war er noch da.*
+- ✗ *Wir hätten fast den Zug nicht verpasst, aber zum Glück war er noch da.* → ✓ *Wir hätten **fast den Zug verpasst**, aber zum Glück war er noch da.* / *Wir hätten den Zug **fast verpasst**, aber zum Glück war er noch da.*
 - ✗ *Du hättest mich gestern anrufen.* → ✓ *Du hättest mich gestern anrufen **sollen**.* / *Du hättest mich gestern anrufen **können**.*
 - ✗ *Ohne deine Hilfe wäre ich die Prüfung letztes Jahr nicht geschafft.* → ✓ *Ohne deine Hilfe **hätte** ich die Prüfung letztes Jahr nicht geschafft.*

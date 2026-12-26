@@ -211,28 +211,34 @@
     },
     {
       "id": "indirect-speech-18",
-      "type": "fill",
-      "q": "In der Zeitung steht: Der Chef sagt, er ___ (haben) heute keine Zeit.",
-      "answer": [
-        "habe"
+      "type": "choice",
+      "q": "У газеті: „Der Chef sagt, er habe heute keine Zeit.“ Що сказав сам Chef?",
+      "options": [
+        "„Ich habe heute keine Zeit.“",
+        "„Ich hatte gestern keine Zeit.“",
+        "„Haben Sie heute Zeit?“",
+        "„Ich hätte heute gern Zeit.“"
       ],
-      "hint": "(Konjunktiv I)",
-      "why": "Konjunktiv I для *er* має закінчення *-e*: *er habe*. Звичайна форма була б *hat*."
+      "answer": 0,
+      "why": "*er habe* — Konjunktiv I від *haben*: газета передає чужі слова, а *ich* стало *er*. Час той самий, що в прямій мові, — теперішній, тож *hatte* не підходить; бажання (*hätte gern*) чи питання тут теж немає."
     },
     {
       "id": "indirect-speech-19",
-      "type": "fill",
-      "q": "In der Zeitung steht, das Museum ___ (sein) bis Mai geschlossen.",
-      "answer": [
-        "sei"
+      "type": "choice",
+      "q": "У якому реченні автор показує, що лише передає чужі слова?",
+      "options": [
+        "Das Museum sei bis Mai geschlossen.",
+        "Das Museum ist bis Mai geschlossen.",
+        "Das Museum war bis Mai geschlossen.",
+        "Das Museum wird im Mai geschlossen."
       ],
-      "hint": "(Konjunktiv I)",
-      "why": "*sein* у Konjunktiv I — *sei*, єдина форма без *-e*. Газета передає чиїсь слова."
+      "answer": 0,
+      "why": "*sei* — Konjunktiv I від *sein*, знак непрямої мови: «музей, за чиїмись словами, зачинено до травня». *ist*, *war* і *wird* — звичайні форми: автор говорить від себе."
     },
     {
       "id": "indirect-speech-20",
       "type": "fill",
-      "q": "Frau Weber: „Wo ist der Bahnhof?“ → Frau Weber fragt, wo der Bahnhof ___.",
+      "q": "Frau Weber: „Wo ist der Bahnhof?“ → Frau Weber fragt, wo der Bahnhof ___ (sein).",
       "answer": [
         "ist",
         "sei"

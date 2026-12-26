@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "imperative-review-1",
+      "type": "choice",
+      "q": "Aquí hay sitio. ¡___ en esta mesa!",
+      "options": [
+        "Sentémonos",
+        "Sentémosnos",
+        "Nos sentemos",
+        "Sentámonos"
+      ],
+      "answer": 0,
+      "why": "«Сядьмо» — *sentemos* + *nos*, а *-s* перед *nos* зникає: *sentémonos*. У ствердному наказі займенник стоїть у кінці, тому не *nos sentemos*."
+    },
+    {
+      "id": "imperative-review-2",
+      "type": "choice",
+      "q": "Es muy tarde. ¡___ ya!",
+      "options": [
+        "Vámosnos",
+        "Vámonos",
+        "Nos vayamos",
+        "Vayámosnos"
+      ],
+      "answer": 1,
+      "why": "*vamos* + *nos* втрачає *-s*: *vámonos* «ходімо звідси». У ствердному заклику від *irse* беремо *vamos*, а *vayamos* — у забороні: *no nos vayamos*."
+    },
+    {
+      "id": "imperative-review-3",
+      "type": "choice",
+      "q": "Яка заборона відповідає наказу *Dímelo*?",
+      "options": [
+        "No dímelo.",
+        "No lo me digas.",
+        "No me lo digas.",
+        "No me lo dices."
+      ],
+      "answer": 2,
+      "why": "У забороні займенники стоять перед дієсловом у тому самому порядку (*me lo*), а форма — *digas*. *Dímelo* після *no* не вживають; *dices* — indicativo."
+    },
+    {
+      "id": "imperative-review-4",
+      "type": "choice",
+      "q": "Chicos, ___ en el suelo, está muy sucio.",
+      "options": [
+        "no sentaos",
+        "no os sentad",
+        "no os sentáis",
+        "no os sentéis"
+      ],
+      "answer": 3,
+      "why": "*Sentaos → no os sentéis*: займенник іде вперед, а дієслово — у subjuntivo. *sentad* живе лише без *no*, *sentáis* — indicativo."
+    },
+    {
+      "id": "imperative-review-5",
+      "type": "choice",
+      "q": "¡___ el siguiente, por favor!",
+      "options": [
+        "Que pase",
+        "Que pasa",
+        "Pasar",
+        "Que pasar"
+      ],
+      "answer": 0,
+      "why": "«Нехай зайде» — *que* + subjuntivo: *que pase*. *Que pasa* — indicativo, він не наказує."
+    },
+    {
+      "id": "imperative-review-6",
+      "type": "choice",
+      "q": "Señor López, ___ aquí y espere un momento, por favor.",
+      "options": [
+        "siéntate",
+        "siéntese",
+        "sentaos",
+        "siéntense"
+      ],
+      "answer": 1,
+      "why": "Звертаємося до однієї людини на «Ви» (*espere*): *siéntese*. *siéntate* — *tú*, *sentaos* — *vosotros*, *siéntense* — кілька людей."
+    },
+    {
+      "id": "imperative-review-7",
+      "type": "choice",
+      "q": "Marta, ___ cuidado: el suelo está mojado.",
+      "options": [
+        "tiene",
+        "tengas",
+        "ten",
+        "tened"
+      ],
+      "answer": 2,
+      "why": "Ствердний наказ до *tú* від *tener* — коротке *ten*. *tengas* буває лише із *no*, *tened* — до кількох друзів."
+    },
+    {
+      "id": "imperative-review-8",
+      "type": "choice",
+      "q": "Як сказати «Не йдімо туди»?",
+      "options": [
+        "No vámonos allí.",
+        "No vamos allí.",
+        "No iremos allí.",
+        "No vayamos allí."
+      ],
+      "answer": 3,
+      "why": "Ствердно — *vamos*, а в забороні — *no vayamos*. *No vamos* і *no iremos* лише повідомляють: «ми не йдемо, не підемо»."
+    },
+    {
+      "id": "imperative-review-9",
+      "type": "choice",
+      "q": "¡Ven a cenar! — ¿Qué has dicho? — ¡Que ___ a cenar!",
+      "options": [
+        "vengas",
+        "ven",
+        "vienes",
+        "venir"
+      ],
+      "answer": 0,
+      "why": "Коли наказ повторюють, кажуть *que* + subjuntivo: *¡Que vengas!* Форма *ven* стоїть без *que*."
+    },
+    {
+      "id": "imperative-review-10",
+      "type": "choice",
+      "q": "Chicos, ___ los deberes antes de cenar.",
+      "options": [
+        "haz",
+        "haced",
+        "hagáis",
+        "hace"
+      ],
+      "answer": 1,
+      "why": "Ствердно до *vosotros* — *haced*. *haz* — до одного друга, *hagáis* — лише із *no*."
+    },
+    {
+      "id": "imperative-review-11",
+      "type": "choice",
+      "q": "Señora, no ___ la ventana, por favor: tengo frío.",
+      "options": [
+        "abre",
+        "abras",
+        "abra",
+        "abrid"
+      ],
+      "answer": 2,
+      "why": "На «Ви» — *usted*: *no abra*. *abras* — до друга, *abre* й *abrid* після *no* не бувають."
+    },
+    {
+      "id": "imperative-review-12",
+      "type": "choice",
+      "q": "*Dime tu nombre.* Як сказати це на «Ви»?",
+      "options": [
+        "Dígame tu nombre.",
+        "Me diga su nombre.",
+        "Dime su nombre.",
+        "Dígame su nombre."
+      ],
+      "answer": 3,
+      "why": "Змінюємо все: *di → diga*, *tu → su*, а займенник лишається в кінці: *dígame su nombre*. *Me diga* — неправильний порядок у ствердному наказі."
+    },
+    {
+      "id": "imperative-review-13",
+      "type": "choice",
+      "q": "Este trabajo es difícil. ¡___ juntos!",
+      "options": [
+        "Hagámoslo",
+        "Lo hagamos",
+        "Hacémoslo",
+        "Hagamos lo"
+      ],
+      "answer": 0,
+      "why": "«Зробімо це» — *hagamos* + *lo* одним словом: *hagámoslo*. Перед *lo* кінцеве *-s* лишається, воно зникає лише перед *nos*."
+    },
+    {
+      "id": "imperative-review-14",
+      "type": "fill",
+      "q": "Estamos cansados. ___ (descansar) un poco.",
+      "answer": [
+        "Descansemos",
+        "Vamos a descansar"
+      ],
+      "hint": "(давайте, ми разом)",
+      "why": "«Відпочиньмо» — форма *nosotros* subjuntivo: *descansemos*. У розмові так само добре *vamos a descansar*."
+    },
+    {
+      "id": "imperative-review-15",
+      "type": "fill",
+      "q": "Pablo, no ___ (poner) los zapatos en la cama.",
+      "answer": [
+        "pongas"
+      ],
+      "why": "Заборона до *tú*: *pongo → no pongas*. Коротке *pon* буває лише без *no*."
+    },
+    {
+      "id": "imperative-review-16",
+      "type": "fill",
+      "q": "¡Que ___ (vosotros, tener) buen viaje!",
+      "answer": [
+        "tengáis"
+      ],
+      "why": "Побажання — *que* + subjuntivo: *tengáis*."
+    },
+    {
+      "id": "imperative-review-17",
+      "type": "fill",
+      "q": "Señores, ___ (salir) por esta puerta, por favor.",
+      "answer": [
+        "salgan"
+      ],
+      "hint": "(ustedes)",
+      "why": "До кількох незнайомців — *ustedes*: *salgan*, від *salgo*."
+    },
+    {
+      "id": "imperative-review-18",
+      "type": "fill",
+      "q": "Niños, es muy pronto: no os ___ (levantar) todavía.",
+      "answer": [
+        "levantéis"
+      ],
+      "why": "*Levantaos → no os levantéis*: займенник попереду, дієслово на *-ar* отримує *e*."
+    },
+    {
+      "id": "imperative-review-19",
+      "type": "fill",
+      "q": "Oleh, ___ (decir) la verdad, por favor.",
+      "answer": [
+        "di"
+      ],
+      "hint": "(tú)",
+      "why": "Коротка форма *tú* від *decir* — *di*. Із *no* було б *no digas*."
+    },
+    {
+      "id": "imperative-review-20",
+      "type": "fill",
+      "q": "¿Quién entra primero? — Que ___ (entrar) los niños.",
+      "answer": [
+        "entren"
+      ],
+      "why": "«Нехай зайдуть» — *que* + subjuntivo: *entren*; *los niños* — множина."
+    },
+    {
+      "id": "imperative-review-21",
+      "type": "order",
+      "words": [
+        "No",
+        "se",
+        "lo",
+        "digas",
+        "a",
+        "nadie"
+      ],
+      "answer": [
+        "No se lo digas a nadie"
+      ],
+      "hint": "Не кажи цього нікому.",
+      "why": "У забороні займенники стоять перед дієсловом: *se lo digas*. *Le* перед *lo* стає *se*."
+    },
+    {
+      "id": "imperative-review-22",
+      "type": "order",
+      "words": [
+        "Que",
+        "pase",
+        "la",
+        "siguiente",
+        "persona"
+      ],
+      "answer": [
+        "Que pase la siguiente persona"
+      ],
+      "hint": "Нехай зайде наступна людина.",
+      "why": "«Нехай» — *que* + subjuntivo: *pase*. Підмет стоїть після дієслова."
+    },
+    {
+      "id": "imperative-review-23",
+      "type": "order",
+      "words": [
+        "No",
+        "nos",
+        "sentemos",
+        "en",
+        "esta",
+        "mesa"
+      ],
+      "answer": [
+        "No nos sentemos en esta mesa"
+      ],
+      "hint": "Не сідаймо за цей стіл.",
+      "why": "У забороні *nos* стоїть перед дієсловом, тому *-s* у *sentemos* не зникає (порівняйте: *sentémonos*)."
+    },
+    {
+      "id": "imperative-review-24",
+      "type": "order",
+      "words": [
+        "Vamos",
+        "a",
+        "pedir",
+        "la",
+        "cuenta"
+      ],
+      "answer": [
+        "Vamos a pedir la cuenta"
+      ],
+      "hint": "Попросімо рахунок.",
+      "why": "У розмові «давайте» — *vamos a* + інфінітив: *vamos a pedir*."
+    },
+    {
+      "id": "imperative-review-25",
+      "type": "order",
+      "words": [
+        "No",
+        "me",
+        "lo",
+        "des",
+        "ahora"
+      ],
+      "answer": [
+        "No me lo des ahora",
+        "Ahora no me lo des"
+      ],
+      "hint": "Не давай мені цього зараз.",
+      "why": "*Dámelo → no me lo des*: спочатку «кому», потім «що», обидва перед дієсловом."
+    }
+  ]
+}

@@ -37,6 +37,8 @@ tags: [wegen, trotz, während, statt, anstatt, außerhalb, innerhalb, Genitiv, �
 | простір, наскрізь | **durch** + Akkusativ | ***durch** den Park* — через парк |
 | час від зараз | **in** + Dativ | ***in** einer Stunde* — через годину |
 
+*Durch* + Akkusativ інколи теж називає причину (***durch** den Stau*), але після нього ніколи немає Genitiv.
+
 *Wir kommen **wegen** des Staus erst **in** einer Stunde.* — Через затор ми приїдемо лише через годину.
 
 ## Trotz: попри
@@ -104,7 +106,7 @@ tags: [wegen, trotz, während, statt, anstatt, außerhalb, innerhalb, Genitiv, �
 - ✗ *Während die Arbeit darf man nicht telefonieren.* → ✓ *Während **der** Arbeit darf man nicht telefonieren.*
 - ✗ *Wegen es regnet, bleiben wir zu Hause.* → ✓ ***Weil** es regnet, bleiben wir zu Hause.* / *Wegen **des Regens** bleiben wir zu Hause.*
 - ✗ *Trotz er krank ist, arbeitet er.* → ✓ ***Obwohl** er krank ist, arbeitet er.* / *Trotz **seiner Krankheit** arbeitet er.*
-- ✗ *Durch des Staus kommen wir zu spät.* → ✓ ***Wegen** des Staus kommen wir zu spät.*
+- ✗ *Durch des Staus kommen wir zu spät.* → ✓ ***Wegen** des Staus kommen wir zu spät.* / *Durch **den Stau** kommen wir zu spät.*
 - ✗ *Während meines Urlaub war ich in Wien.* → ✓ *Während meines **Urlaubs** war ich in Wien.*
 - ✗ *Bist du wegen ich gekommen?* → ✓ *Bist du **meinetwegen** gekommen?*
 - ✗ *Wegen einer Prüfung ich kann nicht kommen.* → ✓ *Wegen einer Prüfung **kann ich** nicht kommen.* / *Ich kann wegen einer Prüfung nicht kommen.*

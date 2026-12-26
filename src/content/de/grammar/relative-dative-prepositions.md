@@ -98,7 +98,7 @@ Dativ тут вимагає **дієслово підрядного**: *helfen, 
 - ✗ *Die Leute, den ich geholfen habe, waren sehr nett.* → ✓ *Die Leute, **denen** ich geholfen habe, waren sehr nett.*
 - ✗ *Die Frau, die ich spreche mit, ist meine Chefin.* → ✓ *Die Frau, **mit der** ich spreche, ist meine Chefin.*
 - ✗ *Das Haus, im wir wohnen, ist sehr alt.* → ✓ *Das Haus, **in dem** wir wohnen, ist sehr alt.*
-- ✗ *Die Stadt, in die ich wohne, ist klein.* → ✓ *Die Stadt, in **der** ich wohne, ist klein.*
+- ✗ *Die Stadt, in die ich wohne, ist klein.* → ✓ *Die Stadt, in **der** ich wohne, ist klein.* / *Die Stadt, **wo** ich wohne, ist klein.*
 - ✗ *Der Bus, auf dem ich seit zehn Minuten warte, kommt nicht.* → ✓ *Der Bus, auf **den** ich seit zehn Minuten warte, kommt nicht.*
 - ✗ *Das Thema, darüber wir reden, ist wichtig.* → ✓ *Das Thema, **über das** wir reden, ist wichtig.*
 - ✗ *Die Freunde, mit den ich Urlaub mache, wohnen in Wien.* → ✓ *Die Freunde, mit **denen** ich Urlaub mache, wohnen in Wien.*

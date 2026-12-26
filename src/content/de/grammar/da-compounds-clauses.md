@@ -10,7 +10,7 @@ tags: [darauf dass, darüber, daran, davon, dafür, dass, ob, zu + Infinitiv, н
 
 ## Darauf, dass: прийменник не стоїть перед dass
 
-Прийменник потребує після себе іменника: *Ich freue mich **auf den Besuch**.* Якщо замість іменника йде ціле речення, прийменник ховається в da-слово:
+Прийменник потребує після себе іменника або займенника: *Ich freue mich **auf den Besuch**.* Якщо замість іменника йде ціле речення, прийменник ховається в da-слово:
 
 | З іменником | З підрядним |
 | --- | --- |
@@ -65,7 +65,7 @@ tags: [darauf dass, darüber, daran, davon, dafür, dass, ob, zu + Infinitiv, н
 - *Ich habe mich **daran** gewöhnt, dass …*
 - *Er sorgt **dafür**, dass …* і *Ich interessiere mich **dafür**, wie …*
 
-Якщо сумніваєтеся, поставте da-слово: з ним речення правильне завжди.
+Якщо дієслово має прийменник, а ви сумніваєтеся, поставте da-слово: з ним таке речення правильне.
 
 ## Місце da-слова: Ich habe mich daran gewöhnt
 
@@ -104,6 +104,6 @@ Da-слово стоїть у головному реченні там, де с�
 - ✗ *Ich verlasse mich, dass du pünktlich bist.* → ✓ *Ich verlasse mich **darauf**, dass du pünktlich bist.*
 - ✗ *Ich habe mich gewöhnt daran, allein zu wohnen.* → ✓ *Ich habe mich **daran gewöhnt**, allein zu wohnen.*
 - ✗ *Ich freue mich darauf, dich morgen sehen.* → ✓ *Ich freue mich darauf, dich morgen **zu sehen**.*
-- ✗ *Ich interessiere mich dafür, dass wie Computer funktionieren.* → ✓ *Ich interessiere mich dafür, **wie** Computer funktionieren.*
+- ✗ *Ich interessiere mich, wie Computer funktionieren.* → ✓ *Ich interessiere mich **dafür**, wie Computer funktionieren.*
 - ✗ *Denk bitte daran, das Licht ausmachen!* → ✓ *Denk bitte daran, das Licht **auszumachen**!*
-- ✗ *Sie träumt worauf, in Wien zu leben.* → ✓ *Sie träumt **davon**, in Wien zu leben.*
+- ✗ *Sie träumt von in Wien zu leben.* → ✓ *Sie träumt **davon**, in Wien zu leben.*

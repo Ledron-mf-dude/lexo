@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "si-unreal-1",
+      "type": "choice",
+      "q": "Si ___ más tiempo, aprendería a tocar la guitarra.",
+      "options": [
+        "tuviera",
+        "tendría",
+        "tenga",
+        "tendré"
+      ],
+      "answer": 0,
+      "why": "Умова уявна (часу немає), тому після *si* — imperfecto de subjuntivo: *si tuviera*. *tendría* — це condicional, він стоїть лише в другій частині; *tenga* і *tendré* після умовного *si* не вживають."
+    },
+    {
+      "id": "si-unreal-2",
+      "type": "choice",
+      "q": "Si viviéramos cerca del mar, ___ todos los días.",
+      "options": [
+        "nademos",
+        "nadaríamos",
+        "nadaremos",
+        "nadar"
+      ],
+      "answer": 1,
+      "why": "Після *si* вже стоїть *viviéramos*, отже результат теж уявний — condicional: *nadaríamos*. Futuro *nadaremos* пасує до реальної умови: *Si vivimos cerca del mar…*"
+    },
+    {
+      "id": "si-unreal-3",
+      "type": "choice",
+      "q": "¿Qué harías si ___ el pasaporte en el extranjero?",
+      "options": [
+        "perderías",
+        "pierdas",
+        "perdieras",
+        "perderás"
+      ],
+      "answer": 2,
+      "why": "*harías* показує, що ситуація уявна, тому після *si* — *perdieras*. «Б» в українському «якби загубив» не означає condicional: *si perderías* — помилка."
+    },
+    {
+      "id": "si-unreal-4",
+      "type": "choice",
+      "q": "Yo ___ tú, no diría nada en la reunión.",
+      "options": [
+        "si",
+        "por",
+        "de",
+        "que"
+      ],
+      "answer": 3,
+      "why": "Порада «на твоєму місці» — сталий вислів *yo que tú* + condicional. *si* вимагало б дієслова: *si yo fuera tú*."
+    },
+    {
+      "id": "si-unreal-5",
+      "type": "choice",
+      "q": "Si yo ___ tú, cambiaría de trabajo.",
+      "options": [
+        "fuera",
+        "sería",
+        "sea",
+        "seré"
+      ],
+      "answer": 0,
+      "why": "«Якби я був тобою» — *si yo fuera tú*. *sería* — condicional, а він після *si* не стоїть; *sea* — presente de subjuntivo, його теж тут не буває."
+    },
+    {
+      "id": "si-unreal-6",
+      "type": "choice",
+      "q": "Normalmente salgo del trabajo a las seis. Si hoy ___ antes, te llamo.",
+      "options": [
+        "saldré",
+        "salgo",
+        "saldría",
+        "salga"
+      ],
+      "answer": 1,
+      "why": "Умова реальна: я справді можу вийти раніше й зателефоную (*te llamo*). Після *si* — presente: *salgo*. Futuro, condicional і presente de subjuntivo після умовного *si* не вживають."
+    },
+    {
+      "id": "si-unreal-7",
+      "type": "choice",
+      "q": "Me encantaría ir contigo, pero trabajo. Si no ___ que trabajar, iría.",
+      "options": [
+        "tendría",
+        "tenga",
+        "tuviera",
+        "tendré"
+      ],
+      "answer": 2,
+      "why": "Насправді я працюю, тому умова нереальна: *si no tuviera que trabajar, iría*. Форма на *-ría* (*iría*) стоїть лише в частині без *si*."
+    },
+    {
+      "id": "si-unreal-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Si podría elegir, viviría en Valencia.",
+        "Si pudiera elegir, viviré en Valencia.",
+        "Si pueda elegir, viviría en Valencia.",
+        "Si pudiera elegir, viviría en Valencia."
+      ],
+      "answer": 3,
+      "why": "Нереальна умова: *si* + *pudiera*, результат — *viviría*. *podría* і *pueda* після *si* неможливі, а *viviré* не поєднується з *pudiera*."
+    },
+    {
+      "id": "si-unreal-9",
+      "type": "choice",
+      "q": "Оберіть переклад: «Якби завтра було свято, ми б поїхали в гори».",
+      "options": [
+        "Si mañana fuera fiesta, iríamos a la montaña.",
+        "Si mañana sería fiesta, iríamos a la montaña.",
+        "Si mañana fuera fiesta, iremos a la montaña.",
+        "Si mañana sea fiesta, iríamos a la montaña."
+      ],
+      "answer": 0,
+      "why": "«Якби… б» — *si* + imperfecto de subjuntivo (*fuera*) і condicional (*iríamos*). Українське «б» є двічі, але *si sería* — помилка."
+    },
+    {
+      "id": "si-unreal-10",
+      "type": "choice",
+      "q": "Si me ___ la lotería, daría la vuelta al mundo.",
+      "options": [
+        "tocaría",
+        "tocara",
+        "toque",
+        "tocará"
+      ],
+      "answer": 1,
+      "why": "Виграш малоймовірний, результат у condicional (*daría*), отже *si me tocara*. *tocaría* після *si* не вживають."
+    },
+    {
+      "id": "si-unreal-11",
+      "type": "choice",
+      "q": "Si tengo dinero en verano, ___ a México.",
+      "options": [
+        "viajara",
+        "viaje",
+        "viajaré",
+        "he viajado"
+      ],
+      "answer": 2,
+      "why": "Після *si* стоїть presente *tengo* — умова реальна, тому результат у майбутньому: *viajaré*. *viajara* і *viaje* — форми subjuntivo, вони не називають результату."
+    },
+    {
+      "id": "si-unreal-12",
+      "type": "choice",
+      "q": "¿Dónde viviríais si ___ elegir cualquier ciudad?",
+      "options": [
+        "podríais",
+        "podáis",
+        "podréis",
+        "pudierais"
+      ],
+      "answer": 3,
+      "why": "Питання про уявну ситуацію: *viviríais* + *si pudierais*. *podríais* — condicional, йому місце лише в іншій частині."
+    },
+    {
+      "id": "si-unreal-13",
+      "type": "fill",
+      "q": "Si Ana ___ (hablar) alemán, trabajaría en Berlín.",
+      "answer": [
+        "hablara",
+        "hablase"
+      ],
+      "why": "Ана не говорить німецькою, тож умова нереальна: *si hablara*. Форма *hablase* означає те саме."
+    },
+    {
+      "id": "si-unreal-14",
+      "type": "fill",
+      "q": "Si no estuviera tan cansado, ___ (salir, yo) contigo esta noche.",
+      "answer": [
+        "saldría"
+      ],
+      "why": "Після *si* — *estuviera*, тому результат у condicional. *Salir* має неправильну основу *saldr-*: *saldría*."
+    },
+    {
+      "id": "si-unreal-15",
+      "type": "fill",
+      "q": "Si ___ (saber, yo) la respuesta, te la diría, pero no la sé.",
+      "answer": [
+        "supiera",
+        "supiese"
+      ],
+      "why": "*Pero no la sé* показує: умова нереальна. Від *supieron* маємо *supiera*; *si sabría* — помилка."
+    },
+    {
+      "id": "si-unreal-16",
+      "type": "fill",
+      "q": "Si no ___ (llover) tanto aquí, comeríamos más en la terraza.",
+      "answer": [
+        "lloviera",
+        "lloviese"
+      ],
+      "why": "*comeríamos* — condicional, отже умова уявна: *si no lloviera*. Presente *llueve* поєднали б із *comemos* чи *comeremos*."
+    },
+    {
+      "id": "si-unreal-17",
+      "type": "fill",
+      "q": "Si ___ (haber) un parque en mi barrio, correría todas las mañanas.",
+      "answer": [
+        "hubiera",
+        "hubiese"
+      ],
+      "why": "Парку немає, це лише мрія: *si hubiera un parque*. Безособове *haber* має одну форму — *hubiera*, не *habría* після *si*."
+    },
+    {
+      "id": "si-unreal-18",
+      "type": "fill",
+      "q": "Yo que tú ___ (hablar) con ella hoy mismo.",
+      "answer": [
+        "hablaría"
+      ],
+      "why": "Після *yo que tú* одразу йде condicional: *hablaría* — «я б поговорив». Умову тут уже містить сам вислів."
+    },
+    {
+      "id": "si-unreal-19",
+      "type": "fill",
+      "q": "Si mañana ___ (hacer) buen tiempo, iremos a la playa.",
+      "answer": [
+        "hace"
+      ],
+      "why": "*iremos* — futuro, отже умова реальна, і після *si* потрібен presente: *hace*. *Hiciera* поєднали б з *iríamos*."
+    },
+    {
+      "id": "si-unreal-20",
+      "type": "order",
+      "words": [
+        "Si",
+        "tuviera",
+        "coche",
+        "te",
+        "llevaría",
+        "al",
+        "aeropuerto"
+      ],
+      "answer": [
+        "Si tuviera coche, te llevaría al aeropuerto",
+        "Te llevaría al aeropuerto si tuviera coche"
+      ],
+      "hint": "Якби я мав машину, я б відвіз тебе в аеропорт.",
+      "why": "*Si* стоїть разом із *tuviera*, а condicional *llevaría* — в іншій частині. Порядок частин вільний; якщо *si*-частина перша, на письмі ставлять кому."
+    },
+    {
+      "id": "si-unreal-21",
+      "type": "order",
+      "words": [
+        "Qué",
+        "harías",
+        "si",
+        "fueras",
+        "presidente"
+      ],
+      "answer": [
+        "Qué harías si fueras presidente",
+        "Si fueras presidente, qué harías"
+      ],
+      "hint": "Що б ти робив, якби був президентом?",
+      "why": "Питання про уявне: condicional *harías* і *si* + *fueras*. Зазвичай питальна частина йде першою."
+    },
+    {
+      "id": "si-unreal-22",
+      "type": "order",
+      "words": [
+        "Si",
+        "yo",
+        "fuera",
+        "tú",
+        "aceptaría",
+        "el",
+        "trabajo"
+      ],
+      "answer": [
+        "Si yo fuera tú, aceptaría el trabajo",
+        "Aceptaría el trabajo si yo fuera tú"
+      ],
+      "hint": "На твоєму місці я б погодився на роботу.",
+      "why": "Порада: *si yo fuera tú* + condicional *aceptaría*. Так само можна сказати *Yo que tú aceptaría el trabajo*."
+    },
+    {
+      "id": "si-unreal-23",
+      "type": "order",
+      "words": [
+        "Yo",
+        "que",
+        "tú",
+        "no",
+        "compraría",
+        "ese",
+        "móvil"
+      ],
+      "answer": [
+        "Yo que tú no compraría ese móvil"
+      ],
+      "hint": "На твоєму місці я не купував би цього телефона.",
+      "why": "*Yo que tú* стоїть на початку без дієслова, далі — condicional із *no* перед ним: *no compraría*."
+    },
+    {
+      "id": "si-unreal-24",
+      "type": "order",
+      "words": [
+        "Si",
+        "viviera",
+        "sola",
+        "tendría",
+        "un",
+        "perro"
+      ],
+      "answer": [
+        "Si viviera sola, tendría un perro",
+        "Tendría un perro si viviera sola"
+      ],
+      "hint": "Якби я жила сама, я б мала собаку.",
+      "why": "*viviera* — після *si*, *tendría* — у другій частині. Помінявши їх місцями (*si tendría*), отримаємо помилку."
+    }
+  ]
+}

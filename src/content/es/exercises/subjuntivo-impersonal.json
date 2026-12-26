@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-impersonal-1",
+      "type": "choice",
+      "q": "Es importante que tú ___ a la reunión de mañana.",
+      "options": [
+        "vengas",
+        "vienes",
+        "venir",
+        "vendrás"
+      ],
+      "answer": 0,
+      "why": "Оцінка («важливо») і конкретна особа (*tú*): *es importante que* + subjuntivo — *vengas*. Інфінітив *venir* можливий лише без *que*, а *vienes, vendrás* — indicativo."
+    },
+    {
+      "id": "subjuntivo-impersonal-2",
+      "type": "choice",
+      "q": "Es verdad que este barrio ___ muy caro.",
+      "options": [
+        "sea",
+        "es",
+        "ser",
+        "siendo"
+      ],
+      "answer": 1,
+      "why": "*Es verdad que* повідомляє про факт, тому indicativo: *es*. *sea* з'явилося б після заперечення: *No es verdad que sea caro.*"
+    },
+    {
+      "id": "subjuntivo-impersonal-3",
+      "type": "choice",
+      "q": "No es verdad que Pablo ___ en Bilbao. Vive en Sevilla.",
+      "options": [
+        "vive",
+        "vivir",
+        "viva",
+        "vivirá"
+      ],
+      "answer": 2,
+      "why": "Факт заперечено: *no es verdad que* + subjuntivo — *viva*. Без *no* було б *es verdad que vive*."
+    },
+    {
+      "id": "subjuntivo-impersonal-4",
+      "type": "choice",
+      "q": "Es importante ___ ocho horas cada noche.",
+      "options": [
+        "que dormir",
+        "de dormir",
+        "durmiendo",
+        "dormir"
+      ],
+      "answer": 3,
+      "why": "Порада для всіх, особи немає — просто інфінітив: *es importante dormir*. Ні *de*, ні *que* перед інфінітивом тут не ставлять."
+    },
+    {
+      "id": "subjuntivo-impersonal-5",
+      "type": "choice",
+      "q": "___ claro que necesitas unas vacaciones.",
+      "options": [
+        "Está",
+        "Eres",
+        "Hay",
+        "Tiene"
+      ],
+      "answer": 0,
+      "why": "Сталий вираз — *está claro que*, з *estar*, а далі indicativo: *necesitas*. *hay* і *tiene* з прикметником *claro* так не поєднуються."
+    },
+    {
+      "id": "subjuntivo-impersonal-6",
+      "type": "choice",
+      "q": "Es posible que ___ esta tarde. Lleva el paraguas.",
+      "options": [
+        "llueve",
+        "llueva",
+        "lloverá",
+        "llover"
+      ],
+      "answer": 1,
+      "why": "*Es posible que* — можливість, не факт: subjuntivo *llueva*. Українське «можливо, піде дощ» підказує futuro, але *lloverá* після цього виразу не вживають."
+    },
+    {
+      "id": "subjuntivo-impersonal-7",
+      "type": "choice",
+      "q": "No hace falta que me ___ a casa, voy en metro.",
+      "options": [
+        "llevas",
+        "llevar",
+        "lleves",
+        "llevarás"
+      ],
+      "answer": 2,
+      "why": "*(No) hace falta que* + subjuntivo: *lleves*. Українською «не треба мене везти» — інфінітив, але іспанською після *que* потрібна особова форма."
+    },
+    {
+      "id": "subjuntivo-impersonal-8",
+      "type": "choice",
+      "q": "Es ___ que Ana trabaja mucho: sale de la oficina a las nueve.",
+      "options": [
+        "normal",
+        "raro",
+        "lógico",
+        "cierto"
+      ],
+      "answer": 3,
+      "why": "Після *que* стоїть indicativo *trabaja*, отже це вираз факту: *es cierto que*. *normal, raro, lógico* — оцінки, після них було б *trabaje*."
+    },
+    {
+      "id": "subjuntivo-impersonal-9",
+      "type": "choice",
+      "q": "Es ___ que Ana esté cansada: ha dormido tres horas.",
+      "options": [
+        "normal",
+        "verdad",
+        "cierto",
+        "evidente"
+      ],
+      "answer": 0,
+      "why": "Після *que* — subjuntivo *esté*, тож це оцінка: *es normal que*. *verdad, cierto, evidente* повідомляють про факт і вимагали б *está*."
+    },
+    {
+      "id": "subjuntivo-impersonal-10",
+      "type": "choice",
+      "q": "___ bien que ahorres un poco de dinero.",
+      "options": [
+        "Eres",
+        "Está",
+        "Hace",
+        "Hay"
+      ],
+      "answer": 1,
+      "why": "Зі словом *bien* — *estar*: *está bien que* + subjuntivo. Українське «добре, що» дієслова не показує, тому його легко забути; *hace* і *hay* тут не підходять."
+    },
+    {
+      "id": "subjuntivo-impersonal-11",
+      "type": "choice",
+      "q": "Es mejor que nosotros ___ temprano, hay mucho tráfico.",
+      "options": [
+        "salimos",
+        "salir",
+        "salgamos",
+        "saldremos"
+      ],
+      "answer": 2,
+      "why": "*Es mejor que* + *nosotros* — subjuntivo *salgamos*, від *salgo*. *salir* було б без *que*: *Es mejor salir temprano.*"
+    },
+    {
+      "id": "subjuntivo-impersonal-12",
+      "type": "choice",
+      "q": "Es evidente que los niños no ___ sueño.",
+      "options": [
+        "tengan",
+        "tener",
+        "tengáis",
+        "tienen"
+      ],
+      "answer": 3,
+      "why": "*Es evidente que* стверджує факт — indicativo: *tienen*. *No* стоїть у другій частині й на вибір не впливає; subjuntivo викликало б *no es evidente que*."
+    },
+    {
+      "id": "subjuntivo-impersonal-13",
+      "type": "fill",
+      "q": "Es raro que Ana no ___ (contestar) a mis mensajes.",
+      "answer": [
+        "conteste"
+      ],
+      "why": "*Es raro que* — оцінка, тому subjuntivo: *conteste*. Ана справді мовчить, але речення каже, що це дивно."
+    },
+    {
+      "id": "subjuntivo-impersonal-14",
+      "type": "fill",
+      "q": "Está claro que tú ___ (tener) razón.",
+      "answer": [
+        "tienes"
+      ],
+      "why": "*Está claro que* — факт, отже indicativo: *tienes*. У запереченні було б *No está claro que tengas razón.*"
+    },
+    {
+      "id": "subjuntivo-impersonal-15",
+      "type": "fill",
+      "q": "Es una pena que el museo ___ (estar) cerrado hoy.",
+      "answer": [
+        "esté"
+      ],
+      "why": "*Es una pena que* — оцінка й жаль, тому subjuntivo: *esté*."
+    },
+    {
+      "id": "subjuntivo-impersonal-16",
+      "type": "fill",
+      "q": "Hace falta que alguien ___ (comprar) pan para la cena.",
+      "answer": [
+        "compre"
+      ],
+      "why": "*Hace falta que* + subjuntivo; *alguien* — третя особа однини: *compre*."
+    },
+    {
+      "id": "subjuntivo-impersonal-17",
+      "type": "fill",
+      "q": "Es necesario ___ (llevar) el pasaporte en el viaje.",
+      "answer": [
+        "llevar"
+      ],
+      "why": "Немає ні *que*, ні конкретної особи — порада для всіх, тому інфінітив: *es necesario llevar*."
+    },
+    {
+      "id": "subjuntivo-impersonal-18",
+      "type": "fill",
+      "q": "No es cierto que ellos ___ (ser) hermanos: son primos.",
+      "answer": [
+        "sean"
+      ],
+      "why": "Факт заперечено — *no es cierto que* + subjuntivo: *sean*. Стверджено було б *es cierto que son*."
+    },
+    {
+      "id": "subjuntivo-impersonal-19",
+      "type": "fill",
+      "q": "Es normal que vosotros ___ (estar) nerviosos antes del examen.",
+      "answer": [
+        "estéis"
+      ],
+      "why": "*Es normal que* + subjuntivo; *vosotros* — *estéis*."
+    },
+    {
+      "id": "subjuntivo-impersonal-20",
+      "type": "order",
+      "words": [
+        "Es",
+        "importante",
+        "que",
+        "duermas",
+        "bien"
+      ],
+      "answer": [
+        "Es importante que duermas bien"
+      ],
+      "hint": "Важливо, щоб ти добре спав.",
+      "why": "Конкретна особа — *que* + subjuntivo *duermas*. «Щоб» тут просто *que*, без *para*."
+    },
+    {
+      "id": "subjuntivo-impersonal-21",
+      "type": "order",
+      "words": [
+        "Es",
+        "mejor",
+        "ir",
+        "en",
+        "metro"
+      ],
+      "answer": [
+        "Es mejor ir en metro",
+        "Ir en metro es mejor"
+      ],
+      "hint": "Краще їхати на метро.",
+      "why": "Загальна порада без особи: *es mejor* + інфінітив, без *que* і без *de*."
+    },
+    {
+      "id": "subjuntivo-impersonal-22",
+      "type": "order",
+      "words": [
+        "No",
+        "hace",
+        "falta",
+        "que",
+        "me",
+        "llames"
+      ],
+      "answer": [
+        "No hace falta que me llames"
+      ],
+      "hint": "Не треба мені дзвонити.",
+      "why": "*No hace falta que* + subjuntivo *llames*; займенник *me* стоїть перед особовою формою."
+    },
+    {
+      "id": "subjuntivo-impersonal-23",
+      "type": "order",
+      "words": [
+        "Está",
+        "claro",
+        "que",
+        "no",
+        "quieren",
+        "venir"
+      ],
+      "answer": [
+        "Está claro que no quieren venir"
+      ],
+      "hint": "Ясно, що вони не хочуть приходити.",
+      "why": "*Está claro que* — факт, тому indicativo *quieren*. Заперечено лише другу частину."
+    },
+    {
+      "id": "subjuntivo-impersonal-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "verdad",
+        "que",
+        "Juan",
+        "trabaja",
+        "mucho"
+      ],
+      "answer": [
+        "Es verdad que Juan trabaja mucho",
+        "Es verdad que trabaja mucho Juan"
+      ],
+      "hint": "Це правда, що Хуан багато працює.",
+      "why": "*Es verdad que* + indicativo *trabaja*: повідомляємо про факт."
+    }
+  ]
+}

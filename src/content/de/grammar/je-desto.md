@@ -21,7 +21,7 @@ tags: [je … desto, je … umso, Komparativ, immer besser, що … то, чи�
 
 Частина з *je* — звичайне підрядне речення, тому відмінюване дієслово останнє (так само, як у «Weil: чому? і дієслово в кінці»). У головній частині вислів *desto + вищий ступінь* займає **перше місце**, отже, на другому стоїть дієслово.
 
-З модальним дієсловом і Perfekt правило те саме: *Je mehr du **üben kannst**, desto leichter **wird** die Prüfung.* — Що більше ти зможеш тренуватися, то легшим буде іспит.
+З модальним дієсловом правило те саме: *Je mehr du **üben kannst**, desto leichter **wird** die Prüfung.* — Що більше ти зможеш тренуватися, то легшим буде іспит.
 
 ## Desto чи umso
 
@@ -67,7 +67,7 @@ tags: [je … desto, je … umso, Komparativ, immer besser, що … то, чи�
 
 - ***Je früher, desto besser.*** — Що раніше, то краще.
 - *Wann soll ich kommen? — **Je schneller, desto besser.*** — Що швидше, то краще.
-- ***Je mehr, desto lustiger.*** — Що більше людей, то веселіше.
+- ***Je mehr Leute, desto lustiger.*** — Що більше людей, то веселіше.
 
 ## Immer besser: дедалі краще
 
@@ -105,4 +105,4 @@ tags: [je … desto, je … umso, Komparativ, immer besser, що … то, чи�
 - ✗ *Je mehr interessant das Buch ist, desto schneller lese ich.* → ✓ *Je **interessanter** das Buch ist, desto schneller lese ich.*
 - ✗ *Je gute Noten du hast, desto leichter findest du Arbeit.* → ✓ *Je **bessere** Noten du hast, desto leichter findest du Arbeit.* / *Je **besser** deine Noten sind, desto leichter findest du Arbeit.*
 - ✗ *Dein Deutsch wird immer gut und gut.* → ✓ *Dein Deutsch wird **immer besser**.*
-- ✗ *Je größer die Wohnung, desto die Miete ist höher.* → ✓ *Je größer die Wohnung, desto **höher ist** die Miete.* / *Je größer die Wohnung, desto **höher** die Miete.*
+- ✗ *Je größer die Wohnung, desto die Miete ist höher.* → ✓ *Je größer die Wohnung, desto **höher** die Miete.* / *Je größer die Wohnung, desto **höher ist** die Miete.* / *Je größer die Wohnung **ist**, desto **höher ist** die Miete.*

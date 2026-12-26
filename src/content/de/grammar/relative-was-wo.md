@@ -20,7 +20,7 @@ tags: [was, wo, wohin, woher, wer, alles was, etwas was, das was, Relativsatz, �
 | **vieles** | *Ich habe **vieles** gesehen, **was** mich überrascht hat.* |
 | **das** | ***Das**, **was** du erzählst, ist interessant.* |
 
-*Das, was…* — це «те, що…». Слово *das* часто пропускають, якщо *was* стоїть на початку: ***Was** du erzählst, ist interessant.* — Те, що ти розповідаєш, цікаве.
+*Das, was…* — це «те, що…». Слово *das* часто пропускають: ***Was** du erzählst, ist interessant.* — Те, що ти розповідаєш, цікаве. *Ich verstehe, **was** du sagst.* — Я розумію те, що ти кажеш.
 
 Після *etwas* іноді трапляється й *das*, але *was* підходить завжди.
 
@@ -109,4 +109,4 @@ tags: [was, wo, wohin, woher, wer, alles was, etwas was, das was, Relativsatz, �
 - ✗ *Die Stadt, in wo ich wohne, ist klein.* → ✓ *Die Stadt, **wo** ich wohne, ist klein.* / *Die Stadt, **in der** ich wohne, ist klein.*
 - ✗ *Alles, was du hast gesagt, stimmt.* → ✓ *Alles, was du **gesagt hast**, stimmt.*
 - ✗ *Das, dass du erzählst, ist sehr interessant.* → ✓ *Das, **was** du erzählst, ist sehr interessant.* / ***Was** du erzählst, ist sehr interessant.*
-- ✗ *Das Restaurant, wo wir heute Abend gehen wollen, ist teuer.* → ✓ *Das Restaurant, **wohin** wir heute Abend gehen wollen, ist teuer.* / *Das Restaurant, **in das** wir heute Abend gehen wollen, ist teuer.*
+- ✗ *Das Restaurant, wo wir heute Abend gehen wollen, ist teuer.* → ✓ *Das Restaurant, **wohin** wir heute Abend gehen wollen, ist teuer.* / *Das Restaurant, **in das** wir heute Abend gehen wollen, ist teuer.* / *Das Restaurant, wo wir heute Abend **hingehen** wollen, ist teuer.*

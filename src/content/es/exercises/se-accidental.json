@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "id": "se-accidental-1",
+      "type": "choice",
+      "q": "¡Ay, perdón! ___ el vaso.",
+      "options": [
+        "Se me ha caído",
+        "Me se ha caído",
+        "Se me he caído",
+        "Se me han caído"
+      ],
+      "answer": 0,
+      "why": "Випадкова подія: *se* + *me* + дієслово, узгоджене з *el vaso* — *ha caído*. Порядок *me se* неможливий, *he* узгоджено з «я», а *han* — множина."
+    },
+    {
+      "id": "se-accidental-2",
+      "type": "choice",
+      "q": "A mi hermano ___ las gafas ayer.",
+      "options": [
+        "se le rompió",
+        "se le rompieron",
+        "se lo rompieron",
+        "le se rompieron"
+      ],
+      "answer": 1,
+      "why": "Зламалися *las gafas* — множина, тому *rompieron*; «братові» — *le* одразу після *se*. *Rompió* узгоджено з братом, а не з річчю."
+    },
+    {
+      "id": "se-accidental-3",
+      "type": "choice",
+      "q": "No tenemos leche: ___ esta mañana.",
+      "options": [
+        "se nos hemos acabado",
+        "nos se ha acabado",
+        "se nos ha acabado",
+        "se les ha acabado"
+      ],
+      "answer": 2,
+      "why": "«У нас закінчилося»: *se nos* + однина через *la leche* — *ha acabado*. *Hemos* узгоджено з «ми», а *les* — «у них»."
+    },
+    {
+      "id": "se-accidental-4",
+      "type": "choice",
+      "q": "A Pablo se ___ olvidó la cita.",
+      "options": [
+        "lo",
+        "les",
+        "me",
+        "le"
+      ],
+      "answer": 3,
+      "why": "*A Pablo* — «йому», тому *le*, і воно обов'язкове, хоч людину вже названо. *Lo* — прямий додаток, *les* — «їм», *me* — «мені»."
+    },
+    {
+      "id": "se-accidental-5",
+      "type": "choice",
+      "q": "Perdona, ___ llamarte ayer.",
+      "options": [
+        "se me olvidó",
+        "se me olvidé",
+        "se me olvidaron",
+        "me se olvidó"
+      ],
+      "answer": 0,
+      "why": "Коли далі йде інфінітив (*llamarte*), дієслово в однині: *se me olvidó*. *Olvidé* — форма «я», її не поєднують із *se me*."
+    },
+    {
+      "id": "se-accidental-6",
+      "type": "choice",
+      "q": "¡Tengo hambre y ___ una idea: pedimos una pizza!",
+      "options": [
+        "se me ocurro",
+        "se me ocurre",
+        "me ocurro",
+        "me se ocurre"
+      ],
+      "answer": 1,
+      "why": "«Мені спадає на думку ідея»: підмет — *una idea*, тому *ocurre*. *Ocurro* узгоджено з «я» помилково."
+    },
+    {
+      "id": "se-accidental-7",
+      "type": "choice",
+      "q": "Як сказати «У мене впали ключі»?",
+      "options": [
+        "Se me ha caído las llaves.",
+        "Me he caído las llaves.",
+        "Se me han caído las llaves.",
+        "Se han caído a mí las llaves."
+      ],
+      "answer": 2,
+      "why": "Кілька ключів — *han caído*, а «у мене» — *me* після *se*. *Me he caído* означає «я впав»."
+    },
+    {
+      "id": "se-accidental-8",
+      "type": "choice",
+      "q": "¿Qué significa «Rompí el vaso»?",
+      "options": [
+        "Склянка вже була розбита.",
+        "Склянку розбив він.",
+        "Мені розбили склянку.",
+        "Я розбив склянку."
+      ],
+      "answer": 3,
+      "why": "*Rompí* — форма «я»: дію зробив саме я. Щоб показати, що це вийшло випадково, кажуть *Se me rompió el vaso*."
+    },
+    {
+      "id": "se-accidental-9",
+      "type": "choice",
+      "q": "A mis abuelos ___ el coche en la autopista.",
+      "options": [
+        "se les estropeó",
+        "se le estropeó",
+        "se les estropearon",
+        "les se estropeó"
+      ],
+      "answer": 0,
+      "why": "*A mis abuelos* — *les*; зламалася одна машина — *estropeó*. *Estropearon* узгоджено з людьми, а не з *el coche*."
+    },
+    {
+      "id": "se-accidental-10",
+      "type": "choice",
+      "q": "¿Y tu paraguas? — No lo encuentro. Creo que ___ en el autobús.",
+      "options": [
+        "se me he perdido",
+        "se me ha perdido",
+        "me se ha perdido",
+        "se te ha perdido"
+      ],
+      "answer": 1,
+      "why": "Губиться парасолька, тому *ha perdido*, а «у мене» — *me*. *Se te* означало б «у тебе», хоч ідеться про мою річ."
+    },
+    {
+      "id": "se-accidental-11",
+      "type": "choice",
+      "q": "Cuidado, Ana, ¡___ el arroz!",
+      "options": [
+        "te se está quemando",
+        "se te estás quemando",
+        "se te está quemando",
+        "se le estás quemando"
+      ],
+      "answer": 2,
+      "why": "Підгоряє рис, а не Ана: *está quemando*. «У тебе» — *te* після *se*, порядок *te se* неправильний."
+    },
+    {
+      "id": "se-accidental-12",
+      "type": "choice",
+      "q": "В якому реченні людина каже, що це сталося випадково?",
+      "options": [
+        "Rompí el plato.",
+        "He roto el plato.",
+        "Voy a romper el plato.",
+        "Se me rompió el plato."
+      ],
+      "answer": 3,
+      "why": "*Se me rompió* — «у мене розбилася»: подія трапилася сама. Решта речень просто називають мене виконавцем."
+    },
+    {
+      "id": "se-accidental-13",
+      "type": "fill",
+      "q": "Se me ___ (caer) los libros al suelo hace un momento, cuando entré.",
+      "answer": [
+        "cayeron"
+      ],
+      "hint": "(indefinido)",
+      "why": "*Los libros* — множина, тому *cayeron*; займенник *me* на дієслово не впливає."
+    },
+    {
+      "id": "se-accidental-14",
+      "type": "fill",
+      "q": "A nosotros se ___ ha acabado el dinero.",
+      "answer": [
+        "nos"
+      ],
+      "hint": "(займенник)",
+      "why": "*A nosotros* — *nos*, одразу після *se*. Дієслово в однині через *el dinero*."
+    },
+    {
+      "id": "se-accidental-15",
+      "type": "fill",
+      "q": "¿A ti también se ___ olvidó la contraseña?",
+      "answer": [
+        "te"
+      ],
+      "hint": "(займенник)",
+      "why": "*A ti* підказує займенник *te*: *se te olvidó*."
+    },
+    {
+      "id": "se-accidental-16",
+      "type": "fill",
+      "q": "A Marta y a Juan se ___ perdieron los billetes.",
+      "answer": [
+        "les"
+      ],
+      "hint": "(займенник)",
+      "why": "Двоє людей — *les*. Множина *perdieron* — через *los billetes*."
+    },
+    {
+      "id": "se-accidental-17",
+      "type": "fill",
+      "q": "Ayer se nos ___ (olvidar) comprar pan.",
+      "answer": [
+        "olvidó"
+      ],
+      "why": "Далі інфінітив, тому однина: *se nos olvidó comprar pan*. *Olvidamos* із *se nos* не поєднується."
+    },
+    {
+      "id": "se-accidental-18",
+      "type": "fill",
+      "q": "Esta tarde se me ___ (romper) las gafas y ahora no veo nada.",
+      "answer": [
+        "han roto"
+      ],
+      "hint": "(pretérito perfecto)",
+      "why": "*Las gafas* — множина: *se me han roto*. Participio від *romper* — *roto*."
+    },
+    {
+      "id": "se-accidental-19",
+      "type": "fill",
+      "q": "___ me olvidó tu número, lo siento.",
+      "answer": [
+        "Se"
+      ],
+      "hint": "(один займенник)",
+      "why": "Випадкове «забув» — *se me olvidó*: *se* завжди перше."
+    },
+    {
+      "id": "se-accidental-20",
+      "type": "fill",
+      "q": "No sé qué regalarle a mi madre. No se me ___ (ocurrir) nada.",
+      "answer": [
+        "ocurre"
+      ],
+      "hint": "(presente)",
+      "why": "«Нічого не спадає на думку»: підмет — *nada*, однина, зараз — *ocurre*."
+    },
+    {
+      "id": "se-accidental-21",
+      "type": "order",
+      "words": [
+        "Se",
+        "me",
+        "ha",
+        "olvidado",
+        "el",
+        "paraguas"
+      ],
+      "answer": [
+        "Se me ha olvidado el paraguas"
+      ],
+      "hint": "Я забув парасольку.",
+      "why": "*Se* + *me* + дієслово, узгоджене з *el paraguas*; *me* завжди після *se*."
+    },
+    {
+      "id": "se-accidental-22",
+      "type": "order",
+      "words": [
+        "A",
+        "Pablo",
+        "se",
+        "le",
+        "cayó",
+        "el",
+        "móvil"
+      ],
+      "answer": [
+        "A Pablo se le cayó el móvil",
+        "Se le cayó el móvil a Pablo"
+      ],
+      "hint": "У Пабло впав телефон.",
+      "why": "*A Pablo* уточнює, кому, а *le* лишається. Уточнення може стояти й у кінці."
+    },
+    {
+      "id": "se-accidental-23",
+      "type": "order",
+      "words": [
+        "Se",
+        "nos",
+        "han",
+        "acabado",
+        "los",
+        "huevos"
+      ],
+      "answer": [
+        "Se nos han acabado los huevos"
+      ],
+      "hint": "У нас закінчилися яйця.",
+      "why": "*Los huevos* — множина, тому *han acabado*; *se nos* стоїть перед *han*."
+    },
+    {
+      "id": "se-accidental-24",
+      "type": "order",
+      "words": [
+        "No",
+        "se",
+        "me",
+        "ocurre",
+        "nada"
+      ],
+      "answer": [
+        "No se me ocurre nada"
+      ],
+      "hint": "Мені нічого не спадає на думку.",
+      "why": "*No* стоїть перед *se*, далі *me* і дієслово; *nada* після дієслова потребує *no* на початку."
+    }
+  ]
+}

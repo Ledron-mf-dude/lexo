@@ -40,7 +40,7 @@ tags: [da, weil, sodass, so … dass, falls, wenn, deshalb, оскільки, т
 
 Коли важливо, **наскільки** щось сильне, *so* переходить у головне речення до прикметника чи прислівника, а після коми лишається *dass*:
 
-- *Es war **so** kalt, **dass** der See gefroren war.* — Було так холодно, що озеро замерзло.
+- *Es war **so** kalt, **dass** der See zugefroren war.* — Було так холодно, що озеро замерзло.
 - *Er spricht **so** schnell, **dass** ich ihn nicht verstehe.* — Він говорить так швидко, що я його не розумію.
 - *Der Koffer ist **so** schwer, **dass** ich Hilfe brauche.* — Валіза така важка, що мені потрібна допомога.
 
@@ -94,4 +94,4 @@ tags: [da, weil, sodass, so … dass, falls, wenn, deshalb, оскільки, т
 - ✗ *Falls du hast Fragen, ruf mich an!* → ✓ *Falls du Fragen **hast**, ruf mich an!* / ***Wenn** du Fragen hast, ruf mich an!*
 - ✗ *Immer falls ich müde bin, trinke ich Kaffee.* → ✓ *Immer **wenn** ich müde bin, trinke ich Kaffee.*
 - ✗ *Er spricht so schnell, was ich ihn nicht verstehe.* → ✓ *Er spricht so schnell, **dass** ich ihn nicht verstehe.*
-- ✗ *Der Film war so langweilig, deshalb ich eingeschlafen bin.* → ✓ *Der Film war so langweilig, **dass** ich eingeschlafen bin.*
+- ✗ *Der Film war so langweilig, deshalb ich eingeschlafen bin.* → ✓ *Der Film war so langweilig, **dass** ich eingeschlafen bin.* / *Der Film war langweilig, **deshalb bin ich** eingeschlafen.*

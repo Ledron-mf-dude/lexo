@@ -91,8 +91,8 @@ Partizip II стоїть у кінці, як і в Perfekt: *Wir **hatten** das 
 - ✗ *Er war müde, weil er schlecht geschlafen war.* → ✓ *Er war müde, weil er schlecht geschlafen **hatte**.*
 - ✗ *Er kam nicht ins Haus, weil er hatte den Schlüssel vergessen.* → ✓ *Er kam nicht ins Haus, weil er den Schlüssel vergessen **hatte**.*
 - ✗ *Als ich anrief, war Lea schon gehen.* → ✓ *Als ich anrief, war Lea schon **gegangen**.*
-- ✗ *Wir hatten gebucht das Hotel schon im Mai.* → ✓ *Wir hatten das Hotel schon im Mai **gebucht**.* / *Das Hotel hatten wir schon im Mai **gebucht**.*
+- ✗ *Wir hatten gebucht das Hotel schon im Mai.* → ✓ *Wir hatten das Hotel schon im Mai **gebucht**.* / *Wir hatten schon im Mai das Hotel **gebucht**.* / *Das Hotel hatten wir schon im Mai **gebucht**.*
 - ✗ *Der Film hatte schon angefängt, als wir kamen.* → ✓ *Der Film hatte schon **angefangen**, als wir kamen.*
 - ✗ *Ich wusste nicht, dass sie war schon angekommen.* → ✓ *Ich wusste nicht, dass sie schon angekommen **war**.*
 - ✗ *Die Kinder hatte schon gegessen, als Oma kam.* → ✓ *Die Kinder **hatten** schon gegessen, als Oma kam.*
-- ✗ *Wir waren zu Hause geblieben, weil es hatte geregnet.* → ✓ *Wir waren zu Hause geblieben, weil es **geregnet hatte**.*
+- ✗ *Die Straße war nass, weil es hatte geregnet.* → ✓ *Die Straße war nass, weil es **geregnet hatte**.*

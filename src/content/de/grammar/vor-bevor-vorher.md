@@ -62,6 +62,6 @@ tags: [vor, bevor, vorher, nach, nachdem, nachher, danach, перед, перш 
 - ✗ *Bevor dem Essen wasche ich mir die Hände.* → ✓ ***Vor** dem Essen wasche ich mir die Hände.*
 - ✗ *Vor ich esse, wasche ich mir die Hände.* → ✓ ***Bevor** ich esse, wasche ich mir die Hände.*
 - ✗ *Nachdem der Arbeit gehe ich einkaufen.* → ✓ ***Nach** der Arbeit gehe ich einkaufen.*
-- ✗ *Wir essen zuerst. Nachdem sehen wir einen Film.* → ✓ *Wir essen zuerst. **Danach** sehen wir einen Film.* / *Wir essen zuerst. **Dann** sehen wir einen Film.*
-- ✗ *Ich komme um acht. Bevor muss ich noch einkaufen.* → ✓ *Ich komme um acht. **Vorher** muss ich noch einkaufen.*
+- ✗ *Wir essen zuerst. Nachdem sehen wir einen Film.* → ✓ *Wir essen zuerst. **Danach** sehen wir einen Film.* / *Wir essen zuerst. **Dann** sehen wir einen Film.* / *Wir essen zuerst. **Nachher** sehen wir einen Film.*
+- ✗ *Ich komme um acht. Bevor muss ich noch einkaufen.* → ✓ *Ich komme um acht. **Vorher** muss ich noch einkaufen.* / *Ich komme um acht. **Davor** muss ich noch einkaufen.*
 - ✗ *Nach den Kurs gehen wir ins Café.* → ✓ *Nach **dem** Kurs gehen wir ins Café.*

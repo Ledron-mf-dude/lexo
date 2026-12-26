@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "ser-estar-participle-1",
+      "type": "choice",
+      "q": "El ladrón ___ detenido anoche por dos policías.",
+      "options": [
+        "fue",
+        "está",
+        "ha",
+        "hubo"
+      ],
+      "answer": 0,
+      "why": "Подія з часом (*anoche*) і виконавцем (*por dos policías*) — *ser* + participio: *fue detenido*. *está* описало б стан зараз, а *ha detenido* означало б, що злодій сам когось затримав."
+    },
+    {
+      "id": "ser-estar-participle-2",
+      "type": "choice",
+      "q": "No podemos entrar: el museo ya ___ cerrado.",
+      "options": [
+        "es",
+        "está",
+        "tiene",
+        "hay"
+      ],
+      "answer": 1,
+      "why": "Важливий стан — музей не працює: *está cerrado*. *Ser* розповідало б про подію, а *hay* і *tiene* тут не поєднуються з participio."
+    },
+    {
+      "id": "ser-estar-participle-3",
+      "type": "choice",
+      "q": "Cuando llegamos, la mesa ya ___ puesta y pudimos cenar enseguida.",
+      "options": [
+        "era",
+        "había",
+        "estaba",
+        "fue"
+      ],
+      "answer": 2,
+      "why": "Ми побачили результат: стіл був уже накритий — *estaba puesta*. *fue puesta* назвало б саму дію, а *había* потребувало б незмінного *puesto*."
+    },
+    {
+      "id": "ser-estar-participle-4",
+      "type": "choice",
+      "q": "En este hospital ___ prohibido usar el móvil.",
+      "options": [
+        "hay",
+        "ha",
+        "tiene",
+        "está"
+      ],
+      "answer": 3,
+      "why": "«Заборонено» — стан: *está prohibido* + інфінітив. *Hay*, *ha* і *tiene* не поєднуються з *prohibido* в такому реченні."
+    },
+    {
+      "id": "ser-estar-participle-5",
+      "type": "choice",
+      "q": "Las entradas ya están ___.",
+      "options": [
+        "compradas",
+        "comprado",
+        "comprados",
+        "comprada"
+      ],
+      "answer": 0,
+      "why": "Після *estar* participio узгоджується: *las entradas* — жіночий рід, множина, отже *compradas*. Українське «куплено» не змінюється, тому легко помилитися."
+    },
+    {
+      "id": "ser-estar-participle-6",
+      "type": "choice",
+      "q": "Mi jefa ___ de viaje hasta el viernes.",
+      "options": [
+        "es",
+        "está",
+        "hay",
+        "tiene"
+      ],
+      "answer": 1,
+      "why": "«У подорожі» — тимчасовий стан: *estar de viaje*. *Ser de* говорило б про походження чи матеріал."
+    },
+    {
+      "id": "ser-estar-participle-7",
+      "type": "choice",
+      "q": "—¿A qué día estamos? —___ 5 de mayo.",
+      "options": [
+        "Somos a",
+        "Está en",
+        "Estamos a",
+        "Hay"
+      ],
+      "answer": 2,
+      "why": "Дату в розмові називають через *estar a*: *Estamos a 5 de mayo*. З *ser* кажуть без *a*: *Es 5 de mayo*."
+    },
+    {
+      "id": "ser-estar-participle-8",
+      "type": "choice",
+      "q": "Esta semana las fresas están ___ tres euros el kilo.",
+      "options": [
+        "de",
+        "por",
+        "con",
+        "a"
+      ],
+      "answer": 3,
+      "why": "Ціна, що змінюється, — *estar a*: *están a tres euros el kilo*. *Por tres euros* кажуть із *comprar*, а не з *estar*."
+    },
+    {
+      "id": "ser-estar-participle-9",
+      "type": "choice",
+      "q": "Los premios ___ entregados por la directora el viernes pasado.",
+      "options": [
+        "fueron",
+        "están",
+        "han",
+        "estarán"
+      ],
+      "answer": 0,
+      "why": "Є дата й виконавець (*por la directora*) — подія, тому *fueron entregados*. *están* описало б лише результат зараз."
+    },
+    {
+      "id": "ser-estar-participle-10",
+      "type": "choice",
+      "q": "Mi padre ___ muy orgulloso de mí porque he terminado la carrera.",
+      "options": [
+        "es",
+        "está",
+        "ha",
+        "tiene"
+      ],
+      "answer": 1,
+      "why": "«Пишатися кимось» — *estar orgulloso de*. *Es orgulloso* означає «він пихатий» — це риса характеру."
+    },
+    {
+      "id": "ser-estar-participle-11",
+      "type": "choice",
+      "q": "El accidente fue grave, pero el conductor ___ vivo.",
+      "options": [
+        "es",
+        "hay",
+        "está",
+        "tiene"
+      ],
+      "answer": 2,
+      "why": "«Живий» — *estar vivo*. *Ser vivo* описує вдачу: «жвавий, кмітливий»."
+    },
+    {
+      "id": "ser-estar-participle-12",
+      "type": "choice",
+      "q": "¡Qué morena ___! ¿Has estado de vacaciones en la playa?",
+      "options": [
+        "eres",
+        "tienes",
+        "haces",
+        "estás"
+      ],
+      "answer": 3,
+      "why": "Засмага після відпустки — зміна, яку видно зараз: *estás morena*. *Eres morena* — темноволоса або смаглява від природи."
+    },
+    {
+      "id": "ser-estar-participle-13",
+      "type": "choice",
+      "q": "Оберіть переклад: «Банк зачинено, приходьте завтра».",
+      "options": [
+        "El banco está cerrado, vuelva mañana.",
+        "El banco es cerrado, vuelva mañana.",
+        "El banco está cerrada, vuelva mañana.",
+        "El banco es cerrada, vuelva mañana."
+      ],
+      "answer": 0,
+      "why": "«Зачинено» — стан, тому *está*, а participio узгоджується з *el banco*: *cerrado*. *Es cerrado* цього стану не передає."
+    },
+    {
+      "id": "ser-estar-participle-14",
+      "type": "fill",
+      "q": "La fábrica ___ cerrada en 2010 por su dueño.",
+      "answer": [
+        "fue"
+      ],
+      "hint": "(ser чи estar? минуле)",
+      "why": "Рік і виконавець (*por su dueño*) вказують на подію: *fue cerrada*. *Estaba cerrada* означало б стан, а не дію."
+    },
+    {
+      "id": "ser-estar-participle-15",
+      "type": "fill",
+      "q": "Ayer fui al supermercado, pero ya ___ cerrado, así que volví a casa.",
+      "answer": [
+        "estaba"
+      ],
+      "hint": "(ser чи estar? минуле)",
+      "why": "Коли я прийшов, магазин уже не працював — стан у минулому: *estaba cerrado*."
+    },
+    {
+      "id": "ser-estar-participle-16",
+      "type": "fill",
+      "q": "La cena ya está ___ (hacer). ¡A la mesa!",
+      "answer": [
+        "hecha"
+      ],
+      "why": "Результат: *está* + participio від *hacer*, узгоджене з *la cena*: *hecha*."
+    },
+    {
+      "id": "ser-estar-participle-17",
+      "type": "fill",
+      "q": "Las cartas fueron ___ (escribir) por mi abuelo en 1950.",
+      "answer": [
+        "escritas"
+      ],
+      "why": "У пасиві з *ser* participio теж узгоджується: *las cartas* → *escritas*. *Escribir* має неправильне participio *escrito*."
+    },
+    {
+      "id": "ser-estar-participle-18",
+      "type": "fill",
+      "q": "En el autobús no había asientos y estuvimos ___ pie una hora.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Стояти» — *estar de pie*. Ця група висловів завжди має *de* без артикля: *de viaje, de pie, de vacaciones*."
+    },
+    {
+      "id": "ser-estar-participle-19",
+      "type": "fill",
+      "q": "Este verano mi primo está ___ camarero en un hotel de Málaga.",
+      "answer": [
+        "de",
+        "como"
+      ],
+      "hint": "(прийменник: тимчасова робота)",
+      "why": "Тимчасова робота — *estar de* + професія (можна й *como*). Постійну професію називають через *ser* без прийменника: *Es camarero*."
+    },
+    {
+      "id": "ser-estar-participle-20",
+      "type": "fill",
+      "q": "¡Qué calor! Hoy estamos ___ cuarenta grados.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "Температуру, як і дату чи ціну, називають через *estar a*: *estamos a cuarenta grados*."
+    },
+    {
+      "id": "ser-estar-participle-21",
+      "type": "order",
+      "words": [
+        "Está",
+        "prohibido",
+        "aparcar",
+        "en",
+        "esta",
+        "calle"
+      ],
+      "answer": [
+        "Está prohibido aparcar en esta calle",
+        "En esta calle está prohibido aparcar",
+        "Aparcar en esta calle está prohibido"
+      ],
+      "hint": "На цій вулиці заборонено паркуватися.",
+      "why": "«Заборонено» — *está prohibido*, далі інфінітив без прийменника. Місце можна винести на початок."
+    },
+    {
+      "id": "ser-estar-participle-22",
+      "type": "order",
+      "words": [
+        "El",
+        "puente",
+        "fue",
+        "construido",
+        "por",
+        "los",
+        "romanos"
+      ],
+      "answer": [
+        "El puente fue construido por los romanos"
+      ],
+      "hint": "Міст збудували римляни.",
+      "why": "Є виконавець — *por los romanos*, отже *fue construido*. Participio узгоджене з *el puente*."
+    },
+    {
+      "id": "ser-estar-participle-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "Pablo",
+        "está",
+        "de",
+        "buen",
+        "humor"
+      ],
+      "answer": [
+        "Hoy Pablo está de buen humor",
+        "Pablo está de buen humor hoy",
+        "Pablo hoy está de buen humor",
+        "Hoy está Pablo de buen humor"
+      ],
+      "hint": "Сьогодні Пабло в доброму настрої.",
+      "why": "Настрій — *estar de buen humor*, без артикля. *Hoy* може стояти на початку або далі."
+    },
+    {
+      "id": "ser-estar-participle-24",
+      "type": "order",
+      "words": [
+        "Mis",
+        "padres",
+        "están",
+        "orgullosos",
+        "de",
+        "mi",
+        "hermana"
+      ],
+      "answer": [
+        "Mis padres están orgullosos de mi hermana"
+      ],
+      "hint": "Мої батьки пишаються моєю сестрою.",
+      "why": "«Пишатися» — *estar orgulloso de*; прикметник узгоджений із *mis padres*: *orgullosos*."
+    }
+  ]
+}

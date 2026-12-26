@@ -76,7 +76,7 @@ tags: [indirekte Rede, Konjunktiv I, sei, habe, sagen, behaupten, laut, непр
 
 Про минуле кажуть *habe / sei* + Partizip II: *Er sagt, er **habe** den Brief **geschrieben**.* — Він каже, що написав листа.
 
-Джерело можна назвати й коротко: ***Laut** dem Wetterbericht regnet es morgen.* — Згідно з прогнозом… (*laut* + Dativ), ***nach Angaben** der Polizei* — за даними поліції. Дієслово тоді звичайне.
+Джерело можна назвати й коротко: ***Laut** dem Wetterbericht regnet es morgen.* — Згідно з прогнозом… (*laut* + Dativ, у письмовій мові й Genitiv), ***nach Angaben** der Polizei* — за даними поліції. Дієслово тоді звичайне.
 
 ## Як вибрати
 
@@ -106,4 +106,4 @@ tags: [indirekte Rede, Konjunktiv I, sei, habe, sagen, behaupten, laut, непр
 - ✗ *Der Arzt sagt, dass ich mehr schlafen.* → ✓ *Der Arzt sagt, dass ich mehr schlafen **soll**.* / *Der Arzt sagt, ich **soll** mehr schlafen.*
 - ✗ *Sie sagt, ich soll zu warten.* → ✓ *Sie sagt, ich soll **warten**.*
 - ✗ *Der Minister sagt, er seie zufrieden.* → ✓ *Der Minister sagt, er **sei** zufrieden.* / *Der Minister sagt, er **ist** zufrieden.*
-- ✗ *Laut den Wetterbericht regnet es morgen.* → ✓ *Laut **dem** Wetterbericht regnet es morgen.*
+- ✗ *Laut den Wetterbericht regnet es morgen.* → ✓ *Laut **dem** Wetterbericht regnet es morgen.* / *Laut Wetterbericht regnet es morgen.*

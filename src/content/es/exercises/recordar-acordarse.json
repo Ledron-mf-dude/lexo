@@ -1,0 +1,307 @@
+{
+  "questions": [
+    {
+      "id": "recordar-acordarse-1",
+      "type": "choice",
+      "q": "No ___ su nombre. ¿Era Carlos o Juan?",
+      "options": [
+        "recuerdo",
+        "acuerdo",
+        "me acuerdo",
+        "me recuerdo de"
+      ],
+      "answer": 0,
+      "why": "Після пропуску одразу річ, без *de*: *recuerdo su nombre*. *Me acuerdo* потребувало б *de su nombre*, *acuerdo* без *me* означає «домовляюся», а *me recuerdo de* змішує дві схеми."
+    },
+    {
+      "id": "recordar-acordarse-2",
+      "type": "choice",
+      "q": "¿___ de mí? Soy Lucía, de la escuela.",
+      "options": [
+        "Recuerdas",
+        "Te acuerdas",
+        "Te recuerdas",
+        "Acuerdas"
+      ],
+      "answer": 1,
+      "why": "Є *de*, тож потрібне зворотне *acordarse de*: *te acuerdas de mí*. *Recordar* — без *de*: *¿Me recuerdas?*"
+    },
+    {
+      "id": "recordar-acordarse-3",
+      "type": "choice",
+      "q": "Me acuerdo ___ que llovía mucho aquel día.",
+      "options": [
+        "a",
+        "en",
+        "de",
+        "con"
+      ],
+      "answer": 2,
+      "why": "*Acordarse* завжди з *de*, і перед *que* теж: *me acuerdo de que*. Інші прийменники з цим дієсловом не вживають."
+    },
+    {
+      "id": "recordar-acordarse-4",
+      "type": "choice",
+      "q": "___ que tengo que llamar al médico, por favor. Siempre me olvido.",
+      "options": [
+        "Acuérdame",
+        "Acuérdeme",
+        "Me acuerdo",
+        "Recuérdame"
+      ],
+      "answer": 3,
+      "why": "«Нагадай мені» — лише *recordar*: *recuérdame que*. *Acordarse* означає «пам'ятати самому», тому *acuérdame* чи *acuérdeme* в цьому значенні не кажуть."
+    },
+    {
+      "id": "recordar-acordarse-5",
+      "type": "choice",
+      "q": "Esta foto me ___ a mis vacaciones en Málaga.",
+      "options": [
+        "recuerda",
+        "acuerda",
+        "acuerdo",
+        "recuerdo de"
+      ],
+      "answer": 0,
+      "why": "«Нагадує мені» — *me recuerda a*. *Acordarse* так не вживають: воно говорить про того, хто згадує, а не про річ."
+    },
+    {
+      "id": "recordar-acordarse-6",
+      "type": "choice",
+      "q": "Мені треба сказати «Я забув купити молоко». Яке речення правильне?",
+      "options": [
+        "Olvidé de comprar leche.",
+        "Olvidé comprar leche.",
+        "Olvidé a comprar leche.",
+        "Me olvidé a comprar leche."
+      ],
+      "answer": 1,
+      "why": "*Olvidar* — одразу інфінітив, без *de*: *Olvidé comprar leche*. З *de* потрібен займенник: *Me olvidé de comprar leche*."
+    },
+    {
+      "id": "recordar-acordarse-7",
+      "type": "choice",
+      "q": "Mis abuelos siempre ___ de mi cumpleaños.",
+      "options": [
+        "acuerdan",
+        "recuerdan",
+        "se acuerdan",
+        "se recuerdan"
+      ],
+      "answer": 2,
+      "why": "Після пропуску *de*, тож *se acuerdan de*. *Recuerdan* стояло б без *de*: *recuerdan mi cumpleaños*."
+    },
+    {
+      "id": "recordar-acordarse-8",
+      "type": "choice",
+      "q": "Nosotros no ___ de la dirección.",
+      "options": [
+        "nos acuerdamos",
+        "recordamos",
+        "acordamos",
+        "nos acordamos"
+      ],
+      "answer": 3,
+      "why": "*Acordarse* з *nosotros* — *nos acordamos*, без зміни *o → ue*. *Recordamos* не поєднується з *de*, а *acordamos* без *nos* — «домовляємося»."
+    },
+    {
+      "id": "recordar-acordarse-9",
+      "type": "choice",
+      "q": "¿Qué significa «Acordamos la hora de la reunión»?",
+      "options": [
+        "Ми домовилися про час наради.",
+        "Ми пам'ятаємо час наради.",
+        "Ми забули час наради.",
+        "Нам нагадали час наради."
+      ],
+      "answer": 0,
+      "why": "*Acordar* без *se* — «домовитися». «Пам'ятаємо» було б *nos acordamos de la hora* або *recordamos la hora*."
+    },
+    {
+      "id": "recordar-acordarse-10",
+      "type": "choice",
+      "q": "Tu hermano me recuerda mucho ___ mi primo Juan: tienen los mismos ojos.",
+      "options": [
+        "de",
+        "a",
+        "en",
+        "por"
+      ],
+      "answer": 1,
+      "why": "«Нагадує мені когось» — *me recuerda a*. *De* належить до *acordarse de*."
+    },
+    {
+      "id": "recordar-acordarse-11",
+      "type": "choice",
+      "q": "Яке речення має те саме значення, що й «Recuerdo aquel viaje»?",
+      "options": [
+        "Me acuerdo aquel viaje.",
+        "Me recuerdo de aquel viaje.",
+        "Me acuerdo de aquel viaje.",
+        "Acuerdo aquel viaje."
+      ],
+      "answer": 2,
+      "why": "*Recordar algo* = *acordarse de algo*: потрібні і *me*, і *de*. Без *de* або без *me* речення неправильне."
+    },
+    {
+      "id": "recordar-acordarse-12",
+      "type": "choice",
+      "q": "Perdona, ___ de tu cumpleaños. ¡Felicidades!",
+      "options": [
+        "olvidé",
+        "se olvidé",
+        "me olvidó",
+        "me olvidé"
+      ],
+      "answer": 3,
+      "why": "Є *de* — потрібне *olvidarse*: *me olvidé de*. *Olvidé* вживають без *de*: *olvidé tu cumpleaños*."
+    },
+    {
+      "id": "recordar-acordarse-13",
+      "type": "fill",
+      "q": "¿Recuerdas ___ mi amiga Marta? La conociste en Bilbao.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Recordar* бере прямий додаток, а перед конкретною людиною стоїть особове *a*: *¿Recuerdas a mi amiga Marta?*"
+    },
+    {
+      "id": "recordar-acordarse-14",
+      "type": "fill",
+      "q": "Yo no me ___ (acordar) de nada.",
+      "answer": [
+        "acuerdo"
+      ],
+      "hint": "(presente)",
+      "why": "З *yo* під наголосом *o → ue*: *me acuerdo de*."
+    },
+    {
+      "id": "recordar-acordarse-15",
+      "type": "fill",
+      "q": "Yo ___ (recordar) muy bien mi primer día de trabajo.",
+      "answer": [
+        "recuerdo"
+      ],
+      "hint": "(presente)",
+      "why": "*Recordar* змінює *o → ue*: *recuerdo*. Ні *me*, ні *de* не потрібні."
+    },
+    {
+      "id": "recordar-acordarse-16",
+      "type": "fill",
+      "q": "¿Os acordáis ___ la profesora de Historia?",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Acordarse* завжди з *de*: *os acordáis de la profesora*."
+    },
+    {
+      "id": "recordar-acordarse-17",
+      "type": "fill",
+      "q": "Pablo, ¡no te olvides ___ cerrar la puerta!",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Olvidarse de* + інфінітив: є *te*, тож є і *de*."
+    },
+    {
+      "id": "recordar-acordarse-18",
+      "type": "fill",
+      "q": "Ana nunca ___ acuerda de mi nombre.",
+      "answer": [
+        "se"
+      ],
+      "hint": "(займенник)",
+      "why": "*Acordarse* зворотне: *Ana se acuerda de*. Без *se* дієслово означало б «домовлятися»."
+    },
+    {
+      "id": "recordar-acordarse-19",
+      "type": "fill",
+      "q": "___ (acordarse, tú) de llamar a la abuela. ¡Es su cumpleaños!",
+      "answer": [
+        "Acuérdate"
+      ],
+      "hint": "(наказ)",
+      "why": "Наказ до друга: *acuérdate de* + інфінітив «не забудь подзвонити». Займенник приєднується до дієслова."
+    },
+    {
+      "id": "recordar-acordarse-20",
+      "type": "fill",
+      "q": "Recuérdame que ___ (comprar, yo) pan.",
+      "answer": [
+        "compre"
+      ],
+      "hint": "(я маю купити)",
+      "why": "*Recuérdame que* — прохання, щоб дія відбулася, тому subjuntivo: *compre*."
+    },
+    {
+      "id": "recordar-acordarse-21",
+      "type": "order",
+      "words": [
+        "Me",
+        "acuerdo",
+        "mucho",
+        "de",
+        "ti"
+      ],
+      "answer": [
+        "Me acuerdo mucho de ti",
+        "Me acuerdo de ti mucho"
+      ],
+      "hint": "Я часто тебе згадую.",
+      "why": "*Acordarse de*: займенник *me* попереду, *de ti* після дієслова."
+    },
+    {
+      "id": "recordar-acordarse-22",
+      "type": "order",
+      "words": [
+        "No",
+        "recuerdo",
+        "dónde",
+        "vive",
+        "Ana"
+      ],
+      "answer": [
+        "No recuerdo dónde vive Ana"
+      ],
+      "hint": "Я не пам'ятаю, де живе Ана.",
+      "why": "*Recordar* без *me* і без *de*; у непрямому питанні дієслово стоїть перед підметом: *dónde vive Ana*."
+    },
+    {
+      "id": "recordar-acordarse-23",
+      "type": "order",
+      "words": [
+        "Esta",
+        "canción",
+        "me",
+        "recuerda",
+        "a",
+        "mi",
+        "abuela"
+      ],
+      "answer": [
+        "Esta canción me recuerda a mi abuela"
+      ],
+      "hint": "Ця пісня нагадує мені бабусю.",
+      "why": "«Нагадувати когось» — *recordar a*; *me* означає «мені»."
+    },
+    {
+      "id": "recordar-acordarse-24",
+      "type": "order",
+      "words": [
+        "Nos",
+        "olvidamos",
+        "de",
+        "comprar",
+        "pan"
+      ],
+      "answer": [
+        "Nos olvidamos de comprar pan"
+      ],
+      "hint": "Ми забули купити хліба.",
+      "why": "*Olvidarse de* + інфінітив: *nos* і *de* завжди разом."
+    }
+  ]
+}

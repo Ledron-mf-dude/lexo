@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "quizas-tal-vez-1",
+      "type": "choice",
+      "q": "A lo mejor Ana ___ enferma: hoy no ha venido a clase.",
+      "options": [
+        "está",
+        "esté",
+        "estar",
+        "estando"
+      ],
+      "answer": 0,
+      "why": "Після *a lo mejor* — завжди indicativo: *está*. *esté* було б після *puede que*."
+    },
+    {
+      "id": "quizas-tal-vez-2",
+      "type": "choice",
+      "q": "Puede que ___ esta tarde, así que lleva el paraguas.",
+      "options": [
+        "llueve",
+        "llueva",
+        "lloverá",
+        "llover"
+      ],
+      "answer": 1,
+      "why": "*Puede que* + завжди subjuntivo: *llueva*. Українською «буде дощ», але *lloverá* після *puede que* неможливе."
+    },
+    {
+      "id": "quizas-tal-vez-3",
+      "type": "choice",
+      "q": "Es posible que mis padres ___ el viernes.",
+      "options": [
+        "vienen",
+        "vendrán",
+        "vengan",
+        "venir"
+      ],
+      "answer": 2,
+      "why": "*Es posible que* вимагає subjuntivo: *vengan*. *vienen* і *vendrán* пасували б після *a lo mejor*."
+    },
+    {
+      "id": "quizas-tal-vez-4",
+      "type": "choice",
+      "q": "Seguro que Pablo ___ el examen: ha estudiado mucho.",
+      "options": [
+        "apruebe",
+        "aprobar",
+        "aprobando",
+        "aprueba"
+      ],
+      "answer": 3,
+      "why": "*Seguro que* — ви певні, тому indicativo: *aprueba* (можна й *aprobará*). *apruebe* — subjuntivo, він для сумніву."
+    },
+    {
+      "id": "quizas-tal-vez-5",
+      "type": "choice",
+      "q": "Marta viene mañana, ___.",
+      "options": [
+        "quizás",
+        "puede que",
+        "es posible que",
+        "seguro que"
+      ],
+      "answer": 0,
+      "why": "У кінці речення може стояти лише *quizás* (або *tal vez*). Вирази з *que* потребують продовження: *Puede que venga mañana*."
+    },
+    {
+      "id": "quizas-tal-vez-6",
+      "type": "choice",
+      "q": "Hay mucho tráfico. ___ lleguemos tarde.",
+      "options": [
+        "A lo mejor",
+        "Puede que",
+        "Seguro que",
+        "Creo que"
+      ],
+      "answer": 1,
+      "why": "*lleguemos* — subjuntivo, його вимагає *puede que*. Після *a lo mejor, seguro que, creo que* було б *llegamos* або *llegaremos*."
+    },
+    {
+      "id": "quizas-tal-vez-7",
+      "type": "choice",
+      "q": "___ tus amigos tienen razón.",
+      "options": [
+        "Puede que",
+        "Es posible que",
+        "A lo mejor",
+        "Ojalá"
+      ],
+      "answer": 2,
+      "why": "*tienen* — indicativo, отже, *a lo mejor*. *Puede que, es posible que* й *ojalá* вимагали б *tengan*."
+    },
+    {
+      "id": "quizas-tal-vez-8",
+      "type": "choice",
+      "q": "Як сказати «Може, Ана вдома»?",
+      "options": [
+        "Puede Ana está en casa.",
+        "Puede que Ana está en casa.",
+        "A lo mejor que Ana está en casa.",
+        "A lo mejor Ana está en casa."
+      ],
+      "answer": 3,
+      "why": "*A lo mejor* + indicativo, без *que*. *Puede* потребує *que* та subjuntivo: *Puede que Ana esté en casa*."
+    },
+    {
+      "id": "quizas-tal-vez-9",
+      "type": "choice",
+      "q": "Quizás Carlos ___ en el trabajo, pero no estoy segura.",
+      "options": [
+        "esté",
+        "estar",
+        "estés",
+        "estando"
+      ],
+      "answer": 0,
+      "why": "Після *quizás* добре звучить subjuntivo: *Carlos esté*. Правильне й *está*, трохи впевненіше; *estés* — форма «ти»."
+    },
+    {
+      "id": "quizas-tal-vez-10",
+      "type": "choice",
+      "q": "Es probable que la tienda ya ___ cerrada.",
+      "options": [
+        "está",
+        "esté",
+        "estará",
+        "estar"
+      ],
+      "answer": 1,
+      "why": "*Es probable que* + завжди subjuntivo: *esté*. А от після *probablemente* можливі обидва способи."
+    },
+    {
+      "id": "quizas-tal-vez-11",
+      "type": "choice",
+      "q": "Con esta lluvia el avión ___ salir más tarde.",
+      "options": [
+        "puede que",
+        "a lo mejor",
+        "puede",
+        "es posible que"
+      ],
+      "answer": 2,
+      "why": "Далі стоїть інфінітив *salir*, тому просто *puede*. *Puede que* й *es posible que* вимагали б *salga*, *a lo mejor* — *sale*."
+    },
+    {
+      "id": "quizas-tal-vez-12",
+      "type": "choice",
+      "q": "Todavía no lo sé. Puede que yo ___ a la fiesta.",
+      "options": [
+        "voy",
+        "iré",
+        "ir",
+        "vaya"
+      ],
+      "answer": 3,
+      "why": "*Puede que* + subjuntivo: від *ir* — *vaya*. *voy* і *iré* пасують після *a lo mejor*."
+    },
+    {
+      "id": "quizas-tal-vez-13",
+      "type": "choice",
+      "q": "У якому реченні мовець найбільш упевнений?",
+      "options": [
+        "Seguro que vienen.",
+        "A lo mejor vienen.",
+        "Quizás vengan.",
+        "Puede que vengan."
+      ],
+      "answer": 0,
+      "why": "*Seguro que* — «точно, я певен», тому й indicativo. *A lo mejor, quizás, puede que* означають лише «може»."
+    },
+    {
+      "id": "quizas-tal-vez-14",
+      "type": "fill",
+      "q": "Puede que Lucía ___ (tener) razón, no lo sé.",
+      "answer": [
+        "tenga"
+      ],
+      "why": "*Puede que* завжди з subjuntivo: *tenga*, від *tengo*."
+    },
+    {
+      "id": "quizas-tal-vez-15",
+      "type": "fill",
+      "q": "Es posible que hoy el museo ___ (abrir) más tarde.",
+      "answer": [
+        "abra"
+      ],
+      "why": "*Es posible que* + subjuntivo: дієслова на *-ir* отримують *a* — *abra*."
+    },
+    {
+      "id": "quizas-tal-vez-16",
+      "type": "fill",
+      "q": "No has comido nada hoy. ¡Seguro que ___ (tú, tener) hambre!",
+      "answer": [
+        "tienes"
+      ],
+      "why": "*Seguro que* + indicativo: *tienes*. Ви певні, тому subjuntivo не потрібний."
+    },
+    {
+      "id": "quizas-tal-vez-17",
+      "type": "fill",
+      "q": "Hace mucho frío. Puede que esta noche ___ (nevar).",
+      "answer": [
+        "nieve"
+      ],
+      "why": "*Puede que* + subjuntivo; *nevar* змінює голосну: *nieva → nieve*."
+    },
+    {
+      "id": "quizas-tal-vez-18",
+      "type": "fill",
+      "q": "A lo ___ nos vemos el sábado, pero no es seguro.",
+      "answer": [
+        "mejor"
+      ],
+      "hint": "(може)",
+      "why": "Сталий вираз *a lo mejor* — «може, можливо», після нього indicativo: *nos vemos*."
+    },
+    {
+      "id": "quizas-tal-vez-19",
+      "type": "fill",
+      "q": "Puede ___ haya un problema con el ordenador.",
+      "answer": [
+        "que"
+      ],
+      "why": "«Може, є проблема» — *puede que* + subjuntivo *haya*. Без *que* після *puede* стояв би інфінітив: *puede haber*."
+    },
+    {
+      "id": "quizas-tal-vez-20",
+      "type": "fill",
+      "q": "Es tarde y no hay taxis. Es probable que ___ (nosotros, llegar) tarde.",
+      "answer": [
+        "lleguemos"
+      ],
+      "why": "*Es probable que* + subjuntivo: *lleguemos*, з *gu* перед *e*."
+    },
+    {
+      "id": "quizas-tal-vez-21",
+      "type": "order",
+      "words": [
+        "A",
+        "lo",
+        "mejor",
+        "Pablo",
+        "está",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "A lo mejor Pablo está en casa",
+        "Pablo a lo mejor está en casa",
+        "A lo mejor está Pablo en casa",
+        "Pablo está en casa a lo mejor"
+      ],
+      "hint": "Може, Пабло вдома.",
+      "why": "*A lo mejor* + indicativo *está*. Найчастіше воно стоїть на початку й не бере *que*."
+    },
+    {
+      "id": "quizas-tal-vez-22",
+      "type": "order",
+      "words": [
+        "Puede",
+        "que",
+        "no",
+        "venga",
+        "nadie"
+      ],
+      "answer": [
+        "Puede que no venga nadie"
+      ],
+      "hint": "Може, ніхто не прийде.",
+      "why": "*Puede que* + subjuntivo *venga*. *Nadie* після дієслова вимагає *no* перед ним."
+    },
+    {
+      "id": "quizas-tal-vez-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "posible",
+        "que",
+        "llueva",
+        "esta",
+        "tarde"
+      ],
+      "answer": [
+        "Es posible que llueva esta tarde",
+        "Es posible que esta tarde llueva",
+        "Esta tarde es posible que llueva"
+      ],
+      "hint": "Можливо, сьогодні по обіді буде дощ.",
+      "why": "*Es posible que* + subjuntivo *llueva*, хоч українською «буде»."
+    },
+    {
+      "id": "quizas-tal-vez-24",
+      "type": "order",
+      "words": [
+        "Seguro",
+        "que",
+        "te",
+        "gusta",
+        "la",
+        "película"
+      ],
+      "answer": [
+        "Seguro que te gusta la película",
+        "Seguro que la película te gusta"
+      ],
+      "hint": "Тобі точно сподобається фільм.",
+      "why": "*Seguro que* + indicativo *gusta*; займенник *te* — перед дієсловом."
+    }
+  ]
+}

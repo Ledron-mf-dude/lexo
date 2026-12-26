@@ -98,7 +98,7 @@
       "options": [
         "Kannst du mir mal helfen?",
         "Mal kannst du mir helfen?",
-        "Kannst mal du mir helfen?",
+        "Mal du kannst mir helfen?",
         "Kannst du helfen mir mal?"
       ],
       "answer": 0,
@@ -137,7 +137,6 @@
       "q": "Ich habe ___ gesagt! Hast du es vergessen?",
       "options": [
         "es dir doch",
-        "doch dir es",
         "doch es dir",
         "dir doch es"
       ],
@@ -196,12 +195,12 @@
     {
       "id": "modal-particles-16",
       "type": "fill",
-      "q": "Zeig ___ dein neues Handy!",
+      "q": "Zeig mir ___ dein neues Handy!",
       "answer": [
         "mal"
       ],
       "hint": "(«покажи-но»; три літери)",
-      "why": "Українське «-но» в проханні — *mal*: *Zeig mal!* — «Покажи-но!»"
+      "why": "Українське «-но» в проханні — *mal*: *Zeig mir mal …!* — «Покажи-но мені…!» Частка стоїть після займенника *mir*."
     },
     {
       "id": "modal-particles-17",
@@ -210,7 +209,7 @@
       "answer": [
         "doch"
       ],
-      "hint": "(нагадуємо: «ти ж знаєш»; чотири літери)",
+      "hint": "(нагадуємо: «ти ж знаєш»; частка на d-)",
       "why": "Мовець заперечує співрозмовникові й нагадує про відоме: *doch*. Частка стоїть після займенника *es*."
     },
     {
@@ -230,9 +229,10 @@
       "answer": [
         "eben",
         "halt",
-        "nun mal"
+        "nun mal",
+        "nun einmal"
       ],
-      "hint": "(нічого не вдієш)",
+      "hint": "(нічого не вдієш; частка)",
       "why": "Примирення передають *eben* або *halt*: «Таке вже воно є». Так само кажуть і *nun mal*."
     },
     {

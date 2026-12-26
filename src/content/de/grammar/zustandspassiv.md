@@ -75,14 +75,14 @@ tags: [Zustandspassiv, Vorgangspassiv, sein, Partizip II, ist geöffnet, war ges
 | «Магазин уже зачинено» | *Das Geschäft **ist** schon **geschlossen**.* |
 | «Магазин був зачинений» | *Das Geschäft **war geschlossen**.* |
 
-Форми на «-но, -то» бувають двозначні: «зачинено» може означати і стан, і дію. Допомагають слова поруч: *schon, noch, seit* підказують стан, а *gerade, um acht, von Tom* — дію.
+Форми на «-но, -то» бувають двозначні: «зачинено» може означати і стан, і дію. Допомагають слова поруч: *schon, noch, seit* зазвичай підказують стан, а *gerade, um acht, von Tom* — дію.
 
 ## Як вибрати
 
 1. Хтось саме це робить або робить регулярно → *wird* + Partizip II.
 2. Дія позаду, важливо, як є тепер → *ist / sind* + Partizip II.
 3. Стан у минулому → *war / waren* + Partizip II.
-4. Є *seit gestern, schon den ganzen Tag* → стан, тобто *sein*.
+4. Є *seit gestern, schon den ganzen Tag* → зазвичай стан, тобто *sein*. А робота, яка ще триває, має *wird*: *Das Haus **wird** seit Mai **renoviert**.*
 5. Є *von* + людина → дія: *wird / wurde … von …*
 6. Подія в минулому («відчинили») → *wurde geöffnet* або *ist geöffnet worden*.
 
@@ -96,10 +96,10 @@ tags: [Zustandspassiv, Vorgangspassiv, sein, Partizip II, ist geöffnet, war ges
 
 ## Типові помилки
 
-- ✗ *Das Geschäft ist seit acht Uhr geöffnet worden.* → ✓ *Das Geschäft ist seit acht Uhr **geöffnet**.*
+- ✗ *Das Geschäft ist seit acht Uhr geöffnet worden.* → ✓ *Das Geschäft ist seit acht Uhr **geöffnet**.* / *Das Geschäft **hat** seit acht Uhr **geöffnet**.*
 - ✗ *Meine Schwester wird seit zwei Jahren verheiratet.* → ✓ *Meine Schwester **ist** seit zwei Jahren verheiratet.*
 - ✗ *Der Tisch am Fenster hat schon reserviert.* → ✓ *Der Tisch am Fenster **ist** schon reserviert.*
-- ✗ *Das Museum ist montags schließen.* → ✓ *Das Museum ist montags **geschlossen**.*
+- ✗ *Das Museum ist montags schließen.* → ✓ *Das Museum ist montags **geschlossen**.* / *Das Museum **hat** montags **geschlossen**.*
 - ✗ *Rauchen hier verboten ist.* → ✓ *Rauchen **ist** hier verboten.* / *Hier **ist** Rauchen verboten.*
 - ✗ *Gestern ist die Bibliothek den ganzen Tag geschlossen.* → ✓ *Gestern **war** die Bibliothek den ganzen Tag geschlossen.*
 - ✗ *Einen Moment, das Zimmer ist gerade von einer Kollegin geputzt.* → ✓ *Einen Moment, das Zimmer **wird** gerade von einer Kollegin geputzt.*

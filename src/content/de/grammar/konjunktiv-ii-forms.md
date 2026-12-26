@@ -44,7 +44,7 @@ tags: [Konjunktiv II, würde, wäre, hätte, könnte, müsste, käme, gäbe, wü
 
 ## Käme, ginge, gäbe, wüsste, bräuchte: ще кілька дієслів
 
-За тією самою схемою (Präteritum + Umlaut + *-e*) форму мають і неправильні дієслова. У розмові живуть лише найчастіші:
+За тією самою схемою (Präteritum + Umlaut + *-e*) форму мають і неправильні дієслова. У *ging* голосна *i* Umlaut не має, тому лише *-e*: *ginge*. А *bräuchte* — виняток: дієслово правильне, але Umlaut отримує. У розмові живуть лише найчастіші форми:
 
 | Інфінітив | Präteritum | Konjunktiv II |
 | --- | --- | --- |
@@ -99,7 +99,7 @@ tags: [Konjunktiv II, würde, wäre, hätte, könnte, müsste, käme, gäbe, wü
 - «Я **пішов би**» — не минулий час: *Ich **würde gehen***. Українське «би» стоїть із формою минулого, а німецьке *würde* — з інфінітивом.
 - «Це **було б** чудово» — *Das **wäre** toll*, а не *Das war toll*: Umlaut тут змінює зміст із «було» на «було б».
 - «Ми **могли б**» — *wir **könnten***; *wir konnten* — «ми могли» (в минулому).
-- «**Був би** час!» — німецькою час «мають»: *Ich **hätte** Zeit*, а не *wäre*.
+- «У мене **був би** час» — німецькою час «мають»: *Ich **hätte** Zeit*, а не *wäre*.
 - «Як щодо прогулянки?» — *Wie **wäre es mit** einem Spaziergang?*: не забудьте *es* і Dativ.
 
 ## Типові помилки
@@ -109,8 +109,8 @@ tags: [Konjunktiv II, würde, wäre, hätte, könnte, müsste, käme, gäbe, wü
 - ✗ *Er könntet uns morgen helfen.* → ✓ *Er **könnte** uns morgen helfen.*
 - ✗ *Es hätte besser, wenn du zu Hause bleibst.* → ✓ *Es **wäre** besser, wenn du zu Hause bleibst.* / *Es **wäre** besser, wenn du zu Hause bleiben würdest.*
 - ✗ *Wie wäre es mit einen Kaffee?* → ✓ *Wie wäre es mit **einem** Kaffee?*
-- ✗ *Hatten Sie morgen vielleicht Zeit für mich?* → ✓ ***Hätten** Sie morgen vielleicht Zeit für mich?*
+- ✗ *Hatten Sie morgen vielleicht Zeit für mich?* → ✓ ***Hätten** Sie morgen vielleicht Zeit für mich?* / ***Haben** Sie morgen vielleicht Zeit für mich?*
 - ✗ *Ich würde dir gern zu helfen.* → ✓ *Ich würde dir gern **helfen**.*
 - ✗ *Was würdest du an meiner Stelle machst?* → ✓ *Was würdest du an meiner Stelle **machen**?*
-- ✗ *Das war toll, wenn du morgen mitkommst.* → ✓ *Das **wäre** toll, wenn du morgen mitkommst.* / *Das **wäre** toll, wenn du morgen mitkommen würdest.*
+- ✗ *Das war toll, wenn du morgen mitkommst.* → ✓ *Das **wäre** toll, wenn du morgen mitkommst.* / *Das **wäre** toll, wenn du morgen mitkommen würdest.* / *Das **wäre** toll, wenn du morgen mitkämst.*
 - ✗ *Ich würde sagen, dass wir fangen jetzt an.* → ✓ *Ich würde sagen, dass wir jetzt **anfangen**.* / *Ich würde sagen, wir **fangen** jetzt an.*

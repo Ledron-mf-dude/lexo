@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "diminutives-1",
+      "type": "choice",
+      "q": "Viven en una ___ de madera cerca del bosque.",
+      "options": [
+        "casita",
+        "casuita",
+        "casito",
+        "casacita"
+      ],
+      "answer": 0,
+      "why": "*Casa* губить *-a* і дістає *-ita*: *casita*. Рід не змінюється, тому не *casito*."
+    },
+    {
+      "id": "diminutives-2",
+      "type": "choice",
+      "q": "¡Qué bonito es tu perro! ¿Cómo se llama este ___?",
+      "options": [
+        "perroito",
+        "perrito",
+        "perrocito",
+        "perrita"
+      ],
+      "answer": 1,
+      "why": "*Perro → perrito*: кінцеве *-o* зникає. *perrita* — про самку, а поруч стоять *bonito* й *este*."
+    },
+    {
+      "id": "diminutives-3",
+      "type": "choice",
+      "q": "—¿Más café? —Sí, pero solo un ___, por favor.",
+      "options": [
+        "pocito",
+        "poquecito",
+        "poquito",
+        "pocoito"
+      ],
+      "answer": 2,
+      "why": "Щоб зберегти звук [k], *c* змінюється на *qu*: *poco → poquito*. *Pocito* — це «криничка», від *pozo*."
+    },
+    {
+      "id": "diminutives-4",
+      "type": "choice",
+      "q": "¿Te apetece una ___ de té?",
+      "options": [
+        "tazita",
+        "taquita",
+        "tazacita",
+        "tacita"
+      ],
+      "answer": 3,
+      "why": "Перед *i* пишемо *c*, а не *z*: *taza → tacita*. *taquita* звучало б із [k]."
+    },
+    {
+      "id": "diminutives-5",
+      "type": "choice",
+      "q": "El niño juega en el parque con sus ___.",
+      "options": [
+        "amiguitos",
+        "amigitos",
+        "amigocitos",
+        "amiquitos"
+      ],
+      "answer": 0,
+      "why": "Щоб лишився звук [g], після *g* додаємо *u*: *amigo → amiguito*. *amigitos* читалося б із [х]."
+    },
+    {
+      "id": "diminutives-6",
+      "type": "choice",
+      "q": "Le he dado un beso en ___ a mi hija de dos meses.",
+      "options": [
+        "el manito",
+        "la manita",
+        "el manita",
+        "la manotita"
+      ],
+      "answer": 1,
+      "why": "*La mano* — жіночого роду, і зменшувальне слово рід зберігає: *la manita*. Закінчення *-o* тут оманливе."
+    },
+    {
+      "id": "diminutives-7",
+      "type": "choice",
+      "q": "En el jardín hay una ___ blanca.",
+      "options": [
+        "floreita",
+        "florcecita",
+        "florecita",
+        "florito"
+      ],
+      "answer": 2,
+      "why": "Односкладове *flor* дістає *-ecita*: *florecita*. У Латинській Америці кажуть і *florcita*, але решта варіантів неможлива."
+    },
+    {
+      "id": "diminutives-8",
+      "type": "choice",
+      "q": "Camarero, un ___ de queso, por favor.",
+      "options": [
+        "bolsillo",
+        "ventanilla",
+        "mesilla",
+        "bocadillo"
+      ],
+      "answer": 3,
+      "why": "*El bocadillo* — бутерброд, самостійне слово, а не зменшувальне. *Bolsillo* — кишеня, *ventanilla* — віконце, *mesilla* — столик."
+    },
+    {
+      "id": "diminutives-9",
+      "type": "choice",
+      "q": "Siempre llevo las llaves en el ___ del pantalón.",
+      "options": [
+        "bolsillo",
+        "bocadillo",
+        "cochecito",
+        "pasillo"
+      ],
+      "answer": 0,
+      "why": "Кишеня — *el bolsillo*. Хоч воно схоже на зменшувальне від *bolso*, це окреме слово; *pasillo* — коридор."
+    },
+    {
+      "id": "diminutives-10",
+      "type": "choice",
+      "q": "В офіційному листі: «Estimada señora García: Le envío ___ que me pidió».",
+      "options": [
+        "los documentitos",
+        "los documentos",
+        "los papelitos",
+        "las cositas"
+      ],
+      "answer": 1,
+      "why": "Зменшувальні слова — для розмови й близьких людей. У діловому листі доречне звичайне *los documentos*."
+    },
+    {
+      "id": "diminutives-11",
+      "type": "choice",
+      "q": "«¿Tiene un momentito?» Навіщо тут -ito?",
+      "options": [
+        "Щоб сказати, що момент дуже довгий.",
+        "Щоб показати, що мовець сердиться.",
+        "Щоб прохання звучало ввічливіше.",
+        "Бо momento — жіночого роду."
+      ],
+      "answer": 2,
+      "why": "*Momentito* пом'якшує прохання, як українське «хвилиночку». Суфікс тут не про розмір і не про рід."
+    },
+    {
+      "id": "diminutives-12",
+      "type": "choice",
+      "q": "«¡Qué golazo!» Що це означає?",
+      "options": [
+        "Який маленький гол!",
+        "Гол не зарахували!",
+        "Де був гол?",
+        "Який чудовий гол!"
+      ],
+      "answer": 3,
+      "why": "Суфікс *-azo* підсилює: *golazo* — надзвичайний гол. Це протилежність до *-ito*."
+    },
+    {
+      "id": "diminutives-13",
+      "type": "choice",
+      "q": "Es muy ___: solo tiene dieciséis años.",
+      "options": [
+        "jovencita",
+        "jovenita",
+        "joveneta",
+        "jovencitas"
+      ],
+      "answer": 0,
+      "why": "Після *-n* потрібне *-cita*: *joven → jovencita*. Множина *jovencitas* не узгоджується з *es*."
+    },
+    {
+      "id": "diminutives-14",
+      "type": "fill",
+      "q": "Hay un ___ (árbol → -ito) delante de mi casa.",
+      "answer": [
+        "arbolito"
+      ],
+      "hint": "(зменшувальне)",
+      "why": "Слово на *-l* просто приймає *-ito*: *arbolito*. Знак наголосу зникає, бо наголос тепер на передостанньому складі."
+    },
+    {
+      "id": "diminutives-15",
+      "type": "fill",
+      "q": "Mi ___ (abuela → -ita) hace el mejor gazpacho de Sevilla.",
+      "answer": [
+        "abuelita"
+      ],
+      "hint": "(зменшувальне)",
+      "why": "*Abuela* губить *-a*: *abuelita* — ніжне «бабуся»."
+    },
+    {
+      "id": "diminutives-16",
+      "type": "fill",
+      "q": "Vivo muy ___ (cerca → -ita) de la estación.",
+      "answer": [
+        "cerquita"
+      ],
+      "hint": "(зменшувальне)",
+      "why": "Прислівники теж мають зменшувальну форму; *c* перед *i* стає *qu*: *cerquita*."
+    },
+    {
+      "id": "diminutives-17",
+      "type": "fill",
+      "q": "En la cocina hemos visto un ___ (ratón → -cito).",
+      "answer": [
+        "ratoncito"
+      ],
+      "hint": "(зменшувальне)",
+      "why": "Після *-n* — *-cito*: *ratoncito*, уже без знака наголосу."
+    },
+    {
+      "id": "diminutives-18",
+      "type": "fill",
+      "q": "Habla más ___ (despacio → -ito), por favor.",
+      "answer": [
+        "despacito"
+      ],
+      "hint": "(зменшувальне)",
+      "why": "*Despacio → despacito*: «повільненько». Суфікс робить прохання м'якшим."
+    },
+    {
+      "id": "diminutives-19",
+      "type": "fill",
+      "q": "En el puerto hay un ___ (barco → -ito) azul.",
+      "answer": [
+        "barquito"
+      ],
+      "hint": "(зменшувальне)",
+      "why": "*Barco → barquito*: щоб зберегти звук [k], пишемо *qu*."
+    },
+    {
+      "id": "diminutives-20",
+      "type": "order",
+      "words": [
+        "Tomamos",
+        "un",
+        "cafecito",
+        "en",
+        "la",
+        "plaza"
+      ],
+      "answer": [
+        "Tomamos un cafecito en la plaza",
+        "En la plaza tomamos un cafecito",
+        "Tomamos en la plaza un cafecito"
+      ],
+      "hint": "Ми п'ємо кавусю на площі.",
+      "why": "*Café → cafecito*, рід чоловічий: *un cafecito*, хоч українська «кава» — жіночого роду."
+    },
+    {
+      "id": "diminutives-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermanito",
+        "tiene",
+        "tres",
+        "años"
+      ],
+      "answer": [
+        "Mi hermanito tiene tres años"
+      ],
+      "hint": "Моєму братикові три роки.",
+      "why": "*Hermano → hermanito*. Вік — через *tener*."
+    },
+    {
+      "id": "diminutives-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "esperas",
+        "un",
+        "momentito",
+        "por",
+        "favor"
+      ],
+      "answer": [
+        "Me esperas un momentito por favor",
+        "Por favor me esperas un momentito"
+      ],
+      "hint": "Зачекаєш мене хвилиночку, будь ласка?",
+      "why": "*Momentito* робить прохання ввічливішим; сам час очікування від цього не коротший."
+    },
+    {
+      "id": "diminutives-23",
+      "type": "order",
+      "words": [
+        "El",
+        "bebé",
+        "tiene",
+        "las",
+        "manitas",
+        "frías"
+      ],
+      "answer": [
+        "El bebé tiene las manitas frías",
+        "El bebé tiene frías las manitas"
+      ],
+      "hint": "У немовляти холодні рученята.",
+      "why": "*Las manos → las manitas*: рід жіночий, тому й *frías*."
+    }
+  ]
+}

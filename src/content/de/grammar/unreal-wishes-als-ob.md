@@ -18,7 +18,7 @@ Konjunktiv II потрібен не лише в умові. Ним зітхаю�
 - *Wenn ich **nur** besser Deutsch **könnte**!* — Якби я тільки краще знав німецьку!
 - *Wenn der Bus **doch** endlich **kommen würde**!* — Якби ж автобус нарешті приїхав!
 
-Без *doch* чи *nur* речення звучить незакінченим: слухач чекає на продовження *…, würde ich…* Частка зазвичай стоїть після підмета. У кінці ставимо знак оклику.
+Без *doch* чи *nur* речення звучить незакінченим: слухач чекає на продовження *…, würde ich…* Частка зазвичай стоїть після підмета-займенника (*wenn ich doch…*), а іменник може стояти й після неї: *Wenn doch der Bus endlich kommen würde!* У кінці ставимо знак оклику.
 
 ## Hätte ich doch mehr Zeit! — без wenn
 
@@ -47,7 +47,7 @@ Konjunktiv II потрібен не лише в умові. Ним зітхаю�
 | --- | --- |
 | so tun (удавати) | *Er **tut so, als ob** er alles **wüsste**.* |
 | so aussehen | *Es **sieht so aus, als ob** es gleich regnen **würde**.* |
-| sich benehmen (поводитися) | *Sie **benimmt sich, als ob** sie der Chef **wäre**.* |
+| sich benehmen (поводитися) | *Sie **benimmt sich, als ob** sie die Chefin **wäre**.* |
 | klingen (звучати) | *Du **klingst, als ob** du müde **wärst**.* |
 
 - *Die Kinder **tun so, als ob** sie **schlafen würden**.* — Діти вдають, ніби сплять.
@@ -95,5 +95,5 @@ Konjunktiv II потрібен не лише в умові. Ним зітхаю�
 - ✗ *Er tut so, als ob er wäre der Chef.* → ✓ *Er tut so, als ob er der Chef **wäre**.* / *Er tut so, **als wäre** er der Chef.*
 - ✗ *Sie spricht, als sie müde wäre.* → ✓ *Sie spricht, als **ob** sie müde wäre.* / *Sie spricht, als **wäre sie** müde.*
 - ✗ *Er benimmt sich, als ob wäre er allein.* → ✓ *Er benimmt sich, als **wäre er** allein.* / *Er benimmt sich, als ob er allein **wäre**.*
-- ✗ *Mein Bruder schwimmt als ob ein Fisch.* → ✓ *Mein Bruder schwimmt **wie** ein Fisch.*
+- ✗ *Mein Bruder schwimmt als ob ein Fisch.* → ✓ *Mein Bruder schwimmt **wie** ein Fisch.* / *Mein Bruder schwimmt, als ob **er** ein Fisch **wäre**.*
 - ✗ *Sie tut so, dass sie mich nicht kennen würde.* → ✓ *Sie tut so, **als ob** sie mich nicht kennen würde.* / *Sie tut so, **als würde** sie mich nicht kennen.*

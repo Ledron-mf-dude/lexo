@@ -1,0 +1,299 @@
+{
+  "questions": [
+    {
+      "id": "reported-commands-1",
+      "type": "choice",
+      "q": "«Ven a casa». → Mamá dice que ___ a casa.",
+      "options": [
+        "vengas",
+        "vienes",
+        "venir",
+        "ven"
+      ],
+      "answer": 0,
+      "why": "Мама просить, а не повідомляє: *que* + subjuntivo — *vengas*. *vienes* означало б «каже, що ти приходиш», а наказова форма *ven* після *que* не стоїть."
+    },
+    {
+      "id": "reported-commands-2",
+      "type": "choice",
+      "q": "«Ven a las ocho». → Ayer Ana me pidió que ___ a las ocho.",
+      "options": [
+        "vine",
+        "viniera",
+        "venía",
+        "vendría"
+      ],
+      "answer": 1,
+      "why": "Прохання в минулому (*pidió*) — imperfecto de subjuntivo: *viniera*. *vine* і *venía* — indicativo, а *vendría* пасує до переказу новини: *dijo que vendría*."
+    },
+    {
+      "id": "reported-commands-3",
+      "type": "choice",
+      "q": "«Beba más agua». → El médico me dijo ___ más agua.",
+      "options": [
+        "beber",
+        "para beber",
+        "que bebiera",
+        "que bebería"
+      ],
+      "answer": 2,
+      "why": "«Сказав пити» — *dijo que* + subjuntivo: *que bebiera*. Інфінітив після *decir* у цьому значенні не вживають, а *que bebería* передавало б новину про майбутнє, а не пораду."
+    },
+    {
+      "id": "reported-commands-4",
+      "type": "choice",
+      "q": "Marta está en el tren. Dice que ___ a las nueve en punto, si no hay retrasos.",
+      "options": [
+        "llegue",
+        "llegara",
+        "llegar",
+        "llega"
+      ],
+      "answer": 3,
+      "why": "Марта повідомляє, коли приїде, і нікого ні про що не просить, тому indicativo: *llega*. Subjuntivo *llegue* після *dice que* означало б прохання («щоб хтось приїхав»)."
+    },
+    {
+      "id": "reported-commands-5",
+      "type": "choice",
+      "q": "«No toquéis nada». → El guía nos pide que no ___ nada.",
+      "options": [
+        "toquemos",
+        "tocamos",
+        "tocad",
+        "tocar"
+      ],
+      "answer": 0,
+      "why": "Заборона в переказі — *que no* + subjuntivo: *toquemos*. *tocamos* — indicativo; письмо змінюється, *c → qu*."
+    },
+    {
+      "id": "reported-commands-6",
+      "type": "choice",
+      "q": "Pablo no tenía coche y me ___ que lo llevara al aeropuerto.",
+      "options": [
+        "preguntó",
+        "pidió",
+        "supo",
+        "contestó"
+      ],
+      "answer": 1,
+      "why": "Це прохання — *pedir que* + subjuntivo. *preguntar* — «ставити запитання», після нього *si* або питальне слово, а не *que lo llevara*."
+    },
+    {
+      "id": "reported-commands-7",
+      "type": "choice",
+      "q": "«Dámelo». → Mi hermano quiere el libro y me dice que ___ dé.",
+      "options": [
+        "me lo",
+        "le lo",
+        "se lo",
+        "lo se"
+      ],
+      "answer": 2,
+      "why": "«Мені» брата для мене — «йому», тобто *le*, а перед *lo* воно стає *se*: *que se lo dé*. *le lo* іспанською неможливе, *lo se* — неправильний порядок."
+    },
+    {
+      "id": "reported-commands-8",
+      "type": "choice",
+      "q": "Mis padres me aconsejaron que ___ otro trabajo.",
+      "options": [
+        "buscaba",
+        "buscaría",
+        "busqué",
+        "buscara"
+      ],
+      "answer": 3,
+      "why": "*Aconsejar que* впливає на чиюсь дію, тому subjuntivo; порада пролунала в минулому — *buscara*. Можна й *me aconsejaron buscar*, але без *que*."
+    },
+    {
+      "id": "reported-commands-9",
+      "type": "choice",
+      "q": "Оберіть переклад: «Скажи Хуанові, щоб він мені зателефонував».",
+      "options": [
+        "Dile a Juan que me llame.",
+        "Dile a Juan que me llama.",
+        "Dile a Juan para que me llame.",
+        "Dile a Juan llamarme."
+      ],
+      "answer": 0,
+      "why": "«Щоб» після «скажи» — просто *que*, а далі subjuntivo: *que me llame*. *me llama* — новина («що він мені телефонує»), *para que* і інфінітив тут не вживають."
+    },
+    {
+      "id": "reported-commands-10",
+      "type": "choice",
+      "q": "Оберіть переклад: «Сусіди попросили нас не шуміти».",
+      "options": [
+        "Los vecinos nos pidieron que no hacíamos ruido.",
+        "Los vecinos nos pidieron que no hiciéramos ruido.",
+        "Los vecinos nos preguntaron que no hiciéramos ruido.",
+        "Los vecinos nos pidieron que no haríamos ruido."
+      ],
+      "answer": 1,
+      "why": "*Pedir que* + subjuntivo, а після *pidieron* — *hiciéramos*. *hacíamos* і *haríamos* — indicativo та condicional, *preguntar* — «запитувати»."
+    },
+    {
+      "id": "reported-commands-11",
+      "type": "choice",
+      "q": "«Siéntate». → La profesora me dice que ___.",
+      "options": [
+        "siéntame",
+        "me siento",
+        "me siente",
+        "sentarme"
+      ],
+      "answer": 2,
+      "why": "У переказі це вже не наказова форма, тому займенник іде вперед: *que me siente*. *me siento* — indicativo («я сідаю»), і прохання воно не передає."
+    },
+    {
+      "id": "reported-commands-12",
+      "type": "choice",
+      "q": "Оберіть речення, де Ана просить вас зачекати.",
+      "options": [
+        "Ana dice que espera.",
+        "Ana dice que esperas.",
+        "Ana dice que va a esperar.",
+        "Ana dice que esperes."
+      ],
+      "answer": 3,
+      "why": "*Que esperes* — subjuntivo, отже прохання: «каже, щоб ти зачекав». З indicativo (*espera, esperas, va a esperar*) Ана лише повідомляє про очікування."
+    },
+    {
+      "id": "reported-commands-13",
+      "type": "fill",
+      "q": "«Compra pan». → Mi madre dice que ___ (comprar, yo) pan.",
+      "answer": [
+        "compre"
+      ],
+      "why": "Прохання після *dice* — presente de subjuntivo: *compre*. *Compro* означало б новину."
+    },
+    {
+      "id": "reported-commands-14",
+      "type": "fill",
+      "q": "«Ten cuidado». → Al salir de casa, mi padre me dijo que ___ (tener) cuidado, y lo tuve.",
+      "answer": [
+        "tuviera",
+        "tuviese"
+      ],
+      "why": "*Dijo* у минулому й прохання — imperfecto de subjuntivo: *tuviera*. Форма *tuviese* рівноцінна."
+    },
+    {
+      "id": "reported-commands-15",
+      "type": "fill",
+      "q": "«No llegues tarde». → El lunes pasado mi jefa me pidió que no ___ (llegar) tarde al día siguiente.",
+      "answer": [
+        "llegara",
+        "llegase"
+      ],
+      "why": "Заборона після *pidió* — *que no* + *llegara*. Усе вже в минулому, тож presente *llegue* не підходить."
+    },
+    {
+      "id": "reported-commands-16",
+      "type": "fill",
+      "q": "«Haced los deberes». → Ayer el profesor nos dijo que ___ (hacer) los deberes para hoy.",
+      "answer": [
+        "hiciéramos",
+        "hiciésemos",
+        "hagamos"
+      ],
+      "why": "Наказ у минулому — *hiciéramos* (основа *hicier-*). Оскільки завдання на сьогодні ще чинне, *hagamos* теж можливе."
+    },
+    {
+      "id": "reported-commands-17",
+      "type": "fill",
+      "q": "Lucía me ha pedido que la ___ (ayudar) con la mudanza.",
+      "answer": [
+        "ayude",
+        "ayudara",
+        "ayudase"
+      ],
+      "why": "Прохання: *pedir que* + subjuntivo. Після perfecto *ha pedido* звичайна форма — *ayude*, але *ayudara* теж правильна."
+    },
+    {
+      "id": "reported-commands-18",
+      "type": "fill",
+      "q": "Siempre me dice que ___ (ir, yo) más despacio cuando conduzco.",
+      "answer": [
+        "vaya"
+      ],
+      "why": "«Каже, щоб я їхав повільніше» — прохання, тому subjuntivo від *ir*: *vaya*."
+    },
+    {
+      "id": "reported-commands-19",
+      "type": "fill",
+      "q": "Ana dice que mañana no ___ (poder, ella) venir porque tiene un examen.",
+      "answer": [
+        "puede",
+        "podrá"
+      ],
+      "why": "Тут Ана не просить, а повідомляє, чому не прийде: indicativo — *puede* або *podrá*. Subjuntivo *pueda* після *dice que* тут не вживають."
+    },
+    {
+      "id": "reported-commands-20",
+      "type": "order",
+      "words": [
+        "Dice",
+        "que",
+        "no",
+        "lo",
+        "toques"
+      ],
+      "answer": [
+        "Dice que no lo toques"
+      ],
+      "hint": "Він каже, щоб ти цього не чіпав.",
+      "why": "Заборона: *que no* + subjuntivo. Займенник *lo* стоїть перед дієсловом, після *no*."
+    },
+    {
+      "id": "reported-commands-21",
+      "type": "order",
+      "words": [
+        "Me",
+        "pidió",
+        "que",
+        "cerrara",
+        "la",
+        "ventana"
+      ],
+      "answer": [
+        "Me pidió que cerrara la ventana"
+      ],
+      "hint": "Вона попросила мене зачинити вікно.",
+      "why": "Українське «попросила зачинити» — *pidió que* + *cerrara*: з'являється *que*, а інфінітив стає subjuntivo."
+    },
+    {
+      "id": "reported-commands-22",
+      "type": "order",
+      "words": [
+        "Dile",
+        "a",
+        "Pablo",
+        "que",
+        "venga",
+        "pronto"
+      ],
+      "answer": [
+        "Dile a Pablo que venga pronto"
+      ],
+      "hint": "Скажи Пабло, щоб він прийшов швидше.",
+      "why": "*Dile* + *que* + subjuntivo *venga*. *Le* і *a Pablo* називають ту саму людину, і це нормально."
+    },
+    {
+      "id": "reported-commands-23",
+      "type": "order",
+      "words": [
+        "La",
+        "policía",
+        "nos",
+        "ordenó",
+        "que",
+        "saliéramos",
+        "del",
+        "edificio"
+      ],
+      "answer": [
+        "La policía nos ordenó que saliéramos del edificio"
+      ],
+      "hint": "Поліція наказала нам вийти з будівлі.",
+      "why": "*Ordenar que* у минулому — imperfecto de subjuntivo: *saliéramos*. Перед *que* немає ні *de*, ні *para*."
+    }
+  ]
+}

@@ -81,7 +81,7 @@ tags: [obwohl, trotzdem, aber, Konzessivsatz, хоча, незважаючи н�
 
 - «**Хоча** він хворий, **але** працює» — *Obwohl er krank ist, **arbeitet** er*: «але» не перекладаємо.
 - «Хоча йде дощ, **ми йдемо**…» — *Obwohl es regnet, **gehen wir** …*: дієслово перед підметом.
-- «Попри те що дорого, я купив» — *Ich habe es gekauft, **obwohl** es teuer war*: «попри те що» — одне слово.
+- «Я купив це, **попри те що** було дорого» — *Ich habe es gekauft, **obwohl** es teuer war*: «попри те що» — одне слово.
 - «Він хворий, **та все одно** працює» — *Er ist krank, **trotzdem** arbeitet er*, а не *obwohl arbeitet er*.
 - «Приходь **хоча б** на годину» — це не *obwohl*, а *wenigstens*: *Komm **wenigstens** für eine Stunde!*
 
@@ -91,7 +91,7 @@ tags: [obwohl, trotzdem, aber, Konzessivsatz, хоча, незважаючи н�
 - ✗ *Obwohl er krank ist, aber er arbeitet.* → ✓ *Obwohl er krank ist, **arbeitet er**.* / *Er ist krank, **aber** er arbeitet.*
 - ✗ *Obwohl es regnet, wir gehen spazieren.* → ✓ *Obwohl es regnet, **gehen wir** spazieren.* / *Wir gehen spazieren, **obwohl** es regnet.*
 - ✗ *Er ist müde, obwohl geht er nicht ins Bett.* → ✓ *Er ist müde, **trotzdem** geht er nicht ins Bett.* / *Er geht nicht ins Bett, **obwohl** er müde ist.*
-- ✗ *Tom kauft das Handy, trotzdem es teuer ist.* → ✓ *Tom kauft das Handy, **obwohl** es teuer ist.*
+- ✗ *Tom kauft das Handy, trotzdem es teuer ist.* → ✓ *Tom kauft das Handy, **obwohl** es teuer ist.* / *Das Handy ist teuer, **trotzdem** kauft Tom es.*
 - ✗ *Sie kam zu spät, obwohl sie war früh aufgestanden.* → ✓ *Sie kam zu spät, obwohl sie früh aufgestanden **war**.*
 - ✗ *Obwohl ich habe wenig Zeit, helfe ich dir.* → ✓ *Obwohl ich wenig Zeit **habe**, helfe ich dir.* / *Ich helfe dir, obwohl ich wenig Zeit **habe**.*
 - ✗ *Obwohl des Regens gehen wir spazieren.* → ✓ ***Trotz** des Regens gehen wir spazieren.* / *Obwohl **es regnet**, gehen wir spazieren.*

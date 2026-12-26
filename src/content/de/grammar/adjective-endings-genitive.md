@@ -105,7 +105,7 @@ tags: [Adjektivdeklination, Genitiv, Komparativ, Superlativ, des neuen, kalten W
 ## Типові помилки
 
 - ✗ *Die Farbe des neues Autos gefällt mir.* → ✓ *Die Farbe des **neuen** Autos gefällt mir.*
-- ✗ *Wir gehen trotz schlechtes Wetters spazieren.* → ✓ *Wir gehen trotz **schlechten** Wetters spazieren.*
+- ✗ *Wir gehen trotz schlechtes Wetters spazieren.* → ✓ *Wir gehen trotz **schlechten** Wetters spazieren.* / *Wir gehen trotz **des schlechten** Wetters spazieren.*
 - ✗ *Das ist die Meinung viele junge Leute.* → ✓ *Das ist die Meinung **vieler junger** Leute.* / *Das ist die Meinung **von vielen jungen** Leuten.*
 - ✗ *Sie haben ein schönes alte Haus gekauft.* → ✓ *Sie haben ein schönes **altes** Haus gekauft.*
 - ✗ *Wir fahren mit einem größerem Auto.* → ✓ *Wir fahren mit einem **größeren** Auto.*

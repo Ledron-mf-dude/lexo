@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "sabia-supe-1",
+      "type": "choice",
+      "q": "Yo no tenía ni idea de la boda. Lo ___ ayer, cuando me llamó Ana.",
+      "options": [
+        "supe",
+        "sabía",
+        "sé",
+        "sabré"
+      ],
+      "answer": 0,
+      "hint": "(boda — весілля)",
+      "why": "Мить, коли я дізнався, — indefinido: *supe*. *sabía* означало б, що я знав це ще до дзвінка, а я не мав про весілля жодного уявлення; *sé* й *sabré* — не минуле."
+    },
+    {
+      "id": "sabia-supe-2",
+      "type": "choice",
+      "q": "No te llamé ayer porque no ___ tu número.",
+      "options": [
+        "supe",
+        "sabía",
+        "he sabido",
+        "sabré"
+      ],
+      "answer": 1,
+      "why": "Незнання — стан, причина, чому я не подзвонив: *no sabía*. *supe* — «дізнався», а йдеться не про мить; *he sabido* й *sabré* до вчорашнього стану не пасують."
+    },
+    {
+      "id": "sabia-supe-3",
+      "type": "choice",
+      "q": "___ a mi mujer en la universidad, en 2008. Un amigo nos presentó.",
+      "options": [
+        "Conocía",
+        "Conozco",
+        "Conocí",
+        "He conocido"
+      ],
+      "answer": 2,
+      "why": "«Познайомився» — *conocí*: одна подія з датою. *conocía* — вже був знайомий, тоді б нас не знайомили; *he conocido* не поєднується з *en 2008*."
+    },
+    {
+      "id": "sabia-supe-4",
+      "type": "choice",
+      "q": "Nadie nos presentó en la fiesta: yo ya ___ a Marta del trabajo.",
+      "options": [
+        "conocí",
+        "conoceré",
+        "conozca",
+        "conocía"
+      ],
+      "answer": 3,
+      "why": "Ми вже були знайомі до вечірки — стан: *ya conocía*. *conocí* — «познайомився», *conoceré* — майбутнє, *conozca* — subjuntivo."
+    },
+    {
+      "id": "sabia-supe-5",
+      "type": "choice",
+      "q": "«Le pedí ayuda, pero Pablo no quiso ayudarme». Що зробив Пабло?",
+      "options": [
+        "Відмовився допомогти.",
+        "Не хотів, але зрештою допоміг.",
+        "Допоміг, бо мусив.",
+        "Хотів допомогти, але не встиг."
+      ],
+      "answer": 0,
+      "why": "*No quiso* — результат відомий: він відмовився. *No quería* описувало б лише небажання, а чим скінчилося, було б невідомо."
+    },
+    {
+      "id": "sabia-supe-6",
+      "type": "choice",
+      "q": "«Ayer no pude abrir la puerta». Що сталося?",
+      "options": [
+        "Я не хотів відчиняти двері.",
+        "Я пробував відчинити двері, але не вдалося.",
+        "Я не пробував, бо було заборонено.",
+        "Я довго не міг, але зрештою відчинив."
+      ],
+      "answer": 1,
+      "why": "*No pude* — спроба без успіху: «не вдалося». Небажання було б *no quise*, а успіх після спроб — *al final pude*."
+    },
+    {
+      "id": "sabia-supe-7",
+      "type": "choice",
+      "q": "Anoche perdimos el último autobús y ___ volver a pie. Llegamos a casa a las tres.",
+      "options": [
+        "tenemos que",
+        "hemos tenido que",
+        "tuvimos que",
+        "tendremos que"
+      ],
+      "answer": 2,
+      "why": "Нам довелося, і ми справді пішли пішки — *tuvimos que*. *hemos tenido que* не поєднується з *anoche*, решта — не минуле."
+    },
+    {
+      "id": "sabia-supe-8",
+      "type": "choice",
+      "q": "«Ayer tenía que llamar al médico». Що ми знаємо?",
+      "options": [
+        "Я точно подзвонив, бо довелося.",
+        "Я подзвонив, але лікар не відповів.",
+        "Мені заборонили дзвонити.",
+        "Я мав подзвонити, але чи подзвонив, невідомо."
+      ],
+      "answer": 3,
+      "why": "*Tenía que* називає лише обов'язок. Якби я подзвонив, бо мусив, було б *tuve que llamar*."
+    },
+    {
+      "id": "sabia-supe-9",
+      "type": "choice",
+      "q": "Estaba en el metro y de repente ___ una idea, así que la apunté en el móvil.",
+      "options": [
+        "tuve",
+        "tenía",
+        "tengo",
+        "tendré"
+      ],
+      "answer": 0,
+      "why": "Ідея виникла раптово — подія: *tuve una idea*. *tenía* означало б, що вона вже була; *tengo* й *tendré* — не минуле."
+    },
+    {
+      "id": "sabia-supe-10",
+      "type": "choice",
+      "q": "Cuando ___ diez años, mi familia vivía en Bilbao.",
+      "options": [
+        "tuve",
+        "tenía",
+        "tengo",
+        "tendré"
+      ],
+      "answer": 1,
+      "hint": "(yo)",
+      "why": "Вік у минулому — тло події: *tenía diez años*. *tuve* з віком у такому реченні не вживають."
+    },
+    {
+      "id": "sabia-supe-11",
+      "type": "choice",
+      "q": "Mi abuelo ___ tres idiomas: siempre hablaba en francés con sus vecinos.",
+      "options": [
+        "supo",
+        "sabrá",
+        "sabía",
+        "sepa"
+      ],
+      "answer": 2,
+      "why": "Уміння — стан, поруч звичка *siempre hablaba*: *sabía*. *supo* — «дізнався», *sabrá* — майбутнє, *sepa* — subjuntivo."
+    },
+    {
+      "id": "sabia-supe-12",
+      "type": "choice",
+      "q": "Estuve una hora con el ordenador y al final ___ arreglarlo. ¡Ya funciona!",
+      "options": [
+        "podía",
+        "puedo",
+        "podré",
+        "pude"
+      ],
+      "answer": 3,
+      "hint": "(arreglar — полагодити)",
+      "why": "*Al final* і *ya funciona* показують результат: вдалося — *pude*. *podía* називало б лише змогу, без результату; *puedo* й *podré* — не минуле."
+    },
+    {
+      "id": "sabia-supe-13",
+      "type": "choice",
+      "q": "Як сказати «Я познайомився з Аною в Севільї»?",
+      "options": [
+        "Conocí a Ana en Sevilla.",
+        "Conocía a Ana en Sevilla.",
+        "Supe a Ana en Sevilla.",
+        "Conocí con Ana en Sevilla."
+      ],
+      "answer": 0,
+      "why": "«Познайомитися» — *conocer* в indefinido з особовим *a*: *conocí a Ana*. *conocía* — «був знайомий», *saber* не вживають про знайомство з людьми, а *con* — калька з української."
+    },
+    {
+      "id": "sabia-supe-14",
+      "type": "fill",
+      "q": "—¿Cuándo ___ (tú, conocer) a Lucía? —El verano pasado, en la playa.",
+      "answer": [
+        "conociste"
+      ],
+      "why": "Відповідь називає мить знайомства, *el verano pasado*: indefinido *conociste* — «познайомився»."
+    },
+    {
+      "id": "sabia-supe-15",
+      "type": "fill",
+      "q": "¡Estabas enferma! Yo no lo ___ (saber). ¿Por qué no me lo dijiste?",
+      "answer": [
+        "sabía"
+      ],
+      "why": "«Я не знав» — стан, що тривав дотепер: *no lo sabía*. *no lo supe* означало б «не дізнався»."
+    },
+    {
+      "id": "sabia-supe-16",
+      "type": "fill",
+      "q": "Ayer ___ (yo, saber) por el periódico que van a cerrar el museo.",
+      "answer": [
+        "supe"
+      ],
+      "hint": "(дізнатися)",
+      "why": "*Por el periódico* — джерело новини, *ayer* — мить: «дізнався» — *supe*."
+    },
+    {
+      "id": "sabia-supe-17",
+      "type": "fill",
+      "q": "Anoche perdí las llaves y ___ (yo, tener) que dormir en casa de un amigo.",
+      "answer": [
+        "tuve"
+      ],
+      "hint": "(довелося)",
+      "why": "Мені довелося, і я справді там ночував: *tuve que*."
+    },
+    {
+      "id": "sabia-supe-18",
+      "type": "fill",
+      "q": "De niño, mi hermano ___ (querer) ser piloto, pero ahora es cocinero.",
+      "answer": [
+        "quería",
+        "quiso"
+      ],
+      "why": "Дитяча мрія — стан: *quería*. *quiso* теж можливе, якщо дивитися на неї як на завершений етап."
+    },
+    {
+      "id": "sabia-supe-19",
+      "type": "fill",
+      "q": "Ayer llamé a Juan cinco veces, pero no ___ (yo, poder) hablar con él: tenía el móvil apagado.",
+      "answer": [
+        "pude"
+      ],
+      "hint": "(не вдалося)",
+      "why": "Пробував, але не вдалося — *no pude*. П'ять спроб показують, що результат відомий."
+    },
+    {
+      "id": "sabia-supe-20",
+      "type": "fill",
+      "q": "Le ofrecimos un café, pero la señora García no ___ (querer) y se fue enseguida.",
+      "answer": [
+        "quiso"
+      ],
+      "hint": "(відмовилася)",
+      "why": "Вона відмовилася — *no quiso*: рішення в певну мить, після якого йде наступна подія *se fue*."
+    },
+    {
+      "id": "sabia-supe-21",
+      "type": "order",
+      "words": [
+        "Conocí",
+        "a",
+        "mi",
+        "novio",
+        "en",
+        "un",
+        "viaje"
+      ],
+      "answer": [
+        "Conocí a mi novio en un viaje",
+        "En un viaje conocí a mi novio",
+        "Conocí en un viaje a mi novio"
+      ],
+      "hint": "Я познайомилася зі своїм хлопцем у подорожі.",
+      "why": "«Познайомилася» — *conocí* + особове *a*. Місце може стояти на початку або далі."
+    },
+    {
+      "id": "sabia-supe-22",
+      "type": "order",
+      "words": [
+        "Yo",
+        "ya",
+        "sabía",
+        "la",
+        "verdad"
+      ],
+      "answer": [
+        "Yo ya sabía la verdad",
+        "Yo sabía ya la verdad"
+      ],
+      "hint": "Я вже знав правду.",
+      "why": "«Знав» — стан: *sabía*. *Ya* зазвичай стоїть перед дієсловом."
+    },
+    {
+      "id": "sabia-supe-23",
+      "type": "order",
+      "words": [
+        "Al",
+        "final",
+        "no",
+        "pudimos",
+        "comprar",
+        "las",
+        "entradas"
+      ],
+      "answer": [
+        "Al final no pudimos comprar las entradas",
+        "No pudimos comprar las entradas al final"
+      ],
+      "hint": "Зрештою нам не вдалося купити квитки.",
+      "why": "«Не вдалося» — *no pudimos*; *al final* показує результат."
+    },
+    {
+      "id": "sabia-supe-24",
+      "type": "order",
+      "words": [
+        "Ayer",
+        "tuve",
+        "una",
+        "idea",
+        "genial"
+      ],
+      "answer": [
+        "Ayer tuve una idea genial",
+        "Tuve una idea genial ayer",
+        "Tuve ayer una idea genial"
+      ],
+      "hint": "Учора в мене виникла чудова ідея.",
+      "why": "«Виникла» — подія, тому *tuve*, а не *tenía*. *Ayer* може змінювати місце."
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "pluscuamperfecto-1",
+      "type": "choice",
+      "q": "Cuando llegué a la estación, el tren ya ___.",
+      "options": [
+        "había salido",
+        "ha salido",
+        "sale",
+        "habrá salido"
+      ],
+      "answer": 0,
+      "why": "Потяг відійшов до мого приходу, тому pluscuamperfecto: *había salido*. *ha salido* відлічують від теперішнього, а тут точка відліку — *cuando llegué*; *sale* — теперішній час, *habrá salido* — здогад про теперішнє чи майбутнє."
+    },
+    {
+      "id": "pluscuamperfecto-2",
+      "type": "choice",
+      "q": "Nosotros ya ___ cuando llamó Pablo.",
+      "options": [
+        "habían cenado",
+        "habíamos cenado",
+        "habíais cenado",
+        "habíamos cenamos"
+      ],
+      "answer": 1,
+      "why": "З *nosotros* — *habíamos*, далі participio: *habíamos cenado*. *habían* — форма для *ellos*, *habíais* — для *vosotros*, а *cenamos* — особова форма, після *haber* вона неможлива."
+    },
+    {
+      "id": "pluscuamperfecto-3",
+      "type": "choice",
+      "q": "«Cuando llegué a la fiesta, Ana ya se había ido». Що сталося?",
+      "options": [
+        "Ана пішла після мого приходу.",
+        "Ми з Аною прийшли разом.",
+        "Ана пішла до мого приходу.",
+        "Ана саме виходила, і ми поговорили."
+      ],
+      "answer": 2,
+      "why": "*Se había ido* — дія, що закінчилася до *llegué*: коли я прийшов, Ани вже не було. Якби вона пішла після мого приходу, було б *se fue*."
+    },
+    {
+      "id": "pluscuamperfecto-4",
+      "type": "choice",
+      "q": "«Cuando llegué a la fiesta, Ana se fue». Що сталося?",
+      "options": [
+        "Спочатку пішла Ана, потім прийшов я.",
+        "Ана на вечірку не приходила.",
+        "Ана пішла напередодні.",
+        "Спочатку прийшов я, потім пішла Ана."
+      ],
+      "answer": 3,
+      "why": "Два indefinido називають події по черзі: *llegué*, а тоді *se fue*. Якби Ана пішла раніше, було б *ya se había ido*."
+    },
+    {
+      "id": "pluscuamperfecto-5",
+      "type": "choice",
+      "q": "Aquel día Marta estaba muy cansada porque ___ mal.",
+      "options": [
+        "había dormido",
+        "ha dormido",
+        "duerme",
+        "había dormida"
+      ],
+      "answer": 0,
+      "why": "Погана ніч була раніше за втому, а *estaba* — минуле, тому *había dormido*. *ha dormido* і *duerme* прив'язані до теперішнього; participio після *haber* не змінюється за родом, тож *dormida* — помилка."
+    },
+    {
+      "id": "pluscuamperfecto-6",
+      "type": "choice",
+      "q": "—¿Dónde estaban tus llaves? —Las ___ en el coche.",
+      "options": [
+        "había dejadas",
+        "había dejado",
+        "era dejado",
+        "habiendo dejado"
+      ],
+      "answer": 1,
+      "why": "*Había* + незмінне participio: *las había dejado*. *dejadas* узгоджувати не треба, хоч ключі — множина жіночого роду; *era* не буває допоміжним у цьому часі, а *habiendo* — не особова форма."
+    },
+    {
+      "id": "pluscuamperfecto-7",
+      "type": "choice",
+      "q": "En 2018 fui a Galicia. Hasta entonces nunca ___ pulpo.",
+      "options": [
+        "he probado",
+        "probaré",
+        "había probado",
+        "había probar"
+      ],
+      "answer": 2,
+      "hint": "(pulpo — восьминіг)",
+      "why": "*Hasta entonces* — «до того часу», точка відліку в минулому: *nunca había probado*. *nunca he probado* означало б «ніколи й досі»; *probaré* — майбутнє, а після *había* потрібне participio, не інфінітив."
+    },
+    {
+      "id": "pluscuamperfecto-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ya había lo visto.",
+        "Lo ya había visto.",
+        "Ya había vístolo.",
+        "Ya lo había visto."
+      ],
+      "answer": 3,
+      "why": "Займенник стоїть перед *había*, а *había visto* не розривається: *Ya lo había visto*. Між *lo* і *había* теж нічого не ставлять, а до participio займенник не приєднують."
+    },
+    {
+      "id": "pluscuamperfecto-9",
+      "type": "choice",
+      "q": "Marta no quiso ver la película porque ya la ___.",
+      "options": [
+        "había visto",
+        "había vista",
+        "era visto",
+        "había vio"
+      ],
+      "answer": 0,
+      "why": "Марта бачила фільм ще до того вечора: *la había visto*. Participio лишається *visto*, хоч *la película* жіночого роду; після *había* неможлива особова форма *vio*, а допоміжне дієслово — *haber*, не *ser*."
+    },
+    {
+      "id": "pluscuamperfecto-10",
+      "type": "choice",
+      "q": "Las chicas ya ___ a casa cuando empezó a llover.",
+      "options": [
+        "habían llegadas",
+        "habían llegado",
+        "eran llegadas",
+        "había llegado"
+      ],
+      "answer": 1,
+      "why": "*Las chicas* — множина: *habían*, а participio незмінне: *llegado*. *eran* не утворює цього часу, *había* — форма однини."
+    },
+    {
+      "id": "pluscuamperfecto-11",
+      "type": "choice",
+      "q": "Compré otro paraguas porque ___ el mío en el metro.",
+      "options": [
+        "pierdo",
+        "perderé",
+        "había perdido",
+        "era perdido"
+      ],
+      "answer": 2,
+      "why": "Спочатку я загубив парасольку, потім купив нову: причина раніша — *había perdido*. *pierdo* й *perderé* не про минуле, а допоміжне дієслово — *haber*, не *ser*."
+    },
+    {
+      "id": "pluscuamperfecto-12",
+      "type": "choice",
+      "q": "Ayer Juan me devolvió el libro que le ___ en enero.",
+      "options": [
+        "he prestado",
+        "presto",
+        "prestaré",
+        "había prestado"
+      ],
+      "answer": 3,
+      "hint": "(prestar — позичати)",
+      "why": "Я позичив книжку ще до вчорашнього дня, у січні: *había prestado*. *he prestado* з датою *en enero* не поєднується, *presto* й *prestaré* — не минуле."
+    },
+    {
+      "id": "pluscuamperfecto-13",
+      "type": "choice",
+      "q": "Ви розповідаєте про торішню подорож: «До того я ніколи не бачив моря». Як це сказати?",
+      "options": [
+        "Antes nunca había visto el mar.",
+        "Antes nunca he visto el mar.",
+        "Antes nunca no había visto el mar.",
+        "Antes nunca era visto el mar."
+      ],
+      "answer": 0,
+      "why": "«До того моменту ніколи» — *nunca había visto*. *nunca he visto* відлічують від теперішнього. Перед дієсловом *nunca* не потребує другого *no*, а допоміжне дієслово — *haber*."
+    },
+    {
+      "id": "pluscuamperfecto-14",
+      "type": "fill",
+      "q": "Cuando me desperté, mi hermano ya ___ (hacer) el desayuno y se había ido a trabajar.",
+      "answer": [
+        "había hecho"
+      ],
+      "why": "Сніданок був готовий до мого пробудження, як і *se había ido*: *había* + неправильне participio *hecho*."
+    },
+    {
+      "id": "pluscuamperfecto-15",
+      "type": "fill",
+      "q": "No reconocí a Lucía porque ___ (cambiar) mucho.",
+      "answer": [
+        "había cambiado"
+      ],
+      "hint": "(pluscuamperfecto)",
+      "why": "Лусія змінилася раніше, ніж ми зустрілися, тому *había cambiado* — причина минулої події."
+    },
+    {
+      "id": "pluscuamperfecto-16",
+      "type": "fill",
+      "q": "Antes de aquel verano, tú nunca ___ (viajar) solo.",
+      "answer": [
+        "habías viajado"
+      ],
+      "hint": "(pluscuamperfecto)",
+      "why": "Досвід до певного моменту в минулому: *nunca habías viajado*. З *tú* — *habías*."
+    },
+    {
+      "id": "pluscuamperfecto-17",
+      "type": "fill",
+      "q": "El restaurante estaba vacío: los camareros ya ___ (irse) a casa.",
+      "answer": [
+        "se habían ido"
+      ],
+      "why": "Офіціанти пішли до того моменту: *se habían ido*. Займенник *se* стоїть перед *habían*, participio від *ir* — *ido*."
+    },
+    {
+      "id": "pluscuamperfecto-18",
+      "type": "fill",
+      "q": "Cuando volvimos a casa, vimos que alguien ___ (romper) la ventana.",
+      "answer": [
+        "había roto"
+      ],
+      "why": "Вікно розбили до нашого повернення: *había roto*. Participio від *romper* неправильне — *roto*."
+    },
+    {
+      "id": "pluscuamperfecto-19",
+      "type": "fill",
+      "q": "Vosotros ya ___ (comprar) las entradas cuando os llamé, ¿verdad?",
+      "answer": [
+        "habíais comprado"
+      ],
+      "why": "Квитки купили до мого дзвінка: *habíais comprado*. З *vosotros* — *habíais*."
+    },
+    {
+      "id": "pluscuamperfecto-20",
+      "type": "order",
+      "words": [
+        "Cuando",
+        "llegamos",
+        "la",
+        "película",
+        "ya",
+        "había",
+        "empezado"
+      ],
+      "answer": [
+        "Cuando llegamos la película ya había empezado",
+        "La película ya había empezado cuando llegamos",
+        "Cuando llegamos ya había empezado la película",
+        "Ya había empezado la película cuando llegamos",
+        "Cuando llegamos la película había empezado ya",
+        "La película había empezado ya cuando llegamos"
+      ],
+      "hint": "Коли ми прийшли, фільм уже почався.",
+      "why": "Фільм почався раніше, ніж ми прийшли, тому *había empezado*. Частина з *cuando* може стояти на початку або в кінці."
+    },
+    {
+      "id": "pluscuamperfecto-21",
+      "type": "order",
+      "words": [
+        "Nunca",
+        "había",
+        "visto",
+        "una",
+        "playa",
+        "tan",
+        "bonita"
+      ],
+      "answer": [
+        "Nunca había visto una playa tan bonita"
+      ],
+      "hint": "Я ще ніколи не бачив такого гарного пляжу.",
+      "why": "*Nunca* стоїть перед *había*, і *no* вже не потрібне; *había visto* не розривається."
+    },
+    {
+      "id": "pluscuamperfecto-22",
+      "type": "order",
+      "words": [
+        "Ya",
+        "lo",
+        "había",
+        "leído",
+        "en",
+        "el",
+        "periódico"
+      ],
+      "answer": [
+        "Ya lo había leído en el periódico",
+        "Lo había leído ya en el periódico"
+      ],
+      "hint": "Я вже прочитав це в газеті.",
+      "why": "Займенник *lo* стоїть перед *había*. *Ya* може бути на початку або після participio, але не всередині *había leído*."
+    },
+    {
+      "id": "pluscuamperfecto-23",
+      "type": "order",
+      "words": [
+        "Llegué",
+        "tarde",
+        "porque",
+        "había",
+        "perdido",
+        "el",
+        "autobús"
+      ],
+      "answer": [
+        "Llegué tarde porque había perdido el autobús"
+      ],
+      "hint": "Я запізнився, бо пропустив автобус.",
+      "why": "Спочатку пропустив автобус (*había perdido*), потім запізнився (*llegué*). Причина після *porque* — раніша дія."
+    },
+    {
+      "id": "pluscuamperfecto-24",
+      "type": "order",
+      "words": [
+        "Todavía",
+        "no",
+        "habíamos",
+        "terminado",
+        "los",
+        "deberes"
+      ],
+      "answer": [
+        "Todavía no habíamos terminado los deberes",
+        "No habíamos terminado todavía los deberes",
+        "No habíamos terminado los deberes todavía"
+      ],
+      "hint": "Ми ще не закінчили домашнє завдання.",
+      "why": "*No* стоїть перед *habíamos*; *todavía* — на початку або після *terminado*, але не між *habíamos* і participio."
+    }
+  ]
+}

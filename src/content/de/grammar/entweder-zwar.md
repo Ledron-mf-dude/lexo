@@ -81,13 +81,13 @@ tags: [entweder … oder, zwar … aber, einerseits … andererseits, Doppelkonn
 
 - «**Або** сьогодні, **або** завтра» — ***entweder** heute **oder** morgen*: слова різні, не *oder … oder*.
 - «**Хоч** він і хворий, **але** працює» — або *Er ist **zwar** krank, **aber** er arbeitet*, або ***Obwohl** er krank ist, arbeitet er*, без *aber*.
-- «**З одного боку**» — одне слово *einerseits*, а не *von einer Seite*.
+- «**З одного боку**» — одне слово *einerseits* (або вислів *auf der einen Seite*), а не *von einer Seite*.
 - «З іншого боку, **це дорого**» — *andererseits **ist es** teuer*: коми після *andererseits* немає, а дієслово йде перед підметом.
 - «Квартира, **щоправда**, мала» — *Die Wohnung ist **zwar** klein, aber…*: *zwar* комами не виділяємо, і речення треба продовжити.
 
 ## Типові помилки
 
-- ✗ *Ich komme oder heute oder morgen.* → ✓ *Ich komme **entweder** heute oder morgen.*
+- ✗ *Ich komme oder heute oder morgen.* → ✓ *Ich komme **entweder** heute oder morgen.* / *Ich komme heute oder morgen.*
 - ✗ *Wir fahren entweder ans Meer und in die Berge.* → ✓ *Wir fahren entweder ans Meer **oder** in die Berge.*
 - ✗ *Zwar die Wohnung ist klein, aber sie ist billig.* → ✓ *Zwar **ist die Wohnung** klein, aber sie ist billig.* / *Die Wohnung ist **zwar** klein, aber sie ist billig.*
 - ✗ *Das Auto ist zwar alt, sondern es fährt gut.* → ✓ *Das Auto ist zwar alt, **aber** es fährt gut.*
@@ -95,4 +95,4 @@ tags: [entweder … oder, zwar … aber, einerseits … andererseits, Doppelkonn
 - ✗ *Einerseits ich möchte reisen, andererseits habe ich kein Geld.* → ✓ *Einerseits **möchte ich** reisen, andererseits habe ich kein Geld.*
 - ✗ *Einerseits ist das Auto praktisch, andererseits es ist teuer.* → ✓ *Einerseits ist das Auto praktisch, andererseits **ist es** teuer.*
 - ✗ *Obwohl die Arbeit schwer ist, aber ich mag sie.* → ✓ *Obwohl die Arbeit schwer ist, **mag ich** sie.* / *Die Arbeit ist **zwar** schwer, aber ich mag sie.*
-- ✗ *Von einer Seite ist die Stadt schön, von anderer Seite ist sie laut.* → ✓ ***Einerseits** ist die Stadt schön, **andererseits** ist sie laut.*
+- ✗ *Von einer Seite ist die Stadt schön, von anderer Seite ist sie laut.* → ✓ ***Einerseits** ist die Stadt schön, **andererseits** ist sie laut.* / ***Auf der einen Seite** ist die Stadt schön, **auf der anderen Seite** ist sie laut.*

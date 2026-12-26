@@ -93,7 +93,7 @@ tags: [der Deutsche, ein Deutscher, der Bekannte, der Verwandte, die Angestellte
 1. Чи можна додати *Mann, Frau, Leute*? *Ein bekannter Mann* → *ein Bekannter*: закінчення прикметникові.
 2. Однина, чоловік, підмет: після *der* → *-e*, після *ein, kein, mein* → *-er*.
 3. Жінка в Nominativ і Akkusativ → *-e*; в Dativ → *-en*.
-4. Множина: з *die, meine, keine* → *-en*; без артикля або з числом → *-e* (*zwei Verwandte*).
+4. Множина: з *die, meine, keine* → *-en*; без артикля або з числом → *-e* (*zwei Verwandte*). У Dativ завжди *-en*: *mit zwei Verwandten*.
 5. Після *etwas, nichts, viel, wenig* → *-es*; після *alles* → *-e*.
 6. Перша літера завжди велика.
 

@@ -67,7 +67,7 @@ tags: [Futur I, werden, wohl, wahrscheinlich, bestimmt, vielleicht, Vermutung, �
 
 ## Morgen fahre ich: чому план у Präsens
 
-Слово *morgen, am Montag, nächste Woche* уже показує майбутнє, тому звичайний план стоїть у Präsens: *Morgen **fahre** ich nach Köln. Der Kurs **beginnt** im September.* З *werden* те саме речення теж правильне, але звучить важче, ніби це урочиста обіцянка чи прогноз. Без часового слова *werden* корисне: *Das **wird** nicht leicht **sein**.* — Легко не буде.
+Слово *morgen, am Montag, nächste Woche* уже показує майбутнє, тому звичайний план стоїть у Präsens: *Morgen **fahre** ich nach Köln. Der Kurs **beginnt** im September.* З *werden* те саме речення теж правильне, але звучить трохи важче або підкреслює намір. Без часового слова *werden* корисне: *Das **wird** nicht leicht **sein**.* — Легко не буде.
 
 Припущення можна висловити й модальним дієсловом (*Er **muss** krank sein*) — про це у «Er soll reich sein, sie muss krank sein: чутки й припущення». Є ще Futur II для припущень про минуле: *Er wird es **vergessen haben*** — мабуть, забув. Поки досить його впізнавати.
 

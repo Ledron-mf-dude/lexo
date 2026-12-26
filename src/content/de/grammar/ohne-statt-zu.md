@@ -88,7 +88,7 @@ tags: [ohne … zu, statt … zu, anstatt, ohne dass, Infinitivkonstruktion, н�
 - ✗ *Sie ging weg, ohne sich nicht zu verabschieden.* → ✓ *Sie ging weg, ohne sich **zu verabschieden**.* (ohne вже означає «не»)
 - ✗ *Tom kam ins Zimmer, ohne klopfen.* → ✓ *Tom kam ins Zimmer, ohne **zu** klopfen.*
 - ✗ *Sie kam vorbei, ohne vorher zu anrufen.* → ✓ *Sie kam vorbei, ohne vorher **anzurufen**.*
-- ✗ *Statt zu lernen, er spielt am Computer.* → ✓ *Statt zu lernen, **spielt er** am Computer.*
+- ✗ *Statt zu lernen, er spielt am Computer.* → ✓ *Statt zu lernen, **spielt er** am Computer.* / *Er spielt am Computer, statt zu lernen.*
 - ✗ *Sie bestellt eine Pizza, statt sie kocht.* → ✓ *Sie bestellt eine Pizza, statt **zu kochen**.* / *Sie bestellt eine Pizza, anstatt **zu kochen**.*
 - ✗ *Er ist weggefahren, ohne ich es wusste.* → ✓ *Er ist weggefahren, ohne **dass** ich es wusste.*
 - ✗ *Er hat das Restaurant verlassen, ohne dass zu bezahlen.* → ✓ *Er hat das Restaurant verlassen, **ohne zu** bezahlen.*

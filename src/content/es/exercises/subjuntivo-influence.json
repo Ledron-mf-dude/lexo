@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-influence-1",
+      "type": "choice",
+      "q": "Te pido que me ___ con la maleta.",
+      "options": [
+        "ayudes",
+        "ayudas",
+        "ayudar",
+        "ayudarás"
+      ],
+      "answer": 0,
+      "why": "Прошу я, а діяти маєш ти: *te pido que* + subjuntivo — *ayudes*. *ayudas* і *ayudarás* — indicativo, *ayudar* не стоїть після *que*."
+    },
+    {
+      "id": "subjuntivo-influence-2",
+      "type": "choice",
+      "q": "Mi médico me recomienda que ___ más agua.",
+      "options": [
+        "bebo",
+        "beba",
+        "beber",
+        "beberé"
+      ],
+      "answer": 1,
+      "why": "Порада іншій людині: *me recomienda que* + subjuntivo — *beba*. *beber* можливе лише без *que*: *me recomienda beber*. *bebo* і *beberé* — indicativo."
+    },
+    {
+      "id": "subjuntivo-influence-3",
+      "type": "choice",
+      "q": "Prefiero ___ solo al médico, no necesito a nadie.",
+      "options": [
+        "que ir",
+        "vaya",
+        "ir",
+        "que voy"
+      ],
+      "answer": 2,
+      "why": "Волію я, і йду теж я — особа та сама, тому просто інфінітив: *prefiero ir*. *que* потрібне, коли діє хтось інший: *prefiero que vayas tú*."
+    },
+    {
+      "id": "subjuntivo-influence-4",
+      "type": "choice",
+      "q": "Estoy muy cansado. Prefiero que ___ tú a la tienda.",
+      "options": [
+        "vas",
+        "ir",
+        "irás",
+        "vayas"
+      ],
+      "answer": 3,
+      "why": "Волію я, а йти маєш ти: *que* + subjuntivo, від *ir* — *vayas*. *vas* і *irás* — indicativo; *ir* було б без *que* і про мене самого."
+    },
+    {
+      "id": "subjuntivo-influence-5",
+      "type": "choice",
+      "q": "Ana no sabe qué pedir. ___ recomiendo que pruebe la paella.",
+      "options": [
+        "Le",
+        "Lo",
+        "Se",
+        "Ella"
+      ],
+      "answer": 0,
+      "why": "Кому радимо — непрямий додаток: *le recomiendo*. *Lo* — прямий додаток, *se* замість *le* буває лише перед *lo, la, los, las*, а *ella* — підмет."
+    },
+    {
+      "id": "subjuntivo-influence-6",
+      "type": "choice",
+      "q": "Як сказати «Мені треба, щоб ти сказав правду»?",
+      "options": [
+        "Necesito que dices la verdad.",
+        "Necesito que digas la verdad.",
+        "Necesito para que digas la verdad.",
+        "Necesito que dijiste la verdad."
+      ],
+      "answer": 1,
+      "why": "«Треба, щоб» — *necesito que* + subjuntivo: *digas*. *para* тут зайве; *dices* — indicativo, а минулий час «сказав» перекладати як *dijiste* не можна: дія ще не відбулася."
+    },
+    {
+      "id": "subjuntivo-influence-7",
+      "type": "choice",
+      "q": "El profesor no nos deja ___ el móvil en clase.",
+      "options": [
+        "que usar",
+        "usamos",
+        "usar",
+        "a usar"
+      ],
+      "answer": 2,
+      "why": "Після *dejar* — інфінітив без прийменника: *no nos deja usar*. Правильно й *que usemos*, але *que* не поєднується з інфінітивом."
+    },
+    {
+      "id": "subjuntivo-influence-8",
+      "type": "choice",
+      "q": "Mis padres no permiten que mi hermano pequeño ___ solo de noche.",
+      "options": [
+        "sale",
+        "salir",
+        "saldrá",
+        "salga"
+      ],
+      "answer": 3,
+      "why": "Після *permitir que* — subjuntivo: *salgo → salga*. *sale* і *saldrá* — indicativo, а *salir* можливе лише без *que*."
+    },
+    {
+      "id": "subjuntivo-influence-9",
+      "type": "choice",
+      "q": "Os sugiero que ___ las entradas hoy, porque mañana será tarde.",
+      "options": [
+        "compréis",
+        "compráis",
+        "comprar",
+        "compraréis"
+      ],
+      "answer": 0,
+      "why": "Порада: *os sugiero que* + subjuntivo, з *vosotros* — *compréis*. *compráis* і *compraréis* — indicativo, *comprar* після *que* не стоїть."
+    },
+    {
+      "id": "subjuntivo-influence-10",
+      "type": "choice",
+      "q": "La ley prohíbe que los niños ___ alcohol.",
+      "options": [
+        "compran",
+        "compren",
+        "comprar",
+        "comprarán"
+      ],
+      "answer": 1,
+      "why": "*Prohibir que* + subjuntivo: *compren*. *compran* і *comprarán* повідомляли б про факт, а *comprar* можливе без *que*: *prohíbe comprar*."
+    },
+    {
+      "id": "subjuntivo-influence-11",
+      "type": "choice",
+      "q": "Яке речення означає те саме, що *Te recomiendo probar la paella*?",
+      "options": [
+        "Te recomiendo que pruebas la paella.",
+        "Te recomiendo que pruebe yo la paella.",
+        "Te recomiendo que pruebes la paella.",
+        "Te recomiendo de probar la paella."
+      ],
+      "answer": 2,
+      "why": "Після *recomendar* можна вжити інфінітив або *que* + subjuntivo: *que pruebes*. *pruebas* — indicativo; *pruebe yo* означає, що куштуватиму я; *de* після *recomendar* не ставлять."
+    },
+    {
+      "id": "subjuntivo-influence-12",
+      "type": "choice",
+      "q": "Los vecinos hacen mucho ruido. Voy a ___ que bajen la música.",
+      "options": [
+        "preguntarles",
+        "pedirlos",
+        "preguntarlos",
+        "pedirles"
+      ],
+      "answer": 3,
+      "why": "Просити когось щось зробити — *pedir* + *que*; кого — непрямий додаток *les*: *pedirles*. *preguntar* — ставити запитання, а *los* — прямий додаток."
+    },
+    {
+      "id": "subjuntivo-influence-13",
+      "type": "choice",
+      "q": "Mañana os vais a Italia, ¿no? Os deseo que ___ un buen viaje.",
+      "options": [
+        "tengáis",
+        "tenéis",
+        "tener",
+        "tendréis"
+      ],
+      "answer": 0,
+      "why": "*Os deseo que* + subjuntivo: *tengáis*. *tenéis* і *tendréis* — indicativo, *tener* після *que* неможливе."
+    },
+    {
+      "id": "subjuntivo-influence-14",
+      "type": "fill",
+      "q": "Necesito que tú ___ (hacer) la compra hoy.",
+      "answer": [
+        "hagas"
+      ],
+      "why": "Потребую я, робити маєш ти: *que* + subjuntivo, *hago → hagas*."
+    },
+    {
+      "id": "subjuntivo-influence-15",
+      "type": "fill",
+      "q": "En el aeropuerto nos aconsejan que ___ (nosotros, llegar) dos horas antes del vuelo.",
+      "answer": [
+        "lleguemos"
+      ],
+      "why": "*Aconsejar que* + subjuntivo; перед *e* пишемо *gu*: *lleguemos*."
+    },
+    {
+      "id": "subjuntivo-influence-16",
+      "type": "fill",
+      "q": "Ana le pide a Pablo que ___ (él, cerrar) la ventana.",
+      "answer": [
+        "cierre"
+      ],
+      "why": "*Pedir que* + subjuntivo; *cerrar* має *ie*: *cierre*."
+    },
+    {
+      "id": "subjuntivo-influence-17",
+      "type": "fill",
+      "q": "Por la tarde trabajo. Prefiero que la reunión ___ (ser) por la mañana.",
+      "answer": [
+        "sea"
+      ],
+      "why": "Ідеться не про мою дію, а про зустріч: *prefiero que* + subjuntivo — *sea*."
+    },
+    {
+      "id": "subjuntivo-influence-18",
+      "type": "fill",
+      "q": "Os pido que ___ (vosotros, ser) puntuales.",
+      "answer": [
+        "seáis"
+      ],
+      "why": "*Pedir que* + subjuntivo від *ser*: *seáis*."
+    },
+    {
+      "id": "subjuntivo-influence-19",
+      "type": "fill",
+      "q": "Mi hermana prefiere ___ (trabajar) desde casa, porque no le gusta su oficina.",
+      "answer": [
+        "trabajar"
+      ],
+      "why": "Воліє сестра, і працює теж вона: особа та сама, тому інфінітив без *que*."
+    },
+    {
+      "id": "subjuntivo-influence-20",
+      "type": "fill",
+      "q": "A mis abuelos siempre ___ recomiendo que salgan a pasear.",
+      "answer": [
+        "les"
+      ],
+      "hint": "(займенник)",
+      "why": "Кому радимо — *a mis abuelos*, множина, непрямий додаток: *les*."
+    },
+    {
+      "id": "subjuntivo-influence-21",
+      "type": "order",
+      "words": [
+        "Te",
+        "pido",
+        "que",
+        "no",
+        "llegues",
+        "tarde"
+      ],
+      "answer": [
+        "Te pido que no llegues tarde"
+      ],
+      "hint": "Прошу тебе не запізнюватися.",
+      "why": "*Te pido que* + subjuntivo. *No* стоїть перед *llegues*, бо заперечуємо запізнення, а не прохання."
+    },
+    {
+      "id": "subjuntivo-influence-22",
+      "type": "order",
+      "words": [
+        "Mi",
+        "médico",
+        "me",
+        "recomienda",
+        "que",
+        "duerma",
+        "más"
+      ],
+      "answer": [
+        "Mi médico me recomienda que duerma más",
+        "Me recomienda mi médico que duerma más"
+      ],
+      "hint": "Мій лікар радить мені більше спати.",
+      "why": "Займенник *me* називає, кому радять, а дія після *que* — у subjuntivo: *duerma*."
+    },
+    {
+      "id": "subjuntivo-influence-23",
+      "type": "order",
+      "words": [
+        "Prefiero",
+        "que",
+        "la",
+        "cena",
+        "sea",
+        "en",
+        "casa"
+      ],
+      "answer": [
+        "Prefiero que la cena sea en casa",
+        "Prefiero que sea en casa la cena"
+      ],
+      "hint": "Мені краще, щоб вечеря була вдома.",
+      "why": "*Prefiero que* + subjuntivo від *ser*: *sea*. Підмет *la cena* може стояти перед дієсловом або в кінці."
+    },
+    {
+      "id": "subjuntivo-influence-24",
+      "type": "order",
+      "words": [
+        "No",
+        "me",
+        "dejan",
+        "entrar",
+        "sin",
+        "entrada"
+      ],
+      "answer": [
+        "No me dejan entrar sin entrada",
+        "Sin entrada no me dejan entrar"
+      ],
+      "hint": "Мене не пускають без квитка.",
+      "why": "*Dejar* + інфінітив: *dejan entrar*. *Me* стоїть перед *dejan*, а *no* — перед *me*."
+    }
+  ]
+}

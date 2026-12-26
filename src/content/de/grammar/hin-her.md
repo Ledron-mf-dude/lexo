@@ -67,9 +67,9 @@ tags: [hin, her, hinein, heraus, hinauf, herunter, dorthin, hierher, rein, raus,
 
 ## Типові помилки
 
-- ✗ *Komm bitte hin zu mir!* → ✓ *Komm bitte **her** zu mir!* / *Komm bitte zu mir **her**!*
+- ✗ *Komm bitte hin zu mir!* → ✓ *Komm bitte **her** zu mir!* / *Komm bitte zu mir **her**!* / *Komm bitte zu mir!*
 - ✗ *Das Museum ist toll. Ich gehe morgen wieder dort.* → ✓ *Das Museum ist toll. Ich gehe morgen wieder **dorthin**.* / *Das Museum ist toll. Ich gehe morgen wieder **hin**.*
 - ✗ *Wo gehst du her heute Abend?* → ✓ *Wo gehst du heute Abend **hin**?* / ***Wohin** gehst du heute Abend?*
 - ✗ *Wohin kommst du her?* → ✓ ***Wo** kommst du her?* / ***Woher** kommst du?*
 - ✗ *Ich bin schon oben. Komm bitte hinauf zu mir!* → ✓ *Ich bin schon oben. Komm bitte **herauf** zu mir!* / *Ich bin schon oben. Komm bitte zu mir **herauf**!*
-- ✗ *Ich bin gestern gegangen hin.* → ✓ *Ich bin gestern **hingegangen**.*
+- ✗ *Ich bin gestern gegangen hin.* → ✓ *Ich bin gestern **hingegangen**.* / *Ich bin gestern **dorthin** gegangen.*

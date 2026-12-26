@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "past-tenses-narration-1",
+      "type": "choice",
+      "q": "Era una tarde tranquila y yo leía en el sofá. De repente, ___ un ruido en la cocina.",
+      "options": [
+        "oí",
+        "oía",
+        "he oído",
+        "oigo"
+      ],
+      "answer": 0,
+      "hint": "(розповідь про минулий рік)",
+      "why": "*De repente* вводить подію, що рухає історію, — indefinido: *oí*. *leía* — тло; *oía* показало б, що шум уже тривав, а тут він раптовий. *he oído* пасує до розповіді про сьогодні з теперішньої точки, *oigo* — теперішній час."
+    },
+    {
+      "id": "past-tenses-narration-2",
+      "type": "choice",
+      "q": "Ayer entré en el bar de la esquina. No ___ nadie y la tele estaba apagada.",
+      "options": [
+        "hubo",
+        "había",
+        "ha habido",
+        "hay"
+      ],
+      "answer": 1,
+      "why": "Що я побачив навколо, коли зайшов, — тло: *no había nadie*, як і *estaba apagada*. *hubo* — подія, а не опис сцени; *ha habido* й *hay* прив'язані до теперішнього."
+    },
+    {
+      "id": "past-tenses-narration-3",
+      "type": "choice",
+      "q": "Ayer llegué a casa a medianoche y no pude entrar: por la mañana ___ las llaves en la oficina.",
+      "options": [
+        "dejaba",
+        "he dejado",
+        "había dejado",
+        "dejo"
+      ],
+      "answer": 2,
+      "why": "Ключі залишилися в офісі ще до моменту біля дверей — крок назад, *había dejado*. *dejaba* — звичка чи тло, *he dejado* — від теперішнього, *dejo* — не минуле."
+    },
+    {
+      "id": "past-tenses-narration-4",
+      "type": "choice",
+      "q": "¡No te lo vas a creer! Hoy me ___ algo increíble: me ha llamado una amiga del colegio.",
+      "options": [
+        "pasaba",
+        "había pasado",
+        "pasará",
+        "ha pasado"
+      ],
+      "answer": 3,
+      "why": "Новина сьогоднішнього дня, далі теж perfecto *me ha llamado*: *me ha pasado*. *pasaba* — тло без події, *había pasado* — раніше за інший минулий момент, а його тут немає; *pasará* — майбутнє."
+    },
+    {
+      "id": "past-tenses-narration-5",
+      "type": "choice",
+      "q": "El sábado fuimos a un concierto. ___ una noche inolvidable: bailamos hasta las tres.",
+      "options": [
+        "Fue",
+        "Ha sido",
+        "Es",
+        "Será"
+      ],
+      "answer": 0,
+      "hint": "(inolvidable — незабутній)",
+      "why": "Підсумок і оцінка всієї ночі — indefinido *fue*. Субота минула, тому *ha sido* не підходить; *es* і *será* — не минуле."
+    },
+    {
+      "id": "past-tenses-narration-6",
+      "type": "choice",
+      "q": "Я кажу: «Fue una noche horrible». Що я роблю?",
+      "options": [
+        "Описую ніч, що досі триває.",
+        "Оцінюю всю ніч, яка вже закінчилася.",
+        "Кажу, що ночі тоді завжди були жахливі.",
+        "Кажу, що було ще до тієї ночі."
+      ],
+      "answer": 1,
+      "why": "*Fue* бачить ніч цілою, від початку до кінця, тому підходить для висновку. Для звички чи тла було б *era*, для ранішої події — *había sido*."
+    },
+    {
+      "id": "past-tenses-narration-7",
+      "type": "choice",
+      "q": "Aquella noche eran las once y ___ mucho frío. Por fin llegó el autobús y subimos.",
+      "options": [
+        "hizo",
+        "ha hecho",
+        "hacía",
+        "hará"
+      ],
+      "answer": 2,
+      "why": "Година й погода — тло сцени: *eran las once y hacía frío*. Події тут — *llegó* і *subimos*. *hizo* назвало б холод окремою подією, *ha hecho* й *hará* не пасують до *aquella noche*."
+    },
+    {
+      "id": "past-tenses-narration-8",
+      "type": "choice",
+      "q": "Ayer me levanté y miré por la ventana. Hacía sol, pero la calle estaba mojada: ___ por la noche.",
+      "options": [
+        "ha llovido",
+        "llueve",
+        "lloverá",
+        "había llovido"
+      ],
+      "answer": 3,
+      "why": "Дощ скінчився до того, як я підійшов до вікна, — *había llovido*. *ha llovido* відлічують від теперішнього, а розповідь про вчора; *llueve* й *lloverá* — не минуле."
+    },
+    {
+      "id": "past-tenses-narration-9",
+      "type": "choice",
+      "q": "El domingo pasado no salimos en bici: ___ todo el día, de la mañana a la noche.",
+      "options": [
+        "llovió",
+        "ha llovido",
+        "llueve",
+        "había llover"
+      ],
+      "answer": 0,
+      "why": "Названо весь проміжок, *todo el día*, тож дощ — завершена подія: *llovió*. *ha llovido* не поєднується з *el domingo pasado*, а після *había* потрібне participio *llovido*."
+    },
+    {
+      "id": "past-tenses-narration-10",
+      "type": "choice",
+      "q": "Ayer, cuando salimos del cine, ___ y no teníamos paraguas.",
+      "options": [
+        "estuvo lloviendo",
+        "estaba lloviendo",
+        "ha estado lloviendo",
+        "está lloviendo"
+      ],
+      "answer": 1,
+      "why": "У мить, коли ми вийшли, дощ саме йшов — тло: *estaba lloviendo* (або *llovía*). *estuvo lloviendo* потребує цілого проміжку, наприклад *dos horas*; інші два — не про вчорашню сцену."
+    },
+    {
+      "id": "past-tenses-narration-11",
+      "type": "choice",
+      "q": "Anoche ___ una película en el sofá cuando se fue la luz.",
+      "options": [
+        "estuve viendo",
+        "he estado viendo",
+        "estaba viendo",
+        "estoy viendo"
+      ],
+      "answer": 2,
+      "why": "Дія була в розпалі, коли її перебила подія *se fue la luz*: *estaba viendo*. *estuve viendo* — весь завершений проміжок (*dos horas*), він не може бути тлом для *cuando*."
+    },
+    {
+      "id": "past-tenses-narration-12",
+      "type": "choice",
+      "q": "Conocí a Juan en 2015. Antes de eso, él ___ en tres países, así que hablaba varios idiomas.",
+      "options": [
+        "ha vivido",
+        "vive",
+        "vivirá",
+        "había vivido"
+      ],
+      "answer": 3,
+      "why": "*Antes de eso* повертає ще далі назад від 2015 року: *había vivido*. *ha vivido* означало б «дотепер», а точка відліку в минулому."
+    },
+    {
+      "id": "past-tenses-narration-13",
+      "type": "choice",
+      "q": "Ayer hice muchas cosas: fui al banco, ___ con mi jefe y compré un regalo.",
+      "options": [
+        "hablé",
+        "hablaba",
+        "había hablado",
+        "he hablado"
+      ],
+      "answer": 0,
+      "why": "Ряд кроків *fui… hablé… compré* — усе indefinido. *hablaba* випало б із ряду подій, *había hablado* перенесло б розмову ще раніше, *he hablado* не поєднується з *ayer*."
+    },
+    {
+      "id": "past-tenses-narration-14",
+      "type": "fill",
+      "q": "Ayer tuve un día malo. Por la mañana perdí el autobús y por la tarde ___ (yo, romper) mi taza favorita.",
+      "answer": [
+        "rompí"
+      ],
+      "why": "Ще одна подія того самого дня, після *perdí*: indefinido *rompí*."
+    },
+    {
+      "id": "past-tenses-narration-15",
+      "type": "fill",
+      "q": "Cuando yo tenía ocho años, mi familia ___ (vivir) en un pueblo. Todos los días íbamos al río.",
+      "answer": [
+        "vivía"
+      ],
+      "why": "Вік, місце проживання і звичка — тло всієї історії, тому imperfecto: *vivía*, як *tenía* й *íbamos*."
+    },
+    {
+      "id": "past-tenses-narration-16",
+      "type": "fill",
+      "q": "Ayer abrí la caja de bombones y estaba vacía: mis hermanos ya se los ___ (comer) todos.",
+      "answer": [
+        "habían comido"
+      ],
+      "hint": "(bombones — шоколадні цукерки)",
+      "why": "Цукерки з'їли до того, як я відкрив коробку: *se los habían comido*. *Ya* підказує крок назад."
+    },
+    {
+      "id": "past-tenses-narration-17",
+      "type": "fill",
+      "q": "El martes pasado iba por la calle y, de repente, ___ (yo, ver) a mi antiguo profesor.",
+      "answer": [
+        "vi"
+      ],
+      "why": "*Iba* — тло, *de repente* — подія: *vi*. *Martes pasado* уже минув, тому не *he visto*."
+    },
+    {
+      "id": "past-tenses-narration-18",
+      "type": "fill",
+      "q": "—¿Qué tal hoy? —Fatal. Esta mañana ___ (yo, perder) el autobús y he llegado tarde.",
+      "answer": [
+        "he perdido"
+      ],
+      "hint": "(норма Іспанії)",
+      "why": "Історія сьогоднішнього дня: *he perdido* поруч із *he llegado*. Про вчора було б *perdí* й *llegué*."
+    },
+    {
+      "id": "past-tenses-narration-19",
+      "type": "fill",
+      "q": "Volvimos a casa a las diez. La cocina estaba limpia porque Marta la ___ (limpiar) antes de salir.",
+      "answer": [
+        "había limpiado",
+        "limpió"
+      ],
+      "why": "Марта прибрала ще до нашого повернення: *había limpiado*. Порядок ясний і зі слів *antes de salir*, тому *limpió* теж правильно."
+    },
+    {
+      "id": "past-tenses-narration-20",
+      "type": "order",
+      "words": [
+        "Mientras",
+        "cenábamos",
+        "sonó",
+        "el",
+        "teléfono"
+      ],
+      "answer": [
+        "Mientras cenábamos sonó el teléfono",
+        "Sonó el teléfono mientras cenábamos",
+        "El teléfono sonó mientras cenábamos",
+        "Mientras cenábamos el teléfono sonó"
+      ],
+      "hint": "Поки ми вечеряли, задзвонив телефон.",
+      "why": "Вечеря — тло (*cenábamos*), дзвінок — подія (*sonó*). Частина з *mientras* може стояти на початку або в кінці."
+    },
+    {
+      "id": "past-tenses-narration-21",
+      "type": "order",
+      "words": [
+        "Estaba",
+        "durmiendo",
+        "cuando",
+        "me",
+        "llamaste"
+      ],
+      "answer": [
+        "Estaba durmiendo cuando me llamaste",
+        "Cuando me llamaste estaba durmiendo"
+      ],
+      "hint": "Я спав, коли ти мені подзвонив.",
+      "why": "Дія в процесі — *estaba durmiendo*, подія — *llamaste*. Обидві частини можна поміняти місцями."
+    },
+    {
+      "id": "past-tenses-narration-22",
+      "type": "order",
+      "words": [
+        "La",
+        "calle",
+        "estaba",
+        "mojada",
+        "porque",
+        "había",
+        "llovido"
+      ],
+      "answer": [
+        "La calle estaba mojada porque había llovido",
+        "Estaba mojada la calle porque había llovido"
+      ],
+      "hint": "Вулиця була мокра, бо пройшов дощ.",
+      "why": "*Estaba mojada* — опис, *había llovido* — раніша причина. Тому pluscuamperfecto стоїть після *porque*."
+    },
+    {
+      "id": "past-tenses-narration-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "me",
+        "ha",
+        "pasado",
+        "algo",
+        "increíble"
+      ],
+      "answer": [
+        "Hoy me ha pasado algo increíble",
+        "Me ha pasado algo increíble hoy",
+        "Me ha pasado hoy algo increíble"
+      ],
+      "hint": "Сьогодні зі мною сталося щось неймовірне.",
+      "why": "Новина сьогоднішнього дня — perfecto: *me ha pasado*. Займенник *me* стоїть перед *ha*, а *hoy* може змінювати місце."
+    }
+  ]
+}

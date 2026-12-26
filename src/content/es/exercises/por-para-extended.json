@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "id": "por-para-extended-1",
+      "type": "choice",
+      "q": "Me voy tarde: todavía tengo mucho trabajo ___ hacer.",
+      "options": [
+        "por",
+        "en",
+        "con",
+        "desde"
+      ],
+      "answer": 0,
+      "why": "*Por* + інфінітив — ще не зроблене: *trabajo por hacer*. *en, con, desde* такого значення не мають."
+    },
+    {
+      "id": "por-para-extended-2",
+      "type": "choice",
+      "q": "Voy ___ pan, vuelvo en cinco minutos.",
+      "options": [
+        "a para",
+        "a por",
+        "en",
+        "sobre"
+      ],
+      "answer": 1,
+      "why": "«Піти по щось» в Іспанії — *ir a por*. Українському «по» не відповідає ні *sobre*, ні *en*."
+    },
+    {
+      "id": "por-para-extended-3",
+      "type": "choice",
+      "q": "Llevo el paraguas ___ llueve.",
+      "options": [
+        "para si",
+        "si por",
+        "por si",
+        "para que"
+      ],
+      "answer": 2,
+      "why": "«На випадок, якщо» — *por si* + indicativo: *por si llueve*. *Para que* — мета, і воно вимагало б subjuntivo."
+    },
+    {
+      "id": "por-para-extended-4",
+      "type": "choice",
+      "q": "¿Nos vamos ya? — ___, podemos irnos ahora mismo: no tengo nada que hacer aquí.",
+      "options": [
+        "Por yo",
+        "En mí",
+        "A mí",
+        "Por mí"
+      ],
+      "answer": 3,
+      "why": "«Щодо мене, я не проти» — *por mí*. Після прийменника не *yo*, а *mí*; *a mí* й *en mí* цього не означають."
+    },
+    {
+      "id": "por-para-extended-5",
+      "type": "choice",
+      "q": "___, este es el mejor restaurante de la ciudad.",
+      "options": [
+        "Para mí",
+        "Por mí",
+        "Para yo",
+        "A mí"
+      ],
+      "answer": 0,
+      "why": "Це думка: «як на мене» — *para mí*. *Por mí* — «я не проти», а після *para* стоїть *mí*, а не *yo*."
+    },
+    {
+      "id": "por-para-extended-6",
+      "type": "choice",
+      "q": "___ tan joven, toca muy bien el piano: solo tiene seis años.",
+      "options": [
+        "Por ser",
+        "Para ser",
+        "Para estar",
+        "Por estar"
+      ],
+      "answer": 1,
+      "why": "«Як на свій юний вік» — *para ser*. *Por ser tan joven* означало б «через те, що юний», а це не причина; *joven* як вік — із *ser*."
+    },
+    {
+      "id": "por-para-extended-7",
+      "type": "choice",
+      "q": "Vendió la casa y se fue de la ciudad ___ siempre.",
+      "options": [
+        "en",
+        "de",
+        "para",
+        "a"
+      ],
+      "answer": 2,
+      "why": "«Назавжди» — сталий вираз *para siempre*."
+    },
+    {
+      "id": "por-para-extended-8",
+      "type": "choice",
+      "q": "Encontré esta foto ___ casualidad: estaba dentro de un libro.",
+      "options": [
+        "para",
+        "en",
+        "a",
+        "por"
+      ],
+      "answer": 3,
+      "why": "«Випадково» — *por casualidad*; *por* тут не замінюється."
+    },
+    {
+      "id": "por-para-extended-9",
+      "type": "choice",
+      "q": "Mañana cenamos en casa de Ana. ___, ¿has comprado el regalo?",
+      "options": [
+        "Por cierto",
+        "Para cierto",
+        "Por lo visto",
+        "Para siempre"
+      ],
+      "answer": 0,
+      "why": "«До речі» — *por cierto*. *Por lo visto* — «судячи з усього», воно не вводить нового питання."
+    },
+    {
+      "id": "por-para-extended-10",
+      "type": "choice",
+      "q": "Perdone, ¿hay una farmacia ___ aquí?",
+      "options": [
+        "para",
+        "por",
+        "en",
+        "a"
+      ],
+      "answer": 1,
+      "why": "«Десь тут» — *por aquí*: *por* робить місце приблизним. *En aquí* й *a aquí* не кажуть."
+    },
+    {
+      "id": "por-para-extended-11",
+      "type": "choice",
+      "q": "*Mis primos vienen por Navidad.* Коли вони приїжджають?",
+      "options": [
+        "Одразу після Різдва.",
+        "Десь на Різдво, приблизно в ті дні.",
+        "Задовго до Різдва."
+      ],
+      "answer": 1,
+      "why": "*Por* + свято — приблизний час: *por Navidad* «десь на Різдво»."
+    },
+    {
+      "id": "por-para-extended-12",
+      "type": "choice",
+      "q": "*La cena está por hacer.* Що це означає?",
+      "options": [
+        "Вечеря вже готова.",
+        "Вечерю готують просто зараз.",
+        "Вечерю ще не приготували."
+      ],
+      "answer": 2,
+      "why": "*Estar por* + інфінітив про річ — «ще не зроблено». «Готують зараз» — *están haciendo la cena*, «готова» — *está hecha*."
+    },
+    {
+      "id": "por-para-extended-13",
+      "type": "choice",
+      "q": "Marta no ha venido a trabajar. ___, está enferma.",
+      "options": [
+        "Por lo visto",
+        "Para lo visto",
+        "Para entonces",
+        "Para siempre"
+      ],
+      "answer": 0,
+      "why": "«Мабуть, судячи з усього» — *por lo visto*, завжди з *por*. *Para entonces* — «на той час»."
+    },
+    {
+      "id": "por-para-extended-14",
+      "type": "choice",
+      "q": "No creo que haga frío, pero llevo una chaqueta ___.",
+      "options": [
+        "para si acaso",
+        "por si acaso",
+        "para siempre",
+        "por lo visto"
+      ],
+      "answer": 1,
+      "why": "«Про всяк випадок» — *por si acaso*, може стояти в кінці речення. *Para si* не існує."
+    },
+    {
+      "id": "por-para-extended-15",
+      "type": "fill",
+      "q": "Son las doce y las camas están todavía ___ hacer.",
+      "answer": [
+        "por",
+        "sin"
+      ],
+      "why": "*Por* + інфінітив — ще не зроблене: *por hacer*. Так само можна *sin hacer*."
+    },
+    {
+      "id": "por-para-extended-16",
+      "type": "fill",
+      "q": "Te dejo mi número por ___ necesitas algo.",
+      "answer": [
+        "si"
+      ],
+      "why": "«На випадок, якщо» — *por si* + indicativo *necesitas*."
+    },
+    {
+      "id": "por-para-extended-17",
+      "type": "fill",
+      "q": "Se ha ido ___ siempre: no va a volver.",
+      "answer": [
+        "para"
+      ],
+      "why": "«Назавжди» — *para siempre*."
+    },
+    {
+      "id": "por-para-extended-18",
+      "type": "fill",
+      "q": "No queda leche. Voy a ___ una botella al supermercado.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Піти по щось» — *ir a por*: *voy a por una botella*."
+    },
+    {
+      "id": "por-para-extended-19",
+      "type": "fill",
+      "q": "¿Pedimos una pizza? — Por ___, perfecto.",
+      "answer": [
+        "mí"
+      ],
+      "hint": "(я)",
+      "why": "*Por mí* — «я не проти». Після прийменника — *mí*, а не *yo*."
+    },
+    {
+      "id": "por-para-extended-20",
+      "type": "fill",
+      "q": "Llevo dinero por si ___ (haber) que pagar el aparcamiento.",
+      "answer": [
+        "hay"
+      ],
+      "why": "Після *por si* — indicativo: *hay que pagar*. Futuro *habrá* й subjuntivo *haya* тут не вживають."
+    },
+    {
+      "id": "por-para-extended-21",
+      "type": "fill",
+      "q": "Por lo ___, mañana no hay clase: lo pone en la página web.",
+      "answer": [
+        "visto"
+      ],
+      "hint": "(судячи з усього)",
+      "why": "*Por lo visto* — «судячи з усього», готовий вираз."
+    },
+    {
+      "id": "por-para-extended-22",
+      "type": "order",
+      "words": [
+        "Llevo",
+        "el",
+        "paraguas",
+        "por",
+        "si",
+        "llueve"
+      ],
+      "answer": [
+        "Llevo el paraguas por si llueve",
+        "Por si llueve llevo el paraguas"
+      ],
+      "hint": "Беру парасольку на випадок дощу.",
+      "why": "*Por si* + indicativo *llueve*, хоч дощ іще лише можливий."
+    },
+    {
+      "id": "por-para-extended-23",
+      "type": "order",
+      "words": [
+        "Queda",
+        "mucho",
+        "trabajo",
+        "por",
+        "hacer"
+      ],
+      "answer": [
+        "Queda mucho trabajo por hacer"
+      ],
+      "hint": "Ще багато роботи не зроблено.",
+      "why": "*Quedar* + іменник + *por* + інфінітив: *por hacer* «ще не зроблено»."
+    },
+    {
+      "id": "por-para-extended-24",
+      "type": "order",
+      "words": [
+        "Voy",
+        "a",
+        "por",
+        "los",
+        "niños"
+      ],
+      "answer": [
+        "Voy a por los niños"
+      ],
+      "hint": "Я йду по дітей.",
+      "why": "«Піти по когось» в Іспанії — *ir a por*."
+    },
+    {
+      "id": "por-para-extended-25",
+      "type": "order",
+      "words": [
+        "Para",
+        "mí",
+        "es",
+        "demasiado",
+        "caro"
+      ],
+      "answer": [
+        "Para mí es demasiado caro",
+        "Es demasiado caro para mí"
+      ],
+      "hint": "Як на мене, це задорого.",
+      "why": "Думка — *para mí*; вираз може стояти на початку або в кінці."
+    },
+    {
+      "id": "por-para-extended-26",
+      "type": "order",
+      "words": [
+        "Hay",
+        "un",
+        "banco",
+        "por",
+        "aquí"
+      ],
+      "answer": [
+        "Hay un banco por aquí",
+        "Por aquí hay un banco"
+      ],
+      "hint": "Десь тут є банк.",
+      "why": "*Por aquí* — «десь тут», приблизне місце; існування — *hay*."
+    }
+  ]
+}

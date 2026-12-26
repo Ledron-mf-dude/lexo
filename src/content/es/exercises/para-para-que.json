@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "para-para-que-1",
+      "type": "choice",
+      "q": "Te lo explico otra vez para que lo ___.",
+      "options": [
+        "entiendas",
+        "entiendes",
+        "entender",
+        "entenderás"
+      ],
+      "answer": 0,
+      "why": "Пояснюю я, а зрозуміти маєш ти: *para que* + subjuntivo — *entiendas*. Indicativo після *para que* не буває, а інфінітив стоїть без *que*."
+    },
+    {
+      "id": "para-para-que-2",
+      "type": "choice",
+      "q": "Estudio mucho ___ el examen.",
+      "options": [
+        "para que aprobar",
+        "para aprobar",
+        "para apruebo",
+        "que aprobar"
+      ],
+      "answer": 1,
+      "why": "Вчуся я, і складаю іспит теж я: та сама особа — *para* + інфінітив. *Que* перед інфінітивом зайве."
+    },
+    {
+      "id": "para-para-que-3",
+      "type": "choice",
+      "q": "He comprado un ordenador ___ mis hijos estudien en casa.",
+      "options": [
+        "para",
+        "porque",
+        "para que",
+        "por"
+      ],
+      "answer": 2,
+      "why": "Купив я, а вчитися будуть діти: особи різні — *para que* + subjuntivo *estudien*. *Porque* пояснює причину й потребує indicativo."
+    },
+    {
+      "id": "para-para-que-4",
+      "type": "choice",
+      "q": "Habla más bajo para que el niño no ___.",
+      "options": [
+        "se despierta",
+        "despertarse",
+        "se despertará",
+        "se despierte"
+      ],
+      "answer": 3,
+      "why": "«Щоб не прокинувся» — *para que no* + subjuntivo: *se despierte*. *Se despierta* і *se despertará* — indicativo."
+    },
+    {
+      "id": "para-para-que-5",
+      "type": "choice",
+      "q": "Quiero ___ vengas a mi cumpleaños.",
+      "options": [
+        "que",
+        "para que",
+        "para",
+        "por que"
+      ],
+      "answer": 0,
+      "why": "Після *querer* «щоб» — просто *que*. *Para que* називає мету іншої дії, а тут саме бажання."
+    },
+    {
+      "id": "para-para-que-6",
+      "type": "choice",
+      "q": "Salimos temprano para ___ tarde.",
+      "options": [
+        "no llegamos",
+        "no llegar",
+        "que no llegar",
+        "llegar no"
+      ],
+      "answer": 1,
+      "why": "Виходимо ми, і не хочемо спізнитися теж ми: *para* + *no* + інфінітив. *no* стоїть перед дієсловом."
+    },
+    {
+      "id": "para-para-que-7",
+      "type": "choice",
+      "q": "—¿___ quieres tanto papel? —Para hacer carteles (плакати).",
+      "options": [
+        "Para que",
+        "Porque",
+        "Para qué",
+        "Por eso"
+      ],
+      "answer": 2,
+      "why": "Питання «навіщо?» — *¿para qué?*, окремо й зі знаком наголосу. *Para que* без знака з'єднує дві частини речення."
+    },
+    {
+      "id": "para-para-que-8",
+      "type": "choice",
+      "q": "Te dejo mis llaves para que ___ entrar.",
+      "options": [
+        "puedes",
+        "poder",
+        "podrás",
+        "puedas"
+      ],
+      "answer": 3,
+      "why": "Ключі лишаю я, увійти зможеш ти: *para que* + subjuntivo — *puedas*. Українське «міг» — форма минулого, але іспанською теперішній."
+    },
+    {
+      "id": "para-para-que-9",
+      "type": "choice",
+      "q": "Ana ha llamado ___ una mesa para cuatro.",
+      "options": [
+        "para reservar",
+        "para que reservar",
+        "para reserva",
+        "para reservando"
+      ],
+      "answer": 0,
+      "why": "Дзвонить Ана, бронює теж Ана: *para* + інфінітив. Після прийменника не буває ні особової форми, ні *gerundio*."
+    },
+    {
+      "id": "para-para-que-10",
+      "type": "choice",
+      "q": "Os escribo para que ___ la dirección del hotel.",
+      "options": [
+        "tenéis",
+        "tengáis",
+        "tener",
+        "tendréis"
+      ],
+      "answer": 1,
+      "why": "Пишу я, адресу матимете ви: *para que* + subjuntivo *vosotros tengáis*. *tenéis* і *tendréis* — indicativo."
+    },
+    {
+      "id": "para-para-que-11",
+      "type": "choice",
+      "q": "Abre la ventana para que ___ un poco de aire.",
+      "options": [
+        "entra",
+        "entrar",
+        "entre",
+        "entrará"
+      ],
+      "answer": 2,
+      "why": "Відчиняєш ти, а заходить повітря: підмети різні, хоч другий і не людина, — *para que entre*."
+    },
+    {
+      "id": "para-para-que-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Te llamo para te invitar a cenar.",
+        "Te llamo para que invitarte a cenar.",
+        "Te llamo para te invito a cenar.",
+        "Te llamo para invitarte a cenar."
+      ],
+      "answer": 3,
+      "why": "Телефоную я, запрошую теж я: *para* + інфінітив, а займенник — у його кінці: *invitarte*."
+    },
+    {
+      "id": "para-para-que-13",
+      "type": "fill",
+      "q": "Te mando la foto para que la ___ (ver).",
+      "answer": [
+        "veas"
+      ],
+      "hint": "(ти)",
+      "why": "Надсилаю я, побачиш ти: *para que* + subjuntivo — *veas*, від *veo*."
+    },
+    {
+      "id": "para-para-que-14",
+      "type": "fill",
+      "q": "Voy al supermercado para ___ (comprar) leche.",
+      "answer": [
+        "comprar"
+      ],
+      "why": "Іду я, купую я: та сама особа — *para* + інфінітив, без *que*."
+    },
+    {
+      "id": "para-para-que-15",
+      "type": "fill",
+      "q": "Los profesores repiten la regla para que los alumnos la ___ (recordar).",
+      "answer": [
+        "recuerden"
+      ],
+      "why": "Повторюють учителі, а пам'ятати мають учні: *para que* + subjuntivo, зі зміною *o → ue*: *recuerden*."
+    },
+    {
+      "id": "para-para-que-16",
+      "type": "fill",
+      "q": "Escríbelo para ___ no se te olvide.",
+      "answer": [
+        "que"
+      ],
+      "hint": "(щоб не забути)",
+      "why": "Далі стоїть особова форма *olvide*, тому потрібне *que*: *para que no se te olvide* — «щоб не забути»."
+    },
+    {
+      "id": "para-para-que-17",
+      "type": "fill",
+      "q": "¿Para ___ sirve este botón, para encender la luz?",
+      "answer": [
+        "qué"
+      ],
+      "strict": true,
+      "hint": "(для чого?)",
+      "why": "У питанні — *qué* зі знаком наголосу: *¿para qué?* — «для чого?». Тут рахується саме написання."
+    },
+    {
+      "id": "para-para-que-18",
+      "type": "fill",
+      "q": "Pongo un poco de música para que vosotros ___ (bailar).",
+      "answer": [
+        "bailéis"
+      ],
+      "why": "Вмикаю я, танцюєте ви: *para que* + subjuntivo. У *bailar* з'являється *e*: *bailéis*."
+    },
+    {
+      "id": "para-para-que-19",
+      "type": "fill",
+      "q": "Te lo digo ahora para que mañana no ___ (haber) problemas.",
+      "answer": [
+        "haya"
+      ],
+      "why": "*para que* завжди з subjuntivo; від *haber* (*hay*) — *haya*, і в множині форма та сама."
+    },
+    {
+      "id": "para-para-que-20",
+      "type": "order",
+      "words": [
+        "Te",
+        "llamo",
+        "para",
+        "que",
+        "vengas"
+      ],
+      "answer": [
+        "Te llamo para que vengas"
+      ],
+      "hint": "Я дзвоню тобі, щоб ти прийшов.",
+      "why": "Дзвоню я, прийти маєш ти: *para que* + subjuntivo *vengas*."
+    },
+    {
+      "id": "para-para-que-21",
+      "type": "order",
+      "words": [
+        "Ahorro",
+        "dinero",
+        "para",
+        "comprar",
+        "un",
+        "coche"
+      ],
+      "answer": [
+        "Ahorro dinero para comprar un coche",
+        "Para comprar un coche ahorro dinero"
+      ],
+      "hint": "Я відкладаю гроші, щоб купити машину.",
+      "why": "Та сама особа — *para* + інфінітив *comprar*, без *que*."
+    },
+    {
+      "id": "para-para-que-22",
+      "type": "order",
+      "words": [
+        "Habla",
+        "despacio",
+        "para",
+        "que",
+        "te",
+        "entiendan"
+      ],
+      "answer": [
+        "Habla despacio para que te entiendan"
+      ],
+      "hint": "Говори повільно, щоб тебе зрозуміли.",
+      "why": "Говориш ти, а розуміють інші: *para que* + subjuntivo *entiendan*; *te* — перед дієсловом."
+    },
+    {
+      "id": "para-para-que-23",
+      "type": "order",
+      "words": [
+        "Corremos",
+        "para",
+        "no",
+        "perder",
+        "el",
+        "tren"
+      ],
+      "answer": [
+        "Corremos para no perder el tren"
+      ],
+      "hint": "Ми біжимо, щоб не спізнитися на потяг.",
+      "why": "Та сама особа: *para* + *no* + інфінітив."
+    },
+    {
+      "id": "para-para-que-24",
+      "type": "order",
+      "words": [
+        "Quiero",
+        "que",
+        "me",
+        "ayudes"
+      ],
+      "answer": [
+        "Quiero que me ayudes"
+      ],
+      "hint": "Я хочу, щоб ти мені допоміг.",
+      "why": "Після *quiero* «щоб» — просто *que*, без *para*; далі subjuntivo *ayudes*."
+    }
+  ]
+}

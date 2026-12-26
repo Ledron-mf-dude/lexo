@@ -1,0 +1,305 @@
+{
+  "questions": [
+    {
+      "id": "cause-consequence-1",
+      "type": "choice",
+      "q": "El vuelo se retrasó ___ la niebla.",
+      "options": [
+        "debido a",
+        "debido",
+        "ya que",
+        "por lo tanto"
+      ],
+      "answer": 0,
+      "why": "Далі йде іменник *la niebla*, тому *debido a*. Без *a* вислів неповний, *ya que* вимагає речення з дієсловом, а *por lo tanto* вводить наслідок."
+    },
+    {
+      "id": "cause-consequence-2",
+      "type": "choice",
+      "q": "___ estás en la cocina, ¿me traes un vaso de agua?",
+      "options": [
+        "Debido a",
+        "Ya que",
+        "Gracias a",
+        "Por lo tanto"
+      ],
+      "answer": 1,
+      "why": "Далі ціле речення *estás en la cocina*, і причина відома обом: *ya que*. *Debido a* і *gracias a* стоять перед іменником."
+    },
+    {
+      "id": "cause-consequence-3",
+      "type": "choice",
+      "q": "He encontrado un piso muy bueno ___ la ayuda de Marta.",
+      "options": [
+        "por culpa de",
+        "gracias por",
+        "gracias a",
+        "ya que"
+      ],
+      "answer": 2,
+      "why": "Результат добрий, далі іменник — *gracias a*. *por culpa de* — про погане, а *gracias por* — «дякую за», а не «завдяки»."
+    },
+    {
+      "id": "cause-consequence-4",
+      "type": "choice",
+      "q": "Hemos perdido el tren ___ Pablo: ha tardado una hora en vestirse.",
+      "options": [
+        "gracias por",
+        "ya que",
+        "por lo tanto",
+        "por culpa de"
+      ],
+      "answer": 3,
+      "why": "Хтось винен у поганому — *por culpa de* + людина. *ya que* потребує дієслова, *por lo tanto* вводить наслідок."
+    },
+    {
+      "id": "cause-consequence-5",
+      "type": "choice",
+      "q": "La película era ___ aburrida que nos fuimos.",
+      "options": [
+        "tan",
+        "tanto",
+        "tanta",
+        "muy"
+      ],
+      "answer": 0,
+      "why": "Перед прикметником — *tan… que*. *tanto / tanta* стоять перед іменником, а *muy* не утворює пари з *que*."
+    },
+    {
+      "id": "cause-consequence-6",
+      "type": "choice",
+      "q": "Había ___ gente que no pudimos entrar.",
+      "options": [
+        "tan",
+        "tanta",
+        "tanto",
+        "tantas"
+      ],
+      "answer": 1,
+      "why": "Перед іменником *tanto* узгоджується: *la gente* — жіночий рід однини, хоч означає багато людей. *tan* — лише перед прикметником чи прислівником."
+    },
+    {
+      "id": "cause-consequence-7",
+      "type": "choice",
+      "q": "Estaba tan cansado ___ me dormí en el sofá.",
+      "options": [
+        "como",
+        "de",
+        "que",
+        "para"
+      ],
+      "answer": 2,
+      "why": "Наслідок після *tan* починає *que*: «такий утомлений, що». *tan… como* — це порівняння («такий, як»)."
+    },
+    {
+      "id": "cause-consequence-8",
+      "type": "choice",
+      "q": "Mi hermano es tan alto ___ mi padre.",
+      "options": [
+        "que",
+        "de",
+        "más",
+        "como"
+      ],
+      "answer": 3,
+      "why": "Тут не наслідок, а порівняння двох людей: *tan… como*. *tan… que* потребувало б речення з дієсловом."
+    },
+    {
+      "id": "cause-consequence-9",
+      "type": "choice",
+      "q": "No has estudiado nada; ___, no vas a aprobar.",
+      "options": [
+        "por lo tanto",
+        "ya que",
+        "puesto que",
+        "debido a"
+      ],
+      "answer": 0,
+      "why": "Друга частина — наслідок першої: *por lo tanto*. *ya que* і *puesto que* вводять причину, *debido a* — іменник."
+    },
+    {
+      "id": "cause-consequence-10",
+      "type": "choice",
+      "q": "A Juan lo despidieron ___ llegar tarde todos los días.",
+      "options": [
+        "ya que",
+        "por",
+        "porque",
+        "debido"
+      ],
+      "answer": 1,
+      "why": "Перед інфінітивом причину вводить *por*: *por llegar tarde*. *Porque* і *ya que* вимагають особової форми: *porque llegaba tarde*."
+    },
+    {
+      "id": "cause-consequence-11",
+      "type": "choice",
+      "q": "Trabaja ___ que casi no ve a sus hijos.",
+      "options": [
+        "tan",
+        "tantos",
+        "tanto",
+        "muy"
+      ],
+      "answer": 2,
+      "why": "Після дієслова — незмінне *tanto que*. *tan* не може стояти саме, без прикметника чи прислівника."
+    },
+    {
+      "id": "cause-consequence-12",
+      "type": "choice",
+      "q": "Оберіть переклад: «Через негоду рейсів не було».",
+      "options": [
+        "Debido el mal tiempo, no hubo vuelos.",
+        "Ya que el mal tiempo, no hubo vuelos.",
+        "Debido a que el mal tiempo, no hubo vuelos.",
+        "Debido al mal tiempo, no hubo vuelos."
+      ],
+      "answer": 3,
+      "why": "*El mal tiempo* — іменник, тому *debido a*, що зливається з артиклем: *debido al*. *ya que* і *debido a que* потребують дієслова."
+    },
+    {
+      "id": "cause-consequence-13",
+      "type": "fill",
+      "q": "Hace ___ frío que no quiero salir de casa.",
+      "answer": [
+        "tanto"
+      ],
+      "hint": "(tan чи tanto?)",
+      "why": "*Frío* тут іменник чоловічого роду (*hace frío*), тому *tanto*, а не *tan*."
+    },
+    {
+      "id": "cause-consequence-14",
+      "type": "fill",
+      "q": "Mi profesora habla ___ rápido que no la entiendo.",
+      "answer": [
+        "tan"
+      ],
+      "hint": "(tan чи tanto?)",
+      "why": "*Rápido* тут прислівник, тому *tan… que*."
+    },
+    {
+      "id": "cause-consequence-15",
+      "type": "fill",
+      "q": "Me hicieron ___ preguntas que me puse nervioso.",
+      "answer": [
+        "tantas"
+      ],
+      "hint": "(tanto у правильній формі)",
+      "why": "*Preguntas* — жіночий рід множини: *tantas preguntas que*."
+    },
+    {
+      "id": "cause-consequence-16",
+      "type": "fill",
+      "q": "Aprobé el examen gracias ___ ti.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Завдяки» — *gracias a*. *Gracias por* — «дякую за»: *gracias por tu ayuda*."
+    },
+    {
+      "id": "cause-consequence-17",
+      "type": "fill",
+      "q": "Llegamos tarde por culpa ___ tráfico.",
+      "answer": [
+        "del"
+      ],
+      "hint": "(прийменник + артикль)",
+      "why": "*Por culpa de* + *el tráfico* = *por culpa del tráfico*: *de* й *el* завжди зливаються."
+    },
+    {
+      "id": "cause-consequence-18",
+      "type": "fill",
+      "q": "Ayer perdí el último autobús, de modo que ___ (tener, yo) que volver a casa a pie.",
+      "answer": [
+        "tuve"
+      ],
+      "why": "*De modo que* вводить справжній наслідок, тому indicativo; подія вчорашня й завершена — *tuve*."
+    },
+    {
+      "id": "cause-consequence-19",
+      "type": "fill",
+      "q": "Estaba tan nervioso antes del examen ___ no desayuné nada.",
+      "answer": [
+        "que"
+      ],
+      "hint": "(одне слово)",
+      "why": "«Такий…, що» — *tan… que*. *Como* потрібне лише для порівняння."
+    },
+    {
+      "id": "cause-consequence-20",
+      "type": "order",
+      "words": [
+        "Tengo",
+        "tanto",
+        "trabajo",
+        "que",
+        "no",
+        "puedo",
+        "salir"
+      ],
+      "answer": [
+        "Tengo tanto trabajo que no puedo salir"
+      ],
+      "hint": "У мене стільки роботи, що я не можу вийти.",
+      "why": "*Tanto* + іменник *trabajo* + *que* + наслідок в indicativo."
+    },
+    {
+      "id": "cause-consequence-21",
+      "type": "order",
+      "words": [
+        "El",
+        "concierto",
+        "se",
+        "canceló",
+        "debido",
+        "a",
+        "la",
+        "lluvia"
+      ],
+      "answer": [
+        "El concierto se canceló debido a la lluvia",
+        "Debido a la lluvia, se canceló el concierto",
+        "Debido a la lluvia, el concierto se canceló",
+        "Se canceló el concierto debido a la lluvia"
+      ],
+      "hint": "Концерт скасували через дощ.",
+      "why": "*Debido a* стоїть перед іменником *la lluvia*; причина може бути в кінці або на початку."
+    },
+    {
+      "id": "cause-consequence-22",
+      "type": "order",
+      "words": [
+        "Comí",
+        "tanto",
+        "que",
+        "me",
+        "dolió",
+        "el",
+        "estómago"
+      ],
+      "answer": [
+        "Comí tanto que me dolió el estómago"
+      ],
+      "hint": "Я так багато з'їв, що в мене заболів живіт.",
+      "why": "Після дієслова — *tanto que*, без узгодження. *Tan* тут неможливе."
+    },
+    {
+      "id": "cause-consequence-23",
+      "type": "order",
+      "words": [
+        "Esperaremos",
+        "aquí",
+        "ya",
+        "que",
+        "está",
+        "lloviendo"
+      ],
+      "answer": [
+        "Esperaremos aquí ya que está lloviendo",
+        "Ya que está lloviendo, esperaremos aquí"
+      ],
+      "hint": "Почекаємо тут, оскільки йде дощ.",
+      "why": "*Ya que* + речення з дієсловом. На відміну від *como*, воно може стояти й у середині."
+    }
+  ]
+}

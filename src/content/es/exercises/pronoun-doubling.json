@@ -1,0 +1,302 @@
+{
+  "questions": [
+    {
+      "id": "pronoun-doubling-1",
+      "type": "choice",
+      "q": "Este libro ya ___ leído dos veces.",
+      "options": [
+        "lo he",
+        "he",
+        "la he",
+        "he lo"
+      ],
+      "answer": 0,
+      "why": "Прямий додаток *este libro* стоїть на початку, тому його повторює займенник: *lo he leído*. *la* — для жіночого роду, а після *he* займенник не ставлять."
+    },
+    {
+      "id": "pronoun-doubling-2",
+      "type": "choice",
+      "q": "A Marta ___ vi ayer en el gimnasio.",
+      "options": [
+        "lo",
+        "la",
+        "se",
+        "me"
+      ],
+      "answer": 1,
+      "why": "*A Marta* — додаток на початку, тож потрібен займенник жіночого роду: *la vi*. *lo* — чоловічий рід."
+    },
+    {
+      "id": "pronoun-doubling-3",
+      "type": "choice",
+      "q": "Las entradas ___ compré por internet.",
+      "options": [
+        "los",
+        "la",
+        "las",
+        "les"
+      ],
+      "answer": 2,
+      "why": "*Las entradas* — жіночий рід, множина, отже *las compré*. *les* відповідає на «кому?», а не «що?»."
+    },
+    {
+      "id": "pronoun-doubling-4",
+      "type": "choice",
+      "q": "—¿Dónde está el jefe? —No ___ sé.",
+      "options": [
+        "la",
+        "le",
+        "se",
+        "lo"
+      ],
+      "answer": 3,
+      "why": "*Lo* замінює цілу думку «де начальник». Можна сказати й просто *No sé*, але *la* чи *le* тут неможливі."
+    },
+    {
+      "id": "pronoun-doubling-5",
+      "type": "choice",
+      "q": "Ana parece española, pero no ___ es: es italiana.",
+      "options": [
+        "lo",
+        "la",
+        "le",
+        "se"
+      ],
+      "answer": 0,
+      "why": "Прикметник після *ser* замінює незмінне *lo*, навіть коли мова про жінку. *la* замінює іменник-додаток, а не ознаку."
+    },
+    {
+      "id": "pronoun-doubling-6",
+      "type": "choice",
+      "q": "Mis hermanos están cansados, pero yo no ___ estoy.",
+      "options": [
+        "los",
+        "lo",
+        "le",
+        "me"
+      ],
+      "answer": 1,
+      "why": "Після *estar* ознаку замінює незмінне *lo*: рід і число не важать, тому не *los*."
+    },
+    {
+      "id": "pronoun-doubling-7",
+      "type": "choice",
+      "q": "Pablo es médico, pero no lo ___.",
+      "options": [
+        "gusta",
+        "parezca",
+        "parece",
+        "parecen"
+      ],
+      "answer": 2,
+      "why": "«Не схожий на лікаря» — *no lo parece*: *lo* замінює *médico*. Факт — indicativo, тому не *parezca*; *parecen* — множина, а *gusta* потребує *le*."
+    },
+    {
+      "id": "pronoun-doubling-8",
+      "type": "choice",
+      "q": "Ayer ___ un ordenador nuevo.",
+      "options": [
+        "lo compré",
+        "le lo compré",
+        "compré lo",
+        "compré"
+      ],
+      "answer": 3,
+      "why": "Додаток *un ordenador nuevo* стоїть після дієслова, тому займенник зайвий. *Lo* потрібне, лише коли означений додаток іде першим: *El ordenador lo compré ayer*."
+    },
+    {
+      "id": "pronoun-doubling-9",
+      "type": "choice",
+      "q": "A mí nadie ___ ha dicho nada.",
+      "options": [
+        "me",
+        "mí",
+        "yo",
+        "le"
+      ],
+      "answer": 0,
+      "why": "*A mí* ніколи не стоїть саме: поруч має бути *me*. Довга форма лише підкреслює, кому саме не сказали; *le* — це «йому, їй», а не «мені»."
+    },
+    {
+      "id": "pronoun-doubling-10",
+      "type": "choice",
+      "q": "Lucía siempre lleva ___ una foto de sus hijos.",
+      "options": [
+        "con sí",
+        "consigo",
+        "con se",
+        "consí"
+      ],
+      "answer": 1,
+      "why": "«Із собою» про третю особу — одне слово *consigo*, як *conmigo* і *contigo*. *con sí* не кажуть."
+    },
+    {
+      "id": "pronoun-doubling-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "A tus padres conocí los en la boda.",
+        "A tus padres lo conocí en la boda.",
+        "A tus padres los conocí en la boda.",
+        "Tus padres conocí en la boda."
+      ],
+      "answer": 2,
+      "why": "Додаток на початку має особове *a* і повторюється займенником множини: *a tus padres los conocí*. Займенник стоїть перед дієсловом."
+    },
+    {
+      "id": "pronoun-doubling-12",
+      "type": "choice",
+      "q": "Оберіть переклад: «Ці фотографії я зберіг у телефоні».",
+      "options": [
+        "Estas fotos he guardado las en el móvil.",
+        "Estas fotos lo he guardado en el móvil.",
+        "Estas fotos las he guardadas en el móvil.",
+        "Estas fotos las he guardado en el móvil."
+      ],
+      "answer": 3,
+      "why": "*Estas fotos* → *las*, перед *he*. Participio з *haber* не змінюється, тому *guardado*, а не *guardadas*."
+    },
+    {
+      "id": "pronoun-doubling-13",
+      "type": "fill",
+      "q": "La cena ___ prepara siempre mi padre.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(займенник)",
+      "why": "*La cena* — додаток, що стоїть першим, отже займенник *la*: «вечерю завжди готує тато»."
+    },
+    {
+      "id": "pronoun-doubling-14",
+      "type": "fill",
+      "q": "Los deberes ya ___ he hecho.",
+      "answer": [
+        "los"
+      ],
+      "hint": "(займенник)",
+      "why": "*Los deberes* на початку — повторюємо займенником *los* перед *he*."
+    },
+    {
+      "id": "pronoun-doubling-15",
+      "type": "fill",
+      "q": "A Pablo ___ vi ayer en el metro.",
+      "answer": [
+        "lo",
+        "le"
+      ],
+      "hint": "(займенник)",
+      "why": "*A Pablo* на початку вимагає займенника: *lo vi*. В Іспанії про чоловіка кажуть і *le vi* — це прийнятий leísmo."
+    },
+    {
+      "id": "pronoun-doubling-16",
+      "type": "fill",
+      "q": "Mi abuela ___ sabe todo sobre plantas.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник разом із todo)",
+      "why": "*Todo* як прямий додаток зазвичай супроводжує *lo*: *lo sabe todo*."
+    },
+    {
+      "id": "pronoun-doubling-17",
+      "type": "fill",
+      "q": "—¿Estáis listas? —Sí, ya ___ estamos.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник)",
+      "why": "Прикметник *listas* після *estar* замінює незмінне *lo*, хоч мова про кількох жінок."
+    },
+    {
+      "id": "pronoun-doubling-18",
+      "type": "fill",
+      "q": "A ti ___ llamaron ayer, pero a mí no.",
+      "answer": [
+        "te"
+      ],
+      "hint": "(займенник)",
+      "why": "Поруч із *a ti* обов'язковий короткий займенник *te*. Довга форма показує контраст із *a mí*."
+    },
+    {
+      "id": "pronoun-doubling-19",
+      "type": "fill",
+      "q": "Ana es muy segura: confía mucho en sí ___.",
+      "answer": [
+        "misma"
+      ],
+      "hint": "(mismo у правильній формі)",
+      "why": "«У самій собі» — *en sí misma*; *mismo* узгоджується з *Ana*. *Sí* тут пишеться зі знаком наголосу."
+    },
+    {
+      "id": "pronoun-doubling-20",
+      "type": "order",
+      "words": [
+        "Ese",
+        "hotel",
+        "no",
+        "lo",
+        "conozco"
+      ],
+      "answer": [
+        "Ese hotel no lo conozco"
+      ],
+      "hint": "Того готелю я не знаю.",
+      "why": "Додаток *ese hotel* стоїть першим, тож далі *no* + *lo* + дієслово."
+    },
+    {
+      "id": "pronoun-doubling-21",
+      "type": "order",
+      "words": [
+        "A",
+        "Ana",
+        "la",
+        "he",
+        "visto",
+        "en",
+        "el",
+        "parque"
+      ],
+      "answer": [
+        "A Ana la he visto en el parque"
+      ],
+      "hint": "Ану я бачив у парку.",
+      "why": "*A Ana* на початку повторює займенник *la* перед *he visto*."
+    },
+    {
+      "id": "pronoun-doubling-22",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "lo",
+        "sabe",
+        "todo"
+      ],
+      "answer": [
+        "Mi hermano lo sabe todo",
+        "Mi hermano todo lo sabe",
+        "Todo lo sabe mi hermano",
+        "Lo sabe todo mi hermano"
+      ],
+      "hint": "Мій брат усе знає.",
+      "why": "*Todo* як додаток поєднується з *lo*. Найзвичніше — *lo sabe todo*."
+    },
+    {
+      "id": "pronoun-doubling-23",
+      "type": "order",
+      "words": [
+        "Ya",
+        "te",
+        "lo",
+        "dije",
+        "ayer"
+      ],
+      "answer": [
+        "Ya te lo dije ayer",
+        "Ayer ya te lo dije"
+      ],
+      "hint": "Я ж тобі це вчора казав.",
+      "why": "*Lo* замінює цілу думку, а *te* — «тобі»; разом вони стоять перед дієсловом: *te lo dije*."
+    }
+  ]
+}

@@ -49,7 +49,7 @@ tags: [teilnehmen an, sich bewerben um, bestehen aus, abhängen von, sich gewöh
 
 - **sich bewerben um** + Akkusativ (подаватися на): *Olena bewirbt sich **um einen** Ausbildungsplatz.* — Олена подається на місце навчання. А фірму називаємо з *bei*: *Sie bewirbt sich **bei** einer Bank.*
 - **es geht um** + Akkusativ (ідеться про): *In dem Film geht es **um eine** Familie.* — У фільмі йдеться про одну родину.
-- **leiden unter** + Dativ (страждати від): *Viele Menschen leiden **unter dem** Lärm (шум).* — Багато людей потерпає від шуму.
+- **leiden unter** + Dativ (страждати від): *Viele Menschen leiden **unter dem** Lärm (шум).* — Багато людей потерпає від шуму. Про хворобу кажуть *leiden **an*** + Dativ.
 - **warnen vor** + Dativ (попереджати про небезпеку): *Das Radio warnt **vor dem** Sturm.* — Радіо попереджає про бурю.
 - **schützen vor** + Dativ (захищати від): *Die Creme schützt **vor der** Sonne.* — Крем захищає від сонця.
 
@@ -104,4 +104,4 @@ tags: [teilnehmen an, sich bewerben um, bestehen aus, abhängen von, sich gewöh
 - ✗ *Ich verzichte von Zucker.* → ✓ *Ich verzichte **auf** Zucker.*
 - ✗ *Ich gratuliere dir mit dem Geburtstag.* → ✓ *Ich gratuliere dir **zum** Geburtstag.*
 - ✗ *Du kannst dich auf mir verlassen.* → ✓ *Du kannst dich auf **mich** verlassen.*
-- ✗ *Er hat sich dem Chef auf den Lärm beschwert.* → ✓ *Er hat sich **beim** Chef **über** den Lärm beschwert.*
+- ✗ *Er hat sich dem Chef auf den Lärm beschwert.* → ✓ *Er hat sich **beim** Chef **über** den Lärm beschwert.* / *Er hat sich **über** den Lärm **beim** Chef beschwert.*

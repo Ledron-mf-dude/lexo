@@ -81,7 +81,7 @@
     {
       "id": "hin-her-7",
       "type": "choice",
-      "q": "Wir sitzen im Auto vor deinem Haus. Komm bitte zu uns ___!",
+      "q": "Wir stehen vor deinem Haus. Komm bitte zu uns ___!",
       "options": [
         "heraus",
         "hinaus",
@@ -112,10 +112,10 @@
         "dorthin",
         "dort",
         "dorther",
-        "hierher"
+        "woher"
       ],
       "answer": 0,
-      "why": "«Туди» — *dorthin*, бо є рух. *dort* — «там», *dorther* — «звідти», а *hierher* сказали б, перебуваючи в місті."
+      "why": "«Туди» — *dorthin*, бо є рух. *dort* — «там», без руху, *dorther* — «звідти», а *woher* — питальне слово «звідки»."
     },
     {
       "id": "hin-her-10",
@@ -195,7 +195,9 @@
       "answer": [
         "hingehen",
         "dorthin gehen",
-        "dahin gehen"
+        "dahin gehen",
+        "dort hingehen",
+        "da hingehen"
       ],
       "why": "«Піти туди» — *hingehen*, в інфінітиві разом; можна й *dorthin gehen*.",
       "hint": "(піти туди)"

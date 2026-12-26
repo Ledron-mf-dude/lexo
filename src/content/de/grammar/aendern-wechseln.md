@@ -67,7 +67,7 @@ tags: [ändern, sich ändern, verändern, sich verändern, wechseln, tauschen, u
 
 ## Типові помилки
 
-- ✗ *Im April ändert das Wetter jeden Tag.* → ✓ *Im April ändert **sich** das Wetter jeden Tag.*
+- ✗ *Im April ändert das Wetter jeden Tag.* → ✓ *Im April ändert **sich** das Wetter jeden Tag.* / *Im April ändert das Wetter **sich** jeden Tag.*
 - ✗ *Du hast seit der Schulzeit sehr verändert.* → ✓ *Du hast **dich** seit der Schulzeit sehr verändert.*
 - ✗ *Können Sie mir fünfzig Euro ändern?* → ✓ *Können Sie mir fünfzig Euro **wechseln**?*
 - ✗ *Der Text hat zwei Fehler, ich muss ihn noch wechseln.* → ✓ *Der Text hat zwei Fehler, ich muss ihn noch **ändern**.*

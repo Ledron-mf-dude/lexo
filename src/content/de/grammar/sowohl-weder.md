@@ -44,7 +44,7 @@ tags: [sowohl … als auch, weder … noch, nicht nur … sondern auch, Doppelko
 - ***Weder** Lukas **noch** Max haben angerufen.* — Ні Лукас, ні Макс не подзвонили.
 - *Sie war **weder** zu Hause **noch** im Büro.* — Її не було ні вдома, ні в офісі.
 
-Порівняйте: *Ich habe **keinen** Hund und **keine** Katze.* = *Ich habe **weder** einen Hund **noch** eine Katze.* Після *weder* і *noch* стоїть *ein* або іменник без артикля, але не *kein*.
+Порівняйте: *Ich habe **keinen** Hund und **keine** Katze.* = *Ich habe **weder** einen Hund **noch** eine Katze.* Після *weder* і *noch* може стояти *ein*, *der, die, das* або іменник без артикля, але не *kein*.
 
 ## Weder ruft er an, noch schreibt er: два речення
 
@@ -87,7 +87,7 @@ tags: [sowohl … als auch, weder … noch, nicht nur … sondern auch, Doppelko
 - ✗ *Wir haben weder keine Zeit noch kein Geld.* → ✓ *Wir haben weder **Zeit** noch **Geld**.*
 - ✗ *Noch Anna noch Tom waren gestern da.* → ✓ ***Weder** Anna noch Tom waren gestern da.* / ***Weder** Anna noch Tom war gestern da.*
 - ✗ *Sie spricht sowohl Deutsch und auch Polnisch.* → ✓ *Sie spricht sowohl Deutsch **als auch** Polnisch.*
-- ✗ *Er spielt sowohl Fußball als Tennis.* → ✓ *Er spielt sowohl Fußball **als auch** Tennis.*
+- ✗ *Er mag beide Sportarten, sowohl Fußball noch Tennis.* → ✓ *Er mag beide Sportarten, sowohl Fußball **als auch** Tennis.*
 - ✗ *Er ist nicht nur klug, aber auch nett.* → ✓ *Er ist nicht nur klug, **sondern auch** nett.*
 - ✗ *Das Zimmer ist nicht nur klein, sondern dunkel auch.* → ✓ *Das Zimmer ist nicht nur klein, sondern **auch dunkel**.*
 - ✗ *Weder er ruft an, noch er schreibt.* → ✓ *Weder **ruft er** an, noch **schreibt er**.* / *Er ruft weder an, noch **schreibt er**.*

@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "condicional-uses-1",
+      "type": "choice",
+      "q": "Yo en tu lugar ___ al médico.",
+      "options": [
+        "iría",
+        "irías",
+        "ir",
+        "fui"
+      ],
+      "answer": 0,
+      "why": "Після *yo en tu lugar* я кажу, що зробив би сам: форма *yo* — *iría*. *Irías* — форма «ти», хоч порада й для тебе; *ir* не має особи, а *fui* — минулий факт."
+    },
+    {
+      "id": "condicional-uses-2",
+      "type": "choice",
+      "q": "Ana prometió que me llamaría ayer. Українською це:",
+      "options": [
+        "Ана, мабуть, учора мені телефонувала.",
+        "Ана пообіцяла, що вчора мені зателефонує.",
+        "Ана хотіла б зателефонувати мені.",
+        "Ана пообіцяла, бо я їй телефонував."
+      ],
+      "answer": 1,
+      "why": "Після *prometió* condicional показує майбутнє, побачене з минулого: *llamaría* — «зателефонує». Частка «би» і слово «мабуть» тут не потрібні."
+    },
+    {
+      "id": "condicional-uses-3",
+      "type": "choice",
+      "q": "Anoche no miré el reloj, pero ___ las diez cuando llegaron.",
+      "options": [
+        "serán",
+        "sería",
+        "serían",
+        "estarían"
+      ],
+      "answer": 2,
+      "why": "Здогад про час у минулому — condicional: *serían las diez*, множина через *las diez*. *Serán* — здогад про зараз, *sería* — однина, а *estar* години не називає."
+    },
+    {
+      "id": "condicional-uses-4",
+      "type": "choice",
+      "q": "Cuando lo conocí, mi vecino ___ unos cuarenta años.",
+      "options": [
+        "tendrá",
+        "habría",
+        "sería",
+        "tendría"
+      ],
+      "answer": 3,
+      "why": "Здогад про вік у минулому: *tenía → tendría*. *Tendrá* говорило б про зараз, а *haber* і *ser* для віку не вживають."
+    },
+    {
+      "id": "condicional-uses-5",
+      "type": "choice",
+      "q": "Pablo dijo que ___ a la fiesta del sábado pasado, pero no vino.",
+      "options": [
+        "vendría",
+        "vendrá",
+        "venir",
+        "haya venido"
+      ],
+      "answer": 0,
+      "why": "*Dijo* — минуле, а прихід тоді був ще попереду: *vendría*. *Vendrá* тут неможливе, бо вечірка вже минула; *venir* після *que* не стоїть, а *haya venido* — subjuntivo, якого *dijo que* про факт не потребує."
+    },
+    {
+      "id": "condicional-uses-6",
+      "type": "choice",
+      "q": "Trabajas demasiado. ___ descansar un poco.",
+      "options": [
+        "Deberías que",
+        "Deberías",
+        "Debería que",
+        "Yo en tu lugar"
+      ],
+      "answer": 1,
+      "why": "«Тобі варто» — *deberías* + інфінітив без *que*. Після *yo en tu lugar* потрібна форма *descansaría*, а не інфінітив."
+    },
+    {
+      "id": "condicional-uses-7",
+      "type": "choice",
+      "q": "¿Tú qué ___ en mi lugar?",
+      "options": [
+        "haría",
+        "hacerías",
+        "harías",
+        "hacer"
+      ],
+      "answer": 2,
+      "why": "Питаємо пораду в людини на «ти»: *harías*. *Haría* — форма «я» чи «він», а *hacerías* не існує: основа *hacer* у condicional — *har-*."
+    },
+    {
+      "id": "condicional-uses-8",
+      "type": "choice",
+      "q": "Yo sabía que tú lo ___. ¡Y lo hiciste!",
+      "options": [
+        "harás",
+        "haría",
+        "hayas hecho",
+        "harías"
+      ],
+      "answer": 3,
+      "why": "*Sabía* — минуле, дія тоді ще мала відбутися: *harías*. *Harás* говорить про справжнє майбутнє, а тут усе вже сталося; *haría* — не форма *tú*."
+    },
+    {
+      "id": "condicional-uses-9",
+      "type": "choice",
+      "q": "Ayer Marta no vino a clase. No sé por qué: ___ enferma.",
+      "options": [
+        "estaría",
+        "estará",
+        "sería",
+        "estarías"
+      ],
+      "answer": 0,
+      "why": "Здогад про стан учора — condicional від *estaba*: *estaría enferma*. *Estará* — здогад про сьогодні, *enferma* потребує *estar*, а не *ser*, *estarías* — «ти»."
+    },
+    {
+      "id": "condicional-uses-10",
+      "type": "choice",
+      "q": "Pensaba que el viaje de la semana pasada ___ aburrido, pero me encantó.",
+      "options": [
+        "será",
+        "sería",
+        "sea",
+        "ser"
+      ],
+      "answer": 1,
+      "why": "*Pensaba* — минуле, поїздка була ще попереду: *sería*. *Será* не пасує, бо подорож уже закінчилася, а *sea* — subjuntivo, який після стверджувального *pensaba que* не потрібен."
+    },
+    {
+      "id": "condicional-uses-11",
+      "type": "choice",
+      "q": "Yo que vosotros no ___ ese piso.",
+      "options": [
+        "compraríais",
+        "comprar",
+        "compraría",
+        "compré"
+      ],
+      "answer": 2,
+      "why": "*Yo que vosotros* — «я на вашому місці»: дієслово у формі *yo*, *compraría*. *Compraríais* — «ви», але діяв би в уяві саме я."
+    },
+    {
+      "id": "condicional-uses-12",
+      "type": "choice",
+      "q": "Яка порада найсильніша?",
+      "options": [
+        "Yo en tu lugar hablaría con ella.",
+        "Yo que tú hablaría con ella.",
+        "Deberías hablar con ella.",
+        "Tienes que hablar con ella."
+      ],
+      "answer": 3,
+      "why": "*Tienes que* — «ти мусиш», майже обов'язок. *Yo en tu lugar* і *yo que tú* лише уявляють, що зробив би я, а *deberías* — м'яке «тобі варто»."
+    },
+    {
+      "id": "condicional-uses-13",
+      "type": "choice",
+      "q": "Як сказати «У залі було, мабуть, осіб п'ятдесят»?",
+      "options": [
+        "En la sala habría unas cincuenta personas.",
+        "En la sala habrá unas cincuenta personas.",
+        "En la sala habrían unas cincuenta personas.",
+        "En la sala estaría unas cincuenta personas."
+      ],
+      "answer": 0,
+      "why": "Здогад про минуле від *había* — *habría*, завжди в однині, як *hay*. *Habrá* — про зараз чи майбутнє, *habrían* у цьому значенні не нормативне, а «було» про кількість людей — *haber*, не *estar*."
+    },
+    {
+      "id": "condicional-uses-14",
+      "type": "fill",
+      "q": "Yo en tu lugar no ___ (decir) nada.",
+      "answer": [
+        "diría"
+      ],
+      "why": "Порада від себе — condicional у формі *yo*. Основа *decir* коротка: *dir-* → *diría*."
+    },
+    {
+      "id": "condicional-uses-15",
+      "type": "fill",
+      "q": "No recuerdo la hora, pero ___ (ser) las tres cuando empezó a llover.",
+      "answer": [
+        "serían"
+      ],
+      "hint": "(мабуть)",
+      "why": "Ми не певні, тому здогад про минуле: *serían las tres*. Факт був би *eran las tres*."
+    },
+    {
+      "id": "condicional-uses-16",
+      "type": "fill",
+      "q": "El profesor dijo que el examen ___ (ser) el lunes siguiente.",
+      "answer": [
+        "sería",
+        "era",
+        "iba a ser"
+      ],
+      "hint": "(майбутнє в минулому)",
+      "why": "Іспит тоді був ще попереду: після *dijo que* — *sería*. Так само говорять *iba a ser* або, про розклад, *era*."
+    },
+    {
+      "id": "condicional-uses-17",
+      "type": "fill",
+      "q": "Mis amigos me prometieron que me ___ (ayudar) con la mudanza (переїзд).",
+      "answer": [
+        "ayudarían",
+        "iban a ayudar"
+      ],
+      "hint": "(що допоможуть)",
+      "why": "Обіцянка стосувалася майбутнього, але дали її в минулому: *prometieron que me ayudarían*. *Iban a ayudar* теж правильно."
+    },
+    {
+      "id": "condicional-uses-18",
+      "type": "fill",
+      "q": "Yo que tú, ___ (salir) de casa ahora mismo.",
+      "answer": [
+        "saldría"
+      ],
+      "why": "*Yo que tú* + форма *yo*: *saldría*. У *salir* основа *saldr-*, як у futuro *saldré*."
+    },
+    {
+      "id": "condicional-uses-19",
+      "type": "fill",
+      "q": "No conocía a aquella chica. ___ (tener) unos veinte años.",
+      "answer": [
+        "Tendría"
+      ],
+      "hint": "(мабуть, їй було)",
+      "why": "Здогад про вік у минулому: *tendría unos veinte años*. *Tendrá* означало б, що їй стільки зараз."
+    },
+    {
+      "id": "condicional-uses-20",
+      "type": "fill",
+      "q": "Yo en su lugar, señor López, ___ (hablar) con el director.",
+      "answer": [
+        "hablaría"
+      ],
+      "why": "*En su lugar* — «на Вашому місці», але дієслово все одно у формі *yo*: *hablaría*."
+    },
+    {
+      "id": "condicional-uses-21",
+      "type": "order",
+      "words": [
+        "Yo",
+        "en",
+        "tu",
+        "lugar",
+        "buscaría",
+        "otro",
+        "trabajo"
+      ],
+      "answer": [
+        "Yo en tu lugar buscaría otro trabajo",
+        "Yo buscaría otro trabajo en tu lugar",
+        "En tu lugar yo buscaría otro trabajo"
+      ],
+      "hint": "Я на твоєму місці шукав би іншу роботу.",
+      "why": "*Yo en tu lugar* + condicional у формі *yo*: *buscaría*. *Otro* вживається без артикля *un*."
+    },
+    {
+      "id": "condicional-uses-22",
+      "type": "order",
+      "words": [
+        "Sabía",
+        "que",
+        "lo",
+        "harías"
+      ],
+      "answer": [
+        "Sabía que lo harías"
+      ],
+      "hint": "Я знав, що ти це зробиш.",
+      "why": "Після *sabía que* дія, яка була ще попереду, стоїть у condicional: *harías*. Займенник *lo* — перед дієсловом."
+    },
+    {
+      "id": "condicional-uses-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "dijeron",
+        "que",
+        "el",
+        "tren",
+        "llegaría",
+        "tarde"
+      ],
+      "answer": [
+        "Me dijeron que el tren llegaría tarde"
+      ],
+      "hint": "Мені сказали, що поїзд запізниться.",
+      "why": "«Запізниться» після *dijeron* — *llegaría tarde*: майбутнє, побачене з минулого."
+    },
+    {
+      "id": "condicional-uses-24",
+      "type": "order",
+      "words": [
+        "Deberías",
+        "hablar",
+        "con",
+        "tu",
+        "jefe"
+      ],
+      "answer": [
+        "Deberías hablar con tu jefe"
+      ],
+      "hint": "Тобі варто поговорити зі своїм начальником.",
+      "why": "*Deberías* + інфінітив без *que* і без прийменника."
+    }
+  ]
+}

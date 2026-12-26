@@ -39,7 +39,7 @@ tags: [Passiv, wurde, wurden, worden, ist gebaut worden, Präteritum, Perfekt, v
 - ***Sind** die Pakete schon **abgeholt worden**?* — Посилки вже забрали?
 - *Lea **ist** zum Gespräch **eingeladen worden**.* — Лею запросили на співбесіду.
 
-Допоміжне дієслово тут завжди **sein**, навіть коли активне речення має *haben*: *Jemand **hat** mein Fahrrad gestohlen.* → *Mein Fahrrad **ist** gestohlen worden.* Слово *worden* — найостанніше. У розмові так само правильно сказати й *wurde gestohlen*: значення те саме.
+Допоміжне дієслово тут завжди **sein**, навіть коли активне речення має *haben*: *Jemand **hat** mein Fahrrad gestohlen.* → *Mein Fahrrad **ist** gestohlen worden.* У головному реченні слово *worden* стоїть останнім. У розмові так само правильно сказати й *wurde gestohlen*: значення те саме.
 
 ## Worden чи geworden, wurde чи würde
 
@@ -93,7 +93,7 @@ tags: [Passiv, wurde, wurden, worden, ist gebaut worden, Präteritum, Perfekt, v
 ## Типові помилки
 
 - ✗ *Das Haus wurde 1990 bauen.* → ✓ *Das Haus wurde 1990 **gebaut**.*
-- ✗ *Mein Fahrrad ist gestern gestohlen geworden.* → ✓ *Mein Fahrrad ist gestern gestohlen **worden**.*
+- ✗ *Mein Fahrrad ist gestern gestohlen geworden.* → ✓ *Mein Fahrrad ist gestern gestohlen **worden**.* / *Mein Fahrrad **wurde** gestern gestohlen.*
 - ✗ *Diese Brücke würde 1950 gebaut.* → ✓ *Diese Brücke **wurde** 1950 gebaut.*
 - ✗ *Die Briefe wurde gestern geschickt.* → ✓ *Die Briefe **wurden** gestern geschickt.* / ***Der Brief** wurde gestern geschickt.*
 - ✗ *Das Auto hat gestern repariert worden.* → ✓ *Das Auto **ist** gestern repariert worden.* / *Das Auto **wurde** gestern repariert.*

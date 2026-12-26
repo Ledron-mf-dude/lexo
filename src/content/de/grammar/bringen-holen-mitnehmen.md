@@ -33,7 +33,7 @@ tags: [bringen, mitbringen, holen, abholen, mitnehmen, gebracht, geholt, mitgeno
 - *Ich **hole** dich am Bahnhof **ab**.* — Я зустріну тебе на вокзалі.
 - *Ich muss noch ein Paket von der Post **abholen**.* — Мені ще треба забрати посилку з пошти.
 
-Уранці дитину *bringt man in den Kindergarten*, а після обіду *holt man sie **ab***.
+*Morgens **bringe** ich das Kind in den Kindergarten, nachmittags **hole** ich es **ab**.* — Уранці я відводжу дитину в садок, а після обіду забираю.
 
 ## Mitnehmen чи mitbringen: з собою звідси чи сюди
 

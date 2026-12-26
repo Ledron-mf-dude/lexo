@@ -14,7 +14,7 @@ tags: [stolz auf, zufrieden mit, abhängig von, verantwortlich für, interessier
 
 | Прикметник | Приклад |
 | --- | --- |
-| stolz **auf** (гордий за) | *Er ist **stolz auf seine** Tochter.* |
+| stolz **auf** (пишатися кимось) | *Er ist **stolz auf seine** Tochter.* |
 | neugierig **auf** (цікаво побачити) | *Ich bin **neugierig auf den** neuen Chef.* |
 | verantwortlich **für** (відповідальний за) | *Wer ist **verantwortlich für das** Projekt?* |
 | bekannt **für** (відомий чимось) | *Die Stadt ist **bekannt für ihren** Markt.* |

@@ -48,7 +48,7 @@ tags: [Präteritum, rief, begann, verließ, nahm, lief, trug, las vor, Stammform
 
 ## Закінчення: ich rief, du riefst, wir riefen
 
-Форми *ich* і *er / sie / es* закінчення **не мають**. Решта отримує ті самі закінчення, що й модальні дієслова в Präsens:
+Форми *ich* і *er / sie / es* закінчення **не мають**. Решта отримує ті самі закінчення, що й модальні дієслова в Präsens, а після *-t* і *-d* для *du* та *ihr* додається ще *-e-*:
 
 | Особа | rufen | finden |
 | --- | --- | --- |
@@ -67,6 +67,7 @@ tags: [Präteritum, rief, begann, verließ, nahm, lief, trug, las vor, Stammform
 - kosten → *Das Ticket kost**ete** dreißig Euro.* — Квиток коштував тридцять євро.
 - arbeiten → *Sie arbeit**ete** in einer Bäckerei.* — Вона працювала в пекарні.
 - reden → *Er red**ete** den ganzen Abend.* — Він говорив увесь вечір.
+- Так само там, де без *-e-* важко вимовити: *öffnen → öffn**ete***, *regnen → es regn**ete***.
 
 ## Префікс: kam an, але als er ankam
 
@@ -92,7 +93,7 @@ tags: [Präteritum, rief, begann, verließ, nahm, lief, trug, las vor, Stammform
 
 ## Як вибрати
 
-1. Пишете історію, біографію чи новину → Präteritum; розповідаєте другові або пишете репліку → Perfekt.
+1. Пишете історію, біографію чи новину → Präteritum; розповідаєте другові або пишете репліку → Perfekt (але *war, hatte* і модальні й тут у Präteritum).
 2. Дієслово правильне → основа + *-te*, після *-t / -d* — *-ete*: *machte, kostete*.
 3. Дієслово неправильне → згадайте ряд: *schreiben — schrieb*, *trinken — trank*.
 4. *ich* і *er / sie / es* → без закінчення; *wir* і *sie* → *-en*: *er blieb, sie blieben*.
@@ -116,5 +117,5 @@ tags: [Präteritum, rief, begann, verließ, nahm, lief, trug, las vor, Stammform
 - ✗ *Die Kinder schlief bis neun Uhr.* → ✓ *Die Kinder **schliefen** bis neun Uhr.*
 - ✗ *Lukas verlort seinen Schlüssel im Park.* → ✓ *Lukas **verlor** seinen Schlüssel im Park.*
 - ✗ *Als er in Köln kam an, regnete es.* → ✓ *Als er in Köln **ankam**, regnete es.*
-- ✗ *Sie anrief ihren Chef und sagte alles.* → ✓ *Sie **rief** ihren Chef **an** und sagte alles.*
-- ✗ *Meine Oma geborte 1950 in Hamburg.* → ✓ *Meine Oma **wurde** 1950 in Hamburg **geboren**.*
+- ✗ *Sie anrief ihren Chef und sagte ihm alles.* → ✓ *Sie **rief** ihren Chef **an** und sagte ihm alles.*
+- ✗ *Meine Oma geborte 1950 in Hamburg.* → ✓ *Meine Oma **wurde** 1950 in Hamburg **geboren**.* / *Meine Oma **ist** 1950 in Hamburg **geboren**.*

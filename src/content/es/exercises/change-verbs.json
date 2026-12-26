@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "change-verbs-1",
+      "type": "choice",
+      "q": "Al leer la noticia, Ana ___ muy contenta.",
+      "options": [
+        "se puso",
+        "se hizo",
+        "se volvió",
+        "se convirtió en"
+      ],
+      "answer": 0,
+      "why": "Радість — емоція, яка минає: *ponerse contenta*. *volverse* — про характер, *hacerse* — про вибір чи професію, *convertirse en* — перед іменником."
+    },
+    {
+      "id": "change-verbs-2",
+      "type": "choice",
+      "q": "Mi primo estudió seis años y ___ médico.",
+      "options": [
+        "se puso",
+        "se hizo",
+        "se quedó",
+        "se convirtió"
+      ],
+      "answer": 1,
+      "why": "Професія — *hacerse*: *se hizo médico*. *ponerse* не поєднується з іменником, а *convertirse* потребує *en*."
+    },
+    {
+      "id": "change-verbs-3",
+      "type": "choice",
+      "q": "Antes no era así, pero desde que tiene dinero Carlos ___ muy egoísta.",
+      "options": [
+        "ha vuelto",
+        "se ha quedado",
+        "se ha vuelto",
+        "se ha convertido"
+      ],
+      "answer": 2,
+      "why": "Змінився характер, і надовго: *volverse*. *ha vuelto* без *se* — «повернувся»; *convertirse* потребує *en* та іменника."
+    },
+    {
+      "id": "change-verbs-4",
+      "type": "choice",
+      "q": "La empresa cerró y mi padre ___ sin trabajo.",
+      "options": [
+        "se puso",
+        "se hizo",
+        "se volvió",
+        "se quedó"
+      ],
+      "answer": 3,
+      "why": "Втрата після події — *quedarse sin*: «залишився без роботи». Інші дієслова зміни з *sin trabajo* не вживають."
+    },
+    {
+      "id": "change-verbs-5",
+      "type": "choice",
+      "q": "Con los años el pueblo ___ una ciudad grande.",
+      "options": [
+        "se convirtió en",
+        "se convirtió",
+        "se puso",
+        "se quedó"
+      ],
+      "answer": 0,
+      "why": "«Перетворитися на» + іменник — *convertirse en*. Без *en* речення неповне, а *ponerse* перед іменником не стоїть."
+    },
+    {
+      "id": "change-verbs-6",
+      "type": "choice",
+      "q": "Cuando vio a Lucía, Pablo ___ rojo.",
+      "options": [
+        "se hizo",
+        "se puso",
+        "se convirtió",
+        "llegó a ser"
+      ],
+      "answer": 1,
+      "why": "Почервоніти — зміна на хвилину: *ponerse rojo*. *hacerse* й *llegar a ser* — про довгий розвиток."
+    },
+    {
+      "id": "change-verbs-7",
+      "type": "choice",
+      "q": "La película era tan aburrida que me ___ dormido.",
+      "options": [
+        "puse",
+        "hice",
+        "quedé",
+        "convertí"
+      ],
+      "answer": 2,
+      "why": "«Заснути» — *quedarse dormido*: стан, у якому я опинився. *ponerse* й *hacerse* із *dormido* не поєднуються."
+    },
+    {
+      "id": "change-verbs-8",
+      "type": "choice",
+      "q": "Empezó de camarera y, después de muchos años de trabajo, ___ directora del hotel.",
+      "options": [
+        "se puso",
+        "se quedó",
+        "llegó ser",
+        "llegó a ser"
+      ],
+      "answer": 3,
+      "why": "Досягнення після зусиль — *llegar a ser*, обов'язково з *a*. *ponerse* й *quedarse* з назвою посади тут не вживають."
+    },
+    {
+      "id": "change-verbs-9",
+      "type": "choice",
+      "q": "Mi abuela ___ ciega después de una enfermedad.",
+      "options": [
+        "se quedó",
+        "se puso",
+        "se hizo",
+        "se convirtió"
+      ],
+      "answer": 0,
+      "why": "Втрата зору після події — *quedarse ciega*. *ponerse* — для того, що минає, *hacerse* — для власного вибору."
+    },
+    {
+      "id": "change-verbs-10",
+      "type": "choice",
+      "q": "Mi hermana ___ vegetariana porque no quiere comer animales.",
+      "options": [
+        "se puso",
+        "se hizo",
+        "se quedó",
+        "se convirtió"
+      ],
+      "answer": 1,
+      "why": "Переконання, власний вибір — *hacerse vegetariana*. *ponerse* — лише про тимчасовий стан."
+    },
+    {
+      "id": "change-verbs-11",
+      "type": "choice",
+      "q": "No comas tanto helado: te vas a ___ enfermo.",
+      "options": [
+        "hacer",
+        "convertir",
+        "poner",
+        "llegar a ser"
+      ],
+      "answer": 2,
+      "why": "Здоров'я, тимчасовий стан — *ponerse enfermo*. *hacerse* й *convertirse* тут не підходять: хворобу не обирають."
+    },
+    {
+      "id": "change-verbs-12",
+      "type": "choice",
+      "q": "Al ver el examen, Marta se puso muy ___.",
+      "options": [
+        "nervioso",
+        "médica",
+        "nervios",
+        "nerviosa"
+      ],
+      "answer": 3,
+      "why": "Після *ponerse* — прикметник, узгоджений з людиною: *Marta… nerviosa*. Іменник (*médica, nervios*) тут неможливий."
+    },
+    {
+      "id": "change-verbs-13",
+      "type": "choice",
+      "q": "Яке речення про зміну характеру, а не настрою?",
+      "options": [
+        "Se ha vuelto muy serio.",
+        "Se ha puesto muy serio.",
+        "Hoy está muy serio."
+      ],
+      "answer": 0,
+      "why": "*Volverse serio* — тепер людина така загалом. *Ponerse serio* й *estar serio* — про стан у цю мить."
+    },
+    {
+      "id": "change-verbs-14",
+      "type": "fill",
+      "q": "Ayer, antes del examen, Marta se ___ (poner) muy nerviosa.",
+      "answer": [
+        "puso"
+      ],
+      "why": "*Ayer* — indefinido: *poner → puso*. *Ponerse nerviosa* — стан ненадовго."
+    },
+    {
+      "id": "change-verbs-15",
+      "type": "fill",
+      "q": "Mi vecino se ha ___ (volver) muy desconfiado (недовірливий).",
+      "answer": [
+        "vuelto"
+      ],
+      "why": "Participio від *volver* неправильне: *vuelto*. Зміна характеру — *volverse*."
+    },
+    {
+      "id": "change-verbs-16",
+      "type": "fill",
+      "q": "El pueblo se ha convertido ___ una ciudad turística.",
+      "answer": [
+        "en"
+      ],
+      "why": "«Перетворитися на» — *convertirse en*: українському «на» відповідає *en*."
+    },
+    {
+      "id": "change-verbs-17",
+      "type": "fill",
+      "q": "El año pasado cerró la fábrica y mi tío se ___ (quedar) sin trabajo.",
+      "answer": [
+        "quedó"
+      ],
+      "why": "*El año pasado* — indefinido: *se quedó sin trabajo* «залишився без роботи»."
+    },
+    {
+      "id": "change-verbs-18",
+      "type": "fill",
+      "q": "Empezó desde cero y llegó ___ ser un actor famoso.",
+      "answer": [
+        "a"
+      ],
+      "why": "*Llegar a ser* — «стати» після довгих зусиль; *a* обов'язкове."
+    },
+    {
+      "id": "change-verbs-19",
+      "type": "fill",
+      "q": "Olena estudia medicina: quiere ___ (hacerse) médica.",
+      "answer": [
+        "hacerse"
+      ],
+      "why": "Після *quiere* — інфінітив, а із *se* він пишеться разом: *hacerse*. Професія — саме *hacerse*."
+    },
+    {
+      "id": "change-verbs-20",
+      "type": "fill",
+      "q": "Cuando hablo en público, siempre me ___ rojo.",
+      "answer": [
+        "pongo"
+      ],
+      "hint": "(стаю)",
+      "why": "Почервоніти — *ponerse rojo*; *yo* — *me pongo*."
+    },
+    {
+      "id": "change-verbs-21",
+      "type": "order",
+      "words": [
+        "Pablo",
+        "se",
+        "ha",
+        "vuelto",
+        "muy",
+        "tímido"
+      ],
+      "answer": [
+        "Pablo se ha vuelto muy tímido"
+      ],
+      "hint": "Пабло став дуже сором'язливим. (такий у нього тепер характер)",
+      "why": "Зміна характеру — *volverse*; у perfecto *se* стоїть перед *ha*: *se ha vuelto*."
+    },
+    {
+      "id": "change-verbs-22",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "quiere",
+        "hacerse",
+        "profesor"
+      ],
+      "answer": [
+        "Mi hermano quiere hacerse profesor"
+      ],
+      "hint": "Мій брат хоче стати вчителем.",
+      "why": "Професія — *hacerse* без артикля: *hacerse profesor*."
+    },
+    {
+      "id": "change-verbs-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "quedé",
+        "dormido",
+        "en",
+        "el",
+        "sofá"
+      ],
+      "answer": [
+        "Me quedé dormido en el sofá"
+      ],
+      "hint": "Я заснув на дивані.",
+      "why": "*Quedarse dormido* — «заснути»; займенник *me* стоїть перед дієсловом."
+    },
+    {
+      "id": "change-verbs-24",
+      "type": "order",
+      "words": [
+        "Ese",
+        "pueblo",
+        "se",
+        "convirtió",
+        "en",
+        "una",
+        "gran",
+        "ciudad"
+      ],
+      "answer": [
+        "Ese pueblo se convirtió en una gran ciudad"
+      ],
+      "hint": "Те село перетворилося на велике місто.",
+      "why": "*Convertirse en* + іменник: *en una gran ciudad*."
+    },
+    {
+      "id": "change-verbs-25",
+      "type": "order",
+      "words": [
+        "Mi",
+        "abuelo",
+        "llegó",
+        "a",
+        "ser",
+        "famoso"
+      ],
+      "answer": [
+        "Mi abuelo llegó a ser famoso"
+      ],
+      "hint": "Мій дідусь зрештою став відомим.",
+      "why": "*Llegar a ser* — «стати» після довгого шляху, без *se*."
+    }
+  ]
+}

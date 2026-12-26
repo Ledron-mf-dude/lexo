@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "passive-1",
+      "type": "choice",
+      "q": "El puente ___ por los romanos.",
+      "options": [
+        "fue construido",
+        "se construyó",
+        "construyó",
+        "fue construida"
+      ],
+      "answer": 0,
+      "why": "Виконавця названо через *por*, тому *ser* + participio: *fue construido*. *Se construyó* з *por* + виконавець не вживають, а *construida* не узгоджується з *el puente*."
+    },
+    {
+      "id": "passive-2",
+      "type": "choice",
+      "q": "La novela ___ por una profesora de Sevilla.",
+      "options": [
+        "fue escrito",
+        "fue escrita",
+        "fue escribida",
+        "se escribió"
+      ],
+      "answer": 1,
+      "why": "Participio узгоджується з *la novela*: *escrita*. Форми *escribida* немає, а *se escribió* не поєднується з *por* + виконавець."
+    },
+    {
+      "id": "passive-3",
+      "type": "choice",
+      "q": "Esta iglesia ___ en el siglo XV.",
+      "options": [
+        "se construyeron",
+        "construyó",
+        "se construyó",
+        "fue construido"
+      ],
+      "answer": 2,
+      "why": "Виконавця не названо, річ одна: *se construyó*. *Construyó* означало б, що церква сама щось збудувала; *construido* не узгоджується з *iglesia*."
+    },
+    {
+      "id": "passive-4",
+      "type": "choice",
+      "q": "Lo siento, ya ___ todas las entradas.",
+      "options": [
+        "se ha vendido",
+        "se han vendida",
+        "se vende",
+        "se han vendido"
+      ],
+      "answer": 3,
+      "why": "*Se* + дієслово узгоджується з річчю: *las entradas* — множина: *se han vendido*. *Se ha vendido* і *se vende* — однина, а participio після *haber* не змінюється, тож не *vendida*."
+    },
+    {
+      "id": "passive-5",
+      "type": "choice",
+      "q": "Як природно сказати «Мені подарували годинник»?",
+      "options": [
+        "Me regalaron un reloj.",
+        "Fui regalado un reloj.",
+        "Fui regalada de un reloj.",
+        "Yo regalaron un reloj."
+      ],
+      "answer": 0,
+      "why": "«Мені» — непрямий додаток, підметом він не стає: *Me regalaron un reloj.* *Fui regalado un reloj* — калька, якої в іспанській немає."
+    },
+    {
+      "id": "passive-6",
+      "type": "choice",
+      "q": "Este cuadro fue pintado ___ Goya.",
+      "options": [
+        "de",
+        "por",
+        "a",
+        "en"
+      ],
+      "answer": 1,
+      "why": "Виконавець у пасиві — з *por*: «намальована Гойєю» = *pintado por Goya*. Українською прийменника немає, а *de*, *a* й *en* виконавця тут не вводять."
+    },
+    {
+      "id": "passive-7",
+      "type": "choice",
+      "q": "El puente ___ construyeron los romanos.",
+      "options": [
+        "la",
+        "le",
+        "lo",
+        "se"
+      ],
+      "answer": 2,
+      "why": "Прямий додаток стоїть на початку, тому його повторюємо займенником: *el puente* → *lo*. *La* — для жіночого роду, *le* — для непрямого додатка, а *se* не поєднується з підметом-виконавцем *los romanos*."
+    },
+    {
+      "id": "passive-8",
+      "type": "choice",
+      "q": "¡Qué mala suerte! ___ el móvil en el metro.",
+      "options": [
+        "He sido robado",
+        "Fui robado",
+        "Soy robado",
+        "Me han robado"
+      ],
+      "answer": 3,
+      "why": "Невідомо, хто вкрав: третя особа множини — *Me han robado el móvil*. *He sido robado el móvil* і *Fui robado el móvil* — кальки: «мені» не може стати підметом."
+    },
+    {
+      "id": "passive-9",
+      "type": "choice",
+      "q": "Los dos hospitales ___ por el rey el año pasado.",
+      "options": [
+        "fueron inaugurados",
+        "fue inaugurado",
+        "fueron inaugurado",
+        "se inauguraron"
+      ],
+      "answer": 0,
+      "why": "Підмет у множині: *fueron inaugurados* (inaugurar — урочисто відкривати). З *por el rey* конструкція *se inauguraron* не поєднується."
+    },
+    {
+      "id": "passive-10",
+      "type": "choice",
+      "q": "El próximo año ___ dos escuelas nuevas en el barrio.",
+      "options": [
+        "se abrirá",
+        "se abrirán",
+        "se abrieron",
+        "abrieron"
+      ],
+      "answer": 1,
+      "why": "*Dos escuelas* — множина, *el próximo año* — майбутнє: *se abrirán*. *Se abrirá* — однина, а *se abrieron* й *abrieron* — минуле."
+    },
+    {
+      "id": "passive-11",
+      "type": "choice",
+      "q": "Яке речення звучить найбільш книжно, як у газеті?",
+      "options": [
+        "El museo lo construyeron en 1950.",
+        "Construyeron el museo en 1950.",
+        "El museo fue construido en 1950.",
+        "El museo se construyó en 1950."
+      ],
+      "answer": 2,
+      "why": "*Ser* + participio — стиль новин та історії. *Se construyó* нейтральне, а третя особа множини (*construyeron*) — жива розмова."
+    },
+    {
+      "id": "passive-12",
+      "type": "choice",
+      "q": "A Lucía ___ un premio por su trabajo.",
+      "options": [
+        "fue dada",
+        "fue dado",
+        "se dieron",
+        "le dieron"
+      ],
+      "answer": 3,
+      "why": "«Лусії дали премію»: непрямий додаток *a Lucía* + *le dieron*. *Fue dada* не може стосуватися людини, якій щось дали."
+    },
+    {
+      "id": "passive-13",
+      "type": "choice",
+      "q": "Antes en este pueblo ___ unos quesos muy buenos.",
+      "options": [
+        "se hacían",
+        "se hacía",
+        "se hacer",
+        "se hicieras"
+      ],
+      "answer": 0,
+      "why": "*Unos quesos* — множина, звичка в минулому — imperfecto: *se hacían*. *Se hacía* — для однини."
+    },
+    {
+      "id": "passive-14",
+      "type": "fill",
+      "q": "Las cartas fueron ___ (escribir) por mi abuela.",
+      "answer": [
+        "escritas"
+      ],
+      "why": "Після *ser* participio узгоджується з *las cartas*: *escritas*. Воно неправильне: *escrito*, а не *escribido*."
+    },
+    {
+      "id": "passive-15",
+      "type": "fill",
+      "q": "Este mercado se ___ (construir) en 1920.",
+      "answer": [
+        "construyó"
+      ],
+      "why": "Одна річ, дата в минулому — *se construyó*, indefinido."
+    },
+    {
+      "id": "passive-16",
+      "type": "fill",
+      "q": "La ventana fue ___ (abrir) por el profesor.",
+      "answer": [
+        "abierta"
+      ],
+      "why": "Participio від *abrir* — *abierto*; з *la ventana* — *abierta*."
+    },
+    {
+      "id": "passive-17",
+      "type": "fill",
+      "q": "El año pasado se ___ (vender) muchos coches eléctricos.",
+      "answer": [
+        "vendieron"
+      ],
+      "why": "*Muchos coches* — множина, *el año pasado* — indefinido: *se vendieron*."
+    },
+    {
+      "id": "passive-18",
+      "type": "fill",
+      "q": "La foto ___ hizo mi hermano, no yo.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(займенник)",
+      "why": "Додаток *la foto* винесено на початок, тож повторюємо його займенником: *La foto la hizo mi hermano.*"
+    },
+    {
+      "id": "passive-19",
+      "type": "fill",
+      "q": "Esta canción fue escrita ___ un músico de Málaga.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(прийменник)",
+      "why": "Виконавець після *ser* + participio — з *por*: українському орудному «музикантом» відповідає *por un músico*."
+    },
+    {
+      "id": "passive-20",
+      "type": "fill",
+      "q": "América ___ (ser) descubierta por los europeos en 1492.",
+      "answer": [
+        "fue"
+      ],
+      "why": "Подія з датою — *fue descubierta*, indefinido. Participio узгоджене з *América*, жіночий рід."
+    },
+    {
+      "id": "passive-21",
+      "type": "fill",
+      "q": "Esta mañana me han ___ (llamar) del banco. No sé quién era.",
+      "answer": [
+        "llamado"
+      ],
+      "why": "Третя особа множини без підмета: *me han llamado* «мені дзвонили». Після *haber* participio не змінюється."
+    },
+    {
+      "id": "passive-22",
+      "type": "order",
+      "words": [
+        "La",
+        "catedral",
+        "fue",
+        "construida",
+        "en",
+        "el",
+        "siglo",
+        "XV"
+      ],
+      "answer": [
+        "La catedral fue construida en el siglo XV",
+        "En el siglo XV fue construida la catedral"
+      ],
+      "hint": "Собор збудували в XV столітті.",
+      "why": "*Ser* + participio, узгоджене з *la catedral*: *construida*."
+    },
+    {
+      "id": "passive-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "han",
+        "robado",
+        "la",
+        "bicicleta"
+      ],
+      "answer": [
+        "Me han robado la bicicleta"
+      ],
+      "hint": "У мене вкрали велосипед.",
+      "why": "Хто вкрав, невідомо: *han robado*, третя особа множини без підмета; «у мене» — *me*."
+    },
+    {
+      "id": "passive-24",
+      "type": "order",
+      "words": [
+        "Este",
+        "libro",
+        "lo",
+        "escribió",
+        "mi",
+        "profesora"
+      ],
+      "answer": [
+        "Este libro lo escribió mi profesora"
+      ],
+      "hint": "Цю книжку написала моя викладачка.",
+      "why": "Додаток *este libro* на початку повторюємо займенником *lo*; виконавець — після дієслова."
+    },
+    {
+      "id": "passive-25",
+      "type": "order",
+      "words": [
+        "Se",
+        "han",
+        "vendido",
+        "todos",
+        "los",
+        "pisos"
+      ],
+      "answer": [
+        "Se han vendido todos los pisos",
+        "Todos los pisos se han vendido"
+      ],
+      "hint": "Усі квартири продано.",
+      "why": "*Se* + дієслово в множині, бо *los pisos* — множина: *se han vendido*."
+    }
+  ]
+}

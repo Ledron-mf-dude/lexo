@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "perfecto-subjuntivo-1",
+      "type": "choice",
+      "q": "¡Hola, Ana! Espero que ___ un buen viaje. ¿Estás cansada?",
+      "options": [
+        "hayas tenido",
+        "has tenido",
+        "habrás tenido",
+        "hayas tener"
+      ],
+      "answer": 0,
+      "why": "Подорож уже закінчилася, а *espero que* потребує subjuntivo: *hayas tenido*. *Has tenido* і *habrás tenido* — indicativo, а після *hayas* стоїть participio, не інфінітив."
+    },
+    {
+      "id": "perfecto-subjuntivo-2",
+      "type": "choice",
+      "q": "Як сказати гостеві, який уже сидить у вас: «Рада, що ти прийшов»?",
+      "options": [
+        "Me alegro de que has venido.",
+        "Me alegro de que hayas venido.",
+        "Me alegro de que vengas mañana.",
+        "Me alegro de que venir."
+      ],
+      "answer": 1,
+      "why": "Прихід уже відбувся — *hayas venido*. *Has venido* — indicativo, а *me alegro de que* потребує subjuntivo; *vengas mañana* — «що ти прийдеш завтра»."
+    },
+    {
+      "id": "perfecto-subjuntivo-3",
+      "type": "choice",
+      "q": "Me alegro mucho de que ___ a mi boda el mes que viene.",
+      "options": [
+        "hayas venido",
+        "vienes",
+        "vengas",
+        "vendrás"
+      ],
+      "answer": 2,
+      "why": "Весілля лише наступного місяця, дія попереду: *presente de subjuntivo* — *vengas*. *Hayas venido* — про те, що вже сталося, *vienes* і *vendrás* — indicativo."
+    },
+    {
+      "id": "perfecto-subjuntivo-4",
+      "type": "choice",
+      "q": "No creo que Pablo ___ ya la carta: la envié hace una hora.",
+      "options": [
+        "ha recibido",
+        "habrá recibido",
+        "haya recibir",
+        "haya recibido"
+      ],
+      "answer": 3,
+      "why": "*No creo que* + subjuntivo, а йдеться про завершену дію: *haya recibido*. *Ha recibido* і *habrá recibido* — indicativo, вони можливі після *creo que*."
+    },
+    {
+      "id": "perfecto-subjuntivo-5",
+      "type": "choice",
+      "q": "Creo que Marta ya ___ de la oficina.",
+      "options": [
+        "ha salido",
+        "haya salido",
+        "salga",
+        "hayas salido"
+      ],
+      "answer": 0,
+      "why": "Ствердне *creo que* подає думку як факт, тому indicativo: *ha salido*. *Haya salido* і *salga* потрібні після *no creo que*."
+    },
+    {
+      "id": "perfecto-subjuntivo-6",
+      "type": "choice",
+      "q": "Es una pena que mis padres no ___ venir hoy.",
+      "options": [
+        "han podido",
+        "hayan podido",
+        "haya podido",
+        "hayan podidos"
+      ],
+      "answer": 1,
+      "why": "*Es una pena que* + subjuntivo; *mis padres* — множина: *hayan podido*. *Haya* — однина, *han* — indicativo, а participio не узгоджується."
+    },
+    {
+      "id": "perfecto-subjuntivo-7",
+      "type": "choice",
+      "q": "Ojalá no ___ la farmacia todavía. ¡Necesito una medicina!",
+      "options": [
+        "han cerrado",
+        "habrán cerrado",
+        "hayan cerrado",
+        "hayan cerrada"
+      ],
+      "answer": 2,
+      "why": "*Ojalá* завжди з subjuntivo; питання в тому, чи вже зачинили: *hayan cerrado*. Participio з *haber* не змінюється, тому не *cerrada*."
+    },
+    {
+      "id": "perfecto-subjuntivo-8",
+      "type": "choice",
+      "q": "Siento mucho que vosotros ___ tanto tiempo esta mañana.",
+      "options": [
+        "habéis esperado",
+        "hayan esperar",
+        "habréis esperado",
+        "hayáis esperado"
+      ],
+      "answer": 3,
+      "why": "Почуття (*siento que*) + завершена дія: *hayáis esperado*. *Habéis* і *habréis* — indicativo."
+    },
+    {
+      "id": "perfecto-subjuntivo-9",
+      "type": "choice",
+      "q": "Es raro que Juan no ___ nada en toda la mañana.",
+      "options": [
+        "haya dicho",
+        "haya decido",
+        "ha dicho",
+        "haya decir"
+      ],
+      "answer": 0,
+      "why": "*Es raro que* + subjuntivo, а participio від *decir* — *dicho*: *haya dicho*. *Ha dicho* — indicativo; форми *decido* як participio від *decir* немає."
+    },
+    {
+      "id": "perfecto-subjuntivo-10",
+      "type": "choice",
+      "q": "Es verdad que nosotros ___ un error.",
+      "options": [
+        "hayamos cometido",
+        "hemos cometido",
+        "cometamos",
+        "hayamos cometer"
+      ],
+      "answer": 1,
+      "why": "*Es verdad que* стверджує факт, тому indicativo: *hemos cometido*. *Hayamos cometido* знадобиться після *no es verdad que*."
+    },
+    {
+      "id": "perfecto-subjuntivo-11",
+      "type": "choice",
+      "q": "¡Qué bien que nosotros ___ entradas para el concierto!",
+      "options": [
+        "hayamos encontrados",
+        "hayáis encontrado",
+        "hayamos encontrado",
+        "hayamos encontrar"
+      ],
+      "answer": 2,
+      "why": "Оцінка завершеної дії: *qué bien que* + *hayamos encontrado*. *Hayáis* — «ви», а participio після *haber* завжди на *-o*."
+    },
+    {
+      "id": "perfecto-subjuntivo-12",
+      "type": "choice",
+      "q": "¿Qué significa «Espero que Ana llegue bien»?",
+      "options": [
+        "Сподіваюся, що Ана добре доїхала.",
+        "Я чекаю на Ану.",
+        "Ана точно доїхала добре.",
+        "Сподіваюся, що Ана добре доїде."
+      ],
+      "answer": 3,
+      "why": "*Llegue* — presente de subjuntivo: дорога ще попереду. «Доїхала» було б *haya llegado*."
+    },
+    {
+      "id": "perfecto-subjuntivo-13",
+      "type": "choice",
+      "q": "Cuando ___ el libro, me lo das, por favor.",
+      "options": [
+        "hayas leído",
+        "habrás leído",
+        "has leer",
+        "leerás"
+      ],
+      "answer": 0,
+      "why": "*Cuando* про майбутнє — subjuntivo: *hayas leído* підкреслює, що спершу книжку треба дочитати. *Habrás leído* і *leerás* — futuro, якого після *cuando* в такому реченні немає."
+    },
+    {
+      "id": "perfecto-subjuntivo-14",
+      "type": "fill",
+      "q": "Espero que tú ya ___ (hacer) los deberes.",
+      "answer": [
+        "hayas hecho"
+      ],
+      "hint": "(що ти вже зробив)",
+      "why": "*Espero que* + завершена дія (*ya*): *hayas hecho*. Participio від *hacer* — *hecho*."
+    },
+    {
+      "id": "perfecto-subjuntivo-15",
+      "type": "fill",
+      "q": "Me alegro de que vosotros ___ (aprobar) el examen de esta mañana.",
+      "answer": [
+        "hayáis aprobado"
+      ],
+      "hint": "(що ви склали)",
+      "why": "Іспит уже складено, а *me alegro de que* потребує subjuntivo: *hayáis aprobado*."
+    },
+    {
+      "id": "perfecto-subjuntivo-16",
+      "type": "fill",
+      "q": "Es posible que Ana ___ (perder) el autobús: no ha llegado todavía.",
+      "answer": [
+        "haya perdido"
+      ],
+      "hint": "(що вже спізнилася)",
+      "why": "*Es posible que* + subjuntivo; дія вже могла статися — *haya perdido*."
+    },
+    {
+      "id": "perfecto-subjuntivo-17",
+      "type": "fill",
+      "q": "No creo que ellos ___ (ver) mi mensaje todavía.",
+      "answer": [
+        "hayan visto"
+      ],
+      "hint": "(що вони вже побачили)",
+      "why": "*No creo que* + *hayan visto*: *ellos* — *hayan*, participio від *ver* — *visto*."
+    },
+    {
+      "id": "perfecto-subjuntivo-18",
+      "type": "fill",
+      "q": "Creo que los niños ya se ___ (dormir).",
+      "answer": [
+        "han dormido"
+      ],
+      "hint": "(що вже заснули)",
+      "why": "*Creo que* без заперечення — indicativo: *han dormido*. Після *no creo que* було б *hayan dormido*."
+    },
+    {
+      "id": "perfecto-subjuntivo-19",
+      "type": "fill",
+      "q": "Siento mucho que tu abuelo ___ (estar) enfermo esta semana.",
+      "answer": [
+        "haya estado"
+      ],
+      "hint": "(що був, а тепер здоровий)",
+      "why": "*Siento mucho que* + subjuntivo; хвороба вже позаду — *haya estado*."
+    },
+    {
+      "id": "perfecto-subjuntivo-20",
+      "type": "fill",
+      "q": "¡Qué pena que se ___ (romper) la cámara!",
+      "answer": [
+        "haya roto"
+      ],
+      "hint": "(що зламалася)",
+      "why": "Оцінка того, що сталося: *qué pena que* + *haya roto*. Participio від *romper* — *roto*."
+    },
+    {
+      "id": "perfecto-subjuntivo-21",
+      "type": "fill",
+      "q": "Espero que ustedes ___ (comer) bien en nuestro restaurante. Aquí tienen la cuenta.",
+      "answer": [
+        "hayan comido"
+      ],
+      "hint": "(що Ви добре пообідали)",
+      "why": "Обід закінчився — рахунок уже на столі: *hayan comido*, форма для *ustedes*."
+    },
+    {
+      "id": "perfecto-subjuntivo-22",
+      "type": "order",
+      "words": [
+        "Espero",
+        "que",
+        "hayas",
+        "dormido",
+        "bien"
+      ],
+      "answer": [
+        "Espero que hayas dormido bien"
+      ],
+      "hint": "Сподіваюся, ти добре спав.",
+      "why": "*Espero que* + *hayas dormido*: ніч уже минула. Між *hayas* і *dormido* нічого не ставимо."
+    },
+    {
+      "id": "perfecto-subjuntivo-23",
+      "type": "order",
+      "words": [
+        "No",
+        "creo",
+        "que",
+        "lo",
+        "haya",
+        "dicho"
+      ],
+      "answer": [
+        "No creo que lo haya dicho"
+      ],
+      "hint": "Не думаю, що він це сказав.",
+      "why": "Займенник *lo* стоїть перед *haya*, а *no* — перед *creo*."
+    },
+    {
+      "id": "perfecto-subjuntivo-24",
+      "type": "order",
+      "words": [
+        "Me",
+        "alegro",
+        "de",
+        "que",
+        "hayas",
+        "venido"
+      ],
+      "answer": [
+        "Me alegro de que hayas venido"
+      ],
+      "hint": "Я рада, що ти прийшов.",
+      "why": "*Me alegro de que* + subjuntivo; дія завершена — *hayas venido*."
+    },
+    {
+      "id": "perfecto-subjuntivo-25",
+      "type": "order",
+      "words": [
+        "Es",
+        "raro",
+        "que",
+        "no",
+        "hayan",
+        "llamado"
+      ],
+      "answer": [
+        "Es raro que no hayan llamado"
+      ],
+      "hint": "Дивно, що вони не подзвонили.",
+      "why": "*Es raro que* + subjuntivo; *no* стоїть перед *hayan*."
+    }
+  ]
+}

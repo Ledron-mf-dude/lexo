@@ -1,0 +1,295 @@
+{
+  "questions": [
+    {
+      "id": "tardar-durar-1",
+      "type": "choice",
+      "q": "La película ___ dos horas y media.",
+      "options": [
+        "dura",
+        "tarda",
+        "se tarda",
+        "está"
+      ],
+      "answer": 0,
+      "why": "Фільм має початок і кінець, він «триває» — *durar*. *Tardar* — це час, потрібний комусь, щоб щось зробити."
+    },
+    {
+      "id": "tardar-durar-2",
+      "type": "choice",
+      "q": "___ media hora en llegar al trabajo.",
+      "options": [
+        "Me dura",
+        "Tardo",
+        "Me tarda",
+        "Hago"
+      ],
+      "answer": 1,
+      "why": "Мені потрібен час, щоб дістатися, — *tardar en* + інфінітив. Підмет — «я», тому *tardo*, а не *me tarda*; *durar* кажуть про подію: *El viaje dura media hora*."
+    },
+    {
+      "id": "tardar-durar-3",
+      "type": "choice",
+      "q": "Ana tarda una hora ___ preparar la cena.",
+      "options": [
+        "a",
+        "para que",
+        "en",
+        "de"
+      ],
+      "answer": 2,
+      "why": "Після *tardar* дію вводить *en*: *tarda una hora en preparar*. Українське «щоб» тут не перекладається."
+    },
+    {
+      "id": "tardar-durar-4",
+      "type": "choice",
+      "q": "¿Cuánto ___ en tren de Madrid a Valencia?",
+      "options": [
+        "se está",
+        "es",
+        "está",
+        "se tarda"
+      ],
+      "answer": 3,
+      "why": "Питаємо взагалі, про будь-кого, — безособове *se tarda*. Українське «скільки їхати» не передають через *ser* чи *estar*. З іменником було б: *¿Cuánto dura el viaje?*"
+    },
+    {
+      "id": "tardar-durar-5",
+      "type": "choice",
+      "q": "El viaje en avión ___ tres horas.",
+      "options": [
+        "dura",
+        "tardamos",
+        "se tarda",
+        "tardo"
+      ],
+      "answer": 0,
+      "why": "Підмет — *el viaje*, тобто подія, отже *dura*. Про людей було б *tardamos tres horas en llegar*."
+    },
+    {
+      "id": "tardar-durar-6",
+      "type": "choice",
+      "q": "¿Cuánto ___ la reunión de ayer?",
+      "options": [
+        "tardó en",
+        "duró",
+        "se tardó",
+        "tardaste"
+      ],
+      "answer": 1,
+      "why": "Нарада — подія, яка тривала: *duró*. *Tardar* описувало б час, потрібний людям."
+    },
+    {
+      "id": "tardar-durar-7",
+      "type": "choice",
+      "q": "Las pilas de este reloj ___ muy poco.",
+      "options": [
+        "tardan",
+        "se tardan",
+        "duran",
+        "tardan en"
+      ],
+      "answer": 2,
+      "why": "Батарейок «вистачає» ненадовго — *durar*. *Tardar* тут не має сенсу: батарейки нічого не виконують."
+    },
+    {
+      "id": "tardar-durar-8",
+      "type": "choice",
+      "q": "¡No ___! La cena ya está en la mesa.",
+      "options": [
+        "dures",
+        "tardas",
+        "durar",
+        "tardes"
+      ],
+      "answer": 3,
+      "why": "«Не барися» — *no tardes*, заборона в subjuntivo. *Durar* не означає «баритися», а *tardas* — indicativo."
+    },
+    {
+      "id": "tardar-durar-9",
+      "type": "choice",
+      "q": "Pablo ___ mucho en contestar a los mensajes.",
+      "options": [
+        "tarda",
+        "tarde",
+        "tardan",
+        "está"
+      ],
+      "answer": 0,
+      "why": "«Довго не відповідає» — *tardar mucho en* + інфінітив. *tardan* — множина, *tarde* — subjuntivo, а *está* потребує gerundio."
+    },
+    {
+      "id": "tardar-durar-10",
+      "type": "choice",
+      "q": "Nuestras vacaciones ___ dos semanas.",
+      "options": [
+        "tardan",
+        "duran",
+        "tardamos",
+        "se tardan"
+      ],
+      "answer": 1,
+      "why": "Відпустка триває — *durar*; дієслово узгоджується з *vacaciones*: *duran*."
+    },
+    {
+      "id": "tardar-durar-11",
+      "type": "choice",
+      "q": "Оберіть переклад: «Нам потрібно дві години, щоб дістатися до моря».",
+      "options": [
+        "Tardamos dos horas a llegar al mar.",
+        "Tardamos dos horas llegar al mar.",
+        "Tardamos dos horas en llegar al mar.",
+        "Tardamos en dos horas llegar al mar."
+      ],
+      "answer": 2,
+      "why": "Підмет — «ми», отже *tardar*, а дію вводить *en*, що стоїть перед інфінітивом, а не перед часом. Прийменник *a* після *tardar* — помилка."
+    },
+    {
+      "id": "tardar-durar-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "La clase tarda una hora.",
+        "La clase se dura una hora.",
+        "La clase dura en una hora.",
+        "La clase dura una hora."
+      ],
+      "answer": 3,
+      "why": "Урок триває — *durar*, і час іде без прийменника. *Tardar* — про того, хто щось робить чи прибуває."
+    },
+    {
+      "id": "tardar-durar-13",
+      "type": "fill",
+      "q": "El concierto ___ más de tres horas y nos encantó.",
+      "answer": [
+        "duró"
+      ],
+      "hint": "(tardar чи durar? indefinido)",
+      "why": "Концерт — подія, він *duró*; враження вже в минулому, тому indefinido."
+    },
+    {
+      "id": "tardar-durar-14",
+      "type": "fill",
+      "q": "Ayer yo ___ dos horas en hacer los deberes.",
+      "answer": [
+        "tardé"
+      ],
+      "hint": "(tardar чи durar? норма Іспанії)",
+      "why": "Час був потрібен мені, щоб щось зробити, — *tardar en*: *tardé*."
+    },
+    {
+      "id": "tardar-durar-15",
+      "type": "fill",
+      "q": "En metro ___ tarda menos que en coche.",
+      "answer": [
+        "se"
+      ],
+      "hint": "(безособово)",
+      "why": "Безособове «витрачаєш менше часу» — *se tarda*. Без *se* треба було б назвати, хто саме їде."
+    },
+    {
+      "id": "tardar-durar-16",
+      "type": "fill",
+      "q": "Mi hermana siempre tarda mucho ___ vestirse.",
+      "answer": [
+        "en"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Tardar* + *en* + інфінітив: «довго одягається»."
+    },
+    {
+      "id": "tardar-durar-17",
+      "type": "fill",
+      "q": "¿Cuánto ___ el curso de español? — Tres meses.",
+      "answer": [
+        "dura",
+        "durará",
+        "duró"
+      ],
+      "hint": "(tardar чи durar?)",
+      "why": "Курс — подія з початком і кінцем: *durar*. Час може бути різним (*dura, durará, duró*), а *tarda* не підходить."
+    },
+    {
+      "id": "tardar-durar-18",
+      "type": "fill",
+      "q": "El autobús ___ veinte minutos en llegar al centro.",
+      "answer": [
+        "tarda",
+        "tardó",
+        "tardará"
+      ],
+      "hint": "(tardar чи durar? норма Іспанії)",
+      "why": "Автобус добирається до місця — *tardar en llegar*. *Durar* сказали б про поїздку: *El viaje dura veinte minutos*."
+    },
+    {
+      "id": "tardar-durar-19",
+      "type": "order",
+      "words": [
+        "Cuánto",
+        "tardas",
+        "en",
+        "llegar",
+        "a",
+        "casa"
+      ],
+      "answer": [
+        "Cuánto tardas en llegar a casa"
+      ],
+      "hint": "Скільки часу тобі потрібно, щоб дістатися додому?",
+      "why": "*Cuánto* + *tardas* + *en* + інфінітив. Українське «щоб» — це *en*, а не *para*."
+    },
+    {
+      "id": "tardar-durar-20",
+      "type": "order",
+      "words": [
+        "Se",
+        "tarda",
+        "una",
+        "hora",
+        "en",
+        "coche"
+      ],
+      "answer": [
+        "Se tarda una hora en coche",
+        "En coche se tarda una hora"
+      ],
+      "hint": "Машиною їхати годину.",
+      "why": "Безособове *se tarda*. Транспорт можна назвати на початку або в кінці."
+    },
+    {
+      "id": "tardar-durar-21",
+      "type": "order",
+      "words": [
+        "La",
+        "fiesta",
+        "duró",
+        "toda",
+        "la",
+        "noche"
+      ],
+      "answer": [
+        "La fiesta duró toda la noche"
+      ],
+      "hint": "Вечірка тривала всю ніч.",
+      "why": "Вечірка — подія, тому *duró*. Час стоїть одразу після дієслова, без прийменника."
+    },
+    {
+      "id": "tardar-durar-22",
+      "type": "order",
+      "words": [
+        "Tardé",
+        "diez",
+        "minutos",
+        "en",
+        "encontrar",
+        "las",
+        "llaves"
+      ],
+      "answer": [
+        "Tardé diez minutos en encontrar las llaves",
+        "Tardé en encontrar las llaves diez minutos"
+      ],
+      "hint": "Я десять хвилин шукав ключі.",
+      "why": "Дослівно «мені знадобилося десять хвилин, щоб знайти»: *tardar* + час + *en* + інфінітив."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-opinion-1",
+      "type": "choice",
+      "q": "No creo que Marta ___ hoy, está enferma.",
+      "options": [
+        "venga",
+        "viene",
+        "vendrá",
+        "venir"
+      ],
+      "answer": 0,
+      "why": "Думку заперечено: *no creo que* + subjuntivo — *venga*. Українське «прийде» підказує *vendrá*, але про майбутнє тут теж presente de subjuntivo."
+    },
+    {
+      "id": "subjuntivo-opinion-2",
+      "type": "choice",
+      "q": "Creo que Pablo ___ razón en este tema.",
+      "options": [
+        "tenga",
+        "tiene",
+        "tener",
+        "tengas"
+      ],
+      "answer": 1,
+      "why": "*Creo que* без *no* стверджує думку, тому indicativo: *tiene*. *tenga* потрібне після *no creo que*."
+    },
+    {
+      "id": "subjuntivo-opinion-3",
+      "type": "choice",
+      "q": "Dudo que la farmacia ___ abierta a estas horas.",
+      "options": [
+        "está",
+        "estará",
+        "esté",
+        "estar"
+      ],
+      "answer": 2,
+      "why": "*dudar* вже означає сумнів, тому subjuntivo потрібен і без *no*: *esté*."
+    },
+    {
+      "id": "subjuntivo-opinion-4",
+      "type": "choice",
+      "q": "Creo que Pablo no ___ hoy a clase: tiene fiebre.",
+      "options": [
+        "venga",
+        "venir",
+        "vengas",
+        "viene"
+      ],
+      "answer": 3,
+      "why": "*No* стоїть у другій частині, а сама думка стверджена: *creo que* + indicativo — *viene*. Subjuntivo був би в *No creo que venga*."
+    },
+    {
+      "id": "subjuntivo-opinion-5",
+      "type": "choice",
+      "q": "No me parece que ___ una buena idea.",
+      "options": [
+        "sea",
+        "es",
+        "será",
+        "ser"
+      ],
+      "answer": 0,
+      "why": "Заперечена думка — *no me parece que* + subjuntivo: *sea*. Без *no* було б *me parece que es*."
+    },
+    {
+      "id": "subjuntivo-opinion-6",
+      "type": "choice",
+      "q": "No estoy seguro ___ ellos tengan tiempo.",
+      "options": [
+        "que si",
+        "de que",
+        "para que",
+        "porque"
+      ],
+      "answer": 1,
+      "why": "*estar seguro* має прийменник *de*, тож перед реченням — *de que*. Далі subjuntivo *tengan*, бо впевненості немає."
+    },
+    {
+      "id": "subjuntivo-opinion-7",
+      "type": "choice",
+      "q": "No sé ___ Ana viene hoy o mañana.",
+      "options": [
+        "que",
+        "sí",
+        "si",
+        "de que"
+      ],
+      "answer": 2,
+      "why": "«Не знаю, чи» — *no sé si*, і далі indicativo: *viene*. *Que* не означає «чи», а *sí* зі знаком наголосу — «так»."
+    },
+    {
+      "id": "subjuntivo-opinion-8",
+      "type": "choice",
+      "q": "___ opinión, este barrio es muy tranquilo.",
+      "options": [
+        "A mi",
+        "Por mi",
+        "De mi",
+        "En mi"
+      ],
+      "answer": 3,
+      "why": "«На мою думку» — *en mi opinión*, з прийменником *en*. *A mi opinión* — калька."
+    },
+    {
+      "id": "subjuntivo-opinion-9",
+      "type": "choice",
+      "q": "Tienes razón, ___ de acuerdo contigo.",
+      "options": [
+        "estoy",
+        "soy",
+        "tengo",
+        "hago"
+      ],
+      "answer": 0,
+      "why": "«Я згоден» — *estoy de acuerdo*, з *estar*. *Soy* і *tengo* у цьому виразі не вживають."
+    },
+    {
+      "id": "subjuntivo-opinion-10",
+      "type": "choice",
+      "q": "Supongo que mis padres ___ en casa: hay luz.",
+      "options": [
+        "estén",
+        "están",
+        "estar",
+        "estéis"
+      ],
+      "answer": 1,
+      "why": "*Supongo que* — припущення, яке мовець вважає правдою: indicativo *están*. Subjuntivo воно не вимагає, хоч певності й немає."
+    },
+    {
+      "id": "subjuntivo-opinion-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "No pienso que ser caro.",
+        "No pienso de que sea caro.",
+        "No pienso que sea caro.",
+        "No pienso sea que caro."
+      ],
+      "answer": 2,
+      "why": "*No pienso que* + subjuntivo *sea*, без *de*. Прийменник *de* є лише в *estar seguro de que*."
+    },
+    {
+      "id": "subjuntivo-opinion-12",
+      "type": "choice",
+      "q": "___ que podamos terminar hoy: queda mucho trabajo.",
+      "options": [
+        "Creo",
+        "Supongo",
+        "Sé",
+        "Dudo"
+      ],
+      "answer": 3,
+      "why": "Після *que* стоїть subjuntivo *podamos*, отже потрібне слово сумніву — *dudo*. *creo, supongo, sé* вимагали б *podemos* чи *podremos*."
+    },
+    {
+      "id": "subjuntivo-opinion-13",
+      "type": "fill",
+      "q": "No creo que ___ (llover) mañana.",
+      "answer": [
+        "llueva"
+      ],
+      "why": "*No creo que* + subjuntivo, навіть про завтра: *llueva*, зі зміною *o → ue*. *lloverá* пасує до *creo que*."
+    },
+    {
+      "id": "subjuntivo-opinion-14",
+      "type": "fill",
+      "q": "Dudo que ellos ___ (saber) la respuesta.",
+      "answer": [
+        "sepan"
+      ],
+      "why": "*Dudo que* + subjuntivo; *saber* неправильне: *sepa, sepas… sepan*."
+    },
+    {
+      "id": "subjuntivo-opinion-15",
+      "type": "fill",
+      "q": "Me parece que ahora Ana ___ (estar) en la oficina.",
+      "answer": [
+        "está"
+      ],
+      "why": "*Me parece que* без *no* — indicativo: *está*. Subjuntivo з'явився б після *no me parece que*."
+    },
+    {
+      "id": "subjuntivo-opinion-16",
+      "type": "fill",
+      "q": "No pienso que los precios ___ (ser) tan altos.",
+      "answer": [
+        "sean"
+      ],
+      "why": "Заперечена думка — subjuntivo: *los precios sean*."
+    },
+    {
+      "id": "subjuntivo-opinion-17",
+      "type": "fill",
+      "q": "No estoy segura de que él ___ (querer) venir.",
+      "answer": [
+        "quiera"
+      ],
+      "why": "*No estar seguro de que* + subjuntivo: *quiera*, зі зміною *e → ie*."
+    },
+    {
+      "id": "subjuntivo-opinion-18",
+      "type": "fill",
+      "q": "Estoy de acuerdo ___ Marta: el hotel es caro.",
+      "answer": [
+        "con"
+      ],
+      "hint": "(прийменник)",
+      "why": "Згоден із кимось — *estar de acuerdo con*. *En* стоїть перед *que*: *Estoy de acuerdo en que el hotel es caro.*"
+    },
+    {
+      "id": "subjuntivo-opinion-19",
+      "type": "fill",
+      "q": "¿El examen? No creo que ___ (tú, tener) problemas con él.",
+      "answer": [
+        "tengas"
+      ],
+      "why": "*No creo que* + subjuntivo: *tú tengas*, від *tengo*."
+    },
+    {
+      "id": "subjuntivo-opinion-20",
+      "type": "order",
+      "words": [
+        "No",
+        "creo",
+        "que",
+        "sea",
+        "verdad"
+      ],
+      "answer": [
+        "No creo que sea verdad"
+      ],
+      "hint": "Не думаю, що це правда.",
+      "why": "*No creo que* + subjuntivo *sea*. *No* стоїть перед *creo*, бо заперечуємо думку."
+    },
+    {
+      "id": "subjuntivo-opinion-21",
+      "type": "order",
+      "words": [
+        "Creo",
+        "que",
+        "Ana",
+        "no",
+        "viene"
+      ],
+      "answer": [
+        "Creo que Ana no viene",
+        "Creo que no viene Ana"
+      ],
+      "hint": "Думаю, Ана не прийде.",
+      "why": "Думку стверджено, а *no* — у другій частині, перед *viene*, тому indicativo."
+    },
+    {
+      "id": "subjuntivo-opinion-22",
+      "type": "order",
+      "words": [
+        "Dudo",
+        "que",
+        "podamos",
+        "ir"
+      ],
+      "answer": [
+        "Dudo que podamos ir"
+      ],
+      "hint": "Сумніваюся, що ми зможемо піти.",
+      "why": "*Dudo que* + subjuntivo *podamos*, без *no*."
+    },
+    {
+      "id": "subjuntivo-opinion-23",
+      "type": "order",
+      "words": [
+        "No",
+        "sé",
+        "si",
+        "podré",
+        "ir"
+      ],
+      "answer": [
+        "No sé si podré ir"
+      ],
+      "hint": "Не знаю, чи зможу піти.",
+      "why": "*No sé si* — «не знаю, чи»; далі indicativo, про майбутнє — *podré*."
+    },
+    {
+      "id": "subjuntivo-opinion-24",
+      "type": "order",
+      "words": [
+        "En",
+        "mi",
+        "opinión",
+        "el",
+        "alquiler",
+        "es",
+        "caro"
+      ],
+      "answer": [
+        "En mi opinión, el alquiler es caro",
+        "El alquiler es caro, en mi opinión",
+        "El alquiler, en mi opinión, es caro"
+      ],
+      "hint": "На мою думку, оренда дорога.",
+      "why": "*En mi opinión* може стояти на початку, в кінці або бути вставкою; речення звичайне, з indicativo *es*."
+    }
+  ]
+}

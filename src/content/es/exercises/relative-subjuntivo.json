@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "relative-subjuntivo-1",
+      "type": "choice",
+      "q": "Busco un piso que ___ terraza, pero todavía no he encontrado ninguno.",
+      "options": [
+        "tenga",
+        "tiene",
+        "tendrá",
+        "tener"
+      ],
+      "answer": 0,
+      "why": "Квартири ще немає, я описую бажану: *que* + subjuntivo — *tenga*. *tiene* пасує до вже відомої: *Tengo un piso que tiene terraza*."
+    },
+    {
+      "id": "relative-subjuntivo-2",
+      "type": "choice",
+      "q": "Vivo en un piso que ___ tres habitaciones.",
+      "options": [
+        "tenga",
+        "tiene",
+        "tener",
+        "tengan"
+      ],
+      "answer": 1,
+      "why": "Я тут живу, квартира реальна й відома, тому indicativo: *tiene*. *tenga* було б після *busco, quiero*."
+    },
+    {
+      "id": "relative-subjuntivo-3",
+      "type": "choice",
+      "q": "No hay nadie en la clase que ___ la respuesta.",
+      "options": [
+        "sabe",
+        "saber",
+        "sepa",
+        "sepan"
+      ],
+      "answer": 2,
+      "why": "Ми заперечуємо, що така людина є: *no hay nadie que* + subjuntivo — *sepa*. *nadie* — однина, тож не *sepan*."
+    },
+    {
+      "id": "relative-subjuntivo-4",
+      "type": "choice",
+      "q": "¿Hay alguien aquí que ___ ucraniano?",
+      "options": [
+        "hablen",
+        "hablar",
+        "hablando",
+        "hable"
+      ],
+      "answer": 3,
+      "why": "Питаємо, чи така людина існує, — subjuntivo, а *alguien* — однина: *hable*. *hablen* — множина."
+    },
+    {
+      "id": "relative-subjuntivo-5",
+      "type": "choice",
+      "q": "No conozco a nadie que ___ tan bien como tu abuela.",
+      "options": [
+        "cocine",
+        "cocina",
+        "cocinar",
+        "cocinen"
+      ],
+      "answer": 0,
+      "why": "Після заперечення *no conozco a nadie que* — subjuntivo в однині: *cocine*. *cocina* — indicativo, для реальної людини."
+    },
+    {
+      "id": "relative-subjuntivo-6",
+      "type": "choice",
+      "q": "Conozco a un chico que ___ cinco idiomas.",
+      "options": [
+        "hable",
+        "habla",
+        "hablar",
+        "hablen"
+      ],
+      "answer": 1,
+      "why": "Я знаю цього хлопця, він існує, — indicativo: *habla*. *hable* було б, якби ми лише шукали таку людину."
+    },
+    {
+      "id": "relative-subjuntivo-7",
+      "type": "choice",
+      "q": "Puedes venir cuando ___: estoy en casa todo el día.",
+      "options": [
+        "quieres",
+        "querrás",
+        "quieras",
+        "querer"
+      ],
+      "answer": 2,
+      "why": "«Коли хочеш», вибір вільний і ще невідомий: *cuando quieras*. *quieres* — калька з українського «хочеш»."
+    },
+    {
+      "id": "relative-subjuntivo-8",
+      "type": "choice",
+      "q": "¿Qué hago para cenar? — Haz lo que ___: a mí me gusta todo.",
+      "options": [
+        "querrás",
+        "querer",
+        "queriendo",
+        "quieras"
+      ],
+      "answer": 3,
+      "why": "«Що хочеш» — *lo que quieras*, subjuntivo: ще невідомо, що ти вибереш. Futuro *querrás* тут не вживають."
+    },
+    {
+      "id": "relative-subjuntivo-9",
+      "type": "choice",
+      "q": "Яке речення — про конкретного офіціанта, якого ви знаєте?",
+      "options": [
+        "Busco al camarero que habla inglés.",
+        "Busco un camarero que hable inglés.",
+        "Necesito un camarero que hable inglés.",
+        "No hay ningún camarero que hable inglés."
+      ],
+      "answer": 0,
+      "why": "Відома людина — артикль *el*, особове *a* (*al*) та indicativo *habla*. З *un* і *hable* підійде будь-який офіціант, аби говорив англійською."
+    },
+    {
+      "id": "relative-subjuntivo-10",
+      "type": "choice",
+      "q": "Ana dice: «Quiero un perro que sea tranquilo». Що це означає?",
+      "options": [
+        "Вона ще не має на думці конкретного собаки.",
+        "Вона вже вибрала конкретного собаку.",
+        "У неї вже є спокійний собака."
+      ],
+      "answer": 0,
+      "why": "*Un perro que sea* — subjuntivo: Ана описує, якого хоче, а самого собаки ще немає. Про вибраного вона сказала б *que es tranquilo*."
+    },
+    {
+      "id": "relative-subjuntivo-11",
+      "type": "choice",
+      "q": "¿Dónde comemos? — Donde tú ___: a mí me da igual.",
+      "options": [
+        "quieres",
+        "querrás",
+        "quieras",
+        "querer"
+      ],
+      "answer": 2,
+      "why": "«Де хочеш» — *donde quieras*: місце ще не вибране, тому subjuntivo, а не *quieres*."
+    },
+    {
+      "id": "relative-subjuntivo-12",
+      "type": "choice",
+      "q": "En esta ciudad no hay ningún cine que ___ películas en ucraniano.",
+      "options": [
+        "pone",
+        "poner",
+        "pongan",
+        "ponga"
+      ],
+      "answer": 3,
+      "why": "*No hay ningún cine* — такого кінотеатру немає, отже, subjuntivo; *cine* — однина: *ponga*."
+    },
+    {
+      "id": "relative-subjuntivo-13",
+      "type": "choice",
+      "q": "¡Ya he encontrado un piso! Es uno que ___ muy cerca del metro.",
+      "options": [
+        "está",
+        "esté",
+        "estar",
+        "estén"
+      ],
+      "answer": 0,
+      "why": "Квартиру вже знайдено, вона реальна: indicativo — *está*. *esté* було б, поки ви ще шукаєте."
+    },
+    {
+      "id": "relative-subjuntivo-14",
+      "type": "choice",
+      "q": "No conozco ___ que viva en Bilbao.",
+      "options": [
+        "nadie",
+        "a nadie",
+        "alguien",
+        "a algo"
+      ],
+      "answer": 1,
+      "why": "*Nadie* як додаток бере особове *a*: *no conozco a nadie*. Після *no* не *alguien*, а *nadie*; *algo* — про речі."
+    },
+    {
+      "id": "relative-subjuntivo-15",
+      "type": "fill",
+      "q": "Este ordenador es muy lento. Necesito uno que ___ (ser) más rápido.",
+      "answer": [
+        "sea"
+      ],
+      "why": "Швидшого комп'ютера ще немає, я описую бажаний: *que sea*."
+    },
+    {
+      "id": "relative-subjuntivo-16",
+      "type": "fill",
+      "q": "Buscamos a alguien que ___ (poder) trabajar los fines de semana.",
+      "answer": [
+        "pueda"
+      ],
+      "why": "Людина невідома, це лише вимога: subjuntivo від *puedo* — *pueda*."
+    },
+    {
+      "id": "relative-subjuntivo-17",
+      "type": "fill",
+      "q": "He mirado en toda la tienda, pero no hay nada que me ___ (gustar).",
+      "answer": [
+        "guste"
+      ],
+      "why": "Після *no hay nada que* — subjuntivo: *guste*."
+    },
+    {
+      "id": "relative-subjuntivo-18",
+      "type": "fill",
+      "q": "Tengo una amiga que ___ (vivir) en Bilbao.",
+      "answer": [
+        "vive"
+      ],
+      "why": "Подруга реальна й відома, тому indicativo: *vive*."
+    },
+    {
+      "id": "relative-subjuntivo-19",
+      "type": "fill",
+      "q": "No tengo ningún amigo que ___ (tener) coche.",
+      "answer": [
+        "tenga"
+      ],
+      "why": "Заперечуємо існування: *ningún amigo que* + subjuntivo — *tenga*."
+    },
+    {
+      "id": "relative-subjuntivo-20",
+      "type": "fill",
+      "q": "Hazlo como ___ (tú, querer): a mí me da igual.",
+      "answer": [
+        "quieras"
+      ],
+      "why": "«Як хочеш», спосіб ще не вибраний: *como quieras*."
+    },
+    {
+      "id": "relative-subjuntivo-21",
+      "type": "order",
+      "words": [
+        "Busco",
+        "un",
+        "trabajo",
+        "que",
+        "me",
+        "guste"
+      ],
+      "answer": [
+        "Busco un trabajo que me guste"
+      ],
+      "hint": "Шукаю роботу, яка б мені подобалася.",
+      "why": "Роботи ще немає, вона лише бажана: *que me guste*. Займенник *me* стоїть перед дієсловом."
+    },
+    {
+      "id": "relative-subjuntivo-22",
+      "type": "order",
+      "words": [
+        "No",
+        "conozco",
+        "a",
+        "nadie",
+        "que",
+        "viva",
+        "aquí"
+      ],
+      "answer": [
+        "No conozco a nadie que viva aquí"
+      ],
+      "hint": "Я не знаю нікого, хто тут живе.",
+      "why": "*No conozco a nadie que* + subjuntivo *viva*; перед *nadie* потрібне *a*."
+    },
+    {
+      "id": "relative-subjuntivo-23",
+      "type": "order",
+      "words": [
+        "Hay",
+        "alguien",
+        "que",
+        "hable",
+        "ucraniano"
+      ],
+      "answer": [
+        "Hay alguien que hable ucraniano"
+      ],
+      "hint": "Є хтось, хто говорить українською? (питання)",
+      "why": "Питання про існування: *¿Hay alguien que…?* + subjuntivo *hable*."
+    },
+    {
+      "id": "relative-subjuntivo-24",
+      "type": "order",
+      "words": [
+        "Puedes",
+        "comer",
+        "todo",
+        "lo",
+        "que",
+        "quieras"
+      ],
+      "answer": [
+        "Puedes comer todo lo que quieras"
+      ],
+      "hint": "Можеш їсти все, що хочеш.",
+      "why": "«Усе, що» — *todo lo que*, а вільний вибір — subjuntivo *quieras*."
+    },
+    {
+      "id": "relative-subjuntivo-25",
+      "type": "order",
+      "words": [
+        "Vivo",
+        "en",
+        "un",
+        "piso",
+        "que",
+        "tiene",
+        "dos",
+        "baños"
+      ],
+      "answer": [
+        "Vivo en un piso que tiene dos baños"
+      ],
+      "hint": "Я живу у квартирі, де є дві ванні.",
+      "why": "Квартира відома, тому indicativo *tiene*; *que* стоїть одразу після *piso*."
+    }
+  ]
+}

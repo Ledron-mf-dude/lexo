@@ -95,11 +95,11 @@ tags: [Passiv, Modalverb, muss gemacht werden, kann repariert werden, darf, soll
 
 - ✗ *Die Rechnung muss heute bezahlt worden.* → ✓ *Die Rechnung muss heute bezahlt **werden**.*
 - ✗ *Das Auto muss werden repariert.* → ✓ *Das Auto muss **repariert werden**.*
-- ✗ *Die Rechnung muss bis Freitag bezahlen.* → ✓ *Die Rechnung muss bis Freitag **bezahlt werden**.*
+- ✗ *Die Rechnung muss bis Freitag bezahlen.* → ✓ *Die Rechnung muss bis Freitag **bezahlt werden**.* / ***Man** muss die Rechnung bis Freitag bezahlen.*
 - ✗ *Die Fenster muss heute geputzt werden.* → ✓ *Die Fenster **müssen** heute geputzt werden.* / ***Das** Fenster muss heute geputzt werden.*
 - ✗ *Ich weiß, dass die Tür muss geschlossen werden.* → ✓ *Ich weiß, dass die Tür geschlossen werden **muss**.*
-- ✗ *Den Müll muss getrennt werden.* → ✓ ***Der** Müll muss getrennt werden.*
+- ✗ *Den Müll muss getrennt werden.* → ✓ ***Der** Müll muss getrennt werden.* / ***Man** muss den Müll trennen.*
 - ✗ *Das Handy kann zu repariert werden.* → ✓ *Das Handy kann **repariert werden**.*
 - ✗ *Gestern musste das Spiel abgesagt wurde.* → ✓ *Gestern musste das Spiel abgesagt **werden**.*
-- ✗ *Hier darf nicht geraucht.* → ✓ *Hier darf nicht geraucht **werden**.*
+- ✗ *Hier darf nicht geraucht.* → ✓ *Hier darf nicht geraucht **werden**.* / *Hier darf **man** nicht **rauchen**.*
 - ✗ *Man muss der Antrag heute abgeben.* → ✓ *Man muss **den** Antrag heute abgeben.* / *Der Antrag muss heute **abgegeben werden**.*

@@ -1,0 +1,297 @@
+{
+  "questions": [
+    {
+      "id": "reported-speech-past-1",
+      "type": "choice",
+      "q": "«Estoy enfermo». → El lunes pasado Pablo me dijo que ___ enfermo; hoy ya está bien.",
+      "options": [
+        "estaba",
+        "está",
+        "esté",
+        "estará"
+      ],
+      "answer": 0,
+      "why": "Після *dijo* presente зсувається в imperfecto: *estoy → estaba*. *está* лишити не можна: Пабло вже здоровий. *esté* — subjuntivo, а це повідомлення, не прохання."
+    },
+    {
+      "id": "reported-speech-past-2",
+      "type": "choice",
+      "q": "«Vendré el domingo». → Marta dijo que ___ el domingo, pero al final no vino.",
+      "options": [
+        "vendrá",
+        "vendría",
+        "venga",
+        "ha venido"
+      ],
+      "answer": 1,
+      "why": "Майбутнє, про яке говорили в минулому, — condicional: *vendré → vendría*. *vendrá* неможливе: неділя вже минула."
+    },
+    {
+      "id": "reported-speech-past-3",
+      "type": "choice",
+      "q": "«He perdido las llaves». → Aquel día Ana me contó que ___ las llaves.",
+      "options": [
+        "perdería",
+        "pierda",
+        "había perdido",
+        "habrá perdido"
+      ],
+      "answer": 2,
+      "why": "Те, що сталося ще до розмови, — pluscuamperfecto: *he perdido → había perdido*. *perdería* означало б «загубить»."
+    },
+    {
+      "id": "reported-speech-past-4",
+      "type": "choice",
+      "q": "«¿Tienes hermanos?» → En la entrevista me preguntaron ___ hermanos.",
+      "options": [
+        "que tenía",
+        "tenía",
+        "si tenga",
+        "si tenía"
+      ],
+      "answer": 3,
+      "why": "Питання без питального слова з'єднує *si*, а час зсувається: *tienes → tenía*. *que* передає твердження, а *tenga* після *si* не вживають."
+    },
+    {
+      "id": "reported-speech-past-5",
+      "type": "choice",
+      "q": "«Voy a dejar el trabajo». → Hace años Juan me dijo que ___ dejar el trabajo, pero sigue allí.",
+      "options": [
+        "iba a",
+        "va a",
+        "vaya a",
+        "fue a"
+      ],
+      "answer": 0,
+      "why": "*Voy a* в переказі стає *iba a* — намір у минулому. *va a* не підходить, бо це було багато років тому і не здійснилося."
+    },
+    {
+      "id": "reported-speech-past-6",
+      "type": "choice",
+      "q": "«Mañana te llamo». → En mayo de 2015 me dijo que me llamaría ___.",
+      "options": [
+        "mañana",
+        "al día siguiente",
+        "ayer",
+        "el día anterior"
+      ],
+      "answer": 1,
+      "why": "Розмова давно минула, тому «завтра» стає «наступного дня» — *al día siguiente*. *mañana* — це завтра від сьогодні; *el día anterior* — «напередодні»."
+    },
+    {
+      "id": "reported-speech-past-7",
+      "type": "choice",
+      "q": "«Llegué ayer». → Aquella tarde Lucía nos contó que había llegado ___.",
+      "options": [
+        "al día siguiente",
+        "mañana",
+        "el día anterior",
+        "el día que viene"
+      ],
+      "answer": 2,
+      "why": "*Ayer* у переказі згодом — *el día anterior*: день перед розмовою. *al día siguiente* — навпаки, день після неї."
+    },
+    {
+      "id": "reported-speech-past-8",
+      "type": "choice",
+      "q": "«De niño vivía en Sevilla». → El abuelo nos contó que de niño ___ en Sevilla.",
+      "options": [
+        "viviría",
+        "viva",
+        "vivirá",
+        "vivía"
+      ],
+      "answer": 3,
+      "why": "Imperfecto в переказі лишається imperfecto: *vivía → vivía*. *viviría* передавало б майбутнє («житиме»), а не спогад."
+    },
+    {
+      "id": "reported-speech-past-9",
+      "type": "choice",
+      "q": "Yo pensaba ___ en casa y por eso te llamé.",
+      "options": [
+        "que estabas",
+        "estabas",
+        "de que estabas",
+        "que estés"
+      ],
+      "answer": 0,
+      "why": "Після *pensaba* потрібне *que* і час зсувається: «думав, що ти вдома» — *que estabas*. *de* перед *que* тут зайве, *estés* — subjuntivo, який не поєднується з *pensaba*."
+    },
+    {
+      "id": "reported-speech-past-10",
+      "type": "choice",
+      "q": "Оберіть переклад: «Тоді він сказав, що втомлений і хоче додому».",
+      "options": [
+        "Dijo que estará cansado y querrá irse a casa.",
+        "Dijo que estaba cansado y quería irse a casa.",
+        "Dijo que esté cansado y quiera irse a casa.",
+        "Dijo de que estaba cansado y quería irse a casa."
+      ],
+      "answer": 1,
+      "why": "Українська лишає теперішній час («хоче»), а іспанська після *dijo* зсуває обидва дієслова: *estaba, quería*. *Dijo de que* — помилка: *decir* не має *de*."
+    },
+    {
+      "id": "reported-speech-past-11",
+      "type": "choice",
+      "q": "Hace un mes estuve en Sevilla. Un amigo de allí me dijo: «Vivo aquí». → Me dijo que vivía ___.",
+      "options": [
+        "aquí",
+        "mañana",
+        "allí",
+        "ese día"
+      ],
+      "answer": 2,
+      "why": "Ви переказуєте вже з іншого міста, тому *aquí* стає *allí*. *ese día* і *mañana* — про час, а не про місце."
+    },
+    {
+      "id": "reported-speech-past-12",
+      "type": "choice",
+      "q": "«Hemos comprado un piso». → Cuando los vi en 2018, mis primos me explicaron que ___ un piso.",
+      "options": [
+        "comprarían",
+        "compren",
+        "habrán comprado",
+        "habían comprado"
+      ],
+      "answer": 3,
+      "why": "*Hemos comprado → habían comprado*: покупка сталася до розмови. *comprarían* означало б, що вони лише збираються купити."
+    },
+    {
+      "id": "reported-speech-past-13",
+      "type": "fill",
+      "q": "«Tengo mucho trabajo». → Aquel día Marta me dijo que ___ (tener) mucho trabajo.",
+      "answer": [
+        "tenía"
+      ],
+      "why": "Presente → imperfecto: *tengo → tenía*. Українською ми сказали б «що має багато роботи» — без зсуву."
+    },
+    {
+      "id": "reported-speech-past-14",
+      "type": "fill",
+      "q": "«Os ayudaré». → Pablo prometió que nos ___ (ayudar), pero no lo hizo.",
+      "answer": [
+        "ayudaría",
+        "iba a ayudar"
+      ],
+      "why": "Futuro → condicional: *ayudaré → ayudaría* (можна й *iba a ayudar*). Обіцянка належить минулому й не здійснилася, тому *ayudará* не підходить."
+    },
+    {
+      "id": "reported-speech-past-15",
+      "type": "fill",
+      "q": "«¿Dónde trabajas?» → Cuando la conocí, me preguntó dónde ___ (trabajar, yo).",
+      "answer": [
+        "trabajaba"
+      ],
+      "why": "Питальне слово *dónde* лишається, а час зсувається: *trabajas → trabajaba*. Особа теж інша: «ти» стає «я»."
+    },
+    {
+      "id": "reported-speech-past-16",
+      "type": "fill",
+      "q": "«El tren ya ha salido». → Cuando llegamos, un empleado nos dijo que el tren ya ___ (salir).",
+      "answer": [
+        "había salido"
+      ],
+      "why": "Потяг поїхав ще до розмови: *ha salido → había salido*. Participio *salido* не змінюється."
+    },
+    {
+      "id": "reported-speech-past-17",
+      "type": "fill",
+      "q": "«Podré ir a la fiesta». → Juan dijo que ___ (poder) ir a la fiesta, pero al final no fue.",
+      "answer": [
+        "podría"
+      ],
+      "why": "Futuro *podré* переходить у condicional *podría* з тією самою основою *podr-*. Вечірка вже минула, тому *podrá* неможливе."
+    },
+    {
+      "id": "reported-speech-past-18",
+      "type": "fill",
+      "q": "«¿Has comido?» → Mi abuela me preguntó ___ había comido.",
+      "answer": [
+        "si",
+        "que si"
+      ],
+      "hint": "(чи)",
+      "why": "Загальне питання в переказі починає *si* — «чи». У розмові кажуть і *que si*, але саме *que* тут не досить."
+    },
+    {
+      "id": "reported-speech-past-19",
+      "type": "fill",
+      "q": "«Mi hermana está de viaje». → Aquel día Carlos explicó que ___ hermana estaba de viaje.",
+      "answer": [
+        "su"
+      ],
+      "hint": "(присвійне слово)",
+      "why": "«Моя сестра» Карлоса для нас — «його сестра»: *mi → su*. Час теж зсунувся: *está → estaba*."
+    },
+    {
+      "id": "reported-speech-past-20",
+      "type": "order",
+      "words": [
+        "Me",
+        "preguntó",
+        "si",
+        "quería",
+        "un",
+        "café"
+      ],
+      "answer": [
+        "Me preguntó si quería un café"
+      ],
+      "hint": "Він запитав мене, чи хочу я кави.",
+      "why": "*Si* — «чи», а *quieres* після *preguntó* стає *quería*. Українською час лишається теперішнім."
+    },
+    {
+      "id": "reported-speech-past-21",
+      "type": "order",
+      "words": [
+        "Mi",
+        "hermano",
+        "dijo",
+        "que",
+        "llegaría",
+        "tarde"
+      ],
+      "answer": [
+        "Mi hermano dijo que llegaría tarde"
+      ],
+      "hint": "Мій брат сказав, що запізниться.",
+      "why": "«Запізниться» — майбутнє від моменту розмови, тому condicional: *llegaría*. Перед ним обов'язкове *que*."
+    },
+    {
+      "id": "reported-speech-past-22",
+      "type": "order",
+      "words": [
+        "Ana",
+        "me",
+        "contó",
+        "que",
+        "había",
+        "cambiado",
+        "de",
+        "trabajo"
+      ],
+      "answer": [
+        "Ana me contó que había cambiado de trabajo"
+      ],
+      "hint": "Ана розповіла мені, що змінила роботу.",
+      "why": "Зміна роботи сталася до розмови — *había cambiado*. *Había* і participio не розділяємо."
+    },
+    {
+      "id": "reported-speech-past-23",
+      "type": "order",
+      "words": [
+        "Pensaba",
+        "que",
+        "ibas",
+        "a",
+        "venir",
+        "solo"
+      ],
+      "answer": [
+        "Pensaba que ibas a venir solo"
+      ],
+      "hint": "Я думав, що ти прийдеш сам.",
+      "why": "*Vas a venir* після *pensaba* стає *ibas a venir*. *Que* не можна пропустити, хоч у розмові українською «що» інколи зникає."
+    }
+  ]
+}

@@ -85,7 +85,7 @@ tags: [wenn, Konjunktiv II, hätte, wäre, würde, an deiner Stelle, irrealer Ko
 ## Типові помилки
 
 - ✗ *Wenn ich hätte Zeit, würde ich kommen.* → ✓ *Wenn ich Zeit **hätte**, würde ich kommen.*
-- ✗ *Wenn ich reich wäre, ich würde viel reisen.* → ✓ *Wenn ich reich wäre, **würde ich** viel reisen.*
+- ✗ *Wenn ich reich wäre, ich würde viel reisen.* → ✓ *Wenn ich reich wäre, **würde ich** viel reisen.* / *Ich würde viel reisen, **wenn** ich reich wäre.*
 - ✗ *Wenn ich mehr Zeit hatte, würde ich mehr lesen.* → ✓ *Wenn ich mehr Zeit **hätte**, würde ich mehr lesen.*
 - ✗ *Ob ich Geld hätte, würde ich das Auto kaufen.* → ✓ ***Wenn** ich Geld hätte, würde ich das Auto kaufen.*
 - ✗ *Wenn ich du war, würde ich zum Arzt gehen.* → ✓ *Wenn ich du **wäre**, würde ich zum Arzt gehen.*

@@ -123,14 +123,14 @@
       "type": "choice",
       "q": "Obwohl die Prüfung schwer war, ___.",
       "options": [
-        "haben alle sie bestanden",
+        "haben sie alle bestanden",
         "aber alle haben sie bestanden",
         "alle haben sie bestanden",
-        "aber haben alle sie bestanden"
+        "aber haben sie alle bestanden"
       ],
       "answer": 0,
       "hint": "Хоча іспит був важкий, усі його склали.",
-      "why": "Підрядне з *obwohl* займає перше місце, тому далі дієслово: *haben alle …*. *aber* поєднується зі *zwar*, а не з *obwohl*, хоч українською кажуть «хоч …, але»."
+      "why": "Підрядне з *obwohl* займає перше місце, тому далі дієслово: *haben sie alle …*. *aber* поєднується зі *zwar*, а не з *obwohl*, хоч українською кажуть «хоч …, але»."
     },
     {
       "id": "entweder-zwar-11",
@@ -194,9 +194,10 @@
       "type": "fill",
       "q": "Mein Handy ist zwar alt, ___ es funktioniert noch gut.",
       "answer": [
-        "aber"
+        "aber",
+        "doch"
       ],
-      "why": "*Zwar* завжди має продовження з *aber*, а порядок слів після *aber* звичайний."
+      "why": "*Zwar* потребує продовження з *aber*, а порядок слів після *aber* звичайний. Рідше замість *aber* пишуть *doch*."
     },
     {
       "id": "entweder-zwar-17",

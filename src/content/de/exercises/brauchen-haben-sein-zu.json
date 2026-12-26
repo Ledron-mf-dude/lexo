@@ -11,7 +11,7 @@
         "sollst"
       ],
       "answer": 0,
-      "why": "Перед інфінітивом стоїть *zu*, а *zu* буває лише після *brauchen*: *brauchst nicht zu warten*. *musst nicht* мало б те саме значення, але без *zu*; *darfst* і *sollst* теж ідуть без *zu*."
+      "why": "Перед інфінітивом стоїть *zu*, а з цих дієслів його має лише *brauchen*: *brauchst nicht zu warten*. *musst nicht* мало б те саме значення, але без *zu*; *darfst* і *sollst* теж ідуть без *zu*."
     },
     {
       "id": "brauchen-haben-sein-zu-2",
@@ -260,10 +260,11 @@
         "kommen"
       ],
       "answer": [
-        "Du brauchst nicht so früh zu kommen"
+        "Du brauchst nicht so früh zu kommen",
+        "So früh brauchst du nicht zu kommen"
       ],
       "hint": "Тобі не треба приходити так рано.",
-      "why": "*brauchst* — на другому місці, *nicht* — перед *so früh*, а *zu kommen* — у самому кінці."
+      "why": "*brauchst* — на другому місці, *nicht* — перед *so früh*, а *zu kommen* — у самому кінці. *So früh* може стояти й на початку."
     },
     {
       "id": "brauchen-haben-sein-zu-23",
@@ -313,10 +314,11 @@
       ],
       "answer": [
         "Sie brauchen nur hier zu klicken",
+        "Sie brauchen hier nur zu klicken",
         "Hier brauchen Sie nur zu klicken"
       ],
       "hint": "Вам треба лише натиснути тут.",
-      "why": "*nur brauchen … zu* — «досить лише». *zu klicken* стоїть у кінці, *hier* може бути й на початку."
+      "why": "*nur brauchen … zu* — «досить лише». *zu klicken* стоїть у кінці, *hier* може бути перед *nur*, після нього або на початку."
     }
   ]
 }

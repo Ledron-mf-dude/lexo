@@ -1,0 +1,307 @@
+{
+  "questions": [
+    {
+      "id": "adjective-position-1",
+      "type": "choice",
+      "q": "Vivo en el ___ piso, sin ascensor.",
+      "options": [
+        "tercer",
+        "tercero",
+        "tercera",
+        "terceros"
+      ],
+      "answer": 0,
+      "why": "Перед іменником чоловічого роду однини *tercero* втрачає *-o*: *el tercer piso*. Повна форма — без іменника: *Vivo en el tercero.*"
+    },
+    {
+      "id": "adjective-position-2",
+      "type": "choice",
+      "q": "Es la ___ vez que como paella.",
+      "options": [
+        "primer",
+        "primera",
+        "primero",
+        "primeras"
+      ],
+      "answer": 1,
+      "why": "*vez* — жіночого роду, а скорочення *primer* буває лише перед чоловічим: *la primera vez*. Українське «раз» чоловічого роду збиває з пантелику."
+    },
+    {
+      "id": "adjective-position-3",
+      "type": "choice",
+      "q": "Barcelona es una ___ ciudad con mucha vida cultural.",
+      "options": [
+        "grande",
+        "grandes",
+        "gran",
+        "granda"
+      ],
+      "answer": 2,
+      "why": "Перед іменником в однині *grande* коротшає перед обома родами: *una gran ciudad*. *grande* стоїть після: *una ciudad grande*; форми *granda* немає."
+    },
+    {
+      "id": "adjective-position-4",
+      "type": "choice",
+      "q": "Nos conocemos desde el colegio: Pablo es un ___.",
+      "options": [
+        "amigo viejo",
+        "amigo pobre",
+        "único amigo",
+        "viejo amigo"
+      ],
+      "answer": 3,
+      "hint": "(давній друг)",
+      "why": "«Давній друг» — *un viejo amigo*, прикметник перед іменником. *Un amigo viejo* означало б, що він старий віком, а йдеться про тривалу дружбу."
+    },
+    {
+      "id": "adjective-position-5",
+      "type": "choice",
+      "q": "Este es mi ___ jefe. Trabajé con él hasta 2020.",
+      "options": [
+        "antiguo",
+        "antigua",
+        "anciano",
+        "próximo"
+      ],
+      "answer": 0,
+      "hint": "(колишній)",
+      "why": "«Колишній» — *antiguo* перед іменником: *mi antiguo jefe*. *anciano* — «похилого віку», *próximo* — «наступний», а *antigua* — жіночий рід."
+    },
+    {
+      "id": "adjective-position-6",
+      "type": "choice",
+      "q": "«¡El ___ Juan! Ha perdido el móvil y las llaves el mismo día.»",
+      "options": [
+        "primero",
+        "pobre",
+        "cierto",
+        "medio"
+      ],
+      "answer": 1,
+      "why": "Перед іменем *pobre* — «бідолашний», це співчуття, а не брак грошей. Про гроші кажуть після іменника: *un hombre pobre*."
+    },
+    {
+      "id": "adjective-position-7",
+      "type": "choice",
+      "q": "Un hombre pobre — це…",
+      "options": [
+        "бідолашна людина, якій співчувають",
+        "колишній сусід",
+        "людина, у якої мало грошей",
+        "видатна людина"
+      ],
+      "answer": 2,
+      "why": "Після іменника *pobre* має буквальне значення — «незаможний». Співчуття виражає *el pobre hombre*, з прикметником попереду."
+    },
+    {
+      "id": "adjective-position-8",
+      "type": "choice",
+      "q": "No tengo hermanos: soy ___.",
+      "options": [
+        "único hijo de",
+        "un hijo solo",
+        "hijo solo",
+        "hijo único"
+      ],
+      "answer": 3,
+      "why": "«Єдина дитина в сім'ї» — сталий вираз *hijo único*, прикметник після іменника. Перед іменником — «один-єдиний»: *mi único problema*."
+    },
+    {
+      "id": "adjective-position-9",
+      "type": "choice",
+      "q": "Quiero tener mi ___ habitación.",
+      "options": [
+        "propia",
+        "propio",
+        "propias",
+        "propios"
+      ],
+      "answer": 0,
+      "why": "«Власний» — *propio* перед іменником, узгоджений із ним: *la habitación* — *mi propia habitación*. Українська «кімната» теж жіночого роду, а от *piso* — *mi propio piso*."
+    },
+    {
+      "id": "adjective-position-10",
+      "type": "choice",
+      "q": "Te espero ___ en el bar.",
+      "options": [
+        "medio hora",
+        "media hora",
+        "media de hora",
+        "hora media"
+      ],
+      "answer": 1,
+      "why": "«Пів години» — *media hora*: *media* узгоджується з *hora* і стоїть перед нею, без *de*. Після іменника *media* — «середня»."
+    },
+    {
+      "id": "adjective-position-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Me gusta el español vino tinto.",
+        "Me gusta el tinto español vino.",
+        "Me gusta el vino tinto español.",
+        "Me gusta el español tinto vino."
+      ],
+      "answer": 2,
+      "why": "Вид і походження стоять після іменника, і вид — ближче до нього: *vino tinto español*. Українське «іспанське червоне вино» має протилежний порядок."
+    },
+    {
+      "id": "adjective-position-12",
+      "type": "choice",
+      "q": "Son dos ___ escritores del siglo XX.",
+      "options": [
+        "gran",
+        "grande",
+        "grandísimo",
+        "grandes"
+      ],
+      "answer": 3,
+      "why": "*Gran* буває лише в однині; у множині — повна форма *grandes*: *dos grandes escritores*."
+    },
+    {
+      "id": "adjective-position-13",
+      "type": "fill",
+      "q": "Hoy es mi ___ (primero) día en la universidad.",
+      "answer": [
+        "primer"
+      ],
+      "why": "Перед *día*, чоловічим родом однини, *primero* втрачає *-o*: *mi primer día*. Слово *día* чоловічого роду, хоч і закінчується на *-a*."
+    },
+    {
+      "id": "adjective-position-14",
+      "type": "fill",
+      "q": "Gira en la ___ (tercero) calle a la derecha.",
+      "answer": [
+        "tercera"
+      ],
+      "why": "*calle* — жіночого роду, тому *tercera*, без скорочення: *la tercera calle*."
+    },
+    {
+      "id": "adjective-position-15",
+      "type": "fill",
+      "q": "García Márquez fue un ___ (grande) escritor.",
+      "answer": [
+        "gran"
+      ],
+      "why": "«Видатний письменник» — *grande* перед іменником в однині стає *gran*."
+    },
+    {
+      "id": "adjective-position-16",
+      "type": "fill",
+      "q": "Los ___ (primero) días en el trabajo son difíciles.",
+      "answer": [
+        "primeros"
+      ],
+      "why": "У множині скорочення немає: *los primeros días*. *Primer* — лише в однині чоловічого роду."
+    },
+    {
+      "id": "adjective-position-17",
+      "type": "fill",
+      "q": "Hoy hace un ___ (bueno) día para pasear.",
+      "answer": [
+        "buen"
+      ],
+      "why": "Перед іменником чоловічого роду однини *bueno* → *buen*: *un buen día*. З жіночим — повна форма: *una buena noticia*."
+    },
+    {
+      "id": "adjective-position-18",
+      "type": "fill",
+      "q": "Compra ___ (medio) kilo de tomates, por favor.",
+      "answer": [
+        "medio"
+      ],
+      "why": "«Пів кіла» — *medio kilo*: *kilo* чоловічого роду, артикль *un* не потрібен."
+    },
+    {
+      "id": "adjective-position-19",
+      "type": "fill",
+      "q": "Lo he visto con mis ___ (propio) ojos.",
+      "answer": [
+        "propios"
+      ],
+      "why": "«На власні очі» — *con mis propios ojos*: *propio* стоїть перед іменником і узгоджується з *ojos*."
+    },
+    {
+      "id": "adjective-position-20",
+      "type": "order",
+      "words": [
+        "Ana",
+        "es",
+        "mi",
+        "mejor",
+        "amiga"
+      ],
+      "answer": [
+        "Ana es mi mejor amiga",
+        "Mi mejor amiga es Ana"
+      ],
+      "hint": "Ана — моя найкраща подруга.",
+      "why": "*mejor* стоїть перед іменником: *mi mejor amiga*. *Amiga mejor* у цьому значенні не кажуть."
+    },
+    {
+      "id": "adjective-position-21",
+      "type": "order",
+      "words": [
+        "Vivimos",
+        "en",
+        "el",
+        "tercer",
+        "piso"
+      ],
+      "answer": [
+        "Vivimos en el tercer piso"
+      ],
+      "hint": "Ми живемо на третьому поверсі.",
+      "why": "*Tercer* без *-o* перед *piso*; порядковий числівник стоїть перед іменником."
+    },
+    {
+      "id": "adjective-position-22",
+      "type": "order",
+      "words": [
+        "Ayer",
+        "vi",
+        "a",
+        "mi",
+        "antigua",
+        "profesora"
+      ],
+      "answer": [
+        "Ayer vi a mi antigua profesora",
+        "Vi a mi antigua profesora ayer",
+        "Vi ayer a mi antigua profesora"
+      ],
+      "hint": "Учора я бачив свою колишню вчительку.",
+      "why": "«Колишня» — *antigua* перед іменником. Перед людиною-додатком стоїть особове *a*, а *ayer* може стояти в різних місцях."
+    },
+    {
+      "id": "adjective-position-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "una",
+        "gran",
+        "idea"
+      ],
+      "answer": [
+        "Es una gran idea"
+      ],
+      "hint": "Це чудова ідея.",
+      "why": "*Gran* коротшає і перед жіночим родом: *una gran idea* — оцінка, а не розмір."
+    },
+    {
+      "id": "adjective-position-24",
+      "type": "order",
+      "words": [
+        "Perdimos",
+        "el",
+        "último",
+        "tren"
+      ],
+      "answer": [
+        "Perdimos el último tren"
+      ],
+      "hint": "Ми не встигли на останній потяг.",
+      "why": "*último* зазвичай стоїть перед іменником: *el último tren*."
+    }
+  ]
+}

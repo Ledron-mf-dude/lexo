@@ -34,7 +34,7 @@ tags: [brauchen … zu, nicht brauchen, nur brauchen, haben … zu, sein … zu,
 - *Du brauchst **nur** anzurufen, dann komme ich.* — Тобі досить подзвонити, і я прийду.
 - *Sie brauchen **nur** hier zu klicken.* — Вам треба лише натиснути тут.
 
-**Без заперечення й без *nur*** така конструкція неможлива. «Мені треба працювати» — це *Ich **muss** arbeiten*, а не *Ich brauche zu arbeiten*.
+**Без заперечення й без *nur*** (або близьких до них *bloß*, *kaum*) такої конструкції не вживають. «Мені треба працювати» — це *Ich **muss** arbeiten*, а не *Ich brauche zu arbeiten*.
 
 ## Ich brauche Hilfe: просто «потребувати»
 
@@ -65,7 +65,7 @@ tags: [brauchen … zu, nicht brauchen, nur brauchen, haben … zu, sein … zu,
 
 *Nichts zu essen haben* означає, що їсти нічого: *Wir **haben** nichts **zu essen** im Haus.*
 
-Про людину *haben zu* звучить суворо, як наказ: *Sie **haben** hier **zu warten**!* — Ви мусите чекати тут! У звичайній розмові краще *Sie müssen hier warten.*
+Якщо так звертатися до людини, *haben zu* звучить суворо, як наказ: *Sie **haben** hier **zu warten**!* — Ви мусите чекати тут! У звичайній розмові краще *Sie müssen hier warten.*
 
 ## Sein zu: можна або треба зробити
 
@@ -107,6 +107,6 @@ tags: [brauchen … zu, nicht brauchen, nur brauchen, haben … zu, sein … zu,
 - ✗ *Der Text ist leicht verstehen.* → ✓ *Der Text ist leicht **zu verstehen**.*
 - ✗ *Der Brief ist schwer zu gelesen.* → ✓ *Der Brief ist schwer **zu lesen**.*
 - ✗ *Das Formular ist bis Montag zu ausfüllen.* → ✓ *Das Formular ist bis Montag **auszufüllen**.*
-- ✗ *Wir haben nichts im Haus für essen.* → ✓ *Wir haben nichts **zu essen** im Haus.* / *Wir haben im Haus nichts **zu essen**.*
+- ✗ *Wir haben nichts im Haus für essen.* → ✓ *Wir haben nichts **zu essen** im Haus.* / *Wir haben im Haus nichts **zu essen**.* / *Wir haben nichts **zum Essen** im Haus.*
 - ✗ *Ich brauche zum Arzt zu gehen.* → ✓ *Ich **muss** zum Arzt gehen.* / *Ich **muss** zum Arzt.*
 - ✗ *Ich muss Hilfe, der Koffer ist schwer.* → ✓ *Ich **brauche** Hilfe, der Koffer ist schwer.*
