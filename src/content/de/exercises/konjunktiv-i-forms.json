@@ -1,0 +1,344 @@
+{
+  "questions": [
+    {
+      "id": "konjunktiv-i-forms-1",
+      "type": "choice",
+      "q": "Die Ministerin erklärt, sie ___ mit dem Ergebnis zufrieden.",
+      "options": [
+        "sei",
+        "seien",
+        "seid",
+        "sein"
+      ],
+      "answer": 0,
+      "hint": "(вона)",
+      "why": "Підмет *sie* — «вона», однина: Konjunktiv I від *sein* — *sei*, без *-e*. *seien* — множина, *seid* — форма для *ihr*, *sein* — інфінітив."
+    },
+    {
+      "id": "konjunktiv-i-forms-2",
+      "type": "choice",
+      "q": "Der Zeuge sagt, er ___ den Mann nicht.",
+      "options": [
+        "kenne",
+        "kennen",
+        "kennst",
+        "gekannt"
+      ],
+      "answer": 0,
+      "why": "Третя особа Konjunktiv I: основа *kenn-* + *-e* — *er kenne*. *kennen* — множина, *kennst* — форма для *du*, *gekannt* саме без *habe* стояти не може."
+    },
+    {
+      "id": "konjunktiv-i-forms-3",
+      "type": "choice",
+      "q": "Der Fahrer behauptet, er ___ nie zu schnell.",
+      "options": [
+        "fahre",
+        "fähre",
+        "fahret",
+        "fahren"
+      ],
+      "answer": 0,
+      "why": "Konjunktiv I утворюємо від інфінітива, голосна не змінюється: *er fahre*. Форми *fähre* немає: *ä* буває лише в Präsens (*er fährt*), а *fahren* — множина."
+    },
+    {
+      "id": "konjunktiv-i-forms-4",
+      "type": "choice",
+      "q": "Яка форма — Konjunktiv I від *müssen* для *er*?",
+      "options": [
+        "er müsse",
+        "er müsste",
+        "er muss",
+        "er musste"
+      ],
+      "answer": 0,
+      "why": "Основа інфінітива *müss-* + *-e*: *er müsse*. *müsste* — Konjunktiv II, *muss* — Präsens, *musste* — Präteritum."
+    },
+    {
+      "id": "konjunktiv-i-forms-5",
+      "type": "choice",
+      "q": "У якому реченні стоїть Konjunktiv I?",
+      "options": [
+        "Der Sprecher sagt, der Minister komme später.",
+        "Der Sprecher sagt, der Minister kommt später.",
+        "Der Sprecher sagt, der Minister kam später.",
+        "Der Sprecher sagt, der Minister käme später."
+      ],
+      "answer": 0,
+      "why": "*komme* — третя особа з *-e* замість *-t*, це Konjunktiv I. *kommt* — Präsens, *kam* — Präteritum, *käme* — Konjunktiv II."
+    },
+    {
+      "id": "konjunktiv-i-forms-6",
+      "type": "choice",
+      "q": "Die Zeitung schreibt, der Preis ___ weiter steigen.",
+      "options": [
+        "werde",
+        "werden",
+        "wurde",
+        "geworden"
+      ],
+      "answer": 0,
+      "why": "Майбутнє в Konjunktiv I: *er werde* + інфінітив *steigen*. *werden* — множина, а *wurde* з інфінітивом *steigen* не поєднується."
+    },
+    {
+      "id": "konjunktiv-i-forms-7",
+      "type": "choice",
+      "q": "Die Eltern sagen, sie ___ keine Informationen bekommen.",
+      "options": [
+        "hätten",
+        "habe",
+        "hätte",
+        "hättet"
+      ],
+      "answer": 0,
+      "hint": "(вони, батьки)",
+      "why": "Підмет — множина. Konjunktiv I *sie haben* збігається з Präsens, тому беремо Konjunktiv II: *sie hätten*. *habe* і *hätte* — однина, *hättet* — форма для *ihr*."
+    },
+    {
+      "id": "konjunktiv-i-forms-8",
+      "type": "choice",
+      "q": "Чому в новинах пишуть «Die Anwohner sagen, sie hätten nichts gehört», а не «sie haben»?",
+      "options": [
+        "Konjunktiv I множини не відрізняється від Präsens, тому його замінює Konjunktiv II.",
+        "Журналіст знає, що мешканці кажуть неправду.",
+        "Ідеться про подію в майбутньому.",
+        "Після sie завжди стоїть Konjunktiv II."
+      ],
+      "answer": 0,
+      "why": "Форма *sie haben* в обох способах однакова, і читач не побачив би, що це чужі слова. *hätten* лише робить переказ помітним, це не «мали б» і не знак брехні."
+    },
+    {
+      "id": "konjunktiv-i-forms-9",
+      "type": "choice",
+      "q": "Der Politiker sagt, er ___ den Brief nie gelesen.",
+      "options": [
+        "habe",
+        "sei",
+        "werde",
+        "haben"
+      ],
+      "answer": 0,
+      "why": "Минуле в Konjunktiv I: *habe* + Partizip II, бо в Perfekt *er hat gelesen*. *sei* бере інші дієслова, *werde* потребувало б інфінітива *lesen*, *haben* — множина."
+    },
+    {
+      "id": "konjunktiv-i-forms-10",
+      "type": "choice",
+      "q": "Die Polizei teilt mit, der Mann ___ gestern nach Hamburg gefahren.",
+      "options": [
+        "sei",
+        "habe",
+        "könne",
+        "seien"
+      ],
+      "answer": 0,
+      "why": "*Fahren* зі значенням «їхати кудись» має Perfekt із *sein*: *er ist gefahren* → *er sei gefahren*. *habe* тут не підходить, *könne* потребує інфінітива, *seien* — множина."
+    },
+    {
+      "id": "konjunktiv-i-forms-11",
+      "type": "choice",
+      "q": "Es heißt, das Haus ___ 1950 gebaut worden.",
+      "options": [
+        "sei",
+        "habe",
+        "werde",
+        "seien"
+      ],
+      "answer": 0,
+      "why": "Пасив у минулому: *ist gebaut worden* → *sei gebaut worden*. Поруч із *worden* завжди стоїть форма *sein*, тому *habe* і *werde* неможливі; *seien* — множина."
+    },
+    {
+      "id": "konjunktiv-i-forms-12",
+      "type": "choice",
+      "q": "Tom: „Ich war krank.“ → Tom sagt, ___.",
+      "options": [
+        "er sei krank gewesen",
+        "er sei krank",
+        "er habe krank gewesen",
+        "er werde krank sein"
+      ],
+      "answer": 0,
+      "why": "Пряма мова — про минуле, тому *sei* + Partizip II: *er sei krank gewesen*. *er sei krank* означає, що він хворий зараз; *sein* утворює минуле не з *haben*."
+    },
+    {
+      "id": "konjunktiv-i-forms-13",
+      "type": "choice",
+      "q": "„Wir kommen später.“ → Meine Kollegen sagen, sie ___ später.",
+      "options": [
+        "kämen",
+        "komme",
+        "käme",
+        "kommet"
+      ],
+      "answer": 0,
+      "why": "*sie kommen* однакове в Konjunktiv I і Präsens, тому беремо Konjunktiv II: *sie kämen*. *komme* і *käme* — однина, *kommet* — форма для *ihr*."
+    },
+    {
+      "id": "konjunktiv-i-forms-14",
+      "type": "choice",
+      "q": "„Er sagt, die Gäste seien schon gegangen.“ Що сталося за його словами?",
+      "options": [
+        "Гості вже пішли.",
+        "Гості саме йдуть.",
+        "Гості скоро підуть.",
+        "Гостям треба йти."
+      ],
+      "answer": 0,
+      "why": "*seien gegangen* — минуле в Konjunktiv I, як *sind gegangen*: дія завершена. Для майбутнього було б *würden bald gehen*."
+    },
+    {
+      "id": "konjunktiv-i-forms-15",
+      "type": "choice",
+      "q": "Що означає рядок зі старого рецепта «Man nehme drei Eier»?",
+      "options": [
+        "Візьміть три яйця.",
+        "Кажуть, що хтось узяв три яйця.",
+        "Хтось узяв би три яйця, якби міг.",
+        "Тут беруть лише три яйця."
+      ],
+      "answer": 0,
+      "why": "*Man nehme* — сталий вислів у Konjunktiv I, заклик: «візьміть». Чужих слів тут ніхто не переказує, а «узяв би» було б *würde nehmen*."
+    },
+    {
+      "id": "konjunktiv-i-forms-16",
+      "type": "fill",
+      "q": "Der Chef sagt, er ___ (wissen) nichts davon.",
+      "answer": [
+        "wisse"
+      ],
+      "hint": "(Konjunktiv I)",
+      "why": "Konjunktiv I від інфінітива: *wiss-* + *-e* — *er wisse*. У Präsens було б *er weiß*."
+    },
+    {
+      "id": "konjunktiv-i-forms-17",
+      "type": "fill",
+      "q": "Die Firma teilt mit, sie ___ (haben) zurzeit keine freien Stellen.",
+      "answer": [
+        "habe"
+      ],
+      "hint": "(Konjunktiv I)",
+      "why": "Підмет *die Firma* — однина: *sie habe*. Форма відрізняється від *sie hat*, тому замінювати її не треба."
+    },
+    {
+      "id": "konjunktiv-i-forms-18",
+      "type": "fill",
+      "q": "Im Bericht heißt es, die Straßen ___ (sein) wieder frei.",
+      "answer": [
+        "seien"
+      ],
+      "hint": "(Konjunktiv I)",
+      "why": "Підмет *die Straßen* — множина, тому *seien*. У *sein* усі форми Konjunktiv I видно, заміна не потрібна."
+    },
+    {
+      "id": "konjunktiv-i-forms-19",
+      "type": "fill",
+      "q": "Die Forscherin meint, man ___ (können) das Problem lösen.",
+      "answer": [
+        "könne"
+      ],
+      "hint": "(Konjunktiv I)",
+      "why": "З *man* — третя особа однини: *könn-* + *-e* — *man könne*. *kann* — звичайний Präsens."
+    },
+    {
+      "id": "konjunktiv-i-forms-20",
+      "type": "fill",
+      "q": "Der Sprecher sagte, die Brücke werde im Mai ___ (reparieren).",
+      "answer": [
+        "repariert"
+      ],
+      "why": "Міст сам нічого не ремонтує, отже, це пасив: *werde* + Partizip II *repariert*. Дієслова на *-ieren* не мають *ge-*."
+    },
+    {
+      "id": "konjunktiv-i-forms-21",
+      "type": "fill",
+      "q": "„Ich bin zu spät gekommen.“ → Der Schüler sagt, er ___ zu spät gekommen.",
+      "answer": [
+        "sei"
+      ],
+      "hint": "(Konjunktiv I)",
+      "why": "*ich bin gekommen* → *er sei gekommen*: допоміжне дієслово лишається *sein*, але в Konjunktiv I."
+    },
+    {
+      "id": "konjunktiv-i-forms-22",
+      "type": "fill",
+      "q": "„Wir haben kein Geld.“ → Die Nachbarn sagen, sie ___ kein Geld.",
+      "answer": [
+        "hätten"
+      ],
+      "hint": "(haben; форма, що показує чужі слова)",
+      "why": "Konjunktiv I *sie haben* не відрізняється від Präsens, тому замість нього — Konjunktiv II *sie hätten*."
+    },
+    {
+      "id": "konjunktiv-i-forms-23",
+      "type": "order",
+      "words": [
+        "Sie",
+        "behauptet",
+        "sie",
+        "habe",
+        "nichts",
+        "gewusst"
+      ],
+      "answer": [
+        "Sie behauptet, sie habe nichts gewusst",
+        "Sie habe nichts gewusst, behauptet sie"
+      ],
+      "hint": "Вона твердить, що нічого не знала.",
+      "why": "Минуле в Konjunktiv I — *habe* + Partizip II. Без *dass* дієслово *habe* стоїть на другому місці, а *gewusst* — у кінці."
+    },
+    {
+      "id": "konjunktiv-i-forms-24",
+      "type": "order",
+      "words": [
+        "Er",
+        "sagt",
+        "der",
+        "Zug",
+        "sei",
+        "schon",
+        "abgefahren"
+      ],
+      "answer": [
+        "Er sagt, der Zug sei schon abgefahren",
+        "Der Zug sei schon abgefahren, sagt er"
+      ],
+      "hint": "Він каже, що потяг уже поїхав.",
+      "why": "*abfahren* має Perfekt із *sein*, тому *sei abgefahren*. Дієслово *sei* — на другому місці, бо *dass* немає."
+    },
+    {
+      "id": "konjunktiv-i-forms-25",
+      "type": "order",
+      "words": [
+        "Es",
+        "heißt",
+        "dass",
+        "das",
+        "Museum",
+        "geschlossen",
+        "worden",
+        "sei"
+      ],
+      "answer": [
+        "Es heißt, dass das Museum geschlossen worden sei"
+      ],
+      "hint": "Кажуть, що музей закрили.",
+      "why": "Після *dass* відмінюване *sei* стоїть в самому кінці, перед ним — *geschlossen worden* (пасив у минулому)."
+    },
+    {
+      "id": "konjunktiv-i-forms-26",
+      "type": "order",
+      "words": [
+        "Sie",
+        "schreibt",
+        "sie",
+        "werde",
+        "uns",
+        "helfen"
+      ],
+      "answer": [
+        "Sie schreibt, sie werde uns helfen",
+        "Sie werde uns helfen, schreibt sie"
+      ],
+      "hint": "Вона пише, що допоможе нам.",
+      "why": "Майбутнє в Konjunktiv I — *sie werde* + інфінітив у кінці: *helfen*."
+    }
+  ]
+}

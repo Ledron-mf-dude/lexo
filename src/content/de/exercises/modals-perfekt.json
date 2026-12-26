@@ -1,0 +1,324 @@
+{
+  "questions": [
+    {
+      "id": "modals-perfekt-1",
+      "type": "choice",
+      "q": "Ich habe gestern bis acht Uhr arbeiten ___.",
+      "options": [
+        "müssen",
+        "gemusst",
+        "musste",
+        "zu müssen"
+      ],
+      "answer": 0,
+      "why": "Поруч є *arbeiten*, тому замість Partizip II стоїть другий інфінітив: *habe arbeiten müssen*. *gemusst* можливе лише без іншого дієслова, а *musste* не поєднується з *habe*."
+    },
+    {
+      "id": "modals-perfekt-2",
+      "type": "choice",
+      "q": "Er ___ nach dem Unterricht sofort nach Hause gehen müssen.",
+      "options": [
+        "hat",
+        "ist",
+        "war",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "Допоміжне дієслово обирає модальне *müssen*, а воно завжди бере *haben*. *ist* було б без модального: *Er ist nach Hause gegangen*."
+    },
+    {
+      "id": "modals-perfekt-3",
+      "type": "choice",
+      "q": "Entschuldigung, das habe ich nicht ___!",
+      "options": [
+        "gewollt",
+        "wollen",
+        "wollte",
+        "gewollen"
+      ],
+      "answer": 0,
+      "why": "Другого дієслова в реченні немає, тому потрібне звичайне Partizip II: *gewollt*. Інфінітив *wollen* стояв би лише поруч з іншим інфінітивом: *Das habe ich nicht sagen wollen*."
+    },
+    {
+      "id": "modals-perfekt-4",
+      "type": "choice",
+      "q": "Sie hat die Prüfung leider nicht ___.",
+      "options": [
+        "wiederholen können",
+        "wiederholt können",
+        "wiederholen gekonnt",
+        "können wiederholen"
+      ],
+      "answer": 0,
+      "why": "У кінці два інфінітиви: спершу дія *wiederholen*, потім *können*. Partizip тут не бере жодне з двох дієслів."
+    },
+    {
+      "id": "modals-perfekt-5",
+      "type": "choice",
+      "q": "Entschuldige die Verspätung! Ich komme erst jetzt, weil ich so lange ___.",
+      "options": [
+        "habe warten müssen",
+        "warten müssen habe",
+        "habe gewartet müssen",
+        "warten habe gemusst"
+      ],
+      "answer": 0,
+      "why": "У підрядному з двома інфінітивами *haben* стоїть перед ними: *habe warten müssen*. У самий кінець, як у *weil ich gewartet habe*, його тут не ставлять."
+    },
+    {
+      "id": "modals-perfekt-6",
+      "type": "choice",
+      "q": "Wir ___ dich schon letzte Woche besuchen wollen, aber dann wurde Lea krank.",
+      "options": [
+        "hatten",
+        "waren",
+        "wurden",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "Plusquamperfekt модального дієслова: *hatten … besuchen wollen* — «збиралися відвідати». *waren* і *sind* з модальними не вживаються."
+    },
+    {
+      "id": "modals-perfekt-7",
+      "type": "choice",
+      "q": "Ich fürchte, dass Tom morgen lange ___ warten müssen.",
+      "options": [
+        "wird",
+        "hat",
+        "ist",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "Ідеться про завтра, тому Futur I: *wird warten müssen*, і *wird* стоїть перед двома інфінітивами. *hat* говорило б про минуле, *ist* з *müssen* не буває."
+    },
+    {
+      "id": "modals-perfekt-8",
+      "type": "choice",
+      "q": "Was bedeutet „Das habe ich nicht gewollt“?",
+      "options": [
+        "Es war nicht meine Absicht.",
+        "Ich durfte das nicht tun.",
+        "Ich habe das morgen vor.",
+        "Ich konnte das nicht tun."
+      ],
+      "answer": 0,
+      "why": "*Gewollt* — Partizip II від *wollen*: «я цього не хотів», тобто це не був намір (*Absicht*). *durfte* — «не дозволили», *konnte* — «не зміг»."
+    },
+    {
+      "id": "modals-perfekt-9",
+      "type": "choice",
+      "q": "Ich habe die Nachbarn gestern Abend laut ___ hören.",
+      "options": [
+        "streiten",
+        "gestritten",
+        "zu streiten",
+        "streitet"
+      ],
+      "answer": 0,
+      "why": "*Hören* будує Perfekt так само, як модальні: *habe … streiten hören*. Дія стоїть в інфінітиві без *zu*."
+    },
+    {
+      "id": "modals-perfekt-10",
+      "type": "choice",
+      "q": "Hast du den Bus schon ___?",
+      "options": [
+        "kommen sehen",
+        "gekommen sehen",
+        "kommen zu sehen",
+        "sehen kommen"
+      ],
+      "answer": 0,
+      "why": "*Sehen* з іншим дієсловом має в Perfekt два інфінітиви: спершу *kommen*, потім *sehen*. *zu* тут не потрібне."
+    },
+    {
+      "id": "modals-perfekt-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Wir haben das Museum nicht besuchen dürfen.",
+        "Wir haben das Museum nicht besuchen gedurft.",
+        "Wir sind das Museum nicht besuchen dürfen.",
+        "Wir haben nicht dürfen das Museum besuchen."
+      ],
+      "answer": 0,
+      "why": "*haben* + дія в інфінітиві + *dürfen* в інфінітиві. *gedurft* потрібне лише без іншого дієслова, *sind* з модальним неможливе, а *dürfen* стоїть у самому кінці."
+    },
+    {
+      "id": "modals-perfekt-12",
+      "type": "choice",
+      "q": "Як сказати «Учора я мусив довго працювати»?",
+      "options": [
+        "Ich musste gestern lange arbeiten.",
+        "Ich habe gestern lange arbeiten gemusst.",
+        "Ich bin gestern lange arbeiten müssen.",
+        "Ich habe gestern lange müssen arbeiten."
+      ],
+      "answer": 0,
+      "why": "Найпростіше — Präteritum: *musste … arbeiten*. У Perfekt було б *Ich habe gestern lange arbeiten müssen*: із *haben*, без *gemusst*, *müssen* останнє."
+    },
+    {
+      "id": "modals-perfekt-13",
+      "type": "choice",
+      "q": "Als Kind hat sie gut Klavier spielen ___, heute spielt sie nicht mehr.",
+      "options": [
+        "können",
+        "gekonnt",
+        "konnte",
+        "gekönnt"
+      ],
+      "answer": 0,
+      "why": "Поруч є *spielen*, тому *können* стоїть в інфінітиві: *hat spielen können*. *gekonnt* — лише без іншого дієслова, а форми *gekönnt* немає."
+    },
+    {
+      "id": "modals-perfekt-14",
+      "type": "choice",
+      "q": "Meine Großmutter hat sehr gut Französisch ___.",
+      "options": [
+        "gekonnt",
+        "können",
+        "konnte",
+        "gekönnt"
+      ],
+      "answer": 0,
+      "why": "Іншого дієслова немає: *Französisch können* — «знати французьку». Тому звичайне Partizip II *gekonnt*, без умлаута."
+    },
+    {
+      "id": "modals-perfekt-15",
+      "type": "fill",
+      "q": "Wir haben zwei Stunden warten ___ (müssen).",
+      "answer": [
+        "müssen"
+      ],
+      "why": "Після *warten* модальне дієслово лишається в інфінітиві: *haben warten müssen*, а не *gemusst*."
+    },
+    {
+      "id": "modals-perfekt-16",
+      "type": "fill",
+      "q": "Das habe ich wirklich nicht ___ (wollen)! Es tut mir leid.",
+      "answer": [
+        "gewollt"
+      ],
+      "why": "Модальне стоїть саме, без іншого дієслова, тому Partizip II: *gewollt*."
+    },
+    {
+      "id": "modals-perfekt-17",
+      "type": "fill",
+      "q": "Tut mir leid, ich ___ gestern nicht kommen können.",
+      "answer": [
+        "habe"
+      ],
+      "why": "Модальні мають у Perfekt завжди *haben*: *ich habe … kommen können*, хоча саме *kommen* бере *sein*.",
+      "hint": "(допоміжне дієслово, Perfekt)"
+    },
+    {
+      "id": "modals-perfekt-18",
+      "type": "fill",
+      "q": "Er ist müde, weil er gestern so lange ___ arbeiten müssen.",
+      "answer": [
+        "hat"
+      ],
+      "why": "У підрядному *hat* стоїть перед двома інфінітивами: *weil er so lange hat arbeiten müssen*.",
+      "hint": "(допоміжне дієслово, Perfekt)"
+    },
+    {
+      "id": "modals-perfekt-19",
+      "type": "fill",
+      "q": "Niemand hat mir ___ (helfen) können.",
+      "answer": [
+        "helfen"
+      ],
+      "why": "Дія біля модального — завжди інфінітив: *hat helfen können*, а не *geholfen können*."
+    },
+    {
+      "id": "modals-perfekt-20",
+      "type": "fill",
+      "q": "Ich habe dich gar nicht ___ (kommen) hören.",
+      "answer": [
+        "kommen"
+      ],
+      "why": "*Hören* в Perfekt бере дію в інфінітиві: *habe dich kommen hören* — «чув, як ти йдеш»."
+    },
+    {
+      "id": "modals-perfekt-21",
+      "type": "fill",
+      "q": "Sie hatte eigentlich Ärztin werden ___ (wollen), aber dann studierte sie Musik.",
+      "answer": [
+        "wollen"
+      ],
+      "why": "Plusquamperfekt: *hatte* + два інфінітиви *werden wollen*. *gewollt* поруч з іншим дієсловом неможливе."
+    },
+    {
+      "id": "modals-perfekt-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "das",
+        "nicht",
+        "machen",
+        "können"
+      ],
+      "answer": [
+        "Ich habe das nicht machen können",
+        "Das habe ich nicht machen können"
+      ],
+      "why": "*habe* — на другому місці, у кінці два інфінітиви: спершу *machen*, потім *können*.",
+      "hint": "Я не зміг цього зробити."
+    },
+    {
+      "id": "modals-perfekt-23",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "so",
+        "lange",
+        "warten",
+        "müssen"
+      ],
+      "answer": [
+        "Warum hast du so lange warten müssen"
+      ],
+      "why": "Питальне слово, *hast* на другому місці, а в кінці два інфінітиви *warten müssen*.",
+      "hint": "Чому тобі довелося так довго чекати?"
+    },
+    {
+      "id": "modals-perfekt-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "weiß",
+        "dass",
+        "du",
+        "das",
+        "hast",
+        "machen",
+        "müssen"
+      ],
+      "answer": [
+        "Ich weiß, dass du das hast machen müssen",
+        "Dass du das hast machen müssen, weiß ich"
+      ],
+      "why": "У частині з *dass* допоміжне *hast* стоїть перед двома інфінітивами: *hast machen müssen*.",
+      "hint": "Я знаю, що ти мусив це зробити."
+    },
+    {
+      "id": "modals-perfekt-25",
+      "type": "order",
+      "words": [
+        "Niemand",
+        "hat",
+        "ihn",
+        "weggehen",
+        "sehen"
+      ],
+      "answer": [
+        "Niemand hat ihn weggehen sehen",
+        "Ihn hat niemand weggehen sehen"
+      ],
+      "why": "*Sehen* з іншим дієсловом має в Perfekt два інфінітиви: *hat … weggehen sehen*.",
+      "hint": "Ніхто не бачив, як він ішов геть."
+    }
+  ]
+}

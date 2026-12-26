@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "id": "passive-alternatives-1",
+      "type": "choice",
+      "q": "Die alte Datei ließ sich leider nicht ___.",
+      "options": [
+        "öffnen",
+        "geöffnet",
+        "zu öffnen",
+        "geöffnet werden"
+      ],
+      "answer": 0,
+      "why": "Після *sich lassen* стоїть простий інфінітив: *ließ sich nicht öffnen*. Ні *zu*, ні *werden* не потрібні: пасивне значення вже є в *sich lassen*."
+    },
+    {
+      "id": "passive-alternatives-2",
+      "type": "choice",
+      "q": "Diese Schrift ist kaum zu ___.",
+      "options": [
+        "lesen",
+        "gelesen",
+        "lesbar",
+        "gelesen werden"
+      ],
+      "answer": 0,
+      "why": "*Sein* + *zu* + інфінітив: *ist kaum zu lesen*. З прикметником *zu* зникло б: *ist kaum lesbar*."
+    },
+    {
+      "id": "passive-alternatives-3",
+      "type": "choice",
+      "q": "Man kann das Wasser trinken. = Das Wasser ist ___.",
+      "options": [
+        "trinkbar",
+        "zu getrunken",
+        "trinkend",
+        "getrunken"
+      ],
+      "answer": 0,
+      "why": "Основа *trink-* + *-bar* = «можна пити». *trinkend* — «той, що п'є», а після *zu* мав би стояти інфінітив: *zu trinken*."
+    },
+    {
+      "id": "passive-alternatives-4",
+      "type": "choice",
+      "q": "Aus einer E-Mail der Universität: „Die Formulare sind bis Freitag abzugeben.“ Was bedeutet das?",
+      "options": [
+        "Die Formulare müssen bis Freitag abgegeben werden.",
+        "Die Formulare wurden schon abgegeben.",
+        "Die Formulare lassen sich nicht abgeben.",
+        "Die Formulare müssen nicht abgegeben werden."
+      ],
+      "answer": 0,
+      "why": "*Sein* + *zu* з терміном *bis Freitag* означає обов'язок: «треба здати». Тому відповідає пасив із *müssen*."
+    },
+    {
+      "id": "passive-alternatives-5",
+      "type": "choice",
+      "q": "Der Mann sprach so leise, dass er kaum ___ verstehen war.",
+      "options": [
+        "zu",
+        "um zu",
+        "sich",
+        "gut"
+      ],
+      "answer": 0,
+      "why": "*war kaum zu verstehen* — «його майже неможливо було зрозуміти». *um zu* означає мету, а *sich* потребувало б *ließ*."
+    },
+    {
+      "id": "passive-alternatives-6",
+      "type": "choice",
+      "q": "Unsere Ärztin ist auch am Wochenende telefonisch ___.",
+      "options": [
+        "erreichbar",
+        "zu erreicht",
+        "erreichlich",
+        "erreichend"
+      ],
+      "answer": 0,
+      "why": "*Erreichen* + *-bar* = *erreichbar*, «на зв'язку». Слова *erreichlich* немає, а після *zu* потрібен інфінітив *erreichen*."
+    },
+    {
+      "id": "passive-alternatives-7",
+      "type": "choice",
+      "q": "Dieses Modell verkauft ___ im Moment sehr gut.",
+      "options": [
+        "sich",
+        "ihm",
+        "worden",
+        "wird"
+      ],
+      "answer": 0,
+      "why": "«Добре продається» — *verkauft sich gut*. Без *sich* вийшло б, що модель сама щось продає."
+    },
+    {
+      "id": "passive-alternatives-8",
+      "type": "choice",
+      "q": "Die neuen Fenster ___ leicht putzen.",
+      "options": [
+        "lassen sich",
+        "lässt sich",
+        "sind",
+        "lassen"
+      ],
+      "answer": 0,
+      "why": "Множина *die Fenster* → *lassen sich* + інфінітив. Після *sind* потрібне було б *zu putzen*, а *lassen* без *sich* означало б, що вікна комусь щось доручають."
+    },
+    {
+      "id": "passive-alternatives-9",
+      "type": "choice",
+      "q": "Seine Reaktion war für uns alle ___.",
+      "options": [
+        "unverständlich",
+        "unverstehend",
+        "nicht zu verstanden",
+        "unversteht"
+      ],
+      "answer": 0,
+      "why": "Від *verstehen* беремо прикметник на *-lich*: *verständlich*, із запереченням — *unverständlich*. Решти форм немає; після *zu* стояв би інфінітив *verstehen*."
+    },
+    {
+      "id": "passive-alternatives-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Das lässt sich nicht ändern.",
+        "Das lässt sich nicht geändert werden.",
+        "Das lässt sich nicht zu ändern.",
+        "Das lässt nicht geändert."
+      ],
+      "answer": 0,
+      "why": "*Lässt sich* + простий інфінітив *ändern*. *Geändert werden* поєднується з *kann*, а *zu ändern* — з *ist*."
+    },
+    {
+      "id": "passive-alternatives-11",
+      "type": "choice",
+      "q": "Die Fehler ___ leider nicht mehr zu korrigieren.",
+      "options": [
+        "waren",
+        "wurden",
+        "ließen",
+        "konnten"
+      ],
+      "answer": 0,
+      "why": "Перед *zu* + інфінітивом стоїть форма *sein*: *waren nicht mehr zu korrigieren*. *ließen* потребує *sich* і не має *zu*, *konnten* і *wurden* теж без *zu*."
+    },
+    {
+      "id": "passive-alternatives-12",
+      "type": "choice",
+      "q": "Dieser Unfall konnte vermieden werden. = Dieser Unfall war ___.",
+      "options": [
+        "vermeidbar",
+        "zu vermieden",
+        "vermeidend",
+        "vermeidlich"
+      ],
+      "answer": 0,
+      "why": "*Vermeiden* + *-bar*: *vermeidbar* — «його можна було уникнути». Після *zu* потрібен інфінітив: *zu vermeiden*."
+    },
+    {
+      "id": "passive-alternatives-13",
+      "type": "choice",
+      "q": "„Die Tür ließ sich nicht öffnen.“ Was bedeutet das?",
+      "options": [
+        "Man konnte die Tür nicht öffnen.",
+        "Man durfte die Tür nicht öffnen.",
+        "Man wollte die Tür nicht öffnen.",
+        "Man musste die Tür nicht öffnen."
+      ],
+      "answer": 0,
+      "why": "*Sich lassen* виражає лише можливість, тому заміна — *können*. Про заборону сказали б *Man durfte die Tür nicht öffnen*."
+    },
+    {
+      "id": "passive-alternatives-14",
+      "type": "choice",
+      "q": "In welchem Satz geht es um eine Pflicht?",
+      "options": [
+        "Die Rechnung ist innerhalb von zwei Wochen zu bezahlen.",
+        "Das Buch ist leicht zu lesen.",
+        "Tom war gestern nirgends zu finden.",
+        "Der Lärm ist kaum auszuhalten."
+      ],
+      "answer": 0,
+      "why": "Термін *innerhalb von zwei Wochen* показує обов'язок: «треба оплатити». З *leicht, nirgends, kaum* ця конструкція означає можливість або неможливість."
+    },
+    {
+      "id": "passive-alternatives-15",
+      "type": "fill",
+      "q": "Der Koffer war so voll, dass er sich nicht schließen ___ (lassen).",
+      "answer": [
+        "ließ"
+      ],
+      "why": "Ідеться про минуле (*war*): *ließ sich nicht schließen*. У підрядному *ließ* стоїть у кінці."
+    },
+    {
+      "id": "passive-alternatives-16",
+      "type": "fill",
+      "q": "Das kann ich gut verstehen. Es ist also leicht ___ verstehen.",
+      "answer": [
+        "zu"
+      ],
+      "why": "*Sein* + *zu* + інфінітив: *ist leicht zu verstehen* — українською просто «легко зрозуміти»."
+    },
+    {
+      "id": "passive-alternatives-17",
+      "type": "fill",
+      "q": "Die Unterlagen sind bis Montag ___ (einreichen).",
+      "answer": [
+        "einzureichen"
+      ],
+      "why": "*Sein* + *zu* + інфінітив; у відокремлюваному дієслові *zu* стоїть усередині: *einzureichen*."
+    },
+    {
+      "id": "passive-alternatives-18",
+      "type": "fill",
+      "q": "Kann man diese Jacke waschen? — Ja, sie ist ___.",
+      "answer": [
+        "waschbar"
+      ],
+      "why": "Основа *wasch-* + *-bar* = *waschbar*, «її можна прати».",
+      "hint": "(waschen; прикметник на -bar)"
+    },
+    {
+      "id": "passive-alternatives-19",
+      "type": "fill",
+      "q": "Solche Wohnungen vermieten ___ sehr schnell.",
+      "answer": [
+        "sich"
+      ],
+      "why": "«Здаються швидко» — *vermieten sich schnell*. Німецьке *sich* тут відповідає українському «-ся»."
+    },
+    {
+      "id": "passive-alternatives-20",
+      "type": "fill",
+      "q": "Niemand kann diesen Brief lesen. Er ist ___.",
+      "answer": [
+        "unlesbar"
+      ],
+      "why": "*un-* + *les-* + *-bar* = *unlesbar*, «його не можна прочитати».",
+      "hint": "(lesen; прикметник із un- … -bar)"
+    },
+    {
+      "id": "passive-alternatives-21",
+      "type": "fill",
+      "q": "Diese Unterschiede ___ (lassen) sich leicht erklären.",
+      "answer": [
+        "lassen"
+      ],
+      "why": "Підмет — множина *diese Unterschiede*, тому *lassen sich*, а не *lässt sich*.",
+      "hint": "(теперішній час)"
+    },
+    {
+      "id": "passive-alternatives-22",
+      "type": "fill",
+      "q": "Bei diesem Lärm ___ sein Vortrag gestern kaum zu verstehen.",
+      "answer": [
+        "war"
+      ],
+      "why": "Перед *zu verstehen* стоїть *sein*, а *gestern* вимагає минулого часу: *war*.",
+      "hint": "(sein)"
+    },
+    {
+      "id": "passive-alternatives-23",
+      "type": "order",
+      "words": [
+        "Wie",
+        "lässt",
+        "sich",
+        "dieser",
+        "Fehler",
+        "vermeiden"
+      ],
+      "answer": [
+        "Wie lässt sich dieser Fehler vermeiden",
+        "Wie lässt dieser Fehler sich vermeiden"
+      ],
+      "why": "*Lässt sich* + інфінітив у кінці, без *zu* і без *werden*.",
+      "hint": "Як можна уникнути цієї помилки?"
+    },
+    {
+      "id": "passive-alternatives-24",
+      "type": "order",
+      "words": [
+        "Die",
+        "Schrift",
+        "war",
+        "kaum",
+        "zu",
+        "lesen"
+      ],
+      "answer": [
+        "Die Schrift war kaum zu lesen"
+      ],
+      "why": "*War* + *kaum* + *zu lesen*: інфінітив із *zu* в кінці.",
+      "hint": "Почерк майже неможливо було прочитати."
+    },
+    {
+      "id": "passive-alternatives-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "Formular",
+        "ist",
+        "vollständig",
+        "auszufüllen"
+      ],
+      "answer": [
+        "Das Formular ist vollständig auszufüllen"
+      ],
+      "why": "*Sein* + *zu* в інструкції означає «треба»; *zu* стоїть усередині *auszufüllen*.",
+      "hint": "Формуляр треба заповнити повністю."
+    },
+    {
+      "id": "passive-alternatives-26",
+      "type": "order",
+      "words": [
+        "Der",
+        "Roman",
+        "liest",
+        "sich",
+        "wie",
+        "ein",
+        "Krimi"
+      ],
+      "answer": [
+        "Der Roman liest sich wie ein Krimi",
+        "Wie ein Krimi liest sich der Roman"
+      ],
+      "why": "Зворотна форма замість пасиву: *liest sich* — «читається».",
+      "hint": "Роман читається, як детектив."
+    }
+  ]
+}

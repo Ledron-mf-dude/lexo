@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "passive-modals-past-1",
+      "type": "choice",
+      "q": "Als wir in die Wohnung einzogen, war das Bad schon renoviert ___.",
+      "options": [
+        "worden",
+        "geworden",
+        "werden",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "Passiv Plusquamperfekt: *war renoviert worden* — ремонт зробили ще до переїзду. *geworden* означає «став», а *werden* і *wurde* не поєднуються з *war*."
+    },
+    {
+      "id": "passive-modals-past-2",
+      "type": "choice",
+      "q": "Der Flug musste wegen des Sturms gestrichen ___.",
+      "options": [
+        "werden",
+        "worden",
+        "geworden",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "Після модального *musste* стоїть інфінітив пасиву: *gestrichen werden*. *worden* буває лише в Perfekt і Plusquamperfekt без модального."
+    },
+    {
+      "id": "passive-modals-past-3",
+      "type": "choice",
+      "q": "Die Rechnung liegt immer noch hier. Sie hätte schon im März bezahlt ___.",
+      "options": [
+        "werden müssen",
+        "worden müssen",
+        "werden gemusst",
+        "müssen werden"
+      ],
+      "answer": 0,
+      "why": "Рахунок мали оплатити, але не оплатили: *hätte* + *bezahlt* + *werden* + *müssen*. Після Partizip ідуть два інфінітиви, модальне останнє."
+    },
+    {
+      "id": "passive-modals-past-4",
+      "type": "choice",
+      "q": "Der Unfall ___ verhindert werden können, aber niemand hat auf die Warnung gehört.",
+      "options": [
+        "hätte",
+        "wäre",
+        "würde",
+        "war"
+      ],
+      "answer": 0,
+      "why": "З модальним дієсловом завжди *hätte*: *hätte verhindert werden können*. *wäre* можливе лише без модального: *wäre verhindert worden*."
+    },
+    {
+      "id": "passive-modals-past-5",
+      "type": "choice",
+      "q": "Wenn das Haus billiger wäre, ___ es sofort verkauft.",
+      "options": [
+        "würde",
+        "hätte",
+        "wird",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "Уявне тепер у пасиві: *würde verkauft* (*werden*). *wird* і *wurde* говорять про реальне, а *hätte* в пасиві без модального не буває."
+    },
+    {
+      "id": "passive-modals-past-6",
+      "type": "choice",
+      "q": "Ohne die Hilfe der Nachbarn ___ das Kind nicht gefunden worden.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "*worden* потребує *sein*, а ситуація уявна, тому *wäre gefunden worden*. *hätte* потрібне лише разом із модальним дієсловом."
+    },
+    {
+      "id": "passive-modals-past-7",
+      "type": "choice",
+      "q": "Die neue Schule ___ erst in zwei Jahren gebaut werden.",
+      "options": [
+        "wird",
+        "wurde",
+        "ist",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "Futur I пасиву: *wird gebaut werden*. *wurde* й *ist* говорять про минуле і з інфінітивом *werden* не поєднуються."
+    },
+    {
+      "id": "passive-modals-past-8",
+      "type": "choice",
+      "q": "Wir kamen zu spät, weil zuerst das Auto ___.",
+      "options": [
+        "repariert werden musste",
+        "musste repariert werden",
+        "repariert worden musste",
+        "reparieren werden musste"
+      ],
+      "answer": 0,
+      "why": "У підрядному просте модальне стоїть останнім: Partizip II → *werden* → *musste*. *worden* після модального неможливе."
+    },
+    {
+      "id": "passive-modals-past-9",
+      "type": "choice",
+      "q": "Es ist klar, dass der Fehler viel früher ___.",
+      "options": [
+        "hätte entdeckt werden müssen",
+        "entdeckt werden müssen hätte",
+        "wäre entdeckt werden müssen",
+        "hätte entdeckt worden müssen"
+      ],
+      "answer": 0,
+      "why": "У підрядному *hätte* стоїть перед трьома дієсловами: *hätte entdeckt werden müssen*. З модальним не буває ні *wäre*, ні *worden*."
+    },
+    {
+      "id": "passive-modals-past-10",
+      "type": "choice",
+      "q": "„Dieses Medikament hätte nicht verkauft werden dürfen.“ Was ist passiert?",
+      "options": [
+        "Man hat das Medikament verkauft.",
+        "Man hat das Medikament nicht verkauft.",
+        "Man darf das Medikament heute verkaufen.",
+        "Man wird das Medikament bald verkaufen."
+      ],
+      "answer": 0,
+      "why": "*hätte nicht verkauft werden dürfen* — «не можна було продавати», але це зробили. Konjunktiv II показує, що насправді все сталося навпаки."
+    },
+    {
+      "id": "passive-modals-past-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Die Gäste waren nicht informiert worden.",
+        "Die Gäste waren nicht informiert geworden.",
+        "Die Gäste hatten nicht informiert worden.",
+        "Die Gäste waren nicht worden informiert."
+      ],
+      "answer": 0,
+      "why": "Passiv Plusquamperfekt: *waren* + Partizip II + *worden*. *hatten* в пасиві не вживають, *geworden* означає «став», а *worden* стоїть останнім."
+    },
+    {
+      "id": "passive-modals-past-12",
+      "type": "choice",
+      "q": "Die Bremsen sind alt. Sie ___ eigentlich bald geprüft werden.",
+      "options": [
+        "müssten",
+        "müsste",
+        "hätten",
+        "wären"
+      ],
+      "answer": 0,
+      "why": "*müssten geprüft werden* — «варто було б перевірити»; підмет *sie* — множина, тому не *müsste*. *hätten* потребувало б ще *müssen* в кінці."
+    },
+    {
+      "id": "passive-modals-past-13",
+      "type": "choice",
+      "q": "„Der Text hat noch einmal geschrieben werden müssen.“ Що це означає?",
+      "options": [
+        "Der Text musste noch einmal geschrieben werden.",
+        "Der Text muss noch einmal geschrieben werden.",
+        "Der Text müsste noch einmal geschrieben werden.",
+        "Der Text hätte noch einmal geschrieben werden müssen."
+      ],
+      "answer": 0,
+      "why": "Це Perfekt, реальне минуле, тож те саме, що *musste geschrieben werden*. *hätte* означало б, що текст так і не переписали."
+    },
+    {
+      "id": "passive-modals-past-14",
+      "type": "fill",
+      "q": "Als ich ins Büro kam, ___ das Paket schon abgeholt worden.",
+      "answer": [
+        "war"
+      ],
+      "why": "Посилку забрали ще до мого приходу: Plusquamperfekt *war abgeholt worden*, із *sein*.",
+      "hint": "(sein)"
+    },
+    {
+      "id": "passive-modals-past-15",
+      "type": "fill",
+      "q": "Die Kinder ___ (müssen) gestern früher abgeholt werden, weil die Lehrerin krank war.",
+      "answer": [
+        "mussten"
+      ],
+      "why": "Реальне минуле — Präteritum модального. Підмет *die Kinder* — множина, тому *mussten*."
+    },
+    {
+      "id": "passive-modals-past-16",
+      "type": "fill",
+      "q": "Diese Nachricht hätte nicht veröffentlicht ___ dürfen.",
+      "answer": [
+        "werden"
+      ],
+      "why": "Між Partizip II і модальним стоїть інфінітив *werden*: *veröffentlicht werden dürfen*. *worden* біля модального помилкове."
+    },
+    {
+      "id": "passive-modals-past-17",
+      "type": "fill",
+      "q": "Der Müll hätte gestern ___ (abholen) werden sollen.",
+      "answer": [
+        "abgeholt"
+      ],
+      "why": "Дія в пасиві завжди Partizip II: *abgeholt werden sollen*."
+    },
+    {
+      "id": "passive-modals-past-18",
+      "type": "fill",
+      "q": "Das Problem ___ viel früher gelöst werden können, aber niemand hat etwas getan.",
+      "answer": [
+        "hätte"
+      ],
+      "why": "Нагоду пропустили. З модальним *können* потрібне *hätte*, а не *wäre*.",
+      "hint": "(уявне минуле)"
+    },
+    {
+      "id": "passive-modals-past-19",
+      "type": "fill",
+      "q": "Wenn mehr Leute helfen würden, ___ die Arbeit schneller erledigt.",
+      "answer": [
+        "würde"
+      ],
+      "why": "Уявне тепер у пасиві: *würde erledigt*; *werden* в кінці можна не казати.",
+      "hint": "(werden; уявне тепер)"
+    },
+    {
+      "id": "passive-modals-past-20",
+      "type": "fill",
+      "q": "Ohne diesen Zeugen (свідок) ___ der Dieb nie gefunden worden.",
+      "answer": [
+        "wäre"
+      ],
+      "why": "*worden* поєднується із *sein*, а ситуація уявна: *wäre gefunden worden*.",
+      "hint": "(sein; уявне минуле)"
+    },
+    {
+      "id": "passive-modals-past-21",
+      "type": "fill",
+      "q": "Ich konnte gestern nicht arbeiten, weil mein Computer repariert werden ___ (müssen).",
+      "answer": [
+        "musste"
+      ],
+      "why": "У підрядному просте модальне стоїть у самому кінці: *repariert werden musste*."
+    },
+    {
+      "id": "passive-modals-past-22",
+      "type": "order",
+      "words": [
+        "Warum",
+        "musste",
+        "das",
+        "Spiel",
+        "abgesagt",
+        "werden"
+      ],
+      "answer": [
+        "Warum musste das Spiel abgesagt werden"
+      ],
+      "why": "*musste* — на другому місці, у кінці Partizip II + *werden*: *abgesagt werden*.",
+      "hint": "Чому матч довелося скасувати?"
+    },
+    {
+      "id": "passive-modals-past-23",
+      "type": "order",
+      "words": [
+        "Das",
+        "hätte",
+        "nicht",
+        "gesagt",
+        "werden",
+        "dürfen"
+      ],
+      "answer": [
+        "Das hätte nicht gesagt werden dürfen"
+      ],
+      "why": "*hätte* на другому місці, далі Partizip II → *werden* → модальне *dürfen*.",
+      "hint": "Цього не можна було казати."
+    },
+    {
+      "id": "passive-modals-past-24",
+      "type": "order",
+      "words": [
+        "Bis",
+        "wann",
+        "hätte",
+        "der",
+        "Antrag",
+        "abgegeben",
+        "werden",
+        "müssen"
+      ],
+      "answer": [
+        "Bis wann hätte der Antrag abgegeben werden müssen"
+      ],
+      "why": "Після питання *bis wann* іде *hätte*, а в кінці три дієслова: *abgegeben werden müssen*.",
+      "hint": "До якого терміну треба було подати заяву?"
+    },
+    {
+      "id": "passive-modals-past-25",
+      "type": "order",
+      "words": [
+        "Ich",
+        "weiß",
+        "nicht",
+        "warum",
+        "das",
+        "Fest",
+        "verschoben",
+        "werden",
+        "musste"
+      ],
+      "answer": [
+        "Ich weiß nicht, warum das Fest verschoben werden musste",
+        "Warum das Fest verschoben werden musste, weiß ich nicht"
+      ],
+      "why": "У непрямому питанні *musste* стоїть останнім: *verschoben werden musste*.",
+      "hint": "Я не знаю, чому свято довелося перенести."
+    }
+  ]
+}

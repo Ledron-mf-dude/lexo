@@ -1,0 +1,334 @@
+{
+  "questions": [
+    {
+      "id": "consequence-connectors-1",
+      "type": "choice",
+      "q": "Der Vertrag endet im Mai. ___ müssen wir eine neue Lösung finden.",
+      "options": [
+        "Folglich",
+        "Sodass",
+        "Weil",
+        "Denn"
+      ],
+      "answer": 0,
+      "why": "Нове речення з наслідком, одразу далі дієслово: *folglich*. *sodass* і *weil* потребують дієслова в кінці, *denn* вводить причину, і після нього було б *wir müssen*."
+    },
+    {
+      "id": "consequence-connectors-2",
+      "type": "choice",
+      "q": "Er hatte keinen Pass, folglich ___.",
+      "options": [
+        "durfte er nicht fliegen",
+        "er durfte nicht fliegen",
+        "er nicht fliegen durfte",
+        "dass er nicht fliegen durfte"
+      ],
+      "answer": 0,
+      "why": "*folglich* — прислівник і займає перше місце, тому далі *durfte er*. Дієслово в кінці було б після *sodass*."
+    },
+    {
+      "id": "consequence-connectors-3",
+      "type": "choice",
+      "q": "Das Wasser ist zu kalt, ___ man baden könnte.",
+      "options": [
+        "als dass",
+        "dass",
+        "um",
+        "sodass"
+      ],
+      "answer": 0,
+      "why": "«Занадто …, щоб» з іншим підметом (*das Wasser — man*) — *zu …, als dass*. Саме *dass* поєднується з *so*, а *um* потребує *zu* + інфінітив."
+    },
+    {
+      "id": "consequence-connectors-4",
+      "type": "choice",
+      "q": "Ich bin zu müde, ___.",
+      "options": [
+        "um noch zu lesen",
+        "dass ich noch lese",
+        "um ich noch lese",
+        "als noch zu lesen"
+      ],
+      "answer": 0,
+      "why": "Підмет той самий (я втомлений — я читаю), тому *zu …, um … zu*. *dass* після *zu müde* неможливе, а *als* потребує *dass*."
+    },
+    {
+      "id": "consequence-connectors-5",
+      "type": "choice",
+      "q": "Der Text ist zu schwer, als dass ein Kind ihn ___.",
+      "options": [
+        "verstehen könnte",
+        "nicht verstehen könnte",
+        "könnte verstehen",
+        "verstehen zu können"
+      ],
+      "answer": 0,
+      "why": "«Ні» вже міститься в *zu … als dass*: дитина не зрозуміє. Тому *nicht* зайве, а відмінюване *könnte* стоїть у кінці."
+    },
+    {
+      "id": "consequence-connectors-6",
+      "type": "choice",
+      "q": "Es war ___ laut, dass niemand den Redner hörte.",
+      "options": [
+        "derart",
+        "sehr",
+        "zu",
+        "somit"
+      ],
+      "answer": 0,
+      "why": "*derart* = *so*: «настільки гамірно, що». Після *sehr* потрібне *sodass*, після *zu* — *als dass*."
+    },
+    {
+      "id": "consequence-connectors-7",
+      "type": "choice",
+      "q": "Weil der Strom ausfiel, blieb die Schule geschlossen. Яке речення означає те саме?",
+      "options": [
+        "Der Strom fiel aus, folglich blieb die Schule geschlossen.",
+        "Die Schule blieb geschlossen, folglich fiel der Strom aus.",
+        "Der Strom fiel aus, denn die Schule blieb geschlossen.",
+        "Der Strom fiel aus, obwohl die Schule geschlossen blieb."
+      ],
+      "answer": 0,
+      "why": "Причина — *der Strom*, наслідок — зачинена школа. *folglich* стоїть при наслідку, *denn* — при причині, тож в інших реченнях зв'язок перевернуто або його немає."
+    },
+    {
+      "id": "consequence-connectors-8",
+      "type": "choice",
+      "q": "Tom ist zu klug, als dass er diese Geschichte glauben würde. Що це означає?",
+      "options": [
+        "Том не вірить у цю історію.",
+        "Том вірить у цю історію.",
+        "Том недостатньо розумний, щоб повірити.",
+        "Том удає, що вірить."
+      ],
+      "answer": 0,
+      "why": "*zu … als dass* має заперечний зміст без *nicht*: він занадто розумний, щоб повірити, отже, не вірить."
+    },
+    {
+      "id": "consequence-connectors-9",
+      "type": "choice",
+      "q": "Das Licht ist aus. Sie sind ___ nicht zu Hause.",
+      "options": [
+        "also",
+        "als",
+        "sodass",
+        "weil"
+      ],
+      "answer": 0,
+      "why": "Висновок із того, що бачимо, — *also* («отже»). *als* порівнює або говорить про час, *sodass* і *weil* відкривають підрядне речення."
+    },
+    {
+      "id": "consequence-connectors-10",
+      "type": "choice",
+      "q": "Що означає *also* в реченні «Du kommst also nicht mit»?",
+      "options": [
+        "отже, виходить",
+        "також",
+        "але",
+        "завжди"
+      ],
+      "answer": 0,
+      "why": "Німецьке *also* — висновок: «то ти, виходить, не йдеш». На англійське *also* воно лише схоже, «також» німецькою — *auch*."
+    },
+    {
+      "id": "consequence-connectors-11",
+      "type": "choice",
+      "q": "Er ist alt genug, ___ allein zu reisen.",
+      "options": [
+        "um",
+        "dass",
+        "als",
+        "sodass"
+      ],
+      "answer": 0,
+      "why": "«Достатньо дорослий, щоб» — *genug, um … zu*. У кінці стоїть *zu reisen*, тому *dass* і *sodass*, які потребують відмінюваного дієслова, не підходять."
+    },
+    {
+      "id": "consequence-connectors-12",
+      "type": "choice",
+      "q": "Es herrschte ___ Lärm, dass wir das Fenster schlossen.",
+      "options": [
+        "ein solcher",
+        "so",
+        "derart",
+        "ein dermaßen"
+      ],
+      "answer": 0,
+      "why": "Перед іменником — *ein solcher Lärm* («такий гамір»). *so, derart, dermaßen* підсилюють прикметник, а його тут немає."
+    },
+    {
+      "id": "consequence-connectors-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Der Koffer ist zu schwer, als dass ich ihn tragen könnte.",
+        "Der Koffer ist zu schwer, dass ich ihn tragen könnte.",
+        "Der Koffer ist zu schwer, als dass ich ihn nicht tragen könnte.",
+        "Der Koffer ist zu schwer, als ich ihn tragen könnte."
+      ],
+      "answer": 0,
+      "hint": "Валіза занадто важка, щоб я міг її нести.",
+      "why": "Після *zu* + прикметник — *als dass*, і без *nicht*: заперечення вже в самій будові. Окремо ні *dass*, ні *als* тут не працюють."
+    },
+    {
+      "id": "consequence-connectors-14",
+      "type": "choice",
+      "q": "Die Firma hat kein Geld mehr, ___ sie Leute entlassen muss.",
+      "options": [
+        "sodass",
+        "folglich",
+        "daher",
+        "somit"
+      ],
+      "answer": 0,
+      "why": "*muss* стоїть у кінці, отже, потрібен підрядний сполучник *sodass*. *folglich, daher, somit* — прислівники: *folglich muss sie …*."
+    },
+    {
+      "id": "consequence-connectors-15",
+      "type": "fill",
+      "q": "Meine Tochter ist noch zu jung, ___ allein zu wohnen.",
+      "answer": [
+        "um"
+      ],
+      "why": "Підмет той самий, у кінці *zu wohnen*: *zu jung, um … zu*."
+    },
+    {
+      "id": "consequence-connectors-16",
+      "type": "fill",
+      "q": "Die Zeit ist zu knapp, als ___ wir alles schaffen könnten.",
+      "answer": [
+        "dass"
+      ],
+      "why": "Після *zu* + прикметник перед реченням з іншим підметом стоїть *als dass*."
+    },
+    {
+      "id": "consequence-connectors-17",
+      "type": "fill",
+      "q": "Das Angebot ist zu gut, als dass man es ablehnen ___ (können).",
+      "answer": [
+        "könnte"
+      ],
+      "hint": "(Konjunktiv II)",
+      "why": "Після *als dass* зазвичай Konjunktiv II: *könnte*. Зміст заперечний: відмовитися не можна."
+    },
+    {
+      "id": "consequence-connectors-18",
+      "type": "fill",
+      "q": "Er war derart nervös, ___ er kein Wort sagte.",
+      "answer": [
+        "dass"
+      ],
+      "why": "*derart …, dass* — «настільки …, що», як *so …, dass*. *sodass* тут зайве, бо *derart* уже є."
+    },
+    {
+      "id": "consequence-connectors-19",
+      "type": "fill",
+      "q": "Bist du stark ___, um den Schrank allein zu tragen?",
+      "answer": [
+        "genug"
+      ],
+      "hint": "(достатньо)",
+      "why": "«Достатньо сильний, щоб» — *stark genug, um … zu*; *genug* стоїть після прикметника."
+    },
+    {
+      "id": "consequence-connectors-20",
+      "type": "fill",
+      "q": "Es schneite stark, infolgedessen ___ (fallen) viele Züge aus.",
+      "answer": [
+        "fielen"
+      ],
+      "hint": "(Präteritum)",
+      "why": "*infolgedessen* займає перше місце, далі одразу дієслово. Розповідь у минулому: *ausfallen* → *fielen … aus*."
+    },
+    {
+      "id": "consequence-connectors-21",
+      "type": "fill",
+      "q": "Lukas ist zu krank, um ins Büro ___ (gehen).",
+      "answer": [
+        "zu gehen"
+      ],
+      "why": "Перше *zu* — «занадто», а після *um* потрібне ще одне: *um … zu gehen*."
+    },
+    {
+      "id": "consequence-connectors-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "zu",
+        "müde",
+        "um",
+        "noch",
+        "zu",
+        "kochen"
+      ],
+      "answer": [
+        "Ich bin zu müde, um noch zu kochen",
+        "Um noch zu kochen, bin ich zu müde"
+      ],
+      "hint": "Я занадто втомлений, щоб іще готувати.",
+      "why": "Два різні *zu*: перше перед прикметником («занадто»), друге перед інфінітивом у кінці."
+    },
+    {
+      "id": "consequence-connectors-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "ist",
+        "zu",
+        "spät",
+        "als",
+        "dass",
+        "wir",
+        "noch",
+        "anrufen",
+        "könnten"
+      ],
+      "answer": [
+        "Es ist zu spät, als dass wir noch anrufen könnten"
+      ],
+      "hint": "Уже занадто пізно, щоб ми могли ще дзвонити.",
+      "why": "Після *als dass* відмінюване *könnten* стоїть у кінці, *nicht* не потрібне."
+    },
+    {
+      "id": "consequence-connectors-24",
+      "type": "order",
+      "words": [
+        "Sie",
+        "war",
+        "krank",
+        "folglich",
+        "blieb",
+        "sie",
+        "zu",
+        "Hause"
+      ],
+      "answer": [
+        "Sie war krank, folglich blieb sie zu Hause",
+        "Sie war krank, sie blieb folglich zu Hause"
+      ],
+      "hint": "Вона була хвора, отже, залишилася вдома.",
+      "why": "Після *folglich* на початку одразу стоїть *blieb*; у середині речення воно йде після дієслова."
+    },
+    {
+      "id": "consequence-connectors-25",
+      "type": "order",
+      "words": [
+        "Er",
+        "sprach",
+        "derart",
+        "leise",
+        "dass",
+        "niemand",
+        "ihn",
+        "verstand"
+      ],
+      "answer": [
+        "Er sprach derart leise, dass niemand ihn verstand",
+        "Er sprach derart leise, dass ihn niemand verstand"
+      ],
+      "hint": "Він говорив так тихо, що ніхто його не зрозумів.",
+      "why": "*derart* + прикметник, далі *dass* і дієслово *verstand* у кінці."
+    }
+  ]
+}

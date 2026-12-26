@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "passive-dative-bekommen-1",
+      "type": "choice",
+      "q": "Nach dem Unfall wurde ___ sofort geholfen.",
+      "options": [
+        "dem Mann",
+        "der Mann",
+        "den Mann",
+        "des Mannes"
+      ],
+      "answer": 0,
+      "why": "*Helfen* має Dativ, і в пасиві він лишається: *dem Mann wurde geholfen*. Підметом у Nominativ стає тільки Akkusativ, а його тут немає."
+    },
+    {
+      "id": "passive-dative-bekommen-2",
+      "type": "choice",
+      "q": "Meinen Eltern ___ bei der Renovierung sehr geholfen.",
+      "options": [
+        "wurde",
+        "wurden",
+        "waren",
+        "haben"
+      ],
+      "answer": 0,
+      "why": "*Meinen Eltern* — Dativ, а не підмет. Підмета немає, тому дієслово в однині: *wurde*. *wurden* узгоджувалося б із підметом у множині."
+    },
+    {
+      "id": "passive-dative-bekommen-3",
+      "type": "choice",
+      "q": "___ wurde gesagt, dass der Kurs heute ausfällt.",
+      "options": [
+        "Mir",
+        "Ich",
+        "Mich",
+        "Meiner"
+      ],
+      "answer": 0,
+      "why": "*Sagen* — кому? *mir*, Dativ. У пасиві він не змінюється: *Mir wurde gesagt*. *Ich wurde gesagt* — дослівна помилка."
+    },
+    {
+      "id": "passive-dative-bekommen-4",
+      "type": "choice",
+      "q": "Auf der Hochzeit ___.",
+      "options": [
+        "wurde viel getanzt",
+        "wurde es viel getanzt",
+        "wurden viel getanzt",
+        "wurde viel tanzen"
+      ],
+      "answer": 0,
+      "why": "Перше місце зайняте (*auf der Hochzeit*), тому *es* зникає. Підмета немає, отже *wurde* в однині, а дія — Partizip II *getanzt*."
+    },
+    {
+      "id": "passive-dative-bekommen-5",
+      "type": "choice",
+      "q": "___ wurde bis zum Morgen getanzt.",
+      "options": [
+        "Es",
+        "Man",
+        "Wir",
+        "Ich"
+      ],
+      "answer": 0,
+      "why": "Порожнє перше місце займає *es*. *Man* і *wir* потребують активного дієслова: *Man tanzte*, *Wir tanzten*."
+    },
+    {
+      "id": "passive-dative-bekommen-6",
+      "type": "choice",
+      "q": "___ neuen Plan wurde lange diskutiert.",
+      "options": [
+        "Über den",
+        "Der",
+        "Den",
+        "Über der"
+      ],
+      "answer": 0,
+      "why": "*Diskutieren über* + Akkusativ: прийменник із відмінком лишається й у пасиві. *Der neuen Plan* і *Über der neuen Plan* мають неправильну форму, а *Den* не може бути підметом."
+    },
+    {
+      "id": "passive-dative-bekommen-7",
+      "type": "choice",
+      "q": "Meine Schwester ___ das Paket ins Büro geschickt.",
+      "options": [
+        "bekommt",
+        "wird",
+        "ist",
+        "lässt"
+      ],
+      "answer": 0,
+      "why": "Підмет — той, хто отримує, тому *bekommt … geschickt*. З *wird* потрібен Dativ: *Meiner Schwester wird das Paket geschickt*."
+    },
+    {
+      "id": "passive-dative-bekommen-8",
+      "type": "choice",
+      "q": "Wir haben die Regeln genau erklärt ___.",
+      "options": [
+        "bekommen",
+        "geworden",
+        "worden",
+        "wurden"
+      ],
+      "answer": 0,
+      "why": "*Bekommen*-Passiv у Perfekt: *haben … erklärt bekommen* — «нам пояснили». *worden* поєднується із *sein*, а не з *haben*."
+    },
+    {
+      "id": "passive-dative-bekommen-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Dem Kind wurde ein Buch geschenkt.",
+        "Das Kind wurde ein Buch geschenkt.",
+        "Ein Hund wird von dem Kind gehabt.",
+        "Zehn Euro werden von dem Buch gekostet."
+      ],
+      "answer": 0,
+      "why": "*Schenken* має Dativ і Akkusativ: *ein Buch* стає підметом, *dem Kind* лишається в Dativ. *Haben* і *kosten* пасиву не мають."
+    },
+    {
+      "id": "passive-dative-bekommen-10",
+      "type": "choice",
+      "q": "Hier wird nicht ___!",
+      "options": [
+        "geraucht",
+        "rauchen",
+        "zu rauchen",
+        "rauchend"
+      ],
+      "answer": 0,
+      "why": "Пасив без підмета: *wird* + Partizip II *geraucht*. Так формулюють тверде правило: «Тут не курять!»"
+    },
+    {
+      "id": "passive-dative-bekommen-11",
+      "type": "choice",
+      "q": "Man hat mir nicht geglaubt. = ___ nicht geglaubt.",
+      "options": [
+        "Mir wurde",
+        "Ich wurde",
+        "Mich wurde",
+        "Mir wurden"
+      ],
+      "answer": 0,
+      "why": "*Glauben* тут має Dativ *mir*, він лишається в пасиві. Підмета немає, тому однина *wurde*."
+    },
+    {
+      "id": "passive-dative-bekommen-12",
+      "type": "choice",
+      "q": "„Der Chef bekommt jeden Morgen einen Kaffee gebracht.“ Was bedeutet das?",
+      "options": [
+        "Jemand bringt ihm Kaffee.",
+        "Er bringt jemandem Kaffee.",
+        "Er macht sich selbst Kaffee.",
+        "Er trinkt morgens keinen Kaffee."
+      ],
+      "answer": 0,
+      "why": "*Bekommen* + Partizip II: підмет — той, хто отримує. Каву приносить хтось інший."
+    },
+    {
+      "id": "passive-dative-bekommen-13",
+      "type": "choice",
+      "q": "Auf meine E-Mail ist bis heute nicht geantwortet ___.",
+      "options": [
+        "worden",
+        "geworden",
+        "werden",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "Perfekt пасиву: *ist geantwortet worden*. *geworden* означає «став», *werden* і *wurde* після *ist* неможливі."
+    },
+    {
+      "id": "passive-dative-bekommen-14",
+      "type": "choice",
+      "q": "Welcher Satz ist möglich?",
+      "options": [
+        "Am Sonntag wird hier nicht gearbeitet.",
+        "Der Kurs wird von vielen gewusst.",
+        "Von Tom wird ein Auto besessen.",
+        "Ein Brief wurde von mir bekommen."
+      ],
+      "answer": 0,
+      "why": "*Arbeiten* — дія людей, тому пасив без підмета можливий. *Wissen, besitzen, bekommen* пасиву не утворюють: кажуть *Viele wissen…, Tom besitzt…, Ich habe… bekommen*."
+    },
+    {
+      "id": "passive-dative-bekommen-15",
+      "type": "fill",
+      "q": "Ich habe lange gewartet, aber ___ (ich) wurde nicht geholfen.",
+      "answer": [
+        "mir"
+      ],
+      "why": "*Helfen* вимагає Dativ, і в пасиві він не змінюється: *mir wurde geholfen*."
+    },
+    {
+      "id": "passive-dative-bekommen-16",
+      "type": "fill",
+      "q": "Den Kindern ___ (werden) gestern eine Geschichte vorgelesen.",
+      "answer": [
+        "wurde"
+      ],
+      "why": "Підмет — *eine Geschichte*, однина, тому *wurde*. *Den Kindern* — Dativ і на дієслово не впливає."
+    },
+    {
+      "id": "passive-dative-bekommen-17",
+      "type": "fill",
+      "q": "Über dieses Thema wird im Moment viel ___ (sprechen).",
+      "answer": [
+        "gesprochen"
+      ],
+      "why": "Пасив: *wird* + Partizip II *gesprochen*; прийменник *über* лишається на місці."
+    },
+    {
+      "id": "passive-dative-bekommen-18",
+      "type": "fill",
+      "q": "Am Sonntag wird in diesem Büro nicht ___ (arbeiten).",
+      "answer": [
+        "gearbeitet"
+      ],
+      "why": "Безособовий пасив: *wird* + Partizip II *gearbeitet* — «не працюють»."
+    },
+    {
+      "id": "passive-dative-bekommen-19",
+      "type": "fill",
+      "q": "Er ist zu schnell gefahren und hat den Führerschein ___ (abnehmen) bekommen.",
+      "answer": [
+        "abgenommen"
+      ],
+      "why": "*Bekommen* + Partizip II: *abgenommen bekommen* — «у нього забрали права»."
+    },
+    {
+      "id": "passive-dative-bekommen-20",
+      "type": "fill",
+      "q": "Dieses Buch habe ich von meiner Tante geschenkt ___.",
+      "answer": [
+        "bekommen",
+        "gekriegt"
+      ],
+      "why": "Мені подарували: *habe … geschenkt bekommen*. У розмові кажуть і *gekriegt*.",
+      "hint": "(отримати)"
+    },
+    {
+      "id": "passive-dative-bekommen-21",
+      "type": "fill",
+      "q": "Früher wurde ___ Frauen oft nicht geglaubt.",
+      "answer": [
+        "den"
+      ],
+      "why": "*Glauben* тут із Dativ; множина *die Frauen* → *den Frauen*. У пасиві відмінок той самий.",
+      "hint": "(die; потрібний відмінок)"
+    },
+    {
+      "id": "passive-dative-bekommen-22",
+      "type": "order",
+      "words": [
+        "Warum",
+        "wurde",
+        "mir",
+        "nichts",
+        "gesagt"
+      ],
+      "answer": [
+        "Warum wurde mir nichts gesagt"
+      ],
+      "why": "*Mir* лишається в Dativ, *wurde* — на другому місці, Partizip II — у кінці.",
+      "hint": "Чому мені нічого не сказали?"
+    },
+    {
+      "id": "passive-dative-bekommen-23",
+      "type": "order",
+      "words": [
+        "Worüber",
+        "wurde",
+        "gestern",
+        "gesprochen"
+      ],
+      "answer": [
+        "Worüber wurde gestern gesprochen"
+      ],
+      "why": "Прийменник лишається: *worüber*. Підмета немає, тому *wurde* в однині.",
+      "hint": "Про що вчора говорили?"
+    },
+    {
+      "id": "passive-dative-bekommen-24",
+      "type": "order",
+      "words": [
+        "Sie",
+        "hat",
+        "die",
+        "Regeln",
+        "erklärt",
+        "bekommen"
+      ],
+      "answer": [
+        "Sie hat die Regeln erklärt bekommen",
+        "Die Regeln hat sie erklärt bekommen"
+      ],
+      "why": "*Sie* — підмет, вона отримує пояснення: *hat … erklärt bekommen*.",
+      "hint": "Їй пояснили правила."
+    },
+    {
+      "id": "passive-dative-bekommen-25",
+      "type": "order",
+      "words": [
+        "Dem",
+        "Mann",
+        "konnte",
+        "nicht",
+        "geholfen",
+        "werden"
+      ],
+      "answer": [
+        "Dem Mann konnte nicht geholfen werden"
+      ],
+      "why": "*Dem Mann* — Dativ, підмета немає. З модальним у кінці *geholfen werden*.",
+      "hint": "Цьому чоловікові не змогли допомогти."
+    }
+  ]
+}

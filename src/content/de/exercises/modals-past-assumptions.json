@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "modals-past-assumptions-1",
+      "type": "choice",
+      "q": "Ihr Computer ist aus und der Mantel ist weg. Sie ___ schon gegangen sein.",
+      "options": [
+        "dürfte",
+        "durfte",
+        "darf",
+        "dürften"
+      ],
+      "answer": 0,
+      "hint": "(вона)",
+      "why": "Обережне припущення про минуле: *dürfte* (Konjunktiv II) + *gegangen sein*. *durfte* і *darf* говорять про дозвіл, *dürften* — множина."
+    },
+    {
+      "id": "modals-past-assumptions-2",
+      "type": "choice",
+      "q": "Der Boden ist nass. Jemand muss das Fenster offen gelassen ___.",
+      "options": [
+        "haben",
+        "sein",
+        "hat",
+        "werden"
+      ],
+      "answer": 0,
+      "why": "Після модального в кінці стоїть інфінітив: Partizip II + *haben*, бо *jemand hat gelassen*. *hat* — відмінювана форма, вона після *muss* неможлива."
+    },
+    {
+      "id": "modals-past-assumptions-3",
+      "type": "choice",
+      "q": "Tom ist nicht mehr da. Er muss nach Hause gegangen ___.",
+      "options": [
+        "sein",
+        "haben",
+        "ist",
+        "worden"
+      ],
+      "answer": 0,
+      "why": "*gehen* утворює Perfekt із *sein*, отже, *gegangen sein*. *haben* тут помилкове, а *ist* — відмінювана форма, не інфінітив."
+    },
+    {
+      "id": "modals-past-assumptions-4",
+      "type": "choice",
+      "q": "Das kann Tom nicht ___! Er war gestern gar nicht hier.",
+      "options": [
+        "gesagt haben",
+        "sagen haben",
+        "haben gesagt",
+        "gesagt hat"
+      ],
+      "answer": 0,
+      "why": "Порядок у кінці: Partizip II, потім *haben*. Зміст — «не може бути, що він це сказав». *haben gesagt* — неправильний порядок, *hat* після модального не стоїть."
+    },
+    {
+      "id": "modals-past-assumptions-5",
+      "type": "choice",
+      "q": "Що означає «Er soll viel Geld verloren haben»?",
+      "options": [
+        "Кажуть, він утратив багато грошей.",
+        "Йому треба було втратити багато грошей.",
+        "Він твердить, що втратив багато грошей.",
+        "Він мало не втратив багато грошей."
+      ],
+      "answer": 0,
+      "why": "*soll* + Partizip II + *haben* — чутка про минуле. «Він твердить» було б *er will … verloren haben*, а «мало не» — *er hätte fast … verloren*."
+    },
+    {
+      "id": "modals-past-assumptions-6",
+      "type": "choice",
+      "q": "Що означає «Er will nichts gesehen haben»?",
+      "options": [
+        "Він твердить, що нічого не бачив.",
+        "Він не хоче нічого бачити.",
+        "Кажуть, він нічого не бачив.",
+        "Він, мабуть, нічого не бачив."
+      ],
+      "answer": 0,
+      "why": "*will* + *gesehen haben* — людина так каже про себе, а мовець сумнівається. «Не хоче бачити» було б *Er will nichts sehen*, чутка — *soll*, висновок — *dürfte*."
+    },
+    {
+      "id": "modals-past-assumptions-7",
+      "type": "choice",
+      "q": "Як сказати «Учора Том був змушений працювати до десятої»?",
+      "options": [
+        "Tom musste gestern bis zehn arbeiten.",
+        "Tom muss gestern bis zehn gearbeitet haben.",
+        "Tom soll gestern bis zehn gearbeitet haben.",
+        "Tom dürfte gestern bis zehn gearbeitet haben."
+      ],
+      "answer": 0,
+      "why": "Реальний обов'язок у минулому — *musste* + інфінітив. *muss gearbeitet haben* — «мабуть, працював», *soll* — «кажуть, працював», *dürfte* — «імовірно, працював»."
+    },
+    {
+      "id": "modals-past-assumptions-8",
+      "type": "choice",
+      "q": "Що означає «Sie hätte anrufen können»?",
+      "options": [
+        "Вона могла подзвонити, але не подзвонила.",
+        "Можливо, вона подзвонила.",
+        "Вона, мабуть, подзвонила.",
+        "Кажуть, вона подзвонила."
+      ],
+      "answer": 0,
+      "why": "*hätte … können* — нагода була, але її не використали. «Можливо, подзвонила» — *Sie könnte angerufen haben*."
+    },
+    {
+      "id": "modals-past-assumptions-9",
+      "type": "choice",
+      "q": "Vielleicht hat Lea schon angerufen. Яке речення означає те саме?",
+      "options": [
+        "Lea könnte schon angerufen haben.",
+        "Lea hätte schon anrufen können.",
+        "Lea konnte schon anrufen.",
+        "Lea sollte schon anrufen."
+      ],
+      "answer": 0,
+      "why": "«Можливо, так і сталося» — *könnte* + *angerufen haben*. *hätte anrufen können* означає, що вона не подзвонила, *konnte* — що мала змогу, *sollte* — що їй було доручено."
+    },
+    {
+      "id": "modals-past-assumptions-10",
+      "type": "choice",
+      "q": "Mein Fahrrad ist weg! Es muss gestohlen ___.",
+      "options": [
+        "worden sein",
+        "geworden sein",
+        "worden haben",
+        "werden sein"
+      ],
+      "answer": 0,
+      "why": "Пасив про минуле: *ist gestohlen worden* → *muss gestohlen worden sein*. У пасиві Partizip II від *werden* — *worden* без *ge-*, а допоміжне — *sein*."
+    },
+    {
+      "id": "modals-past-assumptions-11",
+      "type": "choice",
+      "q": "Ich glaube, dass er es ___.",
+      "options": [
+        "gewusst haben muss",
+        "muss gewusst haben",
+        "gewusst muss haben",
+        "gewusst haben müssen"
+      ],
+      "answer": 0,
+      "why": "У підрядному з *dass* відмінюване *muss* стоїть останнім, після *gewusst haben*. *müssen* для *er* — неправильна форма."
+    },
+    {
+      "id": "modals-past-assumptions-12",
+      "type": "choice",
+      "q": "In mehreren Zeitungen steht, der Sänger ___ letzte Woche geheiratet haben.",
+      "options": [
+        "soll",
+        "darf",
+        "musste",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "Повідомлення з чужих слів — *soll* + Partizip II + *haben*. *darf* говорить про дозвіл, *hat* з *geheiratet haben* не поєднується, *musste* потребує простого інфінітива."
+    },
+    {
+      "id": "modals-past-assumptions-13",
+      "type": "choice",
+      "q": "Max ___ den Marathon in drei Stunden gelaufen sein, aber das glaubt ihm niemand.",
+      "options": [
+        "will",
+        "wollte",
+        "hat",
+        "musste"
+      ],
+      "answer": 0,
+      "why": "Він сам так розповідає, а інші сумніваються: *will … gelaufen sein*. *wollte* й *musste* потребували б інфінітива *laufen*, *hat* з *gelaufen sein* не поєднується."
+    },
+    {
+      "id": "modals-past-assumptions-14",
+      "type": "choice",
+      "q": "Angeblich hat die Firma fünfzig Leute entlassen. Яке речення означає те саме?",
+      "options": [
+        "Die Firma soll fünfzig Leute entlassen haben.",
+        "Die Firma musste fünfzig Leute entlassen.",
+        "Die Firma sollte fünfzig Leute entlassen.",
+        "Die Firma kann nicht fünfzig Leute entlassen haben."
+      ],
+      "answer": 0,
+      "why": "*angeblich* = «так кажуть» = *soll … entlassen haben*. *sollte entlassen* — доручення, *musste* — вимушена дія, *kann nicht* — «не може бути»."
+    },
+    {
+      "id": "modals-past-assumptions-15",
+      "type": "fill",
+      "q": "Alle Autos sind nass. Es muss geregnet ___.",
+      "answer": [
+        "haben"
+      ],
+      "why": "*es hat geregnet* → *es muss geregnet haben*: у кінці інфінітив *haben*."
+    },
+    {
+      "id": "modals-past-assumptions-16",
+      "type": "fill",
+      "q": "Lea ist nicht mehr im Büro. Sie dürfte schon nach Hause gefahren ___.",
+      "answer": [
+        "sein"
+      ],
+      "why": "*sie ist gefahren* → *dürfte gefahren sein*. Дієслово руху бере *sein*, як у Perfekt."
+    },
+    {
+      "id": "modals-past-assumptions-17",
+      "type": "fill",
+      "q": "Er kennt jedes Detail. Er ___ den Bericht gelesen haben.",
+      "answer": [
+        "muss"
+      ],
+      "hint": "(müssen; я майже певен)",
+      "why": "Є доказ, тож висновок майже певний: *muss gelesen haben*. *musste* говорило б про обов'язок і потребувало б *lesen*."
+    },
+    {
+      "id": "modals-past-assumptions-18",
+      "type": "fill",
+      "q": "Ihr ___ (können) mich gestern nicht gesehen haben, ich war in Wien.",
+      "answer": [
+        "könnt"
+      ],
+      "why": "«Не може бути, що ви мене бачили» — *könnt nicht gesehen haben*. Модальне лишається в Präsens, хоч ідеться про вчора; з *ihr* — *könnt*."
+    },
+    {
+      "id": "modals-past-assumptions-19",
+      "type": "fill",
+      "q": "Die Nachbarn ___ (sollen) im Lotto gewonnen haben, das erzählt jeder im Haus.",
+      "answer": [
+        "sollen"
+      ],
+      "why": "Чутка: *sollen … gewonnen haben*, підмет у множині. *sollten* було б порадою або дорученням."
+    },
+    {
+      "id": "modals-past-assumptions-20",
+      "type": "fill",
+      "q": "Lea ___ gestern bis acht arbeiten, deshalb kam sie nicht zur Party.",
+      "answer": [
+        "musste"
+      ],
+      "hint": "(müssen; був обов'язок)",
+      "why": "У кінці стоїть простий інфінітив *arbeiten*, а мова про справжній обов'язок учора: *musste*. «Мабуть, працювала» було б *muss gearbeitet haben*."
+    },
+    {
+      "id": "modals-past-assumptions-21",
+      "type": "fill",
+      "q": "Anna ___ den Termin vergessen haben, aber sicher bin ich nicht.",
+      "answer": [
+        "könnte",
+        "kann"
+      ],
+      "hint": "(können; можливо)",
+      "why": "«Можливо, забула» — *könnte vergessen haben*; також правильно *kann*. *konnte* означало б «була в змозі»."
+    },
+    {
+      "id": "modals-past-assumptions-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "muss",
+        "den",
+        "Termin",
+        "vergessen",
+        "haben"
+      ],
+      "answer": [
+        "Er muss den Termin vergessen haben",
+        "Den Termin muss er vergessen haben"
+      ],
+      "hint": "Він, мабуть, забув про зустріч.",
+      "why": "*muss* — на другому місці, у кінці Partizip II *vergessen* і після нього *haben*."
+    },
+    {
+      "id": "modals-past-assumptions-23",
+      "type": "order",
+      "words": [
+        "Das",
+        "kann",
+        "sie",
+        "nicht",
+        "gesagt",
+        "haben"
+      ],
+      "answer": [
+        "Das kann sie nicht gesagt haben",
+        "Sie kann das nicht gesagt haben"
+      ],
+      "hint": "Не може бути, щоб вона це сказала.",
+      "why": "Неможливе — *kann nicht*, у кінці *gesagt haben*: спершу Partizip II, потім *haben*."
+    },
+    {
+      "id": "modals-past-assumptions-24",
+      "type": "order",
+      "words": [
+        "Seine",
+        "Firma",
+        "soll",
+        "verkauft",
+        "worden",
+        "sein"
+      ],
+      "answer": [
+        "Seine Firma soll verkauft worden sein"
+      ],
+      "hint": "Кажуть, його фірму продали.",
+      "why": "Чутка про минуле в пасиві: *soll* + *verkauft worden sein*."
+    },
+    {
+      "id": "modals-past-assumptions-25",
+      "type": "order",
+      "words": [
+        "Könnte",
+        "er",
+        "schon",
+        "angekommen",
+        "sein"
+      ],
+      "answer": [
+        "Könnte er schon angekommen sein"
+      ],
+      "hint": "Чи міг він уже приїхати? (може, вже приїхав)",
+      "why": "У питанні *könnte* — перше, а *angekommen sein* — у кінці. *ankommen* бере *sein*."
+    }
+  ]
+}

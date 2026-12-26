@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "contrast-connectors-1",
+      "type": "choice",
+      "q": "Mein Bruder wohnt auf dem Land, ___ ich in der Großstadt lebe.",
+      "options": [
+        "während",
+        "dagegen",
+        "jedoch",
+        "aber"
+      ],
+      "answer": 0,
+      "why": "*lebe* стоїть у кінці, отже, потрібен підрядний сполучник: *während* — «тоді як». Після *dagegen* одразу йшло б дієслово, після *aber* — *ich lebe*."
+    },
+    {
+      "id": "contrast-connectors-2",
+      "type": "choice",
+      "q": "Im Norden regnet es oft, im Süden ___ scheint meist die Sonne.",
+      "options": [
+        "dagegen",
+        "während",
+        "wohingegen",
+        "sondern"
+      ],
+      "answer": 0,
+      "why": "*dagegen* може стояти одразу після слова, яке протиставляємо: *im Süden dagegen*. *während* і *wohingegen* відправили б дієслово в кінець, а *sondern* потребує заперечення."
+    },
+    {
+      "id": "contrast-connectors-3",
+      "type": "choice",
+      "q": "Die Miete ist niedrig, ___ ist die Wohnung weit vom Zentrum entfernt.",
+      "options": [
+        "allerdings",
+        "aber",
+        "während",
+        "wohingegen"
+      ],
+      "answer": 0,
+      "why": "Є одне «але», що обмежує перевагу: *allerdings*, далі одразу дієслово *ist*. Після *aber* було б *die Wohnung ist*, після *während* і *wohingegen* дієслово стояло б у кінці."
+    },
+    {
+      "id": "contrast-connectors-4",
+      "type": "choice",
+      "q": "Das ist kein Nachteil, ___ ein Vorteil.",
+      "options": [
+        "sondern",
+        "aber",
+        "dagegen",
+        "während"
+      ],
+      "answer": 0,
+      "why": "Перше заперечено (*kein*), друге стає на його місце: *sondern*. Українською тут «а», проте *aber* нічого не виправляє, лише додає іншу думку."
+    },
+    {
+      "id": "contrast-connectors-5",
+      "type": "choice",
+      "q": "У якому реченні *während* означає «тоді як»?",
+      "options": [
+        "Während Anna gern kocht, bestellt Tom lieber Pizza.",
+        "Während Anna kochte, klingelte das Telefon.",
+        "Während des Kochens hört Anna Radio.",
+        "Während wir aßen, begann es zu regnen."
+      ],
+      "answer": 0,
+      "why": "Тут порівнюють двох людей із різними звичками. В інших реченнях *während* говорить про час: дві події відбувалися одночасно."
+    },
+    {
+      "id": "contrast-connectors-6",
+      "type": "choice",
+      "q": "Während die Einnahmen steigen, ___.",
+      "options": [
+        "sinken die Kosten",
+        "die Kosten sinken",
+        "aber die Kosten sinken",
+        "dagegen die Kosten sinken"
+      ],
+      "answer": 0,
+      "why": "Підрядне займає перше місце, тому головне починається з дієслова: *sinken die Kosten*. *aber* після *während* зайве: протиставлення вже висловлено."
+    },
+    {
+      "id": "contrast-connectors-7",
+      "type": "choice",
+      "q": "___ seinem Bruder treibt Max viel Sport.",
+      "options": [
+        "Im Gegensatz zu",
+        "Im Gegensatz von",
+        "Während",
+        "Dagegen"
+      ],
+      "answer": 0,
+      "why": "«На відміну від» — *im Gegensatz zu* + Dativ. Прийменник тут саме *zu*, а *während* зі значенням «тоді як» потребує цілого речення."
+    },
+    {
+      "id": "contrast-connectors-8",
+      "type": "choice",
+      "q": "Im Vergleich ___ letzten Jahr sind die Preise gestiegen.",
+      "options": [
+        "zum",
+        "am",
+        "als",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*im Vergleich zu* + Dativ: *zum letzten Jahr*. *als* стоїть після вищого ступеня або *anders*, а не після *Vergleich*."
+    },
+    {
+      "id": "contrast-connectors-9",
+      "type": "choice",
+      "q": "Anders ___ ihre Schwester arbeitet Lea gern im Team.",
+      "options": [
+        "als",
+        "zu",
+        "von",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Після *anders* порівнюємо через *als*, як після вищого ступеня. *zu* поєднується з *im Gegensatz* та *im Vergleich*."
+    },
+    {
+      "id": "contrast-connectors-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Er fährt Auto, wohingegen sie das Rad nimmt.",
+        "Er fährt Auto, wohingegen sie nimmt das Rad.",
+        "Er fährt Auto, wohingegen nimmt sie das Rad.",
+        "Er fährt Auto, aber wohingegen sie das Rad nimmt."
+      ],
+      "answer": 0,
+      "hint": "Він їздить автом, тоді як вона бере велосипед.",
+      "why": "*wohingegen* — підрядний сполучник, тому *nimmt* стоїть у кінці. *aber* поруч із ним не потрібне."
+    },
+    {
+      "id": "contrast-connectors-11",
+      "type": "choice",
+      "q": "Er ist nicht faul. Er hat ___ zu viel Arbeit.",
+      "options": [
+        "vielmehr",
+        "sondern",
+        "während",
+        "wohingegen"
+      ],
+      "answer": 0,
+      "why": "Після заперечення «радше, навпаки» — *vielmehr*, прислівник у середині речення. *sondern* за змістом близьке, але стоїть на початку частини, після коми."
+    },
+    {
+      "id": "contrast-connectors-12",
+      "type": "choice",
+      "q": "Der Plan klingt gut, er ist ___ sehr teuer.",
+      "options": [
+        "jedoch",
+        "sondern",
+        "während",
+        "wohingegen"
+      ],
+      "answer": 0,
+      "why": "*jedoch* («однак») може стояти в середині головного речення. *sondern* потребує заперечення перед собою, *während* і *wohingegen* відкривають підрядне."
+    },
+    {
+      "id": "contrast-connectors-13",
+      "type": "choice",
+      "q": "Tom arbeitet im Büro. Lea dagegen arbeitet zu Hause. Яке речення означає те саме?",
+      "options": [
+        "Während Tom im Büro arbeitet, arbeitet Lea zu Hause.",
+        "Weil Tom im Büro arbeitet, arbeitet Lea zu Hause.",
+        "Tom arbeitet im Büro, bis Lea zu Hause arbeitet.",
+        "Tom arbeitet nicht im Büro, sondern zu Hause."
+      ],
+      "answer": 0,
+      "why": "*dagegen* протиставляє двох людей, як *während* («тоді як»). *weil* назвало б причину, *bis* — строк, а *sondern* виправляло б сказане про самого Тома."
+    },
+    {
+      "id": "contrast-connectors-14",
+      "type": "choice",
+      "q": "Das Hotel ist schön, allerdings ist es etwas laut. Що робить *allerdings*?",
+      "options": [
+        "Обмежує похвалу: є один мінус.",
+        "Порівнює два готелі.",
+        "Називає причину гамору.",
+        "Заперечує, що готель гарний."
+      ],
+      "answer": 0,
+      "why": "*allerdings* — «щоправда»: готель справді гарний, але з одним застереженням. Двох сторін, як *dagegen*, воно не порівнює."
+    },
+    {
+      "id": "contrast-connectors-15",
+      "type": "fill",
+      "q": "Früher nutzte nur jeder Dritte das Internet, ___ es heute fast alle nutzen.",
+      "answer": [
+        "während",
+        "wohingegen"
+      ],
+      "hint": "(тоді як)",
+      "why": "*nutzen* стоїть у кінці, отже, потрібен підрядний сполучник: *während* або письмове *wohingegen*."
+    },
+    {
+      "id": "contrast-connectors-16",
+      "type": "fill",
+      "q": "Im Gegensatz ___ dir stehe ich gern früh auf.",
+      "answer": [
+        "zu"
+      ],
+      "why": "Сталий вислів — *im Gegensatz zu* + Dativ: *zu dir*. Українське «від» тут не перекладаємо як *von*."
+    },
+    {
+      "id": "contrast-connectors-17",
+      "type": "fill",
+      "q": "Das war kein Zufall, ___ ein guter Plan.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "Після заперечення *kein* правильне вводить *sondern*: «не випадок, а план»."
+    },
+    {
+      "id": "contrast-connectors-18",
+      "type": "fill",
+      "q": "Im Gegensatz zu ___ (mein Vater) koche ich gern.",
+      "answer": [
+        "meinem Vater"
+      ],
+      "why": "*zu* вимагає Dativ: *mein Vater* → *meinem Vater*."
+    },
+    {
+      "id": "contrast-connectors-19",
+      "type": "fill",
+      "q": "Meine Eltern mögen Kaffee, meine Schwester dagegen ___ (trinken) nur Tee.",
+      "answer": [
+        "trinkt"
+      ],
+      "why": "*dagegen* стоїть одразу після підмета *meine Schwester*, далі — дієслово на своєму другому місці: *trinkt*."
+    },
+    {
+      "id": "contrast-connectors-20",
+      "type": "fill",
+      "q": "Während ich gern im Büro arbeite, ___ (bleiben) mein Mann lieber zu Hause.",
+      "answer": [
+        "bleibt"
+      ],
+      "why": "Після підрядного з *während* головне починається з дієслова; підмет *mein Mann* — однина: *bleibt*."
+    },
+    {
+      "id": "contrast-connectors-21",
+      "type": "fill",
+      "q": "Anders ___ früher arbeiten heute viele Menschen zu Hause.",
+      "answer": [
+        "als"
+      ],
+      "why": "*anders als* — «не так, як». Після *anders* порівняння вводить *als*."
+    },
+    {
+      "id": "contrast-connectors-22",
+      "type": "order",
+      "words": [
+        "Sein",
+        "Bruder",
+        "dagegen",
+        "hat",
+        "keine",
+        "Kinder"
+      ],
+      "answer": [
+        "Sein Bruder dagegen hat keine Kinder",
+        "Dagegen hat sein Bruder keine Kinder",
+        "Sein Bruder hat dagegen keine Kinder"
+      ],
+      "hint": "А от у його брата дітей немає.",
+      "why": "*dagegen* стоїть після слова, яке протиставляємо, у середині або на початку; в останньому випадку далі одразу дієслово."
+    },
+    {
+      "id": "contrast-connectors-23",
+      "type": "order",
+      "words": [
+        "Im",
+        "Gegensatz",
+        "zu",
+        "mir",
+        "kocht",
+        "Tom",
+        "gern"
+      ],
+      "answer": [
+        "Im Gegensatz zu mir kocht Tom gern",
+        "Tom kocht im Gegensatz zu mir gern"
+      ],
+      "hint": "На відміну від мене, Том любить готувати.",
+      "why": "*im Gegensatz zu* + Dativ *mir*. Якщо вислів на початку, після нього одразу стоїть *kocht*."
+    },
+    {
+      "id": "contrast-connectors-24",
+      "type": "order",
+      "words": [
+        "Während",
+        "ich",
+        "Fleisch",
+        "esse",
+        "ist",
+        "meine",
+        "Schwester",
+        "Vegetarierin"
+      ],
+      "answer": [
+        "Während ich Fleisch esse, ist meine Schwester Vegetarierin",
+        "Meine Schwester ist Vegetarierin, während ich Fleisch esse",
+        "Während meine Schwester Vegetarierin ist, esse ich Fleisch",
+        "Ich esse Fleisch, während meine Schwester Vegetarierin ist"
+      ],
+      "hint": "Я їм м'ясо, тоді як моя сестра — вегетаріанка.",
+      "why": "Після *während* дієслово в кінці. Якщо підрядне перше, головне починається з дієслова."
+    },
+    {
+      "id": "contrast-connectors-25",
+      "type": "order",
+      "words": [
+        "Er",
+        "ist",
+        "nicht",
+        "krank",
+        "sondern",
+        "nur",
+        "müde"
+      ],
+      "answer": [
+        "Er ist nicht krank, sondern nur müde"
+      ],
+      "hint": "Він не хворий, а лише втомлений.",
+      "why": "Після *nicht* правильне вводить *sondern*, а не *aber*."
+    }
+  ]
+}

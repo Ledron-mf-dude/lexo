@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "scheinbar-anscheinend-1",
+      "type": "choice",
+      "q": "Die Sonne dreht sich nur ___ um die Erde. In Wirklichkeit ist es umgekehrt.",
+      "options": [
+        "scheinbar",
+        "anscheinend",
+        "offenbar",
+        "vermutlich"
+      ],
+      "answer": 0,
+      "why": "Враження хибне (*in Wirklichkeit ist es umgekehrt*), тому *scheinbar*. *anscheinend, offenbar, vermutlich* означали б, що мовець вважає це правдою."
+    },
+    {
+      "id": "scheinbar-anscheinend-2",
+      "type": "choice",
+      "q": "Sein Auto steht vor der Tür und das Licht ist an. Er ist ___ zu Hause.",
+      "options": [
+        "anscheinend",
+        "angeblich",
+        "anscheinende",
+        "scheinbare"
+      ],
+      "answer": 0,
+      "why": "Ознаки свідчать, що так і є: *anscheinend*. *angeblich* означало б «так кажуть», а форми з *-e* — для прикметника перед іменником."
+    },
+    {
+      "id": "scheinbar-anscheinend-3",
+      "type": "choice",
+      "q": "Sie blieb ___ ruhig, aber innerlich war sie sehr nervös.",
+      "options": [
+        "scheinbar",
+        "anscheinend",
+        "vermutlich",
+        "offensichtlich"
+      ],
+      "answer": 0,
+      "why": "Спокій був лише на вигляд, насправді вона нервувала: *scheinbar*. Інші слова казали б, що вона справді спокійна."
+    },
+    {
+      "id": "scheinbar-anscheinend-4",
+      "type": "choice",
+      "q": "Er wohnt ___ in einer Villa. Das erzählt er jedenfalls, aber ich glaube es nicht.",
+      "options": [
+        "angeblich",
+        "offensichtlich",
+        "offenbar",
+        "hoffentlich"
+      ],
+      "answer": 0,
+      "why": "Він так розповідає, а мовець не вірить: *angeblich* («нібито, за його словами»). *offenbar* і *offensichtlich* спираються на факти, *hoffentlich* — «сподіваюся»."
+    },
+    {
+      "id": "scheinbar-anscheinend-5",
+      "type": "choice",
+      "q": "Das ist nur ein ___ Widerspruch, beide Aussagen passen zusammen.",
+      "options": [
+        "scheinbarer",
+        "anscheinender",
+        "scheinbar",
+        "anscheinend"
+      ],
+      "answer": 0,
+      "why": "Перед іменником може стояти лише *scheinbar*, із закінченням: *ein scheinbarer Widerspruch*. *anscheinend* — прислівник, прикметником воно не буває."
+    },
+    {
+      "id": "scheinbar-anscheinend-6",
+      "type": "choice",
+      "q": "Das Baby scheint ___.",
+      "options": [
+        "zu schlafen",
+        "schlafen",
+        "dass es schläft",
+        "geschlafen"
+      ],
+      "answer": 0,
+      "why": "Після *scheinen* інфінітив стоїть із *zu*: *scheint zu schlafen*. Речення з *dass* потребує підмета *es* у значенні «здається»: *Es scheint, dass das Baby schläft*."
+    },
+    {
+      "id": "scheinbar-anscheinend-7",
+      "type": "choice",
+      "q": "Es scheint, ___ niemand zu Hause ist.",
+      "options": [
+        "dass",
+        "zu",
+        "wenn",
+        "weil"
+      ],
+      "answer": 0,
+      "why": "«Здається, що» — *es scheint, dass*, дієслово *ist* у кінці. *zu* потребує інфінітива, а не цілого речення."
+    },
+    {
+      "id": "scheinbar-anscheinend-8",
+      "type": "choice",
+      "q": "Що означає «Er ist anscheinend krank», якщо вжити слово точно?",
+      "options": [
+        "Схоже, він справді хворий.",
+        "Він лише вдає хворого.",
+        "Він каже, що хворий, але я не вірю.",
+        "Він точно хворий, я був у нього."
+      ],
+      "answer": 0,
+      "why": "*anscheinend* — висновок з ознак, у який мовець вірить. «Лише на вигляд» — *scheinbar*, «він так каже» — *angeblich*."
+    },
+    {
+      "id": "scheinbar-anscheinend-9",
+      "type": "choice",
+      "q": "Das Problem ist nur scheinbar gelöst. Що це означає?",
+      "options": [
+        "Здається, що проблему розв'язано, але це не так.",
+        "Схоже, проблему справді розв'язано.",
+        "Кажуть, що проблему скоро розв'яжуть.",
+        "Проблему розв'язано, і це всі бачать."
+      ],
+      "answer": 0,
+      "why": "*nur scheinbar* — враження хибне: проблема лишається. «Схоже, справді» — *anscheinend*, «усі бачать» — *offensichtlich*."
+    },
+    {
+      "id": "scheinbar-anscheinend-10",
+      "type": "choice",
+      "q": "Lea gähnt ständig und hat ganz kleine Augen. Sie ist ___ müde.",
+      "options": [
+        "offensichtlich",
+        "angeblich",
+        "offensichtliche",
+        "hoffentlich"
+      ],
+      "answer": 0,
+      "why": "Утому видно кожному: *offensichtlich*. *angeblich* — «так кажуть», *hoffentlich* — «сподіваюся», а форма з *-e* стоїть лише перед іменником."
+    },
+    {
+      "id": "scheinbar-anscheinend-11",
+      "type": "choice",
+      "q": "Sie scheint den Termin vergessen ___.",
+      "options": [
+        "zu haben",
+        "haben",
+        "zu sein",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "Про минуле: Partizip II + *zu haben*, бо *sie hat vergessen*. Без *zu* після *scheinen* не обійтися."
+    },
+    {
+      "id": "scheinbar-anscheinend-12",
+      "type": "choice",
+      "q": "Angeblich kennt er den Minister. Що каже мовець?",
+      "options": [
+        "Так розповідають, але я не певен.",
+        "Я бачив їх разом.",
+        "Він точно не знає міністра.",
+        "Я сподіваюся, що він його знає."
+      ],
+      "answer": 0,
+      "why": "*angeblich* — чужі слова, за які мовець не ручається. Він не каже ні «так», ні «точно ні»."
+    },
+    {
+      "id": "scheinbar-anscheinend-13",
+      "type": "choice",
+      "q": "Der Zauberer hat die Frau ___ in zwei Teile geschnitten. Danach stand sie lachend auf.",
+      "options": [
+        "scheinbar",
+        "anscheinend",
+        "offensichtlich",
+        "tatsächlich"
+      ],
+      "answer": 0,
+      "why": "Це фокус: лише здавалося, що жінку розрізали, тому *scheinbar*. *tatsächlich* — «справді», а *anscheinend* означало б, що мовець у це вірить."
+    },
+    {
+      "id": "scheinbar-anscheinend-14",
+      "type": "fill",
+      "q": "Anna antwortet nicht. Sie ___ (scheinen) zu schlafen.",
+      "answer": [
+        "scheint"
+      ],
+      "why": "Підмет *sie* — Анна, однина: *sie scheint* + *zu* + інфінітив."
+    },
+    {
+      "id": "scheinbar-anscheinend-15",
+      "type": "fill",
+      "q": "Die Nachbarn scheinen im Urlaub ___ sein.",
+      "answer": [
+        "zu"
+      ],
+      "why": "Після *scheinen* інфінітив завжди має *zu*: *scheinen … zu sein*."
+    },
+    {
+      "id": "scheinbar-anscheinend-16",
+      "type": "fill",
+      "q": "Der Löffel im Wasserglas ist nur ___ krumm. Nimm ihn heraus, dann siehst du es!",
+      "answer": [
+        "scheinbar"
+      ],
+      "hint": "(scheinbar чи anscheinend?)",
+      "why": "Ложка рівна, вона лише здається кривою: враження хибне, отже, *scheinbar*."
+    },
+    {
+      "id": "scheinbar-anscheinend-17",
+      "type": "fill",
+      "q": "Überall stehen Koffer. Die Nachbarn verreisen ___.",
+      "answer": [
+        "anscheinend"
+      ],
+      "hint": "(схоже, що так; anscheinend чи angeblich?)",
+      "why": "Валізи — справжня ознака подорожі, і ви самі робите висновок: *anscheinend*. *angeblich* означало б, що про це хтось розповів."
+    },
+    {
+      "id": "scheinbar-anscheinend-18",
+      "type": "fill",
+      "q": "Es scheint, als ___ er uns nicht gehört hätte.",
+      "answer": [
+        "ob"
+      ],
+      "why": "«Здається, ніби» — *es scheint, als ob*, дієслово в кінці."
+    },
+    {
+      "id": "scheinbar-anscheinend-19",
+      "type": "fill",
+      "q": "Die Kinder ___ (scheinen) sehr müde zu sein.",
+      "answer": [
+        "scheinen"
+      ],
+      "why": "Підмет *die Kinder* — множина, тому *scheinen*."
+    },
+    {
+      "id": "scheinbar-anscheinend-20",
+      "type": "fill",
+      "q": "Das war nur ein ___ (scheinbar) Erfolg.",
+      "answer": [
+        "scheinbarer"
+      ],
+      "why": "Тут *scheinbar* — прикметник перед іменником: *der Erfolg* → *ein scheinbarer Erfolg*, «позірний успіх»."
+    },
+    {
+      "id": "scheinbar-anscheinend-21",
+      "type": "order",
+      "words": [
+        "Sie",
+        "scheint",
+        "sehr",
+        "müde",
+        "zu",
+        "sein"
+      ],
+      "answer": [
+        "Sie scheint sehr müde zu sein"
+      ],
+      "hint": "Здається, вона дуже втомлена.",
+      "why": "*scheint* — на другому місці, *zu sein* — у кінці."
+    },
+    {
+      "id": "scheinbar-anscheinend-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "scheint",
+        "dass",
+        "alle",
+        "schon",
+        "weg",
+        "sind"
+      ],
+      "answer": [
+        "Es scheint, dass alle schon weg sind"
+      ],
+      "hint": "Здається, усі вже пішли.",
+      "why": "Підмет головної частини — *es*, після *dass* дієслово *sind* у кінці."
+    },
+    {
+      "id": "scheinbar-anscheinend-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "ist",
+        "anscheinend",
+        "schon",
+        "nach",
+        "Hause",
+        "gegangen"
+      ],
+      "answer": [
+        "Er ist anscheinend schon nach Hause gegangen",
+        "Anscheinend ist er schon nach Hause gegangen"
+      ],
+      "hint": "Схоже, він уже пішов додому.",
+      "why": "*anscheinend* стоїть у середині або на початку; якщо на початку, далі одразу дієслово *ist*."
+    },
+    {
+      "id": "scheinbar-anscheinend-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "Problem",
+        "ist",
+        "nur",
+        "scheinbar",
+        "einfach"
+      ],
+      "answer": [
+        "Das Problem ist nur scheinbar einfach",
+        "Nur scheinbar ist das Problem einfach"
+      ],
+      "hint": "Проблема проста лише на перший погляд.",
+      "why": "Враження хибне, тому *nur scheinbar*; воно стоїть перед прикметником *einfach*."
+    }
+  ]
+}

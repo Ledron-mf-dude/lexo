@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "concessive-connectors-1",
+      "type": "choice",
+      "q": "Wie spät es auch ist, ___.",
+      "options": [
+        "ich rufe dich an",
+        "rufe ich dich an",
+        "aber rufe ich dich an",
+        "ich dich anrufe"
+      ],
+      "answer": 0,
+      "why": "Підрядне з *wie … auch* не займає першого місця, тому головне починається з підмета: *ich rufe*. Перестановка *rufe ich* потрібна після *obwohl* чи *wenn*."
+    },
+    {
+      "id": "concessive-connectors-2",
+      "type": "choice",
+      "q": "___ ich Millionär wäre, würde ich weiterarbeiten.",
+      "options": [
+        "Selbst wenn",
+        "Selbst obwohl",
+        "Obwohl",
+        "Dennoch"
+      ],
+      "answer": 0,
+      "why": "Уявна перешкода («навіть якби») — *selbst wenn* + Konjunktiv II. *obwohl* говорить про справжній факт, *selbst obwohl* не існує, *dennoch* не вводить підрядного."
+    },
+    {
+      "id": "concessive-connectors-3",
+      "type": "choice",
+      "q": "Selbst wenn ich Zeit ___, käme ich nicht mit.",
+      "options": [
+        "hätte",
+        "hatte",
+        "hätten",
+        "gehabt"
+      ],
+      "answer": 0,
+      "why": "«Навіть якби я мав» — нереальна умова, тому Konjunktiv II: *hätte*, у парі з *käme*. *hatte* — реальне минуле, *hätten* — множина."
+    },
+    {
+      "id": "concessive-connectors-4",
+      "type": "choice",
+      "q": "Die Aufgabe war schwer, ___ haben alle sie gelöst.",
+      "options": [
+        "dennoch",
+        "obwohl",
+        "auch wenn",
+        "aber"
+      ],
+      "answer": 0,
+      "why": "Далі одразу стоїть *haben*, отже, потрібен прислівник: *dennoch* («проте»). *obwohl* і *auch wenn* відправили б дієслово в кінець, після *aber* було б *alle haben*."
+    },
+    {
+      "id": "concessive-connectors-5",
+      "type": "choice",
+      "q": "Selbst wenn es morgen regnet, spielen wir. Що це означає?",
+      "options": [
+        "Гратимемо навіть у разі дощу; чи буде він, невідомо.",
+        "Дощ точно піде, тому ми граємо.",
+        "Гратимемо, лише якщо піде дощ.",
+        "Якщо піде дощ, гри не буде."
+      ],
+      "answer": 0,
+      "why": "*selbst wenn* називає крайній випадок, який може статися, а може й ні; результат від нього не залежить. Причини чи обов'язкової умови тут немає."
+    },
+    {
+      "id": "concessive-connectors-6",
+      "type": "choice",
+      "q": "У якому реченні мовець точно каже, що дощ справді йде?",
+      "options": [
+        "Obwohl es regnet, gehen wir raus.",
+        "Selbst wenn es regnet, gehen wir raus.",
+        "Falls es regnet, bleiben wir hier.",
+        "Selbst wenn es regnen würde, würden wir rausgehen."
+      ],
+      "answer": 0,
+      "why": "*obwohl* завжди вводить факт. *selbst wenn* і *falls* лишають питання відкритим, а з *würde* випадок лише уявний."
+    },
+    {
+      "id": "concessive-connectors-7",
+      "type": "choice",
+      "q": "___ du auch sagst, ich bleibe bei meiner Meinung.",
+      "options": [
+        "Was",
+        "Dass",
+        "Ob",
+        "Obwohl"
+      ],
+      "answer": 0,
+      "why": "«Хоч би що ти казав» — *was … auch*. *Was* тут — додаток до *sagst*; *dass, ob, obwohl* залишили б *sagst* без додатка й не поєднуються з таким *auch*."
+    },
+    {
+      "id": "concessive-connectors-8",
+      "type": "choice",
+      "q": "Wie ___, er kauft das Auto.",
+      "options": [
+        "teuer es auch ist",
+        "es auch teuer ist",
+        "teuer ist es auch",
+        "auch es teuer ist"
+      ],
+      "answer": 0,
+      "why": "Прикметник стоїть одразу після *wie*, дієслово — в кінці: *wie teuer es auch ist*. Відривати *teuer* від *wie* не можна."
+    },
+    {
+      "id": "concessive-connectors-9",
+      "type": "choice",
+      "q": "Egal, ___ anruft, ich gehe heute nicht ans Telefon.",
+      "options": [
+        "wer",
+        "dass",
+        "jemand",
+        "was"
+      ],
+      "answer": 0,
+      "why": "«Хоч би хто дзвонив» — *egal, wer*: *wer* є підметом дієслова *anruft*. Після *egal* потрібне питальне слово, а *was* питає про річ, вона не телефонує."
+    },
+    {
+      "id": "concessive-connectors-10",
+      "type": "choice",
+      "q": "«Хоч би що він не казав, я йому не вірю.» Як це німецькою?",
+      "options": [
+        "Was er auch sagt, ich glaube ihm nicht.",
+        "Was er auch nicht sagt, ich glaube ihm nicht.",
+        "Was er auch sagt, glaube ich ihm nicht.",
+        "Obwohl was er sagt, ich glaube ihm nicht."
+      ],
+      "answer": 0,
+      "why": "Українське «не казав» тут не заперечення, тому в підрядному немає *nicht*. Після *was … auch* головне речення починається з підмета: *ich glaube*."
+    },
+    {
+      "id": "concessive-connectors-11",
+      "type": "choice",
+      "q": "Auch wenn die Arbeit anstrengend ist, ___.",
+      "options": [
+        "macht sie mir Spaß",
+        "aber sie macht mir Spaß",
+        "sie mir Spaß macht",
+        "aber macht sie mir Spaß"
+      ],
+      "answer": 0,
+      "why": "Після підрядного з *auch wenn* одразу стоїть дієслово: *macht sie*. *aber* зайве, як і після *obwohl*."
+    },
+    {
+      "id": "concessive-connectors-12",
+      "type": "choice",
+      "q": "Wir haben verloren, ___ haben wir zwei Tore geschossen.",
+      "options": [
+        "immerhin",
+        "obwohl",
+        "auch wenn",
+        "wie"
+      ],
+      "answer": 0,
+      "why": "«Принаймні» — є й щось добре: *immerhin*, прислівник, після якого одразу дієслово. *obwohl* і *auch wenn* потребували б *haben* у кінці."
+    },
+    {
+      "id": "concessive-connectors-13",
+      "type": "choice",
+      "q": "Obgleich er krank war, kam er zur Sitzung. Що означає *obgleich*?",
+      "options": [
+        "хоча",
+        "тому що",
+        "навіть якби",
+        "щойно"
+      ],
+      "answer": 0,
+      "why": "*obgleich* — книжний відповідник *obwohl*: «хоча він був хворий». Конструкція та сама, дієслово *war* у кінці."
+    },
+    {
+      "id": "concessive-connectors-14",
+      "type": "fill",
+      "q": "Auch ___ es schon spät ist, müssen wir noch aufräumen.",
+      "answer": [
+        "wenn"
+      ],
+      "hint": "(хоч і)",
+      "why": "«Навіть якщо, хоч і» — *auch wenn*; дієслово *ist* стоїть у кінці."
+    },
+    {
+      "id": "concessive-connectors-15",
+      "type": "fill",
+      "q": "Selbst wenn man mir viel Geld ___ (geben), würde ich das nicht machen.",
+      "answer": [
+        "gäbe",
+        "geben würde"
+      ],
+      "hint": "(Konjunktiv II)",
+      "why": "Уявний випадок — Konjunktiv II: *gäbe* або *geben würde*. У головній частині теж *würde*."
+    },
+    {
+      "id": "concessive-connectors-16",
+      "type": "fill",
+      "q": "Wie schwer die Prüfung ___ ist, du schaffst das!",
+      "answer": [
+        "auch",
+        "auch immer"
+      ],
+      "hint": "(хоч би як)",
+      "why": "«Хоч би яким важким був іспит» — *wie schwer … auch*. Можна підсилити: *auch immer*."
+    },
+    {
+      "id": "concessive-connectors-17",
+      "type": "fill",
+      "q": "Egal, ___ du wohnst, wir besuchen dich.",
+      "answer": [
+        "wo"
+      ],
+      "hint": "(де)",
+      "why": "Після *egal* ставимо питальне слово: «де» — *wo*. *auch* у цій будові не потрібне."
+    },
+    {
+      "id": "concessive-connectors-18",
+      "type": "fill",
+      "q": "Sie war stark erkältet, ___ ging sie ins Büro.",
+      "answer": [
+        "dennoch",
+        "trotzdem",
+        "trotz allem"
+      ],
+      "hint": "(попри це)",
+      "why": "Одразу далі дієслово *ging*, отже, прислівник: письмове *dennoch* або звичайне *trotzdem*. *obwohl* стояло б при застуді."
+    },
+    {
+      "id": "concessive-connectors-19",
+      "type": "fill",
+      "q": "Trotz ___ (alles) bleibt er optimistisch.",
+      "answer": [
+        "allem"
+      ],
+      "why": "Сталий вислів — *trotz allem*, з Dativ: *alles* → *allem*. «Попри все»."
+    },
+    {
+      "id": "concessive-connectors-20",
+      "type": "fill",
+      "q": "Was auch ___ passiert, ruf mich sofort an!",
+      "answer": [
+        "immer"
+      ],
+      "hint": "(хоч би що)",
+      "why": "*was auch immer* — «хоч би що». *immer* підсилює вислів і стоїть одразу після *auch*."
+    },
+    {
+      "id": "concessive-connectors-21",
+      "type": "fill",
+      "q": "Egal, wie teuer das Ticket ist, ich ___ (kaufen) es.",
+      "answer": [
+        "kaufe"
+      ],
+      "why": "Після *egal, wie …* головне речення починається з підмета, далі дієслово: *ich kaufe es*."
+    },
+    {
+      "id": "concessive-connectors-22",
+      "type": "order",
+      "words": [
+        "Selbst",
+        "wenn",
+        "es",
+        "regnet",
+        "gehen",
+        "wir",
+        "raus"
+      ],
+      "answer": [
+        "Selbst wenn es regnet, gehen wir raus",
+        "Wir gehen raus, selbst wenn es regnet"
+      ],
+      "hint": "Навіть якщо піде дощ, ми вийдемо надвір.",
+      "why": "Після *selbst wenn* дієслово в кінці. Якщо підрядне перше, головне починається з *gehen*."
+    },
+    {
+      "id": "concessive-connectors-23",
+      "type": "order",
+      "words": [
+        "Egal",
+        "was",
+        "du",
+        "sagst",
+        "ich",
+        "komme",
+        "mit"
+      ],
+      "answer": [
+        "Egal, was du sagst, ich komme mit",
+        "Ich komme mit, egal, was du sagst"
+      ],
+      "hint": "Байдуже, що ти скажеш, я йду з вами.",
+      "why": "Після *egal, was …* перестановки немає: *ich komme mit*, а не *komme ich mit*."
+    },
+    {
+      "id": "concessive-connectors-24",
+      "type": "order",
+      "words": [
+        "Wie",
+        "müde",
+        "er",
+        "auch",
+        "ist",
+        "er",
+        "hilft",
+        "uns"
+      ],
+      "answer": [
+        "Wie müde er auch ist, er hilft uns",
+        "Er hilft uns, wie müde er auch ist"
+      ],
+      "hint": "Хоч би яким втомленим він був, він нам допомагає.",
+      "why": "*müde* стоїть одразу після *wie*, *ist* — у кінці. Головне речення починається з підмета *er*."
+    },
+    {
+      "id": "concessive-connectors-25",
+      "type": "order",
+      "words": [
+        "Es",
+        "war",
+        "teuer",
+        "dennoch",
+        "haben",
+        "wir",
+        "es",
+        "gekauft"
+      ],
+      "answer": [
+        "Es war teuer, dennoch haben wir es gekauft",
+        "Es war teuer, wir haben es dennoch gekauft"
+      ],
+      "hint": "Це було дорого, проте ми це купили.",
+      "why": "*dennoch* займає перше місце, тому далі *haben*; у середині речення воно стоїть після *es*."
+    }
+  ]
+}

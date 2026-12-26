@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "id": "indirect-speech-text-1",
+      "type": "choice",
+      "q": "„Haben Sie Zeit?“ → Die Journalistin fragte den Minister, ___.",
+      "options": [
+        "ob er Zeit habe",
+        "dass er Zeit habe",
+        "ob dass er Zeit habe",
+        "ob habe er Zeit"
+      ],
+      "answer": 0,
+      "why": "Питання без питального слова вводить лише *ob*, дієслово — в кінці. *dass* вводить твердження, а не питання, і разом із *ob* не стоїть."
+    },
+    {
+      "id": "indirect-speech-text-2",
+      "type": "choice",
+      "q": "„Wann beginnt der Umbau?“ → Ein Bürger wollte wissen, ___.",
+      "options": [
+        "wann der Umbau beginne",
+        "wann beginne der Umbau",
+        "ob wann der Umbau beginne",
+        "wann dass der Umbau beginne"
+      ],
+      "answer": 0,
+      "why": "Питальне слово *wann* саме вводить підрядне, дієслово *beginne* — в кінці. *ob* і *dass* поруч із ним зайві."
+    },
+    {
+      "id": "indirect-speech-text-3",
+      "type": "choice",
+      "q": "„Warten Sie bitte!“ → Der Arzt sagte der Patientin, sie ___ warten.",
+      "options": [
+        "solle",
+        "wolle",
+        "dürfe",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "Прохання переказуємо через *sollen*: «щоб вона почекала» — *sie solle warten*. *wolle* — її бажання, *dürfe* — дозвіл, *habe* з простим інфінітивом не поєднується."
+    },
+    {
+      "id": "indirect-speech-text-4",
+      "type": "choice",
+      "q": "„Bitte setzen Sie sich.“ → Der Direktor bat den Gast, er ___ sich setzen.",
+      "options": [
+        "möge",
+        "mag",
+        "mochte",
+        "möget"
+      ],
+      "answer": 0,
+      "why": "Офіційне ввічливе прохання в переказі — *er möge* + інфінітив. *mag* і *mochte* означали б «любить, любив», *möget* — форма для *ihr*."
+    },
+    {
+      "id": "indirect-speech-text-5",
+      "type": "choice",
+      "q": "„Ich habe keine Zeit.“ → Der Trainer sagte gestern, ___.",
+      "options": [
+        "er habe keine Zeit",
+        "er habe keine Zeit gehabt",
+        "er werde keine Zeit haben",
+        "er haben keine Zeit"
+      ],
+      "answer": 0,
+      "why": "Час залежить від прямої мови: там Präsens, тому *er habe*. Минуле *sagte* нічого не змінює; *habe gehabt* відповідало б словам *Ich hatte keine Zeit*."
+    },
+    {
+      "id": "indirect-speech-text-6",
+      "type": "choice",
+      "q": "„Ich habe den Vertrag unterschrieben.“ → Der Spieler erklärte, ___.",
+      "options": [
+        "er habe den Vertrag unterschrieben",
+        "er unterschreibe den Vertrag",
+        "er werde den Vertrag unterschreiben",
+        "er sei den Vertrag unterschrieben"
+      ],
+      "answer": 0,
+      "why": "У прямій мові — минуле, тому *habe* + Partizip II. *unterschreibe* означало б «підписує», *werde unterschreiben* — «підпише», а *unterschreiben* бере *haben*, не *sein*."
+    },
+    {
+      "id": "indirect-speech-text-7",
+      "type": "choice",
+      "q": "Laut ___ wird die Schule im Sommer renoviert.",
+      "options": [
+        "einem Zeitungsbericht",
+        "einen Zeitungsbericht",
+        "ein Zeitungsbericht",
+        "dass die Zeitung schreibt"
+      ],
+      "answer": 0,
+      "why": "Після *laut* — Dativ (або Genitiv): *laut einem Zeitungsbericht*. *einen* — Akkusativ, *ein* — Nominativ, а підрядного речення *laut* не вводить."
+    },
+    {
+      "id": "indirect-speech-text-8",
+      "type": "choice",
+      "q": "___ zufolge steigen die Mieten weiter.",
+      "options": [
+        "Einer Studie",
+        "Eine Studie",
+        "Laut einer Studie",
+        "Dass eine Studie"
+      ],
+      "answer": 0,
+      "why": "*zufolge* стоїть після іменника в Dativ: *einer Studie zufolge*. *eine Studie* — Nominativ, а *laut* і *zufolge* означають те саме, тому разом їх не вживаємо."
+    },
+    {
+      "id": "indirect-speech-text-9",
+      "type": "choice",
+      "q": "___ der Polizei wurde niemand verletzt.",
+      "options": [
+        "Nach Angaben",
+        "Angeblich",
+        "So",
+        "Dass"
+      ],
+      "answer": 0,
+      "why": "«За даними поліції» — *nach Angaben* + Genitiv *der Polizei*. *angeblich* — прислівник і не керує іменником, після *so* іменник стоїть у Nominativ і вислів іде після цитати."
+    },
+    {
+      "id": "indirect-speech-text-10",
+      "type": "choice",
+      "q": "„Der Umbau dauert bis Mai“, ___ der Sprecher.",
+      "options": [
+        "so",
+        "laut",
+        "zufolge",
+        "nach"
+      ],
+      "answer": 0,
+      "why": "Після цитати коротко називаємо мовця: *so der Sprecher* (Nominativ), «каже речник». *laut* і *nach* потребують Dativ *dem Sprecher*, *zufolge* стоїть після іменника."
+    },
+    {
+      "id": "indirect-speech-text-11",
+      "type": "choice",
+      "q": "Що зайве в реченні «Laut dem Bericht sei der Umsatz angeblich gestiegen»?",
+      "options": [
+        "Чужі слова позначено тричі: досить laut і звичайного ist.",
+        "Нічого: після laut завжди потрібен Konjunktiv I.",
+        "Dem: після laut має стояти Akkusativ.",
+        "Gestiegen: після sei потрібен інфінітив."
+      ],
+      "answer": 0,
+      "why": "*Laut dem Bericht* вже називає джерело, тому далі — Indikativ: *Laut dem Bericht ist der Umsatz gestiegen*. *sei* й *angeblich* лише повторюють той самий знак."
+    },
+    {
+      "id": "indirect-speech-text-12",
+      "type": "choice",
+      "q": "Die Ministerin sagte, die Lage sei ernst. Man ___ jetzt schnell handeln.",
+      "options": [
+        "müsse",
+        "müssen",
+        "müsst",
+        "gemusst"
+      ],
+      "answer": 0,
+      "why": "Друге речення — досі слова міністерки, тож Konjunktiv I триває: *man müsse*. *müssen* — множина, *müsst* — форма для *ihr*."
+    },
+    {
+      "id": "indirect-speech-text-13",
+      "type": "choice",
+      "q": "Im Mai lese ich eine alte E-Mail vom 3. März: „Wir liefern morgen.“ → Die Firma schrieb am 3. März, sie liefere ___.",
+      "options": [
+        "am nächsten Tag",
+        "morgen",
+        "am Tag zuvor",
+        "gestern"
+      ],
+      "answer": 0,
+      "why": "Їхнє «завтра» було 4 березня, отже, для вас це *am nächsten Tag*. *morgen* означало б завтра від сьогоднішнього дня, а *am Tag zuvor* — день раніше."
+    },
+    {
+      "id": "indirect-speech-text-14",
+      "type": "choice",
+      "q": "„Rufen Sie mich nicht mehr an!“ → Frau Klein sagte dem Verkäufer, er ___.",
+      "options": [
+        "solle sie nicht mehr anrufen",
+        "solle mich nicht mehr anrufen",
+        "sie nicht mehr anrufen solle",
+        "rufe sie nicht mehr an"
+      ],
+      "answer": 0,
+      "why": "Наказ — *solle*, а *mich* (фрау Кляйн) стає *sie*. Без *dass* дієслово стоїть на другому місці, тому *sie nicht mehr anrufen solle* не підходить; *er rufe an* — це твердження, а не наказ."
+    },
+    {
+      "id": "indirect-speech-text-15",
+      "type": "fill",
+      "q": "„Kommt der Chef auch?“ → Sie fragte, ___ der Chef auch komme.",
+      "answer": [
+        "ob"
+      ],
+      "why": "Питального слова немає, тому «чи» — *ob*, а дієслово *komme* стоїть у кінці."
+    },
+    {
+      "id": "indirect-speech-text-16",
+      "type": "fill",
+      "q": "„Öffnen Sie bitte das Fenster!“ → Er sagte, ich ___ das Fenster öffnen.",
+      "answer": [
+        "solle",
+        "soll",
+        "sollte"
+      ],
+      "hint": "(sollen)",
+      "why": "Наказ чи прохання — *sollen*. У письмовому переказі *ich solle* або *sollte*, у розмові *ich soll*."
+    },
+    {
+      "id": "indirect-speech-text-17",
+      "type": "fill",
+      "q": "„Wer hat angerufen?“ → Sie wollte wissen, ___ angerufen habe.",
+      "answer": [
+        "wer"
+      ],
+      "why": "Питальне слово лишається тим самим: *wer*. *ob* потрібне лише там, де питального слова немає."
+    },
+    {
+      "id": "indirect-speech-text-18",
+      "type": "fill",
+      "q": "Dem Wetterbericht ___ regnet es am Wochenende.",
+      "answer": [
+        "zufolge"
+      ],
+      "hint": "(згідно з; слово на z-)",
+      "why": "*zufolge* стоїть після іменника в Dativ: *dem Wetterbericht zufolge*. *laut* стояло б перед ним."
+    },
+    {
+      "id": "indirect-speech-text-19",
+      "type": "fill",
+      "q": "___ Angaben der Firma arbeiten dort zweihundert Menschen.",
+      "answer": [
+        "Nach",
+        "Laut",
+        "Gemäß"
+      ],
+      "hint": "(за даними)",
+      "why": "«За даними фірми» — *nach Angaben* + Genitiv; так само правильно *laut Angaben* чи *gemäß Angaben*. Дієслово *arbeiten* — в Indikativ, бо джерело вже назване."
+    },
+    {
+      "id": "indirect-speech-text-20",
+      "type": "fill",
+      "q": "Die Zeugin sagte, sie habe das Auto gesehen. Es ___ sehr schnell gefahren.",
+      "answer": [
+        "sei"
+      ],
+      "hint": "(sein; Konjunktiv I)",
+      "why": "Це досі слова свідка, тому Konjunktiv I триває й без нового *sagte*. *fahren* має Perfekt із *sein*: *es sei gefahren*."
+    },
+    {
+      "id": "indirect-speech-text-21",
+      "type": "fill",
+      "q": "„Ich werde die Firma verlassen.“ → Der Chef teilte mit, er ___ die Firma verlassen.",
+      "answer": [
+        "werde"
+      ],
+      "hint": "(werden; Konjunktiv I)",
+      "why": "У прямій мові — майбутнє, тож *er werde* + інфінітив. Після *teilte mit* час не зсувається."
+    },
+    {
+      "id": "indirect-speech-text-22",
+      "type": "order",
+      "words": [
+        "Sie",
+        "fragte",
+        "ihn",
+        "ob",
+        "er",
+        "Zeit",
+        "habe"
+      ],
+      "answer": [
+        "Sie fragte ihn, ob er Zeit habe"
+      ],
+      "hint": "Вона спитала його, чи має він час.",
+      "why": "Непряме питання: *ob*, підмет, а дієслово *habe* — останнє."
+    },
+    {
+      "id": "indirect-speech-text-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "sagte",
+        "ihr",
+        "sie",
+        "solle",
+        "kurz",
+        "warten"
+      ],
+      "answer": [
+        "Er sagte ihr, sie solle kurz warten",
+        "Sie solle kurz warten, sagte er ihr"
+      ],
+      "hint": "Він сказав їй, щоб вона трохи почекала.",
+      "why": "Прохання — *sie solle* + інфінітив. Без *dass* дієслово *solle* стоїть на другому місці."
+    },
+    {
+      "id": "indirect-speech-text-24",
+      "type": "order",
+      "words": [
+        "Dem",
+        "Bericht",
+        "zufolge",
+        "sinken",
+        "die",
+        "Preise"
+      ],
+      "answer": [
+        "Dem Bericht zufolge sinken die Preise",
+        "Die Preise sinken dem Bericht zufolge"
+      ],
+      "hint": "Згідно зі звітом, ціни падають.",
+      "why": "*zufolge* стоїть після іменника в Dativ. Увесь вислів займає перше місце, тому далі — дієслово *sinken*."
+    },
+    {
+      "id": "indirect-speech-text-25",
+      "type": "order",
+      "words": [
+        "Ein",
+        "Kunde",
+        "fragte",
+        "warum",
+        "der",
+        "Laden",
+        "geschlossen",
+        "sei"
+      ],
+      "answer": [
+        "Ein Kunde fragte, warum der Laden geschlossen sei"
+      ],
+      "hint": "Один клієнт спитав, чому крамниця зачинена.",
+      "why": "*warum* вводить непряме питання, тому відмінюване дієслово *sei* стоїть у кінці."
+    }
+  ]
+}

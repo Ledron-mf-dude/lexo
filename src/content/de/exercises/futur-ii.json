@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "futur-ii-1",
+      "type": "choice",
+      "q": "Tom ist nicht da. Er wird wohl den Zug ___.",
+      "options": [
+        "verpasst haben",
+        "verpasst",
+        "haben verpasst",
+        "verpasst hat"
+      ],
+      "answer": 0,
+      "why": "Припущення про минуле — Futur II: *wird* + Partizip II + *haben*. Без *haben* форма неповна, а *hat* після *wird* неможливе."
+    },
+    {
+      "id": "futur-ii-2",
+      "type": "choice",
+      "q": "Ihr Mantel ist weg. Sie wird schon nach Hause gegangen ___.",
+      "options": [
+        "sein",
+        "haben",
+        "werden",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "*sie ist gegangen* → *sie wird gegangen sein*. *haben* не поєднується з *gehen*, а в кінці має бути інфінітив, тож *ist* не підходить."
+    },
+    {
+      "id": "futur-ii-3",
+      "type": "choice",
+      "q": "Що означає «Er wird wohl geschlafen haben»?",
+      "options": [
+        "Він, мабуть, спав.",
+        "Він, мабуть, спить.",
+        "Він скоро спатиме.",
+        "Він поспав би."
+      ],
+      "answer": 0,
+      "why": "*geschlafen haben* показує завершене: припущення про минуле. «Мабуть, спить» — *Er wird wohl schlafen*, «поспав би» — *Er würde schlafen*."
+    },
+    {
+      "id": "futur-ii-4",
+      "type": "choice",
+      "q": "Es ist Mitternacht. Lea geht nicht ans Telefon, sie wird jetzt ___.",
+      "options": [
+        "schlafen",
+        "geschlafen haben",
+        "geschlafen",
+        "zu schlafen"
+      ],
+      "answer": 0,
+      "why": "*jetzt* — припущення про теперішнє, тому Futur I: *wird schlafen*. *geschlafen haben* говорило б про минуле, а *zu* після *werden* не ставимо."
+    },
+    {
+      "id": "futur-ii-5",
+      "type": "choice",
+      "q": "Die Kinder sind heute sehr müde. Sie werden gestern zu spät ins Bett ___.",
+      "options": [
+        "gegangen sein",
+        "gehen",
+        "gegangen haben",
+        "gehen sein"
+      ],
+      "answer": 0,
+      "why": "*gestern* — минуле, отже, Futur II: *gegangen sein*. *werden gehen* говорить про майбутнє, а *gehen* бере *sein*, не *haben*."
+    },
+    {
+      "id": "futur-ii-6",
+      "type": "choice",
+      "q": "Bis nächsten Freitag ___ ich den Bericht geschrieben haben.",
+      "options": [
+        "werde",
+        "bin",
+        "wurde",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "Дія завершиться до строку: *werde … geschrieben haben*. *habe* стояло б без другого *haben* (*Bis Freitag habe ich ihn geschrieben*), *wurde* — Präteritum."
+    },
+    {
+      "id": "futur-ii-7",
+      "type": "choice",
+      "q": "У якому реченні є Futur II?",
+      "options": [
+        "Er wird das Haus verkauft haben.",
+        "Das Haus wird verkauft werden.",
+        "Er würde das Haus verkaufen.",
+        "Das Haus ist verkauft worden."
+      ],
+      "answer": 0,
+      "why": "Futur II — *wird* + Partizip II + *haben / sein*. *wird verkauft werden* — пасив у Futur I, *würde verkaufen* — Konjunktiv II, *ist verkauft worden* — пасив у Perfekt."
+    },
+    {
+      "id": "futur-ii-8",
+      "type": "choice",
+      "q": "Ich nehme an, dass er den Schlüssel ___.",
+      "options": [
+        "verloren haben wird",
+        "wird verloren haben",
+        "verloren wird haben",
+        "haben verloren wird"
+      ],
+      "answer": 0,
+      "why": "У підрядному з *dass* відмінюване *wird* — останнє, після *verloren haben*. *wird verloren haben* — порядок головного речення."
+    },
+    {
+      "id": "futur-ii-9",
+      "type": "choice",
+      "q": "Er wird den Schlüssel wohl verloren haben. Яке речення означає те саме?",
+      "options": [
+        "Er hat den Schlüssel wahrscheinlich verloren.",
+        "Er verliert den Schlüssel bestimmt bald.",
+        "Er hätte den Schlüssel fast verloren.",
+        "Er musste den Schlüssel verlieren."
+      ],
+      "answer": 0,
+      "why": "Futur II + *wohl* — припущення про минуле, те саме, що Perfekt + *wahrscheinlich*. *hätte fast verloren* означає, що ключ не загублено."
+    },
+    {
+      "id": "futur-ii-10",
+      "type": "choice",
+      "q": "«Завтра я напишу тобі листа» (звичайний намір, без строку). Як сказати?",
+      "options": [
+        "Morgen schreibe ich dir einen Brief.",
+        "Morgen werde ich dir einen Brief geschrieben haben.",
+        "Morgen würde ich dir einen Brief geschrieben.",
+        "Morgen habe ich dir einen Brief schreiben."
+      ],
+      "answer": 0,
+      "why": "Для наміру досить Präsens із *morgen*. Українське доконане «напишу» ще не означає Futur II: *werde geschrieben haben* підкреслює, що до певного моменту все вже буде позаду."
+    },
+    {
+      "id": "futur-ii-11",
+      "type": "choice",
+      "q": "Як у розмові сказати «До п'ятниці я вже відремонтую велосипед»?",
+      "options": [
+        "Bis Freitag habe ich das Rad repariert.",
+        "Bis Freitag hatte ich das Rad repariert.",
+        "Bis Freitag werde ich das Rad repariert.",
+        "Bis Freitag wird das Rad repariert haben."
+      ],
+      "answer": 0,
+      "why": "У розмові замість Futur II уживають Perfekt: *habe … repariert*. *hatte* — минуле, у *werde … repariert* бракує *haben*, а в останньому реченні велосипед сам щось ремонтує."
+    },
+    {
+      "id": "futur-ii-12",
+      "type": "choice",
+      "q": "Die Straße ist ganz nass. Es wird in der Nacht wohl ___.",
+      "options": [
+        "geregnet haben",
+        "geregnet sein",
+        "regnen haben",
+        "geregnet"
+      ],
+      "answer": 0,
+      "why": "*es hat geregnet* → *es wird geregnet haben*. *regnen* бере *haben*, перед ним стоїть Partizip II, а не інфінітив."
+    },
+    {
+      "id": "futur-ii-13",
+      "type": "choice",
+      "q": "In fünf Jahren ___ wir alle Schulden bezahlt haben.",
+      "options": [
+        "werden",
+        "sind",
+        "wurden",
+        "hatten"
+      ],
+      "answer": 0,
+      "why": "Момент у майбутньому, до якого все буде позаду: *werden … bezahlt haben*. *wurden* — Präteritum, *sind* і *hatten* з *bezahlt haben* не поєднуються."
+    },
+    {
+      "id": "futur-ii-14",
+      "type": "fill",
+      "q": "Du ___ (werden) das wohl falsch verstanden haben.",
+      "answer": [
+        "wirst"
+      ],
+      "why": "Відмінюємо лише *werden*: *du wirst*. *verstanden haben* лишається незмінним."
+    },
+    {
+      "id": "futur-ii-15",
+      "type": "fill",
+      "q": "Er ist in Köln statt in Bonn. Er wird wohl den falschen Zug genommen ___.",
+      "answer": [
+        "haben"
+      ],
+      "why": "*er hat genommen* → *er wird genommen haben*: *nehmen* має додаток і бере *haben*."
+    },
+    {
+      "id": "futur-ii-16",
+      "type": "fill",
+      "q": "Es ist schon neun. Die Gäste werden inzwischen angekommen ___.",
+      "answer": [
+        "sein"
+      ],
+      "why": "*sie sind angekommen* → *sie werden angekommen sein*: *ankommen* бере *sein*."
+    },
+    {
+      "id": "futur-ii-17",
+      "type": "fill",
+      "q": "Lea lacht und tanzt. Sie wird die Prüfung ___ (bestehen) haben.",
+      "answer": [
+        "bestanden"
+      ],
+      "why": "Перед *haben* стоїть Partizip II: *bestehen* → *bestanden*, без *ge-*, бо *be-* не відокремлюється."
+    },
+    {
+      "id": "futur-ii-18",
+      "type": "fill",
+      "q": "Ich nehme an, dass der Chef die E-Mail schon gelesen haben ___ (werden).",
+      "answer": [
+        "wird"
+      ],
+      "why": "Після *dass* відмінюване *wird* іде в самий кінець, після *gelesen haben*."
+    },
+    {
+      "id": "futur-ii-19",
+      "type": "fill",
+      "q": "Bis Ende Juni werden wir das Projekt ___ (abschließen) haben.",
+      "answer": [
+        "abgeschlossen"
+      ],
+      "why": "Futur II: Partizip II + *haben*. *abschließen* відокремлюване, тому *-ge-* стоїть усередині: *abgeschlossen*."
+    },
+    {
+      "id": "futur-ii-20",
+      "type": "fill",
+      "q": "Tom antwortet nicht. Er ___ noch schlafen.",
+      "answer": [
+        "wird"
+      ],
+      "hint": "(werden; мабуть, зараз)",
+      "why": "Припущення про зараз — Futur I: *wird schlafen*. Простий інфінітив у кінці показує, що це не Futur II."
+    },
+    {
+      "id": "futur-ii-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "wird",
+        "den",
+        "Bus",
+        "verpasst",
+        "haben"
+      ],
+      "answer": [
+        "Er wird den Bus verpasst haben",
+        "Den Bus wird er verpasst haben"
+      ],
+      "hint": "Він, мабуть, запізнився на автобус.",
+      "why": "*wird* — на другому місці, у кінці Partizip II і *haben*."
+    },
+    {
+      "id": "futur-ii-22",
+      "type": "order",
+      "words": [
+        "Sie",
+        "werden",
+        "wohl",
+        "schon",
+        "abgefahren",
+        "sein"
+      ],
+      "answer": [
+        "Sie werden wohl schon abgefahren sein"
+      ],
+      "hint": "Вони, мабуть, уже поїхали.",
+      "why": "*abfahren* бере *sein*: *abgefahren sein* у кінці. *wohl schon* стоїть у середині, після *werden*."
+    },
+    {
+      "id": "futur-ii-23",
+      "type": "order",
+      "words": [
+        "Bis",
+        "morgen",
+        "wirst",
+        "du",
+        "alles",
+        "vergessen",
+        "haben"
+      ],
+      "answer": [
+        "Bis morgen wirst du alles vergessen haben",
+        "Du wirst bis morgen alles vergessen haben",
+        "Du wirst alles bis morgen vergessen haben"
+      ],
+      "hint": "До завтра ти вже все забудеш.",
+      "why": "Є строк *bis morgen*, до якого дія завершиться: *wirst … vergessen haben*. Якщо строк на початку, далі йде дієслово."
+    },
+    {
+      "id": "futur-ii-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "denke",
+        "dass",
+        "er",
+        "nichts",
+        "gemerkt",
+        "haben",
+        "wird"
+      ],
+      "answer": [
+        "Ich denke, dass er nichts gemerkt haben wird"
+      ],
+      "hint": "Думаю, він нічого не помітив.",
+      "why": "У підрядному порядок такий: *gemerkt haben wird*, відмінюване дієслово — останнє."
+    }
+  ]
+}
