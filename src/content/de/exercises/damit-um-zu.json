@@ -1,0 +1,334 @@
+{
+  "questions": [
+    {
+      "id": "damit-um-zu-1",
+      "type": "choice",
+      "q": "Ich mache das Licht an, ___ du besser lesen kannst.",
+      "options": [
+        "damit",
+        "um",
+        "zum",
+        "für"
+      ],
+      "answer": 0,
+      "why": "Мета, але діють різні особи (*ich* і *du*), тому *damit* + підмет + дієслово в кінці. Після *um* не може стояти підмет, *zum* і *für* — прийменники."
+    },
+    {
+      "id": "damit-um-zu-2",
+      "type": "choice",
+      "q": "Wir sind leise, damit ___.",
+      "options": [
+        "das Baby schläft",
+        "schläft das Baby",
+        "das Baby zu schlafen",
+        "das Baby schlief"
+      ],
+      "answer": 0,
+      "why": "Після *damit* — підмет, а дієслово в кінці, у Präsens. *zu* належить до *um … zu*; минулий час *schlief* підказує українське «щоб спало»."
+    },
+    {
+      "id": "damit-um-zu-3",
+      "type": "choice",
+      "q": "Ich möchte, ___ du morgen pünktlich bist.",
+      "options": [
+        "dass",
+        "damit",
+        "um",
+        "zum"
+      ],
+      "answer": 0,
+      "why": "«Я хочу, щоб» — це бажання, а не мета, тому *dass*. *damit* відповідає на питання «навіщо?»."
+    },
+    {
+      "id": "damit-um-zu-4",
+      "type": "choice",
+      "q": "Sie lernt jeden Tag, ___ die Prüfung zu bestehen.",
+      "options": [
+        "um",
+        "damit",
+        "dass",
+        "zum"
+      ],
+      "answer": 0,
+      "why": "У кінці *zu bestehen*, підмета в другій частині немає: *um … zu*. Після *damit* було б *damit sie die Prüfung besteht*."
+    },
+    {
+      "id": "damit-um-zu-5",
+      "type": "choice",
+      "q": "Beeil dich, damit wir den Zug nicht ___!",
+      "options": [
+        "verpassen",
+        "verpassten",
+        "zu verpassen",
+        "verpasst"
+      ],
+      "answer": 0,
+      "why": "Після *damit* — Präsens, підмет *wir*: *verpassen*. Українське «щоб не запізнилися» має форму минулого часу, німецьке — ні; *zu* після *damit* немає."
+    },
+    {
+      "id": "damit-um-zu-6",
+      "type": "choice",
+      "q": "Damit die Blumen nicht trocken werden, ___ jeden Tag Wasser.",
+      "options": [
+        "gebe ich ihnen",
+        "ich gebe ihnen",
+        "ich ihnen gebe",
+        "geben ich ihnen"
+      ],
+      "answer": 0,
+      "why": "*damit*-речення займає перше місце, тому далі одразу дієслово: *gebe ich*. З *ich* дієслово має *-e*, а не *-en*."
+    },
+    {
+      "id": "damit-um-zu-7",
+      "type": "choice",
+      "q": "Ich brauche Ruhe ___ Lernen.",
+      "options": [
+        "zum",
+        "damit",
+        "um",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Перед дієсловом-іменником *das Lernen* стоїть *zum*: «для навчання». Після *damit* і *dass* потрібне ціле речення, після *um* — *zu lernen*."
+    },
+    {
+      "id": "damit-um-zu-8",
+      "type": "choice",
+      "q": "Ich stelle die Milch in den Kühlschrank, ___.",
+      "options": [
+        "damit sie frisch bleibt",
+        "um frisch zu bleiben",
+        "damit frisch bleiben",
+        "um sie frisch bleibt"
+      ],
+      "answer": 0,
+      "why": "Ставлю я, а свіжим лишається молоко: підмети різні, тому *damit sie…*. *um frisch zu bleiben* означало б, що свіжим лишаюся я."
+    },
+    {
+      "id": "damit-um-zu-9",
+      "type": "choice",
+      "q": "Hier ist der Schlüssel. ___ kannst du die Tür öffnen.",
+      "options": [
+        "Damit",
+        "Dass",
+        "Um",
+        "Weil"
+      ],
+      "answer": 0,
+      "why": "Дієслово *kannst* — на другому місці, отже це не сполучник, а *damit* = *mit dem Schlüssel*, «ним». Після *dass* і *weil* дієслово було б у кінці."
+    },
+    {
+      "id": "damit-um-zu-10",
+      "type": "choice",
+      "q": "Як сказати «Скажи Анні, щоб вона мені зателефонувала»?",
+      "options": [
+        "Sag Anna, dass sie mich anrufen soll.",
+        "Sag Anna, damit sie mich anruft.",
+        "Sag Anna, um mich anzurufen.",
+        "Sag Anna, dass sie mich soll anrufen."
+      ],
+      "answer": 0,
+      "why": "Передаємо прохання: *dass* + *sollen*, яке стоїть у кінці. *damit* і *um … zu* називають мету, а не прохання."
+    },
+    {
+      "id": "damit-um-zu-11",
+      "type": "choice",
+      "q": "У якому реченні «щоб» можна передати через um … zu?",
+      "options": [
+        "Я вчуся, щоб скласти іспит.",
+        "Я допомагаю тобі, щоб ти склав іспит.",
+        "Я хочу, щоб ти склав іспит.",
+        "Скажи йому, щоб він склав іспит."
+      ],
+      "answer": 0,
+      "why": "*um … zu* — це мета, і діє та сама особа: *Ich lerne, um die Prüfung zu bestehen.* Коли діє інша особа — *damit*, після «хочу» і «скажи» — *dass*."
+    },
+    {
+      "id": "damit-um-zu-12",
+      "type": "choice",
+      "q": "Ich schreibe alles auf, damit ___ nichts vergesse.",
+      "options": [
+        "ich",
+        "um ich",
+        "zu",
+        "mich"
+      ],
+      "answer": 0,
+      "why": "Після *damit* підмет обов'язковий, навіть якщо він той самий: *damit ich nichts vergesse*. Без підмета — лише *um nichts zu vergessen*."
+    },
+    {
+      "id": "damit-um-zu-13",
+      "type": "choice",
+      "q": "Ich habe dir eine Karte gekauft, damit du den Weg ___.",
+      "options": [
+        "findest",
+        "gefunden",
+        "zu finden",
+        "finden"
+      ],
+      "answer": 0,
+      "why": "Після *damit du* — відмінювана форма в Präsens: *findest*. *zu finden* належить до *um … zu*, *gefunden* — Partizip II."
+    },
+    {
+      "id": "damit-um-zu-14",
+      "type": "fill",
+      "q": "Ich erkläre es noch einmal, damit jeder es ___ (verstehen).",
+      "answer": [
+        "versteht"
+      ],
+      "why": "Підмет *jeder* — однина: *versteht*. Präsens, хоч українською «щоб кожен зрозумів»."
+    },
+    {
+      "id": "damit-um-zu-15",
+      "type": "fill",
+      "q": "Er kocht heute, ___ seine Frau sich ausruhen kann.",
+      "answer": [
+        "damit"
+      ],
+      "why": "Готує він, а відпочиває дружина: підмети різні, дієслово *kann* у кінці — *damit*.",
+      "hint": "(щоб)"
+    },
+    {
+      "id": "damit-um-zu-16",
+      "type": "fill",
+      "q": "Er geht in den Park, ___ sich auszuruhen.",
+      "answer": [
+        "um"
+      ],
+      "why": "Діє та сама особа, у кінці інфінітив із *zu* — *um … zu*.",
+      "hint": "(щоб)"
+    },
+    {
+      "id": "damit-um-zu-17",
+      "type": "fill",
+      "q": "Ich ziehe eine Jacke an, damit ich nicht krank ___ (werden).",
+      "answer": [
+        "werde"
+      ],
+      "why": "Після *damit* — Präsens: *ich werde krank* → *damit ich nicht krank werde*."
+    },
+    {
+      "id": "damit-um-zu-18",
+      "type": "fill",
+      "q": "Meine Eltern möchten, ___ ich Arzt werde.",
+      "answer": [
+        "dass"
+      ],
+      "why": "Після *möchten* про іншу людину — *dass*: це бажання. *damit* називало б мету."
+    },
+    {
+      "id": "damit-um-zu-19",
+      "type": "fill",
+      "q": "Mach bitte die Tür zu, damit die Katze nicht ___ (weglaufen).",
+      "answer": [
+        "wegläuft"
+      ],
+      "why": "Підмет *die Katze*: *läuft*, а в кінці підрядного префікс пишеться разом: *wegläuft*."
+    },
+    {
+      "id": "damit-um-zu-20",
+      "type": "fill",
+      "q": "Wir fahren ans Meer, um am Strand ___ (liegen).",
+      "answer": [
+        "zu liegen"
+      ],
+      "why": "Після *um* у кінці стоїть *zu* + інфінітив: *zu liegen*."
+    },
+    {
+      "id": "damit-um-zu-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "helfe",
+        "dir",
+        "damit",
+        "du",
+        "schneller",
+        "fertig",
+        "bist"
+      ],
+      "answer": [
+        "Ich helfe dir, damit du schneller fertig bist",
+        "Damit du schneller fertig bist, helfe ich dir"
+      ],
+      "why": "Підмети різні — *damit*, а *bist* — у кінці. Якщо *damit*-речення перше, далі одразу *helfe ich*.",
+      "hint": "Я допомагаю тобі, щоб ти швидше впорався."
+    },
+    {
+      "id": "damit-um-zu-22",
+      "type": "order",
+      "words": [
+        "Damit",
+        "die",
+        "Kinder",
+        "schlafen",
+        "können",
+        "sind",
+        "wir",
+        "leise"
+      ],
+      "answer": [
+        "Damit die Kinder schlafen können, sind wir leise",
+        "Wir sind leise, damit die Kinder schlafen können"
+      ],
+      "why": "*können* — останнє в підрядному; після нього головне починається з *sind*.",
+      "hint": "Щоб діти могли спати, ми поводимося тихо."
+    },
+    {
+      "id": "damit-um-zu-23",
+      "type": "order",
+      "words": [
+        "Sprichst",
+        "du",
+        "langsam",
+        "damit",
+        "ich",
+        "dich",
+        "verstehe"
+      ],
+      "answer": [
+        "Sprichst du langsam, damit ich dich verstehe"
+      ],
+      "why": "Питання починається з *Sprichst*; після *damit* — підмет *ich*, а *verstehe* — у кінці.",
+      "hint": "Ти говориш повільно, щоб я тебе зрозумів?"
+    },
+    {
+      "id": "damit-um-zu-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "möchte",
+        "dass",
+        "du",
+        "mir",
+        "zuhörst"
+      ],
+      "answer": [
+        "Ich möchte, dass du mir zuhörst"
+      ],
+      "why": "Бажання про іншу людину — *dass*, дієслово *zuhörst* у кінці й разом.",
+      "hint": "Я хочу, щоб ти мене послухав."
+    },
+    {
+      "id": "damit-um-zu-25",
+      "type": "order",
+      "words": [
+        "Nimm",
+        "einen",
+        "Schirm",
+        "mit",
+        "damit",
+        "du",
+        "nicht",
+        "nass",
+        "wirst"
+      ],
+      "answer": [
+        "Nimm einen Schirm mit, damit du nicht nass wirst",
+        "Damit du nicht nass wirst, nimm einen Schirm mit"
+      ],
+      "why": "Наказ закінчується на *mit*; після *damit* — підмет *du*, а *wirst* — у кінці.",
+      "hint": "Візьми парасольку, щоб не змокнути."
+    }
+  ]
+}

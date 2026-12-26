@@ -1,0 +1,299 @@
+{
+  "questions": [
+    {
+      "id": "aendern-wechseln-1",
+      "type": "choice",
+      "q": "Ich habe meinen Plan ___: Wir fahren erst am Montag.",
+      "options": [
+        "geändert",
+        "umgetauscht",
+        "getauscht",
+        "umgezogen"
+      ],
+      "answer": 0,
+      "why": "План лишився, але став іншим — *ändern*. *tauschen* і *umtauschen* — про обмін на щось, *umziehen* — «переїхати»."
+    },
+    {
+      "id": "aendern-wechseln-2",
+      "type": "choice",
+      "q": "Kannst du mir zwanzig Euro ___? Ich brauche Münzen.",
+      "options": [
+        "wechseln",
+        "ändern",
+        "verändern",
+        "umziehen"
+      ],
+      "answer": 0,
+      "why": "«Розміняти гроші» — *wechseln*: замість купюри отримуємо інші гроші. *ändern* і *verändern* означали б, що ця купюра сама стає іншою."
+    },
+    {
+      "id": "aendern-wechseln-3",
+      "type": "choice",
+      "q": "Das Wetter ___ heute sehr schnell.",
+      "options": [
+        "ändert sich",
+        "ändert",
+        "ändert es",
+        "tauscht sich"
+      ],
+      "answer": 0,
+      "why": "Погода змінюється сама, тому потрібне *sich*: *ändert sich*. Без *sich* дієслово вимагає додатка (що саме змінює?), а *tauschen* — про обмін."
+    },
+    {
+      "id": "aendern-wechseln-4",
+      "type": "choice",
+      "q": "Der Pullover ist zu klein. Ich möchte ihn im Geschäft gegen einen größeren ___.",
+      "options": [
+        "umtauschen",
+        "ändern",
+        "verändern",
+        "umziehen"
+      ],
+      "answer": 0,
+      "why": "Повернути покупку й узяти іншу — *umtauschen gegen*. *ändern* означало б перешити цей самий светр і не поєднується з *gegen einen größeren*."
+    },
+    {
+      "id": "aendern-wechseln-5",
+      "type": "choice",
+      "q": "Der Reifen ist kaputt. Wir müssen ihn ___.",
+      "options": [
+        "wechseln",
+        "ändern",
+        "verändern",
+        "umziehen"
+      ],
+      "answer": 0,
+      "why": "Замість старої шини ставимо іншу — *wechseln*. *ändern* і *verändern* лишили б ту саму шину, лише інакшою."
+    },
+    {
+      "id": "aendern-wechseln-6",
+      "type": "choice",
+      "q": "Die Geburt ihres Kindes hat Annas Leben völlig ___.",
+      "options": [
+        "verändert",
+        "gewechselt",
+        "umgetauscht",
+        "getauscht"
+      ],
+      "answer": 0,
+      "why": "Глибока зміна життя — *verändern* (можна й *geändert*). *gewechselt* означало б «інше життя замість цього», а обміну тут немає."
+    },
+    {
+      "id": "aendern-wechseln-7",
+      "type": "choice",
+      "q": "Meine Tochter geht ab September in eine andere Schule. Sie ___ die Schule.",
+      "options": [
+        "wechselt",
+        "ändert",
+        "verändert",
+        "ändert sich"
+      ],
+      "answer": 0,
+      "why": "Інша школа замість старої — *wechseln*. *ändert* чи *verändert die Schule* означало б, що дочка робить іншою саму школу."
+    },
+    {
+      "id": "aendern-wechseln-8",
+      "type": "choice",
+      "q": "Wir haben uns zehn Jahre nicht gesehen, aber du hast ___ gar nicht verändert!",
+      "options": [
+        "dich",
+        "dir",
+        "sich",
+        "du"
+      ],
+      "answer": 0,
+      "why": "«Змінитися» — *sich verändern*, для *du* це Akkusativ *dich*. *dir* — Dativ, а *sich* — форма для *er, sie, Sie*."
+    },
+    {
+      "id": "aendern-wechseln-9",
+      "type": "choice",
+      "q": "Unsere Stadt ___ in den letzten Jahren sehr verändert.",
+      "options": [
+        "hat sich",
+        "hat",
+        "ist sich",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "Місто змінилося само: *sich verändern*, Perfekt із *haben*. *hat* без *sich* потребує додатка, а *sein* зі зворотним дієсловом не вживається."
+    },
+    {
+      "id": "aendern-wechseln-10",
+      "type": "choice",
+      "q": "Ich sitze am Fenster, du am Gang. Wollen wir die Plätze ___?",
+      "options": [
+        "tauschen",
+        "ändern",
+        "verändern",
+        "umziehen"
+      ],
+      "answer": 0,
+      "why": "Ти мені, я тобі — *tauschen*. *ändern* означало б зробити інакшими самі місця, а *umziehen* — «переїхати»."
+    },
+    {
+      "id": "aendern-wechseln-11",
+      "type": "choice",
+      "q": "Was bedeutet „Lukas hat die Arbeit gewechselt“?",
+      "options": [
+        "Lukas arbeitet jetzt bei einer anderen Firma.",
+        "Lukas arbeitet jetzt nicht mehr so viel.",
+        "Lukas hat einen Fehler in seiner Arbeit korrigiert.",
+        "Lukas hat keine Arbeit mehr."
+      ],
+      "answer": 0,
+      "why": "*Wechseln* — інше замість старого, отже нова робота. Виправити помилку — *ändern* або *korrigieren*."
+    },
+    {
+      "id": "aendern-wechseln-12",
+      "type": "choice",
+      "q": "Zuerst wollte Tom studieren, aber dann hat er seine Meinung ___.",
+      "options": [
+        "geändert",
+        "getauscht",
+        "umgetauscht",
+        "sich geändert"
+      ],
+      "answer": 0,
+      "why": "«Змінити думку» — *die Meinung ändern*. *sich* тут зайве, бо є додаток *seine Meinung*, а думку ні на що не обмінюють."
+    },
+    {
+      "id": "aendern-wechseln-13",
+      "type": "fill",
+      "q": "Der Text ist gut, aber du musst zwei Sätze ___.",
+      "answer": [
+        "ändern",
+        "verändern"
+      ],
+      "hint": "(ändern чи wechseln?)",
+      "why": "Текст лишається той самий, змінюємо лише щось у ньому: *ändern*. *Verändern* теж зрозуміле, але тут звучить рідше."
+    },
+    {
+      "id": "aendern-wechseln-14",
+      "type": "fill",
+      "q": "Mein Arzt hat nie Zeit für mich. Ich möchte den Arzt ___.",
+      "answer": [
+        "wechseln"
+      ],
+      "hint": "(ändern чи wechseln?)",
+      "why": "Хочу ходити до іншого лікаря — *wechseln*. *ändern* означало б зробити іншим самого лікаря."
+    },
+    {
+      "id": "aendern-wechseln-15",
+      "type": "fill",
+      "q": "Die Preise ändern ___ jeden Monat.",
+      "answer": [
+        "sich"
+      ],
+      "hint": "(змінюються)",
+      "why": "Ціни змінюються самі, тому *sich ändern*. Українське «-ся» тут відповідає слову *sich*."
+    },
+    {
+      "id": "aendern-wechseln-16",
+      "type": "fill",
+      "q": "Ich habe ___ in den letzten Jahren stark verändert.",
+      "answer": [
+        "mich"
+      ],
+      "hint": "(я змінився)",
+      "why": "«Я змінився» — *sich verändern*, для *ich* — *mich*."
+    },
+    {
+      "id": "aendern-wechseln-17",
+      "type": "fill",
+      "q": "Das Thema ist langweilig, reden wir über etwas anderes! ___ wir das Thema!",
+      "answer": [
+        "Wechseln"
+      ],
+      "hint": "(wechseln чи tauschen?)",
+      "why": "Інша тема замість цієї — *das Thema wechseln*. *Tauschen* означало б обмін між двома людьми."
+    },
+    {
+      "id": "aendern-wechseln-18",
+      "type": "fill",
+      "q": "Ich möchte die Schuhe ___ eine andere Größe umtauschen.",
+      "answer": [
+        "gegen"
+      ],
+      "hint": "(на інший розмір)",
+      "why": "«Обміняти на» — *umtauschen gegen* + Akkusativ. Українське «на» не перекладаємо словом *auf*."
+    },
+    {
+      "id": "aendern-wechseln-19",
+      "type": "fill",
+      "q": "Wir haben den Termin ___ (ändern): Er ist jetzt am Freitag.",
+      "answer": [
+        "geändert"
+      ],
+      "why": "*Ändern* — правильне дієслово: Partizip II *geändert* з *ge-* і *-t*. З додатком *den Termin* слово *sich* не потрібне."
+    },
+    {
+      "id": "aendern-wechseln-20",
+      "type": "order",
+      "words": [
+        "Wann",
+        "hast",
+        "du",
+        "deine",
+        "Meinung",
+        "geändert"
+      ],
+      "answer": [
+        "Wann hast du deine Meinung geändert"
+      ],
+      "hint": "Коли ти змінив свою думку?",
+      "why": "*Die Meinung ändern* — без *sich*. У Perfekt *geändert* стоїть у кінці."
+    },
+    {
+      "id": "aendern-wechseln-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "Wetter",
+        "ändert",
+        "sich",
+        "oft"
+      ],
+      "answer": [
+        "Das Wetter ändert sich oft",
+        "Oft ändert sich das Wetter",
+        "Oft ändert das Wetter sich"
+      ],
+      "hint": "Погода часто змінюється.",
+      "why": "*Sich* стоїть одразу після дієслова. Якщо на початку *oft*, підмет іде після дієслова."
+    },
+    {
+      "id": "aendern-wechseln-22",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "zehn",
+        "Euro",
+        "wechseln"
+      ],
+      "answer": [
+        "Kannst du mir zehn Euro wechseln"
+      ],
+      "hint": "Можеш розміняти мені десять євро?",
+      "why": "*Geld wechseln* — розміняти гроші. Інфінітив *wechseln* стоїть у кінці після модального *kannst*."
+    },
+    {
+      "id": "aendern-wechseln-23",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "die",
+        "Schule",
+        "gewechselt"
+      ],
+      "answer": [
+        "Warum hast du die Schule gewechselt"
+      ],
+      "hint": "Чому ти змінив школу?",
+      "why": "Інша школа замість старої — *wechseln*. Partizip II *gewechselt* стоїть у кінці."
+    }
+  ]
+}

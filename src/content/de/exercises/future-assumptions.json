@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "future-assumptions-1",
+      "type": "choice",
+      "q": "Tom geht nicht ans Telefon. Er wird wohl noch ___.",
+      "options": [
+        "schlafen",
+        "schläft",
+        "zu schlafen",
+        "geschlafen"
+      ],
+      "answer": 0,
+      "why": "Після *wird* стоїть інфінітив у кінці, без *zu*: *Er wird wohl noch schlafen* — мабуть, іще спить. *schläft* — друге відмінюване дієслово, *geschlafen* — Partizip II."
+    },
+    {
+      "id": "future-assumptions-2",
+      "type": "choice",
+      "q": "Wo ist Lea? — Sie wird wohl in der Küche ___.",
+      "options": [
+        "sein",
+        "ist",
+        "gewesen",
+        "zu sein"
+      ],
+      "answer": 0,
+      "why": "В українській «вона, мабуть, на кухні» дієслова немає, а німецькою після *wird* потрібен інфінітив *sein*. Форма *ist* з *wird* не поєднується."
+    },
+    {
+      "id": "future-assumptions-3",
+      "type": "choice",
+      "q": "Er wird wohl krank sein. Що це означає?",
+      "options": [
+        "Він, мабуть, хворий.",
+        "Він хоче захворіти.",
+        "Він точно хворий.",
+        "Він був хворий."
+      ],
+      "answer": 0,
+      "why": "*wird wohl* + інфінітив — припущення про теперішнє. «Хоче» — це *will*, «точно» — *bestimmt*, а минуле мало б іншу форму."
+    },
+    {
+      "id": "future-assumptions-4",
+      "type": "choice",
+      "q": "Ich glaube, dass er morgen ___.",
+      "options": [
+        "kommen wird",
+        "wird kommen",
+        "kommen werden",
+        "kommt wird"
+      ],
+      "answer": 0,
+      "why": "У підрядному з *dass* відмінюване *wird* — останнє, після інфінітива. *wird kommen* — порядок головного речення, *werden* не узгоджується з *er*."
+    },
+    {
+      "id": "future-assumptions-5",
+      "type": "choice",
+      "q": "Am Samstag werde ich leider ___.",
+      "options": [
+        "arbeiten müssen",
+        "müssen arbeiten",
+        "arbeiten muss",
+        "zu arbeiten müssen"
+      ],
+      "answer": 0,
+      "why": "Futur I з модальним має в кінці два інфінітиви, модальний — останній: *arbeiten müssen*. *muss* — відмінювана форма, вона вже є: *werde*."
+    },
+    {
+      "id": "future-assumptions-6",
+      "type": "choice",
+      "q": "Vielleicht ___ heute zu Hause.",
+      "options": [
+        "ist er",
+        "er ist",
+        "er sein",
+        "er wird"
+      ],
+      "answer": 0,
+      "why": "*Vielleicht* займає перше місце, тому дієслово — одразу після нього: *Vielleicht ist er*. Коми після *vielleicht* немає."
+    },
+    {
+      "id": "future-assumptions-7",
+      "type": "choice",
+      "q": "Du kennst Anna doch, sie ist immer pünktlich. Sie wird ___ um acht da sein!",
+      "options": [
+        "bestimmt",
+        "vielleicht nicht",
+        "kaum",
+        "nie"
+      ],
+      "answer": 0,
+      "why": "Анна завжди пунктуальна, тож ми майже певні: *bestimmt* — «точно, напевно». *kaum* — «навряд чи», *nie* і *vielleicht nicht* суперечать першому реченню."
+    },
+    {
+      "id": "future-assumptions-8",
+      "type": "choice",
+      "q": "Яке слово показує найбільшу впевненість?",
+      "options": [
+        "bestimmt",
+        "vielleicht",
+        "wohl",
+        "wahrscheinlich"
+      ],
+      "answer": 0,
+      "why": "*bestimmt* — «точно», найбільша впевненість. *wohl* і *wahrscheinlich* — «мабуть», *vielleicht* — лише «можливо»."
+    },
+    {
+      "id": "future-assumptions-9",
+      "type": "choice",
+      "q": "Wenn ich morgen Zeit ___, rufe ich dich an.",
+      "options": [
+        "habe",
+        "haben werde ich",
+        "werde",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "Після *wenn* про майбутнє звичайно стоїть Präsens: *wenn ich Zeit habe*. *werde* без інфінітива тут не має змісту, *hat* — не форма для *ich*."
+    },
+    {
+      "id": "future-assumptions-10",
+      "type": "choice",
+      "q": "Eine Mutter sagt laut: „Du wirst jetzt sofort schlafen!“ Що це?",
+      "options": [
+        "суворий наказ",
+        "припущення",
+        "ввічливе прохання",
+        "прогноз погоди"
+      ],
+      "answer": 0,
+      "why": "З *jetzt sofort* форма *du wirst* + інфінітив звучить як категоричний наказ. Для прохання сказали б *Kannst du bitte …?*"
+    },
+    {
+      "id": "future-assumptions-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Es wird wahrscheinlich regnen.",
+        "Wahrscheinlich es wird regnen.",
+        "Es wird wahrscheinlich regnet.",
+        "Es regnen wird wahrscheinlich."
+      ],
+      "answer": 0,
+      "why": "Дієслово *wird* — на другому місці, інфінітив *regnen* — у кінці. Якщо почати з *Wahrscheinlich*, далі має бути *wird es*.",
+      "hint": "Мабуть, буде дощ."
+    },
+    {
+      "id": "future-assumptions-12",
+      "type": "choice",
+      "q": "Weißt du, ob Max auch ___?",
+      "options": [
+        "kommen wird",
+        "wird kommen",
+        "wird er kommen",
+        "kommen will werden"
+      ],
+      "answer": 0,
+      "why": "Після *ob* відмінюване дієслово — в самому кінці: *kommen wird*. *wird kommen* — порядок головного речення."
+    },
+    {
+      "id": "future-assumptions-13",
+      "type": "fill",
+      "q": "Die Schuhe ___ (werden) wohl ziemlich teuer sein.",
+      "answer": [
+        "werden"
+      ],
+      "why": "Підмет *die Schuhe* — множина: *werden*. Це припущення: «мабуть, доволі дорогі»."
+    },
+    {
+      "id": "future-assumptions-14",
+      "type": "fill",
+      "q": "Ich verspreche dir: Ich ___ (werden) dich nie vergessen.",
+      "answer": [
+        "werde"
+      ],
+      "why": "Обіцянка — *werden* + інфінітив; для *ich* — *werde*. *würde* означало б «забув би»."
+    },
+    {
+      "id": "future-assumptions-15",
+      "type": "fill",
+      "q": "Glaub mir, du ___ (werden) die Prüfung bestimmt schaffen.",
+      "answer": [
+        "wirst"
+      ],
+      "why": "Форма для *du* — *wirst*, без *d*. *bestimmt* показує велику впевненість."
+    },
+    {
+      "id": "future-assumptions-16",
+      "type": "fill",
+      "q": "Ich denke, dass es bald schneien ___ (werden).",
+      "answer": [
+        "wird"
+      ],
+      "why": "Підмет *es* — *wird*; у підрядному воно стоїть після інфінітива."
+    },
+    {
+      "id": "future-assumptions-17",
+      "type": "fill",
+      "q": "Es ist schon elf. Die Kinder werden wohl ___ (schlafen).",
+      "answer": [
+        "schlafen"
+      ],
+      "why": "Після *werden* — інфінітив у кінці, без *zu*. Припущення про те, що є зараз."
+    },
+    {
+      "id": "future-assumptions-18",
+      "type": "fill",
+      "q": "Bald wirst du alles verstehen ___ (können).",
+      "answer": [
+        "können"
+      ],
+      "why": "Два інфінітиви в кінці, модальний — останній: *verstehen können*."
+    },
+    {
+      "id": "future-assumptions-19",
+      "type": "fill",
+      "q": "Morgen ___ (fahren) ich nach Köln. Das Ticket habe ich schon.",
+      "answer": [
+        "fahre"
+      ],
+      "why": "План зі словом *morgen* — звичайний Präsens: *fahre*. Futur I тут потребував би ще інфінітива в кінці."
+    },
+    {
+      "id": "future-assumptions-20",
+      "type": "order",
+      "words": [
+        "Er",
+        "wird",
+        "wohl",
+        "noch",
+        "im",
+        "Büro",
+        "sein"
+      ],
+      "answer": [
+        "Er wird wohl noch im Büro sein"
+      ],
+      "why": "*wird* — друге місце, *wohl* — у середині, *sein* — у самому кінці.",
+      "hint": "Він, мабуть, іще в офісі."
+    },
+    {
+      "id": "future-assumptions-21",
+      "type": "order",
+      "words": [
+        "Wir",
+        "werden",
+        "am",
+        "Sonntag",
+        "arbeiten",
+        "müssen"
+      ],
+      "answer": [
+        "Wir werden am Sonntag arbeiten müssen",
+        "Am Sonntag werden wir arbeiten müssen"
+      ],
+      "why": "У кінці два інфінітиви: спершу *arbeiten*, потім *müssen*. Відмінюване *werden* — на другому місці.",
+      "hint": "У неділю нам доведеться працювати."
+    },
+    {
+      "id": "future-assumptions-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "sicher",
+        "dass",
+        "alles",
+        "klappen",
+        "wird"
+      ],
+      "answer": [
+        "Ich bin sicher, dass alles klappen wird"
+      ],
+      "why": "У підрядному з *dass* відмінюване *wird* — останнє, після інфінітива *klappen*.",
+      "hint": "Я певен, що все вийде."
+    },
+    {
+      "id": "future-assumptions-23",
+      "type": "order",
+      "words": [
+        "Vielleicht",
+        "kommt",
+        "sie",
+        "später"
+      ],
+      "answer": [
+        "Vielleicht kommt sie später",
+        "Sie kommt vielleicht später"
+      ],
+      "why": "Після *Vielleicht* на першому місці одразу йде дієслово. Або ж *vielleicht* стоїть у середині.",
+      "hint": "Можливо, вона прийде пізніше."
+    },
+    {
+      "id": "future-assumptions-24",
+      "type": "order",
+      "words": [
+        "Wirst",
+        "du",
+        "mir",
+        "immer",
+        "die",
+        "Wahrheit",
+        "sagen"
+      ],
+      "answer": [
+        "Wirst du mir immer die Wahrheit sagen"
+      ],
+      "why": "У питанні *Wirst* — перше, а інфінітив *sagen* — у самому кінці.",
+      "hint": "Ти завжди казатимеш мені правду?"
+    }
+  ]
+}

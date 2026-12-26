@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "bringen-holen-mitnehmen-1",
+      "type": "choice",
+      "q": "Удома немає хліба. Як сказати «Я сходжу по хліб»?",
+      "options": [
+        "Ich hole Brot.",
+        "Ich trage Brot.",
+        "Ich bringe Brot weg.",
+        "Ich nehme Brot mit."
+      ],
+      "answer": 0,
+      "why": "Піти, взяти й повернутися — *holen*. *tragen* — просто нести в руках, *wegbringen* — віднести геть, *mitnehmen* — узяти звідси, а хліба тут немає."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-2",
+      "type": "choice",
+      "q": "Jeden Morgen ___ Papa mich in den Kindergarten.",
+      "options": [
+        "bringt",
+        "holt",
+        "nimmt",
+        "kommt"
+      ],
+      "answer": 0,
+      "why": "Тато відводить дитину туди — *bringen*. *holen* — рух туди й назад, *nehmen* без *mit* означає «взяти», *kommen* не має додатка *mich*."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-3",
+      "type": "choice",
+      "q": "Um vier ist die Schule aus. Dann ___ ich meinen Sohn ab.",
+      "options": [
+        "hole",
+        "bringe",
+        "nehme",
+        "trage"
+      ],
+      "answer": 0,
+      "why": "Дитина чекає, її треба забрати — *abholen*: *ich hole … ab*. *bringen* — навпаки, відвести туди."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-4",
+      "type": "choice",
+      "q": "Es regnet. Nimm einen Schirm ___!",
+      "options": [
+        "mit",
+        "ab",
+        "an",
+        "weg"
+      ],
+      "answer": 0,
+      "why": "Узяти з собою звідси — *mitnehmen*: *nimm … mit*. *abnehmen* — зняти, *annehmen* — прийняти, *wegnehmen* — відібрати."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-5",
+      "type": "choice",
+      "q": "Ich fahre gleich in die Stadt. Soll ich dich ___?",
+      "options": [
+        "mitnehmen",
+        "mitbringen",
+        "abnehmen",
+        "tragen"
+      ],
+      "answer": 0,
+      "why": "Я їду звідси й беру тебе з собою — *mitnehmen* («підвезти»). *mitbringen* — прийти туди, де на нас чекають, разом із кимось чи чимось."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-6",
+      "type": "choice",
+      "q": "Ich bin wieder da und habe dir aus Wien Schokolade ___.",
+      "options": [
+        "mitgebracht",
+        "mitgenommen",
+        "abgeholt",
+        "getragen"
+      ],
+      "answer": 0,
+      "why": "Я прийшов сюди не з порожніми руками — *mitbringen*. *mitnehmen* описує початок дороги: взяти звідти, а не привезти тобі."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-7",
+      "type": "choice",
+      "q": "Mein Zug kommt um acht an. Kannst du mich am Bahnhof ___?",
+      "options": [
+        "abholen",
+        "bringen",
+        "mitbringen",
+        "tragen"
+      ],
+      "answer": 0,
+      "why": "Зустріти людину, яка чекає, — *abholen*. *bringen* потребує напрямку: *zum Bahnhof bringen* — «відвезти на вокзал»."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-8",
+      "type": "choice",
+      "q": "Der Kellner hat uns die Rechnung ___.",
+      "options": [
+        "gebracht",
+        "gebringt",
+        "gebrungen",
+        "gebrachen"
+      ],
+      "answer": 0,
+      "why": "Partizip II від *bringen* — *gebracht*: змінюється основа, а закінчення *-t*. Інших форм немає."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-9",
+      "type": "choice",
+      "q": "Er holt seinen Bruder vom Bahnhof ab. Що це означає?",
+      "options": [
+        "Він зустрічає брата на вокзалі й забирає його.",
+        "Він відвозить брата на вокзал.",
+        "Він бере брата з собою на вокзал.",
+        "Він чекає на брата вдома."
+      ],
+      "answer": 0,
+      "why": "*abholen* — приїхати туди, де людина чекає, і забрати її. «Відвезти на вокзал» — *zum Bahnhof bringen*, «узяти з собою» — *mitnehmen*."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-10",
+      "type": "choice",
+      "q": "Mein Auto ist kaputt. ___ du mich bitte nach Hause?",
+      "options": [
+        "Bringst",
+        "Nimmst",
+        "Kommst",
+        "Gehst"
+      ],
+      "answer": 0,
+      "why": "«Відвезеш мене додому?» — *bringen* + куди. *nehmen* без *mit* сюди не підходить, *kommen* не має додатка *mich*."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-11",
+      "type": "choice",
+      "q": "Ihr Paket ist da. Sie können es heute bei uns ___.",
+      "options": [
+        "abholen",
+        "mitbringen",
+        "bringen",
+        "tragen"
+      ],
+      "answer": 0,
+      "why": "Готове замовлення чекає — його забирають: *abholen*. *bringen* і *mitbringen* означали б, що ви несете посилку сюди."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-12",
+      "type": "choice",
+      "q": "Ich feiere am Samstag bei mir zu Hause. Kannst du einen Salat ___?",
+      "options": [
+        "mitbringen",
+        "mitnehmen",
+        "abnehmen",
+        "wegbringen"
+      ],
+      "answer": 0,
+      "why": "Гість приходить сюди з салатом — *mitbringen*. *mitnehmen* означало б забрати салат звідси, *wegbringen* — віднести геть."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-13",
+      "type": "fill",
+      "q": "Es geht ihm sehr schlecht. Wir müssen schnell einen Arzt ___.",
+      "answer": [
+        "holen"
+      ],
+      "why": "Піти чи подзвонити й повернутися з лікарем — *holen*.",
+      "hint": "(bringen чи holen?)"
+    },
+    {
+      "id": "bringen-holen-mitnehmen-14",
+      "type": "fill",
+      "q": "Der Kellner hat uns noch kein Wasser ___ (bringen).",
+      "answer": [
+        "gebracht"
+      ],
+      "why": "Partizip II від *bringen* — *gebracht*, а не *gebringt*."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-15",
+      "type": "fill",
+      "q": "Ich habe meine Tochter um drei ___ (abholen).",
+      "answer": [
+        "abgeholt"
+      ],
+      "why": "Відокремлюване дієслово: *-ge-* стає після префікса — *abgeholt*."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-16",
+      "type": "fill",
+      "q": "Hast du deine Jacke ___ (mitnehmen)?",
+      "answer": [
+        "mitgenommen"
+      ],
+      "why": "*nehmen* → *genommen*, префікс попереду: *mitgenommen*."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-17",
+      "type": "fill",
+      "q": "Ich gehe jetzt zur Post. Soll ich deinen Brief ___?",
+      "answer": [
+        "mitnehmen"
+      ],
+      "why": "Я йду звідси й беру листа з собою — *mitnehmen*. До *bringen* бракує «куди»: *zur Post bringen*.",
+      "hint": "(bringen чи mitnehmen?)"
+    },
+    {
+      "id": "bringen-holen-mitnehmen-18",
+      "type": "fill",
+      "q": "Frau Weber holt ihren Mann am Bahnhof ___.",
+      "answer": [
+        "ab"
+      ],
+      "why": "«Забирає, зустрічає» — *abholen*: префікс *ab* іде в кінець."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-19",
+      "type": "fill",
+      "q": "Was hast du mir aus dem Urlaub ___ (mitbringen)?",
+      "answer": [
+        "mitgebracht"
+      ],
+      "why": "*bringen* → *gebracht*, з префіксом — *mitgebracht*."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-20",
+      "type": "order",
+      "words": [
+        "Bringst",
+        "du",
+        "mich",
+        "nach",
+        "Hause"
+      ],
+      "answer": [
+        "Bringst du mich nach Hause"
+      ],
+      "why": "*bringen* + кого + куди; у питанні дієслово перше.",
+      "hint": "Відвезеш мене додому?"
+    },
+    {
+      "id": "bringen-holen-mitnehmen-21",
+      "type": "order",
+      "words": [
+        "Holst",
+        "du",
+        "mich",
+        "am",
+        "Bahnhof",
+        "ab"
+      ],
+      "answer": [
+        "Holst du mich am Bahnhof ab"
+      ],
+      "why": "*abholen*: *Holst* — на початку питання, *ab* — у кінці.",
+      "hint": "Зустрінеш мене на вокзалі?"
+    },
+    {
+      "id": "bringen-holen-mitnehmen-22",
+      "type": "order",
+      "words": [
+        "Nimm",
+        "bitte",
+        "deine",
+        "Jacke",
+        "mit"
+      ],
+      "answer": [
+        "Nimm bitte deine Jacke mit",
+        "Bitte nimm deine Jacke mit",
+        "Nimm deine Jacke bitte mit"
+      ],
+      "why": "*mitnehmen* в наказі: *Nimm … mit*, префікс у кінці.",
+      "hint": "Візьми, будь ласка, з собою куртку."
+    },
+    {
+      "id": "bringen-holen-mitnehmen-23",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "ein",
+        "Glas",
+        "Wasser",
+        "holen"
+      ],
+      "answer": [
+        "Kannst du mir ein Glas Wasser holen"
+      ],
+      "why": "Спершу «кому» (*mir*), потім «що», інфінітив *holen* — у кінці.",
+      "hint": "Можеш принести мені склянку води?"
+    },
+    {
+      "id": "bringen-holen-mitnehmen-24",
+      "type": "order",
+      "words": [
+        "Was",
+        "hast",
+        "du",
+        "uns",
+        "mitgebracht"
+      ],
+      "answer": [
+        "Was hast du uns mitgebracht"
+      ],
+      "why": "*hast* — після питального слова, Partizip II *mitgebracht* — у кінці.",
+      "hint": "Що ти нам приніс?"
+    }
+  ]
+}

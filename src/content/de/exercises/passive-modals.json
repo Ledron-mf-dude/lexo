@@ -1,0 +1,319 @@
+{
+  "questions": [
+    {
+      "id": "passive-modals-1",
+      "type": "choice",
+      "q": "Die Rechnung muss bis Freitag bezahlt ___.",
+      "options": [
+        "werden",
+        "worden",
+        "geworden",
+        "wird"
+      ],
+      "answer": 0,
+      "why": "Після модального *muss* потрібен інфінітив, тому *werden*: *muss bezahlt werden*. *worden* буває в Perfekt після *ist*, *geworden* означає «став», а *wird* — відмінювана форма."
+    },
+    {
+      "id": "passive-modals-2",
+      "type": "choice",
+      "q": "Das Auto ist kaputt. Es muss ___.",
+      "options": [
+        "repariert werden",
+        "reparieren",
+        "werden repariert",
+        "repariert worden"
+      ],
+      "answer": 0,
+      "why": "Машину ремонтує хтось інший, тому потрібен пасив: Partizip II + *werden* у кінці. *muss reparieren* означало б, що машина сама щось ремонтує, а *werden* не може стояти перед Partizip II."
+    },
+    {
+      "id": "passive-modals-3",
+      "type": "choice",
+      "q": "Die Hausaufgaben ___ bis morgen gemacht werden.",
+      "options": [
+        "müssen",
+        "muss",
+        "müsst",
+        "musst"
+      ],
+      "answer": 0,
+      "why": "Підмет — *die Hausaufgaben*, множина, тому *müssen*. *muss* підійшло б для однини, а *müsst* і *musst* — форми для *ihr* і *du*."
+    },
+    {
+      "id": "passive-modals-4",
+      "type": "choice",
+      "q": "___ muss getrennt werden.",
+      "options": [
+        "Der Müll",
+        "Den Müll",
+        "Dem Müll",
+        "Des Mülls"
+      ],
+      "answer": 0,
+      "why": "У пасиві предмет дії — підмет у Nominativ: *der Müll*. Akkusativ *den Müll* лишається тільки в реченні з *man*: *Man muss den Müll trennen.*"
+    },
+    {
+      "id": "passive-modals-5",
+      "type": "choice",
+      "q": "Ich rufe an, weil der Termin ___.",
+      "options": [
+        "verschoben werden muss",
+        "muss verschoben werden",
+        "verschoben muss werden",
+        "werden verschoben muss"
+      ],
+      "answer": 0,
+      "hint": "Я телефоную, бо зустріч треба перенести.",
+      "why": "У підрядному реченні модальне стоїть останнім: Partizip II → *werden* → *muss*. *muss verschoben werden* — порядок головного речення."
+    },
+    {
+      "id": "passive-modals-6",
+      "type": "choice",
+      "q": "Vorsicht! Diese Tür ___ geöffnet werden. Das ist verboten.",
+      "options": [
+        "darf nicht",
+        "muss nicht",
+        "darf",
+        "muss"
+      ],
+      "answer": 0,
+      "why": "Заборону передає *darf nicht*. *muss nicht* означає лише «не обов'язково», а *darf* і *muss* без *nicht* суперечать слову *verboten*."
+    },
+    {
+      "id": "passive-modals-7",
+      "type": "choice",
+      "q": "Gestern ___ das Konzert abgesagt werden, weil die Sängerin krank war.",
+      "options": [
+        "musste",
+        "muss",
+        "müssen",
+        "gemusst"
+      ],
+      "answer": 0,
+      "why": "Подія була вчора, тому модальне в Präteritum: *musste*. *muss* — теперішній час, а Partizip *gemusst* не може стояти на другому місці."
+    },
+    {
+      "id": "passive-modals-8",
+      "type": "choice",
+      "q": "Man muss den Antrag unterschreiben. = Der Antrag muss ___.",
+      "options": [
+        "unterschrieben werden",
+        "unterschreiben",
+        "unterschreiben werden",
+        "unterschrieben worden"
+      ],
+      "answer": 0,
+      "why": "З *man* речення активне й має інфінітив *unterschreiben*, а в пасиві потрібне Partizip II + *werden*: *unterschrieben werden*. Сам *der Antrag* нічого не підписує, тому *unterschreiben* не підходить."
+    },
+    {
+      "id": "passive-modals-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Die Karten können online gekauft werden.",
+        "Die Karten kann online gekauft werden.",
+        "Die Karten können online kaufen werden.",
+        "Die Karten können gekauft werden online."
+      ],
+      "answer": 0,
+      "hint": "Квитки можна купити онлайн.",
+      "why": "*Die Karten* — множина, тому *können*, а в кінці — Partizip II + *werden*. *kaufen* — інфінітив, а не Partizip II, і після *werden* більше нічого не стоїть."
+    },
+    {
+      "id": "passive-modals-10",
+      "type": "choice",
+      "q": "Was bedeutet „Das Hemd muss nicht gebügelt werden“?",
+      "options": [
+        "Es ist nicht nötig, das Hemd zu bügeln.",
+        "Es ist verboten, das Hemd zu bügeln.",
+        "Das Hemd ist schon gebügelt.",
+        "Jemand muss das Hemd bügeln."
+      ],
+      "answer": 0,
+      "why": "*muss nicht* = немає потреби, «не обов'язково прасувати». Забороною було б *darf nicht gebügelt werden*. Про результат («вже попрасована») це речення не говорить."
+    },
+    {
+      "id": "passive-modals-11",
+      "type": "choice",
+      "q": "Der alte Computer ___ leider nicht mehr repariert werden, deshalb habe ich einen neuen gekauft.",
+      "options": [
+        "konnte",
+        "könnt",
+        "gekonnt",
+        "können"
+      ],
+      "answer": 0,
+      "why": "Підмет *der Computer* — однина, подія в минулому: *konnte*. *können* — множина, *könnt* — форма для *ihr*, а *gekonnt* — Partizip."
+    },
+    {
+      "id": "passive-modals-12",
+      "type": "choice",
+      "q": "Weißt du, ob die Jacke ___?",
+      "options": [
+        "gewaschen werden kann",
+        "kann gewaschen werden",
+        "gewaschen kann werden",
+        "waschen werden kann"
+      ],
+      "answer": 0,
+      "hint": "Ти знаєш, чи можна прати цю куртку?",
+      "why": "Після *ob* модальне стоїть у самому кінці: *gewaschen werden kann*. *kann gewaschen werden* — порядок головного речення, а *waschen* — не Partizip II."
+    },
+    {
+      "id": "passive-modals-13",
+      "type": "fill",
+      "q": "Die Fenster müssen heute ___ werden (putzen).",
+      "answer": [
+        "geputzt"
+      ],
+      "why": "Після модального в пасиві стоїть Partizip II + *werden*: *geputzt werden*. Інфінітив *putzen* потрібен лише в активному реченні."
+    },
+    {
+      "id": "passive-modals-14",
+      "type": "fill",
+      "q": "Der Brief muss noch heute geschickt ___.",
+      "answer": [
+        "werden"
+      ],
+      "hint": "(werden, worden чи geworden?)",
+      "why": "Модальне *muss* вимагає інфінітива, тому *werden*, а не *worden* чи *geworden*."
+    },
+    {
+      "id": "passive-modals-15",
+      "type": "fill",
+      "q": "Das Problem kann schnell ___ werden (lösen).",
+      "answer": [
+        "gelöst"
+      ],
+      "why": "Пасив із модальним: Partizip II від *lösen* — *gelöst*, далі інфінітив *werden*."
+    },
+    {
+      "id": "passive-modals-16",
+      "type": "fill",
+      "q": "Hier ___ nicht geraucht werden. Es ist verboten.",
+      "answer": [
+        "darf"
+      ],
+      "hint": "(dürfen)",
+      "why": "Заборона — *darf nicht* + Partizip II + *werden*. *muss nicht* означало б «не обов'язково»."
+    },
+    {
+      "id": "passive-modals-17",
+      "type": "fill",
+      "q": "Letzte Woche ___ zwei Flüge abgesagt werden.",
+      "answer": [
+        "mussten"
+      ],
+      "hint": "(müssen; Präteritum)",
+      "why": "Минулий час і множина (*zwei Flüge*): *mussten*. Кінець *abgesagt werden* у минулому не змінюється."
+    },
+    {
+      "id": "passive-modals-18",
+      "type": "fill",
+      "q": "Die Heizung ___ jedes Jahr geprüft werden. Das ist mein Rat.",
+      "answer": [
+        "sollte"
+      ],
+      "hint": "(порада: sollen)",
+      "why": "Порада «варто» — *sollte* + Partizip II + *werden*. Підмет в однині, тому не *sollten*."
+    },
+    {
+      "id": "passive-modals-19",
+      "type": "fill",
+      "q": "Man muss ___ Müll trennen.",
+      "answer": [
+        "den"
+      ],
+      "hint": "(der Müll; означений артикль)",
+      "why": "Речення з *man* активне, тому *der Müll* — додаток в Akkusativ: *den Müll*. У пасиві було б *Der Müll muss getrennt werden.*"
+    },
+    {
+      "id": "passive-modals-20",
+      "type": "order",
+      "words": [
+        "Wann",
+        "muss",
+        "der",
+        "Antrag",
+        "abgegeben",
+        "werden"
+      ],
+      "answer": [
+        "Wann muss der Antrag abgegeben werden"
+      ],
+      "hint": "Коли треба подати заяву?",
+      "why": "Після питального слова — модальне, у кінці — Partizip II і *werden*."
+    },
+    {
+      "id": "passive-modals-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "Handy",
+        "kann",
+        "nicht",
+        "repariert",
+        "werden"
+      ],
+      "answer": [
+        "Das Handy kann nicht repariert werden"
+      ],
+      "hint": "Телефон не можна відремонтувати.",
+      "why": "*kann* — на другому місці, *nicht* — перед Partizip II, *werden* — останнє."
+    },
+    {
+      "id": "passive-modals-22",
+      "type": "order",
+      "words": [
+        "Darf",
+        "dieses",
+        "Fenster",
+        "geöffnet",
+        "werden"
+      ],
+      "answer": [
+        "Darf dieses Fenster geöffnet werden"
+      ],
+      "hint": "Це вікно можна відчиняти?",
+      "why": "У питанні модальне *darf* стоїть на початку, а *geöffnet werden* — у кінці."
+    },
+    {
+      "id": "passive-modals-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "weiß",
+        "dass",
+        "die",
+        "Wohnung",
+        "renoviert",
+        "werden",
+        "muss"
+      ],
+      "answer": [
+        "Ich weiß, dass die Wohnung renoviert werden muss",
+        "Dass die Wohnung renoviert werden muss, weiß ich"
+      ],
+      "hint": "Я знаю, що квартиру треба відремонтувати.",
+      "why": "У підрядному після *dass* порядок такий: Partizip II → *werden* → модальне *muss*."
+    },
+    {
+      "id": "passive-modals-24",
+      "type": "order",
+      "words": [
+        "Die",
+        "Suppe",
+        "muss",
+        "heute",
+        "gegessen",
+        "werden"
+      ],
+      "answer": [
+        "Die Suppe muss heute gegessen werden",
+        "Heute muss die Suppe gegessen werden"
+      ],
+      "hint": "Суп треба з'їсти сьогодні.",
+      "why": "Рамка: *muss* на другому місці, *gegessen werden* у кінці. Першим може бути й *heute*."
+    }
+  ]
+}

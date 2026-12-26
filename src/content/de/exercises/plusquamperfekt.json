@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "plusquamperfekt-1",
+      "type": "choice",
+      "q": "Als ich am Bahnhof ankam, ___ der Zug schon abgefahren.",
+      "options": [
+        "war",
+        "hatte",
+        "hat",
+        "waren"
+      ],
+      "answer": 0,
+      "why": "Потяг поїхав ще до мого приїзду — Plusquamperfekt; *abfahren* означає рух, тому *war*. *hatte* і *hat* з *abfahren* тут не поєднуються, а *waren* — множина."
+    },
+    {
+      "id": "plusquamperfekt-2",
+      "type": "choice",
+      "q": "Er konnte nicht ins Haus, weil er den Schlüssel ___.",
+      "options": [
+        "vergessen hatte",
+        "hatte vergessen",
+        "vergessen war",
+        "vergaß hatte"
+      ],
+      "answer": 0,
+      "why": "У підрядному *hatte* стоїть останнім, після Partizip II. *hatte vergessen* — порядок головного речення, а *vergessen* бере *haben*, не *sein*."
+    },
+    {
+      "id": "plusquamperfekt-3",
+      "type": "choice",
+      "q": "Lea war müde, denn sie ___ schlecht geschlafen.",
+      "options": [
+        "hatte",
+        "war",
+        "wurde",
+        "hatten"
+      ],
+      "answer": 0,
+      "why": "*schlafen* утворює Perfekt із *haben*, тому тут *hatte geschlafen*. *war* беремо з *einschlafen* (зміна стану), а не з *schlafen*; *hatten* — множина.",
+      "hint": "(вона)"
+    },
+    {
+      "id": "plusquamperfekt-4",
+      "type": "choice",
+      "q": "Als ich anrief, war Tom schon ___.",
+      "options": [
+        "gegangen",
+        "gehen",
+        "ging",
+        "geht"
+      ],
+      "answer": 0,
+      "why": "*war* + Partizip II: *war gegangen* — він пішов ще до дзвінка. *gehen* — інфінітив, *ging* — Präteritum, який не поєднується з *war*."
+    },
+    {
+      "id": "plusquamperfekt-5",
+      "type": "choice",
+      "q": "Wir zogen 2020 nach Köln. Vorher ___ wir in Lwiw gewohnt.",
+      "options": [
+        "hatten",
+        "waren",
+        "hatte",
+        "wurden"
+      ],
+      "answer": 0,
+      "why": "*Vorher* веде на крок назад від переїзду: *hatten gewohnt*. *wohnen* бере *haben*, тому *waren* не підходить; *hatte* — однина."
+    },
+    {
+      "id": "plusquamperfekt-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Der Film hatte schon angefangen, als wir ins Kino kamen.",
+        "Der Film war schon angefangen, als wir ins Kino kamen.",
+        "Der Film hatte schon angefangen, als wir kamen ins Kino.",
+        "Der Film hatte angefangen schon, als wir ins Kino kamen."
+      ],
+      "answer": 0,
+      "why": "Фільм почався раніше, ніж ми прийшли: *hatte angefangen*. *anfangen* бере *haben*; у підрядному з *als* дієслово *kamen* — останнє, а *angefangen* стоїть у кінці головного.",
+      "hint": "Фільм уже почався, коли ми прийшли в кіно."
+    },
+    {
+      "id": "plusquamperfekt-7",
+      "type": "choice",
+      "q": "Коли потрібен Plusquamperfekt?",
+      "options": [
+        "Коли одна минула дія закінчилася до іншої минулої.",
+        "Коли дія була дуже давно.",
+        "Коли дія тривала довго.",
+        "Коли дії йдуть одна за одною: zuerst, dann, danach."
+      ],
+      "answer": 0,
+      "why": "Plusquamperfekt рахує назад від іншої минулої дії. Для давньої чи тривалої події вистачить Präteritum або Perfekt, а послідовність уже показують *zuerst* і *dann*."
+    },
+    {
+      "id": "plusquamperfekt-8",
+      "type": "choice",
+      "q": "Es war sehr still, denn alle Gäste ___ schon nach Hause gegangen.",
+      "options": [
+        "waren",
+        "hatten",
+        "war",
+        "wurden"
+      ],
+      "answer": 0,
+      "why": "*gehen* бере *sein*, підмет *alle Gäste* — множина: *waren gegangen*. *hatten* не поєднується з *gegangen*, *war* — однина."
+    },
+    {
+      "id": "plusquamperfekt-9",
+      "type": "choice",
+      "q": "Als wir 2010 zum ersten Mal in die Berge fuhren, hatte ich noch nie Schnee ___.",
+      "options": [
+        "gesehen",
+        "sehen",
+        "sah",
+        "gesehen haben"
+      ],
+      "answer": 0,
+      "why": "*hatte* + Partizip II: *hatte gesehen* — до того моменту в минулому. *sehen* — інфінітив, *sah* — Präteritum; друге *haben* зайве."
+    },
+    {
+      "id": "plusquamperfekt-10",
+      "type": "choice",
+      "q": "Was bedeutet: „Als wir kamen, hatte Oma gekocht“?",
+      "options": [
+        "Бабуся закінчила готувати до нашого приходу.",
+        "Бабуся почала готувати, коли ми прийшли.",
+        "Бабуся готувала, поки ми були в неї.",
+        "Бабуся збиралася готувати після нашого приходу."
+      ],
+      "answer": 0,
+      "why": "*hatte gekocht* — дія, завершена до іншої минулої. «Почала, коли ми прийшли» було б *kochte* або *fing an zu kochen*."
+    },
+    {
+      "id": "plusquamperfekt-11",
+      "type": "choice",
+      "q": "Ich wusste nicht, dass sie schon ___.",
+      "options": [
+        "angekommen war",
+        "war angekommen",
+        "angekommen hatte",
+        "ankommen war"
+      ],
+      "answer": 0,
+      "why": "Після *dass* відмінюване *war* — у самому кінці. *war angekommen* — порядок головного речення; *ankommen* бере *sein*, а не *haben*.",
+      "hint": "(вона)"
+    },
+    {
+      "id": "plusquamperfekt-12",
+      "type": "choice",
+      "q": "Zuerst haben wir gegessen, danach ___ ins Kino gegangen.",
+      "options": [
+        "sind wir",
+        "waren wir",
+        "haben wir",
+        "wir sind"
+      ],
+      "answer": 0,
+      "why": "Події йдуть по черзі, перша частина стоїть у Perfekt — друга теж: *sind gegangen*. *waren gegangen* означало б, що кіно було раніше; після *danach* одразу дієслово, а *gehen* бере *sein*."
+    },
+    {
+      "id": "plusquamperfekt-13",
+      "type": "fill",
+      "q": "Ich war satt, weil ich schon gegessen ___.",
+      "answer": [
+        "hatte"
+      ],
+      "why": "*essen* бере *haben*; їжа була раніше за стан *war satt*, тому *hatte*. У підрядному воно останнє.",
+      "hint": "(haben чи sein? Plusquamperfekt)"
+    },
+    {
+      "id": "plusquamperfekt-14",
+      "type": "fill",
+      "q": "Als wir aufwachten, ___ es schon aufgehört zu regnen.",
+      "answer": [
+        "hatte"
+      ],
+      "why": "*aufhören* бере *haben*; дощ скінчився до того, як ми прокинулися: *hatte aufgehört*.",
+      "hint": "(haben чи sein? Plusquamperfekt)"
+    },
+    {
+      "id": "plusquamperfekt-15",
+      "type": "fill",
+      "q": "Max war traurig, denn sein bester Freund ___ nach Wien umgezogen.",
+      "answer": [
+        "war"
+      ],
+      "why": "*umziehen* — зміна місця, тому *sein*: *war umgezogen*. Переїзд стався до того, як Макс засмутився.",
+      "hint": "(haben чи sein? Plusquamperfekt)"
+    },
+    {
+      "id": "plusquamperfekt-16",
+      "type": "fill",
+      "q": "Die Straße war nass, denn es hatte in der Nacht ___ (regnen).",
+      "answer": [
+        "geregnet"
+      ],
+      "why": "*hatte* + Partizip II: *geregnet*. Дощ пройшов раніше, ніж ми побачили мокру вулицю."
+    },
+    {
+      "id": "plusquamperfekt-17",
+      "type": "fill",
+      "q": "Als die Polizei kam, war der Dieb (злодій) schon ___ (verschwinden — зникнути).",
+      "answer": [
+        "verschwunden"
+      ],
+      "why": "*war* + Partizip II. *verschwinden* має ряд *i → a → u*: *verschwand, verschwunden*; з *ver-* немає *ge-*."
+    },
+    {
+      "id": "plusquamperfekt-18",
+      "type": "fill",
+      "q": "Wir ___ das Hotel schon im Mai gebucht, deshalb war die Reise im August billig.",
+      "answer": [
+        "hatten"
+      ],
+      "why": "Бронювання було раніше за подорож: Plusquamperfekt. *buchen* бере *haben*, для *wir* — *hatten*.",
+      "hint": "(Plusquamperfekt)"
+    },
+    {
+      "id": "plusquamperfekt-19",
+      "type": "fill",
+      "q": "Ich bin zu spät gekommen, weil ich den Bus verpasst ___.",
+      "answer": [
+        "hatte",
+        "habe"
+      ],
+      "why": "Автобус я пропустив раніше, ніж запізнився, тому *hatte*. У розмові тут кажуть і *habe*: причина все одно зрозуміла."
+    },
+    {
+      "id": "plusquamperfekt-20",
+      "type": "order",
+      "words": [
+        "Der",
+        "Zug",
+        "war",
+        "schon",
+        "abgefahren"
+      ],
+      "answer": [
+        "Der Zug war schon abgefahren"
+      ],
+      "why": "*war* — на другому місці, *abgefahren* — у кінці, *schon* — між ними.",
+      "hint": "Потяг уже поїхав (до того)."
+    },
+    {
+      "id": "plusquamperfekt-21",
+      "type": "order",
+      "words": [
+        "Als",
+        "ich",
+        "kam",
+        "war",
+        "sie",
+        "schon",
+        "gegangen"
+      ],
+      "answer": [
+        "Als ich kam, war sie schon gegangen",
+        "Sie war schon gegangen, als ich kam"
+      ],
+      "why": "Раніша дія — *war gegangen*, пізніша — *kam*. Якщо підрядне з *als* перше, головне починається з *war*.",
+      "hint": "Коли я прийшов, вона вже пішла."
+    },
+    {
+      "id": "plusquamperfekt-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "war",
+        "müde",
+        "weil",
+        "er",
+        "schlecht",
+        "geschlafen",
+        "hatte"
+      ],
+      "answer": [
+        "Er war müde, weil er schlecht geschlafen hatte",
+        "Weil er schlecht geschlafen hatte, war er müde"
+      ],
+      "why": "У підрядному *hatte* — останнє, після *geschlafen*.",
+      "hint": "Він був утомлений, бо погано спав."
+    },
+    {
+      "id": "plusquamperfekt-23",
+      "type": "order",
+      "words": [
+        "Hattest",
+        "du",
+        "das",
+        "Buch",
+        "schon",
+        "gelesen"
+      ],
+      "answer": [
+        "Hattest du das Buch schon gelesen"
+      ],
+      "why": "У питанні *Hattest* — перше, Partizip II *gelesen* — останнє.",
+      "hint": "Ти вже (до того) прочитав цю книжку?"
+    },
+    {
+      "id": "plusquamperfekt-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "war",
+        "noch",
+        "nie",
+        "geflogen"
+      ],
+      "answer": [
+        "Ich war noch nie geflogen",
+        "Noch nie war ich geflogen"
+      ],
+      "why": "*fliegen* бере *sein*: *war geflogen*; *noch nie* — перед Partizip II.",
+      "hint": "Я ще ніколи (до того) не літав."
+    }
+  ]
+}

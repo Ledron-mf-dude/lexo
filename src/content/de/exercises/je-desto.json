@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "je-desto-1",
+      "type": "choice",
+      "q": "Je mehr ich lese, desto besser ___.",
+      "options": [
+        "verstehe ich",
+        "ich verstehe",
+        "verstehen ich",
+        "ich verstehen"
+      ],
+      "answer": 0,
+      "why": "*desto besser* займає перше місце головного речення, тому одразу далі дієслово: *verstehe ich*. *ich verstehe* — український порядок."
+    },
+    {
+      "id": "je-desto-2",
+      "type": "choice",
+      "q": "Je länger ich hier ___, desto besser gefällt mir die Stadt.",
+      "options": [
+        "wohne",
+        "wohnen",
+        "wohnt",
+        "zu wohnen"
+      ],
+      "answer": 0,
+      "why": "Частина з *je* — підрядна, відмінюване дієслово стоїть у кінці й узгоджується з *ich*: *wohne*. Інфінітив тут не потрібен."
+    },
+    {
+      "id": "je-desto-3",
+      "type": "choice",
+      "q": "___ schneller du sprichst, desto weniger verstehe ich.",
+      "options": [
+        "Je",
+        "Desto",
+        "Umso",
+        "Was"
+      ],
+      "answer": 0,
+      "why": "Перша, підрядна, частина починається з *Je*. *desto* і *umso* стоять у другій. Українське «що швидше» не перекладаємо через *was*."
+    },
+    {
+      "id": "je-desto-4",
+      "type": "choice",
+      "q": "Je mehr Sport ich mache, ___ besser schlafe ich.",
+      "options": [
+        "desto",
+        "als",
+        "je",
+        "so"
+      ],
+      "answer": 0,
+      "why": "Пара до *je* — *desto*. *als* означає «ніж» і стоїть після вищого ступеня, *je* належить до першої частини, а *so* потребує звичайної форми прикметника."
+    },
+    {
+      "id": "je-desto-5",
+      "type": "choice",
+      "q": "Je ___ das Buch ist, desto schneller lese ich es.",
+      "options": [
+        "interessanter",
+        "mehr interessant",
+        "interessant",
+        "am interessantesten"
+      ],
+      "answer": 0,
+      "why": "Після *je* — вищий ступінь одним словом: *interessanter*. Слово *mehr* перед прикметником не ставимо, а найвищий ступінь тут не підходить."
+    },
+    {
+      "id": "je-desto-6",
+      "type": "choice",
+      "q": "Je älter mein Opa wird, desto ___ schläft er.",
+      "options": [
+        "weniger",
+        "wenig",
+        "am wenigsten",
+        "weniger als"
+      ],
+      "answer": 0,
+      "why": "Після *desto* потрібен вищий ступінь: *weniger*. *wenig* — звичайна форма, *als* додають лише для порівняння «ніж»."
+    },
+    {
+      "id": "je-desto-7",
+      "type": "choice",
+      "q": "Je höher der Berg ist, desto kälter ___.",
+      "options": [
+        "ist es oben",
+        "es ist oben",
+        "oben es ist",
+        "es oben ist"
+      ],
+      "answer": 0,
+      "why": "Після *desto kälter* одразу йде дієслово: *ist es oben*. *es oben ist* — порядок підрядного речення, а тут головне."
+    },
+    {
+      "id": "je-desto-8",
+      "type": "choice",
+      "q": "Je weniger Geld wir ausgeben, ___ können wir kaufen.",
+      "options": [
+        "desto mehr Bücher",
+        "desto Bücher mehr",
+        "mehr desto Bücher",
+        "desto viele Bücher"
+      ],
+      "answer": 0,
+      "why": "Іменник стоїть одразу після вищого ступеня: *desto mehr Bücher*, а далі дієслово. *viele* — не вищий ступінь."
+    },
+    {
+      "id": "je-desto-9",
+      "type": "choice",
+      "q": "Dein Deutsch ist toll! Es wird ___ besser.",
+      "options": [
+        "immer",
+        "je",
+        "desto",
+        "umso mehr"
+      ],
+      "answer": 0,
+      "why": "Змінюється одна річ, другої частини немає, тому *immer besser* — «дедалі краще». *je* і *desto* потребують пари, *mehr* перед *besser* зайве."
+    },
+    {
+      "id": "je-desto-10",
+      "type": "choice",
+      "q": "Wann soll ich kommen? — Je früher, ___.",
+      "options": [
+        "desto besser",
+        "desto gut",
+        "besser desto",
+        "desto ist besser"
+      ],
+      "answer": 0,
+      "why": "Коротка фраза без дієслова: обидві частини мають вищий ступінь — *Je früher, desto besser*. *gut* — звичайна форма, а *ist* не може стояти перед *besser*."
+    },
+    {
+      "id": "je-desto-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Je größer die Wohnung ist, desto höher ist die Miete.",
+        "Je größer ist die Wohnung, desto höher ist die Miete.",
+        "Je größer die Wohnung ist, desto höher die Miete ist.",
+        "Je groß die Wohnung ist, desto hoch ist die Miete."
+      ],
+      "answer": 0,
+      "why": "У частині з *je* дієслово в кінці, у частині з *desto* — одразу після вищого ступеня. *groß* і *hoch* — звичайні форми, потрібні *größer* і *höher*.",
+      "hint": "Що більша квартира, то вища оренда."
+    },
+    {
+      "id": "je-desto-12",
+      "type": "choice",
+      "q": "Je ___ Noten du hast, desto leichter findest du einen Ausbildungsplatz.",
+      "options": [
+        "bessere",
+        "besser",
+        "gute",
+        "mehr gute"
+      ],
+      "answer": 0,
+      "why": "Перед іменником вищий ступінь отримує закінчення: *bessere Noten* (множина без артикля). *besser* без закінчення стоїть лише з *sein* чи дієсловом, а *gute* — не вищий ступінь."
+    },
+    {
+      "id": "je-desto-13",
+      "type": "fill",
+      "q": "Je ___ (lang) ich warte, desto nervöser werde ich.",
+      "answer": [
+        "länger"
+      ],
+      "why": "Після *je* — вищий ступінь: *lang → länger*, з умлаутом."
+    },
+    {
+      "id": "je-desto-14",
+      "type": "fill",
+      "q": "Je mehr du übst, desto ___ (gut) sprichst du.",
+      "answer": [
+        "besser"
+      ],
+      "why": "Вищий ступінь від *gut* — *besser*; після нього одразу дієслово *sprichst*."
+    },
+    {
+      "id": "je-desto-15",
+      "type": "fill",
+      "q": "Je mehr Leute kommen, ___ lustiger wird die Party.",
+      "answer": [
+        "desto",
+        "umso"
+      ],
+      "why": "У другій частині стоїть *desto* або *umso* — значення й порядок слів однакові.",
+      "hint": "(одне слово; пара до je)"
+    },
+    {
+      "id": "je-desto-16",
+      "type": "fill",
+      "q": "Je teurer das Handy ist, desto länger ___ (müssen) ich sparen.",
+      "answer": [
+        "muss"
+      ],
+      "why": "Після *desto länger* одразу йде відмінюване дієслово: *muss ich*; інфінітив *sparen* — у кінці."
+    },
+    {
+      "id": "je-desto-17",
+      "type": "fill",
+      "q": "Je später es ___ (werden), desto müder bin ich.",
+      "answer": [
+        "wird"
+      ],
+      "why": "Дієслово частини з *je* стоїть у кінці; підмет *es* — *wird*."
+    },
+    {
+      "id": "je-desto-18",
+      "type": "fill",
+      "q": "Im Herbst werden die Tage ___ kürzer.",
+      "answer": [
+        "immer"
+      ],
+      "why": "Одна річ змінюється поступово: *immer* + вищий ступінь, «дедалі коротшими».",
+      "hint": "(дедалі)"
+    },
+    {
+      "id": "je-desto-19",
+      "type": "fill",
+      "q": "Je ___ (viel) Zeit ich habe, desto öfter koche ich.",
+      "answer": [
+        "mehr"
+      ],
+      "why": "*viel → mehr*. Перед іменником *mehr* не змінюється: *mehr Zeit*."
+    },
+    {
+      "id": "je-desto-20",
+      "type": "order",
+      "words": [
+        "Je",
+        "mehr",
+        "ich",
+        "lerne",
+        "desto",
+        "weniger",
+        "vergesse",
+        "ich"
+      ],
+      "answer": [
+        "Je mehr ich lerne, desto weniger vergesse ich"
+      ],
+      "why": "У частині з *je* дієслово *lerne* — у кінці, а після *desto weniger* — одразу *vergesse*, потім підмет.",
+      "hint": "Що більше я вчу, то менше забуваю."
+    },
+    {
+      "id": "je-desto-21",
+      "type": "order",
+      "words": [
+        "Je",
+        "älter",
+        "der",
+        "Wein",
+        "ist",
+        "desto",
+        "teurer",
+        "wird",
+        "er"
+      ],
+      "answer": [
+        "Je älter der Wein ist, desto teurer wird er"
+      ],
+      "why": "*je* + вищий ступінь + підмет + дієслово в кінці; *desto* + вищий ступінь + дієслово + підмет.",
+      "hint": "Що старше вино, то дорожчим воно стає."
+    },
+    {
+      "id": "je-desto-22",
+      "type": "order",
+      "words": [
+        "Je",
+        "wärmer",
+        "es",
+        "ist",
+        "desto",
+        "mehr",
+        "Eis",
+        "essen",
+        "wir"
+      ],
+      "answer": [
+        "Je wärmer es ist, desto mehr Eis essen wir"
+      ],
+      "why": "Іменник належить до вищого ступеня: *desto mehr Eis*, і лише після нього стоїть дієслово *essen*.",
+      "hint": "Що тепліше, то більше морозива ми їмо."
+    },
+    {
+      "id": "je-desto-23",
+      "type": "order",
+      "words": [
+        "Die",
+        "Mieten",
+        "werden",
+        "immer",
+        "höher"
+      ],
+      "answer": [
+        "Die Mieten werden immer höher"
+      ],
+      "why": "*immer* + вищий ступінь — «дедалі». Дієслово *werden* на другому місці.",
+      "hint": "Оренда стає дедалі вищою."
+    },
+    {
+      "id": "je-desto-24",
+      "type": "order",
+      "words": [
+        "Je",
+        "früher",
+        "du",
+        "losfährst",
+        "desto",
+        "schneller",
+        "bist",
+        "du",
+        "da"
+      ],
+      "answer": [
+        "Je früher du losfährst, desto schneller bist du da"
+      ],
+      "why": "Відокремлюване дієслово в частині з *je* стоїть у кінці разом: *losfährst*. Після *desto schneller* — *bist du*.",
+      "hint": "Що раніше ти виїдеш, то швидше будеш на місці."
+    }
+  ]
+}

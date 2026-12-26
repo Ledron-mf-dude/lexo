@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "zustandspassiv-1",
+      "type": "choice",
+      "q": "Es ist schon 22 Uhr. Das Geschäft ___ seit zwei Stunden geschlossen.",
+      "options": [
+        "ist",
+        "wird",
+        "sind",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "*seit zwei Stunden* показує стан, який триває: *ist geschlossen*. *wird* і *wurde* називають саму дію, а вона не триває дві години; *sind* — множина, а *das Geschäft* — однина. (Можна ще сказати *hat geschlossen* — «не працює».)"
+    },
+    {
+      "id": "zustandspassiv-2",
+      "type": "choice",
+      "q": "Warten Sie bitte einen Moment! Das Zimmer ___ gerade von einer Kollegin geputzt.",
+      "options": [
+        "wird",
+        "ist",
+        "hat",
+        "war"
+      ],
+      "answer": 0,
+      "why": "Хтось саме зараз прибирає (*gerade*, *von einer Kollegin*), отже це дія: *wird geputzt*. *ist geputzt* означало б, що кімната вже чиста, а *hat* — активна форма."
+    },
+    {
+      "id": "zustandspassiv-3",
+      "type": "choice",
+      "q": "Das Essen ___, wir können jetzt essen.",
+      "options": [
+        "ist gekocht",
+        "wird gekocht",
+        "hat gekocht",
+        "ist kochen"
+      ],
+      "answer": 0,
+      "why": "Можна їсти, отже результат уже є: *ist gekocht*. *wird gekocht* означало б, що їжу ще готують, а *hat gekocht* — що їжа сама щось варила."
+    },
+    {
+      "id": "zustandspassiv-4",
+      "type": "choice",
+      "q": "Entschuldigung, ist dieser Platz frei? — Nein, er ist leider ___.",
+      "options": [
+        "besetzt",
+        "besetzen",
+        "besetzt worden",
+        "besitzt"
+      ],
+      "answer": 0,
+      "why": "Стан «зайнятий» — *ist besetzt*. *besetzen* — інфінітив, *ist besetzt worden* розповідало б про подію, а не про стан місця, *besitzt* — «володіє»."
+    },
+    {
+      "id": "zustandspassiv-5",
+      "type": "choice",
+      "q": "Als wir ankamen, ___ das Restaurant leider schon geschlossen. Niemand war mehr da.",
+      "options": [
+        "war",
+        "ist",
+        "wird",
+        "waren"
+      ],
+      "answer": 0,
+      "why": "Стан у минулому — *war* + Partizip II. *ist* і *wird* — теперішній час і не пасують до *ankamen*, а *waren* — множина, хоча ресторан один."
+    },
+    {
+      "id": "zustandspassiv-6",
+      "type": "choice",
+      "q": "Was bedeutet „Die Tür ist geöffnet“?",
+      "options": [
+        "Die Tür ist jetzt offen.",
+        "Jemand öffnet gerade die Tür.",
+        "Jemand wird die Tür bald öffnen.",
+        "Man kann die Tür nicht öffnen."
+      ],
+      "answer": 0,
+      "why": "*ist geöffnet* описує результат: двері відчинені. Дію «саме відчиняють» передає *wird geöffnet*, а майбутнє — *wird öffnen*."
+    },
+    {
+      "id": "zustandspassiv-7",
+      "type": "choice",
+      "q": "In welchem Satz steht ein Zustand (стан)?",
+      "options": [
+        "Der Brief ist schon geschrieben.",
+        "Der Zug ist schon angekommen.",
+        "Der Brief wird gerade geschrieben.",
+        "Der Brief ist gestern geschrieben worden."
+      ],
+      "answer": 0,
+      "why": "*ist geschrieben* — лист готовий, це стан. *ist angekommen* — Perfekt активної дії, *wird geschrieben* — процес, а *worden* показує Perfekt пасиву, тобто подію."
+    },
+    {
+      "id": "zustandspassiv-8",
+      "type": "choice",
+      "q": "Meine Eltern ___ seit dreißig Jahren verheiratet.",
+      "options": [
+        "sind",
+        "werden",
+        "haben",
+        "wurden"
+      ],
+      "answer": 0,
+      "why": "*verheiratet sein* — стан, що триває вже тридцять років: *sind*. *werden* і *wurden* називали б дію, а *haben* буває лише в *haben geheiratet*."
+    },
+    {
+      "id": "zustandspassiv-9",
+      "type": "choice",
+      "q": "Rauchen ___ hier verboten.",
+      "options": [
+        "ist",
+        "sind",
+        "hat",
+        "—"
+      ],
+      "answer": 0,
+      "why": "Правило діє як стан: *ist verboten*. *Rauchen* — однина, тому не *sind*, а пропустити дієслово, як в українському «курити заборонено», у повному реченні не можна."
+    },
+    {
+      "id": "zustandspassiv-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Die Fenster sind geschlossen.",
+        "Die Fenster ist geschlossen.",
+        "Die Fenster sind schließen.",
+        "Die Fenster haben geschlossen worden."
+      ],
+      "answer": 0,
+      "hint": "Вікна зачинені.",
+      "why": "*Die Fenster* — множина: *sind* + Partizip II *geschlossen*. *ist* — однина, *schließen* — інфінітив, а *worden* поєднується лише з *sein*."
+    },
+    {
+      "id": "zustandspassiv-11",
+      "type": "choice",
+      "q": "Ich glaube, dass die Rechnung schon ___.",
+      "options": [
+        "bezahlt ist",
+        "ist bezahlt",
+        "bezahlen ist",
+        "bezahlt hat"
+      ],
+      "answer": 0,
+      "why": "У підрядному реченні відмінюване дієслово останнє: *bezahlt ist*. *ist bezahlt* — порядок головного речення, а *bezahlt hat* означало б, що рахунок сам за щось заплатив."
+    },
+    {
+      "id": "zustandspassiv-12",
+      "type": "choice",
+      "q": "Das Geschäft wird um 20 Uhr geschlossen. Um 21 Uhr ___.",
+      "options": [
+        "ist es geschlossen",
+        "wird es geschlossen",
+        "schließt man es",
+        "hat es geschlossen worden"
+      ],
+      "answer": 0,
+      "why": "О 20-й магазин зачиняють, а о 21-й це вже результат: *ist geschlossen*. *wird geschlossen* і *schließt man* називають дію, а вона була годину тому."
+    },
+    {
+      "id": "zustandspassiv-13",
+      "type": "fill",
+      "q": "Dieser Tisch ___ leider reserviert, aber dort ist noch einer frei.",
+      "answer": [
+        "ist"
+      ],
+      "hint": "(sein чи werden? теперішній час)",
+      "why": "Стан «заброньований» — *sein* + Partizip II: *ist reserviert*."
+    },
+    {
+      "id": "zustandspassiv-14",
+      "type": "fill",
+      "q": "Gerade ___ der Tisch gedeckt: Lea bringt die Teller.",
+      "answer": [
+        "wird"
+      ],
+      "hint": "(sein чи werden? теперішній час)",
+      "why": "Лея саме несе тарілки, тобто це дія: *wird gedeckt*. Коли все стоятиме на столі, скажемо *Der Tisch ist gedeckt.*"
+    },
+    {
+      "id": "zustandspassiv-15",
+      "type": "fill",
+      "q": "Das Museum ist montags ___ (schließen).",
+      "answer": [
+        "geschlossen"
+      ],
+      "why": "Після *ist* для стану потрібне Partizip II: *schließen* → *geschlossen*."
+    },
+    {
+      "id": "zustandspassiv-16",
+      "type": "fill",
+      "q": "Gestern ___ alle Geschäfte geschlossen, weil Feiertag war.",
+      "answer": [
+        "waren"
+      ],
+      "hint": "(sein; Präteritum)",
+      "why": "Стан у минулому, множина: *alle Geschäfte waren geschlossen*."
+    },
+    {
+      "id": "zustandspassiv-17",
+      "type": "fill",
+      "q": "Der Kuchen ist schon ___ (backen), du kannst ihn probieren.",
+      "answer": [
+        "gebacken"
+      ],
+      "why": "Результат: *ist* + Partizip II *gebacken*. Пиріг готовий, тому його вже можна куштувати."
+    },
+    {
+      "id": "zustandspassiv-18",
+      "type": "fill",
+      "q": "Das Handy ist ___ (ausschalten), deshalb hört Max nichts.",
+      "answer": [
+        "ausgeschaltet"
+      ],
+      "why": "Стан «вимкнений»: Partizip II відокремлюваного дієслова має *-ge-* всередині — *ausgeschaltet*."
+    },
+    {
+      "id": "zustandspassiv-19",
+      "type": "fill",
+      "q": "Sind Sie ledig oder ___?",
+      "answer": [
+        "verheiratet"
+      ],
+      "hint": "(одружені)",
+      "why": "Стан «одружений / одружена» — *verheiratet sein*. *geheiratet* вживають лише з *haben*: *Ich habe geheiratet.*"
+    },
+    {
+      "id": "zustandspassiv-20",
+      "type": "order",
+      "words": [
+        "Ist",
+        "dieser",
+        "Platz",
+        "besetzt"
+      ],
+      "answer": [
+        "Ist dieser Platz besetzt"
+      ],
+      "hint": "Це місце зайняте?",
+      "why": "У питанні *ist* стоїть на початку, Partizip II — у кінці."
+    },
+    {
+      "id": "zustandspassiv-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "Zimmer",
+        "ist",
+        "noch",
+        "nicht",
+        "geputzt"
+      ],
+      "answer": [
+        "Das Zimmer ist noch nicht geputzt",
+        "Noch ist das Zimmer nicht geputzt"
+      ],
+      "hint": "Кімната ще не прибрана.",
+      "why": "*noch nicht* стоїть перед Partizip II, а *geputzt* — у самому кінці. *Noch* може стояти й на початку."
+    },
+    {
+      "id": "zustandspassiv-22",
+      "type": "order",
+      "words": [
+        "Seit",
+        "wann",
+        "ist",
+        "das",
+        "Museum",
+        "geschlossen"
+      ],
+      "answer": [
+        "Seit wann ist das Museum geschlossen"
+      ],
+      "hint": "Відколи музей зачинений?",
+      "why": "*Seit wann* займає перше місце, далі *ist*. *Seit* показує стан, тому *ist*, а не *wird*."
+    },
+    {
+      "id": "zustandspassiv-23",
+      "type": "order",
+      "words": [
+        "Das",
+        "Hotel",
+        "war",
+        "schon",
+        "geschlossen"
+      ],
+      "answer": [
+        "Das Hotel war schon geschlossen"
+      ],
+      "hint": "Готель був уже зачинений.",
+      "why": "Стан у минулому: *war* на другому місці, *geschlossen* у кінці."
+    },
+    {
+      "id": "zustandspassiv-24",
+      "type": "order",
+      "words": [
+        "Ist",
+        "die",
+        "Rechnung",
+        "schon",
+        "bezahlt"
+      ],
+      "answer": [
+        "Ist die Rechnung schon bezahlt"
+      ],
+      "hint": "Рахунок уже оплачено?",
+      "why": "Питаємо про стан: *ist* на початку, *bezahlt* у кінці. Слово *worden* тут не потрібне."
+    }
+  ]
+}

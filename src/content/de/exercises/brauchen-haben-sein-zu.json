@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "brauchen-haben-sein-zu-1",
+      "type": "choice",
+      "q": "Du ___ nicht zu warten, ich komme allein nach Hause.",
+      "options": [
+        "brauchst",
+        "musst",
+        "darfst",
+        "sollst"
+      ],
+      "answer": 0,
+      "why": "Перед інфінітивом стоїть *zu*, а *zu* буває лише після *brauchen*: *brauchst nicht zu warten*. *musst nicht* мало б те саме значення, але без *zu*; *darfst* і *sollst* теж ідуть без *zu*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-2",
+      "type": "choice",
+      "q": "Morgen ist Feiertag. Wir brauchen nicht früh ___.",
+      "options": [
+        "aufzustehen",
+        "zu aufstehen",
+        "auf zu stehen",
+        "aufgestanden"
+      ],
+      "answer": 0,
+      "why": "У відокремлюваного *aufstehen* слово *zu* стоїть між префіксом і основою, усе пишеться разом: *aufzustehen*. *aufgestanden* — Partizip II, після *brauchen* він не підходить."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-3",
+      "type": "choice",
+      "q": "Der Kurs beginnt um acht. Du ___ pünktlich sein.",
+      "options": [
+        "musst",
+        "brauchst",
+        "hast",
+        "bist"
+      ],
+      "answer": 0,
+      "why": "Заперечення чи *nur* немає, тому «треба» — це *müssen*: *Du musst pünktlich sein*. *brauchst* підходить лише з *nicht, kein, nur*; після *hast* потрібне *zu*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-4",
+      "type": "choice",
+      "q": "Як сказати «Тут не можна курити»?",
+      "options": [
+        "Hier darf man nicht rauchen.",
+        "Hier braucht man nicht zu rauchen.",
+        "Hier muss man nicht rauchen.",
+        "Hier hat man viel zu rauchen."
+      ],
+      "answer": 0,
+      "why": "Заборона — *nicht dürfen*. *nicht brauchen zu* і *nicht müssen* означають «не обов'язково», а не «не можна»."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-5",
+      "type": "choice",
+      "q": "Ich kann heute nicht mitkommen. Ich habe noch viel ___.",
+      "options": [
+        "zu tun",
+        "tun",
+        "zu tut",
+        "um zu tun"
+      ],
+      "answer": 0,
+      "why": "*haben* + *zu* + інфінітив = «мушу зробити»: *viel zu tun haben*. Без *zu* інфінітив після *haben* тут неможливий, а *um … zu* відповідає на «навіщо?»."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-6",
+      "type": "choice",
+      "q": "Die Aufgabe ist einfach. Sie ist leicht ___.",
+      "options": [
+        "zu lösen",
+        "lösen",
+        "zu gelöst",
+        "um zu lösen"
+      ],
+      "answer": 0,
+      "why": "*sein* + *zu* + інфінітив: *leicht zu lösen* — «її легко розв'язати». Після *zu* стоїть інфінітив, а не Partizip II *gelöst*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-7",
+      "type": "choice",
+      "q": "Що означає речення «Die Rechnung ist bis Freitag zu bezahlen»?",
+      "options": [
+        "Man muss die Rechnung bis Freitag bezahlen.",
+        "Man hat die Rechnung am Freitag bezahlt.",
+        "Man braucht die Rechnung nicht zu bezahlen.",
+        "Man will die Rechnung am Freitag bezahlen."
+      ],
+      "answer": 0,
+      "why": "*sein zu* з терміном (*bis Freitag*) означає обов'язок: *man muss … bezahlen*. Це не минуле й не «не треба»."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-8",
+      "type": "choice",
+      "q": "Es ist ganz einfach: Du ___ nur auf diesen Knopf zu drücken.",
+      "options": [
+        "brauchst",
+        "musst",
+        "kannst",
+        "sollst"
+      ],
+      "answer": 0,
+      "why": "*nur* і *zu* разом указують на *brauchen*: «досить лише натиснути». *musst*, *kannst* і *sollst* були б без *zu*: *Du musst nur … drücken*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-9",
+      "type": "choice",
+      "q": "Ich ___ deine Hilfe. Der Schrank ist sehr schwer.",
+      "options": [
+        "brauche",
+        "muss",
+        "soll",
+        "darf"
+      ],
+      "answer": 0,
+      "why": "Далі іменник *deine Hilfe*, а не дія, тому *brauchen* — «потребувати». *muss*, *soll*, *darf* потребують інфінітива."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-10",
+      "type": "choice",
+      "q": "Das Fenster ist kaputt. Es ist nicht ___.",
+      "options": [
+        "zu öffnen",
+        "öffnen",
+        "zu geöffnet",
+        "öffnet"
+      ],
+      "answer": 0,
+      "why": "*ist nicht zu öffnen* = *man kann es nicht öffnen*. Після *sein* потрібні *zu* й інфінітив; *öffnen* саме чи *öffnet* поруч з *ist* не стоять."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-11",
+      "type": "choice",
+      "q": "Du brauchst ___ Angst zu haben. Der Hund ist lieb.",
+      "options": [
+        "keine",
+        "kein",
+        "keinen",
+        "nichts"
+      ],
+      "answer": 0,
+      "why": "*die Angst* — жіночий рід без артикля, тому заперечення *keine*: *keine Angst haben*. *kein* і *keinen* — для інших родів, *nichts* не стоїть перед іменником."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-12",
+      "type": "choice",
+      "q": "Концерт безкоштовний. Як сказати «Тобі не треба купувати квиток»?",
+      "options": [
+        "Du brauchst kein Ticket zu kaufen.",
+        "Du darfst kein Ticket kaufen.",
+        "Du hast ein Ticket zu kaufen.",
+        "Du musst kein Ticket zu kaufen."
+      ],
+      "answer": 0,
+      "why": "«Не треба» — *kein … brauchen zu*. *darfst kein* — заборона, *hast … zu kaufen* — навпаки, обов'язок, а після *musst* не буває *zu*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-13",
+      "type": "choice",
+      "q": "Der Kühlschrank ist leer. Wir haben nichts ___.",
+      "options": [
+        "zu essen",
+        "essen",
+        "zu isst",
+        "für essen"
+      ],
+      "answer": 0,
+      "why": "*nichts zu essen haben* — «не мати чого їсти»: *zu* + інфінітив. *isst* — відмінювана форма, після *zu* вона неможлива."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-14",
+      "type": "fill",
+      "q": "Danke, du ___ (brauchen) mir nicht zu helfen.",
+      "answer": [
+        "brauchst"
+      ],
+      "why": "З *du* — закінчення *-st*: *brauchst*. *nicht brauchen zu* — «не треба»."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-15",
+      "type": "fill",
+      "q": "Ihr braucht heute nicht ___ (aufräumen).",
+      "answer": [
+        "aufzuräumen"
+      ],
+      "hint": "(письмова норма: із zu)",
+      "why": "Після *nicht brauchen* — *zu* + інфінітив, а у *aufräumen* воно стає всередину: *aufzuräumen*. Без *zu* так кажуть лише в невимушеній розмові."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-16",
+      "type": "fill",
+      "q": "Sie brauchen nur hier ___ (unterschreiben).",
+      "answer": [
+        "zu unterschreiben"
+      ],
+      "hint": "(письмова норма: із zu)",
+      "why": "*nur brauchen zu* — «досить лише». Префікс *unter-* тут не відокремлюється, тому *zu* пишемо окремо: *zu unterschreiben*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-17",
+      "type": "fill",
+      "q": "Der Text ist schwer ___ (verstehen).",
+      "answer": [
+        "zu verstehen"
+      ],
+      "why": "*sein* + *schwer* + *zu* + інфінітив: «текст важко зрозуміти». Українською досить інфінітива, німецькою потрібне *zu*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-18",
+      "type": "fill",
+      "q": "Ich habe keine Zeit: Ich habe noch drei E-Mails ___ (schreiben).",
+      "answer": [
+        "zu schreiben"
+      ],
+      "hint": "(ще мушу написати)",
+      "why": "*haben zu* = *müssen*: *Ich muss noch drei E-Mails schreiben*. *geschrieben* означало б, що листи вже готові."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-19",
+      "type": "fill",
+      "q": "Das Formular ist bis Montag ___ (abgeben).",
+      "answer": [
+        "abzugeben"
+      ],
+      "hint": "(треба здати)",
+      "why": "*sein zu* з терміном — обов'язок: *man muss es bis Montag abgeben*. *zu* стоїть між *ab* і *geben*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-20",
+      "type": "fill",
+      "q": "Ich bin wieder gesund. Ich ___ keine Tabletten mehr zu nehmen.",
+      "answer": [
+        "brauche"
+      ],
+      "hint": "(уже не треба)",
+      "why": "Перед *nehmen* стоїть *zu*, тому це *brauchen*, а не *müssen*: *Ich brauche keine Tabletten mehr zu nehmen* = *Ich muss keine … nehmen*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-21",
+      "type": "fill",
+      "q": "Heute ___ ich lange arbeiten, morgen habe ich frei.",
+      "answer": [
+        "muss"
+      ],
+      "hint": "(müssen чи brauchen?)",
+      "why": "Немає ні заперечення, ні *nur*, а інфінітив стоїть без *zu* — отже, *müssen*: *ich muss arbeiten*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-22",
+      "type": "order",
+      "words": [
+        "Du",
+        "brauchst",
+        "nicht",
+        "so",
+        "früh",
+        "zu",
+        "kommen"
+      ],
+      "answer": [
+        "Du brauchst nicht so früh zu kommen"
+      ],
+      "hint": "Тобі не треба приходити так рано.",
+      "why": "*brauchst* — на другому місці, *nicht* — перед *so früh*, а *zu kommen* — у самому кінці."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "heute",
+        "viel",
+        "zu",
+        "tun"
+      ],
+      "answer": [
+        "Ich habe heute viel zu tun",
+        "Heute habe ich viel zu tun"
+      ],
+      "hint": "У мене сьогодні багато справ.",
+      "why": "*haben … zu tun*: інфінітив із *zu* — у кінці. *Heute* може стояти на початку, тоді підмет іде після дієслова."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-24",
+      "type": "order",
+      "words": [
+        "Ist",
+        "der",
+        "Text",
+        "leicht",
+        "zu",
+        "verstehen"
+      ],
+      "answer": [
+        "Ist der Text leicht zu verstehen"
+      ],
+      "hint": "Текст легко зрозуміти?",
+      "why": "У питанні *Ist* — перше, далі підмет, *leicht* і в кінці *zu verstehen*."
+    },
+    {
+      "id": "brauchen-haben-sein-zu-25",
+      "type": "order",
+      "words": [
+        "Sie",
+        "brauchen",
+        "nur",
+        "hier",
+        "zu",
+        "klicken"
+      ],
+      "answer": [
+        "Sie brauchen nur hier zu klicken",
+        "Hier brauchen Sie nur zu klicken"
+      ],
+      "hint": "Вам треба лише натиснути тут.",
+      "why": "*nur brauchen … zu* — «досить лише». *zu klicken* стоїть у кінці, *hier* може бути й на початку."
+    }
+  ]
+}

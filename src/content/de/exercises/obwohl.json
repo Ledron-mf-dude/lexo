@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "obwohl-1",
+      "type": "choice",
+      "q": "Wir gehen spazieren, obwohl es ___.",
+      "options": [
+        "kalt ist",
+        "ist kalt",
+        "kalt",
+        "kalt sein"
+      ],
+      "answer": 0,
+      "why": "*obwohl* — підрядний сполучник, тому *ist* стоїть у кінці. *ist kalt* — порядок звичайного речення, без *ist* речення неповне."
+    },
+    {
+      "id": "obwohl-2",
+      "type": "choice",
+      "q": "Tom geht zur Arbeit, ___ er krank ist.",
+      "options": [
+        "obwohl",
+        "trotzdem",
+        "deshalb",
+        "aber"
+      ],
+      "answer": 0,
+      "why": "*ist* стоїть у кінці, а хвороба — перешкода: *obwohl*. *trotzdem* і *deshalb* вимагають дієслова одразу після себе, після *aber* було б *er ist krank*."
+    },
+    {
+      "id": "obwohl-3",
+      "type": "choice",
+      "q": "Tom ist krank, ___ geht er zur Arbeit.",
+      "options": [
+        "trotzdem",
+        "obwohl",
+        "aber",
+        "weil"
+      ],
+      "answer": 0,
+      "why": "Одразу після пропуску стоїть *geht*, а результат несподіваний: *trotzdem*. *obwohl* і *weil* відправляють дієслово в кінець, після *aber* було б *er geht*."
+    },
+    {
+      "id": "obwohl-4",
+      "type": "choice",
+      "q": "Obwohl es regnet, ___ spazieren.",
+      "options": [
+        "gehen wir",
+        "wir gehen",
+        "aber wir gehen",
+        "aber gehen wir"
+      ],
+      "answer": 0,
+      "why": "Підрядне займає перше місце, тому далі одразу дієслово: *gehen wir*. Другого сполучника *aber* після *obwohl* немає, хоч українською кажемо «хоча …, але …»."
+    },
+    {
+      "id": "obwohl-5",
+      "type": "choice",
+      "q": "Ich bleibe zu Hause, ___ ich Fieber habe.",
+      "options": [
+        "weil",
+        "obwohl",
+        "trotzdem",
+        "deshalb"
+      ],
+      "answer": 0,
+      "why": "Температура — природна причина лишитися вдома: *weil*. *obwohl* означало б, що вона мала б цьому завадити; *trotzdem* і *deshalb* не відправляють дієслово в кінець."
+    },
+    {
+      "id": "obwohl-6",
+      "type": "choice",
+      "q": "Sie hat das Kleid gekauft, ___ es viel zu teuer war.",
+      "options": [
+        "obwohl",
+        "weil",
+        "trotzdem",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Зависока ціна мала б завадити покупці — *obwohl*. *weil* назвало б її причиною купити; *trotzdem* потребує дієслова одразу після себе."
+    },
+    {
+      "id": "obwohl-7",
+      "type": "choice",
+      "q": "Mein Opa ist achtzig, ___ er arbeitet noch jeden Tag im Garten.",
+      "options": [
+        "aber",
+        "obwohl",
+        "trotzdem",
+        "weil"
+      ],
+      "answer": 0,
+      "why": "*er arbeitet* — звичайний порядок, він буває після *aber*. З *trotzdem* було б *trotzdem arbeitet er*, а після *obwohl* і *weil* дієслово стоїть у кінці."
+    },
+    {
+      "id": "obwohl-8",
+      "type": "choice",
+      "q": "Оберіть речення з тим самим змістом: „Die Wohnung ist klein. Trotzdem gefällt sie mir.“",
+      "options": [
+        "Die Wohnung gefällt mir, obwohl sie klein ist.",
+        "Die Wohnung ist klein, obwohl sie mir gefällt.",
+        "Die Wohnung gefällt mir, weil sie klein ist.",
+        "Die Wohnung gefällt mir nicht, obwohl sie klein ist."
+      ],
+      "answer": 0,
+      "why": "Перешкода — *sie ist klein*, тому *obwohl* стоїть при ній. Якщо поставити *obwohl* до *sie gefällt mir*, перешкода і результат поміняються місцями; *weil* зробило б малий розмір перевагою."
+    },
+    {
+      "id": "obwohl-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Obwohl Anna wenig Zeit hat, hilft sie mir.",
+        "Obwohl Anna wenig Zeit hat, sie hilft mir.",
+        "Obwohl Anna hat wenig Zeit, hilft sie mir.",
+        "Obwohl Anna wenig Zeit hat, aber sie hilft mir."
+      ],
+      "answer": 0,
+      "why": "У підрядному *hat* — останнє, а головне одразу починається з *hilft*. *aber* після *obwohl* зайве.",
+      "hint": "Хоча в Анни мало часу, вона мені допомагає."
+    },
+    {
+      "id": "obwohl-10",
+      "type": "choice",
+      "q": "Er steht spät auf, obwohl er früh ___.",
+      "options": [
+        "anfangen muss",
+        "muss anfangen",
+        "fangen an muss",
+        "anfangen müssen"
+      ],
+      "answer": 0,
+      "why": "Модальне *muss* відмінюється, тому стоїть останнім, після інфінітива. *muss anfangen* — порядок головного речення."
+    },
+    {
+      "id": "obwohl-11",
+      "type": "choice",
+      "q": "Obwohl wir uns beeilt haben, ___ wir zu spät gekommen.",
+      "options": [
+        "sind",
+        "haben",
+        "aber sind",
+        "trotz sind"
+      ],
+      "answer": 0,
+      "why": "Після підрядного — одразу дієслово; *kommen* утворює Perfekt із *sein*: *sind gekommen*. *aber* тут зайве, а *trotz* стоїть лише перед іменником."
+    },
+    {
+      "id": "obwohl-12",
+      "type": "choice",
+      "q": "Оберіть речення без помилки.",
+      "options": [
+        "Lukas isst nichts, obwohl er Hunger hat.",
+        "Lukas isst nichts, trotzdem er Hunger hat.",
+        "Lukas isst nichts, obwohl er hat Hunger.",
+        "Lukas isst nichts, obwohl hat er Hunger."
+      ],
+      "answer": 0,
+      "why": "Голод — перешкода, тому *obwohl*, а *hat* — у кінці. *trotzdem* не вводить підрядного речення: *Er hat Hunger, trotzdem isst er nichts*.",
+      "hint": "Лукас нічого не їсть, хоча голодний."
+    },
+    {
+      "id": "obwohl-13",
+      "type": "fill",
+      "q": "Ich gehe joggen, ___ es stark regnet.",
+      "answer": [
+        "obwohl"
+      ],
+      "why": "Дощ мав би завадити, а *regnet* стоїть у кінці, тому *obwohl*. *weil* зробило б дощ причиною пробіжки.",
+      "hint": "(хоча)"
+    },
+    {
+      "id": "obwohl-14",
+      "type": "fill",
+      "q": "Es regnet stark, ___ gehe ich joggen.",
+      "answer": [
+        "trotzdem",
+        "dennoch"
+      ],
+      "why": "Одразу далі стоїть дієслово *gehe*, а результат несподіваний: *trotzdem* (або книжніше *dennoch*).",
+      "hint": "(все одно)"
+    },
+    {
+      "id": "obwohl-15",
+      "type": "fill",
+      "q": "Das Handy ist teuer, ___ ich kaufe es.",
+      "answer": [
+        "aber",
+        "doch"
+      ],
+      "why": "Порядок *ich kaufe* звичайний, тому *aber*: воно місця не займає. З *trotzdem* було б *trotzdem kaufe ich es*. У письмових текстах можливе й *doch*.",
+      "hint": "(але)"
+    },
+    {
+      "id": "obwohl-16",
+      "type": "fill",
+      "q": "Sie spricht gut Deutsch, obwohl sie erst ein Jahr in Köln ___ (wohnen).",
+      "answer": [
+        "wohnt"
+      ],
+      "why": "Підмет *sie* — «вона», як видно з *spricht*; дієслово після *obwohl* — у кінці: *wohnt*.",
+      "hint": "(вона; Präsens)"
+    },
+    {
+      "id": "obwohl-17",
+      "type": "fill",
+      "q": "Obwohl er lange geschlafen ___ (haben), ist er noch müde.",
+      "answer": [
+        "hat"
+      ],
+      "why": "Perfekt у підрядному: Partizip II *geschlafen*, а відмінюване *hat* — останнє.",
+      "hint": "(Perfekt)"
+    },
+    {
+      "id": "obwohl-18",
+      "type": "fill",
+      "q": "Obwohl die Prüfung schwer war, ___ (haben) alle sie bestanden.",
+      "answer": [
+        "haben"
+      ],
+      "why": "Підрядне займає перше місце, тому далі одразу дієслово головного; *alle* — множина: *haben … bestanden*.",
+      "hint": "(Perfekt)"
+    },
+    {
+      "id": "obwohl-19",
+      "type": "fill",
+      "q": "Ich ziehe die Jacke nicht an, ___ mir warm ist.",
+      "answer": [
+        "weil",
+        "da"
+      ],
+      "why": "Тепло — причина не вдягати куртку, а не перешкода, тому *weil* (або *da*). З *obwohl* вийшло б, що тепло мало б змусити її вдягти.",
+      "hint": "(obwohl чи weil?)"
+    },
+    {
+      "id": "obwohl-20",
+      "type": "order",
+      "words": [
+        "Er",
+        "arbeitet",
+        "obwohl",
+        "er",
+        "krank",
+        "ist"
+      ],
+      "answer": [
+        "Er arbeitet, obwohl er krank ist",
+        "Obwohl er krank ist, arbeitet er"
+      ],
+      "why": "Після *obwohl* дієслово *ist* — у кінці. Якщо почати з *obwohl*, головне речення починається з *arbeitet*.",
+      "hint": "Він працює, хоча хворий."
+    },
+    {
+      "id": "obwohl-21",
+      "type": "order",
+      "words": [
+        "Obwohl",
+        "es",
+        "kalt",
+        "ist",
+        "trägt",
+        "sie",
+        "keine",
+        "Jacke"
+      ],
+      "answer": [
+        "Obwohl es kalt ist, trägt sie keine Jacke",
+        "Sie trägt keine Jacke, obwohl es kalt ist"
+      ],
+      "why": "*ist* — у кінці підрядного; після коми одразу дієслово *trägt*, без «але».",
+      "hint": "Хоча холодно, вона без куртки."
+    },
+    {
+      "id": "obwohl-22",
+      "type": "order",
+      "words": [
+        "Warum",
+        "kaufst",
+        "du",
+        "das",
+        "Auto",
+        "obwohl",
+        "es",
+        "so",
+        "teuer",
+        "ist"
+      ],
+      "answer": [
+        "Warum kaufst du das Auto, obwohl es so teuer ist"
+      ],
+      "why": "Питання починається з *Warum* і дієслова, а в підрядному *ist* — останнє.",
+      "hint": "Чому ти купуєш цю машину, хоча вона така дорога?"
+    },
+    {
+      "id": "obwohl-23",
+      "type": "order",
+      "words": [
+        "Sie",
+        "ist",
+        "müde",
+        "trotzdem",
+        "geht",
+        "sie",
+        "nicht",
+        "ins",
+        "Bett"
+      ],
+      "answer": [
+        "Sie ist müde, trotzdem geht sie nicht ins Bett"
+      ],
+      "why": "*trotzdem* займає перше місце у своєму реченні, далі одразу *geht*, потім підмет.",
+      "hint": "Вона втомлена, але все одно не йде спати."
+    }
+  ]
+}

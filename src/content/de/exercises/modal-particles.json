@@ -1,0 +1,324 @@
+{
+  "questions": [
+    {
+      "id": "modal-particles-1",
+      "type": "choice",
+      "q": "Komm ___ her, ich zeige dir etwas!",
+      "options": [
+        "mal",
+        "denn",
+        "nie",
+        "eigentlich"
+      ],
+      "answer": 0,
+      "why": "Прохання пом'якшує *mal*: «Ходи-но сюди». *denn* і *eigentlich* як частки стоять у питаннях, а *nie* змінює зміст на «ніколи»."
+    },
+    {
+      "id": "modal-particles-2",
+      "type": "choice",
+      "q": "Was machst du ___ hier? Ich dachte, du bist im Urlaub!",
+      "options": [
+        "denn",
+        "doch",
+        "mal",
+        "halt"
+      ],
+      "answer": 0,
+      "why": "Здивоване, зацікавлене питання — *denn*: «А що ти тут робиш?» *doch*, *mal* і *halt* у такому питанні з *Was* не вживають: вони для прохань і тверджень."
+    },
+    {
+      "id": "modal-particles-3",
+      "type": "choice",
+      "q": "Das weißt du ___! Ich habe es dir gestern erzählt.",
+      "options": [
+        "doch",
+        "denn",
+        "mal",
+        "nie"
+      ],
+      "answer": 0,
+      "why": "Мовець нагадує про відоме: *doch* — «ти ж це знаєш». *denn* як частка буває лише в питаннях, *mal* пом'якшує прохання."
+    },
+    {
+      "id": "modal-particles-4",
+      "type": "choice",
+      "q": "Oh, Blumen! Das ist ___ nett von dir!",
+      "options": [
+        "ja",
+        "denn",
+        "nie",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "Приємне здивування передає *ja*: «Та це ж так мило!» *denn* потребує питання, а *nie* і *kein* заперечили б похвалу."
+    },
+    {
+      "id": "modal-particles-5",
+      "type": "choice",
+      "q": "„Der Zug ist weg. Dann warten wir eben.“ Що додає слово eben?",
+      "options": [
+        "Нічого не вдієш, доведеться.",
+        "Мовець дуже здивований.",
+        "Мовець ввічливо просить.",
+        "Мовець не вірить, що поїзд поїхав."
+      ],
+      "answer": 0,
+      "why": "*eben* (як і *halt*) означає примирення: «ну що ж, почекаємо». Здивування було б *ja*, а м'яке прохання — *mal*."
+    },
+    {
+      "id": "modal-particles-6",
+      "type": "choice",
+      "q": "У якому реченні denn — частка, а не «бо»?",
+      "options": [
+        "Wie heißt du denn?",
+        "Ich bleibe hier, denn es regnet.",
+        "Er kommt nicht, denn er ist krank.",
+        "Wir gehen jetzt, denn es ist spät."
+      ],
+      "answer": 0,
+      "why": "У питанні *denn* — частка: «А як тебе звати?» В інших реченнях *denn* після коми з'єднує два речення й називає причину."
+    },
+    {
+      "id": "modal-particles-7",
+      "type": "choice",
+      "q": "У якому реченні doch — частка, а не відповідь?",
+      "options": [
+        "Setz dich doch!",
+        "Kommst du nicht? — Doch, natürlich.",
+        "Magst du keinen Tee? — Doch.",
+        "Hast du kein Auto? — Doch, ein altes."
+      ],
+      "answer": 0,
+      "why": "*Setz dich doch!* — запрошення: «Та сідай же!» В інших реченнях *doch* відповідає «ні, навпаки, так» на заперечне питання."
+    },
+    {
+      "id": "modal-particles-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Kannst du mir mal helfen?",
+        "Mal kannst du mir helfen?",
+        "Kannst mal du mir helfen?",
+        "Kannst du helfen mir mal?"
+      ],
+      "answer": 0,
+      "hint": "Можеш мені допомогти?",
+      "why": "Частка стоїть у середині, після підмета й займенника: *du mir mal*. На початок вона не виходить, а інфінітив *helfen* має бути останнім."
+    },
+    {
+      "id": "modal-particles-9",
+      "type": "choice",
+      "q": "Яке прохання звучить найм'якше?",
+      "options": [
+        "Kannst du mal kurz kommen?",
+        "Komm sofort!",
+        "Du kommst jetzt!",
+        "Komm endlich!"
+      ],
+      "answer": 0,
+      "why": "Питання з *mal kurz* («на хвилинку») звучить дружньо. *sofort* («негайно»), *jetzt* і *endlich* («нарешті») роблять речення наказом."
+    },
+    {
+      "id": "modal-particles-10",
+      "type": "choice",
+      "q": "Komm ___ mit, das wird lustig!",
+      "options": [
+        "doch",
+        "denn",
+        "eigentlich",
+        "nie"
+      ],
+      "answer": 0,
+      "why": "Мовець умовляє: *Komm doch mit!* — «Та ходімо з нами!» *denn* і *eigentlich* потребують питання, *nie* суперечить запрошенню."
+    },
+    {
+      "id": "modal-particles-11",
+      "type": "choice",
+      "q": "Ich habe ___ gesagt! Hast du es vergessen?",
+      "options": [
+        "es dir doch",
+        "doch dir es",
+        "doch es dir",
+        "dir doch es"
+      ],
+      "answer": 0,
+      "why": "Спершу короткі займенники (*es*, потім *dir*), а частка — після них: *es dir doch gesagt*. В інших варіантах *es* стоїть надто далеко від дієслова."
+    },
+    {
+      "id": "modal-particles-12",
+      "type": "choice",
+      "q": "Wo wohnst du ___? Das habe ich dich noch nie gefragt.",
+      "options": [
+        "eigentlich",
+        "mal",
+        "halt",
+        "ja"
+      ],
+      "answer": 0,
+      "why": "Нову тему в питанні вводить *eigentlich*: «А де ти, власне, живеш?» *halt* і *ja* — для тверджень, *mal* — для прохань."
+    },
+    {
+      "id": "modal-particles-13",
+      "type": "choice",
+      "q": "Що означає ja в реченні „Das ist ja toll!“?",
+      "options": [
+        "Мовець приємно здивований.",
+        "Мовець відповідає на питання.",
+        "Мовець просить про щось.",
+        "Мовець сумнівається."
+      ],
+      "answer": 0,
+      "why": "Усередині речення *ja* — частка здивування: «Та це ж чудово!» «Так» воно означає лише тоді, коли стоїть окремо як відповідь."
+    },
+    {
+      "id": "modal-particles-14",
+      "type": "choice",
+      "q": "Ruf ___ an, wenn du Zeit hast!",
+      "options": [
+        "doch mal",
+        "mal doch",
+        "denn mal",
+        "mal denn"
+      ],
+      "answer": 0,
+      "why": "У сполученні порядок сталий: спершу *doch*, потім *mal*. *denn* як частка в наказовому реченні не вживається."
+    },
+    {
+      "id": "modal-particles-15",
+      "type": "fill",
+      "q": "Du kennst Tom? Woher kennst du ihn ___?",
+      "answer": [
+        "denn"
+      ],
+      "hint": "(зацікавлене питання; частка на d-)",
+      "why": "У питанні цікавість показує *denn*: «А звідки ти його знаєш?» *doch* у такому питанні не вживають."
+    },
+    {
+      "id": "modal-particles-16",
+      "type": "fill",
+      "q": "Zeig ___ dein neues Handy!",
+      "answer": [
+        "mal"
+      ],
+      "hint": "(«покажи-но»; три літери)",
+      "why": "Українське «-но» в проханні — *mal*: *Zeig mal!* — «Покажи-но!»"
+    },
+    {
+      "id": "modal-particles-17",
+      "type": "fill",
+      "q": "Warum fragst du? Du weißt es ___!",
+      "answer": [
+        "doch"
+      ],
+      "hint": "(нагадуємо: «ти ж знаєш»; чотири літери)",
+      "why": "Мовець заперечує співрозмовникові й нагадує про відоме: *doch*. Частка стоїть після займенника *es*."
+    },
+    {
+      "id": "modal-particles-18",
+      "type": "fill",
+      "q": "Oh, es schneit ___!",
+      "answer": [
+        "ja"
+      ],
+      "hint": "(здивування; дві літери)",
+      "why": "Раптове здивування у твердженні — *ja*: «Ого, сніг іде!»"
+    },
+    {
+      "id": "modal-particles-19",
+      "type": "fill",
+      "q": "Das kann man nicht ändern. So ist das ___.",
+      "answer": [
+        "eben",
+        "halt",
+        "nun mal"
+      ],
+      "hint": "(нічого не вдієш)",
+      "why": "Примирення передають *eben* або *halt*: «Таке вже воно є». Так само кажуть і *nun mal*."
+    },
+    {
+      "id": "modal-particles-20",
+      "type": "fill",
+      "q": "Komm doch ___ vorbei, wenn du Zeit hast!",
+      "answer": [
+        "mal"
+      ],
+      "hint": "(«якось»; доповніть сполучення з doch)",
+      "why": "*doch mal* — сталий порядок двох часток: *doch* запрошує, *mal* робить запрошення невимушеним."
+    },
+    {
+      "id": "modal-particles-21",
+      "type": "fill",
+      "q": "Wie alt bist du ___?",
+      "answer": [
+        "eigentlich"
+      ],
+      "hint": "(«а, власне»; частка на e-)",
+      "why": "*eigentlich* вводить нову тему й робить питання невимушеним: «А скільки тобі, власне, років?»"
+    },
+    {
+      "id": "modal-particles-22",
+      "type": "order",
+      "words": [
+        "Komm",
+        "doch",
+        "mal",
+        "her"
+      ],
+      "answer": [
+        "Komm doch mal her"
+      ],
+      "hint": "Та ходи-но сюди!",
+      "why": "Частки стоять між дієсловом і префіксом *her*, спершу *doch*, потім *mal*."
+    },
+    {
+      "id": "modal-particles-23",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "mal",
+        "helfen"
+      ],
+      "answer": [
+        "Kannst du mir mal helfen"
+      ],
+      "hint": "Можеш мені допомогти (на хвилинку)?",
+      "why": "*mal* стоїть після підмета й займенника *mir*, інфінітив — у кінці."
+    },
+    {
+      "id": "modal-particles-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "ja",
+        "eine",
+        "tolle",
+        "Idee"
+      ],
+      "answer": [
+        "Das ist ja eine tolle Idee"
+      ],
+      "hint": "Та це ж чудова ідея!",
+      "why": "*ja* — одразу після дієслова, перед новою інформацією *eine tolle Idee*."
+    },
+    {
+      "id": "modal-particles-25",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "denn",
+        "nichts",
+        "gesagt"
+      ],
+      "answer": [
+        "Warum hast du denn nichts gesagt"
+      ],
+      "hint": "А чому ж ти нічого не сказав?",
+      "why": "*denn* у питанні стоїть після підмета *du* і перед *nichts*; Partizip II — у кінці."
+    }
+  ]
+}

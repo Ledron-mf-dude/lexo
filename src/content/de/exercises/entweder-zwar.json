@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "entweder-zwar-1",
+      "type": "choice",
+      "q": "Wir haben nur einen Tag frei. Wir fahren entweder ans Meer ___ in die Berge.",
+      "options": [
+        "oder",
+        "und",
+        "noch",
+        "aber"
+      ],
+      "answer": 0,
+      "why": "Можливе щось одне, тому *entweder … oder*. *und* суперечить вибору, *noch* — пара до *weder*, *aber* — до *zwar*."
+    },
+    {
+      "id": "entweder-zwar-2",
+      "type": "choice",
+      "q": "Die Wohnung ist zwar klein, ___ sie ist sehr gemütlich.",
+      "options": [
+        "aber",
+        "sondern",
+        "oder",
+        "als auch"
+      ],
+      "answer": 0,
+      "why": "Після *zwar* слухач чекає на *aber*: «щоправда …, але». *sondern* потребує заперечення (*nicht klein, sondern …*), *oder* — пара до *entweder*."
+    },
+    {
+      "id": "entweder-zwar-3",
+      "type": "choice",
+      "q": "Einerseits ___ gern in der Stadt, andererseits ist es dort sehr laut.",
+      "options": [
+        "wohne ich",
+        "ich wohne",
+        "ich",
+        "dass ich wohne"
+      ],
+      "answer": 0,
+      "why": "*Einerseits* займає перше місце, тому далі дієслово, а потім підмет: *wohne ich*. *ich wohne* поставило б дієслово на третє місце."
+    },
+    {
+      "id": "entweder-zwar-4",
+      "type": "choice",
+      "q": "Einerseits ist der Job interessant, andererseits ___ wenig Geld.",
+      "options": [
+        "verdient man",
+        "man verdient",
+        "man",
+        "verdienen man"
+      ],
+      "answer": 0,
+      "why": "*Andererseits* — прислівник на першому місці, тому дієслово йде перед підметом: *verdient man*. *Man* потребує форми *verdient*, а не *verdienen*."
+    },
+    {
+      "id": "entweder-zwar-5",
+      "type": "choice",
+      "q": "Er ist zwar müde, aber ___.",
+      "options": [
+        "er arbeitet weiter",
+        "arbeitet er weiter",
+        "er weiter arbeitet",
+        "weiter er arbeitet"
+      ],
+      "answer": 0,
+      "why": "*Aber* місця не займає, тому порядок звичайний: підмет, дієслово. *arbeitet er weiter* було б правильним після *trotzdem*, а дієслово в кінці — після *obwohl*."
+    },
+    {
+      "id": "entweder-zwar-6",
+      "type": "choice",
+      "q": "___ regnet es, aber wir gehen trotzdem spazieren.",
+      "options": [
+        "Zwar",
+        "Obwohl",
+        "Entweder",
+        "Weder"
+      ],
+      "answer": 0,
+      "why": "Дієслово *regnet* стоїть одразу після слова, а далі є *aber*, тому *zwar*. Після *obwohl* дієслово було б у кінці (*Obwohl es regnet, gehen wir …*), *entweder* потребує *oder*."
+    },
+    {
+      "id": "entweder-zwar-7",
+      "type": "choice",
+      "q": "___ das Auto alt ist, fährt es gut.",
+      "options": [
+        "Obwohl",
+        "Zwar",
+        "Einerseits",
+        "Aber"
+      ],
+      "answer": 0,
+      "why": "Дієслово *ist* у кінці, отже це підрядне речення з *obwohl*. Після *zwar* і *einerseits* дієслово йшло б одразу: *Zwar ist das Auto alt, aber …*."
+    },
+    {
+      "id": "entweder-zwar-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Zwar kostet das Handy viel, aber es ist gut.",
+        "Zwar das Handy kostet viel, aber es ist gut.",
+        "Zwar kostet das Handy viel, aber ist es gut.",
+        "Zwar kostet das Handy viel, sondern es ist gut."
+      ],
+      "answer": 0,
+      "hint": "Телефон, щоправда, дорогий, але добрий.",
+      "why": "Після *zwar* на початку — дієслово, після *aber* — звичайний порядок *es ist*. *sondern* тут неможливе, бо в першій частині немає заперечення."
+    },
+    {
+      "id": "entweder-zwar-9",
+      "type": "choice",
+      "q": "Was bedeutet „Entweder Lea oder Max kommt mit“?",
+      "options": [
+        "Nur eine Person kommt mit.",
+        "Beide kommen mit.",
+        "Niemand kommt mit.",
+        "Lea kommt mit, und Max kommt später."
+      ],
+      "answer": 0,
+      "why": "*Entweder … oder* — вибір: прийде хтось один. Обоє — *sowohl … als auch*, ніхто — *weder … noch*."
+    },
+    {
+      "id": "entweder-zwar-10",
+      "type": "choice",
+      "q": "Obwohl die Prüfung schwer war, ___.",
+      "options": [
+        "haben alle sie bestanden",
+        "aber alle haben sie bestanden",
+        "alle haben sie bestanden",
+        "aber haben alle sie bestanden"
+      ],
+      "answer": 0,
+      "hint": "Хоча іспит був важкий, усі його склали.",
+      "why": "Підрядне з *obwohl* займає перше місце, тому далі дієслово: *haben alle …*. *aber* поєднується зі *zwar*, а не з *obwohl*, хоч українською кажуть «хоч …, але»."
+    },
+    {
+      "id": "entweder-zwar-11",
+      "type": "choice",
+      "q": "Wir treffen uns am Samstag, ___ um zehn Uhr am Bahnhof.",
+      "options": [
+        "und zwar",
+        "zwar",
+        "aber zwar",
+        "einerseits"
+      ],
+      "answer": 0,
+      "why": "«А саме» — *und zwar*: воно уточнює сказане. Саме *zwar* означає «щоправда» і потребує *aber*."
+    },
+    {
+      "id": "entweder-zwar-12",
+      "type": "choice",
+      "q": "Entweder du rufst ihn heute an, oder ___.",
+      "options": [
+        "ich schreibe ihm eine E-Mail",
+        "schreibe ich ihm eine E-Mail",
+        "ich ihm eine E-Mail schreibe",
+        "schreiben ich ihm eine E-Mail"
+      ],
+      "answer": 0,
+      "hint": "Або ти йому сьогодні подзвониш, або я напишу йому листа.",
+      "why": "*Oder* місця не займає, тож порядок звичайний: *ich schreibe*. Дієслово перед підметом можливе після *entweder*, але не після *oder*, а в кінці воно буває лише в підрядному."
+    },
+    {
+      "id": "entweder-zwar-13",
+      "type": "fill",
+      "q": "Ich lerne ___ am Vormittag oder am Abend, nie den ganzen Tag.",
+      "answer": [
+        "entweder"
+      ],
+      "hint": "(або … або)",
+      "why": "У другій частині *oder*, і можливе лише одне: *entweder … oder*."
+    },
+    {
+      "id": "entweder-zwar-14",
+      "type": "fill",
+      "q": "Das Hotel ist ___ teuer, aber das Essen ist sehr gut.",
+      "answer": [
+        "zwar"
+      ],
+      "hint": "(щоправда)",
+      "why": "Визнаємо мінус, а далі головне з *aber*: *zwar …, aber*."
+    },
+    {
+      "id": "entweder-zwar-15",
+      "type": "fill",
+      "q": "Einerseits möchte ich ein Haus kaufen, ___ habe ich Angst vor so viel Arbeit.",
+      "answer": [
+        "andererseits"
+      ],
+      "hint": "(з іншого боку)",
+      "why": "Пара до *einerseits* — *andererseits*. Після неї одразу дієслово *habe*."
+    },
+    {
+      "id": "entweder-zwar-16",
+      "type": "fill",
+      "q": "Mein Handy ist zwar alt, ___ es funktioniert noch gut.",
+      "answer": [
+        "aber"
+      ],
+      "why": "*Zwar* завжди має продовження з *aber*, а порядок слів після *aber* звичайний."
+    },
+    {
+      "id": "entweder-zwar-17",
+      "type": "fill",
+      "q": "Entweder nehmen wir den Bus, ___ wir gehen zu Fuß.",
+      "answer": [
+        "oder"
+      ],
+      "why": "Пара до *entweder* — *oder*, і порядок після нього звичайний: *wir gehen*."
+    },
+    {
+      "id": "entweder-zwar-18",
+      "type": "fill",
+      "q": "___ ist das Internet nützlich, andererseits verliert man viel Zeit.",
+      "answer": [
+        "Einerseits"
+      ],
+      "hint": "(з одного боку)",
+      "why": "У другій частині *andererseits*, отже перша починається з *einerseits*: зважуємо дві сторони."
+    },
+    {
+      "id": "entweder-zwar-19",
+      "type": "fill",
+      "q": "Ich brauche deine Hilfe, und ___ sofort.",
+      "answer": [
+        "zwar"
+      ],
+      "hint": "(а саме, причому)",
+      "why": "*Und zwar* — «а саме, причому»: уточнюємо, коли потрібна допомога."
+    },
+    {
+      "id": "entweder-zwar-20",
+      "type": "order",
+      "words": [
+        "Die",
+        "Wohnung",
+        "ist",
+        "zwar",
+        "klein",
+        "aber",
+        "sie",
+        "ist",
+        "billig"
+      ],
+      "answer": [
+        "Die Wohnung ist zwar klein, aber sie ist billig",
+        "Zwar ist die Wohnung klein, aber sie ist billig"
+      ],
+      "hint": "Квартира, щоправда, мала, але дешева.",
+      "why": "*Zwar* стоїть після дієслова або на початку, тоді дієслово йде одразу за ним. Після *aber* — *sie ist*."
+    },
+    {
+      "id": "entweder-zwar-21",
+      "type": "order",
+      "words": [
+        "Einerseits",
+        "ist",
+        "das",
+        "Auto",
+        "praktisch",
+        "andererseits",
+        "ist",
+        "es",
+        "teuer"
+      ],
+      "answer": [
+        "Einerseits ist das Auto praktisch, andererseits ist es teuer",
+        "Das Auto ist einerseits praktisch, andererseits ist es teuer"
+      ],
+      "hint": "З одного боку, авто практичне, з іншого — дороге.",
+      "why": "І *einerseits*, і *andererseits* займають перше місце, тому дієслово *ist* іде одразу після них."
+    },
+    {
+      "id": "entweder-zwar-22",
+      "type": "order",
+      "words": [
+        "Entweder",
+        "du",
+        "hilfst",
+        "mir",
+        "oder",
+        "ich",
+        "mache",
+        "es",
+        "allein"
+      ],
+      "answer": [
+        "Entweder du hilfst mir, oder ich mache es allein",
+        "Entweder hilfst du mir, oder ich mache es allein"
+      ],
+      "hint": "Або ти мені допоможеш, або я зроблю це сам.",
+      "why": "Після *entweder* можна поставити і підмет, і дієслово, а після *oder* порядок звичайний: *ich mache*."
+    },
+    {
+      "id": "entweder-zwar-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "ist",
+        "zwar",
+        "müde",
+        "aber",
+        "er",
+        "arbeitet",
+        "weiter"
+      ],
+      "answer": [
+        "Er ist zwar müde, aber er arbeitet weiter",
+        "Zwar ist er müde, aber er arbeitet weiter"
+      ],
+      "hint": "Він, щоправда, втомлений, але працює далі.",
+      "why": "*Zwar* стоїть після *ist* або на початку речення. Після *aber* підмет іде перед дієсловом."
+    }
+  ]
+}

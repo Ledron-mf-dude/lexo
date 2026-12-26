@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "indirect-speech-1",
+      "type": "choice",
+      "q": "Tom: „Ich habe keine Zeit.“ → Tom sagt, dass ___ keine Zeit hat.",
+      "options": [
+        "er",
+        "ich",
+        "du",
+        "wir"
+      ],
+      "answer": 0,
+      "why": "Том говорить про себе, а переказуєте ви, тому *ich* стає *er*. З *ich* вийшло б, що часу немає у вас, та й форма *hat* до *ich* не пасує."
+    },
+    {
+      "id": "indirect-speech-2",
+      "type": "choice",
+      "q": "Anna sagt, ___.",
+      "options": [
+        "sie ist krank",
+        "sie krank ist",
+        "dass sie ist krank",
+        "ist sie krank"
+      ],
+      "answer": 0,
+      "why": "Без *dass* порядок звичайний: *sie ist krank*. *sie krank ist* потребувало б *dass* на початку, а після *dass* дієслово мало б стояти в кінці."
+    },
+    {
+      "id": "indirect-speech-3",
+      "type": "choice",
+      "q": "Lea: „Kommst du mit?“ → Lea fragt mich, ___.",
+      "options": [
+        "ob ich mitkomme",
+        "dass ich mitkomme",
+        "ob komme ich mit",
+        "ob du mitkommst"
+      ],
+      "answer": 0,
+      "why": "Питання без питального слова вводить *ob*, дієслово — в кінці. Лея звертається до мене, тому *du* стає *ich*; *dass* питання не вводить."
+    },
+    {
+      "id": "indirect-speech-4",
+      "type": "choice",
+      "q": "Herr Weber: „Warten Sie bitte!“ → Herr Weber sagt, ich ___ warten.",
+      "options": [
+        "soll",
+        "will",
+        "werde",
+        "darf"
+      ],
+      "answer": 0,
+      "why": "Прохання чи наказ переказуємо через *sollen*: «каже, щоб я почекав». *will* — моє бажання, *werde* — майбутнє, *darf* — дозвіл."
+    },
+    {
+      "id": "indirect-speech-5",
+      "type": "choice",
+      "q": "Der Politiker sagt, er ___ keine Fehler gemacht.",
+      "options": [
+        "habe",
+        "haben",
+        "hättest",
+        "sei"
+      ],
+      "answer": 0,
+      "why": "Konjunktiv I від *haben* для *er* — *habe*: журналіст передає чужі слова. *sei* не підходить, бо *machen* утворює минуле з *haben*; *haben* — множина."
+    },
+    {
+      "id": "indirect-speech-6",
+      "type": "choice",
+      "q": "Im Radio heißt es, das Wetter ___ morgen besser.",
+      "options": [
+        "werde",
+        "werden",
+        "worden",
+        "werdest"
+      ],
+      "answer": 0,
+      "why": "Підмет *das Wetter* — однина, Konjunktiv I від *werden* — *werde*: «за словами радіо, погода покращиться». *werden* — множина, *worden* — форма для пасиву."
+    },
+    {
+      "id": "indirect-speech-7",
+      "type": "choice",
+      "q": "Die Firma schreibt, die Preise ___ stabil.",
+      "options": [
+        "seien",
+        "sei",
+        "seid",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Підмет *die Preise* — множина, тому Konjunktiv I від *sein* — *seien*. *sei* — однина, *seid* — форма для *ihr*, *sein* — інфінітив."
+    },
+    {
+      "id": "indirect-speech-8",
+      "type": "choice",
+      "q": "„Der Mann sagt, er sei 90 Jahre alt.“ Що показує форма sei?",
+      "options": [
+        "Автор передає чужі слова.",
+        "Автор дає наказ.",
+        "Автор розповідає про минуле.",
+        "Автор висловлює бажання."
+      ],
+      "answer": 0,
+      "why": "*sei* тут — Konjunktiv I непрямої мови: «за його словами, йому 90 років». Час теперішній, наказу чи бажання немає."
+    },
+    {
+      "id": "indirect-speech-9",
+      "type": "choice",
+      "q": "Max: „Ich bin müde.“ → Max hat gesagt, ___.",
+      "options": [
+        "dass er müde ist",
+        "dass er ist müde",
+        "dass ich müde ist",
+        "ob er müde ist"
+      ],
+      "answer": 0,
+      "why": "Час лишається як у прямій мові (*bin* → *ist*), хоч *hat gesagt* — минуле. Дієслово після *dass* — у кінці; *ob* вводить лише питання."
+    },
+    {
+      "id": "indirect-speech-10",
+      "type": "choice",
+      "q": "Olena schrieb im Mai: „Ich komme morgen.“ Heute ist Dezember. → Olena schrieb im Mai, dass sie ___ kommt.",
+      "options": [
+        "am nächsten Tag",
+        "morgen",
+        "gestern",
+        "heute"
+      ],
+      "answer": 0,
+      "why": "Минуло багато часу, тож її «завтра» — не наше *morgen*, а *am nächsten Tag* («наступного дня»). З *morgen* вийшло б, що вона приїде завтра від сьогодні."
+    },
+    {
+      "id": "indirect-speech-11",
+      "type": "choice",
+      "q": "Frau Klein: „Ich mag meine Arbeit.“ → Frau Klein sagt, dass sie ___ Arbeit mag.",
+      "options": [
+        "ihre",
+        "meine",
+        "seine",
+        "unsere"
+      ],
+      "answer": 0,
+      "why": "Фрау Кляйн говорить про свою роботу: *ich → sie*, *meine → ihre*. *meine* означало б роботу того, хто переказує, *seine* — роботу чоловіка."
+    },
+    {
+      "id": "indirect-speech-12",
+      "type": "choice",
+      "q": "Meine Mutter zu mir: „Ruf mich bitte an!“ → Meine Mutter sagt, ___.",
+      "options": [
+        "ich soll sie anrufen",
+        "ich soll mich anrufen",
+        "ich sie anrufen soll",
+        "dass ich rufe sie an"
+      ],
+      "answer": 0,
+      "why": "Прохання — *sollen*, а *mich* (мама) стає *sie*. Без *dass* дієслово *soll* стоїть на другому місці, тому *ich sie anrufen soll* тут неправильне."
+    },
+    {
+      "id": "indirect-speech-13",
+      "type": "choice",
+      "q": "Laut ___ Wetterbericht bleibt es warm.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*laut* («згідно з») уживаємо з Dativ: *der Wetterbericht* → *dem Wetterbericht*. *den* — Akkusativ, *der* — Nominativ."
+    },
+    {
+      "id": "indirect-speech-14",
+      "type": "fill",
+      "q": "Tom: „Ich bin müde.“ → Tom sagt, dass er müde ___ (sein).",
+      "answer": [
+        "ist",
+        "sei"
+      ],
+      "why": "У розмові — звичайне *ist*, у новинах чи офіційному тексті — *sei*. Після *dass* дієслово стоїть у кінці."
+    },
+    {
+      "id": "indirect-speech-15",
+      "type": "fill",
+      "q": "Anna: „Hast du morgen Zeit?“ → Anna fragt, ___ ich morgen Zeit habe.",
+      "answer": [
+        "ob"
+      ],
+      "why": "Питального слова немає, тому «чи» — *ob*, а *habe* переходить у кінець."
+    },
+    {
+      "id": "indirect-speech-16",
+      "type": "fill",
+      "q": "Der Arzt: „Trinken Sie viel Wasser!“ → Der Arzt sagt, ich ___ viel Wasser trinken.",
+      "answer": [
+        "soll",
+        "solle",
+        "sollte"
+      ],
+      "hint": "(sollen)",
+      "why": "Наказовий спосіб переказуємо через *sollen*: *ich soll trinken* — «щоб я пив». В офіційному тексті можливі й *solle* або *sollte*."
+    },
+    {
+      "id": "indirect-speech-17",
+      "type": "fill",
+      "q": "Lukas: „Ich besuche meine Oma.“ → Lukas sagt, dass er ___ Oma besucht.",
+      "answer": [
+        "seine"
+      ],
+      "why": "Ідеться про бабусю Лукаса: *meine* → *seine*. Українською було б «свою», а німецькою — слово, що відповідає *er*."
+    },
+    {
+      "id": "indirect-speech-18",
+      "type": "fill",
+      "q": "In der Zeitung steht: Der Chef sagt, er ___ (haben) heute keine Zeit.",
+      "answer": [
+        "habe"
+      ],
+      "hint": "(Konjunktiv I)",
+      "why": "Konjunktiv I для *er* має закінчення *-e*: *er habe*. Звичайна форма була б *hat*."
+    },
+    {
+      "id": "indirect-speech-19",
+      "type": "fill",
+      "q": "In der Zeitung steht, das Museum ___ (sein) bis Mai geschlossen.",
+      "answer": [
+        "sei"
+      ],
+      "hint": "(Konjunktiv I)",
+      "why": "*sein* у Konjunktiv I — *sei*, єдина форма без *-e*. Газета передає чиїсь слова."
+    },
+    {
+      "id": "indirect-speech-20",
+      "type": "fill",
+      "q": "Frau Weber: „Wo ist der Bahnhof?“ → Frau Weber fragt, wo der Bahnhof ___.",
+      "answer": [
+        "ist",
+        "sei"
+      ],
+      "why": "У непрямому питанні дієслово стоїть у кінці: *wo der Bahnhof ist*. У письмовому стилі можливе й *sei*."
+    },
+    {
+      "id": "indirect-speech-21",
+      "type": "order",
+      "words": [
+        "Hat",
+        "er",
+        "gesagt",
+        "dass",
+        "er",
+        "morgen",
+        "kommt"
+      ],
+      "answer": [
+        "Hat er gesagt, dass er morgen kommt"
+      ],
+      "hint": "Він сказав, що прийде завтра?",
+      "why": "Після *dass* дієслово *kommt* — у кінці. Час не змінюємо, хоча *hat gesagt* — минуле."
+    },
+    {
+      "id": "indirect-speech-22",
+      "type": "order",
+      "words": [
+        "Frag",
+        "ihn",
+        "bitte",
+        "wann",
+        "er",
+        "kommt"
+      ],
+      "answer": [
+        "Frag ihn bitte, wann er kommt",
+        "Bitte frag ihn, wann er kommt"
+      ],
+      "hint": "Спитай його, будь ласка, коли він прийде.",
+      "why": "Непряме питання: *wann*, підмет, а *kommt* — останнє."
+    },
+    {
+      "id": "indirect-speech-23",
+      "type": "order",
+      "words": [
+        "Meine",
+        "Mutter",
+        "sagt",
+        "ich",
+        "soll",
+        "warten"
+      ],
+      "answer": [
+        "Meine Mutter sagt, ich soll warten",
+        "Ich soll warten, sagt meine Mutter"
+      ],
+      "hint": "Мама каже, щоб я почекав.",
+      "why": "«Щоб я почекав» — *ich soll warten*. Без *dass* порядок звичайний: *soll* — на другому місці."
+    },
+    {
+      "id": "indirect-speech-24",
+      "type": "order",
+      "words": [
+        "Er",
+        "sagt",
+        "er",
+        "habe",
+        "kein",
+        "Geld"
+      ],
+      "answer": [
+        "Er sagt, er habe kein Geld",
+        "Er habe kein Geld, sagt er"
+      ],
+      "hint": "Він каже, що в нього немає грошей.",
+      "why": "*habe* — Konjunktiv I: мовець лише передає чужі слова. Без *dass* дієслово стоїть на другому місці."
+    }
+  ]
+}

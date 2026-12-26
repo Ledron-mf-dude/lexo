@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "konjunktiv-ii-forms-1",
+      "type": "choice",
+      "q": "Wollen wir morgen zusammen kochen? Das ___ schön!",
+      "options": [
+        "wäre",
+        "war",
+        "hätte",
+        "würde"
+      ],
+      "answer": 0,
+      "why": "«Це було б гарно» — *sein* має власну форму *wäre*. *war* — «було», а мова про завтра; *hätte* — від *haben*; *würde* потребує ще й інфінітива."
+    },
+    {
+      "id": "konjunktiv-ii-forms-2",
+      "type": "choice",
+      "q": "Ich ___ das anders machen.",
+      "options": [
+        "würde",
+        "wurde",
+        "hätte",
+        "wäre"
+      ],
+      "answer": 0,
+      "why": "*machen* — звичайне дієслово, тому «би» = *würde* + інфінітив. *wurde* без Umlaut — минулий час від *werden*; *hätte* і *wäre* з простим інфінітивом *machen* не поєднуються."
+    },
+    {
+      "id": "konjunktiv-ii-forms-3",
+      "type": "choice",
+      "q": "Mit mehr Geld ___ wir ein Haus mit Garten.",
+      "options": [
+        "hätten",
+        "hätte",
+        "wären",
+        "würden"
+      ],
+      "answer": 0,
+      "why": "«Мали б» — *haben* у Konjunktiv II, з *wir* — *hätten*. *hätte* — форма для *ich* та *er*; *wären* — «були б»; після *würden* бракує інфінітива."
+    },
+    {
+      "id": "konjunktiv-ii-forms-4",
+      "type": "choice",
+      "q": "Er ___ uns morgen helfen, aber er hat keine Lust.",
+      "options": [
+        "könnte",
+        "könntet",
+        "konnte",
+        "könnten"
+      ],
+      "answer": 0,
+      "why": "«Міг би» — *er könnte*: форми *ich* та *er* однакові, без *-t*. *konnte* — «міг» у минулому, а йдеться про завтра; *könntet* — для *ihr*, *könnten* — для *wir / sie*."
+    },
+    {
+      "id": "konjunktiv-ii-forms-5",
+      "type": "choice",
+      "q": "Wie ___ es mit einem Spaziergang?",
+      "options": [
+        "wäre",
+        "würde",
+        "hätte",
+        "wären"
+      ],
+      "answer": 0,
+      "why": "Стала пропозиція «як щодо…?» — *Wie wäre es mit …?* + Dativ. Підмет *es* — однина, тому не *wären*; *würde* і *hätte* у цій фразі не вживаються."
+    },
+    {
+      "id": "konjunktiv-ii-forms-6",
+      "type": "choice",
+      "q": "Ich ___, wir machen jetzt eine Pause.",
+      "options": [
+        "würde sagen",
+        "würde gesagt",
+        "wurde sagen",
+        "würde zu sagen"
+      ],
+      "answer": 0,
+      "why": "Обережна думка — *Ich würde sagen, …*: *würde* + інфінітив без *zu*. *gesagt* — Partizip II, *wurde* — минулий час від *werden*."
+    },
+    {
+      "id": "konjunktiv-ii-forms-7",
+      "type": "choice",
+      "q": "Яка форма Konjunktiv II від kommen?",
+      "options": [
+        "er käme",
+        "er kame",
+        "er kommte",
+        "er kämt"
+      ],
+      "answer": 0,
+      "why": "Беремо Präteritum *kam*, додаємо Umlaut і *-e*: *käme*. Без Umlaut (*kame*) такої форми немає, *kommte* утворено як від правильного дієслова, а *er* не має закінчення *-t*."
+    },
+    {
+      "id": "konjunktiv-ii-forms-8",
+      "type": "choice",
+      "q": "Können wir uns auch am Freitag treffen? — Ja, das ___.",
+      "options": [
+        "ginge",
+        "ging",
+        "gänge",
+        "gegangen"
+      ],
+      "answer": 0,
+      "why": "«Так, можна було б» — *das ginge*, Konjunktiv II від *gehen* (*ging* + *-e*). *ging* — минулий час, а зустріч ще попереду; *gegangen* — Partizip II."
+    },
+    {
+      "id": "konjunktiv-ii-forms-9",
+      "type": "choice",
+      "q": "Як сказати «Я мав би більше часу»?",
+      "options": [
+        "Ich hätte mehr Zeit.",
+        "Ich wäre mehr Zeit.",
+        "Ich hatte mehr Zeit.",
+        "Ich würde mehr Zeit."
+      ],
+      "answer": 0,
+      "why": "Час німецькою «мають»: *haben → hätte*. *wäre* — «був би»; *hatte* без Umlaut — «мав» у минулому; після *würde* бракує інфінітива."
+    },
+    {
+      "id": "konjunktiv-ii-forms-10",
+      "type": "choice",
+      "q": "Morgen ___ ich eigentlich arbeiten, aber ich bin krank.",
+      "options": [
+        "müsste",
+        "müssten",
+        "müsstet",
+        "gemusst"
+      ],
+      "answer": 0,
+      "why": "«Мав би (мусив би) працювати» — *ich müsste*: *musste* + Umlaut. *müssten* — для *wir / sie*, *müsstet* — для *ihr*, *gemusst* — Partizip II."
+    },
+    {
+      "id": "konjunktiv-ii-forms-11",
+      "type": "choice",
+      "q": "An deiner Stelle würde ich früher ins Bett ___.",
+      "options": [
+        "gehen",
+        "gehe",
+        "zu gehen",
+        "gegangen"
+      ],
+      "answer": 0,
+      "why": "Після *würde* у кінці стоїть інфінітив без *zu*: *würde … gehen*. Відмінюється лише *würde*, тому *gehe* неможливе."
+    },
+    {
+      "id": "konjunktiv-ii-forms-12",
+      "type": "choice",
+      "q": "___ Sie vielleicht einen Moment Zeit für mich?",
+      "options": [
+        "Hätten",
+        "Wären",
+        "Würden",
+        "Hätte"
+      ],
+      "answer": 0,
+      "why": "Ввічливе питання про час — від *haben*: *Hätten Sie … Zeit?* *Wären* — «були б», *Würden* потребує інфінітива, а *Hätte* не узгоджується з *Sie*."
+    },
+    {
+      "id": "konjunktiv-ii-forms-13",
+      "type": "choice",
+      "q": "Чому кажуть ich würde machen, а не ich machte?",
+      "options": [
+        "Бо ich machte збігається з минулим часом.",
+        "Бо machen не має минулого часу.",
+        "Бо würde робить речення минулим.",
+        "Бо machen — модальне дієслово."
+      ],
+      "answer": 0,
+      "why": "У правильних дієслів Konjunktiv II має ту саму форму, що й Präteritum: *ich machte* — «я робив». *Ich würde machen* однозначно означає «я зробив би»."
+    },
+    {
+      "id": "konjunktiv-ii-forms-14",
+      "type": "fill",
+      "q": "Es ___ (sein) besser, wenn du mit ihm sprechen würdest.",
+      "answer": [
+        "wäre"
+      ],
+      "why": "«Було б краще, якби…» — *es wäre besser*: *war* + Umlaut + *-e*. *Es war besser* означало б «було краще»."
+    },
+    {
+      "id": "konjunktiv-ii-forms-15",
+      "type": "fill",
+      "q": "Du siehst müde aus. Du ___ (müssen) mehr schlafen.",
+      "answer": [
+        "müsstest"
+      ],
+      "why": "*musste* + Umlaut, закінчення *-est* для *du*: *du müsstest*.",
+      "hint": "(Konjunktiv II: «треба було б»)"
+    },
+    {
+      "id": "konjunktiv-ii-forms-16",
+      "type": "fill",
+      "q": "Ich ___ (wissen) gern, was das kostet.",
+      "answer": [
+        "wüsste"
+      ],
+      "why": "«Хотів би знати» — *ich wüsste gern*: Präteritum *wusste* + Umlaut.",
+      "hint": "(Konjunktiv II)"
+    },
+    {
+      "id": "konjunktiv-ii-forms-17",
+      "type": "fill",
+      "q": "Am Fenster ___ (geben) es noch einen freien Tisch. Möchten Sie ihn?",
+      "answer": [
+        "gäbe"
+      ],
+      "why": "Обережна пропозиція: *es gäbe* — від *gab* + Umlaut + *-e*. *Es* — однина, тому без *-n*.",
+      "hint": "(Konjunktiv II)"
+    },
+    {
+      "id": "konjunktiv-ii-forms-18",
+      "type": "fill",
+      "q": "Ihr ___ (können) doch am Sonntag mit uns kommen!",
+      "answer": [
+        "könntet"
+      ],
+      "why": "Пропозиція «ви могли б»: *konnte* + Umlaut, для *ihr* закінчення *-t*: *ihr könntet*.",
+      "hint": "(Konjunktiv II: «могли б»)"
+    },
+    {
+      "id": "konjunktiv-ii-forms-19",
+      "type": "fill",
+      "q": "Was ___ (werden) du an meiner Stelle tun?",
+      "answer": [
+        "würdest"
+      ],
+      "why": "«Що б ти зробив?» — *würde* + інфінітив *tun*; для *du* — *würdest*.",
+      "hint": "(Konjunktiv II)"
+    },
+    {
+      "id": "konjunktiv-ii-forms-20",
+      "type": "fill",
+      "q": "Ich ___ (brauchen) kurz deine Hilfe. Hast du Zeit?",
+      "answer": [
+        "bräuchte",
+        "brauchte"
+      ],
+      "why": "Обережне прохання: *ich bräuchte* — «мені потрібна була б». Форма без Umlaut, *brauchte*, теж правильна, але збігається з минулим часом.",
+      "hint": "(Konjunktiv II)"
+    },
+    {
+      "id": "konjunktiv-ii-forms-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "würde",
+        "gern",
+        "mitkommen"
+      ],
+      "answer": [
+        "Ich würde gern mitkommen",
+        "Gern würde ich mitkommen"
+      ],
+      "why": "*würde* — на другому місці, інфінітив *mitkommen* — у кінці, без *zu*.",
+      "hint": "Я б охоче пішов з вами."
+    },
+    {
+      "id": "konjunktiv-ii-forms-22",
+      "type": "order",
+      "words": [
+        "Wie",
+        "wäre",
+        "es",
+        "mit",
+        "einem",
+        "Kaffee"
+      ],
+      "answer": [
+        "Wie wäre es mit einem Kaffee"
+      ],
+      "why": "Стала фраза *Wie wäre es mit …?*; після *mit* — Dativ: *einem Kaffee*.",
+      "hint": "Як щодо кави?"
+    },
+    {
+      "id": "konjunktiv-ii-forms-23",
+      "type": "order",
+      "words": [
+        "Was",
+        "würdest",
+        "du",
+        "an",
+        "meiner",
+        "Stelle",
+        "tun"
+      ],
+      "answer": [
+        "Was würdest du an meiner Stelle tun"
+      ],
+      "why": "Після питального слова — *würdest*, далі підмет, а інфінітив *tun* — у кінці.",
+      "hint": "Що б ти зробив на моєму місці?"
+    },
+    {
+      "id": "konjunktiv-ii-forms-24",
+      "type": "order",
+      "words": [
+        "Könnten",
+        "wir",
+        "uns",
+        "am",
+        "Freitag",
+        "treffen"
+      ],
+      "answer": [
+        "Könnten wir uns am Freitag treffen"
+      ],
+      "why": "У питанні *Könnten* — на першому місці, *treffen* — у кінці; *uns* стоїть одразу після підмета.",
+      "hint": "Ми могли б зустрітися в п'ятницю?"
+    },
+    {
+      "id": "konjunktiv-ii-forms-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "wäre",
+        "sehr",
+        "nett",
+        "von",
+        "Ihnen"
+      ],
+      "answer": [
+        "Das wäre sehr nett von Ihnen"
+      ],
+      "why": "*sein* має власну форму *wäre*, вона на другому місці.",
+      "hint": "Це було б дуже мило з Вашого боку."
+    }
+  ]
+}

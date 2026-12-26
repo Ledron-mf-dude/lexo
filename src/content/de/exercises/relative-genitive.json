@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "relative-genitive-1",
+      "type": "choice",
+      "q": "Der Mann, ___ Auto vor dem Haus steht, wohnt nicht hier.",
+      "options": [
+        "dessen",
+        "deren",
+        "den",
+        "wessen"
+      ],
+      "answer": 0,
+      "why": "Власник — *der Mann*, чоловічий рід, тому *dessen*. *deren* — для жіночого роду й множини, *wessen* лише питає «чий?», а *den* — Akkusativ і не показує приналежності."
+    },
+    {
+      "id": "relative-genitive-2",
+      "type": "choice",
+      "q": "Die Frau, ___ Sohn in meiner Klasse ist, arbeitet als Ärztin.",
+      "options": [
+        "deren",
+        "dessen",
+        "die",
+        "wessen"
+      ],
+      "answer": 0,
+      "why": "Дивимося на власника: *die Frau* → *deren*. *dessen* підказує чоловічий рід слова *Sohn*, але рід того, що належить, не враховуємо."
+    },
+    {
+      "id": "relative-genitive-3",
+      "type": "choice",
+      "q": "Die Kinder, ___ Eltern lange arbeiten, essen in der Schule.",
+      "options": [
+        "deren",
+        "dessen",
+        "die",
+        "denen"
+      ],
+      "answer": 0,
+      "why": "*Die Kinder* — множина, тому *deren*. *dessen* було б для однієї дитини (*das Kind*), а *denen* — Dativ, він не означає «чиї»."
+    },
+    {
+      "id": "relative-genitive-4",
+      "type": "choice",
+      "q": "Das Kind, ___ Mutter gerade telefoniert, weint.",
+      "options": [
+        "dessen",
+        "deren",
+        "das",
+        "wessen"
+      ],
+      "answer": 0,
+      "why": "*Das Kind* — середній рід → *dessen*. *deren* підказує жіночий рід слова *Mutter*, але вирішує власник перед комою."
+    },
+    {
+      "id": "relative-genitive-5",
+      "type": "choice",
+      "q": "Das ist der Kollege, ___ jetzt in Wien lebt.",
+      "options": [
+        "dessen Tochter",
+        "dessen die Tochter",
+        "deren Tochter",
+        "Tochter dessen"
+      ],
+      "answer": 0,
+      "hint": "Це колега, дочка якого тепер живе у Відні.",
+      "why": "Після *dessen* іменник стоїть без артикля, і *dessen* завжди перед ним. *deren* не підходить, бо власник — *der Kollege*."
+    },
+    {
+      "id": "relative-genitive-6",
+      "type": "choice",
+      "q": "Der Mann, dessen ___ Auto gestohlen wurde, ist sehr traurig.",
+      "options": [
+        "neues",
+        "neue",
+        "neuen",
+        "neuer"
+      ],
+      "answer": 0,
+      "why": "Після *dessen* прикметник має закінчення, як без артикля: *das Auto*, Nominativ → *neues*. *neue* було б після *das*, але тут артикля немає."
+    },
+    {
+      "id": "relative-genitive-7",
+      "type": "choice",
+      "q": "Das ist die Freundin, ___ ich zusammen arbeite.",
+      "options": [
+        "mit deren Bruder",
+        "deren mit Bruder",
+        "mit der Bruder",
+        "mit dessen Bruder"
+      ],
+      "answer": 0,
+      "hint": "Це подруга, з братом якої я працюю.",
+      "why": "Прийменник стоїть перед *deren*: *mit deren Bruder*. Власниця — *die Freundin*, тому не *dessen*; *mit der Bruder* не показує, чий це брат."
+    },
+    {
+      "id": "relative-genitive-8",
+      "type": "choice",
+      "q": "___ Tasche ist das? — Die gehört Anna.",
+      "options": [
+        "Wessen",
+        "Dessen",
+        "Deren",
+        "Wer"
+      ],
+      "answer": 0,
+      "why": "Це справжнє питання «чия?», тому *wessen*. *dessen* і *deren* приєднують підрядне речення до іменника, а *wer* означає «хто»."
+    },
+    {
+      "id": "relative-genitive-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Die Familie, deren Haus wir gekauft haben, lebt jetzt in Köln.",
+        "Die Familie, dessen Haus wir gekauft haben, lebt jetzt in Köln.",
+        "Die Familie, deren Haus wir haben gekauft, lebt jetzt in Köln.",
+        "Die Familie, deren das Haus wir gekauft haben, lebt jetzt in Köln."
+      ],
+      "answer": 0,
+      "hint": "Родина, чий будинок ми купили, тепер живе в Кельні.",
+      "why": "*Die Familie* — жіночий рід → *deren*, іменник без артикля, а дієслово *haben* у самому кінці. *dessen* підказує рід слова *Haus*, але він не має значення."
+    },
+    {
+      "id": "relative-genitive-10",
+      "type": "choice",
+      "q": "Herr Weber hat zwei Töchter. Seine Frau ist Lehrerin. = Herr Weber, ___ Frau Lehrerin ist, hat zwei Töchter.",
+      "options": [
+        "dessen",
+        "deren",
+        "seine",
+        "wessen"
+      ],
+      "answer": 0,
+      "why": "*Seine Frau* → *dessen Frau*, бо власник — Herr Weber. *deren* відповідало б *ihr*, а *seine* не може приєднати підрядне речення з дієсловом у кінці."
+    },
+    {
+      "id": "relative-genitive-11",
+      "type": "choice",
+      "q": "Wie heißt die Sängerin, deren ___ Lied du so magst?",
+      "options": [
+        "neues",
+        "neue",
+        "neuem",
+        "neuer"
+      ],
+      "answer": 0,
+      "why": "*Das Lied*, Akkusativ до *magst*, артикля немає: *neues*. *neue* — закінчення після *das*, а *neuem* — Dativ."
+    },
+    {
+      "id": "relative-genitive-12",
+      "type": "choice",
+      "q": "Das Mädchen, ___ Fahrrad gestohlen wurde, geht jetzt zu Fuß.",
+      "options": [
+        "dessen",
+        "deren",
+        "wessen",
+        "das"
+      ],
+      "answer": 0,
+      "why": "*Das Mädchen* граматично середнього роду, тому *dessen*, хоч ідеться про дівчину. *wessen* — лише питальне слово."
+    },
+    {
+      "id": "relative-genitive-13",
+      "type": "fill",
+      "q": "Der Nachbar, ___ Hund immer bellt, ist umgezogen.",
+      "answer": [
+        "dessen"
+      ],
+      "hint": "(чий собака)",
+      "why": "Власник — *der Nachbar*, чоловічий рід: *dessen*. Рід слова *Hund* ролі не грає."
+    },
+    {
+      "id": "relative-genitive-14",
+      "type": "fill",
+      "q": "Ich habe eine Freundin, ___ Vater Koch ist.",
+      "answer": [
+        "deren"
+      ],
+      "hint": "(чий тато)",
+      "why": "Власниця — *eine Freundin*, жіночий рід: *deren*, хоч *Vater* чоловічого роду."
+    },
+    {
+      "id": "relative-genitive-15",
+      "type": "fill",
+      "q": "Die Leute, ___ Wohnung wir mieten, sind sehr nett.",
+      "answer": [
+        "deren"
+      ],
+      "hint": "(чию квартиру)",
+      "why": "*Die Leute* — множина, тому *deren*."
+    },
+    {
+      "id": "relative-genitive-16",
+      "type": "fill",
+      "q": "Das Hotel, ___ Namen ich vergessen habe, liegt am Meer.",
+      "answer": [
+        "dessen"
+      ],
+      "hint": "(назву якого)",
+      "why": "*Das Hotel* — середній рід: *dessen Namen*. Для речей форма та сама, що й для людей."
+    },
+    {
+      "id": "relative-genitive-17",
+      "type": "fill",
+      "q": "Der Autor, dessen ___ (neu) Buch ich gerade lese, kommt aus Hamburg.",
+      "answer": [
+        "neues"
+      ],
+      "why": "Після *dessen* артикля немає, тому прикметник сам показує рід і відмінок: *das Buch*, Akkusativ → *neues*."
+    },
+    {
+      "id": "relative-genitive-18",
+      "type": "fill",
+      "q": "Der Freund, mit ___ Schwester ich studiere, heißt Tom.",
+      "answer": [
+        "dessen"
+      ],
+      "hint": "(із сестрою якого)",
+      "why": "Прийменник *mit* стоїть перед *dessen*, а форма залежить від власника *der Freund*. Dativ слова *Schwester* на *dessen* не впливає."
+    },
+    {
+      "id": "relative-genitive-19",
+      "type": "fill",
+      "q": "Die Autorin, deren ___ (letzt-) Roman so spannend war, schreibt ein neues Buch.",
+      "answer": [
+        "letzter"
+      ],
+      "hint": "(der Roman; правильне закінчення)",
+      "why": "*Der Roman*, Nominativ, артикля немає: закінчення *-er*, як у *der*: *deren letzter Roman*."
+    },
+    {
+      "id": "relative-genitive-20",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "die",
+        "Frau",
+        "deren",
+        "Sohn",
+        "hier",
+        "arbeitet"
+      ],
+      "answer": [
+        "Kennst du die Frau, deren Sohn hier arbeitet"
+      ],
+      "hint": "Ти знаєш жінку, син якої тут працює?",
+      "why": "*deren* стоїть одразу після коми, перед *Sohn*, а дієслово *arbeitet* — у кінці."
+    },
+    {
+      "id": "relative-genitive-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "der",
+        "Mann",
+        "dessen",
+        "Auto",
+        "ich",
+        "gekauft",
+        "habe"
+      ],
+      "answer": [
+        "Das ist der Mann, dessen Auto ich gekauft habe"
+      ],
+      "hint": "Це чоловік, чиє авто я купив.",
+      "why": "*dessen Auto* — без артикля, у кінці підрядного *gekauft habe*."
+    },
+    {
+      "id": "relative-genitive-22",
+      "type": "order",
+      "words": [
+        "Wie",
+        "heißt",
+        "der",
+        "Kollege",
+        "mit",
+        "dessen",
+        "Frau",
+        "du",
+        "gesprochen",
+        "hast"
+      ],
+      "answer": [
+        "Wie heißt der Kollege, mit dessen Frau du gesprochen hast"
+      ],
+      "hint": "Як звати колегу, з дружиною якого ти розмовляв?",
+      "why": "Прийменник *mit* іде перед *dessen*, далі іменник без артикля, а *hast* — у самому кінці."
+    },
+    {
+      "id": "relative-genitive-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "Freunde",
+        "deren",
+        "Kinder",
+        "schon",
+        "studieren"
+      ],
+      "answer": [
+        "Ich habe Freunde, deren Kinder schon studieren"
+      ],
+      "hint": "У мене є друзі, діти яких уже навчаються в університеті.",
+      "why": "*Freunde* — множина, тому *deren*. Дієслово *studieren* стоїть у кінці."
+    }
+  ]
+}

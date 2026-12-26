@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "nominalised-adjectives-1",
+      "type": "choice",
+      "q": "Gestern hat mir ___ geholfen. Er heißt Lukas.",
+      "options": [
+        "ein Bekannter",
+        "ein Bekannte",
+        "ein Bekannten",
+        "der Bekannter"
+      ],
+      "answer": 0,
+      "why": "Чоловік, підмет, після *ein* — *-er*, як *ein bekannter Mann*. *Bekannte* було б після *der*, *Bekannten* — в інших відмінках."
+    },
+    {
+      "id": "nominalised-adjectives-2",
+      "type": "choice",
+      "q": "Mein Mann ist ___, er kommt aus Köln.",
+      "options": [
+        "Deutscher",
+        "Deutsch",
+        "Deutsche",
+        "der Deutscher"
+      ],
+      "answer": 0,
+      "why": "Чоловік без артикля — *Deutscher*, як *deutscher Mann*. *Deutsch* — назва мови, *Deutsche* — німкеня, після *der* було б *der Deutsche*."
+    },
+    {
+      "id": "nominalised-adjectives-3",
+      "type": "choice",
+      "q": "Ich habe ___ in Hamburg. Er arbeitet dort als Koch.",
+      "options": [
+        "einen Verwandten",
+        "einen Verwandter",
+        "ein Verwandter",
+        "einen Verwandte"
+      ],
+      "answer": 0,
+      "why": "*haben* + Akkusativ: *einen* + *-en*, як *einen neuen Tisch*. *ein Verwandter* — Nominativ, а *-er* після *einen* не буває."
+    },
+    {
+      "id": "nominalised-adjectives-4",
+      "type": "choice",
+      "q": "___ wohnt seit drei Jahren neben uns. Er ist sehr nett.",
+      "options": [
+        "Der Deutsche",
+        "Der Deutscher",
+        "Der Deutschen",
+        "Ein Deutsche"
+      ],
+      "answer": 0,
+      "why": "Після *der* в однині Nominativ — *-e*: *der Deutsche*. Закінчення *-er* потрібне лише після *ein* або без артикля."
+    },
+    {
+      "id": "nominalised-adjectives-5",
+      "type": "choice",
+      "q": "Sie wohnt zurzeit bei ___.",
+      "options": [
+        "einer Bekannten",
+        "eine Bekannte",
+        "einer Bekannte",
+        "einer Bekannter"
+      ],
+      "answer": 0,
+      "why": "*bei* вимагає Dativ: *einer* + *-en*. *eine Bekannte* — Nominativ або Akkusativ; у Dativ після артикля завжди *-en*.",
+      "hint": "(в однієї знайомої)"
+    },
+    {
+      "id": "nominalised-adjectives-6",
+      "type": "choice",
+      "q": "Der Eintritt kostet für ___ zehn Euro, für Kinder fünf.",
+      "options": [
+        "Erwachsene",
+        "Erwachsenen",
+        "Erwachsener",
+        "erwachsene"
+      ],
+      "answer": 0,
+      "why": "Akkusativ множини без артикля — *-e*: *für Erwachsene*. *Erwachsenen* було б після *die*, *Erwachsener* — один чоловік у Nominativ. Іменник пишемо з великої літери."
+    },
+    {
+      "id": "nominalised-adjectives-7",
+      "type": "choice",
+      "q": "Alle meine ___ kommen zur Hochzeit.",
+      "options": [
+        "Verwandten",
+        "Verwandte",
+        "Verwandter",
+        "Verwandtes"
+      ],
+      "answer": 0,
+      "why": "Множина після *meine* — *-en*: *meine Verwandten*. *Verwandte* — без артикля, *Verwandter* — один чоловік."
+    },
+    {
+      "id": "nominalised-adjectives-8",
+      "type": "choice",
+      "q": "Gibt es etwas ___? — Nein, alles wie immer.",
+      "options": [
+        "Neues",
+        "neues",
+        "Neue",
+        "neu"
+      ],
+      "answer": 0,
+      "why": "Після *etwas* прикметник стає іменником середнього роду: велика літера й *-es*. *Neue* було б після *das* чи *alles*."
+    },
+    {
+      "id": "nominalised-adjectives-9",
+      "type": "choice",
+      "q": "Zum Geburtstag wünsche ich dir alles ___!",
+      "options": [
+        "Gute",
+        "Gutes",
+        "gut",
+        "Guten"
+      ],
+      "answer": 0,
+      "why": "Після *alles* — *-e*: *alles Gute*. *Gutes* стоїть після *etwas, nichts, viel, wenig*."
+    },
+    {
+      "id": "nominalised-adjectives-10",
+      "type": "choice",
+      "q": "Meine Kollegin ist ___. Sie kommt aus München.",
+      "options": [
+        "Deutsche",
+        "Deutscher",
+        "Deutschin",
+        "Deutschen"
+      ],
+      "answer": 0,
+      "why": "Жінка — *-e*: *Deutsche*. *Deutscher* — чоловік, а форми на *-in* це слово не має, на відміну від *Kollegin*."
+    },
+    {
+      "id": "nominalised-adjectives-11",
+      "type": "choice",
+      "q": "Оберіть правильну пару «колега — знайомий».",
+      "options": [
+        "ein Kollege — ein Bekannter",
+        "ein Kolleger — ein Bekannter",
+        "ein Kollege — ein Bekannte",
+        "ein Kollegen — ein Bekannten"
+      ],
+      "answer": 0,
+      "why": "*Kollege* — іменник n-відміни, від артикля він не залежить: *ein Kollege*. *Bekannter* відмінюється як прикметник, тому після *ein* — *-er*."
+    },
+    {
+      "id": "nominalised-adjectives-12",
+      "type": "choice",
+      "q": "Können Sie mir bitte Ihren ___ sagen?",
+      "options": [
+        "Namen",
+        "Name",
+        "Namens",
+        "Namer"
+      ],
+      "answer": 0,
+      "why": "*der Name* в Akkusativ отримує *-n*: *Ihren Namen*. *Name* — Nominativ, *Namens* — Genitiv."
+    },
+    {
+      "id": "nominalised-adjectives-13",
+      "type": "fill",
+      "q": "Im Wartezimmer sitzt ein ___ (krank). Er hat Fieber.",
+      "answer": [
+        "Kranker"
+      ],
+      "why": "Чоловік після *ein* — *-er*, як *ein kranker Mann*; слово стало іменником, тому пишеться з великої літери."
+    },
+    {
+      "id": "nominalised-adjectives-14",
+      "type": "fill",
+      "q": "Die Ärztin spricht mit dem ___ (krank).",
+      "answer": [
+        "Kranken"
+      ],
+      "why": "Після *dem* — завжди *-en*: *mit dem Kranken*."
+    },
+    {
+      "id": "nominalised-adjectives-15",
+      "type": "fill",
+      "q": "Das ist nichts ___ (besonders).",
+      "answer": [
+        "Besonderes"
+      ],
+      "why": "Після *nichts* — *-es*: *nichts Besonderes*, «нічого особливого»."
+    },
+    {
+      "id": "nominalised-adjectives-16",
+      "type": "fill",
+      "q": "Im Urlaub haben wir viel ___ (schön) gesehen.",
+      "answer": [
+        "Schönes"
+      ],
+      "why": "Після *viel* — велика літера й *-es*: *viel Schönes*. Тут рахується саме написання.",
+      "strict": true
+    },
+    {
+      "id": "nominalised-adjectives-17",
+      "type": "fill",
+      "q": "Zwei ___ (jugendlich) warten vor der Schule.",
+      "answer": [
+        "Jugendliche"
+      ],
+      "why": "Множина після числа, без артикля — *-e*: *zwei Jugendliche*."
+    },
+    {
+      "id": "nominalised-adjectives-18",
+      "type": "fill",
+      "q": "Die ___ (angestellt, множина) dieser Firma verdienen gut.",
+      "answer": [
+        "Angestellten"
+      ],
+      "why": "Множина після *die* — *-en*: *die Angestellten*. Дієслово *verdienen* теж показує множину."
+    },
+    {
+      "id": "nominalised-adjectives-19",
+      "type": "fill",
+      "q": "Viele ___ (deutsch) fahren im Sommer ans Meer.",
+      "answer": [
+        "Deutsche"
+      ],
+      "why": "Множина після *viele* — *-e*: *viele Deutsche*. Після *die* було б *die Deutschen*.",
+      "hint": "(німців)"
+    },
+    {
+      "id": "nominalised-adjectives-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "einen",
+        "Bekannten",
+        "in",
+        "Wien"
+      ],
+      "answer": [
+        "Ich habe einen Bekannten in Wien",
+        "In Wien habe ich einen Bekannten"
+      ],
+      "why": "*haben* вимагає Akkusativ: *einen Bekannten*. Дієслово лишається на другому місці, коли речення починається з *In Wien*.",
+      "hint": "У мене є знайомий у Відні."
+    },
+    {
+      "id": "nominalised-adjectives-21",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "etwas",
+        "Neues",
+        "gehört"
+      ],
+      "answer": [
+        "Hast du etwas Neues gehört"
+      ],
+      "why": "*etwas Neues* — одна група; *gehört* — Partizip II, у кінці.",
+      "hint": "Ти чув щось нове?"
+    },
+    {
+      "id": "nominalised-adjectives-22",
+      "type": "order",
+      "words": [
+        "Das",
+        "Wichtigste",
+        "steht",
+        "im",
+        "ersten",
+        "Satz"
+      ],
+      "answer": [
+        "Das Wichtigste steht im ersten Satz",
+        "Im ersten Satz steht das Wichtigste"
+      ],
+      "why": "*das Wichtigste* — іменник середнього роду з найвищого ступеня. Дієслово *steht* — на другому місці.",
+      "hint": "Найважливіше стоїть у першому реченні."
+    },
+    {
+      "id": "nominalised-adjectives-23",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "den",
+        "Deutschen",
+        "dort"
+      ],
+      "answer": [
+        "Kennst du den Deutschen dort"
+      ],
+      "why": "У питанні дієслово перше; Akkusativ чоловічого роду — *den Deutschen*.",
+      "hint": "Ти знаєш он того німця?"
+    },
+    {
+      "id": "nominalised-adjectives-24",
+      "type": "order",
+      "words": [
+        "Ist",
+        "sie",
+        "eine",
+        "Verwandte",
+        "von",
+        "dir"
+      ],
+      "answer": [
+        "Ist sie eine Verwandte von dir"
+      ],
+      "why": "Жінка після *eine* — *-e*: *eine Verwandte*. *von dir* пояснює, чия родичка, і стоїть після іменника.",
+      "hint": "Вона твоя родичка?"
+    }
+  ]
+}

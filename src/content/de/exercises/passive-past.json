@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "passive-past-1",
+      "type": "choice",
+      "q": "Das Rathaus ___ 1890 gebaut.",
+      "options": [
+        "wurde",
+        "würde",
+        "hat",
+        "worden"
+      ],
+      "answer": 0,
+      "why": "Дія в минулому з датою — *wurde* + Partizip II: *wurde gebaut*. *würde* — це «би» й потребує інфінітива, *hat gebaut* означало б, що ратуша сама щось збудувала, а *worden* не може стояти на другому місці."
+    },
+    {
+      "id": "passive-past-2",
+      "type": "choice",
+      "q": "Mein Handy ist gestern im Zug gestohlen ___.",
+      "options": [
+        "worden",
+        "geworden",
+        "wurde",
+        "werden"
+      ],
+      "answer": 0,
+      "why": "Perfekt пасиву: *ist* + Partizip II + *worden*. *geworden* означає «став» і стоїть з іменником чи прикметником, а *wurde* не поєднується з *ist*."
+    },
+    {
+      "id": "passive-past-3",
+      "type": "choice",
+      "q": "Mein Bruder ist letztes Jahr Koch ___.",
+      "options": [
+        "geworden",
+        "worden",
+        "wurde",
+        "gewesen worden"
+      ],
+      "answer": 0,
+      "why": "«Став кухарем» — це *werden* у власному значенні, тому Partizip II — *geworden*. *worden* буває лише в пасиві, поруч з іншим Partizip II (*gewählt worden*)."
+    },
+    {
+      "id": "passive-past-4",
+      "type": "choice",
+      "q": "Bei dem Unfall ___ drei Personen verletzt.",
+      "options": [
+        "wurden",
+        "wurde",
+        "würden",
+        "haben"
+      ],
+      "answer": 0,
+      "why": "Підмет *drei Personen* — множина, тому *wurden*. *wurde* — однина, *würden* — «би», а *haben verletzt* означало б, що ці люди когось поранили, і потребувало б додатка."
+    },
+    {
+      "id": "passive-past-5",
+      "type": "choice",
+      "q": "Der Roman wurde ___ geschrieben.",
+      "options": [
+        "von einer jungen Autorin",
+        "von eine junge Autorin",
+        "durch einer jungen Autorin",
+        "von einem jungen Autorin"
+      ],
+      "answer": 0,
+      "hint": "Роман написала молода авторка.",
+      "why": "Хто діяв, називає *von* + Dativ: *von einer jungen Autorin*. *von* не буває з Akkusativ (*eine junge*), *durch* не буває з Dativ, а *einem* не пасує до жіночого роду *die Autorin*."
+    },
+    {
+      "id": "passive-past-6",
+      "type": "choice",
+      "q": "Viele Häuser wurden ___ zerstört.",
+      "options": [
+        "durch einen Sturm",
+        "durch einem Sturm",
+        "von einen Sturm",
+        "mit einen Sturm"
+      ],
+      "answer": 0,
+      "why": "Причину називає *durch* + Akkusativ: *der Sturm* → *durch einen Sturm*. *einem* — Dativ, його після *durch* не буває, а *von* і *mit*, навпаки, не поєднуються з Akkusativ *einen*."
+    },
+    {
+      "id": "passive-past-7",
+      "type": "choice",
+      "q": "Man hat den Dieb gefunden. = ___ ist gefunden worden.",
+      "options": [
+        "Der Dieb",
+        "Den Dieb",
+        "Dem Dieb",
+        "Des Diebes"
+      ],
+      "answer": 0,
+      "why": "У пасиві предмет дії стає підметом у Nominativ: *den Dieb* → *der Dieb*. *Den Dieb* зберігає Akkusativ активного речення, тоді підмета в реченні не було б."
+    },
+    {
+      "id": "passive-past-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Die Pakete sind gestern abgeholt worden.",
+        "Die Pakete haben gestern abgeholt worden.",
+        "Die Pakete sind gestern abgeholt geworden.",
+        "Die Pakete sind worden gestern abgeholt."
+      ],
+      "answer": 0,
+      "hint": "Посилки вчора забрали.",
+      "why": "Perfekt пасиву завжди має *sein* і закінчується на *worden*: *sind … abgeholt worden*. *haben* тут неможливе, *geworden* означає «став», а *worden* не може стояти перед Partizip II."
+    },
+    {
+      "id": "passive-past-9",
+      "type": "choice",
+      "q": "Was bedeutet „Das Auto wurde verkauft“?",
+      "options": [
+        "Jemand hat das Auto verkauft.",
+        "Jemand möchte das Auto verkaufen.",
+        "Jemand wird das Auto verkaufen.",
+        "Jemand würde das Auto gern verkaufen."
+      ],
+      "answer": 0,
+      "why": "*wurde verkauft* — пасив у минулому: машину вже продали. Бажання передає *würde* з інфінітивом, а майбутнє — *wird* з інфінітивом."
+    },
+    {
+      "id": "passive-past-10",
+      "type": "choice",
+      "q": "Ich weiß nicht, wann diese Kirche ___.",
+      "options": [
+        "gebaut wurde",
+        "wurde gebaut",
+        "gebaut würde",
+        "gebaut worden"
+      ],
+      "answer": 0,
+      "why": "У підрядному реченні відмінюване дієслово стоїть у самому кінці: *gebaut wurde*. *wurde gebaut* — порядок головного речення, *würde* — «би», а при *worden* бракує *ist*."
+    },
+    {
+      "id": "passive-past-11",
+      "type": "choice",
+      "q": "Es ist draußen dunkel ___.",
+      "options": [
+        "geworden",
+        "worden",
+        "wurde",
+        "gewordet"
+      ],
+      "answer": 0,
+      "why": "*dunkel* — прикметник, отже «стало темно»: *geworden*. *worden* буває лише в пасиві після іншого Partizip II, а форми *gewordet* немає."
+    },
+    {
+      "id": "passive-past-12",
+      "type": "choice",
+      "q": "___ du auch zu Annas Hochzeit eingeladen?",
+      "options": [
+        "Wurdest",
+        "Wurde",
+        "Würdest",
+        "Wurdet"
+      ],
+      "answer": 0,
+      "why": "Підмет *du* → *wurdest*. *wurde* — для *ich* та *er*, *wurdet* — для *ihr*, а *würdest* вимагало б інфінітива (*einladen*)."
+    },
+    {
+      "id": "passive-past-13",
+      "type": "fill",
+      "q": "Das Telefon ___ im 19. Jahrhundert erfunden.",
+      "answer": [
+        "wurde"
+      ],
+      "hint": "(werden; Präteritum)",
+      "why": "Історичний факт — пасив у Präteritum. Підмет *das Telefon* в однині: *wurde erfunden*."
+    },
+    {
+      "id": "passive-past-14",
+      "type": "fill",
+      "q": "Die Fenster ___ letzte Woche geputzt.",
+      "answer": [
+        "wurden"
+      ],
+      "hint": "(werden; Präteritum)",
+      "why": "*Die Fenster* — множина, тому *wurden*; *wurde* було б для одного вікна."
+    },
+    {
+      "id": "passive-past-15",
+      "type": "fill",
+      "q": "Der Brief ist gestern geschickt ___.",
+      "answer": [
+        "worden"
+      ],
+      "hint": "(worden чи geworden?)",
+      "why": "У Perfekt пасиву останнім стоїть *worden*, без *ge-*. *geworden* означало б «став»."
+    },
+    {
+      "id": "passive-past-16",
+      "type": "fill",
+      "q": "Nach dem Studium ist Olena Lehrerin ___.",
+      "answer": [
+        "geworden"
+      ],
+      "hint": "(worden чи geworden?)",
+      "why": "«Стала вчителькою»: *werden* тут основне дієслово, тому *geworden*. *worden* потребувало б іншого Partizip II поруч."
+    },
+    {
+      "id": "passive-past-17",
+      "type": "fill",
+      "q": "Das Bild wurde ___ einem Kind gemalt.",
+      "answer": [
+        "von"
+      ],
+      "hint": "(малювала дитина)",
+      "why": "Малювала дитина, тобто це виконавець: *von* + Dativ *einem Kind*. *durch* потребувало б Akkusativ."
+    },
+    {
+      "id": "passive-past-18",
+      "type": "fill",
+      "q": "Die Straße wurde ___ den Regen beschädigt.",
+      "answer": [
+        "durch"
+      ],
+      "hint": "(через дощ)",
+      "why": "Дощ — причина, а *den Regen* — Akkusativ, тому *durch*. Після *von* був би Dativ: *dem Regen*."
+    },
+    {
+      "id": "passive-past-19",
+      "type": "fill",
+      "q": "Der Vertrag wurde gestern ___ (unterschreiben).",
+      "answer": [
+        "unterschrieben"
+      ],
+      "why": "Після *wurde* в пасиві потрібне Partizip II: *unterschreiben* → *unterschrieben*, без *ge-*, бо префікс невідокремлюваний."
+    },
+    {
+      "id": "passive-past-20",
+      "type": "fill",
+      "q": "Meine Tasche ___ gestern gefunden worden.",
+      "answer": [
+        "ist"
+      ],
+      "why": "Слово *worden* у кінці показує Perfekt пасиву, а він завжди має *sein*: *ist … gefunden worden*. *hat* буває в активному реченні: *Jemand hat die Tasche gefunden.*"
+    },
+    {
+      "id": "passive-past-21",
+      "type": "order",
+      "words": [
+        "Wann",
+        "wurde",
+        "das",
+        "Museum",
+        "gebaut"
+      ],
+      "answer": [
+        "Wann wurde das Museum gebaut"
+      ],
+      "hint": "Коли збудували музей?",
+      "why": "Після питального слова йде *wurde*, а Partizip II *gebaut* стоїть у кінці."
+    },
+    {
+      "id": "passive-past-22",
+      "type": "order",
+      "words": [
+        "Mein",
+        "Auto",
+        "ist",
+        "gestern",
+        "repariert",
+        "worden"
+      ],
+      "answer": [
+        "Mein Auto ist gestern repariert worden",
+        "Gestern ist mein Auto repariert worden"
+      ],
+      "hint": "Мою машину вчора відремонтували.",
+      "why": "*ist* — на другому місці, у кінці *repariert worden*. На початку може стояти й *gestern*."
+    },
+    {
+      "id": "passive-past-23",
+      "type": "order",
+      "words": [
+        "Ist",
+        "die",
+        "Rechnung",
+        "schon",
+        "bezahlt",
+        "worden"
+      ],
+      "answer": [
+        "Ist die Rechnung schon bezahlt worden"
+      ],
+      "hint": "Рахунок уже оплатили?",
+      "why": "У питанні *ist* стоїть на початку, а *bezahlt worden* — у кінці, саме в такому порядку."
+    },
+    {
+      "id": "passive-past-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "Lied",
+        "wurde",
+        "von",
+        "einem",
+        "Schüler",
+        "geschrieben"
+      ],
+      "answer": [
+        "Das Lied wurde von einem Schüler geschrieben",
+        "Von einem Schüler wurde das Lied geschrieben"
+      ],
+      "hint": "Пісню написав учень.",
+      "why": "Виконавець *von einem Schüler* стоїть усередині рамки між *wurde* і *geschrieben*. На початку він теж можливий, якщо важливо, хто це зробив."
+    }
+  ]
+}

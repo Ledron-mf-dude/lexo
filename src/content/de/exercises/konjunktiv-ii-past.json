@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "konjunktiv-ii-past-1",
+      "type": "choice",
+      "q": "Schade, das wusste ich nicht! Ich ___ dir gern geholfen.",
+      "options": [
+        "hätte",
+        "würde",
+        "wäre",
+        "hatte"
+      ],
+      "answer": 0,
+      "why": "Допомогти вже не можна, тому *hätte* + Partizip II. *würde* поєднується з інфінітивом, *wäre* не підходить, бо *helfen* у Perfekt має *haben*, а *hatte* — реальне минуле."
+    },
+    {
+      "id": "konjunktiv-ii-past-2",
+      "type": "choice",
+      "q": "Wenn ich Zeit gehabt hätte, ___ ich gekommen.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde",
+        "war"
+      ],
+      "answer": 0,
+      "why": "*kommen* у Perfekt має *sein* (*ist gekommen*), отже *wäre gekommen*. *würde* потребує інфінітива, а *war* — без умлаута, це реальне минуле."
+    },
+    {
+      "id": "konjunktiv-ii-past-3",
+      "type": "choice",
+      "q": "Wenn du mich gestern ___, hätte ich dir alles erklärt.",
+      "options": [
+        "gefragt hättest",
+        "hättest gefragt",
+        "gefragt hattest",
+        "fragen würdest"
+      ],
+      "answer": 0,
+      "why": "У частині з *wenn* відмінюване дієслово в кінці: *gefragt hättest*. *hattest* без умлаута — реальне минуле, а *fragen würdest* говорить про теперішнє, не про *gestern*."
+    },
+    {
+      "id": "konjunktiv-ii-past-4",
+      "type": "choice",
+      "q": "„Wenn ich das gewusst hätte!“ Що це означає?",
+      "options": [
+        "Тоді я цього не знав.",
+        "Тоді я це знав.",
+        "Я й зараз цього не знаю.",
+        "Я скоро про це дізнаюся."
+      ],
+      "answer": 0,
+      "why": "*gewusst hätte* — нереальне минуле: насправді тоді людина не знала. Про теперішнє було б *wenn ich das wüsste*."
+    },
+    {
+      "id": "konjunktiv-ii-past-5",
+      "type": "choice",
+      "q": "Letztes Jahr war ich krank. Sonst ___ ich nach Wien gefahren.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde",
+        "hatte"
+      ],
+      "answer": 0,
+      "why": "*fahren* — рух, Perfekt із *sein*, тому *wäre gefahren*. *hätte* і *hatte* беруть дієслова з *haben*, а *würde* потребує інфінітива."
+    },
+    {
+      "id": "konjunktiv-ii-past-6",
+      "type": "choice",
+      "q": "Puh, das war knapp! Ich hätte ___.",
+      "options": [
+        "fast den Zug verpasst",
+        "fast den Zug verpassen",
+        "den Zug fast nicht verpasst",
+        "fast den Zug zu verpassen"
+      ],
+      "answer": 0,
+      "why": "«Мало не запізнився» — *hätte fast* + Partizip II *verpasst*, без *nicht*. Інфінітив після *hätte* тут неможливий."
+    },
+    {
+      "id": "konjunktiv-ii-past-7",
+      "type": "choice",
+      "q": "Wir ___ beinahe zu spät gekommen.",
+      "options": [
+        "wären",
+        "hätten",
+        "würden",
+        "hatten"
+      ],
+      "answer": 0,
+      "why": "*kommen* має в Perfekt *sein*, отже *wären gekommen* — «мало не спізнилися». *hätten* і *hatten* беруть дієслова з *haben*, а *würden* потребує інфінітива."
+    },
+    {
+      "id": "konjunktiv-ii-past-8",
+      "type": "choice",
+      "q": "Heute habe ich leider keine Zeit. Wenn ich Zeit ___, würde ich dir helfen.",
+      "options": [
+        "hätte",
+        "gehabt hätte",
+        "hatte",
+        "haben würden"
+      ],
+      "answer": 0,
+      "why": "Ідеться про «сьогодні», тому проста форма *hätte*. *gehabt hätte* — про минуле; *hatte* — реальне минуле."
+    },
+    {
+      "id": "konjunktiv-ii-past-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення про вчорашній день.",
+      "options": [
+        "Wenn ich früher aufgestanden wäre, hätte ich den Bus bekommen.",
+        "Wenn ich früher aufgestanden hätte, wäre ich den Bus bekommen.",
+        "Wenn ich früher aufgestanden wäre, ich hätte den Bus bekommen.",
+        "Wenn ich wäre früher aufgestanden, hätte ich den Bus bekommen."
+      ],
+      "answer": 0,
+      "why": "*aufstehen* має *sein*, *bekommen* — *haben*. У частині з *wenn* дієслово в кінці, а головна частина починається з *hätte*.",
+      "hint": "Якби я встав раніше, я б устиг на автобус."
+    },
+    {
+      "id": "konjunktiv-ii-past-10",
+      "type": "choice",
+      "q": "Wenn ich doch nichts gesagt ___! Jetzt ist sie böse auf mich.",
+      "options": [
+        "hätte",
+        "wäre",
+        "hatte",
+        "würde"
+      ],
+      "answer": 0,
+      "why": "Жаль про минуле: *wenn … doch* + Partizip II + *hätte*. *sagen* має *haben*, тому *wäre* не підходить; *hatte* — реальне минуле."
+    },
+    {
+      "id": "konjunktiv-ii-past-11",
+      "type": "choice",
+      "q": "Er ___ mir bestimmt die Wahrheit gesagt, aber ich habe ihn leider nie gefragt.",
+      "options": [
+        "hätte",
+        "hatte",
+        "wäre",
+        "würde"
+      ],
+      "answer": 0,
+      "why": "Він би сказав, але його не запитали — це лише уявне: *hätte gesagt*. *hatte gesagt* означало б, що він справді сказав."
+    },
+    {
+      "id": "konjunktiv-ii-past-12",
+      "type": "choice",
+      "q": "Das ist jetzt zu spät. Das hättest du mir früher ___!",
+      "options": [
+        "sagen sollen",
+        "gesagt sollen",
+        "sagen gesollt",
+        "zu sagen sollen"
+      ],
+      "answer": 0,
+      "why": "Готова фраза докору: *Das hättest du mir früher sagen sollen* — два інфінітиви в кінці."
+    },
+    {
+      "id": "konjunktiv-ii-past-13",
+      "type": "choice",
+      "q": "Ohne dich ___ ich gestern nicht so lange auf der Party geblieben.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "*bleiben* у Perfekt має *sein*: *ist geblieben* → *wäre geblieben*. *würde* потребує інфінітива."
+    },
+    {
+      "id": "konjunktiv-ii-past-14",
+      "type": "fill",
+      "q": "Wenn wir das Auto gehabt ___ (haben), wären wir ans Meer gefahren.",
+      "answer": [
+        "hätten"
+      ],
+      "why": "Нереальне минуле, підмет *wir*: *hätten*, у самому кінці частини з *wenn*."
+    },
+    {
+      "id": "konjunktiv-ii-past-15",
+      "type": "fill",
+      "q": "Ich hätte dich gestern ___ (anrufen), aber mein Handy war kaputt.",
+      "answer": [
+        "angerufen"
+      ],
+      "why": "Після *hätte* — Partizip II: *angerufen*. Інфінітив був би після *würde*."
+    },
+    {
+      "id": "konjunktiv-ii-past-16",
+      "type": "fill",
+      "q": "Wenn du früher gekommen ___ (sein), hättest du Anna noch getroffen.",
+      "answer": [
+        "wärst",
+        "wärest"
+      ],
+      "why": "*kommen* має *sein*; для *du* — *wärst* (або повніше *wärest*)."
+    },
+    {
+      "id": "konjunktiv-ii-past-17",
+      "type": "fill",
+      "q": "Bei gutem Wetter ___ wir gestern spazieren gegangen, aber es hat geregnet.",
+      "answer": [
+        "wären"
+      ],
+      "why": "*gehen* має *sein*: *wären gegangen* — «ми б пішли гуляти».",
+      "hint": "(sein; уявне минуле)"
+    },
+    {
+      "id": "konjunktiv-ii-past-18",
+      "type": "fill",
+      "q": "Wenn ich das ___ (wissen) hätte, hätte ich nichts gesagt.",
+      "answer": [
+        "gewusst"
+      ],
+      "why": "Partizip II від *wissen* — *gewusst*; разом із *hätte* це «якби я тоді знав»."
+    },
+    {
+      "id": "konjunktiv-ii-past-19",
+      "type": "fill",
+      "q": "Er ist gestolpert und wäre fast ___ (fallen).",
+      "answer": [
+        "gefallen"
+      ],
+      "why": "*wäre fast* + Partizip II: *gefallen* — мало не впав."
+    },
+    {
+      "id": "konjunktiv-ii-past-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "hätte",
+        "dir",
+        "gern",
+        "geholfen"
+      ],
+      "answer": [
+        "Ich hätte dir gern geholfen",
+        "Gern hätte ich dir geholfen"
+      ],
+      "why": "*hätte* — на другому місці, Partizip II *geholfen* — у кінці, без *würde*.",
+      "hint": "Я б охоче тобі допоміг."
+    },
+    {
+      "id": "konjunktiv-ii-past-21",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "ich",
+        "Geld",
+        "gehabt",
+        "hätte",
+        "wäre",
+        "ich",
+        "mitgefahren"
+      ],
+      "answer": [
+        "Wenn ich Geld gehabt hätte, wäre ich mitgefahren",
+        "Ich wäre mitgefahren, wenn ich Geld gehabt hätte"
+      ],
+      "why": "У частині з *wenn* останнє — *hätte*. Якщо вона перша, головна починається з *wäre*.",
+      "hint": "Якби я мав гроші, я б поїхав разом із вами."
+    },
+    {
+      "id": "konjunktiv-ii-past-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "wäre",
+        "fast",
+        "vom",
+        "Stuhl",
+        "gefallen"
+      ],
+      "answer": [
+        "Er wäre fast vom Stuhl gefallen",
+        "Fast wäre er vom Stuhl gefallen"
+      ],
+      "why": "*fallen* має *sein*, тому *wäre … gefallen*. *fast* стоїть після *wäre* або на самому початку.",
+      "hint": "Він мало не впав зі стільця."
+    },
+    {
+      "id": "konjunktiv-ii-past-23",
+      "type": "order",
+      "words": [
+        "Was",
+        "hättest",
+        "du",
+        "an",
+        "meiner",
+        "Stelle",
+        "gemacht"
+      ],
+      "answer": [
+        "Was hättest du an meiner Stelle gemacht"
+      ],
+      "why": "Питальне слово, *hättest* на другому місці, Partizip II *gemacht* — у кінці.",
+      "hint": "Що б ти зробив на моєму місці?"
+    },
+    {
+      "id": "konjunktiv-ii-past-24",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "wir",
+        "doch",
+        "zu",
+        "Hause",
+        "geblieben",
+        "wären"
+      ],
+      "answer": [
+        "Wenn wir doch zu Hause geblieben wären"
+      ],
+      "why": "Жаль про минуле: *wenn* + *doch*, а *wären* — у самому кінці, бо *bleiben* має *sein*.",
+      "hint": "Якби ж ми залишилися вдома!"
+    }
+  ]
+}

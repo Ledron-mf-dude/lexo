@@ -1,0 +1,334 @@
+{
+  "questions": [
+    {
+      "id": "modals-hearsay-assumptions-1",
+      "type": "choice",
+      "q": "Що означає «Das neue Restaurant soll sehr gut sein»?",
+      "options": [
+        "Andere sagen, dass das Restaurant sehr gut ist.",
+        "Ich weiß genau, dass das Restaurant sehr gut ist.",
+        "Das Restaurant muss noch besser werden.",
+        "Das Restaurant war früher sehr gut."
+      ],
+      "answer": 0,
+      "why": "*soll* + *sein* — «кажуть, що»: мовець передає чужу думку, сам не перевіряв. Тому це не власне знання, не вимога й не минуле."
+    },
+    {
+      "id": "modals-hearsay-assumptions-2",
+      "type": "choice",
+      "q": "Ich habe den Film nicht gesehen, aber er ___ langweilig sein.",
+      "options": [
+        "soll",
+        "darf",
+        "will",
+        "lässt"
+      ],
+      "answer": 0,
+      "hint": "(кажуть, що)",
+      "why": "Чуже враження передає *sollen*: *er soll langweilig sein*. *darf* — дозвіл, *will* — бажання, а фільм нічого не хоче."
+    },
+    {
+      "id": "modals-hearsay-assumptions-3",
+      "type": "choice",
+      "q": "Das Licht ist an und ich höre Musik. Tom ___ zu Hause sein.",
+      "options": [
+        "muss",
+        "soll",
+        "könnte",
+        "darf"
+      ],
+      "answer": 0,
+      "hint": "(майже напевно)",
+      "why": "Є докази — світло й музика, тому впевнений висновок: *muss*. *könnte* — лише «можливо», *soll* — «кажуть», *darf* — дозвіл."
+    },
+    {
+      "id": "modals-hearsay-assumptions-4",
+      "type": "choice",
+      "q": "Das ___ nicht stimmen! Ich habe ihn gerade noch gesehen.",
+      "options": [
+        "kann",
+        "muss",
+        "soll",
+        "will"
+      ],
+      "answer": 0,
+      "hint": "(це неможливо)",
+      "why": "«Не може бути» — *kann nicht*. *muss nicht* означає «не обов'язково», *soll nicht* — «кажуть, що ні» або заборону."
+    },
+    {
+      "id": "modals-hearsay-assumptions-5",
+      "type": "choice",
+      "q": "Max ist nicht da. Er ___ krank sein, aber ich bin nicht sicher.",
+      "options": [
+        "könnte",
+        "muss",
+        "hätte",
+        "würde"
+      ],
+      "answer": 0,
+      "why": "*ich bin nicht sicher* показує, що це лише одна з можливостей: *könnte*. *muss* — майже напевно, а це суперечить кінцю речення; *hätte* і *würde* припущення тут не утворюють."
+    },
+    {
+      "id": "modals-hearsay-assumptions-6",
+      "type": "choice",
+      "q": "У якому реченні sollen означає «кажуть, що»?",
+      "options": [
+        "Seine Tante soll sehr reich sein.",
+        "Du sollst deine Mutter anrufen.",
+        "Soll ich das Fenster öffnen?",
+        "Der Arzt sagt, ich soll viel trinken."
+      ],
+      "answer": 0,
+      "why": "*reich sein* — стан, наказати його не можна, отже, це чутка. *anrufen* і *trinken* — дії, які комусь доручають, а *Soll ich …?* — пропозиція."
+    },
+    {
+      "id": "modals-hearsay-assumptions-7",
+      "type": "choice",
+      "q": "У якому реченні müssen — це припущення?",
+      "options": [
+        "Du hast nichts gegessen. Du musst Hunger haben!",
+        "Ich muss morgen früh aufstehen.",
+        "Wir müssen noch Brot kaufen.",
+        "Sie müssen hier unterschreiben."
+      ],
+      "answer": 0,
+      "why": "*Hunger haben* — стан, а перше речення дає доказ, тому *musst* — «ти, мабуть, голодний». В інших реченнях ідеться про справжній обов'язок."
+    },
+    {
+      "id": "modals-hearsay-assumptions-8",
+      "type": "choice",
+      "q": "«Angeblich wohnt sie jetzt in Wien.» Яке речення означає те саме?",
+      "options": [
+        "Sie soll jetzt in Wien wohnen.",
+        "Sie muss jetzt in Wien wohnen.",
+        "Sie will jetzt in Wien wohnen.",
+        "Sie darf jetzt in Wien wohnen."
+      ],
+      "answer": 0,
+      "why": "*angeblich* — «кажуть, нібито», тобто чутка, як і *soll*. *muss* — власний висновок або обов'язок, *will* — бажання, *darf* — дозвіл."
+    },
+    {
+      "id": "modals-hearsay-assumptions-9",
+      "type": "choice",
+      "q": "«Wahrscheinlich ist der Chef schon zu Hause.» Яке речення означає те саме?",
+      "options": [
+        "Der Chef dürfte schon zu Hause sein.",
+        "Der Chef darf schon zu Hause sein.",
+        "Der Chef kann nicht zu Hause sein.",
+        "Der Chef soll schon zu Hause sein."
+      ],
+      "answer": 0,
+      "why": "*wahrscheinlich* — «імовірно», а це *dürfte*. Без умлаута й *-te* форма *darf* означає дозвіл, *soll* — чуже твердження, *kann nicht* — «неможливо»."
+    },
+    {
+      "id": "modals-hearsay-assumptions-10",
+      "type": "choice",
+      "q": "Ich kenne die neuen Nachbarn noch nicht, aber sie ___ sehr nett sein.",
+      "options": [
+        "sollen",
+        "soll",
+        "dürfen",
+        "wollt"
+      ],
+      "answer": 0,
+      "hint": "(кажуть, що)",
+      "why": "Мовець сам їх не знає, тож передає чужі слова: *sollen*. Підмет *sie* — множина, тому не *soll*; *dürfen* — дозвіл."
+    },
+    {
+      "id": "modals-hearsay-assumptions-11",
+      "type": "choice",
+      "q": "Es ist schon zehn. Die Kinder ___ jetzt schlafen.",
+      "options": [
+        "dürften",
+        "dürfte",
+        "durften",
+        "gedurft"
+      ],
+      "answer": 0,
+      "hint": "(імовірно)",
+      "why": "Припущення «імовірно» — Konjunktiv II *dürften*, у множині з *-n*. *dürfte* — однина, *durften* без умлаута — минуле «мали дозвіл»."
+    },
+    {
+      "id": "modals-hearsay-assumptions-12",
+      "type": "choice",
+      "q": "Що означає «Er muss krank gewesen sein»?",
+      "options": [
+        "Ich bin fast sicher, dass er krank war.",
+        "Man sagt, dass er krank war.",
+        "Er ist jetzt bestimmt krank.",
+        "Vielleicht wird er krank."
+      ],
+      "answer": 0,
+      "why": "*muss* — майже певний висновок, а *gewesen sein* показує, що йдеться про минуле. «Кажуть» було б *soll*."
+    },
+    {
+      "id": "modals-hearsay-assumptions-13",
+      "type": "choice",
+      "q": "Як сказати «Він не може бути в офісі (це неможливо), він у відпустці»?",
+      "options": [
+        "Er kann nicht im Büro sein, er ist im Urlaub.",
+        "Er muss nicht im Büro sein, er ist im Urlaub.",
+        "Er darf nicht im Büro sein, er ist im Urlaub.",
+        "Er soll nicht im Büro sein, er ist im Urlaub."
+      ],
+      "answer": 0,
+      "why": "Неможливість — *kann nicht*. *muss nicht* — «не зобов'язаний», *darf nicht* — «йому не дозволено», *soll nicht* — «йому не велено» або чутка."
+    },
+    {
+      "id": "modals-hearsay-assumptions-14",
+      "type": "fill",
+      "q": "Das Buch ___ sehr spannend sein.",
+      "answer": [
+        "soll"
+      ],
+      "hint": "(кажуть, що)",
+      "why": "Чужу думку передає *sollen*; підмет *das Buch* — однина, тому *soll* без закінчення."
+    },
+    {
+      "id": "modals-hearsay-assumptions-15",
+      "type": "fill",
+      "q": "Du arbeitest seit zwölf Stunden. Du ___ (müssen) sehr müde sein!",
+      "answer": [
+        "musst"
+      ],
+      "hint": "(Präsens)",
+      "why": "Перше речення — доказ, тож висновок майже певний: *du musst müde sein* — «ти, мабуть, дуже втомлений»."
+    },
+    {
+      "id": "modals-hearsay-assumptions-16",
+      "type": "fill",
+      "q": "Die Tickets ___ (dürfen) ziemlich teuer sein.",
+      "answer": [
+        "dürften"
+      ],
+      "hint": "(припущення: імовірно)",
+      "why": "Обережне припущення — Konjunktiv II від *dürfen*: *dürften*, множина за підметом *die Tickets*. *dürfen* означало б дозвіл."
+    },
+    {
+      "id": "modals-hearsay-assumptions-17",
+      "type": "fill",
+      "q": "Das ___ (können) nicht wahr sein! Ich habe doch alles geprüft.",
+      "answer": [
+        "kann"
+      ],
+      "hint": "(Präsens)",
+      "why": "«Це не може бути правдою» — *Das kann nicht wahr sein*. Не *muss nicht*: воно означає «не обов'язково»."
+    },
+    {
+      "id": "modals-hearsay-assumptions-18",
+      "type": "fill",
+      "q": "Nimm einen Schirm mit, es ___ (können) heute regnen.",
+      "answer": [
+        "könnte"
+      ],
+      "hint": "(можливо; Konjunktiv II)",
+      "why": "Одна з можливостей — *könnte* з умлаутом: «може піти дощ». *konnte* без умлаута — минуле «міг»."
+    },
+    {
+      "id": "modals-hearsay-assumptions-19",
+      "type": "fill",
+      "q": "In Hamburg ___ es viele schöne Cafés geben.",
+      "answer": [
+        "soll"
+      ],
+      "hint": "(кажуть, що)",
+      "why": "Підмет — безособове *es*, тому однина: *soll es … geben*, хоч кафе багато."
+    },
+    {
+      "id": "modals-hearsay-assumptions-20",
+      "type": "fill",
+      "q": "Tom ist heute nicht gekommen. ___ ist er krank.",
+      "answer": [
+        "Wahrscheinlich",
+        "Vermutlich"
+      ],
+      "hint": "(імовірно; слово на -lich)",
+      "why": "Ступінь певності може передати й прислівник: *wahrscheinlich* або *vermutlich*. Після нього на початку одразу дієслово: *ist er*."
+    },
+    {
+      "id": "modals-hearsay-assumptions-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "neue",
+        "Restaurant",
+        "soll",
+        "sehr",
+        "gut",
+        "sein"
+      ],
+      "answer": [
+        "Das neue Restaurant soll sehr gut sein"
+      ],
+      "hint": "Кажуть, новий ресторан дуже добрий.",
+      "why": "Порядок звичайний для модальних: *soll* — на другому місці, інфінітив *sein* — у кінці."
+    },
+    {
+      "id": "modals-hearsay-assumptions-22",
+      "type": "order",
+      "words": [
+        "Könnte",
+        "sie",
+        "noch",
+        "im",
+        "Büro",
+        "sein"
+      ],
+      "answer": [
+        "Könnte sie noch im Büro sein"
+      ],
+      "hint": "Може, вона ще в офісі?",
+      "why": "У питанні *Könnte* — перше, далі підмет, а *sein* — останнє."
+    },
+    {
+      "id": "modals-hearsay-assumptions-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "muss",
+        "sehr",
+        "müde",
+        "sein"
+      ],
+      "answer": [
+        "Er muss sehr müde sein"
+      ],
+      "hint": "Він, мабуть, дуже втомлений.",
+      "why": "*muss* — висновок «мабуть»; інфінітив *sein* стоїть у кінці й без *zu*."
+    },
+    {
+      "id": "modals-hearsay-assumptions-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "kann",
+        "nicht",
+        "wahr",
+        "sein"
+      ],
+      "answer": [
+        "Das kann nicht wahr sein"
+      ],
+      "hint": "Це не може бути правдою.",
+      "why": "*nicht* стоїть перед прикметником *wahr*, а *sein* — у кінці."
+    },
+    {
+      "id": "modals-hearsay-assumptions-25",
+      "type": "order",
+      "words": [
+        "Seine",
+        "Eltern",
+        "sollen",
+        "in",
+        "Berlin",
+        "wohnen"
+      ],
+      "answer": [
+        "Seine Eltern sollen in Berlin wohnen",
+        "In Berlin sollen seine Eltern wohnen"
+      ],
+      "hint": "Кажуть, його батьки живуть у Берліні.",
+      "why": "Підмет — множина, тому *sollen*; воно на другому місці, *wohnen* — у кінці."
+    }
+  ]
+}

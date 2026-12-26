@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "bevor-nachdem-1",
+      "type": "choice",
+      "q": "___ ich gegessen habe, gehe ich spazieren.",
+      "options": [
+        "Nachdem",
+        "Nach",
+        "Danach",
+        "Vorher"
+      ],
+      "answer": 0,
+      "why": "Далі стоїть ціле речення з дієсловом у кінці, а їжа вже закінчена: *Nachdem*. *Nach* — прийменник перед іменником (*nach dem Essen*), *Danach* і *Vorher* — прислівники, після них одразу йде дієслово."
+    },
+    {
+      "id": "bevor-nachdem-2",
+      "type": "choice",
+      "q": "Mach bitte das Licht aus, ___ du gehst!",
+      "options": [
+        "bevor",
+        "vor",
+        "nachdem",
+        "vorher"
+      ],
+      "answer": 0,
+      "why": "Спершу світло, потім вихід: *bevor*. *vor* стоїть лише перед іменником, після *nachdem* був би Perfekt (*gegangen bist*), та й світло вимикають до виходу; *vorher* не вводить підрядного."
+    },
+    {
+      "id": "bevor-nachdem-3",
+      "type": "choice",
+      "q": "Nachdem er die E-Mail ___, machte er eine Pause.",
+      "options": [
+        "geschrieben hatte",
+        "schreibt",
+        "geschrieben hat",
+        "hatte geschrieben"
+      ],
+      "answer": 0,
+      "why": "Головне стоїть у Präteritum (*machte*), тому після *nachdem* — Plusquamperfekt: *geschrieben hatte*. *geschrieben hat* поєднується з Präsens, *hatte geschrieben* — порядок головного речення."
+    },
+    {
+      "id": "bevor-nachdem-4",
+      "type": "choice",
+      "q": "Nachdem ich ___, frühstücke ich.",
+      "options": [
+        "geduscht habe",
+        "dusche",
+        "habe geduscht",
+        "duschen"
+      ],
+      "answer": 0,
+      "why": "Головне в Präsens (*frühstücke*), тому після *nachdem* — Perfekt, на крок раніше: *geduscht habe*. *dusche* — той самий час в обох частинах, це правило для *bevor*."
+    },
+    {
+      "id": "bevor-nachdem-5",
+      "type": "choice",
+      "q": "Nachdem wir angekommen waren, ___ das Hotel.",
+      "options": [
+        "suchten wir",
+        "wir suchten",
+        "wir haben gesucht",
+        "suchen wir"
+      ],
+      "answer": 0,
+      "why": "Підрядне займає перше місце, тому далі одразу дієслово. *angekommen waren* — Plusquamperfekt, отже, головне в минулому: *suchten*, а не *suchen*."
+    },
+    {
+      "id": "bevor-nachdem-6",
+      "type": "choice",
+      "q": "Ich rufe dich an, bevor ich ___.",
+      "options": [
+        "losfahre",
+        "nicht losfahre",
+        "fahre los",
+        "losfahren"
+      ],
+      "answer": 0,
+      "why": "Після *bevor* дієслово з префіксом — разом у кінці. *nicht* зайве, хоч українською кажемо «поки не виїхав»; *fahre los* — порядок головного речення."
+    },
+    {
+      "id": "bevor-nachdem-7",
+      "type": "choice",
+      "q": "Nachdem der Zug abgefahren ___, wurde es still.",
+      "options": [
+        "war",
+        "hatte",
+        "ist",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "*abfahren* бере *sein*, а головне стоїть у Präteritum (*wurde*), тому Plusquamperfekt: *abgefahren war*. *hatte* не поєднується з цим дієсловом, а *ist* було б на крок раніше лише за Präsens."
+    },
+    {
+      "id": "bevor-nachdem-8",
+      "type": "choice",
+      "q": "___ ich zu Hause bin, schreibe ich dir sofort.",
+      "options": [
+        "Sobald",
+        "Bevor",
+        "Nach",
+        "Danach"
+      ],
+      "answer": 0,
+      "why": "«Щойно буду вдома» — *Sobald*, і підказує *sofort*. *Bevor* означало б «перш ніж», а *Nach* і *Danach* не вводять підрядного речення.",
+      "hint": "(щойно)"
+    },
+    {
+      "id": "bevor-nachdem-9",
+      "type": "choice",
+      "q": "Оберіть речення з тим самим порядком подій: „Ich dusche, bevor ich frühstücke.“",
+      "options": [
+        "Ich frühstücke, nachdem ich geduscht habe.",
+        "Ich dusche, nachdem ich gefrühstückt habe.",
+        "Ich frühstücke, bevor ich dusche.",
+        "Sobald ich gefrühstückt habe, dusche ich."
+      ],
+      "answer": 0,
+      "why": "Спершу душ, потім сніданок. Після *nachdem* стоїть перша дія (*geduscht habe*), після *bevor* — друга. В інших реченнях сніданок раніший."
+    },
+    {
+      "id": "bevor-nachdem-10",
+      "type": "choice",
+      "q": "Bevor sie ___, las sie noch eine Stunde.",
+      "options": [
+        "einschlief",
+        "eingeschlafen war",
+        "schlief ein",
+        "einschläft"
+      ],
+      "answer": 0,
+      "why": "Після *bevor* той самий час, що й у головному: *las — einschlief*. *eingeschlafen war* зсунуло б сон раніше за читання, *schlief ein* — порядок головного речення.",
+      "hint": "(вона)"
+    },
+    {
+      "id": "bevor-nachdem-11",
+      "type": "choice",
+      "q": "Перекладіть: «Перш ніж піти, він зачинив вікно».",
+      "options": [
+        "Bevor er ging, machte er das Fenster zu.",
+        "Bevor gehen, machte er das Fenster zu.",
+        "Vor er ging, machte er das Fenster zu.",
+        "Nachdem er gegangen war, machte er das Fenster zu."
+      ],
+      "answer": 0,
+      "why": "Український інфінітив стає реченням із підметом: *Bevor er ging*. *Vor* потребує іменника, а *Nachdem* перевернуло б порядок дій."
+    },
+    {
+      "id": "bevor-nachdem-12",
+      "type": "choice",
+      "q": "Sobald der Lehrer kam, ___ still.",
+      "options": [
+        "war es",
+        "es war",
+        "ist es",
+        "es ist"
+      ],
+      "answer": 0,
+      "why": "Після підрядного одразу дієслово, а час в обох частинах однаковий — Präteritum: *war es*. *ist es* — Präsens, він не пасує до *kam*."
+    },
+    {
+      "id": "bevor-nachdem-13",
+      "type": "fill",
+      "q": "___ er die Prüfung bestanden hatte, feierte er mit Freunden.",
+      "answer": [
+        "Nachdem",
+        "Sobald",
+        "Als"
+      ],
+      "why": "Plusquamperfekt *bestanden hatte* показує, що іспит був раніше: *Nachdem*. Можливі й *Sobald* («щойно») та *Als*.",
+      "hint": "(після того як)"
+    },
+    {
+      "id": "bevor-nachdem-14",
+      "type": "fill",
+      "q": "Wasch dir die Hände, ___ du isst!",
+      "answer": [
+        "bevor",
+        "ehe"
+      ],
+      "why": "Руки миють до їжі: *bevor* (або книжне *ehe*). Далі ціле речення, тому не *vor*.",
+      "hint": "(перш ніж)"
+    },
+    {
+      "id": "bevor-nachdem-15",
+      "type": "fill",
+      "q": "Nachdem ich den Brief gelesen ___ (haben), rufe ich dich an.",
+      "answer": [
+        "habe"
+      ],
+      "why": "Головне в Präsens (*rufe an*), тому після *nachdem* — Perfekt: *gelesen habe*."
+    },
+    {
+      "id": "bevor-nachdem-16",
+      "type": "fill",
+      "q": "Nachdem wir gegessen ___ (haben), gingen wir ins Kino.",
+      "answer": [
+        "hatten"
+      ],
+      "why": "Головне в Präteritum (*gingen*), тому після *nachdem* — Plusquamperfekt: *gegessen hatten*."
+    },
+    {
+      "id": "bevor-nachdem-17",
+      "type": "fill",
+      "q": "Nachdem Lea nach Wien gezogen ___ (sein), lernte sie dort viele Leute kennen.",
+      "answer": [
+        "war"
+      ],
+      "why": "*ziehen* («переїжджати») бере *sein*; головне в Präteritum (*lernte*), тому *gezogen war*."
+    },
+    {
+      "id": "bevor-nachdem-18",
+      "type": "fill",
+      "q": "Bevor der Film ___ (anfangen), kaufen wir noch Popcorn.",
+      "answer": [
+        "anfängt"
+      ],
+      "why": "Після *bevor* той самий час, що в головному (*kaufen* — Präsens). Дієслово в кінці, префікс приєднаний: *anfängt*.",
+      "hint": "(Präsens)"
+    },
+    {
+      "id": "bevor-nachdem-19",
+      "type": "fill",
+      "q": "___ ich etwas weiß, rufe ich dich sofort an.",
+      "answer": [
+        "Sobald",
+        "Wenn"
+      ],
+      "why": "«Щойно щось дізнаюся» — *Sobald*. *Wenn* теж можливе, але «одразу» передає тоді лише *sofort*.",
+      "hint": "(щойно)"
+    },
+    {
+      "id": "bevor-nachdem-20",
+      "type": "order",
+      "words": [
+        "Nachdem",
+        "ich",
+        "gegessen",
+        "habe",
+        "trinke",
+        "ich",
+        "Kaffee"
+      ],
+      "answer": [
+        "Nachdem ich gegessen habe, trinke ich Kaffee",
+        "Ich trinke Kaffee, nachdem ich gegessen habe"
+      ],
+      "why": "Після *nachdem* — Perfekt із *habe* в кінці; якщо підрядне перше, головне починається з *trinke*.",
+      "hint": "Після того як поїм, я п'ю каву."
+    },
+    {
+      "id": "bevor-nachdem-21",
+      "type": "order",
+      "words": [
+        "Bevor",
+        "ich",
+        "gehe",
+        "rufe",
+        "ich",
+        "dich",
+        "an"
+      ],
+      "answer": [
+        "Bevor ich gehe, rufe ich dich an",
+        "Ich rufe dich an, bevor ich gehe"
+      ],
+      "why": "Після *bevor* — підмет і дієслово в кінці; зайвого *nicht* немає.",
+      "hint": "Перш ніж піти, я тобі подзвоню."
+    },
+    {
+      "id": "bevor-nachdem-22",
+      "type": "order",
+      "words": [
+        "Ruf",
+        "mich",
+        "an",
+        "sobald",
+        "du",
+        "zu",
+        "Hause",
+        "bist"
+      ],
+      "answer": [
+        "Ruf mich an, sobald du zu Hause bist",
+        "Sobald du zu Hause bist, ruf mich an"
+      ],
+      "why": "*sobald* + дієслово *bist* у кінці; у наказі префікс *an* відокремлюється.",
+      "hint": "Подзвони мені, щойно будеш удома."
+    },
+    {
+      "id": "bevor-nachdem-23",
+      "type": "order",
+      "words": [
+        "Was",
+        "hast",
+        "du",
+        "gemacht",
+        "nachdem",
+        "du",
+        "angekommen",
+        "warst"
+      ],
+      "answer": [
+        "Was hast du gemacht, nachdem du angekommen warst"
+      ],
+      "why": "Питання починається з *Was* і *hast*; після *nachdem* — Plusquamperfekt, *warst* останнє.",
+      "hint": "Що ти робив після того, як приїхав?"
+    }
+  ]
+}

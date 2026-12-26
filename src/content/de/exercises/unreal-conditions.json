@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "unreal-conditions-1",
+      "type": "choice",
+      "q": "Leider habe ich keine Zeit. Wenn ich Zeit ___, würde ich dir helfen.",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte",
+        "haben"
+      ],
+      "answer": 0,
+      "why": "Часу немає, отже умова нереальна: Konjunktiv II *hätte*. *habe* — для реальної умови («якщо матиму»), *hatte* без Umlaut — минулий час."
+    },
+    {
+      "id": "unreal-conditions-2",
+      "type": "choice",
+      "q": "Wenn ich reich wäre, ___ eine lange Reise machen.",
+      "options": [
+        "würde ich",
+        "ich würde",
+        "werde ich",
+        "würde"
+      ],
+      "answer": 0,
+      "why": "*wenn*-частина займає перше місце, тому після коми одразу дієслово, а тоді підмет: *würde ich*. *werde* — не Konjunktiv II, а саме *würde* лишає речення без підмета."
+    },
+    {
+      "id": "unreal-conditions-3",
+      "type": "choice",
+      "q": "Wenn das Wetter schön ist, ___ wir morgen ans Meer.",
+      "options": [
+        "fahren",
+        "würden",
+        "wären",
+        "hätten"
+      ],
+      "answer": 0,
+      "why": "*ist* показує реальну умову («якщо»), тому і в головній частині Präsens: *fahren wir*. Konjunktiv II був би після *Wenn das Wetter schön wäre*, та й *würden* потребує інфінітива."
+    },
+    {
+      "id": "unreal-conditions-4",
+      "type": "choice",
+      "q": "Es regnet. Wenn die Sonne ___, würden wir im Garten sitzen.",
+      "options": [
+        "scheinen würde",
+        "würde scheinen",
+        "scheint",
+        "geschienen"
+      ],
+      "answer": 0,
+      "why": "Після *wenn* відмінюване дієслово останнє: *scheinen würde*. *würde scheinen* — порядок звичайного речення; *scheint* — реальна умова, а насправді йде дощ."
+    },
+    {
+      "id": "unreal-conditions-5",
+      "type": "choice",
+      "q": "Wenn ich ein Auto hätte, würde ich dich abholen. Що це означає?",
+      "options": [
+        "Машини в мене немає.",
+        "Машина в мене є.",
+        "Машина в мене була раніше.",
+        "Машина в мене, мабуть, скоро буде."
+      ],
+      "answer": 0,
+      "why": "*hätte* … *würde* — «якби»: насправді все навпаки, машини немає. Для можливого майбутнього було б *Wenn ich ein Auto habe, hole ich dich ab*."
+    },
+    {
+      "id": "unreal-conditions-6",
+      "type": "choice",
+      "q": "Wenn ich du ___, würde ich mich entschuldigen.",
+      "options": [
+        "wäre",
+        "bin",
+        "war",
+        "hätte"
+      ],
+      "answer": 0,
+      "why": "«Якби я був тобою» — нереально, тому *sein* у Konjunktiv II: *wäre*. Українське «був» схоже на минулий час, але *war* тут не підходить; *hätte* — від *haben*."
+    },
+    {
+      "id": "unreal-conditions-7",
+      "type": "choice",
+      "q": "___ ich besser Deutsch könnte, würde ich hier arbeiten.",
+      "options": [
+        "Wenn",
+        "Ob",
+        "Als",
+        "Wann"
+      ],
+      "answer": 0,
+      "why": "«Якби» — це *wenn* + Konjunktiv II. *ob* — «чи», *als* — «коли» про минуле, *wann* — питання про час."
+    },
+    {
+      "id": "unreal-conditions-8",
+      "type": "choice",
+      "q": "Was ___, wenn du eine Million Euro hättest?",
+      "options": [
+        "würdest du tun",
+        "du würdest tun",
+        "würdest du getan",
+        "wirst du getan"
+      ],
+      "answer": 0,
+      "why": "Питання: після *was* одразу дієслово *würdest*, потім підмет, інфінітив у кінці. *du würdest* — порядок розповідного речення, *getan* — Partizip II."
+    },
+    {
+      "id": "unreal-conditions-9",
+      "type": "choice",
+      "q": "Hätte ich mehr Geld, ___ ich eine größere Wohnung mieten.",
+      "options": [
+        "würde",
+        "werde",
+        "wäre",
+        "hätte"
+      ],
+      "answer": 0,
+      "why": "Умова без *wenn*: *Hätte ich…* = *Wenn ich … hätte*. У головній частині *mieten* — інфінітив, тому *würde*. З *wäre* і *hätte* простий інфінітив не поєднується."
+    },
+    {
+      "id": "unreal-conditions-10",
+      "type": "choice",
+      "q": "Wäre ich gesund, würde ich mitkommen. Яке речення означає те саме?",
+      "options": [
+        "Wenn ich gesund wäre, würde ich mitkommen.",
+        "Weil ich gesund bin, komme ich mit.",
+        "Als ich gesund war, bin ich mitgekommen.",
+        "Wenn ich gesund bin, komme ich mit."
+      ],
+      "answer": 0,
+      "why": "Дієслово на першому місці замінює *wenn*: «якби я був здоровий». *Wenn ich gesund bin* — реальна умова («якщо одужаю»), решта речень про причину і про минуле."
+    },
+    {
+      "id": "unreal-conditions-11",
+      "type": "choice",
+      "q": "Як сказати «Якби я мав машину, я б приїхав»?",
+      "options": [
+        "Wenn ich ein Auto hätte, würde ich kommen.",
+        "Wenn ich hätte ein Auto, würde ich kommen.",
+        "Wenn ich ein Auto hätte, ich würde kommen.",
+        "Wenn ich ein Auto hatte, würde ich kommen."
+      ],
+      "answer": 0,
+      "why": "*hätte* — у кінці *wenn*-частини, а після коми одразу *würde ich*. *hatte* без Umlaut — минулий час, а не «якби»."
+    },
+    {
+      "id": "unreal-conditions-12",
+      "type": "choice",
+      "q": "Vielleicht habe ich morgen Zeit. Wenn ich Zeit ___, rufe ich dich an.",
+      "options": [
+        "habe",
+        "hätte",
+        "hatte",
+        "hast"
+      ],
+      "answer": 0,
+      "why": "«Можливо» — умова реальна, і в головній частині Präsens *rufe … an*, тому *habe*. *hätte* означало б, що часу точно немає."
+    },
+    {
+      "id": "unreal-conditions-13",
+      "type": "choice",
+      "q": "Wenn heute Sonntag wäre, ___ ich keinen Unterricht.",
+      "options": [
+        "hätte",
+        "wäre",
+        "würde",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "*Unterricht* «мають»: *hätte ich*. Коротка форма можлива і в головній частині. *wäre* — «був би», *würde* потребує інфінітива."
+    },
+    {
+      "id": "unreal-conditions-14",
+      "type": "fill",
+      "q": "Wenn Lea nicht krank ___ (sein), würde sie heute mitspielen.",
+      "answer": [
+        "wäre"
+      ],
+      "why": "Насправді Леа хвора — умова нереальна: *wäre*, у кінці *wenn*-частини."
+    },
+    {
+      "id": "unreal-conditions-15",
+      "type": "fill",
+      "q": "Wenn wir mehr Platz ___ (haben), würden wir einen Hund nehmen.",
+      "answer": [
+        "hätten"
+      ],
+      "why": "Нереальна умова, підмет *wir*: *hätten*. *hatten* без Umlaut — минулий час."
+    },
+    {
+      "id": "unreal-conditions-16",
+      "type": "fill",
+      "q": "Wenn du schneller laufen ___ (können), würden wir den Bus noch bekommen.",
+      "answer": [
+        "könntest"
+      ],
+      "why": "Модальне дієслово має власну форму: *könnte*, з *du* — *könntest*; воно стоїть останнім, після *laufen*."
+    },
+    {
+      "id": "unreal-conditions-17",
+      "type": "fill",
+      "q": "Wenn ich in Berlin wohnen würde, ___ (werden) wir uns jeden Tag sehen.",
+      "answer": [
+        "würden"
+      ],
+      "why": "Головна частина: *würde* + інфінітив *sehen*; підмет *wir*, тому *würden*."
+    },
+    {
+      "id": "unreal-conditions-18",
+      "type": "fill",
+      "q": "An deiner ___ würde ich den Chef fragen.",
+      "answer": [
+        "Stelle"
+      ],
+      "why": "«На твоєму місці» — *an deiner Stelle*, *die Stelle* у Dativ. *Platz* — це місце, де сидять.",
+      "hint": "(на твоєму місці)"
+    },
+    {
+      "id": "unreal-conditions-19",
+      "type": "fill",
+      "q": "___ ich mehr Zeit hätte, würde ich Gitarre lernen.",
+      "answer": [
+        "Wenn",
+        "Falls"
+      ],
+      "why": "«Якби» — *wenn* + Konjunktiv II. *Falls* теж можливе, але вживається рідше. *Ob* означає «чи».",
+      "hint": "(якби)"
+    },
+    {
+      "id": "unreal-conditions-20",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "ich",
+        "Zeit",
+        "hätte",
+        "würde",
+        "ich",
+        "dir",
+        "helfen"
+      ],
+      "answer": [
+        "Wenn ich Zeit hätte, würde ich dir helfen",
+        "Ich würde dir helfen, wenn ich Zeit hätte"
+      ],
+      "why": "*hätte* — у кінці *wenn*-частини; якщо вона перша, далі одразу *würde ich*.",
+      "hint": "Якби я мав час, я б тобі допоміг."
+    },
+    {
+      "id": "unreal-conditions-21",
+      "type": "order",
+      "words": [
+        "Was",
+        "würdest",
+        "du",
+        "machen",
+        "wenn",
+        "du",
+        "reich",
+        "wärst"
+      ],
+      "answer": [
+        "Was würdest du machen, wenn du reich wärst",
+        "Wenn du reich wärst, was würdest du machen"
+      ],
+      "why": "Питання починається з *Was würdest du*, а в частині з *wenn* дієслово *wärst* — останнє.",
+      "hint": "Що б ти робив, якби був багатий?"
+    },
+    {
+      "id": "unreal-conditions-22",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "ich",
+        "du",
+        "wäre",
+        "würde",
+        "ich",
+        "nichts",
+        "sagen"
+      ],
+      "answer": [
+        "Wenn ich du wäre, würde ich nichts sagen",
+        "Ich würde nichts sagen, wenn ich du wäre"
+      ],
+      "why": "*wäre* — у кінці *wenn*-частини; після неї головна починається з *würde*.",
+      "hint": "Якби я був тобою, я б нічого не казав."
+    },
+    {
+      "id": "unreal-conditions-23",
+      "type": "order",
+      "words": [
+        "Wo",
+        "würdest",
+        "du",
+        "wohnen",
+        "wenn",
+        "du",
+        "frei",
+        "wählen",
+        "könntest"
+      ],
+      "answer": [
+        "Wo würdest du wohnen, wenn du frei wählen könntest",
+        "Wenn du frei wählen könntest, wo würdest du wohnen"
+      ],
+      "why": "Після *wo* — *würdest*; модальне *könntest* — останнє, після інфінітива *wählen*.",
+      "hint": "Де б ти жив, якби міг вільно вибирати?"
+    },
+    {
+      "id": "unreal-conditions-24",
+      "type": "order",
+      "words": [
+        "An",
+        "deiner",
+        "Stelle",
+        "würde",
+        "ich",
+        "einen",
+        "Arzt",
+        "fragen"
+      ],
+      "answer": [
+        "An deiner Stelle würde ich einen Arzt fragen",
+        "Ich würde an deiner Stelle einen Arzt fragen"
+      ],
+      "why": "*An deiner Stelle* займає перше місце, тому далі *würde*, а тоді *ich*.",
+      "hint": "На твоєму місці я б спитав лікаря."
+    }
+  ]
+}

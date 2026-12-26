@@ -1,0 +1,336 @@
+{
+  "questions": [
+    {
+      "id": "word-order-nicht-nachfeld-1",
+      "type": "choice",
+      "q": "Ich interessiere mich ___.",
+      "options": [
+        "nicht für Fußball",
+        "für nicht Fußball",
+        "für Fußball kein",
+        "kein für Fußball"
+      ],
+      "answer": 0,
+      "why": "*nicht* стоїть перед прийменниковим додатком: *nicht für Fußball*. Між прийменником та іменником воно не стає, а *kein* не заперечує прийменник."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-2",
+      "type": "choice",
+      "q": "Nicht ich habe angerufen, ___ mein Bruder.",
+      "options": [
+        "sondern",
+        "aber",
+        "denn",
+        "als"
+      ],
+      "answer": 0,
+      "why": "Заперечили одне слово (*nicht ich*) і виправляємо: «не я, а брат» — *sondern*. *aber* означає «але» й виправлення не вводить."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-3",
+      "type": "choice",
+      "q": "Er hat gestern mehr gearbeitet ___.",
+      "options": [
+        "als ich",
+        "wie ich",
+        "als mich",
+        "dann ich"
+      ],
+      "answer": 0,
+      "why": "Після вищого ступеня *mehr* — *als*, і порівняння стоїть після рамки. *wie* буває після *so*; *mich* — Akkusativ, а порівнюємо підмети: він і я."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-4",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Er hat heute mehr gegessen als gestern.",
+        "Er hat heute als gestern mehr gegessen.",
+        "Er heute hat mehr gegessen als gestern.",
+        "Er hat heute mehr gegessen wie als gestern."
+      ],
+      "answer": 0,
+      "hint": "Він сьогодні з'їв більше, ніж учора.",
+      "why": "Порівняння *als gestern* стоїть після *gegessen*, за рамкою. Перед *mehr* воно стояти не може, а дієслово *hat* має бути другим."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-5",
+      "type": "choice",
+      "q": "Ich weiß, dass er heute ___.",
+      "options": [
+        "nicht kommt",
+        "kommt nicht",
+        "nicht kommen",
+        "kein kommt"
+      ],
+      "answer": 0,
+      "why": "У підрядному дієслово останнє, тому *nicht* перед ним: *nicht kommt*. *kommt nicht* — порядок головного речення, *kein* не заперечує дієслово."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-6",
+      "type": "choice",
+      "q": "Tom ist einfach weggegangen. Er hat uns ___ gegrüßt.",
+      "options": [
+        "nicht einmal",
+        "auch nicht",
+        "noch nicht",
+        "nicht mehr"
+      ],
+      "answer": 0,
+      "hint": "(навіть не)",
+      "why": "«Навіть не» — *nicht einmal*. *auch nicht* — «теж не», *noch nicht* — «ще не», *nicht mehr* — «більше не»."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-7",
+      "type": "choice",
+      "q": "Ich komme morgen nicht. — Ich ___.",
+      "options": [
+        "auch nicht",
+        "auch",
+        "nicht einmal",
+        "auch kein"
+      ],
+      "answer": 0,
+      "hint": "(«Я теж.»)",
+      "why": "Після заперечного речення «я теж» — *Ich auch nicht*: заперечення повторюємо. *Ich auch* пасує лише до ствердного, а *kein* потребує іменника."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-8",
+      "type": "choice",
+      "q": "У якому реченні заперечено лише одне слово?",
+      "options": [
+        "Ich fahre nicht heute, sondern morgen.",
+        "Ich fahre heute nicht.",
+        "Ich kann heute nicht fahren.",
+        "Ich habe das Auto nicht gekauft."
+      ],
+      "answer": 0,
+      "why": "*nicht* стоїть перед *heute*, а *sondern morgen* його виправляє: поїздка буде, але не сьогодні. В інших реченнях заперечено всю дію."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-9",
+      "type": "choice",
+      "q": "Ich habe ___.",
+      "options": [
+        "gehört, dass du umziehst",
+        "dass du umziehst, gehört",
+        "gehört, dass du ziehst um",
+        "hören, dass du umziehst"
+      ],
+      "answer": 0,
+      "why": "Спершу закриваємо рамку (*gehört*), потім іде підрядне. У ньому *umziehst* пишеться разом і стоїть у кінці."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-10",
+      "type": "choice",
+      "q": "Er hat ___.",
+      "options": [
+        "vergessen, die Tür zu schließen",
+        "vergessen, zu schließen die Tür",
+        "vergessen, die Tür schließen",
+        "vergessen, die Tür zu geschlossen"
+      ],
+      "answer": 0,
+      "why": "Група з *zu* стоїть після рамки, а *zu schließen* — у її кінці. Без *zu* після *vergessen* не обійтися, і після *zu* йде інфінітив."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-11",
+      "type": "choice",
+      "q": "Ich habe einen Termin bekommen, ___ am Montag um acht.",
+      "options": [
+        "und zwar",
+        "und aber",
+        "sondern",
+        "als"
+      ],
+      "answer": 0,
+      "why": "Уточнення «а саме» після рамки вводить *und zwar*. *sondern* потребує заперечення перед собою, *als* — порівняння."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-12",
+      "type": "choice",
+      "q": "Das Essen war gut, aber der Service war ___.",
+      "options": [
+        "nicht freundlich",
+        "freundlich nicht",
+        "kein freundlich",
+        "nichts freundlich"
+      ],
+      "answer": 0,
+      "why": "*nicht* стоїть перед прикметником: *nicht freundlich*. *kein* заперечує іменник, *nichts* — «нічого»."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-13",
+      "type": "choice",
+      "q": "Es tut mir leid, ich kann dich morgen ___.",
+      "options": [
+        "nicht abholen",
+        "abholen nicht",
+        "ab nicht holen",
+        "kein abholen"
+      ],
+      "answer": 0,
+      "why": "*nicht* стоїть перед другою частиною рамки — інфінітивом *abholen*. Після нього вже нічого заперечувати, а префікс в інфінітиві не відривається."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-14",
+      "type": "choice",
+      "q": "Що означає «Nicht alle Kollegen sind gekommen»?",
+      "options": [
+        "Einige Kollegen sind nicht gekommen.",
+        "Kein Kollege ist gekommen.",
+        "Alle Kollegen sind gekommen.",
+        "Niemand ist gekommen."
+      ],
+      "answer": 0,
+      "why": "*nicht* заперечує лише слово *alle*: «прийшли не всі», тобто дехто не прийшов. «Ніхто» було б *kein Kollege* або *niemand*."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-15",
+      "type": "fill",
+      "q": "Das Hotel war teurer, ___ wir gedacht haben.",
+      "answer": [
+        "als"
+      ],
+      "why": "Після вищого ступеня *teurer* — *als*: «ніж ми думали». Таке речення стоїть лише після рамки."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-16",
+      "type": "fill",
+      "q": "Er hat so schnell gegessen ___ ein hungriger Hund.",
+      "answer": [
+        "wie"
+      ],
+      "hint": "(як)",
+      "why": "Після *so* + прикметник порівнюємо з *wie*. Порівняння стоїть після Partizip II, за рамкою."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-17",
+      "type": "fill",
+      "q": "Ich habe nicht dich gemeint, ___ deinen Bruder.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "Заперечили одне слово, *dich*, і виправляємо: «не тебе, а брата» — *sondern*."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-18",
+      "type": "fill",
+      "q": "Ich habe ihm geschrieben, aber er hat nicht ___ geantwortet.",
+      "answer": [
+        "einmal",
+        "mal"
+      ],
+      "hint": "(навіть не)",
+      "why": "«Навіть не» — *nicht einmal*, у розмові також *nicht mal*. Воно стоїть перед Partizip II."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-19",
+      "type": "fill",
+      "q": "Tom hat keine Zeit, und ich habe ___ keine Zeit.",
+      "answer": [
+        "auch"
+      ],
+      "hint": "(теж)",
+      "why": "«Теж не» з іменником — *auch kein*: *auch keine Zeit*."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-20",
+      "type": "fill",
+      "q": "Wir haben ein Haus gekauft, und ___ in Köln.",
+      "answer": [
+        "zwar"
+      ],
+      "hint": "(а саме)",
+      "why": "*und zwar* — «а саме»: воно додає уточнення після рамки, коли *gekauft* уже прозвучало."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "hat",
+        "mehr",
+        "gegessen",
+        "als",
+        "ich"
+      ],
+      "answer": [
+        "Er hat mehr gegessen als ich",
+        "Er hat mehr als ich gegessen"
+      ],
+      "hint": "Він з'їв більше, ніж я.",
+      "why": "Порівняння *als ich* найчастіше стоїть після Partizip II, але коротке може лишитися й усередині рамки."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "nicht",
+        "gewusst",
+        "dass",
+        "du",
+        "krank",
+        "bist"
+      ],
+      "answer": [
+        "Ich habe nicht gewusst, dass du krank bist"
+      ],
+      "hint": "Я не знав, що ти хворий.",
+      "why": "*nicht* — перед Partizip II, підрядне — після рамки, *bist* — у його кінці."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-23",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "mich",
+        "nicht",
+        "angerufen"
+      ],
+      "answer": [
+        "Warum hast du mich nicht angerufen"
+      ],
+      "hint": "Чому ти мені не подзвонив?",
+      "why": "Займенник *mich* — після підмета, *nicht* — перед другою частиною рамки *angerufen*."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-24",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "vergessen",
+        "das",
+        "Licht",
+        "auszumachen"
+      ],
+      "answer": [
+        "Hast du vergessen, das Licht auszumachen"
+      ],
+      "hint": "Ти забув вимкнути світло?",
+      "why": "Група з *zu* стоїть після рамки, тобто після *vergessen*; *auszumachen* — у її кінці."
+    },
+    {
+      "id": "word-order-nicht-nachfeld-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "warten",
+        "nicht",
+        "auf",
+        "den",
+        "Bus"
+      ],
+      "answer": [
+        "Wir warten nicht auf den Bus"
+      ],
+      "hint": "Ми не чекаємо на автобус.",
+      "why": "Додаток має прийменник, тому *nicht* стоїть перед ним: *nicht auf den Bus*."
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "questions": [
+    {
+      "id": "da-compounds-clauses-1",
+      "type": "choice",
+      "q": "Ich freue mich ___, dass du uns besuchst.",
+      "options": [
+        "darauf",
+        "auf",
+        "worauf",
+        "auf das"
+      ],
+      "answer": 0,
+      "why": "Після коми йде ціле речення, тому прийменник *auf* ховається в da-слово: *darauf, dass*. Сам *auf* чи *auf das* перед *dass* стояти не може, а *worauf* — питальне слово."
+    },
+    {
+      "id": "da-compounds-clauses-2",
+      "type": "choice",
+      "q": "Es hängt ___ ab, ob wir genug Geld haben.",
+      "options": [
+        "davon",
+        "von",
+        "darauf",
+        "wovon"
+      ],
+      "answer": 0,
+      "why": "*abhängen* бере *von*, а перед підрядним воно стає *davon*: «залежить від того, чи…». *von* без іменника неможливе, *darauf* — від іншого прийменника, *wovon* — для питання."
+    },
+    {
+      "id": "da-compounds-clauses-3",
+      "type": "choice",
+      "q": "Es hängt davon ab, ___ Tom mitkommt oder nicht.",
+      "options": [
+        "ob",
+        "dass",
+        "weil",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "«Від того, чи…» — *davon, ob*. Слова *oder nicht* показують, що відповіді ще немає, тому *dass* (факт) не підходить; *zu* вживають лише з інфінітивом."
+    },
+    {
+      "id": "da-compounds-clauses-4",
+      "type": "choice",
+      "q": "Wir haben lange darüber gesprochen, ___ wir im Sommer fahren.",
+      "options": [
+        "wohin",
+        "dahin",
+        "darüber",
+        "was"
+      ],
+      "answer": 0,
+      "why": "Після *darüber* може йти питальне слово: *darüber, wohin wir fahren* — «про те, куди ми поїдемо». *dahin* — «туди», воно підрядного не вводить; *was* не пасує до *fahren*."
+    },
+    {
+      "id": "da-compounds-clauses-5",
+      "type": "choice",
+      "q": "Kannst du dich bitte ___ kümmern, dass die Kinder etwas essen?",
+      "options": [
+        "darum",
+        "um",
+        "dafür",
+        "damit"
+      ],
+      "answer": 0,
+      "why": "*sich kümmern* бере *um*, перед підрядним — *darum*. Саме *um* потребувало б іменника; *dafür* пасує до *sorgen*, а не до *sich kümmern*."
+    },
+    {
+      "id": "da-compounds-clauses-6",
+      "type": "choice",
+      "q": "Ich freue mich darauf, dich bald ___.",
+      "options": [
+        "zu sehen",
+        "sehen",
+        "sehe",
+        "gesehen"
+      ],
+      "answer": 0,
+      "why": "Радію я і побачу теж я — підмет той самий, тому *zu* + інфінітив: *darauf, dich zu sehen*. Без *zu* інфінітив тут не стоїть, а *sehe* потребувало б *dass ich*."
+    },
+    {
+      "id": "da-compounds-clauses-7",
+      "type": "choice",
+      "q": "Denk bitte daran, die Fenster ___!",
+      "options": [
+        "zuzumachen",
+        "zu zumachen",
+        "zumachen",
+        "zumachst"
+      ],
+      "answer": 0,
+      "why": "*zumachen* — відокремлюване дієслово, тому *zu* стає всередину: *zuzumachen*. *zumachen* без *zu* після *daran* неможливе, а *zumachst* потребувало б *dass du*."
+    },
+    {
+      "id": "da-compounds-clauses-8",
+      "type": "choice",
+      "q": "Ich freue mich darauf, ___.",
+      "options": [
+        "dass du bald kommst",
+        "du bald zu kommen",
+        "dass du kommst bald",
+        "dass bald zu kommen"
+      ],
+      "answer": 0,
+      "hint": "Я радію, що ти скоро приїдеш.",
+      "why": "Приїде інша людина, тому потрібне *dass du*, а дієслово *kommst* — у кінці. *zu* + інфінітив власного підмета не має, тож *du … zu kommen* неможливе."
+    },
+    {
+      "id": "da-compounds-clauses-9",
+      "type": "choice",
+      "q": "У якому реченні da-слово можна було пропустити?",
+      "options": [
+        "Ich habe Angst, dass ich zu spät komme.",
+        "Es hängt ab, ob er Zeit hat.",
+        "Ich verlasse mich, dass du mir hilfst.",
+        "Wir sprechen, wie das Projekt läuft."
+      ],
+      "answer": 0,
+      "why": "Після *Angst haben* слово *davor* необов'язкове. А *abhängen*, *sich verlassen* і *sprechen* без нього неповні: *hängt davon ab*, *verlasse mich darauf*, *sprechen darüber*."
+    },
+    {
+      "id": "da-compounds-clauses-10",
+      "type": "choice",
+      "q": "Ich habe mich schnell ___, allein zu wohnen.",
+      "options": [
+        "daran gewöhnt",
+        "gewöhnt daran",
+        "an gewöhnt",
+        "gewöhnt an"
+      ],
+      "answer": 0,
+      "why": "Da-слово стоїть усередині рамки, перед Partizip II: *daran gewöhnt*. *gewöhnt daran* порушує цей порядок, а *an* без da- перед інфінітивною групою не стоїть."
+    },
+    {
+      "id": "da-compounds-clauses-11",
+      "type": "choice",
+      "q": "Achten Sie bitte ___, dass alle Fenster zu sind.",
+      "options": [
+        "darauf",
+        "auf",
+        "dafür",
+        "daran"
+      ],
+      "answer": 0,
+      "why": "*achten* бере *auf*, перед *dass* — *darauf*. *dafür* було б із *sorgen*, *daran* — із *denken*; саме *auf* перед *dass* неможливе."
+    },
+    {
+      "id": "da-compounds-clauses-12",
+      "type": "choice",
+      "q": "Das Kind hat Angst davor, allein im Dunkeln ___.",
+      "options": [
+        "zu schlafen",
+        "schlafen",
+        "schläft",
+        "dass es schläft"
+      ],
+      "answer": 0,
+      "why": "Боїться і спить та сама дитина, тому *davor* + *zu* + інфінітив. *schläft* не має ні підмета, ні сполучника, а *dass* мало б стояти одразу після коми."
+    },
+    {
+      "id": "da-compounds-clauses-13",
+      "type": "choice",
+      "q": "Worüber habt ihr gesprochen? — ___",
+      "options": [
+        "Darüber, wie wir den Urlaub planen.",
+        "Über, wie wir den Urlaub planen.",
+        "Worüber, wie wir den Urlaub planen.",
+        "Darüber, wie planen wir den Urlaub."
+      ],
+      "answer": 0,
+      "why": "На *Worüber?* відповідаємо *Darüber*, а далі підрядне з дієсловом у кінці: *wie wir den Urlaub planen*. *Über* саме перед підрядним не стоїть; *wie planen wir* — порядок прямого питання."
+    },
+    {
+      "id": "da-compounds-clauses-14",
+      "type": "fill",
+      "q": "Ich interessiere mich ___, wie man Videos macht.",
+      "answer": [
+        "dafür"
+      ],
+      "hint": "(sich interessieren für)",
+      "why": "*sich interessieren* бере *für*; перед підрядним із *wie* — *dafür*. Тут da-слово пропустити не можна."
+    },
+    {
+      "id": "da-compounds-clauses-15",
+      "type": "fill",
+      "q": "Erinnerst du dich ___, wo wir geparkt haben?",
+      "answer": [
+        "daran"
+      ],
+      "hint": "(sich erinnern an)",
+      "why": "*an* починається з голосної, тому з *-r-*: *daran*. Після нього йде підрядне з *wo*."
+    },
+    {
+      "id": "da-compounds-clauses-16",
+      "type": "fill",
+      "q": "Ich verlasse mich ___, dass du mir hilfst.",
+      "answer": [
+        "darauf"
+      ],
+      "hint": "(sich verlassen auf)",
+      "why": "*sich verlassen auf* + підрядне → *darauf, dass*: «покладаюся на те, що ти допоможеш». Без *darauf* речення неповне."
+    },
+    {
+      "id": "da-compounds-clauses-17",
+      "type": "fill",
+      "q": "Sie träumt ___, in einem Haus am Meer zu wohnen.",
+      "answer": [
+        "davon"
+      ],
+      "hint": "(träumen von)",
+      "why": "*träumen von* перед групою з *zu* — *davon*. Українською «мріє жити» обходиться без «про те», а німецькою *davon* нагадує про прийменник."
+    },
+    {
+      "id": "da-compounds-clauses-18",
+      "type": "fill",
+      "q": "Ich denke darüber nach, ___ ich den Job annehme oder nicht.",
+      "answer": [
+        "ob"
+      ],
+      "hint": "(чи)",
+      "why": "«Про те, чи…» — *darüber, ob*. Рішення ще немає, тому не *dass*."
+    },
+    {
+      "id": "da-compounds-clauses-19",
+      "type": "fill",
+      "q": "Wir freuen uns darauf, euch am Samstag ___ (wiedersehen).",
+      "answer": [
+        "wiederzusehen"
+      ],
+      "why": "Підмет в обох частинах — *wir*, тому *zu* + інфінітив. У *wiedersehen* префікс відокремлюваний, отже *zu* стоїть усередині: *wiederzusehen*."
+    },
+    {
+      "id": "da-compounds-clauses-20",
+      "type": "fill",
+      "q": "Er hat nicht daran gedacht, seinen Schlüssel ___ (mitnehmen).",
+      "answer": [
+        "mitzunehmen"
+      ],
+      "why": "Після *daran gedacht* іде група з *zu*, бо підмет той самий — *er*. *zu* стає між префіксом і основою: *mitzunehmen*."
+    },
+    {
+      "id": "da-compounds-clauses-21",
+      "type": "order",
+      "words": [
+        "Es",
+        "hängt",
+        "davon",
+        "ab",
+        "ob",
+        "ich",
+        "Zeit",
+        "habe"
+      ],
+      "answer": [
+        "Es hängt davon ab, ob ich Zeit habe"
+      ],
+      "hint": "Це залежить від того, чи матиму я час.",
+      "why": "*davon* стоїть перед префіксом *ab*, який закриває рамку. Підрядне з *ob* — після неї, дієслово *habe* — у кінці."
+    },
+    {
+      "id": "da-compounds-clauses-22",
+      "type": "order",
+      "words": [
+        "Freust",
+        "du",
+        "dich",
+        "darauf",
+        "uns",
+        "zu",
+        "besuchen"
+      ],
+      "answer": [
+        "Freust du dich darauf, uns zu besuchen"
+      ],
+      "hint": "Ти радієш, що відвідаєш нас?",
+      "why": "У питанні дієслово перше, *dich* — після підмета, далі *darauf*. Група з *zu* йде після коми, інфінітив — останній."
+    },
+    {
+      "id": "da-compounds-clauses-23",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "daran",
+        "gedacht",
+        "die",
+        "Tickets",
+        "zu",
+        "kaufen"
+      ],
+      "answer": [
+        "Hast du daran gedacht, die Tickets zu kaufen"
+      ],
+      "hint": "Ти не забув купити квитки?",
+      "why": "*daran* — перед Partizip II *gedacht*; група *die Tickets zu kaufen* стоїть після рамки."
+    },
+    {
+      "id": "da-compounds-clauses-24",
+      "type": "order",
+      "words": [
+        "Sprecht",
+        "ihr",
+        "darüber",
+        "wohin",
+        "ihr",
+        "fahren",
+        "wollt"
+      ],
+      "answer": [
+        "Sprecht ihr darüber, wohin ihr fahren wollt"
+      ],
+      "hint": "Ви говорите про те, куди хочете поїхати?",
+      "why": "*darüber* вказує на підрядне з *wohin*. У ньому інфінітив *fahren* стоїть перед відмінюваним *wollt*."
+    },
+    {
+      "id": "da-compounds-clauses-25",
+      "type": "order",
+      "words": [
+        "Achte",
+        "bitte",
+        "darauf",
+        "dass",
+        "die",
+        "Tür",
+        "zu",
+        "ist"
+      ],
+      "answer": [
+        "Achte bitte darauf, dass die Tür zu ist",
+        "Bitte achte darauf, dass die Tür zu ist"
+      ],
+      "hint": "Зверни, будь ласка, увагу, щоб двері були зачинені.",
+      "why": "*achten auf* → *darauf, dass*; у підрядному *ist* стоїть у кінці. *Bitte* може стояти й на початку."
+    }
+  ]
+}

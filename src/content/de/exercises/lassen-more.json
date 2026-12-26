@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "lassen-more-1",
+      "type": "choice",
+      "q": "Ich habe gestern mein Fahrrad ___.",
+      "options": [
+        "reparieren lassen",
+        "reparieren gelassen",
+        "repariert lassen",
+        "lassen reparieren"
+      ],
+      "answer": 0,
+      "why": "Поруч із *lassen* є друге дієслово, тому в Perfekt стоять два інфінітиви, *lassen* — останнє: *reparieren lassen*. *gelassen* буває лише без другого дієслова, а *repariert* тут має бути інфінітивом."
+    },
+    {
+      "id": "lassen-more-2",
+      "type": "choice",
+      "q": "Wo ist dein Handy? — Ich habe es zu Hause ___.",
+      "options": [
+        "gelassen",
+        "lassen",
+        "geblieben",
+        "gelasst"
+      ],
+      "answer": 0,
+      "why": "Другого дієслова немає, *lassen* означає «залишити», тому звичайний Partizip II — *gelassen*. *geblieben* — від *bleiben* («залишитися» самому) і з *sein*; форми *gelasst* не існує."
+    },
+    {
+      "id": "lassen-more-3",
+      "type": "choice",
+      "q": "Der Koffer ist zu voll. Er ___ nicht schließen.",
+      "options": [
+        "lässt sich",
+        "lässt",
+        "lassen sich",
+        "lässt sie"
+      ],
+      "answer": 0,
+      "why": "«Валіза не зачиняється» = її не можна зачинити: *lässt sich nicht schließen*. Без *sich* вийшло б «він не дозволяє», а *lassen sich* — множина."
+    },
+    {
+      "id": "lassen-more-4",
+      "type": "choice",
+      "q": "Das Problem lässt sich leicht ___.",
+      "options": [
+        "lösen",
+        "gelöst",
+        "zu lösen",
+        "löst"
+      ],
+      "answer": 0,
+      "why": "Після *sich lassen* — інфінітив без *zu*: *lässt sich lösen*. *zu lösen* було б із *sein*: *ist leicht zu lösen*; *gelöst* — Partizip II."
+    },
+    {
+      "id": "lassen-more-5",
+      "type": "choice",
+      "q": "Letztes Jahr ___ Herr Weber sein Haus streichen.",
+      "options": [
+        "ließ",
+        "ließen",
+        "gelassen",
+        "lasste"
+      ],
+      "answer": 0,
+      "why": "Präteritum від *lassen* — *ließ* (без закінчення в третій особі). *ließen* — множина, *gelassen* потребує *hat*, а *lasste* не існує: дієслово неправильне."
+    },
+    {
+      "id": "lassen-more-6",
+      "type": "choice",
+      "q": "Meine Haare sind zu lang. Ich muss sie mir ___.",
+      "options": [
+        "schneiden lassen",
+        "lassen schneiden",
+        "schneiden gelassen",
+        "geschnitten lassen"
+      ],
+      "answer": 0,
+      "why": "Після *muss* у кінці спершу дія, потім *lassen*: *schneiden lassen*. Обидва дієслова — інфінітиви, Partizip II тут немає."
+    },
+    {
+      "id": "lassen-more-7",
+      "type": "choice",
+      "q": "Що означає «Das Fenster lässt sich nicht öffnen»?",
+      "options": [
+        "Man kann das Fenster nicht öffnen.",
+        "Man darf das Fenster nicht öffnen.",
+        "Man will das Fenster nicht öffnen.",
+        "Man hat das Fenster nicht geöffnet."
+      ],
+      "answer": 0,
+      "why": "*sich lassen* + інфінітив = *können*: зробити це не вдається. Це не заборона (*darf nicht*) і не розповідь про минуле."
+    },
+    {
+      "id": "lassen-more-8",
+      "type": "choice",
+      "q": "Ви були в перукаря. Як сказати «Я підстригся»?",
+      "options": [
+        "Ich habe mir die Haare schneiden lassen.",
+        "Ich habe mir die Haare geschnitten.",
+        "Ich habe mir die Haare schneiden gelassen.",
+        "Ich habe mich die Haare schneiden lassen."
+      ],
+      "answer": 0,
+      "why": "Стриг хтось інший → *schneiden lassen*. *geschnitten* означало б, що ви стригли себе самі; *schneiden gelassen* — неправильна форма, а замість *mich* потрібен Dativ *mir*."
+    },
+    {
+      "id": "lassen-more-9",
+      "type": "choice",
+      "q": "Diese Flecken (плями) ___ sich nicht entfernen.",
+      "options": [
+        "lassen",
+        "lässt",
+        "lasst",
+        "gelassen"
+      ],
+      "answer": 0,
+      "why": "Підмет *diese Flecken* — множина, тому *lassen sich*. *lässt* — для однини, *lasst* — форма для *ihr*."
+    },
+    {
+      "id": "lassen-more-10",
+      "type": "choice",
+      "q": "Wir ___ nächste Woche die Heizung prüfen lassen.",
+      "options": [
+        "werden",
+        "haben",
+        "sind",
+        "wurden"
+      ],
+      "answer": 0,
+      "why": "*nächste Woche* — майбутнє, тому Futur I: *werden … prüfen lassen*. *haben … prüfen lassen* — це минуле, *sind* з *lassen* не вживають."
+    },
+    {
+      "id": "lassen-more-11",
+      "type": "choice",
+      "q": "Die Eltern haben die Kinder gestern lange ___.",
+      "options": [
+        "spielen lassen",
+        "spielen gelassen",
+        "gespielt lassen",
+        "zu spielen lassen"
+      ],
+      "answer": 0,
+      "why": "«Дозволили гратися» в Perfekt — два інфінітиви: *haben … spielen lassen*. *zu* після *lassen* не вживають, а *gelassen* буває лише без другого дієслова."
+    },
+    {
+      "id": "lassen-more-12",
+      "type": "choice",
+      "q": "Die Tür war kaputt und ___ nicht schließen.",
+      "options": [
+        "ließ sich",
+        "ließ",
+        "ließen sich",
+        "wurde sich"
+      ],
+      "answer": 0,
+      "why": "«Не зачинялися» — *ließ sich nicht schließen*. *die Tür* — однина, тому не *ließen*; без *sich* значення «можна» зникає."
+    },
+    {
+      "id": "lassen-more-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Anna hat ihr Handy im Büro gelassen.",
+        "Anna hat ihr Handy im Büro lassen.",
+        "Anna ist ihr Handy im Büro gelassen.",
+        "Anna hat ihr Handy im Büro geblieben."
+      ],
+      "answer": 0,
+      "hint": "Анна залишила телефон в офісі.",
+      "why": "«Залишити» без другого дієслова — *hat gelassen*. Інфінітив *lassen* замість Partizip II буває лише поруч з іншим інфінітивом, а *geblieben* — «залишився» сам."
+    },
+    {
+      "id": "lassen-more-14",
+      "type": "fill",
+      "q": "Er ___ (lassen) den Hund gestern im Garten spielen.",
+      "answer": [
+        "ließ"
+      ],
+      "hint": "(Präteritum)",
+      "why": "Präteritum: *lassen — ließ*. У формі для *er* закінчення немає."
+    },
+    {
+      "id": "lassen-more-15",
+      "type": "fill",
+      "q": "Ich habe die Waschmaschine reparieren ___ (lassen).",
+      "answer": [
+        "lassen"
+      ],
+      "why": "Поруч з інфінітивом *reparieren* слово *lassen* теж лишається інфінітивом: *habe reparieren lassen*, а не *gelassen*."
+    },
+    {
+      "id": "lassen-more-16",
+      "type": "fill",
+      "q": "Ich habe meinen Regenschirm im Zug ___ (lassen).",
+      "answer": [
+        "gelassen"
+      ],
+      "why": "Другого дієслова немає, значення «залишити» — тому звичайний Partizip II *gelassen*."
+    },
+    {
+      "id": "lassen-more-17",
+      "type": "fill",
+      "q": "Die Datei ___ (lassen) sich nicht öffnen. Was soll ich tun?",
+      "answer": [
+        "lässt"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підмет *die Datei* — однина, третя особа: *lässt* з умлаутом. *Sie lässt sich nicht öffnen* — «файл не відкривається»."
+    },
+    {
+      "id": "lassen-more-18",
+      "type": "fill",
+      "q": "Diese Fragen ___ (lassen) sich leicht beantworten.",
+      "answer": [
+        "lassen"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підмет *diese Fragen* — множина, тому *lassen sich*: «на ці питання легко відповісти»."
+    },
+    {
+      "id": "lassen-more-19",
+      "type": "fill",
+      "q": "Wir haben uns die Möbel nach Hause ___ (bringen) lassen.",
+      "answer": [
+        "bringen"
+      ],
+      "why": "У Perfekt із *lassen* перше дієслово — інфінітив: *bringen lassen*. *gebracht* означало б, що ви привезли меблі самі, і було б без *lassen*."
+    },
+    {
+      "id": "lassen-more-20",
+      "type": "fill",
+      "q": "Hast du ___ die Haare schneiden lassen?",
+      "answer": [
+        "dir"
+      ],
+      "hint": "(собі)",
+      "why": "Прямий додаток уже є — *die Haare*, тому «собі» стоїть у Dativ: *dir*."
+    },
+    {
+      "id": "lassen-more-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "das",
+        "Auto",
+        "reparieren",
+        "lassen"
+      ],
+      "answer": [
+        "Ich habe das Auto reparieren lassen",
+        "Das Auto habe ich reparieren lassen"
+      ],
+      "hint": "Я віддав машину в ремонт.",
+      "why": "Два інфінітиви стоять у кінці, *lassen* — останнє. Додаток може стояти й на початку."
+    },
+    {
+      "id": "lassen-more-22",
+      "type": "order",
+      "words": [
+        "Lässt",
+        "sich",
+        "das",
+        "Fenster",
+        "öffnen"
+      ],
+      "answer": [
+        "Lässt sich das Fenster öffnen",
+        "Lässt das Fenster sich öffnen"
+      ],
+      "hint": "Вікно відчиняється?",
+      "why": "У питанні *Lässt* — перше, коротке *sich* зазвичай іде одразу після нього, інфінітив — у кінці."
+    },
+    {
+      "id": "lassen-more-23",
+      "type": "order",
+      "words": [
+        "Wo",
+        "hast",
+        "du",
+        "dein",
+        "Handy",
+        "reparieren",
+        "lassen"
+      ],
+      "answer": [
+        "Wo hast du dein Handy reparieren lassen"
+      ],
+      "hint": "Де тобі відремонтували телефон?",
+      "why": "*hast* — на другому місці, у кінці — *reparieren lassen*, а не *reparieren gelassen*."
+    },
+    {
+      "id": "lassen-more-24",
+      "type": "order",
+      "words": [
+        "Willst",
+        "du",
+        "dir",
+        "die",
+        "Haare",
+        "schneiden",
+        "lassen"
+      ],
+      "answer": [
+        "Willst du dir die Haare schneiden lassen"
+      ],
+      "hint": "Ти хочеш підстригтися (в перукаря)?",
+      "why": "Після модального *Willst* обидва інфінітиви стоять у кінці: спершу *schneiden*, потім *lassen*."
+    },
+    {
+      "id": "lassen-more-25",
+      "type": "order",
+      "words": [
+        "Der",
+        "Koffer",
+        "lässt",
+        "sich",
+        "nicht",
+        "schließen"
+      ],
+      "answer": [
+        "Der Koffer lässt sich nicht schließen"
+      ],
+      "hint": "Валіза не зачиняється.",
+      "why": "*sich* — одразу після *lässt*, *nicht* — перед інфінітивом."
+    }
+  ]
+}

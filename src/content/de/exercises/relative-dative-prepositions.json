@@ -1,0 +1,334 @@
+{
+  "questions": [
+    {
+      "id": "relative-dative-prepositions-1",
+      "type": "choice",
+      "q": "Der Freund, ___ ich beim Umzug helfe, heißt Max.",
+      "options": [
+        "dem",
+        "den",
+        "der",
+        "denen"
+      ],
+      "answer": 0,
+      "why": "*helfen* вимагає Dativ (*ich helfe ihm*), *der Freund* — чоловічий рід: *dem*. *den* — Akkusativ, *der* — підмет або жіночий рід, *denen* — множина."
+    },
+    {
+      "id": "relative-dative-prepositions-2",
+      "type": "choice",
+      "q": "Die Kollegin, ___ ich geschrieben habe, antwortet nicht.",
+      "options": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*Ich habe ihr geschrieben* — Dativ жіночого роду: *der*. *die* — Nominativ або Akkusativ, *dem* — чоловічий чи середній рід."
+    },
+    {
+      "id": "relative-dative-prepositions-3",
+      "type": "choice",
+      "q": "Die Leute, ___ ich geholfen habe, waren sehr nett.",
+      "options": [
+        "denen",
+        "den",
+        "die",
+        "der"
+      ],
+      "answer": 0,
+      "why": "Dativ множини в займенника особливий: *denen*. *den* — лише артикль (*den Leuten*), *die* не підходить, бо *helfen* бере Dativ."
+    },
+    {
+      "id": "relative-dative-prepositions-4",
+      "type": "choice",
+      "q": "Kennst du die Frau, mit ___ Tom gerade spricht?",
+      "options": [
+        "der",
+        "die",
+        "dem",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*mit* завжди з Dativ, *die Frau* — жіночий рід: *mit der*. *mit die* неможливе, а *dem* — чоловічий або середній рід."
+    },
+    {
+      "id": "relative-dative-prepositions-5",
+      "type": "choice",
+      "q": "Der Bus, ___ ich seit zehn Minuten warte, kommt nicht.",
+      "options": [
+        "auf den",
+        "auf dem",
+        "darauf",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*warten auf* + Akkusativ, *der Bus*: *auf den*. *auf dem* — Dativ, *darauf* не приєднує підрядного до іменника, а без *auf* дієслово *warten* не має додатка."
+    },
+    {
+      "id": "relative-dative-prepositions-6",
+      "type": "choice",
+      "q": "Das Haus, ___ wir wohnen, ist hundert Jahre alt.",
+      "options": [
+        "in dem",
+        "im",
+        "in das",
+        "in der"
+      ],
+      "answer": 0,
+      "why": "*wohnen* — де? → Dativ, *das Haus*: *in dem*. Перед займенником *in dem* не скорочується до *im*; *in das* означає «куди?»."
+    },
+    {
+      "id": "relative-dative-prepositions-7",
+      "type": "choice",
+      "q": "Die Stadt, ___ wir morgen fahren, liegt am Meer.",
+      "options": [
+        "in die",
+        "in der",
+        "in den",
+        "nach der"
+      ],
+      "answer": 0,
+      "why": "*fahren* — куди? → Akkusativ, *die Stadt*: *in die*. *in der* — «де?», *nach* вживають з назвами міст без артикля."
+    },
+    {
+      "id": "relative-dative-prepositions-8",
+      "type": "choice",
+      "q": "Das Thema, ___ wir gestern geredet haben, ist wichtig.",
+      "options": [
+        "über das",
+        "über dem",
+        "darüber",
+        "über den"
+      ],
+      "answer": 0,
+      "why": "*reden über* + Akkusativ, *das Thema* — середній рід: *über das*. *darüber* не може приєднати підрядне до іменника; *über den* — чоловічий рід."
+    },
+    {
+      "id": "relative-dative-prepositions-9",
+      "type": "choice",
+      "q": "Das Mädchen, ___ das rote Fahrrad gehört, heißt Lea.",
+      "options": [
+        "dem",
+        "der",
+        "das",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*gehören* + Dativ, а *das Mädchen* — середнього роду: *dem*. *der* підказує українське «дівчина», але рід беремо німецький."
+    },
+    {
+      "id": "relative-dative-prepositions-10",
+      "type": "choice",
+      "q": "Das ist der Arzt, ___.",
+      "options": [
+        "bei dem ich gestern war",
+        "ich gestern war bei dem",
+        "bei dem ich war gestern",
+        "bei den ich gestern war"
+      ],
+      "answer": 0,
+      "why": "Прийменник і займенник — одразу після коми, дієслово — в кінці. *bei* бере лише Dativ, тому *bei dem*, а не *bei den*."
+    },
+    {
+      "id": "relative-dative-prepositions-11",
+      "type": "choice",
+      "q": "Die Freunde, mit ___ ich Urlaub mache, wohnen in Wien.",
+      "options": [
+        "denen",
+        "den",
+        "die",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*mit* + Dativ, множина: *denen*. *den* — форма артикля (*mit den Freunden*), *dem* — однина."
+    },
+    {
+      "id": "relative-dative-prepositions-12",
+      "type": "choice",
+      "q": "Der Mann, für ___ ich arbeite, ist sehr streng.",
+      "options": [
+        "den",
+        "dem",
+        "der",
+        "denen"
+      ],
+      "answer": 0,
+      "why": "*für* завжди з Akkusativ, чоловічий рід: *für den*. *dem* — Dativ, він був би після *mit* чи *bei*."
+    },
+    {
+      "id": "relative-dative-prepositions-13",
+      "type": "choice",
+      "q": "Як сказати «гість, якому не смакує суп»?",
+      "options": [
+        "der Gast, dem die Suppe nicht schmeckt",
+        "der Gast, den die Suppe nicht schmeckt",
+        "der Gast, dem nicht schmeckt die Suppe",
+        "der Gast, denen die Suppe nicht schmeckt"
+      ],
+      "answer": 0,
+      "why": "*schmecken* + Dativ: *dem*, а дієслово — в кінці. *den* — Akkusativ, *denen* — множина, а *der Gast* — однина."
+    },
+    {
+      "id": "relative-dative-prepositions-14",
+      "type": "fill",
+      "q": "Die Nachbarin, ___ ich den Schlüssel gegeben habe, ist verreist.",
+      "answer": [
+        "der"
+      ],
+      "why": "*Ich habe ihr den Schlüssel gegeben* — кому? Dativ жіночого роду: *der*."
+    },
+    {
+      "id": "relative-dative-prepositions-15",
+      "type": "fill",
+      "q": "Der Mann, mit ___ ich gesprochen habe, war sehr höflich.",
+      "answer": [
+        "dem"
+      ],
+      "why": "*mit* + Dativ, *der Mann*: *mit dem*."
+    },
+    {
+      "id": "relative-dative-prepositions-16",
+      "type": "fill",
+      "q": "Die Kinder, ___ das Eis geschmeckt hat, wollen noch mehr.",
+      "answer": [
+        "denen"
+      ],
+      "why": "*schmecken* + Dativ (кому?), множина: *denen*, а не *den*."
+    },
+    {
+      "id": "relative-dative-prepositions-17",
+      "type": "fill",
+      "q": "Der Film, über ___ alle reden, läuft heute im Kino.",
+      "answer": [
+        "den"
+      ],
+      "why": "*reden über* + Akkusativ, *der Film*: *über den*."
+    },
+    {
+      "id": "relative-dative-prepositions-18",
+      "type": "fill",
+      "q": "Das ist die Reise, von ___ ich lange geträumt habe.",
+      "answer": [
+        "der"
+      ],
+      "why": "*träumen von* + Dativ, *die Reise* — жіночий рід: *von der*."
+    },
+    {
+      "id": "relative-dative-prepositions-19",
+      "type": "fill",
+      "q": "Wie heißt der Kollege, ___ dem du zusammenarbeitest?",
+      "answer": [
+        "mit"
+      ],
+      "why": "«З яким ти працюєш»: *zusammenarbeiten mit* + Dativ, прийменник стоїть перед займенником."
+    },
+    {
+      "id": "relative-dative-prepositions-20",
+      "type": "fill",
+      "q": "Das Büro, in ___ ich arbeite, ist sehr hell.",
+      "answer": [
+        "dem"
+      ],
+      "why": "*arbeiten* — де? → Dativ, *das Büro*: *in dem*."
+    },
+    {
+      "id": "relative-dative-prepositions-21",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "die",
+        "Frau",
+        "mit",
+        "der",
+        "Tom",
+        "spricht"
+      ],
+      "answer": [
+        "Kennst du die Frau, mit der Tom spricht"
+      ],
+      "why": "*mit der* — одразу після іменника, *spricht* — у кінці.",
+      "hint": "Ти знаєш жінку, з якою розмовляє Том?"
+    },
+    {
+      "id": "relative-dative-prepositions-22",
+      "type": "order",
+      "words": [
+        "Wo",
+        "ist",
+        "der",
+        "Bus",
+        "auf",
+        "den",
+        "wir",
+        "warten"
+      ],
+      "answer": [
+        "Wo ist der Bus, auf den wir warten"
+      ],
+      "why": "*warten auf* + Akkusativ: *auf den* стоїть перед підметом *wir*, дієслово — останнє.",
+      "hint": "Де автобус, на який ми чекаємо?"
+    },
+    {
+      "id": "relative-dative-prepositions-23",
+      "type": "order",
+      "words": [
+        "Die",
+        "Leute",
+        "denen",
+        "ich",
+        "geholfen",
+        "habe",
+        "waren",
+        "sehr",
+        "nett"
+      ],
+      "answer": [
+        "Die Leute, denen ich geholfen habe, waren sehr nett"
+      ],
+      "why": "Підрядне стоїть одразу після *die Leute*; воно закінчується на *habe*, а головне йде далі з *waren*.",
+      "hint": "Люди, яким я допоміг, були дуже приємні."
+    },
+    {
+      "id": "relative-dative-prepositions-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "das",
+        "Haus",
+        "in",
+        "dem",
+        "wir",
+        "früher",
+        "gewohnt",
+        "haben"
+      ],
+      "answer": [
+        "Das ist das Haus, in dem wir früher gewohnt haben"
+      ],
+      "why": "*in dem* — після іменника, у кінці Partizip II і відмінюване *haben*.",
+      "hint": "Це будинок, у якому ми раніше жили."
+    },
+    {
+      "id": "relative-dative-prepositions-25",
+      "type": "order",
+      "words": [
+        "Wie",
+        "heißt",
+        "das",
+        "Mädchen",
+        "dem",
+        "das",
+        "Fahrrad",
+        "gehört"
+      ],
+      "answer": [
+        "Wie heißt das Mädchen, dem das Fahrrad gehört"
+      ],
+      "why": "*gehören* + Dativ, *das Mädchen* — середній рід: *dem*; *gehört* — у кінці.",
+      "hint": "Як звати дівчину, якій належить велосипед?"
+    }
+  ]
+}

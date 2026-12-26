@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "id": "da-sodass-falls-1",
+      "type": "choice",
+      "q": "Es war so laut, ___ ich nichts verstehen konnte.",
+      "options": [
+        "dass",
+        "sodass",
+        "weil",
+        "deshalb"
+      ],
+      "answer": 0,
+      "why": "У головному вже є *so* перед прикметником, тому після коми лишається тільки *dass*. *sodass* стоїть, коли *so* попереду немає: *Es war laut, sodass …*; *deshalb* не відправляє дієслово в кінець."
+    },
+    {
+      "id": "da-sodass-falls-2",
+      "type": "choice",
+      "q": "Der Bus hatte eine Panne, ___ wir zu spät kamen.",
+      "options": [
+        "sodass",
+        "deshalb",
+        "weil",
+        "falls"
+      ],
+      "answer": 0,
+      "why": "Запізнення — наслідок, а *kamen* стоїть у кінці: *sodass*. *deshalb* вимагало б *deshalb kamen wir*; *weil* зробило б запізнення причиною аварії."
+    },
+    {
+      "id": "da-sodass-falls-3",
+      "type": "choice",
+      "q": "Der Bus hatte eine Panne, ___ kamen wir zu spät.",
+      "options": [
+        "deshalb",
+        "sodass",
+        "weil",
+        "da"
+      ],
+      "answer": 0,
+      "why": "Одразу після пропуску — дієслово *kamen*, тому *deshalb*. *sodass*, *weil* і *da* відправляють дієслово в кінець."
+    },
+    {
+      "id": "da-sodass-falls-4",
+      "type": "choice",
+      "q": "Warum kommst du nicht mit? — ___",
+      "options": [
+        "Weil ich krank bin.",
+        "Da ich krank bin.",
+        "Sodass ich krank bin.",
+        "Falls ich krank bin."
+      ],
+      "answer": 0,
+      "why": "На *Warum?* відповідає *weil*. *da* подає причину як уже відому й самостійною відповіддю не буває; *sodass* — наслідок, *falls* — умова."
+    },
+    {
+      "id": "da-sodass-falls-5",
+      "type": "choice",
+      "q": "Da morgen Feiertag ist, ___ geschlossen.",
+      "options": [
+        "sind alle Geschäfte",
+        "alle Geschäfte sind",
+        "alle Geschäfte",
+        "deshalb alle Geschäfte sind"
+      ],
+      "answer": 0,
+      "why": "Підрядне з *da* займає перше місце, тому головне починається з дієслова: *sind alle Geschäfte*. *alle Geschäfte sind* — порядок речення без підрядного попереду."
+    },
+    {
+      "id": "da-sodass-falls-6",
+      "type": "choice",
+      "q": "Immer ___ ich müde bin, trinke ich einen Kaffee.",
+      "options": [
+        "wenn",
+        "falls",
+        "da",
+        "sodass"
+      ],
+      "answer": 0,
+      "why": "«Щоразу, коли» — повторювана дія, тут можливе лише *wenn*. *falls* означає «якщо раптом» і з *immer* не поєднується; *da* і *sodass* — причина й наслідок."
+    },
+    {
+      "id": "da-sodass-falls-7",
+      "type": "choice",
+      "q": "Hier ist meine Nummer, ___ Sie noch Fragen haben.",
+      "options": [
+        "falls",
+        "ob",
+        "dass",
+        "sodass"
+      ],
+      "answer": 0,
+      "why": "Чи будуть запитання — невідомо: *falls* — «якщо раптом». *ob* — непряме питання «чи», *sodass* означало б, що номер спричинив запитання."
+    },
+    {
+      "id": "da-sodass-falls-8",
+      "type": "choice",
+      "q": "Der Koffer ist ___ schwer, dass ich ihn nicht tragen kann.",
+      "options": [
+        "so",
+        "sehr",
+        "zu",
+        "viel"
+      ],
+      "answer": 0,
+      "why": "«Такий важкий, що» — *so* … , *dass*. *sehr* і *zu* не мають продовження з *dass*: *sehr schwer, sodass …*, *zu schwer, um …*."
+    },
+    {
+      "id": "da-sodass-falls-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Da ich kein Auto habe, fahre ich mit dem Bus.",
+        "Da ich habe kein Auto, fahre ich mit dem Bus.",
+        "Da ich kein Auto habe, ich fahre mit dem Bus.",
+        "Da habe ich kein Auto, fahre ich mit dem Bus."
+      ],
+      "answer": 0,
+      "why": "Після сполучника *da* дієслово *habe* — у кінці, а головне речення починається з *fahre*.",
+      "hint": "Оскільки я не маю машини, я їжджу автобусом."
+    },
+    {
+      "id": "da-sodass-falls-10",
+      "type": "choice",
+      "q": "У якому реченні *da* означає «оскільки»?",
+      "options": [
+        "Da es schon spät ist, gehen wir nach Hause.",
+        "Da ist die Haltestelle.",
+        "Meine Schwester ist noch nicht da.",
+        "Da steht dein Fahrrad."
+      ],
+      "answer": 0,
+      "why": "Сполучник *da* відправляє дієслово в кінець: *Da es schon spät ist*. В інших реченнях *da* — «там» або «тут», і дієслово стоїть на звичайному місці."
+    },
+    {
+      "id": "da-sodass-falls-11",
+      "type": "choice",
+      "q": "Ich habe schlecht geschlafen, sodass ich heute sehr müde ___.",
+      "options": [
+        "bin",
+        "bin ich",
+        "sein",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "Після *sodass* дієслово стоїть у кінці; підмет *ich* уже названо, тому лише *bin*. *ist* — форма для *er / sie / es*."
+    },
+    {
+      "id": "da-sodass-falls-12",
+      "type": "choice",
+      "q": "___ du Lea siehst, grüß sie von mir!",
+      "options": [
+        "Falls",
+        "Sodass",
+        "Ob",
+        "Deshalb"
+      ],
+      "answer": 0,
+      "why": "Чи побачиш ти Лею, невідомо: *Falls* — «якщо раптом». *Sodass* не стоїть на початку, *Ob* вводить непряме питання, після *Deshalb* одразу було б дієслово."
+    },
+    {
+      "id": "da-sodass-falls-13",
+      "type": "fill",
+      "q": "Es war ___ kalt, dass der See gefroren war.",
+      "answer": [
+        "so"
+      ],
+      "why": "*so* + прикметник …, *dass* — «настільки холодно, що». *sehr* із таким *dass* не поєднується."
+    },
+    {
+      "id": "da-sodass-falls-14",
+      "type": "fill",
+      "q": "Er spricht so leise, ___ ich ihn nicht verstehe.",
+      "answer": [
+        "dass"
+      ],
+      "why": "Перед прикметником уже стоїть *so*, тому після коми лише *dass*."
+    },
+    {
+      "id": "da-sodass-falls-15",
+      "type": "fill",
+      "q": "Meine Uhr war kaputt, ___ ich den Zug verpasst habe.",
+      "answer": [
+        "sodass",
+        "so dass"
+      ],
+      "why": "Спізнитися на потяг — наслідок, а *habe* стоїть у кінці, тому *sodass*; написання *so dass* теж правильне. *deshalb* вимагало б *habe* одразу після себе.",
+      "hint": "(так що)"
+    },
+    {
+      "id": "da-sodass-falls-16",
+      "type": "fill",
+      "q": "___ Sie gestern nicht zu Hause waren, haben wir das Paket beim Nachbarn abgegeben.",
+      "answer": [
+        "Da",
+        "Weil"
+      ],
+      "why": "Причина вже відома адресатові й стоїть на початку листа — найкраще *Da*. *Weil* теж правильне, лише менш офіційне.",
+      "hint": "(оскільки)"
+    },
+    {
+      "id": "da-sodass-falls-17",
+      "type": "fill",
+      "q": "Nimm einen Schirm mit, ___ es regnet!",
+      "answer": [
+        "falls",
+        "wenn"
+      ],
+      "why": "Чи піде дощ, невідомо: *falls* — «якщо раптом». *wenn* теж правильне, але не підкреслює непевності.",
+      "hint": "(якщо раптом)"
+    },
+    {
+      "id": "da-sodass-falls-18",
+      "type": "fill",
+      "q": "Ich hatte Fieber, sodass ich nicht arbeiten ___ (können).",
+      "answer": [
+        "konnte"
+      ],
+      "why": "*hatte* — минулий час, тому *konnte*; після *sodass* модальне дієслово стоїть останнім, після інфінітива.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "da-sodass-falls-19",
+      "type": "fill",
+      "q": "Falls der Zug Verspätung ___ (haben), rufe ich dich an.",
+      "answer": [
+        "hat"
+      ],
+      "why": "Після *falls* дієслово в кінці; підмет *der Zug* — *hat*. Про майбутнє вистачає Präsens."
+    },
+    {
+      "id": "da-sodass-falls-20",
+      "type": "order",
+      "words": [
+        "Da",
+        "ich",
+        "krank",
+        "bin",
+        "bleibe",
+        "ich",
+        "zu",
+        "Hause"
+      ],
+      "answer": [
+        "Da ich krank bin, bleibe ich zu Hause",
+        "Ich bleibe zu Hause, da ich krank bin"
+      ],
+      "why": "Після *da* дієслово *bin* — у кінці. Якщо *da* на початку, головне починається з *bleibe*.",
+      "hint": "Оскільки я хворий, я лишаюся вдома."
+    },
+    {
+      "id": "da-sodass-falls-21",
+      "type": "order",
+      "words": [
+        "Es",
+        "war",
+        "so",
+        "dunkel",
+        "dass",
+        "wir",
+        "nichts",
+        "sahen"
+      ],
+      "answer": [
+        "Es war so dunkel, dass wir nichts sahen"
+      ],
+      "why": "*so* стоїть перед прикметником, *dass* — після коми, *sahen* — у кінці.",
+      "hint": "Було так темно, що ми нічого не бачили."
+    },
+    {
+      "id": "da-sodass-falls-22",
+      "type": "order",
+      "words": [
+        "Der",
+        "Film",
+        "war",
+        "langweilig",
+        "sodass",
+        "wir",
+        "früher",
+        "gingen"
+      ],
+      "answer": [
+        "Der Film war langweilig, sodass wir früher gingen"
+      ],
+      "why": "*sodass* вводить наслідок і стоїть лише після головного речення; *gingen* — у кінці.",
+      "hint": "Фільм був нудний, так що ми пішли раніше."
+    },
+    {
+      "id": "da-sodass-falls-23",
+      "type": "order",
+      "words": [
+        "Falls",
+        "du",
+        "Hilfe",
+        "brauchst",
+        "ruf",
+        "mich",
+        "an"
+      ],
+      "answer": [
+        "Falls du Hilfe brauchst, ruf mich an",
+        "Ruf mich an, falls du Hilfe brauchst"
+      ],
+      "why": "Після *falls* дієслово *brauchst* — у кінці; у наказі префікс *an* відокремлюється.",
+      "hint": "Якщо раптом буде потрібна допомога, подзвони мені."
+    }
+  ]
+}

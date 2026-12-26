@@ -1,0 +1,334 @@
+{
+  "questions": [
+    {
+      "id": "unreal-wishes-als-ob-1",
+      "type": "choice",
+      "q": "Wenn ich ___ mehr Zeit hätte!",
+      "options": [
+        "doch",
+        "denn",
+        "sehr",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "«Якби ж…» — *wenn* + *doch* або *nur*. Саме частка робить речення бажанням. *denn* вживають у питаннях, *sehr* — «дуже», *dass* — сполучник."
+    },
+    {
+      "id": "unreal-wishes-als-ob-2",
+      "type": "choice",
+      "q": "Wenn es nur nicht so heiß ___!",
+      "options": [
+        "wäre",
+        "ist",
+        "war",
+        "würde"
+      ],
+      "answer": 0,
+      "why": "Нереальне бажання: насправді спекотно, тому Konjunktiv II *wäre*. *ist* і *war* називають факт, а після *würde* бракує *sein*."
+    },
+    {
+      "id": "unreal-wishes-als-ob-3",
+      "type": "choice",
+      "q": "___ ich doch schon zu Hause!",
+      "options": [
+        "Wäre",
+        "Wenn",
+        "Hätte",
+        "Würde"
+      ],
+      "answer": 0,
+      "why": "Без *wenn* дієслово стоїть першим: «Був би я вже вдома!» — *Wäre ich…*. Із *wenn* потрібне було б дієслово в кінці; *Hätte* — «мав би», *Würde* потребує інфінітива."
+    },
+    {
+      "id": "unreal-wishes-als-ob-4",
+      "type": "choice",
+      "q": "Er tut so, ___ er mich nicht kennen würde.",
+      "options": [
+        "als ob",
+        "als",
+        "wie",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "«Удає, ніби» — *so tun, als ob* + дієслово в кінці. Після самого *als* дієслово стояло б одразу: *als würde er…*; *wie* і *dass* після *so tun* не вживають."
+    },
+    {
+      "id": "unreal-wishes-als-ob-5",
+      "type": "choice",
+      "q": "Er benimmt sich, als ob er der Chef ___.",
+      "options": [
+        "wäre",
+        "war",
+        "würde",
+        "hätte"
+      ],
+      "answer": 0,
+      "why": "Насправді він не начальник: *wäre*, у кінці. *war* — минулий час, *hätte* означало б, що він начальника «має», а після *würde* бракує інфінітива."
+    },
+    {
+      "id": "unreal-wishes-als-ob-6",
+      "type": "choice",
+      "q": "Sie spricht, als ___ müde.",
+      "options": [
+        "wäre sie",
+        "sie wäre",
+        "ob sie",
+        "ob wäre sie"
+      ],
+      "answer": 0,
+      "why": "Без *ob* дієслово стоїть одразу після *als*: *als wäre sie müde*. Із *ob* воно пішло б у кінець: *als ob sie müde wäre*."
+    },
+    {
+      "id": "unreal-wishes-als-ob-7",
+      "type": "choice",
+      "q": "Es sieht so aus, als ob es gleich ___.",
+      "options": [
+        "regnen würde",
+        "würde regnen",
+        "regnen",
+        "geregnet"
+      ],
+      "answer": 0,
+      "why": "Після *als ob* відмінюване дієслово останнє: *regnen würde*. *würde regnen* — порядок звичайного речення, а самі *regnen* і *geregnet* не відмінюються."
+    },
+    {
+      "id": "unreal-wishes-als-ob-8",
+      "type": "choice",
+      "q": "Meine Schwester singt ___ ein Vogel.",
+      "options": [
+        "wie",
+        "als ob",
+        "als wäre",
+        "wie ob"
+      ],
+      "answer": 0,
+      "why": "Порівнюємо з іменником, другого дієслова немає, тому *wie*. *als ob* потребує цілого речення: *als ob sie ein Vogel wäre*."
+    },
+    {
+      "id": "unreal-wishes-als-ob-9",
+      "type": "choice",
+      "q": "Ich habe leider keinen Garten. ___",
+      "options": [
+        "Wenn ich doch einen Garten hätte!",
+        "Wenn ich einen Garten habe!",
+        "Ob ich doch einen Garten hätte!",
+        "Wenn ich doch hätte einen Garten!"
+      ],
+      "answer": 0,
+      "why": "Жаль, що чогось немає: *wenn* + *doch* + Konjunktiv II у кінці. *habe* називало б факт, *ob* — «чи», а *hätte* не може стояти посередині."
+    },
+    {
+      "id": "unreal-wishes-als-ob-10",
+      "type": "choice",
+      "q": "Könnte ich doch schwimmen! Що це означає?",
+      "options": [
+        "Якби ж я вмів плавати!",
+        "Чи можна мені поплавати?",
+        "Я вже вмію плавати.",
+        "Я міг поплавати, але не захотів."
+      ],
+      "answer": 0,
+      "why": "Дієслово на першому місці разом із *doch* — бажання: *Wenn ich doch schwimmen könnte!* Це не питання: на це вказують *doch* і знак оклику."
+    },
+    {
+      "id": "unreal-wishes-als-ob-11",
+      "type": "choice",
+      "q": "Як сказати «Він удає, ніби спить»?",
+      "options": [
+        "Er tut so, als ob er schlafen würde.",
+        "Er tut, dass er schlafen würde.",
+        "Er tut so, als er schlafen würde.",
+        "Er tut so, wie ob er schlafen würde."
+      ],
+      "answer": 0,
+      "why": "*so tun, als ob* + дієслово в кінці. Після самого *als* було б *als würde er schlafen*; *wie ob* не існує, а *dass* із *so tun* не поєднується."
+    },
+    {
+      "id": "unreal-wishes-als-ob-12",
+      "type": "choice",
+      "q": "Mein Onkel arbeitet ___ Lehrer in Köln.",
+      "options": [
+        "als",
+        "als ob",
+        "wie ob",
+        "als wäre"
+      ],
+      "answer": 0,
+      "why": "Це справжня професія: *als* + іменник без артикля. *als ob* і *als wäre* означали б «ніби», і тоді потрібне було б ціле речення."
+    },
+    {
+      "id": "unreal-wishes-als-ob-13",
+      "type": "choice",
+      "q": "Er redet, als ob er alles wüsste. Що ми розуміємо?",
+      "options": [
+        "Насправді він знає не все.",
+        "Він справді знає все.",
+        "Він питає, чи ми все знаємо.",
+        "Він обіцяє все дізнатися."
+      ],
+      "answer": 0,
+      "why": "*als ob* + Konjunktiv II *wüsste* — нереальне порівняння: лише здається, що він усе знає."
+    },
+    {
+      "id": "unreal-wishes-als-ob-14",
+      "type": "fill",
+      "q": "Wenn ich doch ein Auto ___ (haben)!",
+      "answer": [
+        "hätte"
+      ],
+      "why": "Насправді машини немає: Konjunktiv II *hätte*, у кінці речення."
+    },
+    {
+      "id": "unreal-wishes-als-ob-15",
+      "type": "fill",
+      "q": "Ich bin so allein. Wenn du nur hier ___ (sein)!",
+      "answer": [
+        "wärst",
+        "wärest"
+      ],
+      "why": "Бажання «якби тільки ти був тут»: *du wärst*. Довша форма *wärest* теж правильна."
+    },
+    {
+      "id": "unreal-wishes-als-ob-16",
+      "type": "fill",
+      "q": "Er gibt Geld aus, als ob er reich ___ (sein).",
+      "answer": [
+        "wäre"
+      ],
+      "why": "Він не багатий, лише так поводиться: *als ob … wäre*, дієслово в кінці.",
+      "hint": "(Konjunktiv II)"
+    },
+    {
+      "id": "unreal-wishes-als-ob-17",
+      "type": "fill",
+      "q": "Wenn ich nur besser kochen ___ (können)!",
+      "answer": [
+        "könnte"
+      ],
+      "why": "«Якби я тільки вмів» — *könnte* з Umlaut; *konnte* означало б «умів» у минулому."
+    },
+    {
+      "id": "unreal-wishes-als-ob-18",
+      "type": "fill",
+      "q": "Sie tut so, als ___ (haben) sie keine Zeit.",
+      "answer": [
+        "hätte"
+      ],
+      "why": "Без *ob* дієслово стоїть одразу після *als*: *als hätte sie keine Zeit* — «ніби не має часу».",
+      "hint": "(Konjunktiv II)"
+    },
+    {
+      "id": "unreal-wishes-als-ob-19",
+      "type": "fill",
+      "q": "___ ich doch mehr Geld!",
+      "answer": [
+        "Hätte"
+      ],
+      "why": "Без *wenn* бажання починається з дієслова: *Hätte ich doch…!* = *Wenn ich doch mehr Geld hätte!*",
+      "hint": "(haben; «якби ж я мав»)"
+    },
+    {
+      "id": "unreal-wishes-als-ob-20",
+      "type": "fill",
+      "q": "Das Kind weint, als ___ es Schmerzen hätte.",
+      "answer": [
+        "ob",
+        "wenn"
+      ],
+      "why": "«Ніби» — *als ob*, дієслово *hätte* у кінці. Рідше кажуть *als wenn* з тим самим змістом.",
+      "hint": "(ніби)"
+    },
+    {
+      "id": "unreal-wishes-als-ob-21",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "ich",
+        "doch",
+        "mehr",
+        "Zeit",
+        "hätte"
+      ],
+      "answer": [
+        "Wenn ich doch mehr Zeit hätte"
+      ],
+      "why": "*wenn* + підмет + *doch*, а *hätte* — у кінці.",
+      "hint": "Якби ж я мав більше часу!"
+    },
+    {
+      "id": "unreal-wishes-als-ob-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "tut",
+        "so",
+        "als",
+        "ob",
+        "er",
+        "alles",
+        "wüsste"
+      ],
+      "answer": [
+        "Er tut so, als ob er alles wüsste"
+      ],
+      "why": "*so tun, als ob*: після *als ob* — підмет, а *wüsste* — останнє.",
+      "hint": "Він поводиться так, ніби все знає."
+    },
+    {
+      "id": "unreal-wishes-als-ob-23",
+      "type": "order",
+      "words": [
+        "Wäre",
+        "es",
+        "doch",
+        "schon",
+        "Sommer"
+      ],
+      "answer": [
+        "Wäre es doch schon Sommer"
+      ],
+      "why": "Без *wenn* дієслово *Wäre* стоїть першим, за ним підмет *es* і частка *doch*.",
+      "hint": "Якби ж уже було літо!"
+    },
+    {
+      "id": "unreal-wishes-als-ob-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "sieht",
+        "so",
+        "aus",
+        "als",
+        "ob",
+        "es",
+        "regnen",
+        "würde"
+      ],
+      "answer": [
+        "Es sieht so aus, als ob es regnen würde"
+      ],
+      "why": "*aus* закриває головну частину, а в підрядній *würde* — останнє, після *regnen*.",
+      "hint": "Виглядає так, ніби піде дощ."
+    },
+    {
+      "id": "unreal-wishes-als-ob-25",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "der",
+        "Bus",
+        "doch",
+        "endlich",
+        "kommen",
+        "würde"
+      ],
+      "answer": [
+        "Wenn der Bus doch endlich kommen würde",
+        "Wenn doch der Bus endlich kommen würde",
+        "Wenn doch endlich der Bus kommen würde"
+      ],
+      "why": "Відмінюване *würde* — у самому кінці, після інфінітива *kommen*.",
+      "hint": "Якби ж автобус нарешті приїхав!"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "questions": [
+    {
+      "id": "vor-bevor-vorher-1",
+      "type": "choice",
+      "q": "Wasch dir ___ dem Essen die Hände!",
+      "options": [
+        "vor",
+        "bevor",
+        "vorher",
+        "nachdem"
+      ],
+      "answer": 0,
+      "why": "Далі іменник у Dativ (*dem Essen*), тому прийменник *vor*. *bevor* і *nachdem* потребують речення з дієсловом, *vorher* стоїть саме."
+    },
+    {
+      "id": "vor-bevor-vorher-2",
+      "type": "choice",
+      "q": "___ ich ins Bett gehe, putze ich mir die Zähne.",
+      "options": [
+        "Bevor",
+        "Vor",
+        "Vorher",
+        "Früher"
+      ],
+      "answer": 0,
+      "why": "Далі підмет і дієслово в кінці (*gehe*), тому сполучник *Bevor*. *Vor* — перед іменником, після *Vorher* і *Früher* одразу йшло б дієслово."
+    },
+    {
+      "id": "vor-bevor-vorher-3",
+      "type": "choice",
+      "q": "Der Film beginnt um acht. ___ essen wir noch etwas.",
+      "options": [
+        "Vorher",
+        "Bevor",
+        "Vor",
+        "Nachdem"
+      ],
+      "answer": 0,
+      "why": "Далі одразу дієслово *essen*, отже, потрібен прислівник: *Vorher*. *Bevor* і *Nachdem* відправили б дієслово в кінець, *Vor* потребує іменника."
+    },
+    {
+      "id": "vor-bevor-vorher-4",
+      "type": "choice",
+      "q": "___ der Arbeit gehe ich einkaufen.",
+      "options": [
+        "Nach",
+        "Nachdem",
+        "Nachher",
+        "Danach"
+      ],
+      "answer": 0,
+      "why": "Перед іменником *der Arbeit* — прийменник *Nach* + Dativ. *Nachdem* вводить речення, *Nachher* і *Danach* іменника після себе не мають."
+    },
+    {
+      "id": "vor-bevor-vorher-5",
+      "type": "choice",
+      "q": "___ ich gegessen habe, trinke ich einen Kaffee.",
+      "options": [
+        "Nachdem",
+        "Nach",
+        "Danach",
+        "Nachher"
+      ],
+      "answer": 0,
+      "why": "Далі ціле речення з *habe* в кінці: *Nachdem*. *Nach* було б перед іменником: *Nach dem Essen*."
+    },
+    {
+      "id": "vor-bevor-vorher-6",
+      "type": "choice",
+      "q": "Zuerst machen wir die Hausaufgaben. ___ spielen wir Fußball.",
+      "options": [
+        "Danach",
+        "Nachdem",
+        "Nach",
+        "Bevor"
+      ],
+      "answer": 0,
+      "why": "Слово стоїть саме, далі одразу дієслово *spielen*: *Danach* — «після цього». *Nachdem* і *Bevor* потребують підрядного речення, *Nach* — іменника."
+    },
+    {
+      "id": "vor-bevor-vorher-7",
+      "type": "choice",
+      "q": "___ gab es in unserem Dorf eine Schule, heute nicht mehr.",
+      "options": [
+        "Früher",
+        "Bevor",
+        "Vor",
+        "Nachdem"
+      ],
+      "answer": 0,
+      "why": "«Колись, у ті часи» — *Früher*, і контраст *heute* це підказує. *Vor*, *Bevor* і *Nachdem* не можуть стояти самі перед дієсловом."
+    },
+    {
+      "id": "vor-bevor-vorher-8",
+      "type": "choice",
+      "q": "Nach ___ gehen wir ins Café.",
+      "options": [
+        "dem Kurs",
+        "den Kurs",
+        "der Kurs",
+        "wir den Kurs haben"
+      ],
+      "answer": 0,
+      "why": "*nach* завжди з Dativ: *der Kurs → dem Kurs*. *den* — Akkusativ, *der Kurs* — Nominativ, а перед цілим реченням стояло б *nachdem*."
+    },
+    {
+      "id": "vor-bevor-vorher-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich rufe dich vor dem Kurs an.",
+        "Ich rufe dich bevor dem Kurs an.",
+        "Ich rufe dich an, vor der Kurs beginnt.",
+        "Ich rufe dich an, vorher der Kurs beginnt."
+      ],
+      "answer": 0,
+      "why": "Перед іменником — *vor* + Dativ. Перед реченням *der Kurs beginnt* мало б стояти *bevor*, а не *vor* чи *vorher*.",
+      "hint": "Я подзвоню тобі перед курсом."
+    },
+    {
+      "id": "vor-bevor-vorher-10",
+      "type": "choice",
+      "q": "Перекладіть: «Після того як ми поїли, ми пішли гуляти».",
+      "options": [
+        "Nachdem wir gegessen hatten, gingen wir spazieren.",
+        "Nach wir gegessen hatten, gingen wir spazieren.",
+        "Danach wir gegessen hatten, gingen wir spazieren.",
+        "Nach dem wir gegessen hatten, gingen wir spazieren."
+      ],
+      "answer": 0,
+      "why": "«Після того як» — одне слово *nachdem*, написане разом. *Nach* стоїть перед іменником, *danach* — «після того» без «як»."
+    },
+    {
+      "id": "vor-bevor-vorher-11",
+      "type": "choice",
+      "q": "Ich komme mit ins Kino, aber ich muss ___ noch kurz nach Hause.",
+      "options": [
+        "vorher",
+        "bevor",
+        "vor",
+        "nachdem"
+      ],
+      "answer": 0,
+      "why": "Слово стоїть саме, без іменника й без речення: *vorher* — «перед тим». *vor* потребує іменника, а *bevor* і *nachdem* — цілого речення з дієсловом у кінці."
+    },
+    {
+      "id": "vor-bevor-vorher-12",
+      "type": "fill",
+      "q": "Ich habe ___ der Prüfung schlecht geschlafen und war dann sehr müde.",
+      "answer": [
+        "vor"
+      ],
+      "why": "Перед іменником *der Prüfung* (Dativ) — *vor*.",
+      "hint": "(перед)"
+    },
+    {
+      "id": "vor-bevor-vorher-13",
+      "type": "fill",
+      "q": "Ruf mich bitte an, ___ du losfährst!",
+      "answer": [
+        "bevor",
+        "ehe"
+      ],
+      "why": "Далі підмет *du* і дієслово в кінці: *bevor* (книжне — *ehe*).",
+      "hint": "(перш ніж)"
+    },
+    {
+      "id": "vor-bevor-vorher-14",
+      "type": "fill",
+      "q": "Heute Abend gehe ich tanzen. ___ muss ich aber noch arbeiten.",
+      "answer": [
+        "Vorher",
+        "Davor",
+        "Zuvor"
+      ],
+      "why": "Слово саме, далі дієслово *muss*: *Vorher* — «перед тим». *Davor* і *Zuvor* означають те саме.",
+      "hint": "(перед тим)"
+    },
+    {
+      "id": "vor-bevor-vorher-15",
+      "type": "fill",
+      "q": "Was machst du ___ dem Unterricht?",
+      "answer": [
+        "nach"
+      ],
+      "why": "Далі іменник у Dativ: *nach dem Unterricht*.",
+      "hint": "(після)"
+    },
+    {
+      "id": "vor-bevor-vorher-16",
+      "type": "fill",
+      "q": "___ Anna geduscht hatte, zog sie sich an.",
+      "answer": [
+        "Nachdem",
+        "Als",
+        "Sobald"
+      ],
+      "why": "Далі ціле речення з Plusquamperfekt: *Nachdem*. Тут можливі й *Als* або *Sobald*, але не *Nach*.",
+      "hint": "(після того як)"
+    },
+    {
+      "id": "vor-bevor-vorher-17",
+      "type": "fill",
+      "q": "Wir essen jetzt. ___ räumen wir die Küche auf.",
+      "answer": [
+        "Danach",
+        "Dann",
+        "Nachher",
+        "Anschließend"
+      ],
+      "why": "Слово саме, далі дієслово *räumen*: *Danach*; можливі й *Dann*, *Nachher*, *Anschließend*. *Nachdem* потребувало б речення з дієсловом у кінці.",
+      "hint": "(після цього)"
+    },
+    {
+      "id": "vor-bevor-vorher-18",
+      "type": "fill",
+      "q": "___ hatten wir kein Internet, heute sind wir immer online.",
+      "answer": [
+        "Früher",
+        "Damals"
+      ],
+      "why": "«Колись, у ті часи» — *Früher* (або *Damals* — «тоді»). *Vorher* означало б «перед певною подією».",
+      "hint": "(колись)"
+    },
+    {
+      "id": "vor-bevor-vorher-19",
+      "type": "order",
+      "words": [
+        "Vor",
+        "dem",
+        "Essen",
+        "wasche",
+        "ich",
+        "mir",
+        "die",
+        "Hände"
+      ],
+      "answer": [
+        "Vor dem Essen wasche ich mir die Hände",
+        "Ich wasche mir vor dem Essen die Hände",
+        "Ich wasche mir die Hände vor dem Essen"
+      ],
+      "why": "*vor* + Dativ: *dem Essen*; якщо група на першому місці, далі одразу дієслово *wasche*.",
+      "hint": "Перед їжею я мию руки."
+    },
+    {
+      "id": "vor-bevor-vorher-20",
+      "type": "order",
+      "words": [
+        "Bevor",
+        "ich",
+        "gehe",
+        "mache",
+        "ich",
+        "das",
+        "Fenster",
+        "zu"
+      ],
+      "answer": [
+        "Bevor ich gehe, mache ich das Fenster zu",
+        "Ich mache das Fenster zu, bevor ich gehe"
+      ],
+      "why": "*bevor* + речення з дієсловом у кінці; головне після нього починається з *mache*.",
+      "hint": "Перш ніж піти, я зачиняю вікно."
+    },
+    {
+      "id": "vor-bevor-vorher-21",
+      "type": "order",
+      "words": [
+        "Nach",
+        "der",
+        "Schule",
+        "spielt",
+        "er",
+        "Fußball"
+      ],
+      "answer": [
+        "Nach der Schule spielt er Fußball",
+        "Er spielt nach der Schule Fußball"
+      ],
+      "why": "*nach* + Dativ: *die Schule → der Schule*; дієслово *spielt* — друге.",
+      "hint": "Після школи він грає у футбол."
+    },
+    {
+      "id": "vor-bevor-vorher-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "hast",
+        "du",
+        "vorher",
+        "gemacht"
+      ],
+      "answer": [
+        "Was hast du vorher gemacht"
+      ],
+      "why": "*vorher* — прислівник, стоїть сам, у середині речення; *gemacht* — у кінці.",
+      "hint": "Що ти робив перед тим?"
+    }
+  ]
+}

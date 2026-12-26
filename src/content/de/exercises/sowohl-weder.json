@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "sowohl-weder-1",
+      "type": "choice",
+      "q": "Ich esse kein Fleisch und keinen Fisch. = Ich esse ___ Fleisch noch Fisch.",
+      "options": [
+        "weder",
+        "nicht",
+        "entweder",
+        "sowohl"
+      ],
+      "answer": 0,
+      "why": "Заперечення обох речей — *weder … noch*. *entweder* утворює пару з *oder*, *sowohl* — з *als auch*, а *nicht* з *noch* такої пари не має."
+    },
+    {
+      "id": "sowohl-weder-2",
+      "type": "choice",
+      "q": "Sie spricht sowohl Englisch ___ Spanisch.",
+      "options": [
+        "als auch",
+        "und auch",
+        "sondern auch",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "Пара до *sowohl* — *als auch*: «як … так і». *sondern auch* іде після *nicht nur*, *noch* — після *weder*, а *und auch* зі *sowohl* не поєднується."
+    },
+    {
+      "id": "sowohl-weder-3",
+      "type": "choice",
+      "q": "Das Hotel ist nicht nur billig, ___ sehr schön.",
+      "options": [
+        "sondern auch",
+        "aber auch",
+        "als auch",
+        "noch"
+      ],
+      "answer": 0,
+      "why": "Після *nicht nur* — *sondern auch*. *aber auch* підказує українське «але й», проте після заперечення *nicht* потрібне *sondern*; *als auch* — пара до *sowohl*."
+    },
+    {
+      "id": "sowohl-weder-4",
+      "type": "choice",
+      "q": "Weder Anna ___ Tom haben heute Zeit.",
+      "options": [
+        "noch",
+        "oder",
+        "und",
+        "als auch"
+      ],
+      "answer": 0,
+      "why": "Пара до *weder* — *noch*: «ні Анна, ні Том». *oder* поєднується з *entweder*, *als auch* — зі *sowohl*."
+    },
+    {
+      "id": "sowohl-weder-5",
+      "type": "choice",
+      "q": "Ich habe weder ___ noch eine Katze.",
+      "options": [
+        "einen Hund",
+        "keinen Hund",
+        "nicht einen Hund",
+        "kein Hund"
+      ],
+      "answer": 0,
+      "why": "*Weder … noch* уже заперечує, тому *kein* і *nicht* зайві: *weder einen Hund noch eine Katze*. Українське подвійне заперечення сюди не переноситься."
+    },
+    {
+      "id": "sowohl-weder-6",
+      "type": "choice",
+      "q": "Weder ___, noch schreibt er mir.",
+      "options": [
+        "ruft er an",
+        "er ruft an",
+        "er anruft",
+        "ruft an er"
+      ],
+      "answer": 0,
+      "hint": "Він і не дзвонить, і не пише мені.",
+      "why": "*Weder* займає перше місце, тому далі йде дієслово, а за ним підмет: *ruft er an*. *er ruft an* поставило б дієслово на третє місце."
+    },
+    {
+      "id": "sowohl-weder-7",
+      "type": "choice",
+      "q": "Er hat uns weder geholfen, noch ___ angerufen.",
+      "options": [
+        "hat er",
+        "er hat",
+        "er",
+        "hat ihn"
+      ],
+      "answer": 0,
+      "why": "Після *noch* перед цілим реченням одразу стоїть дієслово: *noch hat er angerufen*. *er hat* — порядок без *noch*, а в *hat ihn* немає підмета."
+    },
+    {
+      "id": "sowohl-weder-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich mag sowohl Tee als auch Kaffee.",
+        "Ich mag sowohl Tee und Kaffee.",
+        "Ich mag sowohl Tee als Kaffee auch.",
+        "Ich mag und Tee und Kaffee."
+      ],
+      "answer": 0,
+      "hint": "Я люблю і чай, і каву.",
+      "why": "*Sowohl* потребує *als auch* прямо перед другою річчю. Українське «і чай, і каву» не можна перекласти двома *und*."
+    },
+    {
+      "id": "sowohl-weder-9",
+      "type": "choice",
+      "q": "Was bedeutet „Weder Lukas noch Max kommt“?",
+      "options": [
+        "Beide kommen nicht.",
+        "Beide kommen.",
+        "Nur Lukas kommt.",
+        "Nur einer von beiden kommt."
+      ],
+      "answer": 0,
+      "why": "*Weder … noch* заперечує обидві частини, тож не прийде жоден. «Обидва прийдуть» — *sowohl … als auch*, «хтось один» — *entweder … oder*."
+    },
+    {
+      "id": "sowohl-weder-10",
+      "type": "choice",
+      "q": "Die Wohnung gefällt mir sehr: Sie ist ___ groß als auch hell.",
+      "options": [
+        "sowohl",
+        "weder",
+        "nicht nur",
+        "entweder"
+      ],
+      "answer": 0,
+      "why": "У другій частині є *als auch*, отже перша — *sowohl*. *weder* потребує *noch*, *nicht nur* — *sondern auch*, *entweder* — *oder*."
+    },
+    {
+      "id": "sowohl-weder-11",
+      "type": "choice",
+      "q": "Lea hat ___ studiert, sondern auch gearbeitet.",
+      "options": [
+        "nicht nur",
+        "sowohl",
+        "weder",
+        "nur"
+      ],
+      "answer": 0,
+      "why": "*Sondern auch* вимагає *nicht nur* у першій частині: «не тільки навчалася, а й працювала». Саме *nur* без *nicht* із *sondern* не поєднується."
+    },
+    {
+      "id": "sowohl-weder-12",
+      "type": "choice",
+      "q": "Як сказати «Я не маю ні часу, ні грошей»?",
+      "options": [
+        "Ich habe weder Zeit noch Geld.",
+        "Ich habe nicht weder Zeit noch Geld.",
+        "Ich habe noch Zeit noch Geld.",
+        "Ich habe weder keine Zeit noch kein Geld."
+      ],
+      "answer": 0,
+      "why": "У німецькій досить одного заперечення — *weder … noch*. Українське «не» при дієслові не перекладаємо, а *kein* поруч із *weder* зайве."
+    },
+    {
+      "id": "sowohl-weder-13",
+      "type": "fill",
+      "q": "Er ist krank. Er kann weder arbeiten ___ lernen.",
+      "answer": [
+        "noch"
+      ],
+      "why": "*Weder* завжди має пару *noch*: «ні працювати, ні вчитися»."
+    },
+    {
+      "id": "sowohl-weder-14",
+      "type": "fill",
+      "q": "Am Wochenende habe ich ___ gekocht noch geputzt.",
+      "answer": [
+        "weder"
+      ],
+      "hint": "(ні … ні)",
+      "why": "У другій частині *noch*, а за змістом обидві дії не відбулися: *weder … noch*."
+    },
+    {
+      "id": "sowohl-weder-15",
+      "type": "fill",
+      "q": "Der Film war nicht nur lang, ___ auch langweilig.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "Після *nicht nur* — *sondern auch*, а не *aber*. Перед *sondern* стоїть кома."
+    },
+    {
+      "id": "sowohl-weder-16",
+      "type": "fill",
+      "q": "___ meine Mutter als auch mein Vater arbeiten im Krankenhaus.",
+      "answer": [
+        "Sowohl"
+      ],
+      "why": "Пара до *als auch* — *sowohl*: працюють обоє."
+    },
+    {
+      "id": "sowohl-weder-17",
+      "type": "fill",
+      "q": "Der Kurs ist sowohl für Anfänger ___ auch für Fortgeschrittene.",
+      "answer": [
+        "als"
+      ],
+      "why": "Повна пара — *sowohl … als auch*. Обидві частини однакові: *für Anfänger*, *für Fortgeschrittene* (для тих, хто вже має знання)."
+    },
+    {
+      "id": "sowohl-weder-18",
+      "type": "fill",
+      "q": "Tom spricht nicht ___ Deutsch, sondern auch Französisch.",
+      "answer": [
+        "nur"
+      ],
+      "why": "*Nicht nur …, sondern auch* — «не тільки, а й». Без *nur* речення означало б, що Том не говорить німецькою."
+    },
+    {
+      "id": "sowohl-weder-19",
+      "type": "fill",
+      "q": "Sowohl Lea als auch Max ___ gern (kochen).",
+      "answer": [
+        "kochen"
+      ],
+      "hint": "(множина)",
+      "why": "Два підмети з *sowohl … als auch* зазвичай мають дієслово в множині: *kochen*. Трапляється й однина *kocht*, але множина звичніша."
+    },
+    {
+      "id": "sowohl-weder-20",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "weder",
+        "Zeit",
+        "noch",
+        "Geld"
+      ],
+      "answer": [
+        "Wir haben weder Zeit noch Geld",
+        "Wir haben weder Geld noch Zeit"
+      ],
+      "hint": "Ми не маємо ні часу, ні грошей.",
+      "why": "*Weder* стоїть перед першою річчю, *noch* — перед другою. *Nicht* чи *kein* не потрібне."
+    },
+    {
+      "id": "sowohl-weder-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "Hotel",
+        "ist",
+        "nicht",
+        "nur",
+        "teuer",
+        "sondern",
+        "auch",
+        "laut"
+      ],
+      "answer": [
+        "Das Hotel ist nicht nur teuer, sondern auch laut"
+      ],
+      "hint": "Готель не тільки дорогий, а й гучний.",
+      "why": "*Nicht nur* — перед першим прикметником, *sondern auch* — перед другим, між ними кома."
+    },
+    {
+      "id": "sowohl-weder-22",
+      "type": "order",
+      "words": [
+        "Weder",
+        "ruft",
+        "er",
+        "an",
+        "noch",
+        "schreibt",
+        "er"
+      ],
+      "answer": [
+        "Weder ruft er an, noch schreibt er",
+        "Er ruft weder an, noch schreibt er",
+        "Weder schreibt er, noch ruft er an",
+        "Er schreibt weder, noch ruft er an"
+      ],
+      "hint": "Він і не дзвонить, і не пише.",
+      "why": "Після *weder* і *noch* на початку речень одразу йде дієслово. *Weder* може стояти й після *ruft*."
+    },
+    {
+      "id": "sowohl-weder-23",
+      "type": "order",
+      "words": [
+        "Das",
+        "Buch",
+        "ist",
+        "sowohl",
+        "kurz",
+        "als",
+        "auch",
+        "spannend"
+      ],
+      "answer": [
+        "Das Buch ist sowohl kurz als auch spannend",
+        "Das Buch ist sowohl spannend als auch kurz"
+      ],
+      "hint": "Книжка і коротка, і захоплива.",
+      "why": "*Sowohl* і *als auch* стоять прямо перед прикметниками, які поєднують. Коми немає."
+    }
+  ]
+}

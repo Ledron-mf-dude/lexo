@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "adjectives-nouns-prepositions-1",
+      "type": "choice",
+      "q": "Frau Klein ist sehr stolz ___ ihren Sohn.",
+      "options": [
+        "auf",
+        "mit",
+        "für",
+        "von"
+      ],
+      "answer": 0,
+      "why": "*stolz auf* + Akkusativ. Українське «пишатися сином» — орудний відмінок, але *mit* тут не вживають."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-2",
+      "type": "choice",
+      "q": "Bist du ___ deiner neuen Wohnung zufrieden?",
+      "options": [
+        "mit",
+        "von",
+        "auf",
+        "für"
+      ],
+      "answer": 0,
+      "why": "*zufrieden mit* + Dativ. Вислів може стояти й перед прикметником."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-3",
+      "type": "choice",
+      "q": "Wer ist hier ___ die Technik verantwortlich?",
+      "options": [
+        "für",
+        "auf",
+        "von",
+        "an"
+      ],
+      "answer": 0,
+      "why": "*verantwortlich für* + Akkusativ — «відповідальний за»."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-4",
+      "type": "choice",
+      "q": "Er ist finanziell noch abhängig ___ seinen Eltern.",
+      "options": [
+        "von",
+        "aus",
+        "bei",
+        "an"
+      ],
+      "answer": 0,
+      "why": "*abhängig von* + Dativ — той самий прийменник, що й *abhängen von*."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-5",
+      "type": "choice",
+      "q": "Unsere Firma ist ___ Ihrem Angebot interessiert.",
+      "options": [
+        "an",
+        "in",
+        "mit",
+        "auf"
+      ],
+      "answer": 0,
+      "why": "*interessiert an* + Dativ. Дієслово має інший прийменник: *sich interessieren für*, а *in* — вплив англійської."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-6",
+      "type": "choice",
+      "q": "Mein kleiner Bruder hat Angst ___ dem Zahnarzt.",
+      "options": [
+        "vor",
+        "von",
+        "für",
+        "gegen"
+      ],
+      "answer": 0,
+      "why": "*Angst vor* + Dativ. Українське «боятися лікаря» прийменника не має, а *von* — помилковий здогад."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-7",
+      "type": "choice",
+      "q": "Hast du Lust ___ einen Spaziergang?",
+      "options": [
+        "auf",
+        "für",
+        "an",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "*Lust auf* + Akkusativ: *auf einen Spaziergang*. *zu* мало б Dativ, а тут *einen*."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-8",
+      "type": "choice",
+      "q": "Haben Sie schon Erfahrung ___ Kindern?",
+      "options": [
+        "mit",
+        "von",
+        "an",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "*Erfahrung mit* + Dativ — досвід роботи з кимось чи чимось."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-9",
+      "type": "choice",
+      "q": "Ich warte noch auf eine Antwort ___ meine E-Mail.",
+      "options": [
+        "auf",
+        "an",
+        "zu",
+        "für"
+      ],
+      "answer": 0,
+      "why": "*die Antwort auf* + Akkusativ, як і дієслово *antworten auf*. *zu* мало б Dativ."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-10",
+      "type": "choice",
+      "q": "Was ist der Unterschied zwischen ___ beiden Wörtern?",
+      "options": [
+        "den",
+        "die",
+        "der",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*zwischen* тут має Dativ, множина — *den beiden Wörtern* (з *-n*). *die* — Nominativ або Akkusativ."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-11",
+      "type": "choice",
+      "q": "Er ist stolz auf ___ Tochter.",
+      "options": [
+        "seine",
+        "seiner",
+        "seinen",
+        "seinem"
+      ],
+      "answer": 0,
+      "why": "*stolz auf* вимагає Akkusativ: *die Tochter* → *seine Tochter*. *seiner* — Dativ."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-12",
+      "type": "choice",
+      "q": "Ich interessiere mich ___ Kunst.",
+      "options": [
+        "für",
+        "an",
+        "in",
+        "auf"
+      ],
+      "answer": 0,
+      "why": "Дієслово *sich interessieren* має *für*. *an* стоїть у висловах *interessiert an* та *Interesse an*."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Lea ist ihrer Mutter ähnlich.",
+        "Lea ist auf ihre Mutter ähnlich.",
+        "Lea ist zu ihrer Mutter ähnlich.",
+        "Lea ist mit ihrer Mutter ähnlich."
+      ],
+      "answer": 0,
+      "why": "*ähnlich* має Dativ без прийменника: *ihrer Mutter ähnlich*. Українське «схожа на» прийменником не перекладаємо.",
+      "hint": "Леа схожа на маму."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-14",
+      "type": "fill",
+      "q": "Wir sind ___ dem Vorschlag einverstanden.",
+      "answer": [
+        "mit"
+      ],
+      "why": "*einverstanden mit* + Dativ — «згодні з».",
+      "hint": "(прийменник)"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-15",
+      "type": "fill",
+      "q": "Der Ort ist bekannt ___ seinen guten Käse.",
+      "answer": [
+        "für"
+      ],
+      "why": "*bekannt für* + Akkusativ — «відомий чимось».",
+      "hint": "(прийменник)"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-16",
+      "type": "fill",
+      "q": "Alle waren begeistert ___ dem Film.",
+      "answer": [
+        "von"
+      ],
+      "why": "*begeistert von* + Dativ — «у захваті від».",
+      "hint": "(прийменник)"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-17",
+      "type": "fill",
+      "q": "Orangen sind reich ___ Vitaminen.",
+      "answer": [
+        "an"
+      ],
+      "why": "*reich an* + Dativ — «багаті на». Українське «на» не перекладаємо через *auf*.",
+      "hint": "(прийменник)"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-18",
+      "type": "fill",
+      "q": "Olena hat großes Interesse an ___ (die Stelle).",
+      "answer": [
+        "der Stelle"
+      ],
+      "why": "*Interesse an* + Dativ: *die Stelle* → *an der Stelle*."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-19",
+      "type": "fill",
+      "q": "Ich bin neugierig auf ___ (der neue Chef).",
+      "answer": [
+        "den neuen Chef"
+      ],
+      "why": "*neugierig auf* + Akkusativ: *der neue Chef* → *den neuen Chef*."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-20",
+      "type": "fill",
+      "q": "Was ist der Grund ___ deinen Ärger?",
+      "answer": [
+        "für"
+      ],
+      "why": "*der Grund für* + Akkusativ — «причина чогось».",
+      "hint": "(прийменник)"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "mit",
+        "dem",
+        "Essen",
+        "zufrieden"
+      ],
+      "answer": [
+        "Ich bin mit dem Essen zufrieden",
+        "Ich bin zufrieden mit dem Essen",
+        "Mit dem Essen bin ich zufrieden"
+      ],
+      "why": "*zufrieden mit* + Dativ. Вислів може стояти перед прикметником, після нього або на початку речення.",
+      "hint": "Я задоволений їжею."
+    },
+    {
+      "id": "adjectives-nouns-prepositions-22",
+      "type": "order",
+      "words": [
+        "Auf",
+        "wen",
+        "bist",
+        "du",
+        "stolz"
+      ],
+      "answer": [
+        "Auf wen bist du stolz"
+      ],
+      "why": "Прийменник стоїть перед питальним словом: *auf* + *wen* (Akkusativ).",
+      "hint": "Ким ти пишаєшся?"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-23",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "Angst",
+        "vor",
+        "großen",
+        "Hunden"
+      ],
+      "answer": [
+        "Hast du Angst vor großen Hunden"
+      ],
+      "why": "*Angst vor* + Dativ множини: *großen Hunden*. Вислів стоїть після *Angst*.",
+      "hint": "Ти боїшся великих собак?"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-24",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "Lust",
+        "auf",
+        "ein",
+        "Eis"
+      ],
+      "answer": [
+        "Hast du Lust auf ein Eis"
+      ],
+      "why": "*Lust auf* + Akkusativ; питання починається з дієслова.",
+      "hint": "Хочеш морозива?"
+    },
+    {
+      "id": "adjectives-nouns-prepositions-25",
+      "type": "order",
+      "words": [
+        "Sei",
+        "bitte",
+        "freundlich",
+        "zu",
+        "den",
+        "Nachbarn"
+      ],
+      "answer": [
+        "Sei bitte freundlich zu den Nachbarn",
+        "Bitte sei freundlich zu den Nachbarn"
+      ],
+      "why": "*freundlich zu* + Dativ множини: *den Nachbarn*. Наказове речення починається з *Sei* або *Bitte*.",
+      "hint": "Будь, будь ласка, привітним до сусідів."
+    }
+  ]
+}

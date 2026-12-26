@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "ohne-statt-zu-1",
+      "type": "choice",
+      "q": "Er ging, ohne etwas ___.",
+      "options": [
+        "zu sagen",
+        "sagen",
+        "sagt",
+        "gesagt"
+      ],
+      "answer": 0,
+      "why": "Після *ohne* у кінці стоїть *zu* + інфінітив: «нічого не сказавши». Самого інфінітива чи Partizip II мало."
+    },
+    {
+      "id": "ohne-statt-zu-2",
+      "type": "choice",
+      "q": "___ zu lernen, spielt Max am Computer.",
+      "options": [
+        "Statt",
+        "Für",
+        "Dass",
+        "Damit"
+      ],
+      "answer": 0,
+      "why": "«Замість того щоб учитися» — *statt … zu*. *für* — прийменник, а після *dass* і *damit* потрібні підмет і дієслово в кінці."
+    },
+    {
+      "id": "ohne-statt-zu-3",
+      "type": "choice",
+      "q": "Statt zu kochen, ___ eine Pizza.",
+      "options": [
+        "bestellt Lea",
+        "Lea bestellt",
+        "Lea bestellen",
+        "bestellen Lea"
+      ],
+      "answer": 0,
+      "why": "Конструкція займає перше місце, тому далі одразу дієслово, а тоді підмет: *bestellt Lea*. *Lea* — однина, тому не *bestellen*."
+    },
+    {
+      "id": "ohne-statt-zu-4",
+      "type": "choice",
+      "q": "Sie kam vorbei, ohne vorher ___.",
+      "options": [
+        "anzurufen",
+        "zu anrufen",
+        "anrufen",
+        "angerufen"
+      ],
+      "answer": 0,
+      "why": "У відокремлюваному дієслові *zu* стає між префіксом і основою: *anzurufen*, одним словом. *zu anrufen* неможливе."
+    },
+    {
+      "id": "ohne-statt-zu-5",
+      "type": "choice",
+      "q": "Er ist weggefahren, ___ ich es wusste.",
+      "options": [
+        "ohne dass",
+        "ohne",
+        "ohne zu",
+        "statt"
+      ],
+      "answer": 0,
+      "why": "Поїхав він, а не знав я: підмети різні, є дієслово в кінці, тому *ohne dass*. *ohne* і *statt* самі не вводять речення з підметом."
+    },
+    {
+      "id": "ohne-statt-zu-6",
+      "type": "choice",
+      "q": "Tom ging an uns vorbei, ohne ___.",
+      "options": [
+        "zu grüßen",
+        "nicht zu grüßen",
+        "grüßen",
+        "er grüßte"
+      ],
+      "answer": 0,
+      "why": "*ohne* вже означає «не»: «не привітавшись» — *ohne zu grüßen*. Друге *nicht* зайве, а підмета після *ohne* немає."
+    },
+    {
+      "id": "ohne-statt-zu-7",
+      "type": "choice",
+      "q": "Sie unterschreibt den Vertrag, ohne ihn zu lesen. Що це означає?",
+      "options": [
+        "Вона підписує договір, але не прочитала його.",
+        "Вона прочитала договір і підписує його.",
+        "Вона не підписує договір, бо не прочитала його.",
+        "Вона читає договір, замість того щоб підписати."
+      ],
+      "answer": 0,
+      "why": "*ohne … zu* каже, чого не зробили: не прочитала. Дія головного речення (*unterschreibt*) відбувається."
+    },
+    {
+      "id": "ohne-statt-zu-8",
+      "type": "choice",
+      "q": "Як сказати «Замість того щоб працювати, він читає новини»?",
+      "options": [
+        "Statt zu arbeiten, liest er Nachrichten.",
+        "Statt zu arbeiten, er liest Nachrichten.",
+        "Statt er arbeitet, liest er Nachrichten.",
+        "Um zu arbeiten, liest er Nachrichten."
+      ],
+      "answer": 0,
+      "why": "*statt* + *zu* + інфінітив, а після коми одразу дієслово *liest*. *um zu* означало б «щоб працювати»."
+    },
+    {
+      "id": "ohne-statt-zu-9",
+      "type": "choice",
+      "q": "Er ging an mir vorbei, ohne ___ zu sagen.",
+      "options": [
+        "etwas",
+        "nichts",
+        "nicht",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "Заперечення вже є в *ohne*, тому «нічого» = *etwas*. *ohne nichts* — подвійне заперечення, яке працює лише в українській."
+    },
+    {
+      "id": "ohne-statt-zu-10",
+      "type": "choice",
+      "q": "Lea spart Geld, ___ sich ein Fahrrad zu kaufen.",
+      "options": [
+        "um",
+        "damit",
+        "dass",
+        "für"
+      ],
+      "answer": 0,
+      "why": "Це мета, діє та сама особа, у кінці *zu kaufen* — *um … zu*. Після *damit* і *dass* потрібен підмет, *für* не поєднується з *zu*."
+    },
+    {
+      "id": "ohne-statt-zu-11",
+      "type": "choice",
+      "q": "Du kannst nicht gehen, ohne ___.",
+      "options": [
+        "dich zu verabschieden",
+        "zu dich verabschieden",
+        "du verabschiedest dich",
+        "dich verabschieden"
+      ],
+      "answer": 0,
+      "why": "*dich* стоїть між *ohne* і *zu*, а *zu* — безпосередньо перед інфінітивом. Підмета після *ohne* немає."
+    },
+    {
+      "id": "ohne-statt-zu-12",
+      "type": "choice",
+      "q": "Die Kinder haben aufgeräumt, ohne dass wir etwas ___.",
+      "options": [
+        "gesagt haben",
+        "haben gesagt",
+        "zu sagen",
+        "sagen"
+      ],
+      "answer": 0,
+      "why": "Після *ohne dass* — звичайне підрядне: Partizip II, а відмінюване *haben* останнє. *zu sagen* можливе лише в *ohne … zu*, без підмета."
+    },
+    {
+      "id": "ohne-statt-zu-13",
+      "type": "choice",
+      "q": "Er kauft ein Auto, ohne fahren ___.",
+      "options": [
+        "zu können",
+        "können",
+        "kann",
+        "zu kann"
+      ],
+      "answer": 0,
+      "why": "Два дієслова: *zu* стоїть перед останнім, модальним, в інфінітиві — *fahren zu können*. *kann* — відмінювана форма, а підмета тут немає."
+    },
+    {
+      "id": "ohne-statt-zu-14",
+      "type": "fill",
+      "q": "Sie kam ins Zimmer, ohne ___ (klopfen).",
+      "answer": [
+        "zu klopfen"
+      ],
+      "why": "Після *ohne* — *zu* + інфінітив: «не постукавши»."
+    },
+    {
+      "id": "ohne-statt-zu-15",
+      "type": "fill",
+      "q": "Statt sein Zimmer ___ (aufräumen), sieht er fern.",
+      "answer": [
+        "aufzuräumen"
+      ],
+      "why": "*aufräumen* — відокремлюване, тому *zu* всередині: *aufzuräumen*."
+    },
+    {
+      "id": "ohne-statt-zu-16",
+      "type": "fill",
+      "q": "Er schläft bis zehn, ___ zur Schule zu gehen.",
+      "answer": [
+        "statt",
+        "anstatt"
+      ],
+      "why": "«Замість того щоб» — *statt … zu* або *anstatt … zu*: зміст однаковий.",
+      "hint": "(замість того щоб)"
+    },
+    {
+      "id": "ohne-statt-zu-17",
+      "type": "fill",
+      "q": "Sie hat das Kleid gekauft, ___ es anzuprobieren.",
+      "answer": [
+        "ohne"
+      ],
+      "why": "«Не примірявши» — *ohne … zu*; окремого *nicht* не потрібно.",
+      "hint": "(не примірявши)"
+    },
+    {
+      "id": "ohne-statt-zu-18",
+      "type": "fill",
+      "q": "Tom hat mir geholfen, ohne ___ ich ihn gefragt habe.",
+      "answer": [
+        "dass"
+      ],
+      "why": "Допоміг Том, а питав би я: підмети різні, тому *ohne dass* з дієсловом у кінці."
+    },
+    {
+      "id": "ohne-statt-zu-19",
+      "type": "fill",
+      "q": "Fahr doch mit dem Rad, statt immer das Auto ___ (nehmen)!",
+      "answer": [
+        "zu nehmen"
+      ],
+      "why": "Після *statt* у кінці стоїть *zu* + інфінітив."
+    },
+    {
+      "id": "ohne-statt-zu-20",
+      "type": "fill",
+      "q": "Ohne ein Wort zu sagen, ___ (gehen) er gestern nach Hause.",
+      "answer": [
+        "ging"
+      ],
+      "why": "Конструкція з *ohne* займає перше місце, тому далі дієслово: *ging er*.",
+      "hint": "(Präteritum)"
+    },
+    {
+      "id": "ohne-statt-zu-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "ging",
+        "ohne",
+        "ein",
+        "Wort",
+        "zu",
+        "sagen"
+      ],
+      "answer": [
+        "Er ging, ohne ein Wort zu sagen",
+        "Ohne ein Wort zu sagen, ging er"
+      ],
+      "why": "*zu sagen* — у кінці конструкції; якщо вона перша, після коми одразу *ging*.",
+      "hint": "Він пішов, не сказавши ні слова."
+    },
+    {
+      "id": "ohne-statt-zu-22",
+      "type": "order",
+      "words": [
+        "Statt",
+        "zu",
+        "arbeiten",
+        "schreibt",
+        "er",
+        "Nachrichten"
+      ],
+      "answer": [
+        "Statt zu arbeiten, schreibt er Nachrichten",
+        "Er schreibt Nachrichten, statt zu arbeiten"
+      ],
+      "why": "Після *statt zu arbeiten* на другому місці стоїть дієслово *schreibt*, а тоді підмет.",
+      "hint": "Замість того щоб працювати, він пише повідомлення."
+    },
+    {
+      "id": "ohne-statt-zu-23",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "kochen",
+        "ohne",
+        "ins",
+        "Rezept",
+        "zu",
+        "sehen"
+      ],
+      "answer": [
+        "Kannst du kochen, ohne ins Rezept zu sehen"
+      ],
+      "why": "Питання починається з *Kannst*; після *ohne* — *ins Rezept*, а *zu sehen* — у кінці.",
+      "hint": "Ти можеш готувати, не дивлячись у рецепт?"
+    },
+    {
+      "id": "ohne-statt-zu-24",
+      "type": "order",
+      "words": [
+        "Sie",
+        "bleibt",
+        "zu",
+        "Hause",
+        "statt",
+        "mitzukommen"
+      ],
+      "answer": [
+        "Sie bleibt zu Hause, statt mitzukommen",
+        "Statt mitzukommen, bleibt sie zu Hause"
+      ],
+      "why": "*mitkommen* — відокремлюване: *mitzukommen* одним словом.",
+      "hint": "Вона лишається вдома, замість того щоб піти з нами."
+    },
+    {
+      "id": "ohne-statt-zu-25",
+      "type": "order",
+      "words": [
+        "Er",
+        "ging",
+        "ohne",
+        "dass",
+        "ich",
+        "es",
+        "merkte"
+      ],
+      "answer": [
+        "Er ging, ohne dass ich es merkte",
+        "Ohne dass ich es merkte, ging er"
+      ],
+      "why": "Підмети різні (*er* і *ich*), тому *ohne dass*, а *merkte* — у кінці.",
+      "hint": "Він пішов, а я й не помітив."
+    }
+  ]
+}

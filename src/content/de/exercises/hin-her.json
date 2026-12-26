@@ -1,0 +1,290 @@
+{
+  "questions": [
+    {
+      "id": "hin-her-1",
+      "type": "choice",
+      "q": "Ich bin in der Küche. Kommst du bitte mal ___?",
+      "options": [
+        "her",
+        "hin",
+        "dort",
+        "dorthin"
+      ],
+      "answer": 0,
+      "why": "Рух до мовця — *her*: *Kommst du mal her?* *hin* і *dorthin* — від мовця, *dort* означає «там», без руху."
+    },
+    {
+      "id": "hin-her-2",
+      "type": "choice",
+      "q": "Heute Abend ist ein Konzert im Park. Gehst du auch ___?",
+      "options": [
+        "hin",
+        "her",
+        "hier",
+        "dort"
+      ],
+      "answer": 0,
+      "why": "Рух туди, від мовця — *hin*: *hingehen*. *her* — до мовця, а *hier* і *dort* називають місце, а не напрямок."
+    },
+    {
+      "id": "hin-her-3",
+      "type": "choice",
+      "q": "Wo kommst du ___? — Aus Lwiw.",
+      "options": [
+        "her",
+        "hin",
+        "woher",
+        "dorthin"
+      ],
+      "answer": 0,
+      "why": "*Woher kommst du?* у розмові розділяють: *Wo kommst du her?* Відповідь *Aus Lwiw* показує, що питають «звідки»."
+    },
+    {
+      "id": "hin-her-4",
+      "type": "choice",
+      "q": "Wo fährst du im Sommer ___? — Nach Hamburg.",
+      "options": [
+        "hin",
+        "her",
+        "dort",
+        "nach"
+      ],
+      "answer": 0,
+      "why": "*Wohin fährst du?* = *Wo fährst du hin?* Відповідь *Nach Hamburg* — напрямок «куди»."
+    },
+    {
+      "id": "hin-her-5",
+      "type": "choice",
+      "q": "Es klopft an der Tür. Herr Weber sitzt im Büro und ruft: „___!“",
+      "options": [
+        "Herein",
+        "Hinein",
+        "Hinaus",
+        "Heraus"
+      ],
+      "answer": 0,
+      "why": "Він усередині й запрошує увійти до нього — *Herein!* *Hinein* — від мовця всередину, *hinaus* і *heraus* — назовні."
+    },
+    {
+      "id": "hin-her-6",
+      "type": "choice",
+      "q": "Ich stehe oben auf der Treppe. Komm bitte zu mir ___!",
+      "options": [
+        "herauf",
+        "hinauf",
+        "herunter",
+        "hinunter"
+      ],
+      "answer": 0,
+      "why": "Мовець нагорі, рух до нього вгору — *herauf*. *hinauf* — угору, але від мовця; *herunter* і *hinunter* — униз."
+    },
+    {
+      "id": "hin-her-7",
+      "type": "choice",
+      "q": "Wir sitzen im Auto vor deinem Haus. Komm bitte zu uns ___!",
+      "options": [
+        "heraus",
+        "hinaus",
+        "herein",
+        "hinein"
+      ],
+      "answer": 0,
+      "why": "Ми зовні, а ти в будинку: рух назовні й до мовця — *heraus*. *hinaus* — від мовця, *herein* і *hinein* — усередину."
+    },
+    {
+      "id": "hin-her-8",
+      "type": "choice",
+      "q": "Wir stehen unten am Berg und wollen nach oben. Gehen wir ___?",
+      "options": [
+        "hinauf",
+        "herauf",
+        "hinunter",
+        "herunter"
+      ],
+      "answer": 0,
+      "why": "Ми рушаємо вгору, від місця, де стоїмо, — *hinauf*. *herauf* сказав би той, хто вже нагорі."
+    },
+    {
+      "id": "hin-her-9",
+      "type": "choice",
+      "q": "Die Stadt ist schön. Wir fahren nächstes Jahr wieder ___.",
+      "options": [
+        "dorthin",
+        "dort",
+        "dorther",
+        "hierher"
+      ],
+      "answer": 0,
+      "why": "«Туди» — *dorthin*, бо є рух. *dort* — «там», *dorther* — «звідти», а *hierher* сказали б, перебуваючи в місті."
+    },
+    {
+      "id": "hin-her-10",
+      "type": "choice",
+      "q": "Що означає розмовне *Komm rein!*?",
+      "options": [
+        "Komm herein!",
+        "Komm heraus!",
+        "Komm herauf!",
+        "Komm hierhin!"
+      ],
+      "answer": 0,
+      "why": "*rein* — коротка форма для *herein* і *hinein*, «всередину». *heraus* скорочують на *raus*, *herauf* — на *rauf*."
+    },
+    {
+      "id": "hin-her-11",
+      "type": "choice",
+      "q": "Einmal nach Berlin, bitte, ___ und zurück.",
+      "options": [
+        "hin",
+        "her",
+        "dort",
+        "hier"
+      ],
+      "answer": 0,
+      "why": "Квиток «туди й назад» — *hin und zurück*: *hin* — від місця, де ви зараз."
+    },
+    {
+      "id": "hin-her-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich bin gestern hingegangen.",
+        "Ich bin gestern gehingangen.",
+        "Ich bin gestern gegangen hin.",
+        "Ich bin gestern hingegeht."
+      ],
+      "answer": 0,
+      "why": "*hin* — відокремлюваний префікс, тому *-ge-* стоїть після нього: *hingegangen*. Partizip II від *gehen* — *gegangen*.",
+      "hint": "Я ходив туди вчора."
+    },
+    {
+      "id": "hin-her-13",
+      "type": "fill",
+      "q": "Komm bitte ___ zu mir!",
+      "answer": [
+        "her",
+        "hierher"
+      ],
+      "why": "Рух до мовця — *her* (або *hierher*).",
+      "hint": "(сюди)"
+    },
+    {
+      "id": "hin-her-14",
+      "type": "fill",
+      "q": "___ gehst du? — Zum Bahnhof.",
+      "answer": [
+        "Wohin"
+      ],
+      "why": "Питання про напрямок «куди?» одним словом — *Wohin*. Розділений варіант — *Wo gehst du hin?*",
+      "hint": "(одне слово)"
+    },
+    {
+      "id": "hin-her-15",
+      "type": "fill",
+      "q": "Wo gehst du ___? — Ins Kino.",
+      "answer": [
+        "hin"
+      ],
+      "why": "*Wohin* розділено: *Wo … hin?* Відповідь *Ins Kino* — «куди».",
+      "hint": "(hin чи her?)"
+    },
+    {
+      "id": "hin-her-16",
+      "type": "fill",
+      "q": "Das Museum ist toll. Ich möchte noch einmal ___ (gehen).",
+      "answer": [
+        "hingehen",
+        "dorthin gehen",
+        "dahin gehen"
+      ],
+      "why": "«Піти туди» — *hingehen*, в інфінітиві разом; можна й *dorthin gehen*.",
+      "hint": "(піти туди)"
+    },
+    {
+      "id": "hin-her-17",
+      "type": "fill",
+      "q": "Gehst du kurz raus? = Gehst du kurz ___?",
+      "answer": [
+        "hinaus"
+      ],
+      "why": "Дієслово *gehen* — рух від мовця, тому повна форма — *hinaus*. *heraus* поєднували б із *kommen*.",
+      "hint": "(повна форма замість raus)"
+    },
+    {
+      "id": "hin-her-18",
+      "type": "fill",
+      "q": "Es ist kalt draußen. Kommen Sie doch ___! Hier im Haus ist es warm.",
+      "answer": [
+        "herein",
+        "rein"
+      ],
+      "why": "Мовець у будинку й кличе до себе всередину — *herein*, розмовно *rein*.",
+      "hint": "(всередину, до мене)"
+    },
+    {
+      "id": "hin-her-19",
+      "type": "order",
+      "words": [
+        "Wo",
+        "kommen",
+        "Sie",
+        "her"
+      ],
+      "answer": [
+        "Wo kommen Sie her"
+      ],
+      "why": "Розділене *woher*: *Wo* — на початку, *her* — у самому кінці.",
+      "hint": "Звідки Ви?"
+    },
+    {
+      "id": "hin-her-20",
+      "type": "order",
+      "words": [
+        "Wo",
+        "willst",
+        "du",
+        "denn",
+        "hin"
+      ],
+      "answer": [
+        "Wo willst du denn hin"
+      ],
+      "why": "Розділене *wohin*: *Wo* — на початку, *hin* — у кінці. Після модального дієслова *gehen* можна пропустити.",
+      "hint": "Куди це ти зібрався?"
+    },
+    {
+      "id": "hin-her-21",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "bitte",
+        "mal",
+        "herkommen"
+      ],
+      "answer": [
+        "Kannst du bitte mal herkommen",
+        "Kannst du mal bitte herkommen"
+      ],
+      "why": "*herkommen* — рух до мовця; в інфінітиві префікс пишеться разом, а сам він стоїть у кінці.",
+      "hint": "Можеш, будь ласка, підійти сюди?"
+    },
+    {
+      "id": "hin-her-22",
+      "type": "order",
+      "words": [
+        "Wie",
+        "kommen",
+        "wir",
+        "am",
+        "schnellsten",
+        "dorthin"
+      ],
+      "answer": [
+        "Wie kommen wir am schnellsten dorthin"
+      ],
+      "why": "*dorthin* — «туди», напрямок від мовця; стоїть у кінці речення.",
+      "hint": "Як нам найшвидше туди дістатися?"
+    }
+  ]
+}

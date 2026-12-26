@@ -1,0 +1,307 @@
+{
+  "questions": [
+    {
+      "id": "waehrend-seitdem-bis-1",
+      "type": "choice",
+      "q": "___ ich in der Küche koche, hört er im Wohnzimmer Musik.",
+      "options": [
+        "Während",
+        "Nach",
+        "Sodass",
+        "Trotzdem"
+      ],
+      "answer": 0,
+      "why": "Дві дії відбуваються одночасно, а *koche* стоїть у кінці: *Während*. *Nach* — прийменник перед іменником, *Sodass* вводить наслідок і не стоїть на початку, після *Trotzdem* одразу було б дієслово."
+    },
+    {
+      "id": "waehrend-seitdem-bis-2",
+      "type": "choice",
+      "q": "Warte hier, ___ ich zurückkomme!",
+      "options": [
+        "bis",
+        "solange",
+        "seitdem",
+        "während"
+      ],
+      "answer": 0,
+      "why": "Повернення — кінцева точка чекання: *bis*. *solange* і *während* потребують дії, що триває весь цей час, а *seitdem* дивиться з минулого."
+    },
+    {
+      "id": "waehrend-seitdem-bis-3",
+      "type": "choice",
+      "q": "Seitdem ich in Köln ___, fahre ich mit dem Rad.",
+      "options": [
+        "wohne",
+        "wohnte",
+        "wohne ich",
+        "wohnen"
+      ],
+      "answer": 0,
+      "why": "Я живу там і досі, тому Präsens: *wohne*. *wohnte* означало б, що це закінчилося; підмет *ich* уже є."
+    },
+    {
+      "id": "waehrend-seitdem-bis-4",
+      "type": "choice",
+      "q": "___ du Fieber hast, bleibst du im Bett.",
+      "options": [
+        "Solange",
+        "Bis",
+        "Sodass",
+        "Während des"
+      ],
+      "answer": 0,
+      "why": "«Весь час, поки є температура» — *Solange*. *Bis* означало б, що ти лежиш до появи температури; *Sodass* вводить наслідок і не стоїть на початку, *Während des* стоїть лише перед іменником."
+    },
+    {
+      "id": "waehrend-seitdem-bis-5",
+      "type": "choice",
+      "q": "Während ___ sprechen wir nicht.",
+      "options": [
+        "des Essens",
+        "das Essen",
+        "der Essen",
+        "des Essen"
+      ],
+      "answer": 0,
+      "why": "Далі лише іменник, без другого дієслова, отже, *während* — прийменник із Genitiv: *das Essen → des Essens*, з *-s* на іменнику. *das Essen* — не Genitiv, *der* буває в жіночому роді й множині."
+    },
+    {
+      "id": "waehrend-seitdem-bis-6",
+      "type": "choice",
+      "q": "Während wir ___, klingelte das Telefon.",
+      "options": [
+        "aßen",
+        "des Essens",
+        "aßen wir",
+        "haben gegessen"
+      ],
+      "answer": 0,
+      "why": "Після *während* стоїть підмет *wir*, отже, це сполучник, а дієслово — у кінці: *aßen*. *haben gegessen* — порядок головного речення: у підрядному було б *gegessen haben*."
+    },
+    {
+      "id": "waehrend-seitdem-bis-7",
+      "type": "choice",
+      "q": "Mein Bruder ist sehr sportlich, ___ ich lieber lese.",
+      "options": [
+        "während",
+        "bis",
+        "seitdem",
+        "solange"
+      ],
+      "answer": 0,
+      "why": "Тут протиставлення «тоді як»: *während*. *bis*, *seitdem* і *solange* говорять тільки про час і тут змісту не мають."
+    },
+    {
+      "id": "waehrend-seitdem-bis-8",
+      "type": "choice",
+      "q": "Wir bleiben im Café, bis der Regen ___.",
+      "options": [
+        "aufhört",
+        "nicht aufhört",
+        "hört auf",
+        "aufhören"
+      ],
+      "answer": 0,
+      "why": "Українське «доки не скінчиться» — *bis … aufhört*, без *nicht*. Префікс у підрядному приєднаний, тому не *hört auf*."
+    },
+    {
+      "id": "waehrend-seitdem-bis-9",
+      "type": "choice",
+      "q": "Seitdem er umgezogen ___, ruft er nie an.",
+      "options": [
+        "ist",
+        "hat",
+        "war",
+        "wird"
+      ],
+      "answer": 0,
+      "why": "Переїзд — одна подія, після якої все змінилося: Perfekt. *umziehen* («переїжджати») бере *sein*. *war* не пасує до *ruft an* у Präsens."
+    },
+    {
+      "id": "waehrend-seitdem-bis-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Während die Kinder schlafen, räumen wir auf.",
+        "Während die Kinder schlafen, wir räumen auf.",
+        "Während schlafen die Kinder, räumen wir auf.",
+        "Während der Kinder schlafen, räumen wir auf."
+      ],
+      "answer": 0,
+      "why": "Дієслово підрядного — у кінці, головне починається з *räumen*. *der Kinder* — Genitiv після прийменника, але тут *während* — сполучник, тому підмет у Nominativ.",
+      "hint": "Поки діти сплять, ми прибираємо."
+    },
+    {
+      "id": "waehrend-seitdem-bis-11",
+      "type": "choice",
+      "q": "Оберіть речення з тим самим змістом: „Wir bleiben hier, solange es regnet.“",
+      "options": [
+        "Wir bleiben hier, bis der Regen aufhört.",
+        "Wir bleiben hier, bis es regnet.",
+        "Wir bleiben hier, seitdem es regnet.",
+        "Wir bleiben nicht hier, wenn es regnet."
+      ],
+      "answer": 0,
+      "why": "*solange* + те, що триває (дощ), = *bis* + те, що покладе край (дощ скінчився). *bis es regnet* означало б «доки не почнеться дощ»."
+    },
+    {
+      "id": "waehrend-seitdem-bis-12",
+      "type": "choice",
+      "q": "___ hier wohne, habe ich viele neue Freunde.",
+      "options": [
+        "Seit ich",
+        "Seit einem Jahr",
+        "Bis ich",
+        "Seitdem"
+      ],
+      "answer": 0,
+      "why": "*wohne* стоїть у кінці, тому потрібен сполучник із підметом: *Seit ich*. *Seit einem Jahr* — прийменник з іменником, *Seitdem* без *ich* не має підмета, *Bis ich* означає «доки не»."
+    },
+    {
+      "id": "waehrend-seitdem-bis-13",
+      "type": "fill",
+      "q": "Ich warte, ___ du fertig bist.",
+      "answer": [
+        "bis"
+      ],
+      "why": "Кінець чекання — момент, коли ти готовий: *bis*, без *nicht*.",
+      "hint": "(поки не)"
+    },
+    {
+      "id": "waehrend-seitdem-bis-14",
+      "type": "fill",
+      "q": "Lea arbeitet in Köln. ___ sie dort arbeitet, sehen wir uns selten.",
+      "answer": [
+        "Seit",
+        "Seitdem"
+      ],
+      "why": "«Відколи» — *Seit* або *Seitdem*, обидва правильні; дієслово в Präsens, бо Леа працює там і досі.",
+      "hint": "(відколи)"
+    },
+    {
+      "id": "waehrend-seitdem-bis-15",
+      "type": "fill",
+      "q": "Seitdem Max Sport ___ (machen), geht es ihm besser.",
+      "answer": [
+        "macht"
+      ],
+      "why": "Він займається спортом і досі, тому Präsens: *macht*, хоч українською можна сказати «відколи почав».",
+      "hint": "(Präsens)"
+    },
+    {
+      "id": "waehrend-seitdem-bis-16",
+      "type": "fill",
+      "q": "Es dauerte lange, ___ der Arzt kam.",
+      "answer": [
+        "bis"
+      ],
+      "why": "Очікування закінчилося приходом лікаря: *bis*. Українською «поки прийшов лікар».",
+      "hint": "(поки)"
+    },
+    {
+      "id": "waehrend-seitdem-bis-17",
+      "type": "fill",
+      "q": "Ich höre gern Radio, ___ ich koche.",
+      "answer": [
+        "während",
+        "wenn"
+      ],
+      "why": "Дії одночасні: *während*. *wenn* («коли, щоразу») теж можливе.",
+      "hint": "(у той час як)"
+    },
+    {
+      "id": "waehrend-seitdem-bis-18",
+      "type": "fill",
+      "q": "Während ich auf dich gewartet ___ (haben), habe ich ein Buch gelesen.",
+      "answer": [
+        "habe"
+      ],
+      "why": "Perfekt у підрядному: *gewartet*, а відмінюване *habe* — останнє.",
+      "hint": "(Perfekt)"
+    },
+    {
+      "id": "waehrend-seitdem-bis-19",
+      "type": "fill",
+      "q": "___ du unter meinem Dach wohnst, musst du mir im Haushalt helfen.",
+      "answer": [
+        "Solange"
+      ],
+      "why": "«Весь час, поки ти тут живеш»: *Solange*. Коли закінчиться одне, закінчиться й друге.",
+      "hint": "(увесь час, поки; bis, solange чи seitdem?)"
+    },
+    {
+      "id": "waehrend-seitdem-bis-20",
+      "type": "order",
+      "words": [
+        "Warte",
+        "bitte",
+        "bis",
+        "ich",
+        "fertig",
+        "bin"
+      ],
+      "answer": [
+        "Warte bitte, bis ich fertig bin",
+        "Bitte warte, bis ich fertig bin"
+      ],
+      "why": "Після *bis* дієслово *bin* — у кінці; українське «не» не перекладаємо.",
+      "hint": "Зачекай, будь ласка, поки я не закінчу."
+    },
+    {
+      "id": "waehrend-seitdem-bis-21",
+      "type": "order",
+      "words": [
+        "Während",
+        "er",
+        "kocht",
+        "deckt",
+        "sie",
+        "den",
+        "Tisch"
+      ],
+      "answer": [
+        "Während er kocht, deckt sie den Tisch",
+        "Sie deckt den Tisch, während er kocht"
+      ],
+      "why": "У підрядному *kocht* — у кінці; після нього головне починається з *deckt*.",
+      "hint": "Поки він готує, вона накриває на стіл."
+    },
+    {
+      "id": "waehrend-seitdem-bis-22",
+      "type": "order",
+      "words": [
+        "Solange",
+        "es",
+        "regnet",
+        "bleiben",
+        "wir",
+        "hier"
+      ],
+      "answer": [
+        "Solange es regnet, bleiben wir hier",
+        "Wir bleiben hier, solange es regnet"
+      ],
+      "why": "*solange* — увесь час, поки триває дощ; *regnet* — у кінці.",
+      "hint": "Поки йде дощ, ми залишаємося тут."
+    },
+    {
+      "id": "waehrend-seitdem-bis-23",
+      "type": "order",
+      "words": [
+        "Seitdem",
+        "sie",
+        "hier",
+        "arbeitet",
+        "ist",
+        "sie",
+        "glücklich"
+      ],
+      "answer": [
+        "Seitdem sie hier arbeitet, ist sie glücklich",
+        "Sie ist glücklich, seitdem sie hier arbeitet"
+      ],
+      "why": "Вона працює й досі, тому *arbeitet* у Präsens, у кінці підрядного.",
+      "hint": "Відколи вона тут працює, вона щаслива."
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "es-placeholder-1",
+      "type": "choice",
+      "q": "___ freut mich, dass es dir besser geht.",
+      "options": [
+        "Es",
+        "Er",
+        "Ich",
+        "Mir"
+      ],
+      "answer": 0,
+      "why": "Справжній підмет — речення з *dass*, а на початку на нього вказує *es*. *ich* не пасує до форми *freut* і до *mich*, а *er* означало б якусь людину."
+    },
+    {
+      "id": "es-placeholder-2",
+      "type": "choice",
+      "q": "Dass du kommst, ___.",
+      "options": [
+        "freut mich",
+        "es freut mich",
+        "mich freut",
+        "mich es freut"
+      ],
+      "answer": 0,
+      "why": "Підрядне займає перше місце й саме є підметом, тому *es* зникає, а дієслово стоїть одразу після коми: *freut mich*."
+    },
+    {
+      "id": "es-placeholder-3",
+      "type": "choice",
+      "q": "Gestern ___ viele Gäste zu uns.",
+      "options": [
+        "kamen",
+        "es kamen",
+        "kamen es",
+        "kam"
+      ],
+      "answer": 0,
+      "why": "Перше місце зайняте словом *gestern*, тому заповнювач *es* не потрібен. *viele Gäste* — множина, отже *kamen*, а не *kam*."
+    },
+    {
+      "id": "es-placeholder-4",
+      "type": "choice",
+      "q": "Heute ___ den ganzen Tag.",
+      "options": [
+        "regnet es",
+        "regnet",
+        "es regnet",
+        "regnen es"
+      ],
+      "answer": 0,
+      "why": "Про погоду *es* — безособовий підмет, він лишається й після дієслова: *Heute regnet es*. *es regnet* після *heute* поставило б дієслово на третє місце."
+    },
+    {
+      "id": "es-placeholder-5",
+      "type": "choice",
+      "q": "Es ___ viele Leute zum Konzert.",
+      "options": [
+        "kamen",
+        "kam",
+        "kommt",
+        "gekommen"
+      ],
+      "answer": 0,
+      "why": "*es* лише заповнює перше місце, а дієслово узгоджується зі справжнім підметом *viele Leute*: множина *kamen*. *kam* і *kommt* — однина."
+    },
+    {
+      "id": "es-placeholder-6",
+      "type": "choice",
+      "q": "In dem Film geht es ___ eine Familie aus Köln.",
+      "options": [
+        "um",
+        "über",
+        "von",
+        "auf"
+      ],
+      "answer": 0,
+      "why": "Стала фраза *es geht um* + Akkusativ — «ідеться про». Українське «про» підказує *über*, але воно тут не вживається."
+    },
+    {
+      "id": "es-placeholder-7",
+      "type": "choice",
+      "q": "Fahren wir ans Meer? — Es kommt ___ das Wetter an.",
+      "options": [
+        "auf",
+        "an",
+        "um",
+        "von"
+      ],
+      "answer": 0,
+      "why": "*es kommt auf … an* + Akkusativ — «залежить від». Друге *an* — це префікс у кінці. *von* було б із *abhängen*: *Es hängt vom Wetter ab*."
+    },
+    {
+      "id": "es-placeholder-8",
+      "type": "choice",
+      "q": "Ich finde ___ gut, dass du jeden Tag lernst.",
+      "options": [
+        "es",
+        "er",
+        "ihn",
+        "sie"
+      ],
+      "answer": 0,
+      "why": "*es* — додаток, що вказує на речення з *dass*: *Ich finde es gut, dass …* *ihn* і *sie* означали б людину чи річ, а не ситуацію."
+    },
+    {
+      "id": "es-placeholder-9",
+      "type": "choice",
+      "q": "Es ist wichtig, ___.",
+      "options": [
+        "pünktlich zu sein",
+        "pünktlich sein",
+        "zu pünktlich sein",
+        "pünktlich ist"
+      ],
+      "answer": 0,
+      "why": "*es* вказує на групу з *zu*, інфінітив — у її кінці: *pünktlich zu sein*. *zu pünktlich* означало б «надто пунктуальний»."
+    },
+    {
+      "id": "es-placeholder-10",
+      "type": "choice",
+      "q": "Wann fährt der Zug? — Ich weiß ___ leider nicht.",
+      "options": [
+        "es",
+        "er",
+        "ihn",
+        "sie"
+      ],
+      "answer": 0,
+      "why": "*es* замінює всю думку «коли їде поїзд», а не сам поїзд. *ihn* означало б *den Zug*, але *wissen* так не вживають."
+    },
+    {
+      "id": "es-placeholder-11",
+      "type": "choice",
+      "q": "У якому реченні es лише заповнює перше місце?",
+      "options": [
+        "Es warten viele Leute vor der Tür.",
+        "Es regnet seit gestern.",
+        "Das Buch ist gut. Es kostet zehn Euro.",
+        "Es geht mir gut."
+      ],
+      "answer": 0,
+      "why": "Справжній підмет — *viele Leute*, тому дієслово в множині, а без *es* буде *Viele Leute warten …* В інших реченнях *es* — сам підмет: безособовий або замість *das Buch*."
+    },
+    {
+      "id": "es-placeholder-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Das weiß ich leider nicht.",
+        "Es weiß ich leider nicht.",
+        "Es ich weiß leider nicht.",
+        "Leider ich weiß es nicht."
+      ],
+      "answer": 0,
+      "hint": "Цього я, на жаль, не знаю.",
+      "why": "Додаток *es* не може стояти на початку, замість нього — *das*. Після нього одразу дієслово: *Das weiß ich*."
+    },
+    {
+      "id": "es-placeholder-13",
+      "type": "choice",
+      "q": "Bei diesem Brief handelt es ___ eine Rechnung.",
+      "options": [
+        "sich um",
+        "um",
+        "sich über",
+        "sich von"
+      ],
+      "answer": 0,
+      "why": "*es handelt sich um* + Akkusativ: потрібні й *sich*, і *um*. Українське «про» не робить з *um* слова *über*."
+    },
+    {
+      "id": "es-placeholder-14",
+      "type": "choice",
+      "q": "„Es wird hier viel gearbeitet.“ Як сказати те саме, почавши з Hier?",
+      "options": [
+        "Hier wird viel gearbeitet.",
+        "Hier es wird viel gearbeitet.",
+        "Hier wird es viel gearbeitet.",
+        "Hier werden viel gearbeitet."
+      ],
+      "answer": 0,
+      "why": "У пасиві без підмета *es* лише заповнює перше місце. Коли там *hier*, *es* зникає, а дієслово лишається в однині."
+    },
+    {
+      "id": "es-placeholder-15",
+      "type": "fill",
+      "q": "Hörst du? ___ klopft an der Tür.",
+      "answer": [
+        "Es"
+      ],
+      "hint": "(безособовий підмет)",
+      "why": "«Стукають»: діяча не названо, тому підмет — *es*."
+    },
+    {
+      "id": "es-placeholder-16",
+      "type": "fill",
+      "q": "Hier riecht ___ nach Kaffee.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(безособовий підмет)",
+      "why": "«Тут пахне кавою»: українською підмета немає, німецькою це *es*, і воно лишається після дієслова."
+    },
+    {
+      "id": "es-placeholder-17",
+      "type": "fill",
+      "q": "Sie findet ___ schwer, früh aufzustehen.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(вказує на групу з zu)",
+      "why": "*finden* + *es* + прикметник: *es* — додаток, що вказує на *früh aufzustehen*."
+    },
+    {
+      "id": "es-placeholder-18",
+      "type": "fill",
+      "q": "Es ist schwer, eine gute Wohnung ___ (finden).",
+      "answer": [
+        "zu finden"
+      ],
+      "why": "*Es ist schwer* вказує на групу з *zu*; *zu* + інфінітив — у кінці."
+    },
+    {
+      "id": "es-placeholder-19",
+      "type": "fill",
+      "q": "Worum geht es? — In diesem Buch geht es ___ einen jungen Arzt.",
+      "answer": [
+        "um"
+      ],
+      "why": "Стала фраза *es geht um* + Akkusativ (*einen jungen Arzt*) — «ідеться про». Питання до неї — *worum?*"
+    },
+    {
+      "id": "es-placeholder-20",
+      "type": "fill",
+      "q": "Es ___ (fehlen) noch zwei Stühle.",
+      "answer": [
+        "fehlen"
+      ],
+      "hint": "(Präsens)",
+      "why": "*es* тільки заповнює перше місце, а підмет — *zwei Stühle*, множина: *fehlen*."
+    },
+    {
+      "id": "es-placeholder-21",
+      "type": "fill",
+      "q": "Es tut mir leid, ___ ich zu spät komme.",
+      "answer": [
+        "dass"
+      ],
+      "hint": "(що)",
+      "why": "*es* вказує на підрядне з *dass*: «мені шкода, що…». Дієслово *komme* стоїть у кінці."
+    },
+    {
+      "id": "es-placeholder-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "freut",
+        "mich",
+        "dass",
+        "du",
+        "kommst"
+      ],
+      "answer": [
+        "Es freut mich, dass du kommst",
+        "Mich freut es, dass du kommst"
+      ],
+      "hint": "Мене тішить, що ти приїдеш.",
+      "why": "*es* вказує на підрядне після коми, а *kommst* — у його кінці."
+    },
+    {
+      "id": "es-placeholder-23",
+      "type": "order",
+      "words": [
+        "Ist",
+        "es",
+        "schwer",
+        "Deutsch",
+        "zu",
+        "lernen"
+      ],
+      "answer": [
+        "Ist es schwer, Deutsch zu lernen"
+      ],
+      "hint": "Важко вчити німецьку?",
+      "why": "У питанні *Ist* — перше, за ним *es*, яке вказує на групу *Deutsch zu lernen*."
+    },
+    {
+      "id": "es-placeholder-24",
+      "type": "order",
+      "words": [
+        "Worum",
+        "geht",
+        "es",
+        "in",
+        "dem",
+        "Film"
+      ],
+      "answer": [
+        "Worum geht es in dem Film"
+      ],
+      "hint": "Про що йдеться у фільмі?",
+      "why": "*es geht um* → питання *Worum geht es?* *es* стоїть одразу після дієслова."
+    },
+    {
+      "id": "es-placeholder-25",
+      "type": "order",
+      "words": [
+        "Findest",
+        "du",
+        "es",
+        "gut",
+        "dass",
+        "wir",
+        "umziehen"
+      ],
+      "answer": [
+        "Findest du es gut, dass wir umziehen"
+      ],
+      "hint": "Як на тебе, добре, що ми переїжджаємо?",
+      "why": "*es* — додаток після *du*, він вказує на речення з *dass*. *umziehen* — у кінці, разом."
+    }
+  ]
+}

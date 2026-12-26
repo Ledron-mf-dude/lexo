@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "adjective-endings-genitive-1",
+      "type": "choice",
+      "q": "Die Farbe des ___ Autos gefällt mir.",
+      "options": [
+        "neuen",
+        "neues",
+        "neuer",
+        "neue"
+      ],
+      "answer": 0,
+      "why": "*des* уже показує Genitiv, тому прикметник має *-en*. *neues* повторює закінчення артикля, а після *des, der, eines, einer* завжди лише *-en*."
+    },
+    {
+      "id": "adjective-endings-genitive-2",
+      "type": "choice",
+      "q": "Trotz ___ Wetters sind wir spazieren gegangen.",
+      "options": [
+        "schlechten",
+        "schlechtes",
+        "schlechter",
+        "schlechte"
+      ],
+      "answer": 0,
+      "why": "Genitiv без артикля, середній рід: відмінок видно на іменнику (*Wetters*), тому *-en*. *schlechtes* здається логічним за зразком *des*, але тут неправильне."
+    },
+    {
+      "id": "adjective-endings-genitive-3",
+      "type": "choice",
+      "q": "Das ist die Meinung vieler ___ Leute.",
+      "options": [
+        "junger",
+        "junge",
+        "junges",
+        "jungem"
+      ],
+      "answer": 0,
+      "why": "Genitiv множини: *viele* і прикметник мають однакове закінчення *-er*: *vieler junger Leute*. *junge* — Nominativ: *viele junge Leute*."
+    },
+    {
+      "id": "adjective-endings-genitive-4",
+      "type": "choice",
+      "q": "Sie wohnen in einem schönen ___ Haus.",
+      "options": [
+        "alten",
+        "altem",
+        "altes",
+        "alte"
+      ],
+      "answer": 0,
+      "why": "*in* + Dativ, артикль *einem* показує відмінок, тому обидва прикметники мають *-en*. *altem* було б лише без артикля."
+    },
+    {
+      "id": "adjective-endings-genitive-5",
+      "type": "choice",
+      "q": "Das ist ein schönes ___ Haus.",
+      "options": [
+        "altes",
+        "alte",
+        "alten",
+        "alter"
+      ],
+      "answer": 0,
+      "why": "Усі прикметники перед іменником мають однакове закінчення: *ein schönes altes Haus*. *schönes* не замінює артикль, тому *alte* неправильне."
+    },
+    {
+      "id": "adjective-endings-genitive-6",
+      "type": "choice",
+      "q": "Wir möchten lieber mit einem ___ Auto fahren.",
+      "options": [
+        "größeren",
+        "größerem",
+        "größeres",
+        "größer"
+      ],
+      "answer": 0,
+      "why": "Komparativ *größer* + закінчення Dativ після *einem* — *-en*: *größeren*. Самого *größer* перед іменником мало, а *-em* уже є на артиклі."
+    },
+    {
+      "id": "adjective-endings-genitive-7",
+      "type": "choice",
+      "q": "Das ist die Wohnung meiner ___ Schwester.",
+      "options": [
+        "älteren",
+        "älterer",
+        "ältere",
+        "älter"
+      ],
+      "answer": 0,
+      "why": "Genitiv після *meiner* — *-en*: *älter* + *-en*. *älterer* повторює закінчення слова *meiner*, *ältere* — Nominativ."
+    },
+    {
+      "id": "adjective-endings-genitive-8",
+      "type": "choice",
+      "q": "Die beiden ___ Kinder schlafen schon.",
+      "options": [
+        "kleinen",
+        "kleine",
+        "kleiner",
+        "kleines"
+      ],
+      "answer": 0,
+      "why": "Після артикля *die* в множині всі прикметники, і *beiden* також, мають *-en*. *kleine Kinder* — форма без артикля."
+    },
+    {
+      "id": "adjective-endings-genitive-9",
+      "type": "choice",
+      "q": "Wegen ___ Kälte bleibt die Schule heute zu.",
+      "options": [
+        "starker",
+        "starke",
+        "starken",
+        "starkes"
+      ],
+      "answer": 0,
+      "why": "*die Kälte*, Genitiv без артикля: прикметник бере закінчення артикля *der* — *starker*. *-en* без артикля буває в чоловічому й середньому роді."
+    },
+    {
+      "id": "adjective-endings-genitive-10",
+      "type": "choice",
+      "q": "Während des ___ Sommers waren wir in Italien.",
+      "options": [
+        "letzten",
+        "letztes",
+        "letzter",
+        "letzte"
+      ],
+      "answer": 0,
+      "why": "Після *des* — тільки *-en*: *des letzten Sommers*. Закінчення *-s* уже мають артикль та іменник."
+    },
+    {
+      "id": "adjective-endings-genitive-11",
+      "type": "choice",
+      "q": "Er ist der Sohn eines ___ Freundes.",
+      "options": [
+        "guten",
+        "gutes",
+        "guter",
+        "gutem"
+      ],
+      "answer": 0,
+      "why": "*eines* показує Genitiv, тому *guten*. *guter* було б після *ein* (*ein guter Freund*), бо *ein* роду не показує."
+    },
+    {
+      "id": "adjective-endings-genitive-12",
+      "type": "choice",
+      "q": "Alle ___ Mitarbeiter bekommen einen Laptop.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer",
+        "neues"
+      ],
+      "answer": 0,
+      "why": "Після *alle* — *-en*, як після *die*. *neue* стоїть після *viele, einige, wenige*."
+    },
+    {
+      "id": "adjective-endings-genitive-13",
+      "type": "choice",
+      "q": "Zum Frühstück esse ich gern ___ Brot.",
+      "options": [
+        "frisches dunkles",
+        "frisches dunkle",
+        "frischen dunklen",
+        "frische dunkles"
+      ],
+      "answer": 0,
+      "why": "Артикля немає, *das Brot* в Akkusativ: обидва прикметники мають *-es*. Закінчення в них завжди однакові."
+    },
+    {
+      "id": "adjective-endings-genitive-14",
+      "type": "fill",
+      "q": "Das ist das Büro meines ___ (neu) Chefs.",
+      "answer": [
+        "neuen"
+      ],
+      "why": "Після *meines* у Genitiv — завжди *-en*: *meines neuen Chefs*."
+    },
+    {
+      "id": "adjective-endings-genitive-15",
+      "type": "fill",
+      "q": "Wegen einer ___ (wichtig) Prüfung kann ich nicht mitkommen.",
+      "answer": [
+        "wichtigen"
+      ],
+      "why": "*einer* показує відмінок (*die Prüfung*), тому прикметник має *-en*."
+    },
+    {
+      "id": "adjective-endings-genitive-16",
+      "type": "fill",
+      "q": "Der Kurs beginnt Anfang ___ (nächst-) Woche.",
+      "answer": [
+        "nächster"
+      ],
+      "why": "«На початку наступного тижня» — Genitiv без артикля, *die Woche*: *-er*, як в артикля *der*."
+    },
+    {
+      "id": "adjective-endings-genitive-17",
+      "type": "fill",
+      "q": "Ich möchte in einer ___ (groß) Stadt leben. Hier ist es mir zu klein.",
+      "answer": [
+        "größeren"
+      ],
+      "why": "Komparativ *größer* + *-en* після *einer* у Dativ: *größeren*.",
+      "hint": "(вищий ступінь: «у більшому»)"
+    },
+    {
+      "id": "adjective-endings-genitive-18",
+      "type": "fill",
+      "q": "Mit der Hilfe einiger ___ (gut) Freunde war der Umzug leicht.",
+      "answer": [
+        "guter"
+      ],
+      "why": "Genitiv множини: *einiger* і прикметник мають однакове *-er*. *guten* було б після *der* чи *meiner*."
+    },
+    {
+      "id": "adjective-endings-genitive-19",
+      "type": "fill",
+      "q": "Wir suchen eine helle, ___ (ruhig) Wohnung.",
+      "answer": [
+        "ruhige"
+      ],
+      "why": "Закінчення таке саме, як у *helle*: Akkusativ жіночого роду після *eine* — *-e*."
+    },
+    {
+      "id": "adjective-endings-genitive-20",
+      "type": "fill",
+      "q": "Das ist das Zimmer unserer ___ (alt) Tochter. Sie ist schon achtzehn, die anderen sind jünger.",
+      "answer": [
+        "ältesten"
+      ],
+      "why": "Superlativ *ältest-* + *-en* після *unserer* у Genitiv: *unserer ältesten Tochter*.",
+      "hint": "(найвищий ступінь)"
+    },
+    {
+      "id": "adjective-endings-genitive-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "das",
+        "Fahrrad",
+        "meines",
+        "kleinen",
+        "Bruders"
+      ],
+      "answer": [
+        "Das ist das Fahrrad meines kleinen Bruders"
+      ],
+      "why": "Genitiv: *meines* + прикметник на *-en* + іменник із *-s*.",
+      "hint": "Це велосипед мого молодшого брата."
+    },
+    {
+      "id": "adjective-endings-genitive-22",
+      "type": "order",
+      "words": [
+        "Wohnt",
+        "ihr",
+        "in",
+        "einem",
+        "schönen",
+        "alten",
+        "Haus"
+      ],
+      "answer": [
+        "Wohnt ihr in einem schönen alten Haus"
+      ],
+      "why": "У питанні дієслово перше; після *einem* обидва прикметники мають *-en*.",
+      "hint": "Ви живете в гарному старому будинку?"
+    },
+    {
+      "id": "adjective-endings-genitive-23",
+      "type": "order",
+      "words": [
+        "Trotz",
+        "schlechten",
+        "Wetters",
+        "gehen",
+        "wir",
+        "spazieren"
+      ],
+      "answer": [
+        "Trotz schlechten Wetters gehen wir spazieren",
+        "Wir gehen trotz schlechten Wetters spazieren"
+      ],
+      "why": "*trotz* + Genitiv; дієслово *gehen* — на другому місці, *spazieren* — у кінці.",
+      "hint": "Попри погану погоду ми йдемо гуляти."
+    },
+    {
+      "id": "adjective-endings-genitive-24",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "den",
+        "Namen",
+        "des",
+        "neuen",
+        "Kollegen"
+      ],
+      "answer": [
+        "Kennst du den Namen des neuen Kollegen"
+      ],
+      "why": "*des neuen Kollegen* — Genitiv, стоїть після іменника, до якого належить.",
+      "hint": "Ти знаєш ім'я нового колеги?"
+    },
+    {
+      "id": "adjective-endings-genitive-25",
+      "type": "order",
+      "words": [
+        "Die",
+        "beiden",
+        "kleinen",
+        "Kinder",
+        "schlafen",
+        "schon"
+      ],
+      "answer": [
+        "Die beiden kleinen Kinder schlafen schon"
+      ],
+      "why": "*beiden* стоїть після артикля й має таке саме закінчення, як *kleinen*.",
+      "hint": "Обоє малих дітей уже сплять."
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "relative-was-wo-1",
+      "type": "choice",
+      "q": "Das ist alles, ___ ich über ihn weiß.",
+      "options": [
+        "was",
+        "dass",
+        "der",
+        "wo"
+      ],
+      "answer": 0,
+      "why": "Після *alles* відносне слово — *was*: «усе, що я знаю». *dass* — сполучник без ролі в реченні, а тут потрібен додаток до *weiß*; *der* стосується іменника чоловічого роду, *wo* — місця."
+    },
+    {
+      "id": "relative-was-wo-2",
+      "type": "choice",
+      "q": "Das Buch, ___ auf dem Tisch liegt, gehört Lukas.",
+      "options": [
+        "das",
+        "was",
+        "wo",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Перед комою звичайний іменник *das Buch*, тому *das*. *was* підказує українське «що», але воно буває після *alles, etwas, nichts*, а не після іменника."
+    },
+    {
+      "id": "relative-was-wo-3",
+      "type": "choice",
+      "q": "Im Sommer fahren wir nach Hamburg, ___ mein Bruder studiert.",
+      "options": [
+        "wo",
+        "in dem",
+        "was",
+        "wohin"
+      ],
+      "answer": 0,
+      "why": "Після назви міста без артикля місце передає лише *wo*. *in dem* потребує іменника з родом, а *wohin* питає про напрямок, тоді як *studiert* — це «де?»."
+    },
+    {
+      "id": "relative-was-wo-4",
+      "type": "choice",
+      "q": "Er hat mich nicht angerufen, ___ ich sehr schade finde.",
+      "options": [
+        "was",
+        "das",
+        "dass",
+        "wo"
+      ],
+      "answer": 0,
+      "why": "Підрядне коментує все попереднє речення, тому *was*. *das* мало б стосуватися іменника середнього роду, а *dass* не може бути додатком до *finde*."
+    },
+    {
+      "id": "relative-was-wo-5",
+      "type": "choice",
+      "q": "Das war das Schönste, ___ ich in diesem Jahr erlebt habe.",
+      "options": [
+        "was",
+        "dass",
+        "wo",
+        "den"
+      ],
+      "answer": 0,
+      "why": "Після найвищого ступеня без іменника (*das Schönste*) стоїть *was*. *dass* — лише сполучник «що», *den* стосувалося б чоловічого роду."
+    },
+    {
+      "id": "relative-was-wo-6",
+      "type": "choice",
+      "q": "Das ist der beste Film, ___ ich kenne.",
+      "options": [
+        "den",
+        "was",
+        "wo",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Тут є іменник *der Film*, тому звичайне відносне слово, Akkusativ до *kenne*: *den*. *was* було б правильним без іменника: *das Beste, was ich kenne*."
+    },
+    {
+      "id": "relative-was-wo-7",
+      "type": "choice",
+      "q": "Es gibt nichts, ___ er nicht essen kann.",
+      "options": [
+        "was",
+        "dass",
+        "wo",
+        "den"
+      ],
+      "answer": 0,
+      "why": "Після *nichts* — *was*, і воно тут додаток до *essen*. *dass* цієї ролі не має, а для *den* бракує іменника."
+    },
+    {
+      "id": "relative-was-wo-8",
+      "type": "choice",
+      "q": "Die Insel, ___ wir im Mai fliegen, liegt im Süden.",
+      "options": [
+        "wohin",
+        "wo",
+        "was",
+        "die"
+      ],
+      "answer": 0,
+      "why": "*Fliegen* — напрямок, «куди?», тому *wohin* (або *auf die*). *wo* відповідає на «де?», а сама *die* без прийменника не називає напрямку."
+    },
+    {
+      "id": "relative-was-wo-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Das, was du sagst, stimmt nicht.",
+        "Das, dass du sagst, stimmt nicht.",
+        "Das, was sagst du, stimmt nicht.",
+        "Das, was du sagst, nicht stimmt."
+      ],
+      "answer": 0,
+      "hint": "Те, що ти кажеш, неправда.",
+      "why": "«Те, що» — *das, was*; у підрядному дієслово *sagst* стоїть у кінці, а в головному *stimmt* іде одразу після коми."
+    },
+    {
+      "id": "relative-was-wo-10",
+      "type": "choice",
+      "q": "Lea hat die Prüfung bestanden, ___.",
+      "options": [
+        "was mich sehr freut",
+        "was freut mich sehr",
+        "das mich sehr freut",
+        "dass mich sehr freut"
+      ],
+      "answer": 0,
+      "hint": "Лея склала іспит, що мене дуже тішить.",
+      "why": "Коментар до всього речення починається з *was*, а дієслово стоїть у кінці: *was mich sehr freut*. *was freut mich* — порядок питання, *das* і *dass* не можуть стосуватися цілого речення."
+    },
+    {
+      "id": "relative-was-wo-11",
+      "type": "choice",
+      "q": "Was bedeutet „Wer zu spät kommt, muss warten“?",
+      "options": [
+        "Alle, die zu spät kommen, müssen warten.",
+        "Welche Person kommt zu spät?",
+        "Niemand muss warten.",
+        "Er kommt zu spät, weil er warten muss."
+      ],
+      "answer": 0,
+      "why": "*Wer …* тут не питання, а «хто…, той…»: ідеться про кожного, хто запізнився. На питання вказували б знак «?» і порядок *Wer kommt zu spät?*"
+    },
+    {
+      "id": "relative-was-wo-12",
+      "type": "choice",
+      "q": "Wir treffen uns dort, ___ wir letztes Mal waren.",
+      "options": [
+        "wo",
+        "was",
+        "in dem",
+        "wohin"
+      ],
+      "answer": 0,
+      "why": "Після *dort* місце передає *wo*: «там, де». *in dem* потребує іменника, а *wohin* — руху, але *waren* означає перебування."
+    },
+    {
+      "id": "relative-was-wo-13",
+      "type": "fill",
+      "q": "Ich habe leider etwas gesagt, ___ meine Freundin verletzt hat.",
+      "answer": [
+        "was",
+        "das"
+      ],
+      "hint": "(що)",
+      "why": "Після *etwas* зазвичай стоїть *was*. Форма *das* теж трапляється, але *dass* було б помилкою."
+    },
+    {
+      "id": "relative-was-wo-14",
+      "type": "fill",
+      "q": "Alles, ___ hier steht, ist wichtig.",
+      "answer": [
+        "was"
+      ],
+      "hint": "(що)",
+      "why": "Після *alles* — *was*. *das* стосувалося б іменника, а *dass* не може бути підметом до *steht*."
+    },
+    {
+      "id": "relative-was-wo-15",
+      "type": "fill",
+      "q": "Olena kommt aus Lwiw, ___ auch ihre Eltern wohnen.",
+      "answer": [
+        "wo"
+      ],
+      "hint": "(де)",
+      "why": "Після назви міста — лише *wo*, бо питання «де живуть?»."
+    },
+    {
+      "id": "relative-was-wo-16",
+      "type": "fill",
+      "q": "Die Lampe, ___ hier stand, ist kaputt.",
+      "answer": [
+        "die"
+      ],
+      "hint": "(що = яка)",
+      "why": "Перед комою іменник *die Lampe*, тому *die*, а не *was*, хоч українською можна сказати «що тут стояла»."
+    },
+    {
+      "id": "relative-was-wo-17",
+      "type": "fill",
+      "q": "Tom hat das ganze Wochenende gearbeitet, ___ ich nicht verstehe.",
+      "answer": [
+        "was"
+      ],
+      "hint": "(і цього я не розумію)",
+      "why": "Підрядне стосується всього речення (Том працював, і цього я не розумію), тому *was*."
+    },
+    {
+      "id": "relative-was-wo-18",
+      "type": "fill",
+      "q": "Das Wichtigste, ___ du brauchst, ist Zeit.",
+      "answer": [
+        "was"
+      ],
+      "hint": "(що)",
+      "why": "*Das Wichtigste* — найвищий ступінь без іменника, після нього *was*."
+    },
+    {
+      "id": "relative-was-wo-19",
+      "type": "fill",
+      "q": "Meinen Bruder trifft man überall, ___ gute Musik gespielt wird.",
+      "answer": [
+        "wo"
+      ],
+      "hint": "(де)",
+      "why": "Після *überall* — *wo*: «усюди, де»."
+    },
+    {
+      "id": "relative-was-wo-20",
+      "type": "fill",
+      "q": "___ Hilfe braucht, kann mich immer fragen.",
+      "answer": [
+        "Wer"
+      ],
+      "hint": "(хто)",
+      "why": "«Хто потребує допомоги, (той) може спитати» — *Wer …, (der) …*. Дієслово *braucht* стоїть у кінці підрядного."
+    },
+    {
+      "id": "relative-was-wo-21",
+      "type": "order",
+      "words": [
+        "Ist",
+        "das",
+        "alles",
+        "was",
+        "du",
+        "brauchst"
+      ],
+      "answer": [
+        "Ist das alles, was du brauchst"
+      ],
+      "hint": "Це все, що тобі потрібно?",
+      "why": "Після *alles* — *was*, а дієслово *brauchst* стоїть у кінці."
+    },
+    {
+      "id": "relative-was-wo-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "kommt",
+        "nicht",
+        "was",
+        "ich",
+        "schade",
+        "finde"
+      ],
+      "answer": [
+        "Er kommt nicht, was ich schade finde"
+      ],
+      "hint": "Він не прийде, і мені шкода.",
+      "why": "*was* стосується всього речення, тому стоїть після нього, а *finde* — у кінці."
+    },
+    {
+      "id": "relative-was-wo-23",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "ein",
+        "Café",
+        "wo",
+        "es",
+        "ruhig",
+        "ist"
+      ],
+      "answer": [
+        "Kennst du ein Café, wo es ruhig ist"
+      ],
+      "hint": "Ти знаєш кафе, де тихо?",
+      "why": "*wo* стоїть одразу після слова, що називає місце, дієслово *ist* — у кінці."
+    },
+    {
+      "id": "relative-was-wo-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "das",
+        "Beste",
+        "was",
+        "ich",
+        "je",
+        "gegessen",
+        "habe"
+      ],
+      "answer": [
+        "Das ist das Beste, was ich je gegessen habe"
+      ],
+      "hint": "Це найкраще, що я будь-коли їв.",
+      "why": "Після *das Beste* — *was*. У кінці підрядного спершу Partizip II, потім *habe*."
+    }
+  ]
+}
