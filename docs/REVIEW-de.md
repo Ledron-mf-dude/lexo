@@ -63,3 +63,28 @@
 - **umzug-nach-leipzig:** *von einem Dorf nach Leipzig gezogen* (*aus einem Dorf* звичніше).
 - **der-erste-arbeitstag:** *war nervös, weil er früher nur … gearbeitet hat* (строго — *hatte*, але це понад A2).
 - **karneval-in-koeln:** *Kamelle* і *Kölsch* пояснено в тексті.
+
+## B1: що показати носієві мови
+
+Подано як помилку або не згадано, хоча в мовленні трапляється:
+
+- **bringen-holen-mitnehmen:** *Ich habe dir aus Wien Schokolade mitgenommen* — помилка (очікується *mitgebracht*); на півдні й в Австрії *mitnehmen* так уживають.
+- **obwohl:** *trotzdem* як сполучник (*…, trotzdem es teuer ist*) — помилка; у розмовній і старішій мові трапляється.
+- **konjunktiv-ii-past, perfekt:** південні *ich wäre gestanden / gesessen* не згадано в базі.
+- **genitive-prepositions:** *trotz / während* + Dativ — розмовне.
+- **relative-was-wo:** *die Stadt, woher er kommt* — на межі; звичніше *aus der er kommt*.
+- **verbs-with-prepositions-more:** північне розмовне *Ich erinnere das* вважається помилкою.
+
+Формулювання й відповіді, які варто перевірити:
+
+- **obwohl:** *obwohl sie erst ein Jahr lernt* (стаття, вправа): природніше *erst seit einem Jahr*.
+- **adjectives-nouns-prepositions-23, -25:** не прийнято *Hast du vor großen Hunden Angst* і *Sei bitte zu den Nachbarn freundlich*; правило «група завжди після іменника» надто суворе для *Angst haben vor*.
+- **konjunktiv-ii-past-20:** *Dir hätte ich gern geholfen* не прийнято.
+- **participles-adjectives-24:** чи прийняти *Weck bitte nicht das schlafende Kind*.
+- **modal-particles-24:** з тих самих слів складається й *Ja, das ist eine tolle Idee*.
+- **waehrend-seitdem-bis-20:** *Warte, bis ich fertig bin, bitte* не прийнято.
+- **da-compounds-clauses:** «прийменник ніколи не стоїть перед *dass*» — надто загально (*ohne dass, statt dass*).
+- **aendern-wechseln-21:** пояснення каже, що *sich* стоїть одразу після дієслова, а прийнято й *Oft ändert das Wetter sich*.
+- **word-order-nicht-nachfeld-16:** у поясненні *schnell* названо прикметником (тут прислівник).
+- **modal-particles:** твердження в шарах, що *halt* раніше було південним, а *eben* більше пасує письму.
+- Розділи «Leicht verwechselt» німецького шару B1 написано наново: їх варто прочитати цілими.

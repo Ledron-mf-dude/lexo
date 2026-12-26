@@ -92,3 +92,32 @@
 - **las-fallas-de-valencia:** факти (15–19 березня, петарди о 14:00 на plaza del Ayuntamiento, фігура, яку рятують
   голосуванням) записано з пам'яті й не звірено з джерелом.
 - **el-tren-equivocado:** наступний поїзд із Сарагоси до Мадрида лише о 18:00 — умовність сюжету.
+
+## B1: що показати носієві мови
+
+Подано як помилку або не згадано, хоча в мовленні трапляється:
+
+- **passive (passive-2, passive-9):** *se escribió por una profesora*, *se inauguraron por el rey* — помилка; частина мовців приймає.
+- **verbs-prepositions-1:** *pienso sobre él* як неправильний варіант.
+- **subjuntivo-emotions, subjuntivo-opinion:** *me alegro que*, *no estoy seguro que* без *de* — розмовне.
+- **subjuntivo-opinion-3:** *Dudo que… estará* — неправильно за нормою.
+- **past-tenses-narration:** *Anoche estuve leyendo cuando de repente se fue la luz* позначено як помилку; серед виправлень є *porque me dormí*, яке змінює зміст.
+- **subjuntivo-forms:** як неправильну форму взято *pedamos*.
+- **infinitive-clauses:** «коли особи різні, *al* замінюють на *cuando*» — спрощення (*Al llegar Ana, cenamos* теж правильно).
+- **imperative-review-2:** *vayámonos* (формальне, рідкісне) не згадано.
+
+Відповіді, які варто перевірити:
+
+- **comparatives-extended-16:** *Tengo cada ___ menos tiempo* приймає лише *vez*; підходить і *día*.
+- **change-verbs-19:** *quiere ___ médica*: підходить і *ser*.
+- **por-para-extended-23, change-verbs-23, relative-prepositions-20, -21, tardar-durar-21:** не прийнято порядок слів з винесеним уперед членом речення (маркований, але можливий).
+
+Тексти для читання B1:
+
+- **el-movil-en-la-mesa:** *quizás en su casa la tele sea peor* (*su* — дім читачів); *al tercero, todos querrán hablar a la vez*.
+- **los-paseos-del-abuelo:** *todavía vamos por el año 1975*; *¿Ve como no era tan difícil?* (*como* без наголосу).
+- **busco-habitacion-en-valencia:** варіант *Que hubiera que pagar antes de ver la habitación* важкий для B1.
+- **ocho-dias-en-el-camino:** *Hay gente que sale… para ser los primeros* (узгодження за змістом); *es un gran descanso*.
+- **una-libreria-con-cien-duenos:** *Las paredes fueron pintadas por los alumnos* — навмисний газетний стиль.
+- Тест рівня: **past-tenses-narration-7** (*eran las once y ___ mucho frío*, неправильний варіант *hizo*).
+- Розділи «Fácil de confundir» іспанського шару B1 написано наново: їх варто прочитати цілими.
