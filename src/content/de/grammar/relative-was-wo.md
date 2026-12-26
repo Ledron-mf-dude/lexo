@@ -88,7 +88,7 @@ tags: [was, wo, wohin, woher, wer, alles was, etwas was, das was, Relativsatz, �
 3. Перед комою *das Beste, das Schönste* без іменника → *was*.
 4. Коментуєте все попереднє речення → *was*.
 5. Місце, питання «де?» → *wo* або *in dem / in der*; після назви міста чи країни — тільки *wo*.
-6. «Куди» → *wohin*, «звідки» → *woher*.
+6. Напрямок («куди?») → *wohin*, «звідки?» → *woher*.
 
 ## Пастки перекладу
 

@@ -571,13 +571,13 @@ function Prompt({ text, hint, children }: { text?: string; hint?: string; childr
                   &nbsp;
                 </span>
               ) : (
-                part
+                <RichText key={i} text={part} />
               ),
             )}
           </p>
         )}
         {children}
-        {hint && <p className="text-sm text-white/60">{hint}</p>}
+        {hint && <p className="text-sm text-white/60"><RichText text={hint} /></p>}
       </div>
     </div>
   )
@@ -614,7 +614,7 @@ function ChoiceQ({ q, outcome, onAnswer }: QProps<Extract<Question, { type: 'cho
             className={`glass flex items-center gap-3 rounded-2xl px-4 py-3 text-left transition-colors ${style(option, i)}`}
           >
             <span className="hidden w-4 shrink-0 text-xs text-white/50 md:block">{i + 1}</span>
-            <span>{option}</span>
+            <span><RichText text={option} /></span>
           </button>
         ))}
       </div>
