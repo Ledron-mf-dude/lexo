@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "modal-particles-more-1",
+      "type": "choice",
+      "q": "Mach dir keine Sorgen, das wird ___ klappen!",
+      "options": [
+        "schon",
+        "bloß",
+        "ruhig",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Заспокоєння — *schon*, часто разом із *werden*. *ruhig* дає дозвіл людині, *bloß* застерігає, а *denn* буває лише в питаннях."
+    },
+    {
+      "id": "modal-particles-more-2",
+      "type": "choice",
+      "q": "Komm morgen ___ nicht zu spät, der Chef ist sehr streng!",
+      "options": [
+        "bloß",
+        "ruhig",
+        "wohl",
+        "denn"
+      ],
+      "answer": 0,
+      "why": "Застереження в наказі — *bloß* (або *nur*). *ruhig* дозволяло б, *wohl* припускає, *denn* потребує питання."
+    },
+    {
+      "id": "modal-particles-more-3",
+      "type": "choice",
+      "q": "Störe ich? — Nein, nein, kommen Sie ___ herein!",
+      "options": [
+        "ruhig",
+        "wohl",
+        "denn",
+        "etwa"
+      ],
+      "answer": 0,
+      "why": "Дозвіл, «не соромтеся» — *ruhig*. *wohl* — для припущень, *denn* і *etwa* — для питань."
+    },
+    {
+      "id": "modal-particles-more-4",
+      "type": "choice",
+      "q": "Oh, danke für die Blumen! Das ist ___ nett von dir!",
+      "options": [
+        "aber",
+        "denn",
+        "ruhig",
+        "etwa"
+      ],
+      "answer": 0,
+      "why": "Приємний подив у вигуку — *aber*. Це не «але»: протиставлення тут немає. *denn* і *etwa* стоять у питаннях."
+    },
+    {
+      "id": "modal-particles-more-5",
+      "type": "choice",
+      "q": "Es ist schon neun. Ob er ___ noch kommt?",
+      "options": [
+        "wohl",
+        "ruhig",
+        "ja",
+        "halt"
+      ],
+      "answer": 0,
+      "why": "Роздуми вголос після *ob* — *wohl*: «цікаво, чи…». *ja* й *halt* стоять у твердженнях, *ruhig* — у дозволах."
+    },
+    {
+      "id": "modal-particles-more-6",
+      "type": "choice",
+      "q": "„Das stimmt schon, aber es ist teuer.“ Що додає schon?",
+      "options": [
+        "Згоду із застереженням: «воно-то так, але…»",
+        "Вказівку на час: «уже»",
+        "Нетерпіння: «ну ж бо, швидше»",
+        "Здивування: «ого»"
+      ],
+      "answer": 0,
+      "why": "*schon* перед *aber* каже: я погоджуюся, та маю заперечення. Про час («уже») тут не йдеться."
+    },
+    {
+      "id": "modal-particles-more-7",
+      "type": "choice",
+      "q": "„Wer weiß das schon?“ Що хоче сказати мовець?",
+      "options": [
+        "Цього, мабуть, ніхто не знає.",
+        "Дехто знає це вже давно.",
+        "Хочу знати, хто дізнався першим.",
+        "Скажіть мені це швидше!"
+      ],
+      "answer": 0,
+      "why": "Риторичне питання з часткою *schon* має на увазі відповідь «ніхто». Дослівне «вже» тут не працює."
+    },
+    {
+      "id": "modal-particles-more-8",
+      "type": "choice",
+      "q": "„Sag ihm das JA nicht!“ Як це звучить?",
+      "options": [
+        "Як суворе застереження",
+        "Як ввічливе прохання",
+        "Як згода",
+        "Як припущення"
+      ],
+      "answer": 0,
+      "why": "Наголошене *JA* в наказі — «не здумай!». Ненаголошене *ja* показує подив чи спільне знання, але не в наказі."
+    },
+    {
+      "id": "modal-particles-more-9",
+      "type": "choice",
+      "q": "У якому реченні „ruhig“ — частка?",
+      "options": [
+        "Du kannst mich ruhig auch abends anrufen.",
+        "Die Kinder sind heute sehr ruhig.",
+        "Trotz der Kritik blieb sie ruhig.",
+        "Er sprach langsam und ruhig."
+      ],
+      "answer": 0,
+      "why": "Тут *ruhig* дає дозвіл: «дзвони, не соромся». В інших реченнях воно означає «спокійний, спокійно»."
+    },
+    {
+      "id": "modal-particles-more-10",
+      "type": "choice",
+      "q": "У якому реченні „vielleicht“ показує подив?",
+      "options": [
+        "Das ist vielleicht ein Wetter!",
+        "Vielleicht regnet es morgen.",
+        "Er kommt vielleicht erst später.",
+        "Vielleicht hast du recht."
+      ],
+      "answer": 0,
+      "why": "Вигук «Ну й погода!» — частка подиву. В інших реченнях *vielleicht* — звичайне «можливо»."
+    },
+    {
+      "id": "modal-particles-more-11",
+      "type": "choice",
+      "q": "Mein Schlüssel ist weg! Was mache ich ___?",
+      "options": [
+        "bloß",
+        "ruhig",
+        "vielleicht",
+        "etwa"
+      ],
+      "answer": 0,
+      "why": "Тривога в питанні — *bloß* або *nur*: «що ж мені робити?». *ruhig* і *vielleicht* тут не показують тривоги, а *etwa* («невже») буває лише в питаннях без питального слова."
+    },
+    {
+      "id": "modal-particles-more-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Du kannst mich ruhig anrufen.",
+        "Ruhig du kannst mich anrufen.",
+        "Du ruhig kannst mich anrufen.",
+        "Du kannst anrufen mich ruhig."
+      ],
+      "answer": 0,
+      "hint": "Дзвони мені, не соромся.",
+      "why": "Частка стоїть у середині: після дієслова й займенника *mich*, перед інфінітивом."
+    },
+    {
+      "id": "modal-particles-more-13",
+      "type": "choice",
+      "q": "Де такі частки недоречні?",
+      "options": [
+        "в офіційному листі до установи",
+        "у розмові з друзями",
+        "у повідомленні братові",
+        "за вечерею в родині"
+      ],
+      "answer": 0,
+      "why": "Частки належать усному й особистому мовленню. В офіційному листі їх не пишуть."
+    },
+    {
+      "id": "modal-particles-more-14",
+      "type": "fill",
+      "q": "Keine Angst, du hast genug gelernt. Das schaffst du ___!",
+      "answer": [
+        "schon"
+      ],
+      "hint": "(заспокоєння; частка на sch-)",
+      "why": "Заспокоєння — *schon*: «та впораєшся»."
+    },
+    {
+      "id": "modal-particles-more-15",
+      "type": "fill",
+      "q": "Tom ist noch nicht da. Er steht ___ im Stau.",
+      "answer": [
+        "wohl"
+      ],
+      "hint": "(припущення; частка на w-)",
+      "why": "Припущення — *wohl*: «мабуть»."
+    },
+    {
+      "id": "modal-particles-more-16",
+      "type": "fill",
+      "q": "Fahr ___ nicht so schnell, die Straße ist glatt!",
+      "answer": [
+        "bloß",
+        "nur",
+        "ja"
+      ],
+      "hint": "(суворе застереження: «тільки не…», а не прохання)",
+      "why": "Застереження в наказі — *bloß* або *nur*, ще суворіше — наголошене *ja*."
+    },
+    {
+      "id": "modal-particles-more-17",
+      "type": "fill",
+      "q": "Nehmen Sie ___ noch ein Stück Kuchen, es ist genug da!",
+      "answer": [
+        "ruhig"
+      ],
+      "hint": "(дозвіл; частка на r-)",
+      "why": "Дозвіл — *ruhig*: «беріть, не соромтеся»."
+    },
+    {
+      "id": "modal-particles-more-18",
+      "type": "fill",
+      "q": "Du weißt es nicht? Dann frag doch ___ deinen Chef!",
+      "answer": [
+        "einfach"
+      ],
+      "hint": "(порада, «просто»; частка на ei-)",
+      "why": "Проста порада — *einfach*; разом із *doch* порядок такий: *doch einfach*."
+    },
+    {
+      "id": "modal-particles-more-19",
+      "type": "fill",
+      "q": "Hallo, Max! Du bist ___ groß geworden!",
+      "answer": [
+        "aber"
+      ],
+      "hint": "(подив; частка на a-)",
+      "why": "Подив у вигуку — *aber*: «ого, як ти виріс!»."
+    },
+    {
+      "id": "modal-particles-more-20",
+      "type": "fill",
+      "q": "Hätte ich doch ___ nichts gesagt!",
+      "answer": [
+        "bloß",
+        "nur"
+      ],
+      "hint": "(жаль: «якби ж»; частка після doch)",
+      "why": "Жаль про минуле — *doch bloß* або *doch nur* з Konjunktiv II."
+    },
+    {
+      "id": "modal-particles-more-21",
+      "type": "order",
+      "words": [
+        "Komm",
+        "bloß",
+        "nicht",
+        "zu",
+        "spät"
+      ],
+      "answer": [
+        "Komm bloß nicht zu spät"
+      ],
+      "hint": "Тільки не запізнися!",
+      "why": "Застереження: *bloß* після дієслова й перед *nicht*."
+    },
+    {
+      "id": "modal-particles-more-22",
+      "type": "order",
+      "words": [
+        "Das",
+        "wird",
+        "schon",
+        "klappen"
+      ],
+      "answer": [
+        "Das wird schon klappen"
+      ],
+      "hint": "Та вийде, не хвилюйся!",
+      "why": "*schon* стоїть після дієслова *wird*, перед інфінітивом."
+    },
+    {
+      "id": "modal-particles-more-23",
+      "type": "order",
+      "words": [
+        "Du",
+        "kannst",
+        "ruhig",
+        "das",
+        "Fenster",
+        "öffnen"
+      ],
+      "answer": [
+        "Du kannst ruhig das Fenster öffnen",
+        "Du kannst das Fenster ruhig öffnen",
+        "Das Fenster kannst du ruhig öffnen"
+      ],
+      "hint": "Відчиняй вікно, не соромся.",
+      "why": "*ruhig* дає дозвіл і стоїть у середині, перед або після відомого додатка."
+    },
+    {
+      "id": "modal-particles-more-24",
+      "type": "order",
+      "words": [
+        "Ob",
+        "sie",
+        "wohl",
+        "noch",
+        "kommt"
+      ],
+      "answer": [
+        "Ob sie wohl noch kommt"
+      ],
+      "hint": "Цікаво, чи вона ще прийде?",
+      "why": "Роздуми вголос: *ob* на початку, дієслово в кінці, *wohl* після підмета."
+    },
+    {
+      "id": "modal-particles-more-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "aber",
+        "eine",
+        "schöne",
+        "Wohnung"
+      ],
+      "answer": [
+        "Das ist aber eine schöne Wohnung"
+      ],
+      "hint": "Ой, яка гарна квартира! (подив, а не «але»)",
+      "why": "Частка подиву *aber* стоїть після дієслова. На початку *aber* було б сполучником «але»."
+    }
+  ]
+}

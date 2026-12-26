@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "word-order-emphasis-1",
+      "type": "choice",
+      "q": "Wo ist dein altes Fahrrad? — Ich habe ___ geschenkt.",
+      "options": [
+        "es einem Nachbarn",
+        "einem Nachbarn es",
+        "es einen Nachbarn",
+        "ein Nachbar es"
+      ],
+      "answer": 0,
+      "why": "Займенник *es* відомий і короткий, тому стоїть перед іменником; новина *einem Nachbarn* (кому? — Dativ) іде далі."
+    },
+    {
+      "id": "word-order-emphasis-2",
+      "type": "choice",
+      "q": "Книжка вже відома, новина — кому. Яке речення підходить?",
+      "options": [
+        "Ich habe das Buch einem Freund geschenkt.",
+        "Ich habe einem Freund ein Buch geschenkt.",
+        "Ich habe dem Freund ein Buch geschenkt.",
+        "Ein Freund hat mir das Buch geschenkt."
+      ],
+      "answer": 0,
+      "why": "Відоме *das Buch* стоїть раніше, нове *einem Freund* — далі. З *ein Buch* новиною була б книжка, а в *Ein Freund hat mir …* дарує вже друг."
+    },
+    {
+      "id": "word-order-emphasis-3",
+      "type": "choice",
+      "q": "Gestern hat ___ beim Sport verletzt.",
+      "options": [
+        "sich mein Bruder",
+        "sich er",
+        "sich meinen Bruder",
+        "sich ihn"
+      ],
+      "answer": 0,
+      "why": "*sich* може стояти перед підметом-іменником: *hat sich mein Bruder verletzt*. Якби підмет був займенником, він ішов би першим: *hat er sich*. *meinen Bruder* — Akkusativ, а потрібен підмет."
+    },
+    {
+      "id": "word-order-emphasis-4",
+      "type": "choice",
+      "q": "Er stand auf der Party allein da, weil ___ kannte.",
+      "options": [
+        "ihn niemand",
+        "ihn niemanden",
+        "niemand ihm",
+        "niemand er"
+      ],
+      "answer": 0,
+      "why": "Підмет — *niemand*, додаток — *ihn* (Akkusativ після *kennen*); займенник *ihn* іде наперед. Можна й *weil niemand ihn kannte*, але не з Dativ *ihm*."
+    },
+    {
+      "id": "word-order-emphasis-5",
+      "type": "choice",
+      "q": "Heute Morgen ___ beim Chef entschuldigt.",
+      "options": [
+        "hat er sich",
+        "hat sich er",
+        "er hat sich",
+        "sich hat er"
+      ],
+      "answer": 0,
+      "why": "Після *Heute Morgen* одразу дієслово. Підмет-займенник *er* завжди стоїть перед *sich*. *hat sich er* неможливе, а *er hat* ставить дієслово на третє місце."
+    },
+    {
+      "id": "word-order-emphasis-6",
+      "type": "choice",
+      "q": "Kennst du den Film und das Buch? — ___",
+      "options": [
+        "Den Film kenne ich, das Buch nicht.",
+        "Den Film ich kenne, das Buch nicht.",
+        "Der Film kenne ich, das Buch nicht.",
+        "Ich den Film kenne, das Buch nicht."
+      ],
+      "answer": 0,
+      "why": "Контраст ставимо на початок: *Den Film* — додаток в Akkusativ, далі дієслово, потім підмет. *Der Film* — Nominativ, а підмет тут *ich*."
+    },
+    {
+      "id": "word-order-emphasis-7",
+      "type": "choice",
+      "q": "Weißt du, dass Tom heiratet? — Ja, ___ weiß ich schon.",
+      "options": [
+        "das",
+        "es",
+        "ihn",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Додаток на першому місці — *das*. *es* як додаток там стояти не може: або *Das weiß ich*, або *Ich weiß es*."
+    },
+    {
+      "id": "word-order-emphasis-8",
+      "type": "choice",
+      "q": "Яке речення однозначно каже, що хтось прийшов, а хтось ні?",
+      "options": [
+        "Nicht alle sind gekommen.",
+        "Alle sind nicht gekommen.",
+        "Niemand ist gekommen.",
+        "Keiner ist gekommen."
+      ],
+      "answer": 0,
+      "why": "*nicht* перед *alle* заперечує саме «всі»: прийшли не всі. *Alle sind nicht gekommen* двозначне, а *niemand* і *keiner* — «ніхто»."
+    },
+    {
+      "id": "word-order-emphasis-9",
+      "type": "choice",
+      "q": "Da bist du ja! Ich habe ___ gewartet.",
+      "options": [
+        "lange auf dich",
+        "auf lange dich",
+        "lange dich auf",
+        "dich lange auf"
+      ],
+      "answer": 0,
+      "why": "Прийменниковий додаток *auf dich* не розриваємо, і стоїть він після обставини *lange*, перед *gewartet*."
+    },
+    {
+      "id": "word-order-emphasis-10",
+      "type": "choice",
+      "q": "На яке питання природно відповідає речення „Den Schlüssel habe ich einem Nachbarn gegeben“?",
+      "options": [
+        "Was hast du mit dem Schlüssel gemacht?",
+        "Was hast du dem Nachbarn gegeben?",
+        "Wer hat den Schlüssel verloren?",
+        "Wann hast du den Schlüssel bekommen?"
+      ],
+      "answer": 0,
+      "why": "На початку — відоме (*den Schlüssel*), у кінці — новина (*einem Nachbarn*). Якби питали, що отримав сусід, новиною був би ключ, і він стояв би далі."
+    },
+    {
+      "id": "word-order-emphasis-11",
+      "type": "choice",
+      "q": "Ich habe nicht ___ geschrieben, sondern seiner Kollegin.",
+      "options": [
+        "dem Chef",
+        "den Chef",
+        "der Chef",
+        "des Chefs"
+      ],
+      "answer": 0,
+      "why": "Обидві частини навколо *sondern* мають однаковий відмінок: *seiner Kollegin* — Dativ, отже й *dem Chef* (кому?)."
+    },
+    {
+      "id": "word-order-emphasis-12",
+      "type": "choice",
+      "q": "Köln kenne ich gut, aber ___ nur einen Tag.",
+      "options": [
+        "in Bonn war ich",
+        "in Bonn ich war",
+        "ich in Bonn war",
+        "war in Bonn ich"
+      ],
+      "answer": 0,
+      "why": "*aber* місця не займає, перше місце — *in Bonn* (контраст із Кельном), далі дієслово *war*, потім підмет."
+    },
+    {
+      "id": "word-order-emphasis-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Hat er es dir schon erzählt?",
+        "Hat es er dir schon erzählt?",
+        "Hat er dir schon es erzählt?",
+        "Hat dir er es schon erzählt?"
+      ],
+      "answer": 0,
+      "hint": "Він тобі це вже розповів?",
+      "why": "Порядок займенників: підмет *er* → Akkusativ *es* → Dativ *dir*, і лише потім *schon*."
+    },
+    {
+      "id": "word-order-emphasis-14",
+      "type": "fill",
+      "q": "Wo ist der Schlüssel? — Ich habe ___ dem Nachbarn gegeben.",
+      "answer": [
+        "ihn"
+      ],
+      "hint": "(особовий займенник замість der Schlüssel)",
+      "why": "*der Schlüssel* в Akkusativ — *ihn*. Займенник стоїть перед іменником *dem Nachbarn*."
+    },
+    {
+      "id": "word-order-emphasis-15",
+      "type": "fill",
+      "q": "Kommt Lea auch? — ___ weiß ich leider nicht.",
+      "answer": [
+        "Das"
+      ],
+      "hint": "(це)",
+      "why": "На першому місці додаток «це» — *das*. *Es* там неможливе: *Ich weiß es nicht*, але *Das weiß ich nicht*."
+    },
+    {
+      "id": "word-order-emphasis-16",
+      "type": "fill",
+      "q": "Gestern hat ___ meine Schwester beim Kochen verletzt.",
+      "answer": [
+        "sich"
+      ],
+      "hint": "(зворотний займенник: сестра поранилася)",
+      "why": "*sich verletzen* — «поранитися». *sich* стоїть перед підметом-іменником *meine Schwester*."
+    },
+    {
+      "id": "word-order-emphasis-17",
+      "type": "fill",
+      "q": "___ alle Kollegen waren dafür, nur drei von zehn.",
+      "answer": [
+        "Nicht"
+      ],
+      "hint": "(не)",
+      "why": "*nicht* просто перед *alle*: «не всі». Уточнення *nur drei von zehn* показує, що дехто все-таки був «за»."
+    },
+    {
+      "id": "word-order-emphasis-18",
+      "type": "fill",
+      "q": "Ich habe nicht Anna angerufen, ___ ihren Bruder.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "Після *nicht* + слово виправлення починається з *sondern* — «а»."
+    },
+    {
+      "id": "word-order-emphasis-19",
+      "type": "fill",
+      "q": "Den Vertrag habe ich schon unterschrieben, die Rechnung aber noch ___ bezahlt.",
+      "answer": [
+        "nicht"
+      ],
+      "hint": "(заперечення)",
+      "why": "Контраст на початку обох частин: *den Vertrag* — *die Rechnung*. *noch nicht* — «ще не», перед другою частиною дієслова."
+    },
+    {
+      "id": "word-order-emphasis-20",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hat",
+        "sich",
+        "dein",
+        "Bruder",
+        "gestern",
+        "nicht",
+        "gemeldet"
+      ],
+      "answer": [
+        "Warum hat sich dein Bruder gestern nicht gemeldet",
+        "Warum hat dein Bruder sich gestern nicht gemeldet"
+      ],
+      "hint": "Чому твій брат учора не озвався?",
+      "why": "*sich* стоїть перед підметом-іменником або одразу після нього, але перед часом *gestern*."
+    },
+    {
+      "id": "word-order-emphasis-21",
+      "type": "order",
+      "words": [
+        "Den",
+        "Film",
+        "kenne",
+        "ich",
+        "das",
+        "Buch",
+        "nicht"
+      ],
+      "answer": [
+        "Den Film kenne ich, das Buch nicht"
+      ],
+      "hint": "Фільм я знаю, а книжку — ні. (Почніть із фільму.)",
+      "why": "Контраст: *den Film* на першому місці, після нього одразу дієслово й підмет."
+    },
+    {
+      "id": "word-order-emphasis-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "war",
+        "traurig",
+        "weil",
+        "ihn",
+        "niemand",
+        "angerufen",
+        "hatte"
+      ],
+      "answer": [
+        "Er war traurig, weil ihn niemand angerufen hatte",
+        "Er war traurig, weil niemand ihn angerufen hatte",
+        "Weil ihn niemand angerufen hatte, war er traurig",
+        "Weil niemand ihn angerufen hatte, war er traurig"
+      ],
+      "hint": "Він був засмучений, бо йому ніхто не подзвонив.",
+      "why": "*ihn* тягнеться на початок підрядного, навіть перед підмет *niemand*; можна й після нього. Дієслово — у кінці підрядного."
+    },
+    {
+      "id": "word-order-emphasis-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "es",
+        "ihr",
+        "noch",
+        "nicht",
+        "gesagt"
+      ],
+      "answer": [
+        "Ich habe es ihr noch nicht gesagt",
+        "Ihr habe ich es noch nicht gesagt"
+      ],
+      "hint": "Я їй цього ще не сказав.",
+      "why": "Два займенники: спершу Akkusativ *es*, потім Dativ *ihr*. На початок для контрасту можна винести *ihr*, але не *es*."
+    },
+    {
+      "id": "word-order-emphasis-24",
+      "type": "order",
+      "words": [
+        "Haben",
+        "Sie",
+        "lange",
+        "auf",
+        "eine",
+        "Antwort",
+        "gewartet"
+      ],
+      "answer": [
+        "Haben Sie lange auf eine Antwort gewartet"
+      ],
+      "hint": "Ви довго чекали на відповідь?",
+      "why": "Прийменниковий додаток *auf eine Antwort* стоїть після *lange*, перед *gewartet*."
+    }
+  ]
+}

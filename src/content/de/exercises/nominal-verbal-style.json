@@ -1,0 +1,338 @@
+{
+  "questions": [
+    {
+      "id": "nominal-verbal-style-1",
+      "type": "choice",
+      "q": "___ des starken Regens wurde das Spiel abgesagt.",
+      "options": [
+        "Wegen",
+        "Weil",
+        "Obwohl",
+        "Nachdem"
+      ],
+      "answer": 0,
+      "why": "Далі лише іменник у Genitiv, тому прийменник *wegen*. *Weil, obwohl, nachdem* — сполучники, після них стоїть ціле речення: *Weil es stark regnete, …*"
+    },
+    {
+      "id": "nominal-verbal-style-2",
+      "type": "choice",
+      "q": "___ seine Kollegen ihm halfen, wurde er nicht rechtzeitig fertig.",
+      "options": [
+        "Obwohl",
+        "Trotz",
+        "Wegen",
+        "Bei"
+      ],
+      "answer": 0,
+      "why": "Далі підмет і дієслово, отже сполучник; допомога не дала результату — *obwohl*. З прийменником було б *Trotz der Hilfe seiner Kollegen …*"
+    },
+    {
+      "id": "nominal-verbal-style-3",
+      "type": "choice",
+      "q": "___ der Renovierung des Hauses zogen wir sofort ein.",
+      "options": [
+        "Nach",
+        "Nachdem",
+        "Danach",
+        "Weil"
+      ],
+      "answer": 0,
+      "why": "*Der Renovierung* — іменник у Dativ, тому прийменник *nach*. *Nachdem* потребує речення з дієсловом, *danach* стоїть саме, без іменника."
+    },
+    {
+      "id": "nominal-verbal-style-4",
+      "type": "choice",
+      "q": "___ das Haus renoviert worden war, zogen wir ein.",
+      "options": [
+        "Nachdem",
+        "Nach",
+        "Vor",
+        "Wegen"
+      ],
+      "answer": 0,
+      "why": "Тут ціле підрядне речення з *worden war* у кінці, тому *nachdem*. Решта — прийменники, після них стоїть іменник: *nach der Renovierung*."
+    },
+    {
+      "id": "nominal-verbal-style-5",
+      "type": "choice",
+      "q": "Оберіть речення з тим самим змістом: „Nach der Ankunft des Zuges stiegen alle aus.“",
+      "options": [
+        "Nachdem der Zug angekommen war, stiegen alle aus.",
+        "Bevor der Zug ankam, stiegen alle aus.",
+        "Obwohl der Zug angekommen war, stiegen alle aus.",
+        "Nachdem alle ausgestiegen waren, kam der Zug an."
+      ],
+      "answer": 0,
+      "why": "*Nach* + іменник = *nachdem* + речення. Головне речення в Präteritum, тому приїзд — у Plusquamperfekt: *angekommen war*. *Bevor* змінило б порядок подій."
+    },
+    {
+      "id": "nominal-verbal-style-6",
+      "type": "choice",
+      "q": "___ schlechtem Wetter findet das Fest in der Halle statt.",
+      "options": [
+        "Bei",
+        "Wenn",
+        "Falls",
+        "Um"
+      ],
+      "answer": 0,
+      "why": "Умова + іменник — *bei* + Dativ: *bei schlechtem Wetter*. *Wenn* і *falls* вводять речення: *Wenn das Wetter schlecht ist, …*"
+    },
+    {
+      "id": "nominal-verbal-style-7",
+      "type": "choice",
+      "q": "___ der Qualität testen wir jedes Produkt zweimal.",
+      "options": [
+        "Zur Verbesserung",
+        "Um Verbesserung",
+        "Um zu verbessern",
+        "Damit die Verbesserung"
+      ],
+      "answer": 0,
+      "why": "Мета + іменник — *zu* + Dativ: *zur Verbesserung* + Genitiv. *Um … zu* потребує інфінітива з додатком: *um die Qualität zu verbessern*."
+    },
+    {
+      "id": "nominal-verbal-style-8",
+      "type": "choice",
+      "q": "Durch ___ hat er sein Deutsch stark verbessert.",
+      "options": [
+        "tägliches Üben",
+        "er täglich übte",
+        "täglichem Üben",
+        "täglich üben"
+      ],
+      "answer": 0,
+      "why": "*Durch* + Akkusativ: *das Üben → tägliches Üben*. *Täglichem* — Dativ, а речення *er täglich übte* вимагало б *dadurch, dass*."
+    },
+    {
+      "id": "nominal-verbal-style-9",
+      "type": "choice",
+      "q": "Dadurch, ___ er jeden Tag übte, hat er sein Deutsch stark verbessert.",
+      "options": [
+        "dass",
+        "ob",
+        "wegen",
+        "nach"
+      ],
+      "answer": 0,
+      "why": "*Dadurch, dass* + речення відповідає *durch* + іменник. *Wegen* і *nach* — прийменники, *ob* вводить непряме питання."
+    },
+    {
+      "id": "nominal-verbal-style-10",
+      "type": "choice",
+      "q": "Яке речення пасує до повідомлення другові?",
+      "options": [
+        "Ich rufe dich an, sobald ich angekommen bin.",
+        "Nach meiner Ankunft erfolgt ein Anruf.",
+        "Die Mitteilung meiner Ankunft erfolgt telefonisch.",
+        "Bei Ankunft findet eine telefonische Mitteilung statt."
+      ],
+      "answer": 0,
+      "why": "У повідомленні другові природні дієслова: *anrufen, ankommen*. Решта речень граматично можливі, але звучать, як офіційний документ."
+    },
+    {
+      "id": "nominal-verbal-style-11",
+      "type": "choice",
+      "q": "Оберіть заголовок у Nominalstil.",
+      "options": [
+        "Weiterer Anstieg der Mieten in Berlin",
+        "In Berlin steigen die Mieten weiter",
+        "Warum die Mieten in Berlin steigen",
+        "Mieten in Berlin werden wieder teurer"
+      ],
+      "answer": 0,
+      "why": "*Steigen* стало іменником *der Anstieg*, прислівник *weiter* — прикметником *weiterer*, підмет — Genitiv *der Mieten*. В інших заголовках є відмінюване дієслово."
+    },
+    {
+      "id": "nominal-verbal-style-12",
+      "type": "choice",
+      "q": "Vor ___ des Vertrags sollten Sie alles genau lesen.",
+      "options": [
+        "dem Unterschreiben",
+        "das Unterschreiben",
+        "Sie unterschreiben",
+        "unterschreiben"
+      ],
+      "answer": 0,
+      "why": "*Vor* у значенні часу + Dativ: *vor dem Unterschreiben*. *Das* — Akkusativ, а з дієсловом потрібне *bevor*: *bevor Sie den Vertrag unterschreiben*."
+    },
+    {
+      "id": "nominal-verbal-style-13",
+      "type": "choice",
+      "q": "Während ___ durfte niemand den Raum verlassen.",
+      "options": [
+        "der Prüfung",
+        "die Prüfung",
+        "des Prüfung",
+        "wir die Prüfung"
+      ],
+      "answer": 0,
+      "why": "Прийменник *während* + Genitiv: *die Prüfung → der Prüfung*. Як сполучник *während* потребувало б цілого речення з дієсловом: *während wir die Prüfung schrieben*."
+    },
+    {
+      "id": "nominal-verbal-style-14",
+      "type": "choice",
+      "q": "Seit ___ nach Wien sehe ich sie nur noch selten.",
+      "options": [
+        "ihrem Umzug",
+        "ihren Umzug",
+        "ihr Umzug",
+        "umgezogen"
+      ],
+      "answer": 0,
+      "why": "*Seit* + Dativ: *der Umzug → ihrem Umzug*. Реченням це було б *seitdem sie nach Wien umgezogen ist*."
+    },
+    {
+      "id": "nominal-verbal-style-15",
+      "type": "fill",
+      "q": "Trotz ___ (seine Krankheit) ging er jeden Tag zur Arbeit.",
+      "answer": [
+        "seiner Krankheit"
+      ],
+      "why": "*Trotz* + Genitiv, жіночий рід: *seiner Krankheit*. Відповідник із реченням: *Obwohl er krank war, …*"
+    },
+    {
+      "id": "nominal-verbal-style-16",
+      "type": "fill",
+      "q": "Trotz seiner Krankheit ging er zur Arbeit. = Obwohl er krank ___, ging er zur Arbeit.",
+      "answer": [
+        "war"
+      ],
+      "hint": "(sein)",
+      "why": "Іменник не показує часу, його підказує головне речення: *ging* — Präteritum, отже *war*."
+    },
+    {
+      "id": "nominal-verbal-style-17",
+      "type": "fill",
+      "q": "Nach dem Abendessen sahen wir einen Film. = ___ wir zu Abend gegessen hatten, sahen wir einen Film.",
+      "answer": [
+        "Nachdem"
+      ],
+      "hint": "(після того як)",
+      "why": "*Nach* + іменник → *nachdem* + речення. Plusquamperfekt *gegessen hatten* показує, що вечеря була раніше."
+    },
+    {
+      "id": "nominal-verbal-style-18",
+      "type": "fill",
+      "q": "Vor ___ (meine Abreise) rufe ich dich noch einmal an.",
+      "answer": [
+        "meiner Abreise"
+      ],
+      "why": "*Vor* у значенні часу + Dativ: *meine Abreise → meiner Abreise*. Реченням: *Bevor ich abreise, …*"
+    },
+    {
+      "id": "nominal-verbal-style-19",
+      "type": "fill",
+      "q": "Nach dem Bau der Brücke gab es weniger Staus. = Nachdem die Brücke gebaut worden ___, gab es weniger Staus.",
+      "answer": [
+        "war"
+      ],
+      "why": "Виконавця не названо, тому пасив, а після *nachdem* при *gab* — Plusquamperfekt: *gebaut worden war*."
+    },
+    {
+      "id": "nominal-verbal-style-20",
+      "type": "fill",
+      "q": "Beim ___ (öffnen) der Tür hörte sie ein Geräusch.",
+      "answer": [
+        "Öffnen"
+      ],
+      "why": "*Als sie die Tür öffnete* → *beim Öffnen der Tür*: інфінітив стає іменником середнього роду, *bei dem = beim*."
+    },
+    {
+      "id": "nominal-verbal-style-21",
+      "type": "fill",
+      "q": "Zum Sparen von Energie machen wir das Licht aus. = Wir machen das Licht aus, um Energie ___ (sparen).",
+      "answer": [
+        "zu sparen"
+      ],
+      "why": "*Zu* + іменник відповідає *um … zu* + інфінітив: *um Energie zu sparen*."
+    },
+    {
+      "id": "nominal-verbal-style-22",
+      "type": "fill",
+      "q": "Aufgrund ___ (der Anstieg) der Preise sparen viele Familien.",
+      "answer": [
+        "des Anstiegs",
+        "des Anstieges"
+      ],
+      "why": "*Weil die Preise steigen* → *aufgrund des Anstiegs der Preise*: після *aufgrund* — Genitiv з *-s*."
+    },
+    {
+      "id": "nominal-verbal-style-23",
+      "type": "order",
+      "words": [
+        "Wegen",
+        "des",
+        "Streiks",
+        "fahren",
+        "keine",
+        "Züge"
+      ],
+      "answer": [
+        "Wegen des Streiks fahren keine Züge"
+      ],
+      "hint": "Через страйк потяги не їздять.",
+      "why": "*Wegen* + Genitiv займає перше місце, далі одразу дієслово *fahren*. Реченням це було б *weil gestreikt wird*."
+    },
+    {
+      "id": "nominal-verbal-style-24",
+      "type": "order",
+      "words": [
+        "Nach",
+        "seiner",
+        "Ankunft",
+        "rief",
+        "er",
+        "uns",
+        "sofort",
+        "an"
+      ],
+      "answer": [
+        "Nach seiner Ankunft rief er uns sofort an",
+        "Er rief uns nach seiner Ankunft sofort an",
+        "Er rief uns sofort nach seiner Ankunft an",
+        "Sofort nach seiner Ankunft rief er uns an"
+      ],
+      "hint": "Після приїзду він одразу нам подзвонив.",
+      "why": "*Nach* + Dativ: *seiner Ankunft*. Група з прийменником займає одне місце, далі йде дієслово, *an* — у кінці."
+    },
+    {
+      "id": "nominal-verbal-style-25",
+      "type": "order",
+      "words": [
+        "Nachdem",
+        "er",
+        "angekommen",
+        "war",
+        "rief",
+        "er",
+        "uns",
+        "an"
+      ],
+      "answer": [
+        "Nachdem er angekommen war, rief er uns an",
+        "Er rief uns an, nachdem er angekommen war"
+      ],
+      "hint": "Після того як він приїхав, він нам подзвонив.",
+      "why": "Після *nachdem* дієслово стоїть у кінці: *angekommen war*. Підрядне на першому місці, тому далі *rief er*."
+    },
+    {
+      "id": "nominal-verbal-style-26",
+      "type": "order",
+      "words": [
+        "Was",
+        "hast",
+        "du",
+        "nach",
+        "dem",
+        "Abitur",
+        "gemacht"
+      ],
+      "answer": [
+        "Was hast du nach dem Abitur gemacht"
+      ],
+      "hint": "Що ти робив після закінчення школи?",
+      "why": "*Nach dem Abitur* — коротка сполука з прийменником, звична й у розмові. Partizip II стоїть у кінці."
+    }
+  ]
+}

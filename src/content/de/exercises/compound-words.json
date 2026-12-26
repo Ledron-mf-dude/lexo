@@ -1,0 +1,311 @@
+{
+  "questions": [
+    {
+      "id": "compound-words-1",
+      "type": "choice",
+      "q": "___ Haustür war die ganze Nacht offen.",
+      "options": [
+        "Die",
+        "Der",
+        "Das",
+        "Den"
+      ],
+      "answer": 0,
+      "why": "Рід дає останнє слово: *die Tür* → *die Haustür*. *Das* підказує перше слово *das Haus*, але воно рід не визначає."
+    },
+    {
+      "id": "compound-words-2",
+      "type": "choice",
+      "q": "Яке слово визначає рід слова „Krankenversicherungskarte“?",
+      "options": [
+        "die Karte",
+        "die Versicherung",
+        "der Kranke",
+        "das Krankenhaus"
+      ],
+      "answer": 0,
+      "why": "Складне слово читаємо з кінця: останнє *die Karte* каже, що це картка, і дає артикль *die*. *Versicherung* і *Kranke* лише уточнюють, яка саме."
+    },
+    {
+      "id": "compound-words-3",
+      "type": "choice",
+      "q": "Was ist ein „Glasfenster“?",
+      "options": [
+        "ein Fenster aus Glas",
+        "Glas für Fenster",
+        "ein Glas auf dem Fenster",
+        "ein Schrank für Gläser"
+      ],
+      "answer": 0,
+      "why": "Головне слово — останнє: *das Fenster*, отже, це вікно. Скло для вікон — навпаки, *das Fensterglas*."
+    },
+    {
+      "id": "compound-words-4",
+      "type": "choice",
+      "q": "Das deutsche ___ ist ziemlich kompliziert.",
+      "options": [
+        "Gesundheitssystem",
+        "Gesundheitsystem",
+        "Gesundheitensystem",
+        "Gesundheit System"
+      ],
+      "answer": 0,
+      "why": "Після *-heit* завжди стоїть *-s-*, а далі *System* зі своєю *s*: *Gesundheitssystem*. В одному *s* бракує з'єднання, а окремо складні слова не пишемо."
+    },
+    {
+      "id": "compound-words-5",
+      "type": "choice",
+      "q": "Neben der ___ hängt ein kleines Schild mit unserem Namen.",
+      "options": [
+        "Wohnungstür",
+        "Wohnungtür",
+        "Wohnungentür",
+        "Wohnungs Tür"
+      ],
+      "answer": 0,
+      "why": "Після *-ung* потрібне *-s-*: *Wohnungstür*, і все пишемо разом. *-en-* після *-ung* не буває."
+    },
+    {
+      "id": "compound-words-6",
+      "type": "choice",
+      "q": "Die neue Fabrik schafft zweihundert ___.",
+      "options": [
+        "Arbeitsplätze",
+        "Arbeitplätze",
+        "Arbeitsplatze",
+        "Arbeitenplätze"
+      ],
+      "answer": 0,
+      "why": "*Arbeit* + *-s-* + *Platz*; множина — від останнього слова: *der Platz, die Plätze*. Форми *Platze* в множині немає."
+    },
+    {
+      "id": "compound-words-7",
+      "type": "choice",
+      "q": "Dieses Bier enthält überhaupt keinen Alkohol. Es ist ___.",
+      "options": [
+        "alkoholfrei",
+        "alkoholarm",
+        "alkoholreich",
+        "alkoholvoll"
+      ],
+      "answer": 0,
+      "why": "*-frei* — «зовсім немає». *alkoholarm* означало б «мало алкоголю», *alkoholreich* — «багато», а *alkoholvoll* немає."
+    },
+    {
+      "id": "compound-words-8",
+      "type": "choice",
+      "q": "Der Joghurt enthält nur sehr wenig Fett. Er ist ___.",
+      "options": [
+        "fettarm",
+        "fettfrei",
+        "fettreich",
+        "fettvoll"
+      ],
+      "answer": 0,
+      "why": "*-arm* — «мало». *fettfrei* сказало б, що жиру немає зовсім, *fettreich* — що його багато."
+    },
+    {
+      "id": "compound-words-9",
+      "type": "choice",
+      "q": "Er hat im März seine Stelle verloren und ist seitdem ___.",
+      "options": [
+        "arbeitslos",
+        "arbeitlos",
+        "arbeitsreich",
+        "arbeitsfrei"
+      ],
+      "answer": 0,
+      "why": "«Без роботи» про людину — *arbeitslos*, зі з'єднувальним *-s-*. *arbeitsreich* — «повний роботи» (про день), *arbeitsfrei* — «вихідний» (теж про день)."
+    },
+    {
+      "id": "compound-words-10",
+      "type": "choice",
+      "q": "Wir haben lange über die ___ der Digitalisierung diskutiert.",
+      "options": [
+        "Vor- und Nachteile",
+        "Vor und Nachteile",
+        "Vor- und -nachteile",
+        "Vor und -nachteile"
+      ],
+      "answer": 0,
+      "why": "Спільну частину *-teile* у першому слові замінює дефіс: *Vor-*. Друге слово пишемо повністю й з великої: *Nachteile*."
+    },
+    {
+      "id": "compound-words-11",
+      "type": "choice",
+      "q": "Das Museum in der Altstadt ist wirklich ___.",
+      "options": [
+        "sehenswert",
+        "sehenwert",
+        "sehensvoll",
+        "sehenfähig"
+      ],
+      "answer": 0,
+      "why": "«Варто побачити» — *sehenswert*, з *-s-* після *sehen*. *-voll* («сповнений») і *-fähig* («здатний») тут не підходять."
+    },
+    {
+      "id": "compound-words-12",
+      "type": "choice",
+      "q": "Як німецькою «мовний курс»?",
+      "options": [
+        "der Sprachkurs",
+        "der Kurs der Sprache",
+        "die Sprachkurs",
+        "der Kurssprache"
+      ],
+      "answer": 0,
+      "why": "Вид курсу називає складне слово, рід — від *der Kurs*. *die* підказує перше слово *die Sprache*, а Genitiv тут не вживають. У *Kurssprache* головним була б мова."
+    },
+    {
+      "id": "compound-words-13",
+      "type": "choice",
+      "q": "Das schaffen wir nie in einer Stunde. Das ist ___!",
+      "options": [
+        "unmöglich",
+        "möglichlos",
+        "inmöglich",
+        "möglichfrei"
+      ],
+      "answer": 0,
+      "why": "Протилежне до прикметника *möglich* дає *un-*: *unmöglich*. *-los* і *-frei* додаємо до іменників, а не до прикметників."
+    },
+    {
+      "id": "compound-words-14",
+      "type": "fill",
+      "q": "Das Baby schläft schon in seinem neuen ___.",
+      "answer": [
+        "Kinderzimmer"
+      ],
+      "hint": "(das Kind + das Zimmer → одне слово)",
+      "why": "*das Kind* + *-er-* + *das Zimmer* → *das Kinderzimmer*. *-er-* тут не означає, що дітей багато."
+    },
+    {
+      "id": "compound-words-15",
+      "type": "fill",
+      "q": "Ich fahre jeden Tag mit der ___ zur Arbeit.",
+      "answer": [
+        "Straßenbahn"
+      ],
+      "hint": "(die Straße + die Bahn → одне слово)",
+      "why": "*die Straße* + *-n-* + *die Bahn* → *die Straßenbahn* — трамвай."
+    },
+    {
+      "id": "compound-words-16",
+      "type": "fill",
+      "q": "Im ___ saßen schon zehn Patienten.",
+      "answer": [
+        "Wartezimmer"
+      ],
+      "hint": "(warten + das Zimmer → одне слово)",
+      "why": "Від дієслова беремо основу, тут з *-e-*: *Wartezimmer*. Інфінітивне *-n* зникає."
+    },
+    {
+      "id": "compound-words-17",
+      "type": "fill",
+      "q": "Der Eintritt kostet nichts, er ist ___.",
+      "answer": [
+        "kostenlos"
+      ],
+      "hint": "(die Kosten + «без» → прикметник на -los)",
+      "why": "*die Kosten* + *-los* («без») → *kostenlos* — безкоштовний. Прикметник пишемо з малої."
+    },
+    {
+      "id": "compound-words-18",
+      "type": "fill",
+      "q": "Fahrräder machen keine Abgase und sind sehr ___.",
+      "answer": [
+        "umweltfreundlich"
+      ],
+      "hint": "(die Umwelt + freundlich → одне слово)",
+      "why": "*die Umwelt* + *freundlich* → одне слово з малої літери: *umweltfreundlich*, бо головна частина — прикметник."
+    },
+    {
+      "id": "compound-words-19",
+      "type": "fill",
+      "q": "Viele Kunden beschwerten sich, weil sie mit dem Service ___ waren.",
+      "answer": [
+        "unzufrieden"
+      ],
+      "hint": "(протилежне до zufrieden, одне слово)",
+      "why": "*un-* робить протилежне значення: *zufrieden* → *unzufrieden* — незадоволений."
+    },
+    {
+      "id": "compound-words-20",
+      "type": "fill",
+      "q": "___ neue Arbeitsplatz gefällt mir besser als der alte.",
+      "answer": [
+        "Der"
+      ],
+      "hint": "(означений артикль)",
+      "why": "Рід визначає *der Platz*, а не *die Arbeit*: *der Arbeitsplatz*. На це вказує й *der alte*."
+    },
+    {
+      "id": "compound-words-21",
+      "type": "order",
+      "words": [
+        "Die",
+        "Wohnungstür",
+        "war",
+        "nicht",
+        "abgeschlossen"
+      ],
+      "answer": [
+        "Die Wohnungstür war nicht abgeschlossen"
+      ],
+      "hint": "Двері квартири не були замкнені.",
+      "why": "*die Wohnungstür*: рід від *die Tür*, *-s-* після *-ung*. *nicht* стоїть перед *abgeschlossen*."
+    },
+    {
+      "id": "compound-words-22",
+      "type": "order",
+      "words": [
+        "Welche",
+        "Vor-",
+        "und",
+        "Nachteile",
+        "hat",
+        "dieser",
+        "Arbeitsplatz"
+      ],
+      "answer": [
+        "Welche Vor- und Nachteile hat dieser Arbeitsplatz"
+      ],
+      "hint": "Які переваги й недоліки має це робоче місце?",
+      "why": "*Vor-* з дефісом замінює *Vorteile*. *Welche Vor- und Nachteile* — одна частина речення, після неї дієслово."
+    },
+    {
+      "id": "compound-words-23",
+      "type": "order",
+      "words": [
+        "Haben",
+        "Sie",
+        "auch",
+        "alkoholfreies",
+        "Bier"
+      ],
+      "answer": [
+        "Haben Sie auch alkoholfreies Bier"
+      ],
+      "hint": "У вас є й безалкогольне пиво?",
+      "why": "*alkoholfrei* — звичайний прикметник, тому має закінчення: *das Bier* → *alkoholfreies Bier*."
+    },
+    {
+      "id": "compound-words-24",
+      "type": "order",
+      "words": [
+        "Suchen",
+        "Sie",
+        "eine",
+        "preiswerte",
+        "Wohnung",
+        "mit",
+        "Kinderzimmer"
+      ],
+      "answer": [
+        "Suchen Sie eine preiswerte Wohnung mit Kinderzimmer"
+      ],
+      "hint": "Ви шукаєте недорогу квартиру з дитячою кімнатою?",
+      "why": "Загальне питання починається з дієслова. *preiswert* отримує закінчення перед іменником: *eine preiswerte Wohnung*."
+    }
+  ]
+}

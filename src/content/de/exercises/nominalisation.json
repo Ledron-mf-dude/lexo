@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "nominalisation-1",
+      "type": "choice",
+      "q": "___ der Technik geht immer schneller.",
+      "options": [
+        "Die Entwicklung",
+        "Der Entwicklung",
+        "Das Entwicklung",
+        "Den Entwicklung"
+      ],
+      "answer": 0,
+      "why": "Усі іменники на *-ung* жіночого роду: *die Entwicklung*. Українське «розвиток» — чоловічого роду, звідси помилка *der*."
+    },
+    {
+      "id": "nominalisation-2",
+      "type": "choice",
+      "q": "___ der Preise macht vielen Familien Sorgen.",
+      "options": [
+        "Der Anstieg",
+        "Die Steigung",
+        "Die Ansteigung",
+        "Das Anstieg"
+      ],
+      "answer": 0,
+      "why": "До *steigen* належить *der Anstieg*. *Die Steigung* — нахил дороги, а слова *Ansteigung* у значенні «зростання» немає."
+    },
+    {
+      "id": "nominalisation-3",
+      "type": "choice",
+      "q": "Die Stadt wächst schnell. — Das ___ Wachstum der Stadt bringt Probleme.",
+      "options": [
+        "schnelle",
+        "schnell",
+        "schnelles",
+        "schnellen"
+      ],
+      "answer": 0,
+      "why": "Прислівник *schnell* біля іменника стає прикметником із закінченням: після *das* в Nominativ — *schnelle*."
+    },
+    {
+      "id": "nominalisation-4",
+      "type": "choice",
+      "q": "Tom kommt um acht Uhr an. Wir warten auf ___.",
+      "options": [
+        "seine Ankunft",
+        "seine Ankommung",
+        "sein Ankunft",
+        "er Ankunft"
+      ],
+      "answer": 0,
+      "why": "*Ankommen → die Ankunft*, а займенник *er* стає присвійним словом: *seine Ankunft* (жіночий рід). Слова *Ankommung* немає."
+    },
+    {
+      "id": "nominalisation-5",
+      "type": "choice",
+      "q": "Die Entdeckung Amerikas ___ Kolumbus veränderte die Welt.",
+      "options": [
+        "durch",
+        "für",
+        "an",
+        "aus"
+      ],
+      "answer": 0,
+      "why": "Біля іменника виконавця вводить *durch* + Akkusativ. Додаток уже стоїть у Genitiv (*Amerikas*), тому діяча треба позначити окремо."
+    },
+    {
+      "id": "nominalisation-6",
+      "type": "choice",
+      "q": "Die Teilnahme ___ Kurs ist kostenlos.",
+      "options": [
+        "am",
+        "im",
+        "zum",
+        "des"
+      ],
+      "answer": 0,
+      "why": "*Teilnehmen an* → *die Teilnahme an*: прийменник лишається, *an dem = am*. *Im* — буквальний переклад українського «у»."
+    },
+    {
+      "id": "nominalisation-7",
+      "type": "choice",
+      "q": "Anna hat sich entschieden. ___ war richtig.",
+      "options": [
+        "Ihre Entscheidung",
+        "Ihre Sich-Entscheidung",
+        "Ihr Entscheidung",
+        "Ihre Entscheid"
+      ],
+      "answer": 0,
+      "why": "Біля іменника *sich* зникає: *sich entscheiden → die Entscheidung*. Слово жіночого роду, тому *ihre*."
+    },
+    {
+      "id": "nominalisation-8",
+      "type": "choice",
+      "q": "Die Lösung ___ hat zwei Tage gedauert.",
+      "options": [
+        "des Problems",
+        "das Problem",
+        "dem Problem",
+        "den Problemen"
+      ],
+      "answer": 0,
+      "why": "Прямий додаток дієслова (*das Problem lösen*) біля іменника стоїть у Genitiv: *die Lösung des Problems*. Akkusativ після іменника неможливий."
+    },
+    {
+      "id": "nominalisation-9",
+      "type": "choice",
+      "q": "Ich bin den Kollegen für ihre ___ sehr dankbar.",
+      "options": [
+        "Freundlichkeit",
+        "Freundlichheit",
+        "Freundlichung",
+        "Freundlich"
+      ],
+      "answer": 0,
+      "why": "Після *-lich* завжди *-keit*: *freundlich → die Freundlichkeit*. *-heit* додають до простих прикметників: *frei → Freiheit*."
+    },
+    {
+      "id": "nominalisation-10",
+      "type": "choice",
+      "q": "In meinem neuen Beruf habe ich viel ___.",
+      "options": [
+        "Freiheit",
+        "Freikeit",
+        "Freiung",
+        "Freie"
+      ],
+      "answer": 0,
+      "why": "*Frei → die Freiheit*. *-keit* буває після *-ig, -lich, -bar, -sam*, а *-ung* додають до дієслів."
+    },
+    {
+      "id": "nominalisation-11",
+      "type": "choice",
+      "q": "___ auf dem Handy ist nicht gut für die Augen.",
+      "options": [
+        "Das Lesen",
+        "Die Lesen",
+        "Der Lesen",
+        "Die Lesung"
+      ],
+      "answer": 0,
+      "why": "Інфінітив як іменник завжди середнього роду: *das Lesen*. *Die Lesung* — публічне читання, наприклад зустріч з автором."
+    },
+    {
+      "id": "nominalisation-12",
+      "type": "choice",
+      "q": "Оберіть правильне перетворення: „Die Firma verkauft das Haus.“",
+      "options": [
+        "der Verkauf des Hauses durch die Firma",
+        "die Verkaufung des Hauses durch die Firma",
+        "der Verkauf das Haus durch die Firma",
+        "der Verkauf durch des Hauses die Firma"
+      ],
+      "answer": 0,
+      "why": "*Verkaufen → der Verkauf*, додаток — у Genitiv (*des Hauses*), виконавець — із *durch* + Akkusativ. Akkusativ *das Haus* біля іменника стояти не може."
+    },
+    {
+      "id": "nominalisation-13",
+      "type": "choice",
+      "q": "Nach langer ___ hat sie den Schlüssel endlich gefunden.",
+      "options": [
+        "Suche",
+        "Suchung",
+        "Suchen",
+        "Such"
+      ],
+      "answer": 0,
+      "why": "*Suchen → die Suche*. Закінчення *langer* показує Dativ жіночого роду; з *das Suchen* було б *nach langem Suchen*."
+    },
+    {
+      "id": "nominalisation-14",
+      "type": "fill",
+      "q": "___ Besuch bei den Großeltern war sehr schön.",
+      "answer": [
+        "Der"
+      ],
+      "hint": "(означений артикль)",
+      "why": "*Besuchen → der Besuch*: іменники, що складаються лише з кореня, здебільшого чоловічого роду."
+    },
+    {
+      "id": "nominalisation-15",
+      "type": "fill",
+      "q": "Die ___ (abfahren) des Zuges ist um 9.15 Uhr.",
+      "answer": [
+        "Abfahrt"
+      ],
+      "hint": "(іменник)",
+      "why": "*Abfahren → die Abfahrt*, з *-t*, як і *fahren → die Fahrt*. *-ung* тут не буває."
+    },
+    {
+      "id": "nominalisation-16",
+      "type": "fill",
+      "q": "Ich danke Ihnen herzlich für Ihre ___ (helfen).",
+      "answer": [
+        "Hilfe"
+      ],
+      "hint": "(іменник)",
+      "why": "*Helfen → die Hilfe*, зі зміною голосної."
+    },
+    {
+      "id": "nominalisation-17",
+      "type": "fill",
+      "q": "Die Kinder spielen laut. — Das ___ (laut) Spielen stört die Nachbarn.",
+      "answer": [
+        "laute"
+      ],
+      "why": "Прислівник *laut* стає прикметником: *das laute Spielen*. Після *das* в Nominativ закінчення *-e*."
+    },
+    {
+      "id": "nominalisation-18",
+      "type": "fill",
+      "q": "Der ___ (beginnen) des Konzerts ist um 20 Uhr.",
+      "answer": [
+        "Beginn"
+      ],
+      "hint": "(іменник)",
+      "why": "*Beginnen → der Beginn*: лише корінь, чоловічий рід."
+    },
+    {
+      "id": "nominalisation-19",
+      "type": "fill",
+      "q": "Leider gibt es keine andere ___ (möglich).",
+      "answer": [
+        "Möglichkeit"
+      ],
+      "hint": "(іменник)",
+      "why": "*Möglich → die Möglichkeit*: після *-lich* — суфікс *-keit*."
+    },
+    {
+      "id": "nominalisation-20",
+      "type": "fill",
+      "q": "Die Renovierung ___ (das Haus) hat ein Jahr gedauert.",
+      "answer": [
+        "des Hauses"
+      ],
+      "hint": "(Genitiv)",
+      "why": "Прямий додаток (*das Haus renovieren*) стає Genitiv: *des Hauses*, з *-es* на іменнику."
+    },
+    {
+      "id": "nominalisation-21",
+      "type": "fill",
+      "q": "Für den ___ (verlieren) des Schlüssels müssen Sie fünfzig Euro zahlen.",
+      "answer": [
+        "Verlust"
+      ],
+      "hint": "(іменник)",
+      "why": "*Verlieren → der Verlust*. Іменника на *-ung* від цього дієслова немає."
+    },
+    {
+      "id": "nominalisation-22",
+      "type": "fill",
+      "q": "Sie nimmt an einer Konferenz teil. — Ihre Teilnahme ___ der Konferenz ist wichtig.",
+      "answer": [
+        "an"
+      ],
+      "hint": "(прийменник)",
+      "why": "Прийменник дієслова зберігається: *teilnehmen an* → *die Teilnahme an* + Dativ."
+    },
+    {
+      "id": "nominalisation-23",
+      "type": "order",
+      "words": [
+        "Der",
+        "Anstieg",
+        "der",
+        "Preise",
+        "überrascht",
+        "niemanden"
+      ],
+      "answer": [
+        "Der Anstieg der Preise überrascht niemanden",
+        "Niemanden überrascht der Anstieg der Preise"
+      ],
+      "hint": "Зростання цін нікого не дивує.",
+      "why": "Підмет речення *Die Preise steigen* стоїть біля іменника в Genitiv: *der Anstieg der Preise*. Дієслово — на другому місці."
+    },
+    {
+      "id": "nominalisation-24",
+      "type": "order",
+      "words": [
+        "Wann",
+        "beginnt",
+        "die",
+        "Renovierung",
+        "des",
+        "Hauses"
+      ],
+      "answer": [
+        "Wann beginnt die Renovierung des Hauses"
+      ],
+      "hint": "Коли почнеться ремонт будинку?",
+      "why": "*Des Hauses* — Genitiv одразу після *die Renovierung*."
+    },
+    {
+      "id": "nominalisation-25",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "von",
+        "seiner",
+        "Entscheidung",
+        "gehört"
+      ],
+      "answer": [
+        "Hast du von seiner Entscheidung gehört"
+      ],
+      "hint": "Ти чув про його рішення?",
+      "why": "*Er entscheidet sich → seine Entscheidung*: *sich* зникає, займенник стає присвійним. Після *von* — Dativ: *seiner*."
+    },
+    {
+      "id": "nominalisation-26",
+      "type": "order",
+      "words": [
+        "Vielen",
+        "Dank",
+        "für",
+        "Ihre",
+        "schnelle",
+        "Antwort"
+      ],
+      "answer": [
+        "Vielen Dank für Ihre schnelle Antwort"
+      ],
+      "hint": "Щиро дякую за вашу швидку відповідь.",
+      "why": "*Sie haben schnell geantwortet → Ihre schnelle Antwort*: прислівник став прикметником із закінченням *-e*."
+    }
+  ]
+}

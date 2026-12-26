@@ -1,0 +1,336 @@
+{
+  "questions": [
+    {
+      "id": "function-verb-phrases-1",
+      "type": "choice",
+      "q": "Unser Auto ist kaputt, deshalb ___ uns die Firma heute einen Wagen zur Verfügung.",
+      "options": [
+        "stellt",
+        "steht",
+        "kommt",
+        "bringt"
+      ],
+      "answer": 0,
+      "why": "Фірма діє, є додаток *einen Wagen*: *zur Verfügung stellen* — надати. *Stehen* описує стан і додатка не має."
+    },
+    {
+      "id": "function-verb-phrases-2",
+      "type": "choice",
+      "q": "Während des Kurses ___ Ihnen unsere Bibliothek zur Verfügung.",
+      "options": [
+        "steht",
+        "stellt",
+        "kommt",
+        "geht"
+      ],
+      "answer": 0,
+      "why": "Стан без додатка: бібліотека у вашому розпорядженні, отже *zur Verfügung stehen*. *Stellt* потребувало б ще й того, що надають."
+    },
+    {
+      "id": "function-verb-phrases-3",
+      "type": "choice",
+      "q": "Ein Umzug kommt für uns zurzeit nicht ___.",
+      "options": [
+        "infrage",
+        "in die Frage",
+        "zur Frage",
+        "in der Frage"
+      ],
+      "answer": 0,
+      "why": "*Infrage kommen* (або *in Frage kommen*) — бути можливим. Артикля в цій сполуці немає."
+    },
+    {
+      "id": "function-verb-phrases-4",
+      "type": "choice",
+      "q": "Das neue Gesetz ___ am 1. Januar in Kraft.",
+      "options": [
+        "tritt",
+        "geht",
+        "nimmt",
+        "kommt"
+      ],
+      "answer": 0,
+      "why": "«Набути чинності» — *in Kraft treten*: *es tritt*. *Kommen* з *in Kraft* не вживають."
+    },
+    {
+      "id": "function-verb-phrases-5",
+      "type": "choice",
+      "q": "Der Chef ___ seine Mitarbeiter ständig unter Druck.",
+      "options": [
+        "setzt",
+        "steht",
+        "gerät",
+        "stellt"
+      ],
+      "answer": 0,
+      "why": "Начальник тисне на когось, є додаток *seine Mitarbeiter*: *unter Druck setzen*. *Stehen* — стан, *geraten* — початок стану без додатка."
+    },
+    {
+      "id": "function-verb-phrases-6",
+      "type": "choice",
+      "q": "Vor den Prüfungen ___ viele Studierende unter großem Druck.",
+      "options": [
+        "stehen",
+        "setzen",
+        "stellen",
+        "bringen"
+      ],
+      "answer": 0,
+      "why": "Стан без додатка: *unter Druck stehen*. *Setzen, stellen, bringen* потребують додатка."
+    },
+    {
+      "id": "function-verb-phrases-7",
+      "type": "choice",
+      "q": "Das ist viel zu gefährlich. Das kommt ___ infrage!",
+      "options": [
+        "nicht",
+        "kein",
+        "keine",
+        "nichts"
+      ],
+      "answer": 0,
+      "why": "*Infrage* — частина дієслівної сполуки, а не іменник з артиклем, тому заперечуємо *nicht*, а не *kein*."
+    },
+    {
+      "id": "function-verb-phrases-8",
+      "type": "choice",
+      "q": "Bei dem Unfall kamen zwei Menschen ___ Leben.",
+      "options": [
+        "ums",
+        "zum",
+        "am",
+        "vom"
+      ],
+      "answer": 0,
+      "why": "«Загинути» — *ums Leben kommen*, злита форма *um das* стала. Інші прийменники цього значення не дають."
+    },
+    {
+      "id": "function-verb-phrases-9",
+      "type": "choice",
+      "q": "Alle Kunden können die Beratung kostenlos in ___ nehmen.",
+      "options": [
+        "Anspruch",
+        "Verfügung",
+        "Ausdruck",
+        "Kraft"
+      ],
+      "answer": 0,
+      "why": "«Скористатися» — *in Anspruch nehmen*. *Verfügung* поєднується з *zur … stehen / stellen*, *Kraft* — з *in … treten*."
+    },
+    {
+      "id": "function-verb-phrases-10",
+      "type": "choice",
+      "q": "Dieses Thema muss in der Sitzung endlich zur ___ kommen.",
+      "options": [
+        "Sprache",
+        "Kraft",
+        "Druck",
+        "Betrieb"
+      ],
+      "answer": 0,
+      "why": "*Zur Sprache kommen* — тему порушують, про неї говорять. Решта іменників має інші прийменники: *in Kraft, unter Druck, in Betrieb*."
+    },
+    {
+      "id": "function-verb-phrases-11",
+      "type": "choice",
+      "q": "In seinem Brief ___ er seine Freude zum Ausdruck.",
+      "options": [
+        "bringt",
+        "kommt",
+        "geht",
+        "steht"
+      ],
+      "answer": 0,
+      "why": "Він висловлює радість, є додаток *seine Freude*: *zum Ausdruck bringen*. *Kommen* — без виконавця: *Seine Freude kommt zum Ausdruck*."
+    },
+    {
+      "id": "function-verb-phrases-12",
+      "type": "choice",
+      "q": "Das Fahrrad ist kaputt, aber mein Vater ___ es wieder in Ordnung.",
+      "options": [
+        "bringt",
+        "kommt",
+        "geht",
+        "gerät"
+      ],
+      "answer": 0,
+      "why": "«Полагодити» — *in Ordnung bringen* + Akkusativ. *Kommen, gehen, geraten* додатка *es* не мають."
+    },
+    {
+      "id": "function-verb-phrases-13",
+      "type": "choice",
+      "q": "Nach zwei schönen Wochen ___ der Urlaub leider zu Ende.",
+      "options": [
+        "ging",
+        "brachte",
+        "stand",
+        "trat"
+      ],
+      "answer": 0,
+      "why": "«Закінчуватися» — *zu Ende gehen*. *Bringen* означало б, що хтось щось довів до кінця, і потребує додатка."
+    },
+    {
+      "id": "function-verb-phrases-14",
+      "type": "choice",
+      "q": "Was bedeutet „Die Firma ist unter Druck geraten“?",
+      "options": [
+        "Die Firma hat jetzt Probleme, vorher war das nicht so.",
+        "Die Firma macht anderen Firmen Druck.",
+        "Die Firma hat ihre Probleme gelöst.",
+        "Die Firma stand schon immer unter Druck."
+      ],
+      "answer": 0,
+      "why": "*Geraten* показує початок стану: раніше тиску не було. Тиснути на інших — *unter Druck setzen*."
+    },
+    {
+      "id": "function-verb-phrases-15",
+      "type": "fill",
+      "q": "Der Raum steht Ihnen ab neun Uhr ___ Verfügung.",
+      "answer": [
+        "zur"
+      ],
+      "why": "Сполука має сталу злиту форму: *zu der = zur Verfügung*. Без артикля *zu Verfügung* — помилка."
+    },
+    {
+      "id": "function-verb-phrases-16",
+      "type": "fill",
+      "q": "Ich nehme Bezug ___ Ihre E-Mail vom 5. Mai.",
+      "answer": [
+        "auf"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Bezug nehmen auf* + Akkusativ — посилатися на щось; типовий початок ділового листа."
+    },
+    {
+      "id": "function-verb-phrases-17",
+      "type": "fill",
+      "q": "Die neue Anlage wurde letzte Woche ___ Betrieb genommen.",
+      "answer": [
+        "in"
+      ],
+      "hint": "(її запустили; прийменник)",
+      "why": "*In Betrieb nehmen* — запустити, без артикля. Стан — *in Betrieb sein*."
+    },
+    {
+      "id": "function-verb-phrases-18",
+      "type": "fill",
+      "q": "Das Gesetz ist im März in Kraft ___ (treten).",
+      "answer": [
+        "getreten"
+      ],
+      "why": "*Treten → getreten*, Perfekt із *sein*, бо стан змінився."
+    },
+    {
+      "id": "function-verb-phrases-19",
+      "type": "fill",
+      "q": "Bisher hat niemand das Ergebnis infrage ___ (stellen).",
+      "answer": [
+        "gestellt"
+      ],
+      "why": "*Infrage stellen* + Akkusativ — ставити під сумнів: *stellen → gestellt*. З *kommen* сполука означала б «бути можливим»."
+    },
+    {
+      "id": "function-verb-phrases-20",
+      "type": "fill",
+      "q": "Wir müssen das Projekt bis Freitag zu Ende ___.",
+      "answer": [
+        "bringen",
+        "führen"
+      ],
+      "hint": "(bringen чи gehen?)",
+      "why": "*Das Projekt* — додаток, ми доводимо його до кінця: *zu Ende bringen* (або *führen*). *Gehen* додатка не має."
+    },
+    {
+      "id": "function-verb-phrases-21",
+      "type": "fill",
+      "q": "In dem Film ___ die Angst der Menschen gut zum Ausdruck.",
+      "answer": [
+        "kommt"
+      ],
+      "hint": "(kommen чи bringen? Präsens)",
+      "why": "Страх виявляється, виконавця й додатка немає: *zum Ausdruck kommen*. *Bringt* потребувало б додатка."
+    },
+    {
+      "id": "function-verb-phrases-22",
+      "type": "fill",
+      "q": "Der Computer steht heute leider ___ zur Verfügung.",
+      "answer": [
+        "nicht"
+      ],
+      "hint": "(заперечення)",
+      "why": "Перед сполукою з прийменником стоїть *nicht*, а не *kein*."
+    },
+    {
+      "id": "function-verb-phrases-23",
+      "type": "order",
+      "words": [
+        "Das",
+        "kommt",
+        "für",
+        "mich",
+        "nicht",
+        "infrage"
+      ],
+      "answer": [
+        "Das kommt für mich nicht infrage",
+        "Für mich kommt das nicht infrage"
+      ],
+      "hint": "Це для мене неможливо.",
+      "why": "*Nicht* стоїть перед *infrage*, а *infrage* — у самому кінці."
+    },
+    {
+      "id": "function-verb-phrases-24",
+      "type": "order",
+      "words": [
+        "Wann",
+        "tritt",
+        "das",
+        "Gesetz",
+        "in",
+        "Kraft"
+      ],
+      "answer": [
+        "Wann tritt das Gesetz in Kraft"
+      ],
+      "hint": "Коли закон набуде чинності?",
+      "why": "*In Kraft treten*: дієслово — на другому місці, *in Kraft* — у кінці, без артикля."
+    },
+    {
+      "id": "function-verb-phrases-25",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "dein",
+        "Auto",
+        "zur",
+        "Verfügung",
+        "stellen"
+      ],
+      "answer": [
+        "Kannst du mir dein Auto zur Verfügung stellen"
+      ],
+      "hint": "Можеш надати мені свою машину?",
+      "why": "Є додаток *dein Auto*, тому *stellen*. Сполука *zur Verfügung* стоїть перед інфінітивом."
+    },
+    {
+      "id": "function-verb-phrases-26",
+      "type": "order",
+      "words": [
+        "Viele",
+        "Menschen",
+        "stehen",
+        "heute",
+        "unter",
+        "Druck"
+      ],
+      "answer": [
+        "Viele Menschen stehen heute unter Druck",
+        "Heute stehen viele Menschen unter Druck"
+      ],
+      "hint": "Багато людей сьогодні живе під тиском.",
+      "why": "*Unter Druck stehen* — стан; *unter Druck* без артикля стоїть у кінці."
+    }
+  ]
+}

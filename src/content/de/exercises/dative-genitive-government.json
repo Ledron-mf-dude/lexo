@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "dative-genitive-government-1",
+      "type": "choice",
+      "q": "Warum widersprichst du ___ immer?",
+      "options": [
+        "mir",
+        "mich",
+        "mit mir",
+        "gegen mich"
+      ],
+      "answer": 0,
+      "why": "*Widersprechen* — як «суперечити кому»: Dativ без прийменника, *mir*. *gegen* уже закладене в префіксі *wider-*."
+    },
+    {
+      "id": "dative-genitive-government-2",
+      "type": "choice",
+      "q": "Ich stimme ___ in diesem Punkt zu.",
+      "options": [
+        "dir",
+        "dich",
+        "mit dir",
+        "an dich"
+      ],
+      "answer": 0,
+      "why": "*Zustimmen* + Dativ: *dir*. Українське «погоджуюся з тобою» підказує *mit*, але тут його немає."
+    },
+    {
+      "id": "dative-genitive-government-3",
+      "type": "choice",
+      "q": "___ endlich gelungen, eine Wohnung zu finden.",
+      "options": [
+        "Es ist mir",
+        "Ich bin",
+        "Es hat mir",
+        "Es ist mich"
+      ],
+      "answer": 0,
+      "why": "«Мені вдалося»: людина в Dativ, Perfekt із *sein* — *Es ist mir gelungen*. *Ich* не може бути підметом до *gelingen*."
+    },
+    {
+      "id": "dative-genitive-government-4",
+      "type": "choice",
+      "q": "Gestern ___ ich im Park meiner alten Lehrerin begegnet.",
+      "options": [
+        "bin",
+        "habe",
+        "hatte",
+        "werde"
+      ],
+      "answer": 0,
+      "why": "*Begegnen* утворює Perfekt із *sein*, хоч *treffen* має *haben*: *Ich bin ihr begegnet*, але *Ich habe sie getroffen*."
+    },
+    {
+      "id": "dative-genitive-government-5",
+      "type": "choice",
+      "q": "Dein Name fällt ___ gerade nicht ein.",
+      "options": [
+        "mir",
+        "mich",
+        "ich",
+        "an mich"
+      ],
+      "answer": 0,
+      "why": "*Einfallen*: ім'я (підмет) спадає на думку мені — Dativ *mir*. Akkusativ *mich* тут неможливий."
+    },
+    {
+      "id": "dative-genitive-government-6",
+      "type": "choice",
+      "q": "Das Gespräch war ___ sehr peinlich.",
+      "options": [
+        "ihm",
+        "ihn",
+        "er",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "*Peinlich* — прикметник із Dativ: «йому ніяково» — *ihm*. Підмет у реченні — *das Gespräch*, тому *er* зайве."
+    },
+    {
+      "id": "dative-genitive-government-7",
+      "type": "choice",
+      "q": "Ich bin ___ für die Hilfe sehr dankbar.",
+      "options": [
+        "meinen Nachbarn",
+        "meine Nachbarn",
+        "mit meinen Nachbarn",
+        "auf meine Nachbarn"
+      ],
+      "answer": 0,
+      "why": "*Dankbar* + людина в Dativ («вдячний кому»): множина *meinen Nachbarn*. Прийменник *für* називає лише причину подяки."
+    },
+    {
+      "id": "dative-genitive-government-8",
+      "type": "choice",
+      "q": "Das Museum ist auf jeden Fall ___ wert.",
+      "options": [
+        "einen Besuch",
+        "einem Besuch",
+        "ein Besuch",
+        "einer Besuch"
+      ],
+      "answer": 0,
+      "why": "Перед *wert* міра чи ціна стоїть в Akkusativ: *einen Besuch wert* — «варто відвідати». Dativ тут не вживають."
+    },
+    {
+      "id": "dative-genitive-government-9",
+      "type": "choice",
+      "q": "Bist du dir ___ bewusst?",
+      "options": [
+        "der Gefahr",
+        "die Gefahr",
+        "den Gefahr",
+        "von der Gefahr"
+      ],
+      "answer": 0,
+      "why": "*Sich einer Sache bewusst sein* вимагає Genitiv: *die Gefahr* → *der Gefahr*. Прийменник *von* тут зайвий, а Akkusativ *die Gefahr* підказує українське «усвідомлювати небезпеку»."
+    },
+    {
+      "id": "dative-genitive-government-10",
+      "type": "choice",
+      "q": "Was bedeutet „Diese Frage bedarf einer Antwort“?",
+      "options": [
+        "Man braucht eine Antwort auf diese Frage.",
+        "Es gibt schon eine Antwort auf diese Frage.",
+        "Man darf diese Frage nicht beantworten.",
+        "Es gibt keine Antwort auf diese Frage."
+      ],
+      "answer": 0,
+      "why": "Книжне *bedürfen* + Genitiv означає «потребувати» (*brauchen*). З *dürfen* воно лише схоже на вигляд."
+    },
+    {
+      "id": "dative-genitive-government-11",
+      "type": "choice",
+      "q": "Nach dem Unfall war er lange ___ Hilfe angewiesen.",
+      "options": [
+        "auf",
+        "an",
+        "von",
+        "für"
+      ],
+      "answer": 0,
+      "why": "*Angewiesen auf* + Akkusativ — «потребувати, залежати від». Українське «від» підказує *von*, але воно поєднується з *abhängig*."
+    },
+    {
+      "id": "dative-genitive-government-12",
+      "type": "choice",
+      "q": "Hast du ___ schon gefragt?",
+      "options": [
+        "deinen Chef",
+        "deinem Chef",
+        "deines Chefs",
+        "zu deinem Chef"
+      ],
+      "answer": 0,
+      "why": "*Fragen* має Akkusativ, хоч відповідаємо ми «кому»: *Ich frage den Chef*, але *Ich antworte dem Chef*."
+    },
+    {
+      "id": "dative-genitive-government-13",
+      "type": "choice",
+      "q": "Mir ist ___, dass Lea heute sehr still war.",
+      "options": [
+        "aufgefallen",
+        "auffallen",
+        "gefallen",
+        "aufgefallt"
+      ],
+      "answer": 0,
+      "why": "*Auffallen* («впадати в око») має Partizip II *aufgefallen* і Perfekt із *sein*. *gefallen* без *auf-* не означає «помітити», а форми *aufgefallt* немає."
+    },
+    {
+      "id": "dative-genitive-government-14",
+      "type": "fill",
+      "q": "Ich vertraue ___ (mein) Arzt.",
+      "answer": [
+        "meinem"
+      ],
+      "why": "*Vertrauen* — «довіряти кому»: Dativ, чоловічий рід *meinem Arzt*."
+    },
+    {
+      "id": "dative-genitive-government-15",
+      "type": "fill",
+      "q": "Rauchen schadet ___ (die) Gesundheit.",
+      "answer": [
+        "der"
+      ],
+      "why": "*Schaden* — «шкодити чому»: Dativ жіночого роду *der Gesundheit*."
+    },
+    {
+      "id": "dative-genitive-government-16",
+      "type": "fill",
+      "q": "Wir gratulieren ___ (du) herzlich zur neuen Stelle!",
+      "answer": [
+        "dir"
+      ],
+      "why": "*Gratulieren* вимагає Dativ, хоч українською «вітаємо тебе»: *dir*."
+    },
+    {
+      "id": "dative-genitive-government-17",
+      "type": "fill",
+      "q": "Ist ___ (du) schon aufgefallen, dass der Laden geschlossen hat?",
+      "answer": [
+        "dir"
+      ],
+      "why": "«Чи впало тобі в око»: людина в Dativ — *dir*, а підмет — ціле речення з *dass*."
+    },
+    {
+      "id": "dative-genitive-government-18",
+      "type": "fill",
+      "q": "Der Autofahrer konnte ___ (der) Radfahrer gerade noch ausweichen.",
+      "answer": [
+        "dem"
+      ],
+      "why": "*Ausweichen* + Dativ: *dem Radfahrer*. Українське «від» окремо не перекладаємо."
+    },
+    {
+      "id": "dative-genitive-government-19",
+      "type": "fill",
+      "q": "Der Flur ist nur ___ (ein) Meter breit.",
+      "answer": [
+        "einen"
+      ],
+      "why": "Міра перед *breit* стоїть в Akkusativ: *der Meter* → *einen Meter breit*."
+    },
+    {
+      "id": "dative-genitive-government-20",
+      "type": "fill",
+      "q": "Ich bin mir ___ (das) Problems bewusst.",
+      "answer": [
+        "des"
+      ],
+      "why": "*Sich bewusst sein* вимагає Genitiv: *das Problem* → *des Problems*. На Genitiv вказує і закінчення *-s*."
+    },
+    {
+      "id": "dative-genitive-government-21",
+      "type": "fill",
+      "q": "Welche Musik du hörst, ist ___ (ich) egal.",
+      "answer": [
+        "mir"
+      ],
+      "why": "*Egal* — прикметник із Dativ: «мені байдуже» — *mir egal*."
+    },
+    {
+      "id": "dative-genitive-government-22",
+      "type": "order",
+      "words": [
+        "Mir",
+        "ist",
+        "aufgefallen",
+        "dass",
+        "sie",
+        "traurig",
+        "war"
+      ],
+      "answer": [
+        "Mir ist aufgefallen, dass sie traurig war"
+      ],
+      "hint": "Я помітив, що вона була сумна.",
+      "why": "Людина в Dativ на першому місці, Perfekt із *sein*; у підрядному з *dass* дієслово в кінці."
+    },
+    {
+      "id": "dative-genitive-government-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "ist",
+        "uns",
+        "gelungen",
+        "den Fehler",
+        "zu finden"
+      ],
+      "answer": [
+        "Es ist uns gelungen, den Fehler zu finden",
+        "Uns ist es gelungen, den Fehler zu finden"
+      ],
+      "hint": "Нам вдалося знайти помилку.",
+      "why": "*Gelingen*: «нам» — Dativ *uns*, підмет — *es*, а зміст розкриває група із *zu*."
+    },
+    {
+      "id": "dative-genitive-government-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "mir",
+        "wirklich",
+        "peinlich"
+      ],
+      "answer": [
+        "Das ist mir wirklich peinlich",
+        "Mir ist das wirklich peinlich"
+      ],
+      "hint": "Мені справді ніяково через це.",
+      "why": "*Peinlich* + Dativ *mir*. Займенник стоїть перед прикметником, *wirklich* — безпосередньо біля *peinlich*."
+    },
+    {
+      "id": "dative-genitive-government-25",
+      "type": "order",
+      "words": [
+        "In diesem Punkt",
+        "muss ich",
+        "dir",
+        "widersprechen"
+      ],
+      "answer": [
+        "In diesem Punkt muss ich dir widersprechen",
+        "Dir muss ich in diesem Punkt widersprechen"
+      ],
+      "hint": "У цьому питанні я мушу тобі заперечити.",
+      "why": "*Widersprechen* + Dativ *dir*, інфінітив після *muss* — у кінці."
+    },
+    {
+      "id": "dative-genitive-government-26",
+      "type": "order",
+      "words": [
+        "Ich bin",
+        "meinen Eltern",
+        "sehr",
+        "dankbar"
+      ],
+      "answer": [
+        "Ich bin meinen Eltern sehr dankbar"
+      ],
+      "hint": "Я дуже вдячний своїм батькам.",
+      "why": "*Dankbar* + Dativ множини *meinen Eltern*; додаток стоїть перед прикметником."
+    }
+  ]
+}

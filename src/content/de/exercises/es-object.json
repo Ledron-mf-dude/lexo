@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "id": "es-object-1",
+      "type": "choice",
+      "q": "Viele Eltern finden ___ wichtig, dass die Schule moderner wird.",
+      "options": [
+        "es",
+        "er",
+        "ihn",
+        "ihm"
+      ],
+      "answer": 0,
+      "why": "Оцінка *wichtig finden*, а зміст — після коми, тому місце додатка займає *es*. *ihn* указувало б на людину чи річ, а не на речення з *dass*."
+    },
+    {
+      "id": "es-object-2",
+      "type": "choice",
+      "q": "Ich halte es ___ falsch, jetzt aufzugeben.",
+      "options": [
+        "für",
+        "als",
+        "an",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "Модель *es für … halten* — «вважати (чимось)». *als* підказує українське «як», але з *halten* потрібне *für*."
+    },
+    {
+      "id": "es-object-3",
+      "type": "choice",
+      "q": "Dass du mitkommst, ___.",
+      "options": [
+        "finde ich gut",
+        "finde ich es gut",
+        "ich finde gut",
+        "ich finde es gut"
+      ],
+      "answer": 0,
+      "why": "Підрядне вже стоїть першим, тому *es* зникає, а дієслово йде одразу після коми."
+    },
+    {
+      "id": "es-object-4",
+      "type": "choice",
+      "q": "Ich ___, dass sie die Stelle bekommt.",
+      "options": [
+        "hoffe",
+        "hoffe es",
+        "schaffe",
+        "halte es"
+      ],
+      "answer": 0,
+      "why": "Після *hoffen* перед *dass* вказівник *es* не ставимо. *schaffen* потребує *es* і власної дії, а *halten* — *für* + прикметник."
+    },
+    {
+      "id": "es-object-5",
+      "type": "choice",
+      "q": "Ich muss sofort los, ich habe ___ eilig.",
+      "options": [
+        "es",
+        "mich",
+        "sich",
+        "ihn"
+      ],
+      "answer": 0,
+      "why": "Сталий вираз *es eilig haben* — «поспішати». *mich* і *sich* підказує *sich beeilen* («поспішати, квапитися»), але тут зворотного займенника немає."
+    },
+    {
+      "id": "es-object-6",
+      "type": "choice",
+      "q": "Kommen Sie herein und machen Sie ___ bequem!",
+      "options": [
+        "es sich",
+        "sich",
+        "es",
+        "es Sie"
+      ],
+      "answer": 0,
+      "why": "*es sich bequem machen* потребує і *es*, і *sich*. Саме *sich* без *es* — найчастіша помилка."
+    },
+    {
+      "id": "es-object-7",
+      "type": "choice",
+      "q": "Lukas ist Vegetarier, und seine Frau ist ___ auch.",
+      "options": [
+        "es",
+        "er",
+        "sie",
+        "ihn"
+      ],
+      "answer": 0,
+      "why": "*es* заступає слово *Vegetarier* з першої частини; рід і число не важливі. *sie* означало б саму дружину."
+    },
+    {
+      "id": "es-object-8",
+      "type": "choice",
+      "q": "Tom zieht nach Hamburg? ___ habe ich nicht gewusst!",
+      "options": [
+        "Das",
+        "Es",
+        "Er",
+        "Ihn"
+      ],
+      "answer": 0,
+      "why": "«Цього» на першому місці — *das*. Додаток *es* там не стоїть: можна лише *Ich habe es nicht gewusst*."
+    },
+    {
+      "id": "es-object-9",
+      "type": "choice",
+      "q": "In vielen Krankenhäusern fehlt es ___ Personal.",
+      "options": [
+        "an",
+        "von",
+        "für",
+        "um"
+      ],
+      "answer": 0,
+      "why": "*es fehlt an* + Dativ — «бракує». Українською прийменника немає, німецькою він обов'язковий."
+    },
+    {
+      "id": "es-object-10",
+      "type": "choice",
+      "q": "Der Streit dauert schon zu lange. Jetzt gilt ___, eine Lösung zu finden.",
+      "options": [
+        "es",
+        "er",
+        "man",
+        "sich"
+      ],
+      "answer": 0,
+      "why": "Письмовий вираз *es gilt, … zu* — «треба». *es* лишається й після *jetzt*. *man* було б із *muss*: *Jetzt muss man eine Lösung finden*."
+    },
+    {
+      "id": "es-object-11",
+      "type": "choice",
+      "q": "У якому реченні „es“ зайве?",
+      "options": [
+        "Ich denke es, dass du recht hast.",
+        "Ich finde es schade, dass du gehst.",
+        "Ich hasse es, im Stau zu stehen.",
+        "Sie lehnt es ab, länger zu arbeiten."
+      ],
+      "answer": 0,
+      "why": "Після *denken* перед *dass* слова *es* немає: *Ich denke, dass …* З оцінкою (*schade finden*) і після *hassen, ablehnen* воно на місці."
+    },
+    {
+      "id": "es-object-12",
+      "type": "choice",
+      "q": "Diese Entscheidung ist schwer zu verstehen. Es bedarf ___ Erklärung.",
+      "options": [
+        "einer",
+        "eine",
+        "einen",
+        "einem"
+      ],
+      "answer": 0,
+      "why": "Книжне *es bedarf* має Genitiv: *die Erklärung* → *einer Erklärung*. *eine* було б після *brauchen*."
+    },
+    {
+      "id": "es-object-13",
+      "type": "choice",
+      "q": "Ich genieße ___, am Wochenende lange zu schlafen.",
+      "options": [
+        "es",
+        "ihn",
+        "mich",
+        "daran"
+      ],
+      "answer": 0,
+      "why": "Після *genießen* перед групою з *zu* стоїть *es*. *daran* потрібне дієсловам з *an*, а *genießen* прийменника не має."
+    },
+    {
+      "id": "es-object-14",
+      "type": "fill",
+      "q": "Sie lehnt ___ ab, am Wochenende zu arbeiten.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(вказує на групу з zu)",
+      "why": "Після *ablehnen* перед групою з *zu* місце додатка займає *es*."
+    },
+    {
+      "id": "es-object-15",
+      "type": "fill",
+      "q": "Es fehlt der Stadt ___ bezahlbaren Wohnungen.",
+      "answer": [
+        "an"
+      ],
+      "hint": "(прийменник)",
+      "why": "*es fehlt* + *an* + Dativ: *an bezahlbaren Wohnungen*. Людина чи місто, кому бракує, — теж у Dativ: *der Stadt*."
+    },
+    {
+      "id": "es-object-16",
+      "type": "fill",
+      "q": "Er vermeidet es, abends noch E-Mails ___ (lesen).",
+      "answer": [
+        "zu lesen"
+      ],
+      "why": "*es* вказує на групу з *zu*; інфінітив із *zu* стоїть у її кінці."
+    },
+    {
+      "id": "es-object-17",
+      "type": "fill",
+      "q": "Haben Sie es geschafft, einen Termin ___ (bekommen)?",
+      "answer": [
+        "zu bekommen"
+      ],
+      "why": "*es schaffen* + *zu* + інфінітив — «вдалося». *zu* — перед інфінітивом у кінці."
+    },
+    {
+      "id": "es-object-18",
+      "type": "fill",
+      "q": "Warst du auch krank? — Nein, aber meine Kinder waren ___.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(замість слова krank; займенник)",
+      "why": "*es* заступає прикметник *krank*. Дієслово в множині, але *es* не змінюється."
+    },
+    {
+      "id": "es-object-19",
+      "type": "fill",
+      "q": "Dass er nie grüßt, ___ (finden) ich ziemlich unhöflich.",
+      "answer": [
+        "finde"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підрядне займає перше місце, після коми одразу дієслово: *finde ich*. *es* тут уже не потрібне."
+    },
+    {
+      "id": "es-object-20",
+      "type": "fill",
+      "q": "Ich finde es schade, ___ du schon gehst.",
+      "answer": [
+        "dass"
+      ],
+      "hint": "(що)",
+      "why": "*es* вказує на речення з *dass*, дієслово *gehst* — у кінці."
+    },
+    {
+      "id": "es-object-21",
+      "type": "order",
+      "words": [
+        "Findest",
+        "du",
+        "es",
+        "richtig",
+        "dass",
+        "wir",
+        "länger",
+        "arbeiten"
+      ],
+      "answer": [
+        "Findest du es richtig, dass wir länger arbeiten"
+      ],
+      "hint": "Ти вважаєш правильним, що ми працюємо довше?",
+      "why": "Після *finden* + оцінка *richtig* потрібне *es*, що вказує на підрядне."
+    },
+    {
+      "id": "es-object-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "hasse",
+        "es",
+        "im",
+        "Stau",
+        "zu",
+        "stehen"
+      ],
+      "answer": [
+        "Ich hasse es, im Stau zu stehen"
+      ],
+      "hint": "Ненавиджу стояти в заторі.",
+      "why": "*hassen* + *es*, далі група з *zu*, інфінітив у кінці."
+    },
+    {
+      "id": "es-object-23",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "es",
+        "so",
+        "eilig"
+      ],
+      "answer": [
+        "Warum hast du es so eilig"
+      ],
+      "hint": "Чому ти так поспішаєш?",
+      "why": "*es eilig haben*: *es* стоїть одразу після підмета, *eilig* — у кінці."
+    },
+    {
+      "id": "es-object-24",
+      "type": "order",
+      "words": [
+        "Dass",
+        "du",
+        "mir",
+        "hilfst",
+        "finde",
+        "ich",
+        "sehr",
+        "nett"
+      ],
+      "answer": [
+        "Dass du mir hilfst, finde ich sehr nett"
+      ],
+      "hint": "Те, що ти мені допомагаєш, дуже мило. (Почніть із підрядного.)",
+      "why": "Підрядне на початку, тому *es* немає, а дієслово *finde* йде одразу після коми."
+    },
+    {
+      "id": "es-object-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "es",
+        "leider",
+        "nicht",
+        "geschafft",
+        "pünktlich",
+        "zu",
+        "kommen"
+      ],
+      "answer": [
+        "Wir haben es leider nicht geschafft, pünktlich zu kommen",
+        "Leider haben wir es nicht geschafft, pünktlich zu kommen"
+      ],
+      "hint": "На жаль, нам не вдалося прийти вчасно.",
+      "why": "*es* — займенник, тому стоїть перед *leider* і *nicht*, а група з *zu* — після рамки."
+    }
+  ]
+}

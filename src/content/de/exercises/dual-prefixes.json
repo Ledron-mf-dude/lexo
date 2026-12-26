@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "dual-prefixes-1",
+      "type": "choice",
+      "q": "Olena hat das Interview ins Deutsche ___.",
+      "options": [
+        "übersetzt",
+        "übergesetzt",
+        "geübersetzt",
+        "übersetzen"
+      ],
+      "answer": 0,
+      "why": "«Перекласти» — *übersetzen* з наголосом на корені, тому Partizip II без *ge-*: *übersetzt*. *Übergesetzt* — про переправу через річку."
+    },
+    {
+      "id": "dual-prefixes-2",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich unterschreibe den Vertrag morgen.",
+        "Ich schreibe den Vertrag morgen unter.",
+        "Ich unterschreibe den Vertrag morgen unter.",
+        "Ich habe den Vertrag gestern untergeschrieben."
+      ],
+      "answer": 0,
+      "hint": "Я підпишу договір завтра.",
+      "why": "У *unterschreiben* наголос на корені, префікс не відокремлюється. Partizip II — *unterschrieben*, без *ge*."
+    },
+    {
+      "id": "dual-prefixes-3",
+      "type": "choice",
+      "q": "Meine Schwester ist im Mai nach Hamburg ___.",
+      "options": [
+        "umgezogen",
+        "umzogen",
+        "geumzogen",
+        "umziehen"
+      ],
+      "answer": 0,
+      "why": "*Umziehen* (переїхати) має наголос на *um-*, отже *ge* стоїть усередині: *umgezogen*. Perfekt тут із *sein*, бо це зміна місця."
+    },
+    {
+      "id": "dual-prefixes-4",
+      "type": "choice",
+      "q": "Der Fahrer hat das Verkehrsschild ___. Jetzt liegt es auf der Straße.",
+      "options": [
+        "umgefahren",
+        "umfahren",
+        "umgefahrt",
+        "umzufahren"
+      ],
+      "answer": 0,
+      "why": "Знак лежить, отже його збили: наголос на *um-*, Partizip II *umgefahren*. *Umfahren* без *ge* означало б «об'їхав», і знак би стояв."
+    },
+    {
+      "id": "dual-prefixes-5",
+      "type": "choice",
+      "q": "Wir haben den Stau auf kleinen Straßen ___ und waren pünktlich.",
+      "options": [
+        "umfahren",
+        "umgefahren",
+        "umzufahren",
+        "umgefahrt"
+      ],
+      "answer": 0,
+      "why": "Затор об'їхали: наголос на корені, «навколо», тому Partizip II без *ge*: *umfahren*. *Umgefahren* означало б «збили»."
+    },
+    {
+      "id": "dual-prefixes-6",
+      "type": "choice",
+      "q": "Es ist wichtig, neue Wörter regelmäßig ___.",
+      "options": [
+        "zu wiederholen",
+        "wiederzuholen",
+        "zuwiederholen",
+        "wiederholen zu"
+      ],
+      "answer": 0,
+      "why": "*Wiederholen* (повторити) — виняток серед дієслів на *wieder-*: префікс не відокремлюється, тому *zu* стоїть окремо попереду."
+    },
+    {
+      "id": "dual-prefixes-7",
+      "type": "choice",
+      "q": "Vergiss nicht, in Köln ___!",
+      "options": [
+        "umzusteigen",
+        "zu umsteigen",
+        "umsteigen zu",
+        "umgestiegen"
+      ],
+      "answer": 0,
+      "why": "*Umsteigen* відокремлюється (наголос на *um-*), отже *zu* стає всередину: *umzusteigen*, одним словом."
+    },
+    {
+      "id": "dual-prefixes-8",
+      "type": "choice",
+      "q": "Die Ärztin hat den Patienten gründlich ___.",
+      "options": [
+        "untersucht",
+        "untergesucht",
+        "geuntersucht",
+        "untersuchen"
+      ],
+      "answer": 0,
+      "why": "«Обстежити» — *untersuchen*, наголос на корені: Partizip II *untersucht* без *ge-*."
+    },
+    {
+      "id": "dual-prefixes-9",
+      "type": "choice",
+      "q": "Das Schiff ist 1912 im Atlantik ___.",
+      "options": [
+        "untergegangen",
+        "untergangen",
+        "geuntergegangen",
+        "unterzugehen"
+      ],
+      "answer": 0,
+      "why": "Буквальний рух униз: *untergehen* з наголосом на *unter-*, тому *untergegangen*. У Perfekt потрібен Partizip II, а не форма із *zu*."
+    },
+    {
+      "id": "dual-prefixes-10",
+      "type": "choice",
+      "q": "Er ___ mich ständig, wenn ich etwas erklären will.",
+      "options": [
+        "unterbricht",
+        "unterbrecht",
+        "untergebrochen",
+        "bricht unter"
+      ],
+      "answer": 0,
+      "why": "*Unterbrechen* не відокремлюється, голосна змінюється, як у *brechen*: *er unterbricht*. *Unterbrecht* — форма для *ihr*."
+    },
+    {
+      "id": "dual-prefixes-11",
+      "type": "choice",
+      "q": "У якому реченні префікс дієслова під наголосом?",
+      "options": [
+        "Wir wollen im Juni umziehen.",
+        "Das muss ich mir noch überlegen.",
+        "Sie müssen hier unterschreiben.",
+        "Können Sie die Frage wiederholen?"
+      ],
+      "answer": 0,
+      "why": "*Umziehen* відокремлюється (*ich ziehe um*), отже наголос на *um-*. *Überlegen, unterschreiben, wiederholen* мають наголос на корені й не відокремлюються."
+    },
+    {
+      "id": "dual-prefixes-12",
+      "type": "choice",
+      "q": "Die Polizei hat das Haus ___. Niemand kann heraus.",
+      "options": [
+        "umstellt",
+        "umgestellt",
+        "umzustellen",
+        "geumstellt"
+      ],
+      "answer": 0,
+      "why": "Поліція стоїть навколо будинку: *umstellen* з наголосом на корені, «оточити» → *umstellt*. *Umgestellt* — «переставили», наприклад, меблі."
+    },
+    {
+      "id": "dual-prefixes-13",
+      "type": "choice",
+      "q": "Wir haben die Möbel im Wohnzimmer ___. Das Sofa steht jetzt am Fenster.",
+      "options": [
+        "umgestellt",
+        "umstellt",
+        "geumstellt",
+        "umstellen"
+      ],
+      "answer": 0,
+      "why": "Диван тепер в іншому місці: *umstellen* з наголосом на *um-*, «переставити» → *umgestellt*. *Umstellt* означало б «оточили»."
+    },
+    {
+      "id": "dual-prefixes-14",
+      "type": "choice",
+      "q": "In diesem Punkt muss ich Ihnen leider ___.",
+      "options": [
+        "widersprechen",
+        "widerzusprechen",
+        "widersprochen",
+        "zu widersprechen"
+      ],
+      "answer": 0,
+      "why": "Після *müssen* — інфінітив без *zu*: *widersprechen* + Dativ. *Wider-* тут не відокремлюється, тому форми *widerzusprechen* узагалі немає."
+    },
+    {
+      "id": "dual-prefixes-15",
+      "type": "choice",
+      "q": "Was bedeutet „Ich habe seinen Plan sofort durchschaut“?",
+      "options": [
+        "Ich habe verstanden, was er wirklich will.",
+        "Ich habe seinen Plan schnell gelesen.",
+        "Ich habe seinen Plan sofort vergessen.",
+        "Ich war mit seinem Plan sofort einverstanden."
+      ],
+      "answer": 0,
+      "why": "*Durchschaut* без *ge* — дієслово з наголосом на корені: «розгадати, побачити справжній намір». Переглянути папери — *durchschauen* з наголосом на *durch-*: *durchgeschaut*."
+    },
+    {
+      "id": "dual-prefixes-16",
+      "type": "fill",
+      "q": "Ich habe den Vertrag zweimal ___ (durchlesen).",
+      "answer": [
+        "durchgelesen"
+      ],
+      "why": "*Durchlesen* — прочитати до кінця; префікс під наголосом, тому *ge* всередині: *durchgelesen*."
+    },
+    {
+      "id": "dual-prefixes-17",
+      "type": "fill",
+      "q": "Die Stadt hat das Projekt mit viel Geld ___ (unterstützen).",
+      "answer": [
+        "unterstützt"
+      ],
+      "why": "*Unterstützen* не відокремлюється: Partizip II *unterstützt*, без *ge*."
+    },
+    {
+      "id": "dual-prefixes-18",
+      "type": "fill",
+      "q": "Ich habe die Schuhe ___ (umtauschen), weil sie zu klein waren.",
+      "answer": [
+        "umgetauscht"
+      ],
+      "why": "*Umtauschen* відокремлюється (*ich tausche um*), отже *umgetauscht*."
+    },
+    {
+      "id": "dual-prefixes-19",
+      "type": "fill",
+      "q": "Wir haben vor, im Herbst ___ (umziehen).",
+      "answer": [
+        "umzuziehen"
+      ],
+      "hint": "(із zu)",
+      "why": "Після *vorhaben* — *zu* + інфінітив. *Umziehen* відокремлюване, тому *zu* стоїть усередині: *umzuziehen*."
+    },
+    {
+      "id": "dual-prefixes-20",
+      "type": "fill",
+      "q": "Hast du dir schon ___ (überlegen), was du studieren willst?",
+      "answer": [
+        "überlegt"
+      ],
+      "why": "*Sich überlegen* — обміркувати; наголос на корені, тому Partizip II без *ge*: *überlegt*."
+    },
+    {
+      "id": "dual-prefixes-21",
+      "type": "fill",
+      "q": "Bitte versuchen Sie, mich nicht ständig ___ (unterbrechen).",
+      "answer": [
+        "zu unterbrechen"
+      ],
+      "hint": "(із zu)",
+      "why": "Префікс *unter-* тут не відокремлюється, тому *zu* — окреме слово перед дієсловом."
+    },
+    {
+      "id": "dual-prefixes-22",
+      "type": "fill",
+      "q": "So schlimm war es doch nicht! Du ___ (übertreiben) mal wieder.",
+      "answer": [
+        "übertreibst"
+      ],
+      "hint": "(Präsens)",
+      "why": "*Übertreiben* — перебільшувати, префікс лишається при дієслові: *du übertreibst*."
+    },
+    {
+      "id": "dual-prefixes-23",
+      "type": "order",
+      "words": [
+        "Steigen",
+        "wir",
+        "in",
+        "Köln",
+        "um"
+      ],
+      "answer": [
+        "Steigen wir in Köln um"
+      ],
+      "hint": "Ми пересідаємо в Кельні?",
+      "why": "У питанні без питального слова дієслово перше, а відокремлений префікс *um* — останній."
+    },
+    {
+      "id": "dual-prefixes-24",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "den",
+        "Vertrag",
+        "schon",
+        "unterschrieben"
+      ],
+      "answer": [
+        "Hast du den Vertrag schon unterschrieben",
+        "Hast du schon den Vertrag unterschrieben"
+      ],
+      "hint": "Ти вже підписав договір?",
+      "why": "*Unterschreiben* не відокремлюється: Partizip II *unterschrieben* без *ge* стоїть у кінці."
+    },
+    {
+      "id": "dual-prefixes-25",
+      "type": "order",
+      "words": [
+        "Wann",
+        "seid",
+        "ihr",
+        "umgezogen"
+      ],
+      "answer": [
+        "Wann seid ihr umgezogen"
+      ],
+      "hint": "Коли ви переїхали?",
+      "why": "*Umziehen* (переїхати) утворює Perfekt із *sein*; *ge* стоїть між префіксом і коренем."
+    },
+    {
+      "id": "dual-prefixes-26",
+      "type": "order",
+      "words": [
+        "Können",
+        "Sie",
+        "die",
+        "Frage",
+        "bitte",
+        "wiederholen"
+      ],
+      "answer": [
+        "Können Sie die Frage bitte wiederholen",
+        "Können Sie bitte die Frage wiederholen"
+      ],
+      "hint": "Чи можете ви, будь ласка, повторити запитання?",
+      "why": "Після *können* інфінітив стоїть у кінці. *Bitte* може стояти до або після *die Frage*."
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "apposition-1",
+      "type": "choice",
+      "q": "Ich spreche mit Herrn Weber, ___.",
+      "options": [
+        "dem neuen Chef",
+        "der neue Chef",
+        "den neuen Chef",
+        "des neuen Chefs"
+      ],
+      "answer": 0,
+      "why": "Прикладка стоїть у тому самому відмінку, що й *Herrn Weber*; після *mit* це Dativ: *dem neuen Chef*. *der neue Chef* підходить лише до підмета."
+    },
+    {
+      "id": "apposition-2",
+      "type": "choice",
+      "q": "Gestern habe ich Lukas, ___, in der Stadt getroffen.",
+      "options": [
+        "meinen ältesten Freund",
+        "mein ältester Freund",
+        "meinem ältesten Freund",
+        "meines ältesten Freundes"
+      ],
+      "answer": 0,
+      "why": "*Treffen* має Akkusativ, хоч на імені *Lukas* його не видно. Прикладка показує цей відмінок: *meinen ältesten Freund*."
+    },
+    {
+      "id": "apposition-3",
+      "type": "choice",
+      "q": "Meine Schwester arbeitet ___ in einem Krankenhaus.",
+      "options": [
+        "als Ärztin",
+        "wie Ärztin",
+        "für Ärztin",
+        "als einer Ärztin"
+      ],
+      "answer": 0,
+      "why": "Справжня професія — *als* без артикля. *Wie* порівнює («наче лікарка») і потребувало б *eine*; Dativ *einer* тут нізвідки взяти."
+    },
+    {
+      "id": "apposition-4",
+      "type": "choice",
+      "q": "Tom ist kein Arzt, aber er redet ___ ein Arzt.",
+      "options": [
+        "wie",
+        "als",
+        "als ob",
+        "für"
+      ],
+      "answer": 0,
+      "why": "Том не лікар, лише схожий, тому порівняння *wie ein Arzt*. *Als* означало б справжню роль, а після *als ob* потрібне ціле речення з дієсловом."
+    },
+    {
+      "id": "apposition-5",
+      "type": "choice",
+      "q": "In Ländern ___ Italien und Spanien ist es im Sommer sehr heiß.",
+      "options": [
+        "wie",
+        "als",
+        "so",
+        "gleich"
+      ],
+      "answer": 0,
+      "why": "Наводимо приклади: *Länder wie Italien* — «такі країни, як». *Als* називає роль або стоїть після вищого ступеня."
+    },
+    {
+      "id": "apposition-6",
+      "type": "choice",
+      "q": "Die Sitzung ist am Montag, ___ 3. Mai.",
+      "options": [
+        "dem",
+        "der",
+        "des",
+        "das"
+      ],
+      "answer": 0,
+      "why": "Дата — прикладка до *am Montag* (Dativ), тому *dem 3. Mai*. Можна й *den*, а от Nominativ *der* після *am* неможливий."
+    },
+    {
+      "id": "apposition-7",
+      "type": "choice",
+      "q": "Zum Frühstück trinke ich eine Tasse ___.",
+      "options": [
+        "grünen Tee",
+        "grüner Tee",
+        "grünem Tee",
+        "grüne Tee"
+      ],
+      "answer": 0,
+      "why": "*Trinken* має Akkusativ, і напій стоїть у тому самому відмінку, що й *eine Tasse*: *grünen Tee*. *grüner Tee* — Nominativ (*Hier steht eine Tasse grüner Tee*)."
+    },
+    {
+      "id": "apposition-8",
+      "type": "choice",
+      "q": "Er kam mit einem Glas ___ ins Zimmer.",
+      "options": [
+        "kaltem Wasser",
+        "kalter Wasser",
+        "kalten Wasser",
+        "kalte Wasser"
+      ],
+      "answer": 0,
+      "why": "*Mit einem Glas* — Dativ, тому й *kaltem Wasser*: без артикля прикметник сам показує відмінок (*das Wasser* → *-em*)."
+    },
+    {
+      "id": "apposition-9",
+      "type": "choice",
+      "q": "Das ist die Wohnung von Frau Klein, ___.",
+      "options": [
+        "meiner Lehrerin",
+        "meine Lehrerin",
+        "meinen Lehrerin",
+        "meines Lehrerin"
+      ],
+      "answer": 0,
+      "why": "Після *von* Dativ, і прикладка його повторює: *meiner Lehrerin*. *meine Lehrerin* — Nominativ або Akkusativ."
+    },
+    {
+      "id": "apposition-10",
+      "type": "choice",
+      "q": "___ Kind hatte ich Angst vor Hunden.",
+      "options": [
+        "Als",
+        "Wie",
+        "Wenn",
+        "Für"
+      ],
+      "answer": 0,
+      "why": "Я справді був дитиною, тому *als Kind*. *Wie* означало б «наче дитина» і потребувало б *ein*; після *Wenn* мало б бути дієслово в кінці."
+    },
+    {
+      "id": "apposition-11",
+      "type": "choice",
+      "q": "Alle kennen ihn als ___.",
+      "options": [
+        "guten Arzt",
+        "guter Arzt",
+        "gutem Arzt",
+        "gutes Arzt"
+      ],
+      "answer": 0,
+      "why": "*Als* бере відмінок слова, до якого належить: *ihn* — Akkusativ, тому *als guten Arzt*. Nominativ *guter* було б, якби йшлося про підмет."
+    },
+    {
+      "id": "apposition-12",
+      "type": "choice",
+      "q": "Wir wohnen seit drei Jahren in ___.",
+      "options": [
+        "der Stadt Köln",
+        "der Stadt von Köln",
+        "der Köln Stadt",
+        "der Stadt, Köln"
+      ],
+      "answer": 0,
+      "why": "Назва стоїть одразу після *Stadt*, без *von* і без коми. Прийменник «від» чи порядок «Кельн-місто» тут не потрібні."
+    },
+    {
+      "id": "apposition-13",
+      "type": "choice",
+      "q": "Was bedeutet „Als Lehrer muss Tom viel erklären“?",
+      "options": [
+        "Tom ist Lehrer.",
+        "Tom ist kein Lehrer, aber er erklärt gern.",
+        "Tom möchte Lehrer werden.",
+        "Tom erklärt so gut wie sein Lehrer."
+      ],
+      "answer": 0,
+      "why": "*Als* + іменник — справжня роль: Том працює вчителем. Лише схожість передало б *wie ein Lehrer*."
+    },
+    {
+      "id": "apposition-14",
+      "type": "fill",
+      "q": "Wir gratulieren Anna, ___ (die) jüngsten Teilnehmerin.",
+      "answer": [
+        "der"
+      ],
+      "why": "*Gratulieren* вимагає Dativ. На імені *Anna* його не видно, але прикладка показує: *der jüngsten Teilnehmerin*."
+    },
+    {
+      "id": "apposition-15",
+      "type": "fill",
+      "q": "Ich habe Herrn Weber, ___ (unser) neuen Chef, schon kennengelernt.",
+      "answer": [
+        "unseren"
+      ],
+      "why": "*Kennenlernen* має Akkusativ, тому прикладка — *unseren neuen Chef*."
+    },
+    {
+      "id": "apposition-16",
+      "type": "fill",
+      "q": "In den Ferien jobbt Max ___ Kellner in einem Café.",
+      "answer": [
+        "als"
+      ],
+      "hint": "(als чи wie?)",
+      "why": "Макс справді виконує цю роботу, тому *als* без артикля: «працює офіціантом»."
+    },
+    {
+      "id": "apposition-17",
+      "type": "fill",
+      "q": "Unsere Tochter schwimmt ___ ein Fisch.",
+      "answer": [
+        "wie"
+      ],
+      "hint": "(als чи wie?)",
+      "why": "Донька не риба, це порівняння: *wie ein Fisch*. *Als* означало б, що вона нею є."
+    },
+    {
+      "id": "apposition-18",
+      "type": "fill",
+      "q": "Wir treffen uns am Samstag, ___ (der) 8. August.",
+      "answer": [
+        "dem",
+        "den"
+      ],
+      "why": "Після *am Samstag* дата стоїть у Dativ: *dem 8. August*. Так само правильно й *den 8. August* (Akkusativ часу)."
+    },
+    {
+      "id": "apposition-19",
+      "type": "fill",
+      "q": "Am Wochenende helfe ich Tom, ___ (mein) besten Freund, beim Umzug.",
+      "answer": [
+        "meinem"
+      ],
+      "why": "*Helfen* вимагає Dativ, тому й прикладка: *meinem besten Freund*."
+    },
+    {
+      "id": "apposition-20",
+      "type": "fill",
+      "q": "Ich möchte bitte ein Glas ___ (kalt) Wasser.",
+      "answer": [
+        "kaltes"
+      ],
+      "why": "Напій стоїть у відмінку міри (*ein Glas* — Akkusativ), середній рід без артикля: *kaltes Wasser*. *Von* не потрібне."
+    },
+    {
+      "id": "apposition-21",
+      "type": "fill",
+      "q": "Ich komme nächste Woche, und ___ am Mittwoch.",
+      "answer": [
+        "zwar"
+      ],
+      "hint": "(а саме)",
+      "why": "*Und zwar* — «а саме»: уточнюємо день. Перед висловом ставимо кому."
+    },
+    {
+      "id": "apposition-22",
+      "type": "order",
+      "words": [
+        "Das ist",
+        "Herr Weber",
+        "unser",
+        "neuer",
+        "Chef"
+      ],
+      "answer": [
+        "Das ist Herr Weber, unser neuer Chef",
+        "Das ist unser neuer Chef, Herr Weber"
+      ],
+      "hint": "Це пан Вебер, наш новий шеф.",
+      "why": "Після *sein* обидва іменники в Nominativ: *Herr Weber, unser neuer Chef*. Можна й навпаки: ім'я як уточнення."
+    },
+    {
+      "id": "apposition-23",
+      "type": "order",
+      "words": [
+        "Olena",
+        "arbeitet",
+        "als",
+        "Lehrerin",
+        "in Kyjiw"
+      ],
+      "answer": [
+        "Olena arbeitet als Lehrerin in Kyjiw",
+        "Olena arbeitet in Kyjiw als Lehrerin",
+        "In Kyjiw arbeitet Olena als Lehrerin",
+        "Als Lehrerin arbeitet Olena in Kyjiw"
+      ],
+      "hint": "Олена працює вчителькою в Києві.",
+      "why": "Професія — *als Lehrerin* без артикля. Дієслово завжди на другому місці."
+    },
+    {
+      "id": "apposition-24",
+      "type": "order",
+      "words": [
+        "Ich war",
+        "gestern",
+        "bei Lea",
+        "meiner",
+        "besten",
+        "Freundin"
+      ],
+      "answer": [
+        "Ich war gestern bei Lea, meiner besten Freundin"
+      ],
+      "hint": "Учора я був у Леї, моєї найкращої подруги.",
+      "why": "*Bei* + Dativ, і прикладка в тому самому відмінку: *meiner besten Freundin*. Вона стоїть одразу після імені."
+    },
+    {
+      "id": "apposition-25",
+      "type": "order",
+      "words": [
+        "Möchtest du",
+        "eine Tasse",
+        "heißen",
+        "Kaffee"
+      ],
+      "answer": [
+        "Möchtest du eine Tasse heißen Kaffee"
+      ],
+      "hint": "Хочеш чашку гарячої кави?",
+      "why": "Без *von*: *eine Tasse heißen Kaffee*. Відмінок той самий, що й у *eine Tasse*, — Akkusativ."
+    },
+    {
+      "id": "apposition-26",
+      "type": "order",
+      "words": [
+        "Als",
+        "Kind",
+        "wollte ich",
+        "Pilot werden"
+      ],
+      "answer": [
+        "Als Kind wollte ich Pilot werden",
+        "Pilot werden wollte ich als Kind"
+      ],
+      "hint": "Дитиною я хотів стати пілотом.",
+      "why": "*Als Kind* без артикля займає перше місце, тому далі дієслово *wollte*."
+    }
+  ]
+}

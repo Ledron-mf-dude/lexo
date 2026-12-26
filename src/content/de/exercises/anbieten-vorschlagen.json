@@ -1,0 +1,308 @@
+{
+  "questions": [
+    {
+      "id": "anbieten-vorschlagen-1",
+      "type": "choice",
+      "q": "Ich habe gerade Tee gekocht. Darf ich Ihnen eine Tasse ___?",
+      "options": [
+        "anbieten",
+        "vorschlagen",
+        "raten",
+        "bitten"
+      ],
+      "answer": 0,
+      "why": "Даємо гостеві готовий чай — *anbieten*. *vorschlagen* — подати ідею, а чай уже стоїть на столі."
+    },
+    {
+      "id": "anbieten-vorschlagen-2",
+      "type": "choice",
+      "q": "Ich ___ vor, dass wir uns morgen um zehn treffen.",
+      "options": [
+        "schlage",
+        "biete",
+        "empfehle",
+        "rate"
+      ],
+      "answer": 0,
+      "why": "Ідея, план — *vorschlagen*, префікс *vor* стоїть у кінці. *bieten* утворює *anbieten*, а *empfehle* і *rate* з *vor* не поєднуються."
+    },
+    {
+      "id": "anbieten-vorschlagen-3",
+      "type": "choice",
+      "q": "Die Stadt ___ jungen Leuten viele Möglichkeiten.",
+      "options": [
+        "bietet",
+        "schlägt",
+        "rät",
+        "bittet"
+      ],
+      "answer": 0,
+      "why": "«Мати й давати можливості» — *bieten*. *schlägt* без *vor* означає «б'є», *rät* — «радить»."
+    },
+    {
+      "id": "anbieten-vorschlagen-4",
+      "type": "choice",
+      "q": "Es war schon spät. Tom hat mir ___, mich mit seinem Auto nach Hause zu fahren.",
+      "options": [
+        "angeboten",
+        "geraten",
+        "empfohlen",
+        "gebeten"
+      ],
+      "answer": 0,
+      "why": "Том зробить це сам, це його послуга: *anbieten*. Після *geraten* і *empfohlen* діяти мав би слухач."
+    },
+    {
+      "id": "anbieten-vorschlagen-5",
+      "type": "choice",
+      "q": "Ich rate ___, weniger zu arbeiten.",
+      "options": [
+        "dir",
+        "dich",
+        "du",
+        "deiner"
+      ],
+      "answer": 0,
+      "why": "*raten* + Dativ особи: *dir*. *dich* підказують інші дієслова, та й українською кажемо «раджу тобі»."
+    },
+    {
+      "id": "anbieten-vorschlagen-6",
+      "type": "choice",
+      "q": "„Tom bietet an, einzukaufen.“ Хто піде в магазин?",
+      "options": [
+        "Tom",
+        "слухач",
+        "усі разом",
+        "ніхто"
+      ],
+      "answer": 0,
+      "why": "Після *anbieten* дію виконує той, хто пропонує. Якби він сказав *Ich schlage vor, einzukaufen*, пішли б, мабуть, разом."
+    },
+    {
+      "id": "anbieten-vorschlagen-7",
+      "type": "choice",
+      "q": "Wir sind neu in Köln. Welches Restaurant können Sie uns ___?",
+      "options": [
+        "empfehlen",
+        "raten",
+        "beraten",
+        "bitten"
+      ],
+      "answer": 0,
+      "why": "Порадити щось хороше з досвіду — *empfehlen* + Dativ + Akkusativ. *raten* — порадити вчинок, *beraten* має лише Akkusativ особи."
+    },
+    {
+      "id": "anbieten-vorschlagen-8",
+      "type": "choice",
+      "q": "Ich habe eine Idee. Darf ich einen Vorschlag ___?",
+      "options": [
+        "machen",
+        "geben",
+        "bieten",
+        "sagen"
+      ],
+      "answer": 0,
+      "why": "Сталий вираз — *einen Vorschlag machen*. *geben* пасує до *einen Rat*."
+    },
+    {
+      "id": "anbieten-vorschlagen-9",
+      "type": "choice",
+      "q": "Ein neues Fahrrad für 100 Euro? Das ist ein gutes ___!",
+      "options": [
+        "Angebot",
+        "Vorschlag",
+        "Empfehlung",
+        "Rat"
+      ],
+      "answer": 0,
+      "why": "Товар за ціною — *das Angebot*, середній рід видно з *ein gutes*. *der Vorschlag* — ідея, *der Rat* — порада."
+    },
+    {
+      "id": "anbieten-vorschlagen-10",
+      "type": "choice",
+      "q": "Gestern ___ Lukas einen Ausflug ans Meer vor.",
+      "options": [
+        "schlug",
+        "bot",
+        "schlagte",
+        "schlägt"
+      ],
+      "answer": 0,
+      "why": "Präteritum від *vorschlagen* — *schlug … vor*. *bot* має префікс *an*, *schlägt* — теперішній час, а форми *schlagte* немає."
+    },
+    {
+      "id": "anbieten-vorschlagen-11",
+      "type": "choice",
+      "q": "Der Arzt hat mir ___, mehr Sport zu machen.",
+      "options": [
+        "geraten",
+        "geratet",
+        "gebeten",
+        "gerät"
+      ],
+      "answer": 0,
+      "why": "*raten – riet – geraten*. *geratet* — неправильна форма, *gebeten* має Akkusativ: *hat mich gebeten*."
+    },
+    {
+      "id": "anbieten-vorschlagen-12",
+      "type": "choice",
+      "q": "«Я запропонувала друзям прогулянку» (підемо разом):",
+      "options": [
+        "Ich habe meinen Freunden einen Spaziergang vorgeschlagen.",
+        "Ich habe meinen Freunden einen Spaziergang angeboten.",
+        "Ich habe meine Freunde einen Spaziergang vorgeschlagen.",
+        "Ich habe meinen Freunden einen Spaziergang gebeten."
+      ],
+      "answer": 0,
+      "why": "Спільна ідея — *vorschlagen*, особа в Dativ: *meinen Freunden*. *anbieten* звучало б як послуга, наприклад, екскурсовода."
+    },
+    {
+      "id": "anbieten-vorschlagen-13",
+      "type": "fill",
+      "q": "Eine Kollegin ___ (anbieten) mir gestern ihre Hilfe an.",
+      "answer": [
+        "bot"
+      ],
+      "hint": "(Präteritum)",
+      "why": "*anbieten* — *bot … an*. Допомогу саме «пропонують» як послугу."
+    },
+    {
+      "id": "anbieten-vorschlagen-14",
+      "type": "fill",
+      "q": "Mein Zahn tut weh. Kannst du mir einen guten Zahnarzt ___?",
+      "answer": [
+        "empfehlen"
+      ],
+      "hint": "(порекомендувати)",
+      "why": "Радимо людину з власного досвіду — *empfehlen*; після *kannst* — інфінітив."
+    },
+    {
+      "id": "anbieten-vorschlagen-15",
+      "type": "fill",
+      "q": "Lea hat ___ (vorschlagen), das Treffen zu verschieben.",
+      "answer": [
+        "vorgeschlagen"
+      ],
+      "hint": "(Partizip II)",
+      "why": "Відокремлюваний префікс: *vor* + *ge* + *schlagen* → *vorgeschlagen*."
+    },
+    {
+      "id": "anbieten-vorschlagen-16",
+      "type": "fill",
+      "q": "Die Firma hat ihr eine Stelle in Wien ___ (anbieten).",
+      "answer": [
+        "angeboten"
+      ],
+      "hint": "(Partizip II)",
+      "why": "*anbieten – bot an – angeboten*, *-ge-* після префікса."
+    },
+    {
+      "id": "anbieten-vorschlagen-17",
+      "type": "fill",
+      "q": "Danke für deinen guten ___! Ich gehe morgen gleich zum Arzt.",
+      "answer": [
+        "Rat",
+        "Ratschlag"
+      ],
+      "hint": "(порада; чоловічий рід)",
+      "why": "Порада, як вчинити, — *der Rat* або *der Ratschlag*."
+    },
+    {
+      "id": "anbieten-vorschlagen-18",
+      "type": "fill",
+      "q": "Frau Klein, ich empfehle ___, das Museum am Abend zu besuchen.",
+      "answer": [
+        "Ihnen"
+      ],
+      "hint": "(Вам)",
+      "why": "*empfehlen* + Dativ особи: *Sie* → *Ihnen*."
+    },
+    {
+      "id": "anbieten-vorschlagen-19",
+      "type": "order",
+      "words": [
+        "Darf",
+        "ich",
+        "Ihnen",
+        "etwas",
+        "anbieten"
+      ],
+      "answer": [
+        "Darf ich Ihnen etwas anbieten"
+      ],
+      "hint": "Можна Вам щось запропонувати?",
+      "why": "*anbieten* + Dativ (*Ihnen*) + Akkusativ (*etwas*); інфінітив у кінці."
+    },
+    {
+      "id": "anbieten-vorschlagen-20",
+      "type": "order",
+      "words": [
+        "Was",
+        "schlägst",
+        "du",
+        "vor"
+      ],
+      "answer": [
+        "Was schlägst du vor"
+      ],
+      "hint": "Що ти пропонуєш?",
+      "why": "*vorschlagen*: *du schlägst … vor*, префікс у кінці."
+    },
+    {
+      "id": "anbieten-vorschlagen-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "schlage",
+        "vor",
+        "dass",
+        "wir",
+        "morgen",
+        "gehen"
+      ],
+      "answer": [
+        "Ich schlage vor, dass wir morgen gehen",
+        "Dass wir morgen gehen, schlage ich vor"
+      ],
+      "hint": "Пропоную піти завтра.",
+      "why": "Ідея — *vorschlagen*; у підрядному з *dass* дієслово в кінці."
+    },
+    {
+      "id": "anbieten-vorschlagen-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "hat",
+        "mir",
+        "geraten",
+        "einen",
+        "Kurs",
+        "zu",
+        "machen"
+      ],
+      "answer": [
+        "Er hat mir geraten, einen Kurs zu machen",
+        "Mir hat er geraten, einen Kurs zu machen"
+      ],
+      "hint": "Він порадив мені піти на курс.",
+      "why": "*raten* + Dativ + група з *zu*; дію виконує слухач."
+    },
+    {
+      "id": "anbieten-vorschlagen-23",
+      "type": "order",
+      "words": [
+        "Hat",
+        "sie",
+        "euch",
+        "ihre",
+        "Hilfe",
+        "angeboten"
+      ],
+      "answer": [
+        "Hat sie euch ihre Hilfe angeboten"
+      ],
+      "hint": "Вона запропонувала вам свою допомогу?",
+      "why": "Допомогу *anbieten*; займенник *euch* стоїть перед іменником."
+    }
+  ]
+}

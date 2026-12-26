@@ -1,0 +1,336 @@
+{
+  "questions": [
+    {
+      "id": "inseparable-prefixes-1",
+      "type": "choice",
+      "q": "Können Sie bitte meine Frage ___?",
+      "options": [
+        "beantworten",
+        "antworten",
+        "auf beantworten",
+        "geantwortet"
+      ],
+      "answer": 0,
+      "why": "Додаток *meine Frage* стоїть в Akkusativ без прийменника, тому потрібне *beantworten*. *Antworten* вимагало б *auf meine Frage*, а після *können* стоїть інфінітив, а не Partizip."
+    },
+    {
+      "id": "inseparable-prefixes-2",
+      "type": "choice",
+      "q": "Er hat auf meine E-Mail noch nicht ___.",
+      "options": [
+        "geantwortet",
+        "beantwortet",
+        "begeantwortet",
+        "geantworten"
+      ],
+      "answer": 0,
+      "why": "Є прийменник *auf*, отже дієслово без *be-*: *antworten auf* → *geantwortet*. *Beantwortet* поєднується лише з прямим додатком: *Er hat meine E-Mail nicht beantwortet*."
+    },
+    {
+      "id": "inseparable-prefixes-3",
+      "type": "choice",
+      "q": "Im Nebel haben wir ___ und sind erst um Mitternacht am Hotel angekommen.",
+      "options": [
+        "uns verlaufen",
+        "verlaufen",
+        "uns gelaufen",
+        "uns verlauft"
+      ],
+      "answer": 0,
+      "why": "«Заблукати пішки» — *sich verlaufen*, для *wir* потрібне *uns*. Partizip II сильний: *verlaufen*, а не *verlauft*; *laufen* без *ver-* не означає помилки."
+    },
+    {
+      "id": "inseparable-prefixes-4",
+      "type": "choice",
+      "q": "Unsere alte Wohnung haben wir letztes Jahr ___.",
+      "options": [
+        "verkauft",
+        "geverkauft",
+        "vergekauft",
+        "verkaufen"
+      ],
+      "answer": 0,
+      "why": "Префікс *ver-* не відокремлюється, тому Partizip II не має *ge-*: *verkauft*. Після *haben* у Perfekt інфінітив *verkaufen* не підходить."
+    },
+    {
+      "id": "inseparable-prefixes-5",
+      "type": "choice",
+      "q": "Dieses alte Auto ___ zu viel Benzin.",
+      "options": [
+        "verbraucht",
+        "zerbraucht",
+        "entbraucht",
+        "erbraucht"
+      ],
+      "answer": 0,
+      "why": "«Споживати, витрачати» — *verbrauchen*: *ver-* тут показує, що чогось стає менше. Дієслів з іншими трьома префіксами немає."
+    },
+    {
+      "id": "inseparable-prefixes-6",
+      "type": "choice",
+      "q": "Die Firma möchte ihre Büros ___, denn im Moment ist es dort sehr eng.",
+      "options": [
+        "vergrößern",
+        "verkleinern",
+        "zerbrechen",
+        "vergroßen"
+      ],
+      "answer": 0,
+      "why": "Тісно, отже потрібно більше місця: *größer* → *vergrößern* (збільшити). *Verkleinern* — навпаки, «зменшити», *zerbrechen* — «розбити», а форми *vergroßen* немає."
+    },
+    {
+      "id": "inseparable-prefixes-7",
+      "type": "choice",
+      "q": "Das Glas ist auf den Boden gefallen und in tausend Stücke ___.",
+      "options": [
+        "zerbrochen",
+        "verbrochen",
+        "entbrochen",
+        "gezerbrochen"
+      ],
+      "answer": 0,
+      "why": "*Zer-* — «на шматки»: *zerbrechen* → *zerbrochen*. Префікс не відокремлюється, тому *ge-* немає."
+    },
+    {
+      "id": "inseparable-prefixes-8",
+      "type": "choice",
+      "q": "In welchem Jahr hat man das Telefon ___?",
+      "options": [
+        "erfunden",
+        "erfindet",
+        "geerfunden",
+        "befunden"
+      ],
+      "answer": 0,
+      "why": "«Винайти» — *erfinden*, Partizip II як у *finden → gefunden*, але без *ge-*: *erfunden*. *Erfindet* — форма теперішнього часу."
+    },
+    {
+      "id": "inseparable-prefixes-9",
+      "type": "choice",
+      "q": "Der Dieb ist der Polizei leider ___.",
+      "options": [
+        "entkommen",
+        "entkommt",
+        "entgekommen",
+        "zerkommen"
+      ],
+      "answer": 0,
+      "why": "*Entkommen* + Dativ — утекти від когось: *ent-* означає «геть». Partizip II збігається з інфінітивом і не має *ge-*; *entkommt* — форма теперішнього часу."
+    },
+    {
+      "id": "inseparable-prefixes-10",
+      "type": "choice",
+      "q": "Du hast mich ___. Ich meinte Dienstag, nicht Donnerstag.",
+      "options": [
+        "missverstanden",
+        "missgeverstanden",
+        "missverstehen",
+        "missverstandet"
+      ],
+      "answer": 0,
+      "why": "*Missverstehen* — зрозуміти неправильно. Partizip II як у *verstehen → verstanden*, без *ge-*: *missverstanden*."
+    },
+    {
+      "id": "inseparable-prefixes-11",
+      "type": "choice",
+      "q": "Drei Jahre lang haben vier Studenten dieses Haus ___.",
+      "options": [
+        "bewohnt",
+        "gewohnt",
+        "begewohnt",
+        "gewohnen"
+      ],
+      "answer": 0,
+      "why": "*Dieses Haus* — прямий додаток, тому *bewohnen* → *bewohnt*. *Gewohnt* потребувало б прийменника: *in diesem Haus gewohnt*."
+    },
+    {
+      "id": "inseparable-prefixes-12",
+      "type": "choice",
+      "q": "Zwei Polizisten verfolgten ___ durch die ganze Stadt.",
+      "options": [
+        "den Dieb",
+        "dem Dieb",
+        "der Dieb",
+        "des Diebs"
+      ],
+      "answer": 0,
+      "why": "*Verfolgen* + Akkusativ: *den Dieb*. Dativ *dem Dieb* потрібен після *folgen* без префікса."
+    },
+    {
+      "id": "inseparable-prefixes-13",
+      "type": "choice",
+      "q": "Was bedeutet „Entschuldigung, ich habe mich versprochen“?",
+      "options": [
+        "Ich habe aus Versehen etwas Falsches gesagt.",
+        "Ich habe gesagt, dass ich das sicher mache.",
+        "Ich habe zu lange geredet.",
+        "Ich habe nichts gesagt."
+      ],
+      "answer": 0,
+      "why": "*Sich versprechen* — обмовитися: *ver-* зі *sich* показує помилку. «Пообіцяти» — *versprechen* без *mich*: *Ich habe es versprochen*."
+    },
+    {
+      "id": "inseparable-prefixes-14",
+      "type": "choice",
+      "q": "Es ist nicht leicht, diesen Text ___.",
+      "options": [
+        "zu verstehen",
+        "verzustehen",
+        "zuverstehen",
+        "verstehen zu"
+      ],
+      "answer": 0,
+      "why": "Невідокремлюваний префікс не пускає *zu* всередину: *zu verstehen*, двома словами. Усередині *zu* стоїть лише у відокремлюваних: *aufzustehen*."
+    },
+    {
+      "id": "inseparable-prefixes-15",
+      "type": "choice",
+      "q": "У якому реченні *ver-* показує, що щось пішло не так?",
+      "options": [
+        "Auf dem Weg zum Hotel haben wir uns verfahren.",
+        "Wir haben unser Haus vergrößert.",
+        "Die Blumen im Garten sind verblüht.",
+        "Wir haben im Winter viel Gas verbraucht."
+      ],
+      "answer": 0,
+      "why": "*Sich verfahren* — заблукати машиною, тобто поїхати не туди. *Vergrößern* — зміна від *größer*, *verblühen* і *verbrauchen* — зникнення й витрата."
+    },
+    {
+      "id": "inseparable-prefixes-16",
+      "type": "fill",
+      "q": "Sie hat alle Fragen richtig ___ (beantworten).",
+      "answer": [
+        "beantwortet"
+      ],
+      "why": "Partizip II від *beantworten* — без *ge-*: *beantwortet*. Закінчення *-et*, бо основа на *-t*."
+    },
+    {
+      "id": "inseparable-prefixes-17",
+      "type": "fill",
+      "q": "Wir haben heute lange ___ das neue Projekt gesprochen.",
+      "answer": [
+        "über"
+      ],
+      "hint": "(ми говорили про проєкт)",
+      "why": "*Sprechen über* + Akkusativ — «говорити про». З *be-* прийменник зникає: *Wir haben das neue Projekt besprochen*."
+    },
+    {
+      "id": "inseparable-prefixes-18",
+      "type": "fill",
+      "q": "Der Vertrag endet im Mai, aber wir können ihn um ein Jahr ___.",
+      "answer": [
+        "verlängern"
+      ],
+      "hint": "(зробити довшим; дієслово від länger)",
+      "why": "*Lang → länger → verlängern*: зробити довшим. Умлаут вищого ступеня лишається. Після *können* — інфінітив."
+    },
+    {
+      "id": "inseparable-prefixes-19",
+      "type": "fill",
+      "q": "Das neue Programm ___ uns die Arbeit sehr.",
+      "answer": [
+        "erleichtert"
+      ],
+      "hint": "(полегшує; дієслово від leicht)",
+      "why": "Від *leicht* утворюємо *erleichtern* — полегшити; *das Programm* — третя особа однини: *erleichtert*."
+    },
+    {
+      "id": "inseparable-prefixes-20",
+      "type": "fill",
+      "q": "Ohne Karte haben wir uns in der Altstadt ___ (sich verlaufen).",
+      "answer": [
+        "verlaufen"
+      ],
+      "why": "*Laufen → gelaufen*, з префіксом *ver-* без *ge-*: *verlaufen*. Форма збігається з інфінітивом."
+    },
+    {
+      "id": "inseparable-prefixes-21",
+      "type": "fill",
+      "q": "Ich habe ___ verrechnet: Es sind nicht zwanzig, sondern dreißig Euro.",
+      "answer": [
+        "mich"
+      ],
+      "hint": "(я помилився)",
+      "why": "«Помилитися в підрахунку» — *sich verrechnen*, для *ich* — *mich* (Akkusativ)."
+    },
+    {
+      "id": "inseparable-prefixes-22",
+      "type": "fill",
+      "q": "Es ist mir nicht gelungen, den Fehler ___ (entfernen).",
+      "answer": [
+        "zu entfernen"
+      ],
+      "hint": "(із zu)",
+      "why": "*Ent-* не відокремлюється, тому *zu* стоїть окремо перед дієсловом: *zu entfernen*."
+    },
+    {
+      "id": "inseparable-prefixes-23",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "alle",
+        "E-Mails",
+        "beantwortet"
+      ],
+      "answer": [
+        "Hast du alle E-Mails beantwortet"
+      ],
+      "hint": "Ти відповів на всі листи?",
+      "why": "*Beantworten* + Akkusativ, без *auf*. Partizip II *beantwortet* стоїть у кінці."
+    },
+    {
+      "id": "inseparable-prefixes-24",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "uns",
+        "im",
+        "Wald",
+        "verlaufen"
+      ],
+      "answer": [
+        "Wir haben uns im Wald verlaufen",
+        "Im Wald haben wir uns verlaufen"
+      ],
+      "hint": "Ми заблукали в лісі.",
+      "why": "*Sich verlaufen* — заблукати пішки; *uns* стоїть близько до *haben*, Partizip II — у кінці."
+    },
+    {
+      "id": "inseparable-prefixes-25",
+      "type": "order",
+      "words": [
+        "Warum",
+        "hast",
+        "du",
+        "den",
+        "Brief",
+        "zerrissen"
+      ],
+      "answer": [
+        "Warum hast du den Brief zerrissen"
+      ],
+      "hint": "Чому ти розірвав листа?",
+      "why": "*Zerreißen* — розірвати на шматки, Partizip II *zerrissen* без *ge-*."
+    },
+    {
+      "id": "inseparable-prefixes-26",
+      "type": "order",
+      "words": [
+        "Sie",
+        "hat",
+        "mir",
+        "versprochen",
+        "pünktlich",
+        "zu",
+        "kommen"
+      ],
+      "answer": [
+        "Sie hat mir versprochen, pünktlich zu kommen"
+      ],
+      "hint": "Вона пообіцяла мені прийти вчасно.",
+      "why": "*Versprechen* без *sich* — «пообіцяти», людина стоїть у Dativ (*mir*). Далі йде група з *zu* + інфінітив."
+    }
+  ]
+}

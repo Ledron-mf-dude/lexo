@@ -1,0 +1,338 @@
+{
+  "questions": [
+    {
+      "id": "extended-attributes-1",
+      "type": "choice",
+      "q": "Die gestern ___ Studie sorgt für Diskussionen.",
+      "options": [
+        "veröffentlichte",
+        "veröffentlicht",
+        "veröffentlichende",
+        "veröffentlichten"
+      ],
+      "answer": 0,
+      "why": "Дослідження опублікували, тому Partizip II, а після *die* в однині закінчення *-e*: *veröffentlichte*. Форма без закінчення неможлива перед іменником, *veröffentlichende* означало б, що дослідження саме щось публікує."
+    },
+    {
+      "id": "extended-attributes-2",
+      "type": "choice",
+      "q": "Die ständig ___ Preise machen vielen Familien Sorgen.",
+      "options": [
+        "steigenden",
+        "steigende",
+        "steigend",
+        "steigen"
+      ],
+      "answer": 0,
+      "why": "Ціни самі зростають — Partizip I; після *die* у множині закінчення *-en*: *steigenden*. *steigende* було б без артикля: *ständig steigende Preise*."
+    },
+    {
+      "id": "extended-attributes-3",
+      "type": "choice",
+      "q": "Was bedeutet „der von den Nachbarn gerufene Arzt“?",
+      "options": [
+        "Die Nachbarn haben den Arzt gerufen.",
+        "Der Arzt hat die Nachbarn gerufen.",
+        "Der Arzt ruft gerade die Nachbarn.",
+        "Der Arzt wohnt bei den Nachbarn."
+      ],
+      "answer": 0,
+      "why": "*Gerufen* — Partizip II з пасивним значенням, *von den Nachbarn* називає, хто це зробив. Отже, лікаря викликали сусіди, а не навпаки."
+    },
+    {
+      "id": "extended-attributes-4",
+      "type": "choice",
+      "q": "die Stadt, die sich schnell entwickelt = ___",
+      "options": [
+        "die sich schnell entwickelnde Stadt",
+        "die schnell entwickelnde Stadt",
+        "die sich schnell entwickelte Stadt",
+        "die entwickelnde sich schnell Stadt"
+      ],
+      "answer": 0,
+      "why": "*Sich entwickeln* — зворотне, тому *sich* лишається, а Partizip I стоїть останнім. Без *sich* вийшло б, що місто щось розвиває. Partizip II зворотних дієслів із *sich* перед іменником не ставлять."
+    },
+    {
+      "id": "extended-attributes-5",
+      "type": "choice",
+      "q": "Wir wohnen in einem ___ Haus.",
+      "options": [
+        "vor hundert Jahren gebauten",
+        "gebauten vor hundert Jahren",
+        "vor hundert Jahren gebautes",
+        "vor hundert Jahren gebaut"
+      ],
+      "answer": 0,
+      "why": "Дієприкметник стоїть останнім і має закінчення: Dativ після *in einem* → *gebauten*. *gebautes* — це Nominativ або Akkusativ середнього роду."
+    },
+    {
+      "id": "extended-attributes-6",
+      "type": "choice",
+      "q": "der eben angekommene Zug = ___",
+      "options": [
+        "der Zug, der eben angekommen ist",
+        "der Zug, der eben angekommen hat",
+        "der Zug, der eben angekommen wird",
+        "der Zug, der eben ankommen wird"
+      ],
+      "answer": 0,
+      "why": "*Ankommen* має в Perfekt *sein*: потяг уже прибув сам. Пасив із *wird* тут неможливий, а *ankommen wird* говорить про майбутнє."
+    },
+    {
+      "id": "extended-attributes-7",
+      "type": "choice",
+      "q": "Was sind „die zu lösenden Aufgaben“?",
+      "options": [
+        "Aufgaben, die man lösen muss",
+        "Aufgaben, die man schon gelöst hat",
+        "Aufgaben, die gerade jemand löst",
+        "Aufgaben, die niemand lösen kann"
+      ],
+      "answer": 0,
+      "why": "*Zu* + Partizip I означає «треба (можна) зробити», як *sein + zu*: *die Aufgaben sind zu lösen*. Уже розв'язані завдання — *die gelösten Aufgaben*."
+    },
+    {
+      "id": "extended-attributes-8",
+      "type": "choice",
+      "q": "Яке сполучення неправильне?",
+      "options": [
+        "der den ganzen Tag gearbeitete Mann",
+        "der gestern reparierte Wagen",
+        "die eben eingeschlafenen Kinder",
+        "das laut singende Kind"
+      ],
+      "answer": 0,
+      "why": "*Arbeiten* має *haben* і не має прямого додатка, тому такого означення немає: *der Mann, der den ganzen Tag gearbeitet hat*. Решта правильні: авто відремонтували, діти заснули (*sein*), дитина співає."
+    },
+    {
+      "id": "extended-attributes-9",
+      "type": "choice",
+      "q": "Das ist eine von vielen Menschen ___ App.",
+      "options": [
+        "genutzte",
+        "nutzende",
+        "genutzt",
+        "genutzten"
+      ],
+      "answer": 0,
+      "why": "Застосунком користуються — пасивне значення, Partizip II; після *eine* закінчення *-e*: *genutzte*. *nutzende* означало б, що застосунок сам чимось користується."
+    },
+    {
+      "id": "extended-attributes-10",
+      "type": "choice",
+      "q": "die Autos, die in Japan hergestellt werden = ___",
+      "options": [
+        "die in Japan hergestellten Autos",
+        "die in Japan herstellenden Autos",
+        "die hergestellten in Japan Autos",
+        "die in Japan hergestellte Autos"
+      ],
+      "answer": 0,
+      "why": "Пасив → Partizip II, місце *in Japan* стоїть перед ним, а множина після *die* має *-en*. *herstellenden* означало б, що автомобілі самі щось виробляють."
+    },
+    {
+      "id": "extended-attributes-11",
+      "type": "choice",
+      "q": "die von dem Chef der Firma geschriebene Nachricht: До якого слова належить die?",
+      "options": [
+        "Nachricht",
+        "Firma",
+        "Chef"
+      ],
+      "answer": 0,
+      "why": "Артикль належить до іменника після дієприкметника: *die … geschriebene Nachricht*. *Chef* і *Firma* мають власні артиклі *dem* і *der*."
+    },
+    {
+      "id": "extended-attributes-12",
+      "type": "choice",
+      "q": "In ___ Häusern wohnen viele junge Familien.",
+      "options": [
+        "den neu gebauten",
+        "die neu gebauten",
+        "den neuen gebauten",
+        "den neu gebaute"
+      ],
+      "answer": 0,
+      "why": "Dativ множини: *den … gebauten Häusern*. *Neu* пояснює дієприкметник («щойно збудовані»), тому закінчення не має; *die* — не Dativ."
+    },
+    {
+      "id": "extended-attributes-13",
+      "type": "choice",
+      "q": "das Kind, das auf dem Sofa schläft = ___",
+      "options": [
+        "das auf dem Sofa schlafende Kind",
+        "das auf dem Sofa geschlafene Kind",
+        "das schlafende auf dem Sofa Kind",
+        "das auf dem Sofa schlafend Kind"
+      ],
+      "answer": 0,
+      "why": "Дитина зараз спить — Partizip I, останній у групі та з *-e* після *das*. *Geschlafene* неможливе, бо *schlafen* має *haben* і не має додатка."
+    },
+    {
+      "id": "extended-attributes-14",
+      "type": "fill",
+      "q": "Die im Sommer ___ (renovieren) Schule ist seit Montag wieder offen.",
+      "answer": [
+        "renovierte"
+      ],
+      "why": "Школу відремонтували — Partizip II *renoviert* (без *ge-*, бо *-ieren*) і закінчення *-e* після *die*."
+    },
+    {
+      "id": "extended-attributes-15",
+      "type": "fill",
+      "q": "Der laut ___ (bellen) Hund gehört unserem Nachbarn.",
+      "answer": [
+        "bellende"
+      ],
+      "why": "Собака сам гавкає — Partizip I *bellend*, після *der* закінчення *-e*. *Laut* лишається без закінчення."
+    },
+    {
+      "id": "extended-attributes-16",
+      "type": "fill",
+      "q": "die Zahl, die ständig wächst = die ständig ___ Zahl",
+      "answer": [
+        "wachsende"
+      ],
+      "why": "Активне підрядне → Partizip I від *wachsen*: *wachsend* + *-e*. Голосна не змінюється, бо форму утворюємо від інфінітива."
+    },
+    {
+      "id": "extended-attributes-17",
+      "type": "fill",
+      "q": "die gestern verkauften Bilder = die Bilder, die gestern verkauft ___",
+      "answer": [
+        "wurden",
+        "worden sind",
+        "worden waren"
+      ],
+      "hint": "(werden)",
+      "why": "Partizip II з пасивним значенням → пасив; *gestern* і множина дають *verkauft wurden*. Можливий і Perfekt: *verkauft worden sind*."
+    },
+    {
+      "id": "extended-attributes-18",
+      "type": "fill",
+      "q": "die eben gelandete Maschine = die Maschine, die eben gelandet ___",
+      "answer": [
+        "ist",
+        "war"
+      ],
+      "hint": "(haben чи sein?)",
+      "why": "*Landen* тут має в Perfekt *sein*: літак приземлився сам, тому *gelandet ist*. У розповіді про минуле можливе й *war*."
+    },
+    {
+      "id": "extended-attributes-19",
+      "type": "fill",
+      "q": "Das ist ein ___ schnell verändernder Beruf.",
+      "answer": [
+        "sich"
+      ],
+      "hint": "(професія, що швидко змінюється)",
+      "why": "*Sich verändern* («змінюватися») зберігає *sich* і перед іменником: *ein sich schnell verändernder Beruf*. Без нього бракувало б додатка."
+    },
+    {
+      "id": "extended-attributes-20",
+      "type": "fill",
+      "q": "die zu beantwortenden Fragen = die Fragen, die man beantworten ___",
+      "answer": [
+        "muss"
+      ],
+      "hint": "(müssen)",
+      "why": "*Zu* + Partizip I = треба зробити: *beantworten muss*, те саме, що *die zu beantworten sind*."
+    },
+    {
+      "id": "extended-attributes-21",
+      "type": "fill",
+      "q": "Mit dem neu ___ (entwickeln) Programm arbeitet man schneller.",
+      "answer": [
+        "entwickelten"
+      ],
+      "why": "Програму розробили — Partizip II *entwickelt* (без *ge-* через *ent-*), а після *dem* закінчення *-en*."
+    },
+    {
+      "id": "extended-attributes-22",
+      "type": "order",
+      "words": [
+        "Die",
+        "gestern",
+        "eröffnete",
+        "Ausstellung",
+        "ist",
+        "sehr",
+        "interessant"
+      ],
+      "answer": [
+        "Die gestern eröffnete Ausstellung ist sehr interessant"
+      ],
+      "hint": "Відкрита вчора виставка дуже цікава.",
+      "why": "Між артиклем та іменником: спершу *gestern*, останнім — дієприкметник *eröffnete*."
+    },
+    {
+      "id": "extended-attributes-23",
+      "type": "order",
+      "words": [
+        "Wir",
+        "suchen",
+        "eine",
+        "gut",
+        "Deutsch",
+        "sprechende",
+        "Kollegin"
+      ],
+      "answer": [
+        "Wir suchen eine gut Deutsch sprechende Kollegin"
+      ],
+      "hint": "Ми шукаємо колегу, яка добре говорить німецькою.",
+      "why": "Partizip I *sprechende* стоїть прямо перед *Kollegin*, решта (*gut Deutsch*) — перед ним, як у підрядному *die gut Deutsch spricht*."
+    },
+    {
+      "id": "extended-attributes-24",
+      "type": "order",
+      "words": [
+        "Der",
+        "aus Köln",
+        "kommende",
+        "Zug",
+        "hat",
+        "Verspätung"
+      ],
+      "answer": [
+        "Der aus Köln kommende Zug hat Verspätung"
+      ],
+      "hint": "Потяг, що прямує з Кельна, запізнюється.",
+      "why": "Українською означення після іменника, німецькою — перед ним: *der aus Köln kommende Zug*."
+    },
+    {
+      "id": "extended-attributes-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "von meinem Vater",
+        "reparierte",
+        "Fahrrad",
+        "fährt",
+        "wieder"
+      ],
+      "answer": [
+        "Das von meinem Vater reparierte Fahrrad fährt wieder"
+      ],
+      "hint": "Велосипед, відремонтований моїм татом, знову їздить.",
+      "why": "Виконавця називає *von* + Dativ, він стоїть перед дієприкметником *reparierte*."
+    },
+    {
+      "id": "extended-attributes-26",
+      "type": "order",
+      "words": [
+        "Das ist",
+        "ein",
+        "sich",
+        "schnell",
+        "entwickelndes",
+        "Land"
+      ],
+      "answer": [
+        "Das ist ein sich schnell entwickelndes Land"
+      ],
+      "hint": "Це країна, що швидко розвивається.",
+      "why": "*Sich* стоїть на початку групи, дієприкметник — останнім; після *ein* середній рід має *-es*."
+    }
+  ]
+}

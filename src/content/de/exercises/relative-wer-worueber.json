@@ -1,0 +1,338 @@
+{
+  "questions": [
+    {
+      "id": "relative-wer-worueber-1",
+      "type": "choice",
+      "q": "___ zu spät kommt, der muss draußen warten.",
+      "options": [
+        "Wer",
+        "Wen",
+        "Wem",
+        "Was"
+      ],
+      "answer": 0,
+      "why": "Хто запізнюється? Це підмет свого речення, тому Nominativ *wer*. *wen* і *wem* були б додатками, а *was* — не про людину."
+    },
+    {
+      "id": "relative-wer-worueber-2",
+      "type": "choice",
+      "q": "___ das nicht gefällt, der kann nach Hause gehen.",
+      "options": [
+        "Wem",
+        "Wer",
+        "Wen",
+        "Was"
+      ],
+      "answer": 0,
+      "why": "*Gefallen* вимагає Dativ: кому не подобається — *wem*. *der* у другій частині не означає, що й у першій має бути Nominativ *wer*."
+    },
+    {
+      "id": "relative-wer-worueber-3",
+      "type": "choice",
+      "q": "___ dieses Thema interessiert, der findet im Internet mehr Informationen.",
+      "options": [
+        "Wen",
+        "Wer",
+        "Wem",
+        "Wessen"
+      ],
+      "answer": 0,
+      "why": "Тема цікавить кого? *Interessieren* має Akkusativ, тому *wen*. *Wer* було б правильним із *sich interessieren für*."
+    },
+    {
+      "id": "relative-wer-worueber-4",
+      "type": "choice",
+      "q": "Wer ständig lügt, ___ glaubt man nicht mehr.",
+      "options": [
+        "dem",
+        "der",
+        "den",
+        "er"
+      ],
+      "answer": 0,
+      "why": "*Glauben* + людина в Dativ: «тому не вірять» — *dem*. Відмінок другого слова залежить від дієслова другої частини, а не від *wer*."
+    },
+    {
+      "id": "relative-wer-worueber-5",
+      "type": "choice",
+      "q": "Endlich Ferien! Das ist etwas, ___ ich mich das ganze Jahr freue.",
+      "options": [
+        "worauf",
+        "was",
+        "womit",
+        "darauf"
+      ],
+      "answer": 0,
+      "why": "*Sich freuen auf* має прийменник, після *etwas* він зливається з *wor-*: *worauf*. *was* не передає прийменника, а *darauf* не приєднує підрядного."
+    },
+    {
+      "id": "relative-wer-worueber-6",
+      "type": "choice",
+      "q": "Lukas hat die Prüfung bestanden, ___ sich seine Eltern sehr freuen.",
+      "options": [
+        "worüber",
+        "was",
+        "das",
+        "darüber"
+      ],
+      "answer": 0,
+      "why": "Підрядне коментує все речення, а *sich freuen* тут має *über*: *worüber*. *was* було б без прийменника (*was sie freut*), після *darüber* дієслово стояло б на другому місці."
+    },
+    {
+      "id": "relative-wer-worueber-7",
+      "type": "choice",
+      "q": "Die Schauspielerin, ___ alle sprechen, kommt aus Wien.",
+      "options": [
+        "über die",
+        "worüber",
+        "über was",
+        "über der"
+      ],
+      "answer": 0,
+      "why": "Перед комою іменник, ще й людина, тому прийменник + *die*. *worüber* можливе після *alles, etwas, nichts* або про все речення; *über* тут має Akkusativ, а не *der*."
+    },
+    {
+      "id": "relative-wer-worueber-8",
+      "type": "choice",
+      "q": "Ich werde den Tag nie vergessen, ___ wir uns kennengelernt haben.",
+      "options": [
+        "an dem",
+        "wann",
+        "wenn",
+        "was"
+      ],
+      "answer": 0,
+      "why": "*An einem Tag* → *der Tag, an dem*. Українське «коли» спокушає сказати *wann*, але воно лише питає; *wenn* не вживають про один раз у минулому."
+    },
+    {
+      "id": "relative-wer-worueber-9",
+      "type": "choice",
+      "q": "Das war die Zeit, ___ ich noch bei meinen Eltern wohnte.",
+      "options": [
+        "in der",
+        "in dem",
+        "wann",
+        "wenn"
+      ],
+      "answer": 0,
+      "why": "*Die Zeit* — жіночий рід, Dativ після *in*: *in der*. *in dem* пасує до *der Moment*, *wann* буває лише в питаннях."
+    },
+    {
+      "id": "relative-wer-worueber-10",
+      "type": "choice",
+      "q": "Der Zug hatte zwei Stunden Verspätung, ___.",
+      "options": [
+        "weshalb wir den Termin verpasst haben",
+        "weshalb haben wir den Termin verpasst",
+        "weshalb wir haben den Termin verpasst",
+        "deshalb wir den Termin verpasst haben"
+      ],
+      "answer": 0,
+      "why": "*Weshalb* («через що») вводить підрядне: дієслово *haben* у кінці. Із *deshalb* порядок інший: *deshalb haben wir…*"
+    },
+    {
+      "id": "relative-wer-worueber-11",
+      "type": "choice",
+      "q": "У якому реченні слово після коми можна пропустити?",
+      "options": [
+        "Wer Zeit hat, der kann uns helfen.",
+        "Wer so etwas sagt, dem glaube ich nicht.",
+        "Wer Hilfe braucht, den rufe ich an.",
+        "Wer zuerst kommt, dem gebe ich das Buch."
+      ],
+      "answer": 0,
+      "why": "Пропускаємо, коли відмінки однакові: *Wer* і *der* — обидва Nominativ. В інших реченнях *dem* і *den* стоять в іншому відмінку, ніж *wer*, тому потрібні."
+    },
+    {
+      "id": "relative-wer-worueber-12",
+      "type": "choice",
+      "q": "Sie ist vom Fahrrad gefallen, ___ sie sich den Arm gebrochen hat.",
+      "options": [
+        "wobei",
+        "worüber",
+        "womit",
+        "woran"
+      ],
+      "answer": 0,
+      "why": "*Wobei* — «при цьому»: рука зламалася під час падіння. *worüber*, *womit* і *woran* потребують дієслова зі своїм прийменником, а тут його немає."
+    },
+    {
+      "id": "relative-wer-worueber-13",
+      "type": "choice",
+      "q": "Der Chef kritisierte den Bericht, ___ Anna ihn noch einmal schrieb.",
+      "options": [
+        "woraufhin",
+        "worüber",
+        "woran",
+        "womit"
+      ],
+      "answer": 0,
+      "why": "*Woraufhin* — «після чого, у відповідь на що»: критика спричинила нову дію. У *schreiben* тут немає прийменника *über*, *an* чи *mit*."
+    },
+    {
+      "id": "relative-wer-worueber-14",
+      "type": "fill",
+      "q": "___ viel liest, lernt viel.",
+      "answer": [
+        "Wer"
+      ],
+      "hint": "(хто)",
+      "why": "«Хто …, той …» починається з *wer*; тут це підмет до *liest*. *Der* у другій частині пропущено, бо воно теж було б у Nominativ."
+    },
+    {
+      "id": "relative-wer-worueber-15",
+      "type": "fill",
+      "q": "___ man hilft, der ist meistens dankbar.",
+      "answer": [
+        "Wem"
+      ],
+      "hint": "(wer, wen чи wem?)",
+      "why": "*Helfen* вимагає Dativ: кому допомагають — *wem*. *der* у другій частині — підмет до *ist*."
+    },
+    {
+      "id": "relative-wer-worueber-16",
+      "type": "fill",
+      "q": "Wer das nicht versteht, ___ erkläre ich es gern noch einmal.",
+      "answer": [
+        "dem"
+      ],
+      "hint": "(der, den чи dem?)",
+      "why": "*Erklären* + людина в Dativ: «тому поясню» — *dem*. Пропустити його не можна, бо *wer* стоїть у Nominativ."
+    },
+    {
+      "id": "relative-wer-worueber-17",
+      "type": "fill",
+      "q": "Das ist leider alles, ___ ich mich erinnern kann.",
+      "answer": [
+        "woran"
+      ],
+      "hint": "(одне слово; sich erinnern an)",
+      "why": "*Sich erinnern an* після *alles* → *woran*. Саме *was* втратило б прийменник."
+    },
+    {
+      "id": "relative-wer-worueber-18",
+      "type": "fill",
+      "q": "Er hat sich nicht einmal entschuldigt, ___ ich mich sehr geärgert habe.",
+      "answer": [
+        "worüber"
+      ],
+      "hint": "(одне слово; sich ärgern über)",
+      "why": "Підрядне коментує все речення, а *sich ärgern* має прийменник *über*: *worüber*."
+    },
+    {
+      "id": "relative-wer-worueber-19",
+      "type": "fill",
+      "q": "Es gibt fast nichts, ___ mein kleiner Bruder Angst hat.",
+      "answer": [
+        "wovor"
+      ],
+      "hint": "(одне слово; Angst haben vor)",
+      "why": "*Angst haben vor* після *nichts* → *wovor*. Перед приголосною беремо *wo-*, а не *wor-*."
+    },
+    {
+      "id": "relative-wer-worueber-20",
+      "type": "fill",
+      "q": "Das Projekt, an ___ wir seit Monaten arbeiten, ist fast fertig.",
+      "answer": [
+        "dem",
+        "welchem"
+      ],
+      "why": "Перед комою іменник *das Projekt*, тому прийменник + *dem* (Dativ після *arbeiten an*), а не *woran*."
+    },
+    {
+      "id": "relative-wer-worueber-21",
+      "type": "fill",
+      "q": "Genau in dem Moment, in ___ ich die Tür öffnete, klingelte das Telefon.",
+      "answer": [
+        "dem",
+        "welchem"
+      ],
+      "why": "*Der Moment* — чоловічий рід, питання «коли?», тому Dativ: *in dem*. «Коли» тут не перекладаємо словом *wann*."
+    },
+    {
+      "id": "relative-wer-worueber-22",
+      "type": "order",
+      "words": [
+        "Wer",
+        "Fragen hat",
+        "kann",
+        "mich",
+        "jederzeit",
+        "anrufen"
+      ],
+      "answer": [
+        "Wer Fragen hat, kann mich jederzeit anrufen"
+      ],
+      "hint": "Хто має запитання, може мені будь-коли зателефонувати.",
+      "why": "*Wer* — підмет, дієслово *hat* у кінці підрядного. *Der* пропущено, тому після коми одразу *kann*."
+    },
+    {
+      "id": "relative-wer-worueber-23",
+      "type": "order",
+      "words": [
+        "Das ist",
+        "etwas",
+        "worüber",
+        "wir",
+        "reden",
+        "müssen"
+      ],
+      "answer": [
+        "Das ist etwas, worüber wir reden müssen"
+      ],
+      "hint": "Це те, про що нам треба поговорити.",
+      "why": "*Reden über* після *etwas* → *worüber*. Модальне дієслово стоїть у самому кінці."
+    },
+    {
+      "id": "relative-wer-worueber-24",
+      "type": "order",
+      "words": [
+        "Sie hat",
+        "die Stelle",
+        "bekommen",
+        "womit",
+        "niemand",
+        "gerechnet hat"
+      ],
+      "answer": [
+        "Sie hat die Stelle bekommen, womit niemand gerechnet hat"
+      ],
+      "hint": "Вона отримала це місце, на що ніхто не сподівався.",
+      "why": "*Rechnen mit* → *womit*; підрядне коментує все речення, тому стоїть у кінці."
+    },
+    {
+      "id": "relative-wer-worueber-25",
+      "type": "order",
+      "words": [
+        "Wem",
+        "das",
+        "nicht gefällt",
+        "der",
+        "soll",
+        "es",
+        "sagen"
+      ],
+      "answer": [
+        "Wem das nicht gefällt, der soll es sagen"
+      ],
+      "hint": "Кому це не подобається, той хай скаже.",
+      "why": "*Gefallen* вимагає Dativ *wem*, а в другій частині *der* — підмет до *soll*."
+    },
+    {
+      "id": "relative-wer-worueber-26",
+      "type": "order",
+      "words": [
+        "Das war",
+        "der Tag",
+        "an dem",
+        "alles",
+        "begann"
+      ],
+      "answer": [
+        "Das war der Tag, an dem alles begann"
+      ],
+      "hint": "То був день, коли все почалося.",
+      "why": "Після *der Tag* «коли» — це *an dem*; дієслово *begann* стоїть у кінці."
+    }
+  ]
+}

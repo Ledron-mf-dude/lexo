@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "id": "formal-informal-1",
+      "type": "choice",
+      "q": "Ви пишете у фірму й не знаєте, хто читатиме лист: „___ Damen und Herren, …“",
+      "options": [
+        "Sehr geehrte",
+        "Sehr geehrten",
+        "Sehr geehrter",
+        "Sehr geehrt"
+      ],
+      "answer": 0,
+      "why": "Множина без артикля: *geehrte Damen und Herren*. *geehrter* — лише для чоловіка: *Sehr geehrter Herr Weber*."
+    },
+    {
+      "id": "formal-informal-2",
+      "type": "choice",
+      "q": "Яке слово пасує до офіційного листа: „Wir haben Ihre Unterlagen ___“?",
+      "options": [
+        "erhalten",
+        "gekriegt",
+        "geholt",
+        "genommen"
+      ],
+      "answer": 0,
+      "why": "*erhalten* — офіційне «отримати». *gekriegt* означає те саме, але це розмовне слово. *geholt* — «сходили й забрали», *genommen* — «узяли»."
+    },
+    {
+      "id": "formal-informal-3",
+      "type": "choice",
+      "q": "Як спитати про ціну в офіційному листі?",
+      "options": [
+        "Ich möchte mich nach dem Preis erkundigen.",
+        "Was kostet das denn?",
+        "Sag mal, wie viel kostet das?",
+        "Kannst du mir mal den Preis sagen?"
+      ],
+      "answer": 0,
+      "why": "*sich erkundigen nach* — офіційне «довідатися». Частки *denn, mal* і звертання на *du* належать розмові."
+    },
+    {
+      "id": "formal-informal-4",
+      "type": "choice",
+      "q": "Ich wäre ___ dankbar, wenn Sie mir helfen könnten.",
+      "options": [
+        "Ihnen",
+        "Sie",
+        "Ihr",
+        "dir"
+      ],
+      "answer": 0,
+      "why": "*dankbar* + Dativ: *Ihnen*. *dir* змішало б «ти» і «Ви» в одному реченні."
+    },
+    {
+      "id": "formal-informal-5",
+      "type": "choice",
+      "q": "Лист починається зі „Sehr geehrte Frau Klein,“. Як писати перше речення?",
+      "options": [
+        "vielen Dank für Ihre Nachricht.",
+        "Vielen Dank für Ihre Nachricht.",
+        "vielen Dank für ihre Nachricht.",
+        "vielen dank für Ihre Nachricht."
+      ],
+      "answer": 0,
+      "why": "Після коми у звертанні — мала літера. *Ihre* («Ваша») — з великої, іменник *Dank* теж."
+    },
+    {
+      "id": "formal-informal-6",
+      "type": "choice",
+      "q": "Чим закінчити заяву на роботу?",
+      "options": [
+        "Mit freundlichen Grüßen",
+        "Liebe Grüße und bis bald",
+        "Mach's gut!",
+        "Tschüss, dein Max"
+      ],
+      "answer": 0,
+      "why": "Офіційне прощання — *Mit freundlichen Grüßen*, без коми після нього. Решта — для друзів і родини."
+    },
+    {
+      "id": "formal-informal-7",
+      "type": "choice",
+      "q": "Що означає розмовне „Ich hab nix gekriegt“?",
+      "options": [
+        "Ich habe nichts bekommen.",
+        "Ich habe nichts verstanden.",
+        "Ich habe nichts gegessen.",
+        "Ich habe niemanden getroffen."
+      ],
+      "answer": 0,
+      "why": "*hab* = *habe*, *nix* = *nichts*, *kriegen* = *bekommen*."
+    },
+    {
+      "id": "formal-informal-8",
+      "type": "choice",
+      "q": "___ kündige ich meinen Vertrag zum 31. März.",
+      "options": [
+        "Hiermit",
+        "Womit",
+        "Hierher",
+        "Wobei"
+      ],
+      "answer": 0,
+      "why": "*hiermit* — «цим листом», типове для заяв. Після *womit* і *wobei* дієслово стояло б у кінці, а *hierher* — «сюди»."
+    },
+    {
+      "id": "formal-informal-9",
+      "type": "choice",
+      "q": "Яке речення годиться для листа до установи?",
+      "options": [
+        "Da ich an diesem Tag verhindert bin, bitte ich um einen neuen Termin.",
+        "Da hab ich keine Zeit, gib mir bitte einen neuen Termin.",
+        "Ich kann da nicht, weil ich hab keine Zeit.",
+        "Geht's vielleicht auch an einem anderen Tag?"
+      ],
+      "answer": 0,
+      "why": "*da* + дієслово в кінці й *bitten um* — офіційний стиль. *hab*, *geht's*, звертання на *du* і прямий порядок після *weil* — розмовні."
+    },
+    {
+      "id": "formal-informal-10",
+      "type": "choice",
+      "q": "___ des schlechten Wetters wurde der Flug gestrichen.",
+      "options": [
+        "Aufgrund",
+        "Weil",
+        "Da",
+        "Denn"
+      ],
+      "answer": 0,
+      "why": "Перед іменником у Genitiv потрібен прийменник: *aufgrund*. *weil, da, denn* — сполучники, після них іде ціле речення."
+    },
+    {
+      "id": "formal-informal-11",
+      "type": "choice",
+      "q": "У якому реченні змішано два стилі?",
+      "options": [
+        "Sehr geehrter Herr Weber, kannst du mir helfen?",
+        "Hallo Tom, kannst du mir helfen?",
+        "Sehr geehrter Herr Weber, könnten Sie mir helfen?",
+        "Liebe Anna, hast du am Samstag Zeit?"
+      ],
+      "answer": 0,
+      "why": "*Sehr geehrter* вимагає *Sie*, а *kannst du* — для друзів. В інших реченнях звертання й займенник пасують одне одному."
+    },
+    {
+      "id": "formal-informal-12",
+      "type": "choice",
+      "q": "Що правильно сказати про „Ich komme nicht, weil ich hab keine Zeit“?",
+      "options": [
+        "У розмові це часто чути, а на письмі потрібне „weil ich keine Zeit habe“.",
+        "Так правильно писати й у заяві.",
+        "Носії мови так ніколи не кажуть.",
+        "Це особливо ввічлива форма."
+      ],
+      "answer": 0,
+      "why": "Прямий порядок після *weil* — ознака розмови. У письмовому тексті дієслово стоїть у кінці."
+    },
+    {
+      "id": "formal-informal-13",
+      "type": "choice",
+      "q": "Könnten Sie mir bitte mitteilen, ___?",
+      "options": [
+        "wann das Büro geöffnet ist",
+        "wann ist das Büro geöffnet",
+        "das Büro wann geöffnet ist",
+        "wann das Büro ist geöffnet"
+      ],
+      "answer": 0,
+      "why": "Офіційне непряме питання — підрядне: питальне слово на початку, *ist* у самому кінці."
+    },
+    {
+      "id": "formal-informal-14",
+      "type": "fill",
+      "q": "Sehr ___ (geehrt) Herr Weber, ich habe eine Frage zu Ihrem Angebot.",
+      "answer": [
+        "geehrter"
+      ],
+      "why": "Чоловічий рід без артикля: *geehrter Herr*. До жінки — *geehrte Frau*."
+    },
+    {
+      "id": "formal-informal-15",
+      "type": "fill",
+      "q": "Bezug nehmend ___ Ihre Anzeige bewerbe ich mich um die Stelle.",
+      "answer": [
+        "auf"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Bezug nehmen auf* + Akkusativ — «посилаючись на»."
+    },
+    {
+      "id": "formal-informal-16",
+      "type": "fill",
+      "q": "Ich bedanke mich ___ Ihre schnelle Antwort.",
+      "answer": [
+        "für"
+      ],
+      "hint": "(прийменник)",
+      "why": "*sich bedanken für* + Akkusativ — «дякувати за»."
+    },
+    {
+      "id": "formal-informal-17",
+      "type": "fill",
+      "q": "Ich würde mich freuen, wenn Sie mir bald antworten ___ (werden).",
+      "answer": [
+        "würden"
+      ],
+      "hint": "(Konjunktiv II)",
+      "why": "Ввічливе бажання: Konjunktiv II в обох частинах, *würden* у кінці підрядного."
+    },
+    {
+      "id": "formal-informal-18",
+      "type": "fill",
+      "q": "Sehr geehrte Frau Klein, ich freue mich auf ___ Antwort.",
+      "answer": [
+        "Ihre"
+      ],
+      "strict": true,
+      "hint": "(Ваша; зважайте на велику літеру)",
+      "why": "Ввічливе «Ваша» пишемо з великої: *Ihre*. З малої *ihre* означало б «її» або «їхня», тому тут рахується велика літера."
+    },
+    {
+      "id": "formal-informal-19",
+      "type": "fill",
+      "q": "___ (können) Sie mir bitte die Unterlagen schicken?",
+      "answer": [
+        "Könnten"
+      ],
+      "hint": "(Konjunktiv II)",
+      "why": "Konjunktiv II робить прохання ввічливішим: *Könnten Sie*, а не *Können Sie*."
+    },
+    {
+      "id": "formal-informal-20",
+      "type": "fill",
+      "q": "Anbei sende ich Ihnen die ___ (gewünscht) Unterlagen.",
+      "answer": [
+        "gewünschten"
+      ],
+      "why": "Після *die* у множині прикметник має *-en*: *die gewünschten Unterlagen*. *Anbei* — офіційне «додаю до листа»."
+    },
+    {
+      "id": "formal-informal-21",
+      "type": "order",
+      "words": [
+        "Hiermit",
+        "kündige",
+        "ich",
+        "meinen",
+        "Vertrag"
+      ],
+      "answer": [
+        "Hiermit kündige ich meinen Vertrag",
+        "Ich kündige hiermit meinen Vertrag",
+        "Meinen Vertrag kündige ich hiermit"
+      ],
+      "hint": "Цим я розриваю свій договір.",
+      "why": "*hiermit* займає перше місце, тому далі дієслово, а потім підмет."
+    },
+    {
+      "id": "formal-informal-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "möchte",
+        "mich",
+        "nach",
+        "dem",
+        "Preis",
+        "erkundigen"
+      ],
+      "answer": [
+        "Ich möchte mich nach dem Preis erkundigen"
+      ],
+      "hint": "Я хотів би довідатися про ціну.",
+      "why": "*sich erkundigen nach* + Dativ; інфінітив — у кінці."
+    },
+    {
+      "id": "formal-informal-23",
+      "type": "order",
+      "words": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "bitte",
+        "die",
+        "Unterlagen",
+        "schicken"
+      ],
+      "answer": [
+        "Könnten Sie mir bitte die Unterlagen schicken",
+        "Könnten Sie mir die Unterlagen bitte schicken"
+      ],
+      "hint": "Чи не могли б Ви надіслати мені документи?",
+      "why": "Ввічливе питання: *Könnten Sie*, потім займенник *mir*, інфінітив у кінці."
+    },
+    {
+      "id": "formal-informal-24",
+      "type": "order",
+      "words": [
+        "Ich",
+        "wäre",
+        "Ihnen",
+        "dankbar",
+        "wenn",
+        "Sie",
+        "mich",
+        "anrufen",
+        "könnten"
+      ],
+      "answer": [
+        "Ich wäre Ihnen dankbar, wenn Sie mich anrufen könnten",
+        "Wenn Sie mich anrufen könnten, wäre ich Ihnen dankbar"
+      ],
+      "hint": "Я був би Вам вдячний, якби Ви могли мені зателефонувати.",
+      "why": "Konjunktiv II в обох частинах; у підрядному *könnten* стоїть останнім."
+    },
+    {
+      "id": "formal-informal-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "Ihre",
+        "Bewerbung",
+        "erhalten"
+      ],
+      "answer": [
+        "Wir haben Ihre Bewerbung erhalten",
+        "Ihre Bewerbung haben wir erhalten"
+      ],
+      "hint": "Ми отримали Вашу заяву на роботу.",
+      "why": "*erhalten* — офіційне «отримати», Partizip II збігається з інфінітивом і стоїть у кінці."
+    }
+  ]
+}

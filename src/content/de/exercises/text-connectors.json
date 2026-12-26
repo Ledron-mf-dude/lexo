@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "id": "text-connectors-1",
+      "type": "choice",
+      "q": "Ich kann heute nicht mitkommen, ich bin ___ krank.",
+      "options": [
+        "nämlich",
+        "denn",
+        "weil",
+        "zumal"
+      ],
+      "answer": 0,
+      "why": "*nämlich* пояснює причину й стоїть усередині речення, після дієслова. *denn* стояло б перед *ich*, а *weil* і *zumal* відсунули б *bin* у кінець."
+    },
+    {
+      "id": "text-connectors-2",
+      "type": "choice",
+      "q": "Das Hotel war laut. Außerdem ___.",
+      "options": [
+        "war es zu teuer",
+        "es war zu teuer",
+        "es zu teuer war",
+        "zu teuer es war"
+      ],
+      "answer": 0,
+      "why": "*außerdem* займає перше місце, тому далі одразу дієслово. *es war* підказує українське «крім того, він був», а дієслово в кінці буває лише в підрядному."
+    },
+    {
+      "id": "text-connectors-3",
+      "type": "choice",
+      "q": "Wir bleiben heute zu Hause, ___ es stark regnet.",
+      "options": [
+        "zumal",
+        "nämlich",
+        "außerdem",
+        "daraufhin"
+      ],
+      "answer": 0,
+      "why": "Дієслово *regnet* у кінці, отже потрібен сполучник підрядного: *zumal* — «тим більше що». Решта слів — прислівники."
+    },
+    {
+      "id": "text-connectors-4",
+      "type": "choice",
+      "q": "Kaum war ich zu Hause, ___.",
+      "options": [
+        "klingelte das Telefon",
+        "das Telefon klingelte",
+        "dass das Telefon klingelte",
+        "das Telefon klingeln"
+      ],
+      "answer": 0,
+      "why": "Після частини з *kaum* друга починається з дієслова (або з *da* + дієслово). Українське «щойно…, телефон задзвонив» має інший порядок."
+    },
+    {
+      "id": "text-connectors-5",
+      "type": "choice",
+      "q": "Im Preis sind Frühstück ___ Parkplatz enthalten.",
+      "options": [
+        "sowie",
+        "zumal",
+        "nämlich",
+        "außerdem"
+      ],
+      "answer": 0,
+      "why": "*sowie* — «а також», з'єднує окремі слова, як *und*. *außerdem* — прислівник, він два іменники без *und* не з'єднує."
+    },
+    {
+      "id": "text-connectors-6",
+      "type": "choice",
+      "q": "Der Kunde beschwerte sich beim Chef. ___ bekam er sein Geld zurück.",
+      "options": [
+        "Daraufhin",
+        "Nämlich",
+        "Zumal",
+        "Sooft"
+      ],
+      "answer": 0,
+      "why": "*daraufhin* — «після цього й через це», далі дієслово. *nämlich* не може починати речення, *zumal* і *sooft* вводять підрядне."
+    },
+    {
+      "id": "text-connectors-7",
+      "type": "choice",
+      "q": "Da bist du ja ___! Ich warte schon eine Stunde auf dich.",
+      "options": [
+        "endlich",
+        "schließlich",
+        "letztendlich",
+        "anschließend"
+      ],
+      "answer": 0,
+      "why": "Довго чекали — *endlich*. *schließlich* і *letztendlich* — підсумок ряду подій, *anschließend* — «після цього»."
+    },
+    {
+      "id": "text-connectors-8",
+      "type": "choice",
+      "q": "___ ich in Wien bin, besuche ich meine Tante.",
+      "options": [
+        "Sooft",
+        "Kaum",
+        "Inzwischen",
+        "Daraufhin"
+      ],
+      "answer": 0,
+      "why": "«Щоразу як» — *sooft*, дієслово *bin* у кінці. Після *kaum, inzwischen, daraufhin* дієслово стояло б одразу."
+    },
+    {
+      "id": "text-connectors-9",
+      "type": "choice",
+      "q": "Ich koche jetzt. Du kannst ___ den Tisch decken.",
+      "options": [
+        "währenddessen",
+        "daraufhin",
+        "kaum",
+        "zumal"
+      ],
+      "answer": 0,
+      "hint": "(у той самий час)",
+      "why": "Дві дії водночас — *währenddessen*. *daraufhin* — реакція після події, *kaum* — «ледве», *zumal* вводить підрядне."
+    },
+    {
+      "id": "text-connectors-10",
+      "type": "choice",
+      "q": "Die Teilnehmer kommen teils aus Köln, ___ aus Bonn.",
+      "options": [
+        "teils",
+        "teil",
+        "mal",
+        "sowie"
+      ],
+      "answer": 0,
+      "why": "Парне слово повторюється: *teils … teils*. *mal* має свою пару: *mal … mal*."
+    },
+    {
+      "id": "text-connectors-11",
+      "type": "choice",
+      "q": "Anna und Tom sind acht ___ zehn Jahre alt.",
+      "options": [
+        "beziehungsweise",
+        "nämlich",
+        "zumal",
+        "sooft"
+      ],
+      "answer": 0,
+      "why": "«Відповідно»: Анні вісім, Томові десять. *nämlich* уточнювало б щось уже назване, *zumal* і *sooft* вводять речення."
+    },
+    {
+      "id": "text-connectors-12",
+      "type": "choice",
+      "q": "У якому реченні „inzwischen“ означає «вже, на цей момент»?",
+      "options": [
+        "Er war arbeitslos, aber inzwischen hat er eine Stelle.",
+        "Koch du, ich decke inzwischen den Tisch.",
+        "Geh einkaufen, inzwischen räume ich auf.",
+        "Ich telefoniere kurz, trink du inzwischen deinen Kaffee."
+      ],
+      "answer": 0,
+      "why": "Тут порівнюємо «тоді» й «тепер»: уже має роботу. В інших реченнях дві дії йдуть водночас — «тим часом»."
+    },
+    {
+      "id": "text-connectors-13",
+      "type": "choice",
+      "q": "___ lässt sich sagen, dass das Projekt ein Erfolg war.",
+      "options": [
+        "Zusammenfassend",
+        "Zumal",
+        "Nämlich",
+        "Sooft"
+      ],
+      "answer": 0,
+      "why": "Висновок абзацу: *zusammenfassend lässt sich sagen*. *nämlich* на початку не стоїть, а *zumal* і *sooft* потребують дієслова в кінці."
+    },
+    {
+      "id": "text-connectors-14",
+      "type": "fill",
+      "q": "Nur einer hat auf meine Mail geantwortet, ___ Tom.",
+      "answer": [
+        "nämlich",
+        "und zwar"
+      ],
+      "hint": "(а саме)",
+      "why": "Уточнення «а саме» — *nämlich* перед словом, яке воно пояснює; можна й *und zwar*."
+    },
+    {
+      "id": "text-connectors-15",
+      "type": "fill",
+      "q": "Kaum ___ (sein) wir am Strand, begann es zu regnen.",
+      "answer": [
+        "waren"
+      ],
+      "why": "Після *kaum* одразу дієслово; *begann* показує минулий час: *waren wir*."
+    },
+    {
+      "id": "text-connectors-16",
+      "type": "fill",
+      "q": "Sooft er Zeit ___ (haben), geht er schwimmen.",
+      "answer": [
+        "hat"
+      ],
+      "hint": "(Präsens)",
+      "why": "*sooft* — підрядний сполучник, дієслово в кінці: *Zeit hat*."
+    },
+    {
+      "id": "text-connectors-17",
+      "type": "fill",
+      "q": "Das Zimmer war klein. ___ war es schmutzig.",
+      "answer": [
+        "Außerdem",
+        "Zudem",
+        "Darüber hinaus",
+        "Überdies",
+        "Obendrein",
+        "Zusätzlich",
+        "Ferner"
+      ],
+      "hint": "(крім того)",
+      "why": "Додаємо ще один недолік: *außerdem*, письмові *zudem, darüber hinaus*. Після них одразу дієслово *war*."
+    },
+    {
+      "id": "text-connectors-18",
+      "type": "fill",
+      "q": "Ich habe zwei Termine, ___ zwar am Montag und am Mittwoch.",
+      "answer": [
+        "und"
+      ],
+      "why": "Уточнення «а саме» — сталий вираз *und zwar*."
+    },
+    {
+      "id": "text-connectors-19",
+      "type": "fill",
+      "q": "Im April wechselt das Wetter ständig: Mal scheint die Sonne, ___ regnet es.",
+      "answer": [
+        "mal"
+      ],
+      "why": "Парне слово *mal … mal* — «то… то». Після кожного *mal* одразу дієслово."
+    },
+    {
+      "id": "text-connectors-20",
+      "type": "fill",
+      "q": "Zunächst wird das Gemüse gewaschen, ___ wird es klein geschnitten.",
+      "answer": [
+        "anschließend"
+      ],
+      "hint": "(після цього; слово на an-)",
+      "why": "*zunächst … anschließend* — «спершу… після цього». Далі дієслово *wird*."
+    },
+    {
+      "id": "text-connectors-21",
+      "type": "order",
+      "words": [
+        "Ich",
+        "komme",
+        "nicht",
+        "mit",
+        "ich",
+        "bin",
+        "nämlich",
+        "krank"
+      ],
+      "answer": [
+        "Ich komme nicht mit, ich bin nämlich krank"
+      ],
+      "hint": "Я не піду з вами, я, бачте, хворий.",
+      "why": "*nämlich* не починає речення, а стоїть після дієслова *bin*."
+    },
+    {
+      "id": "text-connectors-22",
+      "type": "order",
+      "words": [
+        "Kaum",
+        "war",
+        "ich",
+        "zu",
+        "Hause",
+        "klingelte",
+        "das",
+        "Telefon"
+      ],
+      "answer": [
+        "Kaum war ich zu Hause, klingelte das Telefon"
+      ],
+      "hint": "Щойно я опинився вдома, задзвонив телефон.",
+      "why": "*kaum* + дієслово, а після коми — знову дієслово."
+    },
+    {
+      "id": "text-connectors-23",
+      "type": "order",
+      "words": [
+        "Zudem",
+        "ist",
+        "die",
+        "Wohnung",
+        "viel",
+        "zu",
+        "teuer"
+      ],
+      "answer": [
+        "Zudem ist die Wohnung viel zu teuer",
+        "Die Wohnung ist zudem viel zu teuer"
+      ],
+      "hint": "До того ж квартира надто дорога.",
+      "why": "*zudem* займає перше місце, далі дієслово; воно може стояти й після дієслова."
+    },
+    {
+      "id": "text-connectors-24",
+      "type": "order",
+      "words": [
+        "Sooft",
+        "ich",
+        "ihn",
+        "sehe",
+        "lacht",
+        "er"
+      ],
+      "answer": [
+        "Sooft ich ihn sehe, lacht er",
+        "Er lacht, sooft ich ihn sehe"
+      ],
+      "hint": "Щоразу, як я його бачу, він сміється.",
+      "why": "У підрядному з *sooft* дієслово в кінці; якщо воно перше, головне починається з дієслова."
+    },
+    {
+      "id": "text-connectors-25",
+      "type": "order",
+      "words": [
+        "Was",
+        "habt",
+        "ihr",
+        "inzwischen",
+        "gemacht"
+      ],
+      "answer": [
+        "Was habt ihr inzwischen gemacht"
+      ],
+      "hint": "Що ви тим часом робили?",
+      "why": "*inzwischen* — «тим часом», стоїть у середині, перед *gemacht*."
+    }
+  ]
+}

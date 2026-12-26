@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "derselbe-der-gleiche-1",
+      "type": "choice",
+      "q": "Meine Schwester und ich haben uns ___ Handy gekauft, jede ihr eigenes.",
+      "options": [
+        "das gleiche",
+        "dasselbe",
+        "den gleichen",
+        "das gleich"
+      ],
+      "answer": 0,
+      "why": "Телефонів два, вони лише однакові: *das gleiche*. *dasselbe* означало б один телефон на двох; *den gleichen* — чоловічий рід."
+    },
+    {
+      "id": "derselbe-der-gleiche-2",
+      "type": "choice",
+      "q": "Wir wohnen in ___ Haus: ich im ersten Stock, Tom im dritten.",
+      "options": [
+        "demselben",
+        "derselben",
+        "denselben",
+        "dasselbe"
+      ],
+      "answer": 0,
+      "why": "Будинок один: *derselbe*. *Das Haus* після *in* (де?) — Dativ: *demselben*. *derselben* — жіночий рід, *dasselbe* — Nominativ або Akkusativ."
+    },
+    {
+      "id": "derselbe-der-gleiche-3",
+      "type": "choice",
+      "q": "Lea hat ___ Tasche wie ich.",
+      "options": [
+        "die gleiche",
+        "die gleichen",
+        "der gleichen",
+        "die gleich"
+      ],
+      "answer": 0,
+      "why": "Сумок дві, такі самі — *die gleiche*: Akkusativ жіночого роду однини, закінчення *-e*. Без закінчення *gleich* перед іменником не стоїть."
+    },
+    {
+      "id": "derselbe-der-gleiche-4",
+      "type": "choice",
+      "q": "Er trägt den gleichen Pullover ___ sein Bruder.",
+      "options": [
+        "wie",
+        "als",
+        "so",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Однаковість показуємо словом *wie*. *Als* стоїть після вищого ступеня: *größer als*."
+    },
+    {
+      "id": "derselbe-der-gleiche-5",
+      "type": "choice",
+      "q": "Meine Eltern arbeiten beide ___ Krankenhaus.",
+      "options": [
+        "im selben",
+        "im demselben",
+        "in selben",
+        "im derselben"
+      ],
+      "answer": 0,
+      "why": "Прийменник уже злився з артиклем (*im = in dem*), тому далі окремо *selben*. *im demselben* мало б артикль двічі."
+    },
+    {
+      "id": "derselbe-der-gleiche-6",
+      "type": "choice",
+      "q": "Was bedeutet „Tom und Lukas fahren dasselbe Auto“ genau genommen?",
+      "options": [
+        "Sie benutzen zusammen ein Auto.",
+        "Jeder hat ein eigenes Auto, beide sind rot.",
+        "Tom hat Lukas sein Auto verkauft.",
+        "Beide wollen ein neues Auto kaufen."
+      ],
+      "answer": 0,
+      "why": "За точним значенням *dasselbe* — той самий, один-єдиний автомобіль. Дві однакові машини — *das gleiche Auto*."
+    },
+    {
+      "id": "derselbe-der-gleiche-7",
+      "type": "choice",
+      "q": "„Anna hat das gleiche Fahrrad wie ich.“ Wie viele Fahrräder sind es, genau genommen?",
+      "options": [
+        "zwei",
+        "eins",
+        "keins"
+      ],
+      "answer": 0,
+      "why": "*Das gleiche* — «такий самий»: один велосипед в Анни, другий у мене. Один спільний був би *dasselbe Fahrrad*."
+    },
+    {
+      "id": "derselbe-der-gleiche-8",
+      "type": "choice",
+      "q": "Wir sind mit ___ Bus gekommen wie ihr.",
+      "options": [
+        "demselben",
+        "derselben",
+        "denselben",
+        "derselbe"
+      ],
+      "answer": 0,
+      "why": "*Mit* + Dativ, *der Bus* → *demselben*. *denselben* — Akkusativ, *derselbe* — Nominativ."
+    },
+    {
+      "id": "derselbe-der-gleiche-9",
+      "type": "choice",
+      "q": "Lea und ich sind ___ Tag geboren.",
+      "options": [
+        "am selben",
+        "am demselben",
+        "an selben",
+        "im selben"
+      ],
+      "answer": 0,
+      "why": "«Того самого дня»: з днями — *am*, а після злитого прийменника окремо *selben*. *am demselben* мало б артикль двічі."
+    },
+    {
+      "id": "derselbe-der-gleiche-10",
+      "type": "choice",
+      "q": "Ich habe heute ___ Fehler gemacht wie gestern.",
+      "options": [
+        "denselben",
+        "derselbe",
+        "demselben",
+        "dasselbe"
+      ],
+      "answer": 0,
+      "why": "*Machen* має Akkusativ, *der Fehler* → *denselben*. *derselbe* — Nominativ, *dasselbe* — середній рід."
+    },
+    {
+      "id": "derselbe-der-gleiche-11",
+      "type": "choice",
+      "q": "Das sind ___ Leute, die wir gestern im Zug gesehen haben.",
+      "options": [
+        "dieselben",
+        "derselben",
+        "denselben",
+        "dieselbe"
+      ],
+      "answer": 0,
+      "why": "*Leute* — множина, Nominativ після *sein*: *dieselben*. *dieselbe* — однина жіночого роду."
+    },
+    {
+      "id": "derselbe-der-gleiche-12",
+      "type": "choice",
+      "q": "Warte kurz, ich komme ___!",
+      "options": [
+        "gleich",
+        "gleiche",
+        "gleichen",
+        "dasselbe"
+      ],
+      "answer": 0,
+      "why": "*Gleich* без закінчення — «зараз, за мить». Форми із закінченням стоять лише перед іменником."
+    },
+    {
+      "id": "derselbe-der-gleiche-13",
+      "type": "choice",
+      "q": "Lea und Anna schlafen in ___ Zimmer, aber ihre Betten stehen weit auseinander.",
+      "options": [
+        "demselben",
+        "dem gleich",
+        "derselben",
+        "dasselbe"
+      ],
+      "answer": 0,
+      "why": "Кімната одна, *das Zimmer* у Dativ: *demselben*. *dem gleich* бракує закінчення, *derselben* — жіночий рід."
+    },
+    {
+      "id": "derselbe-der-gleiche-14",
+      "type": "fill",
+      "q": "Mein Vater geht seit zwanzig Jahren zu ___ Arzt.",
+      "answer": [
+        "demselben"
+      ],
+      "hint": "(derselbe)",
+      "why": "Лікар один — *derselbe*; після *zu* Dativ: *demselben Arzt*. Змінюються обидві частини слова."
+    },
+    {
+      "id": "derselbe-der-gleiche-15",
+      "type": "fill",
+      "q": "Tom und ich haben in Mathe ___ Lehrerin: Frau Klein.",
+      "answer": [
+        "dieselbe"
+      ],
+      "hint": "(derselbe)",
+      "why": "Учителька одна — *dieselbe*, Akkusativ жіночого роду збігається з Nominativ."
+    },
+    {
+      "id": "derselbe-der-gleiche-16",
+      "type": "fill",
+      "q": "Ich trage heute ___ Jacke wie gestern, ich habe ja nur eine.",
+      "answer": [
+        "dieselbe"
+      ],
+      "hint": "(derselbe)",
+      "why": "Куртка одна-єдина, тому *dieselbe*: Akkusativ жіночого роду."
+    },
+    {
+      "id": "derselbe-der-gleiche-17",
+      "type": "fill",
+      "q": "Beide Züge fahren vom ___ Gleis ab.",
+      "answer": [
+        "selben",
+        "gleichen"
+      ],
+      "hint": "(той самий)",
+      "why": "Колія одна, а *vom* уже містить артикль, тому окремо *selben*. У розмові кажуть і *vom gleichen Gleis*."
+    },
+    {
+      "id": "derselbe-der-gleiche-18",
+      "type": "fill",
+      "q": "Mein Nachbar hat sich den ___ Fernseher gekauft wie ich.",
+      "answer": [
+        "gleichen"
+      ],
+      "hint": "(такий самий)",
+      "why": "Телевізорів два, модель однакова: *den gleichen*, Akkusativ чоловічого роду. *denselben* означало б один телевізор на двох."
+    },
+    {
+      "id": "derselbe-der-gleiche-19",
+      "type": "fill",
+      "q": "Er hat das gleiche Fahrrad ___ ich.",
+      "answer": [
+        "wie"
+      ],
+      "why": "Після *der gleiche* порівнюємо зі словом *wie*, а не *als*."
+    },
+    {
+      "id": "derselbe-der-gleiche-20",
+      "type": "fill",
+      "q": "Unser Sohn stellt jeden Tag ___ Fragen.",
+      "answer": [
+        "dieselben"
+      ],
+      "hint": "(derselbe)",
+      "why": "Множина, Akkusativ: *dieselben Fragen*. Обидві частини мають форму множини: *die-* і *-selben*."
+    },
+    {
+      "id": "derselbe-der-gleiche-21",
+      "type": "order",
+      "words": [
+        "Wir",
+        "wohnen",
+        "in",
+        "derselben",
+        "Straße"
+      ],
+      "answer": [
+        "Wir wohnen in derselben Straße",
+        "In derselben Straße wohnen wir"
+      ],
+      "hint": "Ми живемо на тій самій вулиці.",
+      "why": "Вулиця одна; після *in* (де?) Dativ жіночого роду: *derselben*."
+    },
+    {
+      "id": "derselbe-der-gleiche-22",
+      "type": "order",
+      "words": [
+        "Sie",
+        "trägt",
+        "das gleiche",
+        "Kleid",
+        "wie ich"
+      ],
+      "answer": [
+        "Sie trägt das gleiche Kleid wie ich"
+      ],
+      "hint": "На ній така сама сукня, як на мені.",
+      "why": "Сукень дві — *das gleiche*, порівняння — з *wie*."
+    },
+    {
+      "id": "derselbe-der-gleiche-23",
+      "type": "order",
+      "words": [
+        "Meine Freundin",
+        "hat",
+        "am selben",
+        "Tag",
+        "Geburtstag",
+        "wie ich"
+      ],
+      "answer": [
+        "Meine Freundin hat am selben Tag Geburtstag wie ich",
+        "Meine Freundin hat am selben Tag wie ich Geburtstag",
+        "Am selben Tag wie ich hat meine Freundin Geburtstag"
+      ],
+      "hint": "У моєї подруги день народження того самого дня, що й у мене.",
+      "why": "*Am* уже містить артикль, тому *selben* окремо. *Wie ich* може стояти після *Tag* або в кінці."
+    },
+    {
+      "id": "derselbe-der-gleiche-24",
+      "type": "order",
+      "words": [
+        "Warum",
+        "machst du",
+        "immer",
+        "denselben",
+        "Fehler"
+      ],
+      "answer": [
+        "Warum machst du immer denselben Fehler"
+      ],
+      "hint": "Чому ти завжди робиш ту саму помилку?",
+      "why": "*Der Fehler* в Akkusativ: *denselben*. У питанні дієслово одразу після *warum*."
+    },
+    {
+      "id": "derselbe-der-gleiche-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "gestern",
+        "denselben",
+        "Film",
+        "gesehen"
+      ],
+      "answer": [
+        "Wir haben gestern denselben Film gesehen",
+        "Gestern haben wir denselben Film gesehen",
+        "Denselben Film haben wir gestern gesehen"
+      ],
+      "hint": "Учора ми дивилися той самий фільм.",
+      "why": "Akkusativ чоловічого роду — *denselben Film*; Partizip II у кінці."
+    }
+  ]
+}

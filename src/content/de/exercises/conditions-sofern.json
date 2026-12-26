@@ -1,0 +1,336 @@
+{
+  "questions": [
+    {
+      "id": "conditions-sofern-1",
+      "type": "choice",
+      "q": "Bei Regen bleiben wir zu Hause. Wir gehen also wandern, ___ es regnet.",
+      "options": [
+        "es sei denn,",
+        "sofern",
+        "vorausgesetzt,",
+        "falls"
+      ],
+      "answer": 0,
+      "why": "Дощ — це виняток, за якого ми не йдемо, тому *es sei denn* («хіба що»). *sofern*, *vorausgesetzt* і *falls* означали б, що ми йдемо саме за умови дощу."
+    },
+    {
+      "id": "conditions-sofern-2",
+      "type": "choice",
+      "q": "Ich komme zu deiner Party, es sei denn, ___.",
+      "options": [
+        "ich muss arbeiten",
+        "ich arbeiten muss",
+        "muss ich arbeiten",
+        "dass ich muss arbeiten"
+      ],
+      "answer": 0,
+      "why": "Після *es sei denn* без *dass* іде звичайне речення: підмет, дієслово на другому місці. Дієслово в кінці можливе лише з *dass*: *dass ich arbeiten muss*."
+    },
+    {
+      "id": "conditions-sofern-3",
+      "type": "choice",
+      "q": "___, wie viel Gepäck du hast, nehmen wir den Bus oder ein Taxi.",
+      "options": [
+        "Je nachdem",
+        "Sofern",
+        "Soviel",
+        "Vorausgesetzt"
+      ],
+      "answer": 0,
+      "why": "Рішення залежить від відповіді на питання «скільки багажу?», тому *je nachdem, wie viel…* («залежно від того»). *Sofern* і *vorausgesetzt* не вводять непрямого питання."
+    },
+    {
+      "id": "conditions-sofern-4",
+      "type": "choice",
+      "q": "Je nach ___ dauert die Fahrt zwei bis drei Stunden.",
+      "options": [
+        "Verkehr",
+        "den Verkehr",
+        "des Verkehrs",
+        "wie der Verkehr ist"
+      ],
+      "answer": 0,
+      "why": "*Je nach* — прийменник з Dativ, іменник зазвичай без артикля: *je nach Verkehr*. *den* — Akkusativ, *des* — Genitiv, а ціле речення вводить *je nachdem*, а не *je nach*."
+    },
+    {
+      "id": "conditions-sofern-5",
+      "type": "choice",
+      "q": "___ ich weiß, ist das Museum montags geschlossen.",
+      "options": [
+        "Soweit",
+        "Soviel wie",
+        "Falls",
+        "Je nachdem"
+      ],
+      "answer": 0,
+      "why": "«Наскільки мені відомо» — *soweit ich weiß* (або *soviel ich weiß*). *Wie* тут зайве, а *falls* вводить умову, а не застереження «якщо не помиляюся»."
+    },
+    {
+      "id": "conditions-sofern-6",
+      "type": "choice",
+      "q": "Sie bekommen Ihr Geld zurück, ___ Sie die Rechnung noch haben.",
+      "options": [
+        "sofern",
+        "es sei denn,",
+        "je nachdem",
+        "angenommen"
+      ],
+      "answer": 0,
+      "why": "Чек — умова повернення грошей, дієслово *haben* у кінці: *sofern*. *es sei denn* назвало б чек винятком, а *je nachdem* потребує *ob* або питального слова."
+    },
+    {
+      "id": "conditions-sofern-7",
+      "type": "choice",
+      "q": "Angenommen, ___, ziehst du dann nach Hamburg?",
+      "options": [
+        "du bekommst die Stelle",
+        "bekommst du die Stelle",
+        "du die Stelle bekommst",
+        "dass du bekommst die Stelle"
+      ],
+      "answer": 0,
+      "why": "Після *angenommen* без *dass* порядок звичайний: *du bekommst die Stelle*. Дієслово в кінці потребує *dass*: *dass du die Stelle bekommst*."
+    },
+    {
+      "id": "conditions-sofern-8",
+      "type": "choice",
+      "q": "Was bedeutet „Ich fahre mit, es sei denn, ich bin krank“?",
+      "options": [
+        "Ich fahre mit, wenn ich nicht krank bin.",
+        "Ich fahre mit, obwohl ich krank bin.",
+        "Ich fahre nicht mit, weil ich krank bin.",
+        "Ich fahre nur mit, wenn ich krank bin."
+      ],
+      "answer": 0,
+      "why": "*Es sei denn* називає виняток і дорівнює *wenn … nicht*: поїду, якщо не буду хворий. Чи я хворий, ще невідомо, тому *weil* і *obwohl* не підходять."
+    },
+    {
+      "id": "conditions-sofern-9",
+      "type": "choice",
+      "q": "Welcher Satz bedeutet dasselbe wie „Ich helfe dir, wenn ich nicht arbeiten muss“?",
+      "options": [
+        "Ich helfe dir, es sei denn, ich muss arbeiten.",
+        "Ich helfe dir, es sei denn, ich muss nicht arbeiten.",
+        "Ich helfe dir, vorausgesetzt, ich muss arbeiten.",
+        "Ich helfe dir, sofern ich arbeiten muss."
+      ],
+      "answer": 0,
+      "why": "*Wenn … nicht* → *es sei denn* без *nicht*: заперечення вже є у вислові. Якщо лишити *nicht*, вийде протилежне: допоможу лише тоді, коли працюю."
+    },
+    {
+      "id": "conditions-sofern-10",
+      "type": "choice",
+      "q": "Kommst du mit ans Meer? — Es kommt darauf an, ___ ich Urlaub bekomme.",
+      "options": [
+        "ob",
+        "falls",
+        "sofern",
+        "es sei denn"
+      ],
+      "answer": 0,
+      "why": "*Es kommt darauf an* («залежить від того») вимагає непрямого питання: чи отримаю відпустку — *ob*. *falls* і *sofern* означають «якщо», а не «чи»."
+    },
+    {
+      "id": "conditions-sofern-11",
+      "type": "choice",
+      "q": "Je nachdem, ___, essen wir drinnen oder draußen.",
+      "options": [
+        "wie das Wetter ist",
+        "wie ist das Wetter",
+        "dass das Wetter gut ist",
+        "das Wetter ist gut"
+      ],
+      "answer": 0,
+      "why": "Після *je nachdem* іде непряме питання, дієслово в кінці: *wie das Wetter ist*. *dass* тут неможливе, а *wie ist das Wetter* має порядок прямого питання."
+    },
+    {
+      "id": "conditions-sofern-12",
+      "type": "choice",
+      "q": "Soviel ich weiß, ___.",
+      "options": [
+        "ist Lea im Urlaub",
+        "Lea ist im Urlaub",
+        "Lea im Urlaub ist",
+        "dass Lea im Urlaub ist"
+      ],
+      "answer": 0,
+      "why": "*Soviel ich weiß* — підрядне на першому місці, тому головна частина починається з дієслова: *ist Lea*. Порядок «підмет + дієслово» після коми підказує українська."
+    },
+    {
+      "id": "conditions-sofern-13",
+      "type": "choice",
+      "q": "Der Vertrag gilt auch nächstes Jahr, vorausgesetzt, ___ beide Seiten einverstanden sind.",
+      "options": [
+        "dass",
+        "ob",
+        "wenn",
+        "wie"
+      ],
+      "answer": 0,
+      "why": "Дієслово *sind* стоїть у кінці, отже потрібне *dass*: *vorausgesetzt, dass …*. *wenn* зайве, бо умову вже виражає *vorausgesetzt*; *ob* означає «чи»."
+    },
+    {
+      "id": "conditions-sofern-14",
+      "type": "fill",
+      "q": "Sie können kostenlos absagen, es sei ___, Sie sagen erst am selben Tag Bescheid.",
+      "answer": [
+        "denn"
+      ],
+      "hint": "(хіба що)",
+      "why": "Сталий вислів *es sei denn* — «хіба що»: виняток, коли скасування вже не безкоштовне."
+    },
+    {
+      "id": "conditions-sofern-15",
+      "type": "fill",
+      "q": "Je ___, wann du kommst, essen wir um sieben oder um acht.",
+      "answer": [
+        "nachdem"
+      ],
+      "hint": "(залежно від того)",
+      "why": "Далі йде питальне слово *wann* і ціле речення, тому *je nachdem*. *Je nach* поєднується лише з іменником."
+    },
+    {
+      "id": "conditions-sofern-16",
+      "type": "fill",
+      "q": "Je ___ Alter bezahlen Kinder fünf oder acht Euro.",
+      "answer": [
+        "nach"
+      ],
+      "hint": "(залежно від віку)",
+      "why": "Перед іменником — прийменник *je nach* + Dativ: *je nach Alter*. *Je nachdem* потребувало б цілого речення: *je nachdem, wie alt sie sind*."
+    },
+    {
+      "id": "conditions-sofern-17",
+      "type": "fill",
+      "q": "___ ich weiß, hat Tom keine Geschwister.",
+      "answer": [
+        "Soviel",
+        "Soweit"
+      ],
+      "hint": "(наскільки)",
+      "why": "Обидва сполучники підходять: *soviel ich weiß* і *soweit ich weiß* — «наскільки мені відомо». Слово *wie* не додаємо."
+    },
+    {
+      "id": "conditions-sofern-18",
+      "type": "fill",
+      "q": "Wir fahren mit dem Rad, es sei denn, es regnet. = Wir fahren mit dem Rad, außer ___ es regnet.",
+      "answer": [
+        "wenn"
+      ],
+      "why": "*Es sei denn* = *außer wenn* («крім випадку, коли»). Після *wenn* дієслово стоїть у кінці, а *nicht* не потрібне в жодному з двох речень."
+    },
+    {
+      "id": "conditions-sofern-19",
+      "type": "fill",
+      "q": "___, du hättest eine Million Euro: Was würdest du tun?",
+      "answer": [
+        "Angenommen"
+      ],
+      "hint": "(припустімо; annehmen)",
+      "why": "«Припустімо» — Partizip II від *annehmen*: *angenommen*. Без *dass* порядок звичайний, а уявна ситуація потребує *hättest*."
+    },
+    {
+      "id": "conditions-sofern-20",
+      "type": "fill",
+      "q": "Vorausgesetzt, dass alle pünktlich ___ (sein), können wir um neun anfangen.",
+      "answer": [
+        "sind"
+      ],
+      "why": "Після *vorausgesetzt, dass* дієслово стоїть у кінці, підмет *alle* — множина: *sind*. Умова реальна, тому не *wären*."
+    },
+    {
+      "id": "conditions-sofern-21",
+      "type": "fill",
+      "q": "Das Konzert findet im Park statt, vorausgesetzt, das Wetter ___ (bleiben) gut.",
+      "answer": [
+        "bleibt"
+      ],
+      "why": "Без *dass* порядок звичайний: *das Wetter bleibt gut*. Умова реальна, тому Präsens."
+    },
+    {
+      "id": "conditions-sofern-22",
+      "type": "order",
+      "words": [
+        "Ich komme",
+        "es sei denn",
+        "ich",
+        "muss",
+        "arbeiten"
+      ],
+      "answer": [
+        "Ich komme, es sei denn, ich muss arbeiten"
+      ],
+      "hint": "Я прийду, хіба що мені доведеться працювати.",
+      "why": "Після *es sei denn* — звичайний порядок: *ich muss arbeiten*. Вислів стоїть лише після головного речення."
+    },
+    {
+      "id": "conditions-sofern-23",
+      "type": "order",
+      "words": [
+        "Soweit",
+        "ich weiß",
+        "ist",
+        "Lea",
+        "verheiratet"
+      ],
+      "answer": [
+        "Soweit ich weiß, ist Lea verheiratet",
+        "Lea ist, soweit ich weiß, verheiratet",
+        "Lea ist verheiratet, soweit ich weiß"
+      ],
+      "hint": "Наскільки мені відомо, Леа заміжня.",
+      "why": "Якщо *soweit ich weiß* стоїть на початку, далі одразу дієслово *ist*. Вислів можна вставити й усередину або в кінець речення."
+    },
+    {
+      "id": "conditions-sofern-24",
+      "type": "order",
+      "words": [
+        "Je nachdem",
+        "wie",
+        "das Wetter",
+        "wird",
+        "bleiben wir",
+        "zwei oder drei Tage"
+      ],
+      "answer": [
+        "Je nachdem, wie das Wetter wird, bleiben wir zwei oder drei Tage"
+      ],
+      "hint": "Залежно від того, яка буде погода, ми лишимося на два або три дні.",
+      "why": "Після *je nachdem* — непряме питання з дієсловом у кінці (*wie das Wetter wird*), а головна частина починається з *bleiben*."
+    },
+    {
+      "id": "conditions-sofern-25",
+      "type": "order",
+      "words": [
+        "Angenommen",
+        "du",
+        "gewinnst",
+        "viel Geld",
+        "was",
+        "machst du",
+        "dann"
+      ],
+      "answer": [
+        "Angenommen, du gewinnst viel Geld, was machst du dann"
+      ],
+      "hint": "Припустімо, ти виграєш багато грошей, що ти тоді зробиш?",
+      "why": "Без *dass* після *angenommen* порядок звичайний: *du gewinnst*. Далі йде пряме питання *was machst du*."
+    },
+    {
+      "id": "conditions-sofern-26",
+      "type": "order",
+      "words": [
+        "Es kommt darauf an",
+        "ob",
+        "wir",
+        "genug Zeit",
+        "haben"
+      ],
+      "answer": [
+        "Es kommt darauf an, ob wir genug Zeit haben"
+      ],
+      "hint": "Це залежить від того, чи матимемо ми досить часу.",
+      "why": "Після *es kommt darauf an* — непряме питання з *ob*, дієслово *haben* у кінці."
+    }
+  ]
+}

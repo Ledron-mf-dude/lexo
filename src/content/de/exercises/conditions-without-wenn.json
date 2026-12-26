@@ -1,0 +1,333 @@
+{
+  "questions": [
+    {
+      "id": "conditions-without-wenn-1",
+      "type": "choice",
+      "q": "___ ich das gewusst, wäre ich früher gekommen.",
+      "options": [
+        "Hätte",
+        "Wenn",
+        "Habe",
+        "Würde"
+      ],
+      "answer": 0,
+      "why": "Без *wenn* дієслово виходить на перше місце, а *wissen* утворює минуле з *haben*: *Hätte ich das gewusst*. Із *Wenn* допоміжне дієслово мало б стояти в кінці (*Wenn ich das gewusst hätte*), а *Würde* потребує інфінітива, не *gewusst*."
+    },
+    {
+      "id": "conditions-without-wenn-2",
+      "type": "choice",
+      "q": "___ du früher losgefahren, hättest du den Zug noch bekommen.",
+      "options": [
+        "Wärst",
+        "Hättest",
+        "Würdest",
+        "Warst"
+      ],
+      "answer": 0,
+      "why": "*Losfahren* — рух, у Perfekt має *sein*, тому нереальне минуле — *Wärst du losgefahren*. *Hättest* підказує друга частина, але там інше дієслово (*bekommen*); *Warst* без Umlaut не означає «якби»."
+    },
+    {
+      "id": "conditions-without-wenn-3",
+      "type": "choice",
+      "q": "___ Sie noch Fragen haben, rufen Sie uns bitte an.",
+      "options": [
+        "Sollten",
+        "Hätten",
+        "Sollen",
+        "Wären"
+      ],
+      "answer": 0,
+      "why": "Офіційне «якщо раптом» — *Sollten Sie … haben*. *Hätten* і *Wären* не поєднуються з інфінітивом *haben*, а *Sollen* без форми *sollten* умови не виражає."
+    },
+    {
+      "id": "conditions-without-wenn-4",
+      "type": "choice",
+      "q": "Was bedeutet „Sollte es morgen regnen, findet das Fest in der Schule statt“?",
+      "options": [
+        "Wenn es morgen regnet, ist das Fest in der Schule.",
+        "Es ist gut, wenn es morgen regnet.",
+        "Bei Regen gibt es kein Fest.",
+        "Morgen regnet es sicher."
+      ],
+      "answer": 0,
+      "why": "*Sollte* на першому місці означає «якщо раптом», а не «слід би» і не «напевно»: якщо піде дощ, свято буде у школі."
+    },
+    {
+      "id": "conditions-without-wenn-5",
+      "type": "choice",
+      "q": "Er geht an mir vorbei, als ___.",
+      "options": [
+        "hätte er mich nicht gesehen",
+        "er hätte mich nicht gesehen",
+        "ob hätte er mich nicht gesehen",
+        "er mich nicht gesehen hätte"
+      ],
+      "answer": 0,
+      "why": "Після *als* без *ob* одразу стоїть дієслово, а тоді підмет: *als hätte er*. Дієслово в кінці потребує *als ob*, а *als ob hätte* змішує обидва порядки."
+    },
+    {
+      "id": "conditions-without-wenn-6",
+      "type": "choice",
+      "q": "Am nächsten Tag tat sie so, als ob nichts passiert ___.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Після *als ob* дієслово в кінці, а *passieren* має *sein*: *passiert wäre*. *hätte* було б для дієслів із *haben*, *würde* потребує інфінітива."
+    },
+    {
+      "id": "conditions-without-wenn-7",
+      "type": "choice",
+      "q": "Hätte ich Medizin studiert, ___ ich heute Arzt.",
+      "options": [
+        "wäre",
+        "würde",
+        "hätte",
+        "war"
+      ],
+      "answer": 0,
+      "why": "Умова минула, а наслідок теперішній (*heute*), тому просто *wäre*. *würde* потребувало б ще інфінітива (*würde … sein*), а *war* — реальне минуле."
+    },
+    {
+      "id": "conditions-without-wenn-8",
+      "type": "choice",
+      "q": "Zum Glück hast du mich geweckt, sonst ___ ich den Zug verpasst.",
+      "options": [
+        "hätte",
+        "wäre",
+        "würde",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "*Sonst* замінює умову «якби ти мене не розбудив», тому нереальне минуле: *hätte … verpasst*. *verpassen* має *haben*, отже не *wäre*; *habe* означало б, що я справді запізнився."
+    },
+    {
+      "id": "conditions-without-wenn-9",
+      "type": "choice",
+      "q": "___ besserem Wetter wären wir wandern gegangen.",
+      "options": [
+        "Bei",
+        "Ohne",
+        "Wenn",
+        "Für"
+      ],
+      "answer": 0,
+      "why": "*Bei* + Dativ замінює умову: «за кращої погоди». *Ohne* і *Für* потребують Akkusativ, а після *Wenn* мало б іти ціле речення."
+    },
+    {
+      "id": "conditions-without-wenn-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Wäre das Hotel nicht so teuer, würden wir länger bleiben.",
+        "Wenn wäre das Hotel nicht so teuer, würden wir länger bleiben.",
+        "Wäre nicht so teuer das Hotel, würden wir länger bleiben.",
+        "Wäre das Hotel nicht so teuer, wir länger bleiben würden."
+      ],
+      "answer": 0,
+      "hint": "Якби готель не був такий дорогий, ми б лишилися довше.",
+      "why": "Або *wenn*, або дієслово на першому місці, разом вони не бувають. Одразу після *wäre* іде підмет *das Hotel*. Після коми знову дієслово: *würden wir*."
+    },
+    {
+      "id": "conditions-without-wenn-11",
+      "type": "choice",
+      "q": "Sie spricht Deutsch, als ___ sie in Berlin aufgewachsen.",
+      "options": [
+        "wäre",
+        "hätte",
+        "ob",
+        "würde"
+      ],
+      "answer": 0,
+      "why": "*Aufwachsen* (вирости) має *sein*, дія відбулася раніше: *als wäre sie aufgewachsen*. З *ob* у кінці бракувало б *wäre*: *als ob sie in Berlin aufgewachsen wäre*."
+    },
+    {
+      "id": "conditions-without-wenn-12",
+      "type": "choice",
+      "q": "Welcher Satz bedeutet dasselbe wie „Ohne deine Hilfe hätte ich die Prüfung nicht bestanden“?",
+      "options": [
+        "Hättest du mir nicht geholfen, hätte ich die Prüfung nicht bestanden.",
+        "Hättest du mir geholfen, hätte ich die Prüfung bestanden.",
+        "Du hast mir nicht geholfen, und ich habe die Prüfung nicht bestanden.",
+        "Ich habe die Prüfung ohne Hilfe bestanden."
+      ],
+      "answer": 0,
+      "why": "*Ohne deine Hilfe* = «якби ти не допоміг». Насправді ти допоміг, і я склав іспит. Умова без *nicht* (*Hättest du mir geholfen*) означала б, що допомоги не було."
+    },
+    {
+      "id": "conditions-without-wenn-13",
+      "type": "choice",
+      "q": "Du siehst aus, als ___ du müde.",
+      "options": [
+        "wärst",
+        "ob",
+        "hättest",
+        "würdest"
+      ],
+      "answer": 0,
+      "why": "*Müde sein* → *als wärst du müde*: дієслово стоїть одразу після *als*. З *ob* бракує дієслова в кінці, а *müde* не поєднується з *hättest*."
+    },
+    {
+      "id": "conditions-without-wenn-14",
+      "type": "fill",
+      "q": "___ (haben) ich mehr Zeit, würde ich wieder Klavier spielen.",
+      "answer": [
+        "Hätte"
+      ],
+      "why": "Це «якби» без *wenn*, тому Konjunktiv II на першому місці: *Hätte ich mehr Zeit*. *Habe* не пасує до *würde* в головній частині."
+    },
+    {
+      "id": "conditions-without-wenn-15",
+      "type": "fill",
+      "q": "___ (sein) wir gestern zu Hause geblieben, hätten wir das Konzert verpasst.",
+      "answer": [
+        "Wären"
+      ],
+      "why": "*Bleiben* має в Perfekt *sein*, отже *Wären wir geblieben*. Форма на *-en*, бо підмет *wir*."
+    },
+    {
+      "id": "conditions-without-wenn-16",
+      "type": "fill",
+      "q": "___ (sollen) Sie den Termin absagen müssen, melden Sie sich bitte rechtzeitig.",
+      "answer": [
+        "Sollten"
+      ],
+      "why": "Офіційне «якщо Вам раптом доведеться»: *Sollten Sie … müssen*. Потрібна саме форма *sollten*, а не *sollen*."
+    },
+    {
+      "id": "conditions-without-wenn-17",
+      "type": "fill",
+      "q": "Er tut so, als ob er mich nicht kennen würde. = Er tut so, als ___ er mich nicht kennen.",
+      "answer": [
+        "würde"
+      ],
+      "why": "Коли *ob* зникає, дієслово з кінця переходить одразу за *als*: *als würde er mich nicht kennen*."
+    },
+    {
+      "id": "conditions-without-wenn-18",
+      "type": "fill",
+      "q": "Sie lächelt, als ___ (haben) sie die Prüfung schon bestanden.",
+      "answer": [
+        "hätte",
+        "habe"
+      ],
+      "why": "Порівняння «ніби вже склала»: *als hätte sie … bestanden*. У книжках і газетах тут буває і Konjunktiv I *habe*, але *hat* після *als* не підходить."
+    },
+    {
+      "id": "conditions-without-wenn-19",
+      "type": "fill",
+      "q": "Beeil dich, ___ verpassen wir den Bus!",
+      "answer": [
+        "sonst",
+        "andernfalls",
+        "ansonsten"
+      ],
+      "hint": "(інакше)",
+      "why": "*Sonst* — «інакше»: якщо не поспішиш, ми запізнимося. *Andernfalls* і *ansonsten* мають той самий зміст, у розмові найзвичніше *sonst*."
+    },
+    {
+      "id": "conditions-without-wenn-20",
+      "type": "fill",
+      "q": "An ___ (dein) Stelle hätte ich das Angebot angenommen.",
+      "answer": [
+        "deiner"
+      ],
+      "why": "*An deiner Stelle* — «на твоєму місці»: *die Stelle* жіночого роду, після *an* тут Dativ, тому *deiner*."
+    },
+    {
+      "id": "conditions-without-wenn-21",
+      "type": "fill",
+      "q": "Das Zimmer sah aus, als wäre dort seit Jahren niemand ___ (sein).",
+      "answer": [
+        "gewesen"
+      ],
+      "why": "Дія відбулася раніше, тому після *wäre* потрібен Partizip II: *gewesen*. Інфінітив *sein* стояв би після *würde*."
+    },
+    {
+      "id": "conditions-without-wenn-22",
+      "type": "order",
+      "words": [
+        "Hätte ich",
+        "mehr Geld",
+        "würde ich",
+        "eine Weltreise",
+        "machen"
+      ],
+      "answer": [
+        "Hätte ich mehr Geld, würde ich eine Weltreise machen"
+      ],
+      "hint": "Якби я мав більше грошей, я б вирушив у навколосвітню подорож.",
+      "why": "Без *wenn* умова починається з *Hätte*, а головна частина після коми — теж із дієслова: *würde ich*."
+    },
+    {
+      "id": "conditions-without-wenn-23",
+      "type": "order",
+      "words": [
+        "Sollten Sie",
+        "Hilfe brauchen",
+        "rufen Sie",
+        "uns bitte",
+        "an"
+      ],
+      "answer": [
+        "Sollten Sie Hilfe brauchen, rufen Sie uns bitte an",
+        "Rufen Sie uns bitte an, sollten Sie Hilfe brauchen"
+      ],
+      "hint": "Якщо Вам буде потрібна допомога, зателефонуйте нам, будь ласка.",
+      "why": "*Sollten Sie* + інфінітив у кінці — офіційне «якщо раптом». Зазвичай умова стоїть першою, але можливий і зворотний порядок."
+    },
+    {
+      "id": "conditions-without-wenn-24",
+      "type": "order",
+      "words": [
+        "Er tut so",
+        "als hätte",
+        "er",
+        "nichts gehört"
+      ],
+      "answer": [
+        "Er tut so, als hätte er nichts gehört"
+      ],
+      "hint": "Він поводиться так, ніби нічого не чув.",
+      "why": "Після *als* без *ob* одразу дієслово, далі підмет: *als hätte er*. Partizip II *gehört* показує, що це було раніше."
+    },
+    {
+      "id": "conditions-without-wenn-25",
+      "type": "order",
+      "words": [
+        "Ohne",
+        "dich",
+        "hätte ich",
+        "die Prüfung",
+        "nicht geschafft"
+      ],
+      "answer": [
+        "Ohne dich hätte ich die Prüfung nicht geschafft",
+        "Die Prüfung hätte ich ohne dich nicht geschafft"
+      ],
+      "hint": "Без тебе я б не склав іспиту.",
+      "why": "*Ohne dich* замінює ціле речення з *wenn*. Дієслово *hätte* стоїть на другому місці, *geschafft* — у кінці."
+    },
+    {
+      "id": "conditions-without-wenn-26",
+      "type": "order",
+      "words": [
+        "Wäre",
+        "der Bus",
+        "pünktlich gekommen",
+        "hätten wir",
+        "den Film",
+        "nicht verpasst"
+      ],
+      "answer": [
+        "Wäre der Bus pünktlich gekommen, hätten wir den Film nicht verpasst",
+        "Den Film hätten wir nicht verpasst, wäre der Bus pünktlich gekommen"
+      ],
+      "hint": "Якби автобус приїхав вчасно, ми б не пропустили фільму.",
+      "why": "*Kommen* має *sein*, тому *Wäre … gekommen*, а *verpassen* — *haben*, тому *hätten … verpasst*. Дієслово *Wäre* на першому місці замінює *wenn*."
+    }
+  ]
+}

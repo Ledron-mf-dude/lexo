@@ -1,0 +1,343 @@
+{
+  "questions": [
+    {
+      "id": "text-reference-1",
+      "type": "choice",
+      "q": "Der Chef begrüßte den neuen Kollegen. Dieser war etwas nervös. — Хто нервував?",
+      "options": [
+        "der neue Kollege",
+        "der Chef",
+        "die ganze Abteilung",
+        "ein Kunde"
+      ],
+      "answer": 0,
+      "why": "*dieser* вказує на останнє згадане слово, що підходить за родом: *den neuen Kollegen*. Шефа, підмет попереднього речення, радше означало б *er*."
+    },
+    {
+      "id": "text-reference-2",
+      "type": "choice",
+      "q": "Anna traf Lea und ___ Bruder. Der Bruder von Lea heißt Max.",
+      "options": [
+        "deren",
+        "dessen",
+        "derer",
+        "denen"
+      ],
+      "answer": 0,
+      "why": "Власниця — *Lea* (жіночий рід), тому *deren*. Із *ihren Bruder* було б неясно, чий це брат, а *dessen* — для чоловічого й середнього роду."
+    },
+    {
+      "id": "text-reference-3",
+      "type": "choice",
+      "q": "Tom sprach lange mit Lukas und ___ Frau. (дружина Лукаса)",
+      "options": [
+        "dessen",
+        "deren",
+        "wessen",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "Власник — *Lukas* (чоловічий рід) → *dessen*. *deren* підказує слово *Frau*, але рід залежить від власника. *wessen* — лише питальне."
+    },
+    {
+      "id": "text-reference-4",
+      "type": "choice",
+      "q": "___, der das Fenster zerbrochen hat, soll sich melden.",
+      "options": [
+        "Derjenige",
+        "Denjenigen",
+        "Diejenige",
+        "Dessen"
+      ],
+      "answer": 0,
+      "why": "«Той, хто» — *derjenige, der*; у головному реченні це підмет, отже Nominativ. *Denjenigen* — Akkusativ, *Diejenige* не узгоджується з *der*."
+    },
+    {
+      "id": "text-reference-5",
+      "type": "choice",
+      "q": "Wir suchen ___, die am Samstag helfen können.",
+      "options": [
+        "diejenigen",
+        "denjenigen",
+        "derjenige",
+        "dasjenige"
+      ],
+      "answer": 0,
+      "why": "Akkusativ множини, як в артикля: *die* → *diejenigen*. *denjenigen* було б у Dativ множини або Akkusativ чоловічого роду, а *können* показує множину."
+    },
+    {
+      "id": "text-reference-6",
+      "type": "choice",
+      "q": "Es gibt einen Kurs in Köln und einen in Bonn. ___ ist billiger, deshalb fahre ich nach Bonn.",
+      "options": [
+        "Letzterer",
+        "Ersterer",
+        "Letztere",
+        "Letzteres"
+      ],
+      "answer": 0,
+      "why": "Мовець їде до Бонна, тобто йдеться про другий курс: *Letzterer*. *der Kurs* — чоловічий рід, тому не *Letztere* чи *Letzteres*."
+    },
+    {
+      "id": "text-reference-7",
+      "type": "choice",
+      "q": "Er klagt immer, dass er kein Geld hat, ___ verdient er sehr gut.",
+      "options": [
+        "dabei",
+        "dadurch",
+        "hierzu",
+        "worüber"
+      ],
+      "answer": 0,
+      "why": "*dabei* + дієслово на другому місці = «хоча, а втім». *dadurch* назвало б причину, а після *worüber* дієслово стояло б у кінці."
+    },
+    {
+      "id": "text-reference-8",
+      "type": "choice",
+      "q": "Wir haben zwei Angebote bekommen, ___ das zweite deutlich günstiger ist.",
+      "options": [
+        "wobei",
+        "dabei",
+        "danach",
+        "dadurch"
+      ],
+      "answer": 0,
+      "why": "Дієслово *ist* стоїть у кінці, отже потрібне підрядне слово: *wobei* — «причому». Після *dabei* було б *ist das zweite …*"
+    },
+    {
+      "id": "text-reference-9",
+      "type": "choice",
+      "q": "Die Firma hat neue Computer gekauft. ___ sparen die Mitarbeiter viel Zeit.",
+      "options": [
+        "Dadurch",
+        "Darüber",
+        "Darauf",
+        "Wobei"
+      ],
+      "answer": 0,
+      "why": "«Завдяки цьому» — *dadurch*: указує на все попереднє речення. *darüber* і *darauf* потребують свого дієслова, а *wobei* відсунуло б дієслово в кінець."
+    },
+    {
+      "id": "text-reference-10",
+      "type": "choice",
+      "q": "Im Haus gilt ab zehn Uhr Ruhe. Dies gilt auch am Wochenende. — На що вказує „dies“?",
+      "options": [
+        "на все попереднє речення",
+        "лише на слово Haus",
+        "лише на слово Uhr",
+        "на слово Wochenende"
+      ],
+      "answer": 0,
+      "why": "*dies* підсумовує цілу думку: правило тиші після десятої. На окреме *das Haus* воно тут не вказує, бо діє правило, а не дім."
+    },
+    {
+      "id": "text-reference-11",
+      "type": "choice",
+      "q": "Kennst du die neuen Nachbarn? — Ja, mit ___ habe ich schon gesprochen.",
+      "options": [
+        "denen",
+        "den",
+        "deren",
+        "die"
+      ],
+      "answer": 0,
+      "why": "*mit* + Dativ множини вказівного займенника: *denen*. *den* — форма артикля, після неї мав би стояти іменник."
+    },
+    {
+      "id": "text-reference-12",
+      "type": "choice",
+      "q": "___ Fehler darf nicht noch einmal passieren!",
+      "options": [
+        "Ein solcher",
+        "Ein solche",
+        "Eine solche",
+        "Ein solches"
+      ],
+      "answer": 0,
+      "why": "*der Fehler* — чоловічий рід, Nominativ: *ein solcher*. *eine solche* — жіночий, *ein solches* — середній рід."
+    },
+    {
+      "id": "text-reference-13",
+      "type": "choice",
+      "q": "Die Ministerin sprach mit der Lehrerin über deren Schüler. — Чиї це учні?",
+      "options": [
+        "der Lehrerin",
+        "der Ministerin",
+        "der Zeitung",
+        "eines Kollegen"
+      ],
+      "answer": 0,
+      "why": "*deren* вказує на останню названу людину — *die Lehrerin*. Якби стояло *ihre Schüler*, це могли б бути й учні міністерки."
+    },
+    {
+      "id": "text-reference-14",
+      "type": "fill",
+      "q": "Der neue Drucker? ___ funktioniert schon wieder nicht!",
+      "answer": [
+        "Der",
+        "Dieser",
+        "Er"
+      ],
+      "hint": "(займенник замість der Drucker)",
+      "why": "*der Drucker* — чоловічий рід. Тут природне сильне *der*, правильно також *dieser* і *er*."
+    },
+    {
+      "id": "text-reference-15",
+      "type": "fill",
+      "q": "Herr Weber kam mit einem Kollegen und ___ Tochter.",
+      "answer": [
+        "dessen"
+      ],
+      "hint": "(донька колеги, а не гера Вебера)",
+      "why": "Власник — *der Kollege*, чоловічий рід → *dessen*. *seine* могло б означати доньку самого гера Вебера."
+    },
+    {
+      "id": "text-reference-16",
+      "type": "fill",
+      "q": "Diejenigen, ___ schon bezahlt haben, können gehen.",
+      "answer": [
+        "die"
+      ],
+      "why": "Відносне слово узгоджується з *diejenigen* (множина) і є підметом: *die … haben*."
+    },
+    {
+      "id": "text-reference-17",
+      "type": "fill",
+      "q": "Das Geld gehört ___, der es verloren hat.",
+      "answer": [
+        "demjenigen",
+        "dem"
+      ],
+      "hint": "(derjenige в потрібному відмінку)",
+      "why": "*gehören* + Dativ: *der-* → *dem-*, *-jenige* → *-jenigen*. Коротше — просто *dem, der …*"
+    },
+    {
+      "id": "text-reference-18",
+      "type": "fill",
+      "q": "Er hat die Prüfung bestanden, ___ hatte er kaum gelernt.",
+      "answer": [
+        "dabei"
+      ],
+      "hint": "(«а втім, хоча»; da-слово)",
+      "why": "*dabei* + дієслово на другому місці — «хоча при цьому». Після *obwohl* дієслово стояло б у кінці."
+    },
+    {
+      "id": "text-reference-19",
+      "type": "fill",
+      "q": "Viele Züge kommen zu spät. ___ ärgert die Fahrgäste.",
+      "answer": [
+        "Das",
+        "Dies"
+      ],
+      "hint": "(це; про все попереднє речення)",
+      "why": "Про цілу думку — *das* або письмове *dies*. *Es* після крапки так не вживають."
+    },
+    {
+      "id": "text-reference-20",
+      "type": "fill",
+      "q": "Ich möchte ___ danken, die uns geholfen haben.",
+      "answer": [
+        "denjenigen",
+        "denen",
+        "jenen",
+        "allen",
+        "all denjenigen",
+        "all denen"
+      ],
+      "hint": "(«тим»; diejenigen в Dativ)",
+      "why": "*danken* + Dativ множини: *denjenigen* або коротше *denen*."
+    },
+    {
+      "id": "text-reference-21",
+      "type": "order",
+      "words": [
+        "Kennst",
+        "du",
+        "denjenigen",
+        "der",
+        "das",
+        "geschrieben",
+        "hat"
+      ],
+      "answer": [
+        "Kennst du denjenigen, der das geschrieben hat"
+      ],
+      "hint": "Ти знаєш того, хто це написав?",
+      "why": "*kennen* + Akkusativ: *denjenigen*; далі підрядне з *der* і дієсловом у кінці."
+    },
+    {
+      "id": "text-reference-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "Anna",
+        "und",
+        "deren",
+        "Bruder",
+        "eingeladen"
+      ],
+      "answer": [
+        "Ich habe Anna und deren Bruder eingeladen",
+        "Anna und deren Bruder habe ich eingeladen"
+      ],
+      "hint": "Я запросив Анну та її брата.",
+      "why": "*deren* указує на Анну й стоїть перед *Bruder* без артикля."
+    },
+    {
+      "id": "text-reference-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "ist",
+        "müde",
+        "dabei",
+        "hat",
+        "er",
+        "lange",
+        "geschlafen"
+      ],
+      "answer": [
+        "Er ist müde, dabei hat er lange geschlafen"
+      ],
+      "hint": "Він утомлений, хоча довго спав.",
+      "why": "*dabei* займає перше місце в другому реченні, одразу після нього — дієслово *hat*."
+    },
+    {
+      "id": "text-reference-24",
+      "type": "order",
+      "words": [
+        "Ein",
+        "solcher",
+        "Fehler",
+        "darf",
+        "nicht",
+        "passieren"
+      ],
+      "answer": [
+        "Ein solcher Fehler darf nicht passieren"
+      ],
+      "hint": "Така помилка не повинна трапитися.",
+      "why": "*ein solcher* узгоджується з *der Fehler*; *nicht* — перед інфінітивом."
+    },
+    {
+      "id": "text-reference-25",
+      "type": "order",
+      "words": [
+        "Mit",
+        "denen",
+        "möchte",
+        "ich",
+        "nicht",
+        "arbeiten"
+      ],
+      "answer": [
+        "Mit denen möchte ich nicht arbeiten",
+        "Ich möchte mit denen nicht arbeiten",
+        "Ich möchte nicht mit denen arbeiten"
+      ],
+      "hint": "З ними я не хочу працювати.",
+      "why": "Dativ множини — *denen*. Найприродніше винести *mit denen* на початок, після нього — дієслово."
+    }
+  ]
+}
