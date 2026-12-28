@@ -16,7 +16,7 @@ tags: [auch wenn, selbst wenn, dennoch, wie … auch, was … auch, egal, obglei
 | --- | --- | --- |
 | ***obwohl*** | **так і є** | *Obwohl es regnet, gehen wir raus.* — Хоча йде дощ… |
 | ***auch wenn*** | є або може бути | *Auch wenn es regnet, gehen wir raus.* — Хоч і дощ… / Навіть якщо дощ… |
-| ***selbst wenn*** | лише уявна, крайній випадок | *Selbst wenn es regnet, gehen wir raus.* — Навіть якщо піде дощ… |
+| ***selbst wenn*** | можлива або уявна, крайній випадок | *Selbst wenn es regnet, gehen wir raus.* — Навіть якщо піде дощ… |
 
 Коли випадок зовсім нереальний, після *selbst wenn* (рідше *auch wenn*) стоїть **Konjunktiv II** в обох частинах:
 
@@ -54,7 +54,7 @@ tags: [auch wenn, selbst wenn, dennoch, wie … auch, was … auch, egal, obglei
 - *Obwohl ich müde bin, **mache ich** weiter.*
 - *Wie müde ich auch bin, **ich mache** weiter.*
 
-Чому? Підрядне з *wie / was / wer … auch* не займає першого місця, воно стоїть ніби осторонь. Лише після *wo* та *wohin* трапляється й дієслово: *Wo er auch hinkommt, **findet er** Freunde.*
+Чому? Підрядне з *wie / was / wer … auch* не займає першого місця, воно стоїть ніби осторонь. Інколи, найчастіше після *wo* та *wohin*, трапляється й дієслово: *Wo er auch hinkommt, **findet er** Freunde.*
 
 ## Egal, was du sagst: те саме в розмові
 

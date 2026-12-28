@@ -39,7 +39,7 @@ Participio після *habiendo* незмінне, як завжди після 
 Зворот може мати власний підмет. Тоді він стоїть **після** gerundio:
 
 - ***Estando yo** en casa, llamaron a la puerta.* — Коли я був удома, у двері подзвонили.
-- ***Siendo mi padre** médico, en casa siempre se hablaba de salud.* — Оскільки мій батько лікар, удома завжди говорили про здоров'я.
+- ***Siendo mi padre** médico, en casa siempre se hablaba de salud.* — Оскільки мій батько був лікарем, удома завжди говорили про здоров'я.
 
 Займенник тут у формі підмета: *yo, tú*, а не *me* чи *mí*.
 

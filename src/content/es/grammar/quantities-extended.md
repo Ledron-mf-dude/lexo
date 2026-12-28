@@ -40,7 +40,7 @@ tags: [un tercio, dos tercios, tres cuartos, una décima, la mitad, una docena, 
 - *Vivo en el **piso once**.* — Я живу на одинадцятому поверсі.
 - *Estamos en el **siglo veintiuno**.* — Ми у двадцять першому столітті. (на письмі *siglo XXI*)
 
-Форми на *-avo* (*onceavo, doceavo*) — це дроби, «одна одинадцята», а не «одинадцятий».
+Форми на *-avo* (*onceavo, doceavo*) — це дроби, «одна одинадцята». У живій мові ви почуєте й *el onceavo piso*, але норма цього не радить: кажіть *el piso once* або *el undécimo piso*.
 
 ## Una docena de, miles de, un millón de: групи й великі числа
 
@@ -101,9 +101,9 @@ tags: [un tercio, dos tercios, tres cuartos, una décima, la mitad, una docena, 
 ## Типові помилки
 
 - ✗ *El proyecto costó dos millones euros.* → ✓ *El proyecto costó dos millones **de** euros.*
-- ✗ *Miles personas salieron a la calle.* → ✓ *Miles **de** personas salieron a la calle.*
+- ✗ *Miles personas salieron a la calle.* → ✓ *Miles **de** personas salieron a la calle.* / *Mil personas salieron a la calle.*
 - ✗ *Los ambos hermanos viven en Bilbao.* → ✓ ***Ambos** hermanos viven en Bilbao.* / *Los dos hermanos viven en Bilbao.*
-- ✗ *Vivimos en el onceavo piso.* → ✓ *Vivimos en el **undécimo** piso.* / *Vivimos en el piso once.*
+- ✗ *Vivimos en el once piso.* → ✓ *Vivimos en el **undécimo** piso.* / *Vivimos en el piso once.*
 - ✗ *Más de uno se han quejado del ruido.* → ✓ *Más de uno se **ha** quejado del ruido.*
 - ✗ *Un tercero de los alumnos no vino.* → ✓ *Un **tercio** de los alumnos no vino.* / *La tercera parte de los alumnos no vino.*
 - ✗ *Hemos esperado una hora y medio.* → ✓ *Hemos esperado una hora y **media**.*

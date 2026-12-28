@@ -24,7 +24,7 @@
         "acabó de ser"
       ],
       "answer": 1,
-      "why": "Нова посада — *pasar a ser* + іменник. *Ponerse* приймає лише прикметник, *quedarse* — про стан після події, а *acabó de ser* означало б «перестала бути»."
+      "why": "Нова посада — *pasar a ser* + іменник. *Ponerse* з назвою посади не поєднується, *quedarse* — про стан після події, а *acabar de* + інфінітив — це «щойно» або «закінчити», а не «стати»."
     },
     {
       "id": "change-verbs-extended-3",
@@ -219,6 +219,7 @@
       "id": "change-verbs-extended-19",
       "type": "fill",
       "q": "Últimamente ___ canso mucho en el trabajo.",
+      "hint": "(я втомлююся)",
       "answer": [
         "me"
       ],
@@ -248,7 +249,9 @@
       "answer": [
         "Mi abuelo ha envejecido mucho este año",
         "Este año mi abuelo ha envejecido mucho",
-        "Este año ha envejecido mucho mi abuelo"
+        "Este año ha envejecido mucho mi abuelo",
+        "Mi abuelo este año ha envejecido mucho",
+        "Ha envejecido mucho mi abuelo este año"
       ],
       "hint": "Дідусь дуже постарів цього року.",
       "why": "*Envejecer* — одне дієслово без *se*. *Este año* може стояти на початку або в кінці."
@@ -282,7 +285,8 @@
         "pueblo"
       ],
       "answer": [
-        "Acabó de profesor en un pueblo"
+        "Acabó de profesor en un pueblo",
+        "Acabó en un pueblo de profesor"
       ],
       "hint": "Зрештою він став учителем у селі.",
       "why": "*Acabar de* + професія без артикля — чим усе закінчилося для людини."

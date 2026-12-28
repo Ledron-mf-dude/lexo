@@ -108,8 +108,8 @@ tags: [muss gewesen sein, kann nicht gesehen haben, dürfte, könnte, soll gesag
 - ✗ *Ich bin heute sicher, dass er es gestern gewusst haben musste.* → ✓ *Ich bin heute sicher, dass er es gestern gewusst haben **muss**.*
 - ✗ *Das Rad ist weg, es muss gestohlen geworden sein.* → ✓ *Das Rad ist weg, es muss gestohlen **worden** sein.*
 - ✗ *Das ist unmöglich, das muss er nicht gesagt haben!* → ✓ *Das ist unmöglich, das **kann** er nicht gesagt haben!*
-- ✗ *Man erzählt, er soll viel Geld verlieren haben.* → ✓ *Man erzählt, er soll viel Geld **verloren** haben.*
+- ✗ *Er soll letztes Jahr viel Geld verlieren haben.* → ✓ *Er soll letztes Jahr viel Geld **verloren** haben.*
 - ✗ *Ich denke, dass sie muss es vergessen haben.* → ✓ *Ich denke, dass sie es vergessen haben **muss**.* / *Ich denke, sie **muss** es vergessen haben.*
 - ✗ *Die Kinder dürfte schon eingeschlafen sein.* → ✓ *Die Kinder **dürften** schon eingeschlafen sein.*
-- ✗ *Ich muss gestern bis acht gearbeitet haben, weil der Chef es wollte.* → ✓ *Ich **musste** gestern bis acht **arbeiten**, weil der Chef es wollte.*
-- ✗ *Ich soll gestern um acht gekommen sein, aber ich habe es vergessen.* → ✓ *Ich **sollte** gestern um acht **kommen**, aber ich habe es vergessen.*
+- ✗ *Ich hatte gestern keine Wahl, ich muss bis acht gearbeitet haben.* → ✓ *Ich hatte gestern keine Wahl, ich **musste** bis acht **arbeiten**.* (обов'язок, а не здогад)
+- ✗ *Meine Mutter bat mich gestern um Hilfe, ich soll um acht gekommen sein.* → ✓ *Meine Mutter bat mich gestern um Hilfe, ich **sollte** um acht **kommen**.* (доручення, а не чутка)

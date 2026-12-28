@@ -12,6 +12,7 @@ tags: [bueno, pues, o sea, venga, vale, anda, hombre, mira, oye, fíjate, a ver,
 
 - **oye** (tú), **oiga** (usted) — «слухай», «перепрошую»: ***Oye**, ¿tienes hora?* ***Oiga**, perdone, ¿la estación?*
 - **mira** (tú), **mire** (usted) — «дивись, бачиш»: готує пояснення: ***Mira**, yo creo que no es buena idea.*
+- **fíjate** (tú), **fíjese** (usted) — «уяви, зверни увагу»: ***Fíjate**, ya son las diez.*
 - **a ver** — «ану, подивімося»: ***A ver**, ¿qué te pasa?* Не плутайте з *haber*: звучать однаково.
 - **bueno** — «ну, гаразд»: початок, зміна теми або прощання: ***Bueno**, nos vamos ya.*
 
@@ -74,10 +75,10 @@ tags: [bueno, pues, o sea, venga, vale, anda, hombre, mira, oye, fíjate, a ver,
 ## Пастки перекладу
 
 - «Ну» — це *bueno, pues* або *a ver*, залежно від ситуації; одного відповідника немає.
-- «Звичайно!» — ***Claro**!*; *claramente* — «чітко, виразно».
+- «Звичайно!» — *¡**Claro**!*; *claramente* — «чітко, виразно».
 - «Так, але…» — ***Ya**, pero…*, коли ви чули аргумент, та маєте свій.
 - «Добре, що ти прийшов» — *Menos mal que **has venido***, а не *hayas*.
-- «Слухайте, пане» — ***Oiga**, señor*: *oye* до незнайомої старшої людини звучить грубо.
+- «Слухайте, пане» — ***Oiga**, señor*: *oye* до незнайомої старшої людини звучить надто фамільярно.
 - «Типу» — українська молодіжна звичка; найближче *o sea* або *en plan* (молодіжне, в Іспанії).
 
 ## Типові помилки
@@ -85,9 +86,9 @@ tags: [bueno, pues, o sea, venga, vale, anda, hombre, mira, oye, fíjate, a ver,
 - ✗ *Menos mal que hayas venido hoy.* → ✓ *Menos mal que **has** venido hoy.*
 - ✗ *Menos mal de que llevaba paraguas.* → ✓ *Menos mal **que** llevaba paraguas.*
 - ✗ *Lo siento, es no tengo tiempo.* → ✓ *Lo siento, es **que** no tengo tiempo.* / *Lo siento, no tengo tiempo.*
-- ✗ *Oye, señor, ¿me puede ayudar?* → ✓ ***Oiga**, señor, ¿me puede ayudar?*
-- ✗ *¡Ni hablo! No pienso ir a esa fiesta.* → ✓ *¡Ni **hablar**! No pienso ir a esa fiesta.*
-- ✗ *¡Qué viene! No estoy nada cansado.* → ✓ *¡Qué **va**! No estoy nada cansado.*
+- ✗ *Oigo, señor, ¿me puede ayudar?* → ✓ ***Oiga**, señor, ¿me puede ayudar?*
+- ✗ *¡Ni de hablar! No pienso ir a esa fiesta.* → ✓ *¡Ni **hablar**! No pienso ir a esa fiesta.*
+- ✗ *¡Qué ir! No estoy nada cansado.* → ✓ *¡Qué **va**! No estoy nada cansado.*
 - ✗ *No contesta, o es, no quiere venir.* → ✓ *No contesta, o **sea**, no quiere venir.* / *No contesta, es decir, no quiere venir.*
-- ✗ *Total de que volvimos a casa a pie.* → ✓ *Total, **que** volvimos a casa a pie.*
+- ✗ *Total, volvimos que a casa a pie.* → ✓ *Total, **que** volvimos a casa a pie.* / *Total, volvimos a casa a pie.*
 - ✗ *Claro de que sí, te ayudo mañana.* → ✓ ***Claro que** sí, te ayudo mañana.*

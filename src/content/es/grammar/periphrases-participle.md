@@ -42,7 +42,7 @@ Participio може стояти й після іменника: *Tengo las male
 - ***Llevo leídas** cien páginas.* — Я вже прочитав сто сторінок (і читаю далі).
 - *Este mes **llevamos vendidos** veinte coches.* — Цього місяця ми продали вже двадцять машин.
 
-Без кількості не можна: *Llevo leída la novela* — помилка; скажіть *He leído la novela* або *Tengo leída la novela*.
+Без кількості не можна: *Llevo leída la novela* — помилка; скажіть *He leído la novela* або *Tengo leída la novela*. Інша річ — одяг: *Llevo **puesto** el abrigo* означає «на мені пальто».
 
 ## Dejar + participio: залишити в стані
 

@@ -3,7 +3,7 @@ title: Hätte machen sollen, hätte machen können: докір і втрачен
 category: Модальні дієслова
 levels: [B2]
 aliases: [Konjunktiv II модальних у минулому, Hätte machen sollen, Hätte sollen чи sollte]
-tags: [Konjunktiv II, Vergangenheit, hätte machen sollen, hättest sagen können, hätte müssen, nicht hätte dürfen, треба було, міг би був, докір, жаль]
+tags: [Konjunktiv II, Vergangenheit, hätte machen sollen, hättest sagen können, hätte müssen, hätte nicht dürfen, треба було, міг би був, докір, жаль]
 ---
 
 Ви вже знаєте готову фразу *Das hättest du mir früher sagen sollen* (див. «Konjunktiv II у минулому: hätte gemacht, wäre gekommen»). За нею стоїть ціла система: ***hätte* + інфінітив + модальне дієслово в інфінітиві**. Так говорять про те, що в минулому **могло** або **мало** статися, але не сталося: *Du **hättest** mich **fragen können**.* — Ти міг би мене запитати (але не запитав). Українською ту саму думку передають «треба було», «міг би був», «не слід було».

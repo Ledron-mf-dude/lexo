@@ -25,7 +25,7 @@ tags: [enrojecer, envejecer, enriquecerse, entristecerse, engordar, adelgazar, a
 - *Con tantos problemas se **volvió** loco.* — Через стільки проблем він збожеволів. (надовго)
 - *Me **quedé** loco con el precio.* (розмовне) — Я остовпів від ціни.
 
-«Розбагатіти» — лише *hacerse rico* або *enriquecerse*, не *ponerse rico*.
+«Розбагатіти» — *hacerse rico* або *enriquecerse*, не *ponerse rico*.
 
 ## Enrojecer, envejecer, entristecerse: en-…-ecer
 
@@ -75,7 +75,7 @@ tags: [enrojecer, envejecer, enriquecerse, entristecerse, engordar, adelgazar, a
 - **llegar a ser** — дійти до чогось важливого після зусиль: ***Llegó a ser** una científica famosa.*
 - **hacerse** — обрати професію чи переконання: *Se **hizo** abogado.*
 
-Українське «стати + **іменник**» ніколи не дає *ponerse*: *ponerse* приймає лише прикметник.
+Українське «стати + **іменник**» ніколи не дає *ponerse*: після *ponerse* стоїть прикметник, а не назва професії чи посади.
 
 ## Acabar agotado, acabar de camarero: фінал
 

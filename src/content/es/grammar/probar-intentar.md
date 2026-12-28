@@ -65,7 +65,7 @@ tags: [probar, probarse, probar a, intentar, tratar de, tratarse de, intentar qu
 
 - ✗ *Intenté de abrir la ventana, pero no pude.* → ✓ *Intenté **abrir** la ventana, pero no pude.* / *Traté de abrir la ventana, pero no pude.*
 - ✗ *Siempre trato llegar puntual.* → ✓ *Siempre trato **de** llegar puntual.* / *Siempre intento llegar puntual.*
-- ✗ *¿Has intentado el gazpacho de mi madre?* → ✓ *¿Has **probado** el gazpacho de mi madre?*
+- ✗ *¿Has intentado el gazpacho de mi madre? Está buenísimo.* → ✓ *¿Has **probado** el gazpacho de mi madre? Está buenísimo.*
 - ✗ *Quiero intentar estos zapatos antes de comprarlos.* → ✓ *Quiero **probarme** estos zapatos antes de comprarlos.* / *Quiero probar estos zapatos antes de comprarlos.*
 - ✗ *Este libro se trata de la guerra.* → ✓ *Este libro **trata de** la guerra.* / *Este libro trata sobre la guerra.*
 - ✗ *Intentaré que Ana viene a la cena.* → ✓ *Intentaré que Ana **venga** a la cena.*

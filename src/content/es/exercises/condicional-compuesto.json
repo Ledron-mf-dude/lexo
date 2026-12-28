@@ -70,13 +70,13 @@
       "type": "choice",
       "q": "Ahora mismo ___ un café, pero no hay ninguna cafetería abierta.",
       "options": [
-        "me habría tomado",
+        "me habré tomado",
         "me tomaría",
         "me tomé",
         "me haya tomado"
       ],
       "answer": 1,
-      "why": "*Ahora mismo* — бажання в теперішньому, тому простий condicional: *me tomaría*. *Me habría tomado* — про те, що не вийшло колись раніше."
+      "why": "*Ahora mismo* — бажання в теперішньому, тому простий condicional: *me tomaría*. *Me habré tomado* — здогад «мабуть, я випив», *me tomé* — факт у минулому, а для *me haya tomado* немає слова-сигналу."
     },
     {
       "id": "condicional-compuesto-7",
@@ -317,6 +317,7 @@
       ],
       "answer": [
         "Dijo que a las ocho ya habría llegado",
+        "Dijo que a las ocho habría llegado ya",
         "Dijo que ya habría llegado a las ocho",
         "Dijo que habría llegado ya a las ocho"
       ],

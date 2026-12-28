@@ -6,7 +6,7 @@ aliases: [Виділення, Estructuras enfáticas, Oraciones de relativo enf�
 tags: [fue Ana quien, es aquí donde, fue entonces cuando, es así como, lo que quiero es, lo que pasa es que, sí que, precisamente, саме, якраз]
 ---
 
-Щоб виділити слово, українською досить інтонації або «саме»: «**Саме Ана** подзвонила». Іспанська для цього перебудовує речення: ***Fue Ana quien** llamó.* Схема проста: форма ***ser*** + те, що виділяємо, + **відносне слово** (*quien, donde, cuando, como…*). Є й зворотний порядок — ***Lo que quiero es** dormir* («Чого я хочу, то це спати») — і коротке підсилення ***sí que***: *Yo **sí que** lo sé.*
+Щоб виділити слово, українською досить інтонації або «саме»: «**Саме Ана** подзвонила». Іспанська для цього перебудовує речення: ***Fue Ana quien** llamó.* Схема проста: форма ***ser*** + те, що виділяємо, + **відносне слово** (*quien, donde, cuando, como…*). Є й зворотний порядок — ***Lo que quiero es** dormir* («Чого я хочу — то це спати») — і коротке підсилення ***sí que***: *Yo **sí que** lo sé.*
 
 ## Fue Ana quien llamó: людина й річ
 
@@ -16,8 +16,8 @@ tags: [fue Ana quien, es aquí donde, fue entonces cuando, es así como, lo que 
 | --- | --- | --- |
 | людину | **quien** або **el que, la que** | *Fue Ana **quien** (**la que**) llamó.* |
 | кількох людей | **quienes** або **los que, las que** | *Fueron ellos **quienes** (**los que**) ganaron.* |
-| річ із назвою | **el que, la que** | *Es este móvil **el que** no funciona.* |
-| думку, дію, «це» | **lo que** | *Es eso **lo que** me preocupa.* |
+| одну річ серед інших | **el que, la que** | *Es este móvil **el que** no funciona.* |
+| явище, думку, дію, «це» | **lo que** | *Es eso **lo que** me preocupa.* |
 
 - *Es Luis **quien** cocina en casa.* — Удома готує саме Луїс.
 - *Es el precio **lo que** no me convence.* — Мене не переконує саме ціна.
@@ -45,7 +45,7 @@ tags: [fue Ana quien, es aquí donde, fue entonces cuando, es así como, lo que 
 
 ## Es con Ana con quien quiero hablar: прийменник двічі
 
-Якщо виділене слово має прийменник, він стоїть **двічі**: перед ним і перед відносним словом.
+Якщо виділене слово має прийменник, він стоїть **двічі**: перед ним і перед відносним словом. Пропустити другий прийменник не можна (*Es con Ana quien…* — помилка), а от варіант *Es Ana **con quien** quiero hablar*, де прийменник лише перед відносним словом, теж правильний.
 
 - *Quiero hablar **con** Ana.* → *Es **con** Ana **con quien** quiero hablar.*
 - *Lo hago **por** mis hijos.* → *Es **por** mis hijos **por quienes** lo hago.*
@@ -57,10 +57,10 @@ tags: [fue Ana quien, es aquí donde, fue entonces cuando, es así como, lo que 
 
 Можна почати з відносного слова, а головне лишити на кінець. У розмові це найпоширеніший спосіб:
 
-- ***Lo que necesito es** descansar.* — Що мені треба, то це відпочити. Особа та сама — інфінітив.
+- ***Lo que necesito es** descansar.* — Що мені треба — то це відпочити. Особа та сама — інфінітив.
 - ***Lo que quiero es que** me **ayudes**.* — Я хочу, щоб ти мені допоміг. Особи різні — *que* + subjuntivo.
-- ***El que** lo sabe **es** Luis.* — Хто це знає, то це Луїс.
-- ***Donde** mejor se come **es** aquí.* — Де найкраще годують, то це тут.
+- ***El que** lo sabe **es** Luis.* — Хто це знає — то це Луїс.
+- ***Donde** mejor se come **es** aquí.* — Де найкраще годують — то це тут.
 
 ***Lo que pasa es que…*** — «річ у тім, що», м'яке пояснення: *Quería ir. **Lo que pasa es que** estaba enfermo.* Далі йде indicativo.
 
@@ -75,7 +75,7 @@ tags: [fue Ana quien, es aquí donde, fue entonces cuando, es así como, lo que 
 
 ## Як вибрати
 
-1. Людина — *quien* або *el que / la que*; думка чи дія — *lo que*.
+1. Людина — *quien* або *el que / la que*; явище, думка чи дія — *lo que*.
 2. Місце — *donde*, час — *cuando*, спосіб — *como*.
 3. Є прийменник? Повторіть його: *con Ana con quien*.
 4. *Ser* — за виділеною особою: *fui yo, fuimos nosotros*.
@@ -86,16 +86,16 @@ tags: [fue Ana quien, es aquí donde, fue entonces cuando, es así como, lo que 
 
 - «Це Ана подзвонила» — *Fue Ana **quien** llamó*, не *Es Ana llamó*.
 - «Це я» (зробив) — *He sido **yo*** або *Fui yo*, а не *Es yo*.
-- «Саме з Аною я хочу говорити» — *Es **con** Ana **con** quien quiero hablar*: в українській прийменник один, тут два.
+- «Саме з Аною я хочу говорити» — *Es **con** Ana **con** quien quiero hablar*: в українській прийменник один, тут зазвичай два.
 - «Я хочу, щоб ти прийшов» з виділенням — *Lo que quiero es que **vengas***: після *que* — subjuntivo.
 - «А я — так» — *yo **sí***, зі знаком наголосу; *si* — «якщо».
 
 ## Типові помилки
 
-- ✗ *Es Ana llamó ayer por la tarde.* → ✓ ***Fue** Ana **quien** llamó ayer por la tarde.* / *Fue Ana la que llamó ayer por la tarde.*
+- ✗ *Es Ana llamó ayer por la tarde.* → ✓ ***Fue** Ana **quien** llamó ayer por la tarde.* / *Fue Ana la que llamó ayer por la tarde.* / *Es Ana quien llamó ayer por la tarde.* / *Es Ana la que llamó ayer por la tarde.* / *Ana llamó ayer por la tarde.*
 - ✗ *Fue mi padre lo que me enseñó a nadar.* → ✓ *Fue mi padre **quien** me enseñó a nadar.* / *Fue mi padre el que me enseñó a nadar.*
 - ✗ *Fue yo quien rompió el vaso.* → ✓ ***Fui** yo quien rompió el vaso.* / *Fui yo el que rompió el vaso.* / *Fui yo la que rompió el vaso.*
-- ✗ *Es con Ana quien quiero hablar.* → ✓ *Es con Ana **con** quien quiero hablar.* / *Es con Ana con la que quiero hablar.*
+- ✗ *Es con Ana quien quiero hablar.* → ✓ *Es con Ana **con** quien quiero hablar.* / *Es con Ana con la que quiero hablar.* / *Es Ana con quien quiero hablar.*
 - ✗ *Fue ayer donde nos conocimos.* → ✓ *Fue ayer **cuando** nos conocimos.*
 - ✗ *El que necesito es descansar unos días.* → ✓ ***Lo** que necesito es descansar unos días.*
 - ✗ *Lo que quiero es que me ayudas.* → ✓ *Lo que quiero es que me **ayudes**.*

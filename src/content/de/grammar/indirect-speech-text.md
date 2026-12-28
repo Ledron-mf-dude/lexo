@@ -101,11 +101,11 @@ tags: [indirekte Rede, Konjunktiv I, ob, solle, möge, laut, zufolge, nach Angab
 
 - ✗ *Sie fragte, ob dass er Zeit habe.* → ✓ *Sie fragte, **ob** er Zeit habe.*
 - ✗ *Der Reporter fragte, wann komme der Minister.* → ✓ *Der Reporter fragte, wann der Minister **komme**.* / *Der Reporter fragte, wann der Minister **kommt**.*
-- ✗ *Tom sagte, dass er sei krank.* → ✓ *Tom sagte, dass er krank **sei**.* / *Tom sagte, er **sei** krank.*
+- ✗ *Tom sagte, dass er sei krank.* → ✓ *Tom sagte, dass er krank **sei**.* / *Tom sagte, er **sei** krank.* / *Tom sagte, dass er krank **ist**.*
 - ✗ *Er sagte, dass sie solle warten.* → ✓ *Er sagte, dass sie warten **solle**.* / *Er sagte, sie **solle** warten.*
 - ✗ *Die Ärztin sagte ihm, dass er mehr Wasser trinken.* → ✓ *Die Ärztin sagte ihm, dass er mehr Wasser trinken **solle**.* / *Die Ärztin sagte ihm, dass er mehr Wasser trinken **soll**.* / *Die Ärztin sagte ihm, er **solle** mehr Wasser trinken.*
 - ✗ *Laut dass die Polizei sagt, gab es keine Verletzten.* → ✓ ***Laut Polizei** gab es keine Verletzten.* / ***Nach Angaben der Polizei** gab es keine Verletzten.* / ***Laut der Polizei** gab es keine Verletzten.*
 - ✗ *Zufolge dem Bericht steigen die Mieten.* → ✓ *Dem Bericht **zufolge** steigen die Mieten.* / ***Laut** dem Bericht steigen die Mieten.*
 - ✗ *Eine Studie zufolge schlafen viele zu wenig.* → ✓ ***Einer** Studie zufolge schlafen viele zu wenig.* / *Laut einer Studie schlafen viele zu wenig.*
 - ✗ *Nach Angaben die Firma arbeiten dort zweihundert Menschen.* → ✓ *Nach Angaben **der** Firma arbeiten dort zweihundert Menschen.*
-- ✗ *Die Lage ist ernst, so die Ministerin sagte.* → ✓ *Die Lage ist ernst, **so die Ministerin**.* / *Die Lage ist ernst, **sagte die Ministerin**.*
+- ✗ *Die Lage ist ernst, so die Ministerin sagte.* → ✓ *Die Lage ist ernst, **so die Ministerin**.* / *Die Lage ist ernst, **sagte die Ministerin**.* / *Die Lage ist ernst, **wie** die Ministerin sagte.*

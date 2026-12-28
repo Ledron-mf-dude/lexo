@@ -55,7 +55,7 @@ tags: [con tal de que, siempre que, siempre y cuando, a no ser que, a menos que,
 
 ## Como no vengas, me enfado: застереження
 
-**Como** + subjuntivo — розмовна погроза або застереження. Така частина стоїть першою:
+**Como** + subjuntivo — розмовна погроза або застереження. Така частина зазвичай стоїть першою:
 
 - ***Como** no **vengas**, me enfado.* — Тільки спробуй не прийти — я ображуся.
 - ***Como** lo **rompas**, lo pagas tú.* — Дивись: розіб'єш — платитимеш сам.

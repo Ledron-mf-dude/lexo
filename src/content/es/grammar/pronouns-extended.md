@@ -94,7 +94,7 @@ tags: [comerse, beberse, leerse, leísmo, laísmo, le, lo, la, se me ha dormido,
 
 ## Типові помилки
 
-- ✗ *Me lavé mis manos antes de comer.* → ✓ *Me lavé **las** manos antes de comer.*
+- ✗ *Me lavé mis manos antes de comer.* (латиноамериканське; у нормі *mis* зайве) → ✓ *Me lavé **las** manos antes de comer.*
 - ✗ *Pablo se rompió su pierna esquiando.* → ✓ *Pablo se rompió **la** pierna esquiando.* / *Pablo se rompió una pierna esquiando.*
 - ✗ *A Marta la dije la verdad.* → ✓ *A Marta **le** dije la verdad.* / *Le dije la verdad a Marta.* (laísmo)
 - ✗ *A tu madre la duele la cabeza.* → ✓ *A tu madre **le** duele la cabeza.*

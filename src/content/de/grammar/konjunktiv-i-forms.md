@@ -28,7 +28,7 @@ tags: [Konjunktiv I, sei, habe, komme, könne, werde, wisse, habe gesagt, sei ge
 | ihr | kommet | habet | könnet | seiet |
 | sie / Sie | kommen | haben | können | **seien** |
 
-На практиці живуть лише форми, виділені жирним: третя особа однини всіх дієслів, форми *sei* та *seien*, а також *ich könne, ich müsse, ich wisse*. Форми для *du* та *ihr* звучать дуже книжно, їх досить упізнати.
+На практиці живуть лише форми, виділені жирним: третя особа однини всіх дієслів, форми *sei* та *seien*, а також *ich* у модальних дієсловах і *wissen*: *ich könne, ich müsse, ich wisse*. Форми для *du* та *ihr* звучать дуже книжно, їх досить упізнати.
 
 ## Sie haben → sie hätten: коли потрібна заміна
 

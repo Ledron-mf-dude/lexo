@@ -3,7 +3,7 @@ title: Indem, dadurch dass, wodurch: у який спосіб
 category: Складні речення
 levels: [B2]
 aliases: [Indem, Dadurch dass, Modalsätze, Підрядне речення способу]
-tags: [indem, dadurch, dass, wodurch, dadurch, durch, Modalsatz, спосіб, завдяки тому що, тим що, роблячи]
+tags: [indem, dadurch, dass, wodurch, durch, Modalsatz, спосіб, завдяки тому що, тим що, роблячи]
 ---
 
 «Як ти вивчив мову?» — «Багато розмовляючи», «тим, що багато розмовляв». Щоб назвати **спосіб**, українська часто бере дієприслівник, а німецька — підрядне речення: *Man lernt eine Sprache, **indem** man viel spricht.* — Мову вчать, багато розмовляючи. Є ще ***dadurch, dass*** («завдяки тому, що»), ***wodurch*** («через що») і коротке ***durch*** з іменником. Усі вони відповідають на питання *wie?* (як?) або *wodurch?* (завдяки чому? через що?).
@@ -72,6 +72,8 @@ tags: [indem, dadurch, dass, wodurch, dadurch, durch, Modalsatz, спосіб, �
 - **während** — просто одночасно: ***Während** ich koche, hört Lukas Musik.* — Поки я готую, Лукас слухає музику.
 - **in dem** — два слова, «в якому»: *Das ist das Haus, **in dem** ich aufgewachsen bin.* — Це будинок, у якому я виріс.
 
+У старих і книжних текстах *indem* трапляється й у значенні «поки, коли», але сьогодні для часу беруть *während*.
+
 Перевірка: замініть на «таким способом, що». Якщо сенс є, пишіть *indem* разом.
 
 Якщо дії **не** було («не попрощавшись»), потрібне *ohne … zu* або *ohne dass*, див. «Ohne … zu і statt … zu: не роблячи, замість того щоб». Інші відповідники дієприслівника зібрано в статті «Дієприслівник німецькою: laut lachend, ehrlich gesagt, beim Lesen».
@@ -96,7 +98,7 @@ tags: [indem, dadurch, dass, wodurch, dadurch, durch, Modalsatz, спосіб, �
 
 - ✗ *Man lernt eine Sprache, indem man spricht viel.* → ✓ *Man lernt eine Sprache, indem man viel **spricht**.*
 - ✗ *Indem das Wetter schlecht war, blieben wir zu Hause.* → ✓ ***Weil** das Wetter schlecht war, blieben wir zu Hause.* / ***Da** das Wetter schlecht war, blieben wir zu Hause.*
-- ✗ *Indem ich koche, deckt meine Frau den Tisch.* → ✓ ***Während** ich koche, deckt meine Frau den Tisch.*
+- ✗ *Er hilft mir dadurch, indem er mir zuhört.* → ✓ *Er hilft mir dadurch, **dass** er mir zuhört.* / *Er **hilft mir, indem** er mir zuhört.*
 - ✗ *Dadurch die Preise steigen, kaufen die Leute weniger.* → ✓ *Dadurch, **dass** die Preise steigen, kaufen die Leute weniger.* / ***Weil** die Preise steigen, kaufen die Leute weniger.*
 - ✗ *Er kam zu spät, dadurch wir den Zug verpassten.* → ✓ *Er kam zu spät, **wodurch** wir den Zug verpassten.* / *Er kam zu spät, dadurch **verpassten wir** den Zug.*
 - ✗ *Das ist das Café, indem wir uns kennengelernt haben.* → ✓ *Das ist das Café, **in dem** wir uns kennengelernt haben.* / *Das ist das Café, **wo** wir uns kennengelernt haben.*

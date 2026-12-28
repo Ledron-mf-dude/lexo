@@ -39,7 +39,7 @@ tags: [-ción, -miento, -dad, -eza, -ez, -ura, -ista, -dor, -ero, -ble, -oso, de
 - **-ero, -era**: *pan → el panad**ero**, la panad**era*** (пекар, пекарка).
 - **-ante**: *cantar → el / la cant**ante***, *estudiar → el / la estudi**ante***.
 
-Суфікси *-dor* і *-ero* бувають і в речей: *el ordenador, el lavavajillas* — це вже предмети, а не професії. Рід визначає саме слово.
+Суфікси *-dor* і *-ero* бувають і в речей: *el ordenador* (комп'ютер), *el llavero* (брелок для ключів) — це вже предмети, а не професії. Рід визначає саме слово.
 
 ## Inolvidable, cariñoso, cultural: прикметники
 
@@ -63,7 +63,7 @@ tags: [-ción, -miento, -dad, -eza, -ez, -ura, -ista, -dor, -ero, -ble, -oso, de
 
 Інші корисні префікси:
 
-- **des-** — зворотна дія або відсутність: *hacer → **des**hacer* (розібрати), *aparecer → **des**aparecer* (зникнути), *orden → **des**orden*;
+- **des-** — зворотна дія або відсутність: *hacer → **des**hacer* (розібрати), *aparecer → **des**aparecer* (зникнути), *orden → **des**orden*; у деяких прикметників — просто «не-»: *agradable → **des**agradable*;
 - **re-** — ще раз: *hacer → **re**hacer* (переробити);
 - **pre-** — до: ***pre**ver*; **anti-** — проти: *robo → **anti**rrobo* (протикрадіжний, *r* подвоюється); **sobre-** — понад міру: ***sobre**peso*;
 - **ex** — колишній: ***ex**marido, **ex**presidente*.
@@ -84,7 +84,7 @@ tags: [-ción, -miento, -dad, -eza, -ez, -ura, -ista, -dor, -ero, -ble, -oso, de
 
 1. Знайдіть у новому слові знайому частину: *des-**aparec**-er* → *aparecer*.
 2. Закінчення підкаже рід: *-ción, -dad, -ez, -eza, -ura* — *la*; *-miento, -aje* — *el*.
-3. «Не-» перед прикметником: *p, b* → *im-*; *l* → *i-*; *r* → *ir-*; решта → *in-*.
+3. «Не-» перед прикметником: *p, b* → *im-*; *l* → *i-*; *r* → *ir-*; решта → найчастіше *in-*, інколи *des-* (*desagradable*).
 4. Зворотна дія дієслова — *des-*, повтор — *re-*.
 5. Предмет «дієслово + множина» — *el* і без змін у множині.
 6. Не певні, що слово існує? Скажіть інакше: *no es legal* замість вигаданої форми.
@@ -94,7 +94,7 @@ tags: [-ción, -miento, -dad, -eza, -ez, -ura, -ista, -dor, -ero, -ble, -oso, de
 - «Посадка» — ***el** aterrizaje*, «подорож» — ***el** viaje*: слова на *-aje* чоловічого роду, хоча українські відповідники — жіночого.
 - «Парасоля» — ***el** paraguas*: одна парасоля вже закінчується на *-s*.
 - «Журналіст» — *el periodist**a***: чоловічої форми на *-o* немає.
-- «Висота будинку» — *la **altura***; *Alteza* — це «Ваша Високосте».
+- «Висота будинку» — *la **altura***; *alteza* — це титул «високість».
 - «Колишній чоловік» — *el **ex**marido*, одним словом.
 - «Розібрати валізу» — ***des**hacer la maleta*, а не *hacer* з *no*.
 

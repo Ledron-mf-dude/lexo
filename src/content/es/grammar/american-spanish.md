@@ -18,7 +18,7 @@ tags: [ustedes, vos, tenés, voseo, carro, coche, celular, móvil, computadora, 
 | *¿Dónde **está vuestra** casa?* | *¿Dónde **está su** casa?* |
 | ***Sentaos**, chicos.* | ***Siéntense**, chicos.* |
 
-Отже, *ustedes* в Іспанії — ввічливе «Ви», а в Америці — просто «ви». Разом із ним змінюється все: дієслово, *se* замість *os*, *su* замість *vuestro*.
+Отже, *ustedes* в Іспанії — ввічливе «Ви» (на Канарських островах — теж просто «ви»), а в Америці — просто «ви». Разом із ним змінюється все: дієслово, *se* замість *os*, *su* замість *vuestro*.
 
 ## Vos tenés, hablás, sos: voseo
 
@@ -80,17 +80,17 @@ tags: [ustedes, vos, tenés, voseo, carro, coche, celular, móvil, computadora, 
 
 - «Ви» до друзів — в Іспанії *vosotros **tenéis***, в Америці *ustedes **tienen***; але не *vosotros tienen*.
 - «Ваш» до друзів — *vuestro* в Іспанії, *su* в Америці. Тому *su casa* може означати й «ваш дім».
-- *Vos* схоже на українське «вос-», але це не «ви», а **«ти»**.
+- *Vos* схоже на *vosotros*, але це не «ви», а **«ти»**: *¿Vos **sos** Ana?*
 - «Щойно прийшов» — в Іспанії *acaba de llegar*, а *recién llegó* — американське.
 - «Квартира» — *el piso* в Іспанії; у Мексиці *el piso* — «підлога» або «поверх».
 
 ## Типові помилки
 
 - ✗ *Vosotros tienen razón, chicos.* → ✓ *Vosotros **tenéis** razón, chicos.* / *Ustedes tienen razón, chicos.*
-- ✗ *Ustedes sois muy amables, señores.* → ✓ *Ustedes **son** muy amables, señores.*
+- ✗ *Ustedes sois muy amables, señores.* (регіональне: чути в Андалусії) → ✓ *Ustedes **son** muy amables, señores.*
 - ✗ *Chicos, sentaos y abran los libros.* → ✓ *Chicos, sentaos y **abrid** los libros.* / *Chicos, siéntense y abran los libros.*
 - ✗ *Chicos, ¿vosotros se sientan aquí?* → ✓ *Chicos, ¿vosotros **os sentáis** aquí?* / *Chicos, ¿ustedes se sientan aquí?*
-- ✗ *Señor García, ¿vosotros tenéis un momento?* → ✓ *Señor García, ¿**tiene usted** un momento?* / *Señor García, ¿usted tiene un momento?* / *Señor García, ¿tiene un momento?*
+- ✗ *Señor García, ¿vosotros sois el director?* → ✓ *Señor García, ¿**es usted** el director?* / *Señor García, ¿usted es el director?* / *Señor García, ¿es el director?*
 - ✗ *Chicos, ¿usted viene al cine con nosotros?* → ✓ *Chicos, ¿**vosotros venís** al cine con nosotros?* / *Chicos, ¿ustedes vienen al cine con nosotros?* / *Chicos, ¿venís al cine con nosotros?*
-- ✗ *Señoras, ¿queréis ustedes un café?* → ✓ *Señoras, ¿**quieren** ustedes un café?*
+- ✗ *Señoras, ¿quiere ustedes un café?* → ✓ *Señoras, ¿**quieren** ustedes un café?*
 - ✗ *Niños, lávense vuestras manos.* → ✓ *Niños, **lavaos las** manos.* / *Niños, lávense las manos.*

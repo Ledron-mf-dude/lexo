@@ -118,5 +118,5 @@ tags: [Passiversatz, sich lassen, sein … zu, lösbar, -bar, -lich, man, machba
 - ✗ *Dieses Auto verkauft im Moment sehr gut.* → ✓ *Dieses Auto verkauft **sich** im Moment sehr gut.* / *Dieses Auto **lässt sich** im Moment sehr gut **verkaufen**.*
 - ✗ *Das Formular ist bis Freitag zu abgeben.* → ✓ *Das Formular ist bis Freitag **abzugeben**.*
 - ✗ *Solche Fehler lässt sich leicht vermeiden.* → ✓ *Solche Fehler **lassen** sich leicht vermeiden.*
-- ✗ *Der Lärm konnte kaum aushalten.* → ✓ *Der Lärm **war** kaum **auszuhalten**.* / ***Man** konnte **den** Lärm kaum aushalten.*
+- ✗ *Der Lärm konnte kaum aushalten.* → ✓ *Der Lärm **war** kaum **auszuhalten**.* / ***Man** konnte **den** Lärm kaum aushalten.* / *Der Lärm konnte kaum **ausgehalten werden**.*
 - ✗ *Man kann das Problem schnell gelöst werden.* → ✓ *Man kann das Problem schnell **lösen**.* / ***Das Problem kann** schnell gelöst werden.*

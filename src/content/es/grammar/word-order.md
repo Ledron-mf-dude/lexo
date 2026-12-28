@@ -65,6 +65,8 @@ tags: [orden de palabras, ha llamado, falta, ocurrir, a Ana la, eso, nunca, solo
 - Між *haber* і participio **нічого не ставимо**: ***Ya he terminado*** або ***He terminado ya***, не *He ya terminado*.
 - Прислівник часто йде між дієсловом і додатком: *Habla **muy bien** español.* Так само добре *Habla español **muy bien***, але не *muy bien habla*.
 
+Перед дієсловом *solo* й *también* теж звичайні (*Ana **solo sabe** una parte*, *Ana **también habla** francés*), але тоді зміст підказують контекст та інтонація.
+
 Щоб виділити слово ще сильніше, перебудуйте речення — див. «Виділення: fue Ana quien, lo que quiero es, sí que».
 
 ## Як вибрати
@@ -74,7 +76,7 @@ tags: [orden de palabras, ha llamado, falta, ocurrir, a Ana la, eso, nunca, solo
 3. Означений додаток спереду — додайте *lo, la, los, las*; неозначений — ні.
 4. *Nunca, nadie, nada* спереду — без *no*.
 5. *Haber* + participio не розривайте.
-6. *Solo* і *también* — впритул перед тим, чого вони стосуються.
+6. *Solo* і *también* — впритул перед тим, чого вони стосуються, якщо інакше можна зрозуміти двояко.
 
 ## Пастки перекладу
 
@@ -89,8 +91,8 @@ tags: [orden de palabras, ha llamado, falta, ocurrir, a Ana la, eso, nunca, solo
 - ✗ *Ha Ana llamado esta mañana.* → ✓ ***Ha llamado Ana** esta mañana.* / *Ana ha llamado esta mañana.* / *Esta mañana ha llamado Ana.*
 - ✗ *Falta dos sillas en esta mesa.* → ✓ ***Faltan** dos sillas en esta mesa.*
 - ✗ *Ha ocurrido dos accidentes en esta calle.* → ✓ ***Han** ocurrido dos accidentes en esta calle.*
-- ✗ *Esas películas no he visto.* → ✓ *Esas películas no **las** he visto.* / *No he visto esas películas.*
-- ✗ *A mi novia conocí en Sevilla.* → ✓ *A mi novia **la** conocí en Sevilla.* / *Conocí a mi novia en Sevilla.*
+- ✗ *Las entradas, ¿cuándo compraste?* → ✓ *Las entradas, ¿cuándo **las** compraste?* / *¿Cuándo compraste las entradas?*
+- ✗ *A tu novia, ¿dónde conociste?* → ✓ *A tu novia, ¿dónde **la** conociste?* / *¿Dónde conociste a tu novia?*
 - ✗ *Nunca no he estado en Argentina.* → ✓ ***Nunca he** estado en Argentina.* / *No he estado nunca en Argentina.*
 - ✗ *Nadie no me ha llamado hoy.* → ✓ ***Nadie me** ha llamado hoy.* / *No me ha llamado nadie hoy.* / *Hoy no me ha llamado nadie.*
 - ✗ *He ya terminado el trabajo.* → ✓ ***Ya he** terminado el trabajo.* / *He terminado ya el trabajo.* / *He terminado el trabajo ya.*

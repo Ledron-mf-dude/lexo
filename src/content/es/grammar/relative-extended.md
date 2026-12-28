@@ -26,7 +26,7 @@ tags: [cuyo, cuya, cuyos, cuyas, lo cual, el cual, la cual, los cuales, las cual
 
 - *Mi jefa, **quien** (= **que**) lleva veinte años en la empresa, conoce a todo el mundo.* — Моя начальниця, яка працює у фірмі двадцять років, знає всіх.
 
-**Без ком і без прийменника** *quien* неможливе: *Las personas **que** viven aquí son amables*, не *quienes viven aquí*.
+**Після іменника без ком і без прийменника** *quien* неможливе: *Las personas **que** viven aquí son amables*, не *quienes viven aquí*.
 
 ## Lo cual, lo que: «що» про цілу думку
 
@@ -64,7 +64,7 @@ tags: [cuyo, cuya, cuyos, cuyas, lo cual, el cual, la cual, los cuales, las cual
 
 Прийменник стоїть перед *cuyo*: *la amiga **en cuya** casa vivo* — подруга, у чиєму домі я живу. Запам'ятайте вислів **en cuyo caso** — «а в такому разі»: *Puede que llueva, **en cuyo caso** cenaremos dentro.*
 
-У розмові замість *cuyo* часто чути *que su*: *un amigo que su madre es actriz*. На письмі так не пишуть: *un amigo **cuya** madre es actriz*. Можна й перебудувати речення: *un amigo **que tiene** una madre actriz*.
+У розмові замість *cuyo* часто чути *que su*: *un amigo que su madre es actriz*. На письмі так не пишуть: *un amigo **cuya** madre es actriz*. Можна й перебудувати речення: *un amigo **que es hijo de** una actriz*.
 
 ## Впізнавайте: cuanto, todo aquel que
 

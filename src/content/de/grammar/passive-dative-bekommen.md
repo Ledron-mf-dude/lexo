@@ -112,7 +112,7 @@ tags: [Passiv, mir wurde geholfen, es wurde getanzt, bekommen, kriegen, geschick
 
 - ✗ *Ich wurde von einer Nachbarin geholfen.* → ✓ ***Mir** wurde von einer Nachbarin geholfen.* / *Eine Nachbarin **hat mir** geholfen.*
 - ✗ *Ich wurde gesagt, dass der Kurs ausfällt.* → ✓ ***Mir** wurde gesagt, dass der Kurs ausfällt.* / ***Man hat mir** gesagt, dass der Kurs ausfällt.*
-- ✗ *Gestern wurde es viel getanzt.* → ✓ *Gestern **wurde viel** getanzt.* / ***Es** wurde gestern viel getanzt.*
+- ✗ *Gestern wurde es viel gelacht.* → ✓ *Gestern **wurde viel** gelacht.* / ***Es** wurde gestern viel gelacht.*
 - ✗ *Den Kunden wurden nicht geantwortet.* → ✓ *Den Kunden **wurde** nicht geantwortet.* / *Dem Kunden **wurde** nicht geantwortet.*
 - ✗ *Den neuen Plan wurde lange gesprochen.* → ✓ ***Über** den neuen Plan wurde lange gesprochen.* / ***Der neue** Plan wurde lange **besprochen**.*
 - ✗ *Er wurde das Paket ins Büro geschickt.* → ✓ ***Ihm** wurde das Paket ins Büro geschickt.* / *Er **bekam** das Paket ins Büro geschickt.*

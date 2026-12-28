@@ -68,7 +68,7 @@ tags: [sofern, vorausgesetzt, es sei denn, je nachdem, außer wenn, angenommen, 
 ***Je nachdem*** — «залежно від того». Далі завжди йде **непряме питання**: *ob* або питальне слово, дієслово в кінці:
 
 - ***Je nachdem, wie** das Wetter wird, bleiben wir zwei oder drei Tage.* — Залежно від того, яка буде погода, ми лишимося на два або три дні.
-- ***Je nachdem, ob** Lea mitkommt, brauchen wir ein oder zwei Autos.* — Залежно від того, чи поїде Леа, нам потрібна одна чи дві машини.
+- ***Je nachdem, ob** Lea mitkommt, brauchen wir ein oder zwei Autos.* — Залежно від того, чи поїде Лея, нам потрібна одна чи дві машини.
 - *Wann kommst du? — **Je nachdem**.* — Коли ти прийдеш? — Залежно від обставин.
 
 З іменником беремо ***je nach* + Dativ**, найчастіше без артикля: ***je nach** Wetter, **je nach** Alter, **je nach** Größe*. *Die Karten kosten **je nach** Platz 20 bis 50 Euro.*
@@ -79,7 +79,7 @@ tags: [sofern, vorausgesetzt, es sei denn, je nachdem, außer wenn, angenommen, 
 
 Обидва вислови означають, що ви не цілком певні. Після коми головне речення починається з дієслова:
 
-- ***Soweit** ich weiß, **ist** das Museum montags geschlossen.* — Наскільки мені відомо, музей у понеділок зачинений.
+- ***Soweit** ich weiß, **ist** das Museum montags geschlossen.* — Наскільки мені відомо, музей у понеділки зачинений.
 - ***Soviel** ich weiß, **hat** Tom keine Geschwister.* — Наскільки я знаю, у Тома немає братів і сестер.
 
 *Wie* тут зайве, а *soweit* і *soviel* як сполучники пишемо разом.
@@ -102,9 +102,9 @@ tags: [sofern, vorausgesetzt, es sei denn, je nachdem, außer wenn, angenommen, 
 
 ## Типові помилки
 
-- ✗ *Wir gehen morgen wandern, es sei denn, es regnet nicht.* → ✓ *Wir gehen morgen wandern, es sei denn, es **regnet**.* / *Wir gehen morgen wandern, **wenn** es nicht regnet.*
+- ✗ *Ich komme morgen zur Arbeit, es sei denn, ich bin nicht krank.* → ✓ *Ich komme morgen zur Arbeit, es sei denn, ich **bin krank**.* / *Ich komme morgen zur Arbeit, **wenn** ich nicht krank bin.*
 - ✗ *Ich komme, es sei denn, dass ich muss arbeiten.* → ✓ *Ich komme, es sei denn, dass ich arbeiten **muss**.* / *Ich komme, es sei denn, ich **muss** arbeiten.*
-- ✗ *Je nachdem, dass das Wetter gut ist, bleiben wir länger.* → ✓ *Je nachdem, **ob** das Wetter gut ist, bleiben wir länger.*
+- ✗ *Je nachdem, dass das Wetter gut ist, bleiben wir zwei oder drei Tage.* → ✓ *Je nachdem, **ob** das Wetter gut ist, bleiben wir zwei oder drei Tage.* / *Je nachdem, wie das Wetter ist, bleiben wir zwei oder drei Tage.*
 - ✗ *Je nachdem, wie das Wetter wird, wir bleiben zwei oder drei Tage.* → ✓ *Je nachdem, wie das Wetter wird, **bleiben wir** zwei oder drei Tage.*
 - ✗ *Je nachdem Alter bezahlen Kinder fünf oder acht Euro.* → ✓ *Je **nach** Alter bezahlen Kinder fünf oder acht Euro.*
 - ✗ *Sofern wenn Sie einverstanden sind, schicken wir den Vertrag heute.* → ✓ ***Sofern** Sie einverstanden sind, schicken wir den Vertrag heute.* / ***Wenn** Sie einverstanden sind, schicken wir den Vertrag heute.*

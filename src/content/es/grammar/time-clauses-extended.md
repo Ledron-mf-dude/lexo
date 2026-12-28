@@ -76,7 +76,7 @@ tags: [a medida que, conforme, según, una vez que, apenas, nada más, tan pront
 3. «Щойно» з тією самою особою або коротко — *nada más* + інфінітив.
 4. «Доки, за умови» — *mientras* + subjuntivo; «тоді як» — *mientras que* + indicativo.
 5. Минуле після *antes de que* і «майбутнє в минулому» — *llegara, supiera*.
-6. Ніколи не ставте після цих слів futuro чи condicional.
+6. Після сполучників часу ніколи не ставте futuro чи condicional. Виняток — *mientras que* «тоді як»: це протиставлення, а не час.
 
 ## Пастки перекладу
 

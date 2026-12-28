@@ -108,7 +108,7 @@ tags: [ante, bajo, tras, contra, según, mediante, durante, hacia, sobre, salvo,
 - ✗ *Según ti, ¿quién tiene razón?* → ✓ *Según **tú**, ¿quién tiene razón?*
 - ✗ *Vinieron todos a la cena excepto mí.* → ✓ *Vinieron todos a la cena excepto **yo**.* / *Vinieron todos a la cena menos yo.*
 - ✗ *Hablaron acerca el cambio climático.* → ✓ *Hablaron acerca **del** cambio climático.* / *Hablaron sobre el cambio climático.*
-- ✗ *Hoy estamos a cinco grados debajo de cero.* → ✓ *Hoy estamos a cinco grados **bajo** cero.* / *Hoy estamos a cinco grados por debajo de cero.*
+- ✗ *Hoy estamos a cinco grados bajo de cero.* → ✓ *Hoy estamos a cinco grados **bajo cero**.* / *Hoy estamos a cinco grados por debajo de cero.*
 - ✗ *Al cabo tres meses encontró trabajo.* → ✓ *Al cabo **de** tres meses encontró trabajo.*
 - ✗ *Espérame, vuelvo a través de una hora.* → ✓ *Espérame, vuelvo **dentro de** una hora.* / *Espérame, vuelvo en una hora.*
 - ✗ *Nos sentamos alrededor la mesa.* → ✓ *Nos sentamos alrededor **de** la mesa.* / *Nos sentamos en torno a la mesa.*

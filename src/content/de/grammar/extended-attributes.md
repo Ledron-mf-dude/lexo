@@ -32,7 +32,7 @@ tags: [Partizipialattribut, Partizip I, Partizip II, veröffentlicht, steigend, 
 - *die Preise, die **ständig steigen*** → *die **ständig steigenden** Preise*
 - *das Kind, das **auf dem Sofa schläft*** → *das **auf dem Sofa schlafende** Kind*
 
-Закінчення має лише дієприкметник, а слова перед ним — ні: *ein **neu** gebautes Haus*. Відмінок показують артикль і закінчення: *in den **neu gebauten** Häusern*. Без артикля теж можна: ***ständig steigende** Preise*. Самі закінчення — у «Закінчення прикметників: Genitiv, вищий ступінь, кілька прикметників».
+Закінчення прикметника має дієприкметник, а прислівник перед ним лишається незмінним: *ein **neu** gebautes Haus*. Відмінок показують артикль і закінчення: *in den **neu gebauten** Häusern*. Без артикля теж можна: ***ständig steigende** Preise*. Самі закінчення — у «Закінчення прикметників: Genitiv, вищий ступінь, кілька прикметників».
 
 ## Partizip I ↔ активне підрядне: die steigenden Preise
 

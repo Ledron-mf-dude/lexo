@@ -41,7 +41,7 @@ tags: [haber llegado, haberlo dicho, por haber, ver + інфінітив, oír +
 
 Часто можливе і те, і те, різниця невелика. Але кілька коротких дій поспіль — інфінітив: *Lo vi **bajar** del coche y **entrar** en el banco.* — Я бачив, як він вийшов з машини й зайшов у банк.
 
-Кого бачимо — це додаток: *lo, la, los, las* або *a* + людина: *Vi **a Pablo** salir*. Прийменника перед інфінітивом немає. «Бачив, **як** вона йде» — *La vi pasar*; є й варіант із цілим реченням: *Vi **cómo** pasaba*, та не *La vi como pasaba*.
+Кого бачимо — це додаток: *lo, la, los, las* або *a* + людина: *Vi **a Pablo** salir*. Прийменника перед інфінітивом немає. «Бачив, **як** вона йде» — *La vi pasar*; є й варіант із цілим реченням, уже без *la*: *Vi **cómo** pasaba*.
 
 ## Me hizo reír, no me dejan salir
 
@@ -109,4 +109,4 @@ tags: [haber llegado, haberlo dicho, por haber, ver + інфінітив, oír +
 - ✗ *Pablo siempre me hace riendo.* → ✓ *Pablo siempre me hace **reír**.*
 - ✗ *Mis padres no me dejan a salir sola.* → ✓ *Mis padres no me dejan **salir** sola.* / *Mis padres no dejan que salga sola.*
 - ✗ *Mis padres no dejan que salgo sola.* → ✓ *Mis padres no dejan que **salga** sola.* / *Mis padres no me dejan salir sola.*
-- ✗ *Ayer la vi como cruzaba la calle.* → ✓ *Ayer la vi **cruzar** la calle.* / *Ayer la vi cruzando la calle.* / *Ayer vi cómo cruzaba la calle.*
+- ✗ *Ayer vi ella cruzar la calle.* → ✓ *Ayer **la vi** cruzar la calle.* / *Ayer la vi cruzando la calle.* / *Ayer vi cómo cruzaba la calle.*

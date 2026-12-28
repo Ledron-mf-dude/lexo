@@ -30,7 +30,7 @@ tags: [Apposition, als Lehrer, als Kind, wie, der neue Chef, dem neuen Chef, am 
 
 - *Die Sitzung ist **am Montag, dem 3. Mai**.* — Засідання в понеділок, 3 травня.
 
-Так само правильно *am Montag, **den** 3. Mai*: дата тут стоїть як самостійна вказівка часу в Akkusativ. А в заголовку без *am* буває лише *Montag, **den** 3. Mai*. Nominativ *der* після *am* неможливий.
+Так само правильно *am Montag, **den** 3. Mai*: дата тут стоїть як самостійна вказівка часу в Akkusativ. У заголовку чи запрошенні без *am* зазвичай пишуть *Montag, **den** 3. Mai*. Nominativ *der* буває лише там, де й сам день тижня в Nominativ: *Heute ist Montag, **der** 3. Mai.* Після *am* він неможливий.
 
 ## Die Stadt Köln, Onkel Tom: без ком
 
@@ -117,4 +117,4 @@ tags: [Apposition, als Lehrer, als Kind, wie, der neue Chef, dem neuen Chef, am 
 - ✗ *Wie Kind habe ich in Lwiw gewohnt.* → ✓ ***Als** Kind habe ich in Lwiw gewohnt.*
 - ✗ *Ich mag Länder als Italien und Spanien.* → ✓ *Ich mag Länder **wie** Italien und Spanien.*
 - ✗ *Alle kennen ihn als guter Lehrer.* → ✓ *Alle kennen ihn als **guten** Lehrer.*
-- ✗ *Er kam mit einer Tasse heißer Tee ins Zimmer.* → ✓ *Er kam mit einer Tasse **heißem** Tee ins Zimmer.*
+- ✗ *Er kam mit einer Tasse heißer Tee ins Zimmer.* → ✓ *Er kam mit einer Tasse **heißem** Tee ins Zimmer.* / *Er kam mit einer Tasse heißen Tees ins Zimmer.*

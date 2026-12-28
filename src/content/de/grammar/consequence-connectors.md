@@ -66,7 +66,7 @@ tags: [folglich, somit, infolgedessen, demnach, also, derart … dass, dermaßen
 | *Der Koffer ist **zu** schwer, **als dass** ich ihn tragen könnte.* | без *nicht* |
 | *Der Koffer ist **so** schwer, **dass** ich ihn **nicht** tragen kann.* | з *nicht* |
 
-*Als dass* — письмова будова; у розмові кажуть радше *so …, dass … nicht*. Форми *könnte, würde* — у «Konjunktiv II: wäre, hätte, würde, käme».
+*Als dass* — письмова будова; у розмові кажуть радше *so …, dass … nicht*. А якщо в другій частині йдеться про людей узагалі (*man*), звичне й *um … zu*: *Das Wasser ist **zu** kalt, **um** darin **zu** baden.* Форми *könnte, würde* — у «Konjunktiv II: wäre, hätte, würde, käme».
 
 ## Причина → наслідок: як перебудувати речення
 
@@ -85,12 +85,12 @@ tags: [folglich, somit, infolgedessen, demnach, also, derart … dass, dermaßen
 1. Наслідок у новому реченні: письмово → *folglich, somit, infolgedessen, daher*, далі дієслово; у розмові → *deshalb*.
 2. Робите висновок («отже, значить») → *also*, із даних → *demnach*.
 3. «Настільки …, що» → *so / derart / dermaßen* + прикметник, *dass*.
-4. «Занадто …, щоб»: той самий підмет → *zu …, um … zu*; інший → *zu …, als dass* + Konjunktiv II, без *nicht*.
+4. «Занадто …, щоб»: той самий підмет → *zu …, um … zu*; інший → *zu …, als dass* + Konjunktiv II, без *nicht* (для «людей узагалі» можна й *um … zu*).
 5. «Достатньо …, щоб» → прикметник + *genug, um … zu*.
 
 ## Пастки перекладу
 
-- «Занадто холодно, **щоб купатися**» — *zu kalt, **als dass** man baden könnte*; саме *dass* чи *damit* тут не підходить.
+- «Занадто холодно, **щоб купатися**» — *zu kalt, **als dass** man baden könnte* або *zu kalt, **um zu** baden*; саме *dass* чи *damit* тут не підходить.
 - «Вода занадто холодна, щоб **можна було** купатися» — українською теж без «не», тож і в німецькій *nicht* не додаємо.
 - «**Також**» — *auch*; *also* означає «отже».
 - «**Достатньо дорослий**» — *alt **genug***: порядок протилежний до українського.
@@ -100,10 +100,10 @@ tags: [folglich, somit, infolgedessen, demnach, also, derart … dass, dermaßen
 
 - ✗ *Der Zug fiel aus, folglich wir kamen zu spät.* → ✓ *Der Zug fiel aus, folglich **kamen wir** zu spät.* / *Der Zug fiel aus, wir kamen **folglich** zu spät.*
 - ✗ *Es gab keinen Strom, somit der Unterricht ausfiel.* → ✓ *Es gab keinen Strom, somit **fiel** der Unterricht **aus**.* / *Es gab keinen Strom, **sodass** der Unterricht ausfiel.*
-- ✗ *Der Kaffee ist zu heiß, dass man ihn trinken könnte.* → ✓ *Der Kaffee ist zu heiß, **als dass** man ihn trinken könnte.*
+- ✗ *Der Kaffee ist zu heiß, dass man ihn trinken könnte.* → ✓ *Der Kaffee ist zu heiß, **als dass** man ihn trinken könnte.* / *Der Kaffee ist zu heiß, **um** ihn **zu** trinken.*
 - ✗ *Das Wasser ist zu kalt, als dass man darin nicht baden könnte.* → ✓ *Das Wasser ist zu kalt, als dass man darin **baden könnte**.*
 - ✗ *Ich bin heute zu müde, um ich noch lese.* → ✓ *Ich bin heute zu müde, um noch **zu lesen**.*
 - ✗ *Sie ist noch zu krank, um wieder arbeiten.* → ✓ *Sie ist noch zu krank, um wieder **zu arbeiten**.*
 - ✗ *Er ist genug alt, um allein zu reisen.* → ✓ *Er ist **alt genug**, um allein zu reisen.*
-- ✗ *Er war derart nervös, als er kein Wort sagte.* → ✓ *Er war derart nervös, **dass** er kein Wort sagte.*
-- ✗ *Ich spreche Deutsch und also ein bisschen Englisch.* → ✓ *Ich spreche Deutsch und **auch** ein bisschen Englisch.*
+- ✗ *Er war derart nervös, dass er sagte kein Wort.* → ✓ *Er war derart nervös, dass er kein Wort **sagte**.*
+- ✗ *Wir haben einen Hund und also eine Katze.* → ✓ *Wir haben einen Hund und **auch** eine Katze.*

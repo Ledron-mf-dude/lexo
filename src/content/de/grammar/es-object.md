@@ -44,7 +44,7 @@ tags: [es, ich finde es, ich lehne es ab, es eilig haben, es schaffen, es gilt, 
 *Es* вказує **наперед**. Якщо підрядне вже стоїть на початку, вказувати немає на що:
 
 - *Ich finde **es** gut, dass du kommst.* → *Dass du kommst, **finde ich gut**.*
-- *Ich halte **es** für falsch, jetzt aufzugeben.* → *Jetzt aufzugeben **halte ich für falsch**.*
+- *Ich halte **es** für falsch, jetzt aufzugeben.* → *Jetzt aufzugeben, **halte ich für falsch**.*
 
 Можна й підсумувати словом *das*: *Dass du kommst, **das** finde ich gut.* Так частіше кажуть у розмові.
 

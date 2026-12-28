@@ -42,7 +42,7 @@ tags: [asimismo, por consiguiente, en cuanto a, con respecto a, ahora bien, no o
 ## Por consiguiente, dicho de otro modo, en definitiva
 
 - **наслідок**: **por consiguiente, en consecuencia** — «отже, внаслідок цього», **de este modo** — «таким чином»: *No se presentó; **por consiguiente**, perdió la plaza.* — Він не з'явився, отже, втратив місце.
-- **уточнення**: **dicho de otro modo** — «інакше кажучи», **en concreto** — «а саме, конкретно», **a saber** — «а саме» перед переліком: *Hay dos opciones, **a saber**, esperar o renunciar.*
+- **уточнення**: **dicho de otro modo** — «інакше кажучи», **en concreto** — «а саме, конкретно», **a saber** — «а саме» перед переліком: *Hay dos opciones, **a saber**: esperar o renunciar.*
 - **підсумок**: **en definitiva, en suma** — «зрештою, одне слово», **a modo de conclusión** — «на завершення»: ***En definitiva**, la experiencia ha sido positiva.*
 
 ## Estimado señor García: офіційний лист
@@ -60,7 +60,7 @@ tags: [asimismo, por consiguiente, en cuanto a, con respecto a, ahora bien, no o
 ## Кома, крапка з комою, лапки: чим іспанська відрізняється
 
 - Зв'язку на початку речення відділяє **кома**; у середині перед нею — **крапка з комою**: *Es caro; **por consiguiente**, no lo compraremos.*
-- Перед *que* «що», «який» коми **немає**: *Creo **que** tienes razón.* *El libro **que** leo es bueno.* Українська звичка ставити її — найпомітніша помилка.
+- Перед *que* «що» і перед *que* «який», коли воно уточнює, про що саме йдеться, коми **немає**: *Creo **que** tienes razón.* *El libro **que** leo es bueno.* Українська звичка ставити її — найпомітніша помилка. Кома є лише тоді, коли частина з *que* — додаткова інформація, яку можна викинути: *Mi padre, **que** tiene ya setenta años, sigue trabajando.*
 - Між підметом і присудком коми немає, хоч який довгий підмет: *Los alumnos que llegaron tarde no pudieron entrar.*
 - Лапки — « », крапка після них. Репліку діалогу відкриває тире без пробілу: *—Buenos días —dijo Ana.*
 
@@ -71,7 +71,7 @@ tags: [asimismo, por consiguiente, en cuanto a, con respecto a, ahora bien, no o
 3. Переходите до теми — *en cuanto a* + іменник.
 4. Висновок із фактів — *por consiguiente*; висновок усього тексту — *en definitiva*.
 5. Лист: *Estimado…:*, *usted*, *le agradecería que* + subjuntivo, *Un cordial saludo*.
-6. Перед *que* перевірте, чи не поставили зайвої коми.
+6. Перед *que* «що» перевірте, чи не поставили зайвої коми.
 
 ## Пастки перекладу
 
@@ -85,9 +85,9 @@ tags: [asimismo, por consiguiente, en cuanto a, con respecto a, ahora bien, no o
 ## Типові помилки
 
 - ✗ *En cuanto el precio, podemos hablar mañana.* → ✓ *En cuanto **al** precio, podemos hablar mañana.*
-- ✗ *Con respecto su pregunta, no tenemos datos.* → ✓ *Con respecto **a** su pregunta, no tenemos datos.*
+- ✗ *Con respecto su pregunta, no tenemos datos.* → ✓ *Con respecto **a** su pregunta, no tenemos datos.* / *Respecto a su pregunta, no tenemos datos.*
 - ✗ *Le agradecería que me envía el documento.* → ✓ *Le agradecería que me **enviara** el documento.* / *Le agradecería que me enviase el documento.*
-- ✗ *Quedo a la espera por su respuesta.* → ✓ *Quedo a la espera **de** su respuesta.*
+- ✗ *Quedo a la espera por su respuesta.* → ✓ *Quedo a la espera **de** su respuesta.* / *Quedo en espera de su respuesta.*
 - ✗ *Si bien el hotel es caro, pero es muy cómodo.* → ✓ ***Si bien** el hotel es caro, es muy cómodo.* / *El hotel es caro, pero es muy cómodo.*
 - ✗ *Cabe de destacar que las ventas han subido.* → ✓ ***Cabe destacar** que las ventas han subido.*
 - ✗ *No se presentó; por consiguiento, perdió la plaza.* → ✓ *No se presentó; por **consiguiente**, perdió la plaza.*

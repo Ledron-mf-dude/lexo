@@ -34,7 +34,7 @@ tags: [se detuvo a, se busca a, se les informó, uno, una, te, la gente, dicen, 
 
 ## Cuando se es joven: ser, estar і se
 
-Безособове *se* працює і з *ser* та *estar*. Прикметник тоді в **однині чоловічого роду**:
+Безособове *se* працює і з *ser* та *estar*. Прикметник тоді в **однині**, зазвичай чоловічого роду (жіночий — коли йдеться лише про жінок: *cuando se está embarazada*, «коли вагітна»):
 
 - *Cuando **se es** joven, no se piensa en la jubilación.* — Коли ти молодий, не думаєш про пенсію.
 - *Cuando **se está** cansado, se cometen errores.* — Коли людина втомлена, вона робить помилки.
@@ -97,7 +97,7 @@ tags: [se detuvo a, se busca a, se les informó, uno, una, te, la gente, dicen, 
 
 - «Затриман**о** двох злодіїв» — *Se **detuvo a** dos ladrones* або *Han detenido a dos ladrones*: українське «-но / -то» — це *se* або третя особа множини.
 - «До цього **звикаєш**» — ***Uno** se acostumbra* або *Te acostumbras*.
-- «Його **вважають** генієм» — *Se le considera **un genio***: без *como* і без прийменника.
+- «Його **вважають** генієм» — *Se le considera **un genio***: без прийменника, а *como* тут зайве.
 - «Новий міст **будується**» — *Se **está construyendo** un puente nuevo*, а не *es construido*.
 - «Планується, що відкриють у травні» — *Está previsto que **abran** en mayo*, із subjuntivo.
 

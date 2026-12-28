@@ -108,6 +108,6 @@ tags: [treffen, stellen, nehmen, geben, üben, Entscheidung, Rücksicht, Maßnah
 - ✗ *Nehmen Sie bitte Rücksicht an die Nachbarn!* → ✓ *Nehmen Sie bitte Rücksicht **auf** die Nachbarn!*
 - ✗ *Viele Bürger üben Kritik auf das Projekt.* → ✓ *Viele Bürger üben Kritik **an dem** Projekt.* / *Viele Bürger üben Kritik **am** Projekt.*
 - ✗ *Olena hat große Fortschritte genommen.* → ✓ *Olena hat große Fortschritte **gemacht**.*
-- ✗ *Ich habe einen Antrag auf Urlaub gegeben.* → ✓ *Ich habe einen Antrag auf Urlaub **gestellt**.* / *Ich habe einen Antrag auf Urlaub **eingereicht**.*
+- ✗ *Ich habe einen Antrag auf Urlaub gegeben.* → ✓ *Ich habe einen Antrag auf Urlaub **gestellt**.* / *Ich habe einen Antrag auf Urlaub **eingereicht**.* / *Ich habe einen Antrag auf Urlaub abgegeben.*
 - ✗ *Gib mir bitte einen Bescheid, wann du kommst.* → ✓ *Gib mir bitte **Bescheid**, wann du kommst.*
 - ✗ *Der Preis spielt für uns nicht Rolle.* → ✓ *Der Preis spielt für uns **keine** Rolle.*

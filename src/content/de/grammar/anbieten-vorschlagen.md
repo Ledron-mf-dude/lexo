@@ -57,7 +57,7 @@ tags: [anbieten, vorschlagen, bieten, empfehlen, raten, Angebot, Vorschlag, за
 
 - «Я **запропонувала** прогулятися» — *Ich habe einen Spaziergang **vorgeschlagen***: це спільна ідея, а не послуга.
 - «**Запропонувати** гостеві чай» — *dem Gast einen Tee **anbieten***. Якщо чай *vorschlagen*, ви лише радите, що замовити.
-- «**Пропоную** піти» — *Ich schlage vor, **dass wir gehen*** або *… vor **zu gehen***: сам інфінітив без *zu* неможливий.
+- «**Пропоную** піти» — *Ich schlage vor, **dass wir gehen*** або *… vor, **zu gehen***: сам інфінітив без *zu* неможливий.
 - «Порадити **другові**» — *dem Freund raten*: Dativ, як і українською.
 
 ## Типові помилки

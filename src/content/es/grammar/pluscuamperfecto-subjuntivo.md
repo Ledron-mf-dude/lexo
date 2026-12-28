@@ -40,7 +40,7 @@ tags: [hubiera, hubieras, hubiéramos, hubieran, hubiese, ojalá hubiera, пер
 | *Alguien **había visto** al ladrón.* | *No había nadie que **hubiera visto** al ladrón (злодія).* |
 
 - *Cuando llegué a casa, me sorprendió que los niños ya **hubieran cenado**.* — Коли я прийшла додому, мене здивувало, що діти вже повечеряли.
-- *Buscaban a una persona que **hubiera trabajado** en el extranjero.* — Шукали людину, яка вже працювала за кордоном.
+- *Buscaban una persona que **hubiera trabajado** en el extranjero.* — Шукали людину, яка вже працювала за кордоном.
 - *Nos dio pena que no **hubierais podido** venir.* — Нам було шкода, що ви не змогли прийти.
 
 Повторити самі сигнали можна в темах «Почуття й оцінка: me alegro de que estés aquí» та «Думка й сумнів: creo que es, no creo que sea».

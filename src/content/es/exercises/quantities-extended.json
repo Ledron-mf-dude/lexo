@@ -31,13 +31,13 @@
       "type": "choice",
       "q": "El ascensor no funciona y vivimos en el piso ___.",
       "options": [
-        "onceavo",
+        "de once",
         "undécima",
         "once",
         "onces"
       ],
       "answer": 2,
-      "why": "Після десятого в розмові беруть просте число після іменника: *el piso once*. *Onceavo* — це дріб «одна одинадцята», а *undécima* жіночого роду, тоді як *piso* — чоловічого."
+      "why": "Після десятого в розмові беруть просте число після іменника: *el piso once*. Прийменник *de* тут не потрібен, а *undécima* жіночого роду, тоді як *piso* — чоловічого."
     },
     {
       "id": "quantities-extended-4",
@@ -154,7 +154,7 @@
         "ciento"
       ],
       "answer": 3,
-      "why": "Перед меншим числом сотня має форму *ciento*: *ciento veinte euros*. *Cien* — лише рівно 100 або перед *mil*."
+      "why": "Перед меншим числом сотня має форму *ciento*: *ciento veinte euros*. *Cien* — лише рівно 100 або перед *mil* і *millones*."
     },
     {
       "id": "quantities-extended-13",
@@ -196,10 +196,11 @@
       "type": "fill",
       "q": "Dos ___ de la población viven en ciudades.",
       "answer": [
-        "tercios"
+        "tercios",
+        "terceras partes"
       ],
       "hint": "(дві третини: 2/3)",
-      "why": "«Третина» — *un tercio*, «дві третини» — *dos tercios*. Дріб — іменник, тому має множину, а далі йде *de*."
+      "why": "«Третина» — *un tercio*, «дві третини» — *dos tercios*. Дріб — іменник, тому має множину, а далі йде *de*. Можна й *dos terceras partes*."
     },
     {
       "id": "quantities-extended-17",
@@ -217,7 +218,7 @@
       "answer": [
         "quinientas"
       ],
-      "why": "Сотні від 200 мають рід: *la pintura* — *quinientas pinturas*. Сама форма неправильна: *quinientos*, а не «cincocientos»."
+      "why": "Сотні від 200 мають рід: *la pintura* — *quinientas pinturas*. Форму треба запам'ятати: *quinientos*, а не «cincocientos»."
     },
     {
       "id": "quantities-extended-19",
@@ -318,7 +319,8 @@
         "bien"
       ],
       "answer": [
-        "Ambos equipos jugaron muy bien"
+        "Ambos equipos jugaron muy bien",
+        "Jugaron muy bien ambos equipos"
       ],
       "hint": "Обидві команди зіграли дуже добре.",
       "why": "*Ambos* стоїть просто перед іменником, без артикля. *El equipo* чоловічого роду, хоча українська «команда» — жіночого."

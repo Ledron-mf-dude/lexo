@@ -49,7 +49,7 @@ tags: [Dativ, Genitiv, peinlich, ähnlich, dankbar, bewusst, wert, widersprechen
 
 - *Das Gespräch war **ihm peinlich**.* — Йому було ніяково через цю розмову.
 - *Ich bin **dir** sehr **dankbar**.* — Я тобі дуже вдячний.
-- *Lea ist **ihrer Mutter ähnlich**.* — Леа схожа на маму.
+- *Lea ist **ihrer Mutter ähnlich**.* — Лея схожа на маму.
 - *Diese Stadt ist **mir** noch **fremd**.* — Це місто мені ще чуже.
 
 | Прикметники | Українською |
