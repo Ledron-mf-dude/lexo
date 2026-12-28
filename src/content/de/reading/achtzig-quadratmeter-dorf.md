@@ -48,7 +48,7 @@ Warum also der ganze Aufwand? Die Antwort steht zwischen Kühlregal und Fenster:
 - Die Parkplätze würden für die Autos nicht ausreichen.
 - Das Dorf sollte lieber den Busverkehr verbessern.
 = Питання іронічне: *Um hier zu parken und dann wohin zu gehen?* Якщо знести єдину крамницю, паркуватися в селі буде ні для чого.
-? Warum wird nach Vogts Ansicht nachts nichts gestohlen?
+? Warum wird nach Vogts Ansicht nachts fast nichts gestohlen?
 - Weil im Laden eine Kamera hängt.
 - Weil nachts eine Verkäuferin aufpasst.
 + Weil im Dorf jeder jeden kennt.

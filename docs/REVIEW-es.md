@@ -163,3 +163,45 @@
 - **conversation-markers:** *en plan*, *tío* як розмовні й іспанські; порядок *Salir es que no me apetece* (вправа 22).
 - Розділи «Fácil de confundir» іспанського шару B2 написано наново: їх варто прочитати цілими. Нові короткі іспанські приклади є й у розділах пасток англійського та німецького шарів.
 - Тексти B2: факти в *a-que-huele-la-lluvia* (петрикор, 1964; зйомка 2015 року; геосмін) записано з пам'яті; дослідження в *hablar-con-un-desconocido* вигадане (це сказано в описі).
+
+## C1: що показати носієві мови
+
+Подано як помилку, хоча в мовленні або в регіонах трапляється:
+
+- **conditional-variants:** *Yo que tú, se lo digo hoy mismo*; у поясненні вправи 1 варіант *con mandarme* має різні підмети; тег «siempre y cuando» у статті не згадано.
+- **imperfecto-nuances:** *en cuanto terminaba la reunión, llamé*.
+- **mood-speaker-view:** *Imagina que mañana te darían*; *no significa que* + indicativo; вправа 9 (*esté*).
+- **relative-mood:** дистрактори з condicional у вправах 1, 5, 6.
+- **subjuntivo-fixed:** *No es muy original la película que digamos*.
+- **result-intensive:** *El susto fue tanto que*, *hasta el punto que*.
+- **enterarse-darse-cuenta, government-advanced:** *me enteré que*, *la condición que* (queísmo).
+- **se-verb-pairs:** *La novela se trata de*.
+- **correlatives:** *Cuanto más gente*, *Tanto mi hermano como mi hermana vive*.
+- **change-verbs-advanced:** *se hace el víctima*, *se hicieron la dormida*, *se hace sordo*, *me hace nervioso*; у статті *ponerse sordo* як «справді оглухнути» (природно *quedarse sordo*).
+- **determiners-formal:** *en calidad de un testigo*; вступ каже, що майже всі ці слова без артикля, хоча *el citado* й *este último* його мають.
+- **free-indirect-style:** *nadie lo ayudará* після минулої рамки.
+- **word-formation-advanced:** *analización*; **asistir-atender:** *atendí a la boda*.
+- **clitics-norm:** *les vi* про чоловіків; *Se los dije* і *La vi a Marta* позначено як регіональні (у вправи не потрапляють).
+- **attenuation:** *Me temo que sea demasiado tarde*.
+- **press-language:** *desmiente que va a cerrar* (поза вправами).
+- **speech-markers:** *Es como que no le importa*, *A todo esto, Ana dónde está*.
+- **agreement-advanced:** *Más de uno se han quejado*, *Me gustan nadar y correr*, *Van a haber / habrán*.
+- **american-spanish-advanced:** регіони для *bravo, tirar, ¡Había sido tarde!, ¿qué tan…?, coger*.
+- **relative-formal:** *aquellos años cuando* подано як рівноцінне *aquellos años en que*.
+- **argument-markers-11:** пояснення каже, що *fuere* живе лише в сталих висловах (є ще в законах).
+- **common-errors-c1, press-language:** обсяг у плані (`syllabus.json`) ширший за статті: *bajo mi punto de vista*, *hacer sentido*, інфінітив без дієслова й *desmentir que* + indicativo вже не подано як прості помилки.
+- **prepositions-extended-17** (B2): пояснення не згадує *en torno a*.
+
+Відповіді й порядок слів, які варто перевірити:
+
+- Додано як прийнятні: *ganara / ganase* після *nadie sabía que* (narrative-tenses-16); *Volvería años después a su ciudad*; *Donde te guste más puedes sentarte*.
+- Не прийнято: *De la noticia me enteré por la radio* (enterarse-darse-cuenta-22); *Ante el juez declaró en calidad de testigo* (determiners-formal-24); у парі *Al despedirse, no sabía que volverá…* серед виправлень немає *volviera / volviese*.
+- Норми RAE перевірено лише за пошуковими підсумками: сайт rae.es автоматичні запити не пускає.
+
+Тексти для читання C1:
+
+- Вигадані назви й особи: Robledal de la Sierra, Rosario Moreno Gil; Nuria Salas; роман *La voz de las horas*, Elvira Sanchís, Virtudes Lago; Valdeserna del Río, Julia Arranz, Andrés Lobo (усі цифри: 1961, 14 %, 64 родини, 40 000 людей, 2000 відвідувачів); Eusebio Llorente; Amparo Ruiz.
+- Твердження про світ, не перевірені за джерелами: *El archivo de los árboles* (кільця, центральноєвропейський ряд понад 10 000 років, датування церков, кораблів та інструментів); *Ahorita* (Вальядолід і laísmo, мексиканське *ahorita*, сімейне *usted* у Боготі, voseo, *se los dije*, *coger*, «кожен десятий носій живе в Іспанії»); *Todavía no nos han presentado* (*usted* у Лімі; слуги й *tú*); настроювач (понад 200 струн, чисті квінти й октави); аудіодескрипція в театрі.
+- Стиль: *le salió bordada*, *Suspendida por malhablada*; *tengo que dejarle* (leísmo de cortesía), *Color lluvia*; *La mayoría se marcharon*, *no quedan ni bar ni sombra* (множина навмисна); *Procédase a…* поруч з особистим тоном, *se acepta su petición* чи *se estima*; у примітці до *El cuarto intento* цитату *aquella chica era una sobrina* скорочено (у тексті *aquella chica tan seria era una sobrina*).
+
+Шари пояснень C1: у розділах пасток (англійською, німецькою) та «Fácil de confundir» (іспанською) є нові короткі приклади, яких немає в базі, наприклад *Habrá salido*, *Es todo lo que sé*, *Perdí el tren*, *No abre hasta las diez*, *Echo en falta el pasaporte*, *No lo haré, así me lo pidan de rodillas*, *Existieron quejas*, *el presidente en funciones*; пара *quien quiera / quienquiera que* теж нова.

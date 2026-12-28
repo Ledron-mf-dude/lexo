@@ -58,7 +58,7 @@ Sterben muss dafür übrigens kein Baum. Mit einem hohlen Bohrer entnimmt man de
 - Als Beweis, dass Bäume im Wald besser wachsen.
 - Als Erklärung, warum manche Ringe besonders breit sind.
 = Сусіднє дерево *dem Stamm das Licht nahm*, і кільце вийшло вузьким без жодної посухи. Це одне з можливих джерел помилки.
-? Wann lässt sich nicht genau sagen, in welchem Jahr ein Balken gefällt wurde?
+? Wann lässt sich nicht genau sagen, in welchem Jahr der Baum für einen Balken gefällt wurde?
 - Wenn der Balken aus einem Dach stammt.
 + Wenn die letzten Ringe nicht mehr vorhanden sind.
 - Wenn das Holz älter als hundert Jahre ist.

@@ -42,7 +42,7 @@ Der Tee ist ausgetrunken. Ohlsen blickt auf ihre Armbanduhr, eine billige aus Pl
 - noun-preposition-phrases — Gelernt hat sie bei ihrem Onkel, der anfangs erhebliche *Zweifel an ihrer Eignung hegte*. — Стала трійка: *Zweifel* + *an* + Dativ + *hegen* — «мати сумніви щодо». Далі в тексті та сама будова з іншим дієсловом: *Interesse an den Uhren zeigen*.
 - ausklammerung — Viele haben sich längst *verabschiedet* *von den alten Werken mit ihren Gewichten, Seilen und Pendeln*. — Довгу групу з *von* винесено за рамку, після *verabschiedet*. Інакше дієслово прийшло б аж після *Pendeln*, і читач надто довго на нього чекав би.
 - nominalisation-advanced — Voraussetzung dafür ist allerdings *die Fähigkeit, mit bloßem Ohr zu erkennen*, welches Rad Ärger macht. — *können* → *die Fähigkeit* + *zu*-Infinitiv: *Man muss erkennen können, …* Керування теж міняється: *der Technik vertrauen*, але *das Vertrauen in die Technik*.
-- conditions-without-wenn — Über ihr zeigen die Zeiger fünf nach drei, *als wäre nichts gewesen*. — *als* + Konjunktiv II одразу за ним = *als ob nichts gewesen wäre*: «наче нічого й не було». Дієслово стоїть на другому місці, а не в кінці.
+- conditions-without-wenn — Über ihr zeigen die Zeiger fünf nach drei, *als wäre nichts gewesen*. — *als* + Konjunktiv II одразу за ним = *als ob nichts gewesen wäre*: «наче нічого й не було». Дієслово стоїть одразу після *als*, а не в кінці.
 
 ## Запитання
 ? Warum hält Katrin Ohlsen die Uhr an, statt sie zurückzustellen?
