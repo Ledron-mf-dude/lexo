@@ -5,7 +5,7 @@ aliases: [Sino vs si no, Si no or sino, Sino que]
 tags: [sino, si no, sino que, no solo, no hace más que, but, but rather, otherwise, if not]
 ---
 
-The difference is one space, but the meaning is not the same. **Sino** corrects what was said: *No es lunes, **sino** martes.* — It isn’t Monday **but** Tuesday. **Si no** is *si* + *no*, “if not”: ***Si no** vienes, me voy.* — **If** you do**n’t** come, I’m leaving. You first met *sino* in [“Linking words: como, así que, sino, aunque”](/grammar/connectors); here we look at how to choose in writing, and at its other meanings.
+The difference is one space, but the meaning is not the same. **Sino** corrects what was said: *No es lunes, **sino** martes.* — It isn’t Monday **but** Tuesday. **Si no** is *si* + *no*, “if not”: ***Si no** vienes, me voy.* — **If** you **don’t** come, I’m leaving. You first met *sino* in [“Linking words: como, así que, sino, aunque”](/grammar/connectors); here we look at how to choose in writing, and at its other meanings.
 
 ## Sino, sino que: not… but…
 

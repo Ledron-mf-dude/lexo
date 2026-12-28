@@ -50,7 +50,7 @@ With question marks it is a surprised echo: *¿**Que venga** yo?* — You want m
 
 ## Quién pudiera viajar: if only I could
 
-**¡Quién** + imperfecto de subjuntivo**!** is a dream about yourself. The verb is in the **third person singular**, although you are talking about yourself:
+**¡Quién…!** with the imperfecto de subjuntivo is a dream about yourself. The verb is in the **third person singular**, although you are talking about yourself:
 
 - *¡**Quién pudiera** viajar todo el año!* — If only I could travel all year round!
 - *¡**Quién tuviera** veinte años!* — Oh, to be twenty!

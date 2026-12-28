@@ -91,7 +91,7 @@ The futuro and the condicional are impossible after these words: not *con tal de
 ## Translation traps
 
 - “As long as you **come**” — *con tal de que **vengas***: English uses the ordinary present, but neither *vienes* nor *vendrás* is possible here.
-- “**Unless** it rains” — *a no ser que llueva*; “if it does**n’t** rain” — *si **no** llueve*. Don’t mix the two: *unless* has no *not*, and *a no ser que* takes no second *no*.
+- “**Unless** it rains” — *a no ser que llueva*; “if it **doesn’t** rain” — *si **no** llueve*. Don’t mix the two: *unless* has no *not*, and *a no ser que* takes no second *no*.
 - “**Had I known**” — *De **haberlo** sabido* or *Si lo hubiera sabido*, but not *si haberlo sabido*. Spanish cannot drop *si* and swap the words round as English does.
 - “If you have time” — *Si **tienes** tiempo*: the subjuntivo of the new conjunctions does not spread to *si*.
 - “Take a jumper **in case** it’s cold” — ***por si** hace frío*. *En caso de que* means “if it happens, then…”: *En caso de que no funcione la llave, llámame.*

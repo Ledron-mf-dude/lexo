@@ -22,7 +22,7 @@ This is *para* for letters, reports and the news. The person decides in the same
 
 The preposition *de* is needed both before the infinitive and before *que*: *con el fin **de** que*. In conversation all of this sounds heavy; *para* is enough there.
 
-## Vengo a que me ayudes: after verbs of movement
+## Vengo a que me ayudes: after verbs of motion
 
 After *ir, venir, salir, llevar, subir* the purpose is introduced by the preposition **a**. You know this with the infinitive: *Voy **a comprar** pan.* If somebody else is going to do the action, say **a que** + subjuntivo:
 
@@ -30,7 +30,7 @@ After *ir, venir, salir, llevar, subir* the purpose is introduced by the preposi
 - *Fui al médico **a que** me **viera** la espalda.* — I went to the doctor to have my back looked at.
 - *Lleva el coche al taller **a que** lo **arreglen**.* — Take the car to the garage to have it repaired.
 
-*Para que* is correct here too; *a que* is more usual in conversation. Without movement *a que* does not have this meaning: not *Te llamo a que…*, but *Te llamo **para que**…*
+*Para que* is correct here too; *a que* is more usual in conversation. Without motion *a que* does not have this meaning: not *Te llamo a que…*, but *Te llamo **para que**…*
 
 ## De modo que, de manera que: so that or and so
 
@@ -98,6 +98,6 @@ Sometimes *por* + infinitive expresses a purpose too: *Hago todo lo posible **po
 - ✗ *Llévate el paraguas, no sea que lloverá.* → ✓ *Llévate el paraguas, no sea que **llueva**.*
 - ✗ *Guarda el recibo, no vaya a ser que lo necesitas.* → ✓ *Guarda el recibo, no vaya a ser que lo **necesites**.*
 - ✗ *Acércate, para te vea mejor.* → ✓ *Acércate, **que** te vea mejor.* / *Acércate, para que te vea mejor.*
-- ✗ *Ayer fui al médico a que me miró la rodilla.* → ✓ *Ayer fui al médico a que me **mirara** la rodilla.* / *Ayer fui al médico a que me mirase la rodilla.* / *Ayer fui al médico para que me mirara la rodilla.*
+- ✗ *Ayer fui al médico a que me miró la rodilla.* → ✓ *Ayer fui al médico a que me **mirara** la rodilla.* / *Ayer fui al médico a que me mirase la rodilla.* / *Ayer fui al médico para que me mirara la rodilla.* / *Ayer fui al médico para que me mirase la rodilla.*
 - ✗ *Habla más alto, de modo todos te entiendan.* → ✓ *Habla más alto, de modo **que** todos te entiendan.*
 - ✗ *Escondí el regalo para que Ana no lo veía.* → ✓ *Escondí el regalo para que Ana no lo **viera**.* / *Escondí el regalo para que Ana no lo viese.* / *Escondí el regalo para que Ana no lo vea.*

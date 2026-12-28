@@ -51,7 +51,7 @@ tags: [ojalá, que, quién pudiera, que descanses, que te mejores, que en paz de
 
 ## Quién pudiera viajar: от би мені
 
-**¡Quién** + imperfecto de subjuntivo**!** — мрія про самого себе. Дієслово стоїть у **третій особі однини**, хоч ідеться про мене:
+***¡Quién…!*** + imperfecto de subjuntivo — мрія про самого себе. Дієслово стоїть у **третій особі однини**, хоч ідеться про мене:
 
 - *¡**Quién pudiera** viajar todo el año!* — От би мені подорожувати цілий рік!
 - *¡**Quién tuviera** veinte años!* — От би мені двадцять років!

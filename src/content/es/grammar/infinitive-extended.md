@@ -78,7 +78,7 @@ tags: [haber llegado, haberlo dicho, por haber, ver + інфінітив, oír +
 ## Con solo pulsar, ¡a comer!, no tocar
 
 - ***con (solo)*** + інфінітив — «досить лише»: ***Con solo pulsar** un botón, se apaga todo.* — Досить натиснути кнопку, і все вимикається.
-- ***¡A*** + інфінітив***!*** — заклик до гурту: ***¡A comer!*** — До столу! ***¡A trabajar!*** — До роботи!
+- ***¡A…!*** з інфінітивом — заклик до гурту: ***¡A comer!*** — До столу! ***¡A trabajar!*** — До роботи!
 - Вивіски й інструкції: ***No tocar**.* — Не торкатися. ***Empujar**.* — Від себе. До конкретної людини так не звертаються: *No toques*.
 
 Умовне *de haberlo sabido* — у «Інші умови: con tal de que, a no ser que, como no vengas, de haberlo sabido».

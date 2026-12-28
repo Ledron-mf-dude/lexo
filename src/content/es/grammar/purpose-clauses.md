@@ -99,6 +99,6 @@ tags: [a fin de que, con el fin de, con el objetivo de, a que, de modo que, de m
 - ✗ *Llévate el paraguas, no sea que lloverá.* → ✓ *Llévate el paraguas, no sea que **llueva**.*
 - ✗ *Guarda el recibo, no vaya a ser que lo necesitas.* → ✓ *Guarda el recibo, no vaya a ser que lo **necesites**.*
 - ✗ *Acércate, para te vea mejor.* → ✓ *Acércate, **que** te vea mejor.* / *Acércate, para que te vea mejor.*
-- ✗ *Ayer fui al médico a que me miró la rodilla.* → ✓ *Ayer fui al médico a que me **mirara** la rodilla.* / *Ayer fui al médico a que me mirase la rodilla.* / *Ayer fui al médico para que me mirara la rodilla.*
+- ✗ *Ayer fui al médico a que me miró la rodilla.* → ✓ *Ayer fui al médico a que me **mirara** la rodilla.* / *Ayer fui al médico a que me mirase la rodilla.* / *Ayer fui al médico para que me mirara la rodilla.* / *Ayer fui al médico para que me mirase la rodilla.*
 - ✗ *Habla más alto, de modo todos te entiendan.* → ✓ *Habla más alto, de modo **que** todos te entiendan.*
 - ✗ *Escondí el regalo para que Ana no lo veía.* → ✓ *Escondí el regalo para que Ana no lo **viera**.* / *Escondí el regalo para que Ana no lo viese.* / *Escondí el regalo para que Ana no lo vea.*
