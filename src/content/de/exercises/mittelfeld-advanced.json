@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "mittelfeld-advanced-1",
+      "type": "choice",
+      "q": "Яке речення правильне?",
+      "options": [
+        "Leider kann ich morgen nicht kommen.",
+        "Leider, ich kann morgen nicht kommen.",
+        "Leider ich kann morgen nicht kommen.",
+        "Leider kann ich morgen kommen nicht."
+      ],
+      "answer": 0,
+      "why": "*Leider* займає перше місце, одразу після нього — дієслово, без коми. *Nicht* стоїть перед *kommen*, а не після нього."
+    },
+    {
+      "id": "mittelfeld-advanced-2",
+      "type": "choice",
+      "q": "Es ist schon spät. Tom kommt ___.",
+      "options": [
+        "vermutlich nicht",
+        "nicht vermutlich",
+        "vermutlich kein",
+        "kein vermutlich"
+      ],
+      "answer": 0,
+      "why": "Спершу слово мовця, потім заперечення: *vermutlich nicht*. *Kein* потребує іменника."
+    },
+    {
+      "id": "mittelfeld-advanced-3",
+      "type": "choice",
+      "q": "Er hat die Frage sehr ___ beantwortet.",
+      "options": [
+        "vernünftig",
+        "vernünftigerweise",
+        "vernünftige",
+        "vernünftigen"
+      ],
+      "answer": 0,
+      "why": "Кажемо, як саме він відповів, і маємо *sehr* — отже, прикметник без закінчення. *Vernünftigerweise* — оцінка всієї події, *sehr* до нього не додають."
+    },
+    {
+      "id": "mittelfeld-advanced-4",
+      "type": "choice",
+      "q": "„Er hat vernünftigerweise geschwiegen.“ Що це означає?",
+      "options": [
+        "Він промовчав, і це було розумно.",
+        "Він говорив розумні речі.",
+        "Він мовчав, бо був дуже розумний.",
+        "Він нерозумно промовчав."
+      ],
+      "answer": 0,
+      "why": "*Vernünftigerweise* — оцінка мовця: саме рішення мовчати було розумним. Спосіб дії описало б *vernünftig*."
+    },
+    {
+      "id": "mittelfeld-advanced-5",
+      "type": "choice",
+      "q": "Wir haben das Angebot leider ___.",
+      "options": [
+        "nicht in Anspruch genommen",
+        "in Anspruch nicht genommen",
+        "in Anspruch genommen nicht",
+        "in nicht Anspruch genommen"
+      ],
+      "answer": 0,
+      "why": "*In Anspruch nehmen* — одне ціле, тому *nicht* стоїть перед усією сполукою, а Partizip II — останнім."
+    },
+    {
+      "id": "mittelfeld-advanced-6",
+      "type": "choice",
+      "q": "Яке речення правильне?",
+      "options": [
+        "Ich habe es gestern leider nicht geschafft.",
+        "Ich habe gestern es leider nicht geschafft.",
+        "Ich habe gestern leider es nicht geschafft.",
+        "Ich habe gestern leider nicht es geschafft."
+      ],
+      "answer": 0,
+      "why": "Коротке *es* тягнеться до самого початку середини, одразу після дієслова й підмета. Після часу чи *leider* воно не стоїть."
+    },
+    {
+      "id": "mittelfeld-advanced-7",
+      "type": "choice",
+      "q": "Bekanntlich ___ in Köln gern gefeiert.",
+      "options": [
+        "wird",
+        "es wird",
+        "man wird",
+        "werden"
+      ],
+      "answer": 0,
+      "why": "*Bekanntlich* — перше місце, далі одразу дієслово: *wird gefeiert*. *Es* після зайнятого першого місця зникає, а множині *werden* немає підмета."
+    },
+    {
+      "id": "mittelfeld-advanced-8",
+      "type": "choice",
+      "q": "„Ich habe das Paket leider einem falschen Nachbarn gegeben.“ Що тут новина?",
+      "options": [
+        "einem falschen Nachbarn",
+        "das Paket",
+        "ich",
+        "leider"
+      ],
+      "answer": 0,
+      "why": "Праворуч від слова мовця починається нове: не тому сусідові. Пакунок (*das*) уже відомий і стоїть ліворуч."
+    },
+    {
+      "id": "mittelfeld-advanced-9",
+      "type": "choice",
+      "q": "Ich habe mich ___ an seinen Namen erinnert.",
+      "options": [
+        "leider nicht",
+        "nicht leider",
+        "leider kein",
+        "kein leider"
+      ],
+      "answer": 0,
+      "why": "Порядок «слово мовця + *nicht*», а після них — прийменниковий додаток *an seinen Namen*. «На жаль» заперечити не можна."
+    },
+    {
+      "id": "mittelfeld-advanced-10",
+      "type": "choice",
+      "q": "Який порядок слів неможливий?",
+      "options": [
+        "Er hat vermutlich es vergessen.",
+        "Er hat es vermutlich vergessen.",
+        "Vermutlich hat er es vergessen.",
+        "Vergessen hat er es vermutlich nicht."
+      ],
+      "answer": 0,
+      "why": "Ненаголошене *es* не стоїть після слова мовця, йому місце перед *vermutlich*. Решта речень правильні, навіть з *vergessen* на початку."
+    },
+    {
+      "id": "mittelfeld-advanced-11",
+      "type": "choice",
+      "q": "Die Technik hat ___ sofort wieder funktioniert, sonst hätten wir absagen müssen.",
+      "options": [
+        "glücklicherweise",
+        "glückliche",
+        "glücklicher",
+        "glückliches"
+      ],
+      "answer": 0,
+      "why": "Мовець радіє, що все запрацювало: слово мовця на *-erweise*. Форми із закінченням прикметника стоять лише перед іменником."
+    },
+    {
+      "id": "mittelfeld-advanced-12",
+      "type": "choice",
+      "q": "Ich fürchte, dass er die Einladung ___.",
+      "options": [
+        "leider nicht angenommen hat",
+        "nicht leider angenommen hat",
+        "leider hat nicht angenommen",
+        "hat leider nicht angenommen"
+      ],
+      "answer": 0,
+      "why": "У підрядному *hat* стоїть останнім, а *leider* — перед *nicht*."
+    },
+    {
+      "id": "mittelfeld-advanced-13",
+      "type": "choice",
+      "q": "Яке речення записане правильно?",
+      "options": [
+        "Er ist wahrscheinlich krank.",
+        "Er ist, wahrscheinlich, krank.",
+        "Wahrscheinlich, er ist krank.",
+        "Wahrscheinlich, ist er krank."
+      ],
+      "answer": 0,
+      "why": "Німецькою *wahrscheinlich* — звичайна частина речення, а не вставне слово: ком немає, а після нього на початку одразу стоїть дієслово."
+    },
+    {
+      "id": "mittelfeld-advanced-14",
+      "type": "fill",
+      "q": "Er hat ___ sofort den Notarzt gerufen. Das war genau richtig.",
+      "answer": [
+        "vernünftigerweise"
+      ],
+      "hint": "(vernünftig + суфікс; моя оцінка)",
+      "why": "Оцінюємо саме рішення, а не спосіб: *vernünftig* + *-erweise*."
+    },
+    {
+      "id": "mittelfeld-advanced-15",
+      "type": "fill",
+      "q": "___ habe ich den Schlüssel im Auto gelassen.",
+      "answer": [
+        "Dummerweise"
+      ],
+      "hint": "(dumm + суфікс; моя оцінка)",
+      "why": "Мовець оцінює подію: *dummerweise* — «як на зло, з дурного розуму». Після нього одразу дієслово *habe*."
+    },
+    {
+      "id": "mittelfeld-advanced-16",
+      "type": "fill",
+      "q": "Sie hat uns sehr ___ begrüßt.",
+      "answer": [
+        "höflich"
+      ],
+      "hint": "(höflich чи höflicherweise?)",
+      "why": "*Sehr* і питання «як?» вказують на спосіб: *höflich*. *Höflicherweise* оцінювало б сам факт, що вона привіталася."
+    },
+    {
+      "id": "mittelfeld-advanced-17",
+      "type": "fill",
+      "q": "Vermutlich ___ (haben) sie den Termin einfach vergessen.",
+      "answer": [
+        "hat"
+      ],
+      "hint": "(sie = вона; Perfekt)",
+      "why": "Після *vermutlich* одразу дієслово, потім підмет: *hat sie*. Коми немає."
+    },
+    {
+      "id": "mittelfeld-advanced-18",
+      "type": "fill",
+      "q": "Leider ___ (können; Präsens) wir Ihre Frage nicht beantworten.",
+      "answer": [
+        "können"
+      ],
+      "why": "*Leider* займає перше місце, дієслово — друге, підмет *wir* — після нього."
+    },
+    {
+      "id": "mittelfeld-advanced-19",
+      "type": "fill",
+      "q": "Ich habe den Kollegen ___ im Zug getroffen.",
+      "answer": [
+        "zufälligerweise"
+      ],
+      "hint": "(zufällig + суфікс -erweise)",
+      "why": "*Zufällig* + *-erweise*: мовець коментує всю подію — «випадково так вийшло». Стоїть між відомим (*den Kollegen*) і новим (*im Zug*)."
+    },
+    {
+      "id": "mittelfeld-advanced-20",
+      "type": "fill",
+      "q": "Das hat leider ___ bemerkt.",
+      "answer": [
+        "niemand",
+        "keiner"
+      ],
+      "hint": "(ніхто)",
+      "why": "Слово мовця, потім заперечне слово: *leider niemand*. Окремого *nicht* більше не треба."
+    },
+    {
+      "id": "mittelfeld-advanced-21",
+      "type": "order",
+      "words": [
+        "Leider",
+        "habe",
+        "ich",
+        "ihn",
+        "gestern",
+        "nicht",
+        "erreicht"
+      ],
+      "answer": [
+        "Leider habe ich ihn gestern nicht erreicht",
+        "Ich habe ihn gestern leider nicht erreicht",
+        "Ich habe ihn leider gestern nicht erreicht",
+        "Gestern habe ich ihn leider nicht erreicht",
+        "Ihn habe ich gestern leider nicht erreicht",
+        "Ihn habe ich leider gestern nicht erreicht"
+      ],
+      "hint": "На жаль, я вчора до нього не додзвонився.",
+      "why": "Займенник *ihn* — на початку середини, *nicht* — після *leider*, Partizip II — у кінці."
+    },
+    {
+      "id": "mittelfeld-advanced-22",
+      "type": "order",
+      "words": [
+        "Hat",
+        "er",
+        "den Vorschlag",
+        "wirklich",
+        "nicht",
+        "in Betracht",
+        "gezogen"
+      ],
+      "answer": [
+        "Hat er den Vorschlag wirklich nicht in Betracht gezogen",
+        "Hat er wirklich den Vorschlag nicht in Betracht gezogen"
+      ],
+      "hint": "Він справді не розглянув цю пропозицію?",
+      "why": "*Nicht* стоїть перед *in Betracht*, бо це частина сполуки з *ziehen*."
+    },
+    {
+      "id": "mittelfeld-advanced-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "weiß",
+        "dass",
+        "sie",
+        "es",
+        "vermutlich",
+        "nicht",
+        "schafft"
+      ],
+      "answer": [
+        "Ich weiß, dass sie es vermutlich nicht schafft",
+        "Dass sie es vermutlich nicht schafft, weiß ich"
+      ],
+      "hint": "Я знаю, що вона, мабуть, не впорається.",
+      "why": "У підрядному: підмет, *es*, слово мовця, *nicht*, дієслово."
+    },
+    {
+      "id": "mittelfeld-advanced-24",
+      "type": "order",
+      "words": [
+        "Er",
+        "schweigt",
+        "weil",
+        "er",
+        "sich",
+        "leider",
+        "nicht",
+        "daran",
+        "erinnert"
+      ],
+      "answer": [
+        "Er schweigt, weil er sich leider nicht daran erinnert",
+        "Er schweigt, weil er sich daran leider nicht erinnert",
+        "Er schweigt, weil er sich leider daran nicht erinnert"
+      ],
+      "hint": "Він мовчить, бо, на жаль, цього не пам'ятає.",
+      "why": "*Sich* — одразу після підмета, *leider* — перед *nicht*, дієслово — останнє."
+    }
+  ]
+}

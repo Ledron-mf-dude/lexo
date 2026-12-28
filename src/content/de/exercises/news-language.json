@@ -1,0 +1,344 @@
+{
+  "questions": [
+    {
+      "id": "news-language-1",
+      "type": "choice",
+      "q": "Заголовок: „Zahl der Unfälle gesunken“. Яке повне речення йому відповідає?",
+      "options": [
+        "Die Zahl der Unfälle ist gesunken.",
+        "Die Zahl der Unfälle hat gesunken.",
+        "Die Zahl der Unfälle wurde gesunken.",
+        "Die Zahl der Unfälle wird gesunken."
+      ],
+      "answer": 0,
+      "why": "*Sinken* — зміна стану, Perfekt із *sein*: *ist gesunken*. Пасив (*wurde*) неможливий: ніхто кількість не «спадав»."
+    },
+    {
+      "id": "news-language-2",
+      "type": "choice",
+      "q": "Заголовок: „Rathaus nach Brand geräumt“. Яке повне речення йому відповідає?",
+      "options": [
+        "Das Rathaus ist nach einem Brand geräumt worden.",
+        "Das Rathaus ist nach einem Brand worden geräumt.",
+        "Das Rathaus hat nach einem Brand geräumt.",
+        "Das Rathaus ist nach einem Brand geräumt geworden."
+      ],
+      "answer": 0,
+      "why": "З будівлі людей вивели, отже, пасив: *ist geräumt worden*, *worden* у самому кінці. *Geworden* — форма самостійного *werden*, а з *hat* ратуша сама б щось звільняла."
+    },
+    {
+      "id": "news-language-3",
+      "type": "choice",
+      "q": "Заголовок: „Stadt will Parkgebühren erhöhen“. Що це означає?",
+      "options": [
+        "Місто має намір підвищити плату.",
+        "Місто вже підвищило плату.",
+        "Кажуть, що місто підвищило плату.",
+        "Місто мусить підвищити плату."
+      ],
+      "answer": 0,
+      "why": "*Will* у заголовку — намір, план. Чутка про минуле була б *soll … erhöht haben*, обов'язок — *muss*."
+    },
+    {
+      "id": "news-language-4",
+      "type": "choice",
+      "q": "Заголовок: „Sängerin soll geheiratet haben“. Що це означає?",
+      "options": [
+        "Кажуть, що співачка вийшла заміж.",
+        "Співачка повинна вийти заміж.",
+        "Співачка хоче вийти заміж.",
+        "Співачка точно вийшла заміж."
+      ],
+      "answer": 0,
+      "why": "*Soll* + Partizip II + *haben* — чутка про минуле. Вимога була б без *haben*: *soll heiraten*."
+    },
+    {
+      "id": "news-language-5",
+      "type": "choice",
+      "q": "Заголовок: „Ministerin: Keine neuen Steuern“. Що замінює двокрапка?",
+      "options": [
+        "дієслово мовлення: міністерка так каже",
+        "заперечення: міністерка проти",
+        "артикль перед іменником",
+        "слово „und“"
+      ],
+      "answer": 0,
+      "why": "Після двокрапки — слова міністерки: *Die Ministerin sagt, es werde keine neuen Steuern geben*. Заперечення тут висловлює *keine*, а не двокрапка."
+    },
+    {
+      "id": "news-language-6",
+      "type": "choice",
+      "q": "У газеті за вівторок: „Minister tritt zurück“. Коли це сталося найімовірніше?",
+      "options": [
+        "щойно, у понеділок або вівторок",
+        "давно, кілька років тому",
+        "це стається регулярно",
+        "невідомо, чи станеться взагалі"
+      ],
+      "answer": 0,
+      "why": "Präsens у заголовку подає щойно минулу подію як теперішню. У переказі скажемо *Der Minister ist zurückgetreten*."
+    },
+    {
+      "id": "news-language-7",
+      "type": "choice",
+      "q": "Die Lage sei unter Kontrolle, ___.",
+      "options": [
+        "so der Sprecher",
+        "so der Sprecher sagte",
+        "so dem Sprecher",
+        "so den Sprecher"
+      ],
+      "answer": 0,
+      "why": "*So* + Nominativ уже означає «каже», тому дієслово зайве. Dativ потрібен після *laut*, а не після *so*."
+    },
+    {
+      "id": "news-language-8",
+      "type": "choice",
+      "q": "Nach Angaben ___ wurde niemand verletzt.",
+      "options": [
+        "der Polizei",
+        "die Polizei",
+        "der Polizei zufolge",
+        "dass die Polizei"
+      ],
+      "answer": 0,
+      "why": "*Nach Angaben* + Genitiv: *der Polizei*. *Zufolge* — інший спосіб назвати джерело, разом із *nach* він зайвий."
+    },
+    {
+      "id": "news-language-9",
+      "type": "choice",
+      "q": "Wie die Zeitung ___, wird der Bahnhof umgebaut.",
+      "options": [
+        "berichtet",
+        "berichten",
+        "zu berichten",
+        "berichtend"
+      ],
+      "answer": 0,
+      "why": "*Wie* вводить підрядне, дієслово в кінці узгоджене з *die Zeitung*: *berichtet*. *Berichten* — множина."
+    },
+    {
+      "id": "news-language-10",
+      "type": "choice",
+      "q": "„Berlin und Paris fordern strengere Regeln.“ Хто вимагає?",
+      "options": [
+        "уряди Німеччини та Франції",
+        "усі мешканці двох міст",
+        "мери двох міст",
+        "дві газети"
+      ],
+      "answer": 0,
+      "why": "У новинах столиця часто стоїть на місці уряду. Тому й дієслово в множині: два уряди."
+    },
+    {
+      "id": "news-language-11",
+      "type": "choice",
+      "q": "„Die Behörde gibt grünes Licht für den Umbau.“ Що сталося?",
+      "options": [
+        "Установа дозволила перебудову.",
+        "Установа заборонила перебудову.",
+        "Установа замінила світлофори.",
+        "Установа відклала перебудову."
+      ],
+      "answer": 0,
+      "why": "*Grünes Licht geben* — образний вислів «дати дозвіл». «Відкласти» — *auf Eis legen*."
+    },
+    {
+      "id": "news-language-12",
+      "type": "choice",
+      "q": "„Die Direktorin lobte das Team. Der Betrieb sei sicher.“ Що показує форма „sei“?",
+      "options": [
+        "Це й далі слова директорки.",
+        "Це думка журналіста.",
+        "Це наказ директорки.",
+        "Це нереальна умова."
+      ],
+      "answer": 0,
+      "why": "Konjunktiv I передає чужі слова навіть без нового *sagte*. Думка журналіста була б в Indikativ: *Der Betrieb ist sicher*."
+    },
+    {
+      "id": "news-language-13",
+      "type": "choice",
+      "q": "Заголовок: „Vier Männer festgenommen“. Повне речення: Vier Männer ___ festgenommen.",
+      "options": [
+        "wurden",
+        "haben",
+        "wurde",
+        "hatten"
+      ],
+      "answer": 0,
+      "why": "Чоловіків затримала поліція, отже, пасив; підмет у множині: *wurden*. З *haben* вийшло б, що вони самі когось затримали."
+    },
+    {
+      "id": "news-language-14",
+      "type": "choice",
+      "q": "Aus dem Rathaus ___ es, der Plan sei fertig.",
+      "options": [
+        "heißt",
+        "sagt",
+        "spricht",
+        "nennt"
+      ],
+      "answer": 0,
+      "why": "Стала формула *es heißt* — «кажуть, повідомляють». *Es sagt* без особи німецькою не вживають."
+    },
+    {
+      "id": "news-language-15",
+      "type": "fill",
+      "q": "Заголовок: „Preise wieder gesunken“. Повне речення: Die Preise ___ wieder gesunken.",
+      "answer": [
+        "sind",
+        "waren"
+      ],
+      "hint": "(допоміжне дієслово)",
+      "why": "*Sinken* утворює Perfekt із *sein*: *sind gesunken*. *Haben* тут неможливе, бо це зміна стану."
+    },
+    {
+      "id": "news-language-16",
+      "type": "fill",
+      "q": "Die Straße ist gestern gesperrt ___.",
+      "answer": [
+        "worden"
+      ],
+      "hint": "(werden, Passiv у Perfekt)",
+      "why": "Пасив у Perfekt: *ist* + Partizip II + *worden*. *Geworden* — лише для *werden* у значенні «стати»."
+    },
+    {
+      "id": "news-language-17",
+      "type": "fill",
+      "q": "Die Kosten steigen weiter, ___ die Ministerin.",
+      "answer": [
+        "so"
+      ],
+      "hint": "(коротке слово на місці «каже», не дієслово)",
+      "why": "*So* + Nominativ після цитати називає джерело. *Laut* потребувало б Dativ і стояло б на початку."
+    },
+    {
+      "id": "news-language-18",
+      "type": "fill",
+      "q": "Den Angaben ___ Feuerwehr zufolge brannte es im Keller.",
+      "answer": [
+        "der"
+      ],
+      "hint": "(означений артикль)",
+      "why": "*Angaben* чиї? — Genitiv: *der Feuerwehr*. *Zufolge* керує словом *Angaben*: Dativ *den Angaben*."
+    },
+    {
+      "id": "news-language-19",
+      "type": "fill",
+      "q": "Schlagzeile: Trainer ___ nach Niederlage zurück.",
+      "answer": [
+        "tritt"
+      ],
+      "hint": "(zurücktreten, Präsens)",
+      "why": "*Treten* змінює голосний: *er tritt*. Префікс *zurück* стоїть у кінці."
+    },
+    {
+      "id": "news-language-20",
+      "type": "fill",
+      "q": "Der Zug soll zu schnell gefahren ___.",
+      "answer": [
+        "sein"
+      ],
+      "hint": "(чутка про минуле)",
+      "why": "*Fahren* утворює Perfekt із *sein*, тому й після *soll*: *gefahren sein*."
+    },
+    {
+      "id": "news-language-21",
+      "type": "fill",
+      "q": "Nach dem Sturm ___ drei Schulen geschlossen.",
+      "answer": [
+        "wurden"
+      ],
+      "hint": "(Passiv, Präteritum)",
+      "why": "Школи закрили, самі вони цього не робили: пасив. Підмет *drei Schulen* — множина, отже, *wurden*."
+    },
+    {
+      "id": "news-language-22",
+      "type": "order",
+      "words": [
+        "Die Zahl der Touristen",
+        "ist",
+        "im Sommer",
+        "deutlich",
+        "gestiegen"
+      ],
+      "answer": [
+        "Die Zahl der Touristen ist im Sommer deutlich gestiegen",
+        "Im Sommer ist die Zahl der Touristen deutlich gestiegen"
+      ],
+      "hint": "Улітку кількість туристів помітно зросла.",
+      "why": "Розгорнутий заголовок: артикль *die* і допоміжне *ist*, Partizip II у кінці."
+    },
+    {
+      "id": "news-language-23",
+      "type": "order",
+      "words": [
+        "Wie",
+        "die Zeitung",
+        "berichtet",
+        "schließt",
+        "das Theater"
+      ],
+      "answer": [
+        "Wie die Zeitung berichtet, schließt das Theater",
+        "Das Theater schließt, wie die Zeitung berichtet"
+      ],
+      "hint": "Як повідомляє газета, театр закривається.",
+      "why": "У частині з *wie* дієслово стоїть у кінці; якщо вона перша, головне речення починається з дієслова *schließt*."
+    },
+    {
+      "id": "news-language-24",
+      "type": "order",
+      "words": [
+        "Nach Angaben der Polizei",
+        "wurde",
+        "niemand",
+        "verletzt"
+      ],
+      "answer": [
+        "Nach Angaben der Polizei wurde niemand verletzt",
+        "Niemand wurde nach Angaben der Polizei verletzt",
+        "Verletzt wurde nach Angaben der Polizei niemand"
+      ],
+      "hint": "За даними поліції, ніхто не постраждав.",
+      "why": "Група з *nach Angaben* займає перше місце, за нею одразу *wurde*."
+    },
+    {
+      "id": "news-language-25",
+      "type": "order",
+      "words": [
+        "Der Trainer",
+        "soll",
+        "den Verein",
+        "verlassen",
+        "haben"
+      ],
+      "answer": [
+        "Der Trainer soll den Verein verlassen haben",
+        "Den Verein soll der Trainer verlassen haben"
+      ],
+      "hint": "Кажуть, що тренер пішов із клубу.",
+      "why": "Чутка про минуле: *soll* на другому місці, у кінці Partizip II + *haben*."
+    },
+    {
+      "id": "news-language-26",
+      "type": "order",
+      "words": [
+        "Aus dem Ministerium",
+        "heißt",
+        "es",
+        "der Plan",
+        "sei",
+        "fertig"
+      ],
+      "answer": [
+        "Aus dem Ministerium heißt es, der Plan sei fertig",
+        "Der Plan sei fertig, heißt es aus dem Ministerium",
+        "Es heißt aus dem Ministerium, der Plan sei fertig"
+      ],
+      "hint": "З міністерства кажуть, що план готовий.",
+      "why": "Після *aus dem Ministerium* дієслово йде перед *es*; чужі слова стоять у Konjunktiv I: *sei*."
+    }
+  ]
+}

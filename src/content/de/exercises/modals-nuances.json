@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "modals-nuances-1",
+      "type": "choice",
+      "q": "Das ___ stimmen, aber beweisen lässt es sich nicht.",
+      "options": [
+        "mag",
+        "mögt",
+        "möchte",
+        "darf"
+      ],
+      "answer": 0,
+      "why": "Мовець погоджується наполовину, а далі йде *aber*: це поступка з *mögen* → *das mag*. *mögt* — форма для *ihr*, *möchte* виражає бажання, *darf* — дозвіл."
+    },
+    {
+      "id": "modals-nuances-2",
+      "type": "choice",
+      "q": "Er mag früher ein guter Trainer ___, heute hat er keinen Erfolg mehr.",
+      "options": [
+        "gewesen sein",
+        "gewesen haben",
+        "sein gewesen",
+        "zu sein"
+      ],
+      "answer": 0,
+      "why": "Поступка про минуле: *mag* + Partizip II + *sein*, бо *er ist gewesen*. З *haben* дієслово *sein* форм не утворює, а *zu* після *mag* не буває."
+    },
+    {
+      "id": "modals-nuances-3",
+      "type": "choice",
+      "q": "Eine gute Rede zu halten will ___.",
+      "options": [
+        "gelernt sein",
+        "gelernt haben",
+        "zu lernen",
+        "lernen"
+      ],
+      "answer": 0,
+      "why": "Готовий вислів *etwas will gelernt sein* — «цього треба навчитися»: *will* + Partizip II + *sein*. Промова сама нічого не вчить, тому *lernen* і *gelernt haben* не підходять."
+    },
+    {
+      "id": "modals-nuances-4",
+      "type": "choice",
+      "q": "Das ist völlig ausgeschlossen: Er ___ nach Hause gegangen sein, ich sehe ihn doch durch die Glastür.",
+      "options": [
+        "kann nicht",
+        "muss nicht",
+        "darf nicht",
+        "möchte nicht"
+      ],
+      "answer": 0,
+      "why": "«Не може бути» — *kann nicht*. *Muss nicht* означає лише «не обов'язково», а тут ідеться про повну неможливість; *darf nicht* — заборона."
+    },
+    {
+      "id": "modals-nuances-5",
+      "type": "choice",
+      "q": "„Die Schublade wollte einfach nicht aufgehen.“ Що це означає?",
+      "options": [
+        "Шухляда ніяк не відчинялася.",
+        "Ніхто не хотів відчиняти шухляду.",
+        "Шухляду заборонили відчиняти.",
+        "Кажуть, шухляда не відчинялася."
+      ],
+      "answer": 0,
+      "why": "Підмет — річ, вона хотіти не може. *Wollte nicht* + інфінітив означає, що річ «не слухалася», хоч як старайся. Чутку передало б *soll*, а заборону — *durfte nicht*."
+    },
+    {
+      "id": "modals-nuances-6",
+      "type": "choice",
+      "q": "„Er kam nicht zur Sitzung und ging nicht ans Telefon. Er musste krank sein.“ Що означає друге речення?",
+      "options": [
+        "Оповідач здогадався, що він хворий.",
+        "Його змусили прикинутися хворим.",
+        "Йому велено було захворіти.",
+        "Він сам сказав, що хворий."
+      ],
+      "answer": 0,
+      "why": "У розповіді здогад стоїть у минулому: *musste krank sein* — «мабуть, був хворий». Хворіти нікого не змушують, тому обов'язок тут неможливий."
+    },
+    {
+      "id": "modals-nuances-7",
+      "type": "choice",
+      "q": "„Ein Arztbesuch kann hier lange dauern.“ Що це означає?",
+      "options": [
+        "Візит до лікаря тут часом буває довгим.",
+        "Візит до лікаря тут завжди довгий.",
+        "Тут дозволено довго сидіти в лікаря.",
+        "Лікар уміє довго приймати."
+      ],
+      "answer": 0,
+      "why": "*Können* описує типову можливість: «буває, що». Це не «завжди» і не дозвіл чи вміння."
+    },
+    {
+      "id": "modals-nuances-8",
+      "type": "choice",
+      "q": "Auf dem alten Foto lacht eine junge Frau. Sie ___ damals um die dreißig gewesen sein.",
+      "options": [
+        "mag",
+        "mögt",
+        "mögen",
+        "mögest"
+      ],
+      "answer": 0,
+      "why": "Приблизна оцінка віку: *sie* — вона, отже *mag*. *mögen* — множина, *mögt* — для *ihr*, *mögest* — для *du*."
+    },
+    {
+      "id": "modals-nuances-9",
+      "type": "choice",
+      "q": "Sie hat nicht geantwortet. Das ___ heißen, dass sie böse ist. Möglich ist es, aber es gibt auch andere Erklärungen.",
+      "options": [
+        "muss nicht",
+        "kann nicht",
+        "darf nicht",
+        "will nicht"
+      ],
+      "answer": 0,
+      "why": "«Не обов'язково означає» — *muss nicht*: можливість лишається. *Kann nicht* її виключало б, а текст каже *möglich ist es*."
+    },
+    {
+      "id": "modals-nuances-10",
+      "type": "choice",
+      "q": "„Das dürfte nicht einfach werden.“ Що каже мовець?",
+      "options": [
+        "Навряд чи це буде легко.",
+        "Цього не дозволено робити.",
+        "Це зовсім неможливо.",
+        "Це не обов'язково буде важко."
+      ],
+      "answer": 0,
+      "why": "*Dürfte* — обережне припущення, з *nicht* виходить «навряд чи». До дозволу *dürfen* тут стосунку не має, а «неможливо» — *kann nicht*."
+    },
+    {
+      "id": "modals-nuances-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ein Umzug will gut überlegt sein.",
+        "Ein Umzug will gut überlegen sein.",
+        "Ein Umzug will gut zu überlegen.",
+        "Ein Umzug will gut überlegt haben."
+      ],
+      "answer": 0,
+      "why": "Модель *will* + Partizip II + *sein*: *will überlegt sein* — «треба добре обміркувати». *Überlegen* — інфінітив, *zu* після *will* не стоїть, а *überlegt haben* мала б людина."
+    },
+    {
+      "id": "modals-nuances-12",
+      "type": "choice",
+      "q": "Das Argument mag auf den ersten Blick überzeugen, ___ es beruht auf alten Zahlen.",
+      "options": [
+        "doch",
+        "obwohl",
+        "trotzdem",
+        "sodass"
+      ],
+      "answer": 0,
+      "why": "Після *doch* порядок слів звичайний: *doch es beruht*. *Obwohl* і *sodass* потребують дієслова в кінці, а після *trotzdem* дієслово стояло б одразу."
+    },
+    {
+      "id": "modals-nuances-13",
+      "type": "choice",
+      "q": "У якому реченні *musste* — здогад, а не обов'язок?",
+      "options": [
+        "Alle Fenster waren dunkel. Sie musste schon schlafen.",
+        "Der Bus fuhr nicht. Sie musste zu Fuß gehen.",
+        "Der Arzt war streng. Sie musste im Bett bleiben.",
+        "Das Geld war knapp. Sie musste sparen."
+      ],
+      "answer": 0,
+      "why": "Темні вікна — ознака, з якої роблять висновок: «мабуть, уже спала». В інших реченнях обставини змушують щось робити."
+    },
+    {
+      "id": "modals-nuances-14",
+      "type": "fill",
+      "q": "Er ___ (mögen) recht haben, doch seine Zahlen sind fünf Jahre alt.",
+      "answer": [
+        "mag"
+      ],
+      "why": "Поступка «може, й має рацію, але…»: *er mag* + інфінітив. Закінчення *-t* модальні дієслова в цій формі не мають."
+    },
+    {
+      "id": "modals-nuances-15",
+      "type": "fill",
+      "q": "Die Vorwürfe ___ (mögen) übertrieben sein, doch ganz falsch sind sie nicht.",
+      "answer": [
+        "mögen"
+      ],
+      "why": "Підмет *die Vorwürfe* — множина, тому *mögen*. *Mag* було б для однини."
+    },
+    {
+      "id": "modals-nuances-16",
+      "type": "fill",
+      "q": "Eine Firma zu leiten will gelernt ___.",
+      "answer": [
+        "sein"
+      ],
+      "why": "Вислів *will gelernt sein*: після Partizip II стоїть *sein*, бо зміст пасивний — «цього треба навчитися»."
+    },
+    {
+      "id": "modals-nuances-17",
+      "type": "fill",
+      "q": "Er mag damals Angst gehabt ___, zugegeben hat er es nie.",
+      "answer": [
+        "haben"
+      ],
+      "why": "Минуле після *mag*: Partizip II + *haben*, бо *er hat Angst gehabt*."
+    },
+    {
+      "id": "modals-nuances-18",
+      "type": "fill",
+      "q": "Eine so große Investition will gut ___ (überlegen) sein.",
+      "answer": [
+        "überlegt"
+      ],
+      "why": "*Will* + Partizip II + *sein*. Partizip II від *überlegen* — *überlegt*, без *ge-*."
+    },
+    {
+      "id": "modals-nuances-19",
+      "type": "fill",
+      "q": "Seine Schuhe standen nicht mehr im Flur. Er musste schon gegangen ___.",
+      "answer": [
+        "sein"
+      ],
+      "why": "Здогад усередині розповіді про ще ранішу дію: *musste* + Partizip II + *sein*, бо *er ist gegangen*."
+    },
+    {
+      "id": "modals-nuances-20",
+      "type": "fill",
+      "q": "Unmöglich! Das ___ nicht wahr sein.",
+      "answer": [
+        "kann"
+      ],
+      "hint": "(können чи müssen? Präsens)",
+      "why": "Виключаємо: *kann nicht*. *Muss nicht* означало б «не обов'язково правда»."
+    },
+    {
+      "id": "modals-nuances-21",
+      "type": "fill",
+      "q": "Der Motor wollte bei der Kälte einfach nicht ___. (заводитися: anspringen чи anzuspringen?)",
+      "answer": [
+        "anspringen"
+      ],
+      "why": "*Wollte* — модальне дієслово, після нього інфінітив без *zu*, хоч підмет тут і неживий: «мотор ніяк не заводився»."
+    },
+    {
+      "id": "modals-nuances-22",
+      "type": "order",
+      "words": [
+        "Das",
+        "mag",
+        "stimmen",
+        "aber",
+        "bewiesen",
+        "ist",
+        "es",
+        "nicht"
+      ],
+      "answer": [
+        "Das mag stimmen, aber bewiesen ist es nicht",
+        "Das mag stimmen, aber es ist nicht bewiesen",
+        "Stimmen mag das, aber bewiesen ist es nicht",
+        "Stimmen mag das, aber es ist nicht bewiesen"
+      ],
+      "hint": "Може, це й так, але це не доведено.",
+      "why": "*Mag* стоїть на другому місці, *stimmen* — у кінці без *zu*, а після *aber* порядок звичайний."
+    },
+    {
+      "id": "modals-nuances-23",
+      "type": "order",
+      "words": [
+        "Gutes",
+        "Zuhören",
+        "will",
+        "gelernt",
+        "sein"
+      ],
+      "answer": [
+        "Gutes Zuhören will gelernt sein"
+      ],
+      "hint": "Добре слухати теж треба вчитися.",
+      "why": "Відмінюване *will* — друге, *gelernt sein* — у кінці."
+    },
+    {
+      "id": "modals-nuances-24",
+      "type": "order",
+      "words": [
+        "Sie",
+        "mochte",
+        "damals",
+        "um",
+        "die",
+        "vierzig",
+        "sein"
+      ],
+      "answer": [
+        "Sie mochte damals um die vierzig sein",
+        "Damals mochte sie um die vierzig sein"
+      ],
+      "hint": "Їй тоді було десь років сорок.",
+      "why": "*Mochte* + *um die vierzig* — оцінка на око в розповіді; інфінітив *sein* стоїть останнім."
+    },
+    {
+      "id": "modals-nuances-25",
+      "type": "order",
+      "words": [
+        "Ein",
+        "Umzug",
+        "kann",
+        "sehr",
+        "teuer",
+        "werden"
+      ],
+      "answer": [
+        "Ein Umzug kann sehr teuer werden",
+        "Sehr teuer kann ein Umzug werden"
+      ],
+      "hint": "Переїзд може вийти дуже дорогим.",
+      "why": "*Kann* про типове: «буває». Інфінітив *werden* — у кінці."
+    }
+  ]
+}

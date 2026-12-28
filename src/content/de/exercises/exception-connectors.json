@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "exception-connectors-1",
+      "type": "choice",
+      "q": "Er kann kaum lesen, ___ schreiben.",
+      "options": [
+        "geschweige denn",
+        "ganz zu schweigen von",
+        "außer dass",
+        "bis auf"
+      ],
+      "answer": 0,
+      "why": "Після *kaum* важчу дію додає *geschweige denn*, далі та сама форма — інфінітив *schreiben*. *ganz zu schweigen von* і *bis auf* потребують іменника, *außer dass* — цілого речення."
+    },
+    {
+      "id": "exception-connectors-2",
+      "type": "choice",
+      "q": "Das Hotel war laut und schmutzig, ___ vom schlechten Essen.",
+      "options": [
+        "ganz zu schweigen",
+        "geschweige denn",
+        "außer dass",
+        "nur dass"
+      ],
+      "answer": 0,
+      "why": "Перша частина стверджувальна, а далі стоїть *vom*, тому *ganz zu schweigen von*. *geschweige denn* працює лише після заперечення або *kaum* і без *von*."
+    },
+    {
+      "id": "exception-connectors-3",
+      "type": "choice",
+      "q": "Ich habe keine Zeit für eine Pause, geschweige denn ___.",
+      "options": [
+        "für einen Urlaub",
+        "von einem Urlaub",
+        "einem Urlaub",
+        "zu einem Urlaub"
+      ],
+      "answer": 0,
+      "why": "Після *geschweige denn* повторюємо ту саму форму: *Zeit für eine Pause* — *für einen Urlaub*. *von* належить до іншого вислову, *ganz zu schweigen von*."
+    },
+    {
+      "id": "exception-connectors-4",
+      "type": "choice",
+      "q": "Alle Gäste bis auf ___ sind schon gegangen.",
+      "options": [
+        "einen",
+        "einem",
+        "einer",
+        "eines"
+      ],
+      "answer": 0,
+      "why": "*bis auf* «крім» вимагає Akkusativ: *der Gast* → *einen*. *einem* — Dativ, його підказує *außer* (*außer einem*), але не *bis auf*."
+    },
+    {
+      "id": "exception-connectors-5",
+      "type": "choice",
+      "q": "Der Film ist gut, nur dass er ___.",
+      "options": [
+        "etwas zu lang ist",
+        "ist etwas zu lang",
+        "etwas ist zu lang",
+        "etwas zu lang sein"
+      ],
+      "answer": 0,
+      "why": "*nur dass* починає підрядне, тому *ist* у кінці. Порядок *er ist* можливий лише в головному реченні."
+    },
+    {
+      "id": "exception-connectors-6",
+      "type": "choice",
+      "q": "Ich gehe jeden Tag spazieren, ___ wenn es stark regnet.",
+      "options": [
+        "außer",
+        "bis auf",
+        "geschweige denn",
+        "abgesehen von"
+      ],
+      "answer": 0,
+      "why": "«Крім випадків, коли» — *außer wenn*. *bis auf* і *abgesehen von* стоять перед іменником, а *geschweige denn* потребує заперечення перед собою."
+    },
+    {
+      "id": "exception-connectors-7",
+      "type": "choice",
+      "q": "___ dass der Saal zu klein war, verlief alles nach Plan.",
+      "options": [
+        "Abgesehen davon,",
+        "Abgesehen von,",
+        "Geschweige denn,",
+        "Mit Ausnahme,"
+      ],
+      "answer": 0,
+      "why": "Перед *dass* прийменник *von* стає словом *davon*: *abgesehen davon, dass*. *geschweige denn* речення з першого місця не починає, а після *mit Ausnahme* потрібен Genitiv."
+    },
+    {
+      "id": "exception-connectors-8",
+      "type": "choice",
+      "q": "Der Saal war bis auf den letzten Platz besetzt. Що це означає?",
+      "options": [
+        "Вільних місць не було.",
+        "Одне місце лишалося вільним.",
+        "Зайнято було лише останнє місце.",
+        "Зала була майже порожня."
+      ],
+      "answer": 0,
+      "why": "Зі словом *letzt-* вислів *bis auf* означає «включно до»: зайняли навіть останнє місце. Значення «крім» було б у *bis auf einen Platz*."
+    },
+    {
+      "id": "exception-connectors-9",
+      "type": "choice",
+      "q": "Alle bis auf Lea haben zugestimmt. Що це означає?",
+      "options": [
+        "Леа не погодилася, решта погодилися.",
+        "Погодилися всі, Леа теж.",
+        "Погодилася лише Леа.",
+        "Ніхто не погодився."
+      ],
+      "answer": 0,
+      "why": "Поруч з *alle* вислів *bis auf* + ім'я означає «крім»: Леа — єдиний виняток."
+    },
+    {
+      "id": "exception-connectors-10",
+      "type": "choice",
+      "q": "Mit Ausnahme ___ waren alle Mitglieder da.",
+      "options": [
+        "des Vorsitzenden",
+        "den Vorsitzenden",
+        "der Vorsitzende",
+        "dass der Vorsitzende"
+      ],
+      "answer": 0,
+      "why": "*mit Ausnahme* вимагає Genitiv: *des Vorsitzenden*. *den* — Akkusativ, *der Vorsitzende* — Nominativ, підрядного з *dass* тут немає."
+    },
+    {
+      "id": "exception-connectors-11",
+      "type": "choice",
+      "q": "Das ist eine der ältesten, ___ älteste Brücke des Landes.",
+      "options": [
+        "wenn nicht gar die",
+        "geschweige denn die",
+        "außer dass die",
+        "bis auf die"
+      ],
+      "answer": 0,
+      "why": "Автор підсилює оцінку: «якщо не найстаріший» — *wenn nicht gar*. *geschweige denn* потребує заперечення, *außer dass* — речення з дієсловом, а *bis auf* означало б «крім найстарішого» й тут безглузде."
+    },
+    {
+      "id": "exception-connectors-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Er hat nicht angerufen, geschweige denn geschrieben.",
+        "Er hat angerufen, geschweige denn geschrieben.",
+        "Er hat nicht angerufen, geschweige denn zu schreiben.",
+        "Er hat nicht angerufen, geschweige von geschrieben."
+      ],
+      "answer": 0,
+      "why": "Потрібне заперечення (*nicht angerufen*) і та сама форма після *geschweige denn* — Partizip II *geschrieben*. Без *nicht*, з *zu schreiben* чи з *von* речення неправильне."
+    },
+    {
+      "id": "exception-connectors-13",
+      "type": "choice",
+      "q": "Ich weiß nichts über ihn, außer dass er ___.",
+      "options": [
+        "in Köln wohnt",
+        "wohnt in Köln",
+        "in Köln wohnen",
+        "in Köln zu wohnen"
+      ],
+      "answer": 0,
+      "why": "*außer dass* + підрядне: відмінюване дієслово *wohnt* стоїть у кінці. Інфінітив після *dass* неможливий."
+    },
+    {
+      "id": "exception-connectors-14",
+      "type": "fill",
+      "q": "Sie hat mich nicht einmal gegrüßt, geschweige ___ mit mir gesprochen.",
+      "answer": [
+        "denn"
+      ],
+      "why": "Вислів звучить *geschweige denn*: «не кажучи вже про те, щоб поговорити». Після нього та сама форма, Partizip II."
+    },
+    {
+      "id": "exception-connectors-15",
+      "type": "fill",
+      "q": "Die Reise war anstrengend, ganz zu schweigen ___ den hohen Kosten.",
+      "answer": [
+        "von"
+      ],
+      "why": "*ganz zu schweigen von* + Dativ: *von den Kosten*. Заперечення перед ним не потрібне."
+    },
+    {
+      "id": "exception-connectors-16",
+      "type": "fill",
+      "q": "Alles ist fertig, bis auf ___ (der letzte Absatz).",
+      "answer": [
+        "den letzten Absatz"
+      ],
+      "why": "*bis auf* вимагає Akkusativ: *der letzte Absatz* → *den letzten Absatz*. Контекст каже «крім»: усе готове, лишився один абзац."
+    },
+    {
+      "id": "exception-connectors-17",
+      "type": "fill",
+      "q": "Die Wohnung ist perfekt, ___ dass sie keinen Balkon hat.",
+      "answer": [
+        "nur",
+        "außer"
+      ],
+      "hint": "(тільки от)",
+      "why": "«Тільки от» — *nur dass*; близьке й *außer dass* («крім того, що»). Дієслово *hat* стоїть у кінці."
+    },
+    {
+      "id": "exception-connectors-18",
+      "type": "fill",
+      "q": "Abgesehen ___, dass es zu spät begann, war das Konzert schön.",
+      "answer": [
+        "davon"
+      ],
+      "why": "Перед підрядним із *dass* прийменник *von* замінює *davon*: *abgesehen davon, dass*."
+    },
+    {
+      "id": "exception-connectors-19",
+      "type": "fill",
+      "q": "Abgesehen von ___ (einige Fehler) ist der Text sehr gut.",
+      "answer": [
+        "einigen Fehlern"
+      ],
+      "why": "*abgesehen von* + Dativ у множині: *einigen Fehlern*, із *-n* в обох словах."
+    },
+    {
+      "id": "exception-connectors-20",
+      "type": "fill",
+      "q": "Mit ___ eines einzigen Kollegen waren alle dafür.",
+      "answer": [
+        "Ausnahme"
+      ],
+      "hint": "(за винятком)",
+      "why": "*mit Ausnahme* + Genitiv — письмове «за винятком»: *eines einzigen Kollegen*."
+    },
+    {
+      "id": "exception-connectors-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "kann",
+        "kaum",
+        "gehen",
+        "geschweige",
+        "denn",
+        "laufen"
+      ],
+      "answer": [
+        "Er kann kaum gehen, geschweige denn laufen"
+      ],
+      "hint": "Він ледве ходить, а бігати й поготів.",
+      "why": "Спершу легше (*gehen*), після *geschweige denn* важче (*laufen*). Обидва інфінітиви залежать від *kann*, тому без *zu*."
+    },
+    {
+      "id": "exception-connectors-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "fahre",
+        "immer",
+        "Rad",
+        "außer",
+        "wenn",
+        "es",
+        "schneit"
+      ],
+      "answer": [
+        "Ich fahre immer Rad, außer wenn es schneit",
+        "Außer wenn es schneit, fahre ich immer Rad"
+      ],
+      "hint": "Я завжди їжджу велосипедом, крім випадків, коли йде сніг.",
+      "why": "*außer wenn* називає виняток, дієслово *schneit* стоїть у кінці."
+    },
+    {
+      "id": "exception-connectors-23",
+      "type": "order",
+      "words": [
+        "Haben",
+        "alle",
+        "bis",
+        "auf",
+        "einen",
+        "zugestimmt"
+      ],
+      "answer": [
+        "Haben alle bis auf einen zugestimmt"
+      ],
+      "hint": "Чи всі, крім одного, погодилися?",
+      "why": "*bis auf einen* стоїть одразу після *alle*, якого стосується, а Partizip II — у кінці."
+    },
+    {
+      "id": "exception-connectors-24",
+      "type": "order",
+      "words": [
+        "Alles",
+        "war",
+        "gut",
+        "nur",
+        "dass",
+        "die",
+        "Musik",
+        "zu",
+        "laut",
+        "war"
+      ],
+      "answer": [
+        "Alles war gut, nur dass die Musik zu laut war"
+      ],
+      "hint": "Усе було добре, тільки от музика була загучна.",
+      "why": "Після *nur dass* — підрядне, його дієслово *war* стоїть у кінці."
+    }
+  ]
+}

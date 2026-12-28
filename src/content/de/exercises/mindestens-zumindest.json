@@ -1,0 +1,306 @@
+{
+  "questions": [
+    {
+      "id": "mindestens-zumindest-1",
+      "type": "choice",
+      "q": "Für den Umzug brauchen wir ___ vier Helfer, besser fünf oder sechs.",
+      "options": [
+        "mindestens",
+        "höchstens",
+        "am wenigsten",
+        "mindesten"
+      ],
+      "answer": 0,
+      "why": "Нижня межа числа — *mindestens*. *höchstens* суперечить словам «краще п'ять чи шість», *am wenigsten* — «найменше» як найвищий ступінь, а *mindesten* без *-s* тут неможливе."
+    },
+    {
+      "id": "mindestens-zumindest-2",
+      "type": "choice",
+      "q": "Er ist krank, ___ behauptet er das.",
+      "options": [
+        "zumindest",
+        "mindestens",
+        "höchstens",
+        "am wenigsten"
+      ],
+      "answer": 0,
+      "why": "Застереження «принаймні так він каже» — *zumindest*. *mindestens* беремо до числа, *höchstens* — верхня межа."
+    },
+    {
+      "id": "mindestens-zumindest-3",
+      "type": "choice",
+      "q": "Der Aufzug trägt ___ vier Personen, mehr sind verboten.",
+      "options": [
+        "höchstens",
+        "mindestens",
+        "zumindest",
+        "wenigstens"
+      ],
+      "answer": 0,
+      "why": "«Більше заборонено» — це верхня межа: *höchstens*. Решта слів називають мінімум."
+    },
+    {
+      "id": "mindestens-zumindest-4",
+      "type": "choice",
+      "q": "Das Essen war kalt, aber ___ hat es geschmeckt.",
+      "options": [
+        "wenigstens",
+        "mindesten",
+        "höchstens",
+        "am wenigsten"
+      ],
+      "answer": 0,
+      "why": "Утіха «хоча б смачно» — *wenigstens*. *am wenigsten* означає «найменше», *höchstens* — «щонайбільше», а *mindesten* не прислівник."
+    },
+    {
+      "id": "mindestens-zumindest-5",
+      "type": "choice",
+      "q": "Das Museum ist geschlossen, zumindest ___ auf der Webseite.",
+      "options": [
+        "steht das",
+        "das steht",
+        "das stehen",
+        "dass steht"
+      ],
+      "answer": 0,
+      "why": "*zumindest* саме займає перше місце, тому далі дієслово: *steht das*. Порядок *das steht* після нього тут порушив би друге місце дієслова."
+    },
+    {
+      "id": "mindestens-zumindest-6",
+      "type": "choice",
+      "q": "Von allen Fächern gefällt mir Chemie ___.",
+      "options": [
+        "am wenigsten",
+        "mindestens",
+        "am mindestens",
+        "zumindest wenig als"
+      ],
+      "answer": 0,
+      "why": "«Найменше» — найвищий ступінь від *wenig*: *am wenigsten*. *mindestens* потребує числа, а форми *am mindestens* немає."
+    },
+    {
+      "id": "mindestens-zumindest-7",
+      "type": "choice",
+      "q": "Das dauert mindestens zwei Stunden. Що це означає?",
+      "options": [
+        "Дві години або довше.",
+        "Дві години або менше.",
+        "Рівно дві години, не більше.",
+        "Менше ніж дві години."
+      ],
+      "answer": 0,
+      "why": "*mindestens* — нижня межа: дві години й, можливо, більше. «Не довше» було б *höchstens*."
+    },
+    {
+      "id": "mindestens-zumindest-8",
+      "type": "choice",
+      "q": "Anna kommt, zumindest hat sie das gesagt. Що каже мовець?",
+      "options": [
+        "Анна так сказала, але я за це не ручаюся.",
+        "Анна точно прийде, я це знаю.",
+        "Прийде щонайменше одна Анна.",
+        "Анна сказала, що не прийде."
+      ],
+      "answer": 0,
+      "why": "*zumindest* обмежує твердження: певне лише те, що вона так сказала. Числа тут немає, заперечення теж."
+    },
+    {
+      "id": "mindestens-zumindest-9",
+      "type": "choice",
+      "q": "Das Zimmer kostet ___ 600 Euro, billiger findest du nichts.",
+      "options": [
+        "mindestens",
+        "höchstens",
+        "am wenigsten",
+        "nicht zuletzt"
+      ],
+      "answer": 0,
+      "why": "Дешевше немає, отже, 600 — нижня межа: *mindestens*. *höchstens* означало б «не дорожче», *nicht zuletzt* — «не в останню чергу»."
+    },
+    {
+      "id": "mindestens-zumindest-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Zumindest regnet es nicht mehr.",
+        "Zumindest es regnet nicht mehr.",
+        "Zumindest es nicht mehr regnet.",
+        "Es zumindest regnet nicht mehr."
+      ],
+      "answer": 0,
+      "why": "Якщо *zumindest* саме на першому місці, далі йде дієслово: *regnet es*. Ненаголошене *es* не можна виділити словом *zumindest*, а дієслово мусить бути другим."
+    },
+    {
+      "id": "mindestens-zumindest-11",
+      "type": "choice",
+      "q": "Er hat fünf Autos, ___ sagt er das.",
+      "options": [
+        "zumindest",
+        "mindestens",
+        "höchstens",
+        "am mindesten"
+      ],
+      "answer": 0,
+      "why": "Застерігаємо, що це лише його слова: *zumindest*. Число *fünf* уже сказано, мінімуму ми не називаємо, тому *mindestens* не підходить."
+    },
+    {
+      "id": "mindestens-zumindest-12",
+      "type": "choice",
+      "q": "Протилежне до *mindestens zehn Tage* — це …",
+      "options": [
+        "höchstens zehn Tage",
+        "zumindest zehn Tage",
+        "wenigstens zehn Tage",
+        "am wenigsten zehn Tage"
+      ],
+      "answer": 0,
+      "why": "*mindestens* — нижня межа, *höchstens* — верхня. *wenigstens* і *zumindest* із числом теж означають «не менше»."
+    },
+    {
+      "id": "mindestens-zumindest-13",
+      "type": "fill",
+      "q": "Du musst ___ 18 Jahre alt sein, um hier zu arbeiten.",
+      "answer": [
+        "mindestens",
+        "wenigstens",
+        "zumindest"
+      ],
+      "hint": "(щонайменше)",
+      "why": "Нижня межа віку — *mindestens*. Із числом можливе й *wenigstens*, рідше *zumindest*."
+    },
+    {
+      "id": "mindestens-zumindest-14",
+      "type": "fill",
+      "q": "Ich komme gern, aber ich kann ___ eine Stunde bleiben, länger nicht.",
+      "answer": [
+        "höchstens",
+        "maximal"
+      ],
+      "hint": "(щонайбільше)",
+      "why": "«Довше ні» — верхня межа: *höchstens* або *maximal*."
+    },
+    {
+      "id": "mindestens-zumindest-15",
+      "type": "fill",
+      "q": "Er hat alles bezahlt, ___ hat er das gesagt.",
+      "answer": [
+        "zumindest",
+        "wenigstens"
+      ],
+      "hint": "(принаймні)",
+      "why": "Застереження — *zumindest*, можливе й *wenigstens*. Далі одразу дієслово *hat*."
+    },
+    {
+      "id": "mindestens-zumindest-16",
+      "type": "fill",
+      "q": "Du hättest ___ eine Nachricht schreiben können!",
+      "answer": [
+        "wenigstens",
+        "zumindest",
+        "mindestens"
+      ],
+      "hint": "(хоча б)",
+      "why": "Докір «хоча б» — найзвичніше *wenigstens*, можливе *zumindest*, інколи *mindestens*."
+    },
+    {
+      "id": "mindestens-zumindest-17",
+      "type": "fill",
+      "q": "Dieses Bild gefällt mir am ___ (wenig).",
+      "answer": [
+        "wenigsten"
+      ],
+      "hint": "(найменше)",
+      "why": "Найвищий ступінь: *wenig — weniger — am wenigsten*. Без *-s* у кінці, на відміну від *wenigstens*."
+    },
+    {
+      "id": "mindestens-zumindest-18",
+      "type": "fill",
+      "q": "Zumindest ___ (haben) er sich entschuldigt.",
+      "answer": [
+        "hat"
+      ],
+      "why": "Після *zumindest* на першому місці стоїть дієслово, потім підмет: *hat er*. Perfekt: *hat sich entschuldigt*."
+    },
+    {
+      "id": "mindestens-zumindest-19",
+      "type": "fill",
+      "q": "Das Hotel ist im Winter geschlossen, ___ im Januar.",
+      "answer": [
+        "zumindest",
+        "wenigstens",
+        "jedenfalls"
+      ],
+      "hint": "(принаймні)",
+      "why": "Мовець певен лише щодо січня: *zumindest im Januar*. Слово стоїть перед тим, що обмежує."
+    },
+    {
+      "id": "mindestens-zumindest-20",
+      "type": "order",
+      "words": [
+        "Zumindest",
+        "behauptet",
+        "er",
+        "das"
+      ],
+      "answer": [
+        "Zumindest behauptet er das",
+        "Das behauptet er zumindest",
+        "Er behauptet das zumindest",
+        "Das zumindest behauptet er",
+        "Zumindest das behauptet er"
+      ],
+      "hint": "Принаймні так він стверджує.",
+      "why": "Якщо *zumindest* саме на початку, далі йде дієслово *behauptet*. Воно може стояти й поруч із *das* або в кінці."
+    },
+    {
+      "id": "mindestens-zumindest-21",
+      "type": "order",
+      "words": [
+        "Dauert",
+        "die",
+        "Fahrt",
+        "mindestens",
+        "drei",
+        "Stunden"
+      ],
+      "answer": [
+        "Dauert die Fahrt mindestens drei Stunden"
+      ],
+      "hint": "Поїздка триває щонайменше три години?",
+      "why": "*mindestens* стоїть перед числом, якого стосується."
+    },
+    {
+      "id": "mindestens-zumindest-22",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mich",
+        "wenigstens",
+        "kurz",
+        "anrufen"
+      ],
+      "answer": [
+        "Kannst du mich wenigstens kurz anrufen"
+      ],
+      "hint": "Можеш мені хоча б коротко подзвонити?",
+      "why": "*wenigstens* стоїть перед *kurz*, бо мінімум — це «коротко»; інфінітив у кінці."
+    },
+    {
+      "id": "mindestens-zumindest-23",
+      "type": "order",
+      "words": [
+        "Wie",
+        "viele",
+        "Gäste",
+        "kommen",
+        "mindestens"
+      ],
+      "answer": [
+        "Wie viele Gäste kommen mindestens"
+      ],
+      "hint": "Скільки гостей прийде щонайменше?",
+      "why": "Група *wie viele Gäste* займає перше місце, далі дієслово; *mindestens* уточнює кількість."
+    }
+  ]
+}

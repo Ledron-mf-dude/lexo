@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "postpositions-1",
+      "type": "choice",
+      "q": "Er hat ___ aufgehört zu rauchen.",
+      "options": [
+        "den Kindern zuliebe",
+        "zuliebe den Kindern",
+        "die Kinder zuliebe",
+        "der Kinder zuliebe"
+      ],
+      "answer": 0,
+      "why": "*zuliebe* стоїть лише після слова в Dativ: *den Kindern zuliebe*. Genitiv мають *wegen* і *halber*."
+    },
+    {
+      "id": "postpositions-2",
+      "type": "choice",
+      "q": "___ nehmen wir runde Zahlen.",
+      "options": [
+        "Der Einfachheit halber",
+        "Halber der Einfachheit",
+        "Die Einfachheit halber",
+        "Halber die Einfachheit"
+      ],
+      "answer": 0,
+      "why": "*halber* стоїть лише після іменника в Genitiv: *der Einfachheit halber* — «для простоти»."
+    },
+    {
+      "id": "postpositions-3",
+      "type": "choice",
+      "q": "Sie hat um ___ willen geschwiegen.",
+      "options": [
+        "des Friedens",
+        "dem Frieden",
+        "den Frieden",
+        "der Frieden"
+      ],
+      "answer": 0,
+      "why": "*um … willen* обіймає іменник у Genitiv: *der Frieden* → *um des Friedens willen*."
+    },
+    {
+      "id": "postpositions-4",
+      "type": "choice",
+      "q": "Im Restaurant setzte er sich ___.",
+      "options": [
+        "mir gegenüber",
+        "gegenüber mir",
+        "mich gegenüber",
+        "meiner gegenüber"
+      ],
+      "answer": 0,
+      "why": "Із займенником *gegenüber* стоїть лише після нього і має Dativ: *mir gegenüber*."
+    },
+    {
+      "id": "postpositions-5",
+      "type": "choice",
+      "q": "___ Meinung nach ist das ein Fehler.",
+      "options": [
+        "Meiner",
+        "Meine",
+        "Meinen",
+        "Meines"
+      ],
+      "answer": 0,
+      "why": "*nach* має Dativ, навіть коли стоїть після іменника: *die Meinung* → *meiner Meinung nach*."
+    },
+    {
+      "id": "postpositions-6",
+      "type": "choice",
+      "q": "Sie spielt von klein ___ Klavier.",
+      "options": [
+        "auf",
+        "aus",
+        "zu",
+        "bei"
+      ],
+      "answer": 0,
+      "why": "«З дитинства» — сталий вислів *von klein auf*. *von … aus* говорить про місце, звідки щось видно чи починається."
+    },
+    {
+      "id": "postpositions-7",
+      "type": "choice",
+      "q": "Von unserem Balkon ___ sieht man das Meer.",
+      "options": [
+        "aus",
+        "auf",
+        "wegen",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "Місце, звідки дивимось, — *von … aus*. *von … auf* уживають у *von klein auf*, а *von … wegen* — про посаду чи обов'язок."
+    },
+    {
+      "id": "postpositions-8",
+      "type": "choice",
+      "q": "„Meinetwegen können wir gehen.“ Що каже мовець?",
+      "options": [
+        "Як на мене, можемо йти.",
+        "Я не хочу, щоб ми йшли.",
+        "Ми мусимо йти, бо я захворів.",
+        "Ходімо зі мною, а не з ними."
+      ],
+      "answer": 0,
+      "why": "Тут *meinetwegen* означає згоду без захвату: «хай буде, я не проти». Значення «через мене» було б, наприклад, у *Er ist meinetwegen gekommen*."
+    },
+    {
+      "id": "postpositions-9",
+      "type": "choice",
+      "q": "„Er hat sicher schon bezahlt.“ — „Von ___! Ich warte seit Wochen.“",
+      "options": [
+        "wegen",
+        "willen",
+        "halber",
+        "zuliebe"
+      ],
+      "answer": 0,
+      "why": "Розмовне *Von wegen!* — «де там!», мовець заперечує сказане."
+    },
+    {
+      "id": "postpositions-10",
+      "type": "choice",
+      "q": "Jeden Abend spazieren wir ___.",
+      "options": [
+        "den Fluss entlang",
+        "der Fluss entlang",
+        "vom Fluss entlang",
+        "an den Fluss entlang"
+      ],
+      "answer": 0,
+      "why": "*entlang* стоїть після іменника в Akkusativ: *den Fluss entlang*. З *an* був би Dativ: *am Fluss entlang*."
+    },
+    {
+      "id": "postpositions-11",
+      "type": "choice",
+      "q": "«Заради справедливості» = ___",
+      "options": [
+        "um der Gerechtigkeit willen",
+        "um die Gerechtigkeit willen",
+        "zuliebe der Gerechtigkeit",
+        "willen der Gerechtigkeit"
+      ],
+      "answer": 0,
+      "why": "Заради цінності — *um* + Genitiv + *willen*: *um der Gerechtigkeit willen*. *zuliebe* мало б стояти після іменника, а *willen* без *um* не вживають."
+    },
+    {
+      "id": "postpositions-12",
+      "type": "choice",
+      "q": "Ich komme gut allein zurecht. Du musst ___ nicht auf deinen Urlaub verzichten.",
+      "options": [
+        "meinetwegen",
+        "mirwegen",
+        "meinwegen",
+        "michwegen"
+      ],
+      "answer": 0,
+      "why": "*wegen* зливається із займенником за зразком *meinetwegen, deinetwegen, seinetwegen*. Інших форм одним словом немає."
+    },
+    {
+      "id": "postpositions-13",
+      "type": "choice",
+      "q": "___ zufolge war niemand in Gefahr.",
+      "options": [
+        "Den Angaben der Firma",
+        "Die Angaben der Firma",
+        "Der Angaben der Firma",
+        "Laut den Angaben der Firma"
+      ],
+      "answer": 0,
+      "why": "*zufolge* має Dativ і стоїть після іменника: *den Angaben … zufolge*. *laut* і *zufolge* разом — двічі те саме."
+    },
+    {
+      "id": "postpositions-14",
+      "type": "fill",
+      "q": "Eigentlich mag er keine Oper. Er geht nur seiner Frau ___ mit.",
+      "answer": [
+        "zuliebe",
+        "wegen"
+      ],
+      "hint": "(заради)",
+      "why": "Щоб зробити їй приємно — Dativ + *zuliebe*. *seiner Frau wegen* теж правильно, але книжніше й називає лише причину."
+    },
+    {
+      "id": "postpositions-15",
+      "type": "fill",
+      "q": "Der Vollständigkeit ___ nenne ich auch die kleineren Orte.",
+      "answer": [
+        "halber",
+        "wegen"
+      ],
+      "hint": "(для повноти)",
+      "why": "«Для повноти» — готовий вислів *der Vollständigkeit halber*. Можливе й *der Vollständigkeit wegen*."
+    },
+    {
+      "id": "postpositions-16",
+      "type": "fill",
+      "q": "___ Gottes willen, was ist denn hier passiert?",
+      "answer": [
+        "Um"
+      ],
+      "why": "*Um Gottes willen!* — «Боже мій!»: рамка *um … willen* з Genitiv *Gottes*."
+    },
+    {
+      "id": "postpositions-17",
+      "type": "fill",
+      "q": "Es muss niemand einen Antrag stellen, das Amt prüft den Fall von Amts ___.",
+      "answer": [
+        "wegen"
+      ],
+      "why": "*von Amts wegen* — установа діє сама, за обов'язком. Рамка *von … wegen* з Genitiv."
+    },
+    {
+      "id": "postpositions-18",
+      "type": "fill",
+      "q": "Allen Erwartungen ___ hat die kleine Partei gewonnen.",
+      "answer": [
+        "entgegen",
+        "zuwider"
+      ],
+      "hint": "(всупереч)",
+      "why": "«Всупереч усім очікуванням» — *entgegen* + Dativ; воно може стояти до або після іменника."
+    },
+    {
+      "id": "postpositions-19",
+      "type": "fill",
+      "q": "Bist du nur ___ (du + wegen) gekommen oder auch für uns? — Nur für mich selbst!",
+      "answer": [
+        "deinetwegen"
+      ],
+      "hint": "(одним словом)",
+      "why": "*du* + *wegen* → *deinetwegen*. У розмові чути й *wegen dir*, на письмі краще одне слово."
+    },
+    {
+      "id": "postpositions-20",
+      "type": "fill",
+      "q": "Von nächstem Montag ___ gilt der neue Fahrplan.",
+      "answer": [
+        "an",
+        "ab"
+      ],
+      "hint": "(починаючи з)",
+      "why": "Початок у часі — *von … an*; у розмові трапляється й *von … ab*. Українське «починаючи з» — попереду, а *an* стоїть у кінці."
+    },
+    {
+      "id": "postpositions-21",
+      "type": "fill",
+      "q": "___ Kinder wegen sind sie aufs Land gezogen.",
+      "answer": [
+        "Der"
+      ],
+      "hint": "(die Kinder)",
+      "why": "*wegen* має Genitiv, навіть коли стоїть після іменника: *die Kinder* → *der Kinder wegen*. Звичайніше — *wegen der Kinder*."
+    },
+    {
+      "id": "postpositions-22",
+      "type": "order",
+      "words": [
+        "Ihm",
+        "zuliebe",
+        "bin",
+        "ich",
+        "geblieben"
+      ],
+      "answer": [
+        "Ihm zuliebe bin ich geblieben",
+        "Ich bin ihm zuliebe geblieben"
+      ],
+      "hint": "Заради нього я залишився.",
+      "why": "*zuliebe* стоїть одразу після *ihm*; разом вони займають одне місце в реченні."
+    },
+    {
+      "id": "postpositions-23",
+      "type": "order",
+      "words": [
+        "Meiner",
+        "Meinung",
+        "nach",
+        "ist",
+        "das",
+        "ein",
+        "Fehler"
+      ],
+      "answer": [
+        "Meiner Meinung nach ist das ein Fehler",
+        "Das ist meiner Meinung nach ein Fehler"
+      ],
+      "hint": "На мою думку, це помилка.",
+      "why": "*meiner Meinung nach* — одна група. Якщо вона перша, далі одразу дієслово *ist*."
+    },
+    {
+      "id": "postpositions-24",
+      "type": "order",
+      "words": [
+        "Um",
+        "des",
+        "Friedens",
+        "willen",
+        "hat",
+        "sie",
+        "geschwiegen"
+      ],
+      "answer": [
+        "Um des Friedens willen hat sie geschwiegen",
+        "Sie hat um des Friedens willen geschwiegen"
+      ],
+      "hint": "Заради миру вона промовчала.",
+      "why": "*um* відкриває, *willen* закриває, між ними Genitiv."
+    },
+    {
+      "id": "postpositions-25",
+      "type": "order",
+      "words": [
+        "Wer",
+        "saß",
+        "dir",
+        "in",
+        "der Prüfung",
+        "gegenüber"
+      ],
+      "answer": [
+        "Wer saß dir in der Prüfung gegenüber",
+        "Wer saß in der Prüfung dir gegenüber"
+      ],
+      "hint": "Хто сидів навпроти тебе на іспиті?",
+      "why": "*gegenüber* стоїть після *dir* — одразу або в кінці речення, але ніколи перед ним."
+    }
+  ]
+}

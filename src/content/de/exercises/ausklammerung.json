@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "ausklammerung-1",
+      "type": "choice",
+      "q": "Ich habe ___.",
+      "options": [
+        "das Buch in zwei Tagen gelesen",
+        "gelesen das Buch in zwei Tagen",
+        "in zwei Tagen gelesen das Buch",
+        "gelesen in zwei Tagen das Buch"
+      ],
+      "answer": 0,
+      "why": "Додаток в Akkusativ за рамку не виносять: *das Buch* стоїть між *habe* і *gelesen*. Українське «прочитав книжку» тягне додаток за дієсловом, німецьке — ні."
+    },
+    {
+      "id": "ausklammerung-2",
+      "type": "choice",
+      "q": "Welcher Satz ist in einem Vortrag möglich?",
+      "options": [
+        "Wir haben lange gesprochen über Geld, Zeit und Personal.",
+        "Wir haben lange besprochen das Geld und die Zeit.",
+        "Wir haben herzlich gedankt den Kollegen.",
+        "Wir haben den Plan akzeptiert nicht."
+      ],
+      "answer": 0,
+      "why": "За рамку можна винести довгий перелік із прийменником: *über Geld, Zeit und Personal*. Додаток без прийменника (*das Geld, den Kollegen*) і *nicht* мусять лишатися в рамці."
+    },
+    {
+      "id": "ausklammerung-3",
+      "type": "choice",
+      "q": "Er kam doch noch, und ___ pünktlich.",
+      "options": [
+        "das",
+        "es",
+        "nämlich",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "«І то вчасно» — *und das*: *das* повторює все попереднє речення. *es* так уживати не можна, *dass* потребує цілого підрядного, а *und nämlich* не кажуть."
+    },
+    {
+      "id": "ausklammerung-4",
+      "type": "choice",
+      "q": "Ich habe jemanden getroffen, nämlich ___.",
+      "options": [
+        "meinen früheren Lehrer",
+        "mein früherer Lehrer",
+        "meinem früheren Lehrer",
+        "meines früheren Lehrers"
+      ],
+      "answer": 0,
+      "why": "Уточнення має той самий відмінок, що й *jemanden*, тобто Akkusativ: *meinen früheren Lehrer*. Nominativ тут — найчастіша помилка."
+    },
+    {
+      "id": "ausklammerung-5",
+      "type": "choice",
+      "q": "Sie hilft gern anderen, vor allem ___.",
+      "options": [
+        "älteren Menschen",
+        "ältere Menschen",
+        "älterer Menschen",
+        "der ältere Mensch"
+      ],
+      "answer": 0,
+      "why": "*helfen* має Dativ: *anderen*. Уточнення після *vor allem* бере той самий відмінок: *älteren Menschen*."
+    },
+    {
+      "id": "ausklammerung-6",
+      "type": "choice",
+      "q": "Er hat die Ärztin der Kollegin vorgestellt, die gerade aus Wien gekommen war. Чому речення невдале?",
+      "options": [
+        "Незрозуміло, хто приїхав із Відня.",
+        "Відносне підрядне не може стояти після рамки.",
+        "Після *vorgestellt* потрібне *und zwar*.",
+        "Замість *die* має бути *der*."
+      ],
+      "answer": 0,
+      "why": "Обидва іменники жіночого роду, тому *die* може стосуватися кожного. Саме винесення дозволене, але тут підрядне краще лишити одразу після *die Ärztin*."
+    },
+    {
+      "id": "ausklammerung-7",
+      "type": "choice",
+      "q": "Gestern habe ich einen Artikel gelesen, ___ mich sehr geärgert hat.",
+      "options": [
+        "der",
+        "den",
+        "das",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Підрядне стоїть після рамки, але *der* і далі узгоджується з *der Artikel*; у підрядному це підмет, тому Nominativ. *den* було б додатком."
+    },
+    {
+      "id": "ausklammerung-8",
+      "type": "choice",
+      "q": "Gestern ___.",
+      "options": [
+        "hat sie mich angerufen",
+        "hat angerufen sie mich",
+        "hat mich angerufen sie",
+        "sie hat angerufen mich"
+      ],
+      "answer": 0,
+      "why": "Займенники *sie* і *mich* не виносять: вони стоять одразу після *hat*, а *angerufen* закриває рамку."
+    },
+    {
+      "id": "ausklammerung-9",
+      "type": "choice",
+      "q": "„Den Film, den kenne ich schon.“ Де такий порядок природний?",
+      "options": [
+        "у розмові з друзями",
+        "в офіційному листі",
+        "у договорі",
+        "у науковій статті"
+      ],
+      "answer": 0,
+      "why": "Це вихід уліво: слово названо наперед і повторено коротким *den*. Так говорять, а в письмовому тексті досить *Den Film kenne ich schon.*"
+    },
+    {
+      "id": "ausklammerung-10",
+      "type": "choice",
+      "q": "Den neuen Nachbarn, ___ habe ich noch nie gesehen.",
+      "options": [
+        "den",
+        "der",
+        "er",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "Повторене слово має відмінок, якого вимагає *gesehen*: Akkusativ, чоловічий рід — *den*. *der* і *er* були б підметом, але підмет тут *ich*."
+    },
+    {
+      "id": "ausklammerung-11",
+      "type": "choice",
+      "q": "Ich brauche den Bericht, ___ bis Mittag.",
+      "options": [
+        "und zwar",
+        "und nämlich",
+        "zwar und",
+        "zwar aber"
+      ],
+      "answer": 0,
+      "why": "«А саме, причому» — *und zwar*: додає точну деталь. *zwar* без *und* означає «хоча й» і потребує *aber* з другою думкою."
+    },
+    {
+      "id": "ausklammerung-12",
+      "type": "choice",
+      "q": "„Er hat mir gestern geholfen beim Umzug.“ Що стоїть за рамкою?",
+      "options": [
+        "beim Umzug",
+        "gestern",
+        "mir",
+        "geholfen"
+      ],
+      "answer": 0,
+      "why": "Рамку утворюють *hat* і *geholfen*. Після *geholfen* лишилася тільки прийменникова група *beim Umzug*; *mir* і *gestern* стоять усередині."
+    },
+    {
+      "id": "ausklammerung-13",
+      "type": "choice",
+      "q": "Wir haben den Vertrag leider ___.",
+      "options": [
+        "nicht unterschrieben",
+        "unterschrieben nicht",
+        "nicht unterschreiben",
+        "unterschreiben nicht"
+      ],
+      "answer": 0,
+      "why": "*nicht* ніколи не виходить за рамку, воно стоїть перед *unterschrieben*. Після *haben* у Perfekt потрібен Partizip II, а не інфінітив."
+    },
+    {
+      "id": "ausklammerung-14",
+      "type": "fill",
+      "q": "Sie hat alles allein organisiert, und ___ in nur drei Tagen!",
+      "answer": [
+        "das",
+        "zwar",
+        "dies"
+      ],
+      "hint": "(і то)",
+      "why": "«І то лише за три дні» — *und das*, з подивом. Можливі й *und zwar* (нейтральна деталь) та письмове *und dies*."
+    },
+    {
+      "id": "ausklammerung-15",
+      "type": "fill",
+      "q": "Wir treffen uns nächste Woche, und ___ am Dienstag um zehn.",
+      "answer": [
+        "zwar"
+      ],
+      "hint": "(а саме)",
+      "why": "*und zwar* — «а саме»: уточнює день. Уточнення стоїть після коми, коли речення вже закінчене."
+    },
+    {
+      "id": "ausklammerung-16",
+      "type": "fill",
+      "q": "Er hat nur einen Wunsch, nämlich ___ (ein längerer Urlaub).",
+      "answer": [
+        "einen längeren Urlaub"
+      ],
+      "hint": "(поставте в правильний відмінок)",
+      "why": "*nämlich* не міняє відмінка: *einen Wunsch* — Akkusativ, отже, й *einen längeren Urlaub*."
+    },
+    {
+      "id": "ausklammerung-17",
+      "type": "fill",
+      "q": "Wir danken allen Helfern, besonders ___ (unsere Nachbarn).",
+      "answer": [
+        "unseren Nachbarn"
+      ],
+      "hint": "(поставте в правильний відмінок)",
+      "why": "*danken* має Dativ: *allen Helfern*. Уточнення після *besonders* теж у Dativ: *unseren Nachbarn*."
+    },
+    {
+      "id": "ausklammerung-18",
+      "type": "fill",
+      "q": "Dein Bruder, ___ hat doch morgen Geburtstag, oder?",
+      "answer": [
+        "der"
+      ],
+      "hint": "(повторення підмета, як у розмові)",
+      "why": "У розмові підмет назвали наперед і повторили коротким *der* (чоловічий рід, Nominativ). На письмі повтор не потрібен."
+    },
+    {
+      "id": "ausklammerung-19",
+      "type": "fill",
+      "q": "Die Firma hat sich entschieden ___ eine Lösung, die alle entlastet.",
+      "answer": [
+        "für"
+      ],
+      "why": "*sich entscheiden für* + Akkusativ. Довгу групу з прийменником можна винести за рамку, але прийменник дієслова лишається той самий."
+    },
+    {
+      "id": "ausklammerung-20",
+      "type": "fill",
+      "q": "Wir haben eine Wohnung gefunden, ___ nur zehn Minuten vom Büro entfernt ist.",
+      "answer": [
+        "die",
+        "welche"
+      ],
+      "hint": "(відносне слово)",
+      "why": "Відносне підрядне винесено за *gefunden*, але воно стосується *eine Wohnung*: жіночий рід, Nominativ — *die* (книжне *welche*)."
+    },
+    {
+      "id": "ausklammerung-21",
+      "type": "order",
+      "words": [
+        "Hat",
+        "er",
+        "dir",
+        "seine",
+        "Nummer",
+        "gegeben"
+      ],
+      "answer": [
+        "Hat er dir seine Nummer gegeben"
+      ],
+      "hint": "Він дав тобі свій номер?",
+      "why": "Обидва додатки лишаються в рамці: займенник *dir*, потім *seine Nummer*, а *gegeben* — останнє."
+    },
+    {
+      "id": "ausklammerung-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "kam",
+        "doch noch",
+        "und",
+        "das",
+        "pünktlich"
+      ],
+      "answer": [
+        "Er kam doch noch, und das pünktlich"
+      ],
+      "hint": "Він таки прийшов, і то вчасно.",
+      "why": "Речення закінчене на *doch noch*, далі Nachtrag: *und das* + деталь."
+    },
+    {
+      "id": "ausklammerung-23",
+      "type": "order",
+      "words": [
+        "Den",
+        "Film",
+        "den",
+        "kenne",
+        "ich",
+        "schon"
+      ],
+      "answer": [
+        "Den Film, den kenne ich schon"
+      ],
+      "hint": "Цей фільм, його я вже знаю. (розмовно)",
+      "why": "Спершу назва, потім повтор *den* на першому місці, і одразу дієслово *kenne*."
+    },
+    {
+      "id": "ausklammerung-24",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "ihr",
+        "die Adresse",
+        "schon",
+        "geschickt"
+      ],
+      "answer": [
+        "Hast du ihr die Adresse schon geschickt",
+        "Hast du ihr schon die Adresse geschickt"
+      ],
+      "hint": "Ти вже надіслав їй адресу?",
+      "why": "Займенник *ihr* стоїть першим, *geschickt* закриває рамку. *schon* може стояти до або після відомого додатка."
+    },
+    {
+      "id": "ausklammerung-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "brauchen",
+        "Hilfe",
+        "und zwar",
+        "sofort"
+      ],
+      "answer": [
+        "Wir brauchen Hilfe, und zwar sofort"
+      ],
+      "hint": "Нам потрібна допомога, причому негайно.",
+      "why": "*und zwar* вводить уточнення після закінченого речення."
+    }
+  ]
+}

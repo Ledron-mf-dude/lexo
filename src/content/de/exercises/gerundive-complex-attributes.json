@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "gerundive-complex-attributes-1",
+      "type": "choice",
+      "q": "Die bis Freitag ___ Unterlagen liegen auf Ihrem Schreibtisch.",
+      "options": [
+        "einzureichenden",
+        "zu einreichenden",
+        "eingereicht zu werdenden",
+        "einzureichen"
+      ],
+      "answer": 0,
+      "why": "*einreichen* — відокремлюване дієслово, тому *zu* стоїть усередині: *einzureichend* + закінчення *-en*. Пасив у цій формі вже є, тож *eingereicht zu werdenden* неможливе, а *einzureichen* не має закінчення."
+    },
+    {
+      "id": "gerundive-complex-attributes-2",
+      "type": "choice",
+      "q": "Der Lärm ist eine nicht ___ Belastung für die Anwohner.",
+      "options": [
+        "zu unterschätzende",
+        "unterzuschätzende",
+        "zu unterschätzenden",
+        "zu unterschätzen"
+      ],
+      "answer": 0,
+      "why": "У *unterschätzen* префікс невідокремлюваний, тому *zu* стоїть окремо: *nicht zu unterschätzende*. Після *eine* в Nominativ закінчення *-e*, а не *-en*."
+    },
+    {
+      "id": "gerundive-complex-attributes-3",
+      "type": "choice",
+      "q": "Was ist „eine nicht zu unterschätzende Gefahr“?",
+      "options": [
+        "eine Gefahr, die man ernst nehmen muss",
+        "eine Gefahr, die man nicht ernst nehmen muss",
+        "eine Gefahr, die niemand unterschätzt hat",
+        "eine Gefahr, die schon vorbei ist"
+      ],
+      "answer": 0,
+      "why": "*nicht zu unterschätzend* — «яку не можна недооцінювати», отже, сприймати її треба серйозно. Про минуле тут нічого не сказано: Gerundivum каже, що слід або не слід робити."
+    },
+    {
+      "id": "gerundive-complex-attributes-4",
+      "type": "choice",
+      "q": "Was sind „die vom Mieter zu tragenden Kosten“?",
+      "options": [
+        "Kosten, die der Mieter tragen muss",
+        "Kosten, die der Mieter schon getragen hat",
+        "Kosten, die der Mieter nicht tragen darf",
+        "Kosten, die der Vermieter dem Mieter zahlt"
+      ],
+      "answer": 0,
+      "why": "*von* називає того, хто має діяти: орендар. *zu tragend* означає, що дію ще треба виконати; для вже виконаної було б *die vom Mieter getragenen Kosten*."
+    },
+    {
+      "id": "gerundive-complex-attributes-5",
+      "type": "choice",
+      "q": "Яке сполучення неможливе?",
+      "options": [
+        "die zu helfenden Kinder",
+        "die zu betreuenden Kinder",
+        "die zu beratenden Kunden",
+        "die zu unterstützenden Familien"
+      ],
+      "answer": 0,
+      "why": "Gerundivum утворюють лише від дієслів з Akkusativ. *helfen* має Dativ, тому потрібне підрядне: *die Kinder, denen man helfen muss*. *betreuen, beraten, unterstützen* мають Akkusativ."
+    },
+    {
+      "id": "gerundive-complex-attributes-6",
+      "type": "choice",
+      "q": "Was ist „ein leicht zu merkendes Passwort“?",
+      "options": [
+        "ein Passwort, das man sich leicht merken kann",
+        "ein Passwort, das man sich merken muss, weil es leicht ist",
+        "ein Passwort, das sich jemand gemerkt hat",
+        "ein Passwort, das man leicht vergisst"
+      ],
+      "answer": 0,
+      "why": "*leicht* — сигнал можливості: «яке легко **можна** запам'ятати». Обов'язок підказали б строк або правило, а минулу дію передав би Partizip II."
+    },
+    {
+      "id": "gerundive-complex-attributes-7",
+      "type": "choice",
+      "q": "die Leistungen, die man anerkennen muss = die ___ Leistungen",
+      "options": [
+        "anzuerkennenden",
+        "zu anerkennenden",
+        "anerkannten",
+        "anerkennenden"
+      ],
+      "answer": 0,
+      "why": "«Які треба визнати» — *zu* всередині відокремлюваного дієслова: *anzuerkennenden*. *anerkannten* означає «вже визнані», а *anerkennenden* — «ті, що самі визнають»."
+    },
+    {
+      "id": "gerundive-complex-attributes-8",
+      "type": "choice",
+      "q": "Die nächsten zehn Jahre sind die ___ Jahre.",
+      "options": [
+        "für das Klima entscheidenden",
+        "entscheidenden für das Klima",
+        "für das Klima entscheidende",
+        "für das Klima entscheidend"
+      ],
+      "answer": 0,
+      "why": "Додаток *für das Klima* стоїть перед *entscheidend*, а слово із закінченням — останнє перед іменником. Після *die* у множині закінчення *-en*."
+    },
+    {
+      "id": "gerundive-complex-attributes-9",
+      "type": "choice",
+      "q": "„die von der in Köln ansässigen Firma entwickelte Software“: До якого слова належить перше die?",
+      "options": [
+        "Software",
+        "Firma",
+        "Köln",
+        "ansässigen"
+      ],
+      "answer": 0,
+      "why": "Перший артикль чекає на останній іменник: *die … Software*. *Firma* має власний артикль *der* після *von*, а *in Köln ansässig* — означення до *Firma*."
+    },
+    {
+      "id": "gerundive-complex-attributes-10",
+      "type": "choice",
+      "q": "„die von der in Köln ansässigen Firma entwickelte Software“: Was stimmt?",
+      "options": [
+        "Die Firma hat ihren Sitz in Köln.",
+        "Die Software muss noch entwickelt werden.",
+        "Die Software wird nur in Köln verkauft.",
+        "Die Firma ist von der Software entwickelt worden."
+      ],
+      "answer": 0,
+      "why": "*in Köln ansässig* стосується фірми: вона розташована в Кельні. *entwickelte* — Partizip II, отже, програму вже розробили; «ще треба» було б *zu entwickelnde*."
+    },
+    {
+      "id": "gerundive-complex-attributes-11",
+      "type": "choice",
+      "q": "Die Forscher beschäftigen sich mit einem schwer ___ Problem.",
+      "options": [
+        "zu lösenden",
+        "zu lösendem",
+        "zu lösendes",
+        "zu lösen"
+      ],
+      "answer": 0,
+      "why": "Після *mit* — Dativ. Відмінок уже показує *einem*, тому прикметникове закінчення *-en*: *mit einem schwer zu lösenden Problem*."
+    },
+    {
+      "id": "gerundive-complex-attributes-12",
+      "type": "choice",
+      "q": "У якому сполученні Gerundivum означає «можна», а не «треба»?",
+      "options": [
+        "ein mit bloßem Auge zu erkennender Fehler",
+        "die bis Montag zu bezahlende Rechnung",
+        "die vor der Abreise zu erledigenden Aufgaben",
+        "der bei jeder Kontrolle vorzuzeigende Ausweis"
+      ],
+      "answer": 0,
+      "why": "*mit bloßem Auge zu erkennend* — «який видно (можна побачити) неозброєним оком». Строк *bis Montag*, *vor der Abreise* і правило *bei jeder Kontrolle* вказують на обов'язок."
+    },
+    {
+      "id": "gerundive-complex-attributes-13",
+      "type": "choice",
+      "q": "Die Frist ist unbedingt einzuhalten. = Das ist eine ___ Frist.",
+      "options": [
+        "unbedingt einzuhaltende",
+        "unbedingt eingehaltene",
+        "unbedingt einhaltende",
+        "unbedingt zu einhaltende"
+      ],
+      "answer": 0,
+      "why": "*sein + zu* перетворюємо на Gerundivum: *ist einzuhalten* → *eine einzuhaltende Frist*. *eingehaltene* сказало б, що строку вже дотрималися, а *zu* не може стояти перед префіксом *ein-*."
+    },
+    {
+      "id": "gerundive-complex-attributes-14",
+      "type": "fill",
+      "q": "Das ist ein schwer zu ___ (erklären) Ergebnis.",
+      "answer": [
+        "erklärendes"
+      ],
+      "why": "*zu* + Partizip I + закінчення: *erklärend* + *-es*, бо *das Ergebnis* стоїть після *ein*. «Результат, який важко пояснити»."
+    },
+    {
+      "id": "gerundive-complex-attributes-15",
+      "type": "fill",
+      "q": "Hier ist die Liste der noch zu ___ (klären) Fragen.",
+      "answer": [
+        "klärenden"
+      ],
+      "why": "Genitiv множини після *der*: закінчення *-en*. *die noch zu klärenden Fragen* — питання, які ще треба з'ясувати."
+    },
+    {
+      "id": "gerundive-complex-attributes-16",
+      "type": "fill",
+      "q": "Er steht in riesigen Buchstaben im Titel: ein nicht zu übersehender Fehler = ein Fehler, den man gar nicht übersehen ___.",
+      "answer": [
+        "kann"
+      ],
+      "hint": "(модальне дієслово)",
+      "why": "Помилка така велика, що не помітити її **неможливо**: *nicht übersehen kann*. Gerundivum з *nicht* тут передає неможливість."
+    },
+    {
+      "id": "gerundive-complex-attributes-17",
+      "type": "fill",
+      "q": "die zu prüfenden Anträge = die Anträge, die geprüft werden ___",
+      "answer": [
+        "müssen",
+        "können",
+        "sollen"
+      ],
+      "hint": "(модальне дієслово)",
+      "why": "Без сигнальних слів можливі обидва прочитання: *müssen* (треба) або *können* (можна). Підмет *die Anträge* — множина, модальне стоїть у кінці підрядного."
+    },
+    {
+      "id": "gerundive-complex-attributes-18",
+      "type": "fill",
+      "q": "Die bis morgen ___ (ausfüllen) Formulare bekommen Sie am Empfang.",
+      "answer": [
+        "auszufüllenden"
+      ],
+      "hint": "(які треба заповнити)",
+      "why": "*ausfüllen* відокремлюване, тому *aus-zu-füllend*; після *die* у множині *-en*. *ausgefüllten* означало б, що бланки вже заповнені."
+    },
+    {
+      "id": "gerundive-complex-attributes-19",
+      "type": "fill",
+      "q": "die von der Stadt zu tragenden Kosten = die Kosten, die von der Stadt getragen ___ müssen",
+      "answer": [
+        "werden"
+      ],
+      "why": "Gerundivum має пасивний зміст, тому в підрядному стоїть Passiv із модальним: *getragen werden müssen*."
+    },
+    {
+      "id": "gerundive-complex-attributes-20",
+      "type": "fill",
+      "q": "Sie ist eine ___ ihre Erfolge stolze Sportlerin.",
+      "answer": [
+        "auf"
+      ],
+      "hint": "(прийменник)",
+      "why": "Прикметник *stolz* бере *auf* + Akkusativ. У складеному означенні цей додаток стоїть перед прикметником: *eine auf ihre Erfolge stolze Sportlerin*."
+    },
+    {
+      "id": "gerundive-complex-attributes-21",
+      "type": "fill",
+      "q": "Die Zahl der Menschen, ___ geholfen werden muss, steigt.",
+      "answer": [
+        "denen"
+      ],
+      "hint": "(відносне слово)",
+      "why": "*helfen* має Dativ, тому Gerundivum неможливе й потрібне підрядне: *denen geholfen werden muss*. *denen* — Dativ множини відносного слова."
+    },
+    {
+      "id": "gerundive-complex-attributes-22",
+      "type": "order",
+      "words": [
+        "Das ist",
+        "eine",
+        "nicht",
+        "zu unterschätzende",
+        "Gefahr"
+      ],
+      "answer": [
+        "Das ist eine nicht zu unterschätzende Gefahr"
+      ],
+      "hint": "Це небезпека, яку не можна недооцінювати.",
+      "why": "*nicht* стоїть перед *zu*, а вся група — між *eine* і *Gefahr*."
+    },
+    {
+      "id": "gerundive-complex-attributes-23",
+      "type": "order",
+      "words": [
+        "Die",
+        "vom Mieter",
+        "zu tragenden",
+        "Kosten",
+        "sind",
+        "gestiegen"
+      ],
+      "answer": [
+        "Die vom Mieter zu tragenden Kosten sind gestiegen"
+      ],
+      "hint": "Витрати, які має покривати орендар, зросли.",
+      "why": "Виконавець *vom Mieter* стоїть перед Gerundivum, а воно — прямо перед *Kosten*."
+    },
+    {
+      "id": "gerundive-complex-attributes-24",
+      "type": "order",
+      "words": [
+        "Am Telefon",
+        "war",
+        "eine",
+        "mir",
+        "völlig",
+        "unbekannte",
+        "Stimme"
+      ],
+      "answer": [
+        "Am Telefon war eine mir völlig unbekannte Stimme",
+        "Eine mir völlig unbekannte Stimme war am Telefon"
+      ],
+      "hint": "По телефону говорив зовсім незнайомий мені голос.",
+      "why": "*unbekannt* бере Dativ: *mir unbekannt*. Додаток і *völlig* стоять перед прикметником, а він — перед іменником."
+    },
+    {
+      "id": "gerundive-complex-attributes-25",
+      "type": "order",
+      "words": [
+        "Die",
+        "von der Kommission",
+        "vorzulegenden",
+        "Zahlen",
+        "fehlen"
+      ],
+      "answer": [
+        "Die von der Kommission vorzulegenden Zahlen fehlen"
+      ],
+      "hint": "Бракує даних, які має подати комісія.",
+      "why": "*vorlegen* відокремлюване: *vorzulegend*. Перед ним — виконавець з *von*, після нього — іменник."
+    }
+  ]
+}

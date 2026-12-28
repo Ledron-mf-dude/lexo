@@ -1,0 +1,300 @@
+{
+  "questions": [
+    {
+      "id": "verantwortlich-zustaendig-1",
+      "type": "choice",
+      "q": "Welches Amt ist für die Anmeldung ___?",
+      "options": [
+        "zuständig",
+        "verantwortungsvoll",
+        "verantwortungsbewusst",
+        "schuld"
+      ],
+      "answer": 0,
+      "why": "Питаємо, до якої установи звертатися: *zuständig*. *verantwortungsvoll* і *verantwortungsbewusst* описують рису, *schuld* — провину."
+    },
+    {
+      "id": "verantwortlich-zustaendig-2",
+      "type": "choice",
+      "q": "Der starke Regen war für die Schäden ___.",
+      "options": [
+        "verantwortlich",
+        "zuständig",
+        "verantwortungsbewusst",
+        "schuld"
+      ],
+      "answer": 0,
+      "why": "Дощ — причина, тому *verantwortlich*. *zuständig* буває лише той, кому щось доручено, а *schuld* потребує *an*, а не *für*."
+    },
+    {
+      "id": "verantwortlich-zustaendig-3",
+      "type": "choice",
+      "q": "Bitte wenden Sie sich an die ___ Behörde.",
+      "options": [
+        "zuständige",
+        "zuständig",
+        "zuständigen",
+        "zuständiger"
+      ],
+      "answer": 0,
+      "why": "Перед іменником прикметник має закінчення: *an die* (Akkusativ, однина) → *zuständige*. *zuständigen* було б у Dativ."
+    },
+    {
+      "id": "verantwortlich-zustaendig-4",
+      "type": "choice",
+      "q": "Lea kommt immer pünktlich und denkt an alles. Sie ist sehr ___.",
+      "options": [
+        "verantwortungsbewusst",
+        "zuständig",
+        "schuldig",
+        "haftbar"
+      ],
+      "answer": 0,
+      "why": "Риса характеру — *verantwortungsbewusst*. *zuständig* каже лише, чия це ділянка, і не має ступеня «дуже»."
+    },
+    {
+      "id": "verantwortlich-zustaendig-5",
+      "type": "choice",
+      "q": "Das ist eine ___ Aufgabe, hier darf kein Fehler passieren.",
+      "options": [
+        "verantwortungsvolle",
+        "verantwortungsbewusste",
+        "zuständige",
+        "schuldige"
+      ],
+      "answer": 0,
+      "why": "Відповідальне завдання — *verantwortungsvoll*. *verantwortungsbewusst* буває людина, а не завдання."
+    },
+    {
+      "id": "verantwortlich-zustaendig-6",
+      "type": "choice",
+      "q": "Sie ist ___ die Finanzen verantwortlich.",
+      "options": [
+        "für",
+        "über",
+        "an",
+        "auf"
+      ],
+      "answer": 0,
+      "why": "*verantwortlich für* + Akkusativ, як українське «за»."
+    },
+    {
+      "id": "verantwortlich-zustaendig-7",
+      "type": "choice",
+      "q": "Nach dem Skandal hat der Minister die Verantwortung ___.",
+      "options": [
+        "übernommen",
+        "genommen",
+        "bekommen",
+        "unternommen"
+      ],
+      "answer": 0,
+      "why": "«Взяти на себе відповідальність» — *die Verantwortung übernehmen*. Просте *nehmen* у цій сполуці не вживають."
+    },
+    {
+      "id": "verantwortlich-zustaendig-8",
+      "type": "choice",
+      "q": "Die Täter wurden zur Verantwortung ___.",
+      "options": [
+        "gezogen",
+        "genommen",
+        "gebracht",
+        "gestellt"
+      ],
+      "answer": 0,
+      "why": "«Притягти до відповідальності» — *zur Verantwortung ziehen*; дієслово тут стале."
+    },
+    {
+      "id": "verantwortlich-zustaendig-9",
+      "type": "choice",
+      "q": "Dafür bin ich nicht zuständig. Що каже мовець?",
+      "options": [
+        "Це не моя ділянка роботи.",
+        "Я в цьому не винен.",
+        "Я людина безвідповідальна.",
+        "Я цього не розумію."
+      ],
+      "answer": 0,
+      "why": "*zuständig* говорить про розподіл обов'язків: звертайтеся до іншого. Провину заперечило б *Dafür bin ich nicht verantwortlich*."
+    },
+    {
+      "id": "verantwortlich-zustaendig-10",
+      "type": "choice",
+      "q": "Wer ist für den Unfall ___, der Radfahrer oder der Autofahrer?",
+      "options": [
+        "verantwortlich",
+        "zuständig",
+        "verantwortungsvoll",
+        "verantwortungsbewusst"
+      ],
+      "answer": 0,
+      "why": "Питання про вину за шкоду — *verantwortlich*. *zuständig* за аварію може бути поліція, але не її учасник."
+    },
+    {
+      "id": "verantwortlich-zustaendig-11",
+      "type": "choice",
+      "q": "Das fällt nicht in unsere ___, bitte rufen Sie im Rathaus an.",
+      "options": [
+        "Zuständigkeit",
+        "Schuld",
+        "Antwort",
+        "Aufmerksamkeit"
+      ],
+      "answer": 0,
+      "why": "«Не в нашій компетенції» — *nicht in unsere Zuständigkeit fallen*. Українське «відповідати» підказує *Antwort*, але це відповідь на запитання."
+    },
+    {
+      "id": "verantwortlich-zustaendig-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Frau Klein ist für Visa zuständig.",
+        "Frau Klein antwortet für Visa.",
+        "Frau Klein ist an Visa zuständig.",
+        "Frau Klein ist über Visa verantwortlich."
+      ],
+      "answer": 0,
+      "why": "Посада й ділянка — *zuständig für*. *antworten für* не означає «відповідати за», а *an* й *über* тут неможливі."
+    },
+    {
+      "id": "verantwortlich-zustaendig-13",
+      "type": "fill",
+      "q": "Eltern tragen die ___ für ihre Kinder.",
+      "answer": [
+        "Verantwortung"
+      ],
+      "hint": "(відповідальність)",
+      "why": "«Нести відповідальність» — *die Verantwortung tragen*."
+    },
+    {
+      "id": "verantwortlich-zustaendig-14",
+      "type": "fill",
+      "q": "Wer ist hier ___ Rechnungen zuständig?",
+      "answer": [
+        "für"
+      ],
+      "why": "Після *zuständig* завжди *für* + Akkusativ."
+    },
+    {
+      "id": "verantwortlich-zustaendig-15",
+      "type": "fill",
+      "q": "Der Fahrer war betrunken. Er ist für den Unfall ___.",
+      "answer": [
+        "verantwortlich"
+      ],
+      "hint": "(zuständig чи verantwortlich?)",
+      "why": "Він спричинив аварію — *verantwortlich*. *zuständig* означало б, що аварія входить до його обов'язків."
+    },
+    {
+      "id": "verantwortlich-zustaendig-16",
+      "type": "fill",
+      "q": "Ich verbinde Sie mit der ___ (zuständig) Kollegin.",
+      "answer": [
+        "zuständigen"
+      ],
+      "why": "Після *mit der* — Dativ, закінчення *-en*: *mit der zuständigen Kollegin*."
+    },
+    {
+      "id": "verantwortlich-zustaendig-17",
+      "type": "fill",
+      "q": "Wer ___ (tragen) in diesem Fall die Verantwortung?",
+      "answer": [
+        "trägt"
+      ],
+      "hint": "(Präsens)",
+      "why": "*die Verantwortung tragen*; з *wer* — третя особа однини з умлаутом: *trägt*."
+    },
+    {
+      "id": "verantwortlich-zustaendig-18",
+      "type": "fill",
+      "q": "Sie hat eine sehr ___ (verantwortungsvoll) Position.",
+      "answer": [
+        "verantwortungsvolle"
+      ],
+      "why": "Про посаду — *verantwortungsvoll*; після *eine* жіночий рід має *-e*."
+    },
+    {
+      "id": "verantwortlich-zustaendig-19",
+      "type": "fill",
+      "q": "Der Konzern hat die ___ (verantwortlich, іменник у множині) entlassen.",
+      "answer": [
+        "Verantwortlichen"
+      ],
+      "why": "Прикметник став іменником, але зберіг закінчення: *die Verantwortlichen*, як *die Deutschen*."
+    },
+    {
+      "id": "verantwortlich-zustaendig-20",
+      "type": "order",
+      "words": [
+        "Dafür",
+        "bin",
+        "ich",
+        "leider",
+        "nicht",
+        "zuständig"
+      ],
+      "answer": [
+        "Dafür bin ich leider nicht zuständig",
+        "Ich bin dafür leider nicht zuständig",
+        "Ich bin leider nicht dafür zuständig",
+        "Leider bin ich dafür nicht zuständig",
+        "Leider bin ich nicht dafür zuständig"
+      ],
+      "hint": "На жаль, це не до мене.",
+      "why": "*zuständig für* → *dafür*; *zuständig* стоїть у кінці, дієслово друге."
+    },
+    {
+      "id": "verantwortlich-zustaendig-21",
+      "type": "order",
+      "words": [
+        "Wer",
+        "ist",
+        "für",
+        "diesen",
+        "Fehler",
+        "verantwortlich"
+      ],
+      "answer": [
+        "Wer ist für diesen Fehler verantwortlich",
+        "Wer ist verantwortlich für diesen Fehler"
+      ],
+      "hint": "Хто відповідає за цю помилку?",
+      "why": "Група з *für* стоїть перед *verantwortlich* або після нього."
+    },
+    {
+      "id": "verantwortlich-zustaendig-22",
+      "type": "order",
+      "words": [
+        "Welche",
+        "Abteilung",
+        "ist",
+        "für",
+        "Reklamationen",
+        "zuständig"
+      ],
+      "answer": [
+        "Welche Abteilung ist für Reklamationen zuständig",
+        "Welche Abteilung ist zuständig für Reklamationen"
+      ],
+      "hint": "Який відділ займається рекламаціями?",
+      "why": "Відділ і його ділянка — *zuständig für*; група з *für* може стояти й після прикметника."
+    },
+    {
+      "id": "verantwortlich-zustaendig-23",
+      "type": "order",
+      "words": [
+        "Niemand",
+        "will",
+        "die",
+        "Verantwortung",
+        "übernehmen"
+      ],
+      "answer": [
+        "Niemand will die Verantwortung übernehmen",
+        "Die Verantwortung will niemand übernehmen"
+      ],
+      "hint": "Ніхто не хоче брати на себе відповідальність.",
+      "why": "*die Verantwortung übernehmen*; після модального *will* інфінітив у кінці."
+    }
+  ]
+}

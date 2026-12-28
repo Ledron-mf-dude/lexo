@@ -1,0 +1,316 @@
+{
+  "questions": [
+    {
+      "id": "beachten-betrachten-1",
+      "type": "choice",
+      "q": "Bitte ___ Sie die Sicherheitshinweise!",
+      "options": [
+        "beachten",
+        "achten auf",
+        "aufpassen",
+        "achtet"
+      ],
+      "answer": 0,
+      "why": "*Beachten* має прямий додаток без прийменника: *die Hinweise beachten*. *Auf* стояло б перед додатком: *Achten Sie auf die Hinweise!*"
+    },
+    {
+      "id": "beachten-betrachten-2",
+      "type": "choice",
+      "q": "Bitte ___ Sie auf Ihre Wertsachen!",
+      "options": [
+        "achten",
+        "beachten",
+        "betrachten",
+        "beobachten"
+      ],
+      "answer": 0,
+      "why": "Прийменник *auf* має лише *achten*: «пильнуйте свої речі». Дієслова з *be-* беруть додаток без прийменника."
+    },
+    {
+      "id": "beachten-betrachten-3",
+      "type": "choice",
+      "q": "Die alte Dame sitzt mit einem Fernglas im Park und ___ stundenlang Vögel.",
+      "options": [
+        "beobachtet",
+        "beachtet",
+        "achtet auf",
+        "erachtet"
+      ],
+      "answer": 0,
+      "why": "За тим, що рухається, *beobachten*: «спостерігає за птахами». *Beachten* — «зважати», а це не заняття на кілька годин; *erachten* — «вважати»."
+    },
+    {
+      "id": "beachten-betrachten-4",
+      "type": "choice",
+      "q": "Ich betrachte seine Kritik ___ Chance.",
+      "options": [
+        "als",
+        "wie",
+        "für",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "«Розглядати як» — *betrachten als*. Українське «як» тут не *wie*; *für* поєднується з *halten*."
+    },
+    {
+      "id": "beachten-betrachten-5",
+      "type": "choice",
+      "q": "Sie ging an mir vorbei, ohne mich zu ___.",
+      "options": [
+        "beachten",
+        "achten auf",
+        "aufpassen",
+        "merken"
+      ],
+      "answer": 0,
+      "why": "«Не звернувши на мене уваги» — *ohne mich zu beachten*. *Achten auf* потребувало б *auf mich*, а «помітити» було б *bemerken*."
+    },
+    {
+      "id": "beachten-betrachten-6",
+      "type": "choice",
+      "q": "Er blieb lange vor dem Gemälde stehen und ___ es in Ruhe.",
+      "options": [
+        "betrachtete",
+        "beobachtete",
+        "achtete auf",
+        "beachtete auf"
+      ],
+      "answer": 0,
+      "why": "Картина не рухається й не змінюється, її роздивляються: *betrachten*. *Beobachten* — для руху чи змін, а *auf* перед *es* тут не стоїть."
+    },
+    {
+      "id": "beachten-betrachten-7",
+      "type": "choice",
+      "q": "„Die Ärztin wird von allen geachtet.“ Що це означає?",
+      "options": [
+        "Усі її поважають.",
+        "Усі за нею спостерігають.",
+        "Усі її пильнують.",
+        "Усі її роздивляються."
+      ],
+      "answer": 0,
+      "why": "*Achten* без *auf* означає «поважати». «Спостерігати» — *beobachten*, «роздивлятися» — *betrachten*."
+    },
+    {
+      "id": "beachten-betrachten-8",
+      "type": "choice",
+      "q": "Що означає «eine beachtliche Summe»?",
+      "options": [
+        "чимала сума",
+        "дозволена сума",
+        "невідома сума",
+        "точна сума"
+      ],
+      "answer": 0,
+      "why": "*Beachtlich* — «вартий уваги», тобто досить великий."
+    },
+    {
+      "id": "beachten-betrachten-9",
+      "type": "choice",
+      "q": "Bei näherer ___ ist das Angebot gar nicht so günstig.",
+      "options": [
+        "Betrachtung",
+        "Beachtung",
+        "Achtung",
+        "Betracht"
+      ],
+      "answer": 0,
+      "why": "Сталий вислів *bei näherer Betrachtung* — «якщо придивитися». *Beachtung* — увага, *Achtung* — повага."
+    },
+    {
+      "id": "beachten-betrachten-10",
+      "type": "choice",
+      "q": "Der Patient bleibt noch zwei Tage im Krankenhaus. Die Ärzte wollen ___, ob sich sein Zustand ändert.",
+      "options": [
+        "beobachten",
+        "beachten",
+        "achten",
+        "erachten"
+      ],
+      "answer": 0,
+      "why": "Стежать за змінами → *beobachten*. *Beachten* — зважати на щось уже відоме, *achten* — поважати."
+    },
+    {
+      "id": "beachten-betrachten-11",
+      "type": "choice",
+      "q": "Der Roman hat in der Presse viel ___ gefunden.",
+      "options": [
+        "Beachtung",
+        "Beobachtung",
+        "Betrachtung",
+        "Beachten"
+      ],
+      "answer": 0,
+      "why": "*Beachtung finden* — «привернути увагу». *Beobachtung* — спостереження, *Betrachtung* — розгляд; з *finden* у цьому значенні вони не поєднуються."
+    },
+    {
+      "id": "beachten-betrachten-12",
+      "type": "choice",
+      "q": "Seit der Operation achtet er sehr ___ gesunde Ernährung.",
+      "options": [
+        "auf",
+        "an",
+        "für",
+        "über"
+      ],
+      "answer": 0,
+      "why": "*Achten auf* + Akkusativ — «стежити, дбати»."
+    },
+    {
+      "id": "beachten-betrachten-13",
+      "type": "choice",
+      "q": "Як сказати «Дотримуйтеся правил!»?",
+      "options": [
+        "Beachten Sie die Regeln!",
+        "Beachten Sie auf die Regeln!",
+        "Beachten Sie den Regeln!",
+        "Achten Sie an die Regeln!"
+      ],
+      "answer": 0,
+      "why": "*Beachten* + Akkusativ без прийменника. З *achten* прийменник — лише *auf*, а Dativ *den Regeln* тут неможливий."
+    },
+    {
+      "id": "beachten-betrachten-14",
+      "type": "fill",
+      "q": "Achte bitte ___ die Kinder, ich bin gleich zurück.",
+      "answer": [
+        "auf"
+      ],
+      "why": "«Наглянь за дітьми» — *achten auf* + Akkusativ: українському «за» відповідає *auf*."
+    },
+    {
+      "id": "beachten-betrachten-15",
+      "type": "fill",
+      "q": "Viele betrachten ihn ___ den besten Spieler der Mannschaft.",
+      "answer": [
+        "als"
+      ],
+      "why": "*Betrachten als* — «вважати кимось». Відмінок після *als* той самий, що в *ihn*: *den besten Spieler*."
+    },
+    {
+      "id": "beachten-betrachten-16",
+      "type": "fill",
+      "q": "Die Polizei ___ das Haus drei Tage lang.",
+      "answer": [
+        "beobachtete"
+      ],
+      "hint": "(beobachten; Präteritum)",
+      "why": "*Beobachten* — слабке дієслово, основа на *-t* отримує ще *-ete*: *beobachtete*. Прийменник для «за» не потрібен."
+    },
+    {
+      "id": "beachten-betrachten-17",
+      "type": "fill",
+      "q": "Das kleine Schild am Eingang wird von den meisten gar nicht ___.",
+      "answer": [
+        "beachtet"
+      ],
+      "hint": "(beachten; Partizip II)",
+      "why": "Partizip II від *beachten* — *beachtet*, без *ge-* через префікс *be-*."
+    },
+    {
+      "id": "beachten-betrachten-18",
+      "type": "fill",
+      "q": "Sie achtet sehr auf ___ (ihr) Gesundheit.",
+      "answer": [
+        "ihre"
+      ],
+      "why": "Після *achten auf* — Akkusativ; *die Gesundheit* → *ihre Gesundheit*. *Ihrer* було б Dativ."
+    },
+    {
+      "id": "beachten-betrachten-19",
+      "type": "fill",
+      "q": "Nach den ___ der Forscher schlafen Elefanten nur wenige Stunden.",
+      "answer": [
+        "Beobachtungen"
+      ],
+      "hint": "(beobachten → іменник, множина)",
+      "why": "Іменник від *beobachten* — *die Beobachtung*, множина *Beobachtungen*. Слони живі й рухаються, тому саме це слово."
+    },
+    {
+      "id": "beachten-betrachten-20",
+      "type": "fill",
+      "q": "Wir haben ___, dass die Tiere nachts aktiver sind.",
+      "answer": [
+        "beobachtet"
+      ],
+      "hint": "(beobachten; Partizip II)",
+      "why": "*Beobachten* у дослідженні — «помітити». Partizip II без *ge-*: *beobachtet*."
+    },
+    {
+      "id": "beachten-betrachten-21",
+      "type": "order",
+      "words": [
+        "Achten",
+        "Sie",
+        "bitte",
+        "auf",
+        "Ihr",
+        "Gepäck"
+      ],
+      "answer": [
+        "Achten Sie bitte auf Ihr Gepäck",
+        "Bitte achten Sie auf Ihr Gepäck"
+      ],
+      "hint": "Пильнуйте, будь ласка, свій багаж.",
+      "why": "*Achten* стоїть перед *Sie*, *auf* — перед додатком."
+    },
+    {
+      "id": "beachten-betrachten-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "betrachte",
+        "das",
+        "als",
+        "einen",
+        "großen",
+        "Fehler"
+      ],
+      "answer": [
+        "Ich betrachte das als einen großen Fehler",
+        "Das betrachte ich als einen großen Fehler"
+      ],
+      "hint": "Я розглядаю це як велику помилку.",
+      "why": "*Als* + Akkusativ, бо додаток *das* — теж Akkusativ."
+    },
+    {
+      "id": "beachten-betrachten-23",
+      "type": "order",
+      "words": [
+        "Bitte",
+        "beachten",
+        "Sie",
+        "die",
+        "folgenden",
+        "Hinweise"
+      ],
+      "answer": [
+        "Bitte beachten Sie die folgenden Hinweise",
+        "Beachten Sie bitte die folgenden Hinweise"
+      ],
+      "hint": "Будь ласка, зважайте на такі вказівки.",
+      "why": "*Beachten* має прямий додаток, прийменника немає."
+    },
+    {
+      "id": "beachten-betrachten-24",
+      "type": "order",
+      "words": [
+        "Sie",
+        "hat",
+        "mich",
+        "den",
+        "ganzen",
+        "Abend",
+        "nicht",
+        "beachtet"
+      ],
+      "answer": [
+        "Sie hat mich den ganzen Abend nicht beachtet",
+        "Den ganzen Abend hat sie mich nicht beachtet",
+        "Mich hat sie den ganzen Abend nicht beachtet"
+      ],
+      "hint": "Вона весь вечір не звертала на мене уваги.",
+      "why": "*Mich* — Akkusativ без прийменника, *nicht* — перед Partizip II."
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "degree-reason-connectors-1",
+      "type": "choice",
+      "q": "Der Plan ist insofern sinnvoll, ___ er Kosten spart.",
+      "options": [
+        "als",
+        "weil",
+        "wenn",
+        "desto"
+      ],
+      "answer": 0,
+      "why": "До *insofern* у парі стоїть *als*: «у тому сенсі, що». *weil* назвало б просту причину й до *insofern* не пасує, *wenn* — умова, *desto* потребує вищого ступеня."
+    },
+    {
+      "id": "degree-reason-connectors-2",
+      "type": "choice",
+      "q": "Der Vergleich ist ___ schwierig, als die Daten aus verschiedenen Jahren stammen.",
+      "options": [
+        "insofern",
+        "sofern",
+        "umso",
+        "zumal"
+      ],
+      "answer": 0,
+      "why": "Звужуємо твердження до одного пункту: *insofern …, als*. *sofern* означає «якщо» й пари з *als* не має, *umso* вимагало б *schwieriger*, а *zumal* саме починає підрядне."
+    },
+    {
+      "id": "degree-reason-connectors-3",
+      "type": "choice",
+      "q": "Ein klarer Zeitplan ist umso ___, als viele Personen beteiligt sind.",
+      "options": [
+        "wichtiger",
+        "wichtig",
+        "am wichtigsten",
+        "mehr wichtig"
+      ],
+      "answer": 0,
+      "why": "Після *umso* стоїть вищий ступінь: *umso wichtiger* — «тим важливіше». Звичайна форма *wichtig* і найвищий ступінь тут неможливі, а *wichtig* утворює вищий ступінь закінченням, а не словом *mehr*."
+    },
+    {
+      "id": "degree-reason-connectors-4",
+      "type": "choice",
+      "q": "Der Rat ist insofern nützlich, als er ___.",
+      "options": [
+        "uns viel Zeit spart",
+        "spart uns viel Zeit",
+        "uns spart viel Zeit",
+        "viel Zeit uns sparen"
+      ],
+      "answer": 0,
+      "why": "*als* починає підрядне, тому відмінюване дієслово *spart* стоїть у кінці. Порядок *er spart uns* був би правильний лише в головному реченні."
+    },
+    {
+      "id": "degree-reason-connectors-5",
+      "type": "choice",
+      "q": "Wir bleiben heute zu Hause, zumal ___.",
+      "options": [
+        "es stark schneit",
+        "schneit es stark",
+        "es schneit stark",
+        "stark schneit es"
+      ],
+      "answer": 0,
+      "why": "*zumal* — сполучник підрядного («тим більше що»), дієслово стоїть у кінці: *es stark schneit*. Інші варіанти мають порядок головного речення."
+    },
+    {
+      "id": "degree-reason-connectors-6",
+      "type": "choice",
+      "q": "___ die Autobahn gesperrt ist, nehmen wir den Zug.",
+      "options": [
+        "Da",
+        "Zumal",
+        "Denn",
+        "Umso mehr"
+      ],
+      "answer": 0,
+      "why": "Підрядне з причиною стоїть першим, тому потрібне *da*. *zumal* ставлять лише після головного речення, після *denn* дієслово не стоїть у кінці, а *umso mehr* — не сполучник."
+    },
+    {
+      "id": "degree-reason-connectors-7",
+      "type": "choice",
+      "q": "Die Mieten steigen weiter. Insofern ___ mit ihrer Warnung recht.",
+      "options": [
+        "hat sie",
+        "sie hat",
+        "sie habe",
+        "dass sie hat"
+      ],
+      "answer": 0,
+      "why": "*Insofern* тут прислівник («у цьому сенсі») і займає перше місце, тому далі дієслово, а потім підмет: *hat sie recht*."
+    },
+    {
+      "id": "degree-reason-connectors-8",
+      "type": "choice",
+      "q": "Das Ergebnis überrascht mich umso ___, als alle Prognosen schlecht waren.",
+      "options": [
+        "mehr",
+        "viel",
+        "sehr",
+        "meist"
+      ],
+      "answer": 0,
+      "why": "Прикметника немає, підсилюємо дієслово *überrascht*, тому *umso mehr* — «тим більше». *viel* і *sehr* — не вищий ступінь, а *umso* потребує саме його."
+    },
+    {
+      "id": "degree-reason-connectors-9",
+      "type": "choice",
+      "q": "Es ist noch offen, inwieweit ___.",
+      "options": [
+        "die Reform wirkt",
+        "wirkt die Reform",
+        "die Reform wirken",
+        "ob die Reform wirkt"
+      ],
+      "answer": 0,
+      "why": "*inwieweit* починає непряме питання, дієслово в кінці: *die Reform wirkt*. *wirkt die Reform* — порядок прямого питання, а *ob* поруч з *inwieweit* зайве."
+    },
+    {
+      "id": "degree-reason-connectors-10",
+      "type": "choice",
+      "q": "Sie lehnte die Stelle ab, zumal das Gehalt niedrig war. Що це означає?",
+      "options": [
+        "Були й інші причини, а низька платня їх підсилила.",
+        "Вона відмовилася, хоча платня була низька.",
+        "Вона відмовилася б, якби платня була низька.",
+        "Вона відмовилася, і тому платня стала низькою."
+      ],
+      "answer": 0,
+      "why": "*zumal* — «тим більше що»: додає ще одну вагому причину до рішення. Допуст («хоча») передало б *obwohl*, умову — *wenn*, наслідок — *sodass*."
+    },
+    {
+      "id": "degree-reason-connectors-11",
+      "type": "choice",
+      "q": "Seine Kritik ist insofern berechtigt, als genaue Zahlen fehlen. Що каже автор?",
+      "options": [
+        "Критика слушна в одному пункті: бракує точних цифр.",
+        "Критика слушна, лише якщо цифр бракуватиме.",
+        "Критика слушніша, ніж точні цифри.",
+        "Критика була слушна, коли бракувало цифр."
+      ],
+      "answer": 0,
+      "why": "*insofern …, als* звужує згоду до одного пункту. Це не умова (*sofern*), не порівняння й не час, хоча *als* в інших реченнях буває «ніж» і «коли»."
+    },
+    {
+      "id": "degree-reason-connectors-12",
+      "type": "choice",
+      "q": "___ alle einverstanden sind, können wir jetzt abstimmen.",
+      "options": [
+        "Sofern",
+        "Zumal",
+        "Umso",
+        "Inwieweit"
+      ],
+      "answer": 0,
+      "why": "Тут умова: «якщо всі згодні» — *sofern*. *zumal* не може стояти на початку, *umso* потребує вищого ступеня, а *inwieweit* починає питання «наскільки»."
+    },
+    {
+      "id": "degree-reason-connectors-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Die Lage ist umso ernster, als das Geld fehlt.",
+        "Die Lage ist umso ernst, als das Geld fehlt.",
+        "Die Lage ist umso ernster, als fehlt das Geld.",
+        "Die Lage ist umso mehr ernst, das Geld als fehlt."
+      ],
+      "answer": 0,
+      "why": "Потрібні дві речі: вищий ступінь після *umso* (*ernster*) і дієслово в кінці після *als* (*fehlt*). В інших реченнях порушено одне або друге."
+    },
+    {
+      "id": "degree-reason-connectors-14",
+      "type": "fill",
+      "q": "Die Studie ist insofern neu, ___ sie auch Kinder einbezieht.",
+      "answer": [
+        "als"
+      ],
+      "hint": "(у тому сенсі, що)",
+      "why": "У парі з *insofern* стоїть *als*; дієслово *einbezieht* — у кінці."
+    },
+    {
+      "id": "degree-reason-connectors-15",
+      "type": "fill",
+      "q": "Der Erfolg ist umso ___ (erstaunlich), als das Team kaum Geld hatte.",
+      "answer": [
+        "erstaunlicher"
+      ],
+      "why": "Після *umso* — вищий ступінь: *erstaunlicher*. «Тим дивовижніший, що команда майже не мала грошей.»"
+    },
+    {
+      "id": "degree-reason-connectors-16",
+      "type": "fill",
+      "q": "Wir fahren mit der Bahn, ___ das Benzin so teuer ist.",
+      "answer": [
+        "zumal",
+        "zumal da"
+      ],
+      "hint": "(тим більше що)",
+      "why": "«Тим більше що» — *zumal*; дієслово *ist* у кінці. Інколи пишуть і *zumal da*."
+    },
+    {
+      "id": "degree-reason-connectors-17",
+      "type": "fill",
+      "q": "Eine schnelle Antwort ist umso wichtiger, ___ die Frist morgen endet.",
+      "answer": [
+        "als",
+        "da",
+        "weil"
+      ],
+      "hint": "(причина)",
+      "why": "Після *umso* + вищий ступінь причину додають через *als*, *da* або *weil*. Усі три правильні, *als* найбільш письмове."
+    },
+    {
+      "id": "degree-reason-connectors-18",
+      "type": "fill",
+      "q": "Du hast schon gebucht? ___ besser!",
+      "answer": [
+        "Umso",
+        "Desto"
+      ],
+      "hint": "(тим)",
+      "why": "«Тим краще!» — *Umso besser!*, так само *Desto besser!* Причину вже названо, тому підрядне не потрібне."
+    },
+    {
+      "id": "degree-reason-connectors-19",
+      "type": "fill",
+      "q": "Ich nehme den Bus, zumal mein Auto noch in der Werkstatt ___ (sein).",
+      "answer": [
+        "ist"
+      ],
+      "why": "Після *zumal* дієслово стоїть у кінці підрядного: *zumal mein Auto … ist*."
+    },
+    {
+      "id": "degree-reason-connectors-20",
+      "type": "fill",
+      "q": "Der Bericht ist ___ hilfreich, als er alle Fehler offen nennt.",
+      "answer": [
+        "insofern",
+        "insoweit"
+      ],
+      "hint": "(у тому сенсі)",
+      "why": "Перед *als* зі значенням «у тому сенсі, що» стоїть *insofern*, рідше *insoweit*. *sofern* означало б «якщо»."
+    },
+    {
+      "id": "degree-reason-connectors-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "umso",
+        "wichtiger",
+        "als",
+        "die",
+        "Zeit",
+        "drängt"
+      ],
+      "answer": [
+        "Das ist umso wichtiger, als die Zeit drängt"
+      ],
+      "hint": "Це тим важливіше, що час підганяє.",
+      "why": "*umso* стоїть перед вищим ступенем *wichtiger*, а дієслово *drängt* — у кінці після *als*."
+    },
+    {
+      "id": "degree-reason-connectors-22",
+      "type": "order",
+      "words": [
+        "Wir",
+        "warten",
+        "noch",
+        "zumal",
+        "es",
+        "sehr",
+        "früh",
+        "ist"
+      ],
+      "answer": [
+        "Wir warten noch, zumal es sehr früh ist"
+      ],
+      "hint": "Ми ще почекаємо, тим більше що дуже рано.",
+      "why": "Підрядне з *zumal* стоїть лише після головного, його дієслово *ist* — у кінці."
+    },
+    {
+      "id": "degree-reason-connectors-23",
+      "type": "order",
+      "words": [
+        "Können",
+        "Sie",
+        "erklären",
+        "inwiefern",
+        "sich",
+        "die",
+        "Modelle",
+        "unterscheiden"
+      ],
+      "answer": [
+        "Können Sie erklären, inwiefern sich die Modelle unterscheiden",
+        "Können Sie erklären, inwiefern die Modelle sich unterscheiden"
+      ],
+      "hint": "Чи можете Ви пояснити, у якому сенсі моделі різняться?",
+      "why": "У непрямому питанні дієслово *unterscheiden* стоїть у кінці. *sich* може йти перед підметом-іменником або після нього."
+    },
+    {
+      "id": "degree-reason-connectors-24",
+      "type": "order",
+      "words": [
+        "Insofern",
+        "hat",
+        "sie",
+        "mit",
+        "ihrer",
+        "Kritik",
+        "recht"
+      ],
+      "answer": [
+        "Insofern hat sie mit ihrer Kritik recht"
+      ],
+      "hint": "У цьому сенсі її критика слушна. (Почніть з *Insofern*.)",
+      "why": "Прислівник *insofern* займає перше місце, далі дієслово *hat* і підмет *sie*."
+    }
+  ]
+}

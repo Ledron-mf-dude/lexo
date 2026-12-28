@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "concession-written-1",
+      "type": "choice",
+      "q": "Die Kosten sind gestiegen, gleichwohl ___ am Plan fest.",
+      "options": [
+        "hält die Stadt",
+        "die Stadt hält",
+        "die Stadt halten",
+        "dass die Stadt hält"
+      ],
+      "answer": 0,
+      "why": "*gleichwohl* — прислівник на першому місці, тому далі дієслово, а потім підмет: *hält die Stadt*. Порядок *die Stadt hält* дав би два члени перед дієсловом."
+    },
+    {
+      "id": "concession-written-2",
+      "type": "choice",
+      "q": "___ die Ergebnisse vorläufig sind, zeigen sie einen klaren Trend.",
+      "options": [
+        "Wenngleich",
+        "Gleichwohl",
+        "Indes",
+        "Nichtsdestoweniger"
+      ],
+      "answer": 0,
+      "why": "*sind* стоїть у кінці, отже, це підрядне, і потрібен сполучник *wenngleich* («хоча»). Решта слів — прислівники, після них дієслово йшло б одразу."
+    },
+    {
+      "id": "concession-written-3",
+      "type": "choice",
+      "q": "Wenngleich der Vorschlag teuer ist, ___.",
+      "options": [
+        "überzeugt er die meisten",
+        "aber er überzeugt die meisten",
+        "er die meisten überzeugt",
+        "aber überzeugt er die meisten"
+      ],
+      "answer": 0,
+      "why": "Після підрядного з *wenngleich* головне починається з дієслова: *überzeugt er*. *aber* зайве, бо допуст уже виражено."
+    },
+    {
+      "id": "concession-written-4",
+      "type": "choice",
+      "q": "Bei ___ Kritik darf man die Erfolge nicht vergessen.",
+      "options": [
+        "aller",
+        "alle",
+        "allem",
+        "allen"
+      ],
+      "answer": 0,
+      "why": "*bei* вимагає Dativ, *die Kritik* — жіночий рід: *bei aller Kritik*. *allem* — для чоловічого й середнього роду, *allen* — для множини."
+    },
+    {
+      "id": "concession-written-5",
+      "type": "choice",
+      "q": "Bei ___ Respekt: Das kann ich nicht unterschreiben.",
+      "options": [
+        "allem",
+        "aller",
+        "allen",
+        "alles"
+      ],
+      "answer": 0,
+      "why": "*der Respekt* у Dativ — *allem Respekt*: «за всієї поваги». *aller* було б для жіночого роду, *allen* — для множини, *alles* — не Dativ."
+    },
+    {
+      "id": "concession-written-6",
+      "type": "choice",
+      "q": "___ das auch klingt, es fehlen Beweise.",
+      "options": [
+        "So überzeugend",
+        "So",
+        "Überzeugend so",
+        "So sehr überzeugend"
+      ],
+      "answer": 0,
+      "why": "Прикметник стоїть одразу після *so*: *so überzeugend das auch klingt*. *so sehr* беруть до дієслова (*so sehr ich mich bemühe*), а не до прикметника."
+    },
+    {
+      "id": "concession-written-7",
+      "type": "choice",
+      "q": "Das ist ein guter, wenngleich ___ Vorschlag.",
+      "options": [
+        "teurer",
+        "teuer",
+        "teure",
+        "teuren"
+      ],
+      "answer": 0,
+      "why": "У вставці прикметник має те саме закінчення, що й перший: *ein guter, wenngleich teurer Vorschlag*. Без закінчення *teuer* стояло б лише після *sein*."
+    },
+    {
+      "id": "concession-written-8",
+      "type": "choice",
+      "q": "Das Geld ist knapp, ___ geht die Arbeit weiter.",
+      "options": [
+        "nichtsdestoweniger",
+        "wenngleich",
+        "obwohl",
+        "obschon"
+      ],
+      "answer": 0,
+      "why": "Далі одразу дієслово *geht*, отже, потрібен прислівник: *nichtsdestoweniger* («проте»). *wenngleich, obwohl, obschon* відправили б дієслово в кінець."
+    },
+    {
+      "id": "concession-written-9",
+      "type": "choice",
+      "q": "Die Regierung verspricht Hilfe. Viele Betroffene ___ warten noch immer.",
+      "options": [
+        "indes",
+        "wenngleich",
+        "obschon",
+        "so"
+      ],
+      "answer": 0,
+      "why": "*indes* («однак») може стояти одразу після слова, яке протиставляємо. *wenngleich* і *obschon* — сполучники підрядного, а *so* тут нічого не протиставляє."
+    },
+    {
+      "id": "concession-written-10",
+      "type": "choice",
+      "q": "Die Idee ist gut. Freilich ___ viel Zeit.",
+      "options": [
+        "kostet sie",
+        "sie kostet",
+        "sie kosten",
+        "kosten sie"
+      ],
+      "answer": 0,
+      "why": "*freilich* («щоправда») займає перше місце, далі дієслово й підмет. *die Idee* — однина, тому *kostet sie*."
+    },
+    {
+      "id": "concession-written-11",
+      "type": "choice",
+      "q": "Es regnete stark. Dessen ___ wurde im Garten gefeiert.",
+      "options": [
+        "ungeachtet",
+        "trotz",
+        "obschon",
+        "trotzdem"
+      ],
+      "answer": 0,
+      "why": "Готовий вислів — *dessen ungeachtet* («незважаючи на це»). *trotz* стоїть перед своїм словом (*trotz dessen*), *trotzdem* уживають саме, без *dessen*."
+    },
+    {
+      "id": "concession-written-12",
+      "type": "choice",
+      "q": "Mag der Weg auch lang sein, er lohnt sich. Що це означає?",
+      "options": [
+        "Дорога, може, й довга, але вона того варта.",
+        "Дорога мусить бути довгою, щоб бути вартою.",
+        "Якщо дорога коротка, вона не варта.",
+        "Мені подобається довга дорога, вона того варта."
+      ],
+      "answer": 0,
+      "why": "*mag … auch* — книжний допуст: «хай дорога й довга». Тут *mag* не означає ні «подобається», ні «мусить»."
+    },
+    {
+      "id": "concession-written-13",
+      "type": "choice",
+      "q": "Після якого слова дієслово підрядного стоїть у кінці?",
+      "options": [
+        "obschon",
+        "gleichwohl",
+        "nichtsdestotrotz",
+        "freilich"
+      ],
+      "answer": 0,
+      "why": "*obschon* — сполучник, як *obwohl*: дієслово в кінці. *gleichwohl, nichtsdestotrotz* і *freilich* — прислівники, після них дієслово йде одразу."
+    },
+    {
+      "id": "concession-written-14",
+      "type": "fill",
+      "q": "Wenngleich der Weg weit ___ (sein), lohnt sich die Reise.",
+      "answer": [
+        "ist"
+      ],
+      "hint": "(теперішній час)",
+      "why": "*wenngleich* працює як *obwohl*: дієслово *ist* стоїть у кінці підрядного."
+    },
+    {
+      "id": "concession-written-15",
+      "type": "fill",
+      "q": "Bei allen ___ (der Vorteil, Plural) des Plans bleiben Zweifel.",
+      "answer": [
+        "Vorteilen"
+      ],
+      "why": "*bei* + Dativ множини: *allen Vorteilen*. Іменник отримує *-n*."
+    },
+    {
+      "id": "concession-written-16",
+      "type": "fill",
+      "q": "So ___ (sehr чи viel?) ich mich auch bemühe, ich verstehe diesen Satz nicht.",
+      "answer": [
+        "sehr"
+      ],
+      "why": "Міру дії *sich bemühen* передає *so sehr … auch*: «хоч як я стараюся». *so viel* говорило б про кількість."
+    },
+    {
+      "id": "concession-written-17",
+      "type": "fill",
+      "q": "So seltsam das ___ klingt, es ist wahr.",
+      "answer": [
+        "auch",
+        "auch immer"
+      ],
+      "hint": "(хоч би як)",
+      "why": "Конструкція *so* + прикметник … *auch*: «хоч як дивно це звучить». Дієслово *klingt* у кінці."
+    },
+    {
+      "id": "concession-written-18",
+      "type": "fill",
+      "q": "Er kam mit einem guten, wenngleich ___ (teuer) Vorschlag.",
+      "answer": [
+        "teuren"
+      ],
+      "why": "Обидва прикметники мають однакове закінчення. Після *mit einem* це *-en*: *guten — teuren*. Зверніть увагу, що *teuer* втрачає *e*."
+    },
+    {
+      "id": "concession-written-19",
+      "type": "fill",
+      "q": "Bei ___ (all-) Verständnis für Ihre Lage müssen wir ablehnen.",
+      "answer": [
+        "allem"
+      ],
+      "why": "*das Verständnis* у Dativ: *bei allem Verständnis* — «за всього розуміння»."
+    },
+    {
+      "id": "concession-written-20",
+      "type": "fill",
+      "q": "Die Methode ist umstritten, ___ sie oft gute Ergebnisse liefert.",
+      "answer": [
+        "wenngleich",
+        "obwohl",
+        "obgleich",
+        "obschon",
+        "obzwar",
+        "wiewohl",
+        "auch wenn"
+      ],
+      "hint": "(хоча)",
+      "why": "*liefert* стоїть у кінці, тому потрібен сполучник підрядного: книжне *wenngleich* або нейтральне *obwohl*. *gleichwohl* сюди не підходить."
+    },
+    {
+      "id": "concession-written-21",
+      "type": "order",
+      "words": [
+        "So",
+        "teuer",
+        "das",
+        "auch",
+        "ist",
+        "es",
+        "lohnt",
+        "sich"
+      ],
+      "answer": [
+        "So teuer das auch ist, es lohnt sich",
+        "Es lohnt sich, so teuer das auch ist"
+      ],
+      "hint": "Хоч як це дорого, воно того варте.",
+      "why": "*teuer* стоїть одразу після *so*, *ist* — у кінці. Головне речення має звичайний порядок: *es lohnt sich*."
+    },
+    {
+      "id": "concession-written-22",
+      "type": "order",
+      "words": [
+        "Das",
+        "Team",
+        "ist",
+        "klein",
+        "gleichwohl",
+        "arbeitet",
+        "es",
+        "sehr",
+        "schnell"
+      ],
+      "answer": [
+        "Das Team ist klein, gleichwohl arbeitet es sehr schnell"
+      ],
+      "hint": "Команда маленька, проте працює дуже швидко. (Друге речення почніть з *gleichwohl*.)",
+      "why": "Після *gleichwohl* одразу дієслово *arbeitet*, потім підмет *es*."
+    },
+    {
+      "id": "concession-written-23",
+      "type": "order",
+      "words": [
+        "Bei",
+        "allem",
+        "Respekt",
+        "muss",
+        "ich",
+        "Ihnen",
+        "widersprechen"
+      ],
+      "answer": [
+        "Bei allem Respekt muss ich Ihnen widersprechen",
+        "Ich muss Ihnen bei allem Respekt widersprechen"
+      ],
+      "hint": "За всієї поваги мушу Вам заперечити.",
+      "why": "*bei allem Respekt* займає перше місце, далі дієслово *muss*, інфінітив у кінці."
+    },
+    {
+      "id": "concession-written-24",
+      "type": "order",
+      "words": [
+        "Wenngleich",
+        "er",
+        "müde",
+        "war",
+        "blieb",
+        "er",
+        "bis",
+        "zum",
+        "Schluss"
+      ],
+      "answer": [
+        "Wenngleich er müde war, blieb er bis zum Schluss",
+        "Er blieb bis zum Schluss, wenngleich er müde war"
+      ],
+      "hint": "Хоча він був утомлений, він залишився до кінця.",
+      "why": "У підрядному з *wenngleich* дієслово *war* стоїть у кінці. Якщо воно перше, головне починається з *blieb*."
+    }
+  ]
+}

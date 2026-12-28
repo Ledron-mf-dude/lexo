@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "negation-scope-1",
+      "type": "choice",
+      "q": "Як сказати «Ніхто нічого не сказав»?",
+      "options": [
+        "Niemand hat etwas gesagt.",
+        "Niemand hat nichts gesagt.",
+        "Niemand hat nicht etwas gesagt.",
+        "Jemand hat nichts gesagt."
+      ],
+      "answer": 0,
+      "why": "Одного заперечного слова досить: *niemand*, далі *etwas*. З *nichts* вийшло б «кожен щось сказав», а *Jemand hat nichts gesagt* — про одну людину, яка промовчала."
+    },
+    {
+      "id": "negation-scope-2",
+      "type": "choice",
+      "q": "Der Zaun soll verhindern, dass Kinder auf die Straße ___.",
+      "options": [
+        "laufen",
+        "nicht laufen",
+        "nie laufen",
+        "kaum laufen"
+      ],
+      "answer": 0,
+      "why": "*Verhindern* уже містить заперечення: «не дати вибігти». З *nicht* паркан мав би заважати дітям лишатися в безпеці."
+    },
+    {
+      "id": "negation-scope-3",
+      "type": "choice",
+      "q": "Sie hilft nicht, weil sie Geld will, ___ weil sie die Leute mag.",
+      "options": [
+        "sondern",
+        "aber",
+        "denn",
+        "doch"
+      ],
+      "answer": 0,
+      "why": "Заперечуємо причину й називаємо справжню: *nicht, weil …, sondern weil …*. *Aber* і *doch* після такого заперечення не виправляють сказаного."
+    },
+    {
+      "id": "negation-scope-4",
+      "type": "choice",
+      "q": "„Er kam nicht, weil er musste, sondern weil er neugierig war.“ Що ми знаємо?",
+      "options": [
+        "Він прийшов, бо йому було цікаво.",
+        "Він не прийшов, бо мусив працювати.",
+        "Він не прийшов, бо був надто цікавий.",
+        "Він прийшов, бо був змушений."
+      ],
+      "answer": 0,
+      "why": "*Nicht* заперечує лише причину «бо мусив», а не прихід. Справжня причина стоїть після *sondern*."
+    },
+    {
+      "id": "negation-scope-5",
+      "type": "choice",
+      "q": "„Das ist nicht unwichtig.“ Що це означає?",
+      "options": [
+        "Це досить важливо.",
+        "Це зовсім неважливо.",
+        "Це найважливіше.",
+        "Невідомо, чи це важливо."
+      ],
+      "answer": 0,
+      "why": "*Nicht* + *un-* — два заперечення, разом вони дають обережне «так». Це слабше, ніж *sehr wichtig*."
+    },
+    {
+      "id": "negation-scope-6",
+      "type": "choice",
+      "q": "Die Prüfung war alles ___ leicht. Fast alle sind durchgefallen.",
+      "options": [
+        "andere als",
+        "andere wie",
+        "anderes als",
+        "anders wie"
+      ],
+      "answer": 0,
+      "why": "Сталий вислів *alles andere als* — «геть не». Після *andere* стоїть *als*, а *anderes* після *alles* не вживають."
+    },
+    {
+      "id": "negation-scope-7",
+      "type": "choice",
+      "q": "Ich glaube ihm nicht. Ich bezweifle, dass er ___.",
+      "options": [
+        "die Wahrheit sagt",
+        "nicht die Wahrheit sagt",
+        "nie die Wahrheit sagt",
+        "keine Wahrheit sagt"
+      ],
+      "answer": 0,
+      "why": "*Bezweifeln* — «сумніватися, що так»: заперечення вже всередині. З *nicht* чи *nie* вийшло б, що мовець йому якраз вірить."
+    },
+    {
+      "id": "negation-scope-8",
+      "type": "choice",
+      "q": "Sie verließ das Haus so leise, dass keiner wach wurde. Sie ging, ohne dass ___ es hörte.",
+      "options": [
+        "jemand",
+        "niemand",
+        "keiner",
+        "nicht jemand"
+      ],
+      "answer": 0,
+      "why": "*Ohne dass* уже заперечне, тому українське «ніхто» — це *jemand*. З *niemand* вийшло б, що хтось таки почув."
+    },
+    {
+      "id": "negation-scope-9",
+      "type": "choice",
+      "q": "„Ich glaube nicht, dass sie kommt.“ Яке речення найближче за змістом?",
+      "options": [
+        "Ich glaube, dass sie nicht kommt.",
+        "Ich weiß, dass sie nicht kommt.",
+        "Ich glaube nicht, dass sie nicht kommt.",
+        "Ich weiß nicht, wann sie kommt."
+      ],
+      "answer": 0,
+      "why": "Після *glauben* заперечення охоче переходить у головне речення, хоч стосується підрядного. *Ich weiß* означало б певність."
+    },
+    {
+      "id": "negation-scope-10",
+      "type": "choice",
+      "q": "Das ist keineswegs ___ Zufall.",
+      "options": [
+        "ein",
+        "kein",
+        "nicht",
+        "nie"
+      ],
+      "answer": 0,
+      "why": "*Keineswegs* уже заперечує, тому далі *ein*. *Keineswegs kein* дало б подвійне заперечення."
+    },
+    {
+      "id": "negation-scope-11",
+      "type": "choice",
+      "q": "У якому реченні друге nicht можна прибрати, і зміст не зміниться?",
+      "options": [
+        "Ich unterschreibe nicht, bevor ich nicht alles gelesen habe.",
+        "Ich verstehe nicht, warum du nicht anrufst.",
+        "Ich glaube nicht, dass er nicht kommt.",
+        "Wer nicht fragt, darf sich nicht wundern."
+      ],
+      "answer": 0,
+      "why": "Після заперечного головного речення *nicht* із *bevor* можливе, але не обов'язкове. В інших реченнях без другого *nicht* зміст стає іншим."
+    },
+    {
+      "id": "negation-scope-12",
+      "type": "choice",
+      "q": "Das Gerät darf ___ nass werden, sonst geht es sofort kaputt.",
+      "options": [
+        "keinesfalls",
+        "keinesfalls nicht",
+        "nie nicht",
+        "kein"
+      ],
+      "answer": 0,
+      "why": "*Keinesfalls* — «у жодному разі», сильна заборона. Друге *nicht* зайве, а *kein* потребує іменника."
+    },
+    {
+      "id": "negation-scope-13",
+      "type": "choice",
+      "q": "„Er ist in der Branche kein Unbekannter.“ Що це означає?",
+      "options": [
+        "Його там добре знають.",
+        "Його там ніхто не знає.",
+        "Він там новачок.",
+        "Він там нікого не знає."
+      ],
+      "answer": 0,
+      "why": "*Kein* + *Unbekannter* — «не невідомий», тобто відомий. Стриманий спосіб сказати «його знають»."
+    },
+    {
+      "id": "negation-scope-14",
+      "type": "fill",
+      "q": "Niemand hat mir ___ davon gesagt.",
+      "answer": [
+        "etwas",
+        "was"
+      ],
+      "hint": "(укр. «нічого»)",
+      "why": "*Niemand* уже заперечує, тому «нічого» — це *etwas* (розмовне *was*). *Nichts* перевернуло б зміст."
+    },
+    {
+      "id": "negation-scope-15",
+      "type": "fill",
+      "q": "Das ist keineswegs ___ Fehler.",
+      "answer": [
+        "ein"
+      ],
+      "hint": "(der Fehler; неозначений артикль)",
+      "why": "Після *keineswegs* — звичайний артикль *ein*, бо заперечення вже є."
+    },
+    {
+      "id": "negation-scope-16",
+      "type": "fill",
+      "q": "Nicht der Preis ist das Problem, ___ die Qualität.",
+      "answer": [
+        "sondern"
+      ],
+      "why": "Заперечили одне й виправили на інше: *nicht … sondern*. *Aber* тут не підходить."
+    },
+    {
+      "id": "negation-scope-17",
+      "type": "fill",
+      "q": "Die Reise war alles andere ___ erholsam.",
+      "answer": [
+        "als"
+      ],
+      "why": "*Alles andere als* — «геть не відпочинок». Після *andere* в стандартній мові стоїть *als*, а не *wie*."
+    },
+    {
+      "id": "negation-scope-18",
+      "type": "fill",
+      "q": "Er ist nicht ___ Grund so vorsichtig: Er wurde schon zweimal betrogen.",
+      "answer": [
+        "ohne"
+      ],
+      "hint": "(без)",
+      "why": "*Nicht ohne Grund* — «недарма»: два заперечення дають обережне «так»."
+    },
+    {
+      "id": "negation-scope-19",
+      "type": "fill",
+      "q": "Durch gute Planung lässt sich vermeiden, ___ neue Fehler entstehen.",
+      "answer": [
+        "dass"
+      ],
+      "why": "*Vermeiden, dass …* — без *nicht*: заперечення вже в самому дієслові."
+    },
+    {
+      "id": "negation-scope-20",
+      "type": "fill",
+      "q": "Er verließ den Saal, ohne dass ihn ___ sah.",
+      "answer": [
+        "jemand",
+        "irgendjemand",
+        "irgendwer",
+        "einer"
+      ],
+      "hint": "(укр. «ніхто»)",
+      "why": "Після *ohne dass* «ніхто не» перетворюється на *jemand*: друге заперечення зайве."
+    },
+    {
+      "id": "negation-scope-21",
+      "type": "fill",
+      "q": "Er kam nicht etwa, weil er Hunger hatte, sondern ___ er mit uns reden wollte.",
+      "answer": [
+        "weil"
+      ],
+      "hint": "(бо)",
+      "why": "Обидві частини називають причину: *nicht etwa, weil …, sondern weil …*. Дієслово *wollte* у кінці показує, що це підрядне."
+    },
+    {
+      "id": "negation-scope-22",
+      "type": "order",
+      "words": [
+        "Niemand",
+        "hat",
+        "mir",
+        "etwas",
+        "davon",
+        "gesagt"
+      ],
+      "answer": [
+        "Niemand hat mir etwas davon gesagt",
+        "Niemand hat mir davon etwas gesagt",
+        "Davon hat mir niemand etwas gesagt",
+        "Mir hat niemand etwas davon gesagt",
+        "Mir hat niemand davon etwas gesagt"
+      ],
+      "hint": "Ніхто мені нічого про це не сказав.",
+      "why": "Заперечне слово лише одне — *niemand*; *mir* і *etwas* стоять у звичайній формі."
+    },
+    {
+      "id": "negation-scope-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "glaube",
+        "nicht",
+        "dass",
+        "er",
+        "recht",
+        "hat"
+      ],
+      "answer": [
+        "Ich glaube nicht, dass er recht hat",
+        "Dass er recht hat, glaube ich nicht"
+      ],
+      "hint": "Я не думаю, що він має рацію.",
+      "why": "*Nicht* стоїть у головному реченні, після *dass* дієслово в кінці."
+    },
+    {
+      "id": "negation-scope-24",
+      "type": "order",
+      "words": [
+        "Er",
+        "fragt",
+        "nicht",
+        "weil er",
+        "neugierig ist",
+        "sondern",
+        "weil er",
+        "helfen will"
+      ],
+      "answer": [
+        "Er fragt nicht, weil er neugierig ist, sondern weil er helfen will"
+      ],
+      "hint": "Він питає не тому, що цікавий, а тому, що хоче допомогти.",
+      "why": "Спершу заперечена причина, після *sondern* — справжня."
+    },
+    {
+      "id": "negation-scope-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "keineswegs",
+        "ein",
+        "Einzelfall"
+      ],
+      "answer": [
+        "Das ist keineswegs ein Einzelfall",
+        "Ein Einzelfall ist das keineswegs"
+      ],
+      "hint": "Це аж ніяк не поодинокий випадок.",
+      "why": "*Keineswegs* стоїть перед тим, що заперечує; далі *ein*, а не *kein*."
+    }
+  ]
+}

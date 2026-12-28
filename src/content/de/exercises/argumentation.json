@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "argumentation-1",
+      "type": "choice",
+      "q": "Meiner Meinung nach ___.",
+      "options": [
+        "sind die Mieten zu hoch",
+        "dass die Mieten zu hoch sind",
+        "die Mieten sind zu hoch",
+        "die Mieten zu hoch sind"
+      ],
+      "answer": 0,
+      "why": "*Meiner Meinung nach* — лише обставина на першому місці, далі одразу дієслово. *dass* потребує головного речення: *Ich bin der Meinung, dass …*"
+    },
+    {
+      "id": "argumentation-2",
+      "type": "choice",
+      "q": "___ spricht, dass andere Städte damit gute Erfahrungen gemacht haben.",
+      "options": [
+        "Dafür",
+        "Davor",
+        "Daran",
+        "Darin"
+      ],
+      "answer": 0,
+      "why": "Аргумент «за» — *sprechen für*, перед *dass* воно стає *dafür*. Решта da-слів не належать до цього звороту."
+    },
+    {
+      "id": "argumentation-3",
+      "type": "choice",
+      "q": "Daraus ___, dass wir handeln müssen.",
+      "options": [
+        "folgt",
+        "folgt sich",
+        "folgen",
+        "ergibt"
+      ],
+      "answer": 0,
+      "why": "*Daraus folgt, dass …* — без *sich* і в однині, бо підмет — ціле речення. *ergibt* потребувало б *sich*."
+    },
+    {
+      "id": "argumentation-4",
+      "type": "choice",
+      "q": "Daraus ergibt ___, dass die Kosten weiter steigen.",
+      "options": [
+        "sich",
+        "es",
+        "ihm",
+        "uns"
+      ],
+      "answer": 0,
+      "why": "«З цього випливає» — *sich ergeben aus*: *daraus ergibt sich*. Без *sich* обходиться *folgen*."
+    },
+    {
+      "id": "argumentation-5",
+      "type": "choice",
+      "q": "___ ist entgegenzuhalten, dass die Preise längst sinken.",
+      "options": [
+        "Dem",
+        "Das",
+        "Den",
+        "Der"
+      ],
+      "answer": 0,
+      "why": "*einer Sache etwas entgegenhalten* — Dativ: *dem*, тобто щойно названому аргументу. *Das* — Nominativ або Akkusativ."
+    },
+    {
+      "id": "argumentation-6",
+      "type": "choice",
+      "q": "Zwar ist der Umbau teuer, ___ er lohnt sich langfristig.",
+      "options": [
+        "aber",
+        "obwohl",
+        "trotzdem",
+        "dennoch"
+      ],
+      "answer": 0,
+      "why": "*zwar* чекає на *aber*; після нього порядок звичайний: *er lohnt sich*. Після *trotzdem* і *dennoch* було б *lohnt er sich*, а *obwohl* відправило б дієслово в кінець."
+    },
+    {
+      "id": "argumentation-7",
+      "type": "choice",
+      "q": "Ich vertrete ___, dass Museen kostenlos sein sollten.",
+      "options": [
+        "die Auffassung",
+        "der Auffassung",
+        "zur Auffassung",
+        "auf die Auffassung"
+      ],
+      "answer": 0,
+      "why": "*vertreten* + Akkusativ: *die Auffassung*. *der Auffassung* стоїть після *sein*: *Ich bin der Auffassung*."
+    },
+    {
+      "id": "argumentation-8",
+      "type": "choice",
+      "q": "Ich bin ___, dass Museen kostenlos sein sollten.",
+      "options": [
+        "der Auffassung",
+        "die Auffassung",
+        "in der Auffassung",
+        "an der Auffassung"
+      ],
+      "answer": 0,
+      "why": "*der Auffassung sein* — сталий Genitiv без прийменника, як *der Meinung sein*. *die Auffassung* пасує до *vertreten*."
+    },
+    {
+      "id": "argumentation-9",
+      "type": "choice",
+      "q": "Dies zeigt sich ___, dass immer mehr Läden schließen.",
+      "options": [
+        "daran",
+        "darauf",
+        "dafür",
+        "damit"
+      ],
+      "answer": 0,
+      "why": "«Це видно з того, що» — *sich zeigen an*, перед реченням *daran, dass*; правильне й *darin, dass*, але його тут немає. Інші da-слова тут не керовані дієсловом."
+    },
+    {
+      "id": "argumentation-10",
+      "type": "choice",
+      "q": "Dieses Argument ___ zu kurz.",
+      "options": [
+        "greift",
+        "nimmt",
+        "hält",
+        "legt"
+      ],
+      "answer": 0,
+      "why": "«Аргумент поверховий» — сталий вислів *zu kurz greifen*. Дієслово в ньому не змінюють."
+    },
+    {
+      "id": "argumentation-11",
+      "type": "choice",
+      "q": "Zwar lässt sich einwenden, dass der Umbau teuer ist, … Що має бути далі?",
+      "options": [
+        "відповідь з *aber* або *doch*",
+        "ще одне речення зі *zwar*",
+        "причина з *weil*",
+        "нічого, думка завершена"
+      ],
+      "answer": 0,
+      "why": "*zwar* — лише перша половина поступки. Без *aber*, *doch* чи *jedoch* читач не дізнається вашої відповіді."
+    },
+    {
+      "id": "argumentation-12",
+      "type": "choice",
+      "q": "Dagegen lässt ___ einwenden, dass Personal fehlt.",
+      "options": [
+        "sich",
+        "es",
+        "man",
+        "uns"
+      ],
+      "answer": 0,
+      "why": "«Можна заперечити» — *es lässt sich einwenden*, тут *Dagegen lässt sich einwenden*. З *man* було б *Dagegen kann man einwenden*."
+    },
+    {
+      "id": "argumentation-13",
+      "type": "choice",
+      "q": "Wer möchte schon neben einer Autobahn wohnen? Що має на увазі автор?",
+      "options": [
+        "Цього не хоче ніхто.",
+        "Хтось уже там оселився.",
+        "Він сам хотів би там жити.",
+        "Він проводить опитування."
+      ],
+      "answer": 0,
+      "why": "Питання з *wer … schon* риторичне, відповідь у ньому вже є: ніхто. *schon* тут не означає «вже»."
+    },
+    {
+      "id": "argumentation-14",
+      "type": "fill",
+      "q": "Dafür spricht, dass die neuen Züge zuverlässiger ___ (sein, Präsens).",
+      "answer": [
+        "sind"
+      ],
+      "why": "Після *dass* дієслово стоїть у кінці: *zuverlässiger sind*. Підмет *die Züge* — множина."
+    },
+    {
+      "id": "argumentation-15",
+      "type": "fill",
+      "q": "Schwerer ___ (wiegen) jedoch, dass Arbeitsplätze verloren gehen.",
+      "answer": [
+        "wiegt"
+      ],
+      "hint": "(Präsens)",
+      "why": "*Schwerer wiegt, dass …* — «вагоміше те, що…». Підмет — ціле речення, тому однина."
+    },
+    {
+      "id": "argumentation-16",
+      "type": "fill",
+      "q": "Für diese Lösung ___ (sprechen) drei Gründe.",
+      "answer": [
+        "sprechen"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підмет стоїть у кінці: *drei Gründe*, множина, тому *sprechen*. *Für diese Lösung* — не підмет."
+    },
+    {
+      "id": "argumentation-17",
+      "type": "fill",
+      "q": "Einerseits spart das neue System Zeit, ___ kostet es viel Geld.",
+      "answer": [
+        "andererseits",
+        "andrerseits"
+      ],
+      "why": "*einerseits* потребує пари: *andererseits*, і далі одразу дієслово *kostet*. Рідше пишуть *andrerseits*."
+    },
+    {
+      "id": "argumentation-18",
+      "type": "fill",
+      "q": "Das liegt ___, dass die Nachfrage sinkt.",
+      "answer": [
+        "daran"
+      ],
+      "why": "*liegen an* називає причину; перед підрядним — *daran, dass*."
+    },
+    {
+      "id": "argumentation-19",
+      "type": "fill",
+      "q": "Alles ___ allem überwiegen die Vorteile.",
+      "answer": [
+        "in"
+      ],
+      "why": "«Загалом» — сталий вираз *alles in allem*; далі одразу дієслово *überwiegen*."
+    },
+    {
+      "id": "argumentation-20",
+      "type": "fill",
+      "q": "Es mag ___ (zutreffen), dass nicht alle zustimmen, aber die Mehrheit ist dafür.",
+      "answer": [
+        "zutreffen"
+      ],
+      "why": "*mag* — модальне дієслово, після нього інфінітив без *zu*. Далі, як і після *zwar*, іде *aber*."
+    },
+    {
+      "id": "argumentation-21",
+      "type": "order",
+      "words": [
+        "Dafür",
+        "sprechen",
+        "mehrere",
+        "gute",
+        "Gründe"
+      ],
+      "answer": [
+        "Dafür sprechen mehrere gute Gründe",
+        "Mehrere gute Gründe sprechen dafür"
+      ],
+      "hint": "На користь цього є кілька вагомих причин.",
+      "why": "Після *Dafür* одразу дієслово; воно в множині, бо підмет — *Gründe*."
+    },
+    {
+      "id": "argumentation-22",
+      "type": "order",
+      "words": [
+        "Daraus",
+        "lässt",
+        "sich",
+        "schließen",
+        "dass",
+        "Geld",
+        "fehlt"
+      ],
+      "answer": [
+        "Daraus lässt sich schließen, dass Geld fehlt",
+        "Dass Geld fehlt, lässt sich daraus schließen"
+      ],
+      "hint": "З цього можна зробити висновок, що бракує грошей.",
+      "why": "*sich* стоїть одразу після *lässt*, інфінітив *schließen* закриває рамку; після *dass* дієслово в кінці."
+    },
+    {
+      "id": "argumentation-23",
+      "type": "order",
+      "words": [
+        "Dem",
+        "ist",
+        "entgegenzuhalten",
+        "dass",
+        "die Preise",
+        "sinken"
+      ],
+      "answer": [
+        "Dem ist entgegenzuhalten, dass die Preise sinken"
+      ],
+      "hint": "На це слід заперечити, що ціни падають.",
+      "why": "*Dem* — Dativ на першому місці, *zu* стоїть усередині слова: *entgegenzuhalten*."
+    },
+    {
+      "id": "argumentation-24",
+      "type": "order",
+      "words": [
+        "Je",
+        "länger",
+        "wir",
+        "warten",
+        "desto",
+        "teurer",
+        "wird",
+        "es"
+      ],
+      "answer": [
+        "Je länger wir warten, desto teurer wird es"
+      ],
+      "hint": "Що довше ми чекаємо, то дорожче стає.",
+      "why": "Після *je* дієслово в кінці, після *desto teurer* — одразу дієслово."
+    },
+    {
+      "id": "argumentation-25",
+      "type": "order",
+      "words": [
+        "Dieses",
+        "Argument",
+        "greift",
+        "zu",
+        "kurz"
+      ],
+      "answer": [
+        "Dieses Argument greift zu kurz"
+      ],
+      "hint": "Цей аргумент поверховий.",
+      "why": "Сталий вислів *zu kurz greifen*; дієслово *greift* — на другому місці."
+    }
+  ]
+}

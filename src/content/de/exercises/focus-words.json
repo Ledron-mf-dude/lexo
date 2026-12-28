@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "focus-words-1",
+      "type": "choice",
+      "q": "Sogar ___.",
+      "options": [
+        "der Chef hat gelacht",
+        "hat der Chef gelacht",
+        "der Chef gelacht hat",
+        "gelacht der Chef hat"
+      ],
+      "answer": 0,
+      "why": "*Sogar* і *der Chef* разом займають одне перше місце, тому дієслово йде після них: *Sogar der Chef hat …*"
+    },
+    {
+      "id": "focus-words-2",
+      "type": "choice",
+      "q": "Er hat sich ___ bedankt. Das fand ich unhöflich.",
+      "options": [
+        "nicht einmal",
+        "sogar nicht",
+        "nicht sogar"
+      ],
+      "answer": 0,
+      "why": "«Навіть не» — *nicht einmal*. Дослівне *sogar nicht* німецькою так не вживають."
+    },
+    {
+      "id": "focus-words-3",
+      "type": "choice",
+      "q": "Die Ärztin selbst hat angerufen. Що це означає?",
+      "options": [
+        "Телефонувала сама лікарка, особисто.",
+        "Телефонувала навіть лікарка.",
+        "Телефонувала лише лікарка.",
+        "Лікарка зателефонувала сама собі."
+      ],
+      "answer": 0,
+      "why": "*selbst* **після** слова — «сам, особисто». «Навіть» було б перед словом: *Selbst die Ärztin …*"
+    },
+    {
+      "id": "focus-words-4",
+      "type": "choice",
+      "q": "___ der Chef wusste nichts davon, so geheim war das Projekt.",
+      "options": [
+        "Selbst",
+        "Selber",
+        "Nicht einmal",
+        "Erst recht nicht"
+      ],
+      "answer": 0,
+      "why": "«Навіть шеф» — *selbst* перед словом. *selber* буває лише «сам», а *nicht einmal* уже містить заперечення й не поєднується з *nichts*."
+    },
+    {
+      "id": "focus-words-5",
+      "type": "choice",
+      "q": "Ich habe ___ gesprochen.",
+      "options": [
+        "sogar mit ihm",
+        "mit sogar ihm",
+        "sogar ihm mit",
+        "mit ihn sogar"
+      ],
+      "answer": 0,
+      "why": "Слово-фокус стоїть перед прийменником: *sogar mit ihm*, як українське «навіть із ним». Розривати *mit ihm* не можна."
+    },
+    {
+      "id": "focus-words-6",
+      "type": "choice",
+      "q": "Ausgerechnet heute ___ kaputt.",
+      "options": [
+        "ist der Aufzug",
+        "der Aufzug ist",
+        "der Aufzug",
+        "ist den Aufzug"
+      ],
+      "answer": 0,
+      "why": "*Ausgerechnet heute* — одне перше місце, далі дієслово: *ist der Aufzug*. Підмет стоїть у Nominativ."
+    },
+    {
+      "id": "focus-words-7",
+      "type": "choice",
+      "q": "Das Konto lässt sich mit ___ löschen.",
+      "options": [
+        "nur einem Klick",
+        "einem nur Klick",
+        "nur einen Klick",
+        "nur ein Klick"
+      ],
+      "answer": 0,
+      "why": "Перед числом *nur* може стояти після прийменника: *mit nur einem Klick*. Відмінок дає *mit* — Dativ *einem*."
+    },
+    {
+      "id": "focus-words-8",
+      "type": "choice",
+      "q": "Anna hat nur das Buch gelesen, den Film kennt sie nicht. До чого належить *nur*?",
+      "options": [
+        "до *das Buch*",
+        "до *Anna*",
+        "до *gelesen*"
+      ],
+      "answer": 0,
+      "why": "*nur* стоїть перед *das Buch* і виділяє саме його: книжку, а не фільм. Для «лише Анна» було б *Nur Anna*."
+    },
+    {
+      "id": "focus-words-9",
+      "type": "choice",
+      "q": "У якому реченні книжку не читав ніхто, крім Анни?",
+      "options": [
+        "Nur Anna hat das Buch gelesen.",
+        "Anna hat nur das Buch gelesen.",
+        "Anna hat das Buch nur gelesen.",
+        "Anna selbst hat das Buch gelesen."
+      ],
+      "answer": 0,
+      "why": "*Nur* перед *Anna* виділяє особу. В інших місцях воно обмежує книжку або дію, а *Anna selbst* — «сама Анна»."
+    },
+    {
+      "id": "focus-words-10",
+      "type": "choice",
+      "q": "___ die Miete kostet 900 Euro, Strom und Heizung kommen noch dazu.",
+      "options": [
+        "Allein",
+        "Selber",
+        "Erst recht nicht",
+        "Einsam"
+      ],
+      "answer": 0,
+      "why": "«Сама лише оренда» — *allein* перед іменником: уже одна ця сума велика. *selber* і *einsam* так не вживають."
+    },
+    {
+      "id": "focus-words-11",
+      "type": "choice",
+      "q": "Wenn schon Erwachsene Angst haben, dann Kinder ___.",
+      "options": [
+        "erst recht",
+        "recht erst",
+        "erst einmal",
+        "nicht einmal"
+      ],
+      "answer": 0,
+      "why": "«Тим паче» — сталий вислів *erst recht*. *erst einmal* означає «спершу», *nicht einmal* — «навіть не»."
+    },
+    {
+      "id": "focus-words-12",
+      "type": "choice",
+      "q": "У якому реченні *gerade* означає «щойно»?",
+      "options": [
+        "Er ist gerade gegangen.",
+        "Gerade junge Leute brauchen Wohnungen.",
+        "Gerade das ist wichtig.",
+        "Die Linie ist nicht ganz gerade."
+      ],
+      "answer": 0,
+      "why": "Після дієслова й без виділеного слова *gerade* говорить про час: *ist gerade gegangen*. Перед *junge Leute* і *das* воно означає «саме»."
+    },
+    {
+      "id": "focus-words-13",
+      "type": "choice",
+      "q": "Ausgerechnet Tom hat gewonnen! Що додає *ausgerechnet*?",
+      "options": [
+        "Подив: від Тома цього не чекали.",
+        "Сумнів: може, він і не виграв.",
+        "Точність: результат підраховано.",
+        "Обмеження: виграв тільки він."
+      ],
+      "answer": 0,
+      "why": "*ausgerechnet* — «хто б подумав, саме він»: подив або досада. Обмеження передало б *nur*, точність — *genau*."
+    },
+    {
+      "id": "focus-words-14",
+      "type": "fill",
+      "q": "Er hat nicht ___ gegrüßt, er ging einfach weiter.",
+      "answer": [
+        "einmal",
+        "mal"
+      ],
+      "hint": "(навіть не)",
+      "why": "«Навіть не привітався» — *nicht einmal*, розмовно *nicht mal*."
+    },
+    {
+      "id": "focus-words-15",
+      "type": "fill",
+      "q": "Kommt der Direktor ___ oder schickt er jemanden?",
+      "answer": [
+        "selbst",
+        "selber",
+        "persönlich"
+      ],
+      "hint": "(сам)",
+      "why": "«Сам, особисто» — *selbst* після слова, розмовно *selber*; підходить і *persönlich*."
+    },
+    {
+      "id": "focus-words-16",
+      "type": "fill",
+      "q": "Das Angebot gilt ___ für Mitglieder, alle anderen zahlen den vollen Preis.",
+      "answer": [
+        "nur",
+        "lediglich",
+        "bloß",
+        "ausschließlich",
+        "allein"
+      ],
+      "hint": "(лише)",
+      "why": "«Лише» стоїть перед прийменником: *nur für Mitglieder*; письмово *lediglich* або *ausschließlich*."
+    },
+    {
+      "id": "focus-words-17",
+      "type": "fill",
+      "q": "___ heute ist der Drucker kaputt! So ein Pech.",
+      "answer": [
+        "Ausgerechnet"
+      ],
+      "hint": "(як на зло саме; aus…)",
+      "why": "«Як на зло саме сьогодні» — *ausgerechnet heute*. Після групи одразу дієслово *ist*."
+    },
+    {
+      "id": "focus-words-18",
+      "type": "fill",
+      "q": "Ich mag keinen Kaffee, und kalten erst ___ nicht.",
+      "answer": [
+        "recht"
+      ],
+      "why": "*erst recht nicht* — «і поготів ні»: порядок слів сталий."
+    },
+    {
+      "id": "focus-words-19",
+      "type": "fill",
+      "q": "Nur am Montag ___ (haben) ich Zeit.",
+      "answer": [
+        "habe"
+      ],
+      "why": "*Nur am Montag* — одне перше місце, дієслово друге, підмет *ich* після нього: *habe ich*."
+    },
+    {
+      "id": "focus-words-20",
+      "type": "fill",
+      "q": "Sie denkt immer nur ___ sich.",
+      "answer": [
+        "an"
+      ],
+      "why": "*denken an*; *nur* стоїть перед прийменником: *nur an sich*, а не *an nur sich*."
+    },
+    {
+      "id": "focus-words-21",
+      "type": "order",
+      "words": [
+        "Selbst",
+        "die Kinder",
+        "waren",
+        "ganz",
+        "still"
+      ],
+      "answer": [
+        "Selbst die Kinder waren ganz still"
+      ],
+      "hint": "Навіть діти сиділи зовсім тихо.",
+      "why": "*Selbst* «навіть» стоїть перед словом, разом вони займають перше місце, далі *waren*."
+    },
+    {
+      "id": "focus-words-22",
+      "type": "order",
+      "words": [
+        "Nur",
+        "am Montag",
+        "habe",
+        "ich",
+        "Zeit"
+      ],
+      "answer": [
+        "Nur am Montag habe ich Zeit",
+        "Ich habe nur am Montag Zeit",
+        "Zeit habe ich nur am Montag"
+      ],
+      "hint": "Лише в понеділок я маю час.",
+      "why": "*nur* завжди перед *am Montag*; якщо група перша, далі одразу *habe*."
+    },
+    {
+      "id": "focus-words-23",
+      "type": "order",
+      "words": [
+        "Ich",
+        "habe",
+        "sogar",
+        "mit",
+        "ihr",
+        "gesprochen"
+      ],
+      "answer": [
+        "Ich habe sogar mit ihr gesprochen",
+        "Sogar mit ihr habe ich gesprochen"
+      ],
+      "hint": "Я говорив навіть із нею.",
+      "why": "*sogar* стоїть перед прийменником, а не між *mit* і *ihr*."
+    },
+    {
+      "id": "focus-words-24",
+      "type": "order",
+      "words": [
+        "Er",
+        "hat",
+        "nicht",
+        "einmal",
+        "angerufen"
+      ],
+      "answer": [
+        "Er hat nicht einmal angerufen"
+      ],
+      "hint": "Він навіть не подзвонив.",
+      "why": "«Навіть не» — *nicht einmal*, перед Partizip II."
+    },
+    {
+      "id": "focus-words-25",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "den Kuchen",
+        "selbst",
+        "gebacken"
+      ],
+      "answer": [
+        "Hast du den Kuchen selbst gebacken",
+        "Hast du selbst den Kuchen gebacken"
+      ],
+      "hint": "Ти сам спік цей пиріг?",
+      "why": "*selbst* «сам» стоїть після підмета: одразу за *du* або далі, перед *gebacken*."
+    }
+  ]
+}

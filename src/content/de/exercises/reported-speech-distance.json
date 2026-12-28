@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "reported-speech-distance-1",
+      "type": "choice",
+      "q": "Die Autorin weist ___ hin, dass die Mieten weiter steigen.",
+      "options": [
+        "darauf",
+        "daran",
+        "davon",
+        "dazu"
+      ],
+      "answer": 0,
+      "why": "*hinweisen auf* + Akkusativ; перед *dass* прийменник стає *darauf*. Українське «вказує, що» прийменника не має, тому його легко забути."
+    },
+    {
+      "id": "reported-speech-distance-2",
+      "type": "choice",
+      "q": "Der Angeklagte sagt, er sei unschuldig. Er ___, das Geld genommen zu haben.",
+      "options": [
+        "bestreitet",
+        "gibt zu",
+        "räumt ein",
+        "behauptet"
+      ],
+      "answer": 0,
+      "why": "Він каже «я не брав», отже, заперечує: *bestreitet*. *gibt zu* і *räumt ein* означали б, що він зізнається, а *behauptet* — що він сам наполягає: «я взяв»."
+    },
+    {
+      "id": "reported-speech-distance-3",
+      "type": "choice",
+      "q": "„Der Minister räumte ein, dass der Plan zu teuer war.“ Was hat er getan?",
+      "options": [
+        "Er hat eine Schwäche zugegeben.",
+        "Er hat die Kritik zurückgewiesen.",
+        "Er hat etwas ohne Beweise gesagt.",
+        "Er hat einen neuen Plan versprochen."
+      ],
+      "answer": 0,
+      "why": "*einräumen* — визнати щось неприємне, зазвичай під тиском критики, тобто *zugeben*. Відкинути критику — *zurückweisen*, твердити без доказів — *behaupten*."
+    },
+    {
+      "id": "reported-speech-distance-4",
+      "type": "choice",
+      "q": "„Der Zeuge will nichts gesehen haben.“ Що це означає?",
+      "options": [
+        "Він каже, що нічого не бачив, а мовець не певен.",
+        "Він не хотів нічого бачити.",
+        "Він справді нічого не бачив, це доведено.",
+        "Йому не дозволили нічого побачити."
+      ],
+      "answer": 0,
+      "why": "*wollen* + *gesehen haben* передає слова людини про саму себе з дистанцією: «він твердить, що…». «Не хотів» було б *wollte nichts sehen*."
+    },
+    {
+      "id": "reported-speech-distance-5",
+      "type": "choice",
+      "q": "Sie wirft ___ vor, immer zu spät zu kommen.",
+      "options": [
+        "ihm",
+        "ihn",
+        "an ihn",
+        "er"
+      ],
+      "answer": 0,
+      "why": "*jemandem etwas vorwerfen*: людина в Dativ — *ihm*. Akkusativ зайнятий тим, що закидають, тут це група з *zu*."
+    },
+    {
+      "id": "reported-speech-distance-6",
+      "type": "choice",
+      "q": "Die Firma teilte ___ mit, dass die Preise steigen.",
+      "options": [
+        "ihren Kunden",
+        "ihre Kunden",
+        "an ihre Kunden",
+        "für ihre Kunden"
+      ],
+      "answer": 0,
+      "why": "*mitteilen* бере Dativ особи без прийменника: *ihren Kunden*. В *informieren* було б навпаки: *ihre Kunden informieren*."
+    },
+    {
+      "id": "reported-speech-distance-7",
+      "type": "choice",
+      "q": "___ zufolge schlafen viele Schüler zu wenig.",
+      "options": [
+        "Einer neuen Studie",
+        "Eine neue Studie",
+        "Laut einer neuen Studie",
+        "Nach einer neuen Studie"
+      ],
+      "answer": 0,
+      "why": "*zufolge* стоїть після іменника в Dativ: *einer neuen Studie zufolge*. *laut* і *nach* уже самі називають джерело, разом із *zufolge* їх не ставлять."
+    },
+    {
+      "id": "reported-speech-distance-8",
+      "type": "choice",
+      "q": "Er ist ___ ein berühmter Arzt, aber niemand hat je von ihm gehört.",
+      "options": [
+        "angeblich",
+        "bekanntlich",
+        "tatsächlich",
+        "zweifellos"
+      ],
+      "answer": 0,
+      "why": "Мовець не вірить: *angeblich* — «нібито, так кажуть». *bekanntlich* (як відомо), *tatsächlich* (справді), *zweifellos* (безперечно) суперечать другій частині."
+    },
+    {
+      "id": "reported-speech-distance-9",
+      "type": "choice",
+      "q": "Die Firma bestreitet, dass Daten gestohlen wurden. Was sagt die Firma?",
+      "options": [
+        "Es wurden keine Daten gestohlen.",
+        "Es wurden Daten gestohlen.",
+        "Sie weiß es noch nicht.",
+        "Sie sucht die gestohlenen Daten."
+      ],
+      "answer": 0,
+      "why": "*bestreiten* вже містить заперечення: фірма каже, що крадіжки **не** було. Тому *nicht* чи *keine* в підрядному немає."
+    },
+    {
+      "id": "reported-speech-distance-10",
+      "type": "choice",
+      "q": "Der Versuch beweist, dass Metall Strom ___.",
+      "options": [
+        "leitet",
+        "leite",
+        "leiten",
+        "geleitet"
+      ],
+      "answer": 0,
+      "why": "Після *beweisen* зміст подано як факт, тому Indikativ: *leitet*. *leite* (Konjunktiv I) означало б «я за це не ручаюся». Підмет *Metall* — однина."
+    },
+    {
+      "id": "reported-speech-distance-11",
+      "type": "choice",
+      "q": "Die Ministerin wies ___ entschieden zurück.",
+      "options": [
+        "die Vorwürfe",
+        "den Vorwürfen",
+        "auf die Vorwürfe",
+        "von den Vorwürfen"
+      ],
+      "answer": 0,
+      "why": "*zurückweisen* бере Akkusativ без прийменника: *die Vorwürfe*. *auf* належить до іншого дієслова: *hinweisen auf*."
+    },
+    {
+      "id": "reported-speech-distance-12",
+      "type": "choice",
+      "q": "Er hat keinerlei Beweise. Trotzdem ___ er, die Zahlen seien falsch.",
+      "options": [
+        "behauptet",
+        "beweist",
+        "widerlegt",
+        "bestreitet"
+      ],
+      "answer": 0,
+      "why": "Твердити без доказів — *behaupten*. *beweist* суперечить першому реченню, *widerlegt* означає «спростовує доказами», а *bestreiten* — «казати, що це не так»."
+    },
+    {
+      "id": "reported-speech-distance-13",
+      "type": "choice",
+      "q": "Die Autorin spricht von ___ „stillen Krise“.",
+      "options": [
+        "einer",
+        "eine",
+        "einen",
+        "ein"
+      ],
+      "answer": 0,
+      "why": "Коротка цитата стає частиною речення й бере його відмінок: *von* + Dativ, жіночий рід — *einer*. Лапки на це не впливають."
+    },
+    {
+      "id": "reported-speech-distance-14",
+      "type": "fill",
+      "q": "Viele Fachleute weisen darauf ___, dass das Wasser knapp wird.",
+      "answer": [
+        "hin"
+      ],
+      "why": "*hinweisen* відокремлюване: *weisen … hin*. Префікс закриває рамку, а підрядне з *dass* іде після неї."
+    },
+    {
+      "id": "reported-speech-distance-15",
+      "type": "fill",
+      "q": "Der Fahrer ___ die rote Ampel nicht gesehen haben. Das sagt er jedenfalls selbst.",
+      "answer": [
+        "will"
+      ],
+      "hint": "(модальне дієслово, Präsens)",
+      "why": "Людина твердить щось про саму себе, а мовець не ручається: *wollen* + *gesehen haben*. *soll* означало б, що так кажуть інші."
+    },
+    {
+      "id": "reported-speech-distance-16",
+      "type": "fill",
+      "q": "Sie gibt zu, sich geirrt ___ haben.",
+      "answer": [
+        "zu"
+      ],
+      "why": "*zugeben* бере групу з *zu*. Помилка сталася раніше, тому *geirrt zu haben*."
+    },
+    {
+      "id": "reported-speech-distance-17",
+      "type": "fill",
+      "q": "Der Experte warnt ___, die Gefahr zu unterschätzen.",
+      "answer": [
+        "davor"
+      ],
+      "hint": "(слово з da-)",
+      "why": "*warnen vor* + Dativ; перед групою з *zu* прийменник стає *davor*."
+    },
+    {
+      "id": "reported-speech-distance-18",
+      "type": "fill",
+      "q": "Er ist nur ein ___ (angeblich) Experte. Studiert hat er das Fach nie.",
+      "answer": [
+        "angeblicher"
+      ],
+      "why": "*angeblich* може бути прикметником і тоді має закінчення: *ein angeblicher Experte* — «так званий, нібито експерт»."
+    },
+    {
+      "id": "reported-speech-distance-19",
+      "type": "fill",
+      "q": "Die Schulen bleiben geöffnet, ___ die Sprecherin der Stadt.",
+      "answer": [
+        "so"
+      ],
+      "hint": "(за словами; дві літери)",
+      "why": "Після цитати джерело називає коротке *so* + Nominativ, без дієслова. *laut* потребувало б іншого відмінка й стояло б на початку."
+    },
+    {
+      "id": "reported-speech-distance-20",
+      "type": "fill",
+      "q": "Das ___ (sogenannt) Wundermittel hat niemandem geholfen.",
+      "answer": [
+        "sogenannte",
+        "so genannte"
+      ],
+      "why": "*das Wundermittel*, після *das* закінчення *-e*: *das sogenannte Wundermittel*. Слово показує, що автор не згоден із цією назвою."
+    },
+    {
+      "id": "reported-speech-distance-21",
+      "type": "fill",
+      "q": "Dem Bericht ___ sind die Kosten gestiegen.",
+      "answer": [
+        "zufolge",
+        "nach",
+        "gemäß",
+        "entsprechend"
+      ],
+      "hint": "(за даними; слово стоїть після іменника)",
+      "why": "Після іменника в Dativ стоїть *zufolge* — «за даними». Можливі також *dem Bericht nach* і *dem Bericht gemäß*; *laut* стояло б попереду."
+    },
+    {
+      "id": "reported-speech-distance-22",
+      "type": "order",
+      "words": [
+        "Sie",
+        "weist",
+        "darauf",
+        "hin",
+        "dass",
+        "die",
+        "Zeit",
+        "drängt"
+      ],
+      "answer": [
+        "Sie weist darauf hin, dass die Zeit drängt"
+      ],
+      "hint": "Вона звертає увагу на те, що час підганяє.",
+      "why": "*darauf* стоїть перед префіксом *hin*, підрядне — після рамки, з дієсловом у кінці."
+    },
+    {
+      "id": "reported-speech-distance-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "will",
+        "davon",
+        "nichts",
+        "gewusst",
+        "haben"
+      ],
+      "answer": [
+        "Er will davon nichts gewusst haben",
+        "Davon will er nichts gewusst haben",
+        "Er will nichts davon gewusst haben",
+        "Nichts davon will er gewusst haben"
+      ],
+      "hint": "Він твердить, що нічого про це не знав.",
+      "why": "*will* — на другому місці, *gewusst haben* — у кінці. *davon* може стояти до або після *nichts* чи на початку."
+    },
+    {
+      "id": "reported-speech-distance-24",
+      "type": "order",
+      "words": [
+        "Die",
+        "Firma",
+        "weist",
+        "alle",
+        "Vorwürfe",
+        "zurück"
+      ],
+      "answer": [
+        "Die Firma weist alle Vorwürfe zurück",
+        "Alle Vorwürfe weist die Firma zurück"
+      ],
+      "hint": "Фірма відкидає всі звинувачення.",
+      "why": "*zurückweisen* відокремлюване: *weist* на другому місці, *zurück* у кінці. Додаток можна винести наперед."
+    },
+    {
+      "id": "reported-speech-distance-25",
+      "type": "order",
+      "words": [
+        "Er",
+        "bestreitet",
+        "die",
+        "Tat",
+        "begangen",
+        "zu",
+        "haben"
+      ],
+      "answer": [
+        "Er bestreitet, die Tat begangen zu haben"
+      ],
+      "hint": "Він заперечує, що вчинив злочин.",
+      "why": "Після *bestreiten* — група з *zu*, без *nicht*. Дія була раніше, тому *begangen zu haben*."
+    }
+  ]
+}

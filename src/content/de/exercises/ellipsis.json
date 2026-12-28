@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "id": "ellipsis-1",
+      "type": "choice",
+      "q": "Er ist nach Hause gekommen und ___ gleich gegessen.",
+      "options": [
+        "hat",
+        "ist",
+        "wird",
+        "war"
+      ],
+      "answer": 0,
+      "why": "*Kommen* утворює Perfekt із *sein*, *essen* — із *haben*. Допоміжні різні, тому друге треба назвати: *und hat gegessen*."
+    },
+    {
+      "id": "ellipsis-2",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Ich kenne ihn und vertraue ihm.",
+        "Ich kenne und vertraue ihm.",
+        "Ich kenne und vertraue ihn.",
+        "Ich kenne ihm und vertraue."
+      ],
+      "answer": 0,
+      "why": "*Kennen* + Akkusativ, *vertrauen* + Dativ. Відмінки різні, тож одного займенника на двох замало: *ihn … ihm*."
+    },
+    {
+      "id": "ellipsis-3",
+      "type": "choice",
+      "q": "Як правильно написати коротко „Vorteile und Nachteile“?",
+      "options": [
+        "Vor- und Nachteile",
+        "Vor und Nachteile",
+        "Vor- und -nachteile",
+        "Vor und -nachteile"
+      ],
+      "answer": 0,
+      "why": "Дефіс замінює пропущену частину *-teile* у першому слові. Друге слово повне, тому дефіса в нього немає."
+    },
+    {
+      "id": "ellipsis-4",
+      "type": "choice",
+      "q": "Bitte schicken Sie uns, ___, weitere Unterlagen.",
+      "options": [
+        "wenn nötig",
+        "wenn nötig ist",
+        "wenn ist nötig",
+        "wenn es nötig"
+      ],
+      "answer": 0,
+      "why": "Випадають разом *es* та *ist*: *wenn nötig*. Або лишаються обидва: *wenn es nötig ist*. Половина неправильна."
+    },
+    {
+      "id": "ellipsis-5",
+      "type": "choice",
+      "q": "Gestern ging sie einkaufen und ___.",
+      "options": [
+        "kochte danach",
+        "kochte sie danach",
+        "danach sie kochte",
+        "sie danach kochte"
+      ],
+      "answer": 0,
+      "why": "Підмет *sie* спільний, тому після *und* одразу дієслово. *Und kochte sie* неможливе, бо *und* не займає першого місця; повний варіант — *und sie kochte danach*."
+    },
+    {
+      "id": "ellipsis-6",
+      "type": "choice",
+      "q": "Anna liest die Zeitung und Tom ___.",
+      "options": [
+        "einen Roman",
+        "ein Roman",
+        "einem Roman",
+        "einen Roman er"
+      ],
+      "answer": 0,
+      "why": "Спільне дієслово *liest* випало, але його Akkusativ лишився: *(liest) einen Roman*."
+    },
+    {
+      "id": "ellipsis-7",
+      "type": "choice",
+      "q": "Mir war langweilig und ___ ins Kino.",
+      "options": [
+        "ich ging",
+        "ging",
+        "ging mir",
+        "mich ging"
+      ],
+      "answer": 0,
+      "why": "*Mir* — Dativ, а не підмет, тому в другій частині підмет *ich* треба назвати. Опустити можна лише спільний підмет у Nominativ."
+    },
+    {
+      "id": "ellipsis-8",
+      "type": "choice",
+      "q": "Weil es spät war und ___, fuhren wir heim.",
+      "options": [
+        "alle Hunger hatten",
+        "alle hatten Hunger",
+        "hatten alle Hunger",
+        "Hunger alle hatten"
+      ],
+      "answer": 0,
+      "why": "*Weil* діє на обидві частини, тож і в другій дієслово стоїть у кінці: *alle Hunger hatten*."
+    },
+    {
+      "id": "ellipsis-9",
+      "type": "choice",
+      "q": "Das Museum ist an ___ geschlossen.",
+      "options": [
+        "Sonn- und Feiertagen",
+        "Sonn und Feiertagen",
+        "Sonn- und -feiertagen",
+        "Sonnen- und Feiertagen"
+      ],
+      "answer": 0,
+      "why": "*Sonntage und Feiertage* → *Sonn- und Feiertage*: дефіс стоїть там, де випало *-tagen*. Перша частина — *Sonn-*, без *-en*."
+    },
+    {
+      "id": "ellipsis-10",
+      "type": "choice",
+      "q": "___ vereinbart, treffen wir uns um zehn.",
+      "options": [
+        "Wie",
+        "Als",
+        "Dass",
+        "Ob"
+      ],
+      "answer": 0,
+      "why": "*Wie vereinbart* — «як домовлено», скорочене *wie wir vereinbart haben*. *Dass* і *ob* так не скорочуються."
+    },
+    {
+      "id": "ellipsis-11",
+      "type": "choice",
+      "q": "„Kommst du mit?“ — „Vielleicht morgen.“ Яке повне речення стоїть за відповіддю?",
+      "options": [
+        "Vielleicht komme ich morgen mit.",
+        "Vielleicht ich komme morgen mit.",
+        "Vielleicht kommst du morgen mit.",
+        "Vielleicht bin ich morgen weg."
+      ],
+      "answer": 0,
+      "why": "Відповідь лишає тільки нове, решта — з питання: *komme ich … mit*. Після *vielleicht* на першому місці йде дієслово, потім підмет."
+    },
+    {
+      "id": "ellipsis-12",
+      "type": "choice",
+      "q": "„Wem hast du geschrieben?“ — „___“",
+      "options": [
+        "Dem Chef.",
+        "Den Chef.",
+        "Der Chef.",
+        "Des Chefs."
+      ],
+      "answer": 0,
+      "why": "Скорочена відповідь зберігає відмінок повного речення: *Ich habe dem Chef geschrieben*, Dativ, як і в *wem*."
+    },
+    {
+      "id": "ellipsis-13",
+      "type": "choice",
+      "q": "Sie hat den Brief gelesen und ___.",
+      "options": [
+        "dem Kunden geantwortet",
+        "ist dem Kunden geantwortet",
+        "dem Kunden antworten",
+        "den Kunden geantwortet"
+      ],
+      "answer": 0,
+      "why": "*Lesen* та *antworten* мають Perfekt із *haben*, тому *hat* досить одного. *Antworten* + Dativ: *dem Kunden*."
+    },
+    {
+      "id": "ellipsis-14",
+      "type": "fill",
+      "q": "Ich treffe ihn oft und vertraue ___.",
+      "answer": [
+        "ihm"
+      ],
+      "hint": "(він)",
+      "why": "*Treffen* + Akkusativ (*ihn*), *vertrauen* + Dativ (*ihm*): займенник треба повторити в іншому відмінку."
+    },
+    {
+      "id": "ellipsis-15",
+      "type": "fill",
+      "q": "Lea ist aufgestanden und ___ das Fenster geöffnet.",
+      "answer": [
+        "hat"
+      ],
+      "hint": "(допоміжне дієслово)",
+      "why": "*Aufstehen* має *sein*, *öffnen* — *haben*. Різні допоміжні не об'єднуємо."
+    },
+    {
+      "id": "ellipsis-16",
+      "type": "fill",
+      "q": "Rufen Sie mich an, wenn ___ nötig ist.",
+      "answer": [
+        "es",
+        "das",
+        "dies"
+      ],
+      "why": "З дієсловом *ist* потрібен підмет: *wenn es nötig ist*. Без нього — коротко: *wenn nötig*."
+    },
+    {
+      "id": "ellipsis-17",
+      "type": "fill",
+      "q": "Ihm gefällt die Stadt und ___ bleibt noch ein Jahr.",
+      "answer": [
+        "er"
+      ],
+      "hint": "(той самий чоловік)",
+      "why": "*Ihm* — Dativ, а дієслову *bleibt* потрібен підмет у Nominativ: *er*."
+    },
+    {
+      "id": "ellipsis-18",
+      "type": "fill",
+      "q": "Hinfahrt und Rückfahrt, kurz: Hin- und ___.",
+      "answer": [
+        "Rückfahrt"
+      ],
+      "why": "Дефіс після *Hin-* замінює спільну частину *-fahrt*, а останнє слово пишемо повністю."
+    },
+    {
+      "id": "ellipsis-19",
+      "type": "fill",
+      "q": "Wie bereits ___ (besprechen), beginnt das Seminar um neun.",
+      "answer": [
+        "besprochen"
+      ],
+      "why": "Скорочене *wie wir bereits besprochen haben*: лишається Partizip II *besprochen*."
+    },
+    {
+      "id": "ellipsis-20",
+      "type": "fill",
+      "q": "Falls ___ (wünschen), holen wir Sie am Bahnhof ab.",
+      "answer": [
+        "gewünscht"
+      ],
+      "why": "*Falls gewünscht* = *falls es gewünscht wird*: підмет і дієслово випали, лишився Partizip II."
+    },
+    {
+      "id": "ellipsis-21",
+      "type": "order",
+      "words": [
+        "Er",
+        "kam",
+        "nach Hause",
+        "und",
+        "kochte",
+        "Suppe"
+      ],
+      "answer": [
+        "Er kam nach Hause und kochte Suppe"
+      ],
+      "hint": "Він прийшов додому й зварив суп.",
+      "why": "Підмет спільний, тому після *und* одразу дієслово *kochte*."
+    },
+    {
+      "id": "ellipsis-22",
+      "type": "order",
+      "words": [
+        "Anna",
+        "trinkt",
+        "Tee",
+        "und",
+        "Tom",
+        "Kaffee"
+      ],
+      "answer": [
+        "Anna trinkt Tee und Tom Kaffee",
+        "Tom trinkt Kaffee und Anna Tee"
+      ],
+      "hint": "Анна п'є чай, а Том — каву.",
+      "why": "Спільне дієслово *trinkt* називаємо один раз; у другій частині лишаються підмет і додаток. Почати можна й з Тома."
+    },
+    {
+      "id": "ellipsis-23",
+      "type": "order",
+      "words": [
+        "Sie",
+        "ist",
+        "früh",
+        "aufgestanden",
+        "und",
+        "hat",
+        "Kaffee",
+        "gekocht"
+      ],
+      "answer": [
+        "Sie ist früh aufgestanden und hat Kaffee gekocht",
+        "Früh ist sie aufgestanden und hat Kaffee gekocht"
+      ],
+      "hint": "Вона рано встала й зварила каву.",
+      "why": "Допоміжні різні (*ist* і *hat*), тому обидва названі; Partizip II замикає кожну частину."
+    },
+    {
+      "id": "ellipsis-24",
+      "type": "order",
+      "words": [
+        "Wie vereinbart",
+        "schicken",
+        "wir",
+        "Ihnen",
+        "das Angebot"
+      ],
+      "answer": [
+        "Wie vereinbart schicken wir Ihnen das Angebot",
+        "Wir schicken Ihnen wie vereinbart das Angebot",
+        "Wir schicken Ihnen das Angebot wie vereinbart",
+        "Das Angebot schicken wir Ihnen wie vereinbart"
+      ],
+      "hint": "Як домовлено, надсилаємо Вам пропозицію.",
+      "why": "*Wie vereinbart* поводиться як одна обставина: на першому місці після нього йде дієслово."
+    },
+    {
+      "id": "ellipsis-25",
+      "type": "order",
+      "words": [
+        "Wir",
+        "sahen",
+        "die Frau",
+        "und",
+        "halfen",
+        "ihr"
+      ],
+      "answer": [
+        "Wir sahen die Frau und halfen ihr"
+      ],
+      "hint": "Ми побачили жінку й допомогли їй.",
+      "why": "*Sehen* + Akkusativ (*die Frau*), *helfen* + Dativ (*ihr*); спільний підмет *wir* не повторюємо."
+    }
+  ]
+}

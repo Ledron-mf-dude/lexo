@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "hedging-1",
+      "type": "choice",
+      "q": "Ist der Plan realistisch? — Ja, ___. Wir haben alles geprüft.",
+      "options": [
+        "durchaus",
+        "wohl kaum",
+        "sozusagen",
+        "allenfalls"
+      ],
+      "answer": 0,
+      "why": "*durchaus* підтверджує всупереч сумніву: «так, цілком». *wohl kaum* — «навряд», воно суперечило б слову *Ja*; *allenfalls* ставить верхню межу."
+    },
+    {
+      "id": "hedging-2",
+      "type": "choice",
+      "q": "Der Termin ist viel zu knapp, das wird ___ klappen.",
+      "options": [
+        "wohl kaum",
+        "durchaus",
+        "tendenziell",
+        "sozusagen"
+      ],
+      "answer": 0,
+      "why": "Термін закороткий, отже, «навряд чи вийде» — *wohl kaum*. *durchaus* означало б упевнене «так», *sozusagen* стосується неточного слова."
+    },
+    {
+      "id": "hedging-3",
+      "type": "choice",
+      "q": "___ ist der Preis zu hoch.",
+      "options": [
+        "Meines Erachtens",
+        "Meines Erachtens nach",
+        "Mein Erachten nach",
+        "Meinem Erachten"
+      ],
+      "answer": 0,
+      "why": "*meines Erachtens* — готовий вираз у Genitiv, без *nach*. Слово *nach* належить до *meiner Meinung nach*."
+    },
+    {
+      "id": "hedging-4",
+      "type": "choice",
+      "q": "Er ist Vegetarier, ___, er isst kein Fleisch.",
+      "options": [
+        "das heißt",
+        "sozusagen",
+        "gewissermaßen",
+        "höchstens"
+      ],
+      "answer": 0,
+      "why": "Друга частина пояснює слово, тому потрібне «тобто» — *das heißt*. *sozusagen* і *gewissermaßen* позначають неточний вислів, а тут пояснення точне."
+    },
+    {
+      "id": "hedging-5",
+      "type": "choice",
+      "q": "Der kleine Saal fasst ___ dreißig Personen, mehr passen nicht hinein.",
+      "options": [
+        "höchstens",
+        "durchaus",
+        "sozusagen",
+        "tendenziell"
+      ],
+      "answer": 0,
+      "why": "*mehr passen nicht hinein* — це верхня межа: *höchstens*, «щонайбільше». Решта слів межі не ставить."
+    },
+    {
+      "id": "hedging-6",
+      "type": "choice",
+      "q": "Die Küche ist ___ unser Büro, einen richtigen Arbeitsraum haben wir nämlich nicht.",
+      "options": [
+        "sozusagen",
+        "wohl kaum",
+        "ziemlich",
+        "einigermaßen"
+      ],
+      "answer": 0,
+      "why": "Слово *Büro* тут умовне, тому *sozusagen* — «так би мовити». *ziemlich* і *einigermaßen* називають ступінь і стоять при прикметнику чи дієслові, а не при *unser Büro*."
+    },
+    {
+      "id": "hedging-7",
+      "type": "choice",
+      "q": "Die Prüfung war ___.",
+      "options": [
+        "ziemlich schwer",
+        "ziemlich sehr schwer",
+        "sehr ziemlich schwer",
+        "einigermaßen sehr schwer"
+      ],
+      "answer": 0,
+      "why": "*ziemlich, einigermaßen* і *sehr* усі відповідають на «наскільки?», тому досить одного слова: *ziemlich schwer*."
+    },
+    {
+      "id": "hedging-8",
+      "type": "choice",
+      "q": "Dieses Dokument ist ___ Vertrag.",
+      "options": [
+        "eine Art",
+        "ein Art",
+        "einer Art",
+        "einem Art"
+      ],
+      "answer": 0,
+      "why": "«Своєрідний» — *eine Art* + іменник. *Die Art* жіночого роду, тому *eine*, хоча *der Vertrag* чоловічого."
+    },
+    {
+      "id": "hedging-9",
+      "type": "choice",
+      "q": "Ich bin durchaus nicht Ihrer Meinung. Що каже мовець?",
+      "options": [
+        "Він зовсім не згоден.",
+        "Він майже згоден.",
+        "Він ще не вирішив.",
+        "Він згоден, але не з усім."
+      ],
+      "answer": 0,
+      "why": "*durchaus nicht* — сильне заперечення, «зовсім не». Часткову згоду передало б *nicht ganz*."
+    },
+    {
+      "id": "hedging-10",
+      "type": "choice",
+      "q": "Im ___ bin ich mit dem Ergebnis zufrieden.",
+      "options": [
+        "Großen und Ganzen",
+        "Große und Ganze",
+        "Großen und Ganze",
+        "Großem und Ganzem"
+      ],
+      "answer": 0,
+      "why": "Сталий вираз *im Großen und Ganzen*: після *im* обидва слова мають Dativ на *-en*."
+    },
+    {
+      "id": "hedging-11",
+      "type": "choice",
+      "q": "In gewisser Hinsicht ___.",
+      "options": [
+        "hat sie recht",
+        "sie hat recht",
+        "sie recht hat",
+        "recht sie hat"
+      ],
+      "answer": 0,
+      "why": "Вираз займає перше місце, тому далі одразу дієслово: *hat sie recht*. Українською порядок вільний, німецькою — ні."
+    },
+    {
+      "id": "hedging-12",
+      "type": "choice",
+      "q": "Die Zahl der Anträge dürfte weiter ___.",
+      "options": [
+        "steigen",
+        "zu steigen",
+        "gestiegen",
+        "steigt"
+      ],
+      "answer": 0,
+      "why": "*dürfte* — модальне дієслово, після нього інфінітив без *zu*: *steigen*. *zu* потрібне після *scheinen*."
+    },
+    {
+      "id": "hedging-13",
+      "type": "choice",
+      "q": "Ältere Menschen wählen tendenziell häufiger. Що це означає?",
+      "options": [
+        "Загалом така тенденція є, але не в кожної людини.",
+        "Кожна літня людина голосує частіше.",
+        "Літні люди навряд чи голосують.",
+        "Літні люди мусять голосувати частіше."
+      ],
+      "answer": 0,
+      "why": "*tendenziell* описує напрямок, а не кожен окремий випадок. Обов'язку чи сумніву воно не додає."
+    },
+    {
+      "id": "hedging-14",
+      "type": "fill",
+      "q": "Das Geld wird wohl ___ reichen, wir brauchen sicher mehr.",
+      "answer": [
+        "kaum"
+      ],
+      "hint": "(навряд чи)",
+      "why": "*wohl kaum* — «навряд чи». Заперечення вже всередині, тому *nicht* не додаємо."
+    },
+    {
+      "id": "hedging-15",
+      "type": "fill",
+      "q": "Meiner Meinung ___ fehlt hier ein Argument.",
+      "answer": [
+        "nach"
+      ],
+      "why": "*meiner Meinung nach*: *nach* стоїть після іменника. А от *meines Erachtens* обходиться без нього."
+    },
+    {
+      "id": "hedging-16",
+      "type": "fill",
+      "q": "Wir haben eine ___ Vertrag unterschrieben.",
+      "answer": [
+        "Art"
+      ],
+      "hint": "(щось на зразок)",
+      "why": "*eine Art Vertrag* — «своєрідний договір», не зовсім справжній. Після *eine* потрібен іменник жіночого роду *Art*."
+    },
+    {
+      "id": "hedging-17",
+      "type": "fill",
+      "q": "Bis zu einem ___ (gewiss) Grad verstehe ich die Kritik.",
+      "answer": [
+        "gewissen"
+      ],
+      "why": "«До певної міри» — *bis zu einem gewissen Grad*: Dativ після *zu einem*, закінчення *-en*."
+    },
+    {
+      "id": "hedging-18",
+      "type": "fill",
+      "q": "Der Trend scheint sich ___ bestätigen.",
+      "answer": [
+        "zu"
+      ],
+      "why": "Після *scheinen* інфінітив має *zu*: *scheint sich zu bestätigen*. Без *zu* стояло б *dürfte*."
+    },
+    {
+      "id": "hedging-19",
+      "type": "fill",
+      "q": "Wir sind uns mehr oder ___ einig.",
+      "answer": [
+        "weniger",
+        "minder"
+      ],
+      "why": "Сталий вираз — *mehr oder weniger*, «більш-менш»; книжне *mehr oder minder* означає те саме."
+    },
+    {
+      "id": "hedging-20",
+      "type": "fill",
+      "q": "In gewisser ___ ist das ein Fortschritt.",
+      "answer": [
+        "Hinsicht",
+        "Weise"
+      ],
+      "hint": "(у певному сенсі)",
+      "why": "«У певному сенсі» — *in gewisser Hinsicht*; так само правильно *in gewisser Weise*. Обидва слова жіночого роду."
+    },
+    {
+      "id": "hedging-21",
+      "type": "order",
+      "words": [
+        "Das",
+        "wird",
+        "wohl",
+        "kaum",
+        "gelingen"
+      ],
+      "answer": [
+        "Das wird wohl kaum gelingen"
+      ],
+      "hint": "Це навряд чи вдасться.",
+      "why": "*wohl kaum* стоїть у середині, перед інфінітивом *gelingen*; *nicht* зайве."
+    },
+    {
+      "id": "hedging-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "finde",
+        "die Kritik",
+        "durchaus",
+        "berechtigt"
+      ],
+      "answer": [
+        "Ich finde die Kritik durchaus berechtigt",
+        "Die Kritik finde ich durchaus berechtigt"
+      ],
+      "hint": "Я вважаю критику цілком слушною.",
+      "why": "*durchaus* стоїть перед словом, яке підтверджує: *durchaus berechtigt*."
+    },
+    {
+      "id": "hedging-23",
+      "type": "order",
+      "words": [
+        "Im",
+        "Großen",
+        "und",
+        "Ganzen",
+        "sind",
+        "wir",
+        "zufrieden"
+      ],
+      "answer": [
+        "Im Großen und Ganzen sind wir zufrieden",
+        "Wir sind im Großen und Ganzen zufrieden"
+      ],
+      "hint": "Загалом ми задоволені.",
+      "why": "Вираз *im Großen und Ganzen* займає одне місце; якщо він перший, далі одразу *sind*."
+    },
+    {
+      "id": "hedging-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "allenfalls",
+        "ein",
+        "kleiner",
+        "Erfolg"
+      ],
+      "answer": [
+        "Das ist allenfalls ein kleiner Erfolg"
+      ],
+      "hint": "Це хіба що невеликий успіх.",
+      "why": "*allenfalls* — «щонайбільше, хіба що»; воно стоїть перед тим, що обмежує: *ein kleiner Erfolg*."
+    }
+  ]
+}

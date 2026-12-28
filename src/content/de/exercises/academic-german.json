@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "academic-german-1",
+      "type": "choice",
+      "q": "Unter einem Dialekt ___ man eine regionale Form der Sprache.",
+      "options": [
+        "versteht",
+        "bezeichnet",
+        "nennt",
+        "definiert"
+      ],
+      "answer": 0,
+      "why": "Стала модель визначення: *unter* + Dativ + *versteht man*. *Bezeichnet* потребує *als* або *mit*, а *nennt* і *definiert* із *unter* не поєднуються."
+    },
+    {
+      "id": "academic-german-2",
+      "type": "choice",
+      "q": "Dies stellt ___ dar.",
+      "options": [
+        "einen wichtigen Schritt",
+        "ein wichtiger Schritt",
+        "einem wichtigen Schritt",
+        "eines wichtigen Schrittes"
+      ],
+      "answer": 0,
+      "why": "*Darstellen* вимагає Akkusativ: *einen wichtigen Schritt*. Nominativ *ein wichtiger Schritt* правильний лише після *ist*."
+    },
+    {
+      "id": "academic-german-3",
+      "type": "choice",
+      "q": "Die erste Hypothese erwies sich ___ falsch.",
+      "options": [
+        "als",
+        "wie",
+        "für",
+        "zu"
+      ],
+      "answer": 0,
+      "why": "*Sich erweisen als* — «виявитися». *Wie* порівнює, а тут ідеться про те, чим гіпотеза є насправді."
+    },
+    {
+      "id": "academic-german-4",
+      "type": "choice",
+      "q": "Die Untersuchung beruht auf ___.",
+      "options": [
+        "einer Umfrage",
+        "eine Umfrage",
+        "einem Umfrage",
+        "eines Umfrages"
+      ],
+      "answer": 0,
+      "why": "*Beruhen auf* завжди з Dativ, а *die Umfrage* жіночого роду: *auf einer Umfrage*. Akkusativ *eine* спокушає, бо *auf* буває і з ним."
+    },
+    {
+      "id": "academic-german-5",
+      "type": "choice",
+      "q": "Die Ergebnisse deuten ___ hin, dass Musik beim Lernen stört.",
+      "options": [
+        "darauf",
+        "daran",
+        "damit",
+        "dafür"
+      ],
+      "answer": 0,
+      "why": "*Hindeuten auf* + Akkusativ; перед *dass* прийменник перетворюється на *darauf*. Інші слова належать дієсловам з іншими прийменниками."
+    },
+    {
+      "id": "academic-german-6",
+      "type": "choice",
+      "q": "Im Folgenden ___.",
+      "options": [
+        "wird der Versuch beschrieben",
+        "der Versuch wird beschrieben",
+        "der Versuch beschrieben wird",
+        "wird der Versuch beschreiben"
+      ],
+      "answer": 0,
+      "why": "*Im Folgenden* займає перше місце, тому далі одразу *wird*, а в кінці Partizip II *beschrieben*. З інфінітивом *beschreiben* вийшло б, що дослід сам щось описує."
+    },
+    {
+      "id": "academic-german-7",
+      "type": "choice",
+      "q": "Який висновок залишає місце для сумніву?",
+      "options": [
+        "Die Daten legen nahe, dass Lärm schadet.",
+        "Die Daten beweisen, dass Lärm schadet.",
+        "Es steht fest, dass Lärm schadet.",
+        "Zweifellos schadet Lärm."
+      ],
+      "answer": 0,
+      "why": "*Nahelegen* — «давати підстави вважати», тобто обережно. *Beweisen* («доводити»), *es steht fest* і *zweifellos* сумніву не лишають."
+    },
+    {
+      "id": "academic-german-8",
+      "type": "choice",
+      "q": "Es stellt sich die Frage, inwiefern ___.",
+      "options": [
+        "das Alter eine Rolle spielt",
+        "spielt das Alter eine Rolle",
+        "das Alter spielt eine Rolle",
+        "eine Rolle das Alter spielt"
+      ],
+      "answer": 0,
+      "why": "Після *inwiefern* — підрядне речення: підмет, додаток, дієслово *spielt* у самому кінці. Прямого порядку питання тут немає."
+    },
+    {
+      "id": "academic-german-9",
+      "type": "choice",
+      "q": "Der Rückgang lässt sich ___ zurückführen.",
+      "options": [
+        "auf den milden Winter",
+        "auf dem milden Winter",
+        "an den milden Winter",
+        "vom milden Winter"
+      ],
+      "answer": 0,
+      "why": "*Zurückführen auf* + Akkusativ: *der Winter → auf den Winter*. Dativ після *auf* має *beruhen*, а не *zurückführen*."
+    },
+    {
+      "id": "academic-german-10",
+      "type": "choice",
+      "q": "Der Autorin ___ bleibt die Wirkung gering.",
+      "options": [
+        "zufolge",
+        "laut",
+        "aus",
+        "durch"
+      ],
+      "answer": 0,
+      "why": "*Zufolge* стоїть **після** іменника в Dativ. *Laut* має те саме значення, але стоїть перед іменником: *laut der Autorin*."
+    },
+    {
+      "id": "academic-german-11",
+      "type": "choice",
+      "q": "Die ___ Arbeit untersucht den Einfluss von Lärm auf das Lernen.",
+      "options": [
+        "vorliegende",
+        "vorliegenden",
+        "vorliegend",
+        "vorgelegene"
+      ],
+      "answer": 0,
+      "why": "*Vorliegend* («ця, що перед вами») — дієприкметник перед іменником: після *die* в однині *-e*. *-en* було б у Dativ: *in der vorliegenden Arbeit*."
+    },
+    {
+      "id": "academic-german-12",
+      "type": "choice",
+      "q": "Абзац починається словами „Vor diesem Hintergrund“. Що це означає?",
+      "options": [
+        "З огляду на щойно сказане",
+        "Незважаючи на сказане",
+        "Перед початком дослідження",
+        "У минулому столітті"
+      ],
+      "answer": 0,
+      "why": "*Der Hintergrund* — тло; вислів пов'язує нову думку з попередніми фактами. Про час (*vor*) тут не йдеться."
+    },
+    {
+      "id": "academic-german-13",
+      "type": "choice",
+      "q": "„Die Studie weist einige Schwächen auf.“ Що це означає?",
+      "options": [
+        "Дослідження має кілька вад.",
+        "Дослідження вказує на чужі вади.",
+        "Дослідження усунуло кілька вад.",
+        "Дослідження не знайшло вад."
+      ],
+      "answer": 0,
+      "why": "*Aufweisen* + Akkusativ — «мати» певну ознаку. «Вказувати на» — *hinweisen auf*: *Die Studie weist auf Schwächen hin*."
+    },
+    {
+      "id": "academic-german-14",
+      "type": "fill",
+      "q": "Die Daten ___ nahe, dass regelmäßiger Schlaf hilft.",
+      "answer": [
+        "legen"
+      ],
+      "hint": "(nahelegen, Präsens)",
+      "why": "*Nahelegen* відокремлюване: *die Daten legen nahe, dass …*. Прийменника чи *darauf* воно не потребує."
+    },
+    {
+      "id": "academic-german-15",
+      "type": "fill",
+      "q": "In diesem Kapitel wird ___ (zeigen), wie sich die Stadt verändert hat.",
+      "answer": [
+        "gezeigt"
+      ],
+      "why": "Пасив: *wird* + Partizip II *gezeigt*. Так автор показує хід тексту, не вживаючи *ich*."
+    },
+    {
+      "id": "academic-german-16",
+      "type": "fill",
+      "q": "Als mehrsprachig ___ (gelten), wer im Alltag mehrere Sprachen verwendet.",
+      "answer": [
+        "gilt"
+      ],
+      "hint": "(Präsens)",
+      "why": "*Gelten als* — «вважатися»; підрядне з *wer* є підметом, тому третя особа однини: *gilt*."
+    },
+    {
+      "id": "academic-german-17",
+      "type": "fill",
+      "q": "Im Hinblick ___ den Umweltschutz ist das Ergebnis erfreulich.",
+      "answer": [
+        "auf"
+      ],
+      "hint": "(прийменник)",
+      "why": "Стала сполука *im Hinblick auf* + Akkusativ — «щодо, з погляду»."
+    },
+    {
+      "id": "academic-german-18",
+      "type": "fill",
+      "q": "Es lässt sich ___ (feststellen), dass beide Gruppen ähnlich reagieren.",
+      "answer": [
+        "feststellen"
+      ],
+      "why": "*Sich lassen* + інфінітив без *zu* = «можна констатувати». Partizip *festgestellt* стояв би в пасиві: *Es wird festgestellt*."
+    },
+    {
+      "id": "academic-german-19",
+      "type": "fill",
+      "q": "Diese Methode stellt ___ günstige Alternative dar.",
+      "answer": [
+        "eine"
+      ],
+      "hint": "(неозначений артикль)",
+      "why": "*Darstellen* + Akkusativ; *die Alternative* жіночого роду, тому *eine* — форма та сама, що й у Nominativ."
+    },
+    {
+      "id": "academic-german-20",
+      "type": "fill",
+      "q": "Die Befragung wurde im Mai 2021 ___ (durchführen).",
+      "answer": [
+        "durchgeführt"
+      ],
+      "why": "Про проведене дослідження — минулий час, тут пасив у Präteritum: *wurde durchgeführt*. Префікс *durch-* відокремлюваний, тому *-ge-* усередині."
+    },
+    {
+      "id": "academic-german-21",
+      "type": "order",
+      "words": [
+        "Im Folgenden",
+        "wird",
+        "das Modell",
+        "genauer",
+        "beschrieben"
+      ],
+      "answer": [
+        "Im Folgenden wird das Modell genauer beschrieben",
+        "Das Modell wird im Folgenden genauer beschrieben"
+      ],
+      "hint": "Далі модель буде описано докладніше.",
+      "why": "На першому місці одна група слів, за нею *wird*, а Partizip II замикає речення."
+    },
+    {
+      "id": "academic-german-22",
+      "type": "order",
+      "words": [
+        "Es",
+        "stellt",
+        "sich",
+        "die Frage",
+        "ob",
+        "das Modell",
+        "ausreicht"
+      ],
+      "answer": [
+        "Es stellt sich die Frage, ob das Modell ausreicht"
+      ],
+      "hint": "Постає питання, чи достатньо цієї моделі.",
+      "why": "Формула *es stellt sich die Frage* + непряме питання: після *ob* дієслово стоїть у кінці."
+    },
+    {
+      "id": "academic-german-23",
+      "type": "order",
+      "words": [
+        "Die Zahlen",
+        "deuten",
+        "darauf hin",
+        "dass",
+        "die Nachfrage",
+        "sinkt"
+      ],
+      "answer": [
+        "Die Zahlen deuten darauf hin, dass die Nachfrage sinkt"
+      ],
+      "hint": "Цифри вказують на те, що попит падає.",
+      "why": "*Darauf* тримає прийменник *auf* дієслова *hindeuten*, префікс *hin* замикає головне речення, а в підрядному в кінці *sinkt*."
+    },
+    {
+      "id": "academic-german-24",
+      "type": "order",
+      "words": [
+        "Dies",
+        "lässt",
+        "sich",
+        "auf",
+        "zwei Gründe",
+        "zurückführen"
+      ],
+      "answer": [
+        "Dies lässt sich auf zwei Gründe zurückführen",
+        "Auf zwei Gründe lässt sich dies zurückführen"
+      ],
+      "hint": "Це можна пояснити двома причинами.",
+      "why": "*Lässt sich* + інфінітив = «можна»; *zurückführen auf* + Akkusativ."
+    },
+    {
+      "id": "academic-german-25",
+      "type": "order",
+      "words": [
+        "Wie",
+        "bereits",
+        "erwähnt",
+        "ist",
+        "die Gruppe",
+        "klein"
+      ],
+      "answer": [
+        "Wie bereits erwähnt, ist die Gruppe klein",
+        "Die Gruppe ist, wie bereits erwähnt, klein"
+      ],
+      "hint": "Як уже згадано, група мала.",
+      "why": "Скорочений вислів *wie bereits erwähnt* займає перше місце, тому далі *ist*, а потім підмет."
+    }
+  ]
+}

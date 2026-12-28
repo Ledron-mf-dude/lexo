@@ -1,0 +1,314 @@
+{
+  "questions": [
+    {
+      "id": "discourse-particles-1",
+      "type": "choice",
+      "q": "Der Teller ist ja leer! Hast du ___ alles allein gegessen?",
+      "options": [
+        "etwa",
+        "ohnehin",
+        "apropos",
+        "schon gar nicht"
+      ],
+      "answer": 0,
+      "why": "Мовець боїться почути «так» і докоряє: *etwa*, «невже». *ohnehin* означає «і так», *apropos* стоїть лише перед новою темою."
+    },
+    {
+      "id": "discourse-particles-2",
+      "type": "choice",
+      "q": "Du willst für zehn Leute kochen? Kannst du ___ kochen?",
+      "options": [
+        "überhaupt",
+        "ohnehin",
+        "apropos",
+        "von wegen"
+      ],
+      "answer": 0,
+      "why": "Під сумнівом сама основа — чи він узагалі вміє: *überhaupt*. *ohnehin* («і так») тут не має сенсу, *von wegen* — окремий вигук."
+    },
+    {
+      "id": "discourse-particles-3",
+      "type": "choice",
+      "q": "Ich bringe dir Brot mit. Das ist kein Umweg, ich gehe ___ einkaufen.",
+      "options": [
+        "sowieso",
+        "trotzdem",
+        "überhaupt",
+        "etwa"
+      ],
+      "answer": 0,
+      "why": "Покупки були заплановані й без прохання: *sowieso*, «і так». *trotzdem* означає «попри перешкоду», а перешкоди тут немає."
+    },
+    {
+      "id": "discourse-particles-4",
+      "type": "choice",
+      "q": "Du brauchst nicht zu warten, ich komme sowieso später. Що каже мовець?",
+      "options": [
+        "Він і без того збирався прийти пізніше.",
+        "Він прийде пізніше, хоча йому заборонили.",
+        "Він, мабуть, зовсім не прийде.",
+        "Він прийде пізніше, якщо його чекатимуть."
+      ],
+      "answer": 0,
+      "why": "*sowieso* — «і так, незалежно від цього». Перешкоду, яку долають, показало б *trotzdem*."
+    },
+    {
+      "id": "discourse-particles-5",
+      "type": "choice",
+      "q": "Ich mag keine Krimis, und Horrorfilme ___.",
+      "options": [
+        "schon gar nicht",
+        "gar schon nicht",
+        "nicht schon gar",
+        "schon nicht gar"
+      ],
+      "answer": 0,
+      "why": "«І поготів ні» — сталий вислів *schon gar nicht* саме в такому порядку."
+    },
+    {
+      "id": "discourse-particles-6",
+      "type": "choice",
+      "q": "___ den Preis angeht, sind wir uns einig.",
+      "options": [
+        "Was",
+        "Wie",
+        "Dass",
+        "Wer"
+      ],
+      "answer": 0,
+      "why": "«Щодо ціни» — *was den Preis angeht*: починається з *was*, дієслово в кінці, *den Preis* — Akkusativ."
+    },
+    {
+      "id": "discourse-particles-7",
+      "type": "choice",
+      "q": "___ Urlaub: Wohin fahrt ihr dieses Jahr?",
+      "options": [
+        "Apropos",
+        "Übrigens",
+        "Was",
+        "Eigentlich"
+      ],
+      "answer": 0,
+      "why": "Мовець чіпляється за почуте слово — *apropos* + іменник без артикля. *Übrigens* і *Eigentlich* стоять не перед іменником, а в цілому реченні."
+    },
+    {
+      "id": "discourse-particles-8",
+      "type": "choice",
+      "q": "Der Lärm stört mich ___.",
+      "options": [
+        "überhaupt nicht",
+        "nicht überhaupt",
+        "überhaupt kein",
+        "kein überhaupt"
+      ],
+      "answer": 0,
+      "why": "Підсилене заперечення — *überhaupt nicht*, спершу *überhaupt*. *kein* потребує іменника після себе."
+    },
+    {
+      "id": "discourse-particles-9",
+      "type": "choice",
+      "q": "Eigentlich ___, aber dann kam Besuch.",
+      "options": [
+        "wollte ich lernen",
+        "ich wollte lernen",
+        "ich lernen wollte",
+        "lernen ich wollte"
+      ],
+      "answer": 0,
+      "why": "*Eigentlich* займає перше місце, тому далі одразу дієслово: *wollte ich*. Воно пом'якшує сказане й готує *aber*."
+    },
+    {
+      "id": "discourse-particles-10",
+      "type": "choice",
+      "q": "Яке питання звучить як докір?",
+      "options": [
+        "Hast du etwa mein Handy verloren?",
+        "Hast du schon gegessen?",
+        "Wo arbeitest du eigentlich?",
+        "Wann kommst du denn?"
+      ],
+      "answer": 0,
+      "why": "*etwa* в питанні без питального слова — «невже», мовець боїться почути «так». *eigentlich* і *denn* показують лише цікавість."
+    },
+    {
+      "id": "discourse-particles-11",
+      "type": "choice",
+      "q": "Viele Länder, etwa Dänemark, fördern Radwege. Що тут означає *etwa*?",
+      "options": [
+        "наприклад",
+        "приблизно",
+        "невже",
+        "нарешті"
+      ],
+      "answer": 0,
+      "why": "Перед прикладом у твердженні *etwa* — «наприклад». «Приблизно» буває перед числом, «невже» — у питанні."
+    },
+    {
+      "id": "discourse-particles-12",
+      "type": "choice",
+      "q": "„Er hat dir sicher geholfen.“ — „___! Ich habe alles allein gemacht.“",
+      "options": [
+        "Von wegen",
+        "Apropos",
+        "Etwa",
+        "Sowieso"
+      ],
+      "answer": 0,
+      "why": "Різке заперечення «де там!» — *Von wegen!* *Sowieso* означало б згоду, *Apropos* потребує іменника."
+    },
+    {
+      "id": "discourse-particles-13",
+      "type": "choice",
+      "q": "___ sind die Winter hier mild, nur selten fällt Schnee.",
+      "options": [
+        "Im Allgemeinen",
+        "Überhaupt nicht",
+        "Schon gar nicht",
+        "Etwa"
+      ],
+      "answer": 0,
+      "why": "«Загалом, зазвичай» — *im Allgemeinen*. Українське «взагалі» підказує *überhaupt*, але *überhaupt nicht* означає «зовсім не»."
+    },
+    {
+      "id": "discourse-particles-14",
+      "type": "choice",
+      "q": "Das ist doch ___ nicht dein Ernst!",
+      "options": [
+        "wohl",
+        "trotzdem",
+        "apropos",
+        "von wegen"
+      ],
+      "answer": 0,
+      "why": "*doch wohl* — обурена надія, що це неправда: «ти ж це не серйозно!» Інші слова в цей вислів не входять."
+    },
+    {
+      "id": "discourse-particles-15",
+      "type": "fill",
+      "q": "Ich habe ___ keine Zeit, nicht einmal fünf Minuten.",
+      "answer": [
+        "überhaupt",
+        "gar",
+        "absolut"
+      ],
+      "hint": "(зовсім)",
+      "why": "«Зовсім немає» — *überhaupt keine*; те саме значить *gar keine*. Підсилення стоїть перед *kein*."
+    },
+    {
+      "id": "discourse-particles-16",
+      "type": "fill",
+      "q": "Was den Termin ___ (angehen), melde ich mich morgen.",
+      "answer": [
+        "angeht"
+      ],
+      "why": "*was … angeht* — підрядне, тому дієслово стоїть у кінці й префікс не відривається: *angeht*."
+    },
+    {
+      "id": "discourse-particles-17",
+      "type": "fill",
+      "q": "Er hat sich nicht entschuldigt. Warum ___? Er war ja im Recht.",
+      "answer": [
+        "auch"
+      ],
+      "hint": "(та й чого б це?)",
+      "why": "*Warum auch?* — «та й чого б це?» Відповіді мовець не чекає."
+    },
+    {
+      "id": "discourse-particles-18",
+      "type": "fill",
+      "q": "Hast du ___ Angst? Du zitterst ja!",
+      "answer": [
+        "etwa"
+      ],
+      "hint": "(невже; тривога)",
+      "why": "Стурбоване «невже» — *etwa* після дієслова й підмета."
+    },
+    {
+      "id": "discourse-particles-19",
+      "type": "fill",
+      "q": "Ich fahre ungern Auto, und nachts schon ___ nicht.",
+      "answer": [
+        "gar"
+      ],
+      "why": "*schon gar nicht* — другий випадок ще неможливіший за перший."
+    },
+    {
+      "id": "discourse-particles-20",
+      "type": "fill",
+      "q": "Nimm meinen Schirm, ich bleibe ___ zu Hause.",
+      "answer": [
+        "sowieso",
+        "ohnehin",
+        "eh"
+      ],
+      "hint": "(і так, все одно)",
+      "why": "Мовець і без того лишається вдома: *sowieso*, у тексті *ohnehin*, розмовне *eh*. *trotzdem* означало б «попри щось»."
+    },
+    {
+      "id": "discourse-particles-21",
+      "type": "order",
+      "words": [
+        "Bist",
+        "du",
+        "etwa",
+        "krank"
+      ],
+      "answer": [
+        "Bist du etwa krank"
+      ],
+      "hint": "Невже ти хворий?",
+      "why": "Українське «невже» стоїть на початку, *etwa* — після дієслова й підмета."
+    },
+    {
+      "id": "discourse-particles-22",
+      "type": "order",
+      "words": [
+        "Was",
+        "machst",
+        "du",
+        "überhaupt",
+        "hier"
+      ],
+      "answer": [
+        "Was machst du überhaupt hier",
+        "Was machst du hier überhaupt"
+      ],
+      "hint": "Що ти тут узагалі робиш?",
+      "why": "*überhaupt* стоїть усередині питання, після дієслова й підмета."
+    },
+    {
+      "id": "discourse-particles-23",
+      "type": "order",
+      "words": [
+        "Das",
+        "interessiert",
+        "mich",
+        "überhaupt",
+        "nicht"
+      ],
+      "answer": [
+        "Das interessiert mich überhaupt nicht",
+        "Mich interessiert das überhaupt nicht"
+      ],
+      "hint": "Це мене зовсім не цікавить.",
+      "why": "Порядок сталий: *überhaupt nicht*, у кінці речення."
+    },
+    {
+      "id": "discourse-particles-24",
+      "type": "order",
+      "words": [
+        "Eigentlich",
+        "wollte",
+        "ich",
+        "dich",
+        "anrufen"
+      ],
+      "answer": [
+        "Eigentlich wollte ich dich anrufen",
+        "Ich wollte dich eigentlich anrufen"
+      ],
+      "hint": "Власне, я хотів тобі подзвонити.",
+      "why": "Після *Eigentlich* на початку одразу дієслово; усередині воно стоїть після займенника *dich*."
+    }
+  ]
+}

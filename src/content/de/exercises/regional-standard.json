@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "regional-standard-1",
+      "type": "choice",
+      "q": "„Heuer beginnt die Schule schon im Jänner wieder.“ Де найімовірніше так напишуть?",
+      "options": [
+        "in Wien",
+        "in Hamburg",
+        "in Berlin",
+        "in Köln"
+      ],
+      "answer": 0,
+      "why": "*Jänner* і *heuer* — слова австрійського стандарту. У Гамбурзі, Берліні та Кельні напишуть *dieses Jahr* та *im Januar*."
+    },
+    {
+      "id": "regional-standard-2",
+      "type": "choice",
+      "q": "„Bitte hier keine Velos parkieren!“ Де висить це оголошення?",
+      "options": [
+        "in Zürich",
+        "in Wien",
+        "in München",
+        "in Berlin"
+      ],
+      "answer": 0,
+      "why": "*Velo* і *parkieren* — швейцарські слова. У Німеччині та Австрії було б *Fahrräder* і *parken* або *abstellen*."
+    },
+    {
+      "id": "regional-standard-3",
+      "type": "choice",
+      "q": "Що означає австрійське слово „heuer“?",
+      "options": [
+        "dieses Jahr",
+        "heute",
+        "morgen",
+        "letztes Jahr"
+      ],
+      "answer": 0,
+      "why": "*Heuer* = *dieses Jahr*, «цього року». На *heute* воно лише схоже."
+    },
+    {
+      "id": "regional-standard-4",
+      "type": "choice",
+      "q": "Сусідка з Відня каже: „Ich bin eine Stunde an der Haltestelle gestanden.“ Що про це сказати?",
+      "options": [
+        "В Австрії та на півдні це правильна форма, на півночі Німеччини скажуть „habe gestanden“.",
+        "Вона помилилася: „stehen“ ніде не має Perfekt із „sein“.",
+        "Вона хотіла сказати, що встала.",
+        "Так кажуть лише діти."
+      ],
+      "answer": 0,
+      "why": "Perfekt із *sein* у *stehen, liegen, sitzen* — норма півдня, Австрії та Швейцарії. «Встати» було б *Ich bin aufgestanden*."
+    },
+    {
+      "id": "regional-standard-5",
+      "type": "choice",
+      "q": "У листі з Берна стоїть „Bahnhofstrasse“ без ß. Чому?",
+      "options": [
+        "У Швейцарії літери ß не вживають.",
+        "У листі описка.",
+        "Після довгого голосного завжди пишуть ss.",
+        "У назвах вулиць ß заборонено."
+      ],
+      "answer": 0,
+      "why": "Швейцарський правопис завжди має *ss*: *Strasse, gross*. У Німеччині та Австрії після довгого голосного пишуть *ß*: *Straße*."
+    },
+    {
+      "id": "regional-standard-6",
+      "type": "choice",
+      "q": "Zürich: „Ich habe das Auto hinter der Post ___.“",
+      "options": [
+        "parkiert",
+        "geparkiert",
+        "parkieren",
+        "parkierte"
+      ],
+      "answer": 0,
+      "why": "Дієслова на *-ieren* утворюють Partizip II без *ge-*: *parkieren → parkiert*, як *telefonieren → telefoniert*. Після *habe* інфінітив не підходить."
+    },
+    {
+      "id": "regional-standard-7",
+      "type": "choice",
+      "q": "У віденській крамниці питають: „Brauchen Sie ein Sackerl?“ Що вам пропонують?",
+      "options": [
+        "пакет",
+        "чек",
+        "знижку",
+        "допомогу"
+      ],
+      "answer": 0,
+      "why": "*Das Sackerl* — австрійське слово для пакета, у Німеччині *die Tüte*. Чек — *die Rechnung* або *der Kassenbon*."
+    },
+    {
+      "id": "regional-standard-8",
+      "type": "choice",
+      "q": "В австрійському меню: „Schweinsbraten mit Erdäpfeln“. Що подадуть до м'яса?",
+      "options": [
+        "картоплю",
+        "яблука",
+        "помідори",
+        "рис"
+      ],
+      "answer": 0,
+      "why": "*Erdäpfel* — австрійська назва картоплі, *Kartoffeln*. Слово складається з «земля» та «яблуко», але яблука — просто *Äpfel*."
+    },
+    {
+      "id": "regional-standard-9",
+      "type": "choice",
+      "q": "Кондуктор у Швейцарії: „Ihr Billett, bitte!“ Що він хоче побачити?",
+      "options": [
+        "квиток",
+        "паспорт",
+        "рахунок",
+        "багаж"
+      ],
+      "answer": 0,
+      "why": "*Das Billett* у Швейцарії — *die Fahrkarte*, «квиток»; слово споріднене з українським «білет»."
+    },
+    {
+      "id": "regional-standard-10",
+      "type": "choice",
+      "q": "Mein Cousin aus Salzburg macht nächstes Jahr die Matura. Що він робитиме?",
+      "options": [
+        "складатиме випускний іспит у школі",
+        "закінчуватиме університет",
+        "одружуватиметься",
+        "отримуватиме права водія"
+      ],
+      "answer": 0,
+      "why": "*Die Matura* відповідає німецькому *das Abitur*: іспит, який дає право вступати до університету."
+    },
+    {
+      "id": "regional-standard-11",
+      "type": "choice",
+      "q": "Що таке „Sonnabend“ у частині північної та східної Німеччини?",
+      "options": [
+        "субота",
+        "неділя",
+        "вечір неділі",
+        "сонячний вечір"
+      ],
+      "answer": 0,
+      "why": "*Sonnabend* = *Samstag*. Слово виглядає як «вечір», але називає весь день; неділя — *Sonntag*."
+    },
+    {
+      "id": "regional-standard-12",
+      "type": "choice",
+      "q": "Яким вітанням незнайому людину зустрічають саме в Цюриху?",
+      "options": [
+        "Grüezi",
+        "Moin",
+        "Grüß Gott",
+        "Servus"
+      ],
+      "answer": 0,
+      "why": "*Grüezi* — швейцарське вітання до людей на *Sie*. *Moin* належить півночі, *Grüß Gott* і *Servus* — Баварії та Австрії."
+    },
+    {
+      "id": "regional-standard-13",
+      "type": "choice",
+      "q": "Австрієць каже: „Nimm dir einen Sessel und setz dich an den Tisch!“ Що взяти?",
+      "options": [
+        "звичайний стілець",
+        "диван",
+        "тарілку",
+        "виделку"
+      ],
+      "answer": 0,
+      "why": "В Австрії *der Sessel* — це *der Stuhl*. У Німеччині те саме слово означає м'яке крісло, тому легко помилитися."
+    },
+    {
+      "id": "regional-standard-14",
+      "type": "fill",
+      "q": "Австрія: „im Jänner“. Німеччина: im ___.",
+      "answer": [
+        "Januar"
+      ],
+      "hint": "(січень)",
+      "why": "Той самий місяць: *Jänner* в Австрії, *Januar* у Німеччині та Швейцарії. Прийменник однаковий: *im*."
+    },
+    {
+      "id": "regional-standard-15",
+      "type": "fill",
+      "q": "Швейцарія: „Das Velo steht im Keller.“ Німеччина: Das ___ steht im Keller.",
+      "answer": [
+        "Fahrrad",
+        "Rad"
+      ],
+      "hint": "(велосипед)",
+      "why": "*Das Velo* = *das Fahrrad*, коротко *das Rad*. Рід збігається: середній."
+    },
+    {
+      "id": "regional-standard-16",
+      "type": "fill",
+      "q": "Австрія: „Er ist vor der Tür gestanden.“ Північ Німеччини: Er ___ vor der Tür gestanden.",
+      "answer": [
+        "hat"
+      ],
+      "hint": "(допоміжне дієслово)",
+      "why": "На півночі та в центрі Німеччини *stehen* має Perfekt із *haben*: *hat gestanden*. *Ist gestanden* — норма півдня."
+    },
+    {
+      "id": "regional-standard-17",
+      "type": "fill",
+      "q": "Швейцарія: „Wir haben am See grilliert.“ Німеччина: Wir haben am See ___.",
+      "answer": [
+        "gegrillt"
+      ],
+      "hint": "(grillen)",
+      "why": "*Grillen* — звичайне правильне дієслово: *gegrillt*. *Grillieren* на *-ieren* обходиться без *ge-*: *grilliert*."
+    },
+    {
+      "id": "regional-standard-18",
+      "type": "fill",
+      "q": "Швейцарія: „auf dem Trottoir“. Німеччина: auf dem ___.",
+      "answer": [
+        "Gehweg",
+        "Bürgersteig",
+        "Gehsteig",
+        "Fußweg"
+      ],
+      "hint": "(тротуар)",
+      "why": "У Німеччині кажуть *der Gehweg* або *der Bürgersteig*. Усі ці слова чоловічого роду, тому *auf dem*."
+    },
+    {
+      "id": "regional-standard-19",
+      "type": "fill",
+      "q": "Австрія: „Heuer war der Winter mild.“ Німеччина: ___ Jahr war der Winter mild.",
+      "answer": [
+        "Dieses"
+      ],
+      "hint": "(цього року)",
+      "why": "*Heuer* = *dieses Jahr*: Akkusativ часу без прийменника. *In heuer* не каже ніхто."
+    },
+    {
+      "id": "regional-standard-20",
+      "type": "fill",
+      "q": "Усюди однаково: Sie ist mit ___ Tram zum Bahnhof gefahren, denn in Basel heißt es „das Tram“.",
+      "answer": [
+        "dem"
+      ],
+      "hint": "(означений артикль)",
+      "why": "*Mit* вимагає Dativ у кожній країні: *das Tram → mit dem Tram*. Різниться лише рід, а не відмінок."
+    },
+    {
+      "id": "regional-standard-21",
+      "type": "order",
+      "words": [
+        "Wir",
+        "sind",
+        "mit dem Zug",
+        "nach Wien",
+        "gefahren"
+      ],
+      "answer": [
+        "Wir sind mit dem Zug nach Wien gefahren",
+        "Mit dem Zug sind wir nach Wien gefahren",
+        "Nach Wien sind wir mit dem Zug gefahren"
+      ],
+      "hint": "Ми їхали до Відня потягом.",
+      "why": "*Fahren* має Perfekt із *sein* в усіх трьох країнах; *gefahren* стоїть у кінці."
+    },
+    {
+      "id": "regional-standard-22",
+      "type": "order",
+      "words": [
+        "Weißt",
+        "du",
+        "was",
+        "„heuer“",
+        "bedeutet"
+      ],
+      "answer": [
+        "Weißt du, was „heuer“ bedeutet"
+      ],
+      "hint": "Ти знаєш, що означає «heuer»?",
+      "why": "Непряме питання: *was* на початку, дієслово *bedeutet* у кінці."
+    },
+    {
+      "id": "regional-standard-23",
+      "type": "order",
+      "words": [
+        "In Österreich",
+        "heißt",
+        "der Januar",
+        "Jänner"
+      ],
+      "answer": [
+        "In Österreich heißt der Januar Jänner",
+        "Der Januar heißt in Österreich Jänner",
+        "Jänner heißt der Januar in Österreich",
+        "Jänner heißt in Österreich der Januar"
+      ],
+      "hint": "В Австрії січень називається Jänner.",
+      "why": "*Heißen* стоїть на другому місці, а назва, як правило, у кінці."
+    },
+    {
+      "id": "regional-standard-24",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "das Auto",
+        "vor dem Haus",
+        "parkieren"
+      ],
+      "answer": [
+        "Kannst du das Auto vor dem Haus parkieren"
+      ],
+      "hint": "Ти можеш поставити авто перед будинком? (Швейцарія)",
+      "why": "Питання починається з *kannst*, інфінітив *parkieren* стоїть у кінці, як і німецьке *parken*."
+    }
+  ]
+}

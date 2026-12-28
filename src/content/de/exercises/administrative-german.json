@@ -1,0 +1,340 @@
+{
+  "questions": [
+    {
+      "id": "administrative-german-1",
+      "type": "choice",
+      "q": "Die Nachweise ___ bis zum 15. April einzureichen.",
+      "options": [
+        "sind",
+        "haben",
+        "werden",
+        "müssen"
+      ],
+      "answer": 0,
+      "why": "*Sein* + *zu* + інфінітив має пасивний зміст «треба подати», а підмет тут — річ, яку подають. З *haben* вийшло б, що документи самі щось подають; *müssen* і *werden* не поєднуються з *zu*."
+    },
+    {
+      "id": "administrative-german-2",
+      "type": "choice",
+      "q": "Die Rückgabe der Schlüssel ___ bis Monatsende zu erfolgen.",
+      "options": [
+        "hat",
+        "ist",
+        "muss",
+        "wird"
+      ],
+      "answer": 0,
+      "why": "*Erfolgen* («відбутися») пасиву не має, тому лише *haben* + *zu*: *hat zu erfolgen*. Після *muss* інфінітив стояв би без *zu*: *muss erfolgen*."
+    },
+    {
+      "id": "administrative-german-3",
+      "type": "choice",
+      "q": "„Der Betrag ist bis Monatsende zu überweisen.“ Що це означає для вас?",
+      "options": [
+        "Ви мусите переказати гроші до кінця місяця.",
+        "Ви можете переказати гроші, якщо захочете.",
+        "Гроші вам перекажуть до кінця місяця.",
+        "Гроші вже переказано."
+      ],
+      "answer": 0,
+      "why": "*Ist … zu überweisen* з терміном — це наказ: «треба переказати». Можливість звучала б *kann überwiesen werden*, а готовий результат — *ist überwiesen*."
+    },
+    {
+      "id": "administrative-german-4",
+      "type": "choice",
+      "q": "„Eine Verlängerung der Frist kann beantragt werden.“ Що це означає для вас?",
+      "options": [
+        "За потреби ви можете попросити про довший строк.",
+        "Ви зобов'язані подовжити строк.",
+        "Строк уже подовжено.",
+        "Подовжити строк неможливо."
+      ],
+      "answer": 0,
+      "why": "*Kann beantragt werden* — можливість, а не обов'язок. Обов'язок був би *ist zu beantragen*."
+    },
+    {
+      "id": "administrative-german-5",
+      "type": "choice",
+      "q": "Gemäß ___ Mietvertrag ist die Miete am Monatsanfang fällig.",
+      "options": [
+        "dem",
+        "des",
+        "den",
+        "der"
+      ],
+      "answer": 0,
+      "why": "*Gemäß* вимагає Dativ: *der Vertrag → gemäß dem Vertrag*. Genitiv *des* спокушає, бо його мають інші офіційні прийменники, та й іменник тоді був би *Mietvertrags*."
+    },
+    {
+      "id": "administrative-german-6",
+      "type": "choice",
+      "q": "Das Angebot wurde ohne Angabe ___ Gründen abgelehnt.",
+      "options": [
+        "von",
+        "mit",
+        "für",
+        "aus"
+      ],
+      "answer": 0,
+      "why": "Іменник без артикля в множині приєднуємо через *von* + Dativ: *Angabe von Gründen*. З артиклем був би Genitiv: *Angabe der Gründe*."
+    },
+    {
+      "id": "administrative-german-7",
+      "type": "choice",
+      "q": "„Von telefonischen Anfragen ist abzusehen.“ Чого хоче установа?",
+      "options": [
+        "Щоб ви не телефонували.",
+        "Щоб ви зателефонували якнайшвидше.",
+        "Щоб ви переглянули список дзвінків.",
+        "Щоб ви чекали на дзвінок."
+      ],
+      "answer": 0,
+      "why": "*Absehen von* + Dativ — «утриматися від». Разом із *ist … zu* це ввічлива заборона. З «дивитися» (*sehen*) вислів уже не пов'язаний."
+    },
+    {
+      "id": "administrative-german-8",
+      "type": "choice",
+      "q": "Що простими словами означає „eine Prüfung der Unterlagen vornehmen“?",
+      "options": [
+        "die Unterlagen prüfen",
+        "die Unterlagen mitnehmen",
+        "die Unterlagen zurückschicken",
+        "die Prüfung bestehen"
+      ],
+      "answer": 0,
+      "why": "Зміст несе іменник *Prüfung*, а *vornehmen* майже порожнє, тож досить *prüfen*. *Prüfung* тут — перевірка, а не іспит, який складають (*bestehen*)."
+    },
+    {
+      "id": "administrative-german-9",
+      "type": "choice",
+      "q": "Der Betrag wird von der nächsten Rechnung in Abzug ___.",
+      "options": [
+        "gebracht",
+        "genommen",
+        "gestellt",
+        "gemacht"
+      ],
+      "answer": 0,
+      "why": "Стала сполука *in Abzug bringen* («вирахувати»), у пасиві *wird in Abzug gebracht*. Інші дієслова з *in Abzug* не поєднуються; простіше — *wird abgezogen*."
+    },
+    {
+      "id": "administrative-german-10",
+      "type": "choice",
+      "q": "„Gegen diesen Bescheid können Sie Widerspruch einlegen.“ Про що вас повідомляють?",
+      "options": [
+        "Ви маєте право заперечити проти рішення.",
+        "Вашу заяву вже схвалено.",
+        "Рішення ще не ухвалено.",
+        "Ви мусите сплатити штраф."
+      ],
+      "answer": 0,
+      "why": "*Der Bescheid* — рішення установи, *Widerspruch einlegen* — подати заперечення, *können* — право, а не обов'язок."
+    },
+    {
+      "id": "administrative-german-11",
+      "type": "choice",
+      "q": "Die ___ Anträge werden im Juni bearbeitet.",
+      "options": [
+        "fristgerecht eingereichten",
+        "fristgerecht eingereichte",
+        "fristgerecht einzureichen",
+        "fristgerecht einreichen"
+      ],
+      "answer": 0,
+      "why": "Після *die* у множині дієприкметник має *-en*: *eingereichten*. Прислівник *fristgerecht* не змінюється. Інфінітив перед іменником стояти не може."
+    },
+    {
+      "id": "administrative-german-12",
+      "type": "choice",
+      "q": "„Bei Rückfragen ist die Kundennummer anzugeben.“ Яке просте речення каже те саме?",
+      "options": [
+        "Wenn Sie Fragen haben, nennen Sie bitte Ihre Kundennummer.",
+        "Wenn Sie Fragen haben, nennen wir Ihnen Ihre Kundennummer.",
+        "Sie dürfen Ihre Kundennummer nennen, müssen aber nicht.",
+        "Fragen Sie uns bitte nach Ihrer Kundennummer."
+      ],
+      "answer": 0,
+      "why": "*Bei Rückfragen* → *wenn Sie Fragen haben*, *ist anzugeben* → «треба назвати». Називаєте ви, а не установа, і це обов'язок, а не дозвіл."
+    },
+    {
+      "id": "administrative-german-13",
+      "type": "choice",
+      "q": "Wir bearbeiten Ihren Antrag, ___ alle Unterlagen vorliegen.",
+      "options": [
+        "sofern",
+        "gemäß",
+        "zwecks",
+        "seitens"
+      ],
+      "answer": 0,
+      "why": "Далі ціле речення з дієсловом *vorliegen* у кінці, тому потрібен сполучник *sofern* («якщо»). *Gemäß, zwecks, seitens* — прийменники, після них стоїть іменник."
+    },
+    {
+      "id": "administrative-german-14",
+      "type": "choice",
+      "q": "Що означає „vorbehaltlich der Zustimmung des Vorstands“?",
+      "options": [
+        "лише якщо правління погодиться",
+        "тому що правління погодилося",
+        "попри незгоду правління",
+        "без участі правління"
+      ],
+      "answer": 0,
+      "why": "*Vorbehaltlich* + Genitiv — «за умови, що»: згоди ще немає, і без неї рішення не діє. Причина була б *aufgrund*, перешкода — *trotz*."
+    },
+    {
+      "id": "administrative-german-15",
+      "type": "fill",
+      "q": "Das Formular ist unterschrieben ___ (zurücksenden).",
+      "answer": [
+        "zurückzusenden"
+      ],
+      "why": "Після *ist* у значенні «треба» — *zu* + інфінітив. *Zurücksenden* відокремлюване, тому *zu* стоїть усередині: *zurückzusenden*."
+    },
+    {
+      "id": "administrative-german-16",
+      "type": "fill",
+      "q": "Die Kündigung hat schriftlich zu ___ (erfolgen).",
+      "answer": [
+        "erfolgen"
+      ],
+      "why": "Після *zu* завжди інфінітив: *hat zu erfolgen*. Partizip *erfolgt* потрібен лише в Perfekt: *ist erfolgt*."
+    },
+    {
+      "id": "administrative-german-17",
+      "type": "fill",
+      "q": "Bitte zahlen Sie unter Angabe ___ Rechnungsnummer.",
+      "answer": [
+        "der"
+      ],
+      "hint": "(означений артикль)",
+      "why": "*Unter Angabe* + Genitiv: *die Nummer → der Rechnungsnummer*. Українською теж родовий: «із зазначенням номера»."
+    },
+    {
+      "id": "administrative-german-18",
+      "type": "fill",
+      "q": "Sie können gegen ___ Bescheid Widerspruch einlegen.",
+      "answer": [
+        "den"
+      ],
+      "hint": "(der Bescheid; означений артикль)",
+      "why": "*Gegen* завжди вимагає Akkusativ: *der Bescheid → gegen den Bescheid*."
+    },
+    {
+      "id": "administrative-german-19",
+      "type": "fill",
+      "q": "Лист: „Nach Eingang der Unterlagen …“ Просто: Sobald Ihre Unterlagen ___ (eingehen) sind, melden wir uns.",
+      "answer": [
+        "eingegangen"
+      ],
+      "hint": "(Perfekt)",
+      "why": "Іменник *Eingang* повертаємо до дієслова *eingehen* («надійти»): Perfekt із *sein*, Partizip II *eingegangen*."
+    },
+    {
+      "id": "administrative-german-20",
+      "type": "fill",
+      "q": "Лист: „Der Betrag wird in Abzug gebracht.“ Просто: Wir ___ den Betrag ab.",
+      "answer": [
+        "ziehen"
+      ],
+      "hint": "(abziehen)",
+      "why": "*In Abzug bringen* = *abziehen*. У головному реченні дієслово розділяється: *wir ziehen … ab*."
+    },
+    {
+      "id": "administrative-german-21",
+      "type": "fill",
+      "q": "Eine Kopie des Zeugnisses ist ___ (beifügen).",
+      "answer": [
+        "beizufügen"
+      ],
+      "why": "*Ist* + *zu* + інфінітив; у відокремлюваного *beifügen* частка *zu* стоїть після префікса: *beizufügen*."
+    },
+    {
+      "id": "administrative-german-22",
+      "type": "order",
+      "words": [
+        "Der Antrag",
+        "ist",
+        "bis zum 1. März",
+        "schriftlich",
+        "einzureichen"
+      ],
+      "answer": [
+        "Der Antrag ist bis zum 1. März schriftlich einzureichen",
+        "Der Antrag ist schriftlich bis zum 1. März einzureichen",
+        "Bis zum 1. März ist der Antrag schriftlich einzureichen"
+      ],
+      "hint": "Заяву слід подати письмово до 1 березня.",
+      "why": "*Ist* стоїть на другому місці, а інфінітив із *zu* замикає речення."
+    },
+    {
+      "id": "administrative-german-23",
+      "type": "order",
+      "words": [
+        "Die Zahlung",
+        "hat",
+        "innerhalb von 14 Tagen",
+        "zu erfolgen"
+      ],
+      "answer": [
+        "Die Zahlung hat innerhalb von 14 Tagen zu erfolgen",
+        "Innerhalb von 14 Tagen hat die Zahlung zu erfolgen"
+      ],
+      "hint": "Оплата має надійти протягом 14 днів.",
+      "why": "*Haben* + *zu* = «мусити»: *hat* на другому місці, *zu erfolgen* у кінці."
+    },
+    {
+      "id": "administrative-german-24",
+      "type": "order",
+      "words": [
+        "Sie",
+        "können",
+        "gegen diesen Bescheid",
+        "Widerspruch",
+        "einlegen"
+      ],
+      "answer": [
+        "Sie können gegen diesen Bescheid Widerspruch einlegen",
+        "Gegen diesen Bescheid können Sie Widerspruch einlegen"
+      ],
+      "hint": "Ви можете подати заперечення проти цього рішення.",
+      "why": "Стала сполука *Widerspruch einlegen* стоїть у кінці разом: іменник, потім інфінітив."
+    },
+    {
+      "id": "administrative-german-25",
+      "type": "order",
+      "words": [
+        "Bitte",
+        "schicken",
+        "Sie",
+        "uns",
+        "die Unterlagen",
+        "zurück"
+      ],
+      "answer": [
+        "Bitte schicken Sie uns die Unterlagen zurück",
+        "Schicken Sie uns bitte die Unterlagen zurück",
+        "Schicken Sie uns die Unterlagen bitte zurück"
+      ],
+      "hint": "Надішліть нам, будь ласка, документи назад.",
+      "why": "Просте прохання замість *Die Unterlagen sind zurückzusenden*: дієслово, *Sie*, префікс *zurück* у кінці."
+    },
+    {
+      "id": "administrative-german-26",
+      "type": "order",
+      "words": [
+        "Wir",
+        "zahlen",
+        "sofern",
+        "alle Angaben",
+        "stimmen"
+      ],
+      "answer": [
+        "Wir zahlen, sofern alle Angaben stimmen",
+        "Sofern alle Angaben stimmen, zahlen wir"
+      ],
+      "hint": "Ми платимо, якщо всі дані правильні.",
+      "why": "*Sofern* — сполучник підрядного, тому *stimmen* стоїть у кінці. Якщо підрядне перше, головне починається з дієслова: *zahlen wir*."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "id": "nested-clauses-1",
+      "type": "choice",
+      "q": "Er sagte, dass er, obwohl er krank ___, gekommen sei.",
+      "options": [
+        "war",
+        "gekommen",
+        "gewesen",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Кожен сполучник має закрити своє дієслово: *obwohl er krank war*. Частину з *dass* закриває *gekommen sei*. Інфінітив або Partizip самі частину не закривають."
+    },
+    {
+      "id": "nested-clauses-2",
+      "type": "choice",
+      "q": "Das Buch, das du mir geliehen hast, ___ noch nicht gelesen.",
+      "options": [
+        "habe ich",
+        "ich habe",
+        "ich",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "*Das Buch* разом із підрядним — одне перше місце, тому далі йде дієслово *habe*, а потім підмет *ich*."
+    },
+    {
+      "id": "nested-clauses-3",
+      "type": "choice",
+      "q": "Ich verstehe, dass du müde bist und ___.",
+      "options": [
+        "nach Hause willst",
+        "willst nach Hause",
+        "du willst nach Hause",
+        "nach Hause wollen"
+      ],
+      "answer": 0,
+      "why": "*dass* спільне для обох частин, тому й у другій дієслово стоїть у кінці: *nach Hause willst*. Підмет *du* — однина, отже, не *wollen*."
+    },
+    {
+      "id": "nested-clauses-4",
+      "type": "choice",
+      "q": "Das ist ein Mann, den ich ___.",
+      "options": [
+        "zu kennen glaube",
+        "kennen glaube",
+        "zu glauben kenne",
+        "glaube kennen"
+      ],
+      "answer": 0,
+      "why": "«Якого я, здається, знаю»: *glauben* потребує *zu* + інфінітив, а відмінюване *glaube* закриває підрядне. Знати — це *kennen*, а *glaube* — головне дієслово частини."
+    },
+    {
+      "id": "nested-clauses-5",
+      "type": "choice",
+      "q": "Das ist ein Buch, ___ ich denke, dass es dir gefällt.",
+      "options": [
+        "von dem",
+        "das",
+        "dass",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "«Про яку я думаю, що…» — *von dem ich denke, dass*. Після *das* речення було б зайнято двічі: *das* і *es*."
+    },
+    {
+      "id": "nested-clauses-6",
+      "type": "choice",
+      "q": "Weil der Zug, mit dem wir fahren wollten, Verspätung ___, kamen wir zu spät.",
+      "options": [
+        "hatte",
+        "hatten",
+        "haben",
+        "gehabt"
+      ],
+      "answer": 0,
+      "why": "*weil* закриває *hatte*, а вставку — *wollten*. Підмет частини з *weil* — *der Zug*, однина."
+    },
+    {
+      "id": "nested-clauses-7",
+      "type": "choice",
+      "q": "„Er sagte, dass er, obwohl er krank war, gekommen sei.“ Що закриває частину, яку відкрило *dass*?",
+      "options": [
+        "gekommen sei",
+        "krank war",
+        "sagte",
+        "obwohl er"
+      ],
+      "answer": 0,
+      "why": "Якщо прибрати вставку, лишиться *dass er gekommen sei*. *krank war* закриває частину з *obwohl*, а *sagte* належить головному реченню."
+    },
+    {
+      "id": "nested-clauses-8",
+      "type": "choice",
+      "q": "Ich glaube, dass wir, wenn es regnet, ___.",
+      "options": [
+        "zu Hause bleiben",
+        "bleiben zu Hause",
+        "zu Hause bleibt",
+        "bleiben wir zu Hause"
+      ],
+      "answer": 0,
+      "why": "Після вставки частина з *dass* триває: дієслово *bleiben* стоїть у кінці. Перестановка *bleiben wir* потрібна лише в головному реченні."
+    },
+    {
+      "id": "nested-clauses-9",
+      "type": "choice",
+      "q": "Welcher Satz ist richtig gebaut?",
+      "options": [
+        "Er sagt, dass er versucht, das Problem zu lösen, das uns alle beschäftigt.",
+        "Er sagt, dass er versucht, zu lösen das Problem, das uns alle beschäftigt.",
+        "Er sagt, dass versucht er, das Problem zu lösen, das uns alle beschäftigt.",
+        "Er sagt, dass er versucht, das Problem lösen, das uns alle beschäftigt."
+      ],
+      "answer": 0,
+      "why": "*versucht* закриває частину з *dass*, *zu lösen* стоїть у кінці своєї групи, *beschäftigt* — у кінці відносного підрядного. Після *versuchen* потрібне *zu*."
+    },
+    {
+      "id": "nested-clauses-10",
+      "type": "choice",
+      "q": "Die Nachbarin, die der Arzt, den wir gerufen hatten, untersuchte, war sehr nervös. Хто кого оглядав?",
+      "options": [
+        "Лікар оглядав сусідку.",
+        "Сусідка оглядала лікаря.",
+        "Ми оглядали сусідку.",
+        "Ми оглядали лікаря."
+      ],
+      "answer": 0,
+      "why": "Без вставки: *die Nachbarin, die der Arzt untersuchte*. *der Arzt* — Nominativ, отже, діє він; *den wir gerufen hatten* лише пояснює, який це лікар."
+    },
+    {
+      "id": "nested-clauses-11",
+      "type": "choice",
+      "q": "Es tut ihm leid, dass er gestern nicht ___.",
+      "options": [
+        "hat kommen können",
+        "kommen gekonnt hat",
+        "hat kommen gekonnt",
+        "hat gekommen können"
+      ],
+      "answer": 0,
+      "why": "У Perfekt модальне дієслово при іншому інфінітиві має форму інфінітива, а *hat* стоїть перед обома: *hat kommen können*. Простіше — *kommen konnte*."
+    },
+    {
+      "id": "nested-clauses-12",
+      "type": "choice",
+      "q": "„Ich glaube, dass, wenn wir nichts tun, die Kosten steigen.“ Welcher Satz bedeutet dasselbe?",
+      "options": [
+        "Ich glaube, dass die Kosten steigen, wenn wir nichts tun.",
+        "Ich glaube, dass wir nichts tun, wenn die Kosten steigen.",
+        "Ich glaube nicht, dass die Kosten steigen, wenn wir nichts tun.",
+        "Wenn die Kosten steigen, glaube ich, dass wir nichts tun."
+      ],
+      "answer": 0,
+      "why": "Умова — *wenn wir nichts tun*, наслідок — *die Kosten steigen*. Якщо перенести умову в кінець, зміст той самий, а два сполучники вже не стоять поруч."
+    },
+    {
+      "id": "nested-clauses-13",
+      "type": "choice",
+      "q": "Dass er trotz seiner Krankheit gekommen ist, ___.",
+      "options": [
+        "hat alle überrascht",
+        "alle hat überrascht",
+        "alle überrascht hat",
+        "überrascht alle hat"
+      ],
+      "answer": 0,
+      "why": "Усе підрядне з *dass* займає перше місце, тому далі йде дієслово головного речення: *hat*. У кінці стоїть лише *überrascht*."
+    },
+    {
+      "id": "nested-clauses-14",
+      "type": "fill",
+      "q": "Ich weiß nicht, ob sie noch hier arbeitet oder schon umgezogen ___.",
+      "answer": [
+        "ist"
+      ],
+      "hint": "(допоміжне дієслово)",
+      "why": "*ob* спільне для обох частин, тому й друга закінчується відмінюваним дієсловом. *umziehen* має Perfekt із *sein*: *umgezogen ist*."
+    },
+    {
+      "id": "nested-clauses-15",
+      "type": "fill",
+      "q": "Sie sagte, dass sie keine Zeit habe ___ dass sie später anrufe.",
+      "answer": [
+        "und"
+      ],
+      "hint": "(і)",
+      "why": "Два підрядні з *dass* поєднує *und*. Повторене *dass* показує, що й друга думка належить їй, а не автору."
+    },
+    {
+      "id": "nested-clauses-16",
+      "type": "fill",
+      "q": "Das ist eine Frau, von ___ ich glaube, dass sie die Stelle bekommt.",
+      "answer": [
+        "der",
+        "welcher"
+      ],
+      "hint": "(відносне слово)",
+      "why": "*von* + Dativ, жіночий рід: *von der*. У частині з *dass* потрібне ще й *sie*, бо це окреме речення."
+    },
+    {
+      "id": "nested-clauses-17",
+      "type": "fill",
+      "q": "Er fragte, ob wir, wenn das Wetter schön ist, mit ihm wandern ___ (wollen).",
+      "answer": [
+        "wollen",
+        "wollten"
+      ],
+      "why": "Частину з *ob* закриває відмінюване дієслово; її підмет — *wir*, а не *das Wetter*. Можливі *wollen* і *wollten*."
+    },
+    {
+      "id": "nested-clauses-18",
+      "type": "fill",
+      "q": "Weil er versucht, alles allein ___ schaffen, dauert es so lange.",
+      "answer": [
+        "zu"
+      ],
+      "why": "*versuchen* потребує групи з *zu*: *alles allein zu schaffen*. Дієслово *versucht* уже закрило частину з *weil*."
+    },
+    {
+      "id": "nested-clauses-19",
+      "type": "fill",
+      "q": "Dass die Firma, die erst im Mai gegründet wurde, schon Gewinn macht, ___ (überraschen, Präsens) alle.",
+      "answer": [
+        "überrascht"
+      ],
+      "why": "Підмет головного речення — ціле підрядне з *dass*, тому дієслово в третій особі однини: *überrascht*. Воно стоїть одразу після коми."
+    },
+    {
+      "id": "nested-clauses-20",
+      "type": "fill",
+      "q": "Er ging früh ins Bett, weil er müde war und am nächsten Tag früh aufstehen ___ (müssen).",
+      "answer": [
+        "musste"
+      ],
+      "why": "*weil* спільне, отже, *musste* стоїть у кінці другої частини. Час той самий, що й у *war*."
+    },
+    {
+      "id": "nested-clauses-21",
+      "type": "order",
+      "words": [
+        "Ich glaube",
+        "dass",
+        "wir",
+        "wenn es regnet",
+        "zu Hause",
+        "bleiben"
+      ],
+      "answer": [
+        "Ich glaube, dass wir, wenn es regnet, zu Hause bleiben",
+        "Ich glaube, dass wir zu Hause bleiben, wenn es regnet",
+        "Ich glaube, dass, wenn es regnet, wir zu Hause bleiben"
+      ],
+      "hint": "Я думаю, що ми лишимося вдома, якщо піде дощ.",
+      "why": "*bleiben* закриває частину з *dass*. Умова може стояти всередині або, що легше читати, у кінці."
+    },
+    {
+      "id": "nested-clauses-22",
+      "type": "order",
+      "words": [
+        "Er ging",
+        "weil",
+        "er",
+        "müde",
+        "war",
+        "und",
+        "nach Hause",
+        "wollte"
+      ],
+      "answer": [
+        "Er ging, weil er müde war und nach Hause wollte",
+        "Er ging, weil er nach Hause wollte und müde war"
+      ],
+      "hint": "Він пішов, бо втомився й хотів додому.",
+      "why": "Один *weil* на дві частини: *war* і *wollte* стоять кожне в кінці своєї."
+    },
+    {
+      "id": "nested-clauses-23",
+      "type": "order",
+      "words": [
+        "Das ist",
+        "ein",
+        "Mann",
+        "den",
+        "ich",
+        "zu",
+        "kennen",
+        "glaube"
+      ],
+      "answer": [
+        "Das ist ein Mann, den ich zu kennen glaube"
+      ],
+      "hint": "Це чоловік, якого я, здається, знаю.",
+      "why": "*zu kennen* стоїть перед *glaube*, бо відмінюване дієслово закриває підрядне."
+    },
+    {
+      "id": "nested-clauses-24",
+      "type": "order",
+      "words": [
+        "Sie sagte",
+        "dass sie",
+        "obwohl sie",
+        "krank war",
+        "gekommen sei"
+      ],
+      "answer": [
+        "Sie sagte, dass sie, obwohl sie krank war, gekommen sei",
+        "Sie sagte, dass sie gekommen sei, obwohl sie krank war"
+      ],
+      "hint": "Вона сказала, що прийшла, хоч і була хвора.",
+      "why": "Що відкрито останнім, закривається першим: *obwohl … krank war*, потім *gekommen sei*. Частину з *obwohl* можна й винести в кінець."
+    },
+    {
+      "id": "nested-clauses-25",
+      "type": "order",
+      "words": [
+        "Das Buch",
+        "das",
+        "du",
+        "mir",
+        "geliehen",
+        "hast",
+        "war",
+        "spannend"
+      ],
+      "answer": [
+        "Das Buch, das du mir geliehen hast, war spannend"
+      ],
+      "hint": "Книжка, яку ти мені позичив, була захоплива.",
+      "why": "*hast* закриває відносне підрядне, а *war* продовжує головне речення."
+    }
+  ]
+}

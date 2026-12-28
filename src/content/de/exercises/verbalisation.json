@@ -1,0 +1,315 @@
+{
+  "questions": [
+    {
+      "id": "verbalisation-1",
+      "type": "choice",
+      "q": "Nach Abschluss der Arbeiten zogen wir ein. → Nachdem ___ abgeschlossen worden waren, zogen wir ein.",
+      "options": [
+        "die Arbeiten",
+        "der Arbeiten",
+        "den Arbeiten",
+        "das Arbeiten"
+      ],
+      "answer": 0,
+      "why": "У реченні *die Arbeiten* — підмет пасиву, тому Nominativ. Genitiv *der Arbeiten* належав іменниковій групі й у речення не переходить; *waren* показує множину."
+    },
+    {
+      "id": "verbalisation-2",
+      "type": "choice",
+      "q": "Nach der Prüfung der Anträge bekamen alle eine Antwort. → Nachdem die Anträge ___, bekamen alle eine Antwort.",
+      "options": [
+        "geprüft worden waren",
+        "geprüft hatten",
+        "prüfen worden waren",
+        "geprüft worden waren sein"
+      ],
+      "answer": 0,
+      "why": "Заяви не перевіряють самі себе, виконавця не названо, тому пасив: *geprüft worden waren*. *geprüft hatten* зробило б заяви виконавцем."
+    },
+    {
+      "id": "verbalisation-3",
+      "type": "choice",
+      "q": "Bei der Ankunft des Zuges gestern regnete es. → ___ der Zug gestern ankam, regnete es.",
+      "options": [
+        "Als",
+        "Wenn",
+        "Falls",
+        "Damit"
+      ],
+      "answer": 0,
+      "why": "Один раз у минулому (*gestern*) — *als*. *wenn* у минулому означає «щоразу, коли», *falls* — «якщо раптом», *damit* — «щоб»."
+    },
+    {
+      "id": "verbalisation-4",
+      "type": "choice",
+      "q": "Zur Vermeidung von Fehlern lesen wir alles zweimal. → ___, lesen wir alles zweimal.",
+      "options": [
+        "Um Fehler zu vermeiden",
+        "Um Fehler vermeiden",
+        "Damit Fehler zu vermeiden",
+        "Um von Fehlern zu vermeiden"
+      ],
+      "answer": 0,
+      "why": "Мета з тим самим підметом (*wir*) — *um … zu*: *um Fehler zu vermeiden*. Без *zu* конструкція неповна, *damit* вимагає підмета й відмінюваного дієслова, а *von* належало іменнику."
+    },
+    {
+      "id": "verbalisation-5",
+      "type": "choice",
+      "q": "Zur besseren Orientierung der Besucher hängen wir Pläne auf. → Wir hängen Pläne auf, ___.",
+      "options": [
+        "damit sich die Besucher besser orientieren",
+        "um die Besucher sich besser zu orientieren",
+        "um sich besser zu orientieren",
+        "damit die Besucher sich besser zu orientieren"
+      ],
+      "answer": 0,
+      "why": "Орієнтуються відвідувачі, а плани вішаємо ми: підмети різні, тому *damit*. *um sich besser zu orientieren* стосувалося б нас самих."
+    },
+    {
+      "id": "verbalisation-6",
+      "type": "choice",
+      "q": "Mangels Personals bleibt die Station zu. → Weil Personal ___, bleibt die Station zu.",
+      "options": [
+        "fehlt",
+        "mangels",
+        "gefehlt",
+        "fehlen"
+      ],
+      "answer": 0,
+      "why": "*mangels* означає нестачу, у реченні її передає дієслово *fehlen*: *Personal fehlt*. *Personal* — однина, тому не *fehlen*."
+    },
+    {
+      "id": "verbalisation-7",
+      "type": "choice",
+      "q": "Bei Bedarf rufen wir Sie an. → Wir rufen Sie an, ___.",
+      "options": [
+        "wenn es nötig ist",
+        "weil es nötig war",
+        "obwohl es nötig ist",
+        "damit es nötig ist"
+      ],
+      "answer": 0,
+      "why": "*bei Bedarf* ховає умову й «треба»: «якщо буде потрібно» — *wenn es nötig ist*. Причина, допуст чи мета змінили б зміст."
+    },
+    {
+      "id": "verbalisation-8",
+      "type": "choice",
+      "q": "Ungeachtet der Warnungen fuhr er los. → ___ man ihn gewarnt hatte, fuhr er los.",
+      "options": [
+        "Obwohl",
+        "Weil",
+        "Damit",
+        "Sofern"
+      ],
+      "answer": 0,
+      "why": "*ungeachtet* — «незважаючи на», тобто допуст: *obwohl*. *weil* зробило б застереження причиною поїздки."
+    },
+    {
+      "id": "verbalisation-9",
+      "type": "choice",
+      "q": "Zwecks Klärung der Lage trafen sich alle. Що це означає?",
+      "options": [
+        "Усі зустрілися, щоб з'ясувати ситуацію.",
+        "Усі зустрілися, бо ситуацію вже з'ясували.",
+        "Усі зустрілися, хоча ситуація була ясна.",
+        "Усі зустрілися, після того як з'ясували ситуацію."
+      ],
+      "answer": 0,
+      "why": "*zwecks* називає мету: *um die Lage zu klären*. Причину передало б *wegen*, допуст — *trotz*, час — *nach*."
+    },
+    {
+      "id": "verbalisation-10",
+      "type": "choice",
+      "q": "Nach ihrer Rückkehr rief Anna an. → Nachdem ___, rief Anna an.",
+      "options": [
+        "sie zurückgekehrt war",
+        "ihre zurückgekehrt war",
+        "sie zurückkehrt",
+        "ihr zurückgekehrt war"
+      ],
+      "answer": 0,
+      "why": "Присвійне *ihrer* ховає виконавця, він стає підметом *sie*. Раніша дія в минулому — Plusquamperfekt: *zurückgekehrt war*."
+    },
+    {
+      "id": "verbalisation-11",
+      "type": "choice",
+      "q": "Wegen der deutlichen Steigerung der Kosten wird gespart. → Weil die Kosten ___ gestiegen sind, wird gespart.",
+      "options": [
+        "deutlich",
+        "deutlichen",
+        "deutliche",
+        "deutlicher Weise"
+      ],
+      "answer": 0,
+      "why": "Прикметник біля іменника стає прислівником біля дієслова й втрачає закінчення: *deutlich gestiegen*."
+    },
+    {
+      "id": "verbalisation-12",
+      "type": "choice",
+      "q": "Nach der Prüfung der Anträge durch die Behörde … Яке підрядне передає цей зміст?",
+      "options": [
+        "nachdem die Behörde die Anträge geprüft hatte",
+        "nachdem die Anträge die Behörde geprüft hatten",
+        "nachdem die Behörde geprüft worden war",
+        "nachdem der Behörde die Anträge geprüft hatte"
+      ],
+      "answer": 0,
+      "why": "*durch die Behörde* називає виконавця, він стає підметом, а Genitiv *der Anträge* — додатком. В інших реченнях установу перевіряють або вона стоїть у чужому відмінку."
+    },
+    {
+      "id": "verbalisation-13",
+      "type": "choice",
+      "q": "Яке підрядне передає зміст групи „Regeln zum Schutz der Kinder“?",
+      "options": [
+        "Regeln, die die Kinder schützen sollen",
+        "Regeln, die von den Kindern geschützt werden",
+        "Regeln, vor denen man die Kinder schützt",
+        "Regeln, die von den Kindern gemacht wurden"
+      ],
+      "answer": 0,
+      "why": "*zum Schutz* ховає мету: правила мають захищати дітей, тому *schützen sollen*. Genitiv *der Kinder* тут об'єкт, а не виконавець, отже, діти нічого не захищають і не створюють."
+    },
+    {
+      "id": "verbalisation-14",
+      "type": "fill",
+      "q": "Nach Abschluss der Prüfung erhielten alle ein Zeugnis. → Nachdem die Prüfung ___ (abschließen) worden war, erhielten alle ein Zeugnis.",
+      "answer": [
+        "abgeschlossen"
+      ],
+      "why": "Виконавця немає, тому пасив у Plusquamperfekt: *abgeschlossen worden war*. Partizip II від *abschließen* — *abgeschlossen*."
+    },
+    {
+      "id": "verbalisation-15",
+      "type": "fill",
+      "q": "Nach der Reparatur des Autos fuhren wir weiter. → Nachdem das Auto repariert worden ___, fuhren wir weiter.",
+      "answer": [
+        "war"
+      ],
+      "why": "Головне речення в минулому (*fuhren*), раніша дія — Plusquamperfekt пасиву: *repariert worden war*. Допоміжне дієслово — *sein*."
+    },
+    {
+      "id": "verbalisation-16",
+      "type": "fill",
+      "q": "Mangels Fachkräften schließt die Klinik. → Die Klinik schließt, weil es ___ Fachkräften fehlt.",
+      "answer": [
+        "an"
+      ],
+      "why": "*es fehlt an* + Dativ передає нестачу, приховану в *mangels*: *an Fachkräften*."
+    },
+    {
+      "id": "verbalisation-17",
+      "type": "fill",
+      "q": "Während der Durchführung der Arbeiten bleibt die Brücke gesperrt. → Während die Arbeiten durchgeführt ___, bleibt die Brücke gesperrt.",
+      "answer": [
+        "werden"
+      ],
+      "why": "Виконавця не названо, дія триває тепер: Präsens пасиву, *durchgeführt werden*."
+    },
+    {
+      "id": "verbalisation-18",
+      "type": "fill",
+      "q": "Zur Senkung der Kosten schließen wir ein Büro. → Um die Kosten ___ (senken), schließen wir ein Büro.",
+      "answer": [
+        "zu senken"
+      ],
+      "why": "Мета з тим самим підметом — *um … zu*: *um die Kosten zu senken*."
+    },
+    {
+      "id": "verbalisation-19",
+      "type": "fill",
+      "q": "Beim Betreten des Raumes grüßte er gestern niemanden. → Als er ___ betrat, grüßte er gestern niemanden.",
+      "answer": [
+        "den Raum"
+      ],
+      "hint": "(der Raum)",
+      "why": "Genitiv *des Raumes* знову стає додатком дієслова: *den Raum betreten*, Akkusativ."
+    },
+    {
+      "id": "verbalisation-20",
+      "type": "fill",
+      "q": "Auf Wunsch der Kundin ändern wir den Text. → Wenn die Kundin es ___ (wünschen), ändern wir den Text.",
+      "answer": [
+        "wünscht"
+      ],
+      "why": "*auf Wunsch* ховає «якщо вона цього хоче». Genitiv *der Kundin* стає підметом, дієслово в однині: *wünscht*."
+    },
+    {
+      "id": "verbalisation-21",
+      "type": "order",
+      "words": [
+        "Nachdem",
+        "der",
+        "Vertrag",
+        "unterschrieben",
+        "worden",
+        "war",
+        "gingen",
+        "alle"
+      ],
+      "answer": [
+        "Nachdem der Vertrag unterschrieben worden war, gingen alle",
+        "Alle gingen, nachdem der Vertrag unterschrieben worden war"
+      ],
+      "hint": "Після того як договір підписали, усі пішли.",
+      "why": "Пасив у кінці підрядного: *unterschrieben worden war*. Якщо підрядне перше, головне починається з *gingen*."
+    },
+    {
+      "id": "verbalisation-22",
+      "type": "order",
+      "words": [
+        "Bleibt",
+        "das",
+        "Büro",
+        "zu",
+        "weil",
+        "Personal",
+        "fehlt"
+      ],
+      "answer": [
+        "Bleibt das Büro zu, weil Personal fehlt"
+      ],
+      "hint": "Офіс лишається зачиненим, бо бракує персоналу?",
+      "why": "*mangels Personals* живою мовою — *weil Personal fehlt*; дієслово в кінці."
+    },
+    {
+      "id": "verbalisation-23",
+      "type": "order",
+      "words": [
+        "Als",
+        "sie",
+        "den",
+        "Raum",
+        "betrat",
+        "grüßte",
+        "niemand"
+      ],
+      "answer": [
+        "Als sie den Raum betrat, grüßte niemand",
+        "Niemand grüßte, als sie den Raum betrat"
+      ],
+      "hint": "Коли вона зайшла до кімнати, ніхто не привітався.",
+      "why": "Один раз у минулому — *als*, *betrat* у кінці. Після підрядного головне починається з *grüßte*."
+    },
+    {
+      "id": "verbalisation-24",
+      "type": "order",
+      "words": [
+        "Wir",
+        "sprechen",
+        "langsam",
+        "damit",
+        "uns",
+        "alle",
+        "verstehen"
+      ],
+      "answer": [
+        "Wir sprechen langsam, damit uns alle verstehen",
+        "Wir sprechen langsam, damit alle uns verstehen",
+        "Damit uns alle verstehen, sprechen wir langsam",
+        "Damit alle uns verstehen, sprechen wir langsam"
+      ],
+      "hint": "Ми говоримо повільно, щоб нас усі розуміли.",
+      "why": "Розуміють інші, а говоримо ми: підмети різні, тому *damit*. Займенник *uns* може стояти перед *alle* або після нього."
+    }
+  ]
+}

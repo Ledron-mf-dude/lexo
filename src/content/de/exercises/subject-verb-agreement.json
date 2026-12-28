@@ -1,0 +1,332 @@
+{
+  "questions": [
+    {
+      "id": "subject-verb-agreement-1",
+      "type": "choice",
+      "q": "Die Polizei ___ gestern zwei Verdächtige festgenommen.",
+      "options": [
+        "hat",
+        "haben",
+        "ist",
+        "sind"
+      ],
+      "answer": 0,
+      "why": "*Die Polizei* — іменник в однині, хоч ідеться про багатьох людей: *hat*. *Festnehmen* утворює Perfekt із *haben*, а не з *sein*."
+    },
+    {
+      "id": "subject-verb-agreement-2",
+      "type": "choice",
+      "q": "Die USA ___ das Abkommen noch nicht unterzeichnet.",
+      "options": [
+        "haben",
+        "hat",
+        "habt",
+        "hast"
+      ],
+      "answer": 0,
+      "why": "*Die USA* — множина (*die Vereinigten Staaten*), тому *haben*. Одна країна тут не означає однини."
+    },
+    {
+      "id": "subject-verb-agreement-3",
+      "type": "choice",
+      "q": "Auf dem Foto siehst du zwei Personen. ___ meine Eltern.",
+      "options": [
+        "Das sind",
+        "Das ist",
+        "Es ist",
+        "Das seid"
+      ],
+      "answer": 0,
+      "why": "Після *das* дієслово узгоджується з іменником: *Eltern* — множина, отже, *sind*. Українське «це» такої підказки не дає."
+    },
+    {
+      "id": "subject-verb-agreement-4",
+      "type": "choice",
+      "q": "Meine Familie ___ jeden Sommer ans Meer.",
+      "options": [
+        "fährt",
+        "fahren",
+        "fahrt",
+        "fahre"
+      ],
+      "answer": 0,
+      "why": "*Meine Familie* — однина, третя особа: *fährt*. Множина була б із *meine Eltern* або *wir*."
+    },
+    {
+      "id": "subject-verb-agreement-5",
+      "type": "choice",
+      "q": "Du und ich ___ morgen frei.",
+      "options": [
+        "haben",
+        "hast",
+        "hat",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "*Du und ich* = *wir*, тому *haben*. Дієслово не може узгодитися лише з одним із двох."
+    },
+    {
+      "id": "subject-verb-agreement-6",
+      "type": "choice",
+      "q": "Du und Lukas ___ euch gut vorbereitet.",
+      "options": [
+        "habt",
+        "hast",
+        "hat",
+        "habe"
+      ],
+      "answer": 0,
+      "why": "*Du und Lukas* = *ihr*, тому *habt*; на це вказує і займенник *euch*."
+    },
+    {
+      "id": "subject-verb-agreement-7",
+      "type": "choice",
+      "q": "Nur ein Prozent der Fläche ___ bebaut.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "seid"
+      ],
+      "answer": 0,
+      "why": "Після *ein Prozent* з іменником в однині — однина: *ist*. Множина починається з двох відсотків."
+    },
+    {
+      "id": "subject-verb-agreement-8",
+      "type": "choice",
+      "q": "Zwanzig Prozent der Befragten ___ dagegen.",
+      "options": [
+        "sind",
+        "ist",
+        "seid",
+        "bin"
+      ],
+      "answer": 0,
+      "why": "Число більше за одиницю, а *der Befragten* — множина, тому *sind*."
+    },
+    {
+      "id": "subject-verb-agreement-9",
+      "type": "choice",
+      "q": "Die Zahl der Anfragen ___ seit Wochen.",
+      "options": [
+        "steigt",
+        "steigen",
+        "steigst",
+        "gestiegen"
+      ],
+      "answer": 0,
+      "why": "Підмет — *die Zahl*, однина; *der Anfragen* лише пояснює, чого саме. Partizip *gestiegen* потребував би *ist*."
+    },
+    {
+      "id": "subject-verb-agreement-10",
+      "type": "choice",
+      "q": "Es ___ noch zwei Punkte offen.",
+      "options": [
+        "sind",
+        "ist",
+        "gibt",
+        "seid"
+      ],
+      "answer": 0,
+      "why": "Тут *es* лише займає перше місце, а справжній підмет — *zwei Punkte*: *sind*. *Es gibt* потребувало б Akkusativ без *offen*: *Es gibt noch zwei Punkte*."
+    },
+    {
+      "id": "subject-verb-agreement-11",
+      "type": "choice",
+      "q": "Die Mehrheit hat abgestimmt. ___ fordert schnelle Reformen.",
+      "options": [
+        "Sie",
+        "Es",
+        "Er",
+        "Wir"
+      ],
+      "answer": 0,
+      "why": "*Die Mehrheit* — жіночий рід, однина, тому займенник *sie* з дієсловом *fordert*."
+    },
+    {
+      "id": "subject-verb-agreement-12",
+      "type": "choice",
+      "q": "„Eine Reihe von Studien zeigt / zeigen einen Effekt.“ Яке твердження слушне?",
+      "options": [
+        "Прийнятні обидві форми, однина граматично точніша.",
+        "Можлива лише множина, бо досліджень багато.",
+        "Можлива лише однина, множина — помилка.",
+        "Число залежить від часу дієслова."
+      ],
+      "answer": 0,
+      "why": "Головне слово *Reihe* стоїть в однині, а зміст — множина, тому трапляються обидві форми. У науковому тексті однина безпечніша."
+    },
+    {
+      "id": "subject-verb-agreement-13",
+      "type": "choice",
+      "q": "Die Ergebnisse der Umfrage, an der nur eine kleine Gruppe teilnahm, ___ mit Vorsicht zu betrachten.",
+      "options": [
+        "sind",
+        "ist",
+        "haben",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "Підмет — *die Ergebnisse*, множина, хоч найближчий іменник *Gruppe* в однині. *Sein* + *zu* = «слід розглядати»; *haben zu* мало б активний зміст."
+    },
+    {
+      "id": "subject-verb-agreement-14",
+      "type": "fill",
+      "q": "Die Ferien ___ (beginnen) am Montag.",
+      "answer": [
+        "beginnen"
+      ],
+      "hint": "(Präsens)",
+      "why": "*Die Ferien* вживають лише в множині: *beginnen*. Українське «канікули» теж множина."
+    },
+    {
+      "id": "subject-verb-agreement-15",
+      "type": "fill",
+      "q": "Die Vereinten Nationen ___ (haben) den Bericht veröffentlicht.",
+      "answer": [
+        "haben"
+      ],
+      "hint": "(Präsens)",
+      "why": "Назва стоїть у множині (*Nationen*), тому *haben*, хоч це одна організація."
+    },
+    {
+      "id": "subject-verb-agreement-16",
+      "type": "fill",
+      "q": "Die Hälfte der Gäste ___ (sein) schon gegangen, als wir kamen.",
+      "answer": [
+        "war",
+        "waren"
+      ],
+      "hint": "(Präteritum)",
+      "why": "Обидва числа прийнятні: *war* узгоджується з *die Hälfte*, *waren* — зі змістом «багато гостей». Граматично точніша однина."
+    },
+    {
+      "id": "subject-verb-agreement-17",
+      "type": "fill",
+      "q": "Eine Reihe von Studien ___ (belegen) diesen Zusammenhang.",
+      "answer": [
+        "belegt",
+        "belegen"
+      ],
+      "hint": "(Präsens)",
+      "why": "*Eine Reihe* — однина, тому *belegt*; за змістом досліджень багато, тому прийнятне й *belegen*."
+    },
+    {
+      "id": "subject-verb-agreement-18",
+      "type": "fill",
+      "q": "Weder der Direktor noch die Sekretärin ___ (haben) heute Zeit.",
+      "answer": [
+        "hat",
+        "haben"
+      ],
+      "hint": "(Präsens)",
+      "why": "Після *weder … noch* з двома іменниками в однині правильні обидва числа."
+    },
+    {
+      "id": "subject-verb-agreement-19",
+      "type": "fill",
+      "q": "Der Preis der neuen Wohnungen ___ (sinken) langsam.",
+      "answer": [
+        "sinkt"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підмет — *der Preis*, а не *Wohnungen*: однина *sinkt*."
+    },
+    {
+      "id": "subject-verb-agreement-20",
+      "type": "fill",
+      "q": "Tom und du, ihr ___ (sein) herzlich eingeladen.",
+      "answer": [
+        "seid"
+      ],
+      "hint": "(Präsens)",
+      "why": "*Tom und du* = *ihr*, це слово є і в реченні: *ihr seid*."
+    },
+    {
+      "id": "subject-verb-agreement-21",
+      "type": "order",
+      "words": [
+        "Die Mehrheit",
+        "der Befragten",
+        "ist",
+        "mit dem Vorschlag",
+        "zufrieden"
+      ],
+      "answer": [
+        "Die Mehrheit der Befragten ist mit dem Vorschlag zufrieden",
+        "Mit dem Vorschlag ist die Mehrheit der Befragten zufrieden"
+      ],
+      "hint": "Більшість опитаних задоволена пропозицією.",
+      "why": "Дієслово узгоджене з *die Mehrheit*: *ist*. Genitiv *der Befragten* стоїть одразу після головного слова."
+    },
+    {
+      "id": "subject-verb-agreement-22",
+      "type": "order",
+      "words": [
+        "Das",
+        "sind",
+        "die wichtigsten",
+        "Ergebnisse",
+        "der Studie"
+      ],
+      "answer": [
+        "Das sind die wichtigsten Ergebnisse der Studie"
+      ],
+      "hint": "Це найважливіші результати дослідження.",
+      "why": "*Das* + *sind*, бо *Ergebnisse* — множина."
+    },
+    {
+      "id": "subject-verb-agreement-23",
+      "type": "order",
+      "words": [
+        "Es",
+        "sind",
+        "noch",
+        "viele Fragen",
+        "offen"
+      ],
+      "answer": [
+        "Es sind noch viele Fragen offen"
+      ],
+      "hint": "Ще багато питань лишаються відкритими.",
+      "why": "*Es* займає перше місце, а *sind* узгоджене з *viele Fragen*."
+    },
+    {
+      "id": "subject-verb-agreement-24",
+      "type": "order",
+      "words": [
+        "Die Polizei",
+        "hat",
+        "den Fahrer",
+        "nach kurzer Zeit",
+        "gefunden"
+      ],
+      "answer": [
+        "Die Polizei hat den Fahrer nach kurzer Zeit gefunden",
+        "Die Polizei hat nach kurzer Zeit den Fahrer gefunden",
+        "Nach kurzer Zeit hat die Polizei den Fahrer gefunden",
+        "Den Fahrer hat die Polizei nach kurzer Zeit gefunden"
+      ],
+      "hint": "Поліція невдовзі знайшла водія.",
+      "why": "*Die Polizei* — однина, тому *hat*, де б не стояв підмет."
+    },
+    {
+      "id": "subject-verb-agreement-25",
+      "type": "order",
+      "words": [
+        "Zehn Prozent",
+        "der Schüler",
+        "kommen",
+        "mit dem Auto",
+        "zur Schule"
+      ],
+      "answer": [
+        "Zehn Prozent der Schüler kommen mit dem Auto zur Schule",
+        "Mit dem Auto kommen zehn Prozent der Schüler zur Schule",
+        "Zur Schule kommen zehn Prozent der Schüler mit dem Auto"
+      ],
+      "hint": "Десять відсотків учнів їздять до школи автомобілем.",
+      "why": "Після *zehn Prozent* з іменником у множині — множина: *kommen*."
+    }
+  ]
+}

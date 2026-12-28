@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "nominalisation-advanced-1",
+      "type": "choice",
+      "q": "Man hilft den Opfern. → die Hilfe ___",
+      "options": [
+        "für die Opfer",
+        "der Opfer",
+        "den Opfern",
+        "an den Opfern"
+      ],
+      "answer": 0,
+      "why": "Dativ дієслова не переходить у Genitiv: іменник *Hilfe* бере *für* + Akkusativ. *die Hilfe der Opfer* означало б, що допомагають самі постраждалі."
+    },
+    {
+      "id": "nominalisation-advanced-2",
+      "type": "choice",
+      "q": "Man widerspricht der Entscheidung. → der Widerspruch ___ die Entscheidung",
+      "options": [
+        "gegen",
+        "in",
+        "nach",
+        "für"
+      ],
+      "answer": 0,
+      "why": "*jemandem widersprechen* → *der Widerspruch gegen* + Akkusativ. Інші прийменники з *Widerspruch* у цьому значенні не поєднуються."
+    },
+    {
+      "id": "nominalisation-advanced-3",
+      "type": "choice",
+      "q": "Das Parlament ändert das Gesetz. → die Änderung des Gesetzes ___ das Parlament",
+      "options": [
+        "durch",
+        "mit",
+        "für",
+        "von"
+      ],
+      "answer": 0,
+      "why": "Додаток стоїть у Genitiv, виконавця вводить *durch* + Akkusativ. *von* вимагало б Dativ (*vom Parlament*), *mit* — теж Dativ, а *für* назвало б, для кого зміна."
+    },
+    {
+      "id": "nominalisation-advanced-4",
+      "type": "choice",
+      "q": "Sie kann sich gut anpassen. → Sie hat die Fähigkeit, ___.",
+      "options": [
+        "sich gut anzupassen",
+        "sich gut anpassen",
+        "für sich gut anzupassen",
+        "dass sich gut anpassen"
+      ],
+      "answer": 0,
+      "why": "Після *Fähigkeit* стоїть група з *zu*, у відокремлюваному дієслові *zu* всередині: *anzupassen*. Прийменник *für* зайвий."
+    },
+    {
+      "id": "nominalisation-advanced-5",
+      "type": "choice",
+      "q": "Er will das Werk schließen. → seine ___, das Werk zu schließen",
+      "options": [
+        "Absicht",
+        "Fähigkeit",
+        "Erlaubnis",
+        "Pflicht"
+      ],
+      "answer": 0,
+      "why": "*wollen* відповідає *die Absicht* — намір. *Fähigkeit* — це *können*, *Erlaubnis* — *dürfen*, *Pflicht* — *müssen*."
+    },
+    {
+      "id": "nominalisation-advanced-6",
+      "type": "choice",
+      "q": "Wir dürfen den Raum benutzen. → Wir haben die ___, den Raum zu benutzen.",
+      "options": [
+        "Erlaubnis",
+        "Notwendigkeit",
+        "Absicht",
+        "Pflicht"
+      ],
+      "answer": 0,
+      "why": "*dürfen* → *die Erlaubnis* (дозвіл). *Pflicht* і *Notwendigkeit* відповідають *müssen*, *Absicht* — *wollen*."
+    },
+    {
+      "id": "nominalisation-advanced-7",
+      "type": "choice",
+      "q": "Die Frage, ___ das Mittel wirklich hilft, bleibt offen.",
+      "options": [
+        "ob",
+        "dass",
+        "wenn",
+        "als"
+      ],
+      "answer": 0,
+      "why": "Після *die Frage* йде непряме питання без питального слова: *ob*. *dass* стоїть після *die Tatsache*, де йдеться про факт."
+    },
+    {
+      "id": "nominalisation-advanced-8",
+      "type": "choice",
+      "q": "Die Tatsache, ___ er gelogen hat, überrascht niemanden.",
+      "options": [
+        "dass",
+        "ob",
+        "wenn",
+        "weil"
+      ],
+      "answer": 0,
+      "why": "*die Tatsache* називає факт, тому *dass*. *ob* означало б, що питання ще відкрите, а це суперечить слову «факт»."
+    },
+    {
+      "id": "nominalisation-advanced-9",
+      "type": "choice",
+      "q": "Das Erlernen ___ braucht Zeit.",
+      "options": [
+        "einer Sprache",
+        "eine Sprache",
+        "einen Sprache",
+        "ein Sprache"
+      ],
+      "answer": 0,
+      "why": "Інфінітив став іменником, його додаток стоїть у Genitiv: *einer Sprache*. Akkusativ *eine Sprache* можливий лише після дієслова: *eine Sprache erlernen*."
+    },
+    {
+      "id": "nominalisation-advanced-10",
+      "type": "choice",
+      "q": "Man beachtet die Regeln nicht. → ___ der Regeln",
+      "options": [
+        "die Nichtbeachtung",
+        "die nicht Beachtung",
+        "die Keinbeachtung",
+        "die Unbeachtung"
+      ],
+      "answer": 0,
+      "why": "Перед іменником *nicht* перетворюється на частину слова: *die Nichtbeachtung*. Окреме *nicht* тут неможливе, а решти слів немає."
+    },
+    {
+      "id": "nominalisation-advanced-11",
+      "type": "choice",
+      "q": "Die Zahl steigt sehr stark. → der ___ Anstieg der Zahl",
+      "options": [
+        "sehr starke",
+        "sehr stark",
+        "sehre starke",
+        "starke sehr"
+      ],
+      "answer": 0,
+      "why": "Прислівник *stark* стає прикметником із закінченням: *starke*. *sehr* уточнює його й лишається незмінним, перед ним."
+    },
+    {
+      "id": "nominalisation-advanced-12",
+      "type": "choice",
+      "q": "У якій групі виконавець названий однозначно?",
+      "options": [
+        "die Beobachtung des Nachbarn durch die Polizei",
+        "die Beobachtung des Nachbarn",
+        "die Beobachtung der Polizei",
+        "die Beobachtung der Kinder"
+      ],
+      "answer": 0,
+      "why": "*durch* завжди називає того, хто діє: спостерігала поліція. В інших групах Genitiv може означати і того, хто спостерігав, і того, за ким."
+    },
+    {
+      "id": "nominalisation-advanced-13",
+      "type": "choice",
+      "q": "Der Wunsch der Mitarbeiter ___ flexiblen Arbeitszeiten wächst.",
+      "options": [
+        "nach",
+        "für",
+        "auf",
+        "an"
+      ],
+      "answer": 0,
+      "why": "*etwas wünschen* → *der Wunsch nach* + Dativ. Хоч дієслово має Akkusativ, іменник бере власний прийменник; *für* чи *auf* з *flexiblen Arbeitszeiten* тут не поєднуються."
+    },
+    {
+      "id": "nominalisation-advanced-14",
+      "type": "fill",
+      "q": "Ihr Vertrauen ___ die Medien ist groß.",
+      "answer": [
+        "in"
+      ],
+      "hint": "(довіра до)",
+      "why": "*das Vertrauen in* + Akkusativ: *in die Medien*. Із *zu* потрібен був би Dativ: *zu den Medien*."
+    },
+    {
+      "id": "nominalisation-advanced-15",
+      "type": "fill",
+      "q": "Der Dank ___ alle Helfer kam vom Bürgermeister.",
+      "answer": [
+        "an"
+      ],
+      "why": "*jemandem danken* → *der Dank an* + Akkusativ: *an alle Helfer* — «подяка всім помічникам»."
+    },
+    {
+      "id": "nominalisation-advanced-16",
+      "type": "fill",
+      "q": "Die Zustimmung ___ Plan war groß.",
+      "answer": [
+        "zum",
+        "zu dem",
+        "zu diesem"
+      ],
+      "hint": "(der Plan)",
+      "why": "*einem Plan zustimmen* → *die Zustimmung zu* + Dativ: *zum Plan*."
+    },
+    {
+      "id": "nominalisation-advanced-17",
+      "type": "fill",
+      "q": "Sie müssen sofort zahlen. → die ___ Zahlung",
+      "answer": [
+        "sofortige"
+      ],
+      "hint": "(sofort)",
+      "why": "Прислівник *sofort* стає прикметником *sofortig* із закінченням: *die sofortige Zahlung*."
+    },
+    {
+      "id": "nominalisation-advanced-18",
+      "type": "fill",
+      "q": "Er hat die Möglichkeit, von zu Hause aus ___ (arbeiten).",
+      "answer": [
+        "zu arbeiten"
+      ],
+      "why": "Після *die Möglichkeit* стоїть інфінітив із *zu*: *zu arbeiten*."
+    },
+    {
+      "id": "nominalisation-advanced-19",
+      "type": "fill",
+      "q": "Das Einschalten ___ (das Gerät) dauert nur eine Minute.",
+      "answer": [
+        "des Geräts",
+        "des Gerätes"
+      ],
+      "why": "Додаток до субстантивованого інфінітива стоїть у Genitiv: *des Geräts* або *des Gerätes*."
+    },
+    {
+      "id": "nominalisation-advanced-20",
+      "type": "fill",
+      "q": "Die Forderung ___ höheren Löhnen ist nicht neu.",
+      "answer": [
+        "nach"
+      ],
+      "why": "*etwas fordern* → *die Forderung nach* + Dativ: *nach höheren Löhnen*."
+    },
+    {
+      "id": "nominalisation-advanced-21",
+      "type": "order",
+      "words": [
+        "Hat",
+        "sie",
+        "die",
+        "Fähigkeit",
+        "andere",
+        "zu",
+        "überzeugen"
+      ],
+      "answer": [
+        "Hat sie die Fähigkeit, andere zu überzeugen"
+      ],
+      "hint": "Чи має вона здатність переконувати інших?",
+      "why": "Після *Fähigkeit* — група з *zu*: спершу додаток *andere*, потім *zu überzeugen*."
+    },
+    {
+      "id": "nominalisation-advanced-22",
+      "type": "order",
+      "words": [
+        "Wer",
+        "organisiert",
+        "die",
+        "Hilfe",
+        "für",
+        "die",
+        "Opfer"
+      ],
+      "answer": [
+        "Wer organisiert die Hilfe für die Opfer"
+      ],
+      "hint": "Хто організовує допомогу постраждалим?",
+      "why": "*jemandem helfen* → *die Hilfe für* + Akkusativ: *für die Opfer* стоїть одразу після *Hilfe*."
+    },
+    {
+      "id": "nominalisation-advanced-23",
+      "type": "order",
+      "words": [
+        "Die",
+        "Frage",
+        "ob",
+        "die",
+        "Reform",
+        "wirkt",
+        "bleibt",
+        "offen"
+      ],
+      "answer": [
+        "Die Frage, ob die Reform wirkt, bleibt offen",
+        "Die Frage bleibt offen, ob die Reform wirkt",
+        "Offen bleibt die Frage, ob die Reform wirkt"
+      ],
+      "hint": "Питання, чи діє реформа, лишається відкритим.",
+      "why": "Після *die Frage* — *ob*, дієслово підрядного *wirkt* стоїть у його кінці. Підрядне може йти одразу після *die Frage* або після всього головного речення."
+    },
+    {
+      "id": "nominalisation-advanced-24",
+      "type": "order",
+      "words": [
+        "Warum",
+        "dauert",
+        "das",
+        "Erlernen",
+        "einer",
+        "Sprache",
+        "so",
+        "lange"
+      ],
+      "answer": [
+        "Warum dauert das Erlernen einer Sprache so lange"
+      ],
+      "hint": "Чому опанування мови триває так довго?",
+      "why": "Підмет — *das Erlernen einer Sprache*, з Genitiv після субстантивованого інфінітива."
+    }
+  ]
+}

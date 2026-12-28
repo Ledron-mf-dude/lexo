@@ -1,0 +1,287 @@
+{
+  "questions": [
+    {
+      "id": "ueberzeugen-ueberreden-1",
+      "type": "choice",
+      "q": "Ihre Argumente waren gut. Sie hat mich ___ ihrem Plan überzeugt.",
+      "options": [
+        "von",
+        "zu",
+        "in",
+        "an"
+      ],
+      "answer": 0,
+      "why": "*überzeugen von* + Dativ: змінилася думка про план. *zu* належить до *überreden*, а українське «переконати в» не перекладаємо через *in*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-2",
+      "type": "choice",
+      "q": "Ich wollte eigentlich nicht, aber Lea hat mich ___ einem Tanzkurs überredet.",
+      "options": [
+        "zu",
+        "von",
+        "auf",
+        "in"
+      ],
+      "answer": 0,
+      "why": "*überreden zu* + Dativ: умовити на вчинок. *von* стояло б після *überzeugen*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-3",
+      "type": "choice",
+      "q": "Ich halte die Feier immer noch für eine dumme Idee. Aber Tom hat mich ___, und jetzt gehe ich hin.",
+      "options": [
+        "überredet",
+        "überzeugt",
+        "übergeredet",
+        "überreden"
+      ],
+      "answer": 0,
+      "why": "Думка не змінилася (*immer noch*), змінився лише вчинок: *überredet*. *überzeugt* суперечило б першому реченню, а форми *übergeredet* немає."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-4",
+      "type": "choice",
+      "q": "Nach dem Gespräch dachte ich genauso wie sie. Sie hatte mich ___.",
+      "options": [
+        "überzeugt",
+        "überredet",
+        "übergezeugt",
+        "überzeugen"
+      ],
+      "answer": 0,
+      "why": "Тепер людина сама так думає: *überzeugt*. *überredet* — про вчинок, часто без згоди в думках. Префікс не відокремлюється, тому без *-ge-*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-5",
+      "type": "choice",
+      "q": "Ich konnte ___ nicht überzeugen.",
+      "options": [
+        "meinen Chef",
+        "meinem Chef",
+        "mein Chef",
+        "meines Chefs"
+      ],
+      "answer": 0,
+      "why": "Кого? — *überzeugen* має Akkusativ: *meinen Chef*. Dativ був би після *zureden*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-6",
+      "type": "choice",
+      "q": "Er hat mich ___ überredet, den Vertrag zu unterschreiben.",
+      "options": [
+        "dazu",
+        "davon",
+        "daran",
+        "darüber"
+      ],
+      "answer": 0,
+      "why": "*überreden zu* → перед групою з *zu* стоїть *dazu*. *davon* належить до *überzeugen*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-7",
+      "type": "choice",
+      "q": "Sie hat uns ___ überzeugt, dass der Plan gut ist.",
+      "options": [
+        "davon",
+        "dazu",
+        "daran",
+        "darin"
+      ],
+      "answer": 0,
+      "why": "*überzeugen von* → перед *dass* — *davon*. *darin* — калька з «переконати в тому»."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-8",
+      "type": "choice",
+      "q": "Das ist wirklich ein ___ Argument.",
+      "options": [
+        "überzeugendes",
+        "überzeugtes",
+        "überzeugend",
+        "überzeugter"
+      ],
+      "answer": 0,
+      "why": "Аргумент сам переконує, тому Partizip I: *überzeugend* + *-es*. *überzeugt* кажуть про людину, яка чогось певна."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-9",
+      "type": "choice",
+      "q": "Meiner ___ nach ist das der richtige Weg.",
+      "options": [
+        "Überzeugung",
+        "Überredung",
+        "Überzeugen",
+        "Überzeugt"
+      ],
+      "answer": 0,
+      "why": "«На моє переконання» — *meiner Überzeugung nach*. *Überredung* — це вмовляння, а не думка."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-10",
+      "type": "choice",
+      "q": "„Überzeugen Sie sich selbst von der Qualität!“ Що пропонують?",
+      "options": [
+        "Перевірити якість самому.",
+        "Умовити себе купити товар.",
+        "Переконати в якості інших.",
+        "Повірити на слово."
+      ],
+      "answer": 0,
+      "why": "Із *sich* дієслово означає «упевнитися, перевірити»: *sich von etwas überzeugen*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-11",
+      "type": "choice",
+      "q": "„Sie hat mich zu dem Kauf überredet.“ Що це найімовірніше означає?",
+      "options": [
+        "Я купив, хоча спершу не хотів.",
+        "Я зрозумів, що річ справді добра.",
+        "Вона купила це замість мене.",
+        "Вона відмовила мене від покупки."
+      ],
+      "answer": 0,
+      "why": "*überreden zu* — домогтися вчинку проханнями чи тиском. Про згоду в думках сказали б *überzeugt*, а відмовити від чогось — *abraten von*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-12",
+      "type": "choice",
+      "q": "Es war nicht leicht, ihn ___.",
+      "options": [
+        "zu überzeugen",
+        "überzuzeugen",
+        "überzeugen",
+        "zu überzeugt"
+      ],
+      "answer": 0,
+      "why": "Префікс *über-* тут невідокремлюваний, тому *zu* стоїть перед усім дієсловом: *zu überzeugen*. Без *zu* після *nicht leicht* не обійтися."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-13",
+      "type": "fill",
+      "q": "Nach zwei Stunden haben wir ihn endlich zu einem Spaziergang ___ (überreden).",
+      "answer": [
+        "überredet"
+      ],
+      "why": "Partizip II без *-ge-*, бо префікс невідокремлюваний: *überredet*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-14",
+      "type": "fill",
+      "q": "Ich bin fest ___ überzeugt, dass du das schaffst.",
+      "answer": [
+        "davon"
+      ],
+      "hint": "(слово з da-)",
+      "why": "*überzeugt sein von*; перед *dass* — *davon*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-15",
+      "type": "fill",
+      "q": "Sie ließ sich ___ überreden, noch eine Stunde zu bleiben.",
+      "answer": [
+        "dazu"
+      ],
+      "hint": "(слово з da-)",
+      "why": "*überreden zu*; перед групою з *zu* — *dazu*. *sich überreden lassen* — дати себе вмовити."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-16",
+      "type": "fill",
+      "q": "Er ist ein ___ (überzeugt) Radfahrer und hat nie ein Auto besessen.",
+      "answer": [
+        "überzeugter"
+      ],
+      "why": "Людина переконана, тому Partizip II: *ein überzeugter Radfahrer*. *überzeugend* сказало б, що він переконує інших."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-17",
+      "type": "fill",
+      "q": "Niemand konnte ihn ___ dieser Idee überzeugen.",
+      "answer": [
+        "von"
+      ],
+      "why": "*überzeugen von* + Dativ: *von dieser Idee*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-18",
+      "type": "fill",
+      "q": "Leider habe ich ___ (er) nicht überzeugen können.",
+      "answer": [
+        "ihn"
+      ],
+      "why": "*überzeugen* має Akkusativ: *er* → *ihn*. *ihm* — помилка за зразком *helfen*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-19",
+      "type": "order",
+      "words": [
+        "Er",
+        "hat",
+        "mich",
+        "überredet",
+        "mitzukommen"
+      ],
+      "answer": [
+        "Er hat mich überredet mitzukommen"
+      ],
+      "hint": "Він умовив мене піти з ним.",
+      "why": "*überredet* закриває рамку, група з *zu* стоїть після неї. У *mitkommen* *zu* — всередині."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-20",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "davon",
+        "überzeugt",
+        "dass",
+        "es",
+        "klappt"
+      ],
+      "answer": [
+        "Ich bin davon überzeugt, dass es klappt"
+      ],
+      "hint": "Я переконаний, що все вийде.",
+      "why": "*davon* стоїть перед *überzeugt* і вказує на підрядне з *dass*."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-21",
+      "type": "order",
+      "words": [
+        "Lass",
+        "dich",
+        "nicht",
+        "zu",
+        "diesem",
+        "Kauf",
+        "überreden"
+      ],
+      "answer": [
+        "Lass dich nicht zu diesem Kauf überreden",
+        "Lass dich zu diesem Kauf nicht überreden"
+      ],
+      "hint": "Не дай умовити себе на цю покупку.",
+      "why": "*sich überreden lassen zu* + Dativ; *überreden* стоїть у кінці."
+    },
+    {
+      "id": "ueberzeugen-ueberreden-22",
+      "type": "order",
+      "words": [
+        "Konnte",
+        "sie",
+        "euch",
+        "von",
+        "ihrer",
+        "Idee",
+        "überzeugen"
+      ],
+      "answer": [
+        "Konnte sie euch von ihrer Idee überzeugen"
+      ],
+      "hint": "Вона змогла переконати вас у своїй ідеї?",
+      "why": "*überzeugen* + Akkusativ (*euch*) + *von* + Dativ (*ihrer Idee*)."
+    }
+  ]
+}

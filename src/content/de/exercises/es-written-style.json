@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "es-written-style-1",
+      "type": "choice",
+      "q": "Es war Anna, ___ gestern angerufen hat.",
+      "options": [
+        "die",
+        "wer",
+        "was",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "Після виділеного слова йде звичайне відносне речення, тому рід і число дає *Anna*: *die*. *wer* не вживають, коли людину вже названо, а *dass* не може бути підметом до *angerufen hat*."
+    },
+    {
+      "id": "es-written-style-2",
+      "type": "choice",
+      "q": "Es ___ vor allem die hohen Kosten, die den Plan scheitern ließen.",
+      "options": [
+        "waren",
+        "war",
+        "wurde",
+        "hat"
+      ],
+      "answer": 0,
+      "why": "У виділенні *Es war / waren …, die …* дієслово узгоджується не з *es*, а з виділеним словом: *die Kosten* — множина, отже, *waren*."
+    },
+    {
+      "id": "es-written-style-3",
+      "type": "choice",
+      "q": "Fest ___, dass sich die Lage verbessert hat.",
+      "options": [
+        "steht",
+        "steht es",
+        "es steht",
+        "stehen"
+      ],
+      "answer": 0,
+      "why": "На першому місці вже стоїть *fest*, частина присудка, тому *es* зникає, а дієслово йде другим: *Fest steht, dass …* Із *es* було б *Es steht fest, dass …*"
+    },
+    {
+      "id": "es-written-style-4",
+      "type": "choice",
+      "q": "Hier bedarf es ___.",
+      "options": [
+        "eines neuen Konzepts",
+        "einem neuen Konzept",
+        "für ein neues Konzept",
+        "an einem neuen Konzept"
+      ],
+      "answer": 0,
+      "why": "*es bedarf* вимагає Genitiv без прийменника: *eines neuen Konzepts*. З *an* стоїть інший зворот — *es fehlt an*."
+    },
+    {
+      "id": "es-written-style-5",
+      "type": "choice",
+      "q": "In vielen Schulen mangelt ___ Lehrkräften.",
+      "options": [
+        "es an",
+        "an",
+        "es in",
+        "es mit"
+      ],
+      "answer": 0,
+      "why": "«Бракує» — *es mangelt an* + Dativ. *Es* тут єдиний підмет, тож воно лишається й після *In vielen Schulen*."
+    },
+    {
+      "id": "es-written-style-6",
+      "type": "choice",
+      "q": "Nun gilt es, den Schaden schnell ___.",
+      "options": [
+        "zu beheben",
+        "beheben",
+        "behoben",
+        "dass man behebt"
+      ],
+      "answer": 0,
+      "why": "Після *es gilt* («треба») стоїть група із *zu* + інфінітив: *zu beheben*. Без *zu* інфінітив буває лише після модальних: *Wir müssen den Schaden beheben*."
+    },
+    {
+      "id": "es-written-style-7",
+      "type": "choice",
+      "q": "Mir liegt viel ___ einer fairen Lösung.",
+      "options": [
+        "an",
+        "auf",
+        "für",
+        "um"
+      ],
+      "answer": 0,
+      "why": "«Для мене важливо» — *mir liegt viel an* + Dativ: *an einer fairen Lösung*. Інших прийменників цей зворот не має."
+    },
+    {
+      "id": "es-written-style-8",
+      "type": "choice",
+      "q": "Das liegt daran, ___ zwei Kollegen krank sind.",
+      "options": [
+        "dass",
+        "weil",
+        "denn",
+        "ob"
+      ],
+      "answer": 0,
+      "why": "*Daran* вказує на підрядне з *dass*: *Das liegt daran, dass …* Причину вже називає саме *liegen an*, тому *weil* зайве."
+    },
+    {
+      "id": "es-written-style-9",
+      "type": "choice",
+      "q": "Auf der Baustelle kam ___ einem Unfall.",
+      "options": [
+        "es zu",
+        "zu",
+        "es an",
+        "es für"
+      ],
+      "answer": 0,
+      "why": "*es kommt zu* + Dativ — «стається». Коли на початку стоїть місце, *es* не зникає, а переходить за дієслово: *kam es zu*."
+    },
+    {
+      "id": "es-written-style-10",
+      "type": "choice",
+      "q": "Es heißt, die Firma wolle umziehen. Що це означає?",
+      "options": [
+        "Кажуть, що фірма хоче переїхати.",
+        "Фірма вже офіційно переїхала.",
+        "Фірма мусить переїхати.",
+        "Фірма так називається."
+      ],
+      "answer": 0,
+      "why": "*es heißt* передає чужі слова без автора: «кажуть». Konjunktiv I *wolle* показує, що мовець лише переказує."
+    },
+    {
+      "id": "es-written-style-11",
+      "type": "choice",
+      "q": "Es war ein Nachbar, ___ wir die Rettung verdanken.",
+      "options": [
+        "dem",
+        "der",
+        "den",
+        "wem"
+      ],
+      "answer": 0,
+      "why": "Відмінок відносного слова визначає дієслово його речення: *jemandem etwas verdanken* → Dativ *dem*. *der* — Nominativ, *wem* — питальне слово."
+    },
+    {
+      "id": "es-written-style-12",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Hinzu kommt, dass die Miete steigt.",
+        "Hinzu es kommt, dass die Miete steigt.",
+        "Hinzu kommt, dass steigt die Miete.",
+        "Hinzu kommt, weil die Miete steigt."
+      ],
+      "answer": 0,
+      "why": "*Hinzu* займає перше місце, далі одразу *kommt*, без *es*. Після *dass* дієслово *steigt* стоїть у кінці, а *weil* не може замінити підмет."
+    },
+    {
+      "id": "es-written-style-13",
+      "type": "choice",
+      "q": "Mir liegt viel an deiner Meinung. Що каже мовець?",
+      "options": [
+        "Твоя думка для мене важлива.",
+        "Через твою думку в мене проблеми.",
+        "Твоя думка залежить від мене.",
+        "Я добре знаю твою думку."
+      ],
+      "answer": 0,
+      "why": "З Dativ особи *mir liegt an* означає «для мене важливо». Причину називає інший зворот, без *mir*: *Das liegt an …*"
+    },
+    {
+      "id": "es-written-style-14",
+      "type": "fill",
+      "q": "Im Vertrag heißt ___, dass Haustiere erlaubt sind.",
+      "answer": [
+        "es"
+      ],
+      "why": "«У договорі написано» — *Im Vertrag heißt es*. *Es* — підмет, воно лишається й тоді, коли на початку стоїть інше слово."
+    },
+    {
+      "id": "es-written-style-15",
+      "type": "fill",
+      "q": "Es bedarf ___ (eine genaue) Prüfung.",
+      "answer": [
+        "einer genauen"
+      ],
+      "why": "*es bedarf* + Genitiv: *die Prüfung* → *einer genauen Prüfung*. Akkusativ *eine genaue* був би після *man braucht*."
+    },
+    {
+      "id": "es-written-style-16",
+      "type": "fill",
+      "q": "Dem Verein fehlt es ___ jungen Mitgliedern.",
+      "answer": [
+        "an"
+      ],
+      "why": "У звороті з *es* потрібен прийменник: *es fehlt an* + Dativ. Без *es* було б *Dem Verein fehlen junge Mitglieder*."
+    },
+    {
+      "id": "es-written-style-17",
+      "type": "fill",
+      "q": "Es ___ (sein, Präteritum) die Eltern, die sich beschwert haben.",
+      "answer": [
+        "waren"
+      ],
+      "why": "Дієслово узгоджується з виділеним словом: *die Eltern* — множина, тому *waren*, хоч речення починається з *es*."
+    },
+    {
+      "id": "es-written-style-18",
+      "type": "fill",
+      "q": "Hinzu ___ (kommen), dass die Energiepreise steigen.",
+      "answer": [
+        "kommt"
+      ],
+      "why": "Підмет — ціле речення з *dass*, тому дієслово в однині: *Hinzu kommt, dass …* — «до того ж»."
+    },
+    {
+      "id": "es-written-style-19",
+      "type": "fill",
+      "q": "Die Verspätung liegt ___ Wetter.",
+      "answer": [
+        "am",
+        "an dem"
+      ],
+      "hint": "(причина)",
+      "why": "Причина — *liegen an* + Dativ; *das Wetter* → *an dem = am Wetter*."
+    },
+    {
+      "id": "es-written-style-20",
+      "type": "fill",
+      "q": "Es war Tom, ___ ich geholfen habe.",
+      "answer": [
+        "dem"
+      ],
+      "why": "Відносне слово бере відмінок від *helfen*: Dativ, чоловічий рід — *dem*."
+    },
+    {
+      "id": "es-written-style-21",
+      "type": "order",
+      "words": [
+        "Jetzt",
+        "gilt",
+        "es",
+        "ruhig",
+        "zu",
+        "bleiben"
+      ],
+      "answer": [
+        "Jetzt gilt es, ruhig zu bleiben",
+        "Es gilt jetzt, ruhig zu bleiben"
+      ],
+      "hint": "Тепер треба зберігати спокій.",
+      "why": "*Es* в *es gilt* не зникає: після *Jetzt* воно стоїть за дієсловом. Далі — група із *zu*."
+    },
+    {
+      "id": "es-written-style-22",
+      "type": "order",
+      "words": [
+        "Fest",
+        "steht",
+        "dass",
+        "niemand",
+        "verletzt",
+        "wurde"
+      ],
+      "answer": [
+        "Fest steht, dass niemand verletzt wurde",
+        "Dass niemand verletzt wurde, steht fest"
+      ],
+      "hint": "Безперечно, що ніхто не постраждав.",
+      "why": "*Fest* на початку, дієслово друге, *es* немає. У частині з *dass* дієслово *wurde* останнє."
+    },
+    {
+      "id": "es-written-style-23",
+      "type": "order",
+      "words": [
+        "An Ideen",
+        "mangelt",
+        "es",
+        "uns",
+        "nicht"
+      ],
+      "answer": [
+        "An Ideen mangelt es uns nicht",
+        "Es mangelt uns nicht an Ideen",
+        "Uns mangelt es nicht an Ideen"
+      ],
+      "hint": "Ідей нам не бракує.",
+      "why": "*Es* — підмет звороту *es mangelt an*, тому стоїть у реченні завжди, на початку або за дієсловом."
+    },
+    {
+      "id": "es-written-style-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "sind",
+        "die Kosten",
+        "die",
+        "uns",
+        "Sorgen",
+        "machen"
+      ],
+      "answer": [
+        "Es sind die Kosten, die uns Sorgen machen"
+      ],
+      "hint": "Саме витрати нас непокоять.",
+      "why": "*sind* узгоджується з *die Kosten*; далі відносне *die* і дієслово *machen* у кінці."
+    },
+    {
+      "id": "es-written-style-25",
+      "type": "order",
+      "words": [
+        "Mir",
+        "liegt",
+        "daran",
+        "dass",
+        "alle",
+        "zu Wort kommen"
+      ],
+      "answer": [
+        "Mir liegt daran, dass alle zu Wort kommen"
+      ],
+      "hint": "Мені важливо, щоб усі висловилися.",
+      "why": "*Mir liegt an* перед цілим реченням стає *Mir liegt daran, dass …*; дієслово підрядного в кінці."
+    }
+  ]
+}
