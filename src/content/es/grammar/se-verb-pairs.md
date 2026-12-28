@@ -35,7 +35,7 @@ tags: [acordar, acordarse, negar, negarse, prestar, prestarse, creer, creerse, t
 - *Tranquilo, solo **se trata de** un error.* — Спокійно, це лише помилка.
 - ***Se trata de** documentos muy antiguos.* — Ідеться про дуже давні документи.
 
-*La película se trata de…* трапляється в розмові, особливо в Америці, але в ретельному тексті цього уникайте.
+*La película se trata de…* можна почути в розмові, особливо в Америці, але норма вважає це помилкою: у *se trata de* підмета немає.
 
 *Tratar **de*** + інфінітив («намагатися») — у «Probar, intentar чи tratar de».
 

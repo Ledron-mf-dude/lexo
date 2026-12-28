@@ -83,13 +83,13 @@
       "type": "choice",
       "q": "Vendió la casa a sabiendas ___ su familia se opondría.",
       "options": [
-        "que",
+        "con que",
         "de que",
         "de",
         "a que"
       ],
       "answer": 1,
-      "why": "*A sabiendas de que* + дієслово: «чудово знаючи, що». Без *de* вислів неповний, а без *que* не можна додати дієслово *opondría*."
+      "why": "*A sabiendas de que* + дієслово: «чудово знаючи, що». Перед дієсловом *opondría* потрібні й *de*, і *que*; інших прийменників цей вислів не має."
     },
     {
       "id": "concessive-advanced-8",
@@ -148,13 +148,13 @@
       "type": "choice",
       "q": "Tanto si aceptas ___, tendrás que avisarnos hoy.",
       "options": [
-        "o si no",
-        "que si no",
+        "pero si no",
+        "sino que no",
         "y si no",
         "como si no"
       ],
       "answer": 3,
-      "why": "Пара така: *tanto si… como si no*. *O* і *que* з *tanto* цю пару не утворюють."
+      "why": "Пара така: *tanto si… como si no*. Після *tanto* друга частина починається з *como*, а не з *pero, sino* чи *y*."
     },
     {
       "id": "concessive-advanced-13",
@@ -319,7 +319,8 @@
       "answer": [
         "El plan es bueno, si bien resulta caro",
         "Si bien el plan es bueno, resulta caro",
-        "Si bien resulta caro, el plan es bueno"
+        "Si bien resulta caro, el plan es bueno",
+        "El plan, si bien resulta caro, es bueno"
       ],
       "hint": "План добрий, хоча й дорогий.",
       "why": "*Si bien* + indicativo може стояти і в другій частині, і на початку; *pero* не додаємо."

@@ -102,7 +102,7 @@ tags: [le, les, lo, la, loísmo, laísmo, leísmo, duplicación, le dije a, le p
 - ✗ *El coche le aparqué en la esquina.* → ✓ *El coche **lo** aparqué en la esquina.* / *Aparqué el coche en la esquina.*
 - ✗ *A ti no conozco de nada.* → ✓ *A ti no **te** conozco de nada.* / *No te conozco de nada.*
 - ✗ *A mis hijos no gustan las verduras.* → ✓ *A mis hijos no **les** gustan las verduras.*
-- ✗ *La película que la vi ayer era muy mala.* → ✓ *La película **que vi** ayer era muy mala.*
+- ✗ *La película que la vi ayer era muy mala.* (розмовне) → ✓ *La película **que vi** ayer era muy mala.*
 - ✗ *Le dije a mis padres que volvería tarde.* (розмовне, дуже поширене) → ✓ ***Les** dije a mis padres que volvería tarde.*
 - ✗ *La vi a Marta en el mercado.* (регіональне: у Ла-Платі це норма) → ✓ *Vi a Marta en el mercado.*
 - ✗ *Se los dije ayer a mis padres.* (у Латинській Америці це звичайна форма) → ✓ *Se **lo** dije ayer a mis padres.*

@@ -92,7 +92,7 @@ tags: [mira que, vamos, ya ves, a todo esto, pues nada, en plan, y tal, si es qu
 - ✗ *¡Si es que nunca me hagas caso!* → ✓ *¡Si es que nunca me **haces** caso!*
 - ✗ *Ya has comido dos, con que no pidas más.* → ✓ *Ya has comido dos, **conque** no pidas más.* / *Ya has comido dos, así que no pidas más.*
 - ✗ *El bolígrafo conque escribo es de Ana.* → ✓ *El bolígrafo **con que** escribo es de Ana.* / *El bolígrafo con el que escribo es de Ana.*
-- ✗ *A todo eso, ¿qué hora es?* → ✓ *A todo **esto**, ¿qué hora es?*
+- ✗ *Es su primo; mejor dicha, el primo de su mujer.* → ✓ *Es su primo; mejor **dicho**, el primo de su mujer.*
 - ✗ *Por cierta, ¿has llamado ya a tu madre?* → ✓ *Por **cierto**, ¿has llamado ya a tu madre?*
 - ✗ *¡Ni que eres mi jefe!* → ✓ *¡Ni que **fueras** mi jefe!* / *¡Ni que fueses mi jefe!*
 - ✗ *¡Si te contaría lo que me pasó ayer!* → ✓ *¡Si te **contara** lo que me pasó ayer!* / *¡Si te contase lo que me pasó ayer!*

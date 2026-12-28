@@ -45,7 +45,7 @@ tags: [no significa que, no quiere decir que, no ignoro que, no cabe duda de que
 | Вираз | Насправді я кажу | Спосіб |
 | --- | --- | --- |
 | **no ignoro que** | я добре знаю, що | indicativo |
-| **no cabe duda de que** | поза сумнівом | indicativo |
+| **no cabe duda de que** | поза сумнівом | звичайно indicativo |
 | **es evidente que** | очевидно, що | indicativo |
 | **no dudo (de) que** | я не сумніваюся, що | обидва |
 
@@ -57,9 +57,9 @@ tags: [no significa que, no quiere decir que, no ignoro que, no cabe duda de que
 
 ## No está claro que, dista de ser cierto que, no sabía que
 
-Навпаки, *está claro que* + *no* — це вже справжня непевність, тож **subjuntivo**:
+А якщо заперечити *está claro que* чи *es cierto que*, виходить справжня непевність або незгода, тож **subjuntivo**:
 
-- *No **está claro que** la oferta **vaya** a mejorar.* — Не ясно, чи пропозиція покращиться.
+- *No **está claro que** la oferta **vaya** a mejorar.* — Немає певності, що пропозиція покращиться. (*No está claro **si** va a mejorar* — «чи покращиться», з indicativo)
 - *Dista de ser cierto que todos los jóvenes **lean** poco.* — Зовсім не правда, що вся молодь мало читає. (*dista de* — «далеко від того, щоб»; письмове)
 
 Є вирази, де обидва способи нормальні, бо обидва погляди можливі:
@@ -106,7 +106,7 @@ Condicional після самого *imagina que* тут не ставлять: 
 
 - ✗ *Que un restaurante sea caro no significa que es bueno.* → ✓ *Que un restaurante sea caro no significa que **sea** bueno.*
 - ✗ *Que Ana no conteste no quiere decir que está enfadada.* → ✓ *Que Ana no conteste no quiere decir que **esté** enfadada.*
-- ✗ *No cabe duda de que el clima esté cambiando.* → ✓ *No cabe duda de que el clima **está** cambiando.*
+- ✗ *Imagina que mañana te darían cien mil euros: ¿qué harías?* → ✓ *Imagina que mañana te **dieran** cien mil euros: ¿qué harías?* / *Imagina que mañana te diesen cien mil euros: ¿qué harías?*
 - ✗ *Es evidente que este plan tenga muchos fallos.* → ✓ *Es evidente que este plan **tiene** muchos fallos.*
 - ✗ *Eso no significa que esté mal ni que es inútil.* → ✓ *Eso no significa que esté mal ni que **sea** inútil.*
 - ✗ *Es evidente que está cansado y que necesite dormir.* → ✓ *Es evidente que está cansado y que **necesita** dormir.*

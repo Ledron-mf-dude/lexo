@@ -6,12 +6,12 @@
       "q": "___ he visto una tormenta igual.",
       "options": [
         "En mi vida",
-        "En mi vida no",
+        "Nunca no",
         "Por poco",
         "Alguna vez no"
       ],
       "answer": 0,
-      "why": "*En mi vida* перед дієсловом саме означає «ніколи», тож *no* не потрібне. *Por poco* — «мало не», а *alguna vez no* змісту «зроду» не передає."
+      "why": "*En mi vida* перед дієсловом саме означає «ніколи», тож *no* не потрібне, як і після *nunca*. *Por poco* — «мало не», а *alguna vez no* змісту «зроду» не передає."
     },
     {
       "id": "negation-advanced-2",
@@ -301,10 +301,11 @@
         "verdura"
       ],
       "answer": [
-        "No todos los niños comen verdura"
+        "No todos los niños comen verdura",
+        "No comen verdura todos los niños"
       ],
       "hint": "Не всі діти їдять овочі.",
-      "why": "Заперечуємо «всі», тому *no* стоїть перед *todos*, а не перед дієсловом."
+      "why": "Заперечуємо «всі», тому *no* найпростіше поставити перед *todos*. *No comen verdura todos los niños* означає те саме."
     },
     {
       "id": "negation-advanced-25",
@@ -321,7 +322,8 @@
       ],
       "answer": [
         "No vi a nadie en toda la tarde",
-        "En toda la tarde no vi a nadie"
+        "En toda la tarde no vi a nadie",
+        "No vi en toda la tarde a nadie"
       ],
       "hint": "За весь вечір я нікого не бачив.",
       "why": "*Nadie* після дієслова потребує *no*; людина-додаток — із прийменником *a*."

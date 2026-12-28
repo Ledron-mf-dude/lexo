@@ -17,7 +17,7 @@ tags: [dicho, tal, cierto, sendos, ambos, el propio, el mismo, numerosos, escaso
 | **el citado, el mencionado** | зазначений | ***El citado informe** se publicó ayer.* |
 | **este último, esta última** | останній із названих | *Vinieron Ana y Eva; **esta última**, tarde.* |
 
-- *Dicho* і *tal* стоять **без артикля**; *citado* і *mencionado* — навпаки, з ним.
+- *Dicho* і *tal* стоять **без артикля**; *citado* і *mencionado* — навпаки, з ним. *El dicho…* трапляється лише в старих і юридичних текстах.
 - *Dicho* узгоджується за родом і числом, *tal* — лише за числом: *tal medida, tales medidas*.
 - **Aquel… este**: *este* — названий останнім, *aquel* — названий першим. *Hablaron el alcalde y la jueza: **esta** pidió calma; **aquel**, dinero.* — Суддя (остання) просила спокою, мер (перший) — грошей.
 
@@ -37,7 +37,7 @@ tags: [dicho, tal, cierto, sendos, ambos, el propio, el mismo, numerosos, escaso
 
 | Будова | Значення | Приклад |
 | --- | --- | --- |
-| *el / la* **propio** + людина чи установа | сам, особисто | ***La propia ministra** lo reconoció.* — Сама міністерка це визнала. |
+| *el **propio**, la **propia*** + людина чи установа | сам, особисто | ***La propia ministra** lo reconoció.* — Сама міністерка це визнала. |
 | *su* **propio** + річ | власний | *Tiene **su propia** empresa.* — Має власну фірму. |
 
 *El propio* підкреслює несподіванку: не помічник, а саме він. Близьке *el mismo ministro* теж може означати «сам», але його легко сплутати з «той самий»: див. «Mismo чи igual».
@@ -91,7 +91,7 @@ tags: [dicho, tal, cierto, sendos, ambos, el propio, el mismo, numerosos, escaso
 
 ## Типові помилки
 
-- ✗ *El dicho problema sigue sin resolverse.* → ✓ ***Dicho** problema sigue sin resolverse.* / *El citado problema sigue sin resolverse.*
+- ✗ *Dicho el problema sigue sin resolverse.* → ✓ ***Dicho** problema sigue sin resolverse.* / *El citado problema sigue sin resolverse.*
 - ✗ *Dicho ley entrará en vigor en enero.* → ✓ ***Dicha** ley entrará en vigor en enero.*
 - ✗ *Ambos los hermanos firmaron el contrato.* → ✓ ***Ambos** hermanos firmaron el contrato.* / *Los dos hermanos firmaron el contrato.*
 - ✗ *Sendos hermanos viven en Bilbao.* → ✓ ***Ambos** hermanos viven en Bilbao.* / *Los dos hermanos viven en Bilbao.*

@@ -98,7 +98,7 @@ tags: [estilo indirecto libre, iba a, sería, ahora, mañana, pensó, discurso, 
 - ✗ *Aquella noche pensó que todo irá mejor y se durmió.* → ✓ *Aquella noche pensó que todo **iría** mejor y se durmió.* / *Aquella noche pensó que todo iba a ir mejor y se durmió.*
 - ✗ *Pensó que ya ha esperado bastante y se marchó.* → ✓ *Pensó que ya **había** esperado bastante y se marchó.*
 - ✗ *Marta se preguntó qué hace ella en aquella fiesta.* → ✓ *Marta se preguntó qué **hacía** ella en aquella fiesta.*
-- ✗ *Aquel día Luis comprendió que nadie lo ayudará.* → ✓ *Aquel día Luis comprendió que nadie lo **ayudaría**.* / *Aquel día Luis comprendió que nadie lo iba a ayudar.*
+- ✗ *Aquel día Luis comprendió que nadie lo ayudará.* → ✓ *Aquel día Luis comprendió que nadie lo **ayudaría**.* / *Aquel día Luis comprendió que nadie lo iba a ayudar.* / *Aquel día Luis comprendió que nadie iba a ayudarlo.*
 - ✗ *Se preguntó si que Ana vendría.* → ✓ *Se preguntó **si** Ana vendría.*
 - ✗ *Luis se preguntó si su padre lo perdonaba algún día.* → ✓ *Luis se preguntó si su padre lo **perdonaría** algún día.* / *Luis se preguntó si su padre lo iba a perdonar algún día.*
 - ✗ *Pensó de que todo había terminado.* → ✓ *Pensó **que** todo había terminado.*

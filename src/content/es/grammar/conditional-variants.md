@@ -96,8 +96,8 @@ tags: [con solo que, con que, a poco que, de no ser por, de no haber, yo que tú
 - ✗ *Basta con que firmas aquí.* → ✓ *Basta con que **firmes** aquí.* / *Basta con firmar aquí.*
 - ✗ *Saldremos a las nueve, salvo que hay huelga.* → ✓ *Saldremos a las nueve, salvo que **haya** huelga.* / *Saldremos a las nueve, salvo si hay huelga.*
 - ✗ *Comeremos en el jardín, excepto si llueva.* → ✓ *Comeremos en el jardín, excepto si **llueve**.* / *Comeremos en el jardín, excepto que llueva.*
-- ✗ *Si no tú, nunca habría encontrado trabajo.* → ✓ *Si no **fuera por ti**, nunca habría encontrado trabajo.* / *Si no hubiera sido por ti, nunca habría encontrado trabajo.* / *De no ser por ti, nunca habría encontrado trabajo.* / *De no haber sido por ti, nunca habría encontrado trabajo.* / *Sin ti, nunca habría encontrado trabajo.*
+- ✗ *Si no tú, nunca habría encontrado trabajo.* → ✓ *Si no **fuera por ti**, nunca habría encontrado trabajo.* / *Si no hubiera sido por ti, nunca habría encontrado trabajo.* / *De no ser por ti, nunca habría encontrado trabajo.* / *De no haber sido por ti, nunca habría encontrado trabajo.* / *Si no hubiese sido por ti, nunca habría encontrado trabajo.* / *Si no llega a ser por ti, nunca habría encontrado trabajo.* / *Sin ti, nunca habría encontrado trabajo.*
 - ✗ *De sería cierto, habría que avisar a la policía.* → ✓ *De **ser** cierto, habría que avisar a la policía.* / *Si fuera cierto, habría que avisar a la policía.* / *Si fuese cierto, habría que avisar a la policía.*
-- ✗ *Yo que tú, aceptaré la oferta.* → ✓ *Yo que tú, **aceptaría** la oferta.*
+- ✗ *Yo que tú, aceptaré la oferta.* → ✓ *Yo que tú, **aceptaría** la oferta.* / *Yo que tú, aceptaba la oferta.*
 - ✗ *Si habría tiempo, visitaríamos también el castillo.* → ✓ *Si **hubiera** tiempo, visitaríamos también el castillo.* / *Si hubiese tiempo, visitaríamos también el castillo.* / *De haber tiempo, visitaríamos también el castillo.*
 - ✗ *Ya es muy tarde, con que nos vamos a casa.* → ✓ *Ya es muy tarde, **conque** nos vamos a casa.* / *Ya es muy tarde, así que nos vamos a casa.*

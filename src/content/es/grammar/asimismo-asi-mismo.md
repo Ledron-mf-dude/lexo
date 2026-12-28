@@ -12,10 +12,10 @@ tags: [asimismo, así mismo, a sí mismo, a sí misma, consigo mismo, a mí mism
 
 Книжна зв'язка, яка додає новий пункт. Її місце — у звіті, статті, офіційному листі (див. «Офіційний текст: asimismo, por consiguiente, en cuanto a»):
 
-- *El centro abrirá los sábados. **Asimismo**, ofrecerá cursos gratuitos.* — Центр працюватиме в суботу. Крім того, він пропонуватиме безкоштовні курси.
+- *El centro abrirá los sábados. **Asimismo**, ofrecerá cursos gratuitos.* — Центр працюватиме щосуботи. Крім того, він пропонуватиме безкоштовні курси.
 - *La ley regula **asimismo** los horarios.* — Закон регулює також розклад.
 
-Пишуть одним словом і **без знака наголосу**. У цьому значенні норма допускає й два слова, *así mismo*, але *asimismo* поширеніше. Форми *asímismo* не існує.
+Пишуть одним словом і **без знака наголосу**. Норма допускає тут і два слова, *así mismo*, але *asimismo* поширеніше. Написання *asímismo* — помилка.
 
 ## Así mismo: саме так
 
@@ -25,7 +25,7 @@ tags: [asimismo, así mismo, a sí mismo, a sí misma, consigo mismo, a mí mism
 
 ## A sí mismo, a sí misma: самого себе
 
-Тут три слова: прийменник **a**, займенник **sí** зі знаком наголосу та **mismo**, яке узгоджується з людиною:
+Три слова: прийменник **a**, займенник **sí** зі знаком наголосу та **mismo**, яке узгоджується з людиною:
 
 | Хто | Форма | Приклад |
 | --- | --- | --- |
@@ -61,5 +61,5 @@ tags: [asimismo, así mismo, a sí mismo, a sí misma, consigo mismo, a mí mism
 - ✗ *Marta se exige demasiado a sí mismo.* → ✓ *Marta se exige demasiado a sí **misma**.*
 - ✗ *Tú te engañas a sí mismo.* → ✓ *Tú te engañas a **ti** mismo.* / *Tú te engañas a ti misma.*
 - ✗ *Los buenos actores se ríen de sí mismo.* → ✓ *Los buenos actores se ríen de sí **mismos**.*
-- ✗ *Mi abuelo habla con sí mismo.* → ✓ *Mi abuelo habla **consigo** mismo.*
+- ✗ *Mi abuelo habla con sí mismo.* → ✓ *Mi abuelo habla **consigo** mismo.* / *Mi abuelo habla solo.*
 - ✗ *A veces me pregunto a sí mismo si vale la pena.* → ✓ *A veces me pregunto a **mí** mismo si vale la pena.* / *A veces me pregunto a mí misma si vale la pena.* / *A veces me pregunto si vale la pena.*

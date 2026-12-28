@@ -83,13 +83,13 @@
       "type": "choice",
       "q": "La ___ de la nueva biblioteca será el lunes.",
       "options": [
-        "abrición",
+        "abriendo",
         "apertura",
-        "abrimiento",
+        "abrir",
         "abierta"
       ],
       "answer": 1,
-      "why": "*Abrir* → *la apertura*. Інших похідних зі значенням «відкриття закладу» немає: суфікс не вгадуємо, а запам'ятовуємо."
+      "why": "*Abrir* → *la apertura*: після *la* потрібен іменник жіночого роду. *Abrir* як іменник був би чоловічого роду, *abriendo* і *abierta* дію не називають. Суфікс не вгадуємо, а запам'ятовуємо."
     },
     {
       "id": "infinitive-noun-8",
@@ -180,7 +180,7 @@
         "analizado"
       ],
       "answer": 2,
-      "why": "*Analizar* → *el análisis*, чоловічий рід, хоч і закінчується на *-is*. Форми *analización* у нормі немає."
+      "why": "*Analizar* → *el análisis*, чоловічий рід, хоч і закінчується на *-is*. Слова *analización* у словнику немає, а *analizando* і *analizado* дію не називають."
     },
     {
       "id": "infinitive-noun-15",
@@ -256,7 +256,8 @@
         "puesto"
       ],
       "answer": [
-        "El haber llegado tarde le costó el puesto"
+        "El haber llegado tarde le costó el puesto",
+        "Le costó el puesto el haber llegado tarde"
       ],
       "hint": "Те, що він запізнився, коштувало йому посади.",
       "why": "*El haber* + participio — минулий факт у ролі підмета; прислівник *tarde* лишається при дієслові."

@@ -16,7 +16,7 @@
     {
       "id": "mood-speaker-view-2",
       "type": "choice",
-      "q": "No cabe duda de que la ciudad ___ mucho en los últimos diez años.",
+      "q": "Es evidente que la ciudad ___ mucho en los últimos diez años.",
       "options": [
         "haya cambiado",
         "ha cambiado",
@@ -24,7 +24,7 @@
         "cambiara"
       ],
       "answer": 1,
-      "why": "«Поза сумнівом» — це ствердження, тому indicativo: *ha cambiado*. Заперечення *no* стосується сумніву, а не змін."
+      "why": "*Es evidente que* — це ствердження, тому indicativo: *ha cambiado*. Форми subjuntivo (*haya cambiado, cambie, cambiara*) потрібні, коли мовець цього не стверджує, наприклад після *no es evidente que*."
     },
     {
       "id": "mood-speaker-view-3",
@@ -199,7 +199,7 @@
         "tiene"
       ],
       "hint": "(теперішній час)",
-      "why": "*No cabe duda de que* — упевнене ствердження, тому indicativo: *tiene*."
+      "why": "*No cabe duda de que* — упевнене ствердження, до того ж підкріплене даними, тому indicativo: *tiene*."
     },
     {
       "id": "mood-speaker-view-17",

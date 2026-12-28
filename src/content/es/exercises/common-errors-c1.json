@@ -24,33 +24,33 @@
         "muerto"
       ],
       "answer": 1,
-      "why": "Пізніша дія — ще одне особове дієслово: *y murió*. Gerundio не називає того, що сталося згодом."
+      "why": "Пізніша дія — ще одне особове дієслово: *y murió*. Після *y* gerundio *muriendo* не стоїть, та й сам він не називає того, що сталося аж за два дні."
     },
     {
       "id": "common-errors-c1-3",
       "type": "choice",
       "q": "Por último, ___ que el plazo termina mañana.",
       "options": [
-        "añadir",
+        "añadido",
         "añadiendo",
         "cabe añadir",
         "de añadir"
       ],
       "answer": 2,
-      "why": "Речення потребує особового дієслова: *cabe añadir que*. Самостійне *añadir* часто чути в доповідях, але норма його не приймає."
+      "why": "Речення потребує особового дієслова: *cabe añadir que*. Participio, gerundio чи *de* + інфінітив присудком не є. У доповідях часто чути й самостійне *Por último, añadir que…*, але RAE радить цього уникати."
     },
     {
       "id": "common-errors-c1-4",
       "type": "choice",
       "q": "Lo que dices no ___ ningún sentido.",
       "options": [
-        "hace",
+        "es",
         "está",
         "da",
         "tiene"
       ],
       "answer": 3,
-      "why": "«Мати сенс» — *tener sentido*, як і українською. *Hacer sentido* — калька з англійської."
+      "why": "«Мати сенс» — *tener sentido*, як і українською. *Ser, estar, dar* цього вислову не утворюють. Калька *hacer sentido* звична в частині Америки, але не в Іспанії."
     },
     {
       "id": "common-errors-c1-5",
@@ -58,12 +58,12 @@
       "q": "___ mi punto de vista, es un error.",
       "options": [
         "Desde",
-        "Bajo",
         "Por",
+        "En",
         "A"
       ],
       "answer": 0,
-      "why": "На щось дивляться «з» точки: *desde mi punto de vista*. *Bajo* — «під», а під точкою зору стояти не можна."
+      "why": "На щось дивляться «з» точки: *desde mi punto de vista*. Трапляється й *bajo mi punto de vista*: RAE його допускає, але радить *desde*. *Por, en, a* тут не вживають."
     },
     {
       "id": "common-errors-c1-6",
@@ -133,15 +133,15 @@
     {
       "id": "common-errors-c1-11",
       "type": "choice",
-      "q": "Buscamos un camarero ___ inglés.",
+      "q": "El restaurante necesita camareros ___ inglés.",
       "options": [
         "hablando",
-        "hablado",
-        "que hable",
+        "hablados",
+        "que hablen",
         "que hablar"
       ],
       "answer": 2,
-      "why": "Описуємо, який офіціант потрібен: *que* + subjuntivo, бо конкретної людини ще немає. Gerundio не може означати іменник."
+      "why": "Описуємо, які офіціанти потрібні: *que* + subjuntivo, бо конкретних людей ще немає. Gerundio *hablando* іменника не описує."
     },
     {
       "id": "common-errors-c1-12",
@@ -209,7 +209,7 @@
         "tiene"
       ],
       "hint": "(«не має сенсу»; одне дієслово)",
-      "why": "«Не має сенсу» — *no tiene sentido*. Калька *no hace sentido* в ретельній іспанській не потрібна."
+      "why": "«Не має сенсу» — *no tiene sentido*, з *tener*. *No hace sentido* — калька з англійської, в Іспанії так не радять казати."
     },
     {
       "id": "common-errors-c1-18",
@@ -227,7 +227,7 @@
       "answer": [
         "tiene"
       ],
-      "hint": "(«відбувається»)",
+      "hint": "(«відбувається»; presente)",
       "why": "«Відбувається» про подію — *tener lugar*: *tiene lugar en mayo*."
     },
     {
@@ -237,7 +237,7 @@
       "answer": [
         "quedó"
       ],
-      "why": "Наслідок — окрема подія, тому *y* + indefinido: *quedó herido*. *Quedando herido* наприкінці речення — саме той gerundio, якого радять уникати."
+      "why": "Наслідок — окрема подія, тому *y* + indefinido: *quedó herido*. Варіант *…, quedando herido* допускають, бо наслідок негайний, але після *y* потрібне особове дієслово."
     },
     {
       "id": "common-errors-c1-21",
@@ -260,7 +260,8 @@
       ],
       "answer": [
         "Eso no tiene ningún sentido",
-        "No tiene ningún sentido eso"
+        "No tiene ningún sentido eso",
+        "No tiene eso ningún sentido"
       ],
       "hint": "Це не має жодного сенсу.",
       "why": "*Tener sentido*; після *no* перед чоловічим іменником — *ningún*."

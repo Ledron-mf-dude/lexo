@@ -59,7 +59,7 @@ tags: [abogar por, incurrir en, prescindir de, ceñirse a, abstenerse de, propen
 | --- | --- |
 | **a** | *propenso* (схильний), *reacio* (неохочий), *ajeno* (сторонній), *afín* (споріднений) |
 | **de** | *exento* (звільнений), *carente* (позбавлений), *ávido* (жадібний до) |
-| **con** | *acorde* (узгоджений), *compatible* (сумісний) |
+| **con** | *acorde* (узгоджений; рідше з *a*), *compatible* (сумісний) |
 | **en** | *experto* (фахівець із) |
 
 - *Es **reacia a** hablar de su vida privada.* — Вона неохоче говорить про своє приватне життя.
@@ -115,7 +115,7 @@ tags: [abogar por, incurrir en, prescindir de, ceñirse a, abstenerse de, propen
 
 ## Типові помилки
 
-- ✗ *La ministra aboga a una reforma urgente.* → ✓ *La ministra aboga **por** una reforma urgente.*
+- ✗ *La ministra aboga a una reforma urgente.* → ✓ *La ministra aboga **por** una reforma urgente.* / *La ministra aboga a favor de una reforma urgente.* / *La ministra aboga en favor de una reforma urgente.*
 - ✗ *El artículo incurre a varios errores.* → ✓ *El artículo incurre **en** varios errores.*
 - ✗ *En esta ciudad puedes prescindir el coche.* → ✓ *En esta ciudad puedes prescindir **del** coche.*
 - ✗ *Dos diputados se abstuvieron a votar.* → ✓ *Dos diputados se abstuvieron **de** votar.*

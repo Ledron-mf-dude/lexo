@@ -111,11 +111,11 @@
       "options": [
         "otro",
         "un otro",
-        "aún",
-        "aún un"
+        "aún un",
+        "otro un"
       ],
       "answer": 0,
-      "why": "«Ще одну каву» — *otro café*: українське «ще» тут не *aún*. Перед *otro* артикля *un* немає."
+      "why": "«Ще одну каву» — *otro café*: українське «ще» тут не *aún*. Артикля *un* біля *otro* немає — ні перед ним, ні після."
     },
     {
       "id": "aun-aun-acento-10",
@@ -141,7 +141,7 @@
         "Aún los domingos trabaja, no solo los lunes."
       ],
       "answer": 2,
-      "why": "«Ще лишилося два квитки» — *aún* = *todavía*. «Попри це» і «навіть у неділю» — *aun* без знака, а «ще» в другому реченні його потребує."
+      "why": "«Ще лишилося два квитки» — *aún* = *todavía*, зі знаком, тож *Quedan aun…* написано неправильно. У *aun así* («попри це») і *aun los domingos* («навіть у неділю») знака, навпаки, немає."
     },
     {
       "id": "aun-aun-acento-12",
@@ -288,7 +288,8 @@
       ],
       "answer": [
         "Aun así, siguió trabajando",
-        "Siguió trabajando aun así"
+        "Siguió trabajando aun así",
+        "Siguió, aun así, trabajando"
       ],
       "hint": "Попри це він працював далі.",
       "why": "*Aun así* без знака: «навіть так». Зазвичай стоїть на початку, з комою."

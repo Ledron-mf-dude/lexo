@@ -82,7 +82,7 @@ tags: [cuanto, cuantos, todo aquel que, quien, el cual, de lo cual, por cuya, en
 - *el día **en que** nos conocimos* = *el día **que** nos conocimos* — день, коли ми познайомилися; *aquellos años **en que*** = *aquellos años **cuando*** (книжне, з уточненням).
 - *el modo **en que** habla* = *el modo **como** habla* — те, як він говорить.
 
-Іспанською природне й **подвійне підрядне**, де перше *que* належить другому дієслову: *el libro **que** me dijeron **que** leyera* — книжка, яку мені сказали прочитати. Обидва *que* потрібні.
+Іспанською природне й **подвійне підрядне**, де перше *que* належить другому дієслову: *el libro **que** me dijeron **que** leyera* — книжка, яку мені сказали прочитати. У звичайній мові обидва *que* потрібні; лише дуже офіційний текст часом пропускає друге (*el informe que me pidieron redactara*).
 
 ## Як вибрати
 
@@ -91,7 +91,7 @@ tags: [cuanto, cuantos, todo aquel que, quien, el cual, de lo cual, por cuya, en
 3. «Що» про ціле речення, з прийменником — *por lo cual, tras lo cual, de lo cual*.
 4. «Усе, що» — *cuanto*, «усі, хто» — *cuantos*; у розмові *todo lo que, todos los que*.
 5. «Кожен, хто» в правилах — *todo aquel que* + однина.
-6. Уточнення без ком і без прийменника — просто *que*.
+6. Означення без ком і без прийменника — просто *que*.
 
 ## Пастки перекладу
 
@@ -112,5 +112,5 @@ tags: [cuanto, cuantos, todo aquel que, quien, el cual, de lo cual, por cuya, en
 - ✗ *Cuanto lo conocen lo admiran.* → ✓ ***Cuantos** lo conocen lo admiran.* / *Todos los que lo conocen lo admiran.* / *Quienes lo conocen lo admiran.*
 - ✗ *Todo aquel quiera participar debe inscribirse.* → ✓ *Todo aquel **que** quiera participar debe inscribirse.*
 - ✗ *Esta es la empresa que trabajo para.* → ✓ *Esta es la empresa **para la que** trabajo.* / *Esta es la empresa para la cual trabajo.*
-- ✗ *He leído el libro que me dijeron leyera.* → ✓ *He leído el libro que me dijeron **que** leyera.*
+- ✗ *He leído el libro cual me recomendaron.* → ✓ *He leído el libro **que** me recomendaron.*
 - ✗ *Tengo un compañero que su hijo es actor.* (розмовне) → ✓ *Tengo un compañero **cuyo** hijo es actor.*

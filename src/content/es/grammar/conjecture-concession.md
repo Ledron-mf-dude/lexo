@@ -89,7 +89,7 @@ Futuro і condicional часто говорять не про час, а про 
 - ✗ *Ayer a esa hora Juan estará durmiendo, por eso no contestó.* → ✓ *Ayer a esa hora Juan **estaría** durmiendo, por eso no contestó.* / *Ayer a esa hora Juan estaba durmiendo, por eso no contestó.* / *Ayer a esa hora Juan debía de estar durmiendo, por eso no contestó.*
 - ✗ *Están llamando ahora mismo a la puerta. ¿Quién sería a estas horas?* → ✓ *Están llamando ahora mismo a la puerta. ¿Quién **será** a estas horas?* / *Están llamando ahora mismo a la puerta. ¿Quién es a estas horas?*
 - ✗ *Aunque será muy listo, pero no lo demuestra.* → ✓ ***Será** muy listo, **pero** no lo demuestra.* / *Aunque es muy listo, no lo demuestra.* / *Aunque sea muy listo, no lo demuestra.* / *Será muy listo, aunque no lo demuestra.*
-- ✗ *De joven mi abuelo será pobre, pero nunca se quejaba.* → ✓ *De joven mi abuelo **sería** pobre, pero nunca se quejaba.* / *De joven mi abuelo era pobre, pero nunca se quejaba.*
+- ✗ *De joven mi abuelo será pobre, pero nunca se quejaba.* → ✓ *De joven mi abuelo **sería** pobre, pero nunca se quejaba.* / *De joven mi abuelo era pobre, pero nunca se quejaba.* / *De joven mi abuelo fue pobre, pero nunca se quejaba.*
 - ✗ *Cuando llegué anoche, ya se habrán ido todos, porque no vi a nadie.* → ✓ *Cuando llegué anoche, ya se **habrían** ido todos, porque no vi a nadie.* / *Cuando llegué anoche, ya se habían ido todos, porque no vi a nadie.*
 - ✗ *No encuentro las llaves. ¿Dónde las habré ponido?* → ✓ *No encuentro las llaves. ¿Dónde las habré **puesto**?*
 - ✗ *Habrá quien decir que exagero.* → ✓ *Habrá quien **diga** que exagero.*

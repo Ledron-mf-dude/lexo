@@ -31,13 +31,13 @@
       "type": "choice",
       "q": "Lo siento, señora, pero me temo que no ___ habitaciones libres. El hotel está completo.",
       "options": [
-        "queden",
-        "quedaran",
+        "queda",
+        "quedar",
         "quedan",
-        "quedar"
+        "quedando"
       ],
       "answer": 2,
-      "why": "*Me temo que* тут — «на жаль», м'яке повідомлення факту, тому indicativo: *quedan*. Subjuntivo *queden* пасує після справжнього страху: *tengo miedo de que no queden*."
+      "why": "*Me temo que* тут — «на жаль», м'яке повідомлення факту, тому indicativo: *quedan*. Підмет — *habitaciones libres*, отже, множина, а не *queda*. Інфінітив і gerundio після *que* не стоять."
     },
     {
       "id": "attenuation-4",
@@ -300,7 +300,7 @@
         "Me temo que no es posible"
       ],
       "hint": "Боюся, що це неможливо.",
-      "why": "*Me temo que* + indicativo *es*: м'яка відмова. Subjuntivo тут не потрібен, бо це повідомлення факту."
+      "why": "*Me temo que* + indicativo *es*: м'яка відмова. Indicativo стоїть тому, що ми повідомляємо факт, хоч і неприємний."
     },
     {
       "id": "attenuation-25",

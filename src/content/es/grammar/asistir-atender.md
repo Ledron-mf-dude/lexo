@@ -66,5 +66,5 @@ tags: [asistir, atender, ayudar, acudir, asistencia, atento, prestar atención, 
 - ✗ *El sábado atendí a la boda de Ana como invitado.* → ✓ *El sábado **asistí a** la boda de Ana como invitado.* / *El sábado fui a la boda de Ana como invitado.* / *El sábado acudí a la boda de Ana como invitado.*
 - ✗ *Mi hermano atiende a la universidad desde hace dos años.* → ✓ *Mi hermano **estudia en** la universidad desde hace dos años.* / *Mi hermano va a la universidad desde hace dos años.* / *Mi hermano asiste a la universidad desde hace dos años.*
 - ✗ *¿Me ayudas poner la mesa?* → ✓ *¿Me ayudas **a** poner la mesa?*
-- ✗ *Este curso he visitado todas las clases de inglés.* → ✓ *Este curso he **asistido a** todas las clases de inglés.* / *Este curso he ido a todas las clases de inglés.*
+- ✗ *Soy un buen alumno: he visitado todas las clases de inglés.* → ✓ *Soy un buen alumno: he **asistido a** todas las clases de inglés.* / *Soy un buen alumno: he ido a todas las clases de inglés.*
 - ✗ *Llamé a la tienda, pero nadie asistió el teléfono.* → ✓ *Llamé a la tienda, pero nadie **atendió** el teléfono.* / *Llamé a la tienda, pero nadie cogió el teléfono.* / *Llamé a la tienda, pero nadie contestó al teléfono.*

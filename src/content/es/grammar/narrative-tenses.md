@@ -24,7 +24,7 @@ tags: [presente histórico, pretérito anterior, hubo terminado, apenas hubo, vo
 - Минулий план: *Cuando **llegó** a París, no **conocía** a nadie.*
 - Теперішній план: *Cuando **llega** a París, no **conoce** a nadie.*
 
-Перейти з indefinido на presente можна лише **на межі думки**: з нового речення чи абзацу, коли починається головна сцена. *Durante años **trabajó** en silencio. Pero en 1950 todo **cambia**: un editor **lee** sus cuentos.* — Роками вона працювала тихо. Та 1950 року все змінюється: її оповідання читає видавець. Усередині одного речення такий стрибок (*cuando llegó, conoce*) виглядає як помилка.
+Переходити з indefinido на presente найкраще **на межі думки**: з нового речення чи абзацу, коли починається головна сцена. *Durante años **trabajó** en silencio. Pero en 1950 todo **cambia**: un editor **lee** sus cuentos.* — Роками вона працювала тихо. Та 1950 року все змінюється: її оповідання читає видавець. Усередині одного речення такий стрибок (*cuando llegó, conoce*) збиває читача. Граматика його прямо не забороняє, але в ретельному тексті його уникають.
 
 ## Años después volvería, iba a volver, volverá: майбутнє в минулому
 
@@ -88,17 +88,17 @@ tags: [presente histórico, pretérito anterior, hubo terminado, apenas hubo, vo
 
 - «Він не знав, що **повернеться**» — *No sabía que **volvería***: українське майбутнє після минулого стає condicional.
 - «Через роки він **мав повернутися**» (і повернувся) — *Años después **volvería***. *Debía volver* означає обов'язок, і чи повернувся він, невідомо.
-- «Народ**жується** в Кадісі…» — теперішнє історичне є і в нас, але іспанською теж не змішуйте його з минулим: *nace… publica… muere*.
+- «**Народжується** в Кадісі…» — теперішній історичний є і в нас. Іспанською так само тримайте один план до кінця думки: *nace… publica… muere*.
 - «Учора я **читав** звіт дві години, а потім **прочитав** листа» — недоконаний вид тягне до *leía*, проте завершена дія має indefinido: *Ayer **leí** el informe durante dos horas*.
 - «Він **бере й каже**» — *va y dice*, не *toma y dice*.
 
 ## Типові помилки
 
-- ✗ *Cuando llegó a París, conoce a su futuro marido.* → ✓ *Cuando llegó a París, **conoció** a su futuro marido.* / *Cuando llega a París, conoce a su futuro marido.*
-- ✗ *Mientras vivía en Sevilla, publica su primera novela.* → ✓ *Mientras vivía en Sevilla, **publicó** su primera novela.* / *Mientras vive en Sevilla, publica su primera novela.*
-- ✗ *La escritora nace en 1901, estudió en Sevilla y publica su primer libro en 1925.* → ✓ *La escritora nace en 1901, **estudia** en Sevilla y publica su primer libro en 1925.* / *La escritora nació en 1901, estudió en Sevilla y publicó su primer libro en 1925.*
+- ✗ *Se marchó en 1950, y años después volviera a España.* → ✓ *Se marchó en 1950, y años después **volvería** a España.* / *Se marchó en 1950, y años después volvió a España.*
+- ✗ *Nadie imaginaba entonces que dos años más tarde gane el premio.* → ✓ *Nadie imaginaba entonces que dos años más tarde **ganaría** el premio.* / *Nadie imaginaba entonces que dos años más tarde iba a ganar el premio.* / *Nadie imaginaba entonces que dos años más tarde ganara el premio.* / *Nadie imaginaba entonces que dos años más tarde ganase el premio.*
+- ✗ *Ayer, en cuanto terminaba la reunión, llamé a mi mujer.* → ✓ *Ayer, en cuanto **terminó** la reunión, llamé a mi mujer.* / *Ayer, en cuanto hubo terminado la reunión, llamé a mi mujer.* / *Ayer, en cuanto había terminado la reunión, llamé a mi mujer.*
 - ✗ *Al despedirse, no sabía que volverá a aquella casa veinte años después.* → ✓ *Al despedirse, no sabía que **volvería** a aquella casa veinte años después.* / *Al despedirse, no sabía que iba a volver a aquella casa veinte años después.*
-- ✗ *Todas las noches, apenas hubo terminado de cenar, salía a pasear.* → ✓ *Todas las noches, apenas **terminaba** de cenar, salía a pasear.* / *Todas las noches, apenas había terminado de cenar, salía a pasear.*
+- ✗ *Todas las noches, apenas hubo terminado de cenar, salía a pasear.* → ✓ *Todas las noches, apenas **terminaba** de cenar, salía a pasear.* / *Todas las noches, apenas había terminado de cenar, salía a pasear.* / *Todas las noches, en cuanto terminaba de cenar, salía a pasear.*
 - ✗ *Apenas hubo terminada la carta, salió a la calle.* → ✓ *Apenas hubo **terminado** la carta, salió a la calle.* / *Apenas terminada la carta, salió a la calle.* / *Apenas terminó la carta, salió a la calle.*
-- ✗ *Se lo pido por favor y entonces va y me dijo que no.* → ✓ *Se lo pido por favor y entonces va y me **dice** que no.*
-- ✗ *Ayer leía el informe entero en dos horas y luego llamé al director.* → ✓ *Ayer **leí** el informe entero en dos horas y luego llamé al director.*
+- ✗ *Se lo pido por favor y entonces va y me dijo que no.* → ✓ *Se lo pido por favor y entonces va y me **dice** que no.* / *Se lo pido por favor y entonces fue y me dijo que no.*
+- ✗ *Ayer leía el informe tres veces y luego llamé al director.* → ✓ *Ayer **leí** el informe tres veces y luego llamé al director.*

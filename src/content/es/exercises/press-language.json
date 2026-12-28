@@ -58,12 +58,12 @@
       "q": "La empresa desmiente que ___ a cerrar la fábrica.",
       "options": [
         "vaya",
-        "va",
-        "irá",
-        "iba"
+        "vayan",
+        "ir",
+        "yendo"
       ],
       "answer": 0,
-      "why": "*Desmentir* — «спростовувати», тобто заперечувати, тому *que* + subjuntivo: *vaya*. Indicativo подав би як факт саме те, що компанія відкидає."
+      "why": "*Desmentir* — «спростовувати», тобто заперечувати, тому *que* + subjuntivo: *vaya*. Підмет *la empresa* в однині, отже, не *vayan*; інфінітив і gerundio після *que* не стоять."
     },
     {
       "id": "press-language-6",
@@ -120,7 +120,7 @@
     {
       "id": "press-language-10",
       "type": "choice",
-      "q": "Según la sentencia (вирок), el joven murió ___ de un vecino.",
+      "q": "Según la sentencia (вирок), el joven murió asesinado ___ de un vecino.",
       "options": [
         "en manos",
         "a manos",
@@ -128,7 +128,7 @@
         "de mano"
       ],
       "answer": 1,
-      "why": "«Загинув від рук» — *a manos de*. *En manos de* означає «в руках, у владі», а *entre manos* — «у роботі» (*traer algo entre manos*)."
+      "why": "«Загинув від рук» — *a manos de*. *En manos de* означає «в руках, у владі» (*en manos del juez*), а *entre manos* — «у роботі» (*traer algo entre manos*)."
     },
     {
       "id": "press-language-11",
@@ -199,7 +199,8 @@
       "answer": [
         "esté"
       ],
-      "why": "*Desmentir que* заперечує зміст, тому subjuntivo; *ahora* вказує на теперішнє: *esté*."
+      "why": "*Desmentir que* заперечує зміст, тому subjuntivo; *ahora* вказує на теперішнє: *esté*.",
+      "hint": "(subjuntivo)"
     },
     {
       "id": "press-language-17",

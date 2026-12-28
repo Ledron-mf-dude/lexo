@@ -58,7 +58,7 @@ tags: [y eso que, aun a riesgo de, aun cuando, si bien, así + subjuntivo, ya pu
 
 ## Ya puedes gritar, que no te oye: розмовне «хоч кричи»
 
-**Ya puedes** + інфінітив, **que** + indicativo — «можеш скільки завгодно…, однаково»: *Ya **puedes gritar**, **que** no te oye.* — Хоч кричи, він тебе не чує. *Ya **podéis correr**, que el tren ha salido.* — Хоч біжіть, потяг уже поїхав.
+**Ya puedes** + інфінітив, **que** + indicativo — «можеш скільки завгодно…, однаково»: *Ya **puedes gritar**, **que** no te oye.* — Хоч кричи, він тебе не чує. *Ya **podéis llamar**, que no van a abrir.* — Хоч дзвоніть, вони не відчинять.
 
 Це усна мова з відтінком іронії. *Que* тут не «що», а «бо однаково», і пропускати його не варто.
 
@@ -98,7 +98,7 @@ tags: [y eso que, aun a riesgo de, aun cuando, si bien, así + subjuntivo, ya pu
 - «**І це при тому**, що вчився» — *y **eso** que había estudiado*, не *y esto que*.
 - «**Ризикуючи** втратити» — *a riesgo **de perder***, після *de* інфінітив, а не gerundio.
 - «**Хоч кричи**» — *Ya puedes gritar, que…*; наказовий спосіб дослівно не перекладаємо.
-- «Прийдеш **чи** ні» — *tanto **si** vienes **como si** no*, не *tanto si vienes o no*.
+- «Прийдеш **чи** ні» — *tanto **si** vienes **como si** no*: у ретельному тексті пара повна, без *o*. Коротше — *vengas o no*.
 
 ## Типові помилки
 
@@ -107,7 +107,7 @@ tags: [y eso que, aun a riesgo de, aun cuando, si bien, así + subjuntivo, ya pu
 - ✗ *Y eso que había estudiado mucho, ha suspendido.* → ✓ *Ha suspendido, **y eso que** había estudiado mucho.* / *Aunque había estudiado mucho, ha suspendido.*
 - ✗ *Si bien el plan es caro, pero merece la pena.* → ✓ *Si bien el plan es caro, merece la pena.* / *El plan es caro, pero merece la pena.*
 - ✗ *Dijo la verdad aun a riesgo de que perder su trabajo.* → ✓ *Dijo la verdad aun a riesgo **de perder** su trabajo.*
-- ✗ *Firmó el contrato a sabiendas que era ilegal.* → ✓ *Firmó el contrato a sabiendas **de que** era ilegal.*
+- ✗ *Firmó el contrato a sabiendas de era ilegal.* → ✓ *Firmó el contrato a sabiendas **de que** era ilegal.*
 - ✗ *Tanto si llueva como si no, saldremos a las nueve.* → ✓ *Tanto si **llueve** como si no, saldremos a las nueve.*
-- ✗ *Tanto si vienes o no, cenaremos a las nueve.* → ✓ *Tanto si vienes **como si** no, cenaremos a las nueve.* / *Tanto si vienes como si no vienes, cenaremos a las nueve.*
+- ✗ *Tanto vienes como si no, cenaremos a las nueve.* → ✓ *Tanto **si** vienes como si no, cenaremos a las nueve.* / *Tanto si vienes como si no vienes, cenaremos a las nueve.* / *Vengas o no, cenaremos a las nueve.*
 - ✗ *Ya puedes gritando, que no te oye.* → ✓ *Ya puedes **gritar**, que no te oye.*

@@ -17,7 +17,7 @@ tags: [ni siquiera, ni, en mi vida, en absoluto, ni un solo, apenas, tampoco, na
 | **apenas** — майже не | ***Apenas** dormí.* | *No dormí **apenas**.* |
 | **de ningún modo**, **en modo alguno** — нізащо, жодним чином | ***De ningún modo** lo aceptaré.* | *No lo aceptaré **de ningún modo**.* |
 
-**En absoluto** саме означає «зовсім ні». Воно стоїть після дієслова з *no* або як окрема відповідь:
+**En absoluto** саме означає «зовсім ні». Воно звичайно стоїть після дієслова з *no* або як окрема відповідь:
 
 - *No me molesta **en absoluto**.* — Мені це зовсім не заважає.
 - *—¿Te importa que abra? —**En absoluto**.* — Ти не проти, якщо я відчиню? — Анітрохи.
@@ -86,13 +86,13 @@ tags: [ni siquiera, ni, en mi vida, en absoluto, ni un solo, apenas, tampoco, na
 
 ## Типові помилки
 
-- ✗ *En mi vida no he visto algo así.* → ✓ *En mi vida **he visto** algo así.* / *No he visto algo así en mi vida.* / *No he visto nada así en mi vida.*
+- ✗ *Jamás no he visto una tormenta igual.* → ✓ ***Jamás he visto** una tormenta igual.* / *No he visto jamás una tormenta igual.* / *No he visto una tormenta igual jamás.* / *En mi vida he visto una tormenta igual.* / *Nunca he visto una tormenta igual.*
 - ✗ *Nadie no dijo nada en la reunión.* → ✓ ***Nadie dijo** nada en la reunión.* / *No dijo nada nadie en la reunión.* / *No dijo nadie nada en la reunión.*
-- ✗ *Ni siquiera no me saludó al entrar.* → ✓ ***Ni siquiera me** saludó al entrar.* / *No me saludó siquiera al entrar.*
+- ✗ *Ni siquiera no me saludó al entrar.* → ✓ ***Ni siquiera me** saludó al entrar.* / *No me saludó siquiera al entrar.* / *Ni me saludó al entrar.*
 - ✗ *Apenas no dormí anoche.* → ✓ ***Apenas dormí** anoche.* / *Casi no dormí anoche.* / *No dormí apenas anoche.*
-- ✗ *Hay motivo alguno para preocuparse, todo va bien.* → ✓ ***No** hay motivo alguno para preocuparse, todo va bien.* / *No hay ningún motivo para preocuparse, todo va bien.*
+- ✗ *Hay motivo alguno para preocuparse, todo va bien.* → ✓ ***No** hay motivo alguno para preocuparse, todo va bien.* / *No hay ningún motivo para preocuparse, todo va bien.* / *No hay motivo para preocuparse, todo va bien.*
 - ✗ *No tienes razón alguno para enfadarte.* → ✓ *No tienes razón **alguna** para enfadarte.* / *No tienes ninguna razón para enfadarte.*
-- ✗ *No quedó ni uno solo asiento libre.* → ✓ *No quedó ni **un** solo asiento libre.*
+- ✗ *No quedó ni uno solo asiento libre.* → ✓ *No quedó ni **un** solo asiento libre.* / *No quedó ni un asiento libre.*
 - ✗ *No me molesta absolutamente, puedes abrir la ventana.* → ✓ *No me molesta **en absoluto**, puedes abrir la ventana.* / *No me molesta absolutamente nada, puedes abrir la ventana.* / *No me molesta nada, puedes abrir la ventana.*
-- ✗ *Se marchó, no sin antes despidiéndose de todos.* → ✓ *Se marchó, no sin antes **despedirse** de todos.*
+- ✗ *Se marchó, no sin antes despidiéndose de todos.* → ✓ *Se marchó, no sin antes **despedirse** de todos.* / *Se marchó, no sin despedirse antes de todos.*
 - ✗ *Las preguntas no eran nadas fáciles.* → ✓ *Las preguntas no eran **nada** fáciles.*

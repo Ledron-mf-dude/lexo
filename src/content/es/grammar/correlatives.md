@@ -64,7 +64,7 @@ tags: [no tanto como, cuanto más tanto más, tanto más cuanto que, tanto… co
 
 **Tanto A como B** — «і A, і B», «як A, так і B». Дієслово — у **множині**: ***Tanto** Ana **como** Luis **hablan** alemán.* — І Ана, і Луїс говорять німецькою. *Tanto* тут незмінне, а друге слово — завжди *como*, не *y*.
 
-**Así como** додає до переліку ще один елемент: *Asistieron la alcaldesa y dos concejales (депутати міськради), **así como** varios vecinos.* — Були мерка й двоє депутатів, а також кілька мешканців. Це офіційніше за *y también*.
+**Así como** додає до переліку ще один елемент: *Asistieron la alcaldesa y dos concejales (депутати міськради), **así como** varios vecinos.* — Прийшли міська голова й двоє депутатів, а також кілька мешканців. Це офіційніше за *y también*.
 
 ## Tal como estaba, tal y como, tal cual: так, як є
 

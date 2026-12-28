@@ -6,7 +6,7 @@ aliases: [Мова документів, Lenguaje administrativo, Futuro de subj
 tags: [el abajo firmante, solicita, expone, procédase, a tenor de, en virtud de, sin perjuicio de, infringiere, fuere, hubiere, sea cual fuere, plazo, заява, документ, закон, futuro de subjuntivo]
 ---
 
-Договір оренди, оголошення в мерії, лист із банку написані особливою мовою: у ній немає ні «я», ні «ти», зате є вислови, яких ніхто не каже вголос. ***Procédase al** cierre de la sala* — це просто «Закрийте залу». Мета теми — **прочитати** такий текст і **написати** коротку заяву, а не писати закони. Зв'язки листа ви знаєте з теми «Офіційний текст: asimismo, por consiguiente, en cuanto a», а *habida cuenta de* й подібні — з теми «Причина й мета в офіційному тексті: puesto que, habida cuenta de, con vistas a».
+Договір оренди, оголошення в мерії, лист із банку написані особливою мовою: у ній майже немає «я» й «ти», зате є вислови, яких ніхто не каже вголос. ***Procédase al** cierre de la sala* — це просто «Закрийте залу». Мета теми — **прочитати** такий текст і **написати** коротку заяву, а не писати закони. Зв'язки листа ви знаєте з теми «Офіційний текст: asimismo, por consiguiente, en cuanto a», а *habida cuenta de* й подібні — з теми «Причина й мета в офіційному тексті: puesto que, habida cuenta de, con vistas a».
 
 ## Expone, solicita, el abajo firmante: заява
 
@@ -49,7 +49,7 @@ tags: [el abajo firmante, solicita, expone, procédase, a tenor de, en virtud de
 
 - ***En virtud del** contrato, el alquiler se paga el día uno.* — На підставі договору оренду платять першого числа.
 - *El cliente podrá anular la reserva, **sin perjuicio de** su derecho a reclamar.* — Клієнт може скасувати бронювання, і право на скаргу за ним залишається.
-- «Згідно з» — також *de acuerdo **con***. Варіант *de acuerdo **a*** поширений в Америці, про норми й документи його допускають і довідники; в Іспанії пишіть *con*.
+- «Згідно з» — також *de acuerdo **con***. Варіант *de acuerdo **a*** частіший в Америці; довідники допускають його, коли йдеться про речі (*de acuerdo a la ley*), але не про людей. Самі пишіть *con*.
 
 ## Infringiere, fuere, hubiere: futuro de subjuntivo
 
@@ -99,10 +99,10 @@ tags: [el abajo firmante, solicita, expone, procédase, a tenor de, en virtud de
 
 - ✗ *Le ruego que me envía el certificado.* → ✓ *Le ruego que me **envíe** el certificado.*
 - ✗ *Se ruega a los viajeros que permanecen sentados.* → ✓ *Se ruega a los viajeros que **permanezcan** sentados.* / *Se ruega a los viajeros permanecer sentados.*
-- ✗ *Le envío adjuntos las facturas de mayo.* → ✓ *Le envío **adjuntas** las facturas de mayo.* / *Adjunto le envío las facturas de mayo.*
+- ✗ *Le envío adjuntos las facturas de mayo.* → ✓ *Le envío **adjuntas** las facturas de mayo.* / *Adjuntas le envío las facturas de mayo.* / *Adjunto le envío las facturas de mayo.*
 - ✗ *Si haya plazas libres, se publicará una nueva lista.* → ✓ *Si **hay** plazas libres, se publicará una nueva lista.*
 - ✗ *Queda prohibida fumar en todo el edificio.* → ✓ *Queda **prohibido** fumar en todo el edificio.*
 - ✗ *Quedan prohibido las visitas después de las ocho.* → ✓ *Quedan **prohibidas** las visitas después de las ocho.*
-- ✗ *Señora García, le ruego que traiga tu documento.* → ✓ *Señora García, le ruego que traiga **su** documento.*
-- ✗ *A tenor a lo dispuesto en la ley, el pago será en mayo.* → ✓ *A tenor **de** lo dispuesto en la ley, el pago será en mayo.* / *Conforme a lo dispuesto en la ley, el pago será en mayo.*
+- ✗ *Señora García, le ruego que firmes las dos copias.* → ✓ *Señora García, le ruego que **firme** las dos copias.*
+- ✗ *A tenor a lo dispuesto en la ley, el pago será en mayo.* → ✓ *A tenor **de** lo dispuesto en la ley, el pago será en mayo.* / *Conforme a lo dispuesto en la ley, el pago será en mayo.* / *De acuerdo con lo dispuesto en la ley, el pago será en mayo.*
 - ✗ *De acuerdo a la ley, el plazo es de un mes.* (латиноамериканське: там це звичайний варіант) → ✓ *De acuerdo **con** la ley, el plazo es de un mes.*

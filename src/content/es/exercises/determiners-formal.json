@@ -6,7 +6,7 @@
       "q": "El Parlamento aprobó ayer la reforma. ___ ley entrará en vigor en enero.",
       "options": [
         "Dicha",
-        "La dicha",
+        "Dicha la",
         "Dicho",
         "Una dicha"
       ],
@@ -58,12 +58,12 @@
       "q": "No contestó su portavoz: ___ ministro llamó a las familias.",
       "options": [
         "el propio",
-        "el dicho",
+        "ambos",
         "sendos",
         "un tal"
       ],
       "answer": 0,
-      "why": "«Сам міністр, особисто» — *el propio ministro*. *Dicho* не має артикля, *sendos* — «кожному по одному», *un tal* потребує прізвища."
+      "why": "«Сам міністр, особисто» — *el propio ministro*. *Ambos* і *sendos* потребують множини, *un tal* — прізвища."
     },
     {
       "id": "determiners-formal-6",
@@ -125,10 +125,10 @@
         "una experta",
         "la experta",
         "experta",
-        "su experta"
+        "ser experta"
       ],
       "answer": 2,
-      "why": "Після *en calidad de* роль називаємо без артикля: *en calidad de experta*, як і після *como*."
+      "why": "Після *en calidad de* роль називаємо одним іменником, без артикля й без дієслова *ser*: *en calidad de experta*, як і після *como*."
     },
     {
       "id": "determiners-formal-11",
@@ -185,7 +185,7 @@
       "answer": [
         "propia"
       ],
-      "why": "«Сама мерка» — *la propia alcaldesa*: *propio* стоїть перед людиною й узгоджується з нею."
+      "why": "«Сама міська голова» — *la propia alcaldesa*: *propio* стоїть перед людиною й узгоджується з нею."
     },
     {
       "id": "determiners-formal-16",
@@ -314,7 +314,8 @@
       ],
       "answer": [
         "Declaró ante el juez en calidad de testigo",
-        "Declaró en calidad de testigo ante el juez"
+        "Declaró en calidad de testigo ante el juez",
+        "En calidad de testigo declaró ante el juez"
       ],
       "hint": "Він давав свідчення перед суддею як свідок.",
       "why": "*En calidad de* + роль без артикля."

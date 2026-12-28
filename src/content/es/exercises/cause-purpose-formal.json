@@ -70,7 +70,7 @@
       "type": "choice",
       "q": "En vista ___ nadie respondía al teléfono, enviamos un correo.",
       "options": [
-        "que",
+        "para que",
         "a que",
         "de que",
         "de"
@@ -238,9 +238,11 @@
       "type": "fill",
       "q": "Han ampliado el horario con el propósito de que todos ___ (poder) asistir.",
       "answer": [
-        "puedan"
+        "puedan",
+        "pudieran",
+        "pudiesen"
       ],
-      "why": "Особи різні, тож *que* + subjuntivo; після *han ampliado* мета ще дійсна — *puedan*."
+      "why": "Особи різні, тож *que* + subjuntivo; після *han ampliado* мета ще дійсна — *puedan*. Можливе й *pudieran* / *pudiesen*, якщо дивитися на рішення як на минуле."
     },
     {
       "id": "cause-purpose-formal-21",
@@ -266,7 +268,8 @@
       ],
       "answer": [
         "Se salvó del incendio por prudente",
-        "Por prudente se salvó del incendio"
+        "Por prudente se salvó del incendio",
+        "Se salvó por prudente del incendio"
       ],
       "hint": "Він урятувався з пожежі, бо був обережний.",
       "why": "*Por* + прикметник коротко називає причину-рису; дієслова *ser* не треба."
@@ -287,7 +290,9 @@
       ],
       "answer": [
         "Habida cuenta de los riesgos, se suspende la prueba",
-        "Se suspende la prueba habida cuenta de los riesgos"
+        "Se suspende la prueba habida cuenta de los riesgos",
+        "Habida cuenta de los riesgos, la prueba se suspende",
+        "La prueba se suspende habida cuenta de los riesgos"
       ],
       "hint": "З огляду на ризики випробування призупиняють.",
       "why": "*Habida cuenta de* — незмінний офіційний вислів, після нього іменник."

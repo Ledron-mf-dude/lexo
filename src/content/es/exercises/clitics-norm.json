@@ -96,13 +96,13 @@
       "type": "choice",
       "q": "Es la película ___ el domingo con mis primos.",
       "options": [
-        "que la vi",
+        "la cual vi",
         "la vi",
         "que le vi",
         "que vi"
       ],
       "answer": 3,
-      "why": "*Que* вже замінює фільм, тому друге *la* зайве. Без *que* два речення не поєднуються."
+      "why": "*Que* вже замінює фільм, тому займенник не потрібен. *La cual* без прийменника й без коми тут неможливе, а без *que* два речення не поєднуються. *La película que la vi* чути в розмові, та на письмі такого *la* уникають."
     },
     {
       "id": "clitics-norm-9",
@@ -138,7 +138,7 @@
         "A Eva la pregunté la hora.",
         "A Eva le pregunté la hora.",
         "A Eva lo pregunté la hora.",
-        "A Eva pregunté la la hora."
+        "A Eva se pregunté la hora."
       ],
       "answer": 1,
       "why": "*Preguntar* має прямий додаток *la hora*, тож людина — *le*. *La pregunté* чути в Мадриді, але це laísmo."

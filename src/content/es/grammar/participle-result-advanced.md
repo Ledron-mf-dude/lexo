@@ -107,7 +107,7 @@ tags: [fue, estuvo, quedó, resultó, se vio, viene dado, verse obligado, result
 
 ## Типові помилки
 
-- ✗ *La carta está escrita ayer por Ana.* → ✓ *La carta **fue** escrita ayer por Ana.* / *La carta la escribió Ana ayer.* / *Ana escribió la carta ayer.*
+- ✗ *La carta está escrita ayer por Ana.* → ✓ *La carta **fue** escrita ayer por Ana.* / *La carta fue escrita por Ana ayer.* / *La carta la escribió Ana ayer.* / *Ana escribió la carta ayer.*
 - ✗ *Dos personas resultaron herido en el accidente.* → ✓ *Dos personas resultaron **heridas** en el accidente.*
 - ✗ *La ministra se vio obligado a dimitir.* → ✓ *La ministra se vio **obligada** a dimitir.*
 - ✗ *Tras la derrota, el entrenador se vio obligado de dimitir.* → ✓ *Tras la derrota, el entrenador se vio obligado **a** dimitir.*

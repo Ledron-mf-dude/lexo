@@ -44,7 +44,7 @@ tags: [hubo, había, habrá, soy de los que, uno de los que, la mayoría, la gen
 
 ## Soy de los que piensan, soy yo quien: означальне речення
 
-- ***Soy de los que piensan** que leer ayuda.* — Я з тих, хто вважає, що читання допомагає. Підмет другого дієслова — *los que*, тому множина, хоч ідеться про мене. Українське «з тих, хто вважає» тягне до однини.
+- ***Soy de los que piensan** que leer ayuda.* — Я з тих, хто вважає, що читання допомагає. Підмет другого дієслова — *los que*, тому множина, хоч ідеться про мене. Українське «з тих, хто вважає» тягне до однини; *soy de los que piensa* трапляється й у мовленні іспанців, але рекомендують множину.
 - *Es **uno de los que** más **trabajan*** — теж множина, але *uno de los que más trabaja* трапляється часто й не вважається помилкою.
 - *Soy yo **quien lo hizo*** або *Soy yo **quien lo hice***, *Eres tú **el que decide*** або *el que **decides*** — обидва варіанти. Про саму будову — «Виділення: fue Ana quien, lo que quiero es, sí que».
 

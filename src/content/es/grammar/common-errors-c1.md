@@ -13,13 +13,13 @@ tags: [detrás de mí, en base a, gerundio, cabe decir, hacer sentido, tener lug
 Gerundio відповідає на питання «як? коли? яким чином?» і стосується дієслова: *Entró **cantando**.* Дві речі він робити не повинен:
 
 - **Описувати іменник.** «Закон, який регулює» — *una ley **que regula***, а не *regulando*. Так само *una caja **con** libros* або *que contiene libros*, а не *conteniendo*.
-- **Називати пізнішу дію.** «Упав і помер за два дні» — *Se cayó **y murió** dos días después*, а не *muriendo*. Gerundio показує дію, що відбувається одночасно або безпосередньо перед головною.
+- **Називати пізнішу дію.** «Упав і помер за два дні» — *Se cayó **y murió** dos días después*, а не *muriendo*. Gerundio показує дію, що відбувається одночасно з головною або безпосередньо перед нею. Якщо наслідок настає **одразу** (*Chocó contra un muro, **quedando** herido*), довідники gerundio допускають, але *y quedó* у ретельному тексті краще.
 
 *La vi **cruzando** la calle* — правильно: після *ver, oír, encontrar* gerundio дозволений. Ширше — «Звороти з gerundio й participio: siendo niño, terminada la clase».
 
 ## Cabe decir que: інфінітив не присудок
 
-У доповідях часто чути *Por último, **añadir** que…* Норма просить особового дієслова, адже інфінітив сам по собі не є присудком:
+У доповідях часто чути *Por último, **añadir** que…* Так говорять диктори й доповідачі, але RAE радить цього уникати: у ретельному тексті речення має особове дієслово.
 
 - *Por último, **cabe añadir que** el plazo termina mañana.*
 - ***Quisiera añadir** que…*, ***Hay que decir** que…*
@@ -31,7 +31,7 @@ Gerundio відповідає на питання «як? коли? яким ч�
 | Краще так | А це | Оцінка |
 | --- | --- | --- |
 | ***detrás de mí**, delante de ti* | *detrás mío* | розмовне, поза ретельною нормою |
-| ***desde** mi punto de vista* | *bajo mi punto de vista* | помилка |
+| ***desde** mi punto de vista* | *bajo mi punto de vista* | теж правильне, але радять *desde* |
 | ***según**, **con base en**, **a partir de*** | *en base a* | не радять |
 | ***en relación con**, **con relación a*** | *en relación a* | не радять |
 | ***en cuanto a** los precios* | *a nivel de precios* | не радять |
@@ -42,7 +42,7 @@ Gerundio відповідає на питання «як? коли? яким ч�
 
 ## Tiene sentido, solicitar un puesto: кальки
 
-- «Це має сенс» — *Esto **tiene** sentido*. *Hacer sentido* — калька з англійської *make sense*.
+- «Це має сенс» — *Esto **tiene** sentido*. *Hacer sentido* — калька з англійської *make sense*; у частині Америки, зокрема в Чилі, вона звична, в Іспанії кажіть *tener*.
 - «Податися на роботу» — ***solicitar** un puesto*, *presentarse a un puesto*. *Aplicar a un trabajo* поширене в Америці; в Іспанії *aplicar* — «застосовувати»: *aplicar una crema, una ley*.
 - «Брати участь» — ***participar en*** або ***tomar parte en***. Дослівне «приймати» (*aceptar, recibir*) тут не працює.
 - «Відігравати роль» — ***desempeñar un papel***, також *jugar un papel*: друге прийшло з французької, але давно прийняте.
@@ -78,7 +78,7 @@ Gerundio відповідає на питання «як? коли? яким ч�
 2. «А потім» — *y* + дієслово, а не gerundio.
 3. Початок думки в тексті — *cabe decir que*, *quisiera decir que*.
 4. Місце щодо людини — *detrás **de** mí*, *cerca **de** ti*.
-5. Погляд — ***desde*** *un punto de vista*.
+5. Погляд — краще ***desde*** *un punto de vista*, ніж *bajo*.
 6. Сумніваєтеся, чи це помилка, чи стиль, — у ретельному тексті оберіть варіант із першого стовпчика таблиці.
 
 ## Пастки перекладу
@@ -93,11 +93,14 @@ Gerundio відповідає на питання «як? коли? яким ч�
 ## Типові помилки
 
 - ✗ *Han aprobado una ley regulando el teletrabajo.* → ✓ *Han aprobado una ley **que regula** el teletrabajo.*
-- ✗ *Buscamos un camarero hablando inglés.* → ✓ *Buscamos un camarero **que hable** inglés.*
+- ✗ *Han encontrado una maleta conteniendo libros antiguos.* → ✓ *Han encontrado una maleta **que contenía** libros antiguos.* / *Han encontrado una maleta que contiene libros antiguos.* / *Han encontrado una maleta con libros antiguos.*
+- ✗ *Es una novela tratando de la guerra.* → ✓ *Es una novela **que trata** de la guerra.*
 - ✗ *Se cayó de la moto, muriendo dos días después.* → ✓ *Se cayó de la moto **y murió** dos días después.*
-- ✗ *Por último, añadir que el plazo termina mañana.* → ✓ *Por último, **cabe añadir** que el plazo termina mañana.* / *Por último, quisiera añadir que el plazo termina mañana.* / *Por último, quiero añadir que el plazo termina mañana.* / *Por último, hay que añadir que el plazo termina mañana.*
-- ✗ *Lo que dices no hace ningún sentido.* → ✓ *Lo que dices no **tiene** ningún sentido.*
-- ✗ *Bajo mi punto de vista, es un error.* → ✓ ***Desde** mi punto de vista, es un error.*
+- ✗ *Por último, añadir que el plazo termina mañana.* (розмовне: мова дикторів і доповідачів) → ✓ *Por último, **cabe añadir** que el plazo termina mañana.* / *Por último, quisiera añadir que el plazo termina mañana.* / *Por último, quiero añadir que el plazo termina mañana.* / *Por último, hay que añadir que el plazo termina mañana.*
+- ✗ *Lo que dices no hace ningún sentido.* (латиноамериканське, калька з англійської) → ✓ *Lo que dices no **tiene** ningún sentido.*
+- ✗ *Cabe de destacar que el resultado es provisional.* → ✓ *Cabe **destacar** que el resultado es provisional.*
+- ✗ *Marta se sentó delante de yo en el cine.* → ✓ *Marta se sentó delante de **mí** en el cine.*
+- ✗ *El festival toma lugar en mayo todos los años.* → ✓ *El festival **tiene** lugar en mayo todos los años.* / *El festival se celebra en mayo todos los años.*
 - ✗ *Mi hermana aceptó parte en un concurso de fotografía.* → ✓ *Mi hermana **tomó** parte en un concurso de fotografía.* / *Mi hermana participó en un concurso de fotografía.*
 - ✗ *El niño se escondió detrás mío.* (розмовне) → ✓ *El niño se escondió detrás **de mí**.*
 - ✗ *Voy a aplicar a un trabajo en Madrid.* (латиноамериканське) → ✓ *Voy a **solicitar** un trabajo en Madrid.*

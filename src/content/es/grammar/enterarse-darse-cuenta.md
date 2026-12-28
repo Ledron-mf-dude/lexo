@@ -50,7 +50,7 @@ tags: [enterarse, darse cuenta, averiguar, descubrir, notar, realizar, caer en l
 ## Пастки перекладу
 
 - «**Дізнався**, що вони одружилися» (хтось розповів) — *Me enteré **de** que se habían casado*.
-- «**Дізнайся**, котра година прибуття» — це завдання пошукати: *Averigua a qué hora llega*.
+- «**Дізнайся**, о котрій він прибуває» — це завдання пошукати: *Averigua a qué hora llega*.
 - «**Помітив**, що спізнююся» — *Me di cuenta de que llegaba tarde*, не *realicé*.
 - «Я **не зрозумів**, що це жарт» — *No me di cuenta de que era una broma*.
 

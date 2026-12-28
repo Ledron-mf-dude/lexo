@@ -99,7 +99,7 @@ tags: [puesto que, dado que, habida cuenta de, en vista de que, con vistas a, co
 - ✗ *Dado las circunstancias, aplazamos la reunión.* → ✓ ***Dadas** las circunstancias, aplazamos la reunión.*
 - ✗ *Dados la situación económica, no subirán los sueldos.* → ✓ ***Dada** la situación económica, no subirán los sueldos.*
 - ✗ *El vuelo se canceló debido que había niebla.* → ✓ *El vuelo se canceló debido **a que** había niebla.* / *El vuelo se canceló porque había niebla.*
-- ✗ *En vista que nadie respondía, nos fuimos.* → ✓ *En vista **de que** nadie respondía, nos fuimos.*
+- ✗ *En vista de nadie respondía, nos fuimos.* → ✓ *En vista **de que** nadie respondía, nos fuimos.*
 - ✗ *Puesto que no haya presupuesto, el proyecto se cancela.* → ✓ *Puesto que no **hay** presupuesto, el proyecto se cancela.*
 - ✗ *Debido de la niebla, se cancelaron varios vuelos.* → ✓ *Debido **a** la niebla, se cancelaron varios vuelos.* / *A causa de la niebla, se cancelaron varios vuelos.*
 - ✗ *Han contratado a diez personas con vistas de abrir otra oficina.* → ✓ *Han contratado a diez personas con vistas **a** abrir otra oficina.* / *Han contratado a diez personas para abrir otra oficina.*

@@ -57,7 +57,7 @@ Subjuntivo ховає в собі умову: *El que **llegue** tarde no entrar
 - *No **hubo** nadie que lo **viera**.* — Не було нікого, хто б це бачив.
 - *No **encontré** nada que me **gustara**.* — Я не знайшов нічого, що б мені сподобалося.
 
-Українське «б» спокушає сказати *sabría*. Condicional тут не потрібен: *no hay nadie que **sepa***, *no había nadie que **supiera***. Повна таблиця часів — у «Узгодження часів subjuntivo: quiero que vengas, quería que vinieras».
+Українське «б» спокушає сказати *sabría*. Condicional тут не потрібен: *no hay nadie que **sepa***, *no había nadie que **supiera***. Він можливий лише тоді, коли є своя умова: *No hay nadie que lo **haría** gratis* («навіть якби попросили»), та й тут звичніше *que lo haga*. Повна таблиця часів — у «Узгодження часів subjuntivo: quiero que vengas, quería que vinieras».
 
 ## Es el mejor libro que he leído, que haya leído: обидва способи
 
@@ -77,7 +77,7 @@ Subjuntivo ховає в собі умову: *El que **llegue** tarde no entrar
 - *Busco **a un** médico que **trabaja** aquí.* — Шукаю одного лікаря, він тут працює. (конкретного)
 - *Busco **un** médico que **trabaje** los domingos.* — Шукаю лікаря, який працює в неділю. (будь-якого)
 
-*Alguien, nadie, cualquiera* мають *a* завжди: *Busco **a alguien** que me **ayude**.*
+Перед *alguien, nadie, cualquiera* в ролі прямого додатка *a* потрібне, навіть якщо людина невідома: *Busco **a alguien** que me **ayude**.* Після *hay* його немає: *no **hay nadie***.
 
 ## Як вибрати
 
@@ -100,9 +100,9 @@ Subjuntivo ховає в собі умову: *El que **llegue** tarde no entrar
 
 - ✗ *Esta letra es horrible: no hay quien la entiende.* → ✓ *Esta letra es horrible: no hay quien la **entienda**.*
 - ✗ *No hubo nadie que vio el accidente.* → ✓ *No hubo nadie que **viera** el accidente.* / *No hubo nadie que viese el accidente.* / *Nadie vio el accidente.*
-- ✗ *En mi clase no hay nadie que sabría japonés.* → ✓ *En mi clase no hay nadie que **sepa** japonés.*
+- ✗ *Buscamos a alguien, sea quien sea, que sabe japonés.* → ✓ *Buscamos a alguien, sea quien sea, que **sepa** japonés.*
 - ✗ *Buscaban a cualquiera que sabía conducir un camión.* → ✓ *Buscaban a cualquiera que **supiera** conducir un camión.* / *Buscaban a cualquiera que supiese conducir un camión.*
 - ✗ *En aquella tienda no encontré nada que me gustó.* → ✓ *En aquella tienda no encontré nada que me **gustara**.* / *En aquella tienda no encontré nada que me gustase.*
-- ✗ *Ya no queda nadie que habla esa lengua.* → ✓ *Ya no queda nadie que **hable** esa lengua.*
+- ✗ *Ya no queda nadie que habla esa lengua.* → ✓ *Ya no queda nadie que **hable** esa lengua.* / *Ya nadie habla esa lengua.*
 - ✗ *Explicaba tan mal que no había quien lo entendía.* → ✓ *Explicaba tan mal que no había quien lo **entendiera**.* / *Explicaba tan mal que no había quien lo entendiese.*
 - ✗ *Haz el trabajo como puedes, pero termínalo mañana.* → ✓ *Haz el trabajo como **puedas**, pero termínalo mañana.*

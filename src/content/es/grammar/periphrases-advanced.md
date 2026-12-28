@@ -105,12 +105,12 @@ tags: [venir a, haber de, estar por, estar para, tener por, ir a, no ir a, debe 
 
 ## Типові помилки
 
-- ✗ *Deberías llamarme ayer, no hoy.* → ✓ *Deberías **haberme llamado** ayer, no hoy.* / *Me deberías haber llamado ayer, no hoy.* / *Debiste llamarme ayer, no hoy.* / *Tenías que haberme llamado ayer, no hoy.*
-- ✗ *Debe de haber llamádome mientras dormía.* → ✓ *Debe de **haberme llamado** mientras dormía.* / *Me debe de haber llamado mientras dormía.* / *Debe haberme llamado mientras dormía.*
-- ✗ *Debe de lo haber olvidado en casa.* → ✓ *Debe de **haberlo** olvidado en casa.* / *Lo debe de haber olvidado en casa.* / *Debe haberlo olvidado en casa.*
+- ✗ *Deberías llamarme ayer, no hoy.* → ✓ *Deberías **haberme llamado** ayer, no hoy.* / *Me deberías haber llamado ayer, no hoy.* / *Debiste llamarme ayer, no hoy.* / *Tendrías que haberme llamado ayer, no hoy.* / *Tenías que haberme llamado ayer, no hoy.*
+- ✗ *Debe de haber llamádome mientras dormía.* → ✓ *Debe de **haberme llamado** mientras dormía.* / *Me debe de haber llamado mientras dormía.* / *Debe haberme llamado mientras dormía.* / *Me debe haber llamado mientras dormía.*
+- ✗ *Debe de lo haber olvidado en casa.* → ✓ *Debe de **haberlo** olvidado en casa.* / *Lo debe de haber olvidado en casa.* / *Debe haberlo olvidado en casa.* / *Lo debe haber olvidado en casa.*
 - ✗ *Debe de empezando a llover.* → ✓ *Debe de **estar** empezando a llover.* / *Debe estar empezando a llover.*
 - ✗ *Tuvo dejar de fumar por el corazón.* → ✓ *Tuvo **que** dejar de fumar por el corazón.*
-- ✗ *El hotel viene costar unos cien euros.* → ✓ *El hotel viene **a** costar unos cien euros.*
+- ✗ *El hotel viene costar unos cien euros.* → ✓ *El hotel viene **a** costar unos cien euros.* / *El hotel viene costando unos cien euros.*
 - ✗ *Está para ver si el plan funciona.* → ✓ *Está **por** ver si el plan funciona.*
 - ✗ *Has que saber la verdad.* → ✓ *Has **de** saber la verdad.* / *Tienes que saber la verdad.*
 - ✗ *¿Cómo iba yo saberlo?* → ✓ *¿Cómo iba yo **a** saberlo?* / *¿Cómo iba a saberlo yo?* / *¿Cómo lo iba a saber yo?*

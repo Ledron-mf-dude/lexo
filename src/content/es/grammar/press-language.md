@@ -60,7 +60,7 @@ tags: [habría dimitido, estaría, según fuentes, presuntamente, titulares, al 
 | **desmentir** | спростовує |
 
 - *El portavoz (речник) **subrayó que** no **habrá** despidos.* — Речник наголосив, що звільнень не буде. Усі ці дієслова мають просте ***que***, без *de*, та indicativo.
-- Виняток — ***desmentir***: воно заперечує, тому ***que* + subjuntivo**: *La empresa **desmiente que vaya** a cerrar.* — Компанія спростовує, що збирається закритися. З іменником простіше: *La empresa desmiente el rumor.*
+- Виняток — ***desmentir***: воно заперечує, тому ***que* + subjuntivo**: *La empresa **desmiente que vaya** a cerrar.* — Компанія спростовує, що збирається закритися. Indicativo (*desmiente que va a cerrar*) у пресі й розмові теж трапляється, але subjuntivo надійніший. З іменником простіше: *La empresa desmiente el rumor.*
 
 ## Tras, ante, de cara a, a manos de: частки преси
 
@@ -97,10 +97,10 @@ tags: [habría dimitido, estaría, según fuentes, presuntamente, titulares, al 
 - ✗ *Según que dice la policía, no hay heridos.* → ✓ *Según **dice** la policía, no hay heridos.* / *Según la policía, no hay heridos.*
 - ✗ *Según de la ministra, el plan funciona.* → ✓ ***Según la** ministra, el plan funciona.*
 - ✗ *Por palabras del alcalde, las obras terminarán en mayo.* → ✓ ***En** palabras del alcalde, las obras terminarán en mayo.* / *Según el alcalde, las obras terminarán en mayo.*
-- ✗ *La empresa desmiente que va a cerrar la fábrica.* → ✓ *La empresa desmiente que **vaya** a cerrar la fábrica.*
-- ✗ *Detenido dos hombres por robo en Málaga.* → ✓ ***Detenidos** dos hombres por robo en Málaga.*
+- ✗ *La empresa desmiente que va a cerrar la fábrica.* (розмовне; трапляється й у пресі) → ✓ *La empresa desmiente que **vaya** a cerrar la fábrica.*
+- ✗ *Detenido dos hombres por robo en Málaga.* → ✓ ***Detenidos** dos hombres por robo en Málaga.* / *Dos hombres detenidos por robo en Málaga.*
 - ✗ *Hallada un cuadro robado en un garaje.* → ✓ ***Hallado** un cuadro robado en un garaje.*
 - ✗ *El portavoz subrayó de que no habrá despidos.* → ✓ *El portavoz subrayó **que** no habrá despidos.*
-- ✗ *Al aparecer, el fuego empezó en la cocina.* → ✓ *Al **parecer**, el fuego empezó en la cocina.*
+- ✗ *A parecer, el fuego empezó en la cocina.* → ✓ ***Al** parecer, el fuego empezó en la cocina.*
 - ✗ *La policía busca a un presuntamente ladrón.* → ✓ *La policía busca a un **presunto** ladrón.*
 - ✗ *El partido prepara su programa de cara las elecciones.* → ✓ *El partido prepara su programa de cara **a** las elecciones.*

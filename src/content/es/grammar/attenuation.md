@@ -31,7 +31,7 @@ tags: [me temo que, le importaría, yo diría que, quizá convendría, no sé si
 
 ## Me temo que, lamento comunicarle que: погана новина
 
-- ***me temo que*** + **indicativo** — «на жаль, боюся, що». Це не страх, а м'яке повідомлення факту: *Me temo que hoy no **podemos** atenderle.* — На жаль, сьогодні ми не можемо Вас прийняти.
+- ***me temo que*** + **indicativo** — «на жаль, боюся, що». Це не страх, а м'яке повідомлення факту: *Me temo que hoy no **podemos** atenderle.* — На жаль, сьогодні ми не можемо Вас прийняти. Якщо мовець не повідомляє факт, а лише припускає щось неприємне, трапляється й subjuntivo: *Me temo que **sea** demasiado tarde*.
 - ***lamento comunicarle que*** + **indicativo** — офіційно: *Lamentamos comunicarle que su solicitud **ha sido** rechazada.* — З прикрістю повідомляємо, що Вашу заяву відхилено. Спосіб залежить від *comunicar*, а повідомляємо ми факт.
 - ***lamento que*** + **subjuntivo** — тут уже саме почуття: *Lamento que no **puedas** venir.* — Шкода, що ти не можеш прийти.
 
@@ -39,7 +39,7 @@ tags: [me temo que, le importaría, yo diría que, quizá convendría, no sé si
 
 ## Yo diría que, no sé si, puede que: незгода й критика
 
-Замість *No tienes razón* освічений співрозмовник скаже:
+Замість прямого *No tienes razón* чемніше сказати:
 
 - ***Yo diría que** es un poco caro.* — Я б сказав, що це трохи дорого.
 - ***No sé si** estoy de acuerdo.* — Не впевнений, що згоден. Насправді це ввічливе «ні».
@@ -60,7 +60,7 @@ tags: [me temo que, le importaría, yo diría que, quizá convendría, no sé si
 - **un poco, algo, un tanto** перед прикметником пом'якшують критику: *Es **un poco** largo*, *Está **algo** cansado*, *Resulta **un tanto** extraño*. *Un tanto* — книжне.
 - **no muy** + позитивне слово: *El hotel **no** era **muy bueno*** — часто це ввічливе «поганий».
 - **más bien** — «радше»: *La sopa está **más bien** sosa.* — Суп радше прісний. *Come **más bien poco**.*
-- **digamos** і розмовне **como que** — «скажімо», «ніби»: *Es, **digamos**, poco puntual.* *Me da **como que** no quiere venir.*
+- **digamos** і розмовне **como que** — «скажімо», «ніби»: *Es, **digamos**, poco puntual.* *Es **como que** no le importa.*
 
 Зменшувальні слова (*un momentito*) роблять те саме, див. «Зменшувальні слова: casita, cafecito, poquito».
 
@@ -85,7 +85,7 @@ tags: [me temo que, le importaría, yo diría que, quizá convendría, no sé si
 
 ## Пастки перекладу
 
-- «Я б хотів сказати» — *Quería decir* або *Quisiera decir*; *Me gustaría* — радше про мрію чи бажання.
+- «Я б хотів Вам сказати» — *Quería decirle* або *Quisiera decirle*; *Me gustaría decirle* теж правильне. Дослівне *Yo querría* звучить рідше.
 - «Чи не могли б Ви…?» — *¿**Podría**…?*, без *no*. Питання *¿No podría bajar la música?* залежно від тону звучить як докір або наполягання.
 - «Ви не проти?» — «Ні, звичайно»: на *¿Le importaría…?* погоджуються словом ***No***.
 - «Боюся, що квитків немає» — *Me temo que no **hay** entradas*: це повідомлення, а не страх.
@@ -96,10 +96,10 @@ tags: [me temo que, le importaría, yo diría que, quizá convendría, no sé si
 
 - ✗ *¿Le importaría que abro la ventana?* → ✓ *¿Le importaría que **abriera** la ventana?* / *¿Le importaría que abriese la ventana?* / *¿Le importa que abra la ventana?*
 - ✗ *¿Te importaría de cerrar la puerta?* → ✓ *¿Te importaría **cerrar** la puerta?*
-- ✗ *Lo siento, señora, me temo que no queden entradas.* → ✓ *Lo siento, señora, me temo que no **quedan** entradas.*
+- ✗ *Lo siento, señora, me temo de que no quedan entradas.* → ✓ *Lo siento, señora, me temo **que** no quedan entradas.*
 - ✗ *Lamento comunicarle que su solicitud haya sido rechazada.* → ✓ *Lamento comunicarle que su solicitud **ha sido** rechazada.* / *Lamento que su solicitud haya sido rechazada.*
 - ✗ *Lamento mucho que no puedes venir.* → ✓ *Lamento mucho que no **puedas** venir.*
 - ✗ *Le rogaría que me envía una copia.* → ✓ *Le rogaría que me **enviara** una copia.* / *Le rogaría que me enviase una copia.* / *Le ruego que me envíe una copia.*
 - ✗ *Puede que tienes razón, pero yo lo veo de otra manera.* → ✓ *Puede que **tengas** razón, pero yo lo veo de otra manera.*
-- ✗ *Convendría que hablas con un abogado.* → ✓ *Convendría que **hablaras** con un abogado.* / *Convendría que hablases con un abogado.*
+- ✗ *Convendría que hablas con un abogado.* → ✓ *Convendría que **hablaras** con un abogado.* / *Convendría que hablases con un abogado.* / *Conviene que hables con un abogado.* / *Convendría hablar con un abogado.*
 - ✗ *Habría que hables con el director.* → ✓ *Habría que **hablar** con el director.*

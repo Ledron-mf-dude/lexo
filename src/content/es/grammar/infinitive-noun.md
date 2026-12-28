@@ -69,7 +69,7 @@ tags: [el haber, el ir y venir, el que, la subida, el aumento, la puesta en marc
 
 ## La compra de la empresa por parte de: об'єкт і виконавець
 
-Те, на що спрямована дія, додаємо через **de**. Виконавця, якщо *de* вже зайняте, — через **por parte de**:
+Те, на що спрямована дія, додаємо через **de**. Виконавця, якщо *de* вже зайняте, — через **por parte de** (або просто **por**):
 
 - *Un grupo francés compró la empresa.* → ***la compra de** la empresa **por parte de** un grupo francés*
 - *El Gobierno retiró la ley.* → ***la retirada de** la ley **por parte del** Gobierno*
@@ -111,7 +111,7 @@ tags: [el haber, el ir y venir, el que, la subida, el aumento, la puesta en marc
 - ✗ *Fumando en los hospitales está prohibido.* → ✓ ***Fumar** en los hospitales está prohibido.* / *Está prohibido fumar en los hospitales.*
 - ✗ *Habiendo mentido fue su mayor error.* → ✓ *El **haber** mentido fue su mayor error.* / *Haber mentido fue su mayor error.*
 - ✗ *Lo que haber llegado tarde le costó el puesto.* → ✓ ***El** haber llegado tarde le costó el puesto.* / *Haber llegado tarde le costó el puesto.*
-- ✗ *La abrición de la nueva tienda será el lunes.* → ✓ *La **apertura** de la nueva tienda será el lunes.*
+- ✗ *El apertura de la nueva tienda será el lunes.* → ✓ ***La** apertura de la nueva tienda será el lunes.*
 - ✗ *La cierre de la fábrica dejó a cien personas sin trabajo.* → ✓ ***El** cierre de la fábrica dejó a cien personas sin trabajo.*
 - ✗ *La análisis de los datos ha durado un mes.* → ✓ ***El** análisis de los datos ha durado un mes.*
 - ✗ *Me despertó el ir y viniendo de la gente.* → ✓ *Me despertó el ir y **venir** de la gente.*

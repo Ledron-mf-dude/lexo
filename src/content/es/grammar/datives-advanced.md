@@ -67,7 +67,7 @@ tags: [se me casa, no me llores, se le murió, me lo cuidas, le han puesto, éch
 - ***Se me** ha caído el café.* — У мене впала кава.
 - ***Se te** enfría la sopa.* — У тебе суп холоне.
 - *No **te me** vayas.* — Не йди від мене.
-- ***Se te lo** han llevado.* — Його в тебе забрали.
+- *¡No **te me lo** comas todo!* — Дивися мені, не з'їж усього!
 
 *Me se cae, te se cae* можна почути, але це груба помилка. Більше двох займенників разом бувають рідко. Поєднання *me le* (*No me le grites al niño*) — розмовне, досить його впізнавати.
 
@@ -75,7 +75,7 @@ tags: [se me casa, no me llores, se le murió, me lo cuidas, le han puesto, éch
 
 ## Échale ganas, dale: займенник без змісту
 
-У деяких висловах *le* не вказує ні на кого: ***Échale** ganas* — «Постарайся», ***Dale**, que llegamos tarde* — «Давай, бо запізнюємося», *pasar**lo** bien* — «добре провести час». Їх запам'ятовують цілими.
+У деяких висловах займенник *le* чи *lo* не вказує ні на кого: ***Échale** ganas* — «Постарайся», ***Dale**, que llegamos tarde* — «Давай, бо запізнюємося», *pasar**lo** bien* — «добре провести час». Їх запам'ятовують цілими.
 
 ## Як вибрати
 
@@ -96,7 +96,7 @@ tags: [se me casa, no me llores, se le murió, me lo cuidas, le han puesto, éch
 
 ## Типові помилки
 
-- ✗ *Me se han perdido las gafas.* → ✓ ***Se me** han perdido las gafas.*
+- ✗ *Me se han perdido las gafas.* → ✓ ***Se me** han perdido las gafas.* / *He perdido las gafas.*
 - ✗ *Come ya, que te se enfría la sopa.* → ✓ *Come ya, que **se te** enfría la sopa.*
 - ✗ *Quédate un poco más, no me te vayas todavía.* → ✓ *Quédate un poco más, no **te me** vayas todavía.* / *Quédate un poco más, no te vayas todavía.*
 - ✗ *Está triste porque murió el perro en él.* → ✓ *Está triste porque **se le** murió el perro.* / *Está triste porque se le ha muerto el perro.* / *Está triste porque murió su perro.*

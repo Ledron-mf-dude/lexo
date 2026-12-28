@@ -91,7 +91,7 @@ tags: [lo que, lo bien que, lo cansada que, lo mucho que, a lo loco, a lo grande
 - ✗ *No sabes lo cansado que está Ana.* → ✓ *No sabes lo **cansada** que está Ana.*
 - ✗ *No te imaginas la guapa que estaba Lucía.* → ✓ *No te imaginas **lo** guapa que estaba Lucía.* / *No te imaginas qué guapa estaba Lucía.*
 - ✗ *Me sorprende cómo bien habla español Olena.* → ✓ *Me sorprende **lo bien que** habla español Olena.* / *Me sorprende qué bien habla español Olena.*
-- ✗ *Me sorprende lo bien que cante tu hermano.* → ✓ *Me sorprende lo bien que **canta** tu hermano.* / *Me sorprende que tu hermano cante tan bien.*
+- ✗ *Me sorprende lo bien que cante tu hermano.* → ✓ *Me sorprende lo bien que **canta** tu hermano.* / *Me sorprende que tu hermano cante tan bien.* / *Me sorprende que cante tan bien tu hermano.*
 - ✗ *Ya verás los lejos que están las playas.* → ✓ *Ya verás **lo** lejos que están las playas.*
 - ✗ *No compramos el coche por lo caro era.* → ✓ *No compramos el coche por lo caro **que** era.* / *No compramos el coche porque era caro.*
 - ✗ *Lo que se casan es mentira.* → ✓ *Lo **de** que se casan es mentira.* / *Eso de que se casan es mentira.* / *Que se casan es mentira.*

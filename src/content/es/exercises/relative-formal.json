@@ -45,12 +45,12 @@
       "q": "Es un libro ___ solo he leído la mitad.",
       "options": [
         "cuyo",
-        "que",
+        "lo cual",
         "el cual",
         "del que"
       ],
       "answer": 3,
-      "why": "Ідеться про частину, а не про власника: *la mitad de un libro* → *del que*. *Cuyo* мало б стояти перед іменником без артикля, а *que* і *el cual* гублять *de*."
+      "why": "Ідеться про частину, а не про власника: *la mitad de un libro* → *del que*. *Cuyo* мало б стояти перед іменником без артикля, *el cual* губить *de*, а *lo cual* підхоплює ціле речення."
     },
     {
       "id": "relative-formal-5",
@@ -174,13 +174,13 @@
       "type": "choice",
       "q": "Es el libro que me dijeron ___ para el examen.",
       "options": [
-        "leyera",
+        "leyendo",
         "el cual leyera",
         "que leyera",
         "lo que leyera"
       ],
       "answer": 2,
-      "why": "Подвійне підрядне: *me dijeron que leyera el libro*. Друге *que* належить дієслову *decir*, тому пропустити його не можна."
+      "why": "Подвійне підрядне: *me dijeron que leyera el libro* → *el libro que me dijeron que leyera*. Друге *que* належить дієслову *decir*; ні gerundio, ні *el cual* чи *lo que* його не замінять."
     },
     {
       "id": "relative-formal-15",

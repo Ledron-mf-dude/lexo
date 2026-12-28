@@ -46,7 +46,7 @@ tags: [se los dije, capaz que, vos querés, vení, no más, nomás, ahorita, qu�
 - ***¿Qué tan** caro es?* — Наскільки це дорого? Мексика, Колумбія, Перу та ін. В Іспанії зазвичай питають інакше: *¿Es muy caro?*, *¿Cómo es de caro?*
 - *Habla **lindo**, corre **rápido*** — прикметник у ролі прислівника. В Америці таких сполук більше; *correr rápido* звичайне і в Іспанії.
 - ***En la noche, en la mañana*** — в Іспанії *por la noche, por la mañana*.
-- *¿Qué **tú quieres**?* — Куба, Пуерто-Рико, Домініканська Республіка: підмет-займенник перед дієсловом. В іншому світі — *¿Qué quieres?*
+- *¿Qué **tú quieres**?* — Куба, Пуерто-Рико, Домініканська Республіка: підмет-займенник перед дієсловом. В інших країнах — *¿Qué quieres?*
 - *¡**Había sido** tarde!* — Анди (Болівія, Еквадор, південь Перу): «ого, виявляється, вже пізно!» Pluscuamperfecto тут передає здивування, а не давнє минуле.
 
 ## Pararse, plata, guagua, bravo: слова
@@ -58,10 +58,10 @@ tags: [se los dije, capaz que, vos querés, vení, no más, nomás, ahorita, qu�
 | ***enojarse*** | сердитися | частіше *enfadarse* |
 | ***platicar*** | балакати (Мексика) | *charlar* |
 | ***plata*** | гроші (Південна Америка) | срібло |
-| ***bravo*** | сердитий (Колумбія, Кариби) | хоробрий, дикий |
+| ***bravo*** | сердитий (Колумбія, Венесуела, Куба та ін.) | хоробрий, дикий |
 | ***guagua*** | автобус (Куба, Пуерто-Рико) або немовля (Чилі, Анди) | автобус лише на Канарах |
 
-Два застереження. *Coger* — грубе слово в Мексиці, Аргентині та ін., але звичайне на Кубі й у Колумбії. *Tirar* у Колумбії, Перу й Чилі теж має грубе значення, тож «викинути» там безпечніше сказати *botar*.
+Два застереження. *Coger* — грубе слово в Мексиці, Аргентині та ін., але звичайне на Кубі й у Колумбії. *Tirar* у Колумбії, Перу, Чилі та деяких сусідніх країнах теж має грубе значення, тож «викинути» там безпечніше сказати *botar*.
 
 ## Seseo, aspiración, «ш»: як це звучить
 
@@ -95,7 +95,7 @@ tags: [se los dije, capaz que, vos querés, vení, no más, nomás, ahorita, qu�
 - ✗ *Vosotros esperen aquí un momento.* → ✓ *Vosotros **esperad** aquí un momento.* / *Ustedes esperen aquí un momento.*
 - ✗ *Chicos, ¿vosotros sabe dónde está la parada?* → ✓ *Chicos, ¿vosotros **sabéis** dónde está la parada?* / *Chicos, ¿ustedes saben dónde está la parada?*
 - ✗ *Usted querés un café, ¿verdad?* → ✓ *Usted **quiere** un café, ¿verdad?* / *Vos querés un café, ¿verdad?*
-- ✗ *Chicos, os ruego que se sienten en vuestros sitios.* → ✓ *Chicos, os ruego que **os sentéis** en vuestros sitios.* / *Chicos, les ruego que se sienten en sus sitios.*
+- ✗ *Chicos, si vosotros queréis sentarse, hay sitio.* → ✓ *Chicos, si vosotros queréis **sentaros**, hay sitio.* / *Chicos, si ustedes quieren sentarse, hay sitio.*
 - ✗ *Se los dije a mis padres: me caso.* (у Латинській Америці — звичайна форма) → ✓ *Se **lo** dije a mis padres: me caso.*
 - ✗ *Tu prima habla muy lindo.* (латиноамериканське) → ✓ *Tu prima habla muy **bien**.*
 - ✗ *La farmacia abre hasta las diez, ahora está cerrada.* (регіональне: Мексика, Центральна Америка) → ✓ *La farmacia **no** abre hasta las diez, ahora está cerrada.*

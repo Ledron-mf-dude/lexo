@@ -28,7 +28,7 @@ Imperfecto описує тло й звички — це ви знаєте з «P
 - *Yo **era** el rey y tú **eras** el dragón.* — Нехай я король, а ти дракон. / Я ніби король…
 - *Esto **era** un barco y nosotros **íbamos** a América.* — Це ніби корабель, і ми пливемо в Америку.
 
-Зі снами так само: зміст сну після *soñé que* стоїть в imperfecto, бо ми описуємо картину, а не ряд завершених подій. *Anoche soñé que **volaba** sobre la ciudad.* — Уночі мені снилося, що я літаю над містом.
+Зі снами так само: зміст сну після *soñé que* стоїть в imperfecto, бо ми описуємо картину. *Anoche soñé que **volaba** sobre la ciudad.* — Уночі мені снилося, що я літаю над містом. Indefinido теж трапляється, коли у сні сталася окрема завершена подія, але починайте з imperfecto.
 
 ## ¿Cómo te llamabas?, mañana había reunión: я це вже чув
 
@@ -82,10 +82,10 @@ Imperfecto описує тло й звички — це ви знаєте з «P
 
 - ✗ *Buenos días, quise pedirle un favor, si tiene un momento ahora.* → ✓ *Buenos días, **quería** pedirle un favor, si tiene un momento ahora.* / *Buenos días, querría pedirle un favor, si tiene un momento ahora.* / *Buenos días, quisiera pedirle un favor, si tiene un momento ahora.*
 - ✗ *Perdone, ¿pudo ayudarme con la maleta, por favor?* → ✓ *Perdone, ¿**podía** ayudarme con la maleta, por favor?* / *Perdone, ¿podría ayudarme con la maleta, por favor?* / *Perdone, ¿puede ayudarme con la maleta, por favor?*
-- ✗ *Anoche soñé que volé sobre la ciudad y no me caía.* → ✓ *Anoche soñé que **volaba** sobre la ciudad y no me caía.*
+- ✗ *Anoche soñé que volara sobre la ciudad y no tuviera miedo.* → ✓ *Anoche soñé que **volaba** sobre la ciudad y no **tenía** miedo.*
 - ✗ *Vamos a jugar: yo fui el rey y tú fuiste el dragón.* → ✓ *Vamos a jugar: yo **era** el rey y tú **eras** el dragón.* / *Vamos a jugar: yo soy el rey y tú eres el dragón.*
 - ✗ *Perdona, ¿cómo te llamaste? He olvidado tu nombre.* → ✓ *Perdona, ¿cómo te **llamabas**? He olvidado tu nombre.* / *Perdona, ¿cómo te llamas? He olvidado tu nombre.*
 - ✗ *Me fui ya cuando sonó el teléfono, así que me quedé para contestar.* → ✓ *Me **iba** ya cuando sonó el teléfono, así que me quedé para contestar.* / *Iba a irme ya cuando sonó el teléfono, así que me quedé para contestar.* / *Ya me iba cuando sonó el teléfono, así que me quedé para contestar.*
 - ✗ *Se casaron en junio, pero cancelaron la boda dos semanas antes.* → ✓ *Se **casaban** en junio, pero cancelaron la boda dos semanas antes.* / *Se iban a casar en junio, pero cancelaron la boda dos semanas antes.* / *Iban a casarse en junio, pero cancelaron la boda dos semanas antes.*
 - ✗ *Mañana hubo reunión, ¿no? Me lo dijo Ana.* → ✓ *Mañana **había** reunión, ¿no? Me lo dijo Ana.* / *Mañana hay reunión, ¿no? Me lo dijo Ana.*
-- ✗ *Yo que tú, no fui a esa cena.* → ✓ *Yo que tú, no **iría** a esa cena.* / *Yo que tú, no iba a esa cena.*
+- ✗ *Yo que tú, no fui a esa cena.* → ✓ *Yo que tú, no **iría** a esa cena.* / *Yo que tú, no iba a esa cena.* / *Yo que tú, no habría ido a esa cena.* / *Yo que tú, no hubiera ido a esa cena.*

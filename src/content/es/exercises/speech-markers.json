@@ -8,10 +8,10 @@
         "Por cierto",
         "Mejor dicho",
         "Ni nada",
-        "Conque"
+        "O algo así"
       ],
       "answer": 0,
-      "why": "Співрозмовник різко змінює тему, отже, «до речі» — *por cierto*. *Mejor dicho* виправляє сказане, *conque* вводить висновок, а *ni nada* стоїть лише в кінці іронічної фрази."
+      "why": "Співрозмовник різко змінює тему, отже, «до речі» — *por cierto*. *Mejor dicho* виправляє сказане, *o algo así* додають після неточної назви, а *ni nada* стоїть лише в кінці іронічної фрази."
     },
     {
       "id": "speech-markers-2",
@@ -32,12 +32,12 @@
       "q": "—Bueno, tengo que colgar. —___, ya hablamos mañana. ¡Hasta luego!",
       "options": [
         "Mira que",
-        "Mejor dicho",
+        "Ni que",
         "Pues nada",
         "Digo"
       ],
       "answer": 2,
-      "why": "Розмова завершується — *pues nada*, «ну, гаразд». *Mejor dicho* і *digo* щось виправляють, а *mira que* вводить докір."
+      "why": "Розмова завершується — *pues nada*, «ну, гаразд». *Digo* виправляє обмовку, *mira que* вводить докір, а *ni que* — іронічне «ніби» з imperfecto de subjuntivo."
     },
     {
       "id": "speech-markers-4",
@@ -263,10 +263,12 @@
       ],
       "answer": [
         "A todo esto, dónde está Ana",
-        "Dónde está Ana, a todo esto"
+        "Dónde está Ana, a todo esto",
+        "A todo esto, Ana dónde está",
+        "Ana, a todo esto, dónde está"
       ],
       "hint": "А до речі, де Ана?",
-      "why": "*A todo esto* — сталий вислів із *esto*, не *eso*. Зазвичай він стоїть на початку, з комою."
+      "why": "*A todo esto* — сталий вислів: «до речі, а тим часом». Найчастіше він стоїть на початку, з комою, але можливий і всередині або в кінці."
     },
     {
       "id": "speech-markers-23",
