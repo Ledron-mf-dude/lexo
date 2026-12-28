@@ -53,7 +53,7 @@ La segunda situación: alguien habló en el pasado de algo **futuro**. Lo que er
 | *Llamaré cuando **llegue**.* | *Dijo que llamaría cuando **llegara**.* |
 | *Te avisaré en cuanto lo **sepa**.* | *Prometió avisarme en cuanto lo **supiera**.* |
 
-No lo confundas con un hecho pasado de verdad: *Me llamó cuando **llegó*** (primero llegó y después llamó). Hay más detalles en [«Correlación de tiempos con subjuntivo: quiero que vengas, quería que vinieras»](/grammar/subjuntivo-sequence).
+No lo confundas con un hecho pasado de verdad: *Me llamó cuando **llegó*** (primero llegó y después llamó). La oración principal lleva el condicional (*llamaría*), que aquí es un futuro en el pasado: mira [«Más usos del condicional: yo en tu lugar, serían las diez, dijo que vendría»](/grammar/condicional-uses). Hay más detalles sobre los tiempos en [«Correlación de tiempos con subjuntivo: quiero que vengas, quería que vinieras»](/grammar/subjuntivo-sequence).
 
 ## Cuanto más practiques, mejor hablarás
 

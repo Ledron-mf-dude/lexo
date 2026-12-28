@@ -49,7 +49,7 @@ tags: [si hubiera, si hubiese, habría, hubiera, якби, умова в мин�
 - *Si **fuera** más valiente, se lo **habría dicho** ayer.* — Якби я був сміливіший (а я такий не є), я б сказав йому це вчора.
 - *Si **supiera** cocinar, no **habría pedido** una pizza anoche.* — Якби я вмів готувати, то не замовляв би вчора піцу.
 
-## Три типи «якби»: таблиця
+## Типи «якби»: таблиця
 
 | Коли умова? | Коли наслідок? | Речення |
 | --- | --- | --- |
