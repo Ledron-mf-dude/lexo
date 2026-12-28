@@ -268,3 +268,49 @@ Everything above holds; a B2 topic has `levels: [B2]` and the same layout. What 
   or e-mail, an interview, a review. 14–18 glossary entries, 5 questions (at least two about what the text implies: a reason,
   an attitude, a conclusion), 4 grammar notes, at least three of them to B2 topics; together the nine texts should cover most
   B2 topics.
+
+## C1 (batches 21–25)
+
+Everything above holds, the B2 section included; a C1 topic has `levels: [C1]` and the same layout. What differs:
+
+- **Read first:** the B2 (and B1) articles your `scope` names, with their banks, and one finished B2 topic of the same kind. Almost
+  every C1 topic continues a B2 one: recall it in a line or two with a cross-reference, do not print its tables or word lists again,
+  and do not reuse its example sentences.
+- **Length:** 900–1600 words for a C1 topic, 300–700 for a short one; 22–26 questions as before, 7–12 mistake lines (short: 4–7).
+- **Scope:** C1 is about choice: which of several correct forms fits this text, this reader and this degree of certainty. Say for every
+  form whether it is neutral, written, official, literary, colloquial or regional, and whether the learner should use it or only
+  recognise it. Material of C2 (literary archaisms, dialect, legal language) is at most one line.
+- **Language:** words of A1–C1 (Goethe / telc C1 range): academic and professional life, politics and society, economy, culture, science,
+  law and administration in general terms. A technical, official or literary word gets a translation in brackets the first time.
+  Sentences up to about 30 words where the topic needs them (extended attributes, nested clauses, official letters), otherwise as at
+  B2; every table and every first example of a form stays short. The grammar of all earlier levels and earlier C1 batches is used
+  freely. Names of institutions, studies, authors and news events are invented.
+- **Mistake lines** (`✗ → ✓`) hold only what is ungrammatical, or means something else than the sentence plainly intends, in every
+  register and in all of the standard language. A sentence that is only heavy, too formal, too colloquial, old-fashioned or repetitive is
+  not a mistake: show it in the body as a pair «важче — краще» or in a table, without ✗. If Duden lists both forms, or you are not sure
+  that it rejects one, the line stays out.
+- **Register notes:** a line about a form that is right only in some register or country gets one of the notes that keep it out of the
+  quiz: `(розмовне)`, `(формальне)`, `(застаріле)`, `(регіональне)`, `(австр.)`, `(швейц.)`, `(південнонім.)`. Other wording
+  («книжне», «канцелярит», «стилістично») does **not** keep it out. At least 7 lines of a topic (4 of a short one) must still go to the
+  quiz, so noted lines come on top of them.
+- **One right answer:** at C1 two forms are often both correct (*wenngleich* / *obgleich*, *dennoch* / *gleichwohl*, *von* / *durch*,
+  Konjunktiv I or II, *binnen* + Dativ or Genitiv, *eine Reihe von … zeigt* / *zeigen*, *böte* / *würde bieten*). Ask for what grammar
+  decides: verb position, case, preposition, the fixed verb of a phrase, the auxiliary, an ending. Never ask «which sounds better» or
+  «which is more formal» between two correct sentences, unless the question names the register and only one option belongs to it. Put
+  at most one of a group of synonyms among the options. In a `fill`, list every accepted form or fix the word with a cue.
+- **Rebuilding tasks** (Nominalisierung, Verbalisierung, participle attribute ↔ clause) have many right results. Give the frame and
+  leave one gap (*nachdem die Prüfung ___ (abschließen) worden war*), or a `choice` where the wrong options break grammar or change the
+  meaning.
+- **Order:** at most 10 tiles. Long C1 sentences have too many natural orders: use a frame that fixes the sentence (a subordinate
+  clause, a fixed phrase, a question), or put a whole word group on one tile.
+- **Punctuation** is ignored by the typed check and by «Знайди помилку»: explain a comma in the article, but no question may depend on it
+  except a `choice` between whole sentences.
+- **Explanations** stay in plain Ukrainian: name a German term (Funktionsverbgefüge, Satzadverb, Gerundivum) once, explain it in
+  everyday words, then use it.
+- **Placement `"C1"`:** 30–36 ids of C1 topics only, 1–2 per topic, from at least 15 topics; gap questions with one right answer,
+  never `strict`. `regional-standard` and questions about style stay out.
+- **Pairs:** 8–12 new pairs of topics that are confused, at least half of them C1 with C1 or C1 with its B2 predecessor.
+- **Reading:** nine texts, `level: C1`, 380–520 words: a newspaper commentary, a popular-science article, an essay weighing two positions, a
+  report with figures, an official letter and the reply to it, a talk, an interview, a review, a literary scene. 16–20 glossary
+  entries, 5 questions (at least three about what the text implies: attitude, distance to a quoted opinion, the purpose of an example,
+  a conclusion), 4 grammar notes, at least three of them to C1 topics; together the nine texts should cover most C1 topics.

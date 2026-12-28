@@ -300,3 +300,52 @@ Everything above holds; a B2 topic has `levels: [B2]` and the same layout. What 
   or e-mail, an interview, a review. 14–18 glossary entries, 5 questions (at least two about what the text implies: a reason,
   an attitude, a conclusion), 4 grammar notes, at least three of them to B2 topics; together the nine texts should cover most
   B2 topics.
+
+## C1 (batches 21–25)
+
+Everything above holds, the B2 section included; a C1 topic has `levels: [C1]` and the same layout. What differs:
+
+- **Read first:** the B1 and B2 articles your `scope` names (with their banks) and one finished B2 topic of the same kind. Almost every
+  C1 topic continues earlier ones: recall them in a line or two with a cross-reference and teach only what is new.
+- **Length:** 900–1600 words for a C1 topic, 300–700 for a short one; 22–26 questions as before. A `scope` lists more than an
+  article can teach in full: give the forms a learner should use most of the space, and those marked «лише впізнавати» a line or a
+  table row.
+- **Register is part of the rule.** Say for each form whether it is neutral, written, administrative, journalistic, literary or
+  colloquial. A form to recognise only (*hubo terminado*, *fuere*, *la casa que construyera*, *así me maten*) gets questions about its
+  meaning or its everyday equivalent, never a `fill` that asks to produce it.
+- **Language:** words of A1–C1 (DELE C1 range): society, economy, culture, science, law and administration as an educated reader
+  meets them in the press; idioms where the topic needs them. Technical, legal and literary words get a translation in brackets the
+  first time. Sentences up to about 28 words, but the taught point must stay easy to see; mix long written sentences with short
+  spoken ones. The grammar of all earlier levels and earlier C1 batches is used freely.
+- **One right answer:** at C1 two correct forms are the usual case, not the exception. Besides the B2 list, both are right in
+  *el mejor que he leído / haya leído*, *no sabía que estabas / estuvieras*, *no dudo que es / sea*, *informar (de) que*, *la mayoría aprobó /
+  aprobaron*, *lo / le ayudo*, *se le / se lo considera*, *debe / debe de haber salido*, *murió / se murió*. List every accepted form in `answer`, give the
+  context that leaves one, or do not ask. Two connectors of the same role are never options of one `choice` question, even when one
+  is more formal: a question about register names the situation in `q`, and the other options must be wrong there by form or by
+  meaning, not only by tone.
+- **Mistake lines: only what is wrong by the norm (RAE).** Three kinds:
+  - wrong for everybody (*Hubieron quejas*, *No significa que es bueno*, *muy buenísimo*): an ordinary line, which becomes a quiz question;
+  - regional or colloquial but common (*detrás mío*, *se los dije*, *Habla lindo*): a line with a note
+    (`(розмовне)`, `(регіональне: …)`, `(у Латинській Америці …)`), which keeps it out of the quiz, and never called a mistake where it is the norm;
+  - only heavy, old-fashioned or advised against by style guides (*el mismo* as a pronoun, *temas a tratar*, the condicional of rumour,
+    long nominalisations): no mistake line at all; put the advice in the body.
+
+  A clear-cut line is still checked in any context, and other natural corrections go after ` / `. When a topic is mostly about style or
+  regions, take the 7 lines from the grammar around it (agreement, mood, preposition). If you cannot check the norm, leave
+  the line out.
+- **Notes that keep a line out of the quiz** are recognised by the words in section 4: розмовн, формальн, застар, регіон,
+  латиноамер, Латинськ, Лат. Ам. A note such as «книжне» or «стилістично» does not, so such a line would still become a question. At
+  least 5 lines of a C1 topic (4 of a short one) must be generated.
+- **Order questions:** long C1 sentences have many natural orders. Use 6–11 tiles and a frame that fixes the order, or list every natural one.
+- **Texts in questions:** tense, narrator's voice, connectors and conversation markers need 2–4 sentences or a mini-dialogue
+  in `q`. Invent people, companies and news; no real persons and no quotations from books or laws.
+- **Explanations** stay in plain Ukrainian. Name the difference («факт», «оцінка», «будь-хто», «написано офіційно»), not only the term.
+- **Placement `"C1"`:** 30–36 ids of C1 topics only, 1–2 per topic, from at least 15 topics; gap questions with one right answer,
+  never `strict`, none about register or region.
+- **Pairs:** 8–12 new pairs of topics that are confused, at least half of them C1 with C1 or C1 with its B2 predecessor, for example
+  `relative-mood` + `mood-speaker-view`, `conjecture-concession` + `concessive-advanced`, `datives-advanced` + `clitics-norm`,
+  `result-intensive` + `correlatives`, `press-language` + `condicional-compuesto`.
+- **Reading:** nine texts, `level: C1`, **380–520 words**: a column, an essay, a report with figures, an administrative letter or notice, a short story
+  with free indirect style, an interview, a review, a popular-science article, a text on the Spanish of America. 16–20 glossary
+  entries, 5 questions (at least three about what the text implies: a reason, an attitude, irony, the author's thesis), 4 grammar notes, at least
+  three of them to C1 topics; together the nine texts should cover most C1 topics.
