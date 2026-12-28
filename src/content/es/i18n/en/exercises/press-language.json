@@ -1,0 +1,117 @@
+{
+  "press-language-1": {
+    "q": "A short news item: «El ministro habría dimitido esta mañana. El Gobierno no lo confirma». What has happened?",
+    "options": [
+      "The minister has reportedly resigned, but this is not confirmed.",
+      "The minister would have resigned if he had had a reason.",
+      "The minister has officially resigned.",
+      "The minister is going to resign tomorrow."
+    ],
+    "why": "There is no condition in the text, and the government confirms nothing, so *habría dimitido* is the condicional of hearsay: “has reportedly resigned”. The meaning “would have resigned” would need a condition."
+  },
+  "press-language-2": {
+    "q": "«Con más apoyo, el ministro no habría dimitido». What does this mean?",
+    "options": [
+      "Reportedly, the minister has not resigned.",
+      "If he had had more support, the minister would not have resigned.",
+      "The minister was given support and stayed.",
+      "The minister will not resign, because he has support."
+    ],
+    "why": "There is a condition: *con más apoyo*, “with more support”. So *habría dimitido* is the unreal past, not hearsay; in fact he did resign."
+  },
+  "press-language-3": {
+    "why": "The headline leaves out *han sido*, and the past participle agrees with *dos hombres*: *detenidos*. The gerund *deteniendo* would mean that they are arresting someone themselves."
+  },
+  "press-language-4": {
+    "why": "“According to the mayor” is *según* + noun, without *que* and without *de*. *Por palabras de* is not Spanish; “in the words of” is *en palabras del alcalde*."
+  },
+  "press-language-5": {
+    "why": "*Desmentir* is “to deny”, so *que* + subjuntivo: *vaya*. The subject *la empresa* is singular, hence not *vayan*; an infinitive or a gerund does not stand after *que*."
+  },
+  "press-language-6": {
+    "q": "El portavoz (spokesperson) subrayó ___ no habrá despidos.",
+    "why": "*Subrayar* takes a direct object: *subrayó que*, without a preposition. *De que* here is typical dequeísmo."
+  },
+  "press-language-7": {
+    "q": "«La actriz matizó sus palabras». What did she do?",
+    "options": [
+      "She denied everything she had said.",
+      "She repeated the same thing more loudly.",
+      "She qualified and toned down what she had said.",
+      "She did not allow the interview to be printed."
+    ],
+    "why": "*Matizar* is to add a nuance, to qualify. For “deny” there is *desmentir*, for “stress” *recalcar, subrayar*."
+  },
+  "press-language-8": {
+    "q": "Titular: «Muere el pintor Julio Arce a los 90 años». What has happened?",
+    "options": [
+      "The painter is dying.",
+      "The painter will die in a year.",
+      "The painter once nearly died.",
+      "The painter has died."
+    ],
+    "why": "In a headline the present passes on something that has just happened: *muere* = *ha muerto, murió*. Further down, the text will say *murió ayer*."
+  },
+  "press-language-9": {
+    "why": "The press likes *tras*, “after, following”, directly before a noun. *Después* needs *de*, *mientras* needs a verb, and *según* means “according to”."
+  },
+  "press-language-10": {
+    "q": "Según la sentencia (the verdict), el joven murió asesinado ___ de un vecino.",
+    "why": "“Died at the hands of” is *a manos de*. *En manos de* means “in the hands of, in the power of” (*en manos del juez*), and *entre manos* is “on the go” (*traer algo entre manos*)."
+  },
+  "press-language-11": {
+    "why": "*De cara a* is “ahead of, with a view to”: the preposition *a* is obligatory, *de cara a las elecciones*."
+  },
+  "press-language-12": {
+    "why": "“Apparently” is *al parecer*. The similar *al aparecer* means “on appearing” and makes no sense here."
+  },
+  "press-language-13": {
+    "q": "Which headline gives only a fact, without an opinion?",
+    "why": "*Sube un 5 % en marzo* can be checked. *Escandalosa, injusto, por desgracia* show the author’s attitude."
+  },
+  "press-language-14": {
+    "why": "Before a noun you need an adjective: *el presunto autor*, “the alleged”. The adverb *presuntamente* stands next to a verb: *presuntamente robó*."
+  },
+  "press-language-15": {
+    "hint": "(according to)",
+    "why": "“According to sources” is *según fuentes de*. The noun comes directly after *según*."
+  },
+  "press-language-16": {
+    "why": "*Desmentir que* denies the content, so the subjuntivo; *ahora* points to the present: *esté*."
+  },
+  "press-language-17": {
+    "q": "Hearsay, not confirmed: «La empresa ___ (estar) negociando la venta».",
+    "hint": "(one word; the condicional of hearsay)",
+    "why": "The press presents uncertain information about the present with the condicional simple: *estaría negociando*, “is reportedly negotiating”."
+  },
+  "press-language-18": {
+    "hint": "(in the words of; a noun in the plural)",
+    "why": "“In the words of the director” is *en palabras de*. The quotation marks show that these are his own words."
+  },
+  "press-language-19": {
+    "why": "The past participle in a headline agrees with the subject *dos cuadros*, even though it stands at the end: *hallados*."
+  },
+  "press-language-20": {
+    "hint": "(a preposition)",
+    "why": "“In the opinion of the experts” is *a juicio de*. In the same way *en palabras de, en opinión de*."
+  },
+  "press-language-21": {
+    "why": "*Presuntamente* does not change the mood: the indicativo follows. *El mes pasado* is a finished past, so *robó*."
+  },
+  "press-language-22": {
+    "hint": "According to the police, nobody is injured.",
+    "why": "*Según* + noun without *de*. The source can stand at the beginning or at the end, separated by a comma."
+  },
+  "press-language-23": {
+    "hint": "The company denies that it is going to close.",
+    "why": "*Desmentir que* + subjuntivo *vaya*, then *ir a* + infinitive."
+  },
+  "press-language-24": {
+    "hint": "The director has reportedly handed in his resignation. (newspaper, unconfirmed)",
+    "why": "The condicional compuesto without any condition is hearsay about the past. *Habría* and *presentado* are not separated."
+  },
+  "press-language-25": {
+    "hint": "Two men arrested for robbery. (a headline)",
+    "why": "Without *han sido* and without an article; the past participle *detenidos* agrees with *hombres* and usually stands first."
+  }
+}
