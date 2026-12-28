@@ -142,14 +142,23 @@ every link to it. The category names are in the layer's `names.json`.
 | de | aendern-wechseln | Ändern, verändern oder wechseln |
 | de | alphabet-pronunciation | Alphabet und Aussprache: ä, ö, ü, ß, ei, ie, sch |
 | de | als-wenn-wann | Als, wenn oder wann |
+| de | anbieten-vorschlagen | Anbieten, vorschlagen oder empfehlen |
+| de | apposition | Apposition und als: mit Herrn Weber, dem neuen Chef |
 | de | articles | Artikel: der, ein oder ohne Artikel |
+| de | benutzen-verwenden | Benutzen, verwenden oder gebrauchen |
 | de | bevor-nachdem | Bevor, nachdem, sobald: was zuerst, was danach |
 | de | brauchen-haben-sein-zu | Brauchen, haben und sein + zu: nicht müssen, müssen, können |
 | de | bringen-holen-mitnehmen | Bringen, holen oder mitnehmen |
 | de | clock-time | Die Uhrzeit: Wie spät ist es? |
 | de | comparison-before-noun | Komparativ und Superlativ vor dem Nomen: ein größeres Haus, der größte |
 | de | comparison | Vergleiche: größer als, so groß wie, lieber |
+| de | compound-words | Zusammengesetzte Wörter: Arbeitsplatz, umweltfreundlich, arbeitslos |
+| de | concessive-connectors | Auch wenn, selbst wenn, dennoch, wie … auch: Einräumung |
+| de | conditions-sofern | Sofern, vorausgesetzt, es sei denn, je nachdem: Bedingungen |
+| de | conditions-without-wenn | Hätte ich das gewusst, als wäre nichts gewesen: ohne wenn und ob |
 | de | conjunctions | Konjunktionen: und, aber, oder, denn, sondern |
+| de | consequence-connectors | Folglich, somit, derart … dass, zu … als dass: Folgen |
+| de | contrast-connectors | Während, wohingegen, dagegen, jedoch: Gegensätze |
 | de | da-compounds-clauses | Darauf, dass …: Verben mit Präposition und Nebensatz |
 | de | da-sodass-falls | Da, sodass, falls: Grund, Folge, Bedingung |
 | de | da-wo-compounds | Worauf? Darauf: Fragen und Antworten zu Sachen |
@@ -157,47 +166,73 @@ every link to it. The category names are in the layer's `names.json`.
 | de | dass-clauses | Dass: Ich glaube, dass du recht hast |
 | de | dates-ordinals | Ordinalzahlen und Datum: am ersten Mai |
 | de | dative-accusative-order | Dativ und Akkusativ zusammen: Ich gebe dem Kind das Buch |
+| de | dative-genitive-government | Fälle ohne Präposition: mir peinlich, sich dessen bewusst |
 | de | dative | Dativ: die Grundlagen (dem, einem, mit dem Bus) |
+| de | derselbe-der-gleiche | Derselbe oder der gleiche |
 | de | deshalb-trotzdem | Deshalb, trotzdem, dann, sonst: zwei Sätze verbinden |
 | de | dieser-jeder-welcher | Dieser, jeder, welcher und was für ein |
 | de | directions | Wegbeschreibung: gegenüber, entlang, an … vorbei |
+| de | dual-prefixes | Durch-, über-, um-, unter-: trennbar oder untrennbar |
 | de | entweder-zwar | Entweder … oder, zwar … aber, einerseits … andererseits |
+| de | erfahren-herausfinden | Erfahren, herausfinden oder feststellen |
 | de | erst-nur | Erst oder nur |
 | de | es-gibt | Es gibt + Akkusativ |
 | de | es-impersonal | Unpersönliches es: Es regnet, Wie geht es? |
+| de | es-object | Es als Objekt: Ich finde es wichtig, dass … |
 | de | es-placeholder | Es im Satz: Es freut mich, dass … |
+| de | extended-attributes | Erweiterte Partizipialattribute: die gestern veröffentlichte Studie |
+| de | formal-informal | Formell oder informell: offizieller Brief, Gespräch, Nachricht |
+| de | function-verb-phrases | Zur Verfügung stehen, infrage kommen: Funktionsverbgefüge |
+| de | futur-ii | Futur II: Er wird es vergessen haben |
 | de | future-assumptions | Futur I mit wohl: Vermutung, Versprechen, Vorhersage |
+| de | genitive-prepositions-more | Aufgrund, mithilfe, angesichts, aus Angst, vor Freude: Präpositionen der Schriftsprache |
 | de | genitive-prepositions | Präpositionen mit Genitiv: wegen, trotz, während, statt |
 | de | genitive | Genitiv und von: das Auto meines Bruders |
 | de | hin-her | Hin oder her |
 | de | imperative | Der Imperativ: Komm! Kommen Sie! |
 | de | in-nach-zu | Nach, in oder zu: wohin? |
+| de | indefinite-pronouns-more | Man, einen, einem und irgend-: weitere Indefinitpronomen |
 | de | indefinite-pronouns | Jemand, niemand, etwas, nichts, alle, alles |
+| de | indem-dadurch | Indem, dadurch dass, wodurch: auf welche Weise? |
 | de | indirect-questions | Indirekte Fragen: ob, wo, wann |
+| de | indirect-speech-text | Indirekte Rede im Text: Fragen, Bitten, laut, zufolge |
 | de | indirect-speech | Indirekte Rede: Er sagt, er sei krank |
+| de | inseparable-prefixes | Die Vorsilben be-, ver-, ent-, er-, zer-: beantworten, vergrößern |
 | de | ja-nein-doch | Ja, nein, doch: auf Fragen antworten |
 | de | je-desto | Je … desto: je mehr, desto besser |
 | de | kennen-wissen | Kennen oder wissen |
+| de | konjunktiv-i-forms | Konjunktiv I: er sei, er habe, er komme |
 | de | konjunktiv-ii-forms | Konjunktiv II: wäre, hätte, würde, käme |
+| de | konjunktiv-ii-past-modals | Hätte machen sollen, hätte machen können: Vorwurf und verpasste Chance |
 | de | konjunktiv-ii-past | Konjunktiv II der Vergangenheit: hätte gemacht, wäre gekommen |
 | de | lassen-more | Lassen im Perfekt und sich lassen: hat reparieren lassen |
 | de | lassen | Lassen: zurücklassen, erlauben, machen lassen |
 | de | man | Man: allgemeine Aussagen (man sagt, man kann) |
+| de | modal-particles-more | Weitere Modalpartikeln: schon, wohl, bloß, ruhig, vielleicht, aber |
 | de | modal-particles | Modalpartikeln: doch, mal, ja, denn, eben, halt |
 | de | modal-verbs | Modalverben: können, müssen, wollen, dürfen, sollen |
 | de | modals-hearsay-assumptions | Er soll reich sein, sie muss krank sein: Gerüchte und Vermutungen |
+| de | modals-past-assumptions | Er muss es gewusst haben: Vermutungen und Gerüchte über die Vergangenheit |
+| de | modals-perfekt | Perfekt der Modalverben: Ich habe arbeiten müssen |
 | de | moechten-moegen | Möchten, mögen, gern: Wünsche und Vorlieben |
 | de | n-declension | N-Deklination: den Studenten, dem Kollegen, Herrn Weber |
 | de | negation | Verneinung: nicht und kein |
+| de | nominal-verbal-style | Nominalstil oder Verbalstil: nach der Ankunft – nachdem er angekommen war |
+| de | nominalisation | Nomen aus Verben und Adjektiven: die Entwicklung, der Anstieg |
 | de | nominalised-adjectives | Nominalisierte Adjektive: der Deutsche, ein Bekannter |
 | de | nominative | Nominativ: das Subjekt und die Fälle |
 | de | noun-gender | Das Genus der Nomen: der, die, das |
+| de | noun-verb-phrases | Eine Entscheidung treffen, eine Rolle spielen: Nomen-Verb-Verbindungen |
 | de | numbers | Zahlen: von null bis eine Million, Preise und Telefonnummern |
 | de | obwohl | Obwohl: Gegengründe nennen, Verb am Ende |
 | de | ohne-statt-zu | Ohne … zu und statt … zu: ohne etwas zu sagen, statt zu lernen |
+| de | participle-phrases | Partizipialsätze und ihre Alternativen: laut lachend, ehrlich gesagt, beim Lesen |
 | de | participles-adjectives | Partizip I und II als Adjektive: das schlafende Kind |
 | de | partizip-ii-irregular | Partizip II der unregelmäßigen Verben: gebracht, geblieben |
 | de | partizip-ii | Partizip II: gemacht, gefahren, eingekauft |
+| de | passive-alternatives | Statt Passiv: lässt sich lösen, ist zu lösen, ist lösbar |
+| de | passive-dative-bekommen | Das Passiv ohne Subjekt und mit bekommen: Mir wurde geholfen |
+| de | passive-modals-past | Das Passiv mit Modalverben in der Vergangenheit: hätte gemacht werden müssen |
 | de | passive-modals | Das Passiv mit Modalverben: muss gemacht werden |
 | de | passive-past | Das Passiv in der Vergangenheit: wurde gebaut, ist gebaut worden |
 | de | passive-present | Das Passiv im Präsens: Hier wird Deutsch gesprochen |
@@ -225,7 +260,9 @@ every link to it. The category names are in the layer's `names.json`.
 | de | relative-dative-prepositions | Relativsätze mit Dativ und Präposition: die Frau, mit der ich spreche |
 | de | relative-genitive | Relativsätze mit dessen und deren: der Mann, dessen Auto hier steht |
 | de | relative-was-wo | Relativsätze mit was und wo: alles, was ich weiß |
+| de | relative-wer-worueber | Relativsätze mit wer, worüber, weshalb: Wer viel liest, lernt viel |
 | de | sagen-sprechen-reden | Sagen, sprechen, reden oder erzählen |
+| de | scheinbar-anscheinend | Scheinbar oder anscheinend |
 | de | schon-noch | Schon, noch, noch nicht, nicht mehr |
 | de | sein-haben | Sein und haben |
 | de | sentence-bracket | Die Satzklammer: das zweite Verb am Ende |
@@ -235,6 +272,8 @@ every link to it. The category names are in the layer's `names.json`.
 | de | standalone-pronouns | Pronomen ohne Nomen: meiner, einer, keiner |
 | de | stellen-stehen | Stellen oder stehen, legen oder liegen: Richtung und Position |
 | de | stem-changing-verbs | Verben mit Vokalwechsel: fahren – fährt |
+| de | text-connectors | Zudem, inzwischen, nämlich, beziehungsweise: Verknüpfungswörter im Text |
+| de | text-reference | Dieser, Letzterer, dessen, dabei: Verweiswörter im Text |
 | de | two-way-prepositions | Wechselpräpositionen: wo? oder wohin? |
 | de | um-zu | Um … zu und zum: wozu? |
 | de | unreal-conditions | Irreale Bedingungen: Wenn ich Zeit hätte, würde ich kommen |
@@ -250,6 +289,7 @@ every link to it. The category names are in the layer's `names.json`.
 | de | wenn-clauses | Wenn: Bedingung und Zeit, Nebensatz auf Position 1 |
 | de | werden-future | Werden und Futur I: Es wird kalt, ich werde anrufen |
 | de | wishes-advice | Ich würde gern, du solltest: Wünsche und Ratschläge |
+| de | word-order-emphasis | Wortstellung und Hervorhebung: was an den Anfang kommt, was ins Mittelfeld |
 | de | word-order-middle | Wortstellung im Mittelfeld: Zeit, Grund, Art und Weise, Ort |
 | de | word-order-nicht-nachfeld | Die Stellung von nicht und das Nachfeld: was nach der Satzklammer steht |
 | de | yes-no-questions | Ja/Nein-Fragen: das Verb an erster Stelle |
@@ -257,31 +297,44 @@ every link to it. The category names are in the layer's `names.json`.
 | de | zu-infinitive | Zu + Infinitiv: Ich habe vor zu kommen |
 | de | zustandspassiv | Zustandspassiv: Das Fenster ist geöffnet |
 | es | a-de | A und de: al, del, das persönliche a |
+| es | accent-rules | Mehr zu Betonung und Akzent: país, aún, regímenes, fácilmente |
 | es | accents-spelling | Betonung, Akzent und ¿ ¡ |
 | es | adjective-agreement | Adjektive: Genus, Numerus und Stellung |
 | es | adjective-position | Die Stellung des Adjektivs: un gran hombre, un hombre grande |
 | es | adverbs-frequency | Wie oft: siempre, a veces, nunca |
 | es | adverbs-mente | Adverbien auf -mente: rápidamente, fácilmente |
 | es | alphabet-pronunciation | Alphabet und Aussprache: ñ, ll, j, h, c, z, r |
+| es | american-spanish | Spanisch in Lateinamerika: ustedes, vos, carro, recién llegó |
+| es | articles-extended | Mehr zum Artikel: el agua, es un buen médico, sin coche |
 | es | articles | Artikel: el, un oder ohne Artikel |
+| es | augmentatives | Vergrößerungsformen und abwertende Formen: golazo, sillón, casucha |
 | es | aunque-indicativo-subjuntivo | Aunque llueve oder aunque llueva |
 | es | bien-bueno | Bien oder bueno |
+| es | cause-consequence-subjuntivo | Mehr zu Grund und Folge: no porque, de ahí que |
 | es | cause-consequence | Grund und Folge: ya que, debido a, por lo tanto, tan… que |
+| es | change-verbs-extended | Weitere Verben der Veränderung: enrojecer, pasar a ser, resultar |
 | es | change-verbs | Verben der Veränderung: ponerse, volverse, hacerse, quedarse |
 | es | clock-time | Die Uhrzeit: ¿Qué hora es? |
+| es | como-si | Como si fuera, ni que fueras: irreale Vergleiche |
 | es | comparatives-extended | Weitere Vergleiche: más de lo que, cuanto más, el doble |
 | es | comparatives | Vergleiche: más que, menos que, tan como |
+| es | concessive-clauses | Einräumung: por más que, a pesar de que, aun sabiendo |
+| es | condicional-compuesto | Condicional compuesto: habría ido, me habría gustado |
 | es | condicional-uses | Weitere Verwendungen des condicional: yo en tu lugar, serían las diez, dijo que vendría |
 | es | condicional | Condicional: me gustaría, podría, hablaría |
+| es | conditional-connectors | Weitere Bedingungen: con tal de que, a no ser que, como no vengas, de haberlo sabido |
 | es | conjunctions | Konjunktionen: y, o, pero, porque |
+| es | connectors-formal | Formelle Texte: asimismo, por consiguiente, en cuanto a |
 | es | connectors-text | Verknüpfungswörter im Text: sin embargo, en cambio, a pesar de |
 | es | connectors | Verknüpfungswörter: como, así que, sino, aunque |
+| es | conversation-markers | Diskursmarker im Gespräch: bueno, pues, o sea, venga, ¡qué va! |
 | es | dates | Datum, Wochentage und Monate: el 5 de mayo |
 | es | deber | Deber: debes, deberías |
 | es | demonstratives | Demonstrativbegleiter: este, ese, aquel |
 | es | desde-hace | Desde, desde hace, hace… que: wie lange schon |
 | es | diminutives | Verkleinerungsformen: casita, cafecito, poquito |
 | es | double-object-pronouns | Zwei Objektpronomen zusammen: me lo, se lo |
+| es | emphasis-cleft | Hervorhebung: fue Ana quien, lo que quiero es, sí que |
 | es | estar-gerund | Estar + Gerundium: estoy comiendo |
 | es | estar | Estar: wo und wie |
 | es | exclamations | Ausrufe: ¡Qué bonito!, ¡Cuánta gente! |
@@ -307,19 +360,23 @@ every link to it. The category names are in the layer's `names.json`.
 | es | indefinites | Indefinitpronomen und -begleiter: algo, alguien, algún, ningún |
 | es | indirect-object-pronouns | Indirekte Objektpronomen: me, te, le, les |
 | es | infinitive-clauses | Infinitiv nach Präpositionen: al llegar, antes de salir, sin decir nada |
+| es | infinitive-extended | Mehr zum Infinitiv: siento haber llegado tarde, la oí cantar, me hizo reír |
 | es | infinitive-periphrases | Verbalperiphrasen mit Infinitiv: empezar a, acabar de, soler |
 | es | ir-a-infinitive | Ir a + Infinitiv: voy a comer |
 | es | ir-irse | Ir oder irse |
 | es | ir-venir | Ir und venir: voy, vengo |
 | es | irregular-yo | Unregelmäßige yo-Formen: hago, tengo, salgo, conozco |
 | es | lo-neuter | Lo + Adjektiv: lo bueno, lo mío, lo de ayer |
+| es | mismo-igual | Mismo oder igual |
 | es | muy-mucho | Muy oder mucho |
 | es | negation | Verneinung: no, nunca, nada, nadie |
 | es | noun-gender | Das Genus der Nomen: el und la |
 | es | numbers | Zahlen: von null bis eine Million, Preise und Telefonnummern |
 | es | object-pronouns | Objektpronomen: lo, la, me, te |
 | es | para-para-que | Para oder para que |
+| es | participle-gerund-clauses | Gerundial- und Partizipialsätze: siendo niño, terminada la clase |
 | es | participle | Das Partizip: hablado, comido, hecho |
+| es | passive-impersonal-extended | Mehr zu unpersönlichen Sätzen: se detuvo a, uno, se le considera |
 | es | passive | Das Passiv: fue construido, se construyó, lo construyeron |
 | es | past-tenses-narration | Vier Vergangenheitsformen in der Erzählung: he ido, fui, iba, había ido |
 | es | past-time-markers | Signalwörter der Vergangenheit: ayer, hace dos años, de repente |
@@ -327,20 +384,30 @@ every link to it. The category names are in the layer's `names.json`.
 | es | perfecto-indefinido | Pretérito perfecto oder indefinido: he ido, fui |
 | es | perfecto-subjuntivo | Perfecto de subjuntivo: espero que haya llegado |
 | es | periphrases-extended | Weitere Verbalperiphrasen: iba a salir, acababa de llegar, llevaba dos años |
+| es | periphrases-gerund | Verbalperiphrasen mit Gerundium: va mejorando, anda buscando, acabó pagando |
+| es | periphrases-infinitive | Weitere Verbalperiphrasen mit Infinitiv: echarse a llorar, llegar a, acabar por |
+| es | periphrases-participle | Verbalperiphrasen mit Partizip: tengo escritas, lo dejó dicho, doy por hecho |
 | es | plural-nouns | Der Plural: -s, -es (libros, ciudades) |
+| es | pluscuamperfecto-subjuntivo | Pluscuamperfecto de subjuntivo: hubiera sabido, ojalá hubiera venido |
 | es | pluscuamperfecto | Pretérito pluscuamperfecto: había comido |
 | es | poder-querer | Poder und querer + Infinitiv |
 | es | por-para-extended | Feste Wendungen mit por und para: por hacer, por si acaso, para siempre |
 | es | por-para-uses | Weitere Verwendungen von por und para: Preis, Tausch, Frist |
 | es | por-para | Por oder para |
+| es | porque-por-que | Porque, por qué, porqué oder por que |
 | es | possessives-long | Lange Possessivformen: mío, tuyo, suyo |
 | es | possessives | Possessivartikel: mi, tu, su, nuestro |
+| es | prepositions-extended | Weitere Präpositionen: ante, tras, según, a través de, en torno a |
 | es | prepositions-place | Präpositionen des Ortes: en, entre, cerca de |
 | es | prepositions-time | Präpositionen der Zeit: a las, por la mañana, en mayo |
 | es | present-regular | Presente: Verben auf -ar, -er und -ir |
 | es | preterito-perfecto | Pretérito perfecto: he comido |
+| es | probar-intentar | Probar, intentar oder tratar de |
 | es | pronoun-doubling | Mehr zu Objektpronomen: el libro ya lo he leído, no lo sé |
+| es | pronouns-extended | Comerse, leísmo und laísmo: se lo comió, le robaron el coche |
+| es | purpose-clauses | Mehr zum Zweck: a fin de que, de modo que, no sea que |
 | es | quantifiers | Mengenwörter: poco, bastante, demasiado, todo, otro |
+| es | quantities-extended | Mehr zu Mengenangaben: un tercio, decenas de, ambos, la mayoría |
 | es | quedar-quedarse | Quedar oder quedarse |
 | es | question-words | Fragewörter: qué, dónde, cuándo, cómo |
 | es | quizas-tal-vez | Vermutungen ausdrücken: quizás, tal vez, a lo mejor, puede que |
@@ -348,20 +415,25 @@ every link to it. The category names are in the layer's `names.json`.
 | es | reflexive-reciprocal | Mehr zu reflexiven Verben: nos vemos, me pongo |
 | es | reflexive-verbs | Reflexive Verben: me llamo, me levanto |
 | es | relative-clauses | Relativsätze: que, donde, lo que |
+| es | relative-extended | Weitere Relativpronomen: cuyo, lo cual, el cual, quien |
 | es | relative-prepositions | Relativsätze mit Präposition: con quien, en el que, al que |
 | es | relative-subjuntivo | Relativsätze mit subjuntivo: busco un piso que tenga terraza |
 | es | reported-commands | Bitten und Aufforderungen in der indirekten Rede: dice que vengas, me pidió que viniera |
+| es | reported-speech-extended | Mehr zur indirekten Rede: negó que, me aseguró que, propuso que |
 | es | reported-speech-past | Indirekte Rede in der Vergangenheit: dijo que estaba, que vendría |
 | es | reported-speech-present | Indirekte Rede im Präsens: dice que, pregunta si |
 | es | saber-conocer | Saber oder conocer |
 | es | sabia-supe | Sabía oder supe |
 | es | se-accidental | Ungewolltes se: se me cayó, se nos olvidó |
 | es | ser-estar-adjectives | Ser und estar mit Adjektiven: es verde, está verde |
+| es | ser-estar-idioms | Ser und estar: feste Wendungen und weitere Bedeutungspaare |
 | es | ser-estar-participle | Ser und estar mit Partizip: fue cerrada, está cerrada, está de vacaciones |
 | es | ser-estar | Ser oder estar |
 | es | ser | Ser: wer, wie, woher |
 | es | si-clauses | Reale Bedingungen: si llueve, me quedo en casa |
+| es | si-past-unreal | Irreale Bedingungen in der Vergangenheit: si hubiera sabido, habría venido |
 | es | si-unreal | Irreale Bedingungen: si tuviera tiempo, viajaría |
+| es | sino-si-no | Sino oder si no |
 | es | stem-changing | Verben mit Vokalwechsel: quiero, puedo, pido |
 | es | subject-pronouns | Subjektpronomen: yo, tú, usted, vosotros |
 | es | subjuntivo-emotions | Gefühle und Bewertungen: me alegro de que estés aquí |
@@ -369,15 +441,23 @@ every link to it. The category names are in the layer's `names.json`.
 | es | subjuntivo-impersonal | Unpersönliche Ausdrücke mit que: es importante que vengas, es verdad que viene |
 | es | subjuntivo-influence | Wünsche und Bitten: te pido que vengas, prefiero que sea hoy |
 | es | subjuntivo-intro | Presente de subjuntivo: quiero que vengas, ojalá |
+| es | subjuntivo-mood-change | Ein Verb, zwei Modi: siento que, entiendo que, el hecho de que |
 | es | subjuntivo-opinion | Meinung und Zweifel: creo que es, no creo que sea |
+| es | subjuntivo-reduplicated | Diga lo que diga, sea como sea, quieras o no |
+| es | subjuntivo-sequence | Zeitenfolge im subjuntivo: quiero que vengas, quería que vinieras |
 | es | subjuntivo-time | Temporalsätze mit subjuntivo: hasta que llegue, en cuanto pueda, antes de que |
 | es | superlatives | Superlativ: el más alto, buenísimo |
 | es | tardar-durar | Tardar oder durar |
 | es | tener-que | Tener que und hay que: müssen |
 | es | tener | Tener: haben, Alter, tener hambre |
+| es | time-clauses-extended | Weitere Temporalsätze: a medida que, una vez que, apenas, cuanto más |
 | es | traer-llevar | Traer oder llevar |
+| es | verbs-prepositions-extended | Mehr zu Verben, Adjektiven und Nomen mit Präpositionen: consistir en, capaz de, ganas de |
 | es | verbs-prepositions | Verben mit Präpositionen: pensar en, soñar con, depender de |
 | es | weather | Das Wetter: hace calor, llueve, está nublado |
+| es | wishes | Wünsche und Bedauern: ojalá, que te mejores, quién pudiera |
+| es | word-formation | Wortbildung: -ción, -dad, -ble, des-, in-, sacacorchos |
+| es | word-order | Wortstellung: ha llamado Ana, faltan dos sillas, eso no lo sabía |
 | es | ya-todavia | Ya oder todavía |
 | es | yes-no-questions | Ja/Nein-Fragen: ¿Hablas español? |
 
@@ -617,6 +697,114 @@ Spanish course:
 | Indefinitpronomen, Indefinitbegleiter | also *cualquiera, cada uno, los demás* / *cualquier, ambos* |
 | Verknüpfungswort | also *sin embargo, en cambio, por lo tanto, es decir*; Konnektor only in `aliases` |
 | Gegensatz, Einschränkung, Grund, Folge | what the Verknüpfungswörter express: *en cambio*, *a pesar de*, *ya que*, *por lo tanto* |
+
+## Terms added with B2
+
+Terms the B2 topics of the German and Spanish courses need. Terms of the tables above stay as they are. The last column
+is the word of the Ukrainian base.
+
+**Names of tenses and moods.** The rule of B1 holds for the new Spanish ones too: Spanish, small, in italics, masculine,
+without a German ending: *der pluscuamperfecto de subjuntivo*, *der condicional compuesto*; *im condicional compuesto*,
+*des pluscuamperfecto de subjuntivo*. The German names (*Futur II*, *Konjunktiv I*) are only for German.
+
+German course:
+
+| Term | Used for | Base (uk) |
+|---|---|---|
+| Konjunktiv I | now with all its forms: *er komme*; Vergangenheit: *er habe gesagt, sie sei gefahren*; Zukunft: *er werde kommen*. Not „Konjunktiv Präsens / Perfekt“ | Konjunktiv I |
+| Ersatz durch den Konjunktiv II | *sie haben* → *sie **hätten***, when the Konjunktiv I looks like the Indikativ; „Ersatzform“ for short | заміна |
+| Indikativ | the opposite of the Konjunktiv in the German course only (*Er sagt, er ist krank*); in the Spanish course *indicativo* | Indikativ |
+| indirekte Frage, indirekte Aufforderung | *…, ob er Zeit habe*; *…, sie solle warten / er möge sich setzen* | питання, прохання й наказ у переказі |
+| Quellenangabe | *laut, nach Angaben, zufolge, so*: who said it, without a clause | джерело |
+| Perfekt der Modalverben | *Ich habe arbeiten müssen*: „Infinitiv statt Partizip II (Ersatzinfinitiv)“, „doppelter Infinitiv“ as with *lassen* (B1) | два інфінітиви, подвійний інфінітив |
+| Vorwurf, Bedauern, verpasste Chance | *du hättest anrufen sollen*, *ich hätte helfen können* | докір, жаль, втрачена нагода |
+| zweite Bedeutung des Modalverbs (Vermutung, Gerücht, Behauptung) | also about the past: *er muss es gewusst haben*, *er soll … verloren haben*, *er **will** nichts gesehen haben* (Behauptung: he says so about himself). „Subjektiver Gebrauch der Modalverben“ once as the name of the grammars and in `aliases`, as with B1 | припущення, чутки, твердження про себе |
+| Futur II | *er wird es vergessen haben*: Vermutung über die Vergangenheit; bis zu einem Zeitpunkt abgeschlossen (*bis Freitag*); „vollendete Zukunft“ only in `aliases`; never for the Spanish futuro perfecto | Futur II |
+| Passiv Plusquamperfekt, Passiv im Konjunktiv II | *war gebaut worden*; *würde gebaut*, *wäre gebaut worden* | пасив у всіх часах |
+| Passiv ohne Subjekt, unpersönliches Passiv | also with a dative or a preposition that stays: *Mir wurde geholfen*, *Darüber wurde gesprochen* | безособовий пасив |
+| *bekommen*-Passiv | *Ich bekomme das Paket geschickt*; „Rezipientenpassiv“, „Dativpassiv“ only in `aliases` | пасив із bekommen |
+| Passiversatz, Passiversatzform | *lässt sich lösen, ist zu lösen, ist lösbar*; in running text „statt Passiv“ | замінники пасиву |
+| Indefinitpronomen mit *irgend-* | *irgendjemand, irgendwo, irgendein*; „beliebig“ or „unbekannt“ for the meaning | неозначені займенники |
+| Art und Weise, Mittel | *indem, dadurch dass*; Modalsatz only in `aliases` | спосіб |
+| Gegensatz | *während, wohingegen, dagegen, jedoch*; Adversativsatz only in `aliases`; *während* „für den Gegensatz“ / „für die Zeit“ | протиставлення |
+| Einräumung, einräumen | *auch wenn, selbst wenn, dennoch, wie … auch*, wider than Gegengrund (a fact, *obwohl*): it may also be only assumed; Konzessivsatz only in `aliases` | допуст |
+| Folge, Schlussfolgerung | *folglich, somit* / *also, demnach*; Konsekutivsatz only in `aliases` | наслідок, висновок |
+| Bedingungssatz ohne *wenn* (Verb an Position 1) | *Hätte ich das gewusst, …*, *Sollten Sie Fragen haben, …*; „uneingeleiteter Nebensatz“ is not used | умова без wenn |
+| gemischte Zeiten im irrealen Bedingungssatz | *Hätte ich studiert, wäre ich heute Arzt* | змішаний час |
+| Ausnahme | what *es sei denn* introduces (= *wenn … nicht*) | виняток |
+| Relativsatz mit *wer*; *wo(r)-* im Relativsatz | *Wer viel liest, (der) lernt viel*; *etwas, worauf ich mich freue* | відносні wer, worüber |
+| Relativsatz zum ganzen Satz | *Er hat bestanden, worüber wir uns freuen*; „weiterführender Relativsatz“ once and in `aliases` | про все речення |
+| erweitertes Partizipialattribut | *die **gestern veröffentlichte** Studie*: the group between article and noun. This replaces the B1 rule for this group only: a single participle before a noun is still „Partizip als Adjektiv“; „erweitertes Attribut“ in `aliases` | поширене означення |
+| *zu* + Partizip I | *die zu lösenden Aufgaben*: müssen or können, passive; „Gerundiv“ only in `aliases` | zu + Partizip I |
+| Partizipialsatz | *Laut lachend verließ sie den Raum*, *In Berlin angekommen, …*; the same term as in the English course; „Partizipialgruppe“, „Partizipgruppe“ only in `aliases` | дієприслівниковий зворот |
+| feste Wendung | also *ehrlich gesagt, abgesehen von*; *Gott sei Dank* | готові вислови, сталі вислови |
+| Apposition | *Herr Weber, **unser neuer Chef***: a second noun in the same case; „Beifügung“ once as the plain name | прикладка |
+| nähere Bestimmung | *und zwar, das heißt, nämlich*: makes the thing before it more exact | уточнення |
+| Verb, Adjektiv mit Dativ, mit Genitiv, mit Akkusativ | *widersprechen, peinlich*; *sich bewusst, bedürfen*; *einen Meter lang*; „Rektion“ only in `aliases` | керування |
+| trennbare / untrennbare Vorsilbe; betont / unbetont | also *durch-, über-, um-, unter-, wieder-*: ***um**fahren* / *um**fah**ren*; not „Präfix“ (only in `aliases`) | відокремлюваний / невідокремлюваний префікс, наголос |
+| wörtliche, übertragene Bedeutung | *übersetzen* with a stressed / an unstressed prefix | буквальне, переносне значення |
+| Nominalisierung, nominalisieren | a noun made from a verb or an adjective: *das Lesen, die Entwicklung, die Größe*; „Verbalnomen“ is not used; the noun from an infinitive is „nominalisierter Infinitiv“ | віддієслівний іменник, Nominalisierung |
+| Nachsilbe | *-ung, -heit, -bar, -los*; pairs with Vorsilbe; „Suffix“ only in `aliases` | суфікс |
+| Nominalstil, Verbalstil; umformen | *nach der Ankunft* / *nachdem er angekommen war*; umformen for changing one into the other | іменниковий стиль, дієслівний стиль, перетворення |
+| Nomen-Verb-Verbindung | the general term: *eine Entscheidung treffen, eine Rolle spielen* (mostly noun in the accusative) | сталі сполуки з дієсловом, іменник із дієсловом |
+| Funktionsverbgefüge, Funktionsverb | the group with a preposition: *zur Verfügung stehen, in Kraft treten*; the verb shows Zustand, Veränderung or Verursachung (*stehen / kommen / bringen*). Not a synonym of Nomen-Verb-Verbindung in this course | Funktionsverbgefüge |
+| Kompositum, Grundwort, Bestimmungswort | *die Haus**tür***: the last word (Grundwort) gives the gender and the plural; also adjectives: *umweltfreundlich* | складне слово, головне слово |
+| Fugenelement, Fugen-s | *Arbeit**s**platz, Straße**n**bahn* | з'єднувальне -s- |
+| Bindestrich, Ergänzungsstrich | *E-Mail-Adresse* / *Vor- und Nachteile* | дефіс |
+| Hervorhebung; Bekanntes, Neues | what comes early and what comes late in the Mittelfeld; „Thema“, „Rhema“ only in `aliases`; Position 1 as before, „Vorfeld“ only in `aliases` | наголос, відоме й нове |
+| *es* als Objekt, vorausweisendes *es* | *Ich finde **es** wichtig, dass …*; „Korrelat“ only in `aliases`; *es* in *es eilig haben* is „formales Objekt *es*“, as in the English course | es як додаток |
+| Verweiswort, verweisen auf | *dieser, Letzterer, derjenige, dessen, dabei*; *Ersterer*, *Letzterer* are capitalised when no noun follows | слова, що вказують на сказане |
+| Verknüpfungswort | in the German course too, as the general word for *zudem, zumal, inzwischen, nämlich*; whether it is a Konjunktion or a Konjunktionaladverb is said where the verb position depends on it | зв'язні слова |
+| Modalpartikel, betonte Partikel | *schon, wohl, bloß, ruhig*; ***JA*** *nicht* (Warnung) | частки, частка з наголосом |
+| Stilebene (Register): formell, informell, neutral; gehoben | *erhalten / bekommen / kriegen*; „gehoben“ for bookish words; umgangssprachlich as before | стиль, регістр; офіційний, розмовний, книжне |
+| Schriftsprache, gesprochene Sprache | where a form is at home; „schriftsprachlich“ as a note | письмова мова, розмова |
+| Anrede, Grußformel | *Sehr geehrte Frau Klein,* / *Mit freundlichen Grüßen* | звертання, прощання |
+
+Spanish course:
+
+| Term | Used for | Base (uk) |
+|---|---|---|
+| *pluscuamperfecto de subjuntivo* | *hubiera / hubiese sabido*; stays Spanish; the German Konjunktiv II der Vergangenheit only in a comparison: *si hubiera sabido* – wenn ich gewusst hätte | pluscuamperfecto de subjuntivo |
+| *condicional compuesto* | *habría ido*; stays Spanish; „condicional perfecto“ only in `aliases`; not „Konditional II“; the *condicional* of B1 is „*condicional simple*“ only where the two are compared | condicional compuesto |
+| irreale Bedingung in der Vergangenheit | *si hubiera sabido, habría venido*; not „Typ 3“ (only in `aliases`) | нездійснена умова |
+| gemischter Bedingungssatz | *si hubieras dormido, ahora no estarías cansado*; as in the English course | мішані умовні речення |
+| Vermutung über die Vergangenheit | *habría salido*, *habrá salido* | здогад про минуле |
+| Zeitenfolge | which tense of the subjuntivo follows the main verb: *quiero que vengas, quería que vinieras*; not the same as Zeitverschiebung (*está → estaba* in indirect speech); *concordancia / correlación de tiempos* only in `aliases` | узгодження часів |
+| Verb im Hauptsatz | the verb the Zeitenfolge starts from; „Hauptverb“ is not used (it could be read as Vollverb) | головне дієслово |
+| Wunsch, Bedauern; Wunschsatz | *ojalá, que te mejores, quién pudiera*; *oraciones desiderativas* only in `aliases` | побажання, жаль |
+| irrealer Vergleich | *como si fuera, ni que fueras*; the same term as for German *als ob* | уявне порівняння |
+| Bedingung, Ausnahme, Warnung | *con tal de que* / *a no ser que* / *como no vengas* | умова, виняток, застереження |
+| Einräumung | *aunque, por más que, a pesar de que, aun* + Gerundium; as in the German course; *oraciones concesivas* only in `aliases` | допуст |
+| verdoppelter *subjuntivo* | *diga lo que diga, sea como sea*; not „Verdopplung“ alone, which is the doubling of the object | подвоєний subjuntivo |
+| Zweck | *a fin de que, de modo que, no sea que*; Finalsatz only in `aliases` | мета |
+| Moduswechsel, Wahl des Modus | *siento que* + indicativo / subjuntivo: one verb with two meanings | вибір способу, два способи |
+| Verb der Redewiedergabe | *asegurar, negar, proponer, quejarse de que*; in an English topic it is „einleitendes Verb“, which may be used in running text too | дієслова переказу |
+| notwendiger, nicht notwendiger Relativsatz | *los alumnos que aprobaron* / *los alumnos, que aprobaron,*; as in the English course. Say that Spanish has commas only with the second one, German with both | речення без ком, з комами |
+| Relativpronomen *cuyo* | German *dessen / deren*, but it agrees with the thing owned | cuyo (чий, якого) |
+| unpersönlicher Satz; *se* + *a* + Person | *se detuvo a los ladrones* (always singular), *se le considera*; Passiv mit *se* and unpersönliches *se* as with B1 | безособові речення |
+| verallgemeinerndes *uno*, *tú* | *uno se acostumbra a todo*: German *man*; as „verallgemeinerndes Pronomen“ in the English course | узагальнене uno |
+| Verb der Veränderung | also one-word verbs (*enrojecer, engordar*) and *pasar a ser, resultar, salir* | дієслова зміни |
+| Verbalperiphrase mit Gerundium, mit Infinitiv, mit Partizip | *va mejorando*, *echarse a llorar*, *tengo escritas*; what it shows: allmählich, plötzlicher Beginn, Ergebnis | перифрази з gerundio, з інфінітивом, з participio |
+| Gerundialsatz, Partizipialsatz | *siendo niño, …* / *terminada la clase, …*; „Satzverkürzung“ is not used | звороти з gerundio й participio |
+| absolute Konstruktion (mit eigenem Subjekt) | *estando yo en casa*, *terminada la clase*; as in the English course | свій підмет |
+| zusammengesetztes Gerundium, zusammengesetzter Infinitiv | *habiendo terminado* / *haber llegado*: the earlier action; the Spanish names (*gerundio compuesto*, *infinitivo compuesto*) once | gerundio compuesto; haber + participio |
+| Verb der Wahrnehmung | *ver, oír* + Infinitiv (the whole action) / Gerundium (in progress) | дієслова сприйняття |
+| nominalisierter Infinitiv | *fumar es malo*, *el saber*; as in the German course | інфінітив як іменник |
+| Dativ des Interesses, possessiver Dativ | *el niño no **me** come nada* / ***le** robaron el coche*; *dativo de interés, dativo posesivo* only in `aliases` | займенник інтересу, зацікавлена особа; власник |
+| *leísmo*, *laísmo*, *dequeísmo*, *queísmo*, *voseo* | stay Spanish, in italics, masculine; explained in plain words at first use | leísmo, laísmo, dequeísmo, queísmo, voseo |
+| Verb, Adjektiv, Nomen mit Präposition | *negarse a, capaz de, ganas de*; as in the German course | керування |
+| mehrteilige Präposition | *a través de, en torno a, respecto a*; as in the English course; *locuciones preposicionales* only in `aliases` | прийменникові сполуки |
+| endbetontes Wort (*palabra aguda*), auf der vorletzten Silbe betontes Wort (*llana*), auf der drittletzten (*esdrújula*) | the Spanish names are given once, feminine, then *aguda*, *llana*, *esdrújula* may be used alone; not „Oxytonon“ etc. | aguda, llana, esdrújula |
+| Hiat, Diphthong; starker, schwacher Vokal | *pa-ís* / *ciu-dad*; *a, e, o* / *i, u*; Hiat is masculine, *hiato* once | зіяння, дифтонг; сильна, слабка голосна |
+| unterscheidender Akzent | *tú / tu, sé / se, aún / aun*; „diakritischer Akzent“, *tilde diacrítica* only in `aliases` | діакритичний наголос, слова-пари |
+| Mengenangabe; Bruchzahl, Prozentangabe, ungefähre Zahl | *un tercio*, *el veinte por ciento*, *unos cien, veintitantos* | дроби, відсотки, приблизна кількість |
+| Wortbildung: Präfix, Suffix, Kompositum | *des-, in-*, *-ción, -dad*, *sacacorchos*; for Spanish (as for English) Präfix and Suffix, not Vorsilbe, which stays with the German verbs | префікс, суфікс, складені слова |
+| Vergrößerungsform (Augmentativ), abwertende Form | *golazo, sillón* / *casucha, gentuza*; Augmentativ once and in `aliases`, next to Verkleinerungsform (Diminutiv) | збільшувальні, зневажливі слова |
+| Spaltsatz | *fue Ana quien llamó*, *lo que quiero es dormir*; as in the English course; Hervorhebung for the whole idea, also *sí que* | виділення |
+| Wortstellung: vorangestelltes Objekt, nachgestelltes Subjekt | *eso no **lo** sabía* / *ha llamado Ana*; Bekanntes, Neues as in the German course | порядок слів, нова інформація |
+| Diskursmarker | *bueno, pues, o sea, venga*: words of a conversation; as in the English course; Verknüpfungswort stays for texts (*asimismo, por consiguiente*) | розмовні слова |
+| Anrede, Grußformel | *Estimado señor García:* (a colon, not a comma) / *Un cordial saludo* | звертання, прощання |
+| lateinamerikanisches Spanisch | *ustedes, vos, carro, recién*; „in Lateinamerika“, never „falsch“ or „südamerikanisch“ for the whole; Spain stays the base | іспанська в Америці |
 
 ## English course
 
