@@ -48,7 +48,7 @@ tags: [gehört verboten, bleibt abzuwarten, steht zu befürchten, gilt zu, von, 
 
 У звітах, договорах, листах відомств пасивний зміст має саме дієслово, а дію називає **іменник**:
 
-| Дієслово | Приклад | Те саме пасивом |
+| Дієслово | Приклад | Те саме з *werden* |
 | --- | --- | --- |
 | **erfolgen** (відбуватися) | *Die Auszahlung **erfolgt** im Mai.* | *Das Geld wird im Mai ausgezahlt.* |
 | **sich ergeben** (випливати) | *Aus den Daten **ergibt sich**, dass …* | *Aus den Daten wird deutlich, dass …* |

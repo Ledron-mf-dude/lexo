@@ -1,0 +1,104 @@
+{
+  "ausklammerung-1": {
+    "why": "An accusative object is not moved after the bracket: *das Buch* stands between *habe* and *gelesen*. In English the object follows the verb (“read the book”), in German it doesn’t follow the participle."
+  },
+  "ausklammerung-2": {
+    "why": "A long list with a preposition can be moved after the bracket: *über Geld, Zeit und Personal*. An object without a preposition (*das Geld, den Kollegen*) and *nicht* must stay inside the bracket."
+  },
+  "ausklammerung-3": {
+    "why": "“And on time at that” is *und das*: *das* repeats the whole sentence before it. *es* cannot be used like this, *dass* needs a whole clause, and nobody says *und nämlich*."
+  },
+  "ausklammerung-4": {
+    "why": "The afterthought has the same case as *jemanden*, the accusative: *meinen früheren Lehrer*. The nominative is the most common mistake here."
+  },
+  "ausklammerung-5": {
+    "why": "*helfen* takes the dative: *anderen*. The afterthought after *vor allem* takes the same case: *älteren Menschen*."
+  },
+  "ausklammerung-6": {
+    "why": "Both nouns are feminine, so *die* can refer to either of them. Moving the clause out is allowed as such, but here it is better to leave it right after *die Ärztin*.",
+    "q": "Er hat die Ärztin der Kollegin vorgestellt, die gerade aus Wien gekommen war. What is wrong with this sentence?",
+    "options": [
+      "It is not clear who had come from Vienna.",
+      "A relative clause cannot stand after the bracket.",
+      "After *vorgestellt* you need *und zwar*.",
+      "Instead of *die* it should be *der*."
+    ]
+  },
+  "ausklammerung-7": {
+    "why": "The clause stands after the bracket, but *der* still agrees with *der Artikel*; it is the subject of the relative clause, so it is nominative. *den* would be an object."
+  },
+  "ausklammerung-8": {
+    "why": "The pronouns *sie* and *mich* are not moved out: they stand right after *hat*, and *angerufen* closes the bracket."
+  },
+  "ausklammerung-9": {
+    "why": "Here a word is moved out to the left: it is named first and then repeated with a short *den*. People talk like this; in a written text *Den Film kenne ich schon* is enough.",
+    "q": "„Den Film, den kenne ich schon.“ Where is this word order natural?",
+    "options": [
+      "in a conversation with friends",
+      "in an official letter",
+      "in a contract",
+      "in an academic article"
+    ]
+  },
+  "ausklammerung-10": {
+    "why": "The repeated word has the case that *gesehen* requires: accusative, masculine, so *den*. *der* and *er* would be the subject, but the subject here is *ich*."
+  },
+  "ausklammerung-11": {
+    "why": "“To be precise” is *und zwar*: it adds an exact detail. *zwar* without *und* means “it is true that” and needs *aber* with a second idea."
+  },
+  "ausklammerung-12": {
+    "why": "*hat* and *geholfen* form the bracket. Only the group with a preposition, *beim Umzug*, is left after *geholfen*; *mir* and *gestern* stand inside.",
+    "q": "„Er hat mir gestern geholfen beim Umzug.“ What stands after the bracket?"
+  },
+  "ausklammerung-13": {
+    "why": "*nicht* never leaves the bracket; it stands before *unterschrieben*. After *haben* the Perfekt needs Partizip II, not the infinitive."
+  },
+  "ausklammerung-14": {
+    "why": "“And in only three days at that” is *und das*, with surprise. *und zwar* (a neutral detail) and the written *und dies* are possible too.",
+    "hint": "(and … at that)"
+  },
+  "ausklammerung-15": {
+    "why": "*und zwar* (“to be precise”) names the exact day. The detail comes after a comma, when the sentence is already finished.",
+    "hint": "(to be precise)"
+  },
+  "ausklammerung-16": {
+    "why": "*nämlich* doesn’t change the case: *einen Wunsch* is accusative, so *einen längeren Urlaub* is accusative too.",
+    "hint": "(put it in the right case)"
+  },
+  "ausklammerung-17": {
+    "why": "*danken* takes the dative: *allen Helfern*. The afterthought after *besonders* is dative too: *unseren Nachbarn*.",
+    "hint": "(put it in the right case)"
+  },
+  "ausklammerung-18": {
+    "why": "In conversation the subject has been named first and is repeated with a short *der* (masculine, nominative). In writing the repetition is not needed.",
+    "hint": "(repeats the subject, as in conversation)"
+  },
+  "ausklammerung-19": {
+    "why": "*sich entscheiden für* + accusative. A long group with a preposition can be moved after the bracket, but the verb keeps the same preposition.",
+    "hint": "(this is the solution it chose)"
+  },
+  "ausklammerung-20": {
+    "why": "The relative clause has been moved after *gefunden*, but it refers to *eine Wohnung*: feminine, nominative, so *die* (or the bookish *welche*).",
+    "hint": "(relative pronoun)"
+  },
+  "ausklammerung-21": {
+    "why": "Both objects stay inside the bracket: the pronoun *dir*, then *seine Nummer*; *gegeben* comes last.",
+    "hint": "Has he given you his number?"
+  },
+  "ausklammerung-22": {
+    "why": "The sentence is finished with *doch noch*; then comes the afterthought: *und das* + the detail.",
+    "hint": "He did come after all, and on time at that."
+  },
+  "ausklammerung-23": {
+    "why": "First the noun, then the repeated *den* in position 1, and the verb *kenne* right after it.",
+    "hint": "That film, I’ve seen it already. (colloquial)"
+  },
+  "ausklammerung-24": {
+    "why": "The pronoun *ihr* comes first, and *geschickt* closes the bracket. *schon* can stand before or after an object that is already known.",
+    "hint": "Have you sent her the address yet?"
+  },
+  "ausklammerung-25": {
+    "why": "*und zwar* introduces an exact detail after a finished sentence.",
+    "hint": "We need help, and we need it immediately."
+  }
+}
