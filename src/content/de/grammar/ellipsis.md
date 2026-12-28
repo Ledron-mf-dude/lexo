@@ -69,7 +69,7 @@ tags: [Ellipse, wenn nötig, falls gewünscht, wie vereinbart, Vor- und Nachteil
 
 ## Wenn nötig, wie vereinbart: скорочені підрядні
 
-У підрядному можна прибрати одразу і підмет *es*, і дієслово *ist*:
+У таких підрядних можна прибрати одразу і підмет, і дієслово (найчастіше *es* та *ist*):
 
 | Коротко | Повністю |
 | --- | --- |

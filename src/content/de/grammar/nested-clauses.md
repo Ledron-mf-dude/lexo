@@ -99,12 +99,12 @@ tags: [Schachtelsatz, Satzgefüge, Nebensatz zweiten Grades, dass wenn, verschac
 
 ## Типові помилки
 
-- ✗ *Ich verstehe, dass du müde bist und willst nach Hause.* → ✓ *Ich verstehe, dass du müde bist und nach Hause **willst**.*
-- ✗ *Sie sagte, dass sie, obwohl sie krank, gekommen sei.* → ✓ *Sie sagte, dass sie, obwohl sie krank **war**, gekommen sei.* / *Sie sagte, dass sie, obwohl sie krank sei, gekommen sei.*
-- ✗ *Das Buch, das du mir geliehen hast, ich habe noch nicht gelesen.* → ✓ *Das Buch, das du mir geliehen hast, **habe ich** noch nicht gelesen.*
+- ✗ *Ich verstehe, dass du müde bist und willst nach Hause.* → ✓ *Ich verstehe, dass du müde bist und nach Hause **willst**.* / *Ich verstehe, dass du müde bist und dass du nach Hause willst.*
+- ✗ *Sie sagte, dass sie, obwohl sie krank, gekommen sei.* → ✓ *Sie sagte, dass sie, obwohl sie krank **war**, gekommen sei.* / *Sie sagte, dass sie, obwohl sie krank sei, gekommen sei.* / *Sie sagte, dass sie, obwohl sie krank gewesen sei, gekommen sei.*
+- ✗ *Das Buch, das du mir geliehen hast, ich habe noch nicht gelesen.* → ✓ *Das Buch, das du mir geliehen hast, **habe ich** noch nicht gelesen.* / *Ich habe das Buch, das du mir geliehen hast, noch nicht gelesen.*
 - ✗ *Ich glaube, dass, wenn es regnet, wir bleiben zu Hause.* → ✓ *Ich glaube, dass wir, wenn es regnet, zu Hause **bleiben**.* / *Ich glaube, dass wir zu Hause bleiben, wenn es regnet.* / *Ich glaube, dass, wenn es regnet, wir zu Hause bleiben.*
 - ✗ *Das ist ein Mann, den ich kennen glaube.* → ✓ *Das ist ein Mann, den ich **zu** kennen glaube.*
 - ✗ *Das ist ein Buch, das ich denke, dass es dir gefällt.* → ✓ *Das ist ein Buch, **von dem** ich denke, dass es dir gefällt.* / *Das ist ein Buch, das dir, wie ich denke, gefällt.*
 - ✗ *Weil der Zug, mit dem wir fahren wollten, hatte Verspätung, kamen wir zu spät.* → ✓ *Weil der Zug, mit dem wir fahren wollten, Verspätung **hatte**, kamen wir zu spät.*
-- ✗ *Ich weiß nicht, ob sie noch hier arbeitet oder ist schon umgezogen.* → ✓ *Ich weiß nicht, ob sie noch hier arbeitet oder schon umgezogen **ist**.*
+- ✗ *Ich weiß nicht, ob sie noch hier arbeitet oder ist schon umgezogen.* → ✓ *Ich weiß nicht, ob sie noch hier arbeitet oder schon umgezogen **ist**.* / *Ich weiß nicht, ob sie noch hier arbeitet oder ob sie schon umgezogen ist.*
 - ✗ *Es tut ihm leid, dass er nicht kommen gekonnt hat.* → ✓ *Es tut ihm leid, dass er nicht **hat kommen können**.* / *Es tut ihm leid, dass er nicht kommen **konnte**.*

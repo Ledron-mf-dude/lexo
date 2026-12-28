@@ -110,12 +110,12 @@
       "q": "Der Betrag wird von der nächsten Rechnung in Abzug ___.",
       "options": [
         "gebracht",
-        "genommen",
-        "gestellt",
+        "gegeben",
+        "getroffen",
         "gemacht"
       ],
       "answer": 0,
-      "why": "Стала сполука *in Abzug bringen* («вирахувати»), у пасиві *wird in Abzug gebracht*. Інші дієслова з *in Abzug* не поєднуються; простіше — *wird abgezogen*."
+      "why": "Стала сполука *in Abzug bringen* («вирахувати»), у пасиві *wird in Abzug gebracht*. *Geben, treffen* і *machen* з *in Abzug* не поєднуються; простіше — *wird abgezogen*."
     },
     {
       "id": "administrative-german-10",
@@ -295,10 +295,11 @@
       ],
       "answer": [
         "Sie können gegen diesen Bescheid Widerspruch einlegen",
-        "Gegen diesen Bescheid können Sie Widerspruch einlegen"
+        "Gegen diesen Bescheid können Sie Widerspruch einlegen",
+        "Sie können Widerspruch gegen diesen Bescheid einlegen"
       ],
       "hint": "Ви можете подати заперечення проти цього рішення.",
-      "why": "Стала сполука *Widerspruch einlegen* стоїть у кінці разом: іменник, потім інфінітив."
+      "why": "*Können* стоїть на другому місці, інфінітив *einlegen* — у кінці. Група *gegen diesen Bescheid* може стояти і перед *Widerspruch*, і після нього."
     },
     {
       "id": "administrative-german-25",

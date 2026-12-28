@@ -67,7 +67,7 @@ Dativ дієслова в Genitiv **не переходить**. Іменник 
 
 ## Das Erlernen einer Sprache
 
-*Das* + інфінітив рятує, коли іменника на *-ung* немає або він значить інше: *die Haltung* — постава чи ставлення, а ***das Halten** von Hunden* — утримання собак. Додаток стоїть у Genitiv, без артикля — з *von*:
+*Das* + інфінітив рятує, коли іменника на *-ung* немає або він значить інше: *die Lesung* — літературний вечір, а ***das Lesen** langer Texte* — читання довгих текстів. Додаток стоїть у Genitiv, без артикля — з *von*:
 
 - *eine Sprache erlernen* → ***das Erlernen einer Sprache*** — опанування мови
 - *das Gerät einschalten* → ***das Einschalten des Geräts*** — увімкнення приладу

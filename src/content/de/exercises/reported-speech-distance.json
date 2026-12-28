@@ -120,15 +120,15 @@
     {
       "id": "reported-speech-distance-10",
       "type": "choice",
-      "q": "Der Versuch beweist, dass Metall Strom ___.",
+      "q": "Wir wissen heute sicher, dass Metall Strom ___.",
       "options": [
         "leitet",
-        "leite",
+        "zu leiten",
         "leiten",
         "geleitet"
       ],
       "answer": 0,
-      "why": "Після *beweisen* зміст подано як факт, тому Indikativ: *leitet*. *leite* (Konjunktiv I) означало б «я за це не ручаюся». Підмет *Metall* — однина."
+      "why": "Після *wissen* зміст подано як факт, тому беремо Indikativ: *leitet*. Підмет *Metall* — однина, отже, не *leiten*, а сам інфінітив чи Partizip частину з *dass* не закривають."
     },
     {
       "id": "reported-speech-distance-11",
@@ -151,10 +151,10 @@
         "behauptet",
         "beweist",
         "widerlegt",
-        "bestreitet"
+        "zweifelt"
       ],
       "answer": 0,
-      "why": "Твердити без доказів — *behaupten*. *beweist* суперечить першому реченню, *widerlegt* означає «спростовує доказами», а *bestreiten* — «казати, що це не так»."
+      "why": "Твердити без доказів — *behaupten*. *beweist* суперечить першому реченню, *widerlegt* означає «спростовує доказами», а *zweifeln* — «сумніватися» й потребує *daran, dass*."
     },
     {
       "id": "reported-speech-distance-13",
@@ -224,7 +224,7 @@
         "so"
       ],
       "hint": "(за словами; дві літери)",
-      "why": "Після цитати джерело називає коротке *so* + Nominativ, без дієслова. *laut* потребувало б іншого відмінка й стояло б на початку."
+      "why": "Після цитати джерело називає коротке *so* + Nominativ, без дієслова. *laut* потребувало б іншого відмінка: *laut der Sprecherin*."
     },
     {
       "id": "reported-speech-distance-20",

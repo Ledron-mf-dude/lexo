@@ -18,7 +18,7 @@ tags: [zuliebe, halber, um willen, wegen, zufolge, entgegen, meiner Meinung nach
 
 - *Zuliebe* нейтральне, кажуть і пишуть. Воно говорить про людину, рідше про справу: *der Umwelt **zuliebe***.
 - *Halber* книжне й живе здебільшого в готових висловах: *der Vollständigkeit halber* (для повноти), *der Einfachheit halber*, *umständehalber* (через обставини).
-- *Zufolge* пишуть у новинах — див. «Непряма мова в тексті: питання, прохання, laut, zufolge».
+- *Zufolge* пишуть у новинах. Зрідка, у мові права й у Швейцарії, воно стоїть попереду, але тоді має Genitiv; вам досить упізнавати таке. Докладніше — див. «Непряма мова в тексті: питання, прохання, laut, zufolge».
 
 ## Wegen, nach, gegenüber, entlang: до або після
 
@@ -34,7 +34,7 @@ tags: [zuliebe, halber, um willen, wegen, zufolge, entgegen, meiner Meinung nach
 
 Три уточнення:
 
-1. ***Gegenüber* із займенником** стоїть **лише після**: *Sie saß **mir gegenüber**.* Так само в переносному значенні: ***ihm gegenüber** war sie immer ehrlich*.
+1. ***Gegenüber* із займенником** ставте **після** нього: *Sie saß **mir gegenüber**.* Порядок *gegenüber mir* трапляється, але на письмі він незвичний. Так само в переносному значенні: ***ihm gegenüber** war sie immer ehrlich*.
 2. ***Nach* після іменника** означає «на думку, судячи з»: *meiner Meinung nach, **dem Aussehen nach***. «До Берліна» — лише *nach Berlin*.
 3. ***Entlang*** найпростіше вживати з Akkusativ після іменника: *Wir gehen **den Fluss entlang**.* Трапляються й інші варіанти, але цей правильний завжди.
 
@@ -97,7 +97,7 @@ tags: [zuliebe, halber, um willen, wegen, zufolge, entgegen, meiner Meinung nach
 ## Пастки перекладу
 
 - «**Заради** дітей» — *den Kindern **zuliebe***: німецьке слово переходить у кінець.
-- «Вона сиділа **навпроти мене**» — *Sie saß **mir gegenüber***, а не *gegenüber mir*.
+- «Вона сиділа **навпроти мене**» — *Sie saß **mir gegenüber***: займенник у Dativ, *gegenüber* після нього.
 - «**На мою думку**» — ***meiner** Meinung **nach***: Dativ жіночого роду, без *auf*.
 - «**Як на мене**, хай іде» — ***Meinetwegen** kann er gehen.*
 - «**Заради Бога!**» — *Um Gott**es** willen!*: Genitiv.
@@ -107,10 +107,10 @@ tags: [zuliebe, halber, um willen, wegen, zufolge, entgegen, meiner Meinung nach
 
 - ✗ *Ich habe zuliebe den Kindern aufgehört zu rauchen.* → ✓ *Ich habe **den Kindern zuliebe** aufgehört zu rauchen.*
 - ✗ *Er tut das nur seine Mutter zuliebe.* → ✓ *Er tut das nur **seiner** Mutter zuliebe.*
-- ✗ *Im Zug saß gegenüber mir ein alter Mann.* → ✓ *Im Zug saß **mir gegenüber** ein alter Mann.* / *Im Zug saß mir ein alter Mann gegenüber.*
+- ✗ *Im Zug saß mich gegenüber ein alter Mann.* → ✓ *Im Zug saß **mir** gegenüber ein alter Mann.* / *Im Zug saß mir ein alter Mann gegenüber.*
 - ✗ *Halber der Einfachheit nehmen wir runde Zahlen.* → ✓ ***Der Einfachheit halber** nehmen wir runde Zahlen.*
 - ✗ *Um dem Frieden willen hat sie geschwiegen.* → ✓ *Um **des Friedens** willen hat sie geschwiegen.*
-- ✗ *Zufolge den Angaben der Firma war niemand in Gefahr.* → ✓ ***Den Angaben der Firma zufolge** war niemand in Gefahr.* / *Laut den Angaben der Firma war niemand in Gefahr.*
+- ✗ *Die Angaben der Firma zufolge war niemand in Gefahr.* → ✓ ***Den** Angaben der Firma zufolge war niemand in Gefahr.* / *Laut den Angaben der Firma war niemand in Gefahr.* / *Nach Angaben der Firma war niemand in Gefahr.*
 - ✗ *Meine Meinung nach ist das ein Fehler.* → ✓ ***Meiner** Meinung nach ist das ein Fehler.*
 - ✗ *Das Amt prüft den Fall von Amt wegen.* → ✓ *Das Amt prüft den Fall von **Amts** wegen.*
 - ✗ *Das hat sie nur dirwegen getan.* → ✓ *Das hat sie nur **deinetwegen** getan.* / *Das hat sie nur dir zuliebe getan.*

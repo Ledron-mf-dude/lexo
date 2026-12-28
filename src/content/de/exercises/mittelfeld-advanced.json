@@ -94,15 +94,15 @@
     {
       "id": "mittelfeld-advanced-8",
       "type": "choice",
-      "q": "„Ich habe das Paket leider einem falschen Nachbarn gegeben.“ Що тут новина?",
+      "q": "„Ich habe das Paket leider einem Fremden gegeben.“ Що тут новина?",
       "options": [
-        "einem falschen Nachbarn",
+        "einem Fremden",
         "das Paket",
         "ich",
         "leider"
       ],
       "answer": 0,
-      "why": "Праворуч від слова мовця починається нове: не тому сусідові. Пакунок (*das*) уже відомий і стоїть ліворуч."
+      "why": "Праворуч від слова мовця починається нове: незнайомцеві. Пакунок (*das*) уже відомий і стоїть ліворуч."
     },
     {
       "id": "mittelfeld-advanced-9",
@@ -257,7 +257,8 @@
         "Ich habe ihn leider gestern nicht erreicht",
         "Gestern habe ich ihn leider nicht erreicht",
         "Ihn habe ich gestern leider nicht erreicht",
-        "Ihn habe ich leider gestern nicht erreicht"
+        "Ihn habe ich leider gestern nicht erreicht",
+        "Erreicht habe ich ihn gestern leider nicht"
       ],
       "hint": "На жаль, я вчора до нього не додзвонився.",
       "why": "Займенник *ihn* — на початку середини, *nicht* — після *leider*, Partizip II — у кінці."

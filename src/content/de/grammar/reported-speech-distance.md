@@ -42,7 +42,7 @@ Konjunktiv II там, де Konjunktiv I і так помітний (*er sagt, er
 - *Der Minister **räumt ein**, dass der Plan zu teuer war.* — Визнає під тиском критики.
 - *Der Angeklagte **beteuert** seine Unschuld.* — Підсудний палко запевняє, що невинний.
 
-*Behaupten* — небезпечне слово. Якщо дослідниця щось **довела**, не пишіть *Sie behauptet …*: ви ображаєте її роботу. Пишіть *Sie zeigt, weist nach, stellt fest*. І навпаки, *betonen* чи *darauf hinweisen* натякають, що ви з думкою згодні.
+*Behaupten* — небезпечне слово. Якщо дослідниця щось **довела**, не пишіть *Sie behauptet …*: ви ображаєте її роботу. Пишіть *Sie zeigt, weist nach, stellt fest*. І навпаки, *darauf hinweisen* натякає, що ви вважаєте сказане правдою. *Betonen* нейтральніше: воно показує лише, що це важливо для мовця.
 
 ## Darauf hinweisen, jemandem vorwerfen: керування
 
@@ -76,7 +76,7 @@ Konjunktiv II там, де Konjunktiv I і так помітний (*er sagt, er
 - *Wir **wissen**, dass er dort **war**.*
 - *Sie **gab zu**, dass sie sich geirrt **hatte**.*
 
-Після *beweisen* і *wissen* Konjunktiv I неможливий: не можна одночасно сказати «це факт» і «я не ручаюся». Після *zugeben* та *einräumen* у новинах трапляється й Konjunktiv I, коли автор лише передає слова.
+Після *beweisen* і *wissen* Konjunktiv I зазвичай не вживають: дивно одночасно казати «це факт» і «я не ручаюся». Після *zugeben* та *einräumen* у новинах трапляється й Konjunktiv I, коли автор лише передає слова.
 
 ## Довгий переказ, цитата в реченні, sinngemäß
 
@@ -112,7 +112,7 @@ Konjunktiv II там, де Konjunktiv I і так помітний (*er sagt, er
 - ✗ *Sie wirft ihn vor, immer zu spät zu kommen.* → ✓ *Sie wirft **ihm** vor, immer zu spät zu kommen.*
 - ✗ *Die Firma hat ihre Kunden mitgeteilt, dass die Preise steigen.* → ✓ *Die Firma hat **ihren** Kunden mitgeteilt, dass die Preise steigen.*
 - ✗ *Der Zeuge will nichts gesehen, aber niemand glaubt ihm.* → ✓ *Der Zeuge will nichts gesehen **haben**, aber niemand glaubt ihm.*
-- ✗ *Nach dem Autor zufolge steigen die Kosten weiter.* → ✓ ***Dem Autor zufolge** steigen die Kosten weiter.* / *Laut dem Autor steigen die Kosten weiter.*
+- ✗ *Nach dem Autor zufolge steigen die Kosten weiter.* → ✓ ***Dem Autor zufolge** steigen die Kosten weiter.* / *Laut dem Autor steigen die Kosten weiter.* / *Nach Angaben des Autors steigen die Kosten weiter.*
 - ✗ *Die Ministerin wies den Vorwürfen zurück.* → ✓ *Die Ministerin wies **die** Vorwürfe zurück.*
 - ✗ *Der Direktor einräumt, dass er einen Fehler gemacht hat.* → ✓ *Der Direktor **räumt ein**, dass er einen Fehler gemacht hat.*
 - ✗ *Er ist ein angeblich Experte für Wirtschaft.* → ✓ *Er ist ein **angeblicher** Experte für Wirtschaft.* / *Er ist angeblich ein Experte für Wirtschaft.* / *Er ist angeblich Experte für Wirtschaft.*

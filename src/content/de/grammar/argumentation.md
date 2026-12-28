@@ -79,7 +79,7 @@ tags: [Erörterung, Argument, Einwand, einwenden, dafür spricht, demgegenüber,
 ## Wer will das schon?: риторичні засоби
 
 - **Риторичне питання** з *schon*, відповідь очевидна: *Wer möchte **schon** neben einer Autobahn wohnen?* — Та хто ж хоче жити біля автобану?
-- **Паралель**: ***Nicht nur** die Mieten steigen, **sondern auch** die Löhne sinken.* ***Je** länger wir warten, **desto** teurer wird es.*
+- **Паралель**: ***Nicht nur** die Mieten steigen, **sondern auch** die Strompreise.* ***Je** länger wir warten, **desto** teurer wird es.*
 - **Повтор початку**: ***Wir brauchen** Mut. **Wir brauchen** Geduld. **Wir brauchen** einen Plan.*
 - **Трійка**: *Das ist teuer, riskant und unnötig.*
 - **Антитеза**: *Was heute bequem ist, wird morgen teuer.*
@@ -111,10 +111,10 @@ tags: [Erörterung, Argument, Einwand, einwenden, dafür spricht, demgegenüber,
 
 - ✗ *Meiner Meinung nach, dass die Mieten zu hoch sind.* → ✓ *Meiner Meinung nach **sind die Mieten** zu hoch.* / *Ich bin der Meinung, dass die Mieten zu hoch sind.*
 - ✗ *Dafür spricht, dass die Züge sind zuverlässiger.* → ✓ *Dafür spricht, dass die Züge zuverlässiger **sind**.*
-- ✗ *Zwar ist der Umbau teuer, er lohnt sich langfristig.* → ✓ *Zwar ist der Umbau teuer, **aber** er lohnt sich langfristig.* / *Zwar ist der Umbau teuer, **doch** er lohnt sich langfristig.* / *Zwar ist der Umbau teuer, **doch** lohnt er sich langfristig.* / *Der Umbau ist zwar teuer, aber er lohnt sich langfristig.*
+- ✗ *Zwar ist der Umbau teuer, er lohnt sich langfristig.* → ✓ *Zwar ist der Umbau teuer, **aber** er lohnt sich langfristig.* / *Zwar ist der Umbau teuer, **doch** er lohnt sich langfristig.* / *Zwar ist der Umbau teuer, **doch** lohnt er sich langfristig.* / *Der Umbau ist zwar teuer, aber er lohnt sich langfristig.* / *Zwar ist der Umbau teuer, er lohnt sich aber langfristig.* / *Zwar ist der Umbau teuer, jedoch lohnt er sich langfristig.* / *Zwar ist der Umbau teuer, dennoch lohnt er sich langfristig.*
 - ✗ *Daraus folgt sich, dass wir handeln müssen.* → ✓ *Daraus **folgt**, dass wir handeln müssen.* / *Daraus ergibt sich, dass wir handeln müssen.*
 - ✗ *Daraus ergibt, dass die Kosten steigen.* → ✓ *Daraus ergibt **sich**, dass die Kosten steigen.* / *Daraus folgt, dass die Kosten steigen.*
 - ✗ *Dagegen man kann einwenden, dass Personal fehlt.* → ✓ *Dagegen **kann man** einwenden, dass Personal fehlt.* / *Man kann dagegen einwenden, dass Personal fehlt.*
-- ✗ *Das ist entgegenzuhalten, dass die Preise längst sinken.* → ✓ ***Dem** ist entgegenzuhalten, dass die Preise längst sinken.*
+- ✗ *Das ist entgegenzuhalten, dass die Preise längst sinken.* → ✓ ***Dem** ist entgegenzuhalten, dass die Preise längst sinken.* / *Dagegen ist einzuwenden, dass die Preise längst sinken.*
 - ✗ *Dies zeigt sich daran, weil immer mehr Läden schließen.* → ✓ *Dies zeigt sich daran, **dass** immer mehr Läden schließen.* / *Dies zeigt sich darin, dass immer mehr Läden schließen.*
 - ✗ *Ich vertrete der Auffassung, dass Bildung kostenlos sein sollte.* → ✓ *Ich vertrete **die** Auffassung, dass Bildung kostenlos sein sollte.* / *Ich bin der Auffassung, dass Bildung kostenlos sein sollte.*

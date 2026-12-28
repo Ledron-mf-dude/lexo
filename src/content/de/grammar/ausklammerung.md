@@ -41,7 +41,7 @@ tags: [Ausklammerung, Nachfeld, Nachtrag, Linksversetzung, Satzklammer, Rahmen, 
 
 ## Чого не виносять: das Buch, mir, nicht
 
-Деякі частини мусять лишатися **всередині** рамки, хоч би яким довгим було речення:
+Деякі частини на письмі лишаються **всередині** рамки:
 
 | Що | Лише так |
 | --- | --- |
@@ -50,6 +50,8 @@ tags: [Ausklammerung, Nachfeld, Nachtrag, Linksversetzung, Satzklammer, Rahmen, 
 | займенники | *Gestern hat **sie mir** geschrieben.* |
 | *nicht* | *Wir haben **nicht** unterschrieben.* |
 | прикметник при *sein, werden* | *Es ist **kalt** geworden.* |
+
+Виняток — дуже довгий перелік без прийменника: в оголошенні чи промові його інколи все ж ставлять після дієслова. Для власних текстів це не зразок.
 
 Короткі прислівники часу й місця після дієслова (*Ich hab ihn getroffen **gestern***) чути лише в розмові. На письмі ставте їх усередину: *Ich habe ihn **gestern** getroffen.* Порядок слів там пояснено окремо — див. «Leider, vermutlich, nicht: повний порядок середини речення». Саму рамку описано ще раніше — див. «Рамкова конструкція: друге дієслово в кінці».
 
@@ -102,7 +104,7 @@ Nachtrag — думка «навздогін». Речення вже закін
 
 - «Я **прочитав книжку** за два дні» — *Ich habe das Buch in zwei Tagen **gelesen***: українське дієслово тягне додаток за собою, а німецьке чекає в кінці.
 - «Він прийшов, **і то** вчасно» — *Er kam, **und das** pünktlich*, не *und es*.
-- «Потрібна допомога, **а саме** зараз» — ***und zwar** jetzt*. *Nämlich* називає, хто або що: *nämlich Tom*.
+- «Потрібна допомога, **причому** зараз» — ***und zwar** jetzt*. *Nämlich* називає, хто або що: *nämlich Tom*.
 - «Я зустрів декого, а саме **свого вчителя**» — *nämlich **meinen** Lehrer*: відмінок уточнення не міняється на Nominativ.
 - «Він дав **мені** номер» — *Er hat **mir** die Nummer gegeben*: займенник іде одразу після *hat*.
 
@@ -112,7 +114,7 @@ Nachtrag — думка «навздогін». Речення вже закін
 - ✗ *Er hat gegeben mir seine neue Nummer.* → ✓ *Er hat **mir** seine neue Nummer gegeben.*
 - ✗ *Wir haben den Vertrag unterschrieben nicht.* → ✓ *Wir haben den Vertrag **nicht** unterschrieben.*
 - ✗ *Gestern hat angerufen sie uns.* → ✓ *Gestern hat **sie uns** angerufen.*
-- ✗ *Die Kollegin hat geholfen dem neuen Praktikanten.* → ✓ *Die Kollegin hat **dem neuen Praktikanten** geholfen.*
+- ✗ *Die Kollegin hat geholfen dem neuen Praktikanten.* → ✓ *Die Kollegin hat **dem neuen Praktikanten** geholfen.* / *Dem neuen Praktikanten hat die Kollegin geholfen.*
 - ✗ *Ich weiß, dass er verkauft hat sein Auto.* → ✓ *Ich weiß, dass er **sein Auto** verkauft hat.*
 - ✗ *Ich habe jemanden getroffen, nämlich mein früherer Lehrer.* → ✓ *Ich habe jemanden getroffen, nämlich **meinen früheren** Lehrer.*
 - ✗ *Das hilft vielen, vor allem ältere Menschen.* → ✓ *Das hilft vielen, vor allem **älteren** Menschen.*

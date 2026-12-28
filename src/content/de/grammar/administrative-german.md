@@ -6,13 +6,13 @@ aliases: [Amtsdeutsch, Behördensprache, Bürokratendeutsch, Лист від у�
 tags: [Amtsdeutsch, Behörde, Bescheid, ist einzureichen, hat zu erfolgen, unter Angabe, fristgerecht, офіційний лист, установа, канцелярит]
 ---
 
-Лист від установи часто звучить так, ніби його писала не людина: *Die Unterlagen **sind** bis zum 15. Mai **einzureichen**.* Насправді це просте прохання з терміном: «Надішліть нам документи до 15 травня». **Amtsdeutsch** — мова установ, *die Behörde* — установа. Писати так вам майже ніколи не доведеться, а от читати треба точно: за сухою фразою ховається обов'язок, право або строк. Загальні правила листа — у «Formell чи informell: офіційний лист, розмова, повідомлення»; тут розбираємо граматику листів, які приходять **вам**.
+Лист від установи часто звучить так, ніби його писала не людина: *Die Unterlagen **sind** bis zum 15. Mai **einzureichen**.* Насправді це проста вимога з терміном: «Надішліть нам документи до 15 травня». **Amtsdeutsch** — мова установ, *die Behörde* — установа. Писати так вам майже ніколи не доведеться, а от читати треба точно: за сухою фразою ховається обов'язок, право або строк. Загальні правила листа — у «Formell чи informell: офіційний лист, розмова, повідомлення»; тут розбираємо граматику листів, які приходять **вам**.
 
 ## Ist einzureichen, hat zu erfolgen: наказ без слова «мусите»
 
 Найважливіші дві конструкції означають «треба», хоча слова *müssen* у них немає:
 
-| В листі | Простими словами |
+| У листі | Простими словами |
 | --- | --- |
 | *Der Antrag **ist** schriftlich **zu stellen**.* | *Sie **müssen** den Antrag schriftlich stellen.* |
 | *Eine Kopie **ist beizufügen**.* | *Bitte **legen** Sie eine Kopie **dazu**.* |
@@ -36,7 +36,7 @@ tags: [Amtsdeutsch, Behörde, Bescheid, ist einzureichen, hat zu erfolgen, unter
 | *zur Auszahlung **kommen*** | *ausgezahlt werden* |
 | *Mitteilung **machen von*** + Dativ | *mitteilen* |
 
-Дієслово в таких сполуках стале, його не міняють на схоже: *in Abzug **bringen***, а не «*nehmen*». Виконавця зазвичай не названо, бо стоїть пасив: *Der Betrag **wird** in Abzug **gebracht**.* — Суму буде вирахувано. Хто саме її вирахує, видно з листа: той, хто пише. Як іменник знову стає дієсловом — у «Verbalisierung: з іменникового ланцюжка — живе речення».
+Дієслово в таких сполуках стале, його не міняють на схоже: *in Abzug **bringen***, а не «*machen*». Виконавця зазвичай не названо, бо стоїть пасив: *Der Betrag **wird** in Abzug **gebracht**.* — Суму буде вирахувано. Хто саме її вирахує, видно з листа: той, хто пише. Як іменник знову стає дієсловом — у «Verbalisierung: з іменникового ланцюжка — живе речення».
 
 ## Unter Angabe, gemäß, vorbehaltlich: який відмінок
 
@@ -105,7 +105,7 @@ tags: [Amtsdeutsch, Behörde, Bescheid, ist einzureichen, hat zu erfolgen, unter
 
 - «Документи **слід подати**» — *Die Unterlagen **sind einzureichen***: в українській просто інфінітив, у німецькій обов'язкове *zu*.
 - «**Згідно з** договором» — *gemäß **dem** Vertrag*: Dativ, а не Genitiv.
-- «**Із зазначенням** номера» — ***unter** Angabe der Nummer*, а не *mit Angabe*.
+- «**Із зазначенням** номера» — ***unter** Angabe der Nummer*: сталий зворот починається з *unter*, хоч українською тут «із».
 - «**Проти** рішення» — *gegen **den** Bescheid*: після *gegen* — Akkusativ.
 - «**Подати** заяву» — *einen Antrag **stellen*** або *einreichen*, а не *geben*.
 - *Bescheid* у розмові інше: *Sag mir **Bescheid**!* — Дай мені знати!

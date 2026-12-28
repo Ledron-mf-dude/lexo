@@ -45,12 +45,12 @@
       "q": "Im Restaurant setzte er sich ___.",
       "options": [
         "mir gegenüber",
-        "gegenüber mir",
+        "gegenüber mich",
         "mich gegenüber",
         "meiner gegenüber"
       ],
       "answer": 0,
-      "why": "Із займенником *gegenüber* стоїть лише після нього і має Dativ: *mir gegenüber*."
+      "why": "*gegenüber* має Dativ: *mir*. Із займенником воно зазвичай стоїть після нього: *mir gegenüber*. *mich* — Akkusativ, *meiner* — Genitiv."
     },
     {
       "id": "postpositions-5",
@@ -215,15 +215,16 @@
       "q": "Allen Erwartungen ___ hat die kleine Partei gewonnen.",
       "answer": [
         "entgegen",
-        "zuwider"
+        "zuwider",
+        "zum Trotz"
       ],
       "hint": "(всупереч)",
-      "why": "«Всупереч усім очікуванням» — *entgegen* + Dativ; воно може стояти до або після іменника."
+      "why": "«Всупереч усім очікуванням» — *entgegen* + Dativ; воно може стояти до або після іменника. Після іменника можливі й *zuwider* та *zum Trotz*."
     },
     {
       "id": "postpositions-19",
       "type": "fill",
-      "q": "Bist du nur ___ (du + wegen) gekommen oder auch für uns? — Nur für mich selbst!",
+      "q": "Nur ___ (du + wegen) bin ich so früh aufgestanden, also komm jetzt bitte!",
       "answer": [
         "deinetwegen"
       ],
@@ -319,10 +320,11 @@
       ],
       "answer": [
         "Wer saß dir in der Prüfung gegenüber",
-        "Wer saß in der Prüfung dir gegenüber"
+        "Wer saß in der Prüfung dir gegenüber",
+        "Wer saß dir gegenüber in der Prüfung"
       ],
       "hint": "Хто сидів навпроти тебе на іспиті?",
-      "why": "*gegenüber* стоїть після *dir* — одразу або в кінці речення, але ніколи перед ним."
+      "why": "*gegenüber* стоїть після *dir* — одразу або далі, у кінці речення."
     }
   ]
 }

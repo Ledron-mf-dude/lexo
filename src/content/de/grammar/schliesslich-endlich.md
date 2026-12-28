@@ -13,7 +13,7 @@ tags: [schließlich, endlich, letztlich, letzten Endes, zuletzt, am Ende, нар
 Полегшення, радість або нетерпіння:
 
 - ***Endlich** hat sie geantwortet!* — Нарешті вона відповіла!
-- *Komm **endlich**!* — Та йди вже нарешті!
+- *Komm **endlich**!* — Та йди вже сюди нарешті!
 
 У наказі з нетерпінням можливе лише *endlich*.
 

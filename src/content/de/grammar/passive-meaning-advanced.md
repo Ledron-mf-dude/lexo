@@ -15,7 +15,7 @@ tags: [gehört verboten, bleibt abzuwarten, steht zu befürchten, gilt zu, von, 
 - *So laute Motorräder **gehören verboten**.* — Такі гучні мотоцикли слід заборонити.
 - *Wer betrunken fährt, **gehört bestraft**.* — Того, хто їздить п'яним, треба карати.
 
-Після *gehören* стоїть Partizip II, без *zu* й без *werden*. Дієслово узгоджується з підметом: *das **gehört***, *solche Autos **gehören***. Модель розмовна й емоційна. У статті напишіть *Das **sollte verboten werden***.
+Після *gehören* стоїть Partizip II, без *zu* й без *werden*. Дієслово узгоджується з підметом: *das **gehört***, *solche Autos **gehören***. Модель розмовна й емоційна; найзвичніша вона на півдні Німеччини та в Австрії, але зрозуміла всюди. У статті напишіть *Das **sollte verboten werden***.
 
 ## Es bleibt abzuwarten, es steht zu befürchten
 

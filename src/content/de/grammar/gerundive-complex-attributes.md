@@ -114,9 +114,9 @@ tags: [Gerundivum, modales Partizip, zu lösend, nicht zu unterschätzend, Links
 - ✗ *Das ist ein leicht zu lösen Problem.* → ✓ *Das ist ein leicht zu **lösendes** Problem.* / *Das ist ein leicht lösbares Problem.*
 - ✗ *Die gelöst zu werdende Aufgabe ist sehr komplex.* → ✓ *Die **zu lösende** Aufgabe ist sehr komplex.*
 - ✗ *Die zu anerkennenden Leistungen stehen im Zeugnis.* → ✓ *Die **anzuerkennenden** Leistungen stehen im Zeugnis.*
-- ✗ *Die zu helfenden Menschen warten seit Stunden.* → ✓ *Die Menschen, **denen geholfen werden muss**, warten seit Stunden.* / *Die Menschen, denen man helfen muss, warten seit Stunden.*
+- ✗ *Die zu helfenden Menschen warten seit Stunden.* → ✓ *Die Menschen, **denen geholfen werden muss**, warten seit Stunden.* / *Die Menschen, denen man helfen muss, warten seit Stunden.* / *Die Menschen, denen zu helfen ist, warten seit Stunden.*
 - ✗ *Das ist eine zu nicht unterschätzende Gefahr.* → ✓ *Das ist eine **nicht zu** unterschätzende Gefahr.*
 - ✗ *Wir sprechen über den bis Freitag zu prüfende Antrag.* → ✓ *Wir sprechen über den bis Freitag zu **prüfenden** Antrag.*
 - ✗ *Es gibt noch viele zu klärenden Fragen.* → ✓ *Es gibt noch viele zu **klärende** Fragen.*
-- ✗ *Das ist eine entscheidende für das Klima Frage.* → ✓ *Das ist eine **für das Klima entscheidende** Frage.*
+- ✗ *Das ist eine entscheidende für das Klima Frage.* → ✓ *Das ist eine **für das Klima entscheidende** Frage.* / *Das ist eine entscheidende Frage für das Klima.*
 - ✗ *Die durch dem Mieter zu tragenden Kosten sind hoch.* → ✓ *Die **vom** Mieter zu tragenden Kosten sind hoch.* / *Die von dem Mieter zu tragenden Kosten sind hoch.* / *Die durch den Mieter zu tragenden Kosten sind hoch.*

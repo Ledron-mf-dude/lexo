@@ -18,7 +18,7 @@ tags: [Konjunktiv II, beinahe, fast, böte, stünde, läge, ließe sich, nicht d
 
 Три речі, на яких помиляються:
 
-1. **Без *nicht*.** Українське «мало **не** запізнився» має «не», німецьке — ні. *Beinahe hätte ich den Zug **nicht** verpasst* означало б протилежне: «я мало не встиг», тобто потяг поїхав без мене.
+1. **Без *nicht*.** Українське «мало **не** запізнився» має «не», німецьке — ні. *Beinahe hätte ich den Zug **nicht** verpasst* означало б протилежне: «я майже встиг», тобто потяг усе-таки поїхав без мене.
 2. ***Hätte* чи *wäre*** — як у Perfekt: *ich **habe** vergessen* → *hätte vergessen*, *ich **bin** gefallen* → *wäre gefallen*.
 3. **Порядок**: *beinahe* на першому місці → одразу *hätte / wäre*.
 

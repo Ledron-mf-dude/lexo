@@ -6,7 +6,7 @@ aliases: [Szenisches Präsens, Historisches Präsens, Tempuswechsel, Майбу�
 tags: [Tempus, szenisches Präsens, historisches Präsens, Tempuswechsel, sollte, würde, Rückblende, часи в тексті, теперішній історичний, згодом]
 ---
 
-Усі німецькі часи ви вже знаєте. Тепер питання інше: який із них веде **цілий текст** і коли з нього можна зійти? Добрий текст має один основний час, а кожен перехід щось означає: крок назад, жива сцена, висновок, погляд уперед. *Er verließ 1912 seine Heimat. Er **sollte** nie zurückkehren.* — Він покинув батьківщину 1912 року. Повернутися йому вже **не судилося**. Українською частину цієї роботи виконує вид дієслова («писав» — «написав»), німецькою — лише час і прислівники.
+Усі німецькі часи ви вже знаєте. Тепер питання інше: який із них веде **цілий текст** і коли з нього можна зійти? Добрий текст має один основний час, а кожен перехід щось означає: крок назад, жива сцена, висновок, погляд уперед. *Er verließ 1912 seine Heimat. Er **sollte** nie zurückkehren.* — Він покинув батьківщину 1912 року. Повернутися йому вже **не судилося**. Українською частину цієї роботи виконує вид дієслова («писав» — «написав»), німецькою — здебільшого час і прислівники.
 
 ## Основний час: Präteritum розповіді й крок назад
 
@@ -100,4 +100,4 @@ tags: [Tempus, szenisches Präsens, historisches Präsens, Tempuswechsel, sollte
 - ✗ *Ich sitze ruhig im Zug, plötzlich jemand klopft ans Fenster.* → ✓ *Ich sitze ruhig im Zug, plötzlich **klopft jemand** ans Fenster.* / *Ich sitze ruhig im Zug, da **klopft** plötzlich **jemand** ans Fenster.*
 - ✗ *Als ich gestern nach Hause kam, schläft das Kind schon.* → ✓ *Als ich gestern nach Hause kam, **schlief** das Kind schon.* / *Als ich gestern nach Hause kam, **hat** das Kind schon **geschlafen**.*
 - ✗ *Sie hatte schon eingeschlafen, als ich anrief.* → ✓ *Sie **war** schon eingeschlafen, als ich anrief.*
-- ✗ *Als wir das Haus erreichten, der Regen hatte schon aufgehört.* → ✓ *Als wir das Haus erreichten, **hatte der Regen** schon aufgehört.*
+- ✗ *Als wir das Haus erreichten, der Regen hatte schon aufgehört.* → ✓ *Als wir das Haus erreichten, **hatte der Regen** schon aufgehört.* / *Der Regen hatte schon aufgehört, als wir das Haus erreichten.*

@@ -19,7 +19,7 @@ tags: [Schlagzeile, Überschrift, Pressesprache, Nachrichten, so der Sprecher, h
 
 Скорочений заголовок сам правильний, це його звичайна форма. Помилка з'являється, коли так пишуть у тексті замітки або повертають не те слово.
 
-Ще дві прикмети — довгі складні слова (*Tarifstreit, Verkehrsunfall, Haushaltsdebatte*) та іменники замість дієслів: *Weiterer Rückgang der Preise* = *Die Preise sind weiter gefallen*.
+Ще дві прикмети — довгі складні слова (*Tarifstreit* — суперечка про зарплати, *Verkehrsunfall* — ДТП, *Haushaltsdebatte* — дебати про бюджет) та іменники замість дієслів: *Weiterer Rückgang der Preise* = *Die Preise sind weiter gefallen*.
 
 ## Ist gestiegen чи wurde gesperrt: яке допоміжне повернути
 
@@ -41,7 +41,7 @@ Partizip II у заголовку може бути і Perfekt, і пасиво�
 
 Перше речення відповідає на питання *wer, was, wo, wann* і, якщо новина свіжа, часто стоїть у **Perfekt**. Далі розповідь переходить у **Präteritum**:
 
-*Die Polizei **hat** am Montag in Köln drei Männer **festgenommen**. Sie **versuchten**, in ein Geschäft einzubrechen. Eine Nachbarin **hörte** den Lärm und **rief** die Polizei.*
+*Die Polizei **hat** am Montag in Köln drei Männer **festgenommen**. Die Männer **versuchten** gerade, in ein Geschäft einzubrechen, als eine Nachbarin den Lärm **hörte** und den Notruf **wählte**.*
 
 Чітка межа тут не обов'язкова: багато заміток починаються одразу з Präteritum. Як узгодити часи в довшому тексті — у «Szenisches Präsens, er sollte nie zurückkehren: часи в тексті».
 
@@ -59,6 +59,7 @@ Partizip II у заголовку може бути і Perfekt, і пасиво�
 
 - *So* уже містить «каже», тому дієслова після нього немає: *so der Sprecher*. Якщо хочете дієслово, пишіть *sagte der Sprecher*. Зрідка трапляється вставка *so sagte er*; краще її не наслідувати.
 - *Nach Angaben* і *zufolge* — два різні способи, разом вони зайві.
+- Якщо іменник після *nach Angaben* стоїть без артикля, замість Genitiv беруть *von* + Dativ: *nach Angaben **von** Augenzeugen* — за словами очевидців.
 - *Heißt es* стоїть після цитати з дієсловом попереду. На початку речення буде *Aus dem Ministerium **heißt es**, …*
 
 Далі автор може не повторювати джерело: Konjunktiv I сам показує, що це й досі чужі слова. *Die Direktorin lobte das Team. Der Betrieb **sei** sicher, man **habe** alles geprüft.* Якби стояло *ist*, це була б уже думка журналіста. Відтінки довіри й сумніву — у «Behaupten, einräumen, angeblich: переказ із різною дистанцією».
@@ -87,7 +88,7 @@ Partizip II у заголовку може бути і Perfekt, і пасиво�
 - «Кількість **зросла**» — *Die Zahl **ist** gestiegen*: українське дієслово не підказує, що потрібне *sein*.
 - «Міст **перекрито**» — *Die Brücke **ist gesperrt*** (стан) або *Die Brücke **wurde gesperrt*** (подія): українська форма на *-но, -то* покриває обидва.
 - «**Як повідомляє** газета» — *wie die Zeitung **berichtet***: у німецькій дієслово в кінці.
-- «**За даними** поліції» — *nach Angaben **der** Polizei*: Genitiv, без *von* і без *zufolge*.
+- «**За даними** поліції» — *nach Angaben **der** Polizei*: з артиклем — Genitiv, і без *zufolge*.
 - «Берлін **вимагає**» — *Berlin **fordert***; а «Берлін і Париж» — уже *fordern*.
 
 ## Типові помилки
@@ -101,4 +102,4 @@ Partizip II у заголовку може бути і Perfekt, і пасиво�
 - ✗ *Berlin und Paris fordert strengere Regeln.* → ✓ *Berlin und Paris **fordern** strengere Regeln.*
 - ✗ *Wie berichtet die Zeitung, schließt das Kino im Mai.* → ✓ *Wie die Zeitung **berichtet**, schließt das Kino im Mai.*
 - ✗ *Die Stadt will die Gebühren zu erhöhen.* → ✓ *Die Stadt will die Gebühren **erhöhen**.*
-- ✗ *Der Plan sei fertig, es heißt aus dem Ministerium.* → ✓ *Der Plan sei fertig, **heißt es** aus dem Ministerium.* / *Aus dem Ministerium heißt es, der Plan sei fertig.*
+- ✗ *Der Plan sei fertig, es heißt aus dem Ministerium.* → ✓ *Der Plan sei fertig, **heißt es** aus dem Ministerium.* / *Der Plan sei fertig, so heißt es aus dem Ministerium.* / *Aus dem Ministerium heißt es, der Plan sei fertig.*

@@ -62,7 +62,7 @@ tags: [in Erwägung ziehen, in Betracht kommen, auf Ablehnung stoßen, Anerkennu
 | *Die Richterin **genießt** großes Vertrauen.* | *man vertraut ihr* — їй довіряють |
 | *Die Tiere **genießen** besonderen Schutz.* | *werden besonders geschützt* — їх охороняють |
 
-*Finden* підкреслює результат, *erfahren* — зміну, *genießen* — тривалий добрий стан. Тому *genießen* не поєднується з поганим. Інші способи передати пасив без *werden* зібрано окремо — див. «Das gehört verboten, es bleibt abzuwarten: пасивний зміст без werden».
+*Finden* підкреслює результат, *erfahren* — зміну, *genießen* — тривалий добрий стан. Тому *genießen* зазвичай поєднують із чимось добрим, а *einen zweifelhaften Ruf genießen* звучить іронічно. Інші способи передати пасив без *werden* зібрано окремо — див. «Das gehört verboten, es bleibt abzuwarten: пасивний зміст без werden».
 
 ## Erwägen чи in Erwägung ziehen: коли сполука краща
 
@@ -109,7 +109,7 @@ tags: [in Erwägung ziehen, in Betracht kommen, auf Ablehnung stoßen, Anerkennu
 
 ## Типові помилки
 
-- ✗ *Wir ziehen einen Umzug in Betrachtung.* → ✓ *Wir ziehen einen Umzug in **Betracht**.*
+- ✗ *Wir ziehen einen Umzug in Betrachtung.* → ✓ *Wir ziehen einen Umzug in **Betracht**.* / *Wir ziehen einen Umzug in Erwägung.*
 - ✗ *Der Streik hatte lange Wartezeiten zu Folge.* → ✓ *Der Streik hatte lange Wartezeiten **zur** Folge.*
 - ✗ *Man darf die Kosten nicht aus Acht lassen.* → ✓ *Man darf die Kosten nicht **außer** Acht lassen.*
 - ✗ *Der Plan stieß an heftige Kritik.* → ✓ *Der Plan stieß **auf** heftige Kritik.*

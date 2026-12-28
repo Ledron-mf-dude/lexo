@@ -103,7 +103,7 @@ tags: [Artikel, Nullartikel, generisch, abstrakte Nomen, die Gesellschaft, die N
 
 - ✗ *Soziale Medien verändern Gesellschaft sehr stark.* → ✓ *Soziale Medien verändern **die** Gesellschaft sehr stark.*
 - ✗ *Am Sonntag gehen wir gern in Natur spazieren.* → ✓ *Am Sonntag gehen wir gern in **der** Natur spazieren.*
-- ✗ *Für diesen Beruf braucht man eine Geduld.* → ✓ *Für diesen Beruf braucht man **Geduld**.* / *Für diesen Beruf braucht man **viel** Geduld.*
+- ✗ *Bitte haben Sie eine Geduld, die Ärztin kommt gleich.* → ✓ *Bitte haben Sie **Geduld**, die Ärztin kommt gleich.* / *Bitte haben Sie **etwas** Geduld, die Ärztin kommt gleich.* / *Bitte haben Sie **ein wenig** Geduld, die Ärztin kommt gleich.*
 - ✗ *Geduld meiner Eltern hat mir sehr geholfen.* → ✓ ***Die** Geduld meiner Eltern hat mir sehr geholfen.*
 - ✗ *Das Einkommen hängt oft von Bildung der Eltern ab.* → ✓ *Das Einkommen hängt oft von **der** Bildung der Eltern ab.*
 - ✗ *Ein Dinosaurier ist seit Millionen Jahren ausgestorben.* → ✓ ***Der** Dinosaurier ist seit Millionen Jahren ausgestorben.* / ***Dinosaurier sind** seit Millionen Jahren ausgestorben.* / ***Die** Dinosaurier **sind** seit Millionen Jahren ausgestorben.*

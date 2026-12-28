@@ -41,7 +41,7 @@ tags: [Mittelfeld, Satzadverb, leider, vermutlich, glücklicherweise, vernünfti
 
 Слово мовця — це **межа**. Ліворуч лишається те, про що вже йшлося, праворуч починається новина:
 
-- *Ich habe **das Paket** leider **einem falschen Nachbarn** gegeben.* — Пакунок (відомо, який) я, на жаль, віддав не тому сусідові (новина).
+- *Ich habe **das Paket** leider **einem Fremden** gegeben.* — Пакунок (відомо, який) я, на жаль, віддав незнайомцеві (новина).
 - *Tom hat **gestern** offenbar **einen alten Freund** getroffen.* — Учора Том, видно, зустрів давнього друга.
 
 Відтінки *anscheinend* і *scheinbar* — у «Scheinbar чи anscheinend», частки *doch, ja, wohl* — у «Частки doch, mal, ja, denn, eben, halt».
@@ -114,4 +114,4 @@ tags: [Mittelfeld, Satzadverb, leider, vermutlich, glücklicherweise, vernünfti
 - ✗ *Ich habe nicht das Buch gelesen, ich hatte einfach keine Zeit dafür.* → ✓ *Ich habe **das Buch nicht** gelesen, ich hatte einfach keine Zeit dafür.*
 - ✗ *Ich habe gehört, dass er leider hat keine Zeit.* → ✓ *Ich habe gehört, dass er leider keine Zeit **hat**.*
 - ✗ *Er hat vernünftigweise den Arzt gerufen.* → ✓ *Er hat **vernünftigerweise** den Arzt gerufen.*
-- ✗ *Das war eine glücklicherweise Lösung für alle.* → ✓ *Das war eine **glückliche** Lösung für alle.*
+- ✗ *Das war eine glücklicherweise Lösung für alle.* → ✓ *Das war eine **glückliche** Lösung für alle.* / *Das war **glücklicherweise eine** Lösung für alle.*

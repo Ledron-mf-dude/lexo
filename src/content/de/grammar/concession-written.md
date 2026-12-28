@@ -125,4 +125,4 @@ tags: [indes, gleichwohl, wenngleich, obschon, nichtsdestoweniger, nichtsdestotr
 - ✗ *Bei alle Kritik darf man die Erfolge nicht vergessen.* → ✓ *Bei **aller** Kritik darf man die Erfolge nicht vergessen.*
 - ✗ *Bei aller Respekt vor Ihrer Arbeit kann ich nicht zustimmen.* → ✓ *Bei **allem** Respekt vor Ihrer Arbeit kann ich nicht zustimmen.*
 - ✗ *Bei allen Vorteile des Plans bleiben einige Zweifel.* → ✓ *Bei allen **Vorteilen** des Plans bleiben einige Zweifel.*
-- ✗ *So klingt das auch überzeugend, es fehlen Beweise.* → ✓ *So **überzeugend** das auch **klingt**, es fehlen Beweise.*
+- ✗ *So das auch überzeugend klingt, es fehlen Beweise.* → ✓ *So **überzeugend** das auch klingt, es fehlen Beweise.*

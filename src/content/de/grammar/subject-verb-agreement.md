@@ -21,7 +21,7 @@ tags: [Kongruenz, Subjekt, Prädikat, Prozent, die Hälfte, eine Reihe von, eine
 
 ## Die USA sind, die Ferien beginnen: лише множина
 
-Деякі слова однини не мають або не вживають, тому дієслово завжди в множині: *die Eltern, die Leute, die Ferien, die Kosten, die Geschwister, die USA, die Niederlande, die Vereinten Nationen*.
+Деякі слова не мають однини або майже не вживаються в ній, тому дієслово завжди в множині: *die Eltern, die Leute, die Ferien, die Kosten, die Geschwister, die USA, die Niederlande, die Vereinten Nationen*.
 
 - *Die **USA haben** neue Regeln beschlossen.* — США ухвалили нові правила.
 - *Die **Ferien dauern** sechs Wochen.*
@@ -112,7 +112,7 @@ tags: [Kongruenz, Subjekt, Prädikat, Prozent, die Hälfte, eine Reihe von, eine
 - ✗ *Meine Familie sind am Sonntag bei uns.* → ✓ *Meine Familie **ist** am Sonntag bei uns.*
 - ✗ *Anna und Tom kommt heute später.* → ✓ *Anna und Tom **kommen** heute später.*
 - ✗ *Das ist meine Eltern.* → ✓ *Das **sind** meine Eltern.*
-- ✗ *Es ist noch drei Fragen offen.* → ✓ *Es **sind** noch drei Fragen offen.*
+- ✗ *Es ist noch drei Fragen offen.* → ✓ *Es **sind** noch drei Fragen offen.* / *Drei Fragen sind noch offen.*
 - ✗ *Nur ein Prozent der Milch sind verdorben.* → ✓ *Nur ein Prozent der Milch **ist** verdorben.*
 - ✗ *Die Zahl der Unfälle sind gestiegen.* → ✓ *Die Zahl der Unfälle **ist** gestiegen.*
 - ✗ *Du und ich hast dasselbe Ziel.* → ✓ *Du und ich **haben** dasselbe Ziel.* / *Du und ich, **wir haben** dasselbe Ziel.*

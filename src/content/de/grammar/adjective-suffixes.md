@@ -33,7 +33,7 @@ tags: [-sam, -haft, -mäßig, -bar, -lich, -isch, -ig, Wortbildung, kindisch, dr
 
 Перед *-lich*, *-ig*, а інколи й *-isch* голосний **часто** змінюється: *Tag → täglich, Macht → mächtig, Stadt → städtisch*. Але не завжди: *Sprache → sprachlich, Sonne → sonnig, Beruf → beruflich*. Правила, за яким це можна передбачити, немає, тому вчіть слово цілим.
 
-Після прикметника на *-isch* від назви людини чи риси часом чути **осуд**: *kindisch, neidisch* (заздрісний), *launisch* (примхливий). Проте *künstlerisch* чи *städtisch* цілком нейтральні.
+У прикметниках на *-isch* від назви людини чи риси часом чути **осуд**: *kindisch, neidisch* (заздрісний), *launisch* (примхливий). Проте *künstlerisch* чи *städtisch* цілком нейтральні.
 
 ## Kindlich чи kindisch, zeitlich чи zeitig
 
@@ -78,7 +78,7 @@ tags: [-sam, -haft, -mäßig, -bar, -lich, -isch, -ig, Wortbildung, kindisch, dr
 ## Un-, in-, il-, ir- чи nicht: заперечний префікс
 
 - **un-** — найчастіший, для німецьких і багатьох запозичених слів: *unklar, unwirksam, uninteressant*.
-- **in-** — лише для запозичених: *inkompetent, inaktiv*. Він пристосовується до наступного звука: перед *l* — **il-** (*illegal*), перед *r* — **ir-** (*irrelevant*), перед *m* і *p* — **im-** (*immobil*).
+- **in-** — лише для запозичених: *inkompetent, inaktiv*. Він пристосовується до наступного звука: перед *l* — **il-** (*illegal*), перед *r* — **ir-** (*irrelevant*), перед *m*, *p* і *b* — **im-** (*immobil*).
 - **nicht** — коли готового слова з префіксом немає або йдеться про просте заперечення: *nicht städtisch, nicht planmäßig*.
 
 *Un-* інколи не лише заперечує: *unheimlich* — моторошний, а не «не таємний».
@@ -113,4 +113,4 @@ tags: [-sam, -haft, -mäßig, -bar, -lich, -isch, -ig, Wortbildung, kindisch, dr
 - ✗ *Die beiden Termine passen zeitig nicht zusammen.* → ✓ *Die beiden Termine passen **zeitlich** nicht zusammen.*
 - ✗ *Im Januar war es furchtsam kalt.* → ✓ *Im Januar war es **furchtbar** kalt.*
 - ✗ *Schon als Kind zeigte sie großes künstliches Talent.* → ✓ *Schon als Kind zeigte sie großes **künstlerisches** Talent.*
-- ✗ *Der Verkauf dieser Waffen ist unlegal.* → ✓ *Der Verkauf dieser Waffen ist **illegal**.* / *Der Verkauf dieser Waffen ist **nicht legal**.*
+- ✗ *Der Verkauf dieser Waffen ist inlegal.* → ✓ *Der Verkauf dieser Waffen ist **illegal**.* / *Der Verkauf dieser Waffen ist **nicht legal**.*

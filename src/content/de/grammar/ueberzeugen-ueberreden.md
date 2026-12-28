@@ -63,8 +63,8 @@ tags: [überzeugen, überreden, überzeugt von, Überzeugung, überzeugend, пе
 ## Типові помилки
 
 - ✗ *Ich konnte meinem Chef nicht überzeugen.* → ✓ *Ich konnte **meinen** Chef nicht überzeugen.*
-- ✗ *Er hat mich von einer Reise nach Rom überredet.* → ✓ *Er hat mich **zu** einer Reise nach Rom überredet.*
+- ✗ *Er hat mich von einer Reise nach Rom überredet.* → ✓ *Er hat mich **zu** einer Reise nach Rom überredet.* / *Er hat mich von einer Reise nach Rom überzeugt.*
 - ✗ *Sie haben mich übergeredet mitzukommen.* → ✓ *Sie haben mich **überredet** mitzukommen.*
 - ✗ *Wir haben sie in unserer Idee überzeugt.* → ✓ *Wir haben sie **von** unserer Idee überzeugt.*
-- ✗ *Sie hat mich davon überredet, länger zu bleiben.* → ✓ *Sie hat mich **dazu** überredet, länger zu bleiben.* / *Sie hat mich überredet, länger zu bleiben.*
+- ✗ *Sie hat mich davon überredet, länger zu bleiben.* → ✓ *Sie hat mich **dazu** überredet, länger zu bleiben.* / *Sie hat mich überredet, länger zu bleiben.* / *Sie hat mich davon überzeugt, länger zu bleiben.*
 - ✗ *Das ist ein sehr überzeugtes Argument.* → ✓ *Das ist ein sehr **überzeugendes** Argument.*

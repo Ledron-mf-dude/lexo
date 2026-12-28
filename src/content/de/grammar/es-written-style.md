@@ -23,6 +23,8 @@ tags: [es gilt, es bedarf, es mangelt an, es liegt an, es liegt daran, es heißt
 - ***Es bedarf** weiter**er** Gespräche.* — Потрібні подальші переговори.
 - *Dem Verein **mangelt es an** jungen Mitglieder**n**.* — Клубові бракує молодих членів.
 
+Зрідка після *es bedarf* трапляється й Akkusativ (*es bedarf viel Geld*), але в тексті надійніший Genitiv.
+
 Після *es gilt* «треба» не ставте *dass*. Речення *Es gilt, dass …* існує, але означає інше: «діє правило, що…». У розмові замість *es gilt* кажуть *wir müssen*, а замість *es bedarf* — *man braucht*. Про дієслова з Genitiv — у «Відмінок без прийменника: mir peinlich, sich dessen bewusst».
 
 ## Es liegt an чи mir liegt an: причина й важливість
@@ -36,7 +38,7 @@ tags: [es gilt, es bedarf, es mangelt an, es liegt an, es liegt daran, es heißt
 
 Перед цілим реченням з'являється *daran*:
 
-- *Das **liegt daran, dass** zwei Kollegen krank sind.* — Це тому, що двоє колег хворі. Після *daran* стоїть *dass*, а не *weil*.
+- *Das **liegt daran, dass** zwei Kollegen krank sind.* — Це тому, що двоє колег хворі. Після *daran* на письмі стоїть *dass*; *daran, weil* чути лише в розмові.
 - ***Mir liegt daran, dass** alle zu Wort kommen.* — Мені важливо, щоб усі висловилися.
 
 *Es liegt an dir, ob …* має ще один відтінок: «від тебе залежить, чи…».
@@ -117,8 +119,8 @@ tags: [es gilt, es bedarf, es mangelt an, es liegt an, es liegt daran, es heißt
 - ✗ *Hinzu es kommt, dass die Miete steigt.* → ✓ *Hinzu **kommt**, dass die Miete steigt.* / *Es kommt hinzu, dass die Miete steigt.*
 - ✗ *Fest steht es, dass sich die Lage verbessert hat.* → ✓ *Fest **steht**, dass sich die Lage verbessert hat.* / *Es steht fest, dass sich die Lage verbessert hat.*
 - ✗ *Nun gilt es, die Ursachen klären.* → ✓ *Nun gilt es, die Ursachen **zu** klären.*
-- ✗ *Hier bedarf es einen neuen Ansatz.* → ✓ *Hier bedarf es **eines neuen Ansatzes**.*
+- ✗ *Hier bedarf es einem neuen Ansatz.* → ✓ *Hier bedarf es **eines neuen Ansatzes**.*
 - ✗ *In vielen Kliniken mangelt es in Fachkräften.* → ✓ *In vielen Kliniken mangelt es **an** Fachkräften.*
 - ✗ *Auf der Autobahn kam zu einem schweren Unfall.* → ✓ *Auf der Autobahn kam **es** zu einem schweren Unfall.*
-- ✗ *Das liegt daran, weil zwei Kollegen krank sind.* → ✓ *Das liegt daran, **dass** zwei Kollegen krank sind.*
+- ✗ *Das liegt daran, weil zwei Kollegen krank sind.* (розмовне) → ✓ *Das liegt daran, **dass** zwei Kollegen krank sind.*
 - ✗ *Mir liegt viel an deine Meinung.* → ✓ *Mir liegt viel an **deiner** Meinung.*

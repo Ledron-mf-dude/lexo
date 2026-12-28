@@ -33,7 +33,7 @@ tags: [selbst, sogar, gerade, ausgerechnet, lediglich, allein, insbesondere, ers
 
 ***Sogar*** завжди означає «навіть»: ***Sogar** die Kinder halfen mit.* Воно вільніше: у розмові трапляється й після слова. На письмі надійно ставити обидва перед словом. *Selbst wenn* — окремий сполучник, він в «Auch wenn, selbst wenn, dennoch, wie … auch: допуст».
 
-«**Навіть не**» — не *sogar nicht*, а ***nicht einmal***: *Er hat **nicht einmal** gegrüßt.* — Він навіть не привітався. У розмові — *nicht mal*.
+«**Навіть не**» — зазвичай ***nicht einmal***, а не дослівне *sogar nicht*: *Er hat **nicht einmal** gegrüßt.* — Він навіть не привітався. У розмові — *nicht mal*.
 
 ## Nur, lediglich, bloß, allein: лише
 
@@ -104,10 +104,10 @@ tags: [selbst, sogar, gerade, ausgerechnet, lediglich, allein, insbesondere, ers
 
 - ✗ *Sogar hat der strenge Chef gelacht.* → ✓ ***Sogar der strenge Chef** hat gelacht.* / *Selbst der strenge Chef hat gelacht.* / *Der strenge Chef hat sogar gelacht.*
 - ✗ *Ich habe mit sogar ihm gesprochen.* → ✓ *Ich habe **sogar mit** ihm gesprochen.* / *Sogar mit ihm habe ich gesprochen.* / *Ich habe selbst mit ihm gesprochen.*
-- ✗ *Er hat sich sogar nicht entschuldigt.* → ✓ *Er hat sich **nicht einmal** entschuldigt.* / *Er hat sich nicht mal entschuldigt.*
+- ✗ *Das Konto lässt sich mit einem nur Klick löschen.* → ✓ *Das Konto lässt sich mit **nur einem** Klick löschen.* / *Das Konto lässt sich mit einem einzigen Klick löschen.* / *Das Konto lässt sich nur mit einem Klick löschen.*
 - ✗ *Nicht sogar ein Stuhl war frei.* → ✓ ***Nicht einmal** ein Stuhl war frei.* / *Nicht mal ein Stuhl war frei.*
 - ✗ *Ausgerechnet heute der Aufzug ist kaputt.* → ✓ *Ausgerechnet heute **ist der Aufzug** kaputt.* / *Der Aufzug ist ausgerechnet heute kaputt.*
 - ✗ *Nur am Abend ich habe Zeit.* → ✓ *Nur am Abend **habe ich** Zeit.* / *Ich habe nur am Abend Zeit.*
 - ✗ *Er denkt immer an nur sich.* → ✓ *Er denkt immer **nur an** sich.*
-- ✗ *Das ist so einfach, Kinder selbst verstehen es sofort.* → ✓ *Das ist so einfach, **selbst Kinder** verstehen es sofort.* / *Das ist so einfach, sogar Kinder verstehen es sofort.*
+- ✗ *Das ist so einfach, selber Kinder verstehen es sofort.* → ✓ *Das ist so einfach, **selbst** Kinder verstehen es sofort.* / *Das ist so einfach, sogar Kinder verstehen es sofort.*
 - ✗ *Ich mag keinen Kaffee, und kalten recht erst nicht.* → ✓ *Ich mag keinen Kaffee, und kalten **erst recht** nicht.* / *Ich mag keinen Kaffee, und kalten schon gar nicht.*

@@ -114,7 +114,7 @@ tags: [durchaus, wohl kaum, gewissermaßen, sozusagen, allenfalls, bestenfalls, 
 
 - «Це **цілком** можливо» — *Das ist **durchaus** möglich*; «я **цілком** згоден» — *Ich bin **völlig** einverstanden*. Українське слово одне, німецьких два.
 - «**Навряд чи** він **не** прийде» і «навряд чи прийде» — різні думки; для другої досить *Er kommt **wohl kaum***.
-- «**Свого роду** договір» — *eine Art Vertrag*, без *von* і без закінчень.
+- «**Свого роду** договір» — *eine Art Vertrag*: іменник одразу після *Art*, без артикля. *Eine Art **von** Vertrag* теж можливе, але довше.
 - «**На мою думку**» — *meines Erachtens* або *meiner Meinung nach*, але не суміш обох.
 - «**Тобто**» — *das heißt*, «**так би мовити**» — *sozusagen*: не плутайте їх.
 
@@ -124,7 +124,7 @@ tags: [durchaus, wohl kaum, gewissermaßen, sozusagen, allenfalls, bestenfalls, 
 - ✗ *Die Zeit ist zu knapp, das wird wohl kaum nicht klappen.* → ✓ *Die Zeit ist zu knapp, das wird **wohl kaum** klappen.* / *Die Zeit ist zu knapp, das wird wohl nicht klappen.*
 - ✗ *Die Prüfung war ziemlich sehr schwer.* → ✓ *Die Prüfung war **ziemlich** schwer.* / *Die Prüfung war sehr schwer.*
 - ✗ *Lea ist Vegetarierin, sozusagen sie isst kein Fleisch.* → ✓ *Lea ist Vegetarierin, **das heißt**, sie isst kein Fleisch.*
-- ✗ *Das Dokument ist ein Art Vertrag.* → ✓ *Das Dokument ist **eine** Art Vertrag.*
+- ✗ *Das Dokument ist ein Art Vertrag.* → ✓ *Das Dokument ist **eine** Art Vertrag.* / *Das Dokument ist eine Art von Vertrag.*
 - ✗ *Im Großen und Ganze bin ich zufrieden.* → ✓ *Im Großen und **Ganzen** bin ich zufrieden.* / *Ich bin im Großen und Ganzen zufrieden.*
 - ✗ *In gewissen Hinsicht hat sie recht.* → ✓ *In **gewisser** Hinsicht hat sie recht.* / *Sie hat in gewisser Hinsicht recht.*
 - ✗ *Vermutlich die Kosten steigen weiter.* → ✓ *Vermutlich **steigen die Kosten** weiter.* / *Die Kosten steigen vermutlich weiter.*

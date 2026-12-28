@@ -19,7 +19,7 @@ tags: [Wissenschaftssprache, Hausarbeit, im Folgenden, nahelegen, hindeuten auf,
 | *lässt sich* + інфінітив | *Es **lässt sich feststellen**, dass die Zahl sinkt.* |
 | підмет — сама робота | ***Die vorliegende Arbeit** untersucht den Einfluss von Lärm.* |
 
-*Im Folgenden* («далі в тексті») займає перше місце, тому за ним одразу дієслово: *Im Folgenden **wird** …*
+*Im Folgenden* («далі в тексті») часто відкриває речення й займає перше місце, тому за ним одразу дієслово: *Im Folgenden **wird** …*
 
 Слово *ich* **не заборонене**. У багатьох галузях цілком прийнято *Ich gehe davon aus, dass …*, коли йдеться про ваше власне рішення чи припущення. Звичаї різняться, тож подивіться на вимоги кафедри. Небажане інше: особисті враження (*Ich finde das Thema spannend*) замість аргументу.
 
