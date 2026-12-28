@@ -88,3 +88,40 @@
 - **word-order-nicht-nachfeld-16:** у поясненні *schnell* названо прикметником (тут прислівник).
 - **modal-particles:** твердження в шарах, що *halt* раніше було південним, а *eben* більше пасує письму.
 - Розділи «Leicht verwechselt» німецького шару B1 написано наново: їх варто прочитати цілими.
+
+## B2: що показати носієві мови
+
+Подано як помилку, хоча в мовленні або в регіонах трапляється:
+
+- **modals-perfekt, konjunktiv-ii-past-modals:** *…, weil sie lange arbeiten müssen hat*, *… fragen sollen hätte* (порядок дієслів); Perfekt модальних названо частішим на півдні.
+- **passive-dative-bekommen:** стаття каже, що *bekommen* + *geholfen* не працює (*Ich bekomme geholfen* розмовне); *gekriegt* прийнято.
+- **concessive-connectors:** *Wie müde ich auch bin, mache ich weiter*, *Egal, was du sagst, komme ich mit* (інверсія після *wie / was … auch*) — помилка у вправах 1 і 10 та в парі, хоча сама стаття наводить *Wo er auch hinkommt, findet er Freunde*.
+- **indirect-speech-text:** *laut* + Konjunktiv I названо зайвим (вправа 11); *zufolge* перед іменником — помилка.
+- **indem-dadurch:** «той самий підмет в обох частинах» подано як тверде правило; *dadurch …, indem* — помилка.
+- **scheinbar-anscheinend:** *scheinbar* у значенні *anscheinend*.
+- **participle-phrases:** *Zu Hause angekommen, klingelte das Telefon* (різні підмети; вправа 10 спирається на це); *Auf den Bus wartend, …* названо книжним.
+- **conditions-sofern:** *Soviel wie ich weiß*.
+- **nominal-verbal-style:** *Wegen dass …*.
+- **genitive-prepositions-more:** *Aufgrund dem Streik*, *aufgrund Probleme*; *Dank des schweren Unfalls* хибне за змістом, а не за формою; *Mithilfe von einem Wörterbuch* прийнято, хоч і незграбне; пара *Gemäß der Vertrag* перевіряє слово, яке тема дає лише для розпізнавання.
+- **es-object:** *Ich finde wichtig, dass …* (позначено як розмовне), *Ich denke es, dass*, *Ich hoffe es, dass*, *Wir schaffen nicht, den Bericht … zu schreiben*.
+- **modal-particles-more:** *Frag einfach doch deinen Chef* (хибний лише порядок часток); наголошене *JA* у ствердному наказі (*Zieh dich JA warm an!*); у *Fahr ___ nicht so schnell* прийнято *ja, bloß, nur*.
+- **function-verb-phrases:** *unter Druck stellen*; **erfahren-herausfinden:** *sich erkundigen über*.
+- **apposition:** *als eine Ärztin arbeiten*; *mit einer Tasse grünem / heißem Tee*, *heißen Tees*; *am Montag, dem / den 3. Mai* (обидва прийнято).
+- **derselbe-der-gleiche:** суворе розрізнення «та сама річ / така сама» у трьох вправах; *vom gleichen Gleis* прийнято.
+
+Формулювання й відповіді, які варто перевірити:
+
+- **inseparable-prefixes, dual-prefixes:** *missverstehen*, *übergesetzt* із *haben*, *durchschauen*, *wider-*.
+- **noun-verb-phrases:** прийняті дублети *Entscheidung treffen / fällen*, *Antrag stellen / einreichen / abgeben*, *Maßnahmen treffen / ergreifen*; у статті приклад *eine große Rolle* не показує появи артикля.
+- **genitive-prepositions-more:** *vor / aus Freude*, *Interesse an / für*; діяч після іменника лише з *durch*.
+- **erfahren-herausfinden-21:** *Woher hast du das erfahren?* (природніше *Von wem / Wie …*).
+- **modals-past-assumptions-13:** пояснення каже, що *wollte* потребує інфінітива, хоча можливе й *wollte … gelaufen sein*.
+- **passive-dative-bekommen-14:** дистрактор *Der Kurs wird von vielen gewusst* дивний і за змістом.
+- **formal-informal:** *'n Kaffee* (у знахідному частіше *'nen*); *Ich verbleibe mit freundlichen Grüßen* (правильне, але старомодне).
+- **text-reference:** *Ersterer / Letzterer* без іменника з великої літери, а в назві теми з малої; «*dieser* вказує на останній іменник» — тенденція, не правило.
+- **word-order-emphasis:** *Ich wohne in Berlin erst seit einem Monat*, *Ihr habe ich es noch nicht gesagt*; у вправі 20 не прийнято *Warum hat sich gestern dein Bruder nicht gemeldet*.
+- **Порядок слів, якого не прийнято:** *Alles wirst du bis morgen vergessen haben* (futur-ii-23), *Viel zu teuer ist die Wohnung zudem* (text-connectors-23), *Aber das ist eine schöne Wohnung* (modal-particles-more-25: виключає лише підказка).
+- **anbieten-vorschlagen:** *einen Spaziergang anbieten* як хибний варіант лише з підказкою «підемо разом».
+- Ім'я Lea в давніших статтях A1–B1 передано то «Леа», то «Лея» (у B2 всюди «Лея»).
+- Розділи «Leicht verwechselt» німецького шару B2 написано наново, з новими короткими прикладами: їх варто прочитати цілими. Нові німецькі приклади є й у розділах пасток англійського та іспанського шарів.
+- Тексти B2: факти в *warum-stadtvoegel-lauter-singen* (солов'ї Берліна, синиці, Сан-Франциско 2020) записано з пам'яті; дослідження в *papier-oder-bildschirm* і місто Lindenau вигадані.

@@ -121,3 +121,45 @@
 - **una-libreria-con-cien-duenos:** *Las paredes fueron pintadas por los alumnos* — навмисний газетний стиль.
 - Тест рівня: **past-tenses-narration-7** (*eran las once y ___ mucho frío*, неправильний варіант *hizo*).
 - Розділи «Fácil de confundir» іспанського шару B1 написано наново: їх варто прочитати цілими.
+
+## B2: що показати носієві мови
+
+Подано як помилку, хоча в мовленні або в Америці трапляється:
+
+- **si-past-unreal:** *si habría sabido* (стаття згадує північ Іспанії).
+- **articles-extended:** *este agua*, *mucho hambre*; *una aula* лише згадано як терпиме.
+- **ser-estar-idioms:** *estoy todo oídos* (словникове *ser todo oídos*); *estar parado* «без роботи» (частіше *en paro*), *es muy parado* розмовне; *estar consciente de* лише згадано як американське.
+- **sino-si-no:** *No llamó, sino escribió* без *que*.
+- **cause-consequence-subjuntivo:** indicativo після *no porque* на початку, *no es que*, *de ahí que* (вправи 1, 2, 3, 11 і три пари).
+- **subjuntivo-mood-change, reported-speech-extended:** *el hecho que*, *se quejó que*, *insisto que* без прийменника; *Avísale de que venga antes* (чи доречне *de* при проханні).
+- **passive-impersonal-extended:** *se detuvieron a los ladrones*; *se le / se la considera*.
+- **pronouns-extended:** laísmo (*la dije*), *le* для жінки й для речі; присвійний займенник при частинах тіла (*lavaros vuestras manos*, *se rompió su pierna*; *Me lavé mis manos* позначено як латиноамериканське); *Se beben leche*.
+- **periphrases-participle:** *llevo leído cien páginas* без узгодження; *tengo ido*.
+- **probar-intentar:** *El libro se trata de…*.
+- **quantities-extended:** *onceavo piso* (тепер лише згадано в статті); узгодження після *la mayoría de…* і *más de uno*.
+- **emphasis-cleft:** *Es con Ana quien quiero hablar* як помилка, *Es Ana con quien quiero hablar* як прийняте виправлення; *Fue ayer que la vi* лише в тексті статті як американське.
+- **word-order:** *El libro que lo escribió mi padre*; *Dinero no lo tengo* (хибний варіант у вправі 11); прийнято *No la he visto esta película*.
+- **connectors-formal:** кома після звертання в листі (норма RAE: двокрапка); *Le agradecería que me envíe* не прийнято.
+- **american-spanish:** *Ustedes sois* позначено як регіональне (Андалусія); *vos tenéis* лише як хибний варіант у запитанні про Аргентину; у вправі 9 перуанець каже *Hoy desayuné tarde* (безпечніше Мексика чи Аргентина).
+- **subjuntivo-sequence:** *Me gustaría que vengas* лише згадано як американське.
+
+Формулювання й відповіді, які варто перевірити:
+
+- **Форми на -se:** там, де потрібне *hubiera*, вправи приймають і *hubiese*; у виправленнях помилок подано лише *-ra*.
+- **pluscuamperfecto-subjuntivo, condicional-compuesto:** *hubiera* замість *habría* в головній частині прийнято; після почуттів у минулому *Me alegré de que vinieras* названо теж правильним.
+- **si-past-unreal:** у *Si no lo ___ (ser), ayer habría hablado…* прийнято лише *fuera / fuese*.
+- **conditional-connectors:** *De saber que venías, habría comprado…*, *En caso de que no encontraras…, llámame*, *Me voy como no te calles* (усе прийнято).
+- **como-si:** *como si* + indicativo (*Pues como si no comes en una semana*) лише для розпізнавання; *¡Ni que fuera…!*.
+- **wishes:** для вже складеного іспиту прийнято *haya aprobado, apruebe, aprobara, aprobase*.
+- **concessive-clauses:** *Por más caro que sea* поруч із *por muy caro*; *A pesar de que no lo merezcas*.
+- **time-clauses-extended:** *hasta que no llegues* як необов'язкове й правильне; у вправі 18 прийнято *hube salido*.
+- **change-verbs-extended:** *enfermé* (Іспанія) і *me enfermé* (Америка), обидва прийнято; *Me quedé loco con el precio*.
+- **periphrases-gerund:** *vete preparando / ve preparando*, *ha venido contando / viene contando*; **periphrases-infinitive:** *echar a* лише з рухом.
+- **prepositions-extended:** *por más de dos horas* поруч із *durante*; *Espérame, vuelvo en una hora* як виправлення.
+- **infinitive-extended:** *vi cómo cruzaba*.
+- **accent-rules:** *sólo*, *éste* названо «ще трапляється, не груба помилка»; *guion* без наголосу.
+- **word-formation:** приймається лише *exmarido*.
+- **augmentatives:** відтінки *amigotes*, *grandote*, *flacucho*.
+- **conversation-markers:** *en plan*, *tío* як розмовні й іспанські; порядок *Salir es que no me apetece* (вправа 22).
+- Розділи «Fácil de confundir» іспанського шару B2 написано наново: їх варто прочитати цілими. Нові короткі іспанські приклади є й у розділах пасток англійського та німецького шарів.
+- Тексти B2: факти в *a-que-huele-la-lluvia* (петрикор, 1964; зйомка 2015 року; геосмін) записано з пам'яті; дослідження в *hablar-con-un-desconocido* вигадане (це сказано в описі).
