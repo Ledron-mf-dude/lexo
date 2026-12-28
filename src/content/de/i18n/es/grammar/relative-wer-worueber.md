@@ -14,7 +14,7 @@ tags: [wer, wen, wem, der, worüber, womit, worauf, weshalb, woraufhin, quien, e
 | Primera parte | Segunda parte | En español |
 | --- | --- | --- |
 | ***Wer** zu spät kommt,* | *(**der**) muss warten.* | Quien llega tarde tiene que esperar. |
-| ***Wen** das interessiert,* | ***der** kann mich fragen.* | A quien le interese, que me pregunte. |
+| ***Wen** das interessiert,* | ***der** kann mich fragen.* | A quien le interese puede preguntarme. |
 | ***Wem** das nicht gefällt,* | ***der** soll es sagen.* | A quien no le guste, que lo diga. |
 | ***Wer** oft lügt,* | ***dem** glaubt man nicht.* | A quien miente a menudo no se le cree. |
 
