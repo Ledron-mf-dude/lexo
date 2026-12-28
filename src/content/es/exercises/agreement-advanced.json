@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "agreement-advanced-1",
+      "type": "choice",
+      "q": "El año pasado ___ muchas quejas por el ruido.",
+      "options": [
+        "hubo",
+        "hubieron",
+        "hubimos",
+        "han habido"
+      ],
+      "answer": 0,
+      "why": "Безособове *haber* не має підмета, тож завжди однина: *hubo quejas*. *Hubieron* і *han habido* узгоджують його з додатком *quejas* — це помилка."
+    },
+    {
+      "id": "agreement-advanced-2",
+      "type": "choice",
+      "q": "___ haber problemas con el pago, así que guarda el recibo.",
+      "options": [
+        "Pueden",
+        "Puede",
+        "Podrían",
+        "Podemos"
+      ],
+      "answer": 1,
+      "why": "Однина безособового *haber* переходить на допоміжне дієслово: *puede haber problemas*. *Pueden* і *podrían* помилково узгоджені з *problemas*."
+    },
+    {
+      "id": "agreement-advanced-3",
+      "type": "choice",
+      "q": "Mañana ___ dos reuniones importantes.",
+      "options": [
+        "habrán",
+        "habrían",
+        "habrá",
+        "están"
+      ],
+      "answer": 2,
+      "why": "«Буде дві наради» — *habrá*, однина за будь-якої кількості. *Habrán* можливе лише як допоміжне (*habrán llegado*), а *estar* не вводить нового."
+    },
+    {
+      "id": "agreement-advanced-4",
+      "type": "choice",
+      "q": "El problema ___ los precios de la vivienda.",
+      "options": [
+        "es",
+        "está",
+        "están",
+        "son"
+      ],
+      "answer": 3,
+      "why": "Між одниною *el problema* й множиною *los precios* дієслово *ser* бере множину: *son*. *Estar* не прирівнює одне до одного."
+    },
+    {
+      "id": "agreement-advanced-5",
+      "type": "choice",
+      "q": "Ni él ni yo ___ la verdad.",
+      "options": [
+        "sabíamos",
+        "sabían",
+        "sabíais",
+        "sabías"
+      ],
+      "answer": 0,
+      "why": "Серед підметів є *yo*, тож разом це «ми»: *sabíamos*. *Sabían* підійшло б до *ni él ni ella*."
+    },
+    {
+      "id": "agreement-advanced-6",
+      "type": "choice",
+      "q": "___ dos años que no la veía.",
+      "options": [
+        "Hacían",
+        "Hacía",
+        "Habían",
+        "Hacíamos"
+      ],
+      "answer": 1,
+      "why": "*Hacer* про час безособове, завжди однина: *hacía dos años*. *Dos años* — не підмет, тому *hacían* — помилка."
+    },
+    {
+      "id": "agreement-advanced-7",
+      "type": "choice",
+      "q": "Más de uno ___ del servicio.",
+      "options": [
+        "se han quejado",
+        "nos hemos quejado",
+        "se ha quejado",
+        "os habéis quejado"
+      ],
+      "answer": 2,
+      "why": "За змістом скаржилися багато хто, але граматично підмет — *uno*, тому однина: *se ha quejado*."
+    },
+    {
+      "id": "agreement-advanced-8",
+      "type": "choice",
+      "q": "La gente de este pueblo ___ muy amable.",
+      "options": [
+        "son",
+        "están",
+        "sois",
+        "es"
+      ],
+      "answer": 3,
+      "why": "*La gente* — однина жіночого роду, хоч українське «люди» — множина. Тому *es amable*."
+    },
+    {
+      "id": "agreement-advanced-9",
+      "type": "choice",
+      "q": "Se compró dos camisas ___.",
+      "options": [
+        "azul oscuro",
+        "azules oscuro",
+        "azul oscuras",
+        "azul oscuros"
+      ],
+      "answer": 0,
+      "why": "Назва кольору з двох слів не змінюється: *camisas azul oscuro*. Узгоджувати лише одне з двох слів не можна."
+    },
+    {
+      "id": "agreement-advanced-10",
+      "type": "choice",
+      "q": "Soy de los que ___ que leer un poco cada día ayuda mucho.",
+      "options": [
+        "piensas",
+        "piensan",
+        "pensar",
+        "pensando"
+      ],
+      "answer": 1,
+      "why": "Підмет — *los que*, «ті, хто», тому множина: *piensan*. *Piensas* — «ти», а інфінітив чи gerundio не можуть бути присудком."
+    },
+    {
+      "id": "agreement-advanced-11",
+      "type": "choice",
+      "q": "У Мадриді: «Tú y Ana ___ la respuesta, ¿no?»",
+      "options": [
+        "sabes",
+        "sabe",
+        "sabéis",
+        "sabemos"
+      ],
+      "answer": 2,
+      "why": "«Ти й Ана» — разом «ви», в Іспанії *vosotros*: *sabéis*. *Sabemos* потребувало б *yo* серед підметів."
+    },
+    {
+      "id": "agreement-advanced-12",
+      "type": "choice",
+      "q": "Me ___ que mis vecinos hagan ruido por la noche.",
+      "options": [
+        "molestan",
+        "molestas",
+        "molestamos",
+        "molesta"
+      ],
+      "answer": 3,
+      "why": "Підмет — ціле речення з *que*, тому однина: *me molesta que*. Множина *vecinos* узгоджена лише з *hagan*."
+    },
+    {
+      "id": "agreement-advanced-13",
+      "type": "choice",
+      "q": "Cuando abrimos la tienda, al principio todo ___ quejas.",
+      "options": [
+        "eran",
+        "estaban",
+        "son",
+        "hay"
+      ],
+      "answer": 0,
+      "why": "*Todo* в однині, *quejas* у множині — *ser* бере множину: *todo eran quejas*. Розповідь про минуле не дозволяє *son* чи *hay*."
+    },
+    {
+      "id": "agreement-advanced-14",
+      "type": "choice",
+      "q": "El agua de la piscina estaba muy ___.",
+      "options": [
+        "frío",
+        "fría",
+        "frías",
+        "fríos"
+      ],
+      "answer": 1,
+      "why": "*Agua* — жіночого роду; *el* замість *la* стоїть лише заради вимови. Тому *fría*."
+    },
+    {
+      "id": "agreement-advanced-15",
+      "type": "choice",
+      "q": "Яке речення відповідає нормі?",
+      "options": [
+        "Van a haber muchos cambios.",
+        "Van haber muchos cambios.",
+        "Va a haber muchos cambios.",
+        "Va haber muchos cambios."
+      ],
+      "answer": 2,
+      "why": "*Haber* «бути» безособове, тож і *ir a* стоїть в однині: *va a haber*. Прийменник *a* зникає лише на слух, на письмі він потрібен."
+    },
+    {
+      "id": "agreement-advanced-16",
+      "type": "fill",
+      "q": "En la reunión de ayer solo ___ (haber) diez personas.",
+      "answer": [
+        "había",
+        "hubo"
+      ],
+      "hint": "(минулий час, одне слово)",
+      "why": "Безособове *haber* — завжди однина: *había* (скільки було на той момент) або *hubo* (скільки було загалом), але не *habían* чи *hubieron*."
+    },
+    {
+      "id": "agreement-advanced-17",
+      "type": "fill",
+      "q": "Nos ___ (gustar) nadar y correr por la playa.",
+      "answer": [
+        "gusta"
+      ],
+      "hint": "(presente)",
+      "why": "Підмет — два інфінітиви, а вони разом дають однину: *nos gusta nadar y correr*. *Gustan* буває з іменниками в множині."
+    },
+    {
+      "id": "agreement-advanced-18",
+      "type": "fill",
+      "q": "Comer bien y dormir ocho horas ___ (ser) importante para la salud.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(presente)",
+      "why": "Кілька інфінітивів як підмет — однина: *es importante*. Підказує й прикметник в однині."
+    },
+    {
+      "id": "agreement-advanced-19",
+      "type": "fill",
+      "q": "Ayer, mientras llovía, la gente ___ (correr) hacia el metro.",
+      "answer": [
+        "corría"
+      ],
+      "hint": "(imperfecto)",
+      "why": "*La gente* — однина: *corría*, а не *corrían*, хоч бігло багато людей."
+    },
+    {
+      "id": "agreement-advanced-20",
+      "type": "fill",
+      "q": "No me lo creo: ___ (tener) que haber otras soluciones.",
+      "answer": [
+        "tiene"
+      ],
+      "hint": "(presente)",
+      "why": "Перед безособовим *haber* допоміжне *tener que* теж в однині: *tiene que haber soluciones*."
+    },
+    {
+      "id": "agreement-advanced-21",
+      "type": "fill",
+      "q": "Ni Pablo ni yo ___ (tener) coche.",
+      "answer": [
+        "tenemos"
+      ],
+      "hint": "(presente)",
+      "why": "Серед підметів є *yo*, отже, «ми»: *tenemos*. Заперечення *ni… ni* стоїть перед дієсловом, тож *no* не потрібне."
+    },
+    {
+      "id": "agreement-advanced-22",
+      "type": "fill",
+      "q": "Mi mayor preocupación ___ (ser) mis hijos.",
+      "answer": [
+        "son"
+      ],
+      "hint": "(presente)",
+      "why": "Однина *preocupación* і множина *mis hijos*: *ser* узгоджується з множиною — *son*."
+    },
+    {
+      "id": "agreement-advanced-23",
+      "type": "order",
+      "words": [
+        "Va",
+        "a",
+        "haber",
+        "cambios",
+        "en",
+        "el",
+        "horario"
+      ],
+      "answer": [
+        "Va a haber cambios en el horario",
+        "En el horario va a haber cambios"
+      ],
+      "hint": "У розкладі будуть зміни.",
+      "why": "*Va*, а не *van*: *haber* безособове, а *cambios* — додаток."
+    },
+    {
+      "id": "agreement-advanced-24",
+      "type": "order",
+      "words": [
+        "Hacía",
+        "muchos",
+        "años",
+        "que",
+        "no",
+        "llovía",
+        "tanto"
+      ],
+      "answer": [
+        "Hacía muchos años que no llovía tanto"
+      ],
+      "hint": "Багато років не було таких дощів.",
+      "why": "*Hacía… que* — однина попри *muchos años*. Далі imperfecto із запереченням."
+    },
+    {
+      "id": "agreement-advanced-25",
+      "type": "order",
+      "words": [
+        "El",
+        "problema",
+        "son",
+        "los",
+        "vecinos",
+        "de",
+        "arriba"
+      ],
+      "answer": [
+        "El problema son los vecinos de arriba",
+        "Los vecinos de arriba son el problema"
+      ],
+      "hint": "Проблема — сусіди згори.",
+      "why": "*Ser* бере множину від *los vecinos*, хоч би де вони стояли."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "questions": [
+    {
+      "id": "administrative-language-1",
+      "type": "choice",
+      "q": "Le ruego que me ___ el certificado lo antes posible.",
+      "options": [
+        "envíe",
+        "envía",
+        "enviará",
+        "enviar"
+      ],
+      "answer": 0,
+      "why": "Після *ruego que* — subjuntivo, бо це прохання: *envíe*. *Envía* і *enviará* — indicativo, а інфінітив не стоїть після *que*."
+    },
+    {
+      "id": "administrative-language-2",
+      "type": "choice",
+      "q": "El abajo firmante, Carlos Ruiz, ___ la devolución de la fianza (застави).",
+      "options": [
+        "solicitas",
+        "solicita",
+        "solicitan",
+        "solicitad"
+      ],
+      "answer": 1,
+      "why": "*El abajo firmante* — «той, хто підписався нижче»: автор пише про себе в третій особі однини, тому *solicita*."
+    },
+    {
+      "id": "administrative-language-3",
+      "type": "choice",
+      "q": "En todo el edificio queda ___ fumar.",
+      "options": [
+        "prohibida",
+        "prohibidos",
+        "prohibido",
+        "prohibiendo"
+      ],
+      "answer": 2,
+      "why": "Заборонено дію, виражену інфінітивом (*fumar*), тому чоловічий рід однини: *queda prohibido*. *Prohibida* пасує до іменника: *queda prohibida la entrada*."
+    },
+    {
+      "id": "administrative-language-4",
+      "type": "choice",
+      "q": "Quedan ___ las visitas después de las ocho.",
+      "options": [
+        "prohibido",
+        "prohibida",
+        "prohibidos",
+        "prohibidas"
+      ],
+      "answer": 3,
+      "why": "*Prohibido* узгоджується з *las visitas*: жіночий рід, множина. Незмінним воно буває лише перед інфінітивом."
+    },
+    {
+      "id": "administrative-language-5",
+      "type": "choice",
+      "q": "У правилах написано: «Quien infringiere esta norma será multado». Як сказати це сьогодні?",
+      "options": [
+        "Quien infrinja esta norma será multado.",
+        "Quien infringió esta norma será multado.",
+        "Quien infringía esta norma será multado.",
+        "Nadie infringe esta norma sin permiso."
+      ],
+      "answer": 0,
+      "why": "*Infringiere* — futuro de subjuntivo: хтось колись може порушити. Сьогодні тут presente de subjuntivo: *quien infrinja*. *Infringió* й *infringía* говорять про те, що вже було."
+    },
+    {
+      "id": "administrative-language-6",
+      "type": "choice",
+      "q": "У договорі: «El inquilino (орендар) pagará los gastos, si los hubiere». Що означає si los hubiere?",
+      "options": [
+        "aunque no los haya",
+        "si los hay",
+        "porque los hay",
+        "cuando los había"
+      ],
+      "answer": 1,
+      "why": "*Hubiere* — futuro de subjuntivo від *haber*: «якщо вони будуть». Після *si* сьогодні кажуть звичайним indicativo: *si los hay*."
+    },
+    {
+      "id": "administrative-language-7",
+      "type": "choice",
+      "q": "Що радить прислів'я «Donde fueres, haz lo que vieres»?",
+      "options": [
+        "Не їдьте туди, де вас не чекають.",
+        "Завжди робіть по-своєму.",
+        "Живіть за звичаями того місця, куди приїхали.",
+        "Перед дорогою дивіться на карту."
+      ],
+      "answer": 2,
+      "why": "*Fueres* і *vieres* — futuro de subjuntivo від *ir* і *ver*: «куди підеш, роби те, що побачиш». Тобто поводьтеся, як місцеві."
+    },
+    {
+      "id": "administrative-language-8",
+      "type": "choice",
+      "q": "Як просто сказати «Se procederá al cierre de la oficina el viernes»?",
+      "options": [
+        "La oficina se cerró el viernes.",
+        "La oficina podría cerrarse el viernes.",
+        "La oficina ya se ha cerrado.",
+        "La oficina se cerrará el viernes."
+      ],
+      "answer": 3,
+      "why": "*Se procederá al cierre* — це просто майбутнє «зачинять»: *se cerrará*. Іменник *cierre* знову став дієсловом; минулий час і здогад *podría* змінили б зміст."
+    },
+    {
+      "id": "administrative-language-9",
+      "type": "choice",
+      "q": "___ lo dispuesto en el artículo 5, el plazo es de diez días.",
+      "options": [
+        "Conforme a",
+        "De acuerdo",
+        "En virtud",
+        "A tenor"
+      ],
+      "answer": 0,
+      "why": "«Згідно з» — *conforme a*. Інші вислови обірвано: *de acuerdo con*, *en virtud de*, *a tenor de* без прийменника не працюють."
+    },
+    {
+      "id": "administrative-language-10",
+      "type": "choice",
+      "q": "«El cliente podrá anular la reserva, sin perjuicio de su derecho a presentar una queja». Що з правом на скаргу?",
+      "options": [
+        "Клієнт його втрачає.",
+        "Воно зберігається.",
+        "Скарга стає обов'язковою.",
+        "Скарга зашкодить клієнтові."
+      ],
+      "answer": 1,
+      "why": "*Sin perjuicio de* — «не обмежуючи»: скасування не забирає права поскаржитися. Дослівне «без шкоди» стосується права, а не клієнта."
+    },
+    {
+      "id": "administrative-language-11",
+      "type": "choice",
+      "q": "Si ___ plazas libres, se publicará una nueva lista.",
+      "options": [
+        "queden",
+        "quedarán",
+        "quedan",
+        "quedarían"
+      ],
+      "answer": 2,
+      "why": "Реальна умова: після *si* — presente de indicativo, *quedan*. Ні *queden*, ні futuro чи condicional після такого *si* не вживають, хоч українською тут майбутній час."
+    },
+    {
+      "id": "administrative-language-12",
+      "type": "choice",
+      "q": "Procédase ___ cierre de la sala a las diez.",
+      "options": [
+        "el",
+        "del",
+        "por el",
+        "al"
+      ],
+      "answer": 3,
+      "why": "*Proceder a* + *el cierre* = *al cierre*: «приступити до закриття». Без прийменника *a* цей офіційний наказ не будують."
+    },
+    {
+      "id": "administrative-language-13",
+      "type": "choice",
+      "q": "___ la presente les comunico mi decisión de dejar el piso.",
+      "options": [
+        "Por",
+        "De",
+        "Sobre",
+        "Hacia"
+      ],
+      "answer": 0,
+      "why": "*Por la presente* — «цим листом»: мається на увазі *la presente carta*. Сталу формулу вживають саме з *por*."
+    },
+    {
+      "id": "administrative-language-14",
+      "type": "choice",
+      "q": "Le envío ___ las facturas del mes de mayo.",
+      "options": [
+        "adjuntos",
+        "adjuntas",
+        "adjunta",
+        "adjuntados"
+      ],
+      "answer": 1,
+      "why": "Після дієслова *envío* прикметник узгоджується з *las facturas*: *adjuntas*. *Adjuntos* — чоловічий рід, *adjunta* — однина."
+    },
+    {
+      "id": "administrative-language-15",
+      "type": "fill",
+      "q": "Se ruega a los viajeros que ___ (permanecer) sentados.",
+      "answer": [
+        "permanezcan"
+      ],
+      "why": "Прохання *se ruega que* вимагає subjuntivo; виконавці — *los viajeros*, тому множина: *permanezcan*."
+    },
+    {
+      "id": "administrative-language-16",
+      "type": "fill",
+      "q": "___ virtud del contrato, el alquiler se paga el día uno.",
+      "answer": [
+        "En"
+      ],
+      "hint": "(прийменник)",
+      "why": "«На підставі» — *en virtud de*. Українське «на» тут не *sobre*, а *en*."
+    },
+    {
+      "id": "administrative-language-17",
+      "type": "fill",
+      "q": "A tenor ___ lo dispuesto en la ley, la ayuda se pagará en mayo.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Згідно зі змістом закону» — *a tenor de*. Пастка — поставити *a* за зразком *conforme a*."
+    },
+    {
+      "id": "administrative-language-18",
+      "type": "fill",
+      "q": "Señora García, le ruego que ___ (firmar) las dos copias.",
+      "answer": [
+        "firme"
+      ],
+      "hint": "(usted)",
+      "why": "Після *le ruego que* — presente de subjuntivo; звертання на *usted*, тому третя особа: *firme*."
+    },
+    {
+      "id": "administrative-language-19",
+      "type": "fill",
+      "q": "Solicito que se me ___ (devolver) el importe (суму) de la entrada.",
+      "answer": [
+        "devuelva"
+      ],
+      "why": "*Solicito que* — прохання, тому subjuntivo. *Devolver* змінює *o* на *ue*: *se me devuelva el importe*."
+    },
+    {
+      "id": "administrative-language-20",
+      "type": "fill",
+      "q": "Офіційно: «Se procederá al pago del premio». Просто: «Se ___ (pagar) el premio».",
+      "answer": [
+        "pagará"
+      ],
+      "why": "Futuro *se procederá* переходить на справжнє дієслово: *se pagará*. Зміст той самий, а речення коротше."
+    },
+    {
+      "id": "administrative-language-21",
+      "type": "fill",
+      "q": "У законі: «sea cual fuere el motivo». Сьогодні: «sea cual ___ (ser) el motivo».",
+      "answer": [
+        "sea"
+      ],
+      "hint": "(presente de subjuntivo)",
+      "why": "Застарілий futuro de subjuntivo *fuere* сьогодні замінює presente de subjuntivo: *sea cual sea el motivo* — «хоч яка б була причина»."
+    },
+    {
+      "id": "administrative-language-22",
+      "type": "order",
+      "words": [
+        "Se",
+        "ruega",
+        "no",
+        "fumar",
+        "en",
+        "la",
+        "sala"
+      ],
+      "answer": [
+        "Se ruega no fumar en la sala",
+        "En la sala se ruega no fumar"
+      ],
+      "hint": "Просимо не курити в залі.",
+      "why": "*Se ruega* + інфінітив — безособове прохання з оголошень. Заперечення *no* стоїть перед інфінітивом."
+    },
+    {
+      "id": "administrative-language-23",
+      "type": "order",
+      "words": [
+        "Queda",
+        "prohibida",
+        "la",
+        "entrada",
+        "a",
+        "menores"
+      ],
+      "answer": [
+        "Queda prohibida la entrada a menores",
+        "La entrada a menores queda prohibida",
+        "La entrada queda prohibida a menores",
+        "Queda prohibida a menores la entrada"
+      ],
+      "hint": "Вхід неповнолітнім заборонено.",
+      "why": "*Prohibida* узгоджується з *la entrada*. В оголошеннях присудок зазвичай стоїть перед підметом."
+    },
+    {
+      "id": "administrative-language-24",
+      "type": "order",
+      "words": [
+        "Le",
+        "ruego",
+        "que",
+        "me",
+        "devuelva",
+        "el",
+        "dinero"
+      ],
+      "answer": [
+        "Le ruego que me devuelva el dinero"
+      ],
+      "hint": "Прошу Вас повернути мені гроші.",
+      "why": "*Le ruego que* + subjuntivo *devuelva*: українському інфінітиву «повернути» відповідає ціле речення з *que*."
+    }
+  ]
+}

@@ -12,9 +12,9 @@ tags: [el abajo firmante, solicita, expone, procédase, a tenor de, en virtud de
 
 Заява (*la instancia, la solicitud*) має дві частини: що сталося і чого ви просите. Автор пише про себе **в третій особі**:
 
-> *Olena Koval, con domicilio en Valencia,*
-> ***EXPONE:** Que el día 3 de mayo pagó dos veces la misma factura.*
-> ***SOLICITA:** Que se le **devuelva** el importe (суму) en el plazo de diez días.*
+- *Olena Koval, con domicilio en Valencia,*
+- ***EXPONE:** que el día 3 de mayo pagó dos veces la misma factura;*
+- ***SOLICITA:** que se le **devuelva** el importe (суму) en el plazo de diez días.*
 
 - **el abajo firmante, la abajo firmante** — «той, хто підписався нижче», тобто автор: *La abajo firmante **solicita**…*
 - **por la presente** — «цим листом»: *Por la presente les **comunico** mi decisión de dejar el piso.*

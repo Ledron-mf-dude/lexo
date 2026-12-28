@@ -90,7 +90,7 @@ tags: [hubo, había, habrá, soy de los que, uno de los que, la mayoría, la gen
 
 ## Пастки перекладу
 
-- «Було багато людей» — ***Había** mucha gente* або *Había muchas personas*. Українське «було» теж не змінюється, тож *había* — саме так.
+- «Було багато людей» — ***Había** mucha gente* або *Había muchas personas*. Українське «було» тут теж не змінюється: *había* поводиться так само.
 - «Люди кажуть» — *La gente **dice***: українське слово у множині, іспанське в однині.
 - «Проблема — ціни» — *El problema **son** los precios*.
 - «Більшість думає» — *La mayoría **piensa***: без *de los…* природна однина.

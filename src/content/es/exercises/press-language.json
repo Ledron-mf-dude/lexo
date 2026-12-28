@@ -1,0 +1,326 @@
+{
+  "questions": [
+    {
+      "id": "press-language-1",
+      "type": "choice",
+      "q": "Коротка новина: «El ministro habría dimitido esta mañana. El Gobierno no lo confirma». Що сталося?",
+      "options": [
+        "За чутками, міністр подав у відставку, але це не підтверджено.",
+        "Міністр подав би у відставку, якби мав причину.",
+        "Міністр офіційно подав у відставку.",
+        "Міністр збирається подати у відставку завтра."
+      ],
+      "answer": 0,
+      "why": "Умови в тексті немає, а уряд нічого не підтверджує, отже, *habría dimitido* — condicional чуток: «нібито подав у відставку». Значення «подав би» потребувало б умови."
+    },
+    {
+      "id": "press-language-2",
+      "type": "choice",
+      "q": "«Con más apoyo, el ministro no habría dimitido». Що це означає?",
+      "options": [
+        "За чутками, міністр не пішов у відставку.",
+        "Якби його більше підтримували, міністр не пішов би.",
+        "Міністра підтримали, і він лишився.",
+        "Міністр не піде, бо має підтримку."
+      ],
+      "answer": 1,
+      "why": "Умова є: *con más apoyo* — «якби мав більше підтримки». Тому *habría dimitido* — нереальне минуле, а не чутка; насправді він пішов."
+    },
+    {
+      "id": "press-language-3",
+      "type": "choice",
+      "q": "Titular: «___ dos hombres por robo en Málaga».",
+      "options": [
+        "Detenido",
+        "Detenida",
+        "Detenidos",
+        "Deteniendo"
+      ],
+      "answer": 2,
+      "why": "У заголовку пропущено *han sido*, а participio узгоджується з *dos hombres*: *detenidos*. Gerundio *deteniendo* означало б, що вони самі когось затримують."
+    },
+    {
+      "id": "press-language-4",
+      "type": "choice",
+      "q": "___ el alcalde, las obras terminarán en mayo.",
+      "options": [
+        "Según que",
+        "Por palabras de",
+        "Según de",
+        "Según"
+      ],
+      "answer": 3,
+      "why": "«За словами мера» — *según* + іменник, без *que* і без *de*. *Por palabras de* — калька; іспанською *en palabras del alcalde*."
+    },
+    {
+      "id": "press-language-5",
+      "type": "choice",
+      "q": "La empresa desmiente que ___ a cerrar la fábrica.",
+      "options": [
+        "vaya",
+        "va",
+        "irá",
+        "iba"
+      ],
+      "answer": 0,
+      "why": "*Desmentir* — «спростовувати», тобто заперечувати, тому *que* + subjuntivo: *vaya*. Indicativo подав би як факт саме те, що компанія відкидає."
+    },
+    {
+      "id": "press-language-6",
+      "type": "choice",
+      "q": "El portavoz (речник) subrayó ___ no habrá despidos.",
+      "options": [
+        "de que",
+        "que",
+        "a que",
+        "con que"
+      ],
+      "answer": 1,
+      "why": "*Subrayar* має прямий додаток: *subrayó que*, без прийменника. *De que* тут — типовий dequeísmo."
+    },
+    {
+      "id": "press-language-7",
+      "type": "choice",
+      "q": "«La actriz matizó sus palabras». Що вона зробила?",
+      "options": [
+        "Повністю спростувала сказане.",
+        "Повторила те саме голосніше.",
+        "Уточнила й пом'якшила сказане.",
+        "Заборонила друкувати інтерв'ю."
+      ],
+      "answer": 2,
+      "why": "*Matizar* — додати відтінок, уточнити. Для «спростувати» є *desmentir*, для «наголосити» — *recalcar, subrayar*."
+    },
+    {
+      "id": "press-language-8",
+      "type": "choice",
+      "q": "Titular: «Muere el pintor Julio Arce a los 90 años». Що сталося?",
+      "options": [
+        "Художник при смерті.",
+        "Художник помре за рік.",
+        "Художник колись мало не помер.",
+        "Художник уже помер."
+      ],
+      "answer": 3,
+      "why": "Presente в заголовку передає щойно минулу подію: *muere* = *ha muerto, murió*. У тексті новини далі буде *murió ayer*."
+    },
+    {
+      "id": "press-language-9",
+      "type": "choice",
+      "q": "___ la reunión, la ministra habló con los periodistas.",
+      "options": [
+        "Tras",
+        "Mientras",
+        "Según",
+        "Después"
+      ],
+      "answer": 0,
+      "why": "Преса любить *tras* — «після», одразу з іменником. *Después* потребує *de*, *mientras* — дієслова, а *según* означає «за словами»."
+    },
+    {
+      "id": "press-language-10",
+      "type": "choice",
+      "q": "Según la sentencia (вирок), el joven murió ___ de un vecino.",
+      "options": [
+        "en manos",
+        "a manos",
+        "entre manos",
+        "de mano"
+      ],
+      "answer": 1,
+      "why": "«Загинув від рук» — *a manos de*. *En manos de* означає «в руках, у владі», а *entre manos* — «у роботі» (*traer algo entre manos*)."
+    },
+    {
+      "id": "press-language-11",
+      "type": "choice",
+      "q": "El partido prepara su programa de cara ___ elecciones de mayo.",
+      "options": [
+        "las",
+        "de las",
+        "a las",
+        "por las"
+      ],
+      "answer": 2,
+      "why": "*De cara a* — «напередодні, з огляду на»: прийменник *a* обов'язковий, *de cara a las elecciones*."
+    },
+    {
+      "id": "press-language-12",
+      "type": "choice",
+      "q": "Al ___, el fuego empezó en la cocina.",
+      "options": [
+        "aparecer",
+        "parecido",
+        "pareciendo",
+        "parecer"
+      ],
+      "answer": 3,
+      "why": "«Мабуть, як видно» — *al parecer*. Схоже *al aparecer* означає «з'явившись» і тут не має змісту."
+    },
+    {
+      "id": "press-language-13",
+      "type": "choice",
+      "q": "Який заголовок подає лише факт, без оцінки?",
+      "options": [
+        "El precio de la luz sube un 5 % en marzo",
+        "La escandalosa subida de la luz golpea a las familias",
+        "Otro injusto golpe al bolsillo: sube la luz",
+        "Por desgracia, la luz vuelve a subir"
+      ],
+      "answer": 0,
+      "why": "*Sube un 5 % en marzo* можна перевірити. *Escandalosa, injusto, por desgracia* показують ставлення автора."
+    },
+    {
+      "id": "press-language-14",
+      "type": "choice",
+      "q": "La policía busca al ___ autor del robo.",
+      "options": [
+        "presuntamente",
+        "presunto",
+        "presunta",
+        "según"
+      ],
+      "answer": 1,
+      "why": "Перед іменником потрібен прикметник: *el presunto autor*, «імовірний». Прислівник *presuntamente* стоїть біля дієслова: *presuntamente robó*."
+    },
+    {
+      "id": "press-language-15",
+      "type": "fill",
+      "q": "___ fuentes de la empresa, el acuerdo se firmará el lunes.",
+      "answer": [
+        "Según"
+      ],
+      "hint": "(за даними)",
+      "why": "«За даними джерел» — *según fuentes de*. Після *según* одразу іменник."
+    },
+    {
+      "id": "press-language-16",
+      "type": "fill",
+      "q": "La portavoz desmiente que la actriz ___ (estar) enferma ahora.",
+      "answer": [
+        "esté"
+      ],
+      "why": "*Desmentir que* заперечує зміст, тому subjuntivo; *ahora* вказує на теперішнє: *esté*."
+    },
+    {
+      "id": "press-language-17",
+      "type": "fill",
+      "q": "Чутка, не підтверджена: «La empresa ___ (estar) negociando la venta».",
+      "answer": [
+        "estaría"
+      ],
+      "hint": "(одне слово; condicional чуток)",
+      "why": "Непевну інформацію про теперішнє преса подає через condicional simple: *estaría negociando* — «нібито веде переговори»."
+    },
+    {
+      "id": "press-language-18",
+      "type": "fill",
+      "q": "En ___ del director, el festival «ha sido un éxito total».",
+      "answer": [
+        "palabras"
+      ],
+      "hint": "(за словами; іменник у множині)",
+      "why": "«За висловом директора» — *en palabras de*. Лапки показують, що це саме його слова."
+    },
+    {
+      "id": "press-language-19",
+      "type": "fill",
+      "q": "Titular: «___ (hallar) en un garaje dos cuadros robados».",
+      "answer": [
+        "Hallados"
+      ],
+      "hint": "(participio)",
+      "why": "Participio в заголовку узгоджується з підметом *dos cuadros*, хоч той і стоїть у кінці: *hallados*."
+    },
+    {
+      "id": "press-language-20",
+      "type": "fill",
+      "q": "A juicio ___ los expertos, la medida llega tarde.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "«На думку експертів» — *a juicio de*. Так само *en palabras de, en opinión de*."
+    },
+    {
+      "id": "press-language-21",
+      "type": "fill",
+      "q": "El detenido presuntamente ___ (robar) tres coches el mes pasado.",
+      "answer": [
+        "robó"
+      ],
+      "why": "*Presuntamente* не змінює способу: далі indicativo. *El mes pasado* — завершене минуле, тому *robó*."
+    },
+    {
+      "id": "press-language-22",
+      "type": "order",
+      "words": [
+        "Según",
+        "la",
+        "policía",
+        "no",
+        "hay",
+        "heridos"
+      ],
+      "answer": [
+        "Según la policía, no hay heridos",
+        "No hay heridos, según la policía"
+      ],
+      "hint": "За словами поліції, поранених немає.",
+      "why": "*Según* + іменник без *de*. Джерело може стояти на початку або в кінці, відділене комою."
+    },
+    {
+      "id": "press-language-23",
+      "type": "order",
+      "words": [
+        "La",
+        "empresa",
+        "desmiente",
+        "que",
+        "vaya",
+        "a",
+        "cerrar"
+      ],
+      "answer": [
+        "La empresa desmiente que vaya a cerrar"
+      ],
+      "hint": "Компанія спростовує, що збирається закритися.",
+      "why": "*Desmentir que* + subjuntivo *vaya*, далі *ir a* + інфінітив."
+    },
+    {
+      "id": "press-language-24",
+      "type": "order",
+      "words": [
+        "El",
+        "director",
+        "habría",
+        "presentado",
+        "su",
+        "dimisión"
+      ],
+      "answer": [
+        "El director habría presentado su dimisión",
+        "Habría presentado su dimisión el director"
+      ],
+      "hint": "Директор нібито подав у відставку. (газета, неперевірено)",
+      "why": "Condicional compuesto без жодної умови — чутка про минуле. *Habría* і *presentado* не розділяють."
+    },
+    {
+      "id": "press-language-25",
+      "type": "order",
+      "words": [
+        "Detenidos",
+        "dos",
+        "hombres",
+        "por",
+        "robo"
+      ],
+      "answer": [
+        "Detenidos dos hombres por robo",
+        "Dos hombres detenidos por robo",
+        "Detenidos por robo dos hombres"
+      ],
+      "hint": "Затримано двох чоловіків за крадіжку. (заголовок)",
+      "why": "Без *han sido* й без артикля; participio *detenidos* узгоджено з *hombres* і зазвичай стоїть першим."
+    }
+  ]
+}

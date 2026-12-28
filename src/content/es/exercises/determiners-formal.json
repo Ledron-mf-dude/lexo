@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "determiners-formal-1",
+      "type": "choice",
+      "q": "El Parlamento aprobó ayer la reforma. ___ ley entrará en vigor en enero.",
+      "options": [
+        "Dicha",
+        "La dicha",
+        "Dicho",
+        "Una dicha"
+      ],
+      "answer": 0,
+      "why": "*Dicho* «згаданий» стоїть без артикля й узгоджується: *ley* — жіночий рід, тому *dicha ley*."
+    },
+    {
+      "id": "determiners-formal-2",
+      "type": "choice",
+      "q": "El director dimitió sin dar explicaciones. Nadie esperaba ___ decisión.",
+      "options": [
+        "tales",
+        "tala",
+        "tal",
+        "un tal"
+      ],
+      "answer": 2,
+      "why": "*Tal* «такий» змінюється лише за числом: *tal decisión*, *tales decisiones*. Форми *tala* немає, а *un tal* стоїть перед прізвищем."
+    },
+    {
+      "id": "determiners-formal-3",
+      "type": "choice",
+      "q": "«Ha llamado un tal García». Що означає un tal?",
+      "options": [
+        "Це вже згаданий Гарсія.",
+        "Мовець не знає, хто це.",
+        "Дзвонив сам Гарсія, особисто.",
+        "Дзвонили кілька людей на прізвище Гарсія."
+      ],
+      "answer": 1,
+      "why": "*Un tal* + прізвище — «якийсь»: незнайома людина. «Уже згаданий» — *dicho* або *el citado*, «сам» — *el propio*."
+    },
+    {
+      "id": "determiners-formal-4",
+      "type": "choice",
+      "q": "«Discutieron el director y la secretaria: esta dimitió y aquel pidió perdón». Хто пішов з посади?",
+      "options": [
+        "Директор.",
+        "Обоє.",
+        "Хтось третій.",
+        "Секретарка."
+      ],
+      "answer": 3,
+      "why": "*Este* вказує на названого останнім, *aquel* — на першого. Останньою названо *la secretaria*, і рід збігається: *esta*."
+    },
+    {
+      "id": "determiners-formal-5",
+      "type": "choice",
+      "q": "No contestó su portavoz: ___ ministro llamó a las familias.",
+      "options": [
+        "el propio",
+        "el dicho",
+        "sendos",
+        "un tal"
+      ],
+      "answer": 0,
+      "why": "«Сам міністр, особисто» — *el propio ministro*. *Dicho* не має артикля, *sendos* — «кожному по одному», *un tal* потребує прізвища."
+    },
+    {
+      "id": "determiners-formal-6",
+      "type": "choice",
+      "q": "Los tres finalistas subieron al escenario con ___ ramos de flores, uno cada uno.",
+      "options": [
+        "ambos",
+        "sendo",
+        "sendos",
+        "cada"
+      ],
+      "answer": 2,
+      "why": "Кожному по одному — *sendos*, завжди в множині. *Ambos* — лише про двох, а *cada* вимагає однини."
+    },
+    {
+      "id": "determiners-formal-7",
+      "type": "choice",
+      "q": "Tiene dos hijos y ___ estudian Medicina.",
+      "options": [
+        "sendos",
+        "ambos",
+        "ambos los",
+        "los ambos"
+      ],
+      "answer": 1,
+      "why": "«Обидва» — *ambos*, без артикля з жодного боку. *Sendos* означає «по одному на кожного» і саме, без іменника, не стоїть."
+    },
+    {
+      "id": "determiners-formal-8",
+      "type": "choice",
+      "q": "Según la ley, ___ acusado tiene derecho a un abogado.",
+      "options": [
+        "todo el",
+        "todos",
+        "todos los",
+        "todo"
+      ],
+      "answer": 3,
+      "why": "«Кожен» як загальне правило — *todo* + однина без артикля. *Todo el acusado* — «увесь обвинувачений», а множина не узгоджується з *acusado tiene*."
+    },
+    {
+      "id": "determiners-formal-9",
+      "type": "choice",
+      "q": "La máquina pasa un control de calidad ___ dos horas.",
+      "options": [
+        "cada",
+        "todas",
+        "todas las",
+        "cada las"
+      ],
+      "answer": 0,
+      "why": "«Раз на дві години» — *cada* + число, без артикля. *Todas las dos horas* — калька; *todas las horas* означало б «щогодини»."
+    },
+    {
+      "id": "determiners-formal-10",
+      "type": "choice",
+      "q": "Intervino en el debate en calidad de ___.",
+      "options": [
+        "una experta",
+        "la experta",
+        "experta",
+        "su experta"
+      ],
+      "answer": 2,
+      "why": "Після *en calidad de* роль називаємо без артикля: *en calidad de experta*, як і після *como*."
+    },
+    {
+      "id": "determiners-formal-11",
+      "type": "choice",
+      "q": "Що означає cierta в реченні «Es una noticia cierta»?",
+      "options": [
+        "якась",
+        "правдива",
+        "незначна",
+        "остання"
+      ],
+      "answer": 1,
+      "why": "Після іменника *cierto* — «правдивий». «Якась, певна» було б перед іменником: *cierta noticia*."
+    },
+    {
+      "id": "determiners-formal-12",
+      "type": "choice",
+      "q": "El informe contiene ___ errores que habrá que corregir.",
+      "options": [
+        "numeroso",
+        "un numeroso",
+        "numerosas",
+        "numerosos"
+      ],
+      "answer": 3,
+      "why": "*Errores* — чоловічий рід, множина: *numerosos errores*, без артикля. Це письмовий відповідник *muchos*."
+    },
+    {
+      "id": "determiners-formal-13",
+      "type": "choice",
+      "q": "Si no hay acuerdo, en ___ caso decidirá el juez.",
+      "options": [
+        "este",
+        "el dado",
+        "la dicha",
+        "sendo"
+      ],
+      "answer": 0,
+      "why": "«У цьому (даному) разі» — *en este caso* або *en dicho caso*. Українське «даний» не перекладаємо як *dado*; *dicha* не того роду, а *sendo* не існує."
+    },
+    {
+      "id": "determiners-formal-14",
+      "type": "fill",
+      "q": "El consejo recibió ayer tres informes. ___ (dicho) informes se publicarán mañana.",
+      "answer": [
+        "Dichos"
+      ],
+      "why": "*Dicho* узгоджується: *informes* — чоловічий рід, множина. Артикля немає."
+    },
+    {
+      "id": "determiners-formal-15",
+      "type": "fill",
+      "q": "La ___ (propio) alcaldesa abrió la puerta a los manifestantes.",
+      "answer": [
+        "propia"
+      ],
+      "why": "«Сама мерка» — *la propia alcaldesa*: *propio* стоїть перед людиною й узгоджується з нею."
+    },
+    {
+      "id": "determiners-formal-16",
+      "type": "fill",
+      "q": "Las dos atletas recibieron ___ medallas de oro.",
+      "answer": [
+        "sendas"
+      ],
+      "hint": "(кожна по одній, одне книжне слово)",
+      "why": "«Кожна по одній» — *sendas*, у жіночому роді, бо *medallas*. *Ambas* означало б «ті самі дві»."
+    },
+    {
+      "id": "determiners-formal-17",
+      "type": "fill",
+      "q": "Existe ___ (певний) tendencia a exagerar estos datos.",
+      "answer": [
+        "cierta",
+        "una cierta"
+      ],
+      "why": "«Певна» — *cierta* перед іменником, зазвичай без *un*, хоча *una cierta* теж прийняте."
+    },
+    {
+      "id": "determiners-formal-18",
+      "type": "fill",
+      "q": "Aquí ___ error puede salir muy caro.",
+      "answer": [
+        "cualquier"
+      ],
+      "hint": "(будь-який)",
+      "why": "Перед іменником — коротка форма *cualquier*, однакова для обох родів. *Cualquiera* — без іменника або після нього."
+    },
+    {
+      "id": "determiners-formal-19",
+      "type": "fill",
+      "q": "Es el segundo ejemplo; ahora veremos ___.",
+      "answer": [
+        "otro"
+      ],
+      "hint": "(ще один, одним словом)",
+      "why": "«Ще один» — просто *otro*, без *un*: *un otro* — помилка."
+    },
+    {
+      "id": "determiners-formal-20",
+      "type": "order",
+      "words": [
+        "Ambas",
+        "partes",
+        "han",
+        "firmado",
+        "el",
+        "acuerdo"
+      ],
+      "answer": [
+        "Ambas partes han firmado el acuerdo",
+        "Han firmado el acuerdo ambas partes"
+      ],
+      "hint": "Обидві сторони підписали угоду.",
+      "why": "*Ambas* без артикля, узгоджене з *partes*; дієслово в множині."
+    },
+    {
+      "id": "determiners-formal-21",
+      "type": "order",
+      "words": [
+        "Todo",
+        "trabajador",
+        "tiene",
+        "derecho",
+        "a",
+        "vacaciones"
+      ],
+      "answer": [
+        "Todo trabajador tiene derecho a vacaciones"
+      ],
+      "hint": "Кожен працівник має право на відпустку.",
+      "why": "Загальне правило: *todo* + однина без артикля, дієслово в однині."
+    },
+    {
+      "id": "determiners-formal-22",
+      "type": "order",
+      "words": [
+        "Los",
+        "dos",
+        "equipos",
+        "presentaron",
+        "sendas",
+        "propuestas"
+      ],
+      "answer": [
+        "Los dos equipos presentaron sendas propuestas",
+        "Presentaron sendas propuestas los dos equipos"
+      ],
+      "hint": "Кожна з двох команд подала свою пропозицію.",
+      "why": "*Sendas* — «по одній від кожної», узгоджене з *propuestas*."
+    },
+    {
+      "id": "determiners-formal-23",
+      "type": "order",
+      "words": [
+        "Dicha",
+        "norma",
+        "no",
+        "afecta",
+        "a",
+        "los",
+        "menores"
+      ],
+      "answer": [
+        "Dicha norma no afecta a los menores",
+        "No afecta a los menores dicha norma"
+      ],
+      "hint": "Ця норма не стосується неповнолітніх.",
+      "why": "*Dicha* без артикля, узгоджене з *norma*."
+    },
+    {
+      "id": "determiners-formal-24",
+      "type": "order",
+      "words": [
+        "Declaró",
+        "ante",
+        "el",
+        "juez",
+        "en",
+        "calidad",
+        "de",
+        "testigo"
+      ],
+      "answer": [
+        "Declaró ante el juez en calidad de testigo",
+        "Declaró en calidad de testigo ante el juez"
+      ],
+      "hint": "Він давав свідчення перед суддею як свідок.",
+      "why": "*En calidad de* + роль без артикля."
+    }
+  ]
+}

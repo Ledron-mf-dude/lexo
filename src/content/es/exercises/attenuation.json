@@ -1,0 +1,325 @@
+{
+  "questions": [
+    {
+      "id": "attenuation-1",
+      "type": "choice",
+      "q": "¿Le importaría que ___ la ventana? Hace mucho calor.",
+      "options": [
+        "abriera",
+        "abro",
+        "abriré",
+        "abrir"
+      ],
+      "answer": 0,
+      "why": "Дозволу питаємо для себе, тож *¿le importaría que…?* + imperfecto de subjuntivo: *abriera*. *Abro* і *abriré* — indicativo, а інфінітив стоїть без *que*."
+    },
+    {
+      "id": "attenuation-2",
+      "type": "choice",
+      "q": "—¿Le importaría que me sentara aquí? —___, siéntese, por favor.",
+      "options": [
+        "Sí, me importaría",
+        "No, en absoluto",
+        "Ni hablar",
+        "Sí, y mucho"
+      ],
+      "answer": 1,
+      "why": "Питають буквально «чи Вам це завадить?», а далі запрошують сісти, отже, згода — *No, en absoluto*. *Sí, me importaría* означає «так, я проти», *ni hablar* — рішуча відмова."
+    },
+    {
+      "id": "attenuation-3",
+      "type": "choice",
+      "q": "Lo siento, señora, pero me temo que no ___ habitaciones libres. El hotel está completo.",
+      "options": [
+        "queden",
+        "quedaran",
+        "quedan",
+        "quedar"
+      ],
+      "answer": 2,
+      "why": "*Me temo que* тут — «на жаль», м'яке повідомлення факту, тому indicativo: *quedan*. Subjuntivo *queden* пасує після справжнього страху: *tengo miedo de que no queden*."
+    },
+    {
+      "id": "attenuation-4",
+      "type": "choice",
+      "q": "Lamentamos comunicarle que su solicitud ___ rechazada por falta de documentos.",
+      "options": [
+        "haya sido",
+        "fuera",
+        "sea",
+        "ha sido"
+      ],
+      "answer": 3,
+      "why": "Спосіб залежить від *comunicar*: повідомляють факт, тому indicativo *ha sido*. *Haya sido* було б після самого *lamentamos que*."
+    },
+    {
+      "id": "attenuation-5",
+      "type": "choice",
+      "q": "Lamento mucho que no ___ venir a la boda.",
+      "options": [
+        "puedas",
+        "puedes",
+        "podrás",
+        "poder"
+      ],
+      "answer": 0,
+      "why": "*Lamento que* називає почуття, тому далі subjuntivo: *puedas*. Не плутайте з *lamento comunicarle que*, де йде повідомлення факту в indicativo."
+    },
+    {
+      "id": "attenuation-6",
+      "type": "choice",
+      "q": "Quizá convendría que ___ con un abogado antes de firmar.",
+      "options": [
+        "hablas",
+        "hablaras",
+        "hablarás",
+        "has hablado"
+      ],
+      "answer": 1,
+      "why": "Обережна порада: *convendría que* + imperfecto de subjuntivo, *hablaras*. *Hablas, hablarás, has hablado* — indicativo, він після *convendría que* неможливий."
+    },
+    {
+      "id": "attenuation-7",
+      "type": "choice",
+      "q": "У гостях ви випадково розбили глечик. Як вибачитися граматично правильно й не наголошувати на своїй провині?",
+      "options": [
+        "Lo siento, se ha me roto la jarra.",
+        "Lo siento, se me he roto la jarra.",
+        "Lo siento, se me ha roto la jarra.",
+        "Lo siento, se me ha rota la jarra."
+      ],
+      "answer": 2,
+      "why": "«У мене розбився» — *se me ha roto*: *se* + *me* перед дієсловом, а дієслово узгоджується з *la jarra*, тому *ha*, а не *he*. Після *haber* participio не змінюється, отже, *roto*."
+    },
+    {
+      "id": "attenuation-8",
+      "type": "choice",
+      "q": "No es por ___, pero llevas la camisa al revés.",
+      "options": [
+        "algo",
+        "todo",
+        "nadie",
+        "nada"
+      ],
+      "answer": 3,
+      "why": "Сталий вислів перед неприємним зауваженням — *no es por nada, pero*: «не хочу чіплятися, але». Після *no* потрібне *nada*, а не *algo*; *nadie* — про людей."
+    },
+    {
+      "id": "attenuation-9",
+      "type": "choice",
+      "q": "Гість каже: «La sopa está más bien sosa». Що він має на увазі?",
+      "options": [
+        "Суп радше прісний.",
+        "Суп посолили якраз добре.",
+        "Суп пересолений.",
+        "Суп дуже смачний."
+      ],
+      "answer": 0,
+      "why": "*Más bien* — «радше»: воно пом'якшує критику. *Soso* — «прісний», тож це не похвала й не скарга на сіль."
+    },
+    {
+      "id": "attenuation-10",
+      "type": "choice",
+      "q": "___ que tengas razón, pero yo lo veo de otra manera.",
+      "options": [
+        "A lo mejor",
+        "Puede",
+        "Seguro",
+        "Es verdad"
+      ],
+      "answer": 1,
+      "why": "*Puede que* + subjuntivo (*tengas*) — ввічливий початок незгоди. *A lo mejor* стоїть без *que*, а *seguro que* і *es verdad que* потребують indicativo: *tienes*."
+    },
+    {
+      "id": "attenuation-11",
+      "type": "choice",
+      "q": "Habría que ___ el informe antes del viernes.",
+      "options": [
+        "termines",
+        "terminemos",
+        "terminar",
+        "terminando"
+      ],
+      "answer": 2,
+      "why": "*Habría que* + інфінітив — «треба було б». Воно не називає особи й тому м'якше за *tienes que terminar*. Форм *termines, terminemos* після *haber que* немає."
+    },
+    {
+      "id": "attenuation-12",
+      "type": "choice",
+      "q": "Los datos parecen ___ que la situación está mejorando.",
+      "options": [
+        "indican",
+        "de indicar",
+        "que indican",
+        "indicar"
+      ],
+      "answer": 3,
+      "why": "Обережно в тексті: *parecen* + інфінітив без прийменника — *parecen indicar*, «схоже, вказують». Два особові дієслова поспіль стояти не можуть."
+    },
+    {
+      "id": "attenuation-13",
+      "type": "choice",
+      "q": "Двоє давніх друзів обідають. Один каже: «¿Me pasas el pan, por favor?» Як це звучить в Іспанії?",
+      "options": [
+        "як звичайне дружнє прохання",
+        "як грубий наказ",
+        "як докір за погану поведінку",
+        "як формула офіційного листа"
+      ],
+      "answer": 0,
+      "why": "Просте питання в presente з *por favor* між своїми — норма: *¿Me pasas…?* Це не грубість; *¿le importaría…?* за дружнім столом було б надто церемонним."
+    },
+    {
+      "id": "attenuation-14",
+      "type": "choice",
+      "q": "Потяг, поруч незнайома літня пані. Яке прохання правильне й за формою, і за звертанням?",
+      "options": [
+        "Perdone, ¿te importaría cerrar la puerta?",
+        "Perdone, ¿le importaría cerrar la puerta?",
+        "Perdone, ¿le importaría que cierra la puerta?",
+        "Perdone, ¿le importaría de cerrar la puerta?"
+      ],
+      "answer": 1,
+      "why": "*Perdone* — це *usted*, отже, *le*, а не *te*. Дію виконує вона сама, тому інфінітив: *importaría cerrar*, без *de* і без *que cierra*."
+    },
+    {
+      "id": "attenuation-15",
+      "type": "fill",
+      "q": "Señor Ruiz, le rogaría que me ___ (enviar) una copia del contrato.",
+      "answer": [
+        "enviara",
+        "enviase"
+      ],
+      "why": "Після *le rogaría que* — imperfecto de subjuntivo, бо головне дієслово в condicional: *enviara* або *enviase*. Звертаємося на *usted*, тому третя особа."
+    },
+    {
+      "id": "attenuation-16",
+      "type": "fill",
+      "q": "Le ___ (agradecer) mucho que me respondiera cuanto antes.",
+      "answer": [
+        "agradecería"
+      ],
+      "hint": "(yo; condicional)",
+      "why": "Ввічлива формула листа — *le agradecería que* + imperfecto de subjuntivo. *Respondiera* показує, що й головне дієслово стоїть у condicional."
+    },
+    {
+      "id": "attenuation-17",
+      "type": "fill",
+      "q": "Me ___ (temer, yo) que hoy no podemos atenderle.",
+      "answer": [
+        "temo"
+      ],
+      "hint": "(presente)",
+      "why": "*Me temo que* — «на жаль, боюся, що»: пом'якшує погану новину, а далі йде indicativo *podemos*."
+    },
+    {
+      "id": "attenuation-18",
+      "type": "fill",
+      "q": "¿Te importaría que ___ (llegar, yo) un poco más tarde mañana?",
+      "answer": [
+        "llegara",
+        "llegase"
+      ],
+      "why": "Хто запізниться — я, а питають тебе; особи різні, тому *que* + imperfecto de subjuntivo: *llegara* або *llegase*."
+    },
+    {
+      "id": "attenuation-19",
+      "type": "fill",
+      "q": "Convendría que todos los empleados ___ (leer) las instrucciones.",
+      "answer": [
+        "leyeran",
+        "leyesen"
+      ],
+      "why": "Після *convendría que* — imperfecto de subjuntivo. У *leer* між голосними з'являється *y*: *leyeran, leyesen*."
+    },
+    {
+      "id": "attenuation-20",
+      "type": "fill",
+      "q": "—¿Qué tal la película? —Yo ___ (decir) que es un poco larga.",
+      "answer": [
+        "diría"
+      ],
+      "hint": "(«я б сказав»)",
+      "why": "*Yo diría que* подає думку обережно: «я б сказав». Condicional від *decir* неправильний: *diría*."
+    },
+    {
+      "id": "attenuation-21",
+      "type": "fill",
+      "q": "Perdona, ayer se me ___ (olvidar) llamarte.",
+      "answer": [
+        "olvidó"
+      ],
+      "why": "*Se me olvidó* — «я забув», дослівно «мені забулося»: провину ніби знято. Підмет — *llamarte*, тому однина; *ayer* вимагає indefinido."
+    },
+    {
+      "id": "attenuation-22",
+      "type": "order",
+      "words": [
+        "Te",
+        "importaría",
+        "cerrar",
+        "la",
+        "puerta"
+      ],
+      "answer": [
+        "Te importaría cerrar la puerta"
+      ],
+      "hint": "Ти не міг би зачинити двері?",
+      "why": "*Te importaría* + інфінітив без прийменника: дію виконує сам співрозмовник."
+    },
+    {
+      "id": "attenuation-23",
+      "type": "order",
+      "words": [
+        "No",
+        "sé",
+        "si",
+        "estoy",
+        "de",
+        "acuerdo",
+        "contigo"
+      ],
+      "answer": [
+        "No sé si estoy de acuerdo contigo"
+      ],
+      "hint": "Не впевнений, що я з тобою згоден.",
+      "why": "*No sé si* — ввічлива форма незгоди. *De acuerdo* — сталий вислів, а «з тобою» — *contigo*, одним словом."
+    },
+    {
+      "id": "attenuation-24",
+      "type": "order",
+      "words": [
+        "Me",
+        "temo",
+        "que",
+        "no",
+        "es",
+        "posible"
+      ],
+      "answer": [
+        "Me temo que no es posible"
+      ],
+      "hint": "Боюся, що це неможливо.",
+      "why": "*Me temo que* + indicativo *es*: м'яка відмова. Subjuntivo тут не потрібен, бо це повідомлення факту."
+    },
+    {
+      "id": "attenuation-25",
+      "type": "order",
+      "words": [
+        "Yo",
+        "diría",
+        "que",
+        "es",
+        "un",
+        "poco",
+        "caro"
+      ],
+      "answer": [
+        "Yo diría que es un poco caro",
+        "Diría yo que es un poco caro"
+      ],
+      "hint": "Я б сказав, що це трохи дорого.",
+      "why": "Два пом'якшення разом: condicional *diría* і *un poco* перед прикметником."
+    }
+  ]
+}

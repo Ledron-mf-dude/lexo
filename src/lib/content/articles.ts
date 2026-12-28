@@ -177,7 +177,7 @@ export function linkArticles(drafts: Draft[], { quotes = {}, locale = 'uk', name
   }
 
   const resolveRef = (ref: string, self: string): string | null => {
-    if (ref.length > 80 || /[*_]/.test(ref)) return null
+    if (ref.length > 120 || /[*_]/.test(ref)) return null
     const slug = refTargets.get(normalizeRef(ref))
     return slug && slug !== self ? slug : null
   }

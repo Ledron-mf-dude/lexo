@@ -1,0 +1,297 @@
+{
+  "questions": [
+    {
+      "id": "aun-aun-acento-1",
+      "type": "choice",
+      "q": "Son las once y Ana ___ no ha llegado.",
+      "options": [
+        "aún",
+        "aun",
+        "aunque",
+        "siquiera"
+      ],
+      "answer": 0,
+      "why": "«Ще не прийшла»: можна сказати *todavía no ha llegado*, отже, *aún* зі знаком. *Aun* без знака — «навіть»."
+    },
+    {
+      "id": "aun-aun-acento-2",
+      "type": "choice",
+      "q": "Es un juego facilísimo: ___ los niños de tres años lo entienden.",
+      "options": [
+        "aún",
+        "aun",
+        "aunque",
+        "todavía"
+      ],
+      "answer": 1,
+      "why": "«Навіть діти» — *aun*, його замінює *incluso*. *Aún* і *todavía* означали б «досі», а йдеться про те, що гра легка."
+    },
+    {
+      "id": "aun-aun-acento-3",
+      "type": "choice",
+      "q": "Estaba enferma. ___ así, fue a trabajar.",
+      "options": [
+        "Aún",
+        "Aunque",
+        "Aun",
+        "Todavía"
+      ],
+      "answer": 2,
+      "why": "«Попри це» — *aun así*, без знака: дослівно «навіть так». *Aunque así* не існує як зв'язка."
+    },
+    {
+      "id": "aun-aun-acento-4",
+      "type": "choice",
+      "q": "Este hotel es caro, pero el otro es ___ más caro.",
+      "options": [
+        "aun",
+        "aunque",
+        "muy",
+        "aún"
+      ],
+      "answer": 3,
+      "why": "«Ще дорожчий» — *aún más*, як *todavía más*, зі знаком. *Muy más* іспанською не кажуть."
+    },
+    {
+      "id": "aun-aun-acento-5",
+      "type": "choice",
+      "q": "___ sabiendo la verdad, no dijo nada.",
+      "options": [
+        "Aun",
+        "Aún",
+        "Aunque",
+        "Todavía"
+      ],
+      "answer": 0,
+      "why": "«Навіть знаючи» — *aun* + gerundio, без знака. *Aunque* потребує особового дієслова: *aunque sabía*."
+    },
+    {
+      "id": "aun-aun-acento-6",
+      "type": "choice",
+      "q": "Está muy lejos: ni ___ con gafas lo veo bien.",
+      "options": [
+        "aún",
+        "aun",
+        "aunque",
+        "todavía"
+      ],
+      "answer": 1,
+      "why": "«Навіть в окулярах не» — *ni aun*, те саме, що *ni siquiera*. Значення «ще, досі» тут немає, тому без знака."
+    },
+    {
+      "id": "aun-aun-acento-7",
+      "type": "choice",
+      "q": "___ cuando llueve, sale a correr.",
+      "options": [
+        "Aún",
+        "Siquiera",
+        "Aun",
+        "Aunque"
+      ],
+      "answer": 2,
+      "why": "«Навіть коли дощить» — *aun cuando*, без знака. *Aunque* стоїть без *cuando*: *aunque llueve*."
+    },
+    {
+      "id": "aun-aun-acento-8",
+      "type": "choice",
+      "q": "Яка перевірка працює для aún зі знаком наголосу?",
+      "options": [
+        "його можна замінити на incluso",
+        "його можна замінити на hasta",
+        "його можна замінити на aunque",
+        "його можна замінити на todavía"
+      ],
+      "answer": 3,
+      "why": "*Aún* = *todavía*, «ще, досі». На *incluso* і *hasta* замінюють *aun* без знака, «навіть»."
+    },
+    {
+      "id": "aun-aun-acento-9",
+      "type": "choice",
+      "q": "Quiero ___ café, por favor. Este estaba muy bueno.",
+      "options": [
+        "otro",
+        "un otro",
+        "aún",
+        "aún un"
+      ],
+      "answer": 0,
+      "why": "«Ще одну каву» — *otro café*: українське «ще» тут не *aún*. Перед *otro* артикля *un* немає."
+    },
+    {
+      "id": "aun-aun-acento-10",
+      "type": "choice",
+      "q": "Es difícil para todos, y más ___ para los mayores.",
+      "options": [
+        "aun",
+        "aún",
+        "aunque",
+        "así"
+      ],
+      "answer": 1,
+      "why": "«Тим більше» — *más aún*, зі знаком, бо це «ще більше»: *más todavía*."
+    },
+    {
+      "id": "aun-aun-acento-11",
+      "type": "choice",
+      "q": "Оберіть речення, написане правильно.",
+      "options": [
+        "Quedan aun dos entradas.",
+        "Aún así, no quedan entradas.",
+        "Aún quedan dos entradas.",
+        "Aún los domingos trabaja, no solo los lunes."
+      ],
+      "answer": 2,
+      "why": "«Ще лишилося два квитки» — *aún* = *todavía*. «Попри це» і «навіть у неділю» — *aun* без знака, а «ще» в другому реченні його потребує."
+    },
+    {
+      "id": "aun-aun-acento-12",
+      "type": "fill",
+      "q": "Mis abuelos ___ viven en el pueblo donde nacieron.",
+      "answer": [
+        "aún"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Досі живуть» = *todavía viven*, тому *aún* зі знаком. Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-13",
+      "type": "fill",
+      "q": "Es muy tarde y, ___ así, nadie quiere irse.",
+      "answer": [
+        "aun"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Попри це» — *aun así*, без знака: «навіть так». Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-14",
+      "type": "fill",
+      "q": "No sé ___ qué voy a estudiar.",
+      "answer": [
+        "aún"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Ще не знаю» = *no sé todavía*, отже, зі знаком. Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-15",
+      "type": "fill",
+      "q": "Este año hace ___ más calor que el pasado.",
+      "answer": [
+        "aún"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Ще спекотніше» — порівняння, *aún más* = *todavía más*. Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-16",
+      "type": "fill",
+      "q": "Es muy trabajador: estudia ___ los domingos.",
+      "answer": [
+        "aun"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Навіть у неділю» = *incluso los domingos*, без знака. Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-17",
+      "type": "fill",
+      "q": "Nadie, ni ___ su madre, sabía la verdad.",
+      "answer": [
+        "aun"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Навіть мати не» — *ni aun*, як *ni siquiera*, без знака. Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-18",
+      "type": "fill",
+      "q": "Te ayudaré ___ cuando no tengas razón.",
+      "answer": [
+        "aun"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Навіть якщо» — *aun cuando*, без знака. Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-19",
+      "type": "fill",
+      "q": "Tranquilo, es tarde, pero ___ hay tiempo.",
+      "answer": [
+        "aún"
+      ],
+      "strict": true,
+      "hint": "(aun чи aún?)",
+      "why": "«Ще є час» = *todavía hay tiempo*, зі знаком. Тут рахується саме написання."
+    },
+    {
+      "id": "aun-aun-acento-20",
+      "type": "fill",
+      "q": "Estaba muy cansado. Aun ___, siguió trabajando.",
+      "answer": [
+        "así"
+      ],
+      "hint": "(«попри це»)",
+      "why": "«Попри це» — сталий вислів *aun así*, дослівно «навіть так»."
+    },
+    {
+      "id": "aun-aun-acento-21",
+      "type": "order",
+      "words": [
+        "Aún",
+        "no",
+        "lo",
+        "sé"
+      ],
+      "answer": [
+        "Aún no lo sé",
+        "No lo sé aún"
+      ],
+      "hint": "Я ще цього не знаю.",
+      "why": "*Aún* = *todavía* стоїть перед *no* або в кінці. Між *no*, *lo* і дієсловом воно не стає."
+    },
+    {
+      "id": "aun-aun-acento-22",
+      "type": "order",
+      "words": [
+        "Ana",
+        "aún",
+        "no",
+        "ha",
+        "llegado"
+      ],
+      "answer": [
+        "Ana aún no ha llegado",
+        "Aún no ha llegado Ana",
+        "Ana no ha llegado aún",
+        "No ha llegado aún Ana",
+        "No ha llegado Ana aún"
+      ],
+      "hint": "Ана ще не прийшла.",
+      "why": "*Aún* рухається вільно, але не розриває *ha llegado*."
+    },
+    {
+      "id": "aun-aun-acento-23",
+      "type": "order",
+      "words": [
+        "Aun",
+        "así",
+        "siguió",
+        "trabajando"
+      ],
+      "answer": [
+        "Aun así, siguió trabajando",
+        "Siguió trabajando aun así"
+      ],
+      "hint": "Попри це він працював далі.",
+      "why": "*Aun así* без знака: «навіть так». Зазвичай стоїть на початку, з комою."
+    }
+  ]
+}

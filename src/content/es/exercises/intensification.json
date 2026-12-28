@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "intensification-1",
+      "type": "choice",
+      "q": "Esta iglesia es ___: la construyeron hace más de mil años.",
+      "options": [
+        "antiquísima",
+        "antigüísima",
+        "antiguísima",
+        "muy antiquísima"
+      ],
+      "answer": 0,
+      "why": "*Antiguo* бере латинську основу: *antiquísimo*. Форм із *-gu-* у нормі немає, а *muy* разом із *-ísimo* підсилює двічі."
+    },
+    {
+      "id": "intensification-2",
+      "type": "choice",
+      "q": "Era un barrio ___: muchas familias no tenían ni agua corriente.",
+      "options": [
+        "pobrérrimo",
+        "muy pobrísimo",
+        "paupérrimo",
+        "paupísimo"
+      ],
+      "answer": 2,
+      "why": "Книжна форма від *pobre* — *paupérrimo*. *Pobrísimo* теж правильне, але без *muy*; решти слів немає."
+    },
+    {
+      "id": "intensification-3",
+      "type": "choice",
+      "q": "Entre todas las opciones, esta es la solución ___.",
+      "options": [
+        "más óptima",
+        "óptima",
+        "muy óptima",
+        "optimísima"
+      ],
+      "answer": 1,
+      "why": "*Óptimo* уже означає «найкращий», тому ні *más*, ні *muy*, ні *-ísimo* не додаємо."
+    },
+    {
+      "id": "intensification-4",
+      "type": "choice",
+      "q": "¡___ lío has montado en la cocina!",
+      "options": [
+        "Menuda",
+        "Menudos",
+        "Menudas",
+        "Menudo"
+      ],
+      "answer": 3,
+      "why": "*Menudo* узгоджується з іменником: *lío* — чоловічий рід, однина. «Ну й безлад!»"
+    },
+    {
+      "id": "intensification-5",
+      "type": "choice",
+      "q": "«¡Menudo amigo! Me dejó solo cuando más lo necesitaba». Що мовець думає про друга?",
+      "options": [
+        "Друг виявився поганим.",
+        "Друг дуже малий на зріст.",
+        "Друг напрочуд вірний.",
+        "Друг ще зовсім молодий."
+      ],
+      "answer": 0,
+      "why": "Іронія: «та й друг називається!». Другий рядок показує, що похвала — навпаки. «Дрібний» — це *menudo* після іменника."
+    },
+    {
+      "id": "intensification-6",
+      "type": "choice",
+      "q": "«Tu padre es todo un caballero». Що це означає?",
+      "options": [
+        "Твій батько — зовсім не джентльмен.",
+        "Кожен батько — джентльмен.",
+        "Твій батько — справжній джентльмен.",
+        "Твій батько колись був джентльменом."
+      ],
+      "answer": 2,
+      "why": "*Todo un* + іменник — «справжній, у повному розумінні слова». «Кожен» — *todo* без *un*: *todo padre*."
+    },
+    {
+      "id": "intensification-7",
+      "type": "choice",
+      "q": "La habitación es pequeña, pero ___ acogedora.",
+      "options": [
+        "el mar de",
+        "la mar de",
+        "la mar",
+        "un mar de"
+      ],
+      "answer": 1,
+      "why": "Розмовне «страшенно» — незмінне *la mar de* + прикметник. Артикль тут саме *la*, а *de* обов'язкове. *Un mar de* стоїть перед іменником: *un mar de dudas*."
+    },
+    {
+      "id": "intensification-8",
+      "type": "choice",
+      "q": "Informe del ministerio: «La situación económica es ___ delicada».",
+      "options": [
+        "la de",
+        "mogollón de",
+        "menuda",
+        "sumamente"
+      ],
+      "answer": 3,
+      "why": "У звіті «надзвичайно» — *sumamente* + прикметник. *La de* і *mogollón de* стоять перед іменником і належать розмові, *menuda* — вигук теж перед іменником."
+    },
+    {
+      "id": "intensification-9",
+      "type": "choice",
+      "q": "¡La ___ gente que había en la plaza! No se podía ni andar.",
+      "options": [
+        "de",
+        "mar",
+        "más",
+        "cuánta"
+      ],
+      "answer": 0,
+      "why": "«Скільки ж люду!» — *la de* + іменник + *que*. *La mar* потребувало б ще *de*, а *cuánta* стоїть без артикля: *¡cuánta gente!*"
+    },
+    {
+      "id": "intensification-10",
+      "type": "choice",
+      "q": "___ que eres cabezota: te lo he explicado tres veces.",
+      "options": [
+        "Menudo",
+        "Todo",
+        "Mira",
+        "Valiente"
+      ],
+      "answer": 2,
+      "why": "Докір «ну й упертий же ти» — *mira que* + дієслово. *Menudo* і *valiente* стоять перед іменником, без *que*."
+    },
+    {
+      "id": "intensification-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Llegué a casa muy agotadísimo.",
+        "Llegué a casa completamente agotado.",
+        "Llegué a casa mucho agotado.",
+        "Llegué a casa más agotadísimo."
+      ],
+      "answer": 1,
+      "why": "*Agotado* — уже крайній стан, його підсилює *completamente*. *Muy* і *más* з *-ísimo* не поєднуються, а *mucho* перед прикметником не стоїть."
+    },
+    {
+      "id": "intensification-12",
+      "type": "choice",
+      "q": "«No me pongas descafeinado: quiero un café café». Що означає повтор?",
+      "options": [
+        "Дві порції кави.",
+        "Каву ще раз, як учора.",
+        "Дуже гарячу каву.",
+        "Справжню каву, не замінник."
+      ],
+      "answer": 3,
+      "why": "Повтор іменника в розмові — «справжній, а не аби який». Перше речення про *descafeinado* це підтверджує; *dos cafés* сказали б про кількість."
+    },
+    {
+      "id": "intensification-13",
+      "type": "choice",
+      "q": "El hotel tenía buenas críticas, pero el servicio fue ___.",
+      "options": [
+        "pésimo",
+        "muy pésimo",
+        "más pésimo",
+        "pesimísimo"
+      ],
+      "answer": 0,
+      "why": "*Pésimo* = «найгірший, жахливий», край уже названо: без *muy, más* і *-ísimo*."
+    },
+    {
+      "id": "intensification-14",
+      "type": "fill",
+      "q": "Tu abuela es una persona ___ (amable, форма на -ísimo).",
+      "answer": [
+        "amabilísima"
+      ],
+      "why": "Прикметники на *-ble* мають *-bilísimo*: *amable → amabilísimo*. Узгоджуємо з *una persona*: *amabilísima*."
+    },
+    {
+      "id": "intensification-15",
+      "type": "fill",
+      "q": "Soplaba un viento ___ (fuerte, форма на -ísimo).",
+      "answer": [
+        "fortísimo",
+        "fuertísimo"
+      ],
+      "why": "*Fortísimo* — книжна форма зі старим коренем, *fuertísimo* — звичайна. Обидві правильні."
+    },
+    {
+      "id": "intensification-16",
+      "type": "fill",
+      "q": "Su perro le fue ___ (fiel, форма на -ísimo) hasta el final.",
+      "answer": [
+        "fidelísimo"
+      ],
+      "why": "*Fiel* повертає латинську основу *fidel-*, як у *fidelidad*: *fidelísimo*."
+    },
+    {
+      "id": "intensification-17",
+      "type": "fill",
+      "q": "¡___ (menudo) vacaciones hemos tenido: diez días de lluvia!",
+      "answer": [
+        "Menudas"
+      ],
+      "why": "*Vacaciones* — жіночий рід, множина, тому *menudas*. Дощ показує іронію: «ну й відпустка!»."
+    },
+    {
+      "id": "intensification-18",
+      "type": "fill",
+      "q": "Subir aquel puerto en bici fue toda ___ hazaña.",
+      "answer": [
+        "una"
+      ],
+      "hint": "(справжній подвиг)",
+      "why": "«Справжній подвиг» — *todo un / toda una* + іменник. *Hazaña* — жіночий рід: *toda una hazaña*."
+    },
+    {
+      "id": "intensification-19",
+      "type": "fill",
+      "q": "¡La de ___ (vez) que te lo he dicho!",
+      "answer": [
+        "veces"
+      ],
+      "why": "Після *la de* злічуваний іменник стоїть у множині: *veces* (*z → c*). Саме *la* не змінюється."
+    },
+    {
+      "id": "intensification-20",
+      "type": "fill",
+      "q": "Ana está la mar ___ contenta con su nuevo trabajo.",
+      "answer": [
+        "de"
+      ],
+      "why": "Розмовне підсилення *la mar de* + прикметник: без *de* воно не існує."
+    },
+    {
+      "id": "intensification-21",
+      "type": "order",
+      "words": [
+        "Menuda",
+        "suerte",
+        "has",
+        "tenido",
+        "con",
+        "el",
+        "piso"
+      ],
+      "answer": [
+        "Menuda suerte has tenido con el piso",
+        "Con el piso has tenido menuda suerte",
+        "Has tenido menuda suerte con el piso"
+      ],
+      "hint": "Ну й пощастило ж тобі з квартирою!",
+      "why": "*Menuda* узгоджується з *suerte* і стоїть перед нею."
+    },
+    {
+      "id": "intensification-22",
+      "type": "order",
+      "words": [
+        "La",
+        "película",
+        "es",
+        "la",
+        "mar",
+        "de",
+        "divertida"
+      ],
+      "answer": [
+        "La película es la mar de divertida"
+      ],
+      "hint": "Фільм страшенно кумедний.",
+      "why": "*La mar de* + прикметник: прикметник узгоджується з *la película*, сам вислів незмінний."
+    },
+    {
+      "id": "intensification-23",
+      "type": "order",
+      "words": [
+        "No",
+        "tengo",
+        "la",
+        "más",
+        "mínima",
+        "idea"
+      ],
+      "answer": [
+        "No tengo la más mínima idea"
+      ],
+      "hint": "Не маю ані найменшого уявлення.",
+      "why": "*El más mínimo* — усталений виняток: зазвичай із *mínimo* слово *más* зайве."
+    },
+    {
+      "id": "intensification-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "de",
+        "lo",
+        "más",
+        "raro",
+        "que",
+        "he",
+        "visto"
+      ],
+      "answer": [
+        "Es de lo más raro que he visto"
+      ],
+      "hint": "Це одна з найдивніших речей, які я бачив.",
+      "why": "*De lo más* + прикметник — «один із найбільш…»; *que he visto* окреслює групу."
+    },
+    {
+      "id": "intensification-25",
+      "type": "order",
+      "words": [
+        "Mira",
+        "que",
+        "te",
+        "lo",
+        "he",
+        "dicho",
+        "veces"
+      ],
+      "answer": [
+        "Mira que te lo he dicho veces"
+      ],
+      "hint": "Скільки ж разів я тобі це казав!",
+      "why": "*Mira que* відкриває докір; займенники *te lo* — перед *he dicho*."
+    }
+  ]
+}

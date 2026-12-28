@@ -44,7 +44,7 @@ Gerundio відповідає на питання «як? коли? яким ч�
 
 - «Це має сенс» — *Esto **tiene** sentido*. *Hacer sentido* — калька з англійської *make sense*.
 - «Податися на роботу» — ***solicitar** un puesto*, *presentarse a un puesto*. *Aplicar a un trabajo* поширене в Америці; в Іспанії *aplicar* — «застосовувати»: *aplicar una crema, una ley*.
-- «Брати участь» — ***participar en*** або ***tomar parte en***. Іспанські відповідники слів «приймати, брати» самі по собі тут не працюють.
+- «Брати участь» — ***participar en*** або ***tomar parte en***. Дослівне «приймати» (*aceptar, recibir*) тут не працює.
 - «Відігравати роль» — ***desempeñar un papel***, також *jugar un papel*: друге прийшло з французької, але давно прийняте.
 - «Відбуватися» (про подію) — ***tener lugar***: *El festival **tiene lugar** en mayo.*
 - «На рахунок» у значенні «щодо» — ***en cuanto a, sobre***; *por cuenta de* означає «за чийсь кошт».

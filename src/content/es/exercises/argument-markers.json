@@ -1,0 +1,340 @@
+{
+  "questions": [
+    {
+      "id": "argument-markers-1",
+      "type": "choice",
+      "q": "Cierto es que el tren es más caro que el avión; ___, contamina mucho menos.",
+      "options": [
+        "ahora bien",
+        "por ende",
+        "así pues",
+        "por fin"
+      ],
+      "answer": 0,
+      "why": "Після поступки *cierto es que* йде відповідь: *ahora bien* — «однак». *Por ende* і *así pues* — висновок, а з ціни екологічність не випливає."
+    },
+    {
+      "id": "argument-markers-2",
+      "type": "choice",
+      "q": "El estudio se basa en solo diez casos; ___, sus conclusiones deben tomarse con cautela.",
+      "options": [
+        "ahora bien",
+        "en cambio",
+        "así pues",
+        "por cierto"
+      ],
+      "answer": 2,
+      "why": "Друга частина — висновок із першої: *así pues* «отже». *Ahora bien* і *en cambio* протиставляють, *por cierto* змінює тему."
+    },
+    {
+      "id": "argument-markers-3",
+      "type": "choice",
+      "q": "La medida no ha ayudado a nadie; ___, ha perjudicado a los más pobres.",
+      "options": [
+        "por ende",
+        "es más",
+        "por fin",
+        "en principio"
+      ],
+      "answer": 1,
+      "why": "Новий довід сильніший за попередній — *es más*, «ба більше». *Por ende* вводить висновок, *por fin* — «нарешті»."
+    },
+    {
+      "id": "argument-markers-4",
+      "type": "choice",
+      "q": "Todos creen que es español, pero ___ nació en Chile.",
+      "options": [
+        "en efecto",
+        "por fin",
+        "actualmente",
+        "en realidad"
+      ],
+      "answer": 3,
+      "why": "Виправляємо хибну думку — *en realidad*. *En efecto* її підтвердило б, а *actualmente* — «нині», не «насправді»."
+    },
+    {
+      "id": "argument-markers-5",
+      "type": "choice",
+      "q": "Dijeron que llovería y, ___, llovió toda la tarde.",
+      "options": [
+        "en efecto",
+        "en cambio",
+        "por el contrario",
+        "en principio"
+      ],
+      "answer": 0,
+      "why": "Передбачення справдилося — *en efecto* підтверджує. *En cambio* і *por el contrario* показували б протилежність."
+    },
+    {
+      "id": "argument-markers-6",
+      "type": "choice",
+      "q": "Conozco muy bien a Luis; ___, fuimos juntos al colegio.",
+      "options": [
+        "en cambio",
+        "ahora bien",
+        "de hecho",
+        "por ende"
+      ],
+      "answer": 2,
+      "why": "Наводимо факт на доказ сказаного — *de hecho*. *Ahora bien* і *en cambio* протиставляють, а *por ende* зробило б із дружби наслідок."
+    },
+    {
+      "id": "argument-markers-7",
+      "type": "choice",
+      "q": "No te enfades con él: ___, solo tiene cinco años.",
+      "options": [
+        "por fin",
+        "al fin y al cabo",
+        "por ende",
+        "en cambio"
+      ],
+      "answer": 1,
+      "why": "«Зрештою» як довід — *al fin y al cabo*. *Por fin* — «нарешті», після чекання."
+    },
+    {
+      "id": "argument-markers-8",
+      "type": "choice",
+      "q": "Después de tres horas de espera, ___ nos atendieron.",
+      "options": [
+        "al fin y al cabo",
+        "es más",
+        "en rigor",
+        "por fin"
+      ],
+      "answer": 3,
+      "why": "Дочекалися — *por fin*. *Al fin y al cabo* наводить довід, а не кінець чекання."
+    },
+    {
+      "id": "argument-markers-9",
+      "type": "choice",
+      "q": "___ que todos los gastos corren por cuenta de la empresa.",
+      "options": [
+        "Huelga decir",
+        "Huelga de decir",
+        "Huelga que decir",
+        "Se huelga decir"
+      ],
+      "answer": 0,
+      "why": "«Зайве казати» — *huelga decir que*: після *huelga* одразу інфінітив, без прийменника й без *se*."
+    },
+    {
+      "id": "argument-markers-10",
+      "type": "choice",
+      "q": "Los datos son incompletos; de ahí que nadie ___ sacar conclusiones.",
+      "options": [
+        "quiere",
+        "querrá",
+        "quiera",
+        "querer"
+      ],
+      "answer": 2,
+      "why": "Після *de ahí que* — subjuntivo: *quiera*. Indicativo був би після *de ello se desprende que* чи *así que*."
+    },
+    {
+      "id": "argument-markers-11",
+      "type": "choice",
+      "q": "«Sea como fuere, hay que tomar una decisión». Що означає початок речення?",
+      "options": [
+        "Якби так було",
+        "Хай там як",
+        "Як і раніше",
+        "Якщо пощастить"
+      ],
+      "answer": 1,
+      "why": "*Sea como fuere* — застиглий вираз «хай там як». *Fuere* — стара форма subjuntivo, яка живе лише в таких зворотах."
+    },
+    {
+      "id": "argument-markers-12",
+      "type": "choice",
+      "q": "«En principio, la reunión es el lunes». Що каже мовець?",
+      "options": [
+        "Понеділок обрано з принципових міркувань.",
+        "На початку зустрічі скажуть, що сьогодні понеділок.",
+        "Зустріч напевно й остаточно в понеділок.",
+        "Поки що планується на понеділок, але може змінитися."
+      ],
+      "answer": 3,
+      "why": "*En principio* — «поки що, за попереднім планом». Українське «в принципі» у значенні «загалом» — це *en general*."
+    },
+    {
+      "id": "argument-markers-13",
+      "type": "choice",
+      "q": "Es una inversión arriesgada, ___ cuando el país está en crisis.",
+      "options": [
+        "máxime",
+        "es más",
+        "por ende",
+        "ahora bien"
+      ],
+      "answer": 0,
+      "why": "«Тим паче, коли» — *máxime cuando*. *Es más* починає нове речення, а *por ende* і *ahora bien* не поєднуються з *cuando* в такій будові."
+    },
+    {
+      "id": "argument-markers-14",
+      "type": "fill",
+      "q": "De ___ se desprende que el problema viene de lejos.",
+      "answer": [
+        "ello",
+        "esto",
+        "eso"
+      ],
+      "hint": "(книжне «це», середній рід)",
+      "why": "«З цього випливає» — *de ello se desprende que*: книжний середній займенник *ello*. *De esto, de eso* простіші, теж правильні."
+    },
+    {
+      "id": "argument-markers-15",
+      "type": "fill",
+      "q": "Ni que decir ___ que estáis todos invitados.",
+      "answer": [
+        "tiene"
+      ],
+      "why": "Застиглий вислів *ni que decir tiene que* — «зайве й казати». Дієслово *tiene* пропускати не можна."
+    },
+    {
+      "id": "argument-markers-16",
+      "type": "fill",
+      "q": "A mi ___, la reforma llega demasiado tarde.",
+      "answer": [
+        "entender",
+        "juicio",
+        "parecer",
+        "ver",
+        "modo de ver"
+      ],
+      "hint": "(на мою думку, книжне)",
+      "why": "«На мою думку» — *a mi entender, a mi juicio, a mi parecer*. *Mi* тут присвійне, без знака наголосу."
+    },
+    {
+      "id": "argument-markers-17",
+      "type": "fill",
+      "q": "El mes pasado perdió el empleo; de ahí que ___ (tener) que vender el coche la semana pasada.",
+      "answer": [
+        "tuviera",
+        "tuviese",
+        "haya tenido"
+      ],
+      "why": "*De ahí que* вимагає subjuntivo; продаж у минулому — imperfecto *tuviera* або *tuviese*; можливе й *haya tenido*."
+    },
+    {
+      "id": "argument-markers-18",
+      "type": "fill",
+      "q": "El plan es ambicioso; ahora ___, faltan los recursos.",
+      "answer": [
+        "bien"
+      ],
+      "hint": "(однак)",
+      "why": "«Однак» — сталий сполучник *ahora bien*, після нього кома. До слова «добре» він уже не має стосунку."
+    },
+    {
+      "id": "argument-markers-19",
+      "type": "fill",
+      "q": "No solo es un problema económico, ___ que además afecta a la salud.",
+      "answer": [
+        "sino"
+      ],
+      "why": "Пара *no solo… sino que además*: перед дієсловом *afecta* потрібне *sino que*, а не *pero*."
+    },
+    {
+      "id": "argument-markers-20",
+      "type": "fill",
+      "q": "De todo ello se desprende que la empresa ___ (mentir) a sus clientes el año pasado.",
+      "answer": [
+        "mintió"
+      ],
+      "why": "Після *se desprende que* — indicativo, бо це твердження. Подія торік завершена: *mintió*, з *e → i*."
+    },
+    {
+      "id": "argument-markers-21",
+      "type": "order",
+      "words": [
+        "Huelga",
+        "decir",
+        "que",
+        "nadie",
+        "lo",
+        "creyó"
+      ],
+      "answer": [
+        "Huelga decir que nadie lo creyó"
+      ],
+      "hint": "Зайве казати, що ніхто йому не повірив.",
+      "why": "*Huelga* + інфінітив + *que*, без *de*. *Nadie* перед дієсловом не потребує *no*."
+    },
+    {
+      "id": "argument-markers-22",
+      "type": "order",
+      "words": [
+        "Cabe",
+        "preguntarse",
+        "si",
+        "la",
+        "medida",
+        "es",
+        "justa"
+      ],
+      "answer": [
+        "Cabe preguntarse si la medida es justa",
+        "Cabe preguntarse si es justa la medida"
+      ],
+      "hint": "Постає питання, чи справедливий цей захід.",
+      "why": "Після *cabe* одразу інфінітив, далі *si* — «чи»."
+    },
+    {
+      "id": "argument-markers-23",
+      "type": "order",
+      "words": [
+        "De",
+        "ello",
+        "se",
+        "desprende",
+        "que",
+        "el",
+        "texto",
+        "es",
+        "falso"
+      ],
+      "answer": [
+        "De ello se desprende que el texto es falso",
+        "De ello se desprende que es falso el texto"
+      ],
+      "hint": "Із цього випливає, що текст підроблений.",
+      "why": "*Desprenderse de* щось — *de ello* на початку; перед *que* прийменника немає, далі indicativo."
+    },
+    {
+      "id": "argument-markers-24",
+      "type": "order",
+      "words": [
+        "Cierto",
+        "es",
+        "que",
+        "no",
+        "tenemos",
+        "pruebas"
+      ],
+      "answer": [
+        "Cierto es que no tenemos pruebas",
+        "Es cierto que no tenemos pruebas"
+      ],
+      "hint": "Правда, доказів у нас немає.",
+      "why": "Книжний порядок *cierto es que* рівнозначний звичайному *es cierto que*."
+    },
+    {
+      "id": "argument-markers-25",
+      "type": "order",
+      "words": [
+        "No",
+        "es",
+        "menos",
+        "cierto",
+        "que",
+        "faltan",
+        "datos"
+      ],
+      "answer": [
+        "No es menos cierto que faltan datos"
+      ],
+      "hint": "Правда й те, що бракує даних.",
+      "why": "*No es menos cierto que* + indicativo повертає розмову до власного доводу."
+    }
+  ]
+}

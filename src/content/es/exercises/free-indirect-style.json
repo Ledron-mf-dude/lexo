@@ -1,0 +1,309 @@
+{
+  "questions": [
+    {
+      "id": "free-indirect-style-1",
+      "type": "choice",
+      "q": "«Marta cerró el portátil. ¿Para qué seguir? Nadie iba a leer aquel informe». Чиї слова в другому й третьому реченнях?",
+      "options": [
+        "Думки Марти, вплетені в текст оповідача.",
+        "Дослівна цитата в лапках.",
+        "Опис кімнати голосом оповідача.",
+        "Непряма мова з дієсловом мовлення."
+      ],
+      "answer": 0,
+      "why": "Питання й розчарування належать Марті, але немає ні внутрішніх лапок, ні *pensó que*, а час минулий (*iba*). Це вільна непряма мова."
+    },
+    {
+      "id": "free-indirect-style-2",
+      "type": "choice",
+      "q": "Вільна непряма мова. «Ya he esperado bastante», думає Луїс. → Luis miró el reloj. Ya ___ bastante.",
+      "options": [
+        "ha esperado",
+        "espera",
+        "había esperado",
+        "habrá esperado"
+      ],
+      "answer": 2,
+      "why": "Часи зсуваються, як після *dijo que*: perfecto *he esperado* → pluscuamperfecto *había esperado*. *Ha esperado* змінило б лише особу, а не час."
+    },
+    {
+      "id": "free-indirect-style-3",
+      "type": "choice",
+      "q": "Вільна непряма мова. «Mañana será otro día», думає Ана. → Ana apagó la luz. Mañana ___ otro día.",
+      "options": [
+        "será",
+        "sería",
+        "es",
+        "sea"
+      ],
+      "answer": 1,
+      "why": "Futuro героя стає condicional: *será → sería*. Слово *mañana* лишається, бо ми дивимося очима Ани."
+    },
+    {
+      "id": "free-indirect-style-4",
+      "type": "choice",
+      "q": "«Se preguntó si llegaría a tiempo». Який це спосіб передати думку?",
+      "options": [
+        "Вільна непряма мова: немає дієслова мовлення.",
+        "Пряма мова: слова наведено дослівно.",
+        "Опис: думки тут немає.",
+        "Непряма мова: є дієслово і si."
+      ],
+      "answer": 3,
+      "why": "*Se preguntó si* прямо називає думку й приєднує її сполучником — це звичайна непряма мова. У вільній було б просто *¿Llegaría a tiempo?*"
+    },
+    {
+      "id": "free-indirect-style-5",
+      "type": "choice",
+      "q": "Де тут вільна непряма мова?",
+      "options": [
+        "Abrió la nevera. ¡Otra vez vacía! ¿Es que nadie compraba nunca nada?",
+        "Abrió la nevera y pensó: «¡Otra vez vacía!».",
+        "Abrió la nevera y se quejó de que estuviera vacía.",
+        "Abrió la nevera, que estaba vacía, y la cerró despacio."
+      ],
+      "answer": 0,
+      "why": "Вигук і питання героя стоять у тексті без *pensó* й лапок, а час минулий: *compraba*. Далі — пряма мова, непряма мова і простий опис."
+    },
+    {
+      "id": "free-indirect-style-6",
+      "type": "choice",
+      "q": "Ana dejó el bolso en el suelo y pensó: «No puedo más». Як передати її думку вільною непрямою мовою?",
+      "options": [
+        "Ana dejó el bolso en el suelo. No puede más.",
+        "Ana dejó el bolso en el suelo y pensó que no podía más.",
+        "Ana dejó el bolso en el suelo. No podía más.",
+        "Ana dejó el bolso en el suelo y dijo: «No podía más»."
+      ],
+      "answer": 2,
+      "why": "Прибираємо *pensó* й лапки, зсуваємо час: *puedo → podía*. Варіант із *pensó que* правильний, але це вже звичайна непряма мова."
+    },
+    {
+      "id": "free-indirect-style-7",
+      "type": "choice",
+      "q": "Pablo pensó: «¿Dónde he dejado las llaves?». Як це звучить у вільній непрямій мові?",
+      "options": [
+        "¿Dónde ha dejado las llaves?",
+        "¿Dónde había dejado las llaves?",
+        "Se preguntó dónde había dejado las llaves.",
+        "¿Dónde dejará las llaves?"
+      ],
+      "answer": 1,
+      "why": "Питання лишається питанням, а perfecto стає pluscuamperfecto: *había dejado*. Із *se preguntó* вийшла б звичайна непряма мова."
+    },
+    {
+      "id": "free-indirect-style-8",
+      "type": "choice",
+      "q": "Eva pensó: «Iré mañana y se lo diré todo». Оберіть вільну непряму мову.",
+      "options": [
+        "Irá mañana y se lo dirá todo.",
+        "Fue mañana y se lo dijo todo.",
+        "Dijo que iría mañana y se lo diría todo.",
+        "Iría mañana y se lo diría todo."
+      ],
+      "answer": 3,
+      "why": "Обидва futuro стають condicional: *iría, diría*, а *mañana* лишається. *Fue mañana* неможливе, а з *dijo que* це звичайна непряма мова."
+    },
+    {
+      "id": "free-indirect-style-9",
+      "type": "choice",
+      "q": "«El director leyó la carta. ¡Qué disparate! Ahora tendría que buscar a otro». Хто вважає це дурницею?",
+      "options": [
+        "Директор.",
+        "Автор листа.",
+        "Оповідач від себе.",
+        "Читач листа, але не директор."
+      ],
+      "answer": 0,
+      "why": "Вигук стоїть одразу після *leyó*, а *ahora tendría que buscar* — клопіт саме директора. Це його думка без *pensó*."
+    },
+    {
+      "id": "free-indirect-style-10",
+      "type": "choice",
+      "q": "«Madrid, 1950. Julia perdió el empleo. ¿Qué iba a hacer ahora?» Чому тут ahora, а не entonces?",
+      "options": [
+        "Це помилка: про минуле кажуть лише entonces.",
+        "Це «тепер» читача, у наші дні.",
+        "Це «тепер» самої Юлії.",
+        "Тут ahora означає «незабаром»."
+      ],
+      "answer": 2,
+      "why": "У вільній непрямій мові слова часу лишаються від героя: *ahora* поруч із минулим *iba* цілком правильне."
+    },
+    {
+      "id": "free-indirect-style-11",
+      "type": "choice",
+      "q": "«Julia miró por la ventana. Llovía. Claro, justo hoy que estrenaba zapatos». Що найясніше видає голос Юлії?",
+      "options": [
+        "miró por la ventana",
+        "Claro, justo hoy",
+        "Julia",
+        "Llovía"
+      ],
+      "answer": 1,
+      "why": "Розмовне *claro* й докірливе *justo hoy* — слова самої Юлії. *Miró* і *llovía* так само міг би сказати спокійний оповідач."
+    },
+    {
+      "id": "free-indirect-style-12",
+      "type": "choice",
+      "q": "Вільна непряма мова. «Ojalá no me haya visto nadie». → Cerró la puerta. Ojalá no la ___ nadie.",
+      "options": [
+        "había visto",
+        "habría visto",
+        "ha visto",
+        "hubiera visto"
+      ],
+      "answer": 3,
+      "why": "Після *ojalá* завжди subjuntivo, а час зсувається: *haya visto → hubiera visto*. Решта форм — indicativo й condicional, після *ojalá* вони неможливі."
+    },
+    {
+      "id": "free-indirect-style-13",
+      "type": "choice",
+      "q": "«Nadie llegaba. Bueno, peor para ellos: él no pensaba esperar más». Що подумав герой дослівно?",
+      "options": [
+        "«Yo no pienso esperar más».",
+        "«Yo no pensaba esperar más».",
+        "«Él no piensa esperar más».",
+        "«Tú no piensas esperar más»."
+      ],
+      "answer": 0,
+      "why": "Повертаємо першу особу й теперішній час: *él no pensaba → yo no pienso*. Саме ці дві речі й змінює вільна непряма мова."
+    },
+    {
+      "id": "free-indirect-style-14",
+      "type": "fill",
+      "q": "Вільна непряма мова. «He perdido el tren». → Ana se sentó en el andén. ___ (perder) el tren.",
+      "answer": [
+        "Había perdido"
+      ],
+      "why": "Perfecto героя стає pluscuamperfecto: *he perdido → había perdido*. Без *pensó* і без *que*."
+    },
+    {
+      "id": "free-indirect-style-15",
+      "type": "fill",
+      "q": "Вільна непряма мова. «¿Quién me ayudará?» → Luis colgó el teléfono. ¿Quién lo ___ (ayudar)?",
+      "answer": [
+        "ayudaría",
+        "iba a ayudar"
+      ],
+      "why": "Futuro *ayudará* стає condicional *ayudaría*; можливе й *iba a ayudar*. *Me* перетворилося на *lo*, бо про Луїса кажемо в третій особі."
+    },
+    {
+      "id": "free-indirect-style-16",
+      "type": "fill",
+      "q": "Вільна непряма мова. «Esto no tiene sentido». → Marta releyó la nota. Aquello no ___ (tener) sentido.",
+      "answer": [
+        "tenía"
+      ],
+      "why": "Presente героя стає imperfecto: *tiene → tenía*. Це не опис, а думка Марти."
+    },
+    {
+      "id": "free-indirect-style-17",
+      "type": "fill",
+      "q": "Eva se sentó en la cama y se preguntó qué ___ (ir) a decirle a su padre.",
+      "answer": [
+        "iba"
+      ],
+      "why": "Непряма мова після минулого *se preguntó*: *voy a decir → iba a decir*."
+    },
+    {
+      "id": "free-indirect-style-18",
+      "type": "fill",
+      "q": "Вільна непряма мова. «¿Por qué no me llaman?» → Marta miró el móvil. ¿Por qué no ___ llamaban?",
+      "answer": [
+        "la"
+      ],
+      "hint": "(займенник)",
+      "why": "Перша особа стає третьою: *me → la*, бо йдеться про Марту, а *llamar* має прямий додаток."
+    },
+    {
+      "id": "free-indirect-style-19",
+      "type": "fill",
+      "q": "Aquella tarde Pablo pensó que ya ___ (hablar) demasiado y se calló.",
+      "answer": [
+        "había hablado"
+      ],
+      "why": "Після минулого *pensó que* дія, яка вже відбулася, — pluscuamperfecto: *había hablado*."
+    },
+    {
+      "id": "free-indirect-style-20",
+      "type": "fill",
+      "q": "Вільна непряма мова. «Lo haré mañana». → Eva apagó el ordenador. Lo ___ (hacer) mañana.",
+      "answer": [
+        "haría",
+        "iba a hacer"
+      ],
+      "why": "*Haré → haría*; можливе й *iba a hacer*. *Mañana* залишаємо: це слово самої Еви."
+    },
+    {
+      "id": "free-indirect-style-21",
+      "type": "order",
+      "words": [
+        "Qué",
+        "iba",
+        "a",
+        "hacer",
+        "ahora",
+        "sin",
+        "trabajo"
+      ],
+      "answer": [
+        "Qué iba a hacer ahora sin trabajo",
+        "Qué iba a hacer sin trabajo ahora",
+        "Ahora qué iba a hacer sin trabajo",
+        "Sin trabajo qué iba a hacer ahora"
+      ],
+      "hint": "Що ж їй тепер робити без роботи? (думка героїні в тексті)",
+      "why": "Час зсунуто (*voy a → iba a*), а *ahora* лишилося: вільна непряма мова."
+    },
+    {
+      "id": "free-indirect-style-22",
+      "type": "order",
+      "words": [
+        "Mañana",
+        "sería",
+        "otro",
+        "día"
+      ],
+      "answer": [
+        "Mañana sería otro día"
+      ],
+      "hint": "Завтра буде новий день. (думка героя в тексті)",
+      "why": "Futuro *será* стає *sería*; *mañana* — слово героя."
+    },
+    {
+      "id": "free-indirect-style-23",
+      "type": "order",
+      "words": [
+        "Se",
+        "preguntó",
+        "si",
+        "alguien",
+        "la",
+        "recordaría"
+      ],
+      "answer": [
+        "Se preguntó si alguien la recordaría",
+        "Se preguntó si la recordaría alguien"
+      ],
+      "hint": "Вона замислилася, чи хтось її згадає.",
+      "why": "Непряма мова: *se preguntó si*, без *que*, а майбутнє стає condicional."
+    },
+    {
+      "id": "free-indirect-style-24",
+      "type": "order",
+      "words": [
+        "Claro",
+        "que",
+        "no",
+        "pensaba",
+        "disculparse"
+      ],
+      "answer": [
+        "Claro que no pensaba disculparse"
+      ],
+      "hint": "Звісно, він не збирався вибачатися. (думка героя в тексті)",
+      "why": "Розмовне *claro que* видає голос героя, а imperfecto *pensaba* замінює його *pienso*."
+    }
+  ]
+}

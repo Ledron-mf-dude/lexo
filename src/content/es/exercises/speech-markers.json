@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "speech-markers-1",
+      "type": "choice",
+      "q": "—Ayer cené con Ana y Pablo. —¡Qué bien! ___, ¿a qué hora es la reunión de mañana?",
+      "options": [
+        "Por cierto",
+        "Mejor dicho",
+        "Ni nada",
+        "Conque"
+      ],
+      "answer": 0,
+      "why": "Співрозмовник різко змінює тему, отже, «до речі» — *por cierto*. *Mejor dicho* виправляє сказане, *conque* вводить висновок, а *ni nada* стоїть лише в кінці іронічної фрази."
+    },
+    {
+      "id": "speech-markers-2",
+      "type": "choice",
+      "q": "Llega el martes; ___, el miércoles, que el martes está en Bilbao.",
+      "options": [
+        "conque",
+        "digo",
+        "pues nada",
+        "si es que"
+      ],
+      "answer": 1,
+      "why": "Людина обмовилася й виправляє день — *digo*, «тобто». *Conque* — «отже», *pues nada* закриває розмову, *si es que* пояснює з докором."
+    },
+    {
+      "id": "speech-markers-3",
+      "type": "choice",
+      "q": "—Bueno, tengo que colgar. —___, ya hablamos mañana. ¡Hasta luego!",
+      "options": [
+        "Mira que",
+        "Mejor dicho",
+        "Pues nada",
+        "Digo"
+      ],
+      "answer": 2,
+      "why": "Розмова завершується — *pues nada*, «ну, гаразд». *Mejor dicho* і *digo* щось виправляють, а *mira que* вводить докір."
+    },
+    {
+      "id": "speech-markers-4",
+      "type": "choice",
+      "q": "Perdona, me he ido del tema. ___: llegamos al hotel y no había habitación.",
+      "options": [
+        "Ni que fuera",
+        "Digo yo",
+        "Y tal",
+        "A lo que iba"
+      ],
+      "answer": 3,
+      "why": "Мовець повертається до розповіді після відступу — *a lo que iba*, «так от». *Digo yo* — «я так думаю», *y tal* — «і таке інше», *ni que fuera* — іронічне «ніби»."
+    },
+    {
+      "id": "speech-markers-5",
+      "type": "choice",
+      "q": "¡___ eres cabezota! Te lo he explicado cien veces.",
+      "options": [
+        "Mira que",
+        "Ni que",
+        "Pues nada",
+        "Total"
+      ],
+      "answer": 0,
+      "why": "Докір і подив із indicativo — *mira que eres*, «ну й упертий же ти». *Ni que* потребувало б *fueras*, а *pues nada* і *total* закривають тему."
+    },
+    {
+      "id": "speech-markers-6",
+      "type": "choice",
+      "q": "«—Te devuelvo el dinero mañana, de verdad. —Ya. Como las otras tres veces.» Що тут означає ya?",
+      "options": [
+        "«вже»: гроші повернуто",
+        "недовіру: «ага, аякже»",
+        "щиру подяку",
+        "«негайно»"
+      ],
+      "answer": 1,
+      "why": "Далі нагадують, що обіцянку тричі не виконали, отже, сухе *ya* — це «ну-ну, не вірю». Значення «вже» тут не має дієслова, до якого належало б."
+    },
+    {
+      "id": "speech-markers-7",
+      "type": "choice",
+      "q": "Мама з гордістю каже: «¡No es listo ni nada, mi niño!» Що вона думає?",
+      "options": [
+        "Син не надто кмітливий.",
+        "Син зовсім некмітливий.",
+        "Син дуже кмітливий.",
+        "Син нічого не вчить."
+      ],
+      "answer": 2,
+      "why": "Іронічне *no… ni nada* означає протилежне: «ой і кмітливий!». Дослівне прочитання «не кмітливий» — пастка, його спростовує гордий тон."
+    },
+    {
+      "id": "speech-markers-8",
+      "type": "choice",
+      "q": "Ya son las once, ___ a la cama ahora mismo.",
+      "options": [
+        "con que",
+        "con qué",
+        "porque",
+        "conque"
+      ],
+      "answer": 3,
+      "why": "«Отже, тож» — *conque*, одним словом. *Con que* окремо означає «яким», *con qué* — питання «чим?», а *porque* вводить причину, не наслідок."
+    },
+    {
+      "id": "speech-markers-9",
+      "type": "choice",
+      "q": "La pluma ___ firmó el contrato era de su abuelo.",
+      "options": [
+        "con que",
+        "conque",
+        "con qué",
+        "porque"
+      ],
+      "answer": 0,
+      "why": "«Ручка, якою він підписав» — прийменник *con* + відносне *que*, окремо; те саме, що *con la que*. *Conque* разом — «отже», а *qué* зі знаком наголосу буває в питаннях."
+    },
+    {
+      "id": "speech-markers-10",
+      "type": "choice",
+      "q": "—¿Vienes a la fiesta? —¿___? ¡Pues claro!",
+      "options": [
+        "Qué si voy",
+        "Que si voy",
+        "Si que voy",
+        "Que voy si"
+      ],
+      "answer": 1,
+      "why": "Перепитуючи питання так-ні, його повторюють через *que si*: *¿Que si voy?* Тут *que* без знака наголосу, бо це не «що?», а сполучник."
+    },
+    {
+      "id": "speech-markers-11",
+      "type": "choice",
+      "q": "No paro en todo el día: que si el trabajo, ___ los niños, que si la casa…",
+      "options": [
+        "como si",
+        "si no",
+        "que si",
+        "ni que"
+      ],
+      "answer": 2,
+      "why": "Роздратований перелік будується на повторі *que si… que si*: «то робота, то діти». *Como si* — «ніби», *si no* — «якщо не»."
+    },
+    {
+      "id": "speech-markers-12",
+      "type": "choice",
+      "q": "¡___ millonario! Siempre quiere ir a los mejores hoteles.",
+      "options": [
+        "Ni que es",
+        "Mira que fuera",
+        "Si es que fuera",
+        "Ni que fuera"
+      ],
+      "answer": 3,
+      "why": "«Ніби він мільйонер!» — *ni que* + imperfecto de subjuntivo. *Ni que es* неможливе, а після *mira que* і *si es que* стоїть indicativo."
+    },
+    {
+      "id": "speech-markers-13",
+      "type": "choice",
+      "q": "«Es carísimo; vamos, que no lo compro ni loco». Що тут означає vamos?",
+      "options": [
+        "«коротше кажучи»",
+        "«ходімо»",
+        "«ми йдемо»",
+        "«швидше!»"
+      ],
+      "answer": 0,
+      "why": "Посеред фрази між паузами *vamos* підсумовує й підсилює сказане: «коротше, не куплю». Ніхто нікуди не йде, тож «ходімо» не пасує."
+    },
+    {
+      "id": "speech-markers-14",
+      "type": "choice",
+      "q": "«Algún motivo tendrá, digo yo». Що додає digo yo?",
+      "options": [
+        "«я вже це казав»",
+        "«мабуть, я так думаю»",
+        "«це мій наказ»",
+        "«передай мої слова»"
+      ],
+      "answer": 1,
+      "why": "*Digo yo* наприкінці робить твердження обережним: це лише моя думка. Дослівне «я кажу» тут не наказ і не повтор."
+    },
+    {
+      "id": "speech-markers-15",
+      "type": "fill",
+      "q": "___ todo esto, ¿quién ha pagado la cena?",
+      "answer": [
+        "A"
+      ],
+      "hint": "(прийменник)",
+      "why": "«До речі, а тим часом» — сталий вислів *a todo esto*: згадали те, про що всі забули."
+    },
+    {
+      "id": "speech-markers-16",
+      "type": "fill",
+      "q": "¡Mira que te lo ___ (decir, yo) ayer! Y no me hiciste caso.",
+      "answer": [
+        "dije"
+      ],
+      "why": "Докір *mira que* стосується факту, тому indicativo; з *ayer* — indefinido: *dije*."
+    },
+    {
+      "id": "speech-markers-17",
+      "type": "fill",
+      "q": "¡Si es que nunca me ___ (escuchar, tú)! Así no podemos hablar.",
+      "answer": [
+        "escuchas"
+      ],
+      "hint": "(presente)",
+      "why": "*Si es que* пояснює з докором і бере indicativo: *escuchas*. Умови «якщо» тут немає."
+    },
+    {
+      "id": "speech-markers-18",
+      "type": "fill",
+      "q": "Es su primo; mejor ___, el primo de su mujer.",
+      "answer": [
+        "dicho"
+      ],
+      "hint": "(«точніше»; форма дієслова decir)",
+      "why": "«Точніше кажучи» — *mejor dicho*: замінюємо неточне слово точним. Це participio від *decir*."
+    },
+    {
+      "id": "speech-markers-19",
+      "type": "fill",
+      "q": "Hablando ___ Ana, ¿sabes que ha cambiado de trabajo?",
+      "answer": [
+        "de"
+      ],
+      "why": "«Якщо вже мова про Ану» — *hablando de* + ім'я. Так плавно переходять до нової теми."
+    },
+    {
+      "id": "speech-markers-20",
+      "type": "fill",
+      "q": "En ___, qué le vamos a hacer: otra vez será.",
+      "answer": [
+        "fin"
+      ],
+      "hint": "(«ну що ж»)",
+      "why": "*En fin* — «ну що ж»: мовець змирився й закриває тему."
+    },
+    {
+      "id": "speech-markers-21",
+      "type": "fill",
+      "q": "¡Ni que ___ (ser) tan difícil! Lo haces en cinco minutos.",
+      "answer": [
+        "fuera",
+        "fuese"
+      ],
+      "why": "*Ni que* + imperfecto de subjuntivo — «ніби це аж так важко»: *fuera* або *fuese*. Насправді це легко, тож уявне порівняння."
+    },
+    {
+      "id": "speech-markers-22",
+      "type": "order",
+      "words": [
+        "A",
+        "todo",
+        "esto",
+        "dónde",
+        "está",
+        "Ana"
+      ],
+      "answer": [
+        "A todo esto, dónde está Ana",
+        "Dónde está Ana, a todo esto"
+      ],
+      "hint": "А до речі, де Ана?",
+      "why": "*A todo esto* — сталий вислів із *esto*, не *eso*. Зазвичай він стоїть на початку, з комою."
+    },
+    {
+      "id": "speech-markers-23",
+      "type": "order",
+      "words": [
+        "Mira",
+        "que",
+        "eres",
+        "pesado"
+      ],
+      "answer": [
+        "Mira que eres pesado"
+      ],
+      "hint": "Ну й нудний же ти!",
+      "why": "*Mira que* + indicativo *eres*: докір другові. *Seas* тут було б помилкою."
+    },
+    {
+      "id": "speech-markers-24",
+      "type": "order",
+      "words": [
+        "Pues",
+        "nada",
+        "ya",
+        "hablaremos",
+        "mañana"
+      ],
+      "answer": [
+        "Pues nada, ya hablaremos mañana",
+        "Pues nada, mañana ya hablaremos"
+      ],
+      "hint": "Ну гаразд, завтра поговоримо.",
+      "why": "*Pues nada* закриває розмову й стоїть на початку репліки. *Ya* з майбутнім часом заспокоює: «ще поговоримо»."
+    },
+    {
+      "id": "speech-markers-25",
+      "type": "order",
+      "words": [
+        "Algo",
+        "habrá",
+        "que",
+        "hacer",
+        "digo",
+        "yo"
+      ],
+      "answer": [
+        "Algo habrá que hacer, digo yo",
+        "Habrá que hacer algo, digo yo",
+        "Algo, digo yo, habrá que hacer"
+      ],
+      "hint": "Щось таки треба буде зробити, я так думаю.",
+      "why": "*Digo yo* додають після думки, щоб пом'якшити її. *Habrá que* + інфінітив — «треба буде»."
+    }
+  ]
+}

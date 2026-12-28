@@ -95,7 +95,7 @@ tags: [se los dije, capaz que, vos querés, vení, no más, nomás, ahorita, qu�
 - ✗ *Vosotros esperen aquí un momento.* → ✓ *Vosotros **esperad** aquí un momento.* / *Ustedes esperen aquí un momento.*
 - ✗ *Chicos, ¿vosotros sabe dónde está la parada?* → ✓ *Chicos, ¿vosotros **sabéis** dónde está la parada?* / *Chicos, ¿ustedes saben dónde está la parada?*
 - ✗ *Usted querés un café, ¿verdad?* → ✓ *Usted **quiere** un café, ¿verdad?* / *Vos querés un café, ¿verdad?*
-- ✗ *Chicos, os ruego que se sienten.* → ✓ *Chicos, os ruego que **os sentéis**.* / *Chicos, les ruego que se sienten.*
+- ✗ *Chicos, os ruego que se sienten en vuestros sitios.* → ✓ *Chicos, os ruego que **os sentéis** en vuestros sitios.* / *Chicos, les ruego que se sienten en sus sitios.*
 - ✗ *Se los dije a mis padres: me caso.* (у Латинській Америці — звичайна форма) → ✓ *Se **lo** dije a mis padres: me caso.*
 - ✗ *Tu prima habla muy lindo.* (латиноамериканське) → ✓ *Tu prima habla muy **bien**.*
 - ✗ *La farmacia abre hasta las diez, ahora está cerrada.* (регіональне: Мексика, Центральна Америка) → ✓ *La farmacia **no** abre hasta las diez, ahora está cerrada.*
