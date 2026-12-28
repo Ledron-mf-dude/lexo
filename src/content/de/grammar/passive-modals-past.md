@@ -99,7 +99,7 @@ Konjunktiv II модального робить думку м'якшою: «тр
 
 ## Пастки перекладу
 
-- «Рахунок **треба було оплатити**» — оплатили? *Er **musste** bezahlt werden*. Не оплатили? *Er **hätte** bezahlt werden **müssen***. Українською речення однакове.
+- «Рахунок **треба було оплатити**» — оплатили? *Sie **musste** bezahlt werden*. Не оплатили? *Sie **hätte** bezahlt werden **müssen***. Українською речення однакове.
 - «Помилку **можна було** помітити» (але не помітили) — *Der Fehler **hätte** bemerkt werden **können***.
 - «Кімнату вже **прибрали**, коли…» — *Das Zimmer **war** schon geputzt **worden***: Plusquamperfekt, *sein*, а не *hatte*.
 - «Дитину **знайшли б**» — *Das Kind **wäre** gefunden worden*: «дитину» стає підметом, а «б» — це *wäre*.

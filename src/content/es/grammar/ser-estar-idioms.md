@@ -28,7 +28,7 @@ tags: [ser pan comido, ser consciente, ser de esperar, estar al día, estar hech
 
 ## La reunión es en el aula 3: подія чи предмет
 
-«Де?» — зазвичай *estar*. Але якщо підмет — **подія**, яка відбувається (*la reunión, la boda, el concierto, la fiesta, la clase, el examen*), потрібне ***ser***:
+На питання «де це?» зазвичай відповідає *estar*. Але якщо підмет — **подія**, яка відбувається (*la reunión, la boda, el concierto, la fiesta, la clase, el examen*), потрібне ***ser***:
 
 | Подія відбувається: ser | Предмет чи людина міститься: estar |
 | --- | --- |
@@ -74,7 +74,7 @@ tags: [ser pan comido, ser consciente, ser de esperar, estar al día, estar hech
 
 1. Це сталий вислів? Згадайте його цілим: *ser pan comido*, але *estar hecho polvo*.
 2. Вислів про **властивість** речі (легка, нудна) — частіше *ser*; про **стан** (без сил, у курсі, дорого зараз) — *estar*.
-3. «Де?» про подію — *ser*; про предмет, людину чи місце — *estar*.
+3. «Де це?» про подію — *ser*; про предмет, людину чи місце — *estar*.
 4. *Interesado, consciente, delicado, atento*: вдача чи якість — *ser*, теперішній стан — *estar*.
 5. Узгодьте змінні слова: *hecha polvo, hartos, interesadas*.
 6. Подумайте про ситуацію: *un rollo, hecho polvo, negro* — для друзів, а не для офіційного листа.
