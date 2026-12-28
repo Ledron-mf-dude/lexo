@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "conjecture-concession-1",
+      "type": "choice",
+      "q": "—Pablo es listísimo. —___ muy listo, pero en clase no lo demuestra.",
+      "options": [
+        "Será",
+        "Sea",
+        "Fuera",
+        "Siendo"
+      ],
+      "answer": 0,
+      "why": "Ви погоджуєтеся лише на словах: «може, й розумний, але». Для теперішнього стану — futuro: *será*, а далі *pero*. *Sea* і *fuera* тут нема від чого залежати, а *siendo* не може бути дієсловом цього речення."
+    },
+    {
+      "id": "conjecture-concession-2",
+      "type": "choice",
+      "q": "—Luis ha estudiado muchísimo. —___ mucho, pero ha suspendido.",
+      "options": [
+        "Haya estudiado",
+        "Habrá estudiado",
+        "Será estudiado",
+        "Habrá estudiar"
+      ],
+      "answer": 1,
+      "why": "Факт *ha estudiado* у поступці стає *habrá estudiado*: «може, й учився, та не склав». *Haya estudiado* потребує головного дієслова, *será estudiado* — пасив, а після *habrá* потрібен participio, не інфінітив."
+    },
+    {
+      "id": "conjecture-concession-3",
+      "type": "choice",
+      "q": "—Tu abuelo era muy pobre de joven. —___ pobre, pero nunca se quejaba.",
+      "options": [
+        "Será",
+        "Sea",
+        "Sería",
+        "Siendo"
+      ],
+      "answer": 2,
+      "why": "Ідеться про стан у минулому (*era*, *se quejaba*), тому поступка стоїть у condicional: *sería*. *Será* говорило б про тепер і не узгоджується з *se quejaba*."
+    },
+    {
+      "id": "conjecture-concession-4",
+      "type": "choice",
+      "q": "—El vecino presume de coche nuevo. —Tendrá mucho dinero, pero vive como un pobre. Що каже друга людина?",
+      "options": [
+        "Він розбагатіє, але житиме бідно.",
+        "Йому потрібно багато грошей, щоб жити.",
+        "Колись він мав гроші, а тепер бідний.",
+        "Може, гроші в нього й є, але з його життя цього не видно."
+      ],
+      "answer": 3,
+      "why": "*Tendrá… pero* — поступка про теперішнє: «може, й має, але». Майбутнього часу тут немає: друга частина *vive* показує, що мова про зараз."
+    },
+    {
+      "id": "conjecture-concession-5",
+      "type": "choice",
+      "q": "—Están llamando a la puerta. —¿Quién ___ a estas horas?",
+      "options": [
+        "será",
+        "sería",
+        "sea",
+        "fuera"
+      ],
+      "answer": 0,
+      "why": "Питання до себе про теперішню мить: «хто б це?» — futuro *será*. *Sería* — про минуле, а українське «б» тут нічого не змінює; subjuntivo *sea, fuera* в такому питанні неможливий."
+    },
+    {
+      "id": "conjecture-concession-6",
+      "type": "choice",
+      "q": "«¡Será posible! Me han vuelto a cobrar dos veces el mismo billete». Що передає ¡Será posible!?",
+      "options": [
+        "надію: «Це ще можливо!»",
+        "обурення: «Та що ж це таке!»",
+        "питання про майбутнє: «Чи це буде можливо?»",
+        "дозвіл: «Так можна»"
+      ],
+      "answer": 1,
+      "why": "*¡Será posible!* — сталий вигук подиву чи обурення. Далі названо причину: з людини двічі взяли гроші. Про майбутнє мова не йде."
+    },
+    {
+      "id": "conjecture-concession-7",
+      "type": "choice",
+      "q": "—He esperado el autobús cinco horas. —¡___! Como mucho, media hora.",
+      "options": [
+        "Ya será posible",
+        "Ya habrá quien",
+        "Ya será menos",
+        "Ya serás tonto"
+      ],
+      "answer": 2,
+      "why": "*Ya será menos* — «та не перебільшуй»: співрозмовник не вірить у п'ять годин і називає пів години. *Ya habrá quien* — незакінчене «знайдеться хтось, хто», решта — не сталі відповіді."
+    },
+    {
+      "id": "conjecture-concession-8",
+      "type": "choice",
+      "q": "Habrá quien ___ que exagero, pero yo lo vi así.",
+      "options": [
+        "decir",
+        "diciendo",
+        "dicho",
+        "diga"
+      ],
+      "answer": 3,
+      "why": "Після *habrá quien* («знайдуться такі, хто») потрібне особове дієслово в однині, звичайно subjuntivo: *diga*. Інфінітив, gerundio й participio не можуть бути присудком."
+    },
+    {
+      "id": "conjecture-concession-9",
+      "type": "choice",
+      "q": "Сусід просить у вас тисячу євро, і вдома ви кажете: «¿Se habrá creído que soy rico?». Що це означає?",
+      "options": [
+        "Він що, думає, що я багатій?",
+        "Колись він повірить, що я багатий.",
+        "Хай знає, що я багатий.",
+        "Невже я справді розбагатів?"
+      ],
+      "answer": 0,
+      "why": "*Se ha creído* → *se habrá creído*: здивоване припущення про щойно минуле з відтінком обурення. Це не майбутнє: людина вже так подумала."
+    },
+    {
+      "id": "conjecture-concession-10",
+      "type": "choice",
+      "q": "—Anoche te llamé y no contestaste. —Lo siento, no lo oí; ___ en la ducha.",
+      "options": [
+        "estaré",
+        "estaría",
+        "esté",
+        "estuviera"
+      ],
+      "answer": 1,
+      "why": "Здогад про вчорашній вечір: *estaba* → *estaría*. *Estaré* — здогад про тепер, а він суперечить слову *anoche*; subjuntivo без сполучника тут неможливий."
+    },
+    {
+      "id": "conjecture-concession-11",
+      "type": "choice",
+      "q": "Juan no abre la puerta. Puede que ___ dormido.",
+      "options": [
+        "está",
+        "estará",
+        "esté",
+        "estaría"
+      ],
+      "answer": 2,
+      "why": "Після *puede que* завжди subjuntivo: *esté*. Сам здогад уже виражено словом *puede*, тож *estará* зайве; правильно або *Puede que esté*, або просто *Estará dormido*."
+    },
+    {
+      "id": "conjecture-concession-12",
+      "type": "choice",
+      "q": "Друг забув ключі в машині, і ви, сміючись, кажете: «¡Serás tonto!». Що це означає?",
+      "options": [
+        "Колись ти порозумнішаєш.",
+        "Мабуть, ти був тоді малий.",
+        "Ти ж не станеш робити дурниць?",
+        "Ну й роззява ж ти!"
+      ],
+      "answer": 3,
+      "why": "*¡Serás* + прикметник*!* — жартівливий або сердитий докір про тепер. Дієслово у futuro, але ні майбутнього, ні питання тут немає."
+    },
+    {
+      "id": "conjecture-concession-13",
+      "type": "choice",
+      "q": "У якому реченні futuro — поступка («може, й так, але»)?",
+      "options": [
+        "Será la universidad más cara, pero no es la mejor.",
+        "Mañana será un día muy largo.",
+        "Serán las cinco; no tengo reloj.",
+        "¿Quién será ese señor de gris?"
+      ],
+      "answer": 0,
+      "why": "Поступка має другу частину з *pero*, яка заперечує сказане. *Mañana será* — справжнє майбутнє, *serán las cinco* — здогад про час, *¿quién será?* — питання до себе."
+    },
+    {
+      "id": "conjecture-concession-14",
+      "type": "choice",
+      "q": "Cuando llegamos al cine, la sala ya estaba a oscuras: la película ___.",
+      "options": [
+        "habrá empezado",
+        "habría empezado",
+        "haya empezado",
+        "empezará"
+      ],
+      "answer": 1,
+      "why": "Здогад про дію, що сталася раніше за минулий момент *llegamos*: *había empezado* → *habría empezado*. *Habrá empezado* підходить, коли ми судимо з теперішнього моменту."
+    },
+    {
+      "id": "conjecture-concession-15",
+      "type": "fill",
+      "q": "—Ana es muy simpática. —___ (ser) muy simpática, pero a mí ni me saluda.",
+      "answer": [
+        "Será"
+      ],
+      "hint": "(«може, й приємна, але»)",
+      "why": "Повторюєте чужу думку й не погоджуєтеся: futuro *será* + *pero*. Час теперішній, бо *saluda* — про зараз."
+    },
+    {
+      "id": "conjecture-concession-16",
+      "type": "fill",
+      "q": "Son las ocho y en la oficina no contesta nadie. Marta ya ___ (salir).",
+      "answer": [
+        "habrá salido"
+      ],
+      "hint": "(«мабуть, уже», два слова)",
+      "why": "Здогад про те, що вже сталося на цю мить: *ha salido* → *habrá salido*. Просте *saldrá* означало б, що вона ще тільки піде."
+    },
+    {
+      "id": "conjecture-concession-17",
+      "type": "fill",
+      "q": "No encuentro las gafas. ¿Dónde las ___ (poner, yo)?",
+      "answer": [
+        "habré puesto"
+      ],
+      "hint": "(питання до себе у futuro perfecto)",
+      "why": "«Куди ж я їх поклав?» — питання до себе про щойно минуле: *he puesto* → *habré puesto*. Participio від *poner* неправильний: *puesto*."
+    },
+    {
+      "id": "conjecture-concession-18",
+      "type": "fill",
+      "q": "—Tu abuelo tenía mal carácter. —___ (tener) mal carácter, pero nos quería mucho.",
+      "answer": [
+        "Tendría"
+      ],
+      "hint": "(«може, й мав, але»)",
+      "why": "Поступка про минуле: *tenía* → *tendría*, «може, й мав важкий характер, але». *Tendrá* говорило б про людину тепер."
+    },
+    {
+      "id": "conjecture-concession-19",
+      "type": "fill",
+      "q": "—¿A qué hora volvieron? —No miré el reloj; ___ (ser) las dos de la madrugada.",
+      "answer": [
+        "serían"
+      ],
+      "hint": "(здогад: «було десь зо дві»)",
+      "why": "Здогад про час у минулому: *eran las dos* → *serían las dos*. Число множини — через *las dos*."
+    },
+    {
+      "id": "conjecture-concession-20",
+      "type": "fill",
+      "q": "Lucía nunca llega tarde. Debe ___ haber mucho tráfico.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник, що показує здогад)",
+      "why": "*Deber de* + інфінітив — здогад: «мабуть, великі затори», те саме, що *habrá mucho tráfico*. Без *de* цей зміст теж трапляється, але тут прийменник потрібен у пропуску."
+    },
+    {
+      "id": "conjecture-concession-21",
+      "type": "fill",
+      "q": "Habrá ___ piense que fue un error, pero no me arrepiento.",
+      "answer": [
+        "quien",
+        "alguien que",
+        "gente que"
+      ],
+      "hint": "(«такі, хто»)",
+      "why": "*Habrá quien* + subjuntivo — «хтось, певно, подумає». Дієслово *piense* в однині, тому *quien*, а не *quienes*."
+    },
+    {
+      "id": "conjecture-concession-22",
+      "type": "order",
+      "words": [
+        "Será",
+        "caro",
+        "pero",
+        "merece",
+        "la",
+        "pena"
+      ],
+      "answer": [
+        "Será caro pero merece la pena"
+      ],
+      "hint": "Може, воно й дороге, але того варте.",
+      "why": "Поступка: futuro *será*, потім *pero* й те, що для вас важливіше."
+    },
+    {
+      "id": "conjecture-concession-23",
+      "type": "order",
+      "words": [
+        "Quién",
+        "habrá",
+        "dejado",
+        "la",
+        "puerta",
+        "abierta"
+      ],
+      "answer": [
+        "Quién habrá dejado la puerta abierta",
+        "Quién habrá dejado abierta la puerta"
+      ],
+      "hint": "Хто ж це лишив двері відчиненими?",
+      "why": "Питання до себе про щойно минуле — *habrá dejado*. Прикметник узгоджується з *la puerta*: *abierta*."
+    },
+    {
+      "id": "conjecture-concession-24",
+      "type": "order",
+      "words": [
+        "Habrá",
+        "quien",
+        "no",
+        "esté",
+        "de",
+        "acuerdo"
+      ],
+      "answer": [
+        "Habrá quien no esté de acuerdo"
+      ],
+      "hint": "Хтось, певно, не погодиться.",
+      "why": "*Habrá quien* + subjuntivo; *no* стоїть перед *esté*, а не перед *habrá*."
+    },
+    {
+      "id": "conjecture-concession-25",
+      "type": "order",
+      "words": [
+        "Habrá",
+        "estudiado",
+        "mucho",
+        "pero",
+        "ha",
+        "suspendido"
+      ],
+      "answer": [
+        "Habrá estudiado mucho pero ha suspendido"
+      ],
+      "hint": "Може, він багато вчився, але не склав.",
+      "why": "*Ha estudiado* → *habrá estudiado* для поступки; справжній факт *ha suspendido* лишається без змін."
+    }
+  ]
+}

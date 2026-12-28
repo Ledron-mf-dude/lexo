@@ -1,0 +1,330 @@
+{
+  "questions": [
+    {
+      "id": "result-intensive-1",
+      "type": "choice",
+      "q": "Había ___ ruido en la calle que no oíamos la televisión.",
+      "options": [
+        "tal",
+        "tan",
+        "muy",
+        "tan mucho"
+      ],
+      "answer": 0,
+      "why": "Перед іменником — *tal* (або *tanto*). *Tan* і *muy* стоять лише перед прикметником чи прислівником, а *tan mucho* не існує."
+    },
+    {
+      "id": "result-intensive-2",
+      "type": "choice",
+      "q": "Trabajó ___ que acabó en el hospital.",
+      "options": [
+        "tan",
+        "tanto",
+        "muy",
+        "tan mucho"
+      ],
+      "answer": 1,
+      "why": "Після дієслова — незмінне *tanto*. «Так багато» — одне слово, не *tan mucho*."
+    },
+    {
+      "id": "result-intensive-3",
+      "type": "choice",
+      "q": "___ eran sus nervios que se olvidó de saludar.",
+      "options": [
+        "Tal",
+        "Tan",
+        "Tales",
+        "Muy"
+      ],
+      "answer": 2,
+      "why": "Іменник *nervios* у множині, тому *tales*. *Tal* було б з одниною: *tal era su miedo*."
+    },
+    {
+      "id": "result-intensive-4",
+      "type": "choice",
+      "q": "Los dos hermanos discutieron hasta el punto ___ dejar de hablarse.",
+      "options": [
+        "que",
+        "a",
+        "para",
+        "de"
+      ],
+      "answer": 3,
+      "why": "*Hasta el punto de* + інфінітив — «аж до того, що». Без *de* цей зворот не будується."
+    },
+    {
+      "id": "result-intensive-5",
+      "type": "choice",
+      "q": "Nevó muchísimo, hasta el punto ___ cortaron la carretera.",
+      "options": [
+        "de que",
+        "que",
+        "de",
+        "para que"
+      ],
+      "answer": 0,
+      "why": "Далі особове дієслово, тому *hasta el punto de que*. Самого *que* досить лише з *tal*: *hasta tal punto que*."
+    },
+    {
+      "id": "result-intensive-6",
+      "type": "choice",
+      "q": "No soy tan ingenuo ___ creerme esa historia.",
+      "options": [
+        "que para",
+        "como para",
+        "para que",
+        "como que"
+      ],
+      "answer": 1,
+      "why": "«Не такий…, щоб» — *tan… como para* + інфінітив. *Para que* потребувало б subjuntivo й іншої особи."
+    },
+    {
+      "id": "result-intensive-7",
+      "type": "choice",
+      "q": "El ruido era tan fuerte que no ___ dormir en toda la noche.",
+      "options": [
+        "pudiéramos",
+        "podamos",
+        "pudimos",
+        "poder"
+      ],
+      "answer": 2,
+      "why": "Наслідок справді настав — indicativo: *pudimos*. Subjuntivo був би, якби міру заперечили: *no era tan fuerte que no pudiéramos*."
+    },
+    {
+      "id": "result-intensive-8",
+      "type": "choice",
+      "q": "Este ejercicio no es tan difícil que no ___ hacerlo tú solo.",
+      "options": [
+        "puedes",
+        "podrás",
+        "poder",
+        "puedas"
+      ],
+      "answer": 3,
+      "why": "Міру заперечено (*no es tan*), наслідку немає — subjuntivo *puedas*. Indicativo описував би реальний наслідок."
+    },
+    {
+      "id": "result-intensive-9",
+      "type": "choice",
+      "q": "«Si será despistado que salió en zapatillas». Що це означає?",
+      "options": [
+        "Він такий неуважний, що вийшов у капцях.",
+        "Якщо він неуважний, то вийде в капцях.",
+        "Може, він і неуважний, але вийшов у капцях.",
+        "Невідомо, чи він вийшов у капцях."
+      ],
+      "answer": 0,
+      "why": "Розмовне *si será… que* підсилює ознаку: це не умова й не сумнів, а подив. Наслідок *salió* — факт."
+    },
+    {
+      "id": "result-intensive-10",
+      "type": "choice",
+      "q": "«Había una de gente que no se podía andar». Скільки було людей?",
+      "options": [
+        "дуже мало",
+        "дуже багато",
+        "рівно одна людина",
+        "одна невелика група"
+      ],
+      "answer": 1,
+      "why": "Розмовне *una de* + іменник + *que* означає «стільки, що». Про кількість «один» тут не йдеться."
+    },
+    {
+      "id": "result-intensive-11",
+      "type": "choice",
+      "q": "Ya eres lo bastante mayor para ___ estas cosas.",
+      "options": [
+        "entiendas",
+        "entiendes",
+        "entender",
+        "que entender"
+      ],
+      "answer": 2,
+      "why": "Особа та сама (*tú*), тому *lo bastante… para* + інфінітив. *Entiendas* було б лише після *para que* з іншою особою."
+    },
+    {
+      "id": "result-intensive-12",
+      "type": "choice",
+      "q": "Esta caja pesa demasiado para que la ___ tú sola.",
+      "options": [
+        "llevas",
+        "llevar",
+        "llevarás",
+        "lleves"
+      ],
+      "answer": 3,
+      "why": "Підмети різні (коробка — ти), тому *para que* + subjuntivo: *lleves*. Інфінітив стоїть лише після *para* без *que*."
+    },
+    {
+      "id": "result-intensive-13",
+      "type": "choice",
+      "q": "Як сказати «Було так багато людей, що ми стояли»?",
+      "options": [
+        "Había tanta gente que estuvimos de pie.",
+        "Había tan mucha gente que estuvimos de pie.",
+        "Había tan gente que estuvimos de pie.",
+        "Había tanta gente como que estuvimos de pie."
+      ],
+      "answer": 0,
+      "why": "Перед іменником — *tanta*, узгоджене з *gente*, а наслідок вводить просте *que*. *Tan mucha* і *tan gente* неможливі."
+    },
+    {
+      "id": "result-intensive-14",
+      "type": "choice",
+      "q": "Está encantada con el barrio. ___ es así que ha rechazado un piso más barato.",
+      "options": [
+        "Muy",
+        "Tan",
+        "Más",
+        "Como"
+      ],
+      "answer": 1,
+      "why": "Сталий зворот *tan es así que* (або *tanto es así que*) підтверджує попередню думку: «настільки, що». З *muy* і *más* його не буває."
+    },
+    {
+      "id": "result-intensive-15",
+      "type": "choice",
+      "q": "Lo explicó de tal ___ que todos lo entendimos.",
+      "options": [
+        "vez",
+        "punto",
+        "manera",
+        "lado"
+      ],
+      "answer": 2,
+      "why": "*De tal manera que* (= *de tal modo que*) — «так, що». Слово *punto* має інший прийменник: *hasta tal punto que*."
+    },
+    {
+      "id": "result-intensive-16",
+      "type": "fill",
+      "q": "Hacía ___ calor que nadie salía a la calle.",
+      "answer": [
+        "tanto",
+        "tal"
+      ],
+      "hint": "(одне слово)",
+      "why": "Перед іменником *calor* — *tanto* або *tal*, обидва правильні. *Tan calor* неможливе."
+    },
+    {
+      "id": "result-intensive-17",
+      "type": "fill",
+      "q": "El susto fue ___ que se quedó sin voz.",
+      "answer": [
+        "tal",
+        "tanto"
+      ],
+      "hint": "(такий)",
+      "why": "Після *ser* — *tal que*: «переляк був такий, що»."
+    },
+    {
+      "id": "result-intensive-18",
+      "type": "fill",
+      "q": "Insistió mucho, hasta el punto ___ que tuvimos que aceptar.",
+      "answer": [
+        "de"
+      ],
+      "why": "З артиклем *el* потрібне *de*: *hasta el punto de que*. Без *de* — лише *hasta tal punto que*."
+    },
+    {
+      "id": "result-intensive-19",
+      "type": "fill",
+      "q": "No gano lo suficiente como ___ comprar un piso.",
+      "answer": [
+        "para"
+      ],
+      "why": "Достатність: *lo suficiente (como) para* + інфінітив. Українське «щоб» тут не *que*."
+    },
+    {
+      "id": "result-intensive-20",
+      "type": "fill",
+      "q": "Anoche Pablo estaba tan nervioso que no ___ (dormir) en toda la noche.",
+      "answer": [
+        "durmió"
+      ],
+      "why": "Наслідок — факт минулої ночі, тому indicativo: *durmió*, зі зміною *o → u*."
+    },
+    {
+      "id": "result-intensive-21",
+      "type": "fill",
+      "q": "No estoy tan cansada que no ___ (poder, yo) acompañarte a casa.",
+      "answer": [
+        "pueda"
+      ],
+      "why": "Заперечена міра *no estoy tan cansada* — subjuntivo: *pueda*. Мовець каже, що таки може."
+    },
+    {
+      "id": "result-intensive-22",
+      "type": "order",
+      "words": [
+        "Tal",
+        "era",
+        "su",
+        "miedo",
+        "que",
+        "no",
+        "salía"
+      ],
+      "answer": [
+        "Tal era su miedo que no salía"
+      ],
+      "hint": "Такий був його страх, що він не виходив.",
+      "why": "Книжний порядок: *tal* + *ser* + підмет + *que* + наслідок."
+    },
+    {
+      "id": "result-intensive-23",
+      "type": "order",
+      "words": [
+        "Dice",
+        "cada",
+        "cosa",
+        "que",
+        "te",
+        "deja",
+        "sin",
+        "palabras"
+      ],
+      "answer": [
+        "Dice cada cosa que te deja sin palabras"
+      ],
+      "hint": "Він таке каже, що аж слів бракує.",
+      "why": "Розмовне *cada* + іменник + *que*: «такі речі, що». Іменник завжди в однині."
+    },
+    {
+      "id": "result-intensive-24",
+      "type": "order",
+      "words": [
+        "Es",
+        "demasiado",
+        "tarde",
+        "para",
+        "llamar",
+        "a",
+        "tu",
+        "madre"
+      ],
+      "answer": [
+        "Es demasiado tarde para llamar a tu madre"
+      ],
+      "hint": "Запізно телефонувати твоїй мамі.",
+      "why": "*Demasiado* + прислівник + *para* + інфінітив — «занадто, щоб»."
+    },
+    {
+      "id": "result-intensive-25",
+      "type": "order",
+      "words": [
+        "Llovía",
+        "tanto",
+        "que",
+        "tuvimos",
+        "que",
+        "volver"
+      ],
+      "answer": [
+        "Llovía tanto que tuvimos que volver"
+      ],
+      "hint": "Дощ падав такий, що нам довелося повернутися.",
+      "why": "Після дієслова — *tanto*, далі *que* і наслідок в indicativo."
+    }
+  ]
+}

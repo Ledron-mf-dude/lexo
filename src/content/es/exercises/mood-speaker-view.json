@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "mood-speaker-view-1",
+      "type": "choice",
+      "q": "El restaurante está siempre lleno, pero eso no significa que ___ bueno.",
+      "options": [
+        "sea",
+        "es",
+        "ser",
+        "fue"
+      ],
+      "answer": 0,
+      "why": "Мовець відкидає висновок «отже, добрий», тому після *no significa que* — subjuntivo *sea*. *Es* було б твердженням, а саме цього він і не стверджує."
+    },
+    {
+      "id": "mood-speaker-view-2",
+      "type": "choice",
+      "q": "No cabe duda de que la ciudad ___ mucho en los últimos diez años.",
+      "options": [
+        "haya cambiado",
+        "ha cambiado",
+        "cambie",
+        "cambiara"
+      ],
+      "answer": 1,
+      "why": "«Поза сумнівом» — це ствердження, тому indicativo: *ha cambiado*. Заперечення *no* стосується сумніву, а не змін."
+    },
+    {
+      "id": "mood-speaker-view-3",
+      "type": "choice",
+      "q": "«No ignoro que es un trabajo difícil». Що каже мовець?",
+      "options": [
+        "Я не знав, що це важка робота.",
+        "Я не звертаю уваги на те, що робота важка.",
+        "Я добре знаю, що це важка робота.",
+        "Я сумніваюся, що робота важка."
+      ],
+      "answer": 2,
+      "why": "*Ignorar* — «не знати», отже *no ignoro que* — «чудово знаю». Два заперечення дають ствердження, тому далі indicativo *es*."
+    },
+    {
+      "id": "mood-speaker-view-4",
+      "type": "choice",
+      "q": "___ caro no importa: lo necesitamos hoy mismo.",
+      "options": [
+        "Que ser",
+        "Si sea",
+        "Es que sea",
+        "Que sea"
+      ],
+      "answer": 3,
+      "why": "Підрядна-тема на початку: *que* + subjuntivo — «те, що це дорого». Інфінітив був би без *que* (*ser caro*), а *si* з presente de subjuntivo не поєднується."
+    },
+    {
+      "id": "mood-speaker-view-5",
+      "type": "choice",
+      "q": "У якому реченні мовець стверджує, що Ана вдома?",
+      "options": [
+        "No cabe duda de que Ana está en casa.",
+        "No significa que Ana esté en casa.",
+        "No está claro que Ana esté en casa.",
+        "Dista de ser cierto que Ana esté en casa."
+      ],
+      "answer": 0,
+      "why": "*No cabe duda de que* + indicativo — упевнене ствердження. В інших реченнях subjuntivo *esté* показує, що мовець цього не стверджує."
+    },
+    {
+      "id": "mood-speaker-view-6",
+      "type": "choice",
+      "q": "Dista de ser cierto que todos los jóvenes ___ poco.",
+      "options": [
+        "leen",
+        "lean",
+        "leer",
+        "leerán"
+      ],
+      "answer": 1,
+      "why": "*Dista de ser cierto que* — «зовсім не правда, що»: думку відкинуто, тому subjuntivo *lean*. *Leen* означало б, що мовець із нею згоден."
+    },
+    {
+      "id": "mood-speaker-view-7",
+      "type": "choice",
+      "q": "No creo que tenga mala intención ni que ___ hacernos daño.",
+      "options": [
+        "quiere",
+        "querer",
+        "quiera",
+        "querrá"
+      ],
+      "answer": 2,
+      "why": "Обидві підрядні залежать від *no creo*, тож спосіб однаковий: *tenga… ni que quiera*. Перейти на *quiere* посередині не можна."
+    },
+    {
+      "id": "mood-speaker-view-8",
+      "type": "choice",
+      "q": "Es evidente que están cansados y que ___ unas vacaciones.",
+      "options": [
+        "necesiten",
+        "necesitar",
+        "necesitaran",
+        "necesitan"
+      ],
+      "answer": 3,
+      "why": "*Es evidente que* стверджує обидві частини: *están… y que necesitan*. Друга підрядна зберігає indicativo."
+    },
+    {
+      "id": "mood-speaker-view-9",
+      "type": "choice",
+      "q": "No creo que sea vago, sino que ___ agotado: trabaja doce horas al día.",
+      "options": [
+        "está",
+        "esté",
+        "estar",
+        "estuviera"
+      ],
+      "answer": 0,
+      "why": "Після *sino que* мовець каже, що думає насправді, тож стверджує: *está*. Subjuntivo *sea* лишається лише у відкинутій частині."
+    },
+    {
+      "id": "mood-speaker-view-10",
+      "type": "choice",
+      "q": "«Que no haya llamado no quiere decir que no venga». Що це означає?",
+      "options": [
+        "Він не подзвонив, тому не прийде.",
+        "Він не подзвонив, але, можливо, прийде.",
+        "Він сказав, що не прийде.",
+        "Він подзвонив і сказав, що прийде."
+      ],
+      "answer": 1,
+      "why": "*No quiere decir que* відкидає висновок «отже, не прийде». Перша частина *que no haya llamado* — просто тема розмови."
+    },
+    {
+      "id": "mood-speaker-view-11",
+      "type": "choice",
+      "q": "Imagina que mañana te ___ cien mil euros. ¿Qué harías con ellos?",
+      "options": [
+        "darían",
+        "dar",
+        "dieran",
+        "hayan dado"
+      ],
+      "answer": 2,
+      "why": "Уявна ситуація далека від життя (*¿qué harías?*), тому *dieran*, як після *si*. Condicional *darían* після *imagina que* — вплив українського «б»."
+    },
+    {
+      "id": "mood-speaker-view-12",
+      "type": "choice",
+      "q": "Que la empresa pierda dinero no implica que ___ a cerrar.",
+      "options": [
+        "va",
+        "ir",
+        "iría",
+        "vaya"
+      ],
+      "answer": 3,
+      "why": "*No implica que* відкидає висновок, тому subjuntivo *vaya*. Без *no* було б навпаки: *implica que va a cerrar*."
+    },
+    {
+      "id": "mood-speaker-view-13",
+      "type": "choice",
+      "q": "Як сказати «Я чудово знаю, що ти дуже зайнятий»?",
+      "options": [
+        "No ignoro que estás muy ocupado.",
+        "Ignoro que estás muy ocupado.",
+        "No significa que estés muy ocupado.",
+        "No quiere decir que estés muy ocupado."
+      ],
+      "answer": 0,
+      "why": "*No ignoro que* + indicativo — «добре знаю». *Ignoro* без *no* означає протилежне: «не знаю»."
+    },
+    {
+      "id": "mood-speaker-view-14",
+      "type": "choice",
+      "q": "El cartel rojo significa que no se ___ entrar.",
+      "options": [
+        "pueda",
+        "puede",
+        "poder",
+        "pudiera"
+      ],
+      "answer": 1,
+      "why": "Тут *significa que* без заперечення перед ним: ми пояснюємо зміст таблички, тобто стверджуємо. Subjuntivo потрібен після *no significa que*."
+    },
+    {
+      "id": "mood-speaker-view-15",
+      "type": "fill",
+      "q": "Que Pablo hable poco no quiere decir que ___ (ser) antipático.",
+      "answer": [
+        "sea"
+      ],
+      "why": "Висновок «мовчазний, отже, неприємний» відкинуто: *no quiere decir que sea*."
+    },
+    {
+      "id": "mood-speaker-view-16",
+      "type": "fill",
+      "q": "No cabe duda de que Lucía ___ (tener) razón: los datos de hoy lo demuestran.",
+      "answer": [
+        "tiene"
+      ],
+      "hint": "(теперішній час)",
+      "why": "*No cabe duda de que* — упевнене ствердження, тому indicativo: *tiene*."
+    },
+    {
+      "id": "mood-speaker-view-17",
+      "type": "fill",
+      "q": "Que el examen haya sido difícil no significa que ___ (estar) mal hecho.",
+      "answer": [
+        "esté",
+        "estuviera",
+        "estuviese"
+      ],
+      "why": "*No significa que* відкидає висновок, тому subjuntivo: *esté*. Про сам час іспиту можливе й *estuviera*."
+    },
+    {
+      "id": "mood-speaker-view-18",
+      "type": "fill",
+      "q": "Es evidente que en esta mesa ___ (faltar) dos sillas: somos seis y hay cuatro.",
+      "answer": [
+        "faltan"
+      ],
+      "why": "*Es evidente que* + indicativo. Підмет — *dos sillas*, тому множина: *faltan*."
+    },
+    {
+      "id": "mood-speaker-view-19",
+      "type": "fill",
+      "q": "Que no te lo haya contado no significa que te ___ (haber) mentido.",
+      "answer": [
+        "haya"
+      ],
+      "why": "Висновок «отже, збрехав» мовець не стверджує: *no significa que te haya mentido*. *Ha mentido* звучало б як звинувачення."
+    },
+    {
+      "id": "mood-speaker-view-20",
+      "type": "fill",
+      "q": "El silencio de Marta no implica que ella ___ (estar) de acuerdo con nosotros.",
+      "answer": [
+        "esté"
+      ],
+      "why": "*No implica que* + subjuntivo: з мовчання згода не випливає, отже *esté*."
+    },
+    {
+      "id": "mood-speaker-view-21",
+      "type": "fill",
+      "q": "No digo que el plan sea malo ni que ___ (haber) que cancelarlo.",
+      "answer": [
+        "haya"
+      ],
+      "why": "Обидві думки залежать від *no digo que*, тож і друга в subjuntivo: *sea… ni que haya*."
+    },
+    {
+      "id": "mood-speaker-view-22",
+      "type": "order",
+      "words": [
+        "Que",
+        "sea",
+        "caro",
+        "no",
+        "significa",
+        "que",
+        "sea",
+        "bueno"
+      ],
+      "answer": [
+        "Que sea caro no significa que sea bueno"
+      ],
+      "hint": "Те, що воно дороге, не означає, що воно добре.",
+      "why": "Перше *que sea* — тема розмови, друге *que sea* — відкинутий висновок. Обидва в subjuntivo."
+    },
+    {
+      "id": "mood-speaker-view-23",
+      "type": "order",
+      "words": [
+        "No",
+        "cabe",
+        "duda",
+        "de",
+        "que",
+        "tienes",
+        "razón"
+      ],
+      "answer": [
+        "No cabe duda de que tienes razón"
+      ],
+      "hint": "Поза сумнівом, ти маєш рацію.",
+      "why": "Сталий вислів *no cabe duda de que* + indicativo; *de* перед *que* обов'язкове в ретельному мовленні."
+    },
+    {
+      "id": "mood-speaker-view-24",
+      "type": "order",
+      "words": [
+        "Que",
+        "no",
+        "venga",
+        "Ana",
+        "no",
+        "importa"
+      ],
+      "answer": [
+        "Que no venga Ana no importa",
+        "Que Ana no venga no importa",
+        "No importa que no venga Ana",
+        "No importa que Ana no venga"
+      ],
+      "hint": "Те, що Ана не прийде, не має значення.",
+      "why": "Підрядна *que no venga* — у subjuntivo, бо ми її лише оцінюємо. Вона може стояти на початку або в кінці."
+    },
+    {
+      "id": "mood-speaker-view-25",
+      "type": "order",
+      "words": [
+        "No",
+        "ignoro",
+        "que",
+        "el",
+        "trabajo",
+        "es",
+        "duro"
+      ],
+      "answer": [
+        "No ignoro que el trabajo es duro",
+        "No ignoro que es duro el trabajo"
+      ],
+      "hint": "Я добре знаю, що робота важка.",
+      "why": "*No ignoro que* = «знаю, що», тому indicativo *es*."
+    }
+  ]
+}

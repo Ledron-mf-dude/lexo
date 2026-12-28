@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "infinitive-noun-1",
+      "type": "choice",
+      "q": "___ en los hospitales está prohibido.",
+      "options": [
+        "Fumar",
+        "Fumando",
+        "Fumado",
+        "Fuma"
+      ],
+      "answer": 0,
+      "why": "Підметом-дією буває лише інфінітив: *fumar está prohibido*. Gerundio *fumando* дію не називає, хоч українською тут іменник «паління»."
+    },
+    {
+      "id": "infinitive-noun-2",
+      "type": "choice",
+      "q": "El ___ tarde a la entrevista le costó el puesto.",
+      "options": [
+        "habiendo llegado",
+        "ha llegado",
+        "haber llegado",
+        "llegado"
+      ],
+      "answer": 2,
+      "why": "Конкретний минулий факт — *el haber* + participio. Після артикля можливий інфінітив *haber*, а не gerundio чи особова форма."
+    },
+    {
+      "id": "infinitive-noun-3",
+      "type": "choice",
+      "q": "El no saber idiomas le ___ muchas puertas.",
+      "options": [
+        "cerraron",
+        "cerró",
+        "cerrando",
+        "cerrar"
+      ],
+      "answer": 1,
+      "why": "Підмет — *el no saber idiomas*, одна дія, тому дієслово в однині: *cerró*. Множина *idiomas* і *puertas* на нього не впливає."
+    },
+    {
+      "id": "infinitive-noun-4",
+      "type": "choice",
+      "q": "Al ___ la directora, el puesto quedó libre.",
+      "options": [
+        "habiendo dimitido",
+        "ha dimitido",
+        "dimitida",
+        "haber dimitido"
+      ],
+      "answer": 3,
+      "why": "*Al* + інфінітив із *haber* дає причину: «оскільки директорка пішла у відставку». Підмет *la directora* стоїть після інфінітива."
+    },
+    {
+      "id": "infinitive-noun-5",
+      "type": "choice",
+      "q": "Me despertó ___ de los vecinos en la escalera.",
+      "options": [
+        "el ir y venir",
+        "la ir y venir",
+        "el ir y viniendo",
+        "el yendo y viniendo"
+      ],
+      "answer": 0,
+      "why": "*El ir y venir* — сталий іменник «біганина». Інфінітиви-іменники завжди чоловічого роду, а gerundio іменником не стає."
+    },
+    {
+      "id": "infinitive-noun-6",
+      "type": "choice",
+      "q": "Vimos juntos ___ sobre el mar.",
+      "options": [
+        "una bella atardecer",
+        "un bello atardeciendo",
+        "un bello atardecer",
+        "un bellamente atardecer"
+      ],
+      "answer": 2,
+      "why": "*Atardecer* тут — іменник чоловічого роду, тож *un bello*. Іменник означає прикметник, а не прислівник."
+    },
+    {
+      "id": "infinitive-noun-7",
+      "type": "choice",
+      "q": "La ___ de la nueva biblioteca será el lunes.",
+      "options": [
+        "abrición",
+        "apertura",
+        "abrimiento",
+        "abierta"
+      ],
+      "answer": 1,
+      "why": "*Abrir* → *la apertura*. Інших похідних зі значенням «відкриття закладу» немає: суфікс не вгадуємо, а запам'ятовуємо."
+    },
+    {
+      "id": "infinitive-noun-8",
+      "type": "choice",
+      "q": "___ de la fábrica dejó a cien personas sin trabajo.",
+      "options": [
+        "La cierre",
+        "La cerración",
+        "El cerrado",
+        "El cierre"
+      ],
+      "answer": 3,
+      "why": "*Cerrar* → *el cierre*, чоловічий рід. *La cerración* — про туман чи темряву, а не про закриття підприємства."
+    },
+    {
+      "id": "infinitive-noun-9",
+      "type": "choice",
+      "q": "Subieron los precios. ___ preocupa a las familias.",
+      "options": [
+        "La subida de los precios",
+        "La subida los precios",
+        "El subida de los precios",
+        "Subiendo los precios"
+      ],
+      "answer": 0,
+      "why": "Назва дії *la subida* жіночого роду, а те, чого вона стосується, додаємо через *de*. Gerundio підметом не буває."
+    },
+    {
+      "id": "infinitive-noun-10",
+      "type": "choice",
+      "q": "La compra de la empresa ___ un grupo francés sorprendió al sector.",
+      "options": [
+        "de parte",
+        "a parte de",
+        "por parte de",
+        "por parte"
+      ],
+      "answer": 2,
+      "why": "*De* вже вказує на об'єкт (*la empresa*), тому виконавця додаємо через *por parte de*. Без *de* вислів неповний."
+    },
+    {
+      "id": "infinitive-noun-11",
+      "type": "choice",
+      "q": "«El murmurar del río me ayuda a dormir». Хто або що «murmura»?",
+      "options": [
+        "той, хто говорить",
+        "річка",
+        "люди біля річки",
+        "ніхто, це лише назва"
+      ],
+      "answer": 1,
+      "why": "*Del río* називає виконавця дії: *el río murmura*. Інфінітив тут став іменником, тому підмет додано через *de*."
+    },
+    {
+      "id": "infinitive-noun-12",
+      "type": "choice",
+      "q": "Яке речення каже те саме, що «Se procedió al cierre de las tiendas»?",
+      "options": [
+        "Las tiendas estaban cerca.",
+        "Se iban a cerrar las tiendas algún día.",
+        "Las tiendas procedían del cierre.",
+        "Se cerraron las tiendas."
+      ],
+      "answer": 3,
+      "why": "*Proceder a* + назва дії — офіційна заміна дієслова. Поверніть дію дієслову *cerrar* — і речення стане коротким."
+    },
+    {
+      "id": "infinitive-noun-13",
+      "type": "choice",
+      "q": "___, mañana habrá huelga de trenes; lo he leído en el periódico.",
+      "options": [
+        "Al parecer",
+        "El parecer",
+        "Pareciendo",
+        "Al pareciendo"
+      ],
+      "answer": 0,
+      "why": "*Al parecer* — сталий вислів «схоже, як кажуть». *El parecer* — іменник «думка»."
+    },
+    {
+      "id": "infinitive-noun-14",
+      "type": "choice",
+      "q": "Tras el ___ de los datos, los científicos cambiaron de opinión.",
+      "options": [
+        "analización",
+        "analizando",
+        "análisis",
+        "analizado"
+      ],
+      "answer": 2,
+      "why": "*Analizar* → *el análisis*, чоловічий рід, хоч і закінчується на *-is*. Форми *analización* у нормі немає."
+    },
+    {
+      "id": "infinitive-noun-15",
+      "type": "fill",
+      "q": "___ (mentir) fue su mayor error: nadie volvió a confiar en él.",
+      "answer": [
+        "Mentir",
+        "Haber mentido",
+        "El haber mentido",
+        "El mentir"
+      ],
+      "why": "Дія як підмет — інфінітив: *mentir* або, про минулий факт, *(el) haber mentido*. Gerundio *mintiendo* тут неможливе."
+    },
+    {
+      "id": "infinitive-noun-16",
+      "type": "fill",
+      "q": "La puesta ___ marcha del plan costó dos millones.",
+      "answer": [
+        "en"
+      ],
+      "why": "*Poner en marcha* → *la puesta en marcha*: прийменник *en* зберігається."
+    },
+    {
+      "id": "infinitive-noun-17",
+      "type": "fill",
+      "q": "La ___ (perder) de las llaves nos obligó a dormir en un hotel.",
+      "answer": [
+        "pérdida"
+      ],
+      "hint": "(іменник)",
+      "why": "*Perder* → *la pérdida*. *Perdida* без знака наголосу — participio жіночого роду."
+    },
+    {
+      "id": "infinitive-noun-18",
+      "type": "fill",
+      "q": "La ___ (llegar) de los turistas anima el pueblo cada verano.",
+      "answer": [
+        "llegada"
+      ],
+      "hint": "(іменник)",
+      "why": "*Llegar* → *la llegada*, жіночий рід; виконавця тут додає *de*, бо іншого об'єкта немає."
+    },
+    {
+      "id": "infinitive-noun-19",
+      "type": "fill",
+      "q": "La ___ (tomar) de decisiones es lenta en esta empresa.",
+      "answer": [
+        "toma"
+      ],
+      "hint": "(іменник)",
+      "why": "*Tomar una decisión* → *la toma de decisiones*. Це усталене поєднання, як «ухвалення рішень»."
+    },
+    {
+      "id": "infinitive-noun-20",
+      "type": "fill",
+      "q": "La retirada de la ley por ___ del Gobierno causó sorpresa.",
+      "answer": [
+        "parte"
+      ],
+      "why": "Виконавця поруч із *de* + об'єкт уводить *por parte de*: закон відкликав уряд."
+    },
+    {
+      "id": "infinitive-noun-21",
+      "type": "order",
+      "words": [
+        "El",
+        "haber",
+        "llegado",
+        "tarde",
+        "le",
+        "costó",
+        "el",
+        "puesto"
+      ],
+      "answer": [
+        "El haber llegado tarde le costó el puesto"
+      ],
+      "hint": "Те, що він запізнився, коштувало йому посади.",
+      "why": "*El haber* + participio — минулий факт у ролі підмета; прислівник *tarde* лишається при дієслові."
+    },
+    {
+      "id": "infinitive-noun-22",
+      "type": "order",
+      "words": [
+        "Al",
+        "haber",
+        "dimitido",
+        "el",
+        "director",
+        "hubo",
+        "elecciones"
+      ],
+      "answer": [
+        "Al haber dimitido el director, hubo elecciones",
+        "Hubo elecciones al haber dimitido el director"
+      ],
+      "hint": "Оскільки директор пішов у відставку, були вибори.",
+      "why": "Підмет стоїть після *haber dimitido*; *al haber* + participio означає причину."
+    },
+    {
+      "id": "infinitive-noun-23",
+      "type": "order",
+      "words": [
+        "La",
+        "subida",
+        "de",
+        "los",
+        "precios",
+        "preocupa",
+        "a",
+        "las",
+        "familias"
+      ],
+      "answer": [
+        "La subida de los precios preocupa a las familias"
+      ],
+      "hint": "Підвищення цін турбує родини.",
+      "why": "*La subida de* + те, що зросло. Дієслово узгоджене з *la subida* — однина."
+    },
+    {
+      "id": "infinitive-noun-24",
+      "type": "order",
+      "words": [
+        "Leer",
+        "en",
+        "voz",
+        "alta",
+        "ayuda",
+        "a",
+        "aprender"
+      ],
+      "answer": [
+        "Leer en voz alta ayuda a aprender"
+      ],
+      "hint": "Читання вголос допомагає вчитися.",
+      "why": "Загальне твердження — інфінітив без артикля. «Читання» перекладаємо дієсловом, а не gerundio."
+    }
+  ]
+}

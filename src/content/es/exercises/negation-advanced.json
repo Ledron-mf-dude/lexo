@@ -1,0 +1,347 @@
+{
+  "questions": [
+    {
+      "id": "negation-advanced-1",
+      "type": "choice",
+      "q": "___ he visto una tormenta igual.",
+      "options": [
+        "En mi vida",
+        "En mi vida no",
+        "Por poco",
+        "Alguna vez no"
+      ],
+      "answer": 0,
+      "why": "*En mi vida* перед дієсловом саме означає «ніколи», тож *no* не потрібне. *Por poco* — «мало не», а *alguna vez no* змісту «зроду» не передає."
+    },
+    {
+      "id": "negation-advanced-2",
+      "type": "choice",
+      "q": "___ dijo nada durante la cena.",
+      "options": [
+        "Nadie no",
+        "Nadie",
+        "No nadie",
+        "Ninguno no"
+      ],
+      "answer": 1,
+      "why": "Заперечне слово перед дієсловом стоїть без *no*: *Nadie dijo nada*. Українське «ніхто не сказав» підказує зайве *no*."
+    },
+    {
+      "id": "negation-advanced-3",
+      "type": "choice",
+      "q": "Estaba tan enfadada que ___ me saludó.",
+      "options": [
+        "ni siquiera no",
+        "siquiera no",
+        "ni siquiera",
+        "apenas no"
+      ],
+      "answer": 2,
+      "why": "«Навіть не» — *ni siquiera*; воно вже заперечне й перед дієсловом *no* не приймає."
+    },
+    {
+      "id": "negation-advanced-4",
+      "type": "choice",
+      "q": "—¿Te molesta que abra la ventana? —___. Ábrela, ábrela.",
+      "options": [
+        "Absolutamente",
+        "Absoluto",
+        "En modo",
+        "En absoluto"
+      ],
+      "answer": 3,
+      "why": "*En absoluto* — «анітрохи», і далі людина просить відчинити. *Absolutamente* — ствердне «цілком», тут воно суперечило б продовженню."
+    },
+    {
+      "id": "negation-advanced-5",
+      "type": "choice",
+      "q": "Todo va bien: no hay motivo ___ para preocuparse.",
+      "options": [
+        "alguno",
+        "algún",
+        "ningún",
+        "algo"
+      ],
+      "answer": 0,
+      "why": "*Alguno* після іменника в запереченні = «жодного»: *motivo alguno*. Короткі *algún, ningún* стоять лише перед іменником: *ningún motivo*."
+    },
+    {
+      "id": "negation-advanced-6",
+      "type": "choice",
+      "q": "«Se marchó, no sin antes dar las gracias». Що сталося?",
+      "options": [
+        "Він пішов, не подякувавши.",
+        "Він подякував і лише потім пішов.",
+        "Він подякував і залишився.",
+        "Він пішов, бо йому не подякували."
+      ],
+      "answer": 1,
+      "why": "*No sin antes* — два заперечення, що дають ствердження: «не без того, щоб спершу подякувати», тобто подякував."
+    },
+    {
+      "id": "negation-advanced-7",
+      "type": "choice",
+      "q": "«No pocos vecinos se quejaron del ruido». Скільки сусідів скаржилося?",
+      "options": [
+        "Майже ніхто.",
+        "Жоден.",
+        "Чимало.",
+        "Усі до одного."
+      ],
+      "answer": 2,
+      "why": "*No pocos* — «немало»: заперечення слова *pocos*, а не дієслова. Так стримано кажуть «багато»."
+    },
+    {
+      "id": "negation-advanced-8",
+      "type": "choice",
+      "q": "Juan tiene fiebre. Mañana puede no venir a clase. Що це означає?",
+      "options": [
+        "Він завтра не зможе прийти.",
+        "Йому заборонили приходити.",
+        "Він не хоче приходити.",
+        "Можливо, він завтра не прийде."
+      ],
+      "answer": 3,
+      "why": "*Puede no venir*: заперечено *venir*, отже, «може й не прийти». «Не зможе прийти» — *no puede venir*, де заперечено *puede*."
+    },
+    {
+      "id": "negation-advanced-9",
+      "type": "choice",
+      "q": "Llegamos tarde y ya no quedaba ni ___ entrada.",
+      "options": [
+        "una sola",
+        "un solo",
+        "una solo",
+        "uno solo"
+      ],
+      "answer": 0,
+      "why": "«Жодного квитка» — *ni una sola entrada*: і *una*, і *sola* узгоджуються з *la entrada*."
+    },
+    {
+      "id": "negation-advanced-10",
+      "type": "choice",
+      "q": "«No todos los alumnos aprobaron». Як закінчився іспит?",
+      "options": [
+        "Не склав ніхто.",
+        "Дехто не склав.",
+        "Склали всі.",
+        "Ніхто не прийшов на іспит."
+      ],
+      "answer": 1,
+      "why": "*No* стоїть перед *todos* і заперечує саме «всі»: не всі склали. «Не склав ніхто» — *no aprobó nadie*."
+    },
+    {
+      "id": "negation-advanced-11",
+      "type": "choice",
+      "q": "El examen no fue ___ fácil: suspendió casi todo el mundo.",
+      "options": [
+        "nadie",
+        "ningún",
+        "nada",
+        "alguno"
+      ],
+      "answer": 2,
+      "why": "*Nada* + прикметник — «зовсім не»: *nada fácil*. *Nadie* — про людей, а *ningún* і *alguno* потребують іменника."
+    },
+    {
+      "id": "negation-advanced-12",
+      "type": "choice",
+      "q": "El piso no es caro, ni mucho ___: cuesta la mitad que los demás.",
+      "options": [
+        "más",
+        "poco",
+        "nada",
+        "menos"
+      ],
+      "answer": 3,
+      "why": "*Ni mucho menos* — сталий вислів «аж ніяк». З іншими словами його не складають."
+    },
+    {
+      "id": "negation-advanced-13",
+      "type": "choice",
+      "q": "Por poco me caigo por la escalera. Що сталося?",
+      "options": [
+        "Я мало не впав.",
+        "Я впав, але не забився.",
+        "Я впав через дрібницю.",
+        "Я рідко падаю."
+      ],
+      "answer": 0,
+      "why": "*Por poco* + теперішній час — «мало не»: падіння не було, хоч заперечення в реченні не видно."
+    },
+    {
+      "id": "negation-advanced-14",
+      "type": "choice",
+      "q": "Esta zona está reservada para los ___.",
+      "options": [
+        "nada fumadores",
+        "no fumadores",
+        "sin fumadores",
+        "ni fumadores"
+      ],
+      "answer": 1,
+      "why": "*No* може заперечувати й іменник: *los no fumadores* — «ті, хто не курить». *Nada, sin, ni* в такій назві неможливі."
+    },
+    {
+      "id": "negation-advanced-15",
+      "type": "fill",
+      "q": "___ siquiera me dio las gracias, y eso que lo ayudé toda la tarde.",
+      "answer": [
+        "Ni"
+      ],
+      "why": "«Навіть не подякував» — *ni siquiera*. Перед дієсловом більше ніякого *no*."
+    },
+    {
+      "id": "negation-advanced-16",
+      "type": "fill",
+      "q": "Es, sin duda ___, la mejor novela del año.",
+      "answer": [
+        "alguna",
+        "ninguna"
+      ],
+      "hint": "(«без жодного сумніву»)",
+      "why": "Після іменника *alguna* має заперечний зміст: *sin duda alguna*. *Sin duda ninguna* теж правильне."
+    },
+    {
+      "id": "negation-advanced-17",
+      "type": "fill",
+      "q": "El teatro estaba lleno: no quedó ni un ___ asiento libre.",
+      "answer": [
+        "solo",
+        "único"
+      ],
+      "hint": "(підсилення: «жодного-єдиного»)",
+      "why": "«Жодного» з підсиленням — *ni un solo asiento*; можливе й *ni un único asiento*. Прикметник стоїть перед іменником і має форму чоловічого роду."
+    },
+    {
+      "id": "negation-advanced-18",
+      "type": "fill",
+      "q": "Casi no he dormido; es decir, ___ he dormido.",
+      "answer": [
+        "apenas"
+      ],
+      "hint": "(одне слово)",
+      "why": "*Casi no* = *apenas*. *Apenas* перед дієсловом стоїть без *no*, бо саме означає «майже не»."
+    },
+    {
+      "id": "negation-advanced-19",
+      "type": "fill",
+      "q": "Su propuesta no deja ___ ser interesante.",
+      "answer": [
+        "de"
+      ],
+      "why": "*No dejar de* + інфінітив — «усе-таки бути»: пропозиція цікава. Прийменник *de* обов'язковий."
+    },
+    {
+      "id": "negation-advanced-20",
+      "type": "fill",
+      "q": "Se fue de la reunión, no ___ antes dar su opinión.",
+      "answer": [
+        "sin"
+      ],
+      "why": "*No sin antes* + інфінітив — «але спершу». Два заперечення дають ствердження: думку він висловив."
+    },
+    {
+      "id": "negation-advanced-21",
+      "type": "fill",
+      "q": "No me gustó ___ la película: me dormí a la mitad.",
+      "answer": [
+        "nada",
+        "para nada",
+        "en absoluto"
+      ],
+      "hint": "(«зовсім»)",
+      "why": "«Зовсім не сподобався» — *no… nada*. Можливі також *en absoluto* і розмовне *para nada*."
+    },
+    {
+      "id": "negation-advanced-22",
+      "type": "order",
+      "words": [
+        "Ni",
+        "siquiera",
+        "me",
+        "ha",
+        "contestado",
+        "al",
+        "mensaje"
+      ],
+      "answer": [
+        "Ni siquiera me ha contestado al mensaje"
+      ],
+      "hint": "Він навіть не відповів мені на повідомлення.",
+      "why": "*Ni siquiera* стоїть перед займенником і дієсловом, без *no*."
+    },
+    {
+      "id": "negation-advanced-23",
+      "type": "order",
+      "words": [
+        "En",
+        "mi",
+        "vida",
+        "he",
+        "comido",
+        "tan",
+        "bien"
+      ],
+      "answer": [
+        "En mi vida he comido tan bien"
+      ],
+      "hint": "Я зроду так добре не їв.",
+      "why": "*En mi vida* попереду саме заперечує речення. Якщо поставити його в кінець, треба додати *no*."
+    },
+    {
+      "id": "negation-advanced-24",
+      "type": "order",
+      "words": [
+        "No",
+        "todos",
+        "los",
+        "niños",
+        "comen",
+        "verdura"
+      ],
+      "answer": [
+        "No todos los niños comen verdura"
+      ],
+      "hint": "Не всі діти їдять овочі.",
+      "why": "Заперечуємо «всі», тому *no* стоїть перед *todos*, а не перед дієсловом."
+    },
+    {
+      "id": "negation-advanced-25",
+      "type": "order",
+      "words": [
+        "No",
+        "vi",
+        "a",
+        "nadie",
+        "en",
+        "toda",
+        "la",
+        "tarde"
+      ],
+      "answer": [
+        "No vi a nadie en toda la tarde",
+        "En toda la tarde no vi a nadie"
+      ],
+      "hint": "За весь вечір я нікого не бачив.",
+      "why": "*Nadie* після дієслова потребує *no*; людина-додаток — із прийменником *a*."
+    },
+    {
+      "id": "negation-advanced-26",
+      "type": "order",
+      "words": [
+        "No",
+        "hay",
+        "motivo",
+        "alguno",
+        "para",
+        "enfadarse"
+      ],
+      "answer": [
+        "No hay motivo alguno para enfadarse"
+      ],
+      "hint": "Немає жодних підстав сердитися.",
+      "why": "Книжне *motivo alguno* = *ningún motivo*: *alguno* після іменника в заперечному реченні."
+    }
+  ]
+}

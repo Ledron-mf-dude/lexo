@@ -1,0 +1,336 @@
+{
+  "questions": [
+    {
+      "id": "cause-purpose-formal-1",
+      "type": "choice",
+      "q": "___ no hay presupuesto, el proyecto queda aplazado.",
+      "options": [
+        "Puesto que",
+        "Puesto",
+        "Debido a",
+        "Por"
+      ],
+      "answer": 0,
+      "why": "Після вислову стоїть дієслово *hay*, тому потрібен сполучник: *puesto que*. *Debido a* і *por* без *que* приєднують іменник."
+    },
+    {
+      "id": "cause-purpose-formal-2",
+      "type": "choice",
+      "q": "Puesto que los datos ___ incompletos, no se publicará el informe.",
+      "options": [
+        "sean",
+        "ser",
+        "son",
+        "siendo"
+      ],
+      "answer": 2,
+      "why": "*Puesto que* подає причину як відомий факт, тож indicativo: *son*. Subjuntivo зробив би причину сумнівною, а вона відома."
+    },
+    {
+      "id": "cause-purpose-formal-3",
+      "type": "choice",
+      "q": "—¿Por qué se ha cancelado el acto? —___ no había público.",
+      "options": [
+        "Puesto que",
+        "Porque",
+        "Pues que",
+        "Dado"
+      ],
+      "answer": 1,
+      "why": "На запитання *¿por qué?* відповідає лише *porque*. *Puesto que* потребує головної частини поруч, а *dado* — *que* або іменника."
+    },
+    {
+      "id": "cause-purpose-formal-4",
+      "type": "choice",
+      "q": "___ las circunstancias, la reunión se celebrará en línea.",
+      "options": [
+        "Dado",
+        "Dados",
+        "Dada",
+        "Dadas"
+      ],
+      "answer": 3,
+      "why": "Перед іменником *dado* узгоджується: *las circunstancias* — жіночий рід множини, тому *dadas*. Незмінне воно лише перед *que*."
+    },
+    {
+      "id": "cause-purpose-formal-5",
+      "type": "choice",
+      "q": "___ que las ventas han bajado, habrá recortes.",
+      "options": [
+        "Dado",
+        "Dadas",
+        "Dada",
+        "Dados"
+      ],
+      "answer": 0,
+      "why": "Перед *que* форма одна — *dado que*. З іменником *ventas* слово узгодилося б: *dadas las ventas*, але тут далі йде ціле речення."
+    },
+    {
+      "id": "cause-purpose-formal-6",
+      "type": "choice",
+      "q": "En vista ___ nadie respondía al teléfono, enviamos un correo.",
+      "options": [
+        "que",
+        "a que",
+        "de que",
+        "de"
+      ],
+      "answer": 2,
+      "why": "*En vista de que* + дієслово. Прийменник *de* обов'язковий, а без *que* після нього може стояти лише іменник."
+    },
+    {
+      "id": "cause-purpose-formal-7",
+      "type": "choice",
+      "q": "El vuelo se canceló debido ___ había niebla.",
+      "options": [
+        "que",
+        "a que",
+        "de que",
+        "a"
+      ],
+      "answer": 1,
+      "why": "*Debido* завжди з *a*: *debido a la niebla*, *debido a que había niebla*. Перед дієсловом *había* потрібне ще й *que*."
+    },
+    {
+      "id": "cause-purpose-formal-8",
+      "type": "choice",
+      "q": "___ tu ayuda terminamos a tiempo; sin ti habría sido imposible.",
+      "options": [
+        "Por culpa de",
+        "Gracias por",
+        "A pesar de",
+        "Gracias a"
+      ],
+      "answer": 3,
+      "why": "Причина добра — *gracias a*. *Por culpa de* вказує на винного, *gracias por* — «дякую за», а *a pesar de* — «попри»."
+    },
+    {
+      "id": "cause-purpose-formal-9",
+      "type": "choice",
+      "q": "Perdimos el avión ___ un atasco enorme, y encima no nos devuelven el dinero.",
+      "options": [
+        "por culpa de",
+        "gracias",
+        "con miras a",
+        "en aras de"
+      ],
+      "answer": 0,
+      "why": "Причина неприємна — *por culpa de*. *Con miras a* і *en aras de* означають мету, а *gracias* без *a* причини не вводить."
+    },
+    {
+      "id": "cause-purpose-formal-10",
+      "type": "choice",
+      "q": "A mi vecino lo multaron por ___ en la acera.",
+      "options": [
+        "aparcando",
+        "aparcaba",
+        "aparcar",
+        "que aparcó"
+      ],
+      "answer": 2,
+      "why": "*Por* + інфінітив — причина покарання. Після прийменника gerundio чи особова форма неможливі."
+    },
+    {
+      "id": "cause-purpose-formal-11",
+      "type": "choice",
+      "q": "Han contratado a diez personas con vistas ___ otra oficina.",
+      "options": [
+        "de abrir",
+        "a abrir",
+        "abrir",
+        "para abrir"
+      ],
+      "answer": 1,
+      "why": "*Con vistas a* + інфінітив — «з прицілом на». Прийменник *de* належить іншому вислову: *con el fin de abrir*."
+    },
+    {
+      "id": "cause-purpose-formal-12",
+      "type": "choice",
+      "q": "La empresa cambió los turnos con el propósito de que todos ___ conciliar trabajo y familia.",
+      "options": [
+        "podían",
+        "pudieron",
+        "poder",
+        "pudieran"
+      ],
+      "answer": 3,
+      "why": "Мета з *que* й іншою особою — subjuntivo; після минулого *cambió* — *pudieran* (або *pudiesen*). Indicativo перетворив би мету на факт."
+    },
+    {
+      "id": "cause-purpose-formal-13",
+      "type": "choice",
+      "q": "Le escribo con la intención de ___ un malentendido.",
+      "options": [
+        "aclarar",
+        "que aclarar",
+        "aclare",
+        "aclarando"
+      ],
+      "answer": 0,
+      "why": "Особа та сама (я пишу — я з'ясовую), тож після *de* — інфінітив. *Que* потребувало б іншої особи й subjuntivo."
+    },
+    {
+      "id": "cause-purpose-formal-14",
+      "type": "choice",
+      "q": "«Se fue pronto, so pretexto de una reunión». Що це означає?",
+      "options": [
+        "Він пішов рано заради підготовки до зустрічі.",
+        "Він пішов рано, хоча мав зустріч.",
+        "Він пішов рано, прикрившись зустріччю.",
+        "Він пішов рано й скасував зустріч."
+      ],
+      "answer": 2,
+      "why": "Книжне *so pretexto de* — «під приводом»: мовець не вірить у цю причину. У розмові — *con la excusa de*."
+    },
+    {
+      "id": "cause-purpose-formal-15",
+      "type": "choice",
+      "q": "«Se rechaza la solicitud, por cuanto falta la firma». Що вводить *por cuanto*?",
+      "options": [
+        "мету",
+        "причину",
+        "умову",
+        "поступку"
+      ],
+      "answer": 1,
+      "why": "*Por cuanto* — офіційне «оскільки»: підпису немає, тому заяву відхилено. У звичайному тексті — *porque* або *ya que*."
+    },
+    {
+      "id": "cause-purpose-formal-16",
+      "type": "fill",
+      "q": "___ (dado) la gravedad de la situación, se suspenden las clases.",
+      "answer": [
+        "Dada"
+      ],
+      "why": "Узгоджуємо з іменником *la gravedad* — жіночий рід однини: *dada*. Прийменника після *dado* немає."
+    },
+    {
+      "id": "cause-purpose-formal-17",
+      "type": "fill",
+      "q": "___ (dado) los resultados, repetiremos la prueba.",
+      "answer": [
+        "Dados"
+      ],
+      "why": "*Los resultados* — чоловічий рід множини, тому *dados*. Незмінне *dado* буває лише перед *que*."
+    },
+    {
+      "id": "cause-purpose-formal-18",
+      "type": "fill",
+      "q": "Las normas cambiaron a raíz ___ un accidente.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "*A raíz de* — «унаслідок, після й через». Подія дала поштовх змінам."
+    },
+    {
+      "id": "cause-purpose-formal-19",
+      "type": "fill",
+      "q": "La despidieron por ___ (llegar) tarde tres días seguidos la semana anterior.",
+      "answer": [
+        "haber llegado",
+        "llegar"
+      ],
+      "why": "Після *por* — інфінітив. *Haber llegado* підкреслює, що запізнення були раніше за звільнення; просте *llegar* теж правильне."
+    },
+    {
+      "id": "cause-purpose-formal-20",
+      "type": "fill",
+      "q": "Han ampliado el horario con el propósito de que todos ___ (poder) asistir.",
+      "answer": [
+        "puedan"
+      ],
+      "why": "Особи різні, тож *que* + subjuntivo; після *han ampliado* мета ще дійсна — *puedan*."
+    },
+    {
+      "id": "cause-purpose-formal-21",
+      "type": "fill",
+      "q": "Decidió esperar, ___ aún faltaban datos importantes.",
+      "answer": [
+        "pues",
+        "porque"
+      ],
+      "hint": "(бо; одне слово)",
+      "why": "Після коми причину вводить книжне *pues*; нейтральне *porque* теж підходить. Далі — indicativo *faltaban*."
+    },
+    {
+      "id": "cause-purpose-formal-22",
+      "type": "order",
+      "words": [
+        "Se",
+        "salvó",
+        "del",
+        "incendio",
+        "por",
+        "prudente"
+      ],
+      "answer": [
+        "Se salvó del incendio por prudente",
+        "Por prudente se salvó del incendio"
+      ],
+      "hint": "Він урятувався з пожежі, бо був обережний.",
+      "why": "*Por* + прикметник коротко називає причину-рису; дієслова *ser* не треба."
+    },
+    {
+      "id": "cause-purpose-formal-23",
+      "type": "order",
+      "words": [
+        "Habida",
+        "cuenta",
+        "de",
+        "los",
+        "riesgos",
+        "se",
+        "suspende",
+        "la",
+        "prueba"
+      ],
+      "answer": [
+        "Habida cuenta de los riesgos, se suspende la prueba",
+        "Se suspende la prueba habida cuenta de los riesgos"
+      ],
+      "hint": "З огляду на ризики випробування призупиняють.",
+      "why": "*Habida cuenta de* — незмінний офіційний вислів, після нього іменник."
+    },
+    {
+      "id": "cause-purpose-formal-24",
+      "type": "order",
+      "words": [
+        "Entrenan",
+        "a",
+        "diario",
+        "con",
+        "vistas",
+        "al",
+        "campeonato"
+      ],
+      "answer": [
+        "Entrenan a diario con vistas al campeonato",
+        "A diario entrenan con vistas al campeonato",
+        "Entrenan con vistas al campeonato a diario"
+      ],
+      "hint": "Вони щодня тренуються, готуючись до чемпіонату.",
+      "why": "*Con vistas a* + іменник; *a + el* зливається в *al*."
+    },
+    {
+      "id": "cause-purpose-formal-25",
+      "type": "order",
+      "words": [
+        "Puesto",
+        "que",
+        "no",
+        "hay",
+        "dinero",
+        "cancelan",
+        "el",
+        "viaje"
+      ],
+      "answer": [
+        "Puesto que no hay dinero, cancelan el viaje",
+        "Cancelan el viaje, puesto que no hay dinero"
+      ],
+      "hint": "Оскільки грошей немає, поїздку скасовують.",
+      "why": "*Puesto que* + indicativo; на відміну від *porque*, він легко починає речення."
+    }
+  ]
+}

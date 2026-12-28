@@ -1,0 +1,317 @@
+{
+  "questions": [
+    {
+      "id": "clitics-norm-1",
+      "type": "choice",
+      "q": "A Lucía ___ regalaron un reloj por su cumpleaños.",
+      "options": [
+        "le",
+        "la",
+        "lo",
+        "se"
+      ],
+      "answer": 0,
+      "why": "Прямий додаток уже є — *un reloj*, тому Лусія стоїть у *le*. *La regalaron* — laísmo, його норма не приймає."
+    },
+    {
+      "id": "clitics-norm-2",
+      "type": "choice",
+      "q": "Al niño ___ dieron un golpe en el patio.",
+      "options": [
+        "lo",
+        "la",
+        "le",
+        "se"
+      ],
+      "answer": 2,
+      "why": "«Дали» — *un golpe*, «кому» — *le*. *Lo dieron un golpe* — loísmo, помилка."
+    },
+    {
+      "id": "clitics-norm-3",
+      "type": "choice",
+      "q": "El coche ___ aparqué en la esquina.",
+      "options": [
+        "le",
+        "lo",
+        "la",
+        "se"
+      ],
+      "answer": 1,
+      "why": "Машина — річ і прямий додаток, тому лише *lo*. *Le* замість *lo* норма допускає тільки про чоловіка."
+    },
+    {
+      "id": "clitics-norm-4",
+      "type": "choice",
+      "q": "A mi hermana ___ vi ayer en el mercado con sus hijos.",
+      "options": [
+        "le",
+        "lo",
+        "se",
+        "la"
+      ],
+      "answer": 3,
+      "why": "*Ver* має прямий додаток, а сестра — жіночий рід: *la vi*. Прийняте *le vi* стосується лише чоловіків і ввічливого «Ви»."
+    },
+    {
+      "id": "clitics-norm-5",
+      "type": "choice",
+      "q": "A los vecinos ___ dije que bajaran la música.",
+      "options": [
+        "les",
+        "los",
+        "las",
+        "lo"
+      ],
+      "answer": 0,
+      "why": "Прямий додаток — усе речення *que bajaran…*, а «кому» — *les*. *Los dije* — loísmo."
+    },
+    {
+      "id": "clitics-norm-6",
+      "type": "choice",
+      "q": "A tu madre ___ duelen las rodillas.",
+      "options": [
+        "la",
+        "lo",
+        "le",
+        "se"
+      ],
+      "answer": 2,
+      "why": "Підмет — *las rodillas*, людина — непрямий додаток: *le*. Форма *la duelen* поза нормою."
+    },
+    {
+      "id": "clitics-norm-7",
+      "type": "choice",
+      "q": "A ti ___ conozco de algo. ¿Fuiste al instituto de la plaza?",
+      "options": [
+        "le",
+        "te",
+        "se",
+        "ti"
+      ],
+      "answer": 1,
+      "why": "З *a ti* займенник *te* обов'язковий: *A ti te conozco*. *Le* вказувало б на когось іншого."
+    },
+    {
+      "id": "clitics-norm-8",
+      "type": "choice",
+      "q": "Es la película ___ el domingo con mis primos.",
+      "options": [
+        "que la vi",
+        "la vi",
+        "que le vi",
+        "que vi"
+      ],
+      "answer": 3,
+      "why": "*Que* вже замінює фільм, тому друге *la* зайве. Без *que* два речення не поєднуються."
+    },
+    {
+      "id": "clitics-norm-9",
+      "type": "choice",
+      "q": "A Marta no ___ permiten salir sola.",
+      "options": [
+        "le",
+        "la",
+        "lo",
+        "se los"
+      ],
+      "answer": 0,
+      "why": "*Permitir* бере людину непрямим додатком: *le permiten*. Дозволяють «вийти», а «кому» — *le*."
+    },
+    {
+      "id": "clitics-norm-10",
+      "type": "choice",
+      "q": "«A Eva le molesta la música». Хто або що дратує Еву?",
+      "options": [
+        "брат, який вмикає музику навмисно",
+        "сама Ева когось дратує",
+        "музика",
+        "невідомо хто"
+      ],
+      "answer": 2,
+      "why": "Коли причина — річ, кажуть *le molesta*. Підмет речення — *la música*, а Ева — та, кого це дратує."
+    },
+    {
+      "id": "clitics-norm-11",
+      "type": "choice",
+      "q": "Яке речення відповідає нормі письмової мови в Іспанії?",
+      "options": [
+        "A Eva la pregunté la hora.",
+        "A Eva le pregunté la hora.",
+        "A Eva lo pregunté la hora.",
+        "A Eva pregunté la la hora."
+      ],
+      "answer": 1,
+      "why": "*Preguntar* має прямий додаток *la hora*, тож людина — *le*. *La pregunté* чути в Мадриді, але це laísmo."
+    },
+    {
+      "id": "clitics-norm-12",
+      "type": "choice",
+      "q": "Хто з мовців допустився loísmo?",
+      "options": [
+        "«Al perro lo vi en el jardín».",
+        "«Al perro le di de comer».",
+        "«Al perro lo saqué a pasear».",
+        "«Al perro lo di una patada sin querer»."
+      ],
+      "answer": 3,
+      "why": "Loísmo — *lo* замість *le*: прямий додаток тут *una patada*, тому *le di*. З *ver* і *sacar* собака — прямий додаток, *lo* правильне."
+    },
+    {
+      "id": "clitics-norm-13",
+      "type": "choice",
+      "q": "—¿Quién te ha contado eso? —___ lo ha contado Pablo.",
+      "options": [
+        "A mí me",
+        "A mí",
+        "Me a mí",
+        "Mí me"
+      ],
+      "answer": 0,
+      "why": "*A mí* завжди потребує ще й *me*. Наголошена форма стоїть попереду, з прийменником *a*."
+    },
+    {
+      "id": "clitics-norm-14",
+      "type": "choice",
+      "q": "En un texto cuidado escribimos: «___ dije a mis padres que volvería tarde».",
+      "options": [
+        "Los",
+        "Las",
+        "Les",
+        "Lo"
+      ],
+      "answer": 2,
+      "why": "*A mis padres* — непрямий додаток множини, тож *les*. У розмові дуже часто чути *le*, а *los* було б loísmo."
+    },
+    {
+      "id": "clitics-norm-15",
+      "type": "choice",
+      "q": "«Se los dije ayer», — сказала мексиканка про своїх батьків. Як це буде в Іспанії?",
+      "options": [
+        "Se les dije ayer.",
+        "Se lo dije ayer.",
+        "Los dije ayer.",
+        "Les lo dije ayer."
+      ],
+      "answer": 1,
+      "why": "*Lo* — «це», а множину «їм» *se* не показує. Американське *-s* у *se los* саме її й позначає; в Іспанії кажуть *se lo dije (a ellos)*."
+    },
+    {
+      "id": "clitics-norm-16",
+      "type": "fill",
+      "q": "A Marta la película ___ hizo llorar; a mí me pareció aburrida.",
+      "answer": [
+        "la",
+        "le"
+      ],
+      "hint": "(займенник про Марту)",
+      "why": "*Hacer* + інфінітив без додатка — переважно *la*; *le hizo llorar* теж уживають."
+    },
+    {
+      "id": "clitics-norm-17",
+      "type": "fill",
+      "q": "A mis abuelos ___ gusta mucho pasear por la playa.",
+      "answer": [
+        "les"
+      ],
+      "why": "*Gustar* завжди з непрямим додатком, а *abuelos* — множина: *les*. *Los gusta* неможливе."
+    },
+    {
+      "id": "clitics-norm-18",
+      "type": "fill",
+      "q": "La cena ya ___ he preparado yo; no hagas nada.",
+      "answer": [
+        "la"
+      ],
+      "why": "Прямий додаток *la cena* стоїть спереду, тож повторюємо його займенником: *la he preparado*."
+    },
+    {
+      "id": "clitics-norm-19",
+      "type": "fill",
+      "q": "Luis no se calla nunca: cree que ___ sabe todo.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник)",
+      "why": "*Todo* як прямий додаток зазвичай іде разом із *lo*: *lo sabe todo*."
+    },
+    {
+      "id": "clitics-norm-20",
+      "type": "fill",
+      "q": "A mis primas no ___ veo desde Navidad.",
+      "answer": [
+        "las"
+      ],
+      "why": "*Ver* — прямий додаток, *primas* — жіночий рід множини: *las*. *Les* тут поза нормою."
+    },
+    {
+      "id": "clitics-norm-21",
+      "type": "fill",
+      "q": "A nosotros nadie ___ avisó del cambio de hora.",
+      "answer": [
+        "nos"
+      ],
+      "why": "З *a nosotros* займенник *nos* обов'язковий, навіть коли підмет *nadie* стоїть між ними."
+    },
+    {
+      "id": "clitics-norm-22",
+      "type": "order",
+      "words": [
+        "A",
+        "mí",
+        "nadie",
+        "me",
+        "dijo",
+        "la",
+        "verdad"
+      ],
+      "answer": [
+        "A mí nadie me dijo la verdad",
+        "Nadie me dijo la verdad a mí",
+        "Nadie me dijo a mí la verdad"
+      ],
+      "hint": "Мені ніхто не сказав правди.",
+      "why": "*A mí* + *me* — разом. *Nadie* перед дієсловом не потребує *no*."
+    },
+    {
+      "id": "clitics-norm-23",
+      "type": "order",
+      "words": [
+        "A",
+        "Ana",
+        "la",
+        "vi",
+        "ayer",
+        "en",
+        "el",
+        "metro"
+      ],
+      "answer": [
+        "A Ana la vi ayer en el metro",
+        "Ayer a Ana la vi en el metro",
+        "A Ana la vi en el metro ayer",
+        "A Ana ayer la vi en el metro"
+      ],
+      "hint": "Ану я бачив учора в метро.",
+      "why": "Додаток спереду повторюємо: *a Ana la vi*. *Ver* — прямий додаток, тому *la*."
+    },
+    {
+      "id": "clitics-norm-24",
+      "type": "order",
+      "words": [
+        "Les",
+        "dije",
+        "a",
+        "mis",
+        "padres",
+        "que",
+        "vendría"
+      ],
+      "answer": [
+        "Les dije a mis padres que vendría",
+        "A mis padres les dije que vendría"
+      ],
+      "hint": "Я сказав батькам, що прийду.",
+      "why": "У ретельному тексті *les* узгоджується з *a mis padres*. На початку речення додаток теж подвоюється."
+    }
+  ]
+}

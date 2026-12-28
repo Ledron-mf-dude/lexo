@@ -1,0 +1,348 @@
+{
+  "questions": [
+    {
+      "id": "imperfecto-nuances-1",
+      "type": "choice",
+      "q": "Buenos días, ___ pedirle un favor. ¿Tiene un momento?",
+      "options": [
+        "quería",
+        "quise",
+        "quiera",
+        "querré"
+      ],
+      "answer": 0,
+      "why": "Ввічливе прохання про тепер — *quería*. *Quise* означало б «спробував попросити тоді», *querré* — майбутнє бажання, а *quiera* не може бути головним дієсловом такого речення."
+    },
+    {
+      "id": "imperfecto-nuances-2",
+      "type": "choice",
+      "q": "Людина входить до мовної школи й каже: «Venía a preguntar por el curso de alemán». Навіщо тут imperfecto?",
+      "options": [
+        "щоб описати звичку: раніше часто приходила",
+        "щоб прозвучало ввічливіше: ідеться про цей візит",
+        "щоб сказати, що їй завадили прийти",
+        "щоб переказати сон"
+      ],
+      "answer": 1,
+      "why": "Людина вже стоїть перед вами, отже, дія теперішня. *Venía a* + інфінітив пом'якшує прохання, так само як *quería* чи *llamaba para*."
+    },
+    {
+      "id": "imperfecto-nuances-3",
+      "type": "choice",
+      "q": "Dos niños juegan. —Vale, yo ___ el médico y tú estabas enfermo.",
+      "options": [
+        "fui",
+        "he sido",
+        "era",
+        "fuera"
+      ],
+      "answer": 2,
+      "why": "Ролі у грі роздають в imperfecto: *yo era, tú estabas*. *Fui* і *he sido* означали б, що дитина справді колись працювала лікарем."
+    },
+    {
+      "id": "imperfecto-nuances-4",
+      "type": "choice",
+      "q": "Anoche soñé que ___ por encima de los tejados y no tenía miedo.",
+      "options": [
+        "volé",
+        "vuele",
+        "haya volado",
+        "volaba"
+      ],
+      "answer": 3,
+      "why": "Картину сну після *soñé que* описує imperfecto: *volaba*, як і *no tenía*. *Volé* подало б закінчену подію, а не сон, що розгортається; subjuntivo після *soñar* без заперечення не потрібен."
+    },
+    {
+      "id": "imperfecto-nuances-5",
+      "type": "choice",
+      "q": "—Perdona, ¿cómo te ___? Nos presentaron ayer, pero soy malísimo para los nombres.",
+      "options": [
+        "llamabas",
+        "llamaste",
+        "llamaras",
+        "hayas llamado"
+      ],
+      "answer": 0,
+      "why": "Ім'я вже казали, і ви перепитуєте: *¿cómo te llamabas?* *Llamaste* означало б, що людина колись звалася так один раз; subjuntivo в прямому питанні неможливий."
+    },
+    {
+      "id": "imperfecto-nuances-6",
+      "type": "choice",
+      "q": "—Mañana había reunión, ¿no? —Sí, a las diez. Що має на увазі перша людина?",
+      "options": [
+        "Каже, що нараду скасували.",
+        "Уточнює домовленість, про яку вже чула.",
+        "Згадує, що наради колись були щодня.",
+        "Каже, що нарада вже відбулася."
+      ],
+      "answer": 1,
+      "why": "*Mañana* показує, що нарада попереду. Imperfecto посилається на почуте раніше: «завтра ж нарада, так?»."
+    },
+    {
+      "id": "imperfecto-nuances-7",
+      "type": "choice",
+      "q": "«Me iba ya cuando sonó el teléfono». Що це означає?",
+      "options": [
+        "Телефон задзвонив, і я через це пішов.",
+        "Я пішов, а телефон задзвонив пізніше.",
+        "Я вже збирався йти, коли задзвонив телефон.",
+        "Я завжди йшов, коли дзвонив телефон."
+      ],
+      "answer": 2,
+      "why": "Imperfecto з *irse* показує намір, якому завадили: *me iba = iba a irme*. Якби дія відбулася, було б *me fui*; одноразове *sonó* виключає звичку."
+    },
+    {
+      "id": "imperfecto-nuances-8",
+      "type": "choice",
+      "q": "Se ___ en mayo, pero rompieron un mes antes de la boda.",
+      "options": [
+        "casaron",
+        "casaran",
+        "hayan casado",
+        "casaban"
+      ],
+      "answer": 3,
+      "why": "Одруження було лише в планах: *se casaban = se iban a casar*. *Se casaron* суперечить продовженню, адже вони розійшлися до весілля."
+    },
+    {
+      "id": "imperfecto-nuances-9",
+      "type": "choice",
+      "q": "У розмові друг каже: «Si tuviera dinero, me compraba esa casa». Яку форму замість me compraba візьмете для письмового тексту?",
+      "options": [
+        "me compraría",
+        "me compré",
+        "me haya comprado",
+        "me compre"
+      ],
+      "answer": 0,
+      "why": "Розмовне *me compraba* замінює condicional: *me compraría*. Зміст той самий — нереальна умова, тому ні минуле *me compré*, ні subjuntivo в цій частині не підходять."
+    },
+    {
+      "id": "imperfecto-nuances-10",
+      "type": "choice",
+      "q": "У біографії написано: «En 1936 dejó su pueblo. Dos años después moría en París». Що сталося через два роки?",
+      "options": [
+        "Він два роки тяжко хворів у Парижі.",
+        "Він помер у Парижі.",
+        "Він мало не помер, але одужав.",
+        "Він збирався померти в Парижі."
+      ],
+      "answer": 1,
+      "why": "Точний строк *dos años después* і завершена подія — це оповідне imperfecto, книжний замінник *murió*. Процесу чи нездійсненого наміру тут немає."
+    },
+    {
+      "id": "imperfecto-nuances-11",
+      "type": "choice",
+      "q": "—Quise llamarte anoche, pero no tenía cobertura. Що означає quise?",
+      "options": [
+        "Я ввічливо прошу дозволу.",
+        "Я хочу зателефонувати зараз.",
+        "Я спробував, але не вийшло.",
+        "Мені щовечора хотілося дзвонити."
+      ],
+      "answer": 2,
+      "why": "*Quise* — indefinido: спроба, яка скінчилася нічим через *no tenía cobertura*. Ввічливе прохання звучало б *quería*."
+    },
+    {
+      "id": "imperfecto-nuances-12",
+      "type": "choice",
+      "q": "He esperado una hora en la calle. ¡___ haberme avisado!",
+      "options": [
+        "Puedas",
+        "Pudiendo",
+        "Podido",
+        "Podías"
+      ],
+      "answer": 3,
+      "why": "Докір «міг би попередити»: *podías haberme avisado*, те саме, що *podrías haberme avisado*. *Puedas* залежало б від іншого дієслова, а *pudiendo* й *podido* не можуть бути присудком."
+    },
+    {
+      "id": "imperfecto-nuances-13",
+      "type": "choice",
+      "q": "У якому реченні imperfecto говорить про цю мить, а не про минуле?",
+      "options": [
+        "¿Qué deseaba, señora?",
+        "De niña deseaba ser actriz.",
+        "Aquel tren siempre llegaba tarde.",
+        "Llovía cuando salimos."
+      ],
+      "answer": 0,
+      "why": "*¿Qué deseaba?* — ввічливе питання продавця до покупця, що стоїть перед ним. *De niña*, *siempre* і *cuando salimos* показують справжнє минуле."
+    },
+    {
+      "id": "imperfecto-nuances-14",
+      "type": "choice",
+      "q": "Mira el panel: el avión todavía no ha salido. Y eso que, en teoría, ___ a las ocho.",
+      "options": [
+        "salió",
+        "salía",
+        "saliera",
+        "haya salido"
+      ],
+      "answer": 1,
+      "why": "Розклад, за яким мало бути інакше, — imperfecto: *salía a las ocho*, «мав вилетіти». *Salió* суперечить тому, що літак ще не вилетів."
+    },
+    {
+      "id": "imperfecto-nuances-15",
+      "type": "fill",
+      "q": "—¿Dígame? —Buenas tardes, ___ (llamar, yo) para preguntar si el piso sigue libre.",
+      "answer": [
+        "llamaba",
+        "llamo"
+      ],
+      "hint": "(ввічливо)",
+      "why": "Причину дзвінка ввічливо вводить *llamaba para*. Просте *llamo* теж правильне, лише звучить прямолінійніше."
+    },
+    {
+      "id": "imperfecto-nuances-16",
+      "type": "fill",
+      "q": "Jugamos a las tiendas: tú ___ (vender) fruta y yo te la compraba.",
+      "answer": [
+        "vendías"
+      ],
+      "why": "Ролі у грі — imperfecto, як і друга частина *yo te la compraba*: *tú vendías*."
+    },
+    {
+      "id": "imperfecto-nuances-17",
+      "type": "fill",
+      "q": "Esta noche he soñado que ___ (estar, yo) en un examen y no sabía ni una respuesta.",
+      "answer": [
+        "estaba"
+      ],
+      "why": "Зміст сну описує imperfecto: *estaba… y no sabía*. Українською тут теперішній час: «що я на іспиті»."
+    },
+    {
+      "id": "imperfecto-nuances-18",
+      "type": "fill",
+      "q": "La cena ___ (ser) mañana, ¿no? Eso me dijiste el lunes.",
+      "answer": [
+        "era",
+        "es"
+      ],
+      "hint": "(перепитуєте те, що вже чули)",
+      "why": "Ви посилаєтеся на почуте в понеділок, тому *era*, хоч вечеря завтра. *Es* теж правильне, але не показує, що ви щось пригадуєте."
+    },
+    {
+      "id": "imperfecto-nuances-19",
+      "type": "fill",
+      "q": "Ya nos ___ (ir) cuando nos invitaron a cenar, y al final nos quedamos.",
+      "answer": [
+        "íbamos",
+        "íbamos a ir",
+        "estábamos yendo"
+      ],
+      "why": "Намір, що не здійснився: *nos íbamos = íbamos a irnos*. *Nos fuimos* суперечило б словам *nos quedamos*."
+    },
+    {
+      "id": "imperfecto-nuances-20",
+      "type": "fill",
+      "q": "Yo que tú, se lo ___ (decir) hoy mismo.",
+      "answer": [
+        "diría",
+        "decía"
+      ],
+      "hint": "(порада)",
+      "why": "Порада «на твоєму місці» — condicional *diría*. У розмові почуєте й *decía* з тим самим змістом."
+    },
+    {
+      "id": "imperfecto-nuances-21",
+      "type": "fill",
+      "q": "Me ___ (casar) en junio, pero con tanto trabajo hemos aplazado la boda.",
+      "answer": [
+        "casaba",
+        "iba a casar"
+      ],
+      "hint": "(план, що не здійснився)",
+      "why": "План, якому завадили: *me casaba = me iba a casar*. *Me casé* означало б, що весілля відбулося."
+    },
+    {
+      "id": "imperfecto-nuances-22",
+      "type": "order",
+      "words": [
+        "Quería",
+        "hacerle",
+        "una",
+        "pregunta"
+      ],
+      "answer": [
+        "Quería hacerle una pregunta"
+      ],
+      "hint": "Я хотів би поставити Вам запитання.",
+      "why": "*Quería* + інфінітив — ввічливо про тепер. Займенник *le* приєднується до *hacer*."
+    },
+    {
+      "id": "imperfecto-nuances-23",
+      "type": "order",
+      "words": [
+        "Anoche",
+        "soñé",
+        "que",
+        "hablaba",
+        "con",
+        "mi",
+        "abuelo"
+      ],
+      "answer": [
+        "Anoche soñé que hablaba con mi abuelo",
+        "Soñé anoche que hablaba con mi abuelo"
+      ],
+      "hint": "Уночі мені снилося, що я розмовляю з дідусем.",
+      "why": "Після *soñé que* зміст сну стоїть в imperfecto: *hablaba*."
+    },
+    {
+      "id": "imperfecto-nuances-24",
+      "type": "order",
+      "words": [
+        "Venía",
+        "a",
+        "recoger",
+        "un",
+        "paquete"
+      ],
+      "answer": [
+        "Venía a recoger un paquete"
+      ],
+      "hint": "Я прийшов забрати пакунок.",
+      "why": "*Venía a* + інфінітив ввічливо пояснює, чого ви прийшли; ідеться про теперішню мить."
+    },
+    {
+      "id": "imperfecto-nuances-25",
+      "type": "order",
+      "words": [
+        "Tú",
+        "eras",
+        "la",
+        "reina",
+        "y",
+        "yo",
+        "era",
+        "el",
+        "dragón"
+      ],
+      "answer": [
+        "Tú eras la reina y yo era el dragón",
+        "Yo era el dragón y tú eras la reina"
+      ],
+      "hint": "Ти ніби королева, а я — дракон.",
+      "why": "Гра: обидві ролі в imperfecto, *tú eras, yo era*. Займенники тут потрібні, бо ролі протиставлено."
+    },
+    {
+      "id": "imperfecto-nuances-26",
+      "type": "order",
+      "words": [
+        "Cómo",
+        "decías",
+        "que",
+        "se",
+        "llamaba",
+        "tu",
+        "pueblo"
+      ],
+      "answer": [
+        "Cómo decías que se llamaba tu pueblo"
+      ],
+      "hint": "Як, ти казав, називається твоє село?",
+      "why": "Перепитуємо почуте: *¿cómo decías que se llamaba…?* Село й тепер має цю назву, але imperfecto показує, що про неї вже говорили."
+    }
+  ]
+}

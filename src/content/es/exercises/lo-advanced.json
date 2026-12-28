@@ -1,0 +1,345 @@
+{
+  "questions": [
+    {
+      "id": "lo-advanced-1",
+      "type": "choice",
+      "q": "No sabes lo ___ que está Marta después del viaje.",
+      "options": [
+        "cansada",
+        "cansado",
+        "cansadas",
+        "cansadamente"
+      ],
+      "answer": 0,
+      "why": "У рамці *lo… que* прикметник узгоджується з підметом: *Marta — cansada*. *Lo* схоже на чоловічий рід, але на прикметник не впливає."
+    },
+    {
+      "id": "lo-advanced-2",
+      "type": "choice",
+      "q": "¿Has visto ___ caros que están los tomates?",
+      "options": [
+        "los",
+        "lo",
+        "el",
+        "tan"
+      ],
+      "answer": 1,
+      "why": "Міра якості — незмінне *lo*, навіть коли прикметник у множині: *lo caros que están*. *Los* і *el* — артиклі для іменників."
+    },
+    {
+      "id": "lo-advanced-3",
+      "type": "choice",
+      "q": "Me sorprende lo ___ que habla español Olena.",
+      "options": [
+        "buena",
+        "bueno",
+        "bien",
+        "buen"
+      ],
+      "answer": 2,
+      "why": "Характеризуємо дію *habla*, тож потрібен прислівник: *lo bien que habla*. *Buena* описувало б саму Олену: *lo buena que es*."
+    },
+    {
+      "id": "lo-advanced-4",
+      "type": "choice",
+      "q": "Me sorprende lo bien que ___ Olena; solo lleva un año aquí.",
+      "options": [
+        "hable",
+        "hablar",
+        "hablando",
+        "habla"
+      ],
+      "answer": 3,
+      "why": "Після *lo… que* — indicativo, бо міру подано як факт: *lo bien que habla*. Subjuntivo був би в іншій рамці: *me sorprende que hable tan bien*."
+    },
+    {
+      "id": "lo-advanced-5",
+      "type": "choice",
+      "q": "Me sorprende que Olena ___ tan bien; solo lleva un año aquí.",
+      "options": [
+        "hable",
+        "habla",
+        "hablará",
+        "hablaría"
+      ],
+      "answer": 0,
+      "why": "Тут *me sorprende que* оцінює подію, тому subjuntivo *hable*. З *lo bien que* було б навпаки: *me sorprende lo bien que habla*."
+    },
+    {
+      "id": "lo-advanced-6",
+      "type": "choice",
+      "q": "El abrigo me encantaba, pero no lo compré por ___ que era.",
+      "options": [
+        "el caro",
+        "lo caro",
+        "caro",
+        "tan caro"
+      ],
+      "answer": 1,
+      "why": "Причина через міру: *por lo caro que era* — «бо був надто дорогий». Без *lo* рамка не складається."
+    },
+    {
+      "id": "lo-advanced-7",
+      "type": "choice",
+      "q": "___ que se casan es mentira: solo son amigos.",
+      "options": [
+        "Lo",
+        "La de",
+        "Lo de",
+        "De"
+      ],
+      "answer": 2,
+      "why": "«Оте, що вони одружуються» — *lo de que* + речення. Саме *lo que* означало б «те, що», а *la de* говорить про кількість."
+    },
+    {
+      "id": "lo-advanced-8",
+      "type": "choice",
+      "q": "Ya verás ___ que está la estación: hay que coger un autobús.",
+      "options": [
+        "los lejos",
+        "la lejos",
+        "cuánto lejos",
+        "lo lejos"
+      ],
+      "answer": 3,
+      "why": "*Lejos* — прислівник, незмінний, а перед ним незмінне *lo*: *lo lejos que está*. *Cuánto* з таким *que* не поєднується; без нього було б *qué lejos está*."
+    },
+    {
+      "id": "lo-advanced-9",
+      "type": "choice",
+      "q": "Яке речення означає те саме, що «No sabes lo mucho que te echo de menos»?",
+      "options": [
+        "No sabes cuánto te echo de menos.",
+        "No sabes cuántos me echan de menos.",
+        "No sé cuánto me echas de menos.",
+        "No sabes que ya no te echo de menos."
+      ],
+      "answer": 0,
+      "why": "*Lo mucho que* = *cuánto*: «як сильно». Особи не змінюються: сумую я (*echo*), за тобою (*te*)."
+    },
+    {
+      "id": "lo-advanced-10",
+      "type": "choice",
+      "q": "«Por lo visto, han cerrado el bar». Звідки мовець це знає?",
+      "options": [
+        "Сам бачив, як бар зачиняли.",
+        "Чув або зробив висновок, сам не перевіряв.",
+        "Сам його зачинив.",
+        "Нічого не знає, просто боїться цього."
+      ],
+      "answer": 1,
+      "why": "*Por lo visto* — «схоже, як видно»: мовець спирається на чужі слова чи ознаки. Дослівне «бачене» не означає, що він був свідком."
+    },
+    {
+      "id": "lo-advanced-11",
+      "type": "choice",
+      "q": "Se casaron ___: quinientos invitados y dos orquestas.",
+      "options": [
+        "a lo sumo",
+        "en lo grande",
+        "a lo grande",
+        "a los grandes"
+      ],
+      "answer": 2,
+      "why": "*A lo grande* — «на широку ногу», і подробиці це підтверджують. *A lo sumo* — «щонайбільше», решти висловів немає."
+    },
+    {
+      "id": "lo-advanced-12",
+      "type": "choice",
+      "q": "En la sala caben cien personas; ___, ciento diez.",
+      "options": [
+        "a lo loco",
+        "a lo grande",
+        "en lo sucesivo",
+        "a lo sumo"
+      ],
+      "answer": 3,
+      "why": "Називаємо верхню межу — *a lo sumo*, «щонайбільше». *A lo loco* — «навмання», *en lo sucesivo* — «надалі»."
+    },
+    {
+      "id": "lo-advanced-13",
+      "type": "choice",
+      "q": "Todos comprendieron ___ difícil de la decisión.",
+      "options": [
+        "lo",
+        "el",
+        "la",
+        "al"
+      ],
+      "answer": 0,
+      "why": "*Lo* + прикметник + *de* називає якість як поняття: «складність рішення». Іменника після *difícil* немає, тому артиклі *el, la* неможливі."
+    },
+    {
+      "id": "lo-advanced-14",
+      "type": "choice",
+      "q": "En ___ respecta al precio, no hay ningún cambio.",
+      "options": [
+        "el que",
+        "lo que",
+        "que",
+        "lo cual"
+      ],
+      "answer": 1,
+      "why": "Офіційне «що стосується» — *en lo que respecta a*. Вислів сталий: *lo que*, без роду й без заміни на *lo cual*."
+    },
+    {
+      "id": "lo-advanced-15",
+      "type": "fill",
+      "q": "No te imaginas lo ___ (contento) que están mis hijas con el perro.",
+      "answer": [
+        "contentas"
+      ],
+      "why": "Прикметник узгоджується з *mis hijas*: *contentas*. *Lo* лишається незмінним."
+    },
+    {
+      "id": "lo-advanced-16",
+      "type": "fill",
+      "q": "No sabes lo ___ (guapo) que estabais las dos en la boda.",
+      "answer": [
+        "guapas"
+      ],
+      "why": "Ідеться про двох жінок (*las dos*), тому *guapas*, хоч попереду стоїть *lo*."
+    },
+    {
+      "id": "lo-advanced-17",
+      "type": "fill",
+      "q": "Prueba las croquetas: ya verás lo ricas ___ están.",
+      "answer": [
+        "que"
+      ],
+      "why": "Рамка *lo… que*: *lo ricas que están*. В українській «які вони смачні» цього другого слова немає, тому його легко пропустити."
+    },
+    {
+      "id": "lo-advanced-18",
+      "type": "fill",
+      "q": "Eso es todo ___ que sé del asunto.",
+      "answer": [
+        "lo"
+      ],
+      "why": "«Усе, що» — *todo lo que*. Перед *que* обов'язкове *lo*."
+    },
+    {
+      "id": "lo-advanced-19",
+      "type": "fill",
+      "q": "Gasta el dinero a lo ___, sin pensar en mañana.",
+      "answer": [
+        "loco"
+      ],
+      "hint": "(прикметник «божевільний»)",
+      "why": "*A lo loco* — «без розбору, не думаючи». Форма застигла: завжди чоловічий рід."
+    },
+    {
+      "id": "lo-advanced-20",
+      "type": "fill",
+      "q": "¿Te has enterado de lo ___ que cierran la biblioteca? No me lo creo.",
+      "answer": [
+        "de"
+      ],
+      "why": "«Чутка, ніби закривають» — *lo de que* + речення. Перед іменником було б *lo de la biblioteca*."
+    },
+    {
+      "id": "lo-advanced-21",
+      "type": "fill",
+      "q": "No os imagináis ___ mucho que hemos trabajado.",
+      "answer": [
+        "lo"
+      ],
+      "why": "*Lo mucho que* = *cuánto*: «скільки ми працювали». *Lo* і *mucho* тут незмінні."
+    },
+    {
+      "id": "lo-advanced-22",
+      "type": "order",
+      "words": [
+        "No",
+        "sabes",
+        "lo",
+        "difícil",
+        "que",
+        "es",
+        "aparcar"
+      ],
+      "answer": [
+        "No sabes lo difícil que es aparcar"
+      ],
+      "hint": "Ти не уявляєш, як складно запаркуватися.",
+      "why": "«Як складно» — *lo difícil que es*: прикметник стоїть між *lo* і *que*, а не після дієслова."
+    },
+    {
+      "id": "lo-advanced-23",
+      "type": "order",
+      "words": [
+        "Me",
+        "encanta",
+        "lo",
+        "bien",
+        "que",
+        "cocina",
+        "tu",
+        "padre"
+      ],
+      "answer": [
+        "Me encanta lo bien que cocina tu padre",
+        "Me encanta lo bien que tu padre cocina"
+      ],
+      "hint": "Мені страшенно подобається, як добре готує твій тато.",
+      "why": "Прислівник *bien* — усередині рамки *lo… que*; далі indicativo *cocina*."
+    },
+    {
+      "id": "lo-advanced-24",
+      "type": "order",
+      "words": [
+        "Lo",
+        "de",
+        "que",
+        "se",
+        "mudan",
+        "no",
+        "es",
+        "verdad"
+      ],
+      "answer": [
+        "Lo de que se mudan no es verdad",
+        "No es verdad lo de que se mudan"
+      ],
+      "hint": "Те, що вони переїжджають, — неправда.",
+      "why": "*Lo de que* + речення називає чутку, про яку обоє знають."
+    },
+    {
+      "id": "lo-advanced-25",
+      "type": "order",
+      "words": [
+        "No",
+        "fuimos",
+        "por",
+        "lo",
+        "lejos",
+        "que",
+        "estaba"
+      ],
+      "answer": [
+        "No fuimos por lo lejos que estaba",
+        "Por lo lejos que estaba no fuimos"
+      ],
+      "hint": "Ми не поїхали, бо це було надто далеко.",
+      "why": "Причина: *por lo* + прислівник + *que*. *Lejos* незмінне."
+    },
+    {
+      "id": "lo-advanced-26",
+      "type": "order",
+      "words": [
+        "Es",
+        "una",
+        "historia",
+        "de",
+        "lo",
+        "más",
+        "interesante"
+      ],
+      "answer": [
+        "Es una historia de lo más interesante"
+      ],
+      "hint": "Це надзвичайно цікава історія.",
+      "why": "*De lo más* + прикметник — сильне підсилення, стоїть після іменника."
+    }
+  ]
+}

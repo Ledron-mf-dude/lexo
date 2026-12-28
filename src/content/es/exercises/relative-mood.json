@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "relative-mood-1",
+      "type": "choice",
+      "q": "¡Qué letra tan horrible! No hay quien la ___.",
+      "options": [
+        "entienda",
+        "entiende",
+        "entenderá",
+        "entendería"
+      ],
+      "answer": 0,
+      "why": "*No hay quien* — таких людей немає, тому лише subjuntivo: *entienda*. *Entendería* підказує українське «хто б зрозумів», але condicional тут неможливий."
+    },
+    {
+      "id": "relative-mood-2",
+      "type": "choice",
+      "q": "El examen empieza mañana a las nueve. El que ___ tarde, sea quien sea, no podrá entrar.",
+      "options": [
+        "llega",
+        "llegue",
+        "llegará",
+        "llegaría"
+      ],
+      "answer": 1,
+      "why": "Йдеться про будь-кого (*sea quien sea*) у майбутньому: *el que llegue*. Українське «запізниться» — майбутній час, але *llegará* тут не ставлять."
+    },
+    {
+      "id": "relative-mood-3",
+      "type": "choice",
+      "q": "Mira, los que ya ___ el examen están en el patio: son aquellos tres.",
+      "options": [
+        "hayan terminado",
+        "terminen",
+        "han terminado",
+        "terminaran"
+      ],
+      "answer": 2,
+      "why": "Ми бачимо цих трьох, люди відомі, тому indicativo: *han terminado*. *Hayan terminado* означало б «хоч би хто це був»."
+    },
+    {
+      "id": "relative-mood-4",
+      "type": "choice",
+      "q": "Atención, por favor: quienes ___ alguna duda durante el examen deberán levantar la mano.",
+      "options": [
+        "tener",
+        "tendrían",
+        "tuvieron",
+        "tengan"
+      ],
+      "answer": 3,
+      "why": "Звертаємося до будь-кого, хто матиме сумнів, — *quienes tengan*. *Tuvieron* говорило б про відомих людей у минулому, а іспит іще попереду."
+    },
+    {
+      "id": "relative-mood-5",
+      "type": "choice",
+      "q": "En 1995 la empresa buscaba a alguien, quien fuera, que ___ ruso.",
+      "options": [
+        "supiera",
+        "sabe",
+        "sepa",
+        "sabría"
+      ],
+      "answer": 0,
+      "why": "Невідома людина (*quien fuera*) і головне дієслово в минулому: *buscaba… que supiera*. *Sepa* підійшло б до *busca*, а *sabría* — калька з «знав би»."
+    },
+    {
+      "id": "relative-mood-6",
+      "type": "choice",
+      "q": "No hubo nadie que ___ el accidente, así que no hay testigos.",
+      "options": [
+        "vio",
+        "viera",
+        "vería",
+        "vea"
+      ],
+      "answer": 1,
+      "why": "Нуль людей у минулому: *no hubo nadie que viera* (або *viese*). *Vio* стверджувало б, що свідок був."
+    },
+    {
+      "id": "relative-mood-7",
+      "type": "choice",
+      "q": "«Hay quien piensa que el dinero lo arregla todo». Що це означає?",
+      "options": [
+        "Ніхто не вважає, що гроші залагоджують усе.",
+        "Усі вважають, що гроші залагоджують усе.",
+        "Дехто вважає, що гроші залагоджують усе.",
+        "Хто це тут думає, що гроші залагоджують усе?"
+      ],
+      "answer": 2,
+      "why": "*Hay quien* — «дехто, є такі, хто». Вони існують, тому *piensa* в indicativo. «Ніхто» було б *no hay quien piense*."
+    },
+    {
+      "id": "relative-mood-8",
+      "type": "choice",
+      "q": "No hay nadie en la oficina que ___ arreglar la impresora.",
+      "options": [
+        "sabe",
+        "sabría",
+        "saber",
+        "sepa"
+      ],
+      "answer": 3,
+      "why": "Такої людини немає, тому *sepa*. Українське «хто б умів» тягне до *sabría*, але після *no hay nadie que* потрібен subjuntivo."
+    },
+    {
+      "id": "relative-mood-9",
+      "type": "choice",
+      "q": "Olena каже: «Busco a un médico que trabaja aquí». Кого вона шукає?",
+      "options": [
+        "Конкретного лікаря, про якого знає.",
+        "Будь-якого лікаря, аби працював тут.",
+        "Лікаря, який хотів би тут працювати.",
+        "Когось, хто знає лікаря."
+      ],
+      "answer": 0,
+      "why": "Особове *a* й indicativo *trabaja* показують: лікар існує, і вона знає, хто він. Про будь-якого сказали б *Busco un médico que trabaje aquí*."
+    },
+    {
+      "id": "relative-mood-10",
+      "type": "choice",
+      "q": "Es una decisión difícil. Necesito a alguien con quien ___ de esto.",
+      "options": [
+        "hablo",
+        "hablar",
+        "hablaré",
+        "hablando"
+      ],
+      "answer": 1,
+      "why": "Мета в означальному реченні: прийменник + *quien* + інфінітив — «з ким поговорити». Indicativo означав би, що така розмова вже відбувається чи точно буде."
+    },
+    {
+      "id": "relative-mood-11",
+      "type": "choice",
+      "q": "Siéntate ___ quieras: hay sitio en todas las mesas.",
+      "options": [
+        "quien",
+        "cual",
+        "donde",
+        "cuyo"
+      ],
+      "answer": 2,
+      "why": "Вільний вибір місця — *donde quieras*. *Quien* — про людину, а *cual* без артикля й *cuyo* тут неможливі."
+    },
+    {
+      "id": "relative-mood-12",
+      "type": "choice",
+      "q": "Hazlo como ___, pero que esté listo el viernes.",
+      "options": [
+        "puedes",
+        "podrás",
+        "podrías",
+        "puedas"
+      ],
+      "answer": 3,
+      "why": "Як саме вийде, ще невідомо, тому *como puedas*. Українське «як зможеш» — майбутнє, але *podrás* після *como* тут не вживають."
+    },
+    {
+      "id": "relative-mood-13",
+      "type": "choice",
+      "q": "El director tiene una secretaria que ___ cuatro idiomas: se llama Marta.",
+      "options": [
+        "habla",
+        "hable",
+        "hablara",
+        "hablar"
+      ],
+      "answer": 0,
+      "why": "Марта — конкретна людина, вона є, тому indicativo *habla*. Subjuntivo описував би лише бажану секретарку."
+    },
+    {
+      "id": "relative-mood-14",
+      "type": "choice",
+      "q": "Як сказати «Немає нікого, хто б мені допоміг»?",
+      "options": [
+        "No hay nadie que me ayudaría.",
+        "No hay nadie que me ayude.",
+        "No hay nadie que me ayuda.",
+        "No hay nadie que me ayudó."
+      ],
+      "answer": 1,
+      "why": "Після *no hay nadie que* — subjuntivo: *ayude*. «Б» і минулий час в українській не означають ні condicional, ні indefinido."
+    },
+    {
+      "id": "relative-mood-15",
+      "type": "fill",
+      "q": "¡Qué calor! No hay quien ___ (dormir) esta noche.",
+      "answer": [
+        "duerma"
+      ],
+      "why": "*No hay quien* + subjuntivo: *duerma*, зі зміною *o → ue*. Зміст: «неможливо спати»."
+    },
+    {
+      "id": "relative-mood-16",
+      "type": "fill",
+      "q": "Todavía no hay nadie en la lista. Quien ___ (querer) apuntarse, deberá avisar antes del lunes.",
+      "answer": [
+        "quiera"
+      ],
+      "why": "Невідомо, хто це буде, тож *quien quiera* — «якщо хтось захоче». *Quiere* говорило б про відому людину."
+    },
+    {
+      "id": "relative-mood-17",
+      "type": "fill",
+      "q": "Come cuanto ___ (querer, tú): ha sobrado muchísimo.",
+      "answer": [
+        "quieras"
+      ],
+      "why": "«Скільки хочеш» — вибір іще не зроблено: *cuanto quieras*."
+    },
+    {
+      "id": "relative-mood-18",
+      "type": "fill",
+      "q": "Nos perdimos porque no encontramos a nadie que ___ (conocer) aquel camino.",
+      "answer": [
+        "conociera",
+        "conociese"
+      ],
+      "why": "Нуль людей і головне дієслово в минулому: *conociera* або *conociese*. *Conocería* — калька з «знав би»."
+    },
+    {
+      "id": "relative-mood-19",
+      "type": "fill",
+      "q": "Ya no queda nadie que ___ (recordar) aquella época: han pasado cien años.",
+      "answer": [
+        "recuerde"
+      ],
+      "why": "*No queda nadie que* + subjuntivo: *recuerde*. *Recuerda* стверджувало б, що такі люди ще є."
+    },
+    {
+      "id": "relative-mood-20",
+      "type": "fill",
+      "q": "Los que ___ (vivir) en el tercero son amigos míos: se llaman Ana y Luis.",
+      "answer": [
+        "viven"
+      ],
+      "hint": "(теперішній час)",
+      "why": "Мовець знає цих людей на ім'я, тому indicativo: *viven*. *Vivan* означало б «хоч би хто там жив»."
+    },
+    {
+      "id": "relative-mood-21",
+      "type": "fill",
+      "q": "Querían comprar una casa, la que fuera, que ___ (tener) jardín.",
+      "answer": [
+        "tuviera",
+        "tuviese"
+      ],
+      "why": "Будь-яка (*la que fuera*) ще не знайдена хата, а *querían* — минуле: *tuviera* або *tuviese*."
+    },
+    {
+      "id": "relative-mood-22",
+      "type": "order",
+      "words": [
+        "No",
+        "hay",
+        "quien",
+        "lo",
+        "entienda"
+      ],
+      "answer": [
+        "No hay quien lo entienda"
+      ],
+      "hint": "Його ніхто не зрозуміє.",
+      "why": "*No hay quien* + subjuntivo; займенник *lo* стоїть перед дієсловом."
+    },
+    {
+      "id": "relative-mood-23",
+      "type": "order",
+      "words": [
+        "El",
+        "que",
+        "llegue",
+        "tarde",
+        "no",
+        "entrará"
+      ],
+      "answer": [
+        "El que llegue tarde no entrará",
+        "No entrará el que llegue tarde"
+      ],
+      "hint": "Хто запізниться, той не ввійде.",
+      "why": "Будь-хто в майбутньому — *el que llegue*. Означальна частина може стояти й у кінці."
+    },
+    {
+      "id": "relative-mood-24",
+      "type": "order",
+      "words": [
+        "Puedes",
+        "sentarte",
+        "donde",
+        "más",
+        "te",
+        "guste"
+      ],
+      "answer": [
+        "Puedes sentarte donde más te guste",
+        "Puedes sentarte donde te guste más",
+        "Donde más te guste puedes sentarte"
+      ],
+      "hint": "Можеш сісти, де тобі найбільше подобається.",
+      "why": "Вибір вільний, тому *donde* + subjuntivo *guste*. *Más* частіше стоїть перед *te guste*: «де найбільше»."
+    },
+    {
+      "id": "relative-mood-25",
+      "type": "order",
+      "words": [
+        "Buscaba",
+        "a",
+        "alguien",
+        "que",
+        "supiera",
+        "ruso"
+      ],
+      "answer": [
+        "Buscaba a alguien que supiera ruso"
+      ],
+      "hint": "Він шукав когось, хто знав би російську.",
+      "why": "*Alguien* має *a* навіть про невідому людину; після *buscaba* — *supiera*."
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "questions": [
+    {
+      "id": "subjuntivo-fixed-1",
+      "type": "choice",
+      "q": "—¿Ha llamado alguien? —Que yo ___, no.",
+      "options": [
+        "sepa",
+        "sé",
+        "sabré",
+        "sabía"
+      ],
+      "answer": 0,
+      "why": "*Que yo sepa* — застиглий вислів «наскільки я знаю», завжди subjuntivo. Indicativo можливий лише в іншій рамці: *por lo que sé*."
+    },
+    {
+      "id": "subjuntivo-fixed-2",
+      "type": "choice",
+      "q": "Que nosotros ___, nunca ha habido una queja contra él.",
+      "options": [
+        "sabemos",
+        "sepamos",
+        "sabremos",
+        "sabíamos"
+      ],
+      "answer": 1,
+      "why": "У вислові змінюється особа, але не спосіб: *que nosotros sepamos*. *Sabemos* було б правильне після *por lo que*."
+    },
+    {
+      "id": "subjuntivo-fixed-3",
+      "type": "choice",
+      "q": "No es un hotel muy barato, que ___.",
+      "options": [
+        "decimos",
+        "dijimos",
+        "digamos",
+        "diremos"
+      ],
+      "answer": 2,
+      "why": "*Que digamos* наприкінці заперечного речення — «м'яко кажучи». Вислів застиглий: ні час, ні спосіб не змінюються."
+    },
+    {
+      "id": "subjuntivo-fixed-4",
+      "type": "choice",
+      "q": "Що означає «No es muy trabajador, que digamos»?",
+      "options": [
+        "Кажуть, що він багато працює.",
+        "Скажімо йому, щоб більше працював.",
+        "Він працьовитий, як ми й казали.",
+        "М'яко кажучи, він не дуже працьовитий."
+      ],
+      "answer": 3,
+      "why": "*No… que digamos* пом'якшує критику й додає іронії. Це не заклик «скажімо» і не посилання на чужі слова."
+    },
+    {
+      "id": "subjuntivo-fixed-5",
+      "type": "choice",
+      "q": "La cena, dicho ___ de paso, estaba fría.",
+      "options": [
+        "sea",
+        "es",
+        "será",
+        "está"
+      ],
+      "answer": 0,
+      "why": "*Dicho sea de paso* — «до речі, принагідно»: застиглий subjuntivo від *ser*. З *es* чи *está* такого вислову немає."
+    },
+    {
+      "id": "subjuntivo-fixed-6",
+      "type": "choice",
+      "q": "Hemos vuelto a repetir lo mismo, ___ la redundancia.",
+      "options": [
+        "vale",
+        "valga",
+        "valdrá",
+        "valía"
+      ],
+      "answer": 1,
+      "why": "*Valga la redundancia* — «даруйте за повтор»: мовець помітив, що *volver a* і *repetir* кажуть те саме. Форма завжди *valga*."
+    },
+    {
+      "id": "subjuntivo-fixed-7",
+      "type": "choice",
+      "q": "—¿Quedamos el lunes o el martes? —___: a mí me da igual.",
+      "options": [
+        "Que yo recuerde",
+        "Mal que me pese",
+        "Cuando quieras",
+        "Dicho sea de paso"
+      ],
+      "answer": 2,
+      "why": "Вибір залишаємо співрозмовникові: *cuando quieras*. *Que yo recuerde* — «скільки пам'ятаю», *mal que me pese* — «хоч як мені прикро», *dicho sea de paso* — побіжне зауваження; дня вони не вибирають."
+    },
+    {
+      "id": "subjuntivo-fixed-8",
+      "type": "choice",
+      "q": "¡___! He vuelto a perder el último tren.",
+      "options": [
+        "Maldita es",
+        "Maldita está",
+        "Maldita esté",
+        "Maldita sea"
+      ],
+      "answer": 3,
+      "why": "*¡Maldita sea!* — застиглий вигук роздратування з subjuntivo від *ser*. Він грубуватий, лише серед своїх."
+    },
+    {
+      "id": "subjuntivo-fixed-9",
+      "type": "choice",
+      "q": "Mal que le ___, tendrá que pedir perdón.",
+      "options": [
+        "pese",
+        "pesa",
+        "pesará",
+        "pesaba"
+      ],
+      "answer": 0,
+      "why": "*Mal que le pese* — «хоч як йому прикро»: змінюється займенник (*me, te, le*), а дієслово завжди *pese*."
+    },
+    {
+      "id": "subjuntivo-fixed-10",
+      "type": "choice",
+      "q": "___ que estáis todos invitados: esta es vuestra casa.",
+      "options": [
+        "Mal que me pese",
+        "Ni que decir tiene",
+        "Dicho sea",
+        "Lo que sea"
+      ],
+      "answer": 1,
+      "why": "*Ni que decir tiene que* + indicativo — «годі й казати, що». *Mal que me pese* не має другого *que* і суперечить гостинності, решта взагалі не вводить речення."
+    },
+    {
+      "id": "subjuntivo-fixed-11",
+      "type": "choice",
+      "q": "___, más vale tarde que nunca.",
+      "options": [
+        "Que se diga",
+        "Que digamos",
+        "Como se suele decir",
+        "Como se diga"
+      ],
+      "answer": 2,
+      "why": "«Як то кажуть» — *como se suele decir*, з indicativo. *Que digamos* стоїть лише після заперечення, а *como se diga* означало б «хай як це називається»."
+    },
+    {
+      "id": "subjuntivo-fixed-12",
+      "type": "choice",
+      "q": "Cómprame una revista, un periódico o ___; es solo para el viaje.",
+      "options": [
+        "lo que es",
+        "que yo sepa",
+        "que digamos",
+        "lo que sea"
+      ],
+      "answer": 3,
+      "why": "«Будь-що» — *lo que sea*: вибір байдужий, тому subjuntivo. *Lo que es* назвало б щось конкретне."
+    },
+    {
+      "id": "subjuntivo-fixed-13",
+      "type": "choice",
+      "q": "Vive aquí al lado, como quien dice: a diez minutos en coche. Що додає como quien dice?",
+      "options": [
+        "«Можна сказати»: слово «поруч» не зовсім точне.",
+        "«Як мені сказали»: я передаю чужі слова.",
+        "«Якщо він каже правду»: я сумніваюся.",
+        "«Скажи йому»: це прохання."
+      ],
+      "answer": 0,
+      "why": "*Como quien dice* пом'якшує неточне слово: десять хвилин машиною — це поруч лише умовно. Дієслово тут в indicativo."
+    },
+    {
+      "id": "subjuntivo-fixed-14",
+      "type": "choice",
+      "q": "Que yo recuerde, nunca hemos discutido. Що означає перша частина?",
+      "options": [
+        "Щоб я пам'ятав",
+        "Скільки пам'ятаю",
+        "Нехай я згадаю",
+        "Хоч я й пам'ятаю"
+      ],
+      "answer": 1,
+      "why": "*Que yo recuerde* обмежує сказане вашою пам'яттю. Це не мета («щоб») і не побажання («нехай»), хоч форма й схожа."
+    },
+    {
+      "id": "subjuntivo-fixed-15",
+      "type": "fill",
+      "q": "Que yo ___ (recordar), nunca hemos estado en esa playa.",
+      "answer": [
+        "recuerde"
+      ],
+      "why": "«Скільки пам'ятаю» — *que yo recuerde*, subjuntivo, як у *que yo sepa*."
+    },
+    {
+      "id": "subjuntivo-fixed-16",
+      "type": "fill",
+      "q": "Que se ___ (saber), nadie ha reclamado todavía el premio.",
+      "answer": [
+        "sepa"
+      ],
+      "why": "*Que se sepa* — «наскільки відомо»: безособовий варіант *que yo sepa*."
+    },
+    {
+      "id": "subjuntivo-fixed-17",
+      "type": "fill",
+      "q": "Hoy no hace mucho calor, que ___ (decir).",
+      "answer": [
+        "digamos"
+      ],
+      "hint": "(«м'яко кажучи»)",
+      "why": "Речення заперечне, тож наприкінці можливе *que digamos* — «м'яко кажучи». Форма завжди *nosotros*."
+    },
+    {
+      "id": "subjuntivo-fixed-18",
+      "type": "fill",
+      "q": "Siéntate donde ___ (querer, tú), hay sitio de sobra.",
+      "answer": [
+        "quieras"
+      ],
+      "why": "Місце ще не вибране — subjuntivo *donde quieras*. Українське «де хочеш» має звичайний теперішній час."
+    },
+    {
+      "id": "subjuntivo-fixed-19",
+      "type": "fill",
+      "q": "El jefe, todo ___ dicho, se portó muy bien con nosotros.",
+      "answer": [
+        "sea"
+      ],
+      "hint": "(«треба визнати»; форма дієслова ser)",
+      "why": "*Todo sea dicho* — «треба визнати»: застиглий subjuntivo від *ser*, як у *dicho sea de paso*."
+    },
+    {
+      "id": "subjuntivo-fixed-20",
+      "type": "fill",
+      "q": "—¿Pizza o pasta? —Lo que tú ___ (decir), me gustan las dos.",
+      "answer": [
+        "digas"
+      ],
+      "why": "Рішення за співрозмовником: *lo que tú digas*, «як скажеш». *Lo que dices* означало б «те, що ти зараз кажеш»."
+    },
+    {
+      "id": "subjuntivo-fixed-21",
+      "type": "fill",
+      "q": "Llevo aquí toda la mañana y, que yo ___ (ver), no ha salido nadie.",
+      "answer": [
+        "haya visto"
+      ],
+      "hint": "(«наскільки я бачив», два слова)",
+      "why": "«Наскільки я бачив» — про період, що триває досі, тому perfecto de subjuntivo: *haya visto*. Participio від *ver* — *visto*."
+    },
+    {
+      "id": "subjuntivo-fixed-22",
+      "type": "order",
+      "words": [
+        "Que",
+        "yo",
+        "sepa",
+        "no",
+        "ha",
+        "llamado",
+        "nadie"
+      ],
+      "answer": [
+        "Que yo sepa no ha llamado nadie",
+        "No ha llamado nadie que yo sepa"
+      ],
+      "hint": "Наскільки я знаю, ніхто не дзвонив.",
+      "why": "*Que yo sepa* стоїть на початку або в кінці. *Nadie* після дієслова потребує *no*."
+    },
+    {
+      "id": "subjuntivo-fixed-23",
+      "type": "order",
+      "words": [
+        "La",
+        "película",
+        "no",
+        "es",
+        "muy",
+        "original",
+        "que",
+        "digamos"
+      ],
+      "answer": [
+        "La película no es muy original que digamos",
+        "No es muy original la película que digamos",
+        "No es muy original que digamos la película"
+      ],
+      "hint": "Фільм, м'яко кажучи, не надто оригінальний.",
+      "why": "*Que digamos* іде після заперечення з *no* і завершує думку."
+    },
+    {
+      "id": "subjuntivo-fixed-24",
+      "type": "order",
+      "words": [
+        "Puedes",
+        "venir",
+        "cuando",
+        "quieras"
+      ],
+      "answer": [
+        "Puedes venir cuando quieras",
+        "Cuando quieras puedes venir"
+      ],
+      "hint": "Можеш приходити, коли захочеш.",
+      "why": "Момент вибирає співрозмовник — *cuando quieras*, subjuntivo."
+    },
+    {
+      "id": "subjuntivo-fixed-25",
+      "type": "order",
+      "words": [
+        "Ni",
+        "que",
+        "decir",
+        "tiene",
+        "que",
+        "estás",
+        "invitado"
+      ],
+      "answer": [
+        "Ni que decir tiene que estás invitado"
+      ],
+      "hint": "Годі й казати, що тебе запрошено.",
+      "why": "Сталий порядок: *ni que decir tiene que* + indicativo."
+    },
+    {
+      "id": "subjuntivo-fixed-26",
+      "type": "order",
+      "words": [
+        "Mal",
+        "que",
+        "me",
+        "pese",
+        "tienes",
+        "razón"
+      ],
+      "answer": [
+        "Mal que me pese tienes razón",
+        "Tienes razón mal que me pese"
+      ],
+      "hint": "Хоч як мені прикро, ти маєш рацію.",
+      "why": "*Mal que me pese* — застигла вставка, може стояти на початку або в кінці."
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "enterarse-darse-cuenta-1",
+      "type": "choice",
+      "q": "___ de la boda por Ana: me lo contó ayer.",
+      "options": [
+        "Me enteré",
+        "Averigüé",
+        "Realicé",
+        "Noté"
+      ],
+      "answer": 0,
+      "why": "Новину розповіла Ана — *enterarse de*. *Averiguar, realizar* і *notar* мають прямий додаток, без *de*, і означають інше."
+    },
+    {
+      "id": "enterarse-darse-cuenta-2",
+      "type": "choice",
+      "q": "Metí la mano en el bolsillo y ___ de que no llevaba las llaves.",
+      "options": [
+        "me enteré",
+        "me di cuenta",
+        "averigüé",
+        "realicé"
+      ],
+      "answer": 1,
+      "why": "Людина сама помітила, ніхто їй не казав, — *me di cuenta de que*. *Me enteré* — дізнатися від когось, *averiguar* і *realizar* не мають *de*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-3",
+      "type": "choice",
+      "q": "Tras meses de investigación, la policía ___ la identidad del ladrón.",
+      "options": [
+        "se enteró",
+        "se dio cuenta",
+        "averiguó",
+        "realizó"
+      ],
+      "answer": 2,
+      "why": "Довго шукали й з'ясували — *averiguar* з прямим додатком. *Enterarse* і *darse cuenta* потребують *de*, а *realizar* — «виконати»."
+    },
+    {
+      "id": "enterarse-darse-cuenta-4",
+      "type": "choice",
+      "q": "¿Te ___ de que cierran el bar? Lo dice el periódico.",
+      "options": [
+        "has averiguado",
+        "has realizado",
+        "has notado",
+        "has enterado"
+      ],
+      "answer": 3,
+      "why": "Джерело — газета, тож *enterarse de que*: «ти чув, що…?». Інші дієслова не бувають тут зворотними з *de*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-5",
+      "type": "choice",
+      "q": "Estábamos hablando tan a gusto que no nos dimos ___ de la hora.",
+      "options": [
+        "cuenta",
+        "cuentas",
+        "la cuenta",
+        "una cuenta"
+      ],
+      "answer": 0,
+      "why": "У вислові *darse cuenta* слово *cuenta* незмінне й без артикля, навіть коли підмет — «ми». *La cuenta* — рахунок у ресторані."
+    },
+    {
+      "id": "enterarse-darse-cuenta-6",
+      "type": "choice",
+      "q": "Після лекції з фізики студент каже: «No me entero de nada». Що він має на увазі?",
+      "options": [
+        "Я нічого не вчу.",
+        "Я нічого не розумію.",
+        "Я нічого не забуваю.",
+        "Мені нічого не потрібно."
+      ],
+      "answer": 1,
+      "why": "Розмовне *no enterarse de nada* — «нічого не розуміти, не вловлювати», а не лише «не дізнаватися новин»."
+    },
+    {
+      "id": "enterarse-darse-cuenta-7",
+      "type": "choice",
+      "q": "El hospital ___ un estudio sobre el sueño en 2022.",
+      "options": [
+        "se dio cuenta",
+        "se enteró",
+        "realizó",
+        "notó de"
+      ],
+      "answer": 2,
+      "why": "Дослідження проводять — *realizar un estudio*. Саме це, а не «усвідомити», і означає *realizar*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-8",
+      "type": "choice",
+      "q": "Як сказати «Я зрозумів, що помилився»?",
+      "options": [
+        "Realicé que me había equivocado.",
+        "Me realicé de que me había equivocado.",
+        "Me di la cuenta que me había equivocado.",
+        "Me di cuenta de que me había equivocado."
+      ],
+      "answer": 3,
+      "why": "«Усвідомити» — *darse cuenta de que*, без артикля і з *de*. *Realizar* — «здійснити», це хибний друг англійського *realize*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-9",
+      "type": "choice",
+      "q": "Me enteré ___ que habían vendido la casa cuando ya era tarde.",
+      "options": [
+        "de",
+        "a",
+        "en",
+        "con"
+      ],
+      "answer": 0,
+      "why": "*Enterarse* керує прийменником *de*, і перед *que* він лишається: *me enteré de que*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-10",
+      "type": "choice",
+      "q": "La detective averiguó ___ el testigo mentía.",
+      "options": [
+        "de que",
+        "que",
+        "en que",
+        "a que"
+      ],
+      "answer": 1,
+      "why": "*Averiguar* має прямий додаток, тому просто *que*. *De que* потрібне після *enterarse* і *darse cuenta*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-11",
+      "type": "choice",
+      "q": "¿Podrías ___ el horario del museo? Mira en su página web.",
+      "options": [
+        "enterarte",
+        "darte cuenta",
+        "averiguar",
+        "realizar"
+      ],
+      "answer": 2,
+      "why": "Треба навмисно пошукати — *averiguar* + прямий додаток. *Enterarte* і *darte cuenta* потребували б *de*, а *realizar* означає «виконати»."
+    },
+    {
+      "id": "enterarse-darse-cuenta-12",
+      "type": "choice",
+      "q": "El cuadro estaba al revés y nadie se ___ de ello hasta que lo dijo un niño.",
+      "options": [
+        "averiguó",
+        "realizó",
+        "notó",
+        "dio cuenta"
+      ],
+      "answer": 3,
+      "why": "Ніхто сам не помітив — *darse cuenta de*. *Averiguar, realizar, notar* з *se… de* не вживають."
+    },
+    {
+      "id": "enterarse-darse-cuenta-13",
+      "type": "choice",
+      "q": "—¿Cómo lo sabes? —___ por la radio esta mañana.",
+      "options": [
+        "Me enteré",
+        "Me di cuenta",
+        "Realicé",
+        "Me realicé"
+      ],
+      "answer": 0,
+      "why": "Джерело — радіо (*por la radio*), отже, *me enteré*. *Me di cuenta* означало б, що ви самі це помітили."
+    },
+    {
+      "id": "enterarse-darse-cuenta-14",
+      "type": "choice",
+      "q": "De repente caí en la cuenta de que era su cumpleaños. Що сталося?",
+      "options": [
+        "Мені хтось про це сказав.",
+        "До мене раптом дійшло.",
+        "Я довго це з'ясовував.",
+        "Я впав у нього на святі."
+      ],
+      "answer": 1,
+      "why": "*Caer en la cuenta de* — «раптом збагнути», близьке до *darse cuenta de*. Тільки в цьому вислові є артикль *la*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-15",
+      "type": "fill",
+      "q": "Ayer ___ (enterarse, yo) de que Pablo se muda a Bilbao.",
+      "answer": [
+        "me enteré"
+      ],
+      "why": "Учорашня подія — indefinido, дієслово зворотне: *me enteré*. Без *me* зміст інший: *enterar a alguien* — «повідомити когось»."
+    },
+    {
+      "id": "enterarse-darse-cuenta-16",
+      "type": "fill",
+      "q": "Perdona, no ___ (darse, yo) cuenta de que estabas hablando.",
+      "answer": [
+        "me di",
+        "me había dado",
+        "me he dado",
+        "me daba"
+      ],
+      "why": "*Darse cuenta*: змінюється лише *dar* і займенник — *no me di cuenta*. Інші минулі часи (*me había dado, me he dado, me daba*) теж можливі."
+    },
+    {
+      "id": "enterarse-darse-cuenta-17",
+      "type": "fill",
+      "q": "Le hemos preparado una fiesta y no se ha dado cuenta ___ nada.",
+      "answer": [
+        "de"
+      ],
+      "why": "*Darse cuenta de algo*: прийменник *de* потрібен і перед *nada*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-18",
+      "type": "fill",
+      "q": "Tras hablar con diez testigos, el periodista ___ (averiguar) toda la verdad.",
+      "answer": [
+        "averiguó"
+      ],
+      "hint": "(indefinido)",
+      "why": "Завершений результат пошуків — indefinido *averiguó*. Крапок над *u* немає: *ü* пишемо лише перед *e* (*averigüé*)."
+    },
+    {
+      "id": "enterarse-darse-cuenta-19",
+      "type": "fill",
+      "q": "¿___ (enterarse, vosotros) ya de la noticia? Acaba de salir en la radio.",
+      "answer": [
+        "Os habéis enterado"
+      ],
+      "hint": "(pretérito perfecto, три слова)",
+      "why": "Щойно минуле — pretérito perfecto: *os habéis enterado*. Займенник для *vosotros* — *os*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-20",
+      "type": "fill",
+      "q": "Nadie nos avisa: nunca ___ enteramos de nada.",
+      "answer": [
+        "nos"
+      ],
+      "why": "*Enterarse* — зворотне: з *nosotros* потрібне *nos*. Без нього дієслово означало б «повідомляємо»."
+    },
+    {
+      "id": "enterarse-darse-cuenta-21",
+      "type": "fill",
+      "q": "Al mirar el reloj, Marta se ___ cuenta de que llegaba tarde.",
+      "answer": [
+        "dio"
+      ],
+      "hint": "(одне дієслово, indefinido)",
+      "why": "*Darse cuenta*, одна мить у минулому: *se dio cuenta*. *Dio* пишеться без знака наголосу."
+    },
+    {
+      "id": "enterarse-darse-cuenta-22",
+      "type": "order",
+      "words": [
+        "Me",
+        "enteré",
+        "de",
+        "la",
+        "noticia",
+        "por",
+        "la",
+        "radio"
+      ],
+      "answer": [
+        "Me enteré de la noticia por la radio",
+        "Me enteré por la radio de la noticia",
+        "Por la radio me enteré de la noticia"
+      ],
+      "hint": "Я дізнався новину з радіо.",
+      "why": "*Enterarse de* + новина, *por* + джерело."
+    },
+    {
+      "id": "enterarse-darse-cuenta-23",
+      "type": "order",
+      "words": [
+        "No",
+        "se",
+        "dio",
+        "cuenta",
+        "de",
+        "nada"
+      ],
+      "answer": [
+        "No se dio cuenta de nada"
+      ],
+      "hint": "Він нічого не помітив.",
+      "why": "*No* стоїть перед *se*, а *cuenta* — одразу після *dio*."
+    },
+    {
+      "id": "enterarse-darse-cuenta-24",
+      "type": "order",
+      "words": [
+        "Averiguaron",
+        "quién",
+        "había",
+        "roto",
+        "la",
+        "ventana"
+      ],
+      "answer": [
+        "Averiguaron quién había roto la ventana"
+      ],
+      "hint": "Вони з'ясували, хто розбив вікно.",
+      "why": "*Averiguar* + непряме питання без *de*; *quién* зі знаком наголосу."
+    },
+    {
+      "id": "enterarse-darse-cuenta-25",
+      "type": "order",
+      "words": [
+        "Te",
+        "has",
+        "enterado",
+        "de",
+        "que",
+        "cierran",
+        "el",
+        "bar"
+      ],
+      "answer": [
+        "Te has enterado de que cierran el bar"
+      ],
+      "hint": "Ти чув, що бар закривають?",
+      "why": "*Enterarse de que*: прийменник лишається перед *que*."
+    }
+  ]
+}

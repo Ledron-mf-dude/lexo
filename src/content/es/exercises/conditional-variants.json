@@ -1,0 +1,348 @@
+{
+  "questions": [
+    {
+      "id": "conditional-variants-1",
+      "type": "choice",
+      "q": "Con que me ___ un mensaje al llegar, me quedo tranquila.",
+      "options": [
+        "mandes",
+        "mandas",
+        "mandarás",
+        "mandar"
+      ],
+      "answer": 0,
+      "why": "*Con que* — «досить, щоб», після нього subjuntivo: *mandes*. Інфінітив був би без *que*: *con mandarme*."
+    },
+    {
+      "id": "conditional-variants-2",
+      "type": "choice",
+      "q": "A poco que ___, aprobarás el curso.",
+      "options": [
+        "estudias",
+        "estudies",
+        "estudiarás",
+        "estudiar"
+      ],
+      "answer": 1,
+      "why": "*A poco que* — «варто хоч трохи», лише із subjuntivo. Українське «повчишся» — майбутнє, але *estudiarás* тут неможливе."
+    },
+    {
+      "id": "conditional-variants-3",
+      "type": "choice",
+      "q": "«A poco que te esfuerces, lo conseguirás». Що це означає?",
+      "options": [
+        "Скільки не старайся, нічого не вийде.",
+        "Якщо старатимешся мало, не вийде.",
+        "Досить трохи постаратися — і в тебе вийде.",
+        "Ти мало старався, але вийшло."
+      ],
+      "answer": 2,
+      "why": "*A poco que* називає малу, але достатню умову. *Poco* тут не докір «мало», а «хоч трохи»."
+    },
+    {
+      "id": "conditional-variants-4",
+      "type": "choice",
+      "q": "Llegaremos a las diez, salvo que ___ atasco.",
+      "options": [
+        "hay",
+        "habrá",
+        "habría",
+        "haya"
+      ],
+      "answer": 3,
+      "why": "Після *salvo que* («хіба що») — subjuntivo: *haya*. *Hay* було б правильне після *salvo si*."
+    },
+    {
+      "id": "conditional-variants-5",
+      "type": "choice",
+      "q": "Llegaremos a las diez, salvo ___ hay atasco.",
+      "options": [
+        "si",
+        "que",
+        "de",
+        "con"
+      ],
+      "answer": 0,
+      "why": "Далі indicativo *hay*, а він можливий лише після *si*: *salvo si hay atasco*. *Salvo que* потребувало б *haya*."
+    },
+    {
+      "id": "conditional-variants-6",
+      "type": "choice",
+      "q": "De ___ cierto, sería la noticia del año.",
+      "options": [
+        "sea",
+        "ser",
+        "fuera",
+        "siendo"
+      ],
+      "answer": 1,
+      "why": "Умова без *si*: *de* + інфінітив. Те саме з *si* — *si fuera cierto*; після прийменника *de* особова форма й gerundio неможливі."
+    },
+    {
+      "id": "conditional-variants-7",
+      "type": "choice",
+      "q": "De haber ___ el precio, no habríamos entrado.",
+      "options": [
+        "saber",
+        "sabiendo",
+        "sabido",
+        "supimos"
+      ],
+      "answer": 2,
+      "why": "Нездійснена умова в минулому: *de haber* + participio *sabido* = *si hubiéramos sabido*."
+    },
+    {
+      "id": "conditional-variants-8",
+      "type": "choice",
+      "q": "De no ser por ___, habríamos perdido el tren.",
+      "options": [
+        "tú",
+        "te",
+        "contigo",
+        "ti"
+      ],
+      "answer": 3,
+      "why": "«Якби не ти» — *de no ser por ti*: після прийменника *por* стоїть *ti*. *Tú* — підмет, *te* — лише при дієслові."
+    },
+    {
+      "id": "conditional-variants-9",
+      "type": "choice",
+      "q": "___ fuera por mi hermana, hoy no estaría aquí.",
+      "options": [
+        "Si no",
+        "Sino",
+        "De no",
+        "Con que no"
+      ],
+      "answer": 0,
+      "why": "*Si no fuera por* — «якби не», двома словами. *Sino* — «а» в протиставленні; після *de no* стояв би інфінітив: *de no ser por*."
+    },
+    {
+      "id": "conditional-variants-10",
+      "type": "choice",
+      "q": "Yo que tú, no le ___ nada todavía.",
+      "options": [
+        "diré",
+        "diría",
+        "diga",
+        "dije"
+      ],
+      "answer": 1,
+      "why": "Порада «на твоєму місці» — *yo que tú* + condicional: *diría*. Ситуація уявна, тому ні майбутнє, ні минуле не підходять."
+    },
+    {
+      "id": "conditional-variants-11",
+      "type": "choice",
+      "q": "«Di una palabra más y me voy». Що каже мовець?",
+      "options": [
+        "Скажи ще щось, перш ніж я піду.",
+        "Я сказав ще слово й пішов.",
+        "Якщо скажеш ще слово, я піду.",
+        "Коли я піду, скажи їм одне слово."
+      ],
+      "answer": 2,
+      "why": "Наказ + *y* + дієслово — прихована умова, тут із погрозою. Це не прохання говорити, а навпаки."
+    },
+    {
+      "id": "conditional-variants-12",
+      "type": "choice",
+      "q": "Ya son las nueve, ___ date prisa.",
+      "options": [
+        "con que",
+        "con qué",
+        "con quien",
+        "conque"
+      ],
+      "answer": 3,
+      "why": "«Отже, тож» — *conque*, одним словом. *Con que* ставить умову («досить, щоб»), а *con qué* питає «чим»."
+    },
+    {
+      "id": "conditional-variants-13",
+      "type": "choice",
+      "q": "No sé ___ abrir esta lata.",
+      "options": [
+        "con qué",
+        "con que",
+        "conque",
+        "qué con"
+      ],
+      "answer": 0,
+      "why": "Непряме питання «чим» — *con qué*, двома словами і зі знаком наголосу. *Conque* — «отже», *con que* — умова."
+    },
+    {
+      "id": "conditional-variants-14",
+      "type": "choice",
+      "q": "El pago debe hacerse antes del viernes; ___, se cancelará la reserva.",
+      "options": [
+        "siempre que",
+        "de lo contrario",
+        "a poco que",
+        "salvo si"
+      ],
+      "answer": 1,
+      "why": "«Інакше» в офіційному тексті — *de lo contrario*. Решта — сполучники: після них мало б іти дієслово умови, а не кома."
+    },
+    {
+      "id": "conditional-variants-15",
+      "type": "fill",
+      "q": "Basta con que ___ (firmar, usted) aquí.",
+      "answer": [
+        "firme"
+      ],
+      "why": "*Basta con que* + subjuntivo: *firme*. Українське «досить, щоб Ви підписали» теж показує бажане, а не факт."
+    },
+    {
+      "id": "conditional-variants-16",
+      "type": "fill",
+      "q": "De ___ (venir) Ana, seríamos seis a la mesa.",
+      "answer": [
+        "venir"
+      ],
+      "why": "Після умовного *de* — інфінітив, а підмет *Ana* стоїть після нього. Зміст: *si viniera Ana*."
+    },
+    {
+      "id": "conditional-variants-17",
+      "type": "fill",
+      "q": "De no ___ (ser) por el cinturón, me habría hecho mucho daño.",
+      "answer": [
+        "haber sido",
+        "ser"
+      ],
+      "hint": "(«якби не»)",
+      "why": "«Якби не пасок безпеки» — про минуле *de no haber sido por*. Коротше *de no ser por* теж уживають і про минуле."
+    },
+    {
+      "id": "conditional-variants-18",
+      "type": "fill",
+      "q": "No iremos a la playa, excepto que ___ (mejorar) el tiempo.",
+      "answer": [
+        "mejore"
+      ],
+      "why": "*Excepto que* — «хіба що», завжди із subjuntivo: *mejore*. Після *excepto si* було б *mejora*."
+    },
+    {
+      "id": "conditional-variants-19",
+      "type": "fill",
+      "q": "___ que tú, buscaría otro piso.",
+      "answer": [
+        "Yo"
+      ],
+      "hint": "(порада: «на твоєму місці»)",
+      "why": "«На твоєму місці я б» — *yo que tú* + condicional. Порівнюються дві людини: я і ти."
+    },
+    {
+      "id": "conditional-variants-20",
+      "type": "fill",
+      "q": "Con solo ___ (pulsar) este botón, se abre la puerta.",
+      "answer": [
+        "pulsar"
+      ],
+      "why": "Умова загальна, особи не названо, тому *con solo* + інфінітив. З *que* був би subjuntivo: *con solo que pulses*."
+    },
+    {
+      "id": "conditional-variants-21",
+      "type": "fill",
+      "q": "Yo en tu lugar, ___ (hablar) con el director.",
+      "answer": [
+        "hablaría",
+        "hablaba"
+      ],
+      "hint": "(порада)",
+      "why": "*Yo en tu lugar* + condicional: *hablaría*. У розмові чути й *hablaba* з тим самим змістом."
+    },
+    {
+      "id": "conditional-variants-22",
+      "type": "order",
+      "words": [
+        "De",
+        "no",
+        "ser",
+        "por",
+        "ti",
+        "estaría",
+        "perdido"
+      ],
+      "answer": [
+        "De no ser por ti estaría perdido",
+        "Estaría perdido de no ser por ti"
+      ],
+      "hint": "Якби не ти, я б пропав.",
+      "why": "*De no ser por* + займенник *ti*, у другій частині condicional."
+    },
+    {
+      "id": "conditional-variants-23",
+      "type": "order",
+      "words": [
+        "Con",
+        "que",
+        "vengas",
+        "un",
+        "rato",
+        "me",
+        "basta"
+      ],
+      "answer": [
+        "Con que vengas un rato me basta",
+        "Me basta con que vengas un rato"
+      ],
+      "hint": "Мені досить, щоб ти прийшов хоч ненадовго.",
+      "why": "*Con que* + subjuntivo *vengas* називає достатню умову."
+    },
+    {
+      "id": "conditional-variants-24",
+      "type": "order",
+      "words": [
+        "Saldremos",
+        "mañana",
+        "salvo",
+        "que",
+        "haya",
+        "huelga"
+      ],
+      "answer": [
+        "Saldremos mañana salvo que haya huelga",
+        "Mañana saldremos salvo que haya huelga",
+        "Salvo que haya huelga saldremos mañana",
+        "Salvo que haya huelga mañana saldremos"
+      ],
+      "hint": "Ми виїдемо завтра, хіба що буде страйк.",
+      "why": "*Salvo que* + subjuntivo *haya*. Виняток може стояти й на початку."
+    },
+    {
+      "id": "conditional-variants-25",
+      "type": "order",
+      "words": [
+        "Yo",
+        "que",
+        "tú",
+        "aceptaría",
+        "la",
+        "oferta"
+      ],
+      "answer": [
+        "Yo que tú aceptaría la oferta",
+        "Aceptaría la oferta yo que tú"
+      ],
+      "hint": "На твоєму місці я б прийняв пропозицію.",
+      "why": "*Yo que tú* — порада, тож дієслово в condicional."
+    },
+    {
+      "id": "conditional-variants-26",
+      "type": "order",
+      "words": [
+        "De",
+        "haberlo",
+        "sabido",
+        "te",
+        "habría",
+        "llamado"
+      ],
+      "answer": [
+        "De haberlo sabido te habría llamado",
+        "Te habría llamado de haberlo sabido"
+      ],
+      "hint": "Якби я знав, я б тобі подзвонив.",
+      "why": "Займенник приєднується до *haber*: *de haberlo sabido*. У другій частині — condicional compuesto."
+    }
+  ]
+}

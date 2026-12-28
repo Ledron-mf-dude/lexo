@@ -1,0 +1,320 @@
+{
+  "questions": [
+    {
+      "id": "faltar-hacer-falta-1",
+      "type": "choice",
+      "q": "En esta mesa ___ dos sillas: somos seis y solo hay cuatro.",
+      "options": [
+        "faltan",
+        "falta",
+        "faltamos",
+        "echan de menos"
+      ],
+      "answer": 0,
+      "why": "Підмет — *dos sillas*, тому множина: *faltan*. Український родовий «двох стільців» збиває на однину."
+    },
+    {
+      "id": "faltar-hacer-falta-2",
+      "type": "choice",
+      "q": "Vivo lejos y ___ mucho a mi familia.",
+      "options": [
+        "hago falta",
+        "falto",
+        "echo de menos",
+        "me falta"
+      ],
+      "answer": 2,
+      "why": "«Сумую» — *echar de menos a* + людина, підмет — «я». *Falto* означало б «мене немає»."
+    },
+    {
+      "id": "faltar-hacer-falta-3",
+      "type": "choice",
+      "q": "No hace falta que ___ tan temprano; la reunión es a las diez.",
+      "options": [
+        "vienes",
+        "vengas",
+        "venir",
+        "vendrás"
+      ],
+      "answer": 1,
+      "why": "*Hace falta que* + subjuntivo: *vengas*. Інфінітив можливий лише без *que*."
+    },
+    {
+      "id": "faltar-hacer-falta-4",
+      "type": "choice",
+      "q": "Para ser profesor ___ mucha paciencia.",
+      "options": [
+        "falta de",
+        "hacen falta",
+        "echa de menos",
+        "hace falta"
+      ],
+      "answer": 3,
+      "why": "«Потрібне терпіння» — *hace falta*; *paciencia* — однина, тому не *hacen*. *Echar de menos* — «сумувати»."
+    },
+    {
+      "id": "faltar-hacer-falta-5",
+      "type": "choice",
+      "q": "Para esta receta me ___ tres huevos y un poco de harina.",
+      "options": [
+        "hacen falta",
+        "hago falta",
+        "echan de menos",
+        "haces falta"
+      ],
+      "answer": 0,
+      "why": "Потрібні продукти — підмет у множині: *me hacen falta*. *Hago falta* означало б «я комусь потрібен»."
+    },
+    {
+      "id": "faltar-hacer-falta-6",
+      "type": "choice",
+      "q": "___ cinco días para la boda y aún no tengo vestido.",
+      "options": [
+        "Falta",
+        "Hacen falta",
+        "Faltan",
+        "Sobra"
+      ],
+      "answer": 2,
+      "why": "Лишилося до події — *faltar*; *cinco días* — множина. *Hacen falta* означало б, що дні потрібні."
+    },
+    {
+      "id": "faltar-hacer-falta-7",
+      "type": "choice",
+      "q": "Hoy ___ dos alumnos a clase porque están enfermos.",
+      "options": [
+        "han hecho falta",
+        "han faltado",
+        "ha faltado",
+        "han echado de menos"
+      ],
+      "answer": 1,
+      "why": "«Були відсутні» — *faltar a clase*; учнів двоє, тому *han*. *Hacer falta* — «бути потрібним»."
+    },
+    {
+      "id": "faltar-hacer-falta-8",
+      "type": "choice",
+      "q": "Al llegar al hotel, ___ el pasaporte: lo había olvidado en casa.",
+      "options": [
+        "hice falta",
+        "falté",
+        "sobré",
+        "eché en falta"
+      ],
+      "answer": 3,
+      "why": "Помітити, що чогось немає, — *echar en falta*. *Falté* означало б «я був відсутній»."
+    },
+    {
+      "id": "faltar-hacer-falta-9",
+      "type": "choice",
+      "q": "Hay demasiada comida: ___ tres bocadillos.",
+      "options": [
+        "sobran",
+        "faltan",
+        "sobra",
+        "hacen falta"
+      ],
+      "answer": 0,
+      "why": "Їжі забагато — *sobrar*, протилежне до *faltar*; підмет *tres bocadillos* — множина."
+    },
+    {
+      "id": "faltar-hacer-falta-10",
+      "type": "choice",
+      "q": "___ reservar mesa, porque los sábados está siempre lleno.",
+      "options": [
+        "Hace falta de",
+        "Hace falta que",
+        "Hace falta",
+        "Falta de"
+      ],
+      "answer": 2,
+      "why": "«Треба забронювати» — *hace falta* + інфінітив без прийменника. *Que* потребувало б subjuntivo."
+    },
+    {
+      "id": "faltar-hacer-falta-11",
+      "type": "choice",
+      "q": "Як сказати коханій людині «Мені тебе не вистачає»?",
+      "options": [
+        "Me echas de menos.",
+        "Te echo de menos.",
+        "Te hago falta.",
+        "Te falto de menos."
+      ],
+      "answer": 1,
+      "why": "Сумую я, тож підмет — «я», а «ти» — прямий додаток: *te echo de menos*. *Me echas de menos* — «ти за мною сумуєш»."
+    },
+    {
+      "id": "faltar-hacer-falta-12",
+      "type": "choice",
+      "q": "«Me faltan veinte páginas». Що це означає про книжку, яку читаєш?",
+      "options": [
+        "Я прочитав двадцять сторінок.",
+        "Мені подобаються двадцять сторінок.",
+        "Я сумую за двадцятьма сторінками.",
+        "Мені лишилося прочитати двадцять сторінок."
+      ],
+      "answer": 3,
+      "why": "*Faltar* показує, скільки лишилося до кінця. «Сумую» було б *echo de menos*."
+    },
+    {
+      "id": "faltar-hacer-falta-13",
+      "type": "choice",
+      "q": "Lo que más echo de menos de Valencia es ___.",
+      "options": [
+        "el mar",
+        "al mar",
+        "del mar",
+        "por el mar"
+      ],
+      "answer": 0,
+      "why": "Річ приєднуємо без прийменника: *echo de menos el mar*. *A* стоїть лише перед людьми."
+    },
+    {
+      "id": "faltar-hacer-falta-14",
+      "type": "choice",
+      "q": "A Pablo le ___ experiencia, pero aprende muy rápido.",
+      "options": [
+        "faltan",
+        "falto",
+        "falta",
+        "hace"
+      ],
+      "answer": 2,
+      "why": "*Experiencia* — підмет в однині, Пабло — *le*: *le falta experiencia*. Саме *hace* без *falta* цього не означає."
+    },
+    {
+      "id": "faltar-hacer-falta-15",
+      "type": "fill",
+      "q": "¿___ mucho para llegar? Estoy cansada.",
+      "answer": [
+        "Falta",
+        "Queda"
+      ],
+      "hint": "(скільки ще лишилося?)",
+      "why": "«Ще довго їхати?» — *¿Falta mucho?* Підмет *mucho* — однина. *¿Queda mucho?* означає те саме."
+    },
+    {
+      "id": "faltar-hacer-falta-16",
+      "type": "fill",
+      "q": "Te ___ mucho de menos desde que te fuiste a México.",
+      "answer": [
+        "echo"
+      ],
+      "hint": "(я; теперішній час)",
+      "why": "Сталий вислів *echar de menos*: «я сумую за тобою» — *te echo de menos*."
+    },
+    {
+      "id": "faltar-hacer-falta-17",
+      "type": "fill",
+      "q": "Echo de menos ___ mis abuelos.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Mis abuelos* — люди й прямий додаток, тому потрібне *a*. Перед річчю його немає: *echo de menos mi casa*."
+    },
+    {
+      "id": "faltar-hacer-falta-18",
+      "type": "fill",
+      "q": "No hace falta que me ___ (tú, ayudar): ya he terminado.",
+      "answer": [
+        "ayudes"
+      ],
+      "why": "Після *hace falta que* — subjuntivo: *ayudes*."
+    },
+    {
+      "id": "faltar-hacer-falta-19",
+      "type": "fill",
+      "q": "Para montar la mesa ___ falta dos tornillos más. No puedo terminar sin ellos.",
+      "answer": [
+        "hacen"
+      ],
+      "hint": "(hacer, теперішній час)",
+      "why": "*Dos tornillos* — підмет у множині, тож *hacen falta*. Слово *falta* не змінюється."
+    },
+    {
+      "id": "faltar-hacer-falta-20",
+      "type": "fill",
+      "q": "Ayer Luis ___ (faltar) al trabajo porque tenía fiebre.",
+      "answer": [
+        "faltó"
+      ],
+      "why": "*Faltar al trabajo* — «не з'явитися на роботу». Учора, одна завершена подія — indefinido."
+    },
+    {
+      "id": "faltar-hacer-falta-21",
+      "type": "order",
+      "words": [
+        "Me",
+        "faltan",
+        "diez",
+        "páginas",
+        "para",
+        "terminar",
+        "el",
+        "libro"
+      ],
+      "answer": [
+        "Me faltan diez páginas para terminar el libro",
+        "Para terminar el libro me faltan diez páginas"
+      ],
+      "hint": "Мені лишилося десять сторінок, щоб закінчити книжку.",
+      "why": "*Faltan* узгоджується з *diez páginas*; *para* показує межу."
+    },
+    {
+      "id": "faltar-hacer-falta-22",
+      "type": "order",
+      "words": [
+        "No",
+        "hace",
+        "falta",
+        "que",
+        "vengas",
+        "mañana"
+      ],
+      "answer": [
+        "No hace falta que vengas mañana",
+        "Mañana no hace falta que vengas"
+      ],
+      "hint": "Завтра тобі не треба приходити.",
+      "why": "*No hace falta que* + subjuntivo *vengas*."
+    },
+    {
+      "id": "faltar-hacer-falta-23",
+      "type": "order",
+      "words": [
+        "Echo",
+        "mucho",
+        "de",
+        "menos",
+        "a",
+        "mi",
+        "familia"
+      ],
+      "answer": [
+        "Echo mucho de menos a mi familia"
+      ],
+      "hint": "Я дуже сумую за родиною.",
+      "why": "*Mucho* звичайно стоїть між *echo* і *de menos*; перед людьми — *a*."
+    },
+    {
+      "id": "faltar-hacer-falta-24",
+      "type": "order",
+      "words": [
+        "Hacen",
+        "falta",
+        "más",
+        "médicos",
+        "en",
+        "este",
+        "hospital"
+      ],
+      "answer": [
+        "Hacen falta más médicos en este hospital",
+        "En este hospital hacen falta más médicos"
+      ],
+      "hint": "У цій лікарні потрібно більше лікарів.",
+      "why": "Підмет — *más médicos*, тому *hacen falta* у множині."
+    }
+  ]
+}
