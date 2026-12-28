@@ -1,0 +1,110 @@
+{
+  "negation-scope-1": {
+    "q": "¿Cómo se dice «Nadie ha dicho nada»?",
+    "why": "Basta con una palabra negativa: *niemand* y, después, *etwas*. Con *nichts* significaría «todos han dicho algo», y *Jemand hat nichts gesagt* habla de una sola persona que se quedó callada."
+  },
+  "negation-scope-2": {
+    "why": "*Verhindern* ya contiene la negación: impedir que salgan a la calle. Con *nicht*, la valla tendría que impedir que los niños se quedaran a salvo."
+  },
+  "negation-scope-3": {
+    "why": "Negamos la causa y nombramos la verdadera: *nicht, weil …, sondern weil …* («no porque…, sino porque…»). *Aber* y *doch* no sirven para corregir lo dicho tras una negación así."
+  },
+  "negation-scope-4": {
+    "q": "„Er kam nicht, weil er musste, sondern weil er neugierig war.“ ¿Qué sabemos?",
+    "options": [
+      "Vino porque sentía curiosidad.",
+      "No vino porque tenía que trabajar.",
+      "No vino porque era demasiado curioso.",
+      "Vino porque lo obligaron."
+    ],
+    "why": "*Nicht* niega solo la causa «porque tenía que venir», no el hecho de venir. La causa verdadera va detrás de *sondern*."
+  },
+  "negation-scope-5": {
+    "q": "„Das ist nicht unwichtig.“ ¿Qué significa?",
+    "options": [
+      "Es bastante importante.",
+      "No tiene ninguna importancia.",
+      "Es lo más importante.",
+      "No se sabe si es importante."
+    ],
+    "why": "*Nicht* + *un-* son dos negaciones, que juntas dan un «sí» cauteloso. Es más débil que *sehr wichtig*."
+  },
+  "negation-scope-6": {
+    "why": "Expresión fija *alles andere als* — todo menos. Detrás de *andere* va *als*, y *anderes* no se usa después de *alles*."
+  },
+  "negation-scope-7": {
+    "why": "*Bezweifeln* es dudar de que algo sea así: la negación ya va dentro. Con *nicht* o *nie* resultaría que el hablante precisamente lo cree."
+  },
+  "negation-scope-8": {
+    "why": "*Ohne dass* ya es negativo, por eso el «nadie» español («sin que nadie lo oyera») es aquí *jemand*. Con *niemand* resultaría que alguien sí lo oyó."
+  },
+  "negation-scope-9": {
+    "q": "„Ich glaube nicht, dass sie kommt.“ ¿Qué oración tiene el sentido más parecido?",
+    "why": "Con *glauben*, la negación pasa fácilmente a la oración principal, aunque se refiera a la subordinada. *Ich weiß* expresaría certeza."
+  },
+  "negation-scope-10": {
+    "why": "*Keineswegs* ya niega, por eso sigue *ein*. *Keineswegs kein* sería una doble negación."
+  },
+  "negation-scope-11": {
+    "q": "¿En qué oración se puede quitar el segundo nicht sin que cambie el sentido?",
+    "why": "Tras una oración principal negativa, *nicht* con *bevor* es posible, pero no obligatorio, como en «hasta que no lo lea». En las demás oraciones, sin el segundo *nicht* el sentido es otro."
+  },
+  "negation-scope-12": {
+    "why": "*Keinesfalls* — en ningún caso: una prohibición fuerte. Un segundo *nicht* sobra, y *kein* exige un sustantivo."
+  },
+  "negation-scope-13": {
+    "q": "„Er ist in der Branche kein Unbekannter.“ ¿Qué significa?",
+    "options": [
+      "Allí lo conocen bien.",
+      "Allí no lo conoce nadie.",
+      "Allí es un novato.",
+      "Allí no conoce a nadie."
+    ],
+    "why": "*Kein* + *Unbekannter*: no es un desconocido, es decir, es conocido. Una manera discreta de decir que lo conocen."
+  },
+  "negation-scope-14": {
+    "hint": "(esp. «nada»)",
+    "why": "*Niemand* ya niega, por eso «nada» es *etwas* (coloquial, *was*). *Nichts* invertiría el sentido."
+  },
+  "negation-scope-15": {
+    "hint": "(der Fehler; artículo indeterminado)",
+    "why": "Detrás de *keineswegs* va el artículo normal, *ein*, porque la negación ya está."
+  },
+  "negation-scope-16": {
+    "why": "Se niega una cosa y se corrige por otra: *nicht … sondern* («no… sino»). *Aber* no encaja aquí."
+  },
+  "negation-scope-17": {
+    "why": "*Alles andere als*: el viaje fue todo menos reparador. Detrás de *andere*, la lengua estándar usa *als* y no *wie*."
+  },
+  "negation-scope-18": {
+    "hint": "(sin)",
+    "why": "*Nicht ohne Grund* — no sin motivo: dos negaciones dan un «sí» cauteloso."
+  },
+  "negation-scope-19": {
+    "why": "*Vermeiden, dass …* va sin *nicht*: la negación ya está en el propio verbo."
+  },
+  "negation-scope-20": {
+    "hint": "(esp. «nadie»)",
+    "why": "Tras *ohne dass*, «nadie» se convierte en *jemand*: una segunda negación sobra."
+  },
+  "negation-scope-21": {
+    "hint": "(porque)",
+    "why": "Las dos partes nombran una causa: *nicht etwa, weil …, sondern weil …*. El verbo *wollte* al final muestra que es una subordinada."
+  },
+  "negation-scope-22": {
+    "hint": "Nadie me ha dicho nada de eso.",
+    "why": "Solo hay una palabra negativa, *niemand*; *mir* y *etwas* van en su forma normal."
+  },
+  "negation-scope-23": {
+    "hint": "No creo que tenga razón.",
+    "why": "*Nicht* va en la oración principal; detrás de *dass*, el verbo va al final."
+  },
+  "negation-scope-24": {
+    "hint": "Pregunta no porque sea curioso, sino porque quiere ayudar.",
+    "why": "Primero, la causa negada; detrás de *sondern*, la verdadera."
+  },
+  "negation-scope-25": {
+    "hint": "No es en absoluto un caso aislado.",
+    "why": "*Keineswegs* va delante de lo que niega; después, *ein* y no *kein*."
+  }
+}
