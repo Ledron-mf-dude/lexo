@@ -91,7 +91,7 @@ Die Zeit des Hauptsatzes spielt keine Rolle: *Er **tat** so, als **hätte** er e
 
 ## Leicht verwechselt
 
-- *hätte* und *würde*: ***Hätte** ich das gewusst* (*hätte* + Partizip II) – ***Würde** ich das wissen* (*würde* + Infinitiv). *Würde* steht nie mit *gewusst*.
+- *hätte* und *würde*: ***Hätte** ich das gewusst* (*hätte* + Partizip II) – ***Würde** ich das wissen* (*würde* + Infinitiv). Zum Partizip II *gewusst* gehört *hätte*.
 - Bedingung und Frage: ***Hätte** ich Zeit, …* und ***Hättest** du Zeit?* beginnen gleich. Nach der Bedingung kommt ein Komma und dann der Hauptsatz.
 - *sollte* mit zwei Bedeutungen: *Sie **sollten** mehr schlafen* (ein Rat) – ***Sollten** Sie Fragen haben, …* (= falls).
 - *sonst* und *oder*: Nach *sonst* steht das Verb (*sonst **hätte ich** …*), nach *oder* bleibt die normale Wortstellung (*oder **ich hätte** …*).

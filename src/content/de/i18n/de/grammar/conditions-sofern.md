@@ -58,7 +58,7 @@ Dasselbe kann man auf drei Arten sagen:
 | **außer wenn** | *Ich komme, **außer wenn** ich arbeiten muss.* |
 | **es sei denn** | *Ich komme, **es sei denn**, ich muss arbeiten.* |
 
-In *es sei denn* und *außer wenn* steckt die Verneinung schon, deshalb verschwindet *nicht*. Mit *nicht* dreht sich die Bedeutung um: *Wir gehen wandern, es sei denn, es regnet **nicht*** – das klingt, als würdet ihr nur im Regen wandern wollen.
+In *es sei denn* und *außer wenn* steckt die Verneinung schon, deshalb verschwindet *nicht*. Mit *nicht* dreht sich die Bedeutung um: *Wir gehen wandern, es sei denn, es regnet **nicht*** – das klingt, als würdest du nur im Regen wandern wollen.
 
 Hat die Bedingung keine Verneinung, kommt umgekehrt eine dazu: *Wir grillen, wenn das Wetter gut ist* → *Wir grillen, es sei denn, das Wetter ist **nicht** gut.*
 
