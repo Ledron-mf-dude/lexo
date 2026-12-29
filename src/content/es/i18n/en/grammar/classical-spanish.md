@@ -53,7 +53,7 @@ For the living voseo see [“Spanish in Latin America: ustedes, vos, carro, reci
 | *Yo lo **vide**.* | *Yo lo **vi**.* |
 
 - *Ser* with verbs of movement and change (*llegar, venir, ir, morir*) is a past tense, and the past participle agrees: *Es **llegada** la hora*, *Son **venidos** los condes*. Old English texts do the same: “The hour is come”.
-- *Haber* could still mean “to have”: *haber miedo, haber hambre*. ***Haber de*** + infinitive (“to have to”) is alive today: *Hemos de partir.*
+- *Haber* could still be used in the sense of *tener*: *haber miedo, haber hambre*. ***Haber de*** + infinitive (“to have to”) is alive today: *Hemos de partir.*
 - *Es menester que* + subjuntivo (“it is necessary that”) is bookish but also alive: *Es menester que **vengáis**.*
 - The form in **-ra** often means “would”: *Si tuviera dineros, **comprara** aquella espada* = ***compraría***. In a narrative it can also be a pluperfect: *el caballo que le **diera** su padre* = *le **había dado***. For more see [“The form in -ra beyond the subjuntivo: el que fuera ministro, nunca lo hubiera creído, más valiera”](/grammar/ra-form-archaic).
 

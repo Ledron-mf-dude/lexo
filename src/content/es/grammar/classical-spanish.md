@@ -54,7 +54,7 @@ tags: [vuestra merced, vuesa merced, vos sois, es llegado, menester, agora, mesm
 | *Yo lo **vide**.* | *Yo lo **vi**.* |
 
 - *Ser* з дієсловами руху та зміни (*llegar, venir, ir, morir*) — це минулий час, а participio узгоджується: *Es **llegada** la hora*, *Son **venidos** los condes*.
-- *Haber* ще могло означати «мати»: *haber miedo, haber hambre*. ***Haber de*** + інфінітив («мусити») живе й нині: *Hemos de partir.*
+- *Haber* ще могло вживатися в значенні *tener*: *haber miedo, haber hambre*. ***Haber de*** + інфінітив («мусити») живе й нині: *Hemos de partir.*
 - *Es menester que* + subjuntivo («треба, щоб») — книжне, але теж живе: *Es menester que **vengáis**.*
 - Форма на **-ra** часто означає «б»: *Si tuviera dineros, **comprara** aquella espada* = ***compraría***. В оповіді вона може бути й давноминулим: *el caballo que le **diera** su padre* = *le **había dado***. Докладніше — «Форма на -ra поза subjuntivo: el que fuera ministro, nunca lo hubiera creído, más valiera».
 
