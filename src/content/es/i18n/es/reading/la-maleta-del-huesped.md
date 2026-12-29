@@ -10,7 +10,7 @@ summary: Entre los papeles de su abuelo, una mujer encuentra un cuento antiguo s
 - el ventero — antiguamente, dueño de una posada en el camino
 - por adelantado — antes de recibir lo que se paga
 - el pleito — asunto que se discute ante un juez
-- vuestra merced — antigua forma de respeto, de la que viene *usted*
+- vuestra merced — antigua forma de respeto, de la que viene usted
 - en prenda — como garantía de que se pagará una deuda
 - el cofre — caja fuerte y con tapa para guardar cosas de valor
 - holgarse [Holgose] — (antiguo) alegrarse

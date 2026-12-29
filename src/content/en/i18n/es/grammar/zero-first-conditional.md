@@ -89,7 +89,7 @@ Para el funcionamiento de aparatos y las instrucciones valen los dos: *If you pr
 
 ## La coma
 
-Si la condición va primero, lleva coma detrás: *If it rains**,** we'll stay in.* Si va segunda, sin coma: *We'll stay in if it rains.* El significado es el mismo.
+Si la condición va primero, lleva coma detrás: *If it **rains,** we'll stay in.* Si va segunda, sin coma: *We'll stay in if it rains.* El significado es el mismo.
 
 ## Cómo elegir
 

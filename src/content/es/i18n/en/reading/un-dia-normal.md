@@ -9,7 +9,7 @@ summary: An ordinary day in Juan’s life: a shower and coffee in the morning, t
 - la leche — milk
 - la tostada — (a slice of) toast
 - salir de casa [sale de casa] — to leave home
-- menos cuarto — quarter to (*las ocho menos cuarto* — quarter to eight)
+- menos cuarto — quarter to (las ocho menos cuarto — quarter to eight)
 - empezar [empieza] — to start, to begin
 - el compañero [compañeros] — colleague
 - pedir [pide] — to order

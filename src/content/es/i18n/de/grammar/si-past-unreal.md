@@ -89,7 +89,7 @@ In lebhaften Gesprächen verkürzt man in Spanien den ganzen Satz auf den *prese
 - „**Hätte** ich das gewusst, …“ – ***Si** lo hubiera sabido, …*: „Wenn“ kannst du im Deutschen weglassen, *si* nicht.
 - „Wenn du geschlafen hättest, **wärst** du **jetzt** nicht müde“ – *ahora no **estarías** cansado*: Die Folge gilt jetzt, *habrías estado* passt hier nicht.
 - „**Wenn du nicht gewesen wärst**“ oder kurz „**ohne dich**“ – *Si **no hubiera sido por** ti*: Das Verb steht fest in der 3. Person Singular, nicht *si no hubieras sido*.
-- „Ich wäre gekommen**,** wenn …“ – *Habría venido si…*: Im Deutschen steht immer ein Komma, im Spanischen nicht, wenn *si* erst im zweiten Teil kommt.
+- „Ich wäre **gekommen,** wenn …“ – *Habría venido si…*: Im Deutschen steht immer ein Komma, im Spanischen nicht, wenn *si* erst im zweiten Teil kommt.
 
 ## Typische Fehler
 

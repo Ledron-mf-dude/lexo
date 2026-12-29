@@ -19,7 +19,7 @@ Den Kahn durfte sie behalten. Bei Wind und Wetter sah man sie am Steg sitzen, da
 Zur Beerdigung kamen mehr Menschen, als die Kirche fasst. Der Pfarrer sagte, nun habe sie selbst übergesetzt. Das Bild lag nahe, und man darf annehmen, dass es ihr missfallen hätte: Ein Kahn, erklärte sie Dichtern und Touristen, sei ein Kahn. Danach geschah etwas, was in keinem Programm stand. Statt zu ihren Autos gingen die Leute zum Steg hinunter. Jemand läutete die Glocke. Man wartete, etwa drei Minuten lang. Dann gingen alle nach Hause, die meisten über die Brücke.
 
 ## Слова
-- übersetzen [übergesetzt, setzte über] — переправлятися на інший берег (наголос на *über*)
+- übersetzen [übergesetzt, setzte über] — переправлятися на інший берег (наголос на über)
 - die Fährfrau — поромниця
 - der Kahn — човен, плоскодонка
 - die Neigung — схильність, покликання

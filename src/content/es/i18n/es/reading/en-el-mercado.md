@@ -6,7 +6,7 @@ summary: La señora García compra tomates, fresas y cebollas en el mercado: la 
 - el mercado — lugar con puestos donde se venden alimentos y otras cosas
 - la fruta — lo que se come de plantas como el manzano o la fresa: manzanas, naranjas…
 - la verdura — plantas que se comen, como la lechuga o la cebolla
-- qué le pongo — pregunta del vendedor: ¿qué quiere comprar? (de *usted*)
+- qué le pongo — pregunta del vendedor: ¿qué quiere comprar? (de usted)
 - el kilo — mil gramos
 - el tomate — fruto rojo y redondo que se come en ensalada
 - la fresa — fruta pequeña, roja y dulce
@@ -15,7 +15,7 @@ summary: La señora García compra tomates, fresas y cebollas en el mercado: la 
 - dulce — con sabor a azúcar
 - medio kilo — la mitad de un kilo, quinientos gramos
 - la cebolla — verdura redonda de sabor fuerte que hace llorar al cortarla
-- aquí tiene — se dice al dar algo a alguien (de *usted*)
+- aquí tiene — se dice al dar algo a alguien (de usted)
 - algo más — otra cosa además
 - pagar [paga] — dar dinero por lo que se compra
 - el billete — dinero de papel (también: papel para viajar)

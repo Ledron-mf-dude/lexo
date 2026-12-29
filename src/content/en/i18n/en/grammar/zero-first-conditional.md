@@ -89,7 +89,7 @@ For machines and instructions both are used: *If you press this button, the mach
 
 ## The comma
 
-When the condition comes first, put a comma after it: *If it rains**,** we'll stay in.* When the condition comes second, there is no comma: *We'll stay in if it rains.* The meaning is the same.
+When the condition comes first, put a comma after it: *If it **rains,** we'll stay in.* When the condition comes second, there is no comma: *We'll stay in if it rains.* The meaning is the same.
 
 ## How to choose
 

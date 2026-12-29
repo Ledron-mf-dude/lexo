@@ -3,7 +3,7 @@ topic: Trabajo
 summary: La necrológica de una barquera: cuarenta y un años en el río, una condecoración en el cajón de la cocina y una sola frase en la inauguración del puente.
 ---
 ## Words
-- übersetzen — cruzar a la otra orilla (acento en *über*)
+- übersetzen — cruzar a la otra orilla (acento en über)
 - die Fährfrau — barquera
 - der Kahn — barca, barcaza de fondo plano
 - die Neigung — inclinación, vocación

@@ -54,7 +54,7 @@ tags: [Parenthese, Schaltsatz, glaube ich, wie ich finde, Gedankenstrich, Doppel
 Ціле вставне речення теж може стояти в комах (*Er ist, ich weiß es, krank*), але з тире чи дужками його межі видно краще. Правила для знаків поруч:
 
 - Тире **два**: перед вставкою і після неї. Друге зникає лише тоді, коли вставка закінчує все речення.
-- Крапку перед другим тире **не** ставимо, а знак оклику чи питання — ставимо: *Er hat – endlich**!** – geantwortet.*
+- Крапку перед другим тире **не** ставимо, а знак оклику чи питання — ставимо: *Er hat – endlich! – geantwortet.*
 - Кома, потрібна самому реченню, лишається **після** другого тире: *Sie sagte – und alle hörten es **–,** dass sie gehe.*
 
 Німецьке тире довге й має пробіли з обох боків; короткий дефіс (*der Bindestrich*) його не замінює.
@@ -63,10 +63,10 @@ tags: [Parenthese, Schaltsatz, glaube ich, wie ich finde, Gedankenstrich, Doppel
 
 Двокрапка обіцяє: те, що далі, пояснить сказане.
 
-- **перелік:** *Drei Dinge fehlen**:** Zeit, Geld und Geduld.*
-- **пояснення:** *Der Grund ist einfach**:** Niemand hat gefragt.*
-- **висновок:** *Kein Licht, kein Auto**:** Sie waren fort.*
-- **пряма мова:** *Sie fragte**:** „Kommst du?“*
+- **перелік:** *Drei Dinge **fehlen:** Zeit, Geld und Geduld.*
+- **пояснення:** *Der Grund ist **einfach:** Niemand hat gefragt.*
+- **висновок:** *Kein Licht, kein **Auto:** Sie waren fort.*
+- **пряма мова:** *Sie **fragte:** „Kommst du?“*
 
 Коли після двокрапки стоїть **повне речення**, пишемо його з великої літери: *…: **N**iemand hat gefragt*. У старіших текстах трапляється й мала. Коли далі лише слова, велика літера — тільки в іменників: *Er wollte nur eins: **schlafen**.*
 

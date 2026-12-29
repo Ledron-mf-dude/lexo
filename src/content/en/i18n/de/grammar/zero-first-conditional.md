@@ -93,7 +93,7 @@ Bei Geräten und Anleitungen geht beides: *If you press this button, the machine
 
 ## Komma
 
-Steht die Bedingung vorn, folgt ein Komma: *If it rains**,** we'll stay in.* Steht sie hinten, steht kein Komma: *We'll stay in if it rains.* Die Bedeutung ist gleich. Anders als im Deutschen trennt man einen nachgestellten *if*-Satz nicht mit einem Komma ab.
+Steht die Bedingung vorn, folgt ein Komma: *If it **rains,** we'll stay in.* Steht sie hinten, steht kein Komma: *We'll stay in if it rains.* Die Bedeutung ist gleich. Anders als im Deutschen trennt man einen nachgestellten *if*-Satz nicht mit einem Komma ab.
 
 ## Wie wähle ich?
 

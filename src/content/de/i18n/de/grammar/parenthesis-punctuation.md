@@ -53,7 +53,7 @@ Eine Apposition dagegen **übernimmt** den Fall, sie ist aber auch kein Satz, si
 Auch ein ganzer eingeschobener Satz kann zwischen Kommas stehen (*Er ist, ich weiß es, krank*), aber mit Gedankenstrichen oder Klammern sieht man seine Grenzen besser. Für Zeichen, die nebeneinanderstehen, gilt:
 
 - Es sind **zwei** Gedankenstriche: vor und nach dem Einschub. Der zweite fällt nur weg, wenn der Einschub den ganzen Satz beendet.
-- Vor dem zweiten Gedankenstrich steht **kein** Punkt, ein Ausrufe- oder Fragezeichen aber schon: *Er hat – endlich**!** – geantwortet.*
+- Vor dem zweiten Gedankenstrich steht **kein** Punkt, ein Ausrufe- oder Fragezeichen aber schon: *Er hat – endlich! – geantwortet.*
 - Ein Komma, das der Satz selbst braucht, bleibt **nach** dem zweiten Gedankenstrich: *Sie sagte – und alle hörten es **–,** dass sie gehe.*
 
 Der deutsche Gedankenstrich ist lang und hat auf beiden Seiten ein Leerzeichen. Der kurze *Bindestrich* kann ihn nicht ersetzen.
@@ -62,10 +62,10 @@ Der deutsche Gedankenstrich ist lang und hat auf beiden Seiten ein Leerzeichen. 
 
 Der Doppelpunkt verspricht: Was folgt, erklärt das Gesagte.
 
-- **Aufzählung:** *Drei Dinge fehlen**:** Zeit, Geld und Geduld.*
-- **Erklärung:** *Der Grund ist einfach**:** Niemand hat gefragt.*
-- **Schlussfolgerung:** *Kein Licht, kein Auto**:** Sie waren fort.*
-- **direkte Rede:** *Sie fragte**:** „Kommst du?“*
+- **Aufzählung:** *Drei Dinge **fehlen:** Zeit, Geld und Geduld.*
+- **Erklärung:** *Der Grund ist **einfach:** Niemand hat gefragt.*
+- **Schlussfolgerung:** *Kein Licht, kein **Auto:** Sie waren fort.*
+- **direkte Rede:** *Sie **fragte:** „Kommst du?“*
 
 Steht nach dem Doppelpunkt ein **ganzer Satz**, beginnt er mit einem Großbuchstaben: *…: **N**iemand hat gefragt*. In älteren Texten findest du auch die Kleinschreibung. Folgen nur einzelne Wörter, schreibt man nur Nomen groß: *Er wollte nur eins: **schlafen**.*
 

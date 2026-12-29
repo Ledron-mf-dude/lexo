@@ -53,7 +53,7 @@ La aposición, en cambio, **repite** el caso, pero tampoco es una oración: véa
 Un inciso que es una oración entera también puede ir entre comas (*Er ist, ich weiß es, krank*), pero con rayas o paréntesis se ven mejor sus límites. Reglas para los signos que coinciden:
 
 - Las rayas son **dos**: una delante del inciso y otra detrás. La segunda solo desaparece cuando el inciso cierra toda la oración.
-- Delante de la segunda raya **no** se pone punto, pero sí el signo de exclamación o de interrogación: *Er hat – endlich**!** – geantwortet.*
+- Delante de la segunda raya **no** se pone punto, pero sí el signo de exclamación o de interrogación: *Er hat – endlich! – geantwortet.*
 - La coma que necesita la propia oración queda **detrás** de la segunda raya: *Sie sagte – und alle hörten es **–,** dass sie gehe.*
 
 La raya alemana es larga y lleva un espacio a cada lado; el guion corto (*der Bindestrich*) no la sustituye.
@@ -62,10 +62,10 @@ La raya alemana es larga y lleva un espacio a cada lado; el guion corto (*der Bi
 
 Los dos puntos hacen una promesa: lo que sigue explicará lo dicho.
 
-- **enumeración:** *Drei Dinge fehlen**:** Zeit, Geld und Geduld.*
-- **explicación:** *Der Grund ist einfach**:** Niemand hat gefragt.*
-- **conclusión:** *Kein Licht, kein Auto**:** Sie waren fort.*
-- **estilo directo:** *Sie fragte**:** „Kommst du?“*
+- **enumeración:** *Drei Dinge **fehlen:** Zeit, Geld und Geduld.*
+- **explicación:** *Der Grund ist **einfach:** Niemand hat gefragt.*
+- **conclusión:** *Kein Licht, kein **Auto:** Sie waren fort.*
+- **estilo directo:** *Sie **fragte:** „Kommst du?“*
 
 Cuando detrás de los dos puntos hay una **oración completa**, se escribe con mayúscula: *…: **N**iemand hat gefragt*. En textos más antiguos aparece también la minúscula. Cuando solo siguen palabras sueltas, la mayúscula es únicamente para los sustantivos: *Er wollte nur eins: **schlafen**.*
 

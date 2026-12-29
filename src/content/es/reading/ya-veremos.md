@@ -14,7 +14,7 @@ Encendí la grabadora y le pregunté cómo llamaban al viento del este.
 
 —Levante. ¿Cómo lo vamos a llamar? Pero eso no tiene na' que contar. Lo que tiene historia es la barca. ¿Habéis visto ustedes el nombre?
 
-En la proa, en letras blancas recién pintadas, se leía *Ya Veremos*.
+En la proa, en letras blancas recién pintadas, se leía «Ya Veremos».
 
 —Eso fue cosa de mi padre, que en paz descanse. Seis años ahorrando pa' comprarla, to' el día trabajando pa' otros, y llega al registro y no lleva pensao ni el nombre. El del registro, un hombre mu serio, le pregunta: «¿Cómo se llama la embarcación?». Y mi padre, por no quedar mal: «Ya veremos». Y el otro va y lo apunta. ¡Con su sello y todo!
 
@@ -44,7 +44,7 @@ Pasó un perro canela, dio dos vueltas sobre sí mismo y se tumbó encima de mis
 
 Nos quedamos un ratillo más, que en Caño Salado son dos horas. Me hablaron de una boda, de un naufragio sin víctimas y de un cura que se mareaba en tierra. De vientos, ni una palabra. En el coche, Ana me preguntó si habíamos perdido la tarde.
 
-Aquella noche rellené la ficha. En el apartado de observaciones puse que los informantes discrepaban sobre el origen del nombre de la embarcación. Es exacto, y no dice nada. Luego transcribí la cinta, y el programa del museo, siempre tan servicial, me subrayó en rojo los *pa'*, los *na'* y aquel *ustedes venís* con que nos habían ofrecido sombra. ¿Deseaba corregirlos todos? No lo deseaba.
+Aquella noche rellené la ficha. En el apartado de observaciones puse que los informantes discrepaban sobre el origen del nombre de la embarcación. Es exacto, y no dice nada. Luego transcribí la cinta, y el programa del museo, siempre tan servicial, me subrayó en rojo los «pa'», los «na'» y aquel «ustedes venís» con que nos habían ofrecido sombra. ¿Deseaba corregirlos todos? No lo deseaba.
 
 He dejado para el final lo último que se oye en la grabación. Ya estábamos recogiendo cuando Manuel nos gritó:
 

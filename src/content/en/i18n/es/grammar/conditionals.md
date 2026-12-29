@@ -109,7 +109,7 @@ En el condicional cero las dos palabras significan «cada vez que»: ***If / Whe
 
 ## La coma
 
-Cuando la parte con `if` va **primero**, lleva coma detrás: *If it rains**,** we'll stay in.* Cuando va **segunda**, no hay coma: *We'll stay in if it rains.*
+Cuando la parte con `if` va **primero**, lleva coma detrás: *If it **rains,** we'll stay in.* Cuando va **segunda**, no hay coma: *We'll stay in if it rains.*
 
 ## Cómo elegir
 

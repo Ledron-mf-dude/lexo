@@ -3,7 +3,7 @@ topic: Work
 summary: An obituary of a ferrywoman: forty-one years on the river, a medal in the kitchen drawer and one sentence at the opening of a bridge.
 ---
 ## Words
-- übersetzen — to cross (to the other bank), to ferry across (stress on *über*)
+- übersetzen — to cross (to the other bank), to ferry across (stress on über)
 - die Fährfrau — ferrywoman
 - der Kahn — barge, flat-bottomed boat
 - die Neigung — inclination, liking

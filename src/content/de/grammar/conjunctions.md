@@ -48,7 +48,7 @@ tags: [und, aber, oder, denn, sondern, Konjunktion, Position 0, кома, спо
 
 ## Кома
 
-- Перед **aber, denn, sondern** — кома завжди: *Ich bin müde**,** aber ich arbeite noch.*
+- Перед **aber, denn, sondern** — кома завжди: *Ich bin **müde,** aber ich arbeite noch.*
 - Перед **und, oder** між двома повними реченнями кома не обов'язкова: *Ich koche und Anna liest.* Якщо підмет не повторюється, коми немає: *Ich koche und esse.*
 
 ## Як вибрати

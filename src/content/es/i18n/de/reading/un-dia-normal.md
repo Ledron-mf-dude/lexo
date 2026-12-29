@@ -9,7 +9,7 @@ summary: Ein ganz normaler Tag von Juan: morgens Dusche und Kaffee, U-Bahn, Bank
 - la leche — Milch
 - la tostada — Toast, Toastbrot
 - salir de casa [sale de casa] — aus dem Haus gehen
-- menos cuarto — Viertel vor (*las ocho menos cuarto* — Viertel vor acht)
+- menos cuarto — Viertel vor (las ocho menos cuarto — Viertel vor acht)
 - empezar [empieza] — anfangen, beginnen
 - el compañero [compañeros] — Kollege
 - pedir [pide] — bestellen

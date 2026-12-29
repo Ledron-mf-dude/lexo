@@ -110,7 +110,7 @@ tags: [conditionals, if, first conditional, second conditional, third conditiona
 
 ## Кома
 
-Коли `if`-частина стоїть **першою**, після неї ставимо кому: *If it rains**,** we'll stay in.* Коли **другою** — коми немає: *We'll stay in if it rains.*
+Коли `if`-частина стоїть **першою**, після неї ставимо кому: *If it **rains,** we'll stay in.* Коли **другою** — коми немає: *We'll stay in if it rains.*
 
 ## Як вибрати
 

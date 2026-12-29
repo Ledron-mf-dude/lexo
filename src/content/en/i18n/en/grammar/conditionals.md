@@ -109,7 +109,7 @@ In the zero conditional both words mean “every time”: ***If / When** you mix
 
 ## The comma
 
-When the `if`-part comes **first**, put a comma after it: *If it rains**,** we'll stay in.* When it comes **second**, there is no comma: *We'll stay in if it rains.*
+When the `if`-part comes **first**, put a comma after it: *If it **rains,** we'll stay in.* When it comes **second**, there is no comma: *We'll stay in if it rains.*
 
 ## How to choose
 

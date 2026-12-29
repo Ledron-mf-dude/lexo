@@ -47,7 +47,7 @@ Der Satz mit *denn* steht **nach** dem Hauptsatz, nicht am Anfang. Eine Antwort 
 
 ## Das Komma
 
-- Vor **aber, denn, sondern** steht immer ein Komma: *Ich bin müde**,** aber ich arbeite noch.*
+- Vor **aber, denn, sondern** steht immer ein Komma: *Ich bin **müde,** aber ich arbeite noch.*
 - Vor **und, oder** zwischen zwei vollständigen Sätzen ist das Komma freiwillig: *Ich koche und Anna liest.* Wird das Subjekt nicht wiederholt, steht kein Komma: *Ich koche und esse.*
 
 ## Wie wähle ich?

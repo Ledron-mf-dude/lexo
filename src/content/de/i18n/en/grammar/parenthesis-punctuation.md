@@ -53,7 +53,7 @@ An apposition, on the other hand, does **repeat** the case, but then it is not a
 A whole inserted clause can also stand between commas (*Er ist, ich weiß es, krank*), but dashes or brackets show its limits better. The rules for marks that meet:
 
 - There are **two** dashes: before the insertion and after it. The second one disappears only when the insertion ends the whole sentence.
-- You do **not** put a full stop before the second dash, but you do put an exclamation mark or a question mark there: *Er hat – endlich**!** – geantwortet.*
+- You do **not** put a full stop before the second dash, but you do put an exclamation mark or a question mark there: *Er hat – endlich! – geantwortet.*
 - A comma that the sentence itself needs stays **after** the second dash: *Sie sagte – und alle hörten es **–,** dass sie gehe.*
 
 The German dash (*der Gedankenstrich*) is long and has a space on both sides; the short hyphen (*der Bindestrich*) does not replace it.
@@ -62,10 +62,10 @@ The German dash (*der Gedankenstrich*) is long and has a space on both sides; th
 
 A colon makes a promise: what comes next will explain what was said.
 
-- **a list:** *Drei Dinge fehlen**:** Zeit, Geld und Geduld.*
-- **an explanation:** *Der Grund ist einfach**:** Niemand hat gefragt.*
-- **a conclusion:** *Kein Licht, kein Auto**:** Sie waren fort.*
-- **direct speech:** *Sie fragte**:** „Kommst du?“*
+- **a list:** *Drei Dinge **fehlen:** Zeit, Geld und Geduld.*
+- **an explanation:** *Der Grund ist **einfach:** Niemand hat gefragt.*
+- **a conclusion:** *Kein Licht, kein **Auto:** Sie waren fort.*
+- **direct speech:** *Sie **fragte:** „Kommst du?“*
 
 When a **complete sentence** follows the colon, it starts with a capital letter: *…: **N**iemand hat gefragt*. In older texts you will also see a small one. When only words follow, just the nouns take a capital: *Er wollte nur eins: **schlafen**.*
 

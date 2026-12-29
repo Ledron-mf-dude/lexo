@@ -10,7 +10,7 @@ summary: Olena está en Sevilla por primera vez y busca la estación de autobuse
 - el billete — papel que pagas para viajar
 - preguntar [pregunta] — pedir una información
 - el señor — hombre (forma educada)
-- perdone — forma educada para llamar la atención de alguien (de *usted*)
+- perdone — forma educada para llamar la atención de alguien (de usted)
 - cerca de aquí — a poca distancia
 - lejos — a mucha distancia
 - seguir recto [siga recto, sigue recto] — ir siempre adelante, sin girar

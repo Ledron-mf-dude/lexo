@@ -49,7 +49,7 @@ La oración con *denn* va **después** de la principal, nunca al principio. La r
 
 ## La coma
 
-- Delante de **aber, denn, sondern** va siempre coma: *Ich bin müde**,** aber ich arbeite noch.* También delante de *denn*, aunque en español no se ponga delante de *porque*.
+- Delante de **aber, denn, sondern** va siempre coma: *Ich bin **müde,** aber ich arbeite noch.* También delante de *denn*, aunque en español no se ponga delante de *porque*.
 - Delante de **und, oder** entre dos oraciones completas la coma no es obligatoria: *Ich koche und Anna liest.* Si el sujeto no se repite, no hay coma: *Ich koche und esse.*
 
 ## Cómo elegir

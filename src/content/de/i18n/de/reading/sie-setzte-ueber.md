@@ -3,7 +3,7 @@ topic: Arbeit
 summary: Der Nachruf auf eine Fährfrau: einundvierzig Jahre auf dem Fluss, ein Orden in der Küchenschublade und ein einziger Satz zur Eröffnung der Brücke.
 ---
 ## Words
-- übersetzen — mit einem Boot ans andere Ufer fahren oder jemanden dorthin bringen (Betonung auf *über*)
+- übersetzen — mit einem Boot ans andere Ufer fahren oder jemanden dorthin bringen (Betonung auf über)
 - die Fährfrau — Frau, die beruflich Menschen und Fahrzeuge mit einem Boot über einen Fluss bringt
 - der Kahn — flaches, einfaches Boot
 - die Neigung — Interesse an etwas, Lust zu einer Tätigkeit

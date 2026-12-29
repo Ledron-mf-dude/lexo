@@ -90,7 +90,7 @@ tags: [conditionals, zero conditional, first conditional, if, when, unless, will
 
 ## Кома
 
-Умова стоїть першою — після неї кома: *If it rains**,** we'll stay in.* Умова другою — без коми: *We'll stay in if it rains.* Значення однакове.
+Умова стоїть першою — після неї кома: *If it **rains,** we'll stay in.* Умова другою — без коми: *We'll stay in if it rains.* Значення однакове.
 
 ## Як вибрати
 

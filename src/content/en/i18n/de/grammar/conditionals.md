@@ -113,7 +113,7 @@ Bei Typ 0 heißen beide Wörter „jedes Mal, wenn“: ***If / When** you mix re
 
 ## Komma
 
-Steht der *if*-Satz **vorn**, folgt ein Komma: *If it rains**,** we'll stay in.* Steht er **hinten**, steht kein Komma: *We'll stay in if it rains.* Im Deutschen steht in beiden Fällen ein Komma.
+Steht der *if*-Satz **vorn**, folgt ein Komma: *If it **rains,** we'll stay in.* Steht er **hinten**, steht kein Komma: *We'll stay in if it rains.* Im Deutschen steht in beiden Fällen ein Komma.
 
 ## Wie wähle ich?
 

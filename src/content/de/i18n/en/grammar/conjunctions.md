@@ -49,7 +49,7 @@ A clause with *denn* comes **after** the main one, never at the start. An answer
 
 ## The comma
 
-- Before **aber, denn, sondern** there is always a comma: *Ich bin müde**,** aber ich arbeite noch.*
+- Before **aber, denn, sondern** there is always a comma: *Ich bin **müde,** aber ich arbeite noch.*
 - Before **und, oder** between two full sentences the comma is optional: *Ich koche und Anna liest.* If the subject is not repeated, there is no comma: *Ich koche und esse.*
 
 ## How to choose
