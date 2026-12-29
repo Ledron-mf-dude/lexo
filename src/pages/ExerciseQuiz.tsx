@@ -155,6 +155,7 @@ export function MixedQuiz() {
   if (pool.length === 0) {
     return (
       <section className="space-y-4">
+        <QuizTabTitle title={title} />
         <Link to={lp('/grammar')} className="text-sm text-white/50 hover:text-white">
           {t('quiz.backToArticles')}
         </Link>
@@ -193,6 +194,12 @@ interface QuizProps {
   ordered?: boolean
   back: { to: string; label: string }
   onRestart: () => void
+}
+
+/** The tab title of a quiz, for the empty state, which renders no `Quiz`. */
+function QuizTabTitle({ title }: { title: string }) {
+  useTitle(t('quiz.tabTitle', { title: title.split(/[:(—]/)[0].trim() }))
+  return null
 }
 
 function Quiz({ title, pool, log, size, topic, showTopic, ordered, back, onRestart }: QuizProps) {

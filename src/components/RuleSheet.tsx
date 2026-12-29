@@ -68,11 +68,11 @@ export default function RuleSheet({ slug, q, onClose }: { slug: string; q: Quest
           </div>
         )}
         <ArticleMarkdown body={sections[index].body} />
-        <div className="flex gap-2 *:flex-1">
-          <Link to={lp(`/grammar/${slug}`)} className="btn-ghost text-center">
+        <div className="flex gap-2">
+          <Link to={lp(`/grammar/${slug}`)} className="btn-ghost shrink-0 text-center">
             {t('rule.article')}
           </Link>
-          <button onClick={onClose} className="btn-primary">
+          <button onClick={onClose} className="btn-primary flex-1">
             {t('rule.back')}
           </button>
         </div>
