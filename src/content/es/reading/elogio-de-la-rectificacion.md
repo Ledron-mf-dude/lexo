@@ -43,7 +43,7 @@ Yo mismo empecé este ensayo convencido de que la culpa era de las pantallas. A 
 - parallelism-essay — *Hay quien* cambia de idea *porque ha* pensado *y hay quien* cambia de idea *porque ha* mirado alrededor. — Дві частини збудовано однаково, різниться лише кінець: *pensado* — *mirado alrededor*. Повтор навмисний: на однаковому тлі добре видно контраст між тим, хто думав, і тим, хто озирнувся на інших.
 - rhetorical-questions — *¿Acaso los tiene* quien, ante una prueba en contra, baja la voz y sigue andando? — *Acaso* + indicativo в питанні — «хіба». Питання без *no* заперечує: той, хто мовчки відмахнувся від доказу, принципів теж не має.
 - punctuation-meaning — Los principios dicen qué nos importa; *las opiniones, cómo* creemos que se consigue. — Кома після *las opiniones* стоїть замість пропущеного дієслова *dicen*, а частини розділяє крапка з комою. Наголошені *qué* і *cómo* — непрямі питання: «що саме», «як саме».
-- collocations-precise — Los partidarios de no moverse nunca *esgrimen un argumento de peso*: la confianza. — *Esgrimir* колись означало «вимахувати зброєю», а тепер природно стоїть при *argumento*: «висувати аргумент». *De peso* — «вагомий». Простіше було б *dan una buena razón*. Нижче є ще сталий вислів без артикля: *guardar silencio*.
+- collocations-precise — Los partidarios de no moverse nunca *esgrimen un argumento de peso*: la confianza. — *Esgrimir* буквально означає «вимахувати зброєю», а в переносному значенні природно стоїть при *argumento*: «висувати аргумент». *De peso* — «вагомий». Простіше було б *dan una buena razón*. Нижче є ще сталий вислів без артикля: *guardar silencio*.
 
 ## Запитання
 ? ¿Qué tesis defiende el autor?
