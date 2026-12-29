@@ -314,3 +314,60 @@ Everything above holds, the B2 section included; a C1 topic has `levels: [C1]` a
   report with figures, an official letter and the reply to it, a talk, an interview, a review, a literary scene. 16–20 glossary
   entries, 5 questions (at least three about what the text implies: attitude, distance to a quoted opinion, the purpose of an example,
   a conclusion), 4 grammar notes, at least three of them to C1 topics; together the nine texts should cover most C1 topics.
+
+## C2 (batches 26–28)
+
+Everything above holds, the B2 and C1 sections included; a C2 topic has `levels: [C2]` and the same layout. What differs:
+
+- **Read first:** the C1 (and B2) articles your `scope` names, with their banks, and one finished C1 topic of the same kind. Recall the
+  earlier topic in a line or two with a cross-reference; do not print its tables or word lists again and do not reuse its example
+  sentences. Read also the scopes of the other topics of your batch: neighbours share material, and the scope says who teaches what.
+- **Length:** 900–1600 words for a C2 topic, 300–700 for a short one; 22–26 questions as before, 7–12 mistake lines (short: 4–7).
+- **Scope:** C2 is about nuance and the edges of the standard: understand everything, choose precisely, know what a form does to the
+  tone. Sort every form into one of three groups and say which: «вживайте» (living written or neutral German), «вживайте обережно»
+  (elevated, ironic, legal: right only in its place), «лише впізнавайте» (archaic, dialect, very colloquial). A form of the third
+  group is never asked for as typed production: ask for its meaning, its modern equivalent, its infinitive, its case or its subject.
+  There is no later level to leave material to; what the scope does not name stays out or gets one line.
+- **Language:** the whole general vocabulary of an educated reader: essay, fiction, law, history, science for the public. An archaic,
+  legal, dialect or rare word gets a translation in brackets the first time. Sentences up to about 35 words where the topic needs them
+  (contracts, essays, old prose), otherwise as at C1; every table and every first example of a form stays short. The grammar of all
+  earlier levels and earlier C2 batches is used freely.
+- **Sources:** examples are your own. A proverb, an idiom or a line of a classic in the public domain (an author who died more than 70 years
+  ago) may be quoted, one short line at a time, exactly and with the author's name; no quotations from living or recent authors,
+  songs, films or the press. Contracts, laws, institutions and people are invented; no paragraph numbers of real laws and no legal advice.
+- **Mistake lines** (`✗ → ✓`) hold only what is ungrammatical, or plainly says something else than the sentence intends, in every register
+  and in the whole standard language of Germany, Austria and Switzerland. Many C2 forms look wrong and are not: an old form
+  (*im Hause*, *hülfe*), an elevated one, a regional one (*gedenken* + Dativ in Switzerland), a colloquial one (*Ich bin am Kochen*, *einzigste*), a rare word order (*Gelesen habe ich es
+  nicht*). They never stand after ✗ without a note. Look every line up in Duden; if it lists both forms, or you are not sure, the line stays out.
+  In `older-german` and `colloquial-dialect` the lines are forms nobody says or ever said. In `ambiguity` the sentence itself must rule out
+  the other reading. In idioms and fixed pairs the wrong line breaks the case, the article or the fixed order, not the taste.
+- **Register notes:** only the notes `(розмовне)`, `(формальне)`, `(застаріле)`, `(регіональне)`, `(австр.)`, `(швейц.)`, `(південнонім.)` keep a line out of the
+  quiz; «книжне», «архаїчне», «діалектне», «високий стиль», «юридичне» do **not**. For an archaic form write `(застаріле)`, for a dialect
+  one `(регіональне)`. At least 7 lines of a topic (4 of a short one) must still go to the quiz, so noted lines come on top of them.
+- **One right answer:** at C2 variants are the rule (*hülfe* / *hälfe*, *als sei* / *als wäre*, *halt* / *eben*, *all diese* / *alle diese*, *sandte* /
+  *sendete*). Ask for what grammar or the fixed wording decides: case, auxiliary, verb position, ending, the preposition or article of an
+  idiom, the order of a pair. In a `fill`, list every accepted form or fix the word with a cue (`(однослівна форма Konjunktiv II)`). Put at most
+  one of a group of synonyms among the options.
+- **Questions about tone and meaning** (irony, particles, ambiguity, register) give the situation in one sentence and ask what the speaker
+  means, what a word refers to, or which neutral word corresponds. The wrong options must contradict the situation. Never ask what sounds
+  more beautiful, more literary or more natural. At least half of the bank of such a topic still tests form.
+- **Prefixes and word-formation** are productive: put every distractor into the sentence and check that it makes no sensible German; do not
+  invent words or resultative phrases, take only those a dictionary lists.
+- **Order:** at most 10 tiles. Take a frame that fixes the sentence (a subordinate clause, an idiom, a fixed formula, an exclamation with
+  *wie* / *was für ein*); for a fronted participle or a verb-first clause put the whole word group on one tile and list the neutral order too
+  if the tiles allow it.
+- **Punctuation** is ignored by the typed check and by «Знайди помилку», also in `parenthesis-punctuation`: its mistake lines and `fill`
+  questions test word order and case around the inserted part; a dash, a colon or a comma is asked only in a `choice` between whole
+  sentences of which one is right by rule.
+- **Explanations** stay in plain Ukrainian: a term (Pertinenzdativ, Aktionsart, erlebte Rede, Zeugma) is named once, explained in everyday
+  words, then used. Compare with Ukrainian where it has the same thing (free Dativ, verb aspect prefixes, *адже*, proverbs with another
+  image): at C2 the parallel often helps more than the rule.
+- **Placement `"C2"`:** 30–36 ids of C2 topics only, 1–2 per topic, from at least 15 topics; gap questions with one right answer, never
+  `strict`. `older-german`, `colloquial-dialect`, `ambiguity` and `parenthesis-punctuation` stay out, and so do questions about tone.
+- **Pairs:** 6–9 new pairs of topics that are confused, at least half of them C2 with C2 or C2 with its C1 or B2 predecessor (for example
+  `genitive-verbs` with `elevated-verbs`, `aktionsart-prefixes` with `verb-families`, `verb-first-clauses` with `conditions-without-wenn`).
+- **Reading:** nine texts, `level: C2`, 480–650 words: an essay, a feuilleton piece with irony, a literary scene with erlebte Rede, a short
+  tale in an older style, a commented contract, a speech, a portrait or obituary, a dialogue with regional speech and its context, a
+  popular essay about language. 16–20 glossary entries, 5 questions (at least three about what the text implies: irony, whose voice speaks,
+  what an allusion or a repeated word does, what stays unsaid), 4 grammar notes, at least three of them to C2 topics; together the
+  nine texts should cover most C2 topics.
