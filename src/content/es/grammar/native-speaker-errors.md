@@ -63,7 +63,7 @@ tags: [contra más, cuanto más, dijistes, este agua, esta agua, mucha hambre, l
 - ***motu proprio*** — «з власної волі»: *Dimitió **motu proprio**.* Не *de motu propio*; зверніть увагу на друге *r* у *proprio*.
 - ***statu quo*** — «наявний стан речей»: *mantener el **statu quo***, без *-s* у *statu*.
 
-***Detentar*** у словнику — тримати владу чи посаду **незаконно**: *El general **detentaba** el poder desde el golpe de Estado (переворот).* Преса й юристи часто вживають його просто як «мати» (*detenta el récord*), але в ретельному тексті рекорд ***se tiene***, посаду ***se ocupa*** або ***se ejerce***.
+***Detentar*** у словнику — тримати владу чи посаду **незаконно**: *El general **detentaba** el poder desde el golpe de Estado (переворот).* Преса й юристи часто вживають його просто в значенні *tener* (*detenta el récord*), але в ретельному тексті рекорд ***se tiene***, посаду ***se ocupa*** або ***se ejerce***.
 
 ## ¡Venid!, iros, solo: що вже прийнято, а що ні
 

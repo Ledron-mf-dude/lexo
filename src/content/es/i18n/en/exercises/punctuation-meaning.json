@@ -1,0 +1,152 @@
+{
+  "punctuation-meaning-1": {
+    "q": "«Los vecinos que firmaron la carta recibieron respuesta». Who got an answer?",
+    "options": [
+      "all the residents of the building",
+      "those who did not sign",
+      "none of the residents",
+      "only the residents who signed"
+    ],
+    "why": "There are no commas, so *que firmaron la carta* picks out some of the residents. With two commas it would be about all of them."
+  },
+  "punctuation-meaning-2": {
+    "q": "«Los turistas, que no tenían billete, se quedaron fuera». How many of the tourists had a ticket?",
+    "options": [
+      "some of them",
+      "all of them",
+      "none of them",
+      "most of them"
+    ],
+    "why": "Between the commas is a detail about all the tourists: nobody had a ticket. Without commas, only the ones without a ticket would have stayed outside."
+  },
+  "punctuation-meaning-3": {
+    "q": "Somebody offers: «¿Te lo explico?» But you know already, and you say no. What do you write?",
+    "why": "The comma separates the answer *no* from the statement *lo sé*: “no, I know”. Without a comma *no* negates the verb, and the result is “I don’t know”."
+  },
+  "punctuation-meaning-4": {
+    "q": "A mother is calling Ana to eat. Which sentence does she write?",
+    "why": "The comma sets off the person addressed, so *come* is a command: “Ana, eat”. Without a comma *Ana* is the subject: “Ana is eating”."
+  },
+  "punctuation-meaning-5": {
+    "q": "Which sentence means “Of course, he spoke”?",
+    "why": "An adverb separated by a comma refers to the whole sentence: “of course”. The other sentences say how he spoke: in a natural way."
+  },
+  "punctuation-meaning-6": {
+    "q": "«Ana bebe té; Luis, café». What does Luis do?",
+    "options": [
+      "He drinks tea and coffee.",
+      "He drinks nothing.",
+      "He drinks coffee.",
+      "He makes coffee for Ana."
+    ],
+    "why": "The comma after *Luis* stands in for the verb *bebe*, which has been left out: “and Luis drinks coffee”."
+  },
+  "punctuation-meaning-7": {
+    "q": "«No vino, porque estaba enfermo». What happened?",
+    "options": [
+      "He came, although he was ill.",
+      "He didn’t come, because he was ill.",
+      "He came, but not because of an illness.",
+      "He wasn’t ill, and so he didn’t come."
+    ],
+    "why": "With the comma *no* negates only *vino*, and what follows is the real reason (*estaba* is indicativo)."
+  },
+  "punctuation-meaning-8": {
+    "q": "«Tenía fiebre: se quedó en casa». What does the colon introduce?",
+    "options": [
+      "a result",
+      "a reason",
+      "an example",
+      "somebody else’s words"
+    ],
+    "why": "The reason comes first (*tenía fiebre*), and after the colon its result: he stayed at home. In the opposite order the colon would introduce the reason."
+  },
+  "punctuation-meaning-9": {
+    "q": "Which sentence gives Ana’s words correctly?",
+    "why": "Words quoted in the *yo* form come after a colon, without *que*. With *que* they have to be turned into reported speech: *Ana dijo que iba al día siguiente*."
+  },
+  "punctuation-meaning-10": {
+    "q": "«Su “ayuda” nos costó dos semanas de trabajo». What does the author think?",
+    "options": [
+      "The help was very valuable.",
+      "He is quoting the name of a company.",
+      "In fact it did not help at all.",
+      "The help lasted exactly two weeks."
+    ],
+    "why": "Quotation marks round a single word show that the author is using it ironically: “so-called help”. It took up two weeks of work instead of saving them."
+  },
+  "punctuation-meaning-11": {
+    "q": "«Vinieron Eva, la directora; Juan, el abogado, y Rosa». How many people came?",
+    "options": [
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "why": "The semicolon separates the people, and the commas set off their jobs: Eva (the director), Juan (the lawyer) and Rosa. Three in all."
+  },
+  "punctuation-meaning-12": {
+    "q": "Which sentence means “I know what Ana eats”?",
+    "why": "“What” in the sense of “what exactly” is the question word *qué*, with an accent mark. *Sé que come Ana* only states the fact: I know that she eats."
+  },
+  "punctuation-meaning-13": {
+    "q": "«No tengo qué comer». What does this mean?",
+    "options": [
+      "I don’t have to eat.",
+      "I don’t want to eat.",
+      "I don’t know what to eat.",
+      "I have nothing to eat."
+    ],
+    "why": "*Qué* with the mark is “what, anything”: there is no food. *No tengo que comer* without the mark is “I don’t have to eat”. “I don’t know what to eat” would be *No sé qué comer*."
+  },
+  "punctuation-meaning-14": {
+    "q": "Choose the sentence that is written correctly.",
+    "why": "Spanish puts no comma before *que* (that), and none after it either. *Qué* with the mark would be a question word."
+  },
+  "punctuation-meaning-15": {
+    "q": "«El médico, dice el paciente, está enfermo». Who is ill?",
+    "options": [
+      "the patient",
+      "the doctor",
+      "both of them",
+      "nobody"
+    ],
+    "why": "*Dice el paciente* stands between two commas, so it is an insertion. Take it out: *El médico está enfermo*."
+  },
+  "punctuation-meaning-16": {
+    "hint": "(what exactly)",
+    "why": "The indirect question “what exactly” has *qué* with an accent mark. *Que* without the mark only joins the parts of a sentence. Here it is the spelling that counts."
+  },
+  "punctuation-meaning-17": {
+    "hint": "(yes, he is coming after all)",
+    "why": "The emphatic “yes, indeed” is *sí* with the mark; *si* is “if” or “whether”. Here it is the spelling that counts."
+  },
+  "punctuation-meaning-18": {
+    "hint": "(him)",
+    "why": "The pronoun “him” is *él* with the mark; *el* is the article, and a noun would have to follow it. Here it is the spelling that counts."
+  },
+  "punctuation-meaning-19": {
+    "hint": "(nothing to…)",
+    "why": "“I have nothing to wear” is *no tengo qué ponerme*: before an infinitive after *tener* this “what” is always stressed. *No tengo que ponerme* without the mark would mean “I don’t have to put on”. Here it is the spelling that counts."
+  },
+  "punctuation-meaning-20": {
+    "hint": "(who)",
+    "why": "Without commas and without a preposition, only *que* can follow the noun. *Quien* about a person is possible only between commas or after a preposition."
+  },
+  "punctuation-meaning-21": {
+    "hint": "(to be)",
+    "why": "A complete sentence needs its verb: *Madrid es la capital*. No comma or dash can take the place of *es*, and what a place permanently is calls for *ser*, not *estar*."
+  },
+  "punctuation-meaning-22": {
+    "hint": "I know that Ana works in Vigo.",
+    "why": "*Que* without the mark only adds a fact. There is no comma before it, and unlike English *that* it cannot be left out."
+  },
+  "punctuation-meaning-23": {
+    "hint": "This flat is more expensive than the other one.",
+    "why": "“Than” in a comparison is *que*, without an accent mark and without a comma. “The other one” is simply *el otro*."
+  },
+  "punctuation-meaning-24": {
+    "hint": "I don’t know what your brother wants.",
+    "why": "An indirect question: *qué* with an accent mark, no comma before it, and the subject after the verb."
+  }
+}

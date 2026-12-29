@@ -1,0 +1,111 @@
+{
+  "text-cohesion-1": {
+    "why": "The noun *la subida* packs the whole sentence into one word, so *esta subida*. *Este* is the wrong gender, *esto* does not stand before a noun, and *bajada* (a fall) contradicts what was said."
+  },
+  "text-cohesion-2": {
+    "q": "«El ayuntamiento ha cerrado dos bibliotecas. Este disparate nos costará caro». What does the author think?",
+    "options": [
+      "The council’s decision is absurd.",
+      "The libraries were too expensive.",
+      "Closing them will save money.",
+      "The council is still hesitating."
+    ],
+    "why": "*Este disparate* (this piece of madness) takes up the content of the sentence before and judges it at the same time. *Nos costará caro* is “it will cost us dearly”, not “it will save money”."
+  },
+  "text-cohesion-3": {
+    "why": "Going up to the top division is an achievement: *este logro*. *Fracaso* (failure) and *derrotas* (defeats) contradict the first sentence, and *este logros* mixes singular and plural."
+  },
+  "text-cohesion-4": {
+    "why": "After a preposition, “this” for a whole sentence is *ello* (or *eso*): *pese a ello*. *Lo, le, la* stand only next to a verb, not after a preposition."
+  },
+  "text-cohesion-5": {
+    "why": "“I know (that)” is *lo sé*: an object pronoun next to the verb. *Ello* is never a direct object, and *la* would refer to a woman or a thing, not to the news."
+  },
+  "text-cohesion-6": {
+    "why": "The noun *informe* is left out, but its gender stays in the article: *el de Luis*. *Lo de Luis* would mean “the Luis business”, and here we are talking about one of two reports."
+  },
+  "text-cohesion-7": {
+    "q": "«Lo de Luis me preocupa mucho». What is the speaker talking about?",
+    "options": [
+      "A book that Luis wrote.",
+      "Luis’s brother.",
+      "The fact that Luis is worried.",
+      "What has happened to Luis."
+    ],
+    "why": "*Lo de* + a person is that person’s situation, “the business with…”. For a book or a brother you would say *el de Luis* or name the noun, because a noun has a gender. It is the speaker who is worried (*me preocupa*), not Luis."
+  },
+  "text-cohesion-8": {
+    "q": "«Marta llamó a su hermana desde la estación. Estaba agotada, pero su hermana no lo notó». Who was exhausted?",
+    "why": "There is no new subject before *estaba*, so the previous one stays: *Marta*. The sister becomes the subject only when she is named: *su hermana no lo notó*."
+  },
+  "text-cohesion-9": {
+    "why": "The list agrees with the noun that announced it, *razones*, not with *el precio*: *la primera… la segunda*. *Primero* without an article is “first of all”."
+  },
+  "text-cohesion-10": {
+    "why": "An adjective after *estar* (*cansadas*) is replaced by the unchanging *lo*: *lo están*. *Las* and *los* would repeat gender and number, but there is no agreement here."
+  },
+  "text-cohesion-11": {
+    "why": "The news is still to come, after the colon, so *lo siguiente* (the following). *Lo anterior* points back, and *el siguiente* is “the next one” in a row of people or things."
+  },
+  "text-cohesion-12": {
+    "q": "In which sentence is it unclear who was ill?",
+    "why": "No subject is named before *estaba*, and both men fit. In the other sentences the person who was ill is named, or *que* stands directly after his name."
+  },
+  "text-cohesion-13": {
+    "q": "«Metió el ordenador en la caja y la cerró». What was closed?",
+    "options": [
+      "the computer",
+      "the box",
+      "the door",
+      "both the computer and the box"
+    ],
+    "why": "*La* is feminine singular, so it is *la caja*. For *el ordenador* it would be *lo cerró*, for both things *los cerró*."
+  },
+  "text-cohesion-14": {
+    "why": "*Por ello* (for that reason) points back to the sentence before, and an ordinary main clause follows. *Que* and *de que* would make it a subordinate clause without a main one, and *lo cual* would say the same “this” a second time, after *ello*."
+  },
+  "text-cohesion-15": {
+    "hint": "(a pronoun)",
+    "why": "A particular thing (*un coche*) has to be named by a pronoun next to the second verb: *lo arregló*, “he repaired it”. The pronoun stands before the finite verb, not after it as in English."
+  },
+  "text-cohesion-16": {
+    "hint": "(a pronoun)",
+    "why": "The action “call” is repeated by *hacerlo*: *no lo hizo*. English can stop at “he didn’t”; in Spanish *hizo* without *lo* is left without an object."
+  },
+  "text-cohesion-17": {
+    "hint": "(an article)",
+    "why": "The noun *carretera* is left out, and the article shows its gender: *la del interior*. *Lo del interior* would mean “what is inland”, not a road."
+  },
+  "text-cohesion-18": {
+    "hint": "(a pronoun)",
+    "why": "A profession after *ser* is replaced by the unchanging *lo*: *lo son*, even though we are talking about two women. *Las son* is a mistake."
+  },
+  "text-cohesion-19": {
+    "hint": "(third)",
+    "why": "The list depends on the noun *problemas*, so the masculine: *el tercero*. *La falta* is feminine, but the ordinal number does not agree with it."
+  },
+  "text-cohesion-20": {
+    "hint": "(this)",
+    "why": "Both facts together are taken up by a neuter word after the preposition: the bookish *ello* or the neutral *esto, eso*. *Lo* is impossible after *de*."
+  },
+  "text-cohesion-21": {
+    "hint": "(and the other one)",
+    "why": "*Camisas* is feminine, so *una azul y otra blanca*; *una azul y la otra blanca* and *una… y una…* are also correct. *Otro* would have the wrong gender."
+  },
+  "text-cohesion-22": {
+    "hint": "This report is clearer than Luis’s.",
+    "why": "*Informe* is not repeated: *el de Luis*. *Lo de Luis* would be “the Luis business”."
+  },
+  "text-cohesion-23": {
+    "hint": "They say they are tired, but they aren’t.",
+    "why": "The unchanging *lo* replaces *cansadas*: *no lo están*, not *no las están*. English stops at “aren’t”; Spanish needs the pronoun."
+  },
+  "text-cohesion-24": {
+    "hint": "In spite of this, we decided to go ahead.",
+    "why": "After *pese a*, “this” is the bookish *ello*. The phrase can stand at the beginning or at the end."
+  },
+  "text-cohesion-25": {
+    "hint": "In view of the above, we request another meeting.",
+    "why": "*Lo anterior* sums up everything said before; after *por* it has the article *lo*, not *el*. *Otra* stands without *una*."
+  }
+}

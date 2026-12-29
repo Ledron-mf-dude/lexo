@@ -1,0 +1,144 @@
+{
+  "ambiguity-scope-1": {
+    "q": "«Luis no vino porque estuviera enfermo, sino porque quería verte». Did Luis come?",
+    "options": [
+      "No, because he was ill.",
+      "No, because he didn’t want to see anybody.",
+      "We don’t know.",
+      "Yes, in order to see you."
+    ],
+    "why": "The subjuntivo *estuviera* and *sino porque* show that *no* rejects only the reason. He came, and the real reason is *quería verte*."
+  },
+  "ambiguity-scope-2": {
+    "why": "A rejected reason after *no porque* is in the subjuntivo: *trataran*. The futuro *tratarán* speaks of the future, but he has already left; the condicional *tratarían* and the infinitive cannot name such a reason. The real reason after *sino porque* is in the indicativo: *perdía*."
+  },
+  "ambiguity-scope-3": {
+    "q": "Which sentence clearly says that the car was not bought because of its price?",
+    "why": "*Como* + the reason at the beginning leaves no doubt: first why, then *no compré*. In the other sentences the car was bought."
+  },
+  "ambiguity-scope-4": {
+    "q": "«No todos aprobaron». What does this mean?",
+    "options": [
+      "Some passed and some didn’t.",
+      "Nobody passed.",
+      "Everybody passed.",
+      "Only one person passed."
+    ],
+    "why": "*No* stands before *todos* and negates precisely “all”. “Nobody” would be *no aprobó ninguno*."
+  },
+  "ambiguity-scope-5": {
+    "q": "Which sentence says that not a single student passed the exam?",
+    "why": "“None” is *ninguno*, after the verb with *no*. *No todos* and *no aprobaron todos* are “not all”, and *no solo aprobó uno* is “it was not only one who passed”."
+  },
+  "ambiguity-scope-6": {
+    "q": "«Solo no vino Ana». Who came?",
+    "options": [
+      "only Ana",
+      "nobody",
+      "everybody except Ana",
+      "Ana and somebody else"
+    ],
+    "why": "*Solo* stands before *no vino Ana*: the only person missing was Ana. “Not only Ana came” is *No solo vino Ana*, with the words the other way round."
+  },
+  "ambiguity-scope-7": {
+    "q": "«También Ana habla ruso». What follows from this sentence?",
+    "options": [
+      "Ana knows several languages.",
+      "Somebody else speaks Russian.",
+      "Only Ana speaks Russian.",
+      "Ana doesn’t speak Russian."
+    ],
+    "why": "*También* stands before *Ana*, so a person is added: she does too. For one more language it would be *Ana habla también ruso*."
+  },
+  "ambiguity-scope-8": {
+    "q": "«Eva fue a la boda de Pablo con su hermano». Whose brother is it?",
+    "options": [
+      "Eva’s or Pablo’s: the sentence doesn’t say",
+      "only Eva’s",
+      "only Pablo’s",
+      "the brother of the person telling the story"
+    ],
+    "why": "*Su* is both “her” and “his”, so both readings are possible. The speaker’s own brother would be *mi hermano*."
+  },
+  "ambiguity-scope-9": {
+    "q": "How do you say clearly that it is Eva’s brother? «Eva fue a la boda de Pablo con ___».",
+    "why": "*De ella* points to a woman, and the only woman in the sentence is Eva. *Su* leaves a doubt, *de él* is Pablo’s brother, *de usted* is “yours”."
+  },
+  "ambiguity-scope-10": {
+    "why": "It is the sister who is pregnant, so the feminine: *la cual*. *El cual* would be Luis, *lo cual* the whole idea before it, and *cual* is not used here without an article."
+  },
+  "ambiguity-scope-11": {
+    "q": "«Vi a Ana al salir yo del cine». Who was leaving the cinema?",
+    "options": [
+      "Ana",
+      "the person telling the story",
+      "both of them",
+      "we don’t know"
+    ],
+    "why": "The subject of the infinitive is named: *al salir yo*, “when I was leaving”. The sentence *Vi a Ana saliendo del cine* would leave a doubt."
+  },
+  "ambiguity-scope-12": {
+    "q": "«¿A quién llamó Ana?» What is the question?",
+    "options": [
+      "Who did Ana call?",
+      "Who called Ana?",
+      "Why did Ana call?",
+      "Did Ana call anybody?"
+    ],
+    "why": "*A quién* is the object, so it was Ana who made the call. “Who called Ana?” is *¿Quién llamó a Ana?*: there the *a* stands before the name."
+  },
+  "ambiguity-scope-13": {
+    "why": "We are asking about the subject (who did it?), because *a* already stands before *Ana*. With *A quién* the sentence would have two objects and no subject."
+  },
+  "ambiguity-scope-14": {
+    "why": "He doesn’t know anybody yet, so it is any Swedish woman with a boat: the subjuntivo *tenga*. The indicativo *tiene* would describe a particular woman, and so far there isn’t one."
+  },
+  "ambiguity-scope-15": {
+    "q": "Which sentence clearly says that other people are afraid of the enemies?",
+    "why": "*Miedo a* names what people are afraid of: “fear of the enemies”. In the other sentences it is the enemies who are afraid."
+  },
+  "ambiguity-scope-16": {
+    "hint": "(imperfecto: which mood?)",
+    "why": "We reject the reason (*no porque…, sino porque*), so the imperfecto de subjuntivo: *pidiera* or *pidiese*. He did accept the job."
+  },
+  "ambiguity-scope-17": {
+    "hint": "(not… either)",
+    "why": "“Not… either” is one word, *tampoco*; before the verb it already contains the negation, so no *no* is needed."
+  },
+  "ambiguity-scope-18": {
+    "hint": "(but)",
+    "why": "One reason is rejected and another takes its place: *no porque…, sino porque*. *Pero* does not follow a negative like this, because it adds something and does not replace it."
+  },
+  "ambiguity-scope-19": {
+    "hint": "(a preposition)",
+    "why": "Luis is the one waiting, and Marta or his mother is the object, a person, so *a*: *¿A quién…?* The clue is *a Marta o a su madre*. English “wait for” has a preposition too, but *esperar* takes only the personal *a*."
+  },
+  "ambiguity-scope-20": {
+    "hint": "(all)",
+    "why": "Three did not pass, the rest did: “not all” is *no todos*. *Ninguno* would contradict the second part."
+  },
+  "ambiguity-scope-21": {
+    "hint": "(until)",
+    "why": "“We didn’t start until she came” is *no… hasta que*. *No* stands with the verb, not before *hasta*."
+  },
+  "ambiguity-scope-22": {
+    "hint": "(yours, polite)",
+    "why": "*Su* could mean both “your” and “his”, so we name the owner directly: *de usted*."
+  },
+  "ambiguity-scope-23": {
+    "hint": "Not all the residents signed the letter.",
+    "why": "*No* before *todos* negates precisely “all”. The order *Todos los vecinos no firmaron* would be ambiguous."
+  },
+  "ambiguity-scope-24": {
+    "hint": "Neither Ana nor Luis wanted to come.",
+    "why": "*Ni… ni* before the verb already negates the sentence, so there is no other *no*; the verb is plural."
+  },
+  "ambiguity-scope-25": {
+    "hint": "We didn’t start until Ana arrived.",
+    "why": "*No* always stands with the verb *empezamos*; the part with *hasta que* can also come at the beginning."
+  },
+  "ambiguity-scope-26": {
+    "hint": "Who did your sister call yesterday?",
+    "why": "*A quién* is the object (the person called), and *tu hermana* is the subject, so there is no *a* before her."
+  }
+}
