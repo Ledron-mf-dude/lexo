@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "native-speaker-errors-1",
+      "type": "choice",
+      "q": "___ más lo pienso, menos lo entiendo.",
+      "options": [
+        "Cuanto",
+        "Contra",
+        "Tanto",
+        "Cuánta"
+      ],
+      "answer": 0,
+      "why": "«Чим більше…, тим менше…» — *cuanto más…, menos…*. *Contra más* ви почуєте в розмові, але норма його не приймає; *tanto* відкриває іншу будову (*tanto… como*)."
+    },
+    {
+      "id": "native-speaker-errors-2",
+      "type": "choice",
+      "q": "¿Por qué no me ___ ayer que estabas enfermo?",
+      "options": [
+        "dijistes",
+        "dijiste",
+        "dicistes",
+        "deciste"
+      ],
+      "answer": 1,
+      "why": "У indefinido форма *tú* закінчується на *-ste* без *-s*: *dijiste*. *Dijistes* виникло за аналогією до *dices, decías*, де *-s* справді є."
+    },
+    {
+      "id": "native-speaker-errors-3",
+      "type": "choice",
+      "q": "Ojalá ___ sitio para todos en el autobús.",
+      "options": [
+        "haiga",
+        "hay",
+        "haya",
+        "había"
+      ],
+      "answer": 2,
+      "why": "Після *ojalá* — subjuntivo, від *haber* це *haya*. *Haiga* утворено за зразком *caiga, traiga*, це просторіччя; *hay* і *había* — indicativo."
+    },
+    {
+      "id": "native-speaker-errors-4",
+      "type": "choice",
+      "q": "___ agua no se puede beber: viene directamente del río.",
+      "options": [
+        "Este",
+        "Estos",
+        "Aquel",
+        "Esta"
+      ],
+      "answer": 3,
+      "why": "*Agua* — жіночого роду, тому *esta agua*. Чоловічий вигляд мають лише *el* та *un* безпосередньо перед наголошеним *a-*; *este agua* дуже поширене, але поза нормою."
+    },
+    {
+      "id": "native-speaker-errors-5",
+      "type": "choice",
+      "q": "El equipo quedó en ___ lugar, justo detrás del décimo.",
+      "options": [
+        "undécimo",
+        "onceavo",
+        "undécima",
+        "oncena"
+      ],
+      "answer": 0,
+      "why": "Місце в ряду — порядковий числівник *undécimo*. *Onceavo* означає частку: *un onceavo* — одна одинадцята; *undécima* — жіночий рід, а *lugar* чоловічого."
+    },
+    {
+      "id": "native-speaker-errors-6",
+      "type": "choice",
+      "q": "«Heredó un doceavo de la finca (маєтку)». Що він отримав?",
+      "options": [
+        "дванадцять маєтків",
+        "одну дванадцяту маєтку",
+        "дванадцятий маєток за рахунком",
+        "маєток на дванадцятому кілометрі"
+      ],
+      "answer": 1,
+      "why": "*Doceavo* — це частка, 1/12, і тут його вжито правильно. «Дванадцятий за рахунком» — *duodécimo*."
+    },
+    {
+      "id": "native-speaker-errors-7",
+      "type": "choice",
+      "q": "Чому багато носіїв каже *este agua*?",
+      "options": [
+        "Бо в множині кажуть *los aguas*.",
+        "Бо *agua* чоловічого роду в розмові.",
+        "Бо чують *el agua* й вважають слово чоловічим.",
+        "Бо *esta* не можна ставити перед голосною."
+      ],
+      "answer": 2,
+      "why": "*El* перед наголошеним *a-* лише схоже на чоловічий артикль, і рід вгадують за ним. Насправді *agua* жіночого роду: *esta agua, las aguas*."
+    },
+    {
+      "id": "native-speaker-errors-8",
+      "type": "choice",
+      "q": "Son, ___, unas doscientas personas; el número exacto no lo sé.",
+      "options": [
+        "a grosso modo",
+        "de grosso modo",
+        "en grosso modo",
+        "grosso modo"
+      ],
+      "answer": 3,
+      "why": "Латинський вислів *grosso modo* — «приблизно» — вже сам є обставиною, тому прийменник зайвий. *A grosso modo* дуже поширене, але ні *a*, ні *de*, ні *en* норма тут не приймає."
+    },
+    {
+      "id": "native-speaker-errors-9",
+      "type": "choice",
+      "q": "Nadie la obligó: dimitió ___.",
+      "options": [
+        "motu proprio",
+        "de motu propio",
+        "por motu propio",
+        "a motu proprio"
+      ],
+      "answer": 0,
+      "why": "«З власної волі» — *motu proprio*: без прийменника і з другим *r* у *proprio*. Варіанти з *de*, *por*, *a* чути часто, але прийменник тут зайвий."
+    },
+    {
+      "id": "native-speaker-errors-10",
+      "type": "choice",
+      "q": "Яка з цих форм сьогодні прийнята, хоч дехто й досі її виправляє?",
+      "options": [
+        "haiga (= haya)",
+        "iros (= idos)",
+        "rompido (= roto)",
+        "siéntensen (= siéntense)"
+      ],
+      "answer": 1,
+      "why": "Наказ від *irse* для *vosotros* має дві прийняті форми: *idos* та *iros*. Решта три — просторічні форми, утворені за аналогією."
+    },
+    {
+      "id": "native-speaker-errors-11",
+      "type": "choice",
+      "q": "У газеті: «El general detentaba el poder desde 1950». Що каже дієслово *detentar* у його словниковому значенні?",
+      "options": [
+        "Генерал передав владу іншому.",
+        "Генерал здобув владу на виборах.",
+        "Генерал тримав владу незаконно.",
+        "Генерал відмовився від влади."
+      ],
+      "answer": 2,
+      "why": "*Detentar* — утримувати владу або посаду незаконно. Про законну посаду краще *ocupar* чи *ejercer*, про рекорд — *tener*."
+    },
+    {
+      "id": "native-speaker-errors-12",
+      "type": "choice",
+      "q": "¡Qué hambre! Tengo ___ hambre que me comería una vaca.",
+      "options": [
+        "tanto",
+        "tan",
+        "mucho",
+        "tanta"
+      ],
+      "answer": 3,
+      "why": "*Hambre* жіночого роду, тому *tanta hambre que…*. *Tanto* і *mucho* узгоджено за *el hambre* помилково, а *tan* не стоїть перед іменником."
+    },
+    {
+      "id": "native-speaker-errors-13",
+      "type": "choice",
+      "q": "Perdona, ___ ha olvidado traerte el libro.",
+      "options": [
+        "se me",
+        "me se",
+        "se mi",
+        "me lo"
+      ],
+      "answer": 0,
+      "why": "Коли займенників два, *se* завжди перше: *se me ha olvidado*. *Me se* — поширена просторічна перестановка; *mi* без знака — «мій», а *lo* зайве, бо забуте вже назване: *traerte el libro*."
+    },
+    {
+      "id": "native-speaker-errors-14",
+      "type": "choice",
+      "q": "Сусід каже дітям: «¡Venir aquí!» Як оцінити цю форму?",
+      "options": [
+        "Так каже лише той, хто вчить мову.",
+        "Це звична розмовна форма; у тексті краще *venid*.",
+        "Це ввічлива форма для *ustedes*.",
+        "Це застаріла форма, зрозуміла лише з книжок."
+      ],
+      "answer": 1,
+      "why": "Інфінітив замість наказу для *vosotros* чути по всій Іспанії, але ретельна норма радить *venid*. До *ustedes* сказали б *vengan*."
+    },
+    {
+      "id": "native-speaker-errors-15",
+      "type": "fill",
+      "q": "Ayer ___ (andar, yo) ocho kilómetros y hoy no puedo moverme.",
+      "answer": [
+        "anduve"
+      ],
+      "why": "Indefinido від *andar* неправильний, як *tener – tuve*: *anduve*. *Andé* — спроба зробити дієслово правильним."
+    },
+    {
+      "id": "native-speaker-errors-16",
+      "type": "fill",
+      "q": "Es la ___ vez que visito Bilbao; nunca había estado aquí.",
+      "answer": [
+        "primera"
+      ],
+      "hint": "(1.ª)",
+      "why": "*Vez* жіночого роду, а *primero* скорочується лише перед чоловічим іменником: *el primer día*, але *la primera vez*."
+    },
+    {
+      "id": "native-speaker-errors-17",
+      "type": "fill",
+      "q": "La explicación del director no ___ (satisfacer) a nadie: todos salieron enfadados de la reunión.",
+      "answer": [
+        "satisfizo"
+      ],
+      "hint": "(indefinido)",
+      "why": "*Satisfacer* відмінюється як *hacer*: *hizo – satisfizo*. *Satisfació* — аналогія до правильних дієслів."
+    },
+    {
+      "id": "native-speaker-errors-18",
+      "type": "fill",
+      "q": "Alguien ha ___ (romper) el cristal de la puerta.",
+      "answer": [
+        "roto"
+      ],
+      "why": "Participio від *romper* — *roto*. *Rompido* утворено за зразком *comido*, але норма знає лише неправильну форму."
+    },
+    {
+      "id": "native-speaker-errors-19",
+      "type": "fill",
+      "q": "Anoche ___ (conducir, nosotros) seis horas sin parar.",
+      "answer": [
+        "condujimos"
+      ],
+      "why": "Дієслова на *-ducir* мають в indefinido *-duj-*: *conduje, condujimos*. *Conducimos* — це presente, а *anoche* вказує на минуле."
+    },
+    {
+      "id": "native-speaker-errors-20",
+      "type": "fill",
+      "q": "Nos han dado el aula más ___ (pequeño) de toda la facultad.",
+      "answer": [
+        "pequeña"
+      ],
+      "why": "*Aula* жіночого роду, хоч і має *el* перед наголошеним *a-*. Прикметник узгоджується з родом слова: *el aula más pequeña*."
+    },
+    {
+      "id": "native-speaker-errors-21",
+      "type": "fill",
+      "q": "Vivimos en la ___ planta, justo encima de la segunda.",
+      "answer": [
+        "tercera"
+      ],
+      "hint": "(3.ª)",
+      "why": "Перед жіночим іменником порядковий числівник не скорочується: *la tercera planta*, але *el tercer piso*."
+    },
+    {
+      "id": "native-speaker-errors-22",
+      "type": "order",
+      "words": [
+        "Cuanto",
+        "más",
+        "estudio",
+        "menos",
+        "sé"
+      ],
+      "answer": [
+        "Cuanto más estudio, menos sé"
+      ],
+      "hint": "Чим більше я вчуся, тим менше знаю.",
+      "why": "Парна будова *cuanto más…, menos…*: перша частина починається саме з *cuanto*, а не з розмовного *contra*."
+    },
+    {
+      "id": "native-speaker-errors-23",
+      "type": "order",
+      "words": [
+        "Se",
+        "me",
+        "ha",
+        "caído",
+        "el",
+        "móvil"
+      ],
+      "answer": [
+        "Se me ha caído el móvil",
+        "El móvil se me ha caído"
+      ],
+      "hint": "У мене впав телефон.",
+      "why": "*Se* стоїть перед *me*: *se me ha caído*. Переставляти займенники (*me se*) норма не дозволяє."
+    },
+    {
+      "id": "native-speaker-errors-24",
+      "type": "order",
+      "words": [
+        "Esta",
+        "agua",
+        "está",
+        "demasiado",
+        "fría"
+      ],
+      "answer": [
+        "Esta agua está demasiado fría",
+        "Está demasiado fría esta agua"
+      ],
+      "hint": "Ця вода занадто холодна.",
+      "why": "*Agua* жіночого роду, тож і *esta*, і *fría* — жіночі. Артикль *el* в *el agua* роду не змінює."
+    },
+    {
+      "id": "native-speaker-errors-25",
+      "type": "order",
+      "words": [
+        "Espero",
+        "que",
+        "haya",
+        "sitio",
+        "para",
+        "todos"
+      ],
+      "answer": [
+        "Espero que haya sitio para todos",
+        "Espero que para todos haya sitio"
+      ],
+      "hint": "Сподіваюся, місця вистачить усім.",
+      "why": "Після *espero que* потрібен subjuntivo; від *haber* — *haya*, а не просторічне *haiga*."
+    }
+  ]
+}

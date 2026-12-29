@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "irony-litotes-1",
+      "type": "choice",
+      "q": "—¿Qué tal la película? —Oye, no está nada mal. ¡Vete a verla! Що думає мовець про фільм?",
+      "options": [
+        "Фільм справді добрий.",
+        "Фільм поганий.",
+        "Фільм надто довгий.",
+        "Він фільму не бачив."
+      ],
+      "answer": 0,
+      "why": "*No está nada mal* — применшення: заперечуючи «погано», мовець каже «дуже непогано». Порада піти подивитися це підтверджує."
+    },
+    {
+      "id": "irony-litotes-2",
+      "type": "choice",
+      "q": "«El restaurante no es precisamente barato», avisa Ana. Як сказати те саме прямо?",
+      "options": [
+        "El restaurante es barato.",
+        "El restaurante es caro.",
+        "El restaurante no tiene precios fijos.",
+        "El restaurante es gratis."
+      ],
+      "answer": 1,
+      "why": "*No es precisamente* + якість — м'яка критика: якості бракує, тобто *es caro*. Дослівне «не саме дешевий» — пастка."
+    },
+    {
+      "id": "irony-litotes-3",
+      "type": "choice",
+      "q": "¡___ la has hecho! Has borrado todas las fotos del viaje.",
+      "options": [
+        "Bonito",
+        "Bonitas",
+        "Bonita",
+        "Bonitos"
+      ],
+      "answer": 2,
+      "why": "Сталий іронічний вигук із *la*: прикметник завжди в жіночому роді однини — *¡Bonita la has hecho!* Чоловічий рід і множина з *la* не узгоджуються."
+    },
+    {
+      "id": "irony-litotes-4",
+      "type": "choice",
+      "q": "No me cuentes chistes, que me duele todo: para bromas ___ yo.",
+      "options": [
+        "soy",
+        "tengo",
+        "hago",
+        "estoy"
+      ],
+      "answer": 3,
+      "why": "Настрій — *estar para*: *no estoy para bromas*, іронічно *para bromas estoy yo*. *Soy* називало б призначення чи рису, а не стан."
+    },
+    {
+      "id": "irony-litotes-5",
+      "type": "choice",
+      "q": "No es que me ___ la idea, pero iré con vosotros.",
+      "options": [
+        "entusiasme",
+        "entusiasma",
+        "entusiasmará",
+        "entusiasmar"
+      ],
+      "answer": 0,
+      "why": "Після *no es que* — subjuntivo: *entusiasme*. Мовець відкидає твердження, а не повідомляє його, тож indicativo тут не стоїть."
+    },
+    {
+      "id": "irony-litotes-6",
+      "type": "choice",
+      "q": "Гості вже п'ють каву після вечері. Заходить Пабло, і Марта каже: «¡A buenas horas llegas!» Що вона думає?",
+      "options": [
+        "Пабло прийшов саме вчасно.",
+        "Пабло дуже запізнився.",
+        "Пабло прийшов зарано.",
+        "Пабло має гарний годинник."
+      ],
+      "answer": 1,
+      "why": "*¡A buenas horas!* — іронія: «саме вчасно!» сказано тоді, коли вже пізно. Вечеря скінчилася, тож буквальне прочитання суперечить факту."
+    },
+    {
+      "id": "irony-litotes-7",
+      "type": "choice",
+      "q": "«El dichoso coche no arranca otra vez». Що означає тут dichoso?",
+      "options": [
+        "щасливий",
+        "новий",
+        "клятий",
+        "швидкий"
+      ],
+      "answer": 2,
+      "why": "Перед іменником *dichoso* висловлює роздратування: «клята машина». «Щасливий» — після іменника й про людину: *un hombre dichoso*."
+    },
+    {
+      "id": "irony-litotes-8",
+      "type": "choice",
+      "q": "«Es un hombre dichoso: le gusta su trabajo y tiene una familia que lo quiere». Що означає тут dichoso?",
+      "options": [
+        "клятий",
+        "настирливий",
+        "балакучий",
+        "щасливий"
+      ],
+      "answer": 3,
+      "why": "Після іменника *dichoso* має пряме значення «щасливий», і пояснення про роботу й родину це підтверджує. Лайливим воно буває перед іменником: *el dichoso coche*."
+    },
+    {
+      "id": "irony-litotes-9",
+      "type": "choice",
+      "q": "Мама сама несе важкі сумки, а син лежить на дивані з телефоном. Вона каже: «¡Pues sí que ayudas!» Що вона думає?",
+      "options": [
+        "Син зовсім не допомагає.",
+        "Син добре допомагає.",
+        "Син уже все зробив.",
+        "Синові не можна носити важке."
+      ],
+      "answer": 0,
+      "why": "Похвала суперечить тому, що ми бачимо, отже, це іронія: *¡Pues sí que ayudas!* = «оце так поміч!». Буквально воно означало б «ти таки допомагаєш»."
+    },
+    {
+      "id": "irony-litotes-10",
+      "type": "choice",
+      "q": "Син щодня готує вечерю. Мама обіймає його: «Tú sí que ayudas, hijo. No sé qué haría sin ti». Що вона думає?",
+      "options": [
+        "Син нічого не робить.",
+        "Син справді дуже допомагає.",
+        "Син заважає їй на кухні.",
+        "Син готує погано."
+      ],
+      "answer": 1,
+      "why": "Тут слова збігаються з фактами, а *no sé qué haría sin ti* — щира вдячність. Немає суперечності — немає й іронії."
+    },
+    {
+      "id": "irony-litotes-11",
+      "type": "choice",
+      "q": "«No es ninguna tontería lo que propone Marta». Що думає мовець про пропозицію?",
+      "options": [
+        "Вона дурна.",
+        "Вона незрозуміла.",
+        "Вона варта уваги.",
+        "Вона смішна."
+      ],
+      "answer": 2,
+      "why": "*No es ninguna tontería* — применшення: «зовсім не дурниця», тобто слушна думка. Слово *tontería* тут заперечено."
+    },
+    {
+      "id": "irony-litotes-12",
+      "type": "choice",
+      "q": "Зустріч була о дев'ятій. О 9:40 Ана пише в чаті: «Acaba de llegar Pablo, tan puntual como siempre». Що випливає з її слів?",
+      "options": [
+        "Пабло прийшов вчасно.",
+        "Пабло спізнився вперше.",
+        "Пабло прийде пізніше.",
+        "Пабло й раніше спізнювався."
+      ],
+      "answer": 3,
+      "why": "Він запізнився на сорок хвилин, тож *puntual* — іронія, а *como siempre* додає, що так буває завжди. Іронію видає суперечність між словом і фактом."
+    },
+    {
+      "id": "irony-litotes-13",
+      "type": "choice",
+      "q": "«Su dimisión causó no poca sorpresa entre los empleados». Що сталося?",
+      "options": [
+        "Працівники дуже здивувалися.",
+        "Працівники майже не здивувалися.",
+        "Ніхто нічого не помітив.",
+        "Здивувалася лише одна людина."
+      ],
+      "answer": 0,
+      "why": "*No poca* = *mucha*: два заперечення дають стримане «чимало». Прочитати *poca* без *no* — означає зрозуміти навпаки."
+    },
+    {
+      "id": "irony-litotes-14",
+      "type": "choice",
+      "q": "—Se me ha caído el café en tu ordenador. —¡Buena la has liado! Яка відповідь доречна, якщо ви зрозуміли співрозмовника?",
+      "options": [
+        "Gracias, lo he hecho lo mejor que he podido.",
+        "Lo siento muchísimo, ahora mismo lo seco.",
+        "Me alegro de que te guste.",
+        "De nada, cuando quieras repito."
+      ],
+      "answer": 1,
+      "why": "*¡Buena la has liado!* — «ну й накоїв!», це докір, тож доречно вибачитися. Інші відповіді сприймають *buena* як справжню похвалу."
+    },
+    {
+      "id": "irony-litotes-15",
+      "type": "fill",
+      "q": "El piso no está nada ___: es céntrico, tiene mucha luz y no es caro.",
+      "answer": [
+        "mal"
+      ],
+      "hint": "(похвала через «не»)",
+      "why": "«Зовсім непогано» — *no está nada mal*: з *estar* стоїть прислівник *mal*. *Malo* потребувало б *ser*: *no es nada malo*."
+    },
+    {
+      "id": "irony-litotes-16",
+      "type": "fill",
+      "q": "Se ha pasado todo el ___ día delante del ordenador.",
+      "answer": [
+        "santo",
+        "bendito"
+      ],
+      "hint": "(«цілий божий день»)",
+      "why": "«Цілісінький день» — *todo el santo día*, без *de*. Прикметник перед іменником передає роздратування; трапляється й *todo el bendito día*."
+    },
+    {
+      "id": "irony-litotes-17",
+      "type": "fill",
+      "q": "El hotel no es ___ (ninguno) maravilla, pero se duerme bien.",
+      "answer": [
+        "ninguna"
+      ],
+      "why": "*Maravilla* — жіночого роду, тому *ninguna*. *No es ninguna maravilla* — м'яке «так собі»."
+    },
+    {
+      "id": "irony-litotes-18",
+      "type": "fill",
+      "q": "¡A buenas ___ me lo dices! Ya he comprado las entradas.",
+      "answer": [
+        "horas"
+      ],
+      "hint": "(«саме вчасно!», з докором)",
+      "why": "*¡A buenas horas!* — «саме вчасно!» з докором, тобто запізно: квитки вже куплено."
+    },
+    {
+      "id": "irony-litotes-19",
+      "type": "fill",
+      "q": "No es que no me ___ (gustar) el regalo; es que ya tengo uno igual.",
+      "answer": [
+        "guste"
+      ],
+      "hint": "(presente)",
+      "why": "Після *no es que* — subjuntivo: *guste*. У другій частині, після *es que*, причина справжня, тому там indicativo *tengo*."
+    },
+    {
+      "id": "irony-litotes-20",
+      "type": "fill",
+      "q": "Vámonos a la cama, que me muero ___ sueño.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "Причина стану — з *de*: *me muero de sueño, de hambre, de risa*. *Morirse por* означає «дуже хотіти чогось»."
+    },
+    {
+      "id": "irony-litotes-21",
+      "type": "fill",
+      "q": "¡Buena ___ has liado! Ahora se ha enterado todo el mundo.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(займенник)",
+      "why": "Без *la* рамка розпадається: *¡buena la has liado!* Займенник ні на що конкретне не вказує, але саме з ним узгоджується *buena*."
+    },
+    {
+      "id": "irony-litotes-22",
+      "type": "order",
+      "words": [
+        "No",
+        "está",
+        "nada",
+        "mal",
+        "este",
+        "vino"
+      ],
+      "answer": [
+        "No está nada mal este vino",
+        "Este vino no está nada mal"
+      ],
+      "hint": "Це вино дуже навіть непогане.",
+      "why": "Применшення з *estar* + *mal*: *no está nada mal*. *Nada* підсилює заперечення й стоїть перед *mal*."
+    },
+    {
+      "id": "irony-litotes-23",
+      "type": "order",
+      "words": [
+        "Hoy",
+        "no",
+        "estoy",
+        "para",
+        "bromas"
+      ],
+      "answer": [
+        "Hoy no estoy para bromas",
+        "No estoy hoy para bromas",
+        "No estoy para bromas hoy",
+        "Hoy para bromas no estoy",
+        "Para bromas no estoy hoy"
+      ],
+      "hint": "Мені сьогодні не до жартів.",
+      "why": "Пряма форма вислову: *no estar para* + іменник. Настрій — *estar*, а не *ser*."
+    },
+    {
+      "id": "irony-litotes-24",
+      "type": "order",
+      "words": [
+        "Te",
+        "lo",
+        "he",
+        "dicho",
+        "mil",
+        "veces"
+      ],
+      "answer": [
+        "Te lo he dicho mil veces",
+        "Mil veces te lo he dicho"
+      ],
+      "hint": "Я тобі це тисячу разів казав.",
+      "why": "Звичайне перебільшення: *mil veces* = «багато разів». Займенники *te lo* — перед *he dicho*."
+    },
+    {
+      "id": "irony-litotes-25",
+      "type": "order",
+      "words": [
+        "No",
+        "es",
+        "que",
+        "me",
+        "entusiasme",
+        "la",
+        "idea"
+      ],
+      "answer": [
+        "No es que me entusiasme la idea",
+        "No es que la idea me entusiasme"
+      ],
+      "hint": "Не скажу, що я в захваті від цієї думки.",
+      "why": "*No es que* + subjuntivo *entusiasme* — стримане «мені не дуже подобається»."
+    }
+  ]
+}

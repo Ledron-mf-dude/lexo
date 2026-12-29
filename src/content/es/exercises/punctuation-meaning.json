@@ -1,0 +1,316 @@
+{
+  "questions": [
+    {
+      "id": "punctuation-meaning-1",
+      "type": "choice",
+      "q": "«Los vecinos que firmaron la carta recibieron respuesta». Хто отримав відповідь?",
+      "options": [
+        "усі сусіди будинку",
+        "ті, хто не підписав",
+        "жоден сусід",
+        "лише ті сусіди, які підписали"
+      ],
+      "answer": 3,
+      "why": "Ком немає, отже, *que firmaron la carta* вибирає частину сусідів. З двома комами йшлося б про всіх."
+    },
+    {
+      "id": "punctuation-meaning-2",
+      "type": "choice",
+      "q": "«Los turistas, que no tenían billete, se quedaron fuera». Скільки туристів мало квиток?",
+      "options": [
+        "деякі",
+        "усі",
+        "жоден",
+        "більшість"
+      ],
+      "answer": 2,
+      "why": "Між комами — подробиця про всіх туристів: квитка не мав ніхто. Без ком надворі лишилися б тільки ті, хто був без квитка."
+    },
+    {
+      "id": "punctuation-meaning-3",
+      "type": "choice",
+      "q": "Вам пропонують: «¿Te lo explico?» А ви вже знаєте й відмовляєтеся. Що ви напишете?",
+      "options": [
+        "No lo sé.",
+        "No, lo sé.",
+        "No sé.",
+        "Aún no lo sé."
+      ],
+      "answer": 1,
+      "why": "Кома відділяє відповідь *no* від ствердження *lo sé*: «ні, я знаю». Без коми *no* заперечує дієслово, і виходить «не знаю»."
+    },
+    {
+      "id": "punctuation-meaning-4",
+      "type": "choice",
+      "q": "Мама кличе Ану їсти. Яке речення вона пише?",
+      "options": [
+        "Ana, come.",
+        "Ana come.",
+        "Ana ya come.",
+        "Ana no come."
+      ],
+      "answer": 0,
+      "why": "Кома відділяє звертання, тож *come* — наказ: «Ано, їж». Без коми *Ana* — підмет: «Ана їсть»."
+    },
+    {
+      "id": "punctuation-meaning-5",
+      "type": "choice",
+      "q": "Яке речення означає «Звісно, він виступив»?",
+      "options": [
+        "Habló naturalmente.",
+        "Habló con naturalidad.",
+        "Habló de un modo natural.",
+        "Naturalmente, habló."
+      ],
+      "answer": 3,
+      "why": "Прислівник, відділений комою, стосується всього речення: «звісно». В інших реченнях сказано, як саме він говорив: природно."
+    },
+    {
+      "id": "punctuation-meaning-6",
+      "type": "choice",
+      "q": "«Ana bebe té; Luis, café». Що робить Луїс?",
+      "options": [
+        "п'є чай і каву",
+        "не п'є нічого",
+        "п'є каву",
+        "готує Ані каву"
+      ],
+      "answer": 2,
+      "why": "Кома після *Luis* заступає пропущене *bebe*: «а Луїс — каву». В українській на цьому місці тире."
+    },
+    {
+      "id": "punctuation-meaning-7",
+      "type": "choice",
+      "q": "«No vino, porque estaba enfermo». Що сталося?",
+      "options": [
+        "Він прийшов, хоч і хворів.",
+        "Він не прийшов, бо хворів.",
+        "Він прийшов, але не через хворобу.",
+        "Він не хворів і тому не прийшов."
+      ],
+      "answer": 1,
+      "why": "З комою *no* заперечує лише *vino*, а далі стоїть справжня причина (*estaba* — indicativo)."
+    },
+    {
+      "id": "punctuation-meaning-8",
+      "type": "choice",
+      "q": "«Tenía fiebre: se quedó en casa». Що вводить двокрапка?",
+      "options": [
+        "наслідок",
+        "причину",
+        "приклад",
+        "чужі слова"
+      ],
+      "answer": 0,
+      "why": "Спершу причина (*tenía fiebre*), а після двокрапки — її наслідок: залишився вдома. У зворотному порядку двокрапка вводила б причину."
+    },
+    {
+      "id": "punctuation-meaning-9",
+      "type": "choice",
+      "q": "Яке речення правильно передає слова Ани?",
+      "options": [
+        "Ana dijo que «voy mañana».",
+        "Ana dijo que: voy mañana.",
+        "Ana dijo que: «Voy mañana».",
+        "Ana dijo: «Voy mañana»."
+      ],
+      "answer": 3,
+      "why": "Репліка від «я» йде після двокрапки, без *que*. З *que* слова треба переказати: *Ana dijo que iba al día siguiente*."
+    },
+    {
+      "id": "punctuation-meaning-10",
+      "type": "choice",
+      "q": "«Su “ayuda” nos costó dos semanas de trabajo». Що думає автор?",
+      "options": [
+        "Допомога була дуже цінна.",
+        "Він цитує назву фірми.",
+        "Насправді це не допомогло.",
+        "Допомагали рівно два тижні."
+      ],
+      "answer": 2,
+      "why": "Лапки навколо одного слова показують, що автор уживає його іронічно: «так звана допомога». Вона забрала два тижні праці, а не зекономила їх."
+    },
+    {
+      "id": "punctuation-meaning-11",
+      "type": "choice",
+      "q": "«Vinieron Eva, la directora; Juan, el abogado, y Rosa». Скільки людей прийшло?",
+      "options": [
+        "двоє",
+        "троє",
+        "четверо",
+        "п'ятеро"
+      ],
+      "answer": 1,
+      "why": "Крапка з комою відділяє людей, а коми — їхні посади: Ева (директорка), Хуан (адвокат) і Роса. Разом троє."
+    },
+    {
+      "id": "punctuation-meaning-12",
+      "type": "choice",
+      "q": "Яке речення означає «Я знаю, що саме їсть Ана»?",
+      "options": [
+        "Sé qué come Ana.",
+        "Sé que come Ana.",
+        "Sé que Ana come.",
+        "Sé que Ana no come."
+      ],
+      "answer": 0,
+      "why": "«Що саме» — питальне *qué* зі знаком наголосу. *Sé que come Ana* повідомляє лише факт: я знаю, що вона їсть."
+    },
+    {
+      "id": "punctuation-meaning-13",
+      "type": "choice",
+      "q": "«No tengo qué comer». Що це означає?",
+      "options": [
+        "Я не мушу їсти.",
+        "Я не хочу їсти.",
+        "Я не знаю, що їсти.",
+        "Мені нема чого їсти."
+      ],
+      "answer": 3,
+      "why": "*Qué* зі знаком — «чого, що саме»: їжі немає. *No tengo que comer* без знака — «не мушу їсти». «Не знаю, що їсти» було б *No sé qué comer*."
+    },
+    {
+      "id": "punctuation-meaning-14",
+      "type": "choice",
+      "q": "Оберіть правильно написане речення.",
+      "options": [
+        "Creo, que tienes razón.",
+        "Creo que, tienes razón.",
+        "Creo que tienes razón.",
+        "Creo qué tienes razón."
+      ],
+      "answer": 2,
+      "why": "Перед *que* «що» іспанська коми не ставить, на відміну від української, і після нього теж. *Qué* зі знаком було б питальним."
+    },
+    {
+      "id": "punctuation-meaning-15",
+      "type": "choice",
+      "q": "«El médico, dice el paciente, está enfermo». Хто хворий?",
+      "options": [
+        "пацієнт",
+        "лікар",
+        "обидва",
+        "ніхто"
+      ],
+      "answer": 1,
+      "why": "*Dice el paciente* стоїть між двома комами, це вставка. Викиньте її: *El médico está enfermo*."
+    },
+    {
+      "id": "punctuation-meaning-16",
+      "type": "fill",
+      "q": "No sé ___ desayuna Ana: quizá solo fruta.",
+      "answer": [
+        "qué"
+      ],
+      "strict": true,
+      "hint": "(що саме)",
+      "why": "Непряме питання «що саме» — *qué* зі знаком наголосу. *Que* без знака лише з'єднує частини речення. Тут рахується саме написання."
+    },
+    {
+      "id": "punctuation-meaning-17",
+      "type": "fill",
+      "q": "Dice que ___ viene, aunque llegará un poco tarde.",
+      "answer": [
+        "sí"
+      ],
+      "strict": true,
+      "hint": "(таки)",
+      "why": "Підкреслене «таки, так» — *sí* зі знаком; *si* — «якщо» або «чи». Тут рахується саме написання."
+    },
+    {
+      "id": "punctuation-meaning-18",
+      "type": "fill",
+      "q": "Este regalo es para ___, no para su hermana.",
+      "answer": [
+        "él"
+      ],
+      "strict": true,
+      "hint": "(нього)",
+      "why": "Займенник «нього» — *él* зі знаком; *el* — артикль, після якого мав би стояти іменник. Тут рахується саме написання."
+    },
+    {
+      "id": "punctuation-meaning-19",
+      "type": "fill",
+      "q": "Para la boda no tengo ___ ponerme: toda mi ropa es vieja.",
+      "answer": [
+        "qué"
+      ],
+      "strict": true,
+      "hint": "(чого)",
+      "why": "«Нема чого вдягнути» — *no tengo qué ponerme*: перед інфінітивом після *tener* це «що» завжди наголошене. *No tengo que ponerme* без знака означало б «не мушу вдягати». Тут рахується саме написання."
+    },
+    {
+      "id": "punctuation-meaning-20",
+      "type": "fill",
+      "q": "Tengo un hermano ___ vive en Vigo.",
+      "answer": [
+        "que"
+      ],
+      "hint": "(який)",
+      "why": "Без ком і без прийменника після іменника — лише *que*. *Quien* про людину можливе тільки між комами або після прийменника."
+    },
+    {
+      "id": "punctuation-meaning-21",
+      "type": "fill",
+      "q": "Todos saben que Madrid ___ la capital de España.",
+      "answer": [
+        "es"
+      ],
+      "hint": "(тире в українській)",
+      "why": "Українське тире на місці «є» іспанською не працює: потрібне дієслово *es*."
+    },
+    {
+      "id": "punctuation-meaning-22",
+      "type": "order",
+      "words": [
+        "Sé",
+        "que",
+        "Ana",
+        "trabaja",
+        "en",
+        "Vigo"
+      ],
+      "answer": [
+        "Sé que Ana trabaja en Vigo"
+      ],
+      "hint": "Я знаю, що Ана працює у Віго.",
+      "why": "*Que* без знака лише приєднує факт, і коми перед ним немає, хоч українською вона обов'язкова."
+    },
+    {
+      "id": "punctuation-meaning-23",
+      "type": "order",
+      "words": [
+        "Este",
+        "piso",
+        "es",
+        "más",
+        "caro",
+        "que",
+        "el",
+        "otro"
+      ],
+      "answer": [
+        "Este piso es más caro que el otro"
+      ],
+      "hint": "Ця квартира дорожча, ніж та.",
+      "why": "Перед *que* у порівнянні коми немає, хоч українською перед «ніж» її ставлять."
+    },
+    {
+      "id": "punctuation-meaning-24",
+      "type": "order",
+      "words": [
+        "No",
+        "sé",
+        "qué",
+        "quiere",
+        "tu",
+        "hermano"
+      ],
+      "answer": [
+        "No sé qué quiere tu hermano"
+      ],
+      "hint": "Я не знаю, чого хоче твій брат.",
+      "why": "Непряме питання: *qué* зі знаком наголосу, без коми перед ним, а підмет стоїть після дієслова."
+    }
+  ]
+}

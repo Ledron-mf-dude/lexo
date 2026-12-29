@@ -1,0 +1,345 @@
+{
+  "questions": [
+    {
+      "id": "hyperbaton-1",
+      "type": "choice",
+      "q": "Що є підметом у реченні «De poco sirvieron sus quejas»?",
+      "options": [
+        "sus quejas",
+        "de poco",
+        "невідоме «він»",
+        "невідоме «вони» (люди)"
+      ],
+      "answer": 0,
+      "why": "Дієслово *sirvieron* у множині, і з ним узгоджується єдиний іменник без прийменника — *sus quejas*. *De poco* — обставина, винесена наперед. Звичайно: *Sus quejas sirvieron de poco.*"
+    },
+    {
+      "id": "hyperbaton-2",
+      "type": "choice",
+      "q": "___ son las noticias que nos llegan del norte.",
+      "options": [
+        "Escasa",
+        "Escasas",
+        "Escasos",
+        "Escaso"
+      ],
+      "answer": 1,
+      "why": "Прикметник вийшов наперед, але узгоджується з підметом *las noticias*: жіночий рід, множина — *escasas*. Форма чоловічого роду чи однини не бачить підмета, що стоїть далі."
+    },
+    {
+      "id": "hyperbaton-3",
+      "type": "choice",
+      "q": "Tan alta era la torre ___ se veía desde el mar.",
+      "options": [
+        "como",
+        "cuanto",
+        "que",
+        "de"
+      ],
+      "answer": 2,
+      "why": "*Tan* + прикметник відкриває наслідок, його вводить *que*: «така висока, що». *Tan… como* порівнює дві речі (*tan alta como la iglesia*), а тут порівняння немає."
+    },
+    {
+      "id": "hyperbaton-4",
+      "type": "choice",
+      "q": "No hace falta que lo repitas: eso ya ___ dijo Ana ayer.",
+      "options": [
+        "le",
+        "la",
+        "los",
+        "lo"
+      ],
+      "answer": 3,
+      "why": "*Eso* тут уже відоме, його винесено як тему, тому додаток повторює займенник *lo*. *Eso* — середнього роду, тож *la* й *los* не підходять, а *le* — непрямий додаток."
+    },
+    {
+      "id": "hyperbaton-5",
+      "type": "choice",
+      "q": "Казка починається: «En un pueblo de la costa vivía un pescador». Чому *un pescador* стоїть у кінці?",
+      "options": [
+        "Рибалка — новий персонаж, його щойно вводять.",
+        "Рибалку вже згадували раніше.",
+        "Оповідач сумнівається, що рибалка існував.",
+        "Це запитання до слухача."
+      ],
+      "answer": 0,
+      "why": "Відоме — спереду, нове — в кінці: спершу місце, потім персонаж, якого ще не знаємо (*un*, а не *el*). Якби про нього вже йшлося, було б *El pescador vivía…*"
+    },
+    {
+      "id": "hyperbaton-6",
+      "type": "choice",
+      "q": "Рядок вірша: «Blancas cruzan el cielo las gaviotas». Хто або що біле?",
+      "options": [
+        "el cielo",
+        "las gaviotas",
+        "las nubes, яких не названо",
+        "el cielo y las gaviotas"
+      ],
+      "answer": 1,
+      "why": "*Blancas* — жіночий рід, множина, як *las gaviotas*. *El cielo* — чоловічий рід, однина, тож було б *blanco*. Рід і число показують, що з чим, хоч слова й далеко."
+    },
+    {
+      "id": "hyperbaton-7",
+      "type": "choice",
+      "q": "«Del viejo puerto en las dormidas aguas tiembla la luna». Яке речення каже те саме звичайним порядком?",
+      "options": [
+        "La luna del viejo puerto duerme en las aguas.",
+        "Las aguas de la luna tiemblan en el viejo puerto.",
+        "La luna tiembla en las dormidas aguas del viejo puerto.",
+        "El viejo puerto tiembla en las aguas de la luna."
+      ],
+      "answer": 2,
+      "why": "Дієслово *tiembla* в однині, підмет без прийменника — *la luna*. *Del viejo puerto* поетично поставлено перед *aguas*, яких воно стосується: *las aguas del puerto*."
+    },
+    {
+      "id": "hyperbaton-8",
+      "type": "choice",
+      "q": "«Bien lo sabe Marta». Що це означає?",
+      "options": [
+        "Марта вміє робити це добре.",
+        "Марті це подобається.",
+        "Марта, мабуть, цього не знає.",
+        "Марта це чудово знає."
+      ],
+      "answer": 3,
+      "why": "*Bien*, винесене наперед, підсилює *lo sabe*: знає дуже добре. Про вміння сказали б *Marta sabe hacerlo bien*."
+    },
+    {
+      "id": "hyperbaton-9",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Grande fue su alegría al vernos.",
+        "Grande su fue alegría al vernos.",
+        "Ha su alegría sido grande al vernos.",
+        "Fue alegría grande la su al vernos."
+      ],
+      "answer": 0,
+      "why": "Книжний порядок: ознака, *ser*, підмет — *Grande fue su alegría*. *Su* не відривається від *alegría*, а *ha* — від *sido*: таких меж не переступає й книжна проза."
+    },
+    {
+      "id": "hyperbaton-10",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "A nadie no vi en la plaza.",
+        "A nadie vi en la plaza.",
+        "No a nadie vi en la plaza.",
+        "Vi a nadie en la plaza."
+      ],
+      "answer": 1,
+      "why": "Заперечне слово перед дієсловом уже заперечує, тому *no* зайве: *A nadie vi*. Якщо *nadie* позаду, *no* обов'язкове: *No vi a nadie*. Українське «нікого не бачив» підказує подвоєння."
+    },
+    {
+      "id": "hyperbaton-11",
+      "type": "choice",
+      "q": "___ fueron las dudas que tuvimos aquella noche.",
+      "options": [
+        "Mucha",
+        "Mucho",
+        "Muchas",
+        "Muchos"
+      ],
+      "answer": 2,
+      "why": "Підмет — *las dudas*, хоч він і після дієслова, тому *muchas*. *Mucho* було б прислівником, а не ознакою іменника."
+    },
+    {
+      "id": "hyperbaton-12",
+      "type": "choice",
+      "q": "«Rotas dejó el viento las banderas». Що сталося?",
+      "options": [
+        "Прапори зупинили вітер.",
+        "Хтось покинув подерті прапори на вітрі.",
+        "Вітер ущух, бо прапори подерлися.",
+        "Вітер подер прапори."
+      ],
+      "answer": 3,
+      "why": "*Dejó* — однина, отже, підмет — *el viento*; *rotas* узгоджується з *las banderas*. Звичайно: *El viento dejó rotas las banderas.*"
+    },
+    {
+      "id": "hyperbaton-13",
+      "type": "choice",
+      "q": "Tan cansados estábamos ___",
+      "options": [
+        "que nos dormimos en el autobús.",
+        "como nos dormimos en el autobús.",
+        "de dormirnos en el autobús.",
+        "cuanto nos dormimos en el autobús."
+      ],
+      "answer": 0,
+      "why": "Після *Tan* + прикметник читач чекає на наслідок із *que*: «такі втомлені, що заснули». *Como, de* і *cuanto* наслідку з *tan* не вводять."
+    },
+    {
+      "id": "hyperbaton-14",
+      "type": "choice",
+      "q": "«Gran error cometió el alcalde». Яке нейтральне речення має той самий зміст?",
+      "options": [
+        "Un gran alcalde cometió el error.",
+        "El alcalde cometió un gran error.",
+        "El alcalde descubrió un gran error.",
+        "El error lo cometió otro alcalde."
+      ],
+      "answer": 1,
+      "why": "Додаток *gran error* винесено для виділення, без займенника. У звичайному порядку він стоїть після дієслова й дістає артикль: *cometió un gran error*."
+    },
+    {
+      "id": "hyperbaton-15",
+      "type": "fill",
+      "q": "De poco ___ (servir) sus quejas: nadie las escuchó.",
+      "answer": [
+        "sirvieron"
+      ],
+      "hint": "(indefinido)",
+      "why": "Підмет — *sus quejas*, він стоїть після дієслова, але вимагає множини: *sirvieron*. Однина *sirvió* — типова помилка, коли підмета ще «не видно»."
+    },
+    {
+      "id": "hyperbaton-16",
+      "type": "fill",
+      "q": "Escasas ___ (ser) hoy las noticias sobre el accidente.",
+      "answer": [
+        "son"
+      ],
+      "hint": "(presente)",
+      "why": "Порядок книжний, а узгодження звичайне: *las noticias… son*."
+    },
+    {
+      "id": "hyperbaton-17",
+      "type": "fill",
+      "q": "Tan ___ (alto) eran las olas que no salió ningún barco.",
+      "answer": [
+        "altas"
+      ],
+      "why": "Прикметник після *tan* узгоджується з підметом *las olas*: *altas*. Звичайно: *Las olas eran tan altas que…*"
+    },
+    {
+      "id": "hyperbaton-18",
+      "type": "fill",
+      "q": "___ (largo) fueron aquellas noches de invierno.",
+      "answer": [
+        "Largas"
+      ],
+      "why": "Підмет — *aquellas noches*, жіночий рід, множина; прикметник спереду узгоджується так само, як і позаду: *largas*."
+    },
+    {
+      "id": "hyperbaton-19",
+      "type": "fill",
+      "q": "Esa historia ya ___ conocíamos todos.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(займенник)",
+      "why": "Відомий, означений додаток спереду повторює займенник: *esa historia… la*. Без нього речення звучало б незавершено."
+    },
+    {
+      "id": "hyperbaton-20",
+      "type": "fill",
+      "q": "Mucho ___ (crecer) los niños desde el verano pasado.",
+      "answer": [
+        "han crecido"
+      ],
+      "hint": "(pretérito perfecto)",
+      "why": "*Mucho* виділено на початку, підмет *los niños* — після дієслова. Він у множині: *han crecido*. *Haber* і participio стоять поруч."
+    },
+    {
+      "id": "hyperbaton-21",
+      "type": "fill",
+      "q": "Tanta fue la lluvia ___ se inundó el garaje.",
+      "answer": [
+        "que"
+      ],
+      "hint": "(сполучник)",
+      "why": "*Tanta… que* — «стільки, що»: *que* вводить наслідок. *Como* було б порівнянням."
+    },
+    {
+      "id": "hyperbaton-22",
+      "type": "order",
+      "words": [
+        "Sus",
+        "quejas",
+        "sirvieron",
+        "de",
+        "poco"
+      ],
+      "answer": [
+        "Sus quejas sirvieron de poco"
+      ],
+      "hint": "Звичайний порядок, від підмета: Його скарги мало чим помогли.",
+      "why": "Книжне *De poco sirvieron sus quejas* повертаємо до порядку «підмет — дієслово — решта»."
+    },
+    {
+      "id": "hyperbaton-23",
+      "type": "order",
+      "words": [
+        "La",
+        "torre",
+        "era",
+        "tan",
+        "alta",
+        "que",
+        "se",
+        "veía",
+        "desde",
+        "el",
+        "mar"
+      ],
+      "answer": [
+        "La torre era tan alta que se veía desde el mar",
+        "La torre era tan alta que desde el mar se veía"
+      ],
+      "hint": "Звичайний порядок, від підмета: Вежа була така висока, що її було видно з моря.",
+      "why": "*Tan* стоїть просто перед *alta*, а наслідок вводить *que*. Книжно було б *Tan alta era la torre que…*"
+    },
+    {
+      "id": "hyperbaton-24",
+      "type": "order",
+      "words": [
+        "Mi",
+        "sorpresa",
+        "fue",
+        "muy",
+        "grande"
+      ],
+      "answer": [
+        "Mi sorpresa fue muy grande"
+      ],
+      "hint": "Звичайний порядок, від підмета: Мій подив був дуже великий.",
+      "why": "Нейтральне речення починається з підмета. *Grande fue mi sorpresa* — його книжний варіант."
+    },
+    {
+      "id": "hyperbaton-25",
+      "type": "order",
+      "words": [
+        "Marta",
+        "lo",
+        "sabe",
+        "muy",
+        "bien"
+      ],
+      "answer": [
+        "Marta lo sabe muy bien"
+      ],
+      "hint": "Звичайний порядок, від підмета: Марта це дуже добре знає.",
+      "why": "Займенник *lo* завжди перед особовим дієсловом, *muy bien* — після нього. Книжно: *Bien lo sabe Marta.*"
+    },
+    {
+      "id": "hyperbaton-26",
+      "type": "order",
+      "words": [
+        "El",
+        "pescador",
+        "vivía",
+        "en",
+        "un",
+        "pueblo",
+        "de",
+        "la",
+        "costa"
+      ],
+      "answer": [
+        "El pescador vivía en un pueblo de la costa"
+      ],
+      "hint": "Рибалка (про нього вже йшлося, почніть з нього) жив у приморському селі.",
+      "why": "Відомий персонаж стоїть на початку: *El pescador*. Нового вводили б у кінці: *En un pueblo de la costa vivía un pescador.*"
+    }
+  ]
+}

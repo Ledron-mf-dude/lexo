@@ -1,0 +1,345 @@
+{
+  "questions": [
+    {
+      "id": "legal-contract-language-1",
+      "type": "choice",
+      "q": "El arrendatario ___ pagar la renta antes del día cinco; de lo contrario, se le cobrarán intereses.",
+      "options": [
+        "deberá",
+        "podrá",
+        "deberá que",
+        "queda obligado"
+      ],
+      "answer": 0,
+      "why": "Є покарання за несплату (*de lo contrario*), отже, це обов'язок: *deberá pagar*. *Podrá* дало б лише право, після *deber* немає *que*, а *queda obligado* потребує *a*."
+    },
+    {
+      "id": "legal-contract-language-2",
+      "type": "choice",
+      "q": "Пункт договору: «El arrendador no podrá entrar en la vivienda sin permiso del arrendatario». Що з нього випливає?",
+      "options": [
+        "Орендар мусить щоразу впускати власника.",
+        "Власник не має права зайти, якщо орендар не дозволив.",
+        "Орендар не може виходити без дозволу власника.",
+        "Власник, імовірно, не зможе прийти."
+      ],
+      "answer": 1,
+      "why": "*No podrá* в договорі — заборона, а не здогад «не зможе». *El arrendador* — той, хто здає житло, *el arrendatario* — той, хто винаймає."
+    },
+    {
+      "id": "legal-contract-language-3",
+      "type": "choice",
+      "q": "«En caso de avería, el arrendatario avisará al arrendador y, en su defecto, al administrador». Кому дзвонити, якщо власника немає на місці?",
+      "options": [
+        "Нікому, треба чекати.",
+        "Майстрові, який відповідає за дефект.",
+        "Управителеві.",
+        "Іншому орендареві."
+      ],
+      "answer": 2,
+      "why": "*En su defecto* — «а за його відсутності»: немає *el arrendador* — дзвонимо *al administrador*. З дефектом чи поломкою цей вислів не пов'язаний."
+    },
+    {
+      "id": "legal-contract-language-4",
+      "type": "choice",
+      "q": "«El cliente abonará la cuota y, en su caso, los gastos de envío». Коли клієнт платить за доставку?",
+      "options": [
+        "Завжди, разом із внеском.",
+        "Ніколи.",
+        "Лише коли сам цього захоче.",
+        "Лише якщо такі витрати є."
+      ],
+      "answer": 3,
+      "why": "*En su caso* — «якщо таке є»: немає доставки — немає й витрат. Тут це не «у Вашому випадку» і не вибір клієнта, бо *abonará* — припис."
+    },
+    {
+      "id": "legal-contract-language-5",
+      "type": "choice",
+      "q": "«Las partes dan por resuelto el contrato con fecha 30 de junio». Що сталося з договором?",
+      "options": [
+        "Його розірвано.",
+        "Його продовжено.",
+        "Суперечку щодо нього вирішено, і він діє далі.",
+        "Його щойно підписали."
+      ],
+      "answer": 0,
+      "why": "*Resolver un contrato* — розірвати його, *dar por resuelto* — вважати розірваним. «Вирішити» — це *resolver un problema*."
+    },
+    {
+      "id": "legal-contract-language-6",
+      "type": "choice",
+      "q": "«Salvo pacto en contrario, las reparaciones serán por cuenta del arrendador». Сторони більше нічого про ремонт не писали. Хто платить?",
+      "options": [
+        "Той, хто винаймає житло.",
+        "Власник, який здає житло.",
+        "Обоє порівну.",
+        "Ніхто: домовленості немає."
+      ],
+      "answer": 1,
+      "why": "*Salvo pacto en contrario* — «якщо не домовлено інакше». Іншої домовленості немає, тож діє загальне правило: *por cuenta del arrendador*, коштом власника."
+    },
+    {
+      "id": "legal-contract-language-7",
+      "type": "choice",
+      "q": "El inquilino deberá avisar con treinta días de antelación, so pena ___ perder la fianza.",
+      "options": [
+        "a",
+        "que",
+        "de",
+        "por"
+      ],
+      "answer": 2,
+      "why": "Сталий вислів — *so pena de* + інфінітив або іменник: «інакше втратить заставу». Інші слова цю формулу ламають."
+    },
+    {
+      "id": "legal-contract-language-8",
+      "type": "choice",
+      "q": "En caso de que el cliente ___ el contrato, la empresa podrá cobrar una penalización (штраф).",
+      "options": [
+        "incumple",
+        "incumplirá",
+        "incumpliría",
+        "incumpla"
+      ],
+      "answer": 3,
+      "why": "Після *en caso de que* — subjuntivo: *incumpla*. Indicativo *incumple* стояло б після *si*: *Si el cliente incumple…*"
+    },
+    {
+      "id": "legal-contract-language-9",
+      "type": "choice",
+      "q": "La empresa hace constar ___ ha recibido toda la documentación.",
+      "options": [
+        "que",
+        "de que",
+        "a que",
+        "en que"
+      ],
+      "answer": 0,
+      "why": "*Hacer constar* має прямий додаток: *hace constar algo* → *hace constar que*. Прийменник *de* тут зайвий, так само як у *decir que*."
+    },
+    {
+      "id": "legal-contract-language-10",
+      "type": "choice",
+      "q": "El cliente podrá reclamar, sin perjuicio ___ dispuesto en la cláusula sexta.",
+      "options": [
+        "lo",
+        "de lo",
+        "que lo",
+        "a lo"
+      ],
+      "answer": 1,
+      "why": "*Sin perjuicio* завжди має *de*, а *lo dispuesto* — «те, що встановлено»: *sin perjuicio de lo dispuesto*. Без *de* вислів обірвано."
+    },
+    {
+      "id": "legal-contract-language-11",
+      "type": "choice",
+      "q": "«El arrendador que, transcurrido un mes desde la entrega de las llaves, no hubiere devuelto la fianza deberá abonar al arrendatario, salvo que existan daños, el interés correspondiente». Хто кому мусить заплатити?",
+      "options": [
+        "Орендар — власникові.",
+        "Орендар — банкові.",
+        "Власник — орендареві.",
+        "Кожен платить сам за себе."
+      ],
+      "answer": 2,
+      "why": "Підмет — *el arrendador* (власник), головне дієслово — *deberá abonar*, а отримувач — *al arrendatario*. Усе між комами лише уточнює умову."
+    },
+    {
+      "id": "legal-contract-language-12",
+      "type": "choice",
+      "q": "«El arrendador que no hubiere devuelto la fianza en un mes deberá abonar intereses, salvo que existan daños en la vivienda». Коли власник не платить відсотків?",
+      "options": [
+        "Коли минув місяць.",
+        "Коли орендар повернув ключі.",
+        "Коли він забув про заставу.",
+        "Коли в житлі є пошкодження."
+      ],
+      "answer": 3,
+      "why": "*Salvo que existan daños* — виняток: «хіба що є пошкодження». Сплив місяця, навпаки, і створює обов'язок платити."
+    },
+    {
+      "id": "legal-contract-language-13",
+      "type": "choice",
+      "q": "«Las cláusulas contrarias a la ley se tendrán por no puestas». Що буде з таким пунктом?",
+      "options": [
+        "Його вважатимуть неіснуючим.",
+        "Його впишуть пізніше.",
+        "Він діятиме, доки сторони не проти.",
+        "Його вважатимуть найважливішим."
+      ],
+      "answer": 0,
+      "why": "*Tener por no puesto* — вважати ненаписаним: пункт не діє. *Puestas* узгоджується з *las cláusulas*."
+    },
+    {
+      "id": "legal-contract-language-14",
+      "type": "choice",
+      "q": "«La parte incumplidora indemnizará a la otra por los daños y perjuicios causados». Una empresa entregó todo a tiempo, pero su cliente no pagó. ¿Quién indemniza?",
+      "options": [
+        "La empresa al cliente.",
+        "El cliente a la empresa.",
+        "Los dos a la vez.",
+        "Ninguno de los dos."
+      ],
+      "answer": 1,
+      "why": "*La parte incumplidora* — сторона, що порушила договір. Не заплатив *el cliente*, отже, він і відшкодовує збитки (*daños y perjuicios*)."
+    },
+    {
+      "id": "legal-contract-language-15",
+      "type": "choice",
+      "q": "«El contrato se prorrogará por un año si ninguna de las partes comunica lo contrario con dos meses de antelación». Договір діє до 31 грудня, усі мовчать. Що буде?",
+      "options": [
+        "Він закінчиться 31 грудня.",
+        "Він закінчиться 31 жовтня.",
+        "Він діятиме ще рік.",
+        "Його треба підписати знову."
+      ],
+      "answer": 2,
+      "why": "*Prorrogarse* — продовжуватися. Умова — *si ninguna de las partes comunica lo contrario*: ніхто не заперечив, тож договір діє ще рік."
+    },
+    {
+      "id": "legal-contract-language-16",
+      "type": "choice",
+      "q": "«El prestador podrá modificar el horario, previo aviso al cliente con 48 horas de antelación». Що це означає?",
+      "options": [
+        "Клієнт може змінити розклад за дві доби.",
+        "Виконавець мусить міняти розклад кожні дві доби.",
+        "Клієнт має попередити виконавця.",
+        "Виконавець має право змінити розклад, якщо попередить заздалегідь."
+      ],
+      "answer": 3,
+      "why": "*Podrá* — право, а не обов'язок; *previo aviso* — «після попередження», і це умова. *El prestador* — той, хто надає послугу."
+    },
+    {
+      "id": "legal-contract-language-17",
+      "type": "fill",
+      "q": "Con arreglo ___ la cláusula tercera, la renta se actualizará cada año.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Згідно з» — *con arreglo a*. Пастка — повторити *con* за українським «з»."
+    },
+    {
+      "id": "legal-contract-language-18",
+      "type": "fill",
+      "q": "El arrendatario queda obligado ___ devolver las llaves el último día.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Obligado* керує прийменником *a*: *queda obligado a devolver*. Українською «зобов'язаний повернути» прийменника немає, тому його легко пропустити."
+    },
+    {
+      "id": "legal-contract-language-19",
+      "type": "fill",
+      "q": "Las pequeñas reparaciones correrán ___ cargo del arrendatario.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Correr a cargo de* — оплачуватися кимось. Тут дрібний ремонт оплачує орендар."
+    },
+    {
+      "id": "legal-contract-language-20",
+      "type": "fill",
+      "q": "La empresa dio por ___ (resolver) la relación laboral en enero.",
+      "answer": [
+        "resuelta"
+      ],
+      "why": "У *dar por* + participio форма узгоджується з додатком: *la relación* → *resuelta*. Participio від *resolver* неправильне; тут це «розірвані» трудові відносини."
+    },
+    {
+      "id": "legal-contract-language-21",
+      "type": "fill",
+      "q": "En caso de que el arrendador ___ (vender) la vivienda, deberá comunicarlo por escrito.",
+      "answer": [
+        "venda",
+        "vendiera",
+        "vendiese"
+      ],
+      "why": "*En caso de que* вимагає subjuntivo. Поруч із *deberá* звичайне *venda*; *vendiera* й *vendiese* зробили б продаж менш імовірним."
+    },
+    {
+      "id": "legal-contract-language-22",
+      "type": "fill",
+      "q": "Las partes acuerdan ___ (prorrogar) el contrato seis meses más.",
+      "answer": [
+        "prorrogar"
+      ],
+      "why": "Підмет той самий, тому після *acuerdan* — інфінітив, і без прийменника: *acuerdan prorrogar*. *Acuerdan de* — помилка."
+    },
+    {
+      "id": "legal-contract-language-23",
+      "type": "fill",
+      "q": "El prestador se compromete ___ entregar el trabajo en un plazo de diez días.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Comprometerse a* + інфінітив — «зобов'язатися». Той самий прийменник, що в *obligarse a*."
+    },
+    {
+      "id": "legal-contract-language-24",
+      "type": "order",
+      "words": [
+        "Las",
+        "partes",
+        "acuerdan",
+        "prorrogar",
+        "el",
+        "contrato",
+        "un",
+        "año"
+      ],
+      "answer": [
+        "Las partes acuerdan prorrogar el contrato un año",
+        "Las partes acuerdan prorrogar un año el contrato"
+      ],
+      "hint": "Сторони домовляються продовжити договір на рік.",
+      "why": "Після *acuerdan* — інфінітив без прийменника. Строк *un año* може стояти після додатка або перед ним."
+    },
+    {
+      "id": "legal-contract-language-25",
+      "type": "order",
+      "words": [
+        "El",
+        "cliente",
+        "no",
+        "podrá",
+        "ceder",
+        "el",
+        "contrato",
+        "a",
+        "terceros"
+      ],
+      "answer": [
+        "El cliente no podrá ceder el contrato a terceros",
+        "El cliente no podrá ceder a terceros el contrato",
+        "No podrá el cliente ceder el contrato a terceros",
+        "No podrá el cliente ceder a terceros el contrato"
+      ],
+      "hint": "Клієнт не має права передати договір третім особам.",
+      "why": "*No podrá* + інфінітив — заборона. *Terceros* («треті особи») у цій формулі без артикля."
+    },
+    {
+      "id": "legal-contract-language-26",
+      "type": "order",
+      "words": [
+        "El",
+        "arrendatario",
+        "queda",
+        "obligado",
+        "a",
+        "pagar",
+        "la",
+        "renta"
+      ],
+      "answer": [
+        "El arrendatario queda obligado a pagar la renta",
+        "Queda obligado el arrendatario a pagar la renta",
+        "Queda el arrendatario obligado a pagar la renta"
+      ],
+      "hint": "Орендар зобов'язаний платити оренду.",
+      "why": "*Quedar obligado a* + інфінітив — офіційний обов'язок. Прийменник *a* стоїть прямо перед інфінітивом."
+    }
+  ]
+}

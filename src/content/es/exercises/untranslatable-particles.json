@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "untranslatable-particles-1",
+      "type": "choice",
+      "q": "—¿Te gustó el concierto? —¡___! Hacía años que no oía nada tan bueno.",
+      "options": [
+        "Ya lo creo",
+        "Ya será menos",
+        "Ya quisiera yo",
+        "Más te vale"
+      ],
+      "answer": 0,
+      "why": "Гаряча згода, «ще б пак» — *¡ya lo creo!* *Ya será menos* звинувачує в перебільшенні, *ya quisiera yo* — заздрість, а *más te vale* — погроза; далі ж ідуть слова захвату."
+    },
+    {
+      "id": "untranslatable-particles-2",
+      "type": "choice",
+      "q": "—¡En la fiesta había diez mil personas! —___. En esa sala no caben ni doscientas.",
+      "options": [
+        "Ya lo creo",
+        "Ya será menos",
+        "Y tanto",
+        "Ya quisiera yo"
+      ],
+      "answer": 1,
+      "why": "Мовець не вірить числу: «та не перебільшуй» — *ya será menos*. *Ya lo creo* і *y tanto* — це згода, а далі він доводить протилежне."
+    },
+    {
+      "id": "untranslatable-particles-3",
+      "type": "choice",
+      "q": "—Marta trabaja solo cuatro días a la semana y gana más que nosotros. —¡___! Yo trabajo seis.",
+      "options": [
+        "Que no se diga",
+        "Sin ir más lejos",
+        "Ya quisiera yo",
+        "Ahora mismo"
+      ],
+      "answer": 2,
+      "why": "«Якби ж то й мені так» — *¡ya quisiera yo!* *Que no se diga* закликає показати себе, *sin ir más lejos* наводить приклад, *ahora mismo* — «зараз же»."
+    },
+    {
+      "id": "untranslatable-particles-4",
+      "type": "choice",
+      "q": "¿A que no ___ quién ha llamado? Te doy tres intentos.",
+      "options": [
+        "sepas",
+        "supieras",
+        "saber",
+        "sabes"
+      ],
+      "answer": 3,
+      "why": "*¿A que…?* — «закладаюся, що», тому indicativo: *sabes*. Subjuntivo (*sepas, supieras*) після цієї рамки не буває."
+    },
+    {
+      "id": "untranslatable-particles-5",
+      "type": "choice",
+      "q": "Fue a trabajar con fiebre y ___. ¡Qué cabezota!",
+      "options": [
+        "todo",
+        "toda",
+        "todos",
+        "tanto"
+      ],
+      "answer": 0,
+      "why": "«Навіть із гарячкою» — *con fiebre y todo*. Вислів незмінний: *toda* чи *todos* з іменником не узгоджують, а *y tanto* — окрема репліка згоди."
+    },
+    {
+      "id": "untranslatable-particles-6",
+      "type": "choice",
+      "q": "«El abuelo se presentó en la playa con corbata y todo». Що дивує мовця?",
+      "options": [
+        "Дідусь приніс усі свої речі.",
+        "Дідусь прийшов аж у краватці.",
+        "Прийшла вся родина.",
+        "Дідусь забув краватку."
+      ],
+      "answer": 1,
+      "why": "*Y todo* підкреслює неочікувану деталь: «аж, навіть». Це не «і все»: про решту речей чи людей тут не йдеться."
+    },
+    {
+      "id": "untranslatable-particles-7",
+      "type": "choice",
+      "q": "—Este barrio es muy caro. —¡Y ___ caro! Pagamos medio sueldo de alquiler.",
+      "options": [
+        "tanto",
+        "todo",
+        "tan",
+        "mismo"
+      ],
+      "answer": 2,
+      "why": "Підхоплюємо чужий прикметник: *¡y tan caro!* — «ще й який!». *Tanto* стоїть без прикметника: *¡Y tanto!*"
+    },
+    {
+      "id": "untranslatable-particles-8",
+      "type": "choice",
+      "q": "No llores, mujer, que no es para ___. Solo es un examen.",
+      "options": [
+        "tan",
+        "tanta",
+        "tantos",
+        "tanto"
+      ],
+      "answer": 3,
+      "why": "«Не варто так перейматися» — *no es para tanto*. *Tan* потребує прикметника після себе, а рід і число тут ні з чим узгоджувати."
+    },
+    {
+      "id": "untranslatable-particles-9",
+      "type": "choice",
+      "q": "«Dices que no te gusta el dulce, pero bien que te comes mis bombones». Що мовець має на увазі?",
+      "options": [
+        "Ти їси їх залюбки, хоч кажеш інше.",
+        "Добре, що ти їх їси.",
+        "Ти їси їх дуже охайно.",
+        "Їж, будь ласка, ще."
+      ],
+      "answer": 0,
+      "why": "*Bien que* ловить на суперечності: слова одні, а вчинки інші. Радість («добре, що») — це *me alegro de que* або *menos mal que*, а тут *pero* вводить докір."
+    },
+    {
+      "id": "untranslatable-particles-10",
+      "type": "choice",
+      "q": "«Ya podías haber avisado», dice Ana al abrir la puerta. Що вона хоче сказати?",
+      "options": [
+        "Дякую, що попередив.",
+        "Ти мав попередити, але не попередив.",
+        "Тепер ти можеш попередити.",
+        "Ти вже попередив."
+      ],
+      "answer": 1,
+      "why": "*Ya podías haber* + participio — докір за незроблене: «міг би й попередити». *Ya* тут не «вже», а *podías* не означає, що дія сталася."
+    },
+    {
+      "id": "untranslatable-particles-11",
+      "type": "choice",
+      "q": "Más vale que ___ ya, porque hay atasco en la autopista.",
+      "options": [
+        "salimos",
+        "saldremos",
+        "salgamos",
+        "salir"
+      ],
+      "answer": 2,
+      "why": "*Más vale que* + subjuntivo: *salgamos*. Інфінітив можливий лише без *que*: *más vale salir ya*. Indicativo після цієї поради не ставлять."
+    },
+    {
+      "id": "untranslatable-particles-12",
+      "type": "choice",
+      "q": "Llevas aquí diez años y aún te pierdes. Cualquiera ___ que es tu primer día.",
+      "options": [
+        "diga",
+        "digan",
+        "diciendo",
+        "diría"
+      ],
+      "answer": 3,
+      "why": "«Можна подумати, що» — *cualquiera diría que*, condicional: таке враження, хоч насправді це не так. *Diga* — калька з «хто завгодно скаже»; самостійним присудком тут воно не буває."
+    },
+    {
+      "id": "untranslatable-particles-13",
+      "type": "choice",
+      "q": "Працівники грають на телефонах. Раптом один шепоче: «¡Que viene el jefe!» Що він робить?",
+      "options": [
+        "Попереджає, що йде шеф.",
+        "Просить покликати шефа.",
+        "Бажає, щоб шеф прийшов.",
+        "Питає, чи прийде шеф."
+      ],
+      "answer": 0,
+      "why": "*¡Que* + indicativo*!* — попередження: «обережно, йде!». Для бажання був би subjuntivo: *¡Que venga el jefe!*"
+    },
+    {
+      "id": "untranslatable-particles-14",
+      "type": "choice",
+      "q": "«Se pasaron la tarde habla que te habla». Що вони робили?",
+      "options": [
+        "Мовчали весь вечір.",
+        "Говорили без упину.",
+        "Сперечалися, кому говорити.",
+        "Обіцяли поговорити."
+      ],
+      "answer": 1,
+      "why": "Повтор дієслова з *que te* показує дію без перерви: *habla que te habla*, *corre que te corre*. *Te* тут не означає «тобі»."
+    },
+    {
+      "id": "untranslatable-particles-15",
+      "type": "choice",
+      "q": "«¡Cualquiera entiende a este hombre!», suspira Pablo después de tres intentos. Що він думає?",
+      "options": [
+        "Його зрозуміє будь-хто.",
+        "Його легко зрозуміти з третього разу.",
+        "Його ніхто не зрозуміє.",
+        "Його розуміє лише Пабло."
+      ],
+      "answer": 2,
+      "why": "Вигук *¡cualquiera entiende…!* іронічний: «та хто ж його зрозуміє!». Три марні спроби й зітхання спростовують буквальне «будь-хто»."
+    },
+    {
+      "id": "untranslatable-particles-16",
+      "type": "fill",
+      "q": "Necesito el informe ahora ___, no esta tarde.",
+      "answer": [
+        "mismo"
+      ],
+      "hint": "(«же»)",
+      "why": "«Зараз же» — *ahora mismo*. Після прислівника *mismo* незмінне, хоч би хто говорив."
+    },
+    {
+      "id": "untranslatable-particles-17",
+      "type": "fill",
+      "q": "Muchos jóvenes se van fuera; sin ir más ___, mi hermano vive en Dublín.",
+      "answer": [
+        "lejos"
+      ],
+      "why": "«Далеко не треба ходити» — *sin ir más lejos*: наводимо приклад із власного життя."
+    },
+    {
+      "id": "untranslatable-particles-18",
+      "type": "fill",
+      "q": "Más vale que te ___ (callar) si no quieres problemas.",
+      "answer": [
+        "calles"
+      ],
+      "why": "Після *más vale que* — subjuntivo: *calles*. Українське «краще мовчи» — наказ, тому й хочеться сказати *callas* чи *calla*."
+    },
+    {
+      "id": "untranslatable-particles-19",
+      "type": "fill",
+      "q": "—¡Qué calor hace hoy! —¡Y ___! Estamos a cuarenta grados.",
+      "answer": [
+        "tanto"
+      ],
+      "hint": "(«ще й як!»)",
+      "why": "Згода без прикметника — *¡y tanto!*, «ще й як!». *Tan* потребувало б прикметника: *¡y tan caro!*"
+    },
+    {
+      "id": "untranslatable-particles-20",
+      "type": "fill",
+      "q": "Bien ___ (poder) ser él: tiene la misma voz.",
+      "answer": [
+        "podría"
+      ],
+      "hint": "(condicional)",
+      "why": "*Bien podría ser él* — «цілком може бути, що це він». *Bien* тут не «добре», а «цілком»."
+    },
+    {
+      "id": "untranslatable-particles-21",
+      "type": "fill",
+      "q": "Ya podías haber ___ (avisar): hemos cenado sin ti.",
+      "answer": [
+        "avisado"
+      ],
+      "why": "Докір за незроблене: *ya podías haber* + participio — *avisado*. Дослівно «міг би й попередити»."
+    },
+    {
+      "id": "untranslatable-particles-22",
+      "type": "fill",
+      "q": "¡Ya ___ creo que me acuerdo! Fue el mejor verano de mi vida.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник)",
+      "why": "«Ще й як пам'ятаю» — *¡ya lo creo que…!* Займенник *lo* стоїть перед *creo* і лишається, навіть коли далі йде *que*."
+    },
+    {
+      "id": "untranslatable-particles-23",
+      "type": "order",
+      "words": [
+        "A",
+        "que",
+        "no",
+        "adivinas",
+        "quién",
+        "ha",
+        "venido"
+      ],
+      "answer": [
+        "A que no adivinas quién ha venido",
+        "Quién ha venido a que no adivinas"
+      ],
+      "hint": "А вгадай, хто прийшов! (= закладаюся, не вгадаєш)",
+      "why": "*¿A que no…?* + indicativo *adivinas* — виклик. Без *que* це був би звичайний прийменник."
+    },
+    {
+      "id": "untranslatable-particles-24",
+      "type": "order",
+      "words": [
+        "Más",
+        "vale",
+        "llegar",
+        "tarde",
+        "que",
+        "no",
+        "llegar"
+      ],
+      "answer": [
+        "Más vale llegar tarde que no llegar"
+      ],
+      "hint": "Краще прийти пізно, ніж не прийти.",
+      "why": "*Más vale* + інфінітив… *que* + інфінітив: порівнюємо дві можливості без названої особи."
+    },
+    {
+      "id": "untranslatable-particles-25",
+      "type": "order",
+      "words": [
+        "Vino",
+        "a",
+        "trabajar",
+        "enfermo",
+        "y",
+        "todo"
+      ],
+      "answer": [
+        "Vino a trabajar enfermo y todo",
+        "Vino enfermo y todo a trabajar",
+        "Enfermo y todo vino a trabajar"
+      ],
+      "hint": "Він прийшов на роботу навіть хворий.",
+      "why": "*Y todo* стоїть одразу після слова, яке підкреслює: *enfermo y todo* — «навіть хворий»."
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "rhetorical-questions-1",
+      "type": "choice",
+      "q": "Сестра питає: «¿Por qué no me avisaste?» Брат відповідає: «¿Cómo iba a avisarte, si no tengo tu número nuevo?» Що він насправді каже?",
+      "options": [
+        "Я не мав як тебе попередити.",
+        "Порадь, як краще тебе попередити.",
+        "Я скоро тебе попереджу.",
+        "Я тебе попередив, але іншим способом."
+      ],
+      "answer": 0,
+      "why": "*¿Cómo iba a…?* без *no* заперечує: «я не міг». Брат не питає про спосіб, а виправдовується. *Iba a* тут не майбутнє, а «звідки ж мені було»."
+    },
+    {
+      "id": "rhetorical-questions-2",
+      "type": "choice",
+      "q": "«¿Quién iba a pensar que ganaría Lucía?» Яке речення каже те саме?",
+      "options": [
+        "Todos pensaban que ganaría Lucía.",
+        "Nadie pensaba que ganaría Lucía.",
+        "Alguien sabía que ganaría Lucía.",
+        "Lucía no ganó."
+      ],
+      "answer": 1,
+      "why": "Риторичне питання без *no* стверджує протилежне: *quién* = *nadie*. Сама перемога сталася, здивувала лише вона, тому *Lucía no ganó* не підходить."
+    },
+    {
+      "id": "rhetorical-questions-3",
+      "type": "choice",
+      "q": "—¡Has venido! —¿Cómo no iba a venir a tu boda? Що означає ця відповідь?",
+      "options": [
+        "Я не знав, як сюди дістатися.",
+        "Я не збирався приходити.",
+        "Звичайно, я прийшов: інакше бути не могло.",
+        "Я ще думаю, чи приходити."
+      ],
+      "answer": 2,
+      "why": "Питання з *no* стверджує: *¿Cómo no iba a venir?* = *Claro que he venido*. Дослівне «як не збирався» — пастка, адже гість уже тут."
+    },
+    {
+      "id": "rhetorical-questions-4",
+      "type": "choice",
+      "q": "¿Acaso no te lo ___ ayer? Dos veces, además.",
+      "options": [
+        "dijera",
+        "diga",
+        "haya dicho",
+        "dije"
+      ],
+      "answer": 3,
+      "why": "У питанні *acaso* означає «хіба» і стоїть з indicativo; з *ayer* — *dije*. Subjuntivo (*diga, haya dicho, dijera*) пасує до *acaso* «можливо» у твердженні, а тут питання."
+    },
+    {
+      "id": "rhetorical-questions-5",
+      "type": "choice",
+      "q": "—¿Por qué me contestas así? —¿Quién ha dicho ___? Yo solo estaba mirando por la ventana.",
+      "options": [
+        "nada",
+        "no nada",
+        "a nada",
+        "nadie"
+      ],
+      "answer": 0,
+      "why": "«Та хто що казав?» — *¿Quién ha dicho nada?* Питання вже заперечує, тому *nada* стоїть без *no*. *Nadie* — «ніхто», а сказати можна щось, а не когось."
+    },
+    {
+      "id": "rhetorical-questions-6",
+      "type": "choice",
+      "q": "¿De qué sirve que ___ si nadie te escucha?",
+      "options": [
+        "protestas",
+        "protestes",
+        "protestar",
+        "protestarás"
+      ],
+      "answer": 1,
+      "why": "Після *¿de qué sirve que…?* — subjuntivo: *protestes*. Інфінітив можливий лише без *que*: *¿De qué sirve protestar?* Indicativo (*protestas, protestarás*) — калька з українського «що ти протестуєш»."
+    },
+    {
+      "id": "rhetorical-questions-7",
+      "type": "choice",
+      "q": "El concierto era al aire libre y se ha cancelado. ¿Qué culpa tengo yo de que ___?",
+      "options": [
+        "lloviendo",
+        "llover",
+        "llueva",
+        "lloverá"
+      ],
+      "answer": 2,
+      "why": "*¿Qué culpa tengo yo de que…?* вимагає subjuntivo: *llueva*, хоч дощ справді йде. Futuro *lloverá* говорило б про майбутнє, а концерт уже скасовано; інфінітив і gerundio після *que* не стоять."
+    },
+    {
+      "id": "rhetorical-questions-8",
+      "type": "choice",
+      "q": "¿___ viene esa cara? ¿Ha pasado algo en el trabajo?",
+      "options": [
+        "En qué",
+        "Con qué",
+        "Para qué",
+        "A qué"
+      ],
+      "answer": 3,
+      "why": "«Чого така міна?» — стала рамка *¿a qué viene…?*. Інші прийменники з *venir* у цьому значенні не вживають: *en qué viene* питало б про транспорт, а обличчя нічим не їде."
+    },
+    {
+      "id": "rhetorical-questions-9",
+      "type": "choice",
+      "q": "—El vecino del quinto se ha enfadado contigo. —¿Y a mí qué? Як ставиться до цього мовець?",
+      "options": [
+        "Йому байдуже.",
+        "Він переживає.",
+        "Він не почув і перепитує.",
+        "Він хоче вибачитися."
+      ],
+      "answer": 0,
+      "why": "*¿Y a mí qué?* — «а мені що до того?», байдужість, ще й грубувата. *Qué* тут не перепитування: почуте цілком зрозуміле."
+    },
+    {
+      "id": "rhetorical-questions-10",
+      "type": "choice",
+      "q": "«¿Para qué iba a ir a la reunión? Ya estaba todo decidido», explica Marta. Що сталося?",
+      "options": [
+        "Марта пішла й шкодує про це.",
+        "Марта не пішла, бо не бачила сенсу.",
+        "Марта піде на збори завтра.",
+        "Марта питає, про що будуть збори."
+      ],
+      "answer": 1,
+      "why": "*¿Para qué iba a ir?* = «навіщо було йти?»: дії не було. Якби Марта пішла й пошкодувала, вона сказала б *¿Para qué fui?*"
+    },
+    {
+      "id": "rhetorical-questions-11",
+      "type": "choice",
+      "q": "«¿Para qué fui a la reunión? Ya estaba todo decidido», se queja Pablo. Що сталося?",
+      "options": [
+        "Пабло не пішов на збори.",
+        "Пабло ще вирішує, чи йти.",
+        "Пабло пішов, але марно.",
+        "Пабло сам усе вирішив на зборах."
+      ],
+      "answer": 2,
+      "why": "*Fui* — indefinido: він там був і тепер шкодує. Про дію, від якої відмовився, він сказав би *¿Para qué iba a ir?*"
+    },
+    {
+      "id": "rhetorical-questions-12",
+      "type": "choice",
+      "q": "La profesora mira la lista: «Ana y Pablo ya han hablado. ¿Quién no ha dicho nada todavía?» Чого вона хоче?",
+      "options": [
+        "Сказати, що ніхто нічого не казав.",
+        "Попросити всіх мовчати.",
+        "Довести, що говорили всі.",
+        "Дізнатися, хто ще не висловився."
+      ],
+      "answer": 3,
+      "why": "З *no* це справжнє питання: хто саме досі мовчав. Риторичне «та хто що казав?» — без *no*: *¿Quién ha dicho nada?* До того ж відомо, що Ана й Пабло говорили."
+    },
+    {
+      "id": "rhetorical-questions-13",
+      "type": "choice",
+      "q": "«Acaso tenga razón el abuelo; habría que comprobarlo». Що означає тут acaso?",
+      "options": [
+        "можливо",
+        "хіба",
+        "ніколи",
+        "звичайно"
+      ],
+      "answer": 0,
+      "why": "Це твердження, а не питання, і далі subjuntivo *tenga*: *acaso* = *quizás*, «можливо». «Хіба» воно означає лише в питанні з indicativo: *¿Acaso tiene razón?*"
+    },
+    {
+      "id": "rhetorical-questions-14",
+      "type": "choice",
+      "q": "У колонці написано: «¿Hace falta otra ley? No: hace falta cumplir la que ya tenemos». Яка думка автора?",
+      "options": [
+        "Новий закон потрібен негайно.",
+        "Новий закон не потрібен.",
+        "Автор не має думки й питає читачів.",
+        "Чинний закон треба скасувати."
+      ],
+      "answer": 1,
+      "why": "Автор ставить питання за читача й одразу відповідає: *No*. Далі він пояснює: досить виконувати той закон, що є. Це хід у суперечці, а не прохання про відповідь."
+    },
+    {
+      "id": "rhetorical-questions-15",
+      "type": "fill",
+      "q": "¿Es ___ no me oyes? Te he llamado tres veces.",
+      "answer": [
+        "que"
+      ],
+      "why": "Розмовне «ти що, не чуєш?» — *¿es que no…?* Без *que* рамка не працює; книжніший відповідник — *¿acaso no me oyes?*"
+    },
+    {
+      "id": "rhetorical-questions-16",
+      "type": "fill",
+      "q": "¿De ___ sirve quejarse ahora, si ya está todo hecho?",
+      "answer": [
+        "qué"
+      ],
+      "why": "«Яка користь?» — *¿de qué sirve?* Прийменник *de* стоїть перед *qué*, а між *sirve* та інфінітивом його вже немає."
+    },
+    {
+      "id": "rhetorical-questions-17",
+      "type": "fill",
+      "q": "¿Qué más da que lo ___ (saber) los vecinos? No es ningún secreto.",
+      "answer": [
+        "sepan"
+      ],
+      "why": "Після *¿qué más da que…?* — subjuntivo: *sepan*. Indicativo можливий із *si*: *¿Qué más da si lo saben?*"
+    },
+    {
+      "id": "rhetorical-questions-18",
+      "type": "fill",
+      "q": "¿Quién ___ a imaginar hace diez años que acabaríamos viviendo aquí?",
+      "answer": [
+        "iba"
+      ],
+      "hint": "(ir)",
+      "why": "«Хто б міг уявити» — *¿quién iba a…?*: imperfecto від *ir* + *a* + інфінітив. Зміст: *nadie lo imaginaba*."
+    },
+    {
+      "id": "rhetorical-questions-19",
+      "type": "fill",
+      "q": "¿Acaso ___ (ser, yo) tu criado? Hazlo tú mismo.",
+      "answer": [
+        "soy"
+      ],
+      "why": "*Acaso* «хіба» в питанні — з indicativo: *soy*. *Sea* годилося б лише до «можливо» у твердженні."
+    },
+    {
+      "id": "rhetorical-questions-20",
+      "type": "fill",
+      "q": "¿Quién sino ___ podía ayudarme? Eres mi mejor amiga.",
+      "answer": [
+        "tú"
+      ],
+      "hint": "(ти)",
+      "why": "Після *sino* тут підмет дієслова *podía*, тому *tú*, а не *ti*. Зміст: ніхто, крім тебе, не міг."
+    },
+    {
+      "id": "rhetorical-questions-21",
+      "type": "fill",
+      "q": "No me eches la culpa. ¿Qué culpa tengo yo ___ que el tren llegue tarde?",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Tener la culpa de algo*, тож і перед *que* лишається *de*: *¿Qué culpa tengo yo de que llegue tarde?* Тут це не зайве *de*, а керування іменника."
+    },
+    {
+      "id": "rhetorical-questions-22",
+      "type": "order",
+      "words": [
+        "Para",
+        "qué",
+        "voy",
+        "a",
+        "discutir",
+        "contigo"
+      ],
+      "answer": [
+        "Para qué voy a discutir contigo",
+        "Contigo para qué voy a discutir"
+      ],
+      "hint": "Навіщо мені з тобою сперечатися? (= не буду)",
+      "why": "*¿Para qué voy a…?* + інфінітив: мовець не бачить сенсу. Прийменник *a* між *voy* та інфінітивом обов'язковий."
+    },
+    {
+      "id": "rhetorical-questions-23",
+      "type": "order",
+      "words": [
+        "Cuándo",
+        "te",
+        "he",
+        "pedido",
+        "yo",
+        "nada"
+      ],
+      "answer": [
+        "Cuándo te he pedido yo nada",
+        "Cuándo te he pedido nada yo",
+        "Yo cuándo te he pedido nada"
+      ],
+      "hint": "Коли це я в тебе щось просив? (= ніколи)",
+      "why": "Українському «щось» відповідає *nada* без *no*: питання саме вже заперечує. *Yo* після дієслова підсилює докір."
+    },
+    {
+      "id": "rhetorical-questions-24",
+      "type": "order",
+      "words": [
+        "De",
+        "qué",
+        "sirve",
+        "llorar",
+        "ahora"
+      ],
+      "answer": [
+        "De qué sirve llorar ahora",
+        "De qué sirve ahora llorar",
+        "Ahora de qué sirve llorar",
+        "Llorar ahora de qué sirve"
+      ],
+      "hint": "Яка користь тепер плакати?",
+      "why": "Після *¿de qué sirve?* інфінітив іде без прийменника: *sirve llorar*."
+    },
+    {
+      "id": "rhetorical-questions-25",
+      "type": "order",
+      "words": [
+        "Cómo",
+        "no",
+        "voy",
+        "a",
+        "acordarme",
+        "de",
+        "ti"
+      ],
+      "answer": [
+        "Cómo no voy a acordarme de ti",
+        "De ti cómo no voy a acordarme"
+      ],
+      "hint": "Як же мені тебе не пам'ятати? (= звичайно, пам'ятаю)",
+      "why": "Питання з *no* стверджує: *Claro que me acuerdo de ti*. *Acordarse* має *de*."
+    }
+  ]
+}

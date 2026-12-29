@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "collocations-precise-1",
+      "type": "choice",
+      "q": "Nada más sentarse, Olena ___ conversación con su vecino de asiento.",
+      "options": [
+        "entabló",
+        "asestó",
+        "infundió",
+        "surtió"
+      ],
+      "answer": 0,
+      "why": "«Завести розмову» — *entablar conversación*. *Asestar* сполучається з ударом (*un golpe*), *infundir* — з почуттям (*respeto*), *surtir* — з *efecto*."
+    },
+    {
+      "id": "collocations-precise-2",
+      "type": "choice",
+      "q": "Todavía ___ dudas sobre la autenticidad del cuadro.",
+      "options": [
+        "concilio",
+        "albergo",
+        "asesto",
+        "entablo"
+      ],
+      "answer": 1,
+      "why": "Сумніви й надії «дають прихисток»: *albergar dudas, esperanzas*. *Conciliar* буває *el sueño*, *asestar* — *un golpe*, *entablar* — *conversación*."
+    },
+    {
+      "id": "collocations-precise-3",
+      "type": "choice",
+      "q": "El tratamiento no ha ___ efecto y habrá que probar otro.",
+      "options": [
+        "surgido",
+        "cundido",
+        "surtido",
+        "infundido"
+      ],
+      "answer": 2,
+      "why": "«Подіяти» — *surtir efecto*. *Surgir* («виникати») схоже на звук, але додатка не має, тому *ha surgido efecto* — помилка. *Cundir* теж без додатка, а *infundir* — про почуття."
+    },
+    {
+      "id": "collocations-precise-4",
+      "type": "choice",
+      "q": "Para defenderse, el director ___ un argumento que nadie esperaba.",
+      "options": [
+        "concilió",
+        "cundió",
+        "acometió",
+        "esgrimió"
+      ],
+      "answer": 3,
+      "why": "Аргумент висувають, мов шпагу: *esgrimir un argumento*. *Conciliar* — *el sueño*, *acometer* — *una obra, una reforma*, а *cundir* узагалі не має додатка."
+    },
+    {
+      "id": "collocations-precise-5",
+      "type": "choice",
+      "q": "Un tribunal de arbitraje deberá ___ el conflicto entre las dos empresas.",
+      "options": [
+        "dirimir",
+        "infundir",
+        "surtir",
+        "cundir"
+      ],
+      "answer": 0,
+      "why": "«Розсудити, розв'язати конфлікт» — *dirimir un conflicto*. *Infundir* потребує почуття (*miedo*), *surtir* — *efecto*, *cundir* означає «ширитися» й додатка не має."
+    },
+    {
+      "id": "collocations-precise-6",
+      "type": "choice",
+      "q": "Cuando sonó la alarma, ___ el pánico entre los pasajeros.",
+      "options": [
+        "entabló",
+        "cundió",
+        "cosechó",
+        "asestó"
+      ],
+      "answer": 1,
+      "why": "*Cundir* — «ширитися», а *el pánico* тут підмет після дієслова: *cundió el pánico*. *Entablar, cosechar* й *asestar* вимагають того, хто діє, і додатка."
+    },
+    {
+      "id": "collocations-precise-7",
+      "type": "choice",
+      "q": "Con ese ruido llevo tres noches sin poder ___ el sueño.",
+      "options": [
+        "entablar",
+        "infundir",
+        "conciliar",
+        "asestar"
+      ],
+      "answer": 2,
+      "why": "«Заснути» — *conciliar el sueño*, завжди з артиклем. Решта дієслів сполучається з іншими іменниками: *entablar amistad, infundir confianza, asestar un golpe*."
+    },
+    {
+      "id": "collocations-precise-8",
+      "type": "choice",
+      "q": "El capitán hizo caso omiso ___ las advertencias y salió a navegar.",
+      "options": [
+        "con",
+        "en",
+        "por",
+        "de"
+      ],
+      "answer": 3,
+      "why": "Вислів застиг разом із прийменником: *hacer caso omiso de* — «знехтувати». *Con, en, por* після *omiso* не вживають."
+    },
+    {
+      "id": "collocations-precise-9",
+      "type": "choice",
+      "q": "La crisis dio al traste ___ los ahorros de toda la familia.",
+      "options": [
+        "con",
+        "de",
+        "en",
+        "por"
+      ],
+      "answer": 0,
+      "why": "«Звести нанівець» — *dar al traste con algo*. Прийменник не вгадати з української, він частина вислову."
+    },
+    {
+      "id": "collocations-precise-10",
+      "type": "choice",
+      "q": "Confundió miles con millones en el presupuesto: fue un error ___.",
+      "options": [
+        "torrencial",
+        "garrafal",
+        "sepulcral",
+        "piadoso"
+      ],
+      "answer": 1,
+      "why": "Груба помилка — *un error garrafal*. *Torrencial* — про зливу, *sepulcral* — про тишу, *piadosa* — про брехню з милосердя."
+    },
+    {
+      "id": "collocations-precise-11",
+      "type": "choice",
+      "q": "Le dije que la cena estaba riquísima. No era verdad, pero solo fue una mentira ___.",
+      "options": [
+        "supina",
+        "torrencial",
+        "piadosa",
+        "sepulcral"
+      ],
+      "answer": 2,
+      "why": "Брехня, щоб не образити, — *una mentira piadosa*. *Supina* буває *ignorancia*, *torrencial* — *lluvia*, *sepulcral* — *silencio*."
+    },
+    {
+      "id": "collocations-precise-12",
+      "type": "choice",
+      "q": "«La portavoz salió al paso de los rumores sobre la quiebra». Що вона зробила?",
+      "options": [
+        "Вийшла із зали, щоб не чути чуток.",
+        "Сама пустила чутки про банкрутство.",
+        "Удала, що нічого не чула.",
+        "Публічно відреагувала на чутки, щоб їх спинити."
+      ],
+      "answer": 3,
+      "why": "*Salir al paso de* — «виступити назустріч» чуткам чи звинуваченням, щоб їх спростувати або зупинити. «Удати, що не чуєш» — це *hacer caso omiso de*."
+    },
+    {
+      "id": "collocations-precise-13",
+      "type": "choice",
+      "q": "«El juez teme que su decisión siente precedente». Чого він боїться?",
+      "options": [
+        "Що на його рішення посилатимуться в інших справах.",
+        "Що його рішення скасують.",
+        "Що таке рішення вже хтось ухвалював.",
+        "Що про рішення ніхто не дізнається."
+      ],
+      "answer": 0,
+      "why": "*Sentar precedente* — «створити прецедент», тобто взірець для майбутніх справ. *Siente* тут від *sentar*, а не від *sentir*."
+    },
+    {
+      "id": "collocations-precise-14",
+      "type": "fill",
+      "q": "El alcalde prometió poner coto ___ los abusos inmobiliarios.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Покласти край» — *poner coto a algo*. Прийменник *a* застиг разом із висловом."
+    },
+    {
+      "id": "collocations-precise-15",
+      "type": "fill",
+      "q": "Después de diez horas de negociación, no llegaron ___ ningún acuerdo.",
+      "answer": [
+        "a"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Дійти згоди» — *llegar a un acuerdo*: після *llegar* потрібне *a*, а не *en*."
+    },
+    {
+      "id": "collocations-precise-16",
+      "type": "fill",
+      "q": "Este dato no guarda ninguna relación ___ el caso que investigamos.",
+      "answer": [
+        "con"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Бути пов'язаним із» — *guardar relación con*. Прийменник той самий, що в *relacionado con*."
+    },
+    {
+      "id": "collocations-precise-17",
+      "type": "fill",
+      "q": "Una nueva prueba echó ___ tierra la versión del acusado.",
+      "answer": [
+        "por"
+      ],
+      "hint": "(прийменник)",
+      "why": "«Розбити, спростувати» — *echar por tierra*, без артикля: *tierra* тут уже не «земля»."
+    },
+    {
+      "id": "collocations-precise-18",
+      "type": "fill",
+      "q": "La prensa ejerce una gran influencia ___ los votantes.",
+      "answer": [
+        "sobre",
+        "en"
+      ],
+      "hint": "(прийменник: вплив на)",
+      "why": "Після *ejercer influencia* можливі *sobre* і *en*: *influencia sobre los votantes*, *influencia en los votantes*."
+    },
+    {
+      "id": "collocations-precise-19",
+      "type": "fill",
+      "q": "Se apagaron las luces y ___ (cundir) el pánico en la sala.",
+      "answer": [
+        "cundió"
+      ],
+      "hint": "(indefinido)",
+      "why": "Підмет — *el pánico*, тому однина. Раптова подія після *se apagaron* — indefinido: *cundió el pánico*."
+    },
+    {
+      "id": "collocations-precise-20",
+      "type": "fill",
+      "q": "Las medidas del año pasado no ___ (surtir) efecto.",
+      "answer": [
+        "surtieron"
+      ],
+      "hint": "(indefinido)",
+      "why": "Підмет — *las medidas*, тому множина: *no surtieron efecto*. Не *surgieron*: це форма від *surgir*, «виникати»."
+    },
+    {
+      "id": "collocations-precise-21",
+      "type": "fill",
+      "q": "Hizo acopio ___ valor y llamó a su padre.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Hacer acopio de* — «запастися», а переносно «зібрати» мужність чи сили: *hizo acopio de valor*."
+    },
+    {
+      "id": "collocations-precise-22",
+      "type": "order",
+      "words": [
+        "Nadie",
+        "prestó",
+        "atención",
+        "a",
+        "sus",
+        "palabras"
+      ],
+      "answer": [
+        "Nadie prestó atención a sus palabras"
+      ],
+      "hint": "Ніхто не звернув уваги на його слова.",
+      "why": "«Звернути увагу на» — *prestar atención a*, без артикля. *Nadie* перед дієсловом не потребує *no*."
+    },
+    {
+      "id": "collocations-precise-23",
+      "type": "order",
+      "words": [
+        "La",
+        "sentencia",
+        "puede",
+        "sentar",
+        "un",
+        "precedente",
+        "peligroso"
+      ],
+      "answer": [
+        "La sentencia puede sentar un precedente peligroso",
+        "La sentencia puede sentar un peligroso precedente"
+      ],
+      "hint": "Вирок може створити небезпечний прецедент.",
+      "why": "*Sentar precedente* з означенням дістає артикль: *un precedente peligroso*. Оцінний прикметник може стояти й перед іменником."
+    },
+    {
+      "id": "collocations-precise-24",
+      "type": "order",
+      "words": [
+        "Hizo",
+        "caso",
+        "omiso",
+        "de",
+        "todas",
+        "nuestras",
+        "advertencias"
+      ],
+      "answer": [
+        "Hizo caso omiso de todas nuestras advertencias"
+      ],
+      "hint": "Він знехтував усіма нашими застереженнями.",
+      "why": "Вислів *hacer caso omiso de* не розривають: далі одразу те, чим знехтували."
+    },
+    {
+      "id": "collocations-precise-25",
+      "type": "order",
+      "words": [
+        "El",
+        "ruido",
+        "no",
+        "me",
+        "dejaba",
+        "conciliar",
+        "el",
+        "sueño"
+      ],
+      "answer": [
+        "El ruido no me dejaba conciliar el sueño"
+      ],
+      "hint": "Шум не давав мені заснути.",
+      "why": "*Dejar* + інфінітив — «дозволяти, давати»: *no me dejaba conciliar el sueño*. У вислові артикль *el* обов'язковий."
+    }
+  ]
+}

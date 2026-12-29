@@ -1,0 +1,338 @@
+{
+  "questions": [
+    {
+      "id": "text-cohesion-1",
+      "type": "choice",
+      "q": "En enero los alquileres subieron un diez por ciento. ___ ha sorprendido a los inquilinos.",
+      "options": [
+        "Este subida",
+        "Esta subida",
+        "Esta bajada",
+        "Esto subida"
+      ],
+      "answer": 1,
+      "why": "Іменник *la subida* згортає ціле речення, тому *esta subida*. *Este* — не той рід, *esto* перед іменником не стоїть, а *bajada* («зниження») суперечить сказаному."
+    },
+    {
+      "id": "text-cohesion-2",
+      "type": "choice",
+      "q": "«El ayuntamiento ha cerrado dos bibliotecas. Este disparate nos costará caro». Що думає автор?",
+      "options": [
+        "Рішення мерії безглузде.",
+        "Бібліотеки були задорогі.",
+        "Закриття заощадить гроші.",
+        "Мерія ще вагається."
+      ],
+      "answer": 0,
+      "why": "*Este disparate* («це безглуздя») повертає зміст попереднього речення й одразу його оцінює. *Nos costará caro* — «дорого нам обійдеться», а не «заощадить»."
+    },
+    {
+      "id": "text-cohesion-3",
+      "type": "choice",
+      "q": "El equipo subió a primera división casi sin dinero. ___ se debe, sobre todo, al trabajo de la entrenadora.",
+      "options": [
+        "Este fracaso",
+        "Este logros",
+        "Estas derrotas",
+        "Este logro"
+      ],
+      "answer": 3,
+      "why": "Перехід до вищої ліги — досягнення: *este logro*. *Fracaso* («провал») і *derrotas* («поразки») суперечать першому реченню, а *este logros* порушує число."
+    },
+    {
+      "id": "text-cohesion-4",
+      "type": "choice",
+      "q": "Han cancelado tres trenes esta mañana. Pese a ___, llegaremos a tiempo.",
+      "options": [
+        "lo",
+        "le",
+        "ello",
+        "la"
+      ],
+      "answer": 2,
+      "why": "Після прийменника «це» про ціле речення — *ello* (або *eso*): *pese a ello*. *Lo, le, la* стоять лише при дієслові, а не після прийменника."
+    },
+    {
+      "id": "text-cohesion-5",
+      "type": "choice",
+      "q": "—¿Sabes que Ana se casa? —Sí, ya ___ sé.",
+      "options": [
+        "ello",
+        "lo",
+        "la",
+        "le"
+      ],
+      "answer": 1,
+      "why": "«Я це знаю» — *lo sé*: займенник-додаток при дієслові. *Ello* прямим додатком не буває, а *la* відсилало б до жінки чи речі, не до новини."
+    },
+    {
+      "id": "text-cohesion-6",
+      "type": "choice",
+      "q": "De los dos informes, el de Ana es breve; ___, en cambio, tiene cien páginas.",
+      "options": [
+        "el de Luis",
+        "lo de Luis",
+        "de Luis",
+        "ello de Luis"
+      ],
+      "answer": 0,
+      "why": "Іменник *informe* пропущено, але його рід лишається в артиклі: *el de Luis*. *Lo de Luis* означало б «справа Луїса», а мова про один із двох звітів."
+    },
+    {
+      "id": "text-cohesion-7",
+      "type": "choice",
+      "q": "«Lo de Luis me preocupa mucho». Про що говорить мовець?",
+      "options": [
+        "Про книжку, яку написав Луїс.",
+        "Про брата Луїса.",
+        "Про те, що Луїс хвилюється.",
+        "Про те, що сталося з Луїсом."
+      ],
+      "answer": 3,
+      "why": "*Lo de* + людина — «справа, історія» цієї людини. Про книжку чи брата сказали б *el de Luis*, бо обидва іменники мають рід. Хвилюється мовець (*me preocupa*), а не Луїс."
+    },
+    {
+      "id": "text-cohesion-8",
+      "type": "choice",
+      "q": "«Marta llamó a su hermana desde la estación. Estaba agotada, pero su hermana no lo notó». Хто був виснажений?",
+      "options": [
+        "la hermana",
+        "las dos",
+        "Marta",
+        "una viajera"
+      ],
+      "answer": 2,
+      "why": "Нового підмета перед *estaba* немає, отже, лишається попередній — *Marta*. Сестра з'являється підметом аж тоді, коли її названо: *su hermana no lo notó*."
+    },
+    {
+      "id": "text-cohesion-9",
+      "type": "choice",
+      "q": "Hay dos razones para quedarse en el barrio: ___ es el precio; la segunda, la cercanía del trabajo.",
+      "options": [
+        "el primero",
+        "la primera",
+        "los primeros",
+        "primero"
+      ],
+      "answer": 1,
+      "why": "Перелік узгоджується з оголошеним іменником *razones*, а не з *el precio*: *la primera… la segunda*. *Primero* без артикля — «спершу»."
+    },
+    {
+      "id": "text-cohesion-10",
+      "type": "choice",
+      "q": "Dicen que las jugadoras están cansadas, y la verdad es que ___ están.",
+      "options": [
+        "lo",
+        "las",
+        "les",
+        "los"
+      ],
+      "answer": 0,
+      "why": "Прикметник-присудок (*cansadas*) заступає незмінне *lo*: *lo están*. *Las* і *los* повторили б рід і число, а тут узгодження немає."
+    },
+    {
+      "id": "text-cohesion-11",
+      "type": "choice",
+      "q": "Quiero deciros ___: nadie va a perder su trabajo.",
+      "options": [
+        "lo anterior",
+        "el siguiente",
+        "al siguiente",
+        "lo siguiente"
+      ],
+      "answer": 3,
+      "why": "Новина ще попереду, після двокрапки, тому *lo siguiente* («таке»). *Lo anterior* дивиться назад, а *el siguiente* — «наступний» із людей чи речей."
+    },
+    {
+      "id": "text-cohesion-12",
+      "type": "choice",
+      "q": "У якому реченні неясно, хто саме хворів?",
+      "options": [
+        "Luis visitó a Pablo porque Pablo estaba enfermo.",
+        "Luis, que estaba enfermo, no visitó a Pablo.",
+        "Luis visitó a Pablo porque estaba enfermo.",
+        "Pablo estaba enfermo y Luis lo visitó."
+      ],
+      "answer": 2,
+      "why": "Перед *estaba* підмет не названо, і підходять обидва чоловіки. В інших реченнях хворого названо або *que* стоїть одразу після його імені."
+    },
+    {
+      "id": "text-cohesion-13",
+      "type": "choice",
+      "q": "«Metió el ordenador en la caja y la cerró». Що закрили?",
+      "options": [
+        "комп'ютер",
+        "коробку",
+        "двері",
+        "і комп'ютер, і коробку"
+      ],
+      "answer": 1,
+      "why": "*La* — жіночий рід однини, отже, *la caja*. Про *el ordenador* було б *lo cerró*, про дві речі — *los cerró*."
+    },
+    {
+      "id": "text-cohesion-14",
+      "type": "choice",
+      "q": "El vuelo se retrasó seis horas. Por ello, ___",
+      "options": [
+        "la compañía nos pagó el hotel.",
+        "que la compañía nos pagó el hotel.",
+        "lo cual la compañía nos pagó el hotel.",
+        "de que la compañía nos pagó el hotel."
+      ],
+      "answer": 0,
+      "why": "*Por ello* («тому») відсилає до попереднього речення, а далі йде звичайне головне речення. *Que* і *de que* зробили б його підрядним без головного, а *lo cual* удруге сказало б те саме «це», що й *ello*."
+    },
+    {
+      "id": "text-cohesion-15",
+      "type": "fill",
+      "q": "Compró un coche viejo y ___ arregló él mismo.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник)",
+      "why": "Конкретну річ (*un coche*) при другому дієслові треба назвати займенником: *lo arregló*. Українською «купив і полагодив» обходиться без нього."
+    },
+    {
+      "id": "text-cohesion-16",
+      "type": "fill",
+      "q": "Me prometió que llamaría, pero no ___ hizo.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник)",
+      "why": "Дію «подзвонити» повторює *hacerlo*: *no lo hizo*. Без *lo* дієслово *hizo* лишається без додатка."
+    },
+    {
+      "id": "text-cohesion-17",
+      "type": "fill",
+      "q": "De las dos carreteras, la de la costa es más peligrosa que ___ del interior.",
+      "answer": [
+        "la"
+      ],
+      "hint": "(артикль)",
+      "why": "Іменник *carretera* пропущено, рід показує артикль: *la del interior*. *Lo del interior* означало б «те, що всередині країни», а не дорогу."
+    },
+    {
+      "id": "text-cohesion-18",
+      "type": "fill",
+      "q": "Luis es ingeniero y sus dos hermanas también ___ son.",
+      "answer": [
+        "lo"
+      ],
+      "hint": "(займенник)",
+      "why": "Професію-присудок заступає незмінне *lo*: *lo son*, хоч ідеться про двох жінок. *Las son* — помилка."
+    },
+    {
+      "id": "text-cohesion-19",
+      "type": "fill",
+      "q": "Tenemos tres problemas: el primero es el ruido; el segundo, la humedad, y el ___, la falta de luz.",
+      "answer": [
+        "tercero"
+      ],
+      "hint": "(третій)",
+      "why": "Перелік тримається іменника *problemas*, тож чоловічий рід: *el tercero*. *La falta* жіночого роду, але порядковий числівник узгоджується не з нею."
+    },
+    {
+      "id": "text-cohesion-20",
+      "type": "fill",
+      "q": "Bajaron las ventas y subieron los gastos. A consecuencia de ___, la empresa cerró dos tiendas.",
+      "answer": [
+        "ello",
+        "esto",
+        "eso",
+        "todo ello",
+        "todo esto",
+        "todo eso"
+      ],
+      "hint": "(це)",
+      "why": "Обидва факти разом повертає середній рід після прийменника: книжне *ello* або нейтральні *esto, eso*. *Lo* після *de* неможливе."
+    },
+    {
+      "id": "text-cohesion-21",
+      "type": "fill",
+      "q": "Me compré dos camisas: una azul y ___ blanca.",
+      "answer": [
+        "otra",
+        "una",
+        "la otra"
+      ],
+      "hint": "(а друга)",
+      "why": "*Camisas* — жіночий рід, тож *una azul y otra blanca*; *una azul y la otra blanca* та *una… y una…* теж правильно. *Otro* взяло б рід не від того іменника."
+    },
+    {
+      "id": "text-cohesion-22",
+      "type": "order",
+      "words": [
+        "Este",
+        "informe",
+        "es",
+        "más",
+        "claro",
+        "que",
+        "el",
+        "de",
+        "Luis"
+      ],
+      "answer": [
+        "Este informe es más claro que el de Luis"
+      ],
+      "hint": "Цей звіт зрозуміліший, ніж звіт Луїса.",
+      "why": "Другий раз *informe* не повторюємо: *el de Luis*. *Lo de Luis* було б «справа Луїса»."
+    },
+    {
+      "id": "text-cohesion-23",
+      "type": "order",
+      "words": [
+        "Dicen",
+        "que",
+        "están",
+        "cansadas",
+        "pero",
+        "no",
+        "lo",
+        "están"
+      ],
+      "answer": [
+        "Dicen que están cansadas pero no lo están"
+      ],
+      "hint": "Кажуть, що втомлені, але це не так.",
+      "why": "Незмінне *lo* заступає *cansadas*: *no lo están*, а не *no las están*."
+    },
+    {
+      "id": "text-cohesion-24",
+      "type": "order",
+      "words": [
+        "Pese",
+        "a",
+        "ello",
+        "decidimos",
+        "seguir",
+        "adelante"
+      ],
+      "answer": [
+        "Pese a ello decidimos seguir adelante",
+        "Decidimos seguir adelante pese a ello"
+      ],
+      "hint": "Попри це ми вирішили йти далі.",
+      "why": "Після *pese a* «це» — книжне *ello*. Вислів може стояти на початку або в кінці."
+    },
+    {
+      "id": "text-cohesion-25",
+      "type": "order",
+      "words": [
+        "Por",
+        "lo",
+        "anterior",
+        "solicitamos",
+        "otra",
+        "reunión"
+      ],
+      "answer": [
+        "Por lo anterior solicitamos otra reunión",
+        "Solicitamos otra reunión por lo anterior"
+      ],
+      "hint": "З огляду на викладене просимо про ще одну зустріч.",
+      "why": "*Lo anterior* згортає все сказане раніше; після *por* воно має артикль *lo*, а не *el*. *Otra* стоїть без *una*."
+    }
+  ]
+}

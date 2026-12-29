@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "id": "classical-spanish-1",
+      "type": "choice",
+      "q": "У п'єсі слуга каже: «¿Adónde va vuestra merced con tanta priesa?». До кого він звертається?",
+      "options": [
+        "До одного поважного пана.",
+        "До кількох друзів.",
+        "До власної дитини.",
+        "Ні до кого: він говорить про відсутню особу."
+      ],
+      "answer": 0,
+      "why": "*Vuestra merced* («Ваша милість») — шанобливе звертання до однієї особи; дієслово в третій особі: *va*. Звідси пішло *usted*."
+    },
+    {
+      "id": "classical-spanish-2",
+      "type": "choice",
+      "q": "—Vuestra merced ___ muy generoso, señor don Álvaro. Nunca olvidaré este favor.",
+      "options": [
+        "eres",
+        "es",
+        "son",
+        "soy"
+      ],
+      "answer": 1,
+      "why": "*Vuestra merced* керує третьою особою однини, як сучасне *usted*: *es*. *Eres* пасує до *tú*, *son* — до кількох осіб."
+    },
+    {
+      "id": "classical-spanish-3",
+      "type": "choice",
+      "q": "«Vos sois discreto, y a vos solo quiero contar mi pena». Скільки людей слухає?",
+      "options": [
+        "Двоє.",
+        "Багато.",
+        "Одна людина.",
+        "Нікого: це роздум."
+      ],
+      "answer": 2,
+      "why": "*Vos sois* має форму множини, але *discreto* і *a vos solo* — в однині: мовець звертається до однієї особи з повагою."
+    },
+    {
+      "id": "classical-spanish-4",
+      "type": "choice",
+      "q": "Як сказати сьогодні «Es llegado el día de la partida»?",
+      "options": [
+        "El día de la partida es recibido.",
+        "El día de la partida llegaría.",
+        "Han traído el día de la partida.",
+        "Ha llegado el día de la partida."
+      ],
+      "answer": 3,
+      "why": "*Ser* + *llegado* — це минулий час дієслова руху, а не пасив: *ha llegado*. Сьогодні допоміжне дієслово завжди *haber*."
+    },
+    {
+      "id": "classical-spanish-5",
+      "type": "choice",
+      "q": "«Partid luego, que el enemigo está a la puerta», dijo el capitán. Коли треба рушати?",
+      "options": [
+        "Негайно.",
+        "Трохи згодом.",
+        "Після бою.",
+        "Наступного дня."
+      ],
+      "answer": 0,
+      "why": "У класиків *luego* — «одразу, негайно», і ворог під брамою це підтверджує. Сучасне «потім» тут суперечило б ситуації."
+    },
+    {
+      "id": "classical-spanish-6",
+      "type": "choice",
+      "q": "«He menester vuestro consejo». Яке сучасне речення означає те саме?",
+      "options": [
+        "He seguido vuestro consejo.",
+        "Necesito vuestro consejo.",
+        "He olvidado vuestro consejo.",
+        "Rechazo vuestro consejo."
+      ],
+      "answer": 1,
+      "why": "*Haber menester* — «потребувати»: *necesito*. *He* тут не допоміжне дієслово, бо participio після нього немає."
+    },
+    {
+      "id": "classical-spanish-7",
+      "type": "choice",
+      "q": "«Agora no puedo deciros más». Що таке agora?",
+      "options": [
+        "Nunca.",
+        "Afuera.",
+        "Ahora.",
+        "Alguna hora."
+      ],
+      "answer": 2,
+      "why": "*Agora* — давня форма слова *ahora*: «зараз я не можу сказати вам більше». Прочитайте вголос — різниця в одному звуці."
+    },
+    {
+      "id": "classical-spanish-8",
+      "type": "choice",
+      "q": "«Tornó a llamar a la puerta, mas nadie respondió». Що він зробив?",
+      "options": [
+        "Повернувся додому й подзвонив.",
+        "Перестав стукати.",
+        "Повернув ключ у дверях.",
+        "Постукав ще раз."
+      ],
+      "answer": 3,
+      "why": "*Tornar a* + інфінітив = *volver a* + інфінітив: повторна дія. Тут — *volvió a llamar*, а *mas* означає «але»."
+    },
+    {
+      "id": "classical-spanish-9",
+      "type": "choice",
+      "q": "«Volvió a la aldea do naciera su padre». Чим сьогодні замінити do?",
+      "options": [
+        "donde",
+        "cuando",
+        "como",
+        "porque"
+      ],
+      "answer": 0,
+      "why": "*Do* — давнє «де»: *la aldea donde*. *Naciera* тут означає *había nacido*."
+    },
+    {
+      "id": "classical-spanish-10",
+      "type": "choice",
+      "q": "«Le rogaron que cantase, mas no quiso hacello». Як сьогодні пишеться hacello?",
+      "options": [
+        "hallarlo",
+        "hacerlo",
+        "hacerle ello",
+        "hecho"
+      ],
+      "answer": 1,
+      "why": "В інфінітиві із займенником *-rl-* ставало *-ll-*: *hacello* = *hacerlo*, так само *decille* = *decirle*."
+    },
+    {
+      "id": "classical-spanish-11",
+      "type": "choice",
+      "q": "«Pagó al huésped la cena y el cuarto, y salió de la venta (заїзд)». Хто тут el huésped?",
+      "options": [
+        "Інший подорожній.",
+        "Слуга подорожнього.",
+        "Господар заїзду.",
+        "Гість, якого запросили на вечерю."
+      ],
+      "answer": 2,
+      "why": "У класиків *huésped* — і гість, і той, хто приймає. Гроші за вечерю й кімнату беруть у заїзді, отже, це господар."
+    },
+    {
+      "id": "classical-spanish-12",
+      "type": "choice",
+      "q": "«Llegó asaz cansado del camino». Який він був?",
+      "options": [
+        "Зовсім не втомлений.",
+        "Ледь-ледь втомлений.",
+        "Нібито втомлений.",
+        "Дуже втомлений."
+      ],
+      "answer": 3,
+      "why": "*Asaz* — «досить, дуже», підсилення перед прикметником. Заперечення чи сумніву в ньому немає."
+    },
+    {
+      "id": "classical-spanish-13",
+      "type": "choice",
+      "q": "«Maguer era pobre, nunca pidió nada a nadie». Чим замінити maguer?",
+      "options": [
+        "Aunque",
+        "Porque",
+        "Cuando",
+        "Como si"
+      ],
+      "answer": 0,
+      "why": "Бідний, але нічого не просив — це допуст: *maguer* = *aunque*. *Porque* дало б причину, а *como si* потребує subjuntivo."
+    },
+    {
+      "id": "classical-spanish-14",
+      "type": "choice",
+      "q": "У старому виданні надруковано «dixo el rey». Як ми пишемо dixo сьогодні?",
+      "options": [
+        "dicho",
+        "dijo",
+        "dio",
+        "digo"
+      ],
+      "answer": 1,
+      "why": "Стара літера *x* відповідає сучасній *j*: *dixo* = *dijo*, *dexar* = *dejar*. *Dio* — від *dar*, *digo* — перша особа."
+    },
+    {
+      "id": "classical-spanish-15",
+      "type": "choice",
+      "q": "«Plugo al rey perdonar al preso». Що сталося?",
+      "options": [
+        "Король відмовився помилувати в'язня.",
+        "Король попросив у в'язня пробачення.",
+        "Король захотів і помилував в'язня.",
+        "Королеві заборонили милувати в'язня."
+      ],
+      "answer": 2,
+      "why": "*Plugo* — давня минула форма *placer*: «королеві було до вподоби». Сьогодні — *al rey le agradó perdonar* або *quiso perdonar*."
+    },
+    {
+      "id": "classical-spanish-16",
+      "type": "choice",
+      "q": "—Vos sos mi mejor amigo, ¿sabés? — Хто це, найімовірніше, каже?",
+      "options": [
+        "Придворний XVI століття королеві.",
+        "Мадридець кільком друзям.",
+        "Слуга панові в класичній п'єсі.",
+        "Сучасний аргентинець другові."
+      ],
+      "answer": 3,
+      "why": "*Vos sos, sabés* — живе аргентинське «ти». Класичне *vos* мало б форми *sois, sabéis* і звучало б шанобливо."
+    },
+    {
+      "id": "classical-spanish-17",
+      "type": "choice",
+      "q": "«Si tuviera dineros, comprara aquella espada». Що означає comprara?",
+      "options": [
+        "compraría",
+        "compró",
+        "ha comprado",
+        "compre"
+      ],
+      "answer": 0,
+      "why": "У класиків форма на *-ra* часто стоїть у наслідку умови: *comprara* = *compraría*, «купив би». Купівлі не було, тому *compró* не підходить."
+    },
+    {
+      "id": "classical-spanish-18",
+      "type": "fill",
+      "q": "У п'єсі: «Es llegada la hora». Сьогодні: «___ llegado la hora».",
+      "answer": [
+        "Ha"
+      ],
+      "why": "Сучасний минулий час будується з *haber*: *ha llegado*. Participio вже не узгоджується з *la hora*."
+    },
+    {
+      "id": "classical-spanish-19",
+      "type": "fill",
+      "q": "Os ruego, amigos, que ___ (venir) cuanto antes.",
+      "answer": [
+        "vengáis"
+      ],
+      "why": "Після *rogar que* — subjuntivo, а *os* й *amigos* вказують на *vosotros*: *vengáis*. *Venís* — indicativo."
+    },
+    {
+      "id": "classical-spanish-20",
+      "type": "fill",
+      "q": "Su Majestad la reina está muy ___ (cansado) después del viaje.",
+      "answer": [
+        "cansada"
+      ],
+      "why": "Прикметник при титулі узгоджується зі статтю людини: *la reina* → *cansada*. Про короля було б *cansado*."
+    },
+    {
+      "id": "classical-spanish-21",
+      "type": "fill",
+      "q": "У романі: «salió deste pueblo». Сьогодні: «salió ___ este pueblo».",
+      "answer": [
+        "de"
+      ],
+      "why": "*Deste* — злиті *de* та *este*. Тепер їх пишуть окремо: *de este pueblo*."
+    },
+    {
+      "id": "classical-spanish-22",
+      "type": "fill",
+      "q": "Hemos ___ salir antes del alba: el camino es largo.",
+      "answer": [
+        "de"
+      ],
+      "hint": "(обов'язок)",
+      "why": "*Haber de* + інфінітив — «мусити»; вислів книжний, але живий. З *que* було б інше дієслово: *tenemos que salir*."
+    },
+    {
+      "id": "classical-spanish-23",
+      "type": "fill",
+      "q": "Es menester que todos ___ (ayudar) en la cosecha (жнива).",
+      "answer": [
+        "ayuden"
+      ],
+      "why": "*Es menester que* — «треба, щоб», отже, subjuntivo: *ayuden*. Будується так само, як *es necesario que*."
+    },
+    {
+      "id": "classical-spanish-24",
+      "type": "order",
+      "words": [
+        "Su",
+        "Majestad",
+        "ha",
+        "de",
+        "partir",
+        "mañana"
+      ],
+      "answer": [
+        "Su Majestad ha de partir mañana",
+        "Mañana Su Majestad ha de partir",
+        "Mañana ha de partir Su Majestad",
+        "Su Majestad mañana ha de partir",
+        "Ha de partir mañana Su Majestad",
+        "Ha de partir Su Majestad mañana"
+      ],
+      "hint": "Його Величність має вирушити завтра.",
+      "why": "Титул узгоджується з третьою особою однини: *ha*. *Haber de* + інфінітив — «мати, мусити»."
+    },
+    {
+      "id": "classical-spanish-25",
+      "type": "order",
+      "words": [
+        "Usted",
+        "tiene",
+        "toda",
+        "la",
+        "razón"
+      ],
+      "answer": [
+        "Usted tiene toda la razón",
+        "Tiene usted toda la razón",
+        "Toda la razón tiene usted"
+      ],
+      "hint": "Ви маєте цілковиту рацію.",
+      "why": "*Usted* походить від *vuestra merced*, тому дієслово в третій особі: *tiene*. Підмет може стояти й після дієслова."
+    },
+    {
+      "id": "classical-spanish-26",
+      "type": "order",
+      "words": [
+        "Ya",
+        "no",
+        "tengo",
+        "miedo",
+        "de",
+        "nadie"
+      ],
+      "answer": [
+        "Ya no tengo miedo de nadie",
+        "No tengo ya miedo de nadie",
+        "No tengo miedo ya de nadie"
+      ],
+      "hint": "Я вже нікого не боюся.",
+      "why": "Сучасний відповідник давнього *no he miedo* — *no tengo miedo*. Подвійне заперечення *no… nadie* тут обов'язкове."
+    }
+  ]
+}

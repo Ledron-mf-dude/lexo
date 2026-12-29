@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "id": "literary-enclitics-1",
+      "type": "choice",
+      "q": "Як сказати сьогодні «Díjole el rey que volviera»?",
+      "options": [
+        "El rey le dijo que volviera.",
+        "Le dijo al rey que volviera.",
+        "El rey se dijo que volvería.",
+        "El rey lo dijo al volver."
+      ],
+      "answer": 0,
+      "why": "Займенник *le* переходить наперед, а *el rey* без прийменника — підмет: король сказав комусь. «Сказав королеві» було б *al rey*."
+    },
+    {
+      "id": "literary-enclitics-2",
+      "type": "choice",
+      "q": "Як сказати сьогодні «Levantose el viejo y abrió la puerta»?",
+      "options": [
+        "Levantaron al viejo y abrió la puerta.",
+        "El viejo se levantó y abrió la puerta.",
+        "El viejo lo levantó y abrió la puerta.",
+        "El viejo se levanta y abrirá la puerta."
+      ],
+      "answer": 1,
+      "why": "*Levantose* = *se levantó*: минулий час і зворотне *se*. *El viejo* — підмет, він лише стоїть після дієслова."
+    },
+    {
+      "id": "literary-enclitics-3",
+      "type": "choice",
+      "q": "Яке з цих речень можливе в прозі, стилізованій під старовину?",
+      "options": [
+        "No acercose la niña a la ventana.",
+        "Cuando acercose la niña, llovía.",
+        "Acercose la niña a la ventana.",
+        "La niña que acercose a la ventana sonrió."
+      ],
+      "answer": 2,
+      "why": "Займенник після дієслова можливий на початку речення: *Acercose la niña*. Після *no*, *cuando* й відносного *que* він і в давньому стилі стоїть попереду: *no se acercó*."
+    },
+    {
+      "id": "literary-enclitics-4",
+      "type": "choice",
+      "q": "___ una vez un molinero que tenía tres hijas y un gato muy listo.",
+      "options": [
+        "Habrase",
+        "Hízose",
+        "Éranlo",
+        "Érase"
+      ],
+      "answer": 3,
+      "why": "Казковий початок — застигла формула *Érase una vez*: «жив собі». *Habrase* живе лише в *¡Habrase visto!*, а решта в цій формулі неможлива."
+    },
+    {
+      "id": "literary-enclitics-5",
+      "type": "choice",
+      "q": "—¡Habrase visto! Llega dos horas tarde y encima protesta. — Що відчуває мовець?",
+      "options": [
+        "Обурення.",
+        "Радість.",
+        "Вдячність.",
+        "Сумнів, чи хтось це бачив."
+      ],
+      "answer": 0,
+      "why": "*¡Habrase visto!* — застиглий вигук обурення: «Де ж таке видано!» Це не запитання про те, що хтось бачив."
+    },
+    {
+      "id": "literary-enclitics-6",
+      "type": "choice",
+      "q": "Яке просте речення означає те саме, що «Diríase que el tiempo se había parado»?",
+      "options": [
+        "Alguien dijo que el reloj estaba parado.",
+        "Parecía que el tiempo se había parado.",
+        "Dirán que el tiempo se parará.",
+        "Se prohibió hablar del tiempo."
+      ],
+      "answer": 1,
+      "why": "*Diríase que* — книжне «можна сказати, що; здавалося, ніби». Ніхто нічого насправді не казав, тому це *parecía que*."
+    },
+    {
+      "id": "literary-enclitics-7",
+      "type": "choice",
+      "q": "«Vivía Martín solo en el molino. Contábanle los vecinos historias de lobos». Кому розповідали історії?",
+      "options": [
+        "Сусідам.",
+        "Вовкам.",
+        "Мартінові.",
+        "Мірошникові, якого Мартін наймав."
+      ],
+      "answer": 2,
+      "why": "*Contábanle* = *le contaban*. *Los vecinos* — підмет, бо дієслово в множині, а *le* вказує на Мартіна."
+    },
+    {
+      "id": "literary-enclitics-8",
+      "type": "choice",
+      "q": "Яке слово записано за чинним правописом?",
+      "options": [
+        "contabase",
+        "dijole",
+        "acercosele",
+        "levantose"
+      ],
+      "answer": 3,
+      "why": "*Levantose* має наголос на передостанньому складі й закінчується на голосну, тому знака немає. В інших наголос на третьому складі від кінця, і знак обов'язковий: *contábase, díjole, acercósele*."
+    },
+    {
+      "id": "literary-enclitics-9",
+      "type": "choice",
+      "q": "El regalo es para Ana. ___ esta misma tarde.",
+      "options": [
+        "Démoselo",
+        "Démosselo",
+        "Démosnoslo",
+        "Démoslose"
+      ],
+      "answer": 0,
+      "why": "*Demos + se + lo*: дві *s* зливаються в одну — *démoselo*. *Se* («їй») завжди стоїть перед *lo*, а *nos* означало б «нам»."
+    },
+    {
+      "id": "literary-enclitics-10",
+      "type": "choice",
+      "q": "Ya es muy tarde. ¡___ a casa!",
+      "options": [
+        "Vámosnos",
+        "Vámonos",
+        "Vámoslos",
+        "Vámosos"
+      ],
+      "answer": 1,
+      "why": "*Vamos + nos* втрачає *-s*: *vámonos*. Форму *vámosnos* норма не приймає, а *los* та *os* тут не ті займенники."
+    },
+    {
+      "id": "literary-enclitics-11",
+      "type": "choice",
+      "q": "Señoras y señores, ___, por favor: la función va a empezar.",
+      "options": [
+        "siéntensen",
+        "siéntesen",
+        "siéntense",
+        "siéntelas"
+      ],
+      "answer": 2,
+      "why": "Множину *ustedes* показує дієслово: *sienten*, а *se* незмінне — *siéntense*. Друга *n* у кінці (*siéntensen, siéntesen*) — просторіччя, *siéntelas* — «посадіть їх»."
+    },
+    {
+      "id": "literary-enclitics-12",
+      "type": "choice",
+      "q": "Niños, ___ de aquí ahora mismo, que está recién fregado (щойно помито).",
+      "options": [
+        "idles",
+        "idse",
+        "vaos",
+        "idos"
+      ],
+      "answer": 3,
+      "why": "Для *irse* літера *-d* зберігається: *id + os = idos*, на відміну від *sentaos*. *Se* не пасує до *vosotros*, а *les* — «їм», а не «самі»."
+    },
+    {
+      "id": "literary-enclitics-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Lo quiero ver ahora mismo.",
+        "Quiero lo ver ahora mismo.",
+        "Quiérolo a ver ahora mismo.",
+        "Quiero ver a lo ahora mismo."
+      ],
+      "answer": 0,
+      "why": "Займенник стоїть або перед першим дієсловом (*lo quiero ver*), або в кінці другого (*quiero verlo*). Посередині окремим словом він не буває."
+    },
+    {
+      "id": "literary-enclitics-14",
+      "type": "choice",
+      "q": "Де природно прочитати «Dícese de la persona que habla mucho y hace poco»?",
+      "options": [
+        "У проханні до сусіда.",
+        "У словниковому означенні, серйозному або жартівливому.",
+        "У розкладі поїздів.",
+        "У привітанні з днем народження."
+      ],
+      "answer": 1,
+      "why": "*Dícese de* — «так кажуть про…»: формула, якою пояснюють слово. Сьогодні її часто вживають жартома."
+    },
+    {
+      "id": "literary-enclitics-15",
+      "type": "choice",
+      "q": "«Íbamos a cenar tranquilos y hete aquí que se presentan diez primos». Що додає hete aquí que?",
+      "options": [
+        "Причину вечері.",
+        "Дозвіл прийти.",
+        "Несподіваний поворот.",
+        "Заперечення: двоюрідні не прийшли."
+      ],
+      "answer": 2,
+      "why": "*Hete aquí que* — «аж тут, аж раптом»: оповідач подає несподіванку. Родичі справді з'явилися."
+    },
+    {
+      "id": "literary-enclitics-16",
+      "type": "choice",
+      "q": "На старій вивісці написано «Véndese casa». Як це написали б тепер?",
+      "options": [
+        "Véndele la casa.",
+        "Vendieron la casa.",
+        "Vende tu casa.",
+        "Se vende casa."
+      ],
+      "answer": 3,
+      "why": "У *véndese* займенник *se* стоїть після дієслова; сьогодні він попереду: *se vende*. *Véndele* — наказ «продай йому»."
+    },
+    {
+      "id": "literary-enclitics-17",
+      "type": "fill",
+      "q": "Стара проза: «Díjole la reina la verdad». Сьогодні: «La reina ___ dijo la verdad».",
+      "answer": [
+        "le"
+      ],
+      "hint": "(займенник)",
+      "why": "Відрізаємо займенник від *díjole* і ставимо перед дієсловом: *le dijo*. *Le* — той, кому сказали."
+    },
+    {
+      "id": "literary-enclitics-18",
+      "type": "fill",
+      "q": "Стара проза: «Marchose el soldado al alba». Сьогодні: «El soldado ___ al alba».",
+      "answer": [
+        "se marchó"
+      ],
+      "hint": "(два слова)",
+      "why": "*Marchose* = *se marchó*. Окремо дієслово знову має знак наголосу: *marchó*."
+    },
+    {
+      "id": "literary-enclitics-19",
+      "type": "fill",
+      "q": "Estamos cansados. ___ (sentarse) un rato en este banco.",
+      "answer": [
+        "Sentémonos"
+      ],
+      "hint": "(наказ: nosotros, одним словом)",
+      "why": "*Sentemos + nos* втрачає *-s*: *sentémonos*. Наголос на третьому складі від кінця, тому є знак."
+    },
+    {
+      "id": "literary-enclitics-20",
+      "type": "fill",
+      "q": "El informe es para la directora. ___ (enviar) usted hoy mismo, por favor.",
+      "answer": [
+        "Envíeselo"
+      ],
+      "hint": "(наказ: «його їй», одним словом)",
+      "why": "*Envíe + se + lo*: *le* перед *lo* стає *se*, а порядок — «кому», потім «що». Усе пишемо одним словом."
+    },
+    {
+      "id": "literary-enclitics-21",
+      "type": "fill",
+      "q": "Señora, ___ (darse) prisa, que el tren sale ya.",
+      "answer": [
+        "dese"
+      ],
+      "strict": true,
+      "hint": "(наказ: usted; тут рахується правопис)",
+      "why": "За чинним правописом *dese* — без знака: слово закінчується на голосну, а наголос на передостанньому складі. Знак має лише окреме *dé*."
+    },
+    {
+      "id": "literary-enclitics-22",
+      "type": "fill",
+      "q": "Chicos, ___ (callarse) un momento, por favor.",
+      "answer": [
+        "callaos"
+      ],
+      "hint": "(наказ: vosotros)",
+      "why": "*Callad + os* втрачає *-d*: *callaos*. Літеру *-d* зберігає лише *idos*."
+    },
+    {
+      "id": "literary-enclitics-23",
+      "type": "fill",
+      "q": "Ana debe saber la verdad. ___ (decir) nosotros ahora mismo.",
+      "answer": [
+        "Digámosela"
+      ],
+      "hint": "(наказ: «її їй», одним словом)",
+      "why": "*Digamos + se + la*: *-s* перед *se* зникає, *la* замінює *la verdad*. Виходить *digámosela* зі знаком."
+    },
+    {
+      "id": "literary-enclitics-24",
+      "type": "order",
+      "words": [
+        "No",
+        "le",
+        "dijo",
+        "nada",
+        "a",
+        "la",
+        "reina"
+      ],
+      "answer": [
+        "No le dijo nada a la reina",
+        "A la reina no le dijo nada",
+        "No le dijo a la reina nada"
+      ],
+      "hint": "Він нічого не сказав королеві.",
+      "why": "Після *no* займенник стоїть перед дієсловом: *no le dijo*. Навіть у давньому стилі тут не було б *díjole*."
+    },
+    {
+      "id": "literary-enclitics-25",
+      "type": "order",
+      "words": [
+        "Vámonos",
+        "antes",
+        "de",
+        "que",
+        "llueva"
+      ],
+      "answer": [
+        "Vámonos antes de que llueva",
+        "Antes de que llueva vámonos"
+      ],
+      "hint": "Ходімо, поки не пішов дощ.",
+      "why": "*Vámonos* — *vamos + nos* без *-s*; після *antes de que* — subjuntivo *llueva*."
+    },
+    {
+      "id": "literary-enclitics-26",
+      "type": "order",
+      "words": [
+        "Se",
+        "lo",
+        "estoy",
+        "explicando",
+        "a",
+        "mi",
+        "hermano"
+      ],
+      "answer": [
+        "Se lo estoy explicando a mi hermano",
+        "A mi hermano se lo estoy explicando"
+      ],
+      "hint": "Я саме пояснюю це братові.",
+      "why": "Обидва займенники стоять перед *estoy*, порядок — *se*, потім *lo*. Між *estoy* і *explicando* їм місця немає."
+    }
+  ]
+}

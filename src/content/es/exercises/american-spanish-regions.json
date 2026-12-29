@@ -1,0 +1,312 @@
+{
+  "questions": [
+    {
+      "id": "american-spanish-regions-1",
+      "type": "choice",
+      "q": "Мексиканка пише: «Siempre no voy a la fiesta, me siento mal». Що вона повідомляє?",
+      "options": [
+        "Вона таки не піде на свято.",
+        "Вона ніколи не ходить на свята.",
+        "Вона завжди ходить на свята.",
+        "Вона ще вагається."
+      ],
+      "answer": 0,
+      "why": "У Мексиці *siempre no* — «врешті-решт ні»: план змінився. В Іспанії це *al final no voy*; «ніколи» було б *nunca voy*."
+    },
+    {
+      "id": "american-spanish-regions-2",
+      "type": "choice",
+      "q": "«¿Qué tú quieres? ¿Más nada?» Звідки мовець найімовірніше?",
+      "options": [
+        "з Чилі",
+        "з Куби",
+        "з Аргентини",
+        "з Болівії"
+      ],
+      "answer": 1,
+      "why": "Підмет перед дієсловом у питанні (*¿qué tú quieres?*) і *más nada* замість *nada más* разом указують на Кариби. В Аргентині було б *¿Qué querés?*, у Чилі — *¿Qué querís?*"
+    },
+    {
+      "id": "american-spanish-regions-3",
+      "type": "choice",
+      "q": "Колумбієць каже: «Lo hice fue ayer». Як сказати це загальною мовою?",
+      "options": [
+        "Lo hice y fue ayer.",
+        "Lo hice antes de ayer.",
+        "Fue ayer cuando lo hice.",
+        "Lo hacía hasta ayer."
+      ],
+      "answer": 2,
+      "why": "*Fue* виділяє наступне слово: «саме вчора». Загальний відповідник — *Fue ayer cuando lo hice*; другої дії чи іншого дня тут немає."
+    },
+    {
+      "id": "american-spanish-regions-4",
+      "type": "choice",
+      "q": "В Еквадорі колега просить: «Deme llamando al doctor, por favor». Чого він хоче?",
+      "options": [
+        "Щоб ви дали йому телефон лікаря.",
+        "Щоб лікар зателефонував вам.",
+        "Щоб ви припинили телефонувати.",
+        "Щоб ви зателефонували лікареві."
+      ],
+      "answer": 3,
+      "why": "*Dar* + gerundio в горах Еквадору — ввічливе прохання: *llame al doctor, por favor*. *Deme* тут не означає «дайте»."
+    },
+    {
+      "id": "american-spanish-regions-5",
+      "type": "choice",
+      "q": "«¿Cachái o no? Tú estái muy distraído, po». Де так говорять?",
+      "options": [
+        "у Чилі",
+        "у Мексиці",
+        "на Кубі",
+        "у Коста-Риці"
+      ],
+      "answer": 0,
+      "why": "Закінчення *-ái* з *tú*, дієслово *cachar* і *po* в кінці — розмовна мова Чилі. Загальною мовою: *¿Entiendes? Estás muy distraído*."
+    },
+    {
+      "id": "american-spanish-regions-6",
+      "type": "choice",
+      "q": "У Боготі друг каже вам: «¿Usted qué quiere tomar?» Що це, найімовірніше, означає?",
+      "options": [
+        "Він на вас образився.",
+        "Це звичайне дружнє звертання.",
+        "Він звертається до кількох людей.",
+        "Він вас не впізнав."
+      ],
+      "answer": 1,
+      "why": "У Боготі *usted* кажуть і друзям, і родині, тож холоду в ньому немає. До кількох людей було б *ustedes quieren*."
+    },
+    {
+      "id": "american-spanish-regions-7",
+      "type": "choice",
+      "q": "«Dizque van a cerrar la fábrica», — каже сусідка. Що ми знаємо про її слова?",
+      "options": [
+        "Вона сама бачила наказ.",
+        "Вона проти закриття.",
+        "Вона переказує чутки й не ручиться за них.",
+        "Вона жартує про фабрику."
+      ],
+      "answer": 2,
+      "why": "*Dizque* — «кажуть, нібито»: джерело — чужі слова. Про ставлення сусідки до закриття речення не говорить нічого."
+    },
+    {
+      "id": "american-spanish-regions-8",
+      "type": "choice",
+      "q": "Аргентинець пояснює: «Es un laburo (робота) difícil, ¿viste?» Навіщо тут *¿viste?*",
+      "options": [
+        "Він питає, чи ви бачили його роботу.",
+        "Він питає, коли ви прийшли.",
+        "Він просить подивитися на нього.",
+        "Він перевіряє, чи ви його розумієте."
+      ],
+      "answer": 3,
+      "why": "У Ла-Платі *¿viste?* наприкінці — «знаєш, розумієш?», як *¿sabes?* в Іспанії. Про справжній зір тут не йдеться."
+    },
+    {
+      "id": "american-spanish-regions-9",
+      "type": "choice",
+      "q": "Мати в Буенос-Айресі каже синові: «No digás eso». Як це сказати в Мадриді?",
+      "options": [
+        "No digas eso.",
+        "No digáis eso.",
+        "No dices eso.",
+        "No diga eso."
+      ],
+      "answer": 0,
+      "why": "*Digás* — заборона для *vos*, тобто для одного «ти»: в Іспанії *no digas*. *Digáis* — до кількох, *diga* — на *usted*, а *dices* — не заборона."
+    },
+    {
+      "id": "american-spanish-regions-10",
+      "type": "choice",
+      "q": "У Мехіко ви покликали знайомого, а він відгукнувся: «¿Mande?» Що він має на увазі?",
+      "options": [
+        "«Наказуйте, я зроблю все».",
+        "«Що? Перепрошую?»",
+        "«Надішліть мені листа».",
+        "«Ідіть звідси»."
+      ],
+      "answer": 1,
+      "why": "*¿Mande?* в Мексиці — ввічливе «що? слухаю?», як *¿Perdón?* або *¿Cómo?* в Іспанії. З наказами воно давно не пов'язане."
+    },
+    {
+      "id": "american-spanish-regions-11",
+      "type": "choice",
+      "q": "«¡Córrele, que se va el camión!» — кричить мексиканка доньці. Що означає *le* в *córrele*?",
+      "options": [
+        "донька має бігти до водія",
+        "донька має бігти замість когось",
+        "нічого окремого, лише підсилює наказ",
+        "донька має бігти від автобуса"
+      ],
+      "answer": 2,
+      "why": "У *córrele, ándale, pásale* займенник *le* не називає нікого, він тільки надає наказу енергії. Загальною мовою — *¡Corre!* *Camión* у Мексиці — автобус."
+    },
+    {
+      "id": "american-spanish-regions-12",
+      "type": "choice",
+      "q": "«Me repitió la explicación para yo entenderla mejor». Хто мав зрозуміти?",
+      "options": [
+        "той, хто пояснював",
+        "усі присутні",
+        "хтось третій",
+        "той, хто це розповідає"
+      ],
+      "answer": 3,
+      "why": "У карибській будові *para yo entender* слово *yo* — підмет інфінітива: зрозуміти мав сам оповідач. Загальною мовою — *para que yo la entendiera mejor*."
+    },
+    {
+      "id": "american-spanish-regions-13",
+      "type": "choice",
+      "q": "«De mi mamá su casa es muy grande», — каже мешканка перуанських Анд. Чий дім великий?",
+      "options": [
+        "її мами",
+        "її власний",
+        "маминої подруги",
+        "усіх сусідів"
+      ],
+      "answer": 0,
+      "why": "*De mi mamá su casa* = *la casa de mi mamá*: спершу власниця, а *su* повторює її. Другого дому чи іншої людини тут немає."
+    },
+    {
+      "id": "american-spanish-regions-14",
+      "type": "choice",
+      "q": "У якій країні *vos*, *tú* та *usted* живуть поруч як три звертання до однієї людини?",
+      "options": [
+        "в Іспанії",
+        "у Гватемалі",
+        "на Кубі",
+        "у Пуерто-Рико"
+      ],
+      "answer": 1,
+      "why": "У Центральній Америці, зокрема в Гватемалі, є всі три. На Кубі й у Пуерто-Рико переважають *tú* й *usted*, так само і в Іспанії."
+    },
+    {
+      "id": "american-spanish-regions-15",
+      "type": "choice",
+      "q": "Señores, ustedes ___ toda la razón.",
+      "options": [
+        "tiene",
+        "tenemos",
+        "tienen",
+        "tenés"
+      ],
+      "answer": 2,
+      "why": "У всіх країнах до *señores* на *ustedes* — третя особа множини: *tienen*. *Tiene* — для *usted*, *tenés* — для *vos*, *tenemos* — для *nosotros*."
+    },
+    {
+      "id": "american-spanish-regions-16",
+      "type": "fill",
+      "q": "На Кубі: «¿Cómo tú estás?» Загальною мовою: «¿Cómo ___ (estar), Ana?»",
+      "answer": [
+        "estás"
+      ],
+      "hint": "(tú)",
+      "why": "У загальній мові займенник у питанні зайвий: особу показує дієслово *estás*. На Карибах *tú* стоїть перед ним."
+    },
+    {
+      "id": "american-spanish-regions-17",
+      "type": "fill",
+      "q": "У Каракасі: «No quiero más nada». Загальною мовою: «No quiero nada ___».",
+      "answer": [
+        "más"
+      ],
+      "why": "Загальний порядок — *nada más*, карибський — *más nada*. Зміст той самий: «більше нічого»."
+    },
+    {
+      "id": "american-spanish-regions-18",
+      "type": "fill",
+      "q": "В Еквадорі: «Deme abriendo la puerta». Загальною мовою: «Por favor, ___ (abrir, usted) la puerta».",
+      "answer": [
+        "abra",
+        "ábrame"
+      ],
+      "why": "*Dar* + gerundio тут — м'яке прохання на *usted*. Його загальний відповідник — звичайний наказ *abra* з *por favor*; *ábrame* — «відчиніть мені» — теж підходить."
+    },
+    {
+      "id": "american-spanish-regions-19",
+      "type": "fill",
+      "q": "У Чилі другові: «Tú tenís razón, po». Загальною мовою: «Tú ___ (tener) razón».",
+      "answer": [
+        "tienes"
+      ],
+      "why": "*Tenís* — чилійська розмовна форма для *tú*. У загальній мові — *tienes*, зі зміною голосної *e → ie*."
+    },
+    {
+      "id": "american-spanish-regions-20",
+      "type": "fill",
+      "q": "¿Qué tan caros ___ (ser) los boletos para el concierto de mañana?",
+      "answer": [
+        "son"
+      ],
+      "hint": "(presente)",
+      "why": "*Qué tan* змінює лише спосіб питати «наскільки». Дієслово все одно узгоджується з *los boletos*: *son*."
+    },
+    {
+      "id": "american-spanish-regions-21",
+      "type": "fill",
+      "q": "Ustedes me ___ (llamar) ayer por la tarde, ¿verdad, señores?",
+      "answer": [
+        "llamaron"
+      ],
+      "hint": "(indefinido)",
+      "why": "*Ustedes* — множина, тому *llamaron*. *Llamó* пасує лише до *usted*, і це правило спільне для всіх країн."
+    },
+    {
+      "id": "american-spanish-regions-22",
+      "type": "order",
+      "words": [
+        "Fue",
+        "ayer",
+        "cuando",
+        "lo",
+        "hice"
+      ],
+      "answer": [
+        "Fue ayer cuando lo hice",
+        "Ayer fue cuando lo hice",
+        "Cuando lo hice fue ayer"
+      ],
+      "hint": "Я зробив це саме вчора (загальною мовою).",
+      "why": "Загальна мова виділяє через *fue* і *cuando*; частини можна переставляти: *Ayer fue cuando lo hice*. Колумбійське *Lo hice fue ayer* каже те саме коротше."
+    },
+    {
+      "id": "american-spanish-regions-23",
+      "type": "order",
+      "words": [
+        "Al",
+        "final",
+        "no",
+        "voy",
+        "a",
+        "la",
+        "fiesta"
+      ],
+      "answer": [
+        "Al final no voy a la fiesta",
+        "No voy a la fiesta al final"
+      ],
+      "hint": "Я таки не піду на свято.",
+      "why": "*Al final no* — «таки ні», загальний відповідник мексиканського *siempre no*."
+    },
+    {
+      "id": "american-spanish-regions-24",
+      "type": "order",
+      "words": [
+        "Ustedes",
+        "no",
+        "quieren",
+        "nada",
+        "más"
+      ],
+      "answer": [
+        "Ustedes no quieren nada más",
+        "No quieren ustedes nada más",
+        "No quieren nada más ustedes"
+      ],
+      "hint": "Ви більше нічого не хочете.",
+      "why": "З *ustedes* — третя особа множини *quieren*; «більше нічого» в загальній мові — *nada más*, а на Карибах — *más nada*."
+    }
+  ]
+}

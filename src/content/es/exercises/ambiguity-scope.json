@@ -1,0 +1,346 @@
+{
+  "questions": [
+    {
+      "id": "ambiguity-scope-1",
+      "type": "choice",
+      "q": "«Luis no vino porque estuviera enfermo, sino porque quería verte». Чи прийшов Луїс?",
+      "options": [
+        "Ні, бо хворів.",
+        "Ні, бо не хотів нікого бачити.",
+        "Невідомо.",
+        "Так, щоб побачити тебе."
+      ],
+      "answer": 3,
+      "why": "Subjuntivo *estuviera* і *sino porque* показують, що *no* відкидає лише причину. Він прийшов, а справжня причина — *quería verte*."
+    },
+    {
+      "id": "ambiguity-scope-2",
+      "type": "choice",
+      "q": "Se fue pronto, pero no porque lo ___ mal, sino porque perdía el tren.",
+      "options": [
+        "tratarán",
+        "tratarían",
+        "trataran",
+        "tratar"
+      ],
+      "answer": 2,
+      "why": "Відкинута причина після *no porque* стоїть у subjuntivo: *trataran*. Futuro *tratarán* говорить про майбутнє, а він уже пішов; condicional *tratarían* та інфінітив такої причини не називають. Справжня причина після *sino porque* — в indicativo: *perdía*."
+    },
+    {
+      "id": "ambiguity-scope-3",
+      "type": "choice",
+      "q": "Яке речення однозначно каже, що машину не купили через ціну?",
+      "options": [
+        "No compré el coche porque fuera caro, sino porque me gustaba.",
+        "Como era caro, no compré el coche.",
+        "Compré el coche, aunque era caro.",
+        "Compré el coche, y no porque fuera caro."
+      ],
+      "answer": 1,
+      "why": "*Como* + причина на початку не лишає сумнівів: спершу чому, потім *no compré*. В інших реченнях машину купили."
+    },
+    {
+      "id": "ambiguity-scope-4",
+      "type": "choice",
+      "q": "«No todos aprobaron». Що це означає?",
+      "options": [
+        "Хтось склав, а хтось ні.",
+        "Не склав ніхто.",
+        "Склали всі.",
+        "Склав лише один."
+      ],
+      "answer": 0,
+      "why": "*No* стоїть перед *todos* і заперечує саме «всі». «Ніхто» було б *no aprobó ninguno*."
+    },
+    {
+      "id": "ambiguity-scope-5",
+      "type": "choice",
+      "q": "Яке речення каже, що іспиту не склав жоден учень?",
+      "options": [
+        "No aprobaron todos.",
+        "No todos aprobaron.",
+        "No solo aprobó uno.",
+        "No aprobó ninguno."
+      ],
+      "answer": 3,
+      "why": "«Жоден» — *ninguno*, після дієслова з *no*. *No todos* і *no aprobaron todos* — «не всі», а *no solo aprobó uno* — «склав не лише один»."
+    },
+    {
+      "id": "ambiguity-scope-6",
+      "type": "choice",
+      "q": "«Solo no vino Ana». Хто прийшов?",
+      "options": [
+        "лише Ана",
+        "ніхто",
+        "усі, крім Ани",
+        "Ана та ще хтось"
+      ],
+      "answer": 2,
+      "why": "*Solo* стоїть перед *no vino Ana*: єдина, кого не було, — Ана. «Прийшла не лише Ана» — це *No solo vino Ana*, у зворотному порядку."
+    },
+    {
+      "id": "ambiguity-scope-7",
+      "type": "choice",
+      "q": "«También Ana habla ruso». Що випливає з речення?",
+      "options": [
+        "Ана знає кілька мов.",
+        "Російською говорить ще хтось.",
+        "Лише Ана говорить російською.",
+        "Ана не говорить російською."
+      ],
+      "answer": 1,
+      "why": "*También* стоїть перед *Ana*, тож додаємо людину: і вона теж. Про ще одну мову було б *Ana habla también ruso*."
+    },
+    {
+      "id": "ambiguity-scope-8",
+      "type": "choice",
+      "q": "«Eva fue a la boda de Pablo con su hermano». Чий це брат?",
+      "options": [
+        "Еви або Пабло: речення цього не каже",
+        "тільки Еви",
+        "тільки Пабло",
+        "того, хто це розповідає"
+      ],
+      "answer": 0,
+      "why": "*Su* — і «її», і «його», тому обидва прочитання можливі. Брат оповідача був би *mi hermano*."
+    },
+    {
+      "id": "ambiguity-scope-9",
+      "type": "choice",
+      "q": "Як однозначно сказати, що це брат Еви? «Eva fue a la boda de Pablo con ___».",
+      "options": [
+        "su hermano",
+        "el hermano de él",
+        "el hermano de usted",
+        "el hermano de ella"
+      ],
+      "answer": 3,
+      "why": "*De ella* вказує на жінку, а жінка в реченні одна — Ева. *Su* лишає сумнів, *de él* — це брат Пабло, *de usted* — Ваш."
+    },
+    {
+      "id": "ambiguity-scope-10",
+      "type": "choice",
+      "q": "Ha llamado la hermana de Luis, ___ está embarazada de seis meses.",
+      "options": [
+        "el cual",
+        "lo cual",
+        "la cual",
+        "cual"
+      ],
+      "answer": 2,
+      "why": "Вагітна сестра, тому жіночий рід: *la cual*. *El cual* — це Луїс, *lo cual* — уся попередня думка, а *cual* тут без артикля не вживають."
+    },
+    {
+      "id": "ambiguity-scope-11",
+      "type": "choice",
+      "q": "«Vi a Ana al salir yo del cine». Хто виходив із кіно?",
+      "options": [
+        "Ана",
+        "той, хто розповідає",
+        "обоє",
+        "невідомо"
+      ],
+      "answer": 1,
+      "why": "Підмет інфінітива названо: *al salir yo* — «коли я виходив». Речення *Vi a Ana saliendo del cine* лишало б сумнів."
+    },
+    {
+      "id": "ambiguity-scope-12",
+      "type": "choice",
+      "q": "«¿A quién llamó Ana?» Про що питають?",
+      "options": [
+        "Кому подзвонила Ана?",
+        "Хто подзвонив Ані?",
+        "Чому Ана подзвонила?",
+        "Чи дзвонила Ана комусь?"
+      ],
+      "answer": 0,
+      "why": "*A quién* — додаток, отже, дзвонила Ана. «Хто подзвонив Ані?» — *¿Quién llamó a Ana?*: *a* стоїть уже перед іменем."
+    },
+    {
+      "id": "ambiguity-scope-13",
+      "type": "choice",
+      "q": "—¿___ llamó a Ana? —Su jefe, a las ocho.",
+      "options": [
+        "A quién",
+        "Para quién",
+        "Con quién",
+        "Quién"
+      ],
+      "answer": 3,
+      "why": "Питаємо про підмет («хто?»), бо *a* вже стоїть перед *Ana*. З *A quién* у реченні було б два додатки й жодного підмета."
+    },
+    {
+      "id": "ambiguity-scope-14",
+      "type": "choice",
+      "q": "Pedro quiere casarse con una sueca que ___ barco, pero todavía no conoce a ninguna.",
+      "options": [
+        "tiene",
+        "tenía",
+        "tenga",
+        "tuvo"
+      ],
+      "answer": 2,
+      "why": "Він ще нікого не знає, отже, це будь-яка шведка з човном — subjuntivo *tenga*. Indicativo *tiene* описував би конкретну жінку, а її поки немає."
+    },
+    {
+      "id": "ambiguity-scope-15",
+      "type": "choice",
+      "q": "Яке речення однозначно каже, що ворогів бояться інші?",
+      "options": [
+        "El miedo que sentían los enemigos era enorme.",
+        "Les paralizaba el miedo a los enemigos.",
+        "Los enemigos tenían miedo.",
+        "Los enemigos temblaban de miedo."
+      ],
+      "answer": 1,
+      "why": "*Miedo a* називає те, чого бояться: «страх перед ворогами». В інших реченнях бояться самі вороги."
+    },
+    {
+      "id": "ambiguity-scope-16",
+      "type": "fill",
+      "q": "No aceptó el puesto porque se lo ___ (pedir) su padre, sino porque le interesaba de verdad.",
+      "answer": [
+        "pidiera",
+        "pidiese"
+      ],
+      "hint": "(imperfecto: який спосіб?)",
+      "why": "Причину відкидаємо (*no… porque…, sino porque*), тому imperfecto de subjuntivo: *pidiera* або *pidiese*. Посаду він прийняв."
+    },
+    {
+      "id": "ambiguity-scope-17",
+      "type": "fill",
+      "q": "Ana no vino a la reunión y Luis ___ vino.",
+      "answer": [
+        "tampoco"
+      ],
+      "hint": "(теж не)",
+      "why": "«Теж не» — одне слово *tampoco*; перед дієсловом воно вже містить заперечення, тож *no* не потрібне."
+    },
+    {
+      "id": "ambiguity-scope-18",
+      "type": "fill",
+      "q": "Llamó no porque tuviera miedo, ___ porque necesitaba hablar con alguien.",
+      "answer": [
+        "sino"
+      ],
+      "hint": "(а)",
+      "why": "Одну причину відкидаємо, іншу ставимо на її місце: *no porque…, sino porque*. *Pero* після такого заперечення не стоїть, бо воно додає, а не замінює."
+    },
+    {
+      "id": "ambiguity-scope-19",
+      "type": "fill",
+      "q": "¿___ quién esperaba Luis, a Marta o a su madre?",
+      "answer": [
+        "A"
+      ],
+      "hint": "(прийменник)",
+      "why": "Луїс чекає, а Марта чи мати — додаток, людина, тому *a*: *¿A quién…?* Підказка — *a Marta o a su madre*."
+    },
+    {
+      "id": "ambiguity-scope-20",
+      "type": "fill",
+      "q": "No ___ aprobaron: tres alumnos tendrán que repetir el examen.",
+      "answer": [
+        "todos"
+      ],
+      "hint": "(усі)",
+      "why": "Троє не склали, решта склала: «не всі» — *no todos*. *Ninguno* суперечило б другій частині."
+    },
+    {
+      "id": "ambiguity-scope-21",
+      "type": "fill",
+      "q": "No empezamos ___ que llegó Ana.",
+      "answer": [
+        "hasta"
+      ],
+      "hint": "(доки)",
+      "why": "«Не почали, доки не прийшла» — *no… hasta que*. *No* стоїть при дієслові, а не перед *hasta*."
+    },
+    {
+      "id": "ambiguity-scope-22",
+      "type": "fill",
+      "q": "Señora Gil, ¿este coche es de su marido o es de ___?",
+      "answer": [
+        "usted"
+      ],
+      "hint": "(Ваша, ввічливо)",
+      "why": "*Su* могло б означати і «Ваш», і «його», тому власника називаємо прямо: *de usted*."
+    },
+    {
+      "id": "ambiguity-scope-23",
+      "type": "order",
+      "words": [
+        "No",
+        "todos",
+        "los",
+        "vecinos",
+        "firmaron",
+        "la",
+        "carta"
+      ],
+      "answer": [
+        "No todos los vecinos firmaron la carta",
+        "No firmaron la carta todos los vecinos",
+        "No firmaron todos los vecinos la carta"
+      ],
+      "hint": "Не всі сусіди підписали листа.",
+      "why": "*No* перед *todos* заперечує саме «всі». Порядок *Todos los vecinos no firmaron* був би двозначний."
+    },
+    {
+      "id": "ambiguity-scope-24",
+      "type": "order",
+      "words": [
+        "Ni",
+        "Ana",
+        "ni",
+        "Luis",
+        "quisieron",
+        "venir"
+      ],
+      "answer": [
+        "Ni Ana ni Luis quisieron venir",
+        "Ni Luis ni Ana quisieron venir"
+      ],
+      "hint": "Ні Ана, ні Луїс не захотіли прийти.",
+      "why": "*Ni… ni* перед дієсловом уже заперечує, другого *no* немає; дієслово — у множині."
+    },
+    {
+      "id": "ambiguity-scope-25",
+      "type": "order",
+      "words": [
+        "No",
+        "empezamos",
+        "hasta",
+        "que",
+        "llegó",
+        "Ana"
+      ],
+      "answer": [
+        "No empezamos hasta que llegó Ana",
+        "Hasta que llegó Ana no empezamos",
+        "No empezamos hasta que Ana llegó",
+        "Hasta que Ana llegó no empezamos"
+      ],
+      "hint": "Ми не починали, доки не прийшла Ана.",
+      "why": "*No* завжди при дієслові *empezamos*; частина з *hasta que* може стояти й на початку."
+    },
+    {
+      "id": "ambiguity-scope-26",
+      "type": "order",
+      "words": [
+        "A",
+        "quién",
+        "llamó",
+        "ayer",
+        "tu",
+        "hermana"
+      ],
+      "answer": [
+        "A quién llamó ayer tu hermana",
+        "A quién llamó tu hermana ayer"
+      ],
+      "hint": "Кому вчора подзвонила твоя сестра?",
+      "why": "*A quién* — додаток («кому»), а *tu hermana* — підмет, тому перед нею *a* немає."
+    }
+  ]
+}
