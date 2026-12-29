@@ -37,7 +37,7 @@ tags: [ya lo creo, ya podías, bien que, bien podría, a que, y todo, y tan, mis
 ## Vino enfermo y todo, ¡y tan caro!, no es para tanto
 
 - ***y todo*** — «аж, навіть, ще й», завжди **в кінці** групи й **незмінне**: *Ana fue a trabajar enferma **y todo**.* — Ана пішла на роботу навіть хвора. *Se presentó con sombrero **y todo**.* — Прийшов аж у капелюсі.
-- ***¡y tan*** + прикметник***!*** — підхоплює чуже слово: *—Es caro. —¡**Y tan caro**!* — Ще й який дорогий! Без прикметника — ***¡Y tanto!*** — «ще й як!»
+- ***¡y tan*** + прикметник ***!*** — підхоплює чуже слово: *—Es caro. —¡**Y tan caro**!* — Ще й який дорогий! Без прикметника — ***¡Y tanto!*** — «ще й як!»
 - ***No es para tanto*** — «не варто так перейматися»: *No llores, mujer, que **no es para tanto**.* Лише *tanto*: *tan* потребує прикметника.
 - ***Ni tanto ni tan calvo*** — «не впадаймо в крайнощі», жартівливе прислів'я.
 
@@ -50,11 +50,11 @@ tags: [ya lo creo, ya podías, bien que, bien podría, a que, y todo, y tan, mis
 ## Cualquiera diría, que no se diga, corre que te corre
 
 - ***Cualquiera diría que…*** — «можна подумати, що»: таке враження, хоч насправді це не так. *Siempre invitas tú: **cualquiera diría que** eres rico.* — Можна подумати, що ти багатій. Після *que* трапляються обидва способи.
-- ***¡Cualquiera*** + presente***!*** — іронічне «ніхто не»: *¡**Cualquiera lo entiende**!* — Та хто ж його зрозуміє!
+- ***¡Cualquiera*** + presente ***!*** — іронічне «ніхто не»: *¡**Cualquiera lo entiende**!* — Та хто ж його зрозуміє!
 - ***Que no se diga*** — «щоб потім не казали, покажімо себе»: *Otra ronda, **que no se diga**.*
-- ***¡Que*** + indicativo***!*** — попередження: *¡**Que viene** el jefe!* — Обережно, шеф іде!
+- ***¡Que*** + indicativo ***!*** — попередження: *¡**Que viene** el jefe!* — Обережно, шеф іде!
 - **дієслово + *que te* + те саме дієслово** — дія без упину: *Se pasaron la tarde **habla que te habla**.* — Цілий вечір говорили й говорили. Так само *corre que te corre*.
-- ***¡Si*** + indicativo***!*** на початку репліки — «та ж»: *¡**Si** ya lo sabe!* — Та він же знає! Це не умова й не наголошене *sí*, про яке йдеться в «Виділення: fue Ana quien, lo que quiero es, sí que».
+- ***¡Si*** + indicativo ***!*** на початку репліки — «та ж»: *¡**Si** ya lo sabe!* — Та він же знає! Це не умова й не наголошене *sí*, про яке йдеться в «Виділення: fue Ana quien, lo que quiero es, sí que».
 
 ## Регістр і тон
 
