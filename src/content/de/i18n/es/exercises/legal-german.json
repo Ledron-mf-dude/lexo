@@ -1,0 +1,137 @@
+{
+  "legal-german-1": {
+    "q": "„Der Mieter trägt die Kosten der Reinigung.“ ¿Qué dice esta cláusula del contrato?",
+    "options": [
+      "El arrendatario tiene que pagar la limpieza.",
+      "El arrendatario puede pagar la limpieza si quiere.",
+      "Hasta ahora, el arrendatario pagaba él mismo la limpieza.",
+      "Al arrendatario le devolverán el dinero de la limpieza."
+    ],
+    "why": "En un contrato, el Präsens no describe una costumbre, sino que fija una norma: *trägt die Kosten* — «tiene que asumir los gastos». El derecho a elegir sería *kann … tragen*."
+  },
+  "legal-german-2": {
+    "why": "*Haben* + *zu* + infinitivo expresa una obligación del sujeto: *hat zu zahlen*. *Ist … zu zahlen* tiene sentido pasivo, así que el sujeto tendría que ser el precio; detrás de *muss* y *soll* no hay *zu*."
+  },
+  "legal-german-3": {
+    "q": "„Der Vermieter ist berechtigt, die Räume nach Absprache zu besichtigen.“ ¿Qué significa?",
+    "options": [
+      "Tiene derecho a ver el inmueble.",
+      "Está obligado a ver el inmueble.",
+      "Tiene prohibido ver el inmueble.",
+      "Ya ha visto el inmueble."
+    ],
+    "why": "*Berechtigt sein* es tener derecho: el arrendador decide si lo ejerce. La obligación es *ist verpflichtet*; la prohibición, *darf nicht*."
+  },
+  "legal-german-4": {
+    "why": "Una condición sin conjunción empieza por el verbo: *Gibt der Mieter … zurück* = *Wenn der Mieter … zurückgibt*. Detrás de *wenn, sofern* y *soweit* faltaría el verbo al final, y *zurück* se quedaría sin él."
+  },
+  "legal-german-5": {
+    "why": "Detrás de *dass*, el verbo va al final del todo: *nicht verursacht hat*. Sin *dass*, el orden sería el normal: *es sei denn, er hat ihn nicht verursacht*."
+  },
+  "legal-german-6": {
+    "q": "Contrato: „Die Kaution wird grundsätzlich verzinst.“ ¿Cómo hay que entenderlo?",
+    "options": [
+      "La fianza genera intereses por regla general, pero puede haber excepciones.",
+      "La fianza genera intereses siempre, sin ninguna excepción.",
+      "La fianza no genera intereses nunca.",
+      "La fianza genera intereses solo si se acuerda por separado."
+    ],
+    "why": "En el lenguaje jurídico, *grundsätzlich* es «por regla general, si no se dispone otra cosa». El uso cotidiano «por principio, siempre» engaña aquí, así que busca más adelante las palabras *jedoch* o *es sei denn*."
+  },
+  "legal-german-7": {
+    "q": "„Soweit der Schaden versichert ist, haftet der Mieter nicht.“ El seguro cubre la mitad de los daños. ¿Qué pasa con el resto?",
+    "options": [
+      "Del resto responde el arrendatario.",
+      "Del resto no responde nadie.",
+      "El seguro tiene que pagar lo que falta.",
+      "El contrato deja de tener validez."
+    ],
+    "why": "*Soweit* es «en la medida en que»: el arrendatario queda libre solo de la parte asegurada. El resto no entra en la excepción."
+  },
+  "legal-german-8": {
+    "q": "„Widerspricht der Käufer nicht binnen zwei Wochen, gilt die Ware als genehmigt.“ El comprador lleva tres semanas sin decir nada. ¿Qué significa eso?",
+    "options": [
+      "Se considera que ha aceptado la mercancía.",
+      "Se considera que ha rechazado la mercancía.",
+      "Tiene que volver a confirmar la compra.",
+      "Puede oponerse en cualquier momento."
+    ],
+    "why": "*Gilt als* es una ficción: el silencio equivale al consentimiento, aunque nadie lo haya expresado. El plazo para oponerse (*binnen zwei Wochen*) ya ha pasado."
+  },
+  "legal-german-9": {
+    "why": "*Unbeschadet* + genitivo: *die Rechte → der Rechte*. El dativo plural sería *den Rechten*, y detrás de esta preposición no es correcto."
+  },
+  "legal-german-10": {
+    "q": "¿Qué significa „unbeschadet seiner übrigen Rechte“?",
+    "options": [
+      "conserva sus demás derechos",
+      "pierde sus demás derechos",
+      "se han vulnerado sus demás derechos",
+      "sus demás derechos dependen del tribunal"
+    ],
+    "why": "*Unbeschadet* es «sin perjuicio de»: la nueva cláusula no quita nada a los demás derechos. El parecido con *Schaden* («daño») hace pensar en una vulneración, pero el prefijo *un-* la niega."
+  },
+  "legal-german-11": {
+    "why": "*Sich verpflichten zu* + dativo: *zu der → zur Lieferung*. Es la «a» de «obligarse a»: «se obliga a la entrega»."
+  },
+  "legal-german-12": {
+    "why": "*Jemanden von etwas befreien* + dativo es eximir de una obligación. *Aus* solo se usa con un lugar o una situación apurada: *aus dem Gefängnis befreien*."
+  },
+  "legal-german-13": {
+    "q": "Lea mietet eine Wohnung von Herrn Weber. ¿Quién tiene el Besitz y quién, el Eigentum?",
+    "why": "*Besitz* es tener de hecho la cosa; *Eigentum*, que te pertenezca. La arrendataria usa la vivienda, y el propietario sigue siendo Herr Weber."
+  },
+  "legal-german-14": {
+    "q": "„Der Mieter hat Mängel unverzüglich zu melden.“ ¿Cuándo hay que avisar de un defecto?",
+    "options": [
+      "Sin demora que se pueda evitar.",
+      "El día en que termine el contrato.",
+      "Cuando le venga bien al arrendatario.",
+      "Solo cuando lo pregunte el dueño."
+    ],
+    "why": "*Unverzüglich* no es necesariamente en el mismo instante (*sofort*), pero sí sin una demora injustificada. No permite esperar a una ocasión cómoda."
+  },
+  "legal-german-15": {
+    "hint": "(artículo determinado)",
+    "why": "*Vorbehaltlich* + genitivo: *der Beschluss → des Beschlusses*. La terminación *-es* del sustantivo también muestra el genitivo."
+  },
+  "legal-german-16": {
+    "why": "Detrás de *hat … zu* va un infinitivo: *zu prüfen*. La forma conjugada *prüft* solo sería posible sin *hat … zu*."
+  },
+  "legal-german-17": {
+    "hint": "(la acción detrás de «está obligado»)",
+    "why": "*Verpflichtet sein* pide *zu* + infinitivo: *zu liefern*. Es como en español: «está obligado **a** entregar»."
+  },
+  "legal-german-18": {
+    "hint": "(preposición)",
+    "why": "*Haften für* + acusativo es «responder de». Con este sentido no se combina con *auf*."
+  },
+  "legal-german-19": {
+    "hint": "(preposición)",
+    "why": "*Anspruch auf* + acusativo es el derecho a exigir algo. En español decimos «derecho **a**», pero aquí no va *zu*."
+  },
+  "legal-german-20": {
+    "hint": "(die Hausordnung; artículo determinado)",
+    "why": "*Nach Maßgabe* + genitivo: *die Hausordnung → der Hausordnung* — «según lo que establece el reglamento del edificio»."
+  },
+  "legal-german-21": {
+    "hint": "(der Vertrag; artículo determinado)",
+    "why": "*Einen Vertrag kündigen*: complemento directo en acusativo, sin preposición. En dativo solo va la persona: *dem Mieter kündigen*."
+  },
+  "legal-german-22": {
+    "hint": "Si el comprador se retrasa en el pago, el vendedor puede exigir intereses. (empieza por la condición)",
+    "why": "La condición sin *wenn* la abre el verbo *kommt*; la parte principal, *so*, y detrás va directamente *kann*."
+  },
+  "legal-german-23": {
+    "hint": "El arrendatario no puede subarrendar el inmueble.",
+    "why": "*Darf nicht* es una prohibición. Con el verbo modal, *untervermieten* no se separa y va al final."
+  },
+  "legal-german-24": {
+    "hint": "salvo pacto en contrario (parte de una oración)",
+    "why": "Es una fórmula fija de los contratos, literalmente «si no se ha acordado otra cosa»: *sofern* es una conjunción, por eso *ist* va al final del todo, detrás del Partizip II."
+  },
+  "legal-german-25": {
+    "hint": "salvo que haya pagado a tiempo (parte de una oración)",
+    "why": "Detrás de *dass*, el auxiliar *hat* va el último: *gezahlt hat*. *Er hat gezahlt* solo es posible sin *dass*."
+  }
+}

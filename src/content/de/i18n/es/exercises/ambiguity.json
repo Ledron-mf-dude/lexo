@@ -1,0 +1,139 @@
+{
+  "ambiguity-1": {
+    "q": "¿Dónde se dice sin ambigüedad quién tiene los prismáticos?",
+    "why": "La oración de relativo *der ein Fernglas hatte* se refiere solo a *Mann*. En las demás oraciones, el grupo *mit dem Fernglas* puede explicar tanto la acción («a través de los prismáticos») como a la persona («que lleva prismáticos»)."
+  },
+  "ambiguity-2": {
+    "q": "„Ich kenne Lea besser als ihn.“ ¿Qué significa?",
+    "options": [
+      "Conozco a Lea mejor que a él.",
+      "Conozco a Lea mejor de lo que él la conoce.",
+      "Lea me conoce mejor que él.",
+      "Él conoce a Lea mejor que yo."
+    ],
+    "why": "*Ihn* es acusativo, igual que *Lea*, así que comparamos a las dos personas que conozco. «Que él» (la conoce) sería *als er*."
+  },
+  "ambiguity-3": {
+    "q": "„Ich kenne Lea besser als er.“ ¿Qué significa?",
+    "options": [
+      "Conozco a Lea mejor de lo que él la conoce.",
+      "Conozco a Lea mejor que a él.",
+      "Lea me conoce mejor que a él.",
+      "Él conoce a Lea mejor que yo."
+    ],
+    "why": "*Er* es nominativo, como *ich*: comparamos quién conoce mejor a Lea. Si se tratara de «que a él», pondría *als ihn*."
+  },
+  "ambiguity-4": {
+    "why": "La segunda oración lo aclara: comparamos a las personas **a las que** ayudas. *Helfen* pide dativo, por eso *als ihr*. *Sie* significaría que mi hermana también me ayuda; *ihnen* es «a ellos», y la hermana es una sola."
+  },
+  "ambiguity-5": {
+    "why": "Comparamos *mich* y *dich*: a quién entiende Tom. Los dos van en acusativo. *Du* significaría «mejor de lo que tú me entiendes», pero la continuación *Dich versteht er nie* lo descarta."
+  },
+  "ambiguity-6": {
+    "why": "El grupo *kaum aufgewacht* toma el sujeto de la oración principal. Solo *ich* puede despertarse. En las otras opciones se despertaría el teléfono o la llamada."
+  },
+  "ambiguity-7": {
+    "q": "„Laut singend, traf Tom seine Nachbarin.“ ¿Quién cantaba?",
+    "options": [
+      "Tom",
+      "la vecina",
+      "los dos juntos",
+      "la oración no permite saberlo"
+    ],
+    "why": "Un participio al principio se refiere al sujeto de la oración principal, que es *Tom*. Si cantara la vecina, habría que decir *Tom traf seine Nachbarin, die laut sang*."
+  },
+  "ambiguity-8": {
+    "q": "„Den Sohn liebt die Mutter.“ ¿Quién quiere a quién?",
+    "options": [
+      "La madre quiere al hijo.",
+      "El hijo quiere a la madre.",
+      "La madre y el hijo se quieren el uno al otro.",
+      "La oración no permite saberlo."
+    ],
+    "why": "*Den Sohn* es acusativo, es decir, complemento, aunque vaya en primer lugar. El sujeto es *die Mutter*. El masculino elimina la ambigüedad, inevitable en *Die Mutter liebt die Tochter*."
+  },
+  "ambiguity-9": {
+    "q": "¿Qué oración no se puede leer de dos maneras?",
+    "why": "En la pasiva, *von der Mutter* muestra quién realiza la acción. En las demás oraciones, el nominativo y el acusativo son iguales, así que en teoría el complemento puede ir delante."
+  },
+  "ambiguity-10": {
+    "q": "Lukas half Tom, weil ___ Auto kaputt war. (El coche es de Tom.)",
+    "why": "*Dessen* se refiere al último hombre nombrado, es decir, a Tom. *Sein* también podría referirse a Lukas, y *deren* e *ihr* son femenino o plural."
+  },
+  "ambiguity-11": {
+    "q": "Son viejos solo los hombres; las mujeres, de cualquier edad. ¿Dónde se dice sin ambigüedad?",
+    "why": "El adjetivo afecta a lo que va **detrás** de él, por eso ponemos *alte* solo delante de la última palabra. En *alte Männer und Frauen* puede referirse a los dos sustantivos."
+  },
+  "ambiguity-12": {
+    "q": "Titular: „Polizei fasst Dieb mit Hund“. En realidad, el perro ayudó a la policía. ¿Dónde se ve sin ambigüedad?",
+    "why": "*Mithilfe eines Hundes* nombra el medio con el que actuó la policía. *Mit dem Hund* deja los dos significados, y la oración de relativo le da el perro al ladrón."
+  },
+  "ambiguity-13": {
+    "q": "No se despidió Anna, sino su jefa. ¿Qué oración lo dice sin ambigüedad?",
+    "why": "*Diese* se refiere a la última nombrada, es decir, a *Chefin*. *Sie* puede ser cualquiera de las dos, y *Bevor Anna kündigte* dice lo contrario."
+  },
+  "ambiguity-14": {
+    "q": "Una tienda de camas se anuncia así: „Bei uns liegen Sie richtig.“ ¿Con qué significado figurado se juega?",
+    "options": [
+      "«acierta usted»",
+      "«se ha perdido usted»",
+      "«ahorra usted tiempo»",
+      "«llega usted tarde»"
+    ],
+    "why": "*Richtig liegen*, en sentido figurado, es «acertar, no equivocarse». Literalmente es «estar bien tumbado», y por eso la broma le va tan bien a una tienda de camas."
+  },
+  "ambiguity-15": {
+    "q": "„Er hat das Schild umgefahren.“ ¿Qué ha pasado con la señal?",
+    "options": [
+      "La ha derribado.",
+      "La ha rodeado.",
+      "No la ha visto y ha pasado de largo.",
+      "La ha llevado a otro sitio."
+    ],
+    "why": "El participio *umgefahren*, con *-ge-* en medio, es del verbo separable *umfahren* «derribar, atropellar». «Rodear» da *umfahren* sin *ge*: *Er hat das Schild umfahren*."
+  },
+  "ambiguity-16": {
+    "hint": "(der Bruder; ihr- en la forma adecuada)",
+    "why": "*Glauben*, cuando se trata de una persona, pide dativo. Comparamos *mir* y el hermano, por eso los dos van en dativo: *als ihrem Bruder*."
+  },
+  "ambiguity-17": {
+    "hint": "(Tom; pronombre)",
+    "why": "Comparamos *dich* y a Tom, las personas que conozco: acusativo *ihn*. *Er* significaría que Tom también te conoce, pero la continuación habla de mi trato con él."
+  },
+  "ambiguity-18": {
+    "hint": "(Oleh; pronombre)",
+    "why": "Comparamos los sujetos: *niemand kennt* y *er kennt*, por eso nominativo *er*."
+  },
+  "ambiguity-19": {
+    "why": "En la oración con sujeto propio, *ich*, se ve quién se despertó. *War* + Partizip II: *aufgewacht*."
+  },
+  "ambiguity-20": {
+    "q": "Ich hörte den Hund laut ___ (ladrar).",
+    "hint": "(infinitivo)",
+    "why": "Detrás de *hören* + acusativo va un infinitivo sin *zu*, y no hay duda de quién realiza la acción: ladra *der Hund*."
+  },
+  "ambiguity-21": {
+    "hint": "(el marido de Lea; una palabra que no se refiera a Anna)",
+    "why": "*Deren* se refiere a la última mujer nombrada, es decir, a Lea. *Ihren* podría significar también el marido de Anna."
+  },
+  "ambiguity-22": {
+    "hint": "(der Sohn; la que quiere es la madre)",
+    "why": "Si la que quiere es la madre, el hijo es complemento en acusativo: *den Sohn*. *Der Sohn* convertiría al hijo en sujeto."
+  },
+  "ambiguity-23": {
+    "hint": "Para que la ropa se seque más rápido, la tiendo en el balcón.",
+    "why": "Los sujetos son distintos: se seca la ropa y la tiendo yo. Por eso *damit* con su propio sujeto, como «para que», y no *um … zu*."
+  },
+  "ambiguity-24": {
+    "hint": "Cuando me desperté, sonaba el teléfono.",
+    "why": "La subordinada con *als* tiene su propio sujeto, *ich*, por eso queda claro quién se despertó. Detrás de la subordinada, la principal empieza por el verbo."
+  },
+  "ambiguity-25": {
+    "hint": "A la hija la quiere la madre.",
+    "why": "La pasiva muestra con *von* quién realiza la acción, así que el orden ya no puede confundir."
+  },
+  "ambiguity-26": {
+    "hint": "¿Por qué lo conoces mejor a él que a mí?",
+    "why": "Comparamos *ihn* y *mich*, los dos en acusativo. *Als ich* significaría «mejor de lo que yo lo conozco»."
+  }
+}
