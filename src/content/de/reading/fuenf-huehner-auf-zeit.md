@@ -58,7 +58,7 @@ Nachtrag, sieben Wochen später. Den letzten Satz zu § 6 nehme ich zurück. Vie
 ## Граматика
 - legal-german — *Als* Ei *im Sinne dieses Vertrages gilt* auch das beschädigte Ei. — Договір сам визначає свої слова: *gilt als* — «вважається», хай там що ми думаємо про розбите яйце. Обов'язки він теж формулює без *müssen*: *Die Mieterin hat die Tiere täglich zu füttern* означає «мусить».
 - verb-first-clauses — *Stirbt* ein Huhn an Altersschwäche, *ist* es Sache des Hofes. — Реальна умова без *wenn*: дієслово на першому місці в Indikativ, а головна частина теж починається з дієслова. У самому договорі перед ним стоїть ще *so*: *Kommt ein Tier … zu Schaden, so haftet die Mieterin*.
-- twin-formulas — Mündliche Nebenabreden sind *null und nichtig*. — Парна формула права: «недійсні». Порядок слів застиг, закінчень немає навіть біля множини *Nebenabreden*.
+- twin-formulas — Mündliche Nebenabreden sind *null und nichtig*. — Парна формула права: «недійсні». Порядок слів застиг: *nichtig und null* не кажуть. Обидва слова означають те саме, пара лише підсилює.
 - exclamations-irony — Aber *wer will schon* ein gebrauchtes Huhn? — Риторичне питання: заперечення немає, тож зміст заперечний — «нікому воно не потрібне». Сигнал — частка *schon*. Приписка наприкінці перетворює цю іронію на жарт автора над самим собою.
 
 ## Запитання
