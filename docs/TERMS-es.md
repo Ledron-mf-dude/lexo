@@ -129,7 +129,8 @@ replaces.
 ## Titles
 
 The final titles of the articles in Spanish. Translators use them verbatim as the article's `title` and as the text of
-every link to it. The category names are in the layer's `names.json`.
+every link to it. The category names are in the layer's `names.json`. The titles of C2 are in a table of their own,
+«Titles of the C2 topics» below.
 
 | Course | Slug | Title |
 |---|---|---|
@@ -1007,6 +1008,223 @@ Spanish course:
 | calco | *hacer sentido, aplicar a un trabajo* for *tener sentido, solicitar un puesto*; both are common in parts of Latin America: say so, as the base does | калька |
 | variedad del español | *el español de México, el español rioplatense*; not «dialecto»; give the country in brackets, as the base does | варіант іспанської |
 | voseo, seseo, aspiración de la *s*, yeísmo con sonido «sh» | *vos querés*; *casa* = *caza*; *loh amigoh*; *calle, yo* in Buenos Aires («rehilamiento» not used) | voseo, seseo, aspiración, «ш» |
+
+## Terms added with C2
+
+Terms the C2 topics of the German and Spanish courses need. Terms of the tables above stay as they are; in particular
+«риторичне питання» is «pregunta retórica», «іронія» «ironía», «сталий вислів» «expresión fija», «допуст» «concesión»,
+«відоме / нове» «información conocida / nueva» (not «tema / rema»), «перше місце» «posición 1», «книжне» «literario»
+(a form met in novels and essays) or «formal» (a report, a letter), and «здогад» «suposición». A row that widens an
+earlier one says so. The rule for German names holds: masculine and with their capital (*el Vorfeld*), the cases Spanish
+and in lower case (*el dativo libre*). «Los clásicos» are the authors; their language is «el alemán de los clásicos»,
+«el español de los clásicos», not «alemán antiguo», «español antiguo», which are other periods.
+
+Both courses:
+
+| Term | Used for | Base (uk) |
+|---|---|---|
+| úsalo; úsalo con cuidado; basta con reconocerlo | the three pieces of advice C2 articles give about a form (*úsala*, *reconocerla* for «la forma»); the same words in every article, «solo reconocer» in a table | вживайте; вживайте обережно; лише впізнавайте |
+| estilo elevado, solemne | *Ihm **gebührt** Dank*: the tone of a speech or an obituary; for *gehoben*; not «estilo alto»; «literario» and «formal» stay as in B2 | високий стиль, урочисте |
+| forma arcaica; anticuado, en desuso | *ward, frug*; *díjole, he menester*: no longer used / still heard, but old-fashioned; «arcaísmo» once and in `aliases` | архаїзм, архаїчна форма; застаріле |
+| vulgarismo; no admitido por la norma | *haiga, siéntensen*: outside the norm everywhere; a term of grammar, not a judgement of the speaker (not «inculto»); «regional» for what is at home in one area, «coloquial» for what everybody says | просторічне |
+| expresión idiomática | *den Nagel auf den Kopf treffen*, *tomar el pelo*: only for an expression with an image, whose sense does not follow from its words; every other set phrase stays «expresión fija»; «modismo» only in `aliases` | ідіома, фразеологізм |
+| refrán | *Wer andern eine Grube gräbt …*, *a quien madruga…*: a whole ready sentence; «proverbio», «dicho» only in `aliases` and `tags` | прислів’я, приказка |
+| parte fija, parte que cambia | what may change inside an expresión idiomática (person, tense, pronoun) and what may not (noun, number, article) | застигле; що можна змінити |
+| alusión; variación | a refrán cut short / changed for effect: *Cuando el río suena…*; *Viele Köche retten den Brei* | натяк; гра, переробка |
+| lítotes; decir menos de lo que se piensa | *nicht gerade billig*; *no está nada mal*: widens the C1 row: also praise or criticism made by denying the opposite; without a negation (*könnte besser sein*) use the plain words; not «atenuación», which stays for *yo diría que* | літота; применшення |
+| exageración | *seit einer Ewigkeit*; *te lo he dicho mil veces*; «hipérbole» only in `aliases` | перебільшення |
+| señal de ironía | praise that does not fit the situation, a small word, the word order, quotation marks | сигнал, ознака іронії |
+| ambigüedad, ambiguo; inequívoco, claro | *Er sah den Mann mit dem Fernglas*; *su hermano*: a sentence with two meanings, and the version with one; not «doble sentido», which is the deliberate joke | двозначність; однозначно, ясно |
+| a qué se refiere | what a word or a group belongs to: *mit dem Fernglas*; *solo*, *no*; «alcance» only in `aliases`, as in C1 | до чого належить, межі, обсяг |
+| el sujeto de la construcción | *Kaum aufgewacht, hörte **ich** …*; *la vi **saliendo** del cine*: whose action it is; «participio sin sujeto propio», not «participio colgante» | хто це робить |
+| cohesión del texto | what holds a text together; the term in the Spanish title, in running text «cómo se unen las frases»; not «coherencia» (only in `aliases`) | зв’язність тексту |
+| sustantivo que resume; que valora | ***Dieser Umstand** half den Dieben*; ***esta subida*** / ***este disparate***: one noun for the whole sentence before it, neutral or with a judgement; *Schalennomen* once, as the German name; «sustantivo encapsulador» only in `aliases`; not the «sustantivo de apoyo» of C1, which carries a clause | слово-пакунок; ціле речення одним іменником; з оцінкою |
+| remitir a lo anterior, a lo que sigue | *wie oben erwähnt*, *lo anterior* / *im Folgenden*, *lo siguiente*; «anáfora», «catáfora» once in the Spanish article | назад, уперед; анафора, катафора |
+| sustitución y elipsis | *el de Luis, lo están, hacerlo*; «elipsis», «omitir» as in C1 | заміна й пропуск |
+| paso de un tema a otro | *so viel zu …, kommen wir zu …* | перехід |
+| inciso | *Er ist – wer wüsste es nicht – ein Kenner*; *El médico, dice el paciente, está enfermo*: words put into a sentence without changing it; not «paréntesis», which are the signs ( ); *Parenthese* once, as the German name | вставка, вставне речення |
+| raya; paréntesis; punto | with the signs of B2 (coma, dos puntos, punto y coma, comillas); the *Gedankenstrich* is a «raya», the hyphen of *Vor- und Nachteile* a «guion»; the German dash has a space on each side, the Spanish raya is attached to the inciso | тире; дужки; крапка |
+| oración sin verbo | *Kein Wort. Nur Regen.*; *Un desastre.*; *de tal palo, tal astilla* | речення без дієслова |
+| recurso (de estilo) | the general word for the devices of an essay or a column; not «truco», «figura» | прийом, засіб |
+| paralelismo, simetría | the same form in every part of a series; a rule for pairs (*tanto por… como por*), a recurso elsewhere | паралелізм, паралель, симетрія |
+| quiasmo, zeugma | crossed order; one verb with two unlike objects (*Er nahm den Hut und Abschied*); el quiasmo, el zeugma; each explained once in plain words | хіазм, порядок навхрест; зевгма |
+| repetición al principio; serie sin conjunción, con muchas conjunciones | *Hay quien… Hay quien…*; *llegó, miró, se fue*; *y… y… y*; «asíndeton», «polisíndeton» once each, as the base does; do not call the repetition «anáfora», which is the word for lo anterior | повтор початку; асиндетон, полісиндетон |
+| ensayo, columna; Feuilleton | *Feuilleton*: the arts pages of a German newspaper; kept in German, explained once (not «folletín») | есе, колонка; Feuilleton |
+| tratamiento | how a person is addressed: *Er, Ihr* to one person; *vuestra merced, vos, tú*; as in «tratamiento de usted» | звертання |
+| lenguaje jurídico; contrato, ley, cláusula, las partes | «cláusula» only for a point of a contract, never for an oración; not «lenguaje administrativo» (C1), which is that of offices | юридична мова: договір, закон, пункт, сторони |
+| obligación, derecho, prohibición | *hat zu zahlen, ist berechtigt, darf nicht*; *deberá, podrá, no podrá* | обов’язок, право, заборона |
+| presente, futuro con valor de obligación | *Der Mieter **trägt** die Kosten*; *el cliente **abonará***: the form states what must be done; for the Ukrainian «припис» as a noun: «norma» | припис |
+| condición, excepción, plazo, consecuencia | the questions to a long legal sentence: quién, qué debe hacer, con qué condición, hasta cuándo, salvo qué | умова, виняток, строк, наслідок |
+| arrendador, arrendatario | *Vermieter, Mieter*; the words of the contract; «casero», «inquilino» once as the everyday words, for a home | орендодавець, орендар |
+| fianza; rescisión; daños y perjuicios; responder de | *Kaution*; *Kündigung* (the verb *kündigen*: rescindir); *Schadenersatz*; *haften für*; «resolución» only where the Spanish text has it | застава; розірвання; збитки, відшкодування; відповідати за |
+
+German course:
+
+| Term | Used for | Base (uk) |
+|---|---|---|
+| verbo semimodal | *pflegen, drohen, versprechen, scheinen, vermögen, wissen, verstehen* + *zu* + infinitivo; *Halbmodale* once, as the German name; «significado semimodal» against the full verb | напівмодальне дієслово |
+| peligro, amenaza; buenas perspectivas, promesa | *Das Dach **droht** einzustürzen* (= amenaza con derrumbarse: Spanish has the same double use) / *Er **droht** mit einer Klage*; *Der Abend **verspricht** …* / *Sie **versprach** mir …* | небезпека, погроза; сподівання, обіцянка |
+| complemento en genitivo | *Wir gedenken **der Toten***; the B2 «verbo con genitivo» names the verbs; not «genitivo objetivo» (C1), which is *die Untersuchung **des Falls*** | додаток у Genitiv |
+| persona en acusativo, cosa en genitivo | *Man bezichtigte **ihn der Lüge*** | особа в Akkusativ, річ у Genitiv |
+| genitivo adverbial, acusativo adverbial | *eines Tages, schweren Herzens*; *den ganzen Tag*: the case alone says when or how, without a preposition | Genitiv і Akkusativ обставини |
+| acusativo absoluto | ***Den Hut in der Hand**, betrat er das Zimmer* = sombrero en mano; *absoluter Akkusativ* once; as «construcción absoluta» in the Spanish course | absoluter Akkusativ |
+| dativo libre | *Er trug **ihr** den Koffer*: a dative the verb does not require; *freier Dativ* once | вільний Dativ |
+| persona beneficiada, persona afectada | *trug **ihr** den Koffer*; ***mir** ist die Vase heruntergefallen* (= se me ha caído el jarrón); as in the Spanish course (B1, C1) | на чию користь; потерпілий, прикра подія |
+| dativo que indica el poseedor | ***Ihr** zitterten die Hände* (= le temblaban las manos); as «pronombre que indica el poseedor» in the Spanish course; *Pertinenzdativ* once; «dativo posesivo» only in `aliases` | Dativ належності, Pertinenzdativ |
+| medida para alguien | *Das ist **mir** zu laut*: too loud for whom; the dative with *zu* and *genug* | міра для когось, чиєю міркою |
+| *mir* de interés | *Fall **mir** nicht!* (= no te me caigas); the «dativo de interés» of the Spanish course; «dativo ético» (*Dativus ethicus*) once and in `aliases` | емоційне mir, Dativus ethicus |
+| estilo indirecto libre (erlebte Rede) | *Morgen **reiste** er ab*: the C1 term of the Spanish course; the German name in the title of the section and once in the text, feminine: *la erlebte Rede* | невласне-пряма мова, erlebte Rede |
+| monólogo interior | the character’s thoughts in the first person and the present | внутрішній монолог |
+| forma antigua del Konjunktiv II | *hülfe, stürbe, würfe*: another vowel than in the Präteritum | давня форма Konjunktiv II |
+| deseo fijo | *Lang **lebe** …!, Gott **behüte**!* (= ¡viva!, ¡Dios nos libre!): Konjunktiv I in an expresión fija | застиглі побажання |
+| verbo en la posición 1 | *Kommt es zu einem Schaden, …*; *wusste er doch*; *mag er auch*: neither a question nor an order; widens the B2 «condición sin *wenn*» to cause, concession and the start of a joke; «V1» only in `aliases` | дієслово на першому місці |
+| *das* omitido | *Weiß ich nicht. Mache ich.*; coloquial | випущене das |
+| participio o infinitivo en la posición 1 | ***Gelesen** habe ich es nicht* (= leerlo, no lo he leído); «Vorfeld» once, as in B2; «topicalización» only in `aliases` | дієслово на початку |
+| *tun* + infinitivo | *Singen **tut** er gern* (standard, with the infinitive in position 1); *Er tut singen* (coloquial) | навіщо tun |
+| grupo partido | ***Geld** hat er **keins***: the noun in position 1, its quantity word inside the sentence | розірвана група |
+| contraste; novedad con énfasis | the two reasons to put something unusual in position 1 | тема для контрасту; новина з наголосом |
+| anunciar el tema | *Was mich betrifft, …* (= en cuanto a mí); *Dass er kommt, das weiß ich* | рамка теми |
+| forma fuerte, forma débil | *schuf* / *schaffte*, *hing* / *hängte*: only where one infinitive has both; elsewhere «irregular», «regular», «mixto» | сильна, слабка форма |
+| desarrollo de la acción: comienzo, final, repetición | ***an**lesen, **aus**lesen, **nach**sprechen*; *Aktionsart* once, as the German name; not «aspecto» | перебіг дії, спосіб дії |
+| significado que no se deduce de las partes | *einsehen, zugeben, vorgeben* | значення зсунулося |
+| resultado de la acción; adjetivo de resultado | *sich **satt** essen, den Teller **leer** essen*, against the state during the action (*den Tee **heiß** trinken*); «construcción resultativa» only in `aliases`; «estado resultante» stays for *estar* + participio | дія та її результат; стан |
+| cómo resulta algo al usarlo | *Hier lebt es sich gut* (= aquí se vive bien), *das Buch liest sich leicht* (= se lee con facilidad); «construcción media» only in `aliases` | яке воно в користуванні |
+| pareja fija de palabras | *klipp und klar, Hab und Gut* (as *sano y salvo*); *Zwillingsformel* once; also for *daños y perjuicios*; «binomio» only in `aliases`; not «conjunción correlativa», not the «pares de palabras» of the tilde | парний вислів |
+| subordinada como exclamación | *Was der alles weiß!, Dass du das noch weißt!* | підрядне без головного |
+| combinación de partículas, cadena de partículas | *doch mal, denn eigentlich*; *es dir ja wohl*: modal particles together, in a fixed order | частки разом, ланцюжок |
+| muletilla | *tja, na ja, sag mal, weißt du*: outside the sentence, gives time to think; never for a partícula modal, and *übrigens* stays «palabra de la conversación», *bueno, pues* «marcador conversacional» | слово-заповнювач |
+| dos plurales | *Worte* / *Wörter*, *Bänke* / *Banken* | дві множини |
+| *-e* del dativo | *im Haus**e**, dem Mann**e***: the old ending of the dative singular | закінчення -e в Dativ |
+| genitivo delante del sustantivo | ***des Vaters** Haus*: the noun after it has no article | Genitiv перед іменником |
+| adjetivo sin terminación | *ein **garstig** Lied, Röslein **rot*** | прикметник без закінчення |
+| *hatte* / *war* omitido | *Nachdem er gegessen, ging er* | пропущене hatte або war |
+| *am* + infinitivo | *Ich bin **am Kochen*** (= estoy cocinando); coloquial; *rheinische Verlaufsform* once. The row «el alemán no la tiene» of «forma continua» stays true for the standard | дія саме зараз |
+| poseedor en dativo + *sein* / *ihr* | *dem Vater **sein** Auto*; coloquial | dem Vater sein Auto |
+| doble Perfekt | *Ich habe es **vergessen gehabt***; coloquial | подвійний Perfekt |
+| forma fusionada | *haste, willste, isses, nen*; «contracción» stays for *zum, im* | злита форма |
+| dialecto; bajo alemán | *dat, wat, ick*; *net, a bissl*; *Plattdeutsch* = bajo alemán; the German of Austria and of Switzerland is still an estándar, not a dialecto | діалект; нижньонімецька |
+| cruce de dos expresiones | *meines Wissens nach* (*meines Wissens* + *nach meinem Wissen*); *Kontamination* once; not «contaminación» | дві конструкції в одній, контамінація |
+| pleonasmo | *bereits schon*; once, then «decir lo mismo dos veces» | плеоназм |
+| regla con excepciones | *grundsätzlich* in a law: «por regla general», not «por principio, siempre» | правило, з якого є винятки |
+| definición; ficción | *im Sinne des Vertrages*; *Die Ware **gilt als** genehmigt* (= se considera aceptada): the text agrees to treat something as a fact | визначення; фікція |
+| posesión, propiedad | *Besitz* (who has it) / *Eigentum* (whose it is); not synonyms here | Besitz чи Eigentum |
+| supuesto, pero falso; presunto; según dicen | *vermeintlich* (people thought so and were wrong) / *mutmaßlich* (probable, not proved yet) / *angeblich* (someone says so); always this pairing, so do not translate *angeblich* with «supuesto» or «presunto» in this topic | удаваний, гаданий; імовірний; нібито |
+
+Spanish course:
+
+| Term | Used for | Base (uk) |
+|---|---|---|
+| construcción absoluta | ***Firmado el acuerdo**, …; **una vez en casa**; **sombrero en mano***: with a noun of its own and no conjugated verb; from C2 on the regular term (B2 names it once) | самостійний зворот |
+| circunstancia que acompaña | ***con los ojos cerrados***: *con* + noun + what it is like | супровід |
+| variable, invariable | ***incluidas** las tasas* / ***salvo** dos chicos* | узгоджується, незмінне |
+| hipérbaton; orden literario | *grande **fue** mi sorpresa*: words moved on purpose; el hipérbaton, plural los hipérbatos; explained once, then «poner delante»; «inversión» only in `aliases` | гіпербатон, книжний порядок слів |
+| complemento destacado, complemento conocido | ***Eso** dijo Ana* (without a pronoun) / ***Eso** ya **lo** dijo Ana* (with duplicación) | виділене чи відоме |
+| forma en *-ra* fuera del subjuntivo | *el que **fuera** ministro* (a fact in the past, C1), ***quisiera*** and ***hubiera** sido* (= condicional), *más **valiera*** (fixed) | форма на -ra поза subjuntivo |
+| forma en *-re* | *hubiere, fueren*: the futuro de subjuntivo by its ending; the compound form is *hubiere firmado* | форма на -re; складений час |
+| falsa solemnidad | *si tuviere tiempo* in an ordinary letter | фальшива урочистість |
+| pronombre detrás del verbo; enclítico | *díjo**le**, éra**se***; *ver**lo**, díme**lo***: «enclítico» once and in `aliases` | займенник після дієслова, енклітика |
+| letra que desaparece | *sentémonos* (no *sentémosnos*), *sentaos* | зникла літера |
+| *vos* de respeto | *vos **sois***: to one person, in the classics; «*vos* reverencial» once; «voseo» stays for the American *vos sos* | давнє vos |
+| palabras unidas | *deste, dello, hacello*: old spelling; «contracción» stays for *al, del* | злиті слова |
+| español de los clásicos | the plays and novels of the 16th and 17th centuries; «Siglo de Oro» once | мова класиків |
+| forma acortada | *pa' qué, to' el día, na', cansao*: fast speech written down; keep the apostrophe as the base has it | скорочення |
+| habla regional | Andalucía, Canarias, el norte; not «dialecto»; el catalán, el gallego y el euskera are languages of their own | говірка, регіональне |
+| zona: Río de la Plata, México, Caribe, norte de Sudamérica, Andes, Chile, Centroamérica | names of the zones in the topic on America | Ла-Плата, Кариби, північ Південної Америки, Анди… |
+| *ser* enfático | *Lo hice **fue** ayer* (Colombia, Venezuela): *ser* before the word it stresses; not an oración escindida; «*ser* focalizador» only in `aliases` | саме вчора |
+| por analogía | *andé, conducí, dijistes*: a form made after a more common pattern | за аналогією |
+| ya admitido; coloquial; incorrecto | the three groups of *iros*, *venir aquí*, *haiga*; a form of a whole region is never «incorrecta» | уже прийнято, розмовне, помилка |
+| ordinal, fracción | *undécimo* (lugar) / *onceavo* (parte) | місце, частка |
+| doblete; palabra patrimonial, palabra culta | *llave* / *clave*: one Latin word that came in twice, through speech and through books; «doblete» and «patrimonial» explained at first mention; «culta» as in «raíz culta» (C1) | дублет; народне слово, книжне слово |
+| sustantivo tras otro sustantivo | *palabras **clave*** / *palabras **claves***; not «aposición» | іменник при іменнику |
+| colocación; palabra precisa | *entablar conversación, surtir efecto, error garrafal*: the noun chooses its verb or adjective; as in the English course; «combinación de sustantivo y verbo» stays the German-course term | сполучуваність, точне слово |
+| versión más sencilla | *entablar conversación* → *ponerse a hablar*; as «equivalente neutro» in C1 | той самий зміст простіше |
+| sufijo que valora | *list**illo**, solter**ón***; «sufijo apreciativo» once and in `aliases`; «diminutivo», «aumentativo», «despectivo» stay for the plain meanings | суфікс-оцінка |
+| sufijo que da nombre a otra cosa | *bomb**illa**, ventan**illa***; «lexicalizado» not used | нова річ |
+| acción leve, repetida o descuidada | *corretear, lloriquear*: verbs in *-ear, -etear, -iquear* | дрібна, часта, недбала дія |
+| sustantivo colectivo; elemento de unión | *polvar**eda**, humar**eda***; *grand**ull**ón*, *ladron**z**uelo* (as in the German compounds) | збірне слово; вставка між коренем і суфіксом |
+| adjetivo que expresa fastidio | *el **dichoso** coche, todo el **santo** día*: before the noun | прикметник, що лає |
+| elogio al revés | *¡**Bonita** la has hecho!* | похвала навпаки |
+| eufemismo | *la tercera edad, pasar a mejor vida* | пом’якшена назва |
+| solo esos, todos | *los alumnos que…* / *los alumnos, que…*: the plain words for especificativa / explicativa (B2) | лише ті, всі |
+| vocativo | *Ana, come*: always between commas; the name once, then «la persona a la que hablas» | звертання (у реченні) |
+| coma en lugar del verbo | *Ana bebe té; Luis**,** café* | кома замість дієслова |
+| estructura fija (de una réplica) | *¿de qué sirve…?, ¿a qué viene…?, ya podías…*: a set beginning with a free place; not «marco» | рамка |
+| palabra pequeña | *ya, bien, a que, y todo*: words a dictionary does not explain; «partícula» is a German-course term | мале слово, частка |
+| prestador, cliente; parte incumplidora | the parties of a service contract | виконавець, клієнт; сторона, що порушила |
+
+## Titles of the C2 topics
+
+The final titles of the C2 articles (and of the short topics written with them) of both courses, used like the ones in
+«Titles» above: verbatim as the article's `title` and as the text of every link to it.
+
+| Course | Slug | Title |
+|---|---|---|
+| de | advanced-errors | Einzige, nicht einzigste, meines Wissens, von Herzen: errores que persisten en el nivel C2 |
+| de | adverbial-cases | Eines Tages, schweren Herzens, den Hut in der Hand: genitivo y acusativo adverbiales |
+| de | aktionsart-prefixes | Anlesen, auslesen, sich einlesen: los prefijos separables y el desarrollo de la acción |
+| de | ambiguity | Er sah den Mann mit dem Fernglas: la ambigüedad y cómo evitarla |
+| de | colloquial-dialect | Ich bin am Kochen, dem Vater sein Auto, dat und net: alemán coloquial y dialectos |
+| de | elevated-verbs | Ihm obliegt, ihr gebührt, ihm widerfuhr: el estilo elevado y sus equivalentes neutros |
+| de | exclamations-irony | Wer hätte das gedacht! Das fängt ja gut an: exclamación, pregunta retórica, ironía |
+| de | free-dative | Ihr zitterten die Hände, das ist mir zu laut, fall mir nicht: el dativo libre |
+| de | genitive-verbs | Sich eines Fehlers entsinnen, jeder Grundlage entbehren: verbos con genitivo |
+| de | idioms-proverbs | Den Nagel auf den Kopf treffen, wer andern eine Grube gräbt: expresiones idiomáticas y refranes |
+| de | konjunktiv-literary | Hülfe, stürbe, auf dass er komme: el Konjunktiv y la voz del personaje en la literatura |
+| de | legal-german | Der Mieter haftet, es sei denn …, vorbehaltlich: el lenguaje de la ley y del contrato |
+| de | older-german | Im Hause, er ward, größer denn je: el alemán de los clásicos |
+| de | parenthesis-punctuation | Er ist – wer wüsste es nicht – ein Kenner: el inciso, la raya y los dos puntos |
+| de | particle-combinations | Doch mal, denn eigentlich, nun mal: combinaciones de partículas y muletillas |
+| de | resultatives | Sich satt essen, den Teller leer essen, hier lebt es sich gut: la acción y su resultado |
+| de | schuf-schaffte | Schuf o schaffte, bewog o bewegte, hing o hängte |
+| de | semi-modals | Er pflegt zu schweigen, es droht zu kippen: verbos semimodales con zu |
+| de | text-cohesion | Dieser Umstand, all das, so viel zu: qué mantiene unido un texto entero |
+| de | twin-formulas | Art und Weise, klipp und klar, mit Fug und Recht: parejas fijas de palabras |
+| de | verb-first-clauses | Kommt ein Mann zum Arzt, wusste er doch, ist es auch spät: el verbo en la posición 1 |
+| de | vermeintlich-mutmasslich | Vermeintlich, mutmaßlich o angeblich |
+| de | vorfeld-advanced | Gelesen habe ich es nicht, Zeit habe ich keine: elementos poco habituales en la posición 1 |
+| de | worte-woerter | Worte o Wörter, Bänke o Banken: dos plurales de una misma palabra |
+| es | absolute-constructions | Construcciones absolutas: visto lo visto, sombrero en mano, una vez en casa, incluidas las tasas |
+| es | adolecer-carecer | Adolecer o carecer |
+| es | ambiguity-scope | La ambigüedad y qué se niega: no vino porque…, su, solo, no todos |
+| es | american-spanish-regions | El español de América por zonas: ¿qué tú quieres?, siempre no, no digás, dizque, lo hice fue ayer |
+| es | classical-spanish | El español de los clásicos: vuestra merced es, vos sois, es llegado, he menester |
+| es | collocations-precise | La palabra precisa: entablar conversación, albergar dudas, surtir efecto, hacer caso omiso |
+| es | colloquial-spain-regions | La España coloquial y sus regiones: pa' qué, cansao, ustedes vais, si tendría, un ratico |
+| es | doublets-learned | Dobletes: llave y clave, estrecho y estricto, caldo y cálido, entero e íntegro |
+| es | future-subjunctive | Futuro de subjuntivo: si hubiere lugar, sean cuales fueren, adonde fueres |
+| es | hyperbaton | El hipérbaton y el orden literario de las palabras: grande fue mi sorpresa, tan alta era la torre |
+| es | infligir-infringir | Infligir o infringir |
+| es | irony-litotes | Ironía y lítotes: no está nada mal, ¡bonita la has hecho!, para bromas estoy yo |
+| es | legal-contract-language | El contrato y la ley: las partes acuerdan, so pena de, en su defecto, a todos los efectos |
+| es | literary-enclitics | Díjole, érase una vez, habrase visto: el pronombre detrás del verbo en el estilo antiguo |
+| es | native-speaker-errors | Errores de los propios nativos: contra más, dijistes, este agua, la primer vez, onceavo |
+| es | parallelism-essay | El ensayo y la columna: paralelismo, ritmo y simetría (tanto por… como por, bien… bien) |
+| es | prever-proveer | Prever o proveer |
+| es | proverbs-idioms-grammar | Refranes y expresiones fijas: a quien madruga, de tal palo, tal astilla, de perdidos, al río |
+| es | punctuation-meaning | La coma, los dos puntos y la tilde cambian el sentido: no, lo sé; los alumnos, que…; sé qué / sé que |
+| es | ra-form-archaic | La forma en -ra fuera del subjuntivo: el que fuera ministro, nunca lo hubiera creído, más valiera |
+| es | rhetorical-questions | ¿Quién iba a pensarlo?, ¿acaso no lo sabías?, ¿de qué sirve?: la pregunta retórica |
+| es | suffixes-shifted | Sufijos que cambian el significado: listillo, solterón, bombilla, notición, lloriquear |
+| es | text-cohesion | La cohesión del texto: este hecho, ello, lo anterior, el primero… la segunda |
+| es | untranslatable-particles | Ya lo creo, bien que te gusta, ¿a que no?, y todo: palabras pequeñas con mucho significado |
+
+### Reading topics of C2
+
+The `topic` values of the C2 reading texts that no earlier layer text has.
+
+| Course | Slug | Base (uk) | Topic |
+|---|---|---|---|
+| de | die-leute-nuscheln | Старість | Vejez |
+| de | fuenf-huehner-auf-zeit | Право | Derecho |
+| de | was-liegen-geblieben-ist | Мистецтво | Arte |
+| de | zehn-minuten-zu-spaet | Час | El paso del tiempo |
+| es | una-palabra-dos-puertas | Слова | Palabras |
+| es | ya-veremos | Море | El mar |
+
+The other C2 texts keep the names already used: *Comunicación* (Спілкування, as in the English course), *Documentos*
+(Документи), *En la ciudad* (Місто), *Historias* (Історії), *Lengua* (Мова), *Literatura* (Література), *Pueblo* (Село),
+*Sociedad* (Суспільство), *Teatro* (Театр), *Trabajo* (Робота). «Час» is not just *Tiempo*, which a reader could take for
+the weather (*Tiempo atmosférico*).
 
 ## English course
 
