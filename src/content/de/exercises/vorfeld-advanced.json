@@ -1,0 +1,327 @@
+{
+  "questions": [
+    {
+      "id": "vorfeld-advanced-1",
+      "type": "choice",
+      "q": "___ habe ich den Brief schon, aber noch nicht beantwortet.",
+      "options": [
+        "Gelesen",
+        "Lesen",
+        "Las",
+        "Zu lesen"
+      ],
+      "answer": 0,
+      "why": "Це Perfekt (*habe … gelesen*), лише Partizip II стоїть на початку для контрасту з *beantwortet*. Інфінітив чи Präteritum із *habe* Perfekt не утворюють."
+    },
+    {
+      "id": "vorfeld-advanced-2",
+      "type": "choice",
+      "q": "Zugeben ___ seinen Irrtum nicht.",
+      "options": [
+        "will er",
+        "er will",
+        "er wollen",
+        "dass er will"
+      ],
+      "answer": 0,
+      "why": "Інфінітив зайняв перше місце, отже відмінюване дієслово — друге, а підмет після нього: *Zugeben will er*. *Er will* поставило б дієслово на третє місце."
+    },
+    {
+      "id": "vorfeld-advanced-3",
+      "type": "choice",
+      "q": "Einen solchen Fehler zugeben ___ nie.",
+      "options": [
+        "würde sie",
+        "sie würde",
+        "sie würden",
+        "dass sie würde"
+      ],
+      "answer": 0,
+      "why": "*Einen solchen Fehler zugeben* — одна група, хоч і довга. Після неї одразу *würde*, потім підмет *sie*."
+    },
+    {
+      "id": "vorfeld-advanced-4",
+      "type": "choice",
+      "q": "Zeit habe ich heute leider ___.",
+      "options": [
+        "keine",
+        "kein",
+        "keinen",
+        "keiner"
+      ],
+      "answer": 0,
+      "why": "Іменник стоїть окремо, тому слово, що лишилося, має закінчення самостійного займенника: *die Zeit* в Akkusativ → *keine*. *Keinen* — для чоловічого роду (*Hunger … keinen*)."
+    },
+    {
+      "id": "vorfeld-advanced-5",
+      "type": "choice",
+      "q": "Geld hat er ___ mehr.",
+      "options": [
+        "keins",
+        "keine",
+        "keinen",
+        "keiner"
+      ],
+      "answer": 0,
+      "why": "*Das Geld* — середній рід: самостійне *keins* (або *keines*). *Keine* підійшло б до *Zeit*, *keinen* — до *Hunger*."
+    },
+    {
+      "id": "vorfeld-advanced-6",
+      "type": "choice",
+      "q": "Hunger habe ich im Moment ___.",
+      "options": [
+        "keinen",
+        "keine",
+        "keins",
+        "keinem"
+      ],
+      "answer": 0,
+      "why": "*Der Hunger*, прямий додаток → Akkusativ чоловічого роду: *keinen*. Нейтрально: *Ich habe im Moment keinen Hunger.*"
+    },
+    {
+      "id": "vorfeld-advanced-7",
+      "type": "choice",
+      "q": "Kochen ___ er gern, aber abwaschen nie.",
+      "options": [
+        "tut",
+        "hat",
+        "ist"
+      ],
+      "answer": 0,
+      "why": "Допоміжного дієслова в *Er kocht gern* немає, тож друге місце після інфінітива займає *tun*. *Hat* потребувало б Partizip II, а *ist* з інфінітивом *kochen* і *gern* нічого не означає."
+    },
+    {
+      "id": "vorfeld-advanced-8",
+      "type": "choice",
+      "q": "Яке речення правильне?",
+      "options": [
+        "Das weiß ich leider nicht.",
+        "Es weiß ich leider nicht.",
+        "Das ich weiß leider nicht.",
+        "Es ich weiß leider nicht."
+      ],
+      "answer": 0,
+      "why": "Додаток *es* на початок не стає, його заступає *das*; після нього — дієслово. *Das ich weiß* ставить дієслово на третє місце."
+    },
+    {
+      "id": "vorfeld-advanced-9",
+      "type": "choice",
+      "q": "Яке речення правильне?",
+      "options": [
+        "Jeden Abend ruft sie ihre Mutter an.",
+        "An ruft sie jeden Abend ihre Mutter.",
+        "Jeden Abend sie ruft ihre Mutter an.",
+        "Anruft sie jeden Abend ihre Mutter."
+      ],
+      "answer": 0,
+      "why": "Префікс *an* сам на початку не стоїть, бо окремого змісту не має: його місце в кінці. Після *jeden Abend* одразу дієслово."
+    },
+    {
+      "id": "vorfeld-advanced-10",
+      "type": "choice",
+      "q": "„Gelesen habe ich das Buch nicht, aber ich kenne den Film.“ Що каже мовець?",
+      "options": [
+        "Книжки він не читав, а історію знає з фільму.",
+        "Він прочитав книжку після фільму.",
+        "Він не знає ні книжки, ні фільму.",
+        "Він прочитав лише частину книжки."
+      ],
+      "answer": 0,
+      "why": "*Gelesen* на початку — тема для контрасту: «читати не читав», зате бачив фільм. Заперечення *nicht* стосується читання, а не знайомства з історією."
+    },
+    {
+      "id": "vorfeld-advanced-11",
+      "type": "choice",
+      "q": "Was ___ betrifft, bin ich mit allem einverstanden.",
+      "options": [
+        "mich",
+        "mir",
+        "ich",
+        "meiner"
+      ],
+      "answer": 0,
+      "why": "*Betreffen* вимагає Akkusativ: *was mich betrifft* — «щодо мене». *Mir* — Dativ, а підметом тут є *was*, тому й *ich* не підходить."
+    },
+    {
+      "id": "vorfeld-advanced-12",
+      "type": "choice",
+      "q": "___ steht, dass der Umbau teurer wird als geplant.",
+      "options": [
+        "Fest",
+        "Auf",
+        "An",
+        "Ein"
+      ],
+      "answer": 0,
+      "why": "*Fest steht, dass …* — «безперечно, що»: *fest* має власний зміст, тому може стояти на початку. Звичайні префікси *auf, an, ein* туди не стають."
+    },
+    {
+      "id": "vorfeld-advanced-13",
+      "type": "choice",
+      "q": "___ selbst hat er dabei nie geschont.",
+      "options": [
+        "Sich",
+        "Ihm",
+        "Er",
+        "Seiner"
+      ],
+      "answer": 0,
+      "why": "*Schonen* + Akkusativ: він не щадив себе — *sich*. З *selbst* воно наголошене й тому може стати на початок. *Er* уже є підметом, а *ihm* — Dativ."
+    },
+    {
+      "id": "vorfeld-advanced-14",
+      "type": "choice",
+      "q": "„Wie war das Hotel?“ — „Billig war es jedenfalls.“ На що натякає відповідь?",
+      "options": [
+        "Крім ціни, хвалити майже нічого.",
+        "Готель був надто дорогий.",
+        "Готель був чудовий в усьому.",
+        "Мовець у готелі не був."
+      ],
+      "answer": 0,
+      "why": "*Billig* на початку разом із *jedenfalls* виділяє одну рису й мовчки протиставляє її решті: дешевий — так, а от інше… Про високу ціну чи загальне захоплення тут не йдеться."
+    },
+    {
+      "id": "vorfeld-advanced-15",
+      "type": "fill",
+      "q": "Bücher besitzt sie ___ (viel), aber Zeit zum Lesen hat sie keine.",
+      "answer": [
+        "viele"
+      ],
+      "why": "*Bücher* — множина, Akkusativ: *viele Bücher* → *Bücher … viele*. Закінчення лишається й тоді, коли іменник стоїть окремо."
+    },
+    {
+      "id": "vorfeld-advanced-16",
+      "type": "fill",
+      "q": "Milch ist leider ___ mehr da.",
+      "answer": [
+        "keine"
+      ],
+      "hint": "(kein)",
+      "why": "Тут розірвано підмет: *keine Milch* → *Milch … keine*. *Die Milch* — жіночий рід, Nominativ."
+    },
+    {
+      "id": "vorfeld-advanced-17",
+      "type": "fill",
+      "q": "Kleingeld habe ich leider ___ dabei.",
+      "answer": [
+        "keins",
+        "keines"
+      ],
+      "hint": "(kein; das Kleingeld)",
+      "why": "Середній рід у самостійного займенника: *keins* або *keines*. Перед самим іменником було б *kein Kleingeld*."
+    },
+    {
+      "id": "vorfeld-advanced-18",
+      "type": "fill",
+      "q": "Fehler hat er im ganzen Text nur ___ gemacht.",
+      "answer": [
+        "einen"
+      ],
+      "hint": "(один; der Fehler)",
+      "why": "*Der Fehler*, прямий додаток → *einen*. Нейтрально: *Er hat nur einen Fehler gemacht.*"
+    },
+    {
+      "id": "vorfeld-advanced-19",
+      "type": "fill",
+      "q": "Tanzen ___ sie gern, aber singen möchte sie nicht.",
+      "answer": [
+        "tut"
+      ],
+      "hint": "(tun)",
+      "why": "Інфінітив на початку, допоміжного дієслова немає — друге місце займає *tun*: *sie tut*. Без виділення: *Sie tanzt gern.*"
+    },
+    {
+      "id": "vorfeld-advanced-20",
+      "type": "fill",
+      "q": "Versprochen ___ er es mir zwar, aber gehalten hat er sein Wort nicht.",
+      "answer": [
+        "hat",
+        "hatte"
+      ],
+      "hint": "(haben)",
+      "why": "*Versprechen* утворює Perfekt із *haben*: *hat versprochen* (можливе й *hatte*). Partizip II на початку, *hat* — на другому місці."
+    },
+    {
+      "id": "vorfeld-advanced-21",
+      "type": "fill",
+      "q": "Dass sie recht hat, ___ weiß ich längst.",
+      "answer": [
+        "das"
+      ],
+      "hint": "(слово, що підхоплює підрядне)",
+      "why": "Підрядне названо як тему, а *das* його підхоплює. *Es* тут неможливе: додаток *es* перед дієсловом не стоїть."
+    },
+    {
+      "id": "vorfeld-advanced-22",
+      "type": "order",
+      "words": [
+        "Vergessen",
+        "habe",
+        "ich",
+        "dich",
+        "nie"
+      ],
+      "answer": [
+        "Vergessen habe ich dich nie",
+        "Ich habe dich nie vergessen",
+        "Dich habe ich nie vergessen",
+        "Nie habe ich dich vergessen"
+      ],
+      "hint": "Забути я тебе ніколи не забував.",
+      "why": "Хоч що стоїть на початку, *habe* — друге. З *vergessen* попереду чути контраст, *Ich habe dich nie vergessen* нейтральне."
+    },
+    {
+      "id": "vorfeld-advanced-23",
+      "type": "order",
+      "words": [
+        "Zeit",
+        "habe",
+        "ich",
+        "im Moment",
+        "keine"
+      ],
+      "answer": [
+        "Zeit habe ich im Moment keine",
+        "Im Moment habe ich keine Zeit",
+        "Ich habe im Moment keine Zeit"
+      ],
+      "hint": "Часу в мене зараз немає.",
+      "why": "Іменник на початку, *keine* — у кінці середини речення; або група разом: *keine Zeit*."
+    },
+    {
+      "id": "vorfeld-advanced-24",
+      "type": "order",
+      "words": [
+        "Den Fehler zugeben",
+        "will",
+        "er",
+        "auf keinen Fall"
+      ],
+      "answer": [
+        "Den Fehler zugeben will er auf keinen Fall",
+        "Auf keinen Fall will er den Fehler zugeben",
+        "Er will auf keinen Fall den Fehler zugeben"
+      ],
+      "hint": "Визнавати помилку він нізащо не хоче.",
+      "why": "Інфінітив зі своїм додатком — одна група, тому *will* після неї все одно на другому місці."
+    },
+    {
+      "id": "vorfeld-advanced-25",
+      "type": "order",
+      "words": [
+        "Was das Geld betrifft",
+        "finden",
+        "wir",
+        "bestimmt",
+        "eine Lösung"
+      ],
+      "answer": [
+        "Was das Geld betrifft, finden wir bestimmt eine Lösung",
+        "Was das Geld betrifft, wir finden bestimmt eine Lösung"
+      ],
+      "hint": "Щодо грошей, то ми неодмінно знайдемо вихід.",
+      "why": "Рамка *Was … betrifft* називає тему. Далі зазвичай одразу дієслово; після паузи можливий і звичайний порядок."
+    }
+  ]
+}

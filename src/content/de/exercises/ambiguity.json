@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "id": "ambiguity-1",
+      "type": "choice",
+      "q": "Де однозначно сказано, у кого бінокль?",
+      "options": [
+        "Er sah einen Mann, der ein Fernglas hatte.",
+        "Er sah den Mann mit dem Fernglas.",
+        "Er beobachtete die Frau mit dem Fernglas.",
+        "Wir sahen die Kinder mit dem Fernglas."
+      ],
+      "answer": 0,
+      "why": "Відносне підрядне *der ein Fernglas hatte* належить лише до *Mann*. Група *mit dem Fernglas* в інших реченнях може пояснювати і дію («крізь бінокль»), і особу («з біноклем»)."
+    },
+    {
+      "id": "ambiguity-2",
+      "type": "choice",
+      "q": "„Ich kenne Lea besser als ihn.“ Що це означає?",
+      "options": [
+        "Лею я знаю краще, ніж знаю його.",
+        "Я знаю Лею краще, ніж він її знає.",
+        "Лея знає мене краще, ніж він.",
+        "Він знає Лею краще, ніж я."
+      ],
+      "answer": 0,
+      "why": "*Ihn* — Akkusativ, як і *Lea*, тому порівнюємо двох, кого я знаю. «Ніж він її знає» було б *als er*."
+    },
+    {
+      "id": "ambiguity-3",
+      "type": "choice",
+      "q": "„Ich kenne Lea besser als er.“ Що це означає?",
+      "options": [
+        "Я знаю Лею краще, ніж він її знає.",
+        "Лею я знаю краще, ніж його.",
+        "Лея знає мене краще, ніж його.",
+        "Він знає Лею краще, ніж я."
+      ],
+      "answer": 0,
+      "why": "*Er* — Nominativ, як і *ich*: порівнюємо, хто краще знає Лею. Якби мова була про «ніж його», стояло б *als ihn*."
+    },
+    {
+      "id": "ambiguity-4",
+      "type": "choice",
+      "q": "Mir hilfst du öfter als ___: Meiner Schwester hilfst du fast nie.",
+      "options": [
+        "ihr",
+        "sie",
+        "ihre",
+        "ihnen"
+      ],
+      "answer": 0,
+      "why": "Друге речення показує: порівнюємо тих, **кому** ти допомагаєш. *Helfen* вимагає Dativ, тому *als ihr*. *Sie* означало б, що сестра теж мені допомагає; *ihnen* — «їм», а сестра одна."
+    },
+    {
+      "id": "ambiguity-5",
+      "type": "choice",
+      "q": "Tom versteht mich besser als ___: Dich versteht er nie.",
+      "options": [
+        "dich",
+        "du",
+        "dir",
+        "dein"
+      ],
+      "answer": 0,
+      "why": "Порівнюємо *mich* і *dich*: кого Том розуміє. Обидва в Akkusativ. *Du* означало б «ніж ти мене розумієш», але продовження *Dich versteht er nie* це виключає."
+    },
+    {
+      "id": "ambiguity-6",
+      "type": "choice",
+      "q": "Kaum aufgewacht, ___.",
+      "options": [
+        "hörte ich das Telefon",
+        "klingelte das Telefon",
+        "kam ein Anruf",
+        "war das Telefon zu hören"
+      ],
+      "answer": 0,
+      "why": "Група *kaum aufgewacht* бере підмет із головного речення. Прокинутися може лише *ich*. В інших варіантах прокинувся б телефон або дзвінок."
+    },
+    {
+      "id": "ambiguity-7",
+      "type": "choice",
+      "q": "„Laut singend, traf Tom seine Nachbarin.“ Хто співав?",
+      "options": [
+        "Том",
+        "сусідка",
+        "обоє разом",
+        "з речення неможливо зрозуміти"
+      ],
+      "answer": 0,
+      "why": "Дієприкметник на початку належить до підмета головного речення, а це *Tom*. Якби співала сусідка, треба було б *Tom traf seine Nachbarin, die laut sang*."
+    },
+    {
+      "id": "ambiguity-8",
+      "type": "choice",
+      "q": "„Den Sohn liebt die Mutter.“ Хто кого любить?",
+      "options": [
+        "Мати любить сина.",
+        "Син любить матір.",
+        "Мати й син люблять одне одного.",
+        "З речення неможливо зрозуміти."
+      ],
+      "answer": 0,
+      "why": "*Den Sohn* — Akkusativ, отже додаток, хоч і стоїть першим. Підмет — *die Mutter*. Чоловічий рід знімає двозначність, якої в *Die Mutter liebt die Tochter* не уникнути."
+    },
+    {
+      "id": "ambiguity-9",
+      "type": "choice",
+      "q": "Яке речення не можна прочитати двояко?",
+      "options": [
+        "Die Tochter wird von der Mutter geliebt.",
+        "Die Mutter liebt die Tochter.",
+        "Das Kind liebt die Mutter.",
+        "Die Kinder lieben die Tanten."
+      ],
+      "answer": 0,
+      "why": "У пасиві діяча показує *von der Mutter*. В інших реченнях Nominativ і Akkusativ однакові, тож додаток теоретично може стояти першим."
+    },
+    {
+      "id": "ambiguity-10",
+      "type": "choice",
+      "q": "Lukas half Tom, weil ___ Auto kaputt war. (Машина Томова.)",
+      "options": [
+        "dessen",
+        "sein",
+        "deren",
+        "ihr"
+      ],
+      "answer": 0,
+      "why": "*Dessen* указує на останнього названого чоловіка, тобто на Тома. *Sein* могло б бути й про Лукаса, а *deren* та *ihr* — жіночий рід або множина."
+    },
+    {
+      "id": "ambiguity-11",
+      "type": "choice",
+      "q": "Старі лише чоловіки, жінки будь-якого віку. Де це сказано однозначно?",
+      "options": [
+        "Frauen und alte Männer",
+        "alte Männer und Frauen",
+        "alte Männer und alte Frauen",
+        "alte Frauen und Männer"
+      ],
+      "answer": 0,
+      "why": "Прикметник діє на те, що стоїть **після** нього, тому *alte* ставимо лише перед останнім словом. В *alte Männer und Frauen* він може стосуватися обох."
+    },
+    {
+      "id": "ambiguity-12",
+      "type": "choice",
+      "q": "Заголовок: „Polizei fasst Dieb mit Hund“. Насправді собака допоміг поліції. Де це видно однозначно?",
+      "options": [
+        "Mithilfe eines Hundes fasst die Polizei den Dieb.",
+        "Die Polizei fasst den Dieb mit dem Hund.",
+        "Die Polizei fasst einen Dieb, der einen Hund hat.",
+        "Dieb mit Hund von der Polizei gefasst."
+      ],
+      "answer": 0,
+      "why": "*Mithilfe eines Hundes* називає засіб, яким діяла поліція. *Mit dem Hund* лишає обидва змісти, а відносне підрядне віддає собаку злодієві."
+    },
+    {
+      "id": "ambiguity-13",
+      "type": "choice",
+      "q": "Звільнилася не Анна, а її шефиня. Яке речення каже це однозначно?",
+      "options": [
+        "Anna traf ihre Chefin, bevor diese kündigte.",
+        "Anna traf ihre Chefin, bevor sie kündigte.",
+        "Bevor Anna kündigte, traf sie ihre Chefin.",
+        "Bevor sie kündigte, traf Anna ihre Chefin."
+      ],
+      "answer": 0,
+      "why": "*Diese* указує на останню названу, тобто на *Chefin*. *Sie* може бути будь-якою з двох, а *Bevor Anna kündigte* каже протилежне."
+    },
+    {
+      "id": "ambiguity-14",
+      "type": "choice",
+      "q": "Магазин ліжок рекламує себе: „Bei uns liegen Sie richtig.“ Який переносний зміст тут обіграно?",
+      "options": [
+        "«ви не помиляєтеся»",
+        "«ви заблукали»",
+        "«ви заощаджуєте час»",
+        "«ви спізнилися»"
+      ],
+      "answer": 0,
+      "why": "*Richtig liegen* у переносному значенні — «мати рацію, не помилятися». Дослівно це «правильно лежати», і саме тому жарт пасує магазинові ліжок."
+    },
+    {
+      "id": "ambiguity-15",
+      "type": "choice",
+      "q": "„Er hat das Schild umgefahren.“ Що сталося зі знаком?",
+      "options": [
+        "Він його збив.",
+        "Він його об'їхав.",
+        "Він його не помітив і проїхав повз.",
+        "Він його перевіз в інше місце."
+      ],
+      "answer": 0,
+      "why": "Partizip *umgefahren* з *-ge-* всередині — від відокремлюваного *umfahren* «збити». «Об'їхати» дає *umfahren* без *ge*: *Er hat das Schild umfahren*."
+    },
+    {
+      "id": "ambiguity-16",
+      "type": "fill",
+      "q": "Sie glaubt mir mehr als ___ Bruder, denn er lügt oft.",
+      "answer": [
+        "ihrem"
+      ],
+      "hint": "(der Bruder; ihr- у потрібній формі)",
+      "why": "*Glauben* про людину вимагає Dativ. Порівнюємо *mir* і брата, тому обидва в Dativ: *als ihrem Bruder*."
+    },
+    {
+      "id": "ambiguity-17",
+      "type": "fill",
+      "q": "Dich kenne ich besser als ___: Mit Tom habe ich nur einmal gesprochen.",
+      "answer": [
+        "ihn"
+      ],
+      "hint": "(Tom; займенник)",
+      "why": "Порівнюємо *dich* і Тома, кого я знаю: Akkusativ *ihn*. *Er* означало б, що Том теж тебе знає, але продовження каже про моє знайомство з ним."
+    },
+    {
+      "id": "ambiguity-18",
+      "type": "fill",
+      "q": "Niemand kennt die Stadt so gut wie ___: Oleh wohnt seit fünfzig Jahren hier.",
+      "answer": [
+        "er"
+      ],
+      "hint": "(Oleh; займенник)",
+      "why": "Порівнюємо підмети: *niemand kennt* і *er kennt*, тому Nominativ *er*."
+    },
+    {
+      "id": "ambiguity-19",
+      "type": "fill",
+      "q": "Kaum war ich ___ (aufwachen), klingelte das Telefon.",
+      "answer": [
+        "aufgewacht"
+      ],
+      "why": "У підрядному з власним підметом *ich* видно, хто прокинувся. *War* + Partizip II: *aufgewacht*."
+    },
+    {
+      "id": "ambiguity-20",
+      "type": "fill",
+      "q": "Ich hörte den Hund laut ___ (гавкати).",
+      "answer": [
+        "bellen"
+      ],
+      "hint": "(інфінітив)",
+      "why": "Після *hören* + Akkusativ стоїть інфінітив без *zu*, і діяч однозначний: гавкає *der Hund*."
+    },
+    {
+      "id": "ambiguity-21",
+      "type": "fill",
+      "q": "Anna traf Lea und ___ Mann. Lea ist nämlich seit Mai verheiratet.",
+      "answer": [
+        "deren"
+      ],
+      "hint": "(чоловік Леї; слово, яке не стосується Анни)",
+      "why": "*Deren* указує на останню названу жінку, тобто на Лею. *Ihren* могло б означати й чоловіка Анни."
+    },
+    {
+      "id": "ambiguity-22",
+      "type": "fill",
+      "q": "___ Sohn liebt die Mutter mehr als alles andere.",
+      "answer": [
+        "Den"
+      ],
+      "hint": "(der Sohn; любить саме мати)",
+      "why": "Якщо любить мати, син — додаток в Akkusativ: *den Sohn*. *Der Sohn* зробило б підметом сина."
+    },
+    {
+      "id": "ambiguity-23",
+      "type": "order",
+      "words": [
+        "Damit",
+        "die Wäsche",
+        "schneller",
+        "trocknet",
+        "hänge",
+        "ich",
+        "sie",
+        "auf den Balkon"
+      ],
+      "answer": [
+        "Damit die Wäsche schneller trocknet, hänge ich sie auf den Balkon",
+        "Damit sie schneller trocknet, hänge ich die Wäsche auf den Balkon",
+        "Ich hänge die Wäsche auf den Balkon, damit sie schneller trocknet"
+      ],
+      "hint": "Щоб білизна швидше висохла, я вішаю її на балкон.",
+      "why": "Підмети різні: сохне білизна, а вішаю я. Тому *damit* з власним підметом, а не *um … zu*."
+    },
+    {
+      "id": "ambiguity-24",
+      "type": "order",
+      "words": [
+        "Als",
+        "ich",
+        "aufwachte",
+        "klingelte",
+        "das Telefon"
+      ],
+      "answer": [
+        "Als ich aufwachte, klingelte das Telefon",
+        "Das Telefon klingelte, als ich aufwachte"
+      ],
+      "hint": "Коли я прокинувся, дзвонив телефон.",
+      "why": "Підрядне з *als* має власний підмет *ich*, тому зрозуміло, хто прокинувся. Після підрядного головне починається з дієслова."
+    },
+    {
+      "id": "ambiguity-25",
+      "type": "order",
+      "words": [
+        "Die Tochter",
+        "wird",
+        "von der Mutter",
+        "geliebt"
+      ],
+      "answer": [
+        "Die Tochter wird von der Mutter geliebt",
+        "Von der Mutter wird die Tochter geliebt"
+      ],
+      "hint": "Дочку любить мати.",
+      "why": "Пасив показує діяча через *von*, тож порядок уже не може збити з пантелику."
+    },
+    {
+      "id": "ambiguity-26",
+      "type": "order",
+      "words": [
+        "Warum",
+        "kennst",
+        "du",
+        "ihn",
+        "besser",
+        "als mich"
+      ],
+      "answer": [
+        "Warum kennst du ihn besser als mich"
+      ],
+      "hint": "Чому ти знаєш його краще, ніж мене?",
+      "why": "Порівнюємо *ihn* і *mich*, обидва в Akkusativ. *Als ich* означало б «ніж я його знаю»."
+    }
+  ]
+}

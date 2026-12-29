@@ -1,0 +1,341 @@
+{
+  "questions": [
+    {
+      "id": "particle-combinations-1",
+      "type": "choice",
+      "q": "Komm ___ vorbei, wenn du in der Nähe bist!",
+      "options": [
+        "doch mal",
+        "mal doch",
+        "doch denn",
+        "mal ja"
+      ],
+      "answer": 0,
+      "why": "Дружнє умовляння — *doch mal*, і *mal* завжди останнє. *Denn* у проханні не вживаємо, а ненаголошене *ja* потребує твердження."
+    },
+    {
+      "id": "particle-combinations-2",
+      "type": "choice",
+      "q": "Das ist ein schönes Bild! Wer hat das ___ gemalt?",
+      "options": [
+        "denn eigentlich",
+        "eigentlich denn",
+        "ja eigentlich",
+        "doch mal"
+      ],
+      "answer": 0,
+      "why": "У питанні *denn* іде першим, а *eigentlich* другим: цікавість і нова тема. *Ja* в питанні неможливе, *doch mal* належить до прохання."
+    },
+    {
+      "id": "particle-combinations-3",
+      "type": "choice",
+      "q": "Ärgere dich nicht. Im November regnet es hier ___ oft.",
+      "options": [
+        "nun mal",
+        "mal nun",
+        "denn mal",
+        "etwa doch"
+      ],
+      "answer": 0,
+      "why": "*Nun mal* — «так уже є», порядок сталий. *Denn* і *etwa* як частки бувають лише в питаннях, а тут твердження."
+    },
+    {
+      "id": "particle-combinations-4",
+      "type": "choice",
+      "q": "„Gute Handwerker sind nun mal teuer.“ Що додає „nun mal“?",
+      "options": [
+        "Так уже є, треба змиритися.",
+        "Зараз вони дорожчі, ніж раніше.",
+        "Лише один раз вони були дорогі.",
+        "Мовець у цьому сумнівається."
+      ],
+      "answer": 0,
+      "why": "*Nun mal* показує факт, який не змінити. Окремо *nun* — «тепер», *mal* — «раз», але в парі ці значення зникають."
+    },
+    {
+      "id": "particle-combinations-5",
+      "type": "choice",
+      "q": "„Du hast doch wohl nicht abgesagt?“ Що відчуває мовець?",
+      "options": [
+        "Він дуже сподівається, що ні.",
+        "Він радіє відмові.",
+        "Йому це байдуже.",
+        "Він радить відмовитися."
+      ],
+      "answer": 0,
+      "why": "*Doch wohl nicht* — тривожна надія, що це неправда: «ти ж, сподіваюся, не відмовився?» Радості чи поради в цій парі немає."
+    },
+    {
+      "id": "particle-combinations-6",
+      "type": "choice",
+      "q": "„Er hat wohl doch recht.“ Що це означає?",
+      "options": [
+        "Мабуть, він усе-таки має рацію.",
+        "Це обурливо, що він має рацію.",
+        "Він точно помиляється.",
+        "Він має рацію лише іноді."
+      ],
+      "answer": 0,
+      "why": "У порядку *wohl doch* слово *wohl* означає «мабуть», а наголошене *doch* — «усе-таки»: мовець передумав. Обурення дав би порядок *doch wohl*."
+    },
+    {
+      "id": "particle-combinations-7",
+      "type": "choice",
+      "q": "Zehn Euro für ein Glas Wasser? Das ist ja ___ die Höhe!",
+      "options": [
+        "wohl",
+        "denn",
+        "etwa",
+        "ob"
+      ],
+      "answer": 0,
+      "why": "*Das ist ja wohl die Höhe!* — «це вже занадто!» *Denn* і *etwa* як частки живуть у питаннях, *ob* — сполучник."
+    },
+    {
+      "id": "particle-combinations-8",
+      "type": "choice",
+      "q": "Wenn der Zug doch ___ käme!",
+      "options": [
+        "bloß",
+        "denn",
+        "ja",
+        "etwa"
+      ],
+      "answer": 0,
+      "why": "Нездійсненне бажання: *doch bloß* або *doch nur*, «якби ж то». *Denn* і *etwa* потребують питання, *ja* — твердження."
+    },
+    {
+      "id": "particle-combinations-9",
+      "type": "choice",
+      "q": "Оберіть правильне питання.",
+      "options": [
+        "Hast du denn überhaupt Zeit?",
+        "Hast du ja überhaupt Zeit?",
+        "Du denn hast überhaupt Zeit?",
+        "Hast denn überhaupt Zeit du?"
+      ],
+      "answer": 0,
+      "why": "Частки стоять після дієслова й займенника: *hast du denn überhaupt*. *Ja* каже «ми це знаємо», тому в справжньому питанні неможливе."
+    },
+    {
+      "id": "particle-combinations-10",
+      "type": "choice",
+      "q": "„Tja, da kann man nichts machen.“ Що показує „tja“?",
+      "options": [
+        "Мовець розводить руками: нічого не вдієш.",
+        "Мовець радісно погоджується.",
+        "Мовець не розчув.",
+        "Мовець просить допомогти."
+      ],
+      "answer": 0,
+      "why": "*Tja* — безпорадність або примирення, «що тут скажеш». Згоду висловило б *ja*, а *tja* лише схоже на нього."
+    },
+    {
+      "id": "particle-combinations-11",
+      "type": "choice",
+      "q": "„War der Vortrag interessant?“ — „Na ja …“ Що думає мовець?",
+      "options": [
+        "Доповідь була так собі.",
+        "Доповідь була чудова.",
+        "Доповіді не було.",
+        "Він хоче почути її ще раз."
+      ],
+      "answer": 0,
+      "why": "*Na ja* — стримана оцінка, радше негативна. Це не *ja* («так»), а ухильна відповідь."
+    },
+    {
+      "id": "particle-combinations-12",
+      "type": "choice",
+      "q": "„Sag mal, hast du meinen Schlüssel gesehen?“ Навіщо тут „sag mal“?",
+      "options": [
+        "Привернути увагу перед питанням.",
+        "Попросити повторити вголос.",
+        "Переказати чужі слова.",
+        "Відмовитися відповідати."
+      ],
+      "answer": 0,
+      "why": "*Sag mal* — слово-заповнювач, «слухай». Воно стоїть поза реченням, а саме питання має звичайний порядок."
+    },
+    {
+      "id": "particle-combinations-13",
+      "type": "choice",
+      "q": "„Schaffe ich das?“ — „Ach was, natürlich schaffst du das!“ Що робить „ach was“?",
+      "options": [
+        "Відкидає сумнів.",
+        "Питає, що саме треба зробити.",
+        "Висловлює захват.",
+        "Погоджується із сумнівом."
+      ],
+      "answer": 0,
+      "why": "*Ach was* — «та ну, дурниці»: мовець не приймає сумніву співрозмовника. Попри *was*, це не питання."
+    },
+    {
+      "id": "particle-combinations-14",
+      "type": "choice",
+      "q": "Ich habe ihm nicht geglaubt, aber er hatte ___ recht.",
+      "options": [
+        "eben doch",
+        "denn eben",
+        "etwa doch",
+        "denn ja"
+      ],
+      "answer": 0,
+      "why": "*Eben doch* — «а таки»: сумнів був даремний. *Denn* і *etwa* як частки в твердженні не вживаємо."
+    },
+    {
+      "id": "particle-combinations-15",
+      "type": "choice",
+      "q": "„Du kannst ruhig mal eine Pause machen.“ Що робить мовець?",
+      "options": [
+        "Дозволяє й заохочує відпочити.",
+        "Просить поводитися тихо.",
+        "Дорікає за довгу перерву.",
+        "Питає про час перерви."
+      ],
+      "answer": 0,
+      "why": "*Ruhig mal* — «не соромся, відпочинь». *Ruhig* тут частка, а не прикметник «спокійний, тихий»."
+    },
+    {
+      "id": "particle-combinations-16",
+      "type": "choice",
+      "q": "Оберіть правильне прохання.",
+      "options": [
+        "Schalt doch einfach mal das Handy aus!",
+        "Schalt mal doch einfach das Handy aus!",
+        "Doch einfach mal schalt das Handy aus!",
+        "Schalt aus doch einfach mal das Handy!"
+      ],
+      "answer": 0,
+      "why": "Ланцюжок стоїть після дієслова: *doch* — *einfach* — *mal*. Префікс *aus* замикає речення, а перед наказовим дієсловом часткам не місце."
+    },
+    {
+      "id": "particle-combinations-17",
+      "type": "fill",
+      "q": "Was machst du ___ eigentlich hier? Ich dachte, du bist im Urlaub!",
+      "answer": [
+        "denn"
+      ],
+      "hint": "(частка лише для питань)",
+      "why": "*Denn eigentlich* — подив і цікавість у питанні. *Denn* стоїть перед *eigentlich*, після дієслова й займенника."
+    },
+    {
+      "id": "particle-combinations-18",
+      "type": "fill",
+      "q": "Reg dich nicht auf, so sind die Regeln ___ mal.",
+      "answer": [
+        "nun"
+      ],
+      "hint": "(«так уже є»)",
+      "why": "*Nun mal* — факт, який не змінити. У цій парі *nun* уже не означає «тепер», а порядок завжди один."
+    },
+    {
+      "id": "particle-combinations-19",
+      "type": "fill",
+      "q": "Setz dich ___ mal zu uns!",
+      "answer": [
+        "doch"
+      ],
+      "hint": "(умовляння: «ну ж бо»)",
+      "why": "*Doch mal* — найчастіша пара в дружньому проханні: *doch* умовляє, *mal* робить дію легкою."
+    },
+    {
+      "id": "particle-combinations-20",
+      "type": "fill",
+      "q": "Du kannst ___ mal nachfragen, das stört niemanden.",
+      "answer": [
+        "ruhig"
+      ],
+      "hint": "(дозвіл: «сміливо, не соромся»)",
+      "why": "*Ruhig mal* — дозвіл із заохоченням. Підказка — друга частина: *das stört niemanden*."
+    },
+    {
+      "id": "particle-combinations-21",
+      "type": "fill",
+      "q": "Zu spät! Wenn ich doch ___ gefragt hätte!",
+      "answer": [
+        "bloß",
+        "nur"
+      ],
+      "hint": "(«якби ж то»)",
+      "why": "У нездійсненному бажанні після *doch* стоїть *bloß* або *nur*. Обидва варіанти правильні, *bloß* розмовніше."
+    },
+    {
+      "id": "particle-combinations-22",
+      "type": "fill",
+      "q": "Du willst mein Fahrrad verkaufen? Das ist ja ___ ein Witz!",
+      "answer": [
+        "wohl"
+      ],
+      "hint": "(обурення; частка, що зазвичай означає «мабуть»)",
+      "why": "*Ja wohl* у вигуку — обурення: «це ж, певно, жарт!» Пишемо окремо: *jawohl* разом означає «так точно»."
+    },
+    {
+      "id": "particle-combinations-23",
+      "type": "order",
+      "words": [
+        "Mach",
+        "doch",
+        "mal",
+        "das Fenster",
+        "auf"
+      ],
+      "answer": [
+        "Mach doch mal das Fenster auf",
+        "Mach das Fenster doch mal auf",
+        "Mach doch das Fenster mal auf"
+      ],
+      "hint": "Відчини-но вікно!",
+      "why": "*Doch* стоїть перед *mal*, префікс *auf* — у кінці. Відомий додаток *das Fenster* може стояти й перед частками."
+    },
+    {
+      "id": "particle-combinations-24",
+      "type": "order",
+      "words": [
+        "Was",
+        "kostet",
+        "das",
+        "denn",
+        "eigentlich"
+      ],
+      "answer": [
+        "Was kostet das denn eigentlich",
+        "Was kostet denn das eigentlich"
+      ],
+      "hint": "А скільки це, власне, коштує?",
+      "why": "*Denn* іде перед *eigentlich*, обидва — після дієслова. Займенник *das* зазвичай стоїть перед частками, але з наголосом може стояти й після *denn*."
+    },
+    {
+      "id": "particle-combinations-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "nun",
+        "mal",
+        "so"
+      ],
+      "answer": [
+        "Das ist nun mal so",
+        "So ist das nun mal"
+      ],
+      "hint": "Так уже воно є.",
+      "why": "*Nun mal* нерозлучні й стоять після дієслова. *So* можна винести на початок."
+    },
+    {
+      "id": "particle-combinations-26",
+      "type": "order",
+      "words": [
+        "Wenn",
+        "er",
+        "doch",
+        "bloß",
+        "käme"
+      ],
+      "answer": [
+        "Wenn er doch bloß käme"
+      ],
+      "hint": "Якби ж він прийшов!",
+      "why": "Після *wenn* дієслово стоїть у кінці, займенник — одразу після сполучника, а *doch* — перед *bloß*."
+    }
+  ]
+}

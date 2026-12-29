@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "colloquial-dialect-1",
+      "type": "choice",
+      "q": "„Ruf später an, ich bin am Aufräumen.“ Що каже мовець?",
+      "options": [
+        "Він саме зараз прибирає.",
+        "Він щойно закінчив прибирати.",
+        "Він прибиратиме завтра.",
+        "Він не любить прибирати."
+      ],
+      "answer": 0,
+      "why": "*Sein + am* + інфінітив — розмовний спосіб сказати, що дія триває саме зараз. Стандартною: *Ich räume gerade auf*."
+    },
+    {
+      "id": "colloquial-dialect-2",
+      "type": "choice",
+      "q": "Яке речення каже те саме, що „Das ist dem Lukas sein Fahrrad“?",
+      "options": [
+        "Das ist Lukas' Fahrrad.",
+        "Das Fahrrad ist für Lukas.",
+        "Lukas ist mit dem Fahrrad da.",
+        "Lukas sucht sein Fahrrad."
+      ],
+      "answer": 0,
+      "why": "Власник у Dativ + *sein* — розмовна заміна Genitiv: велосипед належить Лукасові. Про подарунок «для» когось тут не йдеться."
+    },
+    {
+      "id": "colloquial-dialect-3",
+      "type": "choice",
+      "q": "„Der Oma ihr Garten ist riesig.“ Чий це сад?",
+      "options": [
+        "бабусин",
+        "наш",
+        "невідомо чий",
+        "сусідчин"
+      ],
+      "answer": 0,
+      "why": "*Der Oma* — Dativ, власниця, а *ihr* указує на неї ж: *der Garten der Oma*. Слово *ihr* тут не вводить іншої особи."
+    },
+    {
+      "id": "colloquial-dialect-4",
+      "type": "choice",
+      "q": "„Willste noch nen Kaffee?“ Яке речення відповідає цьому стандартною мовою?",
+      "options": [
+        "Willst du noch einen Kaffee?",
+        "Will sie noch einen Kaffee?",
+        "Wollt ihr noch einen Kaffee?",
+        "Willst du noch keinen Kaffee?"
+      ],
+      "answer": 0,
+      "why": "*Willste* = *willst du*, *nen* = *einen*. Закінчення *-st* показує *du*; *sie* мало б *will*."
+    },
+    {
+      "id": "colloquial-dialect-5",
+      "type": "choice",
+      "q": "„Ich hab das vergessen gehabt.“ Який це час стандартною мовою?",
+      "options": [
+        "Ich hatte das vergessen.",
+        "Ich werde das vergessen.",
+        "Ich vergesse das oft.",
+        "Ich würde das vergessen."
+      ],
+      "answer": 0,
+      "why": "Подвійний Perfekt у розмові замінює Plusquamperfekt: *hatte vergessen*. До майбутнього чи умови він стосунку не має."
+    },
+    {
+      "id": "colloquial-dialect-6",
+      "type": "choice",
+      "q": "„Er macht einen auf Experte.“ Що каже мовець?",
+      "options": [
+        "Він удає із себе експерта.",
+        "Він став експертом.",
+        "Він викликає експерта.",
+        "Він сварить експерта."
+      ],
+      "answer": 0,
+      "why": "*Einen auf … machen* — «вдавати із себе». Мовець натякає, що насправді той не експерт. Стандартною: *Er tut so, als wäre er ein Experte*."
+    },
+    {
+      "id": "colloquial-dialect-7",
+      "type": "choice",
+      "q": "Незнайомець каже: „Dit is jut, dit nehm icke.“ Звідки він, найімовірніше?",
+      "options": [
+        "з Берліна",
+        "з Мюнхена",
+        "зі Штутгарта",
+        "з Цюриха"
+      ],
+      "answer": 0,
+      "why": "*Icke* замість *ich* і *j* замість *g* (*jut* = *gut*) разом указують на Берлін. На півдні було б *i* і *net* чи *ned*."
+    },
+    {
+      "id": "colloquial-dialect-8",
+      "type": "choice",
+      "q": "Яке слово стандартної мови ховається в північному „Water“?",
+      "options": [
+        "Wasser",
+        "Vater",
+        "Wetter",
+        "warten"
+      ],
+      "answer": 0,
+      "why": "Північ зберегла давнє *t* там, де стандартна мова має *s / ss*: *Water* → *Wasser*, як *wat* → *was*. *Vater* і *Wetter* лише схожі на вигляд."
+    },
+    {
+      "id": "colloquial-dialect-9",
+      "type": "choice",
+      "q": "„I hab a bissl Zeit.“ Стандартною мовою це …",
+      "options": [
+        "Ich habe ein bisschen Zeit.",
+        "Ich habe keine Zeit.",
+        "Ich hatte viel Zeit.",
+        "Er hat ein bisschen Zeit."
+      ],
+      "answer": 0,
+      "why": "Південне *i* = *ich*, *a* = *ein*, *bissl* = *bisschen*. Заперечення тут немає: воно було б *koa* або *net / ned*."
+    },
+    {
+      "id": "colloquial-dialect-10",
+      "type": "choice",
+      "q": "„Das hab i net gwusst, gell?“ Яка тут ознака півдня Німеччини?",
+      "options": [
+        "net замість nicht",
+        "hab замість habe",
+        "велика літера на початку",
+        "слово Das на першому місці"
+      ],
+      "answer": 0,
+      "why": "*Net* (а також *i* і *gell*) — південь. *Hab* без *-e* кажуть у розмові по всій країні, тож місця воно не видає."
+    },
+    {
+      "id": "colloquial-dialect-11",
+      "type": "choice",
+      "q": "Суфікс *-li* у „Brötli“ підказує, що мовець, найімовірніше, …",
+      "options": [
+        "зі Швейцарії",
+        "із Гамбурга",
+        "із Берліна",
+        "із Кельна"
+      ],
+      "answer": 0,
+      "why": "*-li* — швейцарський зменшувальний суфікс. На півночі Німеччини почуєте *-chen* або нижньонімецьке *-ken*, у Швабії *-le*, у Баварії *-erl*."
+    },
+    {
+      "id": "colloquial-dialect-12",
+      "type": "choice",
+      "q": "___ Häusle am Waldrand gehört meinem Onkel.",
+      "options": [
+        "Das",
+        "Der",
+        "Die",
+        "Den"
+      ],
+      "answer": 0,
+      "why": "*-le* — швабський відповідник *-chen*, а зменшені іменники завжди середнього роду: *das Häusle*, як *das Häuschen*."
+    },
+    {
+      "id": "colloquial-dialect-13",
+      "type": "choice",
+      "q": "Оберіть речення, яке справді можна почути від німців.",
+      "options": [
+        "Haste morgen Zeit?",
+        "Haste du morgen Zeit?",
+        "Ich bin am kocht.",
+        "Ich bin am zu kochen."
+      ],
+      "answer": 0,
+      "why": "У *haste* займенник *du* вже є, тому друге *du* зайве. Після *am* стоїть лише інфінітив: *am Kochen*, без *zu* і без особової форми."
+    },
+    {
+      "id": "colloquial-dialect-14",
+      "type": "choice",
+      "q": "Ви пишете листа в установу. Яке речення сюди годиться?",
+      "options": [
+        "Ich habe das Formular leider nicht erhalten.",
+        "Ich hab das Formular leider net gekriegt.",
+        "Ich hab das Formular nich bekommen gehabt.",
+        "Dat Formular hab ich leider nich."
+      ],
+      "answer": 0,
+      "why": "У листі потрібна стандартна мова. *Net* і *dat* — діалектні форми, *gekriegt*, *nich* і подвійний Perfekt — розмовні."
+    },
+    {
+      "id": "colloquial-dialect-15",
+      "type": "fill",
+      "q": "Розмовно: „Ich bin am Lesen.“ Нейтрально: Ich ___ gerade.",
+      "answer": [
+        "lese"
+      ],
+      "hint": "(lesen)",
+      "why": "Нейтральний відповідник — звичайний Präsens із *gerade*: *ich lese gerade*. Окремої форми для «саме зараз» стандарт не має."
+    },
+    {
+      "id": "colloquial-dialect-16",
+      "type": "fill",
+      "q": "Ich bin gerade dabei, die Koffer zu ___ (packen).",
+      "answer": [
+        "packen"
+      ],
+      "why": "*Dabei sein* + *zu* + інфінітив: *zu packen*. На відміну від *am Packen*, цей вислів нейтральний і легко приймає додаток (*die Koffer*)."
+    },
+    {
+      "id": "colloquial-dialect-17",
+      "type": "fill",
+      "q": "Розмовно: „der Oma ihr Garten“. Стандартною мовою: der Garten ___ Oma.",
+      "answer": [
+        "der",
+        "von der"
+      ],
+      "hint": "(означений артикль)",
+      "why": "Власницю передає Genitiv: *die Oma → der Garten der Oma*. Так само правильно *von der Oma*."
+    },
+    {
+      "id": "colloquial-dialect-18",
+      "type": "fill",
+      "q": "Розмовно: „der Mann, wo da steht“. Стандартною мовою: der Mann, ___ da steht.",
+      "answer": [
+        "der",
+        "welcher"
+      ],
+      "hint": "(відносний займенник)",
+      "why": "Замість незмінного *wo* потрібен займенник: чоловічий рід, підмет → *der*. Книжне *welcher* теж правильне."
+    },
+    {
+      "id": "colloquial-dialect-19",
+      "type": "fill",
+      "q": "Чуєте: „Dat weiß ich nich.“ Стандартною мовою: ___ weiß ich nicht.",
+      "answer": [
+        "Das"
+      ],
+      "why": "Північне й рейнське *dat* — це *das*: старе *t* на місці *s*. За тим самим зразком *wat* = *was*."
+    },
+    {
+      "id": "colloquial-dialect-20",
+      "type": "fill",
+      "q": "Розмовно: „Ich hab das schon gelesen gehabt.“ Стандартною мовою: Ich ___ das schon gelesen.",
+      "answer": [
+        "hatte"
+      ],
+      "hint": "(haben, Plusquamperfekt)",
+      "why": "Подвійний Perfekt відповідає Plusquamperfekt: *hatte … gelesen*."
+    },
+    {
+      "id": "colloquial-dialect-21",
+      "type": "fill",
+      "q": "In der Suppe fehlt noch ein bisschen ___.",
+      "answer": [
+        "Salz"
+      ],
+      "hint": "(das Salz)",
+      "why": "Після *ein bisschen* іменник не має закінчення, хоч українською тут родовий: «трошки солі»."
+    },
+    {
+      "id": "colloquial-dialect-22",
+      "type": "order",
+      "words": [
+        "Ich",
+        "bin",
+        "gerade",
+        "dabei",
+        "die Küche",
+        "aufzuräumen"
+      ],
+      "answer": [
+        "Ich bin gerade dabei, die Küche aufzuräumen",
+        "Gerade bin ich dabei, die Küche aufzuräumen"
+      ],
+      "hint": "Я саме прибираю кухню.",
+      "why": "Нейтральна заміна для *am Aufräumen*: *dabei sein* + *zu* + інфінітив; *zu* стоїть усередині: *aufzuräumen*."
+    },
+    {
+      "id": "colloquial-dialect-23",
+      "type": "order",
+      "words": [
+        "Was",
+        "machst",
+        "du",
+        "gerade"
+      ],
+      "answer": [
+        "Was machst du gerade"
+      ],
+      "hint": "Що ти саме робиш? (стандартною мовою замість «Was machste grad?»)",
+      "why": "*Machste* розкладаємо на *machst du*; питальне слово перше, дієслово друге."
+    },
+    {
+      "id": "colloquial-dialect-24",
+      "type": "order",
+      "words": [
+        "Können",
+        "Sie",
+        "das",
+        "bitte",
+        "auf Hochdeutsch",
+        "wiederholen"
+      ],
+      "answer": [
+        "Können Sie das bitte auf Hochdeutsch wiederholen",
+        "Können Sie das auf Hochdeutsch bitte wiederholen",
+        "Können Sie bitte das auf Hochdeutsch wiederholen"
+      ],
+      "hint": "Чи не могли б Ви повторити це літературною мовою?",
+      "why": "Ввічливе прохання, коли не зрозуміли діалекту: *können* на початку, *wiederholen* у кінці. *Auf Hochdeutsch* — «стандартною німецькою»."
+    },
+    {
+      "id": "colloquial-dialect-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "das Auto",
+        "des Vaters"
+      ],
+      "answer": [
+        "Das ist das Auto des Vaters"
+      ],
+      "hint": "Це батькова машина. (стандартною мовою)",
+      "why": "Замість розмовного *dem Vater sein Auto* — Genitiv після іменника: *das Auto des Vaters*."
+    }
+  ]
+}

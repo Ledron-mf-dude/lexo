@@ -1,0 +1,290 @@
+{
+  "questions": [
+    {
+      "id": "vermeintlich-mutmasslich-1",
+      "type": "choice",
+      "q": "Alle hielten ihn für reich, doch er hatte nur Schulden. Der ___ Millionär war in Wahrheit arm.",
+      "options": [
+        "vermeintliche",
+        "mutmaßliche",
+        "vermeintlich",
+        "wirkliche"
+      ],
+      "answer": 0,
+      "why": "Уже відомо, що думка була хибна (*in Wahrheit arm*), отже *vermeintlich*. *Mutmaßlich* лишало б справу відкритою. Перед іменником потрібне закінчення *-e*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-2",
+      "type": "choice",
+      "q": "Die Polizei hat Spuren und einen Zeugen, aber noch kein Geständnis. Sie sucht weiter nach dem ___ Täter.",
+      "options": [
+        "mutmaßlichen",
+        "vermeintlichen",
+        "mutmaßlich",
+        "vermeintlich"
+      ],
+      "answer": 0,
+      "why": "Факти вказують на людину, а доказу ще немає: *der mutmaßliche Täter*. *Vermeintlich* означало б, що поліція вже знає про свою помилку. Після *dem* — закінчення *-en*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-3",
+      "type": "choice",
+      "q": "„Der vermeintliche Einbrecher war der Nachbar.“ Що знає мовець?",
+      "options": [
+        "Зламу не було: підозра помилкова.",
+        "Сусід, імовірно, зламав двері.",
+        "Сусід сам назвав себе зламником.",
+        "Злочинця ще шукають."
+      ],
+      "answer": 0,
+      "why": "*Vermeintlich* — «помилково прийнятий за». Мовець уже знає, що це не зламник. Для підозри, що триває, слово *mutmaßlich*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-4",
+      "type": "choice",
+      "q": "„Er war angeblich im Krankenhaus.“ Що каже мовець?",
+      "options": [
+        "Так говорять, але я не ручаюся.",
+        "Я сам бачив його там.",
+        "Це доведено документами.",
+        "Він точно там не був."
+      ],
+      "answer": 0,
+      "why": "*Angeblich* передає чужі слова й лишає сумнів. Воно не доводить, що це правда, але й не заперечує остаточно."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-5",
+      "type": "choice",
+      "q": "Er sagt, er kenne die Ministerin persönlich. ___ sind sie zusammen zur Schule gegangen.",
+      "options": [
+        "Angeblich",
+        "Angebliche",
+        "Mutmaßliche",
+        "Vermeintliche"
+      ],
+      "answer": 0,
+      "why": "Джерело — його власні слова, тож *angeblich*. Тут потрібен прислівник, а він закінчення не має."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-6",
+      "type": "choice",
+      "q": "Nach ersten Untersuchungen war ein defektes Kabel die ___ Brandursache; das Gutachten steht noch aus.",
+      "options": [
+        "mutmaßliche",
+        "vermeintliche",
+        "mutmaßlich",
+        "mutmaßlicher"
+      ],
+      "answer": 0,
+      "why": "Є ознаки, але висновку експерта ще немає: *mutmaßlich*. *Vermeintlich* спростовувало б причину. Жіночий рід після *die* має *-e*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-7",
+      "type": "choice",
+      "q": "Ein ___ kranker Kollege wurde im Schwimmbad gesehen; er hatte sich am Morgen krankgemeldet.",
+      "options": [
+        "angeblich",
+        "angeblicher",
+        "angeblichen",
+        "angebliche"
+      ],
+      "answer": 0,
+      "why": "*Angeblich* уточнює прикметник *kranker* («нібито хворий»), тому лишається без закінчення. Закінчення має тільки *kranker*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-8",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Er ist der mutmaßliche Täter.",
+        "Der Täter ist mutmaßlich.",
+        "Er ist der mutmaßlich Täter.",
+        "Er ist der mutmaßlicher Täter."
+      ],
+      "answer": 0,
+      "why": "*Mutmaßlich* саме після *sein* не стоїть, а перед іменником потребує закінчення: після *der* — *-e*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-9",
+      "type": "choice",
+      "q": "Лотерейний квиток виявився торішнім. Der ___ Gewinn war also keiner.",
+      "options": [
+        "vermeintliche",
+        "mutmaßliche",
+        "wahrscheinliche",
+        "vermeintlich"
+      ],
+      "answer": 0,
+      "why": "Виграшу не було, люди помилилися: *der vermeintliche Gewinn*. *Mutmaßlich* і *wahrscheinlich* лишали б шанс, а *war keiner* його виключає."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-10",
+      "type": "choice",
+      "q": "„Vorgeblich ging er zum Arzt.“ Що натякає мовець?",
+      "options": [
+        "Лікар був лише приводом.",
+        "Лікар його викликав.",
+        "Він пішов до лікаря вчасно.",
+        "Він захворів серйозно."
+      ],
+      "answer": 0,
+      "why": "*Vorgeblich* — «про око»: причину названо, але вона несправжня. Слово рідкісне, досить його впізнавати."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-11",
+      "type": "fill",
+      "q": "Die Polizei nahm den ___ (mutmaßlich) Dieb gestern fest.",
+      "answer": [
+        "mutmaßlichen"
+      ],
+      "why": "Перед іменником слово змінюється, як кожен прикметник: Akkusativ чоловічого роду після *den* — *-en*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-12",
+      "type": "fill",
+      "q": "Der ___ (vermeintlich) Vorteil brachte uns nur Ärger.",
+      "answer": [
+        "vermeintliche"
+      ],
+      "why": "Nominativ чоловічого роду після *der* — закінчення *-e*: *der vermeintliche Vorteil*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-13",
+      "type": "fill",
+      "q": "Die Diebe kamen ___ (mutmaßlich) durch das Kellerfenster.",
+      "answer": [
+        "mutmaßlich"
+      ],
+      "why": "Слово стосується всього речення («імовірно»), тож це прислівник без закінчення."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-14",
+      "type": "fill",
+      "q": "Im Prozess trat ein ___ (angeblich) Augenzeuge auf.",
+      "answer": [
+        "angeblicher"
+      ],
+      "why": "Після *ein* у Nominativ чоловічого роду рід показує прикметник: *ein angeblicher Augenzeuge*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-15",
+      "type": "fill",
+      "q": "Wir hielten den Weg für sicher, doch er war gefährlich. Der ___ sichere Weg führte über dünnes Eis.",
+      "answer": [
+        "vermeintlich"
+      ],
+      "hint": "(vermeintlich чи mutmaßlich?)",
+      "why": "Помилку вже видно (*doch er war gefährlich*), тому *vermeintlich*. Воно уточнює *sichere* і закінчення не має."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-16",
+      "type": "fill",
+      "q": "Mehrere Indizien sprechen gegen ihn, das Urteil fehlt noch. Er gilt als der ___ Täter.",
+      "answer": [
+        "mutmaßliche"
+      ],
+      "hint": "(vermeintlich чи mutmaßlich?)",
+      "why": "Докази вказують на нього, але вироку немає: *mutmaßlich*. Після *der* — закінчення *-e*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-17",
+      "type": "order",
+      "words": [
+        "Der vermeintliche",
+        "Dieb",
+        "war",
+        "der Hausmeister"
+      ],
+      "answer": [
+        "Der vermeintliche Dieb war der Hausmeister"
+      ],
+      "hint": "Гаданий злодій виявився двірником. (починайте з «гаданий»)",
+      "why": "*Vermeintliche* стоїть перед іменником і має закінчення: мовець знає, що злодія не було."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-18",
+      "type": "order",
+      "words": [
+        "Er",
+        "hat",
+        "angeblich",
+        "nichts",
+        "gesehen"
+      ],
+      "answer": [
+        "Er hat angeblich nichts gesehen",
+        "Angeblich hat er nichts gesehen"
+      ],
+      "hint": "Він нібито нічого не бачив.",
+      "why": "*Angeblich* — прислівник: стоїть у середині речення або на початку, а тоді одразу йде дієслово."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-19",
+      "type": "order",
+      "words": [
+        "Es",
+        "handelt",
+        "sich",
+        "mutmaßlich",
+        "um Brandstiftung"
+      ],
+      "answer": [
+        "Es handelt sich mutmaßlich um Brandstiftung",
+        "Mutmaßlich handelt es sich um Brandstiftung"
+      ],
+      "hint": "Імовірно, ідеться про підпал.",
+      "why": "*Mutmaßlich* без закінчення: воно стосується всього речення."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-20",
+      "type": "choice",
+      "q": "Газета пише про людину до вироку суду. Яке речення не називає її винною?",
+      "options": [
+        "Der mutmaßliche Betrüger steht ab Montag vor Gericht.",
+        "Der Betrüger steht ab Montag vor Gericht.",
+        "Der überführte Betrüger steht ab Montag vor Gericht.",
+        "Der verurteilte Betrüger steht ab Montag vor Gericht."
+      ],
+      "answer": 0,
+      "why": "*Mutmaßlich* показує, що провину ще не доведено. Без цього слова, а тим паче з *überführt* («викритий») чи *verurteilt* («засуджений»), людину вже названо винною."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-21",
+      "type": "choice",
+      "q": "Der ___ Prinz, der sich überall so vorstellte, war in Wahrheit Kellner.",
+      "options": [
+        "angebliche",
+        "angeblich",
+        "mutmaßliche",
+        "angeblicher"
+      ],
+      "answer": 0,
+      "why": "Він сам так себе називав, отже *angeblich*, а перед іменником після *der* — із закінченням *-e*. *Mutmaßlich* не підходить: доказів на користь титулу немає, правда вже відома."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-22",
+      "type": "fill",
+      "q": "Das Bild ist eine Fälschung. Der ___ Rembrandt ist nur ein paar Euro wert.",
+      "answer": [
+        "vermeintliche"
+      ],
+      "hint": "(vermeintlich чи mutmaßlich?)",
+      "why": "Уже встановлено, що це підробка, тому *vermeintlich*: картину помилково вважали роботою Рембрандта. Після *der* — закінчення *-e*."
+    },
+    {
+      "id": "vermeintlich-mutmasslich-23",
+      "type": "order",
+      "words": [
+        "Wer",
+        "ist",
+        "der mutmaßliche",
+        "Täter"
+      ],
+      "answer": [
+        "Wer ist der mutmaßliche Täter"
+      ],
+      "hint": "Хто імовірний злочинець?",
+      "why": "*Mutmaßliche* стоїть між артиклем та іменником і має закінчення *-e*."
+    }
+  ]
+}

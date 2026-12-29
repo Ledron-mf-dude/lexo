@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "free-dative-1",
+      "type": "choice",
+      "q": "Vor Aufregung zitterten ___ die Hände.",
+      "options": [
+        "ihr",
+        "sie",
+        "ihre",
+        "ihrer"
+      ],
+      "answer": 0,
+      "why": "Біля частини тіла з артиклем власник стоїть у Dativ: *ihr zitterten die Hände*. Присвійне *ihre* не може стояти разом з артиклем *die*."
+    },
+    {
+      "id": "free-dative-2",
+      "type": "choice",
+      "q": "Er sah ___ lange in die Augen, ohne etwas zu sagen.",
+      "options": [
+        "der Frau",
+        "die Frau",
+        "das Frau",
+        "den Frau"
+      ],
+      "answer": 0,
+      "why": "*Jemandem in die Augen sehen*: власниця очей стоїть у Dativ, *die Frau → der Frau*. Akkusativ підходить, коли дивляться на саму людину: *Er sah die Frau an*."
+    },
+    {
+      "id": "free-dative-3",
+      "type": "choice",
+      "q": "___ ist gestern das Fahrrad kaputtgegangen.",
+      "options": [
+        "Meiner Schwester",
+        "Meine Schwester",
+        "Meinen Schwester",
+        "Meines Schwester"
+      ],
+      "answer": 0,
+      "why": "Підмет — *das Fahrrad*, а людина, яку зачепила прикра подія, стоїть у Dativ: *meiner Schwester*. Українською тут «у моєї сестри»."
+    },
+    {
+      "id": "free-dative-4",
+      "type": "choice",
+      "q": "„Entschuldigung, mir ist die Vase heruntergefallen.“ Що каже мовець?",
+      "options": [
+        "Ваза випала в нього ненароком.",
+        "Він навмисне кинув вазу.",
+        "Хтось інший розбив його вазу.",
+        "Він просить зняти вазу з полиці."
+      ],
+      "answer": 0,
+      "why": "Мовець вибачається, тож ваза впала через нього, але *mir* + *ist … heruntergefallen* показує, що він цього не хотів. Навмисну дію передало б *Ich habe die Vase hinuntergeworfen*."
+    },
+    {
+      "id": "free-dative-5",
+      "type": "choice",
+      "q": "Gehen wir woandershin, die Musik hier ist ___ zu laut.",
+      "options": [
+        "mir",
+        "mich",
+        "ich",
+        "meine"
+      ],
+      "answer": 0,
+      "why": "Із *zu* + прикметник Dativ показує, за чиєю міркою заголосно: *mir zu laut*. Akkusativ стояв би тільки після *für*: *für mich zu laut*."
+    },
+    {
+      "id": "free-dative-6",
+      "type": "choice",
+      "q": "Zieh dir eine Jacke an, ___ ist doch kalt!",
+      "options": [
+        "dir",
+        "dich",
+        "du",
+        "dein"
+      ],
+      "answer": 0,
+      "why": "Відчуття — *mir / dir ist kalt*, з Dativ і без підмета-людини. *Du* вимагало б *bist*, і тоді йшлося б про холодну вдачу."
+    },
+    {
+      "id": "free-dative-7",
+      "type": "choice",
+      "q": "Мати проводжає сина на іспит: „Dass du mir ja pünktlich bist!“ Що додає слово „mir“?",
+      "options": [
+        "Матері це не байдуже, вона наполягає.",
+        "Син має прийти на іспит до матері.",
+        "Син має щось принести матері.",
+        "Мати сама боїться запізнитися."
+      ],
+      "answer": 0,
+      "why": "*Mir* тут не адресат і не напрямок, а почуття мовця, як українське «щоб мені був вчасно». Іспит складають не в матері."
+    },
+    {
+      "id": "free-dative-8",
+      "type": "choice",
+      "q": "Друг утретє за тиждень забув ключі. Ви хитаєте головою: „Du bist mir einer!“ Що ви маєте на увазі?",
+      "options": [
+        "Жартома дорікаєте йому.",
+        "Кажете, що він ваш єдиний друг.",
+        "Питаєте, чи він сам.",
+        "Хвалите його за уважність."
+      ],
+      "answer": 0,
+      "why": "*Du bist mir einer!* — «Ну ти й штучка!», добродушний докір. *Mir* показує ставлення мовця, а *einer* не означає «єдиний»."
+    },
+    {
+      "id": "free-dative-9",
+      "type": "choice",
+      "q": "У якому реченні Dativ називає того, чия це частина тіла?",
+      "options": [
+        "Ihr lief eine Träne über die Wange.",
+        "Er kaufte ihr ein Buch.",
+        "Das Kleid ist ihr zu teuer.",
+        "Er antwortete ihr sofort."
+      ],
+      "answer": 0,
+      "why": "*Über die Wange* — по щоці, і *ihr* каже, чия вона. В інших реченнях *ihr* — отримувач, міра з *zu* та обов'язковий додаток дієслова *antworten*."
+    },
+    {
+      "id": "free-dative-10",
+      "type": "choice",
+      "q": "Der Portier hielt ___ die Tür auf.",
+      "options": [
+        "der alten Dame",
+        "die alte Dame",
+        "des alten Dame",
+        "für der alten Dame"
+      ],
+      "answer": 0,
+      "why": "Людина, для якої щось роблять, стоїть у Dativ: *der alten Dame*. Akkusativ уже зайняла річ, *die Tür*. Після *für* було б *die alte Dame*."
+    },
+    {
+      "id": "free-dative-11",
+      "type": "choice",
+      "q": "Er arbeitet Tag und Nacht ___.",
+      "options": [
+        "für seine Familie",
+        "seiner Familie",
+        "seine Familie",
+        "für seiner Familie"
+      ],
+      "answer": 0,
+      "why": "*Arbeiten* не має об'єкта, який хтось отримує, тому вільний Dativ неможливий, лишається *für* + Akkusativ: *für seine Familie*."
+    },
+    {
+      "id": "free-dative-12",
+      "type": "choice",
+      "q": "Mir ist heute nicht ___ Feiern.",
+      "options": [
+        "nach",
+        "zu",
+        "für",
+        "auf"
+      ],
+      "answer": 0,
+      "why": "Сталий вислів *mir ist (nicht) nach etwas* — «я (не) маю настрою до чогось». Іменник стоїть у Dativ без артикля."
+    },
+    {
+      "id": "free-dative-13",
+      "type": "choice",
+      "q": "„Mir graut vor dem Gespräch mit dem Chef.“ Що відчуває мовець?",
+      "options": [
+        "Він боїться цієї розмови.",
+        "Він нетерпляче чекає розмови.",
+        "Він уже забув про розмову.",
+        "Йому нудно на розмові."
+      ],
+      "answer": 0,
+      "why": "*Mir graut vor* + Dativ — «мені страшно від думки про». Розмова ще попереду, і мовець її не хоче."
+    },
+    {
+      "id": "free-dative-14",
+      "type": "fill",
+      "q": "Er sucht ein besseres Hotel. Dieses hier ist ___ nicht gut genug.",
+      "answer": [
+        "ihm"
+      ],
+      "hint": "(він; без für)",
+      "why": "Із *genug* Dativ показує, за чиєю міркою ми судимо: *er → ihm*. З прийменником було б *für ihn*."
+    },
+    {
+      "id": "free-dative-15",
+      "type": "fill",
+      "q": "Mach bitte die Heizung an, ___ ist kalt.",
+      "answer": [
+        "mir",
+        "uns"
+      ],
+      "hint": "(ich або wir)",
+      "why": "Відчуття холоду — Dativ + *ist*: *mir ist kalt*, для кількох людей *uns ist kalt*. *Ich bin kalt* означало б холодну вдачу."
+    },
+    {
+      "id": "free-dative-16",
+      "type": "fill",
+      "q": "Der Arzt sah ___ Patientin in den Hals.",
+      "answer": [
+        "der"
+      ],
+      "hint": "(означений артикль)",
+      "why": "Чиє горло, каже Dativ: *die Patientin → der Patientin*. Українською теж часто «комусь у горло»."
+    },
+    {
+      "id": "free-dative-17",
+      "type": "fill",
+      "q": "Uns ___ letzte Woche die Waschmaschine kaputtgegangen.",
+      "answer": [
+        "ist"
+      ],
+      "hint": "(haben чи sein?)",
+      "why": "*Kaputtgehen* означає зміну стану, тому Perfekt із *sein*. Підмет — *die Waschmaschine*, а *uns* — потерпілі в Dativ."
+    },
+    {
+      "id": "free-dative-18",
+      "type": "fill",
+      "q": "Vor Müdigkeit fielen ___ Kindern die Augen zu.",
+      "answer": [
+        "den"
+      ],
+      "hint": "(означений артикль)",
+      "why": "Власники очей — у Dativ множини: *die Kinder → den Kindern*. Підмет речення — *die Augen*."
+    },
+    {
+      "id": "free-dative-19",
+      "type": "fill",
+      "q": "Lea trägt ihrer Oma die Tasche. Інакше: Lea trägt die Tasche ___ ihre Oma.",
+      "answer": [
+        "für"
+      ],
+      "hint": "(прийменник)",
+      "why": "Dativ користі можна замінити на *für* + Akkusativ: *ihrer Oma → für ihre Oma*. Обидва речення правильні."
+    },
+    {
+      "id": "free-dative-20",
+      "type": "fill",
+      "q": "Der Wind riss ___ den Hut vom Kopf.",
+      "answer": [
+        "mir"
+      ],
+      "hint": "(ich)",
+      "why": "З одягом і частинами тіла власник стоїть у Dativ: *mir den Hut vom Kopf*. *Den Hut* — Akkusativ, тому *mich* тут неможливе."
+    },
+    {
+      "id": "free-dative-21",
+      "type": "order",
+      "words": [
+        "Ihm",
+        "zitterten",
+        "vor Kälte",
+        "die Knie"
+      ],
+      "answer": [
+        "Ihm zitterten vor Kälte die Knie",
+        "Ihm zitterten die Knie vor Kälte",
+        "Vor Kälte zitterten ihm die Knie",
+        "Die Knie zitterten ihm vor Kälte"
+      ],
+      "hint": "У нього від холоду тремтіли коліна.",
+      "why": "Власник — у Dativ (*ihm*), підмет — *die Knie*, тому дієслово в множині. На початку може стояти будь-яка з трьох груп."
+    },
+    {
+      "id": "free-dative-22",
+      "type": "order",
+      "words": [
+        "Ist",
+        "dir",
+        "in dem Mantel",
+        "nicht",
+        "zu warm"
+      ],
+      "answer": [
+        "Ist dir in dem Mantel nicht zu warm",
+        "Ist dir nicht zu warm in dem Mantel"
+      ],
+      "hint": "Тобі не зажарко в цьому пальті?",
+      "why": "Відчуття — *dir ist warm*; у питанні *ist* перше, а *dir* одразу за ним. Підмета-людини немає."
+    },
+    {
+      "id": "free-dative-23",
+      "type": "order",
+      "words": [
+        "Mir",
+        "ist",
+        "der Schlüssel",
+        "ins Wasser",
+        "gefallen"
+      ],
+      "answer": [
+        "Mir ist der Schlüssel ins Wasser gefallen",
+        "Der Schlüssel ist mir ins Wasser gefallen"
+      ],
+      "hint": "У мене ключ упав у воду.",
+      "why": "Прикра подія: *der Schlüssel* — підмет, *mir* — потерпілий. *Fallen* утворює Perfekt із *sein*."
+    },
+    {
+      "id": "free-dative-24",
+      "type": "order",
+      "words": [
+        "Kannst",
+        "du",
+        "mir",
+        "bitte",
+        "die Tür",
+        "aufhalten"
+      ],
+      "answer": [
+        "Kannst du mir bitte die Tür aufhalten",
+        "Kannst du mir die Tür bitte aufhalten"
+      ],
+      "hint": "Можеш, будь ласка, притримати мені двері?",
+      "why": "*Mir* — той, кому допомагають. Короткий займенник стоїть перед іменником *die Tür*, інфінітив — у кінці."
+    },
+    {
+      "id": "free-dative-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "ist",
+        "mir",
+        "nicht",
+        "wichtig genug"
+      ],
+      "answer": [
+        "Das ist mir nicht wichtig genug",
+        "Mir ist das nicht wichtig genug"
+      ],
+      "hint": "Для мене це недостатньо важливо.",
+      "why": "Dativ показує, за чиєю міркою ми судимо. *Nicht* стоїть перед *wichtig genug*."
+    }
+  ]
+}

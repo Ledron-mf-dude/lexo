@@ -1,0 +1,335 @@
+{
+  "questions": [
+    {
+      "id": "older-german-1",
+      "type": "choice",
+      "q": "„Im Dorfe sprach man nur davon.“ Яка це форма — „Dorfe“?",
+      "options": [
+        "Dativ однини",
+        "Nominativ множини",
+        "Akkusativ однини",
+        "Genitiv однини"
+      ],
+      "answer": 0,
+      "why": "Після *im* (*in dem*) стоїть Dativ, а чоловічий і середній рід мали в Dativ однини закінчення *-e*: *im Dorfe* = *im Dorf*. Множина була б *Dörfer*, Genitiv — *des Dorfes*."
+    },
+    {
+      "id": "older-german-2",
+      "type": "choice",
+      "q": "„Der Fremde ward still.“ Як це сказати сьогодні?",
+      "options": [
+        "Der Fremde wurde still.",
+        "Der Fremde war still.",
+        "Der Fremde wird still.",
+        "Der Fremde würde still."
+      ],
+      "answer": 0,
+      "why": "*Ward* — стара форма *wurde*: «замовк». *War* означало б стан («був тихий»), *wird* — теперішній час, *würde* — Konjunktiv II."
+    },
+    {
+      "id": "older-german-3",
+      "type": "choice",
+      "q": "Від якого дієслова утворено „ward“?",
+      "options": [
+        "werden",
+        "sein",
+        "warten",
+        "wahren"
+      ],
+      "answer": 0,
+      "why": "*Ward* — старе Präteritum від *werden*, сьогодні *wurde*. Від *sein* — *war*, від *warten* — *wartete*, від *wahren* — *wahrte*."
+    },
+    {
+      "id": "older-german-4",
+      "type": "choice",
+      "q": "Dem Vorschlag liegt ein Denkfehler ___.",
+      "options": [
+        "zugrunde",
+        "zu Grund",
+        "im Grund",
+        "zum Grunde"
+      ],
+      "answer": 0,
+      "why": "Сталий зворот *zugrunde liegen* («лежати в основі») зберіг старе *-e*: *Grunde*. Без *-e* чи з артиклем (*zum*) його не вживають, а *im Grund* означало б місце."
+    },
+    {
+      "id": "older-german-5",
+      "type": "choice",
+      "q": "Der Andrang ist größer ___ je.",
+      "options": [
+        "denn",
+        "dann",
+        "da",
+        "ob"
+      ],
+      "answer": 0,
+      "why": "Після вищого ступеня *denn* означає «ніж»: *größer denn je* — «більший, ніж будь-коли». Схоже на вигляд *dann* — це «тоді», *da* й *ob* порівняння не вводять."
+    },
+    {
+      "id": "older-german-6",
+      "type": "choice",
+      "q": "„Er betrat des Grafen Zimmer.“ Що сталося?",
+      "options": [
+        "Він увійшов до кімнати графа.",
+        "Граф увійшов до його кімнати.",
+        "Він зустрів графа біля кімнати.",
+        "Граф запросив його до себе."
+      ],
+      "answer": 0,
+      "why": "*Des Grafen* — Genitiv перед іменником, як *das Zimmer des Grafen*. Підмет — *er*, додаток — *Zimmer*; сам граф у дії участі не бере."
+    },
+    {
+      "id": "older-german-7",
+      "type": "choice",
+      "q": "Який сучасний відповідник має „des Müllers Tochter“?",
+      "options": [
+        "die Tochter des Müllers",
+        "der Müller der Tochter",
+        "der Tochter des Müllers",
+        "die Müllers der Tochter"
+      ],
+      "answer": 0,
+      "why": "Старий порядок ставить власника попереду, а головне слово — *Tochter*. Сьогодні Genitiv іде після нього, і повертається артикль: *die Tochter des Müllers*. *Der Müller der Tochter* міняє ролі місцями."
+    },
+    {
+      "id": "older-german-8",
+      "type": "choice",
+      "q": "„Nachdem der Gast gegangen, schloss der Wirt die Tür.“ Яке слово тут пропущено після „gegangen“?",
+      "options": [
+        "war",
+        "hatte",
+        "wurde",
+        "sei"
+      ],
+      "answer": 0,
+      "why": "У старих текстах допоміжне дієслово в підрядному часто пропускали. *Gehen* утворює Perfekt із *sein*, тому *gegangen war*. *Hatte* підійшло б до *gegessen*, а *wurde* дало б пасив."
+    },
+    {
+      "id": "older-german-9",
+      "type": "choice",
+      "q": "„So Gott will, sehen wir uns im Mai.“ Що означає тут „so“?",
+      "options": [
+        "якщо",
+        "отже",
+        "так само",
+        "тому що"
+      ],
+      "answer": 0,
+      "why": "Тут *so* — старий сполучник умови, тому дієслово *will* стоїть у кінці: «якщо Бог захоче». Сьогодні сказали б *wenn*; прислівник *so* («так») дієслова в кінець не відсуває."
+    },
+    {
+      "id": "older-german-10",
+      "type": "choice",
+      "q": "„Er errötete ob dieses Lobes.“ Що означає тут „ob“?",
+      "options": [
+        "через",
+        "чи",
+        "якщо",
+        "попри"
+      ],
+      "answer": 0,
+      "why": "З Genitiv (*dieses Lobes*) *ob* — прийменник: «почервонів через цю похвалу». «Чи» — це сполучник *ob*, після нього йшло б ціле речення з дієсловом. «Попри» — *trotz*."
+    },
+    {
+      "id": "older-german-11",
+      "type": "choice",
+      "q": "„Hat Er den Brief gebracht?“, fragte der Graf den Diener. Хто такий „Er“?",
+      "options": [
+        "слуга, до якого говорять",
+        "сам граф",
+        "хтось третій, кого немає поруч",
+        "листоноша, про якого йдеться"
+      ],
+      "answer": 0,
+      "why": "Колись вищі зверталися до нижчих у третій особі: *Er* з великої літери — це «ти». Граф питає слугу напряму, тому мова не про когось третього."
+    },
+    {
+      "id": "older-german-12",
+      "type": "choice",
+      "q": "У Ґете: „Ein garstig Lied!“ Як це звучить сучасною мовою?",
+      "options": [
+        "ein garstiges Lied",
+        "ein garstige Lied",
+        "ein garstiger Lied",
+        "ein garstigen Lied"
+      ],
+      "answer": 0,
+      "why": "Перед іменником середнього роду старі тексти могли пропускати закінчення. Сьогодні після *ein* потрібне *-es*: *das Lied* → *ein garstiges Lied*. *Garstiger* було б для чоловічого роду."
+    },
+    {
+      "id": "older-german-13",
+      "type": "choice",
+      "q": "„Hier wohnte weiland ein Zauberer.“ Що означає „weiland“?",
+      "options": [
+        "колись",
+        "тому що",
+        "тим часом",
+        "недовго"
+      ],
+      "answer": 0,
+      "why": "*Weiland* — застаріле «колись, у давні часи». На *weil* воно лише схоже: причини тут немає, і дієслово *wohnte* стоїть на другому місці."
+    },
+    {
+      "id": "older-german-14",
+      "type": "choice",
+      "q": "„Der Brief, welchen sie schrieb, kam nie an.“ Чим сьогодні замінити „welchen“?",
+      "options": [
+        "den",
+        "der",
+        "dem",
+        "wen"
+      ],
+      "answer": 0,
+      "why": "*Welcher* тут — відносне слово, як *der*. Вона писала листа, отже Akkusativ чоловічого роду: *den sie schrieb*. *Der* — Nominativ, *dem* — Dativ, а *wen* про предмети не вживають."
+    },
+    {
+      "id": "older-german-15",
+      "type": "choice",
+      "q": "„Die Vögel zogen gen Süden.“ Яке сучасне слово відповідає „gen“?",
+      "options": [
+        "nach",
+        "aus",
+        "neben",
+        "seit"
+      ],
+      "answer": 0,
+      "why": "*Gen* — старе «у бік»: *gen Süden* = *nach Süden*. *Aus* показало б протилежний напрям, *neben* — місце поруч, *seit* — час."
+    },
+    {
+      "id": "older-german-16",
+      "type": "fill",
+      "q": "Im Laufe ___ Jahres ziehen wir um.",
+      "answer": [
+        "des"
+      ],
+      "hint": "(означений артикль)",
+      "why": "У звороті *im Laufe* далі завжди Genitiv: *das Jahr* → *des Jahres*. Так само й українською: «протягом року»."
+    },
+    {
+      "id": "older-german-17",
+      "type": "fill",
+      "q": "Казка: „Der Himmel ward dunkel.“ Сьогодні: Der Himmel ___ dunkel.",
+      "answer": [
+        "wurde"
+      ],
+      "hint": "(werden, Präteritum)",
+      "why": "*Ward* — стара однина Präteritum від *werden*, сучасна форма — *wurde*. *War* описало б стан, а не зміну."
+    },
+    {
+      "id": "older-german-18",
+      "type": "fill",
+      "q": "Роман: „Er frug nach dem Weg.“ Сьогодні: Er ___ nach dem Weg.",
+      "answer": [
+        "fragte"
+      ],
+      "hint": "(Präteritum)",
+      "why": "*Frug* будували за зразком *trug*. У сучасній мові *fragen* — правильне дієслово: *fragte*."
+    },
+    {
+      "id": "older-german-19",
+      "type": "fill",
+      "q": "Im ___ (der Grund) hast du recht, aber es ist zu spät.",
+      "answer": [
+        "Grunde"
+      ],
+      "hint": "(сталий зворот: по суті)",
+      "why": "У звороті *im Grunde* («по суті») старе закінчення Dativ *-e* збереглося: *der Grund* → *im Grunde*."
+    },
+    {
+      "id": "older-german-20",
+      "type": "fill",
+      "q": "Роман: „Nachdem sie gesungen, ging sie.“ Сьогодні: Nachdem sie gesungen ___, ging sie.",
+      "answer": [
+        "hatte"
+      ],
+      "hint": "(пропущене допоміжне дієслово)",
+      "why": "*Singen* утворює Perfekt із *haben*, а дія сталася раніше за *ging*, тому Plusquamperfekt: *gesungen hatte*. У сучасному тексті *hatte* не пропускають."
+    },
+    {
+      "id": "older-german-21",
+      "type": "fill",
+      "q": "Балада: „des Kaisers Boten“. Сьогодні: die Boten ___ Kaisers.",
+      "answer": [
+        "des"
+      ],
+      "hint": "(означений артикль)",
+      "why": "Genitiv лишається той самий, змінюється лише місце: *des Kaisers Boten* → *die Boten des Kaisers*. Перед *Boten* тепер потрібен артикль."
+    },
+    {
+      "id": "older-german-22",
+      "type": "fill",
+      "q": "Er ist als Koch beliebter ___ als Wirt.",
+      "answer": [
+        "denn"
+      ],
+      "hint": "(ніж; щоб не було двох «als»)",
+      "why": "Одне *als* уже потрібне в значенні «як, у ролі». Щоб два *als* не стояли поруч, «ніж» передають словом *denn*: *beliebter denn als Wirt*."
+    },
+    {
+      "id": "older-german-23",
+      "type": "order",
+      "words": [
+        "Das alte Kino",
+        "ist",
+        "beliebter",
+        "denn",
+        "je"
+      ],
+      "answer": [
+        "Das alte Kino ist beliebter denn je",
+        "Beliebter denn je ist das alte Kino"
+      ],
+      "hint": "Старе кіно популярніше, ніж будь-коли.",
+      "why": "*Denn je* іде одразу після вищого ступеня: *beliebter denn je*. Друге *als* тут не потрібне."
+    },
+    {
+      "id": "older-german-24",
+      "type": "order",
+      "words": [
+        "Das",
+        "wird",
+        "sich",
+        "im Laufe",
+        "des Monats",
+        "klären"
+      ],
+      "answer": [
+        "Das wird sich im Laufe des Monats klären",
+        "Im Laufe des Monats wird sich das klären"
+      ],
+      "hint": "Це з'ясується протягом місяця.",
+      "why": "*Im Laufe* + Genitiv — жива група часу. *Wird* стоїть на другому місці, інфінітив *klären* — у кінці."
+    },
+    {
+      "id": "older-german-25",
+      "type": "order",
+      "words": [
+        "Warum",
+        "bist",
+        "du",
+        "noch nicht",
+        "zu Hause"
+      ],
+      "answer": [
+        "Warum bist du noch nicht zu Hause"
+      ],
+      "hint": "Чому ти ще не вдома?",
+      "why": "«Удома» — *zu Hause* зі старим *-e*. Після питального слова одразу йде дієслово, *zu Hause* стоїть у кінці."
+    },
+    {
+      "id": "older-german-26",
+      "type": "order",
+      "words": [
+        "Welche Annahme",
+        "liegt",
+        "dieser Rechnung",
+        "zugrunde"
+      ],
+      "answer": [
+        "Welche Annahme liegt dieser Rechnung zugrunde"
+      ],
+      "hint": "Яке припущення лежить в основі цього розрахунку?",
+      "why": "*Zugrunde liegen* вимагає Dativ: *dieser Rechnung*. *Zugrunde* поводиться як префікс і стоїть у кінці."
+    }
+  ]
+}

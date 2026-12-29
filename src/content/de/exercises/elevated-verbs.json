@@ -1,0 +1,321 @@
+{
+  "questions": [
+    {
+      "id": "elevated-verbs-1",
+      "type": "choice",
+      "q": "___ ist als Kind großes Unrecht widerfahren.",
+      "options": [
+        "Ihm",
+        "Ihn",
+        "Er",
+        "Seiner"
+      ],
+      "answer": 0,
+      "why": "При *widerfahren* людина стоїть у Dativ, а підмет — *großes Unrecht*. Українське «його спіткало» підказує *ihn*, але німецькою це помилка."
+    },
+    {
+      "id": "elevated-verbs-2",
+      "type": "choice",
+      "q": "Den Opfern ___ endlich Gerechtigkeit widerfahren.",
+      "options": [
+        "ist",
+        "hat",
+        "sind",
+        "haben"
+      ],
+      "answer": 0,
+      "why": "*Widerfahren* називає подію, тому Perfekt із *sein*. Однина, бо підмет — *Gerechtigkeit*, а не *den Opfern*."
+    },
+    {
+      "id": "elevated-verbs-3",
+      "type": "choice",
+      "q": "Die Aufsicht über die Stiftung obliegt ___.",
+      "options": [
+        "dem Beirat",
+        "den Beirat",
+        "an den Beirat",
+        "des Beirats"
+      ],
+      "answer": 0,
+      "why": "*Obliegen* + Dativ без прийменника. Українське «покладено на раду» підказує прийменник, але його тут немає."
+    },
+    {
+      "id": "elevated-verbs-4",
+      "type": "choice",
+      "q": "In dieser Frage pflichte ich ___ bei.",
+      "options": [
+        "Ihnen",
+        "Sie",
+        "mit Ihnen",
+        "an Sie"
+      ],
+      "answer": 0,
+      "why": "*Jemandem beipflichten* — Dativ без прийменника, як і *jemandem zustimmen*. «З вами» — лише в українській."
+    },
+    {
+      "id": "elevated-verbs-5",
+      "type": "choice",
+      "q": "Allen Helfern ___ unser Dank.",
+      "options": [
+        "gebührt",
+        "gebühren",
+        "gebührst",
+        "gebührend"
+      ],
+      "answer": 0,
+      "why": "Підмет — *unser Dank*, однина. *Allen Helfern* стоїть у Dativ і на форму дієслова не впливає."
+    },
+    {
+      "id": "elevated-verbs-6",
+      "type": "choice",
+      "q": "Der Dichterin wurde erst spät Anerkennung ___.",
+      "options": [
+        "zuteil",
+        "zuteilgeworden",
+        "zuteilwerden",
+        "zuteilgewesen"
+      ],
+      "answer": 0,
+      "why": "*Wurde* — це Präteritum самого *zuteilwerden*: *wurde zuteil*. *Zuteilgeworden* потребує *ist*."
+    },
+    {
+      "id": "elevated-verbs-7",
+      "type": "choice",
+      "q": "Що означає „Er ist seinen Verletzungen erlegen“?",
+      "options": [
+        "Він помер від поранень.",
+        "Він одужав після поранень.",
+        "Він приховав свої поранення.",
+        "Він поранив когось іншого."
+      ],
+      "answer": 0,
+      "why": "*Einer Verletzung erliegen* — померти від неї; *sein* показує, що це подія. Нейтрально: *Er ist an seinen Verletzungen gestorben.*"
+    },
+    {
+      "id": "elevated-verbs-8",
+      "type": "choice",
+      "q": "У траурному оголошенні: „Sie ist sanft entschlafen.“ Яке нейтральне речення каже те саме?",
+      "options": [
+        "Sie ist gestorben.",
+        "Sie ist eingeschlafen und schläft noch.",
+        "Sie hat gut geschlafen.",
+        "Sie ist gerade aufgewacht."
+      ],
+      "answer": 0,
+      "why": "*Entschlafen* — м'яке урочисте слово замість *sterben*. Про звичайний сон кажуть *einschlafen*."
+    },
+    {
+      "id": "elevated-verbs-9",
+      "type": "choice",
+      "q": "Das alte Kloster ist der Vergessenheit ___.",
+      "options": [
+        "anheimgefallen",
+        "ausgefallen",
+        "eingefallen",
+        "aufgefallen"
+      ],
+      "answer": 0,
+      "why": "*Einer Sache anheimfallen* — стати її жертвою: *der Vergessenheit anheimfallen* — поринути в забуття. *Ausfallen* — не відбутися, *einfallen* — спасти на думку, *auffallen* — впасти в око."
+    },
+    {
+      "id": "elevated-verbs-10",
+      "type": "choice",
+      "q": "Diesem Vorschlag ___ ein Widerspruch inne.",
+      "options": [
+        "wohnt",
+        "steht",
+        "bleibt",
+        "kommt"
+      ],
+      "answer": 0,
+      "why": "*Innewohnen* відокремлюване: *wohnt … inne* — «криється в». Інші дієслова з *inne* у такому значенні не поєднуються."
+    },
+    {
+      "id": "elevated-verbs-11",
+      "type": "choice",
+      "q": "Стиль — офіційний некролог. Яке закінчення йому відповідає: „Wir trauern um unsere Gründerin, ___.“",
+      "options": [
+        "die am 3. Mai verstorben ist",
+        "die am 3. Mai abgekratzt ist",
+        "die am 3. Mai den Löffel abgegeben hat",
+        "die am 3. Mai ins Gras gebissen hat"
+      ],
+      "answer": 0,
+      "why": "*Versterben* — офіційне й шанобливе. *Abkratzen, den Löffel abgeben* та *ins Gras beißen* — грубі або жартівливі, у некролозі неможливі."
+    },
+    {
+      "id": "elevated-verbs-12",
+      "type": "choice",
+      "q": "Як нейтрально сказати „Die Künstlerin weilt zurzeit im Ausland“?",
+      "options": [
+        "Sie hält sich zurzeit im Ausland auf.",
+        "Sie langweilt sich zurzeit im Ausland.",
+        "Sie kommt gerade aus dem Ausland zurück.",
+        "Sie möchte bald ins Ausland reisen."
+      ],
+      "answer": 0,
+      "why": "*Weilen* — урочисте «перебувати», нейтрально *sein* або *sich aufhalten*. Із *sich langweilen* («нудитися») його лише легко сплутати на слух."
+    },
+    {
+      "id": "elevated-verbs-13",
+      "type": "choice",
+      "q": "Біля вуличної кухні друг каже: „Wollen wir jetzt unsere Currywurst speisen?“ Що він робить?",
+      "options": [
+        "Жартує: говорить про буденне навмисно врочисто.",
+        "Запрошує до дорогого ресторану.",
+        "Показує, що ображений.",
+        "Каже, що не хоче їсти."
+      ],
+      "answer": 0,
+      "why": "*Speisen* — високий стиль, а ковбаска на вулиці — буденна річ. Контраст створює комічний ефект, це не помилка."
+    },
+    {
+      "id": "elevated-verbs-14",
+      "type": "choice",
+      "q": "Herr Weber представляє дружину на вечірці. Яке слово нейтральне? „Das ist ___.“",
+      "options": [
+        "meine Frau",
+        "meine Gattin",
+        "mein Weib",
+        "meine Alte"
+      ],
+      "answer": 0,
+      "why": "Нейтральне — *meine Frau*. *Gattin* про власну дружину звучить пихато, *Weib* — застаріле або грубе, *meine Alte* — зневажливо-розмовне."
+    },
+    {
+      "id": "elevated-verbs-15",
+      "type": "fill",
+      "q": "Dem Vorstand ___ (obliegen) die Kontrolle der Finanzen.",
+      "answer": [
+        "obliegt"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підмет — *die Kontrolle*, тому 3-тя особа однини. *Obliegen* сьогодні зазвичай не розділяють: *obliegt*."
+    },
+    {
+      "id": "elevated-verbs-16",
+      "type": "fill",
+      "q": "In jenem Winter ___ (widerfahren) ihr ein großes Unglück.",
+      "answer": [
+        "widerfuhr"
+      ],
+      "hint": "(Präteritum)",
+      "why": "Відмінюємо, як *fahren — fuhr*: *widerfuhr*. Префікс *wider-* тут не відокремлюється."
+    },
+    {
+      "id": "elevated-verbs-17",
+      "type": "fill",
+      "q": "Der Fahrer ist noch am Unfallort seinen Verletzungen ___ (erliegen).",
+      "answer": [
+        "erlegen"
+      ],
+      "why": "*Erliegen — erlag — ist erlegen*, як *liegen — lag — gelegen*, але без *ge-*, бо *er-* невідокремлюване."
+    },
+    {
+      "id": "elevated-verbs-18",
+      "type": "fill",
+      "q": "Nach der Krankheit entsagte er ___ Alkohol.",
+      "answer": [
+        "dem"
+      ],
+      "hint": "(означений артикль)",
+      "why": "*Entsagen* + Dativ: *der Alkohol → dem Alkohol*. Прийменник *auf* має нейтральне *verzichten*."
+    },
+    {
+      "id": "elevated-verbs-19",
+      "type": "fill",
+      "q": "Im Urlaub frönt sie ___ (ihr) Leidenschaft für alte Krimis.",
+      "answer": [
+        "ihrer"
+      ],
+      "why": "*Frönen* + Dativ: *die Leidenschaft → ihrer Leidenschaft*. Дієслово називає пристрасть або ваду, якій людина віддається."
+    },
+    {
+      "id": "elevated-verbs-20",
+      "type": "fill",
+      "q": "Die Ministerin hat ihrem Vorredner in allen Punkten ___ (beipflichten).",
+      "answer": [
+        "beigepflichtet"
+      ],
+      "why": "Відокремлюване слабке дієслово: *bei-ge-pflichtet*, Perfekt із *haben*."
+    },
+    {
+      "id": "elevated-verbs-21",
+      "type": "fill",
+      "q": "Dem Gremium ___ (obliegen) alle wichtigen Entscheidungen.",
+      "answer": [
+        "obliegen"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підмет — *alle Entscheidungen*, множина. Dativ *dem Gremium* на початку речення не є підметом."
+    },
+    {
+      "id": "elevated-verbs-22",
+      "type": "order",
+      "words": [
+        "Ihm",
+        "ist",
+        "großes Unrecht",
+        "widerfahren"
+      ],
+      "answer": [
+        "Ihm ist großes Unrecht widerfahren",
+        "Großes Unrecht ist ihm widerfahren"
+      ],
+      "hint": "З ним учинили велику несправедливість.",
+      "why": "Людина — в Dativ, допоміжне — *sein* на другому місці, Partizip — у кінці."
+    },
+    {
+      "id": "elevated-verbs-23",
+      "type": "order",
+      "words": [
+        "Wem",
+        "obliegt",
+        "die Aufsicht",
+        "über",
+        "das Archiv"
+      ],
+      "answer": [
+        "Wem obliegt die Aufsicht über das Archiv"
+      ],
+      "hint": "На кого покладено нагляд за архівом?",
+      "why": "*Obliegen* + Dativ, тому питаємо *wem?*, а не *wer?* чи *an wen?*"
+    },
+    {
+      "id": "elevated-verbs-24",
+      "type": "order",
+      "words": [
+        "Eine solche Ehre",
+        "wird",
+        "nur wenigen",
+        "zuteil"
+      ],
+      "answer": [
+        "Eine solche Ehre wird nur wenigen zuteil",
+        "Nur wenigen wird eine solche Ehre zuteil"
+      ],
+      "hint": "Така честь випадає небагатьом.",
+      "why": "*Wird* стоїть на другому місці, *zuteil* замикає речення; отримувач *wenigen* — у Dativ."
+    },
+    {
+      "id": "elevated-verbs-25",
+      "type": "order",
+      "words": [
+        "In diesem Punkt",
+        "pflichte",
+        "ich",
+        "Ihnen",
+        "gern",
+        "bei"
+      ],
+      "answer": [
+        "In diesem Punkt pflichte ich Ihnen gern bei",
+        "Ich pflichte Ihnen in diesem Punkt gern bei",
+        "Ich pflichte Ihnen gern in diesem Punkt bei",
+        "Ihnen pflichte ich in diesem Punkt gern bei"
+      ],
+      "hint": "У цьому пункті я охоче з вами погоджуюся.",
+      "why": "*Beipflichten* відокремлюване: *pflichte* на другому місці, *bei* у кінці, співрозмовник — у Dativ."
+    }
+  ]
+}

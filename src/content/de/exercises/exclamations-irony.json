@@ -1,0 +1,337 @@
+{
+  "questions": [
+    {
+      "id": "exclamations-irony-1",
+      "type": "choice",
+      "q": "___ ein Glück, dass dir nichts passiert ist!",
+      "options": [
+        "Welch",
+        "Welches",
+        "Welcher",
+        "Welche"
+      ],
+      "answer": 0,
+      "why": "Перед *ein* у вигуку *welch* закінчення не має: *Welch ein Glück!* *Welches* спокушає середнім родом слова *Glück*, але рід тут показує вже *ein*. Нейтрально — *Was für ein Glück!*"
+    },
+    {
+      "id": "exclamations-irony-2",
+      "type": "choice",
+      "q": "___ schöner Abend das ist!",
+      "options": [
+        "Was für ein",
+        "Was für einen",
+        "Wie ein",
+        "Welche"
+      ],
+      "answer": 0,
+      "why": "Дивує іменник, тому *was für ein*. *Abend* — присудкова частина при *ist*, отже Nominativ: *ein schöner*. *Einen* вимагало б *schönen*, а *wie* у вигуку стоїть перед прикметником чи прислівником, а не перед артиклем."
+    },
+    {
+      "id": "exclamations-irony-3",
+      "type": "choice",
+      "q": "Оберіть правильний вигук.",
+      "options": [
+        "Wie schnell die Zeit vergangen ist!",
+        "Wie schnell die Zeit ist vergangen!",
+        "Wie schnelle die Zeit vergangen ist!",
+        "Welch schnell die Zeit vergangen ist!"
+      ],
+      "answer": 0,
+      "why": "Після *wie* — незмінний прислівник *schnell*, а відмінюване дієслово *ist* замикає речення. *Welch* належить до іменника, а тут його немає."
+    },
+    {
+      "id": "exclamations-irony-4",
+      "type": "choice",
+      "q": "Dass du das noch ___!",
+      "options": [
+        "weißt",
+        "weiß",
+        "wissen",
+        "gewusst"
+      ],
+      "answer": 0,
+      "why": "Вигук із *dass* — це підрядне без головного: відмінювана форма в кінці, підмет *du* → *weißt*. *Weiß* — форма для *ich* та *er*."
+    },
+    {
+      "id": "exclamations-irony-5",
+      "type": "choice",
+      "q": "„Wer wüsste das nicht?“ Що хоче сказати мовець?",
+      "options": [
+        "Це знають усі.",
+        "Цього не знає ніхто.",
+        "Він просить назвати винного.",
+        "Він сам цього не знає."
+      ],
+      "answer": 0,
+      "why": "Риторичне питання стверджує протилежне своїй формі: у питанні є *nicht* — зміст ствердний, «усі знають». Відповіді мовець не чекає."
+    },
+    {
+      "id": "exclamations-irony-6",
+      "type": "choice",
+      "q": "„Wer will schon verlieren?“ Що хоче сказати мовець?",
+      "options": [
+        "Ніхто не хоче програвати.",
+        "Хтось уже програв.",
+        "Усі готові програти.",
+        "Він питає, хто програє наступним."
+      ],
+      "answer": 0,
+      "why": "Без *nicht* риторичне питання має заперечний зміст: «ніхто». *Schon* тут частка, сигнал риторичного питання, а не «вже»."
+    },
+    {
+      "id": "exclamations-irony-7",
+      "type": "choice",
+      "q": "Лукас утретє забув ключі. Мама зітхає: „Was soll ich da noch sagen?“ Що вона має на увазі?",
+      "options": [
+        "Додати вже нічого.",
+        "Вона просить підказати їй слова.",
+        "Вона не розчула Лукаса.",
+        "Вона хоче розповісти щось нове."
+      ],
+      "answer": 0,
+      "why": "Форма питальна, а зміст — «сказати нічого, усе ясно». *Noch* підсилює: усе вже сказано раніше."
+    },
+    {
+      "id": "exclamations-irony-8",
+      "type": "choice",
+      "q": "„Hat dir das Konzert gefallen?“ — „Und wie!“ Що це за відповідь?",
+      "options": [
+        "Так, дуже сподобався.",
+        "Ні, зовсім не сподобався.",
+        "Не знаю, як відповісти.",
+        "А яким він мав бути?"
+      ],
+      "answer": 0,
+      "why": "*Und wie!* — «так, і дуже», ідеться про міру. Попри слово *wie*, це не питання."
+    },
+    {
+      "id": "exclamations-irony-9",
+      "type": "choice",
+      "q": "„Dein Bruder hat dir sicher beim Umzug geholfen.“ — „Von wegen!“ Що сталося?",
+      "options": [
+        "Брат не допоміг.",
+        "Брат допоміг дуже охоче.",
+        "Брат допоміг лише в дорозі.",
+        "Брат сам переїхав."
+      ],
+      "answer": 0,
+      "why": "*Von wegen!* різко заперечує почуте: «де там!» Рішуче «так» звучало б *Und ob!*"
+    },
+    {
+      "id": "exclamations-irony-10",
+      "type": "choice",
+      "q": "Перший день відпустки: рейс скасовано, валізи немає. Леа каже: „Das fängt ja gut an!“ Що вона має на увазі?",
+      "options": [
+        "Початок відпустки жахливий.",
+        "Початок відпустки чудовий.",
+        "Відпустка ще не почалася.",
+        "Вона рада, що лишилася вдома."
+      ],
+      "answer": 0,
+      "why": "Похвала не пасує до ситуації, а *ja* її підкреслює: це іронія. Насправді Леа каже, що все почалося погано."
+    },
+    {
+      "id": "exclamations-irony-11",
+      "type": "choice",
+      "q": "У підвалі прорвало трубу. Сусідка каже: „Das ist ja eine schöne Bescherung!“ Що вона має на увазі?",
+      "options": [
+        "Сталася велика неприємність.",
+        "Їй принесли подарунки.",
+        "Підвал тепер гарний.",
+        "Свято вдалося."
+      ],
+      "answer": 0,
+      "why": "*Eine schöne Bescherung* в іронії — «оце так халепа». Пряме значення *Bescherung* — роздавання подарунків на Різдво, але вода в підвалі йому суперечить."
+    },
+    {
+      "id": "exclamations-irony-12",
+      "type": "choice",
+      "q": "„Der Kellner war nicht gerade freundlich.“ Яким був офіціант?",
+      "options": [
+        "Досить неприємним.",
+        "Дуже привітним.",
+        "Привітним саме в ту мить.",
+        "Привітнішим, ніж зазвичай."
+      ],
+      "answer": 0,
+      "why": "*Nicht gerade* + позитивна оцінка — применшення: кажуть менше, ніж думають. *Gerade* тут не означає «саме зараз»."
+    },
+    {
+      "id": "exclamations-irony-13",
+      "type": "choice",
+      "q": "Wenn das kein Grund zum Feiern ___!",
+      "options": [
+        "ist",
+        "sind",
+        "hat",
+        "sein"
+      ],
+      "answer": 0,
+      "why": "Вигук із *wenn* — підрядне, тому відмінюване дієслово в кінці: *das … ist*. *Sind* не узгоджується з *das*, інфінітив *sein* не може бути присудком."
+    },
+    {
+      "id": "exclamations-irony-14",
+      "type": "choice",
+      "q": "„Wenn das kein Erfolg ist!“ Що хоче сказати мовець?",
+      "options": [
+        "Це справжній успіх.",
+        "Це зовсім не успіх.",
+        "Він сумнівається в успіху.",
+        "Успіх буде за однієї умови."
+      ],
+      "answer": 0,
+      "why": "Заперечення тут лише формальне: «якщо вже це не успіх, то що тоді успіх?» Отже, мовець захоплюється, а не сумнівається."
+    },
+    {
+      "id": "exclamations-irony-15",
+      "type": "choice",
+      "q": "Was für ___ Mut sie hat!",
+      "options": [
+        "einen",
+        "ein",
+        "einem",
+        "eine"
+      ],
+      "answer": 0,
+      "why": "*Für* у *was für ein* відмінком не керує, його визначає роль: *Mut haben* → Akkusativ чоловічого роду, *einen Mut*. *Ein* було б у Nominativ: *Was für ein Mut!*"
+    },
+    {
+      "id": "exclamations-irony-16",
+      "type": "choice",
+      "q": "„Kannst du denn überhaupt kochen?“ — „Und ob!“ Що означає відповідь?",
+      "options": [
+        "Звісно, вмію!",
+        "На жаль, ні.",
+        "Не певен, чи вмію.",
+        "А навіщо?"
+      ],
+      "answer": 0,
+      "why": "*Und ob!* — рішуче «так» у відповідь на сумнів. Хоча *ob* зазвичай означає «чи», непевності тут немає."
+    },
+    {
+      "id": "exclamations-irony-17",
+      "type": "fill",
+      "q": "Tom und Lea heiraten! Wer ___ (haben) das gedacht!",
+      "answer": [
+        "hätte"
+      ],
+      "hint": "(Konjunktiv II)",
+      "why": "Сталий вигук *Wer hätte das gedacht!* — Konjunktiv II минулого часу: *hätte* + Partizip II. Українською — «хто б міг подумати»."
+    },
+    {
+      "id": "exclamations-irony-18",
+      "type": "fill",
+      "q": "Wie gut du Deutsch ___ (sprechen)!",
+      "answer": [
+        "sprichst"
+      ],
+      "hint": "(Präsens)",
+      "why": "Вигук із *wie*: прислівник одразу після *wie*, дієслово в кінці. Форма для *du* — *sprichst*, зі зміною голосної."
+    },
+    {
+      "id": "exclamations-irony-19",
+      "type": "fill",
+      "q": "Was für ___ nette Nachbarin du hast!",
+      "answer": [
+        "eine"
+      ],
+      "hint": "(неозначений артикль)",
+      "why": "*Nachbarin* — жіночого роду, *haben* вимагає Akkusativ, а він у жіночому роді збігається з Nominativ: *eine nette Nachbarin*."
+    },
+    {
+      "id": "exclamations-irony-20",
+      "type": "fill",
+      "q": "Wo warst du? Ich warte hier seit ___ Ewigkeit!",
+      "answer": [
+        "einer"
+      ],
+      "hint": "(неозначений артикль)",
+      "why": "*Seit* вимагає Dativ: *die Ewigkeit → seit einer Ewigkeit*. Це перебільшення, буквально його ніхто не розуміє."
+    },
+    {
+      "id": "exclamations-irony-21",
+      "type": "fill",
+      "q": "Noch eine Rechnung! Das hat mir gerade ___ gefehlt!",
+      "answer": [
+        "noch"
+      ],
+      "hint": "(«тільки цього бракувало!»)",
+      "why": "Сталий іронічний вигук — *Das hat mir gerade noch gefehlt!* Насправді рахунка ніхто не хотів."
+    },
+    {
+      "id": "exclamations-irony-22",
+      "type": "fill",
+      "q": "Eine Nacht kostet 300 Euro: Das Hotel ist ___ gerade billig.",
+      "answer": [
+        "nicht"
+      ],
+      "hint": "(применшення: «м'яко кажучи, недешевий»)",
+      "why": "*Nicht gerade* + позитивна оцінка = «зовсім ні», але м'якше. Другого заперечення не треба."
+    },
+    {
+      "id": "exclamations-irony-23",
+      "type": "order",
+      "words": [
+        "Dass",
+        "du",
+        "das",
+        "noch",
+        "weißt"
+      ],
+      "answer": [
+        "Dass du das noch weißt"
+      ],
+      "hint": "Оце так, ти ще це пам'ятаєш!",
+      "why": "*Dass* відкриває підрядне, яке стоїть само по собі, тому *weißt* — у кінці, а займенник *das* — одразу після підмета."
+    },
+    {
+      "id": "exclamations-irony-24",
+      "type": "order",
+      "words": [
+        "Wie schön",
+        "sie",
+        "gestern",
+        "gesungen",
+        "hat"
+      ],
+      "answer": [
+        "Wie schön sie gestern gesungen hat",
+        "Wie schön hat sie gestern gesungen"
+      ],
+      "hint": "Як гарно вона вчора співала!",
+      "why": "У вигуку з *wie* відмінюване дієслово стоїть у кінці: *gesungen hat*. Можливе й друге місце: *Wie schön hat sie gestern gesungen!*"
+    },
+    {
+      "id": "exclamations-irony-25",
+      "type": "order",
+      "words": [
+        "Was",
+        "der",
+        "alles",
+        "weiß"
+      ],
+      "answer": [
+        "Was der alles weiß",
+        "Was weiß der alles"
+      ],
+      "hint": "Скільки ж усього він знає!",
+      "why": "*Was … alles* — «скільки всього». Дієслово зазвичай у кінці, але у вигуку можливе й друге місце."
+    },
+    {
+      "id": "exclamations-irony-26",
+      "type": "order",
+      "words": [
+        "Was für ein Glück",
+        "wir",
+        "gehabt",
+        "haben"
+      ],
+      "answer": [
+        "Was für ein Glück wir gehabt haben",
+        "Was für ein Glück haben wir gehabt"
+      ],
+      "hint": "Як же нам пощастило!",
+      "why": "Група *was für ein Glück* стоїть першою. Далі або дієслово в кінці (*gehabt haben*), або на другому місці (*haben wir gehabt*)."
+    }
+  ]
+}

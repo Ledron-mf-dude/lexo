@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "legal-german-1",
+      "type": "choice",
+      "q": "„Der Mieter trägt die Kosten der Reinigung.“ Що каже цей пункт договору?",
+      "options": [
+        "Орендар мусить оплатити прибирання.",
+        "Орендар може оплатити прибирання, якщо захоче.",
+        "Орендар досі сам оплачував прибирання.",
+        "Орендарю повернуть гроші за прибирання."
+      ],
+      "answer": 0,
+      "why": "Презенс у договорі не описує звичку, а встановлює правило: *trägt die Kosten* — «мусить нести витрати». Право вибору звучало б *kann … tragen*."
+    },
+    {
+      "id": "legal-german-2",
+      "type": "choice",
+      "q": "Der Käufer ___ den Preis binnen zwei Wochen zu zahlen.",
+      "options": [
+        "hat",
+        "ist",
+        "muss",
+        "soll"
+      ],
+      "answer": 0,
+      "why": "*Haben* + *zu* + інфінітив — обов'язок підмета: *hat zu zahlen*. *Ist … zu zahlen* має пасивний зміст, тож підметом мала б бути ціна; після *muss* і *soll* немає *zu*."
+    },
+    {
+      "id": "legal-german-3",
+      "type": "choice",
+      "q": "„Der Vermieter ist berechtigt, die Räume nach Absprache zu besichtigen.“ Що це означає?",
+      "options": [
+        "Він має право оглянути приміщення.",
+        "Він зобов'язаний оглянути приміщення.",
+        "Йому заборонено оглядати приміщення.",
+        "Він уже оглянув приміщення."
+      ],
+      "answer": 0,
+      "why": "*Berechtigt sein* — мати право: чи скористатися ним, вирішує власник. Обов'язок — це *ist verpflichtet*, заборона — *darf nicht*."
+    },
+    {
+      "id": "legal-german-4",
+      "type": "choice",
+      "q": "___ der Mieter die Räume verspätet zurück, so hat er den Schaden zu ersetzen.",
+      "options": [
+        "Gibt",
+        "Wenn",
+        "Sofern",
+        "Soweit"
+      ],
+      "answer": 0,
+      "why": "Умова без сполучника починається з дієслова: *Gibt der Mieter … zurück* = *Wenn der Mieter … zurückgibt*. Після *wenn, sofern* і *soweit* бракувало б дієслова в кінці, а саме *zurück* лишилося б без нього."
+    },
+    {
+      "id": "legal-german-5",
+      "type": "choice",
+      "q": "Der Mieter haftet für den Schaden, es sei denn, dass er ihn ___.",
+      "options": [
+        "nicht verursacht hat",
+        "hat nicht verursacht",
+        "nicht hat verursacht",
+        "verursacht nicht hat"
+      ],
+      "answer": 0,
+      "why": "Після *dass* дієслово стоїть у самому кінці: *nicht verursacht hat*. Без *dass* порядок був би звичайний: *es sei denn, er hat ihn nicht verursacht*."
+    },
+    {
+      "id": "legal-german-6",
+      "type": "choice",
+      "q": "Договір: „Die Kaution wird grundsätzlich verzinst.“ Як це розуміти?",
+      "options": [
+        "Відсотки нараховують як правило, але можливі винятки.",
+        "Відсотки нараховують завжди, без жодного винятку.",
+        "Відсотків не нараховують ніколи.",
+        "Відсотки нараховують лише за окремою угодою."
+      ],
+      "answer": 0,
+      "why": "У праві *grundsätzlich* — «як правило, якщо не передбачено інше». Побутове «принципово, завжди» тут уводить в оману, тому шукайте далі слова *jedoch* чи *es sei denn*."
+    },
+    {
+      "id": "legal-german-7",
+      "type": "choice",
+      "q": "„Soweit der Schaden versichert ist, haftet der Mieter nicht.“ Страховка покриває половину шкоди. Що з рештою?",
+      "options": [
+        "За решту відповідає орендар.",
+        "За решту не відповідає ніхто.",
+        "Страховка мусить доплатити.",
+        "Договір утрачає чинність."
+      ],
+      "answer": 0,
+      "why": "*Soweit* — «тією мірою, якою»: орендар вільний лише від застрахованої частини. Решта під виняток не потрапляє."
+    },
+    {
+      "id": "legal-german-8",
+      "type": "choice",
+      "q": "„Widerspricht der Käufer nicht binnen zwei Wochen, gilt die Ware als genehmigt.“ Покупець три тижні мовчав. Що це означає?",
+      "options": [
+        "Вважається, що він прийняв товар.",
+        "Вважається, що він відмовився від товару.",
+        "Він мусить ще раз підтвердити покупку.",
+        "Він може заперечити будь-коли."
+      ],
+      "answer": 0,
+      "why": "*Gilt als* — фікція: мовчання прирівняно до згоди, хоч її ніхто не висловив. Строк для заперечення (*binnen zwei Wochen*) уже минув."
+    },
+    {
+      "id": "legal-german-9",
+      "type": "choice",
+      "q": "Unbeschadet ___ Rechte des Käufers kann der Verkäufer Zinsen verlangen.",
+      "options": [
+        "der",
+        "den",
+        "die",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*Unbeschadet* + Genitiv: *die Rechte → der Rechte*. Dativ множини звучав би *den Rechten*, і після цього прийменника він неправильний."
+    },
+    {
+      "id": "legal-german-10",
+      "type": "choice",
+      "q": "Що означає „unbeschadet seiner übrigen Rechte“?",
+      "options": [
+        "решта його прав лишається чинною",
+        "решту своїх прав він утрачає",
+        "решту його прав порушено",
+        "решта його прав залежить від суду"
+      ],
+      "answer": 0,
+      "why": "*Unbeschadet* — «не зачіпаючи»: новий пункт нічого не забирає від інших прав. Схоже на *Schaden* слово спокушає подумати про порушення, але префікс *un-* це заперечує."
+    },
+    {
+      "id": "legal-german-11",
+      "type": "choice",
+      "q": "Der Anbieter verpflichtet sich ___ Lieferung der Geräte bis Ende März.",
+      "options": [
+        "zur",
+        "für die",
+        "auf die",
+        "an der"
+      ],
+      "answer": 0,
+      "why": "*Sich verpflichten zu* + Dativ: *zu der → zur Lieferung*. Українське «зобов'язатися» теж має «до»: «до поставки»."
+    },
+    {
+      "id": "legal-german-12",
+      "type": "choice",
+      "q": "Die Klausel befreit den Mieter ___ der Zahlung der Nebenkosten.",
+      "options": [
+        "von",
+        "aus",
+        "für",
+        "mit"
+      ],
+      "answer": 0,
+      "why": "*Jemanden von etwas befreien* + Dativ — звільнити від обов'язку. *Aus* буває лише про місце чи скруту: *aus dem Gefängnis befreien*."
+    },
+    {
+      "id": "legal-german-13",
+      "type": "choice",
+      "q": "Lea mietet eine Wohnung von Herrn Weber. Хто має Besitz, а хто Eigentum?",
+      "options": [
+        "Lea hat den Besitz, Herr Weber das Eigentum.",
+        "Herr Weber hat den Besitz, Lea das Eigentum.",
+        "Lea hat Besitz und Eigentum.",
+        "Herr Weber hat Besitz und Eigentum."
+      ],
+      "answer": 0,
+      "why": "*Besitz* — річ фактично у вас, *Eigentum* — вона вам належить. Орендарка квартирою користується, а власником лишається Herr Weber."
+    },
+    {
+      "id": "legal-german-14",
+      "type": "choice",
+      "q": "„Der Mieter hat Mängel unverzüglich zu melden.“ Коли слід повідомити про ваду?",
+      "options": [
+        "Без зволікання, якого можна уникнути.",
+        "У день закінчення договору.",
+        "Коли орендарю буде зручно.",
+        "Лише після запиту власника."
+      ],
+      "answer": 0,
+      "why": "*Unverzüglich* — не обов'язково тієї ж миті (*sofort*), але без невиправданого зволікання. Відкладати до зручної нагоди воно не дозволяє."
+    },
+    {
+      "id": "legal-german-15",
+      "type": "fill",
+      "q": "Vorbehaltlich ___ Beschlusses der Versammlung beginnt der Bau im Mai.",
+      "answer": [
+        "des"
+      ],
+      "hint": "(означений артикль)",
+      "why": "*Vorbehaltlich* + Genitiv: *der Beschluss → des Beschlusses*. Закінчення *-es* на іменнику теж показує Genitiv."
+    },
+    {
+      "id": "legal-german-16",
+      "type": "fill",
+      "q": "Der Käufer hat die Ware bei der Übergabe zu ___ (prüfen).",
+      "answer": [
+        "prüfen"
+      ],
+      "why": "Після *hat … zu* стоїть інфінітив: *zu prüfen*. Особова форма *prüft* була б можлива лише без *hat … zu*."
+    },
+    {
+      "id": "legal-german-17",
+      "type": "fill",
+      "q": "Der Verkäufer ist verpflichtet, die Möbel bis zur Wohnungstür ___ (liefern).",
+      "answer": [
+        "zu liefern"
+      ],
+      "hint": "(дія після «зобов'язаний»)",
+      "why": "*Verpflichtet sein* вимагає *zu* + інфінітив: *zu liefern*. В українській частки немає: «зобов'язаний поставити»."
+    },
+    {
+      "id": "legal-german-18",
+      "type": "fill",
+      "q": "Der Mieter haftet ___ alle Schäden, die er verursacht.",
+      "answer": [
+        "für"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Haften für* + Akkusativ — «відповідати за». З *auf* у цьому значенні не поєднується."
+    },
+    {
+      "id": "legal-german-19",
+      "type": "fill",
+      "q": "Die Mieterin hat Anspruch ___ eine Kopie des Vertrags.",
+      "answer": [
+        "auf"
+      ],
+      "hint": "(прийменник)",
+      "why": "*Anspruch auf* + Akkusativ — право щось вимагати. Українське «право на» тут підказує правильно."
+    },
+    {
+      "id": "legal-german-20",
+      "type": "fill",
+      "q": "Nach Maßgabe ___ Hausordnung dürfen Fahrräder im Hof stehen.",
+      "answer": [
+        "der"
+      ],
+      "hint": "(die Hausordnung; означений артикль)",
+      "why": "*Nach Maßgabe* + Genitiv: *die Hausordnung → der Hausordnung* — «так, як визначають правила будинку»."
+    },
+    {
+      "id": "legal-german-21",
+      "type": "fill",
+      "q": "Jede Partei kann ___ Vertrag mit einer Frist von drei Monaten kündigen.",
+      "answer": [
+        "den"
+      ],
+      "hint": "(der Vertrag; означений артикль)",
+      "why": "*Einen Vertrag kündigen* — прямий додаток в Akkusativ, без прийменника. У Dativ стоїть лише людина: *dem Mieter kündigen*."
+    },
+    {
+      "id": "legal-german-22",
+      "type": "order",
+      "words": [
+        "Kommt",
+        "der Käufer",
+        "in Verzug",
+        "so",
+        "kann",
+        "der Verkäufer",
+        "Zinsen",
+        "verlangen"
+      ],
+      "answer": [
+        "Kommt der Käufer in Verzug, so kann der Verkäufer Zinsen verlangen"
+      ],
+      "hint": "Якщо покупець прострочить платіж, продавець може вимагати відсотки. (починайте з умови)",
+      "why": "Умову без *wenn* відкриває дієслово *kommt*, головну частину — *so*, а після нього одразу *kann*."
+    },
+    {
+      "id": "legal-german-23",
+      "type": "order",
+      "words": [
+        "Der Mieter",
+        "darf",
+        "die Räume",
+        "nicht",
+        "untervermieten"
+      ],
+      "answer": [
+        "Der Mieter darf die Räume nicht untervermieten",
+        "Die Räume darf der Mieter nicht untervermieten"
+      ],
+      "hint": "Орендар не має права здавати приміщення далі.",
+      "why": "*Darf nicht* — заборона. *Untervermieten* не розділяється з модальним дієсловом і стоїть у кінці."
+    },
+    {
+      "id": "legal-german-24",
+      "type": "order",
+      "words": [
+        "sofern",
+        "nichts anderes",
+        "vereinbart",
+        "ist"
+      ],
+      "answer": [
+        "Sofern nichts anderes vereinbart ist"
+      ],
+      "hint": "якщо не домовлено про інше (частина речення)",
+      "why": "Стала формула договору: *sofern* — сполучник, тому *ist* стоїть у самому кінці, після Partizip II."
+    },
+    {
+      "id": "legal-german-25",
+      "type": "order",
+      "words": [
+        "es sei denn",
+        "dass",
+        "er",
+        "rechtzeitig",
+        "gezahlt",
+        "hat"
+      ],
+      "answer": [
+        "Es sei denn, dass er rechtzeitig gezahlt hat"
+      ],
+      "hint": "крім випадку, коли він вчасно заплатив (частина речення)",
+      "why": "Після *dass* допоміжне *hat* іде останнім: *gezahlt hat*. *Er hat gezahlt* можливе лише без *dass*."
+    }
+  ]
+}

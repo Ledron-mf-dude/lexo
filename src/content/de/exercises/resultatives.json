@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "resultatives-1",
+      "type": "choice",
+      "q": "Nach der Wanderung haben wir ___ endlich satt gegessen.",
+      "options": [
+        "uns",
+        "sich",
+        "unser",
+        "wir"
+      ],
+      "answer": 0,
+      "why": "Результат стосується самого підмета, тому потрібен зворотний займенник в Akkusativ: *wir — uns*. *Sich* належить до третьої особи."
+    },
+    {
+      "id": "resultatives-2",
+      "type": "choice",
+      "q": "Er ___ sich auf der Messe müde gelaufen.",
+      "options": [
+        "hat",
+        "ist",
+        "wird",
+        "wurde"
+      ],
+      "answer": 0,
+      "why": "Є додаток *sich* в Akkusativ, отже *haben*. *Ist* спокушає, бо просте *laufen* має *sein*: *Er ist gelaufen*."
+    },
+    {
+      "id": "resultatives-3",
+      "type": "choice",
+      "q": "Das Kind hat seinen Teller ___ gegessen.",
+      "options": [
+        "leer",
+        "leeren",
+        "leerer",
+        "leeres"
+      ],
+      "answer": 0,
+      "why": "Прикметник-результат належить до дієслова, а не до *Teller*, тому закінчення не має: *leer essen*."
+    },
+    {
+      "id": "resultatives-4",
+      "type": "choice",
+      "q": "Der Großvater sang das Baby in ___ Schlaf.",
+      "options": [
+        "den",
+        "dem",
+        "der",
+        "des"
+      ],
+      "answer": 0,
+      "why": "Сон — новий стан, у який дитина переходить («куди?»), тому *in* + Akkusativ: *in den Schlaf singen*. Dativ *im Schlaf* означав би «уві сні»."
+    },
+    {
+      "id": "resultatives-5",
+      "type": "choice",
+      "q": "Що означає „Er trank den Tee heiß“?",
+      "options": [
+        "Чай був гарячий, коли він його пив.",
+        "Чай став гарячим, бо він його пив.",
+        "Він пив, доки йому не стало жарко.",
+        "Він допив чай до дна."
+      ],
+      "answer": 0,
+      "why": "*Heiß* описує чай під час дії, це стан. Результатом було б *Er trank das Glas leer*: склянка спорожніла після дії."
+    },
+    {
+      "id": "resultatives-6",
+      "type": "choice",
+      "q": "У якому реченні прикметник називає результат дії?",
+      "options": [
+        "Er trank das Glas leer.",
+        "Er trank den Kaffee schwarz.",
+        "Sie aß den Fisch roh.",
+        "Sie kaufte das Auto gebraucht."
+      ],
+      "answer": 0,
+      "why": "Склянка стала порожньою внаслідок дії. Кава була чорною, риба сирою, а авто вживаним уже до того."
+    },
+    {
+      "id": "resultatives-7",
+      "type": "choice",
+      "q": "In dieser Stadt lebt ___ gut.",
+      "options": [
+        "es sich",
+        "sich",
+        "sich es",
+        "es man"
+      ],
+      "answer": 0,
+      "why": "Оцінка місця потребує обох слів у сталому порядку: *es*, потім *sich*. Українською досить «-ся» («живеться»), тому *es* легко загубити."
+    },
+    {
+      "id": "resultatives-8",
+      "type": "choice",
+      "q": "Der neue Krimi ___ leicht.",
+      "options": [
+        "liest sich",
+        "liest",
+        "liest es sich",
+        "liest ihn"
+      ],
+      "answer": 0,
+      "why": "Річ сама є підметом, тож *sich* потрібне, а *es* зайве: *Der Krimi liest sich leicht*. Без *sich* вийшло б, що читає сам детектив."
+    },
+    {
+      "id": "resultatives-9",
+      "type": "choice",
+      "q": "Die Ungewissheit bringt sie noch um ___.",
+      "options": [
+        "den Verstand",
+        "dem Verstand",
+        "der Verstand",
+        "des Verstandes"
+      ],
+      "answer": 0,
+      "why": "*Um* завжди вимагає Akkusativ: *jemanden um den Verstand bringen* — довести до божевілля."
+    },
+    {
+      "id": "resultatives-10",
+      "type": "choice",
+      "q": "Der Hund hat den Brief in ___ gerissen.",
+      "options": [
+        "Stücke",
+        "Stücken",
+        "Stück",
+        "Stückes"
+      ],
+      "answer": 0,
+      "why": "Результат («на що?») — *in* + Akkusativ множини: *in Stücke reißen*. *Stücken* — Dativ, він назвав би стан, а не зміну."
+    },
+    {
+      "id": "resultatives-11",
+      "type": "choice",
+      "q": "Що означає „Sie hat sich in den Schlaf geweint“?",
+      "options": [
+        "Вона плакала, доки не заснула.",
+        "Вона плакала уві сні.",
+        "Вона прокинулася від плачу.",
+        "Вона плакала, бо погано спала."
+      ],
+      "answer": 0,
+      "why": "*In den Schlaf* (Akkusativ) — стан, у який вона перейшла внаслідок плачу. «Уві сні» було б *im Schlaf*, без *sich*."
+    },
+    {
+      "id": "resultatives-12",
+      "type": "choice",
+      "q": "Ich habe ___ auf dem Festival die Füße wund getanzt.",
+      "options": [
+        "mir",
+        "mich",
+        "sich",
+        "meiner"
+      ],
+      "answer": 0,
+      "why": "В Akkusativ уже стоїть *die Füße*, тому людина — в Dativ: *mir*. *Mich* було б другим додатком в Akkusativ."
+    },
+    {
+      "id": "resultatives-13",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "In diesen Schuhen läuft es sich bequem.",
+        "In diesen Schuhen läuft sich es bequem.",
+        "In diesen Schuhen läuft sich bequem.",
+        "Diese Schuhe läuft es sich bequem."
+      ],
+      "answer": 0,
+      "why": "Умова (*in diesen Schuhen*) + дієслово + *es* + *sich* + прислівник. *Es* не можна ні пропустити, ні поставити після *sich*."
+    },
+    {
+      "id": "resultatives-14",
+      "type": "choice",
+      "q": "„Die Fans haben sich heiser geschrien.“ Що сталося?",
+      "options": [
+        "Вони кричали, доки не захрипли.",
+        "Вони були хриплі й тому мовчали.",
+        "Вони кричали одне на одного.",
+        "Вони перестали кричати, щоб не захрипнути."
+      ],
+      "answer": 0,
+      "why": "*Sich* + *heiser* називає результат крику. Без *sich* (*heiser schreien*) прикметник описував би лише голос."
+    },
+    {
+      "id": "resultatives-15",
+      "type": "fill",
+      "q": "Die Kinder haben ___ im Garten müde gespielt.",
+      "answer": [
+        "sich"
+      ],
+      "hint": "(зворотний займенник)",
+      "why": "*Spielen* саме не зворотне, але в моделі «дія + результат для підмета» *sich* обов'язкове."
+    },
+    {
+      "id": "resultatives-16",
+      "type": "fill",
+      "q": "Zu zweit wandert ___ sich leichter.",
+      "answer": [
+        "es"
+      ],
+      "why": "Оцінка умов: *es* + *sich* + прислівник. Без *es* реченню бракує підмета."
+    },
+    {
+      "id": "resultatives-17",
+      "type": "fill",
+      "q": "Auf der neuen Autobahn fährt es ___ sehr angenehm.",
+      "answer": [
+        "sich"
+      ],
+      "why": "Українське «їдеться» — *es fährt sich*. Без *sich* речення означало б, що їде якесь «воно»."
+    },
+    {
+      "id": "resultatives-18",
+      "type": "fill",
+      "q": "Bei diesem Thema redet er sich jedes Mal ___ Rage.",
+      "answer": [
+        "in"
+      ],
+      "hint": "(прийменник)",
+      "why": "Стала сполука *sich in Rage reden* — розпалитися, говорячи. Артикля тут немає."
+    },
+    {
+      "id": "resultatives-19",
+      "type": "fill",
+      "q": "Die Nachbarin hat den alten Mann wieder gesund ___ (pflegen).",
+      "answer": [
+        "gepflegt"
+      ],
+      "why": "*Jemanden gesund pflegen* — виходити хворого. *Pflegen* у цьому значенні слабке: *gepflegt*."
+    },
+    {
+      "id": "resultatives-20",
+      "type": "fill",
+      "q": "Wir ___ uns in der Altstadt müde gelaufen.",
+      "answer": [
+        "haben"
+      ],
+      "hint": "(Perfekt: haben чи sein?)",
+      "why": "Через додаток *uns* допоміжне — *haben*, хоч просте *laufen* має *sein*."
+    },
+    {
+      "id": "resultatives-21",
+      "type": "fill",
+      "q": "Trink bitte dein Glas ___, wir müssen los.",
+      "answer": [
+        "leer"
+      ],
+      "hint": "(leer чи leeres?)",
+      "why": "Результат називає прикметник без закінчення: *das Glas leer trinken*. Форма *leeres* можлива лише перед іменником."
+    },
+    {
+      "id": "resultatives-22",
+      "type": "order",
+      "words": [
+        "Er",
+        "hat",
+        "das Kind",
+        "in den Schlaf",
+        "gesungen"
+      ],
+      "answer": [
+        "Er hat das Kind in den Schlaf gesungen",
+        "Das Kind hat er in den Schlaf gesungen"
+      ],
+      "hint": "Він заколисав дитину співом.",
+      "why": "Результат *in den Schlaf* стоїть безпосередньо перед Partizip II."
+    },
+    {
+      "id": "resultatives-23",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "dich",
+        "endlich",
+        "satt gegessen"
+      ],
+      "answer": [
+        "Hast du dich endlich satt gegessen"
+      ],
+      "hint": "Ти нарешті наївся?",
+      "why": "*Sich* стоїть одразу після підмета, а результат *satt* — перед самим дієсловом у кінці."
+    },
+    {
+      "id": "resultatives-24",
+      "type": "order",
+      "words": [
+        "Wie",
+        "lebt",
+        "es",
+        "sich",
+        "in",
+        "einer",
+        "kleinen",
+        "Stadt"
+      ],
+      "answer": [
+        "Wie lebt es sich in einer kleinen Stadt"
+      ],
+      "hint": "Як живеться в маленькому місті?",
+      "why": "Після дієслова йде *es*, потім *sich*. *Wie* тут замінює прислівник."
+    },
+    {
+      "id": "resultatives-25",
+      "type": "order",
+      "words": [
+        "In diesen Schuhen",
+        "läuft",
+        "es",
+        "sich",
+        "sehr bequem"
+      ],
+      "answer": [
+        "In diesen Schuhen läuft es sich sehr bequem",
+        "Es läuft sich in diesen Schuhen sehr bequem",
+        "Es läuft sich sehr bequem in diesen Schuhen"
+      ],
+      "hint": "У цьому взутті дуже зручно ходити.",
+      "why": "Якщо на початку умова, порядок *läuft es sich*; якщо починає *es*, *sich* іде одразу після дієслова."
+    }
+  ]
+}

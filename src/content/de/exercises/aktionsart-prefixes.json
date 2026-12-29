@@ -1,0 +1,322 @@
+{
+  "questions": [
+    {
+      "id": "aktionsart-prefixes-1",
+      "type": "choice",
+      "q": "Bevor ich mitreden kann, muss ich mich erst in das Thema ___.",
+      "options": [
+        "einlesen",
+        "vorlesen",
+        "auslesen",
+        "ablesen"
+      ],
+      "answer": 0,
+      "why": "Поступово увійти в тему — *sich einlesen in* + Akkusativ. *Vorlesen* — читати вголос для когось, *auslesen* — дочитати, *ablesen* — зчитати; жодне не поєднується з *sich in das Thema*."
+    },
+    {
+      "id": "aktionsart-prefixes-2",
+      "type": "choice",
+      "q": "Die neue Kollegin arbeitet sich gerade in ___ ein.",
+      "options": [
+        "das neue Programm",
+        "dem neuen Programm",
+        "des neuen Programms",
+        "der neuen Programme"
+      ],
+      "answer": 0,
+      "why": "Після *sich einarbeiten in* питаємо «куди?», тому Akkusativ: *in das neue Programm*. Dativ *dem* спокушає, бо людина ніби вже «в програмі», але дієслово показує входження."
+    },
+    {
+      "id": "aktionsart-prefixes-3",
+      "type": "choice",
+      "q": "Morgen klingelt kein Wecker, da kann ich mich endlich ___.",
+      "options": [
+        "ausschlafen",
+        "einschlafen",
+        "überschlafen",
+        "entschlafen"
+      ],
+      "answer": 0,
+      "why": "*Aus-* доводить дію до кінця: *sich ausschlafen* — виспатися. *Einschlafen* («заснути») не має *sich*, *überschlafen* потребує рішення (*eine Entscheidung überschlafen*), *entschlafen* — урочисте «померти»."
+    },
+    {
+      "id": "aktionsart-prefixes-4",
+      "type": "choice",
+      "q": "Als das Licht ausging, schrie ein Kind erschrocken ___.",
+      "options": [
+        "auf",
+        "ein",
+        "nach",
+        "ab"
+      ],
+      "answer": 0,
+      "why": "*Auf-* показує раптовий короткий початок: *aufschreien* — скрикнути. *Ein, nach* і *ab* з *schreien* тут змісту не дають."
+    },
+    {
+      "id": "aktionsart-prefixes-5",
+      "type": "choice",
+      "q": "Der Großvater liest ___ jeden Abend eine Geschichte vor.",
+      "options": [
+        "den Kindern",
+        "die Kinder",
+        "der Kinder",
+        "an die Kinder"
+      ],
+      "answer": 0,
+      "why": "*Vor-* — «для когось», і слухач стоїть у Dativ: *den Kindern*. В Akkusativ стоїть те, що читають: *eine Geschichte*."
+    },
+    {
+      "id": "aktionsart-prefixes-6",
+      "type": "choice",
+      "q": "Nach zwölf Jahren war der Kredit endlich ___.",
+      "options": [
+        "abbezahlt",
+        "abgebezahlt",
+        "abbezahlen",
+        "geabbezahlt"
+      ],
+      "answer": 0,
+      "why": "У *abbezahlen* після *ab-* стоїть невідокремлюване *bezahlen*, а воно не має *ge-*: *bezahlt — abbezahlt*."
+    },
+    {
+      "id": "aktionsart-prefixes-7",
+      "type": "choice",
+      "q": "Що означає „Ich habe den Roman nur angelesen“?",
+      "options": [
+        "Я прочитав лише початок.",
+        "Я прочитав роман до кінця.",
+        "Я прочитав роман комусь уголос.",
+        "Я перечитав роман ще раз."
+      ],
+      "answer": 0,
+      "why": "*An-* показує, що дію почали, але не завершили. До кінця — *auslesen* або *durchlesen*, уголос для когось — *vorlesen*."
+    },
+    {
+      "id": "aktionsart-prefixes-8",
+      "type": "choice",
+      "q": "Mutter über ihren Sohn: „Er sitzt den ganzen Tag nur herum.“ Що вона має на увазі?",
+      "options": [
+        "Він марнує час і нічого не робить.",
+        "Він сидить за роботою й дуже зайнятий.",
+        "Він ходить довкола столу.",
+        "Він хворий і мусить лежати."
+      ],
+      "answer": 0,
+      "why": "*Herum-* з такими дієсловами означає «без мети й користі» і звучить як докір. Про старанну роботу так не скажуть."
+    },
+    {
+      "id": "aktionsart-prefixes-9",
+      "type": "choice",
+      "q": "Що означає „Nach der Kritik musste die Firma nachbessern“?",
+      "options": [
+        "Фірма мусила виправити те, що вже зробила.",
+        "Фірма мусила зробити краще за конкурентів.",
+        "Фірма мусила показати роботу заздалегідь.",
+        "Фірма мусила припинити роботу."
+      ],
+      "answer": 0,
+      "why": "*Nach-* — «потім, додатково»: *nachbessern* — доробити й виправити вже зроблене. Про порівняння з іншими тут не йдеться."
+    },
+    {
+      "id": "aktionsart-prefixes-10",
+      "type": "choice",
+      "q": "Meiner ___ nach ist der Plan zu teuer.",
+      "options": [
+        "Ansicht",
+        "Einsicht",
+        "Absicht",
+        "Aussicht"
+      ],
+      "answer": 0,
+      "why": "«На мою думку» — *meiner Ansicht nach*. *Einsicht* — усвідомлення, *Absicht* — намір, *Aussicht* — краєвид або перспектива."
+    },
+    {
+      "id": "aktionsart-prefixes-11",
+      "type": "choice",
+      "q": "Nach langem Streit kam er zur ___, dass er unrecht hatte.",
+      "options": [
+        "Einsicht",
+        "Absicht",
+        "Nachsicht",
+        "Vorsicht"
+      ],
+      "answer": 0,
+      "why": "*Zur Einsicht kommen* — усвідомити; пор. *etwas einsehen*. *Absicht* — намір, *Nachsicht* — поблажливість, *Vorsicht* — обережність."
+    },
+    {
+      "id": "aktionsart-prefixes-12",
+      "type": "choice",
+      "q": "Haben Sie bitte etwas ___ mit ihm, er lernt den Beruf erst seit einer Woche.",
+      "options": [
+        "Nachsicht",
+        "Ansicht",
+        "Absicht",
+        "Aussicht"
+      ],
+      "answer": 0,
+      "why": "*Nachsicht mit jemandem haben* — ставитися поблажливо. *Ansicht* — думка, *Absicht* — намір, *Aussicht* — перспектива; із *mit ihm* вони тут не пасують."
+    },
+    {
+      "id": "aktionsart-prefixes-13",
+      "type": "choice",
+      "q": "Das Training ___ gestern wegen des Regens ausgefallen.",
+      "options": [
+        "ist",
+        "hat",
+        "wurde",
+        "wird"
+      ],
+      "answer": 0,
+      "why": "*Ausfallen* («не відбутися») утворює Perfekt із *sein*, як і *fallen*: *ist ausgefallen*. Пасиву з *werden* воно не має."
+    },
+    {
+      "id": "aktionsart-prefixes-14",
+      "type": "choice",
+      "q": "Er ___ vor, nichts davon zu wissen, aber niemand glaubte ihm.",
+      "options": [
+        "gab",
+        "sah",
+        "las",
+        "sprach"
+      ],
+      "answer": 0,
+      "why": "*Vorgeben* + *zu* — вдавати: *gab vor*. *Vorsehen* — передбачати, *vorlesen* — читати вголос, *vorsprechen* — промовляти для зразка; «удавати» вони не означають."
+    },
+    {
+      "id": "aktionsart-prefixes-15",
+      "type": "fill",
+      "q": "Wir haben die Frage gestern gründlich ___ (ausdiskutieren).",
+      "answer": [
+        "ausdiskutiert"
+      ],
+      "why": "Дієслова на *-ieren* не мають *ge-*, навіть із відокремлюваним префіксом: *diskutiert — ausdiskutiert*."
+    },
+    {
+      "id": "aktionsart-prefixes-16",
+      "type": "fill",
+      "q": "Am Ende hat der Schüler alles ___ (zugeben).",
+      "answer": [
+        "zugegeben"
+      ],
+      "why": "Partizip II: префікс + *ge-* + корінь: *zu-ge-geben*. Форма *zugeben* — інфінітив, після *hat* вона тут не стоїть."
+    },
+    {
+      "id": "aktionsart-prefixes-17",
+      "type": "fill",
+      "q": "Ich habe das Buch in einer Nacht ___ (auslesen).",
+      "answer": [
+        "ausgelesen"
+      ],
+      "why": "*Lesen* — сильне дієслово: *gelesen*, отже *ausgelesen*. Закінчення *-t* тут помилкове."
+    },
+    {
+      "id": "aktionsart-prefixes-18",
+      "type": "fill",
+      "q": "Vergiss nicht, die Milch bis morgen ___ (aufbrauchen).",
+      "answer": [
+        "aufzubrauchen"
+      ],
+      "why": "Після *vergiss nicht* потрібен інфінітив із *zu*, а у відокремлюваних дієслів *zu* стоїть усередині: *aufzubrauchen*."
+    },
+    {
+      "id": "aktionsart-prefixes-19",
+      "type": "fill",
+      "q": "Wenn du alles ___ (aufessen), gibt es Nachtisch.",
+      "answer": [
+        "aufisst"
+      ],
+      "hint": "(Präsens)",
+      "why": "У підрядному реченні дієслово стоїть у кінці разом із префіксом, а голосна змінюється, як у *du isst*: *wenn du alles aufisst*. У головному реченні префікс відірвався б: *Du isst alles auf*."
+    },
+    {
+      "id": "aktionsart-prefixes-20",
+      "type": "fill",
+      "q": "Hören Sie zu und sprechen Sie mir den Satz bitte ___.",
+      "answer": [
+        "nach"
+      ],
+      "hint": "(повторіть за мною)",
+      "why": "Повторити слідом за кимось — *jemandem etwas nachsprechen*. *Vorsprechen* означало б, що ви промовляєте зразок для мене."
+    },
+    {
+      "id": "aktionsart-prefixes-21",
+      "type": "fill",
+      "q": "Sie hat ihren Irrtum erst spät ___ (einsehen).",
+      "answer": [
+        "eingesehen"
+      ],
+      "why": "*Einsehen* — зрозуміти й визнати для себе. *Ge-* стоїть між префіксом і коренем: *ein-ge-sehen*."
+    },
+    {
+      "id": "aktionsart-prefixes-22",
+      "type": "order",
+      "words": [
+        "Hast",
+        "du",
+        "dich",
+        "schon",
+        "in das Thema",
+        "eingelesen"
+      ],
+      "answer": [
+        "Hast du dich schon in das Thema eingelesen",
+        "Hast du dich in das Thema schon eingelesen"
+      ],
+      "hint": "Ти вже ввійшов у тему?",
+      "why": "*Sich einlesen in* + Akkusativ; у питанні *hast* стоїть першим, Partizip II — останнім."
+    },
+    {
+      "id": "aktionsart-prefixes-23",
+      "type": "order",
+      "words": [
+        "Es freut mich",
+        "dass",
+        "er",
+        "seinen Fehler",
+        "endlich",
+        "eingesehen",
+        "hat"
+      ],
+      "answer": [
+        "Es freut mich, dass er seinen Fehler endlich eingesehen hat",
+        "Es freut mich, dass er endlich seinen Fehler eingesehen hat"
+      ],
+      "hint": "Мене тішить, що він нарешті усвідомив свою помилку.",
+      "why": "Після *dass* відмінюване *hat* іде в самий кінець, перед ним — Partizip *eingesehen*."
+    },
+    {
+      "id": "aktionsart-prefixes-24",
+      "type": "order",
+      "words": [
+        "Wir",
+        "haben",
+        "bis zum Morgen",
+        "durchgefeiert"
+      ],
+      "answer": [
+        "Wir haben bis zum Morgen durchgefeiert",
+        "Bis zum Morgen haben wir durchgefeiert"
+      ],
+      "hint": "Ми святкували до самого ранку.",
+      "why": "*Durch-* — без перерви до кінця. Тут префікс відокремлюваний, тому *ge-* стоїть усередині: *durchgefeiert*."
+    },
+    {
+      "id": "aktionsart-prefixes-25",
+      "type": "order",
+      "words": [
+        "Warum",
+        "sitzt",
+        "du",
+        "den ganzen Tag",
+        "zu Hause",
+        "herum"
+      ],
+      "answer": [
+        "Warum sitzt du den ganzen Tag zu Hause herum",
+        "Warum sitzt du zu Hause den ganzen Tag herum"
+      ],
+      "hint": "Чому ти цілий день без діла сидиш удома?",
+      "why": "Відокремлюваний *herum* замикає речення й додає докір: без мети й користі."
+    }
+  ]
+}

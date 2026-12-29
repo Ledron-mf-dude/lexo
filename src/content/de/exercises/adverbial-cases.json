@@ -1,0 +1,318 @@
+{
+  "questions": [
+    {
+      "id": "adverbial-cases-1",
+      "type": "choice",
+      "q": "___ stand ein Fremder vor unserer Tür.",
+      "options": [
+        "Eines Tages",
+        "Einen Tages",
+        "An einem Tages",
+        "Einem Tag"
+      ],
+      "answer": 0,
+      "why": "Невизначений момент — Genitiv без прийменника: *eines Tages*. *An* вимагало б Dativ без *-es*, а *Tages* з ним не поєднується."
+    },
+    {
+      "id": "adverbial-cases-2",
+      "type": "choice",
+      "q": "___ weckte mich ein seltsames Geräusch.",
+      "options": [
+        "Eines Nachts",
+        "Einer Nachts",
+        "Eines Nacht",
+        "In eine Nacht"
+      ],
+      "answer": 0,
+      "why": "Хоч *die Nacht* жіночого роду, вислів утворено за зразком *eines Tages*: *eines Nachts*. З прийменником потрібен Dativ: *in einer Nacht*."
+    },
+    {
+      "id": "adverbial-cases-3",
+      "type": "choice",
+      "q": "Sie hat ___ kein Wort gesagt.",
+      "options": [
+        "den ganzen Abend",
+        "dem ganzen Abend",
+        "ganzen Abend",
+        "der ganze Abend"
+      ],
+      "answer": 0,
+      "why": "Тривалість («цілий вечір») — Akkusativ: *den ganzen Abend*. Артикль обов'язковий, на відміну від української."
+    },
+    {
+      "id": "adverbial-cases-4",
+      "type": "choice",
+      "q": "___ trennte er sich von seiner Bibliothek.",
+      "options": [
+        "Schweren Herzens",
+        "Schweres Herzens",
+        "Mit schweren Herzens",
+        "Schwerem Herzens"
+      ],
+      "answer": 0,
+      "why": "Genitiv уже видно в *Herzens*, тому прикметник має *-en*. *Mit* потребувало б Dativ: *mit schwerem Herzen*; змішати дві моделі не можна."
+    },
+    {
+      "id": "adverbial-cases-5",
+      "type": "choice",
+      "q": "Nach dem Erfolg waren alle ___ Laune.",
+      "options": [
+        "guter",
+        "guten",
+        "gute",
+        "gutes"
+      ],
+      "answer": 0,
+      "why": "Після *sein* стоїть Genitiv. *Laune* жіночого роду й закінчення не має, тож Genitiv показує прикметник: *guter Laune*. *Guten* було б при *Mutes*."
+    },
+    {
+      "id": "adverbial-cases-6",
+      "type": "choice",
+      "q": "Ich bin ___ Ansicht, dass wir noch warten sollten.",
+      "options": [
+        "der",
+        "die",
+        "den",
+        "dem"
+      ],
+      "answer": 0,
+      "why": "*Der Ansicht sein* — Genitiv: *die Ansicht → der Ansicht*. *Ich bin die Ansicht* означало б, що ви самі є думкою."
+    },
+    {
+      "id": "adverbial-cases-7",
+      "type": "choice",
+      "q": "„Der Vertreter ging unverrichteter Dinge nach Hause.“ Що сталося?",
+      "options": [
+        "Він нічого не домігся.",
+        "Він забув свої речі.",
+        "Він пішов дуже задоволений.",
+        "Він виконав усе, що планував."
+      ],
+      "answer": 0,
+      "why": "*Unverrichteter Dinge* — «ні з чим», не зробивши того, по що прийшов. *Dinge* тут — справи, а не речі."
+    },
+    {
+      "id": "adverbial-cases-8",
+      "type": "choice",
+      "q": "„Trotz der Niederlage verließ sie erhobenen Hauptes den Saal.“ Як вона йшла?",
+      "options": [
+        "гордо, з піднятою головою",
+        "швидко, майже бігом",
+        "засмучена, опустивши очі",
+        "останньою з усіх"
+      ],
+      "answer": 0,
+      "why": "*Das Haupt* — книжне «голова», *erhoben* — піднята. Genitiv описує, як вона йшла. *Trotz* підказує, що поразка її не зламала."
+    },
+    {
+      "id": "adverbial-cases-9",
+      "type": "choice",
+      "q": "Auf langen Strecken reist sie gern ___ Klasse.",
+      "options": [
+        "erster",
+        "ersten",
+        "erstem",
+        "erstes"
+      ],
+      "answer": 0,
+      "why": "*Erster Klasse reisen* — обставина в Genitiv. *Klasse* жіночого роду, тому прикметник без артикля має *-er*."
+    },
+    {
+      "id": "adverbial-cases-10",
+      "type": "choice",
+      "q": "„Den Blick gesenkt, hörte Anna dem Richter zu.“ Хто опустив очі?",
+      "options": [
+        "Анна",
+        "суддя",
+        "обоє",
+        "хтось третій"
+      ],
+      "answer": 0,
+      "why": "Absoluter Akkusativ описує стан підмета, а підмет — Анна. *Dem Richter* — лише додаток."
+    },
+    {
+      "id": "adverbial-cases-11",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Den Koffer in der Hand, lief sie zum Zug.",
+        "Dem Koffer in der Hand, lief sie zum Zug.",
+        "Den Koffer in der Hand, sie lief zum Zug.",
+        "Des Koffers in der Hand, lief sie zum Zug."
+      ],
+      "answer": 0,
+      "why": "Група без прийменника стоїть в Akkusativ (*den Koffer*) і займає перше місце, тому далі йде дієслово: *lief sie*. Dativ був би лише після *mit*: *mit dem Koffer*."
+    },
+    {
+      "id": "adverbial-cases-12",
+      "type": "choice",
+      "q": "Diesen Vertrag kann ich ___ Gewissens unterschreiben.",
+      "options": [
+        "guten",
+        "gutes",
+        "gutem",
+        "guter"
+      ],
+      "answer": 0,
+      "why": "*Das Gewissen* у Genitiv має *-s*, тому прикметник бере *-en*: *guten Gewissens*. З прийменником було б *mit gutem Gewissen*."
+    },
+    {
+      "id": "adverbial-cases-13",
+      "type": "choice",
+      "q": "Яке речення каже, скільки часу хтось пробув?",
+      "options": [
+        "Er blieb einen Tag bei uns.",
+        "Eines Tages blieb er bei uns.",
+        "Eines Tages kam er zu uns.",
+        "Er kam an einem Sonntag zu uns."
+      ],
+      "answer": 0,
+      "why": "Тривалість показує Akkusativ: *einen Tag* — один день. *Eines Tages* — «одного дня, колись», а *an einem Sonntag* називає день, а не тривалість."
+    },
+    {
+      "id": "adverbial-cases-14",
+      "type": "fill",
+      "q": "___ Wissens gibt es keine Einwände gegen den Plan.",
+      "answer": [
+        "Meines"
+      ],
+      "hint": "(mein)",
+      "why": "*Meines Wissens* — «наскільки я знаю», сталий Genitiv. *Mein* змінюється, як артикль, тому *-es*, а не *-en*."
+    },
+    {
+      "id": "adverbial-cases-15",
+      "type": "fill",
+      "q": "Das ist letzten ___ (das Ende) deine Entscheidung.",
+      "answer": [
+        "Endes"
+      ],
+      "why": "*Letzten Endes* («зрештою») — Genitiv: іменник середнього роду має *-s*, а прикметник *-en*."
+    },
+    {
+      "id": "adverbial-cases-16",
+      "type": "fill",
+      "q": "Sie geht ___ Morgen vor der Arbeit schwimmen.",
+      "answer": [
+        "jeden"
+      ],
+      "hint": "(щоранку: jed-)",
+      "why": "Повтор у часі — Akkusativ: *der Morgen → jeden Morgen*. Genitiv лишається для одного невизначеного ранку: *eines Morgens*."
+    },
+    {
+      "id": "adverbial-cases-17",
+      "type": "fill",
+      "q": "Willst du das ___ Ernstes behaupten?",
+      "answer": [
+        "allen"
+      ],
+      "hint": "(all-; «цілком серйозно»)",
+      "why": "Сталий вислів *allen Ernstes*: Genitiv видно в *Ernstes*, тому *all-* має *-en*."
+    },
+    {
+      "id": "adverbial-cases-18",
+      "type": "fill",
+      "q": "Sie singt und lacht, sie ist heute guter ___.",
+      "answer": [
+        "Dinge"
+      ],
+      "hint": "(das Ding, множина; «у доброму гуморі»)",
+      "why": "*Guter Dinge sein* — бути в доброму гуморі. Це Genitiv множини: іменник *Dinge* без закінчення *-n*, відмінок показує *guter*."
+    },
+    {
+      "id": "adverbial-cases-19",
+      "type": "fill",
+      "q": "___ Abends klopfte es an der Tür, und niemand war da.",
+      "answer": [
+        "Eines"
+      ],
+      "hint": "(«одного вечора»)",
+      "why": "Невизначений момент у минулому — *eines Abends*, Genitiv без прийменника."
+    },
+    {
+      "id": "adverbial-cases-20",
+      "type": "fill",
+      "q": "Die beiden Schwestern sind fast gleichen ___ (das Alter).",
+      "answer": [
+        "Alters"
+      ],
+      "why": "*Gleichen Alters sein* — бути одного віку. Після *sein* стоїть Genitiv: *das Alter → Alters*. Українське «одного віку» — теж родовий."
+    },
+    {
+      "id": "adverbial-cases-21",
+      "type": "fill",
+      "q": "Ihr Flug geht ___ Freitag um acht.",
+      "answer": [
+        "nächsten",
+        "am nächsten"
+      ],
+      "hint": "(наступний: nächst-)",
+      "why": "Точна дата без прийменника — Akkusativ: *nächsten Freitag*. Можна й *am nächsten Freitag*. Українське «наступної п'ятниці» — родовий, але Genitiv тут не підходить."
+    },
+    {
+      "id": "adverbial-cases-22",
+      "type": "order",
+      "words": [
+        "Schweren Herzens",
+        "verließ",
+        "sie",
+        "ihre Heimat"
+      ],
+      "answer": [
+        "Schweren Herzens verließ sie ihre Heimat",
+        "Sie verließ schweren Herzens ihre Heimat",
+        "Sie verließ ihre Heimat schweren Herzens"
+      ],
+      "hint": "З важким серцем вона покинула батьківщину.",
+      "why": "*Schweren Herzens* — обставина без прийменника. Якщо вона перша, далі йде дієслово, а потім підмет."
+    },
+    {
+      "id": "adverbial-cases-23",
+      "type": "order",
+      "words": [
+        "Meines Erachtens",
+        "ist",
+        "der Plan",
+        "zu teuer"
+      ],
+      "answer": [
+        "Meines Erachtens ist der Plan zu teuer",
+        "Der Plan ist meines Erachtens zu teuer"
+      ],
+      "hint": "На мою думку, план задорогий.",
+      "why": "*Meines Erachtens* займає перше місце, тому *ist* іде одразу після нього. Коми, як в українській, немає."
+    },
+    {
+      "id": "adverbial-cases-24",
+      "type": "order",
+      "words": [
+        "Bist",
+        "du",
+        "derselben Meinung",
+        "wie",
+        "ich"
+      ],
+      "answer": [
+        "Bist du derselben Meinung wie ich"
+      ],
+      "hint": "Ти такої самої думки, як і я?",
+      "why": "*Der Meinung sein* — Genitiv, тож і *derselben Meinung*. Порівняння з *wie* стоїть у кінці."
+    },
+    {
+      "id": "adverbial-cases-25",
+      "type": "order",
+      "words": [
+        "Den Hut in der Hand",
+        "betrat",
+        "er",
+        "das Zimmer"
+      ],
+      "answer": [
+        "Den Hut in der Hand betrat er das Zimmer",
+        "Er betrat das Zimmer, den Hut in der Hand",
+        "Er betrat, den Hut in der Hand, das Zimmer"
+      ],
+      "hint": "З капелюхом у руці він зайшов до кімнати.",
+      "why": "Akkusativ без прийменника описує стан підмета. На початку речення група займає перше місце, тому далі *betrat er*."
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "questions": [
+    {
+      "id": "parenthesis-punctuation-1",
+      "type": "choice",
+      "q": "Das Angebot ist, ___, ein guter Kompromiss.",
+      "options": [
+        "wie ich finde",
+        "wie finde ich",
+        "dass ich finde",
+        "ich finde wie"
+      ],
+      "answer": 0,
+      "why": "Вставка з *wie* — підрядне, тому дієслово в кінці: *wie ich finde*. Дієслово перед підметом буває лише без *wie*: *finde ich*. *Dass* у вставці не стоїть."
+    },
+    {
+      "id": "parenthesis-punctuation-2",
+      "type": "choice",
+      "q": "Er ist, ___, schon abgereist.",
+      "options": [
+        "glaube ich",
+        "dass ich glaube",
+        "glaube ich dass",
+        "wie glaube ich"
+      ],
+      "answer": 0,
+      "why": "У вставці без сполучника дієслово думки стоїть першим: *glaube ich*. *Dass* потрібне лише тоді, коли *ich glaube* — головне речення: *Ich glaube, dass …*"
+    },
+    {
+      "id": "parenthesis-punctuation-3",
+      "type": "choice",
+      "q": "Das Rätsel war – niemand hatte es erwartet – ___.",
+      "options": [
+        "in einer Stunde gelöst",
+        "war in einer Stunde gelöst",
+        "es war in einer Stunde gelöst",
+        "in einer Stunde gelöst war"
+      ],
+      "answer": 0,
+      "why": "Після вставки речення йде далі, ніби її немає: *Das Rätsel war … in einer Stunde gelöst*. Друге *war* або *es* повторило б те, що вже сказано."
+    },
+    {
+      "id": "parenthesis-punctuation-4",
+      "type": "choice",
+      "q": "Wir gratulieren dem Team – es hat ein Jahr daran gearbeitet – und ___ Leiterin.",
+      "options": [
+        "seiner",
+        "seine",
+        "seines",
+        "seinen"
+      ],
+      "answer": 0,
+      "why": "*Leiterin* теж залежить від *gratulieren*, а воно вимагає Dativ: *dem Team und seiner Leiterin*. Вставка відмінка не міняє; *seine* було б Nominativ або Akkusativ."
+    },
+    {
+      "id": "parenthesis-punctuation-5",
+      "type": "choice",
+      "q": "Оберіть речення з правильними знаками.",
+      "options": [
+        "Sie kam – es war schon spät – allein nach Hause.",
+        "Sie kam – es war schon spät. – allein nach Hause.",
+        "Sie kam – es war schon spät allein nach Hause.",
+        "Sie kam es war – schon spät – allein nach Hause."
+      ],
+      "answer": 0,
+      "why": "Вставне речення *es war schon spät* виділяють два тире, і крапки перед другим не ставлять. Одне тире не показує, де вставка закінчилася."
+    },
+    {
+      "id": "parenthesis-punctuation-6",
+      "type": "choice",
+      "q": "Оберіть речення з правильними знаками.",
+      "options": [
+        "Sie sagte – und alle hörten es –, dass sie gehe.",
+        "Sie sagte, – und alle hörten es – dass sie gehe.",
+        "Sie sagte – und alle hörten es – dass sie gehe.",
+        "Sie sagte – und alle hörten es, dass sie gehe."
+      ],
+      "answer": 0,
+      "why": "Без вставки була б кома перед *dass*. Вона лишається й тепер, але стоїть після другого тире: *–, dass*. Перед першим тире кома не потрібна."
+    },
+    {
+      "id": "parenthesis-punctuation-7",
+      "type": "choice",
+      "q": "Оберіть речення з правильними знаками.",
+      "options": [
+        "Er hat – endlich! – geantwortet.",
+        "Er hat – endlich – ! geantwortet.",
+        "Er hat! – endlich – geantwortet.",
+        "Er hat – endlich! geantwortet."
+      ],
+      "answer": 0,
+      "why": "Знак оклику належить до вставки *endlich*, тому стоїть у ній, перед другим тире. Саме тире не зникає: вставку закривають з обох боків."
+    },
+    {
+      "id": "parenthesis-punctuation-8",
+      "type": "choice",
+      "q": "Оберіть речення з правильними знаками.",
+      "options": [
+        "Drei Dinge fehlen: Zeit, Geld und Geduld.",
+        "Drei Dinge fehlen; Zeit, Geld und Geduld.",
+        "Drei Dinge: fehlen Zeit, Geld und Geduld.",
+        "Drei Dinge fehlen, Zeit: Geld und Geduld."
+      ],
+      "answer": 0,
+      "why": "Перелік після слів, що його обіцяють (*drei Dinge*), відкриває двокрапка. Крапка з комою з'єднує рівні частини й переліку не оголошує."
+    },
+    {
+      "id": "parenthesis-punctuation-9",
+      "type": "choice",
+      "q": "У якому реченні крапка з комою стоїть правильно?",
+      "options": [
+        "Der Sommer war heiß; der Herbst brachte endlich Regen.",
+        "Weil der Sommer heiß war; blieben die Felder gelb.",
+        "Der Sommer; war heiß und trocken.",
+        "Ich hoffe; dass der Herbst Regen bringt."
+      ],
+      "answer": 0,
+      "why": "Крапка з комою стоїть між рівними частинами, тут між двома головними реченнями. Підрядне з *weil* чи *dass* відділяє кома, а підмет від дієслова не відділяє жоден знак."
+    },
+    {
+      "id": "parenthesis-punctuation-10",
+      "type": "choice",
+      "q": "У якому реченні є зевгма: одне дієслово з двома різними значеннями?",
+      "options": [
+        "Sie schlug die Tür zu und jeden Rat aus.",
+        "Sie kam, sie sprach, sie ging.",
+        "Kein Wort. Nur Regen.",
+        "Lang ist der Winter, der Sommer ist kurz."
+      ],
+      "answer": 0,
+      "why": "*Schlug* тут належить і до *zuschlagen* (грюкнути), і до *ausschlagen* (відкинути). У реченні з *kam, sprach, ging* дієслова різні, *Kein Wort* взагалі без дієслова, а *Lang ist …* — хіазм."
+    },
+    {
+      "id": "parenthesis-punctuation-11",
+      "type": "choice",
+      "q": "Де порядок слів навхрест, тобто хіазм?",
+      "options": [
+        "Kurz ist das Leben, die Kunst ist lang.",
+        "Das Leben ist kurz, die Kunst ist lang.",
+        "Das Leben ist kurz und schön.",
+        "Kurz ist das Leben, lang ist die Kunst."
+      ],
+      "answer": 0,
+      "why": "У хіазмі друга частина дзеркалить першу: прикметник — підмет, потім підмет — прикметник. *Das Leben ist kurz, die Kunst ist lang* і *Kurz ist …, lang ist …* мають однаковий порядок в обох частинах, це паралель."
+    },
+    {
+      "id": "parenthesis-punctuation-12",
+      "type": "choice",
+      "q": "„Er öffnete die Tür, trat ein und – schwieg.“ Навіщо тут тире?",
+      "options": [
+        "Воно готує несподіваний кінець.",
+        "Воно відкриває перелік.",
+        "Воно вводить пряму мову.",
+        "Воно показує пропущений підмет."
+      ],
+      "answer": 0,
+      "why": "Одне тире робить паузу перед несподіваним: увійшов і — мовчав. Перелік і пряму мову вводить двокрапка, а підмет *er* спільний для всіх трьох дієслів."
+    },
+    {
+      "id": "parenthesis-punctuation-13",
+      "type": "choice",
+      "q": "„Der Chef hat – Anna hat es mir erzählt – den Vertrag verlängert.“ Хто подовжив договір?",
+      "options": [
+        "шеф",
+        "Анна",
+        "той, хто розповідає",
+        "Анна разом із шефом"
+      ],
+      "answer": 0,
+      "why": "Закрийте вставку: *Der Chef hat … den Vertrag verlängert*. Анна лише розповіла про це, вона підмет вставного речення."
+    },
+    {
+      "id": "parenthesis-punctuation-14",
+      "type": "choice",
+      "q": "Am Samstag – das steht fest – ___ ans Meer.",
+      "options": [
+        "fahren wir",
+        "wir fahren",
+        "dass wir fahren",
+        "wir gefahren"
+      ],
+      "answer": 0,
+      "why": "Перше місце займає *am Samstag*, вставка місця не займає, тому далі дієслово: *fahren wir*. *Wir fahren* поставило б дієслово на третє місце."
+    },
+    {
+      "id": "parenthesis-punctuation-15",
+      "type": "fill",
+      "q": "Weil er – das weiß jeder – kein Auto ___ (haben), fährt er Rad.",
+      "answer": [
+        "hat"
+      ],
+      "hint": "(Präsens)",
+      "why": "Вставка не змінює порядку: у підрядному з *weil* відмінюване дієслово стоїть у кінці, *weil er kein Auto hat*."
+    },
+    {
+      "id": "parenthesis-punctuation-16",
+      "type": "fill",
+      "q": "Das war, ___ (scheinen) es, ein Irrtum.",
+      "answer": [
+        "scheint"
+      ],
+      "hint": "(Präsens)",
+      "why": "У вставці без *wie* дієслово стоїть перед підметом: *scheint es*. З *wie* було б *wie es scheint*."
+    },
+    {
+      "id": "parenthesis-punctuation-17",
+      "type": "fill",
+      "q": "Das ist, ehrlich ___ (sagen), kein Zufall.",
+      "answer": [
+        "gesagt"
+      ],
+      "why": "Готовий вислів *ehrlich gesagt* містить Partizip II, хоч українською «чесно кажучи»."
+    },
+    {
+      "id": "parenthesis-punctuation-18",
+      "type": "fill",
+      "q": "Das Buch ist, wie ich ___ (finden), zu lang.",
+      "answer": [
+        "finde"
+      ],
+      "hint": "(Präsens)",
+      "why": "Після *wie* — підрядне: спершу підмет *ich*, потім дієслово *finde*."
+    },
+    {
+      "id": "parenthesis-punctuation-19",
+      "type": "fill",
+      "q": "Mit Tom – er wohnt nebenan – ___ (haben) ich gestern gesprochen.",
+      "answer": [
+        "habe"
+      ],
+      "hint": "(Perfekt)",
+      "why": "Перше місце займає *mit Tom*, а вставка не рахується, тому далі одразу *habe ich*. Повторювати *mit ihm* не треба."
+    },
+    {
+      "id": "parenthesis-punctuation-20",
+      "type": "fill",
+      "q": "Sie dankte dem Arzt – er war die ganze Nacht geblieben – und ___ Krankenschwester.",
+      "answer": [
+        "der"
+      ],
+      "hint": "(die Krankenschwester; означений артикль)",
+      "why": "*Danken* вимагає Dativ і після вставки: *dem Arzt … und der Krankenschwester*."
+    },
+    {
+      "id": "parenthesis-punctuation-21",
+      "type": "fill",
+      "q": "Er ist, so ___ (sagen) man, sehr reich.",
+      "answer": [
+        "sagt"
+      ],
+      "hint": "(Präsens)",
+      "why": "Після *so* у вставці дієслово стоїть на другому місці: *so sagt man*. У кінці воно було б після *wie*: *wie man sagt*."
+    },
+    {
+      "id": "parenthesis-punctuation-22",
+      "type": "order",
+      "words": [
+        "Das ist",
+        "glaube",
+        "ich",
+        "ein Irrtum"
+      ],
+      "answer": [
+        "Das ist, glaube ich, ein Irrtum",
+        "Das ist ein Irrtum, glaube ich",
+        "Ich glaube, das ist ein Irrtum"
+      ],
+      "hint": "Це, я думаю, помилка.",
+      "why": "У вставці всередині чи в кінці речення дієслово стоїть першим: *glaube ich*. На початку це вже головне речення: *Ich glaube, …*"
+    },
+    {
+      "id": "parenthesis-punctuation-23",
+      "type": "order",
+      "words": [
+        "Er",
+        "kommt",
+        "wie",
+        "ich",
+        "höre",
+        "erst morgen"
+      ],
+      "answer": [
+        "Er kommt, wie ich höre, erst morgen",
+        "Wie ich höre, kommt er erst morgen",
+        "Er kommt erst morgen, wie ich höre",
+        "Erst morgen kommt er, wie ich höre"
+      ],
+      "hint": "Він, як я чую, приїде аж завтра.",
+      "why": "У вставці з *wie* дієслово останнє: *wie ich höre*. Якщо вона стоїть на початку, далі йде *kommt er*."
+    },
+    {
+      "id": "parenthesis-punctuation-24",
+      "type": "order",
+      "words": [
+        "Mit Anna",
+        "du kennst sie",
+        "habe",
+        "ich",
+        "lange",
+        "gesprochen"
+      ],
+      "answer": [
+        "Mit Anna, du kennst sie, habe ich lange gesprochen",
+        "Ich habe mit Anna, du kennst sie, lange gesprochen",
+        "Ich habe lange mit Anna, du kennst sie, gesprochen",
+        "Lange habe ich mit Anna, du kennst sie, gesprochen"
+      ],
+      "hint": "З Анною — ти її знаєш — я довго говорив.",
+      "why": "Вставка стоїть одразу після слова, яке пояснює. Решта речення йде як звичайно: *habe* на другому місці, *gesprochen* у кінці."
+    },
+    {
+      "id": "parenthesis-punctuation-25",
+      "type": "order",
+      "words": [
+        "Das",
+        "war",
+        "wie gesagt",
+        "kein",
+        "Zufall"
+      ],
+      "answer": [
+        "Das war, wie gesagt, kein Zufall",
+        "Wie gesagt, das war kein Zufall",
+        "Wie gesagt, war das kein Zufall",
+        "Das war kein Zufall, wie gesagt"
+      ],
+      "hint": "Це, як уже сказано, був не випадок.",
+      "why": "*Wie gesagt* — готовий вислів без підмета. Він може стояти всередині, на початку або в кінці."
+    }
+  ]
+}

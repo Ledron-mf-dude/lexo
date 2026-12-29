@@ -1,0 +1,343 @@
+{
+  "questions": [
+    {
+      "id": "text-cohesion-1",
+      "type": "choice",
+      "q": "Die Region hat in zehn Jahren viele Einwohner verloren. ___ Entwicklung spüren vor allem die Schulen.",
+      "options": [
+        "Diese",
+        "Dieser",
+        "Dieses",
+        "Diesem"
+      ],
+      "answer": 0,
+      "why": "Слово-пакунок *die Entwicklung* — жіночого роду, тут додаток в Akkusativ: *diese Entwicklung*. *Dieser* було б Dativ або Genitiv, *dieses* — середній рід."
+    },
+    {
+      "id": "text-cohesion-2",
+      "type": "choice",
+      "q": "Viele halten den Wal für einen Fisch. Dieser ___ hält sich hartnäckig.",
+      "options": [
+        "Irrtum",
+        "Missverständnis",
+        "Annahme",
+        "Fortschritt"
+      ],
+      "answer": 0,
+      "why": "*Dieser* вимагає чоловічого роду, а зміст — слова про помилку: *der Irrtum*. *Das Missverständnis* і *die Annahme* мають інший рід, *der Fortschritt* («поступ») не пасує за змістом."
+    },
+    {
+      "id": "text-cohesion-3",
+      "type": "choice",
+      "q": "Die Gegner sagen, der Umbau sei zu teuer. ___ ist berechtigt.",
+      "options": [
+        "Dieser Einwand",
+        "Dieses Einwand",
+        "Diese Einwand",
+        "Dieser Erfolg"
+      ],
+      "answer": 0,
+      "why": "Думка проти — *der Einwand*, чоловічий рід, у ролі підмета: *dieser Einwand*. *Dieses* і *diese* не того роду, а *Erfolg* (успіх) не називає того, що сказали противники."
+    },
+    {
+      "id": "text-cohesion-4",
+      "type": "choice",
+      "q": "„Der Wirt hatte vergessen, die Tür abzuschließen. Dieser Umstand half den Dieben.“ Що саме допомогло злодіям?",
+      "options": [
+        "те, що двері були незамкнені",
+        "господар закладу",
+        "міцні двері",
+        "поведінка самих злодіїв"
+      ],
+      "answer": 0,
+      "why": "*Dieser Umstand* («ця обставина») пакує все попереднє речення, а не окремий іменник. Господар нікому не допомагав, допоміг сам факт."
+    },
+    {
+      "id": "text-cohesion-5",
+      "type": "choice",
+      "q": "So viel ___ Thema Urlaub.",
+      "options": [
+        "zum",
+        "über",
+        "vom",
+        "für"
+      ],
+      "answer": 0,
+      "why": "Тему закриваємо зворотом *so viel zu* + Dativ: *zu dem Thema* → *zum Thema*. Після *über* чи *für* бракувало б артикля, а *vom* у цьому звороті не вживають."
+    },
+    {
+      "id": "text-cohesion-6",
+      "type": "choice",
+      "q": "Was ___ betrifft, sind wir uns einig.",
+      "options": [
+        "den Termin",
+        "der Termin",
+        "dem Termin",
+        "des Termins"
+      ],
+      "answer": 0,
+      "why": "*Betreffen* вимагає Akkusativ, а підмет тут — *was*: *was den Termin betrifft*. *Der Termin* спокушає, бо українське «щодо терміну» не нагадує додатка."
+    },
+    {
+      "id": "text-cohesion-7",
+      "type": "choice",
+      "q": "Was die Kosten ___, gibt es noch Fragen.",
+      "options": [
+        "betrifft",
+        "betreffen",
+        "betreffend",
+        "betroffen"
+      ],
+      "answer": 0,
+      "why": "Підмет — *was*, а не *die Kosten*, тому дієслово в однині: *betrifft*. Множина *betreffen* узгодила б дієслово з додатком."
+    },
+    {
+      "id": "text-cohesion-8",
+      "type": "choice",
+      "q": "___ Vorschläge wurden geprüft.",
+      "options": [
+        "All diese",
+        "All diesen",
+        "Allen diese",
+        "All dieser"
+      ],
+      "answer": 0,
+      "why": "Підмет у множині стоїть у Nominativ: *all diese Vorschläge*. *All* перед *diese* без закінчення; *all diesen* — Dativ, *all dieser* — Genitiv."
+    },
+    {
+      "id": "text-cohesion-9",
+      "type": "choice",
+      "q": "Trotz all ___ Kritik blieb der Vorstand bei seinem Plan.",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "den"
+      ],
+      "answer": 0,
+      "why": "*All* не змінюється, відмінок показує артикль. Після *trotz* — Genitiv: *die Kritik* → *trotz all der Kritik*. *Die* було б Nominativ або Akkusativ."
+    },
+    {
+      "id": "text-cohesion-10",
+      "type": "choice",
+      "q": "Ein ___ Vorgehen wäre riskant.",
+      "options": [
+        "solches",
+        "solcher",
+        "solche",
+        "solchen"
+      ],
+      "answer": 0,
+      "why": "*Das Vorgehen* — середнього роду, після *ein* закінчення *-es*: *ein solches Vorgehen*. *Solcher* підійшло б до чоловічого роду (*ein solcher Schritt*)."
+    },
+    {
+      "id": "text-cohesion-11",
+      "type": "choice",
+      "q": "„Miriam Klein stellte ihren Roman vor. Die 40-Jährige las zwei Kapitel, dann sprach der Kritiker Jonas Reuter.“ Хто така „die 40-Jährige“?",
+      "options": [
+        "Міріам Кляйн",
+        "критик Йонас Ройтер",
+        "героїня роману",
+        "слухачка із зали"
+      ],
+      "answer": 0,
+      "why": "*Die 40-Jährige* — жіночий рід, а єдина названа жінка — Klein. Це звичний у новинах спосіб не повторювати ім'я. Ройтер — чоловік, про нього було б *der 40-Jährige*."
+    },
+    {
+      "id": "text-cohesion-12",
+      "type": "choice",
+      "q": "„Der Verein hat kein Geld mehr.“ Яке речення граматично правильно продовжує думку?",
+      "options": [
+        "Darauf beruht die Entscheidung, das Fest abzusagen.",
+        "Auf es beruht die Entscheidung, das Fest abzusagen.",
+        "Auf dem beruht die Entscheidung, das Fest abzusagen.",
+        "Darauf die Entscheidung beruht, das Fest abzusagen."
+      ],
+      "answer": 0,
+      "why": "На ціле попереднє речення разом із прийменником вказує da-слово: *auf* → *darauf*, далі одразу дієслово. *Auf es* і *auf dem* про думку не кажуть, а в *Darauf die Entscheidung beruht* дієслово стоїть не на другому місці."
+    },
+    {
+      "id": "text-cohesion-13",
+      "type": "choice",
+      "q": "Що означає „besagter Brief“?",
+      "options": [
+        "лист, про який уже йшлося",
+        "лист, який прочитали вголос",
+        "дуже важливий лист",
+        "лист, який ще напишуть"
+      ],
+      "answer": 0,
+      "why": "*Besagter* — «той самий, уже згаданий»; слово книжне, часто іронічне. З читанням уголос (*sagen*) воно не пов'язане."
+    },
+    {
+      "id": "text-cohesion-14",
+      "type": "choice",
+      "q": "„Die Zahlen sind gut. Damit ist noch nicht gesagt, dass der Plan gelingt.“ Що думає автор?",
+      "options": [
+        "Добрі цифри ще не гарантують успіху.",
+        "Про успіх плану ще не оголосили.",
+        "План точно провалиться.",
+        "Цифри треба перевірити."
+      ],
+      "answer": 0,
+      "why": "*Damit ist noch nicht gesagt, dass …* застерігає: із цього такий висновок ще не випливає. Це не прогноз провалу і не слова про оголошення, хоч там і є *gesagt*."
+    },
+    {
+      "id": "text-cohesion-15",
+      "type": "choice",
+      "q": "„Im Folgenden geht es um drei Beispiele.“ Де ці приклади?",
+      "options": [
+        "далі в тексті",
+        "вище в тексті",
+        "в іншому тексті",
+        "у наступному виданні"
+      ],
+      "answer": 0,
+      "why": "*Im Folgenden* — «далі, нижче» в цьому самому тексті. Назад указує *wie oben erwähnt*."
+    },
+    {
+      "id": "text-cohesion-16",
+      "type": "fill",
+      "q": "Kommen wir ___ nächsten Punkt.",
+      "answer": [
+        "zum",
+        "zu dem"
+      ],
+      "hint": "(zu + артикль)",
+      "why": "*Kommen wir zu …* вимагає Dativ: *der Punkt* → *zu dem Punkt* → *zum nächsten Punkt*."
+    },
+    {
+      "id": "text-cohesion-17",
+      "type": "fill",
+      "q": "Was den Zeitplan ___ (angehen), bin ich skeptisch.",
+      "answer": [
+        "angeht"
+      ],
+      "hint": "(Präsens)",
+      "why": "Підмет — *was*, тому однина; частина підрядна, тож префікс не відокремлюється: *angeht*."
+    },
+    {
+      "id": "text-cohesion-18",
+      "type": "fill",
+      "q": "So viel zu ___ Vorteilen des Plans.",
+      "answer": [
+        "den"
+      ],
+      "hint": "(означений артикль)",
+      "why": "*So viel zu* + Dativ; у множині це *den Vorteilen*, з *-n* в іменнику."
+    },
+    {
+      "id": "text-cohesion-19",
+      "type": "fill",
+      "q": "Die Daten stammen aus einer einzigen Stadt. ___ beruht die ganze Studie.",
+      "answer": [
+        "Darauf",
+        "Hierauf"
+      ],
+      "hint": "(одне слово: auf + вказівка на попереднє речення)",
+      "why": "Дієслово *beruhen* вимагає *auf*, а вказуємо на ціле речення, тому da-слово: *darauf*. Письмове *hierauf* теж правильне."
+    },
+    {
+      "id": "text-cohesion-20",
+      "type": "fill",
+      "q": "All ___ Beispiele zeigen dasselbe.",
+      "answer": [
+        "diese",
+        "die"
+      ],
+      "hint": "(вказівне слово dies- у потрібній формі)",
+      "why": "*All* без закінчення, форму показує наступне слово. Підмет у множині — Nominativ: *all diese Beispiele*."
+    },
+    {
+      "id": "text-cohesion-21",
+      "type": "fill",
+      "q": "Die Mieten steigen seit Jahren. ___ Umstand trifft vor allem Familien.",
+      "answer": [
+        "Dieser"
+      ],
+      "hint": "(dies- у потрібній формі)",
+      "why": "*Der Umstand* — чоловічого роду й тут підмет: *dieser Umstand*. Українська «обставина» жіночого роду, і це збиває."
+    },
+    {
+      "id": "text-cohesion-22",
+      "type": "fill",
+      "q": "Wie oben ___ (erwähnen), fehlen genaue Zahlen.",
+      "answer": [
+        "erwähnt"
+      ],
+      "why": "Сталий зворот скорочено з *wie oben erwähnt wurde*, тому лишається Partizip II: *erwähnt*. У дієслів на *er-* немає *ge-*."
+    },
+    {
+      "id": "text-cohesion-23",
+      "type": "order",
+      "words": [
+        "Auf diesen Punkt",
+        "komme",
+        "ich",
+        "später",
+        "zurück"
+      ],
+      "answer": [
+        "Auf diesen Punkt komme ich später zurück",
+        "Ich komme später auf diesen Punkt zurück",
+        "Ich komme auf diesen Punkt später zurück",
+        "Später komme ich auf diesen Punkt zurück"
+      ],
+      "hint": "До цього пункту я повернуся пізніше.",
+      "why": "*Zurückkommen auf* + Akkusativ. Дієслово на другому місці, префікс *zurück* замикає речення."
+    },
+    {
+      "id": "text-cohesion-24",
+      "type": "order",
+      "words": [
+        "Was",
+        "die Kosten",
+        "betrifft",
+        "sind",
+        "wir",
+        "uns",
+        "einig"
+      ],
+      "answer": [
+        "Was die Kosten betrifft, sind wir uns einig",
+        "Wir sind uns einig, was die Kosten betrifft"
+      ],
+      "hint": "Щодо витрат ми згодні.",
+      "why": "У частині з *was* дієслово *betrifft* стоїть у кінці й в однині. Якщо вона попереду, далі одразу йде *sind*."
+    },
+    {
+      "id": "text-cohesion-25",
+      "type": "order",
+      "words": [
+        "Damit",
+        "ist",
+        "noch nicht",
+        "gesagt",
+        "dass",
+        "er",
+        "recht",
+        "hat"
+      ],
+      "answer": [
+        "Damit ist noch nicht gesagt, dass er recht hat"
+      ],
+      "hint": "Це ще не означає, що він має рацію.",
+      "why": "Після *damit* одразу *ist*, Partizip *gesagt* закриває головне речення, а в частині з *dass* дієслово *hat* стоїть у кінці."
+    },
+    {
+      "id": "text-cohesion-26",
+      "type": "order",
+      "words": [
+        "So viel",
+        "zu",
+        "den Ursachen",
+        "der Krise"
+      ],
+      "answer": [
+        "So viel zu den Ursachen der Krise"
+      ],
+      "hint": "Це все про причини кризи.",
+      "why": "*So viel zu* + Dativ множини *den Ursachen*, а далі Genitiv *der Krise*. Дієслова в цьому звороті немає."
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "questions": [
+    {
+      "id": "advanced-errors-1",
+      "type": "choice",
+      "q": "Sie war die ___ Zeugin des Unfalls, sonst hat niemand etwas gesehen.",
+      "options": [
+        "einzige",
+        "einzigere",
+        "einzig",
+        "einzigen"
+      ],
+      "answer": 0,
+      "why": "*Einzig* ступенів не має, тож потрібне лише прикметникове закінчення: *die einzige Zeugin*. *Einzig* без закінчення перед іменником не стоїть, *-en* тут мав би інший відмінок або множину."
+    },
+    {
+      "id": "advanced-errors-2",
+      "type": "choice",
+      "q": "Wir suchen den ___ Termin für alle Beteiligten.",
+      "options": [
+        "bestmöglichen",
+        "bestmöglichsten",
+        "bestmögliche",
+        "bestmöglich"
+      ],
+      "answer": 0,
+      "why": "Найвищий ступінь уже є в *best-*, тому додаємо тільки закінчення Akkusativ: *den bestmöglichen Termin*. *-sten* повторило б його вдруге."
+    },
+    {
+      "id": "advanced-errors-3",
+      "type": "choice",
+      "q": "___ ist die Bibliothek im August geschlossen.",
+      "options": [
+        "Meines Wissens",
+        "Meines Wissens nach",
+        "Nach meines Wissens",
+        "Mein Wissen nach"
+      ],
+      "answer": 0,
+      "why": "*Meines Wissens* — готовий Genitiv без прийменника. З *nach* потрібен Dativ: *nach meinem Wissen*. Змішувати дві будови не можна."
+    },
+    {
+      "id": "advanced-errors-4",
+      "type": "choice",
+      "q": "Eine Reparatur ___ in diesem Fall viel.",
+      "options": [
+        "kostet",
+        "ist",
+        "hat",
+        "macht teuer"
+      ],
+      "answer": 0,
+      "why": "*Viel kosten* або *teuer sein*: зі словом *viel* можливе лише *kostet*. *Ist* вимагало б *teuer*."
+    },
+    {
+      "id": "advanced-errors-5",
+      "type": "choice",
+      "q": "Sowohl der Chor ___ das Orchester kommen aus Lwiw.",
+      "options": [
+        "als auch",
+        "und",
+        "oder auch",
+        "sondern auch"
+      ],
+      "answer": 0,
+      "why": "Парний сполучник — *sowohl … als auch*. *Und* належить до іншої будови, без *sowohl*; *sondern auch* іде після *nicht nur*."
+    },
+    {
+      "id": "advanced-errors-6",
+      "type": "choice",
+      "q": "Оберіть правильне речення.",
+      "options": [
+        "Dem Bericht zufolge sinkt der Verbrauch.",
+        "Laut dem Bericht zufolge sinkt der Verbrauch.",
+        "Zufolge laut Bericht sinkt der Verbrauch.",
+        "Nach dem Bericht zufolge sinkt der Verbrauch."
+      ],
+      "answer": 0,
+      "why": "Джерело позначаємо один раз: *dem Bericht zufolge* або *laut dem Bericht*. Разом із *laut* чи *nach* слово *zufolge* зайве."
+    },
+    {
+      "id": "advanced-errors-7",
+      "type": "choice",
+      "q": "Das liegt mir sehr am ___.",
+      "options": [
+        "Herzen",
+        "Herz",
+        "Herzens",
+        "Herze"
+      ],
+      "answer": 0,
+      "why": "Стале *am Herzen liegen*: Dativ від *das Herz* — *dem Herzen*. *Herzens* — Genitiv, а форма без закінчення трапляється лише про орган у медицині."
+    },
+    {
+      "id": "advanced-errors-8",
+      "type": "choice",
+      "q": "Er unterschrieb den Vertrag gegen ___.",
+      "options": [
+        "seinen Willen",
+        "seinen Wille",
+        "seinem Willen",
+        "seines Willens"
+      ],
+      "answer": 0,
+      "why": "*Gegen* + Akkusativ, а *der Wille* поза Nominativ має *-n*: *gegen seinen Willen*. *Seinem* — Dativ, *seines Willens* — Genitiv."
+    },
+    {
+      "id": "advanced-errors-9",
+      "type": "choice",
+      "q": "Die frühen Gedichte ___ gefallen mir besser.",
+      "options": [
+        "des jungen Goethe",
+        "dem jungen Goethe",
+        "des junge Goethes",
+        "der junge Goethe"
+      ],
+      "answer": 0,
+      "why": "Genitiv уже видно з *des jungen*, тому ім'я лишається без *-s*. *Dem* — Dativ, *der* — Nominativ, а після *des* прикметник має *-en*."
+    },
+    {
+      "id": "advanced-errors-10",
+      "type": "choice",
+      "q": "Entgegen ___ seines Anwalts sagte er vor Gericht aus.",
+      "options": [
+        "dem Rat",
+        "des Rates",
+        "den Rat",
+        "der Rat"
+      ],
+      "answer": 0,
+      "why": "*Entgegen* + Dativ: *dem Rat*. Genitiv *seines Anwalts* залежить уже від слова *Rat*, а не від прийменника; це й збиває з пантелику."
+    },
+    {
+      "id": "advanced-errors-11",
+      "type": "choice",
+      "q": "Das Hotel liegt direkt gegenüber ___.",
+      "options": [
+        "dem Bahnhof",
+        "des Bahnhofs",
+        "den Bahnhof",
+        "der Bahnhof"
+      ],
+      "answer": 0,
+      "why": "*Gegenüber* + Dativ: *dem Bahnhof*. Genitiv тут — надмірна старанність за зразком *wegen, trotz*."
+    },
+    {
+      "id": "advanced-errors-12",
+      "type": "choice",
+      "q": "Bei dem Fund handelt ___ um eine römische Münze.",
+      "options": [
+        "es sich",
+        "sich",
+        "es",
+        "er sich"
+      ],
+      "answer": 0,
+      "why": "Зворот *es handelt sich um* потребує обох слів. *Der Fund* підметом бути не може: він стоїть після *bei*."
+    },
+    {
+      "id": "advanced-errors-13",
+      "type": "choice",
+      "q": "Das Einzige, ___ ich über ihn weiß, ist sein Beruf.",
+      "options": [
+        "was",
+        "dass",
+        "wer",
+        "dessen"
+      ],
+      "answer": 0,
+      "why": "Після узагальнення *das Einzige* відносне слово — *was*. *Dass* — сполучник без ролі в реченні, а дієслово *weiß* потребує додатка."
+    },
+    {
+      "id": "advanced-errors-14",
+      "type": "choice",
+      "q": "Der Zug fiel aus; ___ kamen wir erst nachts an.",
+      "options": [
+        "aufgrund dessen",
+        "aufgrund dem",
+        "aufgrund das",
+        "aufgrund den"
+      ],
+      "answer": 0,
+      "why": "*Aufgrund* + Genitiv, а Genitiv вказівного *das* — *dessen*: «через це». Dativ *dem* після *aufgrund* не стоїть."
+    },
+    {
+      "id": "advanced-errors-15",
+      "type": "fill",
+      "q": "Ich gratuliere dir von ganzem ___ (das Herz).",
+      "answer": [
+        "Herzen"
+      ],
+      "why": "Після *von* — Dativ, а *das Herz* має в ньому *-en*: *von ganzem Herzen*."
+    },
+    {
+      "id": "advanced-errors-16",
+      "type": "fill",
+      "q": "Die Bedeutung seines ___ (der Name) kennt niemand.",
+      "answer": [
+        "Namens"
+      ],
+      "why": "*Der Name* у Genitiv має *-ns*: *seines Namens*. Іменники-люди (*des Kollegen*) *-s* не мають, звідси й плутанина."
+    },
+    {
+      "id": "advanced-errors-17",
+      "type": "fill",
+      "q": "Allein die Kraft des ___ (der Gedanke) reicht nicht.",
+      "answer": [
+        "Gedankens"
+      ],
+      "hint": "(однина)",
+      "why": "Genitiv від *der Gedanke* — *des Gedankens*: спершу *-n*, потім *-s*."
+    },
+    {
+      "id": "advanced-errors-18",
+      "type": "fill",
+      "q": "Kannst du bitte schnell machen? Ich habe ___ eilig.",
+      "answer": [
+        "es"
+      ],
+      "why": "Сталий вислів *es eilig haben* — «поспішати». Українською слова «це» немає, тому *es* легко загубити."
+    },
+    {
+      "id": "advanced-errors-19",
+      "type": "fill",
+      "q": "Ob wir fahren, hängt ___ ab, wie das Wetter wird.",
+      "answer": [
+        "davon"
+      ],
+      "hint": "(abhängen von; далі підрядне)",
+      "why": "*Abhängen von*: перед підрядним прийменник отримує *da-*: *davon*. Без *da-* прийменник стояти перед підрядним не може."
+    },
+    {
+      "id": "advanced-errors-20",
+      "type": "fill",
+      "q": "Er trifft den Ton des ___ (jung) Mozart erstaunlich genau.",
+      "answer": [
+        "jungen"
+      ],
+      "why": "Після *des* прикметник має *-en*, а ім'я лишається без *-s*: *des jungen Mozart*."
+    },
+    {
+      "id": "advanced-errors-21",
+      "type": "fill",
+      "q": "Bei der Nachricht handelt es ___ um einen Irrtum.",
+      "answer": [
+        "sich"
+      ],
+      "why": "*Es handelt sich um* + Akkusativ — «ідеться про». Без *sich* дієслово *handeln* означає «діяти» або «торгувати»."
+    },
+    {
+      "id": "advanced-errors-22",
+      "type": "order",
+      "words": [
+        "Meines Wissens",
+        "ist",
+        "das Archiv",
+        "heute",
+        "geschlossen"
+      ],
+      "answer": [
+        "Meines Wissens ist das Archiv heute geschlossen",
+        "Das Archiv ist meines Wissens heute geschlossen",
+        "Das Archiv ist heute meines Wissens geschlossen",
+        "Heute ist das Archiv meines Wissens geschlossen",
+        "Heute ist meines Wissens das Archiv geschlossen",
+        "Meines Wissens ist heute das Archiv geschlossen"
+      ],
+      "hint": "Наскільки мені відомо, архів сьогодні зачинений.",
+      "why": "*Meines Wissens* — одна обставина без *nach*; після неї одразу дієслово."
+    },
+    {
+      "id": "advanced-errors-23",
+      "type": "order",
+      "words": [
+        "Worum",
+        "handelt",
+        "es",
+        "sich",
+        "bei",
+        "diesem",
+        "Projekt"
+      ],
+      "answer": [
+        "Worum handelt es sich bei diesem Projekt"
+      ],
+      "hint": "Про що йдеться в цьому проєкті?",
+      "why": "У питанні лишаються обидва слова, *es* і *sich*, одразу після дієслова."
+    },
+    {
+      "id": "advanced-errors-24",
+      "type": "order",
+      "words": [
+        "Weißt du",
+        "ob",
+        "es",
+        "sich",
+        "um einen Fehler",
+        "handelt"
+      ],
+      "answer": [
+        "Weißt du, ob es sich um einen Fehler handelt"
+      ],
+      "hint": "Ти знаєш, чи це помилка?",
+      "why": "У підрядному *es sich* стоїть одразу після *ob*, а *handelt* — у кінці."
+    },
+    {
+      "id": "advanced-errors-25",
+      "type": "order",
+      "words": [
+        "Das ist",
+        "das Einzige",
+        "was",
+        "mir",
+        "gefällt"
+      ],
+      "answer": [
+        "Das ist das Einzige, was mir gefällt"
+      ],
+      "hint": "Це єдине, що мені подобається.",
+      "why": "Після *das Einzige* — *was*; дієслово підрядного стоїть у кінці."
+    }
+  ]
+}

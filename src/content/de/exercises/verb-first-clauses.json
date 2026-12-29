@@ -1,0 +1,339 @@
+{
+  "questions": [
+    {
+      "id": "verb-first-clauses-1",
+      "type": "choice",
+      "q": "Geht die Ware beim Transport verloren, ___ das Geld zurück.",
+      "options": [
+        "erhält der Käufer",
+        "der Käufer erhält",
+        "dass der Käufer erhält",
+        "der Käufer erhalten"
+      ],
+      "answer": 0,
+      "why": "Дієслово на початку замінює *wenn*, тож друга частина теж починається з дієслова: *erhält der Käufer*. *Der Käufer erhält* — український порядок, після умови він неправильний."
+    },
+    {
+      "id": "verb-first-clauses-2",
+      "type": "choice",
+      "q": "„Kommt es zu Verspätungen, informieren wir Sie per SMS.“ Що це означає?",
+      "options": [
+        "Якщо будуть затримки, ми надішлемо SMS.",
+        "Оскільки є затримки, ми вже надіслали SMS.",
+        "Хоча є затримки, SMS ми не надсилаємо.",
+        "Чи надіслати Вам SMS про затримки?"
+      ],
+      "answer": 0,
+      "why": "Дієслово на початку + друга частина з дієсловом одразу = умова: *Wenn es zu Verspätungen kommt*. Питанням це не є, бо речення триває після коми, а для допусту бракує *auch*."
+    },
+    {
+      "id": "verb-first-clauses-3",
+      "type": "choice",
+      "q": "Er lächelte nur, ___, dass alles gut gehen würde.",
+      "options": [
+        "wusste er doch",
+        "weil wusste er",
+        "denn wusste er",
+        "obwohl wusste er"
+      ],
+      "answer": 0,
+      "why": "Книжне «адже»: дієслово + підмет + *doch*. Після *weil* та *obwohl* дієслово стояло б у кінці, а після *denn* — на другому місці: *denn er wusste*."
+    },
+    {
+      "id": "verb-first-clauses-4",
+      "type": "choice",
+      "q": "„Sie ging früh zu Bett, musste sie doch um vier Uhr aufstehen.“ Як пов'язані частини?",
+      "options": [
+        "Друга пояснює, чому вона лягла рано.",
+        "Друга називає умову, за якої вона лягає рано.",
+        "Друга каже, що сталося всупереч першій.",
+        "Друга ставить питання."
+      ],
+      "answer": 0,
+      "why": "Дієслово на початку після головного речення + *doch* — причина: «адже їй треба було встати о четвертій». Допуст мав би *auch*, а для умови не було б *doch*."
+    },
+    {
+      "id": "verb-first-clauses-5",
+      "type": "choice",
+      "q": "Mag der Plan auch teuer ___, er ist der einzige, den wir haben.",
+      "options": [
+        "sein",
+        "ist",
+        "sei",
+        "zu sein"
+      ],
+      "answer": 0,
+      "why": "*Mögen* — модальне дієслово: у кінці інфінітив без *zu*, *mag … sein*. *Ist* годилося б без *mag*: *Ist der Plan auch teuer, …*"
+    },
+    {
+      "id": "verb-first-clauses-6",
+      "type": "choice",
+      "q": "Sei es ___ kalt, er badet jeden Morgen im See.",
+      "options": [
+        "noch so",
+        "so noch",
+        "noch wie",
+        "noch als"
+      ],
+      "answer": 0,
+      "why": "*Noch so* + прикметник — «хоч як»; порядок сталий. *So noch* переставляє пару, а *wie* й *als* належать до порівняння."
+    },
+    {
+      "id": "verb-first-clauses-7",
+      "type": "choice",
+      "q": "„Ist die Wohnung auch klein, uns gefällt sie.“ Що це означає?",
+      "options": [
+        "Хоч квартира й маленька, нам вона подобається.",
+        "Якщо квартира маленька, вона нам подобається.",
+        "Вона нам подобається, бо маленька.",
+        "Чи квартира теж маленька?"
+      ],
+      "answer": 0,
+      "why": "*Auch* у реченні з дієсловом на початку — допуст: «хоч і». На це вказує й друга частина зі звичайним порядком *uns gefällt sie*. Умова була б без *auch*."
+    },
+    {
+      "id": "verb-first-clauses-8",
+      "type": "choice",
+      "q": "Яке речення називає причину?",
+      "options": [
+        "Er blieb zu Hause, war er doch krank.",
+        "Ist er krank, bleibt er zu Hause.",
+        "Ist er auch krank, er geht zur Arbeit.",
+        "Ist er heute krank?"
+      ],
+      "answer": 0,
+      "why": "Причина стоїть після головного і має *doch*: *war er doch krank* — «адже був хворий». Далі йдуть умова («якщо хворий»), допуст із *auch* і звичайне питання."
+    },
+    {
+      "id": "verb-first-clauses-9",
+      "type": "choice",
+      "q": "Яке речення називає умову?",
+      "options": [
+        "Fällt der Strom aus, öffnen Sie die Tür von Hand.",
+        "Fällt der Strom auch oft aus, man gewöhnt sich daran.",
+        "Alle saßen im Dunkeln, war doch der Strom ausgefallen.",
+        "Fällt heute der Strom aus?"
+      ],
+      "answer": 0,
+      "why": "Немає ні *auch*, ні *doch*, а друга частина починається з дієслова — отже «якщо зникне струм». З *auch* — допуст, з *doch* — причина, без другої частини — питання."
+    },
+    {
+      "id": "verb-first-clauses-10",
+      "type": "choice",
+      "q": "„Sitzen zwei Frösche im Café. Sagt der eine: …“ Що це?",
+      "options": [
+        "Початок анекдоту.",
+        "Питання про двох жаб.",
+        "Умова: якщо жаби сидять у кафе.",
+        "Наказ сісти."
+      ],
+      "answer": 0,
+      "why": "Після дієслова на початку речення закінчується крапкою, і далі йде нова подія: це жива розповідь, як українське «Сидять дві жаби в кафе». Умова мала б другу частину."
+    },
+    {
+      "id": "verb-first-clauses-11",
+      "type": "choice",
+      "q": "„Wo ist mein Schlüssel?“ — „Weiß ich nicht.“ Яке слово випущено на початку?",
+      "options": [
+        "Das",
+        "Es",
+        "Ich",
+        "Wer"
+      ],
+      "answer": 0,
+      "why": "Повне речення — *Das weiß ich nicht*. *Es* як додаток на першому місці не стоїть, а *ich* уже є в реченні."
+    },
+    {
+      "id": "verb-first-clauses-12",
+      "type": "choice",
+      "q": "„Hätte der Mieter den Schaden gemeldet, wäre er sofort repariert worden.“ Чи повідомив орендар?",
+      "options": [
+        "Ні, і пошкодження одразу не усунули.",
+        "Так, і пошкодження одразу усунули.",
+        "Невідомо: це правило на майбутнє.",
+        "Він ще збирається повідомити."
+      ],
+      "answer": 0,
+      "why": "Konjunktiv II минулого часу (*hätte gemeldet, wäre repariert worden*) — нереальна умова: насправді було не так. Правило на майбутнє мало б Indikativ: *Meldet der Mieter den Schaden, wird er repariert.*"
+    },
+    {
+      "id": "verb-first-clauses-13",
+      "type": "choice",
+      "q": "Er bekam die Stelle, ___ er doch die besten Zeugnisse.",
+      "options": [
+        "hatte",
+        "weil",
+        "denn",
+        "dass"
+      ],
+      "answer": 0,
+      "why": "У другій частині бракує дієслова, і саме воно з *doch* дає причину: *hatte er doch die besten Zeugnisse*. З *weil* чи *dass* речення лишилося б без дієслова, з *denn* теж."
+    },
+    {
+      "id": "verb-first-clauses-14",
+      "type": "fill",
+      "q": "Mag die Aufgabe auch schwer ___ (sein), wir lösen sie.",
+      "answer": [
+        "sein"
+      ],
+      "why": "Після *mag* — інфінітив без *zu* у кінці частини: *Mag die Aufgabe auch schwer sein*."
+    },
+    {
+      "id": "verb-first-clauses-15",
+      "type": "fill",
+      "q": "___ (kommen) es zu einem Unfall, rufen Sie sofort die Polizei.",
+      "answer": [
+        "Kommt"
+      ],
+      "hint": "(Präsens)",
+      "why": "Реальна умова без *wenn*: дієслово в Indikativ на першому місці. Підмет *es*, тому *kommt*."
+    },
+    {
+      "id": "verb-first-clauses-16",
+      "type": "fill",
+      "q": "Sie nahm den Schirm mit, hatte es ___ die ganze Nacht geregnet.",
+      "answer": [
+        "doch"
+      ],
+      "hint": "(слово, що робить це причиною: «адже»)",
+      "why": "Причина з дієсловом на початку неможлива без *doch*: *hatte es doch … geregnet* — «адже цілу ніч ішов дощ»."
+    },
+    {
+      "id": "verb-first-clauses-17",
+      "type": "fill",
+      "q": "Sei der Weg noch ___ weit, sie geht ihn zu Fuß.",
+      "answer": [
+        "so"
+      ],
+      "hint": "(«хоч який далекий»)",
+      "why": "*Noch so* + прикметник — нерозривна пара: *noch so weit*."
+    },
+    {
+      "id": "verb-first-clauses-18",
+      "type": "fill",
+      "q": "Wenn die Lieferung zu spät eintrifft, zahlen Sie nichts. = ___ die Lieferung zu spät ein, zahlen Sie nichts.",
+      "answer": [
+        "Trifft"
+      ],
+      "hint": "(eintreffen)",
+      "why": "Без *wenn* дієслово йде на початок, а відокремлений префікс *ein* лишається в кінці: *Trifft … ein*."
+    },
+    {
+      "id": "verb-first-clauses-19",
+      "type": "fill",
+      "q": "Er schwieg, weil er die Antwort nicht kannte. = Er schwieg, ___ er doch die Antwort nicht.",
+      "answer": [
+        "kannte"
+      ],
+      "hint": "(kennen)",
+      "why": "Замість *weil* — дієслово одразу після коми, а після підмета *doch*: *kannte er doch die Antwort nicht*. Час лишається той самий."
+    },
+    {
+      "id": "verb-first-clauses-20",
+      "type": "fill",
+      "q": "Mag das Zimmer auch laut sein, es ist billig. = Obwohl das Zimmer laut ___, ist es billig.",
+      "answer": [
+        "ist"
+      ],
+      "hint": "(sein, Präsens)",
+      "why": "*Mag … auch … sein* = *obwohl … ist*. Після *obwohl* відмінюване дієслово стоїть у кінці."
+    },
+    {
+      "id": "verb-first-clauses-21",
+      "type": "order",
+      "words": [
+        "Kommt",
+        "es",
+        "zu einem Schaden",
+        "haftet",
+        "der Mieter"
+      ],
+      "answer": [
+        "Kommt es zu einem Schaden, haftet der Mieter",
+        "Der Mieter haftet, kommt es zu einem Schaden"
+      ],
+      "hint": "Якщо станеться пошкодження, відповідає орендар.",
+      "why": "Умова без *wenn*: *kommt* на початку, головна частина теж починається з дієслова. Якщо головне стоїть першим, порядок у ньому звичайний."
+    },
+    {
+      "id": "verb-first-clauses-22",
+      "type": "order",
+      "words": [
+        "Sie",
+        "blieb",
+        "zu Hause",
+        "war",
+        "sie",
+        "doch",
+        "krank"
+      ],
+      "answer": [
+        "Sie blieb zu Hause, war sie doch krank",
+        "Sie blieb zu Hause, sie war doch krank"
+      ],
+      "hint": "Вона лишилася вдома, адже була хвора.",
+      "why": "Книжна причина: дієслово + *sie* + *doch*. Правильні й два головні речення: *sie war doch krank*."
+    },
+    {
+      "id": "verb-first-clauses-23",
+      "type": "order",
+      "words": [
+        "Mag",
+        "er",
+        "auch",
+        "reich sein",
+        "glücklich",
+        "ist",
+        "er",
+        "nicht"
+      ],
+      "answer": [
+        "Mag er auch reich sein, glücklich ist er nicht",
+        "Mag er auch reich sein, er ist nicht glücklich",
+        "Mag er auch reich sein, ist er nicht glücklich"
+      ],
+      "hint": "Хай він і багатий, та щасливим не є.",
+      "why": "*Mag … auch* + інфінітив у кінці. Головне речення після допусту зазвичай зберігає свій порядок, але дієслово одразу після коми теж трапляється."
+    },
+    {
+      "id": "verb-first-clauses-24",
+      "type": "order",
+      "words": [
+        "Sei",
+        "es",
+        "noch so",
+        "spät",
+        "sie",
+        "arbeitet",
+        "weiter"
+      ],
+      "answer": [
+        "Sei es noch so spät, sie arbeitet weiter",
+        "Sei es noch so spät, arbeitet sie weiter",
+        "Sie arbeitet weiter, sei es noch so spät"
+      ],
+      "hint": "Хоч як пізно, вона працює далі.",
+      "why": "*Sei es noch so* + прикметник — «хоч як». *Noch so* не переставляємо."
+    },
+    {
+      "id": "verb-first-clauses-25",
+      "type": "order",
+      "words": [
+        "Steigt",
+        "der Druck",
+        "weiter",
+        "schaltet",
+        "sich",
+        "die Maschine",
+        "ab"
+      ],
+      "answer": [
+        "Steigt der Druck weiter, schaltet sich die Maschine ab",
+        "Steigt der Druck weiter, schaltet die Maschine sich ab",
+        "Die Maschine schaltet sich ab, steigt der Druck weiter"
+      ],
+      "hint": "Якщо тиск зростатиме далі, машина вимкнеться.",
+      "why": "Обидві частини починаються з дієслова: *steigt …, schaltet …*. Префікс *ab* стоїть у кінці."
+    }
+  ]
+}
