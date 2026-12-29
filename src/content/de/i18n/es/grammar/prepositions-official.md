@@ -59,7 +59,7 @@ No todo lo oficial pide genitivo:
 - ***Entgegen** den Prognosen ist die Nachfrage gestiegen.* — Contrariamente a los pronósticos, la demanda ha aumentado.
 - *Das Haus wurde **samt** dem Grundstück verkauft.* — La casa se vendió junto con el terreno.
 
-*Entgegen* se usa a menudo por error con genitivo, por imitación de sus vecinas, incluso en los periódicos. En plural fíjate en dos terminaciones: *entgegen **den** Prognose**n***. *Nebst* suena anticuado; basta con reconocerlo.
+*Entgegen* se usa a menudo con genitivo, por imitación de sus vecinas, incluso en los periódicos: en singular es un error, en plural el Duden lo admite, pero lo seguro es el dativo. En plural fíjate en dos terminaciones: *entgegen **den** Prognose**n***. *Nebst* suena anticuado; basta con reconocerlo.
 
 ## Mangels Beweisen: cuando el genitivo no se ve
 

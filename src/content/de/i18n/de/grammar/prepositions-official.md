@@ -59,7 +59,7 @@ Nicht alles, was offiziell klingt, verlangt den Genitiv:
 - ***Entgegen** den Prognosen ist die Nachfrage gestiegen.*
 - *Das Haus wurde **samt** dem Grundstück verkauft.*
 
-*Entgegen* wird oft fälschlich mit dem Genitiv gebraucht, nach dem Muster der anderen Präpositionen, sogar in Zeitungen. Achte im Plural auf zwei Endungen: *entgegen **den** Prognose**n***. *Nebst* klingt altmodisch, es genügt, es zu erkennen.
+*Entgegen* wird oft mit dem Genitiv gebraucht, nach dem Muster der anderen Präpositionen, sogar in Zeitungen: Im Singular ist das ein Fehler, im Plural lässt der Duden es zu, sicher ist aber der Dativ. Achte im Plural auf zwei Endungen: *entgegen **den** Prognose**n***. *Nebst* klingt altmodisch, es genügt, es zu erkennen.
 
 ## Mangels Beweisen: wenn man den Genitiv nicht sieht
 

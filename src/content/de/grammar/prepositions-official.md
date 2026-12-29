@@ -60,7 +60,7 @@ tags: [zwecks, binnen, mittels, seitens, mangels, kraft, anlässlich, hinsichtli
 - ***Entgegen** den Prognosen ist die Nachfrage gestiegen.* — Усупереч прогнозам попит зріс.
 - *Das Haus wurde **samt** dem Grundstück verkauft.* — Будинок продали разом із ділянкою.
 
-*Entgegen* часто помилково вживають із Genitiv за зразком сусідів, навіть у газетах. У множині стежте за двома закінченнями: *entgegen **den** Prognose**n***. *Nebst* звучить старомодно, досить його впізнавати.
+*Entgegen* часто вживають із Genitiv за зразком сусідів, навіть у газетах: в однині це помилка, у множині Duden це допускає, але надійний вибір — Dativ. У множині стежте за двома закінченнями: *entgegen **den** Prognose**n***. *Nebst* звучить старомодно, досить його впізнавати.
 
 ## Mangels Beweisen: коли Genitiv не видно
 
