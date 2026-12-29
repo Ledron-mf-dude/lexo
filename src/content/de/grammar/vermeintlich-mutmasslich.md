@@ -12,7 +12,7 @@ tags: [vermeintlich, mutmaßlich, angeblich, vorgeblich, удаваний, га�
 
 Мовець уже **знає**, що припущення хибне:
 
-- *Der **vermeintliche** Dieb war der Hausmeister.* — Гаданий злодій виявився двірником.
+- *Der **vermeintliche** Dieb war der Hausmeister.* — Гаданий злодій виявився доглядачем будинку.
 - *Der **vermeintliche** Vorteil kostete uns viel Geld.* — Те, що здавалося перевагою, коштувало нам багато грошей.
 
 Близький сусід — *scheinbar* («лише на вигляд»), про нього — у «Scheinbar чи anscheinend». *Vermeintlich* говорить про чиюсь помилкову **думку**.
