@@ -26,7 +26,7 @@ summary: Ein Mietvertrag über fünf Hühner mit den Randbemerkungen eines Brude
 ## Grammar
 - legal-german — *Als* Ei *im Sinne dieses Vertrages gilt* auch das beschädigte Ei. — Eine Begriffsbestimmung: Der Vertrag legt selbst fest, was seine Wörter bedeuten. *gilt als* heißt: Es wird rechtlich so behandelt, egal, was man sonst über ein zerbrochenes Ei denkt. Auch Pflichten stehen hier ohne *müssen*: *Die Mieterin hat die Tiere täglich zu füttern* bedeutet, dass sie es tun muss.
 - verb-first-clauses — *Stirbt* ein Huhn an Altersschwäche, *ist* es Sache des Hofes. — Eine reale Bedingung ohne *wenn*: Das Verb steht an Position 1, und zwar im Indikativ; auch der Hauptsatz beginnt mit dem Verb. Im Vertrag selbst steht davor noch *so*: *Kommt ein Tier … zu Schaden, so haftet die Mieterin*.
-- twin-formulas — Mündliche Nebenabreden sind *null und nichtig*. — Eine Zwillingsformel der Rechtssprache: Die Abreden sind ungültig. Die Reihenfolge ist fest, und beide Wörter bleiben ohne Endung, auch wenn das Subjekt wie hier im Plural steht (*Nebenabreden*).
+- twin-formulas — Mündliche Nebenabreden sind *null und nichtig*. — Eine Zwillingsformel der Rechtssprache: Die Abreden sind ungültig. Die Reihenfolge ist fest: *nichtig und null* sagt man nicht. Beide Wörter bedeuten dasselbe, das Paar verstärkt nur.
 - exclamations-irony — Aber *wer will schon* ein gebrauchtes Huhn? — Eine rhetorische Frage: Sie enthält keine Verneinung, also ist das Gegenteil gemeint: Niemand will ein gebrauchtes Huhn. Das Signal dafür ist die Partikel *schon*. Durch den Nachtrag trifft die Ironie am Ende den Erzähler selbst.
 
 ## Questions
