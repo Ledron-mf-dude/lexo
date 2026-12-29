@@ -10,7 +10,7 @@ Die junge Frau musste schon eine Weile in der Tür gestanden haben. Helene Wiega
 
 Natürlich hörte sie gut. Die Leute nuschelten eben. Früher hatte man noch gelernt, den Mund aufzumachen; bei ihr jedenfalls hatten sie es gelernt, einunddreißig Jahrgänge Latein, und wer in der letzten Reihe flüsterte, den hatte sie noch jedes Mal erwischt. Und heute? Im Radio nuschelten sie, an der Kasse nuschelten sie, und am schlimmsten war es sonntags bei Martin, wenn am Tisch alle durcheinanderredeten und lachten und sie mitlachte, immer einen Takt zu spät.
 
-„Sie drücken bitte, sobald Sie einen Ton hören“, sagte die junge Frau sehr laut und sehr deutlich, als habe sie ein Kind vor sich. Wie hieß sie noch gleich? Vorgestellt hatte sie sich ja. Lehmann? Lindner? Nun, den eigenen Namen sollte man wirklich nicht verschlucken.
+„Sie drücken bitte, sobald Sie einen Ton hören“, sagte die junge Frau sehr laut und sehr deutlich, als habe sie ein Kind vor sich. Wie hieß sie noch gleich? Vorgestellt hatte sie sich ja. Lehmann? Deichmann? Nun, den eigenen Namen sollte man wirklich nicht verschlucken.
 
 Die Tür der Kabine schloss sich. Helene saß da, den Knopf in der Hand, und wartete. Ein Ton, ganz fern, wie unter Wasser. Sie drückte. Noch einer. Sie drückte. Na bitte, das ging doch glänzend! Dann kam nichts. Es kam lange nichts. War das Gerät kaputt? Hinter der Scheibe senkte die junge Frau den Blick und schrieb etwas auf, dann noch etwas, und Helene begriff, dass da sehr wohl Töne gewesen waren.
 
@@ -32,9 +32,9 @@ Schrecklich war das. Eine Zumutung! Morgen brachte sie die Dinger zurück, gleic
 
 „Erträglich“, sagte Helene. „Und wie war doch Ihr Name?“
 
-„Lindner.“
+„Deichmann.“
 
-Mit einem sauberen, scharfen T hätte es Lintner geheißen. Es war ein D. Ganz ohne Zweifel ein D.
+Mit einem sauberen, scharfen T hätte es Teichmann geheißen. Es war ein D. Ganz ohne Zweifel ein D.
 
 Auf der Straße blieb sie stehen. In der Kastanie vor der Apotheke saß ein Spatz und schimpfte, als gehörte ihm die Stadt. Sie hörte ihm eine Weile zu, länger, als ein Spatz es verdient. Dann holte sie das Telefon aus der Tasche, wählte Martins Nummer und hoffte, dass nicht Martin sich meldete.
 
