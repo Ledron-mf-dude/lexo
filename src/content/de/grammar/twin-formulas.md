@@ -31,7 +31,7 @@ tags: [Zwillingsformel, Art und Weise, klipp und klar, gang und gäbe, Hab und G
 | **gang und gäbe** | звична річ | нейтральний |
 | **fix und fertig** | цілком готовий; виснажений | розмовний |
 | **null und nichtig** | недійсний | право |
-| **samt und sonders** | усі без винятку | книжний |
+| **samt und sonders** | усі без винятку | нейтральний |
 | **nach und nach** | поступово | нейтральний |
 | **ab und zu, hin und wieder** | час від часу | нейтральний |
 
@@ -39,7 +39,7 @@ tags: [Zwillingsformel, Art und Weise, klipp und klar, gang und gäbe, Hab und G
 - *Der Vertrag ist **null und nichtig**.* — Договір не має сили.
 - *Nach dem Umzug war ich **fix und fertig**.* — Після переїзду я був геть без сил.
 
-*Gang und gäbe* пишемо з малої літери й лише після *sein*: перед іменником воно не стоїть.
+*Gang und gäbe* пишемо з малої літери й зазвичай після *sein*: перед іменником воно не стоїть.
 
 ## Mit Fug und Recht, auf Schritt und Tritt: пари з прийменником
 
@@ -100,7 +100,7 @@ tags: [Zwillingsformel, Art und Weise, klipp und klar, gang und gäbe, Hab und G
 ## Пастки перекладу
 
 - «**У такий спосіб**» — *auf **diese** Art und Weise* або просто *auf diese Weise*: прийменник *auf* + Akkusativ, а не *in*.
-- «**Рано чи пізно**» — *über **kurz** oder **lang***; зрозуміле й *früher oder später*. Дослівне «*früh oder spät*» сюди не пасує.
+- «**Рано чи пізно**» — *über **kurz** oder **lang***; те саме каже *früher oder später*, із вищим ступенем обох слів.
 - «**Вряди-годи**» — *ab und zu* або *hin und wieder*: нічого спільного з українськими словами.
 - «**Крок за кроком**» — *Schritt **für** Schritt*: *für*, а не *hinter* чи *nach*.
 - «**Душею й тілом**» — *mit **Leib** und **Seele***: німецькою тіло завжди перше.
@@ -115,8 +115,7 @@ tags: [Zwillingsformel, Art und Weise, klipp und klar, gang und gäbe, Hab und G
 - ✗ *Der Hund folgt ihm auf Tritt und Schritt.* → ✓ *Der Hund folgt ihm auf **Schritt und Tritt**.*
 - ✗ *Im Herbst gibt es Äpfel in Fülle und Hülle.* → ✓ *Im Herbst gibt es Äpfel in **Hülle und Fülle**.*
 - ✗ *Das darf man mit Recht und Fug behaupten.* → ✓ *Das darf man mit **Fug und Recht** behaupten.*
-- ✗ *Über lang oder kurz wird er es merken.* → ✓ *Über **kurz oder lang** wird er es merken.*
 - ✗ *Auf der Art und Weise kommen wir nicht weiter.* → ✓ *Auf **diese** Art und Weise kommen wir nicht weiter.* / *Auf diese Weise kommen wir nicht weiter.*
 - ✗ *Er floh mit seinen ganzen Hab und Gut.* → ✓ *Er floh mit **seinem** ganzen Hab und Gut.*
 - ✗ *Sein ganzes Hab und Gut sind verbrannt.* → ✓ *Sein ganzes Hab und Gut **ist** verbrannt.*
-- ✗ *Wir erklären Ihnen das Programm Schritt bei Schritt.* → ✓ *Wir erklären Ihnen das Programm Schritt **für** Schritt.*
+- ✗ *Wir erklären Ihnen das Programm Schritt bei Schritt.* → ✓ *Wir erklären Ihnen das Programm Schritt **für** Schritt.* / *Wir erklären Ihnen das Programm Schritt um Schritt.*

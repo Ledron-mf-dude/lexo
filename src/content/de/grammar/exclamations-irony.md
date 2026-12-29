@@ -93,7 +93,7 @@ tags: [Ausrufesatz, rhetorische Frage, Ironie, Untertreibung, Übertreibung, was
 - *Er war **nicht eben** höflich.* — Він був, скажімо так, не надто ввічливий. (*nicht eben* — книжніше)
 - *Das Ergebnis **könnte besser sein**.* — Результат поганенький.
 
-Після *nicht gerade* стоїть **позитивна** оцінка (*billig, höflich, ein Genie*). Другого заперечення не треба. Вислови на зразок *nicht unwichtig* — у «Keineswegs, nicht unwichtig, nicht weil: що саме заперечуємо».
+Після *nicht gerade* зазвичай стоїть **позитивна** оцінка (*billig, höflich, ein Genie*). Другого заперечення не треба. Вислови на зразок *nicht unwichtig* — у «Keineswegs, nicht unwichtig, nicht weil: що саме заперечуємо».
 
 **Перебільшення** ніхто не розуміє буквально:
 
@@ -118,17 +118,17 @@ tags: [Ausrufesatz, rhetorische Frage, Ironie, Untertreibung, Übertreibung, was
 - «Хто **б міг подумати**!» — *Wer **hätte** das **gedacht**!*: без *können*, але з *das*.
 - «Ще й **як**!» — *Und **ob**!* (на сумнів) або *Und **wie**!* (про міру).
 - «Невже ти пам'ятаєш!» — ***Dass** du das noch weißt!*: у німецькій вигук починається зі сполучника.
-- «Цілу вічність» — *seit **einer** Ewigkeit*: потрібні *seit* і Dativ, якщо це триває досі.
+- «Чекаю цілу вічність» — *Ich warte seit **einer** Ewigkeit* (Dativ після *seit*) або *Ich warte schon **eine** Ewigkeit* (Akkusativ без прийменника).
 
 ## Типові помилки
 
-- ✗ *Welches ein Glück, dass du da bist!* → ✓ ***Welch** ein Glück, dass du da bist!* / *Was für ein Glück, dass du da bist!*
+- ✗ *Welches ein Glück, dass du da bist!* → ✓ ***Welch** ein Glück, dass du da bist!* / *Welch Glück, dass du da bist!* / *Was für ein Glück, dass du da bist!*
 - ✗ *Wie ein schöner Tag das ist!* → ✓ ***Was für** ein schöner Tag das ist!* / *Welch ein schöner Tag das ist!*
-- ✗ *Was für einen schöner Tag das heute ist!* → ✓ *Was für **ein** schöner Tag das heute ist!*
+- ✗ *Was für einen schöner Tag das heute ist!* → ✓ *Was für **ein** schöner Tag das heute ist!* / *Was für ein schöner Tag ist das heute!*
 - ✗ *Was für ein netten Nachbarn du hast!* → ✓ *Was für **einen** netten Nachbarn du hast!*
 - ✗ *Dass du weißt das noch!* → ✓ *Dass du das noch **weißt**!*
 - ✗ *Wer hätte gedacht das!* → ✓ *Wer hätte das **gedacht**!*
 - ✗ *Wenn das ist kein Erfolg!* → ✓ *Wenn das kein Erfolg **ist**!*
 - ✗ *Das fängt gut ja an!* → ✓ *Das fängt **ja gut** an!*
-- ✗ *Ich habe dich seit eine Ewigkeit nicht gesehen!* → ✓ *Ich habe dich seit **einer** Ewigkeit nicht gesehen!*
+- ✗ *Ich habe dich seit eine Ewigkeit nicht gesehen!* → ✓ *Ich habe dich seit **einer** Ewigkeit nicht gesehen!* / *Ich habe dich eine Ewigkeit nicht gesehen!*
 - ✗ *Dreihundert Euro pro Nacht: Das ist nicht gerade kein billiges Hotel.* → ✓ *Dreihundert Euro pro Nacht: Das ist **nicht gerade ein** billiges Hotel.* / *Dreihundert Euro pro Nacht: Das ist kein billiges Hotel.* / *Dreihundert Euro pro Nacht: Das ist nicht gerade billig.*

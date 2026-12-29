@@ -64,7 +64,7 @@ tags: [Umgangssprache, Dialekt, am Kochen, Verlaufsform, dem Vater sein, haste, 
 
 | Стандарт | Північ | Українською |
 | --- | --- | --- |
-| *das, was* | ***dat, wat*** | те, що |
+| *das, was* | ***dat, wat*** | це, що |
 | *Wasser* | ***Water*** | вода |
 | *Apfel* | ***Appel*** | яблуко |
 | *ich, machen* | ***ik, maken*** | я, робити |
@@ -77,7 +77,7 @@ tags: [Umgangssprache, Dialekt, am Kochen, Verlaufsform, dem Vater sein, haste, 
 
 ## Net, a bissl, -le, -erl, -li: південь і Швейцарія
 
-| Ознака | Де | Стандарт |
+| Ознака | Де передусім | Стандарт |
 | --- | --- | --- |
 | ***net*** | Гессен, Франконія, Швабія | *nicht* |
 | ***ned*** | Баварія, Австрія | *nicht* |

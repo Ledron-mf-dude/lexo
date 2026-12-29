@@ -20,7 +20,7 @@ tags: [Worte, Wörter, Bänke, Banken, Mütter, Muttern, Sträuße, Bänder, Bä
 
 Складні слова йдуть за тим самим змістом: ***Fremdwörter**, **Sprichwörter*** (кожне — окрема одиниця), але ***Dankesworte**, **Grußworte***. Як їх будують — у «Складні слова: Arbeitsplatz, umweltfreundlich, arbeitslos».
 
-Коли йдеться про кілька слів якогось тексту, вжиток хитається.
+Межа не абсолютна: Duden допускає *Worte* зрідка й для окремих слів. Самі, коли рахуєте, кажіть *Wörter*.
 
 ## Bänke чи Banken, Mütter чи Muttern: дві речі з однією назвою
 
@@ -42,11 +42,11 @@ tags: [Worte, Wörter, Bänke, Banken, Mütter, Muttern, Sträuße, Bänder, Bä
 | *der Band* | ***Bände*** | томи: *ein Lexikon in zwölf **Bänden*** |
 | *die Band* | ***Bands*** | музичні гурти (вимова англійська) |
 
-*Bande* в множині — книжне слово, його досить упізнавати. Не плутайте з *die Bande* — «банда». Інші слова з різним родом — у «Das Gerede, der Reichtum, das Gesundheitswesen: словотвір іменників».
+Множину *Bande* досить упізнавати. Не плутайте з *die Bande* — «банда». Інші слова з різним родом — у «Das Gerede, der Reichtum, das Gesundheitswesen: словотвір іменників».
 
 ## Blöcke, Blocks, Räte, Ratschläge
 
-- ***der Block***: про камінь чи бетон — *Blöcke*, про блокноти й міські квартали — зазвичай *Blocks*, хоча трапляється й *Blöcke*.
+- ***der Block***: про камінь чи бетон — лише *Blöcke*; про блокноти й міські квартали правильні обидві форми, *Blöcke* і *Blocks*.
 - ***der Rat***: *Räte* — це **ради або радники** (*die Betriebsräte*). Порада в однині — *ein Rat*, а в множині її замінює ***Ratschläge***: *Sie gab mir gute **Ratschläge**.*
 
 ## Як вибрати

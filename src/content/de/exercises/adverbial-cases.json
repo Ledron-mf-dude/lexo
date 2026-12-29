@@ -137,11 +137,11 @@
       "options": [
         "Den Koffer in der Hand, lief sie zum Zug.",
         "Dem Koffer in der Hand, lief sie zum Zug.",
-        "Den Koffer in der Hand, sie lief zum Zug.",
+        "Mit den Koffer in der Hand lief sie zum Zug.",
         "Des Koffers in der Hand, lief sie zum Zug."
       ],
       "answer": 0,
-      "why": "Група без прийменника стоїть в Akkusativ (*den Koffer*) і займає перше місце, тому далі йде дієслово: *lief sie*. Dativ був би лише після *mit*: *mit dem Koffer*."
+      "why": "Група без прийменника стоїть в Akkusativ: *den Koffer in der Hand*. *Dem Koffer* годиться лише після *mit* (*mit dem Koffer in der Hand*), а *mit den Koffer* змішує дві моделі. Genitiv *des Koffers* у такій групі не вживають."
     },
     {
       "id": "adverbial-cases-12",
@@ -260,7 +260,8 @@
       "answer": [
         "Schweren Herzens verließ sie ihre Heimat",
         "Sie verließ schweren Herzens ihre Heimat",
-        "Sie verließ ihre Heimat schweren Herzens"
+        "Sie verließ ihre Heimat schweren Herzens",
+        "Ihre Heimat verließ sie schweren Herzens"
       ],
       "hint": "З важким серцем вона покинула батьківщину.",
       "why": "*Schweren Herzens* — обставина без прийменника. Якщо вона перша, далі йде дієслово, а потім підмет."

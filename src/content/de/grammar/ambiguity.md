@@ -61,7 +61,9 @@ tags: [Mehrdeutigkeit, zweideutig, Bezug, mehr als er, mehr als ihn, Satzbau, mi
 - *Kaum aufgewacht, **hörte ich** das Telefon.* — прокинувся **я**.
 - *Laut singend, **traf Tom** seine Nachbarin.* — співав **Том**.
 
-Якщо підмет інший, речення каже дурницю: *Kaum aufgewacht, klingelte **das Telefon*** — прокинувся телефон. Те саме з прикметником (*müde vom Lauf*) і з *um … zu*. Виправляйте **підрядним** із власним підметом: *Kaum **war ich** aufgewacht, klingelte das Telefon.* Українське «прокинувшись, задзвонив телефон» — така сама помилка.
+Якщо підмет інший, речення каже дурницю: *Kaum aufgewacht, klingelte **das Telefon*** — прокинувся телефон. Те саме буває з *um … zu*. Виправляйте **підрядним** із власним підметом: *Kaum **war ich** aufgewacht, klingelte das Telefon.* Українське «прокинувшись, задзвонив телефон» — така сама помилка.
+
+Буває й межовий випадок: той, кого стосується група, є в реченні, але в Dativ. *Müde vom Lauf, schmeckte **ihm** das Wasser herrlich* читач зрозуміє, проте з підметом ясніше: *Müde vom Lauf, genoss **er** das Wasser.*
 
 Після *sehen* і *hören* допоможе інфінітив: *Ich hörte **den Hund** laut **bellen**.* — гавкав пес.
 
@@ -95,16 +97,15 @@ tags: [Mehrdeutigkeit, zweideutig, Bezug, mehr als er, mehr als ihn, Satzbau, mi
 - «**Дочку** любить мати» — українське закінчення все показує, а *Die Tochter liebt die Mutter* зрозуміють навпаки. Пишіть *Die Mutter liebt ihre Tochter*.
 - «Анна зустріла Лею та **свого** брата» — німецькою «свого» немає: *Anna traf Lea und **ihren** Bruder* двозначне. Для брата Леї — ***deren** Bruder*, для Анниного — *Anna traf **ihren Bruder** und Lea*.
 - «Я бачив книжку, **що стояла** на полиці» — *das Buch, **das** im Regal **stand***: дієприкметник на початку пристав би до *ich*.
-- «**Щоб** білизна швидше висохла, я повісив її» — ***damit** sie … trocknet*: з *um … zu* сохли б ви.
+- «**Щоб** квіти не зів'яли, я їх поливаю» — ***damit** sie nicht verwelken*: з *um … zu* в'янули б ви.
 
 ## Типові помилки
 
 - ✗ *Im Regal stehend, sah ich das Buch.* → ✓ *Ich sah das Buch **im Regal stehen**.* / *Ich sah das Buch, das im Regal stand.*
 - ✗ *Kaum aufgewacht, klingelte das Telefon.* → ✓ *Kaum **war ich** aufgewacht, klingelte das Telefon.* / *Kaum aufgewacht, hörte ich das Telefon klingeln.* / *Kaum war ich aufgewacht, da klingelte das Telefon.*
-- ✗ *Müde vom Lauf, schmeckte ihm das Wasser herrlich.* → ✓ *Weil **er** müde vom Lauf war, schmeckte ihm das Wasser herrlich.* / *Da er müde vom Lauf war, schmeckte ihm das Wasser herrlich.* / *Müde vom Lauf, genoss er das Wasser.*
 - ✗ *Laut bellend, hörte ich den Hund.* → ✓ *Ich hörte den Hund **laut bellen**.* / *Ich hörte den laut bellenden Hund.* / *Ich hörte, wie der Hund laut bellte.*
-- ✗ *Ich helfe dir lieber als er, denn er ist unfreundlich zu mir.* → ✓ *Ich helfe dir lieber als **ihm**, denn er ist unfreundlich zu mir.*
+- ✗ *Ich helfe dir lieber als er, denn ihm helfe ich nur ungern.* → ✓ *Ich helfe dir lieber als **ihm**, denn ihm helfe ich nur ungern.*
 - ✗ *Dich kenne ich besser als er, ihn habe ich nur einmal gesehen.* → ✓ *Dich kenne ich besser als **ihn**, ihn habe ich nur einmal gesehen.*
 - ✗ *Sie vertraut mir mehr als ihren Bruder, denn er lügt oft.* → ✓ *Sie vertraut mir mehr als **ihrem** Bruder, denn er lügt oft.*
 - ✗ *Lea ist viel fleißiger als ihren Bruder.* → ✓ *Lea ist viel fleißiger als **ihr** Bruder.*
-- ✗ *Um schneller zu trocknen, hänge ich die Wäsche auf den Balkon.* → ✓ ***Damit sie** schneller **trocknet**, hänge ich die Wäsche auf den Balkon.* / *Ich hänge die Wäsche auf den Balkon, damit sie schneller trocknet.* / *Damit die Wäsche schneller trocknet, hänge ich sie auf den Balkon.*
+- ✗ *Um nicht zu verwelken, gieße ich die Blumen jeden Abend.* → ✓ ***Damit sie** nicht **verwelken**, gieße ich die Blumen jeden Abend.* / *Damit die Blumen nicht verwelken, gieße ich sie jeden Abend.* / *Ich gieße die Blumen jeden Abend, damit sie nicht verwelken.*

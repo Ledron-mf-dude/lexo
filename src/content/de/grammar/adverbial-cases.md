@@ -135,4 +135,4 @@ tags: [adverbialer Genitiv, absoluter Akkusativ, eines Tages, eines Nachts, schw
 - ✗ *Meinem Wissens ist das Archiv heute geschlossen.* → ✓ ***Meines** Wissens ist das Archiv heute geschlossen.*
 - ✗ *Er behauptet allem Ernstes, das sei normal.* → ✓ *Er behauptet **allen** Ernstes, das sei normal.*
 - ✗ *Die beiden Kollegen sind gleiches Alters.* → ✓ *Die beiden Kollegen sind **gleichen** Alters.* / *Die beiden Kollegen sind **gleich alt**.*
-- ✗ *Den Hut in der Hand, er betrat das Zimmer.* → ✓ *Den Hut in der Hand, **betrat er** das Zimmer.* / ***Mit dem Hut** in der Hand **betrat er** das Zimmer.*
+- ✗ *Mit dem Hut in der Hand er betrat das Zimmer.* → ✓ *Mit dem Hut in der Hand **betrat er** das Zimmer.* / ***Den Hut** in der Hand, **betrat er** das Zimmer.* / *Er betrat das Zimmer mit dem Hut in der Hand.*

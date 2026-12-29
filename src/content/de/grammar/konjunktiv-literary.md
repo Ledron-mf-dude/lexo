@@ -23,7 +23,7 @@ tags: [Konjunktiv, hülfe, stürbe, würfe, begönne, auf dass, als sei, als hab
 
 **Як знайти інфінітив.** Бачите невідоме *-ü-* або *-ö-* між приголосними — залиште приголосні й підставте *e* або *i*: *st-**ü**-rb-e* → *sterben*, *w-**ü**-rf-e* → *werfen*, *beg-**ö**-nn-e* → *beginnen*. Те саме ви щодня робите з *würde*: це Konjunktiv II від *werden*.
 
-**Закінчення без *-t-*.** Це сильні дієслова, тож *er hülfe, er stürbe*, а не *hülfte, stürbte*. Закінчення *-te* мають лише слабкі: *er machte*.
+**Закінчення без *-t-*.** Це сильні дієслова, тож *er hülfe, er stürbe*, а не *hülfte, stürbte*. Закінчення *-te* мають слабкі (*er machte*) і мішані (*er brächte*).
 
 **Лише впізнавайте** *hülfe, stürbe, würfe, verdürbe, begönne*. Самі пишіть *würde helfen, würde sterben*. Виняток — *stünde*: це жива форма статті й есе.
 
@@ -116,8 +116,8 @@ tags: [Konjunktiv, hülfe, stürbe, würfe, begönne, auf dass, als sei, als hab
 - ✗ *Er lag im Bett, als er sei krank.* → ✓ *Er lag im Bett, als **sei er** krank.* / *Er lag im Bett, als **wäre er** krank.* / *Er lag im Bett, als ob er krank **sei**.* / *Er lag im Bett, als ob er krank **wäre**.*
 - ✗ *Sie lächelte, als ob sei nichts geschehen.* → ✓ *Sie lächelte, als **sei** nichts geschehen.* / *Sie lächelte, als ob nichts geschehen **sei**.* / *Sie lächelte, als wäre nichts geschehen.* / *Sie lächelte, als ob nichts geschehen wäre.*
 - ✗ *Er tat, als habe er den Brief nie lesen.* → ✓ *Er tat, als habe er den Brief nie **gelesen**.* / *Er tat, als hätte er den Brief nie gelesen.*
-- ✗ *Sie wartete am Tor, auf dass er kehre zurück.* → ✓ *Sie wartete am Tor, auf dass er **zurückkehre**.* / *Sie wartete am Tor, damit er zurückkehrt.*
-- ✗ *Er schloss leise die Tür, auf das niemand erwache.* → ✓ *Er schloss leise die Tür, auf **dass** niemand erwache.* / *Er schloss leise die Tür, damit niemand erwacht.*
+- ✗ *Sie wartete am Tor, auf dass er kehre zurück.* → ✓ *Sie wartete am Tor, auf dass er **zurückkehre**.* / *Sie wartete am Tor, auf dass er zurückkehrt.* / *Sie wartete am Tor, damit er zurückkehrt.* / *Sie wartete am Tor, damit er zurückkehre.*
+- ✗ *Er schloss leise die Tür, auf das niemand erwache.* → ✓ *Er schloss leise die Tür, auf **dass** niemand erwache.* / *Er schloss leise die Tür, auf dass niemand erwacht.* / *Er schloss leise die Tür, damit niemand erwacht.*
 - ✗ *Gott ist Dank, du bist wieder gesund!* → ✓ *Gott **sei** Dank, du bist wieder gesund!*
 - ✗ *Hoch die Gläser, lang leben das Brautpaar!* → ✓ *Hoch die Gläser, lang **lebe** das Brautpaar!*
-- ✗ *Sie fragte sich, ob würde er schreiben.* → ✓ *Sie fragte sich, ob er schreiben **würde**.* / *Sie fragte sich, ob er **schreibe**.* / *Sie fragte sich, ob er schreibt.*
+- ✗ *Sie fragte sich, ob würde er schreiben.* → ✓ *Sie fragte sich, ob er schreiben **würde**.* / *Sie fragte sich, ob er **schreibe**.* / *Sie fragte sich, ob er schreibt.* / *Sie fragte sich, ob er schreiben wird.*

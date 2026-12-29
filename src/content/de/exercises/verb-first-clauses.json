@@ -6,12 +6,12 @@
       "q": "Geht die Ware beim Transport verloren, ___ das Geld zurück.",
       "options": [
         "erhält der Käufer",
-        "der Käufer erhält",
+        "so der Käufer erhält",
         "dass der Käufer erhält",
         "der Käufer erhalten"
       ],
       "answer": 0,
-      "why": "Дієслово на початку замінює *wenn*, тож друга частина теж починається з дієслова: *erhält der Käufer*. *Der Käufer erhält* — український порядок, після умови він неправильний."
+      "why": "Дієслово на початку замінює *wenn*, тож друга частина теж починається з дієслова: *erhält der Käufer*. Перед ним може стояти *so*, але й тоді дієслово йде раніше за підмет: *so erhält der Käufer*. *Dass* зробило б із головного речення підрядне."
     },
     {
       "id": "verb-first-clauses-2",
@@ -195,7 +195,7 @@
       "answer": [
         "doch"
       ],
-      "hint": "(слово, що робить це причиною: «адже»)",
+      "hint": "(d…; слово, що робить це причиною: «адже»)",
       "why": "Причина з дієсловом на початку неможлива без *doch*: *hatte es doch … geregnet* — «адже цілу ніч ішов дощ»."
     },
     {

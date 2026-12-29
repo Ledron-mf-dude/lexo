@@ -45,12 +45,12 @@
       "q": "Zeit habe ich heute leider ___.",
       "options": [
         "keine",
-        "kein",
+        "keins",
         "keinen",
         "keiner"
       ],
       "answer": 0,
-      "why": "Іменник стоїть окремо, тому слово, що лишилося, має закінчення самостійного займенника: *die Zeit* в Akkusativ → *keine*. *Keinen* — для чоловічого роду (*Hunger … keinen*)."
+      "why": "Іменник стоїть окремо, тому слово, що лишилося, має закінчення самостійного займенника: *die Zeit* в Akkusativ → *keine*. *Keins* — для середнього роду (*Geld … keins*), *keinen* — для чоловічого (*Hunger … keinen*)."
     },
     {
       "id": "vorfeld-advanced-5",
@@ -84,11 +84,12 @@
       "q": "Kochen ___ er gern, aber abwaschen nie.",
       "options": [
         "tut",
-        "hat",
+        "tun",
+        "getan",
         "ist"
       ],
       "answer": 0,
-      "why": "Допоміжного дієслова в *Er kocht gern* немає, тож друге місце після інфінітива займає *tun*. *Hat* потребувало б Partizip II, а *ist* з інфінітивом *kochen* і *gern* нічого не означає."
+      "why": "Допоміжного дієслова в *Er kocht gern* немає, тож друге місце після інфінітива займає *tun*, узгоджене з *er*: *tut*. *Tun* — форма множини або інфінітив, *getan* — Partizip II, а *ist* інфінітива *kochen* не приєднує."
     },
     {
       "id": "vorfeld-advanced-8",
@@ -163,7 +164,7 @@
         "Sich",
         "Ihm",
         "Er",
-        "Seiner"
+        "Sein"
       ],
       "answer": 0,
       "why": "*Schonen* + Akkusativ: він не щадив себе — *sich*. З *selbst* воно наголошене й тому може стати на початок. *Er* уже є підметом, а *ihm* — Dativ."
@@ -318,7 +319,8 @@
       ],
       "answer": [
         "Was das Geld betrifft, finden wir bestimmt eine Lösung",
-        "Was das Geld betrifft, wir finden bestimmt eine Lösung"
+        "Was das Geld betrifft, wir finden bestimmt eine Lösung",
+        "Wir finden bestimmt eine Lösung, was das Geld betrifft"
       ],
       "hint": "Щодо грошей, то ми неодмінно знайдемо вихід.",
       "why": "Рамка *Was … betrifft* називає тему. Далі зазвичай одразу дієслово; після паузи можливий і звичайний порядок."

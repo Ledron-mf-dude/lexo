@@ -14,7 +14,7 @@ tags: [Aktionsart, an-, ein-, auf-, aus-, ab-, durch-, nach-, vor-, herum-, пр
 
 - *ein Buch **anlesen*** — прочитати початок;
 - *das Fleisch kurz **anbraten*** — злегка обсмажити;
-- *eine Lösung **andenken*** — почати обдумувати. Слово живе переважно в робочих розмовах, у тексті краще *erste Überlegungen anstellen*.
+- *eine Lösung **andenken*** — почати обдумувати. Найчастіше його чути, коли йдеться про плани й проєкти; у ретельному тексті можна написати *erste Überlegungen anstellen*.
 
 ***Ein-*** зі *sich* показує поступове входження: людина звикає до справи й дедалі краще в ній орієнтується. Куди входимо — ***in* + Akkusativ**:
 

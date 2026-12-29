@@ -46,13 +46,13 @@ tags: [Rechtssprache, Vertrag, haften für, es sei denn, unbeschadet, vorbehaltl
 
 Різниця *sofern* і *soweit* має ціну. ***Soweit** der Schaden versichert ist, haftet der Mieter nicht*: якщо страховка покриває половину, другу половину платить орендар.
 
-***Grundsätzlich*** у побуті часто означає «принципово, завжди». У праві — навпаки: це правило, з якого **є винятки**. Побачили *grundsätzlich* — шукайте далі *jedoch, ausgenommen* або *es sei denn*. Як цей вислів поводиться в розмові, — у «Sofern, vorausgesetzt, es sei denn, je nachdem: умови».
+***Grundsätzlich*** у побуті часто означає «принципово, завжди». У праві — навпаки: це правило, з якого **є винятки**. Побачили *grundsätzlich* — шукайте далі *jedoch, ausgenommen* або *es sei denn*. Як *es sei denn* поводиться в розмові, — у «Sofern, vorausgesetzt, es sei denn, je nachdem: умови».
 
 ## Gilt als, im Sinne des Vertrages, insbesondere: визначення
 
 Договір сам пояснює свої слова:
 
-- ***Als** Werktag im Sinne dieses Vertrages **gilt** jeder Tag von Montag bis Freitag.* — У цьому договорі субота не робочий день, хоч би що ви думали.
+- ***Als** Werktag im Sinne dieses Vertrages **gilt** jeder Tag von Montag bis Freitag.* — У цьому договорі субота не робочий день.
 - *Mängel sind **insbesondere** Risse, Feuchtigkeit und Schimmel.* — *Insbesondere* («зокрема») відкриває список **прикладів**: можливі й інші вади. Повний перелік позначило б *ausschließlich* або *nur*.
 
 ***Gilt als*** буває й **фікцією**: текст домовляється вважати щось фактом, навіть якщо насправді цього не було. *Widerspricht der Käufer nicht binnen zwei Wochen, **gilt** die Ware **als** genehmigt.* — Покупець мовчав, але вважається, що товар він прийняв. Після *als* іменник стоїть у Nominativ, як і підмет: *Die Quittung gilt als **der** einzige Nachweis.*
@@ -118,7 +118,7 @@ tags: [Rechtssprache, Vertrag, haften für, es sei denn, unbeschadet, vorbehaltl
 
 ## Пастки перекладу
 
-- «Відповідати **за** шкоду» — ***für** den Schaden haften*. Дієслово *antworten* тут неможливе.
+- «Відповідати **за** шкоду» — ***für** den Schaden haften*.
 - «Зобов'язатися **до** сплати» — *sich **zur** Zahlung verpflichten*, а не *für die Zahlung*.
 - «Розірвати договір» — *den Vertrag **kündigen***: без прийменника.
 
@@ -131,6 +131,6 @@ tags: [Rechtssprache, Vertrag, haften für, es sei denn, unbeschadet, vorbehaltl
 - ✗ *Kommt der Käufer in Verzug, der Verkäufer kann Zinsen verlangen.* → ✓ *Kommt der Käufer in Verzug, **kann der Verkäufer** Zinsen verlangen.* / *Kommt der Käufer in Verzug, **so kann der Verkäufer** Zinsen verlangen.*
 - ✗ *Unbeschadet den Rechten des Käufers endet der Vertrag im Juni.* → ✓ *Unbeschadet **der Rechte** des Käufers endet der Vertrag im Juni.*
 - ✗ *Vorbehaltlich dem Beschluss der Versammlung beginnt der Bau im Mai.* → ✓ *Vorbehaltlich **des Beschlusses** der Versammlung beginnt der Bau im Mai.*
-- ✗ *Der Mieter hat Anspruch für eine Kopie des Vertrags.* → ✓ *Der Mieter hat Anspruch **auf** eine Kopie des Vertrags.*
+- ✗ *Der Mieter hat Anspruch für eine Kopie des Vertrags.* → ✓ *Der Mieter hat Anspruch **auf** eine Kopie des Vertrags.* / *Der Mieter hat einen Anspruch auf eine Kopie des Vertrags.*
 - ✗ *Diese Klausel befreit den Mieter aus der Zahlung.* → ✓ *Diese Klausel befreit den Mieter **von** der Zahlung.*
 - ✗ *Als Mangel gilt jeden Fehler, der den Gebrauch einschränkt.* → ✓ *Als Mangel gilt **jeder** Fehler, der den Gebrauch einschränkt.*

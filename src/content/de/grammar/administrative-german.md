@@ -116,7 +116,7 @@ tags: [Amtsdeutsch, Behörde, Bescheid, ist einzureichen, hat zu erfolgen, unter
 - ✗ *Die Kopien sind bis Freitag zu einreichen.* → ✓ *Die Kopien sind bis Freitag **einzureichen**.*
 - ✗ *Die Zahlung hat innerhalb von 14 Tagen zu erfolgt.* → ✓ *Die Zahlung hat innerhalb von 14 Tagen **zu erfolgen**.* / *Die Zahlung **muss** innerhalb von 14 Tagen **erfolgen**.*
 - ✗ *Die Anmeldung muss schriftlich zu erfolgen.* → ✓ *Die Anmeldung muss schriftlich **erfolgen**.* / *Die Anmeldung **hat** schriftlich zu erfolgen.*
-- ✗ *Gemäß des Vertrags endet die Frist am Freitag.* → ✓ *Gemäß **dem Vertrag** endet die Frist am Freitag.* / *Gemäß Vertrag endet die Frist am Freitag.* / ***Laut** Vertrag endet die Frist am Freitag.*
+- ✗ *Gemäß des Vertrags endet die Frist am Freitag.* (формальне, рідко: Genitiv словники допускають, але звичний Dativ) → ✓ *Gemäß **dem Vertrag** endet die Frist am Freitag.* / *Gemäß Vertrag endet die Frist am Freitag.* / ***Laut** Vertrag endet die Frist am Freitag.*
 - ✗ *Bitte antworten Sie unter Angabe die Kundennummer.* → ✓ *Bitte antworten Sie unter Angabe **der** Kundennummer.* / *Bitte antworten Sie unter Angabe **Ihrer** Kundennummer.*
 - ✗ *Gegen dem Bescheid können Sie Widerspruch einlegen.* → ✓ *Gegen **den** Bescheid können Sie Widerspruch einlegen.*
 - ✗ *Die fristgerecht eingereichte Unterlagen werden bis Mai geprüft.* → ✓ *Die fristgerecht **eingereichten** Unterlagen werden bis Mai geprüft.*

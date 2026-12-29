@@ -108,17 +108,16 @@ tags: [Modalpartikel, Abtönungspartikel, doch mal, denn eigentlich, nun mal, ha
 - «**Ну сядь же** до нас!» — *Setz dich **doch mal** zu uns!*: українські слова розкидані, німецькі стоять поруч.
 - «Так **уже** є» — *Das ist **nun mal** so*, а не *schon*.
 - «Він **таки** мав рацію» — *Er hatte **eben doch** recht*: наголошене *doch*.
-- «**А** скільки це коштує?» — *Was kostet das **denn eigentlich**?*: *aber* чи *und* на початку не передає цього «а».
+- «**А** скільки це коштує?» — *Was kostet das **denn eigentlich**?*: це «а» показує цікавість, а не протиставлення, тому *aber* тут не підходить.
 - Перекладаючи українською, не шукайте слова для кожної частки. *Komm doch mal her!* — просто «Ходи-но сюди!», а іноді досить порядку слів чи інтонації.
 
 ## Типові помилки
 
-- ✗ *Setz dich mal doch zu uns!* → ✓ *Setz dich **doch mal** zu uns!*
-- ✗ *Daran ist mal nun nichts zu ändern.* → ✓ *Daran ist **nun mal** nichts zu ändern.* / *Daran ist nun einmal nichts zu ändern.*
+- ✗ *Nun mal sind gute Handwerker teuer.* → ✓ *Gute Handwerker sind **nun mal** teuer.* / *Gute Handwerker sind nun einmal teuer.*
 - ✗ *Das nun mal ist so.* → ✓ *Das ist **nun mal** so.* / *So ist das nun mal.*
 - ✗ *Kommst du ja heute mit?* → ✓ *Kommst du **denn** heute mit?* / *Kommst du heute mit?* / *Kommst du heute denn mit?* / *Kommst du eigentlich heute mit?*
 - ✗ *Doch mal probier die Suppe!* → ✓ *Probier **doch mal** die Suppe!* / *Probier die Suppe doch mal!*
-- ✗ *Wie alt ist sie eigentlich denn?* → ✓ *Wie alt ist sie **denn eigentlich**?*
+- ✗ *Ich habe ja wohl es dir oft genug gesagt.* → ✓ *Ich habe **es dir ja wohl** oft genug gesagt.*
 - ✗ *Wenn er käme doch bloß!* → ✓ *Wenn er **doch bloß** käme!* / *Käme er doch bloß!*
 - ✗ *Mach auf doch mal das Fenster!* → ✓ *Mach **doch mal** das Fenster **auf**!* / *Mach das Fenster doch mal auf!* / *Mach doch das Fenster mal auf!*
 - ✗ *Das ist ja ein wohl Witz!* → ✓ *Das ist **ja wohl** ein Witz!*

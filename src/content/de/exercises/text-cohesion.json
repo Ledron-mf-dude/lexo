@@ -150,11 +150,11 @@
       "options": [
         "Darauf beruht die Entscheidung, das Fest abzusagen.",
         "Auf es beruht die Entscheidung, das Fest abzusagen.",
-        "Auf dem beruht die Entscheidung, das Fest abzusagen.",
+        "Daran beruht die Entscheidung, das Fest abzusagen.",
         "Darauf die Entscheidung beruht, das Fest abzusagen."
       ],
       "answer": 0,
-      "why": "На ціле попереднє речення разом із прийменником вказує da-слово: *auf* → *darauf*, далі одразу дієслово. *Auf es* і *auf dem* про думку не кажуть, а в *Darauf die Entscheidung beruht* дієслово стоїть не на другому місці."
+      "why": "На ціле попереднє речення разом із прийменником вказує da-слово: *auf* → *darauf*, далі одразу дієслово. *Auf es* про думку не кажуть, *daran* має не той прийменник (*beruhen auf*), а в *Darauf die Entscheidung beruht* дієслово стоїть не на другому місці."
     },
     {
       "id": "text-cohesion-13",
@@ -319,10 +319,11 @@
         "hat"
       ],
       "answer": [
-        "Damit ist noch nicht gesagt, dass er recht hat"
+        "Damit ist noch nicht gesagt, dass er recht hat",
+        "Dass er recht hat, ist damit noch nicht gesagt"
       ],
       "hint": "Це ще не означає, що він має рацію.",
-      "why": "Після *damit* одразу *ist*, Partizip *gesagt* закриває головне речення, а в частині з *dass* дієслово *hat* стоїть у кінці."
+      "why": "Після *damit* одразу *ist*, Partizip *gesagt* закриває головне речення, а в частині з *dass* дієслово *hat* стоїть у кінці. Ця частина може стояти й попереду."
     },
     {
       "id": "text-cohesion-26",

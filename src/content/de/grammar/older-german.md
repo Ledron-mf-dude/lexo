@@ -39,7 +39,7 @@ tags: [Dativ-e, ward, denn je, älteres Deutsch, des Vaters Haus, zu Hause, im G
 | *im Grunde (genommen)* | по суті |
 | *im Laufe* + Genitiv | протягом |
 | *in diesem Sinne* | у цьому розумінні, з такою думкою |
-| *zugrunde liegen* + Dativ | лежати в основі чогось |
+| *zugrunde liegen* + Dativ (також *zu Grunde*) | лежати в основі чогось |
 
 *Auf dem Lande* і *im Hause* ще трапляються в урочистому тоні чи в офіційній назві: **вживайте обережно**, нейтрально — *auf dem Land, im Haus*.
 
@@ -86,7 +86,7 @@ tags: [Dativ-e, ward, denn je, älteres Deutsch, des Vaters Haus, zu Hause, im G
 | ***ob*** + Genitiv | через, з приводу | *Er lachte ob dieser Bitte.* |
 | ***welcher*** | який (= *der*) | *der Mann, welcher schwieg* |
 | ***gen*** + Akkusativ | до, у бік | *gen Norden* |
-| ***weiland*** | колись, покійний | *der weiland König* |
+| ***weiland*** | колись, покійний | *Hier stand weiland ein Schloss.* |
 
 *So Gott will* («дасть Бог») кажуть і нині. *Ob* + Genitiv є в сучасних есеях, часто з іронією. Решту лише впізнавайте.
 
@@ -135,6 +135,6 @@ tags: [Dativ-e, ward, denn je, älteres Deutsch, des Vaters Haus, zu Hause, im G
 - ✗ *Der Druck ist heute größer denn als je.* → ✓ *Der Druck ist heute größer **denn je**.* / *Der Druck ist heute größer als je.* / *Der Druck ist heute größer als je zuvor.*
 - ✗ *Im Winter warden die Kinder krank.* → ✓ *Im Winter **wurden** die Kinder krank.*
 - ✗ *Der Gast ward in der Nacht krank geworden.* → ✓ *Der Gast **ward** in der Nacht krank.* / *Der Gast wurde in der Nacht krank.* / *Der Gast **war** in der Nacht krank geworden.* / *Der Gast ist in der Nacht krank geworden.*
-- ✗ *Im Laufe den Tag wird es wärmer.* → ✓ *Im Laufe **des Tages** wird es wärmer.*
+- ✗ *Im Laufe den Tag wird es wärmer.* → ✓ *Im Laufe **des Tages** wird es wärmer.* / *Im Lauf des Tages wird es wärmer.*
 - ✗ *Im Grunden hast du ja recht.* → ✓ *Im **Grunde** hast du ja recht.*
-- ✗ *Dem Streit liegt ein Missverständnis zugrund.* → ✓ *Dem Streit liegt ein Missverständnis **zugrunde**.*
+- ✗ *Den Streit liegt ein Missverständnis zugrunde.* → ✓ ***Dem** Streit liegt ein Missverständnis zugrunde.* / *Dem Streit liegt ein Missverständnis zu Grunde.*

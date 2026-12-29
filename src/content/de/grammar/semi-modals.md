@@ -138,6 +138,6 @@ tags: [pflegen, drohen, versprechen, scheinen, vermögen, wissen zu, verstehen z
 - ✗ *Die Verhandlungen droht zu scheitern.* → ✓ *Die Verhandlungen **drohen** zu scheitern.*
 - ✗ *Niemand vermögt diese Frage zu beantworten.* → ✓ *Niemand **vermag** diese Frage zu beantworten.* / *Niemand **kann** diese Frage beantworten.*
 - ✗ *Sie vermochte ihn nicht überzeugen.* → ✓ *Sie vermochte ihn nicht **zu** überzeugen.* / *Sie **konnte** ihn nicht überzeugen.*
-- ✗ *Er weiß, wie sich zu benehmen.* → ✓ *Er weiß **sich zu benehmen**.* / *Er weiß, wie **man sich benimmt**.* / *Er weiß, wie **er sich zu benehmen hat**.*
+- ✗ *Er weiß, wie sich zu benehmen.* → ✓ *Er weiß **sich zu benehmen**.* / *Er weiß, wie **man sich benimmt**.* / *Er weiß, wie **er sich zu benehmen hat**.* / *Er weiß, wie **er sich benehmen soll**.*
 - ✗ *Sie weiß mit schwierigen Kunden umgehen.* → ✓ *Sie weiß mit schwierigen Kunden **umzugehen**.* / *Sie **kann** mit schwierigen Kunden umgehen.*
 - ✗ *Wir sind leise, da das Kind scheint zu schlafen.* → ✓ *Wir sind leise, da das Kind **zu schlafen scheint**.*

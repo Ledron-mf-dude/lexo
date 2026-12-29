@@ -84,12 +84,12 @@
       "q": "In dieser Stadt lebt ___ gut.",
       "options": [
         "es sich",
-        "sich",
+        "man sich",
         "sich es",
         "es man"
       ],
       "answer": 0,
-      "why": "Оцінка місця потребує обох слів у сталому порядку: *es*, потім *sich*. Українською досить «-ся» («живеться»), тому *es* легко загубити."
+      "why": "Оцінка місця потребує обох слів у сталому порядку: *es*, потім *sich*. Українською досить «-ся» («живеться»), тому *es* легко загубити. Із *man* речення обходиться без *es* і *sich*: *In dieser Stadt lebt man gut*."
     },
     {
       "id": "resultatives-8",
@@ -163,11 +163,11 @@
       "options": [
         "In diesen Schuhen läuft es sich bequem.",
         "In diesen Schuhen läuft sich es bequem.",
-        "In diesen Schuhen läuft sich bequem.",
+        "In diesen Schuhen läuft es bequem sich.",
         "Diese Schuhe läuft es sich bequem."
       ],
       "answer": 0,
-      "why": "Умова (*in diesen Schuhen*) + дієслово + *es* + *sich* + прислівник. *Es* не можна ні пропустити, ні поставити після *sich*."
+      "why": "Умова (*in diesen Schuhen*) + дієслово + *es* + *sich* + прислівник. *Es* стоїть перед *sich*, а прислівник — після обох; *diese Schuhe* без *in* не може бути умовою."
     },
     {
       "id": "resultatives-14",
@@ -314,10 +314,11 @@
       "answer": [
         "In diesen Schuhen läuft es sich sehr bequem",
         "Es läuft sich in diesen Schuhen sehr bequem",
-        "Es läuft sich sehr bequem in diesen Schuhen"
+        "Es läuft sich sehr bequem in diesen Schuhen",
+        "Sehr bequem läuft es sich in diesen Schuhen"
       ],
       "hint": "У цьому взутті дуже зручно ходити.",
-      "why": "Якщо на початку умова, порядок *läuft es sich*; якщо починає *es*, *sich* іде одразу після дієслова."
+      "why": "Якщо на початку умова чи прислівник, порядок *läuft es sich*; якщо починає *es*, *sich* іде одразу після дієслова."
     }
   ]
 }

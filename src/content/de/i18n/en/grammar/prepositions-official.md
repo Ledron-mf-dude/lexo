@@ -110,7 +110,7 @@ How to untangle a letter with three such words in one sentence is shown in [“A
 
 ## Common mistakes
 
-- ✗ *Entgegen der Erwartungen der Fachleute ist der Umsatz gestiegen.* → ✓ *Entgegen **den** Erwartungen der Fachleute ist der Umsatz gestiegen.*
+- ✗ *Entgegen der Erwartungen der Fachleute ist der Umsatz gestiegen.* (formal, rare: in the plural dictionaries also allow the genitive) → ✓ *Entgegen **den** Erwartungen der Fachleute ist der Umsatz gestiegen.*
 - ✗ *Zwecks die Kosten zu senken, schließt die Firma zwei Büros.* → ✓ ***Um** die Kosten zu senken, schließt die Firma zwei Büros.* / *Zwecks **Senkung der Kosten** schließt die Firma zwei Büros.* / ***Zur** Senkung der Kosten schließt die Firma zwei Büros.*
 - ✗ *Das Konzert fand zugunsten für kranke Kinder statt.* → ✓ *Das Konzert fand zugunsten **kranker** Kinder statt.* / *Das Konzert fand zugunsten **von** kranken Kindern statt.* / *Das Konzert fand für kranke Kinder statt.*
 - ✗ *In Bezug auf dem Vertrag habe ich noch eine Frage.* → ✓ *In Bezug auf **den** Vertrag habe ich noch eine Frage.*

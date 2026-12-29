@@ -16,7 +16,7 @@ tags: [gehoben, obliegen, gebühren, innewohnen, widerfahren, zuteilwerden, beip
 | **gebühren** | *zustehen, verdienen* | ***Den Helfern gebührt** Respekt.* — Помічники заслуговують на повагу. |
 | **innewohnen** | *enthalten, in etwas stecken* | ***Dem Plan wohnt** ein Risiko **inne**.* — У плані криється ризик. |
 
-- *Obliegen* сьогодні зазвичай не розділяють: *obliegt, oblag, hat oblegen*. Воно звучить і в промові, і в статуті організації.
+- *Obliegen* сьогодні не розділяють: *obliegt, oblag, hat oblegen* (трапляється й *ist oblegen*); *liegt ob* — застаріле. Воно звучить і в промові, і в статуті організації.
 - *Gebühren* — звичайне слабке дієслово: *gebührte, hat gebührt*.
 - *Innewohnen* відокремлюване: *wohnt … inne, wohnte … inne*.
 
@@ -77,7 +77,7 @@ tags: [gehoben, obliegen, gebühren, innewohnen, widerfahren, zuteilwerden, beip
 
 Окрема драбина — «отримувати»: *kriegen* (розмовне) — *bekommen* (нейтральне) — *erhalten* (письмове) — *empfangen* (урочисте або про гостей і сигнал). *Einen Brief* можна *kriegen, bekommen, erhalten*, а от *empfangen* пасує до гостей, нагороди чи радіохвиль.
 
-Про себе високий стиль звучить пихато. *Ihre Gattin* — ввічливо, ***meine Gattin*** — ніби ви виголошуєте промову про власний шлюб; кажіть *meine Frau*. Так само *Wir speisen heute zu Hause* викличе усмішку.
+Про себе високий стиль звучить пихато. *Ihre Gattin* — ввічливо, ***meine Gattin*** — ніби ви виголошуєте промову про власний шлюб; кажіть *meine Frau*. (В Австрії *Gattin* вживають і про власну дружину.) Так само *Wir speisen heute zu Hause* викличе усмішку.
 
 ## Урочисто чи смішно: що вживати
 

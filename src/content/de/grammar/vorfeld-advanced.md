@@ -112,10 +112,10 @@ tags: [Vorfeld, Topikalisierung, gelesen habe ich, Geld hat er keins, Partizip i
 - ✗ *Zugeben er will den Fehler nicht.* → ✓ *Zugeben **will er** den Fehler nicht.* / *Er will den Fehler nicht zugeben.* / *Den Fehler will er nicht zugeben.*
 - ✗ *Singen er tut gern.* → ✓ *Singen **tut er** gern.* / *Er singt gern.*
 - ✗ *Schön das ist nicht.* → ✓ *Schön **ist das** nicht.* / *Das ist nicht schön.*
-- ✗ *Zeit habe ich heute leider kein.* → ✓ *Zeit habe ich heute leider **keine**.* / *Ich habe heute leider keine Zeit.* / *Heute habe ich leider keine Zeit.*
+- ✗ *Zeit habe ich heute leider keins.* → ✓ *Zeit habe ich heute leider **keine**.* / *Ich habe heute leider keine Zeit.* / *Heute habe ich leider keine Zeit.*
 - ✗ *Es weiß ich leider nicht.* → ✓ ***Das** weiß ich leider nicht.* / *Ich weiß es leider nicht.*
 - ✗ *An ruft er mich jeden Tag.* → ✓ *Er ruft mich jeden Tag **an**.* / *Jeden Tag ruft er mich **an**.*
 - ✗ *Ein kauft er immer samstags.* → ✓ *Er kauft immer samstags **ein**.* / *Samstags kauft er immer ein.*
 - ✗ *Sich hat er im Datum geirrt.* → ✓ *Er hat **sich** im Datum geirrt.* / *Im Datum hat er sich geirrt.* / *Geirrt hat er sich im Datum.*
-- ✗ *Was mir betrifft, bin ich einverstanden.* → ✓ *Was **mich** betrifft, bin ich einverstanden.*
+- ✗ *Was mir betrifft, bin ich einverstanden.* → ✓ *Was **mich** betrifft, bin ich einverstanden.* / *Was mich betrifft, ich bin einverstanden.*
 - ✗ *Dass er kommt, das ich weiß schon.* → ✓ *Dass er kommt, das **weiß ich** schon.* / *Dass er kommt, weiß ich schon.* / *Ich weiß schon, dass er kommt.*

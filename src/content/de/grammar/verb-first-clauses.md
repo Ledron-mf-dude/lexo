@@ -101,10 +101,10 @@ tags: [Verberstsatz, Verberststellung, doch, auch, mag auch, sei es noch so, Wit
 
 ## Типові помилки
 
-- ✗ *Er schwieg, weil wusste er doch, dass ihm niemand glaubte.* → ✓ *Er schwieg, **wusste er doch**, dass ihm niemand glaubte.* / *Er schwieg, weil er **wusste**, dass ihm niemand glaubte.* / *Er schwieg, er wusste doch, dass ihm niemand glaubte.*
+- ✗ *Er schwieg, weil wusste er doch, dass ihm niemand glaubte.* → ✓ *Er schwieg, **wusste er doch**, dass ihm niemand glaubte.* / *Er schwieg, weil er **wusste**, dass ihm niemand glaubte.* / *Er schwieg, denn er wusste, dass ihm niemand glaubte.* / *Er schwieg, er wusste doch, dass ihm niemand glaubte.*
 - ✗ *Gestern Abend ging sie früh schlafen, war sie sehr müde.* → ✓ *Gestern Abend ging sie früh schlafen, war sie **doch** sehr müde.* / *Gestern Abend ging sie früh schlafen, **weil** sie sehr müde war.* / *Gestern Abend ging sie früh schlafen, **denn** sie war sehr müde.* / *Gestern Abend ging sie früh schlafen, sie war sehr müde.*
 - ✗ *Ich nahm den Schirm mit, hatte doch es die ganze Nacht geregnet.* → ✓ *Ich nahm den Schirm mit, hatte **es doch** die ganze Nacht geregnet.*
-- ✗ *Kommt es zu einem Schaden, der Mieter haftet.* → ✓ *Kommt es zu einem Schaden, **haftet der Mieter**.* / *Kommt es zu einem Schaden, so haftet der Mieter.*
+- ✗ *Kommt es zu einem Schaden, so der Mieter haftet.* → ✓ *Kommt es zu einem Schaden, **haftet der Mieter**.* / *Kommt es zu einem Schaden, so haftet der Mieter.*
 - ✗ *Wenn kommt es zu einem Unfall, rufen Sie die Polizei.* → ✓ ***Kommt es** zu einem Unfall, rufen Sie die Polizei.* / *Wenn es zu einem Unfall **kommt**, rufen Sie die Polizei.*
 - ✗ *Falls geht die Ware verloren, bekommen Sie Ihr Geld zurück.* → ✓ ***Geht** die Ware verloren, bekommen Sie Ihr Geld zurück.* / *Falls die Ware verloren **geht**, bekommen Sie Ihr Geld zurück.*
 - ✗ *Mag er auch reich ist, glücklich ist er nicht.* → ✓ *Mag er auch reich **sein**, glücklich ist er nicht.* / ***Ist** er auch reich, glücklich ist er nicht.*

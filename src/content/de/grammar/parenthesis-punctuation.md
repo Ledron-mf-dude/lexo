@@ -120,5 +120,5 @@ tags: [Parenthese, Schaltsatz, glaube ich, wie ich finde, Gedankenstrich, Doppel
 - ✗ *Er kommt, wie gesagt ich, morgen.* → ✓ *Er kommt, **wie gesagt**, morgen.* / *Er kommt, wie ich gesagt habe, morgen.* / *Er kommt, wie ich sagte, morgen.*
 - ✗ *Am Montag, das steht fest, wir fahren nach Köln.* → ✓ *Am Montag, das steht fest, **fahren wir** nach Köln.* / *Wir fahren am Montag, das steht fest, nach Köln.*
 - ✗ *Weil sie, das wissen alle, ist krank, bleibt sie zu Hause.* → ✓ *Weil sie, das wissen alle, **krank ist**, bleibt sie zu Hause.*
-- ✗ *Wir danken Herrn Weber, er leitet das Haus seit Jahren, und seine Frau.* → ✓ *Wir danken Herrn Weber, er leitet das Haus seit Jahren, und **seiner** Frau.*
+- ✗ *Wir danken dem Arzt, er kam sofort, und den Sanitäter.* → ✓ *Wir danken dem Arzt, er kam sofort, und **dem** Sanitäter.* / *Wir danken dem Arzt, er kam sofort, und den Sanitätern.*
 - ✗ *Er ist, ich glaube, krank.* (розмовне) → ✓ *Er ist, **glaube ich**, krank.*

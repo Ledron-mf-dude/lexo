@@ -46,7 +46,7 @@ tags: [vermeintlich, mutmaßlich, angeblich, vorgeblich, удаваний, га�
 
 В *ein **angeblich** kranker Mann* закінчення має лише *kranker*: *angeblich* уточнює «хворий», а не «чоловік».
 
-Самі після *sein* ці слова не стоять. «Злочинець імовірний» — це *Er ist der **mutmaßliche** Täter* або *Er ist **mutmaßlich** der Täter*.
+Самі після *sein* ці слова зазвичай не стоять. «Злочинець імовірний» — це *Er ist der **mutmaßliche** Täter* або *Er ist **mutmaßlich** der Täter*.
 
 ## Як вибрати
 
@@ -65,7 +65,7 @@ tags: [vermeintlich, mutmaßlich, angeblich, vorgeblich, удаваний, га�
 ## Типові помилки
 
 - ✗ *Alles spricht dafür, dass er schuldig ist: Der vermeintliche Täter wurde heute festgenommen.* → ✓ *Alles spricht dafür, dass er schuldig ist: Der **mutmaßliche** Täter wurde heute festgenommen.*
-- ✗ *Der mutmaßliche Einbrecher war, wie wir heute wissen, nur der Hausmeister.* → ✓ *Der **vermeintliche** Einbrecher war, wie wir heute wissen, nur der Hausmeister.*
+- ✗ *Die Polizei sucht noch nach dem mutmaßlich Täter.* → ✓ *Die Polizei sucht noch nach dem **mutmaßlichen** Täter.*
 - ✗ *Der Täter ist mutmaßlich.* → ✓ *Er ist der **mutmaßliche** Täter.* / *Er ist **mutmaßlich** der Täter.*
 - ✗ *Der vermeintlich Vorteil war am Ende ein Nachteil.* → ✓ *Der **vermeintliche** Vorteil war am Ende ein Nachteil.*
 - ✗ *Im Wartezimmer saß ein angeblich krank Mann.* → ✓ *Im Wartezimmer saß ein angeblich **kranker** Mann.*

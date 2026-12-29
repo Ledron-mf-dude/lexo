@@ -116,7 +116,7 @@ Grammatisch richtig sind beide Texte. Der zweite ist länger, aber man muss ihn 
 - ✗ *Die Kopien sind bis Freitag zu einreichen.* (*zu* steht bei trennbaren Verben in der Mitte) → ✓ *Die Kopien sind bis Freitag **einzureichen**.*
 - ✗ *Die Zahlung hat innerhalb von 14 Tagen zu erfolgt.* (nach *zu* steht der Infinitiv) → ✓ *Die Zahlung hat innerhalb von 14 Tagen **zu erfolgen**.* / *Die Zahlung **muss** innerhalb von 14 Tagen **erfolgen**.*
 - ✗ *Die Anmeldung muss schriftlich zu erfolgen.* (nach *müssen* steht der Infinitiv ohne *zu*) → ✓ *Die Anmeldung muss schriftlich **erfolgen**.* / *Die Anmeldung **hat** schriftlich zu erfolgen.*
-- ✗ *Gemäß des Vertrags endet die Frist am Freitag.* (nach *gemäß* steht der Dativ) → ✓ *Gemäß **dem Vertrag** endet die Frist am Freitag.* / *Gemäß Vertrag endet die Frist am Freitag.* / ***Laut** Vertrag endet die Frist am Freitag.*
+- ✗ *Gemäß des Vertrags endet die Frist am Freitag.* (formell, selten: Wörterbücher lassen den Genitiv zu, üblich ist der Dativ) → ✓ *Gemäß **dem Vertrag** endet die Frist am Freitag.* / *Gemäß Vertrag endet die Frist am Freitag.* / ***Laut** Vertrag endet die Frist am Freitag.*
 - ✗ *Bitte antworten Sie unter Angabe die Kundennummer.* (nach *unter Angabe* steht der Genitiv) → ✓ *Bitte antworten Sie unter Angabe **der** Kundennummer.* / *Bitte antworten Sie unter Angabe **Ihrer** Kundennummer.*
 - ✗ *Gegen dem Bescheid können Sie Widerspruch einlegen.* (nach *gegen* steht der Akkusativ) → ✓ *Gegen **den** Bescheid können Sie Widerspruch einlegen.*
 - ✗ *Die fristgerecht eingereichte Unterlagen werden bis Mai geprüft.* (nach *die* im Plural endet das Partizip auf *-en*) → ✓ *Die fristgerecht **eingereichten** Unterlagen werden bis Mai geprüft.*

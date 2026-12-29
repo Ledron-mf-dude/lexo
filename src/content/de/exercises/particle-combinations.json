@@ -6,12 +6,12 @@
       "q": "Komm ___ vorbei, wenn du in der Nähe bist!",
       "options": [
         "doch mal",
-        "mal doch",
+        "etwa mal",
         "doch denn",
         "mal ja"
       ],
       "answer": 0,
-      "why": "Дружнє умовляння — *doch mal*, і *mal* завжди останнє. *Denn* у проханні не вживаємо, а ненаголошене *ja* потребує твердження."
+      "why": "Дружнє умовляння — *doch mal*, і *mal* завжди останнє. *Denn* і *etwa* як частки потребують питання, а ненаголошене *ja* потребує твердження."
     },
     {
       "id": "particle-combinations-2",
@@ -19,12 +19,12 @@
       "q": "Das ist ein schönes Bild! Wer hat das ___ gemalt?",
       "options": [
         "denn eigentlich",
-        "eigentlich denn",
+        "etwa eigentlich",
         "ja eigentlich",
-        "doch mal"
+        "ruhig mal"
       ],
       "answer": 0,
-      "why": "У питанні *denn* іде першим, а *eigentlich* другим: цікавість і нова тема. *Ja* в питанні неможливе, *doch mal* належить до прохання."
+      "why": "У питанні *denn* іде першим, а *eigentlich* другим: цікавість і нова тема. *Ja* в питанні неможливе, *etwa* буває лише в питаннях «так чи ні», а не з *wer*, *ruhig mal* — дозвіл або порада."
     },
     {
       "id": "particle-combinations-3",
@@ -32,12 +32,12 @@
       "q": "Ärgere dich nicht. Im November regnet es hier ___ oft.",
       "options": [
         "nun mal",
-        "mal nun",
+        "ruhig mal",
         "denn mal",
         "etwa doch"
       ],
       "answer": 0,
-      "why": "*Nun mal* — «так уже є», порядок сталий. *Denn* і *etwa* як частки бувають лише в питаннях, а тут твердження."
+      "why": "*Nun mal* — «так уже є», порядок сталий. *Denn* і *etwa* як частки бувають лише в питаннях, а тут твердження; *ruhig mal* дозволяє щось людині, а не дощу."
     },
     {
       "id": "particle-combinations-4",
@@ -84,12 +84,12 @@
       "q": "Zehn Euro für ein Glas Wasser? Das ist ja ___ die Höhe!",
       "options": [
         "wohl",
-        "denn",
+        "ruhig",
         "etwa",
         "ob"
       ],
       "answer": 0,
-      "why": "*Das ist ja wohl die Höhe!* — «це вже занадто!» *Denn* і *etwa* як частки живуть у питаннях, *ob* — сполучник."
+      "why": "*Das ist ja wohl die Höhe!* — «це вже занадто!» *Etwa* як частка живе в питаннях, *ruhig* — у дозволі чи пораді, *ob* — сполучник."
     },
     {
       "id": "particle-combinations-8",
@@ -98,11 +98,11 @@
       "options": [
         "bloß",
         "denn",
-        "ja",
+        "wohl",
         "etwa"
       ],
       "answer": 0,
-      "why": "Нездійсненне бажання: *doch bloß* або *doch nur*, «якби ж то». *Denn* і *etwa* потребують питання, *ja* — твердження."
+      "why": "Нездійсненне бажання: *doch bloß* або *doch nur*, «якби ж то». *Denn* і *etwa* потребують питання, а *wohl* висловлює припущення, не бажання."
     },
     {
       "id": "particle-combinations-9",
@@ -201,12 +201,12 @@
       "q": "Оберіть правильне прохання.",
       "options": [
         "Schalt doch einfach mal das Handy aus!",
-        "Schalt mal doch einfach das Handy aus!",
+        "Schalt denn einfach mal das Handy aus!",
         "Doch einfach mal schalt das Handy aus!",
         "Schalt aus doch einfach mal das Handy!"
       ],
       "answer": 0,
-      "why": "Ланцюжок стоїть після дієслова: *doch* — *einfach* — *mal*. Префікс *aus* замикає речення, а перед наказовим дієсловом часткам не місце."
+      "why": "Ланцюжок стоїть після дієслова: *doch* — *einfach* — *mal*. Префікс *aus* замикає речення, а перед наказовим дієсловом часткам не місце. *Denn* як частка належить до питань."
     },
     {
       "id": "particle-combinations-17",
@@ -225,7 +225,7 @@
       "answer": [
         "nun"
       ],
-      "hint": "(«так уже є»)",
+      "hint": "(«так уже є»; окремо це слово означає «тепер»)",
       "why": "*Nun mal* — факт, який не змінити. У цій парі *nun* уже не означає «тепер», а порядок завжди один."
     },
     {
@@ -299,10 +299,11 @@
       ],
       "answer": [
         "Was kostet das denn eigentlich",
-        "Was kostet denn das eigentlich"
+        "Was kostet denn das eigentlich",
+        "Was kostet denn eigentlich das"
       ],
       "hint": "А скільки це, власне, коштує?",
-      "why": "*Denn* іде перед *eigentlich*, обидва — після дієслова. Займенник *das* зазвичай стоїть перед частками, але з наголосом може стояти й після *denn*."
+      "why": "*Denn* іде перед *eigentlich*, обидва — після дієслова. Займенник *das* зазвичай стоїть перед частками, але з наголосом може стояти й після *denn* чи після обох."
     },
     {
       "id": "particle-combinations-25",

@@ -102,7 +102,7 @@ tags: [Resultativ, sich satt essen, leer trinken, sich müde laufen, in den Schl
 
 ## Пастки перекладу
 
-- «Я **наївся**» — *Ich habe **mich satt** gegessen* або просто *Ich bin satt.* «*Ich habe satt gegessen*» — ні.
+- «Я **наївся**» — *Ich habe **mich satt** gegessen* або просто *Ich bin satt.* Без *mich* ідеться не про результат: *satt* тоді хіба що розмовне «добряче».
 - «Він **находився** до втоми» — *Er **hat** sich müde gelaufen*: *haben*, хоч *laufen* зазвичай має *sein*.
 - «Тут добре **живеться**» — *Hier lebt **es sich** gut*: українське «-ся» — лише *sich*, а німецькій треба ще й *es*.
 - «Книжка легко **читається**» — *Das Buch liest **sich** leicht*: тут, навпаки, *es* зайве.
@@ -111,14 +111,13 @@ tags: [Resultativ, sich satt essen, leer trinken, sich müde laufen, in den Schl
 
 ## Типові помилки
 
-- ✗ *Am Buffet haben wir satt gegessen.* → ✓ *Am Buffet haben wir **uns** satt gegessen.*
+- ✗ *Im Garten haben wir an Erdbeeren satt gegessen.* → ✓ *Im Garten haben wir **uns** an Erdbeeren satt gegessen.*
 - ✗ *Das Kind hat den Teller leeren gegessen.* → ✓ *Das Kind hat den Teller **leer** gegessen.*
 - ✗ *Er ist sich auf der Messe müde gelaufen.* → ✓ *Er **hat** sich auf der Messe müde gelaufen.*
 - ✗ *Ich habe mich die Füße wund gelaufen.* → ✓ *Ich habe **mir** die Füße wund gelaufen.*
 - ✗ *Der Vater sang das Baby in dem Schlaf.* → ✓ *Der Vater sang das Baby in **den** Schlaf.*
 - ✗ *Der Hund hat das Kissen in Stücken gerissen.* → ✓ *Der Hund hat das Kissen in **Stücke** gerissen.*
 - ✗ *Der Lärm bringt mich noch um dem Verstand.* → ✓ *Der Lärm bringt mich noch um **den** Verstand.*
-- ✗ *Zu zweit lebt es leichter.* → ✓ *Zu zweit lebt es **sich** leichter.* / *Zu zweit lebt man leichter.*
-- ✗ *In dieser Gegend wohnt sich angenehm.* → ✓ *In dieser Gegend wohnt **es** sich angenehm.* / *In dieser Gegend wohnt man angenehm.*
+- ✗ *Wenn man Freunde hat, lebt es leichter.* → ✓ *Wenn man Freunde hat, lebt es **sich** leichter.* / *Wenn man Freunde hat, lebt man leichter.*
 - ✗ *Auf Sand läuft sich es schwer.* → ✓ *Auf Sand läuft **es sich** schwer.* / *Auf Sand läuft man schwer.*
 - ✗ *Der neue Roman liest sehr leicht.* → ✓ *Der neue Roman liest **sich** sehr leicht.*

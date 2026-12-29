@@ -91,7 +91,7 @@ tags: [Kohärenz, Kohäsion, dieser Umstand, all das, so viel zu, was betrifft, 
 
 *Die Stadt baut eine neue **Brücke**. **Diese Brücke** soll den Verkehr entlasten. **Darauf** hoffen vor allem die Pendler.*
 
-На ціле речення з прийменником вказує da-слово: *Die Daten stammen aus einer einzigen Stadt. **Darauf** beruht die ganze Studie.* Не *auf dem*, бо йдеться не про іменник, а про думку. Перед підрядним те саме слово дивиться вперед, див. «Darauf, dass …: прийменник перед підрядним».
+На ціле речення з прийменником вказує da-слово: *Die Daten stammen aus einer einzigen Stadt. **Darauf** beruht die ganze Studie.* Не *auf dem*, бо йдеться не про іменник, а про думку; таке *auf dem* чути хіба що в розмові. Перед підрядним те саме слово дивиться вперед, див. «Darauf, dass …: прийменник перед підрядним».
 
 Абзац можна відкрити **питанням**, на яке далі відповідаєте: ***Warum also** zögert die Stadt? Der Grund ist einfach: …* Питання обіцяє відповідь, тож вона має прозвучати одразу. Знаки в таких місцях розібрано у «Er ist – wer wüsste es nicht – ein Kenner: вставка, тире й двокрапка».
 
@@ -121,7 +121,7 @@ tags: [Kohärenz, Kohäsion, dieser Umstand, all das, so viel zu, was betrifft, 
 - ✗ *All diesen Fragen sind noch offen.* → ✓ *All **diese** Fragen sind noch offen.* / *Alle diese Fragen sind noch offen.*
 - ✗ *Dieser Tatsache ist seit Langem bekannt.* → ✓ ***Diese** Tatsache ist seit Langem bekannt.*
 - ✗ *Ein solcher Vorgehen wäre riskant.* → ✓ *Ein **solches** Vorgehen wäre riskant.* / *Solch ein Vorgehen wäre riskant.* / *So ein Vorgehen wäre riskant.*
-- ✗ *Die Zahlen sind nur geschätzt. Auf dem beruht nun der ganze Plan.* → ✓ *Die Zahlen sind nur geschätzt. **Darauf** beruht nun der ganze Plan.* / *Die Zahlen sind nur geschätzt. Auf ihnen beruht nun der ganze Plan.*
+- ✗ *Die Zahlen sind nur geschätzt. Auf dem beruht nun der ganze Plan.* (розмовне) → ✓ *Die Zahlen sind nur geschätzt. **Darauf** beruht nun der ganze Plan.* / *Die Zahlen sind nur geschätzt. Auf ihnen beruht nun der ganze Plan.*
 - ✗ *Kommen wir nun zu das nächste Thema.* → ✓ *Kommen wir nun **zum nächsten** Thema.* / *Kommen wir nun zu dem nächsten Thema.*
 - ✗ *Damit noch nicht ist gesagt, dass der Plan gelingt.* → ✓ *Damit **ist noch nicht** gesagt, dass der Plan gelingt.*
 - ✗ *All das haben viel Zeit gekostet.* → ✓ *All das **hat** viel Zeit gekostet.*

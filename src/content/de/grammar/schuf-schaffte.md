@@ -21,7 +21,7 @@ tags: [schaffen, schuf, geschafft, geschaffen, bewegen, bewog, hängen, wiegen, 
 - *Kein Blatt **bewegte** sich.* — Жоден листок не ворушився.
 - *Er **wiegte** das Kind in den Armen.* — Він колисав дитину на руках.
 
-*Schuf, bewog* і *wog* теж мають додаток, тому вчимо зміст. З *Platz* чи *Ordnung* трапляються обидві форми: *schuf Platz, schaffte Platz*.
+*Schuf, bewog* і *wog* теж мають додаток, тому вчимо зміст. З *Platz, Ordnung* можливе й *schaffte*, але Partizip — зазвичай *geschaffen*.
 
 ## Hängen, erschrecken: дивимося на додаток
 
@@ -38,7 +38,7 @@ tags: [schaffen, schuf, geschafft, geschaffen, bewegen, bewog, hängen, wiegen, 
 
 ## Senden: sandte чи sendete
 
-Радіо й телебачення знають лише слабку форму: *Das Interview wurde gestern **gesendet**.* Про листи правильні обидві: *Sie **sandte** / **sendete** mir einen Brief*; *sandte* урочистіше.
+Про ефір — слабка форма: *Das Interview wurde gestern **gesendet**.* Про листи правильні обидві: *Sie **sandte** / **sendete** mir einen Brief*; *sandte* урочистіше.
 
 ## Wie geschaffen für, ein bewegtes Leben: прикметники
 
@@ -59,7 +59,7 @@ tags: [schaffen, schuf, geschafft, geschaffen, bewegen, bewog, hängen, wiegen, 
 ## Пастки перекладу
 
 - «Я **злякався**» — *Ich **bin erschrocken***: українське «-ся» не вимагає *sich*, а допоміжне — *sein*.
-- «Це мене **зворушило**» — *Das hat mich **bewegt***, а «**спонукало** піти» — *hat mich **bewogen** zu gehen*.
+- «Це мене **зворушило**» — *Das hat mich **bewegt***, а «**спонукало** піти» — *hat mich dazu **bewogen**, zu gehen*.
 - «Ми **встигли** на потяг» — *Wir haben den Zug **geschafft***: без прийменника.
 
 ## Типові помилки
