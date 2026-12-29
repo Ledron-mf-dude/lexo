@@ -349,3 +349,60 @@ Everything above holds, the B2 section included; a C1 topic has `levels: [C1]` a
   with free indirect style, an interview, a review, a popular-science article, a text on the Spanish of America. 16–20 glossary
   entries, 5 questions (at least three about what the text implies: a reason, an attitude, irony, the author's thesis), 4 grammar notes, at least
   three of them to C1 topics; together the nine texts should cover most C1 topics.
+
+## C2 (batches 26–28)
+
+Everything above holds, the B2 and C1 sections included; a C2 topic has `levels: [C2]` and the same layout. Batch 26 is text and
+meaning (cohesion, punctuation, irony), batch 27 words and varieties (collocations, proverbs, regions, errors of native speakers), batch 28
+literary, legal and older Spanish. What differs from C1:
+
+- **Read first:** the B2 and C1 articles your `scope` names (with their banks) and one finished C1 topic of the same kind. Recall them in a
+  line or two with a cross-reference; a C2 article never re-teaches a table that exists.
+- **Length:** 900–1600 words for a C2 topic, 300–700 for a short one; 22–26 questions as before.
+- **Scope:** nuance and the edges of the standard language, mostly to **understand and to choose precisely**. Say in the
+  intro what the reader should do with the topic: use it, use it sparingly, or only recognise it. Old, legal, dialect and strongly literary forms
+  (*hablare*, *díjole*, *es llegado*, *ustedes vais*, *lo hice fue ayer*) are recognised only: ask what they mean, who speaks to whom, what
+  one says today, where one hears it. No `fill` or `order` asks to produce them; a `fill` may ask for the modern equivalent.
+- **Language:** any educated vocabulary (DELE C2 range), but the difficulty belongs to the taught point: a rare word next to it gets a
+  translation in brackets. Sentences up to about 35 words where the topic is long written syntax, shorter elsewhere; mix essay, column, contract,
+  tale and dialogue. All earlier grammar is used freely.
+- **Original texts only.** Old prose, verse, clauses of a law and headlines are your own short imitations: no quotation from a book, a
+  song or a real law, no real persons or companies. Proverbs and set phrases are common property and may be given as they are. An imitation of
+  old Spanish uses only forms attested in the RAE dictionaries or corpora; do not invent archaisms.
+- **Mistake lines: wrong in the whole standard language** (pan-Hispanic norm: DLE, DPD, NGLE, *Ortografía*), not only in Spain.
+  - Ordinary lines come from the grammar around the topic: agreement, mood, preposition, the place of a pronoun, a broken fixed phrase
+    (*Bonito la has hecho*, *No díjole nada*, *sean cual fueren*). An old form in a sentence where it was never possible is a good line
+    (*Quiero que vinieres*).
+  - A form that is the norm or common in some country is never an ordinary line: give it a note from the C1 list (`(розмовне)`,
+    `(регіональне: …)`, `(застаріле)`, `(у Латинській Америці …)`), which keeps it out of the quiz, or leave it out.
+  - An ambiguous sentence, a repeated word, a weak metaphor, an old-fashioned word order are not mistakes: discuss them in the body.
+  - At least 7 lines (short topics 4), at least 5 of them (4 in a short one) ordinary ones that become questions. The examples in a `scope`
+    are proposals: check each in context, and drop it if you cannot check the norm. Complete a fragment to a whole sentence.
+- **Register notes** say who uses the form, where, and with what effect: neutral, written, literary, legal, journalistic, colloquial, vulgar
+  (просторічне), archaic, regional with the region named. For irony, suffixes and particles add the risk: friendly among friends, offensive to a
+  stranger. A regional form is described without a judgement and without «неправильно».
+- **One right answer:** near-synonyms, a neutral and a marked word order, a literal and an ironic reading are all correct
+  Spanish, so the context must decide. Put 2–4 sentences or a mini-dialogue in `q`, and make the other options wrong by form, by fact or by
+  meaning, never only by taste, tone or rarity. Good question kinds: what follows from the sentence, what the pronoun refers to, what the speaker really
+  thinks, which continuation is possible, which plain sentence means the same, which verb the noun takes. «Which is more
+  elegant?» is not a question. List every accepted form in `answer`; use `order` only for a neutral sentence with a fixed frame.
+- **Punctuation and accent marks:** typed answers ignore `. , ; : ! ? ¿ ¡` and forgive accents, and a mistake pair that differs only there gives no
+  question. A comma is asked about in a `choice` (what this sentence means, which of the sentences says it), an accent in a `choice` or
+  a `strict` gap that is not at the start of the sentence.
+- **Explanations** stay in plain Ukrainian. A term (*гіпербатон*, *літота*, *анафора*) is explained in the same sentence the first
+  time and is never what a question asks for.
+- **Route and links:** the order of the topics is `route.json`, `"C2"`. Titles are long: copy the reference from the syllabus.
+- **Placement `"C2"`:** 26–32 ids of C2 topics only, 1–2 per topic, from at least 14 topics; gap questions with one right answer, never
+  `strict`, none about region, register, old forms or the meaning of a proverb. Most will come from `parallelism-essay`,
+  `ambiguity-scope`, `rhetorical-questions`, `irony-litotes`, `untranslatable-particles`, `collocations-precise`, `suffixes-shifted`,
+  `doublets-learned`, `native-speaker-errors`, `absolute-constructions`, `hyperbaton`, `ra-form-archaic`, `legal-contract-language`,
+  `text-cohesion`; write a few suitable gap questions in each of these banks. The short topics have no level and stay out.
+- **Pairs:** 6–9 new pairs, at least half of them C2 with C2 or C2 with its C1 predecessor, for example `text-cohesion` + `determiners-formal`,
+  `parallelism-essay` + `correlatives`, `irony-litotes` + `rhetorical-questions`, `untranslatable-particles` + `speech-markers`,
+  `suffixes-shifted` + `augmentatives`, `ra-form-archaic` + `future-subjunctive`, `legal-contract-language` + `administrative-language`,
+  `literary-enclitics` + `classical-spanish`, `absolute-constructions` + `participle-gerund-clauses`.
+- **Reading:** nine texts, `level: C2`, **480–650 words**: an ironic column, an essay with a thesis, a short story in an elevated style, a
+  stylised page of older Spanish with a modern frame, a contract or a notice with comments, a dialogue or monologue in regional colloquial Spanish, a review,
+  a text on language and the norm, a popular-science article on words. 16–20 glossary entries, 5 questions (at least four about what the
+  text implies: irony, the author's thesis, whose voice it is, what a clause obliges to), 4 grammar notes, at least three of them to C2
+  topics; together the nine texts should cover most C2 topics.
