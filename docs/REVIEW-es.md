@@ -205,3 +205,22 @@
 - Стиль: *le salió bordada*, *Suspendida por malhablada*; *tengo que dejarle* (leísmo de cortesía), *Color lluvia*; *La mayoría se marcharon*, *no quedan ni bar ni sombra* (множина навмисна); *Procédase a…* поруч з особистим тоном, *se acepta su petición* чи *se estima*; у примітці до *El cuarto intento* цитату *aquella chica era una sobrina* скорочено (у тексті *aquella chica tan seria era una sobrina*).
 
 Шари пояснень C1: у розділах пасток (англійською, німецькою) та «Fácil de confundir» (іспанською) є нові короткі приклади, яких немає в базі, наприклад *Habrá salido*, *Es todo lo que sé*, *Perdí el tren*, *No abre hasta las diez*, *Echo en falta el pasaporte*, *No lo haré, así me lo pidan de rodillas*, *Existieron quejas*, *el presidente en funciones*; пара *quien quiera / quienquiera que* теж нова.
+
+## C2: що показати носієві мови
+
+Теми (партії 26–28):
+
+- `untranslatable-particles`: *¡y tan…!*, *anda que…*, *a que…*, *ya has podido avisar*; переклад *toda la tarde*.
+- `irony-litotes`, `rhetorical-questions`: наскільки природні іронічні формули та порядок слів у риторичних запитаннях (*Yo cuándo te he pedido nada*).
+- `parallelism-essay`, `text-cohesion`: *no solo… sino que además*, *lo anterior*, *pese a ello* в різних позиціях.
+- `collocations-precise`: *hacer caso omiso de / a*, *ejercer influencia sobre / en / entre*, перехідне *cundir*.
+- `native-speaker-errors`: тон щодо форм *dijistes*, *detentar* у значенні *tener*, *onceavo* замість *undécimo*, *statu quo*.
+- `colloquial-spain-regions`, `american-spanish-regions`: межі регіонів, шанобливий тон, *si tendría*, *para yo entender*, змішування *ustedes* з *os*.
+- `absolute-constructions`: *salvadas las distancias*, *una vez en casa*.
+- `ra-form-archaic`, `future-subjunctive`, `classical-spanish`, `literary-enclitics`: архаїчні форми (*cantara* як pluscuamperfecto, *hubiere*, *Sentose*, *haber* у значенні *tener*) і вказівки про те, де їх ще можна зустріти.
+- `legal-contract-language`: формули договорів (*so pena de*, *el arrendatario*).
+- `adolecer-carecer`, `prever-proveer`, `infligir-infringir`: межі між парами; *quisiera que vengas*.
+
+Тексти C2: діалектне змішування *ustedes* з *os* у *Ya veremos*; навмисні помилки в листі *Carta de un lector con sed*; у *Se alquila balcón* хазяйка повертає заставу в десять євро, хоча текст згадує лише шістдесят євро оплати.
+
+Шари пояснень C2: у розділах пасток є нові короткі приклади, яких немає в базі, наприклад *El proyecto carece de planificación*, *Me muero de hambre*, *Las vi cansadas*, *ora ríe, ora llora*, *Terminado el trabajo, nos fuimos*, *infligir una derrota a un rival*, *quien incumpla la norma*.

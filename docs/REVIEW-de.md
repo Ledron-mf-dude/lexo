@@ -165,3 +165,23 @@
 - Стиль: навмисна Ausklammerung «Viele haben sich längst verabschiedet von den alten Werken…»; «so mürrisch der Mann auch gewesen sein mag»; «einen kindischen Alten geben»; раптовий перехід на Präsens у *Neunzehn blaue Hefte*; у запитанні 2 до *Achtzig Quadratmeter Dorf* стоїть *nichts*, а в тексті *so gut wie nichts*.
 
 Шари пояснень C1: у розділах пасток (англійською, іспанською) та «Leicht verwechselt» (німецькою) є нові короткі приклади, яких немає в базі, наприклад *Der Plan stieß auf Kritik*, *dem Bericht zufolge*, *Das dürfte nicht einfach sein*, *alle außer mir*, *trotz aller Vorteile*, *nicht im Mindesten*, *Es ist kalt geworden*, *eine Reihe von Unfällen*; пари на кшталт *vorwerfen / beschuldigen*, *Einspruch / Widerspruch*, *überreden / zureden* теж нові.
+
+## C2: що показати носієві мови
+
+Теми (партії 26–28):
+
+- `genitive-verbs`, `adverbial-cases`: формули на кшталт *schweren Herzens*, *meines Erachtens*, абсолютний Akkusativ (*den Hut in der Hand*) і те, наскільки живими вони звучать сьогодні.
+- `vorfeld-advanced`, `verb-first-clauses`: винесені вперед частини присудка й префікси, речення з дієсловом на першому місці (*Kommt ein Mann zum Arzt…*).
+- `konjunktiv-literary`: *als ob* + Konjunktiv I (*als ob das Kind schon schlafe*) поряд із Konjunktiv II.
+- `particle-combinations`: порядок і сполучуваність часток (*doch wohl*, *ja eben*, *ruhig mal*); у таблиці зон немає *eigentlich* та *überhaupt*.
+- `resultatives`: розділ «Hat sich müde gelaufen» і приклад *in den Schlaf singen*.
+- `twin-formulas`, `idioms-proverbs`: чи всі пари та прислів'я справді вживані, а не лише словникові.
+- `older-german`: застарілі форми (*ward*, Dativ на *-e*: *im Hause*).
+- `legal-german`: формули договорів і законів; розділ пасток короткий (три пункти).
+- `colloquial-dialect`: розмовні й регіональні форми, зокрема *am*-Verlaufsform (*Ich bin am Kochen*); тон щодо діалектів.
+- `advanced-errors`: твердження про *entgegen* + Genitiv у множині (за Duden) і решта «помилок носіїв».
+- `vermeintlich-mutmasslich`, `schuf-schaffte`, `worte-woerter`: межі між парами.
+
+Тексти C2: рейнські форми в *Das Gerät ist aus*; пара прізвищ *Deichmann / Teichmann* у *Die Leute nuscheln* (різниця D і T на початку складу); канцелярська мова договору у *Fünf Hühner auf Zeit* (*null und nichtig*, *vorbehaltlich*); неологізм *Verweilmodul*.
+
+Шари пояснень C2: у розділах пасток є нові короткі приклади, яких немає в базі, наприклад *Ich hörte den Hund bellen*, *so viel zum Thema Miete*, *Anspruch auf eine Kopie haben*, *es sei denn, dass er gezahlt hat*, *Er ist angeblich krank*.
