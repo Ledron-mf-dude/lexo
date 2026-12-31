@@ -1051,7 +1051,7 @@ const de: Catalog = {
   'guestHint.what.answers': '{n, plural, one {# Antwort} other {# Antworten}}',
   'guestHint.label': 'Datensicherung',
   'guestHint.text':
-    'Auf diesem Gerät sind schon {what}. Der Browser löscht womöglich Daten von Websites, die du lange nicht genutzt hast, und mit dem Handy können sie verloren gehen. {cloud, select, yes {Melde dich mit Google an, um eine Kopie in der Cloud zu haben, oder speichere eine Sicherungsdatei.} other {Speichere eine Sicherungsdatei, damit nichts verloren geht.}}',
+    'Auf diesem Gerät sind schon {what}, und der Browser kann sie löschen. {cloud, select, yes {Melde dich mit Google an oder speichere eine Sicherungsdatei.} other {Speichere eine Sicherungsdatei.}}',
   'guestHint.signInFake': 'Anmelden (Test-Cloud)',
   'guestHint.signIn': 'Mit Google anmelden',
   'guestHint.backup': 'Sicherung',

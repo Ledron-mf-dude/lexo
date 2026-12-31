@@ -146,7 +146,7 @@ export function Meter({ label, value, max, right, color = 'bg-accent', children 
 export function Card({ title, note, children }: { title: string; note?: ReactNode; children: ReactNode }) {
   return (
     <section className="glass space-y-4 rounded-3xl p-5">
-      <div className="flex items-baseline justify-between gap-3">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <h2 className="text-lg font-light">{title}</h2>
         {note && <span className="text-sm text-white/55">{note}</span>}
       </div>

@@ -1053,7 +1053,7 @@ const es: Catalog = {
   'guestHint.what.answers': '{n, plural, one {# respuesta} other {# respuestas}}',
   'guestHint.label': 'Conservar tus datos',
   'guestHint.text':
-    'Este dispositivo ya tiene {what}. El navegador puede borrar los datos de sitios que no usas desde hace tiempo, y también pueden perderse con el móvil. {cloud, select, yes {Inicia sesión con Google para tener una copia en la nube, o guarda una copia de seguridad.} other {Guarda una copia de seguridad para no perderlos.}}',
+    'Este dispositivo ya tiene {what}, y el navegador puede borrar esos datos. {cloud, select, yes {Inicia sesión con Google o guarda una copia de seguridad.} other {Guarda una copia de seguridad.}}',
   'guestHint.signInFake': 'Iniciar sesión (nube de prueba)',
   'guestHint.signIn': 'Iniciar sesión con Google',
   'guestHint.backup': 'Copia de seguridad',

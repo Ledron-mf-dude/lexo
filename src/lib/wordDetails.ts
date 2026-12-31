@@ -1,5 +1,5 @@
 /**
- * A plain-English definition and an example sentence for known words (src/content/<lang>/wordDetails.json, keyed by the
+ * A plain definition in the study language and an example sentence for known words (src/content/<lang>/wordDetails.json, keyed by the
  * lowercased term). Used to fill empty fields: what the user wrote is never replaced.
  */
 

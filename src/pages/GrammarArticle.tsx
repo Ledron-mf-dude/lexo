@@ -102,7 +102,7 @@ export default function GrammarArticle() {
           <details
             open={summaryOpen}
             onToggle={(e) => articleSummaryPref.set(e.currentTarget.open ? 'open' : 'closed')}
-            className="glass rounded-2xl px-4 py-3"
+            className="glass rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3"
           >
             <summary className="cursor-pointer text-sm font-medium text-accent">{t('article.summary')}</summary>
             <div className="mt-2">

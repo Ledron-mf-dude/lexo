@@ -27,7 +27,7 @@ export default function GuestDataHint() {
         ? t('guestHint.what.words', { n: counts.words })
         : t('guestHint.what.answers', { n: counts.answers })
   return (
-    <aside className="glass mb-4 space-y-2 rounded-3xl p-4 text-sm" aria-label={t('guestHint.label')}>
+    <aside className="glass mb-4 space-y-2 rounded-3xl p-3 text-sm sm:p-4" aria-label={t('guestHint.label')}>
       <p className="text-white/70">{t('guestHint.text', { what, cloud: sync.available ? 'yes' : 'no' })}</p>
       <div className="flex flex-wrap gap-2">
         {sync.available && (

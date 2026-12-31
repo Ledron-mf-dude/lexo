@@ -1051,7 +1051,7 @@ const en: Catalog = {
   'guestHint.what.answers': '{n, plural, one {# answer} other {# answers}}',
   'guestHint.label': 'Keeping your data',
   'guestHint.text':
-    'This device already has {what}. The browser may clear data of sites you haven’t used for a long time, and it can get lost with your phone. {cloud, select, yes {Sign in with Google to have a copy in the cloud, or save a backup file.} other {Save a backup file so you don’t lose it.}}',
+    'This device already has {what}, and the browser may clear them. {cloud, select, yes {Sign in with Google or save a backup file.} other {Save a backup file.}}',
   'guestHint.signInFake': 'Sign in (test cloud)',
   'guestHint.signIn': 'Sign in with Google',
   'guestHint.backup': 'Backup',
