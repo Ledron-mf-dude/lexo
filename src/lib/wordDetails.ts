@@ -3,7 +3,7 @@
  * lowercased term). Used to fill empty fields: what the user wrote is never replaced.
  */
 
-import { loadLangFile } from './lang'
+import { dictEntry, loadLangFile } from './lang'
 
 export type DetailsDictionary = Record<string, [definition: string, example: string]>
 
@@ -24,7 +24,7 @@ export interface Fill {
 
 /** The fields a word would get: only the empty ones, only when the dictionary has something for them. */
 export function fillFor(word: { term: string; definition: string | null; example: string | null }, dict: DetailsDictionary): Fill | null {
-  const entry = dict[word.term.trim().toLowerCase()]
+  const entry = dictEntry(dict, word.term)
   if (!entry) return null
   const fill: Fill = {}
   if (!word.definition?.trim() && entry[0]) fill.definition = entry[0]

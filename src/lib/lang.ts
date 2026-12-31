@@ -185,6 +185,23 @@ export function loadLangFile<T>(files: Record<string, () => Promise<unknown>>, f
   return load ? (load() as Promise<T>) : Promise.resolve(fallback)
 }
 
+const OTHER_ARTICLES = new Set(['ein', 'eine', 'los', 'las', 'un', 'una'])
+
+/**
+ * The entry of a built-in dictionary (topics, details, levels) for a term: by the lowercased term, and for a noun typed
+ * with its article or plural («der Bahnhof», «Tisch, -e», «la canción, las canciones») by the noun alone.
+ */
+export function dictEntry<T>(dict: Record<string, T> | null | undefined, term: string): T | undefined {
+  if (!dict) return undefined
+  const key = term.trim().toLowerCase()
+  if (key in dict) return dict[key]
+  const articles = langConfig.articles
+  if (!articles) return undefined
+  const [first, ...rest] = key.split(',')[0].trim().split(/\s+/)
+  const noun = rest.length === 1 && (articles.includes(first) || OTHER_ARTICLES.has(first)) ? rest[0] : rest.length === 0 && key.includes(',') ? first : ''
+  return noun && noun in dict ? dict[noun] : undefined
+}
+
 /** Voice and recognition codes in order of preference; English puts the chosen accent first. */
 export function speechCodes(): string[] {
   if (!langConfig.features.accent) return langConfig.speech

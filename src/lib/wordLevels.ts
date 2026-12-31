@@ -1,4 +1,4 @@
-import { loadLangFile } from './lang'
+import { dictEntry, loadLangFile } from './lang'
 import { useEffect, useState } from 'react'
 
 /**
@@ -40,7 +40,7 @@ export function useWordLevels(): LevelDictionary | null {
   return levels
 }
 
-export const levelOf = (term: string, levels: LevelDictionary | null): WordLevel | undefined => levels?.[term.trim().toLowerCase()]
+export const levelOf = (term: string, levels: LevelDictionary | null): WordLevel | undefined => dictEntry(levels, term)
 
 export const matchesLevel = (term: string, levels: LevelDictionary | null, filter: LevelFilter[]): boolean =>
   filter.length === 0 || filter.includes(levelOf(term, levels) ?? NO_LEVEL)

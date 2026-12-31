@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { t } from '../i18n'
 import { tr } from '../i18n/react'
+import { dictEntry } from '../lib/lang'
 import { updateWords, type WordFill, type WordWithTags } from '../lib/queries'
 import { isKnownMissing, lookupOnline } from '../lib/wiktionary'
 import { loadWordDetails } from '../lib/wordDetails'
@@ -60,7 +61,7 @@ export default function PronunciationCard({ words }: { words: WordWithTags[] }) 
     async function worker() {
       while (queue.length > 0 && !stop.current) {
         const w = queue.shift()!
-        const known = w.term.trim().toLowerCase() in dict
+        const known = dictEntry(dict, w.term) !== undefined
         const wantDetails = !known && (!w.definition?.trim() || !w.example?.trim())
         try {
           const entry = await lookupOnline(w.term, wantDetails)

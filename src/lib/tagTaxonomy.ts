@@ -10,7 +10,7 @@
  */
 
 import { compareText, t, type MessageKey } from '../i18n'
-import { langConfig, loadLangFile } from './lang'
+import { dictEntry, langConfig, loadLangFile } from './lang'
 
 export type TagGroup = 'topic' | 'language' | 'own'
 
@@ -120,7 +120,7 @@ const NOT_VERBS = new Set(['the', 'a', 'an', 'this', 'that', 'my', 'your', 'his'
 /** Tag names for a term: from the dictionary when the word is known, otherwise from its shape (sentence, phrasal verb, -ing). */
 export function suggestTags(term: string, dict: TopicDictionary | null): string[] {
   const key = term.trim().toLowerCase()
-  const known = dict?.[key]
+  const known = dictEntry(dict, term)
   if (known) return known.split(' ').map((code) => BUILT_IN[code].name)
 
   const words = key.replace(/[.,!?…]+$/, '').split(/\s+/).filter(Boolean)

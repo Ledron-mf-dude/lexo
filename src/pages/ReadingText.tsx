@@ -17,7 +17,7 @@ import { baseForms, findPhrases, STOPWORDS, tokenize } from '../lib/textWords'
 import { canDraft, draftTranslations } from '../lib/translate'
 import { useTitle } from '../lib/useTitle'
 import { loadWordDetails, type DetailsDictionary } from '../lib/wordDetails'
-import { langConfig, lp, studyLang } from '../lib/lang'
+import { dictEntry, langConfig, lp, studyLang } from '../lib/lang'
 
 /** Text size of the reading view, per device. */
 const readingSizePref = createPref('readingSize', ['base', 'large'] as const, 'base')
@@ -393,7 +393,7 @@ function Glossary({ content, mine, topics, details }: { content: TextContent; mi
     for (const g of list) {
       try {
         const example = sentenceFor(g)
-        await save.mutateAsync({ term: glossLabel(g), translation: g.uk, definition: details?.[clean(g.term)]?.[0] ?? '', example: example.length <= 220 ? example : '', tagNames: suggestTags(g.term, topics) })
+        await save.mutateAsync({ term: glossLabel(g), translation: g.uk, definition: dictEntry(details, g.term)?.[0] ?? '', example: example.length <= 220 ? example : '', tagNames: suggestTags(g.term, topics) })
         setAdded((s) => new Set(s).add(g.term))
       } catch {
         break
