@@ -18,7 +18,8 @@ const STATE = 'lexo.oauthState'
 const NONCE = 'lexo.oauthNonce'
 const SILENT = 'lexo.oauthSilent'
 const RETURN = 'lexo.returnTo'
-const SESSION = 'lexo.google'
+/** Where the session is kept in localStorage; other tabs follow it through the `storage` event. */
+export const SESSION_KEY = 'lexo.google'
 const COOKIE = 'lexo_state'
 
 /** The app's own hidden folder on the person's Drive; no other file of theirs is visible to the app. */
@@ -62,7 +63,7 @@ function take(key: string): string | null {
 
 export function loadSession(): GoogleSession | null {
   try {
-    const s = JSON.parse(localStorage.getItem(SESSION) ?? 'null') as Partial<GoogleSession> | null
+    const s = JSON.parse(localStorage.getItem(SESSION_KEY) ?? 'null') as Partial<GoogleSession> | null
     return s && s.user && typeof s.user.uid === 'string' && typeof s.access === 'string' && typeof s.expires === 'number' ? (s as GoogleSession) : null
   } catch {
     return null
@@ -71,8 +72,8 @@ export function loadSession(): GoogleSession | null {
 
 export function saveSession(s: GoogleSession | null) {
   try {
-    if (s) localStorage.setItem(SESSION, JSON.stringify(s))
-    else localStorage.removeItem(SESSION)
+    if (s) localStorage.setItem(SESSION_KEY, JSON.stringify(s))
+    else localStorage.removeItem(SESSION_KEY)
   } catch {
     /* storage blocked: the sign-in lasts until the page is closed */
   }

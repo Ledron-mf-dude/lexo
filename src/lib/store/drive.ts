@@ -1,4 +1,4 @@
-import { loadSession, saveSession, type GoogleSession } from '../googleSignIn'
+import { loadSession, saveSession, SESSION_KEY, type GoogleSession } from '../googleSignIn'
 import { isOnline, onOnlineChange } from '../offline'
 import type { CloudAdapter, CloudUser, RawMeta } from './cloud'
 import { validPackName, type CloudPack } from './packs'
@@ -17,6 +17,8 @@ import { validPackName, type CloudPack } from './packs'
  *   has, sends them again; so an overwrite heals by itself.
  * - Drive allows several files with one name (two devices creating the same pack at once). The oldest one wins on
  *   every device and the others are removed; their devices send their records again, as above.
+ * - Signing out forgets the token on every tab of the device. It is not revoked at Google: that would end the
+ *   person's sign-in on their other devices too; the token dies by itself within the hour.
  * - The access token lives about an hour (lib/googleSignIn.ts). Without a valid one every call fails with the code
  *   `auth` and sync waits for «Оновити вхід»; nothing on the device depends on it.
  */
@@ -43,6 +45,15 @@ interface ListedFile {
   appProperties?: Record<string, string>
 }
 
+function storageReadable() {
+  try {
+    localStorage.getItem(SESSION_KEY)
+    return true
+  } catch {
+    return false
+  }
+}
+
 function coded(code: string, message = `Google Drive: ${code}`) {
   return Object.assign(new Error(message), { code })
 }
@@ -55,10 +66,28 @@ export function createDriveCloud(): CloudAdapter {
   const own = new Map<string, { entry: Entry; at: number }>()
   let listing: Promise<Map<string, Entry>> | null = null
 
-  /** A valid access token of `uid`, or the `auth` error. Another tab may have renewed the sign-in. */
-  function token(uid: string): string {
+  /**
+   * Follows the stored session: another tab may have renewed the sign-in, signed out or signed in as someone else.
+   * A sign-out there must end the session here at once, not when the token in memory runs out. Only when storage
+   * itself cannot be read does the session in memory stand.
+   */
+  function follow() {
+    if (!storageReadable()) return
     const stored = loadSession()
-    if (stored && stored.user.uid === session?.user.uid) session = stored
+    const was = session?.user.uid ?? null
+    session = stored
+    if ((stored?.user.uid ?? null) === was) return
+    files = new Map()
+    own.clear()
+    users.forEach((fn) => fn(toCloudUser(stored)))
+  }
+  window.addEventListener('storage', (e) => {
+    if (e.key === null || e.key === SESSION_KEY) follow()
+  })
+
+  /** A valid access token of `uid`, or the `auth` error. */
+  function token(uid: string): string {
+    follow()
     if (!session || session.user.uid !== uid || session.expires <= Date.now()) throw coded('auth')
     return session.access
   }
@@ -78,6 +107,7 @@ export function createDriveCloud(): CloudAdapter {
     if (res.ok || res.status === 404) return res
     if (res.status === 401) {
       // Google no longer takes this token (revoked, or the clock is off): ask for a new sign-in.
+      follow()
       if (session?.access === access) {
         session = { ...session, expires: 0 }
         saveSession(session)
