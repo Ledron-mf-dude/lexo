@@ -36,7 +36,7 @@ tags: [coma, dos puntos, punto y coma, raya, comillas, paréntesis, кома, д
 - **Прислівник про все речення** («звісно», «на жаль») відділено комою, а прислівник способу («як саме?») — ні.
 - **Причина після заперечення**: з комою зміст один — не прийшов, бо хворів. Без коми можливе ще одне прочитання; про нього — «Двозначність і межі заперечення: no vino porque…, su, solo, no todos».
 
-**Вставка** має дві коми, а не одну: *El médico, **dice el paciente**, está enfermo.* Хворий тут лікар! Без ком — *El médico dice: el paciente está enfermo* — хворий пацієнт.
+**Вставка** має дві коми, а не одну: *El médico, **dice el paciente**, está enfermo.* Хворий тут лікар! Без вставки, з двокрапкою — *El médico dice: el paciente está enfermo* — хворий пацієнт.
 
 ## Ana bebe té; Luis, café: кома замість дієслова
 

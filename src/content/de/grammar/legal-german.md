@@ -121,6 +121,9 @@ tags: [Rechtssprache, Vertrag, haften für, es sei denn, unbeschadet, vorbehaltl
 - «Відповідати **за** шкоду» — ***für** den Schaden haften*.
 - «Зобов'язатися **до** сплати» — *sich **zur** Zahlung verpflichten*, а не *für die Zahlung*.
 - «Розірвати договір» — *den Vertrag **kündigen***: без прийменника.
+- «Право **на** копію» — *Anspruch **auf** eine Kopie*, а не *für*.
+- «Покупець **має сплатити**» — *Der Käufer **hat** den Preis **zu zahlen***: це обов'язок («мусить»), а не «має що платити».
+- «**Якщо** покупець прострочить» — у договорі часто без *wenn*, з дієсловом на початку: ***Kommt** der Käufer in Verzug, **kann** der Verkäufer …* Після такого початку головне речення теж починається з дієслова.
 
 ## Типові помилки
 

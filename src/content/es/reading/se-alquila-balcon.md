@@ -30,7 +30,7 @@ Cláusula sexta. Cualquiera de las partes podrá poner fin al contrato con dos d
 
 Mi nota: ningún manual de Derecho prevé una merienda. Aquí el sobrino escribía al dictado.
 
-Firmados los tres folios, doña Remedios metió mis sesenta euros en un sobre, anotó el año y lo guardó en una lata de galletas. Había dentro otros once sobres, todos cerrados.
+Firmados los tres folios y pagada la fianza, doña Remedios metió mis sesenta euros en un sobre, anotó el año y lo guardó en una lata de galletas. Había dentro otros once sobres, todos cerrados.
 
 —En septiembre siempre viene alguien —me dijo, y puso la tapa.
 

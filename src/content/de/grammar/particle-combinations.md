@@ -62,7 +62,7 @@ tags: [Modalpartikel, Abtönungspartikel, doch mal, denn eigentlich, nun mal, ha
 
 | Раніше | Далі | Останнє |
 | --- | --- | --- |
-| *ja, denn, doch, halt, eben, nun* | *wohl, schon, einfach, bloß, nur, ruhig* | *mal* |
+| *ja, denn, doch, halt, eben, nun* | *wohl, schon, eigentlich, überhaupt, einfach, bloß, nur, ruhig* | *mal* |
 
 Весь ланцюжок стоїть **у середині речення**: після відмінюваного дієслова та коротких займенників. *Ich habe **es dir ja wohl** oft genug gesagt.* Перед дієсловом, на самому початку, йому не місце.
 

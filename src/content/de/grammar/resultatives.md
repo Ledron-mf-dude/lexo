@@ -54,7 +54,7 @@ tags: [Resultativ, sich satt essen, leer trinken, sich müde laufen, in den Schl
 
 ## Hat sich müde gelaufen: форма прикметника й Perfekt
 
-Два правила діють для всіх трьох моделей:
+Два правила: перше — для моделей із прикметником, друге — для всіх трьох:
 
 1. **Прикметник не має закінчення**, хоч би якого роду чи числа був додаток: *die Teller **leer** essen, das Glas **leer** trinken*. Він належить до дієслова, а не до іменника.
 2. **Perfekt — лише з *haben***. Саме *laufen* має *sein*: *Er **ist** durch die Stadt gelaufen.* Але щойно з'являється додаток в Akkusativ, допоміжне змінюється: *Er **hat sich** müde gelaufen. Sie **hat** die Schuhe schief gelaufen.*

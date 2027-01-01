@@ -53,7 +53,7 @@ Instead of an adjective there may be a group with a preposition. The question is
 
 ## Hat sich müde gelaufen: the form of the adjective and the Perfekt
 
-Two rules hold for all three patterns:
+Two rules: the first holds for the patterns with an adjective, the second for all three:
 
 1. **The adjective has no ending**, whatever the gender or number of the object: *die Teller **leer** essen, das Glas **leer** trinken*. It belongs to the verb, not to the noun.
 2. **The Perfekt takes only *haben***. On its own *laufen* takes *sein*: *Er **ist** durch die Stadt gelaufen.* But as soon as there is an object in the accusative, the auxiliary changes: *Er **hat sich** müde gelaufen. Sie **hat** die Schuhe schief gelaufen.*

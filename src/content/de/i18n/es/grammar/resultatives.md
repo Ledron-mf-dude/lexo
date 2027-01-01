@@ -53,7 +53,7 @@ En lugar del adjetivo puede haber un grupo con preposición. Responde a «¿adó
 
 ## Hat sich müde gelaufen: la forma del adjetivo y el Perfekt
 
-Dos reglas valen para los tres modelos:
+Dos reglas: la primera vale para los modelos con adjetivo, la segunda para los tres:
 
 1. **El adjetivo no lleva terminación**, sean cuales sean el género y el número del complemento: *die Teller **leer** essen, das Glas **leer** trinken*. Pertenece al verbo, no al sustantivo. En español sí concordaría: «los platos vacíos».
 2. **El Perfekt se forma solo con *haben***. El verbo *laufen* por sí solo lleva *sein*: *Er **ist** durch die Stadt gelaufen.* Pero en cuanto aparece un complemento en acusativo, cambia el auxiliar: *Er **hat sich** müde gelaufen. Sie **hat** die Schuhe schief gelaufen.*

@@ -61,7 +61,7 @@ Die Kette hat drei Zonen:
 
 | Zuerst | Danach | Zuletzt |
 | --- | --- | --- |
-| *ja, denn, doch, halt, eben, nun* | *wohl, schon, einfach, bloß, nur, ruhig* | *mal* |
+| *ja, denn, doch, halt, eben, nun* | *wohl, schon, eigentlich, überhaupt, einfach, bloß, nur, ruhig* | *mal* |
 
 Die ganze Kette steht **in der Mitte des Satzes**: nach dem konjugierten Verb und den kurzen Pronomen. *Ich habe **es dir ja wohl** oft genug gesagt.* Vor das Verb, ganz an den Anfang, gehört sie nicht.
 

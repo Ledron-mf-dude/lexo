@@ -61,7 +61,7 @@ The chain consists of three zones:
 
 | Earlier | Next | Last |
 | --- | --- | --- |
-| *ja, denn, doch, halt, eben, nun* | *wohl, schon, einfach, bloß, nur, ruhig* | *mal* |
+| *ja, denn, doch, halt, eben, nun* | *wohl, schon, eigentlich, überhaupt, einfach, bloß, nur, ruhig* | *mal* |
 
 The whole chain stands **in the middle of the sentence**: after the finite verb and the short pronouns. *Ich habe **es dir ja wohl** oft genug gesagt.* Before the verb, at the very beginning, there is no place for it.
 

@@ -53,7 +53,7 @@ Statt des Adjektivs kann eine Gruppe mit Präposition stehen. Sie antwortet auf 
 
 ## Hat sich müde gelaufen: die Form des Adjektivs und das Perfekt
 
-Zwei Regeln gelten für alle drei Muster:
+Zwei Regeln: Die erste gilt für die Muster mit Adjektiv, die zweite für alle drei:
 
 1. **Das Adjektiv hat keine Endung**, egal welches Genus und welchen Numerus das Objekt hat: *die Teller **leer** essen, das Glas **leer** trinken*. Es gehört zum Verb und nicht zum Nomen.
 2. **Das Perfekt bildet man nur mit *haben***. *Laufen* allein hat *sein*: *Er **ist** durch die Stadt gelaufen.* Sobald aber ein Objekt im Akkusativ dazukommt, wechselt das Hilfsverb: *Er **hat sich** müde gelaufen. Sie **hat** die Schuhe schief gelaufen.*

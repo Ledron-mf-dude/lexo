@@ -61,7 +61,7 @@ La cadena consta de tres zonas:
 
 | Primero | Después | Al final |
 | --- | --- | --- |
-| *ja, denn, doch, halt, eben, nun* | *wohl, schon, einfach, bloß, nur, ruhig* | *mal* |
+| *ja, denn, doch, halt, eben, nun* | *wohl, schon, eigentlich, überhaupt, einfach, bloß, nur, ruhig* | *mal* |
 
 Toda la cadena va **en el centro de la oración**: detrás del verbo conjugado y de los pronombres breves. *Ich habe **es dir ja wohl** oft genug gesagt.* Delante del verbo, al principio de todo, no tiene sitio.
 
