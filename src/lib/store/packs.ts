@@ -34,7 +34,7 @@ export const SYNC_COLLECTIONS: SyncCollection[] = ['words', 'tags', 'progress', 
 export const WORD_BUCKETS = 16
 export const PROGRESS_BUCKETS = 8
 
-/** Firestore's limit is 1 MiB per document; the pack string plus a few fields must stay below it. */
+/** A pack is read and written whole on every push, so it must stay small: about 1 MB at most. */
 export const MAX_PACK_BYTES = 1_000_000
 /** Packs above this size are reported in dev (plan §6): time to add buckets long before the hard limit. */
 export const WARN_PACK_BYTES = 700_000

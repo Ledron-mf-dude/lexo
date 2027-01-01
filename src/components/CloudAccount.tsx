@@ -76,6 +76,8 @@ function Guest({ state }: { state: SyncState }) {
 
 function Status({ state }: { state: SyncState }) {
   const { busy, run } = useAction()
+  // The Google sign-in has run out: not a failure, the changes wait on the device.
+  const reauth = state.status === 'error' && state.error?.kind === 'reauth'
   let text: string
   if (state.status === 'connecting' || state.status === 'syncing') text = t('cloud.syncing')
   else if (state.status === 'offline') text = t('cloud.offline')
@@ -83,13 +85,19 @@ function Status({ state }: { state: SyncState }) {
   else text = state.lastSync ? syncedAt(state.lastSync) : t('cloud.neverSynced')
   return (
     <div className="space-y-2">
-      <p className={`text-sm ${state.status === 'error' ? 'text-bad' : 'text-white/60'}`} role="status">
+      <p className={`text-sm ${state.status === 'error' && !reauth ? 'text-bad' : 'text-white/60'}`} role="status">
         {text}
         {state.pending > 0 && state.status !== 'syncing' && <span className="block text-xs text-white/45">{t('cloud.pending', { n: state.pending })}</span>}
       </p>
-      <button onClick={() => void run(syncNow)} disabled={busy || state.status === 'syncing'} className="btn-ghost text-sm">
-        {state.status === 'error' ? t('cloud.retry') : t('cloud.syncNow')}
-      </button>
+      {reauth ? (
+        <button onClick={() => void run(signIn)} disabled={busy} className="btn-primary text-sm">
+          {t('cloud.reauth')}
+        </button>
+      ) : (
+        <button onClick={() => void run(syncNow)} disabled={busy || state.status === 'syncing'} className="btn-ghost text-sm">
+          {state.status === 'error' ? t('cloud.retry') : t('cloud.syncNow')}
+        </button>
+      )}
     </div>
   )
 }

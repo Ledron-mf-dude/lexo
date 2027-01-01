@@ -967,7 +967,7 @@ const de: Catalog = {
   'cloud.ownerLeftPending':
     'Die Daten von {who} sind noch hier. Melde dich wieder mit diesem Konto an, um deine Änderungen zu synchronisieren (noch nicht gesendet: {n, plural, one {# Änderung} other {# Änderungen}}).',
   'cloud.signInHint':
-    'Melde dich mit Google an, dann hast du eine Sicherung in der Cloud und dieselben Wörter und denselben Fortschritt auf Handy und Computer. Alles, was schon auf diesem Gerät ist, wandert ins Konto.',
+    'Melde dich mit Google an, dann hast du dieselben Wörter und denselben Fortschritt auf Handy und Computer. Die Kopie liegt im versteckten Lexo-Ordner auf deinem eigenen Google Drive; der Autor der App sieht sie nicht. Alles, was schon auf diesem Gerät ist, wandert ins Konto.',
   'cloud.signInFake': 'Anmelden (Test-Cloud)',
   'cloud.signIn': 'Mit Google anmelden',
   'cloud.notConfigured': 'Anmeldung und Synchronisierung zwischen Geräten sind in dieser Version nicht eingerichtet.',
@@ -977,11 +977,13 @@ const de: Catalog = {
   'cloud.neverSynced': 'Noch nicht synchronisiert.',
   'cloud.pending': 'Noch nicht gesendet: {n, plural, one {# Änderung} other {# Änderungen}}.',
   'cloud.retry': 'Erneut versuchen',
+  'cloud.reauth': 'Anmeldung erneuern',
   'cloud.syncNow': 'Jetzt synchronisieren',
   'cloud.eraseConfirm': 'Abmelden und deine Wörter, deinen Fortschritt und deine Antworten von diesem Gerät löschen? In der Cloud des Kontos bleiben sie erhalten.',
   'cloud.eraseConfirmPending':
     'Abmelden und deine Wörter, deinen Fortschritt und deine Antworten von diesem Gerät löschen? In der Cloud des Kontos bleiben sie erhalten. {n, plural, one {# Änderung wurde} other {# Änderungen wurden}} noch nicht in die Cloud gesendet und {n, plural, one {geht} other {gehen}} verloren.',
-  'cloud.signedInText': 'Deine Wörter, dein Fortschritt und deine Antworten werden auf diesem Gerät gespeichert und mit der Cloud des Kontos synchronisiert.',
+  'cloud.signedInText':
+    'Deine Wörter, dein Fortschritt und deine Antworten werden auf diesem Gerät gespeichert und mit dem versteckten Lexo-Ordner auf deinem Google Drive synchronisiert, solange die App geöffnet und die Anmeldung gültig ist.',
   'cloud.signOut': 'Abmelden',
   'cloud.signOutErase': 'Abmelden und Daten von diesem Gerät löschen',
   'cloud.signOutHint': 'Nach dem Abmelden bleiben deine Daten auf diesem Gerät und funktionieren ohne Konto; Änderungen gehen in die Cloud, sobald du dich wieder anmeldest.',
@@ -997,7 +999,11 @@ const de: Catalog = {
     '„Ersetzen“ entfernt die Daten von {other} von diesem Gerät (was schon gesendet wurde, bleibt in seiner Cloud) und lädt die Daten dieses Kontos. „Zusammenführen“ fügt alles auf diesem Gerät diesem Konto hinzu.',
 
   // ── lib/store/sync.ts ──
-  'sync.error.denied': 'Die Cloud hat den Zugriff verweigert. Vielleicht sind die Firestore-Regeln noch nicht eingerichtet.',
+  'sync.error.denied': 'Google Drive hat den Zugriff verweigert. Melde dich noch mal an und erlaube Lexo, seine Daten auf deinem Drive zu speichern.',
+  'sync.error.reauth':
+    'Die Google-Anmeldung ist abgelaufen (sie gilt etwa eine Stunde). Deine Änderungen sind auf diesem Gerät gespeichert und werden gesendet, sobald du sie erneuerst.',
+  'sync.error.noDrive': 'Zum Synchronisieren muss Lexo seine Daten auf deinem Google Drive speichern dürfen: Setz dieses Häkchen auf dem Google-Bildschirm.',
+  'sync.error.driveFull': 'Dein Google Drive ist voll. Schaff etwas Platz und versuch es noch mal.',
   'sync.error.tooLarge': 'Das Datenpaket „{pack}“ ist zu groß für die Cloud ({kb} KB).',
   'sync.error.newerSchema': 'Die Daten in der Cloud stammen von einer neueren Lexo-Version. Lade die Seite neu.',
   'sync.error.signIn': 'Anmeldung mit Google fehlgeschlagen. Bitte versuch es noch mal.',
@@ -1065,6 +1071,7 @@ const de: Catalog = {
   'offline.conflict': 'Die Synchronisierung wartet auf eine Entscheidung: Auf diesem Gerät sind Daten eines anderen Kontos.',
   'offline.resolve': 'Klären',
   'offline.syncError': 'Synchronisierung mit der Cloud fehlgeschlagen; deine Daten sind auf diesem Gerät gespeichert.',
+  'offline.reauth': 'Die Google-Anmeldung ist abgelaufen; deine Änderungen sind auf diesem Gerät gespeichert.',
   'offline.details': 'Details',
 
   // ── lib/session.ts: exercise names (`session.mode.${exercise}`) ──

@@ -5,7 +5,7 @@ import { DB_NAME } from './local'
 import { META, type CloudPack } from './packs'
 
 /**
- * Dev only: a cloud kept in this browser, for exercising sync without a Firebase project (`?mock=1&cloud=<name>`,
+ * Dev only: a cloud kept in this browser, for exercising sync without a Google project (`?mock=1&cloud=<name>`,
  * see lib/cloudConfig.ts). Documents live in the IndexedDB database `lexo-fake-cloud`, shared by every tab, so a
  * second "device" (`&device=b`, another local database) syncs with the first one. Transactions are serialised with a
  * Web Lock; `meta` changes reach other tabs through a BroadcastChannel. `__lexoOnline(false)` makes it unreachable.
@@ -50,9 +50,6 @@ export function createFakeCloud(signInAs: string): CloudAdapter {
       setTimeout(() => cb(current()), 50)
       return () => users.delete(cb)
     },
-    async signInWithToken() {
-      throw new Error('The fake cloud signs in directly.')
-    },
     async signInDirect() {
       const user: CloudUser = { uid: `fake-${signInAs}`, name: signInAs[0].toUpperCase() + signInAs.slice(1), email: `${signInAs}@example.test`, photo: null }
       localStorage.setItem(authKey, JSON.stringify(user))
@@ -71,7 +68,7 @@ export function createFakeCloud(signInAs: string): CloudAdapter {
           .catch(onError)
       }
       metaWatchers.add(read)
-      // Like Firestore's listener, catch up when the connection returns.
+      // Catch up when the connection returns.
       const off = onOnlineChange(read)
       read()
       return () => {

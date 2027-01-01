@@ -969,7 +969,7 @@ const es: Catalog = {
   'cloud.ownerLeftPending':
     'Los datos de {who} siguen aquí. Vuelve a iniciar sesión con esa cuenta para sincronizar tus cambios (sin enviar aún: {n, plural, one {# cambio} other {# cambios}}).',
   'cloud.signInHint':
-    'Inicia sesión con Google para tener una copia de seguridad en la nube y las mismas palabras y progreso en el móvil y el ordenador. Todo lo que ya hay en este dispositivo pasa a la cuenta.',
+    'Inicia sesión con Google para tener las mismas palabras y progreso en el móvil y el ordenador. La copia se guarda en la carpeta oculta de Lexo en tu propio Google Drive; el autor de la aplicación no puede verla. Todo lo que ya hay en este dispositivo pasa a la cuenta.',
   'cloud.signInFake': 'Iniciar sesión (nube de prueba)',
   'cloud.signIn': 'Iniciar sesión con Google',
   'cloud.notConfigured': 'El inicio de sesión y la sincronización entre dispositivos no están configurados en esta versión.',
@@ -979,11 +979,13 @@ const es: Catalog = {
   'cloud.neverSynced': 'Aún no se ha sincronizado.',
   'cloud.pending': 'Sin enviar aún: {n, plural, one {# cambio} other {# cambios}}.',
   'cloud.retry': 'Reintentar',
+  'cloud.reauth': 'Renovar sesión',
   'cloud.syncNow': 'Sincronizar ahora',
   'cloud.eraseConfirm': '¿Cerrar sesión y eliminar tus palabras, progreso y respuestas de este dispositivo? Se quedan en la nube de la cuenta.',
   'cloud.eraseConfirmPending':
     '¿Cerrar sesión y eliminar tus palabras, progreso y respuestas de este dispositivo? Se quedan en la nube de la cuenta. {n, plural, one {# cambio aún no se ha enviado} other {# cambios aún no se han enviado}} a la nube y se perderán.',
-  'cloud.signedInText': 'Tus palabras, progreso y respuestas se guardan en este dispositivo y se sincronizan con la nube de la cuenta.',
+  'cloud.signedInText':
+    'Tus palabras, progreso y respuestas se guardan en este dispositivo y se sincronizan con la carpeta oculta de Lexo en tu Google Drive mientras la aplicación está abierta y la sesión es válida.',
   'cloud.signOut': 'Cerrar sesión',
   'cloud.signOutErase': 'Cerrar sesión y borrar los datos de este dispositivo',
   'cloud.signOutHint': 'Al cerrar sesión, tus datos se quedan en este dispositivo y funcionan sin cuenta; los cambios van a la nube cuando vuelvas a iniciar sesión.',
@@ -999,7 +1001,11 @@ const es: Catalog = {
     '«Reemplazar» quita de este dispositivo los datos de {other} (lo que ya se envió se queda en su nube) y carga los de esta cuenta. «Combinar» añade todo lo que hay en este dispositivo a esta cuenta.',
 
   // ── lib/store/sync.ts ──
-  'sync.error.denied': 'La nube denegó el acceso. Puede que las reglas de Firestore aún no estén configuradas.',
+  'sync.error.denied': 'Google Drive denegó el acceso. Inicia sesión de nuevo y permite que Lexo guarde sus datos en tu Drive.',
+  'sync.error.reauth':
+    'La sesión de Google ha caducado (dura alrededor de una hora). Tus cambios están guardados en este dispositivo y se enviarán en cuanto la renueves.',
+  'sync.error.noDrive': 'Para sincronizar, permite que Lexo guarde sus datos en tu Google Drive: marca esa casilla en la pantalla de Google.',
+  'sync.error.driveFull': 'Tu Google Drive está lleno. Libera espacio e inténtalo de nuevo.',
   'sync.error.tooLarge': 'El paquete de datos «{pack}» es demasiado grande para la nube ({kb} KB).',
   'sync.error.newerSchema': 'Los datos de la nube los escribió una versión más reciente de Lexo. Recarga la página.',
   'sync.error.signIn': 'No se pudo iniciar sesión con Google. Inténtalo de nuevo.',
@@ -1067,6 +1073,7 @@ const es: Catalog = {
   'offline.conflict': 'La sincronización espera una decisión: este dispositivo tiene los datos de otra cuenta.',
   'offline.resolve': 'Resolver',
   'offline.syncError': 'No se pudo sincronizar con la nube; tus datos están guardados en este dispositivo.',
+  'offline.reauth': 'La sesión de Google ha caducado; tus cambios están guardados en este dispositivo.',
   'offline.details': 'Detalles',
 
   // ── lib/session.ts: exercise names (`session.mode.${exercise}`) ──

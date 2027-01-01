@@ -30,6 +30,15 @@ export default function OfflineBanner() {
         </Link>
       </p>
     )
+  if (sync.status === 'error' && sync.error?.kind === 'reauth')
+    return (
+      <p role="status" className={LINE}>
+        {t('offline.reauth')}{' '}
+        <Link to="/account" className="text-accent underline">
+          {t('cloud.reauth')}
+        </Link>
+      </p>
+    )
   if (sync.status === 'error')
     return (
       <p role="status" className={LINE}>

@@ -967,7 +967,7 @@ const en: Catalog = {
   'cloud.ownerLeftPending':
     'The data of {who} is still here. Sign in with that account again to sync your changes (not sent yet: {n, plural, one {# change} other {# changes}}).',
   'cloud.signInHint':
-    'Sign in with Google to have a backup in the cloud and the same words and progress on your phone and computer. Everything already on this device moves to the account.',
+    'Sign in with Google to have the same words and progress on your phone and computer. The copy is kept in Lexo’s hidden folder on your own Google Drive; the author of the app cannot see it. Everything already on this device moves to the account.',
   'cloud.signInFake': 'Sign in (test cloud)',
   'cloud.signIn': 'Sign in with Google',
   'cloud.notConfigured': 'Sign-in and sync between devices aren’t set up in this build.',
@@ -977,11 +977,13 @@ const en: Catalog = {
   'cloud.neverSynced': 'Not synced yet.',
   'cloud.pending': 'Not sent yet: {n, plural, one {# change} other {# changes}}.',
   'cloud.retry': 'Retry',
+  'cloud.reauth': 'Renew sign-in',
   'cloud.syncNow': 'Sync now',
   'cloud.eraseConfirm': 'Sign out and delete your words, progress and answers from this device? They stay in the account’s cloud.',
   'cloud.eraseConfirmPending':
     'Sign out and delete your words, progress and answers from this device? They stay in the account’s cloud. {n, plural, one {# change hasn’t} other {# changes haven’t}} been sent to the cloud yet and will be lost.',
-  'cloud.signedInText': 'Your words, progress and answers are kept on this device and synced with the account’s cloud.',
+  'cloud.signedInText':
+    'Your words, progress and answers are kept on this device and synced with Lexo’s hidden folder on your Google Drive while the app is open and the sign-in is valid.',
   'cloud.signOut': 'Sign out',
   'cloud.signOutErase': 'Sign out and erase data from this device',
   'cloud.signOutHint': 'After you sign out, your data stays on this device and works without an account; changes go to the cloud when you sign in again.',
@@ -997,7 +999,10 @@ const en: Catalog = {
     '“Replace” removes the data of {other} from this device (what was already sent stays in its cloud) and loads this account’s data. “Merge” adds everything on this device to this account.',
 
   // ── lib/store/sync.ts ──
-  'sync.error.denied': 'The cloud denied access. The Firestore rules may not be set up yet.',
+  'sync.error.denied': 'Google Drive denied access. Sign in again and let Lexo keep its data on your Drive.',
+  'sync.error.reauth': 'The Google sign-in has expired (it lasts about an hour). Your changes are saved on this device and will be sent as soon as you renew it.',
+  'sync.error.noDrive': 'To sync, let Lexo keep its data on your Google Drive: tick that box on Google’s screen.',
+  'sync.error.driveFull': 'Your Google Drive is full. Free some space and try again.',
   'sync.error.tooLarge': 'The data pack “{pack}” is too large for the cloud ({kb} KB).',
   'sync.error.newerSchema': 'The data in the cloud was written by a newer version of Lexo. Reload the page.',
   'sync.error.signIn': 'Couldn’t sign in with Google. Please try again.',
@@ -1065,6 +1070,7 @@ const en: Catalog = {
   'offline.conflict': 'Sync is waiting for a decision: this device has another account’s data.',
   'offline.resolve': 'Resolve',
   'offline.syncError': 'Couldn’t sync with the cloud; your data is saved on this device.',
+  'offline.reauth': 'The Google sign-in has expired; your changes are saved on this device.',
   'offline.details': 'Details',
 
   // ── lib/session.ts: exercise names (`session.mode.${exercise}`) ──
